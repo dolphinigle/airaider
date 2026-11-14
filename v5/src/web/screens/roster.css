@@ -39,9 +39,6 @@
   .ro-card:hover .ro-peek, .ro-card:focus-within .ro-peek { display: grid; }
 }
 .ro-prow { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s1); }
-.ro-weak { display: inline-flex; align-items: center; gap: 1px; padding: 0 var(--s1); border: 1px dashed var(--edge); border-radius: var(--r-pill); color: var(--muted);
-  font: 700 var(--t-xs) var(--mono); }
-.ro-wic { font-size: var(--t-xs); font-family: "Game Emoji", var(--body); filter: grayscale(1); opacity: .7; }
 
 /* ---------------------------------------------------------------- the Fallen drawer */
 .ro-fallen { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: var(--s3) var(--s2); }

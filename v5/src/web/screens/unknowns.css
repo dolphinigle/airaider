@@ -35,7 +35,6 @@
 .un-timer { margin-left: auto; }
 .un-abils { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
 .un-abl { font-size: var(--i-sm); color: var(--muted); }
-.un-weak .ic { transform: scale(.8); }
 .un-attrs { display: inline-flex; flex-wrap: wrap; gap: var(--s1); cursor: help; }
 .un-attr { display: inline-flex; align-items: center; gap: var(--s1); min-height: 28px; padding: 0 var(--s2); border: 1px solid var(--edge); border-radius: var(--r-pill); background: var(--panel); }
 .un-attr span { font-family: "Game Emoji", var(--body); font-size: var(--i-sm); }

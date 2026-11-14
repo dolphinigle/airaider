@@ -13,9 +13,10 @@ export interface FightMerc {
   name: string;
   hp: number;
   maxHp: number;
-  cls: BattleSkill | null; // its class; null: no combat skill (the plain hit)
-  move: string;            // content.ts MOVES id ('plain' for no combat skill)
+  cls: BattleSkill;        // its class (D-0631: an improvised attack's too)
+  move: string;            // content.ts MOVES id
   moveName: string;        // the move's shown name
+  improvised?: boolean;    // D-0631: no combat skill: everything it does × P.fight.improvised (its hit here; fight/classes.ts rulesFor the rest)
   skill: SkillName;        // the skill it fights with: its class skill, else its best skill (D-0556 item 1)
   level: number;           // that skill's fighting level (trained, the attribute factor in, floor 1)
   hit: number;             // one attack's hit on its main target before mods, crits and types: %/s × the move's cooldown × base damage

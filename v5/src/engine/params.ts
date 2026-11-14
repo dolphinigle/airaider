@@ -622,7 +622,7 @@ export const P = {
     attrHp: 0.01,            // D-0298 sketch: CON 1% HP a point from 10 (D-0556 item 5: STR's fight-wide damage and DEX's cooldown bonus are cut)
     // D-0556 item 1, D-0561 item 1: the class rows (the toy docs/mocks/combat-overhaul/core.js CLS): cooldown s, %/s of the merc's
     // base damage (the level table's mercDps), and the class rule's fields: tough (damage taken cut), sure (never dodged: Evasive
-    // does not cut it), all (hits every foe), touch (a hit that lands touches: Thorns). `plain`: no combat skill (half strength).
+    // does not cut it), all (hits every foe), touch (a hit that lands touches: Thorns).
     // D-0583 (designer): front: the hit × (1 + front) while the merc is the first living one (the front, the one the foes hit; a
     // merc alone is at the front), × (1 − front) behind it; Melee +10% at the front, Ranged +10% behind
     classes: {
@@ -632,7 +632,6 @@ export const P = {
       // class's middle move at L5; balance.ts --moves: Quick Shots 64 → 58%, Heavy Shot 63 → 50%; with the three moves below, three Ranged 50 → 55% at L5, 68 → 74% at L12)
       Magic: { cd: 5, pct: 110, all: true },
       Spirit: { cd: 3.5, pct: 110 },
-      plain: { cd: 2.4, pct: 100, touch: true },
     } as Record<string, MoveRules>,
     // D-0556 item 13a, D-0561 item 1: each move's row, laid over its class's (the toy's STYLES; content.ts MOVES has names and rules).
     //   cleave: the next foe takes this share of the hit; counter: strikes back when hit for this share; rage: × (1 + rage × the
@@ -670,9 +669,12 @@ export const P = {
       'soothing-strike': { regrow: 0.09 },
       'warding-strike': { ward: 0.2 }, // D-0582 move parity: 0.3 → 0.2, the range's edge (2 Melee + it 80 → 69% at L5, 94 → 85% at L12; the Spirit middle 60 / 78)
       'rallying-strike': { rally: 0.2, pct: 100 },
-      plain: {},
     } as Record<string, MoveRules>,
-    nominalPct: { class: 200, plain: 100 }, // D-0556 item 9, D-0561 item 10: Power counts a class attack at 200%/s, the plain hit 100
+    nominalPct: 200,         // D-0556 item 9, D-0561 item 10: Power counts an attack at 200%/s (an improvised one at half: its hit is)
+    // D-0631 (designer: "half effectiveness (eg half dmage, half healing, etc)"): a merc with no combat skill fights with an attack
+    // dealt from a class's own pool, everything it does × this: its hit (so its damage, heals, wards, counters and cleaves), its
+    // class's and move's tough, its pushes, rallies and no-heal time (fight/classes.ts rulesFor); it replaced the plain hit's half
+    improvised: 0.5,
     // D-0297: the hand-tuned table per level (balance.md "Foes by quest level"; generated from g(L) = 1.2^(L−1) × lead(L),
     // lead = 1 + 0.02(L − 3) past Lv 3, then tuned by hand). Index L − 1.
     //   foeHp, foeDps: a fight's foe HP and damage a second per squad member (× 1.1^(★ − 1)), shared by its foes

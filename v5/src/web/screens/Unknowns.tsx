@@ -11,7 +11,7 @@ import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import { MOVES, typeLabel, ATTRS } from '../../engine/data';
 import {
   attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
-  greetingOf, styleText, unitStar, wage, metLastWeek, metWeeksLeft,
+  attackOf, greetingOf, improvisedText, styleText, unitStar, wage, metLastWeek, metWeeksLeft,
 } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, classIcon, byId, findChoice } from '../look';
 import { ChoiceBtn, SpeechBubble, Splash } from '../ui';
@@ -55,14 +55,13 @@ function Attrs({ m }: { m: Merc }) {
   );
 }
 
-/** The merc's one attack as an icon: class and move, its rule, style and mods in the tip (a plain hit half size). */
+/** The merc's one attack as an icon: class and move, its rule, style and mods in the tip (D-0631: an improvised one on the skill it uses, IMPROVISED −50%). */
 function Abilities({ m }: { m: Merc }) {
-  const b = m.battle[0];
+  const b = attackOf(m), imp = !m.battle.length;
   return (
     <span className="un-abils">
       <span className="un-abl" aria-hidden="true">⚔</span>
-      {b ? <Icon shape="battle" glyph={<SkillIcon skill={b.skill} />} tip={[`${b.skill}: ${b.name}`, MOVES[b.move]?.rule ?? '', styleText(m), b.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod)).join(', ')]} />
-        : <span className="un-weak"><Icon shape="battle" glyph={<SkillIcon skill={bestSkill(m)} />} tip={[m.plainHit, `no combat skill: a plain hit on ${bestSkill(m)}, half strength`]} /></span>}
+      {b && <Icon shape="battle" glyph={<SkillIcon skill={imp ? bestSkill(m) : b.skill} />} tip={[`${b.skill}: ${b.name}`, MOVES[b.move]?.rule ?? '', imp ? `Improvised with ${bestSkill(m)}: ${improvisedText()}` : styleText(m), b.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod)).join(', ')]} />}
     </span>
   );
 }

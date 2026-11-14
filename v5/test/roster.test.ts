@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import {
   artKey, attrTenths, canLevelUp, effLevel, effLevelText, gainSkillXp, injure, levelStarCap, maxHp, newMaterial, newMerc, newTicket, sellables, sellThing,
-  rollBattleSkill, rollCombat, skillLevel, styleOf, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, bestSkill, starCurve, unitStar, unitTicketStar, unitWorth,
+  attackOf, improvisedAttack, improvisedClass, rollBattleSkill, rollCombat, skillLevel, styleOf, slotScore, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, bestSkill, starCurve, unitStar, unitTicketStar, unitWorth,
 } from '../src/engine/roster';
 import { fightMerc } from '../src/engine/fight';
 import { seedRng } from '../src/engine/rng';
@@ -166,7 +166,7 @@ describe('mercs.md checklist: rolling a merc', () => {
         expect(m.skills[b.skill]).toBeDefined();
         cls[b.skill] = (cls[b.skill] ?? 0) + 1;
       }
-      expect(m.plainHit).toBe(m.battle.length ? '' : MOVES.plain!.name);
+      expect(!!m.improvised).toBe(!m.battle.length); // D-0631: no combat skill, an improvised attack
     }
     const share = counts.map(c => c / ms.length), [w0, w1, w2] = P.roster.battleCount.map(w => w / P.roster.battleCount.reduce((a, x) => a + x, 0));
     expect(Math.abs(share[0]! - w0!)).toBeLessThan(0.07); expect(Math.abs(share[1]! - w1!)).toBeLessThan(0.07); expect(Math.abs(share[2]! - w2!)).toBeLessThan(0.06);
@@ -644,6 +644,49 @@ describe('mercs.md checklist: art (D-0327)', () => {
 });
 
 
+describe('D-0631: an improvised attack, dealt from the class pools', () => {
+  it('the class from the skill\'s attribute (the data\'s pairs; CON, which no class pairs with, Melee)', () => {
+    const want: Record<string, string> = { STR: 'Melee', DEX: 'Ranged', INT: 'Magic', CHA: 'Spirit', CON: 'Melee' };
+    for (const k of Object.keys(SKILL_ATTR) as SkillName[]) expect(improvisedClass(k), k).toBe(want[SKILL_ATTR[k]]);
+    for (const b of BATTLE_SKILLS) expect(improvisedClass(b)).toBe(b);
+  });
+  it('a merc with no combat skill is dealt a move from its class\'s pool, mods by its best skill\'s star (an element pair for Magic), no style; hashed: the same deal again, no s.rng draw', () => {
+    const s = game(3);
+    let seen = 0;
+    for (let i = 0; i < 80; i++) {
+      const m = newMerc(s, { battle: 0 });
+      const b = m.improvised!, sk = bestSkill(m);
+      expect(m.battle).toEqual([]);
+      expect(b.skill).toBe(improvisedClass(sk));
+      expect(classMoves(b.skill)).toContain(b.move);
+      expect(b.deal!.moves).toContain(b.move);
+      expect(b.deal!.styles).toEqual([]);
+      expect(b.deal!.moves.every(mv => MOVES[mv]!.cls === b.skill)).toBe(true);
+      expect(P.fight.modOdds[m.skills[sk]!.star]![b.mods.length]).toBeGreaterThan(0);
+      if (b.skill === 'Magic') { expect(b.deal!.elements).toHaveLength(2); expect(b.type).toBe(b.deal!.elements![0]); }
+      expect(attackOf(m)).toBe(b);
+      const rng = structuredClone(s.rng);
+      expect(improvisedAttack(s.seed, m)).toEqual(b); // deterministic
+      expect(s.rng).toEqual(rng);                     // and never draws from s.rng
+      seen |= 1 << BATTLE_SKILLS.indexOf(b.skill);
+    }
+    expect(seen).toBe(15); // every class turns up
+    const f = newMerc(s, { battle: 1 });
+    expect(f.improvised).toBeUndefined();
+    expect(attackOf(f)).toBe(f.battle[0]);
+  });
+  it('"does this merc have a combat skill" still answers no: no battle state, no style, the art and top skill its work skill\'s', () => {
+    const s = game(4);
+    for (let i = 0; i < 40; i++) {
+      const m = newMerc(s, { battle: 0 });
+      expect(m.battle).toEqual([]);
+      expect(styleOf(m)).toBeUndefined();
+      expect(isBattleSkill(topSkill(m)!)).toBe(false);
+      expect(artKey(m)!.split('/')[1]).toBe(topSkill(m)!.toLowerCase().replace(/[^a-z0-9]+/g, '-'));
+    }
+  });
+});
+
 describe('D-0556 item 1: the plain hit and the founder', () => {
   it('a merc with no combat skill fights with its best skill (highest star, then trained level, then the list order) at that skill\'s level', () => {
     const s = game(6), m = newMerc(s, { battle: 0 });
@@ -658,7 +701,7 @@ describe('D-0556 item 1: the plain hit and the founder', () => {
     const a = SKILL_ATTR.Lore;
     m.attrs[a] += 100 - attrTenths(m, a);
     const f = fightMerc(s, m, maxHp(m));
-    expect(f).toMatchObject({ cls: null, move: 'plain', skill: 'Lore' });
+    expect(f).toMatchObject({ cls: m.improvised!.skill, move: m.improvised!.move, improvised: true, skill: 'Lore' }); // D-0631
     expect(f.level).toBe(skillLevel(m, 'Lore'));
   });
   it('D-0464 item 6, D-0561 item 3: a new game\'s first merc has a Guaranteed 4★ combat skill lean (never Spirit) and that one class; the other two are plain and roll like any recruit', () => {

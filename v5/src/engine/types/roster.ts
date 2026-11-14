@@ -54,7 +54,7 @@ export interface Merc {
   attrs: Record<Attr, number>; // D-0457: as rolled, in whole tenths, 50–150 (5.0–15.0, D-0298's curve smoothed); traits, injuries and the relic shift them when read (roster attrTenths)
   skills: Partial<Record<SkillName, SkillState>>; // battle skills included
   battle: BattleSkillState[]; // 0 or 1: the fighting combat skill (D-0556: it is the class; D-0585: a second combat skill lives in `skills` only and never fights)
-  plainHit: string;        // D-0556 item 1: a merc with no combat skill hits plainly with its best skill; this is that hit's name ('' for a fighter)
+  improvised?: BattleSkillState; // D-0631: a merc with no combat skill's attack, dealt as a fighter's from its best skill's class (roster improvisedAttack); absent on a fighter. It is no combat skill: `battle` stays empty
   traits: Trait[];         // race, gender, background, body, mark, personality, mood, a style per combat skill, the fighting one's first (D-0584, D-0585; injuries live in `injuries`)
   injuries: Injury[];      // at most 3; the 4th kills (D-0305)
   morale: number;          // last week's Morale (Terror for a thrall) score (D-0291, D-0299)

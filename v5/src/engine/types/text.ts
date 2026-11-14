@@ -63,12 +63,13 @@ export interface RecruitReq extends ReqBase {
  */
 export interface AbilitiesReq extends ReqBase {
   kind: 'abilities';
-  skill: string; who: string; name: string; plain?: boolean;
-  rule: string;                                  // the class's rule in words ('' for a plain hit)
+  skill: string; who: string; name: string;
+  uses?: string;                                 // D-0631: an improvised attack (no combat skill): the skill it fights with
+  rule: string;                                  // the class's rule in words
   elements: string[];                            // D-0562: a Magic merc's two dealt elements by their labels ('Fire', 'Dark'): pick one; else []
   deal: { name: string; text: string }[];       // the three moves, rules in words
   offer: string[]; take: number;                 // mods: take `take` of the offer (at most one "to X")
-  styles: string[];                              // the three styles: pick one
+  styles: string[];                              // the three styles: pick one ([] for an improvised attack: no style)
 }
 
 /**

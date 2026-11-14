@@ -5,7 +5,7 @@ import { autoPick } from '../src/cli/policy';
 import {
   TRAINING, activeLessons, awayCost, evictUnit, lessonStatus, lessonSummary, makeBuilding, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, runHomeWork, trainerOutput, trainersOf, unstaffedNeeds,
 } from '../src/engine/base';
-import { baseLevel, lessonWeeks, weeklyXp } from '../src/engine/roster';
+import { baseLevel, improvisedAttack, lessonWeeks, weeklyXp } from '../src/engine/roster';
 import { resolveWeek } from '../src/engine/week';
 import { renderScreen } from '../src/cli/screen';
 import type { Choice, GameEvent, GameState, Merc } from '../src/engine/types';
@@ -304,9 +304,10 @@ describe('D-0405: the auto-player teaches', () => {
     // recruits), so the trainer is a starter who stays home (made so explicitly below: no combat skill) and the founder learns with the student
     const trainer = s.roster.mercs[2]!;
     for (const b of trainer.battle) delete trainer.skills[b.skill]; // D-0556 re-rolled the starters: the trainer made a stay-home starter explicitly
-    trainer.battle = []; trainer.plainHit = 'Improvised Strike';
+    trainer.battle = [];
     trainer.skills.Leadership = { star: 4, level: 6, xp: 0 };
     trainer.skills.Cooking = { star: 4, level: 4, xp: 0 };
+    trainer.improvised = improvisedAttack(s.seed, trainer)!; // D-0631
     s.roster.mercs[0]!.skills.Cooking = { star: 4, level: 1, xp: 0 };
     // D-0428: no captive Unknown drops before the pens, so the opening no longer sells captive Strangers; gold covers the wages
     // of this setup's Lv 12 mercs (the test is about teaching, not the opening's gold)

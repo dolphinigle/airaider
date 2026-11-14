@@ -23,7 +23,7 @@ import type {
   AbilityMod, AiRequest, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Lean, Material, Merc, Quest, QuestDeal, Relic, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
-import { bestSkill, handStars, rollCombat, skillLeans, styleOf, typeLeans, unitArchetypes } from '../roster';
+import { attackOf, bestSkill, handStars, improvisedAttack, rollCombat, skillLeans, styleOf, typeLeans, unitArchetypes } from '../roster';
 import { ATOMS, BOSS_WORDS, GOALS, INITIALS, QUIRKS, STUFF, hashDeal } from './atoms';
 import { materialLead, materialName, questPlace, ticketPrefix } from './index';
 
@@ -196,25 +196,19 @@ export const ruleWords = (rule: string): string => rule.replace(/\s*\([^)]*\)/g,
 /**
  * D-0561 item 8: one call a merc, after the reveal call landed its picks (applyRecruit). A fighter: its class, the three dealt
  * moves (plain name and rule), the mod offer and three styles; out the style, the exact weapon or school, the move, the mods and
- * the move's name. With the AI off the engine's picks and the plain names stand.
+ * the move's name. D-0631: an improvised attack (no combat skill) the same call, with `uses` its best skill and no style or
+ * weapon (its look stays its work skill's). With the AI off the engine's picks and the plain names stand.
  */
 export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState): void {
   if (!b.deal) return;
+  const st = styleOf(m), improvised = !m.battle.length;
   put(s, {
     id: `abilities:${m.id}:${b.skill}`, kind: 'abilities', ref: m.id, week: s.week, skill: b.skill, name: m.name, who: abilitiesWho(m),
+    ...(improvised ? { uses: bestSkill(m) } : {}),
     rule: ruleWords(CLASS_RULE[b.skill]), elements: (b.deal.elements ?? []).map(typeLabel),
     deal: b.deal.moves.map(id => ({ name: MOVES[id]?.name ?? id, text: ruleWords(MOVES[id]?.rule ?? '') })),
     offer: b.deal.offer.map(modLabel), take: b.deal.take, styles: b.deal.styles,
-    fallback: { style: styleOf(m)?.name ?? b.deal.styles[0]!, ...(b.type && b.deal.elements ? { element: typeLabel(b.type) } : {}), weapon: styleOf(m)?.skin ?? '', move: MOVES[b.move]?.name ?? b.move, mods: b.mods.map(modLabel), name: b.name },
-  });
-}
-
-/** D-0561 item 8: a merc with no combat skill gets one call too: a name for its plain hit, from its best skill. */
-export function plainRequest(s: GameState, m: Merc): void {
-  if (m.battle.length) return;
-  put(s, {
-    id: `abilities:${m.id}:plain`, kind: 'abilities', ref: m.id, week: s.week, skill: bestSkill(m), plain: true, name: m.name, who: abilitiesWho(m),
-    rule: '', elements: [], deal: [], offer: [], take: 0, styles: [], fallback: { name: m.plainHit },
+    fallback: { ...(b.deal.styles.length ? { style: st?.name ?? b.deal.styles[0]!, weapon: st?.skin ?? '' } : {}), ...(b.type && b.deal.elements ? { element: typeLabel(b.type) } : {}), move: MOVES[b.move]?.name ?? b.move, mods: b.mods.map(modLabel), name: b.name },
   });
 }
 
@@ -383,12 +377,9 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       break;
     }
     case 'abilities': {
-      if (!req.plain) {
-        f('style', pickOne(out.style, req.styles));
-        if (req.elements.length) f('element', pickOne(out.element, req.elements)); // D-0562
-        f('weapon', nameOf(out.weapon, 32, 3));
-        f('move', pickOne(out.move, req.deal.map(d => d.name)));
-      }
+      if (req.styles.length) { f('style', pickOne(out.style, req.styles)); f('weapon', nameOf(out.weapon, 32, 3)); } // D-0631: none for an improvised attack
+      if (req.elements.length) f('element', pickOne(out.element, req.elements)); // D-0562
+      f('move', pickOne(out.move, req.deal.map(d => d.name)));
       if (req.take) {
         const mods = pickN(out.mods, req.offer, req.take);
         f('mods', mods && mods.filter(m => m.startsWith('to ')).length <= 1 ? mods : null); // D-0294: at most one conversion
@@ -523,8 +514,8 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   const bg = m.traits.find(t => t.kind === 'background');
   if (bg && typeof ok.background === 'string' && ok.background.toLowerCase() !== bg.name.toLowerCase()) bg.skin = ok.background;
   say(ev, `${m.name}${bg?.skin ? `, once a ${bg.skin.toLowerCase()}` : ''}: ${m.backstory}`);
-  if (open) for (const b of m.battle) abilitiesRequest(s, m, b); // D-0561 item 8: then the merc's fight call, now that its class and name stand
-  if (open && !m.battle.length) plainRequest(s, m);             // a merc with no combat skill names its plain hit
+  const b = attackOf(m); // D-0561 item 8: then the merc's fight call, now that its class and name stand (D-0631: an improvised attack's too)
+  if (open && b) abilitiesRequest(s, m, b);
 }
 
 /** D-0298 step 6 on the AI's picks: the old picks go, the new ones take the rolled stars (handed by a local rng, never s.rng). */
@@ -545,32 +536,28 @@ function repick(s: GameState, m: Merc, work: SkillName[], battle: BattleSkill[])
   m.battle = c.battle;
   m.traits = [...m.traits.filter(t => t.kind !== 'style'), ...c.styles];
   d.picked = { work: [...work], battle: [...battle] };
-  m.plainHit = m.battle.length ? '' : m.plainHit || MOVES.plain!.name;
+  const imp = improvisedAttack(s.seed, m); // D-0631: dealt again from the picked skills (hashed: the same deal while its class and star stand)
+  if (imp) m.improvised = imp; else delete m.improvised;
 }
 
 function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
   const m = anyUnit(s, req.ref);
   if (!m) return;
-  if (req.plain) { // the plain hit's name reads off the best skill; it lands whenever it comes
-    if (!m.battle.length && typeof ok.name === 'string') m.plainHit = ok.name;
-    say(ev, `${m.name}'s ${req.skill}: ${m.plainHit} (no combat skill).`);
-    return;
-  }
-  const b = m.battle.find(x => x.skill === req.skill), st = styleOf(m);
-  if (!b?.deal || !st) return;
+  const b = req.uses ? (m.battle.length ? undefined : m.improvised) : m.battle.find(x => x.skill === req.skill), st = req.uses ? undefined : styleOf(m);
+  if (!b?.deal || b.skill !== req.skill || (!st && !req.uses)) return;
   const open = picksOpen(s, m), deal = b.deal;
   const chosen = deal.moves.find(id => MOVES[id]?.name === ok.move);
   if (open && chosen) { b.move = chosen; b.name = MOVES[chosen]!.name; }
   if (open && ok.mods && !sameSet(ok.mods as string[], b.mods.map(modLabel))) b.mods = (ok.mods as string[]).map(l => deal.offer.find(o => modLabel(o) === l)!);
-  if (open && typeof ok.style === 'string' && deal.styles.includes(ok.style)) st.name = ok.style; // D-0584: the AI's pick replaces the style trait
+  if (open && st && typeof ok.style === 'string' && deal.styles.includes(ok.style)) st.name = ok.style; // D-0584: the AI's pick replaces the style trait
   // D-0562: a Magic merc's element: a style named for an element sets it, else the AI's element of the two dealt stands
   if (open && deal.elements) {
-    const byStyle = deal.elements.find(e => ELEMENT_STYLE[e as keyof typeof ELEMENT_STYLE] === st.name), byPick = deal.elements.find(e => typeLabel(e) === ok.element);
+    const byStyle = deal.elements.find(e => ELEMENT_STYLE[e as keyof typeof ELEMENT_STYLE] === st?.name), byPick = deal.elements.find(e => typeLabel(e) === ok.element);
     b.type = byStyle ?? byPick ?? b.type;
   }
-  if (typeof ok.weapon === 'string') st.skin = ok.weapon;
+  if (st && typeof ok.weapon === 'string') st.skin = ok.weapon;
   if (typeof ok.name === 'string' && chosen === b.move) b.name = ok.name; // the name fits the pick
-  say(ev, `${m.name}'s ${b.skill}: ${b.name} (${MOVES[b.move]?.name ?? b.move}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''}), ${st.name}${st.skin ? `: ${st.skin}` : ''}${b.type ? `, ${typeLabel(b.type)}` : ''}.`);
+  say(ev, `${m.name}'s ${b.skill}${req.uses ? ` (improvised, ${req.uses})` : ''}: ${b.name} (${MOVES[b.move]?.name ?? b.move}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''})${st ? `, ${st.name}${st.skin ? `: ${st.skin}` : ''}` : ''}${b.type ? `, ${typeLabel(b.type)}` : ''}.`);
 }
 
 /**
@@ -628,7 +615,7 @@ function alive(s: GameState, r: AiRequest): boolean {
     case 'quest': return s.phase === 'plan' && s.quest.board.some(q => q.id === r.ref);
     case 'run': return s.quest.run?.quest.id === r.ref && !s.quest.run.result;
     case 'recruit': return !!anyUnit(s, r.ref);
-    case 'abilities': { const u = anyUnit(s, r.ref); return r.plain ? !!u && !u.battle.length : !!u?.battle.some(b => b.skill === r.skill); }
+    case 'abilities': { const u = anyUnit(s, r.ref); return r.uses ? !!u && !u.battle.length && u.improvised?.skill === r.skill : !!u?.battle.some(b => b.skill === r.skill); }
     case 'material': return s.roster.materials.some(x => x.id === r.ref);
     case 'forge': return s.roster.relics.some(x => x.id === r.ref);
     case 'theme': return s.base.buildings[r.building]?.theme?.text === r.theme;

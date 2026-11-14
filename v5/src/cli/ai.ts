@@ -6,7 +6,7 @@ import { resolve } from 'node:path';
 import { aiRequests, newGame, step } from '../engine/index';
 import type { AiRequest, GameEvent, GameState, Lean } from '../engine/types';
 import { newMaterial, newMerc } from '../engine/roster';
-import { abilitiesRequest, forgeRequest, materialRequest, plainRequest, recruitRequest } from '../engine/text';
+import { abilitiesRequest, forgeRequest, materialRequest, recruitRequest } from '../engine/text';
 import { AI_MODES, promptFor, settle, type AiMode, type AiOptions } from '../ai/index';
 import { logToFile, nodeTransport, tailLog, V5_ROOT } from '../ai/node';
 import { logTotals, prettyJson } from '../ai/log';
@@ -44,8 +44,8 @@ export function printAiLog(flags: Record<string, string>): void {
   console.log(`=== ${t.calls} calls: ${t.ok} ok, ${t.partial} partial, ${t.fallback} fallback · ${t.tokensIn}/${t.tokensOut} tokens · $${t.usd.toFixed(4)} Luna, ${t.subscription} on the subscription`);
 }
 
-/** A sample's key: its kind, with a plain hit's call kept apart from a fighter's (D-0561 item 8). */
-export const sampleKey = (r: AiRequest): string => (r.kind === 'abilities' && r.plain ? 'abilities-plain' : r.kind === 'run' && r.after ? 'run-after' : r.kind);
+/** A sample's key: its kind, with the run's after-call kept apart. */
+export const sampleKey = (r: AiRequest): string => (r.kind === 'run' && r.after ? 'run-after' : r.kind);
 
 /** One request of every kind from a seeded game (the engine's own hooks on a scratch copy), for `prompts` and the tests. */
 export function sampleRequests(seed: number): AiRequest[] {
@@ -65,9 +65,6 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   x.ai.requests = [];
   recruitRequest(x, m, false); // the reveal's own hook (roster's reveal calls it the same way)
   if (m.battle[0]) abilitiesRequest(x, m, m.battle[0]);
-  const p = newMerc(x, { battle: 0 }); // D-0561 item 8: a merc with no combat skill names its plain hit
-  x.roster.met.push(p);
-  plainRequest(x, p);
   const mat = newMaterial(x, 2, 8, 'Unidentified material ★★: a bundle of oily hides', [
     { group: 'Element', name: 'Fire', star: 1.5, strength: 'guaranteed' }, { group: 'Trait', kind: 'Type', name: 'Tool', strength: 'probably' }, { group: 'Skill', name: 'Mining', strength: 'guaranteed' },
   ]);

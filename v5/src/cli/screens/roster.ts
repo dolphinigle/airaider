@@ -55,9 +55,9 @@ function moraleLines(s: GameState, m: Merc): string[] {
 function fighterLines(s: GameState, m: Merc): string[] {
   const f = fighterView(s, m), b = m.battle[0];
   return [
-    b ? `  Class: ${skillRow(m, b.skill)} · ${f.classRule}` : `  Class: no combat skill · ${f.classRule} (Lv ${r1(f.level)}, half strength)`,
+    b ? `  Class: ${skillRow(m, b.skill)} · ${f.classRule}` : `  Class: ${f.cls}, IMPROVISED (no combat skill): ${f.improvised} · ${f.classRule} · ${skillRow(m, f.skill as SkillName)}`,
     `  Move: ${f.moveName}${f.moveName !== MOVES[f.move]?.name ? ` (${MOVES[f.move]?.name})` : ''}: ${f.moveRule} · hits ${Math.round(f.hit)} ${f.type} every ${r1(f.cooldown)}s`,
-    ...(b ? [`  Mods: ${f.mods.join(', ') || 'none'} · Style: ${f.style}${f.weapon ? ` (${f.weapon})` : ''}`] : []),
+    `  Mods: ${f.mods.join(', ') || 'none'}${b ? ` · Style: ${f.style}${f.weapon ? ` (${f.weapon})` : ''}` : ''}`,
   ];
 }
 

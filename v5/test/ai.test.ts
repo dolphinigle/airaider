@@ -13,9 +13,9 @@ import { PROVIDERS, isProvider } from '../src/ai/providers';
 import type { AiPrompt, Transport } from '../src/ai/types';
 import { sampleKey, sampleRequests } from '../src/cli/ai';
 import { autoPick } from '../src/cli/policy';
-import { abilitiesRequest, checkReply, plainRequest } from '../src/engine/text';
+import { abilitiesRequest, checkReply } from '../src/engine/text';
 import { ELEMENT_STYLE, MOVES, typeLabel } from '../src/engine/data';
-import { newMerc, rollBattleSkill, styleOf, styleTrait } from '../src/engine/roster';
+import { bestSkill, newMerc, rollBattleSkill, styleOf, styleTrait } from '../src/engine/roster';
 import { seedRng } from '../src/engine/rng';
 
 type Sc = { type?: string; enum?: string[]; items?: Sc; maxItems?: number; properties?: Record<string, Sc> };
@@ -63,7 +63,7 @@ describe('requests and prompts (ui-ai.md)', () => {
   it('renders one prompt of each kind, short, with no number and a strict schema', () => {
     for (const seed of [1, 2, 3, 7]) {
       const reqs = sampleRequests(seed);
-      expect(new Set(reqs.map(sampleKey))).toEqual(new Set(['quest', 'run', 'run-after', 'recruit', 'abilities', 'abilities-plain', 'material', 'forge', 'theme', 'report']));
+      expect(new Set(reqs.map(sampleKey))).toEqual(new Set(['quest', 'run', 'run-after', 'recruit', 'abilities', 'material', 'forge', 'theme', 'report']));
       for (const r of reqs) {
         const p: AiPrompt = promptFor(r);
         expect(p.user.replace(/\b[nm]\d+\b/g, ''), `${r.kind} has a digit`).not.toMatch(/\d/); // node/speaker IDs (n1, m1…) are labels, not game numbers
@@ -219,19 +219,33 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     expect(land(out(other, typeLabel(e1))).type).toBe(e1);   // another style: the AI's element
     expect(land(out(other, 'Lightning-ish')).type).toBe(e0); // a refused element: the engine's pick stands
   });
-  it('D-0561 item 8: a merc with no combat skill gets one call: a name for its plain hit, from its best skill', () => {
+  it('D-0631: a merc with no combat skill gets the fighter\'s call for its improvised attack: the move, mods and name (no style or weapon), told the skill it uses', () => {
     const s = newGame({ seed: 5 });
-    const m = newMerc(s, { battle: 0 });
-    s.roster.mercs.push(m);
     s.ai.requests = [];
-    plainRequest(s, m);
-    const r = aiRequests(s)[0]!;
-    if (r.kind !== 'abilities' || !r.plain) throw new Error('no plain-hit request');
-    const p = promptFor(r);
-    expect(Object.keys((p.schema as Sc).properties!)).toEqual(['name']);
-    expect(p.user).toContain(`their ${r.skill} skill`);
-    const s2 = step(s, { t: 'aiText', id: r.id, out: { name: 'Pick Jab' } }).state;
-    expect(s2.roster.mercs.find(x => x.id === m.id)!.plainHit).toBe('Pick Jab');
+    let n = 0;
+    for (let i = 0; i < 30; i++) {
+      const m = newMerc(s, { battle: 0 }), b = m.improvised!;
+      s.roster.met.push(m);
+      abilitiesRequest(s, m, b);
+      const r = aiRequests(s).at(-1)!;
+      if (r.kind !== 'abilities') throw new Error('no fight request');
+      expect(r).toMatchObject({ skill: b.skill, uses: bestSkill(m), styles: [] });
+      const p = promptFor(r), keys = Object.keys((p.schema as Sc).properties!);
+      expect(keys).toEqual([...(r.elements.length ? ['element'] : []), 'move', ...(r.take ? ['mods'] : []), 'name']);
+      expect(p.user).toContain(`They fight as ${b.skill}`);
+      expect(p.user).toContain(`Untrained in fighting, they use their ${bestSkill(m)}`);
+      const move = b.deal!.moves.find(id => id !== b.move)!, mods = [...r.offer.filter(o => !o.startsWith('to '))].slice(0, r.take);
+      if (!r.take || mods.length < r.take || n++ > 3) continue;
+      const out = { ...(r.elements.length ? { element: r.elements.at(-1) } : {}), move: MOVES[move]!.name, mods, name: 'Pick Jab' };
+      expect(checkReply(r, out).bad).toEqual([]);
+      const s2 = step(s, { t: 'aiText', id: r.id, out }).state, m2 = s2.roster.met.find(x => x.id === m.id)!;
+      expect(m2.improvised).toMatchObject({ skill: b.skill, move, name: 'Pick Jab' });
+      expect(m2.improvised!.mods.map(x => x.mod)).toEqual(mods);
+      expect(m2.battle).toEqual([]);
+      expect(styleOf(m2)).toBeUndefined();
+      expect(s2.rng).toEqual(s.rng);
+    }
+    expect(n).toBeGreaterThan(0);
   });
 });
 const clone = <T>(x: T): T => JSON.parse(JSON.stringify(x)) as T;

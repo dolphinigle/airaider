@@ -11,7 +11,7 @@
 // best skill star, display and flavor only (D-0464 item 2): no rule reads it (unitStar).
 
 import { P, levelRow, workW } from '../params';
-import { chance, float, int, pick, shuffle, weighted, type RngState } from '../rng';
+import { chance, float, int, pick, seedRng, shuffle, weighted, type RngState } from '../rng';
 import {
   ABILITY_MODS, ALL_SKILLS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, FIGHT_STYLES, GENDERS, styleFits, GOODS, INJURIES, JOBS, LEDGER,
   ELEMENT_STYLE, MAGIC_OTHER_STYLES, MAGIC_TYPES, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, RACES, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
@@ -21,7 +21,7 @@ import {
 import type {
   AbilityMod, BattleSkillState, Choice, GameEvent, GameState, Lean, Merc, Relic, RosterCommand, RosterState, Ticket, TicketKind, Trait, Want, Ware, WorkLine, WornEffect,
 } from '../types';
-import { allUnits, clamp, err, findUnit, idNum, newId, round1, signedTenths, tally, tenths } from '../util';
+import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenths, tally, tenths } from '../util';
 import { applyForgeCommand, drawKind, forgeChoices, forgeOpen, materialSummary, newMaterial, qualityText, traitSell, traitText } from './forge';
 import { backstoryLine, fallbackName, materialRequest, recruitRequest, starText, styleDeal, ticketLine } from '../text';
 import { dealMaterialLeans, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketShown, ticketValue, unitTicketStar, unknownValue } from './tickets';
@@ -343,6 +343,23 @@ export function rollCombat(r: RngState, skills: Merc['skills'], order: readonly 
   const two = !second ? undefined : kept && !deal.includes(kept.name) ? { kind: 'style' as const, name: kept.name, skill: second } : secondStyle(r, second, race, background, deal);
   return { battle: [b], styles: two ? [first, two] : [first] };
 }
+/**
+ * D-0631: the class an improvised attack fights as: the combat class whose attribute (SKILL_ATTR, D-0325, D-0332) the skill it
+ * uses pairs with: STR Melee, DEX Ranged, INT Magic, CHA Spirit; CON, which no class pairs with, Melee (Claude's call).
+ */
+export const improvisedClass = (skill: SkillName): BattleSkill => BATTLE_SKILLS.find(b => SKILL_ATTR[b] === SKILL_ATTR[skill]) ?? 'Melee';
+/**
+ * D-0631: a merc with no combat skill's attack, dealt the way a fighter's is (rollBattleSkill: three moves of the class's pool,
+ * mods by the star of the skill it uses, two elements for Magic) from its best skill's class, on a local rng (the game's seed and
+ * the merc's id: never s.rng); no style (its art and look stay its work skill's). Absent on a fighter.
+ */
+export function improvisedAttack(seed: number, m: Pick<Merc, 'id' | 'skills' | 'battle'>): BattleSkillState | undefined {
+  if (m.battle.length) return undefined;
+  const sk = bestSkill(m), b = rollBattleSkill(seedRng(hash(`${seed}:${m.id}:improvised`)), improvisedClass(sk), m.skills[sk]?.star ?? 1);
+  return { ...b, deal: { ...b.deal!, styles: [] } };
+}
+/** D-0631: the attack a merc fights with: its combat skill's, else its improvised one. */
+export const attackOf = (m: Pick<Merc, 'battle' | 'improvised'>): BattleSkillState | undefined => m.battle[0] ?? m.improvised;
 /** A merc's fighting style in words, "Polearm (halberd)" ('' without one). */
 export const styleText = (m: Pick<Merc, 'traits'>): string => { const t = styleOf(m); return t ? `${t.name}${t.skin ? ` (${t.skin})` : ''}` : ''; };
 
@@ -501,7 +518,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
 
   const m: Merc = {
     id, name: fallbackName(s, id), thrall: !!opts.thrall, ...(opts.captive ? { captive: true } : {}), level: opts.level ?? 1, xp: 0, hp: 0, attrs, skills,
-    battle: battleStates, plainHit: battleStates.length ? '' : MOVES.plain!.name, traits: [...traits, ...combat.styles], injuries: [],
+    battle: battleStates, traits: [...traits, ...combat.styles], injuries: [],
     morale: 0, needs: {}, moraleLevel: 1, wants, roomAsk, equipAsk, persona: '', backstory: backstoryLine(s, id, background, race, held),
     joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
     // the result never claims a skill the unit lacks (a third battle lean on an old ticket finds no slot: no)
@@ -513,6 +530,8 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
       styles: [wants[0]!.value, ...styleDeal(`${s.seed}:${id}`, race, wants[0]!.value)], picked: { work: work.slice(wild ? 1 : 0), battle: [...picked] },
     },
   };
+  const imp = improvisedAttack(s.seed, m); // D-0631: no combat skill: an improvised attack (hashed, no s.rng draw)
+  if (imp) m.improvised = imp;
   // D-0619: the Persona with the AI off (and when the reply's is rejected): the first dealt archetype, hashed (no s.rng draw)
   const arch = unitArchetypes(s.seed, m)[0];
   if (arch) { m.persona = fallbackPersona([arch]); m.archetypes = [arch.name]; }
@@ -820,9 +839,11 @@ export function artKey(m: Pick<Merc, 'skills' | 'traits'> & { battle?: Merc['bat
 
 // ------------------------------------------------------------ short text summaries (labels and event lines)
 
-/** A unit's attack in words: "Bone Splitter (Melee, Cleaving Strike)", or its plain hit "Pick Jab (no combat skill, Mining)". */
-export const abilityText = (m: Merc): string =>
-  m.battle[0] ? `${m.battle[0].name} (${m.battle[0].skill}, ${MOVES[m.battle[0].move]?.name ?? m.battle[0].move})` : `${m.plainHit || MOVES.plain!.name} (no combat skill, ${bestSkill(m)})`;
+/** A unit's attack in words: "Bone Splitter (Melee, Cleaving Strike)"; D-0631: an improvised one "Pick Jab (Melee, Cleaving Strike; improvised, Mining, −50%)". */
+export function abilityText(m: Merc): string {
+  const b = attackOf(m);
+  return !b ? 'no attack' : `${b.name} (${b.skill}, ${MOVES[b.move]?.name ?? b.move}${m.battle.length ? '' : `; improvised, ${bestSkill(m)}, −${Math.round((1 - P.fight.improvised) * 100)}%`})`;
+}
 /** A unit's attributes in words: D-0325, an attribute scales every skill it pairs with (±5% a point from 10, D-0346), so the keep /
  * hire choice shows them (E-0039 playtest r5); D-0457: one decimal. */
 export const attrsText = (m: Merc): string => ATTRS.map(a => `${a} ${tenths(attrTenths(m, a))}`).join(' ');

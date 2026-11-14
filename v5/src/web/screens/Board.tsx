@@ -8,7 +8,7 @@ import type { Choice, Drop, GameState, Merc, Quest, QuestNode } from '../../engi
 import { JOBS } from '../../engine/data';
 import {
   NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, loansOf, matchups, maxHp, nextSquadStep, power, questGold,
-  placeBonus, placeRule, shownSquad, targetingOpen, ticketShown, worldView,
+  attackOf, placeBonus, placeRule, shownSquad, targetingOpen, ticketShown, worldView,
 } from '../../engine/index';
 import { FAMILY_ICON, KIND_ICON, SKILL_ICON, byId, findChoice, foeImg, goodIcon, pct } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -225,7 +225,7 @@ function SquadBar({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; se
               </Slot>
                 : <Slot state="empty" size="sm" tip={['Empty', 'press a merc in the grid']} testid="squad-slot" />}
               {m && place ? <span className="qb-place" data-testid="squad-place"><Chip size="sm" icon="⚔" delta={place}
-                tip={['Place', `${place > 0 ? '+' : '−'}${Math.abs(place)}% damage ${i === 0 ? 'at the front' : 'behind'}`, `${m.battle[0]!.skill}: ${placeRule(m.battle[0]!.skill)}`]} /></span> : null}
+                tip={['Place', `${place > 0 ? '+' : '−'}${Math.abs(place)}% damage ${i === 0 ? 'at the front' : 'behind'}`, `${attackOf(m)!.skill}: ${placeRule(attackOf(m)!.skill)}`]} /></span> : null}
               {up && <button type="button" className="qb-up" data-testid="squad-up" onClick={() => send(up)} {...tip(['Forward', up.label], { named: true })}>↑</button>}
             </span>
           );
