@@ -497,13 +497,16 @@ export const P = {
     // both. Each normal fight takes budget ÷ (normal fights + bossShare), the boss fight bossShare of that (fight/index.ts fightShare).
     // Replaces difficultyThreat (easy 1, medium 0.97, hard 0.92 a fight, with 2 / 3 / 4 fights and the boss fight's HP × 1.4: about
     // 2.4 / 3.3 / 4.0 plain fights of HP a quest). E-0216: fitted to the odds the game had (see there)
+    // at the card's own level (easy a level under the world, hard one over): about 2.25 / 2.4 / 3.0 at the world level, 1 / 1.07 / 1.33 of easy's
     enemyBudget: { easy: 2.7, medium: 2.4, hard: 2.5 } as Record<string, number>,
     bossShare: 1.2,          // D-0604: the boss fight's share of the budget against a normal fight's 1 (was P.fight.bossFightHp 1.4, HP only, the coordinator's ruling on E-0207 for a longer boss fight)
     // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
     // would send): squad 1 read easy 96 / medium 91 / hard 88%, squad 2 96 / 75 / 65, squad 3 88 / 59 / 54 (the founder alone out-fights the table)
     // E-0207 follow-up (D-0556): squad 1 1.4 -> 1: the founder now has one attack (was two abilities on two 4★ skills), so a solo fight ran
     // 1.4x long: week-1 solo quests reached the clock in 6 to 53% of fights by move (Guarded Strike 38-53%), at 1 in 2 to 29%
-    sizeThreat: [1, 1.12, 1] as number[],
+    // E-0216 (D-0604): squad 2 1.12 -> 1.06: with fewer, stronger fights a squad of two (weeks 5 to 30) cannot spread a fight's
+    // damage, so at 1.12 its shown medium / hard odds fell to 62 / 26% in weeks 1-20 (main 75 / 35%); at 1.06 73 / 35%
+    sizeThreat: [1, 1.06, 1] as number[],
     drops: { easy: 1, medium: 2, hard: 3 } as Record<string, number>, // balance.md
     goodsDropShare: 0.25,    // balance.md: a quarter of the drops are goods bundles
     goldDropShare: 0.3,      // D-0426 item 4 (Claude's reading: "quest drops are mostly gold and goods"): a plain drop slot pays its share as gold this often (it stays in the budget's gold), so Unknowns are 45% of the slots (were 75%)

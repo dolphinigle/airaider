@@ -79,6 +79,9 @@ describe('the board (quests.md "The board")', () => {
   });
 });
 
+/** D-0604: the foe HP a whole quest holds, mods and events left out (its enemy budget at its card's level). */
+const questFoeHp = (q: Quest): number => { const x = { ...q, mods: [], foeMult: 1, foeExtra: 0 }; return x.nodes.reduce((a, n, i) => a + (n.kind === 'fight' ? makeFoes(x, i).reduce((b, f) => b + f.hp, 0) : 0), 0); };
+
 describe('the quest card (quests.md "The quest card")', () => {
   it('3 + 6. every card holds its full data with the AI off, a line of fights and checks ending in the boss, no other node', () => {
     for (let seed = 1; seed <= 30; seed++) {
@@ -113,8 +116,7 @@ describe('the quest card (quests.md "The quest card")', () => {
     const easy = qs.find(q => q.difficulty === 'easy')!, hard = qs.find(q => q.difficulty === 'hard')!;
     expect(fights(hard).length).toBeLessThan(fights(easy).length);
     expect(fights(hard).length).toBeGreaterThanOrEqual(2); // the retreat between fights stays
-    expect(P.quest.enemyBudget.hard!).toBeGreaterThan(P.quest.enemyBudget.medium!);
-    expect(P.quest.enemyBudget.medium!).toBeGreaterThan(P.quest.enemyBudget.easy!);
+    expect(questFoeHp(hard)).toBeGreaterThan(questFoeHp(easy)); // the whole quest holds more foe (the card's level in: easy sits a level under, hard one over)
     for (const q of [easy, hard]) { // the fights' shares sum to the budget; each fight's foe HP and damage scale with its share
       const fs = fights(q);
       expect(fs.reduce((a, n) => a + fightShare(q, n.kind === 'fight' && n.boss), 0)).toBeCloseTo(P.quest.enemyBudget[q.difficulty]!, 9);
@@ -164,8 +166,8 @@ describe('the value budget (quests.md "The value budget")', () => {
       const fights = (q: Quest) => q.nodes.filter(n => n.kind === 'fight').length;
       expect(fights(h!)).toBeLessThanOrEqual(fights(m!)); // D-0604: harder quests have fewer fights; their difficulty is the enemy budget
       expect(fights(m!)).toBeLessThan(fights(e!));
-      expect(P.quest.enemyBudget[e!.difficulty]!).toBeLessThan(P.quest.enemyBudget[m!.difficulty]!);
-      expect(P.quest.enemyBudget[m!.difficulty]!).toBeLessThan(P.quest.enemyBudget[h!.difficulty]!);
+      expect(questFoeHp(e!)).toBeLessThan(questFoeHp(m!)); // the whole quest's foe HP, its card level in (D-0604)
+      expect(questFoeHp(m!)).toBeLessThan(questFoeHp(h!));
     }
   });
 });

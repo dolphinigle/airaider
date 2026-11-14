@@ -48,10 +48,42 @@ Rounds (`games.ts` seeds 1-4 x 60; won % of taken; fight s mean; board = the sho
 
 The runs at 2.4 to 2.6 on hard sit inside one another's noise (hard won 87 to 93%, the hard board 42 to 61% in weeks 41-60, and 2.5 read harder than 2.6): a 4 x 60 games.ts run does not separate steps of 0.1. Easy fights are not trivial: easy normal fights 10.5 to 13.2 s (no Spirit 9.9 to 11.9 s), well over the 4 s floor. No fight row reached the clock in more than 4% (no Spirit: 0 to 4%, hard boss fights the 4%).
 
-**Stopped 2026-11-14 ~17:10: the machine's root volume is full** (0 MB free; `/tmp/jest_rs` holds 51 GB, not this project's), so the run at 2.4 / 2.45 failed and no tool output can be read. WIP defaults left at bossShare 1.2, easy 2.7, medium 2.4, hard 2.45 (unconfirmed). Part 2 (D-0606) not built; the quick bench for Part 1 not run.
+The run was stopped at about 17:10 by a full root volume (another session's scratch), then resumed. The coordinator's rulings on resuming: lengths stand (the designer: "yes two fights or three max is fine"); hard 2.5 and stop fitting it on `games.ts`; bossShare 1.2 on HP and damage stands; easy 2.7 and medium 2.4 stand unless the bench shows a line clearly off; deaths at 0 is an accepted miss if the bench confirms it. Main was merged in (the key events: two free recruits the week after the Inn first stands; UI and dialogue work) and this record renumbered E-0215 → E-0216 (main's E-0215 is the greeting samples).
 
 With the boss share on HP and damage, 1.4 made the boss fight the quest (medium and hard boss fights won 75 to 90%) and the auto-player took the easy card 54 to 68% of weeks. At 1.2 the boss fight's strength (HP × damage, 1.44 a normal fight's) is near main's (1.4: HP 1.4, damage 1).
 
+
+**The fresh baseline on the merged main** (`bdc6729b`, raw `raw/base2-bench.txt`, `raw/base2-games.txt`): `games.ts` seeds 1-4 x 60: won easy 92% of 38, medium 90% of 120, hard 93% of 81; normal fights 14.3 s, boss 21.1 s, the clock 2% / 3%; shown odds (games.ts) weeks 1-20 easy / medium / hard 90 / 75 / 35%, weeks 21-40 96 / 88 / 57%, weeks 41-60 90 / 68 / 20%; deaths 2.1 per 100 weeks. The quick bench still stalls seed 1 on Prestige (rungs 11 and 31 at 60, 34 at 120; below).
+
+**Part 1 on the merged tree at 2.7 / 2.4 / 2.5, bossShare 1.2** (`raw/p1-games.txt`, `raw/p1-bench.txt`): the won rates hold (95 / 95 / 88%) and the shown odds over all weeks match main (91 / 74 / 36% against 92 / 77 / 37%), but their shape moved: weeks 1-20 87 / 62 / 26%, weeks 21-40 92 / 70 / 30%, weeks 41-60 95 / 91 / 52%. With fewer and stronger fights the small early squads lose (a squad of two cannot spread a strong fight's damage) and the late squads of three win more. The bench agreed (board medium odds weeks 11-25 46% against main's 71%; quest gold weeks 1-30 194 a week against 302).
+
+**One more number: `sizeThreat` for a squad of two 1.12 → 1.06** (the BT-003 per-member step for small squads, set when quests had 3 and 4 fights). `games.ts` (raw `p1-games-size2-1*.txt`):
+
+| squad-2 sizeThreat | won e / m / h (taken) | normal / boss s | shown odds wk 1-20 | wk 21-40 | wk 41-60 | all |
+|---|---|---|---|---|---|---|
+| main | 92 / 90 / 93% (38 / 120 / 81) | 14.3 / 21.1 | 90 / 75 / 35 | 96 / 88 / 57 | 90 / 68 / 20 | 92 / 77 / 37 |
+| 1.12 | 95 / 95 / 88% (63 / 110 / 66) | 12.9 / 18.0 | 87 / 62 / 26 | 92 / 70 / 30 | 95 / 91 / 52 | 91 / 74 / 36 |
+| 1.06 (chosen) | 100 / 93 / 86% (26 / 130 / 84) | 14.0 / 19.2 | 92 / 73 / 35 | 94 / 74 / 42 | 96 / 91 / 49 | 94 / 79 / 42 |
+| 1.0 | 100 / 94 / 90% (30 / 109 / 100) | 12.9 / 18.0 | 96 / 84 / 46 | 95 / 88 / 55 | 89 / 80 / 49 | 93 / 84 / 50 |
+
+At 1.06 the take mix and the early odds are main's; weeks 21-40 stay harder and weeks 41-60 easier than main (whose late medium and hard cards, 68 / 20%, are the low ones). Fight time at 1.06: normal 14.0 s, boss 19.2 s; no fight row at the clock over 2% (no Spirit 0 to 2%); easy normal fights 11.4 s. The auto-player fields fewer Spirits than on main (healed ÷ taken 11 to 17% against 22 to 27%): with two or three fights a quest a healer has less to give back.
+
+**The quick bench, Part 1 final** (raw `raw/p1b-bench.txt`; main = `raw/base2-bench.txt`; E-0207's healthy rows for the ladder):
+
+| | main bdc6729b | Part 1 final | E-0207 merged and tuned |
+|---|---|---|---|
+| first rung (seeds 1, 2) | wk 3, wk 2 | wk 3, wk 2 | wk 2, wk 3 |
+| rungs at 60 (2 x 60) / at 120 (1 x 120) | 11, 31 / 34 | 30, 28 / 43 | 29, 28 / 40 |
+| Prestige-walled share of blocked weeks (2 x 60 / 1 x 120) | 90%, 20% / 69% | 12%, 26% / 7% | |
+| quest gold a week wk 1-30 / 31-60 (2 x 60) | 302 / 563 | 329 / 720 | 284 / 791 |
+| quest gold a week wk 31-60 / 91-120 (1 x 120) | 166 / 962 | 863 / 1374 | 844 / 885 |
+| won easy / medium / hard (2 x 60) | 100 / 85 / 93% (11 / 54 / 55) | 100 / 95 / 90% (12 / 59 / 49) | |
+| won easy / medium / hard (1 x 120) | 100 / 92 / 93% (14 / 48 / 58) | 100 / 100 / 91% (7 / 32 / 81) | |
+| board odds wk 41-80, 2 x 60 (e / m / h) | 86 / 56 / 17% | 96 / 93 / 53% | 94 / 88 / 57% |
+| deaths (2 x 60 / 1 x 120) | 2 / 4 | 0 / 0 | |
+| stalls; pass lines | longest 1; 4 lines fail (seed 1) | longest 0; all pass | longest 1; all pass |
+
+Part 1's game path happens to miss seed 1's Prestige stall (its first quests differ), so the ladder reads near E-0207's healthy pace; the stall's cause is an auto-player habit (Part 2 below). Deaths 0 on the bench and in `games.ts`: an accepted miss (fewer fights, less attrition; the lever is hard's budget), the coordinator's ruling.
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
