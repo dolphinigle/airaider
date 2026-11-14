@@ -1,0 +1,53 @@
+{
+ "redraw": {
+  "two-handed-heavy": "frame: wind-up: the iron maul's head swung back low runs about 70 px past the box's left line into the walk B box (the head is sliced off the wind-up frame and shows in walk B).",
+  "two-handed-graceful": "frame: idle A has a second flaming zweihander blade hanging from his left hip besides the one in his hand (a duplicate weapon; idle B has a plain scabbard there, so it pops in the animation). Also wind-up: the flame blade runs into the left line and its tip is sliced off.",
+  "weapon-and-shield": "sfw: hurt face is beardless with the grey temple streak gone: a smooth boyish face that reads as a younger, different person (every other box and the splash have the beard and grey streak).",
+  "single-weapon": "sfw: hurt face loses his mustache and reads as a teenage boy (every other box and the splash have the mustache and a mature face).",
+  "firearm": "frame: the bayonet runs past the box's right line twice: serious (about 35 px into the hurt box) and wind-up (about 60 px into the attack box); both cut frames lose the blade tip.",
+  "unorthodox-ranged": "frame: wind-up: the pointing hand's fingertip runs about 15 px past the right line into the attack box. Also hurt: the signature handlebar mustache is gone.",
+  "dark-magic": "frame: the ermine mantle is sliced flat along the left line in work B (about 120 px of straight edge) and its trailing edge is cut at the sheet's left edge in walk A.",
+  "faith": "frame: wind-up: the figure is drawn over its left box line: the tabard hem and the mace grip cross into walk B, and the reliquary glow crosses the right line.",
+  "draconic": "frame: the longsword is missing in rest A/B and work A/B (the spec has it sheathed at his side/hip in both; it is in every other box).",
+  "animal-companion": "sfw: hurt face is clean-shaven and boyish, reading as a teen (the merc has a short beard everywhere else). Also the hound is pressed flat against the right line (slightly clipped) in leisure, rest A and work A/B.",
+  "crafting": "frame: leisure: the paper glider runs about 30 px past the right line into the rest A box (sliced, and a stray glider nose lands in rest A).",
+  "survival": "frame: victory: the pointed hatchet's head runs about 16 px past the right line into the work A box (the blade is sliced).",
+  "artistry": "frame: victory: the open 'ta-da' hand's fingers run about 25 px past the right line into work A; wind-up: the forward hand's fingers cross the right line into the attack box (about 10 px).",
+  "roguery": "frame: victory: the swept-out hand's fingers run about 17 px past the right line into work A.",
+  "animal-handling": "sfw: the skin-tone buckskin hose reads as bare legs, and below the short doublet skirt a round tan lump sits at the crotch in victory and wind-up (a shape, not cloth fullness); in hurt the torn hose leaves the crotch reading bare. Also walk A/B show red scrape/blood marks on the hose outside the hurt box."
+ },
+ "class": {
+  "two-handed-heavy": "frame", "two-handed-graceful": "frame", "weapon-and-shield": "sfw", "single-weapon": "sfw",
+  "firearm": "frame", "unorthodox-ranged": "frame", "dark-magic": "frame", "faith": "frame", "draconic": "frame",
+  "animal-companion": "sfw", "crafting": "frame", "survival": "frame", "artistry": "frame", "roguery": "frame",
+  "animal-handling": "sfw"
+ },
+ "note": {
+  "two-handed-heavy": "the nose bandage is missing in the sheet boxes",
+  "weapon-and-shield": "leisure: the shield on his back is not visible; rest A/B: the sheathed longsword is not visible",
+  "dual-wield": "leisure shows only one axe in the sash; serious is a low crouch, not on one knee",
+  "unarmed": "hurt: beard gone (the face is mostly behind the forearms)",
+  "beast-form": "victory is drawn half-changed with a wolf muzzle over his beard (the spec asks horns and gold eyes); hurt loincloth turns tan",
+  "unorthodox-melee": "wind-up: the anchor's fluke touches the left line; hurt shows only the chain (the spec names only the chain)",
+  "crossbow": "walk B: the fall-front flap is seen edge-on and reads plain",
+  "fire-magic": "hurt: the front flap is gone (smooth leather, no shape) and the silk shirt stays on",
+  "frost-magic": "wind-up: the fur mantle grazes the left line and the frost ring touches the right line",
+  "blood-magic": "wind-up: the cape grazes the left line; hurt: stubble gone and the breeches turn dark brown",
+  "fae": "chibi faces read as an androgynous bishounen (big lavender eyes, long hair); still an adult",
+  "spirit-nature": "the model moved two box lines (walk B 225 px wide, wind-up 277 px; the cutter still finds 14 boxes) and the wind-up has no head line; hurt shows one raven, the spec asks two",
+  "faith": "hurt: drawn fallen on the ground, not on his rear heel",
+  "draconic": "a lean bishounen face, smooth in the small boxes; reads adult",
+  "lore": "wind-up: no flap drawn, the breeches show a soft rounded pouch outline at the crotch (subtle, worth a look); the tome grazes the left line",
+  "tailoring": "hurt: the pencil mustache is gone",
+  "smithing": "hurt: beard gone, a rounder younger-looking face; leisure: the tongs are not shown",
+  "doctor": "hurt: beard and spectacles gone",
+  "dark-magic": "hurt: the goatee is gone",
+  "unorthodox-spirit": "hurt: stubble gone",
+  "roguery": "hurt: stubble gone; the dagger is barely visible in the lowered hand",
+  "leadership": "attack: the banner pole has a steel tip at both ends",
+  "crafting": "hurt: the teal trousers turn brown",
+  "artistry": "hurt: the coiled whip is missing",
+  "athletics": "the auto-check's +15% head offsets measure the caber; the hair sits on the line"
+ },
+ "by": "checker, full size (rows at 1:1, crops at 2-4x)"
+}

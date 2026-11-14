@@ -1,0 +1,39 @@
+{
+  "redraw": {
+    "two-handed-heavy": "Victory box: the warhammer is held out to the right, and its iron head runs about 45 px past the box's right line into the work A box (x~743-810). When the box is sliced, more than half the hammer head is cut off. The other 13 boxes are fine.",
+    "two-handed-graceful": "Walk B: a detached black curved piece (a tail end or scabbard, attached to nothing) floats at knee height by the box's right line (x~450-505, y~910-950). As a stray fragment in a looping walk frame it will flicker. The rest is fine (hurt: torn jinbaori, snare work, the slash attack inside the box).",
+    "single-weapon": "Hurt box: he holds two rapiers, one thin blade raised upright in his right paw to parry and a cup-hilt rapier pointing down in his left. The spec has one rapier, so this is a duplicate weapon. The other boxes are fine.",
+    "natural-weapons": "Leisure (the cat stretch): the red breechclout and rope belt are gone. Rump up and seen from the side, he reads as a naked feral jaguar, which is a clothes change outside the hurt box. Rest A/B are curled into a ball with the cloth hidden under the tail; that reads all right. The other boxes are fine.",
+    "athletics": "Two defects. Serious (sprinter's crouch): besides the real tail arcing up over his back, a second spotted tail stub with a pink smear sits behind his rear boot, detached from the body. Wind-up: the splitting axe drawn back behind him crosses the box's left line, with about half the axe head in the walk B box (x~480-540, y~920-1000), so the head is cut when sliced.",
+    "cooking": "Walk B: the right trouser knee is torn open to the fur and the apron is cut short. That is hurt-box damage in a walk frame, so the walk A/B pair flickers between whole and torn clothes. The rest is fine.",
+    "smithing": "Wind-up: the tongs with the glowing heart-shaped horseshoe are held forward past the box's right line, with about 40 px of the heart in the attack box (x~760-810, y~795-870). The signature horseshoe gets cut when sliced. The other boxes are fine (hurt keeps the loin wrap knotted).",
+    "firearm": "Hurt box: the brass hand cannon is missing. The spec has it clutched to his chest, but he clutches his chest with two empty paws. Every other box has the cannon.",
+    "unorthodox-ranged": "Idle A shows two blowpipes, one held upright in his paw like a staff and a second slung on his back. Idle B has only the slung one and his paw on his hip, so the idle pair doesn't animate as one stance. The splash has no back blowpipe."
+  },
+  "note": {
+    "polearm": "The halberd's spear tip touches the top line in most standing boxes (idle, leisure, serious, hurt, victory, work, walk) but isn't cut. In the wind-up, the halberd's blade tip pokes about 20 px past the left line. The '07' on the breastplate is the specced regiment number, not a stray mark.",
+    "two-handed-heavy": "Idle A: the hammer head touches the left line. The attack's dust burst reaches the sheet's right edge.",
+    "two-handed-graceful": "Serious: the nodachi blade touches the left line.",
+    "single-weapon": "Wind-up and idle: the rapier tips touch the box lines.",
+    "bow": "The long striped tail wraps behind his legs and shows on both sides of the body in most boxes. It reads as one tail but could be taken for two. In the wind-up and attack, the bow's upper tip touches the top line.",
+    "crossbow": "Victory is a fist raised at the chest with the crossbow leaning on the pavise, not held upright with a nod. In work B, the pointing finger touches the sheet's right edge.",
+    "throwing": "Serious: the knife blade runs about 25 px past the right line. Leisure: he holds a bowl as well as the fishing rod (two objects). The waders read as baggy trousers, same as the splash.",
+    "unorthodox-ranged": "In serious, leisure and victory the blowpipe is slung on his back rather than planted or leaning upright beside him. In victory it isn't visible at all.",
+    "unorthodox-melee": "The wooden clogs are drawn as brown leather shoes.",
+    "fire-magic": "Attack: his own striped arm stretches to about twice its length into the giant flaming fist. The spec asks for a fist of fire launched from his knuckles. It reads as a stylised rubber-arm punch, and the designer may want it redrawn. Victory: the tome is barely visible under the folded arms.",
+    "lightning-magic": "The attack bolt runs to the sheet's edge.",
+    "dark-magic": "Victory: some of the flung coins cross the right line.",
+    "holy": "Victory: the sun head's spikes touch the left line.",
+    "spirit-nature": "Tail tips touch the left lines (serious, hurt, walk A, wind-up).",
+    "animal-companion": "Walk A/B have no tiger. The spec says it is at his side 'in every battle pose', but the walk line doesn't place it. Rest A has a small magenta bleed patch on his belly, and the idle tail tip is tinted pink. The coat has snow-leopard rosettes, as on the splash.",
+    "nature": "Rest A/B: he sits facing forward with his paws on his knees, not with his legs folded to one side and one paw on the ground.",
+    "athletics": "Victory: the raised axe head touches the top line.",
+    "mining": "Work A: the raised pick tip touches the top line.",
+    "crafting": "The hand drill is a modern cordless power drill in every box, same as the splash.",
+    "artistry": "Serious: the fiddle-bow tip runs about 20 px past the right line. Hurt: the black knee boots turn brown.",
+    "leadership": "Rest A/B: one leg's steel greave becomes a lumpy brown boot. Tail tips touch the sheet's left edge in idle and serious.",
+    "lore": "Leisure: the laid-down tome touches the left line.",
+    "animal-handling": "Attack: the 'long whip crack' reads as a short stiff stick with a crack burst.",
+    "_all": "Every sheet redraws the cyan grid off the template. Row lines land anywhere from y329 to y347 and y658 to y687, and the yellow head lines move by up to about 20 px. Slicing has to find the drawn lines, not use the template's coordinates. The bulge and front flaps read fine at sheet size in all 42 sheets, and every hurt box keeps the crotch covered."
+  }
+}
