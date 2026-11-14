@@ -19,7 +19,7 @@ import { buildingOutput, freeRooms, goodValue, needServing, ownGoods } from '../
 import { drawKind, innFloorStar, newTicket, pushFind, rareTicket, ticketShown } from '../roster';
 import { tally } from '../util';
 import { isHalt } from '../calendar';
-import { EVENTS, EVENT_BY_ID, type EventDef, type EventKey } from './data';
+import { EVENTS, EVENT_BY_ID, KEY_EVENTS, type EventDef, type EventKey } from './data';
 
 const staffed = (s: GameState, building: string): boolean => (s.base.output[building] ?? 0) > 0;
 
@@ -88,7 +88,7 @@ export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | un
   };
   const give = (n: number): string[] => Array.from({ length: n }, () => free(newTicket(s, 'recruit', innFloorStar(s), 1, 'inn')));
   switch (e.kind) {
-    case 'freeRecruit': return `Free recruit: ${give(1)[0]} (see Unknowns).`;
+    case 'freeRecruit': { const n = d.times ?? 1, got = give(n); return n === 1 ? `Free recruit: ${got[0]} (see Unknowns).` : `${n} free recruits: ${got.join('; ')} (see Unknowns).`; }
     case 'caravan': return `${E.caravanTickets} recruit Stranger${E.caravanTickets === 1 ? '' : 's'} on top of the Inn's: ${give(E.caravanTickets).join('; ')} (see Unknowns).`;
     case 'freeUnknown': return `Free Unknown: ${free(newTicket(s, drawKind(s), innFloorStar(s), median(s.roster.mercs.map(m => m.level)), 'market'))} (see Unknowns).`;
     case 'freeGoods': {
@@ -109,7 +109,9 @@ export function drawEvents(s: GameState, ev: GameEvent[]): void {
   s.events ??= { active: [], past: [] };
   s.events.past = s.events.past.filter(p => w - p.week < E.keepWeeks);
   s.events.active = [];
-  const picks: EventDef[] = [], taken = new Set<string>();
+  // D-0603: the key events due this week (the milestone reached last week or before, not yet fired): their targets are taken first
+  const done = (s.events.keysDone ??= []), keys = KEY_EVENTS.filter(k => !done.includes(k.id) && !!s.base.buildings[k.milestone.built]);
+  const picks: EventDef[] = [], taken = new Set<string>(keys.map(k => k.target));
   const add = (d: EventDef | null): void => { if (d) { picks.push(d); taken.add(d.target); } };
   if (w === E.firstGoodWeek) add(pickEvent(s, true, taken, false));
   else if (w === E.firstBadWeek) add(pickEvent(s, false, taken, false));
@@ -125,6 +127,15 @@ export function drawEvents(s: GameState, ev: GameEvent[]): void {
     s.events.active.push({ id: d.id, week: w, ...(note ? { note } : {}) });
     s.events.past.push({ week: w, id: d.id, target: d.target, good: d.good });
     ev.push({ t: 'event', event: d.id, text: `${d.good ? 'Good' : 'Bad'} news, ${d.title}: ${d.flavor}${note ? ` ${note}` : ''}` });
+    for (const t of found) pushFind(ev, 'drop', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}; see Unknowns).`);
+  }
+  // D-0603: each due key event, on top of the draw: in force this week like a dealt one (banner, report, text UI), remembered as done;
+  // not in `past` (the draw's spacing and cooldowns count only its own events)
+  for (const d of keys) {
+    const found: Ticket[] = [], note = dealNow(s, d, found);
+    s.events.active.push({ id: d.id, week: w, ...(note ? { note } : {}) });
+    done.push(d.id);
+    ev.push({ t: 'event', event: d.id, text: `Good news, ${d.title}: ${d.flavor}${note ? ` ${note}` : ''}` });
     for (const t of found) pushFind(ev, 'drop', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}; see Unknowns).`);
   }
 }

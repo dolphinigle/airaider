@@ -2,7 +2,8 @@
 // nothing, ui-language.md section 3), the Library guide and the week's event banner.
 import { useEffect, useRef, useState } from 'react';
 import type { ScreenProps } from './props';
-import { eventBanner, type EventBanner } from '../../engine/index';
+import { KEY_EVENTS, eventBanner, type EventBanner } from '../../engine/index';
+import { RewardPopup } from '../RewardPopup';
 import type { Choice, GameState } from '../../engine/types';
 import { ChoiceBtn } from '../ui';
 import { Chip, Modal, tip } from '../kit';
@@ -24,6 +25,7 @@ export function LibraryGuide({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'se
 const EVENT_ICON: Record<string, string> = {
   'danger.moon': '🌕', 'danger.foul': '⛈️', 'danger.fog': '🌫️', 'boon.omens': '🌟', 'boon.hero': '🎉', 'market.washed': '🌧️', 'market.merchant': '🛒',
   'inn.caravan': '🐫', 'inn.quiet': '🛤️', 'infirmary.surgeon': '🩺', 'free.recruit': '🗡️', 'free.goods': '📦', 'free.unknown': '🎁',
+  'key.inn': '🍺', 'key.market': '🎪',
 };
 const eventIcon = (b: EventBanner): string => EVENT_ICON[b.id] ?? b.chips[0]?.icon ?? (b.tag === 'GOOD' ? '✨' : '⚠');
 /** A tip line without the engine's reassurances (the odds already count it, it ends with the week, what is not changed): the CLI
@@ -47,7 +49,7 @@ function goChoice(b: EventBanner, cs: Choice[]): Choice | undefined {
  * The shell decides when it shows (once per week, on the first plan screen); the banner box stays as the reminder.
  */
 export function EventIntro({ s, open, onClose }: { s: GameState; open: boolean; onClose: () => void }) {
-  const banner = eventBanner(s);
+  const banner = eventBanner(s).filter(b => !isKey(b.id)); // D-0603: a key event has its own popup
   return (
     <Modal open={open && banner.length > 0} onClose={onClose} title={`Week ${s.week}`} icon="📅" narrow testid="event-intro">
       {banner.map(b => (
@@ -60,6 +62,44 @@ export function EventIntro({ s, open, onClose }: { s: GameState; open: boolean; 
       ))}
       <button type="button" className="btn go evi-go" data-testid="event-intro-go" onClick={onClose}>Begin the week ▸</button>
     </Modal>
+  );
+}
+
+// ------------------------------------------------------------ D-0603: the key event's popup
+
+const isKey = (id: string): boolean => KEY_EVENTS.some(k => k.id === id);
+/** Which key events' popups were shown (per save and week): a module copy and a per-browser one (view state only). */
+const KEY_SEEN = 'airaider.v5.keySeen';
+let keySeen: string[] | null = null;
+const keyId = (s: GameState, id: string): string => `${s.seed}:${s.week}:${id}`;
+function readKeySeen(): string[] {
+  if (keySeen) return keySeen;
+  try { const v = JSON.parse(localStorage.getItem(KEY_SEEN) ?? '[]') as unknown; keySeen = Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : []; } catch { keySeen = []; }
+  return keySeen;
+}
+function saveKeySeen(k: string): void {
+  keySeen = [...readKeySeen().filter(x => x !== k), k].slice(-20);
+  try { localStorage.setItem(KEY_SEEN, JSON.stringify(keySeen)); } catch { /* storage off: the module copy holds it for the session */ }
+}
+/** The first key event in force this week whose popup has not been shown (the shell opens it before the week's event card). */
+export function keyPending(s: GameState): EventBanner | undefined {
+  const seen = readKeySeen();
+  return eventBanner(s).find(b => isKey(b.id) && !seen.includes(keyId(s, b.id)));
+}
+
+/**
+ * D-0603: a key event as the reward popup (D-0593) when its week opens: the title, the flavour, what arrived and one button, a Go
+ * to the screen it is used on when that open choice is listed here (Unknowns for the Inn's recruits, the Market for its stall),
+ * else a plain close. Shown once per save, week and event.
+ */
+export function KeyEventPopup({ s, b, cs, send, onDone }: { s: GameState; b: EventBanner; cs: Choice[]; send: ScreenProps['send']; onDone: () => void }) {
+  const go = goChoice(b, cs);
+  const close = () => { saveKeySeen(keyId(s, b.id)); onDone(); };
+  const where = b.target.screen === 'unknowns' ? 'To Unknowns ▸' : b.target.screen === 'market' ? 'To the Market ▸' : 'Go ▸';
+  return (
+    <RewardPopup open onClose={close} onButton={go ? () => { close(); send(go); } : undefined} testid="key-popup" sound="success" loud
+      title={b.title} art={<span aria-hidden="true">{eventIcon(b)}</span>} headline={b.chips.map(c => `${c.icon} ${c.text}`).join('  ·  ')}
+      lines={[b.flavor, b.target.screen === 'unknowns' ? 'They wait as Unknowns: meet them on the Unknowns screen.' : b.effects.map(calm).join(' ')]} button={go ? where : 'Nice!'} />
   );
 }
 

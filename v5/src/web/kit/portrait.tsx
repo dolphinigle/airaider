@@ -19,7 +19,7 @@ export type PortraitSize = 'xs' | 'sm' | 'md' | 'lg';
 // ------------------------------------------------------------ the unit card popup's door (D-0545)
 
 /** The unit card popup (the app shell's UnitCardHost holds it; null outside the game: the start screen, the kit gallery). */
-export interface UnitCardApi { openUnit: (id: string) => void }
+export interface UnitCardApi { openUnit: (id: string) => void; zoomUnit?: (id: string) => void } // D-0609: zoomUnit opens the splash zoom
 export const UnitCardContext = createContext<UnitCardApi | null>(null);
 /** `openUnit(id)` shows that unit's card over the current screen (a no-op outside the game). */
 export function useUnitCard(): UnitCardApi { return useContext(UnitCardContext) ?? NO_CARD; }

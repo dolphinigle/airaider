@@ -1,0 +1,22 @@
+/* D-0609 the splash zoom (zoom.tsx): the art large at the left, the unit's card at the right; a column on a phone, scrolling inside. */
+.sz-layer { z-index: calc(var(--z-modal) + 5); }
+.sz-backdrop { background: color-mix(in srgb, var(--dark) 78%, transparent); }
+.sz { position: relative; display: flex; align-items: flex-start; gap: var(--s4); max-width: 100%; max-height: calc(100vh - 2 * var(--s4)); max-height: calc(100dvh - 2 * var(--s4));
+  padding: var(--s4); background: var(--panel); color: var(--ink); border: 1px solid var(--edge); border-radius: var(--r-lg); box-shadow: 0 16px 48px rgba(0, 0, 0, .5);
+  overflow: auto; overscroll-behavior: contain; animation: k-fade var(--m) var(--ease); }
+.sz:focus { outline: none; }
+.sz-x { position: absolute; top: var(--s2); right: var(--s2); z-index: 1; }
+.sz-art { flex: 0 1 auto; min-width: 0; display: grid; place-items: end center; border-radius: var(--r-lg);
+  background: radial-gradient(circle at 50% 40%, var(--brass-soft), var(--bg)); }
+/* natural size at most (no upscaling), as tall as the window allows, never cropped */
+.sz-art img { display: block; width: auto; height: auto; max-width: 100%; max-height: 85vh; max-height: calc(100dvh - 2 * var(--s4) - 2 * var(--s4)); object-fit: contain; }
+.sz-card { flex: 0 0 360px; width: 360px; padding-top: 36px; } /* room for the × above the card */
+.sz-card .mi-art { display: none; }
+@media (max-width: 760px) {
+  .k-modal-layer.sz-layer { padding: var(--s3); }
+  .sz { flex-direction: column; align-items: stretch; max-height: calc(100vh - 2 * var(--s3)); max-height: calc(100dvh - 2 * var(--s3)); padding: var(--s3); }
+  .sz-art { flex: none; }
+  .sz-art img { max-height: 70vh; margin: 0 auto; }
+  .sz-card { flex: none; width: 100%; padding-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .sz { animation: none; } }

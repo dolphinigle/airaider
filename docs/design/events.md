@@ -56,6 +56,17 @@ The Icehouse, the Pyre and the Ritual Site and their events went with D-0574 (me
 Nothing in weeks 1 and 2; a scripted good event in week 3 and a scripted bad one in week 5; then two independent rolls a week (bad about 30%, good about 45%) each with a none weight. At least 2 weeks between bad events; at least one event every 3 weeks; the week after a lost quest, an injury or debt skips the bad slot. Pools are weighted so that **scarier is rarer and later** (mild output change 8, need events 6, Market/Inn 4, strong output change 3, Foul Weather 3, Blood Moon 1.5, Dread Fog 1; strong events from week 8 to 10, Blood Moon from 15, Dread Fog from 20); each weight is multiplied by fit and cut by a cooldown of about 8 weeks, with no repeat on one target within 4 weeks. Open for the balancer: density, the forecast line, how scary Quest Danger gets. Later layers: chains, recurring town characters. **Seasons (D-0426, built):** in a winter week the calendar halts the Farm's, Pasture's and Hunter's Lodge's food, so no output event lands on those three then (no double halt); Hungry Week and Feast Day still may ([base.md](base.md) "Calendar").
 
 
+## Key events (D-0603)
+
+The designer, 2026-11-14: "a one time event that happens when inn is first opened (free recruits)", "same with market", "(it happens the next week)". A key event fires **once a game**, at the start of the week after its milestone is first reached (the building first stands), **on top of** the week's ordinary draw: it is in force for that week like a dealt event (the banner, the report's events, the text UI and the history line show it) and is remembered as done (`events.keysDone`). Its target keeps the week's draw off that target that week (one event per target a week). It is not in the draw's spacing or cooldowns. The GUI opens it as a reward popup (D-0593) as the week opens, before the week's event card: the title, the flavour, what arrived, and a Go to the screen it is used on when that door is listed there (else a plain close); once per save, week and event. The table (`KEY_EVENTS` in `events/data.ts`; numbers placeholders; the designer names further ones):
+
+| Key event | Milestone | Effect |
+|---|---|---|
+| The Inn Opens | the Inn first stands | two free recruit Strangers (Wandering Sellsword's free recruit ticket, twice; a recruit still needs a free room to hire) |
+| Market Day | the Market first stands | the Travelling Merchant's stall for the week (sells without a Trader, carries the premium tickets) |
+
+A new key event is one row: `{ id, title, flavor, milestone: { built }, effect, times? }` with an existing effect kind.
+
 ## As built (D-0417)
 
 - **When:** dealt as the week begins, before the board, the Inn and the Market are made; the banner shows on the board and the base, the names on the week's report and its history line. The deal draws only the game's seeded rng, in a fixed order.

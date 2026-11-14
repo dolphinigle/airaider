@@ -18,13 +18,14 @@ export interface RewardPopupProps {
   lines?: ReactNode[];         // the small lines under it (what it is, where to find it, the next rung)
   children?: ReactNode;        // anything else (the level-up's unit cards)
   button?: string;             // the one button's label (default "Nice!")
+  onButton?: () => void;       // the button's own press (a Go to a screen; default: onClose); the backdrop, Escape and Enter still only close
   loud?: boolean;              // a big prize: gold frame, bigger burst
   wide?: boolean;              // room for several cards side by side
   sound?: Sfx;                 // an existing cue played as it opens
   testid?: string;
 }
 
-export function RewardPopup({ open, onClose, title, art, headline, lines, children, button = 'Nice!', loud, wide, sound, testid }: RewardPopupProps) {
+export function RewardPopup({ open, onClose, title, art, headline, lines, children, button = 'Nice!', onButton, loud, wide, sound, testid }: RewardPopupProps) {
   const box = useRef<HTMLDivElement>(null);
   useOverlay(open, onClose, box, true);
   useEffect(() => { if (open && sound) sfx(sound); }, [open, sound]);
@@ -48,7 +49,7 @@ export function RewardPopup({ open, onClose, title, art, headline, lines, childr
           {lines?.filter(l => l != null && l !== false && l !== '').map((l, i) => <p key={i} className="rwp-line">{l}</p>)}
           {children}
         </div>
-        <div className="rwp-foot"><button type="button" className="rwp-btn" data-testid={testid ? `${testid}-ok` : undefined} onClick={onClose}>{button}</button></div>
+        <div className="rwp-foot"><button type="button" className="rwp-btn" data-testid={testid ? `${testid}-ok` : undefined} onClick={onButton ?? onClose}>{button}</button></div>
       </div>
     </div>,
   );

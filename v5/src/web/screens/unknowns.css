@@ -32,6 +32,7 @@
 .un-mname { font: 700 var(--t-lg) var(--display); }
 .un-lv { display: inline-grid; place-items: center; min-width: 28px; height: 28px; padding: 0 var(--s1); border-radius: var(--r-pill); background: var(--dark); color: var(--dark-ink); font: 700 var(--t-sm) var(--mono); }
 .un-capi { font-size: var(--i-md); color: var(--terror); }
+.un-timer { margin-left: auto; }
 .un-abils { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
 .un-abl { font-size: var(--i-sm); color: var(--muted); }
 .un-weak .ic { transform: scale(.8); }

@@ -1,11 +1,12 @@
 // Shared GUI pieces: faces (image or initials), stars, skill chips, splash panels, battle sprites and the silhouette, HP bars and choice buttons.
 // Pure rendering: every button sends a listed choice (D-0201).
 
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useState, type KeyboardEvent, type MouseEvent, type ReactNode } from 'react';
 import type { Choice, Merc } from '../engine/types';
 import { isBattleSkill, type SkillName } from '../engine/data';
 import { SkillStar, StarRow, type StarSize } from './icons';
 import { tip, type TipLines } from './kit/tip';
+import { useUnitCard } from './kit/portrait';
 import { BATTLE_CM, SKILL_ICON, SPLASH_CM, V3_K, frameClass, initials, isV3, mercFace, mercImg, mercPlay, postureFactor, stillPose, unitCm, type Act, type Mood, type Pose } from './look';
 
 export type Send = (c: Choice) => void;
@@ -40,9 +41,16 @@ export function SpeechBubble({ m, line, testid }: { m: Merc; line: string; testi
 /** A splash panel (Merc card, Reward): the trimmed figure stands on the panel's bottom line at the panel's height × its height in
  * cm ÷ the tallest unit's × its posture (D-0327), centred, so races and genders read their size; the silhouette until it has art. */
 export function Splash({ m, name, className, pose }: { m?: Merc; name: string; className: string; pose?: Pose }) {
-  const src = mercImg(m, 'splash');
+  const src = mercImg(m, 'splash'), zoomUnit = useUnitCard().zoomUnit;
+  // D-0609: a click (or Enter) on a unit's art opens the splash zoom; it stops there, so a clickable card around it does not also fire
+  const zoom = m && src && zoomUnit ? () => zoomUnit(m.id) : undefined;
+  const press = zoom ? {
+    role: 'button', tabIndex: 0, 'aria-label': `${name}: zoom on the art and card`, 'data-zoom': '',
+    onClick: (e: MouseEvent) => { e.stopPropagation(); zoom(); },
+    onKeyDown: (e: KeyboardEvent) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); zoom(); } },
+  } : {};
   return (
-    <div className={`${className} splash`}>
+    <div className={`${className} splash${zoom ? ' zoomable' : ''}`} {...press}>
       {src ? <img src={src} alt={`${name}, splash art`} style={{ height: `${(100 * unitCm(m) * postureFactor(m)) / SPLASH_CM}%` }} />
         : <Silhouette name={name} tone={m?.thrall ? 'cap' : 'merc'} pose={pose} />}
     </div>
