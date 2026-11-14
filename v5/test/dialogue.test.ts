@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { aiRequests, checkReply, greetingOf, mercCardLine, newGame, planRunRequest, rewardComment, step, type GameEvent, type RunReq } from '../src/engine';
 import { advanceRun, startRun } from '../src/engine/quest';
 import { dialogueNodes, ensureDialogue, shortUtterance, speakNode } from '../src/engine/quest/dialogue';
-import { applyAiText, planRunRequest as planRun, quirkSpeech, recruitRequest, reportRequest } from '../src/engine/text';
+import { applyAiText, dealStance, planRunRequest as planRun, quirkSpeech, recruitRequest, reportRequest, STANCES } from '../src/engine/text';
 import { QUIRKS } from '../src/engine/text/atoms';
 import { CARD_SAMPLES, GREET_SAMPLES, PERSONA_SAMPLES, recruitPrompt } from '../src/ai/prompts/recruit';
 import { P } from '../src/engine/params';
@@ -130,12 +130,11 @@ describe('D-0358 sparse dialogue', () => {
     const m = s.roster.mercs.find(x => x.id === req.ref)!, stock = greetingOf(s, m);
     expect(stock.length).toBeGreaterThan(0);
     expect(req.fallback.greeting).toBe(stock);
-    const first = m.name.split(' ')[0]!, good = `I'm ${first}. It's not like I want to cook for you or anything!`;
+    const first = m.name.split(' ')[0]!, good = `Uh, hi. ${first}. I'm good with a shield. That's about it.`;
     expect(checkReply(req, { greeting: good }).ok.greeting).toBe(good);
-    // D-0610: the self-introduction holds the unit's first name (the reply's own name when it wrote one)
-    expect(checkReply(req, { greeting: "It's not like I want to join you or anything!" }).bad).toContain('greeting');
-    expect(checkReply(req, { name: 'Erik', greeting: "Name's Erik. Hear ya looking for someone good with plants?" }).ok.greeting).toBeTruthy();
-    expect(checkReply(req, { name: 'Erik', greeting: `Name's ${first}. Plants?` }).bad).toContain('greeting');
+    // D-0622: the name is dealt (D-0614), so a greeting without it, or with another name, lands
+    expect(checkReply(req, { greeting: 'Tarn. I set traps. Is this going to take long?' }).ok.greeting).toBeTruthy();
+    expect(checkReply(req, { greeting: "Hm. So you're the boss. I shoot. Who cooks here?" }).ok.greeting).toBeTruthy();
     expect(stock).toMatch(new RegExp(`\\b${first}\\b`));
     const long = 'I have walked a very long way across the hills and the cold marsh to find you and your famous company, leader, truly I have.';
     expect(checkReply(req, { greeting: long }).bad).toContain('greeting');
@@ -237,6 +236,32 @@ describe('D-0358 sparse dialogue', () => {
     }
     expect(cards.size).toBeGreaterThanOrEqual(6);
     expect(greets.size).toBeGreaterThanOrEqual(6);
+  });
+  it('D-0614, D-0622: a merc\'s stance is dealt by hash over the six (eager rare); a Stranger met on a quest leans "owes you"; about half give the name; a captive gets neither', () => {
+    const tally = (met?: 'quest' | 'inn'): Record<string, number> => {
+      const n: Record<string, number> = {};
+      for (let i = 0; i < 400; i++) { const x = dealStance(`7:m${i}`, met); n[x] = (n[x] ?? 0) + 1; }
+      return n;
+    };
+    const inn = tally('inn'), quest = tally('quest');
+    expect(Object.keys(inn).sort()).toEqual(STANCES.map(([x]) => x).sort());          // all seven, never "owes you"
+    for (const [x] of STANCES.filter(([x]) => x !== 'eager')) expect(inn[x]).toBeGreaterThan(40);
+    expect(inn.eager).toBeLessThan(45);
+    expect(quest['owes you']).toBeGreaterThan(160);                                     // about half of a quest's finds
+    expect(quest['owes you']).toBeLessThan(240);
+    expect(dealStance('7:m1', 'quest')).toBe(dealStance('7:m1', 'quest'));
+    let named = 0, total = 0;
+    for (let seed = 1; seed <= 60; seed++) {
+      const s = newGame({ seed }), rng = [...s.rng];
+      for (const r of aiRequests(s)) if (r.kind === 'recruit') { total++; if (r.named) named++; expect(STANCES.map(([x]) => x)).toContain(r.stance); }
+      expect(s.rng).toEqual(rng);
+    }
+    expect(named / total).toBeGreaterThan(0.35);
+    expect(named / total).toBeLessThan(0.65);
+    const s = newGame({ seed: 3 }), c = { ...s.roster.mercs[0]!, captive: true };
+    s.ai.requests = []; recruitRequest(s, c, false, 'quest');
+    const cr = aiRequests(s)[0]!;
+    expect(cr.kind === 'recruit' && [cr.stance, cr.named]).toEqual([undefined, undefined]);
   });
   describe('D-0548 rare speech quirks (engine-dealt, hashed)', () => {
     it('about one recruit in ten is dealt a quirk from the table, the same on a rerun, with no rng drawn', () => {

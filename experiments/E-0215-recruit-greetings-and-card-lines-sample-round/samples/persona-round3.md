@@ -1,26 +1,26 @@
-# E-0215 Persona round 3 (3b) (Sonnet stand-in, D-0622)
+# E-0215 Persona round 3 (3c) (Sonnet stand-in, D-0622)
 
 Thirty recruits (mercs, no captives): 8 of one personality trait, 12 of two, 10 of three, both genders, all 24 traits. Summary table first, then each recruit in full: the engine's inputs (the six dealt archetypes with the trait that dealt each) and every field the call wrote, as the game's check kept it. Fallback: the Persona with the AI off.
 
 | id | traits | gender | took | Persona | ok (arch / persona) | fallback |
 |---|---|---|---|---|---|---|
-| p01 | Brave | man | tough survivor | Weary tough survivor | yes / yes | Boisterous bruiser |
-| p02 | Craven | woman | opportunist | Tough opportunist | yes / yes | Smug |
-| p03 | Calm | man | saint + jaded | Jaded saint | yes / yes | Manipulator |
+| p01 | Brave | man | tough survivor + knight in shining armor | Wry survivor knight | yes / yes | Boisterous bruiser |
+| p02 | Craven | woman | opportunist | Hardy opportunist | yes / yes | Smug |
+| p03 | Calm | man | kuudere | Warm kuudere | yes / yes | Manipulator |
 | p04 | Wrathful | woman | loose cannon | Gorgeous loose cannon | yes / yes | Jerk |
-| p05 | Humble | man | shrinking violet | Scarred shrinking violet | yes / yes | Shundere |
+| p05 | Humble | man | shrinking violet | Handsome shrinking violet | yes / yes | Shundere |
 | p06 | Lustful | woman | lecher | Gloomy lecher | yes / yes | Lecher |
-| p07 | Zealous | man | chuunibyou | Cheerful chuunibyou | yes / yes | Knight templar |
-| p08 | Lazy | woman | nemuidere + freeloader | Sleepy freeloader | yes / yes | Spoiled rich |
-| p09 | Proud, Kind | woman | smug tease + team mom | Smug tease team mom | yes / yes | Smug tease |
+| p07 | Zealous | man | nerd | Cheerful nerd | yes / yes | Knight templar |
+| p08 | Lazy | woman | freeloader + nemuidere | Drowsy freeloader | yes / yes | Spoiled rich |
+| p09 | Proud, Kind | woman | genius + team mom | Genius team mom | yes / yes | Smug tease |
 | p10 | Patient, Cruel | man | sadist | Cruel sadist | yes / yes | Sadist |
-| p11 | Reckless, Gregarious | woman | gyaru | Reckless gyaru | yes / yes | Blood knight |
-| p12 | Quiet, Honest | man | the stoic + mercenary professional | Stoic mercenary | yes / yes | Cloudcuckoolander |
-| p13 | Stubborn, Greedy | woman | rogue | Stubborn rogue | yes / yes | Tomboy |
+| p11 | Reckless, Gregarious | woman | blood knight + tease | Teasing blood knight | yes / yes | Blood knight |
+| p12 | Quiet, Honest | man | mercenary professional | Quiet mercenary | yes / yes | Cloudcuckoolander |
+| p13 | Stubborn, Greedy | woman | miser | Greedy miser | yes / yes | Tomboy |
 | p14 | Fickle, Lustful | man | casanova | Lustful casanova | yes / yes | Mood swinger |
-| p15 | Cynical, Diligent | woman | heartless sellsword | Diligent heartless sellsword | yes / yes | Miser |
-| p16 | Chaste, Temperate | man | daddy | Chaste daddy | yes / yes | Gentleman |
-| p17 | Deceitful, Brave | woman | femme fatale + hot-blooded | Hot-blooded femme fatale | yes / yes | Queen bee |
+| p15 | Cynical, Diligent | woman | disciplinarian | Cynical disciplinarian | yes / yes | Miser |
+| p16 | Chaste, Temperate | man | saint | Temperate saint | yes / yes | Gentleman |
+| p17 | Deceitful, Brave | woman | femme fatale + blood knight | Femme fatale blood knight | yes / yes | Queen bee |
 | p18 | Kind, Lazy | man | glutton | Kind glutton | yes / yes | Deredere |
 | p19 | Wrathful, Zealous | woman | crusader | Wrathful crusader | yes / yes | Bully |
 | p20 | Gregarious, Deceitful | man | braggart | Friendly braggart | yes / yes | Stepford smiler |
@@ -28,342 +28,342 @@ Thirty recruits (mercs, no captives): 8 of one personality trait, 12 of two, 10 
 | p22 | Humble, Kind, Diligent | woman | shundere + workaholic | Gloomy workaholic | yes / yes | By-the-book |
 | p23 | Brave, Reckless, Lustful | man | knight in shining armor + bad boy | Bad boy knight | yes / yes | Tough survivor |
 | p24 | Craven, Quiet, Honest | woman | dandere | Honest dandere | yes / yes | Rookie |
-| p25 | Calm, Patient, Cynical | man | cynic | Patient cynic | yes / yes | Kuudere |
-| p26 | Stubborn, Zealous, Chaste | woman | sourpuss + crusader | Sourpuss crusader | yes / yes | Honor-bound |
-| p27 | Fickle, Gregarious, Temperate | man | gentleman + trickster | Gentleman trickster | yes / yes | Cloudcuckoolander |
-| p28 | Wrathful, Deceitful, Lazy | woman | delinquent | Deceitful delinquent | yes / yes | Tsundere |
-| p29 | Kind, Cynical, Fickle | man | gentle giant + cynic | Gentle giant cynic | yes / yes | Saint |
-| p30 | Proud, Quiet, Diligent | woman | kuudere | Proud kuudere | yes / yes | Ice queen |
+| p25 | Calm, Patient, Cynical | man | cynic | Calm cynic | yes / yes | Kuudere |
+| p26 | Stubborn, Zealous, Chaste | woman | honor-bound | Zealous honor-bound | yes / yes | Honor-bound |
+| p27 | Fickle, Gregarious, Temperate | man | trickster + gentleman | Gentleman trickster | yes / yes | Cloudcuckoolander |
+| p28 | Wrathful, Deceitful, Lazy | woman | delinquent | Lazy delinquent | yes / yes | Tsundere |
+| p29 | Kind, Cynical, Fickle | man | saint + cynic | Saintly cynic | yes / yes | Saint |
+| p30 | Proud, Quiet, Diligent | woman | workaholic | Proud workaholic | yes / yes | Ice queen |
 
 | id | stance | named | greeting | card line |
 |---|---|---|---|---|
-| p01 | heard you're hiring | yes | “Hm. Kyrran. I track and read weather. Does this camp always smoke like that?” | “Rain by dusk. Move the hay.” |
-| p02 | trial run | yes | “Hm. Haldis. I smith, and I'm good at threats. Is the pay steady? I'll stay a while.” | “Fixing a buckle, Sunshine. Are we winning?” |
-| p03 | heard you're hiring | no | “Hm. Hello. I cook, and I can run all day. Is the camp always this quiet?” | “Just stirring. Want a taste?” |
-| p04 | you need me | yes | “Hm. Verena. I sew, and I scare people. Your company needs me, so where's my bed?” | “Mending this. Who ripped it? Tell me!” |
-| p05 | trial run | no | “Um... hello. I grow crops. I mend tools too. Is this bunk all right for now?” | “Oh, just weeding. Am I in the way?” |
-| p06 | nowhere better to be | yes | “Hm. Olvara. I climb and mend things. You're easy on the eyes. Pay's bad, I bet.” | “Mending this. It'll tear again, probably.” |
-| p07 | sizing you up | no | “Hm, hello. I make and mend things. Fate brought me here, I think. Are you really the leader?” | “My flame shapes something grand today!” |
-| p08 | owes you | yes | “Hm... hello. I'm Ishka. I cook. I owe you for the wagon. Is there a bed nearby?” | “Mm? Oh, the stew. I'm tasting it.” |
-| p09 | sizing you up | no | “Hm. I shoot a bow and I run fast. You're the boss? Cute. Pay better be real.” | “Don't hover. Eat first, then we'll fail.” |
-| p10 | nowhere better to be | yes | “Hm. Falk. I track things, and I scare people. Is that your whole company?” | “Take your time. I'm enjoying this.” |
-| p11 | strictly business | no | “Oh, hi! I climb and run fast. So, is the pay good, or what?” | “Hey, boss! Watch me climb this!” |
-| p12 | sizing you up | no | “Hm. Hello. I calm horses. You pay on time, yes?” | “Hold still. Almost done.” |
-| p13 | strictly business | yes | “Hm. I'm Nomi. I know plants. How much is the pay, exactly? Put it in writing.” | “Is this part of the pay?” |
-| p14 | heard you're hiring | no | “Hm, hello. I smith and I bargain. Is the pay any good, or just you?” | “Mm, just hammering. Come watch me?” |
-| p15 | nowhere better to be | yes | “Hm. Savka. I know weather and plants. Rain's coming. Where do I start?” | “Busy. Grinding roots. Don't touch that.” |
-| p16 | sizing you up | no | “Hm. I know plants. Not sure about you yet. Have you eaten today?” | “Sorting herbs. Have you eaten yet?” |
-| p17 | heard you're hiring | yes | “Hm, hello. Dalila. I work a forge and I scare folks. Is the pay good, or just good talk?” | “Mind the fire, darling. Need something from me?” |
-| p18 | sizing you up | no | “Hm. You're the leader? I haggle and I mend. Is there food, or will we starve?” | “Mm, still chewing. Is there more?” |
-| p19 | nowhere better to be | yes | “Hm. Isarel. I read weather. That sword of yours looks dull. Who are we fighting?” | “Who left this rope frayed? Answer me.” |
-| p20 | you need me | no | “Oh, hello! I haggle. Best in the land, really. You're lucky I came. Is the pay any good?” | “Ha! Counting your coins. I'd have done it faster.” |
-| p21 | strictly business | yes | “Hm. I'm Brigan. I bargain, and I threaten. What's the pay? Make it worth my time.” | “Counting my share. Did you need something?” |
-| p22 | heard you're hiring | yes | “Um... I'm Goriel. I sew and know herbs. Is the pay even enough?” | “Oh, just mending. It won't last.” |
-| p23 | nowhere better to be | no | “Hm, hello. I forge and I track. Is the pay any good, or just the company?” | “Still at the forge, boss. Come watch.” |
-| p24 | eager | yes | “Um, hello. Wilga. I mend things and calm beasts. Is there a stable?” | “Um, this strap is nearly worn through.” |
-| p25 | heard you're hiring | no | “Hm. Hello. I cook and mend gear. This camp won't last the winter, will it?” | “Snares are set. Nothing will come.” |
-| p26 | you need me | yes | “Hm. Sevra. I lead, and I fight up close. You need me. Is the pay ever on time?” | “Reading. Don't ask what. You won't like it.” |
-| p27 | you need me | no | “Oh, hello. I shoot, and I patch wounds. You look short-handed, friend. Is the pay fair?” | “Sorting herbs, boss. Care to guess which cures?” |
-| p28 | owes you | yes | “Hm. Darga. I scare folks and I know plants. I owe you. Where's my bunk?” | “Sorting seeds. Go on, count them yourself.” |
-| p29 | trial run | no | “Um, hi. I track and I patch wounds. You always have this much mud in camp?” | “Oh, it's you. Checking up?” |
-| p30 | heard you're hiring | yes | “Hm. Sarka. I cook. Heard you need hands. Where's the kitchen?” | “Onions. Stand out of my light.” |
+| p01 | heard you're hiring | yes | “Hm. Kyren. I track, and I read weather. Think we'll have rain before the fight?” | “Mending this boot. Want something?” |
+| p02 | trial run | yes | “Oh. Hanne. I do smithing. Are the beds dry? I'll stay a while and see.” | “Just fixing this hinge. Who's winning, anyway?” |
+| p03 | heard you're hiring | no | “Heard you need people. I cook, and I run well. Is the bed warm?” | “Stew's nearly done. Want some?” |
+| p04 | you need me | yes | “Hm. I'm Verena. I sew. I scare people too. Who are we hitting first? Pick someone good.” | “Mending this. Who ripped it? I'll hit them.” |
+| p05 | trial run | no | “Um, hey. I mend tools. I'm good with plants. Is this garden patch yours?” | “Just patching this strap. Need anything?” |
+| p06 | nowhere better to be | yes | “Oh. Olgra. I climb and I mend things. Nice arms. Will we even get beds?” | “Mending this. It'll tear again. Join me?” |
+| p07 | sizing you up | no | “Well. I make and mend things. Blades, mostly. Is the pay fair? Is there a forge?” | “Look at this grain! Isn't it beautiful?” |
+| p08 | owes you | yes | “Hey. I'm Iska. I cook. Thanks for the wagon. Is that stew for me?” | “Mm? Oh, I'm stirring. Slowly.” |
+| p09 | sizing you up | no | “Hello. I shoot a bow. I can scare people too. Will this pay, or go wrong?” | “Check your boots. Wet feet will kill you.” |
+| p10 | nowhere better to be | yes | “Well. Falk. I make tools and I'm good at scaring folk. Is the pay slow, or just late?” | “Take your time. I'm in no hurry.” |
+| p11 | strictly business | no | “Hey! I run fast and climb anything. Pay's good, right? Where's the fight?” | “Just stretching. Wanna spar? I'll go easy.” |
+| p12 | sizing you up | no | “Hm. I calm horses. Do you pay before the fight or after?” | “Hold still, girl. Nearly done.” |
+| p13 | strictly business | yes | “Hm. Noressa. I track, and I know plants. Is the pay before the fight or after?” | “Counting coin. Mine, not yours.” |
+| p14 | heard you're hiring | no | “Hey, you. I do smithing and bargaining. Is that fire yours? Looks cozy.” | “Just warming the forge. Join me?” |
+| p15 | nowhere better to be | yes | “Well. I'm Sarel. I scare people and cast spells. Does the pay come on time?” | “Eyes on your work, not mine.” |
+| p16 | sizing you up | no | “Um, hello. I know herbs and mend wounds. Is that stew for everyone, or just you?” | “Just boiling clean cloth. Care to hold this?” |
+| p17 | heard you're hiring | yes | “Hello. Dahlia. I work a forge and I'm good at scaring folks. Does the pay come on time here?” | “Oh, just counting. Care to guess how much?” |
+| p18 | sizing you up | no | “Hello. I mend things and I haggle. You look like trouble, though. Is there supper?” | “Still mending. It'll probably break again.” |
+| p19 | nowhere better to be | yes | “Isryn. I read weather and tracks. Nothing better to do. Is that lot always this slow?” | “Who moved my rope? Speak up.” |
+| p20 | you need me | no | “Hey, friend. I haggle better than anyone. You need me. Is that stew all you've got?” | “Don't worry, I've got this. Mostly.” |
+| p21 | strictly business | yes | “Briggan. I negotiate. Is the pay good? These others look poor. Tell me terms.” | “Checking on me? Make it quick.” |
+| p22 | heard you're hiring | yes | “Hello. I'm Golwen. I work with plants and weather. Is there enough food? Probably not.” | “Oh, it's you. Is something wrong?” |
+| p23 | nowhere better to be | no | “Hey there. I track and I cook. Nothing better to do. Got any wine?” | “Just burning the onions. On purpose, mostly.” |
+| p24 | eager | yes | “Well... I'm Wirka. I mend things. Is the pay weekly? I hope you'll take me.” | “Just mending this strap. Want it tighter?” |
+| p25 | heard you're hiring | no | “Heard you need people. I cook, I mend things. Stew's probably cold, right?” | “Checking the snares. They'll be empty.” |
+| p26 | you need me | yes | “Selka. I read old writing and I lead. That tent will leak. You need me.” | “Checking the watch list. It's wrong.” |
+| p27 | you need me | no | “Well, well. The boss. I shoot and I read weather. You need me, so pay well?” | “Watching the clouds. Rain by dusk, I'd say.” |
+| p28 | owes you | yes | “Well. I'm Darga. I know plants. I scare people too. I owe you, so... is the bed soft?” | “Watching the garden? Rain does the work.” |
+| p29 | trial run | no | “Um, I track. I patch wounds. That stew smells fine. Probably. I'll stay and see.” | “Oh, it's you. Checking up on me?” |
+| p30 | heard you're hiring | yes | “Hello. Sarka. I dig. I heard you need hands. Where's the rock?” | “Stand back. Rock won't move itself.” |
 
-## p01 Kyrran: Brave (man)
+## p01 Kyren: Brave (man)
 
 - **Inputs:** elf man, once a wizard; met as a drifter at the back table. Traits shown: Brave. Top skill: Survival; fighting style: none; knows Intimidation; fights with -; work deal Leadership, Survival, Cooking, Animal Handling, Nature, Mining (pick 3); battle deal - (pick 0).
 - **Dealt:** boisterous bruiser (Brave), tough survivor (Brave), big brother (Brave), knight in shining armor (Brave), crusader (Brave), cool guy (Brave) · **Stance:** heard you're hiring · **Named:** yes
-- **Took:** tough survivor · **Persona:** “Weary tough survivor”
+- **Took:** tough survivor + knight in shining armor · **Persona:** “Wry survivor knight”
 - **Trade:** Storm wizard · **Picks:** work ["Survival","Nature","Animal Handling"], battle null, room Elven · **Speech:** dry, calm, few words
-- **Greeting:** “Hm. Kyrran. I track and read weather. Does this camp always smoke like that?”
-- **Card line:** “Rain by dusk. Move the hay.” · **Remark:** “Well, the stew's hot, anyway.”
-- **Bio:** A storm wizard who lost his tower and wandered the roads, trading weather warnings for bread.
+- **Greeting:** “Hm. Kyren. I track, and I read weather. Think we'll have rain before the fight?”
+- **Card line:** “Mending this boot. Want something?” · **Remark:** “Rain by dusk. Can you smell it?”
+- **Bio:** A storm wizard who lost his tower and drifted the roads for years.
 
-## p02 Haldis: Craven (woman)
+## p02 Hanne: Craven (woman)
 
 - **Inputs:** wolfkin woman, once a artisan; met as a sellsword counting coins by the fire. Traits shown: Tough, Craven. Quirk: gives everyone a nickname. Top skill: Animal Handling; fighting style: Holy; knows Athletics; fights with -; work deal Animal Handling, Smithing, Survival, Intimidation (pick 2); battle deal Spirit, Ranged (pick 1).
 - **Dealt:** smug (Craven), recluse (Craven), dandere (Craven), flatterer (Craven), superstitious (Craven), opportunist (Craven) · **Stance:** trial run · **Named:** yes
-- **Took:** opportunist · **Persona:** “Tough opportunist”
-- **Trade:** Bladesmith · **Picks:** work ["Smithing","Intimidation"], battle ["Ranged"], room Medieval · **Speech:** gruff, wheedling
-- **Greeting:** “Hm. Haldis. I smith, and I'm good at threats. Is the pay steady? I'll stay a while.”
-- **Card line:** “Fixing a buckle, Sunshine. Are we winning?” · **Remark:** “Fine, I'll stand behind you.”
-- **Bio:** A wolfkin bladesmith who left her cold forge when the work dried up and now follows the coin.
+- **Took:** opportunist · **Persona:** “Hardy opportunist”
+- **Trade:** Bladesmith · **Picks:** work ["Smithing","Survival"], battle ["Ranged"], room Tribal · **Speech:** gruff, sly, quick
+- **Greeting:** “Oh. Hanne. I do smithing. Are the beds dry? I'll stay a while and see.”
+- **Card line:** “Just fixing this hinge. Who's winning, anyway?” · **Remark:** “Nice stew, Chief. Keep it coming.”
+- **Bio:** A wolfkin bladesmith who forged steel for any lord who paid, then ran when the town fell.
 
 ## p03 Lucan: Calm (man)
 
 - **Inputs:** wolfkin man, once a mercenary; met as a fighter pulled from a burning wagon. Traits shown: Calm. Top skill: Smithing; fighting style: Crossbow; knows Nature; fights with -; work deal Athletics, Smithing, Intimidation, Mining, Cooking, Tailoring (pick 3); battle deal Melee, Ranged (pick 1).
 - **Dealt:** manipulator (Calm), deadpan snarker (Calm), saint (Calm), sweetheart (Calm), kuudere (Calm), jaded (Calm) · **Stance:** heard you're hiring · **Named:** no
-- **Took:** saint + jaded · **Persona:** “Jaded saint”
-- **Trade:** Caravan guard · **Picks:** work ["Athletics","Cooking","Intimidation"], battle ["Melee"], room Tribal · **Speech:** soft, dry, unhurried
-- **Greeting:** “Hm. Hello. I cook, and I can run all day. Is the camp always this quiet?”
-- **Card line:** “Just stirring. Want a taste?” · **Remark:** “Oh, rain by dusk. Bring a cloak.”
-- **Bio:** A wolfkin caravan guard who has walked out of too many fires.
+- **Took:** kuudere · **Persona:** “Warm kuudere”
+- **Trade:** Caravan guard · **Picks:** work ["Cooking","Athletics","Intimidation"], battle ["Melee"], room Tribal · **Speech:** calm, blunt, quiet
+- **Greeting:** “Heard you need people. I cook, and I run well. Is the bed warm?”
+- **Card line:** “Stew's nearly done. Want some?” · **Remark:** “Cold tonight. Good for sleeping.”
+- **Bio:** A caravan guard who held the wagon roads for coin until his last wagon burned.
 
 ## p04 Verena: Wrathful (woman)
 
 - **Inputs:** human woman, once a apprentice; met as a wanderer who bought the whole room a round. Traits shown: Dim, Very Beautiful, Wrathful. Top skill: Alchemy; fighting style: none; knows Alchemy; fights with -; work deal Tailoring, Intimidation, Mining, Negotiation (pick 2); battle deal - (pick 0).
 - **Dealt:** jerk (Wrathful), bully (Wrathful), grump (Wrathful), paper tiger (Wrathful), mood swinger (Wrathful), loose cannon (Wrathful) · **Stance:** you need me · **Named:** yes
 - **Took:** loose cannon · **Persona:** “Gorgeous loose cannon”
-- **Trade:** Dyer's apprentice · **Picks:** work ["Tailoring","Intimidation"], battle null, room Classical · **Speech:** loud, blunt, hasty
-- **Greeting:** “Hm. Verena. I sew, and I scare people. Your company needs me, so where's my bed?”
-- **Card line:** “Mending this. Who ripped it? Tell me!” · **Remark:** “Oh, soup again? I'll throw it!”
-- **Bio:** A dyer's apprentice whose looks got her hired and whose temper got her thrown out.
+- **Trade:** Dyer's apprentice · **Picks:** work ["Tailoring","Intimidation"], battle null, room Rustic · **Speech:** loud, hot-tempered, simple
+- **Greeting:** “Hm. I'm Verena. I sew. I scare people too. Who are we hitting first? Pick someone good.”
+- **Card line:** “Mending this. Who ripped it? I'll hit them.” · **Remark:** “Why is the soup always cold?”
+- **Bio:** A dyer's apprentice who stirred vats and mordants until her temper wrecked the shop.
 
-## p05 Rogum: Humble (man)
+## p05 Rogash: Humble (man)
 
 - **Inputs:** orc man, once a farmer; met as a hunter who barely looked up. Traits shown: Very Handsome, Scarred, Humble. Top skill: Mining; fighting style: Frost; knows Crafting; fights with -; work deal Mining, Nature (pick 1); battle deal Spirit, Magic (pick 1).
 - **Dealt:** shundere (Humble), flatterer (Humble), dandere (Humble), by-the-book (Humble), shrinking violet (Humble), innocent (Humble) · **Stance:** trial run · **Named:** no
-- **Took:** shrinking violet · **Persona:** “Scarred shrinking violet”
-- **Trade:** Barley farmer · **Picks:** work ["Nature"], battle ["Spirit"], room Medieval · **Speech:** quiet, apologetic
-- **Greeting:** “Um... hello. I grow crops. I mend tools too. Is this bunk all right for now?”
-- **Card line:** “Oh, just weeding. Am I in the way?” · **Remark:** “Um, the soup is good. Thank you.”
-- **Bio:** A barley farmer who worked one stony field until hard years and raiders drove him off it.
+- **Took:** shrinking violet · **Persona:** “Handsome shrinking violet”
+- **Trade:** Turnip farmer · **Picks:** work ["Nature"], battle ["Spirit"], room Medieval · **Speech:** soft, hesitant
+- **Greeting:** “Um, hey. I mend tools. I'm good with plants. Is this garden patch yours?”
+- **Card line:** “Just patching this strap. Need anything?” · **Remark:** “Nice weather for turnips, I think.”
+- **Bio:** A turnip farmer who kept his head down and his hands busy, scars and all.
 
-## p06 Olvara: Lustful (woman)
+## p06 Olgra: Lustful (woman)
 
 - **Inputs:** orc woman, once a sailor; met as a drifter at the back table. Traits shown: Lustful, Pessimist. Top skill: Crafting; fighting style: Dark; knows Smithing; fights with -; work deal Athletics, Animal Handling, Mining, Crafting (pick 2); battle deal Magic, Melee (pick 1).
 - **Dealt:** lecher (Lustful), onee-san (Lustful), casanova (Lustful), masochist (Lustful), yandere (Lustful), kanedere (Lustful) · **Stance:** nowhere better to be · **Named:** yes
 - **Took:** lecher · **Persona:** “Gloomy lecher”
-- **Trade:** Sail rigger · **Picks:** work ["Athletics","Crafting"], battle ["Melee"], room Martial · **Speech:** flirty, gloomy, dry
-- **Greeting:** “Hm. Olvara. I climb and mend things. You're easy on the eyes. Pay's bad, I bet.”
-- **Card line:** “Mending this. It'll tear again, probably.” · **Remark:** “Rain again. Come keep me warm?”
-- **Bio:** A sail rigger who spent years aloft on merchant ships, always expecting the mast to snap.
+- **Trade:** Whaling harpooner · **Picks:** work ["Athletics","Crafting"], battle ["Melee"], room Martial · **Speech:** dry, flirty, gloomy
+- **Greeting:** “Oh. Olgra. I climb and I mend things. Nice arms. Will we even get beds?”
+- **Card line:** “Mending this. It'll tear again. Join me?” · **Remark:** “Soup again? Fine. Warm, at least.”
+- **Bio:** A whaling harpooner who spent years at sea and expects the worst from every shore.
 
-## p07 Yaldrin: Zealous (man)
+## p07 Yarrik: Zealous (man)
 
 - **Inputs:** dragonkin man, once a artisan; met as a sellsword counting coins by the fire. Traits shown: Zealous, Optimist. Top skill: Mining; fighting style: none; knows Mining; fights with -; work deal Leadership, Cooking, Survival, Crafting (pick 2); battle deal - (pick 0).
 - **Dealt:** knight templar (Zealous), kamidere (Zealous), chuunibyou (Zealous), nerd (Zealous), yandere (Zealous), mad scientist (Zealous) · **Stance:** sizing you up · **Named:** no
-- **Took:** chuunibyou · **Persona:** “Cheerful chuunibyou”
-- **Trade:** Glassblower · **Picks:** work ["Crafting","Leadership"], battle null, room Ancient · **Speech:** theatrical, cheerful, grand
-- **Greeting:** “Hm, hello. I make and mend things. Fate brought me here, I think. Are you really the leader?”
-- **Card line:** “My flame shapes something grand today!” · **Remark:** “Ha, this stew is destined for greatness!”
-- **Bio:** A dragonkin glassblower who shaped fine vases and lamps until the work dried up.
+- **Took:** nerd · **Persona:** “Cheerful nerd”
+- **Trade:** Bladesmith · **Picks:** work ["Crafting","Cooking"], battle null, room Ancient · **Speech:** eager, bright, rambling
+- **Greeting:** “Well. I make and mend things. Blades, mostly. Is the pay fair? Is there a forge?”
+- **Card line:** “Look at this grain! Isn't it beautiful?” · **Remark:** “Fine weather for a forge fire, eh?”
+- **Bio:** A dragonkin bladesmith who spent years at the forge and still counts every hammer stroke.
 
-## p08 Ishka: Lazy (woman)
+## p08 Iska: Lazy (woman)
 
 - **Inputs:** dragonkin woman, once a laborer; met as a fighter pulled from a burning wagon. Traits shown: Lazy. Top skill: Artistry; fighting style: Crossbow; knows Artistry; fights with -; work deal Nature, Cooking (pick 1); battle deal Spirit, Ranged (pick 1).
 - **Dealt:** spoiled rich (Lazy), laid-back (Lazy), coward (Lazy), freeloader (Lazy), himedere (Lazy), nemuidere (Lazy) · **Stance:** owes you · **Named:** yes
-- **Took:** nemuidere + freeloader · **Persona:** “Sleepy freeloader”
-- **Trade:** Grain porter · **Picks:** work ["Cooking"], battle ["Ranged"], room Rustic · **Speech:** slow, drowsy, cheerful
-- **Greeting:** “Hm... hello. I'm Ishka. I cook. I owe you for the wagon. Is there a bed nearby?”
-- **Card line:** “Mm? Oh, the stew. I'm tasting it.” · **Remark:** “Are you eating that? Can I share?”
-- **Bio:** A grain porter who hauled sacks all day and now naps whenever she can.
+- **Took:** freeloader + nemuidere · **Persona:** “Drowsy freeloader”
+- **Trade:** Quarry hauler · **Picks:** work ["Cooking"], battle ["Ranged"], room Rustic · **Speech:** slow, yawning, cheerful
+- **Greeting:** “Hey. I'm Iska. I cook. Thanks for the wagon. Is that stew for me?”
+- **Card line:** “Mm? Oh, I'm stirring. Slowly.” · **Remark:** “Is there more bread? Asking for me.”
+- **Bio:** A quarry hauler who carried stone for years and now naps between jobs.
 
 ## p09 Umara: Proud, Kind (woman)
 
 - **Inputs:** dragonkin woman, once a bandit; met as a wanderer who bought the whole room a round. Traits shown: Proud, Kind, Pessimist. Top skill: Mining; fighting style: Fire; knows Survival; fights with -; work deal Crafting, Intimidation, Mining, Athletics (pick 2); battle deal Magic, Ranged (pick 1).
 - **Dealt:** smug tease (Proud), genius (Proud), chuunibyou (Proud), team mom (Kind), sweetheart (Kind), gentle giant (Kind) · **Stance:** sizing you up · **Named:** no
-- **Took:** smug tease + team mom · **Persona:** “Smug tease team mom”
-- **Trade:** Highwaywoman · **Picks:** work ["Intimidation","Athletics"], battle ["Ranged"], room Rustic · **Speech:** teasing, fussy, gloomy
-- **Greeting:** “Hm. I shoot a bow and I run fast. You're the boss? Cute. Pay better be real.”
-- **Card line:** “Don't hover. Eat first, then we'll fail.” · **Remark:** “Well, this roof won't last the winter.”
-- **Bio:** A dragonkin highwaywoman who robbed merchant roads from the cliffs and still fed every starving cutthroat in her gang.
+- **Took:** genius + team mom · **Persona:** “Genius team mom”
+- **Trade:** Highway robber · **Picks:** work ["Intimidation","Athletics"], battle ["Ranged"], room Gothic · **Speech:** dry, gloomy, fussing
+- **Greeting:** “Hello. I shoot a bow. I can scare people too. Will this pay, or go wrong?”
+- **Card line:** “Check your boots. Wet feet will kill you.” · **Remark:** “Oh, it's raining. Of course it is.”
+- **Bio:** A highway robber who fed her whole crew and always expected the worst.
 
 ## p10 Falk: Patient, Cruel (man)
 
 - **Inputs:** human man, once a laborer; met as a hunter who barely looked up. Traits shown: Patient, Cruel. Top skill: Athletics; fighting style: none; knows Mining; fights with -; work deal Athletics, Crafting, Intimidation, Cooking, Survival, Tailoring (pick 3); battle deal - (pick 0).
 - **Dealt:** sadist (Patient), paranoid (Patient), daddy (Patient), heartless sellsword (Cruel), bully (Cruel), two-faced (Cruel) · **Stance:** nowhere better to be · **Named:** yes
 - **Took:** sadist · **Persona:** “Cruel sadist”
-- **Trade:** Stone breaker · **Picks:** work ["Survival","Intimidation","Athletics"], battle null, room Ancient · **Speech:** slow, soft, mocking
-- **Greeting:** “Hm. Falk. I track things, and I scare people. Is that your whole company?”
-- **Card line:** “Take your time. I'm enjoying this.” · **Remark:** “Rain soon. Good. Mud slows people.”
-- **Bio:** A quarry laborer who spent years breaking stone and watching men get hurt.
+- **Trade:** Quarryman · **Picks:** work ["Crafting","Intimidation","Athletics"], battle null, room Ancient · **Speech:** slow, soft, mocking
+- **Greeting:** “Well. Falk. I make tools and I'm good at scaring folk. Is the pay slow, or just late?”
+- **Card line:** “Take your time. I'm in no hurry.” · **Remark:** “Rain again. Good. Nobody runs far.”
+- **Bio:** A quarryman who spent years splitting stone and watching others struggle under the load.
 
-## p11 Tomoe: Reckless, Gregarious (woman)
+## p11 Tova: Reckless, Gregarious (woman)
 
 - **Inputs:** human woman, once a monk; met as a drifter at the back table. Traits shown: Reckless, Gregarious. Top skill: Animal Handling; fighting style: Holy; knows Animal Handling; fights with -; work deal Athletics, Nature (pick 1); battle deal Spirit, Magic (pick 1).
 - **Dealt:** blood knight (Reckless), smug tease (Reckless), loose cannon (Reckless), tease (Gregarious), gyaru (Gregarious), queen bee (Gregarious) · **Stance:** strictly business · **Named:** no
-- **Took:** gyaru · **Persona:** “Reckless gyaru”
-- **Trade:** Warrior monk · **Picks:** work ["Athletics"], battle ["Spirit"], room Martial · **Speech:** loud, cheerful, bold
-- **Greeting:** “Oh, hi! I climb and run fast. So, is the pay good, or what?”
-- **Card line:** “Hey, boss! Watch me climb this!” · **Remark:** “Ha, this camp is way too quiet!”
-- **Bio:** A warrior monk who left the temple for louder fights and better pay.
+- **Took:** blood knight + tease · **Persona:** “Teasing blood knight”
+- **Trade:** Warrior monk · **Picks:** work ["Athletics"], battle ["Spirit"], room Martial · **Speech:** loud, teasing, eager
+- **Greeting:** “Hey! I run fast and climb anything. Pay's good, right? Where's the fight?”
+- **Card line:** “Just stretching. Wanna spar? I'll go easy.” · **Remark:** “Oh, stew again? Fine, I'm starving!”
+- **Bio:** A warrior monk who left her quiet temple for louder, bloodier company.
 
-## p12 Toren: Quiet, Honest (man)
+## p12 Torrin: Quiet, Honest (man)
 
 - **Inputs:** catfolk man, once a apprentice; met as a sellsword counting coins by the fire. Traits shown: Scarred, Quiet, Honest. Top skill: Athletics; fighting style: Weapon and shield; knows Athletics; fights with -; work deal Animal Handling, Nature (pick 1); battle deal Melee, Magic (pick 1).
 - **Dealt:** cloudcuckoolander (Quiet), the stoic (Quiet), aloof prince (Quiet), himbo (Honest), mercenary professional (Honest), the reliable one (Honest) · **Stance:** sizing you up · **Named:** no
-- **Took:** the stoic + mercenary professional · **Persona:** “Stoic mercenary”
-- **Trade:** Farrier apprentice · **Picks:** work ["Animal Handling"], battle ["Melee"], room Medieval · **Speech:** quiet, blunt
-- **Greeting:** “Hm. Hello. I calm horses. You pay on time, yes?”
-- **Card line:** “Hold still. Almost done.” · **Remark:** “Coin's good. Stew's fine.”
-- **Bio:** A farrier's apprentice turned sellsword, scarred by hooves.
+- **Took:** mercenary professional · **Persona:** “Quiet mercenary”
+- **Trade:** Farrier's apprentice · **Picks:** work ["Animal Handling"], battle ["Melee"], room Medieval · **Speech:** quiet, blunt
+- **Greeting:** “Hm. I calm horses. Do you pay before the fight or after?”
+- **Card line:** “Hold still, girl. Nearly done.” · **Remark:** “Coin's coin. Soup's fine too.”
+- **Bio:** A farrier's apprentice turned sellsword, scarred by a hard kick and a few bad contracts.
 
-## p13 Nomi: Stubborn, Greedy (woman)
+## p13 Noressa: Stubborn, Greedy (woman)
 
 - **Inputs:** catfolk woman, once a witch; met as a fighter pulled from a burning wagon. Traits shown: Sharp-eyed, Stubborn, Greedy. Top skill: Cooking; fighting style: none; knows Intimidation; fights with -; work deal Negotiation, Crafting, Nature, Survival, Athletics, Cooking (pick 3); battle deal - (pick 0).
 - **Dealt:** tomboy (Stubborn), miser (Stubborn), disciplinarian (Stubborn), ojou-sama (Greedy), rogue (Greedy), spoiled rich (Greedy) · **Stance:** strictly business · **Named:** yes
-- **Took:** rogue · **Persona:** “Stubborn rogue”
-- **Trade:** Hedge witch · **Picks:** work ["Nature","Negotiation","Crafting"], battle null, room Arabesque · **Speech:** dry, haggling, blunt
-- **Greeting:** “Hm. I'm Nomi. I know plants. How much is the pay, exactly? Put it in writing.”
-- **Card line:** “Is this part of the pay?” · **Remark:** “Hm, that coin looks clipped.”
-- **Bio:** A hedge witch who sold charms and cures to villagers, never for free.
+- **Took:** miser · **Persona:** “Greedy miser”
+- **Trade:** Hedge witch · **Picks:** work ["Survival","Nature","Negotiation"], battle null, room Arabesque · **Speech:** blunt, stingy
+- **Greeting:** “Hm. Noressa. I track, and I know plants. Is the pay before the fight or after?”
+- **Card line:** “Counting coin. Mine, not yours.” · **Remark:** “Is that soup free?”
+- **Bio:** A hedge witch who sold charms and curses by the coin.
 
-## p14 Ruzan: Fickle, Lustful (man)
+## p14 Rufino: Fickle, Lustful (man)
 
 - **Inputs:** catfolk man, once a merchant; met as a wanderer who bought the whole room a round. Traits shown: Scarred, Fickle, Lustful, Sanguine. Top skill: Smithing; fighting style: Draconic; knows Smithing; fights with -; work deal Negotiation, Intimidation (pick 1); battle deal Melee, Spirit (pick 1).
 - **Dealt:** mood swinger (Fickle), doormat (Fickle), casanova (Fickle), narcissist (Lustful), kanedere (Lustful), lecher (Lustful) · **Stance:** heard you're hiring · **Named:** no
 - **Took:** casanova · **Persona:** “Lustful casanova”
-- **Trade:** Ironmonger · **Picks:** work ["Negotiation"], battle ["Melee"], room Arabesque · **Speech:** smooth, warm, teasing
-- **Greeting:** “Hm, hello. I smith and I bargain. Is the pay any good, or just you?”
-- **Card line:** “Mm, just hammering. Come watch me?” · **Remark:** “Oh, you look lovely in this light.”
-- **Bio:** An ironmonger who sold blades and tools along the trade roads, and wears the scars of bad deals.
+- **Trade:** Silk merchant · **Picks:** work ["Negotiation"], battle ["Melee"], room Arabesque · **Speech:** smooth, warm, teasing
+- **Greeting:** “Hey, you. I do smithing and bargaining. Is that fire yours? Looks cozy.”
+- **Card line:** “Just warming the forge. Join me?” · **Remark:** “Lovely evening for trouble, isn't it?”
+- **Bio:** A silk merchant who sold cloth across three kingdoms and left behind a scar and a few broken hearts.
 
-## p15 Savka: Cynical, Diligent (woman)
+## p15 Sarel: Cynical, Diligent (woman)
 
 - **Inputs:** catfolk woman, once a witch; met as a hunter who barely looked up. Traits shown: Scarred, Cynical, Diligent. Top skill: Nature; fighting style: Dark; knows Nature; fights with -; work deal Negotiation, Intimidation (pick 1); battle deal Magic, Melee (pick 1).
 - **Dealt:** miser (Cynical), genius (Cynical), heartless sellsword (Cynical), by-the-book (Diligent), disciplinarian (Diligent), team mom (Diligent) · **Stance:** nowhere better to be · **Named:** yes
-- **Took:** heartless sellsword · **Persona:** “Diligent heartless sellsword”
-- **Trade:** Bog witch · **Picks:** work ["Intimidation"], battle ["Magic"], room Ancient · **Speech:** dry, blunt, few words
-- **Greeting:** “Hm. Savka. I know weather and plants. Rain's coming. Where do I start?”
-- **Card line:** “Busy. Grinding roots. Don't touch that.” · **Remark:** “Rain again. Of course it is.”
-- **Bio:** A scarred bog witch who brewed cures and curses for coin, until the villages ran her out.
+- **Took:** disciplinarian · **Persona:** “Cynical disciplinarian”
+- **Trade:** Hedge witch · **Picks:** work ["Intimidation"], battle ["Magic"], room Ancient · **Speech:** stern, dry
+- **Greeting:** “Well. I'm Sarel. I scare people and cast spells. Does the pay come on time?”
+- **Card line:** “Eyes on your work, not mine.” · **Remark:** “Boots by the door. Every night.”
+- **Bio:** A hedge witch who sold cures and curses to farm villages until the pyres came.
 
-## p16 Bodin: Chaste, Temperate (man)
+## p16 Bohdan: Chaste, Temperate (man)
 
 - **Inputs:** human man, once a physician; met as a drifter at the back table. Traits shown: Scarred, Chaste, Temperate, Sanguine. Top skill: Nature; fighting style: none; knows Tailoring; fights with -; work deal Lore, Survival, Crafting, Mining, Athletics, Nature (pick 3); battle deal - (pick 0).
 - **Dealt:** gentleman (Chaste), saint (Chaste), zealot (Chaste), daddy (Temperate), workaholic (Temperate), zen master (Temperate) · **Stance:** sizing you up · **Named:** no
-- **Took:** daddy · **Persona:** “Chaste daddy”
-- **Trade:** Field surgeon · **Picks:** work ["Nature","Lore","Survival"], battle null, room Medieval · **Speech:** stern, calm, warm
-- **Greeting:** “Hm. I know plants. Not sure about you yet. Have you eaten today?”
-- **Card line:** “Sorting herbs. Have you eaten yet?” · **Remark:** “Good bread today. Eat before you fight.”
-- **Bio:** A scarred field surgeon who stitched soldiers up on the battlefield.
+- **Took:** saint · **Persona:** “Temperate saint”
+- **Trade:** Field surgeon · **Picks:** work ["Nature","Lore","Crafting"], battle null, room Medieval · **Speech:** gentle, warm, dry humor
+- **Greeting:** “Um, hello. I know herbs and mend wounds. Is that stew for everyone, or just you?”
+- **Card line:** “Just boiling clean cloth. Care to hold this?” · **Remark:** “Ah, good bread. Better than camp porridge.”
+- **Bio:** A scarred field surgeon who stitched soldiers through hard wars and kept his good cheer.
 
-## p17 Dalila: Deceitful, Brave (woman)
+## p17 Dahlia: Deceitful, Brave (woman)
 
 - **Inputs:** catfolk woman, once a mercenary; met as a sellsword counting coins by the fire. Traits shown: Fat, Deceitful, Brave. Top skill: Smithing; fighting style: Two-handed graceful; knows Doctor; fights with -; work deal Smithing, Crafting, Mining, Intimidation (pick 2); battle deal Melee, Ranged (pick 1).
 - **Dealt:** queen bee (Deceitful), stepford smiler (Deceitful), femme fatale (Deceitful), crusader (Brave), hot-blooded (Brave), blood knight (Brave) · **Stance:** heard you're hiring · **Named:** yes
-- **Took:** femme fatale + hot-blooded · **Persona:** “Hot-blooded femme fatale”
-- **Trade:** Sellsword · **Picks:** work ["Smithing","Intimidation"], battle ["Melee"], room Arabesque · **Speech:** warm, teasing, bold
-- **Greeting:** “Hm, hello. Dalila. I work a forge and I scare folks. Is the pay good, or just good talk?”
-- **Card line:** “Mind the fire, darling. Need something from me?” · **Remark:** “Another bowl? Oh, you spoil me, darling.”
-- **Bio:** A sellsword who fought for any purse and talked her way out of every debt.
+- **Took:** femme fatale + blood knight · **Persona:** “Femme fatale blood knight”
+- **Trade:** Sellsword · **Picks:** work ["Smithing","Intimidation"], battle ["Melee"], room Arabesque · **Speech:** purring, sly, smooth
+- **Greeting:** “Hello. Dahlia. I work a forge and I'm good at scaring folks. Does the pay come on time here?”
+- **Card line:** “Oh, just counting. Care to guess how much?” · **Remark:** “Mm, more stew? Don't mind if I do.”
+- **Bio:** A sellsword who fought for whoever paid best and counted every coin twice.
 
-## p18 Nedrick: Kind, Lazy (man)
+## p18 Nello: Kind, Lazy (man)
 
 - **Inputs:** dragonkin man, once a apprentice; met as a fighter pulled from a burning wagon. Traits shown: Fat, Kind, Lazy, Pessimist. Top skill: Roguery; fighting style: Firearm; knows Crafting; fights with -; work deal Athletics, Roguery, Negotiation, Survival (pick 2); battle deal Ranged, Magic (pick 1).
 - **Dealt:** deredere (Kind), delinquent (Kind), saint (Kind), nemuidere (Lazy), glutton (Lazy), lecher (Lazy) · **Stance:** sizing you up · **Named:** no
 - **Took:** glutton · **Persona:** “Kind glutton”
-- **Trade:** Baker's apprentice · **Picks:** work ["Negotiation","Survival"], battle ["Magic"], room Japanese · **Speech:** slow, gloomy, gentle
-- **Greeting:** “Hm. You're the leader? I haggle and I mend. Is there food, or will we starve?”
-- **Card line:** “Mm, still chewing. Is there more?” · **Remark:** “Bread's nice. It'll be gone soon.”
-- **Bio:** A baker's apprentice who minded the ovens and ate the day's mistakes.
+- **Trade:** Alchemist apprentice · **Picks:** work ["Negotiation","Survival"], battle ["Magic"], room Ancient · **Speech:** slow, gloomy, gentle
+- **Greeting:** “Hello. I mend things and I haggle. You look like trouble, though. Is there supper?”
+- **Card line:** “Still mending. It'll probably break again.” · **Remark:** “Oh, good, bread. Is there more?”
+- **Bio:** An alchemist's apprentice who mixed salves and tonics until his master's wagon burned.
 
-## p19 Isarel: Wrathful, Zealous (woman)
+## p19 Isryn: Wrathful, Zealous (woman)
 
 - **Inputs:** elf woman, once a sailor; met as a wanderer who bought the whole room a round. Traits shown: Sharp-eyed, Wrathful, Zealous. Top skill: Nature; fighting style: none; knows Athletics; fights with -; work deal Survival, Tailoring, Negotiation, Nature, Mining, Cooking (pick 3); battle deal - (pick 0).
 - **Dealt:** bully (Wrathful), vengeful (Wrathful), delinquent (Wrathful), yandere (Zealous), loyal retainer (Zealous), crusader (Zealous) · **Stance:** nowhere better to be · **Named:** yes
 - **Took:** crusader · **Persona:** “Wrathful crusader”
-- **Trade:** Masthead lookout · **Picks:** work ["Survival","Nature","Cooking"], battle null, room Elven · **Speech:** blunt, fierce, preachy
-- **Greeting:** “Hm. Isarel. I read weather. That sword of yours looks dull. Who are we fighting?”
-- **Card line:** “Who left this rope frayed? Answer me.” · **Remark:** “Clear sky tonight. Shame to waste it.”
-- **Bio:** A masthead lookout who spotted reefs and raiders from the crow's nest and swore by her sea god.
+- **Trade:** Masthead lookout · **Picks:** work ["Survival","Nature","Cooking"], battle null, room Elven · **Speech:** blunt, fierce, scornful
+- **Greeting:** “Isryn. I read weather and tracks. Nothing better to do. Is that lot always this slow?”
+- **Card line:** “Who moved my rope? Speak up.” · **Remark:** “Fish stew again? Fine. Pass it.”
+- **Bio:** A masthead lookout who called reefs and raiders from the crow's nest.
 
-## p20 Tomasi: Gregarious, Deceitful (man)
+## p20 Tomaris: Gregarious, Deceitful (man)
 
 - **Inputs:** catfolk man, once a noble; met as a hunter who barely looked up. Traits shown: Weak, Gregarious, Deceitful. Top skill: Lore; fighting style: Single weapon; knows Lore; fights with -; work deal Nature, Negotiation (pick 1); battle deal Melee, Spirit (pick 1).
 - **Dealt:** stepford smiler (Gregarious), tease (Gregarious), shameless flirt (Gregarious), secret pervert (Deceitful), braggart (Deceitful), casanova (Deceitful) · **Stance:** you need me · **Named:** no
 - **Took:** braggart · **Persona:** “Friendly braggart”
-- **Trade:** Spice baron · **Picks:** work ["Negotiation"], battle ["Spirit"], room Arabesque · **Speech:** chatty, boastful, smooth
-- **Greeting:** “Oh, hello! I haggle. Best in the land, really. You're lucky I came. Is the pay any good?”
-- **Card line:** “Ha! Counting your coins. I'd have done it faster.” · **Remark:** “I once fought twenty men. Maybe ten.”
-- **Bio:** A ruined spice baron who talked his way through court and creditors.
+- **Trade:** Viscount · **Picks:** work ["Negotiation"], battle ["Spirit"], room Arabesque · **Speech:** chatty, boastful, slick
+- **Greeting:** “Hey, friend. I haggle better than anyone. You need me. Is that stew all you've got?”
+- **Card line:** “Don't worry, I've got this. Mostly.” · **Remark:** “Oh, lovely, a fire! Finally, some civilization.”
+- **Bio:** A viscount's son who talked his way through court until his debts and lies caught up with him.
 
-## p21 Brigan: Proud, Cruel, Greedy (man)
+## p21 Briggan: Proud, Cruel, Greedy (man)
 
 - **Inputs:** wolfkin man, once a merchant; met as a drifter at the back table. Traits shown: Proud, Cruel, Greedy. Top skill: Cooking; fighting style: Unorthodox; knows Mining; fights with -; work deal Negotiation, Intimidation, Leadership, Cooking (pick 2); battle deal Magic, Ranged (pick 1).
 - **Dealt:** showman (Proud), hinedere (Proud), sadist (Cruel), kamidere (Cruel), foodie (Greedy), spoiled rich (Greedy) · **Stance:** strictly business · **Named:** yes
 - **Took:** kamidere · **Persona:** “Greedy kamidere”
-- **Trade:** Moneylender · **Picks:** work ["Negotiation","Intimidation"], battle ["Ranged"], room Rustic · **Speech:** cold, haughty, curt
-- **Greeting:** “Hm. I'm Brigan. I bargain, and I threaten. What's the pay? Make it worth my time.”
-- **Card line:** “Counting my share. Did you need something?” · **Remark:** “Hm, thin soup again. Pay us more.”
-- **Bio:** A wolfkin moneylender who bled debtors dry and called it business.
+- **Trade:** Salt merchant · **Picks:** work ["Negotiation","Intimidation"], battle ["Ranged"], room Rustic · **Speech:** cold, haughty, clipped
+- **Greeting:** “Briggan. I negotiate. Is the pay good? These others look poor. Tell me terms.”
+- **Card line:** “Checking on me? Make it quick.” · **Remark:** “Is this all the coin you have?”
+- **Bio:** A salt merchant who grew rich selling to the desperate.
 
-## p22 Goriel: Humble, Kind, Diligent (woman)
+## p22 Golwen: Humble, Kind, Diligent (woman)
 
 - **Inputs:** elf woman, once a priest; met as a sellsword counting coins by the fire. Traits shown: Humble, Kind, Diligent, Pessimist. Top skill: Roguery; fighting style: none; knows Survival; fights with -; work deal Roguery, Nature, Mining, Tailoring, Negotiation, Intimidation (pick 3); battle deal - (pick 0).
 - **Dealt:** by-the-book (Humble), shundere (Humble), deredere (Kind), rogue (Kind), disciplinarian (Diligent), workaholic (Diligent) · **Stance:** heard you're hiring · **Named:** yes
 - **Took:** shundere + workaholic · **Persona:** “Gloomy workaholic”
-- **Trade:** Hospice priest · **Picks:** work ["Nature","Tailoring","Negotiation"], battle null, room Elven · **Speech:** soft, gloomy, humble
-- **Greeting:** “Um... I'm Goriel. I sew and know herbs. Is the pay even enough?”
-- **Card line:** “Oh, just mending. It won't last.” · **Remark:** “Rain again. Well, the herbs will like it.”
-- **Bio:** A hospice priest who sat with the dying and tended them until the temple emptied.
+- **Trade:** Grove priest · **Picks:** work ["Nature","Tailoring","Negotiation"], battle null, room Elven · **Speech:** quiet, gentle, gloomy
+- **Greeting:** “Hello. I'm Golwen. I work with plants and weather. Is there enough food? Probably not.”
+- **Card line:** “Oh, it's you. Is something wrong?” · **Remark:** “Rain again. Well, it was bound to.”
+- **Bio:** A grove priest who tended a forest shrine until it fell silent.
 
-## p23 Kaelen: Brave, Reckless, Lustful (man)
+## p23 Kaelis: Brave, Reckless, Lustful (man)
 
 - **Inputs:** elf man, once a wizard; met as a fighter pulled from a burning wagon. Traits shown: Skinny, Scarred, Brave, Reckless, Lustful. Top skill: Athletics; fighting style: Beast form; knows Athletics; fights with -; work deal Smithing, Cooking, Survival, Tailoring (pick 2); battle deal Melee, Magic (pick 1).
 - **Dealt:** tough survivor (Brave), knight in shining armor (Brave), klutz (Reckless), masochist (Reckless), bad boy (Lustful), narcissist (Lustful) · **Stance:** nowhere better to be · **Named:** no
 - **Took:** knight in shining armor + bad boy · **Persona:** “Bad boy knight”
-- **Trade:** Pyromancer · **Picks:** work ["Smithing","Survival"], battle ["Magic"], room Elven · **Speech:** cocky, warm, teasing
-- **Greeting:** “Hm, hello. I forge and I track. Is the pay any good, or just the company?”
-- **Card line:** “Still at the forge, boss. Come watch.” · **Remark:** “Warm night. Who's sharing my fire?”
-- **Bio:** A scarred pyromancer who burned through war camps and bedchambers alike.
+- **Trade:** Fire wizard · **Picks:** work ["Survival","Cooking"], battle ["Magic"], room Elven · **Speech:** cocky, teasing, bold
+- **Greeting:** “Hey there. I track and I cook. Nothing better to do. Got any wine?”
+- **Card line:** “Just burning the onions. On purpose, mostly.” · **Remark:** “Is there wine, or just water?”
+- **Bio:** A fire wizard turned wanderer, scarred by his own flames and still running toward every blaze.
 
-## p24 Wilga: Craven, Quiet, Honest (woman)
+## p24 Wirka: Craven, Quiet, Honest (woman)
 
 - **Inputs:** orc woman, once a monk; met as a wanderer who bought the whole room a round. Traits shown: Sharp-eyed, Craven, Quiet, Honest. Top skill: Animal Handling; fighting style: Unarmed; knows Animal Handling; fights with -; work deal Negotiation, Crafting (pick 1); battle deal Ranged, Melee (pick 1).
 - **Dealt:** rookie (Craven), dandere (Craven), shundere (Quiet), kuudere (Quiet), workaholic (Honest), innocent (Honest) · **Stance:** eager · **Named:** yes
 - **Took:** dandere · **Persona:** “Honest dandere”
-- **Trade:** Stable monk · **Picks:** work ["Crafting"], battle ["Ranged"], room Japanese · **Speech:** soft, hesitant, plain
-- **Greeting:** “Um, hello. Wilga. I mend things and calm beasts. Is there a stable?”
-- **Card line:** “Um, this strap is nearly worn through.” · **Remark:** “Oh, the bread's good today.”
-- **Bio:** A stable monk who kept the temple's beasts and left when the fighting came.
+- **Trade:** Shepherd monk · **Picks:** work ["Crafting"], battle ["Melee"], room Japanese · **Speech:** soft, few words, honest
+- **Greeting:** “Well... I'm Wirka. I mend things. Is the pay weekly? I hope you'll take me.”
+- **Card line:** “Just mending this strap. Want it tighter?” · **Remark:** “Bread's fresh. I checked twice.”
+- **Bio:** A shepherd monk who calmed temple beasts on high slopes until she left the cloister.
 
-## p25 Tavren: Calm, Patient, Cynical (man)
+## p25 Tavik: Calm, Patient, Cynical (man)
 
 - **Inputs:** wolfkin man, once a hunter; met as a hunter who barely looked up. Traits shown: Skinny, Calm, Patient, Cynical, Pessimist. Top skill: Athletics; fighting style: none; knows Survival; fights with -; work deal Mining, Negotiation, Intimidation, Cooking, Crafting, Athletics (pick 3); battle deal - (pick 0).
 - **Dealt:** kuudere (Calm), manipulator (Calm), gentle giant (Patient), vengeful (Patient), cynic (Cynical), deadpan snarker (Cynical) · **Stance:** heard you're hiring · **Named:** no
-- **Took:** cynic · **Persona:** “Patient cynic”
-- **Trade:** Trapper · **Picks:** work ["Crafting","Cooking","Athletics"], battle null, room Rustic · **Speech:** dry, flat, unhurried
-- **Greeting:** “Hm. Hello. I cook and mend gear. This camp won't last the winter, will it?”
-- **Card line:** “Snares are set. Nothing will come.” · **Remark:** “Rain again. Of course it is.”
-- **Bio:** A trapper who set snares in the high pinewoods and sold pelts to anyone who would pay.
+- **Took:** cynic · **Persona:** “Calm cynic”
+- **Trade:** Trapper · **Picks:** work ["Crafting","Cooking","Athletics"], battle null, room Rustic · **Speech:** dry, flat, quiet
+- **Greeting:** “Heard you need people. I cook, I mend things. Stew's probably cold, right?”
+- **Card line:** “Checking the snares. They'll be empty.” · **Remark:** “Stew again. Fine. Could be worse.”
+- **Bio:** A lean wolfkin trapper who waited out cold woods for thin catches.
 
-## p26 Sevra: Stubborn, Zealous, Chaste (woman)
+## p26 Selka: Stubborn, Zealous, Chaste (woman)
 
 - **Inputs:** wolfkin woman, once a officer; met as a drifter at the back table. Traits shown: Stubborn, Zealous, Chaste, Pessimist. Top skill: Leadership; fighting style: Single weapon; knows Leadership; fights with -; work deal Lore, Nature (pick 1); battle deal Melee, Magic (pick 1).
 - **Dealt:** honor-bound (Stubborn), sourpuss (Stubborn), crusader (Zealous), knight templar (Zealous), zen master (Chaste), zealot (Chaste) · **Stance:** you need me · **Named:** yes
-- **Took:** sourpuss + crusader · **Persona:** “Sourpuss crusader”
-- **Trade:** Cavalry captain · **Picks:** work ["Lore"], battle ["Melee"], room Gothic · **Speech:** gruff, grim, stiff
-- **Greeting:** “Hm. Sevra. I lead, and I fight up close. You need me. Is the pay ever on time?”
-- **Card line:** “Reading. Don't ask what. You won't like it.” · **Remark:** “Rain again. Of course it is.”
-- **Bio:** A cavalry captain who lost most of her riders and still holds to the creed she swore over them.
+- **Took:** honor-bound · **Persona:** “Zealous honor-bound”
+- **Trade:** Garrison captain · **Picks:** work ["Lore"], battle ["Melee"], room Gothic · **Speech:** blunt, grim, stern
+- **Greeting:** “Selka. I read old writing and I lead. That tent will leak. You need me.”
+- **Card line:** “Checking the watch list. It's wrong.” · **Remark:** “Rain by dusk. It always is.”
+- **Bio:** A garrison captain who held a lost fort and kept her oath.
 
-## p27 Stogar: Fickle, Gregarious, Temperate (man)
+## p27 Stovik: Fickle, Gregarious, Temperate (man)
 
 - **Inputs:** orc man, once a knight; met as a sellsword counting coins by the fire. Traits shown: Sharp-eyed, Fickle, Gregarious, Temperate. Top skill: Doctor; fighting style: Holy; knows Doctor; fights with -; work deal Tailoring, Nature (pick 1); battle deal Spirit, Ranged (pick 1).
 - **Dealt:** cloudcuckoolander (Fickle), trickster (Fickle), nerd (Gregarious), smooth talker (Gregarious), consummate professional (Temperate), gentleman (Temperate) · **Stance:** you need me · **Named:** no
-- **Took:** gentleman + trickster · **Persona:** “Gentleman trickster”
-- **Trade:** Hospitaller knight · **Picks:** work ["Nature"], battle ["Ranged"], room Martial · **Speech:** chatty, courteous, teasing
-- **Greeting:** “Oh, hello. I shoot, and I patch wounds. You look short-handed, friend. Is the pay fair?”
-- **Card line:** “Sorting herbs, boss. Care to guess which cures?” · **Remark:** “Lovely evening for an ambush, isn't it?”
-- **Bio:** A Hospitaller knight who guarded pilgrim roads and tended the wounded, now a sellsword.
+- **Took:** trickster + gentleman · **Persona:** “Gentleman trickster”
+- **Trade:** Knight Errant · **Picks:** work ["Nature"], battle ["Ranged"], room Martial · **Speech:** polite, teasing, chatty
+- **Greeting:** “Well, well. The boss. I shoot and I read weather. You need me, so pay well?”
+- **Card line:** “Watching the clouds. Rain by dusk, I'd say.” · **Remark:** “Pardon me, is that stew for sharing?”
+- **Bio:** A former knight errant who rode the roads for lords and now sells his bow.
 
 ## p28 Darga: Wrathful, Deceitful, Lazy (woman)
 
 - **Inputs:** orc woman, once a farmer; met as a fighter pulled from a burning wagon. Traits shown: Tall, Sharp-eyed, Wrathful, Deceitful, Lazy. Top skill: Leadership; fighting style: none; knows Leadership; fights with -; work deal Crafting, Cooking, Intimidation, Nature (pick 2); battle deal - (pick 0).
 - **Dealt:** tsundere (Wrathful), delinquent (Wrathful), mysterious (Deceitful), femme fatale (Deceitful), yottadere (Lazy), coward (Lazy) · **Stance:** owes you · **Named:** yes
-- **Took:** delinquent · **Persona:** “Deceitful delinquent”
-- **Trade:** Pig farmer · **Picks:** work ["Intimidation","Nature"], battle null, room Martial · **Speech:** gruff, sly, slow
-- **Greeting:** “Hm. Darga. I scare folks and I know plants. I owe you. Where's my bunk?”
-- **Card line:** “Sorting seeds. Go on, count them yourself.” · **Remark:** “Rain by dusk. My knee says so.”
-- **Bio:** A tall pig farmer who ran her pens by bullying the hands and dodging chores herself.
+- **Took:** delinquent · **Persona:** “Lazy delinquent”
+- **Trade:** Wheat farmer · **Picks:** work ["Nature","Intimidation"], battle null, room Medieval · **Speech:** gruff, sly, drawling
+- **Greeting:** “Well. I'm Darga. I know plants. I scare people too. I owe you, so... is the bed soft?”
+- **Card line:** “Watching the garden? Rain does the work.” · **Remark:** “Fine bread. Bit burnt, though.”
+- **Bio:** A tall wheat farmer who kept her fields by scaring off thieves, until the fire.
 
-## p29 Yaren: Kind, Cynical, Fickle (man)
+## p29 Yarrow: Kind, Cynical, Fickle (man)
 
 - **Inputs:** elf man, once a hunter; met as a wanderer who bought the whole room a round. Traits shown: Clumsy, Kind, Cynical, Fickle. Top skill: Animal Handling; fighting style: Unarmed; knows Animal Handling; fights with -; work deal Intimidation, Doctor, Negotiation, Survival (pick 2); battle deal Spirit, Melee (pick 1).
 - **Dealt:** saint (Kind), gentle giant (Kind), hinedere (Cynical), cynic (Cynical), nervous wreck (Fickle), casanova (Fickle) · **Stance:** trial run · **Named:** no
-- **Took:** gentle giant + cynic · **Persona:** “Gentle giant cynic”
-- **Trade:** Stag hunter · **Picks:** work ["Survival","Doctor"], battle ["Melee"], room Elven · **Speech:** dry, gentle, mumbling
-- **Greeting:** “Um, hi. I track and I patch wounds. You always have this much mud in camp?”
-- **Card line:** “Oh, it's you. Checking up?” · **Remark:** “Hm, the stew's only a little burnt.”
-- **Bio:** An elf stag hunter who knocked over more traps than he set.
+- **Took:** saint + cynic · **Persona:** “Saintly cynic”
+- **Trade:** Stag hunter · **Picks:** work ["Survival","Doctor"], battle ["Spirit"], room Elven · **Speech:** dry, gentle, wavering
+- **Greeting:** “Um, I track. I patch wounds. That stew smells fine. Probably. I'll stay and see.”
+- **Card line:** “Oh, it's you. Checking up on me?” · **Remark:** “Soup again. Well, it's warm, at least.”
+- **Bio:** An elf stag hunter who tracked deer for years and still trips over roots.
 
 ## p30 Sarka: Proud, Quiet, Diligent (woman)
 
 - **Inputs:** dragonkin woman, once a thug; met as a hunter who barely looked up. Traits shown: Fat, Scarred, Proud, Quiet, Diligent. Top skill: Doctor; fighting style: Dark; knows Doctor; fights with -; work deal Cooking, Mining (pick 1); battle deal Ranged, Magic (pick 1).
 - **Dealt:** ice queen (Proud), ojou-sama (Proud), kuudere (Quiet), cloudcuckoolander (Quiet), obsessive (Diligent), workaholic (Diligent) · **Stance:** heard you're hiring · **Named:** yes
-- **Took:** kuudere · **Persona:** “Proud kuudere”
-- **Trade:** Debt collector · **Picks:** work ["Cooking"], battle ["Ranged"], room Rustic · **Speech:** quiet, blunt, dry
-- **Greeting:** “Hm. Sarka. I cook. Heard you need hands. Where's the kitchen?”
-- **Card line:** “Onions. Stand out of my light.” · **Remark:** “Stew's done. Eat before it cools.”
-- **Bio:** A debt collector who broke doors and knees for a dock lender.
+- **Took:** workaholic · **Persona:** “Proud workaholic”
+- **Trade:** Debt collector · **Picks:** work ["Mining"], battle ["Ranged"], room Medieval · **Speech:** quiet, proud, steady
+- **Greeting:** “Hello. Sarka. I dig. I heard you need hands. Where's the rock?”
+- **Card line:** “Stand back. Rock won't move itself.” · **Remark:** “Good rock today. Hard and honest.”
+- **Bio:** A debt collector who leaned on late payers.

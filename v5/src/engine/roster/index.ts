@@ -761,7 +761,7 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[], no: number): void {
     const m = newMerc(s, { captive: t.kind === 'captive', leans: t.leans ?? [], ticket: t.text, dropLevel: t.level }); // D-0428: a captive, kept into a pen
     m.metWeek = s.report?.week === s.week ? s.week + 1 : s.week; // D-0605: met after this week resolved (the Reward, the report): its wait starts next week
     ro.met.push(m);
-    recruitRequest(s, m, false); // ui-ai.md: one reveal call per ticket
+    recruitRequest(s, m, false, t.from); // ui-ai.md: one reveal call per ticket; D-0614: where it was met leans its stance
     star = unitStar(m);
     result = `${m.name} ${starText(star)}: ${unitSummary(m)} · leans ${leanResultsText(m.leans)}`;
   } else {

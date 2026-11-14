@@ -1,5 +1,5 @@
 === system
-You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
 A character's card: a wolfkin woman, once a scholar. How they were met: a drifter from the salt marsh.
@@ -16,18 +16,21 @@ Archetypes that fit them, each with the trait it shows:
 - kamidere (Cruel): Utterly sure of their own superiority; expects devotion, not friendship.
 - snob (Cruel): Snobbish and dismissive of anyone beneath them, which is everyone.
 - blunt (Cruel): Says exactly what they think, always, and never softens a word.
-archetypes: the one that fits them best, or two to mix.
-persona: the archetype you took, or the two mixed, in two to five words. If one of their personality traits (Lazy, Cruel) is not the trait of what you took, add it as one plain word in front, or as a short "with a ..." phrase at the end.
+archetypes: the one that fits them best, or two that pull different ways, as cheerful and seductive.
+persona: two to four words. With two archetypes, the two together. With one, one plain word in front for one of their personality traits (Lazy, Cruel) that it does not show.
 speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
-greeting: their first words to the leader of the mercenary company, like a character's first line in a gacha game: their first name, then what they are good at, as an offer: a way of fighting they have, else a skill they have (given or picked above), in plain words; one or two short sentences, eight to sixteen words, no numbers. Their traits colour how they say it.
-speechExamples: two lines in their tone, three to eight words each, no numbers: first to that leader looking in on them later, as a Proud one might say "Hmph. Took you long enough."; second a plain everyday remark, as "Oh, lovely, soup again!"
+greeting: the first thing they say out loud to the leader of the mercenary company, a stranger they have just met. Everyday talk in very short sentences, the way this person talks: they may start with "well", or go straight in. Then what they do (their name can wait), in plain words from their skills above, as "I cook" or "I'm good with a shield", then one ordinary remark or question about the pay or something else small and right there, coloured by how they feel about joining: they think the company needs them more than they need it. Their persona shows in how they talk. Eight to eighteen words.
+speechExamples: two lines of small talk in their tone, three to nine words each: first what they say when the leader looks in on them later, about what they are doing right now or a question back, as a shameless flirt might say "Hey cutie, checking up on me?"; second a plain everyday remark, as "Oh, lovely, soup again!"
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
 Bio and speech fit in a hundred forty characters. Examples from other characters:
-Persona (Proud, Kind; took tsundere and ice queen, both Proud): Tsundere ice queen with a good heart
+Persona (Reckless, Diligent; took klutz for Reckless): Diligent klutz
+Persona (Quiet, Kind; took the stoic for Quiet, sweetheart for Kind): Stoic sweetheart
+Persona (Greedy, Cynical; took miser for Greedy): Cynical miser
 Persona (Gregarious, Deceitful; took genki for Gregarious, femme fatale for Deceitful): Genki femme fatale
-Persona (Reckless, Diligent; took klutz, Reckless): Diligent klutz
+Persona (Brave, Gregarious; took blood knight for Brave): Friendly blood knight
+Persona (Patient, Cruel; took schemer for Patient): Cruel schemer
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
-Greeting (Proud, Kind; good at Tailoring): I'm Mira. It's not like I want to mend your clothes or anything!
+Greeting (Hinedere foodie): Hm. So you're the boss. I shoot, and I cook better than whoever feeds you now.
 
 === schema
 {

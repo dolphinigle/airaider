@@ -159,8 +159,20 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
   };
 }
 
-/** D-0298, D-0304, D-0309: a met Stranger (roster's reveal) or a starter (fixed: the engine's skill picks stand, as v4's). */
-export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
+/** D-0614, D-0622: a merc's stance toward joining, with its weight in the deal: spread over six, "eager" rare. */
+export const STANCES: readonly [string, number][] = [
+  ["heard you're hiring", 3], ['strictly business', 3], ['sizing you up', 3], ['you need me', 3], ['nowhere better to be', 3], ['trial run', 3], ['eager', 1],
+];
+/** D-0614: how it was met leans the stance: a Stranger found on a quest was got out of trouble by the company, so half the time it owes you. */
+export function dealStance(key: string, met?: Ticket['from']): string {
+  const xs: readonly [string, number][] = met === 'quest' ? [...STANCES, ['owes you', STANCES.reduce((a, [, w]) => a + w, 0)]] : STANCES;
+  let h = hash(`${key}:stance`) % xs.reduce((a, [, w]) => a + w, 0);
+  for (const [x, w] of xs) { if (h < w) return x; h -= w; }
+  return xs[0]![0];
+}
+
+/** D-0298, D-0304, D-0309: a met Stranger (roster's reveal) or a starter (fixed: the engine's skill picks stand, as v4's). `met`: where its ticket came from (D-0614: it leans the stance). */
+export function recruitRequest(s: GameState, m: Merc, fixed: boolean, met?: Ticket['from']): void {
   const d = m.deal;
   if (!d) return;
   const key = `${s.seed}:${m.id}`;
@@ -178,6 +190,8 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
     battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },
     styles: d.styles, initial: hashPick(`${key}:initial`, INITIALS), atom: hashPick(`${key}:atom`, ATOMS), ...(quirk ? { quirk } : {}),
     archetypes: unitArchetypes(s.seed, m), // D-0619
+    // D-0614, D-0622: a merc's greeting is dealt its stance and whether it gives the name (about half); a captive has no greeting (D-0613)
+    ...(m.captive ? {} : { stance: dealStance(key, met), named: hash(`${key}:named`) % 2 === 0 }),
     fallback: { name: m.name, persona: m.persona ?? '', archetypes: m.archetypes ?? [], speech: m.speech ?? '', speechExamples: voiceExamples(m), bio: m.backstory, greeting: greetingOf(s, m), work: d.picked.work, battle: d.picked.battle, room: m.wants[0]?.value ?? '' },
   });
 }
@@ -286,10 +300,6 @@ export function line(x: unknown, max: number, o: { min?: number; m?: boolean } =
   if (o.m && !s.includes('{m}')) return null;
   return s;
 }
-/** a unit's first name, and whether a line holds it as a whole word (any case) (D-0610: the greeting introduces the unit) */
-export const firstName = (name: string): string => name.trim().split(/\s+/)[0] ?? '';
-export const namesIn = (text: string, first: string): boolean =>
-  !!first && new RegExp(`(^|[^\\p{L}])${first.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^\\p{L}])`, 'iu').test(text);
 /** names: Latin letters, spaces, hyphens and apostrophes (the game's names are romanized) */
 export const NAME = /^[\p{Script=Latin}\p{M}'’ -]+$/u;
 const nameOf = (x: unknown, max: number, min = 2): string | null => { const s = line(x, max, { min }); return s && NAME.test(s) ? s : null; };
@@ -361,10 +371,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
         f('speechExamples', xs.length ? xs : null);
       }
       if ('speechExample' in out) f('speechExample', out.speechExample === '' ? '' : shortUtterance(out.speechExample));
-      if ('greeting' in out) { // D-0594; D-0610: the self-introduction holds the unit's first name (the reply's name, else the unit's own)
-        const g = greetingUtterance(out.greeting), first = firstName(typeof ok.name === 'string' ? ok.name : String(req.fallback.name));
-        f('greeting', g && namesIn(g, first) ? g : null);
-      }
+      if ('greeting' in out) f('greeting', greetingUtterance(out.greeting)); // D-0594; D-0622: the name is dealt, not checked (D-0614)
       break;
     }
     case 'abilities': {
@@ -499,7 +506,7 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   if (Array.isArray(ok.speechExamples)) m.speechExamples = ok.speechExamples as string[];
   if (typeof ok.speechExample === 'string') m.speechExample = ok.speechExample;
   if (typeof ok.bio === 'string') m.backstory = ok.bio;
-  if (typeof ok.greeting === 'string' && namesIn(ok.greeting, firstName(m.name))) m.greeting = ok.greeting; // D-0594; D-0610: its own name (a refused name keeps the stock line)
+  if (typeof ok.greeting === 'string') m.greeting = ok.greeting; // D-0594
   const bg = m.traits.find(t => t.kind === 'background');
   if (bg && typeof ok.background === 'string' && ok.background.toLowerCase() !== bg.name.toLowerCase()) bg.skin = ok.background;
   say(ev, `${m.name}${bg?.skin ? `, once a ${bg.skin.toLowerCase()}` : ''}: ${m.backstory}`);

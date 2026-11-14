@@ -1,5 +1,5 @@
 === system
-You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
 A character's card: a dragonkin woman, once a farmer. How they were met: a chained smuggler from the river docks.
@@ -16,15 +16,18 @@ Archetypes that fit them, each with the trait it shows:
 - shundere (Quiet): Gloomy and melancholic for no clear reason; rarely smiles, never quite gives up.
 - by-the-book (Diligent): Obedient and correct; follows orders and rules to the letter and buries their own wants.
 - control freak (Diligent): Needs everyone and everything under their thumb and cannot bear disorder.
-archetypes: the one that fits them best, or two to mix.
-persona: the archetype you took, or the two mixed, in two to five words. If one of their personality traits (Kind, Quiet, Diligent) is not the trait of what you took, add it as one plain word in front, or as a short "with a ..." phrase at the end.
+archetypes: the one that fits them best, or two that pull different ways, as cheerful and seductive.
+persona: two to four words. With two archetypes, the two together. With one, one plain word in front for one of their personality traits (Kind, Quiet, Diligent) that it does not show.
 speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
 speechExamples: two plain everyday remarks in their tone, three to eight words each, no numbers, as "Fine. I will go." or "Oh, lovely, soup again!"
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
 Bio and speech fit in a hundred forty characters. Examples from other characters:
-Persona (Proud, Kind; took tsundere and ice queen, both Proud): Tsundere ice queen with a good heart
+Persona (Reckless, Diligent; took klutz for Reckless): Diligent klutz
+Persona (Quiet, Kind; took the stoic for Quiet, sweetheart for Kind): Stoic sweetheart
+Persona (Greedy, Cynical; took miser for Greedy): Cynical miser
 Persona (Gregarious, Deceitful; took genki for Gregarious, femme fatale for Deceitful): Genki femme fatale
-Persona (Reckless, Diligent; took klutz, Reckless): Diligent klutz
+Persona (Brave, Gregarious; took blood knight for Brave): Friendly blood knight
+Persona (Patient, Cruel; took schemer for Patient): Cruel schemer
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
 
 === schema
