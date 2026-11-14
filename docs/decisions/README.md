@@ -568,4 +568,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0586](D-0586-unit-art-pose-rules-round-2-companions-up-to-tiger-size-on-t.md) | "Unit art pose rules round 2: companions up to tiger size on the character sheet, beast form shown two-in-one, work trade on the sheet, leisure from what the merc likes" | accepted | designer | 2026-11-14 |
 | [D-0587](D-0587-image-trials-and-test-rounds-call-the-api-directly-the-batch.md) | Image trials and test rounds call the API directly; the Batch API is for full set runs | accepted | designer | 2026-11-14 |
 | [D-0588](D-0588-unit-art-the-bulge-hints-the-size-through-the-cloth-the-men-.md) | "Unit art: the bulge hints the size through the cloth (the men's busty), never draws a shape" | accepted | designer | 2026-11-14 |
+| [D-0589](D-0589-a-relic-slot-asks-exactly-one-type-shown-as-that-type-s-pict.md) | A relic slot asks exactly one Type, shown as that Type's picture | accepted | designer | 2026-11-14 |
 <!-- index:end -->
