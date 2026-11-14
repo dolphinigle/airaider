@@ -106,7 +106,6 @@ const HEIGHTS: Record<string, [number, number]> = {
   human: [178, 166], elf: [186, 176], wolfkin: [192, 178], catkin: [168, 156], dragonkin: [205, 188], orc: [200, 184],
 };
 export const BATTLE_CM = 192; // the stage's sprite height (--sh) is a unit this tall
-export const SPLASH_CM = 205; // a splash panel's full height is the tallest unit (a dragonkin man)
 export const unitCm = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number => {
   const k = shownKey(m);
   if (k && V3[k]) return V3[k]!.cm;
