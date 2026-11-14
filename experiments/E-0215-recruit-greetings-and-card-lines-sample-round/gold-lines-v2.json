@@ -1,0 +1,594 @@
+{
+ "notes": "Round 2, written to D-0620 (the 'who says that?' test) after reading real Animal Crossing villager lines (scratchpad artifact/ac-lines.json). DESIGNER-APPROVED ANCHORS, used word for word as the main greeting: p05 Rolgar, p08 Isra, p11 Tora, p12 Torren, p13 Nolwen, p16 Bodo, p21 Briggan, p25 Tarn. p09 Umbriel uses the coordinator's chuunibyou anchor ('I am Umbriel, the Dread Arrow! ...I shoot a bow. Have you eaten today?'), which the designer did not approve separately. p07 Yazren is rewritten to the same level. Every other line is mine. Counts, main greetings (30): sizing you up 5, strictly business 5, you need me 5, heard you're hiring 3, owes you 3 (p03 p18 p23, all from the burning wagon), nowhere better to be 2, eager 2 (p07 p11), trial run 1, no stance 4 (p05 p09 p12 p25). Named 16 of 30. Mean 13 (p02 p04 p10 p13 p14 p15 p17 p21 p25 p26 p28 p29 p30), plus 11 mean alts and 9 mean card lines. Greetings run 10 to 18 words (14 on average), alts 9 to 17, cards 3 to 9. The most common first word on a greeting is 'I' (5: p07 p09 p19 p26 p29), then 'Hey', 'I'm' and 'Hello' (3 each). No first word opens more than 2 card lines. Every alt has a different stance and the opposite name choice from its main greeting. What I took from Animal Crossing: a first meeting is a check on who you are, the name in a plain clause, what they do, and one small remark or question. Sentences are very short, with filler ('Uh', 'Um', 'Hm', 'like'). Personality shows in one habit and one everyday concern (lunch, training, hair, money, being bored). Rude means curt ('Hey, why are you even talking to me?', 'Ah yes, I see you're wearing your...'), not clever. Lines mostly end on a question back. Jokes are the character being silly ('It's like being inside, except you're outside'), not the writer being witty. Facts, all from the data: Kyren Survival; Harka Bowyer plus Ranged; Lucan Caravan Guard plus Cooking; Verena Apothecary/Alchemy; Rolgar Mining, Barley farmer; Olgra Ship's rigger plus Crafting; Yazren Gemcutter plus Mining; Isra Crossbow; Umbriel Ambush archer plus Ranged; Falk Quarryman plus Athletics; Tora Holy plus Spirit; Torren Weapon and shield, Farrier; Nolwen Cooking, Hedge witch/Nature; Rufus Wine merchant, Negotiation, Smithing; Sarka Hedge witch/Nature plus Dark; Bodo Barber-surgeon plus Nature; Dahlia Two-handed; Nello Alchemist's apprentice; Isilwen Ship's lookout, Cooking, Nature; Tobin Spice Baron, Lore, Negotiation; Briggan Ranged, Cooking, Fur trader; Golwen Hospice priest, Nature, Tailoring; Kaelen Fire mage; Wirka Animal Handling, Temple Herbalist; Tarn Trapper, Athletics; Sevra Garrison Captain, Leadership; Stovar Knight Archer plus Doctor; Dagra Hog farmer plus Leadership; Yarin Animal Handling plus Doctor; Sarveth Doctor. Least sure they pass: p10 Falk 'I don't mind hurting people' (a sadist said plainly; it may read as too on the nose); p23 Kaelen 'I don't mind getting hit' (same risk for the masochist); p20 Tobin 'You're lucky I'm here'; p07 Yazren's alt 'Fate brought me here! Also, I heard you're hiring.' (a self-undercutting joke); p19 Isilwen's card 'Did someone wrong you today? Tell me.'; p22 Golwen's card (the thing that 'was in my bag' is a light gag); p27 Stovar's card 'Don't look in your hat.' Coordinator's pass after reading all 30: p29's alt changed (its 'Don't expect a miracle' told the leader not to expect much).",
+ "lines": [
+  {
+   "id": "p01",
+   "persona": "Tough survivor",
+   "archetypes": [
+    "tough survivor"
+   ],
+   "personaWhy": "cool guy and tough survivor overlap; one reads cleaner",
+   "stance": "heard you're hiring",
+   "named": false,
+   "mean": false,
+   "greeting": "You the one hiring? I can live off the land. Don't need much looking after.",
+   "altStance": "nowhere better to be",
+   "altNamed": true,
+   "altMean": false,
+   "alt": "Kyren. I do a bit of storm magic. Not doing anything else this week, anyway.",
+   "card": "Rain's coming. I'd bring the washing in.",
+   "cardMean": false,
+   "voice": "short, dry, unbothered; looks after himself"
+  },
+  {
+   "id": "p02",
+   "persona": "Smug opportunist",
+   "archetypes": [
+    "smug",
+    "opportunist"
+   ],
+   "personaWhy": "one word was thin; smug colours the turncoat",
+   "stance": "strictly business",
+   "named": false,
+   "mean": true,
+   "greeting": "Hey, Chief. I make bows. I shoot 'em better than anyone here. What's it pay?",
+   "altStance": "sizing you up",
+   "altNamed": true,
+   "altMean": false,
+   "alt": "Name's Harka, I make bows. You lot win much? I like being on the winning side.",
+   "card": "Hey, Chief. Anyone paying more than you?",
+   "cardMean": true,
+   "voice": "calls the leader 'Chief'; pleased with herself; asks about money and winning"
+  },
+  {
+   "id": "p03",
+   "persona": "Deadpan sweetheart",
+   "archetypes": [
+    "deadpan snarker",
+    "sweetheart"
+   ],
+   "personaWhy": "kuudere and deadpan overlap; sweetheart adds the stubborn protector",
+   "stance": "owes you",
+   "named": false,
+   "mean": false,
+   "greeting": "Thanks for pulling me out. I guard wagons. I can cook, too.",
+   "altStance": "trial run",
+   "altNamed": true,
+   "altMean": false,
+   "alt": "Lucan. I guard wagons. I'll stay a bit and see. You eaten?",
+   "card": "Made too much stew. You want some?",
+   "cardMean": false,
+   "voice": "flat, few words; quietly feeds people"
+  },
+  {
+   "id": "p04",
+   "persona": "Dim bully",
+   "archetypes": [
+    "bully"
+   ],
+   "personaWhy": "Dim is her trait; explosive only restated bully",
+   "stance": "you need me",
+   "named": true,
+   "mean": true,
+   "greeting": "I'm Verena. I make potions and stuff. Your guys look soft. You want me or what?",
+   "altStance": "heard you're hiring",
+   "altNamed": false,
+   "altMean": true,
+   "alt": "Hey. You. You're the one hiring? I do potions. Don't laugh.",
+   "card": "What're you looking at? ...Oh. Hi.",
+   "cardMean": true,
+   "voice": "loud and pushy, a bit slow; picks on people first"
+  },
+  {
+   "id": "p05",
+   "persona": "Handsome shrinking violet",
+   "archetypes": [
+    "shrinking violet"
+   ],
+   "personaWhy": "violet and dandere overlap; handsome adds the shy hunk",
+   "stance": "none",
+   "named": true,
+   "mean": false,
+   "greeting": "Oh! Um, hi. I'm Rolgar. I'm okay at digging. Is... is that useful?",
+   "altStance": "heard you're hiring",
+   "altNamed": false,
+   "altMean": false,
+   "alt": "Um, someone said you're hiring? I farm. Barley, mostly. Sorry.",
+   "card": "Oh! Um. Hi. Did you need me?",
+   "cardMean": false,
+   "voice": "'Um', trails off, says sorry; no idea he is handsome"
+  },
+  {
+   "id": "p06",
+   "persona": "Gloomy onee-san",
+   "archetypes": [
+    "onee-san"
+   ],
+   "personaWhy": "three stacked; big sister plus her pessimism is one character",
+   "stance": "nowhere better to be",
+   "named": false,
+   "mean": false,
+   "greeting": "Hey, sweetie. I fix things. Ropes, nets, whatever's broken. Might as well be here as anywhere.",
+   "altStance": "trial run",
+   "altNamed": true,
+   "altMean": false,
+   "alt": "Olgra. I used to rig ships. I'll give this a try. Sit up straight, sweetie.",
+   "card": "Sweetie, you've got a button loose.",
+   "cardMean": false,
+   "voice": "'sweetie'; tired and low, but fusses over the leader"
+  },
+  {
+   "id": "p07",
+   "persona": "Sunny chuunibyou",
+   "archetypes": [
+    "chuunibyou"
+   ],
+   "personaWhy": "same as the AI's",
+   "stance": "eager",
+   "named": true,
+   "mean": false,
+   "greeting": "I am Yazren, Breaker of Stone! I cut gems. And I dig. When do we start?",
+   "altStance": "heard you're hiring",
+   "altNamed": false,
+   "altMean": false,
+   "alt": "Fate brought me here! Also, I heard you're hiring. I'm good at digging.",
+   "card": "Behold! A shiny rock! ...Want it?",
+   "cardMean": false,
+   "voice": "grand titles and 'Behold!' in simple words, then something ordinary; cheerful"
+  },
+  {
+   "id": "p08",
+   "persona": "Sleepy freeloader",
+   "archetypes": [
+    "nemuidere",
+    "freeloader"
+   ],
+   "personaWhy": "laid-back and freeloader overlap; sleepy pulls a new way",
+   "stance": "sizing you up",
+   "named": true,
+   "mean": false,
+   "greeting": "Oh, hey... I'm Isra. I shoot a crossbow. Do you guys do lunch?",
+   "altStance": "owes you",
+   "altNamed": false,
+   "altMean": false,
+   "alt": "Thanks for pulling me out... I guess I owe you. I can shoot. Where do I sleep?",
+   "card": "Mm... is it lunch yet?",
+   "cardMean": false,
+   "voice": "slow, drawn out, '...'; thinks about lunch and naps"
+  },
+  {
+   "id": "p09",
+   "persona": "Chuunibyou team mom",
+   "archetypes": [
+    "chuunibyou",
+    "team mom"
+   ],
+   "personaWhy": "team mom blends with grandeur; gentle giant fit no archer",
+   "stance": "none",
+   "named": true,
+   "mean": false,
+   "greeting": "I am Umbriel, the Dread Arrow! ...I shoot a bow. Have you eaten today?",
+   "altStance": "you need me",
+   "altNamed": false,
+   "altMean": false,
+   "alt": "The shadows told me you need an archer. Do you have a coat? It's cold out.",
+   "card": "Fear me! ...Also, your soup's getting cold.",
+   "cardMean": false,
+   "voice": "dark, grand name for herself, then mothering: meals, coats"
+  },
+  {
+   "id": "p10",
+   "persona": "Sadistic heartless sellsword",
+   "archetypes": [
+    "sadist",
+    "heartless sellsword"
+   ],
+   "personaWhy": "same as the AI's",
+   "stance": "strictly business",
+   "named": false,
+   "mean": true,
+   "greeting": "I'm strong and I don't mind hurting people. Day rate, up front.",
+   "altStance": "sizing you up",
+   "altNamed": true,
+   "altMean": false,
+   "alt": "Falk. I cut stone. Got many fights coming up? I hope so.",
+   "card": "Someone fell in the mud. I laughed.",
+   "cardMean": false,
+   "voice": "quiet, patient, flat; enjoys other people's pain"
+  },
+  {
+   "id": "p11",
+   "persona": "Gyaru blood knight",
+   "archetypes": [
+    "blood knight",
+    "gyaru"
+   ],
+   "personaWhy": "same as the AI's",
+   "stance": "eager",
+   "named": true,
+   "mean": false,
+   "greeting": "Heyyy, I'm Tora! I do holy magic. Like, the hitting kind. We fighting soon?",
+   "altStance": "sizing you up",
+   "altNamed": false,
+   "altMean": true,
+   "alt": "Your crew looks kinda boring. I do holy magic. You guys ever fight?",
+   "card": "Ugh, so bored. Can we hit something?",
+   "cardMean": false,
+   "voice": "'Heyyy', 'like', 'kinda'; bored unless there's a fight"
+  },
+  {
+   "id": "p12",
+   "persona": "Stoic himbo",
+   "archetypes": [
+    "the stoic",
+    "himbo"
+   ],
+   "personaWhy": "reliable and stoic overlap; himbo adds simple sweetness",
+   "stance": "none",
+   "named": true,
+   "mean": false,
+   "greeting": "Uh, hi. Torren. I'm good with a shield. That's about it.",
+   "altStance": "heard you're hiring",
+   "altNamed": false,
+   "altMean": false,
+   "alt": "Heard you're hiring. I shoe horses. And I hold a shield.",
+   "card": "Fed the horses. Should I feed them again?",
+   "cardMean": false,
+   "voice": "few words, simple, earnest; not quick"
+  },
+  {
+   "id": "p13",
+   "persona": "Sharp-eyed miser",
+   "archetypes": [
+    "miser"
+   ],
+   "personaWhy": "rogue repeated miser's greed; sharp-eyed is her own trait",
+   "stance": "strictly business",
+   "named": true,
+   "mean": true,
+   "greeting": "I'm Nolwen. I cook. What's the pay? No, tell me now.",
+   "altStance": "owes you",
+   "altNamed": false,
+   "altMean": true,
+   "alt": "Thanks for the wagon thing. I know herbs. I still want paying.",
+   "card": "Who left the lamp on? That's oil.",
+   "cardMean": true,
+   "voice": "blunt, quick; every coin counts"
+  },
+  {
+   "id": "p14",
+   "persona": "Kanedere casanova",
+   "archetypes": [
+    "casanova",
+    "kanedere"
+   ],
+   "personaWhy": "lecher repeated casanova; kanedere suits a wine merchant",
+   "stance": "sizing you up",
+   "named": false,
+   "mean": true,
+   "greeting": "Hello, gorgeous. I sell wine, and I'm good at haggling. So, are you rich?",
+   "altStance": "strictly business",
+   "altNamed": true,
+   "altMean": false,
+   "alt": "I'm Rufus. I fix gear and I haggle. I'll want a cut, love.",
+   "card": "Back again, love? Did you bring coin?",
+   "cardMean": false,
+   "voice": "'gorgeous', 'love'; flirts, then asks about money"
+  },
+  {
+   "id": "p15",
+   "persona": "Cynical disciplinarian",
+   "archetypes": [
+    "disciplinarian"
+   ],
+   "personaWhy": "two jobs glued; one archetype plus her cynicism",
+   "stance": "sizing you up",
+   "named": true,
+   "mean": true,
+   "greeting": "Sarka. I know herbs. Your camp's a mess, you know.",
+   "altStance": "trial run",
+   "altNamed": false,
+   "altMean": true,
+   "alt": "I'll give you a month. I know plants, and some dark magic. Don't be late.",
+   "card": "You're late. Again.",
+   "cardMean": true,
+   "voice": "curt, orders; notices mess and lateness, expects little"
+  },
+  {
+   "id": "p16",
+   "persona": "Cheerful daddy",
+   "archetypes": [
+    "daddy"
+   ],
+   "personaWhy": "saint and zen overlap; Sanguine warms the stern father",
+   "stance": "you need me",
+   "named": true,
+   "mean": false,
+   "greeting": "Hey there, kiddo! Name's Bodo. I patch people up. You sleeping okay? You look tired.",
+   "altStance": "trial run",
+   "altNamed": false,
+   "altMean": false,
+   "alt": "Ha! Let's try a season, kiddo. I stitch cuts and know my herbs.",
+   "card": "Hey, kiddo. Where's it hurt?",
+   "cardMean": false,
+   "voice": "'kiddo', 'Ha!'; warm, checks if you sleep, eat, hurt"
+  },
+  {
+   "id": "p17",
+   "persona": "Femme fatale blood knight",
+   "archetypes": [
+    "femme fatale",
+    "blood knight"
+   ],
+   "personaWhy": "same as the AI's",
+   "stance": "strictly business",
+   "named": false,
+   "mean": true,
+   "greeting": "Hello, darling. I fight with a big sword. Pay me on time.",
+   "altStance": "eager",
+   "altNamed": true,
+   "altMean": false,
+   "alt": "I'm Dahlia, darling. I fight. When's the next one?",
+   "card": "Darling, I'm bored. Is there a fight?",
+   "cardMean": false,
+   "voice": "'darling', smooth and short; wants pay and fights"
+  },
+  {
+   "id": "p18",
+   "persona": "Deredere glutton",
+   "archetypes": [
+    "deredere",
+    "glutton"
+   ],
+   "personaWhy": "same as the AI's",
+   "stance": "owes you",
+   "named": true,
+   "mean": false,
+   "greeting": "You saved me! Thank you! I'm Nello. I mix potions. Are you hungry? I'm starving.",
+   "altStance": "nowhere better to be",
+   "altNamed": false,
+   "altMean": false,
+   "alt": "Hi! I mix potions. I don't have anywhere to be. Is there food here?",
+   "card": "Here, try this. It's so good.",
+   "cardMean": false,
+   "voice": "open and warm, exclamations; food first, shares it"
+  },
+  {
+   "id": "p19",
+   "persona": "Vengeful crusader",
+   "archetypes": [
+    "vengeful",
+    "crusader"
+   ],
+   "personaWhy": "same as the AI's",
+   "stance": "sizing you up",
+   "named": false,
+   "mean": false,
+   "greeting": "I was a ship's lookout. I've got good eyes. So who do you lot fight?",
+   "altStance": "strictly business",
+   "altNamed": true,
+   "altMean": false,
+   "alt": "Isilwen. I cook, and I know the land. I'll want fair pay.",
+   "card": "Did someone wrong you today? Tell me.",
+   "cardMean": false,
+   "voice": "serious, a bit hard; cares who is in the wrong"
+  },
+  {
+   "id": "p20",
+   "persona": "Braggart tease",
+   "archetypes": [
+    "braggart",
+    "tease"
+   ],
+   "personaWhy": "same as the AI's",
+   "stance": "you need me",
+   "named": true,
+   "mean": false,
+   "greeting": "Tobin! I'm kind of a big deal in spices. I read a lot, too. You're lucky I'm here.",
+   "altStance": "sizing you up",
+   "altNamed": false,
+   "altMean": true,
+   "alt": "Nice place. Smaller than mine. I know spices, and I can haggle anyone down.",
+   "card": "Did I ever tell you how rich I was?",
+   "cardMean": false,
+   "voice": "talks himself up, teases the leader; chatty"
+  },
+  {
+   "id": "p21",
+   "persona": "Hinedere foodie",
+   "archetypes": [
+    "hinedere",
+    "foodie"
+   ],
+   "personaWhy": "three stacked; foodie adds the cook under the sneer",
+   "stance": "you need me",
+   "named": false,
+   "mean": true,
+   "greeting": "Hm. So you're the boss. I shoot, and I cook better than whoever feeds you now.",
+   "altStance": "strictly business",
+   "altNamed": true,
+   "altMean": true,
+   "alt": "Briggan. I trade furs. I'll shoot for you, if the pay's right.",
+   "card": "Chew your food. Honestly.",
+   "cardMean": true,
+   "voice": "'Hm.'; sniffy and proud, but cares that you eat well"
+  },
+  {
+   "id": "p22",
+   "persona": "Shundere rogue",
+   "archetypes": [
+    "shundere",
+    "rogue"
+   ],
+   "personaWhy": "long tail cut; rogue explains her Roguery skill",
+   "stance": "heard you're hiring",
+   "named": false,
+   "mean": false,
+   "greeting": "Hello... I heard you need people. I was a priest. I know herbs, and I can sew.",
+   "altStance": "nowhere better to be",
+   "altNamed": true,
+   "altMean": false,
+   "alt": "I'm Golwen. I don't really have anywhere to go. I'm good with my hands.",
+   "card": "Sorry... was this yours? It was in my bag.",
+   "cardMean": false,
+   "voice": "soft, sad, '...', says sorry; things end up in her bag"
+  },
+  {
+   "id": "p23",
+   "persona": "Masochist bad boy",
+   "archetypes": [
+    "masochist",
+    "bad boy"
+   ],
+   "personaWhy": "three stacked; masochist gives the scars their grin",
+   "stance": "owes you",
+   "named": false,
+   "mean": false,
+   "greeting": "Thanks for getting me out. I do fire magic. Got any fights? I don't mind getting hit.",
+   "altStance": "sizing you up",
+   "altNamed": true,
+   "altMean": true,
+   "alt": "Kaelen. Fire mage. So, are you the rules type? I hate rules.",
+   "card": "Look, new scar. Pretty good, right?",
+   "cardMean": false,
+   "voice": "cocky, grins at pain, shows off scars; hates rules"
+  },
+  {
+   "id": "p24",
+   "persona": "Honest dandere",
+   "archetypes": [
+    "dandere"
+   ],
+   "personaWhy": "dandere and kuudere overlap; honest is the short tail",
+   "stance": "nowhere better to be",
+   "named": true,
+   "mean": false,
+   "greeting": "...Hi. Wirka. I'm good with animals. I don't talk much.",
+   "altStance": "trial run",
+   "altNamed": false,
+   "altMean": false,
+   "alt": "...I know herbs. And animals. I'll try it. If that's okay.",
+   "card": "...Your horse likes me.",
+   "cardMean": false,
+   "voice": "'...', very short, honest; animals over people"
+  },
+  {
+   "id": "p25",
+   "persona": "Cynical kuudere",
+   "archetypes": [
+    "kuudere",
+    "cynic"
+   ],
+   "personaWhy": "drops the third word; patience adds nothing",
+   "stance": "none",
+   "named": true,
+   "mean": true,
+   "greeting": "Tarn. I set traps. Is this going to take long?",
+   "altStance": "nowhere better to be",
+   "altNamed": false,
+   "altMean": true,
+   "alt": "Nothing better to do. I set snares. I walk far. Don't make it a thing.",
+   "card": "Fine. Same as yesterday.",
+   "cardMean": true,
+   "voice": "flat, short; wants the talk over with"
+  },
+  {
+   "id": "p26",
+   "persona": "Honor-bound sourpuss",
+   "archetypes": [
+    "honor-bound",
+    "sourpuss"
+   ],
+   "personaWhy": "crusader repeated honor-bound; sourpuss adds never-pleased captain",
+   "stance": "sizing you up",
+   "named": false,
+   "mean": true,
+   "greeting": "I ran a garrison. I lead and I fight. Do you keep your word? Most don't.",
+   "altStance": "strictly business",
+   "altNamed": true,
+   "altMean": true,
+   "alt": "Sevra. I can lead. I'll take orders if they make sense. Pay on time.",
+   "card": "Your guards were asleep again.",
+   "cardMean": true,
+   "voice": "stiff, sour, expects the worst; cares about promises and discipline"
+  },
+  {
+   "id": "p27",
+   "persona": "Gentleman trickster",
+   "archetypes": [
+    "gentleman",
+    "trickster"
+   ],
+   "personaWhy": "three stacked; manners hiding pranks pull against each other",
+   "stance": "heard you're hiring",
+   "named": true,
+   "mean": false,
+   "greeting": "Good day! I hear you're hiring. I'm Stovar. Archer, and a bit of a doctor.",
+   "altStance": "trial run",
+   "altNamed": false,
+   "altMean": false,
+   "alt": "Pleased to meet you! Mind if I try a few weeks? I'm a fair shot.",
+   "card": "Good morning, captain! Don't look in your hat.",
+   "cardMean": false,
+   "voice": "polite and cheerful, 'captain'; little pranks"
+  },
+  {
+   "id": "p28",
+   "persona": "Lazy delinquent",
+   "archetypes": [
+    "delinquent"
+   ],
+   "personaWhy": "Her hog-farm swagger is a delinquent's; one archetype, lazy is the unseen trait",
+   "stance": "trial run",
+   "named": false,
+   "mean": true,
+   "greeting": "Yeah, I raised hogs. I can boss people around. I'm not lifting stuff, though.",
+   "altStance": "owes you",
+   "altNamed": true,
+   "altMean": true,
+   "alt": "Dagra. You pulled me out, so I'll stick around. Don't expect me to work hard.",
+   "card": "What? I'm resting my eyes.",
+   "cardMean": false,
+   "voice": "slouchy, rude, bossy; dodges work"
+  },
+  {
+   "id": "p29",
+   "persona": "Cynical saint",
+   "archetypes": [
+    "saint",
+    "cynic"
+   ],
+   "personaWhy": "three stacked; fickle cannot show in a line",
+   "stance": "you need me",
+   "named": false,
+   "mean": true,
+   "greeting": "I look after animals, and people. Your lot look like they need it.",
+   "altStance": "heard you're hiring",
+   "altNamed": true,
+   "altMean": false,
+   "alt": "Yarin. Heard you're hiring. I treat wounds. Animals mostly, but people too.",
+   "card": "Bless you. You still look awful.",
+   "cardMean": true,
+   "voice": "kind hands, dry mouth; tells you you look rough"
+  },
+  {
+   "id": "p30",
+   "persona": "Diligent ice queen",
+   "archetypes": [
+    "ice queen"
+   ],
+   "personaWhy": "kuudere and proud overlap; ice queen plus diligent",
+   "stance": "strictly business",
+   "named": true,
+   "mean": true,
+   "greeting": "Sarveth. I set bones. I don't do small talk. What's the rate?",
+   "altStance": "sizing you up",
+   "altNamed": false,
+   "altMean": true,
+   "alt": "You're in charge? I see. I'm a doctor. I'll decide if this works.",
+   "card": "Hold still. Don't thank me.",
+   "cardMean": true,
+   "voice": "cold, clipped, 'I see.'; does the work, no chat"
+  }
+ ]
+}

@@ -1,0 +1,469 @@
+{
+ "types": {
+  "lazy": [
+   {
+    "line": "Yaaawn. I'm not really a morning person. You seem peppy, though! Oh, I'm just babbling. Don't mind me--no one ever does. Have we met before, <catchphrase>? I'm <name>. I'm sure I'll be seeing you around.",
+    "game": "Animal Crossing (GameCube)",
+    "context": "first ever meeting",
+    "url": "https://nookipedia.com/wiki/Lazy/Animal_Crossing_dialogue"
+   },
+   {
+    "line": "Hey, my name's <Lazy>! Do you live here? It's nice to meet ya. I'm hunkering down on this island today in full vacation mode! I'll be exploring today, so say hi if you see me again! If I look lost, it's, uh...probably because I'm lost.",
+    "game": "New Horizons",
+    "context": "hotel guest, first meeting (stranger)",
+    "url": "https://nookipedia.com/wiki/Lazy/New_Horizons_dialogue"
+   },
+   {
+    "line": "Hi there! Are you from this island? I'm here camping. Do you camp? You gotta try it sometime. It's like being inside, except you're outside, <catchphrase>!",
+    "game": "New Horizons",
+    "context": "campsite visitor, first meeting",
+    "url": "https://nookipedia.com/wiki/Lazy/New_Horizons_dialogue"
+   },
+   {
+    "line": "I'm here camping in town, so you'll be seeing me around for a bit! Fruit, fish, shellfish... What's the best thing to eat here? A huh huh huh! You gotta eat the local food when you travel, <catchphrase>.",
+    "game": "New Leaf",
+    "context": "camper, first conversation",
+    "url": "https://nookipedia.com/wiki/Lazy/New_Leaf_dialogue"
+   },
+   {
+    "line": "Tents are a lot more comfortable than I thought. They're so comfy, I'm napping even more than usual.",
+    "game": "New Leaf",
+    "context": "camper small talk",
+    "url": "https://nookipedia.com/wiki/Lazy/New_Leaf_dialogue"
+   },
+   {
+    "line": "Whatcha doing, <catchphrase>? I'm just hangin' out, talkin' to the bugs.",
+    "game": "New Horizons",
+    "context": "greeting",
+    "url": "https://nookipedia.com/wiki/Lazy/New_Horizons_dialogue"
+   },
+   {
+    "line": "Hey, ya. Nice weather for a walk, huh?",
+    "game": "New Horizons",
+    "context": "talked to again",
+    "url": "https://nookipedia.com/wiki/Lazy/New_Horizons_dialogue"
+   },
+   {
+    "line": "Morning, <catchphrase>.",
+    "game": "Animal Crossing (GameCube)",
+    "context": "greeting",
+    "url": "https://nookipedia.com/wiki/Lazy/Animal_Crossing_dialogue"
+   },
+   {
+    "line": "Yeah, so, what did you need me for, <catchphrase>?",
+    "game": "Animal Crossing (GameCube)",
+    "context": "greeting follow-up",
+    "url": "https://nookipedia.com/wiki/Lazy/Animal_Crossing_dialogue"
+   }
+  ],
+  "jock": [
+   {
+    "line": "Yo! You one of the locals here? Cool! I'm <Jock>. Just on a bit of a vacation, y'know? Normally I like to camp--rough it a little bit--but I'm in a kind of \"recovery and rehydrate\" phase. That means I've been bored out of my mind. Glad you stopped by to spice things up, <catchphrase>!",
+    "game": "New Horizons",
+    "context": "hotel guest, first meeting (stranger)",
+    "url": "https://nookipedia.com/wiki/Jock/New_Horizons_dialogue"
+   },
+   {
+    "line": "Yo! How's it going? They call me Mega-Arm <Jock>. Er...the \"Mega-Arm\" thing is actually what I call me. But I really am all about arm day, <catchphrase>! Anyway, thanks for hosting me. This place is awesome!",
+    "game": "New Horizons",
+    "context": "camper, first meeting",
+    "url": "https://nookipedia.com/wiki/Jock/New_Horizons_dialogue"
+   },
+   {
+    "line": "(personal greeting)! Workin' those legs?",
+    "game": "New Horizons",
+    "context": "talked to outside",
+    "url": "https://nookipedia.com/wiki/Jock/New_Horizons_dialogue"
+   },
+   {
+    "line": "(personal greeting)! You bringin' it?",
+    "game": "New Horizons",
+    "context": "talked to outside",
+    "url": "https://nookipedia.com/wiki/Jock/New_Horizons_dialogue"
+   },
+   {
+    "line": "Heya! Is it weight-training time?",
+    "game": "New Horizons",
+    "context": "talked to again",
+    "url": "https://nookipedia.com/wiki/Jock/New_Horizons_dialogue"
+   },
+   {
+    "line": "You don't need to check up on me so much, (catchphrase). I'm all good here.",
+    "game": "New Horizons",
+    "context": "talked to again",
+    "url": "https://nookipedia.com/wiki/Jock/New_Horizons_dialogue"
+   },
+   {
+    "line": "Heya, <player>! Whatcha want, <catchphrase>?",
+    "game": "New Leaf",
+    "context": "greeting",
+    "url": "https://nookipedia.com/wiki/Jock/New_Leaf_dialogue"
+   },
+   {
+    "line": "Heya, <player>! You training today, <catchphrase>? Don't slack just 'cause it's sunny!",
+    "game": "New Leaf",
+    "context": "greeting",
+    "url": "https://nookipedia.com/wiki/Jock/New_Leaf_dialogue"
+   },
+   {
+    "line": "Stop it, <username>! I am not a bug and I will not be squished!",
+    "game": "New Horizons",
+    "context": "hit with a net (angry)",
+    "url": "https://animalcrossing.fandom.com/wiki/Jock"
+   }
+  ],
+  "cranky": [
+   {
+    "line": "...!! What's with all the noise, <catchphrase>!? I don't like mornings, and I don't like morning people, so how's about you go away, hmm? Wait, I don't think we've met. Sorry for being rude, since you did come over here just to say hi, <catchphrase>. Let's just forget about it, <catchphrase>. I'm <name>. Maybe I'll see you around, <catchphrase>!",
+    "game": "Animal Crossing (GameCube)",
+    "context": "first ever meeting",
+    "url": "https://nookipedia.com/wiki/Cranky/Animal_Crossing_dialogue"
+   },
+   {
+    "line": "What, so you think you can just come up and start talking to me out of the blue? Well? Huh. You're <name>? Well that's just swell,and you only came here to say hi.",
+    "game": "Animal Crossing (GameCube)",
+    "context": "first ever meeting (opening, quoted as on page incl. its typo)",
+    "url": "https://nookipedia.com/wiki/Cranky/Animal_Crossing_dialogue"
+   },
+   {
+    "line": "Hey there, kiddo. You're a resident here, yeah? The name's <Cranky>. Thought I'd visit your island for a little spell, you know? Don't plan on stayin' long, but I'm lookin' forward to takin' in the sights, <catchphrase>!",
+    "game": "New Horizons",
+    "context": "hotel guest, first meeting (stranger)",
+    "url": "https://nookipedia.com/wiki/Cranky/New_Horizons_dialogue"
+   },
+   {
+    "line": "You again, huh? Don't you have anywhere else you could be, <player>?",
+    "game": "Animal Crossing (GameCube)",
+    "context": "greeting",
+    "url": "https://nookipedia.com/wiki/Cranky/Animal_Crossing_dialogue"
+   },
+   {
+    "line": "Hey, why are you even talking to me, <catchphrase>?",
+    "game": "Animal Crossing (GameCube)",
+    "context": "greeting follow-up",
+    "url": "https://nookipedia.com/wiki/Cranky/Animal_Crossing_dialogue"
+   },
+   {
+    "line": "Well, quit wasting my time, <catchphrase>!",
+    "game": "Animal Crossing (GameCube)",
+    "context": "player says no",
+    "url": "https://nookipedia.com/wiki/Cranky/Animal_Crossing_dialogue"
+   },
+   {
+    "line": "Oh. Hey, <player>. Whaddya want from me? <catchphrase>?",
+    "game": "New Leaf",
+    "context": "greeting",
+    "url": "https://nookipedia.com/wiki/Cranky/New_Leaf_dialogue"
+   },
+   {
+    "line": "All right, you... You got some kinda problem or something? What's your deal, <player>?",
+    "game": "New Leaf",
+    "context": "greeting",
+    "url": "https://nookipedia.com/wiki/Cranky/New_Leaf_dialogue"
+   },
+   {
+    "line": "I feel like a big bag of garbage in the morning, <catchphrase>!",
+    "game": "Animal Crossing (GameCube)",
+    "context": "greeting (morning)",
+    "url": "https://nookipedia.com/wiki/Cranky/Animal_Crossing_dialogue"
+   },
+   {
+    "line": "I got nothing to say to you right now.",
+    "game": "New Horizons",
+    "context": "talking after making them upset",
+    "url": "https://nookipedia.com/wiki/Cranky/New_Horizons_dialogue"
+   },
+   {
+    "line": "(in the morning) Urrrruh... Can't quit yawnin'! Shoulda slept in today.",
+    "game": "New Horizons",
+    "context": "general",
+    "url": "https://nookipedia.com/wiki/Cranky/New_Horizons_dialogue"
+   }
+  ],
+  "smug": [
+   {
+    "line": "Hey, you're a local, right? The name's <Smug>. Ha HA! That's how I laugh. I'll be here for a little while, laughing sometimes and fake-crying other times... Ah, the life of a performer...",
+    "game": "New Horizons",
+    "context": "camper, first meeting",
+    "url": "https://nookipedia.com/wiki/Smug/New_Horizons_dialogue"
+   },
+   {
+    "line": "Heya! I looked so mysterious that you had to come talk to me, right? Well, the name's <Smug>! I'm just here on vacation.",
+    "game": "New Horizons",
+    "context": "hotel guest, first meeting (opening)",
+    "url": "https://nookipedia.com/wiki/Smug/New_Horizons_dialogue"
+   },
+   {
+    "line": "Heya! Are you from around here? I'm kinda on vacation, just relaxing and focus-grouping a few things... So far, I like what I'm seeing.",
+    "game": "New Horizons",
+    "context": "camper, first meeting (opening)",
+    "url": "https://nookipedia.com/wiki/Smug/New_Horizons_dialogue"
+   },
+   {
+    "line": "Wazzup, <player>?",
+    "game": "New Horizons",
+    "context": "first meeting of the day",
+    "url": "https://nookipedia.com/wiki/Smug/New_Horizons_dialogue"
+   },
+   {
+    "line": "Hey hey, <player>.",
+    "game": "New Horizons",
+    "context": "first meeting of the day",
+    "url": "https://nookipedia.com/wiki/Smug/New_Horizons_dialogue"
+   },
+   {
+    "line": "Alright, you got my attention. What's up, <catchphrase>?",
+    "game": "New Horizons",
+    "context": "meeting again",
+    "url": "https://nookipedia.com/wiki/Smug/New_Horizons_dialogue"
+   },
+   {
+    "line": "Hi. Seems quiet today, huh? Like, too quiet. [Catchphrase].",
+    "game": "New Leaf",
+    "context": "greeting",
+    "url": "https://animalcrossing.fandom.com/wiki/Guide:Smug_dialogues_(New_Leaf)"
+   },
+   {
+    "line": "How goes it, [player]! If I may be so bold, you're looking as cool as a fair number of cucumbers.",
+    "game": "New Leaf",
+    "context": "greeting",
+    "url": "https://animalcrossing.fandom.com/wiki/Guide:Smug_dialogues_(New_Leaf)"
+   },
+   {
+    "line": "Whoa. You again? We're meeting a lot today, [catchphrase].",
+    "game": "New Leaf",
+    "context": "greeting",
+    "url": "https://animalcrossing.fandom.com/wiki/Guide:Smug_dialogues_(New_Leaf)"
+   }
+  ],
+  "normal": [
+   {
+    "line": "Oh, hello! You live here, right? It's so nice to meet you. I'm <Normal>. I've been so looking forward to visiting <island>! My trip won't be very long, but I'm sure it'll be good, <catchphrase>.",
+    "game": "New Horizons",
+    "context": "hotel guest, first meeting (stranger)",
+    "url": "https://nookipedia.com/wiki/Normal/New_Horizons_dialogue"
+   },
+   {
+    "line": "Say, you're from <island>, right? I'm <Normal>. Uh, hi! Sorry for just jumping right into a conversation...",
+    "game": "New Horizons",
+    "context": "hotel guest, first meeting (opening)",
+    "url": "https://nookipedia.com/wiki/Normal/New_Horizons_dialogue"
+   },
+   {
+    "line": "Hi there! Do you live here? You're so lucky--I'm just visiting, <catchphrase>. I'm <Normal>, by the way.",
+    "game": "New Horizons",
+    "context": "camper, first meeting (opening)",
+    "url": "https://nookipedia.com/wiki/Normal/New_Horizons_dialogue"
+   },
+   {
+    "line": "<player>, hey! Nice to see you!",
+    "game": "New Horizons",
+    "context": "first meeting of the day",
+    "url": "https://nookipedia.com/wiki/Normal/New_Horizons_dialogue"
+   },
+   {
+    "line": "Hello again. Doing all right, <catchphrase>?",
+    "game": "New Leaf",
+    "context": "greeting",
+    "url": "https://nookipedia.com/wiki/Normal/New_Leaf_dialogue"
+   },
+   {
+    "line": "Hi, <player>. Need to chat about something, <catchphrase>?",
+    "game": "New Leaf",
+    "context": "greeting",
+    "url": "https://nookipedia.com/wiki/Normal/New_Leaf_dialogue"
+   },
+   {
+    "line": "Is everything all right? You look kind of tired. Maybe you should take a break. Drink some <beverage> or something, and rest awhile.",
+    "game": "unspecified (Fandom quote list)",
+    "context": "small talk",
+    "url": "https://animalcrossing.fandom.com/wiki/Normal"
+   },
+   {
+    "line": "<player>, do you have a cup on you?",
+    "game": "unspecified (Fandom quote list)",
+    "context": "small talk",
+    "url": "https://animalcrossing.fandom.com/wiki/Normal"
+   }
+  ],
+  "peppy": [
+   {
+    "line": "Hey! It's nice to meet you! I'm <Peppy>! You live on this island, right? I'm camping here! Going to kick back and chill on <island> for a bit. Let's hang out while I'm here!",
+    "game": "New Horizons",
+    "context": "camper, first meeting",
+    "url": "https://nookipedia.com/wiki/Peppy/New_Horizons_dialogue"
+   },
+   {
+    "line": "Hi, hi! Oh, you live here? How fab! Call me <Peppy>!",
+    "game": "New Horizons",
+    "context": "hotel guest, first meeting (opening)",
+    "url": "https://nookipedia.com/wiki/Peppy/New_Horizons_dialogue"
+   },
+   {
+    "line": "Hi there! Do you, like, need me for anything?",
+    "game": "New Leaf",
+    "context": "greeting",
+    "url": "https://nookipedia.com/wiki/Peppy/New_Leaf_dialogue"
+   },
+   {
+    "line": "Having a total blast, <catchphrase>?",
+    "game": "New Horizons",
+    "context": "greeting",
+    "url": "https://nookipedia.com/wiki/Peppy/New_Horizons_dialogue"
+   },
+   {
+    "line": "Hiiii, <player>... Are you here to hang out with me?",
+    "game": "New Horizons",
+    "context": "greeting",
+    "url": "https://nookipedia.com/wiki/Peppy/New_Horizons_dialogue"
+   },
+   {
+    "line": "Guess what! I was playing single-player hide-and-seek, and I won! I am so bored.",
+    "game": "New Horizons",
+    "context": "greeting (last sentence in small text)",
+    "url": "https://nookipedia.com/wiki/Peppy/New_Horizons_dialogue"
+   },
+   {
+    "line": "Out shopping, <player>? I, like, LOVE window-shopping here! And regular shopping too.",
+    "game": "New Horizons",
+    "context": "meeting in a shop",
+    "url": "https://nookipedia.com/wiki/Peppy/New_Horizons_dialogue"
+   },
+   {
+    "line": "You love to yak, don't you? Me TOO! Let's talk!",
+    "game": "unspecified (Fandom quote list)",
+    "context": "small talk",
+    "url": "https://animalcrossing.fandom.com/wiki/Peppy"
+   },
+   {
+    "line": "When moving in: \"I should unpack my furniture first... but my clothes will get even more wrinkly, <catchphrase>!\"",
+    "game": "unspecified (Fandom quote list)",
+    "context": "moving in",
+    "url": "https://animalcrossing.fandom.com/wiki/Peppy"
+   }
+  ],
+  "snooty": [
+   {
+    "line": "Well, you're not a shy one, are you? My name's <Snooty>. How kind of you to stop by.",
+    "game": "New Horizons",
+    "context": "camper, first meeting (opening)",
+    "url": "https://nookipedia.com/wiki/Snooty/New_Horizons_dialogue"
+   },
+   {
+    "line": "If I'm not mistaken, you're from <island>. Am I right? Oh, don't mind me, darling. I'm just visiting. I'm <Snooty>. Well, it's been a pleasure to meet you, and I'm sure I'll see you around.",
+    "game": "New Horizons",
+    "context": "hotel guest, first meeting (stranger)",
+    "url": "https://nookipedia.com/wiki/Snooty/New_Horizons_dialogue"
+   },
+   {
+    "line": "Oh my. What is it, <catchphrase>?",
+    "game": "New Horizons",
+    "context": "meeting again",
+    "url": "https://nookipedia.com/wiki/Snooty/New_Horizons_dialogue"
+   },
+   {
+    "line": "Ah yes, I see you're wearing your <clothing item>.",
+    "game": "New Horizons",
+    "context": "commenting on player's clothes",
+    "url": "https://nookipedia.com/wiki/Snooty/New_Horizons_dialogue"
+   },
+   {
+    "line": "Your <clothing item> is fabulous, but isn't it a tad low-key for you?",
+    "game": "New Horizons",
+    "context": "commenting on player's clothes",
+    "url": "https://nookipedia.com/wiki/Snooty/New_Horizons_dialogue"
+   },
+   {
+    "line": "Ugh! I don't know what to do with my hair today! All this humidity is making it impossible to style.",
+    "game": "New Horizons",
+    "context": "small talk (rain)",
+    "url": "https://nookipedia.com/wiki/Snooty/New_Horizons_dialogue"
+   },
+   {
+    "line": "Stop shouting! I'm right here, I can hear you fine, <catchphrase>!",
+    "game": "unspecified (Fandom quote list)",
+    "context": "small talk",
+    "url": "https://animalcrossing.fandom.com/wiki/Snooty"
+   },
+   {
+    "line": "<player>, you do talk a lot, you know that, <catchphrase>?",
+    "game": "unspecified (Fandom quote list)",
+    "context": "small talk",
+    "url": "https://animalcrossing.fandom.com/wiki/Snooty"
+   },
+   {
+    "line": "What can I do for you, <player>, <catchphrase>?",
+    "game": "New Leaf",
+    "context": "greeting",
+    "url": "https://nookipedia.com/wiki/Snooty/New_Leaf_dialogue"
+   }
+  ],
+  "sisterly": [
+   {
+    "line": "Oh, hey, it's...you? Yeah, I'm pretty sure I don't know you, so let's fix that. The name's <name>!",
+    "game": "New Horizons",
+    "context": "hotel guest, first meeting (opening)",
+    "url": "https://nookipedia.com/wiki/Big_sister/New_Horizons_dialogue"
+   },
+   {
+    "line": "Um... So do you always go around chatting with strangers like this, or am I special, <catchphrase>? Bwa ha ha! It's cool. I'm just messin' with you. You're from here, right? The name's <name>.",
+    "game": "New Horizons",
+    "context": "hotel guest, first meeting (opening)",
+    "url": "https://nookipedia.com/wiki/Big_sister/New_Horizons_dialogue"
+   },
+   {
+    "line": "Oh! Hope I'm not interruptin' you or nothin'. I'm just out here campin'! So you live here, right? It's really nice! I'm kinda jealous, <catchphrase>.",
+    "game": "New Horizons",
+    "context": "camper, first meeting",
+    "url": "https://nookipedia.com/wiki/Big_sister/New_Horizons_dialogue"
+   },
+   {
+    "line": "Yo yo yo, <player>! Feelin' psyched, <catchphrase>?",
+    "game": "New Horizons",
+    "context": "first meeting of the day",
+    "url": "https://nookipedia.com/wiki/Big_sister/New_Horizons_dialogue"
+   },
+   {
+    "line": "You again, <catchphrase>? Didja forget something last time?",
+    "game": "New Horizons",
+    "context": "meeting again",
+    "url": "https://nookipedia.com/wiki/Big_sister/New_Horizons_dialogue"
+   },
+   {
+    "line": "You again! Is this island not big enough for the both of us? Do we need a bigger island, <catchphrase>?",
+    "game": "New Horizons",
+    "context": "meeting again",
+    "url": "https://nookipedia.com/wiki/Big_sister/New_Horizons_dialogue"
+   },
+   {
+    "line": "Ahh... This weather rocks. I kinda wanna just lay out and enjoy the weather, <catchphrase>.",
+    "game": "New Horizons",
+    "context": "small talk (clear weather)",
+    "url": "https://nookipedia.com/wiki/Big_sister/New_Horizons_dialogue"
+   },
+   {
+    "line": "<Player name>, you're lookin' at me weird! <catchphrase>!",
+    "game": "unspecified (Fandom quote list)",
+    "context": "small talk",
+    "url": "https://animalcrossing.fandom.com/wiki/Sisterly"
+   },
+   {
+    "line": "Quit showerin' me with attention or you're gonna give me a complex.",
+    "game": "unspecified (Fandom quote list)",
+    "context": "small talk",
+    "url": "https://animalcrossing.fandom.com/wiki/Sisterly"
+   }
+  ]
+ },
+ "findings": [
+  "First meetings in New Horizons happen with strangers (campsite and hotel guests) and are shaped the same way across all eight types: a check on who you are ('You're from here, right?' / 'You live here, right?'), the name dropped in plainly ('I'm <Normal>.' / 'The name's <Cranky>.' / 'Call me <Peppy>!'), what they are doing right now (camping, a short stay), and one small remark. No backstory, no lore, nothing about who they were.",
+  "The name comes as a plain clause, often mid-line or even last, and sometimes with an aside about the name itself ('Oh, I also have a name.', 'Er...the \"Mega-Arm\" thing is actually what I call me.'). Nobody opens with a title or epithet except as a joke they immediately undercut.",
+  "Sentences are very short and use the simplest words: 'Hey, ya. Nice weather for a walk, huh?' / 'Oh my. What is it?' / 'Whaddya want from me?' Daily greetings are mostly 3 to 10 words; even long intros are a chain of short spoken sentences, never a built sentence with a turn in it.",
+  "The personality lives in verbal habits and the one everyday thing each type cares about: lazy talks food, naps and bugs ('What's the best thing to eat here?'); jock talks training ('Workin' those legs?', 'Is it weight-training time?'); snooty talks hair, clothes and manners; peppy talks fun, shopping, being bored ('I am so bored.'); smug talks how he looks and laughs at himself ('Ha HA! That's how I laugh.'); sisterly is blunt, teasing, matey ('You again, <catchphrase>? Didja forget something last time?'); normal is polite and asks if you're tired.",
+  "Rudeness is plain and small. The old cranky lines are curt questions and complaints, not insults with craft: 'You again, huh? Don't you have anywhere else you could be?' / 'Hey, why are you even talking to me?' / 'Well, quit wasting my time!' / 'I feel like a big bag of garbage in the morning.' Snooty is rude by understatement and a raised eyebrow: 'Ah yes, I see you're wearing your <clothing item>.' / 'Your <clothing item> is fabulous, but isn't it a tad low-key for you?' / 'You do talk a lot, you know that?'",
+  "The original cranky first meeting is the model for a mean introduction: grumble at the stranger ('What's with all the noise? I don't like mornings'), then the name, plainly. Mood first, facts second.",
+  "The jokes are dumb on purpose and self-deflating ('It's like being inside, except you're outside'; 'If I look lost, it's, uh...probably because I'm lost'; 'I'm more than just my biceps. I'm my triceps too!'). The humour comes from the character being a bit silly, never from the writer being clever. Hesitation and filler ('Uh, hi!', 'Um...', 'Er...', 'y'know', 'like,') are common and make it sound spoken.",
+  "Lines end on an ordinary question or a casual sign-off far more than on a statement ('Do you camp?', 'Whatcha want?', 'You doing good?', 'See you around!'). A question back to the player is the default way to close a line."
+ ],
+ "gaps": "Sources: Nookipedia raw wikitext for each type's New Horizons dialogue page (sisterly is filed there as 'Big sister'), the New Leaf pages, and the original GameCube pages (only cranky and lazy have those), plus the Animal Crossing Fandom personality pages where Nookipedia had nothing. Gaps: (1) New Horizons has no first-meeting dialogue for a villager who moves in that I could find as a list, and the Mystery Tour page has no tourist dialogue; the stranger first meetings used here are NH campers and hotel guests (the hotel is the Happy Home Paradise expansion) plus first-ever meetings from the original game (cranky and lazy only). (2) In NH even cranky and snooty first meetings are friendly; the curt, rude register is mostly from the original game and New Leaf greetings, plus NH lines for upset villagers and clothing comments. (3) Lines marked 'unspecified (Fandom quote list)' come from Fandom personality pages that do not name the game. (4) I shortened a few long intros, marked '(opening)': each one is the exact first part of the line, nothing reworded. Placeholders like <catchphrase> are kept as the pages show them."
+}
