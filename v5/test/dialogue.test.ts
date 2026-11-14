@@ -151,7 +151,9 @@ describe('D-0358 sparse dialogue', () => {
     m.speechExamples = ['Boss! You came.', 'Soup again.'];
     expect(mercCardLine(a, m)).toBe('Boss! You came.');           // the recruit call's first example is the card line
     const c = { ...m, captive: true, traits: m.traits.filter(t => t.kind !== 'personality') };
-    expect(greetingOf(a, c)).not.toBe(greetingOf(a, m));          // a captive greets as a captive
+    expect(greetingOf(a, c)).toBe('');                            // D-0613: a captive has no dialogue
+    expect(mercCardLine(a, c)).toBe('');
+    expect(mercCardLine(a, { ...m, thrall: true })).toBe('');
   });
 
   it('the planned run call matches the departure request, and is never queued (designer 2026-11-09)', () => {

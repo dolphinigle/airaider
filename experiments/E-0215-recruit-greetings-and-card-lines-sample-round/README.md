@@ -52,3 +52,9 @@ The fields work on the stand-in and the check passes everything; whether the ton
 ## Next
 
 On the designer's marks: if the copied openers bother them, deal one card-line example by hash per recruit (variety from dealt inputs, the E-0195 lesson) rather than adding words.
+
+## Ideal lines, hand-written (2026-11-14, D-0613)
+
+After the second round (in E-0216) the designer asked for the ideal first: "can you ask opus to generate the ideal dialogues first in the artifact then ill review, once we get the ideal we can figure out the prompt (or rather you)", and "make sure the agent do check nikke/fire emblem heroes,/live a hero for what passes as acceptable \"greetings\"". An Opus writer wrote `ideal-lines.json`: Set A, the 12 sample recruits (an ideal greeting, an alternative, a card line each); Set B, one recruit a personality trait (24); and `research`, 54 real lines said when a character is first obtained (Fire Emblem Heroes 19, from fireemblemwiki.org; Goddess of Victory: NIKKE 20, from the Nikke International fandom wiki's Voicelines pages; Live A Hero 15, from the Japanese fan wiki wikiwiki.jp/live-a-hero, translated by the writer and marked so), with what the three games' lines have in common: the name, a role word or plain skill, one clause of attitude toward the player; none predicts defeat or tells the player to expect little.
+
+Shown to the designer as version 3 of the private artifact (the review page). **Verdict: waiting for the designer's marks. No prompt work until the ideal is agreed; then the recruit prompt, its dealt examples and the stock tables are fitted to the agreed lines.**

@@ -213,11 +213,6 @@ const HOOK: Record<SkillName, readonly string[]> = {
   Doctor: ['Hurt? I patch people up.', 'I tend wounds and sickness. You will need me.'],
   Alchemy: ['Potions and poisons? I brew both.', 'I mix brews that heal, and some that do not.'],
 };
-/** D-0610: a captive says the same with a captive's attitude after it: defiant, pleading or sullen, as its traits lead. */
-const DEFIANT: readonly string[] = ['Untie me and I will.', 'Not that I will do it for you.', 'Cut these ropes and see.'];
-const PLEADING: readonly string[] = ["Please, I'll be useful.", "Just don't hurt me.", 'I can be useful, I swear.'];
-const SULLEN: readonly string[] = ['Not that you asked.', 'For whatever good it does me.', 'Happy now?'];
-const DEFIANT_T = ['Cruel', 'Wrathful', 'Proud', 'Stubborn', 'Brave', 'Reckless', 'Zealous'], PLEADING_T = ['Craven', 'Kind', 'Humble', 'Gregarious', 'Honest', 'Fickle'];
 /** D-0598: the card's line, what the unit says to the leader who has come to look in on it, by its most telling trait. */
 const CARD: Record<Telling | 'plain', readonly string[]> = {
   Lustful: ['Hey cutie, checking up on me?', "Back again? I don't mind."],
@@ -246,29 +241,26 @@ const CARD: Record<Telling | 'plain', readonly string[]> = {
   Temperate: ['Just enough is plenty, boss.', "All's well. I need nothing more."],
   plain: ['Boss. Need something?', 'Everything all right, leader?', 'Here and ready, boss.'],
 };
-const CAPTIVE_CARD: readonly string[] = ['Come to gloat?', 'What do you want now?', "I'm still here. Happy?", 'Leave me be.'];
 
 const tellingOf = (m: Merc): Telling | 'plain' => TELLING.find(t => m.traits.some(x => x.kind === 'personality' && x.name === t)) ?? 'plain';
+/** D-0613 (designer: "just dont have dialogues for captives"): a captive, in a pen or a thrall, has no greeting and no card line. */
 const held = (m: Merc): boolean => !!(m.captive || m.thrall);
 /** D-0594, D-0610: a unit's greeting: the recruit call's, else its stock self-introduction: its first name in its voice (by its most
- *  telling trait), then a hook for its best skill (a fighter's combat skill first); a captive adds a captive's attitude. Hashed from
- *  the seed and unit (no rng drawn). Flavor only (D-0467): the skill is the unit's own. */
+ *  telling trait), then a hook for its best skill (a fighter's combat skill first). '' for a captive (D-0613). Hashed from the seed
+ *  and unit (no rng drawn). Flavor only (D-0467): the skill is the unit's own. */
 export function greetingOf(s: Pick<GameState, 'seed'>, m: Merc): string {
+  if (held(m)) return '';
   if (m.greeting) return m.greeting;
   const key = `${s.seed}:${m.id}:greeting`, first = m.name.split(' ')[0] ?? m.name, t = tellingOf(m);
   const skill: SkillName = m.battle[0]?.skill ?? bestSkill(m);
-  const open = held(m) ? '{n}.' : hashPick(`${key}:open`, OPENER[t === 'plain' ? 'dry' : VOICE[t] ?? 'dry']);
-  const has = (ts: string[]): boolean => m.traits.some(x => x.kind === 'personality' && ts.includes(x.name));
-  const tail = held(m) ? ` ${hashPick(`${key}:tail`, has(DEFIANT_T) ? DEFIANT : has(PLEADING_T) ? PLEADING : SULLEN)}` : '';
-  return `${open.replace('{n}', first)} ${hashPick(`${key}:hook`, HOOK[skill])}${tail}`;
+  const open = hashPick(`${key}:open`, OPENER[t === 'plain' ? 'dry' : VOICE[t] ?? 'dry']);
+  return `${open.replace('{n}', first)} ${hashPick(`${key}:hook`, HOOK[skill])}`;
 }
 /** D-0598: the card's line to the leader: the first speech example (the recruit call's), else a stock line by its most telling
- *  trait (a thrall's or captive's own), hashed from the seed and unit. An older merc shows its old first remark. */
+ *  trait, hashed from the seed and unit. '' for a captive (D-0613). An older merc shows its old first remark. */
 export function mercCardLine(s: Pick<GameState, 'seed'>, m: Merc): string {
-  const own = voiceExamples(m)[0];
-  if (own) return own;
-  const key = `${s.seed}:${m.id}:card`;
-  return hashPick(key, held(m) ? CAPTIVE_CARD : CARD[tellingOf(m)]);
+  if (held(m)) return '';
+  return voiceExamples(m)[0] ?? hashPick(`${s.seed}:${m.id}:card`, CARD[tellingOf(m)]);
 }
 
 /** Say a node's bubbles in order; a dead speaker is replaced by a living squadmate, never a corpse; a merc speaks once a moment. */

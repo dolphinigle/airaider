@@ -39,15 +39,11 @@ export const GREET_SAMPLES: [string, string][] = [
   ['Lustful, Fickle; fights with Ranged', "Name's Vex, cutie. I never miss from range."],
   ['Proud, Kind; good at Tailoring', "I'm Mira. It's not like I want to mend your clothes or anything!"],
 ];
-export const CAPTIVE_SAMPLES: [string, string][] = [
-  ['Wrathful; good at Mining', 'Gulren. I can swing a pick. Untie me and I will.'], ['Craven; good at Cooking', "I-I'm Tamsin. I can cook! Please don't hurt me."],
-  ['Cynical; good at Roguery', "Name's Sly. I pick locks. Guess I pick yours now."], ['Proud; fights with Melee', "I am Kaeda. Best fighter in the river towns. I won't kneel."],
-];
 const dealt = (r: RecruitReq, k: string, xs: [string, string][]): [string, string] => xs[hash(`${r.ref}:${r.initial}:${r.atom}:${k}`) % xs.length]!;
 
 export function recruitPrompt(r: RecruitReq): AiPrompt {
   const props: Record<string, Schema> = {}, who = `${r.race} ${r.gender}`, [a, b] = personaShape(r);
-  const [cardT, card] = dealt(r, 'card', CARD_SAMPLES), [greetT, greet] = dealt(r, 'greet', r.captive ? CAPTIVE_SAMPLES : GREET_SAMPLES);
+  const [cardT, card] = dealt(r, 'card', CARD_SAMPLES), [greetT, greet] = dealt(r, 'greet', GREET_SAMPLES);
   const shape = b ? `two short sentences, under twenty-five words, the first starting "${a}", the second "${b}"` : `one short sentence, under fifteen words, starting "${a}"`;
   const lines = [
     `A character's card: ${an(who)}, once ${an(r.background.toLowerCase())}.${r.found ? ` How they were met: ${r.found}.` : ''}`,
@@ -70,17 +66,19 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
     `name: a given name that fits them, starting with ${r.initial}.`,
     `persona: ${shape}: who they are inside, not their habits. Kind traits give a kind inner life, harsh traits a harsh one that stays harsh, mixed traits a tug between them.`,
     'speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".',
-    // D-0340 keeps the captive state out of the card's introduction; D-0594: it guides the greeting, so it is said here only
-    // D-0610: the greeting introduces them, gacha-style: the name, then what they are good at (a skill they picked or were given)
-    `greeting: their first words to the leader of the mercenary company, like a character's first line in a gacha game: their first name, then what they are good at, as an offer: a way of fighting they have, else a skill they have (given or picked above), in plain words; one or two short sentences, eight to sixteen words, no numbers. Their traits colour how they say it.${r.captive ? ' They are the company\'s captive now: said with a captive\'s attitude, defiant, pleading or sullen, by their traits.' : ''}`,
-    `speechExamples: two lines in their tone, three to eight words each, no numbers: first to that leader looking in on them later, as a ${cardT} one might say "${card}"; second a plain everyday remark, as "Oh, lovely, soup again!"${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`,
+    // D-0610: the greeting introduces them, gacha-style: the name, then what they are good at (a skill they picked or were given).
+    // D-0613: a captive has no greeting and no line to the leader: two plain remarks (the voice sample), as before D-0598
+    ...(r.captive ? [] : [`greeting: their first words to the leader of the mercenary company, like a character's first line in a gacha game: their first name, then what they are good at, as an offer: a way of fighting they have, else a skill they have (given or picked above), in plain words; one or two short sentences, eight to sixteen words, no numbers. Their traits colour how they say it.`]),
+    r.captive
+      ? `speechExamples: two plain everyday remarks in their tone, three to eight words each, no numbers, as "Fine. I will go." or "Oh, lovely, soup again!"${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`
+      : `speechExamples: two lines in their tone, three to eight words each, no numbers: first to that leader looking in on them later, as a ${cardT} one might say "${card}"; second a plain everyday remark, as "Oh, lovely, soup again!"${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`,
     'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.',
     'Bio and speech fit in a hundred forty characters. Examples from other characters:',
     'Persona (Kind, Diligent): Loves a full table and a job done right.',
     'Persona (Cruel, Greedy): Sure that the strong are owed whatever they can take. Once sold a partner for a horse and never looked back.',
     'Bio: A border guide who led caravans and smugglers through the marshes for a price.',
-    `Greeting (${r.captive ? 'captive, ' : ''}${greetT}): ${greet}`,
+    ...(r.captive ? [] : [`Greeting (${greetT}): ${greet}`]),
   );
-  Object.assign(props, { room: strEnum(r.styles), background: str, name: str, persona: str, speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str, greeting: str });
+  Object.assign(props, { room: strEnum(r.styles), background: str, name: str, persona: str, speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str, ...(r.captive ? {} : { greeting: str }) });
   return { name: 'recruit', system: 'You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.', user: lines.join('\n'), schema: obj(props) };
 }

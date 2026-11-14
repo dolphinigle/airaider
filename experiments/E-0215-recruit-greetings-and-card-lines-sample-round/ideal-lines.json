@@ -1,0 +1,715 @@
+{
+ "setA": [
+  {
+   "id": "r01",
+   "name": "Rorik",
+   "traits": [
+    "Scarred",
+    "Sanguine",
+    "Lustful",
+    "Lazy"
+   ],
+   "pitch": "Alchemy",
+   "greeting": "Rorik, love. I brew potions from a comfy chair. Care to try one?",
+   "alt": "Need a potion brewed, gorgeous? Name's Rorik. Wake me when you do.",
+   "card": "Mm, there you are. Missed me?"
+  },
+  {
+   "id": "r02",
+   "name": "Stovan",
+   "traits": [
+    "Sharp-eyed",
+    "Proud",
+    "Deceitful"
+   ],
+   "pitch": "Ranged, bow",
+   "greeting": "Stovan. Best bowman you'll ever hire. Ask anyone. Well, ask me.",
+   "alt": "Looking for archers? Lucky you. I'm Stovan, and I never miss. Truly.",
+   "card": "Admiring the talent? I don't blame you."
+  },
+  {
+   "id": "r03",
+   "name": "Isolt",
+   "traits": [
+    "Nimble",
+    "Fat",
+    "Sanguine",
+    "Cruel",
+    "Temperate"
+   ],
+   "pitch": "Melee, dual wield",
+   "greeting": "Two knives, both quick. I'm Isolt, dear. Point me at someone you dislike.",
+   "alt": "Want someone carved up nicely? I'm Isolt. A blade in each hand, and a smile.",
+   "card": "Hello, sweet. Anyone need hurting today?"
+  },
+  {
+   "id": "r04",
+   "name": "Lisbet",
+   "traits": [
+    "Depressive",
+    "Greedy",
+    "Lazy"
+   ],
+   "pitch": "Artistry",
+   "greeting": "Need a song or a portrait? I'm Lisbet. Coin first, art after.",
+   "alt": "Lisbet. I paint, I sing. Pay me well and I'll even smile while I do it.",
+   "card": "Oh. You brought my pay?"
+  },
+  {
+   "id": "r05",
+   "name": "Dario",
+   "traits": [
+    "Handsome",
+    "Pessimist",
+    "Craven",
+    "Kind"
+   ],
+   "pitch": "Spirit, holy",
+   "greeting": "I'm Dario. I bless and heal, best from the back row, if that's all right.",
+   "alt": "Um, Dario. The light answers when I pray. I'll keep your people whole, I promise.",
+   "card": "Oh! It's you. Everyone all right?"
+  },
+  {
+   "id": "r06",
+   "name": "Caelwyn",
+   "traits": [
+    "Pessimist",
+    "Zealous",
+    "Diligent"
+   ],
+   "pitch": "Magic, fire",
+   "greeting": "Caelwyn, sworn to the sun. I call its fire down on the wicked. Every day.",
+   "alt": "Plenty out there needs burning. I'm Caelwyn, and the sun lends me fire.",
+   "card": "The sun is watching. Back to work."
+  },
+  {
+   "id": "r07",
+   "name": "Kyrene",
+   "traits": [
+    "Frail",
+    "Sharp-eyed",
+    "Cynical",
+    "Temperate"
+   ],
+   "pitch": "Smithing",
+   "greeting": "Kyrene. I forge blades that hold an edge, which is more than most promises do.",
+   "alt": "Don't let the thin arms fool you. Kyrene, smith. My steel holds.",
+   "card": "You again. Need something sharpened?"
+  },
+  {
+   "id": "r08",
+   "name": "Fiora",
+   "traits": [
+    "Depressive",
+    "Gregarious",
+    "Deceitful"
+   ],
+   "pitch": "Spirit, fae",
+   "greeting": "Fiora, darling! The fae owe me favours. Shall I spend a few keeping you safe?",
+   "alt": "Oh, hello! I'm Fiora. Fae magic, mostly honest. It heals, it shields, it sparkles.",
+   "card": "There you are! Sit, tell me everything."
+  },
+  {
+   "id": "r09",
+   "name": "Fabian",
+   "traits": [
+    "Fat",
+    "Quiet",
+    "Temperate"
+   ],
+   "pitch": "Magic, frost",
+   "greeting": "Fabian. Frost mage. I keep things cold, and I keep them calm.",
+   "alt": "...Hm. I'm Fabian. Need someone frozen still? I can do that.",
+   "card": "Hm. All's well. Sit, if you like."
+  },
+  {
+   "id": "r10",
+   "name": "Stonya",
+   "traits": [
+    "Kind",
+    "Quiet"
+   ],
+   "pitch": "Cooking",
+   "greeting": "I'm Stonya. I cook... there'll always be something warm waiting for you.",
+   "alt": "Are you hungry? Oh, sorry, I'm Stonya. I cook. I'd like to cook for you.",
+   "card": "Oh, hello. Have you eaten?"
+  },
+  {
+   "id": "r11",
+   "name": "Eldrin",
+   "traits": [
+    "Pessimist",
+    "Lazy",
+    "Honest"
+   ],
+   "pitch": "Magic, lightning",
+   "greeting": "Eldrin. I throw lightning, because honestly, swords take too much effort.",
+   "alt": "Need a storm called down? I'm Eldrin. Point, flash, done, then I sit down.",
+   "card": "Mm. Still here. Barely awake, but here."
+  },
+  {
+   "id": "r12",
+   "name": "Veyra",
+   "traits": [
+    "Sharp-eyed",
+    "Pessimist",
+    "Reckless",
+    "Fickle"
+   ],
+   "pitch": "Melee, two-handed graceful",
+   "greeting": "They call me Veyra. Long blade, light feet. Who do I start on?",
+   "alt": "Long fights bore me. I'm Veyra. One sweep of my longsword and it's over.",
+   "card": "Anything dangerous yet? I'm getting bored."
+  }
+ ],
+ "setB": [
+  {
+   "id": "b01",
+   "trait": "Brave",
+   "name": "Hald",
+   "pitch": "Melee, weapon and shield",
+   "greeting": "Hald. Sword and shield. I stand in front, so you don't have to.",
+   "card": "Ready when you are, chief."
+  },
+  {
+   "id": "b02",
+   "trait": "Craven",
+   "name": "Tobin",
+   "pitch": "Ranged, crossbow",
+   "greeting": "I'm Tobin! Crossbow. I shoot very well from very far away.",
+   "card": "Is it safe? Oh, good, it's you."
+  },
+  {
+   "id": "b03",
+   "trait": "Calm",
+   "name": "Sela",
+   "pitch": "Animal Handling",
+   "greeting": "Easy now. I'm Sela. Horses, hounds, wild things, they all settle for me.",
+   "card": "All quiet here. Sit a moment?"
+  },
+  {
+   "id": "b04",
+   "trait": "Wrathful",
+   "name": "Grusk",
+   "pitch": "Melee, two-handed heavy",
+   "greeting": "Name's Grusk. Give me a big axe and something to be angry at.",
+   "card": "What? Who needs smashing?"
+  },
+  {
+   "id": "b05",
+   "trait": "Humble",
+   "name": "Odo",
+   "pitch": "Mining",
+   "greeting": "Oh, I'm only Odo, a miner. Tunnels, ore, whatever needs digging, really.",
+   "card": "Just me, digging. Need anything?"
+  },
+  {
+   "id": "b06",
+   "trait": "Proud",
+   "name": "Aurelle",
+   "pitch": "Magic, lightning",
+   "greeting": "Aurelle, if you please. I command lightning. Do try to look impressed.",
+   "card": "Come to bask? Go ahead."
+  },
+  {
+   "id": "b07",
+   "trait": "Patient",
+   "name": "Tamsin",
+   "pitch": "Ranged, bow",
+   "greeting": "I'm Tamsin, an archer. I'll wait all day for the clean shot, and I'll get it.",
+   "card": "No rush. I'll be here."
+  },
+  {
+   "id": "b08",
+   "trait": "Reckless",
+   "name": "Raska",
+   "pitch": "Magic, blood",
+   "greeting": "Raska! Blood magic. I bleed, they burn. When do we start?",
+   "card": "Finally! Is there a fight?"
+  },
+  {
+   "id": "b09",
+   "trait": "Gregarious",
+   "name": "Benno",
+   "pitch": "Negotiation",
+   "greeting": "Friend! Benno, pleased to meet you. I talk, I haggle, I get us good prices.",
+   "card": "There you are! Come, sit, talk."
+  },
+  {
+   "id": "b10",
+   "trait": "Quiet",
+   "name": "Ilse",
+   "pitch": "Melee, single weapon",
+   "greeting": "...Ilse. One sword. I don't talk much. It does the talking.",
+   "card": "...Hm. Need me?"
+  },
+  {
+   "id": "b11",
+   "trait": "Kind",
+   "name": "Anwen",
+   "pitch": "Spirit, holy",
+   "greeting": "Hello, I'm Anwen. The light lets me heal. Who's hurting? Let me help.",
+   "card": "You look tired. Rest a bit?"
+  },
+  {
+   "id": "b12",
+   "trait": "Cruel",
+   "name": "Corvin",
+   "pitch": "Magic, dark",
+   "greeting": "Want your enemies screaming? I'm Corvin. Shadow magic, and I enjoy my work.",
+   "card": "Bring me someone to break?"
+  },
+  {
+   "id": "b13",
+   "trait": "Stubborn",
+   "name": "Brokk",
+   "pitch": "Athletics",
+   "greeting": "Brokk, porter. I haul, I carry, and I don't put it down till the job's done.",
+   "card": "I'm fine. Not stopping."
+  },
+  {
+   "id": "b14",
+   "trait": "Fickle",
+   "name": "Lark",
+   "pitch": "Ranged, throwing",
+   "greeting": "Ooh, hiring? I'm Lark! Knives, axes, rocks... I'll throw whatever's handy today.",
+   "card": "Oh! I was just leaving. Hi!"
+  },
+  {
+   "id": "b15",
+   "trait": "Zealous",
+   "name": "Aldric",
+   "pitch": "Spirit, faith",
+   "greeting": "Aldric, servant of the Mother. My faith shields the faithful. Will you let me serve?",
+   "card": "Have you prayed today, leader?"
+  },
+  {
+   "id": "b16",
+   "trait": "Cynical",
+   "name": "Wren",
+   "pitch": "Roguery",
+   "greeting": "Locks? Guards? Everyone has a weak spot. I'm Wren, and I find them.",
+   "card": "What, checking I'm still here?"
+  },
+  {
+   "id": "b17",
+   "trait": "Chaste",
+   "name": "Elspeth",
+   "pitch": "Doctor",
+   "greeting": "Elspeth, healer. I'll stitch your wounds, and nothing more, thank you.",
+   "card": "Oh. Do knock first, please."
+  },
+  {
+   "id": "b18",
+   "trait": "Lustful",
+   "name": "Zarah",
+   "pitch": "Spirit, draconic",
+   "greeting": "Hey, gorgeous. Zarah. Dragon's blood runs warm in me, and it shields whoever I like.",
+   "card": "Back so soon? I'm flattered."
+  },
+  {
+   "id": "b19",
+   "trait": "Honest",
+   "name": "Osric",
+   "pitch": "Lore",
+   "greeting": "I'm Osric, a scholar. I read the old tongues, and I'll tell you exactly what they say.",
+   "card": "Honestly? I'm well. And you?"
+  },
+  {
+   "id": "b20",
+   "trait": "Deceitful",
+   "name": "Silas",
+   "pitch": "Alchemy",
+   "greeting": "Potions? Oh, I brew the finest. I'm Silas. Every one perfectly safe.",
+   "card": "Me? I wasn't touching anything."
+  },
+  {
+   "id": "b21",
+   "trait": "Temperate",
+   "name": "Garrow",
+   "pitch": "Survival",
+   "greeting": "Garrow. I hunt, I make camp, I live on little. You'll never go hungry.",
+   "card": "Water's fine. Need anything?"
+  },
+  {
+   "id": "b22",
+   "trait": "Greedy",
+   "name": "Dagny",
+   "pitch": "Tailoring",
+   "greeting": "Name's Dagny. Finest stitching you'll find, at a price you'll pretend is fair.",
+   "card": "Brought my wages, I hope?"
+  },
+  {
+   "id": "b23",
+   "trait": "Diligent",
+   "name": "Hollis",
+   "pitch": "Crafting",
+   "greeting": "Hollis, carpenter. Give me wood and daylight and you'll have walls by nightfall.",
+   "card": "Nearly done. What's next, boss?"
+  },
+  {
+   "id": "b24",
+   "trait": "Lazy",
+   "name": "Fennick",
+   "pitch": "Nature",
+   "greeting": "Need someone good with plants? I'm Fennick. They grow while I nap.",
+   "card": "Mm? Oh. Is it supper?"
+  }
+ ],
+ "notes": "Every greeting is a hiring pitch in the frame the three games share: the first name, then the skill as a plain phrase or a role noun (archer, healer, carpenter, scholar), then one clause of attitude or a condition, at 8 to 20 words (I kept almost all at 16 or under; the real Fire Emblem lines run to about 20). Personality is carried by word choice, rhythm and that one clause, so the lazy, greedy and craven units still make the offer (as Gaius, Subaru and Halon do) and the cruel ones point their menace at the leader's enemies (as Nikke's Jackal does); nobody predicts defeat, speaks of themselves in the third person, or opens the same way as the line before. The direction pulled two ways on Pessimist and Depressive (the mood should show, but the pitch must not undercut itself: I kept them dry, as in Kyrene's 'more than most promises do', and silent where they would sour the line), on Deceitful (the wink of 'Truly' and 'mostly honest' must read as charm, not as a warning), and on Chaste beside the flirt-friendly tone (played as prim, not cold). I changed lines that echoed a real one too closely: 'You may call me Aurelle' (Tharja's opener) and Eldrin's 'Lightning's my trade' (Nikke's 'is my game' formula).",
+ "research": {
+  "games": [
+   {
+    "game": "Fire Emblem Heroes",
+    "lines": [
+     {
+      "who": "Marth (Altean Prince)",
+      "line": "I am Marth, Prince of Altea. It is good to make your acquaintance. Like you, I desire peace above all.",
+      "url": "https://fireemblemwiki.org/wiki/Marth/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Hector (General of Ostia)",
+      "line": "I'm Hector, from a realm called Ostia. But I'm not its ruler. My brother, Uther, is marquess at the moment.",
+      "url": "https://fireemblemwiki.org/wiki/Hector/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Lyn (Lady of the Plains)",
+      "line": "I'm Lyndis of the House of Caelin. Yet I truly belong to the open plains. Just call me Lyn, all right?",
+      "url": "https://fireemblemwiki.org/wiki/Lyn/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Ike (Young Mercenary)",
+      "line": "I'm Ike of the Greil Mercenaries. You the one hiring me? Fine. I'm ready to get to work.",
+      "url": "https://fireemblemwiki.org/wiki/Ike/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Raven (Peerless Fighter)",
+      "line": "I'm Raven. Just a mercenary. Nothing more to it.",
+      "url": "https://fireemblemwiki.org/wiki/Raven/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Lon'qu (Solitary Blade)",
+      "line": "I'm Lon'qu, a swordsman from Regna Ferox. And...that's all there is to know about me.",
+      "url": "https://fireemblemwiki.org/wiki/Lon%27qu/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Jaffar (Angel of Death)",
+      "line": "I am Jaffar. Known also as the Angel of Death. But only by those in Black Fang—and now, you.",
+      "url": "https://fireemblemwiki.org/wiki/Jaffar/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Takumi (Wild Card)",
+      "line": "I'm Takumi, a prince of Hoshido and wielder of the divine Fujin Yumi. Which makes me pretty useful, I'd say.",
+      "url": "https://fireemblemwiki.org/wiki/Takumi/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Camilla (Bewitching Beauty)",
+      "line": "I'm Camilla, eldest princess from the Kingdom of Nohr. Need my protection, sweetie? Consider me yours.",
+      "url": "https://fireemblemwiki.org/wiki/Camilla/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Niles (Cruel to Be Kind)",
+      "line": "I'm Niles from the Kingdom of Nohr. Former outlaw. Current disgrace. My arrows are yours.",
+      "url": "https://fireemblemwiki.org/wiki/Niles/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Sakura (Loving Priestess)",
+      "line": "I'm a princess from the Kingdom of Hoshido. But, please, call me Sakura. I'm delighted to help you!",
+      "url": "https://fireemblemwiki.org/wiki/Sakura/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Severa (Bitter Blossom, a spring variant)",
+      "line": "The name's Severa. I don't know anything about this spring-festival stuff, but I'll join in the fun, I guess!",
+      "url": "https://fireemblemwiki.org/wiki/Severa/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Gaius (Candy Stealer)",
+      "line": "I'm Gaius. You need a thief, I've got the goods—as long as you keep me in the sweet stuff.",
+      "url": "https://fireemblemwiki.org/wiki/Gaius/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Matthew (Faithful Spy)",
+      "line": "The name's Matthew. I'm in the service of the young master—I mean, milord—Hector. Good to meet you.",
+      "url": "https://fireemblemwiki.org/wiki/Matthew/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Henry (Twisted Mind)",
+      "line": "Hiya! I'm Henry, and I don't want to brag, but I'm preeeeetty much the scariest dark mage in Plegia!",
+      "url": "https://fireemblemwiki.org/wiki/Henry/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Frederick (Polite Knight)",
+      "line": "I am Frederick, a royal knight and a guiding hand in the Shepherds. Pleased to make your acquaintance.",
+      "url": "https://fireemblemwiki.org/wiki/Frederick/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Tharja (Dark Shadow)",
+      "line": "You may call me Tharja. I am a dark mage from Plegia. Now, I shall be your shadow...",
+      "url": "https://fireemblemwiki.org/wiki/Tharja/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Inigo (Indigo Dancer)",
+      "line": "I am Inigo. I've long dreamed of being a dancer, and I'll dance my heart out on this stage you've provided me.",
+      "url": "https://fireemblemwiki.org/wiki/Inigo/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Owain (Chosen One)",
+      "line": "Chosen warrior of hope from a dire future...I am Owain Dark! And with the full force of my power, I— Er, huh? No time for that? Oh, um... I'm Lissa's son from the future. Nice to meet you.",
+      "url": "https://fireemblemwiki.org/wiki/Owain/Quotes_(Heroes)",
+      "note": ""
+     }
+    ],
+    "couldNotFetch": "feheroes.fandom.com refused automated fetches (403); every line above is the 'When summoned' quote on Fire Emblem Wiki, copied from the page text."
+   },
+   {
+    "game": "Goddess of Victory: NIKKE",
+    "lines": [
+     {
+      "who": "Rapi",
+      "line": "Your orders, please.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rapi/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Neon",
+      "line": "I'm Neon, and firepower is my game!",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Neon/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Laplace",
+      "line": "Don't freak out, but you've got the number one heroine with you now!",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Laplace/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Rumani",
+      "line": "I'm Rumani, your personal trainer. Are you ready to break a sweat with me?",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rumani/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Mast",
+      "line": "Mast is my name, and being a pirate is my game! Together, you and I will find a treasure island.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Mast/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Cocoa",
+      "line": "Cocoa, the Maid Leader, at your service.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Cocoa/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Sakura",
+      "line": "I am Sakura, head of Saimaikai. If you're willing to accept the assistance of the underworld, I will gladly give it.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Sakura/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Exia",
+      "line": "Allow me to introduce myself. Nobody can top me when it comes to hacking, and I'm at the top of the leaderboards as well.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Exia/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Dorothy",
+      "line": "You called me? My name is Dorothy, and I guide others to paradise, Your Grace.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Dorothy/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Rouge",
+      "line": "I'm Rouge, the Game Master. Would you like to play a game with me?",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rouge/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Trina",
+      "line": "They call me Trina, the caretaker of trees. You're always welcome to rest in my embrace.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Trina/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Centi",
+      "line": "Saw teeth... entire buildings... you name it, I can make it for you, and fast!",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Centi/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Liter",
+      "line": "Let me know if you want anything. I can make it for you.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Liter/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Biscuit",
+      "line": "I'm the dog whisperer! Hee hee!",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Biscuit/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Frima",
+      "line": "Introductions? No need.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Frima/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Privaty",
+      "line": "If you want to be with me, I'll make an exception.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Privaty/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Isabel",
+      "line": "You're so adorable. I'll get rid of anything standing in your way, anything!",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Isabel/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Jackal",
+      "line": "Hehehe! I'll rip out the throats of all your enemies!",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Jackal/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Mihara",
+      "line": "Don't you know? There's a fine line between pleasure and pain.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Mihara/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Anis",
+      "line": "Nicely done! Where to next?",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Anis/Voicelines",
+      "note": ""
+     }
+    ],
+    "couldNotFetch": "The wiki's HTML pages refuse automated fetches, so the lines were read through the same wiki's API (the 'Gacha' entry of each character's Voicelines page, the line said when the Nikke is pulled); the URLs are the human-readable pages."
+   },
+   {
+    "game": "Live A Hero",
+    "lines": [
+     {
+      "who": "Akashi (アカシ), hero",
+      "line": "I'm Akashi, a college kid on the baseball team. Being a hero isn't really my style... well, it's a side job. Count on me.",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A2%E3%82%AB%E3%82%B7",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Goro (ゴロウ), hero",
+      "line": "You the new boss? I'm Goro, a carpenter, as you can see. If there's drinking in it, I'll play hero too. Nice to meet ya.",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B4%E3%83%AD%E3%82%A6",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Rigza (リグザ), hero",
+      "line": "Rigza: pro gamer and cyber hero. We'll win the next game together, no doubt. Er... you may look forward to it. Heh.",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%83%AA%E3%82%B0%E3%82%B6",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Yoshiori (ヨシオリ), hero",
+      "line": "I'm Yoshiori, ex-soldier, bodyguard. If you're sending me a job, that means there's someone you want a hole put through... right?",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%83%A8%E3%82%B7%E3%82%AA%E3%83%AA",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Flamie (フラミー), hero",
+      "line": "Good day. I am Flamie, a high-school teacher. My special skill is... oh, a modest hobby of explosions. I'm inexperienced, but I look forward to working with you.",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%83%95%E3%83%A9%E3%83%9F%E3%83%BC",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Halon (ハロン), sidekick",
+      "line": "Ah... I'm Halon. A firefighter. Burn Striker... that's me. Um, er... even when I'm scared, I'll do my best...",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%83%8F%E3%83%AD%E3%83%B3",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Halon (ハロン), hero",
+      "line": "Flame burning in my eyes, Burn Striker, here at last! Now! I'll put it out, fiercely!",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%83%8F%E3%83%AD%E3%83%B3",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Subaru (スバル), hero",
+      "line": "Subaru Nobeyama, a novelist, more or less. Please don't call me out too often. Quietly writing suits me better.",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B9%E3%83%90%E3%83%AB",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Barrel (バレル), hero",
+      "line": "Orient City Police, Officer Barrel, sir! In the name of justice I'll blast away full tilt! Now, where's the scene? Come on, come on!",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%83%90%E3%83%AC%E3%83%AB",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Raiki (ライキ), hero",
+      "line": "My name is Raiki! Also known as... Zap the Justiiiice!! Now!!! Let's start the legend of the hero of absolute justice!!!!",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%83%A9%E3%82%A4%E3%82%AD",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Grigory (グリゴリー), hero",
+      "line": "Oh~, you want a hero~? That's rare~. I'm Grigory. So~? What kind of job are you after~?",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B0%E3%83%AA%E3%82%B4%E3%83%AA%E3%83%BC",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Toshu (トウシュウ), hero",
+      "line": "I am Toshu, one who follows the samurai called Sakimori and seeks to master the way of the sword. Show me the resolve you carry.",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%83%88%E3%82%A6%E3%82%B7%E3%83%A5%E3%82%A6",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Jozen (ジョウゼン), hero",
+      "line": "Jozen, navigator of the fleet city Estevolta! I'm young, but I'm confident in my sailing know-how. Pleased to work with you, Operator!",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B8%E3%83%A7%E3%82%A6%E3%82%BC%E3%83%B3",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Shoen (ショウエン), hero",
+      "line": "...I am Shoen. One who gives letters life, and scatters them. ...That is all I am.",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B7%E3%83%A7%E3%82%A6%E3%82%A8%E3%83%B3",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Garbo (ガルボ), sidekick",
+      "line": "I am Garbo. A researcher of languages. Fleeting, flickering things are what I love. Oh, feel free to call me Garbo-chan.",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AC%E3%83%AB%E3%83%9C",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     }
+    ],
+    "couldNotFetch": "No English record of the lines was found (the English release has shut down and no English wiki carries voice lines); the Japanese fan wiki (wikiwiki.jp/live-a-hero) has each character's 'ヒーロー契約' (hero contract, the line on obtaining) and 'サイドキック契約' (sidekick contract) lines verbatim. The translations are mine, kept close to the Japanese; English romanisations of the names are my best guess."
+   }
+  ],
+  "findings": [
+   "Length: Fire Emblem Heroes summon lines run 9 to 22 words (median about 19); Nikke pull lines are shorter, 3 to 24 (median about 13), and a third of them are a bare attitude line with no name; Live A Hero contract lines are the longest, about 20 to 35 words in English.",
+   "Content, Fire Emblem Heroes: almost always 'I'm / I am / The name's <name>' first, then who they are as a noun (a prince of X, a swordsman, a dark mage, a thief, just a mercenary), then one clause of attitude toward the summoner (Takumi: 'Which makes me pretty useful, I'd say.'; Gaius: 'as long as you keep me in the sweet stuff'). The role noun does the work of 'what I'm good at'; weapons appear only when they are the identity (Niles: 'My arrows are yours.').",
+   "Content, Nikke: a hook or catchphrase aimed straight at the Commander. When the line pitches a skill it does it as a boast in one clause ('Nobody can top me when it comes to hacking', 'you name it, I can make it for you, and fast!', 'I'm the dog whisperer!'). Menace and flirting are fine as long as they point at the enemy or charm the Commander ('I'll rip out the throats of all your enemies!').",
+   "Content, Live A Hero: a contract greeting: name, day job and speciality ('a carpenter, as you can see', 'ex-soldier, bodyguard', 'a high-school teacher... a modest hobby of explosions'), then a condition or a quirk ('If there's drinking in it, I'll play hero too', 'Please don't call me out too often'), often ending in a polite 'pleased to work with you'. Character types are broad and loud: the shouting hero of justice, the archaic samurai, the drawling slacker, the shy firefighter.",
+   "Personality shows in rhythm and register (archaic 'I am', drawled '~', shouted '!!!', ellipses for the quiet ones) and in one attitude clause, never in the content of the offer. Reluctance is always a condition or a shrug (Subaru, Grigory, Akashi's 'it's a side job'), and self-deprecation is always followed by the commitment (Niles: 'Former outlaw. Current disgrace. My arrows are yours.'; Halon: 'even when I'm scared, I'll do my best').",
+   "What none of them do: predict defeat or death, tell the summoner not to expect much, insult the summoner in earnest, or explain game mechanics. The darkest lines (Jaffar, Shoen, Raven) are terse and cool, not hopeless."
+  ],
+  "meaning": "Our greeting is the Fire Emblem Heroes and Live A Hero frame (the name first, a role noun or plain skill, one clause of attitude or a condition) at Nikke's punchier length, which is exactly the shape of the anchor line 'Name's Erik. Hear ya looking for someone good with plants?'. The real lines run longer than 16 words (Fire Emblem's median is about 19), so I allow 8 to 20 words but kept nearly every line at 16 or under, because our card shows the line beside the face on a small hire card and the extra Fire Emblem words mostly carry lore (kingdoms, families) that our recruits do not have. Gloomy, lazy and reluctant units follow the Niles and Subaru pattern: the shrug or the condition, then the offer."
+ }
+}

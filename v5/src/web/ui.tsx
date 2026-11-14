@@ -35,6 +35,7 @@ export function Profile({ m }: { m: Merc }) {
 
 /** D-0594, D-0598 (the report's look, D-0590): a unit's face with its line to the leader in a speech bubble, the tail at the face. */
 export function SpeechBubble({ m, line, testid }: { m: Merc; line: string; testid?: string }) {
+  if (!line) return null; // D-0613: a captive has no line
   return <div className="say" data-testid={testid}><Face m={m} big /><p className="sayb">{line}</p></div>;
 }
 
