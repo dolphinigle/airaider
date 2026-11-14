@@ -419,7 +419,8 @@ function makeTree(s: GameState, name: string): RTree {
     if (st !== 'researched') { n.gate = 'after its research'; n.why = [`Research ${name} first`]; }
     else if (entry?.disabled) { n.gate = 'its research is switched off'; n.why = ['Switch its research back on (Prestige upkeep)']; }
     else if (shortOf(s, cost).length) { n.state = 'short'; n.why = shortWhy(s, cost); }
-    else { n.state = 'ready'; n.choice = buildId(name); }
+    // not bought here (the designer, 2026-11-14): the Build node shows the building and its cost; the Base screen builds it
+    else { n.gate = 'build it on the Base screen'; n.why = ['Build it on the Base screen']; }
     rows[0]!.nodes.push(n);
   }
   // the need's tier-1 items come with Build
