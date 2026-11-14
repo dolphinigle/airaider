@@ -1,0 +1,80 @@
+<title>Unit Art Set</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a filter bar over a wrapping grid of merc cards (splash beside sheet), one section per race and gender. */
+:root { --bg:#f2f1ec; --panel:#fff; --fg:#1d1f24; --mute:#676a72; --line:#dad8d0; --accent:#b4532a; --warn:#a8650f; --warn-bg:#fbefd9; --ok:#2f7a4d; --ok-bg:#e3f2e8;
+  --f-display:"Chakra Petch","Segoe UI",system-ui,sans-serif; --f-body:"IBM Plex Sans",system-ui,sans-serif; --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#15161a; --panel:#1e2024; --fg:#e8e6e1; --mute:#9a9ca3; --line:#33353b; --accent:#e08a5e; --warn:#e0a24a; --warn-bg:#3a2c16; --ok:#6cc48f; --ok-bg:#183024; color-scheme:dark } }
+:root[data-theme="dark"] { --bg:#15161a; --panel:#1e2024; --fg:#e8e6e1; --mute:#9a9ca3; --line:#33353b; --accent:#e08a5e; --warn:#e0a24a; --warn-bg:#3a2c16; --ok:#6cc48f; --ok-bg:#183024; color-scheme:dark }
+body { background:var(--bg); color:var(--fg); font:14px/1.5 var(--f-body); }
+.wrap { max-width:1500px; margin:0 auto; padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); padding-block:24px 64px; display:grid; gap:18px; }
+h1,h2 { font-family:var(--f-display); margin:0; text-wrap:balance; } h1 { font-size:28px; } h2 { font-size:19px; font-weight:600; }
+p { margin:0; } .lede { color:var(--mute); max-width:90ch; }
+.bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; position:sticky; top:env(safe-area-inset-top, 0px); z-index:5; background:var(--bg); padding-block:8px; }
+body::before { content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top, 0px); z-index:10; background:var(--bg); }
+.bar button { font:500 13px var(--f-body); padding:4px 10px; border:1px solid var(--line); border-radius:5px; background:var(--panel); color:var(--fg); cursor:pointer; }
+.bar button[aria-pressed="true"] { border-color:var(--accent); color:var(--accent); font-weight:600; }
+.bar button:focus-visible, .bar input:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.bar input { font:14px var(--f-body); padding:4px 8px; border:1px solid var(--line); border-radius:5px; background:var(--panel); color:var(--fg); min-width:0; flex:1 1 180px; max-width:280px; }
+.count { color:var(--mute); font:500 12px var(--f-mono); }
+section { display:grid; gap:10px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 440px), 1fr)); gap:12px; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:7px; overflow:hidden; display:grid; min-width:0; }
+.card img { width:100%; height:auto; aspect-ratio:950/420; display:block; background:#18181c; }
+.card .pic { width:100%; aspect-ratio:950/420; background-color:#18181c; background-size:100% 200%; background-repeat:no-repeat; }
+.meta { padding:8px 10px 10px; display:grid; gap:5px; }
+.top { display:flex; flex-wrap:wrap; gap:6px; align-items:baseline; }
+.name { font-weight:600; } .key { font:12px var(--f-mono); color:var(--mute); }
+.chip { font:600 11px var(--f-body); padding:1px 7px; border-radius:99px; }
+.chip.re { background:var(--warn-bg); color:var(--warn); } .chip.fix { background:var(--ok-bg); color:var(--ok); }
+.line { font-size:13px; } .line b { font-weight:600; }
+details { font-size:12.5px; color:var(--mute); } summary { cursor:pointer; }
+details ul { margin:4px 0 0; padding-left:18px; }
+.empty { color:var(--mute); padding:24px 0; }
+</style>
+<div class="wrap">
+  <header style="display:grid;gap:8px">
+    <h1>Unit Art Set</h1>
+    <p class="lede">All 540 mercs of the E-0208 table as generated tonight on the Batch API (E-0213): the splash with its four faces, beside the 14-box sprite sheet the game cuts. Every image was checked at full size. Green chips mark images redrawn tonight for a safe-for-work slip, an anatomy fault or a missing image. Amber chips mark frame defects proposed for a re-roll, which wait for your pick (about $0.02 a sheet).</p>
+  </header>
+  <div class="bar" role="toolbar" aria-label="Filters">
+    <span id="tables" style="display:contents"></span>
+    <button id="f-re" aria-pressed="false">Proposed re-roll</button>
+    <button id="f-fix" aria-pressed="false">Redrawn tonight</button>
+    <input id="q" type="search" placeholder="Search name or key" aria-label="Search name or key">
+    <span class="count" id="count"></span>
+  </div>
+  <div id="list"><p class="empty">Loading the set…</p></div>
+</div>
+<script>
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const state = { t: 'all', re: false, fix: false, q: '' };
+let cards = [];
+function render() {
+  const q = state.q.toLowerCase();
+  const shown = cards.filter(c => (state.t === 'all' || c.t === state.t) && (!state.re || c.reroll.length) && (!state.fix || c.redrawn) && (!q || (c.name + ' ' + c.id).toLowerCase().includes(q)));
+  document.getElementById('count').textContent = `${shown.length} of ${cards.length}`;
+  const by = {};
+  for (const c of shown) (by[c.t] ??= []).push(c);
+  const list = document.getElementById('list');
+  if (!shown.length) { list.innerHTML = '<p class="empty">No merc matches these filters.</p>'; return; }
+  list.innerHTML = Object.entries(by).map(([t, cs]) => `<section><h2>${esc(t)} <span class="count">${cs.length}</span></h2><div class="grid">${cs.map(c => `
+    <article class="card">${c.half == null ? `<img src="${esc(c.img)}" alt="${esc(c.name)}: splash and sprite sheet" loading="lazy" width="950" height="420">` : `<div class="pic" role="img" aria-label="${esc(c.name)}: splash and sprite sheet" style="background-image:url('${esc(c.img)}');background-position:0 ${c.half ? '100%' : '0'}"></div>`}
+    <div class="meta"><div class="top"><span class="name">${esc(c.name)}</span><span class="key">${esc(c.k)} · ${c.cm} cm</span>
+      ${c.redrawn ? '<span class="chip fix">redrawn tonight</span>' : ''}${c.reroll.length ? '<span class="chip re">proposed re-roll</span>' : ''}</div>
+      ${c.redrawn ? `<p class="line"><b>Redrawn:</b> ${esc(c.redrawn)}</p>` : ''}
+      ${c.reroll.map(r => `<p class="line"><b>Re-roll?</b> ${esc(r)}</p>`).join('')}
+      ${c.notes.length ? `<details><summary>${c.notes.length} checker note${c.notes.length > 1 ? 's' : ''}</summary><ul>${c.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul></details>` : ''}
+    </div></article>`).join('')}</div></section>`).join('');
+}
+function bar() {
+  const ts = ['all', ...new Set(cards.map(c => c.t))];
+  document.getElementById('tables').innerHTML = ts.map(t => `<button data-t="${esc(t)}" aria-pressed="${t === state.t}">${t === 'all' ? 'All tables' : esc(t)}</button>`).join('');
+  document.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { state.t = b.dataset.t; bar(); render(); });
+}
+document.getElementById('f-re').onclick = e => { state.re = !state.re; e.target.setAttribute('aria-pressed', state.re); render(); };
+document.getElementById('f-fix').onclick = e => { state.fix = !state.fix; e.target.setAttribute('aria-pressed', state.fix); render(); };
+document.getElementById('q').oninput = e => { state.q = e.target.value; render(); };
+fetch('cards.json').then(r => r.json()).then(d => { cards = d; bar(); render(); }).catch(() => { document.getElementById('list').innerHTML = '<p class="empty">The card list did not load. Reload the page.</p>'; });
+</script>
