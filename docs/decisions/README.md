@@ -598,4 +598,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0616](D-0616-the-persona-is-an-archetype-with-a-broad-nature-not-a-specif.md) | The Persona is an archetype with a broad nature, not a specific belief | accepted | designer | 2026-11-14 |
 | [D-0617](D-0617-seeding-by-pools-a-pool-of-options-per-input-the-engine-deal.md) | Seeding by pools: a pool of options per input, the engine deals a few evenly, the AI picks or mixes | accepted | designer | 2026-11-14 |
 | [D-0618](D-0618-the-persona-is-the-archetypes-with-a-tail-only-when-it-adds-.md) | The Persona is the archetypes, with a tail only when it adds something | accepted | designer | 2026-11-14 |
+| [D-0619](D-0619-how-the-engine-builds-the-archetype-persona.md) | How the engine builds the archetype Persona | accepted | claude | 2026-11-14 |
 <!-- index:end -->
