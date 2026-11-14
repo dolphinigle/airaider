@@ -599,4 +599,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0617](D-0617-seeding-by-pools-a-pool-of-options-per-input-the-engine-deal.md) | Seeding by pools: a pool of options per input, the engine deals a few evenly, the AI picks or mixes | accepted | designer | 2026-11-14 |
 | [D-0618](D-0618-the-persona-is-the-archetypes-with-a-tail-only-when-it-adds-.md) | The Persona is the archetypes, with a tail only when it adds something | accepted | designer | 2026-11-14 |
 | [D-0619](D-0619-how-the-engine-builds-the-archetype-persona.md) | How the engine builds the archetype Persona | accepted | claude | 2026-11-14 |
+| [D-0620](D-0620-merc-dialogue-is-animal-crossing-quality-what-a-person-would.md) | Merc dialogue is Animal Crossing quality: what a person would really say on first meeting, no crafted lines | accepted | designer | 2026-11-14 |
+| [D-0621](D-0621-in-every-dialogue-in-character-and-believable-come-first-no-.md) | In every dialogue, in-character and believable come first; no clever lines | accepted | designer | 2026-11-14 |
+| [D-0622](D-0622-the-recruit-prompt-fitted-to-the-plain-register-stance-and-n.md) | The recruit prompt fitted to the plain register: stance and name dealt, Persona one archetype or a pair with tension | accepted | claude | 2026-11-14 |
 <!-- index:end -->
