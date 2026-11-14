@@ -7,7 +7,7 @@ type: lab                 # sim | playtest | lab | judge | research
 question: Do the run's lines written from the foreseen facts (D-0599) react to what happened (who went down, who carried the fight, a failed check, the ending), in each merc's tone, on the Sonnet stand-in; and does the new greeting (D-0610) say the unit's name and a skill it has?
 verdict: "Automatic bar passed: 12/12 run calls landed with no field rejected, every after-line speaks of its node's facts, the end lines follow the real ending (costly, failed, wiped, a death); 16/16 greetings hold the unit's name and, after one wording fix, name a skill it has. The pair of run calls costs about the old single call. Tone is the designer's read of sheet.md and greetings-r4.md (pending)."
 decisions: [D-0599, D-0612, D-0610]
-commit:                   # the code/quest-reacts commit
+commit: 47d94a77                   # code/quest-reacts
 ---
 
 ## Question
