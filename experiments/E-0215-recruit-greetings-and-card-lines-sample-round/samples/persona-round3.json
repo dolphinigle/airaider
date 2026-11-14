@@ -77,40 +77,40 @@
     },
     "out": {
       "work": [
-        "Nature",
         "Survival",
+        "Nature",
         "Animal Handling"
       ],
       "room": "Elven",
       "background": "Storm wizard",
-      "name": "Kyvren",
+      "name": "Kyrran",
       "archetypes": [
-        "cool guy"
+        "tough survivor"
       ],
-      "persona": "Weary cool guy",
-      "speech": "calm, dry, unhurried",
+      "persona": "Weary tough survivor",
+      "speech": "dry, calm, few words",
       "speechExamples": [
-        "Rain by dusk. Tie the horses.",
-        "Stew again. Fine by me."
+        "Rain by dusk. Move the hay.",
+        "Well, the stew's hot, anyway."
       ],
-      "bio": "A storm wizard who called down lightning for hire, then drifted from town to town.",
-      "greeting": "Hey. Kyvren. I track and read the weather. Heard you're hiring. Any food left?"
+      "bio": "A storm wizard who lost his tower and wandered the roads, trading weather warnings for bread.",
+      "greeting": "Hm. Kyrran. I track and read weather. Does this camp always smoke like that?"
     },
     "kept": {
-      "name": "Kyvren",
+      "name": "Kyrran",
       "archetypes": [
-        "cool guy"
+        "tough survivor"
       ],
-      "persona": "Weary cool guy",
+      "persona": "Weary tough survivor",
       "background": "Storm wizard",
-      "speech": "calm, dry, unhurried",
-      "greeting": "Hey. Kyvren. I track and read the weather. Heard you're hiring. Any food left?",
-      "cardLine": "Rain by dusk. Tie the horses.",
-      "remark": "Stew again. Fine by me.",
-      "bio": "A storm wizard who called down lightning for hire, then drifted from town to town.",
+      "speech": "dry, calm, few words",
+      "greeting": "Hm. Kyrran. I track and read weather. Does this camp always smoke like that?",
+      "cardLine": "Rain by dusk. Move the hay.",
+      "remark": "Well, the stew's hot, anyway.",
+      "bio": "A storm wizard who lost his tower and wandered the roads, trading weather warnings for bread.",
       "work": [
-        "Nature",
         "Survival",
+        "Nature",
         "Animal Handling"
       ],
       "battle": null,
@@ -202,41 +202,41 @@
     "out": {
       "work": [
         "Smithing",
-        "Survival"
+        "Intimidation"
       ],
       "battle": [
         "Ranged"
       ],
       "room": "Medieval",
       "background": "Bladesmith",
-      "name": "Hadda",
+      "name": "Haldis",
       "archetypes": [
         "opportunist"
       ],
       "persona": "Tough opportunist",
-      "speech": "gruff, wheedling, calculating",
+      "speech": "gruff, wheedling",
       "speechExamples": [
-        "Sharpening this, Chief. Pay's on time, yeah?",
-        "Winning side eats first, I always say."
+        "Fixing a buckle, Sunshine. Are we winning?",
+        "Fine, I'll stand behind you."
       ],
-      "bio": "A wolfkin bladesmith who sold her work to whoever paid best, and left when the money did.",
-      "greeting": "Hey, Hadda here. I smith, and I track. Who pays best around here?"
+      "bio": "A wolfkin bladesmith who left her cold forge when the work dried up and now follows the coin.",
+      "greeting": "Hm. Haldis. I smith, and I'm good at threats. Is the pay steady? I'll stay a while."
     },
     "kept": {
-      "name": "Hadda",
+      "name": "Haldis",
       "archetypes": [
         "opportunist"
       ],
       "persona": "Tough opportunist",
       "background": "Bladesmith",
-      "speech": "gruff, wheedling, calculating",
-      "greeting": "Hey, Hadda here. I smith, and I track. Who pays best around here?",
-      "cardLine": "Sharpening this, Chief. Pay's on time, yeah?",
-      "remark": "Winning side eats first, I always say.",
-      "bio": "A wolfkin bladesmith who sold her work to whoever paid best, and left when the money did.",
+      "speech": "gruff, wheedling",
+      "greeting": "Hm. Haldis. I smith, and I'm good at threats. Is the pay steady? I'll stay a while.",
+      "cardLine": "Fixing a buckle, Sunshine. Are we winning?",
+      "remark": "Fine, I'll stand behind you.",
+      "bio": "A wolfkin bladesmith who left her cold forge when the work dried up and now follows the coin.",
       "work": [
         "Smithing",
-        "Survival"
+        "Intimidation"
       ],
       "battle": [
         "Ranged"
@@ -340,31 +340,31 @@
       "background": "Caravan guard",
       "name": "Lucan",
       "archetypes": [
-        "jaded",
-        "sweetheart"
+        "saint",
+        "jaded"
       ],
-      "persona": "Jaded sweetheart",
-      "speech": "calm, dry, gentle",
+      "persona": "Jaded saint",
+      "speech": "soft, dry, unhurried",
       "speechExamples": [
-        "Still breathing, thanks for asking.",
-        "Oh, stew again. Fine by me."
+        "Just stirring. Want a taste?",
+        "Oh, rain by dusk. Bring a cloak."
       ],
-      "bio": "A wolfkin caravan guard pulled alive from a burning wagon.",
-      "greeting": "Hey. I cook. I can run, too. Um, is there any stew left?"
+      "bio": "A wolfkin caravan guard who has walked out of too many fires.",
+      "greeting": "Hm. Hello. I cook, and I can run all day. Is the camp always this quiet?"
     },
     "kept": {
       "name": "Lucan",
       "archetypes": [
-        "jaded",
-        "sweetheart"
+        "saint",
+        "jaded"
       ],
-      "persona": "Jaded sweetheart",
+      "persona": "Jaded saint",
       "background": "Caravan guard",
-      "speech": "calm, dry, gentle",
-      "greeting": "Hey. I cook. I can run, too. Um, is there any stew left?",
-      "cardLine": "Still breathing, thanks for asking.",
-      "remark": "Oh, stew again. Fine by me.",
-      "bio": "A wolfkin caravan guard pulled alive from a burning wagon.",
+      "speech": "soft, dry, unhurried",
+      "greeting": "Hm. Hello. I cook, and I can run all day. Is the camp always this quiet?",
+      "cardLine": "Just stirring. Want a taste?",
+      "remark": "Oh, rain by dusk. Bring a cloak.",
+      "bio": "A wolfkin caravan guard who has walked out of too many fires.",
       "work": [
         "Athletics",
         "Cooking",
@@ -458,39 +458,39 @@
     },
     "out": {
       "work": [
-        "Intimidation",
-        "Negotiation"
+        "Tailoring",
+        "Intimidation"
       ],
       "room": "Classical",
-      "background": "Apothecary apprentice",
-      "name": "Vesna",
+      "background": "Dyer's apprentice",
+      "name": "Verena",
       "archetypes": [
         "loose cannon"
       ],
-      "persona": "Dim loose cannon",
-      "speech": "loud, hot-tempered, simple",
+      "persona": "Gorgeous loose cannon",
+      "speech": "loud, blunt, hasty",
       "speechExamples": [
-        "Stirring this. Is it supposed to smoke?",
-        "Soup again? Who picked that, you?"
+        "Mending this. Who ripped it? Tell me!",
+        "Oh, soup again? I'll throw it!"
       ],
-      "bio": "An apothecary's apprentice who mixed the wrong tonics and wrecked the shop.",
-      "greeting": "Hey. Vesna. I scare people and haggle. You're lucky I'm here. What's for supper?"
+      "bio": "A dyer's apprentice whose looks got her hired and whose temper got her thrown out.",
+      "greeting": "Hm. Verena. I sew, and I scare people. Your company needs me, so where's my bed?"
     },
     "kept": {
-      "name": "Vesna",
+      "name": "Verena",
       "archetypes": [
         "loose cannon"
       ],
-      "persona": "Dim loose cannon",
-      "background": "Apothecary apprentice",
-      "speech": "loud, hot-tempered, simple",
-      "greeting": "Hey. Vesna. I scare people and haggle. You're lucky I'm here. What's for supper?",
-      "cardLine": "Stirring this. Is it supposed to smoke?",
-      "remark": "Soup again? Who picked that, you?",
-      "bio": "An apothecary's apprentice who mixed the wrong tonics and wrecked the shop.",
+      "persona": "Gorgeous loose cannon",
+      "background": "Dyer's apprentice",
+      "speech": "loud, blunt, hasty",
+      "greeting": "Hm. Verena. I sew, and I scare people. Your company needs me, so where's my bed?",
+      "cardLine": "Mending this. Who ripped it? Tell me!",
+      "remark": "Oh, soup again? I'll throw it!",
+      "bio": "A dyer's apprentice whose looks got her hired and whose temper got her thrown out.",
       "work": [
-        "Intimidation",
-        "Negotiation"
+        "Tailoring",
+        "Intimidation"
       ],
       "battle": null,
       "room": "Classical"
@@ -586,31 +586,31 @@
       ],
       "room": "Medieval",
       "background": "Barley farmer",
-      "name": "Rokar",
+      "name": "Rogum",
       "archetypes": [
         "shrinking violet"
       ],
-      "persona": "Handsome shrinking violet",
-      "speech": "soft, hesitant",
+      "persona": "Scarred shrinking violet",
+      "speech": "quiet, apologetic",
       "speechExamples": [
-        "Um, just sorting seeds. Am I in the way?",
-        "Rain's coming. I can smell it."
+        "Oh, just weeding. Am I in the way?",
+        "Um, the soup is good. Thank you."
       ],
-      "bio": "A barley farmer from a small hill plot.",
-      "greeting": "Um, hello. I grow things, and I mend things. Uh, is there enough bread?"
+      "bio": "A barley farmer who worked one stony field until hard years and raiders drove him off it.",
+      "greeting": "Um... hello. I grow crops. I mend tools too. Is this bunk all right for now?"
     },
     "kept": {
-      "name": "Rokar",
+      "name": "Rogum",
       "archetypes": [
         "shrinking violet"
       ],
-      "persona": "Handsome shrinking violet",
+      "persona": "Scarred shrinking violet",
       "background": "Barley farmer",
-      "speech": "soft, hesitant",
-      "greeting": "Um, hello. I grow things, and I mend things. Uh, is there enough bread?",
-      "cardLine": "Um, just sorting seeds. Am I in the way?",
-      "remark": "Rain's coming. I can smell it.",
-      "bio": "A barley farmer from a small hill plot.",
+      "speech": "quiet, apologetic",
+      "greeting": "Um... hello. I grow crops. I mend tools too. Is this bunk all right for now?",
+      "cardLine": "Oh, just weeding. Am I in the way?",
+      "remark": "Um, the soup is good. Thank you.",
+      "bio": "A barley farmer who worked one stony field until hard years and raiders drove him off it.",
       "work": [
         "Nature"
       ],
@@ -711,32 +711,32 @@
         "Melee"
       ],
       "room": "Martial",
-      "background": "Ship's rigger",
-      "name": "Olgra",
+      "background": "Sail rigger",
+      "name": "Olvara",
       "archetypes": [
         "lecher"
       ],
       "persona": "Gloomy lecher",
-      "speech": "dry, gloomy, flirty",
+      "speech": "flirty, gloomy, dry",
       "speechExamples": [
-        "Mending this strap. It'll snap anyway, handsome.",
-        "Soup again? We're doomed. Nice arms, though."
+        "Mending this. It'll tear again, probably.",
+        "Rain again. Come keep me warm?"
       ],
-      "bio": "A ship's rigger who spent years aloft in the ropes, now drifting ashore and expecting the worst.",
-      "greeting": "Hey. I'm Olgra. I climb and I mend. Nice shoulders, boss. Pay's probably bad, though."
+      "bio": "A sail rigger who spent years aloft on merchant ships, always expecting the mast to snap.",
+      "greeting": "Hm. Olvara. I climb and mend things. You're easy on the eyes. Pay's bad, I bet."
     },
     "kept": {
-      "name": "Olgra",
+      "name": "Olvara",
       "archetypes": [
         "lecher"
       ],
       "persona": "Gloomy lecher",
-      "background": "Ship's rigger",
-      "speech": "dry, gloomy, flirty",
-      "greeting": "Hey. I'm Olgra. I climb and I mend. Nice shoulders, boss. Pay's probably bad, though.",
-      "cardLine": "Mending this strap. It'll snap anyway, handsome.",
-      "remark": "Soup again? We're doomed. Nice arms, though.",
-      "bio": "A ship's rigger who spent years aloft in the ropes, now drifting ashore and expecting the worst.",
+      "background": "Sail rigger",
+      "speech": "flirty, gloomy, dry",
+      "greeting": "Hm. Olvara. I climb and mend things. You're easy on the eyes. Pay's bad, I bet.",
+      "cardLine": "Mending this. It'll tear again, probably.",
+      "remark": "Rain again. Come keep me warm?",
+      "bio": "A sail rigger who spent years aloft on merchant ships, always expecting the mast to snap.",
       "work": [
         "Athletics",
         "Crafting"
@@ -833,31 +833,31 @@
       ],
       "room": "Ancient",
       "background": "Glassblower",
-      "name": "Yazkar",
+      "name": "Yaldrin",
       "archetypes": [
         "chuunibyou"
       ],
       "persona": "Cheerful chuunibyou",
-      "speech": "grand, sunny, theatrical",
+      "speech": "theatrical, cheerful, grand",
       "speechExamples": [
-        "Mending this! Fate favors fine work.",
-        "Oh, lovely, soup! Fire-blood thanks you."
+        "My flame shapes something grand today!",
+        "Ha, this stew is destined for greatness!"
       ],
-      "bio": "A glassblower who spun fire into fine bowls.",
-      "greeting": "Hey! I make and mend things. Fire-blood, you know. Um, is the pay good?"
+      "bio": "A dragonkin glassblower who shaped fine vases and lamps until the work dried up.",
+      "greeting": "Hm, hello. I make and mend things. Fate brought me here, I think. Are you really the leader?"
     },
     "kept": {
-      "name": "Yazkar",
+      "name": "Yaldrin",
       "archetypes": [
         "chuunibyou"
       ],
       "persona": "Cheerful chuunibyou",
       "background": "Glassblower",
-      "speech": "grand, sunny, theatrical",
-      "greeting": "Hey! I make and mend things. Fire-blood, you know. Um, is the pay good?",
-      "cardLine": "Mending this! Fate favors fine work.",
-      "remark": "Oh, lovely, soup! Fire-blood thanks you.",
-      "bio": "A glassblower who spun fire into fine bowls.",
+      "speech": "theatrical, cheerful, grand",
+      "greeting": "Hm, hello. I make and mend things. Fate brought me here, I think. Are you really the leader?",
+      "cardLine": "My flame shapes something grand today!",
+      "remark": "Ha, this stew is destined for greatness!",
+      "bio": "A dragonkin glassblower who shaped fine vases and lamps until the work dried up.",
       "work": [
         "Crafting",
         "Leadership"
@@ -953,34 +953,34 @@
         "Ranged"
       ],
       "room": "Rustic",
-      "background": "Dock porter",
-      "name": "Iskra",
+      "background": "Grain porter",
+      "name": "Ishka",
       "archetypes": [
-        "laid-back",
-        "coward"
+        "nemuidere",
+        "freeloader"
       ],
-      "persona": "Laid-back coward",
-      "speech": "slow, easygoing, nervous",
+      "persona": "Sleepy freeloader",
+      "speech": "slow, drowsy, cheerful",
       "speechExamples": [
-        "Oh, hey. Just sitting. Is it dangerous?",
-        "Oh, lovely, a nap before supper."
+        "Mm? Oh, the stew. I'm tasting it.",
+        "Are you eating that? Can I share?"
       ],
-      "bio": "A dock porter who hauled grain sacks for years and ducked every fight.",
-      "greeting": "Hey, I'm Iskra. I cook. Um, no rush, right? Is there food yet?"
+      "bio": "A grain porter who hauled sacks all day and now naps whenever she can.",
+      "greeting": "Hm... hello. I'm Ishka. I cook. I owe you for the wagon. Is there a bed nearby?"
     },
     "kept": {
-      "name": "Iskra",
+      "name": "Ishka",
       "archetypes": [
-        "laid-back",
-        "coward"
+        "nemuidere",
+        "freeloader"
       ],
-      "persona": "Laid-back coward",
-      "background": "Dock porter",
-      "speech": "slow, easygoing, nervous",
-      "greeting": "Hey, I'm Iskra. I cook. Um, no rush, right? Is there food yet?",
-      "cardLine": "Oh, hey. Just sitting. Is it dangerous?",
-      "remark": "Oh, lovely, a nap before supper.",
-      "bio": "A dock porter who hauled grain sacks for years and ducked every fight.",
+      "persona": "Sleepy freeloader",
+      "background": "Grain porter",
+      "speech": "slow, drowsy, cheerful",
+      "greeting": "Hm... hello. I'm Ishka. I cook. I owe you for the wagon. Is there a bed nearby?",
+      "cardLine": "Mm? Oh, the stew. I'm tasting it.",
+      "remark": "Are you eating that? Can I share?",
+      "bio": "A grain porter who hauled sacks all day and now naps whenever she can.",
       "work": [
         "Cooking"
       ],
@@ -1086,31 +1086,31 @@
       "background": "Highwaywoman",
       "name": "Umara",
       "archetypes": [
-        "genius",
+        "smug tease",
         "team mom"
       ],
-      "persona": "Genius team mom",
-      "speech": "dry, gloomy, fussy",
+      "persona": "Smug tease team mom",
+      "speech": "teasing, fussy, gloomy",
       "speechExamples": [
-        "Careful with that. It'll probably break.",
-        "Eat something. You look thin, honestly."
+        "Don't hover. Eat first, then we'll fail.",
+        "Well, this roof won't last the winter."
       ],
-      "bio": "A highwaywoman who robbed trade roads from the cliffs, then fed her crew.",
-      "greeting": "Hey. I shoot and I climb. Um, you feed everyone here? This camp looks thin."
+      "bio": "A dragonkin highwaywoman who robbed merchant roads from the cliffs and still fed every starving cutthroat in her gang.",
+      "greeting": "Hm. I shoot a bow and I run fast. You're the boss? Cute. Pay better be real."
     },
     "kept": {
       "name": "Umara",
       "archetypes": [
-        "genius",
+        "smug tease",
         "team mom"
       ],
-      "persona": "Genius team mom",
+      "persona": "Smug tease team mom",
       "background": "Highwaywoman",
-      "speech": "dry, gloomy, fussy",
-      "greeting": "Hey. I shoot and I climb. Um, you feed everyone here? This camp looks thin.",
-      "cardLine": "Careful with that. It'll probably break.",
-      "remark": "Eat something. You look thin, honestly.",
-      "bio": "A highwaywoman who robbed trade roads from the cliffs, then fed her crew.",
+      "speech": "teasing, fussy, gloomy",
+      "greeting": "Hm. I shoot a bow and I run fast. You're the boss? Cute. Pay better be real.",
+      "cardLine": "Don't hover. Eat first, then we'll fail.",
+      "remark": "Well, this roof won't last the winter.",
+      "bio": "A dragonkin highwaywoman who robbed merchant roads from the cliffs and still fed every starving cutthroat in her gang.",
       "work": [
         "Intimidation",
         "Athletics"
@@ -1205,41 +1205,41 @@
     },
     "out": {
       "work": [
-        "Athletics",
+        "Survival",
         "Intimidation",
-        "Survival"
+        "Athletics"
       ],
       "room": "Ancient",
-      "background": "Stonecutter",
-      "name": "Farrick",
+      "background": "Stone breaker",
+      "name": "Falk",
       "archetypes": [
         "sadist"
       ],
       "persona": "Cruel sadist",
-      "speech": "soft, slow, mocking",
+      "speech": "slow, soft, mocking",
       "speechExamples": [
-        "Oh, just watching him squirm a bit.",
-        "Oh, lovely, he dropped it again."
+        "Take your time. I'm enjoying this.",
+        "Rain soon. Good. Mud slows people."
       ],
-      "bio": "A stonecutter who spent years splitting rock and watching other men flinch.",
-      "greeting": "Farrick. I track, and I scare folk. Hm. Does anyone here bruise easy?"
+      "bio": "A quarry laborer who spent years breaking stone and watching men get hurt.",
+      "greeting": "Hm. Falk. I track things, and I scare people. Is that your whole company?"
     },
     "kept": {
-      "name": "Farrick",
+      "name": "Falk",
       "archetypes": [
         "sadist"
       ],
       "persona": "Cruel sadist",
-      "background": "Stonecutter",
-      "speech": "soft, slow, mocking",
-      "greeting": "Farrick. I track, and I scare folk. Hm. Does anyone here bruise easy?",
-      "cardLine": "Oh, just watching him squirm a bit.",
-      "remark": "Oh, lovely, he dropped it again.",
-      "bio": "A stonecutter who spent years splitting rock and watching other men flinch.",
+      "background": "Stone breaker",
+      "speech": "slow, soft, mocking",
+      "greeting": "Hm. Falk. I track things, and I scare people. Is that your whole company?",
+      "cardLine": "Take your time. I'm enjoying this.",
+      "remark": "Rain soon. Good. Mud slows people.",
+      "bio": "A quarry laborer who spent years breaking stone and watching men get hurt.",
       "work": [
-        "Athletics",
+        "Survival",
         "Intimidation",
-        "Survival"
+        "Athletics"
       ],
       "battle": null,
       "room": "Ancient"
@@ -1334,34 +1334,32 @@
         "Spirit"
       ],
       "room": "Martial",
-      "background": "Fighting monk",
-      "name": "Tova",
+      "background": "Warrior monk",
+      "name": "Tomoe",
       "archetypes": [
-        "blood knight",
-        "tease"
+        "gyaru"
       ],
-      "persona": "Teasing blood knight",
-      "speech": "loud, teasing, cheerful",
+      "persona": "Reckless gyaru",
+      "speech": "loud, cheerful, bold",
       "speechExamples": [
-        "Hah, watch this, boss!",
-        "Peace again? Wake me for a fight."
+        "Hey, boss! Watch me climb this!",
+        "Ha, this camp is way too quiet!"
       ],
-      "bio": "A fighting monk from a mountain temple.",
-      "greeting": "Hey. I'm quick on my feet and good with horses. What's the pay, boss?"
+      "bio": "A warrior monk who left the temple for louder fights and better pay.",
+      "greeting": "Oh, hi! I climb and run fast. So, is the pay good, or what?"
     },
     "kept": {
-      "name": "Tova",
+      "name": "Tomoe",
       "archetypes": [
-        "blood knight",
-        "tease"
+        "gyaru"
       ],
-      "persona": "Teasing blood knight",
-      "background": "Fighting monk",
-      "speech": "loud, teasing, cheerful",
-      "greeting": "Hey. I'm quick on my feet and good with horses. What's the pay, boss?",
-      "cardLine": "Hah, watch this, boss!",
-      "remark": "Peace again? Wake me for a fight.",
-      "bio": "A fighting monk from a mountain temple.",
+      "persona": "Reckless gyaru",
+      "background": "Warrior monk",
+      "speech": "loud, cheerful, bold",
+      "greeting": "Oh, hi! I climb and run fast. So, is the pay good, or what?",
+      "cardLine": "Hey, boss! Watch me climb this!",
+      "remark": "Ha, this camp is way too quiet!",
+      "bio": "A warrior monk who left the temple for louder fights and better pay.",
       "work": [
         "Athletics"
       ],
@@ -1464,28 +1462,30 @@
       "background": "Farrier apprentice",
       "name": "Toren",
       "archetypes": [
+        "the stoic",
         "mercenary professional"
       ],
-      "persona": "Quiet mercenary professional",
-      "speech": "blunt, few words",
+      "persona": "Stoic mercenary",
+      "speech": "quiet, blunt",
       "speechExamples": [
-        "Mare's hoof was cracked. Fixed it.",
-        "Coin's good. Fire's warm."
+        "Hold still. Almost done.",
+        "Coin's good. Stew's fine."
       ],
       "bio": "A farrier's apprentice turned sellsword, scarred by hooves.",
-      "greeting": "Hey. I'm good with horses. Um, is the pay the same each week?"
+      "greeting": "Hm. Hello. I calm horses. You pay on time, yes?"
     },
     "kept": {
       "name": "Toren",
       "archetypes": [
+        "the stoic",
         "mercenary professional"
       ],
-      "persona": "Quiet mercenary professional",
+      "persona": "Stoic mercenary",
       "background": "Farrier apprentice",
-      "speech": "blunt, few words",
-      "greeting": "Hey. I'm good with horses. Um, is the pay the same each week?",
-      "cardLine": "Mare's hoof was cracked. Fixed it.",
-      "remark": "Coin's good. Fire's warm.",
+      "speech": "quiet, blunt",
+      "greeting": "Hm. Hello. I calm horses. You pay on time, yes?",
+      "cardLine": "Hold still. Almost done.",
+      "remark": "Coin's good. Stew's fine.",
       "bio": "A farrier's apprentice turned sellsword, scarred by hooves.",
       "work": [
         "Animal Handling"
@@ -1581,41 +1581,41 @@
     },
     "out": {
       "work": [
+        "Nature",
         "Negotiation",
-        "Crafting",
-        "Nature"
+        "Crafting"
       ],
       "room": "Arabesque",
       "background": "Hedge witch",
-      "name": "Nosha",
+      "name": "Nomi",
       "archetypes": [
-        "miser"
+        "rogue"
       ],
-      "persona": "Greedy miser",
-      "speech": "sharp, curt, haggling",
+      "persona": "Stubborn rogue",
+      "speech": "dry, haggling, blunt",
       "speechExamples": [
-        "Don't touch that. It costs extra.",
-        "Oh, free bread? I'll take two."
+        "Is this part of the pay?",
+        "Hm, that coin looks clipped."
       ],
-      "bio": "A catfolk hedge witch who sold charms and cures to villages and never gave credit.",
-      "greeting": "Hey. I'm Nosha. I haggle and I mend things. What's the pay? Is supper free?"
+      "bio": "A hedge witch who sold charms and cures to villagers, never for free.",
+      "greeting": "Hm. I'm Nomi. I know plants. How much is the pay, exactly? Put it in writing."
     },
     "kept": {
-      "name": "Nosha",
+      "name": "Nomi",
       "archetypes": [
-        "miser"
+        "rogue"
       ],
-      "persona": "Greedy miser",
+      "persona": "Stubborn rogue",
       "background": "Hedge witch",
-      "speech": "sharp, curt, haggling",
-      "greeting": "Hey. I'm Nosha. I haggle and I mend things. What's the pay? Is supper free?",
-      "cardLine": "Don't touch that. It costs extra.",
-      "remark": "Oh, free bread? I'll take two.",
-      "bio": "A catfolk hedge witch who sold charms and cures to villages and never gave credit.",
+      "speech": "dry, haggling, blunt",
+      "greeting": "Hm. I'm Nomi. I know plants. How much is the pay, exactly? Put it in writing.",
+      "cardLine": "Is this part of the pay?",
+      "remark": "Hm, that coin looks clipped.",
+      "bio": "A hedge witch who sold charms and cures to villagers, never for free.",
       "work": [
+        "Nature",
         "Negotiation",
-        "Crafting",
-        "Nature"
+        "Crafting"
       ],
       "battle": null,
       "room": "Arabesque"
@@ -1712,32 +1712,32 @@
         "Melee"
       ],
       "room": "Arabesque",
-      "background": "Spice trader",
-      "name": "Ruvio",
+      "background": "Ironmonger",
+      "name": "Ruzan",
       "archetypes": [
         "casanova"
       ],
-      "persona": "Randy casanova",
-      "speech": "warm, smooth, teasing",
+      "persona": "Lustful casanova",
+      "speech": "smooth, warm, teasing",
       "speechExamples": [
-        "Haggling with the cook. Winning, too.",
-        "Warm night. Stay and have a drink."
+        "Mm, just hammering. Come watch me?",
+        "Oh, you look lovely in this light."
       ],
-      "bio": "A spice trader with bandit scars and a smile for every buyer.",
-      "greeting": "Oh, hey there. I do bargains. Uh, you always this good-looking, boss?"
+      "bio": "An ironmonger who sold blades and tools along the trade roads, and wears the scars of bad deals.",
+      "greeting": "Hm, hello. I smith and I bargain. Is the pay any good, or just you?"
     },
     "kept": {
-      "name": "Ruvio",
+      "name": "Ruzan",
       "archetypes": [
         "casanova"
       ],
-      "persona": "Randy casanova",
-      "background": "Spice trader",
-      "speech": "warm, smooth, teasing",
-      "greeting": "Oh, hey there. I do bargains. Uh, you always this good-looking, boss?",
-      "cardLine": "Haggling with the cook. Winning, too.",
-      "remark": "Warm night. Stay and have a drink.",
-      "bio": "A spice trader with bandit scars and a smile for every buyer.",
+      "persona": "Lustful casanova",
+      "background": "Ironmonger",
+      "speech": "smooth, warm, teasing",
+      "greeting": "Hm, hello. I smith and I bargain. Is the pay any good, or just you?",
+      "cardLine": "Mm, just hammering. Come watch me?",
+      "remark": "Oh, you look lovely in this light.",
+      "bio": "An ironmonger who sold blades and tools along the trade roads, and wears the scars of bad deals.",
       "work": [
         "Negotiation"
       ],
@@ -1837,32 +1837,32 @@
         "Magic"
       ],
       "room": "Ancient",
-      "background": "Hedge witch",
-      "name": "Sahri",
+      "background": "Bog witch",
+      "name": "Savka",
       "archetypes": [
         "heartless sellsword"
       ],
-      "persona": "Diligent sellsword",
-      "speech": "dry, flat, brisk",
+      "persona": "Diligent heartless sellsword",
+      "speech": "dry, blunt, few words",
       "speechExamples": [
-        "Sorting herbs. Need something?",
-        "Soup again. Fine. It's paid for."
+        "Busy. Grinding roots. Don't touch that.",
+        "Rain again. Of course it is."
       ],
-      "bio": "A scarred hedge witch who sold curses and weather cures to farm villages.",
-      "greeting": "Sahri. I cast spells and scare people. Is the pay on time?"
+      "bio": "A scarred bog witch who brewed cures and curses for coin, until the villages ran her out.",
+      "greeting": "Hm. Savka. I know weather and plants. Rain's coming. Where do I start?"
     },
     "kept": {
-      "name": "Sahri",
+      "name": "Savka",
       "archetypes": [
         "heartless sellsword"
       ],
-      "persona": "Diligent sellsword",
-      "background": "Hedge witch",
-      "speech": "dry, flat, brisk",
-      "greeting": "Sahri. I cast spells and scare people. Is the pay on time?",
-      "cardLine": "Sorting herbs. Need something?",
-      "remark": "Soup again. Fine. It's paid for.",
-      "bio": "A scarred hedge witch who sold curses and weather cures to farm villages.",
+      "persona": "Diligent heartless sellsword",
+      "background": "Bog witch",
+      "speech": "dry, blunt, few words",
+      "greeting": "Hm. Savka. I know weather and plants. Rain's coming. Where do I start?",
+      "cardLine": "Busy. Grinding roots. Don't touch that.",
+      "remark": "Rain again. Of course it is.",
+      "bio": "A scarred bog witch who brewed cures and curses for coin, until the villages ran her out.",
       "work": [
         "Intimidation"
       ],
@@ -1960,39 +1960,39 @@
       "work": [
         "Nature",
         "Lore",
-        "Crafting"
+        "Survival"
       ],
       "room": "Medieval",
       "background": "Field surgeon",
-      "name": "Boaz",
+      "name": "Bodin",
       "archetypes": [
-        "saint"
+        "daddy"
       ],
-      "persona": "Temperate saint",
-      "speech": "warm, mild, dry humor",
+      "persona": "Chaste daddy",
+      "speech": "stern, calm, warm",
       "speechExamples": [
-        "Just boiling willow bark. Want some?",
-        "Well, the soup's honest, at least."
+        "Sorting herbs. Have you eaten yet?",
+        "Good bread today. Eat before you fight."
       ],
-      "bio": "A field surgeon who stitched soldiers back together until the war ended.",
-      "greeting": "Hello. I stitch cloth and cuts. Um, is there any bread left?"
+      "bio": "A scarred field surgeon who stitched soldiers up on the battlefield.",
+      "greeting": "Hm. I know plants. Not sure about you yet. Have you eaten today?"
     },
     "kept": {
-      "name": "Boaz",
+      "name": "Bodin",
       "archetypes": [
-        "saint"
+        "daddy"
       ],
-      "persona": "Temperate saint",
+      "persona": "Chaste daddy",
       "background": "Field surgeon",
-      "speech": "warm, mild, dry humor",
-      "greeting": "Hello. I stitch cloth and cuts. Um, is there any bread left?",
-      "cardLine": "Just boiling willow bark. Want some?",
-      "remark": "Well, the soup's honest, at least.",
-      "bio": "A field surgeon who stitched soldiers back together until the war ended.",
+      "speech": "stern, calm, warm",
+      "greeting": "Hm. I know plants. Not sure about you yet. Have you eaten today?",
+      "cardLine": "Sorting herbs. Have you eaten yet?",
+      "remark": "Good bread today. Eat before you fight.",
+      "bio": "A scarred field surgeon who stitched soldiers up on the battlefield.",
       "work": [
         "Nature",
         "Lore",
-        "Crafting"
+        "Survival"
       ],
       "battle": null,
       "room": "Medieval"
@@ -2084,47 +2084,49 @@
     },
     "out": {
       "work": [
-        "Intimidation",
-        "Smithing"
+        "Smithing",
+        "Intimidation"
       ],
       "battle": [
         "Melee"
       ],
-      "room": "Rustic",
+      "room": "Arabesque",
       "background": "Sellsword",
-      "name": "Dasha",
+      "name": "Dalila",
       "archetypes": [
-        "queen bee"
+        "femme fatale",
+        "hot-blooded"
       ],
-      "persona": "Brave queen bee",
-      "speech": "smooth, sweet, teasing",
+      "persona": "Hot-blooded femme fatale",
+      "speech": "warm, teasing, bold",
       "speechExamples": [
-        "Oh, darling. Just counting my coins. Need me?",
-        "Mm, more stew? Lovely. Save me a bowl."
+        "Mind the fire, darling. Need something from me?",
+        "Another bowl? Oh, you spoil me, darling."
       ],
-      "bio": "A plump catfolk sellsword who fought for any purse and always kept the biggest share.",
-      "greeting": "Hello, Dasha here. I scare folks and work a forge. Is the pay good, darling?"
+      "bio": "A sellsword who fought for any purse and talked her way out of every debt.",
+      "greeting": "Hm, hello. Dalila. I work a forge and I scare folks. Is the pay good, or just good talk?"
     },
     "kept": {
-      "name": "Dasha",
+      "name": "Dalila",
       "archetypes": [
-        "queen bee"
+        "femme fatale",
+        "hot-blooded"
       ],
-      "persona": "Brave queen bee",
+      "persona": "Hot-blooded femme fatale",
       "background": "Sellsword",
-      "speech": "smooth, sweet, teasing",
-      "greeting": "Hello, Dasha here. I scare folks and work a forge. Is the pay good, darling?",
-      "cardLine": "Oh, darling. Just counting my coins. Need me?",
-      "remark": "Mm, more stew? Lovely. Save me a bowl.",
-      "bio": "A plump catfolk sellsword who fought for any purse and always kept the biggest share.",
+      "speech": "warm, teasing, bold",
+      "greeting": "Hm, hello. Dalila. I work a forge and I scare folks. Is the pay good, or just good talk?",
+      "cardLine": "Mind the fire, darling. Need something from me?",
+      "remark": "Another bowl? Oh, you spoil me, darling.",
+      "bio": "A sellsword who fought for any purse and talked her way out of every debt.",
       "work": [
-        "Intimidation",
-        "Smithing"
+        "Smithing",
+        "Intimidation"
       ],
       "battle": [
         "Melee"
       ],
-      "room": "Rustic"
+      "room": "Arabesque"
     },
     "archetypesOk": true,
     "personaOk": true,
@@ -2220,33 +2222,33 @@
       "battle": [
         "Magic"
       ],
-      "room": "Ancient",
-      "background": "Alchemist's apprentice",
-      "name": "Nerrim",
+      "room": "Japanese",
+      "background": "Baker's apprentice",
+      "name": "Nedrick",
       "archetypes": [
         "glutton"
       ],
       "persona": "Kind glutton",
       "speech": "slow, gloomy, gentle",
       "speechExamples": [
-        "Stewing this. It'll go wrong, though.",
-        "Oh, great, rain again. Just our luck."
+        "Mm, still chewing. Is there more?",
+        "Bread's nice. It'll be gone soon."
       ],
-      "bio": "An alchemist's apprentice who mixed tonics and ate half the shop's bread.",
-      "greeting": "Uh, hey. I haggle and mend things. Is there food here? Probably not."
+      "bio": "A baker's apprentice who minded the ovens and ate the day's mistakes.",
+      "greeting": "Hm. You're the leader? I haggle and I mend. Is there food, or will we starve?"
     },
     "kept": {
-      "name": "Nerrim",
+      "name": "Nedrick",
       "archetypes": [
         "glutton"
       ],
       "persona": "Kind glutton",
-      "background": "Alchemist's apprentice",
+      "background": "Baker's apprentice",
       "speech": "slow, gloomy, gentle",
-      "greeting": "Uh, hey. I haggle and mend things. Is there food here? Probably not.",
-      "cardLine": "Stewing this. It'll go wrong, though.",
-      "remark": "Oh, great, rain again. Just our luck.",
-      "bio": "An alchemist's apprentice who mixed tonics and ate half the shop's bread.",
+      "greeting": "Hm. You're the leader? I haggle and I mend. Is there food, or will we starve?",
+      "cardLine": "Mm, still chewing. Is there more?",
+      "remark": "Bread's nice. It'll be gone soon.",
+      "bio": "A baker's apprentice who minded the ovens and ate the day's mistakes.",
       "work": [
         "Negotiation",
         "Survival"
@@ -2254,7 +2256,7 @@
       "battle": [
         "Magic"
       ],
-      "room": "Ancient"
+      "room": "Japanese"
     },
     "archetypesOk": true,
     "personaOk": true,
@@ -2342,41 +2344,41 @@
     },
     "out": {
       "work": [
-        "Nature",
         "Survival",
-        "Tailoring"
+        "Nature",
+        "Cooking"
       ],
       "room": "Elven",
       "background": "Masthead lookout",
-      "name": "Isendra",
+      "name": "Isarel",
       "archetypes": [
         "crusader"
       ],
       "persona": "Wrathful crusader",
-      "speech": "blunt, fierce, preaching",
+      "speech": "blunt, fierce, preachy",
       "speechExamples": [
-        "Sharpening my knife. Who watched the ridge?",
-        "Fog by dawn. Mark my words."
+        "Who left this rope frayed? Answer me.",
+        "Clear sky tonight. Shame to waste it."
       ],
-      "bio": "A masthead lookout who spent years watching the horizon for storms and raiders.",
-      "greeting": "Isendra. I read the weather. Um, is the pay on time, or do I hit someone?"
+      "bio": "A masthead lookout who spotted reefs and raiders from the crow's nest and swore by her sea god.",
+      "greeting": "Hm. Isarel. I read weather. That sword of yours looks dull. Who are we fighting?"
     },
     "kept": {
-      "name": "Isendra",
+      "name": "Isarel",
       "archetypes": [
         "crusader"
       ],
       "persona": "Wrathful crusader",
       "background": "Masthead lookout",
-      "speech": "blunt, fierce, preaching",
-      "greeting": "Isendra. I read the weather. Um, is the pay on time, or do I hit someone?",
-      "cardLine": "Sharpening my knife. Who watched the ridge?",
-      "remark": "Fog by dawn. Mark my words.",
-      "bio": "A masthead lookout who spent years watching the horizon for storms and raiders.",
+      "speech": "blunt, fierce, preachy",
+      "greeting": "Hm. Isarel. I read weather. That sword of yours looks dull. Who are we fighting?",
+      "cardLine": "Who left this rope frayed? Answer me.",
+      "remark": "Clear sky tonight. Shame to waste it.",
+      "bio": "A masthead lookout who spotted reefs and raiders from the crow's nest and swore by her sea god.",
       "work": [
-        "Nature",
         "Survival",
-        "Tailoring"
+        "Nature",
+        "Cooking"
       ],
       "battle": null,
       "room": "Elven"
@@ -2472,34 +2474,32 @@
         "Spirit"
       ],
       "room": "Arabesque",
-      "background": "Viscount",
-      "name": "Tomasso",
+      "background": "Spice baron",
+      "name": "Tomasi",
       "archetypes": [
-        "shameless flirt",
         "braggart"
       ],
-      "persona": "Flirty braggart",
-      "speech": "charming, boastful, teasing",
+      "persona": "Friendly braggart",
+      "speech": "chatty, boastful, smooth",
       "speechExamples": [
-        "Almost done. Don't I look clever?",
-        "Oh, lovely, soup again. Delightful."
+        "Ha! Counting your coins. I'd have done it faster.",
+        "I once fought twenty men. Maybe ten."
       ],
-      "bio": "A fallen viscount who charmed his creditors for years, until the charm ran out.",
-      "greeting": "Hey! I talk well. Bargains, riddles, old books. You're lucky I came. Is that stew hot?"
+      "bio": "A ruined spice baron who talked his way through court and creditors.",
+      "greeting": "Oh, hello! I haggle. Best in the land, really. You're lucky I came. Is the pay any good?"
     },
     "kept": {
-      "name": "Tomasso",
+      "name": "Tomasi",
       "archetypes": [
-        "shameless flirt",
         "braggart"
       ],
-      "persona": "Flirty braggart",
-      "background": "Viscount",
-      "speech": "charming, boastful, teasing",
-      "greeting": "Hey! I talk well. Bargains, riddles, old books. You're lucky I came. Is that stew hot?",
-      "cardLine": "Almost done. Don't I look clever?",
-      "remark": "Oh, lovely, soup again. Delightful.",
-      "bio": "A fallen viscount who charmed his creditors for years, until the charm ran out.",
+      "persona": "Friendly braggart",
+      "background": "Spice baron",
+      "speech": "chatty, boastful, smooth",
+      "greeting": "Oh, hello! I haggle. Best in the land, really. You're lucky I came. Is the pay any good?",
+      "cardLine": "Ha! Counting your coins. I'd have done it faster.",
+      "remark": "I once fought twenty men. Maybe ten.",
+      "bio": "A ruined spice baron who talked his way through court and creditors.",
       "work": [
         "Negotiation"
       ],
@@ -2603,19 +2603,19 @@
         "Ranged"
       ],
       "room": "Rustic",
-      "background": "Fur trader",
+      "background": "Moneylender",
       "name": "Brigan",
       "archetypes": [
         "kamidere"
       ],
       "persona": "Greedy kamidere",
-      "speech": "cold, clipped, haughty",
+      "speech": "cold, haughty, curt",
       "speechExamples": [
-        "Checking on me? Make it quick.",
-        "Is that all the coin?"
+        "Counting my share. Did you need something?",
+        "Hm, thin soup again. Pay us more."
       ],
-      "bio": "A fur trader who cheated trappers for years and looks down on anyone poorer.",
-      "greeting": "Brigan. I bargain, and I frighten people. What's the pay? Terms first."
+      "bio": "A wolfkin moneylender who bled debtors dry and called it business.",
+      "greeting": "Hm. I'm Brigan. I bargain, and I threaten. What's the pay? Make it worth my time."
     },
     "kept": {
       "name": "Brigan",
@@ -2623,12 +2623,12 @@
         "kamidere"
       ],
       "persona": "Greedy kamidere",
-      "background": "Fur trader",
-      "speech": "cold, clipped, haughty",
-      "greeting": "Brigan. I bargain, and I frighten people. What's the pay? Terms first.",
-      "cardLine": "Checking on me? Make it quick.",
-      "remark": "Is that all the coin?",
-      "bio": "A fur trader who cheated trappers for years and looks down on anyone poorer.",
+      "background": "Moneylender",
+      "speech": "cold, haughty, curt",
+      "greeting": "Hm. I'm Brigan. I bargain, and I threaten. What's the pay? Make it worth my time.",
+      "cardLine": "Counting my share. Did you need something?",
+      "remark": "Hm, thin soup again. Pay us more.",
+      "bio": "A wolfkin moneylender who bled debtors dry and called it business.",
       "work": [
         "Negotiation",
         "Intimidation"
@@ -2732,33 +2732,33 @@
       ],
       "room": "Elven",
       "background": "Hospice priest",
-      "name": "Golwen",
+      "name": "Goriel",
       "archetypes": [
         "shundere",
-        "deredere"
+        "workaholic"
       ],
-      "persona": "Gloomy sweetheart",
-      "speech": "soft, gloomy, warm",
+      "persona": "Gloomy workaholic",
+      "speech": "soft, gloomy, humble",
       "speechExamples": [
-        "Oh, just rolling bandages. Need some?",
+        "Oh, just mending. It won't last.",
         "Rain again. Well, the herbs will like it."
       ],
-      "bio": "A hospice priest who sat with the dying and now looks for honest work.",
-      "greeting": "Oh, hello. I'm Golwen. I know herbs and I sew. Um, will the pay last the winter?"
+      "bio": "A hospice priest who sat with the dying and tended them until the temple emptied.",
+      "greeting": "Um... I'm Goriel. I sew and know herbs. Is the pay even enough?"
     },
     "kept": {
-      "name": "Golwen",
+      "name": "Goriel",
       "archetypes": [
         "shundere",
-        "deredere"
+        "workaholic"
       ],
-      "persona": "Gloomy sweetheart",
+      "persona": "Gloomy workaholic",
       "background": "Hospice priest",
-      "speech": "soft, gloomy, warm",
-      "greeting": "Oh, hello. I'm Golwen. I know herbs and I sew. Um, will the pay last the winter?",
-      "cardLine": "Oh, just rolling bandages. Need some?",
+      "speech": "soft, gloomy, humble",
+      "greeting": "Um... I'm Goriel. I sew and know herbs. Is the pay even enough?",
+      "cardLine": "Oh, just mending. It won't last.",
       "remark": "Rain again. Well, the herbs will like it.",
-      "bio": "A hospice priest who sat with the dying and now looks for honest work.",
+      "bio": "A hospice priest who sat with the dying and tended them until the temple emptied.",
       "work": [
         "Nature",
         "Tailoring",
@@ -2858,41 +2858,43 @@
     "out": {
       "work": [
         "Smithing",
-        "Cooking"
+        "Survival"
       ],
       "battle": [
         "Magic"
       ],
       "room": "Elven",
       "background": "Pyromancer",
-      "name": "Kaelan",
+      "name": "Kaelen",
       "archetypes": [
+        "knight in shining armor",
         "bad boy"
       ],
-      "persona": "Brave bad boy",
-      "speech": "cocky, teasing",
+      "persona": "Bad boy knight",
+      "speech": "cocky, warm, teasing",
       "speechExamples": [
-        "Just tending the coals. Come watch.",
-        "Nice night. Shame to spend it alone."
+        "Still at the forge, boss. Come watch.",
+        "Warm night. Who's sharing my fire?"
       ],
-      "bio": "A pyromancer who lived by fire and wears the scars to show it.",
-      "greeting": "Hey. I cook. I work a forge, too. Got any wine, boss?"
+      "bio": "A scarred pyromancer who burned through war camps and bedchambers alike.",
+      "greeting": "Hm, hello. I forge and I track. Is the pay any good, or just the company?"
     },
     "kept": {
-      "name": "Kaelan",
+      "name": "Kaelen",
       "archetypes": [
+        "knight in shining armor",
         "bad boy"
       ],
-      "persona": "Brave bad boy",
+      "persona": "Bad boy knight",
       "background": "Pyromancer",
-      "speech": "cocky, teasing",
-      "greeting": "Hey. I cook. I work a forge, too. Got any wine, boss?",
-      "cardLine": "Just tending the coals. Come watch.",
-      "remark": "Nice night. Shame to spend it alone.",
-      "bio": "A pyromancer who lived by fire and wears the scars to show it.",
+      "speech": "cocky, warm, teasing",
+      "greeting": "Hm, hello. I forge and I track. Is the pay any good, or just the company?",
+      "cardLine": "Still at the forge, boss. Come watch.",
+      "remark": "Warm night. Who's sharing my fire?",
+      "bio": "A scarred pyromancer who burned through war camps and bedchambers alike.",
       "work": [
         "Smithing",
-        "Cooking"
+        "Survival"
       ],
       "battle": [
         "Magic"
@@ -2992,32 +2994,32 @@
         "Ranged"
       ],
       "room": "Japanese",
-      "background": "Brewer monk",
-      "name": "Wirga",
+      "background": "Stable monk",
+      "name": "Wilga",
       "archetypes": [
         "dandere"
       ],
-      "persona": "Honest wallflower",
-      "speech": "shy, soft, plain-spoken",
+      "persona": "Honest dandere",
+      "speech": "soft, hesitant, plain",
       "speechExamples": [
-        "Oh, just mending this strap.",
-        "Um, the barley smells good."
+        "Um, this strap is nearly worn through.",
+        "Oh, the bread's good today."
       ],
-      "bio": "A cloister brewer who tends beasts and keeps quiet.",
-      "greeting": "Um, hi. Wirga. I, uh, make and mend things. Is the stew ready?"
+      "bio": "A stable monk who kept the temple's beasts and left when the fighting came.",
+      "greeting": "Um, hello. Wilga. I mend things and calm beasts. Is there a stable?"
     },
     "kept": {
-      "name": "Wirga",
+      "name": "Wilga",
       "archetypes": [
         "dandere"
       ],
-      "persona": "Honest wallflower",
-      "background": "Brewer monk",
-      "speech": "shy, soft, plain-spoken",
-      "greeting": "Um, hi. Wirga. I, uh, make and mend things. Is the stew ready?",
-      "cardLine": "Oh, just mending this strap.",
-      "remark": "Um, the barley smells good.",
-      "bio": "A cloister brewer who tends beasts and keeps quiet.",
+      "persona": "Honest dandere",
+      "background": "Stable monk",
+      "speech": "soft, hesitant, plain",
+      "greeting": "Um, hello. Wilga. I mend things and calm beasts. Is there a stable?",
+      "cardLine": "Um, this strap is nearly worn through.",
+      "remark": "Oh, the bread's good today.",
+      "bio": "A stable monk who kept the temple's beasts and left when the fighting came.",
       "work": [
         "Crafting"
       ],
@@ -3116,40 +3118,40 @@
     "out": {
       "work": [
         "Crafting",
-        "Athletics",
-        "Cooking"
+        "Cooking",
+        "Athletics"
       ],
       "room": "Rustic",
       "background": "Trapper",
-      "name": "Tavik",
+      "name": "Tavren",
       "archetypes": [
         "cynic"
       ],
       "persona": "Patient cynic",
       "speech": "dry, flat, unhurried",
       "speechExamples": [
-        "Mending this snare. Won't help.",
-        "Rain's holding off. Won't last."
+        "Snares are set. Nothing will come.",
+        "Rain again. Of course it is."
       ],
-      "bio": "A lean trapper who waited out winters on snare lines.",
-      "greeting": "Hey. I cook. I fix gear too. Is the food here any good? Probably not."
+      "bio": "A trapper who set snares in the high pinewoods and sold pelts to anyone who would pay.",
+      "greeting": "Hm. Hello. I cook and mend gear. This camp won't last the winter, will it?"
     },
     "kept": {
-      "name": "Tavik",
+      "name": "Tavren",
       "archetypes": [
         "cynic"
       ],
       "persona": "Patient cynic",
       "background": "Trapper",
       "speech": "dry, flat, unhurried",
-      "greeting": "Hey. I cook. I fix gear too. Is the food here any good? Probably not.",
-      "cardLine": "Mending this snare. Won't help.",
-      "remark": "Rain's holding off. Won't last.",
-      "bio": "A lean trapper who waited out winters on snare lines.",
+      "greeting": "Hm. Hello. I cook and mend gear. This camp won't last the winter, will it?",
+      "cardLine": "Snares are set. Nothing will come.",
+      "remark": "Rain again. Of course it is.",
+      "bio": "A trapper who set snares in the high pinewoods and sold pelts to anyone who would pay.",
       "work": [
         "Crafting",
-        "Athletics",
-        "Cooking"
+        "Cooking",
+        "Athletics"
       ],
       "battle": null,
       "room": "Rustic"
@@ -3250,31 +3252,31 @@
       "background": "Cavalry captain",
       "name": "Sevra",
       "archetypes": [
-        "crusader",
-        "sourpuss"
+        "sourpuss",
+        "crusader"
       ],
       "persona": "Sourpuss crusader",
-      "speech": "stern, grim, curt",
+      "speech": "gruff, grim, stiff",
       "speechExamples": [
-        "Checking the guard. Why, do you doubt me?",
+        "Reading. Don't ask what. You won't like it.",
         "Rain again. Of course it is."
       ],
-      "bio": "A wolfkin cavalry captain who rode in the faith's wars and buried most of her riders.",
-      "greeting": "Hm. Sevra. I lead troops and read old writing. You're lucky. The camp will be damp, won't it?"
+      "bio": "A cavalry captain who lost most of her riders and still holds to the creed she swore over them.",
+      "greeting": "Hm. Sevra. I lead, and I fight up close. You need me. Is the pay ever on time?"
     },
     "kept": {
       "name": "Sevra",
       "archetypes": [
-        "crusader",
-        "sourpuss"
+        "sourpuss",
+        "crusader"
       ],
       "persona": "Sourpuss crusader",
       "background": "Cavalry captain",
-      "speech": "stern, grim, curt",
-      "greeting": "Hm. Sevra. I lead troops and read old writing. You're lucky. The camp will be damp, won't it?",
-      "cardLine": "Checking the guard. Why, do you doubt me?",
+      "speech": "gruff, grim, stiff",
+      "greeting": "Hm. Sevra. I lead, and I fight up close. You need me. Is the pay ever on time?",
+      "cardLine": "Reading. Don't ask what. You won't like it.",
       "remark": "Rain again. Of course it is.",
-      "bio": "A wolfkin cavalry captain who rode in the faith's wars and buried most of her riders.",
+      "bio": "A cavalry captain who lost most of her riders and still holds to the creed she swore over them.",
       "work": [
         "Lore"
       ],
@@ -3376,34 +3378,34 @@
         "Ranged"
       ],
       "room": "Martial",
-      "background": "Knight Errant",
-      "name": "Stovak",
+      "background": "Hospitaller knight",
+      "name": "Stogar",
       "archetypes": [
-        "trickster",
-        "gentleman"
+        "gentleman",
+        "trickster"
       ],
-      "persona": "Trickster gentleman",
-      "speech": "polite, teasing, chatty",
+      "persona": "Gentleman trickster",
+      "speech": "chatty, courteous, teasing",
       "speechExamples": [
-        "Picking herbs. Care to guess which one bites?",
-        "Fine weather for a small wager."
+        "Sorting herbs, boss. Care to guess which cures?",
+        "Lovely evening for an ambush, isn't it?"
       ],
-      "bio": "A knight errant who rode the old roads for a lord, now selling his bow.",
-      "greeting": "Hey. I shoot, and I know herbs. You're lucky to find me. Is that stew free?"
+      "bio": "A Hospitaller knight who guarded pilgrim roads and tended the wounded, now a sellsword.",
+      "greeting": "Oh, hello. I shoot, and I patch wounds. You look short-handed, friend. Is the pay fair?"
     },
     "kept": {
-      "name": "Stovak",
+      "name": "Stogar",
       "archetypes": [
-        "trickster",
-        "gentleman"
+        "gentleman",
+        "trickster"
       ],
-      "persona": "Trickster gentleman",
-      "background": "Knight Errant",
-      "speech": "polite, teasing, chatty",
-      "greeting": "Hey. I shoot, and I know herbs. You're lucky to find me. Is that stew free?",
-      "cardLine": "Picking herbs. Care to guess which one bites?",
-      "remark": "Fine weather for a small wager.",
-      "bio": "A knight errant who rode the old roads for a lord, now selling his bow.",
+      "persona": "Gentleman trickster",
+      "background": "Hospitaller knight",
+      "speech": "chatty, courteous, teasing",
+      "greeting": "Oh, hello. I shoot, and I patch wounds. You look short-handed, friend. Is the pay fair?",
+      "cardLine": "Sorting herbs, boss. Care to guess which cures?",
+      "remark": "Lovely evening for an ambush, isn't it?",
+      "bio": "A Hospitaller knight who guarded pilgrim roads and tended the wounded, now a sellsword.",
       "work": [
         "Nature"
       ],
@@ -3503,34 +3505,32 @@
         "Nature"
       ],
       "room": "Martial",
-      "background": "Wheat farmer",
-      "name": "Dakra",
+      "background": "Pig farmer",
+      "name": "Darga",
       "archetypes": [
-        "delinquent",
-        "mysterious"
+        "delinquent"
       ],
-      "persona": "Mysterious delinquent",
-      "speech": "gruff, low, cryptic",
+      "persona": "Deceitful delinquent",
+      "speech": "gruff, sly, slow",
       "speechExamples": [
-        "Keep walking. I know that look.",
-        "Rain by dusk. Smell that?"
+        "Sorting seeds. Go on, count them yourself.",
+        "Rain by dusk. My knee says so."
       ],
-      "bio": "A tall wheat farmer who drove off tax men and thieves with a glare and a scythe.",
-      "greeting": "Hey. Dakra. I'm good at scaring people. Plants too. Um, you the one who pulled me out?"
+      "bio": "A tall pig farmer who ran her pens by bullying the hands and dodging chores herself.",
+      "greeting": "Hm. Darga. I scare folks and I know plants. I owe you. Where's my bunk?"
     },
     "kept": {
-      "name": "Dakra",
+      "name": "Darga",
       "archetypes": [
-        "delinquent",
-        "mysterious"
+        "delinquent"
       ],
-      "persona": "Mysterious delinquent",
-      "background": "Wheat farmer",
-      "speech": "gruff, low, cryptic",
-      "greeting": "Hey. Dakra. I'm good at scaring people. Plants too. Um, you the one who pulled me out?",
-      "cardLine": "Keep walking. I know that look.",
-      "remark": "Rain by dusk. Smell that?",
-      "bio": "A tall wheat farmer who drove off tax men and thieves with a glare and a scythe.",
+      "persona": "Deceitful delinquent",
+      "background": "Pig farmer",
+      "speech": "gruff, sly, slow",
+      "greeting": "Hm. Darga. I scare folks and I know plants. I owe you. Where's my bunk?",
+      "cardLine": "Sorting seeds. Go on, count them yourself.",
+      "remark": "Rain by dusk. My knee says so.",
+      "bio": "A tall pig farmer who ran her pens by bullying the hands and dodging chores herself.",
       "work": [
         "Intimidation",
         "Nature"
@@ -3631,43 +3631,43 @@
         "Doctor"
       ],
       "battle": [
-        "Spirit"
+        "Melee"
       ],
       "room": "Elven",
       "background": "Stag hunter",
       "name": "Yaren",
       "archetypes": [
-        "saint",
+        "gentle giant",
         "cynic"
       ],
-      "persona": "Saint cynic",
-      "speech": "dry, gentle, trailing off",
+      "persona": "Gentle giant cynic",
+      "speech": "dry, gentle, mumbling",
       "speechExamples": [
-        "Oh, just patching my own thumb.",
-        "Well, the stew's only mildly cursed."
+        "Oh, it's you. Checking up?",
+        "Hm, the stew's only a little burnt."
       ],
-      "bio": "A stag hunter from the deep woods who still trips over his own boots.",
-      "greeting": "Hey. I track things and patch people up. Uh, is the stew always this thin?"
+      "bio": "An elf stag hunter who knocked over more traps than he set.",
+      "greeting": "Um, hi. I track and I patch wounds. You always have this much mud in camp?"
     },
     "kept": {
       "name": "Yaren",
       "archetypes": [
-        "saint",
+        "gentle giant",
         "cynic"
       ],
-      "persona": "Saint cynic",
+      "persona": "Gentle giant cynic",
       "background": "Stag hunter",
-      "speech": "dry, gentle, trailing off",
-      "greeting": "Hey. I track things and patch people up. Uh, is the stew always this thin?",
-      "cardLine": "Oh, just patching my own thumb.",
-      "remark": "Well, the stew's only mildly cursed.",
-      "bio": "A stag hunter from the deep woods who still trips over his own boots.",
+      "speech": "dry, gentle, mumbling",
+      "greeting": "Um, hi. I track and I patch wounds. You always have this much mud in camp?",
+      "cardLine": "Oh, it's you. Checking up?",
+      "remark": "Hm, the stew's only a little burnt.",
+      "bio": "An elf stag hunter who knocked over more traps than he set.",
       "work": [
         "Survival",
         "Doctor"
       ],
       "battle": [
-        "Spirit"
+        "Melee"
       ],
       "room": "Elven"
     },
@@ -3768,31 +3768,29 @@
       "background": "Debt collector",
       "name": "Sarka",
       "archetypes": [
-        "ice queen",
-        "workaholic"
+        "kuudere"
       ],
-      "persona": "Workaholic ice queen",
-      "speech": "cool, clipped, steady",
+      "persona": "Proud kuudere",
+      "speech": "quiet, blunt, dry",
       "speechExamples": [
-        "Stew needs more time. Leave the lid.",
-        "Eat. It's getting cold."
+        "Onions. Stand out of my light.",
+        "Stew's done. Eat before it cools."
       ],
-      "bio": "A scarred dragonkin debt collector who broke knees for a loan shark.",
-      "greeting": "Hm. Sarka. I cook. Heard you're hiring. Who feeds your people now?"
+      "bio": "A debt collector who broke doors and knees for a dock lender.",
+      "greeting": "Hm. Sarka. I cook. Heard you need hands. Where's the kitchen?"
     },
     "kept": {
       "name": "Sarka",
       "archetypes": [
-        "ice queen",
-        "workaholic"
+        "kuudere"
       ],
-      "persona": "Workaholic ice queen",
+      "persona": "Proud kuudere",
       "background": "Debt collector",
-      "speech": "cool, clipped, steady",
-      "greeting": "Hm. Sarka. I cook. Heard you're hiring. Who feeds your people now?",
-      "cardLine": "Stew needs more time. Leave the lid.",
-      "remark": "Eat. It's getting cold.",
-      "bio": "A scarred dragonkin debt collector who broke knees for a loan shark.",
+      "speech": "quiet, blunt, dry",
+      "greeting": "Hm. Sarka. I cook. Heard you need hands. Where's the kitchen?",
+      "cardLine": "Onions. Stand out of my light.",
+      "remark": "Stew's done. Eat before it cools.",
+      "bio": "A debt collector who broke doors and knees for a dock lender.",
       "work": [
         "Cooking"
       ],
