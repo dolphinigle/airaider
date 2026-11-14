@@ -228,11 +228,11 @@ describe('D-0358 sparse dialogue', () => {
     for (let seed = 1; seed <= 20; seed++) for (const r of aiRequests(newGame({ seed }))) {
       if (r.kind !== 'recruit') continue;
       const user = recruitPrompt(r).user;
-      const card = CARD_SAMPLES.filter(([, l]) => user.includes(`"${l}"`)), greet = GREET_SAMPLES.filter(([t, l]) => user.includes(`Greeting (${t}): ${l}`));
+      const card = CARD_SAMPLES.filter(([, , l]) => user.includes(`"${l}"`)), greet = GREET_SAMPLES.filter(([p, sp, c, l]) => user.includes(`Greeting (${p}; ${sp}; cares about ${c}): ${l}`));
       expect(card.length).toBe(1);
       expect(greet.length).toBe(1);
       expect(recruitPrompt(aiRequests(newGame({ seed })).find(x => x.id === r.id) as typeof r).user).toBe(user);
-      cards.add(card[0]![1]); greets.add(greet[0]![1]);
+      cards.add(card[0]![2]); greets.add(greet[0]![3]);
     }
     expect(cards.size).toBeGreaterThanOrEqual(6);
     expect(greets.size).toBeGreaterThanOrEqual(6);
