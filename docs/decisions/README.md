@@ -582,4 +582,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0600](D-0600-end-of-week-dialogue-comments-on-more-of-the-week.md) | End-of-week dialogue comments on more of the week | accepted | designer | 2026-11-14 |
 | [D-0601](D-0601-merc-detail-screen-switch-to-the-other-mercs-from-the-card.md) | Merc detail screen: switch to the other mercs from the card | accepted | designer | 2026-11-14 |
 | [D-0602](D-0602-a-ticket-for-sale-in-the-market-shows-its-level-on-the-card.md) | A ticket for sale in the Market shows its level on the card | accepted | designer | 2026-11-14 |
+| [D-0603](D-0603-key-events-one-time-events-at-a-milestone-the-first-is-the-i.md) | Key events: one-time events at a milestone; the first is the Inn's opening (free recruits) | accepted | designer | 2026-11-14 |
 <!-- index:end -->
