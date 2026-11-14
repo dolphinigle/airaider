@@ -360,6 +360,14 @@ div#tip b { font-size: var(--t-sm); font-weight: 700; }
 .k-slot.md .k-slot-ic, .k-slot.lg .k-slot-ic { font-size: var(--i-lg); }
 .k-slot-ic.ghost { opacity: .4; filter: grayscale(.4); }
 .k-slot.s-locked .k-slot-ic { opacity: .7; }
+/* D-0589: an asked relic Type's picture (TypeIcon .k-slot-pic) fills most of an empty or ghost slot, faint: the "this goes here" hint;
+   under a lock it is fainter and the 🔒 moves to the corner */
+.k-slot .gi.k-slot-pic { width: calc(var(--pcs) * .8); height: calc(var(--pcs) * .8); vertical-align: 0; display: block; }
+.k-slot-ic > .k-slot-pic { opacity: .5; }
+.k-slot-ic.ghost:has(> .k-slot-pic) { opacity: 1; filter: none; }
+.k-slot-ic.ghost > .k-slot-pic { opacity: .42; filter: grayscale(.25); }
+.k-slot.s-locked > .k-slot-pic { position: absolute; inset: 0; margin: auto; opacity: .28; filter: grayscale(.5); }
+.k-slot.s-locked:has(> .k-slot-pic) > .k-slot-ic { position: absolute; right: 2px; bottom: 2px; font-size: var(--i-sm); opacity: 1; z-index: 1; }
 button.k-slot { cursor: pointer; }
 button.k-slot.s-filled { cursor: grab; touch-action: none; }
 button.k-slot[aria-disabled="true"] { cursor: not-allowed; }

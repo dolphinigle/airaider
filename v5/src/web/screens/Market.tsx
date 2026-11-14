@@ -13,6 +13,7 @@ import { P, TYPE_GLYPH, awayIds, choices, isHalt, marketMult, merchantStall, pro
 import { traderAtWork, wareOffer } from '../../engine/roster';
 import { KIND_ICON, buildingImg, cap, findChoice, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';
+import { TypeIcon } from '../TypeIcon';
 import { ChoiceBtn } from '../ui';
 import { IconKey, LeanChips, StarRow, TicketStar, starNum } from '../icons';
 import { Badge, Chip, NodeCard, Panel, Popover, PortraitCard, ScreenHead, Slot, Tabs, num, tip, type NodeState, type TipLines } from '../kit';
@@ -157,7 +158,7 @@ function BagItem({ s, c, send }: { s: GameState; c: Choice; send: Send }) {
     if (r) {
       placed = r.slot ? slotName(s, r.slot) : undefined;
       lines = [r.name, `${TYPE_GLYPH[r.type] ?? ''} ${r.type}`, `Craftsmanship ${starNum(r.craftsmanship)} · Material ${starNum(r.star)}`, placed && `placed: ${placed}`];
-      pic = <><span className="mk-ipic"><span className="st-picic" aria-hidden="true">🏺</span><span className="st-type" aria-hidden="true">{TYPE_GLYPH[r.type] ?? '🏺'}</span>
+      pic = <><span className="mk-ipic"><TypeIcon type={r.type} className="st-picic" />
         {placed && <span className="mk-ipin"><Badge kind="pin" tip={['Placed', placed]} /></span>}</span><StarRow n={r.craftsmanship} size="xs" tip={false} /></>;
     }
   } else if (cmd.kind === 'thrall' || cmd.kind === 'captive') {

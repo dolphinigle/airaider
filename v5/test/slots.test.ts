@@ -30,7 +30,7 @@ function openBuildingSlots(s: GameState): void {
 const offType = (ask: RelicType[]): RelicType => (['Restraint', 'Provision', 'Furniture', 'Equipment'] as RelicType[]).find(t => !ask.includes(t))!;
 
 describe('the dealt Types (D-0427 rule 10, D-0431)', () => {
-  it('every slot asks one or two Types from its kind\'s list, the same for the same seed', () => {
+  it('every slot asks exactly one Type from its kind\'s list, the same for the same seed (D-0589)', () => {
     const a = newGame({ seed: 11 }), b = newGame({ seed: 11 });
     for (const [x, y] of a.roster.mercs.map((m, i) => [m, b.roster.mercs[i]!] as const)) {
       expect(x.roomAsk).toEqual(y.roomAsk);
@@ -49,8 +49,16 @@ describe('the dealt Types (D-0427 rule 10, D-0431)', () => {
       lens.add(x.length); x.forEach(t => seen.add(t));
       expect(x.every(t => P.slots.askTypes.cell.includes(t))).toBe(true);
     }
-    expect([...lens].sort()).toEqual([1, 2]); // "A or B" sometimes
+    expect([...lens]).toEqual([1]); // D-0589: never "A or B"
     expect(seen.size).toBe(P.slots.askTypes.cell.length);
+    for (const kind of Object.keys(P.slots.askTypes) as (keyof typeof P.slots.askTypes)[]) {
+      const r = seedRng(11);
+      for (let i = 0; i < 200; i++) {
+        const x = dealAsk(r, kind);
+        expect(x).toHaveLength(1);
+        expect(P.slots.askTypes[kind]).toContain(x[0]);
+      }
+    }
   });
   it('a thrall\'s cell asks from the cell list and it has no equipped slot; the ask never changes by itself', () => {
     let s = newGame({ seed: 3 });

@@ -142,7 +142,7 @@ export function slotUnit(s: GameState, slot: RelicSlotRef): Merc | undefined {
   return occ ? allUnits(s).find(u => u.id === occ) : undefined;
 }
 /**
- * D-0427 (forge.md rule 10): the Type(s) a slot takes: a building's dealt ask, a room's or cell's from its occupant (an empty room
+ * D-0427 (forge.md rule 10), D-0589: the Type a slot takes (one; an old save's "A or B" slot keeps both): a building's dealt ask, a room's or cell's from its occupant (an empty room
  * asks nothing, so nothing can be placed there), an equipped slot's from its merc.
  */
 export function slotAsk(s: GameState, slot: RelicSlotRef): RelicType[] {

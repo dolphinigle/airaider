@@ -24,6 +24,7 @@ import { ATTR_DOES, ATTR_ICON, RelicSocket, traitIcon, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import './merc.css';
 import { SkillIcon } from '../SkillIcon';
+import { TypeIcon } from '../TypeIcon';
 
 type Cs = { s: GameState; cs: Choice[]; send: Send };
 const sign = (x: number): string => (x > 0 ? `+${x}` : x < 0 ? `−${Math.abs(x)}` : '±0');
@@ -278,7 +279,7 @@ function Traits({ s, m }: { s: GameState; m: Merc }) {
   );
 }
 
-/** A room (cell) socket; a closed one locked with the asked Type's icon and 🔒, the reason in the tip. */
+/** A room (cell) socket; a closed one locked with the asked Type's picture and 🔒, the reason in the tip. */
 function RoomSocket({ s, cs, send, m }: Cs & { m: Merc }) {
   const housing = s.base.buildings[m.thrall ? 'Captive Quarters' : 'Dormitory'], ri = housing?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
   const where = m.thrall ? 'Captive Quarters' : 'Dormitory';
@@ -289,7 +290,7 @@ function RoomSocket({ s, cs, send, m }: Cs & { m: Merc }) {
   return (
     <span className="rsock" data-testid="relic-socket">
       <Slot state="locked" size="sm" label={`${m.thrall ? 'Cell' : 'Room'} relic slot`} tip={[`${m.thrall ? 'Cell' : 'Room'} relic slot`, `Unlocks with a ${where} upgrade`, ask.length ? `takes ${ask.map(t => `${TYPE_GLYPH[t] ?? ''} ${t}`).join(' or ')}` : null]}>
-        <span className="mc-askic" aria-hidden="true">{ask[0] ? TYPE_GLYPH[ask[0]] ?? '🏺' : '🏺'}</span>
+        <TypeIcon type={ask[0]} className="k-slot-pic" />
       </Slot>
     </span>
   );
