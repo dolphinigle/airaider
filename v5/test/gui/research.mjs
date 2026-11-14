@@ -56,8 +56,8 @@ for (const width of [1280, 1024, 420]) {
     await page.waitForSelector(`[data-testid="rs-tree"][data-building="${b}"]`);
   };
   const gold = () => page.locator('[data-testid="rs-top"] .k-chip .k-n').first().innerText();
-  /** the Library's cell opens Research: its plaque (on a phone the worker slots cover the picture's centre) */
-  const openLibrary = () => page.locator('[data-building="Library"] .bc-plaque b').first().click();
+  /** Research opens from the rail's door (D-0596: the Library's cell opens its own card) */
+  const openLibrary = () => page.locator('[data-door="research"] button').first().click();
   /** Back until the base grid shows */
   const toBase = async () => { for (let i = 0; i < 4 && !(await page.locator('.tile').count()); i++) { await click('.shead button:has-text("Back"), .shead button:has-text("←")'); await page.waitForTimeout(150); } };
 
@@ -283,7 +283,7 @@ for (const width of [1280, 1024, 420]) {
   await page.reload();
   await page.locator('button:has-text("Continue")').first().click();
   await page.waitForSelector('.tile');
-  await page.locator('[data-building="Library"] .bc-plaque b').first().click(); // the plaque: the worker slots cover the picture on a phone
+  await openLibrary();
   await page.waitForSelector('.research');
   const b = (await page.locator('.rs-rb.st-open').evaluateAll(els => els.map(e => e.getAttribute('data-rail'))))[0];
   if (!b) check(false, 'a building is open to research in the rich copy');

@@ -575,4 +575,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0593](D-0593-reward-popups-for-special-thresholds-a-prestige-rung-reached.md) | Reward popups for special thresholds: a Prestige rung reached and level-ups | accepted | designer | 2026-11-14 |
 | [D-0594](D-0594-a-just-met-recruit-greets-the-player-a-face-and-a-speech-bub.md) | A just-met recruit greets the player: a face and a speech bubble on its card | accepted | designer | 2026-11-14 |
 | [D-0595](D-0595-no-room-on-a-just-met-recruit-a-link-to-where-a-room-is-boug.md) | No room on a just-met recruit: a link to where a room is bought | accepted | designer | 2026-11-14 |
+| [D-0596](D-0596-base-rail-research-and-quests-are-links-on-the-left-the-libr.md) | Base rail: Research and Quests are links on the left; the Library's cell opens its own card | accepted | designer | 2026-11-14 |
 <!-- index:end -->
