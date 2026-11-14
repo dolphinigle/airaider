@@ -18234,5 +18234,638 @@
   "before": "a plum velvet bodice half-laced over a lace-white chemise, a long plum skirt slit to mid-thigh over fitted plum shorts, a lace hem, lace-white stockings, rose-gold heeled shoes",
   "new": "a plum velvet bodice half-laced over a lace-white chemise, a long full plum skirt to the ankle, closed all round, with a lace hem, lace-white stockings, rose-gold heeled shoes",
   "why": "sheet check 3: the slit skirt still showed underwear in the attack and hurt boxes, so the skirt is closed"
+ },
+ {
+  "id": "wolfkin-man/two-handed-heavy",
+  "path": "poses.windup",
+  "old": "feet planted wide, the greatsword angled down behind his right hip in both paws, its point near the ground, his torso twisted away, grinning, ready to sweep",
+  "new": "feet planted wide, knees bent, torso coiled away to the left, both paws on the hilt low at his right hip, the greatsword standing straight up beside his right shoulder, its tip level with his ears, grinning, ready to sweep",
+  "why": "redo (designer 2026-11-14: a pose clipped): the blade angled down behind the hip ran 40 px past the left box line; now upright beside the shoulder, inside the figure"
+ },
+ {
+  "id": "wolfkin-man/two-handed-heavy",
+  "path": "poses.serious",
+  "old": "boots planted wide, the greatsword held low in one paw, its tip dragging the ground behind him, the other fist balled, ears pinned back, the grin gone, a hard stare right",
+  "new": "boots planted wide, the greatsword planted point-down in front of him, both paws stacked on its pommel at chest height, ears pinned back, the grin gone, a hard stare right",
+  "why": "redo (designer: a pose clipped): the blade dragged behind him ran out past the left box line; now planted in front, paws stacked on the pommel"
+ },
+ {
+  "id": "wolfkin-man/two-handed-heavy",
+  "path": "poses.victory",
+  "old": "feet wide apart, both fists on his hips, head thrown back in a big booming laugh, the greatsword planted point-down beside his boot",
+  "new": "feet wide apart, one fist thumping his furry chest, head thrown back in a big booming laugh, the other paw gripping the hilt of the greatsword slung on his back",
+  "why": "redo: the serious now plants the sword, so the victory slings it on the back instead (rest and leisure already lean on the planted blade)"
+ },
+ {
+  "id": "wolfkin-man/two-handed-heavy",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "jogging in place with high knees, the greatsword planted upright beside him, fists pumping at his sides, grinning",
+   "a": "his right knee pumped up to hip height, the left fist forward",
+   "b": "his left knee up, the right fist forward, puffing"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet planted shoulder-width apart, hugging one big round boulder to his chest in both arms, doing deep squats, the greatsword slung on his back in its red baldric, grinning",
+   "a": "standing tall, the boulder held at his chest, puffing",
+   "b": "sunk in a deep squat with his thighs level, the boulder still at his chest, straining through a grin"
+  },
+  "why": "redo (designer: \"his work art is really weird\"): jogging in place with high knees beside a planted sword read as a standing knee-lift; now squats hugging a boulder, the sword on his back"
+ },
+ {
+  "id": "wolfkin-man/two-handed-heavy",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "feet planted shoulder-width apart, hugging one big round boulder to his chest in both arms, doing deep squats, the greatsword slung on his back in its red baldric, grinning",
+   "a": "standing tall, the boulder held at his chest, puffing",
+   "b": "sunk in a deep squat with his thighs level, the boulder still at his chest, straining through a grin"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet planted wide, splitting firewood with a woodcutter's axe in both paws, one log standing on a low stump in front of his boots, the greatsword slung on his back in its red baldric, grinning",
+   "a": "the axe drawn up to his right shoulder, its head level with his ears",
+   "b": "the axe struck down into the log, the log split in two halves"
+  },
+  "why": "designer 2026-11-14: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\""
+ },
+ {
+  "id": "catkin-man/polearm",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "running in place with high knees, the halberd standing upright beside him, arms pumping at his sides, counting aloud with a straight face",
+   "a": "the right knee lifted to his waist",
+   "b": "the left knee lifted, the right foot down"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet planted apart, sawing one log laid across a low sawhorse with a bow saw in both paws, the halberd standing upright beside him, counting strokes with a straight face",
+   "a": "the saw pushed forward through the cut",
+   "b": "the saw drawn back, sawdust falling"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "catkin-man/unarmed",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "feet planted wide, deadlifting one big round stone up to his chest in both arms, the prize belt round his waist",
+   "a": "squatting low, both arms wrapped round the stone at his feet",
+   "b": "standing up with the stone hugged to his chest, roaring"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet planted wide, lifting two full wooden water buckets by their handles, one in each paws, the prize belt round his waist",
+   "a": "squatting low, gripping both bucket handles at his feet",
+   "b": "standing tall, both buckets hanging at his sides, water sloshing, a proud grin"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "catkin-man/athletics",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "hopping side to side over one small stone at his feet, arms swinging, the splitting axe standing upright beside him",
+   "a": "both feet landing left of the stone",
+   "b": "both feet landing right of it, a grin"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet planted wide, splitting firewood with the splitting axe in both paws, one log standing on a low stump in front of his boots",
+   "a": "the splitting axe drawn up to his right shoulder, its head level with his ears",
+   "b": "the splitting axe struck down, the log split in two halves"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "catkin-woman/dual-wield",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "doing pistol squats on one leg, the other leg held straight out in front, arms out for balance, both curved daggers sheathed at her knife belt",
+   "a": "squatting low on one leg",
+   "b": "standing tall on that one leg, a cheeky grin"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet apart, digging sand with a spade from one small sand heap at her feet, both curved daggers sheathed at her knife belt, a cheeky grin",
+   "a": "one boot on the spade's blade, driving it into the sand",
+   "b": "a spadeful of sand tossed to the side at waist height"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "catkin-woman/crossbow",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "balancing on her toes on top of one short round wooden post, arms out, the repeating crossbow slung on her back",
+   "a": "arms spread, wobbling a little",
+   "b": "steady, one leg tucked up like a crane, a faint smile"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with her feet apart, shaking one wooden sand sieve held at waist height in both hands, the repeating crossbow slung on her back, a faint smile",
+   "a": "the sieve tipped to the left, sand pouring through",
+   "b": "the sieve tipped to the right, a few pebbles left in it"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "catkin-woman/athletics",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "standing with her feet wide, hauling the rope's iron weight up from the ground hand over hand, leaning back on her heels",
+   "a": "leaning back, the weight still on the ground",
+   "b": "the weight hauled up to her chest, a grudging grin"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with her feet wide over one bundle of split firewood on the ground, binding it with the knotted rope, leaning back on her heels",
+   "a": "the rope looped twice round the bundle",
+   "b": "the knot yanked tight with both hands, a grudging grin"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "dragonkin-man/unarmed",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "standing in a boxer's stance with his feet apart, shadowboxing to the right with quick jabs",
+   "a": "the left fist chambered at his chin",
+   "b": "the left jab snapped out to the right"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet planted wide, splitting firewood with a long splitting maul in both hands, one log standing on a low stump before his boots, taped fists on the haft",
+   "a": "the maul drawn up to his right shoulder, its head level with his horns",
+   "b": "the maul struck down, the log burst in two halves"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "dragonkin-man/throwing",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "jogging on the spot with high knees, arms pumping, the quiver of javelins bouncing on his back",
+   "a": "the left knee up at hip height",
+   "b": "the right knee up, the other foot on its toes"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with his feet apart beside one low woodpile, stacking split firewood on it, the quiver of javelins on his back",
+   "a": "bent at the knees, an armful of split logs scooped up from the ground",
+   "b": "standing, the armful laid on the woodpile, a pleased nod"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "dragonkin-man/holy",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "standing with his feet wide, doing deep squats with the gilded warhammer held upright before his chest in both hands",
+   "a": "squatting low, knees wide",
+   "b": "standing tall again, beaming"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet planted wide, driving one iron wedge into a log on a low stump with short blows of the gilded warhammer in both hands, beaming",
+   "a": "the gilded warhammer drawn up to chest height",
+   "b": "the gilded warhammer struck onto the wedge, the log cracking open"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "dragonkin-man/athletics",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "lifting one small crate from his feet to his chest and back down, the cargo hook hanging from his belt",
+   "a": "squatting with his feet wide, claws under the crate",
+   "b": "the crate hoisted to his chest, a 'hmph'"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "leaning back on braced feet, dragging one log along the ground with the long iron cargo hook bitten into its end",
+   "a": "the cargo hook swung down into the log at his feet",
+   "b": "a big step back, the log scraping along, a 'hmph'"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "dragonkin-woman/single-weapon",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "standing on the balls of her feet, the jeweled longsword leaning upright beside her, skipping one short rope, chin up",
+   "a": "the rope swinging under her lifted feet",
+   "b": "landing on her toes, the rope at head height"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing on her feet apart, chin up, lifting two full wooden water buckets, one in each hand, the jeweled longsword in its scabbard at her hip",
+   "a": "crouched with a straight back, both bucket handles gripped",
+   "b": "standing tall, both buckets hanging at her sides, not a drop spilled"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "dragonkin-woman/athletics",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "standing, marching on the spot with high knees, the timber beam strapped upright on her back by the carrying strap, fists pumping",
+   "a": "one knee lifted to her waist",
+   "b": "the other knee lifted, a puffing grin"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet apart, the timber beam strapped upright on her back by the carrying strap, digging sand with a spade from one small heap at her feet",
+   "a": "the spade driven into the sand under her boot",
+   "b": "a spadeful of sand tossed to the side at waist height, a puffing grin"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "elf-man/beast-form",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "squatting on wide bare feet with one round boulder hugged to his chest, doing squats",
+   "a": "squatting low, the boulder at his chest",
+   "b": "standing up straight, the boulder still hugged, a triumphant huff"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing on wide bare feet, sawing one log laid across a low sawhorse with a bow saw in both strapped fists, a whooping grin",
+   "a": "the saw shoved forward through the cut",
+   "b": "the saw hauled back, sawdust flying"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "elf-man/unorthodox-ranged",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "running in place with high knees on bare feet, both boomerangs tucked in the loin-wrap's knot, arms pumping",
+   "a": "the left knee pumped up to his waist",
+   "b": "the right knee pumped up to his waist"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "kneeling on one bare knee at a low chopping block, splitting kindling with a hatchet, both boomerangs tucked in the loin-wrap's knot",
+   "a": "the hatchet raised to chest height, one stick set on the block",
+   "b": "the hatchet chopped down, the stick split in two"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "elf-man/athletics",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "skipping with the coiled rope on bare feet, the billhook stuck upright in the ground beside him",
+   "a": "the rope swung under his feet, both feet hopping",
+   "b": "the rope passing at head height, landing on his toes"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing on bare feet apart beside one long log propped upright, trimming its side branches off with the long-handled billhook",
+   "a": "the billhook drawn back at his hip",
+   "b": "the billhook chopped through a branch, the branch falling, a bright grin"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "elf-woman/single-weapon",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "balancing on one boot, the other knee raised, the estoc balanced point-up on one fingertip, her other arm out",
+   "a": "steady on one foot, the estoc upright on her fingertip",
+   "b": "wobbling, a mocking grin"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with her feet apart, raking a patch of sand level with a wooden rake in both hands, the estoc in its scabbard at her hip, a mocking smile",
+   "a": "the rake pushed forward over the sand",
+   "b": "the rake drawn back, the sand smooth behind it"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "elf-woman/athletics",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "balanced on one foot in a one-legged squat, the other leg stretched straight out in front, arms out for balance, the grappling hook on the ground beside her",
+   "a": "squatting low on one leg",
+   "b": "standing up tall on that leg, a smug grin"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "leaning back on braced feet, hauling one log toward her on the rope, the iron grappling hook bitten into its far end",
+   "a": "the rope gripped at her chest, pulled taut",
+   "b": "a step back, the log sliding in, a smug grin"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "human-man/two-handed-graceful",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "the zweihander held upright at his side in one hand, stepping through a slow fencing footwork drill, lunging forward on one foot and gliding back",
+   "a": "feet together, standing upright and calm",
+   "b": "a long lunge forward on the front foot, the back leg straight"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet a stride apart, digging sand with a spade from one small heap at his feet, the zweihander planted upright beside him, calm and tidy",
+   "a": "one boot on the spade's blade, driving it in",
+   "b": "a neat spadeful of sand tipped to the side at waist height"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "human-man/unarmed",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "skipping rope on the balls of his bare feet, the rope swinging round him, the knuckle-dusters on his fists",
+   "a": "both feet on the ground, the rope swung behind him",
+   "b": "hopping up, the rope swept under his feet"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing on his bare feet beside one low woodpile, stacking split firewood on it, the knuckle-dusters on his fists",
+   "a": "bent at the knees, an armful of split logs scooped up",
+   "b": "standing, the logs set square on the pile"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "human-man/athletics",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "heaving the pine caber upright from a deep squat, his hands cupped under its base, the log standing straight against his bare chest",
+   "a": "squatting low with his feet wide, hands under the caber's base",
+   "b": "standing tall, the caber upright against his chest, beaming"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet planted apart, the pine caber standing upright beside him, sawing one short log laid across a low sawhorse with a bow saw in both hands, beaming",
+   "a": "the saw pushed forward through the cut",
+   "b": "the saw drawn back, sawdust falling"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "human-woman/two-handed-heavy",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "standing with her feet wide, swinging the greatsword in slow two-handed practice cuts from her shoulder down to her knee, counting the reps",
+   "a": "the greatsword raised upright beside her right shoulder",
+   "b": "cut down on a slant to her left knee, a grunt"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet planted wide, splitting firewood with a woodcutter's axe in both hands, one log standing on a low stump in front of her boots, the greatsword slung on her back",
+   "a": "the axe drawn up to her right shoulder, its head level with her ears",
+   "b": "the axe struck down, the log split in two halves, a grunt"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "human-woman/unarmed",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "squat kicks on her bare feet, dropping into a deep squat with her fists up, then snapping a front kick to the right",
+   "a": "in a deep squat, bandaged fists at her chin",
+   "b": "a front kick snapped out to the right at waist height"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing on her bare feet apart, digging sand with a spade from one small heap at her feet, bandaged fists on the handle",
+   "a": "one foot on the spade's blade, driving it into the sand",
+   "b": "a spadeful of sand flung to the side at waist height"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "human-woman/athletics",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "practising vault plants, feet staggered, the long pike shaft held angled down ahead of her in both hands",
+   "a": "the shaft lowered ahead, the front foot stepping in",
+   "b": "the tip planted ahead, her weight springing up onto her toes, the scarf flying"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with her feet apart, the long pike shaft stuck upright in the sand beside her, shaking one wooden sand sieve held at waist height in both hands",
+   "a": "the sieve tipped to the left, sand pouring through",
+   "b": "the sieve tipped to the right, the scarf swinging"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "orc-man/two-handed-heavy",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "standing with his feet wide, the great-falchion planted upright beside him, doing deep squats with one big round stone hugged to his chest",
+   "a": "squatting low, the stone hugged at his chest",
+   "b": "standing up straight, the stone hoisted to his chin, puffing"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet planted wide over one log on a low stump, splitting it with short chops of the great-falchion held in both hands",
+   "a": "the great-falchion drawn up to chest height",
+   "b": "the great-falchion chopped down, the log split in two halves, puffing"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "orc-man/throwing",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "standing on the balls of his feet, the bandolier of axes across his chest, skipping a rope in quick hops",
+   "a": "both feet off the ground, the rope under them",
+   "b": "landing on his toes, the rope swung back behind him"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "kneeling on one knee at a low chopping block, splitting kindling with one throwing axe, the rest in the bandolier across his chest",
+   "a": "the throwing axe raised to chest height, one stick set on the block",
+   "b": "the throwing axe chopped down, the stick split, an eager grin"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "orc-man/athletics",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "standing with his feet apart, the felling axe held upright before him in both hands, doing deep lunges",
+   "a": "a deep lunge, the back knee near the ground",
+   "b": "standing tall again, chin up"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet planted wide, felling: chopping into one thick upright log at waist height with side swings of the felling axe in both hands",
+   "a": "the felling axe drawn back beside his right hip",
+   "b": "the felling axe bitten deep into the log, chips flying"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "orc-woman/weapon-and-shield",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "standing with her feet apart, the arming sword planted upright beside her, holding the kite shield straight out at arm's length in both hands in a stamina hold",
+   "a": "the shield held out steady, the face calm",
+   "b": "the arms trembling, a bead of sweat on her brow, still calm"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with her feet apart, lifting two full wooden water buckets, one in each hand, the arming sword sheathed at her hip and the kite shield slung on her back, calm",
+   "a": "crouched, both bucket handles gripped",
+   "b": "standing tall, both buckets hanging at her sides, a bead of sweat, still calm"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "orc-woman/unarmed",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "frog jumps on the spot, both wrapped hands swinging, the feet springing from a deep squat",
+   "a": "in a deep squat, both wrapped hands touching the ground between her feet",
+   "b": "springing up onto her toes, both arms thrown up to head height"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with her feet apart beside one low woodpile, stacking split firewood on it, both wrapped hands busy",
+   "a": "squatting, an armful of split logs scooped up",
+   "b": "standing, the logs dropped on the pile with a thud"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "orc-woman/athletics",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "standing with her bare feet apart, the river pole planted upright beside her, the tow-rope coiled across her body, windmilling her arms in a swimmer's warm-up",
+   "a": "one arm swung forward at chest height, the other back",
+   "b": "the other arm swung forward"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "leaning forward on braced bare feet, dragging one log along the ground behind her by the tow-rope gripped at her chest, the river pole upright in her other hand",
+   "a": "the tow-rope taut, straining",
+   "b": "a big step forward, the log scraping along"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "wolfkin-man/natural-weapons",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "running in place with his feet pounding the ground, knees pumping, clawed paws swinging, eyes bright",
+   "a": "one knee driven up high to his chest, the opposite arm forward",
+   "b": "the other knee driven up, the arms switched"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "crouched with his feet wide, digging a sand pit with both clawed paws like a hound, sand flying back between his legs, eyes bright",
+   "a": "the right paw scooping, the left braced",
+   "b": "the left paw scooping, sand spraying behind him"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "wolfkin-man/athletics",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "leaning far forward on braced feet, dragging a small iron anchor along the ground behind him by its rope, the boat hook in his other paw",
+   "a": "the rope gripped at his chest, straining",
+   "b": "a big step forward, the anchor scraping along"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet planted wide, hauling one wooden water bucket up hand over hand on the long towing rope, the iron boat hook leaning against his hip",
+   "a": "the rope gripped at his chest, the bucket rising at his knees",
+   "b": "the bucket hauled up to his waist, water sloshing, chest puffed out"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "wolfkin-woman/two-handed-graceful",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "deep squats in place, the longsword planted upright beside her, her hands clasped behind her head, her shaggy hair bouncing",
+   "a": "standing tall with her feet apart, hands behind her head",
+   "b": "squatting low with her thighs level, a bright grin"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet apart, sawing one log laid across a low sawhorse with a bow saw in both hands, the longsword planted upright beside her, her shaggy hair bouncing",
+   "a": "the saw pushed forward through the cut",
+   "b": "the saw drawn back, sawdust falling, a bright grin"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "wolfkin-woman/spirit-nature",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "standing with her feet planted wide, the war drum at her hip and the staff leaning upright beside her, lifting one big round boulder to her chest",
+   "a": "squatting low, both arms round the boulder",
+   "b": "the boulder hoisted to her chest, a fierce grin"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with her bare feet planted wide, shaking one wooden sand sieve at waist height, the war drum slung at her hip and the staff leaning upright against her, her small wind spirits blowing the dust away",
+   "a": "the sieve tipped to the left, sand pouring through",
+   "b": "the sieve tipped to the right, a fierce grin"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "wolfkin-woman/athletics",
+  "path": "poses.work",
+  "old": {
+   "trade": "Athletics",
+   "pose": "standing on one foot, pulling the other heel up behind her to stretch her thigh, one hand on the javelin planted upright beside her for balance, the waterskin at her hip",
+   "a": "one heel pulled up behind her",
+   "b": "switching legs, a sunny grin"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with her feet apart, lifting two full wooden water buckets, one in each hand, the hunting javelin stuck upright in the ground beside her, the waterskin at her hip",
+   "a": "squatting, both bucket handles gripped",
+   "b": "standing, both buckets lifted at her sides, a sunny grin"
+  },
+  "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
  }
 ]
