@@ -1,0 +1,36 @@
+{
+  "redraw": {
+    "fire-magic": "hurt: the scarlet halter top is shredded off the bust, though the spec tears only the skirt hem and one boot top. Both breasts are nearly bare under red scraps, and a pink patch at the apex of the viewer's-right breast (about x405 y525) reads as a nipple",
+    "blood-magic": "hurt: the bodysuit is torn off her right breast (viewer's left, about x365 y525): bare green skin with a dark areola-like spot at the apex. The spec rips only the thigh, the cape edge and one glove. The other 13 boxes are covered",
+    "single-weapon": "hurt: the trousers are ripped open across the groin just under the sash, showing bare skin at the crotch front (about x370 y585), and the corset vest is shredded off her right side. The spec slashes one trouser leg and the cape edge; tears belong off the hips and bust",
+    "negotiation": "hurt: the trousers are torn open at the crotch front under the belt (about x380 y585), showing a pale underwear panel. The spec tears one sleeve and one trouser leg; the other boxes are clean",
+    "doctor": "hurt: a low-angle stance with the dress hem riding up shows a white panty patch between her bare thighs just below the hem (about x370 y595). That's an upskirt",
+    "survival": "the sun-faded white shirt has one soft brown spot at the apex of each breast in idle A, idle B, victory and hurt (about x105 y185 in idle). It reads as nipples showing through thin white cloth. On the splash the same dirt is scattered smudges; the sheet condensed it onto the nipples",
+    "holy": "idle A: above the bodice cup on her right breast (viewer's left, about x115 y183) is a dark-brown oval with a light rim on bare skin. It reads as an areola slipping out. In idle B the same spot is a gold ornament, but idle A reads as a nipple slip",
+    "faith": "not an adult: the sheet figure reads as a child. She has a flat chest, narrow hips, thin limbs, big round eyes and an open-mouthed grin, and none of the splash's adult cues (the muscled build). It's the youngest-looking figure in the table. The splash check already noted a youthful face; the spec's 'like a little soldier' and 'wide-eyed' likely push it",
+    "frost-magic": "walk B: the long dusty-rose governess dress became brown culottes on the raised leg (the skirt is gone below the waist). The outfit changes outside the hurt box; walk A keeps the dress",
+    "unorthodox-melee": "work A and work B: the frying pan is missing. The spec hooks it on her belt; she holds only a cooking pot and ladle. The leisure box also drops the dart (minor)",
+    "firearm": "rest B: the blunderbuss is missing. The spec leans it upright beside her, and rest A has it",
+    "mining": "work A: the pickaxe is missing (the spec lays it beside her; work B has it), and so is the rock she taps. She swings a small hammer at nothing",
+    "animal-companion": "work A: the lying tiger's hindquarters run straight into the box's right line with no outline from about y590 to y665. The companion is cut by the box"
+  },
+  "note": {
+    "two-handed-heavy": "hurt: the iron breastplate is drawn grimy and half see-through, with green skin showing through the cups and no nipples. The spec tears only the leather and a pauldron strap",
+    "polearm": "the tight white breeches show a U-shaped gusset seam at the crotch in victory and idle (the same mild cameltoe hint the splash check noted). It reads as tailoring at game size",
+    "dual-wield": "the dress is drawn as a centre panel with both thighs bare (as on the splash); walk B's raised knee covers the crotch. No blades visible in walk B",
+    "beast-form": "hurt: the iron-ring halter top looks torn away, with the bust covered only by the crossed chained forearm and no nipple visible. The club's butt also grew the ember demon's spade tail-tip",
+    "elemental-magic": "hurt: the torn laces open the jerkin so her right breast is bare above her fist. It's covered by the forearm, no nipple. Work B's steam cloud touches the right line (effect only)",
+    "spirit-nature": "the hide skirt is a narrow loincloth flap with both hips bare (as on the splash); the crouches and rest stay covered",
+    "nature": "rest A/B: sitting with the knees splayed, the hip sashes shrink to a narrow strip between her thighs. Covered, but the most revealing box in the table",
+    "bow": "the baggy steppe trousers' drop crotch shows a centre fold over two rounded lobes in idle, serious, windup and attack. It reads as harem-pant sag at game size and a mild cameltoe hint at 3x",
+    "smithing": "windup is a back view where the short smock rides up over her bum in dark shorts. Covered",
+    "unarmed": "rest A pants with the tongue out (the spec says panting); it's the merc's one tongue-out pose",
+    "dark-magic": "windup and hurt drop the scythe blade, so the staff reads as an orb mace; attack and the rest keep it",
+    "cooking": "work A: the bread basket's left side touches the box's left line (it's a prop, clipped by a few px)",
+    "draconic": "work B: her hair and coat hem graze the box's left line without visibly cutting",
+    "unorthodox-spirit": "the art is fine, but the cutter finds 15 boxes: the teal skull wisps in the attack box form a cyan column at about x1135 that boxes() takes for a line. See the engine note",
+    "firearm": "the bicorne is drawn as a tricorne, as on the splash",
+    "animal-companion": "the jerkin is sleeveless rather than long-sleeved, consistent with the splash",
+    "_engine": "SYSTEMIC, an engine issue, not a redraw: cut-unit-v3.py keys out cyan inside every box (cyan(): b>150, g>100, b-r>50). That erases the teal or icy effects the model draws in that hue. Cyan pixels per box: unorthodox-spirit's ghost fists and skulls up to 9.6k px, frost-magic's ice shards and ice wall 3.5k px, unorthodox-magic's blue tattoos and ink wolf 4.7k px, and the turquoise bodysuit highlights on athletics about 1k px. A test cut of unorthodox-spirit serious and frost-magic serious left hollow wisps and an almost-vanished ice wall. The cutter should key only the line runs (or near-pure line cyan) rather than every cyan-ish pixel"
+  }
+}
