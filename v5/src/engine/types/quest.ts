@@ -53,20 +53,37 @@ export interface QuestDeal {
   atoms: string[];         // two keyword atoms
 }
 
-/** The AI's lines for a run (D-0309), shown beside the engine's lines as the run plays. {m}: the merc who tries a check. */
-export interface RunText {
-  start: string;
-  nodes: { line: string; pass?: string; fail?: string }[];
-  win: string; retreat: string; wipe: string;
-}
-
-/** D-0358: speaker IDs are mercs, or "actor" for the actual check performer. */
+/** D-0358: speaker IDs are mercs, or "actor" for the actual check performer (a `before` line only). */
 export interface SpeechLine { speaker: string; text: string }
+/** D-0358, D-0599: a node's bubbles: `before` from the plan-time call (it knows nothing of the outcome), `after` from the departure
+ *  call written from the foreseen facts (absent: the stock lines for the facts as they played, quest/dialogue.ts stockAfter). */
 export interface EncounterDialogue {
   before: SpeechLine[];
-  win?: SpeechLine[];
-  pass?: SpeechLine[];
-  fail?: SpeechLine[];
+  after?: SpeechLine[];
+}
+
+/**
+ * D-0599: what one node did, recorded as it played (Run.facts) and on the foreseeing copy (Run.foreseen): flavor's input only, no
+ * rule reads it. Fights: the outcome; who went down (their injury, `dead` the 4th), who dealt the most damage (`top`, its share of
+ * the squad's) and took the most (`tank`); the survivor left lowest (`close`, its HP share, under P.ai.closeCall); `flawless` when
+ * nobody went down or ended under P.ai.flawless; `slow` when the clock started; `killer` who struck the boss down. Checks: who
+ * tried, whether it passed, whether the fail ended the quest.
+ */
+export interface NodeFacts {
+  index: number; kind: 'fight' | 'check';
+  outcome?: 'win' | 'wipe' | 'stall' | 'retreat';
+  down?: { unit: string; injury: string; dead: boolean }[];
+  top?: { unit: string; share: number }; tank?: string; close?: { unit: string; share: number };
+  flawless?: boolean; slow?: boolean; killer?: string;
+  skill?: string; actor?: string; passed?: boolean; ends?: boolean;
+}
+/** D-0599: the run foreseen at departure (the whole quest played on a copy, no retreat): each node's facts and how it ends. */
+export interface Foreseen {
+  nodes: NodeFacts[];
+  at: number;              // the run's `at` when it ended (the nodes played)
+  result: RunResult;
+  gold: 'full' | 'part' | 'none'; // the gold banked against the quest's whole purse
+  finds: string[];         // what was found, in words: "a fine recruit", "Timber"
 }
 
 /** The week's pick: the quest and its squad in order (front first). quest null = no quest (skip). */
@@ -94,14 +111,15 @@ export interface Run {
   log: string[];           // the run's lines (text UI log)
   result: RunResult | null;
   dialogue?: Record<string, EncounterDialogue>; // D-0358: selected nodes; optional for older saves
-  text?: RunText;          // the run call's lines (D-0309); absent = the engine's lines alone
+  facts?: NodeFacts[];     // D-0599: each node's facts as it played (flavor only)
+  foreseen?: Foreseen;     // D-0599: the run as foreseen at departure (the second run call's input); absent on the foreseeing copy
   paid?: number | null;    // gold paid home at banking, after the wipe cut, squad CHA and Temperate/Greedy (D-0298); the Reward screen
   checks?: CheckResult[];  // each check as it resolved, in node order (the Reward screen's summary); optional for older saves
-  comments?: Record<string, RewardComment>; // the run call's Reward line per merc (designer 2026-11-09); absent: the hashed stock line (rewardComment)
+  comments?: Record<string, RewardComment>; // the departure call's Reward line per merc (designer 2026-11-09, D-0599); absent: the hashed stock line (rewardComment)
 }
 
-/** A merc's short Reward-screen comment for each way a run ends (flavor only, D-0467): `win` a cleared quest, `loss` the rest. */
-export interface RewardComment { win?: string; loss?: string }
+/** D-0599: a merc's Reward-screen comment (flavor only, D-0467): `end` for the ending foreseen, `retreat` if the squad pulled out early instead. */
+export interface RewardComment { end?: string; retreat?: string }
 
 /** D-0305: War Room reward targeting (T2); a standing setting read when the week ends. D-0426 item 4: never a Material (a rare find). */
 export type TargetKind = 'gold' | 'recruit' | 'captive' | 'goods';

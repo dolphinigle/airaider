@@ -117,6 +117,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
       ...(r.events?.length ? [`  Events this week: ${r.events.join(', ')}`] : []),
       ...xpLines(s),
       ...reportTalk(r).map(t => `  ${t.about === 'held' ? '! ' : ''}"${t.line}" (${unitName(s, t.unit)}${t.why ? `: ${t.why}` : ''})`), // D-0590: one dialogue block, the reason after the name; D-0607: a held level-up marked "!"
+      ...(r.heldMore?.length ? [`  ! ${r.heldMore.length} more held by Morale: ${r.heldMore.map(id => unitName(s, id)).join(', ')}`] : []), // D-0607: past the two who speak
       ...r.work.map(w => `  ${unitName(s, w.unit)} (${roles(w.building) > 1 ? `${w.job} @ ${w.building}` : w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),
       `  Made: ${Object.entries(r.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'} · Used: ${Object.entries(r.used).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`,
       ...(r.net ? [`  Stock this week: ${Object.entries(r.net).filter(([, n]) => Math.abs(n) >= 0.05).sort((a, b) => a[1] - b[1]).map(([g, n]) => `${g} ${n > 0 ? '+' : '−'}${r1(Math.abs(n))}`).join(', ') || 'no change'}`] : []),

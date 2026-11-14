@@ -20,10 +20,10 @@ import { seedRng } from '../src/engine/rng';
 
 type Sc = { type?: string; enum?: string[]; items?: Sc; maxItems?: number; properties?: Record<string, Sc> };
 const NAMES = ['Brann', 'Corla', 'Dessa', 'Edrin', 'Fask', 'Gorm', 'Hilde', 'Ivo', 'Jessa', 'Korrin', 'Lusk', 'Mareth', 'Nyla', 'Osk', 'Pell'];
-let nameAt = 0;
+let nameAt = 0, lastName = '';
 const TEXT: Record<string, () => string> = {
   pass: () => '{m} does the job in a few quiet breaths.', fail: () => "{m} slips and the plan falls apart.",
-  name: () => `${NAMES[nameAt++ % NAMES.length]} Vale`, boss: () => 'The Drowned Abbot', title: () => 'Reeds and Bones', hook: () => 'Drive the bone-eaters out of the marsh!',
+  name: () => (lastName = `${NAMES[nameAt++ % NAMES.length]} Vale`), greeting: () => `I am ${lastName.split(' ')[0]}. I fix what is broken.`, boss: () => 'The Drowned Abbot', title: () => 'Reeds and Bones', hook: () => 'Drive the bone-eaters out of the marsh!',
   weapon: () => 'notched war axe', background: () => 'Eel Trapper', foes: () => ['Mud Crawler', 'Reed Lurker', 'Bog Hound'][nameAt++ % 3]!,
 };
 /** a fake model: walks the prompt's schema; enums take the first (alt: the last) values; strings by field */
@@ -63,7 +63,7 @@ describe('requests and prompts (ui-ai.md)', () => {
   it('renders one prompt of each kind, short, with no number and a strict schema', () => {
     for (const seed of [1, 2, 3, 7]) {
       const reqs = sampleRequests(seed);
-      expect(new Set(reqs.map(sampleKey))).toEqual(new Set(['quest', 'run', 'recruit', 'abilities', 'abilities-plain', 'material', 'forge', 'theme', 'report']));
+      expect(new Set(reqs.map(sampleKey))).toEqual(new Set(['quest', 'run', 'run-after', 'recruit', 'abilities', 'abilities-plain', 'material', 'forge', 'theme', 'report']));
       for (const r of reqs) {
         const p: AiPrompt = promptFor(r);
         expect(p.user.replace(/\b[nm]\d+\b/g, ''), `${r.kind} has a digit`).not.toMatch(/\d/); // node/speaker IDs (n1, m1…) are labels, not game numbers
