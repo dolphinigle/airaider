@@ -14,15 +14,14 @@ ART = set(json.load(open(os.path.join(HERE, "art_families.json"))))
 POOL_MIN, POOL_MAX, TARGET, CAP, FAM_MAX = 10, 14, 12, 5, 3
 
 arch = {}
-for (name, aliases, what, fam, gender, src, sample, pref, clashes) in A:
+for (name, aliases, what, fam, gender, src, pref, clashes) in A:
     assert name not in arch, name
     for t in pref + clashes: assert t in TRAITS, (name, t)
     assert not set(pref) & set(clashes), name
     assert len(what.split()) <= 18, (name, len(what.split()))
-    assert 3 <= len(sample.split()) <= 8, (name, sample)
     arch[name] = dict(name=name, aliases=aliases, what=what, family=fam, gender=gender,
                       source=SRC[src], inArtTable=(name in ART or any(a in ART for a in aliases)),
-                      sample=sample, pref=pref, clashes=clashes)
+                      pref=pref, clashes=clashes)
 
 # ---- build pools: primary trait first, then secondary preferences by position
 pools = {t: [] for t in TRAITS}
@@ -96,7 +95,7 @@ if "--write" in sys.argv:
         fits = [t for t in TRAITS if n in pools[t]]
         archetypes.append(dict(name=n, aliases=a["aliases"], what=a["what"], family=a["family"],
                                gender=a["gender"], source=a["source"], inArtTable=a["inArtTable"],
-                               sample=a["sample"], fits=fits, clashes=a["clashes"]))
+                               fits=fits, clashes=a["clashes"]))
     for m in out["mix"] + out["single"]:
         for n in m["dealt"]: assert n in arch, n
     doc = {"archetypes": archetypes, "byTrait": pools,
@@ -104,7 +103,7 @@ if "--write" in sys.argv:
                         "mostDealt": [{"name": n, "pct": round(100 * v / total, 1)} for n, v in appear.most_common(5)],
                         "neverDealt": never},
            "renames": RENAMES, "mix": out["mix"], "single": out["single"], "sources": out["sources"], "notes": out["notes"]}
-    json.dump(doc, open(os.path.join(HERE, "archetypes.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump(doc, open(os.path.join(HERE, "..", "archetypes-v2.json"), "w"), indent=1, ensure_ascii=False)
     print("written")
 
 if "--show" in sys.argv:
