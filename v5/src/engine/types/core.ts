@@ -107,7 +107,8 @@ export interface WeekReport {
   lines: string[];                       // anything else worth a line (level-ups ready, deaths, Inn recruits …)
   events?: string[];                     // D-0406: the titles of this week's events (absent on an old save's report)
   xp?: Record<string, ReportXp>;         // D-0540: each merc's and thrall's week, by unit id (absent on an old save's report)
-  notes?: ReportNote[];                  // D-0600: the week's speakers: each held merc first (D-0607), then the 2–3 most notable things, each with its speaker (flavor only, D-0467)
+  notes?: ReportNote[];                  // D-0600: the week's speakers: up to two held mercs first (D-0607), then the 2–3 most notable things, each with its speaker (flavor only, D-0467)
+  heldMore?: string[];                   // D-0607: the held mercs past the two who speak (unit ids): one compact red line under the dialogue
   skillUps?: ReportSkillUp[];            // D-0543: each skill a merc or thrall raised this week (from the week's skillUp events)
   rungs?: RungPaid[];                    // D-0593: the Prestige rungs paid this week, in order (the popup; the line stays in lines)
 }

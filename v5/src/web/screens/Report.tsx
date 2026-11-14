@@ -217,7 +217,12 @@ function Talk({ s }: { s: GameState }) {
           </div>
         </div>
       );
-    })}</div>
+    })}
+      {/* D-0607: the held mercs past the two who speak: one compact red row */}
+      {!!s.report!.heldMore?.length && <div className="wr-heldmore" data-testid="report-heldmore">
+        <span aria-hidden="true">🔒 </span>{s.report!.heldMore.length} more held by Morale: {s.report!.heldMore.map(id => unitById(s, id)?.name ?? id).join(', ')}
+      </div>}
+    </div>
   );
 }
 

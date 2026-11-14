@@ -4,7 +4,7 @@ import { advanceRun, startRun } from '../src/engine/quest';
 import { dialogueNodes, ensureDialogue, shortUtterance, speakNode } from '../src/engine/quest/dialogue';
 import { applyAiText, planRunRequest as planRun, quirkSpeech, recruitRequest, reportRequest } from '../src/engine/text';
 import { QUIRKS } from '../src/engine/text/atoms';
-import { SHAPES, personaShape, recruitPrompt } from '../src/ai/prompts/recruit';
+import { CARD_SAMPLES, GREET_SAMPLES, SHAPES, personaShape, recruitPrompt } from '../src/ai/prompts/recruit';
 import { P } from '../src/engine/params';
 import { clone } from '../src/engine/util';
 
@@ -207,6 +207,20 @@ describe('D-0358 sparse dialogue', () => {
       seen.add(shape.join('/'));
     }
     expect(seen.size).toBe(SHAPES.length);
+  });
+  it('E-0215: each recruit call shows ONE dealt card line and ONE dealt greeting, hashed (the same on a rerun), varied across recruits', () => {
+    const cards = new Set<string>(), greets = new Set<string>();
+    for (let seed = 1; seed <= 20; seed++) for (const r of aiRequests(newGame({ seed }))) {
+      if (r.kind !== 'recruit') continue;
+      const user = recruitPrompt(r).user;
+      const card = CARD_SAMPLES.filter(([, l]) => user.includes(`"${l}"`)), greet = GREET_SAMPLES.filter(([t, l]) => user.includes(`Greeting (${t}): ${l}`));
+      expect(card.length).toBe(1);
+      expect(greet.length).toBe(1);
+      expect(recruitPrompt(aiRequests(newGame({ seed })).find(x => x.id === r.id) as typeof r).user).toBe(user);
+      cards.add(card[0]![1]); greets.add(greet[0]![1]);
+    }
+    expect(cards.size).toBeGreaterThanOrEqual(6);
+    expect(greets.size).toBeGreaterThanOrEqual(6);
   });
   describe('D-0548 rare speech quirks (engine-dealt, hashed)', () => {
     it('about one recruit in ten is dealt a quirk from the table, the same on a rerun, with no rng drawn', () => {

@@ -24,7 +24,8 @@ const KIND_WORDS: Record<Ticket['kind'], string> = { recruit: 'recruit ticket', 
 /** a note before its speaker is chosen: one unit (its own week) or the units who may speak of it (the company's news), in hashed order */
 interface Raw { kind: NoteKind; why: string; who: string[] }
 
-/** The week's notes as resolveWeek has them (after the level-ups): `away` the squad, `evs` this week's resolution events. */
+/** The week's notes as resolveWeek has them (after the level-ups): `away` the squad, `evs` this week's resolution events. Sets
+ *  r.heldMore: the held mercs past the P.ai.heldSpeakers who speak. */
 export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: GameEvent[]): ReportNote[] {
   const key = (x: string): number => hash(`${s.seed}:${r.week}:${x}:note`);
   const order = (ids: string[]): string[] => [...ids].sort((a, b) => key(a) - key(b) || (a < b ? -1 : 1));
@@ -66,14 +67,17 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   }
   if (evs.some(e => e.t === 'prestige' && e.milestone)) raw.push({ kind: 'rung', why: 'saw the company reach a new Prestige rung', who: all });
   for (const b of s.raised ?? []) raw.push({ kind: 'built', why: `saw the ${b.building} ${b.built ? 'built' : 'raised'}`, who: all });
-  return pickNotes(s, r.week, raw);
+  const { notes, heldMore } = pickNotes(s, r.week, raw);
+  r.heldMore = heldMore;
+  return notes;
 }
 
 /**
- * The speakers: every held merc first (D-0607), then the most notable notes, two always and a third only above the plain weeks; a
- * unit speaks once and a kind is spoken of once (never two on the same thing). Ties by hash. Each gets its stock line.
+ * The speakers: the held mercs first (D-0607; at most P.ai.heldSpeakers, the closest to their next level's Morale need, the rest
+ * returned as heldMore), then the most notable notes, two always and a third only above the plain weeks; a unit speaks once and a
+ * kind is spoken of once (never two on the same thing). Ties by hash. Each gets its stock line.
  */
-function pickNotes(s: GameState, week: number, raw: Raw[]): ReportNote[] {
+function pickNotes(s: GameState, week: number, raw: Raw[]): { notes: ReportNote[]; heldMore: string[] } {
   const tie = (n: Raw): number => hash(`${s.seed}:${week}:${n.kind}:${n.who[0] ?? ''}:${n.why}`);
   const sorted = [...raw].sort((a, b) => NOTE_RANK[b.kind] - NOTE_RANK[a.kind] || tie(a) - tie(b));
   const used = new Set<string>(), kinds = new Set<NoteKind>(), lines = new Set<string>(), out: ReportNote[] = [];
@@ -82,7 +86,11 @@ function pickNotes(s: GameState, week: number, raw: Raw[]): ReportNote[] {
     used.add(unit); lines.add(line); kinds.add(n.kind);
     out.push({ unit, kind: n.kind, why: n.why, rank: NOTE_RANK[n.kind], line });
   };
-  for (const n of sorted) if (n.kind === 'held' && !used.has(n.who[0]!)) take(n, n.who[0]!);
+  const gap = (id: string): number => { const m = findMerc(s, id); return m ? (P.morale.forLevel[m.level + 1] ?? Infinity) - m.morale : Infinity; };
+  const held = sorted.filter(n => n.kind === 'held').sort((a, b) => gap(a.who[0]!) - gap(b.who[0]!) || tie(a) - tie(b));
+  for (const n of held.slice(0, P.ai.heldSpeakers)) take(n, n.who[0]!);
+  const heldMore = held.slice(P.ai.heldSpeakers).map(n => n.who[0]!);
+  for (const id of heldMore) used.add(id); // named on the red line: not again as a speaker
   const [min, max] = P.ai.reportSpeakers as [number, number];
   let others = 0;
   for (const n of sorted) {
@@ -93,5 +101,5 @@ function pickNotes(s: GameState, week: number, raw: Raw[]): ReportNote[] {
     take(n, unit);
     others++;
   }
-  return out;
+  return { notes: out, heldMore };
 }
