@@ -199,7 +199,7 @@ A portrait-sized socket. Empty is a dashed `--edge` outline with `+`. Filled hol
 | Quest | win % Ring (then 🪙 gold) | per-fight odds, injury and death shares, the test-fight sample |
 | Good | stock (▼ only when falling; weeks only when low) | made, used, after, where made |
 | Prestige | ◆ free, on a bar to the next rung 🎁 | held, in use, projected, the rung's prize |
-| Morale | per merc: a gauge with the next-level tick; base: the mean and ▲N can level | the need scores, traits, room relic |
+| Morale | per merc: a gauge with the next-level tick; base: the mean and ▲N can level | the need scores, traits, room relic; base: the top bar's Morale opens the Needs screen, led by the mean now → after = a tile a source (each need, Traits, Room relics, each unmet-need penalty; engine `moraleBreakdown`, D-0591) |
 | Need | its score gauge, a red ring when not served | served goods with stock, the building's state |
 | Unknown, relic, Material | star row | leans, qualities, value |
 | Week | the number in the calendar medallion | season, week of the year, winter forecast |

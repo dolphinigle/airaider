@@ -89,8 +89,10 @@ function MetCard({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProp
         <div className="un-acts">
           {!m.captive && <ChoiceBtn c={hire} send={send} kind="go big" why={room}>{`Hire 🪙${wage(m)}/wk`}</ChoiceBtn>}
           {!m.captive && !hire && <span data-testid="no-room"><Chip icon="🛏" text="No room" tone="bad" tip={['No room', room]} /></span>}
+          {!m.captive && !hire && byId(cs, 'toroom') && <span data-testid="to-room"><ChoiceBtn c={byId(cs, 'toroom')} send={send} kind="big">🛏 Get a room ▸</ChoiceBtn></span>}
           {m.captive && <ChoiceBtn c={keep} send={send} kind="go big" why={pen}>Keep in pen</ChoiceBtn>}
           {m.captive && !keep && <span data-testid="no-pen"><Chip icon="⛓" text="No pen" tone="bad" tip={['No pen', pen]} /></span>}
+          {m.captive && !keep && byId(cs, 'topen') && <span data-testid="to-pen"><ChoiceBtn c={byId(cs, 'topen')} send={send} kind="big">⛓ More pens ▸</ChoiceBtn></span>}
           {sell && <ChoiceBtn c={sell} send={send} kind="big">{`Sell 💰${price(sell)}`}</ChoiceBtn>}
           <ChoiceBtn c={pass} send={send} kind="big">Let go</ChoiceBtn>
         </div>

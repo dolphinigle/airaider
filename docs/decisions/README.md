@@ -569,4 +569,16 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0587](D-0587-image-trials-and-test-rounds-call-the-api-directly-the-batch.md) | Image trials and test rounds call the API directly; the Batch API is for full set runs | accepted | designer | 2026-11-14 |
 | [D-0588](D-0588-unit-art-the-bulge-hints-the-size-through-the-cloth-the-men-.md) | "Unit art: the bulge hints the size through the cloth (the men's busty), never draws a shape" | accepted | designer | 2026-11-14 |
 | [D-0589](D-0589-a-relic-slot-asks-exactly-one-type-shown-as-that-type-s-pict.md) | A relic slot asks exactly one Type, shown as that Type's picture | accepted | designer | 2026-11-14 |
+| [D-0590](D-0590-end-of-week-screen-the-new-gold-amount-leads-one-dialogue-se.md) | End-of-week screen: the new gold amount leads, one dialogue section with bigger faces and the reason beside each line | accepted | designer | 2026-11-14 |
+| [D-0591](D-0591-morale-breakdown-the-top-bar-s-morale-opens-where-the-base-s.md) | Morale breakdown: the top bar's Morale opens where the base's Morale comes from | accepted | designer | 2026-11-14 |
+| [D-0592](D-0592-combat-animation-each-action-is-a-held-beat-after-darkest-du.md) | Combat animation: each action is a held beat, after Darkest Dungeon | accepted | designer | 2026-11-14 |
+| [D-0593](D-0593-reward-popups-for-special-thresholds-a-prestige-rung-reached.md) | Reward popups for special thresholds: a Prestige rung reached and level-ups | accepted | designer | 2026-11-14 |
+| [D-0594](D-0594-a-just-met-recruit-greets-the-player-a-face-and-a-speech-bub.md) | A just-met recruit greets the player: a face and a speech bubble on its card | accepted | designer | 2026-11-14 |
+| [D-0595](D-0595-no-room-on-a-just-met-recruit-a-link-to-where-a-room-is-boug.md) | No room on a just-met recruit: a link to where a room is bought | accepted | designer | 2026-11-14 |
+| [D-0596](D-0596-base-rail-research-and-quests-are-links-on-the-left-the-libr.md) | Base rail: Research and Quests are links on the left; the Library's cell opens its own card | accepted | designer | 2026-11-14 |
+| [D-0597](D-0597-events-show-no-advice-lines-the-answer-and-use-it-lines-are-.md) | Events show no advice lines (the Answer and Use it lines are removed) | accepted | designer | 2026-11-14 |
+| [D-0598](D-0598-the-unit-card-shows-the-merc-s-line-to-the-leader-the-first-.md) | The unit card shows the merc's line to the leader; the first speech example is that line | accepted | designer | 2026-11-14 |
+| [D-0599](D-0599-quest-dialogue-reacts-to-what-just-happened-the-end-of-quest.md) | Quest dialogue reacts to what just happened, the end-of-quest lines included | accepted | designer | 2026-11-14 |
+| [D-0600](D-0600-end-of-week-dialogue-comments-on-more-of-the-week.md) | End-of-week dialogue comments on more of the week | accepted | designer | 2026-11-14 |
+| [D-0601](D-0601-merc-detail-screen-switch-to-the-other-mercs-from-the-card.md) | Merc detail screen: switch to the other mercs from the card | accepted | designer | 2026-11-14 |
 <!-- index:end -->

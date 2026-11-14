@@ -37,7 +37,7 @@ import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
 import { medicineOut } from '../stock';
-import { applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
+import { YARD, applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
 import { NEED_OF, buildingOutput, evictUnit, freeRooms, houseUnit, needItems, ownGoods, slotName } from '../base';
 
 export function newRoster(): RosterState {
@@ -964,6 +964,10 @@ export function rosterChoices(s: GameState): Choice[] {
       if (m.captive && freePens(s) > 0) out.push({ id: `keep${n}`, label: `Keep ${who} in the pens (${s.roster.pens.length + 1}/${penCapOf(s)}; sells for ${captivePrice(m)}g)`, group: 'met', cmd: { t: 'keep', unit: m.id }, preview: { price: captivePrice(m), pens: s.roster.pens.length + 1 } });
       out.push({ id: `pass${n}`, label: `Let ${m.name} go`, group: 'met', cmd: { t: 'pass', unit: m.id } });
     });
+    // D-0595 (designer: "a button that leads directly to buying new room (its a link, not buy from there)"): a Stranger waits with
+    // no room (no pen): a link to where one is bought. Plan only: the Reward screen has no base to open
+    if (plan && ro.met.some(m => !m.captive) && freeRooms(s) <= 0 && s.base.buildings.Dormitory) out.push({ id: 'toroom', label: 'Go to the Dormitory (buy a room there)', group: 'fix', cmd: { t: 'open', screen: 'dorm' } });
+    if (plan && ro.met.some(m => m.captive) && freePens(s) <= 0 && s.base.buildings[YARD]) out.push({ id: 'topen', label: `Go to the ${YARD} (raise it for more pens)`, group: 'fix', cmd: { t: 'open', screen: 'building', id: YARD } });
   }
   // X2 (E-0127 multi-pull): the Market reveals the Unknowns too (the tickets just bought with every other one), so a pull of several
   // opens the result screen there; the met Strangers then wait on Unknowns (hire, keep, let go) as after any reveal

@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, bannerLines, choices, goodsView, isHalt, levelNote, levelSummary, moraleArrowText, prestigeBar, rationView, topBar } from '../engine/index';
+import { NEED_OF, P, bannerLines, choices, goodsView, isHalt, levelNote, levelSummary, moraleArrowText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
 import { BUILDINGS, JOBS } from '../engine/data';
 import { r1, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
@@ -83,8 +83,8 @@ function resultLine(s: GameState): string {
 
 /**
  * D-0540: the GUI's 'XP this week' strip: a line per unit that gained XP or holds a full bar (a thrall only when it gained), with
- * what it did, its bar and the level marker (levelNote), then the week's skill level-ups (D-0543) and stock comments in quotes
- * (flavor only, D-0467). D-0544: one line per automatic level-up first ('Ines Ashford: level 4 → 5').
+ * what it did, its bar and the level marker (levelNote), then the week's skill level-ups (D-0543). The comments are the report's one dialogue block
+ * (reportTalk, D-0590). D-0544: one line per automatic level-up first ('Ines Ashford: level 4 → 5').
  */
 const DID: Record<string, string> = { quest: 'quest', work: 'worked', lesson: 'lesson', patient: 'patient', loan: 'on loan', idle: 'no Job' };
 function xpLines(s: GameState): string[] {
@@ -101,7 +101,7 @@ function xpLines(s: GameState): string[] {
   const lvRows = [...s.roster.mercs, ...s.roster.thralls].flatMap(m => { const lv = xp[m.id]?.leveled; return lv ? [`  ⤒ ${m.name}: level ${lv.from} → ${lv.to}`] : []; });
   // D-0543: the week's skill level-ups, one line each
   const upRows = ups.length ? [`  Skill level-ups: ${ups.length}`, ...ups.map(u => `    ${unitName(s, u.unit)}: ${u.skill} ${u.from} → ${u.to}`)] : [];
-  return rows.length || upRows.length ? [`  XP this week:${lvRows.length ? ` ⤒ ${lvRows.length} levelled up` : ''}`, ...lvRows, ...rows, ...upRows, ...(r.comments ?? []).map(c => `  "${c.line}" (${unitName(s, c.unit)})`)] : [];
+  return rows.length || upRows.length ? [`  XP this week:${lvRows.length ? ` ⤒ ${lvRows.length} levelled up` : ''}`, ...lvRows, ...rows, ...upRows] : [];
 }
 
 const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
@@ -115,8 +115,8 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
       resultLine(s),
       `Week ${r.week} report${r.quest ? ` · quest: ${r.quest.title} (${r.quest.outcome})` : ' · no quest'}`,
       ...(r.events?.length ? [`  Events this week: ${r.events.join(', ')}`] : []),
-      ...r.bubbles.map(b => `  "${b.line}" (${unitName(s, b.unit)})`),
       ...xpLines(s),
+      ...reportTalk(r).map(t => `  "${t.line}" (${unitName(s, t.unit)}${t.why ? `: ${t.why}` : ''})`), // D-0590: one dialogue block, the reason after the name
       ...r.work.map(w => `  ${unitName(s, w.unit)} (${roles(w.building) > 1 ? `${w.job} @ ${w.building}` : w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),
       `  Made: ${Object.entries(r.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'} · Used: ${Object.entries(r.used).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`,
       ...(r.net ? [`  Stock this week: ${Object.entries(r.net).filter(([, n]) => Math.abs(n) >= 0.05).sort((a, b) => a[1] - b[1]).map(([g, n]) => `${g} ${n > 0 ? '+' : '−'}${r1(Math.abs(n))}`).join(', ') || 'no change'}`] : []),

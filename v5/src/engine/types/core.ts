@@ -94,7 +94,7 @@ export interface WorkLine { unit: string; building: string; job: string; wp: num
 export interface WeekReport {
   week: number;                          // the week this reports on
   quest: { quest: string; title: string; outcome: string } | null;
-  bubbles: { unit: string; line: string }[]; // 2–3 speech bubbles; empty with the AI off (D-0320)
+  bubbles: { unit: string; line: string; about?: string }[]; // 2–3 speech bubbles; empty with the AI off (D-0320); about: the event the speaker was dealt, in words (D-0590)
   work: WorkLine[];
   made: Record<string, number>;          // goods made, all buildings
   used: Record<string, number>;          // goods consumed (needs, dreads, toggles, recipes)

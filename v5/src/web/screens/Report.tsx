@@ -1,18 +1,18 @@
 // Base report (D-0320; ui-ai.md "The weekly path"; ui-language.md): the week as result tiles. 'Week N' with the quest's result
-// chip; three tiles (🪙 the gold change, ◆ the Prestige gauge from prestigeBar with its change, 🙂 the mercs' mean Morale with its
+// chip; three tiles (🪙 the new gold amount with the week's change, D-0590, ◆ the Prestige gauge from prestigeBar with its change, 🙂 the mercs' mean Morale with its
 // change and '▲N can level' from levelSummary; ⛓ Terror as a fourth when thralls exist); each good's overall plus or minus
 // this week (report.net: the stock before and after the week resolved); alerts as face
-// chips (level-ups, hunger and thirst streaks); the AI's speech bubbles (none with the AI off); then the work as building tiles
+// chips (level-ups, hunger and thirst streaks); one dialogue section (Talk, D-0590: large faces, the reason at the right); then the work as building tiles
 // (art, worker faces, output chips) with a 'Worker of the week' spotlight in the work pose. Per-merc Morale is in a Drawer.
-// D-0540: 'XP this week', a face per unit with its XP gained and bar, 2–3 of them with a stock comment; D-0543: a chip per skill
+// D-0540: 'XP this week', a face per unit with its XP gained and bar; D-0543: a chip per skill
 // level-up under the face and a '⤒ N skill level-ups' headline chip.
 // Everything is read from s.report (the engine wrote it when the week resolved), the week's history lines and engine reads.
 
 import { useState, type ReactNode } from 'react';
 import type { GameState, Merc, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, RESOURCE_GLYPH, hungerStatus, isHalt, levelNote, levelSummary, prestigeBar } from '../../engine/index';
-import { SKILL_ICON, buildingImg, byId, goodIcon, mercImg, r1, unitById } from '../look';
+import { NEED_OF, P, RESOURCE_GLYPH, hungerStatus, isHalt, levelNote, levelSummary, prestigeBar, reportTalk } from '../../engine/index';
+import { SKILL_ICON, buildingImg, byId, goodIcon, mercImg, r1, unitById, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn, Face } from '../ui';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, signed, num, tip, type Tone } from '../kit';
@@ -100,7 +100,7 @@ function Spotlight({ s, work }: { s: GameState; work: WorkLine[] }) {
 }
 
 /** One result tile: the icon, the big number, its change and whatever sits under it. */
-function Tile({ icon, n, delta, tone, tipLines, testid, children }: { icon: string; n: string; delta?: number; tone: Tone; tipLines: (string | false | null | undefined)[]; testid: string; children?: React.ReactNode }) {
+function Tile({ icon, n, delta, tone, tipLines, testid, children }: { icon: string; n: ReactNode; delta?: number; tone: Tone; tipLines: (string | false | null | undefined)[]; testid: string; children?: React.ReactNode }) {
   return (
     <div className={`wr-tile t-${tone}`} data-testid={testid}>
       <span className="wr-tkey" tabIndex={0} {...tip(tipLines)}>
@@ -156,15 +156,14 @@ const DID: Record<string, string> = { quest: 'on the quest', work: 'worked', les
 
 /**
  * D-0540: 'XP this week': a face per merc that gained XP or holds a full bar (a thrall only when it gained), '+N' and its XP bar
- * (this week's gain in green), the level-up marker (levelNote: ready, or held by Morale), and the week's 2–3 stock comments in a
- * bubble under the face (flavor only, D-0467). D-0544: a unit that levelled at the week's end glows with '⤒ Lv 4 → 5', and the
+ * (this week's gain in green) and the level-up marker (levelNote: ready, or held by Morale). The comments are in Talk below (D-0590). D-0544: a unit that levelled at the week's end glows with '⤒ Lv 4 → 5', and the
  * headline counts them.
  */
 function XpStrip({ s }: { s: GameState }) {
   const r = s.report!, xp = r.xp;
   if (!xp) return null;
-  const say = new Map((r.comments ?? []).map(c => [c.unit, c.line])), ups = r.skillUps ?? [];
-  const units = [...s.roster.mercs, ...s.roster.thralls].filter(m => { const x = xp[m.id]; return x && (x.got > 0 || x.leveled || say.has(m.id) || ups.some(u => u.unit === m.id) || (!m.thrall && x.need != null && x.after >= x.need)); });
+  const ups = r.skillUps ?? [];
+  const units = [...s.roster.mercs, ...s.roster.thralls].filter(m => { const x = xp[m.id]; return x && (x.got > 0 || x.leveled || ups.some(u => u.unit === m.id) || (!m.thrall && x.need != null && x.after >= x.need)); });
   if (!units.length) return null;
   const nLv = units.filter(m => xp[m.id]!.leveled).length;
   return (
@@ -185,11 +184,36 @@ function XpStrip({ s }: { s: GameState }) {
             {lv && <span className="rw-lvl ready" data-testid="xp-leveled" {...tip([`Levelled up: Lv ${lv.from} → ${lv.to}`])}><span aria-hidden="true">⤒</span>Lv {lv.from} → {lv.to}</span>}
             {ups.filter(u => u.unit === m.id).map(u => <span key={u.skill} data-testid="skill-up"><Chip size="sm" icon={<SkillIcon skill={u.skill} />} text={`${u.from} → ${u.to}`} tone="ok" tip={[`${m.name}: ${u.skill}`, `level ${u.from} → ${u.to} this week`]} /></span>)}
             {n.state && <span className={`rw-lvl ${n.state}`} {...tip([n.line])}><span aria-hidden="true">{n.state === 'ready' ? '⤒' : '🔒'}</span>{n.state === 'ready' ? 'ready' : 'held'}</span>}
-            {say.has(m.id) && <span className="rw-say wr-xpsay" data-testid="report-say">{say.get(m.id)}</span>}
           </figure>
         );
       })}
     </div>
+  );
+}
+
+/** D-0590: the face for what the week was about. */
+const TALK_MOOD: Partial<Record<string, Mood>> = { leveled: 'happy', skill: 'happy', win: 'happy', hurt: 'shocked', loss: 'serious', hungry: 'serious', held: 'serious' };
+/**
+ * D-0590 (designer: bigger faces, "only one section of dialogues", "a small text on the right indicating why they said that, if
+ * any"): the report's one dialogue section (engine reportTalk: the AI's lines when they arrived, else the stock comments). A row
+ * per speaker: a large face and a bubble with the name, the reason small at its right, and the line. Flavor only (D-0467).
+ */
+function Talk({ s }: { s: GameState }) {
+  const talk = reportTalk(s.report!);
+  if (!talk.length) return null;
+  return (
+    <div className="wr-talk" data-testid="report-talk">{talk.map(t => {
+      const m = unitById(s, t.unit), n = m?.name ?? t.unit;
+      return (
+        <div key={t.unit} className="wr-say" data-testid="report-say" data-unit={t.unit}>
+          <Face m={m} name={n} big mood={TALK_MOOD[t.about ?? ''] ?? 'neutral'} />
+          <div className="wr-sayb">
+            <span className="wr-sayh"><b className="wr-sayn">{n}</b>{t.why && <span className="wr-why" data-testid="report-why">{t.why}</span>}</span>
+            <p>{t.line}</p>
+          </div>
+        </div>
+      );
+    })}</div>
   );
 }
 
@@ -227,7 +251,7 @@ export function Report({ s, cs, send }: ScreenProps) {
   const thrallIds = new Set(s.roster.thralls.map(t => t.id));
   const mercRows = r.morale.filter(x => !thrallIds.has(x.unit)), thrallRows = r.morale.filter(x => thrallIds.has(x.unit));
   const moraleNow = h ? h.moraleAvg : mean(mercRows.map(x => x.after));
-  const moraleD = h && was ? h.moraleAvg - was.moraleAvg : undefined;
+  const moraleWas = was ? was.moraleAvg : mean(mercRows.map(x => x.before)); // D-0590: the tile reads 'last week → now', as a unit's Morale does (D-0542)
   const lv = levelSummary(s);
   const lvNames = lv.ready.map(id => unitById(s, id)?.name ?? id);
   const terrorNow = mean(thrallRows.map(x => x.after)), terrorD = terrorNow - mean(thrallRows.map(x => x.before));
@@ -257,21 +281,21 @@ export function Report({ s, cs, send }: ScreenProps) {
         right={r.quest && <Chip icon="⚔" text={OUTCOME[r.quest.outcome] ?? r.quest.outcome} tone={r.quest.outcome === 'win' ? 'ok' : 'bad'} tip={["This week's quest", r.quest.title]} />} />
       {r.events?.length ? <div className="wr-events">{r.events.map(e => <Chip key={e} size="sm" icon="📣" text={e} tip={['This week\'s event', e]} />)}</div> : null}
       <div className="wr-tiles" data-testid="result-tiles">
-        <Tile testid="tile-gold" icon="🪙" tone="gold" n={goldD == null ? num(s.gold) : `${goldD >= 0 ? '+' : '−'}${num(Math.abs(goldD))}`} tipLines={goldTip}>
-          {r.gold && <span className="wr-tsub mono">{num(r.gold.after)}</span>}
+        <Tile testid="tile-gold" icon="🪙" tone="gold" n={num(r.gold ? r.gold.after : s.gold)} delta={goldD ?? undefined} tipLines={goldTip}>
+          {r.gold && <span className="wr-tsub mono" data-testid="gold-was">was {num(r.gold.before)}</span>}
         </Tile>
         <Tile testid="tile-prestige" icon={P_ICON} tone="prestige" n={num(held)} delta={presD} tipLines={presTip}>
           {pb.open && <Gauge size="md" tone="prestige" value={held} max={pmax} target={{ at: pb.next.at, icon: pb.next.prize ? '🎁' : undefined }}
             segments={[{ n: Math.min(r.prestige.inUse, held), hatch: true }, { n: Math.max(0, free) }]} tip={presTip} />}
           {pb.open && <span className="wr-tsub">{num(free)} free</span>}
         </Tile>
-        <Tile testid="tile-morale" icon="🙂" tone="morale" n={num(moraleNow)} delta={moraleD} tipLines={['Morale', 'the mercs\' mean', was && h && `last week ${num(was.moraleAvg)}`]}>
+        <Tile testid="tile-morale" icon="🙂" tone="morale" n={<MoraleArrow now={moraleWas} after={moraleNow} />} tipLines={['Morale', 'the mercs\' mean', was && h && `last week ${num(was.moraleAvg)}`]}>
           <span className="wr-tsub">
             {lv.ready.length > 0 && <span className="wr-lv" data-testid="can-level-n" {...tip(['Can level up', ...lvNames])}>▲{lv.ready.length} can level</span>}
             <button type="button" className="btn small wr-mbtn" data-testid="morale-drawer" onClick={() => setMoraleOpen(true)}>🙂 Morale ▸</button>
           </span>
         </Tile>
-        {thrallRows.length > 0 && <Tile testid="tile-terror" icon="⛓" tone="terror" n={num(terrorNow)} delta={terrorD} tipLines={['Terror', 'the thralls\' mean']} />}
+        {thrallRows.length > 0 && <Tile testid="tile-terror" icon="⛓" tone="terror" n={<MoraleArrow now={terrorNow - terrorD} after={terrorNow} />} tipLines={['Terror', 'the thralls\' mean']} />}
       </div>
       {goods.length > 0 && (
         <div className="wr-goods" data-testid="goods-net" {...tip(['Goods this week', 'each good\'s stock change'])}>{goods.map(x => (
@@ -281,9 +305,7 @@ export function Report({ s, cs, send }: ScreenProps) {
       )}
       <Alerts s={s} />
       <XpStrip s={s} />
-      {r.bubbles.length > 0 && (
-        <div className="talk">{r.bubbles.map((b, i) => <div key={i} className="bubble"><Face m={unitById(s, b.unit)} name={name(b.unit)} mood={r.xp?.[b.unit]?.leveled || (r.skillUps ?? []).some(u => u.unit === b.unit) ? 'happy' : 'neutral'} /><div><p><b>{name(b.unit)}</b> {b.line}</p></div></div>)}</div>
-      )}
+      <Talk s={s} />
       <Spotlight s={s} work={r.work} />
       {byBuilding.size > 0 && <div className="wr-work" data-testid="work-tiles">{[...byBuilding].map(([b, lines]) => <WorkTile key={b} s={s} name={b} lines={lines} />)}</div>}
       {news.length > 0 && <div className="wr-news" data-testid="report-news">{news.map((x, i) => <div key={i} className="wr-new"><span aria-hidden="true">{x.icon}</span> {x.l.replace(/ \(D-\d+\)/g, '')}</div>)}</div>}

@@ -62,8 +62,8 @@ export { goodsView, hungerPreview, idleUnits, mainScreen, medicineNote, needNote
 export type { GoodLine, GoodsGroupView, HungerLine, RationView, StockGroupView, PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan, WeekPreview } from './week';
 // ui-language.md sections 5, 6 and 9 (week/views.ts): the gauges' and costs' reads (the projection with Morale, the level gate, a building's key number, the Prestige track, a cost's chips, the Pit's XP)
 export { buildingWp, weekTiles, figText, raisesOf, raisesText, autoPaint, lastGood, planTiles, recipesAt, tilePrice, tileTotals, tileYield } from './base';
-export { assignAdd, assignEffect, buildingKey, tileView, workNote, workText, costView, levelGate, levelNote, levelSummary, levelUpPreview, moraleParts, moraleSources, needScore, pitXp, prestigeBar, previewMorale, unmetMercs } from './week/views';
-export type { AssignEffect, TileCell, TileGood, TileView, BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, LevelUpPreview, MoraleParts, MoraleRow, MoraleSources, NeedScore, PrestigeBar, PrestigeRung } from './week/views';
+export { assignAdd, assignEffect, buildingKey, tileView, workNote, workText, costView, levelGate, levelNote, levelSummary, levelUpPreview, moraleBreakdown, moraleParts, moraleSources, needScore, pitXp, prestigeBar, previewMorale, unmetMercs } from './week/views';
+export type { AssignEffect, TileCell, TileGood, TileView, BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, LevelUpPreview, MoraleBreakdown, MoraleBreakdownRow, MoraleParts, MoraleRow, MoraleSources, NeedScore, PrestigeBar, PrestigeRung } from './week/views';
 // research-screen.md (week/research.ts): the Research screen's view models (building trees, the map, Ready now, the needs bar, buy previews, upkeep)
 export {
   GOALS, LANES, LANE_BUILDINGS, buildingTree, cardLine, defaultBuilding, everyNode, gaugeScale, goalsOf, keyInfo, keyValue, laneOf, namesOf, needsBar, previewBuy, buyPreviewText, workChange, readyCount, readyList,
@@ -74,7 +74,7 @@ export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveDear, captiveMatc
 export { EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
 export type { EventBanner, EventChip, EventDef } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, planRunRequest, starText } from './text';
-export { rewardComment, reportComment, reportComments } from './quest/dialogue';
+export { rewardComment, reportComment, reportComments, reportTalk, type ReportTalk } from './quest/dialogue';
 
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts'> = {

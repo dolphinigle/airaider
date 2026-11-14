@@ -606,7 +606,7 @@ function applyTheme(s: GameState, req: Req<'theme'>, ok: Record<string, unknown>
 /** D-0320: the bubbles land on the report they were asked for; a field that failed its check is skipped (no fallback line). */
 function applyReport(s: GameState, req: Req<'report'>, ok: Record<string, unknown>): void {
   if (s.report?.week !== Number(req.ref)) return;
-  s.report.bubbles = req.speakers.flatMap((x, i) => (typeof ok[`n${i + 1}`] === 'string' ? [{ unit: x.unit, line: ok[`n${i + 1}`] as string }] : []));
+  s.report.bubbles = req.speakers.flatMap((x, i) => (typeof ok[`n${i + 1}`] === 'string' ? [{ unit: x.unit, line: ok[`n${i + 1}`] as string, about: x.about }] : []));
 }
 
 // ------------------------------------------------------------ housekeeping
