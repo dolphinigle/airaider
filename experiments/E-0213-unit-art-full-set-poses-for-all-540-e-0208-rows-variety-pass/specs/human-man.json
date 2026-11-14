@@ -429,9 +429,9 @@
    },
    "work": {
     "trade": "Intimidation",
-    "pose": "standing with his feet wide, the iron maul gripped in both big hands, thumping its head down beside his boot to start the next bout, a stern looming frown",
-    "a": "the maul lifted to knee height, a stern frown",
-    "b": "thumped down by his boot, a booming shout to the right"
+    "pose": "standing with his feet wide, the iron maul gripped in both big hands, slamming it down beside his boot to keep the thralls in line, a stern looming frown",
+    "a": "standing tall, the iron maul hoisted upright before his chest in both fists, its head beside his chin, a stern frown",
+    "b": "bent forward over his wide feet, the iron maul slammed head-down onto the ground beside his boot, dust jumping, a booming shout to the right"
    }
   },
   "_kit": [
@@ -1059,9 +1059,9 @@
    },
    "work": {
     "trade": "Nature",
-    "pose": "kneeling on one knee, the longbow laid on the ground beside him, planting one young oak sapling in the soil at his knee, pressing the earth round it, a quiet look",
-    "a": "the sapling set upright in its hole",
-    "b": "the soil pressed down with both hands, a quiet nod"
+    "pose": "standing with his feet apart, the longbow slung on his back, digging a hole for one young oak sapling with a spade, the sapling leaning by his boot, a quiet look",
+    "a": "one boot pressed on the spade, its blade driven into the soil, the sapling leaning by his boot",
+    "b": "standing straight, the spade lifted to his waist in both hands tossing a clod of earth aside, the sapling by his boot, a quiet nod"
    }
   },
   "_kit": [
@@ -1130,8 +1130,8 @@
    "work": {
     "trade": "Crafting",
     "pose": "standing with his feet planted apart, the arbalest standing upright beside him, splicing two ends of one thick rope with a wooden fid at chest height, a level stare",
-    "a": "the fid pushed between the strands",
-    "b": "the strand tucked and pulled tight, a curt nod"
+    "a": "the wooden fid in his right gauntlet pushed down between the rope's strands at his chest, the rope's end in his left gauntlet",
+    "b": "the wooden fid pulled out to his hip in his right gauntlet, his left gauntlet hauling the rope's strand tight up at his chin, a curt nod"
    }
   },
   "_kit": [
@@ -2446,7 +2446,7 @@
    "splash": "mid caber toss, legs braced wide, the long peeled pine caber held upright before him with both hands cupped under its base, its top running past the panel's edge, his bare chest gleaming, a sweaty confident grin at the viewer",
    "idle": "feet apart, the peeled pine caber standing upright beside him, a head taller than he is, one arm hugging it to his side, a sunny grin to the right",
    "windup": "squatting low with his feet wide, both hands cupped under the base of the pine caber held upright against his chest, ready to heave",
-   "attack": "a mighty heave to the right, the pine caber swung down level at full reach like a battering ram, both hands at its base, its far end ending inside the box, the kilt swinging",
+   "attack": "feet braced wide, a mighty heave to the right, the pine caber rammed forward at a low upward diagonal, both hands at its base by his hip, its top end well inside the box",
    "hurt": "knocked back onto his rear heel, the pine caber held upright before him as a shield, an 'oof' face, the plaid's shoulder end ripped loose, one wool hose torn, the kilt belt still buckled",
    "victory": "standing with his feet apart, hugging the upright pine caber with both arms, his cheek pressed against it, a huge dimpled grin",
    "serious": "feet planted wide, the pine caber hugged upright against his chest in both arms, knees bent and braced, the grin gone, a focused stare to the right",
@@ -2458,9 +2458,9 @@
    },
    "work": {
     "trade": "Athletics",
-    "pose": "feet planted apart, the pine caber standing upright beside him, sawing one short log laid across a low sawhorse with a bow saw in both hands, beaming",
-    "a": "the bow saw pushed far forward, its blade half through the log on the sawhorse",
-    "b": "the bow saw pulled all the way back, a puff of sawdust falling from the cut in the log"
+    "pose": "feet planted apart, the pine caber standing upright beside him, splitting one short log on a low stump at his boots with a woodsman's axe in both hands, beaming",
+    "a": "the axe drawn up beside his head in both hands, the short log standing on the low stump at his boots",
+    "b": "bent forward, the axe struck down, the short log split into two halves on the low stump at his boots, a big grin"
    }
   },
   "_kit": [
@@ -2810,9 +2810,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "crouched on the balls of his feet, the bedroll on his back, setting one wire snare at his boots, tapping its little stake in with the back of the hatchet, a wry smirk",
-    "a": "the snare loop opened wide over the stake",
-    "b": "the stake tapped down with the hatchet, a wry smirk"
+    "pose": "standing with his feet apart, the bedroll on his back, jointing one deer haunch on a low stump at his boots with the hatchet, a wry smirk",
+    "a": "the hatchet drawn up beside his head, the deer haunch on the low stump at his boots",
+    "b": "bent forward, the hatchet chopped down through the deer haunch on the low stump, a wry smirk"
    }
   },
   "_kit": [
@@ -3159,9 +3159,9 @@
    },
    "work": {
     "trade": "Lore",
-    "pose": "sitting cross-legged, the huge iron-bound tome open across his knees, stitching one loose page back into its spine with a needle and thread, his big fingers careful, a shy half-smile",
-    "a": "the needle pushed through the tome's spine, the loose page held flat",
-    "b": "the thread drawn tight from the tome's spine, a shy pleased smile"
+    "pose": "kneeling on one knee, the huge iron-bound tome open on the ground before him, stamping each record page with one big wooden seal stamp in his fist, a shy half-smile",
+    "a": "the wooden seal stamp lifted to his chin in his big fist, the iron-bound tome open on the ground before his knee",
+    "b": "leaning forward, the wooden seal stamp thumped down on the tome's open page, a shy pleased smile"
    }
   },
   "_kit": [
@@ -3298,9 +3298,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "standing with one foot forward, the dagger sheathed at his hip, reciting a love sonnet from memory to the right, one hand on his heart, the other sweeping out, a suave smile",
-    "a": "a hand on his heart, eyes closed",
-    "b": "the other hand sweeping out to the right, a soft smile"
+    "pose": "standing with one foot forward, the silver-hilted dagger sheathed upright at his left hip, presenting one sealed love letter to the salon with a suave smile",
+    "a": "standing tall, the sealed love letter pressed to his heart, the silver-hilted dagger sheathed at his hip",
+    "b": "dropped onto one knee, the sealed love letter offered out to the right in both hands, the dagger sheathed at his hip, a soft smile"
    }
   },
   "_kit": [

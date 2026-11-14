@@ -1,0 +1,606 @@
+[
+ {
+  "id": "elf-woman/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing light on her toes with her feet together, the dagger in her thigh strap, one black lace masquerade mask on a stick in her right hand, greeting the salon's nobles, a sly smirk",
+   "a": "standing tall on her toes, the mask on its stick held before her eyes, the dagger in her thigh strap, a sly smirk",
+   "b": "sunk in a deep curtsy, one boot slid behind the other, the mask on its stick swept out low to the right, the dagger in her thigh strap, a wink"
+  },
+  "why": "work2 fix: mask raised vs lowered was a small hand move -> standing tall with the mask at the eyes vs a deep curtsy with the mask swept low"
+ },
+ {
+  "id": "elf-woman/roguery",
+  "path": "poses.hurt",
+  "new": "knocked back onto her rear foot, her one dagger held up to guard in her right hand, the left hand empty, a hiss, the capelet's edge and one sleeve torn, lockpicks scattering",
+  "why": "work2 fix: hurt drew two daggers and bare thighs -> one dagger counted, the other hand empty, the tear moved from the thigh strap to the capelet and a sleeve"
+ },
+ {
+  "id": "elf-woman/weapon-and-shield",
+  "path": "poses.work",
+  "new": {
+   "trade": "Smithing",
+   "pose": "kneeling on one knee, the kite shield slung on her back, beating a dent out of one company helmet on a small anvil at her knee with the flanged mace, a stern frown, cheeks pink",
+   "a": "the flanged mace drawn back beside her head, the company helmet on the small anvil at her knee",
+   "b": "the flanged mace struck down onto the company helmet on the small anvil, sparks jumping, a curt huff"
+  },
+  "why": "work2 fix: rack ran into the box line, A/B near-identical, mace missing -> no rack; the mace is the hammer on a dented company helmet on a small anvil, drawn back vs struck down"
+ },
+ {
+  "id": "human-man/athletics",
+  "path": "poses.work",
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet planted apart, the pine caber standing upright beside him, splitting one short log on a low stump at his boots with a woodsman's axe in both hands, beaming",
+   "a": "the axe drawn up beside his head in both hands, the short log standing on the low stump at his boots",
+   "b": "bent forward, the axe struck down, the short log split into two halves on the low stump at his boots, a big grin"
+  },
+  "why": "work2 fix: bow saw push/pull read as one frame -> splitting a short log on a low stump, axe drawn up vs struck down"
+ },
+ {
+  "id": "human-man/athletics",
+  "path": "poses.attack",
+  "new": "feet braced wide, a mighty heave to the right, the pine caber rammed forward at a low upward diagonal, both hands at its base by his hip, its top end well inside the box",
+  "why": "work2 fix: the level caber ran off the wide box's right line -> thrust at a low diagonal with its top end inside the right half"
+ },
+ {
+  "id": "human-man/bow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Nature",
+   "pose": "standing with his feet apart, the longbow slung on his back, digging a hole for one young oak sapling with a spade, the sapling leaning by his boot, a quiet look",
+   "a": "one boot pressed on the spade, its blade driven into the soil, the sapling leaning by his boot",
+   "b": "standing straight, the spade lifted to his waist in both hands tossing a clod of earth aside, the sapling by his boot, a quiet nod"
+  },
+  "why": "work2 fix: same kneel pressing soil in both, sapling already planted -> digging its hole with a spade, boot driving the blade in vs the spade lifted tossing earth"
+ },
+ {
+  "id": "human-man/crossbow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with his feet planted apart, the arbalest standing upright beside him, splicing two ends of one thick rope with a wooden fid at chest height, a level stare",
+   "a": "the wooden fid in his right gauntlet pushed down between the rope's strands at his chest, the rope's end in his left gauntlet",
+   "b": "the wooden fid pulled out to his hip in his right gauntlet, his left gauntlet hauling the rope's strand tight up at his chin, a curt nod"
+  },
+  "why": "work2 fix: the fid gone in B -> the fid named in both frames in the right gauntlet, pushed in at the chest vs pulled out to the hip while the left hauls the strand up"
+ },
+ {
+  "id": "human-man/lore",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "kneeling on one knee, the huge iron-bound tome open on the ground before him, stamping each record page with one big wooden seal stamp in his fist, a shy half-smile",
+   "a": "the wooden seal stamp lifted to his chin in his big fist, the iron-bound tome open on the ground before his knee",
+   "b": "leaning forward, the wooden seal stamp thumped down on the tome's open page, a shy pleased smile"
+  },
+  "why": "work2 fix: stitching a page did not read (no needle, reads as reading) and A/B matched -> stamping the record pages with a big seal stamp, lifted to the chin vs thumped down"
+ },
+ {
+  "id": "human-man/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with one foot forward, the silver-hilted dagger sheathed upright at his left hip, presenting one sealed love letter to the salon with a suave smile",
+   "a": "standing tall, the sealed love letter pressed to his heart, the silver-hilted dagger sheathed at his hip",
+   "b": "dropped onto one knee, the sealed love letter offered out to the right in both hands, the dagger sheathed at his hip, a soft smile"
+  },
+  "why": "work2 fix: hand on heart vs swept-out hand read the same, dagger missing -> standing with a letter at the heart vs dropped to one knee offering it, the dagger named in both"
+ },
+ {
+  "id": "human-man/survival",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with his feet apart, the bedroll on his back, jointing one deer haunch on a low stump at his boots with the hatchet, a wry smirk",
+   "a": "the hatchet drawn up beside his head, the deer haunch on the low stump at his boots",
+   "b": "bent forward, the hatchet chopped down through the deer haunch on the low stump, a wry smirk"
+  },
+  "why": "work2 fix: snare crouch drawn twice -> jointing a deer haunch on a low stump, hatchet drawn up vs chopped down"
+ },
+ {
+  "id": "human-man/two-handed-heavy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Intimidation",
+   "pose": "standing with his feet wide, the iron maul gripped in both big hands, slamming it down beside his boot to keep the thralls in line, a stern looming frown",
+   "a": "standing tall, the iron maul hoisted upright before his chest in both fists, its head beside his chin, a stern frown",
+   "b": "bent forward over his wide feet, the iron maul slammed head-down onto the ground beside his boot, dust jumping, a booming shout to the right"
+  },
+  "why": "work2 fix: maul head on the ground in both, only the face changed -> the maul held upright with its head at his chin vs slammed down beside his boot"
+ },
+ {
+  "id": "human-woman/animal-companion",
+  "path": "poses.work",
+  "new": {
+   "trade": "Animal handling",
+   "pose": "standing with her feet apart, the big grey wolf at her right side, the coiled whip at her belt, one small bucket of raw meat in her left hand, feeding the wolf for the crowd",
+   "a": "bent forward, the small bucket in her left hand tipped low, raw meat tumbling to the big grey wolf at her right side, the coiled whip at her belt",
+   "b": "standing tall, the coiled whip pulled from her belt and held up at head height in her right hand as a cue, the big grey wolf at her right side sitting up to beg, the empty bucket in her left hand"
+  },
+  "why": "work2 fix: whip missing, wolf switched sides, bucket switched hands -> wolf at her right side, bucket in her left hand and the whip named in both; bucket tipped vs standing tall cueing with the whip"
+ },
+ {
+  "id": "human-woman/bow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, the longbow held upright beside her in her left hand like a staff, the quiver at her hip, showering the salon guests with gold coins, laughing",
+   "a": "crouched low, the longbow upright in her left hand, a fistful of gold coins cupped at her right hip",
+   "b": "stretched up on her toes, the longbow upright in her left hand, her right arm flung out to the right at shoulder height, gold coins scattering, a cocky laugh"
+  },
+  "why": "work2 fix: longbow on her back not drawn, A/B both flinging -> longbow held upright in her left hand in both; crouched with coins cupped vs up on her toes flinging"
+ },
+ {
+  "id": "human-woman/crossbow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "sitting on the ground with her legs folded under her, the crossbow standing upright beside her, carving one small wooden bird with a carving knife, a faint blush",
+   "a": "the carving knife in her right hand drawn down a wing of the wooden bird held at her knee, the crossbow upright beside her",
+   "b": "the carving knife held up in her right hand, the wooden bird lifted to her lips in her left, blowing the shavings off, the crossbow upright beside her, a shy smile"
+  },
+  "why": "work2 fix: crossbow and knife gone in B -> both named in both frames, hands at the knee carving vs lifted to her face blowing it clean"
+ },
+ {
+  "id": "human-woman/faith",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the prayer book and holy-water sprinkler hanging at her sash, filing confiscated books onto a knee-high stack at her boots, a severe stare",
+   "a": "standing straight, one confiscated book held up at her chest in both hands, its record tag dangling, the prayer book and sprinkler at her sash",
+   "b": "bent forward at the waist, the confiscated book set on top of the knee-high stack at her boots, the prayer book and sprinkler at her sash, a curt nod"
+  },
+  "why": "work2 fix: tag tying drawn the same twice -> filing the tagged book: held up at the chest vs bent down setting it on a knee-high stack"
+ },
+ {
+  "id": "human-woman/faith",
+  "path": "poses.hurt",
+  "new": "pushed back onto her rear heel, the prayer book clutched to her chest, the round-headed holy-water sprinkler held up before her face in her other fist to block, teeth gritted, the coat's sleeve and hem torn, the hat brim bent",
+  "why": "work2 fix: the sprinkler drawn with a dagger blade -> named as round-headed and held in her fist"
+ },
+ {
+  "id": "human-woman/two-handed-graceful",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, the nodachi slung on her back, hauling one small wicker fish trap up out of the stream at her boots, a lazy smile",
+   "a": "crouched low, both hands on the small wicker fish trap at her boots, the nodachi on her back",
+   "b": "standing, the small wicker fish trap lifted to her chest, water dripping, one fish flapping in it, the nodachi on her back, a lazy smile"
+  },
+  "why": "work2 fix: the net flung out in both frames and its hoop ran into the right line -> a compact wicker fish trap, crouched gripping it at her boots vs standing with it lifted to her chest"
+ },
+ {
+  "id": "human-woman/unorthodox-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart and her weight on one hip, the fortune cards tucked in her knotted shawl, cataloguing a book's title onto one index card with a quill",
+   "a": "the quill in her right hand writing on the index card held flat on her left palm at her chest, eyes half-hidden",
+   "b": "the quill still in her right hand lowered to her hip, her left arm thrust out to the right flicking the index card between two fingers like a fortune card, a knowing smile"
+  },
+  "why": "work2 fix: the quill gone in B -> the quill kept in hand at her hip in B; writing at the chest vs the left arm thrust out flicking the card"
+ },
+ {
+  "id": "human-woman/unorthodox-ranged",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, both carved hardwood boomerangs tucked crosswise in the front of her belt, gathering wild herbs into one small basket hanging at her hip, a cool look",
+   "a": "crouched low, one hand pulling a bunch of wild herbs from the ground by her sandal boot, both boomerangs crossed in her belt, the small basket at her hip",
+   "b": "standing, the bunch of herbs dropped into the small basket at her hip, both boomerangs crossed in her belt, a cool nod"
+  },
+  "why": "work2 fix: boomerangs missing (drawn as rope coils), the fish count jumped -> boomerangs crossed in the front of her belt in both; herb gathering, crouched picking vs standing dropping into the basket"
+ },
+ {
+  "id": "human-woman/unorthodox-ranged",
+  "path": "poses.hurt",
+  "new": "knocked back onto her rear foot, one boomerang raised before her to block, a sharp grimace, the scarf frayed and the sky-blue side lacing snapped at one knee",
+  "why": "work2 fix: hurt invited the crotch line -> tears kept to the scarf and the side lacing at the knee"
+ },
+ {
+  "id": "orc-man/artistry",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with his ankles crossed and his hip cocked, strumming the carved lute against his chest and singing a ballad about himself, head tipped back",
+   "a": "standing tall with his ankles crossed, the carved lute at his chest, the strumming hand swept down, mouth wide on a high note",
+   "b": "dropped onto one knee, the carved lute tilted up at his chest, the strumming hand flung up beside his head, a vain smirk"
+  },
+  "why": "work2 fix: same strum, only the face changed -> standing strum vs dropped to one knee with the strumming hand flung up"
+ },
+ {
+  "id": "orc-man/blood-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with his feet apart, cutting long strips of linen bandage off one small roll with the bone knife, the roll held in his other hand, a sour look",
+   "a": "the linen roll held up at chest height in his left hand, the bone knife set at its edge",
+   "b": "the bone knife drawn down to his hip, one long strip of linen sliced free and hanging from the roll in his left hand, a sour huff"
+  },
+  "why": "work2 fix: kept the job, larger motion: the knife set at the roll at the chest vs drawn down to the hip with a strip hanging"
+ },
+ {
+  "id": "orc-man/blood-magic",
+  "path": "poses.windup",
+  "new": "feet set apart, the crimson blood glaive formed in his right hand and held upright before his body, its blade beside his face, ready to sweep, the bone knife low in his other hand",
+  "why": "work2 fix: the glaive angled down behind him spilled past the left line -> held upright before his body"
+ },
+ {
+  "id": "orc-man/bow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with his feet apart, the longbow slung on his back, smoothing one short plank on a knee-high sawhorse before his boots with a wooden hand plane, a broody squint",
+   "a": "bent forward, both hands pushing the wooden hand plane to the far end of the short plank on the sawhorse",
+   "b": "standing upright, the wooden hand plane drawn back to the near end of the short plank, a long curl of shaving falling, a sardonic snort"
+  },
+  "why": "work2 fix: spokeshave drawn as a knife on a stick, a few-pixel move -> a two-handed hand plane on a short plank, bent forward pushing vs upright drawn back"
+ },
+ {
+  "id": "orc-man/firearm",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with his bare feet apart, the brass blunderbuss slung muzzle-up on his back, dancing a stomping hornpipe to a sea shanty, singing loud",
+   "a": "crouched low on both bare feet, both hands slapping his knees, the blunderbuss on his back, mouth wide on the chorus",
+   "b": "sprung up on one bare foot, the other knee kicked up to his waist, one fist pumped at chest height, the blunderbuss on his back, a roguish wink"
+  },
+  "why": "work2 fix: one foot stamp vs the other read the same -> crouched slapping his knees vs sprung up on one foot with a knee kick; blunderbuss moved to his back so the legs are free"
+ },
+ {
+  "id": "orc-man/unorthodox-melee",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with his bare feet apart, the long oar planted upright beside him with its iron-shod blade by his foot, knocking together one small stool with a wooden mallet, a dry scowl",
+   "a": "bent over the small stool at his feet, the wooden mallet drawn back beside his head, the oar upright beside him",
+   "b": "the wooden mallet struck down onto the small stool's leg joint, the oar upright beside him, a dry grunt"
+  },
+  "why": "work2 fix: hooked knife in the same spot, oar blade missing -> mallet on a stool joint, drawn back vs struck; the oar planted with its iron-shod blade by his foot"
+ },
+ {
+  "id": "orc-woman/animal-handling",
+  "path": "poses.work",
+  "new": {
+   "trade": "Animal handling",
+   "pose": "standing with her spurred boots apart, the herding crook held upright in her left fist, feeding one knee-high nanny goat beside her from the feed bucket, a big open laugh",
+   "a": "squatting, her right hand scooping grain from the feed bucket at her boots, the nanny goat beside her, the herding crook upright in her left fist",
+   "b": "standing tall, a fistful of grain tossed down to the nanny goat beside her, the feed bucket at her boots, the crook upright in her left fist, a big laugh"
+  },
+  "why": "work2 fix: milking squat drawn twice, B only a reaction -> feeding the goat: squatting to scoop from the bucket vs standing tall tossing grain"
+ },
+ {
+  "id": "orc-woman/artistry",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with her sandals apart, banging the mallet on the chisel in a steady beat and belting out a gruff work song for the mercs, a gruff scowl",
+   "a": "standing tall, both fists thrown up beside her head, the mallet in one and the chisel in the other, mouth wide on a gruff verse",
+   "b": "bent forward at the waist, the mallet clanged down on the chisel at her knee on the beat, a gruff scowl"
+  },
+  "why": "work2 fix: same clink pose, stamp not drawn -> fists up beside her head singing vs bent forward clanging the mallet on the chisel at knee height"
+ },
+ {
+  "id": "orc-woman/athletics",
+  "path": "poses.work",
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with her bare feet apart, the river pole planted upright beside her, the tow-rope coiled across her body, stacking short logs on one knee-high stack right in front of her feet",
+   "a": "crouched, both hands under one short log on the ground before her feet, the knee-high stack in front of her",
+   "b": "standing, the short log set on top of the knee-high stack right in front of her feet, a satisfied huff"
+  },
+  "why": "work2 fix: the log stack ran into the right line -> a knee-high stack right in front of her feet, named in both frames"
+ },
+ {
+  "id": "orc-woman/crafting",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her copper-buckled boots apart, the tool belt at her hips, boring holes in one small wooden board at her feet with the wooden brace drill, an excited grin",
+   "a": "standing tall, the wooden brace drill lifted at chest height, its bit aimed down at the small wooden board at her feet",
+   "b": "squatting deep, the brace drill's bit pressed into the small wooden board at her feet, one hand cranking, wood curls spiralling, eyes wide with delight"
+  },
+  "why": "work2 fix: same crank pose, B only an expression -> standing with the drill lifted vs squatting deep with the bit in the board"
+ },
+ {
+  "id": "orc-woman/crafting",
+  "path": "poses.hurt",
+  "new": "knocked back onto one heel, the wooden brace drill clutched to her chest, a squeak, one vest pocket and one trouser knee torn, the teal bandeau whole, a few gears flying",
+  "why": "work2 fix: the bandeau lost in hurt -> the bandeau named whole, tears kept to a pocket and a knee"
+ },
+ {
+  "id": "orc-woman/crossbow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the crossbow slung on her back, keeping the company ledger open on her forearm, ruling neat columns with a quill and one bolt as a straightedge",
+   "a": "the ledger held open on her left forearm, the bolt laid across its page as a straightedge, the quill drawing along it, eyes narrowed",
+   "b": "the ledger snapped shut and tucked under her left arm, the bolt and the quill held up together in her right hand, a small satisfied frown"
+  },
+  "why": "work2 fix: the bolt missing in A, frames alike -> bolt and quill named in both; ruling on the open ledger vs ledger shut under the arm, bolt and quill raised"
+ },
+ {
+  "id": "orc-woman/lore",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her ankles crossed, the rolled star chart under her arm, mixing one tall glass of violet cordial for the tavern with the crystal-tipped pointer like a wand, a smug smirk",
+   "a": "the crystal-tipped pointer dipped deep into the tall glass of violet cordial held at her chest, stirring, the rolled star chart under her arm",
+   "b": "the glass of cordial held out to the right at arm's length, the crystal-tipped pointer lifted beside her face trailing sparkles, the rolled star chart still under her arm, a smug nod"
+  },
+  "why": "work2 fix: star chart gone in B, pointer hovering -> chart named in both, pointer dipped deep into the glass vs glass served out with the pointer lifted"
+ },
+ {
+  "id": "orc-woman/polearm",
+  "path": "poses.work",
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with her heels together, the boar spear upright in her left hand with its butt between her boots, ringing one small silver bell to call the guild masters to dine",
+   "a": "sunk in a stiff formal bow, the small silver bell held low at her waist in her right hand, the boar spear upright in her left",
+   "b": "upright with her chin raised, the silver bell rung out to the right at chin height with a crisp flick, the boar spear upright in her left, a haughty smile"
+  },
+  "why": "work2 fix: A/B almost the same -> a formal bow with the bell low vs upright ringing it at chin height"
+ },
+ {
+  "id": "orc-woman/polearm",
+  "path": "poses.serious",
+  "new": "a lancer's guard with her feet staggered, the boar spear held across her body in both hands, butt by her right boot, gilt blade by her left cheek, looking down her nose to the right",
+  "why": "work2 fix: the couched spear's blade ran into the hurt box -> held across her body inside its width"
+ },
+ {
+  "id": "orc-woman/polearm",
+  "path": "poses.windup",
+  "new": "feet set apart, the boar spear held upright before her body in both hands, its butt by her boots and the gilt blade beside her head, ready to drop into the thrust, chin raised",
+  "why": "work2 fix: the spear tip crossed the left line -> held upright before her body"
+ },
+ {
+  "id": "orc-woman/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with one foot forward, one stiletto dagger in her right hand and the other in her thigh strap, the fat stolen purse tied at her hip, slicing one pear for the salon",
+   "a": "standing upright, the stiletto dagger in her right hand slicing the pear held in her left at her chest, the fat stolen purse at her hip",
+   "b": "bowed forward at the waist, one pear slice offered out to the right on the stiletto dagger's point, the pear in her left hand, the purse at her hip, eyes smiling over the tusk mask"
+  },
+  "why": "work2 fix: no stilettos drawn, purse in A only, shallow bow -> one stiletto dagger in hand as the tool, purse named in both; slicing a pear upright vs bowed low offering a slice"
+ },
+ {
+  "id": "orc-woman/single-weapon",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing side-on with her feet apart, trimming one short plank to length on a low chopping block at her boots with precise chops of the scimitar, deadpan",
+   "a": "the scimitar drawn up beside her head in one hand, the short plank lying on the low chopping block at her boots",
+   "b": "bent forward, the scimitar slashed down through the plank's end, a cut chip falling off the chopping block, one eyebrow raised"
+  },
+  "why": "work2 fix: same stance, stool leg drawn as a ground post -> a short plank on a low chopping block, scimitar drawn up vs slashed down"
+ },
+ {
+  "id": "orc-woman/throwing",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, the javelin quiver on her back, one javelin planted upright beside her with a fresh hare speared on its tip, taking the hare off, a cocky grin",
+   "a": "reaching up, her hand gripping the hare on the tip of the javelin planted upright beside her",
+   "b": "the hare pulled off and held up by the ears at chest height, the javelin still planted upright beside her, a cocky grin"
+  },
+  "why": "work2 fix: work boxes passed; javelin named in both frames"
+ },
+ {
+  "id": "orc-woman/throwing",
+  "path": "poses.victory",
+  "new": "standing with one hand on her hip and her feet apart, one javelin held upright at her side with its butt by her boot, a cocky wink",
+  "why": "work2 fix: the twirled javelin crossed into the work A box -> held upright at her side"
+ },
+ {
+  "id": "orc-woman/throwing",
+  "path": "poses.idle",
+  "new": "a cocky wide stance, weight on her back foot, one javelin held upright at her right hip with its point up, the rest in the quiver on her back, the left arm loose, grinning right",
+  "why": "work2 fix: the angled javelin's head was cut by the left edge -> held upright at her hip"
+ },
+ {
+  "id": "orc-woman/throwing",
+  "path": "poses.windup",
+  "new": "a side-on run-up stance with her feet wide, one javelin cocked upright beside her ear with its point up and its butt by her hip, the free arm pointing right",
+  "why": "work2 fix: the javelin butt crossed the left line -> cocked upright beside her ear"
+ },
+ {
+  "id": "orc-woman/unarmed",
+  "path": "poses.work",
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with her sandals apart, carrying split firewood to one small knee-high woodpile right in front of her feet, both wrapped hands busy, grinning",
+   "a": "squatting, an armful of split logs hugged to her chest, the small knee-high woodpile right in front of her feet",
+   "b": "standing tall, both wrapped arms thrown open, the split logs tumbling onto the small woodpile in front of her feet with a thud"
+  },
+  "why": "work2 fix: the woodpile missing in A -> the pile named in both frames, squatting hugging logs vs standing tall dropping them on it"
+ },
+ {
+  "id": "wolfkin-man/animal-companion",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing loose with his feet apart, the gnarled staff held upright in his left paw, one small basket hanging from that forearm, picking wild berries, the knee-high wolverine begging at his boots",
+   "a": "reaching up with his right paw to pick one berry at head height, the staff upright in his left paw, the wolverine at his boots",
+   "b": "bent down, one berry dropped to the knee-high wolverine at his boots, the staff upright in his left paw, a shy smile"
+  },
+  "why": "work2 fix: the staff missing in B -> the staff held upright in his left paw in both; reaching up to pick vs bent down feeding the wolverine"
+ },
+ {
+  "id": "wolfkin-man/animal-companion",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his knees drawn up, the knee-high wolverine curled asleep in his lap, his arms round it, the staff leaning upright against his side",
+   "a": "dozing, eyes shut, the chest rising slowly",
+   "b": "one ear twitching, one eye cracked open at the wolverine"
+  },
+  "why": "work2 fix: lying curled ran past the left line -> sitting with knees up, the wolverine in his lap"
+ },
+ {
+  "id": "wolfkin-man/natural-weapons",
+  "path": "poses.work",
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with his bare feet apart, digging a small post hole in the yard with a spade in his furry clawed paws, eyes bright",
+   "a": "one bare foot stamped on the spade, its blade sunk into the ground before his toes, both furry clawed paws on the handle",
+   "b": "standing straight, the spade lifted to his chest in both furry clawed paws, a small clod of earth tipping off it, a toothy grin"
+  },
+  "why": "work2 fix: sand heap ran into the right line, paws melted into it, A/B alike -> a spade, foot stamped on it vs lifted to the chest with a clod; furry clawed paws named"
+ },
+ {
+  "id": "wolfkin-man/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the long dagger sheathed at his right hip, the clay smoke pot hanging by its cord at his left hip, pouring red wine from one bottle for the salon",
+   "a": "standing tall, the wine bottle lifted to shoulder height in his right paw, pouring a long stream into the glass held low in his left, the dagger and smoke pot at his hips",
+   "b": "a low courtly bow, the full glass offered out to the right in his left paw, the bottle held against his chest in his right, the dagger and smoke pot at his hips, a tired half-smile"
+  },
+  "why": "work2 fix: smoke pot missing, dagger only in B in hand, bottle gone in B -> dagger sheathed at his right hip and smoke pot hanging at his left in both, bottle in both; a high pour vs a bow serving the glass"
+ },
+ {
+  "id": "wolfkin-man/tailoring",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with his feet apart, one hip cocked, the silver shears tucked in his vest pocket, stitching a sleeve onto one shirt held at his chest in his left paw, a smug look",
+   "a": "the needle pushed into the shirt's sleeve at his chest, the shirt in his left paw",
+   "b": "the needle pulled out at arm's length to the side with a long thread, the shirt still in his left paw, a smug smirk"
+  },
+  "why": "work2 fix: same pose twice, no needle pull -> needle pushed in at the chest vs pulled out at arm's length, the shirt named in both"
+ },
+ {
+  "id": "wolfkin-man/unorthodox-spirit",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "sitting cross-legged, the mask staff leaning upright against his shoulder, scooping out one wooden bowl in his lap with a curved gouge, humming, an easy crooked grin",
+   "a": "the curved gouge in his right paw pushed into the wooden bowl held in his lap",
+   "b": "the curved gouge lifted out to shoulder height in his right paw, a curl of wood flying off it, the bowl in his left paw, a wink"
+  },
+  "why": "work2 fix: the gouge gone in B -> the gouge in his right paw in both, pushed into the bowl vs lifted out to shoulder height"
+ },
+ {
+  "id": "wolfkin-man/unorthodox-spirit",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting cross-legged on the ground, the mask staff leaning upright against him, dozing with his chin on his chest, the tiny masks on his coat clinking as he breathes",
+   "a": "a slow breath, the masks clinking, the mask staff leaning against him",
+   "b": "a hammy, loud snore, the mask staff still leaning against him"
+  },
+  "why": "work2 fix: the mask staff missing in rest B -> named in rest a and b"
+ },
+ {
+  "id": "wolfkin-woman/bow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing side-on with her boots together, the shortbow hanging by its string from her hip quiver, playing one wooden flute at her lips for the common room, deadpan",
+   "a": "standing tall on her toes, the wooden flute tilted up at her lips, the shortbow at her hip quiver, deadpan",
+   "b": "dipped low with her knees bent, the wooden flute tilted down at her lips on a long low note, the shortbow at her hip quiver, her tail swaying, a tiny blush"
+  },
+  "why": "work2 fix: shortbow on her back not drawn, frames alike -> shortbow hung from her hip quiver in both; up on her toes vs dipped low on bent knees"
+ },
+ {
+  "id": "wolfkin-woman/crossbow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her feet apart, the arbalest standing upright beside her, braiding three hemp strands into one rope pinned under her boot, grumbling",
+   "a": "hunched forward, crossing one hemp strand over the others at her waist, the rope's end pinned under her boot, the arbalest upright beside her",
+   "b": "leaning back on her heels, both fists yanking the braid taut at chest height, the rope still pinned under her boot, the arbalest upright beside her, a gruff scowl"
+  },
+  "why": "work2 fix: same hands at the chest twice -> hunched forward crossing a strand at the waist vs leaning back yanking the braid taut, the rope pinned under her boot"
+ },
+ {
+  "id": "wolfkin-woman/draconic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, one hand on her hip, the dragon tooth glowing at her chest, blowing ember-lit smoke rings for the salon guests, a fanged grin",
+   "a": "leaning back with a deep breath in, cheeks puffed and lips shut, one hand on her hip, the dragon tooth glowing at her chest",
+   "b": "leaning forward, lips pursed, one glowing smoke ring blown out to the right at face height, her free hand flicking out after it, the dragon tooth dimming, a reckless grin"
+  },
+  "why": "work2 fix: both frames had the ring and both hands on hips -> leaning back breathing in with lips shut vs leaning forward blowing the ring, one hand on her hip"
+ },
+ {
+  "id": "wolfkin-woman/dual-wield",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "slouched with her feet apart, one short sword sheathed at her hip, opening one bottle of sparkling wine for the salon with the other short sword, bored",
+   "a": "the short sword drawn back to her hip in her right hand, the bottle held out at chest height in her left, the other sword sheathed at her hip, eyes half-lidded",
+   "b": "the short sword swept up the bottle's neck to face height, the cork flying off to the right, the bottle in her left hand, a bored smirk"
+  },
+  "why": "work2 fix: kept the job; sword at the hip vs swept up to face height"
+ },
+ {
+  "id": "wolfkin-woman/dual-wield",
+  "path": "poses.serious",
+  "new": "slouched with her feet apart, one short sword held upright before her chest with its point beside her face, the other hanging loose, one half-lidded eye opening, a bored menacing stare to the right",
+  "why": "work2 fix: the pointed short sword ran past the box line -> held upright before her chest"
+ },
+ {
+  "id": "wolfkin-woman/natural-weapons",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her greaved boots apart, her tail wagging, catching one hare for the lodge's larder with her clawed hands, a wild grin",
+   "a": "crouched low, one clawed hand pinning the hare on the ground by her boots",
+   "b": "standing tall, the hare held up by its hind legs at chest height in her clawed hand, tail wagging, a wild grin"
+  },
+  "why": "work2 fix: same hare and peel, pelt blended into her fur wrap -> catching the hare: crouched pinning it vs standing tall holding it up"
+ },
+ {
+  "id": "wolfkin-woman/single-weapon",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with her weight on one hip, the curved sabre in its gilt sheath upright at her left hip, washing one white shirt in a small washtub at her boots, a perfectionist frown",
+   "a": "bent at the waist, lifting the wet white shirt out of the small washtub at her boots, the sabre sheathed at her hip",
+   "b": "standing tall, the wet white shirt snapped straight at face height in both hands, the small washtub at her boots, the sabre sheathed at her hip, chin up"
+  },
+  "why": "work2 fix: sabre missing, the shirt held the same -> sabre sheathed upright at her left hip in both; bent lifting it out of the washtub vs standing snapping it straight"
+ },
+ {
+  "id": "wolfkin-woman/single-weapon",
+  "path": "poses.victory",
+  "new": "a deep curtsy, one heeled boot slid behind the other, the curved sabre held point-down beside her in her right hand, the left hand pressed to her chest, chin up, eyes closed",
+  "why": "work2 fix: the sabre missing, hands empty lifting the skirt -> the sabre held point-down in her right hand, the left at her chest"
+ },
+ {
+  "id": "wolfkin-woman/tailoring",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with her heels together, measuring and cutting one length of pink cloth into a frill with the measuring tape and the tailor's shears, nose in the air",
+   "a": "the measuring tape stretched taut between both hands along the pink cloth at chest height, the tailor's shears hanging from one finger",
+   "b": "the pink cloth held up at face height in her left hand, the tailor's shears in her right snipping it, the measuring tape round her neck, a dreamy gasp"
+  },
+  "why": "work2 fix: same shears angle on the same cloth -> the tape stretched across the cloth at the chest vs the cloth held up at face height snipped by the shears"
+ },
+ {
+  "id": "wolfkin-woman/two-handed-graceful",
+  "path": "poses.work",
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with her feet apart, the longsword planted upright beside her, driving one short fence stake into the yard with a wooden mallet, her tail hanging still behind her",
+   "a": "the wooden mallet drawn back beside her head in both hands, the short stake standing at her boots",
+   "b": "bent forward, the wooden mallet struck down onto the short stake at her boots, a bright grin"
+  },
+  "why": "work2 fix: same saw spot twice, tail drawn twice -> a mallet on a short stake, drawn back vs struck down; tail named once, hanging still"
+ },
+ {
+  "id": "wolfkin-woman/unorthodox-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet together, the silver hand mirror at her belt glowing teal, pouring warm cider from one jug into one cup on a small tray for the tavern, a quiet faraway look",
+   "a": "the jug lifted to shoulder height in her right hand, a long stream of cider falling into the cup on the tray at her waist",
+   "b": "the jug lowered to her hip, the tray with its full cup held out to the right, a small shy smile"
+  },
+  "why": "work2 fix: same tray and cup held out -> pouring: the jug lifted to shoulder height vs lowered while the tray is served out"
+ }
+]

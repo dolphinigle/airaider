@@ -565,11 +565,11 @@
   "poses": {
    "splash": "standing with her feet apart, the boar spear planted upright in one hand, a long scroll of her own titles unrolling from her other hand down to her boots, chin raised, a haughty smile at the viewer",
    "idle": "standing with her heels together and one hip out, the boar spear held upright in front of her with both hands stacked on the shaft at chin height, its butt between her boots, chin raised to the right",
-   "windup": "feet set apart, the boar spear drawn back at her hip in both hands, the gilt blade angled up behind her, ready to thrust, chin raised",
+   "windup": "feet set apart, the boar spear held upright before her body in both hands, its butt by her boots and the gilt blade beside her head, ready to drop into the thrust, chin raised",
    "attack": "a full charging lunge to the right, the boar spear thrust level at full reach in both hands, the gilt blade leading a gleaming streak that ends inside the box",
    "hurt": "jolted back onto her heels, the boar spear held upright before her to block, an outraged gasp, one jacket sleeve and one breeches thigh torn, the cap knocked askew",
    "victory": "standing with her heels together, the boar spear upright at her side, twirling one golden drill curl round a finger, eyes closed, savoring the applause",
-   "serious": "a lancer's couched stance with her feet staggered, the boar spear tucked under her right arm and angled forward and up toward the right, her left hand on the shaft ahead, looking down her nose to the right, no smile",
+   "serious": "a lancer's guard with her feet staggered, the boar spear held across her body in both hands, butt by her right boot, gilt blade by her left cheek, looking down her nose to the right",
    "leisure": "standing with her ankles crossed, the boar spear leaning upright against her side, buffing one gilt epaulette with a lace handkerchief, admiring the shine",
    "rest": {
     "pose": "sitting with her legs folded neatly to one side, the boar spear laid on the ground beside her, straightening her gilt sash with prim little tugs",
@@ -578,9 +578,9 @@
    },
    "work": {
     "trade": "Leadership",
-    "pose": "standing with her heels together, the boar spear upright in one hand with its butt between her boots, ringing one small silver bell at chin height to call the guild masters to dine, chin raised",
-    "a": "the bell lifted at chin height",
-    "b": "the bell rung with a crisp flick, a haughty smile"
+    "pose": "standing with her heels together, the boar spear upright in her left hand with its butt between her boots, ringing one small silver bell to call the guild masters to dine",
+    "a": "sunk in a stiff formal bow, the small silver bell held low at her waist in her right hand, the boar spear upright in her left",
+    "b": "upright with her chin raised, the silver bell rung out to the right at chin height with a crisp flick, the boar spear upright in her left, a haughty smile"
    }
   },
   "_kit": [
@@ -789,9 +789,9 @@
    },
    "work": {
     "trade": "Crafting",
-    "pose": "standing side-on with her feet apart, one stool leg held upright in her free hand, shaving it to shape with quick precise strokes of the scimitar's edge, deadpan",
-    "a": "the scimitar edge at the top of the leg",
-    "b": "one stroke down, a curl of wood falling, one eyebrow raised"
+    "pose": "standing side-on with her feet apart, trimming one short plank to length on a low chopping block at her boots with precise chops of the scimitar, deadpan",
+    "a": "the scimitar drawn up beside her head in one hand, the short plank lying on the low chopping block at her boots",
+    "b": "bent forward, the scimitar slashed down through the plank's end, a cut chip falling off the chopping block, one eyebrow raised"
    }
   },
   "_kit": [
@@ -858,9 +858,9 @@
    },
    "work": {
     "trade": "Athletics",
-    "pose": "standing with her feet apart, carrying split firewood to one small knee-high woodpile right in front of her, both wrapped hands busy",
-    "a": "squatting, an armful of split logs hugged to her chest beside the small woodpile",
-    "b": "standing, the logs dropped on top of the small woodpile with a thud"
+    "pose": "standing with her sandals apart, carrying split firewood to one small knee-high woodpile right in front of her feet, both wrapped hands busy, grinning",
+    "a": "squatting, an armful of split logs hugged to her chest, the small knee-high woodpile right in front of her feet",
+    "b": "standing tall, both wrapped arms thrown open, the split logs tumbling onto the small woodpile in front of her feet with a thud"
    }
   },
   "posture": "crouching",
@@ -1138,9 +1138,9 @@
    },
    "work": {
     "trade": "Lore",
-    "pose": "standing with her feet apart, the crossbow slung on her back, one ledger open on her forearm, ruling a neat column with a quill drawn along one bolt as a straightedge",
-    "a": "the quill drawn along the bolt across the ledger page, eyes narrowed",
-    "b": "the bolt lifted off the ledger, the quill line checked, a small satisfied frown"
+    "pose": "standing with her feet apart, the crossbow slung on her back, keeping the company ledger open on her forearm, ruling neat columns with a quill and one bolt as a straightedge",
+    "a": "the ledger held open on her left forearm, the bolt laid across its page as a straightedge, the quill drawing along it, eyes narrowed",
+    "b": "the ledger snapped shut and tucked under her left arm, the bolt and the quill held up together in her right hand, a small satisfied frown"
    }
   },
   "_kit": [
@@ -1193,11 +1193,11 @@
   },
   "poses": {
    "splash": "laughing at the viewer with one javelin laid across the back of her neck and both wrists hooked over it, her feet planted apart, the other javelins in the quiver on her back",
-   "idle": "a cocky wide stance, weight on her back foot, one javelin angled back at her right hip ready to throw, the rest in the quiver on her back, the left arm loose, grinning right",
-   "windup": "a side-on run-up stance with her feet wide, one javelin drawn back by her ear at an upward angle, the free arm pointing right",
+   "idle": "a cocky wide stance, weight on her back foot, one javelin held upright at her right hip with its point up, the rest in the quiver on her back, the left arm loose, grinning right",
+   "windup": "a side-on run-up stance with her feet wide, one javelin cocked upright beside her ear with its point up and its butt by her hip, the free arm pointing right",
    "attack": "a full javelin throw to the right, her front leg braced, the arm whipped through, one javelin flying out level with a speed trail and ending inside the box",
    "hurt": "knocked back onto her rear foot, one javelin held upright before her to block, a grimace, the tunic's hem and the laurel sash torn, one legging ripped at the thigh",
-   "victory": "standing with one hand on her hip and her feet apart, one javelin twirled like a baton at her side, a cocky wink",
+   "victory": "standing with one hand on her hip and her feet apart, one javelin held upright at her side with its butt by her boot, a cocky wink",
    "serious": "feet apart and side-on, one javelin held upright before her face, eyes narrowed along its point to the right, the grin gone",
    "leisure": "standing with her feet apart, the javelin quiver on her back, tossing one big boar tusk trophy up at head height and catching it, grinning",
    "rest": {
@@ -1207,9 +1207,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "standing with her feet apart, the javelin quiver on her back, one javelin planted upright with a fresh hare speared on its tip, sliding it off, a cocky grin",
-    "a": "the hare gripped on the javelin's tip",
-    "b": "pulled off and held up by the ears, a cocky grin"
+    "pose": "standing with her feet apart, the javelin quiver on her back, one javelin planted upright beside her with a fresh hare speared on its tip, taking the hare off, a cocky grin",
+    "a": "reaching up, her hand gripping the hare on the tip of the javelin planted upright beside her",
+    "b": "the hare pulled off and held up by the ears at chest height, the javelin still planted upright beside her, a cocky grin"
    }
   },
   "_kit": [
@@ -2462,9 +2462,9 @@
    },
    "work": {
     "trade": "Athletics",
-    "pose": "standing with her bare feet apart, the river pole planted upright beside her, the tow-rope coiled across her body, lifting one short log from the ground onto a small knee-high stack at her feet",
-    "a": "crouched, both hands under the short log",
-    "b": "standing, the short log set on top of the small stack, a satisfied huff"
+    "pose": "standing with her bare feet apart, the river pole planted upright beside her, the tow-rope coiled across her body, stacking short logs on one knee-high stack right in front of her feet",
+    "a": "crouched, both hands under one short log on the ground before her feet, the knee-high stack in front of her",
+    "b": "standing, the short log set on top of the knee-high stack right in front of her feet, a satisfied huff"
    }
   },
   "_kit": [
@@ -2662,7 +2662,7 @@
    "idle": "jittering on the balls of her feet, knees bent, cranking the wooden brace drill idly at chest height in her right hand, the left hand drumming on her tool belt, an excited grin right",
    "windup": "feet apart, the wooden brace drill aimed to the right at arm's length like a pistol, cranking it fast, sparks spitting from the bit",
    "attack": "feet apart on the left, the wooden brace drill aimed to the right like a pistol, its bit shooting off in a spinning streak of sparks that ends inside the box",
-   "hurt": "knocked back onto one heel, the wooden brace drill clutched to her chest, a squeak, one vest pocket and one trouser knee torn, a few gears flying",
+   "hurt": "knocked back onto one heel, the wooden brace drill clutched to her chest, a squeak, one vest pocket and one trouser knee torn, the teal bandeau whole, a few gears flying",
    "victory": "standing with her feet apart, the wooden brace drill spun round one finger like a pistol at her hip, a big wink",
    "serious": "a low crouch on the balls of her feet, the wooden brace drill held at her hip, the other hand on a gadget at her tool belt, the loupe over one eye, sudden intense focus to the right",
    "leisure": "sitting with her legs folded to one side, the wooden brace drill on the ground beside her, taking apart one pocket watch with tiny tweezers, brows knit in delight",
@@ -2673,9 +2673,9 @@
    },
    "work": {
     "trade": "Crafting",
-    "pose": "squatting deep on her heels, boring a hole into one small wooden board at her feet with the wooden brace drill, cranking fast, an excited grin",
-    "a": "the drill cranked round, wood curls spiralling up",
-    "b": "the bit punched through, eyes wide with delight"
+    "pose": "standing with her copper-buckled boots apart, the tool belt at her hips, boring holes in one small wooden board at her feet with the wooden brace drill, an excited grin",
+    "a": "standing tall, the wooden brace drill lifted at chest height, its bit aimed down at the small wooden board at her feet",
+    "b": "squatting deep, the brace drill's bit pressed into the small wooden board at her feet, one hand cranking, wood curls spiralling, eyes wide with delight"
    }
   },
   "_kit": [
@@ -2883,9 +2883,9 @@
    },
    "work": {
     "trade": "Artistry",
-    "pose": "standing with her sandals apart, clinking the mallet on the chisel in a steady beat at chest height and belting out a gruff work song, one sandal stamping",
-    "a": "the mallet clinked on the chisel, mouth open on a verse",
-    "b": "a sandal stamped on the low note, a gruff scowl"
+    "pose": "standing with her sandals apart, banging the mallet on the chisel in a steady beat and belting out a gruff work song for the mercs, a gruff scowl",
+    "a": "standing tall, both fists thrown up beside her head, the mallet in one and the chisel in the other, mouth wide on a gruff verse",
+    "b": "bent forward at the waist, the mallet clanged down on the chisel at her knee on the beat, a gruff scowl"
    }
   },
   "_kit": [
@@ -3164,9 +3164,9 @@
    },
    "work": {
     "trade": "Lore",
-    "pose": "standing with her ankles crossed, the rolled star chart under her arm, stirring one tall glass of violet cordial with the crystal-tipped pointer like a wand, sparkles rising, a smug smirk",
-    "a": "the pointer swirling in the glass",
-    "b": "the pointer lifted out, the glass offered out to the right, a smug nod"
+    "pose": "standing with her ankles crossed, the rolled star chart under her arm, mixing one tall glass of violet cordial for the tavern with the crystal-tipped pointer like a wand, a smug smirk",
+    "a": "the crystal-tipped pointer dipped deep into the tall glass of violet cordial held at her chest, stirring, the rolled star chart under her arm",
+    "b": "the glass of cordial held out to the right at arm's length, the crystal-tipped pointer lifted beside her face trailing sparkles, the rolled star chart still under her arm, a smug nod"
    }
   },
   "_kit": [
@@ -3304,9 +3304,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "standing with one foot forward, both stiletto daggers in her thigh straps, sweeping her short cape out to the side with one hand in a theatrical bow, the other hand on her chest",
-    "a": "upright, the cape held out to the side",
-    "b": "bowed low, the cape swept round, eyes smiling over the tusk mask"
+    "pose": "standing with one foot forward, one stiletto dagger in her right hand and the other in her thigh strap, the fat stolen purse tied at her hip, slicing one pear for the salon",
+    "a": "standing upright, the stiletto dagger in her right hand slicing the pear held in her left at her chest, the fat stolen purse at her hip",
+    "b": "bowed forward at the waist, one pear slice offered out to the right on the stiletto dagger's point, the pear in her left hand, the purse at her hip, eyes smiling over the tusk mask"
    }
   },
   "_kit": [
@@ -3373,9 +3373,9 @@
    },
    "work": {
     "trade": "Animal handling",
-    "pose": "squatting on her heels beside one knee-high nanny goat, the herding crook leaning upright against her side, milking the goat into the feed bucket, a big open laugh",
-    "a": "one squeeze, milk spurting into the bucket",
-    "b": "the goat bleating, a big laugh"
+    "pose": "standing with her spurred boots apart, the herding crook held upright in her left fist, feeding one knee-high nanny goat beside her from the feed bucket, a big open laugh",
+    "a": "squatting, her right hand scooping grain from the feed bucket at her boots, the nanny goat beside her, the herding crook upright in her left fist",
+    "b": "standing tall, a fistful of grain tossed down to the nanny goat beside her, the feed bucket at her boots, the crook upright in her left fist, a big laugh"
    }
   },
   "_kit": [

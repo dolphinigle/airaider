@@ -648,9 +648,9 @@
    },
    "work": {
     "trade": "Smithing",
-    "pose": "standing with her feet apart, the kite shield slung on her back, the flanged mace at her belt, setting one company spear upright into the armory rack beside her, a stern frown",
-    "a": "the spear lifted upright in both hands",
-    "b": "the spear slotted into the rack, a curt nod"
+    "pose": "kneeling on one knee, the kite shield slung on her back, beating a dent out of one company helmet on a small anvil at her knee with the flanged mace, a stern frown, cheeks pink",
+    "a": "the flanged mace drawn back beside her head, the company helmet on the small anvil at her knee",
+    "b": "the flanged mace struck down onto the company helmet on the small anvil, sparks jumping, a curt huff"
    }
   },
   "_kit": [
@@ -1961,9 +1961,9 @@
    "idle": "standing with her feet together, the lily staff held upright in one hand with its white light glowing, the other hand at her rope belt beside the dice cup, a serene smile to the right",
    "windup": "feet set apart, the lily staff held upright before her in both hands, light gathering in the lily's petals",
    "attack": "standing on the left, the dice cup flung to the right, three glowing dice tumbling out in a line and bursting into holy light inside the box, the lily staff in her other hand",
-   "hurt": "knocked back onto her rear foot, the staff held upright before her, a gasp, the veil's edge and the habit's sleeves and hem torn, three dice spilling from the cup",
+   "hurt": "knocked back onto her rear foot, the lily staff held upright before her, a gasp, the veil's edge and the habit's sleeves and hem torn, the white habit clean over her chest, her one dice cup spilling three dice",
    "victory": "standing with her feet together, the lily staff in the crook of one arm, both hands pressed together in prayer, eyes closed, a saintly smile, a little sparkle beside her",
-   "serious": "feet together, the lily staff upright in one hand, shaking the leather dice cup once beside her ear, the serene smile gone sly and cold, eyes on the right",
+   "serious": "feet together, the lily staff upright in one hand, shaking her one leather dice cup once beside her ear, the serene smile gone sly and cold, eyes on the right",
    "leisure": "standing with her feet together, the lily staff in the crook of her arm, reading one small prayer book with a fan of playing cards hidden inside it, a sly smile",
    "rest": {
     "pose": "standing with her feet together, both forearms leaned on the upright lily staff, eyes closed, humming softly",
@@ -1972,9 +1972,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "standing with her feet together, the lily staff in the crook of her arm, shaking the leather dice cup at chest height for the salon's dice game, a serene smile",
-    "a": "the dice cup rattled beside her ear",
-    "b": "the dice cup tipped out to the right, a sly glint"
+    "pose": "standing with her feet together, the lily staff in the crook of her arm, running the salon's dice game with her one leather dice cup, a serene smile",
+    "a": "standing upright, the one dice cup rattled beside her ear",
+    "b": "bent forward at the waist, the one dice cup swung down low by her knee, three dice tumbling out to the right, a sly glint"
    }
   },
   "_kit": [
@@ -3090,9 +3090,9 @@
    },
    "work": {
     "trade": "Intimidation",
-    "pose": "standing with her feet planted wide, the spiked flail swinging in slow loops by her knee, rattling one big ring of iron keys at chest height in her other fist, a cocky sneer",
-    "a": "the keys rattled hard, a sneer to the right",
-    "b": "the flail's ball snapped round by her knee, a cocky grin"
+    "pose": "standing with her feet planted wide, keeping the thralls in line with the spiked flail in her right fist and one big ring of iron keys in her left, a cocky sneer",
+    "a": "standing upright, the ring of iron keys rattled up beside her face in her left fist, the spiked flail hanging still by her knee",
+    "b": "knees bent and weight thrown forward, the spiked flail's ball snapped round in a loop at waist height before her, the keys dropped to her hip, a cocky grin"
    }
   },
   "_kit": [
@@ -3289,7 +3289,7 @@
    "idle": "standing light on her toes with her feet apart, the hidden dagger held in reverse grip low at her hip, the other hand twirling a lockpick, a sly smirk to the right",
    "windup": "a low crouch on her toes, the dagger drawn back behind her hip in reverse grip, ready to dart",
    "attack": "a darting dash to the right, the dagger slashed out in reverse grip at full reach, a thin plum slash trail ending inside the box, the capelet flaring",
-   "hurt": "knocked back onto her rear foot, the dagger held up to guard, a hiss, the capelet's edge and one thigh strap torn, lockpicks scattering",
+   "hurt": "knocked back onto her rear foot, her one dagger held up to guard in her right hand, the left hand empty, a hiss, the capelet's edge and one sleeve torn, lockpicks scattering",
    "victory": "standing with her feet crossed, one little mocking note held up between two fingers, the dagger twirled in her other hand, a wink",
    "serious": "standing light on her toes, flicking a calling card out to the right between two fingers, the dagger in reverse grip at her hip, a sly cold smirk",
    "leisure": "sitting sideways on her heels, the dagger in her thigh strap, writing one mocking note with a stub of pencil on her knee, giggling",
@@ -3300,9 +3300,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "standing light on her toes with her feet together, the dagger in her thigh strap, one black lace masquerade mask on a stick held before her eyes, a sly smirk below it",
-    "a": "the mask before her eyes, a sly smirk",
-    "b": "the mask lowered with a wink"
+    "pose": "standing light on her toes with her feet together, the dagger in her thigh strap, one black lace masquerade mask on a stick in her right hand, greeting the salon's nobles, a sly smirk",
+    "a": "standing tall on her toes, the mask on its stick held before her eyes, the dagger in her thigh strap, a sly smirk",
+    "b": "sunk in a deep curtsy, one boot slid behind the other, the mask on its stick swept out low to the right, the dagger in her thigh strap, a wink"
    }
   },
   "_kit": [
