@@ -51,8 +51,14 @@ describe('D-0358 sparse dialogue', () => {
   });
 
   it('places speech around actual fight/check events and only on selected nodes', () => {
-    const s = game(), run = s.quest.run!;
-    const i = run.quest.nodes.findIndex(n => n.kind === 'check');
+    // a quest whose check is one of its speaking nodes, whatever shape the board deals (D-0604 changed the node counts)
+    const s = newGame({ seed: 179772 });
+    const speaking = (q: { id: string; nodes: { kind: string }[] }, k: number): boolean => q.nodes[k]!.kind === 'check' && dialogueNodes(s.seed, q.id, q.nodes.length).includes(k);
+    const q = s.quest.board.find(x => x.nodes.some((_, k) => speaking(x, k)))!;
+    expect(q).toBeDefined();
+    s.quest.plan = { quest: q.id, squad: s.roster.mercs.slice(0, q.size).map(m => m.id) };
+    startRun(s, []);
+    const run = s.quest.run!, i = run.quest.nodes.findIndex((_, k) => speaking(run.quest, k));
     run.at = i;
     run.dialogue = { [i]: { before: [{ speaker: 'actor', text: 'Let me try.' }] } };
     const events: GameEvent[] = [];

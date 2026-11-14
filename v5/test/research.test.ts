@@ -87,7 +87,7 @@ describe('every building\'s tree (D-0491: roleplaying step names, effect lines f
     expect(treeNodes(farm).some(n => n.key === 'goldlv')).toBe(false); // production: one gold card per good instead
     expect(treeNodes(buildingTree(s, 'Dormitory')).some(n => n.branch === 'gold')).toBe(false);
     for (const b of LANE_BUILDINGS) expect(treeNodes(buildingTree(s, b)).some(n => n.key === 'eff'), b).toBe(false); // D-0491
-    expect(find(buildingTree(s, 'Library'), 't2').line).toBe('+13 ◆ · +15% Prestige effectiveness · opens Oil Lamps');
+    expect(find(buildingTree(s, 'Library'), 't2').line).toBe('+14.5 ◆ · +15% Prestige effectiveness · opens Oil Lamps');
     expect(find(buildingTree(s, 'Infirmary'), 'slot1').line).toBe('+1 Patient place (1 → 2)'); // two Jobs: the Job's name stays
   });
 });
@@ -213,6 +213,7 @@ describe('the key-number gauge (research-screen.md "The WP gauge")', () => {
     expect(full).toBeGreaterThanOrEqual(keyValue(s, 'Mess Hall'));
     const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Meat')!;
     const after = step(s, meat.cmd!).state;
+    for (const e of after.base.prestige.entries) e.cost = 0; // D-0606: the unstaffed Library is the fixture's only Prestige now, so the dish's own ◆ would dim it
     expect(keyValue(after, 'Mess Hall')).toBeGreaterThan(keyValue(s, 'Mess Hall'));
     expect(gaugeScale(after, 'Mess Hall')).toBeCloseTo(full, 6);
     expect(full).toBeGreaterThan(keyValue(s, 'Mess Hall')); // the bar is not full while the step's dishes are unbought

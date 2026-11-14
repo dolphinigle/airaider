@@ -7,6 +7,7 @@ import { applyBaseCommand, goodValue, makeBuilding, runHomeWork, treeOf } from '
 import { ATTRS, GOODS, JOBS } from '../src/engine/data';
 import { newMaterial, sellables } from '../src/engine/roster';
 import { autoPick } from '../src/cli/policy';
+import { fightShare, makeFoes } from '../src/engine/fight';
 import { advanceRun, bankRun, checkChance, checker, goldMult, makeBoard, nextWeekQuest, questValue, retreatRun, startRun } from '../src/engine/quest';
 
 const ids = (s: GameState): string[] => choices(s).map(c => c.id);
@@ -78,6 +79,9 @@ describe('the board (quests.md "The board")', () => {
   });
 });
 
+/** D-0604: the foe HP a whole quest holds, mods and events left out (its enemy budget at its card's level). */
+const questFoeHp = (q: Quest): number => { const x = { ...q, mods: [], foeMult: 1, foeExtra: 0 }; return x.nodes.reduce((a, n, i) => a + (n.kind === 'fight' ? makeFoes(x, i).reduce((b, f) => b + f.hp, 0) : 0), 0); };
+
 describe('the quest card (quests.md "The quest card")', () => {
   it('3 + 6. every card holds its full data with the AI off, a line of fights and checks ending in the boss, no other node', () => {
     for (let seed = 1; seed <= 30; seed++) {
@@ -106,6 +110,25 @@ describe('the quest card (quests.md "The quest card")', () => {
     }
   });
 
+  it('D-0604: a hard quest has fewer fights than an easy one and a larger enemy budget, shared over its fights, the boss the larger share', () => {
+    const qs = boards(newGame({ seed: 2 }), 10).flat();
+    const fights = (q: Quest) => q.nodes.filter(n => n.kind === 'fight');
+    const easy = qs.find(q => q.difficulty === 'easy')!, hard = qs.find(q => q.difficulty === 'hard')!;
+    expect(fights(hard).length).toBeLessThan(fights(easy).length);
+    expect(fights(hard).length).toBeGreaterThanOrEqual(2); // the retreat between fights stays
+    expect(questFoeHp(hard)).toBeGreaterThan(questFoeHp(easy)); // the whole quest holds more foe (the card's level in: easy sits a level under, hard one over)
+    for (const q of [easy, hard]) { // the fights' shares sum to the budget; each fight's foe HP and damage scale with its share
+      const fs = fights(q);
+      expect(fs.reduce((a, n) => a + fightShare(q, n.kind === 'fight' && n.boss), 0)).toBeCloseTo(P.quest.enemyBudget[q.difficulty]!, 9);
+      expect(fightShare(q, true)).toBeCloseTo(P.quest.bossShare * fightShare(q, false), 9);
+    }
+    expect(fightShare(hard, false)).toBeGreaterThan(fightShare(easy, false));
+    const same = { ...hard, level: easy.level, size: easy.size, star: easy.star, mods: [], foeMult: 1, foeExtra: 0 }; // the same plain fight on each
+    const at = (q: Quest) => q.nodes.findIndex(n => n.kind === 'fight' && !n.boss);
+    const hp = (q: Quest) => makeFoes(q, at(q)).reduce((a, f) => a + f.hp, 0); // a normal fight's foe HP (its total, whatever the foe count)
+    expect(hp(same)).toBeGreaterThan(hp({ ...easy, mods: [], foeMult: 1, foeExtra: 0 }));
+  });
+
   it('battle mods set the foe count (Swarm 5, Single target 1, else 2–4)', () => {
     for (const b of boards(newGame({ seed: 2 }), 40)) for (const q of b) for (const n of q.nodes) if (n.kind === 'fight') {
       if (q.mods.includes('Swarm')) expect(n.foes).toBe(P.fight.swarmFoes);
@@ -132,7 +155,7 @@ describe('the value budget (quests.md "The value budget")', () => {
     expect(goods).toBeGreaterThan(0);
   });
 
-  it('5. at equal star a harder quest has a larger budget and a longer line', () => {
+  it('5. at equal star a harder quest has a larger budget and a larger enemy budget, never more fights (D-0604)', () => {
     for (const level of [1, 3, 9, 15, 20]) {
       const s = newGame({ seed: 9 });
       levelUp(s, level);
@@ -140,8 +163,11 @@ describe('the value budget (quests.md "The value budget")', () => {
       expect([e!.star, m!.star, h!.star]).toEqual([1, 1, 1]); // no War Room output above 1 yet
       expect(e!.budget).toBeLessThan(m!.budget);
       expect(m!.budget).toBeLessThan(h!.budget);
-      expect(e!.nodes.length).toBeLessThan(m!.nodes.length);
-      expect(m!.nodes.length).toBeLessThan(h!.nodes.length);
+      const fights = (q: Quest) => q.nodes.filter(n => n.kind === 'fight').length;
+      expect(fights(h!)).toBeLessThanOrEqual(fights(m!)); // D-0604: harder quests have fewer fights; their difficulty is the enemy budget
+      expect(fights(m!)).toBeLessThan(fights(e!));
+      expect(questFoeHp(e!)).toBeLessThan(questFoeHp(m!)); // the whole quest's foe HP, its card level in (D-0604)
+      expect(questFoeHp(m!)).toBeLessThan(questFoeHp(h!));
     }
   });
 });

@@ -255,9 +255,10 @@ export const P = {
   // ------------------------------------------------------------ Prestige and research (prestige.md, D-0292, D-0307; balance.md "Prestige")
   prestige: {
     perBuilding: 0,          // D-0363 (BT-001): the blanket per-building Prestige is removed (was 3, balance.md; E-0039 r1: was 2)
-    perUpgrade: 1,           // balance.md: each upgrade owned (each slot copy, room and cell) that holds a Prestige entry; D-0455 (Claude's reading): an unlimited Job's slot holds none, so it adds none (an endless buy never makes Prestige: "prestige is ultimately LIMITED"); D-0453's boosts are no tree node and add none either
+    // D-0606 (designer: "the blanket prestige rule should be removed"): no Prestige for an upgrade owned (was perUpgrade 1, balance.md)
     perRelicStar: 1,         // balance.md: each relic placed gives its star (1–5)
-    buildingPerTier: 13,     // balance.md: a staffed Prestige building holds 10 × its tier (E-0039 r1: was 8; Prestige was the main wall); BT-001 (E-0101): 13, with buildingPerW the offset for the removed blanket 3 a building (without it a seed sat at held = in use for 100 weeks, 91% Prestige-walled)
+    buildingPerTier: 14.5,   // D-0606 (E-0217): 13 -> 14.5 for the removed Prestige an upgrade owned: rungs by week 60 23, 23 -> 25, 30 and by 120 39 -> 37 (E-0207's healthy pace 29, 28 / 40), the first rung week 4 -> 3 (with buildingPerW 29 too, the first rung came in week 1)     // balance.md: a staffed Prestige building holds 10 × its tier (E-0039 r1: was 8; Prestige was the main wall); BT-001 (E-0101): 13, with buildingPerW the offset for the removed blanket 3 a building (without it a seed sat at held = in use for 100 weeks, 91% Prestige-walled)
+                             // balance.md: a staffed Prestige building holds 10 × its tier (E-0039 r1: was 8; Prestige was the main wall); BT-001 (E-0101): 13, with buildingPerW the offset for the removed blanket 3 a building (without it a seed sat at held = in use for 100 weeks, 91% Prestige-walled)
     buildingPerW: 26,        //   + 20 × Σ worker W (BT-001, E-0101: 26) × (1 + building mods) ÷ the Job's max slots (E-0039 r1: was 12)
     standingBase: 0.1,       // D-0500 (D-0490, D-0492): the Base WP a built Prestige building holds with nobody working: a tenth of the weakest worker's W (1), so it shows a figure and a sliver of Prestige at once and a worker still adds the real part (the balancer tunes it, BT-014); the Base-raising kinds (content.ts PRESTIGE_RAISES) grow it with each tier step
     buildingMax: 220,        // balance.md: a maxed, well-staffed Prestige building ≈ 220 (+ its bonus; E-0039 r1: was 160 before the per-W rise)
@@ -266,7 +267,7 @@ export const P = {
     // frequent rungs (gold, goods) and every `prize` rung one of the big prizes in `prizes` order (D-0426: "a 3-star+ ticket, a relic" at
     // known milestones; D-0366: captive tickets, no Material: materials stay a later chase, D-0443). Balancer-owned numbers.
     ladder: {
-      first: 30, linear: 11, quad: 0.5, afterFirst: 16, round: 1, firstStar: 3, // BT-001/BT-005 (E-0102; D-0478, E-0143: was 32): 30 is above a lone staffed Library (26 to 28 in weeks 1-4; 27 to 29 with D-0500's standing base) so the baseline never completes it; the Library plus two Prestige-holding buys (rooms, slot copies) reach it in weeks 2 to 4 (27 of 32 seeds; at 32 the second Prestige building, which waits on a Nature hand, set it at weeks 5-11); afterFirst puts rung 1 beyond that source's lump (about 30 to 45), so a building does not sweep the early rungs
+      first: 30, linear: 11, quad: 0.5, afterFirst: 16, round: 1, firstStar: 3, // BT-001/BT-005 (E-0102; D-0478, E-0143: was 32): 30 is above a lone staffed Library (26 to 28 in weeks 1-4; 27 to 29 with D-0500's standing base) so the baseline never completes it; the Library plus two Prestige-holding buys (rooms, slot copies) reach it in weeks 2 to 4 (27 of 32 seeds; at 32 the second Prestige building, which waits on a Nature hand, set it at weeks 5-11); D-0606 (E-0217): with no Prestige for an upgrade the Library's growing worker reaches it in weeks 2 to 3 (buildingPerTier 14.5); afterFirst puts rung 1 beyond that source's lump (about 30 to 45), so a building does not sweep the early rungs
       cycle: ['gold', 'goods', 'gold', 'prize'] as ('gold' | 'goods' | 'prize')[], // D-0426 item 4 (Claude's reading): three small rungs, then a prize (was gold, wood, captive, gold, wood, recruit)
       prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[], // D-0426 item 4, D-0443 (D-0366: no Material on the ladder): the n-th prize rung pays prizes[n % 3]; a captive pays a recruit while no pens stand (D-0428)
       prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's Material); +½★ each full round of the prizes, up to 4★
@@ -478,7 +479,9 @@ export const P = {
     // 2 from Lv 4, 3 from Lv 10, and squad 3 came with a third fighter at Lv 2–5; r3 had moved 6 / 12 to 4 / 10)
     squadSize: [[1, 1], [2, 2], [6, 3]] as [number, number][],
     dialogueFraction: 0.5, // D-0358: half rounded up, always final; hashed presentation selection
-    length: { easy: { fights: 2, checks: 1 }, medium: { fights: 3, checks: 2 }, hard: { fights: 4, checks: 2 } } as Record<string, { fights: number; checks: number }>, // quests.md sketch (D-0305); the boss is in the last fight
+    // D-0604 (designer: "harder quests should have LESS combat nodes"): fights 3 / 2 / 2, checks 1 / 2 / 1, the boss in the last fight (was
+    // 2 / 3 / 4 fights and 1 / 2 / 2 checks, the quests.md sketch, D-0305); every quest keeps two fights so the retreat between them stays
+    length: { easy: { fights: 3, checks: 1 }, medium: { fights: 2, checks: 2 }, hard: { fights: 2, checks: 1 } } as Record<string, { fights: number; checks: number }>,
     // D-0507 item 1, D-0520, D-0521: the world level (the board's level) = round(worldBase + worldPerRung × Prestige rungs paid), clamped
     // to [the board squad's fighting level − worldClampDown, + worldClampUp] and to 1..25 (E-0175: rungs grow about linearly while the
     // squad's level flattens after week 60; a level over the squad costs 50-90 points of played-out odds, one under costs only pay, so
@@ -489,17 +492,22 @@ export const P = {
     worldClampUp: 1,
     // quests.md: a card's level = the world level + this (D-0520, D-0521: one level a step; was −1 / +1 / +1 on the squad's fighting level, E-0039 r4, r6)
     levelOffset: { easy: -1, medium: 0, hard: 1 } as Record<string, number>,
-    // E-0039 r7: the foes' HP and damage × this by difficulty, a part level (a level is 1.2 on each; board.ts, the auto-player's
-    // board squad's estimate, weeks 20–120, 4 seeds: at + 1 medium read 98% and hard 92% at the median, at + 2 81% and 10%;
-    // medium 1.18 / hard 1.08: 92% and 70%, playtest 5's "top-squad hard at 60–80%")
-    // E-0043 r8b (cli curve, the played-out odds, form 0.3): medium 1.18 → 1.1, hard 1.08 → 1: at r7's numbers hard sat out of
-    // reach (< 10%) on 40–60% of boards and medium on 40%, for every squad size; now medium ~70%, hard ~50–60%, out of reach ~20–35%
-    difficultyThreat: { easy: 1, medium: 0.97, hard: 0.92 } as Record<string, number>, // D-0522 (E-0177 r3): medium 0.94 -> 0.97: on the world level the medium card sits a level under the old board's (world + 0 against squad + 1), so its foes take back a part level (taken odds spread 8 of 8 seeds, was 5 of 8 at 0.94) // BT-003 (E-0102): 1 / 1 / 0.95 left medium at 50-63% from week 26 and hard at 33-44% (verified on seeds 5-8); a threat step of 0.03 moves a card's shown odds by about 6 points; medium 0.97 -> 0.94 after seeds 5-8 read medium 48-57% in weeks 11-80 // BT-003 (E-0101): was 1 / 1.1 / 1; medium's 1.1 sat above hard's 1 though hard has two mods and four fights, so the ladder was flat
+    // D-0604 (designer: "the increased difficulty shouldnt come from the length but from higher enemy \"budget\""): the enemy budget,
+    // how much foe the WHOLE quest holds, in plain fights. A plain fight is the level table row's foeHp and foeDps × squad size (with
+    // the mods' modThreat, sizeThreat, foeHpScale and foeHitScale, as every fight), HP and damage together: a fight's share scales
+    // both. Each normal fight takes budget ÷ (normal fights + bossShare), the boss fight bossShare of that (fight/index.ts fightShare).
+    // Replaces difficultyThreat (easy 1, medium 0.97, hard 0.92 a fight, with 2 / 3 / 4 fights and the boss fight's HP × 1.4: about
+    // 2.4 / 3.3 / 4.0 plain fights of HP a quest). E-0217: fitted to the odds the game had (see there)
+    // at the card's own level (easy a level under the world, hard one over): about 2.25 / 2.4 / 3.0 at the world level, 1 / 1.07 / 1.33 of easy's
+    enemyBudget: { easy: 2.7, medium: 2.4, hard: 2.5 } as Record<string, number>,
+    bossShare: 1.2,          // D-0604: the boss fight's share of the budget against a normal fight's 1 (was P.fight.bossFightHp 1.4, HP only, the coordinator's ruling on E-0207 for a longer boss fight)
     // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
     // would send): squad 1 read easy 96 / medium 91 / hard 88%, squad 2 96 / 75 / 65, squad 3 88 / 59 / 54 (the founder alone out-fights the table)
     // E-0207 follow-up (D-0556): squad 1 1.4 -> 1: the founder now has one attack (was two abilities on two 4★ skills), so a solo fight ran
     // 1.4x long: week-1 solo quests reached the clock in 6 to 53% of fights by move (Guarded Strike 38-53%), at 1 in 2 to 29%
-    sizeThreat: [1, 1.12, 1] as number[],
+    // E-0217 (D-0604): squad 2 1.12 -> 1.06: with fewer, stronger fights a squad of two (weeks 5 to 30) cannot spread a fight's
+    // damage, so at 1.12 its shown medium / hard odds fell to 62 / 26% in weeks 1-20 (main 75 / 35%); at 1.06 73 / 35%
+    sizeThreat: [1, 1.06, 1] as number[],
     drops: { easy: 1, medium: 2, hard: 3 } as Record<string, number>, // balance.md
     goodsDropShare: 0.25,    // balance.md: a quarter of the drops are goods bundles
     goldDropShare: 0.3,      // D-0426 item 4 (Claude's reading: "quest drops are mostly gold and goods"): a plain drop slot pays its share as gold this often (it stays in the budget's gold), so Unknowns are 45% of the slots (were 75%)
@@ -605,10 +613,6 @@ export const P = {
     // 31-60 770 / 891 a week against main 694d104a's 546 / 453); at 3.0: hard 92%, medium 93%, normal 11.8 s, boss 18.9 s, bench
     // gold 641 (+17%) / 774 (+71%): nearer main, the 1 x 120 seed still rich (the two bench runs used)
     foeHpScale: 0.367, foeHitScale: 3,
-    // the coordinator's ruling on E-0207 (D-0556 item 8: a boss fight about 30 s): every foe's HP in a boss fight × this (the boss
-    // fight's totals otherwise equal a normal fight's, so it ran 20 to 25 s); its hits stay (the build ran richer than main). E-0207
-    // follow-up: auto-played boss fights 29.9 s mean (no Spirit 24.8, one Spirit 34.1), the 45 s boss clock reached by 2% without Spirit
-    bossFightHp: 1.4,
     attrHp: 0.01,            // D-0298 sketch: CON 1% HP a point from 10 (D-0556 item 5: STR's fight-wide damage and DEX's cooldown bonus are cut)
     // D-0556 item 1, D-0561 item 1: the class rows (the toy docs/mocks/combat-overhaul/core.js CLS): cooldown s, %/s of the merc's
     // base damage (the level table's mercDps), and the class rule's fields: tough (damage taken cut), sure (never dodged: Evasive

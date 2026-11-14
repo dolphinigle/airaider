@@ -7,6 +7,7 @@ import {
 } from '../src/engine/base';
 import { BUILDINGS, GOODS, JOBS, LEDGER, RELIC_TYPES, RESEARCH } from '../src/engine/data';
 import { restockMarket, sellables } from '../src/engine/roster';
+import { clone } from '../src/engine/util';
 import { applyEff, buildingMods, entryEffs } from '../src/engine/base/rules';
 import type { BaseCommand, GameEvent, GameState, Merc, Relic } from '../src/engine/types';
 
@@ -787,21 +788,26 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(s.base.prestige.sources.Library).toBeLessThanOrEqual(2 * main + 0.1);
     expect(s.base.prestige.sources.Library! - main).toBeLessThanOrEqual(P.prestige.bonusShare * P.prestige.buildingMax);
   });
-  it('P23, P25: every upgrade and every placed relic adds Prestige; moving a relic adds none by itself', () => {
-    // the upgrades' and relics' sources only: a Prestige building's share (the Library's standing base) moves with its own dimming (D-0500)
-    const s = rich(), raw = (x: GameState) => (x.base.prestige.sources.upgrades ?? 0) + (x.base.prestige.sources.relics ?? 0);
+  it('P23 (D-0606): buying an upgrade changes Prestige held by nothing; P25: every placed relic adds Prestige; moving a relic adds none by itself', () => {
+    // the relics' source only: a Prestige building's share (the Library's standing base) moves with its own dimming (D-0500)
+    const s = rich(), raw = (x: GameState) => x.base.prestige.sources.relics ?? 0;
     week(s);
-    const h0 = raw(s);
+    const h0 = raw(s), plain = clone(s);
     run(s, { t: 'buy', building: 'Farm', node: 't2' });
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
-    week(s);
-    expect(raw(s)).toBe(h0 + 2 * P.prestige.perUpgrade);
+    week(s); week(plain);
+    expect(s.base.prestige.sources.upgrades).toBeUndefined(); // D-0606: the blanket Prestige an upgrade is removed
+    // the week's Prestige with and without the two buys, the Library's own share left out (its standing base reads the base's weakest W, D-0500)
+    const rest = (x: GameState) => Object.entries(x.base.prestige.sources).reduce((a, [k, v]) => a + (k === 'Library' ? 0 : v), 0);
+    expect(rest(s)).toBe(rest(plain));
+    expect(Object.keys(s.base.prestige.sources).sort()).toEqual(Object.keys(plain.base.prestige.sources).sort());
+    expect(raw(s)).toBe(h0);
     run(s, { t: 'research', building: 'Relic slots' });
     s.roster.relics.push(relic('r1', 3));
     run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Farm' } });
     week(s);
     const h1 = raw(s);
-    expect(h1).toBe(h0 + 3 * P.prestige.perUpgrade + 3 * P.prestige.perRelicStar);
+    expect(h1).toBe(h0 + 3 * P.prestige.perRelicStar);
     run(s, { t: 'placeRelic', relic: 'r1', slot: { kind: 'building', building: 'Inn' } });
     expect(s.tally.place).toBe(1);
     week(s);

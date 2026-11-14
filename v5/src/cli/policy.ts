@@ -664,9 +664,30 @@ const essential = (s: GameState, e: { building: string }): boolean =>
  */
 function prestigeAct(s: GameState): Act | null {
   const es = s.base.prestige.entries, inUse = es.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0);
-  if (s.base.prestige.held >= inUse) return null;
-  const e = [...es].reverse().find(x => !x.disabled && !essential(s, x));
-  return e ? listed(s, { screen: 'research' }, { t: 'disable', entry: e.id }) : null;
+  if (s.base.prestige.held < inUse) {
+    const e = [...es].reverse().find(x => !x.disabled && !essential(s, x));
+    return e ? listed(s, { screen: 'research' }, { t: 'disable', entry: e.id }) : null;
+  }
+  // E-0217: the goal is the next Prestige building's research and only Prestige stops it: Disable the newest entries that are no
+  // need's and not essential until its cost is free, as a player would (the building earns it back many times over; they come back
+  // through `enable` once held allows). Main's seed 1 sat at 1 free of the Garden's 5 from week 10 to 56, its mercs Morale-walled
+  // (the Morale upgrades cost Prestige) and the Library's Prestige flat, with 6,000 gold banked
+  // with an entry switched off (by this or a dip), a Prestige building's research the free Prestige now covers comes first, before
+  // any re-enable spends it (the goal's ranking drops once the wall lifts, so without this the disable and enable looped)
+  if (es.some(e => e.disabled)) {
+    const r = candidates(s).find(c => c.kind === 'research' && category(c.building) === 'Prestige' && !c.short.length);
+    const a = r && listed(s, { screen: 'research' }, { t: 'research', building: r.building });
+    if (a) return a;
+  }
+  // the goal starts it; once an entry is off, any such research carries it on (a part-freed wall can drop the goal's rank, and a
+  // re-enable then took the Prestige back: seed 1 looped at week 40)
+  const walled = (c: Candidate | null | undefined): c is Candidate => !!c && c.kind === 'research' && category(c.building) === 'Prestige' && c.short.join() === 'Prestige';
+  const g0 = wantedGoal(s), g = walled(g0) ? g0 : es.some(e => e.disabled) ? candidates(s).find(walled) : null;
+  const gap = g ? g.prestige - (s.base.prestige.held - inUse) : 0;
+  if (!g || gap <= 0) return null;
+  const pool = [...es].reverse().filter(x => !x.disabled && x.cost > 0 && !essential(s, x) && !NEED_OF[x.building]);
+  if (pool.reduce((a, x) => a + x.cost, 0) < gap) return null;
+  return listed(s, { screen: 'research' }, { t: 'disable', entry: pool[0]!.id });
 }
 
 /** Reveal every Unknown; hire recruits into free rooms (buying a room, or replacing the weakest merc, for a better one); keep captives (a captive ticket's Strangers, D-0428) into free pens; with the pens full, sell the weakest captive no buyer wants for a better one, else sell the Stranger. */

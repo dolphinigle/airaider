@@ -3,7 +3,7 @@
 // and injuries with the quest run, Power and the estimate. Every merc and fight is built explicitly (no auto-played weeks).
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
-import { estimateFight, estimateQuest, fightMerc, makeFoes, matchups, power, rulesOf, runFight, traitWants } from '../src/engine/fight';
+import { estimateFight, estimateQuest, fightMerc, fightShare, makeFoes, matchups, power, rulesOf, runFight, traitWants } from '../src/engine/fight';
 import { maxHp, newMerc, rollBattleSkill } from '../src/engine/roster';
 import { FAMILY_TYPES, MOVES, classMoves, type BattleSkill, type DamageType } from '../src/engine/data';
 import { seedRng } from '../src/engine/rng';
@@ -427,8 +427,9 @@ describe('combat.md: foes and battle mods', () => {
     const row = P.fight.table[7]!, g = 2 * P.quest.starFoeFactor * P.quest.sizeThreat[1]!;
     const plain = makeFoes(q, 0);
     expect(new Set(plain.map(f => `${f.hp}/${f.hit}/${f.timer}`)).size).toBe(1);
-    expect(plain.reduce((a, f) => a + f.hp, 0)).toBeCloseTo(row.foeHp * g * P.fight.foeHpScale, -1);
-    expect(plain[0]!.hit / plain[0]!.timer * 4).toBeCloseTo(row.foeDps * g * P.fight.foeHitScale, 0);
+    const share = fightShare(q, false); // D-0604: the fight's share of the quest's enemy budget
+    expect(plain.reduce((a, f) => a + f.hp, 0)).toBeCloseTo(row.foeHp * g * share * P.fight.foeHpScale, -1);
+    expect(plain[0]!.hit / plain[0]!.timer * 4).toBeCloseTo(row.foeDps * g * share * P.fight.foeHitScale, 0);
     const bossFight = makeFoes(q, 1), boss = bossFight.find(f => f.boss)!, normal = bossFight.find(f => !f.boss)!;
     expect(bossFight.filter(f => f.boss).length).toBe(1);
     expect(boss.hp).toBeGreaterThan(normal.hp);

@@ -31,7 +31,7 @@ D-0426 item 4: "The Prestige ladder (D-0366/D-0367, D-0422) is where the big pri
 
 - **One system with Morale:** a Prestige building earns from the same four kinds of source as a need building: built things (tiers and upgrades), services (Jobs), relics (its one relic slot), and goods consumed (toggles) (D-0300).
 - **Prestige leans on people and relics; consumption is light** (Morale is the consumption-heavy one) (D-0300).
-- **Many small sources, so Prestige rises every few weeks:** every upgrade owned (rooms included) and every relic placed adds a little, anywhere in the base (D-0292, D-0308).
+- **No Prestige for owning an upgrade** (D-0606, the designer: "the blanket prestige rule should be removed"; was 1 for every upgrade owned, rooms included, D-0292, D-0308, as D-0363 removed the one for every building). Every relic placed adds a little, anywhere in the base (D-0292, D-0308); an upgrade adds Prestige only through what it does to a Prestige building's output.
 - **The bulk comes from the eight Prestige buildings.** Each runs on the building card: output = Σ workers [W(skill) × (1 + worker mods)] × (1 + building mods), W read at the skill's effective level, its attribute counted; tiers, active toggles and the relic are building mods (D-0302, D-0303, D-0325). Its output counts as Prestige.
 - **A Prestige building with its Job unstaffed gives only a sliver of Prestige: its standing base value's work share** (about 1.3 for the Library, D-0490, D-0500; D-0300 and D-0303 said none). The per-tier part and the unique bonus need a worker. A merc away on a quest leaves its slot idle that week (D-0320).
 - **Every Prestige building gives the same total when maxed;** they differ in how they get there (D-0300).
@@ -98,7 +98,7 @@ Click Prestige in the top bar during planning, or open Prestige from Base. The m
 - **Tier nodes chain** tier 2 → tier 3 → tier 4; each opens that tier's nodes (D-0303, D-0307).
 - **Repeatable nodes:** a Job-slot node (and a Dormitory room) is bought again and again up to its max, and shows its count (D-0307).
 - **A node shows the cost of the next copy only,** never a running total (D-0307).
-- **Prestige per node** keeps the mock's shape: tier steps and other nodes by tier, a Job slot +1 per copy already bought (D-0307). An unlimited Job's slot costs no Prestige, only goods and gold, holds no entry and never dims (D-0455, built; reading: it adds no "each upgrade owned" Prestige either, since only entries count). The numbers: [balance.md](balance.md) "Prestige cost".
+- **Prestige per node** keeps the mock's shape: tier steps and other nodes by tier, a Job slot +1 per copy already bought (D-0307). An unlimited Job's slot costs no Prestige, only goods and gold, holds no entry and never dims (D-0455, built). The numbers: [balance.md](balance.md) "Prestige cost".
 
 ## Spending, shortfall and Disable
 
@@ -147,7 +147,7 @@ The section below describes the first Research mock (D-0307), whose tree data th
 ## Open details
 
 - **When Prestige is counted:** at End week, after home work, held is recomputed from what ran that week (Jobs staffed, toggles run, relics placed); efficiencies are set from it for the next week. Buys during the week check free Prestige against the last held value. The Research screen and End week show next week's projected held and the entries it would dim (Claude's reading of D-0292, D-0300, D-0308). A shortfall dims the week it is counted: if the week's staffing (that projection) holds more, its dims lift before home work, so a worker back from one quest does not dim a second week; held itself is still the recount's (Claude's reading, E-0039 round 5).
-- **Small sources:** per upgrade owned (each repeat copy and each room counts) and per relic placed (its star); numbers in [balance.md](balance.md) "Prestige". The starting base alone covers the Mess Hall research and the first Prestige research (Claude's reading of D-0292, D-0308).
+- **Small sources:** per relic placed (its star; D-0606: no longer per upgrade owned); numbers in [balance.md](balance.md) "Prestige". The starting base alone covers the Mess Hall research and the first Prestige research (Claude's reading of D-0292, D-0308).
 - **A Prestige building's size:** a staffed building holds a part per tier plus a part per work point ÷ its Job's max slots, so every maxed building lands on the same total (about 220 plus its bonus: [balance.md](balance.md) "Prestige"). The bonus needs the Job staffed and scales with the building's efficiency (Claude's reading of D-0300, D-0302). Unstaffed, only the work part counts, from the standing base (D-0500); each building's card says whether its upgrades raise Base WP or Effectiveness (D-0501).
 - **Efficiency on a building:** an entry's efficiency scales what that entry unlocked (D-0292). A building runs at its research entry's efficiency, which multiplies all its output (goods, Prestige, service, quality). An upgrade's efficiency scales its own node and the nodes after it: its mod (effectiveness, tier step, toggle), its need item's points and its tier's Prestige part; at 0% the upgrade and everything after it go dark, as Disable does (D-0307), and the building's older unlocks run on. So a shortfall dims the newest unlocks, never a whole building through one cheap upgrade (Claude's reading of D-0292, D-0307; 42 short once switched off the Mess Hall, Infirmary and Laundry through their last tier steps and took every merc's Morale to about 0).
 - **Enable order:** a re-enabled entry moves to the end of the in-use list as the newest, so enabling never dims older entries (Claude's reading of D-0307).
@@ -191,7 +191,7 @@ None.
 20. A toggle the week's stock can't cover does not run and adds no Prestige that week (D-0308).
 21. Each Prestige building's unique bonus is soft-capped near 20% of its maximum and is never its largest source (D-0300).
 22. The Salon and the Zoo have no unique bonus (D-0300).
-23. Every upgrade owned that holds Prestige (rooms included; not an unlimited Job's slot, D-0455, nor an output boost, D-0453) and every relic placed adds a little Prestige (D-0292, D-0308).
+23. Buying an upgrade changes Prestige held by nothing unless it changes a Prestige building's output (D-0606); every relic placed adds a little Prestige (D-0292, D-0308).
 24. Before a relic move, the game lists which entries would lose efficiency (D-0292).
 25. Moving a relic gives no Prestige by itself (D-0292).
 26. The Research screen plays fully as text: list sections, research, build, buy any built building's node, buy output boosts, open a building card, disable, enable (D-0320, D-0453).

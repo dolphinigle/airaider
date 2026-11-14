@@ -68,7 +68,7 @@ export interface PrestigeState {
   held: number;            // the level the base holds, recomputed at End week (D-0292, D-0300); buys check free = held − in use
   entries: PrestigeEntry[];
   sourceDetails?: Record<string, PrestigeDetail[]>; // D-0354: itemized snapshot from the same recount; optional on old saves
-  sources: Record<string, number>; // last count by source ('buildings', 'upgrades', 'relics', 'Library' …), for the bar's tooltip
+  sources: Record<string, number>; // last count by source ('relics', 'Library' …; D-0606: no 'upgrades'), for the bar's tooltip
   rungs?: number;          // D-0367: ladder rungs paid so far (engine/base/ladder.ts); absent on an older save, counted from held then
 }
 
