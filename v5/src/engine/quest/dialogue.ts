@@ -43,18 +43,18 @@ const same = (a: NodeFacts | undefined, b: NodeFacts | undefined): boolean => !!
  * is about, 'mate' a living squadmate (to them, {n} their first name), 'any' a living merc. Flavor only (D-0467).
  */
 const AFTER: Record<string, { by: 'self' | 'mate' | 'any'; lines: readonly string[] }> = {
-  fell: { by: 'mate', lines: ['{n}! No...', 'We lost {n}.', "{n} isn't getting up.", 'Rest now, {n}.', 'Not {n}. Not like this.'] },
-  down: { by: 'mate', lines: ['{n}! Stay with me!', 'Get up, {n}!', 'Easy, {n}. I have you.', "{n}'s down! Cover them!", 'Breathe, {n}. Just breathe.'] },
-  hurt: { by: 'self', lines: ['That one went deep.', 'Ow. That will scar.', 'I can still walk. Barely.', 'Just a scratch. Mostly.', 'Somebody hold this shut.'] },
-  killer: { by: 'self', lines: ['And stay down!', "That's the one we came for.", 'Down it goes.', "Done. It's dead.", "That's for the job."] },
-  close: { by: 'self', lines: ['Too close. Far too close.', 'Still breathing. Somehow.', 'That nearly had me.', 'I need a minute.', 'I saw my grave just then.'] },
-  top: { by: 'mate', lines: ['{n}, save some for us!', 'Remind me never to anger {n}.', '{n} did half the work there.', 'Nice work, {n}.', 'Where did you learn that, {n}?'] },
-  flawless: { by: 'any', lines: ['Not a scratch on us.', 'Clean work, that.', 'Easy. Too easy.', 'Was that all of them?', 'Barely broke a sweat.'] },
+  fell: { by: 'mate', lines: ['{n}! No...', 'We lost {n}.', "{n} isn't getting up.", "No, no. {n}'s gone.", "{n}'s not breathing."] },
+  down: { by: 'mate', lines: ['{n}! Stay with me!', 'Get up, {n}!', "Easy, {n}. I've got you.", "{n}'s down! Cover them!", 'Breathe, {n}. Just breathe.'] },
+  hurt: { by: 'self', lines: ['That one went deep.', "Ow. That'll scar.", "I'm hurt. I can still walk.", 'That really hurts.', 'Somebody hold this shut.'] },
+  killer: { by: 'self', lines: ["Got it! It's over.", "That's the one we came for.", 'Down it goes.', "Done. It's dead.", 'Is it dead? Good.'] },
+  close: { by: 'self', lines: ['That was too close.', 'I nearly died there.', 'That nearly had me.', 'I need a minute.', 'My hands are shaking.'] },
+  top: { by: 'mate', lines: ['{n}, save some for us!', '{n}, you took most of them!', '{n} did half the work there.', 'Nice work, {n}.', 'Where did you learn that, {n}?'] },
+  flawless: { by: 'any', lines: ['Not a scratch on us.', 'Nobody hurt? Good.', 'That was easy.', 'Was that all of them?', 'Barely broke a sweat.'] },
   slow: { by: 'any', lines: ['That took forever.', 'My arms are dead.', 'They just kept coming.', 'Finally. That dragged on.', "Long fight. I'm spent."] },
   win: { by: 'any', lines: ['Still standing. Good.', "That's that.", 'On we go.', 'Not bad at all.', 'Keep moving.'] },
   cut: { by: 'any', lines: ['Get back!', 'Fall back, now!', 'Out! Everyone out!', 'Pull back!', 'Run!'] },
   pass: { by: 'self', lines: ['That should do it.', 'There we go.', 'Easy enough.', 'Done. Move on.', 'Told you I could.'] },
-  fail: { by: 'self', lines: ["That didn't work.", 'Well, that went badly.', 'Not my finest moment.', "Don't look at me like that.", 'Blast it all.'] },
+  fail: { by: 'self', lines: ["That didn't work.", 'Well, that went badly.', 'Sorry. I messed that up.', "Don't look at me like that.", 'Blast it all.'] },
   ends: { by: 'self', lines: ["That's as far as we go.", 'No way through. We turn back.', "I'm sorry. That's the end of it.", "It's no use. We're done.", 'That ends it, then.'] },
 };
 /** One or two stock bubbles for a node's facts (a fact's merc gone, or no squadmate to say it, passes it to the next). */
@@ -89,9 +89,9 @@ export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
 /** D-0599: the Reward screen's stock lines by how the run really ended, hashed per run and merc. */
 const END: Record<'win' | 'costly' | 'fail' | 'retreat', readonly string[]> = {
   win: ['We earned this one.', 'Good work, all of you.', 'That went well.', 'I could use a drink.', 'Easy money.', 'Home, then.'],
-  costly: ['We won. It cost us.', 'Get the healer ready.', 'Worth it? Ask me tomorrow.', 'Paid in blood, that one.', 'Slowly home, then.'],
-  fail: ['We were not ready.', 'That could have gone better.', 'Next time.', 'I need a rest.', 'We live to try again.'],
-  retreat: ['At least we got out.', 'Better alive than paid.', 'We pull back. This time.', 'Not today, then.', 'Live to fight another day.'],
+  costly: ['We won. It cost us.', 'Get the healer ready.', 'That cost us too much.', 'We won, but it hurt.', 'I just want to go home.'],
+  fail: ["We weren't ready.", 'That could have gone better.', 'Next time.', 'I need a rest.', 'We messed that one up.'],
+  retreat: ['At least we got out.', 'That was the right call.', 'We had to get out of there.', 'Not today, then.', "I'm just glad we're alive."],
 };
 /** the stock comment for a merc (a line in `used` passes to the table's next, so a squad never says the same twice) */
 function stockEnd(s: GameState, run: Run, unit: string, used: Set<string>): string {
@@ -119,27 +119,27 @@ export function rewardComment(s: GameState, run: Run, unit: string): string | nu
  * 2026-11-14: "it should comment on more"), keyed by the note a speaker speaks of; flavor only (D-0467): the facts are on its face.
  */
 const REPORT_LINES: Record<NoteKind, readonly string[]> = {
-  death: ['We lost a good one.', 'I keep looking for them.', 'Drink one for the fallen.', 'It should have been me.', 'Say their name tonight.'],
-  left: ['One less bed to fill.', 'They just walked out.', 'Can you blame them?', 'Who is next, then?', 'Gone without a word.'],
-  leveled: ['I feel sharper already.', 'Moved up at last.', 'I have learned a thing or two.', 'Ready for more.', 'Watch what I can do now.'],
-  held: ['I have more in me. Not today.', 'My heart is not in it.', 'Give me a reason to try harder.', 'I know I can do better.', 'Cheer me up first.'],
-  hurt: ['It only hurts when I breathe.', 'Stitch me up, please.', 'That one will leave a scar.', 'Not my best week.', 'Someone get me a bandage.'],
-  rung: ['People speak our name now.', 'The company is moving up.', 'Folk tip their hats at us.', 'We are somebody now.', 'Word of us is spreading.'],
+  death: ['We lost a good one.', 'I keep looking for them.', "I can't believe they're gone.", 'I miss them already.', "I don't want to talk about it."],
+  left: ["They didn't even say goodbye.", 'They just walked out.', 'Can you blame them?', "Well, they're gone.", 'Gone without a word.'],
+  leveled: ['I feel sharper already.', 'Moved up at last.', "I've learned a thing or two.", 'Ready for more.', 'Watch what I can do now.'],
+  held: ["I just don't feel like it.", "My heart's not in it.", 'Give me a reason to try harder.', 'I know I can do better.', 'Cheer me up first.'],
+  hurt: ['My ribs are killing me.', 'Stitch me up, please.', "That'll leave a scar.", 'Not my best week.', 'Someone get me a bandage.'],
+  rung: ['People in town know us now.', 'The company is moving up.', 'Folk tip their hats at us.', "We're somebody now.", 'Word of us is spreading.'],
   ticket: ['Look what we brought back!', 'Found something worth keeping.', 'Open it, boss!', 'Not a bad haul.', 'Lucky find, that one.'],
-  rich: ['Now that is a payday.', 'Heavy purse this week.', 'Drinks are on the quest.', 'We should do that again.', 'The coin was good this time.'],
-  skill: ['Getting good at this.', 'My hands know the work now.', 'Practice pays off.', 'Did you see that?', 'One step better.'], // D-0543
+  rich: ["Now that's a payday.", 'Heavy purse this week.', "Good haul. I'm buying.", 'We should do that again.', 'The coin was good this time.'],
+  skill: ['Getting good at this.', "I'm getting faster at this.", "I'm finally getting it.", 'Did you see that?', 'I did better this week.'], // D-0543
   win: ['We earned this one.', 'Good work, all of you.', 'That went well.', 'I could use a drink.', 'Easy money.', 'Home, then.'],
-  loss: ['We live to try again.', 'Next time.', 'That could have gone better.', 'At least we got out.', 'I need a rest.', 'We were not ready.'],
+  loss: ['We messed that one up.', 'Next time.', 'That could have gone better.', 'At least we got out.', 'I need a rest.', "We weren't ready."],
   newcomer: ['Still finding my way around.', 'Nice place you have.', 'Where do I sleep again?', 'Everyone seems friendly enough.', 'So many new faces.'],
   built: ['Look at the new place!', 'Smells of fresh timber.', 'The base keeps growing.', 'Good work on the building.', 'More room for all of us.'],
-  hungry: ['When do we eat?', 'My belly is empty.', 'We are short of the basics.', 'Water, anyone?', 'A little comfort would be nice.'],
-  sank: ['I feel low today.', 'Everything feels heavy.', 'Leave me be today.', 'I miss better days.', 'Something has to change.'],
-  cheered: ['Good week, all round.', 'I feel like singing.', 'Life is not so bad.', 'Spirits are high!', 'I could get used to this.'],
-  lesson: ['I learned something today.', 'My teacher is hard on me.', 'Practice, practice.', 'It is starting to make sense.', 'Again tomorrow.'],
-  loan: ['Strange work for strangers.', 'Their coin spends the same.', 'Glad to be back.', 'They worked me hard out there.', 'Good to see home.'],
-  patient: ['The bed is soft at least.', 'I am healing.', 'Let me sleep.', 'Better every day.', 'The healer has cold hands.'],
-  idle: ['Nothing to do again.', 'I counted the ceiling beams.', 'Give me a job.', 'A quiet week.', 'I am getting bored.'],
-  work: ['Honest work.', 'My back aches.', 'Another week, another pile.', 'The work got done.', 'Good tools make good work.'],
+  hungry: ['When do we eat?', "I'm starving.", "We're running low on everything.", 'Water, anyone?', 'A little comfort would be nice.'],
+  sank: ['I feel low today.', 'Everything feels heavy.', 'Leave me be today.', "I don't feel like talking.", 'Something has to change.'],
+  cheered: ['Good week, all round.', 'I feel like singing.', "Life's not so bad.", 'Spirits are high!', 'I could get used to this.'],
+  lesson: ['I learned something today.', 'My teacher is hard on me.', 'Practice, practice.', "It's starting to make sense.", 'Again tomorrow.'],
+  loan: ['Weird, working for strangers.', 'They paid all right.', 'Glad to be back.', 'They worked me hard out there.', 'Good to see home.'],
+  patient: ['The bed is soft at least.', "I'm healing.", 'Let me sleep.', 'Better every day.', 'The healer has cold hands.'],
+  idle: ['Nothing to do again.', 'I counted the ceiling beams.', 'Give me a job.', 'A quiet week.', "I'm getting bored."],
+  work: ['Honest work.', 'My back aches.', 'So much to do this week.', 'The work got done.', 'My hands are sore.'],
 };
 const reportKey = (seed: number, week: number, unit: string): string => `${seed}:${week}:${unit}:report`;
 /** D-0540: a unit's stock line for a note (hashed per seed, week and unit, so a reload shows the same); a line in `used` is passed
@@ -181,8 +181,8 @@ type Telling = typeof TELLING[number];
 /** D-0610 (designer: "like the one liners from gacha games ... "Name's Erik. Hear ya looking for someone good with plants?""): the stock
  *  greeting is the unit's name in its voice, then a hook for what it is best at. The name openers, by voice ({n} the first name). */
 const OPENER = {
-  brash: ["Name's {n}.", '{n}. Remember it.'], warm: ["Hi! I'm {n}.", 'Call me {n}!'], timid: ["Um, I'm {n}.", "I'm {n}, if that's all right."],
-  dry: ['{n}. That\'s me.', 'I am {n}.'],
+  brash: ["Name's {n}.", "Yeah, I'm {n}."], warm: ["Hi! I'm {n}.", 'Call me {n}!'], timid: ["Um, I'm {n}.", "I'm {n}, if that's all right."],
+  dry: ['{n}. That\'s me.', "I'm {n}."],
 } as const;
 const VOICE: Partial<Record<Telling, keyof typeof OPENER>> = {
   Proud: 'brash', Cruel: 'brash', Wrathful: 'brash', Reckless: 'brash', Stubborn: 'brash', Brave: 'brash', Zealous: 'brash',
@@ -191,38 +191,38 @@ const VOICE: Partial<Record<Telling, keyof typeof OPENER>> = {
 };
 /** D-0610: what a unit offers, by its best skill (a fighter's combat skill first), in plain words. */
 const HOOK: Record<SkillName, readonly string[]> = {
-  Melee: ['Need someone up front? I hit hard.', 'Point me at the enemy. I like it up close.'],
-  Ranged: ['Need a sharp eye? I hit what I aim at.', 'I shoot from far off, and I rarely miss.'],
-  Magic: ['I throw spells. Stand back when I do.', 'Need a spell in a fight? I have plenty.'],
-  Spirit: ['The spirits answer me. I heal and I smite.', 'I call on old powers to mend and to strike.'],
+  Melee: ['Need someone up front? I hit hard.', "I fight up close. I'm pretty good at it."],
+  Ranged: ["I'm a good shot.", 'I stay at the back and shoot.'],
+  Magic: ['I know some battle magic.', 'Need a spell in a fight? I have plenty.'],
+  Spirit: ['I can heal people, a little.', "Spirits help me in a fight. It's hard to explain."],
   Nature: ['Hear you need someone good with plants?', 'I can grow just about anything.'],
-  Athletics: ['Need something climbed or someone chased? That is me.', 'I run fast and climb faster.'],
-  Mining: ['Got rock that needs breaking? I dig.', 'Give me a pick and a wall of stone.'],
-  Cooking: ['Hungry? I cook a fine stew.', 'I keep bellies full. That is my trade.'],
-  Crafting: ['Anything broken? I can fix it.', 'I make and mend. Hand me the tools.'],
-  Tailoring: ['Torn cloaks? I sew a fine seam.', 'I can stitch you something worth wearing.'],
-  Survival: ['Lost in the wild? I know the way.', 'I track, I hunt, I live off the land.'],
-  Artistry: ['Need a song or a show? I am your act.', 'I paint, I sing, I put on a show.'],
+  Athletics: ["I'm fast, and I can climb.", "I'm good at climbing things."],
+  Mining: ['Got rock that needs breaking? I dig.', "I'm good with a pick."],
+  Cooking: ['Hungry? I cook a fine stew.', 'I can cook for a crowd.'],
+  Crafting: ['Anything broken? I can fix it.', "I'm handy. I can fix most things."],
+  Tailoring: ['I sew. Clothes, tents, whatever.', 'I can stitch you something worth wearing.'],
+  Survival: ['Lost in the wild? I know the way.', 'I can find food out in the wild.'],
+  Artistry: ['I sing a bit. People seem to like it.', 'I paint. And I play a little music.'],
   Negotiation: ['Want a better price? Let me do the talking.', 'I can talk any merchant down.'],
-  Leadership: ['Need someone to keep the others in line? I lead.', 'People follow me. I make them better.'],
-  Intimidation: ['Need someone scared? One look from me does it.', 'People do what I say. They have to.'],
-  Lore: ['Old runes and riddles? I read them all.', 'I know old books and older secrets.'],
-  Smithing: ['Need steel worked? Give me a forge.', 'I make blades that hold an edge.'],
-  Roguery: ['Locked doors? Not for long.', 'Locks, traps, pockets. I open them all.'],
-  'Animal Handling': ['Beasts listen to me. Even the mean ones.', 'I can calm any animal you have.'],
-  Doctor: ['Hurt? I patch people up.', 'I tend wounds and sickness. You will need me.'],
-  Alchemy: ['Potions and poisons? I brew both.', 'I mix brews that heal, and some that do not.'],
+  Leadership: ["I'm good at keeping people organized.", 'People tend to listen to me.'],
+  Intimidation: ['People get nervous around me.', "I'm good at scaring people off."],
+  Lore: ['I can read old writing.', 'I know a lot about old ruins.'],
+  Smithing: ['I can work a forge.', 'I make blades that hold an edge.'],
+  Roguery: ["I'm good with locks.", 'I can get past most locks and traps.'],
+  'Animal Handling': ["I'm good with animals.", 'I can calm any animal you have.'],
+  Doctor: ['Hurt? I patch people up.', 'I can stitch wounds and treat fevers.'],
+  Alchemy: ['I make potions.', 'I can make medicine, and poisons.'],
 };
 /** D-0598: the card's line, what the unit says to the leader who has come to look in on it, by its most telling trait. */
 const CARD: Record<Telling | 'plain', readonly string[]> = {
   Lustful: ['Hey cutie, checking up on me?', "Back again? I don't mind."],
   Proud: ['Hmph. Took you long enough.', 'Come to admire my work?'],
-  Cruel: ['Got someone for me to hurt?', "What is it, boss? I'm busy."],
-  Greedy: ['Is that a pay rise I smell?', 'Boss! Got coin for me?'],
+  Cruel: ['Make it quick, boss.', "What is it, boss? I'm busy."],
+  Greedy: ['Is it payday yet?', 'Boss! Got coin for me?'],
   Wrathful: ['What now? Make it quick.', "Who's bothering you? I'll handle it."],
   Craven: ['Is something wrong? Am I in trouble?', 'Oh! You scared me, boss.'],
-  Zealous: ['The gods watch over us, leader.', 'Ready to serve the cause.'],
-  Cynical: ['Let me guess. More work.', 'Checking we are all still alive?'],
+  Zealous: ['I was just praying, leader.', 'Ready when you are, leader.'],
+  Cynical: ['Let me guess. More work.', "Checking we're all still alive?"],
   Deceitful: ["Me? I wasn't doing anything.", 'Boss! Just the person I wanted.'],
   Reckless: ["Tell me we're heading out!", 'Got something dangerous for me?'],
   Lazy: ['Is it time to eat yet?', 'Five more minutes, boss.'],
@@ -231,14 +231,14 @@ const CARD: Record<Telling | 'plain', readonly string[]> = {
   Kind: ['You look tired. Did you eat?', 'Good to see you, leader.'],
   Brave: ["Send me out. I'm ready.", "Whatever it is, I'll handle it."],
   Stubborn: ["I'm doing it my way, boss.", "Don't bother. My mind's made up."],
-  Fickle: ["Oh, it's you! What's new?", "I've changed my mind again, boss."],
+  Fickle: ["Oh, it's you! What's new?", 'Hey! Wait, what was I doing?'],
   Humble: ['Am I doing all right, leader?', 'Thank you for checking on me.'],
-  Honest: ['All fine here, truly.', "I'll tell you straight: all's well."],
-  Chaste: ['Knock first next time, please.', 'Everything is in order, leader.'],
+  Honest: ['All fine here, truly.', "Honestly? I'm a bit tired."],
+  Chaste: ['Knock first next time, please.', "Everything's in order, leader."],
   Diligent: ['Almost done here, boss.', 'Got another job for me?'],
-  Patient: ["Take your time. I'm fine.", 'All in good time, leader.'],
+  Patient: ["Take your time. I'm fine.", "No hurry. I'll be here."],
   Calm: ['All quiet here, boss.', 'No trouble on my end.'],
-  Temperate: ['Just enough is plenty, boss.', "All's well. I need nothing more."],
+  Temperate: ["I'm fine. Don't need anything.", 'All good here, boss.'],
   plain: ['Boss. Need something?', 'Everything all right, leader?', 'Here and ready, boss.'],
 };
 

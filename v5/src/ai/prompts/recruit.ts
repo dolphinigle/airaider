@@ -65,7 +65,7 @@ export function recruitPrompt(r: RecruitReq, skip?: string): AiPrompt {
     'persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.',
     'speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".',
     r.captive
-      ? `speechExamples: two plain everyday remarks in their tone, three to eight words each, no numbers, as "Fine. I will go." or "Oh, lovely, soup again!"${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`
+      ? `speechExamples: two plain everyday remarks in their tone, three to eight words each, no numbers, as "Fine. I'll go." or "Oh, lovely, soup again!"${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`
       : `speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`,
     // D-0620, D-0622: the first words a real person says to a stranger, the name dealt (D-0614). D-0613: a captive has no greeting
     ...(r.captive ? [] : [

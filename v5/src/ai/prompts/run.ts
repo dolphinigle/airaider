@@ -55,8 +55,8 @@ function afterPrompt(r: RunReq): AiPrompt {
     VOICE,
     'reward, for each merc: end: what they say on the way home about how it ended, as the End line says. retreat: what they say instead if the squad pulls out early.',
     ['Examples from another quest:',
-      ...(solo ? [] : ['n1 (fight with bandits): won; Isolde went down (injury: cracked rib); Lior dealt the most damage. Lior: Isolde! Stay down, I have this. / Isolde: Just a rib. I am fine.']),
+      ...(solo ? [] : ["n1 (fight with bandits): won; Isolde went down (injury: cracked rib); Lior dealt the most damage. Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine."]),
       'n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. Umber: Blasted lock. Sorry.',
-      'reward: Lior end: Next round is on me, Isolde. / Lior retreat: We were not ready.'].join('\n'),
+      "reward: Lior end: Next round is on me, Isolde. / Lior retreat: We weren't ready."].join('\n'),
   ].join('\n\n'), user: [...header(r), ...a.facts, a.end].join('\n'), schema: obj(props) };
 }
