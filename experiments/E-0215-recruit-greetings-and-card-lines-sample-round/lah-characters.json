@@ -1,0 +1,1833 @@
+{
+ "game": "Live A Hero",
+ "characters": [
+  {
+   "name": "Akashi",
+   "jp": "アカシ",
+   "role": "both",
+   "archetype": "knight in sour armor",
+   "second": "tsundere",
+   "why": "Akashi Tamamura, the protagonist's childhood friend: a cocky, off-hand college baseball player who says heroics are not his thing yet has a strong sense of justice, gets embarrassed praising his friend, and chokes under pressure.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A2%E3%82%AB%E3%82%B7"
+  },
+  {
+   "name": "Aster",
+   "jp": "アスター",
+   "role": "both",
+   "archetype": "obsessive",
+   "second": "strict disciplinarian",
+   "why": "A huge red-skinned alien who calls his job \"Santa\", awkward with people, trains himself and others harshly (voice: \"Run.\") and clings to his Santa dream through constant self-denial.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A2%E3%82%B9%E3%82%BF%E3%83%BC"
+  },
+  {
+   "name": "Andrew",
+   "jp": "アンドリュー",
+   "role": "both",
+   "archetype": "innocent sweetheart",
+   "second": null,
+   "why": "An android truck driver built for espionage who loves and envies organic life; the profile calls him childlike and pure, and he asks to learn the job alongside the player.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AA%E3%83%A5%E3%83%BC"
+  },
+  {
+   "name": "Wolfman",
+   "jp": "ウルフマン",
+   "role": "both",
+   "archetype": "boisterous bruiser",
+   "second": null,
+   "why": "A generic wolf-alien temp hero: rough-talking, invites you for drinks at a dingy bar, works to pay for his cats' food and gets flustered when touched.",
+   "basis": "voice lines or story",
+   "confidence": "low",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A6%E3%83%AB%E3%83%95%E3%83%9E%E3%83%B3"
+  },
+  {
+   "name": "Ganran",
+   "jp": "ガンラン",
+   "role": "both",
+   "archetype": "strict perfectionist",
+   "second": "boisterous bruiser",
+   "why": "A dwarf master smith with a craftsman's temperament who treats every client equally, loves endurance contests, laughs \"Gahaha\" and keeps reforging a replica he is never satisfied with.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AC%E3%83%B3%E3%83%A9%E3%83%B3"
+  },
+  {
+   "name": "Kef",
+   "jp": "ケフ",
+   "role": "both",
+   "archetype": "shrinking violet",
+   "second": null,
+   "why": "A languid panda event-staffer with very low self-esteem who hides in corners and apologises, yet quietly does his work and sincerely praises others.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B1%E3%83%95"
+  },
+  {
+   "name": "Saotome",
+   "jp": "サオトメ",
+   "role": "both",
+   "archetype": "nice guy",
+   "second": "earnest rookie",
+   "why": "A friendly, sloppy village-office clerk and widowed father, loved by islanders, who is a beginner hero eager to learn and good at helping out.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B5%E3%82%AA%E3%83%88%E3%83%A1"
+  },
+  {
+   "name": "Sadayoshi",
+   "jp": "サダヨシ",
+   "role": "both",
+   "archetype": "by-the-book",
+   "second": "the stoic",
+   "why": "Colonel Sadayoshi Ikusabata of the defence bureau: raised to discard his own desires, courteous to everyone, faithfully carries out every order and represses his feelings, and clashes with people who leave the rails.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B5%E3%83%80%E3%83%A8%E3%82%B7"
+  },
+  {
+   "name": "Shaft",
+   "jp": "シャフト",
+   "role": "both",
+   "archetype": "klutz",
+   "second": "earnest hard worker",
+   "why": "A former rugby \"iron man\" turned space-taxi driver: gentle and earnest, but clumsy with low self-esteem, scolding himself after every blunder (he loses his keys mid-greeting).",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B7%E3%83%A3%E3%83%95%E3%83%88"
+  },
+  {
+   "name": "Danzo",
+   "jp": "ダンゾー",
+   "role": "both",
+   "archetype": "showman",
+   "second": null,
+   "why": "A half-cyborg DJ who brands himself a ninja but is permanently hyper, flashy and a goof who never hides, with an occasional chilling cold side.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%80%E3%83%B3%E3%82%BE%E3%83%BC"
+  },
+  {
+   "name": "Denebola",
+   "jp": "デネボラ",
+   "role": "both",
+   "archetype": "in it for the money",
+   "second": "lone wolf",
+   "why": "A horned bounty hunter from a hunting tribe, naive and often swindled, hence very wary, always broke from his ship loan, and offers help \"depending on the reward\".",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%87%E3%83%8D%E3%83%9C%E3%83%A9"
+  },
+  {
+   "name": "Narihito",
+   "jp": "ナリヒト",
+   "role": "both",
+   "archetype": "hero otaku",
+   "second": "obsessive",
+   "why": "A newspaper reporter who seems quiet but turns feverish about heroes, chasing scoops and profiling every hero and villain to find the hero who once saved him.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%8A%E3%83%AA%E3%83%92%E3%83%88"
+  },
+  {
+   "name": "Nessen",
+   "jp": "ネッセン",
+   "role": "both",
+   "archetype": "gentle giant",
+   "second": "earnest hard worker",
+   "why": "A hulking, horned half-alien hot-spring innkeeper who scares strangers on sight but is soft-mannered and courteous, with a too-strong sense of responsibility.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%8D%E3%83%83%E3%82%BB%E3%83%B3"
+  },
+  {
+   "name": "Pablasia",
+   "jp": "パブラシア",
+   "role": "both",
+   "archetype": "laid-back",
+   "second": "airhead",
+   "why": "A dog-alien cleaner on a resort ship, cheerful and carefree, an amnesiac who forgets his chores to go fishing; his recovered memory brings back a responsible captain's voice.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%91%E3%83%96%E3%83%A9%E3%82%B7%E3%82%A2"
+  },
+  {
+   "name": "Fulei",
+   "jp": "フーレイ",
+   "role": "both",
+   "archetype": "smiling schemer",
+   "second": "big kid",
+   "why": "The CEO of Zero Trust: breezy and boyishly playful, holds gym meetings, but his pauses and fearless smile give off overwhelming pressure, and he backs people with impossible dreams.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%95%E3%83%BC%E3%83%AC%E3%82%A4"
+  },
+  {
+   "name": "Proky",
+   "jp": "プロキー",
+   "role": "both",
+   "archetype": "in it for the money",
+   "second": "big brother mentor",
+   "why": "A small dog-like veteran hero and bar owner, friendly and caring to newcomers, but more attached to money than anyone and quick to bite at any profit.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%97%E3%83%AD%E3%82%AD%E3%83%BC"
+  },
+  {
+   "name": "Polaris Mask",
+   "jp": "ポラリスマスク",
+   "role": "both",
+   "archetype": "hot-blooded",
+   "second": "loose cannon",
+   "why": "A masked pro wrestler roaming space to fight the strongest: excessively positive and bold, everything he does is rough and jumps the gun, a hero who is also a troublemaker.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%9D%E3%83%A9%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%AF"
+  },
+  {
+   "name": "Borealis",
+   "jp": "ボレアリス",
+   "role": "both",
+   "archetype": "lone wolf",
+   "second": "mysterious",
+   "why": "A conductor whose homeworld was destroyed; he cut contact with every agency, uses his power only for himself and hears others' inner selves as sound.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%9C%E3%83%AC%E3%82%A2%E3%83%AA%E3%82%B9"
+  },
+  {
+   "name": "Mokdai",
+   "jp": "モクダイ",
+   "role": "both",
+   "archetype": "hero otaku",
+   "second": "cowardly lion",
+   "why": "A good-natured camera tech and hero otaku, clever on strategy, whose monster trauma makes his legs lock, yet who becomes a hero; he plays the proud senpai (\"fufun\").",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%A2%E3%82%AF%E3%83%80%E3%82%A4"
+  },
+  {
+   "name": "Yasuhiko",
+   "jp": "ヤスヒコ",
+   "role": "both",
+   "archetype": "showman",
+   "second": null,
+   "why": "The young circus ringmaster Yasuhiko Yatomi: cheerful, competitive and happiest entertaining people, shadowed by a rift with his father.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%A4%E3%82%B9%E3%83%92%E3%82%B3"
+  },
+  {
+   "name": "Rutilix",
+   "jp": "ルティリクス",
+   "role": "both",
+   "archetype": "earnest rookie",
+   "second": "hot-blooded",
+   "why": "A knight trainee from a minor house: zealous and earnest but short-tempered and hopeless with the sword, training alone to become a true knight.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%AB%E3%83%86%E3%82%A3%E3%83%AA%E3%82%AF%E3%82%B9"
+  },
+  {
+   "name": "Local Idol",
+   "jp": "ローカルアイドル",
+   "role": "both",
+   "archetype": "genki",
+   "second": null,
+   "why": "Generic small-town idol heroines who cheer up their town with song and dance and invite you to go running with them.",
+   "basis": "voice lines or story",
+   "confidence": "low",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB"
+  },
+  {
+   "name": "Sensaku",
+   "jp": "センサク",
+   "role": "both",
+   "archetype": "gentle giant",
+   "second": "hero otaku",
+   "why": "A burly alien ex-mercenary and stowaway: rough-spoken but optimistic and mild at heart, he never fit his homeworld's cult of strength and fell for Earth idol culture, filling a storeroom with idol goods he makes himself.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%BB%E3%83%B3%E3%82%B5%E3%82%AF"
+  },
+  {
+   "name": "Faden",
+   "jp": "ファーデン",
+   "role": "both",
+   "archetype": "lazy slacker",
+   "second": "wide-eyed idealist",
+   "why": "A picture-book author who daydreams of becoming a galaxy-famous creator but cannot escape his dissolute habits and turns away from painful reality; his contract line asks for \"an easy mission, okay?\".",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%87%E3%83%B3"
+  },
+  {
+   "name": "Krone",
+   "jp": "クローネ",
+   "role": "both",
+   "archetype": "tomboy",
+   "second": "mad scientist",
+   "why": "Krone Applefield, a ship mechanic and pilot: tough in will and arm, hates being dismissed \"because she's a woman\", a tech geek with a bad habit of taking apart any rare machine, and asks you out for drinks after work.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%8D"
+  },
+  {
+   "name": "Sui",
+   "jp": "スイ",
+   "role": "both",
+   "archetype": "kuudere",
+   "second": null,
+   "why": "An apprentice fashion designer, half Lunarian: the profile calls Sui cool, dry and a little sharp-tongued, bad at dealing with people, and long troubled by a gap between body and heart.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B9%E3%82%A4"
+  },
+  {
+   "name": "Huckle",
+   "jp": "ハックル",
+   "role": "both",
+   "archetype": "the reliable one",
+   "second": "laid-back",
+   "why": "The founder and president of Parallel Flight, a retired S-class hero: breezy but a responsible adult who covers for his staff, slightly scatterbrained, and the long-suffering guardian of the wild Raiki.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%8F%E3%83%83%E3%82%AF%E3%83%AB"
+  },
+  {
+   "name": "Mercenary",
+   "jp": "マーセナリー",
+   "role": "both",
+   "archetype": "heartless sellsword",
+   "second": null,
+   "why": "Generic ex-soldier temp heroes who refuse to talk about the past, prepare meticulously, and say they will fight anyone as long as they are paid.",
+   "basis": "voice lines or story",
+   "confidence": "low",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%9E%E3%83%BC%E3%82%BB%E3%83%8A%E3%83%AA%E3%83%BC"
+  },
+  {
+   "name": "Raiki",
+   "jp": "ライキ",
+   "role": "both",
+   "archetype": "hot-blooded",
+   "second": "knight in shining armor",
+   "why": "Raiki, \"Zap the Justice\", Parallel Flight's top hero: a hot-blooded man brimming with heroic pride and confidence, always loud, who swore to stay a super hero who embodies justice.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%A9%E3%82%A4%E3%82%AD"
+  },
+  {
+   "name": "Apprentice",
+   "jp": "アプレンティス",
+   "role": "both",
+   "archetype": "earnest rookie",
+   "second": null,
+   "why": "Generic newly licensed trainee heroes who haul streaming gear, dream of an S-class licence, and greet you with eager checklist energy (\"Schedule check... OK!\").",
+   "basis": "voice lines or story",
+   "confidence": "low",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A2%E3%83%97%E3%83%AC%E3%83%B3%E3%83%86%E3%82%A3%E3%82%B9"
+  },
+  {
+   "name": "Android Soldier",
+   "jp": "アンドロイド兵",
+   "role": "both",
+   "archetype": "by-the-book",
+   "second": null,
+   "why": "Generic androids from Tronesion who act on network \"Orders\" with an unshakeable principle, answering in precise, machine-polite reports.",
+   "basis": "voice lines or story",
+   "confidence": "low",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89%E5%85%B5"
+  },
+  {
+   "name": "Victom",
+   "jp": "ヴィクトム",
+   "role": "both",
+   "archetype": "silent protector",
+   "second": "death seeker",
+   "why": "Victom Vincent, hyper-rescue captain in a full helmet: always calm with sharp situational judgement, he prizes others' lives but openly says he lives and dies for others, driven by guilt and vengeance against monsters.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%B4%E3%82%A3%E3%82%AF%E3%83%88%E3%83%A0"
+  },
+  {
+   "name": "Okitaka",
+   "jp": "オキタカ",
+   "role": "both",
+   "archetype": "big brother mentor",
+   "second": "deredere",
+   "why": "Okitaka Takadono, a city-hall clerk who commands UEHA Japan: cheerful, sociable and breezy in Osaka dialect, a superb commander who offers to teach the player hands-on.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AA%E3%82%AD%E3%82%BF%E3%82%AB"
+  },
+  {
+   "name": "Guardman",
+   "jp": "ガードマン",
+   "role": "both",
+   "archetype": "loyal retainer",
+   "second": null,
+   "why": "Generic horned muscle from society's underside who keep secrets, never betray their own and call the player \"Boss\".",
+   "basis": "voice lines or story",
+   "confidence": "low",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AC%E3%83%BC%E3%83%89%E3%83%9E%E3%83%B3"
+  },
+  {
+   "name": "Ganmei",
+   "jp": "ガンメイ",
+   "role": "both",
+   "archetype": "knight in sour armor",
+   "second": null,
+   "why": "Detective Ganmei Tsukinowa: scruffy and grumbling, a squeezed middle manager dumped with every dirty case, yet a thoroughly earnest policeman who keeps cleaning them up.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AC%E3%83%B3%E3%83%A1%E3%82%A4"
+  },
+  {
+   "name": "Kyoichi",
+   "jp": "キョウイチ",
+   "role": "both",
+   "archetype": "lecher",
+   "second": "big brother mentor",
+   "why": "Kyoichi Otomo, a rookie primary teacher with leadership and a big heart whom children adore, but the profile says his lechery and liking for younger partners are out of hand.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AD%E3%83%A7%E3%82%A6%E3%82%A4%E3%83%81"
+  },
+  {
+   "name": "Shoen",
+   "jp": "ショウエン",
+   "role": "both",
+   "archetype": "gentle giant",
+   "second": "the stoic",
+   "why": "An alien calligrapher, a silent, sullen-faced giant whom people fear, but actually very mild, fond of children and always folding them origami.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B7%E3%83%A7%E3%82%A6%E3%82%A8%E3%83%B3"
+  },
+  {
+   "name": "Seiichiro",
+   "jp": "セイイチロウ",
+   "role": "sidekick",
+   "archetype": "narcissist",
+   "second": "vengeful",
+   "why": "Seiichiro Tenma, minister's aide and UEHA chief operator, proud of his brains, looks and pedigree, slightly narcissistic, stubborn against injustice, with a rebel spirit bent on revenge against the Broker.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%BB%E3%82%A4%E3%82%A4%E3%83%81%E3%83%AD%E3%82%A6"
+  },
+  {
+   "name": "Celastium",
+   "jp": "セラスティウム",
+   "role": "both",
+   "archetype": "zealot",
+   "second": "hero otaku",
+   "why": "A French gendarme hero (a woman), earnest and straightforward, who loves the word \"justice\" abnormally and worships Zap the Justice, but has only ever followed others' idea of justice.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%BB%E3%83%A9%E3%82%B9%E3%83%86%E3%82%A3%E3%82%A6%E3%83%A0"
+  },
+  {
+   "name": "Diver",
+   "jp": "ダイバー",
+   "role": "both",
+   "archetype": "the reliable one",
+   "second": null,
+   "why": "Generic deep-sea specialists with unshakeable nerve and self-control, popular with children at aquarium shows.",
+   "basis": "voice lines or story",
+   "confidence": "low",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%80%E3%82%A4%E3%83%90%E3%83%BC"
+  },
+  {
+   "name": "Toshu",
+   "jp": "トウシュウ",
+   "role": "both",
+   "archetype": "tsundere",
+   "second": "strict disciplinarian",
+   "why": "A lion-maned alien kendo master from a knightly family: extremely stoic and strict about discipline yet short-tempered, and the profile itself calls him a tsundere (\"This is not advice! Don't get the wrong idea!\").",
+   "basis": "source states the type",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%88%E3%82%A6%E3%82%B7%E3%83%A5%E3%82%A6"
+  },
+  {
+   "name": "Trainee",
+   "jp": "トレイニー",
+   "role": "both",
+   "archetype": "earnest hard worker",
+   "second": null,
+   "why": "Generic Earth-born heroes with a strong hero self-image who never take off their helmets and train at the gym after every shift.",
+   "basis": "voice lines or story",
+   "confidence": "low",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%88%E3%83%AC%E3%82%A4%E3%83%8B%E3%83%BC"
+  },
+  {
+   "name": "Barrel",
+   "jp": "バレル",
+   "role": "both",
+   "archetype": "loose cannon",
+   "second": "earnest rookie",
+   "why": "Officer Barrel, a straightforward, friendly beat cop who idolises western sheriffs and is trigger-happy with a tranquiliser gun he cannot aim.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%90%E3%83%AC%E3%83%AB"
+  },
+  {
+   "name": "Halon",
+   "jp": "ハロン",
+   "role": "both",
+   "archetype": "cowardly lion",
+   "second": "shrinking violet",
+   "why": "A firefighter, shy, fearful and peace-loving, extremely easy to push around, who summons a bold \"invincible\" self to charge into fires.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%8F%E3%83%AD%E3%83%B3"
+  },
+  {
+   "name": "Heel Wrestler",
+   "jp": "ヒールレスラー",
+   "role": "both",
+   "archetype": "gentle giant",
+   "second": null,
+   "why": "Generic wrestlers who play scary villains in the ring but are full of affection and soften their spikes so children are not frightened.",
+   "basis": "voice lines or story",
+   "confidence": "low",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%92%E3%83%BC%E3%83%AB%E3%83%AC%E3%82%B9%E3%83%A9%E3%83%BC"
+  },
+  {
+   "name": "Flamie",
+   "jp": "フラミー",
+   "role": "both",
+   "archetype": "mad scientist",
+   "second": "ojou-sama",
+   "why": "A Lunar heiress and elite chemistry teacher, refined and beautiful, with an abnormal obsession with \"things that burn beautifully\" and a hobby of \"a little light blasting\".",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%95%E3%83%A9%E3%83%9F%E3%83%BC"
+  },
+  {
+   "name": "Marfik",
+   "jp": "マルフィク",
+   "role": "both",
+   "archetype": "adventurer",
+   "second": "big kid",
+   "why": "An archaeology professor and lifelong adventurer: tough beyond reason, a scholar's calm analysis paired with a child's curiosity, a \"mischievous old man\" who turns up at any rare ruin and leaves a trail of past loves.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%9E%E3%83%AB%E3%83%95%E3%82%A3%E3%82%AF"
+  },
+  {
+   "name": "Anna",
+   "jp": "アンナ",
+   "role": "both",
+   "archetype": "gyaru",
+   "second": "genki",
+   "why": "Anna Akemichi, a high-school dancer (a girl) who is curious, impatient and fearless, travels alone without a map and gets lost, talks gal-style (\"yoro!\") and is liked for her open, two-faceless manner.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A2%E3%83%B3%E3%83%8A"
+  },
+  {
+   "name": "Isaribi",
+   "jp": "イサリビ",
+   "role": "both",
+   "archetype": "boisterous bruiser",
+   "second": "hot-blooded",
+   "why": "A fisherman the profile calls a textbook Edokko: big-hearted and easily moved to tears, impatient and quick to brawl, always stripping off and delighted when his muscles are praised.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A4%E3%82%B5%E3%83%AA%E3%83%93"
+  },
+  {
+   "name": "Obsidius",
+   "jp": "オブシディウス",
+   "role": "both",
+   "archetype": "big brother mentor",
+   "second": "adventurer",
+   "why": "A bull-alien mineralogist who flies the galaxy for rare ores with curiosity and toughness, hopeless with machines, and big-brotherly and caring from his orphanage years.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AA%E3%83%96%E3%82%B7%E3%83%87%E3%82%A3%E3%82%A6%E3%82%B9"
+  },
+  {
+   "name": "Kanes",
+   "jp": "カネス",
+   "role": "both",
+   "archetype": "earnest rookie",
+   "second": null,
+   "why": "A boy apprentice space-hunter, earnest and responsible, secretly afraid of being left behind by his bigger siblings, starstruck at meeting a real operator.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AB%E3%83%8D%E3%82%B9"
+  },
+  {
+   "name": "Koki & Sirius",
+   "jp": "コウキ＆シリウス",
+   "role": "both",
+   "archetype": "two-faced",
+   "second": "smug tease",
+   "why": "Child actor Koki Inukura (with his dog Sirius) plays a sweet good boy whenever the camera rolls and turns rude and arrogant the moment it stops (\"Don't drag me down\").",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B3%E3%82%A6%E3%82%AD%EF%BC%86%E3%82%B7%E3%83%AA%E3%82%A6%E3%82%B9"
+  },
+  {
+   "name": "Goro",
+   "jp": "ゴロウ",
+   "role": "both",
+   "archetype": "drunkard",
+   "second": "lecher",
+   "why": "A ship carpenter the profile calls a sloppy, lecherous optimist and heavy drinker who never lets go of his bottle on the job, yet skilled, calculating and precise.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B4%E3%83%AD%E3%82%A6"
+  },
+  {
+   "name": "Santetsu",
+   "jp": "サンテツ",
+   "role": "both",
+   "archetype": "brilliant but lazy",
+   "second": null,
+   "why": "Librarian Santetsu Tokuhara: utterly listless about anything but books, scruffy, \"what a pain\" is his catchphrase, but he remembers every book he reads and does any request perfectly with minimum effort.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B5%E3%83%B3%E3%83%86%E3%83%84"
+  },
+  {
+   "name": "Hydor",
+   "jp": "ハイドール",
+   "role": "both",
+   "archetype": "delinquent",
+   "second": "jerk with a heart of gold",
+   "why": "A former space pirate turned swimmer: rough, hot-blooded and foul-mouthed, but fiercely loyal to his crew and caring, and laughably easy to flatter or provoke.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%8F%E3%82%A4%E3%83%89%E3%83%BC%E3%83%AB"
+  },
+  {
+   "name": "Hisaki",
+   "jp": "ヒサキ",
+   "role": "both",
+   "archetype": "mad scientist",
+   "second": "showman",
+   "why": "Hisaki Yodobashi, a self-proclaimed genius inventor absorbed in suspicious \"new products\": sociable, upbeat and confident but very scatterbrained, openly craving recognition.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%92%E3%82%B5%E3%82%AD"
+  },
+  {
+   "name": "Hitomi",
+   "jp": "ヒトミ",
+   "role": "both",
+   "archetype": "genki",
+   "second": "earnest hard worker",
+   "why": "Idol Hitomi Ayauta (a girl), cheerful, friendly and hard-working, who fears handshake events because her half-alien strength breaks things.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%92%E3%83%88%E3%83%9F"
+  },
+  {
+   "name": "Lilac",
+   "jp": "ライラック",
+   "role": "both",
+   "archetype": "sweetheart",
+   "second": null,
+   "why": "A flower-shop worker who hides his sharp, scary eyes under his hair but is soft-mannered and mild, believing flowers carry words people should say while they can.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%A9%E3%82%A4%E3%83%A9%E3%83%83%E3%82%AF"
+  },
+  {
+   "name": "Rakuta",
+   "jp": "ラクタ",
+   "role": "both",
+   "archetype": "earnest hard worker",
+   "second": "obsessive",
+   "why": "Surgeon Rakuta Shariya: extremely earnest, his zeal often misfires, and he is a health otaku who tries every health fad and goes to the gym five days a week.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%A9%E3%82%AF%E3%82%BF"
+  },
+  {
+   "name": "Rigza",
+   "jp": "リグザ",
+   "role": "both",
+   "archetype": "big kid",
+   "second": "cool guy",
+   "why": "A pro gamer and \"cyber hero\" with a mature, calm look and voice who is very childish inside (he cheers his own combos, then coughs and calls it training).",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%AA%E3%82%B0%E3%82%B6"
+  },
+  {
+   "name": "Ryusei",
+   "jp": "リューセイ",
+   "role": "both",
+   "archetype": "deredere",
+   "second": "earnest hard worker",
+   "why": "A former physique champion turned fitness model with very high self-esteem and a sunny, positive smile, who loves chatting with people and never skips training.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%AA%E3%83%A5%E3%83%BC%E3%82%BB%E3%82%A4"
+  },
+  {
+   "name": "Roiker",
+   "jp": "ロイカー",
+   "role": "both",
+   "archetype": "kuudere",
+   "second": null,
+   "why": "A young astrophysicist the profile calls a typical scholar: stiff speech, a sullen face, not very friendly, yet oddly domestic and quietly folds everyone's laundry.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%AD%E3%82%A4%E3%82%AB%E3%83%BC"
+  },
+  {
+   "name": "Loren",
+   "jp": "ロレン",
+   "role": "both",
+   "archetype": "klutz",
+   "second": "sweetheart",
+   "why": "Nurse Loren Farland: soft-mannered and kind, popular with patients, but a nurse who makes unbelievable blunders, and the only one who can stop the runaway doctor Rakuta.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%AD%E3%83%AC%E3%83%B3"
+  },
+  {
+   "name": "Alchiba",
+   "jp": "アルキバ",
+   "role": "both",
+   "archetype": "casanova",
+   "second": "lovable rogue",
+   "why": "A winged private detective who styles himself a \"nihilistic, cool, handsome detective\" but is really a soft-spoken playboy who hits on his own clients, lecherous and greedy, though he completes every job \"even if it kills him\".",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A2%E3%83%AB%E3%82%AD%E3%83%90"
+  },
+  {
+   "name": "Vlaham",
+   "jp": "ヴラハム",
+   "role": "both",
+   "archetype": "gentleman",
+   "second": "silent protector",
+   "why": "A goat-alien gravekeeper with soft, calm manners who prays for the dead and is a ruins-and-tombs maniac; transformed, the beast he carries speaks coldly and vows to protect you.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%B4%E3%83%A9%E3%83%8F%E3%83%A0"
+  },
+  {
+   "name": "Espedica",
+   "jp": "エスペディカ",
+   "role": "both",
+   "archetype": "mysterious",
+   "second": "silent protector",
+   "why": "A café owner and barista, soft-mannered and gentle, who is oddly well-informed and laughs off every question about it, and is rumoured to be unstoppable once someone ruins a peaceful moment.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A8%E3%82%B9%E3%83%9A%E3%83%87%E3%82%A3%E3%82%AB"
+  },
+  {
+   "name": "Orbiter",
+   "jp": "オービター",
+   "role": "both",
+   "archetype": "innocent sweetheart",
+   "second": "adventurer",
+   "why": "A boy in a giant spacesuit he refuses to take off, innocent and curious, whose face display flips through expressions as he dreams of becoming an astronaut.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AA%E3%83%BC%E3%83%93%E3%82%BF%E3%83%BC"
+  },
+  {
+   "name": "Gaius",
+   "jp": "ガイウス",
+   "role": "both",
+   "archetype": "lone wolf",
+   "second": null,
+   "why": "A lake diving guide so wary of anyone disturbing his lake that tourists find him scary; he chose to rely on no one and keeps others at a distance (\"just don't get in my way\").",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AC%E3%82%A4%E3%82%A6%E3%82%B9"
+  },
+  {
+   "name": "Karasuki",
+   "jp": "カラスキ",
+   "role": "both",
+   "archetype": "consummate professional",
+   "second": "tsundere",
+   "why": "A veteran tiger-alien war photographer who looks like a child but is nearly thirty: he keeps out of others' private lives as a professional, but cannot brush off kindness, looks annoyed yet pleased, tries to stay cool and flares up fast.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AB%E3%83%A9%E3%82%B9%E3%82%AD"
+  },
+  {
+   "name": "Garbo",
+   "jp": "ガルボ",
+   "role": "both",
+   "archetype": "adventurer",
+   "second": null,
+   "why": "A long-lived dragon-like linguist with archaic speech who preserves vanishing concepts and has a strong urge to experience every trend in person (\"call me Garbo-chan\").",
+   "basis": "personality section",
+   "confidence": "low",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AC%E3%83%AB%E3%83%9C"
+  },
+  {
+   "name": "Kirsch",
+   "jp": "キルシュ",
+   "role": "both",
+   "archetype": "hot-blooded",
+   "second": "cloudcuckoolander",
+   "why": "A girl patissier called \"the storm-bringing patissier\", training with sports-manga fire, indifferent to anything but sweets and given to off-kilter remarks.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AD%E3%83%AB%E3%82%B7%E3%83%A5"
+  },
+  {
+   "name": "Kiroku",
+   "jp": "キロク",
+   "role": "both",
+   "archetype": "lecher",
+   "second": "lazy slacker",
+   "why": "The fleet captain known as \"the most carefree man in the Muiruka system\": easygoing, sloppy, flirtatious and very lecherous, barely works, yet cheerful and impossible to dislike.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AD%E3%83%AD%E3%82%AF"
+  },
+  {
+   "name": "Genji",
+   "jp": "ゲンジ",
+   "role": "both",
+   "archetype": "gruff grump",
+   "second": "strict perfectionist",
+   "why": "Genji Tsutsumi, a steeplejack boss the profile calls the picture of an old-school stubborn craftsman: difficult, curt, foul-mouthed, yet meticulous and devoted to letting juniors shine.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B2%E3%83%B3%E3%82%B8"
+  },
+  {
+   "name": "Gomeisa",
+   "jp": "ゴメイサ",
+   "role": "both",
+   "archetype": "innocent sweetheart",
+   "second": "gentle giant",
+   "why": "A giant temple-dancer waiter, pure, innocent and sunny, who never doubts anyone, believes even monsters can be befriended, and is clumsy for his size.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B4%E3%83%A1%E3%82%A4%E3%82%B5"
+  },
+  {
+   "name": "Konche",
+   "jp": "コンチェ",
+   "role": "both",
+   "archetype": "shrinking violet",
+   "second": "cowardly lion",
+   "why": "A boy chocolatier, withdrawn and easily flustered by his seniors, secretly afraid of monsters, but he digs in for the sake of good chocolate.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B3%E3%83%B3%E3%83%81%E3%82%A7"
+  },
+  {
+   "name": "Jozen",
+   "jp": "ジョウゼン",
+   "role": "both",
+   "archetype": "earnest hard worker",
+   "second": "tsundere",
+   "why": "A boy navigator, the youngest crew on the command ship: honest, bright and upright, hates being treated as a child, and is harsh with his carefree adoptive father though grateful to him.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B8%E3%83%A7%E3%82%A6%E3%82%BC%E3%83%B3"
+  },
+  {
+   "name": "Sterio",
+   "jp": "ステリオ",
+   "role": "both",
+   "archetype": "gentle giant",
+   "second": "deredere",
+   "why": "A huge beast-alien boy, an apprentice space hunter, friendly and mild (speech ends in \"-do\"), who turns fearless the moment his family or a hunt is threatened.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B9%E3%83%86%E3%83%AA%E3%82%AA"
+  },
+  {
+   "name": "Digram",
+   "jp": "ディグラム",
+   "role": "both",
+   "archetype": "strict disciplinarian",
+   "second": "by-the-book",
+   "why": "A robot train conductor, extremely calm, serious and obedient to rules, who will not forgive a delay of seconds (\"You are 34 seconds late, Master\"), yet openly returns affection.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%87%E3%82%A3%E3%82%B0%E3%83%A9%E3%83%A0"
+  },
+  {
+   "name": "Baroley",
+   "jp": "バロレイ",
+   "role": "both",
+   "archetype": "nervous wreck",
+   "second": "nice guy",
+   "why": "A mild, kindly food hunter who is an extreme worrier: his camp-food cookbook doubles as a survival guide, and his line is \"Uncle is worried about you\".",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%90%E3%83%AD%E3%83%AC%E3%82%A4"
+  },
+  {
+   "name": "Moriyasu",
+   "jp": "モリヤス",
+   "role": "both",
+   "archetype": "laid-back",
+   "second": "drunkard",
+   "why": "Moriyasu Yamatsumi, a sake brewer who never minds small things, laughs most things off and drinks off the rest, collects the galaxy's liquors and leaves the books to his staff.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%A2%E3%83%AA%E3%83%A4%E3%82%B9"
+  },
+  {
+   "name": "Yuhan",
+   "jp": "ユーハン",
+   "role": "both",
+   "archetype": "laid-back",
+   "second": "foodie",
+   "why": "Chef Yuhan Cai: endlessly optimistic, spacey and sloppy, wanders off without warning, but turns serious and delicate when cooking, and will eat anything once.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%A6%E3%83%BC%E3%83%8F%E3%83%B3"
+  },
+  {
+   "name": "Yohack",
+   "jp": "ヨハック",
+   "role": "both",
+   "archetype": "extreme doormat",
+   "second": "nice guy",
+   "why": "A locksmith who badly wants to be useful, takes on every request gladly, and whose yes-man nature (the profile's word) leaves him overloaded and smoking.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%A8%E3%83%8F%E3%83%83%E3%82%AF"
+  },
+  {
+   "name": "Rastaban",
+   "jp": "ラスタバン",
+   "role": "both",
+   "archetype": "paper tiger",
+   "second": "cowardly lion",
+   "why": "A mining-colony leader reputed to be a bold warrior: sharp tactician, but timid in battle, shrieks at the slightest scare and falls for anyone kind, keeping up a \"big man\" front while trembling.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%A9%E3%82%B9%E3%82%BF%E3%83%90%E3%83%B3"
+  },
+  {
+   "name": "Reiji",
+   "jp": "レイジ",
+   "role": "sidekick",
+   "archetype": "gambler",
+   "second": "cool guy",
+   "why": "An operator who lives as a gambler: very sharp and always calm and focused, with a bravado shaped by a hard childhood, but terrified of ghosts.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%AC%E3%82%A4%E3%82%B8"
+  },
+  {
+   "name": "Astosis",
+   "jp": "アストシス",
+   "role": "both",
+   "archetype": "gentleman",
+   "second": "mysterious",
+   "why": "A lion-alien freelance lawyer, quick and careful, a strong communicator who wins clients' trust fast and talks of fairness, but rarely talks about himself and greets with a body pat for an undisclosed reason.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A2%E3%82%B9%E3%83%88%E3%82%B7%E3%82%B9"
+  },
+  {
+   "name": "Arend",
+   "jp": "アレンド",
+   "role": "both",
+   "archetype": "consummate professional",
+   "second": "kuudere",
+   "why": "A young city designer who prizes efficiency and flexible thinking (\"let's use our time efficiently\"), cool in speech but actually emotional, his two horns moving with his face.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A2%E3%83%AC%E3%83%B3%E3%83%89"
+  },
+  {
+   "name": "Ivaga",
+   "jp": "イヴァガ",
+   "role": "both",
+   "archetype": "narcissist",
+   "second": "mad scientist",
+   "why": "An information engineer who calls himself \"the great genius\", runs outlandish large-scale experiments and swoons over his own talent, an attention-hungry social-media addict, open and jolly with many friends.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A4%E3%83%B4%E3%82%A1%E3%82%AC"
+  },
+  {
+   "name": "Grigory",
+   "jp": "グリゴリー",
+   "role": "both",
+   "archetype": "laid-back",
+   "second": "strict perfectionist",
+   "why": "A drone designer and co-founder who calls himself \"just a hired engineer\", drawls every line, and runs strict checks because \"the ones in trouble are the heroes, not me\".",
+   "basis": "voice lines or story",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B0%E3%83%AA%E3%82%B4%E3%83%AA%E3%83%BC"
+  },
+  {
+   "name": "Sidemas",
+   "jp": "シデマス",
+   "role": "both",
+   "archetype": "stepford smiler",
+   "second": "silent protector",
+   "why": "Sidemas Hanemaru, a scarred giant insurance agent who never stops smiling and speaks politely, with flat emotions and flashes of a violent, combative side; he hides his feelings so clients will not worry.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B7%E3%83%87%E3%83%9E%E3%82%B9"
+  },
+  {
+   "name": "Subaru",
+   "jp": "スバル",
+   "role": "both",
+   "archetype": "curmudgeon",
+   "second": "recluse",
+   "why": "Novelist Subaru Nobeyama, whose books are warm-hearted but who is curt, old-mannish, argumentative and sarcastic, hates needless outings and interruptions, and tends to shut himself in.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B9%E3%83%90%E3%83%AB"
+  },
+  {
+   "name": "Barte",
+   "jp": "バルテ",
+   "role": "both",
+   "archetype": "tomboy",
+   "second": "obsessive",
+   "why": "Ganran's apprentice smith (a young woman), bright, frank and likeable but arrogant and rough-spoken (\"Ore-sama\"), a severe blade otaku who cannot stop talking about edges and temper lines.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%90%E3%83%AB%E3%83%86"
+  },
+  {
+   "name": "Bagel",
+   "jp": "ベイグル",
+   "role": "both",
+   "archetype": "hero otaku",
+   "second": "genki",
+   "why": "An alien job-seeker steeped to the shoulders in Earth films and anime, thrilled to live in the \"holy land\", constantly causing trouble while adapting, sociable and lively.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%99%E3%82%A4%E3%82%B0%E3%83%AB"
+  },
+  {
+   "name": "Maculata",
+   "jp": "マクラータ",
+   "role": "both",
+   "archetype": "ojou-sama",
+   "second": "onee-san",
+   "why": "A fashion designer (a woman) who calls herself \"an aggressive woman\", strong-willed and competitive, lets no one get the upper hand, strict with herself and others, and a bit of a busybody to the young.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%9E%E3%82%AF%E3%83%A9%E3%83%BC%E3%82%BF"
+  },
+  {
+   "name": "Reticle",
+   "jp": "レティクル",
+   "role": "both",
+   "archetype": "know-it-all",
+   "second": "mad scientist",
+   "why": "A young comms researcher at Zero Trust whose confidence shows in everything he says, a born researcher who forgets himself and talks on and on about anything that interests him.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%AC%E3%83%86%E3%82%A3%E3%82%AF%E3%83%AB"
+  },
+  {
+   "name": "Alphecca",
+   "jp": "アルフェッカ",
+   "role": "both",
+   "archetype": "knight in shining armor",
+   "second": "adventurer",
+   "why": "King Alphecca Gemma XXI: newly crowned and dignified in public, but curious and a real free spirit who gives his retainers headaches, a second son who longed to be a knight and is linked to the \"mysterious White Knight\".",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A2%E3%83%AB%E3%83%95%E3%82%A7%E3%83%83%E3%82%AB"
+  },
+  {
+   "name": "Tarbuck",
+   "jp": "ターバック",
+   "role": "both",
+   "archetype": "nice guy",
+   "second": "deredere",
+   "why": "A tour conductor the profile calls a picture-perfect good young man, always smiling and friendly to everyone and devoted to his guests, but disastrous at paperwork.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%BF%E3%83%BC%E3%83%90%E3%83%83%E3%82%AF"
+  },
+  {
+   "name": "Rudin",
+   "jp": "ルーディン",
+   "role": "both",
+   "archetype": "trickster",
+   "second": "laid-back",
+   "why": "A hotelier who does every part of the job sloppily, yet is oddly affable with breezy, unspiteful patter; a former child-star magician who now does tricks for crying kids and hides how he feels.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%AB%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3"
+  },
+  {
+   "name": "Tabito",
+   "jp": "タビト",
+   "role": "both",
+   "archetype": "daddy",
+   "second": "loyal retainer",
+   "why": "A former special-forces captain built of nanomachines who puts his squad first in everything, is deeply chivalrous and never forgets a kindness, and speaks in clipped soldier phrases (\"Tabito, comrades, precious\").",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%BF%E3%83%93%E3%83%88"
+  },
+  {
+   "name": "Tsuneaki",
+   "jp": "ツネアキ",
+   "role": "both",
+   "archetype": "mysterious",
+   "second": "trickster",
+   "why": "Tsuneaki Toboshi, a self-styled \"local actor\" (secretly an onmyoji hero on an undercover mission) who loves people but never talks about his private life and dodges every sincere moment with a joke.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%84%E3%83%8D%E3%82%A2%E3%82%AD"
+  },
+  {
+   "name": "Nomon",
+   "jp": "ノーモン",
+   "role": "both",
+   "archetype": "kuudere",
+   "second": "dandere",
+   "why": "A lion-alien grand mage, always calm and rational so he seems cold, but simply bad at showing feelings; raised in seclusion, he struggles to talk to people and calls himself a coward.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%8E%E3%83%BC%E3%83%A2%E3%83%B3"
+  },
+  {
+   "name": "Norbrand",
+   "jp": "ノルブランド",
+   "role": "both",
+   "archetype": "proud warrior",
+   "second": "boisterous bruiser",
+   "why": "A self-styled \"landless lord\", once a conqueror: ambitious and high-handed, laughing \"Wahaha!\", but openly warm toward anyone or anything he likes, a romantic who wants to fill his domain with art.",
+   "basis": "personality section",
+   "confidence": "low",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%8E%E3%83%AB%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89"
+  },
+  {
+   "name": "Fein",
+   "jp": "フェイン",
+   "role": "both",
+   "archetype": "silent protector",
+   "second": "jerk with a heart of gold",
+   "why": "A slum-born mercenary bodyguard of few words who is barbed toward those he guards out of excessive worry, deliberately tries to be disliked to keep them off the battlefield, and hands out his dead brother's favourite candies.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%95%E3%82%A7%E3%82%A4%E3%83%B3"
+  },
+  {
+   "name": "Rukbas",
+   "jp": "ルクバス",
+   "role": "both",
+   "archetype": "genius",
+   "second": "lazy slacker",
+   "why": "A white-hat hacker and mercenary whose public profile is all fake: limp and easygoing, careless and unmotivated in everything, ruining himself for passing pleasures, yet flawless at his job.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%AB%E3%82%AF%E3%83%90%E3%82%B9"
+  },
+  {
+   "name": "Antares",
+   "jp": "アンタレス",
+   "role": "both",
+   "archetype": "holy saint",
+   "second": "mysterious",
+   "why": "The \"Messenger\" who leads the cult Foresight: always calm with a gentle way of speaking that captivates people, almost never shows emotion behind his constant smile, and looks happy only when tending plants.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A2%E3%83%B3%E3%82%BF%E3%83%AC%E3%82%B9"
+  },
+  {
+   "name": "Viscanum",
+   "jp": "ヴィスカナム",
+   "role": "both",
+   "archetype": "mad scientist",
+   "second": "klutz",
+   "why": "An inventor absolutely sure of his own genius (\"a scientist who will carve his name in history!\") who keeps producing bizarre gadgets, with freakishly bad luck and an airheaded streak that makes him blunder constantly.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%B4%E3%82%A3%E3%82%B9%E3%82%AB%E3%83%8A%E3%83%A0"
+  },
+  {
+   "name": "Vulpecula",
+   "jp": "ウルペクラ",
+   "role": "both",
+   "archetype": "mysterious",
+   "second": "lovable rogue",
+   "why": "The fox-masked phantom thief who \"steals landscapes\" by stealing or destroying heritage, announces each heist with mysterious, poetic videos, and has a cult following; no one knows his face.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A6%E3%83%AB%E3%83%9A%E3%82%AF%E3%83%A9"
+  },
+  {
+   "name": "Exio",
+   "jp": "エクシオ",
+   "role": "both",
+   "archetype": "smiling schemer",
+   "second": "vengeful",
+   "why": "A mysterious observer posing as a gentle, well-liked masseur while working in an underground group toward \"a certain plan\", with deep hatred for the Broker; even his closest allies do not know his true aim.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A8%E3%82%AF%E3%82%B7%E3%82%AA"
+  },
+  {
+   "name": "Giausar",
+   "jp": "ギアンサル",
+   "role": "both",
+   "archetype": "strict perfectionist",
+   "second": "vengeful",
+   "why": "A hacker whose rough talk hides an extremely meticulous mind that loves the words \"perfect\" and \"exactly\" and removes every uncertainty, with a strong grudge against heroes since he was denied a licence.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AE%E3%82%A2%E3%83%B3%E3%82%B5%E3%83%AB"
+  },
+  {
+   "name": "Suhail",
+   "jp": "スハイル",
+   "role": "both",
+   "archetype": "lovable rogue",
+   "second": "boisterous bruiser",
+   "why": "Captain Suhail of a Robin-Hood space pirate crew: not bright, but bold and so manly that hundreds follow him, a pleasure-seeker who only takes on targets he finds \"interesting\" (\"Gahahaha!\").",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B9%E3%83%8F%E3%82%A4%E3%83%AB"
+  },
+  {
+   "name": "Sensetia",
+   "jp": "センセチア",
+   "role": "both",
+   "archetype": "tsundere",
+   "second": "earnest hard worker",
+   "why": "A girl singer-songwriter with small wings, standoffish toward people but honest and hard-working about her dream, bossing the operator into voice training with her.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%BB%E3%83%B3%E3%82%BB%E3%83%81%E3%82%A2"
+  },
+  {
+   "name": "Taika",
+   "jp": "タイカ",
+   "role": "both",
+   "archetype": "loyal retainer",
+   "second": "strict perfectionist",
+   "why": "A self-styled \"perfect butler\", brash and rough for a servant, with high self-regard, flawless at \"arranging\" his master's life, and furious at any insult to his master (\"Fuhaha!\").",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%BF%E3%82%A4%E3%82%AB"
+  },
+  {
+   "name": "Theoreol",
+   "jp": "テオレオール",
+   "role": "both",
+   "archetype": "cloudcuckoolander",
+   "second": "mad scientist",
+   "why": "A masked homunculus alchemist of slime who calls himself \"a failure\", has spent ages alone researching, cares little for anything else and lacks common sense (he tries to eat a candy wrapper).",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%86%E3%82%AA%E3%83%AC%E3%82%AA%E3%83%BC%E3%83%AB"
+  },
+  {
+   "name": "Thuban",
+   "jp": "トゥバン",
+   "role": "both",
+   "archetype": "daddy",
+   "second": "hot-blooded",
+   "why": "A dragonman from a parallel universe who clings to his comrades and his pride, called his pioneer band \"family\" and was loved like a father; hot-blooded and rough, he dotes on and hugs anyone who needs protecting.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%88%E3%82%A5%E3%83%90%E3%83%B3"
+  },
+  {
+   "name": "Melide",
+   "jp": "メリデ",
+   "role": "sidekick",
+   "archetype": "kuudere",
+   "second": "mysterious",
+   "why": "A girl observer who calls herself a witch after years of being called one: gentle, quiet and rarely showing feeling, collecting witch goods, devoted to Exio who saved her.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%A1%E3%83%AA%E3%83%87"
+  },
+  {
+   "name": "Monomasa",
+   "jp": "モノマサ",
+   "role": "both",
+   "archetype": "the stoic",
+   "second": "honor-bound",
+   "why": "A beast-alien body (Monomasa, once timid and puppet-like) inhabited by the sentient monster Drovine, who is cool and composed, a \"villain of justice\" who values people's lives and wants Monomasa to wake.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%A2%E3%83%8E%E3%83%9E%E3%82%B5"
+  },
+  {
+   "name": "Yoshiori",
+   "jp": "ヨシオリ",
+   "role": "both",
+   "archetype": "loyal retainer",
+   "second": "delinquent",
+   "why": "A former special-forces soldier, now Exio's bodyguard and a villain: rough as he looks, but with a loyal-dog nature, utterly obedient to anyone he respects (\"I'm devoted to Exio only\").",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%A8%E3%82%B7%E3%82%AA%E3%83%AA"
+  },
+  {
+   "name": "Xeno Akashi",
+   "jp": "⇌アカシ",
+   "role": "both",
+   "archetype": "lone wolf",
+   "second": "obsessive",
+   "why": "A parallel-universe Akashi whose life broke at one loss: scarred and cold, he refuses to get friendly (\"I'm not here to be pals\"), working any dirty job to find his vanished childhood friend, with a will closer to obsession than hope.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E2%87%8C%E3%82%A2%E3%82%AB%E3%82%B7"
+  },
+  {
+   "name": "Gaisei",
+   "jp": "ガイセイ",
+   "role": "both",
+   "archetype": "blood knight",
+   "second": null,
+   "why": "A pawnshop bodyguard who finds joy only in honing his technique and beating strong opponents, smiling coldly as he charges into any battle, and otherwise just spacing out; he speaks with humble politeness.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AC%E3%82%A4%E3%82%BB%E3%82%A4"
+  },
+  {
+   "name": "Zaniah",
+   "jp": "ザニア",
+   "role": "both",
+   "archetype": "lovable rogue",
+   "second": "ojou-sama",
+   "why": "A self-styled phantom thief (a woman) raised like a princess by a slum family, so haughty and competitive (\"Oh-hohoho!\"), who steals to repay that family and cannot be stopped once she decides.",
+   "basis": "personality section",
+   "confidence": "medium",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B6%E3%83%8B%E3%82%A2"
+  },
+  {
+   "name": "Shiratori",
+   "jp": "シラトリ",
+   "role": "both",
+   "archetype": "knight templar",
+   "second": null,
+   "why": "The former Enoshi-Man, humble and self-effacing, but with a fierce view of what heroes must be, willing to dirty his own hands as a villain to protect heroes, a two-sidedness the profile names outright.",
+   "basis": "personality section",
+   "confidence": "high",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B7%E3%83%A9%E3%83%88%E3%83%AA"
+  },
+  {
+   "name": "Yotaro",
+   "jp": "ヨウタロウ",
+   "role": "sidekick",
+   "archetype": "in it for the money",
+   "second": null,
+   "why": "An antiques dealer whose wiki profile is empty; his lines push his wares, promise he will \"leave no trail\", and make Gaisei pay off what he breaks.",
+   "basis": "voice lines or story",
+   "confidence": "low",
+   "url": "https://wikiwiki.jp/live-a-hero/%E3%83%A8%E3%82%A6%E3%82%BF%E3%83%AD%E3%82%A6"
+  },
+  {
+   "name": "Kalonzo",
+   "jp": "カロンゾ",
+   "role": "npc",
+   "archetype": "consummate professional",
+   "second": "the stoic",
+   "why": "A monster-extermination company hero from the event \"Heroes' Blues\" whom the wiki describes as a taciturn hero who carries out his assigned missions matter-of-factly.",
+   "basis": "judgement from a short profile",
+   "confidence": "low",
+   "url": "https://wikiwiki.jp/live-a-hero/%E6%9C%AA%E5%AE%9F%E8%A3%85%E3%82%AD%E3%83%A3%E3%83%A9"
+  },
+  {
+   "name": "Remedy (Xeno Melide)",
+   "jp": "⇌メリデ",
+   "role": "npc",
+   "archetype": "showman",
+   "second": null,
+   "why": "The other-universe Melide with the hero name \"Remedy\", described as having a nature that always wants to be praised, unlike the quiet Melide.",
+   "basis": "judgement from a short profile",
+   "confidence": "low",
+   "url": "https://wikiwiki.jp/live-a-hero/%E6%9C%AA%E5%AE%9F%E8%A3%85%E3%82%AD%E3%83%A3%E3%83%A9"
+  },
+  {
+   "name": "Branch",
+   "jp": "分枝(ブランチ)",
+   "role": "npc",
+   "archetype": "obsessive",
+   "second": "loyal retainer",
+   "why": "A Broker look-alike from Part 2 Chapter 4 who calls himself the protagonist's servant, aims to defeat the first hero, has no interest in anything but that goal and acts for efficiency.",
+   "basis": "judgement from a short profile",
+   "confidence": "low",
+   "url": "https://wikiwiki.jp/live-a-hero/%E6%9C%AA%E5%AE%9F%E8%A3%85%E3%82%AD%E3%83%A3%E3%83%A9"
+  }
+ ],
+ "proposed": [
+  {
+   "name": "adventurer",
+   "aliases": [
+    "explorer",
+    "thrill-seeker",
+    "wanderer"
+   ],
+   "what": "Restless and curious; always off to the next ruin, road or horizon to see it firsthand.",
+   "family": "cheerful",
+   "gender": "any",
+   "sample": "a restless explorer of old ruins",
+   "fits": [
+    "Brave",
+    "Reckless",
+    "Fickle"
+   ],
+   "clashes": [
+    "Craven",
+    "Lazy"
+   ],
+   "characters": [
+    "Marfik",
+    "Obsidius",
+    "Orbiter",
+    "Garbo",
+    "Alphecca"
+   ],
+   "pairs": "pairs with a temperament archetype (big kid, big brother mentor, innocent sweetheart, knight in shining armor)",
+   "nearest": "wild barbarian / gambler / mad scientist: they cover instinct, risk-for-its-own-sake and lab obsession, none covers curiosity that drives a person to go and see."
+  },
+  {
+   "name": "big kid",
+   "aliases": [
+    "manchild",
+    "kid at heart",
+    "overgrown boy"
+   ],
+   "what": "A grown adult with a child's glee; excitable, playful and easily carried away.",
+   "family": "cheerful",
+   "gender": "any",
+   "sample": "a grown man, a boy at heart",
+   "fits": [
+    "Gregarious",
+    "Reckless",
+    "Fickle"
+   ],
+   "clashes": [
+    "Calm",
+    "Temperate"
+   ],
+   "characters": [
+    "Fulei",
+    "Marfik",
+    "Rigza"
+   ],
+   "pairs": "pairs with a surface archetype it contrasts with (cool guy, smiling schemer, adventurer)",
+   "nearest": "genki: covers boundless energy but not the grown-up-on-the-outside, child-inside contrast these characters are built on; airhead implies empty-headed, which they are not."
+  },
+  {
+   "name": "by-the-book",
+   "aliases": [
+    "dutiful soldier",
+    "good soldier",
+    "company man",
+    "rule follower"
+   ],
+   "what": "Obedient and correct; follows orders and rules to the letter and buries their own wants.",
+   "family": "stoic",
+   "gender": "any",
+   "sample": "a by-the-book officer of the guard",
+   "fits": [
+    "Diligent",
+    "Honest",
+    "Humble"
+   ],
+   "clashes": [
+    "Fickle",
+    "Reckless",
+    "Deceitful"
+   ],
+   "characters": [
+    "Sadayoshi",
+    "Android Soldier",
+    "Digram"
+   ],
+   "pairs": "pairs with the stoic, strict disciplinarian or loyal retainer",
+   "nearest": "loyal retainer serves a person, strict disciplinarian imposes order on others, honor-bound keeps personal oaths; none is the soldier who simply obeys the rulebook and the chain of command (the designer's Sadayoshi reference)."
+  }
+ ],
+ "counts": {
+  "earnest hard worker": 8,
+  "laid-back": 7,
+  "mad scientist": 7,
+  "mysterious": 7,
+  "gentle giant": 6,
+  "hot-blooded": 6,
+  "obsessive": 6,
+  "adventurer": 5,
+  "boisterous bruiser": 5,
+  "earnest rookie": 5,
+  "hero otaku": 5,
+  "kuudere": 5,
+  "loyal retainer": 5,
+  "silent protector": 5,
+  "strict perfectionist": 5,
+  "tsundere": 5,
+  "big brother mentor": 4,
+  "cowardly lion": 4,
+  "deredere": 4,
+  "genki": 4,
+  "lone wolf": 4,
+  "lovable rogue": 4,
+  "nice guy": 4,
+  "showman": 4,
+  "the stoic": 4,
+  "big kid": 3,
+  "by-the-book": 3,
+  "consummate professional": 3,
+  "in it for the money": 3,
+  "innocent sweetheart": 3,
+  "klutz": 3,
+  "lecher": 3,
+  "ojou-sama": 3,
+  "shrinking violet": 3,
+  "strict disciplinarian": 3,
+  "vengeful": 3,
+  "brilliant but lazy": 2,
+  "cloudcuckoolander": 2,
+  "cool guy": 2,
+  "daddy": 2,
+  "delinquent": 2,
+  "drunkard": 2,
+  "gentleman": 2,
+  "jerk with a heart of gold": 2,
+  "knight in shining armor": 2,
+  "knight in sour armor": 2,
+  "lazy slacker": 2,
+  "loose cannon": 2,
+  "narcissist": 2,
+  "smiling schemer": 2,
+  "sweetheart": 2,
+  "the reliable one": 2,
+  "tomboy": 2,
+  "trickster": 2,
+  "airhead": 1,
+  "blood knight": 1,
+  "casanova": 1,
+  "curmudgeon": 1,
+  "dandere": 1,
+  "death seeker": 1,
+  "extreme doormat": 1,
+  "foodie": 1,
+  "gambler": 1,
+  "gruff grump": 1,
+  "gyaru": 1,
+  "heartless sellsword": 1,
+  "holy saint": 1,
+  "knight templar": 1,
+  "know-it-all": 1,
+  "nervous wreck": 1,
+  "noble demon": 1,
+  "onee-san": 1,
+  "paper tiger": 1,
+  "proud warrior": 1,
+  "recluse": 1,
+  "smug tease": 1,
+  "stepford smiler": 1,
+  "two-faced": 1,
+  "wide-eyed idealist": 1,
+  "zealot": 1
+ },
+ "unused": [
+  "team mom",
+  "yamato nadeshiko",
+  "hajidere",
+  "himbo",
+  "himedere",
+  "kamidere",
+  "aloof prince",
+  "ice queen",
+  "paranoid",
+  "hinedere",
+  "brutally honest",
+  "spoiled rich snob",
+  "bad boy",
+  "bully",
+  "sourpuss",
+  "queen bee",
+  "sadist",
+  "yandere",
+  "psycho for hire",
+  "combat sadomasochist",
+  "affably evil",
+  "control freak",
+  "manipulator",
+  "smug snake",
+  "flatterer",
+  "smooth talker",
+  "miser",
+  "kanedere",
+  "freeloader",
+  "opportunist",
+  "nemuidere",
+  "crusader",
+  "honor-bound",
+  "superstitious",
+  "lovable coward",
+  "dirty coward",
+  "braggart soldier",
+  "chuunibyou",
+  "wild barbarian",
+  "mood swinger",
+  "dumb muscle",
+  "lusty",
+  "femme fatale",
+  "yottadere",
+  "kekkondere",
+  "shameless flirt",
+  "secret pervert",
+  "jaded cynic",
+  "deadpan snarker",
+  "shundere",
+  "tough survivor",
+  "zen master"
+ ],
+ "compoundsSeen": [
+  {
+   "label": "hero otaku",
+   "characters": 5,
+   "atoms": [
+    "otaku",
+    "hero worshipper"
+   ]
+  },
+  {
+   "label": "earnest hard worker",
+   "characters": 8,
+   "atoms": [
+    "earnest",
+    "hard worker"
+   ]
+  },
+  {
+   "label": "earnest rookie",
+   "characters": 5,
+   "atoms": [
+    "earnest",
+    "rookie"
+   ]
+  },
+  {
+   "label": "gentle giant",
+   "characters": 6,
+   "atoms": [
+    "gentle",
+    "giant"
+   ]
+  },
+  {
+   "label": "innocent sweetheart",
+   "characters": 3,
+   "atoms": [
+    "innocent",
+    "sweetheart"
+   ]
+  },
+  {
+   "label": "boisterous bruiser",
+   "characters": 5,
+   "atoms": [
+    "boisterous",
+    "bruiser"
+   ]
+  },
+  {
+   "label": "big brother mentor",
+   "characters": 4,
+   "atoms": [
+    "big brother",
+    "mentor"
+   ]
+  },
+  {
+   "label": "brilliant but lazy",
+   "characters": 2,
+   "atoms": [
+    "genius",
+    "lazy"
+   ]
+  },
+  {
+   "label": "heartless sellsword",
+   "characters": 1,
+   "atoms": [
+    "heartless",
+    "sellsword"
+   ]
+  },
+  {
+   "label": "silent protector",
+   "characters": 5,
+   "atoms": [
+    "quiet",
+    "protector"
+   ]
+  },
+  {
+   "label": "smiling schemer",
+   "characters": 2,
+   "atoms": [
+    "genial",
+    "schemer"
+   ]
+  },
+  {
+   "label": "jerk with a heart of gold",
+   "characters": 2,
+   "atoms": [
+    "jerk",
+    "heart of gold"
+   ]
+  },
+  {
+   "label": "lovable rogue",
+   "characters": 4,
+   "atoms": [
+    "charmer",
+    "rogue"
+   ]
+  },
+  {
+   "label": "noble demon",
+   "characters": 1,
+   "atoms": [
+    "wicked",
+    "principled"
+   ]
+  },
+  {
+   "label": "proud warrior",
+   "characters": 1,
+   "atoms": [
+    "proud",
+    "warrior"
+   ]
+  },
+  {
+   "label": "holy saint",
+   "characters": 1,
+   "atoms": [
+    "serene",
+    "devout"
+   ]
+  },
+  {
+   "label": "strict perfectionist",
+   "characters": 5,
+   "atoms": [
+    "strict",
+    "perfectionist"
+   ]
+  },
+  {
+   "label": "knight in sour armor",
+   "characters": 2,
+   "atoms": [
+    "grumbler",
+    "do-gooder"
+   ]
+  },
+  {
+   "label": "cowardly lion",
+   "characters": 4,
+   "atoms": [
+    "coward",
+    "brave when it counts"
+   ]
+  },
+  {
+   "label": "mad scientist",
+   "characters": 7,
+   "atoms": [
+    "reckless",
+    "genius"
+   ]
+  }
+ ],
+ "leftOut": [
+  {
+   "name": "Protagonist (主人公)",
+   "why": "The player character (a new operator, sidekick-only in game); the wiki gives a role and backstory but no personality to assign."
+  },
+  {
+   "name": "Broker (介在者 ブローカー)",
+   "why": "The main villain; the wiki page I read lists his scenario appearances but gives no personality text."
+  },
+  {
+   "name": "Velgard (ヴェルガルド)",
+   "why": "Part 2 Chapter 3 NPC; profile says only who he is and that he controls plant growth."
+  },
+  {
+   "name": "Arterid (アーテリッド)",
+   "why": "Part 2 Chapter 4 probe-unit NPC; profile describes his function, not a personality."
+  },
+  {
+   "name": "Marcious (マルシャス)",
+   "why": "Event NPC; described only as a renowned gourmet hero."
+  },
+  {
+   "name": "Gengetsu (ゲンゲツ)",
+   "why": "Event NPC; described only as a prosthetist hero called \"Steel Aid\"."
+  },
+  {
+   "name": "Amekuni (アメクニ)",
+   "why": "Event NPC observer; the page gives name lore, no personality."
+  },
+  {
+   "name": "Gatekeeper (門番), Niko (ニコ), Kuran (クラン■■), Rad (ラッド), Regulus (レグルス), the Warden Industrial president",
+   "why": "Silhouette-only or merely mentioned characters with one line or none about them."
+  },
+  {
+   "name": "Mob units: cultists (教団信徒), maids (メイド), rangers (レンジャー)",
+   "why": "Unnamed crowd enemies with no personality."
+  },
+  {
+   "name": "Seasonal and event versions (e.g. Sadayoshi the \"Free\" swimsuit version)",
+   "why": "Counted once under the base character; only Xeno Akashi and Remedy are separate people with clearly different personalities, so they have their own rows."
+  }
+ ],
+ "unread": [],
+ "sources": [
+  {
+   "site": "wikiwiki.jp/live-a-hero (Japanese fan wiki)",
+   "how": "Downloaded the list pages ID別 (heroes), サイドキック/ID別 (sidekicks), 所属事務所別 (by office) and 未実装キャラ (NPCs), then every character page (121). Read each page's profile (サイドストーリー, パーソナルデータ1/2) and voice lines (contract, あなたについて, 日常会話); profile text translated by me. The site rate-limits hard (HTTP 429), so pages were fetched slowly with curl.",
+   "fetched": true
+  },
+  {
+   "site": "wikiwiki.jp/live-a-hero 世界観・キャラ用語集 (glossary)",
+   "how": "Checked for Broker and protagonist personality; found none.",
+   "fetched": true
+  },
+  {
+   "site": "WebFetch of the same wiki",
+   "how": "Used for Sensaku and Faden before the rate limit blocked it; a parallel burst returned 429 for the rest.",
+   "fetched": true
+  },
+  {
+   "site": "allthetropes.org/wiki/Live_A_Hero",
+   "how": "404, no page.",
+   "fetched": false
+  },
+  {
+   "site": "tvtropes.org Characters/LiveAHero",
+   "how": "Not fetched (the brief says it refuses); seen only in search results.",
+   "fetched": false
+  },
+  {
+   "site": "animecharactersdatabase.com source 108096",
+   "how": "Seen in search results as a partial English cast list; not needed.",
+   "fetched": false
+  }
+ ],
+ "notes": "The list covered this cast well: 119 of 124 rows take their main archetype from the list, and the misses grouped into three missing atoms (adventurer, big kid, by-the-book; 5 rows use one as the main archetype and 6 more as the second), the last one for the designer's own Sadayoshi reference. Live A Hero leans on warm and earnest male types: gentle giants, hot-blooded heroes, rookies, laid-back or lazy geniuses, mad-scientist inventors, loyal retainers, silent protectors, lechers and playboys, kuudere and tsundere men, and fathers to their crew. Male types the list lacks or only half-covers: a male mother hen (team mom is women-only; Baroley the worrier and Thuban the hugging father fit it), the bluff conqueror or warlord (Norbrand), the free-spirited royal (Alphecca), and a plain 'otaku' atom (hero otaku was stretched over idol, film and blade fans: Sensaku, Bagel; Barte and Vlaham got obsessive or gentleman instead). Generic units (Wolfman, Mercenary, Trainee and the like) are species templates with thin profiles, so they are low confidence; English names are my romanisations unless they are known star names, so check spellings against the English client. Least sure: Norbrand, Garbo, Vlaham, Sidemas, Fulei and Borealis, whose profiles stress backstory over temperament."
+}
