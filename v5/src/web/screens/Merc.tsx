@@ -10,12 +10,12 @@ import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ATTRS, JOBS, MOVES, typeLabel, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
 import {
-  P, ELEMENT_GLYPH, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
+  P, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
   tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, type StarUpRow,
 } from '../../engine/index';
 import { MOD } from '../../ai/prompts/common';
-import { CLASS_IMG, SKILL_ICON, byId, mercFace, mercImg, mercPlay, pct, r1, type Act, type Mood, type Pose } from '../look';
+import { CLASS_IMG, SKILL_ICON, TYPE_ICON, byId, mercFace, mercImg, mercPlay, pct, r1, type Act, type Mood, type Pose } from '../look';
 import { ChoiceBtn, Frames, SpeechBubble, Splash, type Send } from '../ui';
 import { StarRow, TraitIcon } from '../icons';
 import { AttrIcon } from '../AttrIcon';
@@ -199,7 +199,7 @@ function Abilities({ s, m }: { s: GameState; m: Merc }) {
           <span className="mc-arow">{`${f.cls} · ${f.improvised ? f.skill : f.style}`}</span>
           <span className="mc-arow">{v && <StarRow n={v.star} size="xs" tip={false} />}<span className="mc-lvb">{trainedLevel(m, sk)}</span>
             {f.improvised && <span className="mc-improv" data-testid="improvised" {...tip(['Improvised', improvisedText(), `no combat skill: fights as ${f.cls} with ${f.skill}`])}>IMPROVISED</span>}
-            {b?.mods.map((x, i) => <span key={i} className="mc-mod" aria-hidden="true">{x.mod === 'to' ? ELEMENT_GLYPH[typeLabel(x.type)] ?? ELEMENT_GLYPH[x.type ?? ''] ?? '✨' : MOD_ICON[x.mod] ?? '✨'}</span>)}</span>
+            {b?.mods.map((x, i) => <span key={i} className="mc-mod" aria-hidden="true">{x.mod === 'to' ? TYPE_ICON[x.type ?? ''] ?? '✨' : MOD_ICON[x.mod] ?? '✨'}</span>)}</span>
           <span className="mc-arow">{f.moveRule}</span>
         </span>
       </span>

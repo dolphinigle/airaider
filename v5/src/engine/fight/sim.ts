@@ -73,7 +73,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
   }
 
   const typeMult = (type: DamageType | null): number =>
-    !type ? 1 : type === input.weak ? F.typeWeak : type === input.resist ? (input.immune ? F.typeImmune : F.typeResist) : 1; // D-0295; Spirit: no type
+    !type ? 1 : type === input.weak ? F.typeWeak : type === input.resist ? (input.immune ? F.typeImmune : F.typeResist) : 1; // D-0295; null: a foe's hit (untyped)
   const typeTag = (type: DamageType | null): string => {
     const k = typeMult(type);
     return k === 1 ? '' : k > 1 ? `weak to ${typeLabel(type)}` : k > 0 ? `resists ${typeLabel(type)}` : `immune to ${typeLabel(type)}`;

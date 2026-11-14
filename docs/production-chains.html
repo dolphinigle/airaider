@@ -258,7 +258,7 @@ const MAKE = [
     ["juice", [["fruit"]]], ["tea", [["herbs", "juice"], ["herbs", "honey"], ["herbs", "water", "milk"]], "fruit, honey or milk tea"],
     ["beer", [["grain", "pottery"]], "Brewery upgrade; pottery is the jar"], ["wine", [["fruit", "pottery"]], "Brewery upgrade; pottery is the jar"],
     ["gruel", [["grain", "water"]]]]],
-  ["Shrine", "Spirit", [["holy essence", [["sweets", "oil"]]]]],
+  ["Shrine", "Spirit", [["spirit essence", [["sweets", "oil"]]]]],
   ["Laboratory", "Magic (D-0574: the one Magic building)", [["lightning essence", [["iron", "glassware"]]], ["frost essence", [["potion", "water"]]], ["fire essence", [["spirits", "stone"]]], ["dark essence", [["beasts", "ink"]]], ["strong fertilizer", [["lightning essence", "fertilizer"]]]]],
 ];
 // Building materials, a rough guide to what each tier's building costs look like (designer): wood T1 · planks, stone T2 · iron, clay T3 · steel, glassware T4.
@@ -269,7 +269,7 @@ const GOOD_TIER = {
   "vegetables": 1, "flax": 1, "herbs": 1, "wood": 1, "water": 1, "linen": 1,
   "grain": 2, "fruit": 2, "flowers": 2, "milk": 2, "meat": 2, "hides": 2, "fish": 2, "coal": 2, "woodenware": 2, "planks": 2, "rope": 2, "games": 2, "parchment": 2, "leather": 2, "basic clothes": 2, "boots": 2, "bandages": 2, "oil": 2, "soap": 2, "salve": 2, "juice": 2, "gruel": 2,
   "wool": 3, "honey": 3, "fertilizer": 3, "sand": 3, "iron ore": 3, "clay": 3, "pottery": 3, "practice weapons": 3, "cloak": 3, "belts and clasps": 3, "iron": 3, "steel": 3, "iron tools": 3, "steel tools": 3, "glassware": 3, "cages": 3, "spirits": 3, "potion": 3, "meal": 3, "bread": 3, "cheese": 3, "tea": 3, "beer": 3, "wine": 3,
-  "beasts": 4, "gems": 4, "stone": 2, "salt": 4, "fine clothes": 4, "fine boots": 4, "jewelry": 4, "dye": 4, "medicines": 4, "liqueur": 4, "ink": 4, "feast": 4, "sweets": 4, "frost essence": 4, "holy essence": 4, "dark essence": 4, "fire essence": 4, "lightning essence": 4, "strong fertilizer": 4,
+  "beasts": 4, "gems": 4, "stone": 2, "salt": 4, "fine clothes": 4, "fine boots": 4, "jewelry": 4, "dye": 4, "medicines": 4, "liqueur": 4, "ink": 4, "feast": 4, "sweets": 4, "frost essence": 4, "spirit essence": 4, "dark essence": 4, "fire essence": 4, "lightning essence": 4, "strong fertilizer": 4,
 };
 // Consumers. [label, goods] ; goods [] = a room or service with no upkeep.
 const NEEDS = {
@@ -287,7 +287,7 @@ const NEEDS = {
     4: [["Fine clothes", ["fine clothes"]], ["Jewelry", ["jewelry"]], ["Fine boots", ["fine boots"]]]},
   Medicine: {1: [["Herbs", ["herbs"]]], 2: [["Bandages", ["bandages"]], ["Salve", ["salve"]], ["Splints", ["planks"]]],
     3: [["Potions", ["potion"]], ["Surgery", ["iron tools"]], ["Spirits", ["spirits"]]],
-    4: [["Medicines", ["medicines"]], ["Holy essence", ["holy essence"]], ["Prosthetics", ["steel tools"]]]},
+    4: [["Medicines", ["medicines"]], ["Spirit essence", ["spirit essence"]], ["Prosthetics", ["steel tools"]]]},
   Entertainment: {1: [["Common Room", []]], 2: [["Den", []], ["Games", ["games"]]], 3: [["Brawling Cage", ["bandages"]]],
     4: [["Theatre", ["fine clothes"]], ["Magicians", ["lightning essence"]]]},
 };
@@ -344,7 +344,7 @@ const BUILDINGS = [
     ["Farm", "settled", job("Farmer", "Nature", 0), ["vegetables"], "Unlocks around tier 1.",
       [["y", "flax", 1], ["y", "grain", 2], ["y", "fruit", 2], ["y", "flowers", 2], ["t", "Watering", 2, ["water"]], ["t", "Fertilizing", 3, ["fertilizer"]], ["t", "Rich Soil", 4, ["strong fertilizer"]]], "", ""],
     ["Pasture", "settled", job("Herder", "Animal Handling", 0), ["milk"], "Unlocks around tier 2.",
-      [["y", "meat", 2], ["y", "hides", 2], ["y", "wool", 3], ["y", "honey", 3], ["y", "fertilizer", 3], ["y", "beasts", 4], ["t", "Animal Treats", 2, ["gruel"]], ["t", "Salt Lick", 4, ["salt"]], ["t", "Blessed Herd", 4, ["holy essence"]]], "", "Honey from flowers; beasts from cages + meat."],
+      [["y", "meat", 2], ["y", "hides", 2], ["y", "wool", 3], ["y", "honey", 3], ["y", "fertilizer", 3], ["y", "beasts", 4], ["t", "Animal Treats", 2, ["gruel"]], ["t", "Salt Lick", 4, ["salt"]], ["t", "Blessed Herd", 4, ["spirit essence"]]], "", "Honey from flowers; beasts from cages + meat."],
     ["Hunter's Lodge", "settled", job("Hunter", "Survival", 0), ["herbs"], "Unlocks around tier 1.",
       [["y", "meat", 2], ["y", "hides", 2], ["y", "fish", 2], ["t", "Snares", 2, ["rope"]], ["t", "Gear Belts", 3, ["belts and clasps"]], ["t", "Cage Traps", 3, ["cages"]]], "", ""],
     ["Work Yard", "settled", job("Laborer", "Athletics", 0), ["wood"], "Unlocks around tier 1.",
@@ -352,7 +352,7 @@ const BUILDINGS = [
     ["Mine", "settled", job("Miner", "Mining", 0), ["coal"], "Unlocks around tier 2.",
       [["y", "stone", 2], ["y", "iron ore", 3], ["y", "gems", 4], ["t", "Lamps", 2, ["oil"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
   ]],
-  ["Workshops", "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The two magic workshops come around tier 4 in the research order and are thin on purpose, no toggles (D-0574): the Laboratory (any Magic merc) makes the four element essences, lightning first and the other three as recipe upgrades, plus strong fertilizer; the Shrine (any Spirit merc) makes holy essence.", [
+  ["Workshops", "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The two magic workshops come around tier 4 in the research order and are thin on purpose, no toggles (D-0574): the Laboratory (any Magic merc) makes the four element essences, lightning first and the other three as recipe upgrades, plus strong fertilizer; the Shrine (any Spirit merc) makes spirit essence.", [
     ["Workshop", "settled", job("Carpenter", "Crafting", 0), ["woodenware"], "Unlocks around tier 2.",
       [["y", "rope", 2], ["y", "planks", 2], ["y", "games", 2], ["y", "parchment", 2], ["y", "practice weapons", 3], ["y", "clay", 3], ["y", "pottery", 3], ["y", "salt", 4], ["t", "Blueprints", 2, ["parchment"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
     ["Tailor", "settled", job("Tailor", "Tailoring", 0), ["linen"], "Unlocks around tier 1.",
@@ -363,7 +363,7 @@ const BUILDINGS = [
       [["y", "soap", 2], ["y", "salve", 2], ["y", "spirits", 3], ["y", "potion", 3], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["t", "Clean Water", 2, ["water"]], ["t", "Coal Burner", 3, ["coal"]], ["t", "Glassware", 4, ["glassware"]]], "", ""],
     ["Kitchen", "settled", job("Cook", "Cooking", 0), ["gruel"], "Unlocks around tier 2.",
       [["y", "juice", 2], ["y", "bread", 3], ["y", "cheese", 3], ["y", "meal", 3], ["y", "tea", 3], ["y", "beer", 3], ["y", "wine", 3], ["y", "feast", 4], ["y", "sweets", 4], ["t", "Firewood", 2, ["wood"]], ["t", "Iron Pots", 3, ["iron tools"]], ["t", "Ice Cellar", 4, ["frost essence"]]], "", ""],
-    ["Shrine", "settled", job("Priest", "Spirit", 0), ["holy essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles.", [], "", ""],
+    ["Shrine", "settled", job("Priest", "Spirit", 0), ["spirit essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles.", [], "", ""],
     ["Laboratory", "settled", job("Mage", "Magic", 0), ["lightning essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles. Any Magic merc, whatever its element, makes every element's essence here.", [["y", "frost essence", 4], ["y", "fire essence", 4], ["y", "dark essence", 4], ["y", "strong fertilizer", 4]], "", ""],
   ]],
   ["Morale", "One core building per need, built from tier 1 (Morale research tree, apart from Production). Mercs consume a need's goods only through its building, and each good is a toggle bought as an upgrade at its need tier (the Goods tab's need tables). Morale Jobs have a set max, never unlimited.", [

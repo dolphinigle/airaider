@@ -21,11 +21,11 @@ export { matchups, traitWants, type Matchup } from './matchup';
 
 const EPS = 1e-9;
 
-/** A merc's attack type (D-0561 item 5): a conversion's, else Magic's rolled type, else Physical; Spirit: none (D-0631: an improvised attack's alike). */
-export function attackType(m: Merc): DamageType | null {
+/** A merc's attack type (D-0561 item 5): a conversion's, else Magic's rolled type, else Spirit's own (D-0633), else Physical (D-0631: an improvised attack's alike). */
+export function attackType(m: Merc): DamageType {
   const b = attackOf(m);
   const conv = b?.mods.find(x => x.mod === 'to')?.type;
-  return conv ?? (b?.skill === 'Spirit' ? null : b?.skill === 'Magic' ? b.type ?? 'Fire' : 'Physical');
+  return conv ?? (b?.skill === 'Spirit' ? 'Spirit' : b?.skill === 'Magic' ? b.type ?? 'Fire' : 'Physical');
 }
 
 /**

@@ -189,7 +189,7 @@ Every relic has the same shape (D-0299, D-0427):
 | **Type** | Required, one of eight: Furniture, Decor, Tool, Literature, Baubles, Restraint, Equipment ("Decorative Equipment" in game), Provision. No subtypes |
 | **Level** | The ticket level the Material came from; static; it only caps quality stars |
 | **Craftsmanship** | Always there; from the Material's base star, lowered by the forge's picks, drawn from a bell curve |
-| **Qualities, 2–4** | Written "Group: Value". Found on the Material (1–2): **Element** (6: Enchanted: Fire, Ice, Thunder, Holy, Dark, Physical), **Style** (11), **Attribute** (5: STR, DEX, INT, CHA, CON). Forged (1–2): **Skill** (19: the 17 non-battle skills, Combat, Magic) |
+| **Qualities, 2–4** | Written "Group: Value". Found on the Material (1–2): **Element** (6, the damage types' names, D-0635: Enchanted: Fire, Frost, Lightning, Spirit, Dark, Physical; were Ice, Thunder, Holy), **Style** (11), **Attribute** (5: STR, DEX, INT, CHA, CON). Forged (1–2): **Skill** (19: the 17 non-battle skills, Combat, Magic) |
 | **Traits, 0–2** | Binary, no star, mild; the forge rolls them, unaimed |
 
 - **Styles, each linked to races** (D-0299): Elven (elf), Tribal (wolfkin), Arabesque (catfolk), Ancient (dragonkin), Martial (orc), Rustic (northern human), Medieval (western human), Japanese (eastern human), Tropical (southern human), Classical, Gothic. A Style's stars are its beauty.

@@ -29,7 +29,7 @@ export const TRAIT_GLYPH: Record<string, string> = {
 /** A trait kind's glyph, for a trait with none of its own (a background, an injury). */
 export const TRAIT_KIND_GLYPH: Record<string, string> = { race: '🧬', gender: '⚥', background: '🎒', body: '🧍', mark: '✳️', personality: '💭', mood: '🌤️', injury: '✚', style: '🤺' };
 export const TYPE_GLYPH: Record<string, string> = { Furniture: '🪑', Decor: '🖼️', Tool: '🔧', Literature: '📖', Baubles: '💎', Restraint: '⛓️', Equipment: '🧥', Provision: '🥫' };
-export const ELEMENT_GLYPH: Record<string, string> = { Fire: '🔥', Ice: '🧊', Thunder: '🌩️', Holy: '☀️', Dark: '🌚', Physical: '🪨' };
+export const ELEMENT_GLYPH: Record<string, string> = { Fire: '🔥', Frost: '🧊', Lightning: '🌩️', Spirit: '💫', Dark: '🌚', Physical: '🪨' }; // D-0635: one glyph per damage-type name
 export const STYLE_GLYPH: Record<string, string> = {
   Elven: '🌙', Tribal: '🥁', Arabesque: '🕌', Ancient: '🏛️', Martial: '🥋', Rustic: '🌾', Medieval: '🏰', Japanese: '⛩️', Tropical: '🌴', Classical: '🎻', Gothic: '🦇',
 };
@@ -55,7 +55,7 @@ export const GOOD_GLYPH: Record<string, string> = {
   'basic clothes': '👕', boots: '🥾', cloak: '🧥', 'belts and clasps': '🧷', 'fine clothes': '👗', 'fine boots': '👢', bandages: '🩹', iron: '🧲', steel: '🔩',
   jewelry: '💍', 'iron tools': '🛠️', 'steel tools': '🪛', glassware: '🫙', cages: '🪤', oil: '🫒', soap: '🧼', dye: '🎨', salve: '🧴', spirits: '🥃',
   potion: '🧪', medicines: '💊', liqueur: '🍸', ink: '🖋️', meal: '🍲', feast: '🍗', bread: '🍞', cheese: '🧀', sweets: '🍬', juice: '🧃', tea: '🫖',
-  beer: '🍻', wine: '🍷', gruel: '🍚', 'frost essence': '❄️', 'holy essence': '🌟', 'dark essence': '🌑', 'fire essence': '🔥', 'lightning essence': '⚡',
+  beer: '🍻', wine: '🍷', gruel: '🍚', 'frost essence': '❄️', 'spirit essence': '💫', 'dark essence': '🌑', 'fire essence': '🔥', 'lightning essence': '⚡',
   'strong fertilizer': '🪴',
 };
 export const goodGlyph = (good: string): string => GOOD_GLYPH[good] ?? '📦';

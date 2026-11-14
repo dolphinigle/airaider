@@ -17,6 +17,7 @@
 
 import { memo, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { FightHit, Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
+import { typeLabel } from '../../engine/data';
 import { P, attackOf, bestSkill, checkPreview, choices, improvisedText, maxHp, modLabel, nextFight, restClear, step, styleOf } from '../../engine/index';
 import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, mercImg, pct, stillPose, tokenLabel, type Act, type Pose } from '../look';
 import { Face, HpBar, Sprite, Stars, preloadArt, preloadUnit } from '../ui';
@@ -691,7 +692,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
   ));
   const foeIdx = (id: string): number => foesShown.findIndex(f => f.id === id); // four or more foes: every other one's bars sit higher
   const lines = log.flatMap(l => { const t = shownLine(l.text); return t == null ? [] : [{ ...l, text: t }]; });
-  const about = [q.title, `${cap(q.difficulty)} · level ${q.level} · ${q.family}`, q.weak ? `weak to ${q.weak}, resists ${q.resist}` : null];
+  const about = [q.title, `${cap(q.difficulty)} · level ${q.level} · ${q.family}`, q.weak ? `weak to ${typeLabel(q.weak)}, ${q.immune ? 'immune to' : 'resists'} ${typeLabel(q.resist)}` : null];
   return (
     <section className="screen run">
       <div className="r-top" data-testid="run-top">

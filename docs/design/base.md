@@ -42,7 +42,7 @@ The Contracts Office unlocks the weekly [board](requests.md) of Supply, Merc loa
 | Workshop | Smithy | Smith (Smithing, unlimited) | no good until its metal upgrades |
 | Workshop | Alchemy Lab | Alchemist (Alchemy, unlimited) | oil |
 | Workshop | Kitchen | Cook (Cooking, unlimited) | gruel |
-| Workshop | Shrine | Priest (Spirit, unlimited) | holy essence |
+| Workshop | Shrine | Priest (Spirit, unlimited) | spirit essence |
 | Workshop | Laboratory | Mage (Magic, unlimited) | lightning essence; frost, fire and dark essence and strong fertilizer are its recipe upgrades (D-0574: the one Magic building, any Magic merc whatever its element) |
 | Morale | Bathhouse | Attendant (Doctor, 1) | Hygiene: hot bath (wood) |
 | Morale | Mess Hall | Server (Cooking, 1) | Food: raw vegetables |

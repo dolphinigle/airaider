@@ -59,7 +59,7 @@ export interface PrestigeEntry {
   cost: number;            // Prestige it holds while enabled
   disabled: boolean;       // D-0307: dark, holds nothing, runs at 0%
   eff: number;             // 0..1, set from the shortfall each week (D-0292, D-0308)
-  week: number;            // when bought / last enabled
+  week: number;            // when bought / last enabled or disabled
 }
 
 export interface PrestigeDetail { id: string; name: string; amount: number }

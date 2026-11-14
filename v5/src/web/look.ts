@@ -8,7 +8,7 @@ import UNIT_ART from './unit-art.json';
 
 /** X2: the skills' glyphs from the engine's one icon registry (data/icons.ts). */
 export const SKILL_ICON: Record<string, string> = { ...SKILL_GLYPH, ...BATTLE_GLYPH };
-export const TYPE_ICON: Record<string, string> = { Physical: '🗡️', Fire: '🔥', Frost: '❄️', Lightning: '⚡', Chaos: '🌀' };
+export const TYPE_ICON: Record<string, string> = { Physical: '🗡️', Fire: '🔥', Frost: '❄️', Lightning: '⚡', Chaos: '🌀', Spirit: '💫' };
 export const FAMILY_ICON: Record<string, string> = { Humanoid: '🧑', Beast: '🐗', Undead: '💀', Construct: '⚙️', Eldritch: '👁️', Unknown: '❓' };
 export const MOD_ICON: Record<string, string> = { Swarm: '🐜', 'Single target': '🎯', Evasive: '💨', Thorns: '🌵', Regenerating: '💚', Boss: '👑' };
 const GOOD_ICON: Record<string, string> = {
@@ -18,7 +18,7 @@ const GOOD_ICON: Record<string, string> = {
   'basic clothes': '👕', boots: '🥾', cloak: '🧥', 'belts and clasps': '🔗', 'fine clothes': '👗', 'fine boots': '👢', bandages: '🩹', iron: '⛓️',
   steel: '🔩', jewelry: '💍', 'iron tools': '🔨', 'steel tools': '🛠️', glassware: '🥂', cages: '🪤', oil: '🫒', soap: '🧼', dye: '🎨', salve: '🫙',
   spirits: '🥃', potion: '🧪', medicines: '💊', liqueur: '🍸', ink: '🖋️', meal: '🍲', feast: '🍗', bread: '🍞', cheese: '🧀', sweets: '🍬', juice: '🧃',
-  tea: '🍵', beer: '🍺', wine: '🍷', gruel: '🥣', 'frost essence': '🔵', 'holy essence': '⚪', 'dark essence': '🟣', 'fire essence': '🔴',
+  tea: '🍵', beer: '🍺', wine: '🍷', gruel: '🥣', 'frost essence': '🔵', 'spirit essence': '💫', 'dark essence': '🟣', 'fire essence': '🔴',
   'lightning essence': '🟡', 'strong fertilizer': '🧫',
 };
 export const goodIcon = (g: string): string => GOOD_ICON[g] ?? '📦';
@@ -121,8 +121,8 @@ export const classIcon = (cls: string): string => BATTLE_GLYPH[cls] ?? '⚔';
 export const CLASS_IMG: Record<string, string> = Object.fromEntries(['Melee', 'Ranged', 'Magic', 'Spirit'].map(c => [c, skillImg(c)]));
 /** Classes whose attack flies to its target (the GUI draws a bolt from attacker to target); Melee strikes in place. Looks only. */
 export const RANGED_CLASSES = new Set(['Ranged', 'Magic', 'Spirit']);
-/** The bolt's colour: its damage type (a conversion mod included); Spirit's untyped hit its own gold. */
-export const boltTone = (cls: string, type: string | null): string => (!type || cls === 'Spirit' ? 'holy' : type.toLowerCase());
+/** The bolt's colour: its damage type (a conversion mod included); the Spirit type its own gold. */
+export const boltTone = (cls: string, type: string | null): string => (!type || cls === 'Spirit' || type === 'Spirit' ? 'holy' : type.toLowerCase()); // the Spirit type's bolt: the holy gold
 
 export const PROPS: Record<string, string> = { chest: 'img/prop-chest.webp', open: 'img/prop-chest-open.webp', trap: 'img/prop-trap.webp', stone: 'img/prop-stone.webp' };
 /** Which prop stands in for a check (ui-ai.md Open details "Check props": one prop sheet later; the mock's three now). Looks only. */
@@ -160,7 +160,7 @@ const TILE_ART: Record<string, string[]> = {
   Smithy: ['iron', 'steel', 'iron tools', 'steel tools', 'glassware', 'cages', 'jewelry', 'empty'],
   'Alchemy Lab': ['oil', 'soap', 'salve', 'spirits', 'potion', 'dye', 'ink', 'medicines', 'liqueur', 'empty'],
   Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'feast', 'sweets', 'empty'],
-  Shrine: ['holy essence', 'empty'],
+  Shrine: ['spirit essence', 'empty'],
   Laboratory: ['lightning essence', 'frost essence', 'fire essence', 'dark essence', 'strong fertilizer', 'empty'], // D-0574
 };
 /** A tile's top view of the plot (or station), spaces as hyphens; null for a picture not drawn (the GUI draws the good's icon on its ground). */

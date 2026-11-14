@@ -16,7 +16,7 @@
 //   run     node by node; retreats when the next fight looks lost.
 //   reward / report: reveals, then on.
 
-import type { Choice, Command, Difficulty, GameState, Merc, Relic, ScreenName } from '../engine/types';
+import type { Choice, Command, Difficulty, GameState, Merc, PrestigeEntry, Relic, ScreenName } from '../engine/types';
 import {
   P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nextFight, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
@@ -661,6 +661,17 @@ const essential = (s: GameState, e: { building: string }): boolean =>
 /**
  * Held below in use (a Prestige dip): Disable the newest non-essential entry, so the shortfall never reaches the Prestige
  * buildings that would earn it back (D-0307: Disable frees Prestige at once; Enable later, no gold).
+ *
+ * E-0217: the goal is the next Prestige building's research and only Prestige stops it: free its cost, then buy it, as a player
+ * would (the building earns it back many times over; the entries come back through `enable` once held allows). Main's seed 1 sat
+ * at 1 free of the Garden's 5 from week 10 to 56, its mercs Morale-walled, with 6,000 gold banked.
+ * The plan has a fixed point by construction (D-0633 golden: seed 6 week 46 looped; D-0631's seed 1 week 48 before it): the
+ * purchase is decided first and Prestige is freed only when the entries that may go cover it; an entry switched this plan
+ * (`week` is the week it was bought or last switched) is never switched again this plan, here or by an `enable`; while Prestige
+ * freed this plan is unspent (an entry switched off this plan whose cost is still free: not a dip's, which only covered held),
+ * the purchase is read from every candidate (freeing lifts the wall, so the scored list drops it) and bought before anything
+ * else. D-0631's buy step stays: with any entry off, a covered Prestige research comes before a re-enable (a habit, not only
+ * that loop's guard: without it seed 5 re-enabled four old entries at week 8 instead of buying four Prestige buildings).
  */
 function prestigeAct(s: GameState): Act | null {
   const es = s.base.prestige.entries, inUse = es.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0);
@@ -668,28 +679,28 @@ function prestigeAct(s: GameState): Act | null {
     const e = [...es].reverse().find(x => !x.disabled && !essential(s, x));
     return e ? listed(s, { screen: 'research' }, { t: 'disable', entry: e.id }) : null;
   }
-  // E-0217: the goal is the next Prestige building's research and only Prestige stops it: Disable the newest entries that are no
-  // need's and not essential until its cost is free, as a player would (the building earns it back many times over; they come back
-  // through `enable` once held allows). Main's seed 1 sat at 1 free of the Garden's 5 from week 10 to 56, its mercs Morale-walled
-  // (the Morale upgrades cost Prestige) and the Library's Prestige flat, with 6,000 gold banked
-  // with an entry switched off (by this or a dip), a Prestige building's research the free Prestige now covers comes first, before
-  // any re-enable spends it (the goal's ranking drops once the wall lifts, so without this the disable and enable looped)
-  // (read from every candidate, not the scored list: with the wall freed the research's wall push goes and it fell off the list, so the
-  // re-enable took the Prestige back and the next Disable freed it again: D-0631's golden, seed 1 week 48, 600 picks)
+  const target = (c: Candidate | null | undefined): c is Candidate => !!c && c.kind === 'research' && category(c.building) === 'Prestige';
+  const walled = (c: Candidate | null | undefined): c is Candidate => target(c) && c.short.join() === 'Prestige';
+  const free = s.base.prestige.held - inUse, freeing = es.some(e => e.disabled && e.week === s.week && e.cost <= free);
+  // the buy (D-0631): with an entry off (freed this plan, or by a dip), a Prestige building's research the free Prestige covers
+  // comes before any re-enable spends it: the building earns the entries back
   if (es.some(e => e.disabled)) {
-    const r = rawCandidates(s).find(c => c.kind === 'research' && category(c.building) === 'Prestige' && !c.short.length);
+    const r = rawCandidates(s).find(c => target(c) && !c.short.length);
     const a = r && listed(s, { screen: 'research' }, { t: 'research', building: r.building });
     if (a) return a;
   }
-  // the goal starts it; once an entry is off, any such research carries it on (a part-freed wall can drop the goal's rank, and a
-  // re-enable then took the Prestige back: seed 1 looped at week 40)
-  const walled = (c: Candidate | null | undefined): c is Candidate => !!c && c.kind === 'research' && category(c.building) === 'Prestige' && c.short.join() === 'Prestige';
-  const g0 = wantedGoal(s), g = walled(g0) ? g0 : es.some(e => e.disabled) ? candidates(s).find(walled) : null;
-  const gap = g ? g.prestige - (s.base.prestige.held - inUse) : 0;
+  // the free: the goal (or, while freed Prestige is unspent, the purchase it was freed for), only when the entries that may go cover it
+  const g0 = wantedGoal(s);
+  const g = walled(g0) ? g0 : freeing ? rawCandidates(s).find(walled) : null;
+  const gap = g ? g.prestige - free : 0;
   if (!g || gap <= 0) return null;
-  const pool = [...es].reverse().filter(x => !x.disabled && x.cost > 0 && !essential(s, x) && !NEED_OF[x.building]);
-  if (pool.reduce((a, x) => a + x.cost, 0) < gap) return null;
-  return listed(s, { screen: 'research' }, { t: 'disable', entry: pool[0]!.id });
+  const pool = [...es].reverse().filter(x => !x.disabled && x.cost > 0 && x.week !== s.week && !essential(s, x) && !NEED_OF[x.building]);
+  if (pool.reduce((a, x) => a + x.cost, 0) < gap) return null; // the purchase cannot follow: free nothing
+  // exactly what it needs: the newest first, then drop any the rest covers without
+  const pick: PrestigeEntry[] = [];
+  for (let n = 0; n < gap && pool.length;) { const x = pool.shift()!; pick.push(x); n += x.cost; }
+  for (let k = 0; k < pick.length; k++) if (pick.reduce((a, x) => a + x.cost, 0) - pick[k]!.cost >= gap) pick.splice(k--, 1);
+  return listed(s, { screen: 'research' }, { t: 'disable', entry: pick[0]!.id });
 }
 
 /** Reveal every Unknown; hire recruits into free rooms (buying a room, or replacing the weakest merc, for a better one); keep captives (a captive ticket's Strangers, D-0428) into free pens; with the pens full, sell the weakest captive no buyer wants for a better one, else sell the Stranger. */
@@ -1640,7 +1651,7 @@ function rawCandidates(s: GameState): Candidate[] {
   }
   // re-enable what a dip made it Disable (no gold: D-0307), before buying more
   for (const e of s.base.prestige.entries) {
-    if (!e.disabled) continue;
+    if (!e.disabled || e.week === s.week) continue; // switched off this plan: it stays off until next week (prestigeAct)
     // a need building or the Infirmary comes back first; no margin: it was running before the dip
     const first = !!NEED_OF[e.building] || essential(s, e);
     out.push({ kind: 'enable', building: e.id, label: `enable ${e.label}`, score: first ? 99 : HABITS.enableScore, prestige: e.cost, gold: 0, wp: 0, materials: [], short: e.cost > free ? ['Prestige'] : [] });
