@@ -1,7 +1,7 @@
 ---
 id: D-0615
 title: The picture's archetype should be the merc's personality: a finding and a proposal
-status: proposed          # proposed | accepted | rejected | superseded
+status: rejected          # proposed | accepted | rejected | superseded
 date: 2026-11-14
 decided-by: claude      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # e.g. [D-0003]
@@ -32,6 +32,10 @@ The designer, 2026-11-14, reading the hand-written ideal greetings (E-0215), ver
 - The recruit AI call writes the Persona, the tone, the greeting and the card line from them, and the quest and end-of-week dialogue read them, so a tsundere reads as a tsundere everywhere and matches its face.
 - **Open with the designer:** (1) the rolled personality traits (they move attributes and Morale): keep them rolled apart (the chips can then contradict the character), or derive them from the archetype (one small table, archetype to one or two traits; coherent, and the trait roll stops being random); the proposal leans to deriving them. (2) Whether the picture should also stop changing when another skill overtakes (a face that changes is its own oddity). (3) FT-008, body type as a trait, is the same question for the row's `body`.
 - Not built. The hand-written ideal set gets a third part written from 36 table rows (archetype, personality, twist) so the designer can read what this gives before ruling.
+
+**Rejected by the designer, 2026-11-14, verbatim:** "no what im asking is, what fields do mercs in the game currently have? eg persona? examples entenes? what AI GENERATED fields they have? for image not matching ist because were using \"template\" images. in real game the images will be ai generated."
+
+So the picture is not the source of the character: the pictures are templates for now, and in the real game a merc's picture will be generated from the merc. The question that stays open is the other way round: whether a merc should carry an archetype and a twist of its own (the art table's persona format, which the designer called pretty good), written at recruit time, from which the lines and later the generated picture both follow.
 
 ## Consequences
 
