@@ -612,4 +612,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0630](D-0630-end-of-week-reactions-also-cover-a-rare-relic-forged-a-rare-.md) | End-of-week reactions also cover a rare relic forged, a rare recruit or unknown, how talented a newcomer is, and a good about to run out | accepted | designer | 2026-11-14 |
 | [D-0631](D-0631-an-improvised-attack-is-a-real-move-from-the-same-pools-at-h.md) | An improvised attack is a real move from the same pools at half effectiveness, shown like any other with an IMPROVISED tag | accepted | designer | 2026-11-14 |
 | [D-0632](D-0632-skill-star-up-for-gold-and-goods-is-switched-off-stars-rise-.md) | Skill Star-up for gold and goods is switched off; stars rise only by a very rare endgame item, not built yet | accepted | designer | 2026-11-14 |
+| [D-0633](D-0633-spirit-is-a-proper-sixth-damage-type-there-is-no-untyped-dam.md) | Spirit is a proper sixth damage type; there is no untyped damage | accepted | designer | 2026-11-14 |
 <!-- index:end -->
