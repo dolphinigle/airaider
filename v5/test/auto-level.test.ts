@@ -26,12 +26,12 @@ describe('automatic level-ups (D-0544)', () => {
     resolveWeek(s, [], []);
     expect(a.level).toBe(2);
     expect(a.xp).toBe(0);
-    expect(s.report!.xp![a.id]).toMatchObject({ about: 'leveled', leveled: { from: 1, to: 2 }, need: xpToNext(a) });
+    expect(s.report!.xp![a.id]).toMatchObject({ leveled: { from: 1, to: 2 }, need: xpToNext(a) });
     expect(b.level).toBe(9);
     expect(s.report!.xp![b.id]!.leveled).toBeUndefined();
-    expect(s.report!.xp![b.id]!.about).toBe('held');
+    expect(s.report!.notes!.find(n => n.unit === b.id)?.kind).toBe('held'); // D-0607: a held merc always speaks
     expect(s.report!.wages).toBe(wages0);             // this week's wages at the old level; the new wage starts next week
-    expect(s.report!.comments!.map(c => c.unit)).toContain(a.id); // a level-up ranks top
+    expect(s.report!.notes!.map(n => n.unit)).toContain(a.id); // a level-up ranks top (D-0600)
     expect(s.tally.levelUp).toBe(1);
   });
 

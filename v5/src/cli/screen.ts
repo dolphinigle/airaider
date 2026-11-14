@@ -90,7 +90,7 @@ const DID: Record<string, string> = { quest: 'quest', work: 'worked', lesson: 'l
 function xpLines(s: GameState): string[] {
   const r = s.report!, xp = r.xp;
   if (!xp) return [];
-  const say = new Set((r.comments ?? []).map(c => c.unit)), ups = r.skillUps ?? [];
+  const say = new Set((r.notes ?? []).map(c => c.unit)), ups = r.skillUps ?? [];
   const rows = [...s.roster.mercs, ...s.roster.thralls].flatMap(m => {
     const x = xp[m.id];
     if (!x || !(x.got > 0 || x.leveled || say.has(m.id) || (!m.thrall && x.need != null && x.after >= x.need))) return [];
@@ -116,7 +116,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
       `Week ${r.week} report${r.quest ? ` · quest: ${r.quest.title} (${r.quest.outcome})` : ' · no quest'}`,
       ...(r.events?.length ? [`  Events this week: ${r.events.join(', ')}`] : []),
       ...xpLines(s),
-      ...reportTalk(r).map(t => `  "${t.line}" (${unitName(s, t.unit)}${t.why ? `: ${t.why}` : ''})`), // D-0590: one dialogue block, the reason after the name
+      ...reportTalk(r).map(t => `  ${t.about === 'held' ? '! ' : ''}"${t.line}" (${unitName(s, t.unit)}${t.why ? `: ${t.why}` : ''})`), // D-0590: one dialogue block, the reason after the name; D-0607: a held level-up marked "!"
       ...r.work.map(w => `  ${unitName(s, w.unit)} (${roles(w.building) > 1 ? `${w.job} @ ${w.building}` : w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),
       `  Made: ${Object.entries(r.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'} · Used: ${Object.entries(r.used).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`,
       ...(r.net ? [`  Stock this week: ${Object.entries(r.net).filter(([, n]) => Math.abs(n) >= 0.05).sort((a, b) => a[1] - b[1]).map(([g, n]) => `${g} ${n > 0 ? '+' : '−'}${r1(Math.abs(n))}`).join(', ') || 'no change'}`] : []),

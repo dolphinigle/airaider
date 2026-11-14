@@ -74,7 +74,8 @@ export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveDear, captiveMatc
 export { EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
 export type { EventBanner, EventChip, EventDef } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, planRunRequest, starText } from './text';
-export { rewardComment, reportComment, reportComments, reportTalk, type ReportTalk } from './quest/dialogue';
+export { mercCardLine, greetingOf, rewardComment, reportComment, reportTalk, type ReportTalk } from './quest/dialogue';
+export { weekNotes } from './week/notes';
 
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts'> = {

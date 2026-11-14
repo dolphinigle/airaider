@@ -12,11 +12,11 @@ import { ATTRS, JOBS, MOVES, typeLabel, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, 
 import {
   P, ELEMENT_GLYPH, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
-  tenths, trainedLevel, unitStar, voiceExamples, wage, fighterView, mercRing, type StarUpRow,
+  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, type StarUpRow,
 } from '../../engine/index';
 import { MOD } from '../../ai/prompts/common';
 import { CLASS_IMG, SKILL_ICON, byId, mercFace, mercImg, mercPlay, pct, r1, type Act, type Mood, type Pose } from '../look';
-import { ChoiceBtn, Frames, Splash, type Send } from '../ui';
+import { ChoiceBtn, Frames, SpeechBubble, Splash, type Send } from '../ui';
 import { StarRow, TraitIcon } from '../icons';
 import { AttrIcon } from '../AttrIcon';
 import { Badge, Chip, Cost, Gauge, IconBtn, MoraleArrow, Popover, PortraitCard, ScreenHead, Slot, num, tip } from '../kit';
@@ -90,12 +90,11 @@ function PowerEmblem({ s, m }: { s: GameState; m: Merc }) {
 }
 
 /** D-0344 and ui-language.md 4 (AI lines): the Bio, then the Persona, as one italic muted line cut to one line; the tip holds the
- * whole Bio and Persona, then (the merc card) the Voice and its example remarks. Nothing when the unit has none (older saves). */
-function Bio({ m, voice = false }: { m: Merc; voice?: boolean }) {
+ * whole Bio and Persona. Nothing when the unit has none (older saves). D-0598: the merc's own words are the card's speech bubble. */
+function Bio({ m }: { m: Merc }) {
   const line = [m.backstory, m.persona].filter(Boolean).join(' ');
   if (!line) return null;
-  const lines = [m.backstory, m.persona, voice && m.speech && `Voice: ${m.speech}`, ...(voice ? voiceExamples(m).map(t => `“${t}”`) : [])];
-  return <p className="mc-bio" data-testid="merc-bio" {...tip(lines)}>{line}</p>;
+  return <p className="mc-bio" data-testid="merc-bio" {...tip([m.backstory, m.persona])}>{line}</p>;
 }
 
 // ------------------------------------------------------------ the level block
@@ -393,7 +392,8 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
               </Slot>
             </span>
           </div>
-          <Bio m={m} voice />
+          <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
+          <Bio m={m} />
           <Attrs m={m} />
           <Skills s={s} cs={cs} send={send} m={m} />
           <Traits s={s} m={m} />
@@ -480,7 +480,8 @@ export function MercCard({ s, cs, send }: ScreenProps) {
             <Who s={s} m={m} />
             {!m.thrall && <PowerEmblem s={s} m={m} />}
           </div>
-          <Bio m={m} voice />
+          <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
+          <Bio m={m} />
           <LevelBlock s={s} m={m} lv={lv} send={send} />
           <Vitals m={m} />
           <Attrs m={m} />

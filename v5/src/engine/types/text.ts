@@ -41,6 +41,7 @@ export interface RunReq extends ReqBase {
 export interface RecruitReq extends ReqBase {
   kind: 'recruit';
   thrall: boolean; fixed: boolean;
+  captive?: true;                                // D-0594: a captive ticket's Stranger (its greeting is a captive's)
   race: string; gender: string; background: string; traits: string[]; found: string;
   known: string[];                               // D-0466: given facts outside the deal: the skill leans that applied, then the wild skill
   fights: string[];                              // D-0466: the battle-skill leans that applied (given, outside the deal)

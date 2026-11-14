@@ -1,0 +1,338 @@
+[
+  {
+    "id": "r01",
+    "captive": false,
+    "traits": [
+      "Lustful",
+      "Lazy"
+    ],
+    "found": "a traveller with a knowing smile",
+    "name": "Rolf",
+    "speech": "lazy, flirty, cheerful",
+    "greeting": "Knew you'd turn up, boss. Sit with me a while first?",
+    "greetingRaw": "Knew you'd turn up, boss. Sit with me a while first?",
+    "cardLine": "Boss! Come to admire the view?",
+    "remark": "Nap first, work later, yes?",
+    "bad": [],
+    "stockGreeting": "So you give the orders? I think I will enjoy that.",
+    "stockCard": "Hey cutie, checking up on me?",
+    "persona": "Misses warm beds and easy company since the workshop burned. Wants a soft life with someone to share it, and work be damned.",
+    "bio": "A scarred leatherworker who stitched saddles and boots until a fire took his shop.",
+    "greetingWords": 11
+  },
+  {
+    "id": "r02",
+    "captive": false,
+    "traits": [
+      "Proud",
+      "Deceitful"
+    ],
+    "found": "a fighter pulled from a burning wagon",
+    "name": "Stovik",
+    "speech": "smooth, boastful, evasive",
+    "greeting": "Pulled me from the fire, did you? Good eye. I'm worth every coin you spend.",
+    "greetingRaw": "Pulled me from the fire, did you? Good eye. I'm worth every coin you spend.",
+    "cardLine": "Checking my work, boss? It's flawless.",
+    "remark": "Stale bread again. I've eaten finer.",
+    "bad": [],
+    "stockGreeting": "You're lucky I said yes. Try to keep up.",
+    "stockCard": "Hmph. Took you long enough.",
+    "persona": "Loves being thought the finest hand in any room. Distrusts anyone who looks too closely at his past or his word.",
+    "bio": "A wolfkin locksmith who built fine locks for rich houses, then sold copies of the keys on the side.",
+    "greetingWords": 15
+  },
+  {
+    "id": "r03",
+    "captive": false,
+    "traits": [
+      "Cruel",
+      "Temperate"
+    ],
+    "found": "a scarred raider drinking alone",
+    "name": "Isolde",
+    "speech": "calm, cheerful, cutting",
+    "greeting": "Well, a buyer for my company? Sit, boss. Isolde doesn't bite. Much.",
+    "greetingRaw": "Well, a buyer for my company? Sit, boss. Isolde doesn't bite. Much.",
+    "cardLine": "Isolde thinks you worry too much, boss.",
+    "remark": "Mm, this ale is almost decent.",
+    "bad": [],
+    "stockGreeting": "You lead this lot? Good. I hope the work is bloody.",
+    "stockCard": "What is it, boss? I'm busy.",
+    "persona": "Sure that pain is a lesson, and she enjoys teaching it with a smile.",
+    "bio": "A wolfkin scholar of herbs and venoms, scarred by raiding after the libraries closed.",
+    "greetingWords": 12
+  },
+  {
+    "id": "r04",
+    "captive": false,
+    "traits": [
+      "Greedy",
+      "Lazy"
+    ],
+    "found": "a sellsword counting coins by the fire",
+    "name": "Lisbet",
+    "speech": "flat, weary, drawling",
+    "greeting": "Another sellsword by the fire, eh? Pay me well and I'll try to care.",
+    "greetingRaw": "Another sellsword by the fire, eh? Pay me well and I'll try to care.",
+    "cardLine": "Checking on me? Fine. Is it pay day?",
+    "remark": "Soup again. Well, it's warm, I suppose.",
+    "bad": [],
+    "stockGreeting": "Coin first, questions later. Where do I sign?",
+    "stockCard": "Is that a pay rise I smell?",
+    "persona": "Trusts only coin, because the sea took everything else. Lost the will to want more than a full purse and a quiet bunk.",
+    "bio": "A dragonkin former ship's cook, bitter and idle, who hoards coin and sings only when paid.",
+    "greetingWords": 14
+  },
+  {
+    "id": "r05",
+    "captive": false,
+    "traits": [
+      "Craven",
+      "Kind"
+    ],
+    "found": "a deserter hiding in the hay loft",
+    "name": "Dario",
+    "speech": "nervous, gloomy, gentle",
+    "greeting": "Thank you for not turning me in. I'll make myself useful, somehow.",
+    "greetingRaw": "Thank you for not turning me in. I'll make myself useful, somehow.",
+    "cardLine": "Oh, it's you. Please don't say danger.",
+    "remark": "Lovely bread. It'll likely go stale.",
+    "bad": [],
+    "stockGreeting": "You'll keep me at the back, right? Right?",
+    "stockCard": "Oh! You scared me, boss.",
+    "persona": "Hates being brave, since brave people end up dead. Treasures every stray who ever shared a crust with him.",
+    "bio": "A handsome cutpurse who lifted coin in crowded markets and ran from every fight.",
+    "greetingWords": 12
+  },
+  {
+    "id": "r06",
+    "captive": false,
+    "traits": [
+      "Zealous",
+      "Diligent"
+    ],
+    "found": "a pilgrim with a sun-mark on the brow",
+    "name": "Caelith",
+    "speech": "grim, fervent",
+    "greeting": "The sun-mark led me here. Doubtless to ruin, but I'll serve.",
+    "greetingRaw": "The sun-mark led me here. Doubtless to ruin, but I'll serve.",
+    "cardLine": "Checking on me? We're doomed anyway.",
+    "remark": "Rain again. The sun has forsaken us.",
+    "bad": [],
+    "stockGreeting": "I will fight for you, so long as the cause is just.",
+    "stockCard": "The gods watch over us, leader.",
+    "persona": "Sure the world is doomed, yet works herself raw to earn the sun's mercy.",
+    "bio": "A fallen margravine who traded her lands and title for a pilgrim's road and a sun-mark.",
+    "greetingWords": 11
+  },
+  {
+    "id": "r07",
+    "captive": false,
+    "traits": [
+      "Cynical",
+      "Temperate"
+    ],
+    "found": "a drifter at the back table",
+    "name": "Kyrene",
+    "speech": "dry, measured, cutting",
+    "greeting": "You noticed me at the back table. Few do. Try to deserve it.",
+    "greetingRaw": "You noticed me at the back table. Few do. Try to deserve it.",
+    "cardLine": "Checking on me? I'm not dead yet.",
+    "remark": "Soup again. How very grand.",
+    "bad": [],
+    "stockGreeting": "Another leader with big plans. Sure, why not.",
+    "stockCard": "Checking we are all still alive?",
+    "persona": "Sure that every kindness has a price, and she has stopped expecting anyone to pay it.",
+    "bio": "A frail ex-countess who lost her lands, learned the forge, and now reads people like ledgers.",
+    "greetingWords": 13
+  },
+  {
+    "id": "r08",
+    "captive": false,
+    "traits": [
+      "Gregarious",
+      "Deceitful"
+    ],
+    "found": "a wanderer who bought the whole room a round",
+    "name": "Fiora",
+    "speech": "warm, chatty, sly",
+    "greeting": "Well, hello, generous stranger! Thanks for the round. I'll gladly follow a hand that buys drinks.",
+    "greetingRaw": "Well, hello, generous stranger! Thanks for the round. I'll gladly follow a hand that buys drinks.",
+    "cardLine": "Oh, darling, of course I've been behaving!",
+    "remark": "Well, this stew has seen better days.",
+    "bad": [],
+    "stockGreeting": "Me? Honest as the day is long. Shall we?",
+    "stockCard": "Me? I wasn't doing anything.",
+    "persona": "Proud of how easily she makes strangers love her. Fears that the silence behind every laugh is all that's left of her, and that her lies hide it.",
+    "bio": "A former temple priestess who lost her faith, and now drinks, talks and lies her way from town to town.",
+    "greetingWords": 16
+  },
+  {
+    "id": "r09",
+    "captive": false,
+    "traits": [
+      "Quiet",
+      "Temperate"
+    ],
+    "found": "a hunter who barely looked up",
+    "name": "Fabian",
+    "speech": "calm, soft, few words",
+    "greeting": "Mm. You came. I'll go with you, if you'll let me eat first.",
+    "greetingRaw": "Mm. You came. I'll go with you, if you'll let me eat first.",
+    "cardLine": "Fine. Just resting. Anyone bleeding?",
+    "remark": "Mm. Bread's good. Slow down, friend.",
+    "bad": [],
+    "stockGreeting": "...I will come.",
+    "stockCard": "Did you need me?",
+    "persona": "Thinks most fights could be settled calmly if men would sit and breathe. Proud of every patient he kept alive on a bad table.",
+    "bio": "A heavyset field surgeon who sewed up soldiers in mud and rain until the wars left him without a post.",
+    "greetingWords": 13
+  },
+  {
+    "id": "r10",
+    "captive": false,
+    "traits": [
+      "Kind",
+      "Quiet"
+    ],
+    "found": "a newcomer tending the wounded after the fight",
+    "name": "Stovia",
+    "speech": "soft, gentle, few words",
+    "greeting": "I'm Stovia. I saw you after the fight. Let me bind that arm.",
+    "greetingRaw": "I'm Stovia. I saw you after the fight. Let me bind that arm.",
+    "cardLine": "Are you hurt? Sit, I'll look.",
+    "remark": "Oh, lovely, the broth smells right.",
+    "bad": [],
+    "stockGreeting": "Thank you. I won't be any trouble.",
+    "stockCard": "Oh. Hello, leader.",
+    "persona": "Loves easing another's pain and sitting beside the sick until dawn. Distrusts loud men who think hurting folk is cheap.",
+    "bio": "A catfolk herbalist's apprentice who learned poultices and patience, then left the shop to tend the wounded.",
+    "greetingWords": 13
+  },
+  {
+    "id": "r11",
+    "captive": false,
+    "traits": [
+      "Lazy",
+      "Honest"
+    ],
+    "found": "a drifter asleep in the stable straw",
+    "name": "Elvarn",
+    "speech": "dry, gloomy, plain-spoken",
+    "greeting": "You found me in the straw. Well, I won't lie, I'd rather keep sleeping.",
+    "greetingRaw": "You found me in the straw. Well, I won't lie, I'd rather keep sleeping.",
+    "cardLine": "Checking on me? It'll go badly anyway.",
+    "remark": "Stew again. Fine. It'll probably be good.",
+    "bad": [],
+    "stockGreeting": "Do I get a bed? A soft one? Then I'm in.",
+    "stockCard": "Five more minutes, boss.",
+    "persona": "Misses quiet shelves and old books, and the hope he once had. Wants to be proven wrong about how this will end.",
+    "bio": "An archive scholar turned drifter, who read too many old ruin records and now expects the worst.",
+    "greetingWords": 14
+  },
+  {
+    "id": "r12",
+    "captive": false,
+    "traits": [
+      "Reckless",
+      "Fickle"
+    ],
+    "found": "a duelist with fresh cuts on both arms",
+    "name": "Vesryn",
+    "speech": "dry, clipped, doubtful",
+    "greeting": "Fine, I'll come along. Don't expect me to stay cheerful, or stay long.",
+    "greetingRaw": "Fine, I'll come along. Don't expect me to stay cheerful, or stay long.",
+    "cardLine": "Checking if I'm dead yet? Not today.",
+    "remark": "Rain again. Of course it is.",
+    "bad": [],
+    "stockGreeting": "When do we start? I'm bored already!",
+    "stockCard": "Got something dangerous for me?",
+    "persona": "Needs a reason to expect anything good, and rarely finds one. Never forgave herself for the one contract she walked away from.",
+    "bio": "A former knife assassin of the city guilds, quick to kill and quicker to quit, now fighting duels for coin.",
+    "greetingWords": 13
+  },
+  {
+    "id": "c13",
+    "captive": true,
+    "traits": [
+      "Wrathful",
+      "Craven"
+    ],
+    "found": "a bound bandit spitting curses",
+    "name": "Gulveth",
+    "speech": "snarling, wheedling",
+    "greeting": "Untie me, you filth! ...Please. I'll say nothing, just let me go.",
+    "greetingRaw": "Untie me, you filth! ...Please. I'll say nothing, just let me go.",
+    "cardLine": "Come closer and I'll bite. ...Please, don't.",
+    "remark": "Soup again? Slop fit for dogs.",
+    "bad": [],
+    "stockGreeting": "I won't beg. Don't expect me to.",
+    "stockCard": "Come to gloat?",
+    "persona": "Loves the thought of revenge, but flinches when anyone hits back.",
+    "bio": "A deserter pikeman from a broken elf levy, quick to snarl and quicker to run.",
+    "greetingWords": 12
+  },
+  {
+    "id": "c14",
+    "captive": true,
+    "traits": [
+      "Craven",
+      "Honest"
+    ],
+    "found": "a trembling cutpurse in chains",
+    "name": "Jorreth",
+    "speech": "timid, honest, hushed",
+    "greeting": "I stole, yes. I won't lie about it. Please, don't hurt me.",
+    "greetingRaw": "I stole, yes. I won't lie about it. Please, don't hurt me.",
+    "cardLine": "I'm still here. I haven't run. Please.",
+    "remark": "The rain's coming. I can smell it.",
+    "bad": [],
+    "stockGreeting": "Please, I'll work, I swear. Just don't hurt me.",
+    "stockCard": "Leave me be.",
+    "persona": "Hates her own shaking hands and the fear that rules her. Treasures the truth, even when saying it terrifies her.",
+    "bio": "A temple priest of the old rites, fallen to picking pockets.",
+    "greetingWords": 12
+  },
+  {
+    "id": "c15",
+    "captive": true,
+    "traits": [
+      "Deceitful",
+      "Cruel"
+    ],
+    "found": "a smiling smuggler in irons",
+    "name": "Nezra",
+    "speech": "smooth, mocking, bleak",
+    "greeting": "Enjoying the view, chief? Don't get used to me in chains.",
+    "greetingRaw": "Enjoying the view, chief? Don't get used to me in chains.",
+    "cardLine": "Come to gloat? How very small of you.",
+    "remark": "Soup again. Splendid, if we all starve.",
+    "bad": [],
+    "stockGreeting": "Go on, then. Do your worst.",
+    "stockCard": "I'm still here. Happy?",
+    "persona": "Hates honest people who expect better of the world. Treasures the quiet pleasure of watching a cheated buyer realize it too late.",
+    "bio": "A dragonkin spice merchant who cut her stock with filler and ruined rivals before the company caught her.",
+    "greetingWords": 11
+  },
+  {
+    "id": "c16",
+    "captive": true,
+    "traits": [
+      "Lazy",
+      "Patient"
+    ],
+    "found": "a sullen poacher tied to a post",
+    "name": "Noura",
+    "speech": "slow, drawling, unbothered",
+    "greeting": "Untie me whenever you like. I can wait.",
+    "greetingRaw": "Untie me whenever you like. I can wait.",
+    "cardLine": "Oh, it's you. Come to look?",
+    "remark": "Wake me when the soup's ready.",
+    "bad": [],
+    "stockGreeting": "Fine. I'm yours. Happy?",
+    "stockCard": "What do you want now?",
+    "persona": "Wants to be waited on and left in peace. Thinks haste is for fools, and her captors will tire first.",
+    "bio": "A forest baroness who let stewards work her woods while she napped.",
+    "greetingWords": 8
+  }
+]
