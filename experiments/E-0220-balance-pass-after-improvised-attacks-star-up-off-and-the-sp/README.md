@@ -2,10 +2,10 @@
 id: E-0220
 title: Balance pass after improvised attacks, Star-up off and the Spirit type
 date: 2026-11-15
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: After improvised attacks (D-0631), Skill Star-up off (D-0632), Spirit as a sixth damage type (D-0633 to D-0635) and the auto-player's Prestige fix, do quests, fights, deaths, gold and the Prestige ladder still sit on E-0217's targets, and which numbers in P bring back the ones that miss?
-verdict:
+verdict: One number moved (hard's enemy budget 2.5 to 2.4): every target holds except deaths, which numbers cannot reach on two-to-three-fight quests; improvised attacks stay at 0.5
 decisions: [D-0631, D-0632, D-0633]
 commit: code/balance-2026-11-15
 ---
@@ -133,6 +133,8 @@ R1 moves the shown hard odds from 40 to 57% (into the window's middle) and hard 
 3. The gold-short pass line ("the goal short of gold in over 60% of weeks 13-120") fails on one or two seeds in six at 51-56%, as it did after E-0217. No number was chased for it: gold is not piling, and the line moves by seed in both directions between rounds.
 
 ## Verdict
+
+One number changes: hard's enemy budget 2.5 → 2.4. With it the quests are won 99 / 92 / 91% (12 seeds x 60), hard's shown odds are 57% (from 40%, under the 50 to 62% window), fights last 15.1 and 20.6 s, the ladder keeps its pace (28 rungs by week 60, 39 by 120) and gold does not pile up without Star-up. Improvised attacks at 0.5 are in line (an improvised merc deals about a third of a fighter's damage, an improvised healer gives back less than half a Spirit fighter's share) and stay. Deaths stay near zero (0.0 to 0.1 per 100 weeks against a target of 0.8 to 2.5): with two or three fights a quest and the fourth injury killing, no number reaches it without breaking the hard quests. That one goes to the designer: the third injury kills (tested: deaths 1.3 to 1.9, everything else holding), or the deaths target is dropped. A habit to fix in code later: the auto-player keeps every unskilled merc out of its squad pool. Merged to main 2026-11-15.
 
 ## Next
 
