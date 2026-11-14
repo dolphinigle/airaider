@@ -707,6 +707,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (cmd.t === 'disable') {
         if (e.disabled) return err(ev, `${e.label} is already disabled.`);
         e.disabled = true; // D-0307: stays built, goes dark, frees its Prestige; nothing refunds goods or gold
+        e.week = s.week;   // the week it was last switched (the auto-player switches an entry at most once a plan)
       } else {
         if (!e.disabled) return err(ev, `${e.label} is already on.`);
         if (e.cost > prestigeFree(s)) return err(ev, `${e.label}: needs ◆${e.cost} free.`); // D-0308
