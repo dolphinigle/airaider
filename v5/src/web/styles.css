@@ -141,11 +141,26 @@ button { font: inherit; color: inherit; }
 .hpb { height: 7px; border-radius: 4px; background: rgba(0,0,0,.4); overflow: hidden; width: 100%; }
 .hpb i { display: block; height: 100%; background: #4cc47e; transition: width .25s; }
 .hpb.foe i { background: #e0605a; }
-/* poses (silhouettes and sheets alike): the lunge is a translate, so it adds to a frame's own transform (img.v3's shift, a foe's flip)
-   instead of replacing it */
+/* poses (silhouettes and sheets alike): every move is a translate, so it adds to a frame's own transform (img.v3's shift, a foe's flip)
+   instead of replacing it. A fight's beat (D-0592, Run.tsx beat) moves the picture's box (.art > .body) from the play clock: the
+   wind-up's lean, the dash, the knock-back and the drift; the hurt frame holds still with its red glow (the beat's white flash and
+   knock-back replace the old shake). A check's attack still steps 14 px. */
 .actor.merc.pose-attack .sil, .actor.merc.pose-attack img { translate: 14px 0; }
 .actor.foe.pose-attack .sil, .actor.foe.pose-attack img { translate: -14px 0; }
-.actor.pose-hurt .sil, .actor.pose-hurt img { animation: shake .26s; filter: drop-shadow(0 0 6px #ff5a4a); }
+.actor.pose-hurt .sil, .actor.pose-hurt img { filter: drop-shadow(0 0 6px #ff5a4a); }
+/* the beat's hold (D-0592): the scene pushes in toward the pair (--bx, on the ground line so the feet stay on it), the ground and every
+   unit not in the beat dim (their art only: bars, plates and numbers stay bright), the pair stands in front */
+.qstage .r-scene { position: absolute; inset: 0; transform-origin: var(--bx, 50%) 95%; transition: transform calc(160ms / var(--spd, 1)) ease-in-out; }
+.qstage.beat .r-scene { transform: scale(1.04); transition-duration: calc(80ms / var(--spd, 1)); }
+.qstage.beat-heavy .r-scene { transform: scale(1.08); }
+.qstage .qground { transition: background-position-x var(--dur, 1000ms) linear, filter calc(80ms / var(--spd, 1)); }
+.qstage .actor:not(.in-beat) .art > .body { transition: filter calc(80ms / var(--spd, 1)); }
+.qstage.beat .qground, .qstage.beat .actor:not(.in-beat) .art > .body { filter: brightness(.55); }
+.qstage .actor.in-beat { z-index: 1; }
+/* a heavy hit darkens the stage's edges for a moment around the pair */
+.qstage .r-vig { position: absolute; inset: 0; pointer-events: none; opacity: 0; background: radial-gradient(ellipse 60% 75% at var(--bx, 50%) 70%, transparent 45%, rgba(10, 6, 4, .6)); }
+.qstage.beat-heavy .r-vig { animation: r-vig calc(600ms / var(--spd, 1)) ease-out forwards; }
+@keyframes r-vig { 0% { opacity: 0; } 12% { opacity: 1; } 100% { opacity: .35; } }
 .actor.pose-celebrate .sil, .actor.pose-celebrate img { animation: hop .45s ease-out 2; }
 .qstage.walking .actor.merc .sil, .qstage.walking .actor.merc img { animation: bob .3s ease-in-out infinite alternate; }
 @keyframes shake { 25% { translate: -4px 0; } 75% { translate: 4px 0; } }
@@ -172,7 +187,7 @@ button { font: inherit; color: inherit; }
 .log { font: .8rem var(--mono); display: grid; gap: 2px; max-height: 180px; overflow: auto; }
 .log div { color: var(--muted); }
 .log .good { color: var(--ok); } .log .bad { color: var(--blood); } .log .ai { color: var(--ink); font-style: italic; }
-@media (prefers-reduced-motion: reduce) { .actor, .qground { transition: none; } .actor .sil, .actor img, .dmg { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { .actor, .qground { transition: none; } .actor .sil, .actor img, .dmg { animation: none !important; } .qstage.beat .r-scene { transform: none; } .qstage .r-vig { display: none; } }
 /* every sprite cell (merc poses, foes): the model often draws a limb or effect past its cell, so a soft fade at the sides and top hides the cut */
 /* v3 frames (look.ts frameClass): a 640-wide canvas with the torso on x 320 moves left so the torso sits where the old 341-wide canvases had
    it (x 170); the attack canvas is twice as wide. Every cell container stands its image on its left edge, so one shift serves them all. */

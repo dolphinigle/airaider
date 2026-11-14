@@ -4,8 +4,11 @@
 // checks end in the celebrate pose. A fight plays as a Loop Hero stage (D-0556 item 8): fixed places, an HP bar and an attack bar
 // per unit (from its last action to its `next` ready time), each class moving its own way (Melee and foes lunge, Ranged and Spirit
 // fly a bolt, Magic a wave over every foe coloured by its damage type), one number a hit sized by importance with a reason tag
-// only where a rule changed the outcome, the fight clock, and a result card (dealt, taken, healed). Fight time is real time at 1×
-// on one play clock that the speed tabs scale and Pause (or the space bar) holds. Nothing waits for a click: the screen plays each node as the engine resolves it (`go`, kept
+// only where a rule changed the outcome, the fight clock, and a result card (dealt, taken, healed). Each action is one held beat
+// after Darkest Dungeon (D-0592): a wind-up, the strike, the hit landing with a flash and its number, then a HOLD of the blow and
+// hurt frames while the pair drifts, the others dim and the stage pushes in, then the release; actions play one after another and the
+// fight's clock (its seconds, the attack bars, Retreat's second) stands still through every hold and dialogue line, so fight time
+// runs slower than real time at 1×. All of it runs on one play clock that the speed tabs scale and Pause (or the space bar) holds. Nothing waits for a click: the screen plays each node as the engine resolves it (`go`, kept
 // once it has played) and Retreat is a button any time: pressed while a fight plays, it sends `retreat` with the fight's current
 // second instead, which cuts that fight there (D-0326; the text UI's `retreat <second>`); between nodes it sends `retreat`. Animation comes only from the events' fields (D-0208).
 // The look (ui-language.md, UI pass "run"): a full-width theatre. On top the title and stars, the path bar (NodeChips, the squad's
@@ -15,7 +18,7 @@
 import { memo, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { FightHit, Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
 import { P, checkPreview, choices, maxHp, modLabel, nextFight, restClear, step, styleOf } from '../../engine/index';
-import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, mercImg, pct, tokenLabel, type Act, type Pose } from '../look';
+import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, mercImg, pct, stillPose, tokenLabel, type Act, type Pose } from '../look';
 import { Face, HpBar, Sprite, Stars, preloadArt, preloadUnit } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
 import { sfx } from '../sound';
@@ -41,8 +44,22 @@ interface FightUi { clockAt: number; rate: number | null }
 
 const TRAVEL_MS = 1000;
 // the stage's motion at 1× (real ms; at 2× and 4× they run 1/√speed as long, so they stay readable while the fight runs faster)
-const IMPACT_MS = 150; // every action lands this long after it starts: the lunge's reach, the bolt's flight, the wave's peak
-const LUNGE_MS = 320, COUNTER_MS = 220, WAVE_MS = 520, POP_MS = 900;
+const WAVE_MS = 520, POP_MS = 900;
+// D-0592: an action's beat, after Darkest Dungeon (real ms at 1×, through anim() like every motion); the fight clock stands still in the hold
+const WINDUP_MS = 90;          // D-0592: the wind-up frame, leaning back
+const STRIKE_MS = 90;          // D-0592: the dash to reach, the bolt's flight; the hit lands at its end (the wave peaks near it)
+const HOLD_LIGHT_MS = 120;     // D-0592: every hit a sliver (< 4% of max HP), thorns or splash alone, or no damage
+const HOLD_MS = 320;           // D-0592: a normal hit (a boss's action holds at least this)
+const HOLD_HEAVY_MS = 600;     // D-0592: a crit, a hit of 25% of max HP or more, or a kill: the stronger push-in and the shake
+const HOLD_DODGE_MS = 200;     // D-0592: the main hit dodged: the target steps back, no flash
+const HOLD_HELP_MS = 200;      // D-0592: a heal, ward, push or rally alone: its glow, no dim, no push-in
+const HOLD_COUNTER_MS = 180;   // D-0592: a counter's own quick beat
+const RELEASE_MS = 160;        // D-0592: everyone back to place and idle, the dim and push-in lift
+const KNOCK_MS = 50, FLASH_MS = 70, SHAKE_MS = 180; // D-0592: the knock-back's snap, the target's white flash, a heavy hit's stage shake
+const LEAN_PX = 6, REACH = 0.55, DRIFT_PX = 8, RECOIL_PX = 6; // D-0592: the wind-up's lean; the dash's share of the way; the attacker's drift in the hold (a shooter's recoil)
+const KNOCK_PX = 22, KNOCK_HEAVY_PX = 34, KNOCK_DRIFT_PX = 6, DODGE_PX = 18, SHAKE_PX = 6; // D-0592: the target knocked back (a heavy hit further), then drifting; a dodge's step back; the shake
+const SMEAR_PX = 16;  // D-0592: the dash's afterimages (two faint copies trailing the attacker), fading as it arrives
+const TINT = 0.6;     // D-0592: the red tint after the white flash, fading through the hold
 const CARD_MS = 3000;  // the result card holds this long at 1×
 const mercX = (i: number): number => 33 - i * 11;           // the front (first living) stands nearest the foes; the back one (11%) keeps a tail or a big companion on the stage
 const foeX = (j: number, n: number): number => (n <= 1 ? 72 : 58 + (j * 30) / (n - 1)); // the back foe stays inside the stage
@@ -288,6 +305,10 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
   const [waves, setWaves] = useState<Wave[]>([]);
   const [fight, setFight] = useState<FightUi | null>(null);  // a fight is on the stage: its clock
   const [result, setResult] = useState<Card | null>(null);   // the result card at a fight's end
+  // D-0592: the beat being held: its units stay lit (the rest and the ground dim) and the scene pushes in toward ox (% of the stage)
+  const [beat, setBeat] = useState<{ ids: string[]; heavy: boolean; ox: number } | null>(null);
+  const beatX = useRef(50); // the push-in's origin stays where it was while it lifts
+  if (beat) beatX.current = beat.ox;
   const [paused, setPaused] = useState(false);
   const [banner, setBanner] = useState('');
   const [speech, setSpeech] = useState<{ unit: string; text: string; moment?: 'before' | 'after' } | null>(null);
@@ -300,11 +321,14 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
   const [logOpen, setLogOpen] = useState(false);
   // The play clock: `ms` of play time, advanced each frame by the real time × the speed unless paused; every wait and timer of the
   // playback runs on it. fight: a fight is on screen (D-0326: Retreat cuts it at its current second, `at` the last event shown);
-  // f0: the play time at the fight's second 0, so the fight's second now is (ms − f0) / 1000.
+  // f0: the play time at the fight's second 0, so the fight's second now is (ms − f0) / 1000. hold: the fight's clock stands still
+  // (f0 moves with ms: a beat's hold, a dialogue line; D-0592). motion: the beat's moves, set from the play clock each frame.
   const ctl = useRef({
     retreat: false, skip: false, all: false, speed: prefs.speed as number, paused: false, fight: false, at: 0, cut: null as number | null,
-    ms: 0, f0: 0, frame: 0, waits: [] as { at: number; ok: () => void }[], timers: [] as { at: number; fn: () => void }[],
-    max: {} as Record<string, number>, foes: [] as string[], out: new Set<string>(), shield: new Set<string>(), renew: 0, popN: {} as Record<string, number>,
+    ms: 0, f0: 0, frame: 0, hold: false, motion: null as ((ms: number) => void) | null,
+    waits: [] as { at: number; ok: () => void }[], timers: [] as { at: number; fn: () => void }[],
+    max: {} as Record<string, number>, foes: [] as string[], bosses: new Set<string>(), fell: new Set<string>(),
+    out: new Set<string>(), shield: new Set<string>(), renew: 0, popN: {} as Record<string, number>,
   });
   ctl.current.speed = prefs.speed;
   ctl.current.paused = paused;
@@ -331,7 +355,8 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
       if (tk.dead) return;
       const dt = c.frame ? Math.min(100, now - c.frame) : 0;
       c.frame = now;
-      if (!c.paused) c.ms += dt * c.speed;
+      if (!c.paused) { const d = dt * c.speed; c.ms += d; if (c.hold) c.f0 += d; }
+      c.motion?.(c.ms);
       if (c.timers.some(due)) { const go = c.timers.filter(due); c.timers = c.timers.filter(x => !due(x)); for (const x of go) x.fn(); }
       if (c.waits.some(due)) { const go = c.waits.filter(due); c.waits = c.waits.filter(x => !due(x)); for (const x of go) x.ok(); }
       if (c.fight) { // the attack bars and the fight clock read the fight's second from one CSS variable
@@ -358,7 +383,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
       if (c.skip) return;
       const key = seq.current++;
       setBolts(b => [...b, { key, from, to, tone }]);
-      after(anim(IMPACT_MS + 40), () => setBolts(b => b.filter(x => x.key !== key)));
+      after(anim(STRIKE_MS + 40), () => setBolts(b => b.filter(x => x.key !== key)));
     };
     const wave = (from: string, tone: string): void => {
       if (c.skip) return;
@@ -368,15 +393,6 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
       art(from)?.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.12)' }, { transform: 'scale(1)' }], { duration: WAVE_MS / Math.sqrt(c.speed) });
     };
     const art = (id: string): HTMLElement | null => stageEl.current?.querySelector<HTMLElement>(`[data-unit="${CSS.escape(id)}"] .art > .body`) ?? null; // the picture moves, its bars stay
-    /** a lunge to the target and back (a counter: a quick one) */
-    const lunge = (from: string, to: string, ms: number): void => {
-      if (c.skip) return;
-      const a = art(from), b = art(to), st = stageEl.current;
-      if (!a || !b || !st) return;
-      const ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect();
-      const dx = (rb.left + rb.width / 2 - (ra.left + ra.width / 2)) * 0.55;
-      a.animate([{ translate: '0 0' }, { translate: `${dx}px 0`, offset: 0.45 }, { translate: '0 0' }], { duration: ms / Math.sqrt(c.speed), easing: 'ease-in-out' });
-    };
     const patch = (id: string, f: (a: Actor) => Partial<Actor>): void => setActors(as => as.map(a => (a.id === id ? { ...a, ...f(a) } : a)));
     const poseAll = (side: Actor['side'], pose: Pose): void => setActors(as => as.map(a => (a.side === side && !a.down ? { ...a, pose } : a)));
     const flash = (id: string, pose: Pose, ms: number): void => { patch(id, () => ({ pose })); after(Math.max(80, ms), () => patch(id, a => (a.pose === pose ? { pose: 'idle' } : {}))); };
@@ -393,15 +409,110 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
       setActors(as => as.filter(a => !a.leaving).map(a => (a.side === 'merc' ? { ...a, pose: 'idle' } : a)));
     };
 
-    /** One hit landing: the HP, the hurt flash and its number, sized by importance (a crit bigger, cleave, thorns and slivers smaller). */
+    /** One hit landing: the HP and its number, sized by importance (a crit bigger, cleave, thorns and slivers smaller); the beat poses it. */
     const land = (h: FightHit, onMerc: boolean, tag: string | undefined): void => {
       if (h.dodged) { pop(h.to, 'Dodge', 'miss'); return; }
       patch(h.to, () => ({ hp: h.hp }));
       if (!fmt(h.amount)) { if (tag) pop(h.to, '', 'sm', tag); return; } // under 1: no number (a tag still shows)
-      flash(h.to, 'hurt', 260);
       const share = h.amount / (c.max[h.to] || 1), minor = h.tags.includes('thorns') || h.tags.includes('cleave') || h.tags.includes('Cleaving');
-      const size = h.crit ? 'crit' : minor || share < 0.04 ? 'sm' : h.down || share >= 0.25 ? 'lg' : '';
+      const size = h.crit ? 'crit' : h.down || share >= 0.25 ? 'lg' : minor || share < 0.04 ? 'sm' : ''; // a kill reads big however small the blow
       pop(h.to, fmt(h.amount), `${size}${onMerc ? ' bad' : ''}`, tag);
+    };
+
+    /**
+     * One action as a held beat (D-0592, after Darkest Dungeon): the wind-up frame leaning back; the strike (a dash to reach, a bolt,
+     * the wave); the hits land at its end (HP, numbers, a white flash, the hurt frame, a knock-back); then the HOLD, its length by the
+     * hit's weight, while the attacker keeps the blow frame drifting on and each target the hurt frame drifting back, the others and the
+     * ground dim and the scene pushes in on the pair (a heavy hit shakes it), and the fight's clock stands still; then the release, a
+     * unit killed here falling only now. The moves are read from the play clock each frame, so Pause freezes them and Skip jumps them.
+     */
+    const beat = async (e: Extract<GameEvent, { t: 'act' }>, main: FightHit | undefined, motion: 'lunge' | 'bolt' | 'wave', shown: { h: FightHit; tag: string | undefined; onMerc: boolean }[]): Promise<void> => {
+      const counter = e.kind === 'counter';
+      const minor = (h: FightHit): boolean => h.tags.includes('thorns') || h.tags.includes('cleave') || h.tags.includes('Cleaving');
+      const share = (h: FightHit): number => h.amount / (c.max[h.to] || 1);
+      const dmg = shown.filter(x => !x.h.dodged && fmt(x.h.amount)).map(x => x.h);           // the hits with a number
+      const struck = [...new Set(dmg.filter(h => h.to !== e.unit).map(h => h.to))];          // they take the hurt frame (thorns on the attacker: its number only)
+      const dodgers = [...new Set(shown.filter(x => x.h.dodged && x.h.to !== e.unit).map(x => x.h.to))].filter(id => !struck.includes(id));
+      const helpOnly = !e.hits.length && e.help.length > 0, dodge = !dmg.length && !!main?.dodged;
+      const heavy = dmg.some(h => h.crit || h.down || share(h) >= 0.25);
+      const light = !dmg.length || dmg.every(h => share(h) < 0.04) || dmg.every(minor);
+      const holdMs = helpOnly ? HOLD_HELP_MS : counter ? HOLD_COUNTER_MS : heavy ? HOLD_HEAVY_MS : dodge ? HOLD_DODGE_MS : light && !c.bosses.has(e.unit) ? HOLD_LIGHT_MS : HOLD_MS;
+      const lit = !helpOnly && holdMs > HOLD_LIGHT_MS; // a sliver's 120 ms is too short to dim and push in without a flicker
+      const W = anim(WINDUP_MS), S = anim(STRIKE_MS), H = anim(holdMs), R = anim(RELEASE_MS), K = anim(KNOCK_MS), F = anim(FLASH_MS), SH = anim(SHAKE_MS);
+      const tone = boltTone(e.cls ?? '', e.type ?? null);
+      // the moves: read the places once, then set each picture's translate from the beat's own time
+      const st = stageEl.current, A = art(e.unit);
+      let ox = 50;
+      if (!c.skip && st && A) {
+        const cx = (el: HTMLElement): number => { const r = el.getBoundingClientRect(); return r.left + r.width / 2; };
+        const sr = st.getBoundingClientRect(), ax = cx(A), still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const T = [...struck, ...dodgers].map(id => ({ id, el: art(id), hurt: struck.includes(id) })).filter((x): x is { id: string; el: HTMLElement; hurt: boolean } => !!x.el);
+        const mainEl = main ? art(main.to) : null, mx = mainEl && main!.to !== e.unit ? cx(mainEl) : null;
+        const dir = mx != null ? Math.sign(mx - ax) || 1 : e.side === 'foe' ? -1 : 1;
+        const reach = motion === 'lunge' && mx != null ? (mx - ax) * REACH : 0;
+        const drift = still ? 0 : motion === 'lunge' ? dir * DRIFT_PX : -dir * RECOIL_PX;
+        const tc = new Map(T.map(tg => [tg.id, cx(tg.el)])); // each target's place before the beat
+        const tx = T.length ? [...tc.values()].reduce((n, v) => n + v, 0) / T.length : ax;
+        ox = ((ax + tx) / 2 - sr.left) / Math.max(1, sr.width) * 100;
+        const scene = st.querySelector<HTMLElement>('.r-scene');
+        const out = (k: number): number => 1 - (1 - k) * (1 - k), inOut = (k: number): number => (k < 0.5 ? 2 * k * k : 1 - 2 * (1 - k) * (1 - k));
+        const lerp = (a: number, b: number, k: number): number => a + (b - a) * Math.max(0, Math.min(1, k));
+        const t0 = c.ms, hit = W + S;
+        const ax0 = -dir * LEAN_PX, axHold = reach + drift;
+        c.motion = (now: number): void => {
+          const t = now - t0, ti = t - hit;
+          const x = t < W ? lerp(0, ax0, out(t / W)) : t < hit ? lerp(ax0, reach, out((t - W) / S)) : ti < H ? lerp(reach, axHold, ti / H) : lerp(axHold, 0, inOut((ti - H) / R));
+          A.style.translate = `${x.toFixed(1)}px 0`;
+          for (const tg of T) {
+            const d = Math.sign((tc.get(tg.id) ?? ax) - ax) || dir, knock = !tg.hurt ? DODGE_PX : heavy ? KNOCK_HEAVY_PX : KNOCK_PX, far = knock + (tg.hurt && !still ? KNOCK_DRIFT_PX : 0);
+            const y = ti < 0 ? 0 : ti < K ? lerp(0, knock, out(ti / K)) : ti < H ? lerp(knock, far, (ti - K) / Math.max(1, H - K)) : lerp(far, 0, inOut((ti - H) / R));
+            tg.el.style.translate = `${(d * y).toFixed(1)}px 0`;
+            // the hit: the whole picture white for a moment, then a red tint fading out through the hold
+            const k = TINT * (1 - (ti - F) / Math.max(1, H - F));
+            tg.el.style.filter = !tg.hurt || ti < 0 || ti >= H ? '' : ti < F ? 'brightness(0) invert(1) drop-shadow(0 0 10px #fff)'
+              : `sepia(${k.toFixed(2)}) saturate(${(1 + 4 * k).toFixed(2)}) hue-rotate(${(-50 * k).toFixed(0)}deg)`;
+          }
+          // the dash: two faint copies trail the attacker, fading as it arrives
+          const sm = motion === 'lunge' && !still && t >= W && t < hit ? 1 - (t - W) / S : 0;
+          A.style.filter = sm > 0 ? `drop-shadow(${(-dir * SMEAR_PX * sm).toFixed(0)}px 0 0 rgba(255,255,255,${(0.45 * sm).toFixed(2)})) drop-shadow(${(-dir * 2 * SMEAR_PX * sm).toFixed(0)}px 0 0 rgba(255,255,255,${(0.22 * sm).toFixed(2)}))` : '';
+          if (scene) scene.style.translate = heavy && !still && ti >= 0 && ti < SH ? `${(SHAKE_PX * Math.sin((ti / SH) * Math.PI * 4) * (1 - ti / SH)).toFixed(1)}px 0` : '';
+        };
+        c.motion(c.ms);
+      }
+      // wind-up (the wave starts with it, so it peaks as the hits land)
+      patch(e.unit, () => ({ pose: 'windup' }));
+      if (main && motion === 'wave') wave(e.unit, tone);
+      await sleep(W);
+      // strike
+      patch(e.unit, () => ({ pose: 'blow' }));
+      if (main && motion === 'bolt') shoot(e.unit, main.to, tone);
+      await sleep(S);
+      // impact: the hits, the help, the sound
+      setActors(as => as.map(a => (struck.includes(a.id) && !a.down ? { ...a, pose: 'hurt' } : a)));
+      for (const x of shown) land(x.h, x.onMerc, x.tag);
+      for (const x of e.help) {
+        if (x.kind === 'heal') { patch(x.to, () => ({ hp: x.hp })); if (fmt(x.amount)) pop(x.to, `+${fmt(x.amount)}`, 'heal'); }
+        else if (x.kind === 'ward') { patch(x.to, () => ({ glint: seq.current++ })); if (fmt(x.amount)) pop(x.to, `🛡 ${fmt(x.amount)}`, 'ward'); }
+        else patch(x.to, a => ({ t1: Math.max((a.t0 ?? 0) + 0.1, x.next), fx: { kind: x.kind, key: seq.current++ } })); // push, rally: the bar jumps
+      }
+      if (e.hits.length) sfx(e.hits.some(h => h.crit) ? 'crit' : 'hit', { k: 0.3, foe: e.side !== 'foe' });
+      const fell = [...new Set(shown.filter(x => x.h.down && !x.h.dodged).map(x => x.h.to))];
+      for (const id of fell) { c.fell.add(id); if (!c.foes.includes(id)) sfx('death'); }
+      // the hold: the fight's clock stands still
+      if (lit && !c.skip) setBeat({ ids: [e.unit, ...struck, ...dodgers], heavy, ox });
+      c.hold = true;
+      await sleep(H);
+      c.hold = false;
+      // release: back to place and idle; a unit killed in this beat falls now
+      setBeat(null);
+      setActors(as => as.map(a => (fell.includes(a.id) ? { ...a, down: true, hp: 0, pose: 'hurt' } : (a.id === e.unit || struck.includes(a.id)) && (a.pose === 'windup' || a.pose === 'blow' || a.pose === 'hurt') ? { ...a, pose: 'idle' } : a)));
+      await sleep(R);
+      if (c.motion) {
+        c.motion = null;
+        for (const id of [e.unit, ...struck, ...dodgers]) { const el = art(id); if (el) { el.style.translate = ''; el.style.filter = ''; } }
+        const scene = stageEl.current?.querySelector<HTMLElement>('.r-scene');
+        if (scene) scene.style.translate = '';
+      }
     };
 
     /** Plays a node's events; returns the index of the first event not played when a mid-fight Retreat cut it (D-0326), else -1. */
@@ -413,6 +524,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
       if (node && events.some(e => e.t === 'node')) {
         setNodeNow(idx);
         if (node.kind === 'fight' && foes) {
+          c.bosses = new Set(foes.filter(f => f.boss).map(f => f.id));
           await travel(foes.map((f, j) => ({ id: f.id, name: f.name, side: 'foe', hp: f.hp, max: f.maxHp, pose: 'idle', down: false, x: foeX(j, foes.length), boss: f.boss, family: run.quest.family, tokens: [] })));
           if (node.boss) setBanner(`Boss: ${run.quest.bossName}`); // the banner shows beats only; the foes' names are on hover
         } else if (node.kind === 'check') {
@@ -424,13 +536,13 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
       const evasive = run.quest.mods.includes('Evasive'), every = P.fight.evasiveEvery;
       for (const [k, e] of events.entries()) {
         if (tk.dead) return -1;
-        if ('at' in e && typeof e.at === 'number') await sleep(c.f0 + e.at * 1000 - c.ms); // fight time is real time at 1×
+        if ('at' in e && typeof e.at === 'number') await sleep(c.f0 + e.at * 1000 - c.ms); // on the fight's clock, which stands still in every beat's hold (D-0592)
         if (c.cut !== null && c.fight) return k; // D-0326: Retreat pressed mid-fight: the rest is the engine's to redo
         if ('at' in e && typeof e.at === 'number' && c.fight) c.at = e.at;
         if (e.t === 'fightEnd') c.fight = false;
         switch (e.t) {
           case 'speech': {
-            const t0 = c.ms; // reading time is not fight time (the fight's clock and Retreat skip it)
+            c.hold = true; // reading time is not fight time (the fight's clock and Retreat stand still)
             setSpeech({ unit: e.unit, text: e.line, moment: e.moment });
             // D-0565/D-0566: before an encounter (the final fight and bosses included) the speaker holds the serious pose; after it, victory
             patch(e.unit, a => (a.down ? {} : { pose: e.moment === 'before' ? 'serious' : 'celebrate' }));
@@ -438,7 +550,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
             await sleep(Math.max(1000 * c.speed, 1800));
             setSpeech(null);
             patch(e.unit, a => (a.pose === 'serious' || a.pose === 'celebrate' ? { pose: 'idle' } : {}));
-            c.f0 += c.ms - t0;
+            c.hold = false;
             break;
           }
           case 'fightStart': { // D-0561 item 14: every unit in its place with its timer, and the clock
@@ -447,7 +559,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
             c.foes = e.units.filter(u => u.side === 'foe').map(u => u.id);
             c.out = new Set(e.units.filter(u => u.hp <= 0).map(u => u.id));
             c.shield = new Set(evasive ? c.foes.filter(id => !c.out.has(id)) : []);
-            c.renew = 0; c.popN = {};
+            c.renew = 0; c.popN = {}; c.fell = new Set();
             setActors(as => as.map(a => { const u = units.get(a.id); return u ? { ...a, hp: u.hp, max: u.maxHp, cls: u.cls ?? null, move: u.moveName, t0: 0, t1: Math.max(0.1, u.first), fx: undefined, glint: undefined } : a; }));
             setFight({ clockAt: e.clockAt, rate: null });
             break;
@@ -463,12 +575,6 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
             }
             const main = e.hits.find(h => !h.tags.includes('thorns'));
             const motion = counter ? 'lunge' : foeAct ? 'lunge' : motionOf(e.cls);
-            flash(e.unit, 'attack', 260);
-            if (main) {
-              if (motion === 'lunge') lunge(e.unit, main.to, counter ? COUNTER_MS : LUNGE_MS);
-              else if (motion === 'wave') wave(e.unit, boltTone(e.cls ?? '', e.type ?? null));
-              else shoot(e.unit, main.to, boltTone(e.cls ?? '', e.type ?? null));
-            }
             const shown = e.hits.map((h, i) => {
               const onFoe = !foeAct && !h.tags.includes('thorns'), splash = h.tags.includes('Cleaving');
               let sure = false;
@@ -478,26 +584,22 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
               }
               return { h, tag: reasonTag(h, i === 0, counter, sure), onMerc: foeAct || h.tags.includes('thorns') };
             });
-            after(anim(IMPACT_MS), () => {
-              for (const x of shown) land(x.h, x.onMerc, x.tag);
-              for (const x of e.help) {
-                if (x.kind === 'heal') { patch(x.to, () => ({ hp: x.hp })); if (fmt(x.amount)) pop(x.to, `+${fmt(x.amount)}`, 'heal'); }
-                else if (x.kind === 'ward') { patch(x.to, () => ({ glint: seq.current++ })); if (fmt(x.amount)) pop(x.to, `🛡 ${fmt(x.amount)}`, 'ward'); }
-              }
-              if (e.hits.length) sfx(e.hits.some(h => h.crit) ? 'crit' : 'hit', { k: 0.3, foe: !foeAct });
-            });
-            for (const x of e.help) if (x.kind === 'push' || x.kind === 'rally') patch(x.to, a => ({ t1: Math.max((a.t0 ?? 0) + 0.1, x.next), fx: { kind: x.kind, key: seq.current++ } })); // the bar jumps
+            await beat(e, main, motion, shown); // D-0592: the next event waits for this beat
             break;
           }
-          case 'heal': after(anim(IMPACT_MS), () => { patch(e.unit, () => ({ hp: e.hp, ...(e.hp > 0 ? { down: false } : {}) })); if (fmt(e.amount)) pop(e.unit, `+${fmt(e.amount)}`, 'heal'); }); break;
+          case 'heal': patch(e.unit, () => ({ hp: e.hp, ...(e.hp > 0 ? { down: false } : {}) })); if (fmt(e.amount)) pop(e.unit, `+${fmt(e.amount)}`, 'heal'); break;
           case 'clock': setFight(f => (f ? { ...f, rate: e.rate } : f)); say(e.text, 'bad'); break;
-          case 'down': after(anim(IMPACT_MS), () => { patch(e.unit, () => ({ down: true, hp: 0, pose: 'hurt' })); if (e.side === 'merc') sfx('death'); }); c.out.add(e.unit); c.shield.delete(e.unit); say(e.text, e.side === 'merc' ? 'bad' : ''); break;
+          case 'down': { // the beat that killed it already showed the fall and its cue (D-0592); any other down falls now
+            patch(e.unit, () => ({ down: true, hp: 0, pose: 'hurt' }));
+            if (e.side === 'merc' && !c.fell.has(e.unit)) sfx('death');
+            c.out.add(e.unit); c.shield.delete(e.unit); say(e.text, e.side === 'merc' ? 'bad' : ''); break;
+          }
           case 'fightEnd': {
             const won = e.outcome === 'win';
             setBanner('');
             say(e.text, won ? 'good' : 'bad');
             if (won) { sfx('win'); bank(); } else sfx('loss');
-            await sleep(anim(IMPACT_MS + 300)); // the last hit lands first
+            await sleep(anim(300)); // a breath after the last beat
             if (won) poseAll('merc', 'celebrate');
             const names = new Map(mercActors(before).map(a => [a.id, a]));
             const rows = e.stats.map(x => ({ ...x, name: names.get(x.id)?.name ?? x.id, merc: names.get(x.id)?.merc, down: c.out.has(x.id) }));
@@ -611,9 +713,35 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
           <span data-testid="run-log-btn"><IconBtn icon="📜" tip={['Log', 'What happened so far']} onClick={() => setLogOpen(true)} /></span>
         </span>
       </div>
-      <div ref={stageEl} className={`qstage${walking ? ' walking' : ''}${paused ? ' paused' : ''}${fight ? ' fighting' : ''}`} data-testid="run-stage"
+      <div ref={stageEl} className={`qstage${walking ? ' walking' : ''}${paused ? ' paused' : ''}${fight ? ' fighting' : ''}${beat ? ` beat${beat.heavy ? ' beat-heavy' : ''}` : ''}`} data-testid="run-stage"
         style={{ ['--dur' as string]: `${(ctl.current.skip ? 0 : TRAVEL_MS) / prefs.speed}ms`, ['--spd' as string]: Math.sqrt(prefs.speed) }}>
-        <div className="qground" style={{ backgroundPositionX: `${ground}px` }} />
+        {/* the scene layer (D-0592): what a beat's push-in scales toward the pair and its shake moves; the HUD, clock and card stay put */}
+        <div className="r-scene" style={{ ['--bx' as string]: `${beatX.current.toFixed(1)}%` }}>
+          <div className="qground" style={{ backgroundPositionX: `${ground}px` }} />
+          {actors.map(a => (
+            <div key={a.id} data-unit={a.id} className={`actor ${a.side}${a.boss ? ' boss' : ''}${a.down ? ' down' : ''}${beat?.ids.includes(a.id) ? ' in-beat' : ''}${a.cls ? ` k-${a.cls.toLowerCase()}` : ''} pose-${a.pose}`} style={{ left: `${a.x}%`, cursor: a.side === 'merc' ? 'pointer' : undefined }} data-card={a.side === 'merc' ? a.id : undefined} onClick={a.side === 'merc' ? () => card.openUnit(a.id) : undefined}>
+              {speech?.unit === a.id && <div ref={fitSpeech} className="qspeech" role="status" aria-label={`${a.name} says`}><Face m={a.merc} name={a.name} mood={speech.moment === 'before' ? 'serious' : 'happy'} /><span>{speech.text}</span></div>}
+              {a.side !== 'prop' && <Tokens list={a.tokens} />}
+              <span className="art">
+                <span className="body">
+                  {a.side === 'merc' ? <Sprite m={a.merc} pose={a.pose} name={a.name} />
+                    : a.side === 'foe' ? <img className="cell" src={foeImg(a.family ?? '', stillPose(a.pose), a.boss)} alt={a.name} />
+                      : <img src={PROPS[a.prop ?? 'stone']} alt={a.name} />}
+                  {a.glint != null && <span key={a.glint} className="r-glint" aria-hidden="true" />}
+                </span>
+                <Overhead a={a} fight={!!fight} alt={a.side === 'foe' && foeCount >= 4 && foeIdx(a.id) % 2 === 1}>{a.side !== 'prop' && popsOf(a.id)}</Overhead>
+              </span>
+              {a.side === 'prop' && popsOf(a.id)}
+            </div>
+          ))}
+          {waves.map(w => <i key={w.key} className={`r-wave ${w.tone}`} aria-hidden="true" />)}
+          {bolts.map(b => {
+            const a = actors.find(x => x.id === b.from), t = actors.find(x => x.id === b.to);
+            return a && t ? <i key={b.key} className={`bolt ${b.tone}`} style={{ ['--x0' as string]: `${a.x + 3}%`, ['--x1' as string]: `${t.x}%`, ['--fd' as string]: `${STRIKE_MS / Math.sqrt(prefs.speed)}ms` }} /> : null;
+          })}
+          {pops.filter(p => p.id === 'stage').map(p => <span key={p.key} className={`dmg center ${p.cls}`}>{p.text}</span>)}
+        </div>
+        <div className="r-vig" aria-hidden="true" />
         {(q.weak || q.resist || q.mods.length > 0) && <div className="r-traits" data-testid="run-traits"><TypeChips q={q} /><ModChips q={q} /></div>}
         {fight && (
           <div className={`r-clock${fight.rate != null ? ' hot' : ''}`} data-testid="run-clock" style={{ ['--clock' as string]: fight.clockAt }}
@@ -625,28 +753,6 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
         <div className="banner">{speech ? '' : banner}</div>
         {paused && !result && <div className="r-paused" aria-live="polite">Paused</div>}
         <div className="r-hud">{!ended && <Odds s={view} />}<Loot banked={loot} /></div>
-        {actors.map(a => (
-          <div key={a.id} data-unit={a.id} className={`actor ${a.side}${a.boss ? ' boss' : ''}${a.down ? ' down' : ''}${a.cls ? ` k-${a.cls.toLowerCase()}` : ''} pose-${a.pose}`} style={{ left: `${a.x}%`, cursor: a.side === 'merc' ? 'pointer' : undefined }} data-card={a.side === 'merc' ? a.id : undefined} onClick={a.side === 'merc' ? () => card.openUnit(a.id) : undefined}>
-            {speech?.unit === a.id && <div ref={fitSpeech} className="qspeech" role="status" aria-label={`${a.name} says`}><Face m={a.merc} name={a.name} mood={speech.moment === 'before' ? 'serious' : 'happy'} /><span>{speech.text}</span></div>}
-            {a.side !== 'prop' && <Tokens list={a.tokens} />}
-            <span className="art">
-              <span className="body">
-                {a.side === 'merc' ? <Sprite m={a.merc} pose={a.pose} name={a.name} />
-                  : a.side === 'foe' ? <img className="cell" src={foeImg(a.family ?? '', a.pose as Pose, a.boss)} alt={a.name} />
-                    : <img src={PROPS[a.prop ?? 'stone']} alt={a.name} />}
-                {a.glint != null && <span key={a.glint} className="r-glint" aria-hidden="true" />}
-              </span>
-              <Overhead a={a} fight={!!fight} alt={a.side === 'foe' && foeCount >= 4 && foeIdx(a.id) % 2 === 1}>{a.side !== 'prop' && popsOf(a.id)}</Overhead>
-            </span>
-            {a.side === 'prop' && popsOf(a.id)}
-          </div>
-        ))}
-        {waves.map(w => <i key={w.key} className={`r-wave ${w.tone}`} aria-hidden="true" />)}
-        {bolts.map(b => {
-          const a = actors.find(x => x.id === b.from), t = actors.find(x => x.id === b.to);
-          return a && t ? <i key={b.key} className={`bolt ${b.tone}`} style={{ ['--x0' as string]: `${a.x + 3}%`, ['--x1' as string]: `${t.x}%`, ['--fd' as string]: `${IMPACT_MS / Math.sqrt(prefs.speed)}ms` }} /> : null;
-        })}
-        {pops.filter(p => p.id === 'stage').map(p => <span key={p.key} className={`dmg center ${p.cls}`}>{p.text}</span>)}
         {result && <ResultCard r={result} />}
       </div>
       <div className="r-party" data-testid="run-party">

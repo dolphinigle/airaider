@@ -78,7 +78,7 @@ export function useNarrow(): boolean {
  * Shift+Tab wrap; focus that lands outside comes back); Esc closes it when it is the topmost; `lock` stops the page scrolling under
  * it. On close, focus returns to the element that had it when the overlay opened.
  */
-function useOverlay(open: boolean, onClose: () => void, box: RefObject<HTMLElement | null>, lock: boolean): void {
+export function useOverlay(open: boolean, onClose: () => void, box: RefObject<HTMLElement | null>, lock: boolean): void {
   const close = useRef(onClose); close.current = onClose;
   useEffect(() => {
     if (!open) return;
@@ -114,7 +114,7 @@ function useOverlay(open: boolean, onClose: () => void, box: RefObject<HTMLEleme
   }, [open, box, lock]);
 }
 
-const portal = (node: ReactNode) => (typeof document === 'undefined' ? null : createPortal(node, document.body));
+export const portal = (node: ReactNode) => (typeof document === 'undefined' ? null : createPortal(node, document.body));
 
 /** The × that closes an overlay (an IconBtn look; the overlay's own view state, never a choice). */
 function CloseX({ onClose, name }: { onClose: () => void; name: string }) {

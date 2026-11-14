@@ -3,7 +3,7 @@
 // Everything is plain JSON (ARCHITECTURE.md rule 2): no classes, Maps, Sets, functions or undefined-only fields.
 
 import type { RngState } from '../rng';
-import type { BaseCommand, BaseEvent, BaseState, Stock } from './base';
+import type { BaseCommand, BaseEvent, BaseState, RungPaid, Stock } from './base';
 import type { RosterCommand, RosterEvent, RosterState } from './roster';
 import type { QuestCommand, QuestEvent, QuestState } from './quest';
 import type { FightEvent } from './fight';
@@ -108,6 +108,7 @@ export interface WeekReport {
   xp?: Record<string, ReportXp>;         // D-0540: each merc's and thrall's week, by unit id (absent on an old save's report)
   comments?: ReportComment[];            // D-0540: 2–3 stock lines from the units with the most notable week (flavor only, D-0467)
   skillUps?: ReportSkillUp[];            // D-0543: each skill a merc or thrall raised this week (from the week's skillUp events)
+  rungs?: RungPaid[];                    // D-0593: the Prestige rungs paid this week, in order (the popup; the line stays in lines)
 }
 /** D-0543: a skill that went up this week, from level `from` to `to`. */
 export interface ReportSkillUp { unit: string; skill: string; from: number; to: number }

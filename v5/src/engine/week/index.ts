@@ -117,7 +117,17 @@ const LABEL: Partial<Record<ScreenName, string>> = {
 /** The phase's main screen, where `back` returns. */
 export const mainScreen = (s: GameState): ScreenName => s.screen.from ?? (s.phase === 'plan' ? 'base' : s.phase);
 
-/** Navigation choices for the current screen (ids: end, next, back, the screen names (a building card: research too), b<n> buildings, m<n> mercs, th<n> thralls, cpo<captive id number> a captive's card on the pens). */
+/** D-0601: the units a merc card switches through, in the roster's order: the mercs (m<n>), the thralls (th<n>) and, while the pens
+ *  stand, the penned captives (cpo<captive id number>); each with the id the roster (the pens) lists it under. */
+export function mercRing(s: GameState): { id: string; unit: string }[] {
+  return [
+    ...s.roster.mercs.map((m, i) => ({ id: `m${i + 1}`, unit: m.id })),
+    ...s.roster.thralls.map((m, i) => ({ id: `th${i + 1}`, unit: m.id })),
+    ...(pensOpen(s) ? s.roster.pens ?? [] : []).map(c => ({ id: `cpo${idNum(c.id)}`, unit: c.id })),
+  ];
+}
+
+/** Navigation choices for the current screen (ids: end, next, back, the screen names (a building card: research too), b<n> buildings, m<n> mercs, th<n> thralls, cpo<captive id number> a captive's card on the pens; a merc card also mprev and mnext, D-0601). */
 export function weekChoices(s: GameState): Choice[] {
   const out: Choice[] = [], sc = s.screen.name;
   if (s.phase === 'plan') {
@@ -130,6 +140,16 @@ export function weekChoices(s: GameState): Choice[] {
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
     if (sc === 'roster') s.roster.thralls.forEach((m, i) => out.push({ id: `th${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
+    // D-0601: the merc card switches to the other units (the roster's ids) and steps through them (mprev, mnext); `open` keeps its `from`
+    if (sc === 'merc') {
+      const ring = mercRing(s), n = ring.length, at = ring.findIndex(x => x.unit === s.screen.id), named = (u: string) => [...allUnits(s), ...(s.roster.pens ?? [])].find(m => m.id === u)?.name ?? u;
+      const open = (id: string, unit: string, label: string): Choice => ({ id, label, group: 'open', cmd: { t: 'open', screen: 'merc', id: unit } });
+      for (const x of ring) if (x.unit !== s.screen.id) out.push(open(x.id, x.unit, `Open ${named(x.unit)}`));
+      if (n > (at >= 0 ? 1 : 0)) {
+        const prev = ring[at >= 0 ? (at - 1 + n) % n : n - 1]!, next = ring[at >= 0 ? (at + 1) % n : 0]!;
+        out.push(open('mprev', prev.unit, `◀ Previous: ${named(prev.unit)}`), open('mnext', next.unit, `Next ▶: ${named(next.unit)}`));
+      }
+    }
     // D-0428 (ui-ai.md Pens): each captive's card opens from the pens (its id number: the list shrinks as captives leave)
     if (sc === 'pens' && pensOpen(s)) (s.roster.pens ?? []).forEach(c => out.push({ id: `cpo${idNum(c.id)}`, label: `Open ${c.name}'s card`, group: 'open', cmd: { t: 'open', screen: 'merc', id: c.id } }));
     // D-0428 (ui-ai.md Pens): the pens also open from the Captives' Yard's card and from a captive's card (its way back)
@@ -229,6 +249,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     events: eventTitles(s),                         // D-0406: this week's events, named on the report
     xp: reportXp(s, away, work, xp0, got, leveled, skillUps), // D-0540: each unit's XP this week and what it did; D-0544: its level-ups; D-0543: its skill-ups
     skillUps,
+    rungs: ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : [])), // D-0593: the rungs paid this week, for the popup
     lines: [`Gold ${gold0} → ${s.gold}.`, ...homeLines, ...hungerLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
   report.comments = reportComments(s, s.week, report.xp!); // D-0540: stock lines from the most notable weeks (flavor, D-0467)

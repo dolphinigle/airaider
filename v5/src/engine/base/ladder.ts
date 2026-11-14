@@ -7,7 +7,7 @@
 
 import { P } from '../params';
 import { GOODS } from '../data';
-import type { GameEvent, GameState } from '../types';
+import type { GameEvent, GameState, RungPaid } from '../types';
 import { newTicket, pensOpen, prizeRelic, promiseLean, pushFind, starNum, ticketShown } from '../roster';
 import { tally } from '../util';
 import { starText } from '../text';
@@ -97,11 +97,13 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
   while (rungAt(k) <= p.held && k < 200) {
     const r = rungFor(s, k);
     let where = '', find: (() => void) | null = null;
+    const paid: RungPaid = { at: r.at, reward: r.text, prize: r.prize, kind: r.kind, star: r.star, ...(r.good ? { good: r.good } : {}) }; // D-0593: the popup's display
     if (r.kind === 'gold') s.gold += r.amount;
     else if (r.kind === 'goods') s.stock[r.good!] = (s.stock[r.good!] ?? 0) + r.amount;
     else if (r.kind === 'relic') {
       const x = prizeRelic(s, r.star, medianLevel(s));
       where = ` (see Stock): ${x.name}, a ${x.type}, Craftsmanship ${starText(x.craftsmanship)}`;
+      Object.assign(paid, { type: x.type, detail: `${x.name}, a ${x.type}, Craftsmanship ${starText(x.craftsmanship)}: place it from Stock` });
       find = () => pushFind(ev, 'prize', 'relic', r.star, x.id, `${x.name}, a ${x.type} (Craftsmanship ${starText(x.craftsmanship)}): place it from Stock.`);
     } else {
       // roster's promiseLean (Claude's reading of D-0464 item 3 with D-0466): a "3★ recruit" prize carries a Guaranteed 3★ skill lean, so its
@@ -110,11 +112,12 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
       s.roster.tickets.push(t);
       tally(s, 'unknown');
       where = ' (see Unknowns)';
+      paid.detail = `Lv ${t.level}: reveal it on Unknowns`;
       if (r.prize) find = () => pushFind(ev, 'prize', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}): reveal it on Unknowns.`);
     }
     const text = `Prestige ${r.at} reached: ${r.text}${where}.`;
     lines.push(text);
-    ev.push({ t: 'prestige', held: p.held, inUse: 0, milestone: true, text });
+    ev.push({ t: 'prestige', held: p.held, inUse: 0, milestone: true, text, rung: paid });
     find?.();
     k++;
   }
