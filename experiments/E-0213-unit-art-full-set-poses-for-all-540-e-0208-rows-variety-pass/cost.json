@@ -26878,5 +26878,181 @@
   },
   "syncPrice": 0.03484,
   "cost": 0.01742
+ },
+ {
+  "at": "2026-11-14T01:28:58.384Z",
+  "run": "redo4",
+  "tag": "catkin-woman__smithing-splash",
+  "quality": "medium",
+  "batch": "batch_6af7b8242c148190bfc24a11c081240d",
+  "usage": {
+   "input_tokens": 826,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 826
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1265
+  },
+  "syncPrice": 0.0173,
+  "cost": 0.00865
+ },
+ {
+  "at": "2026-11-14T01:28:58.392Z",
+  "run": "redo4",
+  "tag": "dragonkin-woman__unorthodox-magic-splash",
+  "quality": "medium",
+  "batch": "batch_6af7b8242c148190bfc24a11c081240d",
+  "usage": {
+   "input_tokens": 835,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 835
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1274
+  },
+  "syncPrice": 0.01734,
+  "cost": 0.00867
+ },
+ {
+  "at": "2026-11-14T01:28:58.398Z",
+  "run": "redo4",
+  "tag": "human-woman__smithing-splash",
+  "quality": "medium",
+  "batch": "batch_6af7b8242c148190bfc24a11c081240d",
+  "usage": {
+   "input_tokens": 787,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 787
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1226
+  },
+  "syncPrice": 0.0171,
+  "cost": 0.00855
+ },
+ {
+  "at": "2026-11-14T01:36:58.387Z",
+  "run": "sheet2",
+  "tag": "catkin-woman__tailoring-sheet",
+  "quality": "medium",
+  "batch": "batch_6af7b83341448190968803d79ceffe23",
+  "usage": {
+   "input_tokens": 3604,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1748
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3982
+  },
+  "syncPrice": 0.03493,
+  "cost": 0.01746
+ },
+ {
+  "at": "2026-11-14T01:36:58.396Z",
+  "run": "sheet2",
+  "tag": "elf-woman__elemental-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6af7b83341448190968803d79ceffe23",
+  "usage": {
+   "input_tokens": 3615,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1759
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3993
+  },
+  "syncPrice": 0.03498,
+  "cost": 0.01749
+ },
+ {
+  "at": "2026-11-14T01:36:58.403Z",
+  "run": "sheet2",
+  "tag": "human-man__single-weapon-sheet",
+  "quality": "medium",
+  "batch": "batch_6af7b83341448190968803d79ceffe23",
+  "usage": {
+   "input_tokens": 3665,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1809
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4043
+  },
+  "syncPrice": 0.03523,
+  "cost": 0.01762
+ },
+ {
+  "at": "2026-11-14T01:36:58.409Z",
+  "run": "sheet2",
+  "tag": "human-woman__doctor-sheet",
+  "quality": "medium",
+  "batch": "batch_6af7b83341448190968803d79ceffe23",
+  "usage": {
+   "input_tokens": 3567,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1711
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3945
+  },
+  "syncPrice": 0.03474,
+  "cost": 0.01737
+ },
+ {
+  "at": "2026-11-14T01:36:58.414Z",
+  "run": "sheet2",
+  "tag": "orc-woman__single-weapon-sheet",
+  "quality": "medium",
+  "batch": "batch_6af7b83341448190968803d79ceffe23",
+  "usage": {
+   "input_tokens": 3595,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1739
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3973
+  },
+  "syncPrice": 0.03488,
+  "cost": 0.01744
  }
 ]

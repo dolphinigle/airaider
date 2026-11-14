@@ -18226,5 +18226,13 @@
   "before": "pushed back onto her rear foot, the scimitar held upright to parry, one eyebrow still raised, the half-cape's edge and one trouser leg slashed",
   "new": "pushed back onto her rear foot, the scimitar held upright to parry, one eyebrow still raised, the half-cape's edge, one sleeve of the vest's laces and one boot top slashed",
   "why": "sheet check 2: the trousers were torn open across the groin again"
+ },
+ {
+  "src": "fixes-sheet4.json",
+  "id": "catkin-woman/tailoring",
+  "path": "clothes",
+  "before": "a plum velvet bodice half-laced over a lace-white chemise, a long plum skirt slit to mid-thigh over fitted plum shorts, a lace hem, lace-white stockings, rose-gold heeled shoes",
+  "new": "a plum velvet bodice half-laced over a lace-white chemise, a long full plum skirt to the ankle, closed all round, with a lace hem, lace-white stockings, rose-gold heeled shoes",
+  "why": "sheet check 3: the slit skirt still showed underwear in the attack and hurt boxes, so the skirt is closed"
  }
 ]
