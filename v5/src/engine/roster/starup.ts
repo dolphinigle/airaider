@@ -24,8 +24,8 @@ export function starUpCost(to: number): Cost {
   return { prestige: 0, gold: Math.round(c.gold * c.goldGrowth ** k), wp: Math.round(c.wp * c.wpGrowth ** k * 10) / 10, materials: P.base.costMaterials[tier - 1]!, seed: null, tier };
 }
 
-/** D-0474: Skill Star-up is open once its building stands. */
-export const starUpOpen = (s: GameState): boolean => !!s.base.buildings[P.starUp.building];
+/** D-0474: Skill Star-up is open once its building stands; D-0632: only while P.starUp.on (off: stars rise by a rare endgame item, not built). */
+export const starUpOpen = (s: GameState): boolean => P.starUp.on && !!s.base.buildings[P.starUp.building];
 
 /** One skill's star-up as both UIs show it: from and to, the cost and its words, what is short, why it cannot run now (null: it can), the choice id. */
 export interface StarUpRow { skill: SkillName; from: number; to: number; cost: Cost; costText: string; short: string[]; why: string | null; id: string }
@@ -35,7 +35,7 @@ export const starUpId = (skill: SkillName): string => `su${ALL_SKILLS.indexOf(sk
 
 /** A held skill of a merc or thrall below 5★, with its next step (captives: none; they are pen stock, D-0428). Order: ALL_SKILLS. */
 export function starUpRows(s: GameState, m: Merc): StarUpRow[] {
-  if (m.captive) return [];
+  if (m.captive || !P.starUp.on) return []; // D-0632: switched off, no rows (so no Raise button or line in either UI)
   const open = starUpOpen(s);
   return ALL_SKILLS.filter(k => (m.skills[k]?.star ?? 5) < 5).map(skill => {
     const from = m.skills[skill]!.star, to = Math.min(5, from + 0.5), cost = starUpCost(to), short = shortOf(s, cost);
@@ -49,7 +49,7 @@ export const starUpLabel = (r: Pick<StarUpRow, 'skill' | 'to' | 'costText'>): st
 
 /** The merc card's Skill Star-up lines (the CLI prints them; the GUI's table shows the same rows). */
 export function starUpLines(s: GameState, m: Merc): string[] {
-  if (m.captive) return [];
+  if (m.captive || !P.starUp.on) return []; // D-0632
   if (!starUpOpen(s)) return [`  Skill Star-up (D-0308, D-0468): opens with the ${P.starUp.building}: any skill rises ½★ a step for gold and goods, never Prestige.`];
   const rows = starUpRows(s, m);
   if (!rows.length) return ['  Skill Star-up: every skill is at 5★.'];

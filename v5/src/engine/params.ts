@@ -368,6 +368,7 @@ export const P = {
   // Any held skill of a merc or thrall rises ½★ a step, up to 5★, paid in gold and goods, never Prestige, each step dearer (D-0464's
   // open hole: "gold and goods, not Prestige, each step dearer"). Every number a placeholder for the balancer (BT-012).
   starUp: {
+    on: false,               // D-0632 (designer): raising a star for gold and goods is wrong; off: no choice, no row or line in either UI, the auto-player never buys. The code stays for the very rare endgame item (FT-010)
     building: 'Library',     // D-0474 (Claude's reading): the Library unlocks it (learning; on every player's path, built in week 1 or 2), not the semi-optional Training Pit (BT-011)
     gold: 80,                // D-0474: the gold of the first step (to 1½★)
     goldGrowth: 1.6,         // D-0474: each half star above it costs this many times the last (×2.56 a whole star: 80, 128, 205, … 2147 g to 5★)

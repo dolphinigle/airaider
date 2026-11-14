@@ -1,4 +1,5 @@
 // GUI check, Skill Star-up (D-0474, D-0308, D-0468): loads the save `npx tsx test/gui/starup-save.ts <dir>` writes. Opens the first
+// D-0632: Skill Star-up is switched off (P.starUp.on false); this check needs it turned on in params.ts to find the Raise buttons.
 // merc's card from the Roster (each tile and the card's gauge show Morale now → after, D-0542): the Morale gauge opens the Morale list (D-0541, also from the board's pinned card); the Skill Star-up box shows each skill's next star and cost, a dear step waits (short of gold or
 // goods), a cheap one is bought (its toast, the gold drops); then phone width.
 //   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/starup.mjs --dir <dir> [--out <dir>] [--url http://localhost:5199/]
