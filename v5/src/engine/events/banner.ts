@@ -104,7 +104,7 @@ function chips(s: GameState, d: EventDef, note?: string): EventChip[] {
     }
     case 'drain': return last(c(NEED_GLYPH[e.need] ?? '📦', `×${r1(E.drainMult)} use`));
     case 'free': return last(c(NEED_GLYPH[e.need] ?? '📦', 'Free'));
-    case 'freeRecruit': return [c(UNKNOWN, '+1 recruit')];
+    case 'freeRecruit': { const n = d.times ?? 1; return [c(UNKNOWN, `+${n} recruit${n === 1 ? '' : 's'}`)]; }
     case 'caravan': return [c(UNKNOWN, `+${E.caravanTickets} recruit`)];
     case 'freeUnknown': return [c(UNKNOWN, '+1 Unknown')];
     case 'freeGoods': {
