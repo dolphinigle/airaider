@@ -72,6 +72,30 @@ def unline(rgba):
         if sl[0].start >= y - 9 and sl[0].stop <= y + 10 and (lab[sl] == i).sum() < 120: out[lab == i, 3] = 0
     return out
 
+def splash_layout(rgb):
+    """The splash panel and the four face boxes, inside their cyan lines, read from the picture: the model moves the divider (x 764
+    at medium quality, x 750 at high), so fixed crops kept a strip of the line. Falls back to the medium layout."""
+    cy = cyan(rgb); H, W = cy.shape
+    col = runs(cy.mean(0) > 0.6); row = runs(cy.mean(1) > 0.6)
+    lx = col[0][1] + 1 if col and col[0][0] <= 6 else 0
+    rx = col[-1][0] if col and col[-1][1] >= W - 7 else W
+    ty = row[0][1] + 1 if row and row[0][0] <= 6 else 0
+    by = row[-1][0] if row and row[-1][1] >= H - 7 else H
+    mid = [c for c in col if W * 0.55 < c[0] < W * 0.85]
+    if mid:
+        dx0, dx1 = mid[0]
+        sep = [r for r in runs(cy[:, dx1 + 1:rx].mean(1) > 0.6) if ty + 20 < r[0] < by - 20]
+        if len(sep) == 3:
+            edges = [ty - 1] + [e for r in sep for e in r] + [by]
+            faces = []
+            for i in range(4):  # a centred square, so the 256 x 256 face is never squashed
+                y0, y1, x0, x1 = edges[2 * i] + 4, edges[2 * i + 1] - 3, dx1 + 4, rx - 3; d = (y1 - y0) - (x1 - x0)
+                if d > 0: y0 += d // 2; y1 = y0 + (x1 - x0)
+                elif d < 0: x0 += -d // 2; x1 = x0 + (y1 - y0)
+                faces.append((y0, y1, x0, x1))
+            return (ty + 2, by - 2, lx + 2, dx0 - 2), faces
+    return (6, 1018, 6, 762), [(i * 256 + 5, (i + 1) * 256 - 5, 773, 1019) for i in range(4)]
+
 def specks(rgba):
     a = rgba[..., 3] > 64
     lab, n = ndimage.label(ndimage.binary_dilation(a, iterations=2))
@@ -83,11 +107,13 @@ def specks(rgba):
 def cut(key, splash, sheet):
     dest = os.path.join(OUT, key)
     img = np.asarray(Image.open(splash).convert('RGB'))
-    sp = old.clean(old.key(img[6:1018, 6:762]))
+    (sy0, sy1, sx0, sx1), faces = splash_layout(img)
+    sp = old.clean(old.key(img[sy0:sy1, sx0:sx1]))
     x0, y0, x1, y1 = old.bbox(sp[..., 3]); p = 6
     old.save(sp[max(0, y0 - p):y1 + p, max(0, x0 - p):x1 + p], dest + '-splash.webp', 1, quality=90)
     for i, n in enumerate(FACES):
-        f = old.key(img[i * 256 + 5:(i + 1) * 256 - 5, 773:1019])
+        fy0, fy1, fx0, fx1 = faces[i]
+        f = old.key(img[fy0:fy1, fx0:fx1])
         Image.fromarray(f, 'RGBA').resize((256, 256), Image.LANCZOS).save(dest + f'-{n}.webp', 'WEBP', quality=90, method=4)
     rgb = np.asarray(Image.open(sheet).convert('RGB')); bx = boxes(rgb)
     if len(bx) != 14: raise SystemExit(f'{key}: {len(bx)} boxes in {sheet}')
