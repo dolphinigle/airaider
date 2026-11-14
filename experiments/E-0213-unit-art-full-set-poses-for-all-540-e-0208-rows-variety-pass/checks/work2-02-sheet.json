@@ -1,0 +1,31 @@
+{
+ "redraw": {
+  "elf-woman/roguery": "work1 outfit fault not fixed: every box draws plum briefs with sheer stockings and bare upper thighs instead of the splash's full black leather catsuit; in the hurt box the plum briefs show as panties between the torn stockings (zoom checked). The work boxes and the one-dagger hurt are fine now.",
+  "elf-woman/weapon-and-shield": "the kite shield (spec: slung on her back) is drawn behind her in work B but is missing in work A, so it flickers between the two frames. The rest of the work fix is good: helmet on the anvil, mace raised then struck, sparks.",
+  "human-man/crossbow": "serious box: the arbalest's bolt head is drawn across the box's right line into the hurt box (about 20 px over). The work boxes are fine: fid in both, rope, arbalest beside him.",
+  "human-man/roguery": "the sheathed silver dagger shows at his hip in work A but is missing in work B (kneeling frame), so it flickers. Also B holds the letter out in one hand, where the spec says both.",
+  "human-man/two-handed-heavy": "work1 fault not fixed: the maul head rests on the ground in both work frames. A should hoist it upright before his chest with the head by his chin, but it shows him leaning on the handle, so no slam reads (only the body bends and dust appears in B).",
+  "human-woman/animal-companion": "the coiled whip is missing in work A (nothing at her belt) and appears only in B, held up, so it flickers. The wolf now stays at her right in both frames.",
+  "human-woman/unorthodox-magic": "work1 fault not fixed: the quill is gone in work B, where the hand lowered to her hip is empty; the quill appears in A only.",
+  "human-woman/unorthodox-ranged": "nipple points are drawn through the light ochre skintight bodysuit (small dark dots at the tip of the bust) in idle, serious, victory and hurt, with a crotch cleft line in the same boxes (zoom checked). Both boomerangs (spec: tucked in her belt) are still missing from both work frames.",
+  "orc-man/firearm": "wind-up box: the blunderbuss's muzzle bell crosses the box's right line by about 9 px into the attack box. The work boxes are fine (crouch with hands on knees, then kick, blunderbuss on his back in both).",
+  "orc-man/unorthodox-melee": "serious box: the oar's iron-shod blade is drawn across the right line into the hurt box, and the shaft's butt runs through the left line. The work boxes are fine: oar upright with its blade, mallet raised then struck on the stool.",
+  "orc-woman/animal-handling": "attack box: the crook's hook crosses the box's left line into the wind-up box. The work boxes are fine: scoop at the bucket, then toss to the goat; goat, bucket and crook in both.",
+  "orc-woman/artistry": "hurt box: the mallet is missing; both hands grip only the chisel (spec: mallet and chisel crossed before her). The work fix is good (A both fists up, B bent over the tools).",
+  "orc-woman/athletics": "work A has no knee-high log stack, only the single log on the ground; the stack appears only in B. The log cut in work1 is fixed."
+ },
+ "note": {
+  "human-man/athletics": "the pine caber (spec: standing upright beside him) is missing from both work frames. It does not flicker, but it is the spec'd weapon placement, so promote to redraw if the caber must show. The work itself is good: axe raised, log split on the stump. The attack caber's end is intact now.",
+  "human-man/bow": "the longbow slung on his back is missing from both work frames (only the quiver shows); the sapling is a tiny seedling. Spade work is good: blade in soil, then a clod tossed.",
+  "human-man/lore": "the wind-up's tome touches the box's left line (not cut). The stamp work reads well: stamp lifted, then thumped on the page.",
+  "human-man/survival": "clean: hatchet raised, then chopped through the haunch on the stump; bedroll in both.",
+  "human-woman/bow": "clean: coins cupped at her hip, then flung; longbow upright in both; hurt crotch intact.",
+  "human-woman/crossbow": "the carving knife in work A is only a faint pink sliver behind the bird (clear in B); the hurt box's tight breeches show a centre seam at the crotch (reads as a seam, not a cleft); the bolt case on her back is missing in the idle and walk boxes.",
+  "human-woman/faith": "the prayer book (spec: at her sash) is missing from both work frames; the sprinkler is in both. Filing work reads: book held up with its tag, then set on the stack. The hurt sprinkler is round-headed now, with no blade.",
+  "human-woman/two-handed-graceful": "clean: trap at her boots, then lifted with a fish; nodachi on her back in both; hurt crotch intact.",
+  "orc-man/artistry": "in work A the bolero reads closed over his chest (bare in the splash and other boxes). A and B now differ: singing standing, then kneeling with a hand flung up.",
+  "orc-man/blood-magic": "the linen bandage roll reads like a toilet roll. The wind-up glaive is inside its box now.",
+  "orc-man/bow": "the longbow slung on his back is missing from both work frames; work A shows a second quiver at his shoulder besides the hip one; the plane sits at a similar spot in both frames, but the posture differs (bent forward, then upright with a shaving curl).",
+  "orc-woman/animal-handling": "a turquoise brief shows at the crotch under the low breeches in all boxes, matching the splash, and is not torn in hurt; in work B the crook stands beside the goat with no hand on it."
+ }
+}

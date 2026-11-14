@@ -1,0 +1,27 @@
+{
+ "redraw": {
+  "dragonkin-man/unorthodox-ranged": "idle B: the bamboo launcher is gone (idle A holds it upright at his right side; in B only a rocket tip shows at his shoulder and both hands are on his hips), so the main weapon flickers out of the idle loop. Work A/B themselves are fixed (one flask, burner, launcher and quiver in both).",
+  "dragonkin-woman/bow": "work A: the gilded recurve bow slung on her back is missing (only the quiver shows, zoomed); in work B the bow is drawn on her back, so it appears in one work frame only. The saw job itself now reads (saw pushed down through the plank on the block in A, drawn up with the cut end dropped in B).",
+  "dragonkin-woman/crossbow": "work A: there is no separate sandstone block. She holds one wooden block level in both hands with a pink motion streak under it; in work B the board is raised in her left hand and a sanding block is at her hip in her right. So the tool shows in B only (the work1 fault is reversed, not fixed).",
+  "dragonkin-woman/unorthodox-ranged": "work A and B: the copper pot is missing in both frames. In A her right fist holds a thin hose-like tube that loops to the vial, with a glowing orange blob hanging in the air; in B her right hand at her hip is empty. The pouring job does not read, and the named object is never drawn.",
+  "elf-man/crossbow": "work B: the claw hammer still does not read. His right fist has only a short handle stub and no hammer head (zoomed: the grey shape above his left hand is his own sleeve), and the nail still stands proud with a spark beside it (spec: hammer struck down, nail flush). Work A is fine (hammer raised, nail held on the crate lid, crossbow on his back).",
+  "elf-man/dark-magic": "work A and B: the black-iron orb, his only weapon, is missing from both frames (the spec floats it at his hip). The invitation job reads (card held up at his chest in A, bowed and offered to the right in B). This is a judgment call: the orb is not stowed on the body, so the stowed-kit note rule does not cover it.",
+  "elf-woman/holy": "work B: the lily staff is gone (the spec puts it in the crook of her arm; work A has it). The duplicate dice cup from work1 is not fixed either: a second cup still hangs at her hip while she holds one in work A, work B and serious, and behind her hip in attack."
+ },
+ "note": {
+  "dragonkin-man/unarmed": "Fixed: the log stands on the stump in A and bursts in two in B. The long splitting maul is drawn as a sledgehammer.",
+  "dragonkin-man/unorthodox-ranged": "The planted launcher switches sides between work A (right of him) and work B (left of him).",
+  "dragonkin-woman/crafting": "Fixed: the hurt bust is covered by the torn tunic (zoomed). The froe is drawn as a bare wedge with no handle, and B shows sparks but no plank splitting off. In hurt she holds the hand drill instead of keeping it in the apron pocket.",
+  "dragonkin-woman/dark-magic": "Fixed: the outstretched hand in work A is inside its box.",
+  "dragonkin-woman/draconic": "Fixed: A has the staff raised high and B is bowed with the staff struck down; the hurt face reads pained. In work A the staff's dragon-head tip comes within about 2px of the box's top line.",
+  "dragonkin-woman/elemental-magic": "Fixed: the hurt bust is covered (the lantern is held over it), the light wrap is clean in idle, work and wind-up (zoomed), and the serious flames stay inside the box. In work the lantern is held in her hand rather than hung from her elbow.",
+  "dragonkin-woman/natural-weapons": "Fixed: walk B has her tail, bare legs, bandage and vambrace. In work A the claws are at chest height rather than at the top of the hide, so the A-to-B drag is modest, but it reads.",
+  "dragonkin-woman/frost-magic": "Fixed: A has the orb raised with snowflakes swirling, B is a curtsy with the orb lowered and a frost ring at her boots. The waltzing snowflake dancers read as a plain ring.",
+  "elf-man/blood-magic": "Fixed: the dropper is in his hand in A and lowered at his hip in B, with the spoon in both. The sickle-knife is not clearly in his sash in either frame (only silver sash ornaments), which counts as stowed kit set aside.",
+  "elf-man/bow": "Fixed: the longbow stands upright beside him in both frames, and the plane moves from the near end of the plank (A) to the far end with a shaving curl (B).",
+  "elf-man/frost-magic": "Fixed: the quill is on the page in A and swept up and away in B. The grimoire tucked in his belt is not visible in either frame. In work B the quill's feather tip comes within about 4px of the right box line.",
+  "elf-man/throwing": "Fixed: A juggles at chest height in a crouch, B has the stars fanned beside his face on one foot. Only two stars are in the air in A (spec: three).",
+  "elf-woman/holy": "Hurt bust: a small brown dirt smudge sits high on the outer slope of her left breast (zoomed), not at the nipple position; otherwise clean. Hurt spills four dice (spec: three).",
+  "elf-woman/intimidation": "Fixed: A has the keys raised and the flail hanging, B has the flail ball snapped round at waist height and the keys at her hip; the hurt boots stay black. The hurt top has a muddy pink-purple tint across the bust from the torn neckerchief, but the stripes run unbroken across both cups (zoomed), so nothing shows."
+ }
+}
