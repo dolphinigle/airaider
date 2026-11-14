@@ -1,0 +1,1529 @@
+{
+ "archetypes": [
+  {
+   "name": "sweetheart",
+   "what": "Soft, forgiving and kind to everyone, but stubborn once they decide to protect someone.",
+   "gender": "any",
+   "clashes": [
+    "Cruel",
+    "Wrathful",
+    "Deceitful"
+   ]
+  },
+  {
+   "name": "innocent",
+   "what": "Trusting and sweet, sees the best in everyone and is easily fooled.",
+   "gender": "any",
+   "clashes": [
+    "Cynical",
+    "Deceitful",
+    "Cruel"
+   ]
+  },
+  {
+   "name": "gentle giant",
+   "what": "Huge and fearsome-looking, but gentle, careful and slow to anger.",
+   "gender": "any",
+   "clashes": [
+    "Cruel",
+    "Wrathful"
+   ]
+  },
+  {
+   "name": "team mom/dad",
+   "what": "Fusses over everyone, feeds them, scolds them and keeps the group together.",
+   "gender": "any",
+   "words": {
+    "woman": "team mom",
+    "man": "team dad"
+   },
+   "clashes": [
+    "Cruel",
+    "Lazy"
+   ]
+  },
+  {
+   "name": "onee-san",
+   "what": "Big-sister type: mature, teasing and doting, looking after everyone with amused calm.",
+   "gender": "woman",
+   "clashes": [
+    "Craven",
+    "Fickle"
+   ]
+  },
+  {
+   "name": "big brother",
+   "what": "Friendly older comrade who backs you up, advises you, and corrects you with a punch.",
+   "gender": "man",
+   "clashes": [
+    "Craven",
+    "Deceitful",
+    "Cruel"
+   ]
+  },
+  {
+   "name": "daddy",
+   "what": "Stern, steady and quietly caring; protects the young ones like his own children.",
+   "gender": "man",
+   "clashes": [
+    "Fickle",
+    "Craven"
+   ]
+  },
+  {
+   "name": "nice guy",
+   "what": "Warm, helpful and generous; fixes your problems before you ask.",
+   "gender": "man",
+   "clashes": [
+    "Cruel",
+    "Deceitful",
+    "Greedy"
+   ]
+  },
+  {
+   "name": "yamato nadeshiko",
+   "what": "Graceful, modest and devoted; gentle manners over a spine of steel.",
+   "gender": "woman",
+   "clashes": [
+    "Lustful",
+    "Reckless",
+    "Wrathful"
+   ]
+  },
+  {
+   "name": "gentleman",
+   "what": "Courteous, poised and correct to everyone, friend or foe.",
+   "gender": "man",
+   "clashes": [
+    "Reckless"
+   ]
+  },
+  {
+   "name": "workaholic",
+   "what": "Tireless and sincere; never stops working and never cuts a corner.",
+   "gender": "any",
+   "clashes": [
+    "Lazy"
+   ]
+  },
+  {
+   "name": "earnest rookie",
+   "what": "Eager, green and desperate to prove themselves; never gives up.",
+   "gender": "any",
+   "clashes": [
+    "Lazy",
+    "Cynical"
+   ]
+  },
+  {
+   "name": "idealist",
+   "what": "Believes the best of people and the world, far more than is wise.",
+   "gender": "any",
+   "clashes": [
+    "Cynical",
+    "Cruel"
+   ]
+  },
+  {
+   "name": "loyal retainer",
+   "what": "Solemn, dutiful and devoted unto death to the one they serve.",
+   "gender": "any",
+   "clashes": [
+    "Fickle",
+    "Deceitful"
+   ]
+  },
+  {
+   "name": "hot-blooded",
+   "what": "Loud, passionate and fearless; charges in heart-first and burns for every cause.",
+   "gender": "any",
+   "clashes": [
+    "Craven",
+    "Calm"
+   ]
+  },
+  {
+   "name": "knight in shining armor",
+   "what": "Noble, brave and honourable; protects the weak simply because it is right.",
+   "gender": "any",
+   "clashes": [
+    "Craven",
+    "Deceitful",
+    "Cruel"
+   ]
+  },
+  {
+   "name": "nerd",
+   "what": "Knows everything about the thing they love and gushes about it to anyone who listens.",
+   "gender": "any",
+   "clashes": [
+    "Cynical",
+    "Proud"
+   ]
+  },
+  {
+   "name": "dandere",
+   "what": "Silent and shy with strangers, warm and talkative once they trust you.",
+   "gender": "any",
+   "clashes": [
+    "Gregarious",
+    "Proud"
+   ]
+  },
+  {
+   "name": "shrinking violet",
+   "what": "Timid and self-effacing; tries to vanish into the background.",
+   "gender": "any",
+   "clashes": [
+    "Proud",
+    "Gregarious",
+    "Reckless"
+   ]
+  },
+  {
+   "name": "hajidere",
+   "what": "Friendly enough, but turns red and tongue-tied the moment feelings come up.",
+   "gender": "any",
+   "clashes": [
+    "Lustful",
+    "Proud"
+   ]
+  },
+  {
+   "name": "recluse",
+   "what": "Awkward and withdrawn; avoids people but is secretly kind.",
+   "gender": "any",
+   "clashes": [
+    "Gregarious"
+   ]
+  },
+  {
+   "name": "klutz",
+   "what": "Sweet, flustered and clumsy; trips over everything but tries so hard.",
+   "gender": "any",
+   "clashes": [
+    "Calm",
+    "Proud"
+   ]
+  },
+  {
+   "name": "doormat",
+   "what": "Agrees to everything and cannot say no, even when used.",
+   "gender": "any",
+   "clashes": [
+    "Proud",
+    "Stubborn",
+    "Cruel"
+   ]
+  },
+  {
+   "name": "genki",
+   "what": "Bursting with energy and cheer; loud, excitable and never sits still.",
+   "gender": "any",
+   "clashes": [
+    "Quiet",
+    "Calm",
+    "Lazy"
+   ]
+  },
+  {
+   "name": "deredere",
+   "what": "Openly affectionate, friendly and easygoing with everyone; rarely jealous.",
+   "gender": "any",
+   "clashes": [
+    "Cruel",
+    "Cynical",
+    "Quiet"
+   ]
+  },
+  {
+   "name": "airhead",
+   "what": "Dreamy, sunny and empty-headed; blunders through life on pure luck.",
+   "gender": "any",
+   "clashes": [
+    "Deceitful"
+   ]
+  },
+  {
+   "name": "gyaru",
+   "what": "Flashy, bold and cheerful; does her own thing and wins everyone over.",
+   "gender": "woman",
+   "clashes": [
+    "Quiet",
+    "Chaste"
+   ]
+  },
+  {
+   "name": "boisterous bruiser",
+   "what": "Big, loud and jolly; loves a good fight, a good drink and good company.",
+   "gender": "any",
+   "clashes": [
+    "Quiet",
+    "Craven"
+   ]
+  },
+  {
+   "name": "himbo",
+   "what": "Big, handsome, simple and sweet; not bright, but loyal to the bone.",
+   "gender": "man",
+   "clashes": [
+    "Deceitful",
+    "Cruel",
+    "Cynical"
+   ]
+  },
+  {
+   "name": "foodie",
+   "what": "Jolly, hungry and generous; happiest when everyone is well fed.",
+   "gender": "any",
+   "clashes": [
+    "Temperate"
+   ]
+  },
+  {
+   "name": "showman",
+   "what": "Flamboyant and dramatic; lives for applause and plays every moment to a crowd.",
+   "gender": "any",
+   "clashes": [
+    "Quiet",
+    "Humble"
+   ]
+  },
+  {
+   "name": "tomboy",
+   "what": "Blunt, sporty and competitive; one of the lads and hates being fussed over.",
+   "gender": "woman",
+   "clashes": [
+    "Craven",
+    "Deceitful"
+   ]
+  },
+  {
+   "name": "tsundere",
+   "what": "Prickly and proud on the outside, soft and caring underneath; denies it fiercely.",
+   "gender": "any",
+   "clashes": [
+    "Humble",
+    "Calm"
+   ]
+  },
+  {
+   "name": "ojou-sama",
+   "what": "Haughty, elegant noblewoman; commanding and pampered, but brave when it counts.",
+   "gender": "woman",
+   "clashes": [
+    "Humble"
+   ]
+  },
+  {
+   "name": "himedere",
+   "what": "Spoiled and entitled; expects to be treated like royalty at all times.",
+   "gender": "woman",
+   "clashes": [
+    "Humble",
+    "Diligent"
+   ]
+  },
+  {
+   "name": "kamidere",
+   "what": "Utterly sure of their own superiority; expects devotion, not friendship.",
+   "gender": "any",
+   "clashes": [
+    "Humble",
+    "Craven"
+   ]
+  },
+  {
+   "name": "narcissist",
+   "what": "Vain, theatrical and in love with their own reflection; sulks without admiration.",
+   "gender": "any",
+   "clashes": [
+    "Humble"
+   ]
+  },
+  {
+   "name": "aloof prince",
+   "what": "Regal and distant; polite to everyone and close to no one.",
+   "gender": "man",
+   "clashes": [
+    "Humble",
+    "Gregarious"
+   ]
+  },
+  {
+   "name": "proud warrior",
+   "what": "Fierce, honourable and proud; lives for glory and a worthy fight.",
+   "gender": "any",
+   "clashes": [
+    "Craven",
+    "Deceitful"
+   ]
+  },
+  {
+   "name": "know-it-all",
+   "what": "Lectures and corrects everyone, and is right just often enough to be unbearable.",
+   "gender": "any",
+   "clashes": [
+    "Humble"
+   ]
+  },
+  {
+   "name": "kuudere",
+   "what": "Cool, blunt and unreadable; shows care in quiet deeds, never words.",
+   "gender": "any",
+   "clashes": [
+    "Gregarious",
+    "Fickle",
+    "Wrathful"
+   ]
+  },
+  {
+   "name": "ice queen",
+   "what": "Frosty, distant and proud; keeps everyone at arm's length.",
+   "gender": "woman",
+   "clashes": [
+    "Gregarious",
+    "Reckless"
+   ]
+  },
+  {
+   "name": "lone wolf",
+   "what": "Keeps to themselves, trusts no one, and does things their own way.",
+   "gender": "any",
+   "clashes": [
+    "Gregarious"
+   ]
+  },
+  {
+   "name": "mysterious",
+   "what": "Cryptic, soft-spoken and amused; always seems to know more than they say.",
+   "gender": "any",
+   "clashes": [
+    "Gregarious",
+    "Reckless"
+   ]
+  },
+  {
+   "name": "cool guy",
+   "what": "Unhurried and unflappable; nothing rattles them and nothing impresses them.",
+   "gender": "man",
+   "clashes": [
+    "Craven",
+    "Wrathful"
+   ]
+  },
+  {
+   "name": "paranoid",
+   "what": "Trusts nobody, checks everything twice, and suspects every kindness.",
+   "gender": "any",
+   "clashes": [
+    "Gregarious"
+   ]
+  },
+  {
+   "name": "jerk",
+   "what": "Rude, abrasive and self-centred; always says the nastiest thing first.",
+   "gender": "any",
+   "clashes": [
+    "Deceitful"
+   ]
+  },
+  {
+   "name": "grump",
+   "what": "Gruff, short-tempered and blunt; complains constantly, never lets you down.",
+   "gender": "any",
+   "clashes": [
+    "Fickle",
+    "Deceitful"
+   ]
+  },
+  {
+   "name": "smug tease",
+   "what": "Cheeky, smug and sassy; loves getting a rise out of you.",
+   "gender": "any",
+   "clashes": [
+    "Humble",
+    "Quiet"
+   ]
+  },
+  {
+   "name": "hinedere",
+   "what": "Cynical, sarcastic and condescending; keeps sneering even after warming to you.",
+   "gender": "any",
+   "clashes": [
+    "Humble",
+    "Zealous"
+   ]
+  },
+  {
+   "name": "blunt",
+   "what": "Says exactly what they think, always, and never softens a word.",
+   "gender": "any",
+   "clashes": [
+    "Deceitful"
+   ]
+  },
+  {
+   "name": "snob",
+   "what": "Snobbish and dismissive of anyone beneath them, which is everyone.",
+   "gender": "any",
+   "clashes": [
+    "Humble",
+    "Kind"
+   ]
+  },
+  {
+   "name": "bad boy",
+   "what": "Cocky, defiant and dangerous; laughs at every rule and every chain.",
+   "gender": "man",
+   "clashes": [
+    "Humble",
+    "Craven"
+   ]
+  },
+  {
+   "name": "bully",
+   "what": "Coarse, loud and pushy; picks on whoever is smaller.",
+   "gender": "any",
+   "clashes": [
+    "Kind",
+    "Humble"
+   ]
+  },
+  {
+   "name": "sourpuss",
+   "what": "Finds fault in every kindness and every party; never pleased.",
+   "gender": "any",
+   "clashes": [
+    "Gregarious"
+   ]
+  },
+  {
+   "name": "queen bee",
+   "what": "Popular, poised and vicious; rules any group and crushes rivals with a smile.",
+   "gender": "woman",
+   "clashes": [
+    "Humble",
+    "Quiet"
+   ]
+  },
+  {
+   "name": "sadist",
+   "what": "Enjoys others' pain and mishaps; toys with people like a cat with mice.",
+   "gender": "any",
+   "clashes": [
+    "Kind"
+   ]
+  },
+  {
+   "name": "yandere",
+   "what": "Sweet and devoted until someone threatens their beloved, then violently possessive.",
+   "gender": "any",
+   "clashes": [
+    "Fickle",
+    "Cynical"
+   ]
+  },
+  {
+   "name": "psycho",
+   "what": "Unhinged and gleeful; enjoys violence and needs only the thinnest excuse.",
+   "gender": "any",
+   "clashes": [
+    "Calm",
+    "Kind"
+   ]
+  },
+  {
+   "name": "blood knight",
+   "what": "Lives for the thrill of battle; peace bores them to tears.",
+   "gender": "any",
+   "clashes": [
+    "Craven"
+   ]
+  },
+  {
+   "name": "masochist",
+   "what": "Relishes pain and hardship; every wound and ordeal is a thrill.",
+   "gender": "any",
+   "clashes": [
+    "Craven",
+    "Chaste"
+   ]
+  },
+  {
+   "name": "affably evil",
+   "what": "Polite, charming and friendly, and utterly ruthless underneath.",
+   "gender": "any",
+   "clashes": [
+    "Kind",
+    "Wrathful"
+   ]
+  },
+  {
+   "name": "vengeful",
+   "what": "Never forgets a slight and repays each one exactly, with interest.",
+   "gender": "any",
+   "clashes": [
+    "Kind",
+    "Fickle"
+   ]
+  },
+  {
+   "name": "control freak",
+   "what": "Needs everyone and everything under their thumb and cannot bear disorder.",
+   "gender": "any",
+   "clashes": [
+    "Lazy",
+    "Humble"
+   ]
+  },
+  {
+   "name": "trickster",
+   "what": "Playful, mischievous and sly; lives to fool, prank and outwit.",
+   "gender": "any",
+   "clashes": [
+    "Honest"
+   ]
+  },
+  {
+   "name": "schemer",
+   "what": "Genial, patient and smiling, and always two moves ahead.",
+   "gender": "any",
+   "clashes": [
+    "Honest",
+    "Reckless"
+   ]
+  },
+  {
+   "name": "manipulator",
+   "what": "Cold and calculating; plays people's feelings like pieces on a board.",
+   "gender": "any",
+   "clashes": [
+    "Honest",
+    "Reckless"
+   ]
+  },
+  {
+   "name": "smug",
+   "what": "Self-satisfied and superior; sure they are cleverer than everyone, often wrongly.",
+   "gender": "any",
+   "clashes": [
+    "Humble",
+    "Honest"
+   ]
+  },
+  {
+   "name": "rogue",
+   "what": "Charming, roguish and light-fingered, yet oddly decent at heart.",
+   "gender": "any",
+   "clashes": [
+    "Cruel"
+   ]
+  },
+  {
+   "name": "flatterer",
+   "what": "Fawning and agreeable to anyone with power, always angling for advantage.",
+   "gender": "any",
+   "clashes": [
+    "Proud",
+    "Honest"
+   ]
+  },
+  {
+   "name": "two-faced",
+   "what": "Sweet to your face, vicious behind your back.",
+   "gender": "any",
+   "clashes": [
+    "Honest"
+   ]
+  },
+  {
+   "name": "smooth talker",
+   "what": "Silver-tongued and charming; could sell you your own boots.",
+   "gender": "any",
+   "clashes": [
+    "Quiet",
+    "Honest"
+   ]
+  },
+  {
+   "name": "heartless sellsword",
+   "what": "Cold, dry and businesslike; fights for coin and nothing else.",
+   "gender": "any",
+   "clashes": [
+    "Zealous",
+    "Kind"
+   ]
+  },
+  {
+   "name": "mercenary professional",
+   "what": "Works for whoever pays, plainly and without grudge; the job is the job.",
+   "gender": "any",
+   "clashes": [
+    "Zealous"
+   ]
+  },
+  {
+   "name": "miser",
+   "what": "Stingy to the bone; counts every copper and begrudges every expense.",
+   "gender": "any",
+   "clashes": [
+    "Reckless"
+   ]
+  },
+  {
+   "name": "kanedere",
+   "what": "Affectionate exactly as far as your purse reaches; loves wealth and status first.",
+   "gender": "any",
+   "clashes": [
+    "Temperate",
+    "Humble"
+   ]
+  },
+  {
+   "name": "freeloader",
+   "what": "Shameless and cheerful; eats your food, borrows your coin, never pays back.",
+   "gender": "any",
+   "clashes": [
+    "Diligent"
+   ]
+  },
+  {
+   "name": "opportunist",
+   "what": "Goes wherever the advantage is; loyal only to the winning side.",
+   "gender": "any",
+   "clashes": [
+    "Stubborn",
+    "Zealous"
+   ]
+  },
+  {
+   "name": "slacker",
+   "what": "Lazy, drowsy and unbothered; does the bare minimum and somehow gets away with it.",
+   "gender": "any",
+   "clashes": [
+    "Diligent",
+    "Zealous"
+   ]
+  },
+  {
+   "name": "laid-back",
+   "what": "Relaxed and carefree; nothing is worth hurrying or worrying over.",
+   "gender": "any",
+   "clashes": [
+    "Wrathful",
+    "Zealous"
+   ]
+  },
+  {
+   "name": "nemuidere",
+   "what": "Always drowsy, dozing anywhere, and only half awake at the best of times.",
+   "gender": "any",
+   "clashes": [
+    "Reckless",
+    "Diligent",
+    "Wrathful"
+   ]
+  },
+  {
+   "name": "drunkard",
+   "what": "Merry, rumpled and rarely sober; the bottle comes first, then the job.",
+   "gender": "any",
+   "clashes": [
+    "Temperate"
+   ]
+  },
+  {
+   "name": "zealot",
+   "what": "Devout and fervent; their faith answers every question.",
+   "gender": "any",
+   "clashes": [
+    "Cynical",
+    "Fickle"
+   ]
+  },
+  {
+   "name": "knight templar",
+   "what": "So sure they are righteous that any cruelty becomes justified.",
+   "gender": "any",
+   "clashes": [
+    "Cynical",
+    "Fickle"
+   ]
+  },
+  {
+   "name": "crusader",
+   "what": "Fighting faithful; carries their creed into every battle, sword first.",
+   "gender": "any",
+   "clashes": [
+    "Craven",
+    "Cynical"
+   ]
+  },
+  {
+   "name": "saint",
+   "what": "Serene, gentle and devout; radiates calm goodness, with a sly earthy streak.",
+   "gender": "any",
+   "clashes": [
+    "Cruel",
+    "Wrathful"
+   ]
+  },
+  {
+   "name": "obsessive",
+   "what": "Fixated on one thing, utterly devoted to it, and blind to the rest.",
+   "gender": "any",
+   "clashes": [
+    "Fickle",
+    "Lazy"
+   ]
+  },
+  {
+   "name": "honor-bound",
+   "what": "Keeps every oath and code, even when it costs everything.",
+   "gender": "any",
+   "clashes": [
+    "Deceitful",
+    "Fickle"
+   ]
+  },
+  {
+   "name": "superstitious",
+   "what": "Reads omens in everything and fears every unlucky sign.",
+   "gender": "any",
+   "clashes": [
+    "Cynical"
+   ]
+  },
+  {
+   "name": "coward",
+   "what": "Afraid of danger and quick to run; their own skin comes first.",
+   "gender": "any",
+   "clashes": [
+    "Brave"
+   ]
+  },
+  {
+   "name": "nervous wreck",
+   "what": "Jittery, anxious and always expecting the worst.",
+   "gender": "any",
+   "clashes": [
+    "Calm",
+    "Reckless",
+    "Brave"
+   ]
+  },
+  {
+   "name": "braggart",
+   "what": "Boasts of great deeds and terrible strength, then vanishes when the fighting starts.",
+   "gender": "any",
+   "clashes": [
+    "Humble",
+    "Quiet"
+   ]
+  },
+  {
+   "name": "paper tiger",
+   "what": "Loud and threatening until someone calls their bluff.",
+   "gender": "any",
+   "clashes": [
+    "Calm",
+    "Brave"
+   ]
+  },
+  {
+   "name": "cloudcuckoolander",
+   "what": "Lives in their own odd world; says baffling things that are sometimes brilliant.",
+   "gender": "any",
+   "clashes": [
+    "Cynical"
+   ]
+  },
+  {
+   "name": "chuunibyou",
+   "what": "Grandiose and theatrical; convinced they hold secret powers and a dark destiny.",
+   "gender": "any",
+   "clashes": [
+    "Cynical",
+    "Humble"
+   ]
+  },
+  {
+   "name": "mad scientist",
+   "what": "Brilliant, obsessive and reckless; would blow up the camp for a breakthrough.",
+   "gender": "any",
+   "clashes": [
+    "Lazy"
+   ]
+  },
+  {
+   "name": "wild barbarian",
+   "what": "Wild, loud and untamed; acts on instinct, fights joyfully, and laughs at rules.",
+   "gender": "any",
+   "clashes": [
+    "Calm",
+    "Craven"
+   ]
+  },
+  {
+   "name": "delinquent",
+   "what": "Rough, cocky and quick with their fists, but fiercely loyal to their crew.",
+   "gender": "any",
+   "clashes": [
+    "Calm",
+    "Craven"
+   ]
+  },
+  {
+   "name": "loose cannon",
+   "what": "Impulsive and explosive; acts first and thinks never.",
+   "gender": "any",
+   "clashes": [
+    "Patient",
+    "Calm"
+   ]
+  },
+  {
+   "name": "mood swinger",
+   "what": "Laughing one moment, sobbing or raging the next; every feeling is huge.",
+   "gender": "any",
+   "clashes": [
+    "Calm",
+    "Patient"
+   ]
+  },
+  {
+   "name": "gambler",
+   "what": "Lives for the risk; bets coin, limbs and luck on every throw.",
+   "gender": "any",
+   "clashes": [
+    "Patient",
+    "Temperate"
+   ]
+  },
+  {
+   "name": "dumb muscle",
+   "what": "Big, strong and simple; meets every problem with brute force.",
+   "gender": "any",
+   "clashes": [
+    "Deceitful",
+    "Patient"
+   ]
+  },
+  {
+   "name": "lecher",
+   "what": "Flirty, shameless and charming; ogles everyone and flirts with anything.",
+   "gender": "any",
+   "clashes": [
+    "Chaste"
+   ]
+  },
+  {
+   "name": "lusty",
+   "what": "Bawdy, frank and unashamed; enjoys pleasure loudly and openly.",
+   "gender": "any",
+   "clashes": [
+    "Chaste",
+    "Quiet"
+   ]
+  },
+  {
+   "name": "casanova",
+   "what": "Smooth, confident seducer who collects hearts and keeps none.",
+   "gender": "any",
+   "clashes": [
+    "Chaste",
+    "Quiet"
+   ]
+  },
+  {
+   "name": "femme fatale",
+   "what": "Seductive, dangerous and scheming; uses charm as a blade.",
+   "gender": "woman",
+   "clashes": [
+    "Chaste",
+    "Honest"
+   ]
+  },
+  {
+   "name": "yottadere",
+   "what": "Constantly tipsy and flirtatious, but sobers up when someone they love is in danger.",
+   "gender": "any",
+   "clashes": [
+    "Temperate",
+    "Chaste"
+   ]
+  },
+  {
+   "name": "kekkondere",
+   "what": "Falls hard and fast and is planning the wedding by the second meeting.",
+   "gender": "any",
+   "clashes": [
+    "Cynical"
+   ]
+  },
+  {
+   "name": "shameless flirt",
+   "what": "Teases, winks and flirts lightly with everyone, just to see them blush.",
+   "gender": "any",
+   "clashes": [
+    "Chaste",
+    "Quiet"
+   ]
+  },
+  {
+   "name": "secret pervert",
+   "what": "Prim and proper in public, with a very dirty mind behind it.",
+   "gender": "any",
+   "clashes": [
+    "Chaste"
+   ]
+  },
+  {
+   "name": "cynic",
+   "what": "Believes in nothing and no one, and says so dryly.",
+   "gender": "any",
+   "clashes": [
+    "Zealous"
+   ]
+  },
+  {
+   "name": "deadpan snarker",
+   "what": "Meets every crisis with a dry, sarcastic one-liner.",
+   "gender": "any",
+   "clashes": [
+    "Zealous"
+   ]
+  },
+  {
+   "name": "curmudgeon",
+   "what": "Crotchety, long-winded and contrary; complains about everything, wiser than they look.",
+   "gender": "any",
+   "clashes": [
+    "Fickle"
+   ]
+  },
+  {
+   "name": "shundere",
+   "what": "Gloomy and melancholic for no clear reason; rarely smiles, never quite gives up.",
+   "gender": "any",
+   "clashes": [
+    "Gregarious",
+    "Reckless"
+   ]
+  },
+  {
+   "name": "tough survivor",
+   "what": "Hard, wry and self-reliant; has lived through worse and expects to again.",
+   "gender": "any",
+   "clashes": [
+    "Craven"
+   ]
+  },
+  {
+   "name": "stepford smiler",
+   "what": "All bright smiles and cheer on the surface, hiding a deep well of pain.",
+   "gender": "any",
+   "clashes": [
+    "Wrathful",
+    "Honest"
+   ]
+  },
+  {
+   "name": "death seeker",
+   "what": "Fearless because they no longer care whether they survive.",
+   "gender": "any",
+   "clashes": [
+    "Craven"
+   ]
+  },
+  {
+   "name": "the stoic",
+   "what": "Grave, disciplined and silent; feels deeply and shows almost nothing.",
+   "gender": "any",
+   "clashes": [
+    "Fickle",
+    "Wrathful",
+    "Gregarious"
+   ]
+  },
+  {
+   "name": "consummate professional",
+   "what": "Precise, unemotional and reliable; does the job right and leaves.",
+   "gender": "any",
+   "clashes": [
+    "Reckless",
+    "Lazy"
+   ]
+  },
+  {
+   "name": "disciplinarian",
+   "what": "Severe and exacting; demands perfect order from everyone, themselves first.",
+   "gender": "any",
+   "clashes": [
+    "Lazy",
+    "Fickle"
+   ]
+  },
+  {
+   "name": "perfectionist",
+   "what": "Exacting and tireless; nothing is ever quite good enough.",
+   "gender": "any",
+   "clashes": [
+    "Lazy",
+    "Reckless"
+   ]
+  },
+  {
+   "name": "zen master",
+   "what": "Serene, patient and wise; nothing disturbs the still water of their mind.",
+   "gender": "any",
+   "clashes": [
+    "Wrathful",
+    "Reckless",
+    "Greedy"
+   ]
+  },
+  {
+   "name": "silent protector",
+   "what": "Quiet, watchful and gentle until someone threatens those they guard.",
+   "gender": "any",
+   "clashes": [
+    "Craven"
+   ]
+  },
+  {
+   "name": "the reliable one",
+   "what": "Steady, dependable and level-headed; the one everyone leans on.",
+   "gender": "any",
+   "clashes": [
+    "Fickle",
+    "Reckless",
+    "Lazy"
+   ]
+  },
+  {
+   "name": "genius",
+   "what": "Gifted and sharp, sure of it, and usually a step ahead of everyone.",
+   "gender": "any",
+   "clashes": []
+  },
+  {
+   "name": "rookie",
+   "what": "Green and untested, eager or nervous, still learning how anything works.",
+   "gender": "any",
+   "clashes": [
+    "Cynical"
+   ]
+  },
+  {
+   "name": "tease",
+   "what": "Loves getting a rise out of people, lightly and without malice.",
+   "gender": "any",
+   "clashes": [
+    "Quiet"
+   ]
+  },
+  {
+   "name": "spoiled rich",
+   "what": "Pampered heir who has never once heard the word no.",
+   "gender": "any",
+   "clashes": [
+    "Humble",
+    "Temperate"
+   ]
+  },
+  {
+   "name": "jaded",
+   "what": "Worn down and hard to surprise; has seen too much to be shocked.",
+   "gender": "any",
+   "clashes": [
+    "Zealous"
+   ]
+  },
+  {
+   "name": "inudere",
+   "what": "Eager, loyal and affectionate as a puppy; lives for praise and a pat on the head.",
+   "gender": "any",
+   "clashes": [
+    "Cynical",
+    "Deceitful",
+    "Quiet"
+   ]
+  },
+  {
+   "name": "spendthrift",
+   "what": "Spends every coin the moment it arrives, on whatever catches the eye.",
+   "gender": "any",
+   "clashes": [
+    "Temperate",
+    "Patient"
+   ]
+  },
+  {
+   "name": "glutton",
+   "what": "Always hungry; eats anything, anytime, and guards their food like treasure.",
+   "gender": "any",
+   "clashes": [
+    "Temperate",
+    "Chaste"
+   ]
+  },
+  {
+   "name": "by-the-book",
+   "what": "Obedient and correct; follows orders and rules to the letter and buries their own wants.",
+   "gender": "any",
+   "clashes": [
+    "Fickle",
+    "Reckless",
+    "Deceitful"
+   ]
+  },
+  {
+   "name": "thrill-seeker",
+   "what": "Restless and bold; always off to the next danger, ruin or horizon for the rush of it.",
+   "gender": "any",
+   "clashes": [
+    "Craven",
+    "Lazy"
+   ]
+  }
+ ],
+ "byTrait": {
+  "Brave": [
+   "big brother",
+   "knight in shining armor",
+   "boisterous bruiser",
+   "proud warrior",
+   "blood knight",
+   "dumb muscle",
+   "hot-blooded",
+   "tomboy",
+   "ojou-sama",
+   "cool guy",
+   "crusader",
+   "tough survivor"
+  ],
+  "Craven": [
+   "shrinking violet",
+   "flatterer",
+   "superstitious",
+   "coward",
+   "nervous wreck",
+   "rookie",
+   "paranoid",
+   "braggart",
+   "dandere",
+   "recluse",
+   "smug",
+   "opportunist"
+  ],
+  "Calm": [
+   "onee-san",
+   "kuudere",
+   "cool guy",
+   "affably evil",
+   "laid-back",
+   "gentle giant",
+   "manipulator",
+   "saint",
+   "deadpan snarker",
+   "the stoic",
+   "jaded",
+   "sweetheart"
+  ],
+  "Wrathful": [
+   "hot-blooded",
+   "grump",
+   "paper tiger",
+   "delinquent",
+   "tsundere",
+   "jerk",
+   "bully",
+   "vengeful",
+   "loose cannon",
+   "mood swinger",
+   "curmudgeon",
+   "blood knight"
+  ],
+  "Humble": [
+   "nice guy",
+   "yamato nadeshiko",
+   "earnest rookie",
+   "dandere",
+   "shrinking violet",
+   "hajidere",
+   "rookie",
+   "workaholic",
+   "flatterer",
+   "shundere",
+   "by-the-book",
+   "innocent"
+  ],
+  "Proud": [
+   "genius",
+   "showman",
+   "tsundere",
+   "ojou-sama",
+   "smug tease",
+   "snob",
+   "smug",
+   "braggart",
+   "hinedere",
+   "chuunibyou",
+   "ice queen",
+   "perfectionist"
+  ],
+  "Patient": [
+   "daddy",
+   "vengeful",
+   "schemer",
+   "perfectionist",
+   "sweetheart",
+   "sadist",
+   "zen master",
+   "gentle giant",
+   "aloof prince",
+   "mysterious",
+   "paranoid",
+   "laid-back"
+  ],
+  "Reckless": [
+   "klutz",
+   "bad boy",
+   "mad scientist",
+   "wild barbarian",
+   "loose cannon",
+   "death seeker",
+   "thrill-seeker",
+   "genki",
+   "smug tease",
+   "psycho",
+   "blood knight",
+   "masochist",
+   "spendthrift"
+  ],
+  "Gregarious": [
+   "nerd",
+   "genki",
+   "gyaru",
+   "queen bee",
+   "smooth talker",
+   "tease",
+   "big brother",
+   "affably evil",
+   "shameless flirt",
+   "stepford smiler",
+   "team mom/dad",
+   "smug tease"
+  ],
+  "Quiet": [
+   "dandere",
+   "recluse",
+   "lone wolf",
+   "shundere",
+   "the stoic",
+   "silent protector",
+   "aloof prince",
+   "kuudere",
+   "mysterious",
+   "nemuidere",
+   "cloudcuckoolander",
+   "secret pervert"
+  ],
+  "Kind": [
+   "sweetheart",
+   "gentle giant",
+   "team mom/dad",
+   "deredere",
+   "himbo",
+   "delinquent",
+   "idealist",
+   "foodie",
+   "tsundere",
+   "rogue",
+   "saint",
+   "silent protector"
+  ],
+  "Cruel": [
+   "ice queen",
+   "bully",
+   "sadist",
+   "psycho",
+   "blunt",
+   "snob",
+   "control freak",
+   "two-faced",
+   "knight templar",
+   "kamidere",
+   "manipulator",
+   "heartless sellsword"
+  ],
+  "Stubborn": [
+   "loyal retainer",
+   "tomboy",
+   "curmudgeon",
+   "daddy",
+   "know-it-all",
+   "lone wolf",
+   "miser",
+   "zealot",
+   "honor-bound",
+   "disciplinarian",
+   "blunt",
+   "sourpuss"
+  ],
+  "Fickle": [
+   "doormat",
+   "airhead",
+   "opportunist",
+   "cloudcuckoolander",
+   "mood swinger",
+   "gyaru",
+   "trickster",
+   "slacker",
+   "nervous wreck",
+   "casanova",
+   "tease",
+   "himedere"
+  ],
+  "Zealous": [
+   "idealist",
+   "yandere",
+   "zealot",
+   "knight templar",
+   "crusader",
+   "chuunibyou",
+   "loyal retainer",
+   "nerd",
+   "kamidere",
+   "kekkondere",
+   "mad scientist"
+  ],
+  "Cynical": [
+   "paranoid",
+   "jerk",
+   "hinedere",
+   "sourpuss",
+   "cynic",
+   "deadpan snarker",
+   "heartless sellsword",
+   "death seeker",
+   "genius",
+   "lone wolf",
+   "mercenary professional",
+   "miser"
+  ],
+  "Chaste": [
+   "yamato nadeshiko",
+   "hajidere",
+   "innocent",
+   "gentleman",
+   "knight in shining armor",
+   "ice queen",
+   "zealot",
+   "honor-bound",
+   "disciplinarian",
+   "the stoic",
+   "saint",
+   "zen master"
+  ],
+  "Lustful": [
+   "masochist",
+   "lecher",
+   "lusty",
+   "casanova",
+   "narcissist",
+   "bad boy",
+   "yandere",
+   "kanedere",
+   "wild barbarian",
+   "onee-san",
+   "mood swinger",
+   "gyaru"
+  ],
+  "Honest": [
+   "innocent",
+   "blunt",
+   "honor-bound",
+   "the reliable one",
+   "workaholic",
+   "idealist",
+   "himbo",
+   "grump",
+   "mercenary professional",
+   "dumb muscle",
+   "lusty",
+   "cynic",
+   "inudere"
+  ],
+  "Deceitful": [
+   "mysterious",
+   "trickster",
+   "manipulator",
+   "two-faced",
+   "stepford smiler",
+   "femme fatale",
+   "braggart",
+   "casanova",
+   "secret pervert",
+   "queen bee"
+  ],
+  "Temperate": [
+   "gentleman",
+   "tough survivor",
+   "zen master",
+   "jaded",
+   "recluse",
+   "sourpuss",
+   "consummate professional",
+   "the reliable one",
+   "daddy",
+   "yamato nadeshiko",
+   "workaholic",
+   "laid-back"
+  ],
+  "Greedy": [
+   "foodie",
+   "rogue",
+   "heartless sellsword",
+   "mercenary professional",
+   "miser",
+   "drunkard",
+   "spoiled rich",
+   "gambler",
+   "gyaru",
+   "boisterous bruiser",
+   "ojou-sama",
+   "snob"
+  ],
+  "Diligent": [
+   "workaholic",
+   "earnest rookie",
+   "control freak",
+   "consummate professional",
+   "disciplinarian",
+   "by-the-book",
+   "team mom/dad",
+   "klutz",
+   "obsessive",
+   "mad scientist",
+   "nice guy",
+   "genki"
+  ],
+  "Lazy": [
+   "himedere",
+   "freeloader",
+   "slacker",
+   "nemuidere",
+   "airhead",
+   "laid-back",
+   "coward",
+   "lecher",
+   "yottadere",
+   "shundere",
+   "spoiled rich",
+   "glutton"
+  ]
+ }
+}

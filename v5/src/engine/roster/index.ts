@@ -33,6 +33,8 @@ export * from './finds';
 export * from './tickets';
 export * from './pull';
 export * from './starup';
+export * from './archetypes';
+import { fallbackPersona, unitArchetypes } from './archetypes';
 import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
@@ -511,6 +513,9 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
       styles: [wants[0]!.value, ...styleDeal(`${s.seed}:${id}`, race, wants[0]!.value)], picked: { work: work.slice(wild ? 1 : 0), battle: [...picked] },
     },
   };
+  // D-0619: the Persona with the AI off (and when the reply's is rejected): the first dealt archetype, hashed (no s.rng draw)
+  const arch = unitArchetypes(s.seed, m)[0];
+  if (arch) { m.persona = fallbackPersona([arch]); m.archetypes = [arch.name]; }
   m.hp = maxHp(m);
   return m;
 }

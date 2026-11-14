@@ -746,7 +746,8 @@ export const P = {
     quirkEvery: 3,           // D-0548: a quirk merc's report bubble carries the quirk on one week in this many, its run call on one quest in this many (hashed)
     greetingWords: 22,       // D-0594: a met recruit's greeting, one or two short sentences (the prompt asks under twenty words; two words of slack)
     greetingChars: 140,      // D-0594
-    personaChars: 180,       // D-0548: a Persona's length cap (the belief and its flaw run longer than Bio's 140)
+    personaChars: 60,        // D-0619: a Persona's length cap (the archetypes and maybe one word, two to five words)
+    archetypeDeal: 6,        // D-0617, D-0619: archetypes dealt to the recruit call, spread evenly over the unit's personality traits
     dialogueReplies: 2,
     model: 'gpt-6-luna',     // D-0124: every Luna text call, reasoning effort low
     effort: 'low',           // D-0124

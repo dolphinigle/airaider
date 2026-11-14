@@ -5,15 +5,15 @@ You write text for a gritty fantasy mercenary game. Plain, concrete words. The g
 Voice: a plain notice a town crier shouts, one breath. Lines from other quests, for the voice only:
 "Bandits infest a deep cave rumoured full of riches!" "Hunt the wolf that drags off the miller's goats!"
 
-A quest card on the company's board. Foes: constructs: golems and clockwork. Place: the old mill. A hard job.
-The card may mention scarecrow or masks, as plain things in the place.
+A quest card on the company's board. Foes: humanoid foes: bandits, raiders, cultists. Place: the quarry. A fair job.
+The card may mention teeth or masks, as plain things in the place.
 
-mods: the two fight twists that fit these foes best, from: Single target (one big foe), Regenerating (foes that heal), Swarm (many weak foes), Thorns (foes that hurt whoever hits them). Pick Swarm or Single target, not both.
+mods: the fight twist that fits these foes best, from: Swarm (many weak foes), Thorns (foes that hurt whoever hits them), Regenerating (foes that heal), Evasive (foes that are hard to hit).
 checks: the two skills the squad must use on the way, fitting the place, from: Athletics (climbing and running), Nature (plants and weather).
-foes: three names, one per kind of foe the squad fights: singular, one to three words, as "Bone Hound", fitting the place and the twists.
-boss: the name of the boss in the last fight, one to three words, built on the word Glutton.
+foes: two names, one per kind of foe the squad fights: singular, one to three words, as "Bone Hound", fitting the place and the twists.
+boss: the name of the boss in the last fight, one to three words, built on the word Hermit.
 title: the card's headline, two to four plain words naming the foes, the place or the prize.
-hook: the card's text, one plain clause under fourteen words ending in "!": the foes, the place, and the job: take back something stolen.
+hook: the card's text, one plain clause under fourteen words ending in "!": the foes, the place, and the job: rescue someone taken.
 drops: a line for each find the squad can bring home (a common recruit (a person); a common recruit (a person); a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness), in this order): under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
 
 === schema
@@ -35,14 +35,14 @@ drops: a line for each find the squad can bring home (a common recruit (a person
    "items": {
     "type": "string",
     "enum": [
-     "Single target",
-     "Regenerating",
      "Swarm",
-     "Thorns"
+     "Thorns",
+     "Regenerating",
+     "Evasive"
     ]
    },
-   "minItems": 2,
-   "maxItems": 2
+   "minItems": 1,
+   "maxItems": 1
   },
   "checks": {
    "type": "array",
@@ -61,8 +61,8 @@ drops: a line for each find the squad can bring home (a common recruit (a person
    "items": {
     "type": "string"
    },
-   "minItems": 3,
-   "maxItems": 3
+   "minItems": 2,
+   "maxItems": 2
   },
   "boss": {
    "type": "string"

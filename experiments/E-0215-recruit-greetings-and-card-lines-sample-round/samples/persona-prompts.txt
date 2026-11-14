@@ -1,0 +1,499 @@
+######## recruit, one trait (Brave; man)
+=== system
+You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: an elf man, once a wizard. How they were met: a drifter at the back table.
+Traits: Brave.
+They already know Intimidation (threats).
+work: the three other skills that fit them best, from: Leadership (leading people), Survival (tracking and the wild), Cooking (food), Animal Handling (calming beasts), Nature (plants and weather), Mining (digging and rock).
+room: their room's style, from: Elven, Rustic, Arabesque.
+background: their exact former trade in one or two words, a specific kind of wizard.
+name: a given name that fits them, starting with Ky.
+Archetypes that fit them, each with the trait it shows:
+- boisterous bruiser (Brave): Big, loud and jolly; loves a good fight, a good drink and good company.
+- tough survivor (Brave): Hard, wry and self-reliant; has lived through worse and expects to again.
+- big brother (Brave): Friendly older comrade who backs you up, advises you, and corrects you with a punch.
+- knight in shining armor (Brave): Noble, brave and honourable; protects the weak simply because it is right.
+- crusader (Brave): Fighting faithful; carries their creed into every battle, sword first.
+- cool guy (Brave): Unhurried and unflappable; nothing rattles them and nothing impresses them.
+archetypes: the one that fits them best, or two to mix.
+persona: the archetype you took, or the two mixed, in two to five words. If one of their personality traits (Brave) is not the trait of what you took, add it as one plain word or a short "with a ..." phrase.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+greeting: their first words to the leader of the mercenary company, like a character's first line in a gacha game: their first name, then what they are good at, as an offer: a way of fighting they have, else a skill they have (given or picked above), in plain words; one or two short sentences, eight to sixteen words, no numbers. Their traits colour how they say it.
+speechExamples: two lines in their tone, three to eight words each, no numbers: first to that leader looking in on them later, as a Greedy one might say "Boss! Got work for me?"; second a plain everyday remark, as "Oh, lovely, soup again!"
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Persona (Proud, Kind; took tsundere and ice queen, both Proud): Tsundere ice queen with a good heart
+Persona (Gregarious, Deceitful; took genki for Gregarious, femme fatale for Deceitful): Genki femme fatale
+Persona (Reckless, Diligent; took klutz, Reckless): Diligent klutz
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Greedy, Gregarious; good at Negotiation): Call me Dario! I'll haggle any merchant down. For a cut.
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "work",
+  "room",
+  "background",
+  "name",
+  "archetypes",
+  "persona",
+  "speech",
+  "speechExamples",
+  "bio",
+  "greeting"
+ ],
+ "properties": {
+  "work": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Leadership",
+     "Survival",
+     "Cooking",
+     "Animal Handling",
+     "Nature",
+     "Mining"
+    ]
+   },
+   "minItems": 3,
+   "maxItems": 3
+  },
+  "room": {
+   "type": "string",
+   "enum": [
+    "Elven",
+    "Rustic",
+    "Arabesque"
+   ]
+  },
+  "background": {
+   "type": "string"
+  },
+  "name": {
+   "type": "string"
+  },
+  "archetypes": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "boisterous bruiser",
+     "tough survivor",
+     "big brother",
+     "knight in shining armor",
+     "crusader",
+     "cool guy"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 2
+  },
+  "persona": {
+   "type": "string"
+  },
+  "speech": {
+   "type": "string"
+  },
+  "speechExamples": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "bio": {
+   "type": "string"
+  },
+  "greeting": {
+   "type": "string"
+  }
+ }
+}
+
+######## recruit, two traits (Proud, Kind; woman)
+=== system
+You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: a dragonkin woman, once a bandit. How they were met: a wanderer who bought the whole room a round.
+Traits: Proud, Kind, Pessimist.
+They already know Survival (tracking and the wild).
+work: the two other skills that fit them best, from: Crafting (making and mending), Intimidation (threats), Mining (digging and rock), Athletics (climbing and running).
+battle: the way of fighting that fits them best, from: Magic (battle spells), Ranged (bows, slings and thrown weapons).
+room: their room's style, from: Ancient, Gothic, Rustic.
+background: their exact former trade in one or two words, a specific kind of bandit.
+name: a given name that fits them, starting with Um.
+Archetypes that fit them, each with the trait it shows:
+- smug tease (Proud): Cheeky, smug and sassy; loves getting a rise out of you.
+- genius (Proud): Gifted and sharp, sure of it, and usually a step ahead of everyone.
+- chuunibyou (Proud): Grandiose and theatrical; convinced they hold secret powers and a dark destiny.
+- team mom (Kind): Fusses over everyone, feeds them, scolds them and keeps the group together.
+- sweetheart (Kind): Soft, forgiving and kind to everyone, but stubborn once they decide to protect someone.
+- gentle giant (Kind): Huge and fearsome-looking, but gentle, careful and slow to anger.
+archetypes: the one that fits them best, or two to mix.
+persona: the archetype you took, or the two mixed, in two to five words. If one of their personality traits (Proud, Kind) is not the trait of what you took, add it as one plain word or a short "with a ..." phrase.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+greeting: their first words to the leader of the mercenary company, like a character's first line in a gacha game: their first name, then what they are good at, as an offer: a way of fighting they have, else a skill they have (given or picked above), in plain words; one or two short sentences, eight to sixteen words, no numbers. Their traits colour how they say it.
+speechExamples: two lines in their tone, three to eight words each, no numbers: first to that leader looking in on them later, as a Kind one might say "You look worn out. Sit a while."; second a plain everyday remark, as "Oh, lovely, soup again!"
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Persona (Proud, Kind; took tsundere and ice queen, both Proud): Tsundere ice queen with a good heart
+Persona (Gregarious, Deceitful; took genki for Gregarious, femme fatale for Deceitful): Genki femme fatale
+Persona (Reckless, Diligent; took klutz, Reckless): Diligent klutz
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Quiet, Kind; good at Doctor): Um, I'm Lina. I can tend your wounds, if you'll have me.
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "work",
+  "battle",
+  "room",
+  "background",
+  "name",
+  "archetypes",
+  "persona",
+  "speech",
+  "speechExamples",
+  "bio",
+  "greeting"
+ ],
+ "properties": {
+  "work": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Crafting",
+     "Intimidation",
+     "Mining",
+     "Athletics"
+    ]
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "battle": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Magic",
+     "Ranged"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 1
+  },
+  "room": {
+   "type": "string",
+   "enum": [
+    "Ancient",
+    "Gothic",
+    "Rustic"
+   ]
+  },
+  "background": {
+   "type": "string"
+  },
+  "name": {
+   "type": "string"
+  },
+  "archetypes": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "smug tease",
+     "genius",
+     "chuunibyou",
+     "team mom",
+     "sweetheart",
+     "gentle giant"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 2
+  },
+  "persona": {
+   "type": "string"
+  },
+  "speech": {
+   "type": "string"
+  },
+  "speechExamples": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "bio": {
+   "type": "string"
+  },
+  "greeting": {
+   "type": "string"
+  }
+ }
+}
+
+######## recruit, three traits (Proud, Cruel, Greedy; man)
+=== system
+You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: a wolfkin man, once a merchant. How they were met: a drifter at the back table.
+Traits: Proud, Cruel, Greedy.
+They already know Mining (digging and rock).
+work: the two other skills that fit them best, from: Negotiation (talk and bargains), Intimidation (threats), Leadership (leading people), Cooking (food).
+battle: the way of fighting that fits them best, from: Magic (battle spells), Ranged (bows, slings and thrown weapons).
+room: their room's style, from: Tribal, Rustic, Elven.
+background: their exact former trade in one or two words, a specific kind of merchant.
+name: a given name that fits them, starting with Bri.
+Archetypes that fit them, each with the trait it shows:
+- showman (Proud): Flamboyant and dramatic; lives for applause and plays every moment to a crowd.
+- hinedere (Proud): Cynical, sarcastic and condescending; keeps sneering even after warming to you.
+- sadist (Cruel): Enjoys others' pain and mishaps; toys with people like a cat with mice.
+- kamidere (Cruel): Utterly sure of their own superiority; expects devotion, not friendship.
+- foodie (Greedy): Jolly, hungry and generous; happiest when everyone is well fed.
+- spoiled rich (Greedy): Pampered heir who has never once heard the word no.
+archetypes: the one that fits them best, or two to mix.
+persona: the archetype you took, or the two mixed, in two to five words. If one of their personality traits (Proud, Cruel, Greedy) is not the trait of what you took, add it as one plain word or a short "with a ..." phrase.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+greeting: their first words to the leader of the mercenary company, like a character's first line in a gacha game: their first name, then what they are good at, as an offer: a way of fighting they have, else a skill they have (given or picked above), in plain words; one or two short sentences, eight to sixteen words, no numbers. Their traits colour how they say it.
+speechExamples: two lines in their tone, three to eight words each, no numbers: first to that leader looking in on them later, as a Lazy one might say "Shh. I was napping."; second a plain everyday remark, as "Oh, lovely, soup again!"
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Persona (Proud, Kind; took tsundere and ice queen, both Proud): Tsundere ice queen with a good heart
+Persona (Gregarious, Deceitful; took genki for Gregarious, femme fatale for Deceitful): Genki femme fatale
+Persona (Reckless, Diligent; took klutz, Reckless): Diligent klutz
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Lazy, Temperate; good at Cooking): Bram. I cook. Just don't ask me to run anywhere.
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "work",
+  "battle",
+  "room",
+  "background",
+  "name",
+  "archetypes",
+  "persona",
+  "speech",
+  "speechExamples",
+  "bio",
+  "greeting"
+ ],
+ "properties": {
+  "work": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Negotiation",
+     "Intimidation",
+     "Leadership",
+     "Cooking"
+    ]
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "battle": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Magic",
+     "Ranged"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 1
+  },
+  "room": {
+   "type": "string",
+   "enum": [
+    "Tribal",
+    "Rustic",
+    "Elven"
+   ]
+  },
+  "background": {
+   "type": "string"
+  },
+  "name": {
+   "type": "string"
+  },
+  "archetypes": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "showman",
+     "hinedere",
+     "sadist",
+     "kamidere",
+     "foodie",
+     "spoiled rich"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 2
+  },
+  "persona": {
+   "type": "string"
+  },
+  "speech": {
+   "type": "string"
+  },
+  "speechExamples": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "bio": {
+   "type": "string"
+  },
+  "greeting": {
+   "type": "string"
+  }
+ }
+}
+
+######## captive, two traits (Deceitful, Kind; man)
+=== system
+You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: a human man, once a witch. How they were met: a smiling smuggler in irons.
+Traits: Deceitful, Kind.
+They already know Lore (old writing and riddles).
+work: the other skill that fits them best, from: Nature (plants and weather), Crafting (making and mending).
+battle: the way of fighting that fits them best, from: Magic (battle spells), Melee (close combat, with weapons or bare hands).
+room: their room's style, from: Rustic, Tropical, Ancient.
+background: their exact former trade in one or two words, a specific kind of witch.
+name: a given name that fits them, starting with Ar.
+Archetypes that fit them, each with the trait it shows:
+- casanova (Deceitful): Smooth, confident seducer who collects hearts and keeps none.
+- two-faced (Deceitful): Sweet to your face, vicious behind your back.
+- mysterious (Deceitful): Cryptic, soft-spoken and amused; always seems to know more than they say.
+- tsundere (Kind): Prickly and proud on the outside, soft and caring underneath; denies it fiercely.
+- gentle giant (Kind): Huge and fearsome-looking, but gentle, careful and slow to anger.
+- delinquent (Kind): Rough, cocky and quick with their fists, but fiercely loyal to their crew.
+archetypes: the one that fits them best, or two to mix.
+persona: the archetype you took, or the two mixed, in two to five words. If one of their personality traits (Deceitful, Kind) is not the trait of what you took, add it as one plain word or a short "with a ..." phrase.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two plain everyday remarks in their tone, three to eight words each, no numbers, as "Fine. I will go." or "Oh, lovely, soup again!"
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Persona (Proud, Kind; took tsundere and ice queen, both Proud): Tsundere ice queen with a good heart
+Persona (Gregarious, Deceitful; took genki for Gregarious, femme fatale for Deceitful): Genki femme fatale
+Persona (Reckless, Diligent; took klutz, Reckless): Diligent klutz
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "work",
+  "battle",
+  "room",
+  "background",
+  "name",
+  "archetypes",
+  "persona",
+  "speech",
+  "speechExamples",
+  "bio"
+ ],
+ "properties": {
+  "work": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Nature",
+     "Crafting"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 1
+  },
+  "battle": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Magic",
+     "Melee"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 1
+  },
+  "room": {
+   "type": "string",
+   "enum": [
+    "Rustic",
+    "Tropical",
+    "Ancient"
+   ]
+  },
+  "background": {
+   "type": "string"
+  },
+  "name": {
+   "type": "string"
+  },
+  "archetypes": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "casanova",
+     "two-faced",
+     "mysterious",
+     "tsundere",
+     "gentle giant",
+     "delinquent"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 2
+  },
+  "persona": {
+   "type": "string"
+  },
+  "speech": {
+   "type": "string"
+  },
+  "speechExamples": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "bio": {
+   "type": "string"
+  }
+ }
+}

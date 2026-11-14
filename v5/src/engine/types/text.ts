@@ -52,6 +52,7 @@ export interface RecruitReq extends ReqBase {
   styles: string[];                              // their room's Style: pick one
   initial: string; atom: string;                 // dealt atoms: the name's first letters, a word for the backstory
   quirk?: string;                                // D-0548: a rare dealt speech quirk (QUIRKS), stored after the tone words in speech
+  archetypes: { name: string; what: string; trait: string }[]; // D-0619: the six dealt archetypes (roster/archetypes.ts), each with its meaning and the trait that dealt it
 }
 
 /**

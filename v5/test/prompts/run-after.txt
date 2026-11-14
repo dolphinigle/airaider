@@ -18,9 +18,9 @@ Reward example from another quest: Lior end: Next round is on me, Isolde. / Isol
 === user
 Quest: Hunt in the sunken chapel. Humanoid foes gather near the sunken chapel.
 Place: the sunken chapel. Foes: humanoid foes: bandits, raiders, cultists.
-Participating mercs: [{"id":"m1","name":"Ines Ashford","persona":"","speech":"","speechExamples":[],"traits":["Kind","Brave"]}]
-n2 (Leadership check): Ines tried it and pulled it off: more reward.
-n3 (final fight, with the boss Warlord): won; Ines landed the killing blow on the boss, Warlord; nobody got badly hurt.
+Participating mercs: [{"id":"m1","name":"Ines Ashford","persona":"Silent protector","speech":"","speechExamples":[],"traits":["Kind","Brave"]}]
+n3 (fight with Bandit, Cutthroat, Deserter): won; nobody got badly hurt.
+n4 (final fight, with the boss Warlord): won; Ines landed the killing blow on the boss, Warlord; nobody got badly hurt.
 End: the quest was done; brought home the full purse and a recruit.
 
 === schema
@@ -28,12 +28,12 @@ End: the quest was done; brought home the full purse and a recruit.
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "n2",
   "n3",
+  "n4",
   "reward"
  ],
  "properties": {
-  "n2": {
+  "n3": {
    "type": "object",
    "additionalProperties": false,
    "required": [
@@ -66,7 +66,7 @@ End: the quest was done; brought home the full purse and a recruit.
     }
    }
   },
-  "n3": {
+  "n4": {
    "type": "object",
    "additionalProperties": false,
    "required": [

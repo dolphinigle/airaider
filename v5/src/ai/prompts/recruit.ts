@@ -1,6 +1,6 @@
 // The reveal call for a recruit or a captive ticket's Stranger, a thrall once kept (D-0428; D-0298, D-0304, D-0309): one call when the player meets a Stranger (and for each
 // starter at new game, its skills fixed). The model picks the skills from the engine's deals and the room's Style, then names
-// the old trade and the person, then writes Persona and Bio (D-0339). The fighting style and weapon are the fight call's (D-0561 item 8). D-0466, D-0467: the ticket's leans
+// the old trade and the person, then takes one or two of the dealt archetypes and writes the Persona from them (D-0618, D-0619), then Bio (D-0339). The fighting style and weapon are the fight call's (D-0561 item 8). D-0466, D-0467: the ticket's leans
 // that applied are on the card as given facts (race, gender, traits, the skills they know and fight with); the model writes flavor around them.
 // Schema order: picks, name, personality, then life history (D-0341), then the greeting (D-0594: its first words to the leader).
 // D-0598: the first speech example is the card's line to the leader, the second an everyday remark.
@@ -11,14 +11,12 @@ import type { AiPrompt } from '../types';
 import { hash } from '../../engine/util';
 import { an, arr, gloss, list, num, obj, str, strEnum, type Schema } from './common';
 
-/** D-0548 (Fable, persona-fable-3): the Persona's dealt shape, a pair of openers, or one opener for a one-sentence card ('' second).
- *  Cheap models vary only on dealt inputs; it is hashed from the request's own dealt atoms (no new field, no gameplay rng). */
-export const SHAPES: [string, string][] = [
-  ['Wants', 'Thinks'], ['Sure', 'Once'], ['Loves', 'Distrusts'], ['Misses', 'Wants'],
-  ['Thinks', 'Proud of'], ['Hates', 'Treasures'], ['Needs', 'Never forgave'], ['Proud of', 'Fears'],
-  ['Trusts', 'Lost'], ['Wants', ''], ['Sure', ''], ['Loves', ''],
+/** D-0618, D-0619: the Persona samples, each with its traits and the archetypes it took (the designer's three phrases; the traits match the pools). */
+export const PERSONA_SAMPLES: [string, string, string][] = [
+  ['Proud, Kind', 'tsundere and ice queen, both Proud', 'Tsundere ice queen with a good heart'],
+  ['Gregarious, Deceitful', 'genki for Gregarious, femme fatale for Deceitful', 'Genki femme fatale'],
+  ['Reckless, Diligent', 'klutz, Reckless', 'Diligent klutz'], // klutz sits in the Reckless and Diligent pools, not Chaste's
 ];
-export const personaShape = (r: RecruitReq): [string, string] => SHAPES[hash(`${r.ref}:${r.initial}:${r.atom}:persona`) % SHAPES.length]!;
 
 /** E-0215: the model copied the first of three card-line examples (5 of 16), so each call is dealt ONE card line and ONE greeting,
  *  hashed like the shape, from personalities far apart (the designer's two lines kept). */
@@ -40,11 +38,12 @@ export const GREET_SAMPLES: [string, string][] = [
   ['Proud, Kind; good at Tailoring', "I'm Mira. It's not like I want to mend your clothes or anything!"],
 ];
 const dealt = (r: RecruitReq, k: string, xs: [string, string][]): [string, string] => xs[hash(`${r.ref}:${r.initial}:${r.atom}:${k}`) % xs.length]!;
+/** the unit's personality traits, in deal order (each dealt archetype names the trait that dealt it) */
+const personalityOf = (r: RecruitReq): string[] => [...new Set(r.archetypes.map(a => a.trait))];
 
 export function recruitPrompt(r: RecruitReq): AiPrompt {
-  const props: Record<string, Schema> = {}, who = `${r.race} ${r.gender}`, [a, b] = personaShape(r);
+  const props: Record<string, Schema> = {}, who = `${r.race} ${r.gender}`, pers = list(personalityOf(r));
   const [cardT, card] = dealt(r, 'card', CARD_SAMPLES), [greetT, greet] = dealt(r, 'greet', GREET_SAMPLES);
-  const shape = b ? `two short sentences, under twenty-five words, the first starting "${a}", the second "${b}"` : `one short sentence, under fifteen words, starting "${a}"`;
   const lines = [
     `A character's card: ${an(who)}, once ${an(r.background.toLowerCase())}.${r.found ? ` How they were met: ${r.found}.` : ''}`,
     `Traits: ${list(r.traits) || 'none'}.`,
@@ -64,7 +63,11 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
     `room: their room's style, from: ${list(r.styles)}.`,
     `background: their exact former trade in one or two words, a specific kind of ${r.background.toLowerCase()}.`,
     `name: a given name that fits them, starting with ${r.initial}.`,
-    `persona: ${shape}: who they are inside, not their habits. Kind traits give a kind inner life, harsh traits a harsh one that stays harsh, mixed traits a tug between them.`,
+    // D-0618, D-0619: the dealt archetypes, each with its meaning and the trait it shows; take one or mix two, a word only for a trait they leave out
+    'Archetypes that fit them, each with the trait it shows:',
+    ...r.archetypes.map(x => `- ${x.name} (${x.trait}): ${x.what}`),
+    'archetypes: the one that fits them best, or two to mix.',
+    `persona: the archetype you took, or the two mixed, in two to five words. If one of their personality traits (${pers}) is not the trait of what you took, add it as one plain word or a short "with a ..." phrase.`,
     'speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".',
     // D-0610: the greeting introduces them, gacha-style: the name, then what they are good at (a skill they picked or were given).
     // D-0613: a captive has no greeting and no line to the leader: two plain remarks (the voice sample), as before D-0598
@@ -74,11 +77,10 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
       : `speechExamples: two lines in their tone, three to eight words each, no numbers: first to that leader looking in on them later, as a ${cardT} one might say "${card}"; second a plain everyday remark, as "Oh, lovely, soup again!"${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`,
     'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.',
     'Bio and speech fit in a hundred forty characters. Examples from other characters:',
-    'Persona (Kind, Diligent): Loves a full table and a job done right.',
-    'Persona (Cruel, Greedy): Sure that the strong are owed whatever they can take. Once sold a partner for a horse and never looked back.',
+    ...PERSONA_SAMPLES.map(([t, took, p]) => `Persona (${t}; took ${took}): ${p}`),
     'Bio: A border guide who led caravans and smugglers through the marshes for a price.',
     ...(r.captive ? [] : [`Greeting (${greetT}): ${greet}`]),
   );
-  Object.assign(props, { room: strEnum(r.styles), background: str, name: str, persona: str, speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str, ...(r.captive ? {} : { greeting: str }) });
+  Object.assign(props, { room: strEnum(r.styles), background: str, name: str, archetypes: arr(strEnum(r.archetypes.map(x => x.name)), 2, 1), persona: str, speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str, ...(r.captive ? {} : { greeting: str }) });
   return { name: 'recruit', system: 'You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.', user: lines.join('\n'), schema: obj(props) };
 }

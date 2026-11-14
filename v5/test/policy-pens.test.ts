@@ -204,8 +204,8 @@ describe('D-0428 S5: the Pens door and the captive reveal call', () => {
     expect(s.roster.pens.at(-1)!.name).toBe(fallback); // AI off: nothing answers, the engine's name stands
     const req = aiRequests(s).find(r => r.ref === m.id)!;
     const name = `${(req as { initial: string }).initial}ova`;
-    const after = step(s, { t: 'aiText', id: req.id, out: { name, persona: 'Counts every exit before she sits down anywhere.', bio: 'A salt-marsh ferrywoman who knew every channel and every smuggler.' } } as Command).state;
+    const after = step(s, { t: 'aiText', id: req.id, out: { name, persona: 'Paranoid rogue with a soft heart', bio: 'A salt-marsh ferrywoman who knew every channel and every smuggler.' } } as Command).state;
     expect(after.roster.pens.at(-1)!.name).toBe(name);
-    expect(after.roster.pens.at(-1)!.persona).toBe('Counts every exit before she sits down anywhere.');
+    expect(after.roster.pens.at(-1)!.persona).toBe('Paranoid rogue with a soft heart');
   });
 });
