@@ -86,7 +86,7 @@ if (await meet.count()) { await meet.click(); await page.waitForTimeout(300); aw
 await click('button:has-text("Continue ▸")');
 await page.waitForSelector('[data-testid="result-tiles"]');
 await shot('report');
-{ // D-0540: the 'XP this week' strip, with 2–3 stock comments
+{ // D-0540: the 'XP this week' strip; D-0590: the 2–3 stock comments in the one dialogue section, each with its reason
   const xpN = await page.locator('[data-testid="xp-unit"]').count(), sayN = await page.locator('[data-testid="report-say"]').count();
   console.log(`report: ${xpN} XP faces, ${sayN} comments`);
   if (!xpN || sayN < 1 || sayN > 3) errors.push(`report XP strip: ${xpN} faces, ${sayN} comments`);

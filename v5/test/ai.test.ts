@@ -252,7 +252,7 @@ describe('the Base report\'s speech bubbles (ui-ai.md checklist 19, 21; D-0320)'
     if (req.kind !== 'report') throw new Error('no report request');
     const out = Object.fromEntries(req.speakers.map((_, i) => [`n${i + 1}`, i === 0 ? 'Lost 3 teeth out there.' : 'Bread was burnt again.']));
     const after = step(s, { t: 'aiText', id: req.id, out }).state;
-    expect(after.report!.bubbles).toEqual(req.speakers.slice(1).map(x => ({ unit: x.unit, line: 'Bread was burnt again.' })));
+    expect(after.report!.bubbles).toEqual(req.speakers.slice(1).map(x => ({ unit: x.unit, line: 'Bread was burnt again.', about: x.about })));
     expect(after.rng).toEqual(s.rng);
     const next = step(s, choices(s).find(c => c.id === 'next')!.cmd).state;
     expect(aiRequests(next).some(r => r.kind === 'report')).toBe(false);

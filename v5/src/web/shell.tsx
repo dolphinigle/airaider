@@ -17,7 +17,7 @@ import type { ScreenProps } from './screens/props';
 import { LeanChips, TicketLine, UnitIcons } from './icons';
 import { Stars } from './ui';
 import { AiLog } from './ai-log';
-import { Badge, Chip, CountUp, Drawer, Gauge, IconBtn, Panel, PortraitCard, num, pushToast, signed, tip, useNarrow, type Tone } from './kit';
+import { Badge, Chip, CountUp, Drawer, Gauge, IconBtn, MoraleArrow, Panel, PortraitCard, num, pushToast, signed, tip, useNarrow, type Tone } from './kit';
 import './shell.css';
 
 // ------------------------------------------------------------ the AI writer (v4's menu, D-0211, D-0275, D-0322), inside a drawer
@@ -151,7 +151,7 @@ function MoraleBlock({ s, live, mean, levelCap, lv }: { s: GameState; live: bool
       <span className="tb-pnum">
         <span className="tb-mval" tabIndex={0} {...tip(['Morale', "the mercs' mean", live && `after this week ${num(mean)} → ${num(proj)}`, `lowest level cap Lv ${levelCap}`,
           ...lv.blocked.map(b => `${name(b.id)}: 🙂 ${num(b.morale)} → needs ${num(b.need)}`)])}>
-          <span className="tb-ic" aria-hidden="true">🙂</span><b className="tb-mid">{num(mean)}</b>
+          <span className="tb-ic" aria-hidden="true">🙂</span><b className="tb-mid">{live ? <MoraleArrow now={mean} after={proj} /> : num(mean)}</b>
         </span>
         {ready > 0 && <span className="tb-lvl" data-testid="can-level" tabIndex={0} {...tip(lvTip)}><span className="tb-lg-wide">▲</span><span className="tb-lg-phone" aria-hidden="true">⤒</span>{ready}<span className="tb-word tb-lw"> can level</span></span>}
       </span>

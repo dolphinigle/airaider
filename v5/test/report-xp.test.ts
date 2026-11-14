@@ -3,7 +3,7 @@
 // (weeklyXp's own amount: 0 with the bar full or frozen) and its week; 2–3 stock comments go to the most notable weeks, the same
 // on a replay.
 import { describe, expect, it } from 'vitest';
-import { P, choices, jobOf, newGame, reportComments, skillCap, step, xpToNext } from '../src/engine';
+import { P, choices, jobOf, newGame, reportComments, reportTalk, skillCap, step, xpToNext } from '../src/engine';
 import { JOBS } from '../src/engine/data';
 import { renderScreen, textChoices } from '../src/cli/screen';
 import { resolveWeek } from '../src/engine/week';
@@ -128,5 +128,19 @@ describe('report comments, one report', () => {
       const lines = reportComments(s, week, xp).map(c => c.line);
       expect(new Set(lines).size).toBe(lines.length);
     }
+  });
+});
+
+describe('the report\'s one dialogue section (D-0590)', () => {
+  it('the stock comments each carry why they were said; the AI\'s lines replace them with the event their speaker was dealt', () => {
+    const s = clone(planAt(3));
+    resolveWeek(s, [], []);
+    const r = s.report!, talk = reportTalk(r);
+    expect(talk.map(t => [t.unit, t.line])).toEqual(r.comments!.map(c => [c.unit, c.line]));
+    for (const t of talk) expect(t.why.length).toBeGreaterThan(0);
+    s.phase = 'report'; s.screen = { name: 'report' };
+    expect(renderScreen(s, textChoices(s))).toContain(`"${talk[0]!.line}" (${s.roster.mercs.find(m => m.id === talk[0]!.unit)!.name}: ${talk[0]!.why})`);
+    r.bubbles = [{ unit: talk[0]!.unit, line: 'Bread again.', about: 'worked at the Farm' }, { unit: talk[1]!.unit, line: 'Fine by me.' }];
+    expect(reportTalk(r).map(t => [t.line, t.why])).toEqual([['Bread again.', 'worked at the Farm'], ['Fine by me.', '']]);
   });
 });

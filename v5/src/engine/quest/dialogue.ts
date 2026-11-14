@@ -1,6 +1,6 @@
 // D-0358: presentation-only selection, short fallbacks and actual-speaker delivery. Never draws gameplay RNG.
 import { P } from '../params';
-import type { EncounterDialogue, GameEvent, GameState, ReportAbout, ReportComment, ReportXp, RewardComment, Run, SpeechLine } from '../types';
+import type { EncounterDialogue, GameEvent, GameState, ReportAbout, ReportComment, ReportXp, RewardComment, Run, SpeechLine, WeekReport } from '../types';
 import { findMerc, hash, hashPick } from '../util';
 
 export function dialogueNodes(seed: number, quest: string, count: number): number[] {
@@ -81,6 +81,32 @@ export function reportComments(s: GameState, week: number, xp: Record<string, Re
     .filter((id, i) => i < 2 || (i < 3 && REPORT_RANK[xp[id]!.about] > REPORT_RANK.work));
   const used = new Set<string>();
   return top.map(unit => { const line = reportComment(s.seed, week, unit, xp[unit]!.about, used); used.add(line); return { unit, about: xp[unit]!.about, line }; });
+}
+
+/** D-0590: a report line's speaker, its line, why it was said in a few words ('' when there is nothing to say) and what the week was about (the face's mood). */
+export interface ReportTalk { unit: string; line: string; why: string; about?: ReportAbout }
+const WHY: Record<ReportAbout, string> = {
+  leveled: 'levelled up', skill: 'a skill went up', hurt: 'hurt this week', held: 'level-up held back', hungry: 'went hungry or thirsty',
+  win: 'won the quest', loss: 'lost the quest', lesson: 'took a lesson', loan: 'out on loan', patient: 'in a sickbed', idle: 'no Job this week', work: 'worked',
+};
+/** D-0590: why a stock comment was said: its `about` in words with the week's detail (the levels, the skill, the building). */
+function whyText(r: WeekReport, c: ReportComment): string {
+  const x = r.xp?.[c.unit], up = (r.skillUps ?? []).find(u => u.unit === c.unit);
+  if (c.about === 'leveled' && x?.leveled) return `levelled up: Lv ${x.leveled.from} → ${x.leveled.to}`;
+  if (c.about === 'skill' && up) return `${up.skill} ${up.from} → ${up.to}`;
+  if (c.about === 'work' && x?.at) return `worked at the ${x.at}`;
+  if (c.about === 'lesson' && x?.at) return `took a ${x.at} lesson`;
+  if (c.about === 'patient' && x?.at) return `resting in the ${x.at}`;
+  return WHY[c.about];
+}
+/**
+ * D-0590 (designer: "only one section of dialogues ... a small text on the right indicating why they said that, if any"): the
+ * report's one dialogue list. The AI's bubbles when they have arrived (D-0320), each with the event its speaker was dealt; else the
+ * stock comments (D-0540) with their `about` in words. Flavor only (D-0467).
+ */
+export function reportTalk(r: WeekReport): ReportTalk[] {
+  if (r.bubbles.length) return r.bubbles.map(b => ({ unit: b.unit, line: b.line, why: b.about ?? '', about: r.xp?.[b.unit]?.about }));
+  return (r.comments ?? []).map(c => ({ unit: c.unit, line: c.line, why: whyText(r, c), about: c.about }));
 }
 
 /** One short utterance; interjections/fragments are valid, and so are two short sentences (D-0548: the word cap bounds length).
