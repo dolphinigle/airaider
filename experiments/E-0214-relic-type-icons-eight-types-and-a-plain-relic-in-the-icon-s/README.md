@@ -37,7 +37,14 @@ D-0589 (designer, 2026-11-14): a relic slot asks exactly one Type, "so that we c
   - equipment (breastplate): good.
   - provision (basket of food): good.
   - relic (golden urn): good.
-- **GUI** (see the screenshots in `samples/gui-*.png`, recorded below).
+- **GUI** (`gui.mjs` on `v5/test/gui/forge-save.ts`'s save; `samples/gui-<shot>.png`, with a `-zoom` close-up of each slot):
+  - `building-empty`: the Work Yard's slot (a loose Provision relic fits) shows the basket at 45 px, opacity 0.5, in the dashed slot.
+  - `building-ghost`: the Smithy's slot (no loose relic fits) shows the ring at 0.42, slightly greyed.
+  - `building-filled`: the placed relic's basket at full strength (36 px) over its stars, the fit gauge beside it.
+  - `merc-empty` / `merc-filled`: the room slot is locked (no Dormitory relic upgrade): the armchair at 0.28 with the 🔒 in the corner. The equipped slot shows the book faint when empty, the placed relic's book with its stars when filled.
+  - `forge`: the eight Type picks draw the pictures at 36 px; the Material's Type lean chip and the draft's Type cost chip draw the tool at 21 px.
+  - `stock`: a relic card's big picture is its Type (the corner Type token is gone: it repeated the picture).
+  - Every relic image loaded; no page errors. v5's own `test/gui/forge.mjs` ran through the forge, Stock and merc steps with the pictures, then timed out on the Unknowns door (a modal's backdrop over it), a step this change does not touch.
 
 ## Verdict
 
