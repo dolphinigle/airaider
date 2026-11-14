@@ -6,7 +6,7 @@
 import { useEffect, useState } from 'react';
 import type { Choice, GameEvent, GameState, Merc } from '../../engine/types';
 import { DREADS, NEEDS, NEED_BUILDING } from '../../engine/data';
-import { NEED_GLYPH, P, SHORTAGE_RULE, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleParts, needItems, needScore, needNotes, unmetMercs, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate } from '../../engine/index';
+import { NEED_GLYPH, P, SHORTAGE_RULE, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleBreakdown, moraleParts, needItems, needScore, needNotes, unmetMercs, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate, type MoraleBreakdown } from '../../engine/index';
 import { buildingImg, byId, findChoice } from '../look';
 import { Badge, Chip, Delta, Drawer, Gauge, MoraleArrow, Panel, Pips, PortraitCard, Tabs, num, tip } from '../kit';
 import { ScreenHead } from './common';
@@ -24,6 +24,31 @@ const gameWords = (t: string): string => {
 };
 const mean = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : 0);
 const unitsOf = (s: GameState, need: string): Merc[] => (isDread(need) ? s.roster.thralls : s.roster.mercs);
+
+// ------------------------------------------------------------ the breakdown (D-0591)
+
+const signedN = (x: number): string => (Math.abs(x) < 0.05 ? '0' : `${x < 0 ? '−' : '+'}${num(Math.abs(x))}`);
+
+/** The base's mean Morale (Terror) now → after this week, "=" a tile a source (moraleBreakdown), the tiles adding up to the after. */
+function Breakdown({ b, small }: { b: MoraleBreakdown; small?: boolean }) {
+  const who = b.stat === 'Terror' ? 'thralls' : 'mercs', icon = b.stat === 'Terror' ? '⛓' : '🙂';
+  const keyTip = [b.stat, `the ${who}' mean`, `now ${num(b.now)} → ${num(b.after)} after this week`, 'the tiles add up to the after'];
+  return (
+    <div className={`mb-line${small ? ' small' : ''}`} data-testid={`breakdown-${who}`}>
+      <span className="mb-key" tabIndex={0} {...tip(keyTip)}><span className="mb-ic" aria-hidden="true">{icon}</span><MoraleArrow now={b.now} after={b.after} /></span>
+      <span className="mb-eq" aria-hidden="true">=</span>
+      <span className="mb-tiles">
+        {b.rows.map(r => (
+          <span key={r.label} className={`mb-tile ${r.value >= 0.05 ? 'up' : r.value <= -0.05 ? 'down' : 'zero'}`} data-testid="morale-source" tabIndex={0}
+            {...tip([`${r.icon} ${r.label}`, `${signedN(r.value)} ${b.stat}`, `mean of ${b.n} ${who}`, r.low.length ? `least: ${r.low.join(', ')}` : null])}>
+            <span className="mb-top"><span className="mb-ti" aria-hidden="true">{r.icon}</span><b>{signedN(r.value)}</b></span>
+            <span className="mb-label">{r.label}</span>
+          </span>
+        ))}
+      </span>
+    </div>
+  );
+}
 
 // ------------------------------------------------------------ the need dials
 
@@ -260,6 +285,12 @@ export function Needs({ s, cs, send, act, toast }: ScreenProps) {
   return (
     <section className="screen needs-screen">
       <ScreenHead title="Needs" icon="🙂" cs={cs} send={send} />
+      {(ms.length > 0 || s.roster.thralls.length > 0) && (
+        <Panel className="mb-head" testid="morale-breakdown">
+          {ms.length > 0 && <Breakdown b={moraleBreakdown(s)} />}
+          {s.roster.thralls.length > 0 && <Breakdown b={moraleBreakdown(s, 'thralls')} small />}
+        </Panel>
+      )}
       <Panel className="nd-row" testid="need-dials">
         {list.map(n => <NeedDial key={n} s={s} need={n} selected={n === tab} onOpen={() => openNeed(n)} />)}
       </Panel>

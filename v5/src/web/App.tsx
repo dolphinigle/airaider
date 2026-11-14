@@ -67,6 +67,23 @@ function useHash(): string {
   return h;
 }
 
+/** D-0591: the top bar's Morale opens the Needs screen. Its door is listed on the base screen; from another plan screen the path
+ * walks back first, through listed choices only (tried on the pure step, so a path that does not reach the door is not taken). */
+function needsPath(s: GameState): Choice[] | null {
+  const door = (cs: Choice[]): Choice | undefined => cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'needs' && !c.cmd.id);
+  const path: Choice[] = [];
+  for (let g = s, hop = 0; hop < 3; hop++) {
+    if (g.phase !== 'plan' || g.screen.name === 'needs') return null;
+    const cs = choices(g), d = door(cs);
+    if (d) return [...path, d];
+    const back = cs.find(c => c.cmd.t === 'back');
+    if (!back) return null;
+    path.push(back);
+    g = step(g, back.cmd).state;
+  }
+  return null;
+}
+
 export function App() {
   const hash = useHash();
   const [prefs, setPrefs] = useState<Prefs>(() => ({ ...DEFAULT_PREFS, ...(load<Prefs>(PREFS) ?? {}) }));
@@ -137,6 +154,8 @@ export function App() {
 
   const cs = choices(game);
   const prestige = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'prestige');
+  // the Morale button: offered where a door or a way back is listed; the path itself is found on the press (it steps copies)
+  const toNeeds = game.phase === 'plan' && game.screen.name !== 'needs' && cs.some(c => c.cmd.t === 'back' || (c.cmd.t === 'open' && c.cmd.screen === 'needs'));
   const props: ScreenProps = { s: game, cs, send, act, toast, prefs, setPrefs, aiOn: ai.mode !== 'off', aiWait };
   const showRun = game.phase === 'run' || runHold;
   const View = SCREENS[game.screen.name];
@@ -145,7 +164,8 @@ export function App() {
   return (
     <UnitCardHost s={showRun ? runBar.current ?? game : game} act={act}>
     <div className="app">
-      <TopBar s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} onPrestige={!showRun && prestige ? () => send(prestige) : undefined} />
+      <TopBar s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}
+        onMorale={!showRun && toNeeds ? () => { for (const c of needsPath(gameRef.current ?? game) ?? []) act(c.cmd); } : undefined} />
       <main className={`stagewrap${showRun ? '' : ' withres'}`}>
         {/* D-0451, D-0452 (E-0123): the resource rail; hidden while the run plays, so the battle takes the full width */}
         {!showRun && <ResourcePanel s={game} cs={cs} act={act} send={send} />}
