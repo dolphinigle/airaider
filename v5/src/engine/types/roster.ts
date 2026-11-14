@@ -163,6 +163,7 @@ export interface Relic {
   traits: RelicTrait[];    // 0–2, unaimed, binary (forge.md rule 6)
   slot: RelicSlotRef | null; // where it sits: the ONE source of truth for relic placement (base's relicIn reads it)
   text: string;            // the Material's line (D-0304: the reveal never contradicts it), or the AI's flavor line
+  forged?: { week: number; by?: string }; // D-0630: the week it was forged and the smith (the report's rare-relic note); absent for a prize or an older save
 }
 
 /** The forge screen's picks so far (forge.md rules 2–4): what `fgo` would forge. `skill` null: unaimed (random, usually a Skill lean). */

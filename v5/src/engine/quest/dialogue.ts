@@ -140,6 +140,14 @@ const REPORT_LINES: Record<NoteKind, readonly string[]> = {
   patient: ['The bed is soft at least.', "I'm healing.", 'Let me sleep.', 'Better every day.', 'The healer has cold hands.'],
   idle: ['Nothing to do again.', 'I counted the ceiling beams.', 'Give me a job.', 'A quiet week.', "I'm getting bored."],
   work: ['Honest work.', 'My back aches.', 'So much to do this week.', 'The work got done.', 'My hands are sore.'],
+  // D-0629, D-0630: plain lines for the new things to talk about (D-0621)
+  shortage: ["We're out of it. Now what?", 'Who used the last of it?', 'Nothing left in the store.', "We can't work like this.", 'Somebody needs to buy more.'],
+  runout: ["We're running low.", "That won't last much longer.", 'Better buy more soon.', 'The store looks thin.', 'We should stock up.'],
+  request: ['Job done for the client.', 'They paid on time, at least.', "That's the order filled.", "Good. That one's off the list.", 'Another customer happy.'],
+  event: ['What a week that was.', 'Did you hear what happened?', 'Strange week, this one.', 'Well, that was something.', 'Everyone was talking about it.'],
+  season: ["The season's turning.", "Weather's changing again.", 'New season already?', 'Time goes fast here.', 'Feels different out there.'],
+  forged: ['Look at that piece!', 'That came out really well.', "That's a fine piece of work.", 'Can I hold it?', 'The forge did good work.'],
+  rare: ['Did you see the new one?', 'That one looks special.', 'We got lucky there.', "Now that's a find.", "I've got a good feeling about that one."],
 };
 const reportKey = (seed: number, week: number, unit: string): string => `${seed}:${week}:${unit}:report`;
 /** D-0540: a unit's stock line for a note (hashed per seed, week and unit, so a reload shows the same); a line in `used` is passed

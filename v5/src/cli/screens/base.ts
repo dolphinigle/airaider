@@ -6,7 +6,7 @@ import { BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEEDS } from '../../eng
 import {
   P, SHORTAGE_RULE, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
-  unlockedGoods, prestigeBreakdown, previewWeek, stockView, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
+  unlockedGoods, prestigeBreakdown, standingOf, previewWeek, stockView, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
   choices, buildingTree, basePlots, tileView,
   assignAdd, buildingKey, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
@@ -302,6 +302,7 @@ const PRESTIGE: Render = s => {
   const p = prestigeBreakdown(s);
   return [
     'Prestige sources',
+    `Standing: ${standingOf(s).name}, ${standingOf(s).height}`, // D-0629
     `Held ${p.held} · in use ${p.inUse} · free ${p.free} · expected after this week ${p.expected}`,
     ...(libraryOpen(s) ? [] : ['Build the Library to use Prestige for research and upgrades.']),
     'Source: held now → expected after this week',

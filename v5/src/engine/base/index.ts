@@ -26,8 +26,8 @@ export { autoNodeReady, autoOn, autoPaint, boostMods, lastGood, planTiles, recip
 export { buildingWp, weekTiles, servicePoints, workerWp, raisesOf, raisesText, raiseText, itemRaise, effRaise, itemPoints, ofWord, figText, type Raise } from './wp';
 export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './outline';
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './outline';
-export { claimRungs, nextRung, rung, rungAt, rungFor, rungsPaid } from './ladder';
-export type { Rung, RungKind, RungView } from './ladder';
+export { claimRungs, nextRung, rung, rungAt, rungFor, rungsPaid, standingAt, standingOf } from './ladder';
+export type { Rung, RungKind, RungView, Standing } from './ladder';
 export { activeNodes, activeSlots, activeTier, nodeEffs, canWork, costText, ownGoods, pay, prestigeFree, seedGold, prestigeInUse, relicIn, relicSlotsOpen, shortOf, slotOpen, slotScore, slotWants, workerMods, workerW,
   askText, fitsSlot, slotAsk, slotUnit, syncWorn, unfitText } from './rules';
 export { TRAINING, activeLessons, awayNow, dropLessons, isTrainer, lessonFor, lessonLine, lessonNote, lessonStatus, lessonSummary, lessonsOf, homeJobsOf, idlesText, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, studentsOf, taughtStudents, teachable, trainerOutput, trainersOf, weeksText } from './training';

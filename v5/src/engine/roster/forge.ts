@@ -245,6 +245,7 @@ function forge(s: GameState, p: ForgePreview, ev: GameEvent[]): void {
   s.gold -= p.gold;
   const relic = strike(s, g, d.type, d.skill, d.stars, p.expected, p.sd), { craftsmanship, qualities, traits } = relic;
   s.roster.materials = s.roster.materials.filter(x => x.id !== g.id);
+  relic.forged = { week: s.week, ...(p.forger.unit ? { by: p.forger.unit } : {}) }; // D-0630: the report's rare-relic note
   s.roster.draft = null;
   s.roster.forged = { relic: relic.id, expected: round1(p.expected) }; // D-0426 item 5: the reveal and its place choices on the forge screen
   tally(s, 'forge');

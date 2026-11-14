@@ -44,7 +44,7 @@ export type { FindView, ForgePreview, Forger, PullCard, PullSkill, PullQuality, 
 export { GOOD_GLYPH, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph } from './data';
 export { ATTR_GLYPH, BASE_GLYPH, BATTLE_GLYPH, ELEMENT_GLYPH, GENDER_GLYPH, ICON_SETS, NO_LEANS_GLYPH, RACE_GLYPH, SKILL_GLYPH, STRENGTH_GLYPH, STYLE_GLYPH, TRAIT_GLYPH, TRAIT_KIND_GLYPH, TYPE_GLYPH, qualityGlyph, skillGlyph, traitGlyph } from './data';
 export type { IconShape } from './data';
-export { nextRung, rung, rungAt, rungFor, rungsPaid } from './base';
+export { nextRung, rung, rungAt, rungFor, rungsPaid, standingAt, standingOf } from './base';
 export type { Rung, RungView } from './base';
 export { basePlots, buildingOutput, freeCells, freeRooms, housingCap, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {

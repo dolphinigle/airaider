@@ -123,7 +123,8 @@ export interface ReportSkillUp { unit: string; skill: string; from: number; to: 
 export type ReportDid = 'quest' | 'work' | 'lesson' | 'patient' | 'loan' | 'idle';
 /** D-0600: what a report note is about, most notable first (week/notes.ts NOTE_RANK): its stock lines' key and the face's mood. */
 export type NoteKind = 'death' | 'left' | 'leveled' | 'held' | 'hurt' | 'rung' | 'ticket' | 'rich' | 'skill' | 'win' | 'loss' | 'newcomer' | 'built' | 'hungry' | 'sank' | 'cheered'
-  | 'lesson' | 'loan' | 'patient' | 'idle' | 'work';
+  | 'lesson' | 'loan' | 'patient' | 'idle' | 'work'
+  | 'shortage' | 'runout' | 'request' | 'event' | 'season' | 'forged' | 'rare'; // D-0629, D-0630
 /** D-0600: one of the week's notable things and who speaks of it: `why` in plain words, no numbers (the reason beside the bubble and the
  *  AI's `about`), its rank (higher first) and the stock line said with the AI off or until its reply lands. */
 export interface ReportNote { unit: string; kind: NoteKind; why: string; rank: number; line: string }

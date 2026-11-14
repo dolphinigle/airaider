@@ -15,6 +15,8 @@ export function reportPrompt(r: ReportReq): AiPrompt {
     "The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about what their line says, in the tone in brackets. They speak in order, so a later one may answer an earlier one.",
     // D-0548: a dealt quirk rides after a semicolon in the tone, on one week in P.ai.quirkEvery; the sentence shows only then
     ...(r.speakers.some(x => /\(.*;.*\)/.test(x.who)) ? ['A habit after a semicolon in the brackets: that speaker uses it in their line.'] : []),
+    // D-0629: a big occasion several speak of (the same line after their names); the clause shows only that week
+    ...(new Set(r.speakers.map(x => x.about)).size < r.speakers.length ? ['Speakers on the same thing are talking together: a later one may answer or name an earlier one.'] : []),
     // D-0627: the speaker's face; E-0218 F: the examples are bare spoken words, the shape of a reply's text (a cheap model copied "Name (tone):")
     'text: the spoken words only. face: the one that fits the line.',
     'Lines from another company, for the level only: We earned this one. / Pay me first, Hale!',
