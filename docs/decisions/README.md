@@ -600,4 +600,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0618](D-0618-the-persona-is-the-archetypes-with-a-tail-only-when-it-adds-.md) | The Persona is the archetypes, with a tail only when it adds something | accepted | designer | 2026-11-14 |
 | [D-0619](D-0619-how-the-engine-builds-the-archetype-persona.md) | How the engine builds the archetype Persona | accepted | claude | 2026-11-14 |
 | [D-0620](D-0620-merc-dialogue-is-animal-crossing-quality-what-a-person-would.md) | Merc dialogue is Animal Crossing quality: what a person would really say on first meeting, no crafted lines | accepted | designer | 2026-11-14 |
+| [D-0621](D-0621-in-every-dialogue-in-character-and-believable-come-first-no-.md) | In every dialogue, in-character and believable come first; no clever lines | accepted | designer | 2026-11-14 |
 <!-- index:end -->
