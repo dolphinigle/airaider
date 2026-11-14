@@ -1,5 +1,5 @@
 ---
-id: D-0610
+id: D-0611
 title: At most two held mercs speak at the end of the week; one card-line and one greeting example dealt a recruit call
 status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-14
