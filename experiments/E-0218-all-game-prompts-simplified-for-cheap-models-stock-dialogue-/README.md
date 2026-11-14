@@ -2,10 +2,10 @@
 id: E-0218
 title: All game prompts simplified for cheap models, stock dialogue made plain
 date: 2026-11-14
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do the game's AI calls still give usable, in-character output when every prompt is cut to short, plain instructions?
-verdict:                  # one line, filled in when done: the answer
+verdict: Yes: the nine prompts cut from 1,686 to 1,308 words with replies still passing the checks; merged 2026-11-15
 decisions: [D-0624]             # decisions it led to or proposed, e.g. [D-0005]
 commit: beb88a71          # the commit or tag of the code it ran on, if any
 ---
@@ -65,4 +65,4 @@ The designer, 2026-11-14, verbatim: "in general prompts should be SIMPLE. if you
 
 ## Verdict
 
-(running)
+Yes. The nine prompts went from 1,686 to 1,308 words and their replies still pass the engine's checks (all but one of 57 stand-in calls; that one a bubble a word too long); the recruit prompt holds at 440 words with six new lines. Cutting did not hurt any call; the one thing restored was a clause so a quirk is said once, not on every line. The simple-prompt rule stands for every prompt (AGENTS.md). Left for play to judge: rain as the default remark (4 of 12), a new standing's name repeated by four of five speakers, the forge and material flavor's cleverness ("a little wry", kept on purpose), theatrical battle lines from mercs with no speech style. Merged to main 2026-11-15 (34c54c7e); new game needed.
