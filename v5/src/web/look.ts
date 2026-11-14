@@ -113,15 +113,6 @@ export const unitCm = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number =
   const [race, gender] = (m && artKey(m)?.split('/')[0]?.split('-')) ?? [];
   return HEIGHTS[race ?? '']?.[gender === 'woman' ? 1 : 0] ?? BATTLE_CM;
 };
-/** A low splash (kneeling, crouching, sitting: unit-art.json, from E-0041's specs) stands this share of its full height. Not the true
- * share (a seated figure is about half): at 1/2 a seated catkin woman filled 40% of the card's panel and read as tiny (the designer,
- * 2026-11-14: "Fiora splash is very small"), so a low pose shrinks only a little. Looks only. */
-const POSTURE: Record<string, number> = { kneeling: 0.85, crouching: 0.85, sitting: 0.75 };
-export const postureFactor = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number => {
-  const k = shownKey(m);
-  return (k && POSTURE[(k in V3 ? V3[k]!.posture : (UNIT_ART.postures as Record<string, string>)[k]) ?? '']) || 1;
-};
-
 /** A skill's transparent icon (public/img/skills, E-0212; spaces as hyphens); the SkillIcon component falls back to the emoji. */
 export const skillImg = (skill: string): string => `img/skills/${skill.toLowerCase().replace(/ /g, '-')}.png`;
 /** A relic Type's transparent icon (public/img/relics, E-0214, D-0589); no Type or an unknown one: the plain relic. TypeIcon falls back to the emoji. */
