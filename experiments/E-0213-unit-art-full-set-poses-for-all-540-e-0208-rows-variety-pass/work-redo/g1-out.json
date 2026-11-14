@@ -1,0 +1,618 @@
+[
+ {
+  "id": "catkin-man/dark-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the chained black tome hanging at his hip beside the fat purse, pouring dark ale from one jug into one tankard held at chest height, a fervent grin",
+   "a": "the jug tipped, ale foaming into the tankard",
+   "b": "the jug lowered, the full tankard held out to the right, a grand grin"
+  },
+  "why": "work redo (audit: study only, keeps no record): Tavern Barkeep: pours and serves ale"
+ },
+ {
+  "id": "catkin-woman/fae",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing on tiptoe with her ankles crossed, a faint pink shimmer round her, dusting one small brass clock on show on her palm with a feather duster, her tail curled in a question mark",
+   "a": "the feather duster flicking over the clock, a sly grin",
+   "b": "the feather duster lowered, the clock turned to the right, gleaming, the grin widening"
+  },
+  "why": "work redo (audit: a gag): Museum Curator: dusts a curio on show"
+ },
+ {
+  "id": "dragonkin-man/crossbow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet planted wide, the arbalest leaning upright against his hip, one ledger open on his forearm, thumping an iron record stamp down onto its page, deadpan",
+   "a": "the stamp lifted at chest height over the open ledger",
+   "b": "the stamp thumped onto the ledger page, a deadpan nod"
+  },
+  "why": "work redo (audit: private reading): Library Scribe: stamps the company's records"
+ },
+ {
+  "id": "dragonkin-man/draconic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the greatsword leaning upright against his hip, writing in one open ledger on his forearm with a quill, the small ghostly ancestor dragon dictating from his wing pauldron",
+   "a": "the quill scratching a line in the ledger, brow ridge lowered",
+   "b": "the quill stopped on the ledger page, a flat stare at the ancestor"
+  },
+  "why": "work redo (audit: personal gag): Library Scribe: writes up the company's records while the ancestor dictates"
+ },
+ {
+  "id": "dragonkin-woman/firearm",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her ankles crossed, the musket leaning upright against her hip, the pistol in her sash, totting up a column of the company's accounts in one ledger on her palm with a quill",
+   "a": "the quill ticking down the ledger column, one brow lifted",
+   "b": "the quill writing the total at the ledger column's foot, a cool small nod"
+  },
+  "why": "work redo (audit: study for her own gun): Library Scribe: keeps the company's accounts"
+ },
+ {
+  "id": "dragonkin-woman/elemental-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing barefoot with her feet together, the lantern hung from the crook of her elbow, rolling one old scroll shut and tying it with a cord to file it, a faint smile",
+   "a": "the scroll rolled tight in both hands, the cord looped on her wrist",
+   "b": "the cord knotted round the rolled scroll, her head bowed to the flames"
+  },
+  "why": "work redo (audit: reading only): Library Scribe: rolls and ties a scroll for the shelves"
+ },
+ {
+  "id": "dragonkin-woman/unorthodox-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her weight on one hip and her ankles crossed, the gold hourglass cradled in the crook of her arm, lazily polishing one wine glass with a cloth, a sleepy smile",
+   "a": "the cloth turning slowly inside the wine glass",
+   "b": "the wine glass held up to the light, the cloth in her other hand, a slow yawn"
+  },
+  "why": "work redo (audit: idling): Tavern Barkeep: readies the glasses"
+ },
+ {
+  "id": "elf-man/frost-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet together, the frost-rimed grimoire tucked in his indigo belt, copying a record into one open ledger on his forearm with a quill, the ink frosting dry behind the nib",
+   "a": "the quill drawing a line in the ledger, frost trailing the nib, a cold stare",
+   "b": "the quill lifted off the ledger page, the frosted line checked, a cold small nod"
+  },
+  "why": "work redo (audit: reading only): Library Scribe: copies a record into the ledger"
+ },
+ {
+  "id": "human-man/faith",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the mace at his rope belt and the gilt reliquary at his chest, polishing one small silver icon on show with a soft cloth, prayer beads at his wrist",
+   "a": "the cloth circling the silver icon, lips moving in prayer",
+   "b": "the cloth lowered, the silver icon held out to the right, gleaming, a solemn nod"
+  },
+  "why": "work redo (audit: devotional reading): Museum Curator: polishes a relic on show"
+ },
+ {
+  "id": "human-man/lore",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "sitting cross-legged, the huge iron-bound tome open across his knees, stitching one loose page back into its spine with a needle and thread, his big fingers careful, a shy half-smile",
+   "a": "the needle pushed through the tome's spine, the loose page held flat",
+   "b": "the thread drawn tight from the tome's spine, a shy pleased smile"
+  },
+  "why": "work redo (audit: reading only): Library Scribe: mends the company's record book"
+ },
+ {
+  "id": "human-woman/unorthodox-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart and her weight on one hip, the fortune cards tucked in her knotted shawl, writing a book's title onto one index card on her palm with a quill",
+   "a": "the quill writing the title on the index card, eyes half-hidden",
+   "b": "the quill lowered, the index card flicked up between two fingers like a fortune card, a knowing smile"
+  },
+  "why": "work redo (audit: divination, not any Lore job): Library Scribe: catalogues the books"
+ },
+ {
+  "id": "orc-man/elemental-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, one rolled record scroll in his hand, melting a drop of wax onto its seam with a tiny flame on one fingertip, then sealing it with his thumb",
+   "a": "the fingertip flame dripping wax onto the scroll's seam",
+   "b": "the flame out, his thumb pressed into the wax on the scroll, a lazy half-smile"
+  },
+  "why": "work redo (audit: reading only): Library Scribe: seals a finished record"
+ },
+ {
+  "id": "orc-man/holy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet together, the gold censer hanging from his belt and swinging light, pouring red wine from one bottle into one gold chalice held at chest height, a serene smile",
+   "a": "the bottle tipped, wine pouring into the chalice",
+   "b": "the bottle lowered, the full chalice offered out to the right, a teasing smile"
+  },
+  "why": "work redo (audit: devotional reading): Tavern Barkeep: pours and serves wine"
+ },
+ {
+  "id": "wolfkin-man/lore",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the leather scroll case held under one arm, rolling the map up tight in both paws and sliding it into the case to file it",
+   "a": "the map rolled tight in both paws, the scroll case under his arm, an earnest frown",
+   "b": "the map slid into the scroll case, a proud tired nod"
+  },
+  "why": "work redo (audit: study for himself): Library Scribe: files a map in its case"
+ },
+ {
+  "id": "wolfkin-woman/frost-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet together, one small glass-domed relic in one hand, writing its label in frost on the glass with the tip of the ice-crystal wand, an icy stare",
+   "a": "the wand tip writing frost letters on the glass dome",
+   "b": "the wand lowered, the glass dome turned to the right to show the label, a small icy smile"
+  },
+  "why": "work redo (audit: reading only): Museum Curator: labels a relic on show"
+ },
+ {
+  "id": "wolfkin-woman/unorthodox-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet together, the silver hand mirror at her belt glowing teal, setting one cup of warm cider on a small round tray balanced on her palm, a quiet faraway look",
+   "a": "the cup set down on the tray",
+   "b": "the tray with its cup offered out to the right, a small shy smile"
+  },
+  "why": "work redo (audit: reading only): Tavern Barkeep: serves a drink"
+ },
+ {
+  "id": "catkin-woman/unorthodox-spirit",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet together, the iron lantern hanging from her wrist, inking one name into the company's long roll of the dead held on her forearm with a quill",
+   "a": "the quill writing a name on the roll, lips moving",
+   "b": "the quill lifted from the roll, one ghost light drifting free of the lantern, a faint smile"
+  },
+  "why": "work redo (audit: reading, though it may be a roll): Library Scribe: writes the dead into the company's roll"
+ },
+ {
+  "id": "catkin-woman/lore",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet together, the candle in its brass holder at her boots, the heavy tome held spine-up in one arm, inking a shelf mark onto its spine with her pen",
+   "a": "the pen at the tome's spine, her glasses pushed up",
+   "b": "the pen lifted, the tome turned to check the mark, a small flustered flush"
+  },
+  "why": "work redo (audit: archive care, or just reading): Library Scribe: marks a book for filing"
+ },
+ {
+  "id": "dragonkin-man/lore",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the brass-bound map case held level on his forearm as a desk, inking a fair copy of a map onto a sheet there, the brass dividers in a pocket",
+   "a": "the pen drawing a coastline on the map sheet, lips pursed",
+   "b": "the pen lifted off the map sheet, one brow ridge raised at the line"
+  },
+  "why": "work redo (audit: navigation rather than records): Library Scribe: copies a map into the company's records"
+ },
+ {
+  "id": "elf-man/lore",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the brass astrolabe at his belt and the star chart under one arm, writing a corrected label for a war relic on one small placard with a quill",
+   "a": "the quill striking out a line on the placard",
+   "b": "the quill lowered, the placard held out to the right, a wry smirk"
+  },
+  "why": "work redo (audit: study for himself): Museum Curator: labels a war relic (and corrects the bards)"
+ },
+ {
+  "id": "orc-woman/lore",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her ankles crossed, the rolled star chart under her arm, stirring one tall glass of violet cordial with the crystal-tipped pointer like a wand, sparkles rising, a smug smirk",
+   "a": "the pointer swirling in the glass",
+   "b": "the pointer lifted out, the glass offered out to the right, a smug nod"
+  },
+  "why": "work redo (audit: study for herself): Tavern Barkeep: mixes and serves a drink"
+ },
+ {
+  "id": "human-woman/elemental-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, one old stone record tablet on her palm, re-inking its faded runes with a fine brush, the four small orbs circling her waist, squinting through her spectacles",
+   "a": "the brush tracing a faded rune on the tablet",
+   "b": "the brush lifted, the tablet held close to her spectacles, a pleased squint"
+  },
+  "why": "work redo (audit: study, no record kept): Library Scribe: restores a faded record"
+ },
+ {
+  "id": "human-woman/faith",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing straight with her feet together, the prayer book and holy-water sprinkler hanging at her sash, one confiscated book clamped against her hip, tying a paper record tag to its strap",
+   "a": "the tag's string looped round the confiscated book's strap, a severe stare",
+   "b": "the knot pulled tight on the book's strap, the tag hanging, a curt nod"
+  },
+  "why": "work redo (audit: inspection): Library Scribe: tags a confiscated book for the record"
+ },
+ {
+  "id": "orc-woman/crossbow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the crossbow slung on her back, one ledger open on her forearm, ruling a neat column with a quill drawn along one bolt as a straightedge",
+   "a": "the quill drawn along the bolt across the ledger page, eyes narrowed",
+   "b": "the bolt lifted off the ledger, the quill line checked, a small satisfied frown"
+  },
+  "why": "work redo (audit: notes for her own shooting): Library Scribe: rules up a ledger"
+ },
+ {
+  "id": "wolfkin-man/bow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the longbow slung on his back, one small cask hugged under his arm, filling one tankard from its tap, sniffing the ale suspiciously",
+   "a": "ale running from the cask's tap into the tankard",
+   "b": "the cask under his arm, the tankard sniffed at his muzzle, a dry half-smile"
+  },
+  "why": "work redo (audit: broker work (Negotiation)): Tavern Barkeep: draws ale"
+ },
+ {
+  "id": "catkin-man/dual-wield",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart and one hip out, both sai tucked in his belt beside the lifted purse, shuffling one deck of cards in a cascade from paw to paw at chest height",
+   "a": "the deck of cards bridged and riffling between his paws",
+   "b": "the deck squared with a snap in one paw, a sly fanged grin"
+  },
+  "why": "work redo (audit: burglary, not a Courtier's work): Salon Courtier: shuffles the deck at the card table"
+ },
+ {
+  "id": "catkin-man/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the ring of stolen keys at his belt, paring one apple into slices with the long steel dirk and offering one on the blade's tip, a cocky smirk",
+   "a": "the dirk paring a slice off the apple",
+   "b": "the dirk held out to the right with one apple slice on its tip"
+  },
+  "why": "work redo (audit: theft): Salon Courtier: serves fruit to the nobles with a flourish"
+ },
+ {
+  "id": "catkin-woman/single-weapon",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, the katana sheathed at her hip, one goblet of wine in each hand, toasting one side of the salon and then the other, a charming smile",
+   "a": "the goblet in her right hand lifted to the right, the left goblet at her waist",
+   "b": "the goblet in her left hand lifted across her body, the right goblet lowered, one eyebrow raised"
+  },
+  "why": "work redo (audit: forgery): Salon Courtier: toasts both sides of the salon"
+ },
+ {
+  "id": "catkin-woman/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing slouched with her feet apart, the slim stiletto tucked through her belt, holding out one small silver dish of sugared plums and nibbling one herself, a sleepy sly smile",
+   "a": "the dish of sugared plums held out to the right",
+   "b": "the dish drawn in, one sugared plum popped in her mouth, eyes half-closed"
+  },
+  "why": "work redo (audit: burglary): Salon Courtier: offers sweets to the nobles"
+ },
+ {
+  "id": "dragonkin-man/dark-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet together in a courteous bow, the black-glass lantern hanging from his belt cord beside the tucked soul contract, holding out one small open silver snuffbox on his palm",
+   "a": "the snuffbox flicked open on his palm with a claw tip, a warm smile",
+   "b": "bowed lower, the open snuffbox offered out to the right"
+  },
+  "why": "work redo (audit: forgery): Salon Courtier: offers snuff to the nobles"
+ },
+ {
+  "id": "dragonkin-man/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the curved dagger at his hip and the jeweled idol tucked in a pouch strap, dealing playing cards from one deck in his claws with quick flicks to the right",
+   "a": "one card flicked off the deck to the right",
+   "b": "the next card flicked off the deck, a sly smirk"
+  },
+  "why": "work redo (audit: theft): Salon Courtier: deals cards at the salon table"
+ },
+ {
+  "id": "dragonkin-woman/throwing",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her weight on her back foot, the ring of chakrams at her hip, holding one deck of cards fanned out to the right for a guest to pick from, a playful fanged grin",
+   "a": "the fanned deck of cards held out to the right",
+   "b": "one card flipped face up from the fanned deck, a wink"
+  },
+  "why": "work redo (audit: theft): Salon Courtier: a pick-a-card game for the nobles"
+ },
+ {
+  "id": "dragonkin-woman/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, the stiletto at her belt beside the ring of lockpicks, spinning a tall tale for the salon with one hand sweeping out, the other on her hip",
+   "a": "one hand sweeping out mid-tale, eyes wide",
+   "b": "a hand on her heart, swearing it is true, a sly smirk"
+  },
+  "why": "work redo (audit: burglary prep): Salon Courtier: spins a tall tale for the salon"
+ },
+ {
+  "id": "elf-man/lightning-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the iron-shod staff leaning upright against his shoulder, lighting one fat cigar with a violet spark from his fingertip, a crooked grin",
+   "a": "the fingertip spark crackling at the cigar's tip",
+   "b": "the spark out, the lit cigar offered out to the right, a crooked grin"
+  },
+  "why": "work redo (audit: burglary): Salon Courtier: lights cigars for the nobles"
+ },
+ {
+  "id": "elf-man/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with one foot forward in a deep court bow, the cane hooked over his forearm, one red rose offered out to the right in his gloved hand, a courteous smile",
+   "a": "upright, the rose lifted to his nose",
+   "b": "bowed low, the rose offered out to the right"
+  },
+  "why": "work redo (audit: theft): Salon Courtier: a court bow with a rose"
+ },
+ {
+  "id": "elf-woman/crossbow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, the crossbow slung on her back and the spyglass at her neck, one hand cupped beside her mouth, calling out juicy salon gossip to the right, a delighted leer",
+   "a": "the hand cupped at her lips, mid-gossip",
+   "b": "a hand slapped to her thigh, cackling, a wide leer"
+  },
+  "why": "work redo (audit: forgery): Salon Courtier: dishes the gossip to the nobles"
+ },
+ {
+  "id": "elf-woman/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing light on her toes with her feet together, the dagger in her thigh strap, one black lace masquerade mask on a stick held before her eyes, a sly smirk below it",
+   "a": "the mask before her eyes, a sly smirk",
+   "b": "the mask lowered with a wink"
+  },
+  "why": "work redo (audit: practice, and theft): Salon Courtier: masquerade play for the nobles"
+ },
+ {
+  "id": "human-man/blood-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the silver knife tucked in his belt beside the silver chalice, flipping one gold coin from his thumb to call the salon's wager, a hungry smirk",
+   "a": "the coin flicked up from his thumb to chest height",
+   "b": "the coin slapped onto the back of his hand, a sly wink"
+  },
+  "why": "work redo (audit: forgery): Salon Courtier: calls a wager for the nobles"
+ },
+ {
+  "id": "human-man/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with one foot forward, the dagger sheathed at his hip, reciting a love sonnet from memory to the right, one hand on his heart, the other sweeping out, a suave smile",
+   "a": "a hand on his heart, eyes closed",
+   "b": "the other hand sweeping out to the right, a soft smile"
+  },
+  "why": "work redo (audit: theft): Salon Courtier: recites a love sonnet for the salon"
+ },
+ {
+  "id": "human-woman/bow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, the longbow slung on her back and the quiver at her hip, flinging a fistful of gold coins out to the right like wedding rice, laughing",
+   "a": "a fistful of gold coins cupped at her hip",
+   "b": "the coins flung out to the right, a cocky laugh"
+  },
+  "why": "work redo (audit: burglary): Salon Courtier: showers the salon with coin"
+ },
+ {
+  "id": "human-woman/fae",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing barefoot on tiptoe with her feet together, the will-o'-wisps circling her waist, holding out one tiny gift box tied with a silver ribbon at chest height, a sweet smile",
+   "a": "the gift box held out to the right",
+   "b": "the gift box's lid lifted, a wisp of light spilling out, sharp eyes"
+  },
+  "why": "work redo (audit: burglary): Salon Courtier: presents a favor to the nobles"
+ },
+ {
+  "id": "human-woman/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet crossed and her weight on one hip, the stiletto hidden in her sleeve, pouring tea from one porcelain pot into one cup on its saucer with a lady's flourish",
+   "a": "the pot tipped, tea arcing into the cup",
+   "b": "the pot lowered, the cup and saucer offered out to the right, a sly smile"
+  },
+  "why": "work redo (audit: forgery): Salon Courtier: pours tea for the nobles"
+ },
+ {
+  "id": "orc-man/dual-wield",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with one foot forward in a flirty bow, both red-handled hand axes hooked on his belt, one goblet of wine on a small silver tray balanced on his palm, a cocky smirk",
+   "a": "upright, the tray with its goblet balanced at chest height",
+   "b": "bowed low, the tray with its goblet offered out to the right, a wink"
+  },
+  "why": "work redo (audit: burglary): Salon Courtier: serves wine to the nobles with a bow"
+ },
+ {
+  "id": "orc-man/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the hooked dagger in his belt and the dice in his pouch, pulling the cork from one dusty wine bottle with his gold-capped tusk, a cheeky grin",
+   "a": "the bottle's cork gripped in his tusk, tugging",
+   "b": "the cork in his fingers, the bottle presented on his forearm to the right like a sommelier"
+  },
+  "why": "work redo (audit: smuggling): Salon Courtier: uncorks and presents the wine"
+ },
+ {
+  "id": "orc-woman/fire-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her weight on one hip and her ankles crossed, the ember orb floating under one brandy snifter held at chest height, warming it in its glow, a polite sultry smirk",
+   "a": "the snifter swirled over the ember orb",
+   "b": "the warm snifter lifted off the ember orb and offered out to the right, eyes half-lidded"
+  },
+  "why": "work redo (audit: sabotage): Salon Courtier: warms brandy for the nobles"
+ },
+ {
+  "id": "orc-woman/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with one foot forward, both stiletto daggers in her thigh straps, sweeping her short cape out to the side with one hand in a theatrical bow, the other hand on her chest",
+   "a": "upright, the cape held out to the side",
+   "b": "bowed low, the cape swept round, eyes smiling over the tusk mask"
+  },
+  "why": "work redo (audit: theft): Salon Courtier: a theatrical bow for the salon"
+ },
+ {
+  "id": "wolfkin-man/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the long dagger at his hip and the clay smoke pot on his belt, pouring red wine from one bottle into one glass with a tired flourish",
+   "a": "the bottle tipped with a flourish, wine pouring into the glass",
+   "b": "the bottle lowered, the full glass offered out to the right, a tired half-smile"
+  },
+  "why": "work redo (audit: burglary): Salon Courtier: pours wine for the nobles"
+ },
+ {
+  "id": "wolfkin-woman/dual-wield",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "slouched with her feet apart, one short sword sheathed at her hip, sliding the other short sword up the neck of one bottle of sparkling wine to pop the cork, bored",
+   "a": "the short sword's blade resting on the bottle's neck, eyes half-lidded",
+   "b": "the short sword flicked up the bottle's neck, the cork popping off to the right, a bored smirk"
+  },
+  "why": "work redo (audit: theft): Salon Courtier: opens the wine with a sabre flourish"
+ },
+ {
+  "id": "wolfkin-woman/roguery",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her weight on one hip, the stiletto in her boot strap, kissing two fingertips and blowing the kiss out to the right, a slow teasing wink",
+   "a": "two fingertips pressed to her lips",
+   "b": "the kiss blown out to the right, a slow wink"
+  },
+  "why": "work redo (audit: burglary prep): Salon Courtier: flirts with the salon"
+ },
+ {
+  "id": "catkin-woman/unorthodox-melee",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet together in a slow bow, the sickle tucked in her obi and the chain looped at her hip, one painted silk fan opened before her lips, a sultry smile over it",
+   "a": "the fan snapped open before her lips",
+   "b": "bowed lower, eyes smiling over the fan's edge"
+  },
+  "why": "work redo (audit: court intrigue, not entertaining): Salon Courtier: a fan-and-bow for the nobles"
+ },
+ {
+  "id": "dragonkin-woman/dark-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her weight back on one heel, chin raised, the skull-clasped tome under her arm, one hand held out to the right palm down for a suitor's kiss, a cruel smile",
+   "a": "the hand held out to the right, palm down",
+   "b": "the hand drawn back with a laugh, a cruel smile"
+  },
+  "why": "work redo (audit: court intrigue, not entertaining): Salon Courtier: holds court for her suitors"
+ },
+ {
+  "id": "elf-man/firearm",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, one flintlock pistol tucked in his sash, spinning the other pistol round his trigger finger at chest height as a parlour trick, a cocky grin",
+   "a": "the pistol spinning round his finger",
+   "b": "the pistol caught by the grip and pointed down, a cocky bow"
+  },
+  "why": "work redo (audit: practice, alone): Salon Courtier: a pistol-spinning parlour trick for the salon"
+ },
+ {
+  "id": "orc-man/crossbow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the huge arbalest leaning upright against his leg, downing one foaming tankard in one go for the salon's drinking game, the other fist on his hip",
+   "a": "the tankard tipped up to his tusks, chugging, eyes squeezed shut",
+   "b": "the empty tankard turned upside down at chest height, foam on his tusks, a brash grin"
+  },
+  "why": "work redo (audit: practice, alone): Salon Courtier: puts on a drinking-game show for the nobles"
+ },
+ {
+  "id": "elf-woman/holy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet together, the lily staff in the crook of her arm, shaking the leather dice cup at chest height for the salon's dice game, a serene smile",
+   "a": "the dice cup rattled beside her ear",
+   "b": "the dice cup tipped out to the right, a sly glint"
+  },
+  "why": "work redo (audit: prepares a cheat, entertains no one): Salon Courtier: hosts the dice table"
+ },
+ {
+  "id": "wolfkin-woman/draconic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, the dragon tooth glowing at her chest, blowing one ember-lit smoke ring out to the right for the guests, one hand on her hip, a fanged grin",
+   "a": "a deep breath, the dragon tooth glowing at her chest",
+   "b": "one glowing smoke ring drifting out to the right, the dragon tooth dimming, a reckless grin"
+  },
+  "why": "work redo (audit: testing a cheat, alone): Salon Courtier: a smoke-ring trick for the nobles"
+ },
+ {
+  "id": "elf-man/dark-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet together in a small courteous bow, the black-iron orb floating at his hip, holding out one gilt-edged invitation card between two gloved fingers, a gentle smile",
+   "a": "the invitation drawn from his coat",
+   "b": "bowed, the invitation held out to the right, eyes slightly narrowed"
+  },
+  "why": "work redo (audit: correspondence, not entertaining): Salon Courtier: hands out the salon's invitations"
+ }
+]

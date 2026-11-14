@@ -1,0 +1,1157 @@
+[
+ {
+  "id": "catkin-man/unorthodox-ranged",
+  "trade": "Alchemy",
+  "now": "dipping darts in poison",
+  "why": "prepares his own blowpipe ammo, nothing the lab makes",
+  "kind": "flagged"
+ },
+ {
+  "id": "catkin-woman/firearm",
+  "trade": "Alchemy",
+  "now": "rolling powder cartridges",
+  "why": "ammo for her own hand cannon",
+  "kind": "flagged"
+ },
+ {
+  "id": "dragonkin-man/unorthodox-ranged",
+  "trade": "Alchemy",
+  "now": "packing powder into his rocket tube",
+  "why": "loads his own weapon",
+  "kind": "flagged"
+ },
+ {
+  "id": "orc-woman/animal-handling",
+  "trade": "Animal handling",
+  "now": "swinging a rope loop, practising a throw",
+  "why": "practice, with no animal",
+  "kind": "flagged"
+ },
+ {
+  "id": "catkin-man/bow",
+  "trade": "Artistry",
+  "now": "writing a note to roll round an arrow",
+  "why": "not a performance; his own kit",
+  "kind": "flagged"
+ },
+ {
+  "id": "catkin-woman/throwing",
+  "trade": "Artistry",
+  "now": "painting a bullseye on her own target",
+  "why": "weapon practice gear, not entertaining",
+  "kind": "flagged"
+ },
+ {
+  "id": "human-man/single-weapon",
+  "trade": "Artistry",
+  "now": "sketching his own profile",
+  "why": "vanity hobby",
+  "kind": "flagged"
+ },
+ {
+  "id": "human-man/unorthodox-magic",
+  "trade": "Artistry",
+  "now": "tattooing his own forearm",
+  "why": "done for himself, not a performance",
+  "kind": "flagged"
+ },
+ {
+  "id": "human-woman/throwing",
+  "trade": "Artistry",
+  "now": "painting a star on her own throwing axe",
+  "why": "decorates her own weapon",
+  "kind": "flagged"
+ },
+ {
+  "id": "orc-man/artistry",
+  "trade": "Artistry",
+  "now": "rehearsing a bow, lute at his side",
+  "why": "posing, no performance",
+  "kind": "flagged"
+ },
+ {
+  "id": "wolfkin-man/throwing",
+  "trade": "Artistry",
+  "now": "rehearsing a showman's bow",
+  "why": "posing, no performance",
+  "kind": "flagged"
+ },
+ {
+  "id": "catkin-man/weapon-and-shield",
+  "trade": "Crafting",
+  "now": "mending his own shield strap",
+  "why": "repairs his own kit",
+  "kind": "flagged"
+ },
+ {
+  "id": "dragonkin-man/firearm",
+  "trade": "Crafting",
+  "now": "casting lead bullets",
+  "why": "his own ammo, and closer to smithing",
+  "kind": "flagged"
+ },
+ {
+  "id": "dragonkin-woman/bow",
+  "trade": "Crafting",
+  "now": "tying a charm onto her arrow",
+  "why": "decorates her own weapon",
+  "kind": "flagged"
+ },
+ {
+  "id": "elf-man/bow",
+  "trade": "Crafting",
+  "now": "restringing his longbow",
+  "why": "weapon upkeep",
+  "kind": "flagged"
+ },
+ {
+  "id": "elf-woman/throwing",
+  "trade": "Crafting",
+  "now": "gluing gems onto her chakram",
+  "why": "decorates her own weapon",
+  "kind": "flagged"
+ },
+ {
+  "id": "human-man/crossbow",
+  "trade": "Crafting",
+  "now": "greasing his arbalest windlass",
+  "why": "weapon upkeep",
+  "kind": "flagged"
+ },
+ {
+  "id": "orc-woman/single-weapon",
+  "trade": "Crafting",
+  "now": "stitching her own scabbard",
+  "why": "her own kit, and leatherwork",
+  "kind": "flagged"
+ },
+ {
+  "id": "wolfkin-man/unorthodox-spirit",
+  "trade": "Crafting",
+  "now": "tying a mask onto his own staff",
+  "why": "his own kit",
+  "kind": "flagged"
+ },
+ {
+  "id": "wolfkin-woman/crossbow",
+  "trade": "Crafting",
+  "now": "waxing her bowstring",
+  "why": "weapon upkeep",
+  "kind": "flagged"
+ },
+ {
+  "id": "orc-woman/crafting",
+  "trade": "Crafting",
+  "now": "taking a clock apart, tossing gears away",
+  "why": "a gag that wrecks things, makes nothing",
+  "kind": "flagged"
+ },
+ {
+  "id": "elf-woman/doctor",
+  "trade": "Doctor",
+  "now": "practice stitches on a linen pad",
+  "why": "training herself",
+  "kind": "flagged"
+ },
+ {
+  "id": "orc-woman/doctor",
+  "trade": "Doctor",
+  "now": "practice stitches on an orange",
+  "why": "training herself",
+  "kind": "flagged"
+ },
+ {
+  "id": "orc-woman/polearm",
+  "trade": "Leadership",
+  "now": "announcing her own titles",
+  "why": "vanity posing",
+  "kind": "flagged"
+ },
+ {
+  "id": "catkin-man/dark-magic",
+  "trade": "Lore",
+  "now": "reading glowing script",
+  "why": "study only, keeps no record",
+  "kind": "flagged"
+ },
+ {
+  "id": "catkin-woman/fae",
+  "trade": "Lore",
+  "now": "reading a book upside down",
+  "why": "a gag",
+  "kind": "flagged"
+ },
+ {
+  "id": "dragonkin-man/crossbow",
+  "trade": "Lore",
+  "now": "reading a coded letter, pocketing it",
+  "why": "private reading",
+  "kind": "flagged"
+ },
+ {
+  "id": "dragonkin-man/draconic",
+  "trade": "Lore",
+  "now": "arguing with his ancestor over a family tree",
+  "why": "personal gag",
+  "kind": "flagged"
+ },
+ {
+  "id": "dragonkin-woman/firearm",
+  "trade": "Lore",
+  "now": "reading firing tables",
+  "why": "study for her own gun",
+  "kind": "flagged"
+ },
+ {
+  "id": "dragonkin-woman/elemental-magic",
+  "trade": "Lore",
+  "now": "reading a scroll by lantern",
+  "why": "reading only",
+  "kind": "flagged"
+ },
+ {
+  "id": "dragonkin-woman/unorthodox-magic",
+  "trade": "Lore",
+  "now": "flicking pages, yawning",
+  "why": "idling",
+  "kind": "flagged"
+ },
+ {
+  "id": "elf-man/frost-magic",
+  "trade": "Lore",
+  "now": "reading his grimoire",
+  "why": "reading only",
+  "kind": "flagged"
+ },
+ {
+  "id": "human-man/faith",
+  "trade": "Lore",
+  "now": "reading scripture",
+  "why": "devotional reading",
+  "kind": "flagged"
+ },
+ {
+  "id": "human-man/lore",
+  "trade": "Lore",
+  "now": "reading a tome aloud",
+  "why": "reading only",
+  "kind": "flagged"
+ },
+ {
+  "id": "human-woman/unorthodox-magic",
+  "trade": "Lore",
+  "now": "laying out fortune cards",
+  "why": "divination, not any Lore job",
+  "kind": "flagged"
+ },
+ {
+  "id": "orc-man/elemental-magic",
+  "trade": "Lore",
+  "now": "turning the pages of a floating book",
+  "why": "reading only",
+  "kind": "flagged"
+ },
+ {
+  "id": "orc-man/holy",
+  "trade": "Lore",
+  "now": "reading scripture aloud",
+  "why": "devotional reading",
+  "kind": "flagged"
+ },
+ {
+  "id": "wolfkin-man/lore",
+  "trade": "Lore",
+  "now": "memorising a map",
+  "why": "study for himself",
+  "kind": "flagged"
+ },
+ {
+  "id": "wolfkin-woman/frost-magic",
+  "trade": "Lore",
+  "now": "reading a long scroll",
+  "why": "reading only",
+  "kind": "flagged"
+ },
+ {
+  "id": "wolfkin-woman/unorthodox-magic",
+  "trade": "Lore",
+  "now": "reading a book backwards in a mirror",
+  "why": "reading only",
+  "kind": "flagged"
+ },
+ {
+  "id": "orc-man/spirit-nature",
+  "trade": "Nature",
+  "now": "waving a smouldering herb bundle",
+  "why": "ritual, not farming",
+  "kind": "flagged"
+ },
+ {
+  "id": "orc-woman/spirit-nature",
+  "trade": "Nature",
+  "now": "casting spirit bones",
+  "why": "divination",
+  "kind": "flagged"
+ },
+ {
+  "id": "catkin-man/dual-wield",
+  "trade": "Roguery",
+  "now": "picking a padlock",
+  "why": "burglary, not a Courtier's work",
+  "kind": "flagged"
+ },
+ {
+  "id": "catkin-man/roguery",
+  "trade": "Roguery",
+  "now": "slitting a stolen purse",
+  "why": "theft",
+  "kind": "flagged"
+ },
+ {
+  "id": "catkin-woman/single-weapon",
+  "trade": "Roguery",
+  "now": "forging a signature",
+  "why": "forgery",
+  "kind": "flagged"
+ },
+ {
+  "id": "catkin-woman/roguery",
+  "trade": "Roguery",
+  "now": "picking a strongbox lock",
+  "why": "burglary",
+  "kind": "flagged"
+ },
+ {
+  "id": "dragonkin-man/dark-magic",
+  "trade": "Roguery",
+  "now": "copying a signature",
+  "why": "forgery",
+  "kind": "flagged"
+ },
+ {
+  "id": "dragonkin-man/roguery",
+  "trade": "Roguery",
+  "now": "swapping an idol for a fake",
+  "why": "theft",
+  "kind": "flagged"
+ },
+ {
+  "id": "dragonkin-woman/throwing",
+  "trade": "Roguery",
+  "now": "cutting a purse's strings",
+  "why": "theft",
+  "kind": "flagged"
+ },
+ {
+  "id": "dragonkin-woman/roguery",
+  "trade": "Roguery",
+  "now": "pressing a stolen key into wax",
+  "why": "burglary prep",
+  "kind": "flagged"
+ },
+ {
+  "id": "elf-man/lightning-magic",
+  "trade": "Roguery",
+  "now": "sparking a lockbox open",
+  "why": "burglary",
+  "kind": "flagged"
+ },
+ {
+  "id": "elf-man/roguery",
+  "trade": "Roguery",
+  "now": "polishing a stolen spoon",
+  "why": "theft",
+  "kind": "flagged"
+ },
+ {
+  "id": "elf-woman/crossbow",
+  "trade": "Roguery",
+  "now": "forging the watch roster",
+  "why": "forgery",
+  "kind": "flagged"
+ },
+ {
+  "id": "elf-woman/roguery",
+  "trade": "Roguery",
+  "now": "practising a pickpocket dip on her own pouch",
+  "why": "practice, and theft",
+  "kind": "flagged"
+ },
+ {
+  "id": "human-man/blood-magic",
+  "trade": "Roguery",
+  "now": "forging an IOU",
+  "why": "forgery",
+  "kind": "flagged"
+ },
+ {
+  "id": "human-man/roguery",
+  "trade": "Roguery",
+  "now": "sorting stolen letters",
+  "why": "theft",
+  "kind": "flagged"
+ },
+ {
+  "id": "human-woman/bow",
+  "trade": "Roguery",
+  "now": "picking a padlock",
+  "why": "burglary",
+  "kind": "flagged"
+ },
+ {
+  "id": "human-woman/fae",
+  "trade": "Roguery",
+  "now": "picking a padlock",
+  "why": "burglary",
+  "kind": "flagged"
+ },
+ {
+  "id": "human-woman/roguery",
+  "trade": "Roguery",
+  "now": "sealing a forged deed",
+  "why": "forgery",
+  "kind": "flagged"
+ },
+ {
+  "id": "orc-man/dual-wield",
+  "trade": "Roguery",
+  "now": "prying open a strongbox",
+  "why": "burglary",
+  "kind": "flagged"
+ },
+ {
+  "id": "orc-man/roguery",
+  "trade": "Roguery",
+  "now": "wrapping a contraband bottle",
+  "why": "smuggling",
+  "kind": "flagged"
+ },
+ {
+  "id": "orc-woman/fire-magic",
+  "trade": "Roguery",
+  "now": "lighting a fire pot's fuse",
+  "why": "sabotage",
+  "kind": "flagged"
+ },
+ {
+  "id": "orc-woman/roguery",
+  "trade": "Roguery",
+  "now": "prying a gem out of a gold box",
+  "why": "theft",
+  "kind": "flagged"
+ },
+ {
+  "id": "wolfkin-man/roguery",
+  "trade": "Roguery",
+  "now": "picking a padlock",
+  "why": "burglary",
+  "kind": "flagged"
+ },
+ {
+  "id": "wolfkin-woman/dual-wield",
+  "trade": "Roguery",
+  "now": "slicing open a stolen purse",
+  "why": "theft",
+  "kind": "flagged"
+ },
+ {
+  "id": "wolfkin-woman/roguery",
+  "trade": "Roguery",
+  "now": "filing a key blank",
+  "why": "burglary prep",
+  "kind": "flagged"
+ },
+ {
+  "id": "catkin-man/survival",
+  "trade": "Survival",
+  "now": "hefting a firewood bundle",
+  "why": "Work Yard (Athletics) job",
+  "kind": "flagged"
+ },
+ {
+  "id": "elf-woman/beast-form",
+  "trade": "Survival",
+  "now": "splitting a log",
+  "why": "Work Yard (Athletics) job",
+  "kind": "flagged"
+ },
+ {
+  "id": "human-man/survival",
+  "trade": "Survival",
+  "now": "splitting a log",
+  "why": "Work Yard (Athletics) job",
+  "kind": "flagged"
+ },
+ {
+  "id": "orc-man/frost-magic",
+  "trade": "Survival",
+  "now": "splitting kindling",
+  "why": "Work Yard (Athletics) job",
+  "kind": "flagged"
+ },
+ {
+  "id": "catkin-man/frost-magic",
+  "trade": "Survival",
+  "now": "freezing a bucket into an ice block",
+  "why": "gathers nothing",
+  "kind": "flagged"
+ },
+ {
+  "id": "dragonkin-man/faith",
+  "trade": "Survival",
+  "now": "stacking a cairn",
+  "why": "ritual or waymark, not hunting",
+  "kind": "flagged"
+ },
+ {
+  "id": "orc-man/survival",
+  "trade": "Survival",
+  "now": "tying manacles to a rope",
+  "why": "captive-taking (Intimidation), not hunting",
+  "kind": "flagged"
+ },
+ {
+  "id": "wolfkin-woman/tailoring",
+  "trade": "Tailoring",
+  "now": "measuring her own waist",
+  "why": "done for herself, a gag, makes nothing",
+  "kind": "flagged"
+ },
+ {
+  "id": "dragonkin-woman/unorthodox-ranged",
+  "trade": "Alchemy",
+  "now": "twisting a fuse into a paper rocket",
+  "why": "fireworks or munitions, not lab output",
+  "kind": "borderline"
+ },
+ {
+  "id": "wolfkin-man/firearm",
+  "trade": "Alchemy",
+  "now": "filling a grenade shell with powder",
+  "why": "munitions, not lab output",
+  "kind": "borderline"
+ },
+ {
+  "id": "human-man/alchemy",
+  "trade": "Alchemy",
+  "now": "gulping his own brew, smoke from his ears",
+  "why": "testing as a gag",
+  "kind": "borderline"
+ },
+ {
+  "id": "wolfkin-woman/animal-handling",
+  "trade": "Animal handling",
+  "now": "mixing a poultice, no animal",
+  "why": "closer to doctoring",
+  "kind": "borderline"
+ },
+ {
+  "id": "human-woman/animal-companion",
+  "trade": "Animal handling",
+  "now": "treat trick with her own wolf",
+  "why": "a pet trick rather than herding or keeping",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-man/throwing",
+  "trade": "Artistry",
+  "now": "practising a star-flip trick",
+  "why": "a show trick, but practice for himself",
+  "kind": "borderline"
+ },
+ {
+  "id": "wolfkin-woman/bow",
+  "trade": "Artistry",
+  "now": "sketching on a board",
+  "why": "visual art, not entertaining anyone",
+  "kind": "borderline"
+ },
+ {
+  "id": "dragonkin-woman/frost-magic",
+  "trade": "Artistry",
+  "now": "carving an ice swan",
+  "why": "visual art, not entertaining anyone",
+  "kind": "borderline"
+ },
+ {
+  "id": "dragonkin-woman/draconic",
+  "trade": "Artistry",
+  "now": "painting a figurine",
+  "why": "visual art, not entertaining anyone",
+  "kind": "borderline"
+ },
+ {
+  "id": "dragonkin-woman/artistry",
+  "trade": "Artistry",
+  "now": "painting a small canvas",
+  "why": "visual art, not entertaining anyone",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-man/single-weapon",
+  "trade": "Artistry",
+  "now": "painting a miniature",
+  "why": "visual art, not entertaining anyone",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-woman/unorthodox-magic",
+  "trade": "Artistry",
+  "now": "brushing calligraphy on a scroll",
+  "why": "visual art, not entertaining anyone",
+  "kind": "borderline"
+ },
+ {
+  "id": "orc-man/firearm",
+  "trade": "Artistry",
+  "now": "carving scrimshaw",
+  "why": "visual art, not entertaining anyone",
+  "kind": "borderline"
+ },
+ {
+  "id": "orc-woman/artistry",
+  "trade": "Artistry",
+  "now": "sculpting a marble bust",
+  "why": "visual art, not entertaining anyone",
+  "kind": "borderline"
+ },
+ {
+  "id": "wolfkin-man/unorthodox-magic",
+  "trade": "Artistry",
+  "now": "painting a sun on his drum",
+  "why": "decorating, not playing",
+  "kind": "borderline"
+ },
+ {
+  "id": "catkin-woman/artistry",
+  "trade": "Artistry",
+  "now": "rosining her fiddle bow",
+  "why": "prep, no music",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-man/artistry",
+  "trade": "Artistry",
+  "now": "tuning his lute",
+  "why": "prep, not a performance",
+  "kind": "borderline"
+ },
+ {
+  "id": "catkin-woman/unorthodox-magic",
+  "trade": "Artistry",
+  "now": "tuning a music box comb",
+  "why": "prep, not a performance",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-woman/fire-magic",
+  "trade": "Cooking",
+  "now": "lighting a campfire",
+  "why": "no food in it",
+  "kind": "borderline"
+ },
+ {
+  "id": "catkin-woman/two-handed-heavy",
+  "trade": "Crafting",
+  "now": "riveting a steel bracer",
+  "why": "armour work (Smithing)",
+  "kind": "borderline"
+ },
+ {
+  "id": "dragonkin-woman/crossbow",
+  "trade": "Crafting",
+  "now": "filing a bolt head, her crossbow beside her",
+  "why": "her own ammo",
+  "kind": "borderline"
+ },
+ {
+  "id": "dragonkin-woman/unorthodox-spirit",
+  "trade": "Crafting",
+  "now": "brushing a sigil on a talisman",
+  "why": "spellwork, not carpentry",
+  "kind": "borderline"
+ },
+ {
+  "id": "dragonkin-woman/crafting",
+  "trade": "Crafting",
+  "now": "oiling her hand drill",
+  "why": "tool upkeep, makes nothing",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-man/crossbow",
+  "trade": "Crafting",
+  "now": "carving a bolt shaft",
+  "why": "woodwork, but his own ammo",
+  "kind": "borderline"
+ },
+ {
+  "id": "human-woman/crossbow",
+  "trade": "Crafting",
+  "now": "fletching a bolt",
+  "why": "her own ammo",
+  "kind": "borderline"
+ },
+ {
+  "id": "orc-man/bow",
+  "trade": "Crafting",
+  "now": "fletching an arrow",
+  "why": "his own ammo",
+  "kind": "borderline"
+ },
+ {
+  "id": "orc-man/unorthodox-melee",
+  "trade": "Crafting",
+  "now": "shaving the blade of his oar weapon",
+  "why": "woodwork, but on his own weapon",
+  "kind": "borderline"
+ },
+ {
+  "id": "orc-man/crafting",
+  "trade": "Crafting",
+  "now": "nailing a new sole on a boot",
+  "why": "cobbling (boots are Tailoring)",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-man/blood-magic",
+  "trade": "Doctor",
+  "now": "filling a vial from a blood sphere",
+  "why": "magic, no healing shown",
+  "kind": "borderline"
+ },
+ {
+  "id": "human-man/holy",
+  "trade": "Doctor",
+  "now": "washing his hands",
+  "why": "hygiene only",
+  "kind": "borderline"
+ },
+ {
+  "id": "orc-man/blood-magic",
+  "trade": "Doctor",
+  "now": "stitching his own forearm",
+  "why": "treats himself",
+  "kind": "borderline"
+ },
+ {
+  "id": "wolfkin-woman/doctor",
+  "trade": "Doctor",
+  "now": "timing a pocket watch, no patient",
+  "why": "reads as checking the time",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-woman/intimidation",
+  "trade": "Intimidation",
+  "now": "hauling in rope hand over hand",
+  "why": "reads as rope work, no menace",
+  "kind": "borderline"
+ },
+ {
+  "id": "human-man/two-handed-heavy",
+  "trade": "Intimidation",
+  "now": "glowers, then bows an apology",
+  "why": "the gag undoes the menace",
+  "kind": "borderline"
+ },
+ {
+  "id": "dragonkin-man/blood-magic",
+  "trade": "Intimidation",
+  "now": "tracing a blood rune",
+  "why": "spellcasting rather than menace",
+  "kind": "borderline"
+ },
+ {
+  "id": "dragonkin-man/polearm",
+  "trade": "Leadership",
+  "now": "planning a march on a map of his lost kingdom",
+  "why": "his own ambition, not a base job",
+  "kind": "borderline"
+ },
+ {
+  "id": "human-man/leadership",
+  "trade": "Leadership",
+  "now": "tracing a route on a map",
+  "why": "campaign planning, not one of the listed jobs",
+  "kind": "borderline"
+ },
+ {
+  "id": "wolfkin-man/elemental-magic",
+  "trade": "Leadership",
+  "now": "marking a battle map",
+  "why": "campaign planning, not one of the listed jobs",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-man/holy",
+  "trade": "Leadership",
+  "now": "rehearsing a speech",
+  "why": "rehearsal",
+  "kind": "borderline"
+ },
+ {
+  "id": "catkin-woman/polearm",
+  "trade": "Leadership",
+  "now": "timing the watch change with an hourglass",
+  "why": "guard duty",
+  "kind": "borderline"
+ },
+ {
+  "id": "catkin-woman/unorthodox-spirit",
+  "trade": "Lore",
+  "now": "reading names off a scroll by lantern",
+  "why": "reading, though it may be a roll",
+  "kind": "borderline"
+ },
+ {
+  "id": "catkin-woman/lore",
+  "trade": "Lore",
+  "now": "blowing dust off an old page",
+  "why": "archive care, or just reading",
+  "kind": "borderline"
+ },
+ {
+  "id": "dragonkin-man/lore",
+  "trade": "Lore",
+  "now": "walking dividers across a map",
+  "why": "navigation rather than records",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-man/lore",
+  "trade": "Lore",
+  "now": "star sighting with an astrolabe, then a note",
+  "why": "study for himself",
+  "kind": "borderline"
+ },
+ {
+  "id": "orc-woman/lore",
+  "trade": "Lore",
+  "now": "tracing a star chart with a pointer",
+  "why": "study for herself",
+  "kind": "borderline"
+ },
+ {
+  "id": "human-woman/elemental-magic",
+  "trade": "Lore",
+  "now": "copying a rune into the air",
+  "why": "study, no record kept",
+  "kind": "borderline"
+ },
+ {
+  "id": "human-woman/faith",
+  "trade": "Lore",
+  "now": "inspecting a confiscated book through a lens",
+  "why": "inspection",
+  "kind": "borderline"
+ },
+ {
+  "id": "orc-woman/crossbow",
+  "trade": "Lore",
+  "now": "testing the wind and noting it",
+  "why": "notes for her own shooting",
+  "kind": "borderline"
+ },
+ {
+  "id": "wolfkin-man/bow",
+  "trade": "Lore",
+  "now": "circling a contract clause",
+  "why": "broker work (Negotiation)",
+  "kind": "borderline"
+ },
+ {
+  "id": "dragonkin-man/elemental-magic",
+  "trade": "Mining",
+  "now": "smelting gold from ore",
+  "why": "smelting (Smithing)",
+  "kind": "borderline"
+ },
+ {
+  "id": "catkin-woman/spirit-nature",
+  "trade": "Nature",
+  "now": "gathering wild mountain herbs",
+  "why": "foraging (Survival)",
+  "kind": "borderline"
+ },
+ {
+  "id": "human-woman/spirit-nature",
+  "trade": "Nature",
+  "now": "digging up a wild root",
+  "why": "foraging (Survival)",
+  "kind": "borderline"
+ },
+ {
+  "id": "human-woman/nature",
+  "trade": "Nature",
+  "now": "peeling moss off a stone",
+  "why": "foraging (Survival)",
+  "kind": "borderline"
+ },
+ {
+  "id": "wolfkin-man/blood-magic",
+  "trade": "Nature",
+  "now": "picking berries into a pouch",
+  "why": "foraging (Survival)",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-man/spirit-nature",
+  "trade": "Nature",
+  "now": "crushing herb leaves and sniffing them",
+  "why": "herbalism, not growing",
+  "kind": "borderline"
+ },
+ {
+  "id": "human-man/bow",
+  "trade": "Nature",
+  "now": "scattering grain for forest birds",
+  "why": "feeding wild birds, not farming",
+  "kind": "borderline"
+ },
+ {
+  "id": "catkin-woman/unorthodox-melee",
+  "trade": "Roguery",
+  "now": "dropping poison into a wine cup",
+  "why": "court intrigue, not entertaining",
+  "kind": "borderline"
+ },
+ {
+  "id": "dragonkin-woman/dark-magic",
+  "trade": "Roguery",
+  "now": "poisoning a goblet",
+  "why": "court intrigue, not entertaining",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-man/firearm",
+  "trade": "Roguery",
+  "now": "practising a card palm",
+  "why": "practice, alone",
+  "kind": "borderline"
+ },
+ {
+  "id": "orc-man/crossbow",
+  "trade": "Roguery",
+  "now": "practising a card palm",
+  "why": "practice, alone",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-woman/holy",
+  "trade": "Roguery",
+  "now": "filing a die",
+  "why": "prepares a cheat, entertains no one",
+  "kind": "borderline"
+ },
+ {
+  "id": "wolfkin-woman/draconic",
+  "trade": "Roguery",
+  "now": "test-rolling loaded dice",
+  "why": "testing a cheat, alone",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-man/dark-magic",
+  "trade": "Roguery",
+  "now": "sealing a letter",
+  "why": "correspondence, not entertaining",
+  "kind": "borderline"
+ },
+ {
+  "id": "catkin-woman/weapon-and-shield",
+  "trade": "Smithing",
+  "now": "scrubbing rust off her mace",
+  "why": "upkeep of her own weapon (fine if read as Quartermaster)",
+  "kind": "borderline"
+ },
+ {
+  "id": "dragonkin-woman/two-handed-graceful",
+  "trade": "Smithing",
+  "now": "whetting her own zweihander",
+  "why": "upkeep of her own weapon (fine if read as Quartermaster)",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-woman/two-handed-heavy",
+  "trade": "Smithing",
+  "now": "grinding her own axe edge",
+  "why": "upkeep of her own weapon (fine if read as Quartermaster)",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-woman/weapon-and-shield",
+  "trade": "Smithing",
+  "now": "beating a dent out of her own shield",
+  "why": "upkeep of her own weapon (fine if read as Quartermaster)",
+  "kind": "borderline"
+ },
+ {
+  "id": "human-woman/weapon-and-shield",
+  "trade": "Smithing",
+  "now": "whetting her own broadsword",
+  "why": "upkeep of her own weapon (fine if read as Quartermaster)",
+  "kind": "borderline"
+ },
+ {
+  "id": "wolfkin-man/dual-wield",
+  "trade": "Smithing",
+  "now": "whetting his wakizashi",
+  "why": "upkeep of his own weapon (fine if read as Quartermaster)",
+  "kind": "borderline"
+ },
+ {
+  "id": "wolfkin-woman/firearm",
+  "trade": "Smithing",
+  "now": "filing her bayonet",
+  "why": "upkeep of her own weapon (fine if read as Quartermaster)",
+  "kind": "borderline"
+ },
+ {
+  "id": "dragonkin-man/bow",
+  "trade": "Survival",
+  "now": "blowing tinder alight",
+  "why": "a camp chore, gathers nothing",
+  "kind": "borderline"
+ },
+ {
+  "id": "dragonkin-woman/natural-weapons",
+  "trade": "Survival",
+  "now": "breathing fire onto kindling",
+  "why": "a camp chore, gathers nothing",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-man/draconic",
+  "trade": "Survival",
+  "now": "blowing tinder alight",
+  "why": "a camp chore, gathers nothing",
+  "kind": "borderline"
+ },
+ {
+  "id": "human-woman/unorthodox-ranged",
+  "trade": "Survival",
+  "now": "spinning a bow drill",
+  "why": "a camp chore, gathers nothing",
+  "kind": "borderline"
+ },
+ {
+  "id": "human-woman/survival",
+  "trade": "Survival",
+  "now": "flint sparks onto tinder",
+  "why": "a camp chore, gathers nothing",
+  "kind": "borderline"
+ },
+ {
+  "id": "wolfkin-woman/faith",
+  "trade": "Survival",
+  "now": "flint and steel onto tinder",
+  "why": "a camp chore, gathers nothing",
+  "kind": "borderline"
+ },
+ {
+  "id": "wolfkin-woman/natural-weapons",
+  "trade": "Survival",
+  "now": "digging a fire pit",
+  "why": "a camp chore, gathers nothing",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-man/polearm",
+  "trade": "Survival",
+  "now": "hammering a tent peg",
+  "why": "pitching camp",
+  "kind": "borderline"
+ },
+ {
+  "id": "wolfkin-man/animal-companion",
+  "trade": "Survival",
+  "now": "whittling a tent peg",
+  "why": "pitching camp",
+  "kind": "borderline"
+ },
+ {
+  "id": "catkin-woman/survival",
+  "trade": "Survival",
+  "now": "filtering water into a waterskin",
+  "why": "close to the Work Yard's drawing water",
+  "kind": "borderline"
+ },
+ {
+  "id": "catkin-woman/animal-companion",
+  "trade": "Survival",
+  "now": "lashing a snowshoe",
+  "why": "makes gear",
+  "kind": "borderline"
+ },
+ {
+  "id": "elf-woman/survival",
+  "trade": "Survival",
+  "now": "twisting fibres into cord",
+  "why": "rope-making (Crafting)",
+  "kind": "borderline"
+ },
+ {
+  "id": "orc-woman/survival",
+  "trade": "Survival",
+  "now": "weaving a palm-leaf basket",
+  "why": "a craft",
+  "kind": "borderline"
+ },
+ {
+  "id": "orc-woman/throwing",
+  "trade": "Survival",
+  "now": "hafting a flint point onto her javelin",
+  "why": "her own weapon",
+  "kind": "borderline"
+ },
+ {
+  "id": "orc-woman/unorthodox-ranged",
+  "trade": "Survival",
+  "now": "coiling her harpoon line",
+  "why": "gear upkeep",
+  "kind": "borderline"
+ },
+ {
+  "id": "wolfkin-man/unorthodox-ranged",
+  "trade": "Survival",
+  "now": "knotting his harpoon rope",
+  "why": "gear upkeep",
+  "kind": "borderline"
+ },
+ {
+  "id": "human-woman/two-handed-graceful",
+  "trade": "Survival",
+  "now": "coiling rope, a lazy smile",
+  "why": "reads as idle",
+  "kind": "borderline"
+ },
+ {
+  "id": "catkin-woman/dark-magic",
+  "trade": "Tailoring",
+  "now": "sewing a dress for a doll",
+  "why": "a hobby",
+  "kind": "borderline"
+ },
+ {
+  "id": "human-woman/unorthodox-spirit",
+  "trade": "Tailoring",
+  "now": "patching her own marionette's coat",
+  "why": "her own puppet",
+  "kind": "borderline"
+ },
+ {
+  "id": "wolfkin-man/tailoring",
+  "trade": "Tailoring",
+  "now": "embroidering his own signature",
+  "why": "vanity piece",
+  "kind": "borderline"
+ },
+ {
+  "id": "wolfkin-woman/single-weapon",
+  "trade": "Tailoring",
+  "now": "cutting silk with a sabre flick",
+  "why": "a weapon trick",
+  "kind": "borderline"
+ }
+]

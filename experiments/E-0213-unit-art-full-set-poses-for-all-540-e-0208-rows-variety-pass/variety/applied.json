@@ -18938,5 +18938,3303 @@
    "b": "mouth open, a little drool"
   },
   "why": "the same: the back is empty"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "dragonkin-man/athletics",
+  "path": "poses.work",
+  "before": {
+   "trade": "Athletics",
+   "pose": "leaning back on braced feet, dragging one log along the ground with the long iron cargo hook bitten into its end",
+   "a": "the cargo hook swung down into the log at his feet",
+   "b": "a big step back, the log scraping along, a 'hmph'"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet planted apart, stacking short logs with the long iron cargo hook, hooking one short log off the ground onto a small knee-high stack right in front of his boots",
+   "a": "the cargo hook bitten into the short log at his feet",
+   "b": "the short log swung up onto the small stack, the cargo hook still in it, a 'hmph'"
+  },
+  "why": "ath1 check: the dragged log ran past the box line in both frames; now a compact stack in front of him"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "dragonkin-man/holy",
+  "path": "poses.work.a",
+  "before": "the gilded warhammer drawn up to chest height",
+  "new": "the gilded warhammer drawn up to chest height, the iron wedge set in the log on the stump",
+  "why": "ath1 check: no log, stump or wedge in work A; tool and object named in both frames"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "dragonkin-man/holy",
+  "path": "poses.work.b",
+  "before": "the gilded warhammer struck onto the wedge, the log cracking open",
+  "new": "the gilded warhammer struck onto the wedge, the log cracking open on the stump",
+  "why": "ath1 check: the wedge and log missing in work B"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "dragonkin-man/unarmed",
+  "path": "poses.work.a",
+  "before": "the maul drawn up to his right shoulder, its head level with his horns",
+  "new": "the maul drawn up to chest height, the log standing on the stump",
+  "why": "ath1 check: the stump and log only in work B; the raised maul touched the left line"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "dragonkin-man/unarmed",
+  "path": "poses.work.b",
+  "before": "the maul struck down, the log burst in two halves",
+  "new": "the maul struck down, the log burst in two halves on the stump",
+  "why": "ath1 check: tool and object named in both frames"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "dragonkin-man/throwing",
+  "path": "poses.work",
+  "before": {
+   "trade": "Athletics",
+   "pose": "standing with his feet apart beside one low woodpile, stacking split firewood on it, the quiver of javelins on his back",
+   "a": "bent at the knees, an armful of split logs scooped up from the ground",
+   "b": "standing, the armful laid on the woodpile, a pleased nod"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with his feet apart, stacking split firewood on one small knee-high woodpile right in front of his boots, the quiver of javelins on his back",
+   "a": "bent at the knees, an armful of split logs scooped up beside the small woodpile",
+   "b": "standing, the armful laid on top of the small woodpile, a pleased nod"
+  },
+  "why": "ath1 check: the woodpile only in work B, against the right line; now small and in front of him in both"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "dragonkin-woman/athletics",
+  "path": "poses.work.a",
+  "before": "the spade driven into the sand under her boot",
+  "new": "the spade driven into the small sand heap under her boot",
+  "why": "ath1 check: the sand heap gone in work B; named in both frames"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "dragonkin-woman/athletics",
+  "path": "poses.work.b",
+  "before": "a spadeful of sand tossed to the side at waist height, a puffing grin",
+  "new": "a spadeful of sand lifted from the small heap and tossed aside at waist height, a puffing grin",
+  "why": "ath1 check: the sand heap named in both frames"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "dragonkin-woman/single-weapon",
+  "path": "poses.serious",
+  "before": "en garde, side-on with her knees bent, the jeweled longsword's point aimed right at eye height, her free hand curled up behind her, a cold stare down the blade",
+  "new": "standing side-on with her heels together, the jeweled longsword held point-down before her in both hands, its tip resting on the ground between her boots, a cold stare to the right",
+  "why": "ath1 check: the serious longsword aimed right ran past the right line (twice); now point-down inside the figure"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "elf-woman/athletics",
+  "path": "poses.work",
+  "before": {
+   "trade": "Athletics",
+   "pose": "leaning back on braced feet, hauling one log toward her on the rope, the iron grappling hook bitten into its far end",
+   "a": "the rope gripped at her chest, pulled taut",
+   "b": "a step back, the log sliding in, a smug grin"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet planted apart, drawing one wooden bucket of water up hand over hand on the rope, the iron grappling hook hanging from her harness at her hip",
+   "a": "the rope gripped at her chest, the bucket rising at her knees",
+   "b": "the bucket hauled up to her waist on the rope, water sloshing, a smug grin"
+  },
+  "why": "ath1 check: no log, the rope ran off past the right line, the frames alike; now drawing water"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "elf-woman/athletics",
+  "path": "poses.hurt",
+  "before": "knocked back onto her rear foot, the rope tangled round one arm, the hook dangling, a yelp, the charcoal hose and one calf wrap torn",
+  "new": "knocked back onto her rear foot, the rope tangled round one arm, her one grappling hook dangling from it, a yelp, the charcoal hose and one calf wrap torn",
+  "why": "ath1 check: two grappling hooks in the hurt box"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "human-man/athletics",
+  "path": "poses.work.a",
+  "before": "the saw pushed forward through the cut",
+  "new": "the bow saw pushed far forward, its blade half through the log on the sawhorse",
+  "why": "ath1 check: work A and B nearly the same frame; the two ends of the stroke made distinct"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "human-man/athletics",
+  "path": "poses.work.b",
+  "before": "the saw drawn back, sawdust falling",
+  "new": "the bow saw pulled all the way back, a puff of sawdust falling from the cut in the log",
+  "why": "ath1 check: the stroke didn't read"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "human-woman/athletics",
+  "path": "poses.work",
+  "before": {
+   "trade": "Athletics",
+   "pose": "standing with her feet apart, the long pike shaft stuck upright in the sand beside her, shaking one wooden sand sieve held at waist height in both hands",
+   "a": "the sieve tipped to the left, sand pouring through",
+   "b": "the sieve tipped to the right, the scarf swinging"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with her feet apart, the long pike shaft stuck upright in the ground beside her, shaking one wooden sand sieve in both hands",
+   "a": "the sieve lifted to her chest, full of sand",
+   "b": "the sieve lowered to her knees and shaken, sand pouring through, the scarf swinging"
+  },
+  "why": "ath1 check: both frames tipped the sieve the same way, the pike held; now lifted and lowered"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "human-woman/athletics",
+  "path": "poses.serious",
+  "before": "feet staggered in a vaulter's run-up stance, the long pike shaft gripped angled forward at her side with its tip low ahead of her, cheeks flushed, a determined glare to the right",
+  "new": "feet planted apart, the long pike shaft held upright at her side in one hand with its butt by her boot, the other fist on her hip, cheeks flushed, a determined glare to the right",
+  "why": "ath1 check: the angled pike crossed the right line by about 20 px"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "human-woman/athletics",
+  "path": "poses.windup",
+  "before": "feet set apart, the long pike shaft held angled low across her body in both hands, its tip down behind her back foot, cheeks flushed",
+  "new": "feet set apart, knees bent, the long pike shaft held upright close before her body in both hands, its butt by her front boot, ready to vault, cheeks flushed",
+  "why": "ath1 check: the pike's tip behind her back foot crossed the left line by about 45 px"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "human-man/unarmed",
+  "path": "poses.work",
+  "before": {
+   "trade": "Athletics",
+   "pose": "standing on his bare feet beside one low woodpile, stacking split firewood on it, the knuckle-dusters on his fists",
+   "a": "bent at the knees, an armful of split logs scooped up",
+   "b": "standing, the logs set square on the pile"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing on his bare feet apart, stacking split firewood on one small knee-high woodpile right in front of him, the knuckle-dusters on his fists",
+   "a": "bent at the knees, one armful of split logs scooped up beside the small woodpile",
+   "b": "standing, the logs set square on top of the small woodpile"
+  },
+  "why": "ath1 check: the woodpile only in B and cut by the right line"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "orc-woman/unarmed",
+  "path": "poses.work",
+  "before": {
+   "trade": "Athletics",
+   "pose": "standing with her feet apart beside one low woodpile, stacking split firewood on it, both wrapped hands busy",
+   "a": "squatting, an armful of split logs scooped up",
+   "b": "standing, the logs dropped on the pile with a thud"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with her feet apart, carrying split firewood to one small knee-high woodpile right in front of her, both wrapped hands busy",
+   "a": "squatting, an armful of split logs hugged to her chest beside the small woodpile",
+   "b": "standing, the logs dropped on top of the small woodpile with a thud"
+  },
+  "why": "ath1 check: the woodpile only in B and cut by the right line"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "orc-man/athletics",
+  "path": "poses.work",
+  "before": {
+   "trade": "Athletics",
+   "pose": "feet planted wide, felling: chopping into one thick upright log at waist height with side swings of the felling axe in both hands",
+   "a": "the felling axe drawn back beside his right hip",
+   "b": "the felling axe bitten deep into the log, chips flying"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "feet planted wide, felling: chopping into one thick knee-high log stood on end right in front of his boots with side swings of the felling axe in both hands",
+   "a": "the felling axe drawn back beside his right hip, the log standing before him",
+   "b": "the felling axe bitten deep into the log, chips flying"
+  },
+  "why": "ath1 check: no log in A, half cut by the right line in B"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "orc-woman/athletics",
+  "path": "poses.work",
+  "before": {
+   "trade": "Athletics",
+   "pose": "leaning forward on braced bare feet, dragging one log along the ground behind her by the tow-rope gripped at her chest, the river pole upright in her other hand",
+   "a": "the tow-rope taut, straining",
+   "b": "a big step forward, the log scraping along"
+  },
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with her bare feet apart, the river pole planted upright beside her, the tow-rope coiled across her body, lifting one short log from the ground onto a small knee-high stack at her feet",
+   "a": "crouched, both hands under the short log",
+   "b": "standing, the short log set on top of the small stack, a satisfied huff"
+  },
+  "why": "ath1 check: the dragged log cut by the left line in both frames; now a compact stack"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "orc-woman/weapon-and-shield",
+  "path": "poses.work.a",
+  "before": "crouched, both bucket handles gripped",
+  "new": "crouched, both bucket handles gripped, the kite shield on her back and the arming sword at her hip",
+  "why": "ath1 check: no sword or shield in work A"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "orc-woman/weapon-and-shield",
+  "path": "poses.work.b",
+  "before": "standing tall, both buckets hanging at her sides, a bead of sweat, still calm",
+  "new": "standing tall, both buckets hanging at her sides, the kite shield on her back and the arming sword at her hip, still calm",
+  "why": "ath1 check: only a sliver of the shield in work B"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "wolfkin-woman/athletics",
+  "path": "poses.work.a",
+  "before": "squatting, both bucket handles gripped",
+  "new": "squatting, both bucket handles gripped, the javelin upright in the ground beside her",
+  "why": "ath1 check: the javelin missing in work A"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "wolfkin-woman/athletics",
+  "path": "poses.work.b",
+  "before": "standing, both buckets lifted at her sides, a sunny grin",
+  "new": "standing, both buckets lifted at her sides, the javelin upright beside her, a sunny grin",
+  "why": "ath1 check: the javelin named in both frames"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "wolfkin-woman/athletics",
+  "path": "poses.serious",
+  "before": "feet apart, the javelin raised by her head in a thrower's grip, point angled forward, the other arm stretched out to aim right, the grin gone, eyes fixed to the right",
+  "new": "feet apart, the javelin held upright at her side with its butt by her moccasin, her free hand shading her eyes, the grin gone, eyes fixed to the right",
+  "why": "ath1 check: the outstretched aiming arm's fingertips crossed the right line"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "wolfkin-woman/spirit-nature",
+  "path": "poses.work.a",
+  "before": "the sieve tipped to the left, sand pouring through",
+  "new": "the sieve lifted to her chest, full of sand, the staff leaning against her",
+  "why": "ath1 check: both frames tipped the sieve the same way; the staff missing in B"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "wolfkin-woman/spirit-nature",
+  "path": "poses.work.b",
+  "before": "the sieve tipped to the right, a fierce grin",
+  "new": "the sieve lowered to her knees and shaken, sand pouring through, the staff still leaning against her, a fierce grin",
+  "why": "ath1 check: lifted and lowered, the staff in both"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "human-man/two-handed-graceful",
+  "path": "poses.windup",
+  "before": "feet a stride apart, the zweihander drawn back low behind his hip in both hands, the flame blade angled down toward the ground behind him, calm and unhurried",
+  "new": "feet a stride apart, both hands on the hilt at his right hip, the zweihander's flame blade hanging straight down beside his right leg, its tip just above the ground, calm and unhurried",
+  "why": "ath1 check: the blade drawn back behind his hip ran about 55 px past the left line (twice); now hanging straight down inside the figure"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "orc-man/two-handed-heavy",
+  "path": "poses.windup",
+  "before": "crouched on wide-planted feet, the great-falchion angled down behind him in both hands with its broad tip near the ground, torso twisted away, ready to sweep up",
+  "new": "crouched on wide-planted feet, torso coiled, both hands on the hilt at his right hip, the great-falchion hanging straight down beside his right leg, its broad tip just above the ground, ready to sweep up",
+  "why": "ath1 check: the falchion angled behind him ran about 45 px past the left line; now hanging straight down, where the rising cleave starts"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "wolfkin-man/natural-weapons",
+  "path": "poses.windup",
+  "before": "crouched low on wide-planted feet, both clawed paws drawn back past his hips, the ruff bristling, jaws open, ready to spring right",
+  "new": "crouched low on wide-planted feet, both clawed paws drawn back at his hips, his tail curled tight against his leg, the ruff bristling, jaws open, ready to spring right",
+  "why": "ath1 check: the tail ran about 25 px past the left line"
+ },
+ {
+  "src": "ath2-fixes.json",
+  "id": "wolfkin-woman/two-handed-graceful",
+  "path": "poses.windup",
+  "before": "side-on with her front foot forward and knees bent, the longsword drawn back in both hands at her hip, its point angled ahead to the right, ready to lunge",
+  "new": "side-on with her front foot forward and knees bent, both hands on the hilt at her hip, the longsword pointing straight down beside her front leg, ready to lunge",
+  "why": "ath1 check: the point angled ahead crossed the right line"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "catkin-man/dark-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the black tome open on his forearm, tracing a line of glowing script down the page with one claw, lips moving",
+   "a": "the claw at the top of the page",
+   "b": "the claw at the bottom, eyes wide with revelation"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the chained black tome hanging at his hip beside the fat purse, pouring dark ale from one jug into one tankard held at chest height, a fervent grin",
+   "a": "the jug tipped, ale foaming into the tankard",
+   "b": "the jug lowered, the full tankard held out to the right, a grand grin"
+  },
+  "why": "work redo (audit: study only, keeps no record): Tavern Barkeep: pours and serves ale"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "catkin-woman/fae",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, reading one small book held upside down in both hands, a sly grin",
+   "a": "turning the book the right way up",
+   "b": "turning it back upside down, the grin widening"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing on tiptoe with her ankles crossed, a faint pink shimmer round her, dusting one small brass clock on show on her palm with a feather duster, her tail curled in a question mark",
+   "a": "the feather duster flicking over the clock, a sly grin",
+   "b": "the feather duster lowered, the clock turned to the right, gleaming, the grin widening"
+  },
+  "why": "work redo (audit: a gag): Museum Curator: dusts a curio on show"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "dragonkin-man/crossbow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the arbalest leaning upright beside him, reading one small coded letter held close to his snout",
+   "a": "the letter held close, a claw running along the lines",
+   "b": "the letter folded shut and tucked into his jack, deadpan"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet planted wide, the arbalest leaning upright against his hip, one ledger open on his forearm, thumping an iron record stamp down onto its page, deadpan",
+   "a": "the stamp lifted at chest height over the open ledger",
+   "b": "the stamp thumped onto the ledger page, a deadpan nod"
+  },
+  "why": "work redo (audit: private reading): Library Scribe: stamps the company's records"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "dragonkin-man/draconic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, a long family-tree scroll held open in both hands, the small ghostly ancestor dragon jabbing at a name from his pauldron, the greatsword leaning upright beside him",
+   "a": "reading the scroll, brow ridge lowered",
+   "b": "arguing back, one claw jabbing the same name"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the greatsword leaning upright against his hip, writing in one open ledger on his forearm with a quill, the small ghostly ancestor dragon dictating from his wing pauldron",
+   "a": "the quill scratching a line in the ledger, brow ridge lowered",
+   "b": "the quill stopped on the ledger page, a flat stare at the ancestor"
+  },
+  "why": "work redo (audit: personal gag): Library Scribe: writes up the company's records while the ancestor dictates"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "dragonkin-woman/firearm",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the musket leaning upright beside her, the pistol in her sash, reading one small open book of firing tables held in one hand",
+   "a": "a finger tracing down a column",
+   "b": "the page turned, a small nod"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her ankles crossed, the musket leaning upright against her hip, the pistol in her sash, totting up a column of the company's accounts in one ledger on her palm with a quill",
+   "a": "the quill ticking down the ledger column, one brow lifted",
+   "b": "the quill writing the total at the ledger column's foot, a cool small nod"
+  },
+  "why": "work redo (audit: study for her own gun): Library Scribe: keeps the company's accounts"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "dragonkin-woman/elemental-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the lantern hooked on one finger lighting one old scroll unrolled in her other hand, reading",
+   "a": "the lantern lifted to the top of the scroll",
+   "b": "the lantern lowered along the lines, lips moving"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing barefoot with her feet together, the lantern hung from the crook of her elbow, rolling one old scroll shut and tying it with a cord to file it, a faint smile",
+   "a": "the scroll rolled tight in both hands, the cord looped on her wrist",
+   "b": "the cord knotted round the rolled scroll, her head bowed to the flames"
+  },
+  "why": "work redo (audit: reading only): Library Scribe: rolls and ties a scroll for the shelves"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "dragonkin-woman/unorthodox-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the gold hourglass at her hip in the crook of her arm, one open book on her other palm, turning its pages with a lazy flick",
+   "a": "a page flicked over",
+   "b": "a slow yawn over the book"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her weight on one hip and her ankles crossed, the gold hourglass cradled in the crook of her arm, lazily polishing one wine glass with a cloth, a sleepy smile",
+   "a": "the cloth turning slowly inside the wine glass",
+   "b": "the wine glass held up to the light, the cloth in her other hand, a slow yawn"
+  },
+  "why": "work redo (audit: idling): Tavern Barkeep: readies the glasses"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "elf-man/frost-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, reading the frost-rimed grimoire held open on one forearm",
+   "a": "a fingertip tracing a line of runes",
+   "b": "the page turned with a puff of frost"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet together, the frost-rimed grimoire tucked in his indigo belt, copying a record into one open ledger on his forearm with a quill, the ink frosting dry behind the nib",
+   "a": "the quill drawing a line in the ledger, frost trailing the nib, a cold stare",
+   "b": "the quill lifted off the ledger page, the frosted line checked, a cold small nod"
+  },
+  "why": "work redo (audit: reading only): Library Scribe: copies a record into the ledger"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "human-man/faith",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the mace hanging at his belt and the reliquary at his chest, reading one small scripture scroll held open at arm's length, the prayer beads swinging from his wrist",
+   "a": "lips moving, eyes on the scroll",
+   "b": "the scroll rolled shut, a solemn nod"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the mace at his rope belt and the gilt reliquary at his chest, polishing one small silver icon on show with a soft cloth, prayer beads at his wrist",
+   "a": "the cloth circling the silver icon, lips moving in prayer",
+   "b": "the cloth lowered, the silver icon held out to the right, gleaming, a solemn nod"
+  },
+  "why": "work redo (audit: devotional reading): Museum Curator: polishes a relic on show"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "human-man/lore",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "sitting cross-legged, the huge iron-bound tome open across his knees, turning a page and reading aloud",
+   "a": "a page lifted, the mouth shut shyly",
+   "b": "the page turned, the mouth open, reading aloud"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "sitting cross-legged, the huge iron-bound tome open across his knees, stitching one loose page back into its spine with a needle and thread, his big fingers careful, a shy half-smile",
+   "a": "the needle pushed through the tome's spine, the loose page held flat",
+   "b": "the thread drawn tight from the tome's spine, a shy pleased smile"
+  },
+  "why": "work redo (audit: reading only): Library Scribe: mends the company's record book"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "human-woman/unorthodox-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "sitting cross-legged on the ground, laying the fortune cards out in a spread on the ground before her knees, reading them",
+   "a": "turning one card face up",
+   "b": "tapping it, her eyes narrowing in thought"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart and her weight on one hip, the fortune cards tucked in her knotted shawl, writing a book's title onto one index card on her palm with a quill",
+   "a": "the quill writing the title on the index card, eyes half-hidden",
+   "b": "the quill lowered, the index card flicked up between two fingers like a fortune card, a knowing smile"
+  },
+  "why": "work redo (audit: divination, not any Lore job): Library Scribe: catalogues the books"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "orc-man/elemental-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, one open book floating before him at chest height, turning its pages with a little gust from one fingertip",
+   "a": "one finger raised, a page lifting",
+   "b": "the page turning over, eyes half-lidded"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, one rolled record scroll in his hand, melting a drop of wax onto its seam with a tiny flame on one fingertip, then sealing it with his thumb",
+   "a": "the fingertip flame dripping wax onto the scroll's seam",
+   "b": "the flame out, his thumb pressed into the wax on the scroll, a lazy half-smile"
+  },
+  "why": "work redo (audit: reading only): Library Scribe: seals a finished record"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "orc-man/holy",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the censer hanging from his belt, reading aloud from one heavy scripture open on his forearm",
+   "a": "a finger tracing a line",
+   "b": "turning the page, mid-sentence"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet together, the gold censer hanging from his belt and swinging light, pouring red wine from one bottle into one gold chalice held at chest height, a serene smile",
+   "a": "the bottle tipped, wine pouring into the chalice",
+   "b": "the bottle lowered, the full chalice offered out to the right, a teasing smile"
+  },
+  "why": "work redo (audit: devotional reading): Tavern Barkeep: pours and serves wine"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "wolfkin-man/lore",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the scroll case under his arm, the rolled map held up open in both paws, memorising it",
+   "a": "eyes on the map, lips moving",
+   "b": "eyes squeezed shut, reciting, one finger raised"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the leather scroll case held under one arm, rolling the map up tight in both paws and sliding it into the case to file it",
+   "a": "the map rolled tight in both paws, the scroll case under his arm, an earnest frown",
+   "b": "the map slid into the scroll case, a proud tired nod"
+  },
+  "why": "work redo (audit: study for himself): Library Scribe: files a map in its case"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "wolfkin-woman/frost-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with her feet together, reading one long scroll that hangs open to her knees, tracing the lines with the ice-crystal wand as a pointer",
+   "a": "the wand tip at the scroll's top line",
+   "b": "the wand drawn down the scroll, frost trailing along the line"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet together, one small glass-domed relic in one hand, writing its label in frost on the glass with the tip of the ice-crystal wand, an icy stare",
+   "a": "the wand tip writing frost letters on the glass dome",
+   "b": "the wand lowered, the glass dome turned to the right to show the label, a small icy smile"
+  },
+  "why": "work redo (audit: reading only): Museum Curator: labels a relic on show"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "wolfkin-woman/unorthodox-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with her feet together, one open book on her palm, the silver hand mirror held over it, reading the page backwards in its reflection",
+   "a": "tilting the mirror over the page",
+   "b": "a small nod, turning the page with her thumb"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet together, the silver hand mirror at her belt glowing teal, setting one cup of warm cider on a small round tray balanced on her palm, a quiet faraway look",
+   "a": "the cup set down on the tray",
+   "b": "the tray with its cup offered out to the right, a small shy smile"
+  },
+  "why": "work redo (audit: reading only): Tavern Barkeep: serves a drink"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "catkin-woman/unorthodox-spirit",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the iron lantern held up in one hand, reading names from one long scroll by its ghostly light",
+   "a": "reading, lips moving",
+   "b": "a soft nod as one light flickers"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet together, the iron lantern hanging from her wrist, inking one name into the company's long roll of the dead held on her forearm with a quill",
+   "a": "the quill writing a name on the roll, lips moving",
+   "b": "the quill lifted from the roll, one ghost light drifting free of the lantern, a faint smile"
+  },
+  "why": "work redo (audit: reading, though it may be a roll): Library Scribe: writes the dead into the company's roll"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "catkin-woman/lore",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the heavy tome open on her forearm, holding the candle close to an old page and blowing the dust off it",
+   "a": "the candle held close, peering",
+   "b": "a soft puff, dust drifting"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet together, the candle in its brass holder at her boots, the heavy tome held spine-up in one arm, inking a shelf mark onto its spine with her pen",
+   "a": "the pen at the tome's spine, her glasses pushed up",
+   "b": "the pen lifted, the tome turned to check the mark, a small flustered flush"
+  },
+  "why": "work redo (audit: archive care, or just reading): Library Scribe: marks a book for filing"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "dragonkin-man/lore",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, a map laid flat on the map case held level on his left forearm, walking the brass dividers across it",
+   "a": "the dividers set on the map",
+   "b": "the dividers walked one step, lips pursed"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the brass-bound map case held level on his forearm as a desk, inking a fair copy of a map onto a sheet there, the brass dividers in a pocket",
+   "a": "the pen drawing a coastline on the map sheet, lips pursed",
+   "b": "the pen lifted off the map sheet, one brow ridge raised at the line"
+  },
+  "why": "work redo (audit: navigation rather than records): Library Scribe: copies a map into the company's records"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "elf-man/lore",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the star chart under one arm, taking a star sighting with the brass astrolabe held at eye level",
+   "a": "the astrolabe raised to his eye",
+   "b": "the astrolabe lowered, a note marked on the chart"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the brass astrolabe at his belt and the star chart under one arm, writing a corrected label for a war relic on one small placard with a quill",
+   "a": "the quill striking out a line on the placard",
+   "b": "the quill lowered, the placard held out to the right, a wry smirk"
+  },
+  "why": "work redo (audit: study for himself): Museum Curator: labels a war relic (and corrects the bards)"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "orc-woman/lore",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the star chart held open in one hand, tracing lines between its stars with the crystal-tipped pointer, muttering",
+   "a": "the pointer on one star",
+   "b": "the pointer drawn to the next star, a smug nod"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her ankles crossed, the rolled star chart under her arm, stirring one tall glass of violet cordial with the crystal-tipped pointer like a wand, sparkles rising, a smug smirk",
+   "a": "the pointer swirling in the glass",
+   "b": "the pointer lifted out, the glass offered out to the right, a smug nod"
+  },
+  "why": "work redo (audit: study for herself): Tavern Barkeep: mixes and serves a drink"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "human-woman/elemental-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the four orbs circling her waist, copying a rune from one open scroll held in one hand, tracing it in the air with a glowing fingertip",
+   "a": "the fingertip tracing a glowing rune line at chest height",
+   "b": "the rune finished and glowing, a pleased squint"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, one old stone record tablet on her palm, re-inking its faded runes with a fine brush, the four small orbs circling her waist, squinting through her spectacles",
+   "a": "the brush tracing a faded rune on the tablet",
+   "b": "the brush lifted, the tablet held close to her spectacles, a pleased squint"
+  },
+  "why": "work redo (audit: study, no record kept): Library Scribe: restores a faded record"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "human-woman/faith",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the prayer book and holy-water sprinkler tucked under one arm, peering at one confiscated book through a small magnifying lens",
+   "a": "the lens held up to the book's cover",
+   "b": "the lens lowered, a severe frown, a small nod"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing straight with her feet together, the prayer book and holy-water sprinkler hanging at her sash, one confiscated book clamped against her hip, tying a paper record tag to its strap",
+   "a": "the tag's string looped round the confiscated book's strap, a severe stare",
+   "b": "the knot pulled tight on the book's strap, the tag hanging, a curt nod"
+  },
+  "why": "work redo (audit: inspection): Library Scribe: tags a confiscated book for the record"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "orc-woman/crossbow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the crossbow hanging from her hand by its stock, testing the wind with one wet finger and noting it in a small notebook",
+   "a": "one wet finger held up beside her face, eyes narrowed",
+   "b": "scribbling the reading into the notebook on her palm"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the crossbow slung on her back, one ledger open on her forearm, ruling a neat column with a quill drawn along one bolt as a straightedge",
+   "a": "the quill drawn along the bolt across the ledger page, eyes narrowed",
+   "b": "the bolt lifted off the ledger, the quill line checked, a small satisfied frown"
+  },
+  "why": "work redo (audit: notes for her own shooting): Library Scribe: rules up a ledger"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "wolfkin-man/bow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, reading a long contract scroll held open in both paws and circling a clause with a stick of charcoal, the longbow slung on his back",
+   "a": "the charcoal tracing down the lines, the clear eye narrowed",
+   "b": "a sharp circle drawn round one clause, a dry smirk"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the longbow slung on his back, one small cask hugged under his arm, filling one tankard from its tap, sniffing the ale suspiciously",
+   "a": "ale running from the cask's tap into the tankard",
+   "b": "the cask under his arm, the tankard sniffed at his muzzle, a dry half-smile"
+  },
+  "why": "work redo (audit: broker work (Negotiation)): Tavern Barkeep: draws ale"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "catkin-man/dual-wield",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "crouched on his heels, picking a small padlock held in one paw with two thin picks, both sai tucked in his belt",
+   "a": "the picks wiggling in the keyhole, one ear cocked to listen",
+   "b": "the shackle popped open, a sly grin"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart and one hip out, both sai tucked in his belt beside the lifted purse, shuffling one deck of cards in a cascade from paw to paw at chest height",
+   "a": "the deck of cards bridged and riffling between his paws",
+   "b": "the deck squared with a snap in one paw, a sly fanged grin"
+  },
+  "why": "work redo (audit: burglary, not a Courtier's work): Salon Courtier: shuffles the deck at the card table"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "catkin-man/roguery",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "crouched on his heels, slitting one stolen coin purse open with the dirk, coins tipping into his other paw",
+   "a": "the dirk's tip at the purse seam",
+   "b": "coins spilling into his paw, a smirk"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the ring of stolen keys at his belt, paring one apple into slices with the long steel dirk and offering one on the blade's tip, a cocky smirk",
+   "a": "the dirk paring a slice off the apple",
+   "b": "the dirk held out to the right with one apple slice on its tip"
+  },
+  "why": "work redo (audit: theft): Salon Courtier: serves fruit to the nobles with a flourish"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "catkin-woman/single-weapon",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, the katana sheathed at her hip, forging a signature onto one letter with a quill, copying it from a second letter held beside it",
+   "a": "eyes flicking between the two letters",
+   "b": "a flourish of the quill, a sly smile"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, the katana sheathed at her hip, one goblet of wine in each hand, toasting one side of the salon and then the other, a charming smile",
+   "a": "the goblet in her right hand lifted to the right, the left goblet at her waist",
+   "b": "the goblet in her left hand lifted across her body, the right goblet lowered, one eyebrow raised"
+  },
+  "why": "work redo (audit: forgery): Salon Courtier: toasts both sides of the salon"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "catkin-woman/roguery",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "kneeling on one knee, the stiletto at her belt, picking the lock of one small iron strongbox with two lockpicks, one cat ear turned close",
+   "a": "the picks turning in the lock",
+   "b": "the lid popping open, a lazy smile"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing slouched with her feet apart, the slim stiletto tucked through her belt, holding out one small silver dish of sugared plums and nibbling one herself, a sleepy sly smile",
+   "a": "the dish of sugared plums held out to the right",
+   "b": "the dish drawn in, one sugared plum popped in her mouth, eyes half-closed"
+  },
+  "why": "work redo (audit: burglary): Salon Courtier: offers sweets to the nobles"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "dragonkin-man/dark-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the lantern on the ground beside his boot, copying a signature onto the contract held against his forearm with a quill",
+   "a": "the quill poised over the line, eyes narrowed",
+   "b": "the quill flourishing the last stroke, a smug smile"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet together in a courteous bow, the black-glass lantern hanging from his belt cord beside the tucked soul contract, holding out one small open silver snuffbox on his palm",
+   "a": "the snuffbox flicked open on his palm with a claw tip, a warm smile",
+   "b": "bowed lower, the open snuffbox offered out to the right"
+  },
+  "why": "work redo (audit: forgery): Salon Courtier: offers snuff to the nobles"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "dragonkin-man/roguery",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the curved dagger at his hip, swapping the jeweled idol for one painted wooden fake in a quick sleight of hand",
+   "a": "the idol in one hand, the fake in the other",
+   "b": "swapped with a flick, a smirk"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the curved dagger at his hip and the jeweled idol tucked in a pouch strap, dealing playing cards from one deck in his claws with quick flicks to the right",
+   "a": "one card flicked off the deck to the right",
+   "b": "the next card flicked off the deck, a sly smirk"
+  },
+  "why": "work redo (audit: theft): Salon Courtier: deals cards at the salon table"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "dragonkin-woman/throwing",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing with one foot forward, slicing the strings of one coin purse with the edge of a chakram, the ring of chakrams at her hip",
+   "a": "the chakram edge on the purse strings",
+   "b": "the purse dropping into her palm, a sly grin"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her weight on her back foot, the ring of chakrams at her hip, holding one deck of cards fanned out to the right for a guest to pick from, a playful fanged grin",
+   "a": "the fanned deck of cards held out to the right",
+   "b": "one card flipped face up from the fanned deck, a wink"
+  },
+  "why": "work redo (audit: theft): Salon Courtier: a pick-a-card game for the nobles"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "dragonkin-woman/roguery",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, the stiletto at her belt, pressing one stolen key into one small wax tablet to copy it",
+   "a": "the key pressed into the wax",
+   "b": "lifted, the imprint checked, a sly grin"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, the stiletto at her belt beside the ring of lockpicks, spinning a tall tale for the salon with one hand sweeping out, the other on her hip",
+   "a": "one hand sweeping out mid-tale, eyes wide",
+   "b": "a hand on her heart, swearing it is true, a sly smirk"
+  },
+  "why": "work redo (audit: burglary prep): Salon Courtier: spins a tall tale for the salon"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "elf-man/lightning-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "kneeling on one knee, the staff laid beside him, cracking open one small iron lockbox at his knee with a spark from his fingertip",
+   "a": "the fingertip at the keyhole, sparks crackling",
+   "b": "the lid popping open, a crooked grin"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the iron-shod staff leaning upright against his shoulder, lighting one fat cigar with a violet spark from his fingertip, a crooked grin",
+   "a": "the fingertip spark crackling at the cigar's tip",
+   "b": "the spark out, the lit cigar offered out to the right, a crooked grin"
+  },
+  "why": "work redo (audit: burglary): Salon Courtier: lights cigars for the nobles"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "elf-man/roguery",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing with his feet together, the cane hooked over his forearm, polishing one stolen silver spoon with a silk handkerchief",
+   "a": "the spoon rubbed in the handkerchief",
+   "b": "held up, checking his reflection, a courteous smile"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with one foot forward in a deep court bow, the cane hooked over his forearm, one red rose offered out to the right in his gloved hand, a courteous smile",
+   "a": "upright, the rose lifted to his nose",
+   "b": "bowed low, the rose offered out to the right"
+  },
+  "why": "work redo (audit: theft): Salon Courtier: a court bow with a rose"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "elf-woman/crossbow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "crouched on her heels, the crossbow laid on the ground beside her, forging the watch roster on one sheet of paper on her knee with a quill",
+   "a": "the quill dipped, a sly look to the right",
+   "b": "signing with a flourish, a wicked grin"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, the crossbow slung on her back and the spyglass at her neck, one hand cupped beside her mouth, calling out juicy salon gossip to the right, a delighted leer",
+   "a": "the hand cupped at her lips, mid-gossip",
+   "b": "a hand slapped to her thigh, cackling, a wide leer"
+  },
+  "why": "work redo (audit: forgery): Salon Courtier: dishes the gossip to the nobles"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "elf-woman/roguery",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing light on her toes, the dagger in her thigh strap, practising a pickpocket's dip on her own belt pouch",
+   "a": "two fingers dipped into the pouch",
+   "b": "whisked out holding a coin, a smirk"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing light on her toes with her feet together, the dagger in her thigh strap, one black lace masquerade mask on a stick held before her eyes, a sly smirk below it",
+   "a": "the mask before her eyes, a sly smirk",
+   "b": "the mask lowered with a wink"
+  },
+  "why": "work redo (audit: practice, and theft): Salon Courtier: masquerade play for the nobles"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "human-man/blood-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "kneeling on one knee, the silver knife tucked in his belt, forging a signature on one small IOU note on his thigh with a quill",
+   "a": "the quill poised, the eyes narrowed",
+   "b": "a flourish of the quill, a wicked grin"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the silver knife tucked in his belt beside the silver chalice, flipping one gold coin from his thumb to call the salon's wager, a hungry smirk",
+   "a": "the coin flicked up from his thumb to chest height",
+   "b": "the coin slapped onto the back of his hand, a sly wink"
+  },
+  "why": "work redo (audit: forgery): Salon Courtier: calls a wager for the nobles"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "human-man/roguery",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the dagger sheathed at his hip, sorting through a small bundle of stolen letters",
+   "a": "flicking through the bundle",
+   "b": "one love letter pulled out and tucked into his belt to return, a soft smile"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with one foot forward, the dagger sheathed at his hip, reciting a love sonnet from memory to the right, one hand on his heart, the other sweeping out, a suave smile",
+   "a": "a hand on his heart, eyes closed",
+   "b": "the other hand sweeping out to the right, a soft smile"
+  },
+  "why": "work redo (audit: theft): Salon Courtier: recites a love sonnet for the salon"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "human-woman/bow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "crouched on her heels, the longbow slung on her back, picking one small padlock held in her hand with a thin pick, her ear tilted close",
+   "a": "the pick slid into the lock, listening",
+   "b": "the lock springing open, a wicked grin"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, the longbow slung on her back and the quiver at her hip, flinging a fistful of gold coins out to the right like wedding rice, laughing",
+   "a": "a fistful of gold coins cupped at her hip",
+   "b": "the coins flung out to the right, a cocky laugh"
+  },
+  "why": "work redo (audit: burglary): Salon Courtier: showers the salon with coin"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "human-woman/fae",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing barefoot with her feet apart, the will-o'-wisps circling her, picking one small iron padlock held in her palm with a thin silver pick",
+   "a": "the pick in the keyhole, her eyes sharp",
+   "b": "the shackle springing open, a sweet smile"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing barefoot on tiptoe with her feet together, the will-o'-wisps circling her waist, holding out one tiny gift box tied with a silver ribbon at chest height, a sweet smile",
+   "a": "the gift box held out to the right",
+   "b": "the gift box's lid lifted, a wisp of light spilling out, sharp eyes"
+  },
+  "why": "work redo (audit: burglary): Salon Courtier: presents a favor to the nobles"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "human-woman/roguery",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, the stiletto tucked in her sleeve, pressing the false signet ring into a red wax seal on the forged deed held on her forearm",
+   "a": "the ringed hand poised over the wax",
+   "b": "pressed down, a sly grin"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet crossed and her weight on one hip, the stiletto hidden in her sleeve, pouring tea from one porcelain pot into one cup on its saucer with a lady's flourish",
+   "a": "the pot tipped, tea arcing into the cup",
+   "b": "the pot lowered, the cup and saucer offered out to the right, a sly smile"
+  },
+  "why": "work redo (audit: forgery): Salon Courtier: pours tea for the nobles"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "orc-man/dual-wield",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, one small strongbox tucked under his arm, prying its lid with the edge of one hand axe, the other axe hooked on his belt",
+   "a": "the axe edge wedged under the lid",
+   "b": "the lid popped open, a cocky smirk"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with one foot forward in a flirty bow, both red-handled hand axes hooked on his belt, one goblet of wine on a small silver tray balanced on his palm, a cocky smirk",
+   "a": "upright, the tray with its goblet balanced at chest height",
+   "b": "bowed low, the tray with its goblet offered out to the right, a wink"
+  },
+  "why": "work redo (audit: burglary): Salon Courtier: serves wine to the nobles with a bow"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "orc-man/roguery",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "kneeling on one knee, the dagger in his belt and the dice in his pouch, wrapping one contraband bottle tight in oilcloth",
+   "a": "the oilcloth folded round the bottle",
+   "b": "the bundle tied off, a cheeky grin"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the hooked dagger in his belt and the dice in his pouch, pulling the cork from one dusty wine bottle with his gold-capped tusk, a cheeky grin",
+   "a": "the bottle's cork gripped in his tusk, tugging",
+   "b": "the cork in his fingers, the bottle presented on his forearm to the right like a sommelier"
+  },
+  "why": "work redo (audit: smuggling): Salon Courtier: uncorks and presents the wine"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "orc-woman/fire-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "crouched low on her heels, the ember orb floating beside her, lighting the short fuse of one small clay fire pot at her feet with a fingertip flame",
+   "a": "the fingertip flame touched to the fuse",
+   "b": "the fuse sparking, a finger to her smirking lips"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her weight on one hip and her ankles crossed, the ember orb floating under one brandy snifter held at chest height, warming it in its glow, a polite sultry smirk",
+   "a": "the snifter swirled over the ember orb",
+   "b": "the warm snifter lifted off the ember orb and offered out to the right, eyes half-lidded"
+  },
+  "why": "work redo (audit: sabotage): Salon Courtier: warms brandy for the nobles"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "orc-woman/roguery",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "kneeling on one knee, one stiletto dagger in her thigh strap, prying a gem out of one small gold box with the other stiletto dagger's tip",
+   "a": "the tip worked under the gem",
+   "b": "the gem popped out into her palm"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with one foot forward, both stiletto daggers in her thigh straps, sweeping her short cape out to the side with one hand in a theatrical bow, the other hand on her chest",
+   "a": "upright, the cape held out to the side",
+   "b": "bowed low, the cape swept round, eyes smiling over the tusk mask"
+  },
+  "why": "work redo (audit: theft): Salon Courtier: a theatrical bow for the salon"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "wolfkin-man/roguery",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "kneeling on one knee, picking one small padlock held in his paw with a thin pick, the dagger at his hip, the smoke pot on his belt",
+   "a": "the pick slid into the keyhole, one ear turned to listen",
+   "b": "the shackle popped open, a dry smirk"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the long dagger at his hip and the clay smoke pot on his belt, pouring red wine from one bottle into one glass with a tired flourish",
+   "a": "the bottle tipped with a flourish, wine pouring into the glass",
+   "b": "the bottle lowered, the full glass offered out to the right, a tired half-smile"
+  },
+  "why": "work redo (audit: burglary): Salon Courtier: pours wine for the nobles"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "wolfkin-woman/dual-wield",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "crouched on her heels, one short sword at her hip, slicing open one stolen coin purse with the other short sword, coins spilling",
+   "a": "the blade tip sliding along the purse seam",
+   "b": "coins tumbling into her open palm, a bored smirk"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "slouched with her feet apart, one short sword sheathed at her hip, sliding the other short sword up the neck of one bottle of sparkling wine to pop the cork, bored",
+   "a": "the short sword's blade resting on the bottle's neck, eyes half-lidded",
+   "b": "the short sword flicked up the bottle's neck, the cork popping off to the right, a bored smirk"
+  },
+  "why": "work redo (audit: theft): Salon Courtier: opens the wine with a sabre flourish"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "wolfkin-woman/roguery",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing with her weight on one hip, the stiletto in her boot strap, filing one key blank into shape with a small file",
+   "a": "the file drawn along the key",
+   "b": "the key held up to the light, a slow wink"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her weight on one hip, the stiletto in her boot strap, kissing two fingertips and blowing the kiss out to the right, a slow teasing wink",
+   "a": "two fingertips pressed to her lips",
+   "b": "the kiss blown out to the right, a slow wink"
+  },
+  "why": "work redo (audit: burglary prep): Salon Courtier: flirts with the salon"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "catkin-woman/unorthodox-melee",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing with her feet together, the sickle tucked in her obi and the chain looped at her hip, tipping one drop from a tiny vial into a wine cup",
+   "a": "the vial tipped over the cup",
+   "b": "the vial hidden in her sleeve, an innocent smile"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet together in a slow bow, the sickle tucked in her obi and the chain looped at her hip, one painted silk fan opened before her lips, a sultry smile over it",
+   "a": "the fan snapped open before her lips",
+   "b": "bowed lower, eyes smiling over the fan's edge"
+  },
+  "why": "work redo (audit: court intrigue, not entertaining): Salon Courtier: a fan-and-bow for the nobles"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "dragonkin-woman/dark-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, the skull-clasped tome under her arm, tipping one small vial of poison into one goblet held in her other hand",
+   "a": "the vial tipped, a green drop falling",
+   "b": "the goblet swirled, a cruel smile"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her weight back on one heel, chin raised, the skull-clasped tome under her arm, one hand held out to the right palm down for a suitor's kiss, a cruel smile",
+   "a": "the hand held out to the right, palm down",
+   "b": "the hand drawn back with a laugh, a cruel smile"
+  },
+  "why": "work redo (audit: court intrigue, not entertaining): Salon Courtier: holds court for her suitors"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "elf-man/firearm",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, both pistols tucked in his sash, practising a cheat: palming one playing card up his billowing sleeve",
+   "a": "the card held up between two fingers",
+   "b": "the hand turned, the card vanished, a smug grin"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, one flintlock pistol tucked in his sash, spinning the other pistol round his trigger finger at chest height as a parlour trick, a cocky grin",
+   "a": "the pistol spinning round his finger",
+   "b": "the pistol caught by the grip and pointed down, a cocky bow"
+  },
+  "why": "work redo (audit: practice, alone): Salon Courtier: a pistol-spinning parlour trick for the salon"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "orc-man/crossbow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the arbalest leaning upright against his leg, practising a card palm with one playing card at chest height",
+   "a": "the card held up between two fingers",
+   "b": "the card vanished into his fist, a smug grin"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the huge arbalest leaning upright against his leg, downing one foaming tankard in one go for the salon's drinking game, the other fist on his hip",
+   "a": "the tankard tipped up to his tusks, chugging, eyes squeezed shut",
+   "b": "the empty tankard turned upside down at chest height, foam on his tusks, a brash grin"
+  },
+  "why": "work redo (audit: practice, alone): Salon Courtier: puts on a drinking-game show for the nobles"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "elf-woman/holy",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "sitting on her heels, the lily staff leaning upright against her shoulder, filing one edge of a die with a tiny file, a sly smile",
+   "a": "the file scraping the die",
+   "b": "blowing the dust off, peeking at it with one eye"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet together, the lily staff in the crook of her arm, shaking the leather dice cup at chest height for the salon's dice game, a serene smile",
+   "a": "the dice cup rattled beside her ear",
+   "b": "the dice cup tipped out to the right, a sly glint"
+  },
+  "why": "work redo (audit: prepares a cheat, entertains no one): Salon Courtier: hosts the dice table"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "wolfkin-woman/draconic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "crouched on her heels, the dragon tooth at her chest, test-rolling her two loaded bone dice onto the ground before her boots",
+   "a": "the dice tossed from her hand",
+   "b": "both dice showing sixes, a sly fanged grin"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, the dragon tooth glowing at her chest, blowing one ember-lit smoke ring out to the right for the guests, one hand on her hip, a fanged grin",
+   "a": "a deep breath, the dragon tooth glowing at her chest",
+   "b": "one glowing smoke ring drifting out to the right, the dragon tooth dimming, a reckless grin"
+  },
+  "why": "work redo (audit: testing a cheat, alone): Salon Courtier: a smoke-ring trick for the nobles"
+ },
+ {
+  "src": "g1-out.json",
+  "id": "elf-man/dark-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, the orb floating at his hip, pressing a silver signet into hot black wax on one folded letter held on his palm",
+   "a": "the signet poised over the wax",
+   "b": "the seal pressed down, a small gentle smile"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet together in a small courteous bow, the black-iron orb floating at his hip, holding out one gilt-edged invitation card between two gloved fingers, a gentle smile",
+   "a": "the invitation drawn from his coat",
+   "b": "bowed, the invitation held out to the right, eyes slightly narrowed"
+  },
+  "why": "work redo (audit: correspondence, not entertaining): Salon Courtier: hands out the salon's invitations"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "catkin-man/unorthodox-ranged",
+  "path": "poses.work",
+  "before": {
+   "trade": "Alchemy",
+   "pose": "sitting on his heels, dipping darts one by one into a small clay pot of purple poison, the blowpipe laid on the ground beside him",
+   "a": "a dart dipped into the pot",
+   "b": "the dart lifted and inspected, a purple drop on its tip"
+  },
+  "new": {
+   "trade": "Alchemy",
+   "pose": "sitting on his heels, the blowpipe leaning upright against his shoulder, grinding purple jungle leaves into a salve in one small stone mortar on his knee with a pestle, a cold smirk",
+   "a": "the pestle pressed down into the mortar",
+   "b": "the pestle ground round, a purple smear on its tip"
+  },
+  "why": "work redo (audit: prepares his own blowpipe ammo, nothing the lab makes): grinding a salve with pestle and mortar"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "catkin-woman/firearm",
+  "path": "poses.work",
+  "before": {
+   "trade": "Alchemy",
+   "pose": "standing with her feet apart, the hand cannon leaning upright against her leg, rolling one paper powder cartridge between her palms",
+   "a": "the cartridge rolled between her palms",
+   "b": "its end twisted shut with her teeth, a grin"
+  },
+  "new": {
+   "trade": "Alchemy",
+   "pose": "standing with her feet planted wide, the brass hand cannon leaning upright against her leg, cranking the screw of one small oil press at waist height, golden oil dribbling from its spout",
+   "a": "the screw handle cranked round with a grunt",
+   "b": "golden oil dribbling from the spout, a loud laugh"
+  },
+  "why": "work redo (audit: ammo for her own hand cannon): pressing oil in a small oil press"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "dragonkin-man/unorthodox-ranged",
+  "path": "poses.work",
+  "before": {
+   "trade": "Alchemy",
+   "pose": "kneeling on one knee, packing black powder into a rocket's bamboo tube with a short tamping rod, the launcher lying beside him",
+   "a": "the rod lifted out of the tube",
+   "b": "the rod pushed down, a puff of black powder"
+  },
+  "new": {
+   "trade": "Alchemy",
+   "pose": "kneeling on one knee, the launcher slung across his back by its strap, swirling one round flask of fizzing red potion over a small brass burner at his knee, grinning",
+   "a": "the flask swirled over the blue flame",
+   "b": "the flask held up at chest height, red sparks fizzing inside, a delighted laugh"
+  },
+  "why": "work redo (audit: loads his own weapon): heating a potion flask over a burner"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "catkin-man/bow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "standing with one hip out, the longbow upright beside him, writing one ribbon note on a slip of paper against his forearm with a stub of charcoal",
+   "a": "writing, a hungry grin",
+   "b": "rolling the note round an arrow shaft, a wink"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with one hip out, the longbow upright in one paw at his side, plucking its string like a harp in a bouncy tune and whistling along, a lopsided grin",
+   "a": "a claw plucking the bowstring, lips pursed in a whistle",
+   "b": "the head bobbed to the beat, a wink"
+  },
+  "why": "work redo (audit: not a performance; his own kit): plays a whistled tune on his bowstring for the room"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "catkin-woman/throwing",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "standing with her feet apart, the knives in the bandolier across her chest, painting a red bullseye on one small round wooden target propped on her hip",
+   "a": "the brush at the target's outer ring",
+   "b": "the brush swirled into the center, a vain smile"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "rising on the toes of one boot in a dancer's spin, three throwing knives fanned in one hand at shoulder height, the other knives in the bandolier across her chest, a vain smile",
+   "a": "mid-spin on her toes, the knives fanned out wide",
+   "b": "landing in a dancer's pose, the knives flashed at her hip, a vain smile"
+  },
+  "why": "work redo (audit: weapon practice gear, not entertaining): dances a knife dance for the room"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "human-man/single-weapon",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "sitting cross-legged on the ground, the rapier sheathed at his hip, sketching his own profile in one small sketchbook on his knee with a charcoal stick",
+   "a": "the charcoal raised, admiring the page",
+   "b": "the charcoal stroking the page, a pleased smirk"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with his feet apart and his weight on one hip, twirling the rapier in a flashy figure-eight at his side for the crowd, the free hand flourished, a flirty smile",
+   "a": "the rapier spun low at his hip in a silver blur",
+   "b": "caught by the hilt and swept up into a salute at his chin, a wink"
+  },
+  "why": "work redo (audit: vanity hobby): a flashy rapier-twirling show"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "human-man/unorthodox-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "sitting cross-legged, tattooing a small new mark onto his own forearm with one needle, the fresh ink glistening",
+   "a": "the needle pricking the skin",
+   "b": "wiping the ink with his thumb, admiring it"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with his feet apart, one tattooed forearm held out at chest height, making one ink serpent peel off his skin and dance in loops for the crowd, a cocky grin",
+   "a": "the ink serpent coiling up off his wrist",
+   "b": "the serpent looped round and bowing its head, a wink"
+  },
+  "why": "work redo (audit: done for himself, not a performance): an ink-serpent trick for the crowd"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "human-woman/throwing",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "kneeling on one knee, the axe bandolier at her hips, painting a little star on one throwing axe's blade with a fine brush",
+   "a": "the brush touching the blade",
+   "b": "the axe held up to admire, a proud grin"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with her weight on one hip and her feet apart, juggling three throwing axes in an arc at chest height, the axe bandolier at her hips, calling the next catch with a grin",
+   "a": "one axe flipped up to head height, mouth open calling it",
+   "b": "the axe caught by its haft, a proud grin"
+  },
+  "why": "work redo (audit: decorates her own weapon): juggles axes for the room"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "orc-man/artistry",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "standing with his feet apart, the carved lute held at his side by its neck, rehearsing a dramatic bow, his free arm swept out low",
+   "a": "bowing deep from the waist, the arm swept",
+   "b": "upright again, a vain smirk"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with his ankles crossed and his hip cocked, strumming the carved lute against his chest and singing a ballad about himself, head tipped back, eyes closed",
+   "a": "the strum swept down, mouth wide on a high note",
+   "b": "a flick of the hair between verses, a vain smirk"
+  },
+  "why": "work redo (audit: posing, no performance): plays the lute and sings"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "wolfkin-man/throwing",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "standing with his feet apart, the throwing axes on his belt, rehearsing a showman's bow for his entrance",
+   "a": "one arm swept out wide at shoulder height",
+   "b": "the hand flourished to his chest, a smug grin"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with his feet apart, the other throwing axes on his belt, balancing one throwing axe upright by its haft on a fingertip at chest height, his free paw flourished out, a smug grin",
+   "a": "the axe wobbling on his fingertip, eyes on it",
+   "b": "flicked up and caught by the haft, a smug bow of the head"
+  },
+  "why": "work redo (audit: posing, no performance): an axe-balancing trick"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "catkin-man/weapon-and-shield",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "sitting on his heels, the kite shield laid face-down across his knees, mending its leather arm strap with an awl and waxed thread, the broadsword laid beside him",
+   "a": "the awl pushed through the strap",
+   "b": "the waxed thread pulled tight"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee with his other boot pinning a plank, sawing its end with a handsaw, the kite shield slung on his back, the broadsword sheathed at his hip, unblinking",
+   "a": "the saw pushed through the plank",
+   "b": "the saw drawn back, a puff of sawdust"
+  },
+  "why": "work redo (audit: repairs his own kit): saws a plank"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "dragonkin-man/firearm",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee, pouring molten lead from a small ladle into a bullet mould, both pistols in his bandolier, the hand cannon on his back",
+   "a": "the ladle tipped, a glowing stream",
+   "b": "the mould snapped open, a shiny lead ball dropping out"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee beside one small three-legged stool, knocking its leg home with a wooden mallet, both pistols in his bandolier, the hand cannon on his back",
+   "a": "the mallet raised to shoulder height",
+   "b": "the mallet struck, the leg driven home, an eager grin"
+  },
+  "why": "work redo (audit: his own ammo, and closer to smithing): hammers a stool joint"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "dragonkin-woman/bow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "standing with her feet apart, the gilded recurve bow leaning upright beside her, tying one small gold charm onto an arrow shaft",
+   "a": "the charm held up dangling",
+   "b": "the knot pulled tight, a wink"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her feet apart, the gilded recurve bow slung on her back, carving one wooden spoon at chest height with a small knife, chatting away, tail swaying",
+   "a": "the knife drawn along the spoon's bowl",
+   "b": "a curl of wood flicked off, the spoon held up, a wink"
+  },
+  "why": "work redo (audit: decorates her own weapon): carves a wooden spoon"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "elf-man/bow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "standing with his feet apart, restringing the tall longbow: its lower tip braced against his boot, bending the upper limb down with one hand",
+   "a": "the limb bent, the string loop sliding up",
+   "b": "the string seated, plucked once with a soft twang"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee, the longbow slung on his back, pushing a wooden hand plane along one short plank laid across his other knee, a quiet, steady look",
+   "a": "the plane at the near end of the plank",
+   "b": "pushed to the far end, one long curl of shaving"
+  },
+  "why": "work redo (audit: weapon upkeep): planes a plank"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "elf-woman/throwing",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "sitting on her heels, the other chakrams on her belt, gluing tiny glass gems onto the rim of one chakram held in her lap with a fine stick",
+   "a": "pressing one gem onto the rim",
+   "b": "holding the chakram up to check the sparkle, delighted"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "sitting on her heels, the chakrams on her belt, rubbing oil into one carved wooden bowl in her lap with a cloth until it gleams, chattering",
+   "a": "the cloth swirled round inside the bowl",
+   "b": "the bowl held up to the light, gleaming, a delighted squeal"
+  },
+  "why": "work redo (audit: decorates her own weapon): oils a finished wooden bowl"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "human-man/crossbow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "standing with his feet apart, the arbalest standing upright beside him, greasing its windlass crank with a rag",
+   "a": "the rag wound round the crank",
+   "b": "the crank turned once to test it, a curt nod"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with his feet planted apart, the arbalest standing upright beside him, splicing two ends of one thick rope with a wooden fid at chest height, a level stare",
+   "a": "the fid pushed between the strands",
+   "b": "the strand tucked and pulled tight, a curt nod"
+  },
+  "why": "work redo (audit: weapon upkeep): splices rope"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "orc-woman/single-weapon",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee, the scimitar laid on the ground beside her, stitching a new leather scabbard across her thigh with an awl and waxed thread",
+   "a": "the awl pushed through the leather",
+   "b": "the thread pulled taut, one eyebrow raised"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing side-on with her feet apart, one stool leg held upright in her free hand, shaving it to shape with quick precise strokes of the scimitar's edge, deadpan",
+   "a": "the scimitar edge at the top of the leg",
+   "b": "one stroke down, a curl of wood falling, one eyebrow raised"
+  },
+  "why": "work redo (audit: her own kit, and leatherwork): shaves a stool leg with her scimitar"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "wolfkin-man/unorthodox-spirit",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "standing with his feet apart, the mask staff leaning upright against his shoulder, tying one newly carved little mask onto it with a leather thong",
+   "a": "the thong looped round the staff",
+   "b": "the knot pulled tight, the new mask seeming to wink"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "sitting cross-legged, the mask staff leaning upright against his shoulder, scooping out one wooden bowl in his lap with a curved gouge, humming, an easy crooked grin",
+   "a": "the gouge pushed into the bowl",
+   "b": "a curl of wood lifted out, a wink"
+  },
+  "why": "work redo (audit: his own kit): gouges out a wooden bowl"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "wolfkin-woman/crossbow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "standing with one boot in the arbalest's stirrup to hold it upright, rubbing its steel bowstring with a block of wax",
+   "a": "the wax block at the top of the string",
+   "b": "drawn down the string, grumbling"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her feet apart, the arbalest leaning upright against her shoulder, braiding three hemp strands into one rope at chest height, the finished length coiled at her boots, grumbling",
+   "a": "one strand crossed over the others",
+   "b": "the braid yanked tight, a gruff scowl"
+  },
+  "why": "work redo (audit: weapon upkeep): braids rope"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "orc-woman/crafting",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "squatting deep on her heels, the wooden brace drill in her tool belt, taking apart one small clock at her feet with her fingers",
+   "a": "pulling one gear out, eyes wide",
+   "b": "tossing it over her shoulder, an excited grin"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "squatting deep on her heels, boring a hole into one small wooden board at her feet with the wooden brace drill, cranking fast, an excited grin",
+   "a": "the drill cranked round, wood curls spiralling up",
+   "b": "the bit punched through, eyes wide with delight"
+  },
+  "why": "work redo (audit: a gag that wrecks things, makes nothing): drills a wooden board"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "dragonkin-woman/unorthodox-ranged",
+  "path": "poses.work",
+  "before": {
+   "trade": "Alchemy",
+   "pose": "standing with her feet apart, the bamboo tube leaning upright beside her, twisting a long fuse into one paper rocket held up at chest height",
+   "a": "the fuse twisted in",
+   "b": "the rocket held up and admired, a delighted grin"
+  },
+  "new": {
+   "trade": "Alchemy",
+   "pose": "standing with her feet apart, the bamboo tube slung on her back, pouring glowing orange potion from one small copper pot into a glass vial held at chest height, bubbly",
+   "a": "the pot tipped, a thin orange stream into the vial",
+   "b": "the full vial corked and shaken, sparkles swirling inside, a delighted grin"
+  },
+  "why": "work redo (audit: fireworks or munitions, not lab output): bottling a potion into a vial"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "wolfkin-man/firearm",
+  "path": "poses.work",
+  "before": {
+   "trade": "Alchemy",
+   "pose": "kneeling on one knee, pouring black powder from a horn into one open grenado shell held in his other paw, the musket leaning upright beside him",
+   "a": "the powder horn tipped over the shell",
+   "b": "a thumb pressing the fuse into the filled shell, a grin"
+  },
+  "new": {
+   "trade": "Alchemy",
+   "pose": "kneeling on one knee, the musket leaning upright against his shoulder, the grenadoes on his bandolier, stirring a small iron pot of bubbling soap at his knee with a wooden paddle, pipe in his fangs",
+   "a": "the paddle pushed round the pot",
+   "b": "the paddle lifted dripping soap, a puff from his pipe, a grin"
+  },
+  "why": "work redo (audit: munitions, not lab output): boiling soap in a small pot"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "human-man/alchemy",
+  "path": "poses.work",
+  "before": {
+   "trade": "Alchemy",
+   "pose": "standing with his feet apart, the smoking brass flask in one hand, testing a new brew on himself by gulping it from one glowing green flask",
+   "a": "the flask tipped up, gulping",
+   "b": "purple smoke puffing from his ears, a thumbs-up"
+  },
+  "new": {
+   "trade": "Alchemy",
+   "pose": "standing with his feet apart, the smoking brass flask held up at chest height, dripping its brew drop by drop into one glowing green flask in his other hand, peering close, gleeful",
+   "a": "one purple drop falling into the green flask",
+   "b": "the green flask swirled, a puff of purple smoke, a gleeful grin"
+  },
+  "why": "work redo (audit: testing as a gag): mixing a potion drop by drop"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "elf-man/throwing",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "standing with his feet apart, practising a show trick: flipping one throwing star across the back of his hand and catching it",
+   "a": "the star balanced on the back of his hand",
+   "b": "the star flipped and caught between two fingers, a flourish"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with his feet apart, the star belt at his hip, doing a sleight-of-hand trick for the room: one throwing star shown flat on his open palm, then plucked from behind his ear",
+   "a": "the throwing star shown on his open palm",
+   "b": "the palm empty, the star plucked from behind his ear, a cocky grin"
+  },
+  "why": "work redo (audit: a show trick, but practice for himself): a sleight-of-hand trick with a throwing star"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "wolfkin-woman/bow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "standing with her feet apart, the shortbow slung on her back, sketching on a small board held in the crook of one arm with a charcoal stick",
+   "a": "glancing up to the right, the charcoal poised",
+   "b": "head down, sketching fast, a tiny blush"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing side-on with her boots together, the shortbow slung on her back, playing one wooden flute held level at her lips, eyes half closed, deadpan",
+   "a": "fingers lifted on the flute, deadpan",
+   "b": "a long low note, her tail swaying, a tiny blush"
+  },
+  "why": "work redo (audit: visual art, not entertaining anyone): plays the flute"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "dragonkin-woman/frost-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "standing with her feet together, carving one small ice swan held on her palm with a frosted fingertip, the frost-crystal orb hovering beside her",
+   "a": "the fingertip tracing a wing",
+   "b": "the swan turned on her palm, a satisfied look"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with her heels together, chin raised, the frost-crystal orb spinning on her upturned palm, swirling out glittering snowflakes that form a tiny waltzing pair at chest height for the crowd",
+   "a": "the orb spinning on her palm, snowflakes swirling up",
+   "b": "the snowflakes waltzing in a ring before her, an aloof smile"
+  },
+  "why": "work redo (audit: visual art, not entertaining anyone): a snowflake conjuring show"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "dragonkin-woman/draconic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "standing with her feet apart, the bell staff leaning upright beside her, brushing gold paint onto one small carved dragon figurine held on her palm",
+   "a": "the brush on the figurine's wing",
+   "b": "the figurine turned to the light, a proud smile"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with her feet together, the dragon-headed bell staff held upright at her side, shaking it so its bells ring in time as she sings a hymn, eyes closed",
+   "a": "the staff lifted a hand's width, its bells chiming",
+   "b": "the staff tapped down by her sandal, a long held note, a serene smile"
+  },
+  "why": "work redo (audit: visual art, not entertaining anyone): sings a hymn to her ringing bell staff"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "dragonkin-woman/artistry",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "standing with her feet apart, the palette on her thumb, dabbing paint with the long brush onto one small canvas propped on her forearm",
+   "a": "the brush dipping into the palette",
+   "b": "the brush dabbing the canvas, a cruel smile"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "strutting on her bare toes, the palette on her thumb, the long brush held under her nose like a moustache, mimicking a pompous rival for laughs, chest puffed out",
+   "a": "puffed up mid-strut, the brush moustache twitching",
+   "b": "the brush dropped from her nose, a spiteful cackle"
+  },
+  "why": "work redo (audit: visual art, not entertaining anyone): a comic impression of a pompous rival"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "elf-man/single-weapon",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "standing with his feet apart, the rapier leaning upright beside him, painting a miniature on one small oval panel held in one hand, a fine brush in the other",
+   "a": "the brush raised, studying the panel",
+   "b": "a tiny brushstroke, a pleased hum"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "a slow soft-shoe dance on the toes of his polished boots, the rapier held point-down in one hand like a cane, the free hand tucked behind his back, humming",
+   "a": "one boot heel tapped out, the rapier point tapped beside it",
+   "b": "a slow turn round the rapier, a relaxed half-smile"
+  },
+  "why": "work redo (audit: visual art, not entertaining anyone): a soft-shoe cane dance with his rapier"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "elf-woman/unorthodox-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "kneeling on her heels before one small scroll unrolled at her knees, painting a single stroke on it with the long brush",
+   "a": "the brush lifted, poised over the scroll",
+   "b": "the stroke swept across the scroll, a calm breath"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "a slow ribbon dance on her wooden sandals, sweeping the long brush through the air so one ribbon of glowing ink loops round her body, a serene look",
+   "a": "stepping onto one sandal, the brush swept low, the ink ribbon curling round her waist",
+   "b": "turned on her toes, the brush at her shoulder, the ribbon spiralling up to her head"
+  },
+  "why": "work redo (audit: visual art, not entertaining anyone): a ribbon dance with a glowing ink ribbon"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "orc-man/firearm",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "sitting cross-legged, the blunderbuss laid beside him, carving a scrimshaw ship into one whale tooth with a small knife",
+   "a": "the knife tip scratching a line",
+   "b": "blowing the dust off, admiring it"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with his bare feet apart, the blunderbuss leaning upright against his leg, stamping out a sea shanty and pounding one fist on his chest in time, singing loud",
+   "a": "one bare foot stamped, mouth wide on the chorus",
+   "b": "the other foot stamped, a roguish wink"
+  },
+  "why": "work redo (audit: visual art, not entertaining anyone): sings a stamping sea shanty"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "orc-woman/artistry",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "kneeling on one knee beside the half-carved marble bust at her knee, setting the chisel to its cheek and striking it with the mallet",
+   "a": "the mallet raised to shoulder height",
+   "b": "the mallet struck, marble chips flying"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with her sandals apart, clinking the mallet on the chisel in a steady beat at chest height and belting out a gruff work song, one sandal stamping",
+   "a": "the mallet clinked on the chisel, mouth open on a verse",
+   "b": "a sandal stamped on the low note, a gruff scowl"
+  },
+  "why": "work redo (audit: visual art, not entertaining anyone): sings a work song, beating time with mallet on chisel"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "wolfkin-man/unorthodox-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "sitting cross-legged with the war drum in his lap, painting a red sun on its skin with a small brush, brows knit in focus",
+   "a": "the brush at the sun's center",
+   "b": "a ray swept out, a happy hum"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "bouncing on the balls of his feet, the big war drum at his hip, beating it with both paws in a booming rhythm, faint rings of force rolling out, a huge grin",
+   "a": "both paws lifted to chest height",
+   "b": "both paws slammed on the drumskin, a booming ring"
+  },
+  "why": "work redo (audit: decorating, not playing): drums for the room"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "catkin-woman/artistry",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "sitting on her heels, the fiddle in her lap, rubbing one small cake of rosin up and down the bow",
+   "a": "the rosin drawn up the bow",
+   "b": "drawn down to the frog, a cheeky grin"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "slouched back on one heel, the other boot tapping, the fiddle tucked under her chin, sawing the bow across it in a fast jig, tail swishing, a cheeky grin",
+   "a": "the bow drawn up across the strings",
+   "b": "the bow swept down, the boot tapped, a wink"
+  },
+  "why": "work redo (audit: prep, no music): plays a fiddle jig"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "elf-man/artistry",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "standing with his feet apart, the gilded lute held at his chest, tuning it with one hand turning a peg, his ear bent to the strings",
+   "a": "turning a peg",
+   "b": "plucking one string, listening"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "kneeling on one knee, the gilded lute held at his chest, strumming it and crooning a love ballad to the room, eyes half-lidded, a lazy charming smile",
+   "a": "the strum swept down, crooning",
+   "b": "a soft pluck, eyes half-lidded, a shameless smile"
+  },
+  "why": "work redo (audit: prep, not a performance): serenades on the lute"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "catkin-woman/unorthodox-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "standing with her feet apart, the silver music box open on her palm, tuning its little steel comb with a tiny brass hammer, one cat ear turned to it",
+   "a": "the tiny hammer tapping one tooth",
+   "b": "listening, eyes closed, a knowing smile"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "swaying from foot to foot, the silver music box open on her left palm at chest height, winding its key so glowing notes spin out round her in a ring for the room",
+   "a": "two fingers winding the key, a knowing smile",
+   "b": "the glowing notes spinning round her in a ring, eyes half closed"
+  },
+  "why": "work redo (audit: prep, not a performance): a glowing music-box light show"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "elf-woman/fire-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Cooking",
+   "pose": "crouched on her heels, lighting one small stack of campfire logs at her feet with the wand's flaming tip",
+   "a": "the wand tip touched to the logs",
+   "b": "the flames catching, a proud grin"
+  },
+  "new": {
+   "trade": "Cooking",
+   "pose": "standing with her weight on one hip, toasting one round loaf on a long fork over the flame from the wand in her other hand, chin tilted up grandly",
+   "a": "the loaf turned over the wand's flame",
+   "b": "the loaf held up golden and steaming, a grandiose smile"
+  },
+  "why": "work redo (audit: no food in it): toasts bread over her wand's flame"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "catkin-woman/two-handed-heavy",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee, the war hammer laid on the ground beside her, tapping rivets into one small steel bracer resting on her knee with a little tack hammer",
+   "a": "the tack hammer raised to her chin",
+   "b": "the tack hammer tapped down, a tiny spark"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her feet planted wide, the war hammer gripped short by the haft at waist height, tapping an iron hoop down onto one small wooden keg at her feet, grinning",
+   "a": "the pink hammer head lifted to her knee",
+   "b": "tapped down on the hoop, a ringing clank, a flashy grin"
+  },
+  "why": "work redo (audit: armour work (Smithing)): hoops a small keg with her war hammer"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "dragonkin-woman/crossbow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee, the ornate crossbow laid on the ground beside her, filing the point of a new bolt head held up in one hand with a small file",
+   "a": "the file drawn along the bolt head",
+   "b": "the bolt held up to her eye, checking the point"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her feet apart, the ornate crossbow slung on her back, sanding one wooden cutting board held against her hip with a block of sandstone, lips pursed",
+   "a": "the sandstone pushed across the board",
+   "b": "a fingertip run along the edge, checking it, a small satisfied smile"
+  },
+  "why": "work redo (audit: her own ammo): sands a cutting board"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "dragonkin-woman/unorthodox-spirit",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee, a blank paper talisman laid on her other knee, brushing a sigil onto it in red ink, a finished talisman held between her teeth",
+   "a": "the brush pressed to the talisman",
+   "b": "the brush lifted, the sigil glowing"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her feet apart, the paper talismans tucked in her red cord belt, whittling one wooden peg with a small knife at chest height, brows knit in focus",
+   "a": "the knife shaving down the peg",
+   "b": "the peg turned and checked, a flustered little smile"
+  },
+  "why": "work redo (audit: spellwork, not carpentry): whittles a wooden peg"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "dragonkin-woman/crafting",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "sitting on her heels, the brass mallet beside her, oiling the hand drill's gears from one small oil can, growling at it",
+   "a": "the oil can squeezed into the gears",
+   "b": "the crank spun, a satisfied grunt"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her boots apart, the hand drill in her apron pocket, a froe set into one short log at her feet, striking it with the brass mallet to rive off a plank, scowling",
+   "a": "the brass mallet raised to her chest over the froe",
+   "b": "struck, one plank splitting off the log, a grudging grunt"
+  },
+  "why": "work redo (audit: tool upkeep, makes nothing): rives a plank with froe and mallet"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "elf-man/crossbow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "sitting on his heels, the crossbow laid on the ground beside him, carving one bolt shaft with a small knife",
+   "a": "the knife at the top of the shaft",
+   "b": "the knife drawn down, a curl of wood falling"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee, the crossbow slung on his back, nailing the lid onto one small wooden crate with a claw hammer, a spare nail between his lips, a bored squint",
+   "a": "the hammer lifted to chin height",
+   "b": "tapped down, the nail driven flush"
+  },
+  "why": "work redo (audit: woodwork, but his own ammo): nails a crate shut"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "human-woman/crossbow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee, the crossbow on the ground beside her, fletching a crossbow bolt, winding thread around its feathers",
+   "a": "the bolt held up, the thread pulled taut",
+   "b": "the thread wound tight, the bolt lowered for a look"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "sitting on the ground with her legs folded under her, the crossbow standing upright beside her, carving one small wooden bird with a knife, a faint blush",
+   "a": "the knife shaving a wing",
+   "b": "the bird held up and blown clean, a shy smile"
+  },
+  "why": "work redo (audit: her own ammo): carves a wooden toy bird"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "orc-man/bow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "sitting cross-legged, the longbow laid on the ground beside him, fletching one arrow, pressing a grey feather onto its shaft",
+   "a": "the feather pressed onto the glued shaft",
+   "b": "blowing on the glue, squinting along the arrow"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing side-on with his feet apart, the longbow slung on his back, one short wooden handle braced against his hip, shaving it smooth with a spokeshave, a broody squint",
+   "a": "the spokeshave at the top of the handle",
+   "b": "drawn down, a thin curl falling, a sardonic snort"
+  },
+  "why": "work redo (audit: his own ammo): shapes a tool handle with a spokeshave"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "orc-man/unorthodox-melee",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "standing with his bare feet apart, the oar propped upright before him, shaving its blade smooth with a drawknife held in both hands",
+   "a": "the drawknife at the top of the blade",
+   "b": "drawn down, one curl of wood falling"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with his bare feet apart, the oar leaning upright against his shoulder, hollowing out one wooden cup held at his chest with a hooked knife, a dry scowl",
+   "a": "the hooked knife dug into the cup",
+   "b": "twisted out, a curl of wood dropping"
+  },
+  "why": "work redo (audit: woodwork, but on his own weapon): hollows a wooden cup"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "orc-man/crafting",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "sitting on the ground with his knees apart, one worn leather boot held sole-up on his knee, tapping new nails into its sole with the mallet, the chisel beside him",
+   "a": "the mallet raised to his shoulder",
+   "b": "tapped, a nail driven home, a warm smile"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee, one short wooden beam across his other knee, cutting a joint into it with the mallet and chisel, a gentle smile",
+   "a": "the mallet raised to shoulder height",
+   "b": "struck on the chisel, a chip of wood flying, a warm smile"
+  },
+  "why": "work redo (audit: cobbling (boots are Tailoring)): cuts a joint with mallet and chisel"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "dragonkin-man/elemental-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Mining",
+   "pose": "kneeling on one knee, holding a lump of ore over the fire orb so molten gold drips from it into a small clay cup, the other three orbs circling him",
+   "a": "the ore held over the fire orb, glowing red",
+   "b": "a bead of molten gold dripping into the cup, a greedy grin"
+  },
+  "new": {
+   "trade": "Mining",
+   "pose": "kneeling on one knee, smashing open one rock at his knee with the stone orb gripped in his fist, the other three orbs circling him, a possessive glare",
+   "a": "the stone orb raised to chest height",
+   "b": "struck down, the rock cracked open on a glittering gem, a greedy grin"
+  },
+  "why": "work redo (audit: smelting (Smithing)): cracks rock for gems"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "catkin-woman/weapon-and-shield",
+  "path": "poses.work",
+  "before": {
+   "trade": "Smithing",
+   "pose": "standing with her feet apart, the tower shield propped upright beside her, scrubbing rust off the flanged mace's head with a wire brush, scowling",
+   "a": "the brush at the top flange",
+   "b": "scrubbed down the head, a puff of rust flecks"
+  },
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with her feet apart, the tower shield propped upright beside her, hammering a glowing iron horseshoe on one small anvil with the flanged mace, scowling, ears flat",
+   "a": "the mace raised to shoulder height",
+   "b": "the mace struck down, a burst of sparks"
+  },
+  "why": "work redo (audit: upkeep of her own weapon (fine if read as Quartermaster)): forges a horseshoe on an anvil"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "dragonkin-woman/two-handed-graceful",
+  "path": "poses.work",
+  "before": {
+   "trade": "Smithing",
+   "pose": "standing with one foot forward, the zweihander held upright point-down before her by the grip, drawing a long whetstone down its flamed edge",
+   "a": "the whetstone at the parrying hooks",
+   "b": "the whetstone drawn down near the point, a fine shine along the edge"
+  },
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with her heels together, the zweihander slung on her back, plunging one glowing new sword blade held in tongs into a small water bucket at her feet, utterly calm",
+   "a": "the glowing blade held above the bucket in the tongs",
+   "b": "plunged in, a hiss of steam rising"
+  },
+  "why": "work redo (audit: upkeep of her own weapon (fine if read as Quartermaster)): quenches a new blade"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "elf-woman/two-handed-heavy",
+  "path": "poses.work",
+  "before": {
+   "trade": "Smithing",
+   "pose": "kneeling on one knee, the great axe laid flat on the ground before her, grinding its crescent edge with a whetstone held in one gloved hand",
+   "a": "the whetstone at the top of the crescent edge",
+   "b": "the whetstone drawn down the edge, a thin line of sparks"
+  },
+  "new": {
+   "trade": "Smithing",
+   "pose": "kneeling on one knee, the great axe leaning upright against her shoulder, pumping one small hand bellows at her knee to stoke the forge, humming a lullaby, solemn",
+   "a": "the bellows pressed shut, a gust of sparks to her right",
+   "b": "the bellows drawn open, a calm solemn gaze"
+  },
+  "why": "work redo (audit: upkeep of her own weapon (fine if read as Quartermaster)): works the forge bellows"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "elf-woman/weapon-and-shield",
+  "path": "poses.work",
+  "before": {
+   "trade": "Smithing",
+   "pose": "kneeling on one knee, the kite shield laid face-up before her, beating a dent out of its rim with the flat of the flanged mace",
+   "a": "the mace raised to shoulder height, eyes on the dent",
+   "b": "the mace struck down on the rim, a ring of sparks"
+  },
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with her feet apart, the kite shield slung on her back, the flanged mace at her belt, setting one company spear upright into the armory rack beside her, a stern frown",
+   "a": "the spear lifted upright in both hands",
+   "b": "the spear slotted into the rack, a curt nod"
+  },
+  "why": "work redo (audit: upkeep of her own weapon (fine if read as Quartermaster)): racks the company's spears (Quartermaster)"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "human-woman/weapon-and-shield",
+  "path": "poses.work",
+  "before": {
+   "trade": "Smithing",
+   "pose": "kneeling on one knee, the kite shield leaning upright beside her, drawing a whetstone along the broadsword's edge laid across her thigh",
+   "a": "the whetstone at the hilt end of the edge",
+   "b": "the whetstone drawn to the tip, a glint along the edge"
+  },
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with her feet together, the kite shield slung on her back, the broadsword hanging point-down at her belt, closing rings into one small patch of chain mail with pliers, a flat stare",
+   "a": "the pliers pinching one ring shut",
+   "b": "the mail patch shaken out to check it, a flat look"
+  },
+  "why": "work redo (audit: upkeep of her own weapon (fine if read as Quartermaster)): links chain mail for the armory"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "wolfkin-man/dual-wield",
+  "path": "poses.work",
+  "before": {
+   "trade": "Smithing",
+   "pose": "kneeling on his heels over a whetstone on the ground, drawing the wakizashi's blade along it, the katana sheathed at his sash",
+   "a": "the blade laid at the far end of the stone",
+   "b": "the blade drawn back along the stone, a bright gleam on the edge"
+  },
+  "new": {
+   "trade": "Smithing",
+   "pose": "kneeling on his heels over a whetstone on the ground, sharpening one plain company sword from the armory, the katana and wakizashi sheathed at his sash, cold-eyed",
+   "a": "the blade laid at the far end of the stone",
+   "b": "drawn back along the stone, a bright gleam on the edge"
+  },
+  "why": "work redo (audit: upkeep of his own weapon (fine if read as Quartermaster)): sharpens a company sword (Quartermaster)"
+ },
+ {
+  "src": "g2-out.json",
+  "id": "wolfkin-woman/firearm",
+  "path": "poses.work",
+  "before": {
+   "trade": "Smithing",
+   "pose": "standing with her feet apart, the musket held diagonally across her body, the bayonet at chest height, filing its edge with a small file",
+   "a": "the file at the bayonet's base",
+   "b": "drawn to its point, a steady look"
+  },
+  "new": {
+   "trade": "Smithing",
+   "pose": "kneeling on one knee, the musket leaning upright against her shoulder, pouring molten lead from a small ladle into a bullet mould for the company's cartridges, steady",
+   "a": "the ladle tipped, a glowing stream into the mould",
+   "b": "the mould snapped open, one shiny lead ball dropping out"
+  },
+  "why": "work redo (audit: upkeep of her own weapon (fine if read as Quartermaster)): casts musket balls for the company"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "orc-woman/animal-handling",
+  "path": "poses.work",
+  "before": {
+   "trade": "Animal handling",
+   "pose": "standing with her feet wide, the herding crook leaning upright beside her, swinging one rope loop beside her at shoulder height, practising a throw",
+   "a": "the loop swung round at her side",
+   "b": "the loop thrown out to the right, a whoop"
+  },
+  "new": {
+   "trade": "Animal handling",
+   "pose": "squatting on her heels beside one knee-high nanny goat, the herding crook leaning upright against her side, milking the goat into the feed bucket, a big open laugh",
+   "a": "one squeeze, milk spurting into the bucket",
+   "b": "the goat bleating, a big laugh"
+  },
+  "why": "work redo (audit: practice, with no animal): milking a goat into her feed bucket (Pasture, Herder)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "elf-woman/doctor",
+  "path": "poses.work",
+  "before": {
+   "trade": "Doctor",
+   "pose": "sitting on her heels, the satchel open beside her, drawing a curved needle and silk thread through one small linen pad in practice stitches",
+   "a": "the needle pushed through the linen",
+   "b": "the thread drawn up taut, a firm little nod"
+  },
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with her feet together, the satchel of herbs open at her hip, folding crushed herbs into one linen poultice pad and tying it shut, a soft smile",
+   "a": "the herbs pressed into the folded linen",
+   "b": "the pad tied off with a neat knot, a soft smile"
+  },
+  "why": "work redo (audit: training herself): making a herb poultice pad (Infirmary, Doctor)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "orc-woman/doctor",
+  "path": "poses.work",
+  "before": {
+   "trade": "Doctor",
+   "pose": "kneeling on one knee, the satchel open beside her, practising stitches on one orange held in her palm with a curved needle",
+   "a": "the curved needle pushed into the peel",
+   "b": "the thread pulled through, a vacant smile"
+  },
+  "new": {
+   "trade": "Doctor",
+   "pose": "kneeling in seiza on her heels, the satchel open beside her, grinding herbs in one small stone mortar in her lap with a pestle, the head tilted, a vacant sunny smile",
+   "a": "the pestle ground round the mortar",
+   "b": "the pestle lifted, sniffing the green paste, a sunny smile"
+  },
+  "why": "work redo (audit: training herself): grinding a remedy in a mortar (Infirmary, Doctor)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "orc-woman/polearm",
+  "path": "poses.work",
+  "before": {
+   "trade": "Leadership",
+   "pose": "standing with her heels together, the boar spear upright in one hand, her other arm sweeping out to the right as she announces her own titles, chin raised",
+   "a": "the arm drawn in to her chest, taking a grand breath",
+   "b": "the arm swept out to the right, the mouth open mid-title"
+  },
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with her heels together, the boar spear upright in one hand with its butt between her boots, ringing one small silver bell at chin height to call the guild masters to dine, chin raised",
+   "a": "the bell lifted at chin height",
+   "b": "the bell rung with a crisp flick, a haughty smile"
+  },
+  "why": "work redo (audit: vanity posing): ringing the dinner bell for the guild masters (Guild Hall, Steward)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "orc-man/spirit-nature",
+  "path": "poses.work",
+  "before": {
+   "trade": "Nature",
+   "pose": "standing with his feet apart, the spear upright in one fist, waving one smouldering herb bundle in a slow arc, the spirit wolf sitting at his feet sniffing the smoke",
+   "a": "the bundle swept to one side, smoke trailing",
+   "b": "the bundle swept back, the spirit wolf sneezing"
+  },
+  "new": {
+   "trade": "Nature",
+   "pose": "crouched on wide bare feet, the totem spear leaning upright beside him, pulling one big turnip up by its leaves, the waist-high glowing spirit wolf digging at the soil beside it",
+   "a": "both fists tugging the leaves",
+   "b": "the turnip yanked free, dirt flying, a wild laugh"
+  },
+  "why": "work redo (audit: ritual, not farming): harvesting turnips (Farm, Farmer)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "orc-woman/spirit-nature",
+  "path": "poses.work",
+  "before": {
+   "trade": "Nature",
+   "pose": "crouched on her heels, the tusk-topped staff planted upright beside her, the serpent round her hips, casting the spirit bones on the ground before her feet",
+   "a": "the bones shaken in her cupped hands",
+   "b": "the bones scattered, peering at them with a knowing grin"
+  },
+  "new": {
+   "trade": "Nature",
+   "pose": "standing with her weight on one hip, the tusk-topped staff upright in one hand, the glowing spirit serpent coiled round her hips, sowing grain from her other fist in a low sweep, a wink",
+   "a": "a fistful of grain drawn back at her hip",
+   "b": "the grain flung out low to the right in a fan, a wink"
+  },
+  "why": "work redo (audit: divination): sowing grain (Farm, Farmer)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "catkin-man/survival",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "standing with his feet apart, the hunting bow slung on the ration pack, hefting one bundle of firewood tied with cord up onto his shoulder",
+   "a": "the bundle heaved up to his chest",
+   "b": "onto his shoulder, a grumble"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with his feet apart, the hunting bow slung on the ration pack on his back, slicing one slab of venison into jerky strips with the skinning knife, grumbling",
+   "a": "the skinning knife set at the slab's end",
+   "b": "one thin strip peeled off and dropped, a grumble"
+  },
+  "why": "work redo (audit: Work Yard (Athletics) job): cutting venison into jerky strips (Hunter's Lodge: meat)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "elf-woman/beast-form",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, splitting one small log stood on end at her knee with one hatchet, the other hatchet hanging at her belt",
+   "a": "the hatchet raised to shoulder height",
+   "b": "the hatchet struck down, the log split in two"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, both bearded hatchets hanging at her belt, hanging a brace of hares by their hind legs on a hook at head height, a cool faint smile",
+   "a": "the brace of hares lifted to the hook",
+   "b": "hung, her hand smoothing their fur, a cool smile"
+  },
+  "why": "work redo (audit: Work Yard (Athletics) job): hanging game (Hunter's Lodge: meat)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "human-man/survival",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "standing with his feet apart over one log set on end at his feet, splitting it with the hatchet",
+   "a": "the hatchet raised to shoulder height",
+   "b": "the hatchet struck down, the log split in two"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "crouched on the balls of his feet, the bedroll on his back, setting one wire snare at his boots, tapping its little stake in with the back of the hatchet, a wry smirk",
+   "a": "the snare loop opened wide over the stake",
+   "b": "the stake tapped down with the hatchet, a wry smirk"
+  },
+  "why": "work redo (audit: Work Yard (Athletics) job): setting a snare (Hunter's Lodge, Hunter)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "orc-man/frost-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the bone staff laid on the ground beside him, splitting kindling on one small log with a hatchet",
+   "a": "the hatchet raised to shoulder height",
+   "b": "the hatchet struck down, a split stick falling"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the ice-crusted bone staff laid on the ground beside him, packing one fresh fish into a small crate of snow at his knee, frost mist round his boots",
+   "a": "the fish laid in the snow",
+   "b": "his palm pressed over it, frost spreading, a solemn nod"
+  },
+  "why": "work redo (audit: Work Yard (Athletics) job): packing the catch in snow to keep (Hunter's Lodge: fish)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "catkin-man/frost-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "crouched on his heels beside one small wooden bucket, freezing its water into a block with the tip of the crystal wand",
+   "a": "the wand dipped in, frost spreading over the water",
+   "b": "the ice block lifted out, a sleepy nod"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "sitting cross-legged beside one small hole frozen in the ice at his knee, the crystal wand tucked under his arm, a short fishing line dangling into the hole, sleepy-eyed",
+   "a": "the line dangling, his head nodding",
+   "b": "one fish yanked up flapping, a sleepy blink"
+  },
+  "why": "work redo (audit: gathers nothing): ice fishing (Hunter's Lodge: fish)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "dragonkin-man/faith",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, stacking a flat stone onto a small cairn by his knee, the iron staff laid beside him, the reliquary on its chain at his wrist",
+   "a": "a flat stone lifted in both hands",
+   "b": "the stone set on top, a calm nod"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the long iron staff laid beside him, the gold reliquary hanging at his belt, picking mountain herbs into one small basket at his knee, serene",
+   "a": "one herb sprig pinched off",
+   "b": "dropped into the basket, a calm nod"
+  },
+  "why": "work redo (audit: ritual or waymark, not hunting): picking mountain herbs (Hunter's Lodge: herbs)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "orc-man/survival",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "standing with his feet apart, the hunting knife in the bandolier, tying a set of iron manacles to the end of the rope with a hard knot",
+   "a": "the knot looped",
+   "b": "yanked tight, a cold nod"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the hunting knife in the bandolier, rolling one cured fox pelt tight against his thigh and binding it with the rope, a cold flat look",
+   "a": "the pelt rolled tight under both hands",
+   "b": "the rope yanked round it in a hard knot, a cold nod"
+  },
+  "why": "work redo (audit: captive-taking (Intimidation), not hunting): rolling and binding cured pelts (Hunter's Lodge: hides)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "wolfkin-woman/tailoring",
+  "path": "poses.work",
+  "before": {
+   "trade": "Tailoring",
+   "pose": "standing with her feet together, the shears at her hip, measuring her own waist with the measuring tape",
+   "a": "wrapping the tape round her waist",
+   "b": "reading the number with a pleased gasp"
+  },
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with her heels together, the measuring tape round her neck, cutting one length of pink cloth into a frill with the tailor's shears, nose in the air",
+   "a": "the shears opened along the cloth",
+   "b": "snipped through, a dreamy gasp"
+  },
+  "why": "work redo (audit: done for herself, a gag, makes nothing): cutting cloth for a frilled dress (Tailor)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "wolfkin-woman/animal-handling",
+  "path": "poses.work",
+  "before": {
+   "trade": "Animal handling",
+   "pose": "standing with her feet apart, the coiled rope at her hip and the curry brush in her belt, mixing a herb poultice in one small bowl",
+   "a": "stirring the poultice with two fingers",
+   "b": "sniffing it, a small nod"
+  },
+  "new": {
+   "trade": "Animal handling",
+   "pose": "kneeling on one knee beside one knee-high lamb, the coiled lead rope at her hip, brushing its fleece with the curry brush, a quiet gentle look, eyes lowered",
+   "a": "the brush stroked down the lamb's back",
+   "b": "the lamb nuzzling her hand, a small smile"
+  },
+  "why": "work redo (audit: closer to doctoring): grooming a lamb with her curry brush (Pasture, Herder)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "human-woman/animal-companion",
+  "path": "poses.work",
+  "before": {
+   "trade": "Animal handling",
+   "pose": "standing with her feet apart, the big grey wolf sitting up on its haunches in front of her, one meat treat held up in her hand at chest height",
+   "a": "the treat held up, the wolf sitting up to beg",
+   "b": "the treat tossed, the wolf catching it, her toothy grin"
+  },
+  "new": {
+   "trade": "Animal handling",
+   "pose": "standing with her feet apart, the big grey wolf standing at her right side, the coiled whip at her belt, tipping raw meat from one small bucket at its paws for the crowd",
+   "a": "the bucket tipped, the wolf lunging in to eat",
+   "b": "her free arm swept out at shoulder height, a showy bow"
+  },
+  "why": "work redo (audit: a pet trick rather than herding or keeping): feeding her wolf its meal for the crowd (Zoo, Keeper)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "elf-man/blood-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Doctor",
+   "pose": "standing with his feet apart, the sickle-knife tucked in his sash, filling one crystal vial from a blood sphere floating over his palm",
+   "a": "the vial held under the floating sphere",
+   "b": "the sphere drained into the vial, held up to the light"
+  },
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with his feet apart, the sickle-knife tucked in his sash, counting drops of red tonic from one small dropper bottle into a dosing spoon, a sardonic squint",
+   "a": "one drop gathering at the dropper's tip",
+   "b": "the spoon held up and checked, a sour nod"
+  },
+  "why": "work redo (audit: magic, no healing shown): measuring out a dose of tonic (Infirmary, Doctor)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "human-man/holy",
+  "path": "poses.work",
+  "before": {
+   "trade": "Doctor",
+   "pose": "kneeling on one knee, the kite shield and the mace laid beside him, washing his big hands in one small basin of water",
+   "a": "both hands dipped in the basin",
+   "b": "the hands lifted, shaking off drops"
+  },
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with his feet apart, the kite shield slung on his back and the mace hanging at his belt, folding one big white bath towel against his huge chest, a soft smile",
+   "a": "the towel shaken out at chest height",
+   "b": "folded neatly over his thick forearm, a soft smile"
+  },
+  "why": "work redo (audit: hygiene only): folding bath towels (Bathhouse, Attendant)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "orc-man/blood-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Doctor",
+   "pose": "kneeling on one knee, the bone knife laid beside him, stitching a cut on his own forearm with a curved needle and thread",
+   "a": "the needle pushed through",
+   "b": "the thread pulled tight, a sour wince"
+  },
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with his feet apart, cutting one long strip of linen bandage off a small roll with the bone knife, the roll held in his other hand, a sour look",
+   "a": "the bone knife set at the linen",
+   "b": "one strip sliced free and draped over his wrist, a sour huff"
+  },
+  "why": "work redo (audit: treats himself): cutting bandage strips for the infirmary (Infirmary, Doctor)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "wolfkin-woman/doctor",
+  "path": "poses.work",
+  "before": {
+   "trade": "Doctor",
+   "pose": "standing with her feet apart, the cane hooked on her forearm, timing the ticks of the open silver pocket watch held in one palm, two fingers of her other hand counting",
+   "a": "watching the second hand, lips moving",
+   "b": "snapping the watch shut, a cold nod"
+  },
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with her feet apart, the brass-capped cane hooked over her forearm, the herb satchel at her hip, wiping one small bone saw clean with a white cloth, a cold clinical look",
+   "a": "the cloth drawn along the saw's blade",
+   "b": "the saw held up and checked against the light, a cold nod"
+  },
+  "why": "work redo (audit: reads as checking the time): cleaning and checking her instruments (Infirmary, Doctor)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "elf-woman/intimidation",
+  "path": "poses.work",
+  "before": {
+   "trade": "Intimidation",
+   "pose": "standing with her feet planted wide, the flail hanging from her belt loop, hauling in one length of rope hand over hand",
+   "a": "the rope pulled in hand over hand",
+   "b": "a hard final yank, a cocky grin"
+  },
+  "new": {
+   "trade": "Intimidation",
+   "pose": "standing with her feet planted wide, the spiked flail swinging in slow loops by her knee, rattling one big ring of iron keys at chest height in her other fist, a cocky sneer",
+   "a": "the keys rattled hard, a sneer to the right",
+   "b": "the flail's ball snapped round by her knee, a cocky grin"
+  },
+  "why": "work redo (audit: reads as rope work, no menace): rattling the cell keys at the thralls (Torture Chamber, Thrall master)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "human-man/two-handed-heavy",
+  "path": "poses.work",
+  "before": {
+   "trade": "Intimidation",
+   "pose": "standing with his feet wide, the iron maul planted head-down in front of him, looming forward over its haft with a hard glower, then bowing a quick apology",
+   "a": "leaning forward over the maul, a hard looming glower to the right",
+   "b": "straightened in a small bow, one hand raised in apology, sheepish"
+  },
+  "new": {
+   "trade": "Intimidation",
+   "pose": "standing with his feet wide, the iron maul gripped in both big hands, thumping its head down beside his boot to start the next bout, a stern looming frown",
+   "a": "the maul lifted to knee height, a stern frown",
+   "b": "thumped down by his boot, a booming shout to the right"
+  },
+  "why": "work redo (audit: the gag undoes the menace): starting the bouts in the pit (Training Pit, Trainer)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "dragonkin-man/blood-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Intimidation",
+   "pose": "standing with his feet apart, tracing a glowing blood rune in the air at chest height with the obsidian dagger's point",
+   "a": "the dagger point at the start of the rune",
+   "b": "the rune finished and flaring red, a thin smile"
+  },
+  "new": {
+   "trade": "Intimidation",
+   "pose": "standing with his feet apart, the obsidian dagger in his right hand, cracking a whipping crimson blood chain from it down at the ground to the right, a thin cruel smile",
+   "a": "the blood chain drawn back coiling at his side",
+   "b": "cracked down low to the right, a thin cruel smile"
+  },
+  "why": "work redo (audit: spellcasting rather than menace): cracking a blood-chain whip at the thralls (Torture Chamber, Thrall master)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "dragonkin-man/polearm",
+  "path": "poses.work",
+  "before": {
+   "trade": "Leadership",
+   "pose": "standing with his feet apart, the halberd upright in his left hand, one small map of his lost kingdom held open in his right hand, planning the march",
+   "a": "the map held up at chest height, eyes scanning it",
+   "b": "one claw tapping the route, a regal nod"
+  },
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with his feet together and his back straight, the halberd leaning upright against his side, pouring from one silver wine jug into a goblet held in his other claw, a regal look",
+   "a": "the jug tipped, wine pouring into the goblet",
+   "b": "the goblet offered out to the right, a regal nod"
+  },
+  "why": "work redo (audit: his own ambition, not a base job): pouring wine for the guild masters (Guild Hall, Steward)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "human-man/leadership",
+  "path": "poses.work",
+  "before": {
+   "trade": "Leadership",
+   "pose": "standing with his feet apart, the banner leaning upright beside him, the map unrolled in both hands, tracing a route with his thumb",
+   "a": "the thumb at the top of the map",
+   "b": "tapping the end of the route, laughing"
+  },
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with his feet apart, the banner pole planted upright in his right fist, the rolled map tucked under his left arm, roaring the cadence to drilling recruits off to the right",
+   "a": "a roared count, his mouth wide",
+   "b": "the banner pole thumped on the ground on the beat, a jovial grin"
+  },
+  "why": "work redo (audit: campaign planning, not one of the listed jobs): calling cadence for the drill (Training Ground, Trainer)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "wolfkin-man/elemental-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Leadership",
+   "pose": "kneeling on one knee over a small battle map spread on the ground, marking it with the stub of chalk, the iron staff standing upright beside him",
+   "a": "the chalk tapping one spot on the map, thinking",
+   "b": "a hard cross drawn, a grim nod"
+  },
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with his feet apart, the iron staff leaning upright against his side, holding one hiring contract up in one paw, sealing it with the glowing thumb of his other paw, a tired stare",
+   "a": "the glowing thumb pressed to the parchment",
+   "b": "the scorched seal blown on, a tired nod"
+  },
+  "why": "work redo (audit: campaign planning, not one of the listed jobs): sealing hiring contracts (Inn, Recruiter)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "elf-man/holy",
+  "path": "poses.work",
+  "before": {
+   "trade": "Leadership",
+   "pose": "standing with his feet apart, the spear of light upright beside him, rehearsing a rousing speech with one fist pressed to his chest",
+   "a": "the fist on his chest, the mouth open mid-word",
+   "b": "the arm swept out wide at shoulder height, eyes shining"
+  },
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with his feet apart, the spear of light held upright in his right hand, its butt by his toe, waving new recruits in to the right with his other arm, an eager grin",
+   "a": "the arm waved at shoulder height, calling out",
+   "b": "the arm swept in toward the door, a beaming earnest grin"
+  },
+  "why": "work redo (audit: rehearsal): waving in recruits (Inn, Recruiter)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "catkin-woman/polearm",
+  "path": "poses.work",
+  "before": {
+   "trade": "Leadership",
+   "pose": "standing with her feet apart, the glaive upright in one hand, holding up one small brass hourglass in the other to time the watch change, a cold look",
+   "a": "the hourglass held up, the sand running",
+   "b": "the hourglass flipped over with one crisp turn"
+  },
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing straight with her feet a stride apart, the glaive upright in one gloved hand, its butt by her front boot, blowing one silver drill whistle to call the drill, a cold stare",
+   "a": "the whistle lifted to her lips",
+   "b": "a sharp blast, her gloved hand chopping to the right"
+  },
+  "why": "work redo (audit: guard duty): whistling the drill for recruits (Training Ground, Trainer)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "catkin-woman/spirit-nature",
+  "path": "poses.work",
+  "before": {
+   "trade": "Nature",
+   "pose": "kneeling on one knee, the bone-hung staff laid beside her, the white tiger spirit lying at her side, gathering mountain herbs into one small pouch",
+   "a": "pinching off one herb stalk",
+   "b": "dropping it into the pouch, the tiger sniffing it"
+  },
+  "new": {
+   "trade": "Nature",
+   "pose": "standing with her feet planted apart, the bone-hung staff leaning upright against her side, cutting ripe wheat with a small sickle, the white tiger spirit sitting at her feet, a calm look",
+   "a": "a handful of wheat gathered, the sickle set at the stalks",
+   "b": "the stalks cut, laid in the crook of her arm, the tiger watching"
+  },
+  "why": "work redo (audit: foraging (Survival)): harvesting wheat with a sickle (Farm, Farmer)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "human-woman/spirit-nature",
+  "path": "poses.work",
+  "before": {
+   "trade": "Nature",
+   "pose": "kneeling on one knee, the bone-hung staff laid beside her, the glowing fox spirit nosing at her side, digging up one wild root with a short digging stick",
+   "a": "the stick pushed into the soil",
+   "b": "the root pulled free and held up, a greedy grin"
+  },
+  "new": {
+   "trade": "Nature",
+   "pose": "standing with her feet apart, the bone-hung staff leaning upright against her side, the glowing fox spirit at her feet, picking ripe apples into one small basket on her arm",
+   "a": "one red apple plucked at head height",
+   "b": "dropped in the basket, a sneaky greedy bite"
+  },
+  "why": "work redo (audit: foraging (Survival)): picking apples (Farm, Farmer: fruit)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "human-woman/nature",
+  "path": "poses.work",
+  "before": {
+   "trade": "Nature",
+   "pose": "kneeling on one knee, the long willow staff laid beside her, peeling moss off one small stone at her knee into a little pouch",
+   "a": "peeling a strip of moss loose",
+   "b": "the moss dropped into the pouch, a sweet smile"
+  },
+  "new": {
+   "trade": "Nature",
+   "pose": "standing with her feet together, the willow staff upright in her right hand with the bog-lantern swaying, tipping one small watering can over a row of seedlings at her feet",
+   "a": "the can tipped, water pouring",
+   "b": "the can righted, a sweet motherly smile"
+  },
+  "why": "work redo (audit: foraging (Survival)): watering seedlings (Garden, Gardener)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "wolfkin-man/blood-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Nature",
+   "pose": "crouched on his heels, picking red berries from a sprig into one small hide pouch, the bone dagger at his hip, the small moon lighting his paws",
+   "a": "a claw plucking one berry",
+   "b": "the berry dropped into the pouch, a pleased grin"
+  },
+  "new": {
+   "trade": "Nature",
+   "pose": "crouched on his heels on bare paws, cutting one ripe pumpkin from its vine with the jagged bone dagger, the small blood-orange moon hovering by his ear, lighting the patch",
+   "a": "the dagger sawing the thick stem",
+   "b": "the pumpkin hefted in his other paw, a gleeful grin"
+  },
+  "why": "work redo (audit: foraging (Survival)): harvesting pumpkins (Farm, Farmer: vegetables)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "elf-man/spirit-nature",
+  "path": "poses.work",
+  "before": {
+   "trade": "Nature",
+   "pose": "crouching on his heels, the root staff leaning against his knee, crushing a few herb leaves in his palm, the spirit badger watching by his feet",
+   "a": "the leaves rolled between his palms",
+   "b": "the palm raised to his nose, a pleased hum"
+  },
+  "new": {
+   "trade": "Nature",
+   "pose": "standing on bare feet apart, the root staff leaning upright against his side, hoeing a furrow with a wooden hoe, the knee-high glowing spirit badger grumbling by his feet",
+   "a": "the hoe lifted to chest height",
+   "b": "the hoe chopped into the soil, the badger grumbling at the dirt"
+  },
+  "why": "work redo (audit: herbalism, not growing): hoeing a furrow (Farm, Farmer)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "human-man/bow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Nature",
+   "pose": "standing with his feet apart, the longbow leaning upright against his shoulder, scattering grain from a small pouch for the forest birds",
+   "a": "a pinch of grain taken from the pouch",
+   "b": "the hand swept out low, grain scattering"
+  },
+  "new": {
+   "trade": "Nature",
+   "pose": "kneeling on one knee, the longbow laid on the ground beside him, planting one young oak sapling in the soil at his knee, pressing the earth round it, a quiet look",
+   "a": "the sapling set upright in its hole",
+   "b": "the soil pressed down with both hands, a quiet nod"
+  },
+  "why": "work redo (audit: feeding wild birds, not farming): planting a sapling (Garden, Gardener)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "dragonkin-man/bow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, blowing on a small smoking tinder bundle cupped in his claws, the longbow lying on the ground beside him",
+   "a": "blowing softly, cheeks puffed",
+   "b": "a small flame catching in the tinder, a satisfied nod"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with his feet apart, side-on to the right, the longbow slung diagonally across his back, plucking one shot duck held by its feet, feathers drifting, a bored look",
+   "a": "a pinch of feathers plucked from the breast",
+   "b": "the feathers flicked away drifting, a bored sigh"
+  },
+  "why": "work redo (audit: a camp chore, gathers nothing): plucking a game bird (Hunter's Lodge: meat)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "dragonkin-woman/natural-weapons",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee over a small pile of kindling, breathing a small flame onto it, one clawed hand cupped round it",
+   "a": "cheeks puffed, drawing in a breath",
+   "b": "a small flame breathed onto the kindling, the twigs catching"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, her tail lashing, one small hide held up taut in her left hand, scraping it clean with the long claws of her right, a flushed scowl",
+   "a": "the claws set at the top of the hide",
+   "b": "the claws dragged down, scraps falling, a huffy pout"
+  },
+  "why": "work redo (audit: a camp chore, gathers nothing): scraping a hide with her claws (Hunter's Lodge: hides)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "elf-man/draconic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the spear laid on the ground beside him, blowing on one smouldering tinder bundle cupped in his hands",
+   "a": "a long gentle breath, smoke curling",
+   "b": "a small flame catching, a pleased smile"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with his feet apart, the long spear leaning upright against his side, tying one bundle of fresh herbs by the stems with twine to hang and dry, a dreamy look",
+   "a": "the twine wound round the stems",
+   "b": "the knot pulled, the bundle held up, a soft smile"
+  },
+  "why": "work redo (audit: a camp chore, gathers nothing): bundling herbs to dry (Hunter's Lodge: herbs)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "human-woman/unorthodox-ranged",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, both boomerangs hooked in her belt, spinning a bow drill on one small board at her knee to start a fire",
+   "a": "the bow drawn back across",
+   "b": "the bow pushed forward, a curl of smoke rising"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, both boomerangs hooked in her belt, threading one fresh fish by its gills onto a cord of caught fish held in her other hand, a cool look",
+   "a": "the cord pushed through the fish's gills",
+   "b": "the fish slid down onto the string, a cool nod"
+  },
+  "why": "work redo (audit: a camp chore, gathers nothing): stringing the catch (Hunter's Lodge: fish)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "human-woman/survival",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, the hunting spear leaning upright against her shoulder, striking the hunting knife's spine down one flint held in her other hand, sparks dropping onto one tinder bundle at her feet",
+   "a": "the knife's spine drawn down the flint",
+   "b": "sparks falling, a wisp of smoke"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the long hunting spear leaning upright against her side, cutting wild mushrooms into one small basket with the hunting knife, a faint knowing smile",
+   "a": "the hunting knife set at one mushroom stem",
+   "b": "the mushroom dropped into the basket, a faint smile"
+  },
+  "why": "work redo (audit: a camp chore, gathers nothing): gathering mushrooms (Hunter's Lodge: herbs)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "wolfkin-woman/faith",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the staff laid beside her and the gourd at her hip, striking a flint and steel over one small pile of tinder at her knee",
+   "a": "the steel struck down, sparks falling",
+   "b": "blowing softly on the tinder, a small flame catching"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her bare feet apart, the gourd at her hip, prising one wild root out of the soil with the tip of her pilgrim's staff, a serene look",
+   "a": "the staff tip pushed into the soil",
+   "b": "the root levered up and held up, a delighted smile"
+  },
+  "why": "work redo (audit: a camp chore, gathers nothing): digging wild roots (Hunter's Lodge: herbs)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "wolfkin-woman/natural-weapons",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "kneeling on both knees, digging a fire pit in the ground before her knees with both clawed hands, tail wagging",
+   "a": "both clawed hands scooping in the dirt",
+   "b": "dirt flung back between her knees, a happy grin"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, her tail wagging, holding one hare up by its hind legs at chest height, peeling its pelt down with the claws of her other hand, a wild grin",
+   "a": "the claws hooked in at the hind legs",
+   "b": "the pelt peeled down, a happy grin"
+  },
+  "why": "work redo (audit: a camp chore, gathers nothing): skinning a hare with her claws (Hunter's Lodge: hides)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "elf-man/polearm",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the glaive laid on the ground beside him, hammering one tent peg into the ground with a flat stone",
+   "a": "the stone raised to shoulder height",
+   "b": "the stone struck down on the peg, a puff of dust"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the glaive laid on the ground beside him, lacing one goat hide onto a small wooden stretching frame at his knee with cord, calm and patient",
+   "a": "the cord threaded through the hide's edge",
+   "b": "the cord pulled taut, the hide stretched flat, a calm nod"
+  },
+  "why": "work redo (audit: pitching camp): lacing a hide onto a stretching frame (Hunter's Lodge: hides)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "wolfkin-man/animal-companion",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the staff laid on the ground beside him, whittling a tent peg with a small knife, the wolverine sitting by his knee watching",
+   "a": "the knife at the top of the peg",
+   "b": "the knife drawn down, a curl of wood falling"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "standing loose with his feet apart, the staff leaning upright against his side, picking wild berries into one small basket in the crook of his arm, the knee-high wolverine begging at his boots",
+   "a": "one berry picked at chest height",
+   "b": "one berry dropped down to the wolverine, a shy smile"
+  },
+  "why": "work redo (audit: pitching camp): picking wild berries (Hunter's Lodge: herbs)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "catkin-woman/survival",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the ash staff laid beside her and the hunting knife at her hip, filtering water through a cloth into one waterskin",
+   "a": "the cloth held up, water dripping through",
+   "b": "sniffing the waterskin warily"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "crouched on her heels, the ash staff laid beside her and the hunting knife at her hip, baiting one small wicker fish trap with a worm, ears twitching, eyes darting",
+   "a": "the worm pushed into the trap's mouth",
+   "b": "the trap set down at her feet, a nervous glance"
+  },
+  "why": "work redo (audit: close to the Work Yard's drawing water): baiting a fish trap (Hunter's Lodge: fish)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "catkin-woman/animal-companion",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the big grey lynx sitting beside her watching, lashing the frame of one snowshoe with cord",
+   "a": "the cord wrapped round the frame",
+   "b": "the cord pulled tight with her teeth"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, the big grey lynx sitting at her boots, taking one white ptarmigan from its jaws and holding it up by the feet, a wry little smile",
+   "a": "the bird taken from the lynx's jaws",
+   "b": "held up to look it over, a scratch for the lynx"
+  },
+  "why": "work redo (audit: makes gear): taking the catch from her hunting lynx (Hunter's Lodge: meat)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "elf-woman/survival",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "crouched on her bare heels, the knife stuck in the ground beside her, twisting plant fibres into cord by rolling them along her thigh",
+   "a": "rolling the fibres down her thigh",
+   "b": "holding up the twisted cord, tugging it to test"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "crouched on her bare heels, the waterskin at her hip, filleting one river fish held flat on her palm with the hunting knife, a dry look",
+   "a": "the hunting knife run along the spine",
+   "b": "one fillet lifted off clean, a dry nod"
+  },
+  "why": "work redo (audit: rope-making (Crafting)): filleting fish (Hunter's Lodge: fish)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "orc-woman/survival",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the fishing spear laid beside her, the hatchet in her rope belt, weaving one small palm-leaf basket on her knee",
+   "a": "a leaf strip pulled through the weave",
+   "b": "the strip tugged tight, the basket held up"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her bare feet apart, the hatchet in her rope belt, the fishing spear held upright in both hands point-down, jabbing at the fish by her feet, a sunny grin",
+   "a": "the spear poised point-down, eyes on the water",
+   "b": "jabbed down, one fish wriggling on its tip"
+  },
+  "why": "work redo (audit: a craft): spear fishing (Hunter's Lodge: fish)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "orc-woman/throwing",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the javelin quiver laid beside her, binding a flint point onto one javelin shaft with sinew",
+   "a": "winding the sinew round the shaft",
+   "b": "pulling the knot tight, the javelin held up for a look"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, the javelin quiver on her back, one javelin planted upright with a fresh hare speared on its tip, sliding it off, a cocky grin",
+   "a": "the hare gripped on the javelin's tip",
+   "b": "pulled off and held up by the ears, a cocky grin"
+  },
+  "why": "work redo (audit: her own weapon): bringing in a hare from the hunt (Hunter's Lodge: meat)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "orc-woman/unorthodox-ranged",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, the harpoon leaning upright against her side, coiling its line in loops from her hand round her elbow",
+   "a": "the line drawn along her forearm",
+   "b": "a loop wrapped round her elbow"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet planted wide, the harpoon leaning upright against her side, gutting one big cod held by the gills with a small knife, a booming grin",
+   "a": "the knife set at the cod's throat",
+   "b": "drawn down its belly, a booming laugh"
+  },
+  "why": "work redo (audit: gear upkeep): gutting a big fish (Hunter's Lodge: fish)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "wolfkin-man/unorthodox-ranged",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "sitting on his heels, tying a big knot in the harpoon's rope across his knees, the harpoon standing upright beside him",
+   "a": "the rope ends pulled apart, the loop open",
+   "b": "the knot yanked tight with both paws, a satisfied nod"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with his feet apart, the harpoon standing upright beside him, rubbing a fistful of coarse salt into one split fish laid open on his other paw, a broad salty grin",
+   "a": "a fistful of salt scattered over the fish",
+   "b": "the salt rubbed in with his thumb, a satisfied nod"
+  },
+  "why": "work redo (audit: gear upkeep): salting fish (Hunter's Lodge: fish)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "human-woman/two-handed-graceful",
+  "path": "poses.work",
+  "before": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, the nodachi slung on her back, coiling one length of rope from her elbow to her hand, a lazy smile",
+   "a": "the rope looped round her bent elbow",
+   "b": "the coil pulled snug into her palm"
+  },
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, the nodachi slung on her back, flicking one small hand net out low to the right to catch fish, a lazy smile",
+   "a": "the net gathered in one hand at her hip",
+   "b": "the net flung out low to the right, spreading wide"
+  },
+  "why": "work redo (audit: reads as idle): casting a fishing net (Hunter's Lodge: fish)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "catkin-woman/dark-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Tailoring",
+   "pose": "standing with her feet apart, the black grimoire floating at her hip, stitching a tiny black lace dress for one stitched doll with a needle",
+   "a": "the needle pushed through the lace",
+   "b": "the thread pulled long, a toying smile"
+  },
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with her feet together, the black grimoire floating open at her hip, weaving one strip of black linen on a small hand loom held at her waist, a haughty smirk",
+   "a": "the shuttle passed through the threads",
+   "b": "the weave beaten tight, a haughty laugh"
+  },
+  "why": "work redo (audit: a hobby): weaving linen on a hand loom (Tailor)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "human-woman/unorthodox-spirit",
+  "path": "poses.work",
+  "before": {
+   "trade": "Tailoring",
+   "pose": "sitting on her heels with the knee-high wooden marionette on her lap, sewing a small patch onto its tiny coat sleeve with a needle and thread",
+   "a": "the needle pushed through the cloth",
+   "b": "the thread pulled long, a sweet smile"
+  },
+  "new": {
+   "trade": "Tailoring",
+   "pose": "sitting on her heels, the knee-high wooden marionette slumped beside her knee with its strings slack, scrubbing the captain's shirt on a small washboard propped against her knees, a sweet smile",
+   "a": "the shirt pushed down the washboard",
+   "b": "pulled back up, sniffed, a sweet blush"
+  },
+  "why": "work redo (audit: her own puppet): scrubbing a shirt on a washboard (Laundry, Launderer)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "wolfkin-man/tailoring",
+  "path": "poses.work",
+  "before": {
+   "trade": "Tailoring",
+   "pose": "standing with his feet apart, the silver shears laid at his boots, embroidering his own signature into one small embroidery hoop held up in his other paw",
+   "a": "the needle pushed through",
+   "b": "the thread pulled taut, a smug smirk"
+  },
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with his feet apart, one hip cocked, the silver shears tucked in his vest pocket, stitching a sleeve onto one shirt held up at chest height, a smug look",
+   "a": "the needle drawn through with a flourish",
+   "b": "the shirt held up and admired, a smug smirk"
+  },
+  "why": "work redo (audit: vanity piece): sewing a shirt (Tailor)"
+ },
+ {
+  "src": "g3-out.json",
+  "id": "wolfkin-woman/single-weapon",
+  "path": "poses.work",
+  "before": {
+   "trade": "Tailoring",
+   "pose": "standing with her feet apart, one long strip of rose silk held up in one hand, cutting it with a neat flick of the curved sabre",
+   "a": "the silk held taut, the sabre poised",
+   "b": "the sabre flicked through, a clean strip fluttering down"
+  },
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with her weight on one hip, the curved sabre sheathed at her hip, snapping one wet white shirt out straight to hang, then smoothing it flat, a perfectionist frown",
+   "a": "the shirt held out at chest height, snapped straight",
+   "b": "smoothed flat with one hand, chin up"
+  },
+  "why": "work redo (audit: a weapon trick): shaking out washing to hang (Laundry, Launderer)"
  }
 ]

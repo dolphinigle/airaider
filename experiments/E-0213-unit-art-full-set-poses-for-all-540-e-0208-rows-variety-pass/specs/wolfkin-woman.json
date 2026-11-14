@@ -493,7 +493,7 @@
   "poses": {
    "splash": "springing sideways across the panel in a high leaping cut, the longsword swept up the panel's diagonal in both hands, her tail streaming behind, a big bright grin at the viewer",
    "idle": "light on the balls of her feet with her feet apart, the longsword held low in one hand by her side, the blade angled down and back past her heel, the other hand loose, a bright grin to the right",
-   "windup": "side-on with her front foot forward and knees bent, the longsword drawn back in both hands at her hip, its point angled ahead to the right, ready to lunge",
+   "windup": "side-on with her front foot forward and knees bent, both hands on the hilt at her hip, the longsword pointing straight down beside her front leg, ready to lunge",
    "attack": "a long lunging thrust to the right, her back leg straight, the longsword driven out at full reach in both hands, a bright streak at its point ending inside the box",
    "hurt": "skidding back onto her rear foot, the longsword held upright before her to block, one eye squeezed shut, a yelp, the doublet's sleeve and a breeches leg torn",
    "victory": "standing with her feet apart, the longsword planted point-down beside her boot, patting her belly with the other hand, a huge hungry grin, the tail wagging",
@@ -718,9 +718,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "crouched on her heels, one short sword at her hip, slicing open one stolen coin purse with the other short sword, coins spilling",
-    "a": "the blade tip sliding along the purse seam",
-    "b": "coins tumbling into her open palm, a bored smirk"
+    "pose": "slouched with her feet apart, one short sword sheathed at her hip, sliding the other short sword up the neck of one bottle of sparkling wine to pop the cork, bored",
+    "a": "the short sword's blade resting on the bottle's neck, eyes half-lidded",
+    "b": "the short sword flicked up the bottle's neck, the cork popping off to the right, a bored smirk"
    }
   },
   "_kit": [
@@ -787,9 +787,9 @@
    },
    "work": {
     "trade": "Tailoring",
-    "pose": "standing with her feet apart, one long strip of rose silk held up in one hand, cutting it with a neat flick of the curved sabre",
-    "a": "the silk held taut, the sabre poised",
-    "b": "the sabre flicked through, a clean strip fluttering down"
+    "pose": "standing with her weight on one hip, the curved sabre sheathed at her hip, snapping one wet white shirt out straight to hang, then smoothing it flat, a perfectionist frown",
+    "a": "the shirt held out at chest height, snapped straight",
+    "b": "smoothed flat with one hand, chin up"
    }
   },
   "_kit": [
@@ -927,9 +927,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "kneeling on both knees, digging a fire pit in the ground before her knees with both clawed hands, tail wagging",
-    "a": "both clawed hands scooping in the dirt",
-    "b": "dirt flung back between her knees, a happy grin"
+    "pose": "standing with her feet apart, her tail wagging, holding one hare up by its hind legs at chest height, peeling its pelt down with the claws of her other hand, a wild grin",
+    "a": "the claws hooked in at the hind legs",
+    "b": "the pelt peeled down, a happy grin"
    }
   },
   "_kit": [
@@ -1069,9 +1069,9 @@
    },
    "work": {
     "trade": "Artistry",
-    "pose": "standing with her feet apart, the shortbow slung on her back, sketching on a small board held in the crook of one arm with a charcoal stick",
-    "a": "glancing up to the right, the charcoal poised",
-    "b": "head down, sketching fast, a tiny blush"
+    "pose": "standing side-on with her boots together, the shortbow slung on her back, playing one wooden flute held level at her lips, eyes half closed, deadpan",
+    "a": "fingers lifted on the flute, deadpan",
+    "b": "a long low note, her tail swaying, a tiny blush"
    }
   },
   "_kit": [
@@ -1139,9 +1139,9 @@
    },
    "work": {
     "trade": "Crafting",
-    "pose": "standing with one boot in the arbalest's stirrup to hold it upright, rubbing its steel bowstring with a block of wax",
-    "a": "the wax block at the top of the string",
-    "b": "drawn down the string, grumbling"
+    "pose": "standing with her feet apart, the arbalest leaning upright against her shoulder, braiding three hemp strands into one rope at chest height, the finished length coiled at her boots, grumbling",
+    "a": "one strand crossed over the others",
+    "b": "the braid yanked tight, a gruff scowl"
    }
   },
   "posture": "kneeling",
@@ -1279,9 +1279,9 @@
    },
    "work": {
     "trade": "Smithing",
-    "pose": "standing with her feet apart, the musket held diagonally across her body, the bayonet at chest height, filing its edge with a small file",
-    "a": "the file at the bayonet's base",
-    "b": "drawn to its point, a steady look"
+    "pose": "kneeling on one knee, the musket leaning upright against her shoulder, pouring molten lead from a small ladle into a bullet mould for the company's cartridges, steady",
+    "a": "the ladle tipped, a glowing stream into the mould",
+    "b": "the mould snapped open, one shiny lead ball dropping out"
    }
   },
   "_kit": [
@@ -1488,9 +1488,9 @@
    },
    "work": {
     "trade": "Lore",
-    "pose": "standing with her feet together, reading one long scroll that hangs open to her knees, tracing the lines with the ice-crystal wand as a pointer",
-    "a": "the wand tip at the scroll's top line",
-    "b": "the wand drawn down the scroll, frost trailing along the line"
+    "pose": "standing with her feet together, one small glass-domed relic in one hand, writing its label in frost on the glass with the tip of the ice-crystal wand, an icy stare",
+    "a": "the wand tip writing frost letters on the glass dome",
+    "b": "the wand lowered, the glass dome turned to the right to show the label, a small icy smile"
    }
   },
   "_kit": [
@@ -1840,9 +1840,9 @@
    },
    "work": {
     "trade": "Lore",
-    "pose": "standing with her feet together, one open book on her palm, the silver hand mirror held over it, reading the page backwards in its reflection",
-    "a": "tilting the mirror over the page",
-    "b": "a small nod, turning the page with her thumb"
+    "pose": "standing with her feet together, the silver hand mirror at her belt glowing teal, setting one cup of warm cider on a small round tray balanced on her palm, a quiet faraway look",
+    "a": "the cup set down on the tray",
+    "b": "the tray with its cup offered out to the right, a small shy smile"
    }
   },
   "posture": "kneeling",
@@ -2051,8 +2051,8 @@
    "work": {
     "trade": "Athletics",
     "pose": "standing with her bare feet planted wide, shaking one wooden sand sieve at waist height, the war drum slung at her hip and the staff leaning upright against her, her small wind spirits blowing the dust away",
-    "a": "the sieve tipped to the left, sand pouring through",
-    "b": "the sieve tipped to the right, a fierce grin"
+    "a": "the sieve lifted to her chest, full of sand, the staff leaning against her",
+    "b": "the sieve lowered to her knees and shaken, sand pouring through, the staff still leaning against her, a fierce grin"
    }
   },
   "_kit": [
@@ -2120,9 +2120,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "kneeling on one knee, the staff laid beside her and the gourd at her hip, striking a flint and steel over one small pile of tinder at her knee",
-    "a": "the steel struck down, sparks falling",
-    "b": "blowing softly on the tinder, a small flame catching"
+    "pose": "standing with her bare feet apart, the gourd at her hip, prising one wild root out of the soil with the tip of her pilgrim's staff, a serene look",
+    "a": "the staff tip pushed into the soil",
+    "b": "the root levered up and held up, a delighted smile"
    }
   },
   "_kit": [
@@ -2190,9 +2190,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "crouched on her heels, the dragon tooth at her chest, test-rolling her two loaded bone dice onto the ground before her boots",
-    "a": "the dice tossed from her hand",
-    "b": "both dice showing sixes, a sly fanged grin"
+    "pose": "standing with her feet apart, the dragon tooth glowing at her chest, blowing one ember-lit smoke ring out to the right for the guests, one hand on her hip, a fanged grin",
+    "a": "a deep breath, the dragon tooth glowing at her chest",
+    "b": "one glowing smoke ring drifting out to the right, the dragon tooth dimming, a reckless grin"
    }
   },
   "_kit": [
@@ -2458,7 +2458,7 @@
    "attack": "a javelin throw to the right off a planted front foot, the throwing arm whipped through, the javelin flying out level, its point ending inside the box, the waterskin swinging",
    "hurt": "skidding back onto her rear foot, the javelin held upright, a breathless \"oof\", the tunic's fringe and one legging torn at the knee",
    "victory": "feet apart, the javelin upright in one hand, scratching the back of her head with the other, a sheepish sunny grin, one ear flopped",
-   "serious": "feet apart, the javelin raised by her head in a thrower's grip, point angled forward, the other arm stretched out to aim right, the grin gone, eyes fixed to the right",
+   "serious": "feet apart, the javelin held upright at her side with its butt by her moccasin, her free hand shading her eyes, the grin gone, eyes fixed to the right",
    "leisure": "standing with her feet apart, the javelin leaning upright against her shoulder, holding one brass compass up to her face and shaking it, puzzled, ears drooping",
    "rest": {
     "pose": "sitting with her legs stretched out wide in a V, the javelin laid beside her, stretching forward to reach her toes, panting",
@@ -2468,8 +2468,8 @@
    "work": {
     "trade": "Athletics",
     "pose": "standing with her feet apart, lifting two full wooden water buckets, one in each hand, the hunting javelin stuck upright in the ground beside her, the waterskin at her hip",
-    "a": "squatting, both bucket handles gripped",
-    "b": "standing, both buckets lifted at her sides, a sunny grin"
+    "a": "squatting, both bucket handles gripped, the javelin upright in the ground beside her",
+    "b": "standing, both buckets lifted at her sides, the javelin upright beside her, a sunny grin"
    }
   },
   "_kit": [
@@ -2747,9 +2747,9 @@
    },
    "work": {
     "trade": "Tailoring",
-    "pose": "standing with her feet together, the shears at her hip, measuring her own waist with the measuring tape",
-    "a": "wrapping the tape round her waist",
-    "b": "reading the number with a pleased gasp"
+    "pose": "standing with her heels together, the measuring tape round her neck, cutting one length of pink cloth into a frill with the tailor's shears, nose in the air",
+    "a": "the shears opened along the cloth",
+    "b": "snipped through, a dreamy gasp"
    }
   },
   "_kit": [
@@ -3314,9 +3314,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "standing with her weight on one hip, the stiletto in her boot strap, filing one key blank into shape with a small file",
-    "a": "the file drawn along the key",
-    "b": "the key held up to the light, a slow wink"
+    "pose": "standing with her weight on one hip, the stiletto in her boot strap, kissing two fingertips and blowing the kiss out to the right, a slow teasing wink",
+    "a": "two fingertips pressed to her lips",
+    "b": "the kiss blown out to the right, a slow wink"
    }
   },
   "_kit": [
@@ -3384,9 +3384,9 @@
    },
    "work": {
     "trade": "Animal handling",
-    "pose": "standing with her feet apart, the coiled rope at her hip and the curry brush in her belt, mixing a herb poultice in one small bowl",
-    "a": "stirring the poultice with two fingers",
-    "b": "sniffing it, a small nod"
+    "pose": "kneeling on one knee beside one knee-high lamb, the coiled lead rope at her hip, brushing its fleece with the curry brush, a quiet gentle look, eyes lowered",
+    "a": "the brush stroked down the lamb's back",
+    "b": "the lamb nuzzling her hand, a small smile"
    }
   },
   "_kit": [
@@ -3455,9 +3455,9 @@
    },
    "work": {
     "trade": "Doctor",
-    "pose": "standing with her feet apart, the cane hooked on her forearm, timing the ticks of the open silver pocket watch held in one palm, two fingers of her other hand counting",
-    "a": "watching the second hand, lips moving",
-    "b": "snapping the watch shut, a cold nod"
+    "pose": "standing with her feet apart, the brass-capped cane hooked over her forearm, the herb satchel at her hip, wiping one small bone saw clean with a white cloth, a cold clinical look",
+    "a": "the cloth drawn along the saw's blade",
+    "b": "the saw held up and checked against the light, a cold nod"
    }
   },
   "_kit": [
