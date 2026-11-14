@@ -198,7 +198,7 @@ describe('D-0428 S5: the Pens door and the captive reveal call', () => {
     expect(reqs).toHaveLength(1);
     const p = promptFor(reqs[0]!);
     expect(p.user).toMatch(/^A character's card: /);
-    expect(p.user.length + p.system.length).toBeLessThan(2200);
+    expect(p.user.length + p.system.length).toBeLessThan(2500); // D-0594: the recruit call writes nine fields, the greeting among them (ai.test.ts)
     const fallback = m.name;
     s = step(s, choices(s).find(c => c.cmd.t === 'keep')!.cmd).state;
     expect(s.roster.pens.at(-1)!.name).toBe(fallback); // AI off: nothing answers, the engine's name stands
