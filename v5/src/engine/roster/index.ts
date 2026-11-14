@@ -754,6 +754,7 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[], no: number): void {
   let result: string, star: number;
   if (t.kind === 'recruit' || t.kind === 'captive') {
     const m = newMerc(s, { captive: t.kind === 'captive', leans: t.leans ?? [], ticket: t.text, dropLevel: t.level }); // D-0428: a captive, kept into a pen
+    m.metWeek = s.report?.week === s.week ? s.week + 1 : s.week; // D-0605: met after this week resolved (the Reward, the report): its wait starts next week
     ro.met.push(m);
     recruitRequest(s, m, false); // ui-ai.md: one reveal call per ticket
     star = unitStar(m);
@@ -1168,6 +1169,27 @@ export function injure(s: GameState, id: string, ev: GameEvent[]): boolean {
 /** A merc dies (4th injury, D-0305): it leaves for good (roster.fallen, cause 'injury'), freeing its Job slot and room; tally 'death'. */
 export function killMerc(s: GameState, id: string, ev: GameEvent[]): void {
   removeUnit(s, id, 'injury', ev);
+}
+
+/** D-0605: the weeks a met Stranger still waits after this one (0: it leaves at this week's end unless hired, kept or sold). */
+export const metWeeksLeft = (s: GameState, m: Merc): number => (m.metWeek ?? s.week) + P.roster.metWeeks - 1 - s.week;
+/** D-0605: the week whose end a met Stranger leaves at. */
+export const metLastWeek = (s: GameState, m: Merc): number => s.week + metWeeksLeft(s, m);
+
+/**
+ * D-0605 (designer: "unhired recruits should have a timer"): resolveWeek's step for the met Strangers: one whose wait is up leaves
+ * (removed as a pass, nothing else held), with the report line. An old save's met Stranger starts its wait now.
+ */
+export function metWeekEnd(s: GameState, ev: GameEvent[]): string[] {
+  const lines: string[] = [], ro = s.roster;
+  for (const m of ro.met) m.metWeek ??= s.week;
+  for (const m of ro.met.filter(x => metWeeksLeft(s, x) <= 0)) {
+    ro.met = ro.met.filter(x => x.id !== m.id);
+    const line = `${m.name} LEFT: nobody ${m.captive ? 'kept' : 'hired'} them.`;
+    ev.push({ t: 'pass', unit: m.id, text: line });
+    lines.push(line);
+  }
+  return lines;
 }
 
 /** Start of a new week (step 8): XP and injuries carry; HP is full at the working level, which follows this week's Morale (D-0390), less a carried wound (D-0451). */

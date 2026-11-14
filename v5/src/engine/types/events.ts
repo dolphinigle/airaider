@@ -10,4 +10,5 @@ export interface PastEvent { week: number; id: string; target: string; good: boo
 export interface EventsState {
   active: ActiveEvent[];   // this week's events (empty in weeks 1-2 and on a quiet week); replaced when the next week begins
   past: PastEvent[];       // the last events dealt (trimmed to P.events.keepWeeks)
+  keysDone?: string[];     // D-0603: the key events already fired (once a game; absent on an old save: none)
 }

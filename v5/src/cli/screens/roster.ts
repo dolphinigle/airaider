@@ -5,16 +5,19 @@ import { ALL_SKILLS, ATTRS, MOVES, isBattleSkill, type SkillName } from '../../e
 import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
-  equipText, fighterView, hungerStatus, levelUpPreview, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines,
+  equipText, fighterView, hungerStatus, levelUpPreview, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
 } from '../../engine/index';
 import { gateText, mercLine, r1, type Render } from './common';
+
+/** D-0605: how long a met Stranger still waits. */
+const metLeaveText = (s: GameState, m: Merc): string => { const n = metWeeksLeft(s, m); return n <= 0 ? '(leaves this week)' : `(leaves in ${n} wk)`; };
 
 /** Met Strangers, and why one can't be hired or kept now (E-0039 playtest: the hire choice just vanished when the rooms were full). */
 export function metLines(s: GameState): string[] {
   const ro = s.roster;
   if (!ro.met.length) return [];
   // D-0466, D-0467: the ticket's leans as given, each with its roll (the reveal output); who they are, as the GUI's met card draws it (X2 review)
-  const out = ['Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(unitStar(m))}: ${unitSummary(m)}\n     “${greetingOf(s, m)}”\n     Who they are: ${whoText(m)}\n     Ticket leans: ${leanResultsText(m.leans)}\n     ${m.backstory}${m.persona ? `\n     ${m.persona}` : ''}`)];
+  const out = ['Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(unitStar(m))} ${metLeaveText(s, m)}: ${unitSummary(m)}\n     “${greetingOf(s, m)}”\n     Who they are: ${whoText(m)}\n     Ticket leans: ${leanResultsText(m.leans)}\n     ${m.backstory}${m.persona ? `\n     ${m.persona}` : ''}`)];
   if (ro.met.some(m => !m.captive) && freeRooms(s) <= 0) out.push(`  ${housingFull(s, 'room')}`);
   if (ro.met.some(m => m.captive) && freePens(s) <= 0) out.push(`  ${pensFull(s)}`); // D-0428: a captive Stranger is kept into a pen
   return out;

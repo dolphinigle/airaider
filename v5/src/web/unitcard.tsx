@@ -10,6 +10,7 @@ import type { Command, GameState, StepResult } from '../engine/types';
 import { Modal, UnitCardContext, type UnitCardApi } from './kit';
 import { MercInspect, OtherInspect } from './screens/Merc';
 import { unitOf } from './screens/parts';
+import { SplashZoom } from './zoom';
 import './screens/merc.css';
 import './screens/inspector.css';
 
@@ -50,10 +51,13 @@ const findUnit = (s: GameState, id: string) => {
 
 export function UnitCardHost({ s, act, children }: { s: GameState; act: (cmd: Command) => StepResult | null; children?: ReactNode }) {
   const [id, setId] = useState<string | null>(null);
-  const api = useMemo<UnitCardApi>(() => ({ openUnit: (u: string) => setId(u) }), []);
+  const [zoom, setZoom] = useState<string | null>(null); // D-0609: the unit whose splash is zoomed
+  const api = useMemo<UnitCardApi>(() => ({ openUnit: (u: string) => setId(u), zoomUnit: (u: string) => setZoom(u) }), []);
   const close = useCallback(() => setId(null), []);
-  const u = id ? findUnit(s, id) : null;
+  const closeZoom = useCallback(() => setZoom(null), []);
+  const u = id ? findUnit(s, id) : null, z = zoom ? findUnit(s, zoom) : null;
   useEffect(() => { if (id && !u) setId(null); }, [id, u]); // the unit has left (dismissed, sold, dead): the popup closes itself
+  useEffect(() => { if (zoom && !z) setZoom(null); }, [zoom, z]);
   const route = useMemo(() => (id && u ? cardRoute(s, id) : null), [s, id, !!u]);
   const open = route ? () => { setId(null); for (const c of route) act(c); } : undefined;
   return (
@@ -62,6 +66,7 @@ export function UnitCardHost({ s, act, children }: { s: GameState; act: (cmd: Co
       <Modal open={!!u} onClose={close} title={u?.m.name ?? ''} icon="🪪" narrow testid="unit-popup">
         {u && (u.roster ? <MercInspect s={s} m={u.m} open={open} /> : <OtherInspect s={s} m={u.m} open={open} />)}
       </Modal>
+      <SplashZoom s={s} m={z?.m ?? null} roster={!!z?.roster} onClose={closeZoom} />
     </UnitCardContext.Provider>
   );
 }

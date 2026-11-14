@@ -145,6 +145,7 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
 ## Recruiting and dismissing
 - **Recruits arrive as Strangers** (recruit tickets) from the Inn, quests and the Market; Meet reveals them instantly, several at once (D-0300, D-0304, D-0320). Detail: [quests.md](quests.md).
 - **After the reveal the player hires or passes.** Hiring needs a free Dormitory room (one room per merc) (D-0300).
+- **A Stranger just met waits 3 weeks, then leaves** (D-0605; the designer, 2026-11-14: "unhired recruits should have a timer"): the week it is met and two more (`P.roster.metWeeks`, a placeholder; met after the week resolved, on the Reward or the report, its wait starts next week), then it leaves at the week's end with a report line (`NAME LEFT: nobody hired them.`; a captive Stranger the same, "nobody kept them"). Its card shows a clock chip (`⏳ 2 wk`, red `⏳ leaves this week` on its last week; the tip names the week); the text UI prints `(leaves in 2 wk)` beside the name. An unopened ticket has no timer.
 - **The roster grows by finding better recruits;** some are junk and the player dismisses them (D-0291, D-0321).
 - **Dismissing removes a merc for good** and frees its room. Mercs never sell (D-0291, D-0301). A Contracts Office merc loan sends a merc away for a week and it returns (D-0405).
 

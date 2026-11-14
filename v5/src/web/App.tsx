@@ -35,7 +35,7 @@ import { TipLayer } from './icons';
 import { PullScreen } from './pull';
 import { Gallery } from './kit/Gallery';
 import { UnitCardHost } from './unitcard';
-import { EventIntro } from './screens/common';
+import { EventIntro, KeyEventPopup, keyPending } from './screens/common';
 
 export const SAVE = 'airaider.v5.save';
 const PREFS = 'airaider.v5.prefs';
@@ -139,6 +139,7 @@ export function App() {
   const [introDone, setIntroDone] = useState('');
   const introKey = game ? `${game.seed}:${game.week}` : '';
   const closeIntro = useCallback(() => setIntroDone(introKey), [introKey]);
+  const [, setKeyTick] = useState(0); // D-0603: a key event's popup closed (its show-once mark is view state in common.tsx)
   const begin = (seed: number): void => { setRunHold(false); setFinds([]); setGame(newGame({ seed })); setPrefs(p => ({ ...p, seed })); };
   const resume = (g: GameState): void => { setRunHold(false); setFinds([]); setGame(g); };
 
@@ -158,6 +159,7 @@ export function App() {
   const toNeeds = game.phase === 'plan' && game.screen.name !== 'needs' && cs.some(c => c.cmd.t === 'back' || (c.cmd.t === 'open' && c.cmd.screen === 'needs'));
   const props: ScreenProps = { s: game, cs, send, act, toast, prefs, setPrefs, aiOn: ai.mode !== 'off', aiWait };
   const showRun = game.phase === 'run' || runHold;
+  const weekOpen = !showRun && !pull && game.phase === 'plan', keyEv = weekOpen ? keyPending(game) : undefined;
   const View = SCREENS[game.screen.name];
   if (!showRun) runBar.current = null;
   else if (!runBar.current) runBar.current = game;
@@ -178,7 +180,8 @@ export function App() {
       </main>
       <ToastLayer />
       {pull && <PullScreen s={game} events={pull} onClose={closePull} />}
-      <EventIntro s={game} open={!showRun && !pull && game.phase === 'plan' && introDone !== introKey} onClose={closeIntro} />{/* D-0547: the week's event card, once a week */}
+      {weekOpen && keyEv && <KeyEventPopup key={keyEv.id} s={game} b={keyEv} cs={cs} send={send} onDone={() => setKeyTick(x => x + 1)} />}{/* D-0603: a key event first */}
+      <EventIntro s={game} open={weekOpen && !keyEv && introDone !== introKey} onClose={closeIntro} />{/* D-0547: the week's event card, once a week */}
       <TipLayer />
     </div>
     </UnitCardHost>
