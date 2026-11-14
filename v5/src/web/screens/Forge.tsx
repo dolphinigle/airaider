@@ -11,7 +11,7 @@
 import type { Choice, GameState, Material, Merc, Relic, RelicSlotRef } from '../../engine/types';
 import { RELIC_SKILLS, RELIC_TYPES } from '../../engine/data';
 import {
-  TYPE_GLYPH, askedBy, bestForger, draftRelic, equipText, forgeLines, forgeOpen, forgePreview, lastForged, normDraft, qualityGlyph,
+  askedBy, bestForger, draftRelic, equipText, forgeLines, forgeOpen, forgePreview, lastForged, normDraft, qualityGlyph,
   skillGlyph, skillLean, skillLeans, slotFit, slotFits, slotWants, traitText, typeCostText, typeLeans, type ForgePreview, type SlotFit,
 } from '../../engine/index';
 import { KIND_ICON, buildingImg, byId, r1 } from '../look';
@@ -23,6 +23,7 @@ import { Rest, relicWhere, sameSlot, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import './forge.css';
 import { SkillIcon } from '../SkillIcon';
+import { TypeIcon } from '../TypeIcon';
 
 type Send = (c: Choice) => void;
 const MAT = KIND_ICON.material ?? '🪨';
@@ -108,7 +109,7 @@ function Anvil({ s, cs, send, p }: { s: GameState; cs: Choice[]; send: Send; p: 
     <div className="fg-key">
       <Expected p={p} />
       <span className="fg-costs">
-        {typeLine && <Chip size="sm" tone="bad" icon={TYPE_GLYPH[d.type]} n={minus(typeLine.cost * p.mult)} tip={[typeLine.label, p.short ? `×${r1(p.mult)}: the forger is short` : null]} />}
+        {typeLine && <Chip size="sm" tone="bad" icon={<TypeIcon type={d.type} />} n={minus(typeLine.cost * p.mult)} tip={[typeLine.label, p.short ? `×${r1(p.mult)}: the forger is short` : null]} />}
         {skillLine && <Chip size="sm" tone="bad" icon={<SkillIcon skill={d.skill ?? ''} />} n={minus(skillLine.cost * p.mult)} tip={[skillLine.label, p.short ? `×${r1(p.mult)}: the forger is short` : null]} />}
       </span>
     </div>
@@ -176,7 +177,7 @@ function TypeTile({ s, p, t, c, send }: { s: GameState; p: ForgePreview; t: (typ
   return (
     <button type="button" className={`fg-tile${on ? ' on' : ''}`} data-testid="forge-type" data-type={t} data-open={n.open} aria-pressed={on} disabled={!on && !c}
       {...tip(lines)} onClick={() => c && send(c)}>
-      <span className="fg-tg" aria-hidden="true">{TYPE_GLYPH[t] ?? '🏺'}</span>
+      <TypeIcon type={t} className="fg-tg" />
       {n.open > 0 && <span className="fg-tb"><Badge kind="relic" n={n.open} tip={[`${n.open} empty slot${n.open > 1 ? 's' : ''} take it`]} /></span>}
       {cost > 0 && <span className="fg-tc">{minus(cost)}</span>}
     </button>
@@ -221,7 +222,7 @@ function NewRelic({ s, r, luck, expected }: { s: GameState; r: Relic; luck: stri
   return (
     <div className={`fg-relic${ribbon ? (luck === 'lucky' ? ' up' : ' down') : ''}`} data-testid="forge-relic">
       {ribbon && <span className="fg-ribbon">{ribbon}</span>}
-      <span className="fg-rg" aria-hidden="true">{TYPE_GLYPH[r.type] ?? '🏺'}</span>
+      <TypeIcon type={r.type} className="fg-rg" />
       <span className="fg-mname" {...tip([r.name, r.type])}>{r.name}</span>
       <StarRow n={r.craftsmanship} size="lg" tip={[`Craftsmanship ${starNum(r.craftsmanship)}`, `expected ${expected}★`, `the Material's ${starNum(r.star)}`, r.text]} focus />
       <span className="fg-qs">
@@ -248,7 +249,7 @@ function Fits({ s, cs, send, r, live }: { s: GameState; cs: Choice[]; send: Send
     <div className="fg-fits" data-testid="forge-fits">
       <span className="fg-fhead" role="img" tabIndex={0} {...tip(['Where it fits', live ? 'Place it, or keep it: Stock places it later' : 'with the expected Craftsmanship; the strike adds traits'])}>🎯</span>
       {fs.length ? <div className="fg-fgrid">{fs.map((f, i) => <FitTile key={i} s={s} f={f} r={r} c={live ? cs.find(c => c.cmd.t === 'placeRelic' && c.cmd.relic === r.id && sameSlot(c.cmd.slot, f.slot)) : undefined} live={live} send={send} />)}</div>
-        : <p className="fg-empty small"><span aria-hidden="true">🎯</span> No slot takes {TYPE_GLYPH[r.type]}</p>}
+        : <p className="fg-empty small"><span aria-hidden="true">🎯</span> No slot takes <TypeIcon type={r.type} /></p>}
     </div>
   );
 }
@@ -269,7 +270,7 @@ function FitTile({ s, f, r, c, live, send }: { s: GameState; f: SlotFit; r: Reli
           : m ? <PortraitCard m={m} size="sm" name={false} level={false} tip={[]} />
             : <span className="fg-fnone" aria-hidden="true">{KIND_MARK[f.slot.kind]}</span>}
         {KIND_MARK[f.slot.kind] && (b || m) && <span className="fg-fk" aria-hidden="true">{KIND_MARK[f.slot.kind]}</span>}
-        {f.cur && <span className="fg-fcur" aria-hidden="true">{TYPE_GLYPH[f.cur.type] ?? '🏺'}</span>}
+        {f.cur && <span className="fg-fcur" aria-hidden="true"><TypeIcon type={f.cur.type} /></span>}
       </span>
       {wants.length > 0 && <span className="fg-wants" aria-hidden="true">{wants.map((w, i) => <span key={i} className={fit.held[i] ? 'hit' : ''}>{qualityIcon(w.group, w.value, qualityGlyph(w.group, w.value))}</span>)}</span>}
       {f.gain != null

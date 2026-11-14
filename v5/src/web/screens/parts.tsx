@@ -4,6 +4,7 @@
 
 import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Lean, Material, Merc, Quality, Quest, Relic, RelicSlotRef, Want } from '../../engine/types';
+import { TypeIcon } from '../TypeIcon';
 import { ATTR_GLYPH, RELIC_NODE, TYPE_GLYPH, askText, equipText, qualityGlyph, relicIn, slotAsk, slotFits, slotName, slotOpen, slotFit, slotWants, traitGlyph, traitText, traitWants, unfitText, skillLeans, typeCostText, typeLeans, type GoodLine, type SlotFit } from '../../engine/index';
 import { LeanChip, QualityStar, StarRow, starNum, tipProps } from '../icons';
 import { MOD_ICON, TYPE_ICON, buildingImg, goodIcon, r1 } from '../look';
@@ -96,7 +97,7 @@ function PlaceRow({ s, c, slot, send, done }: { s: GameState; c: Choice; slot: R
   const m = slot.kind === 'equip' ? s.roster.mercs.find(x => x.id === slot.unit) : undefined;
   return (
     <button type="button" className="rs-pick" data-testid="relic-pick" {...tip([c.label, ...(dims.length ? [`dims next week: ${dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}`] : [])], { named: true })} onClick={() => { done(); send(c); }}>
-      <span className="rs-pic" aria-hidden="true">{r ? TYPE_GLYPH[r.type] ?? '🏺' : '🏺'}</span>
+      <TypeIcon type={r?.type} className="rs-pic" />
       <span className="rs-pname">{r?.name ?? cmd.relic}</span>
       {r && <StarRow n={r.craftsmanship} size="xs" tip={false} />}
       {pv?.score != null && <Chip size="sm" icon="🎯" n={pv.score} tip={['Fit', `${r1(pv.score)}`, r ? `holds ${slotFit(r, slotWants(s, slot)).hits} of ${slotWants(s, slot).length} wants` : null]} />}
@@ -109,15 +110,15 @@ function PlaceRow({ s, c, slot, send, done }: { s: GameState; c: Choice; slot: R
 
 /**
  * A relic socket (building, room, cell or a merc's equipped slot, D-0300, D-0427; ui-language.md "RelicSocket"): a Slot with the
- * placed relic's Type icon and Craftsmanship stars, or the asked Type's icon faint when empty; the wants as icons in the tip; the fit
+ * placed relic's Type picture and Craftsmanship stars, or the asked Type's picture faint when empty, fainter under the lock (D-0589); the wants as icons in the tip; the fit
  * as ✓ or a mini Gauge; place and swap from a Popover of the listed choices with their fit and gain chips; take out as × (the listed
  * choice). A closed slot shows nothing, or with `closed` a locked Slot with the reason in its tip.
  */
 export function RelicSocket({ s, cs, send, slot, closed }: { s: GameState; cs: Choice[]; send: Send; slot: RelicSlotRef; closed?: boolean }) {
   const [at, setAt] = useState<HTMLElement | null>(null);
-  const ask = slotAsk(s, slot), askIcon = ask[0] ? TYPE_GLYPH[ask[0]] ?? '🏺' : '🏺'; // the first asked Type's icon; every one is in the tip
+  const ask = slotAsk(s, slot), askPic = <TypeIcon type={ask[0]} className="k-slot-pic" />; // D-0589: one Type (an old save's second one is in the tip)
   if (!slotOpen(s, slot)) return closed ? <span className="rsock" data-testid="relic-socket">
-    <Slot state="locked" size="sm" label="Relic slot" tip={['Relic slot not open', slot.kind === 'building' ? `opens with ${RELIC_NODE}` : 'opens with an upgrade on Research', `takes ${askText(s, slot)}`]} />
+    <Slot state="locked" size="sm" label="Relic slot" tip={['Relic slot not open', slot.kind === 'building' ? `opens with ${RELIC_NODE}` : 'opens with an upgrade on Research', `takes ${askText(s, slot)}`]}>{ask.length > 0 && askPic}</Slot>
   </span> : null;
   const r = relicIn(s, slot), wants = slotWants(s, slot);
   const place = cs.filter(c => c.cmd.t === 'placeRelic' && sameSlot(c.cmd.slot, slot));
@@ -135,8 +136,8 @@ export function RelicSocket({ s, cs, send, slot, closed }: { s: GameState; cs: C
   return (
     <span className="rsock" data-testid="relic-socket">
       {r
-        ? <Slot state="filled" size="sm" label={lines[0]!} tip={lines} onClick={open}><span className="rs-in"><span className="rs-ic" aria-hidden="true">{TYPE_GLYPH[r.type] ?? '🏺'}</span><StarRow n={r.craftsmanship} size="xs" tip={false} /></span></Slot>
-        : <Slot state={place.length ? 'empty' : 'ghost'} size="sm" icon={askIcon} label={lines[0]!} tip={lines} onClick={open} />}
+        ? <Slot state="filled" size="sm" label={lines[0]!} tip={lines} onClick={open}><span className="rs-in"><TypeIcon type={r.type} className="rs-ic" /><StarRow n={r.craftsmanship} size="xs" tip={false} /></span></Slot>
+        : <Slot state={place.length ? 'empty' : 'ghost'} size="sm" icon={askPic} label={lines[0]!} tip={lines} onClick={open} />}
       {r && slot.kind !== 'equip' && <Fit r={r} wants={wants} />}
       {take && <button type="button" className="rs-x" aria-label={`Take ${r!.name} out`} {...tip([take.label], { named: true })} onClick={() => send(take)}>×</button>}
       <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={r ? 'Swap' : 'Place'} testid="relic-pop">
@@ -200,7 +201,7 @@ export function RelicChips({ r }: { r: Relic }) {
 export function RelicCard({ r, s, children, luck, expected }: { r: Relic; s: GameState; children?: ReactNode; luck?: string; expected?: number }) {
   return (
     <div className="relcard">
-      <div className="row spread"><span><b>🏺 {r.name}</b> <span className="note">· {r.type} · L{r.level}</span></span><span className="chip">{relicWhere(s, r)}</span></div>
+      <div className="row spread"><span><b><TypeIcon type={r.type} /> {r.name}</b> <span className="note">· {r.type} · L{r.level}</span></span><span className="chip">{relicWhere(s, r)}</span></div>
       <div className="row">Craftsmanship <StarRow n={r.craftsmanship} size="lg" tip={[`Craftsmanship ${starNum(r.craftsmanship)}`]} focus />
         {expected != null && <span className="note small row">(shown {expected}★, Material <Stars n={r.star} />)</span>}
         {luck && <span className={luck === 'lucky' ? 'lucky' : luck === 'unlucky' ? 'unlucky' : 'note small'}>{luck}</span>}</div>

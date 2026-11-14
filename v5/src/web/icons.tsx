@@ -14,6 +14,7 @@ import {
 import { tip } from './kit/tip';
 import { Modal } from './kit/frames';
 import { qualityIcon } from './AttrIcon';
+import { TypeIcon } from './TypeIcon';
 import { SkillIcon } from './SkillIcon';
 import './icons.css';
 
@@ -203,7 +204,7 @@ export function IconKey({ dark }: { dark?: boolean }) {
             {it(<Icon shape="battle" glyph={<SkillIcon skill="Melee" />} />, 'Battle skill')}
             {it(<Icon shape="trait" glyph={traitGlyph('body', 'Strong')} />, 'Trait')}
             {it(<Icon shape="quality" glyph={qualityGlyph('Element', 'Fire')} />, 'Found quality')}
-            {it(<Icon shape="type" glyph="🔧" />, 'Material Type')}
+            {it(<Icon shape="type" glyph={<TypeIcon type="Tool" />} />, 'Material Type')}
             {it(<Icon shape="base" glyph={BASE_GLYPH} />, 'Base star (becomes Craftsmanship)')}
           </div></section>
           <section><h3>Marks</h3><div className="kgrid">

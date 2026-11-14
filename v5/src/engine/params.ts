@@ -397,8 +397,8 @@ export const P = {
 
   // ------------------------------------------------------------ Type-gated relic slots and the equipped relic (D-0427, forge.md rule 10; readings D-0431)
   slots: {
-    askTwo: 0.35,            // D-0431 sketch: a slot asks "A or B" this often, else one Type (dealt from s.rng when the building is built or the merc is made)
-    // D-0431 (Claude's reading): the Types each kind of slot is dealt from. Rooms take what furnishes a room, cells what holds a
+    // D-0431 (Claude's reading), D-0589: a slot asks exactly one Type, dealt from its kind's list from s.rng when the building
+    // is built or the merc is made. Rooms take what furnishes a room, cells what holds a
     // thrall (D-0299: "Cell relics (Restraint Type)"), the equipped slot what a merc carries; a building any but Restraint
     askTypes: {
       building: ['Furniture', 'Decor', 'Tool', 'Literature', 'Baubles', 'Equipment', 'Provision'],

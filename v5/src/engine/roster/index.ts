@@ -384,12 +384,12 @@ function randomWant(r: RngState): Want {
 }
 
 /**
- * D-0427 (forge.md rule 10), D-0431: deal the Type(s) a relic slot asks for, from `r` (s.rng when the slot is made: a building
- * when built, a merc's room and equipped slots when the merc is made): one Type of the kind's list, "A or B" P.slots.askTwo of the time.
+ * D-0427 (forge.md rule 10), D-0431, D-0589: deal the one Type a relic slot asks for, from `r` (s.rng when the slot is made: a
+ * building when built, a merc's room and equipped slots when the merc is made): one Type of the kind's list. Kept a list (one
+ * entry; [] where there is no slot) so a save from before D-0589 with an "A or B" ask still loads.
  */
 export function dealAsk(r: RngState, kind: keyof typeof P.slots.askTypes): RelicType[] {
-  const list = P.slots.askTypes[kind] as readonly RelicType[], first = pick(r, list);
-  return chance(r, P.slots.askTwo) ? [first, pick(r, list.filter(x => x !== first))] : [first];
+  return [pick(r, P.slots.askTypes[kind] as readonly RelicType[])];
 }
 
 /**

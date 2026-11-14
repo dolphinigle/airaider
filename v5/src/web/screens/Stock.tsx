@@ -12,6 +12,7 @@ import { BUILDINGS } from '../../engine/data';
 import { TYPE_GLYPH, equipText, previewWeek, projectDims, slotFit, slotFits, slotName, slotWants, stockView, traitText, type GoodLine, type SlotFit } from '../../engine/index';
 import { buildingImg, cap, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';
+import { TypeIcon } from '../TypeIcon';
 import { StarRow, starNum } from '../icons';
 import { Chip, CountUp, IconBtn, Popover, PortraitCard, ScreenHead, Tabs, num, tip, type TipLines } from '../kit';
 import { MaterialChips, QChip, Rest, sameSlot } from './parts';
@@ -85,12 +86,11 @@ function SlotThumb({ s, slot }: { s: GameState; slot: RelicSlotRef }) {
     : <span className="st-thumb sm st-thic" aria-hidden="true">{slot.kind === 'room' ? '🛏' : '⛓'}</span>;
 }
 
-/** The big picture of a relic or a Material: its icon, with the relic's Type as a round corner token. */
-function ItemPic({ icon, type, lines }: { icon: string; type?: string; lines: TipLines }) {
+/** The big picture of a relic or a Material: a relic's Type picture (D-0589), a Material's icon. */
+function ItemPic({ icon, lines }: { icon: ReactNode; lines: TipLines }) {
   return (
     <span className="st-pic" role="img" {...tip(lines)}>
-      <span className="st-picic" aria-hidden="true">{icon}</span>
-      {type && <span className="st-type" aria-hidden="true">{TYPE_GLYPH[type] ?? '🏺'}</span>}
+      {typeof icon === 'string' ? <span className="st-picic" aria-hidden="true">{icon}</span> : icon}
     </span>
   );
 }
@@ -151,7 +151,7 @@ function RelicItem({ s, r, cs, send }: { s: GameState; r: Relic; cs: Choice[]; s
   return (
     <article className={`st-card${r.slot ? '' : ' loose'}`} data-testid="relic-card">
       <div className="st-top">
-        <ItemPic icon="🏺" type={r.type} lines={[r.name, `${TYPE_GLYPH[r.type] ?? ''} ${r.type}`, `Craftsmanship ${starNum(r.craftsmanship)}`, r.text]} />
+        <ItemPic icon={<TypeIcon type={r.type} className="st-picic" />} lines={[r.name, `${TYPE_GLYPH[r.type] ?? ''} ${r.type}`, `Craftsmanship ${starNum(r.craftsmanship)}`, r.text]} />
         <div className="st-id">
           <span className="st-name">{r.name}</span>
           <StarRow n={r.craftsmanship} size="md" tip={[`Craftsmanship ${starNum(r.craftsmanship)}`]} focus />

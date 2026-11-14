@@ -1,0 +1,164 @@
+[
+ {
+  "icon": "furniture",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.484,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 1,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "decor",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.759,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "tool",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.442,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 1,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "literature",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.539,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 1,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "baubles",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.423,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.004
+  ],
+  "magentaPx": 3,
+  "magentaShare": 0.0001
+ },
+ {
+  "icon": "restraint",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.363,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.004
+  ],
+  "magentaPx": 2,
+  "magentaShare": 0.0001
+ },
+ {
+  "icon": "equipment",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.576,
+  "bboxCentreOffset": [
+   -0.004,
+   -0.002
+  ],
+  "magentaPx": 2,
+  "magentaShare": 0.0001
+ },
+ {
+  "icon": "provision",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.617,
+  "bboxCentreOffset": [
+   0.0,
+   0.0
+  ],
+  "magentaPx": 0,
+  "magentaShare": 0.0
+ },
+ {
+  "icon": "relic",
+  "size": "256x256",
+  "cornersAlpha": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "borderMaxAlpha": 0,
+  "coverage": 0.41,
+  "bboxCentreOffset": [
+   -0.002,
+   -0.002
+  ],
+  "magentaPx": 1,
+  "magentaShare": 0.0
+ }
+]

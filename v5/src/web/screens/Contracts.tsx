@@ -6,7 +6,7 @@
 // (a ghost slot of the ask when none match); a Captive buyer's weeks left as ⏳ pips; ✕ declines. Every number is the engine's
 // (the offer's stamped terms, payFactor, loanCandidates, relicMatches, captiveMatches, the choices' previews); every press a listed choice.
 
-import { OFFICE, TYPE_GLYPH, baseLevel, boardSize, buyerWeeks, captiveDear, captiveMatches, captiveNear, captivePrice, closedReason, effLevelText, loanCandidates, payFactor, payRule, relicMatches, traitGlyph, unknownValue } from '../../engine/index';
+import { OFFICE, baseLevel, boardSize, buyerWeeks, captiveDear, captiveMatches, captiveNear, captivePrice, closedReason, effLevelText, loanCandidates, payFactor, payRule, relicMatches, traitGlyph, unknownValue } from '../../engine/index';
 import type { SkillName } from '../../engine/data';
 import type { Choice, GameState, Offer } from '../../engine/types';
 import { SKILL_ICON, goodIcon, r1 } from '../look';
@@ -18,6 +18,7 @@ import { Rest, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import './training.css';
 import { SkillIcon } from '../SkillIcon';
+import { TypeIcon } from '../TypeIcon';
 
 type Cs = Pick<ScreenProps, 's' | 'cs' | 'send'>;
 const KIND: Record<Offer['kind'], { icon: string; name: string; rule: string }> = {
@@ -65,8 +66,8 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
         : <Slot state="ghost" size="sm" icon={icon} label="Nobody qualifies" tip={['Nobody qualifies', `${o.skill} ${o.level} as a BASE level`, 'training spreads a skill, work raises it']} />;
     }
   } else if (o.kind === 'relic') {
-    const icon = TYPE_GLYPH[o.type] ?? '🏺';
-    want = <span className="ct-want" {...tip([`${o.type} relic`, `${o.star}★ or better`])}><span aria-hidden="true">{icon}</span><StarRow n={o.star} size="xs" tip={false} /></span>;
+    const icon = <TypeIcon type={o.type} className="k-slot-pic" />;
+    want = <span className="ct-want" {...tip([`${o.type} relic`, `${o.star}★ or better`])}><TypeIcon type={o.type} /><StarRow n={o.star} size="xs" tip={false} /></span>;
     get = gold(o.price);
     if (open) {
       const held = relicMatches(s, o).map(r => ({ r, c: pick('relic', r.id) })).filter(x => x.c);
@@ -76,7 +77,7 @@ function Notice({ s, cs, send, o, n }: Cs & { o: Offer; n: number }) {
           const pv = c!.preview as { floor?: number; placedIn?: string | null } | undefined;
           return (
             <button key={r.id} type="button" className="ct-tile" data-testid="relic-pick" {...tip([r.name, `Market floor ${pv?.floor ?? unknownValue(r.star, r.level)}`, pv?.placedIn ? `leaves ${pv.placedIn}` : null, 'Tap to sell for good'], { named: true })} onClick={() => send(c!)}>
-              <span className="ct-tic" aria-hidden="true">{TYPE_GLYPH[r.type] ?? '🏺'}</span>
+              <TypeIcon type={r.type} className="ct-tic" />
               <StarRow n={r.star} size="xs" tip={false} />
               {pv?.placedIn && <span className="k-corner"><Badge kind="pin" tip={['Placed', pv.placedIn]} /></span>}
             </button>

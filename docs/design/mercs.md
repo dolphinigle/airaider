@@ -200,7 +200,7 @@ Every relic has the same shape (D-0299, D-0427):
 
 ### Relic slots and the rating
 - **Where:** one relic slot per building and one per thrall's cell (D-0428); a merc has two, a room relic slot (raises Morale) and one equipped relic slot (D-0300, D-0303, D-0427). When each opens: [base.md](base.md).
-- **Slots are Type-gated** (D-0427): each asks for one Type or two ("A or B"), picked by the engine or the AI (with the AI off, the engine deals it), and takes only a relic of that Type.
+- **Slots are Type-gated** (D-0427): each asks for exactly one Type (D-0589), shown as that Type's picture, picked by the engine or the AI (with the AI off, the engine deals it), and takes only a relic of that Type.
 - **Score = Craftsmanship stars + the stars of every wanted quality the relic has,** plus trait bonuses; more is better, nothing caps at a grade (D-0299, D-0300, D-0427).
 - **What a slot wants** (D-0299, D-0303, D-0427): a Type to fit (a gate, not a want), then wants that raise the score:
   - A building's slot: its Job's skill, the Style its theme sets, and one random want from the engine.
