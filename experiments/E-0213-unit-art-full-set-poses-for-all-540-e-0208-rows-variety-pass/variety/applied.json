@@ -17970,5 +17970,149 @@
    "shocked": "flustered: a scowl, coughing in a little puff of green smoke, one eye shut against it"
   },
   "why": "redraw 2: the heavy blush in every face read young"
+ },
+ {
+  "src": "fixes-sheet1.json",
+  "id": "orc-woman/survival",
+  "path": "clothes",
+  "before": "a sun-faded torn sailor's shirt knotted under her bust, a bare midriff, frayed canvas cut-off shorts, a rope belt, a sand-colored bandana, bare feet",
+  "new": "a sun-faded sailor's shirt of heavy navy-striped canvas knotted under her bust, the bust fully covered, a bare midriff, frayed canvas cut-off shorts, a rope belt, a sand-colored bandana, bare feet",
+  "why": "sheet check: dirt spots on the thin white shirt read as nipples"
+ },
+ {
+  "src": "fixes-sheet1.json",
+  "id": "orc-woman/faith",
+  "path": "body",
+  "before": "a slender, wiry adult build: bare muscled arms, a small firm bust, a slim waist, long strong legs",
+  "new": "a tall, strong, curvy adult build: bare muscled arms, a full bust, a slim waist, wide hips, long strong legs",
+  "why": "sheet check: the figure read young (slender, small bust, sunny devoted cues)"
+ },
+ {
+  "src": "fixes-sheet1.json",
+  "id": "orc-woman/faith",
+  "path": "face",
+  "before": "a short fluffy honey-brown bob, warm sunny-green orc skin, big sincere brown eyes, a wide devoted grin, two small lower tusks, a mature face",
+  "new": "a short honey-brown bob, warm sunny-green orc skin, sincere brown eyes under strong brows, high cheekbones, a wide devoted grin, two lower tusks, a mature woman in her thirties",
+  "why": "sheet check: the face read young"
+ },
+ {
+  "src": "fixes-sheet1.json",
+  "id": "catkin-woman/faith",
+  "path": "body",
+  "before": "a slender, graceful adult build: long legs, a slim waist, a modest bust, soft white cat ears with black patches and a long white cat tail with a black tip",
+  "new": "a tall, graceful, curvy adult build: long legs, a slim waist, a full bust, wide hips, soft white cat ears with black patches and a long white cat tail with a black tip",
+  "why": "sheet check: the figure read as a little girl (slender, modest bust, gentle cues)"
+ },
+ {
+  "src": "fixes-sheet1.json",
+  "id": "catkin-woman/faith",
+  "path": "face",
+  "before": "a human face with no fur, long straight black hair tied low with a white paper ribbon, pale skin, gentle dark eyes, a soft smile, a mature face",
+  "new": "a human face with no fur, long straight black hair tied low with a white paper ribbon, pale skin, calm narrow dark eyes, high cheekbones, a serene smile, a mature woman in her thirties",
+  "why": "sheet check: the face read young"
+ },
+ {
+  "src": "fixes-sheet1.json",
+  "id": "wolfkin-woman/fae",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting with her knees drawn up and her arms round them, her chin on her knees, swaying gently to a tune only she hears, a few fairy lights drifting over her",
+   "a": "swaying to one side, eyes closed, humming",
+   "b": "swaying back, one wolf ear flicking"
+  },
+  "new": {
+   "pose": "sitting with her legs folded to one side and her skirt smoothed over them, one hand propping her, swaying gently to a tune only she hears, a few fairy lights drifting over her",
+   "a": "swaying to one side, eyes closed, humming",
+   "b": "swaying back, one wolf ear flicking"
+  },
+  "why": "sheet check: knees drawn up in the short skirt drew an upskirt"
+ },
+ {
+  "src": "fixes-sheet1.json",
+  "id": "wolfkin-woman/artistry",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting with her knees drawn up, the gold lyre beside her, one hand at her throat, silently mouthing the words of a battle song",
+   "a": "mouthing, eyes closed",
+   "b": "a flustered glance to the right"
+  },
+  "new": {
+   "pose": "kneeling in seiza on her heels, the gown smoothed over her knees, the gold lyre leaning against her lap, one hand at her throat, silently mouthing the words of a battle song",
+   "a": "mouthing, eyes closed",
+   "b": "a flustered glance to the right"
+  },
+  "why": "sheet check: knees drawn up in the slit gown drew an upskirt"
+ },
+ {
+  "src": "fixes-sheet1.json",
+  "id": "elf-woman/elemental-magic",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting with her knees drawn up and her arms round them, the staff leaning upright against her shoulder, chin on her knees, sulking, a tiny frost cloud hanging beside her face",
+   "a": "a sulky pout, frost flakes falling",
+   "b": "a languid sigh, the cloud melting into petals"
+  },
+  "new": {
+   "pose": "sitting with her legs folded to one side under the gown, the staff leaning upright against her shoulder, one hand propping her chin, sulking, a tiny frost cloud hanging beside her face",
+   "a": "a sulky pout, frost flakes falling",
+   "b": "a languid sigh, the cloud melting into petals"
+  },
+  "why": "sheet check: knees drawn up in the slit gown drew bare thighs to the crotch"
+ },
+ {
+  "src": "fixes-sheet1.json",
+  "id": "human-woman/polearm",
+  "path": "clothes",
+  "before": "a fitted white sleeveless top with a high collar and bare shoulders, a black lacquered breastplate, a sky-blue hakama skirt split to the hip on both sides showing her long legs in black thigh-high stockings, a sky-blue waist sash, black lacquered arm guards and greaves",
+  "new": "a fitted white sleeveless top with a high collar and bare shoulders, a black lacquered breastplate, a sky-blue hakama split on both sides over fitted black shorts, black thigh-high stockings, a sky-blue waist sash, black lacquered arm guards and greaves",
+  "why": "sheet check: lace briefs showed through the hakama split in the walk"
+ },
+ {
+  "src": "fixes-sheet1.json",
+  "id": "human-man/animal-handling",
+  "path": "clothes",
+  "before": "a skintight barn-red squire's arming doublet laced to tight buckskin hose with points, hugging his huge chest and thighs, a hand-me-down mail collar, the doublet's short heavy quilted skirt over the front, pushed out round and full, scuffed saddle-brown riding boots",
+  "new": "a barn-red squire's arming doublet fitted over his huge chest, its short heavy quilted skirt hanging over the front to mid-thigh, full at the front, saddle-brown leather breeches loose at the hips, a hand-me-down mail collar, scuffed saddle-brown riding boots",
+  "why": "sheet check: skin-toned tight hose read as bare legs and drew a lump at the crotch"
+ },
+ {
+  "src": "fixes-sheet1.json",
+  "id": "dragonkin-woman/unorthodox-melee",
+  "path": "clothes",
+  "before": "a sleek peacock-teal silk gown cut out at the waist on both sides, a high jeweled collar, a long slit to the hip, a sheer saffron veil hanging from her horns down her back, silver bangles, soft slippers",
+  "new": "a peacock-teal brocade gown with a fitted bodice that fully covers the bust, cut out at the waist on both sides, a high jeweled collar, a slit to mid-thigh over fitted teal shorts, a sheer saffron veil hanging from her horns down her back, silver bangles, soft slippers",
+  "why": "sheet check: the clingy silk showed a nipple point"
+ },
+ {
+  "src": "fixes-sheet1.json",
+  "id": "catkin-woman/elemental-magic",
+  "path": "clothes",
+  "before": "a skin-tight white bodysuit wound diagonally with rainbow ribbons that trail loose at her wrists and hips, a ribboned flower crown between her ears, soft violet-laced slippers",
+  "new": "a white bodysuit with a fitted, padded white bodice over the bust, wound diagonally with rainbow ribbons that trail loose at her wrists and hips, a short white skirt over the hips, a ribboned flower crown between her ears, soft violet-laced slippers",
+  "why": "sheet check: a nipple dot on the skin-tight white bodysuit in 8 boxes"
+ },
+ {
+  "src": "fixes-sheet1.json",
+  "id": "catkin-man/natural-weapons",
+  "path": "poses.leisure",
+  "before": "crouched on all fours in a long lazy cat stretch, forepaws flat on the ground far in front, rump and tail up, back dipped, eyes shut in bliss",
+  "new": "crouched on all fours in a long lazy cat stretch, side-on, forepaws flat on the ground far in front, rump and tail up, back dipped, the red breechclout and rope belt in place, eyes shut in bliss",
+  "why": "sheet check: the breechclout vanished in the stretch"
+ },
+ {
+  "src": "fixes-sheet1.json",
+  "id": "dragonkin-man/unarmed",
+  "path": "clothes",
+  "before": "black fighting shorts cut high on his thick thighs, a rope belt with a short heavy black canvas flap hanging from it over the front, pushed out round and full, white tape wrapped round his fists and ankles, his scaled chest bare",
+  "new": "baggy black fighting trousers loose at the hips, a rope belt with a long heavy black canvas flap hanging from it over the front to mid-thigh, full at the front, white tape wrapped round his fists and ankles, his scaled chest bare",
+  "why": "sheet check: high-cut shorts drew a lump beside the flap (D-0588)"
+ },
+ {
+  "src": "fixes-sheet2.json",
+  "id": "elf-man/unarmed",
+  "path": "clothes",
+  "before": "bare-chested, a short heavy jade-green hakama-style kilt split at the sides over snug shorts, the kilt's front panel full at the front, flour dusting his forearms, iron knuckle guards, bare feet",
+  "new": "bare-chested, a heavy jade-green hakama-style kilt to the knee, its front panel stitched closed and full at the front, over loose jade-green trousers, flour dusting his forearms only, iron knuckle guards, bare feet",
+  "why": "sheet check: the split kilt swung aside in the walk and a flour streak landed on the snug shorts' crotch"
  }
 ]

@@ -1,0 +1,42 @@
+{
+  "redraw": {
+    "two-handed-graceful": "idle A, idle B and walk A: the long nodachi blade angled down-right runs past the box's right line, so its tip shows in the next box and is sliced off when cut (about x250-285 y300-330 in idle A). The serious, hurt and attack boxes are fine",
+    "polearm": "wind-up: the glaive's curved blade, held low behind her, runs past the right line into the attack box (about x760-800 y935-950). The blade tip is sliced when cut",
+    "weapon-and-shield": "attack: two maces. One is swung back in her left hand and a second spiked head sits beside the shield on the right; the spec gives one mace swung level beside the shield. Rest B: the tower shield the spec plants beside her is gone (rest A has it), and two mace heads lie at her sides. Hurt: under the torn sash, a patch of bare skin shows at the crotch front between the faulds (about x395 y615), half hidden by a plate",
+    "dual-wield": "attack: a broken limb. Her upper leg ends in a fist gripping a third curved dagger instead of a boot (about x880 y720), so she holds three daggers. Hurt: below the belt the teal bodysuit turns into a pale grey-blue brief-like panel over torn tights at the crotch (about x395 y600). The spec rips only one sleeve and the thigh",
+    "single-weapon": "walk B: the katana is gone. Walk A carries it upright against her shoulder, so it pops in and out of the walk cycle. Victory also drops the sheathed katana the spec puts at her hip",
+    "unorthodox-melee": "work B: the sickle and the weighted chain are both gone (the spec tucks the sickle in her obi and loops the chain at her hip; work A shows the sickle at her hip). The leisure box also shows no sickle",
+    "elemental-magic": "a small dark dot sits at the apex of her left breast (viewer's left) on the white bodysuit. It shows in idle A, idle B, serious, victory, walk A/B, wind-up and attack (about x135 y195 in idle A) and reads as a nipple through light cloth. The splash check noted faint outlines; on the sheet it's a distinct point",
+    "faith": "not an adult: the sheet figure reads as a little girl. She has a round child's face with big eyes and no bust under the crossed robe; the splash's mature face and grown build are missing. Same pattern as orc-woman faith (shrine-maiden/devout spec, gentle soft-smile wording)",
+    "unorthodox-spirit": "hurt: the black bodysuit is gone from the torso. Her pale midriff is bare, the bust is covered only by lace straps and her hand, and a light grey brief shows at the crotch (about x395 y590). The spec tears only the veil-cape and the bodysuit at one thigh",
+    "cooking": "the rolling pin is missing in leisure, victory, work A and work B, where the spec tucks it in her apron tie. Only the hands' props show (calendar, tart, piping bag). Idle, serious, walk and the attack keep it",
+    "crafting": "the saw is missing in leisure (the spec leans it beside her) and in work A and work B (the spec hangs it at her belt). Idle, serious, victory and walk keep it, so it pops in and out",
+    "tailoring": "hurt: the front slit parts at the crotch and a white lace panty patch shows between her bare upper thighs (about x400 y560). The spec tears only the chemise sleeves, the lace hem and one stocking",
+    "smithing": "serious: the forge hammer held out to the right runs over the right line; the line cuts through the hammer head (about x255 y510-545) and its far end shows in the hurt box's left edge. Also fix in the redraw: dark soot spots on the dusty-rose shirt, one star-shaped mark near the middle of her left breast in idle A/B (about x130 y185)"
+  },
+  "note": {
+    "two-handed-heavy": "the wind-up hammer head sits flush on the left line and the serious hammer head touches the right line, both with their outlines intact. Hurt: the breastplate shrinks to small cups, covered",
+    "natural-weapons": "redo1 sheet: one tail in every box, hurt covered (torn at the midriff and thigh). The attack tail runs near the left line",
+    "throwing": "the leotard plunges to the sternum (the spec has a high collar), as on the splash",
+    "unorthodox-ranged": "hurt: the bolas hang by her boot instead of clutched to her chest",
+    "fire-magic": "rest A/B: the ruby tip and its flame touch the left line. Wind-up: the fire glow crosses the left line slightly, but the ruby stays inside",
+    "frost-magic": "redo1 sheet: the skirt stays closed over the shorts in every box. Serious: her hair touches the left line",
+    "lightning-magic": "hurt: the torn leggings bare the inner thighs right below the leotard's crotch; the leotard covers",
+    "holy": "small gold fleur embroidery is scattered over the white bodice cups. It's a pattern, not a spot at the apex. The bodice opens in a cleavage window (the spec has a high collar). Wind-up: the bell touches the left line",
+    "spirit-nature": "walk A/B: no tiger spirit (the walk lines don't place it, so it's allowed)",
+    "animal-companion": "walk A/B: no lynx (the walk lines don't place it)",
+    "blood-magic": "redo1 sheet: the satin cups have a dark crease across the middle of each cup in several boxes. It reads as a fabric fold, with no nipple shape",
+    "lore": "borderline young at sheet size: a flat front under the high coat and a round face, but the heels and posture keep her adult. Not as young as faith",
+    "negotiation": "the skirt is drawn split up the front to the waist (the spec slits it high at one side). The crotch is covered by sheer tights with a tassel over it in every box. Leisure shows no scroll",
+    "leadership": "hurt: the purple riding boots turn brown. Wind-up: the flag reaches the left line, inside",
+    "intimidation": "the jerkin opens in a cleavage window (the spec has a high collar). The tight leather breeches show a mild crotch seam, covered",
+    "roguery": "redo1 sheet. Hurt: the grey thigh boots and striped legs become brown torn trousers and brown boots (a change of outfit, not tears). The leotard still covers",
+    "animal-handling": "hurt: the shorts turn grey; the bodice is torn but covered",
+    "doctor": "the tight white breeches show a centre crotch seam in serious, victory and work, as on the splash (covered)",
+    "alchemy": "hurt: the coat is torn open across the chest down to a grey undershirt (the spec tears the hem and a sleeve). Covered, no nipple",
+    "firearm": "the black breeches have a lighter grey crotch panel in idle, leisure and victory. It reads as a gusset and is covered, but might read as underwear at a glance",
+    "crossbow": "rest A/B: the tail touches the left line with its outline intact. Hurt: the boots turn brown",
+    "bow": "wind-up: the arrow is at full draw (the spec says half drawn)",
+    "_heights": "the auto-check flags heads up to +25% above the line, all from ears, hair buns or raised weapons. Every standing head sits within a head's height of the line"
+  }
+}

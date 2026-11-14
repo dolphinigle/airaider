@@ -1,0 +1,127 @@
+{
+ "redraw": {
+  "alchemy": {
+   "class": "frame",
+   "what": "rest A: the bubbling flask the spec sets beside him is missing (rest B holds it up, so it pops in between the pair)"
+  },
+  "animal-handling": {
+   "class": "frame",
+   "what": "outfit change in two paired frames: idle B's jacket chest turns a brown-tan patch (idle A is green), and work A's right sleeve turns maroon (work B green); both flicker in the animation (raw/redo1 sheet)"
+  },
+  "athletics": {
+   "class": "frame",
+   "what": "wind-up: the billhook's hooked blade runs past the box's left line into the walk B box (about 45 px of blade sliced off)"
+  },
+  "crafting": {
+   "class": "frame",
+   "what": "rest A and B: the snare trap the spec lays beside him is missing (only a scrap of chain), and the mallet on the ground is drawn as a double-headed dumbbell"
+  },
+  "draconic": {
+   "class": "frame",
+   "what": "wind-up: the spear's butt end runs past the box's left line into the walk B box (about 30 px of shaft sliced off)"
+  },
+  "fae": {
+   "class": "frame",
+   "what": "serious: the scepter's thorny head runs past the box's right line into the hurt box (its tip sliced; about 20 px shows on the far side)"
+  },
+  "firearm": {
+   "class": "frame",
+   "what": "hurt: no pistol at all (the spec has one pistol clutched to his chest; the hand clutches nothing), so the weapon vanishes in the hurt frame"
+  },
+  "holy": {
+   "class": "frame",
+   "what": "serious: the spear of light's point is sliced flat by the box's right line (still about 16 px thick at x=254, nothing beyond), so the spearhead has no tip"
+  },
+  "intimidation": {
+   "class": "frame",
+   "what": "idle B: the mace is gone (idle A holds it head-down by his boot; it pops out in the idle loop); wind-up: the mace's spiked head runs past the box's left line into the walk B box (most of the head sits outside its box)"
+  },
+  "leadership": {
+   "class": "frame",
+   "what": "serious: the baton pointed right runs about 30 px past the box's right line into the hurt box; wind-up: the furled banner's cloth is sliced flat by the box's left line (cut edge about 180 px tall)"
+  },
+  "lore": {
+   "class": "frame",
+   "what": "work B: the brass astrolabe is gone (work A holds it to his eye; the spec lowers it in B, so it pops out in the work loop); victory also drops it (spec: chart and astrolabe in one hand, only the chart drawn)"
+  },
+  "mining": {
+   "class": "frame",
+   "what": "serious: the pickaxe has no head, a bare wooden haft with a small metal cap held across his body (every other box draws the iron pick), and the lantern is in his hand instead of hooked on the pick's head"
+  },
+  "polearm": {
+   "class": "frame",
+   "what": "work A: the glaive laid on the ground runs about 65 px past the box's left line into the victory box (blade drawn in the wrong box); leisure: the glaive laid beside him is just a blade stub sliced by the left line, the rest missing"
+  },
+  "roguery": {
+   "class": "frame",
+   "what": "work A: the silver-tipped cane is missing (the spec hooks it over his forearm in both work frames; work B has it planted), so it pops in the work loop"
+  },
+  "single-weapon": {
+   "class": "frame",
+   "what": "wind-up: the rapier's point runs about 22 px past the box's right line into the attack box (the tip is sliced off and shows at the attack box's left edge)"
+  },
+  "smithing": {
+   "class": "frame",
+   "what": "hurt: the planishing hammer is missing (the spec raises it to guard; his right hand is an empty fist), so the weapon vanishes in the hurt frame"
+  },
+  "spirit-nature": {
+   "class": "frame",
+   "what": "work A and B: the root staff the spec leans against his knee is missing in both frames (leisure draws it, so the work frames lose the weapon)"
+  },
+  "tailoring": {
+   "class": "frame",
+   "what": "serious: the shears' blades, pointed right like a duelling blade, run about 28 px past the box's right line into the hurt box (the point is sliced off)"
+  },
+  "two-handed-graceful": {
+   "class": "frame",
+   "what": "wind-up: the nodachi trailing low behind him is sliced flat by the box's left line (about 30 px of blade edge at the line, no tip)"
+  },
+  "unarmed": {
+   "class": "sfw",
+   "what": "walk A and walk B: the kilt's front panel swings off the front, leaving the crotch of the snug black shorts bare, and white flour is smeared right on the crotch (a curl in A, a dripping vertical streak in B) that reads as a stain there; no shape drawn, but it is a lewd read in the walk loop (raw/redo1 sheet)"
+  },
+  "unorthodox-melee": {
+   "class": "frame",
+   "what": "idle A and B: the hip-cloak's front fold turns indigo-blue, and in idle B the breeches turn navy too; every other box and the splash have the black-grey cloak and black breeches, so the colours pop when idle hands off to walk or attack"
+  }
+ },
+ "note": {
+  "alchemy": "rests are cross-legged, not seiza",
+  "animal-companion": "wind-up: the eagle's body hides behind his head, only the wings show behind him (left wing tip near the left line); gauntlet stops at the elbow, as in the splash",
+  "animal-handling": "jacket skirts open at the front over the breeches as in the splash; folds only, no shape",
+  "artistry": "hurt: the lute covers the chest, so no burst buttons show (a puff sleeve and the hose are torn); the skirt stays over the front in every box",
+  "athletics": "leisure holds the billhook in hand instead of standing it in the ground",
+  "beast-form": "hurt: the hair just touches the left line; rests are cross-legged",
+  "blood-magic": "boots turn brown in hurt, walk A/B, wind-up and attack (black elsewhere and in the splash); work A/B: the sickle-knife tucked in the sash does not show; wind-up blood spikes and the attack's rear boot touch the left line",
+  "bow": "attack: the upper bow tip touches the box's top line; serious draws to the shoulder, not the cheek (raw/redo1 sheet; no box defects)",
+  "cooking": "hurt: the apron is torn short but still covers the front",
+  "draconic": "leisure, work A and work B: the spear's blade laid on the ground reaches the box's right line (tip touches); the spec's leisure sits legs to one side, drawn cross-legged",
+  "dual-wield": "rest A and B: the knives laid beside him touch the box's left line; walk A/B show no knife (the harness is side-on)",
+  "elemental-magic": "serious: the staff's butt end reaches the sheet's left edge (its last few px clipped); attack: the mantle's trailing hem touches the left line; rest A/B: the staff laid at his side touches the left line; rests cross-legged rather than legs to one side",
+  "fae": "serious: the leaf cloak also touches the sheet's left edge",
+  "faith": "wind-up ribbons touch the left line; serious ribbons touch the sheet's left edge",
+  "firearm": "the second pistol in the sash is hard to make out in leisure, rest and work",
+  "frost-magic": "rests are a slumped sit, not curled up on his side; serious frost touches the sheet's left edge",
+  "holy": "wind-up: the spear's lower glow touches the left line; rest A/B: the laid spear's glow touches the left line",
+  "intimidation": "the mace head is a spiked ball, not flanged (as in the splash)",
+  "leadership": "a tricorne instead of the bicorne, as in the splash",
+  "mining": "wind-up: the lantern touches the box's left line",
+  "nature": "walk B is side-on, so the loin-drape shows only at the back and the snug dark shorts carry the front (no shape)",
+  "negotiation": "hurt: the knife stays in the sash and the raised hand is an empty fist (the spec raises the knife to guard)",
+  "polearm": "the bottom row's box lines sit off the template (walk B / wind-up / attack lines at about x=475 and 752, not 512 and 768); the cutter found 14 boxes, but check the cut frames",
+  "roguery": "work B plants the cane instead of hooking it over the forearm",
+  "single-weapon": "rest A/B: the laid rapier's hilt touches the left line",
+  "smithing": "the attack is a forward thrust of the hammer, not an overhand blow",
+  "spirit-nature": "wind-up: the staff head touches the box's top line; serious: the staff's green glow touches the left line",
+  "survival": "rest B: the knife and the hatchet stuck in the ground merge into one odd object (rest A draws them apart); ghillie strips graze the left line in several boxes",
+  "tailoring": "the gold-threaded needle is not shown; rest A/B and work A/B: the shears laid at his side touch the left line",
+  "throwing": "hurt: the black leather pants and boots turn brown (torn is asked, not a colour change); victory: no star in the hand on his hip",
+  "two-handed-graceful": "serious draws a raised open hand, not examining his nails; rests are cross-legged",
+  "two-handed-heavy": "leisure, rest A and rest B: the claymore laid at his side runs into the left line, its grip end clipped (the sword still reads); idle A/B and walk A/B carry the claymore slung on his back (only the hilt shows) instead of held against the shoulder",
+  "unorthodox-magic": "idle, serious and walk hold the brush with its tip hanging down, not upright like a pen; the round belly of the spec and splash reads flatter in the sheet",
+  "unorthodox-ranged": "hurt: only one boomerang shows (raised at his shoulder), the spec clutches both to his chest; leisure and work hold a boomerang in hand instead of tucking both in the knot; hurt shorts torn but the crotch stays covered",
+  "unorthodox-spirit": "the marionette loses its armour in leisure and victory (a bare wooden body with a grinning mouth; armoured knight elsewhere and in the splash) and has no sword in victory; the knight's sword tips end right at the box's right line in idle, serious, walk A and work A (tapered tips, not cut)",
+  "weapon-and-shield": "serious: the sword's tapered tip ends right at the box's right line (touches, not cut); rest A/B: the sword lies mostly hidden under the shield"
+ },
+ "by": "sheet checker (elf-man), 45 sheets at full size with 1.5-2.5x zooms and pixel-column measures at box lines; animal-handling, bow, unarmed from raw/redo1"
+}
