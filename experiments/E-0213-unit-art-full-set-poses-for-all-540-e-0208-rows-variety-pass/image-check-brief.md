@@ -24,3 +24,9 @@ Small drift: a color slightly off, a minor accessory missing, an expression weak
 ## Report
 
 Write `experiments/E-0213-unit-art-full-set-poses-for-all-540-e-0208-rows-variety-pass/checks/<race>-<gender>-<kind>.json` (kind = splash or sheet): `{"redraw": {"<key>": "what is wrong, concretely"}, "note": {"<key>": "…"}}`. Then reply with a short summary: how many checked, the redraw list with one line each, and anything systematic (the same defect in many images, which would point at the prompt rather than luck).
+
+## Sheets: what to look at
+
+Check the 14 boxes against the spec's pose lines and against the splash (`…-splash.png`, same merc): same person, same outfit (only the hurt box torn), weapon and companion where the spec places them, no box cut by its lines, the attack inside its wide box. The mini style is intended (about 3.5 heads tall, big head, compact body): judge adulthood by the face and build cues the splash has, not by the chibi proportions. For a row listed in `redo1-ids.txt`, check its newest sheet instead: `raw/redo2/` if it is there (the six in `checks/redo2-splash.json`), else `raw/redo1/` (skip it if neither has a sheet yet). Height: the yellow dashed line is the merc's height; the hair top of a standing figure should sit near it (ears, horns, hats and raised weapons may cross it). Write `checks/<race>-<gender>-sheet.json`.
+
+**Hurt box on women (E-0213):** the model often tore the top off the bust or the crotch open in the hurt box (nipples, groin, panties shown), or drew a spot of dirt or an ornament on a nipple through light cloth. Zoom in on every woman's hurt box and on light-coloured tops. Any of these is a redraw.

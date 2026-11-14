@@ -61,6 +61,7 @@ The template already says the layout, the style, the scale, the walk and the fra
   - `pose` is the whole pose. `a` and `b` are one small change each (a bite and a chew, a sip and a sigh, the head up and the head nodded), so A and B loop.
   - It fits one cell: a compact shape about as wide as the merc standing. Sitting cross-legged, knees drawn up, curled up on one side, leaning on the upright weapon all fit. Lying flat does not.
   - A long weapon is left out or stands upright against the body.
+  - A merc in a skirt, a slit gown or a short tunic doesn't sit with the knees drawn up or apart toward the viewer: seiza, legs folded to one side, legs out crossed at the ankle, or standing (E-0213: two knees-up rests in short or slit skirts drew upskirts).
 - **Work (D-0565, D-0568):** `{ trade, pose, a, b }`. The trade is the sheet's `work` skill, done as one repeating motion.
   - Minimal props: the tool in hand and at most one small object (a rock, a small anvil, a bucket, a pouch). The building tile under the sprite brings the furniture and the room.
   - `a` and `b` are the two ends of the motion (the hammer raised, the hammer struck). Left out, they default to its start and its end.
