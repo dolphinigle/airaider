@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { aiRequests, checkReply, newGame, planRunRequest, rewardComment, step, type GameEvent, type RunReq } from '../src/engine';
+import { aiRequests, checkReply, greetingOf, mercCardLine, newGame, planRunRequest, rewardComment, step, type GameEvent, type RunReq } from '../src/engine';
 import { advanceRun, startRun } from '../src/engine/quest';
 import { dialogueNodes, ensureDialogue, shortUtterance, speakNode } from '../src/engine/quest/dialogue';
 import { applyAiText, planRunRequest as planRun, quirkSpeech, recruitRequest, reportRequest } from '../src/engine/text';
@@ -112,6 +112,44 @@ describe('D-0358 sparse dialogue', () => {
     expect(checkReply(req, { speechExamples: ['Ouch!', 'ouch!'] }).ok.speechExamples).toEqual(['Ouch!']);
     expect(checkReply(req, { speechExamples: ['Only one.', 'I took 5 damage.'] }).ok.speechExamples).toEqual(['Only one.']);
     expect(checkReply(req, { speechExamples: ['<b>No</b>', 'I took 5 damage.'] }).bad).toContain('speechExamples');
+  });
+
+  it('D-0594: a good greeting lands on the unit; an over-long one is rejected and the stock line shows', () => {
+    const s = newGame({ seed: 7 }), req = aiRequests(s).find(r => r.kind === 'recruit')!;
+    const m = s.roster.mercs.find(x => x.id === req.ref)!, stock = greetingOf(s, m);
+    expect(stock.length).toBeGreaterThan(0);
+    expect(req.fallback.greeting).toBe(stock);
+    const good = "It's not like I want to join you or anything! But you saved me, so...";
+    expect(checkReply(req, { greeting: good }).ok.greeting).toBe(good);
+    const long = 'I have walked a very long way across the hills and the cold marsh to find you and your famous company, leader, truly I have.';
+    expect(checkReply(req, { greeting: long }).bad).toContain('greeting');
+    const bad = clone(s), rng = [...s.rng];
+    applyAiText(bad, { t: 'aiText', id: req.id, out: { greeting: long } }, []);
+    const mb = bad.roster.mercs.find(x => x.id === m.id)!;
+    expect(mb.greeting).toBeUndefined();
+    expect(greetingOf(bad, mb)).toBe(stock);
+    applyAiText(s, { t: 'aiText', id: req.id, out: { greeting: good } }, []);
+    expect(m.greeting).toBe(good);
+    expect(greetingOf(s, m)).toBe(good);
+    expect(s.rng).toEqual(rng);
+  });
+
+  it('D-0594, D-0598: the stock greeting and card line are stable on a replay, draw no rng, and follow the unit\'s traits', () => {
+    const a = newGame({ seed: 11 }), b = newGame({ seed: 11 }), rng = [...a.rng];
+    for (const m of a.roster.mercs) {
+      const twin = b.roster.mercs.find(x => x.id === m.id)!;
+      expect(greetingOf(a, m)).toBe(greetingOf(b, twin));
+      expect(mercCardLine(a, m)).toBe(mercCardLine(b, twin));
+    }
+    expect(a.rng).toEqual(rng);
+    const m = clone(a.roster.mercs[0]!);
+    m.traits = [...m.traits.filter(t => t.kind !== 'personality'), { kind: 'personality', name: 'Lustful' }];
+    delete m.speechExamples; delete m.speechExample;
+    expect(['Hey cutie, checking up on me?', "Back again? I don't mind."]).toContain(mercCardLine(a, m));
+    m.speechExamples = ['Boss! You came.', 'Soup again.'];
+    expect(mercCardLine(a, m)).toBe('Boss! You came.');           // the recruit call's first example is the card line
+    const c = { ...m, captive: true, traits: m.traits.filter(t => t.kind !== 'personality') };
+    expect(greetingOf(a, c)).not.toBe(greetingOf(a, m));          // a captive greets as a captive
   });
 
   it('the planned run call matches the departure request, and is never queued (designer 2026-11-09)', () => {

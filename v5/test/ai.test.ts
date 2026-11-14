@@ -30,7 +30,7 @@ const TEXT: Record<string, () => string> = {
 function fakeOut(sc: Sc, key = '', alt = false): unknown {
   if (sc.enum) return alt ? sc.enum[sc.enum.length - 1] : sc.enum[0];
   if (sc.type === 'array') {
-    if (key === 'speechExamples') return ['Ouch!', 'Keep your head down.'];
+    if (key === 'speechExamples') return ['Hey cutie, checking up on me?', 'Keep your head down.'];
     const n = sc.maxItems ?? 1, it = sc.items!;
     if (it.enum) return (alt ? [...it.enum].reverse() : it.enum).slice(0, n);
     return Array.from({ length: n }, () => fakeOut(it, key, alt));
@@ -67,7 +67,7 @@ describe('requests and prompts (ui-ai.md)', () => {
       for (const r of reqs) {
         const p: AiPrompt = promptFor(r);
         expect(p.user.replace(/\b[nm]\d+\b/g, ''), `${r.kind} has a digit`).not.toMatch(/\d/); // node/speaker IDs (n1, m1…) are labels, not game numbers
-        expect(p.system.length + p.user.length).toBeLessThan(2200); // D-0278: short
+        expect(p.system.length + p.user.length).toBeLessThan(r.kind === 'recruit' ? 2500 : 2200); // D-0278: short; D-0594: the recruit call writes nine fields, the greeting among them
         const walk = (sc: Sc & { required?: string[]; additionalProperties?: boolean }): void => {
           if (sc.type === 'object') { expect(sc.required).toEqual(Object.keys(sc.properties!)); expect(sc.additionalProperties).toBe(false); Object.values(sc.properties!).forEach(walk); }
           if (sc.type === 'array') walk(sc.items!);

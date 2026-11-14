@@ -1,7 +1,7 @@
 // D-0358: presentation-only selection, short fallbacks and actual-speaker delivery. Never draws gameplay RNG.
 import { P } from '../params';
-import type { EncounterDialogue, GameEvent, GameState, ReportAbout, ReportComment, ReportXp, RewardComment, Run, SpeechLine, WeekReport } from '../types';
-import { findMerc, hash, hashPick } from '../util';
+import type { EncounterDialogue, GameEvent, GameState, Merc, ReportAbout, ReportComment, ReportXp, RewardComment, Run, SpeechLine, WeekReport } from '../types';
+import { findMerc, hash, hashPick, voiceExamples } from '../util';
 
 export function dialogueNodes(seed: number, quest: string, count: number): number[] {
   if (!count) return [];
@@ -109,13 +109,104 @@ export function reportTalk(r: WeekReport): ReportTalk[] {
   return (r.comments ?? []).map(c => ({ unit: c.unit, line: c.line, why: whyText(r, c), about: c.about }));
 }
 
-/** One short utterance; interjections/fragments are valid, and so are two short sentences (D-0548: the word cap bounds length).
- *  Wrapping quotes are stripped as line() does. Reject bad fields, never rewrite the model. */
-export function shortUtterance(value: unknown): string | null {
+/** A spoken line within `words` and `chars`; wrapping quotes are stripped as line() does. Reject bad fields, never rewrite the model. */
+function utterance(value: unknown, words: number, chars: number): string | null {
   if (typeof value !== 'string') return null;
   const text = value.trim().replace(/^["'“”]+|["'“”]+$/g, '');
-  if (!text || text.length > P.ai.dialogueChars || text.split(/\s+/).length > P.ai.dialogueWords || /[\d\n\r{}<>*_`]/u.test(text)) return null;
+  if (!text || text.length > chars || text.split(/\s+/).length > words || /[\d\n\r{}<>*_`]/u.test(text)) return null;
   return text;
+}
+/** One short utterance; interjections/fragments are valid, and so are two short sentences (D-0548: the word cap bounds length). */
+export const shortUtterance = (value: unknown): string | null => utterance(value, P.ai.dialogueWords, P.ai.dialogueChars);
+/** D-0594: a met recruit's greeting, one or two short sentences, with its own caps. */
+export const greetingUtterance = (value: unknown): string | null => utterance(value, P.ai.greetingWords, P.ai.greetingChars);
+
+// ------------------------------------------------------------ D-0594, D-0598: a unit's words to the leader (stock lines)
+
+/** The personality traits that say the most about a unit, most telling first: the stock greeting and card line follow the first it has. */
+const TELLING = ['Lustful', 'Proud', 'Cruel', 'Greedy', 'Wrathful', 'Craven', 'Zealous', 'Cynical', 'Deceitful', 'Reckless', 'Lazy', 'Gregarious',
+  'Quiet', 'Kind', 'Brave', 'Stubborn', 'Fickle', 'Humble', 'Honest', 'Chaste', 'Diligent', 'Patient', 'Calm', 'Temperate'] as const;
+type Telling = typeof TELLING[number];
+/** D-0594: a recruit's first words to the leader on meeting, by its most telling trait. */
+const GREET: Record<Telling | 'plain', readonly string[]> = {
+  Lustful: ['Well, hello. Nobody said the boss would be this good-looking.', 'So you give the orders? I think I will enjoy that.'],
+  Proud: ["It's not like I need you or anything. But fine, I'll stay.", "You're lucky I said yes. Try to keep up."],
+  Cruel: ['You lead this lot? Good. I hope the work is bloody.', "I don't do mercy. If that suits you, we'll get along."],
+  Greedy: ["You're the one paying? Then I'm all yours, boss.", 'Coin first, questions later. Where do I sign?'],
+  Wrathful: ["Point me at whoever needs a beating. I'm in.", "Don't waste my time and I won't break anything of yours."],
+  Craven: ["You'll keep me at the back, right? Right?", "I'm no hero. But I'm very good at staying alive."],
+  Zealous: ["The gods sent me to you. I'm sure of it.", 'I will fight for you, so long as the cause is just.'],
+  Cynical: ['Another leader with big plans. Sure, why not.', "I've heard every promise there is. Just pay on time."],
+  Deceitful: ["Trust me, you won't regret this. Probably.", 'Me? Honest as the day is long. Shall we?'],
+  Reckless: ["When do we start? I'm bored already!", 'Danger, you say? Good. Count me in.'],
+  Lazy: ["Do I get a bed? A soft one? Then I'm in.", "I'll join. Just don't wake me too early."],
+  Gregarious: ["A whole company! Oh, I'm going to love it here.", "Hello, hello! I'm with you now. Where's everyone else?"],
+  Quiet: ['...I will come.', "Thank you. I won't be any trouble."],
+  Kind: ["Thank you for having me. I'll look after everyone.", "You seem decent. I'd be glad to help."],
+  Brave: ["Wherever you send me, I'll go first.", "I don't run. Put me where it's hardest."],
+  Stubborn: ['I do things my way. They get done.', "I've made up my mind. I'm staying."],
+  Fickle: ["I'll join! For now, anyway.", "This feels right today. Let's see about tomorrow."],
+  Humble: ["I'm not much, but I'll work hard for you.", "Thank you for taking me on. I'll try not to let you down."],
+  Honest: ["I'll be straight with you: I need the work.", "I can't promise much, but I keep my word."],
+  Chaste: ["I'm here to work, nothing more. Understood?", 'A proper company, I hope. I keep to myself.'],
+  Diligent: ["Give me a task and it's as good as done.", "Where do I start? I don't like sitting idle."],
+  Patient: ["No hurry. I'll learn how you do things.", "I can wait for the right moment. You'll see."],
+  Calm: ["Easy. I'm here now. Tell me what you need.", 'No fuss from me. Just point the way.'],
+  Temperate: ["A fair wage and a plain meal. That's all I ask.", "Nothing fancy. I'll do my share."],
+  plain: ["So you're the leader. I'm ready when you are.", 'Glad to meet you. Where do I put my things?', "I heard you were hiring. Well, here I am."],
+};
+/** D-0594: a captive's greeting: defiant, pleading or sullen, as its traits lead. */
+const DEFIANT: readonly string[] = ['Untie me and say that to my face.', "I won't beg. Don't expect me to.", 'Go on, then. Do your worst.'];
+const PLEADING: readonly string[] = ["Please, I'll work, I swear. Just don't hurt me.", "I'll do anything you say. Anything.", 'Please. I have nowhere else to go.'];
+const SULLEN: readonly string[] = ['So I belong to you now. Lucky me.', 'Whatever you want with me, get it over with.', "Fine. I'm yours. Happy?"];
+const DEFIANT_T = ['Cruel', 'Wrathful', 'Proud', 'Stubborn', 'Brave', 'Reckless', 'Zealous'], PLEADING_T = ['Craven', 'Kind', 'Humble', 'Gregarious', 'Honest', 'Fickle'];
+/** D-0598: the card's line, what the unit says to the leader who has come to look in on it, by its most telling trait. */
+const CARD: Record<Telling | 'plain', readonly string[]> = {
+  Lustful: ['Hey cutie, checking up on me?', "Back again? I don't mind."],
+  Proud: ['Hmph. Took you long enough.', 'Come to admire my work?'],
+  Cruel: ['Got someone for me to hurt?', "What is it, boss? I'm busy."],
+  Greedy: ['Is that a pay rise I smell?', 'Boss! Got coin for me?'],
+  Wrathful: ['What now? Make it quick.', "Who's bothering you? I'll handle it."],
+  Craven: ['Is something wrong? Am I in trouble?', 'Oh! You scared me, boss.'],
+  Zealous: ['The gods watch over us, leader.', 'Ready to serve the cause.'],
+  Cynical: ['Let me guess. More work.', 'Checking we are all still alive?'],
+  Deceitful: ["Me? I wasn't doing anything.", 'Boss! Just the person I wanted.'],
+  Reckless: ["Tell me we're heading out!", 'Got something dangerous for me?'],
+  Lazy: ['Is it time to eat yet?', 'Five more minutes, boss.'],
+  Gregarious: ['Boss! Sit down, talk with me!', 'There you are! I missed you.'],
+  Quiet: ['Oh. Hello, leader.', 'Did you need me?'],
+  Kind: ['You look tired. Did you eat?', 'Good to see you, leader.'],
+  Brave: ["Send me out. I'm ready.", "Whatever it is, I'll handle it."],
+  Stubborn: ["I'm doing it my way, boss.", "Don't bother. My mind's made up."],
+  Fickle: ["Oh, it's you! What's new?", "I've changed my mind again, boss."],
+  Humble: ['Am I doing all right, leader?', 'Thank you for checking on me.'],
+  Honest: ['All fine here, truly.', "I'll tell you straight: all's well."],
+  Chaste: ['Knock first next time, please.', 'Everything is in order, leader.'],
+  Diligent: ['Almost done here, boss.', 'Got another job for me?'],
+  Patient: ["Take your time. I'm fine.", 'All in good time, leader.'],
+  Calm: ['All quiet here, boss.', 'No trouble on my end.'],
+  Temperate: ['Just enough is plenty, boss.', "All's well. I need nothing more."],
+  plain: ['Boss. Need something?', 'Everything all right, leader?', 'Here and ready, boss.'],
+};
+const CAPTIVE_CARD: readonly string[] = ['Come to gloat?', 'What do you want now?', "I'm still here. Happy?", 'Leave me be.'];
+
+const tellingOf = (m: Merc): Telling | 'plain' => TELLING.find(t => m.traits.some(x => x.kind === 'personality' && x.name === t)) ?? 'plain';
+const held = (m: Merc): boolean => !!(m.captive || m.thrall);
+/** D-0594: a unit's greeting: the recruit call's, else a stock line by its most telling trait (a captive's own lines), hashed from the
+ *  seed and unit (no rng drawn). Flavor only (D-0467). */
+export function greetingOf(s: Pick<GameState, 'seed'>, m: Merc): string {
+  if (m.greeting) return m.greeting;
+  const key = `${s.seed}:${m.id}:greeting`, has = (ts: string[]): boolean => m.traits.some(x => x.kind === 'personality' && ts.includes(x.name));
+  if (held(m)) return hashPick(key, has(DEFIANT_T) ? DEFIANT : has(PLEADING_T) ? PLEADING : SULLEN);
+  return hashPick(key, GREET[tellingOf(m)]);
+}
+/** D-0598: the card's line to the leader: the first speech example (the recruit call's), else a stock line by its most telling
+ *  trait (a thrall's or captive's own), hashed from the seed and unit. An older merc shows its old first remark. */
+export function mercCardLine(s: Pick<GameState, 'seed'>, m: Merc): string {
+  const own = voiceExamples(m)[0];
+  if (own) return own;
+  const key = `${s.seed}:${m.id}:card`;
+  return hashPick(key, held(m) ? CAPTIVE_CARD : CARD[tellingOf(m)]);
 }
 
 export function speakNode(s: GameState, run: Run, index: number, moment: 'before' | 'win' | 'pass' | 'fail', ev: GameEvent[], actor = ''): void {

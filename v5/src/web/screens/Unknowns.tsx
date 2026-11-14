@@ -11,10 +11,10 @@ import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import { MOVES, typeLabel, ATTRS } from '../../engine/data';
 import {
   attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
-  styleText, unitStar, wage,
+  greetingOf, styleText, unitStar, wage,
 } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, classIcon, byId, findChoice } from '../look';
-import { ChoiceBtn, Splash } from '../ui';
+import { ChoiceBtn, SpeechBubble, Splash } from '../ui';
 import { Icon, IconKey, LeanChips, StarRow, TicketStar, UnitIcons, starNum } from '../icons';
 import { Badge, Chip, Drawer, IconBtn, ScreenHead, tip } from '../kit';
 import { ATTR_DOES, ATTR_ICON, Rest } from './parts';
@@ -76,6 +76,7 @@ function MetCard({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProp
     <div className={`un-met${m.captive ? ' cap' : ''}`} data-testid="met-card">
       <Splash m={m} name={m.name} className="un-splash" />
       <div className="un-mbody">
+        <SpeechBubble m={m} line={greetingOf(s, m)} testid="met-greeting" />
         <div className="un-mhead">
           <span className="un-lv" role="img" aria-label={`Level ${m.level}`} {...tip([`Level ${m.level}`])}>{m.level}</span>
           <b className="un-mname">{m.name}</b>
