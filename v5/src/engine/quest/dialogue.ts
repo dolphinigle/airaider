@@ -1,6 +1,6 @@
 // D-0358: presentation-only selection, short fallbacks and actual-speaker delivery. Never draws gameplay RNG.
 import { P } from '../params';
-import type { EncounterDialogue, GameEvent, GameState, Merc, NodeFacts, NoteKind, Run, SpeechLine, WeekReport } from '../types';
+import type { BarkOn, EncounterDialogue, GameEvent, GameState, Merc, NodeFacts, NoteKind, Run, SpeechLine, WeekReport } from '../types';
 import { findMerc, hash, hashPick, voiceExamples } from '../util';
 import type { SkillName } from '../data';
 import { bestSkill } from '../roster';
@@ -261,6 +261,27 @@ export function greetingOf(s: Pick<GameState, 'seed'>, m: Merc): string {
 export function mercCardLine(s: Pick<GameState, 'seed'>, m: Merc): string {
   if (held(m)) return '';
   return voiceExamples(m)[0] ?? hashPick(`${s.seed}:${m.id}:card`, CARD[tellingOf(m)]);
+}
+
+/** D-0625, D-0626: the stock lines a merc says when given a job, sent on a quest or given a relic, by its voice (the greeting's grouping
+ *  of its most telling trait); the recruit call's own two stand once they land. Plain talk (D-0620, D-0621). */
+const BARK: Record<keyof typeof OPENER, Record<BarkOn, readonly string[]>> = {
+  brash: { job: ['Fine. I\'ll get started.', 'Yeah, yeah. On it.', 'This again? Fine.'], quest: ['About time. Let\'s go.', 'Finally. I was getting bored.', 'Good. I need a fight.'], gift: ['For me? Huh. Not bad.', 'About time I got something.', 'I\'ll take it.'] },
+  warm: { job: ['On it!', 'Sure, I can do that.', 'Happy to help.'], quest: ['Okay! Let\'s go!', 'I\'m coming. Wait for me!', 'This\'ll be fun.'], gift: ['Oh, this is nice!', 'For me? Thank you!', 'You didn\'t have to.'] },
+  timid: { job: ['Okay. I\'ll try my best.', 'Um, sure. I can do that.', 'I\'ll get started, then.'], quest: ['Okay. I\'m ready, I think.', 'Me? Okay. I\'ll come.', 'I\'ll try not to slow you down.'], gift: ['For me? ...Thanks.', 'Oh. This is nice.', 'Are you sure? Thank you.'] },
+  dry: { job: ['On it.', 'Fine. I\'ll get to it.', 'Right. Where do I start?'], quest: ['Okay. I\'m ready.', 'Let\'s get it done.', 'Right. Let\'s go.'], gift: ['Thanks. That\'s useful.', 'Huh. Thanks.', 'I\'ll put it to use.'] },
+};
+/** D-0625, D-0626: a merc's line for `on`: one of the recruit call's two, else the stock lines, by hash of the unit and week (no rng);
+ *  '' for a captive or a thrall (D-0613) */
+export function barkOf(s: Pick<GameState, 'week'>, m: Merc, on: BarkOn): string {
+  if (held(m)) return '';
+  const own = m.barks?.[on]?.filter(Boolean), t = tellingOf(m);
+  return hashPick(`${m.id}:${s.week}:${on}`, own?.length ? own : BARK[t === 'plain' ? 'dry' : VOICE[t] ?? 'dry'][on]);
+}
+/** D-0625, D-0626: the merc says it as the player acts (the Jobs screen, the squad picker, a relic placed); the text UI prints the line */
+export function bark(s: GameState, m: Merc | undefined, on: BarkOn, ev: GameEvent[]): void {
+  const line = m ? barkOf(s, m, on) : '';
+  if (m && line) ev.push({ t: 'bark', unit: m.id, on, line, text: `${m.name}: “${line}”` });
 }
 
 /** Say a node's bubbles in order; a dead speaker is replaced by a living squadmate, never a corpse; a merc speaks once a moment. */

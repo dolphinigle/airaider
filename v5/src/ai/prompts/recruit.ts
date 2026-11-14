@@ -71,12 +71,14 @@ export function recruitPrompt(r: RecruitReq, skip?: string): AiPrompt {
     ...(r.captive ? [] : [
       // D-0624: an unnamed greeting starts from what they do (E-0215 round 6: 5 of 14 unnamed said their name anyway)
       `greeting: their first words to the leader, a stranger${r.named ? ': their first name, then' : ', starting with'} one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.`,
+      // D-0625, D-0626: two short lines each for the three things the player does to them again and again
+      'lines: what they say when given a job, sent on a quest, or given an item: two of each, three to seven words, plain, not about any one job, quest or item, as "Fine. I\'ll get started."',
     ]),
     'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.',
     'Bio and speech fit in a hundred forty characters. Examples from other characters:',
     'Bio: A border guide who led caravans and smugglers through the marshes for a price.',
     ...(r.captive ? [] : [...greets.map(g => `Greeting (${g.persona}): ${g.greeting}`), ...cards.map(g => `Card line (${g.persona}): ${g.card}`), `Remark: ${REMARKS[hash(`${r.ref}:${r.initial}:remark`) % REMARKS.length]}`]),
   );
-  Object.assign(props, { room: strEnum(r.styles), background: str, name: str, archetypes: arr(strEnum(r.archetypes.map(x => x.name)), 2, 1), persona: str, speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str, ...(r.captive ? {} : { greeting: str }) });
+  Object.assign(props, { room: strEnum(r.styles), background: str, name: str, archetypes: arr(strEnum(r.archetypes.map(x => x.name)), 2, 1), persona: str, speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str, ...(r.captive ? {} : { greeting: str, lines: obj({ job: arr(str, 2), quest: arr(str, 2), gift: arr(str, 2) }) }) });
   return { name: 'recruit', system: 'You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.', user: lines.join('\n'), schema: obj(props) };
 }

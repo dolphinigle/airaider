@@ -360,6 +360,14 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       }
       if ('speechExample' in out) f('speechExample', out.speechExample === '' ? '' : shortUtterance(out.speechExample));
       if ('greeting' in out) f('greeting', greetingUtterance(out.greeting)); // D-0594; D-0622: the name is dealt, not checked (D-0614)
+      if ('lines' in out) { // D-0625, D-0626: each kept line a short utterance; a kind with none keeps the stock lines
+        const o = obj(out.lines), kept: Record<string, string[]> = {};
+        for (const k of ['job', 'quest', 'gift']) {
+          const xs = (Array.isArray(o[k]) ? o[k] as unknown[] : []).map(shortUtterance).filter((x): x is string => !!x).slice(0, 2);
+          if (xs.length) kept[k] = xs; else bad.push(`lines.${k}`);
+        }
+        if (Object.keys(kept).length) ok.lines = kept;
+      }
       break;
     }
     case 'abilities': {
@@ -495,6 +503,7 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   if (typeof ok.speechExample === 'string') m.speechExample = ok.speechExample;
   if (typeof ok.bio === 'string') m.backstory = ok.bio;
   if (typeof ok.greeting === 'string') m.greeting = ok.greeting; // D-0594
+  if (ok.lines && !m.captive && !m.thrall) m.barks = ok.lines as Merc['barks']; // D-0625, D-0626
   const bg = m.traits.find(t => t.kind === 'background');
   if (bg && typeof ok.background === 'string' && ok.background.toLowerCase() !== bg.name.toLowerCase()) bg.skin = ok.background;
   say(ev, `${m.name}${bg?.skin ? `, once a ${bg.skin.toLowerCase()}` : ''}: ${m.backstory}`);

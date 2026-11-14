@@ -36,6 +36,7 @@ import { PullScreen } from './pull';
 import { Gallery } from './kit/Gallery';
 import { UnitCardHost } from './unitcard';
 import { EventIntro, KeyEventPopup, keyPending } from './screens/common';
+import { SpeechBubble } from './ui';
 
 export const SAVE = 'airaider.v5.save';
 const PREFS = 'airaider.v5.prefs';
@@ -84,6 +85,9 @@ function needsPath(s: GameState): Choice[] | null {
   return null;
 }
 
+/** D-0625, D-0626: how long a merc's line to an action stays up */
+const BARK_MS = 2600;
+
 export function App() {
   const hash = useHash();
   const [prefs, setPrefs] = useState<Prefs>(() => ({ ...DEFAULT_PREFS, ...(load<Prefs>(PREFS) ?? {}) }));
@@ -91,6 +95,9 @@ export function App() {
   const gameRef = useRef<GameState | null>(null);
   const [runHold, setRunHold] = useState(false); // the run screen stays while its last events play (the engine has moved to the Reward)
   const [finds, setFinds] = useState<Find[]>([]); // D-0426 item 4: the rare finds not yet closed (shown once the run has played out)
+  // D-0625, D-0626: a merc's line as the player gives it a job, a quest or a relic; gone after a few seconds or on the next action
+  const [barkPop, setBarkPop] = useState<{ unit: string; line: string; n: number } | null>(null);
+  useEffect(() => { if (!barkPop) return; const t = setTimeout(() => setBarkPop(null), BARK_MS); return () => clearTimeout(t); }, [barkPop]);
   const [pull, setPull] = useState<GameEvent[] | null>(null); // X2 (E-0127): a step's reveal events: the result screen or the careful reveal, over every screen
   useEffect(() => store(PREFS, prefs), [prefs]);
   useEffect(() => { gameRef.current = game; if (game) store(SAVE, game); }, [game]);
@@ -115,6 +122,8 @@ export function App() {
     setGame(r.state);
     const found = r.events.filter((e): e is Find => e.t === 'find');
     if (found.length) setFinds(f => [...f, ...found]);
+    const said = r.events.filter(e => e.t === 'bark').at(-1);
+    setBarkPop(said?.t === 'bark' ? { unit: said.unit, line: said.line, n: Date.now() } : null);
     if (r.events.some(e => e.t === 'reveal')) setPull(r.events); // the engine has revealed it all; the screen only presents it
     return r;
   }, [ai]);
@@ -179,6 +188,7 @@ export function App() {
         </div>
       </main>
       <ToastLayer />
+      {barkPop && (() => { const m = game.roster.mercs.find(x => x.id === barkPop.unit); return m ? <div className="barkpop" key={barkPop.n}><SpeechBubble m={m} line={barkPop.line} testid="bark" /></div> : null; })()}
       {pull && <PullScreen s={game} events={pull} onClose={closePull} />}
       {weekOpen && keyEv && <KeyEventPopup key={keyEv.id} s={game} b={keyEv} cs={cs} send={send} onDone={() => setKeyTick(x => x + 1)} />}{/* D-0603: a key event first */}
       <EventIntro s={game} open={weekOpen && !keyEv && introDone !== introKey} onClose={closeIntro} />{/* D-0547: the week's event card, once a week */}

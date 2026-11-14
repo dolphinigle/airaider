@@ -172,4 +172,4 @@ export async function openByName(s: GameState, name: string, go: (s: GameState, 
 }
 
 /** One event as a line (empty to skip). */
-export const eventLine = (e: GameEvent): string => (e.t === 'error' ? `! ${e.text}` : e.t === 'speech' ? `💬 ${e.text}` : e.text);
+export const eventLine = (e: GameEvent): string => (e.t === 'error' ? `! ${e.text}` : e.t === 'speech' || e.t === 'bark' ? `💬 ${e.text}` : e.text);

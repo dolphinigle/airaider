@@ -1,0 +1,14 @@
+{
+ "now": [
+  "5 x boss :: \"text\":\"Done, boss. Rigged it. Wasn't hard.\" | \"text\":\"Dammit. She didn't deserve that, boss.\" | \"text\":\"Nice blow, boss. Ribs holding?\" | \"end\":\"Full purse, boss. Still cost too much.\" | \"retreat\":\"Not worth it, boss. Leaving. Boots soaked.\"",
+  "5 x boss :: \"text\":\"Done, boss. Fixed it. Boots still soaked.\" | \"text\":\"Ines, boss, you're bleeding. Sit down.\" | \"text\":\"Nice swing, boss. Now pay us.\" | \"end\":\"Full purse, boss. Tess earned hers.\" | \"retreat\":\"Pulling out, boss. Not worth it.\""
+ ],
+ "a": [
+  "1 x boss :: \"text\":\"Good hit, Ines. Warlord's finished, boss.\"",
+  "1 x boss :: \"end\":\"Full purse, boss. Tess earned it.\""
+ ],
+ "b": [
+  "2 x boss :: \"text\":\"Good hit, Ines. That's the boss done.\" | \"end\":\"Full purse. Pay first next time, boss.\"",
+  "1 x boss :: \"text\":\"Good blow, Ines. That's the boss done.\""
+ ]
+}

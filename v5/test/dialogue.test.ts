@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { aiRequests, checkReply, greetingOf, mercCardLine, newGame, planRunRequest, rewardComment, step, type GameEvent, type RunReq } from '../src/engine';
+import { aiRequests, checkReply, choices, greetingOf, mercCardLine, newGame, planRunRequest, rewardComment, step, type GameEvent, type RunReq } from '../src/engine';
 import { advanceRun, startRun } from '../src/engine/quest';
-import { dialogueNodes, ensureDialogue, shortUtterance, speakNode } from '../src/engine/quest/dialogue';
+import { barkOf, dialogueNodes, ensureDialogue, shortUtterance, speakNode } from '../src/engine/quest/dialogue';
+import { eventLine } from '../src/cli/screen';
 import { applyAiText, planRunRequest as planRun, quirkSpeech, recruitRequest, reportRequest } from '../src/engine/text';
 import { ARCHETYPES } from '../src/engine/roster/archetypes';
 import { QUIRKS } from '../src/engine/text/atoms';
@@ -308,5 +309,48 @@ describe('D-0358 sparse dialogue', () => {
       expect(kept).toBeGreaterThan(0);
       expect(kept).toBeLessThan(cut);
     });
+  });
+});
+
+describe('D-0625, D-0626: a merc\'s lines for a job, a quest and a gift', () => {
+  const said = (ev: GameEvent[]) => ev.filter(e => e.t === 'bark') as Extract<GameEvent, { t: 'bark' }>[];
+  it('the recruit check keeps each short line, drops a bad one, and a kind with none keeps the stock lines; the reply lands on the merc', () => {
+    const s = newGame({ seed: 7 }), req = aiRequests(s).find(r => r.kind === 'recruit')!;
+    const out = { lines: { job: ['On it.', 'I have 3 hands.'], quest: ['Finally. Let\'s go.', 'Okay, ready.'], gift: ['a b c d e f g h i j k l'] } };
+    const c = checkReply(req, out);
+    expect(c.ok.lines).toEqual({ job: ['On it.'], quest: ['Finally. Let\'s go.', 'Okay, ready.'] });
+    expect(c.bad).toContain('lines.gift');
+    const t = step(s, { t: 'aiText', id: req.id, out }).state, m = t.roster.mercs.find(x => x.id === req.ref)!;
+    expect(m.barks).toEqual({ job: ['On it.'], quest: ['Finally. Let\'s go.', 'Okay, ready.'] });
+    expect(barkOf(t, m, 'job')).toBe('On it.');
+    expect(['Finally. Let\'s go.', 'Okay, ready.']).toContain(barkOf(t, m, 'quest'));
+    expect(barkOf(t, m, 'gift')).toBeTruthy(); // the stock line
+    expect(barkOf(t, { ...m, captive: true }, 'gift')).toBe(''); // D-0613: no lines for a captive
+  });
+  it('with no AI lines a merc says a stock line, the same for the same week, and the recruit prompt asks for the six (not a captive\'s)', () => {
+    const s = newGame({ seed: 7 }), m = s.roster.mercs[0]!;
+    expect(m.barks).toBeUndefined();
+    expect(barkOf(s, m, 'quest')).toBe(barkOf(clone(s), m, 'quest'));
+    const req = aiRequests(s).find(r => r.kind === 'recruit')!;
+    if (req.kind !== 'recruit') throw new Error('no recruit');
+    expect(recruitPrompt(req).user).toMatch(/^lines: what they say when given a job, sent on a quest, or given an item/m);
+    expect(recruitPrompt({ ...req, captive: true }).user).not.toMatch(/^lines:/m);
+  });
+  it('the three commands say the line as an event: a job slot, a squad pick and a relic placed on the merc', () => {
+    let s = newGame({ seed: 9 });
+    s.screen = { name: 'jobs' };
+    const job = choices(s).find(c => c.cmd.t === 'assign')!.cmd, m = s.roster.mercs.find(x => job.t === 'assign' && x.id === job.unit)!, name = m.name;
+    let r = step(s, job);
+    expect(said(r.events)).toEqual([{ t: 'bark', unit: m.id, on: 'job', line: barkOf(s, m, 'job'), text: `${name}: “${barkOf(s, m, 'job')}”` }]);
+    s = step({ ...r.state, screen: { name: 'board' } }, { t: 'selectQuest', quest: r.state.quest.board[0]!.id }).state;
+    r = step(s, { t: 'squad', unit: m.id, op: 'add' });
+    expect(said(r.events).map(e => [e.unit, e.on])).toEqual([[m.id, 'quest']]);
+    s = newGame({ seed: 9 });
+    const u = s.roster.mercs[0]!;
+    s.roster.relics.push({ id: 'r841', name: 'Relic r841', type: u.equipAsk[0]!, star: 2, level: 5, craftsmanship: 2, qualities: [], traits: [], slot: null, text: '' });
+    s.screen = { name: 'merc', id: u.id, from: 'roster' };
+    r = step(s, { t: 'placeRelic', relic: 'r841', slot: { kind: 'equip', unit: u.id } });
+    expect(said(r.events).map(e => [e.unit, e.on])).toEqual([[u.id, 'gift']]);
+    expect(eventLine(said(r.events)[0]!)).toBe(`💬 ${u.name}: “${barkOf(s, u, 'gift')}”`);
   });
 });

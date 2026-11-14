@@ -21,6 +21,7 @@ persona: two or three words from the archetypes you took, as "Stoic himbo" or "S
 speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
 speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then an everyday remark like the Remark below.
 greeting: their first words to the leader, a stranger, starting with one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+lines: what they say when given a job, sent on a quest, or given an item: two of each, three to seven words, plain, not about any one job, quest or item, as "Fine. I'll get started."
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
 Bio and speech fit in a hundred forty characters. Examples from other characters:
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
@@ -42,7 +43,8 @@ Remark: My feet hurt from all that walking.
   "speech",
   "speechExamples",
   "bio",
-  "greeting"
+  "greeting",
+  "lines"
  ],
  "properties": {
   "room": {
@@ -94,6 +96,41 @@ Remark: My feet hurt from all that walking.
   },
   "greeting": {
    "type": "string"
+  },
+  "lines": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "job",
+    "quest",
+    "gift"
+   ],
+   "properties": {
+    "job": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
+    "quest": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
+    "gift": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    }
+   }
   }
  }
 }

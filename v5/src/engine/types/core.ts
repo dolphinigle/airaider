@@ -84,7 +84,11 @@ export interface Choice {
 
 export interface CoreEvent { t: 'info' | 'error' | 'screen' | 'week' | 'event'; text: string; week?: number; event?: string }
 /** Emitted in the order things happen; every event has a ready `text` line (CLI, log); the GUI animates from the fields. */
-export type GameEvent = CoreEvent | BaseEvent | RosterEvent | QuestEvent | FightEvent | ContractsEvent;
+/** D-0625, D-0626: what a merc is spoken to about: given a job, sent on a quest, given a relic (for itself or its room) */
+export type BarkOn = 'job' | 'quest' | 'gift';
+/** D-0625, D-0626: the merc's line at the moment of that action (flavor only: no rule reads it) */
+export interface BarkEvent { t: 'bark'; unit: string; on: BarkOn; line: string; text: string }
+export type GameEvent = BarkEvent | CoreEvent | BaseEvent | RosterEvent | QuestEvent | FightEvent | ContractsEvent;
 export interface StepResult { state: GameState; events: GameEvent[] }
 
 // ------------------------------------------------------------ the week report (Base report screen, D-0320)
