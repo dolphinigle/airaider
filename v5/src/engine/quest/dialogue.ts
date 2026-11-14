@@ -2,6 +2,8 @@
 import { P } from '../params';
 import type { EncounterDialogue, GameEvent, GameState, Merc, NoteKind, RewardComment, Run, SpeechLine, WeekReport } from '../types';
 import { findMerc, hash, hashPick, voiceExamples } from '../util';
+import type { SkillName } from '../data';
+import { bestSkill } from '../roster';
 
 export function dialogueNodes(seed: number, quest: string, count: number): number[] {
   if (!count) return [];
@@ -110,38 +112,45 @@ export const greetingUtterance = (value: unknown): string | null => utterance(va
 const TELLING = ['Lustful', 'Proud', 'Cruel', 'Greedy', 'Wrathful', 'Craven', 'Zealous', 'Cynical', 'Deceitful', 'Reckless', 'Lazy', 'Gregarious',
   'Quiet', 'Kind', 'Brave', 'Stubborn', 'Fickle', 'Humble', 'Honest', 'Chaste', 'Diligent', 'Patient', 'Calm', 'Temperate'] as const;
 type Telling = typeof TELLING[number];
-/** D-0594: a recruit's first words to the leader on meeting, by its most telling trait. */
-const GREET: Record<Telling | 'plain', readonly string[]> = {
-  Lustful: ['Well, hello. Nobody said the boss would be this good-looking.', 'So you give the orders? I think I will enjoy that.'],
-  Proud: ["It's not like I need you or anything. But fine, I'll stay.", "You're lucky I said yes. Try to keep up."],
-  Cruel: ['You lead this lot? Good. I hope the work is bloody.', "I don't do mercy. If that suits you, we'll get along."],
-  Greedy: ["You're the one paying? Then I'm all yours, boss.", 'Coin first, questions later. Where do I sign?'],
-  Wrathful: ["Point me at whoever needs a beating. I'm in.", "Don't waste my time and I won't break anything of yours."],
-  Craven: ["You'll keep me at the back, right? Right?", "I'm no hero. But I'm very good at staying alive."],
-  Zealous: ["The gods sent me to you. I'm sure of it.", 'I will fight for you, so long as the cause is just.'],
-  Cynical: ['Another leader with big plans. Sure, why not.', "I've heard every promise there is. Just pay on time."],
-  Deceitful: ["Trust me, you won't regret this. Probably.", 'Me? Honest as the day is long. Shall we?'],
-  Reckless: ["When do we start? I'm bored already!", 'Danger, you say? Good. Count me in.'],
-  Lazy: ["Do I get a bed? A soft one? Then I'm in.", "I'll join. Just don't wake me too early."],
-  Gregarious: ["A whole company! Oh, I'm going to love it here.", "Hello, hello! I'm with you now. Where's everyone else?"],
-  Quiet: ['...I will come.', "Thank you. I won't be any trouble."],
-  Kind: ["Thank you for having me. I'll look after everyone.", "You seem decent. I'd be glad to help."],
-  Brave: ["Wherever you send me, I'll go first.", "I don't run. Put me where it's hardest."],
-  Stubborn: ['I do things my way. They get done.', "I've made up my mind. I'm staying."],
-  Fickle: ["I'll join! For now, anyway.", "This feels right today. Let's see about tomorrow."],
-  Humble: ["I'm not much, but I'll work hard for you.", "Thank you for taking me on. I'll try not to let you down."],
-  Honest: ["I'll be straight with you: I need the work.", "I can't promise much, but I keep my word."],
-  Chaste: ["I'm here to work, nothing more. Understood?", 'A proper company, I hope. I keep to myself.'],
-  Diligent: ["Give me a task and it's as good as done.", "Where do I start? I don't like sitting idle."],
-  Patient: ["No hurry. I'll learn how you do things.", "I can wait for the right moment. You'll see."],
-  Calm: ["Easy. I'm here now. Tell me what you need.", 'No fuss from me. Just point the way.'],
-  Temperate: ["A fair wage and a plain meal. That's all I ask.", "Nothing fancy. I'll do my share."],
-  plain: ["So you're the leader. I'm ready when you are.", 'Glad to meet you. Where do I put my things?', "I heard you were hiring. Well, here I am."],
+/** D-0610 (designer: "like the one liners from gacha games ... "Name's Erik. Hear ya looking for someone good with plants?""): the stock
+ *  greeting is the unit's name in its voice, then a hook for what it is best at. The name openers, by voice ({n} the first name). */
+const OPENER = {
+  brash: ["Name's {n}.", '{n}. Remember it.'], warm: ["Hi! I'm {n}.", 'Call me {n}!'], timid: ["Um, I'm {n}.", "I'm {n}, if that's all right."],
+  dry: ['{n}. That\'s me.', 'I am {n}.'],
+} as const;
+const VOICE: Partial<Record<Telling, keyof typeof OPENER>> = {
+  Proud: 'brash', Cruel: 'brash', Wrathful: 'brash', Reckless: 'brash', Stubborn: 'brash', Brave: 'brash', Zealous: 'brash',
+  Lustful: 'warm', Gregarious: 'warm', Kind: 'warm', Fickle: 'warm', Deceitful: 'warm', Greedy: 'warm',
+  Craven: 'timid', Quiet: 'timid', Humble: 'timid', Chaste: 'timid',
 };
-/** D-0594: a captive's greeting: defiant, pleading or sullen, as its traits lead. */
-const DEFIANT: readonly string[] = ['Untie me and say that to my face.', "I won't beg. Don't expect me to.", 'Go on, then. Do your worst.'];
-const PLEADING: readonly string[] = ["Please, I'll work, I swear. Just don't hurt me.", "I'll do anything you say. Anything.", 'Please. I have nowhere else to go.'];
-const SULLEN: readonly string[] = ['So I belong to you now. Lucky me.', 'Whatever you want with me, get it over with.', "Fine. I'm yours. Happy?"];
+/** D-0610: what a unit offers, by its best skill (a fighter's combat skill first), in plain words. */
+const HOOK: Record<SkillName, readonly string[]> = {
+  Melee: ['Need someone up front? I hit hard.', 'Point me at the enemy. I like it up close.'],
+  Ranged: ['Need a sharp eye? I hit what I aim at.', 'I shoot from far off, and I rarely miss.'],
+  Magic: ['I throw spells. Stand back when I do.', 'Need a spell in a fight? I have plenty.'],
+  Spirit: ['The spirits answer me. I heal and I smite.', 'I call on old powers to mend and to strike.'],
+  Nature: ['Hear you need someone good with plants?', 'I can grow just about anything.'],
+  Athletics: ['Need something climbed or someone chased? That is me.', 'I run fast and climb faster.'],
+  Mining: ['Got rock that needs breaking? I dig.', 'Give me a pick and a wall of stone.'],
+  Cooking: ['Hungry? I cook a fine stew.', 'I keep bellies full. That is my trade.'],
+  Crafting: ['Anything broken? I can fix it.', 'I make and mend. Hand me the tools.'],
+  Tailoring: ['Torn cloaks? I sew a fine seam.', 'I can stitch you something worth wearing.'],
+  Survival: ['Lost in the wild? I know the way.', 'I track, I hunt, I live off the land.'],
+  Artistry: ['Need a song or a show? I am your act.', 'I paint, I sing, I put on a show.'],
+  Negotiation: ['Want a better price? Let me do the talking.', 'I can talk any merchant down.'],
+  Leadership: ['Need someone to keep the others in line? I lead.', 'People follow me. I make them better.'],
+  Intimidation: ['Need someone scared? One look from me does it.', 'People do what I say. They have to.'],
+  Lore: ['Old runes and riddles? I read them all.', 'I know old books and older secrets.'],
+  Smithing: ['Need steel worked? Give me a forge.', 'I make blades that hold an edge.'],
+  Roguery: ['Locked doors? Not for long.', 'Locks, traps, pockets. I open them all.'],
+  'Animal Handling': ['Beasts listen to me. Even the mean ones.', 'I can calm any animal you have.'],
+  Doctor: ['Hurt? I patch people up.', 'I tend wounds and sickness. You will need me.'],
+  Alchemy: ['Potions and poisons? I brew both.', 'I mix brews that heal, and some that do not.'],
+};
+/** D-0610: a captive says the same with a captive's attitude after it: defiant, pleading or sullen, as its traits lead. */
+const DEFIANT: readonly string[] = ['Untie me and I will.', 'Not that I will do it for you.', 'Cut these ropes and see.'];
+const PLEADING: readonly string[] = ["Please, I'll be useful.", "Just don't hurt me.", 'I can be useful, I swear.'];
+const SULLEN: readonly string[] = ['Not that you asked.', 'For whatever good it does me.', 'Happy now?'];
 const DEFIANT_T = ['Cruel', 'Wrathful', 'Proud', 'Stubborn', 'Brave', 'Reckless', 'Zealous'], PLEADING_T = ['Craven', 'Kind', 'Humble', 'Gregarious', 'Honest', 'Fickle'];
 /** D-0598: the card's line, what the unit says to the leader who has come to look in on it, by its most telling trait. */
 const CARD: Record<Telling | 'plain', readonly string[]> = {
@@ -175,13 +184,17 @@ const CAPTIVE_CARD: readonly string[] = ['Come to gloat?', 'What do you want now
 
 const tellingOf = (m: Merc): Telling | 'plain' => TELLING.find(t => m.traits.some(x => x.kind === 'personality' && x.name === t)) ?? 'plain';
 const held = (m: Merc): boolean => !!(m.captive || m.thrall);
-/** D-0594: a unit's greeting: the recruit call's, else a stock line by its most telling trait (a captive's own lines), hashed from the
- *  seed and unit (no rng drawn). Flavor only (D-0467). */
+/** D-0594, D-0610: a unit's greeting: the recruit call's, else its stock self-introduction: its first name in its voice (by its most
+ *  telling trait), then a hook for its best skill (a fighter's combat skill first); a captive adds a captive's attitude. Hashed from
+ *  the seed and unit (no rng drawn). Flavor only (D-0467): the skill is the unit's own. */
 export function greetingOf(s: Pick<GameState, 'seed'>, m: Merc): string {
   if (m.greeting) return m.greeting;
-  const key = `${s.seed}:${m.id}:greeting`, has = (ts: string[]): boolean => m.traits.some(x => x.kind === 'personality' && ts.includes(x.name));
-  if (held(m)) return hashPick(key, has(DEFIANT_T) ? DEFIANT : has(PLEADING_T) ? PLEADING : SULLEN);
-  return hashPick(key, GREET[tellingOf(m)]);
+  const key = `${s.seed}:${m.id}:greeting`, first = m.name.split(' ')[0] ?? m.name, t = tellingOf(m);
+  const skill: SkillName = m.battle[0]?.skill ?? bestSkill(m);
+  const open = held(m) ? '{n}.' : hashPick(`${key}:open`, OPENER[t === 'plain' ? 'dry' : VOICE[t] ?? 'dry']);
+  const has = (ts: string[]): boolean => m.traits.some(x => x.kind === 'personality' && ts.includes(x.name));
+  const tail = held(m) ? ` ${hashPick(`${key}:tail`, has(DEFIANT_T) ? DEFIANT : has(PLEADING_T) ? PLEADING : SULLEN)}` : '';
+  return `${open.replace('{n}', first)} ${hashPick(`${key}:hook`, HOOK[skill])}${tail}`;
 }
 /** D-0598: the card's line to the leader: the first speech example (the recruit call's), else a stock line by its most telling
  *  trait (a thrall's or captive's own), hashed from the seed and unit. An older merc shows its old first remark. */

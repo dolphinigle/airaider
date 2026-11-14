@@ -261,6 +261,10 @@ export function line(x: unknown, max: number, o: { min?: number; m?: boolean } =
   if (o.m && !s.includes('{m}')) return null;
   return s;
 }
+/** a unit's first name, and whether a line holds it as a whole word (any case) (D-0610: the greeting introduces the unit) */
+export const firstName = (name: string): string => name.trim().split(/\s+/)[0] ?? '';
+export const namesIn = (text: string, first: string): boolean =>
+  !!first && new RegExp(`(^|[^\\p{L}])${first.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^\\p{L}])`, 'iu').test(text);
 /** names: Latin letters, spaces, hyphens and apostrophes (the game's names are romanized) */
 export const NAME = /^[\p{Script=Latin}\p{M}'’ -]+$/u;
 const nameOf = (x: unknown, max: number, min = 2): string | null => { const s = line(x, max, { min }); return s && NAME.test(s) ? s : null; };
@@ -341,7 +345,10 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
         f('speechExamples', xs.length ? xs : null);
       }
       if ('speechExample' in out) f('speechExample', out.speechExample === '' ? '' : shortUtterance(out.speechExample));
-      if ('greeting' in out) f('greeting', greetingUtterance(out.greeting)); // D-0594
+      if ('greeting' in out) { // D-0594; D-0610: the self-introduction holds the unit's first name (the reply's name, else the unit's own)
+        const g = greetingUtterance(out.greeting), first = firstName(typeof ok.name === 'string' ? ok.name : String(req.fallback.name));
+        f('greeting', g && namesIn(g, first) ? g : null);
+      }
       break;
     }
     case 'abilities': {
@@ -496,7 +503,7 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   if (Array.isArray(ok.speechExamples)) m.speechExamples = ok.speechExamples as string[];
   if (typeof ok.speechExample === 'string') m.speechExample = ok.speechExample;
   if (typeof ok.bio === 'string') m.backstory = ok.bio;
-  if (typeof ok.greeting === 'string') m.greeting = ok.greeting; // D-0594
+  if (typeof ok.greeting === 'string' && namesIn(ok.greeting, firstName(m.name))) m.greeting = ok.greeting; // D-0594; D-0610: its own name (a refused name keeps the stock line)
   const bg = m.traits.find(t => t.kind === 'background');
   if (bg && typeof ok.background === 'string' && ok.background.toLowerCase() !== bg.name.toLowerCase()) bg.skin = ok.background;
   say(ev, `${m.name}${bg?.skin ? `, once a ${bg.skin.toLowerCase()}` : ''}: ${m.backstory}`);

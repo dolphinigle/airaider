@@ -119,8 +119,13 @@ describe('D-0358 sparse dialogue', () => {
     const m = s.roster.mercs.find(x => x.id === req.ref)!, stock = greetingOf(s, m);
     expect(stock.length).toBeGreaterThan(0);
     expect(req.fallback.greeting).toBe(stock);
-    const good = "It's not like I want to join you or anything! But you saved me, so...";
+    const first = m.name.split(' ')[0]!, good = `I'm ${first}. It's not like I want to cook for you or anything!`;
     expect(checkReply(req, { greeting: good }).ok.greeting).toBe(good);
+    // D-0610: the self-introduction holds the unit's first name (the reply's own name when it wrote one)
+    expect(checkReply(req, { greeting: "It's not like I want to join you or anything!" }).bad).toContain('greeting');
+    expect(checkReply(req, { name: 'Erik', greeting: "Name's Erik. Hear ya looking for someone good with plants?" }).ok.greeting).toBeTruthy();
+    expect(checkReply(req, { name: 'Erik', greeting: `Name's ${first}. Plants?` }).bad).toContain('greeting');
+    expect(stock).toMatch(new RegExp(`\\b${first}\\b`));
     const long = 'I have walked a very long way across the hills and the cold marsh to find you and your famous company, leader, truly I have.';
     expect(checkReply(req, { greeting: long }).bad).toContain('greeting');
     const bad = clone(s), rng = [...s.rng];

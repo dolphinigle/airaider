@@ -27,19 +27,21 @@ export const CARD_SAMPLES: [string, string][] = [
   ['Craven', 'Is something wrong? Did I mess up?'], ['Kind', 'You look worn out. Sit a while.'], ['Proud', 'Hmph. Took you long enough.'],
   ['Lazy', 'Shh. I was napping.'], ['Wrathful', 'What? Who needs hitting?'],
 ];
+// D-0610: the greeting is a gacha-style self-introduction: the first name, then what the unit is good at (the designer's Erik line kept)
 export const GREET_SAMPLES: [string, string][] = [
-  ['Proud, Kind', "It's not like I want to join you or anything! But you saved me, so..."],
-  ['Gregarious, Greedy', "You're the one paying? Then I'm all yours, boss."],
-  ['Quiet, Honest', "I don't talk much. I work hard, though."],
-  ['Lustful, Reckless', 'Oh, I like the look of you. When do we start?'],
-  ['Cynical, Calm', "Another captain, another contract. Fine, I'm in."],
-  ['Craven, Kind', "Please don't put me at the front. I can cook, though!"],
-  ['Zealous, Brave', 'The gods led me to your door. Point me at the wicked.'],
-  ['Lazy, Cruel', "Feed me and give me someone to hurt. That's all I ask."],
+  ['Cynical, Calm; good at Nature', "Name's Erik. Hear ya looking for someone good with plants?"],
+  ['Proud, Brave; fights with Melee', "I am Aldric. Nobody stands against me up close."],
+  ['Quiet, Kind; good at Doctor', "Um, I'm Lina. I can tend your wounds, if you'll have me."],
+  ['Greedy, Gregarious; good at Negotiation', "Call me Dario! I'll haggle any merchant down. For a cut."],
+  ['Lazy, Temperate; good at Cooking', "Bram. I cook. Just don't ask me to run anywhere."],
+  ['Zealous, Honest; fights with Spirit', 'I am Odile. The gods heal through my hands, and they smite.'],
+  ['Gregarious, Reckless; good at Mining', "Hi, I'm Pell! Got rock to break? I love a good dig!"],
+  ['Lustful, Fickle; fights with Ranged', "Name's Vex, cutie. I never miss from range."],
+  ['Proud, Kind; good at Tailoring', "I'm Mira. It's not like I want to mend your clothes or anything!"],
 ];
 export const CAPTIVE_SAMPLES: [string, string][] = [
-  ['Wrathful', 'Cut these ropes and say that again.'], ['Craven', "Please, I'll do the work. Just don't hurt me."],
-  ['Cynical', "So I'm yours now. Lucky me."], ['Proud', 'Chain me if you like. I still won\'t kneel.'],
+  ['Wrathful; good at Mining', 'Gulren. I can swing a pick. Untie me and I will.'], ['Craven; good at Cooking', "I-I'm Tamsin. I can cook! Please don't hurt me."],
+  ['Cynical; good at Roguery', "Name's Sly. I pick locks. Guess I pick yours now."], ['Proud; fights with Melee', "I am Kaeda. Best fighter in the river towns. I won't kneel."],
 ];
 const dealt = (r: RecruitReq, k: string, xs: [string, string][]): [string, string] => xs[hash(`${r.ref}:${r.initial}:${r.atom}:${k}`) % xs.length]!;
 
@@ -69,14 +71,15 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
     `persona: ${shape}: who they are inside, not their habits. Kind traits give a kind inner life, harsh traits a harsh one that stays harsh, mixed traits a tug between them.`,
     'speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".',
     // D-0340 keeps the captive state out of the card's introduction; D-0594: it guides the greeting, so it is said here only
-    `greeting: their first words, on meeting, to the leader of the mercenary company, in their tone and traits, maybe nodding to how they were met; one or two short sentences, under twenty words, no numbers.${r.captive ? ' They are the company\'s captive now, so a captive\'s greeting: defiant, pleading or sullen, by their traits.' : ''}`,
+    // D-0610: the greeting introduces them, gacha-style: the name, then what they are good at (a skill they picked or were given)
+    `greeting: their first words to the leader of the mercenary company, like a character's first line in a gacha game: their first name, then what they are good at, as an offer: a way of fighting, else a skill, they picked or were given, in plain words; one or two short sentences, eight to sixteen words, no numbers. Their traits colour how they say it.${r.captive ? ' They are the company\'s captive now: said with a captive\'s attitude, defiant, pleading or sullen, by their traits.' : ''}`,
     `speechExamples: two lines in their tone, three to eight words each, no numbers: first to that leader looking in on them later, as a ${cardT} one might say "${card}"; second a plain everyday remark, as "Oh, lovely, soup again!"${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`,
     'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.',
     'Bio and speech fit in a hundred forty characters. Examples from other characters:',
     'Persona (Kind, Diligent): Loves a full table and a job done right.',
     'Persona (Cruel, Greedy): Sure that the strong are owed whatever they can take. Once sold a partner for a horse and never looked back.',
     'Bio: A border guide who led caravans and smugglers through the marshes for a price.',
-    `Greeting (${greetT}${r.captive ? ', captive' : ''}): ${greet}`,
+    `Greeting (${r.captive ? 'captive, ' : ''}${greetT}): ${greet}`,
   );
   Object.assign(props, { room: strEnum(r.styles), background: str, name: str, persona: str, speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str, greeting: str });
   return { name: 'recruit', system: 'You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.', user: lines.join('\n'), schema: obj(props) };
