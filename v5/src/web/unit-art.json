@@ -57,8 +57,1707 @@
   "wolfkin-woman/single-weapon": "crouching",
   "wolfkin-woman/survival": "crouching"
  },
- "v2": [
-  "human-woman/alchemy",
-  "wolfkin-man/two-handed"
- ]
+ "v2": [],
+ "v3": {
+  "catkin-man/alchemy": {
+   "cm": 181
+  },
+  "catkin-man/animal-companion": {
+   "cm": 181
+  },
+  "catkin-man/animal-handling": {
+   "cm": 192
+  },
+  "catkin-man/artistry": {
+   "cm": 183
+  },
+  "catkin-man/athletics": {
+   "cm": 183
+  },
+  "catkin-man/blood-magic": {
+   "cm": 194
+  },
+  "catkin-man/bow": {
+   "cm": 181
+  },
+  "catkin-man/cooking": {
+   "cm": 192
+  },
+  "catkin-man/crafting": {
+   "cm": 191
+  },
+  "catkin-man/crossbow": {
+   "cm": 185,
+   "posture": "kneeling"
+  },
+  "catkin-man/dark-magic": {
+   "cm": 186
+  },
+  "catkin-man/doctor": {
+   "cm": 185
+  },
+  "catkin-man/draconic": {
+   "cm": 191,
+   "posture": "crouching"
+  },
+  "catkin-man/dual-wield": {
+   "cm": 171
+  },
+  "catkin-man/elemental-magic": {
+   "cm": 183
+  },
+  "catkin-man/fae": {
+   "cm": 185
+  },
+  "catkin-man/faith": {
+   "cm": 189
+  },
+  "catkin-man/fire-magic": {
+   "cm": 189
+  },
+  "catkin-man/firearm": {
+   "cm": 187
+  },
+  "catkin-man/frost-magic": {
+   "cm": 176
+  },
+  "catkin-man/holy": {
+   "cm": 194
+  },
+  "catkin-man/intimidation": {
+   "cm": 192
+  },
+  "catkin-man/leadership": {
+   "cm": 190
+  },
+  "catkin-man/lightning-magic": {
+   "cm": 180
+  },
+  "catkin-man/lore": {
+   "cm": 190
+  },
+  "catkin-man/mining": {
+   "cm": 193
+  },
+  "catkin-man/natural-weapons": {
+   "cm": 194
+  },
+  "catkin-man/nature": {
+   "cm": 193
+  },
+  "catkin-man/negotiation": {
+   "cm": 181
+  },
+  "catkin-man/polearm": {
+   "cm": 189
+  },
+  "catkin-man/roguery": {
+   "cm": 183
+  },
+  "catkin-man/single-weapon": {
+   "cm": 186
+  },
+  "catkin-man/smithing": {
+   "cm": 192,
+   "posture": "kneeling"
+  },
+  "catkin-man/spirit-nature": {
+   "cm": 194,
+   "posture": "sitting"
+  },
+  "catkin-man/survival": {
+   "cm": 190,
+   "posture": "sitting"
+  },
+  "catkin-man/tailoring": {
+   "cm": 177
+  },
+  "catkin-man/throwing": {
+   "cm": 179,
+   "posture": "crouching"
+  },
+  "catkin-man/two-handed-graceful": {
+   "cm": 177
+  },
+  "catkin-man/two-handed-heavy": {
+   "cm": 183
+  },
+  "catkin-man/unarmed": {
+   "cm": 188
+  },
+  "catkin-man/unorthodox-magic": {
+   "cm": 183
+  },
+  "catkin-man/unorthodox-melee": {
+   "cm": 189
+  },
+  "catkin-man/unorthodox-ranged": {
+   "cm": 181,
+   "posture": "crouching"
+  },
+  "catkin-man/unorthodox-spirit": {
+   "cm": 194
+  },
+  "catkin-man/weapon-and-shield": {
+   "cm": 190
+  },
+  "catkin-woman/alchemy": {
+   "cm": 160,
+   "posture": "crouching"
+  },
+  "catkin-woman/animal-companion": {
+   "cm": 172
+  },
+  "catkin-woman/animal-handling": {
+   "cm": 162
+  },
+  "catkin-woman/artistry": {
+   "cm": 166,
+   "posture": "sitting"
+  },
+  "catkin-woman/athletics": {
+   "cm": 168
+  },
+  "catkin-woman/blood-magic": {
+   "cm": 166
+  },
+  "catkin-woman/bow": {
+   "cm": 174
+  },
+  "catkin-woman/cooking": {
+   "cm": 172
+  },
+  "catkin-woman/crafting": {
+   "cm": 172
+  },
+  "catkin-woman/crossbow": {
+   "cm": 169,
+   "posture": "crouching"
+  },
+  "catkin-woman/dark-magic": {
+   "cm": 164
+  },
+  "catkin-woman/doctor": {
+   "cm": 166
+  },
+  "catkin-woman/draconic": {
+   "cm": 165
+  },
+  "catkin-woman/dual-wield": {
+   "cm": 165
+  },
+  "catkin-woman/elemental-magic": {
+   "cm": 165
+  },
+  "catkin-woman/fae": {
+   "cm": 162,
+   "posture": "sitting"
+  },
+  "catkin-woman/faith": {
+   "cm": 169
+  },
+  "catkin-woman/fire-magic": {
+   "cm": 166
+  },
+  "catkin-woman/firearm": {
+   "cm": 166,
+   "posture": "sitting"
+  },
+  "catkin-woman/frost-magic": {
+   "cm": 167
+  },
+  "catkin-woman/holy": {
+   "cm": 170
+  },
+  "catkin-woman/intimidation": {
+   "cm": 168
+  },
+  "catkin-woman/leadership": {
+   "cm": 169
+  },
+  "catkin-woman/lightning-magic": {
+   "cm": 166
+  },
+  "catkin-woman/lore": {
+   "cm": 168
+  },
+  "catkin-woman/mining": {
+   "cm": 164
+  },
+  "catkin-woman/natural-weapons": {
+   "cm": 166,
+   "posture": "crouching"
+  },
+  "catkin-woman/nature": {
+   "cm": 165
+  },
+  "catkin-woman/negotiation": {
+   "cm": 168
+  },
+  "catkin-woman/polearm": {
+   "cm": 174
+  },
+  "catkin-woman/roguery": {
+   "cm": 168,
+   "posture": "sitting"
+  },
+  "catkin-woman/single-weapon": {
+   "cm": 167
+  },
+  "catkin-woman/smithing": {
+   "cm": 167
+  },
+  "catkin-woman/spirit-nature": {
+   "cm": 166
+  },
+  "catkin-woman/survival": {
+   "cm": 166
+  },
+  "catkin-woman/tailoring": {
+   "cm": 167
+  },
+  "catkin-woman/throwing": {
+   "cm": 166
+  },
+  "catkin-woman/two-handed-graceful": {
+   "cm": 168
+  },
+  "catkin-woman/two-handed-heavy": {
+   "cm": 162
+  },
+  "catkin-woman/unarmed": {
+   "cm": 168
+  },
+  "catkin-woman/unorthodox-magic": {
+   "cm": 169
+  },
+  "catkin-woman/unorthodox-melee": {
+   "cm": 170
+  },
+  "catkin-woman/unorthodox-ranged": {
+   "cm": 166
+  },
+  "catkin-woman/unorthodox-spirit": {
+   "cm": 168
+  },
+  "catkin-woman/weapon-and-shield": {
+   "cm": 164
+  },
+  "dragonkin-man/alchemy": {
+   "cm": 190
+  },
+  "dragonkin-man/animal-companion": {
+   "cm": 191
+  },
+  "dragonkin-man/animal-handling": {
+   "cm": 199,
+   "posture": "sitting"
+  },
+  "dragonkin-man/artistry": {
+   "cm": 185
+  },
+  "dragonkin-man/athletics": {
+   "cm": 185
+  },
+  "dragonkin-man/blood-magic": {
+   "cm": 196
+  },
+  "dragonkin-man/bow": {
+   "cm": 190
+  },
+  "dragonkin-man/cooking": {
+   "cm": 192
+  },
+  "dragonkin-man/crafting": {
+   "cm": 194,
+   "posture": "sitting"
+  },
+  "dragonkin-man/crossbow": {
+   "cm": 194,
+   "posture": "sitting"
+  },
+  "dragonkin-man/dark-magic": {
+   "cm": 195
+  },
+  "dragonkin-man/doctor": {
+   "cm": 199,
+   "posture": "kneeling"
+  },
+  "dragonkin-man/draconic": {
+   "cm": 195
+  },
+  "dragonkin-man/dual-wield": {
+   "cm": 194
+  },
+  "dragonkin-man/elemental-magic": {
+   "cm": 194
+  },
+  "dragonkin-man/fae": {
+   "cm": 188
+  },
+  "dragonkin-man/faith": {
+   "cm": 191
+  },
+  "dragonkin-man/fire-magic": {
+   "cm": 180
+  },
+  "dragonkin-man/firearm": {
+   "cm": 188
+  },
+  "dragonkin-man/frost-magic": {
+   "cm": 194
+  },
+  "dragonkin-man/holy": {
+   "cm": 193
+  },
+  "dragonkin-man/intimidation": {
+   "cm": 191
+  },
+  "dragonkin-man/leadership": {
+   "cm": 199
+  },
+  "dragonkin-man/lightning-magic": {
+   "cm": 193
+  },
+  "dragonkin-man/lore": {
+   "cm": 198
+  },
+  "dragonkin-man/mining": {
+   "cm": 191
+  },
+  "dragonkin-man/natural-weapons": {
+   "cm": 197,
+   "posture": "crouching"
+  },
+  "dragonkin-man/nature": {
+   "cm": 198
+  },
+  "dragonkin-man/negotiation": {
+   "cm": 184
+  },
+  "dragonkin-man/polearm": {
+   "cm": 192
+  },
+  "dragonkin-man/roguery": {
+   "cm": 190,
+   "posture": "crouching"
+  },
+  "dragonkin-man/single-weapon": {
+   "cm": 193
+  },
+  "dragonkin-man/smithing": {
+   "cm": 192
+  },
+  "dragonkin-man/spirit-nature": {
+   "cm": 194
+  },
+  "dragonkin-man/survival": {
+   "cm": 190
+  },
+  "dragonkin-man/tailoring": {
+   "cm": 199,
+   "posture": "kneeling"
+  },
+  "dragonkin-man/throwing": {
+   "cm": 182
+  },
+  "dragonkin-man/two-handed-graceful": {
+   "cm": 186
+  },
+  "dragonkin-man/two-handed-heavy": {
+   "cm": 199
+  },
+  "dragonkin-man/unarmed": {
+   "cm": 196
+  },
+  "dragonkin-man/unorthodox-magic": {
+   "cm": 192
+  },
+  "dragonkin-man/unorthodox-melee": {
+   "cm": 198
+  },
+  "dragonkin-man/unorthodox-ranged": {
+   "cm": 186
+  },
+  "dragonkin-man/unorthodox-spirit": {
+   "cm": 193
+  },
+  "dragonkin-man/weapon-and-shield": {
+   "cm": 188
+  },
+  "dragonkin-woman/alchemy": {
+   "cm": 173
+  },
+  "dragonkin-woman/animal-companion": {
+   "cm": 172
+  },
+  "dragonkin-woman/animal-handling": {
+   "cm": 170
+  },
+  "dragonkin-woman/artistry": {
+   "cm": 176
+  },
+  "dragonkin-woman/athletics": {
+   "cm": 171
+  },
+  "dragonkin-woman/blood-magic": {
+   "cm": 180
+  },
+  "dragonkin-woman/bow": {
+   "cm": 173
+  },
+  "dragonkin-woman/cooking": {
+   "cm": 171
+  },
+  "dragonkin-woman/crafting": {
+   "cm": 175
+  },
+  "dragonkin-woman/crossbow": {
+   "cm": 171
+  },
+  "dragonkin-woman/dark-magic": {
+   "cm": 175
+  },
+  "dragonkin-woman/doctor": {
+   "cm": 173
+  },
+  "dragonkin-woman/draconic": {
+   "cm": 174,
+   "posture": "kneeling"
+  },
+  "dragonkin-woman/dual-wield": {
+   "cm": 170
+  },
+  "dragonkin-woman/elemental-magic": {
+   "cm": 175
+  },
+  "dragonkin-woman/fae": {
+   "cm": 173
+  },
+  "dragonkin-woman/faith": {
+   "cm": 175
+  },
+  "dragonkin-woman/fire-magic": {
+   "cm": 174
+  },
+  "dragonkin-woman/firearm": {
+   "cm": 172
+  },
+  "dragonkin-woman/frost-magic": {
+   "cm": 178
+  },
+  "dragonkin-woman/holy": {
+   "cm": 175
+  },
+  "dragonkin-woman/intimidation": {
+   "cm": 177,
+   "posture": "crouching"
+  },
+  "dragonkin-woman/leadership": {
+   "cm": 175
+  },
+  "dragonkin-woman/lightning-magic": {
+   "cm": 173
+  },
+  "dragonkin-woman/lore": {
+   "cm": 178
+  },
+  "dragonkin-woman/mining": {
+   "cm": 179
+  },
+  "dragonkin-woman/natural-weapons": {
+   "cm": 172
+  },
+  "dragonkin-woman/nature": {
+   "cm": 173
+  },
+  "dragonkin-woman/negotiation": {
+   "cm": 177,
+   "posture": "sitting"
+  },
+  "dragonkin-woman/polearm": {
+   "cm": 173
+  },
+  "dragonkin-woman/roguery": {
+   "cm": 178
+  },
+  "dragonkin-woman/single-weapon": {
+   "cm": 179
+  },
+  "dragonkin-woman/smithing": {
+   "cm": 178
+  },
+  "dragonkin-woman/spirit-nature": {
+   "cm": 173
+  },
+  "dragonkin-woman/survival": {
+   "cm": 173,
+   "posture": "crouching"
+  },
+  "dragonkin-woman/tailoring": {
+   "cm": 175
+  },
+  "dragonkin-woman/throwing": {
+   "cm": 169
+  },
+  "dragonkin-woman/two-handed-graceful": {
+   "cm": 176,
+   "posture": "kneeling"
+  },
+  "dragonkin-woman/two-handed-heavy": {
+   "cm": 175
+  },
+  "dragonkin-woman/unarmed": {
+   "cm": 175
+  },
+  "dragonkin-woman/unorthodox-magic": {
+   "cm": 173
+  },
+  "dragonkin-woman/unorthodox-melee": {
+   "cm": 177,
+   "posture": "kneeling"
+  },
+  "dragonkin-woman/unorthodox-ranged": {
+   "cm": 172,
+   "posture": "sitting"
+  },
+  "dragonkin-woman/unorthodox-spirit": {
+   "cm": 176
+  },
+  "dragonkin-woman/weapon-and-shield": {
+   "cm": 176
+  },
+  "elf-man/alchemy": {
+   "cm": 185
+  },
+  "elf-man/animal-companion": {
+   "cm": 175,
+   "posture": "sitting"
+  },
+  "elf-man/animal-handling": {
+   "cm": 183
+  },
+  "elf-man/artistry": {
+   "cm": 184
+  },
+  "elf-man/athletics": {
+   "cm": 182
+  },
+  "elf-man/beast-form": {
+   "cm": 190
+  },
+  "elf-man/blood-magic": {
+   "cm": 183
+  },
+  "elf-man/bow": {
+   "cm": 185
+  },
+  "elf-man/cooking": {
+   "cm": 185
+  },
+  "elf-man/crafting": {
+   "cm": 192,
+   "posture": "kneeling"
+  },
+  "elf-man/crossbow": {
+   "cm": 183
+  },
+  "elf-man/dark-magic": {
+   "cm": 183
+  },
+  "elf-man/doctor": {
+   "cm": 183
+  },
+  "elf-man/draconic": {
+   "cm": 185
+  },
+  "elf-man/dual-wield": {
+   "cm": 189
+  },
+  "elf-man/elemental-magic": {
+   "cm": 184
+  },
+  "elf-man/fae": {
+   "cm": 179
+  },
+  "elf-man/faith": {
+   "cm": 190
+  },
+  "elf-man/fire-magic": {
+   "cm": 180
+  },
+  "elf-man/firearm": {
+   "cm": 187
+  },
+  "elf-man/frost-magic": {
+   "cm": 184,
+   "posture": "kneeling"
+  },
+  "elf-man/holy": {
+   "cm": 184,
+   "posture": "kneeling"
+  },
+  "elf-man/intimidation": {
+   "cm": 187
+  },
+  "elf-man/leadership": {
+   "cm": 186
+  },
+  "elf-man/lightning-magic": {
+   "cm": 186
+  },
+  "elf-man/lore": {
+   "cm": 183,
+   "posture": "sitting"
+  },
+  "elf-man/mining": {
+   "cm": 180,
+   "posture": "crouching"
+  },
+  "elf-man/nature": {
+   "cm": 185
+  },
+  "elf-man/negotiation": {
+   "cm": 178
+  },
+  "elf-man/polearm": {
+   "cm": 187
+  },
+  "elf-man/roguery": {
+   "cm": 186
+  },
+  "elf-man/single-weapon": {
+   "cm": 186
+  },
+  "elf-man/smithing": {
+   "cm": 194
+  },
+  "elf-man/spirit-nature": {
+   "cm": 194,
+   "posture": "sitting"
+  },
+  "elf-man/survival": {
+   "cm": 173
+  },
+  "elf-man/tailoring": {
+   "cm": 185
+  },
+  "elf-man/throwing": {
+   "cm": 174
+  },
+  "elf-man/two-handed-graceful": {
+   "cm": 183
+  },
+  "elf-man/two-handed-heavy": {
+   "cm": 194
+  },
+  "elf-man/unarmed": {
+   "cm": 192
+  },
+  "elf-man/unorthodox-magic": {
+   "cm": 188
+  },
+  "elf-man/unorthodox-melee": {
+   "cm": 191
+  },
+  "elf-man/unorthodox-ranged": {
+   "cm": 181
+  },
+  "elf-man/unorthodox-spirit": {
+   "cm": 181
+  },
+  "elf-man/weapon-and-shield": {
+   "cm": 178
+  },
+  "elf-woman/alchemy": {
+   "cm": 177
+  },
+  "elf-woman/animal-companion": {
+   "cm": 173,
+   "posture": "sitting"
+  },
+  "elf-woman/animal-handling": {
+   "cm": 169
+  },
+  "elf-woman/artistry": {
+   "cm": 170
+  },
+  "elf-woman/athletics": {
+   "cm": 174
+  },
+  "elf-woman/beast-form": {
+   "cm": 170
+  },
+  "elf-woman/blood-magic": {
+   "cm": 174
+  },
+  "elf-woman/bow": {
+   "cm": 176
+  },
+  "elf-woman/cooking": {
+   "cm": 167
+  },
+  "elf-woman/crafting": {
+   "cm": 173
+  },
+  "elf-woman/crossbow": {
+   "cm": 180
+  },
+  "elf-woman/dark-magic": {
+   "cm": 172
+  },
+  "elf-woman/doctor": {
+   "cm": 168
+  },
+  "elf-woman/draconic": {
+   "cm": 172
+  },
+  "elf-woman/dual-wield": {
+   "cm": 170
+  },
+  "elf-woman/elemental-magic": {
+   "cm": 172,
+   "posture": "sitting"
+  },
+  "elf-woman/fae": {
+   "cm": 169
+  },
+  "elf-woman/faith": {
+   "cm": 170
+  },
+  "elf-woman/fire-magic": {
+   "cm": 166
+  },
+  "elf-woman/firearm": {
+   "cm": 173
+  },
+  "elf-woman/frost-magic": {
+   "cm": 174
+  },
+  "elf-woman/holy": {
+   "cm": 169,
+   "posture": "kneeling"
+  },
+  "elf-woman/intimidation": {
+   "cm": 174
+  },
+  "elf-woman/leadership": {
+   "cm": 173
+  },
+  "elf-woman/lightning-magic": {
+   "cm": 174
+  },
+  "elf-woman/lore": {
+   "cm": 173
+  },
+  "elf-woman/mining": {
+   "cm": 167
+  },
+  "elf-woman/nature": {
+   "cm": 170
+  },
+  "elf-woman/negotiation": {
+   "cm": 169
+  },
+  "elf-woman/polearm": {
+   "cm": 179
+  },
+  "elf-woman/roguery": {
+   "cm": 163,
+   "posture": "crouching"
+  },
+  "elf-woman/single-weapon": {
+   "cm": 173
+  },
+  "elf-woman/smithing": {
+   "cm": 178
+  },
+  "elf-woman/spirit-nature": {
+   "cm": 169
+  },
+  "elf-woman/survival": {
+   "cm": 179
+  },
+  "elf-woman/tailoring": {
+   "cm": 178
+  },
+  "elf-woman/throwing": {
+   "cm": 170
+  },
+  "elf-woman/two-handed-graceful": {
+   "cm": 176
+  },
+  "elf-woman/two-handed-heavy": {
+   "cm": 178
+  },
+  "elf-woman/unarmed": {
+   "cm": 169,
+   "posture": "crouching"
+  },
+  "elf-woman/unorthodox-magic": {
+   "cm": 173
+  },
+  "elf-woman/unorthodox-melee": {
+   "cm": 172
+  },
+  "elf-woman/unorthodox-ranged": {
+   "cm": 168
+  },
+  "elf-woman/unorthodox-spirit": {
+   "cm": 165
+  },
+  "elf-woman/weapon-and-shield": {
+   "cm": 171
+  },
+  "human-man/alchemy": {
+   "cm": 179
+  },
+  "human-man/animal-companion": {
+   "cm": 179
+  },
+  "human-man/animal-handling": {
+   "cm": 183
+  },
+  "human-man/artistry": {
+   "cm": 189
+  },
+  "human-man/athletics": {
+   "cm": 185
+  },
+  "human-man/beast-form": {
+   "cm": 183
+  },
+  "human-man/blood-magic": {
+   "cm": 181
+  },
+  "human-man/bow": {
+   "cm": 183,
+   "posture": "crouching"
+  },
+  "human-man/cooking": {
+   "cm": 183
+  },
+  "human-man/crafting": {
+   "cm": 183,
+   "posture": "kneeling"
+  },
+  "human-man/crossbow": {
+   "cm": 189
+  },
+  "human-man/dark-magic": {
+   "cm": 186,
+   "posture": "sitting"
+  },
+  "human-man/doctor": {
+   "cm": 180
+  },
+  "human-man/draconic": {
+   "cm": 185
+  },
+  "human-man/dual-wield": {
+   "cm": 184
+  },
+  "human-man/elemental-magic": {
+   "cm": 187
+  },
+  "human-man/fae": {
+   "cm": 178
+  },
+  "human-man/faith": {
+   "cm": 186
+  },
+  "human-man/fire-magic": {
+   "cm": 183
+  },
+  "human-man/firearm": {
+   "cm": 181,
+   "posture": "sitting"
+  },
+  "human-man/frost-magic": {
+   "cm": 181
+  },
+  "human-man/holy": {
+   "cm": 182
+  },
+  "human-man/intimidation": {
+   "cm": 184
+  },
+  "human-man/leadership": {
+   "cm": 179
+  },
+  "human-man/lightning-magic": {
+   "cm": 180
+  },
+  "human-man/lore": {
+   "cm": 188
+  },
+  "human-man/mining": {
+   "cm": 183
+  },
+  "human-man/nature": {
+   "cm": 185
+  },
+  "human-man/negotiation": {
+   "cm": 176
+  },
+  "human-man/polearm": {
+   "cm": 183
+  },
+  "human-man/roguery": {
+   "cm": 180
+  },
+  "human-man/single-weapon": {
+   "cm": 179
+  },
+  "human-man/smithing": {
+   "cm": 181
+  },
+  "human-man/spirit-nature": {
+   "cm": 185
+  },
+  "human-man/survival": {
+   "cm": 183
+  },
+  "human-man/tailoring": {
+   "cm": 178
+  },
+  "human-man/throwing": {
+   "cm": 179
+  },
+  "human-man/two-handed-graceful": {
+   "cm": 183
+  },
+  "human-man/two-handed-heavy": {
+   "cm": 189,
+   "posture": "sitting"
+  },
+  "human-man/unarmed": {
+   "cm": 179
+  },
+  "human-man/unorthodox-magic": {
+   "cm": 186
+  },
+  "human-man/unorthodox-melee": {
+   "cm": 179
+  },
+  "human-man/unorthodox-ranged": {
+   "cm": 185
+  },
+  "human-man/unorthodox-spirit": {
+   "cm": 179
+  },
+  "human-man/weapon-and-shield": {
+   "cm": 185,
+   "posture": "kneeling"
+  },
+  "human-woman/alchemy": {
+   "cm": 168
+  },
+  "human-woman/animal-companion": {
+   "cm": 162
+  },
+  "human-woman/animal-handling": {
+   "cm": 165
+  },
+  "human-woman/artistry": {
+   "cm": 166
+  },
+  "human-woman/athletics": {
+   "cm": 172
+  },
+  "human-woman/beast-form": {
+   "cm": 169,
+   "posture": "crouching"
+  },
+  "human-woman/blood-magic": {
+   "cm": 166
+  },
+  "human-woman/bow": {
+   "cm": 166
+  },
+  "human-woman/cooking": {
+   "cm": 172
+  },
+  "human-woman/crafting": {
+   "cm": 163
+  },
+  "human-woman/crossbow": {
+   "cm": 165,
+   "posture": "kneeling"
+  },
+  "human-woman/dark-magic": {
+   "cm": 171
+  },
+  "human-woman/doctor": {
+   "cm": 168
+  },
+  "human-woman/draconic": {
+   "cm": 163
+  },
+  "human-woman/dual-wield": {
+   "cm": 174
+  },
+  "human-woman/elemental-magic": {
+   "cm": 161
+  },
+  "human-woman/fae": {
+   "cm": 168,
+   "posture": "kneeling"
+  },
+  "human-woman/faith": {
+   "cm": 171
+  },
+  "human-woman/fire-magic": {
+   "cm": 171
+  },
+  "human-woman/firearm": {
+   "cm": 169
+  },
+  "human-woman/frost-magic": {
+   "cm": 173
+  },
+  "human-woman/holy": {
+   "cm": 168
+  },
+  "human-woman/intimidation": {
+   "cm": 170
+  },
+  "human-woman/leadership": {
+   "cm": 173
+  },
+  "human-woman/lightning-magic": {
+   "cm": 162
+  },
+  "human-woman/lore": {
+   "cm": 163
+  },
+  "human-woman/mining": {
+   "cm": 164
+  },
+  "human-woman/nature": {
+   "cm": 162
+  },
+  "human-woman/negotiation": {
+   "cm": 168
+  },
+  "human-woman/polearm": {
+   "cm": 170,
+   "posture": "kneeling"
+  },
+  "human-woman/roguery": {
+   "cm": 164
+  },
+  "human-woman/single-weapon": {
+   "cm": 166
+  },
+  "human-woman/smithing": {
+   "cm": 165
+  },
+  "human-woman/spirit-nature": {
+   "cm": 166,
+   "posture": "crouching"
+  },
+  "human-woman/survival": {
+   "cm": 167
+  },
+  "human-woman/tailoring": {
+   "cm": 173
+  },
+  "human-woman/throwing": {
+   "cm": 164
+  },
+  "human-woman/two-handed-graceful": {
+   "cm": 169,
+   "posture": "sitting"
+  },
+  "human-woman/two-handed-heavy": {
+   "cm": 167
+  },
+  "human-woman/unarmed": {
+   "cm": 173,
+   "posture": "crouching"
+  },
+  "human-woman/unorthodox-magic": {
+   "cm": 167,
+   "posture": "sitting"
+  },
+  "human-woman/unorthodox-melee": {
+   "cm": 164
+  },
+  "human-woman/unorthodox-ranged": {
+   "cm": 166
+  },
+  "human-woman/unorthodox-spirit": {
+   "cm": 164
+  },
+  "human-woman/weapon-and-shield": {
+   "cm": 175
+  },
+  "orc-man/alchemy": {
+   "cm": 190
+  },
+  "orc-man/animal-companion": {
+   "cm": 199
+  },
+  "orc-man/animal-handling": {
+   "cm": 199,
+   "posture": "kneeling"
+  },
+  "orc-man/artistry": {
+   "cm": 185
+  },
+  "orc-man/athletics": {
+   "cm": 185
+  },
+  "orc-man/beast-form": {
+   "cm": 193
+  },
+  "orc-man/blood-magic": {
+   "cm": 196
+  },
+  "orc-man/bow": {
+   "cm": 185
+  },
+  "orc-man/cooking": {
+   "cm": 194
+  },
+  "orc-man/crafting": {
+   "cm": 195,
+   "posture": "sitting"
+  },
+  "orc-man/crossbow": {
+   "cm": 193
+  },
+  "orc-man/dark-magic": {
+   "cm": 188
+  },
+  "orc-man/doctor": {
+   "cm": 190
+  },
+  "orc-man/draconic": {
+   "cm": 190
+  },
+  "orc-man/dual-wield": {
+   "cm": 188
+  },
+  "orc-man/elemental-magic": {
+   "cm": 189,
+   "posture": "sitting"
+  },
+  "orc-man/fae": {
+   "cm": 192
+  },
+  "orc-man/faith": {
+   "cm": 187
+  },
+  "orc-man/fire-magic": {
+   "cm": 184
+  },
+  "orc-man/firearm": {
+   "cm": 181
+  },
+  "orc-man/frost-magic": {
+   "cm": 196
+  },
+  "orc-man/holy": {
+   "cm": 193
+  },
+  "orc-man/intimidation": {
+   "cm": 198
+  },
+  "orc-man/leadership": {
+   "cm": 182
+  },
+  "orc-man/lightning-magic": {
+   "cm": 192,
+   "posture": "crouching"
+  },
+  "orc-man/lore": {
+   "cm": 186
+  },
+  "orc-man/mining": {
+   "cm": 195
+  },
+  "orc-man/nature": {
+   "cm": 191
+  },
+  "orc-man/negotiation": {
+   "cm": 192,
+   "posture": "sitting"
+  },
+  "orc-man/polearm": {
+   "cm": 195
+  },
+  "orc-man/roguery": {
+   "cm": 186,
+   "posture": "crouching"
+  },
+  "orc-man/single-weapon": {
+   "cm": 195
+  },
+  "orc-man/smithing": {
+   "cm": 195
+  },
+  "orc-man/spirit-nature": {
+   "cm": 196
+  },
+  "orc-man/survival": {
+   "cm": 193
+  },
+  "orc-man/tailoring": {
+   "cm": 186
+  },
+  "orc-man/throwing": {
+   "cm": 188
+  },
+  "orc-man/two-handed-graceful": {
+   "cm": 188
+  },
+  "orc-man/two-handed-heavy": {
+   "cm": 194
+  },
+  "orc-man/unarmed": {
+   "cm": 195
+  },
+  "orc-man/unorthodox-magic": {
+   "cm": 188
+  },
+  "orc-man/unorthodox-melee": {
+   "cm": 189
+  },
+  "orc-man/unorthodox-ranged": {
+   "cm": 188
+  },
+  "orc-man/unorthodox-spirit": {
+   "cm": 185
+  },
+  "orc-man/weapon-and-shield": {
+   "cm": 199
+  },
+  "orc-woman/alchemy": {
+   "cm": 174
+  },
+  "orc-woman/animal-companion": {
+   "cm": 172,
+   "posture": "kneeling"
+  },
+  "orc-woman/animal-handling": {
+   "cm": 171
+  },
+  "orc-woman/artistry": {
+   "cm": 175
+  },
+  "orc-woman/athletics": {
+   "cm": 178
+  },
+  "orc-woman/beast-form": {
+   "cm": 181
+  },
+  "orc-woman/blood-magic": {
+   "cm": 179
+  },
+  "orc-woman/bow": {
+   "cm": 174
+  },
+  "orc-woman/cooking": {
+   "cm": 179,
+   "posture": "kneeling"
+  },
+  "orc-woman/crafting": {
+   "cm": 173
+  },
+  "orc-woman/crossbow": {
+   "cm": 180
+  },
+  "orc-woman/dark-magic": {
+   "cm": 174
+  },
+  "orc-woman/doctor": {
+   "cm": 176,
+   "posture": "sitting"
+  },
+  "orc-woman/draconic": {
+   "cm": 179
+  },
+  "orc-woman/dual-wield": {
+   "cm": 176
+  },
+  "orc-woman/elemental-magic": {
+   "cm": 177
+  },
+  "orc-woman/fae": {
+   "cm": 178
+  },
+  "orc-woman/faith": {
+   "cm": 175
+  },
+  "orc-woman/fire-magic": {
+   "cm": 172
+  },
+  "orc-woman/firearm": {
+   "cm": 172
+  },
+  "orc-woman/frost-magic": {
+   "cm": 174
+  },
+  "orc-woman/holy": {
+   "cm": 172
+  },
+  "orc-woman/intimidation": {
+   "cm": 186
+  },
+  "orc-woman/leadership": {
+   "cm": 180
+  },
+  "orc-woman/lightning-magic": {
+   "cm": 176
+  },
+  "orc-woman/lore": {
+   "cm": 180
+  },
+  "orc-woman/mining": {
+   "cm": 177
+  },
+  "orc-woman/nature": {
+   "cm": 168
+  },
+  "orc-woman/negotiation": {
+   "cm": 177
+  },
+  "orc-woman/polearm": {
+   "cm": 182
+  },
+  "orc-woman/roguery": {
+   "cm": 179
+  },
+  "orc-woman/single-weapon": {
+   "cm": 182
+  },
+  "orc-woman/smithing": {
+   "cm": 177,
+   "posture": "crouching"
+  },
+  "orc-woman/spirit-nature": {
+   "cm": 176
+  },
+  "orc-woman/survival": {
+   "cm": 181
+  },
+  "orc-woman/tailoring": {
+   "cm": 173
+  },
+  "orc-woman/throwing": {
+   "cm": 172
+  },
+  "orc-woman/two-handed-graceful": {
+   "cm": 184
+  },
+  "orc-woman/two-handed-heavy": {
+   "cm": 180
+  },
+  "orc-woman/unarmed": {
+   "cm": 183,
+   "posture": "crouching"
+  },
+  "orc-woman/unorthodox-magic": {
+   "cm": 172
+  },
+  "orc-woman/unorthodox-melee": {
+   "cm": 181
+  },
+  "orc-woman/unorthodox-ranged": {
+   "cm": 176
+  },
+  "orc-woman/unorthodox-spirit": {
+   "cm": 169
+  },
+  "orc-woman/weapon-and-shield": {
+   "cm": 174
+  },
+  "wolfkin-man/alchemy": {
+   "cm": 188
+  },
+  "wolfkin-man/animal-companion": {
+   "cm": 197
+  },
+  "wolfkin-man/animal-handling": {
+   "cm": 182
+  },
+  "wolfkin-man/artistry": {
+   "cm": 186
+  },
+  "wolfkin-man/athletics": {
+   "cm": 187
+  },
+  "wolfkin-man/blood-magic": {
+   "cm": 197,
+   "posture": "crouching"
+  },
+  "wolfkin-man/bow": {
+   "cm": 194
+  },
+  "wolfkin-man/cooking": {
+   "cm": 188
+  },
+  "wolfkin-man/crafting": {
+   "cm": 194,
+   "posture": "crouching"
+  },
+  "wolfkin-man/crossbow": {
+   "cm": 192
+  },
+  "wolfkin-man/dark-magic": {
+   "cm": 187
+  },
+  "wolfkin-man/doctor": {
+   "cm": 184,
+   "posture": "sitting"
+  },
+  "wolfkin-man/draconic": {
+   "cm": 192
+  },
+  "wolfkin-man/dual-wield": {
+   "cm": 188,
+   "posture": "crouching"
+  },
+  "wolfkin-man/elemental-magic": {
+   "cm": 190
+  },
+  "wolfkin-man/fae": {
+   "cm": 186
+  },
+  "wolfkin-man/faith": {
+   "cm": 186,
+   "posture": "kneeling"
+  },
+  "wolfkin-man/fire-magic": {
+   "cm": 190
+  },
+  "wolfkin-man/firearm": {
+   "cm": 191
+  },
+  "wolfkin-man/frost-magic": {
+   "cm": 192
+  },
+  "wolfkin-man/holy": {
+   "cm": 195
+  },
+  "wolfkin-man/intimidation": {
+   "cm": 194
+  },
+  "wolfkin-man/leadership": {
+   "cm": 190
+  },
+  "wolfkin-man/lightning-magic": {
+   "cm": 197
+  },
+  "wolfkin-man/lore": {
+   "cm": 188
+  },
+  "wolfkin-man/mining": {
+   "cm": 193
+  },
+  "wolfkin-man/natural-weapons": {
+   "cm": 197
+  },
+  "wolfkin-man/nature": {
+   "cm": 197
+  },
+  "wolfkin-man/negotiation": {
+   "cm": 190
+  },
+  "wolfkin-man/polearm": {
+   "cm": 193
+  },
+  "wolfkin-man/roguery": {
+   "cm": 186
+  },
+  "wolfkin-man/single-weapon": {
+   "cm": 192
+  },
+  "wolfkin-man/smithing": {
+   "cm": 189
+  },
+  "wolfkin-man/spirit-nature": {
+   "cm": 197,
+   "posture": "kneeling"
+  },
+  "wolfkin-man/survival": {
+   "cm": 193,
+   "posture": "crouching"
+  },
+  "wolfkin-man/tailoring": {
+   "cm": 191
+  },
+  "wolfkin-man/throwing": {
+   "cm": 190
+  },
+  "wolfkin-man/two-handed-graceful": {
+   "cm": 187
+  },
+  "wolfkin-man/two-handed-heavy": {
+   "cm": 197
+  },
+  "wolfkin-man/unarmed": {
+   "cm": 194
+  },
+  "wolfkin-man/unorthodox-magic": {
+   "cm": 182
+  },
+  "wolfkin-man/unorthodox-melee": {
+   "cm": 189
+  },
+  "wolfkin-man/unorthodox-ranged": {
+   "cm": 190
+  },
+  "wolfkin-man/unorthodox-spirit": {
+   "cm": 193
+  },
+  "wolfkin-man/weapon-and-shield": {
+   "cm": 193
+  },
+  "wolfkin-woman/alchemy": {
+   "cm": 166
+  },
+  "wolfkin-woman/animal-companion": {
+   "cm": 170
+  },
+  "wolfkin-woman/animal-handling": {
+   "cm": 166
+  },
+  "wolfkin-woman/artistry": {
+   "cm": 164
+  },
+  "wolfkin-woman/athletics": {
+   "cm": 165
+  },
+  "wolfkin-woman/blood-magic": {
+   "cm": 168
+  },
+  "wolfkin-woman/bow": {
+   "cm": 168
+  },
+  "wolfkin-woman/cooking": {
+   "cm": 165
+  },
+  "wolfkin-woman/crafting": {
+   "cm": 166,
+   "posture": "crouching"
+  },
+  "wolfkin-woman/crossbow": {
+   "cm": 171,
+   "posture": "kneeling"
+  },
+  "wolfkin-woman/dark-magic": {
+   "cm": 174,
+   "posture": "sitting"
+  },
+  "wolfkin-woman/doctor": {
+   "cm": 164
+  },
+  "wolfkin-woman/draconic": {
+   "cm": 162
+  },
+  "wolfkin-woman/dual-wield": {
+   "cm": 168
+  },
+  "wolfkin-woman/elemental-magic": {
+   "cm": 166
+  },
+  "wolfkin-woman/fae": {
+   "cm": 166
+  },
+  "wolfkin-woman/faith": {
+   "cm": 168
+  },
+  "wolfkin-woman/fire-magic": {
+   "cm": 168
+  },
+  "wolfkin-woman/firearm": {
+   "cm": 165
+  },
+  "wolfkin-woman/frost-magic": {
+   "cm": 165
+  },
+  "wolfkin-woman/holy": {
+   "cm": 167
+  },
+  "wolfkin-woman/intimidation": {
+   "cm": 165
+  },
+  "wolfkin-woman/leadership": {
+   "cm": 168
+  },
+  "wolfkin-woman/lightning-magic": {
+   "cm": 161,
+   "posture": "sitting"
+  },
+  "wolfkin-woman/lore": {
+   "cm": 168
+  },
+  "wolfkin-woman/mining": {
+   "cm": 169
+  },
+  "wolfkin-woman/natural-weapons": {
+   "cm": 163,
+   "posture": "crouching"
+  },
+  "wolfkin-woman/nature": {
+   "cm": 171
+  },
+  "wolfkin-woman/negotiation": {
+   "cm": 160
+  },
+  "wolfkin-woman/polearm": {
+   "cm": 176
+  },
+  "wolfkin-woman/roguery": {
+   "cm": 168
+  },
+  "wolfkin-woman/single-weapon": {
+   "cm": 168
+  },
+  "wolfkin-woman/smithing": {
+   "cm": 164
+  },
+  "wolfkin-woman/spirit-nature": {
+   "cm": 163
+  },
+  "wolfkin-woman/survival": {
+   "cm": 170,
+   "posture": "crouching"
+  },
+  "wolfkin-woman/tailoring": {
+   "cm": 161
+  },
+  "wolfkin-woman/throwing": {
+   "cm": 167
+  },
+  "wolfkin-woman/two-handed-graceful": {
+   "cm": 163
+  },
+  "wolfkin-woman/two-handed-heavy": {
+   "cm": 165
+  },
+  "wolfkin-woman/unarmed": {
+   "cm": 171
+  },
+  "wolfkin-woman/unorthodox-magic": {
+   "cm": 165,
+   "posture": "kneeling"
+  },
+  "wolfkin-woman/unorthodox-melee": {
+   "cm": 165
+  },
+  "wolfkin-woman/unorthodox-ranged": {
+   "cm": 167
+  },
+  "wolfkin-woman/unorthodox-spirit": {
+   "cm": 169,
+   "posture": "crouching"
+  },
+  "wolfkin-woman/weapon-and-shield": {
+   "cm": 167
+  }
+ }
 }
