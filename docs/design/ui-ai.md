@@ -96,6 +96,7 @@ Anything a player needs to decide (what a ticket leans toward and how strongly, 
 - **One call per artifact,** short prompts written for cheap models, in v4's tone (D-0278, D-0309).
 - **The engine deals, the AI picks and writes, the engine checks every field:** lines are short with no digits or markup; every pick must be on its deal; a bad field keeps its fallback and the rest lands (D-0304, D-0310; v4's checks).
 - **Variety comes from dealt inputs:** seed nouns, the ticket's text, the wild pick (D-0304).
+- **Seeding by pools (D-0617, the designer's method; first use: the Persona's archetypes, D-0616; clothing and other looks next):** one full list of options collected from real sources; a pool of about a dozen options for each value the engine rolls (options may sit in several pools); the engine deals five or six to the call, spread evenly over the unit's rolled values, by hash (no random draw); the AI may mix and match what it was dealt; the engine checks each label is one it dealt, stores the pick, and falls back to the first option dealt. An option names the values it clashes with and is left out of a deal that holds one; no option sits in more than a few pools.
 - **AI replies never draw from the game's rng,** so the rng stream is the same with the AI on or off; only the AI's own picks change play (v4's contract, carried over by D-0322).
 - **No call, no key, a timeout or an error:** the fallback stands and the game runs on (D-0208, D-0322).
 

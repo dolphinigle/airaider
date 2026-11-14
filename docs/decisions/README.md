@@ -596,4 +596,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0614](D-0614-a-recruit-s-greeting-carries-its-own-stance-toward-joining-t.md) | A recruit's greeting carries its own stance toward joining; the name is optional | accepted | designer | 2026-11-14 |
 | [D-0615](D-0615-the-picture-s-archetype-should-be-the-merc-s-personality-a-f.md) | The picture's archetype should be the merc's personality: a finding and a proposal | rejected | claude | 2026-11-14 |
 | [D-0616](D-0616-the-persona-is-an-archetype-with-a-broad-nature-not-a-specif.md) | The Persona is an archetype with a broad nature, not a specific belief | accepted | designer | 2026-11-14 |
+| [D-0617](D-0617-seeding-by-pools-a-pool-of-options-per-input-the-engine-deal.md) | Seeding by pools: a pool of options per input, the engine deals a few evenly, the AI picks or mixes | accepted | designer | 2026-11-14 |
 <!-- index:end -->
