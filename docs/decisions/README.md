@@ -583,4 +583,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0601](D-0601-merc-detail-screen-switch-to-the-other-mercs-from-the-card.md) | Merc detail screen: switch to the other mercs from the card | accepted | designer | 2026-11-14 |
 | [D-0602](D-0602-a-ticket-for-sale-in-the-market-shows-its-level-on-the-card.md) | A ticket for sale in the Market shows its level on the card | accepted | designer | 2026-11-14 |
 | [D-0603](D-0603-key-events-one-time-events-at-a-milestone-the-first-is-the-i.md) | Key events: one-time events at a milestone; the first is the Inn's opening (free recruits) | accepted | designer | 2026-11-14 |
+| [D-0604](D-0604-harder-quests-have-fewer-combat-nodes-difficulty-comes-from-.md) | Harder quests have fewer combat nodes; difficulty comes from the enemy budget | accepted | designer | 2026-11-14 |
+| [D-0605](D-0605-a-stranger-just-met-waits-a-few-weeks-then-leaves-a-timer-on.md) | A Stranger just met waits a few weeks, then leaves: a timer on unhired recruits | accepted | designer | 2026-11-14 |
 <!-- index:end -->
