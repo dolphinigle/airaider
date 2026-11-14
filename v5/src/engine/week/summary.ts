@@ -1,0 +1,41 @@
+// engine/week/summary.ts: the End week confirmation's content (D-0628): the Week plan's lanes and warnings (weekPlan) with the week's
+// expected gold and goods (previewWeek, stockView). A pure read that composes those views: no rule, no number of its own, the state
+// never changed. Both UIs render it (the GUI's End week popup, the text UI's `do end` summary).
+
+import type { GameState } from '../types';
+import { previewWeek, stockView, type GoodLine } from './index';
+import { weekPlan, type PlanKind, type PlanRow, type PlanWarning } from './plan';
+
+/** The Week plan's lanes in its order: the activity, its icon and its one word. */
+export const PLAN_LANES: { kind: PlanKind; icon: string; name: string }[] = [
+  { kind: 'quest', icon: '⚔️', name: 'Quest' }, { kind: 'work', icon: '🔨', name: 'Working' }, { kind: 'teach', icon: '🎓', name: 'Teaching' },
+  { kind: 'study', icon: '📖', name: 'Studying' }, { kind: 'rest', icon: '🛏️', name: 'Resting' }, { kind: 'loan', icon: '🤝', name: 'On loan' },
+  { kind: 'idle', icon: '💤', name: 'Idle' },
+];
+
+export interface EndWeekLane { kind: PlanKind; icon: string; name: string; rows: PlanRow[] }
+/** A good this week changes: stockView's line, `short` when the plan names it short for the needs or the stock runs low (LOW/OUT). */
+export interface EndWeekGood extends GoodLine { short: boolean }
+export interface EndWeekSummary {
+  lanes: EndWeekLane[];          // the lanes with someone in them, in PLAN_LANES order
+  idle: number;                  // units in the Idle lane
+  warnings: PlanWarning[];       // the Week plan's warnings, as listed there
+  calendar: string;              // the Week plan's season line (a forecast warning's tip)
+  /** previewWeek's gold: before, after and change (wages paid); `income` is the change with the wages put back (quest pay not counted) */
+  gold: { before: number; after: number; change: number; wages: number; income: number };
+  goods: EndWeekGood[];          // short ones first, then the biggest weekly change first
+}
+
+export function endWeekSummary(s: GameState): EndWeekSummary {
+  const plan = weekPlan(s), e = previewWeek(s);
+  const lanes = PLAN_LANES.map(l => ({ ...l, rows: plan.rows.filter(r => r.kind === l.kind) })).filter(l => l.rows.length);
+  const shortGoods = new Set(plan.warnings.flatMap(w => (w.kind === 'short' ? (w.goods ?? []).map(g => g.good) : [])));
+  const goods = stockView(s, e).goods
+    .filter(g => Math.abs(g.net) > 0.05 || shortGoods.has(g.good) || (g.low && g.used > 0))
+    .map(g => ({ ...g, short: g.low || shortGoods.has(g.good) }))
+    .sort((a, b) => Number(b.short) - Number(a.short) || Math.abs(b.net) - Math.abs(a.net) || a.good.localeCompare(b.good));
+  return {
+    lanes, idle: plan.counts.idle, warnings: plan.warnings, calendar: plan.calendar, goods,
+    gold: { before: e.gold.before, after: e.gold.after, change: e.gold.change, wages: e.wages, income: e.gold.change + e.wages },
+  };
+}

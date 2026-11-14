@@ -247,7 +247,8 @@ export function baseChoices(s: GameState): Choice[] {
   const sc = s.screen;
   switch (sc.name) {
     case 'base': return buildChoices(s);
-    case 'research': return [...researchChoices(s), ...buildChoices(s), ...treeBuyChoices(s), ...boostChoices(s), ...goldLevelChoices(s), ...entryChoices(s, () => true), ...treeChoices(s)];
+    // the designer, 2026-11-14: "disable building straight from research screen. makes no sense": a building is built on the Base screen only
+    case 'research': return [...researchChoices(s), ...treeBuyChoices(s), ...boostChoices(s), ...goldLevelChoices(s), ...entryChoices(s, () => true), ...treeChoices(s)];
     case 'building': return sc.id && s.base.buildings[sc.id] ? buildingChoices(s, s.base.buildings[sc.id]!) : [];
     case 'jobs': return jobsChoices(s);
     case 'training': return s.base.buildings[TRAINING] && !s.screen.id ? [...trainingChoices(s), ...assignFor(s, s.base.buildings[TRAINING]!, allUnits(s)), ...unassignFor(s, [s.base.buildings[TRAINING]!])] : trainingChoices(s);

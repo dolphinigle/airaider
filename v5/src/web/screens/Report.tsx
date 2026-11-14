@@ -9,7 +9,7 @@
 // Everything is read from s.report (the engine wrote it when the week resolved), the week's history lines and engine reads.
 
 import { useState, type ReactNode } from 'react';
-import type { GameState, Merc, RungPaid, WorkLine } from '../../engine/types';
+import type { GameState, Merc, ReportSkillUp, RungPaid, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
 import { NEED_OF, P, RESOURCE_GLYPH, RUNG_GLYPH, hungerStatus, isHalt, levelGain, levelNote, levelSummary, prestigeBar, reportTalk, type PrestigeBar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, buildingImg, byId, goodIcon, mercImg, r1, unitById, type Mood } from '../look';
@@ -114,17 +114,20 @@ function Tile({ icon, n, delta, tone, tipLines, testid, children }: { icon: stri
   );
 }
 
-/** Per merc Morale (a thrall's Terror) before and after the week, in a Drawer. */
+/** The Morale menu, a row a unit (the designer, 2026-11-14: "morale menu should just show max level of each", "and next morale for
+ *  next ma level"): the highest level its Morale (a thrall's Terror) supports, then its score and the score the next level needs. */
 function MoraleList({ s }: { s: GameState }) {
   const r = s.report!;
   return (
     <div className="wr-mlist">{r.morale.map(x => {
-      const m = unitById(s, x.unit);
+      const m = unitById(s, x.unit), word = m?.thrall ? 'Terror' : 'Morale', ic = m?.thrall ? '⛓' : '🙂', need = P.morale.forLevel[x.level + 1];
       return (
-        <span key={x.unit} className={`wr-mrow${m?.thrall ? ' thrall' : ''}`}>
+        <span key={x.unit} className={`wr-mrow${m?.thrall ? ' thrall' : ''}`} data-testid="morale-row">
           {m ? <PortraitCard m={m} size="xs" level={false} /> : null}
           <b>{m?.name ?? x.unit}</b>
-          <span className="wr-marr" {...tip([m?.thrall ? 'Terror' : 'Morale', `${r1(x.before)} → ${r1(x.after)}`, `supports Lv ${x.level}`])}><MoraleArrow now={x.before} after={x.after} /> {m?.thrall ? '⛓' : '🙂'}</span>
+          <span className="wr-marr" {...tip([`${word} ${r1(x.after)}`, `supports up to Lv ${x.level}`, need != null ? `Lv ${x.level + 1} needs ${word} ${r1(need)}` : 'the highest level'])}>
+            Max Lv {x.level}{need != null && <span className="wr-mnext"> · {ic} {r1(x.after)} / {r1(need)} for Lv {x.level + 1}</span>}
+          </span>
         </span>
       );
     })}</div>
@@ -260,18 +263,24 @@ function RungArt({ r }: { r: RungPaid }) {
   return <span aria-hidden="true">{KIND_ICON[r.kind] ?? RUNG_GLYPH[r.kind] ?? '🎁'}</span>;
 }
 
-/** One unit's level-up card: the celebrate pose, the name, 'Lv 4 → 5' and what the level gave (levelGain: HP, Power, wage). */
-function LevelCard({ s, m, from, to }: { s: GameState; m: Merc; from: number; to: number }) {
-  const g = levelGain(s, m, from), src = mercImg(m, 'celebrate');
-  const rows: [string, string, [number, number]][] = [['❤', 'HP', g.hp], ...(m.thrall ? [] : [['⚔', 'Power', g.power], ['🪙', 'Wage', g.wage]] as [string, string, [number, number]][])];
+/** One unit's card in the week's growth popup: the celebrate pose, the name, 'Lv 4 → 5' and what the level gave (levelGain: HP, Power,
+ *  wage) when it leveled, then each skill it raised this week (the designer, 2026-11-14: skill level-ups are popup news too). */
+function LevelCard({ s, m, lv, skills }: { s: GameState; m: Merc; lv?: { from: number; to: number }; skills: ReportSkillUp[] }) {
+  const g = lv ? levelGain(s, m, lv.from) : null, src = mercImg(m, 'celebrate');
+  const rows: [string, string, [number, number]][] = !g ? [] : [['❤', 'HP', g.hp], ...(m.thrall ? [] : [['⚔', 'Power', g.power], ['🪙', 'Wage', g.wage]] as [string, string, [number, number]][])];
   return (
     <figure className="rwp-unit" data-testid="levelup-unit" data-unit={m.id} style={{ margin: 0 }}>
       <span className="rwp-ufig"><span className="rwp-rays" aria-hidden="true" />{src ? <img src={src} alt={`${m.name} celebrating`} /> : <Silhouette name={m.name} tone={m.thrall ? 'cap' : 'merc'} pose="celebrate" />}</span>
       <b className="rwp-uname">{m.name}</b>
-      <span className="rwp-ulv"><span className="from">Lv {from}</span>→<span className="to">Lv {to}</span></span>
-      <span className="rwp-ugain">{rows.filter(([, , [a, b]]) => a !== b).map(([ic, label, [a, b]]) => (
-        <span key={label} {...tip([label, `${num(a)} → ${num(b)}`])}><span><span aria-hidden="true">{ic}</span> {label}</span><span>{num(a)} → <b>{num(b)}</b></span></span>
-      ))}</span>
+      {lv && <span className="rwp-ulv"><span className="from">Lv {lv.from}</span>→<span className="to">Lv {lv.to}</span></span>}
+      <span className="rwp-ugain">
+        {rows.filter(([, , [a, b]]) => a !== b).map(([ic, label, [a, b]]) => (
+          <span key={label} {...tip([label, `${num(a)} → ${num(b)}`])}><span><span aria-hidden="true">{ic}</span> {label}</span><span>{num(a)} → <b>{num(b)}</b></span></span>
+        ))}
+        {skills.map(k => (
+          <span key={k.skill} data-testid="skillup-row" {...tip([k.skill, `skill level ${num(k.from)} → ${num(k.to)}`])}><span><SkillIcon skill={k.skill} /> {k.skill}</span><span>{num(k.from)} → <b>{num(k.to)}</b></span></span>
+        ))}
+      </span>
     </figure>
   );
 }
@@ -282,7 +291,12 @@ function LevelCard({ s, m, from, to }: { s: GameState; m: Merc; from: number; to
  */
 function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
   const r = s.report!, rungs = r.rungs ?? [];
-  const ups = [...s.roster.mercs, ...s.roster.thralls].flatMap(m => { const lv = r.xp?.[m.id]?.leveled; return lv ? [{ m, ...lv }] : []; });
+  const sk = r.skillUps ?? [];
+  const ups = [...s.roster.mercs, ...s.roster.thralls].flatMap(m => {
+    const lv = r.xp?.[m.id]?.leveled, skills = sk.filter(k => k.unit === m.id);
+    return lv || skills.length ? [{ m, lv, skills }] : [];
+  });
+  const leveled = ups.filter(u => u.lv).length;
   const n = rungs.length + (ups.length ? 1 : 0);
   const [i, setI] = useState(() => { const v = readSeen(); return v && v.seed === s.seed && v.week === r.week ? v.done : 0; });
   if (i >= n) return null;
@@ -296,9 +310,9 @@ function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
     );
   }
   return (
-    <RewardPopup key={i} open onClose={close} testid="levelup-popup" wide={ups.length > 1} sound="levelUp" button="Nice!" title="⤒ Level up!"
+    <RewardPopup key={i} open onClose={close} testid="levelup-popup" wide={ups.length > 1} sound="levelUp" button="Nice!" title={leveled ? '⤒ Level up!' : '⤒ Skills improved'}
       lines={[ups.length > 1 ? `${ups.length} units grew stronger this week` : `${ups[0]!.m.name} grew stronger this week`]}>
-      <div className="rwp-units">{ups.map(u => <LevelCard key={u.m.id} s={s} m={u.m} from={u.from} to={u.to} />)}</div>
+      <div className="rwp-units">{ups.map(u => <LevelCard key={u.m.id} s={s} m={u.m} lv={u.lv} skills={u.skills} />)}</div>
     </RewardPopup>
   );
 }

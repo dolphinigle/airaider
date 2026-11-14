@@ -66,6 +66,7 @@ await click('[data-door="board"]'); await page.waitForSelector('[data-testid="po
 await click('[data-testid="poster"][data-diff="hard"], [data-testid="poster"][data-diff="medium"]'); await click('[data-testid="squad-fill"]'); // a longer fight
 await click('[data-testid="squad-send"]'); await page.waitForSelector('.tile');
 await click('button:has-text("End week")');
+await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week asks first
 await page.waitForSelector('.qstage .actor.foe', { timeout: 30000 });
 // catch a merc mid-attack with a bolt in flight (else any attack pose), and shoot at once: the pose lasts a quarter second
 const caught = sel => page.waitForFunction(q => !!document.querySelector(q), sel, { polling: 'raf', timeout: 20000 }).then(() => true, () => false);

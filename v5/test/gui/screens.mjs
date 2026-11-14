@@ -118,6 +118,7 @@ await click('[data-testid="poster"] >> nth=0'); await click('[data-testid="squad
 }
 await click('[data-testid="squad-send"]'); await page.waitForSelector('.tile');
 await click('button:has-text("End week")');
+await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week asks first
 await page.waitForSelector('.qstage'); await page.waitForTimeout(3000); await shot('run', false);
 await popup('.actor.merc[data-card]', 'Run', 'click', true); // the actors walk: no stability wait
 await click('[data-testid="run-speed"] button:has-text("4×")'); await click('button:has-text("Skip")');

@@ -18867,5 +18867,76 @@
    "b": "standing, both buckets lifted at her sides, a sunny grin"
   },
   "why": "designer 2026-11-14: Athletics is the Work Yard (cut wood, draw water, dig sand), not exercise: \"atheltcis is related to work yard stuffs. so can just make him chop wood etc\"; \"work yard can be shoveling too\""
+ },
+ {
+  "id": "wolfkin-man/two-handed-heavy",
+  "path": "poses.idle",
+  "old": "boots planted apart, weight back, the greatsword slung on his back in its red baldric, his right paw gripping the hilt above his left shoulder, the left fist low and loose, a cocky grin to the right",
+  "new": "boots planted apart, weight back, the greatsword slung on his back in its red baldric with the hilt showing above his right shoulder, both fists loose at his sides, a cocky grin to the right",
+  "why": "designer 2026-11-14: \"one of his arm is doing something weird\": the paw reaching across his chest for the hilt behind the far shoulder; now both fists free at his sides, the sword hanging on his back"
+ },
+ {
+  "id": "wolfkin-man/two-handed-heavy",
+  "path": "poses.victory",
+  "old": "feet wide apart, one fist thumping his furry chest, head thrown back in a big booming laugh, the other paw gripping the hilt of the greatsword slung on his back",
+  "new": "feet wide apart, one fist thumping his furry chest, the other fist on his hip, head thrown back in a big booming laugh, the greatsword slung on his back",
+  "why": "the same reach back for the hilt; now a fist on his hip"
+ },
+ {
+  "id": "wolfkin-man/two-handed-heavy",
+  "path": "poses.splash",
+  "old": "feet planted wide, one arm curled in a big biceps flex beside his laughing face, the other paw resting on the greatsword planted point-down at his side, the short cape flaring",
+  "new": "feet planted wide, the greatsword held in both paws diagonally across his body, the hilt at his right hip and the blade rising past his left shoulder toward the top corner, chest puffed out, laughing at the viewer, the short cape flaring",
+  "why": "designer 2026-11-14: \"the splash art sword positioning also weird ... probably just redo both\": the paw on a short grip with the planted blade floating at his side; now held in both paws on the diagonal"
+ },
+ {
+  "id": "wolfkin-man/two-handed-heavy",
+  "path": "poses.windup",
+  "old": "feet planted wide, knees bent, torso coiled away to the left, both paws on the hilt low at his right hip, the greatsword standing straight up beside his right shoulder, its tip level with his ears, grinning, ready to sweep",
+  "new": "feet planted wide, knees bent, torso coiled away to the left, both paws on the hilt low at his right hip, the greatsword standing straight up beside his right shoulder, its tip level with his ears, grinning, ready to sweep, the baldric on his back empty: his one greatsword is in his paws",
+  "why": "designer: \"windup has two swords\": the back-slung sword of the idle carry drawn as well; the line says the back is empty"
+ },
+ {
+  "id": "wolfkin-man/two-handed-heavy",
+  "path": "poses.attack",
+  "old": "feet planted wide, a huge level sweep of the greatsword to the right at chest height in both paws, his whole torso twisted into it, laughing, a bright arc ending inside the box",
+  "new": "feet planted wide, a huge level sweep of the greatsword to the right at chest height in both paws, his whole torso twisted into it, laughing, a bright arc ending inside the box, the baldric on his back empty: his one greatsword is in his paws",
+  "why": "the same: the back is empty"
+ },
+ {
+  "id": "wolfkin-man/two-handed-heavy",
+  "path": "poses.hurt",
+  "old": "staggered back onto his rear foot, the greatsword held upright in front of him to block, wincing through a grin, the baldric snapped and hanging loose, the cape ripped, one pant leg torn",
+  "new": "staggered back onto his rear foot, the greatsword held upright in front of him to block, wincing through a grin, the baldric snapped and hanging loose, his chest and belly still thick grey-and-white fur, ruffled, the cape ripped, one pant leg torn",
+  "why": "designer: \"the damaged art also becomes human instead of furry\": the furry chest named in the pose"
+ },
+ {
+  "id": "wolfkin-man/two-handed-heavy",
+  "path": "poses.serious",
+  "old": "boots planted wide, the greatsword planted point-down in front of him, both paws stacked on its pommel at chest height, ears pinned back, the grin gone, a hard stare right",
+  "new": "boots planted wide, the greatsword planted point-down in front of him, both paws stacked on its pommel at chest height, ears pinned back, the grin gone, a hard stare right, the baldric on his back empty: his one greatsword is in his paws",
+  "why": "the same: the back is empty"
+ },
+ {
+  "id": "wolfkin-man/two-handed-heavy",
+  "path": "poses.leisure",
+  "old": "standing with his feet apart, juggling three red apples badly in a wobbly arc at chest height, grinning in concentration, the greatsword leaning upright against his leg",
+  "new": "kneeling on one knee, the greatsword held upright before him by its crossguard in one paw, rubbing oil down its flat with a rag in the other paw, whistling happily, the baldric on his back empty: his one greatsword is in his paws",
+  "why": "designer: \"juggling also bad, change it to cleaning or oiling his sword\""
+ },
+ {
+  "id": "wolfkin-man/two-handed-heavy",
+  "path": "poses.rest",
+  "old": {
+   "pose": "sitting on his heels, hugging the greatsword planted upright in front of him, one cheek pressed to the flat of its blade, dozing",
+   "a": "eyes closed, mouth shut",
+   "b": "mouth open, a little drool"
+  },
+  "new": {
+   "pose": "sitting on his heels, hugging the greatsword planted upright in front of him, one cheek pressed to the flat of its blade, dozing, the baldric on his back empty: his one greatsword is in his paws",
+   "a": "eyes closed, mouth shut",
+   "b": "mouth open, a little drool"
+  },
+  "why": "the same: the back is empty"
  }
 ]

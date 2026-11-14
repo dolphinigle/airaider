@@ -39,6 +39,7 @@ for (let k = 0; k < 6; k++) { // fill the squad: add tiles until the count stops
 await page.screenshot({ path: join(OUT, 'squad.png') });
 await click('[data-testid="squad-send"]'); await page.waitForSelector('.tile');
 await click('button:has-text("End week")');
+await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week asks first
 await page.waitForSelector('.qstage .actor', { timeout: 30000 });
 const stage = page.locator('.qstage');
 const report = [];

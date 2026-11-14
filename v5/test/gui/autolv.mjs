@@ -35,6 +35,7 @@ await page.reload();
 await page.locator('button:has-text("Continue")').first().click();
 await page.waitForSelector('.tile');
 await page.locator('button:has-text("End week")').first().click();
+await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week asks first
 const ok = page.locator('[data-testid="end-ok"] button, button:has-text("End week anyway")');
 if (await ok.count()) await ok.first().click();
 await page.waitForSelector('[data-testid="result-tiles"]', { timeout: 30000 });

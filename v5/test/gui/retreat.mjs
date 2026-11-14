@@ -40,6 +40,7 @@ await click('[data-testid="squad-fill"]');
 await click('[data-testid="squad-send"]');
 await page.waitForSelector('.tile');
 await click('button:has-text("End week")');
+await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week asks first
 await page.waitForSelector('.qstage');
 await page.waitForSelector('.dmg', { timeout: 20000 }); // the first hits are on screen
 await page.waitForTimeout(900);

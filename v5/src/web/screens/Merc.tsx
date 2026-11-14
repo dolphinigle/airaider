@@ -183,20 +183,23 @@ function Attrs({ m }: { m: Merc }) {
 
 // ------------------------------------------------------------ battle
 
-/** D-0556 item 13: the merc's one attack: class (icon, star, level), the move with its rule in plain words, mods, style and weapon. */
+/** D-0556 item 13: the merc's one attack: class (icon, star, level), the move with its rule in plain words, mods, style and weapon.
+ *  A merc with no combat skill shows the same card for its improvised hit (its own name, the star and level of the skill it hits
+ *  with) and an IMPROVISED tag for the half strength (the designer, 2026-11-14). */
 function Abilities({ s, m }: { s: GameState; m: Merc }) {
-  const f = fighterView(s, m), b = m.battle[0], v = b ? m.skills[b.skill] : undefined;
+  const f = fighterView(s, m), b = m.battle[0], sk = (b ? b.skill : f.skill) as SkillName, v = m.skills[sk];
+  const half = 'Improvised: no combat skill, so this hit lands at half strength (−50%)';
   return (
     <div className="mc-abils" data-testid="abilities">
-      <span className={`mc-abil${b ? '' : ' weak'}`} {...tip([f.moveName, `${f.cls}: ${f.classRule}`, `${MOVES[f.move]?.name ?? f.move}: ${f.moveRule}`,
+      <span className="mc-abil" {...tip([f.moveName, b ? `${f.cls}: ${f.classRule}` : half, `${MOVES[f.move]?.name ?? f.move}: ${f.moveRule}`,
         `hits ${Math.round(f.hit)} ${f.type} every ${r1(f.cooldown)}s · fights at Lv ${r1(f.level)}`, b ? `Style: ${f.style}${f.weapon ? ` (${f.weapon})` : ''}` : null,
         b?.mods.length ? b.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : `${x.mod}: ${MOD[x.mod] ?? ''}`)).join(' · ') : null])}>
-        <span className="mc-abic" aria-hidden="true"><SkillIcon skill={b ? b.skill : f.skill} /></span>
+        <span className="mc-abic" aria-hidden="true"><SkillIcon skill={sk} /></span>
         <span className="mc-abody">
           <b className="mc-aname">{f.moveName}</b>
-          <span className="mc-arow">{f.cls}{b ? ` · ${f.style}` : ` · ${f.skill}`}</span>
-          <span className="mc-arow">{v && <StarRow n={v.star} size="xs" tip={false} />}{b && <span className="mc-lvb">{trainedLevel(m, b.skill)}</span>}
-            {!b && <span className="k-badge b-plain mc-half"><span className="k-bn">½</span></span>}
+          <span className="mc-arow">{b ? `${f.cls} · ${f.style}` : f.skill}</span>
+          <span className="mc-arow">{v && <StarRow n={v.star} size="xs" tip={false} />}<span className="mc-lvb">{trainedLevel(m, sk)}</span>
+            {!b && <span className="mc-improv" data-testid="improvised" {...tip(['Improvised', '−50% effectiveness', `no combat skill: hits with ${f.skill}`])}>IMPROVISED</span>}
             {b?.mods.map((x, i) => <span key={i} className="mc-mod" aria-hidden="true">{x.mod === 'to' ? ELEMENT_GLYPH[typeLabel(x.type)] ?? ELEMENT_GLYPH[x.type ?? ''] ?? '✨' : MOD_ICON[x.mod] ?? '✨'}</span>)}</span>
           <span className="mc-arow">{f.moveRule}</span>
         </span>

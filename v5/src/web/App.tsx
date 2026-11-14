@@ -29,6 +29,7 @@ import { Prestige } from './screens/Prestige';
 import { Training } from './screens/Training';
 import { Contracts } from './screens/Contracts';
 import { WeekPlan } from './screens/WeekPlan';
+import { EndWeekConfirm } from './screens/EndWeekConfirm';
 import { Pens } from './screens/Pens';
 import type { ScreenProps } from './screens/props';
 import { TipLayer } from './icons';
@@ -120,7 +121,8 @@ export function App() {
     for (const c of ai.take(r.state)) { const x = step(r.state, c); r = { state: x.state, events: [...r.events, ...x.events] }; }
     gameRef.current = r.state;
     setGame(r.state);
-    const found = r.events.filter((e): e is Find => e.t === 'find');
+    // a Prestige prize has its own popup on the report (D-0593), so it is not also announced in the banner (the designer, 2026-11-14)
+    const found = r.events.filter((e): e is Find => e.t === 'find' && e.at !== 'prize');
     if (found.length) setFinds(f => [...f, ...found]);
     const said = r.events.filter(e => e.t === 'bark').at(-1);
     setBarkPop(said?.t === 'bark' ? { unit: said.unit, line: said.line, n: Date.now() } : null);
@@ -131,9 +133,9 @@ export function App() {
   // End week waits for the planned run's AI call (the designer, 2026-11-09), at most END_WAIT_MS; with the AI off nothing waits
   const [aiWait, setAiWait] = useState(false);
   const waiting = useRef(false);
-  const send = useCallback((c: Choice) => {
+  const endNow = useCallback((c: Choice) => {
     const g = gameRef.current;
-    if (c.cmd.t !== 'endWeek' || !g || !ai.pending(g)) { sendNow(c); return; }
+    if (!g || !ai.pending(g)) { sendNow(c); return; }
     if (waiting.current) return;
     waiting.current = true; setAiWait(true);
     void ai.wait(g, END_WAIT_MS).then(() => {
@@ -142,6 +144,11 @@ export function App() {
       if (again && now.screen.name === g.screen.name) sendNow(again);
     });
   }, [ai, sendNow]);
+  // D-0628: End week asks first; the popup's Confirm ends it as above, Back closes it
+  const [asking, setAsking] = useState<Choice | null>(null);
+  const send = useCallback((c: Choice) => { if (c.cmd.t === 'endWeek') setAsking(c); else sendNow(c); }, [sendNow]);
+  const closeAsk = useCallback(() => setAsking(null), []);
+  const confirmEnd = useCallback(() => { const a = asking; setAsking(null); if (a) endNow(a); }, [asking, endNow]);
 
   const closePull = useCallback(() => setPull(null), []);
   // D-0547: the week the event card was put away for (the shell's own state, not the save: a reload shows it again)
@@ -191,6 +198,7 @@ export function App() {
       {barkPop && (() => { const m = game.roster.mercs.find(x => x.id === barkPop.unit); return m ? <div className="barkpop" key={barkPop.n}><SpeechBubble m={m} line={barkPop.line} testid="bark" /></div> : null; })()}
       {pull && <PullScreen s={game} events={pull} onClose={closePull} />}
       {weekOpen && keyEv && <KeyEventPopup key={keyEv.id} s={game} b={keyEv} cs={cs} send={send} onDone={() => setKeyTick(x => x + 1)} />}{/* D-0603: a key event first */}
+      {asking && weekOpen && <EndWeekConfirm s={game} cs={cs} send={send} act={act} onConfirm={confirmEnd} onClose={closeAsk} />}
       <EventIntro s={game} open={weekOpen && !keyEv && introDone !== introKey} onClose={closeIntro} />{/* D-0547: the week's event card, once a week */}
       <TipLayer />
     </div>

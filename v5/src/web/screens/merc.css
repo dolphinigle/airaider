@@ -100,7 +100,7 @@
   color: var(--gold-l); font: 700 var(--t-xs) var(--mono); }
 .mc-mod { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: var(--r-sm); background: var(--brass-soft); border: 1px solid var(--gold);
   font-size: var(--t-xs); font-family: "Game Emoji", var(--body); }
-.mc-half .k-bn { color: var(--ink); }
+.mc-improv { padding: 1px var(--s1); border: 1px solid var(--warn); border-radius: var(--r-sm); background: var(--warn-soft); color: var(--warn); font: 700 var(--t-xs) var(--body); letter-spacing: .06em; }
 
 /* skills: one bar each, battle skills with a red edge */
 .mc-skills { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--s1) var(--s4); }
