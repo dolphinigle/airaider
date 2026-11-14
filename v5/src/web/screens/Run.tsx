@@ -16,7 +16,7 @@ import { memo, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { FightHit, Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
 import { P, checkPreview, choices, maxHp, modLabel, nextFight, restClear, step, styleOf } from '../../engine/index';
 import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, mercImg, pct, tokenLabel, type Act, type Pose } from '../look';
-import { Face, HpBar, Sprite, Stars } from '../ui';
+import { Face, HpBar, Sprite, Stars, preloadArt, preloadUnit } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
 import { sfx } from '../sound';
 import { ModChips, TypeChips } from './parts';
@@ -44,7 +44,7 @@ const TRAVEL_MS = 1000;
 const IMPACT_MS = 150; // every action lands this long after it starts: the lunge's reach, the bolt's flight, the wave's peak
 const LUNGE_MS = 320, COUNTER_MS = 220, WAVE_MS = 520, POP_MS = 900;
 const CARD_MS = 3000;  // the result card holds this long at 1×
-const mercX = (i: number): number => 30 - i * 11;           // the front (first living) stands nearest the foes
+const mercX = (i: number): number => 33 - i * 11;           // the front (first living) stands nearest the foes; the back one (11%) keeps a tail or a big companion on the stage
 const foeX = (j: number, n: number): number => (n <= 1 ? 72 : 58 + (j * 30) / (n - 1)); // the back foe stays inside the stage
 
 function mercActors(s: GameState): Actor[] {
@@ -281,6 +281,8 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
   const run0 = first.current.quest.run;
   const [view, setView] = useState<GameState>(s);            // the state after the last node played out (track, banked)
   const [actors, setActors] = useState<Actor[]>(() => (run0 ? mercActors(first.current) : []));
+  useEffect(() => { for (const id of run0?.squad ?? []) preloadUnit(first.current.roster.mercs.find(x => x.id === id)); }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { preloadArt(actors.filter(a => a.side === 'foe').flatMap(a => (['idle', 'walk', 'attack', 'hurt'] as Pose[]).map(p => foeImg(a.family ?? '', p, a.boss)))); }, [actors.length]); // eslint-disable-line react-hooks/exhaustive-deps
   const [pops, setPops] = useState<Pop[]>([]);
   const [bolts, setBolts] = useState<Bolt[]>([]);
   const [waves, setWaves] = useState<Wave[]>([]);

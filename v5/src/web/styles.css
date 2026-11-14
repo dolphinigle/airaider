@@ -116,12 +116,12 @@ button { font: inherit; color: inherit; }
 @media (max-width: 600px) { .qstage { height: 230px; --sh: 104px; } }
 .qground { position: absolute; inset: 0; background: url(/img/ground.jpg) repeat-x 0 100% / auto 100%; transition: background-position-x var(--dur, 1000ms) linear; }
 .actor { position: absolute; bottom: 5%; transform: translateX(-50%); display: grid; justify-items: center; gap: 2px; transition: left var(--dur, 1000ms) linear, opacity .4s, filter .4s; }
-.actor img { height: var(--sh); width: auto; max-width: none; display: block; transition: transform .12s; }
+.actor img { height: var(--sh); width: auto; max-width: none; display: block; transition: translate .12s; }
 /* a merc sprite (D-0327): a box one narrow cell (341×512) wide at the unit's height; the image stands on its bottom left, so a
    double-wide pose (attack) reaches right and the body never moves */
 .actor .spr { position: relative; display: block; height: calc(var(--sh) * var(--k, 1)); width: calc(var(--sh) * var(--k, 1) * 341 / 512); }
 .actor .spr img { position: absolute; left: 0; bottom: 0; height: 100%; }
-.actor .sil { height: calc(var(--sh) * .78); width: auto; transition: transform .12s; }
+.actor .sil { height: calc(var(--sh) * .78); width: auto; transition: translate .12s; }
 .actor.foe img { height: calc(var(--sh) * .8); transform: scaleX(-1); }
 .actor.foe .sil { height: calc(var(--sh) * .66); }
 .actor.boss img { height: calc(var(--sh) * 1.1); }
@@ -134,10 +134,10 @@ button { font: inherit; color: inherit; }
 .hpb { height: 7px; border-radius: 4px; background: rgba(0,0,0,.4); overflow: hidden; width: 100%; }
 .hpb i { display: block; height: 100%; background: #4cc47e; transition: width .25s; }
 .hpb.foe i { background: #e0605a; }
-/* poses (silhouettes and sheets alike) */
-.actor.merc.pose-attack .sil, .actor.merc.pose-attack img { transform: translateX(14px); }
-.actor.foe.pose-attack .sil { transform: translateX(-14px); }
-.actor.foe.pose-attack img { transform: scaleX(-1) translateX(14px); }
+/* poses (silhouettes and sheets alike): the lunge is a translate, so it adds to a frame's own transform (img.v3's shift, a foe's flip)
+   instead of replacing it */
+.actor.merc.pose-attack .sil, .actor.merc.pose-attack img { translate: 14px 0; }
+.actor.foe.pose-attack .sil, .actor.foe.pose-attack img { translate: -14px 0; }
 .actor.pose-hurt .sil, .actor.pose-hurt img { animation: shake .26s; filter: drop-shadow(0 0 6px #ff5a4a); }
 .actor.pose-celebrate .sil, .actor.pose-celebrate img { animation: hop .45s ease-out 2; }
 .qstage.walking .actor.merc .sil, .qstage.walking .actor.merc img { animation: bob .3s ease-in-out infinite alternate; }
