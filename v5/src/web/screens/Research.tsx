@@ -110,7 +110,7 @@ function SidePanel({ s, cs, send, n, tree, open, away }: { s: GameState; cs: Cho
       <div className="rs-shead">
         <span className="rs-sic" aria-hidden="true">{n.icon}</span>
         <div><h3 className="rs-sname">{n.name}</h3><span className="rs-where">{where}</span></div>
-        <span className={`rs-state st-${n.state}`}>{STATE_WORD[n.state]}</span>
+        <span className={`rs-state st-${n.state}`}>{n.branch === 'build' && n.state === 'locked' && n.gate === 'build it on the Base screen' ? 'On the Base' : STATE_WORD[n.state]}</span>
       </div>
       {n.flavour && <p className="rs-flavour">{n.flavour}</p>}
       <p className="rs-sline">{n.line}</p>

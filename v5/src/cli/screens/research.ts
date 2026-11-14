@@ -94,7 +94,7 @@ function findNode(s: GameState, word: string): { n: RNode; t: RTree | null } | n
 
 const readyLines = (s: GameState, goal: Goal | null, k = 5): string[] => {
   const rl = readyList(s, goal), all = readyCount(s);
-  if (!rl.length) return [libraryOpen(s) ? 'READY NOW: nothing this week' : 'READY NOW: build the Library first'];
+  if (!rl.length) return [libraryOpen(s) ? 'READY NOW: nothing this week' : 'READY NOW: build the Library first (on the Base screen)'];
   return [`READY NOW (${Math.min(k, rl.length)} of ${all})`, ...rl.slice(0, k).map(n => {
     const p = previewBuy(s, n), pv = buyPreviewText(p);
     return `  ${mark(n)} ${n.icon} ${n.name} · ${n.building || 'Research'}: ${n.line}${pv ? ` · ${pv}` : ''} · ${chipsText(n.chips)}${n.note ? ` · ! ${n.note}` : ''} [${n.choice}]`;

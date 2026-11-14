@@ -113,7 +113,8 @@ export function App() {
     for (const c of ai.take(r.state)) { const x = step(r.state, c); r = { state: x.state, events: [...r.events, ...x.events] }; }
     gameRef.current = r.state;
     setGame(r.state);
-    const found = r.events.filter((e): e is Find => e.t === 'find');
+    // a Prestige prize has its own popup on the report (D-0593), so it is not also announced in the banner (the designer, 2026-11-14)
+    const found = r.events.filter((e): e is Find => e.t === 'find' && e.at !== 'prize');
     if (found.length) setFinds(f => [...f, ...found]);
     if (r.events.some(e => e.t === 'reveal')) setPull(r.events); // the engine has revealed it all; the screen only presents it
     return r;

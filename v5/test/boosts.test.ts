@@ -285,10 +285,11 @@ describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the 
     expect(bad).toMatch(/^READY NOW/m);
   });
 
-  it('before the Library: Ready now names it; the cards list no buys and point to Research', () => {
+  it('before the Library: Ready now points to the Base; the cards list no buys and point to Research', () => {
     const shut = show(research(newGame({ seed: 1 })));
     expect(shut).toMatch(/◆ closed \(build the Library\)/);
-    expect(shut).toMatch(/^ {2}\[\^\] .+ Build Library · Library: Opens research and Prestige .* \[bd\d+\]$/m);
+    expect(shut).toMatch(/^READY NOW: build the Library first \(on the Base screen\)$/m); // a building is built on the Base screen only (the designer, 2026-11-14)
+    expect(shut).not.toMatch(/\[bd\d+\]/);
     const s = late();
     const card = { ...s, screen: { name: 'building' as const, id: 'Work Yard', from: 'base' as const } };
     expect(textChoices(card).some(c => c.cmd.t === 'buy')).toBe(false);
