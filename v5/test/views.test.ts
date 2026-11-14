@@ -2,7 +2,7 @@
 // without changing the state or drawing from s.rng.
 import { describe, expect, it } from 'vitest';
 import {
-  P, assignEffect, attrEffects, attrTenths, buildingKey, canLevelUp, canWork, choices, clone, costView, slotFit, slotScore, levelGate, levelSummary, levelUpPreview, maxHp, moraleParts, moraleSources, power, wage, needScore, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, type GameState,
+  P, assignEffect, attrEffects, attrTenths, buildingKey, canLevelUp, canWork, choices, clone, costView, slotFit, slotScore, levelGate, levelSummary, levelUpPreview, maxHp, moraleBreakdown, moraleParts, moraleSources, power, wage, needScore, newGame, pitOutput, pitXp, prestigeBar, previewMorale, previewWeek, step, topBar, type GameState,
 } from '../src/engine';
 import { applyBaseCommand, buildCost, goodValue, makeBuilding, shortOf, treeOf } from '../src/engine/base';
 import type { GameEvent, Relic, Want } from '../src/engine/types';
@@ -153,6 +153,20 @@ describe('week/views: moraleSources, the Morale list (D-0541)', () => {
     const food = moraleSources(s, m).rows.find(r => r.label === 'Food')!;
     expect(food.value).toBe(0);
     expect(food.tip[0]).toMatch(/ out$/);
+  });
+});
+
+describe('week/views: moraleBreakdown, the base Morale list (D-0591)', () => {
+  it("on an auto-played week 3 the rows add up to the mean after this week, and now is the top bar's", () => {
+    const s = auto(newGame({ seed: 7 }), 2), b = moraleBreakdown(s);
+    expect(s.week).toBe(3);
+    expect(b.n).toBe(s.roster.mercs.length);
+    expect(b.now).toBe(topBar(s).morale);
+    expect(b.after).toBeCloseTo(s.roster.mercs.reduce((a, m) => a + moraleParts(s, m).total, 0) / b.n, 9);
+    expect(Math.abs(b.rows.reduce((a, r) => a + r.value, 0) - b.after)).toBeLessThan(0.06);
+    expect(b.rows.filter(r => r.kind === 'need').length).toBe(6);
+    const main = b.rows.filter(r => r.kind !== 'other');
+    for (let i = 1; i < main.length; i++) expect(main[i - 1]!.value).toBeGreaterThanOrEqual(main[i]!.value);
   });
 });
 

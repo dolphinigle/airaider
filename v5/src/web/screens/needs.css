@@ -91,6 +91,27 @@ button.lv-go { cursor: pointer; }
 .pr-chip .k-chip { background: var(--ok-soft); }
 .pr-lockline { display: inline-flex; align-items: center; justify-content: center; gap: var(--s1); font: 600 var(--t-sm) var(--body); color: var(--muted); }
 
+/* ---------------------------------------------------------------- the Morale breakdown (D-0591): key number = the source tiles */
+.mb-head { gap: var(--s3); }
+.mb-line { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); }
+.mb-key { display: inline-flex; align-items: baseline; gap: var(--s1); font: 700 var(--t-2xl) var(--mono); color: var(--morale); }
+.mb-ic { font-family: "Game Emoji", var(--body); }
+.mb-eq { font: 700 var(--t-xl) var(--mono); color: var(--muted); }
+.mb-tiles { display: flex; flex-wrap: wrap; gap: var(--s2); flex: 1 1 320px; }
+.mb-tile { display: grid; justify-items: center; gap: 1px; min-width: 68px; padding: var(--s1) var(--s2); border: 1px solid var(--hair); border-radius: var(--r-sm);
+  background: var(--card); color: var(--ink); }
+.mb-tile:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.mb-top { display: inline-flex; align-items: baseline; gap: var(--s1); font: 700 var(--t-md) var(--mono); }
+.mb-ti { font-family: "Game Emoji", var(--body); }
+.mb-label { font: 600 var(--t-xs) var(--body); color: var(--muted); white-space: nowrap; }
+.mb-tile.up b { color: var(--ok); }
+.mb-tile.down { border-color: var(--bad); background: var(--bad-soft); }
+.mb-tile.down b { color: var(--bad); }
+.mb-tile.zero b { color: var(--muted); }
+.mb-line.small .mb-key { font-size: var(--t-lg); color: var(--terror); }
+.mb-line.small .mb-eq { font-size: var(--t-md); }
+.mb-line.small .mb-tile { min-width: 56px; }
+
 /* ---------------------------------------------------------------- phone (ui-language.md section 8) */
 @media (max-width: 700px) {
   .nd-row { gap: var(--s2); justify-content: center; }
@@ -102,6 +123,10 @@ button.lv-go { cursor: pointer; }
   .pr-rung:not(.next) :is(.pr-rat, .pr-ricon) { display: none; } /* the rungs crowd at 420px: the next one keeps its prize, the rest a tick */
   .pr-key { font-size: var(--t-xl); }
   .pr-later { margin-left: 0; }
+  .mb-key { font-size: var(--t-xl); }
+  .mb-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s1); flex-basis: 100%; }
+  .mb-tile, .mb-line.small .mb-tile { min-width: 0; padding: var(--s1); }
+  .mb-label { max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
 }
 
 /* the Morale gauge opens Research with Morale on; a need's drawer opens its building there (research-screen.md "Links in") */

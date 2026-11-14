@@ -6,7 +6,7 @@ import { BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEEDS } from '../../eng
 import {
   P, SHORTAGE_RULE, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
-  unlockedGoods, prestigeBreakdown, previewWeek, stockView, fitLines, NEED_OF, unmetMercs,
+  unlockedGoods, prestigeBreakdown, previewWeek, stockView, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
   choices, buildingTree, basePlots, tileView,
   assignAdd, buildingKey, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
@@ -248,6 +248,12 @@ const NEEDS_SCREEN: Render = s => {
     const ev = needFree(s, need) ? ' · EVENT: met free this week, every item on, nothing drawn' : drainMult(s, need) > 1 ? ` · EVENT: draws ×${drainMult(s, need)} this week` : '';
     return `${need} · ${bname}: ${state}${items ? ` · ${items}` : ''}${notes}${ev}`;
   };
+  // D-0591: the base's mean Morale (Terror) and the sources it adds up from, after this week as planned (the GUI's Needs head)
+  const bd = (who: 'mercs' | 'thralls'): string | null => {
+    const b = moraleBreakdown(s, who), sg = (x: number): string => (Math.abs(x) < 0.05 ? '0' : `${x < 0 ? '−' : '+'}${r1(Math.abs(x))}`);
+    return b.n ? `${b.stat} ${moraleArrowText(b.now, b.after)}: ${b.rows.map(r => `${r.label} ${sg(r.value)}`).join(', ')}` : null;
+  };
+  for (const x of [bd('mercs'), bd('thralls')]) if (x) out.push(x);
   out.push('Needs (mercs):', ...NEEDS.map(n => '  ' + line(n)));
   if (s.roster.thralls.length || s.base.buildings['Captive Quarters']) out.push('Dreads (thralls):', ...DREADS.map(n => '  ' + line(n)));
   const warn = shortWarning(s);

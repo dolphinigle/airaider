@@ -14,7 +14,7 @@ import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { needFree, outputMult } from '../events/read';
 import { boostMods, lastGood, recipesAt, tileGate, tilePrice, tileYield } from '../base/tiles';
-import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, PRESTIGE_RAISES, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph, traitGlyph, type SkillName } from '../data';
+import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, PRESTIGE_RAISES, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, traitGlyph, type SkillName } from '../data';
 import { allUnits, clone, moraleArrowText, round1 } from '../util';
 import { figText } from '../base/wp';
 import { projectHome, unmetByNeed, type HomeProjection } from './index';
@@ -197,8 +197,54 @@ export function moraleSources(s: GameState, m: Merc): MoraleSources {
   return { stat: g.stat, rows, total: parts.total, now: m.morale, level: m.level, need: g.need, short: g.need != null ? Math.max(0, round1(g.need - parts.total)) : 0 };
 }
 
+/** One source of the base's mean Morale (Terror): its mean over the units, and the units that get least from it. */
+export interface MoraleBreakdownRow { kind: 'need' | 'traits' | 'relic' | 'penalty' | 'other'; label: string; icon: string; value: number; low: string[] }
+export interface MoraleBreakdown {
+  stat: 'Morale' | 'Terror';
+  n: number;               // the units averaged
+  now: number;             // the mean as last set at End week (the top bar's number: one decimal)
+  after: number;           // the mean of moraleParts' totals: after this week as planned
+  rows: MoraleBreakdownRow[]; // highest first, adding up to `after` (an 'Other' row last holds what moraleParts cannot split)
+}
+/**
+ * D-0591 (the designer, 2026-11-14: "i still cant see morale breakdown like how i can see prestige brakdown"): the mean of every
+ * merc's (thrall's) moraleParts as one row a source: each need (dread), Traits, the room (cell) relics, each unmet-need penalty
+ * (averaged over all the units, so the rows add up). `low` names up to three units that get least from the source (a penalty:
+ * the units that carry it). Always the week as planned, as moraleSources and the Needs dials are: the Needs screen is a planning
+ * screen (listed in the plan phase only). Display only: the numbers are moraleParts'.
+ */
+export function moraleBreakdown(s: GameState, who: 'mercs' | 'thralls' = 'mercs'): MoraleBreakdown {
+  const terror = who === 'thralls', units = terror ? s.roster.thralls : s.roster.mercs, n = units.length, stat = terror ? 'Terror' : 'Morale';
+  if (!n) return { stat, n: 0, now: 0, after: 0, rows: [] };
+  const ps = units.map(m => ({ m, p: moraleParts(s, m) }));
+  const mean = (xs: number[]): number => xs.reduce((a, b) => a + b, 0) / n;
+  // the units below the best on this source, least first (all equal: nobody stands out)
+  const least = (v: (p: MoraleParts) => number): string[] => {
+    const xs = ps.map(x => ({ name: x.m.name, v: v(x.p) })), top = Math.max(...xs.map(x => x.v));
+    return xs.filter(x => x.v < top - 0.005).sort((a, b) => a.v - b.v).slice(0, 3).map(x => x.name);
+  };
+  const rows: MoraleBreakdownRow[] = [];
+  for (const need of terror ? DREADS : NEEDS) {
+    const v = (p: MoraleParts): number => p.needs[need] ?? 0;
+    rows.push({ kind: 'need', label: need, icon: NEED_GLYPH[need] ?? '•', value: mean(ps.map(x => v(x.p))), low: least(v) });
+  }
+  const traits = (p: MoraleParts): number => p.traits.reduce((a, t) => a + t.v, 0);
+  rows.push({ kind: 'traits', label: 'Traits', icon: TRAIT_KIND_GLYPH.personality!, value: mean(ps.map(x => traits(x.p))), low: least(traits) });
+  rows.push({ kind: 'relic', label: terror ? 'Cell relics' : 'Room relics', icon: RUNG_GLYPH.relic!, value: mean(ps.map(x => x.p.relic)), low: least(p => p.relic) });
+  const unmet = [...new Set(ps.flatMap(x => x.p.unmet.map(u => u.need)))];
+  for (const need of unmet) {
+    const v = (p: MoraleParts): number => p.unmet.find(u => u.need === need)?.v ?? 0;
+    rows.push({ kind: 'penalty', label: `No ${need}`, icon: NEED_GLYPH[need] ?? '•', value: mean(ps.map(x => v(x.p))), low: ps.filter(x => v(x.p) < 0).slice(0, 3).map(x => x.m.name) });
+  }
+  const shown = rows.filter(r => r.kind === 'need' || Math.abs(r.value) >= 0.005).sort((a, b) => b.value - a.value); // stable: needs keep their order
+  const after = mean(ps.map(x => x.p.total)), rest = after - shown.reduce((a, r) => a + r.value, 0);
+  // a unit leaving this week keeps its own Morale (moraleParts' first branch), and setMorale rounds: the remainder, when it shows
+  if (Math.abs(rest) >= 0.05) shown.push({ kind: 'other', label: 'Other', icon: '±', value: rest, low: [] });
+  return { stat, n, now: round1(mean(units.map(m => m.morale))), after, rows: shown };
+}
+
 export interface NeedScore {
-  now: number;       // the mean score as last set at End week, over the mercs (a dread: the thralls)
+  now: number;     // the mean score as last set at End week, over the mercs (a dread: the thralls)
   projected: number; // the same mean after this week as planned (moraleParts' scores; a unit that leaves this week keeps its own)
 }
 /** A need's (dread's) mean score now and after this week as planned: the Needs screen's dial (ui-language.md section 10.3). */
