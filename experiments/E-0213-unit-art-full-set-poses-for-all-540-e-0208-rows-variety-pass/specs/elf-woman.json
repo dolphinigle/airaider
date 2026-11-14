@@ -438,9 +438,9 @@
    },
    "work": {
     "trade": "Smithing",
-    "pose": "kneeling on one knee, the great axe laid flat on the ground before her, grinding its crescent edge with a whetstone held in one gloved hand",
-    "a": "the whetstone at the top of the crescent edge",
-    "b": "the whetstone drawn down the edge, a thin line of sparks"
+    "pose": "kneeling on one knee, the great axe leaning upright against her shoulder, pumping one small hand bellows at her knee to stoke the forge, humming a lullaby, solemn",
+    "a": "the bellows pressed shut, a gust of sparks to her right",
+    "b": "the bellows drawn open, a calm solemn gaze"
    }
   },
   "_kit": [
@@ -648,9 +648,9 @@
    },
    "work": {
     "trade": "Smithing",
-    "pose": "kneeling on one knee, the kite shield laid face-up before her, beating a dent out of its rim with the flat of the flanged mace",
-    "a": "the mace raised to shoulder height, eyes on the dent",
-    "b": "the mace struck down on the rim, a ring of sparks"
+    "pose": "standing with her feet apart, the kite shield slung on her back, the flanged mace at her belt, setting one company spear upright into the armory rack beside her, a stern frown",
+    "a": "the spear lifted upright in both hands",
+    "b": "the spear slotted into the rack, a curt nod"
    }
   },
   "_kit": [
@@ -924,9 +924,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "kneeling on one knee, splitting one small log stood on end at her knee with one hatchet, the other hatchet hanging at her belt",
-    "a": "the hatchet raised to shoulder height",
-    "b": "the hatchet struck down, the log split in two"
+    "pose": "standing with her feet apart, both bearded hatchets hanging at her belt, hanging a brace of hares by their hind legs on a hook at head height, a cool faint smile",
+    "a": "the brace of hares lifted to the hook",
+    "b": "hung, her hand smoothing their fur, a cool smile"
    }
   },
   "transform": "an antlered Wild Hunt beast, lithe and long-legged with a slender waist and a huntress's poise, smooth pale-grey hide veined with glowing green, pale branching antlers, forearms of smooth thorned bark ending in long hooked claws, a mane of dark leaves, blazing green eyes",
@@ -1135,9 +1135,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "crouched on her heels, the crossbow laid on the ground beside her, forging the watch roster on one sheet of paper on her knee with a quill",
-    "a": "the quill dipped, a sly look to the right",
-    "b": "signing with a flourish, a wicked grin"
+    "pose": "standing with her feet apart, the crossbow slung on her back and the spyglass at her neck, one hand cupped beside her mouth, calling out juicy salon gossip to the right, a delighted leer",
+    "a": "the hand cupped at her lips, mid-gossip",
+    "b": "a hand slapped to her thigh, cackling, a wide leer"
    }
   },
   "_kit": [
@@ -1204,9 +1204,9 @@
    },
    "work": {
     "trade": "Crafting",
-    "pose": "sitting on her heels, the other chakrams on her belt, gluing tiny glass gems onto the rim of one chakram held in her lap with a fine stick",
-    "a": "pressing one gem onto the rim",
-    "b": "holding the chakram up to check the sparkle, delighted"
+    "pose": "sitting on her heels, the chakrams on her belt, rubbing oil into one carved wooden bowl in her lap with a cloth until it gleams, chattering",
+    "a": "the cloth swirled round inside the bowl",
+    "b": "the bowl held up to the light, gleaming, a delighted squeal"
    }
   },
   "_kit": [
@@ -1413,9 +1413,9 @@
    },
    "work": {
     "trade": "Cooking",
-    "pose": "crouched on her heels, lighting one small stack of campfire logs at her feet with the wand's flaming tip",
-    "a": "the wand tip touched to the logs",
-    "b": "the flames catching, a proud grin"
+    "pose": "standing with her weight on one hip, toasting one round loaf on a long fork over the flame from the wand in her other hand, chin tilted up grandly",
+    "a": "the loaf turned over the wand's flame",
+    "b": "the loaf held up golden and steaming, a grandiose smile"
    }
   },
   "_kit": [
@@ -1833,9 +1833,9 @@
    },
    "work": {
     "trade": "Artistry",
-    "pose": "kneeling on her heels before one small scroll unrolled at her knees, painting a single stroke on it with the long brush",
-    "a": "the brush lifted, poised over the scroll",
-    "b": "the stroke swept across the scroll, a calm breath"
+    "pose": "a slow ribbon dance on her wooden sandals, sweeping the long brush through the air so one ribbon of glowing ink loops round her body, a serene look",
+    "a": "stepping onto one sandal, the brush swept low, the ink ribbon curling round her waist",
+    "b": "turned on her toes, the brush at her shoulder, the ribbon spiralling up to her head"
    }
   },
   "_kit": [
@@ -1972,9 +1972,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "sitting on her heels, the lily staff leaning upright against her shoulder, filing one edge of a die with a tiny file, a sly smile",
-    "a": "the file scraping the die",
-    "b": "blowing the dust off, peeking at it with one eye"
+    "pose": "standing with her feet together, the lily staff in the crook of her arm, shaking the leather dice cup at chest height for the salon's dice game, a serene smile",
+    "a": "the dice cup rattled beside her ear",
+    "b": "the dice cup tipped out to the right, a sly glint"
    }
   },
   "_kit": [
@@ -2451,7 +2451,7 @@
    "idle": "weight on her back foot, front heel lifted, the grappling hook swung in slow loops on a short rope from her right hand by her knee, the rope coil on her hip, a smug smirk right",
    "windup": "feet set apart, the grappling hook whirling in a circle at her side on its rope at waist height",
    "attack": "standing on the left, the grappling hook flung out to the right on its rope at full reach, its iron prongs ending inside the box, the rope a taut line",
-   "hurt": "knocked back onto her rear foot, the rope tangled round one arm, the hook dangling, a yelp, the charcoal hose and one calf wrap torn",
+   "hurt": "knocked back onto her rear foot, the rope tangled round one arm, her one grappling hook dangling from it, a yelp, the charcoal hose and one calf wrap torn",
    "victory": "standing with her feet apart, one hand cupped at her mouth taunting to the right, the grappling hook swinging from the other hand, a smug grin",
    "serious": "feet planted apart, the rope coil over one shoulder, the grappling hook swinging slowly on a short length of rope at her side, chin up, the smirk gone, eyes narrowed to the right",
    "leisure": "sitting on the coiled rope, the grappling hook beside her boot, biting one gold coin to test it, one brow cocked in a smug look",
@@ -2462,9 +2462,9 @@
    },
    "work": {
     "trade": "Athletics",
-    "pose": "leaning back on braced feet, hauling one log toward her on the rope, the iron grappling hook bitten into its far end",
-    "a": "the rope gripped at her chest, pulled taut",
-    "b": "a step back, the log sliding in, a smug grin"
+    "pose": "feet planted apart, drawing one wooden bucket of water up hand over hand on the rope, the iron grappling hook hanging from her harness at her hip",
+    "a": "the rope gripped at her chest, the bucket rising at her knees",
+    "b": "the bucket hauled up to her waist on the rope, water sloshing, a smug grin"
    }
   },
   "_kit": [
@@ -2811,9 +2811,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "crouched on her bare heels, the knife stuck in the ground beside her, twisting plant fibres into cord by rolling them along her thigh",
-    "a": "rolling the fibres down her thigh",
-    "b": "holding up the twisted cord, tugging it to test"
+    "pose": "crouched on her bare heels, the waterskin at her hip, filleting one river fish held flat on her palm with the hunting knife, a dry look",
+    "a": "the hunting knife run along the spine",
+    "b": "one fillet lifted off clean, a dry nod"
    }
   },
   "_kit": [
@@ -3090,9 +3090,9 @@
    },
    "work": {
     "trade": "Intimidation",
-    "pose": "standing with her feet planted wide, the flail hanging from her belt loop, hauling in one length of rope hand over hand",
-    "a": "the rope pulled in hand over hand",
-    "b": "a hard final yank, a cocky grin"
+    "pose": "standing with her feet planted wide, the spiked flail swinging in slow loops by her knee, rattling one big ring of iron keys at chest height in her other fist, a cocky sneer",
+    "a": "the keys rattled hard, a sneer to the right",
+    "b": "the flail's ball snapped round by her knee, a cocky grin"
    }
   },
   "_kit": [
@@ -3300,9 +3300,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "standing light on her toes, the dagger in her thigh strap, practising a pickpocket's dip on her own belt pouch",
-    "a": "two fingers dipped into the pouch",
-    "b": "whisked out holding a coin, a smirk"
+    "pose": "standing light on her toes with her feet together, the dagger in her thigh strap, one black lace masquerade mask on a stick held before her eyes, a sly smirk below it",
+    "a": "the mask before her eyes, a sly smirk",
+    "b": "the mask lowered with a wink"
    }
   },
   "_kit": [
@@ -3441,9 +3441,9 @@
    },
    "work": {
     "trade": "Doctor",
-    "pose": "sitting on her heels, the satchel open beside her, drawing a curved needle and silk thread through one small linen pad in practice stitches",
-    "a": "the needle pushed through the linen",
-    "b": "the thread drawn up taut, a firm little nod"
+    "pose": "standing with her feet together, the satchel of herbs open at her hip, folding crushed herbs into one linen poultice pad and tying it shut, a soft smile",
+    "a": "the herbs pressed into the folded linen",
+    "b": "the pad tied off with a neat knot, a soft smile"
    }
   },
   "_kit": [

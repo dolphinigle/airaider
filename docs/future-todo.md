@@ -56,6 +56,12 @@ The designer, during the 2026-11-14 playtest, verbatim: "also pls add to TODO wh
 
 The designer, 2026-11-14, verbatim: "pls add todo on the quests to rework how the difficulty is determined. right now its based on threat level, which means its possible to go into death spiral etc. not now, at final stages of v5 or after." What exists: the board's quest level comes from the world level, the land's threat, which grows with the base's progress (Prestige rungs paid) and not with the squad, held within a band around the board squad's fighting level (`docs/design/quests.md`, D-0507, D-0520, D-0521). The worry: a company that falls behind its threat level (losses, deaths, a weak squad) keeps meeting quests it cannot win, which costs it more, a death spiral. To design then: what difficulty should follow instead of, or beside, the threat level.
 
+## FT-010 — A very rare endgame item that raises a skill's star
+
+**Status:** future todo, not designed · **Reported:** 2026-11-14 · **When:** the end game, later
+
+The designer, 2026-11-14, on finding the gold-and-goods Skill Star-up button, verbatim: "YOU CAN RAISE STARS???? ISNT THAT BROKEN?" and "it should be via a very very rare item in endgame that we havent implemented isnt it?" (D-0632). What exists: the star-up code (`v5/src/engine/roster/starup.ts`, half a star a step to 5 stars) switched off by `P.starUp.on`; the earlier v3/v4 ideas of a star-up item (D-0029, D-0037 in the archive). To design then: what the item is, how rare, where it drops, and whether it raises half a star or sets a star.
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.

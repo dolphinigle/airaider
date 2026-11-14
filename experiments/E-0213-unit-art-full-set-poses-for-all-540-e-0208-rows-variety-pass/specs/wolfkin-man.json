@@ -761,9 +761,9 @@
    },
    "work": {
     "trade": "Smithing",
-    "pose": "kneeling on his heels over a whetstone on the ground, drawing the wakizashi's blade along it, the katana sheathed at his sash",
+    "pose": "kneeling on his heels over a whetstone on the ground, sharpening one plain company sword from the armory, the katana and wakizashi sheathed at his sash, cold-eyed",
     "a": "the blade laid at the far end of the stone",
-    "b": "the blade drawn back along the stone, a bright gleam on the edge"
+    "b": "drawn back along the stone, a bright gleam on the edge"
    }
   },
   "_kit": [
@@ -955,7 +955,7 @@
   "poses": {
    "splash": "feet planted wide and chest out, head thrown back in a blood-howl, both clawed paws curled at his sides, the wolf-tail kilt swaying, his face turned to the viewer",
    "idle": "feet wide and knees bent, shoulders hunched, both clawed paws open at waist height with the claws out, the tail low and lashing, fangs bared to the right",
-   "windup": "crouched low on wide-planted feet, both clawed paws drawn back past his hips, the ruff bristling, jaws open, ready to spring right",
+   "windup": "crouched low on wide-planted feet, both clawed paws drawn back at his hips, his tail curled tight against his leg, the ruff bristling, jaws open, ready to spring right",
    "attack": "springing into a deep lunge to the right, both clawed paws slashing in a frenzied blur at full reach, a tangle of claw trails ending inside the box, howling",
    "hurt": "knocked down onto one knee, one clawed paw planted on the ground, a pained yelp, the rawhide wraps torn from his forearms and shins, the bone-bead belt still tied",
    "victory": "standing with his feet apart, scratching the back of his head with one clawed paw, a sheepish toothy grin, the other paw hanging loose, ears drooped",
@@ -1104,9 +1104,9 @@
    },
    "work": {
     "trade": "Lore",
-    "pose": "standing with his feet apart, reading a long contract scroll held open in both paws and circling a clause with a stick of charcoal, the longbow slung on his back",
-    "a": "the charcoal tracing down the lines, the clear eye narrowed",
-    "b": "a sharp circle drawn round one clause, a dry smirk"
+    "pose": "standing with his feet apart, the longbow slung on his back, one small cask hugged under his arm, filling one tankard from its tap, sniffing the ale suspiciously",
+    "a": "ale running from the cask's tap into the tankard",
+    "b": "the cask under his arm, the tankard sniffed at his muzzle, a dry half-smile"
    }
   },
   "_kit": [
@@ -1242,9 +1242,9 @@
    },
    "work": {
     "trade": "Artistry",
-    "pose": "standing with his feet apart, the throwing axes on his belt, rehearsing a showman's bow for his entrance",
-    "a": "one arm swept out wide at shoulder height",
-    "b": "the hand flourished to his chest, a smug grin"
+    "pose": "standing with his feet apart, the other throwing axes on his belt, balancing one throwing axe upright by its haft on a fingertip at chest height, his free paw flourished out, a smug grin",
+    "a": "the axe wobbling on his fingertip, eyes on it",
+    "b": "flicked up and caught by the haft, a smug bow of the head"
    }
   },
   "_kit": [
@@ -1311,9 +1311,9 @@
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "kneeling on one knee, pouring black powder from a horn into one open grenado shell held in his other paw, the musket leaning upright beside him",
-    "a": "the powder horn tipped over the shell",
-    "b": "a thumb pressing the fuse into the filled shell, a grin"
+    "pose": "kneeling on one knee, the musket leaning upright against his shoulder, the grenadoes on his bandolier, stirring a small iron pot of bubbling soap at his knee with a wooden paddle, pipe in his fangs",
+    "a": "the paddle pushed round the pot",
+    "b": "the paddle lifted dripping soap, a puff from his pipe, a grin"
    }
   },
   "_kit": [
@@ -1381,9 +1381,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "sitting on his heels, tying a big knot in the harpoon's rope across his knees, the harpoon standing upright beside him",
-    "a": "the rope ends pulled apart, the loop open",
-    "b": "the knot yanked tight with both paws, a satisfied nod"
+    "pose": "standing with his feet apart, the harpoon standing upright beside him, rubbing a fistful of coarse salt into one split fish laid open on his other paw, a broad salty grin",
+    "a": "a fistful of salt scattered over the fish",
+    "b": "the salt rubbed in with his thumb, a satisfied nod"
    }
   },
   "_kit": [
@@ -1729,9 +1729,9 @@
    },
    "work": {
     "trade": "Leadership",
-    "pose": "kneeling on one knee over a small battle map spread on the ground, marking it with the stub of chalk, the iron staff standing upright beside him",
-    "a": "the chalk tapping one spot on the map, thinking",
-    "b": "a hard cross drawn, a grim nod"
+    "pose": "standing with his feet apart, the iron staff leaning upright against his side, holding one hiring contract up in one paw, sealing it with the glowing thumb of his other paw, a tired stare",
+    "a": "the glowing thumb pressed to the parchment",
+    "b": "the scorched seal blown on, a tired nod"
    }
   },
   "_kit": [
@@ -1798,9 +1798,9 @@
    },
    "work": {
     "trade": "Nature",
-    "pose": "crouched on his heels, picking red berries from a sprig into one small hide pouch, the bone dagger at his hip, the small moon lighting his paws",
-    "a": "a claw plucking one berry",
-    "b": "the berry dropped into the pouch, a pleased grin"
+    "pose": "crouched on his heels on bare paws, cutting one ripe pumpkin from its vine with the jagged bone dagger, the small blood-orange moon hovering by his ear, lighting the patch",
+    "a": "the dagger sawing the thick stem",
+    "b": "the pumpkin hefted in his other paw, a gleeful grin"
    }
   },
   "_kit": [
@@ -1869,9 +1869,9 @@
    },
    "work": {
     "trade": "Artistry",
-    "pose": "sitting cross-legged with the war drum in his lap, painting a red sun on its skin with a small brush, brows knit in focus",
-    "a": "the brush at the sun's center",
-    "b": "a ray swept out, a happy hum"
+    "pose": "bouncing on the balls of his feet, the big war drum at his hip, beating it with both paws in a booming rhythm, faint rings of force rolling out, a huge grin",
+    "a": "both paws lifted to chest height",
+    "b": "both paws slammed on the drumskin, a booming ring"
    }
   },
   "_kit": [
@@ -2279,9 +2279,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "kneeling on one knee, the staff laid on the ground beside him, whittling a tent peg with a small knife, the wolverine sitting by his knee watching",
-    "a": "the knife at the top of the peg",
-    "b": "the knife drawn down, a curl of wood falling"
+    "pose": "standing loose with his feet apart, the staff leaning upright against his side, picking wild berries into one small basket in the crook of his arm, the knee-high wolverine begging at his boots",
+    "a": "one berry picked at chest height",
+    "b": "one berry dropped down to the wolverine, a shy smile"
    },
    "windup": "feet set apart, the staff drawn back in both paws, the wolverine crouched low in front of him, ready to spring"
   },
@@ -2363,9 +2363,9 @@
    },
    "work": {
     "trade": "Crafting",
-    "pose": "standing with his feet apart, the mask staff leaning upright against his shoulder, tying one newly carved little mask onto it with a leather thong",
-    "a": "the thong looped round the staff",
-    "b": "the knot pulled tight, the new mask seeming to wink"
+    "pose": "sitting cross-legged, the mask staff leaning upright against his shoulder, scooping out one wooden bowl in his lap with a curved gouge, humming, an easy crooked grin",
+    "a": "the gouge pushed into the bowl",
+    "b": "a curl of wood lifted out, a wink"
    }
   },
   "_kit": [
@@ -2787,9 +2787,9 @@
    },
    "work": {
     "trade": "Tailoring",
-    "pose": "standing with his feet apart, the silver shears laid at his boots, embroidering his own signature into one small embroidery hoop held up in his other paw",
-    "a": "the needle pushed through",
-    "b": "the thread pulled taut, a smug smirk"
+    "pose": "standing with his feet apart, one hip cocked, the silver shears tucked in his vest pocket, stitching a sleeve onto one shirt held up at chest height, a smug look",
+    "a": "the needle drawn through with a flourish",
+    "b": "the shirt held up and admired, a smug smirk"
    }
   },
   "_kit": [
@@ -3206,9 +3206,9 @@
    },
    "work": {
     "trade": "Lore",
-    "pose": "standing with his feet apart, the scroll case under his arm, the rolled map held up open in both paws, memorising it",
-    "a": "eyes on the map, lips moving",
-    "b": "eyes squeezed shut, reciting, one finger raised"
+    "pose": "standing with his feet apart, the leather scroll case held under one arm, rolling the map up tight in both paws and sliding it into the case to file it",
+    "a": "the map rolled tight in both paws, the scroll case under his arm, an earnest frown",
+    "b": "the map slid into the scroll case, a proud tired nod"
    }
   },
   "_kit": [
@@ -3347,9 +3347,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "kneeling on one knee, picking one small padlock held in his paw with a thin pick, the dagger at his hip, the smoke pot on his belt",
-    "a": "the pick slid into the keyhole, one ear turned to listen",
-    "b": "the shackle popped open, a dry smirk"
+    "pose": "standing with his feet apart, the long dagger at his hip and the clay smoke pot on his belt, pouring red wine from one bottle into one glass with a tired flourish",
+    "a": "the bottle tipped with a flourish, wine pouring into the glass",
+    "b": "the bottle lowered, the full glass offered out to the right, a tired half-smile"
    }
   },
   "_kit": [
