@@ -590,4 +590,11 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0608](D-0608-combat-beat-build-the-clock-holds-only-in-the-hold-light-bea.md) | Combat beat build: the clock holds only in the hold, light beats stay undimmed, the impact set | accepted | claude | 2026-11-14 |
 | [D-0609](D-0609-clicking-a-unit-s-splash-opens-a-popup-with-the-art-large-an.md) | Clicking a unit's splash opens a popup with the art large and the unit card | accepted | designer | 2026-11-14 |
 | [D-0610](D-0610-a-recruit-s-greeting-is-a-gacha-style-self-introduction-its-.md) | A recruit's greeting is a gacha-style self-introduction: its name and what it is good at | accepted | designer | 2026-11-14 |
+| [D-0611](D-0611-at-most-two-held-mercs-speak-at-the-end-of-the-week-one-card.md) | At most two held mercs speak at the end of the week; one card-line and one greeting example dealt a recruit call | accepted | claude | 2026-11-14 |
+| [D-0612](D-0612-quest-dialogue-reacts-the-build-foreseen-facts-two-run-calls.md) | "Quest dialogue reacts: the build (foreseen facts, two run calls, who speaks after a node, stock lines by fact)" | accepted | claude | 2026-11-14 |
+| [D-0613](D-0613-no-dialogue-for-captives-the-merc-lines-are-written-as-ideal.md) | No dialogue for captives; the merc lines are written as ideals first, then the prompt is fitted to them | accepted | designer | 2026-11-14 |
+| [D-0614](D-0614-a-recruit-s-greeting-carries-its-own-stance-toward-joining-t.md) | A recruit's greeting carries its own stance toward joining; the name is optional | accepted | designer | 2026-11-14 |
+| [D-0615](D-0615-the-picture-s-archetype-should-be-the-merc-s-personality-a-f.md) | The picture's archetype should be the merc's personality: a finding and a proposal | rejected | claude | 2026-11-14 |
+| [D-0616](D-0616-the-persona-is-an-archetype-with-a-broad-nature-not-a-specif.md) | The Persona is an archetype with a broad nature, not a specific belief | accepted | designer | 2026-11-14 |
+| [D-0617](D-0617-seeding-by-pools-a-pool-of-options-per-input-the-engine-deal.md) | Seeding by pools: a pool of options per input, the engine deals a few evenly, the AI picks or mixes | accepted | designer | 2026-11-14 |
 <!-- index:end -->

@@ -20,8 +20,30 @@ export const SHAPES: [string, string][] = [
 ];
 export const personaShape = (r: RecruitReq): [string, string] => SHAPES[hash(`${r.ref}:${r.initial}:${r.atom}:persona`) % SHAPES.length]!;
 
+/** E-0215: the model copied the first of three card-line examples (5 of 16), so each call is dealt ONE card line and ONE greeting,
+ *  hashed like the shape, from personalities far apart (the designer's two lines kept). */
+export const CARD_SAMPLES: [string, string][] = [
+  ['Lustful', 'Hey cutie, checking up on me?'], ['Greedy', 'Boss! Got work for me?'], ['Cynical', 'Let me guess. More work?'],
+  ['Craven', 'Is something wrong? Did I mess up?'], ['Kind', 'You look worn out. Sit a while.'], ['Proud', 'Hmph. Took you long enough.'],
+  ['Lazy', 'Shh. I was napping.'], ['Wrathful', 'What? Who needs hitting?'],
+];
+// D-0610: the greeting is a gacha-style self-introduction: the first name, then what the unit is good at (the designer's Erik line kept)
+export const GREET_SAMPLES: [string, string][] = [
+  ['Cynical, Calm; good at Nature', "Name's Erik. Hear ya looking for someone good with plants?"],
+  ['Proud, Brave; fights with Melee', "I am Aldric. Nobody stands against me up close."],
+  ['Quiet, Kind; good at Doctor', "Um, I'm Lina. I can tend your wounds, if you'll have me."],
+  ['Greedy, Gregarious; good at Negotiation', "Call me Dario! I'll haggle any merchant down. For a cut."],
+  ['Lazy, Temperate; good at Cooking', "Bram. I cook. Just don't ask me to run anywhere."],
+  ['Zealous, Honest; fights with Spirit', 'I am Odile. The gods heal through my hands, and they smite.'],
+  ['Gregarious, Reckless; good at Mining', "Hi, I'm Pell! Got rock to break? I love a good dig!"],
+  ['Lustful, Fickle; fights with Ranged', "Name's Vex, cutie. I never miss from range."],
+  ['Proud, Kind; good at Tailoring', "I'm Mira. It's not like I want to mend your clothes or anything!"],
+];
+const dealt = (r: RecruitReq, k: string, xs: [string, string][]): [string, string] => xs[hash(`${r.ref}:${r.initial}:${r.atom}:${k}`) % xs.length]!;
+
 export function recruitPrompt(r: RecruitReq): AiPrompt {
   const props: Record<string, Schema> = {}, who = `${r.race} ${r.gender}`, [a, b] = personaShape(r);
+  const [cardT, card] = dealt(r, 'card', CARD_SAMPLES), [greetT, greet] = dealt(r, 'greet', GREET_SAMPLES);
   const shape = b ? `two short sentences, under twenty-five words, the first starting "${a}", the second "${b}"` : `one short sentence, under fifteen words, starting "${a}"`;
   const lines = [
     `A character's card: ${an(who)}, once ${an(r.background.toLowerCase())}.${r.found ? ` How they were met: ${r.found}.` : ''}`,
@@ -44,17 +66,19 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
     `name: a given name that fits them, starting with ${r.initial}.`,
     `persona: ${shape}: who they are inside, not their habits. Kind traits give a kind inner life, harsh traits a harsh one that stays harsh, mixed traits a tug between them.`,
     'speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".',
-    // D-0340 keeps the captive state out of the card's introduction; D-0594: it guides the greeting, so it is said here only
-    `greeting: their first words, on meeting, to the leader of the mercenary company, in their tone and traits, maybe nodding to how they were met; one or two short sentences, under twenty words, no numbers.${r.captive ? ' They are the company\'s captive now, so a captive\'s greeting: defiant, pleading or sullen, by their traits.' : ''}`,
-    `speechExamples: two lines in their tone, three to eight words each, no numbers: first to that leader looking in on them later, as "Hey cutie, checking up on me?" or "Boss! Got work for me?" or "Back again? I'm fine."; second a plain everyday remark, as "Oh, lovely, soup again!"${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`,
+    // D-0610: the greeting introduces them, gacha-style: the name, then what they are good at (a skill they picked or were given).
+    // D-0613: a captive has no greeting and no line to the leader: two plain remarks (the voice sample), as before D-0598
+    ...(r.captive ? [] : [`greeting: their first words to the leader of the mercenary company, like a character's first line in a gacha game: their first name, then what they are good at, as an offer: a way of fighting they have, else a skill they have (given or picked above), in plain words; one or two short sentences, eight to sixteen words, no numbers. Their traits colour how they say it.`]),
+    r.captive
+      ? `speechExamples: two plain everyday remarks in their tone, three to eight words each, no numbers, as "Fine. I will go." or "Oh, lovely, soup again!"${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`
+      : `speechExamples: two lines in their tone, three to eight words each, no numbers: first to that leader looking in on them later, as a ${cardT} one might say "${card}"; second a plain everyday remark, as "Oh, lovely, soup again!"${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`,
     'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.',
     'Bio and speech fit in a hundred forty characters. Examples from other characters:',
     'Persona (Kind, Diligent): Loves a full table and a job done right.',
     'Persona (Cruel, Greedy): Sure that the strong are owed whatever they can take. Once sold a partner for a horse and never looked back.',
     'Bio: A border guide who led caravans and smugglers through the marshes for a price.',
-    'Greeting (Proud, Kind): It\'s not like I want to join you or anything! But you saved me, so...',
-    r.captive ? 'Greeting (Wrathful, captive): Cut these ropes and say that again.' : 'Greeting (Gregarious, Greedy): You\'re the one paying? Then I\'m all yours, boss.',
+    ...(r.captive ? [] : [`Greeting (${greetT}): ${greet}`]),
   );
-  Object.assign(props, { room: strEnum(r.styles), background: str, name: str, persona: str, speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str, greeting: str });
+  Object.assign(props, { room: strEnum(r.styles), background: str, name: str, persona: str, speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str, ...(r.captive ? {} : { greeting: str }) });
   return { name: 'recruit', system: 'You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.', user: lines.join('\n'), schema: obj(props) };
 }

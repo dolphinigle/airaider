@@ -257,7 +257,7 @@ export const P = {
     perBuilding: 0,          // D-0363 (BT-001): the blanket per-building Prestige is removed (was 3, balance.md; E-0039 r1: was 2)
     // D-0606 (designer: "the blanket prestige rule should be removed"): no Prestige for an upgrade owned (was perUpgrade 1, balance.md)
     perRelicStar: 1,         // balance.md: each relic placed gives its star (1–5)
-    buildingPerTier: 14.5,   // D-0606 (E-0216): 13 -> 14.5 for the removed Prestige an upgrade owned: rungs by week 60 23, 23 -> 25, 30 and by 120 39 -> 37 (E-0207's healthy pace 29, 28 / 40), the first rung week 4 -> 3 (with buildingPerW 29 too, the first rung came in week 1)     // balance.md: a staffed Prestige building holds 10 × its tier (E-0039 r1: was 8; Prestige was the main wall); BT-001 (E-0101): 13, with buildingPerW the offset for the removed blanket 3 a building (without it a seed sat at held = in use for 100 weeks, 91% Prestige-walled)
+    buildingPerTier: 14.5,   // D-0606 (E-0217): 13 -> 14.5 for the removed Prestige an upgrade owned: rungs by week 60 23, 23 -> 25, 30 and by 120 39 -> 37 (E-0207's healthy pace 29, 28 / 40), the first rung week 4 -> 3 (with buildingPerW 29 too, the first rung came in week 1)     // balance.md: a staffed Prestige building holds 10 × its tier (E-0039 r1: was 8; Prestige was the main wall); BT-001 (E-0101): 13, with buildingPerW the offset for the removed blanket 3 a building (without it a seed sat at held = in use for 100 weeks, 91% Prestige-walled)
                              // balance.md: a staffed Prestige building holds 10 × its tier (E-0039 r1: was 8; Prestige was the main wall); BT-001 (E-0101): 13, with buildingPerW the offset for the removed blanket 3 a building (without it a seed sat at held = in use for 100 weeks, 91% Prestige-walled)
     buildingPerW: 26,        //   + 20 × Σ worker W (BT-001, E-0101: 26) × (1 + building mods) ÷ the Job's max slots (E-0039 r1: was 12)
     standingBase: 0.1,       // D-0500 (D-0490, D-0492): the Base WP a built Prestige building holds with nobody working: a tenth of the weakest worker's W (1), so it shows a figure and a sliver of Prestige at once and a worker still adds the real part (the balancer tunes it, BT-014); the Base-raising kinds (content.ts PRESTIGE_RAISES) grow it with each tier step
@@ -267,7 +267,7 @@ export const P = {
     // frequent rungs (gold, goods) and every `prize` rung one of the big prizes in `prizes` order (D-0426: "a 3-star+ ticket, a relic" at
     // known milestones; D-0366: captive tickets, no Material: materials stay a later chase, D-0443). Balancer-owned numbers.
     ladder: {
-      first: 30, linear: 11, quad: 0.5, afterFirst: 16, round: 1, firstStar: 3, // BT-001/BT-005 (E-0102; D-0478, E-0143: was 32): 30 is above a lone staffed Library (26 to 28 in weeks 1-4; 27 to 29 with D-0500's standing base) so the baseline never completes it; the Library plus two Prestige-holding buys (rooms, slot copies) reach it in weeks 2 to 4 (27 of 32 seeds; at 32 the second Prestige building, which waits on a Nature hand, set it at weeks 5-11); D-0606 (E-0216): with no Prestige for an upgrade the Library's growing worker reaches it in weeks 2 to 3 (buildingPerTier 14.5); afterFirst puts rung 1 beyond that source's lump (about 30 to 45), so a building does not sweep the early rungs
+      first: 30, linear: 11, quad: 0.5, afterFirst: 16, round: 1, firstStar: 3, // BT-001/BT-005 (E-0102; D-0478, E-0143: was 32): 30 is above a lone staffed Library (26 to 28 in weeks 1-4; 27 to 29 with D-0500's standing base) so the baseline never completes it; the Library plus two Prestige-holding buys (rooms, slot copies) reach it in weeks 2 to 4 (27 of 32 seeds; at 32 the second Prestige building, which waits on a Nature hand, set it at weeks 5-11); D-0606 (E-0217): with no Prestige for an upgrade the Library's growing worker reaches it in weeks 2 to 3 (buildingPerTier 14.5); afterFirst puts rung 1 beyond that source's lump (about 30 to 45), so a building does not sweep the early rungs
       cycle: ['gold', 'goods', 'gold', 'prize'] as ('gold' | 'goods' | 'prize')[], // D-0426 item 4 (Claude's reading): three small rungs, then a prize (was gold, wood, captive, gold, wood, recruit)
       prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[], // D-0426 item 4, D-0443 (D-0366: no Material on the ladder): the n-th prize rung pays prizes[n % 3]; a captive pays a recruit while no pens stand (D-0428)
       prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's Material); +½★ each full round of the prizes, up to 4★
@@ -497,7 +497,7 @@ export const P = {
     // the mods' modThreat, sizeThreat, foeHpScale and foeHitScale, as every fight), HP and damage together: a fight's share scales
     // both. Each normal fight takes budget ÷ (normal fights + bossShare), the boss fight bossShare of that (fight/index.ts fightShare).
     // Replaces difficultyThreat (easy 1, medium 0.97, hard 0.92 a fight, with 2 / 3 / 4 fights and the boss fight's HP × 1.4: about
-    // 2.4 / 3.3 / 4.0 plain fights of HP a quest). E-0216: fitted to the odds the game had (see there)
+    // 2.4 / 3.3 / 4.0 plain fights of HP a quest). E-0217: fitted to the odds the game had (see there)
     // at the card's own level (easy a level under the world, hard one over): about 2.25 / 2.4 / 3.0 at the world level, 1 / 1.07 / 1.33 of easy's
     enemyBudget: { easy: 2.7, medium: 2.4, hard: 2.5 } as Record<string, number>,
     bossShare: 1.2,          // D-0604: the boss fight's share of the budget against a normal fight's 1 (was P.fight.bossFightHp 1.4, HP only, the coordinator's ruling on E-0207 for a longer boss fight)
@@ -505,7 +505,7 @@ export const P = {
     // would send): squad 1 read easy 96 / medium 91 / hard 88%, squad 2 96 / 75 / 65, squad 3 88 / 59 / 54 (the founder alone out-fights the table)
     // E-0207 follow-up (D-0556): squad 1 1.4 -> 1: the founder now has one attack (was two abilities on two 4★ skills), so a solo fight ran
     // 1.4x long: week-1 solo quests reached the clock in 6 to 53% of fights by move (Guarded Strike 38-53%), at 1 in 2 to 29%
-    // E-0216 (D-0604): squad 2 1.12 -> 1.06: with fewer, stronger fights a squad of two (weeks 5 to 30) cannot spread a fight's
+    // E-0217 (D-0604): squad 2 1.12 -> 1.06: with fewer, stronger fights a squad of two (weeks 5 to 30) cannot spread a fight's
     // damage, so at 1.12 its shown medium / hard odds fell to 62 / 26% in weeks 1-20 (main 75 / 35%); at 1.06 73 / 35%
     sizeThreat: [1, 1.06, 1] as number[],
     drops: { easy: 1, medium: 2, hard: 3 } as Record<string, number>, // balance.md
@@ -756,7 +756,10 @@ export const P = {
     styleDeal: 3,            // sketch: a room's Style deal (D-0299: its race's Style about half the time) and a theme's Style deal (D-0303)
     traitDeal: 5,            // sketch: a theme's wanted-trait deal (D-0303: it picks 0–2)
     materialDeal: 3,         // sketch: each non-wild found quality's value deal at a Material's reveal, the engine's pick first (mercs.md: the merc picker, D-0299, D-0304, D-0427)
-    reportSpeakers: [2, 3],  // D-0320: the Base report's speech bubbles, two or three speakers (min, max); D-0607: each held merc speaks on top
+    reportSpeakers: [2, 3],  // D-0320: the Base report's speech bubbles, two or three speakers (min, max); D-0607: the held mercs speak on top
+    closeCall: 0.3,          // D-0599: a survivor left under this HP share is a close call the dialogue speaks of (sketch)
+    flawless: 0.7,           // D-0599: a won fight with nobody down and nobody under this HP share is flawless (sketch)
+    heldSpeakers: 2,         // D-0607: at most this many held mercs speak (the closest to their Morale need); the rest share one red line (WeekReport.heldMore)
     richQuest: 1.5,          // D-0600: a quest paying this many times the mean of the last richWeeks quests' gold is a rich quest the dialogue speaks of
     richWeeks: 4,            // D-0600
     moraleSwing: 1,          // D-0600: a Morale change this big in a week is something to talk about

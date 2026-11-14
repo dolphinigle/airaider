@@ -1,0 +1,1552 @@
+{
+ "setA": [
+  {
+   "id": "r01",
+   "name": "Rorik",
+   "traits": [
+    "Scarred",
+    "Sanguine",
+    "Lustful",
+    "Lazy"
+   ],
+   "pitch": "Alchemy",
+   "stance": "nowhere better to be",
+   "named": true,
+   "greeting": "Rorik. I brew potions. I was between towns anyway, and you've got a nice smile.",
+   "altStance": "trial run",
+   "altNamed": false,
+   "alt": "Alchemist. I'll brew for you a season and see if the beds are soft.",
+   "card": "Mm, there you are. Missed me?",
+   "mean": false
+  },
+  {
+   "id": "r02",
+   "name": "Stovan",
+   "traits": [
+    "Sharp-eyed",
+    "Proud",
+    "Deceitful"
+   ],
+   "pitch": "Ranged, bow",
+   "stance": "owes you",
+   "named": false,
+   "greeting": "I had it handled, you know. Still, I pay my debts. Point me at something to shoot.",
+   "altStance": "you need me",
+   "altNamed": true,
+   "alt": "Stovan. Best bowman this side of the river, and I'm cheaper than I should be.",
+   "card": "Admiring the talent? I don't blame you.",
+   "mean": true
+  },
+  {
+   "id": "r03",
+   "name": "Isolt",
+   "traits": [
+    "Nimble",
+    "Fat",
+    "Sanguine",
+    "Cruel",
+    "Temperate"
+   ],
+   "pitch": "Melee, dual wield",
+   "stance": "heard you're hiring",
+   "named": false,
+   "greeting": "Heard your company's short a knife or two. I carry two. Try not to bore me.",
+   "altStance": "strictly business",
+   "altNamed": true,
+   "alt": "Isolt. Two blades. I'll cut whoever you like, at a fair price, and enjoy it.",
+   "card": "Hello, sweet. Anyone need hurting today?",
+   "mean": true
+  },
+  {
+   "id": "r04",
+   "name": "Lisbet",
+   "traits": [
+    "Depressive",
+    "Greedy",
+    "Lazy"
+   ],
+   "pitch": "Artistry",
+   "stance": "strictly business",
+   "named": true,
+   "greeting": "Lisbet. I paint and I sing, far too well for this lot. Coin up front.",
+   "altStance": "nowhere better to be",
+   "altNamed": false,
+   "alt": "Songs, portraits, whatever. Nobody else is paying for them this winter, so why not you?",
+   "card": "Oh. You brought my pay?",
+   "mean": true
+  },
+  {
+   "id": "r05",
+   "name": "Dario",
+   "traits": [
+    "Handsome",
+    "Pessimist",
+    "Craven",
+    "Kind"
+   ],
+   "pitch": "Spirit, holy",
+   "stance": "strictly business",
+   "named": false,
+   "greeting": "I heal, and I bless. From the back row. That part isn't up for haggling.",
+   "altStance": "nowhere better to be",
+   "altNamed": true,
+   "alt": "Dario. My old company went one way, I went the other. I can still heal.",
+   "card": "Oh! It's you. Everyone all right?",
+   "mean": false
+  },
+  {
+   "id": "r06",
+   "name": "Caelwyn",
+   "traits": [
+    "Pessimist",
+    "Zealous",
+    "Diligent"
+   ],
+   "pitch": "Magic, fire",
+   "stance": "eager",
+   "named": false,
+   "greeting": "The sun sent me here, I'm sure of it. I bring its fire. When do we march?",
+   "altStance": "sizing you up",
+   "altNamed": true,
+   "alt": "Caelwyn. I burn the wicked with the sun's fire. First, tell me what your company fights for.",
+   "card": "The sun is watching. Back to work.",
+   "mean": false
+  },
+  {
+   "id": "r07",
+   "name": "Kyrene",
+   "traits": [
+    "Frail",
+    "Sharp-eyed",
+    "Cynical",
+    "Temperate"
+   ],
+   "pitch": "Smithing",
+   "stance": "sizing you up",
+   "named": false,
+   "greeting": "Your people's blades are a disgrace. I'm a smith. Convince me you can pay for better.",
+   "altStance": "heard you're hiring",
+   "altNamed": true,
+   "alt": "Kyrene, smith. Heard you need one. I'll believe it when I see your forge.",
+   "card": "You again. I'm working. Talk fast.",
+   "mean": true
+  },
+  {
+   "id": "r08",
+   "name": "Fiora",
+   "traits": [
+    "Depressive",
+    "Gregarious",
+    "Deceitful"
+   ],
+   "pitch": "Spirit, fae",
+   "stance": "you need me",
+   "named": true,
+   "greeting": "Fiora. The fae owe me favours, and from the look of your lot, you'll want them.",
+   "altStance": "trial run",
+   "altNamed": false,
+   "alt": "Fae magic, healing and wards. I'll ride along a while. If it's dull, I'm off.",
+   "card": "There you are! Sit, tell me everything.",
+   "mean": false
+  },
+  {
+   "id": "r09",
+   "name": "Fabian",
+   "traits": [
+    "Fat",
+    "Quiet",
+    "Temperate"
+   ],
+   "pitch": "Magic, frost",
+   "stance": "heard you're hiring",
+   "named": false,
+   "greeting": "...Heard you need a frost mage. I'm one. I don't talk much.",
+   "altStance": "trial run",
+   "altNamed": true,
+   "alt": "Fabian. Frost magic. One job first, then we'll see.",
+   "card": "Hm. All's well. Sit, if you like.",
+   "mean": false
+  },
+  {
+   "id": "r10",
+   "name": "Stonya",
+   "traits": [
+    "Kind",
+    "Quiet"
+   ],
+   "pitch": "Cooking",
+   "stance": "nowhere better to be",
+   "named": true,
+   "greeting": "I'm Stonya. My village has no more need of a cook. Yours might.",
+   "altStance": "heard you're hiring",
+   "altNamed": false,
+   "alt": "Someone said your company eats badly. I cook. I could fix that.",
+   "card": "Oh, hello. Have you eaten?",
+   "mean": false
+  },
+  {
+   "id": "r11",
+   "name": "Eldrin",
+   "traits": [
+    "Pessimist",
+    "Lazy",
+    "Honest"
+   ],
+   "pitch": "Magic, lightning",
+   "stance": "trial run",
+   "named": true,
+   "greeting": "Eldrin. Lightning mage. I'll give it a month, honestly, if the bunks are dry.",
+   "altStance": "strictly business",
+   "altNamed": false,
+   "alt": "I'll be honest: lightning, yes. Hard work, no. Pay me for the first one.",
+   "card": "Mm. Still here. Barely awake, but here.",
+   "mean": false
+  },
+  {
+   "id": "r12",
+   "name": "Veyra",
+   "traits": [
+    "Sharp-eyed",
+    "Pessimist",
+    "Reckless",
+    "Fickle"
+   ],
+   "pitch": "Melee, two-handed graceful",
+   "stance": "sizing you up",
+   "named": true,
+   "greeting": "Your fighters look slow. I'm Veyra: long blade, quick feet. Anyone worth sparring?",
+   "altStance": "you need me",
+   "altNamed": false,
+   "alt": "One sweep of a longsword and the fight's over. You won't find quicker.",
+   "card": "Anything dangerous yet? I'm getting bored.",
+   "mean": true
+  }
+ ],
+ "setB": [
+  {
+   "id": "b01",
+   "trait": "Brave",
+   "name": "Hald",
+   "pitch": "Melee, weapon and shield",
+   "stance": "heard you're hiring",
+   "named": true,
+   "greeting": "Hald. Heard you lost your shield-man. Sword and shield, and I don't step back.",
+   "card": "Shield's mended. Where's the trouble?",
+   "mean": false
+  },
+  {
+   "id": "b02",
+   "trait": "Craven",
+   "name": "Tobin",
+   "pitch": "Ranged, crossbow",
+   "stance": "trial run",
+   "named": false,
+   "greeting": "I shoot a crossbow, from far back. One job first. If it's all charging, I'm gone.",
+   "card": "Is it safe? Oh, good, it's you.",
+   "mean": false
+  },
+  {
+   "id": "b03",
+   "trait": "Calm",
+   "name": "Sela",
+   "pitch": "Animal Handling",
+   "stance": "nowhere better to be",
+   "named": true,
+   "greeting": "Sela. The stable I kept was sold. Horses and hounds settle for me. Yours will too.",
+   "card": "All quiet here. Sit a moment?",
+   "mean": false
+  },
+  {
+   "id": "b04",
+   "trait": "Wrathful",
+   "name": "Grusk",
+   "pitch": "Melee, two-handed heavy",
+   "stance": "sizing you up",
+   "named": false,
+   "greeting": "You're the boss? Smaller than I expected. Big axe, short temper. Point me at something.",
+   "card": "What? Who needs smashing?",
+   "mean": true
+  },
+  {
+   "id": "b05",
+   "trait": "Humble",
+   "name": "Odo",
+   "pitch": "Mining",
+   "stance": "heard you're hiring",
+   "named": false,
+   "greeting": "Heard you need a digger. Nothing special about me, but I can work a mine.",
+   "card": "Just me, digging. Mind the rocks.",
+   "mean": false
+  },
+  {
+   "id": "b06",
+   "trait": "Proud",
+   "name": "Aurelle",
+   "pitch": "Magic, lightning",
+   "stance": "you need me",
+   "named": true,
+   "greeting": "Aurelle. I command lightning, and frankly, your company could use someone who does.",
+   "card": "Come to bask? Go ahead.",
+   "mean": true
+  },
+  {
+   "id": "b07",
+   "trait": "Patient",
+   "name": "Tamsin",
+   "pitch": "Ranged, bow",
+   "stance": "trial run",
+   "named": false,
+   "greeting": "I'm an archer, and I'm in no hurry. I'll ride a season with you and watch.",
+   "card": "No rush. I'll be here.",
+   "mean": false
+  },
+  {
+   "id": "b08",
+   "trait": "Reckless",
+   "name": "Raska",
+   "pitch": "Magic, blood",
+   "stance": "eager",
+   "named": true,
+   "greeting": "Raska! Blood magic! I heard you take the ugly jobs. Count me in, now!",
+   "card": "Finally! Is there a fight?",
+   "mean": false
+  },
+  {
+   "id": "b09",
+   "trait": "Gregarious",
+   "name": "Benno",
+   "pitch": "Negotiation",
+   "stance": "strictly business",
+   "named": false,
+   "greeting": "Ha, the captain! I haggle for a living. My cut's a tenth of whatever I save you.",
+   "card": "Captain! I just got us cheap rope.",
+   "mean": false
+  },
+  {
+   "id": "b10",
+   "trait": "Quiet",
+   "name": "Ilse",
+   "pitch": "Melee, single weapon",
+   "stance": "nowhere better to be",
+   "named": true,
+   "greeting": "...Ilse. One sword. Nothing keeping me here. I'll come.",
+   "card": "...Hm. Need me?",
+   "mean": false
+  },
+  {
+   "id": "b11",
+   "trait": "Kind",
+   "name": "Anwen",
+   "pitch": "Spirit, holy",
+   "stance": "heard you're hiring",
+   "named": false,
+   "greeting": "Word is your wounded go untended. I heal by the light. That needs fixing.",
+   "card": "You look tired. Rest a bit?",
+   "mean": false
+  },
+  {
+   "id": "b12",
+   "trait": "Cruel",
+   "name": "Corvin",
+   "pitch": "Magic, dark",
+   "stance": "strictly business",
+   "named": true,
+   "greeting": "Corvin. Shadow magic. Pay me, and your enemies scream. I'd do that part for free.",
+   "card": "Bring me someone to break?",
+   "mean": true
+  },
+  {
+   "id": "b13",
+   "trait": "Stubborn",
+   "name": "Brokk",
+   "pitch": "Athletics",
+   "stance": "owes you",
+   "named": false,
+   "greeting": "You hauled me out of that ditch. Fine. I'll haul for you till we're even.",
+   "card": "I'm fine. Not stopping.",
+   "mean": true
+  },
+  {
+   "id": "b14",
+   "trait": "Fickle",
+   "name": "Lark",
+   "pitch": "Ranged, throwing",
+   "stance": "trial run",
+   "named": true,
+   "greeting": "I'm Lark! Knives, axes, rocks, I throw it all. I'll stay till I'm bored.",
+   "card": "Oh! I was just leaving. Hi!",
+   "mean": false
+  },
+  {
+   "id": "b15",
+   "trait": "Zealous",
+   "name": "Aldric",
+   "pitch": "Spirit, faith",
+   "stance": "sizing you up",
+   "named": true,
+   "greeting": "Aldric. My faith shields the righteous. I'll decide whether your company counts.",
+   "card": "Have you prayed today, leader?",
+   "mean": true
+  },
+  {
+   "id": "b16",
+   "trait": "Cynical",
+   "name": "Wren",
+   "pitch": "Roguery",
+   "stance": "owes you",
+   "named": false,
+   "greeting": "I'd have picked that cell lock myself, eventually. Still, I owe you one.",
+   "card": "What, checking I'm still here?",
+   "mean": true
+  },
+  {
+   "id": "b17",
+   "trait": "Chaste",
+   "name": "Elspeth",
+   "pitch": "Doctor",
+   "stance": "strictly business",
+   "named": true,
+   "greeting": "Elspeth, healer. I stitch wounds for fair pay, and my tent stays my own.",
+   "card": "Oh. Do knock first, please.",
+   "mean": true
+  },
+  {
+   "id": "b18",
+   "trait": "Lustful",
+   "name": "Zarah",
+   "pitch": "Spirit, draconic",
+   "stance": "you need me",
+   "named": false,
+   "greeting": "My dragon's blood heals and shields. Your people need it, and I like your face.",
+   "card": "Back so soon? I'm flattered.",
+   "mean": false
+  },
+  {
+   "id": "b19",
+   "trait": "Honest",
+   "name": "Osric",
+   "pitch": "Lore",
+   "stance": "nowhere better to be",
+   "named": true,
+   "greeting": "I'm Osric. The library dismissed me for telling the truth. I read old tongues.",
+   "card": "Honestly? I'm well. And you?",
+   "mean": false
+  },
+  {
+   "id": "b20",
+   "trait": "Deceitful",
+   "name": "Silas",
+   "pitch": "Alchemy",
+   "stance": "heard you're hiring",
+   "named": false,
+   "greeting": "Someone mentioned you need potions. Lucky. I brew the finest, and they're nearly always safe.",
+   "card": "Me? I wasn't touching anything.",
+   "mean": false
+  },
+  {
+   "id": "b21",
+   "trait": "Temperate",
+   "name": "Garrow",
+   "pitch": "Survival",
+   "stance": "you need me",
+   "named": true,
+   "greeting": "Garrow. I hunt and make camp on little. Your camp looks like it needs that.",
+   "card": "Water and bread. Plenty for me.",
+   "mean": false
+  },
+  {
+   "id": "b22",
+   "trait": "Greedy",
+   "name": "Dagny",
+   "pitch": "Tailoring",
+   "stance": "strictly business",
+   "named": false,
+   "greeting": "Finest stitching you'll find. Your lot clearly needs it. Coin first, no haggling.",
+   "card": "Brought my wages, I hope?",
+   "mean": true
+  },
+  {
+   "id": "b23",
+   "trait": "Diligent",
+   "name": "Hollis",
+   "pitch": "Crafting",
+   "stance": "sizing you up",
+   "named": false,
+   "greeting": "Carpenter. Your wagons are held together with hope. Show me real work and I'll stay.",
+   "card": "Busy. Unless it's wood, later.",
+   "mean": true
+  },
+  {
+   "id": "b24",
+   "trait": "Lazy",
+   "name": "Fennick",
+   "pitch": "Nature",
+   "stance": "nowhere better to be",
+   "named": true,
+   "greeting": "Good with plants, me. Nothing much else going on, so sure. Name's Fennick.",
+   "card": "Mm? Oh. Is it supper?",
+   "mean": false
+  }
+ ],
+ "notes": "Rewritten for a job market, not a summoning: every greeting has a stance toward joining (most recruits weigh the company: word got round, they name terms, size the leader up, pay a debt, drift in or try a season), and the people-pleasing register is gone; flirts still flirt because that is who they are. A good share are now mean in the enjoyable way, aimed at the leader or the company (the 'mean' field): Set A 5 of 12, Set B 9 of 24, Set C 19 of 36; some card lines are curt too. Every greeting still says plainly what the unit is good at, in 8 to 18 words, and about half give the first name (Set A 6 of 12, Set B 12 of 24, Set C 18 of 36). Stance counts, Set A: {\"nowhere better to be\": 2, \"owes you\": 1, \"heard you're hiring\": 2, \"strictly business\": 2, \"eager\": 1, \"sizing you up\": 2, \"you need me\": 1, \"trial run\": 1}; Set B: {\"heard you're hiring\": 4, \"trial run\": 3, \"nowhere better to be\": 4, \"sizing you up\": 3, \"you need me\": 3, \"eager\": 1, \"strictly business\": 4, \"owes you\": 2}; Set C: {\"sizing you up\": 6, \"heard you're hiring\": 4, \"you need me\": 7, \"trial run\": 4, \"strictly business\": 7, \"owes you\": 2, \"nowhere better to be\": 3, \"eager\": 3}; no stance exceeds a fifth of its set and 'eager' stays rare; Set A alts take a different stance from the main line. Some pairings are against type on purpose (the craven healer naming terms, the zealot sizing the leader up, the cynic who owes a debt). Set C, written from an archetype plus a twist, gives clearly stronger and more distinct lines than Set B, written from one trait: the twist hands each line a concrete, specific situation (the knife licked before each spell, the toll even a king pays, the portrait hung in the mess tent), so no two lines could be swapped and the meanness has a reason. Set B's single trait gives only an attitude, so its lines drift toward a generic member of the type, and the variety had to come from the stance and the skill instead.",
+ "research": {
+  "games": [
+   {
+    "game": "Fire Emblem Heroes",
+    "lines": [
+     {
+      "who": "Marth (Altean Prince)",
+      "line": "I am Marth, Prince of Altea. It is good to make your acquaintance. Like you, I desire peace above all.",
+      "url": "https://fireemblemwiki.org/wiki/Marth/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Hector (General of Ostia)",
+      "line": "I'm Hector, from a realm called Ostia. But I'm not its ruler. My brother, Uther, is marquess at the moment.",
+      "url": "https://fireemblemwiki.org/wiki/Hector/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Lyn (Lady of the Plains)",
+      "line": "I'm Lyndis of the House of Caelin. Yet I truly belong to the open plains. Just call me Lyn, all right?",
+      "url": "https://fireemblemwiki.org/wiki/Lyn/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Ike (Young Mercenary)",
+      "line": "I'm Ike of the Greil Mercenaries. You the one hiring me? Fine. I'm ready to get to work.",
+      "url": "https://fireemblemwiki.org/wiki/Ike/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Raven (Peerless Fighter)",
+      "line": "I'm Raven. Just a mercenary. Nothing more to it.",
+      "url": "https://fireemblemwiki.org/wiki/Raven/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Lon'qu (Solitary Blade)",
+      "line": "I'm Lon'qu, a swordsman from Regna Ferox. And...that's all there is to know about me.",
+      "url": "https://fireemblemwiki.org/wiki/Lon%27qu/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Jaffar (Angel of Death)",
+      "line": "I am Jaffar. Known also as the Angel of Death. But only by those in Black Fang—and now, you.",
+      "url": "https://fireemblemwiki.org/wiki/Jaffar/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Takumi (Wild Card)",
+      "line": "I'm Takumi, a prince of Hoshido and wielder of the divine Fujin Yumi. Which makes me pretty useful, I'd say.",
+      "url": "https://fireemblemwiki.org/wiki/Takumi/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Camilla (Bewitching Beauty)",
+      "line": "I'm Camilla, eldest princess from the Kingdom of Nohr. Need my protection, sweetie? Consider me yours.",
+      "url": "https://fireemblemwiki.org/wiki/Camilla/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Niles (Cruel to Be Kind)",
+      "line": "I'm Niles from the Kingdom of Nohr. Former outlaw. Current disgrace. My arrows are yours.",
+      "url": "https://fireemblemwiki.org/wiki/Niles/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Sakura (Loving Priestess)",
+      "line": "I'm a princess from the Kingdom of Hoshido. But, please, call me Sakura. I'm delighted to help you!",
+      "url": "https://fireemblemwiki.org/wiki/Sakura/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Severa (Bitter Blossom, a spring variant)",
+      "line": "The name's Severa. I don't know anything about this spring-festival stuff, but I'll join in the fun, I guess!",
+      "url": "https://fireemblemwiki.org/wiki/Severa/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Gaius (Candy Stealer)",
+      "line": "I'm Gaius. You need a thief, I've got the goods—as long as you keep me in the sweet stuff.",
+      "url": "https://fireemblemwiki.org/wiki/Gaius/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Matthew (Faithful Spy)",
+      "line": "The name's Matthew. I'm in the service of the young master—I mean, milord—Hector. Good to meet you.",
+      "url": "https://fireemblemwiki.org/wiki/Matthew/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Henry (Twisted Mind)",
+      "line": "Hiya! I'm Henry, and I don't want to brag, but I'm preeeeetty much the scariest dark mage in Plegia!",
+      "url": "https://fireemblemwiki.org/wiki/Henry/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Frederick (Polite Knight)",
+      "line": "I am Frederick, a royal knight and a guiding hand in the Shepherds. Pleased to make your acquaintance.",
+      "url": "https://fireemblemwiki.org/wiki/Frederick/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Tharja (Dark Shadow)",
+      "line": "You may call me Tharja. I am a dark mage from Plegia. Now, I shall be your shadow...",
+      "url": "https://fireemblemwiki.org/wiki/Tharja/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Inigo (Indigo Dancer)",
+      "line": "I am Inigo. I've long dreamed of being a dancer, and I'll dance my heart out on this stage you've provided me.",
+      "url": "https://fireemblemwiki.org/wiki/Inigo/Quotes_(Heroes)",
+      "note": ""
+     },
+     {
+      "who": "Owain (Chosen One)",
+      "line": "Chosen warrior of hope from a dire future...I am Owain Dark! And with the full force of my power, I— Er, huh? No time for that? Oh, um... I'm Lissa's son from the future. Nice to meet you.",
+      "url": "https://fireemblemwiki.org/wiki/Owain/Quotes_(Heroes)",
+      "note": ""
+     }
+    ],
+    "couldNotFetch": "feheroes.fandom.com refused automated fetches (403); every line above is the 'When summoned' quote on Fire Emblem Wiki, copied from the page text."
+   },
+   {
+    "game": "Goddess of Victory: NIKKE",
+    "lines": [
+     {
+      "who": "Rapi",
+      "line": "Your orders, please.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rapi/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Neon",
+      "line": "I'm Neon, and firepower is my game!",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Neon/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Laplace",
+      "line": "Don't freak out, but you've got the number one heroine with you now!",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Laplace/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Rumani",
+      "line": "I'm Rumani, your personal trainer. Are you ready to break a sweat with me?",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rumani/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Mast",
+      "line": "Mast is my name, and being a pirate is my game! Together, you and I will find a treasure island.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Mast/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Cocoa",
+      "line": "Cocoa, the Maid Leader, at your service.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Cocoa/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Sakura",
+      "line": "I am Sakura, head of Saimaikai. If you're willing to accept the assistance of the underworld, I will gladly give it.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Sakura/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Exia",
+      "line": "Allow me to introduce myself. Nobody can top me when it comes to hacking, and I'm at the top of the leaderboards as well.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Exia/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Dorothy",
+      "line": "You called me? My name is Dorothy, and I guide others to paradise, Your Grace.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Dorothy/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Rouge",
+      "line": "I'm Rouge, the Game Master. Would you like to play a game with me?",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Rouge/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Trina",
+      "line": "They call me Trina, the caretaker of trees. You're always welcome to rest in my embrace.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Trina/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Centi",
+      "line": "Saw teeth... entire buildings... you name it, I can make it for you, and fast!",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Centi/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Liter",
+      "line": "Let me know if you want anything. I can make it for you.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Liter/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Biscuit",
+      "line": "I'm the dog whisperer! Hee hee!",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Biscuit/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Frima",
+      "line": "Introductions? No need.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Frima/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Privaty",
+      "line": "If you want to be with me, I'll make an exception.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Privaty/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Isabel",
+      "line": "You're so adorable. I'll get rid of anything standing in your way, anything!",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Isabel/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Jackal",
+      "line": "Hehehe! I'll rip out the throats of all your enemies!",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Jackal/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Mihara",
+      "line": "Don't you know? There's a fine line between pleasure and pain.",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Mihara/Voicelines",
+      "note": ""
+     },
+     {
+      "who": "Anis",
+      "line": "Nicely done! Where to next?",
+      "url": "https://nikke-goddess-of-victory-international.fandom.com/wiki/Anis/Voicelines",
+      "note": ""
+     }
+    ],
+    "couldNotFetch": "The wiki's HTML pages refuse automated fetches, so the lines were read through the same wiki's API (the 'Gacha' entry of each character's Voicelines page, the line said when the Nikke is pulled); the URLs are the human-readable pages."
+   },
+   {
+    "game": "Live A Hero",
+    "lines": [
+     {
+      "who": "Akashi (アカシ), hero",
+      "line": "I'm Akashi, a college kid on the baseball team. Being a hero isn't really my style... well, it's a side job. Count on me.",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%82%A2%E3%82%AB%E3%82%B7",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Goro (ゴロウ), hero",
+      "line": "You the new boss? I'm Goro, a carpenter, as you can see. If there's drinking in it, I'll play hero too. Nice to meet ya.",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B4%E3%83%AD%E3%82%A6",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Rigza (リグザ), hero",
+      "line": "Rigza: pro gamer and cyber hero. We'll win the next game together, no doubt. Er... you may look forward to it. Heh.",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%83%AA%E3%82%B0%E3%82%B6",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Yoshiori (ヨシオリ), hero",
+      "line": "I'm Yoshiori, ex-soldier, bodyguard. If you're sending me a job, that means there's someone you want a hole put through... right?",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%83%A8%E3%82%B7%E3%82%AA%E3%83%AA",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Flamie (フラミー), hero",
+      "line": "Good day. I am Flamie, a high-school teacher. My special skill is... oh, a modest hobby of explosions. I'm inexperienced, but I look forward to working with you.",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%83%95%E3%83%A9%E3%83%9F%E3%83%BC",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Halon (ハロン), sidekick",
+      "line": "Ah... I'm Halon. A firefighter. Burn Striker... that's me. Um, er... even when I'm scared, I'll do my best...",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%83%8F%E3%83%AD%E3%83%B3",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Halon (ハロン), hero",
+      "line": "Flame burning in my eyes, Burn Striker, here at last! Now! I'll put it out, fiercely!",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%83%8F%E3%83%AD%E3%83%B3",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Subaru (スバル), hero",
+      "line": "Subaru Nobeyama, a novelist, more or less. Please don't call me out too often. Quietly writing suits me better.",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B9%E3%83%90%E3%83%AB",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Barrel (バレル), hero",
+      "line": "Orient City Police, Officer Barrel, sir! In the name of justice I'll blast away full tilt! Now, where's the scene? Come on, come on!",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%83%90%E3%83%AC%E3%83%AB",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Raiki (ライキ), hero",
+      "line": "My name is Raiki! Also known as... Zap the Justiiiice!! Now!!! Let's start the legend of the hero of absolute justice!!!!",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%83%A9%E3%82%A4%E3%82%AD",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Grigory (グリゴリー), hero",
+      "line": "Oh~, you want a hero~? That's rare~. I'm Grigory. So~? What kind of job are you after~?",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B0%E3%83%AA%E3%82%B4%E3%83%AA%E3%83%BC",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Toshu (トウシュウ), hero",
+      "line": "I am Toshu, one who follows the samurai called Sakimori and seeks to master the way of the sword. Show me the resolve you carry.",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%83%88%E3%82%A6%E3%82%B7%E3%83%A5%E3%82%A6",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Jozen (ジョウゼン), hero",
+      "line": "Jozen, navigator of the fleet city Estevolta! I'm young, but I'm confident in my sailing know-how. Pleased to work with you, Operator!",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B8%E3%83%A7%E3%82%A6%E3%82%BC%E3%83%B3",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Shoen (ショウエン), hero",
+      "line": "...I am Shoen. One who gives letters life, and scatters them. ...That is all I am.",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%82%B7%E3%83%A7%E3%82%A6%E3%82%A8%E3%83%B3",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     },
+     {
+      "who": "Garbo (ガルボ), sidekick",
+      "line": "I am Garbo. A researcher of languages. Fleeting, flickering things are what I love. Oh, feel free to call me Garbo-chan.",
+      "url": "https://wikiwiki.jp/live-a-hero/%E3%82%AC%E3%83%AB%E3%83%9C",
+      "note": "translated by me from the Japanese hero-contract voice line on the fan wiki"
+     }
+    ],
+    "couldNotFetch": "No English record of the lines was found (the English release has shut down and no English wiki carries voice lines); the Japanese fan wiki (wikiwiki.jp/live-a-hero) has each character's 'ヒーロー契約' (hero contract, the line on obtaining) and 'サイドキック契約' (sidekick contract) lines verbatim. The translations are mine, kept close to the Japanese; English romanisations of the names are my best guess."
+   },
+   {
+    "game": "Mercenary-company games",
+    "lines": [
+     {
+      "who": "Mount & Blade: Warband, Borcha (horse thief, tracker)",
+      "line": "Ho there, traveller. You wouldn't by chance be in the market for a tracker, would you?",
+      "url": "https://mountandblade.fandom.com/wiki/Borcha/Interactions",
+      "note": ""
+     },
+     {
+      "who": "Mount & Blade: Warband, Klethi",
+      "line": "Hello there. From the look of you, I'd say you're expecting to get into some fights in the near future. Are you by any chance looking for some help?",
+      "url": "https://mountandblade.fandom.com/wiki/Klethi/Interactions",
+      "note": ""
+     },
+     {
+      "who": "Mount & Blade: Warband, Artimenner (engineer), his answer to 'What concern is it of yours?'",
+      "line": "I'm an engineer, specialized in the art of fortification. If you need a wall knocked down, I can do that, given enough time.",
+      "url": "https://mountandblade.fandom.com/wiki/Artimenner/Interactions",
+      "note": ""
+     },
+     {
+      "who": "Mount & Blade: Warband, Marnid",
+      "line": "Hello. Would you be so kind as to have a cup with me? I'm down to my last five denars and I'd rather not drink alone.",
+      "url": "https://mountandblade.fandom.com/wiki/Marnid/Interactions",
+      "note": ""
+     },
+     {
+      "who": "Mount & Blade: Warband, Marnid, asked whether he can fight",
+      "line": "Well I will confess that I am not a warrior by trade.",
+      "url": "https://mountandblade.fandom.com/wiki/Marnid/Interactions",
+      "note": ""
+     },
+     {
+      "who": "Mount & Blade: Warband, Deshavi",
+      "line": "Yes? Keep your distance, by the way.",
+      "url": "https://mountandblade.fandom.com/wiki/Deshavi/Interactions",
+      "note": ""
+     },
+     {
+      "who": "Mount & Blade: Warband, Deshavi, asked whether she is looking for work",
+      "line": "I might be. I could certainly use the money.",
+      "url": "https://mountandblade.fandom.com/wiki/Deshavi/Interactions",
+      "note": ""
+     },
+     {
+      "who": "Mount & Blade: Warband, Matheld",
+      "line": "What do you want?",
+      "url": "https://mountandblade.fandom.com/wiki/Matheld/Interactions",
+      "note": ""
+     },
+     {
+      "who": "Mount & Blade: Warband, Lezalit",
+      "line": "Yes? What is it you wish?",
+      "url": "https://mountandblade.fandom.com/wiki/Lezalit/Interactions",
+      "note": ""
+     },
+     {
+      "who": "Mount & Blade: Warband, Nizar",
+      "line": "Greetings, traveler. I am Nizar. No doubt you will have heard of me.",
+      "url": "https://mountandblade.fandom.com/wiki/Nizar/Interactions",
+      "note": ""
+     },
+     {
+      "who": "Mount & Blade: Warband, Rolf",
+      "line": "Greetings. I am Rolf, son of Rolf, of the most ancient and puissant House of Rolf.",
+      "url": "https://mountandblade.fandom.com/wiki/Rolf/Interactions",
+      "note": ""
+     },
+     {
+      "who": "Mount & Blade: Warband, Katrin",
+      "line": "Hello there, laddie. Have a drink on me.",
+      "url": "https://mountandblade.fandom.com/wiki/Katrin/Interactions",
+      "note": ""
+     },
+     {
+      "who": "Mount & Blade: Warband, Alayen",
+      "line": "You there, good (man/woman), be so kind as to fetch me another drink, eh?",
+      "url": "https://mountandblade.fandom.com/wiki/Alayen/Interactions",
+      "note": ""
+     },
+     {
+      "who": "Mount & Blade: Warband, Firentis",
+      "line": "I am lost... Lost...",
+      "url": "https://mountandblade.fandom.com/wiki/Firentis/Interactions",
+      "note": ""
+     }
+    ],
+    "couldNotFetch": "Mount & Blade: Warband lines come from the wiki's <Companion>/Interactions pages (the 'Introduction' section, the companion's first words in the tavern), read through the wiki's API because the HTML pages refuse automated fetches; '(man/woman)' is the wiki's notation for the gendered word. I did not try Darkest Dungeon (its recruits have no meeting lines, only the narrator's) or Battle Brothers (background blurbs, no lines)."
+   }
+  ],
+  "findings": [
+   "Length: Fire Emblem Heroes summon lines run 9 to 22 words (median about 19); Nikke pull lines are shorter, 3 to 24 (median about 13), and a third of them are a bare attitude line with no name; Live A Hero contract lines are the longest, about 20 to 35 words in English.",
+   "Content, Fire Emblem Heroes: almost always 'I'm / I am / The name's <name>' first, then who they are as a noun (a prince of X, a swordsman, a dark mage, a thief, just a mercenary), then one clause of attitude toward the summoner (Takumi: 'Which makes me pretty useful, I'd say.'; Gaius: 'as long as you keep me in the sweet stuff'). The role noun does the work of 'what I'm good at'; weapons appear only when they are the identity (Niles: 'My arrows are yours.').",
+   "Content, Nikke: a hook or catchphrase aimed straight at the Commander. When the line pitches a skill it does it as a boast in one clause ('Nobody can top me when it comes to hacking', 'you name it, I can make it for you, and fast!', 'I'm the dog whisperer!'). Menace and flirting are fine as long as they point at the enemy or charm the Commander ('I'll rip out the throats of all your enemies!').",
+   "Content, Live A Hero: a contract greeting: name, day job and speciality ('a carpenter, as you can see', 'ex-soldier, bodyguard', 'a high-school teacher... a modest hobby of explosions'), then a condition or a quirk ('If there's drinking in it, I'll play hero too', 'Please don't call me out too often'), often ending in a polite 'pleased to work with you'. Character types are broad and loud: the shouting hero of justice, the archaic samurai, the drawling slacker, the shy firefighter.",
+   "Personality shows in rhythm and register (archaic 'I am', drawled '~', shouted '!!!', ellipses for the quiet ones) and in one attitude clause, never in the content of the offer. Reluctance is always a condition or a shrug (Subaru, Grigory, Akashi's 'it's a side job'), and self-deprecation is always followed by the commitment (Niles: 'Former outlaw. Current disgrace. My arrows are yours.'; Halon: 'even when I'm scared, I'll do my best').",
+   "What none of them do: predict defeat or death, tell the summoner not to expect much, insult the summoner in earnest, or explain game mechanics. The darkest lines (Jaffar, Shoen, Raven) are terse and cool, not hopeless.",
+   "Mercenary games (Mount & Blade: Warband's tavern companions) differ from the gacha lines in who wants what: the recruit opens with its own situation or a question (a tracker 'in the market', 'Keep your distance', 'What do you want?', a drink offered or demanded), only the braggarts lead with their name (Nizar, Rolf), nobody flatters the player, and the skill comes as a plain fact when asked ('If you need a wall knocked down, I can do that'), together with the recruit's own reason or terms ('I could certainly use the money'). The player is the one who has to ask."
+  ],
+  "meaning": "Our greeting is the Fire Emblem Heroes and Live A Hero frame (the name first, a role noun or plain skill, one clause of attitude or a condition) at Nikke's punchier length, which is exactly the shape of the anchor line 'Name's Erik. Hear ya looking for someone good with plants?'. The real lines run longer than 16 words (Fire Emblem's median is about 19), so I allow 8 to 20 words but kept nearly every line at 16 or under, because our card shows the line beside the face on a small hire card and the extra Fire Emblem words mostly carry lore (kingdoms, families) that our recruits do not have. Gloomy, lazy and reluctant units follow the Niles and Subaru pattern: the shrug or the condition, then the offer. For this setting the Mount & Blade tavern register is the closer model: the recruit has its own reason to be there and weighs the company, so I keep the gacha clarity (what it is good at, in one plain phrase) but not the gacha eagerness."
+ },
+ "setC": [
+  {
+   "id": "c01",
+   "file": "catkin-man",
+   "key": "blood-magic",
+   "type": "Catkin blood priest",
+   "archetype": "sadistic villain",
+   "personality": "silky, cruel, playful; toys with his prey",
+   "twist": "purring hemomancer who licks the knife clean before every spell",
+   "skill": "Blood",
+   "class": "Magic",
+   "name": "Sirrus",
+   "stance": "sizing you up",
+   "named": false,
+   "mean": true,
+   "greeting": "Don't mind the knife. I lick it before every spell. Blood magic. Yours stays in you, for now.",
+   "card": "Come closer. I won't cut. Much."
+  },
+  {
+   "id": "c02",
+   "file": "catkin-man",
+   "key": "cooking",
+   "type": "Catkin camp cook",
+   "archetype": "gentle giant",
+   "personality": "gruff-looking, gentle, motherly; hums lullabies and sneaks recruits extra meat",
+   "twist": "scarred scary camp cook humming lullabies, sneaks recruits extra meat",
+   "skill": "Cooking",
+   "class": null,
+   "name": "Brann",
+   "stance": "heard you're hiring",
+   "named": true,
+   "mean": false,
+   "greeting": "Heard your recruits go to bed hungry. I'm Brann. I cook, and nobody starves on my watch.",
+   "card": "Hush. The new ones are sleeping."
+  },
+  {
+   "id": "c03",
+   "file": "catkin-man",
+   "key": "bow",
+   "type": "Catkin rooftop archer",
+   "archetype": "lecher",
+   "personality": "thirsty, cocky, shameless; keeps a notch on his bow for every arrow that got an answer; a dead shot",
+   "twist": "rooftop archer who wolf-whistles at every woman in the square and shoots her an arrow with his tent's direction tied to it",
+   "skill": "Bow",
+   "class": "Ranged",
+   "name": "Tomas",
+   "stance": "you need me",
+   "named": false,
+   "mean": false,
+   "greeting": "Longbow, never miss, and I've the notches to prove it. Ask any lady in the square.",
+   "card": "Seen any pretty ones in town?"
+  },
+  {
+   "id": "c04",
+   "file": "catkin-woman",
+   "key": "weapon-and-shield",
+   "type": "Catkin tower guard",
+   "archetype": "tsundere",
+   "personality": "prickly, brave, a bit clumsy; guards what she means to beat",
+   "twist": "rival knight who swears she stays only until she beats the captain in a duel, and throws her shield in front of every arrow meant for him",
+   "skill": "Weapon and shield",
+   "class": "Melee",
+   "name": "Brigid",
+   "stance": "trial run",
+   "named": true,
+   "mean": true,
+   "greeting": "Brigid. Mace and shield. I'm staying only until I beat you in a duel, got it?",
+   "card": "It's not like I was guarding you!"
+  },
+  {
+   "id": "c05",
+   "file": "catkin-woman",
+   "key": "tailoring",
+   "type": "Catkin dressmaker",
+   "archetype": "ojou-sama",
+   "personality": "elegant, proud, sharp-tongued; sells her taste dearly",
+   "twist": "exiled noble who sews the gowns she used to wear and charges the court double for her taste",
+   "skill": "Tailoring",
+   "class": null,
+   "name": "Odile",
+   "stance": "strictly business",
+   "named": false,
+   "mean": true,
+   "greeting": "I sewed gowns for the court once. For you, I'll mend tunics. At twice the price.",
+   "card": "Ugh. Who let you wear that?"
+  },
+  {
+   "id": "c06",
+   "file": "catkin-woman",
+   "key": "dark-magic",
+   "type": "Catkin hex witch",
+   "archetype": "chuunibyou",
+   "personality": "dramatic, gothic, mischievous; a would-be villainess who names her dolls after rivals and can't pin a single one",
+   "twist": "wannabe villainess who names dolls after rivals, can't pin a single one",
+   "skill": "Dark",
+   "class": "Magic",
+   "name": "Vesper",
+   "stance": "you need me",
+   "named": true,
+   "mean": false,
+   "greeting": "Tremble! I am Vesper, queen of dark hexes! I've a doll for you already. Somewhere.",
+   "card": "Silence! I'm naming a new doll."
+  },
+  {
+   "id": "c07",
+   "file": "dragonkin-man",
+   "key": "dual-wield",
+   "type": "Dragonkin sellsword",
+   "archetype": "heartless sellsword",
+   "personality": "cold, mercenary, dryly funny",
+   "twist": "sellsword who fights for whoever is losing, because they pay double",
+   "skill": "Dual wield",
+   "class": "Melee",
+   "name": "Korr",
+   "stance": "strictly business",
+   "named": false,
+   "mean": true,
+   "greeting": "Two war picks, no loyalty. You look like you're losing, so my rate's doubled.",
+   "card": "Still paying me? Then I'm still here."
+  },
+  {
+   "id": "c08",
+   "file": "dragonkin-man",
+   "key": "alchemy",
+   "type": "Dragonkin vain alchemist",
+   "archetype": "narcissist",
+   "personality": "pompous, brilliant, long-winded; delighted by every explosion",
+   "twist": "claims he invented half the elixirs in the guild books, and is right about a third",
+   "skill": "Alchemy",
+   "class": null,
+   "name": "Ignatius",
+   "stance": "you need me",
+   "named": true,
+   "mean": true,
+   "greeting": "Ignatius, alchemist. Half the elixirs in the guild books are my inventions. You may applaud.",
+   "card": "Did you hear that bang? Mine."
+  },
+  {
+   "id": "c09",
+   "file": "dragonkin-man",
+   "key": "cooking",
+   "type": "Dragonkin pit-roast master",
+   "archetype": "foodie",
+   "personality": "warm, loud, sly about sauce; always hungry",
+   "twist": "pit-roast cook who trades recipes the way spies trade secrets, and has one from every enemy camp",
+   "skill": "Cooking",
+   "class": null,
+   "name": "Gorran",
+   "stance": "owes you",
+   "named": true,
+   "mean": false,
+   "greeting": "You got me out of that enemy camp, so you get its recipes. I'm Gorran. I roast.",
+   "card": "Taste this. Don't ask whose sauce."
+  },
+  {
+   "id": "c10",
+   "file": "dragonkin-woman",
+   "key": "polearm",
+   "type": "Dragonkin naginata pass-warden",
+   "archetype": "strict disciplinarian",
+   "personality": "strict, honorable, exacting; the rules apply to everyone",
+   "twist": "halberd-warden of a mountain pass who has never let anyone through without paying the toll, not even a king",
+   "skill": "Polearm",
+   "class": "Melee",
+   "name": "Saelis",
+   "stance": "sizing you up",
+   "named": false,
+   "mean": true,
+   "greeting": "No one passes my glaive without paying. Not even a king. Show me your company keeps rules.",
+   "card": "Boots muddy. Again. Fix it."
+  },
+  {
+   "id": "c11",
+   "file": "dragonkin-woman",
+   "key": "artistry",
+   "type": "Dragonkin court painter",
+   "archetype": "sadist",
+   "personality": "vain, spiteful, gifted; flatters friends and immortalizes enemies at their worst",
+   "twist": "court painter who paints her rivals ugly and hangs the portraits in the mess tent",
+   "skill": "Artistry",
+   "class": null,
+   "name": "Lysara",
+   "stance": "you need me",
+   "named": true,
+   "mean": true,
+   "greeting": "Lysara. I paint. Cross me, and your ugly portrait hangs in the mess tent.",
+   "card": "Hold still. Your nose is fascinating."
+  },
+  {
+   "id": "c12",
+   "file": "dragonkin-woman",
+   "key": "bow",
+   "type": "Dragonkin sun-kissed archer",
+   "archetype": "gyaru",
+   "personality": "flashy, chatty, carefree; deadly when she stops talking",
+   "twist": "sun-kissed gyaru who ties a charm to every arrow and wants them back afterwards",
+   "skill": "Bow",
+   "class": "Ranged",
+   "name": "Kessa",
+   "stance": "heard you're hiring",
+   "named": false,
+   "mean": false,
+   "greeting": "Ooh, you're hiring archers? Me! Just know every arrow's got a charm, and I want them back.",
+   "card": "Did you find my pink arrow?"
+  },
+  {
+   "id": "c13",
+   "file": "elf-man",
+   "key": "weapon-and-shield",
+   "type": "Elf highborn knight",
+   "archetype": "aloof prince",
+   "personality": "proud, haughty, aloof, elitist; won't cross blades with anyone below a baron, unless paid well",
+   "twist": "won't cross blades with anyone below a baron, unless paid well",
+   "skill": "Weapon and shield",
+   "class": "Melee",
+   "name": "Aerendil",
+   "stance": "strictly business",
+   "named": false,
+   "mean": true,
+   "greeting": "My sword and shield are for barons and up. You are not one. Pay accordingly.",
+   "card": "You may speak. Briefly."
+  },
+  {
+   "id": "c14",
+   "file": "elf-man",
+   "key": "crossbow",
+   "type": "Elf border marksman",
+   "archetype": "jaded cynic",
+   "personality": "dry, weary, sardonic; never misses",
+   "twist": "border sentry who has shot the same smuggler's hat off eleven times and is tired of it",
+   "skill": "Crossbow",
+   "class": "Ranged",
+   "name": "Thalen",
+   "stance": "nowhere better to be",
+   "named": true,
+   "mean": false,
+   "greeting": "Thalen, crossbowman. Shot the same smuggler's hat off so often, we nod now. Time to move.",
+   "card": "Mm. Another day. Another hat."
+  },
+  {
+   "id": "c15",
+   "file": "elf-man",
+   "key": "lore",
+   "type": "Elf archive sage",
+   "archetype": "ancient sage",
+   "personality": "eccentric, sharp-tongued, wry, ancient; heckles bards' war songs because he fought there, on the losing side",
+   "twist": "heckles bards' war songs; he fought there, on the losing side",
+   "skill": "Lore",
+   "class": null,
+   "name": "Ilvarin",
+   "stance": "trial run",
+   "named": false,
+   "mean": true,
+   "greeting": "That bard's song is wrong; I was there. Hire me for the lore, and spare me the singing.",
+   "card": "Wrong. It rained that day."
+  },
+  {
+   "id": "c16",
+   "file": "elf-woman",
+   "key": "frost-magic",
+   "type": "Elf cryomancer",
+   "archetype": "kuudere",
+   "personality": "cool, aloof, tired; keeps the wounded's fevers down all night and leaves before dawn",
+   "twist": "aloof cryomancer who keeps the wounded's fevers down all night and leaves before dawn",
+   "skill": "Frost",
+   "class": "Magic",
+   "name": "Nyssa",
+   "stance": "trial run",
+   "named": false,
+   "mean": true,
+   "greeting": "Frost. I keep fevers down. Don't expect me at breakfast.",
+   "card": "...Fevers are down. Go."
+  },
+  {
+   "id": "c17",
+   "file": "elf-woman",
+   "key": "athletics",
+   "type": "Elf cliff climber",
+   "archetype": "smug tease",
+   "personality": "smug, daring, mercenary; taunts from the top and sells the way down",
+   "twist": "taunts everyone from the clifftop, then charges them a coin each for her rope down",
+   "skill": "Athletics",
+   "class": null,
+   "name": "Fenna",
+   "stance": "strictly business",
+   "named": true,
+   "mean": true,
+   "greeting": "Took you long enough to climb up. I'm Fenna. The rope down costs a coin.",
+   "card": "Too slow, boss. Again."
+  },
+  {
+   "id": "c18",
+   "file": "elf-woman",
+   "key": "holy",
+   "type": "Elf saint",
+   "archetype": "holy saint",
+   "personality": "serene, gentle, sly; a saint who blesses the troops at dawn and cheats them all at dice by dusk",
+   "twist": "serene saint who blesses the troops at dawn and cheats them all at dice by dusk",
+   "skill": "Holy",
+   "class": "Spirit",
+   "name": "Seraphine",
+   "stance": "heard you're hiring",
+   "named": false,
+   "mean": false,
+   "greeting": "I heard your troops need blessing. I bless at dawn and heal all day. Dice, anyone?",
+   "card": "Bless you. Your throw, darling."
+  },
+  {
+   "id": "c19",
+   "file": "human-man",
+   "key": "polearm",
+   "type": "Human landsknecht halberdier",
+   "archetype": "bad boy",
+   "personality": "rowdy, boozy, brave; cheerful in a brawl",
+   "twist": "landsknecht carouser who drinks his pay before the battle and fights hungover",
+   "skill": "Polearm",
+   "class": "Melee",
+   "name": "Jory",
+   "stance": "nowhere better to be",
+   "named": true,
+   "mean": false,
+   "greeting": "Jory. Halberd. I drank my last pay, so here I am. Fight's tomorrow? Good.",
+   "card": "Shh. Head. Talk quieter, boss."
+  },
+  {
+   "id": "c20",
+   "file": "human-man",
+   "key": "survival",
+   "type": "Human woodsman",
+   "archetype": "bishop cynic",
+   "personality": "terse, wry, mercenary; always leads you out, eventually",
+   "twist": "woodsman who charges travellers to lead them out of the forest he got them lost in",
+   "skill": "Survival",
+   "class": null,
+   "name": "Wyn",
+   "stance": "strictly business",
+   "named": false,
+   "mean": true,
+   "greeting": "Lost? Course you are. I know these woods. The way out costs extra.",
+   "card": "We're not lost. Pay me."
+  },
+  {
+   "id": "c21",
+   "file": "human-man",
+   "key": "faith",
+   "type": "Human pilgrim knight",
+   "archetype": "zealot",
+   "personality": "solemn, devout, gentle with the weak, unshakable",
+   "twist": "carries his saint's knucklebone in a reliquary and confesses other men's sins for them",
+   "skill": "Faith",
+   "class": "Spirit",
+   "name": "Bertram",
+   "stance": "eager",
+   "named": true,
+   "mean": false,
+   "greeting": "Bertram. My saint shields this company now, I've decided. Your sins I'll confess for you.",
+   "card": "You've sinned. I'll confess it."
+  },
+  {
+   "id": "c22",
+   "file": "human-woman",
+   "key": "bow",
+   "type": "Human greenwood outlaw",
+   "archetype": "delinquent",
+   "personality": "swaggering, reckless, big-hearted; laughs at sheriffs and pays for every village feast",
+   "twist": "outlaw queen who robs the tax carts and throws the coin over peasant weddings",
+   "skill": "Bow",
+   "class": "Ranged",
+   "name": "Maud",
+   "stance": "sizing you up",
+   "named": false,
+   "mean": true,
+   "greeting": "You're the captain? Hah. I rob tax carts with this bow. Your cart's next if you're dull.",
+   "card": "What? I gave it back. Mostly."
+  },
+  {
+   "id": "c23",
+   "file": "human-woman",
+   "key": "negotiation",
+   "type": "Human guild heiress",
+   "archetype": "schemer",
+   "personality": "two-faced, shrewd, ruthless; a guild heiress, sweet at the table and ruthless in the ledger",
+   "twist": "two-faced guild heiress, sweet at the table and ruthless in the ledger",
+   "skill": "Negotiation",
+   "class": null,
+   "name": "Celestine",
+   "stance": "strictly business",
+   "named": true,
+   "mean": true,
+   "greeting": "Oh, what a charming company! I'm Celestine. I'll do your haggling. My cut's in the small print.",
+   "card": "Sweetheart! Sign here. And here."
+  },
+  {
+   "id": "c24",
+   "file": "human-woman",
+   "key": "two-handed-graceful",
+   "type": "Human nodachi wanderer",
+   "archetype": "lazy / laid-back",
+   "personality": "carefree, sleepy, unhurried; works hard to rest harder",
+   "twist": "carefree sell-sword who works only until she can afford the next hot spring, then vanishes for a week",
+   "skill": "Two-handed graceful",
+   "class": "Melee",
+   "name": "Suvi",
+   "stance": "trial run",
+   "named": false,
+   "mean": false,
+   "greeting": "Long blade, short contract. I'll work till I can afford the hot springs. Then I'm gone.",
+   "card": "Mm. Wake me for the fighting."
+  },
+  {
+   "id": "c25",
+   "file": "orc-man",
+   "key": "mining",
+   "type": "Orc miner",
+   "archetype": "golden himbo",
+   "personality": "cheerful, innocent, big-hearted, sings in the dark",
+   "twist": "cheerful innocent big guy who sings in the dark",
+   "skill": "Mining",
+   "class": null,
+   "name": "Thokk",
+   "stance": "eager",
+   "named": true,
+   "mean": false,
+   "greeting": "Hi! I'm Thokk! I dig, and I sing while I dig. Got any mountains?",
+   "card": "Want to hear the tunnel song?"
+  },
+  {
+   "id": "c26",
+   "file": "orc-man",
+   "key": "two-handed-heavy",
+   "type": "Orc clan champion",
+   "archetype": "wild barbarian",
+   "personality": "boisterous, loud, proud, competitive",
+   "twist": "clan champion who wrestles a bear every spring to keep his title, and has lost exactly once",
+   "skill": "Two-handed heavy",
+   "class": "Melee",
+   "name": "Ugrash",
+   "stance": "you need me",
+   "named": true,
+   "mean": false,
+   "greeting": "Ugrash, champion! Big falchion, bigger arms. I wrestle a bear every spring. Lost once. Bear cheated.",
+   "card": "Arm-wrestle? Loser buys the ale!"
+  },
+  {
+   "id": "c27",
+   "file": "orc-man",
+   "key": "smithing",
+   "type": "Orc weaponsmith",
+   "archetype": "craftsman",
+   "personality": "proud, stubborn, steady; judges every buyer",
+   "twist": "weaponsmith who will not sell a blade until he has watched the buyer fight",
+   "skill": "Smithing",
+   "class": null,
+   "name": "Durgo",
+   "stance": "sizing you up",
+   "named": false,
+   "mean": true,
+   "greeting": "I forge axes. You don't get one till I've watched you fight. Go on, then.",
+   "card": "Your grip's wrong. Again."
+  },
+  {
+   "id": "c28",
+   "file": "orc-woman",
+   "key": "mining",
+   "type": "Orc mine foreman",
+   "archetype": "gruff grump",
+   "personality": "gruff, grumpy, stingy, secretly proud of her crew; docks your pay for whistling in the tunnels and curses the mountain by name",
+   "twist": "docks your pay for whistling in the tunnels and curses the mountain by name",
+   "skill": "Mining",
+   "class": null,
+   "name": "Brakka",
+   "stance": "strictly business",
+   "named": true,
+   "mean": true,
+   "greeting": "Brakka. I run mines. Whistle in my tunnels and I dock your pay. Don't test me.",
+   "card": "Was that whistling? Docked."
+  },
+  {
+   "id": "c29",
+   "file": "orc-woman",
+   "key": "dark-magic",
+   "type": "Orc dark reaper",
+   "archetype": "yandere",
+   "personality": "sweet-voiced, possessive, unsettling; guards her favorite the way a reaper guards a soul",
+   "twist": "marks her favorite comrade with a hex so no other death can claim him",
+   "skill": "Dark",
+   "class": "Magic",
+   "name": "Mira",
+   "stance": "eager",
+   "named": false,
+   "mean": true,
+   "greeting": "Oh, you're the one. My dark magic will keep you alive. Nobody else gets to kill you.",
+   "card": "I hexed you again. Just in case."
+  },
+  {
+   "id": "c30",
+   "file": "orc-woman",
+   "key": "unarmed",
+   "type": "Orc arena queen",
+   "archetype": "hot-blooded",
+   "personality": "loud, cocky, competitive; begs every newcomer for a real match",
+   "twist": "clan-games wrestling champion who has never been pinned and is desperate for someone, anyone, to finally manage it",
+   "skill": "Unarmed",
+   "class": "Melee",
+   "name": "Gorza",
+   "stance": "sizing you up",
+   "named": true,
+   "mean": true,
+   "greeting": "Gorza. Bare fists, never been pinned. You look soft. Try me anyway?",
+   "card": "Rematch? Please? Anyone?"
+  },
+  {
+   "id": "c31",
+   "file": "wolfkin-man",
+   "key": "nature",
+   "type": "Wolfkin druid",
+   "archetype": "daddy",
+   "personality": "slow-talking, kind, dependable; a gentle lecturer",
+   "twist": "druid daddy who brews herbal tea for every hangover in camp and lectures you while you drink it",
+   "skill": "Nature",
+   "class": null,
+   "name": "Rowan",
+   "stance": "heard you're hiring",
+   "named": true,
+   "mean": false,
+   "greeting": "Heard your camp's short a herbalist. I'm Rowan. Drink this tea, and listen while you do.",
+   "card": "Sit. Drink. Now, about last night..."
+  },
+  {
+   "id": "c32",
+   "file": "wolfkin-man",
+   "key": "negotiation",
+   "type": "Wolfkin horse-fair dealer",
+   "archetype": "gentleman",
+   "personality": "charming, courteous, silver-tongued; honest about one time in three",
+   "twist": "horse-fair dealer who swears on his mother for every sale",
+   "skill": "Negotiation",
+   "class": null,
+   "name": "Lorcan",
+   "stance": "you need me",
+   "named": true,
+   "mean": false,
+   "greeting": "Lorcan. I deal horses and I haggle, and I swear on my mother you'll get a fair price.",
+   "card": "On my mother, it's a bargain."
+  },
+  {
+   "id": "c33",
+   "file": "wolfkin-man",
+   "key": "frost-magic",
+   "type": "Wolfkin frost mage",
+   "archetype": "tsundere",
+   "personality": "prickly, proud, aloof, secretly soft; passes off his kindnesses as pranks",
+   "twist": "frost mage who swears he froze the water barrels to annoy everyone, so they would have ice in summer",
+   "skill": "Frost",
+   "class": "Magic",
+   "name": "Kael",
+   "stance": "owes you",
+   "named": false,
+   "mean": true,
+   "greeting": "D-don't misunderstand! You saved my hide, that's all. Frost magic. I'll freeze things. To annoy you.",
+   "card": "I froze the barrels. To annoy you!"
+  },
+  {
+   "id": "c34",
+   "file": "wolfkin-woman",
+   "key": "two-handed-graceful",
+   "type": "Wolfkin fencing master",
+   "archetype": "genki",
+   "personality": "cheerful, loud, hungry, fearless; a wandering blade who challenges every dojo for a free meal",
+   "twist": "wandering fencing master who challenges every salle for a free meal",
+   "skill": "Two-handed graceful",
+   "class": "Melee",
+   "name": "Pella",
+   "stance": "sizing you up",
+   "named": false,
+   "mean": false,
+   "greeting": "Who's your best blade? I'll fight them with my longsword. Winner eats free!",
+   "card": "Spar? Then lunch? Lunch first?"
+  },
+  {
+   "id": "c35",
+   "file": "wolfkin-woman",
+   "key": "animal-handling",
+   "type": "Wolfkin horse trainer",
+   "archetype": "dandere",
+   "personality": "quiet, gentle, stubbornly soft-hearted; spends her pay on lame horses",
+   "twist": "silent horse-breaker who reads a horse's mood from one ear twitch and buys every lame nag at market to save it",
+   "skill": "Animal Handling",
+   "class": null,
+   "name": "Elin",
+   "stance": "nowhere better to be",
+   "named": true,
+   "mean": false,
+   "greeting": "...Elin. Horses. I can read them. Um. Yours is lame. I'll take her.",
+   "card": "...The grey one's happier today."
+  },
+  {
+   "id": "c36",
+   "file": "wolfkin-woman",
+   "key": "alchemy",
+   "type": "Wolfkin poison perfumer",
+   "archetype": "femme fatale",
+   "personality": "sly, flirtatious, dangerous; every embrace a gamble",
+   "twist": "poisoner-perfumer who wears a new deadly scent each day and kisses only those she has dosed with the cure",
+   "skill": "Alchemy",
+   "class": null,
+   "name": "Velune",
+   "stance": "you need me",
+   "named": false,
+   "mean": false,
+   "greeting": "Perfumes, potions, poisons. Today's scent is deadly. Lucky for you, I carry the cure.",
+   "card": "Come closer. I'm wearing the cure today."
+  }
+ ]
+}

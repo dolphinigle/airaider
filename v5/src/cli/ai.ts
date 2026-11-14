@@ -45,7 +45,7 @@ export function printAiLog(flags: Record<string, string>): void {
 }
 
 /** A sample's key: its kind, with a plain hit's call kept apart from a fighter's (D-0561 item 8). */
-export const sampleKey = (r: AiRequest): string => (r.kind === 'abilities' && r.plain ? 'abilities-plain' : r.kind);
+export const sampleKey = (r: AiRequest): string => (r.kind === 'abilities' && r.plain ? 'abilities-plain' : r.kind === 'run' && r.after ? 'run-after' : r.kind);
 
 /** One request of every kind from a seeded game (the engine's own hooks on a scratch copy), for `prompts` and the tests. */
 export function sampleRequests(seed: number): AiRequest[] {

@@ -175,3 +175,4 @@
 .wr-say.warn .wr-sayb::before { background: var(--bad-soft); border-color: var(--bad); border-width: 3px; }
 .wr-say.warn .wr-why { color: var(--bad); font: 700 var(--t-md)/1.3 var(--body); }
 .wr-say.warn .face.big { border-color: var(--bad); box-shadow: 0 0 0 2px var(--bad); }
+.wr-heldmore { justify-self: start; padding: var(--s2) var(--s3); border: 2px solid var(--bad); border-radius: var(--r); background: var(--bad-soft); color: var(--bad); font: 700 var(--t-md)/1.3 var(--body); }

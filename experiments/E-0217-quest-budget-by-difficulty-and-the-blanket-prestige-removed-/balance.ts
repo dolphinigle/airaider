@@ -1,7 +1,7 @@
-// E-0216 (copied from E-0207): E-0207: the combat overhaul's one balance round (D-0561 items 6, 7, 15). Plain mercs built explicitly (no auto-play): human,
+// E-0217 (copied from E-0207): E-0207: the combat overhaul's one balance round (D-0561 items 6, 7, 15). Plain mercs built explicitly (no auto-play): human,
 // attributes 10.0, no traits, no mods, merc level = skill level = L, class skill at 2★. Quests built explicitly: 3 fights
 // (medium), the last a boss, HP carried, D-0324's heal after each won fight; the real runFight (quiet) with seeded rngs.
-// Run from v5/: npx tsx ../experiments/E-0216-*/balance.ts [--runs 300] [--set fight.foeHpScale=0.8,...]
+// Run from v5/: npx tsx ../experiments/E-0217-*/balance.ts [--runs 300] [--set fight.foeHpScale=0.8,...]
 import { P } from '../../v5/src/engine/params';
 import { newGame, fightMerc, maxHp, estimateFight } from '../../v5/src/engine/index';
 import { fightShare, makeFoes, runFight } from '../../v5/src/engine/fight';
@@ -37,7 +37,7 @@ function merc(cls: BattleSkill | null, move: string | null, L: number): Merc {
 }
 const pickMove = (cls: BattleSkill, k: number): string => { const ms = classMoves(cls); return ms[k % ms.length]!; };
 
-// E-0216: a one-fight (parity) quest's foes at this per-fight scale (--scale; E-0207's medium 0.97 by default, so the parity
+// E-0217: a one-fight (parity) quest's foes at this per-fight scale (--scale; E-0207's medium 0.97 by default, so the parity
 // tables read the same foes as E-0207's; --scale at a hard quest's normal fight share reads parity on the stronger D-0604 fights)
 const SCALE = Number(arg('scale', '0.97'));
 function quest(level: number, mods: BattleMod[], foes: number, weak: DamageType | null = null, resist: DamageType | null = null, one = false, difficulty: Quest['difficulty'] = 'medium'): Quest {
@@ -115,7 +115,7 @@ console.log("-- each trait: one fight, 3 of a class (the trait's own class shoul
   ];
   for (const [name, q] of traits) console.log(`  ${name.padEnd(28)} ${CLASSES.map(c => `${c} ${pc(play(one(c, L), q).wins / RUNS)}`).join(' · ')} · 2M+S ${pc(play(twoMS(L), q).wins / RUNS)}`);
 }
-// E-0216: fight length, the clock and healing on each difficulty's quest (D-0604: easy 3 fights, medium 2, hard 2, the last a boss),
+// E-0217: fight length, the clock and healing on each difficulty's quest (D-0604: easy 3 fights, medium 2, hard 2, the last a boss),
 // the world level at the squad's and one up, each card at its levelOffset
 if (!process.argv.includes('--parity')) for (const [L, off] of [[5, 0], [5, 1], [12, 0], [12, 1]] as const) for (const d of ['easy', 'medium', 'hard'] as const) {
   const Q = L + off + (P.quest.levelOffset[d] ?? 0), plain = quest(Q, [], 3, null, null, false, d);

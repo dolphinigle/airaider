@@ -1,7 +1,9 @@
 // D-0358: presentation-only selection, short fallbacks and actual-speaker delivery. Never draws gameplay RNG.
 import { P } from '../params';
-import type { EncounterDialogue, GameEvent, GameState, Merc, NoteKind, RewardComment, Run, SpeechLine, WeekReport } from '../types';
+import type { EncounterDialogue, GameEvent, GameState, Merc, NodeFacts, NoteKind, Run, SpeechLine, WeekReport } from '../types';
 import { findMerc, hash, hashPick, voiceExamples } from '../util';
+import type { SkillName } from '../data';
+import { bestSkill } from '../roster';
 
 export function dialogueNodes(seed: number, quest: string, count: number): number[] {
   if (!count) return [];
@@ -10,40 +12,106 @@ export function dialogueNodes(seed: number, quest: string, count: number): numbe
   return [...earlier.slice(0, Math.max(0, Math.ceil(count * P.quest.dialogueFraction) - 1)), count - 1].sort((a, b) => a - b);
 }
 
-/** Old active saves gain fallbacks lazily; a save already holding AI text is never rebuilt. */
+/** The before lines' fallbacks (D-0358, D-0599: the plan-time call writes these; the lines after a node are stockAfter's or the
+ *  departure call's). Built lazily; a run already holding AI text is never rebuilt. */
 export function ensureDialogue(s: GameState, run: Run): void {
   if (run.dialogue) return;
-  const first = run.squad[0] ?? '', second = run.squad[1];
-  const bubble = (speaker: string, text: string): SpeechLine => ({ speaker, text });
+  const first = run.squad[0] ?? '';
   run.dialogue = {};
   for (const i of dialogueNodes(s.seed, run.quest.id, run.quest.nodes.length)) {
     const node = run.quest.nodes[i]!, key = `${s.seed}:${run.quest.id}:${i}:voice`;
-    const d: EncounterDialogue = node.kind === 'fight' ? {
-      before: [bubble(first, node.boss ? "That's the one we're here for." : hashPick(key, ['Stay close.', 'Here they come.', 'Watch the flank.']))],
-      win: second ? [bubble(first, 'Is everyone still standing?'), bubble(second, "I'm here.")] : [bubble(first, 'I need a moment.')],
-    } : {
-      before: [bubble('actor', 'Let me try.')],
-      pass: [bubble('actor', hashPick(key, ['That should do it.', 'There we go.', 'We can move on.']))],
-      fail: [bubble('actor', node.fail.kind === 'fail' ? "That's as far as we go." : "That didn't work.")],
-    };
+    const d: EncounterDialogue = node.kind === 'fight'
+      ? { before: [{ speaker: first, text: node.boss ? "That's the one we're here for." : hashPick(key, ['Stay close.', 'Here they come.', 'Watch the flank.']) }] }
+      : { before: [{ speaker: 'actor', text: 'Let me try.' }] };
     run.dialogue[i] = d;
   }
 }
 
-/** The Reward screen's stock lines (designer 2026-11-09: a short comment from each merc), hashed per run and merc. */
-const STOCK_WIN = ['We earned this one.', 'Good work, all of you.', 'That went well.', 'I could use a drink.', 'Easy money.', 'Home, then.'];
-const STOCK_LOSS = ['We live to try again.', 'Next time.', 'That could have gone better.', 'At least we got out.', 'I need a rest.', 'We were not ready.'];
-export function stockComment(seed: number, quest: string, unit: string): Required<RewardComment> {
-  const key = `${seed}:${quest}:${unit}:reward`;
-  return { win: hashPick(`${key}:win`, STOCK_WIN), loss: hashPick(`${key}:loss`, STOCK_LOSS) };
+/** D-0599: a merc as the squad calls it: the first name, the full name when a squadmate shares it */
+export function callName(s: GameState, squad: readonly string[], id: string): string {
+  const name = findMerc(s, id)?.name ?? id, f = name.split(' ')[0]!;
+  return squad.some(x => x !== id && (findMerc(s, x)?.name ?? '').split(' ')[0] === f) ? name : f;
+}
+/** D-0599: a node speaks after it when it is one of the run's speaking nodes (D-0358), a merc went down there or a check failed. */
+export const speaksAfter = (s: GameState, run: Run, f: NodeFacts): boolean =>
+  dialogueNodes(s.seed, run.quest.id, run.quest.nodes.length).includes(f.index) || !!f.down?.length || (f.kind === 'check' && !f.passed);
+/** two facts records alike (the real node played as foreseen) */
+const same = (a: NodeFacts | undefined, b: NodeFacts | undefined): boolean => !!a && !!b && JSON.stringify(a) === JSON.stringify(b);
+
+/**
+ * D-0599: the stock lines after a node, keyed by what happened there, hashed (no rng). `by`: who says it: 'self' the merc the fact
+ * is about, 'mate' a living squadmate (to them, {n} their first name), 'any' a living merc. Flavor only (D-0467).
+ */
+const AFTER: Record<string, { by: 'self' | 'mate' | 'any'; lines: readonly string[] }> = {
+  fell: { by: 'mate', lines: ['{n}! No...', 'We lost {n}.', "{n} isn't getting up.", 'Rest now, {n}.', 'Not {n}. Not like this.'] },
+  down: { by: 'mate', lines: ['{n}! Stay with me!', 'Get up, {n}!', 'Easy, {n}. I have you.', "{n}'s down! Cover them!", 'Breathe, {n}. Just breathe.'] },
+  hurt: { by: 'self', lines: ['That one went deep.', 'Ow. That will scar.', 'I can still walk. Barely.', 'Just a scratch. Mostly.', 'Somebody hold this shut.'] },
+  killer: { by: 'self', lines: ['And stay down!', "That's the one we came for.", 'Down it goes.', "Done. It's dead.", "That's for the job."] },
+  close: { by: 'self', lines: ['Too close. Far too close.', 'Still breathing. Somehow.', 'That nearly had me.', 'I need a minute.', 'I saw my grave just then.'] },
+  top: { by: 'mate', lines: ['{n}, save some for us!', 'Remind me never to anger {n}.', '{n} did half the work there.', 'Nice work, {n}.', 'Where did you learn that, {n}?'] },
+  flawless: { by: 'any', lines: ['Not a scratch on us.', 'Clean work, that.', 'Easy. Too easy.', 'Was that all of them?', 'Barely broke a sweat.'] },
+  slow: { by: 'any', lines: ['That took forever.', 'My arms are dead.', 'They just kept coming.', 'Finally. That dragged on.', "Long fight. I'm spent."] },
+  win: { by: 'any', lines: ['Still standing. Good.', "That's that.", 'On we go.', 'Not bad at all.', 'Keep moving.'] },
+  cut: { by: 'any', lines: ['Get back!', 'Fall back, now!', 'Out! Everyone out!', 'Pull back!', 'Run!'] },
+  pass: { by: 'self', lines: ['That should do it.', 'There we go.', 'Easy enough.', 'Done. Move on.', 'Told you I could.'] },
+  fail: { by: 'self', lines: ["That didn't work.", 'Well, that went badly.', 'Not my finest moment.', "Don't look at me like that.", 'Blast it all.'] },
+  ends: { by: 'self', lines: ["That's as far as we go.", 'No way through. We turn back.', "I'm sorry. That's the end of it.", "It's no use. We're done.", 'That ends it, then.'] },
+};
+/** One or two stock bubbles for a node's facts (a fact's merc gone, or no squadmate to say it, passes it to the next). */
+export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
+  const alive = run.squad.filter(id => !run.deaths.includes(id) && findMerc(s, id)), key = `${s.seed}:${run.quest.id}:${f.index}`;
+  const name = (id: string): string => callName(s, run.squad, id);
+  const facts: [string, string][] = f.kind === 'check' ? [[f.passed ? 'pass' : f.ends ? 'ends' : 'fail', f.actor ?? '']]
+    : f.outcome === 'retreat' ? [['cut', '']]
+    : f.outcome === 'wipe' || f.outcome === 'stall' ? (f.down ?? []).filter(d => !d.dead).map(d => ['hurt', d.unit] as [string, string]).concat([['cut', '']])
+    : [
+      ...(f.down ?? []).flatMap((d): [string, string][] => (d.dead ? [['fell', d.unit]] : [['down', d.unit], ['hurt', d.unit]])),
+      ...(f.killer ? [['killer', f.killer] as [string, string]] : []), ...(f.close ? [['close', f.close.unit] as [string, string]] : []),
+      ...(f.top && (f.top.share >= 0.5 || !f.down?.length) ? [['top', f.top.unit] as [string, string]] : []),
+      ...(f.flawless ? [['flawless', ''] as [string, string]] : []), ...(f.slow ? [['slow', ''] as [string, string]] : []), ['win', ''],
+    ];
+  const out: SpeechLine[] = [], max = alive.length === 1 ? 1 : P.ai.dialogueReplies, said = new Set<string>();
+  for (const [kind, about] of facts) {
+    if (out.length >= max) break;
+    const t = AFTER[kind]!, k = `${key}:${kind}:${about}`;
+    const mates = alive.filter(id => id !== about && !out.some(o => o.speaker === id));
+    const speaker = t.by === 'self' ? (alive.includes(about) && !out.some(o => o.speaker === about) ? about : '')
+      : t.by === 'mate' ? (alive.includes(about) || kind === 'fell' ? mates[hash(k) % Math.max(1, mates.length)] ?? '' : '')
+      : alive.filter(id => !out.some(o => o.speaker === id))[hash(k) % Math.max(1, alive.length - out.length)] ?? '';
+    if (!speaker || said.has(kind) || (kind === 'win' && out.length)) continue; // the plain win only when nothing else was said
+    said.add(kind);
+    out.push({ speaker, text: hashPick(k, t.lines).replace('{n}', name(about)) });
+    if (kind === 'win' || kind === 'flawless' || kind === 'slow' || kind === 'cut') break; // the plain closers stand alone
+  }
+  return out;
 }
 
-/** A merc's Reward comment for how the run ended: the run call's line, else the stock line; none for a merc who died or a run still going.
- *  Flavor only (D-0467): it reads nothing back into play. */
+/** D-0599: the Reward screen's stock lines by how the run really ended, hashed per run and merc. */
+const END: Record<'win' | 'costly' | 'fail' | 'retreat', readonly string[]> = {
+  win: ['We earned this one.', 'Good work, all of you.', 'That went well.', 'I could use a drink.', 'Easy money.', 'Home, then.'],
+  costly: ['We won. It cost us.', 'Get the healer ready.', 'Worth it? Ask me tomorrow.', 'Paid in blood, that one.', 'Slowly home, then.'],
+  fail: ['We were not ready.', 'That could have gone better.', 'Next time.', 'I need a rest.', 'We live to try again.'],
+  retreat: ['At least we got out.', 'Better alive than paid.', 'We pull back. This time.', 'Not today, then.', 'Live to fight another day.'],
+};
+/** the stock comment for a merc (a line in `used` passes to the table's next, so a squad never says the same twice) */
+function stockEnd(s: GameState, run: Run, unit: string, used: Set<string>): string {
+  const k = run.result === 'win' ? (run.deaths.length || Object.keys(run.injuries).length ? 'costly' : 'win') : run.result === 'retreat' ? 'retreat' : 'fail';
+  const xs = END[k], at = hash(`${s.seed}:${run.quest.id}:${unit}:reward`) % xs.length;
+  return xs.map((_, i) => xs[(at + i) % xs.length]!).find(l => !used.has(l)) ?? xs[at]!;
+}
+/** the run ended as foreseen: the same result after the same nodes, the last node as foreseen */
+export const asForeseen = (run: Run): boolean => !!run.foreseen && run.result === run.foreseen.result && run.at === run.foreseen.at && same(run.facts?.at(-1), run.foreseen.nodes.at(-1));
+
+/** A merc's Reward comment: the departure call's end line when the run ended as foreseen, its retreat line when the squad pulled out
+ *  early, else the stock line for how it really ended; none for a merc who died or a run still going. Flavor only (D-0467). */
 export function rewardComment(s: GameState, run: Run, unit: string): string | null {
   if (!run.result || run.deaths.includes(unit) || !run.squad.includes(unit)) return null;
-  const k = run.result === 'win' ? 'win' : 'loss';
-  return run.comments?.[unit]?.[k] ?? stockComment(s.seed, run.quest.id, unit)[k];
+  const c = run.comments?.[unit], fore = asForeseen(run);
+  if (fore && c?.end) return c.end;
+  if (!fore && run.result === 'retreat' && c?.retreat) return c.retreat;
+  const used = new Set<string>();
+  for (const id of run.squad.filter(x => !run.deaths.includes(x))) { const l = stockEnd(s, run, id, used); if (id === unit) return l; used.add(l); }
+  return null;
 }
 
 /**
@@ -60,8 +128,8 @@ const REPORT_LINES: Record<NoteKind, readonly string[]> = {
   ticket: ['Look what we brought back!', 'Found something worth keeping.', 'Open it, boss!', 'Not a bad haul.', 'Lucky find, that one.'],
   rich: ['Now that is a payday.', 'Heavy purse this week.', 'Drinks are on the quest.', 'We should do that again.', 'The coin was good this time.'],
   skill: ['Getting good at this.', 'My hands know the work now.', 'Practice pays off.', 'Did you see that?', 'One step better.'], // D-0543
-  win: STOCK_WIN,
-  loss: STOCK_LOSS,
+  win: ['We earned this one.', 'Good work, all of you.', 'That went well.', 'I could use a drink.', 'Easy money.', 'Home, then.'],
+  loss: ['We live to try again.', 'Next time.', 'That could have gone better.', 'At least we got out.', 'I need a rest.', 'We were not ready.'],
   newcomer: ['Still finding my way around.', 'Nice place you have.', 'Where do I sleep again?', 'Everyone seems friendly enough.', 'So many new faces.'],
   built: ['Look at the new place!', 'Smells of fresh timber.', 'The base keeps growing.', 'Good work on the building.', 'More room for all of us.'],
   hungry: ['When do we eat?', 'My belly is empty.', 'We are short of the basics.', 'Water, anyone?', 'A little comfort would be nice.'],
@@ -110,39 +178,41 @@ export const greetingUtterance = (value: unknown): string | null => utterance(va
 const TELLING = ['Lustful', 'Proud', 'Cruel', 'Greedy', 'Wrathful', 'Craven', 'Zealous', 'Cynical', 'Deceitful', 'Reckless', 'Lazy', 'Gregarious',
   'Quiet', 'Kind', 'Brave', 'Stubborn', 'Fickle', 'Humble', 'Honest', 'Chaste', 'Diligent', 'Patient', 'Calm', 'Temperate'] as const;
 type Telling = typeof TELLING[number];
-/** D-0594: a recruit's first words to the leader on meeting, by its most telling trait. */
-const GREET: Record<Telling | 'plain', readonly string[]> = {
-  Lustful: ['Well, hello. Nobody said the boss would be this good-looking.', 'So you give the orders? I think I will enjoy that.'],
-  Proud: ["It's not like I need you or anything. But fine, I'll stay.", "You're lucky I said yes. Try to keep up."],
-  Cruel: ['You lead this lot? Good. I hope the work is bloody.', "I don't do mercy. If that suits you, we'll get along."],
-  Greedy: ["You're the one paying? Then I'm all yours, boss.", 'Coin first, questions later. Where do I sign?'],
-  Wrathful: ["Point me at whoever needs a beating. I'm in.", "Don't waste my time and I won't break anything of yours."],
-  Craven: ["You'll keep me at the back, right? Right?", "I'm no hero. But I'm very good at staying alive."],
-  Zealous: ["The gods sent me to you. I'm sure of it.", 'I will fight for you, so long as the cause is just.'],
-  Cynical: ['Another leader with big plans. Sure, why not.', "I've heard every promise there is. Just pay on time."],
-  Deceitful: ["Trust me, you won't regret this. Probably.", 'Me? Honest as the day is long. Shall we?'],
-  Reckless: ["When do we start? I'm bored already!", 'Danger, you say? Good. Count me in.'],
-  Lazy: ["Do I get a bed? A soft one? Then I'm in.", "I'll join. Just don't wake me too early."],
-  Gregarious: ["A whole company! Oh, I'm going to love it here.", "Hello, hello! I'm with you now. Where's everyone else?"],
-  Quiet: ['...I will come.', "Thank you. I won't be any trouble."],
-  Kind: ["Thank you for having me. I'll look after everyone.", "You seem decent. I'd be glad to help."],
-  Brave: ["Wherever you send me, I'll go first.", "I don't run. Put me where it's hardest."],
-  Stubborn: ['I do things my way. They get done.', "I've made up my mind. I'm staying."],
-  Fickle: ["I'll join! For now, anyway.", "This feels right today. Let's see about tomorrow."],
-  Humble: ["I'm not much, but I'll work hard for you.", "Thank you for taking me on. I'll try not to let you down."],
-  Honest: ["I'll be straight with you: I need the work.", "I can't promise much, but I keep my word."],
-  Chaste: ["I'm here to work, nothing more. Understood?", 'A proper company, I hope. I keep to myself.'],
-  Diligent: ["Give me a task and it's as good as done.", "Where do I start? I don't like sitting idle."],
-  Patient: ["No hurry. I'll learn how you do things.", "I can wait for the right moment. You'll see."],
-  Calm: ["Easy. I'm here now. Tell me what you need.", 'No fuss from me. Just point the way.'],
-  Temperate: ["A fair wage and a plain meal. That's all I ask.", "Nothing fancy. I'll do my share."],
-  plain: ["So you're the leader. I'm ready when you are.", 'Glad to meet you. Where do I put my things?', "I heard you were hiring. Well, here I am."],
+/** D-0610 (designer: "like the one liners from gacha games ... "Name's Erik. Hear ya looking for someone good with plants?""): the stock
+ *  greeting is the unit's name in its voice, then a hook for what it is best at. The name openers, by voice ({n} the first name). */
+const OPENER = {
+  brash: ["Name's {n}.", '{n}. Remember it.'], warm: ["Hi! I'm {n}.", 'Call me {n}!'], timid: ["Um, I'm {n}.", "I'm {n}, if that's all right."],
+  dry: ['{n}. That\'s me.', 'I am {n}.'],
+} as const;
+const VOICE: Partial<Record<Telling, keyof typeof OPENER>> = {
+  Proud: 'brash', Cruel: 'brash', Wrathful: 'brash', Reckless: 'brash', Stubborn: 'brash', Brave: 'brash', Zealous: 'brash',
+  Lustful: 'warm', Gregarious: 'warm', Kind: 'warm', Fickle: 'warm', Deceitful: 'warm', Greedy: 'warm',
+  Craven: 'timid', Quiet: 'timid', Humble: 'timid', Chaste: 'timid',
 };
-/** D-0594: a captive's greeting: defiant, pleading or sullen, as its traits lead. */
-const DEFIANT: readonly string[] = ['Untie me and say that to my face.', "I won't beg. Don't expect me to.", 'Go on, then. Do your worst.'];
-const PLEADING: readonly string[] = ["Please, I'll work, I swear. Just don't hurt me.", "I'll do anything you say. Anything.", 'Please. I have nowhere else to go.'];
-const SULLEN: readonly string[] = ['So I belong to you now. Lucky me.', 'Whatever you want with me, get it over with.', "Fine. I'm yours. Happy?"];
-const DEFIANT_T = ['Cruel', 'Wrathful', 'Proud', 'Stubborn', 'Brave', 'Reckless', 'Zealous'], PLEADING_T = ['Craven', 'Kind', 'Humble', 'Gregarious', 'Honest', 'Fickle'];
+/** D-0610: what a unit offers, by its best skill (a fighter's combat skill first), in plain words. */
+const HOOK: Record<SkillName, readonly string[]> = {
+  Melee: ['Need someone up front? I hit hard.', 'Point me at the enemy. I like it up close.'],
+  Ranged: ['Need a sharp eye? I hit what I aim at.', 'I shoot from far off, and I rarely miss.'],
+  Magic: ['I throw spells. Stand back when I do.', 'Need a spell in a fight? I have plenty.'],
+  Spirit: ['The spirits answer me. I heal and I smite.', 'I call on old powers to mend and to strike.'],
+  Nature: ['Hear you need someone good with plants?', 'I can grow just about anything.'],
+  Athletics: ['Need something climbed or someone chased? That is me.', 'I run fast and climb faster.'],
+  Mining: ['Got rock that needs breaking? I dig.', 'Give me a pick and a wall of stone.'],
+  Cooking: ['Hungry? I cook a fine stew.', 'I keep bellies full. That is my trade.'],
+  Crafting: ['Anything broken? I can fix it.', 'I make and mend. Hand me the tools.'],
+  Tailoring: ['Torn cloaks? I sew a fine seam.', 'I can stitch you something worth wearing.'],
+  Survival: ['Lost in the wild? I know the way.', 'I track, I hunt, I live off the land.'],
+  Artistry: ['Need a song or a show? I am your act.', 'I paint, I sing, I put on a show.'],
+  Negotiation: ['Want a better price? Let me do the talking.', 'I can talk any merchant down.'],
+  Leadership: ['Need someone to keep the others in line? I lead.', 'People follow me. I make them better.'],
+  Intimidation: ['Need someone scared? One look from me does it.', 'People do what I say. They have to.'],
+  Lore: ['Old runes and riddles? I read them all.', 'I know old books and older secrets.'],
+  Smithing: ['Need steel worked? Give me a forge.', 'I make blades that hold an edge.'],
+  Roguery: ['Locked doors? Not for long.', 'Locks, traps, pockets. I open them all.'],
+  'Animal Handling': ['Beasts listen to me. Even the mean ones.', 'I can calm any animal you have.'],
+  Doctor: ['Hurt? I patch people up.', 'I tend wounds and sickness. You will need me.'],
+  Alchemy: ['Potions and poisons? I brew both.', 'I mix brews that heal, and some that do not.'],
+};
 /** D-0598: the card's line, what the unit says to the leader who has come to look in on it, by its most telling trait. */
 const CARD: Record<Telling | 'plain', readonly string[]> = {
   Lustful: ['Hey cutie, checking up on me?', "Back again? I don't mind."],
@@ -171,45 +241,56 @@ const CARD: Record<Telling | 'plain', readonly string[]> = {
   Temperate: ['Just enough is plenty, boss.', "All's well. I need nothing more."],
   plain: ['Boss. Need something?', 'Everything all right, leader?', 'Here and ready, boss.'],
 };
-const CAPTIVE_CARD: readonly string[] = ['Come to gloat?', 'What do you want now?', "I'm still here. Happy?", 'Leave me be.'];
 
 const tellingOf = (m: Merc): Telling | 'plain' => TELLING.find(t => m.traits.some(x => x.kind === 'personality' && x.name === t)) ?? 'plain';
+/** D-0613 (designer: "just dont have dialogues for captives"): a captive, in a pen or a thrall, has no greeting and no card line. */
 const held = (m: Merc): boolean => !!(m.captive || m.thrall);
-/** D-0594: a unit's greeting: the recruit call's, else a stock line by its most telling trait (a captive's own lines), hashed from the
- *  seed and unit (no rng drawn). Flavor only (D-0467). */
+/** D-0594, D-0610: a unit's greeting: the recruit call's, else its stock self-introduction: its first name in its voice (by its most
+ *  telling trait), then a hook for its best skill (a fighter's combat skill first). '' for a captive (D-0613). Hashed from the seed
+ *  and unit (no rng drawn). Flavor only (D-0467): the skill is the unit's own. */
 export function greetingOf(s: Pick<GameState, 'seed'>, m: Merc): string {
+  if (held(m)) return '';
   if (m.greeting) return m.greeting;
-  const key = `${s.seed}:${m.id}:greeting`, has = (ts: string[]): boolean => m.traits.some(x => x.kind === 'personality' && ts.includes(x.name));
-  if (held(m)) return hashPick(key, has(DEFIANT_T) ? DEFIANT : has(PLEADING_T) ? PLEADING : SULLEN);
-  return hashPick(key, GREET[tellingOf(m)]);
+  const key = `${s.seed}:${m.id}:greeting`, first = m.name.split(' ')[0] ?? m.name, t = tellingOf(m);
+  const skill: SkillName = m.battle[0]?.skill ?? bestSkill(m);
+  const open = hashPick(`${key}:open`, OPENER[t === 'plain' ? 'dry' : VOICE[t] ?? 'dry']);
+  return `${open.replace('{n}', first)} ${hashPick(`${key}:hook`, HOOK[skill])}`;
 }
 /** D-0598: the card's line to the leader: the first speech example (the recruit call's), else a stock line by its most telling
- *  trait (a thrall's or captive's own), hashed from the seed and unit. An older merc shows its old first remark. */
+ *  trait, hashed from the seed and unit. '' for a captive (D-0613). An older merc shows its old first remark. */
 export function mercCardLine(s: Pick<GameState, 'seed'>, m: Merc): string {
-  const own = voiceExamples(m)[0];
-  if (own) return own;
-  const key = `${s.seed}:${m.id}:card`;
-  return hashPick(key, held(m) ? CAPTIVE_CARD : CARD[tellingOf(m)]);
+  if (held(m)) return '';
+  return voiceExamples(m)[0] ?? hashPick(`${s.seed}:${m.id}:card`, CARD[tellingOf(m)]);
 }
 
-export function speakNode(s: GameState, run: Run, index: number, moment: 'before' | 'win' | 'pass' | 'fail', ev: GameEvent[], actor = ''): void {
-  ensureDialogue(s, run);
+/** Say a node's bubbles in order; a dead speaker is replaced by a living squadmate, never a corpse; a merc speaks once a moment. */
+function say(s: GameState, run: Run, index: number, moment: 'before' | 'after', lines: SpeechLine[], ev: GameEvent[], actor = ''): void {
   const alive = run.squad.filter(id => !run.deaths.includes(id) && findMerc(s, id));
   if (!alive.length) return;
-  const current = run.dialogue?.[index];
-  if (!current) return;
-  let lines = current[moment] ?? [];
-  if (moment === 'win' && run.result) lines = [{ speaker: alive[0]!, text: run.result === 'wipe' ? 'Ouch!' : 'Get back!' }];
-  const limit = moment === 'before' || alive.length === 1 ? 1 : P.ai.dialogueReplies;
-  const used = new Set<string>();
+  const limit = moment === 'before' || alive.length === 1 ? 1 : P.ai.dialogueReplies, used = new Set<string>();
   for (const line of lines.slice(0, limit)) {
     const wanted = line.speaker === 'actor' ? actor : line.speaker;
-    // A dead speaker is replaced by a living companion, never a corpse. Text contains no fixed merc names.
     const unit = alive.includes(wanted) ? wanted : alive.find(id => !used.has(id)) ?? alive[0]!;
     if (used.has(unit)) continue;
     used.add(unit);
     const text = `${findMerc(s, unit)!.name}: “${line.text}”`;
     run.log.push(text);
-    ev.push({ t: 'speech', unit, line: line.text, index, moment: moment === 'before' ? 'before' : 'after', text });
+    ev.push({ t: 'speech', unit, line: line.text, index, moment, text });
   }
+}
+
+/** A speaking node's before line (D-0358): the plan-time call's, else the stock one. */
+export function speakNode(s: GameState, run: Run, index: number, moment: 'before', ev: GameEvent[], actor = ''): void {
+  ensureDialogue(s, run);
+  const d = run.dialogue?.[index];
+  if (d) say(s, run, index, moment, d.before, ev, actor);
+}
+
+/** D-0599: the lines after a node: the departure call's when the node played as foreseen and they landed, else the stock lines for
+ *  the facts as they played (a Retreat cut the fight: the stock "get back"). */
+export function speakAfter(s: GameState, run: Run, index: number, ev: GameEvent[]): void {
+  const f = run.facts?.find(x => x.index === index);
+  if (!f || !speaksAfter(s, run, f)) return;
+  const ai = same(f, run.foreseen?.nodes.find(x => x.index === index)) ? run.dialogue?.[index]?.after : undefined;
+  say(s, run, index, 'after', ai?.length ? ai : stockAfter(s, run, f), ev);
 }

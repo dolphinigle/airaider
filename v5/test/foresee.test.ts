@@ -1,0 +1,122 @@
+// D-0599: quest dialogue reacts to what happened. The run is foreseen at departure on a copy (the real state untouched), the
+// departure call is given the facts, the stage and the Reward screen say the lines for what really happened, stock lines without the AI.
+import { describe, expect, it } from 'vitest';
+import { aiRequests, newGame, rewardComment, step, type GameEvent, type GameState, type NodeFacts, type RunReq } from '../src/engine';
+import { advanceRun, retreatRun } from '../src/engine/quest';
+import { foresee } from '../src/engine/quest/foresee';
+import { callName, stockAfter } from '../src/engine/quest/dialogue';
+import { applyAiText } from '../src/engine/text';
+import { promptFor } from '../src/ai';
+import { clone } from '../src/engine/util';
+import { renderScreen, textChoices } from '../src/cli/screen';
+
+/** a game at its first departure: board quest `qi` (made for a squad of `size`, `up` levels harder), the squad filled, End week */
+function depart(seed: number, qi = 0, size: 1 | 2 | 3 = 3, up = 0): GameState {
+  let s = newGame({ seed });
+  const q = s.quest.board[qi]!;
+  q.size = size; q.level += up;
+  for (const cmd of [{ t: 'selectQuest', quest: q.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }] as const) s = step(s, cmd).state;
+  if (!s.quest.run) throw new Error(`seed ${seed}: no run`);
+  return s;
+}
+const playAll = (s: GameState): GameEvent[] => { const ev: GameEvent[] = []; while (s.quest.run && !s.quest.run.result) advanceRun(s, ev); return ev; };
+const reqs = (s: GameState) => ({ before: aiRequests(s).find(r => r.kind === 'run' && !r.after) as RunReq, after: aiRequests(s).find(r => r.kind === 'run' && r.after) as RunReq });
+
+describe('D-0599 the run foreseen at departure', () => {
+  it('leaves the state byte-identical, and the real run then plays node by node as foreseen (several seeds and quests)', () => {
+    let downs = 0;
+    for (let seed = 1; seed <= 8; seed++) for (const [qi, size, up] of [[0, 1, 0], [1, 2, 2], [2, 3, 4]] as const) {
+      const s = depart(seed, qi, size, up), json = JSON.stringify(s);
+      const again = foresee(s);
+      expect(JSON.stringify(s)).toBe(json);                      // nothing moved, the rng included
+      expect(again).toEqual(s.quest.run!.foreseen);               // and foreseeing is the same twice
+      playAll(s);
+      const run = s.quest.run!, f = run.foreseen!;
+      expect(run.facts).toEqual(f.nodes);
+      expect([run.result, run.at]).toEqual([f.result, f.at]);
+      downs += f.nodes.flatMap(n => n.down ?? []).length;
+    }
+    expect(downs).toBeGreaterThan(0); // the sample saw a merc go down
+  });
+});
+
+describe('D-0599 stock lines keyed by the facts (AI off)', () => {
+  const s = depart(3), run = s.quest.run!, [a, b, c] = run.squad as [string, string, string];
+  const first = (id: string): string => s.roster.mercs.find(m => m.id === id)!.name.split(' ')[0]!;
+  const fight = (x: Partial<NodeFacts>): NodeFacts => ({ index: 0, kind: 'fight', outcome: 'win', down: [], ...x });
+
+  it('a merc who went down: a squadmate speaks to them by name, then they answer; the same on a replay', () => {
+    const f = fight({ down: [{ unit: b, injury: 'Broken Arm', dead: false }], top: { unit: a, share: 0.4 } });
+    const lines = stockAfter(s, run, f);
+    expect(lines).toHaveLength(2);
+    expect(lines[0]!.speaker).not.toBe(b);
+    expect(lines[0]!.text).toContain(first(b));
+    expect(lines[1]!.speaker).toBe(b);
+    expect(stockAfter(clone(s), clone(run), f)).toEqual(lines);
+  });
+
+  it('the top damage dealer is named by a squadmate; a solo merc who went down says the hurt line itself', () => {
+    const lines = stockAfter(s, run, fight({ top: { unit: c, share: 0.7 } }));
+    expect(lines[0]!.speaker).not.toBe(c);
+    expect(lines[0]!.text).toContain(first(c));
+    const solo = { ...clone(run), squad: [a] };
+    const one = stockAfter(s, solo, fight({ down: [{ unit: a, injury: 'Cracked Rib', dead: false }] }));
+    expect(one).toHaveLength(1);
+    expect(one[0]!.speaker).toBe(a);
+  });
+
+  it('a check: the one who tried speaks, by pass or fail', () => {
+    for (const passed of [true, false]) {
+      const l = stockAfter(s, run, { index: 1, kind: 'check', skill: 'Lore', actor: c, passed, ends: false });
+      expect(l.map(x => x.speaker)).toEqual([c]);
+    }
+  });
+});
+
+describe('D-0599 the two run calls', () => {
+  /** a three-merc departure whose foreseen run has a merc going down */
+  const find = (): GameState => {
+    for (let seed = 1; seed <= 30; seed++) for (const up of [3, 5, 7]) {
+      const s = depart(seed, 0, 3, up);
+      if (s.quest.run!.squad.length === 3 && s.quest.run!.foreseen!.nodes.some(n => n.down?.length && n.down.some(d => !d.dead))) return s;
+    }
+    throw new Error('no three-merc run with a merc down');
+  };
+
+  it('the before call holds no outcome; the departure call holds the foreseen facts and asks only for the real branch', () => {
+    const s = find(), { before, after } = reqs(s), run = s.quest.run!;
+    const pb = promptFor(before), pa = promptFor(after);
+    expect(`${pb.system}\n${pb.user}`).not.toMatch(/went down|won;|killing blow|End:|dealt the most/);
+    expect(JSON.stringify(pb.schema)).not.toMatch(/"(win|pass|fail|after|end|retreat|reward)"/);
+    const downed = run.foreseen!.nodes.flatMap(n => n.down ?? []).find(d => !d.dead)!;
+    const name = callName(s, run.squad, downed.unit);
+    expect(pa.user).toContain(`${name} went down (injury: ${downed.injury.toLowerCase()})`);
+    expect(pa.user).toMatch(/^End: /m);
+    expect(JSON.stringify(pa.schema)).not.toMatch(/"(before|win|pass|fail)"/);
+    for (const i of after.speaking) expect(pa.user).toContain(`n${i + 1} (`);
+  });
+
+  it('a reply lands its after-lines on the right nodes and its end lines on the Reward screen', () => {
+    const s = find(), { after } = reqs(s), run = s.quest.run!, [a] = after.party.map(m => m.id);
+    const out: Record<string, unknown> = { reward: Object.fromEntries(after.party.map(m => [m.id, { end: `Home at last, ${m.name.split(' ')[0]}.`, retreat: 'We ran.' }])) };
+    for (const i of after.speaking) out[`n${i + 1}`] = { after: [{ speaker: a, text: `Node ${'x'.repeat(i + 1)} done.` }] };
+    applyAiText(s, { t: 'aiText', id: after.id, out }, []);
+    const ev = playAll(s), said = ev.filter(e => e.t === 'speech' && e.moment === 'after');
+    for (const i of after.speaking) expect(said.some(e => e.t === 'speech' && e.index === i && e.line === `Node ${'x'.repeat(i + 1)} done.`)).toBe(true);
+    for (const id of run.squad.filter(x => !run.deaths.includes(x))) expect(rewardComment(s, run, id)).toMatch(/^Home at last, /);
+    s.phase = 'run'; s.screen = { name: 'run' };
+    expect(run.log.some(l => l.endsWith(`“Node ${'x'.repeat(after.speaking[0]! + 1)} done.”`))).toBe(true); // the text UI's log, in quotes
+  });
+
+  it('a retreat before the end shows each merc\'s retreat line, and nodes not reached say nothing', () => {
+    const s = find(), { after } = reqs(s), run = s.quest.run!;
+    const out: Record<string, unknown> = { reward: Object.fromEntries(after.party.map(m => [m.id, { end: 'We did it.', retreat: 'Not today, friends.' }])) };
+    applyAiText(s, { t: 'aiText', id: after.id, out }, []);
+    const ev: GameEvent[] = [];
+    retreatRun(s, ev);
+    expect(run.result).toBe('retreat');
+    for (const id of run.squad) expect(rewardComment(s, run, id)).toBe('Not today, friends.');
+    expect(ev.some(e => e.t === 'speech')).toBe(false);
+    expect(renderScreen({ ...s, phase: 'reward', screen: { name: 'reward' } }, textChoices({ ...s, phase: 'reward', screen: { name: 'reward' } }))).toContain('“Not today, friends.”');
+  });
+});

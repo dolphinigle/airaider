@@ -4,12 +4,13 @@
 import { P } from '../params';
 import { chance } from '../rng';
 import { isBattleSkill, type SkillName } from '../data';
-import type { Drop, GameEvent, GameState, Merc, Quest, Run } from '../types';
+import type { Drop, FightResult, GameEvent, GameState, Merc, NodeFacts, Quest, Run } from '../types';
 import { clamp, clone, findMerc, tally } from '../util';
 import { fightMerc, makeFoes, runFight, startHp } from '../fight';
 import { attrFrom10, effLevel, hasTrait, injure, maxHp, pushFind, rareTicket, ticketShown } from '../roster';
-import { aiLine, runRequest } from '../text';
-import { ensureDialogue, speakNode } from './dialogue';
+import { runAfterRequest, runRequest } from '../text';
+import { ensureDialogue, speakAfter, speakNode } from './dialogue';
+import { foresee } from './foresee';
 
 /** The squad's living mercs, in order (a dead merc has left the roster, D-0305). */
 export const living = (s: GameState, run: Run): Merc[] => run.squad.filter(id => !run.deaths.includes(id)).map(id => findMerc(s, id)).filter((m): m is Merc => !!m);
@@ -49,7 +50,9 @@ export function startRun(s: GameState, ev: GameEvent[]): void {
   const text = `The squad sets out: ${quest.title}.`;
   s.quest.run.log.push(text);
   ev.push({ t: 'depart', quest: quest.id, text });
-  runRequest(s, s.quest.run); // ui-ai.md: the run call at departure
+  runRequest(s, s.quest.run); // ui-ai.md: the run call at departure (its before lines; precomputed at plan time)
+  s.quest.run.foreseen = foresee(s); // D-0599: the whole run played on a copy; the real state is untouched
+  runAfterRequest(s, s.quest.run);   // D-0599: the lines after each node and the way home, from the foreseen facts
 }
 
 /** Passing a node banks its drop (D-0305). */
@@ -88,11 +91,10 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[], retreat
   if (node.kind !== 'fight') return;
   const alive = living(s, run);
   if (!alive.length) { run.result = 'wipe'; return; }
-  const res = runFight({
-    level: q.level, star: q.star, mods: q.mods, weak: q.weak, resist: q.resist, immune: q.immune,
-    mercs: alive.map(m => fightMerc(s, m, run.hp[m.id] ?? 1)), foes: makeFoes(q, idx, s.rng), retreatAt,
-  }, s.rng);
+  const mercs = alive.map(m => fightMerc(s, m, run.hp[m.id] ?? 1)), foes = makeFoes(q, idx, s.rng);
+  const res = runFight({ level: q.level, star: q.star, mods: q.mods, weak: q.weak, resist: q.resist, immune: q.immune, mercs, foes, retreatAt }, s.rng);
   ev.push(...res.events);
+  const facts = fightFacts(idx, res, Object.fromEntries(mercs.map(m => [m.id, m.maxHp])), foes.find(f => f.boss)?.id);
   for (const m of res.mercs) {
     run.hp[m.id] = m.downed ? 1 : m.hp; // D-0305: back at 1 HP in the next fight
     if (!m.downed) continue;
@@ -100,7 +102,9 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[], retreat
     const inj = ev.slice(from).find(e => e.t === 'injury');
     if (inj && inj.t === 'injury') { (run.injuries[m.id] ??= []).push(inj.injury); run.log.push(`${name} goes down: ${inj.injury}.`); }
     if (died) { run.deaths.push(m.id); run.log.push(`${name} dies of the 4th injury.`); }
+    facts.down!.push({ unit: m.id, injury: inj?.t === 'injury' ? inj.injury : '', dead: died });
   }
+  (run.facts ??= []).push(facts);
   // D-0561 item 11: a fight trains the skill each merc fought with: its class skill, or a no-skill merc's best skill at the
   // fight's rate (marked "fight:" so a check of it keeps its own rate); each merc who fought it
   for (const m of alive) run.skillUse[m.id] = [...(run.skillUse[m.id] ?? []), ...(res.skillUse[m.id] ?? []).map(k => (isBattleSkill(k) ? k : `fight:${k}`))];
@@ -128,6 +132,30 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[], retreat
   }
 }
 
+/**
+ * D-0599: a fight's facts from its result (flavor only): HP shares at the fight's end, before the patch-up; `down` is filled by
+ * playFight with each downed merc's injury. A merc's damage share is of the squad's whole damage.
+ */
+function fightFacts(index: number, res: FightResult, maxHp: Record<string, number>, boss: string | undefined): NodeFacts {
+  const a = P.ai, f: NodeFacts = { index, kind: 'fight', outcome: res.outcome, down: [] };
+  const share = (m: FightResult['mercs'][number]): number => (m.downed ? 0 : m.hp / Math.max(1, maxHp[m.id] ?? 1));
+  const dealt = res.mercs.reduce((x, m) => x + m.dealt, 0), most = (k: 'dealt' | 'taken') => [...res.mercs].sort((x, y) => y[k] - x[k])[0];
+  if (res.mercs.length > 1 && dealt > 0) {
+    const top = most('dealt')!, tank = most('taken')!;
+    f.top = { unit: top.id, share: Math.round((top.dealt / dealt) * 100) / 100 };
+    if (tank.taken > 0 && tank.id !== top.id) f.tank = tank.id;
+  }
+  const up = res.mercs.filter(m => !m.downed), low = [...up].sort((x, y) => share(x) - share(y))[0];
+  if (low && share(low) < a.closeCall) f.close = { unit: low.id, share: Math.round(share(low) * 100) / 100 };
+  if (res.won && up.length === res.mercs.length && up.every(m => share(m) >= a.flawless)) f.flawless = true;
+  if (res.events.some(e => e.t === 'clock')) f.slow = true;
+  if (res.won && boss) {
+    const blow = res.events.find(e => e.t === 'act' && e.side === 'merc' && e.hits.some(h => h.to === boss && h.down));
+    if (blow?.t === 'act') f.killer = blow.unit;
+  }
+  return f;
+}
+
 /** A check node (D-0305, D-0308): the best merc in its skill tries; the outcome is immediate only (grow, shrink or fail). */
 function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   const node = run.quest.nodes[idx]!;
@@ -143,11 +171,11 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   else { run.result = 'failed'; what = 'the quest fails'; }
   // the Reward screen's checks summary, from the values above (no rule reads it, no rng draw)
   (run.checks ??= []).push({ node: idx, skill: node.skill, unit: m.id, chance: p, pass: passed, ends: run.result === 'failed' });
+  (run.facts ??= []).push({ index: idx, kind: 'check', skill: node.skill, actor: m.id, passed, ends: run.result === 'failed' }); // D-0599
   const text = `${m.name} ${passed ? 'passes' : 'fails'} the ${node.skill} check (${Math.round(p * 100)}%): ${what}.`;
-  aiLine(run, ev, passed ? 'pass' : 'fail', idx, m.name); // D-0309: the AI's line for what the merc did, before the engine's numbers
   run.log.push(text);
   ev.push({ t: 'check', skill: node.skill, unit: m.id, chance: p, passed, text });
-  speakNode(s, run, idx, passed ? 'pass' : 'fail', ev, m.id);
+  speakAfter(s, run, idx, ev);
   if (!run.result) bankDrop(run, node.drop, ev);
 }
 
@@ -161,10 +189,9 @@ export function advanceRun(s: GameState, ev: GameEvent[], retreatAt?: number): v
   const node = run.quest.nodes[run.at]!, idx = run.at;
   ev.push({ t: 'node', index: idx, kind: node.kind, text: `Node ${idx + 1}/${run.quest.nodes.length}: ${node.kind === 'check' ? `${node.skill} check` : node.boss ? `boss fight (${run.quest.bossName})` : `fight (${node.foes} foes)`}.` });
   ensureDialogue(s, run);
-  aiLine(run, ev, 'line', idx);
   const actor = node.kind === 'check' ? checker(living(s, run), node.skill)?.id ?? '' : '';
   speakNode(s, run, idx, 'before', ev, actor);
-  if (node.kind === 'fight') { playFight(s, run, idx, ev, retreatAt); speakNode(s, run, idx, 'win', ev); }
+  if (node.kind === 'fight') { playFight(s, run, idx, ev, retreatAt); speakAfter(s, run, idx, ev); }
   else playCheck(s, run, idx, ev);
   run.at++;
   if (!run.result && run.at >= run.quest.nodes.length) run.result = 'win';
@@ -175,7 +202,6 @@ export function advanceRun(s: GameState, ev: GameEvent[], retreatAt?: number): v
 }
 
 function endLine(run: Run, ev: GameEvent[]): void {
-  aiLine(run, ev, run.result === 'win' ? 'win' : run.result === 'wipe' ? 'wipe' : 'retreat');
   const text = `Quest over: ${run.result}, ${run.banked.gold} gold banked, ${Object.keys(run.banked.goods).length + run.banked.tickets.length} drops.`;
   run.log.push(text);
   ev.push({ t: 'questEnd', result: run.result!, gold: run.banked.gold, text });

@@ -80,11 +80,11 @@ Bubbles above the mercs during a quest. The game shows one bubble before an enco
 | Check failed | Osric | My apologies. I slipped. | That didn't work. |
 | | Marta | No harm done. Up you get. | We can move on. |
 
-Check lines answer each other without names: the lines are written before the game knows which merc makes the attempt.
+Check lines answer each other without names: the lines are written before the game knows which merc makes the attempt. (D-0599: the lines after a node are now written from the foreseen facts, so they know who tried and may name them; docs/design/ui-ai.md "Reacting to what happened".)
 
 ## Reward comments
 
-One comment per merc on the Reward screen; they may answer each other.
+One comment per merc on the Reward screen; they may answer each other. (D-0599: the end line is written for how the quest really ended, a retreat line kept for an early pull-out; the stock lines are keyed win, costly win, fail, retreat.)
 
 | Result | Speaker | Line | Stock |
 |---|---|---|---|

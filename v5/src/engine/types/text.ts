@@ -32,9 +32,11 @@ export interface RunReq extends ReqBase {
   title: string; hook: string; family: string; place: string; atoms: string[];
   foes: string[]; boss: string;
   nodes: ({ kind: 'fight'; boss: boolean } | { kind: 'check'; skill: string; endsQuest?: boolean })[];
-  party?: { id: string; name: string; persona: string; speech: string; speechExamples?: string[]; speechExample?: string; traits: string[] }[]; // absent on old queued requests
-  speaking?: number[]; // engine-selected node indices, without gameplay RNG
-
+  party: { id: string; name: string; persona: string; speech: string; speechExamples?: string[]; speechExample?: string; traits: string[] }[];
+  speaking: number[];  // node indices that speak (engine-selected, no gameplay rng): `before` lines; with `after`, the after-lines' nodes
+  // D-0599: the departure call, from the run as foreseen: a fact line per speaking node (in `speaking` order), the end in words, and
+  // the mercs alive at the end (each gets an end line; every merc a retreat line). Absent: the plan-time call (before lines only).
+  after?: { facts: string[]; end: string; alive: string[] };
 }
 
 /** A met recruit or captive (a captive ticket's Stranger, D-0428; `thrall` false for both now), or a starter (fixed: the engine's skill picks stand) (D-0298, D-0304, D-0309). */

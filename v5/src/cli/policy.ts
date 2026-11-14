@@ -668,7 +668,7 @@ function prestigeAct(s: GameState): Act | null {
     const e = [...es].reverse().find(x => !x.disabled && !essential(s, x));
     return e ? listed(s, { screen: 'research' }, { t: 'disable', entry: e.id }) : null;
   }
-  // E-0216: the goal is the next Prestige building's research and only Prestige stops it: Disable the newest entries that are no
+  // E-0217: the goal is the next Prestige building's research and only Prestige stops it: Disable the newest entries that are no
   // need's and not essential until its cost is free, as a player would (the building earns it back many times over; they come back
   // through `enable` once held allows). Main's seed 1 sat at 1 free of the Garden's 5 from week 10 to 56, its mercs Morale-walled
   // (the Morale upgrades cost Prestige) and the Library's Prestige flat, with 6,000 gold banked

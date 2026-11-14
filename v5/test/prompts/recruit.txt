@@ -12,15 +12,14 @@ background: their exact former trade in one or two words, a specific kind of mer
 name: a given name that fits them, starting with Li.
 persona: two short sentences, under twenty-five words, the first starting "Wants", the second "Thinks": who they are inside, not their habits. Kind traits give a kind inner life, harsh traits a harsh one that stays harsh, mixed traits a tug between them.
 speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
-greeting: their first words, on meeting, to the leader of the mercenary company, in their tone and traits, maybe nodding to how they were met; one or two short sentences, under twenty words, no numbers.
-speechExamples: two lines in their tone, three to eight words each, no numbers: first to that leader looking in on them later, as "Hey cutie, checking up on me?" or "Boss! Got work for me?" or "Back again? I'm fine."; second a plain everyday remark, as "Oh, lovely, soup again!"
+greeting: their first words to the leader of the mercenary company, like a character's first line in a gacha game: their first name, then what they are good at, as an offer: a way of fighting they have, else a skill they have (given or picked above), in plain words; one or two short sentences, eight to sixteen words, no numbers. Their traits colour how they say it.
+speechExamples: two lines in their tone, three to eight words each, no numbers: first to that leader looking in on them later, as a Lazy one might say "Shh. I was napping."; second a plain everyday remark, as "Oh, lovely, soup again!"
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
 Bio and speech fit in a hundred forty characters. Examples from other characters:
 Persona (Kind, Diligent): Loves a full table and a job done right.
 Persona (Cruel, Greedy): Sure that the strong are owed whatever they can take. Once sold a partner for a horse and never looked back.
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
-Greeting (Proud, Kind): It's not like I want to join you or anything! But you saved me, so...
-Greeting (Gregarious, Greedy): You're the one paying? Then I'm all yours, boss.
+Greeting (Cynical, Calm; good at Nature): Name's Erik. Hear ya looking for someone good with plants?
 
 === schema
 {

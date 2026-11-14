@@ -1,5 +1,5 @@
 ---
-id: E-0216
+id: E-0217
 title: Quest budget by difficulty and the blanket Prestige removed: balance round
 date: 2026-11-14
 status: done              # planned | running | done | abandoned
@@ -48,7 +48,7 @@ Rounds (`games.ts` seeds 1-4 x 60; won % of taken; fight s mean; board = the sho
 
 The runs at 2.4 to 2.6 on hard sit inside one another's noise (hard won 87 to 93%, the hard board 42 to 61% in weeks 41-60, and 2.5 read harder than 2.6): a 4 x 60 games.ts run does not separate steps of 0.1. Easy fights are not trivial: easy normal fights 10.5 to 13.2 s (no Spirit 9.9 to 11.9 s), well over the 4 s floor. No fight row reached the clock in more than 4% (no Spirit: 0 to 4%, hard boss fights the 4%).
 
-The run was stopped at about 17:10 by a full root volume (another session's scratch), then resumed. The coordinator's rulings on resuming: lengths stand (the designer: "yes two fights or three max is fine"); hard 2.5 and stop fitting it on `games.ts`; bossShare 1.2 on HP and damage stands; easy 2.7 and medium 2.4 stand unless the bench shows a line clearly off; deaths at 0 is an accepted miss if the bench confirms it. Main was merged in (the key events: two free recruits the week after the Inn first stands; UI and dialogue work) and this record renumbered E-0215 → E-0216 (main's E-0215 is the greeting samples).
+The run was stopped at about 17:10 by a full root volume (another session's scratch), then resumed. The coordinator's rulings on resuming: lengths stand (the designer: "yes two fights or three max is fine"); hard 2.5 and stop fitting it on `games.ts`; bossShare 1.2 on HP and damage stands; easy 2.7 and medium 2.4 stand unless the bench shows a line clearly off; deaths at 0 is an accepted miss if the bench confirms it. Main was merged in (the key events: two free recruits the week after the Inn first stands; UI and dialogue work) and this record renumbered E-0215 → E-0217 (main's E-0215 is the greeting samples).
 
 With the boss share on HP and damage, 1.4 made the boss fight the quest (medium and hard boss fights won 75 to 90%) and the auto-player took the easy card 54 to 68% of weeks. At 1.2 the boss fight's strength (HP × damage, 1.44 a normal fight's) is near main's (1.4: HP 1.4, damage 1).
 
