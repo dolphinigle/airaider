@@ -125,7 +125,7 @@ describe('the week\'s notes (D-0600, D-0607)', () => {
   it('a week with a ticket found and a rich quest picks those over routine work, spoken by the squad', () => {
     const { s, squad } = questWeek(300, 100), notes = weekNotes(s, s.report!, squad, []);
     expect(notes.slice(0, 2).map(n => n.kind)).toEqual(['ticket', 'rich']);
-    expect(notes[0]!.why).toBe('found a rare recruit ticket');
+    expect(notes[0]!.why).toBe('found a rare potential recruit'); // E-0218 G
     for (const n of notes.slice(0, 2)) expect(squad).toContain(n.unit);
     expect(notes.some(n => n.kind === 'work')).toBe(false);
     expect(weekNotes(s, s.report!, squad, [])).toEqual(notes); // the same on a replay

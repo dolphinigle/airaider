@@ -3,8 +3,8 @@ You write text for a fantasy mercenary game. Plain, concrete words. The game sho
 
 === user
 The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about what their line says, in the tone in brackets. They speak in order, so a later one may answer an earlier one.
-Lines from another company, for the level only:
-Hale (blunt): "We earned this one." Moss (cheerful): "Pay me first, Hale!"
+text: the spoken words only. face: the one that fits the line.
+Lines from another company, for the level only: We earned this one. / Pay me first, Hale!
 
 n1: Ines Ashford (plain), who wanted to level up but Morale is too low.
 n2: Yara Stone (plain), who is new to the company this week.
@@ -21,13 +21,70 @@ n3: Sela Thorne (plain), who went without food.
  ],
  "properties": {
   "n1": {
-   "type": "string"
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "text",
+    "face"
+   ],
+   "properties": {
+    "text": {
+     "type": "string"
+    },
+    "face": {
+     "type": "string",
+     "enum": [
+      "neutral",
+      "happy",
+      "serious",
+      "shocked"
+     ]
+    }
+   }
   },
   "n2": {
-   "type": "string"
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "text",
+    "face"
+   ],
+   "properties": {
+    "text": {
+     "type": "string"
+    },
+    "face": {
+     "type": "string",
+     "enum": [
+      "neutral",
+      "happy",
+      "serious",
+      "shocked"
+     ]
+    }
+   }
   },
   "n3": {
-   "type": "string"
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "text",
+    "face"
+   ],
+   "properties": {
+    "text": {
+     "type": "string"
+    },
+    "face": {
+     "type": "string",
+     "enum": [
+      "neutral",
+      "happy",
+      "serious",
+      "shocked"
+     ]
+    }
+   }
   }
  }
 }

@@ -43,7 +43,7 @@ function effectChip(s: GameState, w: WorkLine): { key: string; icon: ReactNode; 
   // a gatherer or workshop whose work made no goods says so, as the text report's effectOf does
   const cat = BUILDINGS[w.building]?.category;
   if (cat === 'Gatherers' || cat === 'Workshops') return { key: 'nothing', icon: '⚠', text: 'made nothing', tone: 'warn', tip: [w.building, 'no ticked good it can make now: see its card'] };
-  const said = ({ Inn: 'recruits: Strangers at the Inn next week', Market: 'opens the full stall and its premium tickets', 'Training Pit': 'trains the Trainees and the captives\' lessons', 'Contracts Office': 'raises what next week\'s offers pay' } as Record<string, string>)[w.building];
+  const said = ({ Inn: 'recruits: Strangers at the Inn next week', Market: 'opens the full stall and its premium Unknowns', 'Training Pit': 'trains the Trainees and the captives\' lessons', 'Contracts Office': 'raises what next week\'s offers pay' } as Record<string, string>)[w.building];
   return said ? { key: 'said', icon: '✓', tip: [w.building, said] } : null;
 }
 
@@ -210,7 +210,7 @@ function Talk({ s }: { s: GameState }) {
       const held = t.about === 'held', note = held && m ? levelNote(s, m) : null, why = note?.state === 'held' ? note.line : t.why;
       return (
         <div key={t.unit} className={`wr-say${held ? ' warn' : ''}`} data-testid="report-say" data-unit={t.unit} data-warn={held || undefined}>
-          <Face m={m} name={n} big mood={TALK_MOOD[t.about ?? ''] ?? 'neutral'} />
+          <Face m={m} name={n} big mood={(t.face as Mood | undefined) ?? TALK_MOOD[t.about ?? ''] ?? 'neutral'} />
           <div className="wr-sayb">
             <span className="wr-sayh"><b className="wr-sayn">{n}</b>{why && <span className="wr-why" data-testid="report-why">{held && <span aria-hidden="true">🔒 </span>}{why}</span>}</span>
             <p>{t.line}</p>

@@ -125,7 +125,7 @@ const REPORT_LINES: Record<NoteKind, readonly string[]> = {
   held: ["I just don't feel like it.", "My heart's not in it.", 'Give me a reason to try harder.', 'I know I can do better.', 'Cheer me up first.'],
   hurt: ['My ribs are killing me.', 'Stitch me up, please.', "That'll leave a scar.", 'Not my best week.', 'Someone get me a bandage.'],
   rung: ['People in town know us now.', 'The company is moving up.', 'Folk tip their hats at us.', "We're somebody now.", 'Word of us is spreading.'],
-  ticket: ['Look what we brought back!', 'Found something worth keeping.', 'Open it, boss!', 'Not a bad haul.', 'Lucky find, that one.'],
+  ticket: ['Look what we brought back!', 'Found something worth keeping.', 'Come see what we found!', 'Not a bad haul.', 'Lucky find, that one.'],
   rich: ["Now that's a payday.", 'Heavy purse this week.', "Good haul. I'm buying.", 'We should do that again.', 'The coin was good this time.'],
   skill: ['Getting good at this.', "I'm getting faster at this.", "I'm finally getting it.", 'Did you see that?', 'I did better this week.'], // D-0543
   win: ['We earned this one.', 'Good work, all of you.', 'That went well.', 'I could use a drink.', 'Easy money.', 'Home, then.'],
@@ -150,14 +150,14 @@ export function reportComment(seed: number, week: number, unit: string, kind: No
 }
 
 /** D-0590: a report line's speaker, its line, why it was said in a few words and what it speaks of (the face's mood; D-0607: 'held' is the warning). */
-export interface ReportTalk { unit: string; line: string; why: string; about?: NoteKind }
+export interface ReportTalk { unit: string; line: string; why: string; about?: NoteKind; face?: string } // face: D-0627, the AI's pick with its line
 /**
  * D-0590 (designer: "only one section of dialogues ... a small text on the right indicating why they said that, if any"), D-0600: the
  * report's one dialogue list, the week's notes (week/notes.ts) in order: each speaker's AI line when it has landed (D-0320), else its
  * stock line, with the same reason either way. Flavor only (D-0467).
  */
 export function reportTalk(r: WeekReport): ReportTalk[] {
-  return (r.notes ?? []).map(n => ({ unit: n.unit, line: r.bubbles.find(b => b.unit === n.unit)?.line ?? n.line, why: n.why, about: n.kind }));
+  return (r.notes ?? []).map(n => { const b = r.bubbles.find(x => x.unit === n.unit); return { unit: n.unit, line: b?.line ?? n.line, why: n.why, about: n.kind, ...(b?.face ? { face: b.face } : {}) }; });
 }
 
 /** A spoken line within `words` and `chars`; wrapping quotes are stripped as line() does. Reject bad fields, never rewrite the model. */

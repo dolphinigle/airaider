@@ -298,6 +298,17 @@ const obj = (x: unknown): Record<string, unknown> => (x && typeof x === 'object'
 
 export interface Checked { ok: Record<string, unknown>; bad: string[] }
 
+/** E-0218 F: a spoken line as the model may write it, its label gone: a leading `Name (tone):` (any label with brackets), or `Name:` for a
+ *  name given (the speaker's full or first name), then wrapping quotes; anything else as it came. A labelled reply is cleaned, not rejected. */
+export function unlabel(x: unknown, names: readonly string[] = []): unknown {
+  if (typeof x !== 'string') return x;
+  const firsts = names.flatMap(n => [n, n.split(' ')[0]!]).filter(Boolean).map(n => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  let t = x.trim().replace(/^[^:()"“]{1,40}\([^)]*\)\s*:\s*/u, '');
+  if (firsts.length) t = t.replace(new RegExp(`^(?:${firsts.join('|')})\\s*:\\s*`, 'iu'), '');
+  return t.replace(/^["'“”]+|["'“”]+$/g, '').trim();
+}
+const FACE_NAMES: readonly string[] = ['neutral', 'happy', 'serious', 'shocked']; // D-0627: prompts/report.ts FACES
+
 /** Check every field of `out` against its request alone; `ok` holds the clean values, `bad` the fields that keep their fallback. */
 export function checkReply(req: AiRequest, out: Record<string, unknown>): Checked {
   const ok: Record<string, unknown> = {}, bad: string[] = [];
@@ -322,14 +333,14 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
     case 'run': {
       // D-0358, D-0599: the before call: one bubble a speaking node ('actor' the check's performer); the departure call: one or two
       // bubbles after each node (one for a solo merc), an end line for each merc alive at the end and a retreat line for each
-      const ids = req.party.map(m => m.id), after = req.after;
+      const ids = req.party.map(m => m.id), after = req.after, names = req.party.map(m => m.name);
       for (const idx of req.speaking) {
         const n = req.nodes[idx], k = `n${idx + 1}`, phase = after ? 'after' : 'before';
         if (!n) continue;
         const max = !after || req.party.length === 1 ? 1 : P.ai.dialogueReplies, allowed = !after && n.kind === 'check' ? [...ids, 'actor'] : ids;
         const xs = Array.isArray(obj(out[k])[phase]) ? obj(out[k])[phase] as unknown[] : [];
         const valid = xs.slice(0, max).flatMap((x, j) => {
-          const b = obj(x), text = shortUtterance(b.text), speaker = pickOne(b.speaker, allowed);
+          const b = obj(x), text = shortUtterance(unlabel(b.text, names)), speaker = pickOne(b.speaker, allowed);
           if (!text || !speaker) { bad.push(`${k}.${phase}.${j}`); return []; }
           return [{ speaker, text }];
         });
@@ -337,7 +348,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       }
       if (after) {
         const reward = obj(out.reward);
-        for (const m of req.party) for (const k of after.alive.includes(m.id) ? ['end', 'retreat'] : ['retreat']) f(`reward.${m.id}.${k}`, shortUtterance(obj(reward[m.id])[k]));
+        for (const m of req.party) for (const k of after.alive.includes(m.id) ? ['end', 'retreat'] : ['retreat']) f(`reward.${m.id}.${k}`, shortUtterance(unlabel(obj(reward[m.id])[k], names)));
       }
       break;
     }
@@ -354,16 +365,17 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       if ('speech' in out) f('speech', out.speech === '' ? '' : line(out.speech, 140, { min: 3 }));
       if ('speechExamples' in out) {
         // D-0548: keep each valid example (deduped); one is enough, none rejects the field
-        const xs = (Array.isArray(out.speechExamples) ? out.speechExamples.map(shortUtterance) : []).filter((x): x is string => !!x)
+        const me = typeof out.name === 'string' ? [out.name] : [];
+        const xs = (Array.isArray(out.speechExamples) ? out.speechExamples.map(x => shortUtterance(unlabel(x, me))) : []).filter((x): x is string => !!x)
           .filter((x, i, a) => a.findIndex(y => y.toLowerCase() === x.toLowerCase()) === i).slice(0, P.ai.speechExamples);
         f('speechExamples', xs.length ? xs : null);
       }
       if ('speechExample' in out) f('speechExample', out.speechExample === '' ? '' : shortUtterance(out.speechExample));
-      if ('greeting' in out) f('greeting', greetingUtterance(out.greeting)); // D-0594; D-0622: the name is dealt, not checked (D-0614)
+      if ('greeting' in out) f('greeting', greetingUtterance(unlabel(out.greeting, typeof out.name === 'string' ? [out.name] : []))); // D-0594; D-0622: the name is dealt, not checked (D-0614)
       if ('lines' in out) { // D-0625, D-0626: each kept line a short utterance; a kind with none keeps the stock lines
         const o = obj(out.lines), kept: Record<string, string[]> = {};
         for (const k of ['job', 'quest', 'gift']) {
-          const xs = (Array.isArray(o[k]) ? o[k] as unknown[] : []).map(shortUtterance).filter((x): x is string => !!x).slice(0, 2);
+          const xs = (Array.isArray(o[k]) ? o[k] as unknown[] : []).map(x => shortUtterance(unlabel(x, typeof out.name === 'string' ? [out.name] : []))).filter((x): x is string => !!x).slice(0, 2);
           if (xs.length) kept[k] = xs; else bad.push(`lines.${k}`);
         }
         if (Object.keys(kept).length) ok.lines = kept;
@@ -389,7 +401,11 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       f('name', nameOf(out.name, 36, 3)); f('line', line(out.line, 150, { min: 8 }));
       break;
     }
-    case 'report': req.speakers.forEach((_, i) => f(`n${i + 1}`, shortUtterance(out[`n${i + 1}`]))); break;
+    case 'report': req.speakers.forEach((x, i) => { // D-0627: a line and a face (a bare string still reads as a line with no face)
+      const v = out[`n${i + 1}`], o = typeof v === 'string' ? { text: v } : obj(v), text = shortUtterance(unlabel(o.text, [x.who.split(' (')[0]!]));
+      const face = pickOne(o.face, FACE_NAMES);
+      f(`n${i + 1}`, text ? { text, ...(face ? { face } : {}) } : null);
+    }); break;
     case 'theme': {
       f('title', nameOf(out.title, 28, 3));
       f('flavor', line(out.flavor, 150, { min: 8 }));
@@ -594,7 +610,10 @@ function applyTheme(s: GameState, req: Req<'theme'>, ok: Record<string, unknown>
 /** D-0320: the bubbles land on the report they were asked for; a field that failed its check is skipped (no fallback line). */
 function applyReport(s: GameState, req: Req<'report'>, ok: Record<string, unknown>): void {
   if (s.report?.week !== Number(req.ref)) return;
-  s.report.bubbles = req.speakers.flatMap((x, i) => (typeof ok[`n${i + 1}`] === 'string' ? [{ unit: x.unit, line: ok[`n${i + 1}`] as string, about: x.about }] : []));
+  s.report.bubbles = req.speakers.flatMap((x, i) => {
+    const v = ok[`n${i + 1}`] as { text: string; face?: string } | undefined;
+    return v ? [{ unit: x.unit, line: v.text, about: x.about, ...(v.face ? { face: v.face } : {}) }] : []; // D-0627
+  });
 }
 
 // ------------------------------------------------------------ housekeeping

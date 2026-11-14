@@ -109,8 +109,8 @@ describe('X2: the pull result reads the engine\'s reveal (the state is already u
     expect(sm.unit!.high[0]).toBe(at3(units.flatMap(c => c.skills.map(k => k.star))));
     expect(sm.material!.high[0]).toBe(at3(mats.flatMap(c => [...c.qualities.map(q => q.star), c.got])));
     const line = summaryLine(sm);
-    expect(line).toContain(`best unit star ${starText(sm.unit!.best)} (ticket #${sm.unit!.bestNo})`);
-    expect(line).toContain(`best Craftsmanship ${starText(sm.material!.best)} (ticket #${sm.material!.bestNo})`);
+    expect(line).toContain(`best unit star ${starText(sm.unit!.best)} (Unknown #${sm.unit!.bestNo})`);
+    expect(line).toContain(`best Craftsmanship ${starText(sm.material!.best)} (Unknown #${sm.material!.bestNo})`);
     expect(pullSummary(units).material).toBeNull();
     expect(summaryLine(pullSummary(units))).not.toContain('Craftsmanship');
     const order = pullOrder(cards);
@@ -141,7 +141,7 @@ describe('X2: the pull result reads the engine\'s reveal (the state is already u
   it('several reveals print as the result screen in words (the CLI), each card with its ticket number', () => {
     const r = step(setup(), { t: 'reveal', ticket: 'all' }), text = pullOrRevealText(pullCards(r.state, r.events)).join('\n');
     expect(text).toMatch(/^=== PULL RESULT ===/);
-    for (const n of [1, 2, 3, 4]) expect(text).toContain(`Ticket #${n}`);
+    for (const n of [1, 2, 3, 4]) expect(text).toContain(`Unknown #${n}`);
     expect(text).toMatch(/Pull x4: best/);
   });
 });

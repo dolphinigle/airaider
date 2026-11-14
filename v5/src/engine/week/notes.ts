@@ -19,7 +19,8 @@ const NOTE_RANK: Record<NoteKind, number> = {
 /** the plain weeks' top rank: a third speaker only when its note ranks above it */
 const PLAIN = NOTE_RANK.lesson;
 const OUTCOME: Record<string, string> = { win: 'won', retreat: 'pulled back from', wipe: 'barely lived through', failed: 'failed' };
-const KIND_WORDS: Record<Ticket['kind'], string> = { recruit: 'recruit ticket', captive: 'captive ticket', material: 'unidentified Material' };
+// E-0218 G (the designer: "dont mention "ticket" on dialogues etc."): a find in the player's words; the material as the Unknowns screen names it
+const KIND_WORDS: Record<Ticket['kind'], string> = { recruit: 'potential recruit', captive: 'captive', material: 'unidentified material' };
 
 /** a note before its speaker is chosen: one unit (its own week) or the units who may speak of it (the company's news), in hashed order */
 interface Raw { kind: NoteKind; why: string; who: string[] }

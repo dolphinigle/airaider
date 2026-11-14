@@ -1,9 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { aiRequests, checkReply, choices, greetingOf, mercCardLine, newGame, planRunRequest, rewardComment, step, type GameEvent, type RunReq } from '../src/engine';
 import { advanceRun, startRun } from '../src/engine/quest';
-import { barkOf, dialogueNodes, ensureDialogue, shortUtterance, speakNode } from '../src/engine/quest/dialogue';
+import { barkOf, reportTalk, dialogueNodes, ensureDialogue, shortUtterance, speakNode } from '../src/engine/quest/dialogue';
 import { eventLine } from '../src/cli/screen';
 import { applyAiText, planRunRequest as planRun, quirkSpeech, recruitRequest, reportRequest } from '../src/engine/text';
+import { unlabel } from '../src/engine/text/ai';
 import { ARCHETYPES } from '../src/engine/roster/archetypes';
 import { QUIRKS } from '../src/engine/text/atoms';
 import { GOLD_SAMPLES, recruitPrompt } from '../src/ai/prompts/recruit';
@@ -352,5 +353,42 @@ describe('D-0625, D-0626: a merc\'s lines for a job, a quest and a gift', () => 
     r = step(s, { t: 'placeRelic', relic: 'r841', slot: { kind: 'equip', unit: u.id } });
     expect(said(r.events).map(e => [e.unit, e.on])).toEqual([[u.id, 'gift']]);
     expect(eventLine(said(r.events)[0]!)).toBe(`💬 ${u.name}: “${barkOf(s, u, 'gift')}”`);
+  });
+});
+
+describe('E-0218 F, D-0627: a spoken line loses a copied label; the report reply carries a face', () => {
+  it('unlabel strips "Name (tone):", "Name:" for a given name and wrapping quotes, and leaves a plain line alone', () => {
+    expect(unlabel('Fiora (bold, calm, sly): "We earned this one."')).toBe('We earned this one.');
+    expect(unlabel('Ines Ashford: Stay close.', ['Ines Ashford'])).toBe('Stay close.');
+    expect(unlabel('Ines: "Stay close."', ['Ines Ashford'])).toBe('Stay close.');
+    expect(unlabel('Wait: what was that?')).toBe('Wait: what was that?');
+    expect(unlabel(3)).toBe(3);
+  });
+  it('the report check keeps the line and a known face, reads a bare string as a line with no face, and the report shows the face', () => {
+    const s = newGame({ seed: 3 });
+    s.report = { week: 1, quest: null, bubbles: [], work: [], made: {}, used: {}, morale: [], wages: 0, prestige: { held: 0, inUse: 0 }, lines: [],
+      notes: s.roster.mercs.slice(0, 3).map(m => ({ unit: m.id, kind: 'idle' as const, why: 'had nothing to do', rank: 1, line: 'A quiet week.' })) };
+    s.ai.requests = []; reportRequest(s);
+    const req = s.ai.requests.find(r => r.kind === 'report')!, who = s.roster.mercs[0]!.name;
+    const out = { n1: { face: 'happy', text: `${who} (plain): "Good week, all round."` }, n2: 'Nothing to do again.', n3: { face: 'grumpy', text: 'Give me a job.' } };
+    const c = checkReply(req, out);
+    expect(c.ok).toEqual({ n1: { text: 'Good week, all round.', face: 'happy' }, n2: { text: 'Nothing to do again.' }, n3: { text: 'Give me a job.' } });
+    const t = step(s, { t: 'aiText', id: req.id, out }).state;
+    expect(reportTalk(t.report!).map(x => [x.line, x.face])).toEqual([['Good week, all round.', 'happy'], ['Nothing to do again.', undefined], ['Give me a job.', undefined]]);
+  });
+});
+
+describe('E-0218 G: the player never reads "ticket" (the designer: "recruit "ticket" is just our system")', () => {
+  it('no stock line and no report-note wording says it (every string and template piece in the files that word them)', async () => {
+    const { readFileSync } = await import('node:fs'), ts = (await import('typescript')).default;
+    for (const f of ['../src/engine/quest/dialogue.ts', '../src/engine/week/notes.ts', '../src/ai/prompts/report.ts', '../src/ai/prompts/run.ts']) {
+      const src = ts.createSourceFile(f, readFileSync(new URL(f, import.meta.url), 'utf8'), ts.ScriptTarget.Latest), said: string[] = [];
+      const walk = (n: import('typescript').Node): void => {
+        if (ts.isStringLiteral(n) || ts.isNoSubstitutionTemplateLiteral(n) || ts.isTemplateHead(n) || ts.isTemplateMiddle(n) || ts.isTemplateTail(n)) said.push(n.text);
+        n.forEachChild(walk);
+      };
+      walk(src);
+      expect(said.filter(x => /\s/.test(x) && /ticket/i.test(x)), f).toEqual([]); // words, not keys ('ticket' the note kind)
+    }
   });
 });
