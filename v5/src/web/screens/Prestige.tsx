@@ -15,8 +15,8 @@ import './needs.css';
 
 const P_ICON = RESOURCE_GLYPH.prestige;
 /** The breakdown's group sources and their icons (every other source is a building, shown by its picture). */
-const GROUP: Record<string, string> = { 'Enabled upgrades': '⚙️', 'Placed relics': '🏺', 'Buildings standing': '🏛️' };
-const SHORT: Record<string, string> = { 'Enabled upgrades': 'Upgrades', 'Placed relics': 'Relics', 'Buildings standing': 'Buildings' };
+const GROUP: Record<string, string> = { 'Placed relics': '🏺', 'Buildings standing': '🏛️' }; // D-0606: no Prestige for an upgrade owned
+const SHORT: Record<string, string> = { 'Placed relics': 'Relics', 'Buildings standing': 'Buildings' };
 const DETAIL_ROWS = 8;
 const signedN = (x: number): string => `${x < 0 ? '−' : '+'}${num(Math.abs(x))}`;
 
