@@ -11,7 +11,7 @@ import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import { MOVES, typeLabel, ATTRS } from '../../engine/data';
 import {
   attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
-  styleText, unitStar, wage,
+  styleText, unitStar, wage, metLastWeek, metWeeksLeft,
 } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, classIcon, byId, findChoice } from '../look';
 import { ChoiceBtn, Splash } from '../ui';
@@ -68,6 +68,12 @@ function Abilities({ m }: { m: Merc }) {
 }
 
 /** The recruit coach: one Stranger just met, what it is at a glance and the big choices. */
+/** D-0605: how long a met Stranger still waits: '⏳ 2 wk', red on its last week. */
+function MetTimer({ s, m }: { s: GameState; m: Merc }) {
+  const n = metWeeksLeft(s, m), why = `leaves if not ${m.captive ? 'kept' : 'hired'} by the end of week ${metLastWeek(s, m)}`;
+  return <span className="un-timer" data-testid="met-timer"><Chip size="sm" icon="⏳" text={n <= 0 ? 'leaves this week' : `${n} wk`} tone={n <= 0 ? 'bad' : 'plain'} tip={[n <= 0 ? 'Last week' : `${n} more week${n === 1 ? '' : 's'}`, why]} /></span>;
+}
+
 function MetCard({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, 'cs' | 'send'>) {
   const hire = findChoice(cs, 'hire', c => c.unit === m.id), keep = findChoice(cs, 'keep', c => c.unit === m.id), pass = findChoice(cs, 'pass', c => c.unit === m.id);
   const sell = findChoice(cs, 'sell', c => c.id === m.id);
@@ -81,6 +87,7 @@ function MetCard({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProp
           <b className="un-mname">{m.name}</b>
           <StarRow n={unitStar(m)} size="md" tip={[`Unit star ${starNum(unitStar(m))}`, 'its best skill star']} focus />
           {m.captive && <span {...tip(['Captive', 'no wage; kept in a pen'])} role="img" aria-label="Captive" className="un-capi">⛓</span>}
+          <MetTimer s={s} m={m} />
         </div>
         <UnitIcons m={m} />
         <Abilities m={m} />

@@ -70,6 +70,7 @@ export interface Merc {
   persona?: string;        // D-0339: temperament and individual twist; optional for older saves
   backstory: string;       // D-0341: short life-so-far bio (older saves keep their original text)
   joined: number;          // week hired or kept
+  metWeek?: number;        // D-0605: a met Stranger's first week of waiting (the week it was met; the next one when met after the week resolved); absent on an old save: counts from now
   ticket: string | null;   // the ticket it was revealed from (its text line)
   leans?: LeanResult[];    // D-0466: the ticket's leans as given, each with its strength roll and where a skill lean's star landed (the reveal shows them); absent or [] for a plain one
   dropLevel: number;       // the level of the Unknown it was revealed from (1 for starters): a thrall's sale floor (balance.md)
