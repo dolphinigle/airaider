@@ -7,7 +7,7 @@ import { P } from '../params';
 import { chance, float, type RngState } from '../rng';
 import { typeLabel, type DamageType } from '../data';
 import type { FightEvent, FightHelp, FightHit, FightInput, FightMerc, FightOutcome, FightResult, FightStat, FightUnit, Foe } from '../types';
-import { rulesOf, type Rules } from './classes';
+import { rulesFor, type Rules } from './classes';
 
 const EPS = 1e-6;
 
@@ -48,7 +48,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
   const F = P.fight, dt = F.dt, events: FightEvent[] = [], quiet = !!opts.quiet;
   const mods = new Set(input.mods);
   const mercs: MercRt[] = input.mercs.map(m => ({
-    m, r: rulesOf(m.move), fl: modFlags(m), hp: Math.min(m.hp, m.maxHp), out: m.hp <= 0, downed: false,
+    m, r: rulesFor(m), fl: modFlags(m), hp: Math.min(m.hp, m.maxHp), out: m.hp <= 0, downed: false,
     next: m.cooldown * F.opening, // a merc's first attack comes after its cooldown × P.fight.opening (D-0575: two thirds)
     ward: 0, wardBy: null, dealt: 0, taken: 0, healed: 0,
   }));

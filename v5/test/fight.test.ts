@@ -3,8 +3,8 @@
 // and injuries with the quest run, Power and the estimate. Every merc and fight is built explicitly (no auto-played weeks).
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
-import { estimateFight, estimateQuest, fightMerc, fightShare, makeFoes, matchups, power, rulesOf, runFight, traitWants } from '../src/engine/fight';
-import { maxHp, newMerc, rollBattleSkill } from '../src/engine/roster';
+import { estimateFight, estimateQuest, fightMerc, fightShare, makeFoes, matchups, power, rulesFor, rulesOf, runFight, traitWants } from '../src/engine/fight';
+import { improvisedAttack, maxHp, newMerc, rollBattleSkill } from '../src/engine/roster';
 import { FAMILY_TYPES, MOVES, classMoves, type BattleSkill, type DamageType } from '../src/engine/data';
 import { seedRng } from '../src/engine/rng';
 import { eventLine } from '../src/cli/screen';
@@ -20,11 +20,11 @@ afterAll(() => { P.fight.formSpread = FORM; placeOn(); });
 
 // ------------------------------------------------------------ helpers: a bare fighter (base damage 10 a second, no crit) and foes
 
-/** A fighter with a move (its class from MOVES; 'plain' is no combat skill), at base damage 10, as fightMerc would build it. */
+/** A fighter with a move (its class from MOVES), at base damage 10, as fightMerc would build it. */
 function fm(id: string, move: string, o: Partial<FightMerc> = {}): FightMerc {
   const R = rulesOf(move), cls = MOVES[move]!.cls;
   return {
-    id, name: id, hp: 100, maxHp: 100, cls, move, moveName: MOVES[move]!.name, skill: cls ?? 'Mining', level: 1,
+    id, name: id, hp: 100, maxHp: 100, cls, move, moveName: MOVES[move]!.name, skill: cls, level: 1,
     hit: (R.pct / 100) * R.cd * 10, cooldown: R.cd, type: cls === 'Spirit' ? null : cls === 'Magic' ? 'Fire' : 'Physical', mods: [],
     dodge: 0, damageTaken: 1 - (R.tough ?? 0), crit: 0, ...o,
   };
@@ -48,8 +48,8 @@ function gameMerc(s: GameState, cls: BattleSkill | null, move: string | null, le
     m.skills[cls] = { star: 2, level, xp: 0 };
     const b = rollBattleSkill(seedRng(1), cls, 2);
     m.battle = [{ ...b, move: move ?? b.move, name: MOVES[move ?? b.move]!.name, mods }];
-    m.plainHit = '';
-  }
+    delete m.improvised;
+  } else m.improvised = { ...improvisedAttack(s.seed, m)!, mods }; // D-0631: dealt from the skills set here (Mining 2★: STR, Melee)
   m.moraleLevel = level;
   m.hp = maxHp(m);
   return m;
@@ -74,7 +74,7 @@ describe('D-0556 item 2: one attack and one timer per unit', () => {
   });
 
   it('a merc attacks once a cooldown, the first after its cooldown × P.fight.opening (D-0575: 2/3); one action an attack, no queue', () => {
-    for (const move of ['guarded-strike', 'quick-shots', 'heavy-shot', 'blast', 'quick-blasts', 'mending-strike', 'plain']) {
+    for (const move of ['guarded-strike', 'quick-shots', 'heavy-shot', 'blast', 'quick-blasts', 'mending-strike']) {
       const m = fm('a', move), r = run(fin([m], [foe('x', 1e7, 0.01)], { retreatAt: 30 }));
       const at = acts(r.events, 'a').map(a => a.at);
       expect(at[0], move).toBeGreaterThanOrEqual(m.cooldown * P.fight.opening - 1e-6); // the first tick at or after it (0.1 s steps)
@@ -88,14 +88,14 @@ describe('D-0556 item 2: one attack and one timer per unit', () => {
   });
 
   it('foes hit the first living merc, then the next once it is down; each foe on its timer from a random first offset', () => {
-    const r = run(fin([fm('a', 'plain', { hp: 10 }), fm('b', 'plain', { hp: 10 }), fm('c', 'plain')], [foe('x', 1e6, 4, 1)]));
+    const r = run(fin([fm('a', 'quick-shots', { hp: 10 }), fm('b', 'quick-shots', { hp: 10 }), fm('c', 'quick-shots')], [foe('x', 1e6, 4, 1)]));
     const order = acts(r.events, 'x').map(a => a.hits[0]!.to);
     const firstB = order.indexOf('b'), firstC = order.indexOf('c');
     expect(order.slice(0, firstB).every(t => t === 'a')).toBe(true);
     expect(order.slice(firstB, firstC).every(t => t === 'b')).toBe(true);
     expect(r.events.findIndex(e => e.t === 'down' && e.unit === 'a')).toBeLessThan(r.events.findIndex(e => e.t === 'act' && e.hits.some(h => h.to === 'b')));
     expect(r.outcome).toBe('wipe');
-    const r2 = run(fin([fm('a', 'plain', { hp: 1e6, maxHp: 1e6, hit: 0 })], [foe('x', 1, 1, 3), foe('y', 1, 1, 3), foe('z', 1, 1, 3), foe('w', 1, 1, 3)], { retreatAt: 20 }));
+    const r2 = run(fin([fm('a', 'quick-shots', { hp: 1e6, maxHp: 1e6, hit: 0 })], [foe('x', 1, 1, 3), foe('y', 1, 1, 3), foe('z', 1, 1, 3), foe('w', 1, 1, 3)], { retreatAt: 20 }));
     const firsts = ['x', 'y', 'z', 'w'].map(id => acts(r2.events, id)[0]!.at);
     for (const f of firsts) { expect(f).toBeGreaterThan(0); expect(f).toBeLessThanOrEqual(3 * P.fight.opening + P.fight.dt); } // D-0575: within the timer × opening
     expect(new Set(firsts).size).toBeGreaterThan(1);
@@ -109,8 +109,8 @@ describe('D-0583: the class passives by place in the squad', () => {
   const each = (ev: FightEvent[], unit: string) => acts(ev, unit).filter(a => a.kind === 'attack').map(a => ({ at: a.at, amount: a.hits[0]!.amount }));
   const front = (cls: string) => P.fight.classes[cls]!.front ?? 0;
 
-  it('Melee +10% at the front and −10% behind, Ranged the opposite; Magic, Spirit and the plain hit none', () => {
-    expect([front('Melee'), front('Ranged'), front('Magic'), front('Spirit'), front('plain')]).toEqual([0.1, -0.1, 0, 0, 0]);
+  it('Melee +10% at the front and −10% behind, Ranged the opposite; Magic and Spirit none', () => {
+    expect([front('Melee'), front('Ranged'), front('Magic'), front('Spirit')]).toEqual([0.1, -0.1, 0, 0]);
     const mel = fm('m', 'cleaving-strike'), rng = fm('r', 'quick-shots');
     const ev = (ms: FightMerc[]) => run(fin(ms, [foe('x', 1e7, 0.01)], { retreatAt: 6 })).events;
     const melFront = ev([mel, rng]), rngFront = ev([rng, mel]);
@@ -147,7 +147,7 @@ describe('D-0583: the class passives by place in the squad', () => {
 });
 
 describe('D-0556 item 1: the classes', () => {
-  it('a hit = %/s × the move\'s cooldown × base damage; Quick Strikes half the hit twice as often; the plain hit is half strength', () => {
+  it('a hit = %/s × the move\'s cooldown × base damage; Quick Strikes half the hit twice as often', () => {
     for (const move of Object.keys(MOVES)) {
       const R = rulesOf(move), m = fm('a', move), r = run(fin([m], [foe('x', 1e7, 0.01)], { retreatAt: 12, weak: null }));
       const first = acts(r.events, 'a').find(a => a.kind === 'attack')!.hits[0]!;
@@ -155,24 +155,23 @@ describe('D-0556 item 1: the classes', () => {
     }
     expect(rulesOf('quick-strikes').cd).toBeCloseTo(rulesOf('guarded-strike').cd / 2, 5);
     expect(rulesOf('quick-strikes').pct).toBe(P.fight.classes.Melee!.pct);
-    expect(P.fight.nominalPct.plain).toBe(P.fight.nominalPct.class / 2);
   });
 
   it('single-target attacks hit the front foe; Magic every foe; Double Shot the front two; Finishing Shot the weakest', () => {
     const foes = () => [foe('x', 1000, 0.01), foe('y', 500, 0.01), foe('z', 800, 0.01)];
     const targets = (move: string) => acts(run(fin([fm('a', move)], foes(), { retreatAt: 6 })).events, 'a')[0]!.hits.map(h => h.to);
-    for (const move of ['guarded-strike', 'quick-strikes', 'counter-strike', 'furious-strike', 'quick-shots', 'heavy-shot', 'staggering-shot', 'mending-strike', 'plain']) expect(targets(move), move).toEqual(['x']);
+    for (const move of ['guarded-strike', 'quick-strikes', 'counter-strike', 'furious-strike', 'quick-shots', 'heavy-shot', 'staggering-shot', 'mending-strike']) expect(targets(move), move).toEqual(['x']);
     for (const move of classMoves('Magic')) expect(targets(move), move).toEqual(['x', 'y', 'z']);
     expect(targets('double-shot')).toEqual(['x', 'y']);
     expect(targets('finishing-shot')).toEqual(['y']);
   });
 
-  it('Melee is Tough (takes less); Guarded Strike takes more off; other classes and the plain hit take it whole', () => {
+  it('Melee is Tough (takes less); Guarded Strike takes more off; other classes take it whole', () => {
     const taken = (move: string) => hitsOn(run(fin([fm('a', move, { hp: 1e6, maxHp: 1e6, hit: 0 })], [foe('x', 1e6, 10)], { retreatAt: 4 })).events, 'a', 'x')[0]!;
     expect(taken('cleaving-strike').amount).toBeCloseTo(10 * (1 - P.fight.classes.Melee!.tough!), 1);
     expect(taken('cleaving-strike').tags.some(t => t.startsWith('tough'))).toBe(true);
     expect(taken('guarded-strike').amount).toBeCloseTo(10 * (1 - P.fight.moves['guarded-strike']!.tough!), 1);
-    for (const m of ['quick-shots', 'blast', 'mending-strike', 'plain']) expect(taken(m).amount, m).toBeCloseTo(10, 1);
+    for (const m of ['quick-shots', 'blast', 'mending-strike']) expect(taken(m).amount, m).toBeCloseTo(10, 1);
   });
 
   it('Ranged is never dodged: Evasive\'s 75% cut takes a plain hit, never a Ranged one, and renews every 4 s', () => {
@@ -187,13 +186,12 @@ describe('D-0556 item 1: the classes', () => {
     for (const a of first(fm('a', 'cleaving-strike', { mods: [{ mod: 'Accurate' }] }))) expect(a.hits[0]!.amount).toBeCloseTo(full, 1);
   });
 
-  it('Thorns hurts a merc that touches (Melee, no combat skill) on each foe it touches; Ranged, Magic, Spirit and Warded never', () => {
+  it('Thorns hurts a merc that touches (Melee) on each foe it touches; Ranged, Magic, Spirit and Warded never', () => {
     const thorns = (m: FightMerc) => acts(run(fin([m], [foe('x', 1e6, 5), foe('y', 1e6, 5)], { mods: ['Thorns'], retreatAt: 10 })).events, 'a')
       .flatMap(a => a.hits.filter(h => h.tags.includes('thorns')));
     const melee = thorns(fm('a', 'guarded-strike', { hp: 1e6, maxHp: 1e6 }));
     expect(melee.length).toBeGreaterThan(0);
     expect(melee[0]!.amount).toBeCloseTo(P.fight.thornsShare * 5 * (1 - P.fight.moves['guarded-strike']!.tough!), 2);
-    expect(thorns(fm('a', 'plain')).length).toBeGreaterThan(0);
     expect(thorns(fm('a', 'cleaving-strike', { hp: 1e6, maxHp: 1e6 })).length).toBe(2 * thorns(fm('a', 'guarded-strike', { hp: 1e6, maxHp: 1e6 })).length); // the cleave touches the next foe too
     for (const m of ['quick-shots', 'blast', 'mending-strike']) expect(thorns(fm('a', m)), m).toEqual([]);
     expect(thorns(fm('a', 'guarded-strike', { mods: [{ mod: 'Warded' }] }))).toEqual([]);
@@ -264,7 +262,7 @@ describe('D-0556 item 13a: the moves', () => {
   });
 
   it('Spirit: Mending Strike heals the most hurt fighter by a share of its hit, never a Spirit merc; no heal without an attack', () => {
-    const sp = fm('s', 'mending-strike'), r = run(fin([fm('a', 'plain', { hp: 60, hit: 0 }), fm('b', 'plain', { hp: 40, hit: 0 }), { ...sp, hp: 10 }], [foe('x', 1e6, 0.001)], { retreatAt: 4 }));
+    const sp = fm('s', 'mending-strike'), r = run(fin([fm('a', 'quick-shots', { hp: 60, hit: 0 }), fm('b', 'quick-shots', { hp: 40, hit: 0 }), { ...sp, hp: 10 }], [foe('x', 1e6, 0.001)], { retreatAt: 4 }));
     const a = acts(r.events, 's')[0]!, heal = a.help.find(h => h.kind === 'heal')!;
     expect(heal.to).toBe('b');
     if (heal.kind === 'heal') expect(heal.amount).toBeCloseTo(sp.hit * P.fight.moves['mending-strike']!.heal!, 1);
@@ -275,10 +273,10 @@ describe('D-0556 item 13a: the moves', () => {
   });
 
   it('Spirit: Soothing Strike heals every hurt fighter a little; Warding Strike blocks part of the front fighter\'s next foe hit', () => {
-    const sp = fm('s', 'soothing-strike'), r = run(fin([fm('a', 'plain', { hp: 60, hit: 0 }), fm('b', 'plain', { hp: 40, hit: 0 }), fm('c', 'plain', { hit: 0 }), sp], [foe('x', 1e6, 0.001)], { retreatAt: 4 }));
+    const sp = fm('s', 'soothing-strike'), r = run(fin([fm('a', 'quick-shots', { hp: 60, hit: 0 }), fm('b', 'quick-shots', { hp: 40, hit: 0 }), fm('c', 'quick-shots', { hit: 0 }), sp], [foe('x', 1e6, 0.001)], { retreatAt: 4 }));
     const heals = acts(r.events, 's')[0]!.help.filter(h => h.kind === 'heal');
     expect(heals.map(h => h.to).sort()).toEqual(['a', 'b']);
-    const ward = fm('w', 'warding-strike'), r2 = run(fin([fm('a', 'plain', { hit: 0, hp: 1e6, maxHp: 1e6 }), ward], [foe('x', 1e6, 20, 5)], { retreatAt: 11 }));
+    const ward = fm('w', 'warding-strike'), r2 = run(fin([fm('a', 'quick-shots', { hit: 0, hp: 1e6, maxHp: 1e6 }), ward], [foe('x', 1e6, 20, 5)], { retreatAt: 11 }));
     const wa = acts(r2.events, 'w')[0]!.help.find(h => h.kind === 'ward')!;
     expect(wa.to).toBe('a');
     const next = hitsOn(r2.events, 'a', 'x').find(h => h.at > acts(r2.events, 'w')[0]!.at)!;
@@ -339,14 +337,14 @@ describe('D-0294, D-0561 item 4: mods on the one attack', () => {
 
 describe('D-0561 items 6, 14: the clock, the events and the result', () => {
   it('the clock starts at its second (later in a boss fight): an event marks it, and every foe hit after grows each second', () => {
-    const r = run(fin([fm('a', 'plain', { hp: 1e7, maxHp: 1e7, hit: 0 })], [foe('x', 1e6, 10)], { retreatAt: P.fight.clockAt + 20 }));
+    const r = run(fin([fm('a', 'quick-shots', { hp: 1e7, maxHp: 1e7, hit: 0 })], [foe('x', 1e6, 10)], { retreatAt: P.fight.clockAt + 20 }));
     const clock = r.events.find(e => e.t === 'clock')!;
     expect(clock.at).toBeCloseTo(P.fight.clockAt, 5);
     for (const h of hitsOn(r.events, 'a', 'x')) {
       const want = 10 * (1 + Math.max(0, h.at - P.fight.clockAt) * P.fight.clockRate);
       expect(h.amount).toBeCloseTo(want, 0);
     }
-    const boss = run(fin([fm('a', 'plain', { hp: 1e7, maxHp: 1e7, hit: 0 })], [foe('x', 1e6, 10, 4, true)], { retreatAt: P.fight.clockBoss + 5 }));
+    const boss = run(fin([fm('a', 'quick-shots', { hp: 1e7, maxHp: 1e7, hit: 0 })], [foe('x', 1e6, 10, 4, true)], { retreatAt: P.fight.clockBoss + 5 }));
     expect(boss.events.find(e => e.t === 'clock')!.at).toBeCloseTo(P.fight.clockBoss, 5);
     const start = boss.events.find(e => e.t === 'fightStart')!;
     if (start.t === 'fightStart') expect(start.clockAt).toBe(P.fight.clockBoss);
@@ -390,7 +388,7 @@ describe('D-0561 items 6, 14: the clock, the events and the result', () => {
   });
 
   it('a merc at 0 HP leaves the fight downed; every merc out is a wipe', () => {
-    const r = run(fin([fm('a', 'heavy-shot', { hp: 5 }), fm('b', 'plain', { hp: 5 })], [foe('x', 1e6, 10, 1)]));
+    const r = run(fin([fm('a', 'heavy-shot', { hp: 5 }), fm('b', 'quick-shots', { hp: 5 })], [foe('x', 1e6, 10, 1)]));
     expect(r.outcome).toBe('wipe');
     expect(r.mercs.map(m => [m.id, m.hp, m.downed])).toEqual([['a', 0, true], ['b', 0, true]]);
     const after = r.events.findIndex(e => e.t === 'down' && e.unit === 'a');
@@ -460,13 +458,12 @@ describe('combat.md: foes and battle mods', () => {
 describe('D-0561 item 9: the matchup chips', () => {
   const q = (o: Partial<Quest>): Pick<Quest, 'mods' | 'weak' | 'resist' | 'immune' | 'difficulty'> => ({ mods: [], weak: null, resist: null, immune: false, difficulty: 'medium', ...o });
   const chips = (move: string, qq: ReturnType<typeof q>, o: Partial<FightMerc> = {}) => matchups(fm('a', move, o), qq).map(c => `${c.good ? '+' : '-'}${c.trait}`);
-  it('read the fight\'s own rules: Magic on Swarm, Ranged on Evasive, Melee and no skill hurt by Thorns, types on Weak and Resist', () => {
+  it('read the fight\'s own rules: Magic on Swarm, Ranged on Evasive, Melee hurt by Thorns, types on Weak and Resist', () => {
     expect(chips('blast', q({ mods: ['Swarm'] }))).toEqual(['+Swarm']);
     expect(chips('blast', q({ mods: ['Single target'] }))).toEqual(['-Single target']);
     expect(chips('blast', q({ mods: ['Evasive'] }))).toEqual(['-Evasive']);
     expect(chips('quick-shots', q({ mods: ['Evasive', 'Thorns'] }))).toEqual(['+Evasive', '+Thorns']);
     expect(chips('guarded-strike', q({ mods: ['Thorns'] }))).toEqual(['-Thorns']);
-    expect(chips('plain', q({ mods: ['Thorns'] }))).toEqual(['-Thorns']);
     expect(chips('guarded-strike', q({ mods: ['Thorns'] }), { mods: [{ mod: 'Warded' }] })).toEqual(['+Thorns']);
     expect(chips('withering-blast', q({ mods: ['Regenerating'] }))).toEqual(['+Regenerating']);
     expect(chips('blast', q({ weak: 'Frost', resist: 'Fire' }), { type: 'Frost' })).toEqual(['+Weak to Frost']);
@@ -551,8 +548,43 @@ describe('combat.md: HP, injuries, wipes (with the quest run)', () => {
   });
 });
 
+describe('D-0631: an improvised attack at half effectiveness', () => {
+  const s = newGame({ seed: 4 });
+  /** a fighter with `move` and a merc with no combat skill improvising the same move, both at Lv 3 on a 2★ skill, attributes 10, no crit */
+  const pair = (move: string) => {
+    const cls = MOVES[move]!.cls, f = gameMerc(s, cls, move, 3), p = gameMerc(s, null, null, 3);
+    p.improvised = { ...p.improvised!, skill: cls, move, name: MOVES[move]!.name, mods: [] };
+    return [{ ...fightMerc(s, f, maxHp(f)), id: 'f', crit: 0 }, { ...fightMerc(s, p, maxHp(p)), id: 'p', crit: 0 }] as const;
+  };
+  it('its hit × P.fight.improvised (0.5) at the same level, class, move and cooldown; its damage in the fight half', () => {
+    expect(P.fight.improvised).toBe(0.5);
+    for (const move of ['cleaving-strike', 'quick-shots', 'blast', 'mending-strike']) {
+      const [f, p] = pair(move);
+      expect(p).toMatchObject({ improvised: true, cls: f.cls, move, cooldown: f.cooldown, skill: 'Mining', level: f.level });
+      expect(f.improvised).toBeUndefined();
+      expect(p.hit, move).toBeCloseTo(f.hit * P.fight.improvised, 6);
+      const first = (m: FightMerc) => acts(run(fin([m], [foe('x', 1e7, 0.01)], { retreatAt: 8 })).events, m.id)[0]!.hits[0]!.amount;
+      expect(first(p), move).toBeCloseTo(first(f) * P.fight.improvised, 0);
+    }
+  });
+  it('its heal half, and its tough, push, rally and no-heal time (rulesFor)', () => {
+    const [f, p] = pair('mending-strike');
+    const heal = (m: FightMerc) => acts(run(fin([fm('a', 'quick-shots', { hp: 10, maxHp: 1000, hit: 0 }), m], [foe('x', 1e7, 0.001)], { retreatAt: 4 })).events, m.id)[0]!.help.find(h => h.kind === 'heal')!;
+    const hf = heal(f), hp = heal(p);
+    if (hf.kind !== 'heal' || hp.kind !== 'heal') throw new Error('no heal');
+    expect(hp.amount).toBeCloseTo(hf.amount * P.fight.improvised, 0);
+    const [g, q] = pair('guarded-strike');
+    expect(1 - q.damageTaken).toBeCloseTo((1 - g.damageTaken) * P.fight.improvised, 6);
+    for (const [move, k] of [['staggering-shot', 'push'], ['rallying-strike', 'rally'], ['withering-blast', 'noHeal'], ['warding-strike', 'ward']] as const) {
+      const R = rulesOf(move), I = rulesFor({ move, improvised: true });
+      expect(I[k], move).toBeCloseTo(k === 'ward' ? R[k]! : R[k]! * P.fight.improvised, 6); // a ward is a share of the (halved) hit
+      expect(I.cd).toBe(R.cd);
+    }
+  });
+});
+
 describe('Power and the estimate', () => {
-  it('Power: a class attack at 200%/s, the plain hit at 100 (about 20 and 10 at Lv 1); grows with level and mods', () => {
+  it('Power: an attack at 200%/s, an improvised one at half (about 20 and 10 at Lv 1); grows with level and mods', () => {
     const s = newGame({ seed: 5 });
     expect(power(s, gameMerc(s, null, null))).toBe(10);
     for (const c of ['Melee', 'Ranged', 'Magic', 'Spirit'] as BattleSkill[]) expect(power(s, gameMerc(s, c, null)), c).toBe(20);
@@ -597,7 +629,7 @@ describe('E-0043 r8b: the foes\' form', () => {
     try {
       const firsts = new Set<number>();
       for (let seed = 1; seed <= 40; seed++) {
-        const r = run(fin([fm('a', 'plain', { hp: 1e6, maxHp: 1e6, hit: 0 })], [foe('x', 1e6, 10), foe('y', 1e6, 10)], { retreatAt: 30 }), seed);
+        const r = run(fin([fm('a', 'quick-shots', { hp: 1e6, maxHp: 1e6, hit: 0 })], [foe('x', 1e6, 10), foe('y', 1e6, 10)], { retreatAt: 30 }), seed);
         const taken = hitsOn(r.events, 'a').map(h => h.amount);
         expect(taken.length).toBeGreaterThan(5);
         for (const h of taken) expect(h).toBeCloseTo(taken[0]!, 1);

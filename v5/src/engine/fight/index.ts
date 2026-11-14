@@ -10,42 +10,42 @@ import { P, levelRow, levelValue } from '../params';
 import { seedRng, type RngState } from '../rng';
 import { CLASS_RULE, MOVES, typeLabel, type BattleSkill, type DamageType } from '../data';
 import type { FightEstimate, FightInput, FightMerc, Foe, GameState, Merc, Quest, QuestEstimate, Sims } from '../types';
-import { abilityLevel, bestSkill, hasTrait, maxHp, styleOf, workingLevel } from '../roster';
+import { abilityLevel, attackOf, bestSkill, hasTrait, maxHp, styleOf, workingLevel } from '../roster';
 import { startHpShare } from '../events/read';
-import { rulesOf } from './classes';
+import { rulesFor, rulesOf } from './classes';
 
 import { runFight } from './sim';
 export { runFight } from './sim';
-export { rulesOf, classOf } from './classes';
+export { rulesOf, rulesFor, classOf } from './classes';
 export { matchups, traitWants, type Matchup } from './matchup';
 
 const EPS = 1e-9;
 
-/** A merc's attack type (D-0561 item 5): a conversion's, else Magic's rolled type, else Physical; Spirit: none. */
+/** A merc's attack type (D-0561 item 5): a conversion's, else Magic's rolled type, else Physical; Spirit: none (D-0631: an improvised attack's alike). */
 export function attackType(m: Merc): DamageType | null {
-  const b = m.battle[0];
+  const b = attackOf(m);
   const conv = b?.mods.find(x => x.mod === 'to')?.type;
   return conv ?? (b?.skill === 'Spirit' ? null : b?.skill === 'Magic' ? b.type ?? 'Fire' : 'Physical');
 }
 
 /**
- * The fight's view of a merc at `hp` (D-0556, D-0561): its one attack at its fighting skill's level (the class skill, else its
- * best skill at half strength: P.fight.classes.plain), × its attribute factor (roster abilityLevel), base damage from the level
- * table × Tall/Short; the hit = %/s × the move's cooldown × base damage; the cooldown after Quick, Heavy and Tall; damage taken
- * after Tough (the class or move) and Guarded; dodge from Short and Evasive.
+ * The fight's view of a merc at `hp` (D-0556, D-0561): its one attack at its fighting skill's level (the class skill; D-0631: an
+ * improvised attack's at its best skill's, everything it does × P.fight.improvised), × its attribute factor (roster abilityLevel),
+ * base damage from the level table × Tall/Short; the hit = %/s × the move's cooldown × base damage; the cooldown after Quick,
+ * Heavy and Tall; damage taken after Tough (the class or move) and Guarded; dodge from Short and Evasive.
  */
 export function fightMerc(_s: GameState, m: Merc, hp: number): FightMerc {
-  const F = P.fight, T = F.traits, M = F.mods, b = m.battle[0], move = b?.move ?? 'plain', R = rulesOf(move);
-  const has = (n: string): boolean => !!b?.mods.some(x => x.mod === n);
+  const F = P.fight, T = F.traits, M = F.mods, b = attackOf(m)!, improvised = !m.battle.length, R = rulesFor({ move: b.move, improvised });
+  const has = (n: string): boolean => b.mods.some(x => x.mod === n);
   const tall = hasTrait(m, 'Tall'), short = hasTrait(m, 'Short');
-  const skill = b?.skill ?? bestSkill(m), level = abilityLevel(m, skill);
+  const skill = improvised ? bestSkill(m) : b.skill, level = abilityLevel(m, skill);
   const baseDps = levelValue(level, 'mercDps') * (1 + (tall ? T.tallDamage : 0) + (short ? T.shortDamage : 0));
   return {
     id: m.id, name: m.name, hp, maxHp: maxHp(m),
-    cls: b?.skill ?? null, move, moveName: b?.name ?? (m.plainHit || MOVES.plain!.name), skill, level,
-    hit: (R.pct / 100) * R.cd * baseDps,
+    cls: b.skill, move: b.move, moveName: b.name, ...(improvised ? { improvised } : {}), skill, level,
+    hit: (R.pct / 100) * R.cd * baseDps * (improvised ? F.improvised : 1),
     cooldown: R.cd * (has('Quick') ? 1 - M.quick : 1) * (has('Heavy') ? 1 + M.heavyCd : 1) * (tall ? 1 + T.tallCooldown : 1),
-    type: attackType(m), mods: b?.mods ?? [],
+    type: attackType(m), mods: b.mods,
     dodge: (short ? T.shortDodge : 0) + (has('Evasive') ? M.evasive : 0), // combat.md Open details: merc base dodge 0%
     damageTaken: (1 - (R.tough ?? 0)) * (has('Guarded') ? 1 - M.guarded : 1),
     crit: F.critChance + (hasTrait(m, 'Sharp-eyed') ? T.sharpCrit : 0),
@@ -54,7 +54,7 @@ export function fightMerc(_s: GameState, m: Merc, hp: number): FightMerc {
 
 /** D-0583: a merc's damage change at a place in the squad (the front or behind), as a signed share: Melee +0.1 at the front. */
 export function placeBonus(m: Merc, front: boolean): number {
-  const f = rulesOf(m.battle[0]?.move ?? 'plain').front ?? 0;
+  const b = attackOf(m), f = b ? rulesOf(b.move).front ?? 0 : 0;
   return front ? f : -f;
 }
 /** D-0583: the place passive in plain words for the class rule line ('' for a class without one). */
@@ -63,29 +63,35 @@ export function placeRule(cls: BattleSkill): string {
   return !f ? '' : `${f > 0 ? '+' : '−'}${a}% damage at the front, ${f > 0 ? '−' : '+'}${a}% behind`;
 }
 
-/** A merc's fighter card as both UIs show it (D-0556 item 13: class, move with its rule in plain words, mods, style, weapon, type). */
+/**
+ * A merc's fighter card as both UIs show it (D-0556 item 13: class, move with its rule in plain words, mods, style, weapon, type).
+ * D-0631: an improvised attack the same, with `improvised` its line ("improvised with Mining, −50% effectiveness"; '' for a fighter).
+ */
 export interface FighterView {
   cls: string; classRule: string; move: string; moveName: string; moveRule: string; mods: string[]; style: string; weapon: string;
-  type: string; skill: string; level: number; hit: number; cooldown: number; dodge: number; damageTaken: number; crit: number;
+  type: string; skill: string; level: number; hit: number; cooldown: number; dodge: number; damageTaken: number; crit: number; improvised: string;
 }
+/** D-0631: the IMPROVISED tag's line, "−50% effectiveness". */
+export const improvisedText = (): string => `−${Math.round((1 - P.fight.improvised) * 100)}% effectiveness`;
 export function fighterView(s: GameState, m: Merc): FighterView {
-  const fm = fightMerc(s, m, maxHp(m)), b = m.battle[0];
+  const fm = fightMerc(s, m, maxHp(m)), st = m.battle.length ? styleOf(m) : undefined;
   return {
-    cls: b?.skill ?? 'No combat skill', classRule: b ? [CLASS_RULE[b.skill], placeRule(b.skill)].filter(Boolean).join('; ') : `hits plainly with ${fm.skill}`, move: fm.move, moveName: fm.moveName,
-    moveRule: MOVES[fm.move]?.rule ?? '', mods: fm.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod)), style: b ? styleOf(m)?.name ?? '' : '', weapon: b ? styleOf(m)?.skin ?? '' : '',
+    cls: fm.cls, classRule: [CLASS_RULE[fm.cls], placeRule(fm.cls)].filter(Boolean).join('; '), move: fm.move, moveName: fm.moveName,
+    moveRule: MOVES[fm.move]?.rule ?? '', mods: fm.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : x.mod)), style: st?.name ?? '', weapon: st?.skin ?? '',
+    improvised: fm.improvised ? `improvised with ${fm.skill}, ${improvisedText()}` : '',
     type: typeLabel(fm.type), skill: fm.skill, level: fm.level, hit: fm.hit, cooldown: fm.cooldown, dodge: fm.dodge, damageTaken: fm.damageTaken, crit: fm.crit,
   };
 }
 
 /**
- * A merc's Power (D-0561 item 10, Claude's reading of D-0289): its attack at its plain-fight worth (P.fight.nominalPct: 200%/s
- * for a class, 100 for the plain hit) × base damage, each mod at +10% (D-0294), × its max HP relative to a bare merc of its
- * level. One relative number: about 20 for a bare Lv 1 fighter, about 10 for a merc with no combat skill.
+ * A merc's Power (D-0561 item 10, Claude's reading of D-0289): its attack at its plain-fight worth (P.fight.nominalPct: 200%/s)
+ * × base damage (D-0631: an improvised attack's × P.fight.improvised, as its hit), each mod at +10% (D-0294), × its max HP
+ * relative to a bare merc of its level. One relative number: about 20 for a bare Lv 1 fighter, about 10 for a merc with no combat skill.
  */
 export function power(s: GameState, m: Merc): number {
-  const fm = fightMerc(s, m, maxHp(m)), R = rulesOf(fm.move), N = P.fight.nominalPct;
+  const fm = fightMerc(s, m, maxHp(m)), R = rulesOf(fm.move);
   const baseDps = fm.hit / ((R.pct / 100) * R.cd);
-  const dps = ((fm.cls ? N.class : N.plain) / 100) * baseDps * (1 + P.fight.modPower * fm.mods.length);
+  const dps = (P.fight.nominalPct / 100) * baseDps * (1 + P.fight.modPower * fm.mods.length);
   return Math.round(dps * (fm.maxHp / levelRow(workingLevel(m)).mercHp));
 }
 
@@ -145,7 +151,7 @@ export function estimateFight(input: FightInput): FightEstimate {
   const foeHp = foes.reduce((a, f) => a + f.hp, 0), squadHp = mercs.reduce((a, m) => a + m.hp, 0);
   const avgAlive = (n + 1) / 2, bossShare = foeHp ? foes.filter(f => f.boss).reduce((a, f) => a + f.hp, 0) / foeHp : 0;
   const typeMult = (t: DamageType | null): number => (!t ? 1 : t === input.weak ? F.typeWeak : t === input.resist ? (input.immune ? F.typeImmune : F.typeResist) : 1);
-  const all = mercs.map(m => ({ m, R: rulesOf(m.move), has: (x: string) => m.mods.some(y => y.mod === x) }));
+  const all = mercs.map(m => ({ m, R: rulesFor(m), has: (x: string) => m.mods.some(y => y.mod === x) }));
   const foeRate = foes.reduce((a, f) => a + 1 / f.timer, 0) * (n ? (n + 1) / (2 * n) : 0);
   // Rallying Strike: each other non-Spirit merc gains rally × its cooldown of bar per Spirit attack
   const rallyOf = (m: FightMerc): number => m.cls === 'Spirit' ? 0 : all.reduce((a, x) => a + (x.m !== m && x.R.rally ? x.R.rally * m.cooldown / x.m.cooldown : 0), 0);

@@ -12,7 +12,7 @@ import { ATTRS, JOBS, MOVES, typeLabel, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, 
 import {
   P, ELEMENT_GLYPH, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
-  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, type StarUpRow,
+  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, type StarUpRow,
 } from '../../engine/index';
 import { MOD } from '../../ai/prompts/common';
 import { CLASS_IMG, SKILL_ICON, byId, mercFace, mercImg, mercPlay, pct, r1, type Act, type Mood, type Pose } from '../look';
@@ -184,22 +184,21 @@ function Attrs({ m }: { m: Merc }) {
 // ------------------------------------------------------------ battle
 
 /** D-0556 item 13: the merc's one attack: class (icon, star, level), the move with its rule in plain words, mods, style and weapon.
- *  A merc with no combat skill shows the same card for its improvised hit (its own name, the star and level of the skill it hits
- *  with) and an IMPROVISED tag for the half strength (the designer, 2026-11-14). */
+ *  D-0631: a merc with no combat skill shows the same card for its improvised attack (its class, move, mods and name; the icon,
+ *  star and level of the skill it uses, no style) with an IMPROVISED tag: −50% effectiveness. */
 function Abilities({ s, m }: { s: GameState; m: Merc }) {
-  const f = fighterView(s, m), b = m.battle[0], sk = (b ? b.skill : f.skill) as SkillName, v = m.skills[sk];
-  const half = 'Improvised: no combat skill, so this hit lands at half strength (−50%)';
+  const f = fighterView(s, m), b = attackOf(m), sk = (f.improvised ? f.skill : f.cls) as SkillName, v = m.skills[sk];
   return (
     <div className="mc-abils" data-testid="abilities">
-      <span className="mc-abil" {...tip([f.moveName, b ? `${f.cls}: ${f.classRule}` : half, `${MOVES[f.move]?.name ?? f.move}: ${f.moveRule}`,
-        `hits ${Math.round(f.hit)} ${f.type} every ${r1(f.cooldown)}s · fights at Lv ${r1(f.level)}`, b ? `Style: ${f.style}${f.weapon ? ` (${f.weapon})` : ''}` : null,
+      <span className="mc-abil" {...tip([f.moveName, `${f.cls}: ${f.classRule}`, f.improvised ? `Improvised: no combat skill, ${f.improvised}` : null, `${MOVES[f.move]?.name ?? f.move}: ${f.moveRule}`,
+        `hits ${Math.round(f.hit)} ${f.type} every ${r1(f.cooldown)}s · fights at Lv ${r1(f.level)}`, f.style ? `Style: ${f.style}${f.weapon ? ` (${f.weapon})` : ''}` : null,
         b?.mods.length ? b.mods.map(x => (x.mod === 'to' ? `to ${typeLabel(x.type)}` : `${x.mod}: ${MOD[x.mod] ?? ''}`)).join(' · ') : null])}>
         <span className="mc-abic" aria-hidden="true"><SkillIcon skill={sk} /></span>
         <span className="mc-abody">
           <b className="mc-aname">{f.moveName}</b>
-          <span className="mc-arow">{b ? `${f.cls} · ${f.style}` : f.skill}</span>
+          <span className="mc-arow">{`${f.cls} · ${f.improvised ? f.skill : f.style}`}</span>
           <span className="mc-arow">{v && <StarRow n={v.star} size="xs" tip={false} />}<span className="mc-lvb">{trainedLevel(m, sk)}</span>
-            {!b && <span className="mc-improv" data-testid="improvised" {...tip(['Improvised', '−50% effectiveness', `no combat skill: hits with ${f.skill}`])}>IMPROVISED</span>}
+            {f.improvised && <span className="mc-improv" data-testid="improvised" {...tip(['Improvised', improvisedText(), `no combat skill: fights as ${f.cls} with ${f.skill}`])}>IMPROVISED</span>}
             {b?.mods.map((x, i) => <span key={i} className="mc-mod" aria-hidden="true">{x.mod === 'to' ? ELEMENT_GLYPH[typeLabel(x.type)] ?? ELEMENT_GLYPH[x.type ?? ''] ?? '✨' : MOD_ICON[x.mod] ?? '✨'}</span>)}</span>
           <span className="mc-arow">{f.moveRule}</span>
         </span>

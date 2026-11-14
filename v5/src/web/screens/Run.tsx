@@ -17,7 +17,7 @@
 
 import { memo, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { FightHit, Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
-import { P, checkPreview, choices, maxHp, modLabel, nextFight, restClear, step, styleOf } from '../../engine/index';
+import { P, attackOf, bestSkill, checkPreview, choices, improvisedText, maxHp, modLabel, nextFight, restClear, step, styleOf } from '../../engine/index';
 import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, mercImg, pct, stillPose, tokenLabel, type Act, type Pose } from '../look';
 import { Face, HpBar, Sprite, Stars, preloadArt, preloadUnit } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
@@ -227,7 +227,7 @@ function Overhead({ a, fight, alt, children }: { a: Actor; fight: boolean; alt: 
       <span className={`aname${a.boss ? ' r-boss' : ' r-hov'}`}>{a.boss ? `☠ ${a.name}` : a.name.split(' ')[0]}</span>
       {fight && a.side === 'merc' && a.move && (
         <span className="r-plate" {...tip(plateTip(a))}>
-          {a.cls && CLASS_IMG[a.cls] ? <img src={CLASS_IMG[a.cls]} alt={a.cls} /> : <span className="r-noc" aria-label="No combat skill">✊</span>}
+          {a.cls && CLASS_IMG[a.cls] && <img src={CLASS_IMG[a.cls]} alt={a.cls} />}
           <span className="r-mv">{a.move}</span>
         </span>
       )}
@@ -261,13 +261,13 @@ function reasonTag(h: FightHit, first: boolean, counter: boolean, sure: boolean)
   return undefined;
 }
 
-/** How a unit's attack moves (D-0556 item 8): Melee, no-skill mercs and every foe lunge; Ranged and Spirit fly a bolt; Magic a wave. */
+/** How a unit's attack moves (D-0556 item 8): Melee and every foe lunge; Ranged and Spirit fly a bolt; Magic a wave. */
 const motionOf = (cls: string | null | undefined): 'lunge' | 'bolt' | 'wave' => (cls === 'Magic' ? 'wave' : cls === 'Ranged' || cls === 'Spirit' ? 'bolt' : 'lunge');
 
-/** The name plate's tip: who, the class, the move and the mods on its one attack. */
+/** The name plate's tip: who, the class, the move and the mods on its one attack (D-0631: an improvised one says so, −50%). */
 function plateTip(a: Actor): string[] {
-  const b = a.merc?.battle[0];
-  return [a.name, a.cls ? `${a.cls}: ${a.move ?? ''}` : `No combat skill: ${a.move ?? 'a plain hit'}`, b?.mods.length ? `Mods: ${b.mods.map(modLabel).join(', ')}` : null, (b && a.merc && styleOf(a.merc)?.skin) || null].filter((x): x is string => !!x);
+  const b = a.merc && attackOf(a.merc), imp = !!a.merc && !a.merc.battle.length;
+  return [a.name, `${a.cls ?? ''}: ${a.move ?? ''}`, imp ? `Improvised with ${bestSkill(a.merc!)}: ${improvisedText()}` : null, b?.mods.length ? `Mods: ${b.mods.map(modLabel).join(', ')}` : null, (!imp && a.merc && styleOf(a.merc)?.skin) || null].filter((x): x is string => !!x);
 }
 
 /** The result card at a fight's end (D-0556 item 8): the outcome, then one row per merc with small bars for damage dealt, taken

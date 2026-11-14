@@ -99,7 +99,6 @@
 .run .r-plate { display: inline-flex; align-items: center; gap: 3px; max-width: min(10.5em, 9.5vw); padding: 1px 7px 1px 2px; border-radius: var(--r-pill);
   background: rgba(20, 18, 15, .8); color: #fff; font: 600 var(--t-xs)/1.25 var(--body); white-space: nowrap; }
 .run .actor.merc .r-plate img { width: 18px; height: 18px; flex: none; transform: none; animation: none; filter: none; } /* not the sprite's pose moves */
-.run .r-plate .r-noc { width: 18px; text-align: center; font-family: "Game Emoji", var(--body); }
 .run .r-plate .r-mv { overflow: hidden; text-overflow: ellipsis; }
 
 /* the attack bar: fills from the unit's last action to its next; a push jumps it back, a rally forward */

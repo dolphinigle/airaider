@@ -143,11 +143,11 @@ export const typeLabel = (t: DamageType | null | undefined): string => (!t ? 'no
 export const MAGIC_TYPES = ['Fire', 'Frost', 'Lightning', 'Chaos'] as const satisfies readonly DamageType[];
 
 /**
- * D-0556 item 13a, version 4: the 18 moves, each class with its own pool (plain names; the AI renames them in game), and the
- * no-skill merc's plain hit. A move is its class's rule with one twist; its numbers are P.fight.moves (the toy's
+ * D-0556 item 13a, version 4: the 18 moves, each class with its own pool (plain names; the AI renames them in game; D-0631: a merc
+ * with no combat skill is dealt one too, improvised). A move is its class's rule with one twist; its numbers are P.fight.moves (the toy's
  * docs/mocks/combat-overhaul/core.js STYLES), the class's P.fight.classes. `rule` is the twist in plain words for both UIs and the AI.
  */
-export const MOVES: Record<string, { cls: BattleSkill | null; name: string; rule: string }> = {
+export const MOVES: Record<string, { cls: BattleSkill; name: string; rule: string }> = {
   'guarded-strike': { cls: 'Melee', name: 'Guarded Strike', rule: 'takes even less damage (40% less instead of 20%)' },
   'cleaving-strike': { cls: 'Melee', name: 'Cleaving Strike', rule: 'the swing also hits the next foe for half' },
   'quick-strikes': { cls: 'Melee', name: 'Quick Strikes', rule: 'twice as fast, half the hit' },
@@ -166,7 +166,6 @@ export const MOVES: Record<string, { cls: BattleSkill | null; name: string; rule
   'soothing-strike': { cls: 'Spirit', name: 'Soothing Strike', rule: 'heals every hurt fighter a little' },
   'warding-strike': { cls: 'Spirit', name: 'Warding Strike', rule: 'blocks part of the next hit on the front fighter' },
   'rallying-strike': { cls: 'Spirit', name: 'Rallying Strike', rule: "pushes the others' attack bars forward" },
-  plain: { cls: null, name: 'Improvised Strike', rule: 'one plain hit at half strength, with their best skill' },
 };
 /** D-0556 item 1: each class's one rule in plain words (both UIs and the AI). */
 export const CLASS_RULE: Record<BattleSkill, string> = {

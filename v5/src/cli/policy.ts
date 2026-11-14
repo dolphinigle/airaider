@@ -674,8 +674,10 @@ function prestigeAct(s: GameState): Act | null {
   // (the Morale upgrades cost Prestige) and the Library's Prestige flat, with 6,000 gold banked
   // with an entry switched off (by this or a dip), a Prestige building's research the free Prestige now covers comes first, before
   // any re-enable spends it (the goal's ranking drops once the wall lifts, so without this the disable and enable looped)
+  // (read from every candidate, not the scored list: with the wall freed the research's wall push goes and it fell off the list, so the
+  // re-enable took the Prestige back and the next Disable freed it again: D-0631's golden, seed 1 week 48, 600 picks)
   if (es.some(e => e.disabled)) {
-    const r = candidates(s).find(c => c.kind === 'research' && category(c.building) === 'Prestige' && !c.short.length);
+    const r = rawCandidates(s).find(c => c.kind === 'research' && category(c.building) === 'Prestige' && !c.short.length);
     const a = r && listed(s, { screen: 'research' }, { t: 'research', building: r.building });
     if (a) return a;
   }

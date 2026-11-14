@@ -37,9 +37,9 @@ A merc has 0, 1 or 2 combat skills; only the higher star fights (a tie: the firs
 | Ranged | DEX | shoots the front foe | never dodged (Evasive does not cut it); never touches | −10% damage at the front, +10% behind | 1.5 s, 195 (D-0582, was 205) |
 | Magic | INT | hits every foe, with its element (the AI's pick of two dealt, D-0562) | its type is its damage type | none | 5 s, 110 to each foe |
 | Spirit | CHA | hits the front foe (no type: never weak, resisted or immune) | its move helps the squad; a Spirit merc is never healed or warded | none | 3.5 s, 110 |
-| No combat skill | its best skill | one plain hit on the front foe at half strength; touches | none | none | 2.4 s, 100 |
+| No combat skill (D-0631) | its best skill's | an improvised attack: the class its best skill's attribute pairs with (STR Melee, DEX Ranged, INT Magic, CHA Spirit; CON, which no class pairs with, Melee), a move from that class's pool, at half effectiveness | its class's, at half | its class's | its class's |
 
-- **The place passive** (D-0583, the designer): the front is the first living merc, the one the foes hit; every other living merc is behind. It is read at each attack, so when the front merc falls the next one fights at the front from then on; a merc alone is at the front. One number a class (`P.fight.classes.<class>.front`): the hit × (1 + front) at the front, × (1 − front) behind; counters and cleaves follow their hit. The estimate counts it and the auto-player tries the order with Melee first and Ranged last. Shown as data: the class rule line on the merc card, a ⚔ ▲10 / ▼10 chip by each squad slot (text UI: `+10%` / `−10%` after the name). Claude's reading (build): Spirit and the plain hit have none, as Magic.
+- **The place passive** (D-0583, the designer): the front is the first living merc, the one the foes hit; every other living merc is behind. It is read at each attack, so when the front merc falls the next one fights at the front from then on; a merc alone is at the front. One number a class (`P.fight.classes.<class>.front`): the hit × (1 + front) at the front, × (1 − front) behind; counters and cleaves follow their hit. The estimate counts it and the auto-player tries the order with Melee first and Ranged last. Shown as data: the class rule line on the merc card, a ⚔ ▲10 / ▼10 chip by each squad slot (text UI: `+10%` / `−10%` after the name). Claude's reading (build): Spirit has none, as Magic.
 - **The founder's class** is Melee, Ranged or Magic, never Spirit (D-0556 item 12).
 - **STR's fight-wide damage and DEX's cooldown bonus are cut;** the attribute works through its class skill; CON still gives HP (D-0556 item 5).
 
@@ -69,12 +69,12 @@ A fighter's rules are its class row with its move's row over it (D-0561 item 1).
 | | Rallying Strike | pushes the others' attack bars forward 20% of their cooldown (D-0582, was 16%) | 100%/s |
 
 - **Spirit's help rides on its attack** (D-0556 item 11): no heal without a hit; help never reaches a Spirit merc (heals, wards and rallies); a new ward replaces the old one.
-- **A merc with no combat skill** gets no deal: one plain hit (Improvised Strike, the AI names it from the best skill).
+- **A merc with no combat skill improvises** (D-0631, the designer: "the improvised skill should be from the same pool as original, just at half effectiveness"): it is dealt an attack the way a fighter is (a class from its best skill's attribute, three moves of that class's pool, mods by its best skill's star, two elements for Magic; hashed from the seed and the merc, no rng draw; dealt once, again only when the reveal call's picks change its skills), and the AI picks and names it in the same fight call (no style, no weapon: its look stays its work skill's). It fights at its best skill's level, and everything the attack does is × `P.fight.improvised` (0.5): its hit, so its damage, heals, wards, counters and cleaves; its class's and move's Tough; its pushes, rallies and Withering Blast's no-heal time. Its mods' own effects (Guarded, Evasive, Quick, Keen, Accurate, Wounding's 3 s) and the place passive are not halved (they act on the halved hit or are the mods' own). It is no combat skill: no battle state, no style trait; the art, the top skill, the fighter counts and the squad rules read it as none. Both UIs show it as any attack, with IMPROVISED and −50%.
 
 ## Mods
 
 - **Mods stay as in v5, on the one attack; Leech is deleted** (D-0556 version 3). Count by the combat skill's star (odds table below), the engine deals an offer of about 2 × the count, the AI picks; at most one conversion (D-0294, D-0308).
-- **Not dealt** (D-0561 item 4): Accurate to Ranged; Cleaving to Magic; Warded to Ranged, Magic and Spirit (only Melee and no-skill mercs touch); Wounding beside Withering Blast; any conversion to Magic (its element is picked, D-0562) or Spirit (its hit has no type). A merc with no combat skill has no mods.
+- **Not dealt** (D-0561 item 4): Accurate to Ranged; Cleaving to Magic; Warded to Ranged, Magic and Spirit (only Melee touches); Wounding beside Withering Blast; any conversion to Magic (its element is picked, D-0562) or Spirit (its hit has no type). An improvised attack's mods are dealt the same, by its best skill's star (D-0631).
 - **A mod that changes a hit names itself** on the fight event (D-0561 item 4).
 
 | Mod | Effect (sketch) |
@@ -184,7 +184,7 @@ The engine's events carry everything the stage draws, so no UI reads the engine 
 
 ## Open details
 
-- **Power:** the attack at its plain-fight worth (200%/s for a class, 100 for the plain hit) × base damage, each mod at +10%, × max HP relative to a bare merc of its level: about 20 for a bare Lv 1 fighter, 10 with no combat skill (D-0561 item 10). Claude's reading.
+- **Power:** the attack at its plain-fight worth (200%/s; an improvised one at half, D-0631) × base damage, each mod at +10%, × max HP relative to a bare merc of its level: about 20 for a bare Lv 1 fighter, 10 with no combat skill (D-0561 item 10). Claude's reading.
 - **Cooldown and hit:** the hit uses the move's data cooldown; Quick, Heavy and Tall change only the actual cooldown (Heavy's +65% goes on the hit). Mod bonuses add (Potent, conversion, Heavy, Charging, Slow Start, Focused, Slayer), then crit and the type multiply; Furious Strike's growth and the place passive (D-0583) multiply the hit before them; Spirit's help is a share of the hit before mods and crit. Claude's reading (build).
 - **Tough and Guarded** multiply into the damage a merc takes, from a foe's hit and from Thorns. A ward soaks a foe's hit after them, never Thorns. Claude's reading (build).
 - **Counter Strike** answers each foe hit it takes and does not dodge (a dodged hit is no strike back); the counter has no crit and no help, and it touches (Thorns). Claude's reading (build).
@@ -214,7 +214,7 @@ None.
 6. Melee takes 20% less (Guarded Strike 40%); Ranged is never dodged and never touches; Magic hits every foe with its element, the AI's pick of two dealt (D-0562); Spirit's hit has no type and its help rides on it, never reaching a Spirit merc (D-0556).
 7. The 18 moves follow the toy's rules (cleave, counter, rage, two, weakest, push, no-heal, heal, regrow, ward, rally) (D-0556 item 13a).
 8. Mods: at most 5, at most one conversion, never to the attack's own type; no Leech; D-0561 item 4's exclusions hold (D-0294, D-0556).
-9. A merc has 0, 1 or 2 combat skills and only the higher star fights; a merc with none hits plainly at half strength with its best skill (D-0556 item 1, D-0585).
+9. A merc has 0, 1 or 2 combat skills and only the higher star fights; a merc with none improvises with its best skill: a move from its class pool at half effectiveness (D-0556 item 1, D-0585, D-0631).
 10. The clock starts at 30 s (40 s with a boss) with an event, and grows every foe hit 9% a second past it (D-0575); a fight at 240 s is lost (D-0561 item 6).
 11. A sure hit is never cut by Evasive; Evasive cuts the next hit on a foe by 75% and renews every 4 s (D-0295).
 12. Foes never dodge; a merc's dodge is rolled per hit it takes (D-0293, D-0315).
