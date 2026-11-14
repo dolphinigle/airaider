@@ -44,6 +44,12 @@ Add factions later; requests could come from named factions and connect to relat
 
 The designer, during the 2026-11-14 playtest, verbatim: "add a future todo: merc relationship". Nothing more was said about its shape. Related ideas already on record and not built: events that involve certain mercs (NOW.md, idea only); the quest and end-of-week dialogue already lets mercs answer and name each other (D-0358, D-0590). The design (what a relationship is, what it changes, how it is shown) is the designer's to open.
 
+## FT-008 — Body type as a trait
+
+**Status:** future todo, a question to settle, not designed · **Reported:** 2026-11-14
+
+The designer, during the 2026-11-14 playtest, verbatim: "also pls add to TODO whether we want to add body type to traits." What exists: every picture in the unit art table (E-0208, 540 rows) has a `body` (hunk, curvy, slender, bara, voluptuous, musclegut, athletic, bear, lean, thick, mature); a merc's body traits in the game (Strong / Weak, Tough / Frail, Fat / Skinny and the like, with attribute shifts) are rolled apart from the picture, so a merc rolled Fat can be drawn slender. The question: whether the picture's body type becomes a trait (shown, perhaps with an effect), and whether the rolled body traits should follow the picture. Related: D-0615's question of whether the picture's archetype becomes the merc's personality.
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.
