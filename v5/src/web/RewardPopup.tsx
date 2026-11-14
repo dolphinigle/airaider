@@ -40,7 +40,7 @@ export function RewardPopup({ open, onClose, title, art, headline, lines, childr
           <h2 className="rwp-title">{title}</h2>
           {art != null && (
             <div className="rwp-art">
-              <span className="rwp-rays" aria-hidden="true" />
+              <span className="rwp-raybox" aria-hidden="true"><span className="rwp-rays" /></span>
               <span className="rwp-burst" aria-hidden="true" />
               <span className="rwp-pic">{art}</span>
             </div>

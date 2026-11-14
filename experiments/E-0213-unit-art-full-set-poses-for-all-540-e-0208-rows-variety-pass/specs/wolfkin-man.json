@@ -968,9 +968,9 @@
    },
    "work": {
     "trade": "Athletics",
-    "pose": "crouched with his feet wide, digging a sand pit with both clawed paws like a hound, sand flying back between his legs, eyes bright",
-    "a": "the right paw scooping, the left braced",
-    "b": "the left paw scooping, sand spraying behind him"
+    "pose": "standing with his bare feet apart, digging a small post hole in the yard with a spade in his furry clawed paws, eyes bright",
+    "a": "one bare foot stamped on the spade, its blade sunk into the ground before his toes, both furry clawed paws on the handle",
+    "b": "standing straight, the spade lifted to his chest in both furry clawed paws, a small clod of earth tipping off it, a toothy grin"
    }
   },
   "_kit": []
@@ -2273,15 +2273,15 @@
    "serious": "feet planted wide, the staff gripped upright in both paws in front of him, ears flat, a low growl to the right, the wolverine bristling in front of his boots",
    "leisure": "standing loose with his feet apart, cradling the wolverine in his big arms and scratching it behind the ears, murmuring to it, a shy smile, the staff leaning upright against his side",
    "rest": {
-    "pose": "lying curled on his side facing right, knees drawn up, the wolverine curled asleep against his belly, his arm round it, the staff laid on the ground behind him",
+    "pose": "sitting on the ground with his knees drawn up, the knee-high wolverine curled asleep in his lap, his arms round it, the staff leaning upright against his side",
     "a": "dozing, eyes shut, the chest rising slowly",
     "b": "one ear twitching, one eye cracked open at the wolverine"
    },
    "work": {
     "trade": "Survival",
-    "pose": "standing loose with his feet apart, the staff leaning upright against his side, picking wild berries into one small basket in the crook of his arm, the knee-high wolverine begging at his boots",
-    "a": "one berry picked at chest height",
-    "b": "one berry dropped down to the wolverine, a shy smile"
+    "pose": "standing loose with his feet apart, the gnarled staff held upright in his left paw, one small basket hanging from that forearm, picking wild berries, the knee-high wolverine begging at his boots",
+    "a": "reaching up with his right paw to pick one berry at head height, the staff upright in his left paw, the wolverine at his boots",
+    "b": "bent down, one berry dropped to the knee-high wolverine at his boots, the staff upright in his left paw, a shy smile"
    },
    "windup": "feet set apart, the staff drawn back in both paws, the wolverine crouched low in front of him, ready to spring"
   },
@@ -2358,14 +2358,14 @@
    "leisure": "standing with his feet apart, holding one carved mask in front of his muzzle like a puppet and peeking round it with a wink, the mask staff leaning upright against his belly",
    "rest": {
     "pose": "sitting cross-legged on the ground, the mask staff leaning upright against him, dozing with his chin on his chest, the tiny masks on his coat clinking as he breathes",
-    "a": "a slow breath, the masks clinking",
-    "b": "a hammy, loud snore"
+    "a": "a slow breath, the masks clinking, the mask staff leaning against him",
+    "b": "a hammy, loud snore, the mask staff still leaning against him"
    },
    "work": {
     "trade": "Crafting",
     "pose": "sitting cross-legged, the mask staff leaning upright against his shoulder, scooping out one wooden bowl in his lap with a curved gouge, humming, an easy crooked grin",
-    "a": "the gouge pushed into the bowl",
-    "b": "a curl of wood lifted out, a wink"
+    "a": "the curved gouge in his right paw pushed into the wooden bowl held in his lap",
+    "b": "the curved gouge lifted out to shoulder height in his right paw, a curl of wood flying off it, the bowl in his left paw, a wink"
    }
   },
   "_kit": [
@@ -2787,9 +2787,9 @@
    },
    "work": {
     "trade": "Tailoring",
-    "pose": "standing with his feet apart, one hip cocked, the silver shears tucked in his vest pocket, stitching a sleeve onto one shirt held up at chest height, a smug look",
-    "a": "the needle drawn through with a flourish",
-    "b": "the shirt held up and admired, a smug smirk"
+    "pose": "standing with his feet apart, one hip cocked, the silver shears tucked in his vest pocket, stitching a sleeve onto one shirt held at his chest in his left paw, a smug look",
+    "a": "the needle pushed into the shirt's sleeve at his chest, the shirt in his left paw",
+    "b": "the needle pulled out at arm's length to the side with a long thread, the shirt still in his left paw, a smug smirk"
    }
   },
   "_kit": [
@@ -3347,9 +3347,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "standing with his feet apart, the long dagger at his hip and the clay smoke pot on his belt, pouring red wine from one bottle into one glass with a tired flourish",
-    "a": "the bottle tipped with a flourish, wine pouring into the glass",
-    "b": "the bottle lowered, the full glass offered out to the right, a tired half-smile"
+    "pose": "standing with his feet apart, the long dagger sheathed at his right hip, the clay smoke pot hanging by its cord at his left hip, pouring red wine from one bottle for the salon",
+    "a": "standing tall, the wine bottle lifted to shoulder height in his right paw, pouring a long stream into the glass held low in his left, the dagger and smoke pot at his hips",
+    "b": "a low courtly bow, the full glass offered out to the right in his left paw, the bottle held against his chest in his right, the dagger and smoke pot at his hips, a tired half-smile"
    }
   },
   "_kit": [

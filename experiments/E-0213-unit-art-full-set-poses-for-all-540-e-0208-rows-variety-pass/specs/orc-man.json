@@ -951,9 +951,9 @@
    },
    "work": {
     "trade": "Crafting",
-    "pose": "standing with his bare feet apart, the oar leaning upright against his shoulder, hollowing out one wooden cup held at his chest with a hooked knife, a dry scowl",
-    "a": "the hooked knife dug into the cup",
-    "b": "twisted out, a curl of wood dropping"
+    "pose": "standing with his bare feet apart, the long oar planted upright beside him with its iron-shod blade by his foot, knocking together one small stool with a wooden mallet, a dry scowl",
+    "a": "bent over the small stool at his feet, the wooden mallet drawn back beside his head, the oar upright beside him",
+    "b": "the wooden mallet struck down onto the small stool's leg joint, the oar upright beside him, a dry grunt"
    }
   },
   "_kit": [
@@ -1020,9 +1020,9 @@
    },
    "work": {
     "trade": "Crafting",
-    "pose": "standing side-on with his feet apart, the longbow slung on his back, one short wooden handle braced against his hip, shaving it smooth with a spokeshave, a broody squint",
-    "a": "the spokeshave at the top of the handle",
-    "b": "drawn down, a thin curl falling, a sardonic snort"
+    "pose": "standing with his feet apart, the longbow slung on his back, smoothing one short plank on a knee-high sawhorse before his boots with a wooden hand plane, a broody squint",
+    "a": "bent forward, both hands pushing the wooden hand plane to the far end of the short plank on the sawhorse",
+    "b": "standing upright, the wooden hand plane drawn back to the near end of the short plank, a long curl of shaving falling, a sardonic snort"
    }
   },
   "_kit": [
@@ -1229,9 +1229,9 @@
    },
    "work": {
     "trade": "Artistry",
-    "pose": "standing with his bare feet apart, the blunderbuss leaning upright against his leg, stamping out a sea shanty and pounding one fist on his chest in time, singing loud",
-    "a": "one bare foot stamped, mouth wide on the chorus",
-    "b": "the other foot stamped, a roguish wink"
+    "pose": "standing with his bare feet apart, the brass blunderbuss slung muzzle-up on his back, dancing a stomping hornpipe to a sea shanty, singing loud",
+    "a": "crouched low on both bare feet, both hands slapping his knees, the blunderbuss on his back, mouth wide on the chorus",
+    "b": "sprung up on one bare foot, the other knee kicked up to his waist, one fist pumped at chest height, the blunderbuss on his back, a roguish wink"
    }
   },
   "_kit": [
@@ -1706,7 +1706,7 @@
   "poses": {
    "splash": "feet planted wide, the crimson blood glaive gripped upright in one fist, the other arm flung out to the side with the bone knife as if shielding someone behind him, a sour sneer at the viewer",
    "idle": "slouched, weight back, head cocked, the bone knife held low in reverse grip in his right hand, a drop of blood floating over his cupped left palm at chest height, a sour look right",
-   "windup": "feet set apart, the crimson blood glaive formed in one hand and angled down behind him, ready to sweep, the bone knife in the other",
+   "windup": "feet set apart, the crimson blood glaive formed in his right hand and held upright before his body, its blade beside his face, ready to sweep, the bone knife low in his other hand",
    "attack": "standing on the left, the hovering crimson blood glaive swung in a long level sweep to the right at full reach, a red arc trail ending inside the box, the bone knife in his other hand",
    "hurt": "knocked back onto his rear foot, one bandaged forearm raised, the bone knife low, a sour grimace, the bandage wraps torn loose across his chest, the capelet and a legging torn",
    "victory": "feet apart, the bone knife low in one hand, rolling his eyes with a sour scoff, his other hand flicking dismissively at hip height",
@@ -1719,9 +1719,9 @@
    },
    "work": {
     "trade": "Doctor",
-    "pose": "standing with his feet apart, cutting one long strip of linen bandage off a small roll with the bone knife, the roll held in his other hand, a sour look",
-    "a": "the bone knife set at the linen",
-    "b": "one strip sliced free and draped over his wrist, a sour huff"
+    "pose": "standing with his feet apart, cutting long strips of linen bandage off one small roll with the bone knife, the roll held in his other hand, a sour look",
+    "a": "the linen roll held up at chest height in his left hand, the bone knife set at its edge",
+    "b": "the bone knife drawn down to his hip, one long strip of linen sliced free and hanging from the roll in his left hand, a sour huff"
    }
   },
   "_kit": [
@@ -2837,9 +2837,9 @@
    },
    "work": {
     "trade": "Artistry",
-    "pose": "standing with his ankles crossed and his hip cocked, strumming the carved lute against his chest and singing a ballad about himself, head tipped back, eyes closed",
-    "a": "the strum swept down, mouth wide on a high note",
-    "b": "a flick of the hair between verses, a vain smirk"
+    "pose": "standing with his ankles crossed and his hip cocked, strumming the carved lute against his chest and singing a ballad about himself, head tipped back",
+    "a": "standing tall with his ankles crossed, the carved lute at his chest, the strumming hand swept down, mouth wide on a high note",
+    "b": "dropped onto one knee, the carved lute tilted up at his chest, the strumming hand flung up beside his head, a vain smirk"
    }
   },
   "_kit": [

@@ -855,9 +855,9 @@
    },
    "work": {
     "trade": "Athletics",
-    "pose": "feet planted wide, splitting firewood with a long splitting maul in both hands, one log standing on a low stump before his boots, taped fists on the haft",
-    "a": "the maul drawn up to chest height, the log standing on the stump",
-    "b": "the maul struck down, the log burst in two halves on the stump"
+    "pose": "feet planted wide, splitting firewood with a long splitting maul in both taped fists, one whole short log standing upright on a low stump right before his boots",
+    "a": "standing tall, the long splitting maul drawn up to chest height, one whole short log standing upright on the low stump before his boots",
+    "b": "bent forward, the long splitting maul struck down, the short log burst in two halves falling off the low stump"
    }
   },
   "_kit": []
@@ -1329,7 +1329,7 @@
    "hurt": "knocked back onto his rear foot, the launcher hugged upright to his belly, a yelp, the quilted jacket burst open over his scaled chest and belly, stuffing puffing from a torn sleeve, a trouser leg torn",
    "victory": "feet apart, the launcher upright at his side, a small burning sparkler in his other fist waved in a circle at head height, laughing",
    "serious": "feet planted, the launcher held upright before him, one claw hovering over its fuse, the grin gone and the eyes narrowed right, a wisp of smoke from the muzzle",
-   "leisure": "dancing a happy jig on one foot, both arms swinging at shoulder height, the launcher slung across his back by its strap, laughing",
+   "leisure": "dancing a happy jig on one foot beside the bamboo launcher planted upright at his side, one claw gripping it, the other arm swinging at shoulder height, laughing",
    "rest": {
     "pose": "sitting with his legs stretched out and crossed at the ankle, eating a big slice of wedding cake from his palm, the launcher leaning upright beside him",
     "a": "a huge bite, frosting on his snout",
@@ -1337,9 +1337,9 @@
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "kneeling on one knee, the launcher slung across his back by its strap, swirling one round flask of fizzing red potion over a small brass burner at his knee, grinning",
-    "a": "the flask swirled over the blue flame",
-    "b": "the flask held up at chest height, red sparks fizzing inside, a delighted laugh"
+    "pose": "kneeling on one knee, the bamboo launcher planted upright beside him, the rocket quiver on his back, heating one round flask of red potion over a small brass burner at his knee",
+    "a": "hunched low, the one flask held in his scaled claw over the burner's blue flame at his knee",
+    "b": "sat up tall, the same one flask lifted to eye level, red sparks fizzing inside, the burner's flame bare at his knee, a delighted laugh"
    }
   },
   "_kit": [
@@ -1685,9 +1685,9 @@
    },
    "work": {
     "trade": "Mining",
-    "pose": "kneeling on one knee, smashing open one rock at his knee with the stone orb gripped in his fist, the other three orbs circling him, a possessive glare",
-    "a": "the stone orb raised to chest height",
-    "b": "struck down, the rock cracked open on a glittering gem, a greedy grin"
+    "pose": "kneeling on one knee, cracking open one fist-sized rock in front of his boots with the stone orb in his right fist, the fire, ice and storm orbs circling his horns, a possessive glare",
+    "a": "upright on his knee, the one stone orb drawn back up to his chin, the fist-sized rock whole in front of his boots, three orbs at his horns",
+    "b": "hunched forward, the one stone orb smashed down on the fist-sized rock, cracked open on a glittering gem, a greedy grin"
    }
   },
   "_kit": [
@@ -1754,9 +1754,9 @@
    },
    "work": {
     "trade": "Intimidation",
-    "pose": "standing with his feet apart, the obsidian dagger in his right hand, cracking a whipping crimson blood chain from it down at the ground to the right, a thin cruel smile",
-    "a": "the blood chain drawn back coiling at his side",
-    "b": "cracked down low to the right, a thin cruel smile"
+    "pose": "standing with his feet apart, the obsidian dagger held point-up in his right fist at his hip, cracking a whipping crimson blood chain from his left scaled hand, a thin cruel smile",
+    "a": "his left scaled hand drawn back up beside his ear, the blood chain hanging in loops from it, the obsidian dagger point-up at his right hip",
+    "b": "his left arm swung down and out, the blood chain cracked down onto the ground before his boots in a crimson splash, the obsidian dagger still point-up at his right hip"
    }
   },
   "_kit": [
@@ -2101,9 +2101,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "kneeling on one knee, the long iron staff laid beside him, the gold reliquary hanging at his belt, picking mountain herbs into one small basket at his knee, serene",
-    "a": "one herb sprig pinched off",
-    "b": "dropped into the basket, a calm nod"
+    "pose": "kneeling on one knee, the iron staff planted upright beside him, the gold reliquary hanging at his chest, his tail curled round his boots, picking mountain herbs into one small basket at his hip",
+    "a": "bent low, his scaled claw pinching off one herb sprig at the ground before his knee, the gold reliquary swinging at his chest",
+    "b": "sat up straight on his knee, the herb sprig dropped into the small basket at his hip, the gold reliquary at his chest, a calm nod"
    }
   },
   "_kit": [
@@ -2158,7 +2158,7 @@
   "poses": {
    "splash": "feet apart, arms folded high, the heavy greatsword planted point-down beside him, the small cat-sized ghostly ancestor dragon perched on his wing pauldron ranting in his ear while he stares stone-faced at the viewer",
    "idle": "feet planted wide, the greatsword held point-down at his right side by the grip, its tip near his boot, the small ghostly ancestor dragon perched on his wing pauldron, a stern stare right",
-   "windup": "feet set wide, the greatsword drawn back at his right hip in both hands, its point angled up toward the right, the small ghostly ancestor dragon rearing on his pauldron, roaring advice",
+   "windup": "feet set wide, the greatsword held upright in both hands at his right side, its blade standing straight up beside his head, ready to swing right, the small ghostly ancestor dragon rearing on his pauldron, roaring advice",
    "attack": "a long lunging thrust of the greatsword to the right in both hands, the small ghostly ancestor dragon flying ahead of the blade breathing violet spirit fire, both ending inside the box",
    "hurt": "staggered back onto his rear foot, the greatsword upright before him to block, a grimace, the tabard torn and the breastplate straps snapped off his scaled chest, the small ghostly ancestor dragon clinging to his pauldron",
    "victory": "feet apart, the greatsword planted point-down beside his boot, one hand pushing the gloating small ghostly ancestor dragon's snout away from his ear, a dry, flat look",
@@ -2171,9 +2171,9 @@
    },
    "work": {
     "trade": "Lore",
-    "pose": "standing with his feet apart, the greatsword leaning upright against his hip, writing in one open ledger on his forearm with a quill, the small ghostly ancestor dragon dictating from his wing pauldron",
-    "a": "the quill scratching a line in the ledger, brow ridge lowered",
-    "b": "the quill stopped on the ledger page, a flat stare at the ancestor"
+    "pose": "standing with his feet apart, the greatsword planted point-down beside his boot, sealing a record in one open ledger with a brass seal stamp, the small ghostly ancestor dragon dictating from his wing pauldron",
+    "a": "standing upright, the brass seal stamp drawn up to his chin in his right claw, the ledger open on his left forearm",
+    "b": "hunched forward, the brass seal stamp pressed down hard on the ledger page, a red seal mark, a flat stare at the ancestor"
    }
   },
   "_kit": [
@@ -3149,17 +3149,17 @@
    "hurt": "knocked back onto his heel, the map case hugged to his chest, the dividers in his fist, maps spilling from the coat pockets, an outraged huff, the coat torn open over his scaled chest, the hat brim torn",
    "victory": "feet together, snapping the brass dividers shut with a click, the map case under his arm, a pompous, satisfied sniff with his snout raised",
    "serious": "feet apart, tapping the brass dividers sharply against the map case held in his other hand, a stern, disapproving glare right",
-   "leisure": "sitting on his heels, sharpening a pencil to a perfect point with a small knife and inspecting it, the map case beside him, the dividers in a coat pocket",
+   "leisure": "sitting on his heels, sharpening a pencil to a perfect point with a small knife in his scaled clawed hands and inspecting it, the map case beside him, the dividers in a coat pocket",
    "rest": {
-    "pose": "sitting primly on the map case stood on its end, knees together and boots side by side, fanning himself with one folded map, the dividers in a coat pocket",
+    "pose": "sitting primly on the map case stood on its end, knees together and boots side by side, fanning himself with one folded map in his scaled clawed hand, the dividers in a coat pocket",
     "a": "fanning fast, cheeks puffed",
     "b": "fanning slowly, eyes closed"
    },
    "work": {
     "trade": "Lore",
-    "pose": "standing with his feet apart, the brass-bound map case held level on his forearm as a desk, inking a fair copy of a map onto a sheet there, the brass dividers in a pocket",
-    "a": "the pen drawing a coastline on the map sheet, lips pursed",
-    "b": "the pen lifted off the map sheet, one brow ridge raised at the line"
+    "pose": "standing with his feet apart, the brass-bound map case on his left forearm as a desk, inking a map on it with a pen in his scaled clawed hand, the dividers in a pocket",
+    "a": "head bowed, the pen in his scaled claw drawing a coastline on the map sheet, lips pursed",
+    "b": "straightened up, his scaled clawed hand holding the pen back at arm's length, one brow ridge raised at the map sheet"
    }
   },
   "_kit": [
@@ -3299,9 +3299,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "standing with his feet apart, the curved dagger at his hip and the jeweled idol tucked in a pouch strap, dealing playing cards from one deck in his claws with quick flicks to the right",
-    "a": "one card flicked off the deck to the right",
-    "b": "the next card flicked off the deck, a sly smirk"
+    "pose": "standing with his feet apart, the curved dagger at his hip and the jeweled idol hanging from his belt on a cord, showing off a card shuffle for the salon's nobles, a sly smirk",
+    "a": "standing tall, his claws spread wide apart at chest height, a long arc of cards springing from one claw to the other, the idol at his belt",
+    "b": "bowed low at the waist, the squared deck fanned out to the right in one claw for a noble to pick, the other claw behind his back, the idol at his belt"
    }
   },
   "posture": "crouching",

@@ -12,7 +12,9 @@
 .rwp.wide { width: auto; min-width: min(480px, 100%); max-width: min(940px, 100%); }
 .rwp.loud { border-color: var(--gold-l); box-shadow: 0 0 0 2px color-mix(in srgb, var(--gold-l) 35%, transparent), 0 0 44px 8px color-mix(in srgb, var(--gold-l) 45%, transparent), 0 16px 48px rgba(0, 0, 0, .5); }
 .rwp:focus { outline: none; }
-.rwp-scroll { flex: 1 1 auto; min-height: 0; overflow: auto; overscroll-behavior: contain; display: grid; justify-items: center; text-align: center;
+/* scrolls down only; the turning rays sit in a still round box (.rwp-raybox): a turning square's corners reached past the content
+   and the scroll bar came and went with the turn (the designer, 2026-11-14: "if i hover over the popup, it sometimes show scroll bar") */
+.rwp-scroll { flex: 1 1 auto; min-height: 0; overflow-x: hidden; overflow-y: auto; overscroll-behavior: contain; display: grid; justify-items: center; text-align: center;
   gap: var(--s2); padding: var(--s5) var(--s4) var(--s3); }
 .rwp-title { margin: 0; font: 700 var(--t-2xl)/1.15 var(--display); color: var(--gold-l); letter-spacing: .02em; text-shadow: 0 2px 0 rgba(0, 0, 0, .35); overflow-wrap: anywhere; }
 .rwp.loud .rwp-title { font-size: 2.6rem; }
@@ -20,11 +22,13 @@
 /* the big picture: rays (a turning conic fan), a burst (a ring that flares once), the picture popping in */
 .rwp-art { position: relative; width: 180px; height: 180px; display: grid; place-items: center; margin: var(--s1) 0; }
 .rwp.loud .rwp-art { width: 220px; height: 220px; }
-.rwp-rays { position: absolute; inset: -30%; border-radius: 50%; pointer-events: none;
+.rwp-raybox { position: absolute; inset: -30%; border-radius: 50%; overflow: hidden; pointer-events: none; }
+.rwp.loud .rwp-raybox { inset: -42%; }
+.rwp-rays { position: absolute; inset: 0; border-radius: 50%; pointer-events: none;
   background: repeating-conic-gradient(from 0deg, color-mix(in srgb, var(--gold-l) 38%, transparent) 0deg 9deg, transparent 9deg 24deg);
   -webkit-mask-image: radial-gradient(circle, #000 18%, transparent 68%); mask-image: radial-gradient(circle, #000 18%, transparent 68%);
   animation: rwp-turn 14s linear infinite; }
-.rwp.loud .rwp-rays { background: repeating-conic-gradient(from 0deg, color-mix(in srgb, var(--gold-l) 60%, transparent) 0deg 8deg, transparent 8deg 18deg); inset: -42%; }
+.rwp.loud .rwp-rays { background: repeating-conic-gradient(from 0deg, color-mix(in srgb, var(--gold-l) 60%, transparent) 0deg 8deg, transparent 8deg 18deg); }
 .rwp-burst { position: absolute; inset: 12%; border-radius: 50%; pointer-events: none;
   background: radial-gradient(circle, color-mix(in srgb, var(--gold-l) 70%, white) 0%, color-mix(in srgb, var(--gold-l) 35%, transparent) 40%, transparent 70%);
   animation: rwp-burst .9s ease-out both; }
@@ -59,6 +63,7 @@
 .rwp-ulv .from { color: var(--dark-muted); font-size: var(--t-lg); }
 .rwp-ulv .to { font-size: 2rem; animation: rwp-pop .5s .35s cubic-bezier(.2, 1.8, .4, 1) both; display: inline-block; }
 .rwp-ugain { display: grid; gap: 2px; width: 100%; font: 400 var(--t-sm) var(--mono); color: var(--dark-ink); }
+.rwp-ugain > span > span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .rwp-ugain > span { white-space: nowrap; display: flex; justify-content: space-between; gap: var(--s2); padding: 2px var(--s2); border-radius: var(--r-sm); background: var(--dark-2); }
 .rwp-ugain b { color: var(--hp-l); font-weight: 700; }
 

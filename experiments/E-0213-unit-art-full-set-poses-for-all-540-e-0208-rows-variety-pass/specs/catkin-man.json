@@ -742,9 +742,9 @@
    },
    "work": {
     "trade": "Crafting",
-    "pose": "kneeling on one knee with his other boot pinning a plank, sawing its end with a handsaw, the kite shield slung on his back, the broadsword sheathed at his hip, unblinking",
-    "a": "the saw pushed through the plank",
-    "b": "the saw drawn back, a puff of sawdust"
+    "pose": "kneeling on one knee, the kite shield slung on his back, the broadsword planted upright point-down beside his boot, knocking a leg into one small three-legged stool at his knee with a wooden mallet, unblinking",
+    "a": "the wooden mallet drawn up to his chin, the stool leg half in the small stool at his knee, the broadsword upright beside him",
+    "b": "the wooden mallet struck down on the stool leg, driven flush into the small stool at his knee, the broadsword upright beside him"
    }
   },
   "_kit": [
@@ -1158,9 +1158,9 @@
    },
    "work": {
     "trade": "Artistry",
-    "pose": "standing with one hip out, the longbow upright in one paw at his side, plucking its string like a harp in a bouncy tune and whistling along, a lopsided grin",
-    "a": "a claw plucking the bowstring, lips pursed in a whistle",
-    "b": "the head bobbed to the beat, a wink"
+    "pose": "dancing a bouncy whistling jig for the room, the longbow slung on his back by its string, his boots stamping in time, his tail swinging, a lopsided grin",
+    "a": "crouched low on bent knees, both paws slapping his thighs, lips pursed in a whistle, the longbow on his back",
+    "b": "sprung up on one boot, the other knee lifted to his hip, one paw flung out at head height, a wink, the longbow on his back"
    }
   },
   "_kit": [
@@ -1438,9 +1438,9 @@
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "sitting on his heels, the blowpipe leaning upright against his shoulder, grinding purple jungle leaves into a salve in one small stone mortar on his knee with a pestle, a cold smirk",
-    "a": "the pestle pressed down into the mortar",
-    "b": "the pestle ground round, a purple smear on its tip"
+    "pose": "sitting on his heels, the long carved blowpipe slung on his back, grinding purple leaves into a salve in one small stone mortar on his knee with one pestle, a cold smirk",
+    "a": "the one pestle lifted to his chin in his right paw, the small stone mortar held on his knee in his left paw",
+    "b": "the one pestle driven down into the small stone mortar in his right paw, purple salve squeezing up its rim, his left paw on the mortar"
    }
   },
   "posture": "crouching",
@@ -2895,9 +2895,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "standing with his feet apart, the hunting bow slung on the ration pack on his back, slicing one slab of venison into jerky strips with the skinning knife, grumbling",
-    "a": "the skinning knife set at the slab's end",
-    "b": "one thin strip peeled off and dropped, a grumble"
+    "pose": "standing with his feet apart, the ration pack on his back, the hunting bow planted upright beside his boot, cutting jerky strips off one venison slab with the skinning knife, grumbling",
+    "a": "the venison slab held up at head height in his left paw, the skinning knife set at its top in his right, the hunting bow upright by his boot",
+    "b": "the skinning knife pulled down to his waist, one long jerky strip peeling off the venison slab in his left paw, the hunting bow still upright by his boot, a grumble"
    }
   },
   "posture": "sitting",
@@ -3384,9 +3384,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "standing with his feet apart, the ring of stolen keys at his belt, paring one apple into slices with the long steel dirk and offering one on the blade's tip, a cocky smirk",
-    "a": "the dirk paring a slice off the apple",
-    "b": "the dirk held out to the right with one apple slice on its tip"
+    "pose": "standing with his feet apart, the ring of stolen keys at his belt, serving one apple to the salon's nobles with his one long steel dirk, a single blade, a cocky smirk",
+    "a": "standing upright, the one apple held at chest height in his left paw, the single dirk blade slicing into it in his right",
+    "b": "bowed low at the waist, his right arm reached out to the right, one apple slice on the single dirk blade's tip, the apple in his left paw"
    }
   },
   "_kit": [
