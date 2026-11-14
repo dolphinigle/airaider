@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, questBudget, step, wage, workW } from '../src/engine';
-import { makeFoes } from '../src/engine/fight';
+import { fightShare, makeFoes } from '../src/engine/fight';
 import { sameCmd } from '../src/engine/util';
 import type { GameState } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
@@ -159,8 +159,8 @@ describe('params follow docs/design/balance.md', () => {
     q.nodes = [{ kind: 'fight', foes: 3, boss: true, gold: 0, drop: null }];
     const foes = makeFoes(q, 0, s.rng);
     const k = P.quest.sizeThreat[1]!; // BT-003: a squad of 2's foes; D-0561 item 7: × the foe scales
-    expect(foes.reduce((a, f) => a + f.hp, 0)).toBeCloseTo(2941 * 2 * k * P.fight.foeHpScale * P.fight.bossFightHp, -1);
+    expect(foes.reduce((a, f) => a + f.hp, 0)).toBeCloseTo(2941 * 2 * k * P.fight.foeHpScale * fightShare(q, true), -1); // D-0604: × the fight's share of the enemy budget (a one-fight quest: all of it)
     expect(foes.find(f => f.boss)!.hp).toBeCloseTo(2 * foes.find(f => !f.boss)!.hp, -1);
-    expect(foes.reduce((a, f) => a + f.hit / f.timer, 0)).toBeCloseTo(3.53 * 2 * k * P.fight.foeHitScale, 1);
+    expect(foes.reduce((a, f) => a + f.hit / f.timer, 0)).toBeCloseTo(3.53 * 2 * k * P.fight.foeHitScale * fightShare(q, true), 1);
   });
 });

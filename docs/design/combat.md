@@ -150,7 +150,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 
 - **Immune is rare:** on some hard quests the family's Resist becomes Immune (D-0310).
 - **A solo squad's foes are the table's** (`P.quest.sizeThreat` 1 / 1.12 / 1 for squads of 1 / 2 / 3; E-0207: the squad-1 factor was 1.4 when the founder fought with two abilities, and made a solo fight 1.4× long with one attack).
-- **Numbers come from the quest level's table:** HP, hit size and timer, the same for every foe in a fight (D-0297, D-0315), × the two foe scales of D-0561 item 7 (HP 0.367, hits 3.0: D-0575's two thirds of a fight; the hits went to 2.9 for the overkill the bigger hits waste, then back to 3.0 in D-0582's pass after Spirit's help, the Magic prices and D-0583's place passive made play easier; were 0.55 and 2.0 on E-0207). **A boss fight's foes have × 1.4 HP** (the coordinator's ruling on E-0207, for D-0556 item 8's "a boss about 30 s"; their hits stay), so boss fights run about 19 to 21 s (D-0575; 18.9 s in auto-played games after D-0582).
+- **Numbers come from the quest level's table:** HP, hit size and timer, the same for every foe in a fight (D-0297, D-0315), × the two foe scales of D-0561 item 7 (HP 0.367, hits 3.0: D-0575's two thirds of a fight; the hits went to 2.9 for the overkill the bigger hits waste, then back to 3.0 in D-0582's pass after Spirit's help, the Magic prices and D-0583's place passive made play easier; were 0.55 and 2.0 on E-0207). **Each fight's foes take its share of the quest's enemy budget** (D-0604; quests.md "Length"): HP and hits × budget ÷ (normal fights + 1.2), the boss fight × 1.2 of that (`bossShare`; was the boss fight's HP × 1.4 with its hits kept, the coordinator's ruling on E-0207 for D-0556 item 8, and a per-fight `difficultyThreat`). Fewer fights on harder quests, so each hard fight is stronger.
 - **Looks:** one normal and one boss sprite sheet per family; AI-named foes wear their family's sprite (D-0310). Detail: [ui-ai.md](ui-ai.md).
 
 ## The ramp with quest level
@@ -222,7 +222,7 @@ None.
 14. Weak, Resistant and Immune come from the quest's family table; Unknown takes a pair from a deal (D-0310).
 15. Thorns hurts a touching attacker on every touching hit, except a Warded one (D-0294, D-0556).
 16. Regenerating foes heal over time, and none heals under a no-heal effect (D-0294, D-0315).
-17. Every normal foe in a fight shares HP, hit and timer from the quest level's table × the foe scales; a boss fight's foes have × 1.4 HP; the boss has bigger ones (D-0297, D-0561 item 7, E-0207).
+17. Every normal foe in a fight shares HP, hit and timer from the quest level's table × the foe scales × the fight's share of the quest's enemy budget (the boss fight the larger share); the boss has bigger ones (D-0297, D-0561 item 7, E-0207, D-0604).
 18. Each foe's first attack comes at a random offset, then on its timer (D-0315).
 19. A merc at 0 HP leaves the fight, gains 1 injury, and starts the next fight at 1 HP plus the heal after the fight (D-0305, D-0324).
 20. HP carries between a quest's fights, plus 15% of max HP after each won fight, and is full again at the base (D-0293, D-0305, D-0324).

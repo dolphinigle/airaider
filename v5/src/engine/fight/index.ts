@@ -90,6 +90,16 @@ export function power(s: GameState, m: Merc): number {
 }
 
 /**
+ * D-0604: one fight's share of its quest's enemy budget (P.quest.enemyBudget, in plain fights: the level row's foe HP and damage
+ * × squad size): the budget ÷ (the quest's normal fights + bossShare × its boss fights), × bossShare in the boss fight. Scales the
+ * fight's foe HP and damage together.
+ */
+export function fightShare(q: Quest, boss: boolean): number {
+  const Q = P.quest, w = q.nodes.reduce((a, n) => a + (n.kind !== 'fight' ? 0 : n.boss ? Q.bossShare : 1), 0);
+  return ((Q.enemyBudget[q.difficulty] ?? 1) * (boss ? Q.bossShare : 1)) / Math.max(1, w);
+}
+
+/**
  * The foes of one fight node (D-0295, D-0297, D-0310, D-0315; balance.md "Foes by quest level"): the fight's totals are the
  * table row's foeHp and foeDps × squad size × 1.1^(★ − 1), shared by its foes, a boss taking two shares; each foe hits its
  * share of damage/s × its timer (3 s, boss 4 s). Count from the node (Swarm 5, Single target 1, else 2–4); the boss stands
@@ -102,8 +112,8 @@ export function makeFoes(q: Quest, node: number, _rng?: RngState): Foe[] {
   const extra = q.foeExtra ?? 0, count = count0 + extra;
   // D-0310 even threat (Claude's reading, E-0039 r7): each battle mod scales the foes' HP and damage by P.fight.modThreat, so
   // no mod sets a quest's odds more than its level does (playtest 5: hard read 0–28% with Single target, 95–100% with Swarm)
-  // E-0039 r7: and by difficulty, a part level's step between whole quest levels (P.quest.difficultyThreat)
-  const threat = q.mods.reduce((a, m) => a * (P.fight.modThreat[m] ?? 1), P.quest.difficultyThreat[q.difficulty] ?? 1) * (P.quest.sizeThreat[q.size - 1] ?? 1) * (q.foeMult ?? 1); // BT-003: a small squad's foes are stronger per member (the founder alone out-fights the table); D-0406: Foul Weather, Blood Moon, Hero's Welcome
+  // D-0604: and by its share of the quest's enemy budget (fightShare), which carries the difficulty
+  const threat = q.mods.reduce((a, m) => a * (P.fight.modThreat[m] ?? 1), fightShare(q, boss)) * (P.quest.sizeThreat[q.size - 1] ?? 1) * (q.foeMult ?? 1); // BT-003: a small squad's foes are stronger per member (the founder alone out-fights the table); D-0406: Foul Weather, Blood Moon, Hero's Welcome
   const shares = count + (boss ? F.bossShares - 1 : 0);
   const row = levelRow(q.level), g = q.size * Math.pow(P.quest.starFoeFactor, q.star - 1) * threat * (shares / (shares - extra)); // D-0406: the extra foes add to the totals
   const names = q.foeNames.length ? q.foeNames : ['Foe'];
@@ -113,7 +123,7 @@ export function makeFoes(q: Quest, node: number, _rng?: RngState): Foe[] {
   const bossAt = boss ? [...q.id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7) % count : -1;
   return Array.from({ length: count }, (_, i) => {
     const isBoss = i === bossAt, share = (isBoss ? F.bossShares : 1) / shares, j = bossAt >= 0 && i > bossAt ? i - 1 : i;
-    const hp = Math.round(row.foeHp * g * share * F.foeHpScale * (boss ? F.bossFightHp : 1)), timer = isBoss ? F.bossTimer : F.foeTimer; // D-0561 item 7: the scales
+    const hp = Math.round(row.foeHp * g * share * F.foeHpScale), timer = isBoss ? F.bossTimer : F.foeTimer; // D-0561 item 7: the scales
     const base = plain[j] ?? '', same = plain.filter(x => x === base).length; // a name used twice is numbered: Ghoul 1, Ghoul 2
     const name = isBoss ? q.bossName || 'Boss' : same > 1 ? `${base} ${plain.slice(0, j + 1).filter(x => x === base).length}` : base;
     return { id: `f${node}-${i}`, name, hp, maxHp: hp, hit: Math.round(row.foeDps * g * share * timer * F.foeHitScale * 10) / 10, timer, boss: isBoss };
@@ -273,7 +283,7 @@ function playOut(s: GameState, q: Quest, ms: Merc[], hp0: Record<string, number>
   const nodes = q.nodes.map((n, i) => (i >= from && n.kind === 'fight' ? i : -1)).filter(i => i >= 0);
   const base = Object.fromEntries(ms.map(m => [m.id, fightMerc(s, m, 1)]));
   const key = JSON.stringify([q.id, q.level, q.star, q.size, q.difficulty, q.mods, q.weak, q.resist, q.immune, q.nodes, q.bossName, q.foeMult, q.foeExtra, from, runs, ms.map(m => [base[m.id], hp0[m.id], m.injuries.length]),
-    P.fight, P.quest.difficultyThreat, P.quest.sizeThreat, P.quest.starFoeFactor, P.roster.maxInjuries]);
+    P.fight, P.quest.enemyBudget, P.quest.bossShare, P.quest.sizeThreat, P.quest.starFoeFactor, P.roster.maxInjuries]);
   const hit = ODDS.get(key);
   if (hit) return hit;
   const F = P.fight, foes = nodes.map(i => makeFoes(q, i));
