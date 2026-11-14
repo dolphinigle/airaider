@@ -593,4 +593,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0611](D-0611-at-most-two-held-mercs-speak-at-the-end-of-the-week-one-card.md) | At most two held mercs speak at the end of the week; one card-line and one greeting example dealt a recruit call | accepted | claude | 2026-11-14 |
 | [D-0612](D-0612-quest-dialogue-reacts-the-build-foreseen-facts-two-run-calls.md) | "Quest dialogue reacts: the build (foreseen facts, two run calls, who speaks after a node, stock lines by fact)" | accepted | claude | 2026-11-14 |
 | [D-0613](D-0613-no-dialogue-for-captives-the-merc-lines-are-written-as-ideal.md) | No dialogue for captives; the merc lines are written as ideals first, then the prompt is fitted to them | accepted | designer | 2026-11-14 |
+| [D-0614](D-0614-a-recruit-s-greeting-carries-its-own-stance-toward-joining-t.md) | A recruit's greeting carries its own stance toward joining; the name is optional | accepted | designer | 2026-11-14 |
 <!-- index:end -->
