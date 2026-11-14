@@ -67,7 +67,7 @@ function Art({ m }: { m: Merc }) {
       </div>
       {has && strip && !v2 && <div className="mc-strip">{POSES.map(p => <img key={p} className="cell" src={mercImg(m, p)!} alt={p} {...tip([p])} />)}</div>}
       {v2 && strip && <div className="mc-strip v2">
-        {ACTS.map(([a, label]) => <span key={a} className={`mc-act${a === 'attack' ? ' wide' : ''}`} {...tip([label])}><Frames play={mercPlay(m, a)!} alt={label} /></span>)}
+        {ACTS.map(([a, label]) => <span key={a} className={`mc-act${a === 'attack' ? ' wide' : ''}`} {...tip([label])}><Frames play={a === 'attack' ? { ...mercPlay(m, a)!, ms: 520, loop: true } : mercPlay(m, a)!} alt={label} /></span>)}
         {MOODS.map(([md, label]) => <img key={md} className="face big" src={mercFace(m, md)!} alt={label} {...tip([label])} />)}
       </div>}
     </div>

@@ -58,10 +58,14 @@ export function Splash({ m, name, className, pose }: { m?: Merc; name: string; c
   );
 }
 
-/** The sheet's six poses in a row (Merc card, the reveal: D-0319, D-0327); nothing while the unit has no sheet. */
+/** The sheet's poses in a row (the just-met card: D-0319, D-0327); nothing while the unit has no sheet. Art with frames (v2, v3) shows
+ * the attack as its wind-up then its blow, and the serious stance (the designer, 2026-11-14); older art keeps its six cells. */
 const POSES: Pose[] = ['idle', 'walk', 'attack', 'hurt', 'celebrate', 'work'];
+const SHEET = ['idle', 'walk', 'windup', 'attack', 'hurt', 'celebrate', 'serious', 'work'];
 export function Poses({ m }: { m?: Merc }) {
-  return mercImg(m, 'idle') ? <div className="poses">{POSES.map(p => <img key={p} className={`cell ${frameClass(mercImg(m, p))}`} src={mercImg(m, p)!} alt={p} {...tip([p])} />)}</div> : null;
+  if (!mercImg(m, 'idle')) return null;
+  const cells = mercPlay(m, 'idle') ? SHEET : POSES;
+  return <div className="poses">{cells.map(p => { const src = mercImg(m, p as Pose)!; return <img key={p} className={`cell ${frameClass(src)}`} src={src} alt={p} {...tip([p === 'windup' ? 'wind-up' : p])} />; })}</div>;
 }
 
 /** A skill as its icon, star row and level (the name and star in the tooltip, X2). */
