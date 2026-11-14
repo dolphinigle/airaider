@@ -34,7 +34,7 @@ const calm = (line: string): string => line
   .trim();
 const effectTip = (b: EventBanner): string[] => [b.title, ...b.effects.map(calm)];
 /** The event's tip: its title, the effect lines, the answer lines and the flavour (the engine's words; the card shows chips). */
-const eventTip = (b: EventBanner): string[] => [...effectTip(b), ...b.answer.map(calm), b.flavor];
+const eventTip = (b: EventBanner): string[] => [...effectTip(b), b.flavor];
 /** The banner's Go: the listed open choice of its target screen, else of its building's card (none when this screen lists neither). */
 function goChoice(b: EventBanner, cs: Choice[]): Choice | undefined {
   const open = (f: (cmd: { screen: string; id?: string }) => boolean) => cs.find(c => c.cmd.t === 'open' && f(c.cmd as { screen: string; id?: string }));
@@ -56,7 +56,6 @@ export function EventIntro({ s, open, onClose }: { s: GameState; open: boolean; 
           <h3 className="evi-title">{b.title}</h3>
           <p className="evi-flavor">{b.flavor}</p>
           <span className="ev-chips">{b.chips.map((c, i) => <Chip key={i} size="sm" icon={c.icon} text={c.text} tone={c.tone === 'good' ? 'ok' : 'bad'} tip={effectTip(b)} />)}</span>
-          {b.answer.map((a, i) => { const m = /^(Answer|Use it):\s*(.*)$/.exec(calm(a)); return <p key={i} className="evi-answer">{m ? <><b>{m[1]}:</b> {m[2]}</> : calm(a)}</p>; })}
         </div>
       ))}
       <button type="button" className="btn go evi-go" data-testid="event-intro-go" onClick={onClose}>Begin the week ▸</button>

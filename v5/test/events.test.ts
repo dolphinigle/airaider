@@ -451,7 +451,7 @@ describe('D-0406: Market and Inn events', () => {
 });
 
 describe('D-0406: the banner (text UI and GUI read the same lines)', () => {
-  it('every event makes a banner: title, flavour, plain-number effect lines; every bad one an answer naming the player\'s own things', () => {
+  it('every event makes a banner: title, flavour, plain-number effect lines; no advice lines (D-0597)', () => {
     const s = mid(2, 40);
     s.quest.market = [];
     for (const e of EVENTS) {
@@ -463,8 +463,7 @@ describe('D-0406: the banner (text UI and GUI read the same lines)', () => {
       expect(b!.tag).toBe(e.good ? 'GOOD' : 'BAD');
       expect(b!.flavor.length).toBeGreaterThan(10);
       expect(b!.effects.length, e.id).toBeGreaterThan(0);
-      expect(b!.answer.length, e.id).toBeGreaterThan(0);
-      if (!e.good) expect(b!.answer[0], e.id).toMatch(/^Answer:/);
+      expect('answer' in b!, e.id).toBe(false); // D-0597: no advice lines
     }
   });
   it('every event gives icon chips (a signed number each), toned by the event, with no decision id and no WP; the text lines are unchanged', () => {
@@ -500,7 +499,7 @@ describe('D-0406: the banner (text UI and GUI read the same lines)', () => {
     expect(line('danger.moon')).toMatch(/\+40% stronger and 1 extra foe/);
     expect(line('boon.omens')).toMatch(/gold \+25%/);
     expect(line('danger.fog')).toMatch(/50% of its HP/);
-    expect(line('out.farm.down.mild')).toMatch(/Stock: /); // the answer names the stock
+    expect(line('out.farm.down.mild')).not.toMatch(/Answer:|Use it:/); // D-0597: no advice lines
   });
   it('the text UI shows the banner on the board and the base, the events on the report; none when none is in force', () => {
     let s = newGame({ seed: 4 }), guard = 0;
