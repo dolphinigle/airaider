@@ -190,7 +190,7 @@ describe('D-0426 item 4: each rare find gets a reveal moment', () => {
     for (const id of ['free.recruit', 'inn.caravan', 'free.unknown']) {
       const d = EVENT_BY_ID[id]!, s = newGame({ seed: 11 });
       let rare = 0;
-      for (let i = 0; i < 300; i++) {
+      for (let i = 0; i < 1000; i++) { // a free recruit is rare about 1 deal in 200: 1000 deals, so no seed's stream misses it by luck
         const before = s.roster.tickets.length, found: Ticket[] = [];
         dealNow(s, d, found);
         const given = s.roster.tickets.slice(before);
@@ -198,7 +198,7 @@ describe('D-0426 item 4: each rare find gets a reveal moment', () => {
         expect(found.map(t => t.id), id).toEqual(given.filter(rareTicket).map(t => t.id));
         rare += found.length;
       }
-      expect(rare, `${id}: some free Unknown at ${P.finds.ticketStar}★ or more in 300 deals`).toBeGreaterThan(0);
+      expect(rare, `${id}: some free Unknown at ${P.finds.ticketStar}★ or more in 1000 deals`).toBeGreaterThan(0);
     }
   });
 });
