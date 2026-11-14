@@ -50,6 +50,12 @@ The designer, during the 2026-11-14 playtest, verbatim: "add a future todo: merc
 
 The designer, during the 2026-11-14 playtest, verbatim: "also pls add to TODO whether we want to add body type to traits." What exists: every picture in the unit art table (E-0208, 540 rows) has a `body` (hunk, curvy, slender, bara, voluptuous, musclegut, athletic, bear, lean, thick, mature); a merc's body traits in the game (Strong / Weak, Tough / Frail, Fat / Skinny and the like, with attribute shifts) are rolled apart from the picture, so a merc rolled Fat can be drawn slender. The question: whether the picture's body type becomes a trait (shown, perhaps with an effect), and whether the rolled body traits should follow the picture. Related: D-0615's question of whether the picture's archetype becomes the merc's personality.
 
+## FT-009 — Rework how quest difficulty is determined
+
+**Status:** future todo, not designed · **Reported:** 2026-11-14 · **When:** the final stages of v5, or after; not now
+
+The designer, 2026-11-14, verbatim: "pls add todo on the quests to rework how the difficulty is determined. right now its based on threat level, which means its possible to go into death spiral etc. not now, at final stages of v5 or after." What exists: the board's quest level comes from the world level, the land's threat, which grows with the base's progress (Prestige rungs paid) and not with the squad, held within a band around the board squad's fighting level (`docs/design/quests.md`, D-0507, D-0520, D-0521). The worry: a company that falls behind its threat level (losses, deaths, a weak squad) keeps meeting quests it cannot win, which costs it more, a death spiral. To design then: what difficulty should follow instead of, or beside, the threat level.
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.

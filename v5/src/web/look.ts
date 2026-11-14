@@ -113,13 +113,6 @@ export const unitCm = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number =
   const [race, gender] = (m && artKey(m)?.split('/')[0]?.split('-')) ?? [];
   return HEIGHTS[race ?? '']?.[gender === 'woman' ? 1 : 0] ?? BATTLE_CM;
 };
-/** A low splash (kneeling, crouching, sitting: unit-art.json, from E-0041's specs) stands this share of its full height. */
-const POSTURE: Record<string, number> = { kneeling: 2 / 3, crouching: 2 / 3, sitting: 1 / 2 };
-export const postureFactor = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number => {
-  const k = shownKey(m);
-  return (k && POSTURE[(k in V3 ? V3[k]!.posture : (UNIT_ART.postures as Record<string, string>)[k]) ?? '']) || 1;
-};
-
 /** A skill's transparent icon (public/img/skills, E-0212; spaces as hyphens); the SkillIcon component falls back to the emoji. */
 export const skillImg = (skill: string): string => `img/skills/${skill.toLowerCase().replace(/ /g, '-')}.png`;
 /** A relic Type's transparent icon (public/img/relics, E-0214, D-0589); no Type or an unknown one: the plain relic. TypeIcon falls back to the emoji. */
