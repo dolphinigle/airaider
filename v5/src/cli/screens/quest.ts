@@ -1,6 +1,7 @@
 // Text views of the quest module's screens: board, run, reward, market (quest agent's file).
 
 import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
+import { typeLabel } from '../../engine/data';
 import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView } from '../../engine/index';
 import { mercLine, unitName, type Render } from './common';
 import { metLines } from './roster';
@@ -19,7 +20,7 @@ function nodeText(n: QuestNode): string {
 }
 
 function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[] {
-  const type = q.weak ? ` · weak ${q.weak}, ${q.immune ? 'IMMUNE' : 'resists'} ${q.resist}` : ' · no weak/resist';
+  const type = q.weak ? ` · weak ${typeLabel(q.weak)}, ${q.immune ? 'IMMUNE' : 'resists'} ${typeLabel(q.resist)}` : ' · no weak/resist';
   const out = [
     `${picked ? '▶' : ' '}Q${i + 1} ${q.difficulty.toUpperCase()} · ${q.title} · Lv ${q.level} ${starText(q.star)} · squad ${q.size} · ${q.family}${type}${q.targeted ? ' · TARGETED' : ''}`,
     `     ${q.hook} Foes: ${q.foeNames.join(', ')}; boss ${q.bossName}.`,

@@ -1224,7 +1224,7 @@
    ]
   },
   {
-   "name": "holy essence",
+   "name": "spirit essence",
    "tier": 4,
    "raw": false,
    "sources": [
@@ -2106,7 +2106,7 @@
    "skill": "Spirit",
    "goods": [
     {
-     "name": "holy essence",
+     "name": "spirit essence",
      "recipes": [
       [
        "sweets",
@@ -2545,9 +2545,9 @@
    },
    {
     "tier": 4,
-    "label": "Holy essence",
+    "label": "Spirit essence",
     "goods": [
-     "holy essence"
+     "spirit essence"
     ]
    },
    {
@@ -2991,7 +2991,7 @@
   },
   {
    "name": "Workshops",
-   "note": "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The two magic workshops come around tier 4 in the research order and are thin on purpose, no toggles (D-0574): the Laboratory (any Magic merc) makes the four element essences, lightning first and the other three as recipe upgrades, plus strong fertilizer; the Shrine (any Spirit merc) makes holy essence."
+   "note": "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The two magic workshops come around tier 4 in the research order and are thin on purpose, no toggles (D-0574): the Laboratory (any Magic merc) makes the four element essences, lightning first and the other three as recipe upgrades, plus strong fertilizer; the Shrine (any Spirit merc) makes spirit essence."
   },
   {
    "name": "Morale",
@@ -3514,7 +3514,7 @@
      "name": "Blessed Herd",
      "tier": 4,
      "consumes": [
-      "holy essence"
+      "spirit essence"
      ]
     }
    ],
@@ -4197,7 +4197,7 @@
    ],
    "base": {
     "goods": [
-     "holy essence"
+     "spirit essence"
     ],
     "text": "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles."
    },
@@ -4724,10 +4724,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Holy essence",
+     "name": "Spirit essence",
      "tier": 4,
      "consumes": [
-      "holy essence"
+      "spirit essence"
      ]
     },
     {

@@ -118,7 +118,8 @@ export const INJURIES: Record<string, Attr> = {
 
 // ------------------------------------------------------------ combat content (combat.md)
 
-export const DAMAGE_TYPES = ['Physical', 'Fire', 'Frost', 'Lightning', 'Chaos'] as const;
+/** D-0633: six damage types (Spirit is a proper one; no untyped player hit). A foe's hit stays untyped inside the engine. */
+export const DAMAGE_TYPES = ['Physical', 'Fire', 'Frost', 'Lightning', 'Chaos', 'Spirit'] as const;
 export type DamageType = (typeof DAMAGE_TYPES)[number];
 
 /** D-0310: quest families and their fixed Weak / Resist (Unknown: dealt per quest). */
@@ -137,8 +138,8 @@ export type BattleMod = (typeof BATTLE_MODS)[number];
 export const ABILITY_MODS = ['Potent', 'Keen', 'Quick', 'Heavy', 'Charging', 'Slow Start', 'Guarded', 'Evasive', 'Cleaving', 'Focused', 'Accurate', 'Warded', 'Wounding', 'Slayer'] as const;
 export type AbilityModName = (typeof ABILITY_MODS)[number];
 
-/** D-0561 item 5: a damage type as the player reads it (Chaos is shown as Dark everywhere; the label only). */
-export const typeLabel = (t: DamageType | null | undefined): string => (!t ? 'no type' : t === 'Chaos' ? 'Dark' : t);
+/** D-0561 item 5: a damage type as the player reads it (Chaos is shown as Dark everywhere; the label only). D-0633: no type ('' , a foe's hit) prints nothing. */
+export const typeLabel = (t: DamageType | null | undefined): string => (t === 'Chaos' ? 'Dark' : t ?? '');
 /** The four Magic elements (D-0562: two are dealt to a Magic merc, the AI picks one, kept for life). */
 export const MAGIC_TYPES = ['Fire', 'Frost', 'Lightning', 'Chaos'] as const satisfies readonly DamageType[];
 
@@ -201,7 +202,7 @@ export const MAGIC_OTHER_STYLES = ['Elemental', 'Blood', 'Unorthodox'] as const;
 export const RELIC_TYPES = ['Furniture', 'Decor', 'Tool', 'Literature', 'Baubles', 'Restraint', 'Equipment', 'Provision'] as const;
 export type RelicType = (typeof RELIC_TYPES)[number];
 export const STYLES = ['Elven', 'Tribal', 'Arabesque', 'Ancient', 'Martial', 'Rustic', 'Medieval', 'Japanese', 'Tropical', 'Classical', 'Gothic'] as const;
-export const ELEMENTS = ['Fire', 'Ice', 'Thunder', 'Holy', 'Dark', 'Physical'] as const;
+export const ELEMENTS = ['Fire', 'Frost', 'Lightning', 'Spirit', 'Dark', 'Physical'] as const; // D-0635: the damage types' player names (were Ice, Thunder, Holy; same slots)
 /** D-0299: the Skill quality group: the 17 non-battle skills plus the Combat and Magic umbrellas (D-0561 item 12: Combat covers Melee and Ranged, Magic covers Magic and Spirit). */
 export const RELIC_SKILLS: readonly string[] = [...WORK_SKILLS, 'Combat', 'Magic'];
 /** D-0427: Attribute is a new quality group (STR DEX INT CHA CON, with stars), found on a Material like Element and Style. */

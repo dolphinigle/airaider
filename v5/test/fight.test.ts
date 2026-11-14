@@ -3,9 +3,9 @@
 // and injuries with the quest run, Power and the estimate. Every merc and fight is built explicitly (no auto-played weeks).
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
-import { estimateFight, estimateQuest, fightMerc, fightShare, makeFoes, matchups, power, rulesFor, rulesOf, runFight, traitWants } from '../src/engine/fight';
+import { attackType, estimateFight, estimateQuest, fighterView, fightMerc, fightShare, makeFoes, matchups, power, rulesFor, rulesOf, runFight, traitWants } from '../src/engine/fight';
 import { improvisedAttack, maxHp, newMerc, rollBattleSkill } from '../src/engine/roster';
-import { FAMILY_TYPES, MOVES, classMoves, type BattleSkill, type DamageType } from '../src/engine/data';
+import { DAMAGE_TYPES, ELEMENTS, FAMILY_TYPES, MOVES, classMoves, qualityGlyph, typeLabel, type BattleSkill, type DamageType } from '../src/engine/data';
 import { seedRng } from '../src/engine/rng';
 import { eventLine } from '../src/cli/screen';
 import type { AbilityMod, FightEvent, FightHit, FightInput, FightMerc, Foe, GameState, Merc, Quest } from '../src/engine/types';
@@ -25,7 +25,7 @@ function fm(id: string, move: string, o: Partial<FightMerc> = {}): FightMerc {
   const R = rulesOf(move), cls = MOVES[move]!.cls;
   return {
     id, name: id, hp: 100, maxHp: 100, cls, move, moveName: MOVES[move]!.name, skill: cls, level: 1,
-    hit: (R.pct / 100) * R.cd * 10, cooldown: R.cd, type: cls === 'Spirit' ? null : cls === 'Magic' ? 'Fire' : 'Physical', mods: [],
+    hit: (R.pct / 100) * R.cd * 10, cooldown: R.cd, type: cls === 'Spirit' ? 'Spirit' : cls === 'Magic' ? 'Fire' : 'Physical', mods: [],
     dodge: 0, damageTaken: 1 - (R.tough ?? 0), crit: 0, ...o,
   };
 }
@@ -197,7 +197,7 @@ describe('D-0556 item 1: the classes', () => {
     expect(thorns(fm('a', 'guarded-strike', { mods: [{ mod: 'Warded' }] }))).toEqual([]);
   });
 
-  it('types: Magic deals its element (Weak ×1.5, Resist ×0.5, Immune 0); Spirit\'s hit has no type and is never weak or resisted; foe hits are untyped', () => {
+  it('types: Magic deals its element (Weak ×1.5, Resist ×0.5, Immune 0); D-0633: Spirit\'s hit is Spirit, weak / resisted as the others; foe hits are untyped', () => {
     const first = (m: FightMerc, o: Partial<FightInput>) => acts(run(fin([m], [foe('x', 1e6, 7)], { ...o, retreatAt: 6 })).events, 'a')[0]!.hits[0]!.amount;
     const mage = fm('a', 'blast', { type: 'Frost' }), base = mage.hit;
     expect(first(mage, { weak: 'Frost' })).toBeCloseTo(base * P.fight.typeWeak, 1);
@@ -205,13 +205,53 @@ describe('D-0556 item 1: the classes', () => {
     expect(first(mage, { resist: 'Frost', immune: true })).toBe(0);
     expect(first(mage, { resist: 'Physical' })).toBeCloseTo(base, 1);
     const spirit = fm('a', 'warding-strike');
+    expect(spirit.type).toBe('Spirit');
+    expect(first(spirit, { weak: 'Spirit' })).toBeCloseTo(spirit.hit * P.fight.typeWeak, 1);
+    expect(first(spirit, { resist: 'Spirit' })).toBeCloseTo(spirit.hit * P.fight.typeResist, 1);
+    expect(first(spirit, { resist: 'Spirit', immune: true })).toBe(0);
     for (const t of ['Physical', 'Fire', 'Frost', 'Lightning', 'Chaos'] as DamageType[]) {
       expect(first(spirit, { weak: t })).toBeCloseTo(spirit.hit, 1);
       expect(first(spirit, { resist: t, immune: true })).toBeCloseTo(spirit.hit, 1);
     }
-    for (const o of [{ weak: 'Physical' as const }, { resist: 'Physical' as const, immune: true }, {}]) {
+    for (const o of [{ weak: 'Physical' as const }, { resist: 'Spirit' as const, immune: true }, {}]) {
       for (const h of hitsOn(run(fin([fm('b', 'blast', { hit: 0 })], [foe('x', 1e6, 7)], { ...o, retreatAt: 10 })).events, 'b', 'x')) expect(h.amount).toBe(7);
     }
+  });
+
+  it('D-0633: a Spirit merc (a fighter or an improvised one) is typed Spirit in the fight and its views, never "no type"; "to Spirit" converts a Melee hit', () => {
+    const s = newGame({ seed: 5 });
+    const fighter = gameMerc(s, 'Spirit', 'mending-strike');
+    const imp = gameMerc(s, null, null); imp.skills = { Negotiation: { star: 2, level: 1, xp: 0 } }; imp.improvised = { ...improvisedAttack(s.seed, imp)!, mods: [] };
+    expect(imp.improvised!.skill).toBe('Spirit');
+    for (const m of [fighter, imp]) {
+      expect(attackType(m)).toBe('Spirit');
+      expect(fightMerc(s, m, 100).type).toBe('Spirit');
+      const v = fighterView(s, m);
+      expect(v.type).toBe('Spirit');
+      expect(JSON.stringify(v)).not.toMatch(/no type/i);
+      const q = { ...s.quest.board[0]!, family: 'Unknown' as const, weak: 'Spirit' as const, resist: 'Fire' as const, immune: false };
+      expect(matchups(fightMerc(s, m, 100), q).map(c => c.trait)).toContain('Weak to Spirit');
+      expect(traitWants(q).map(w => w.trait)).toContain('Weak to Spirit');
+    }
+    const conv = fightMerc(s, gameMerc(s, 'Melee', 'guarded-strike', 1, [{ mod: 'to', type: 'Spirit' }]), 100);
+    expect(conv.type).toBe('Spirit');
+    const a = acts(run(fin([conv], [foe('x', 1e6, 0.01)], { retreatAt: 4, weak: 'Spirit' })).events, conv.id)[0]!;
+    expect(a.type).toBe('Spirit');
+    expect(a.tags).toContain('to Spirit');
+    expect(typeLabel(null)).toBe('');
+  });
+
+  it('D-0633: "to Spirit" is dealt to Melee and Ranged, never to Magic or Spirit; Magic\'s elements stay four; the Element quality names the six types (D-0635)', () => {
+    const got = (cls: BattleSkill): Set<string> => {
+      const out = new Set<string>();
+      for (let i = 1; i <= 400; i++) for (const x of rollBattleSkill(seedRng(i), cls, 4).mods) if (x.mod === 'to') out.add(x.type!);
+      return out;
+    };
+    for (const cls of ['Melee', 'Ranged'] as const) expect(got(cls).has('Spirit'), cls).toBe(true);
+    for (const cls of ['Magic', 'Spirit'] as const) expect(got(cls).size, cls).toBe(0);
+    for (let i = 1; i <= 100; i++) for (const e of rollBattleSkill(seedRng(i), 'Magic', 2).deal!.elements!) expect(['Fire', 'Frost', 'Lightning', 'Chaos']).toContain(e);
+    expect([...ELEMENTS].sort()).toEqual(DAMAGE_TYPES.map(typeLabel).sort());
+    expect(qualityGlyph('Element', 'Spirit')).toBe('💫');
   });
 });
 

@@ -48,9 +48,9 @@ const foundWords = (text: string): string => {
 /** a star as a word (the model never sees a number) */
 export const starWord = (star: number): string => (star >= 3 ? 'rare' : star >= 2 ? 'fine' : 'plain');
 /** a mod's label in a menu: "Potent", "to Fire" */
-export const modLabel = (m: AbilityMod): string => (m.mod === 'to' ? `to ${m.type}` : m.mod);
+export const modLabel = (m: AbilityMod): string => (m.mod === 'to' ? `to ${typeLabel(m.type)}` : m.mod);
 /** an Unknown family's Weak/Resist pair in words */
-const pairWords = (p: [DamageType, DamageType] | null): string => (p ? `weak to ${p[0].toLowerCase()}, resists ${p[1].toLowerCase()}` : 'no weakness, no resistance');
+const pairWords = (p: [DamageType, DamageType] | null): string => (p ? `weak to ${typeLabel(p[0]).toLowerCase()}, resists ${typeLabel(p[1]).toLowerCase()}` : 'no weakness, no resistance');
 const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.name ?? '';
 
 // ------------------------------------------------------------ deals the engine adds by hash (never the rng)

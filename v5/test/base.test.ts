@@ -930,8 +930,8 @@ describe('goods (B19, B20, B31)', () => {
   });
   it('B20: stock has no cap and never spoils', () => {
     const s = rich();
-    s.stock['holy essence'] = 1e6; // far past any sane stock; nothing here makes or uses it
+    s.stock['spirit essence'] = 1e6; // far past any sane stock; nothing here makes or uses it
     for (let i = 0; i < 5; i++) week(s);
-    expect(s.stock['holy essence']).toBe(1e6);
+    expect(s.stock['spirit essence']).toBe(1e6);
   });
 });

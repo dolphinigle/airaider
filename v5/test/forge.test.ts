@@ -290,7 +290,8 @@ describe('D-0427: the auto-player forges by listed steps, the screen text names 
     const { autoPick } = await import('../src/cli/policy');
     const made = forgeGame(3, { leans: [T('Tool'), T('Literature')] }), g = made.g;
     let s = made.s;
-    for (const m of s.roster.mercs) { m.skills.Lore = { star: 3, level: 9, xp: 0 }; m.skills.Smithing = { star: 3, level: 1, xp: 0 }; }
+    for (const m of s.roster.mercs) { m.skills.Lore = { star: 3, level: 9, xp: 0 }; m.skills.Smithing = { star: 3, level: 1, xp: 0 }; m.equipAsk = []; m.roomAsk = []; }
+    for (const b of Object.values(s.base.buildings)) b.relicAsk = []; // no empty slot asks a Type: the best-skilled Type lean wins (a dealt ask would steer it)
     for (let i = 0; i < 300 && s.phase === 'plan' && s.roster.materials.some(x => x.id === g.id); i++) {
       const c = autoPick(s, choices(s));
       if (!c || c.id === 'end') break;

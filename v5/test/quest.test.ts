@@ -364,7 +364,7 @@ describe('a run (quests.md "A run")', () => {
     const q = clone(s.quest.board[0]!);
     const m = s.roster.mercs[0]!;
     m.attrs.CHA = 150;
-    m.traits = m.traits.filter(t => t.name !== 'Temperate' && t.name !== 'Greedy').concat({ kind: 'personality', name: 'Greedy' });
+    m.traits = m.traits.filter(t => t.kind !== 'personality' && t.kind !== 'mood').concat({ kind: 'personality', name: 'Greedy' }); // no other gold trait, no mood on CHA
     const x = withRun(s, q, [m.id]);
     x.quest.run!.banked.gold = 100;
     retreatRun(x, []);

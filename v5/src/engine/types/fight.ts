@@ -21,7 +21,7 @@ export interface FightMerc {
   level: number;           // that skill's fighting level (trained, the attribute factor in, floor 1)
   hit: number;             // one attack's hit on its main target before mods, crits and types: %/s × the move's cooldown × base damage
   cooldown: number;        // seconds, after Quick, Heavy and Tall
-  type: DamageType | null; // after a conversion; null: Spirit's hit has no type (never weak, resisted or immune, D-0561 item 5)
+  type: DamageType;        // after a conversion (D-0633: a Spirit hit is Spirit)
   mods: AbilityMod[];
   dodge: number;           // 0..1 from mods and traits (base 0)
   damageTaken: number;     // multiplier from the class's Tough, the move and the Guarded mod (1 = none)

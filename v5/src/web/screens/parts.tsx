@@ -5,6 +5,7 @@
 import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Lean, Material, Merc, Quality, Quest, Relic, RelicSlotRef, Want } from '../../engine/types';
 import { TypeIcon } from '../TypeIcon';
+import { typeLabel } from '../../engine/data';
 import { ATTR_GLYPH, RELIC_NODE, TYPE_GLYPH, askText, equipText, qualityGlyph, relicIn, slotAsk, slotFits, slotName, slotOpen, slotFit, slotWants, traitGlyph, traitText, traitWants, unfitText, skillLeans, typeCostText, typeLeans, type GoodLine, type SlotFit } from '../../engine/index';
 import { LeanChip, QualityStar, StarRow, starNum, tipProps } from '../icons';
 import { MOD_ICON, TYPE_ICON, buildingImg, goodIcon, r1 } from '../look';
@@ -18,8 +19,8 @@ import './base.css';
 /** A quest's family Weak / Resist as chips (the contract poster's, and the fight stage's top row). */
 export function TypeChips({ q }: { q: Quest }) {
   return <>
-    {q.weak && <Chip size="sm" tone="ok" icon={<><span className="qb-tri up">▲</span>{TYPE_ICON[q.weak]}</>} tip={[`Weak: ${q.weak}`, `${q.weak} hits harder`]} />}
-    {q.resist && <Chip size="sm" tone="bad" icon={<><span className="qb-tri down">▼</span>{TYPE_ICON[q.resist]}</>} tip={[`${q.immune ? 'Immune' : 'Resist'}: ${q.resist}`, q.immune ? `${q.resist} does nothing` : `${q.resist} is resisted`]} />}
+    {q.weak && <Chip size="sm" tone="ok" icon={<><span className="qb-tri up">▲</span>{TYPE_ICON[q.weak]}</>} tip={[`Weak: ${typeLabel(q.weak)}`, `${typeLabel(q.weak)} hits harder`]} />}
+    {q.resist && <Chip size="sm" tone="bad" icon={<><span className="qb-tri down">▼</span>{TYPE_ICON[q.resist]}</>} tip={[`${q.immune ? 'Immune' : 'Resist'}: ${typeLabel(q.resist)}`, q.immune ? `${typeLabel(q.resist)} does nothing` : `${typeLabel(q.resist)} is resisted`]} />}
   </>;
 }
 /** A quest's battle traits as chips, each tip with the class it wants (D-0556 item 7). */

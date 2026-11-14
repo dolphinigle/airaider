@@ -68,7 +68,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     steps: [s('Sick Ward', 'Clean beds in a row.'), s('Surgery', 'A table, a saw, steady hands.'), s('Hospice', 'Quiet halls where wounds close.')],
     items: {
       Herbs: 'Herb Poultice', Bandages: 'Clean Bandages', Salve: 'Healing Salve', Splints: 'Splints', Potions: 'Potions', Surgery: 'Field Surgery',
-      Spirits: 'Spirits', Medicines: 'Medicines', 'Holy essence': 'Blessed Water', Prosthetics: 'Steel Limbs',
+      Spirits: 'Spirits', Medicines: 'Medicines', 'Spirit essence': 'Blessed Water', Prosthetics: 'Steel Limbs',
     },
   },
   'Common Room': {
@@ -158,7 +158,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     items: { Firewood: 'Firewood', 'Iron Pots': 'Iron Pots', 'Ice Cellar': 'Ice Cellar' },
   },
   Shrine: {
-    icon: '⛩️', role: 'Priests gather holy essence here.', build: 'A stone altar.', gold: 'Longer Prayers', verb: 'gathers',
+    icon: '⛩️', role: 'Priests gather spirit essence here.', build: 'A stone altar.', gold: 'Longer Prayers', verb: 'gathers',
     steps: [s('Chapel', 'Candles and a bell.'), s('Temple', 'Pillars and a choir.'), s('Sanctum', 'Light that falls from nowhere.')],
   },
   Laboratory: {
