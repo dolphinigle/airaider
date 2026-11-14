@@ -605,4 +605,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0623](D-0623-each-archetype-carries-an-authored-talk-cue-three-gold-examp.md) | Each archetype carries an authored talk cue; three gold examples dealt per recruit call; the stance deal goes | accepted | claude | 2026-11-14 |
 | [D-0624](D-0624-all-prompts-cut-to-the-audit-s-proposals-the-stock-lines-mad.md) | All prompts cut to the audit's proposals; the stock lines made plain; the recruit call's leftovers | accepted | claude | 2026-11-14 |
 | [D-0625](D-0625-each-merc-has-a-line-for-being-given-a-job-and-for-being-sen.md) | Each merc has a line for being given a job and for being sent on a quest, written when it is generated | accepted | designer | 2026-11-14 |
+| [D-0626](D-0626-a-merc-also-has-a-line-for-being-given-an-item-a-relic-to-we.md) | A merc also has a line for being given an item (a relic to wear or for its room) | accepted | designer | 2026-11-14 |
 <!-- index:end -->
