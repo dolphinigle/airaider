@@ -74,7 +74,7 @@ export function questRequest(s: GameState, q: Quest): void {
   const checks = q.nodes.filter(n => n.kind === 'check').length;
   put(s, {
     id: `quest:${q.id}`, kind: 'quest', ref: q.id, week: s.week,
-    family: q.family, difficulty: q.difficulty, place: d.place, atoms: d.atoms,
+    family: q.family, place: d.place, atoms: d.atoms,
     mods: { deal: d.mods, n: q.mods.length }, checks: { deal: d.skills, n: Math.min(checks, d.skills.length) },
     pairs: q.family === 'Unknown' ? d.pairs.map(pairWords) : null, foes: q.foeNames.length,
     drops: questTickets(q).map(t => ({ kind: t.kind, star: starWord(t.star), leans: leanWords(t.leans), is: isWords(t.leans) })),
@@ -148,7 +148,7 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
   const q = run.quest, d = q.deal;
   return {
     id: `run:${q.id}`, kind: 'run', ref: q.id, week: s.week,
-    title: q.title, hook: q.hook, family: q.family, place: d?.place ?? '', atoms: d?.atoms ?? [], foes: q.foeNames, boss: q.bossName,
+    title: q.title, hook: q.hook, family: q.family, place: d?.place ?? '', foes: q.foeNames, boss: q.bossName,
     nodes: q.nodes.map(n => (n.kind === 'fight' ? { kind: 'fight' as const, boss: n.boss } : { kind: 'check' as const, skill: n.skill, endsQuest: n.fail.kind === 'fail' })),
     party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => {
       const speech = quirkSpeech(m.speech ?? '', `${s.seed}:${q.id}:${m.id}:quirk`);

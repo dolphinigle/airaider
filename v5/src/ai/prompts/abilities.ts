@@ -9,12 +9,12 @@ import { SKILL, SYSTEM, arr, list, modGloss, num, obj, str, strEnum, type Schema
 
 /** what a class's weapon field names, by class */
 const WEAPON: Record<string, string> = {
-  Melee: 'the weapon they fight with (or fists, claws), two to four plain words, in the manner of "notched war axe"',
-  Ranged: 'the missile weapon they fight with, two to four plain words, in the manner of "worn yew bow"',
-  Magic: 'the focus or weapon they fight with, two to four plain words, in the manner of "rune-cut staff"',
-  Spirit: 'what they call on or carry, two to four plain words, in the manner of "old oak charm"',
+  Melee: 'the weapon they fight with (or fists, claws), two to four words, as "notched war axe"',
+  Ranged: 'the missile weapon they fight with, two to four words, as "worn yew bow"',
+  Magic: 'the focus or weapon they fight with, two to four words, as "rune-cut staff"',
+  Spirit: 'what they call on or carry, two to four words, as "old oak charm"',
 };
-const NAMING = 'name: a fantasy-skill name for the move. Think of a few names that tell what it does, then pick the one this merc, with their personality, would choose. For example, humble people give plain, standard names; proud people grand ones; cruel people menacing ones. It is a name, not a saying.'; // D-0335
+const NAMING = 'name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.'; // D-0335; D-0624: the short wording
 
 export function abilitiesPrompt(r: AbilitiesReq): AiPrompt {
   const props: Record<string, Schema> = {};
@@ -33,7 +33,7 @@ export function abilitiesPrompt(r: AbilitiesReq): AiPrompt {
     '',
     r.elements.length ? `style: the flavour of their magic, from: ${list(r.styles)}.` : `style: how they fight, from: ${list(r.styles)}.`,
     ...(r.elements.length ? [`element: what their magic deals, from: ${list(r.elements)}.`] : []),
-    `weapon: ${WEAPON[r.skill] ?? 'the weapon they fight with, two to four plain words'}, fitting the style.`,
+    `weapon: ${WEAPON[r.skill] ?? 'the weapon they fight with, two to four words'}, fitting the style.`,
     'move: the move that fits them best:',
     ...r.deal.map(d => `- ${d.name}: ${d.text}`),
   ];

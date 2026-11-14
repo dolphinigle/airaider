@@ -1,20 +1,19 @@
 // What every prompt shares (v4's common.ts, D-0322): the system line, the voices, plain-word glosses for engine names, schema
 // helpers. Prompts are for a cheap model (D-0278): short, every rule earns its place, positive instructions, voice steered by a
-// few samples marked as from elsewhere, variety from the dealt word atoms, numbers left to the engine. Each field line says where
-// the game shows the text, and fields come in dependency order (picks first, then names, then lines).
+// few samples marked as from elsewhere, variety from the dealt word atoms, numbers left to the engine. Fields come in dependency
+// order (picks first, then names, then lines). E-0218, D-0624 (the designer: "cheap ai models need clear concise instruction"): each
+// field line says what to write, not where the game shows it.
 
 /** the shared system prompt: v4's world line and the one rule every call keeps (the engine prints every number) */
-export const SYSTEM = 'You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.';
+export const SYSTEM = 'You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.';
 
-/** the run's voice (v4, D-0123: arcade callouts), steered by sample lines from another quest */
-export const CALLOUT = [
-  'Voice: arcade callouts: short present-tense lines, a little wry. Lines from another quest, for the voice only:',
-  '"The chapel bells ring every night. Make them stop!" "Skeletons rise from the water!" "{m} swims across and ties off a rope."',
-].join('\n');
+/** E-0218, D-0624: wording shared by several calls, said one way */
+export const BUBBLE = 'Plain spoken words, three to eight words a bubble.';
+export const LINE = 'line: one short sentence on how it looks or feels, a little wry.';
 
 /** D-0310: what each foe family is, in words the model can picture */
 export const FAMILY: Record<string, string> = {
-  Humanoid: 'humanoid foes: bandits, raiders, cultists', Beast: 'beasts', Undead: 'the undead', Construct: 'constructs: golems and clockwork',
+  Humanoid: 'bandits, raiders and cultists', Beast: 'beasts', Undead: 'the undead', Construct: 'golems and clockwork',
   Eldritch: 'eldritch horrors', Unknown: 'something nobody can name',
 };
 /** D-0295: battle mods as the fight twist they make */

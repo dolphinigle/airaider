@@ -1,20 +1,16 @@
 === system
-You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-Voice: a plain notice a town crier shouts, one breath. Lines from other quests, for the voice only:
-"Bandits infest a deep cave rumoured full of riches!" "Hunt the wolf that drags off the miller's goats!"
+A quest card on the company's board. Foes: bandits, raiders and cultists. Place: the quarry. The card may mention teeth or masks, as things found there.
 
-A quest card on the company's board. Foes: humanoid foes: bandits, raiders, cultists. Place: the quarry. A fair job.
-The card may mention teeth or masks, as plain things in the place.
-
-mods: the fight twist that fits these foes best, from: Swarm (many weak foes), Thorns (foes that hurt whoever hits them), Regenerating (foes that heal), Evasive (foes that are hard to hit).
-checks: the two skills the squad must use on the way, fitting the place, from: Athletics (climbing and running), Nature (plants and weather).
-foes: two names, one per kind of foe the squad fights: singular, one to three words, as "Bone Hound", fitting the place and the twists.
-boss: the name of the boss in the last fight, one to three words, built on the word Hermit.
-title: the card's headline, two to four plain words naming the foes, the place or the prize.
-hook: the card's text, one plain clause under fourteen words ending in "!": the foes, the place, and the job: rescue someone taken.
-drops: a line for each find the squad can bring home (a common recruit (a person); a common recruit (a person); a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness), in this order): under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
+mods: the fight twist that fits best, from: Swarm (many weak foes), Thorns (foes that hurt whoever hits them), Regenerating (foes that heal), Evasive (foes that are hard to hit).
+checks: the two skills the squad uses on the way, fitting the place, from: Athletics (climbing and running), Nature (plants and weather).
+foes: two different foe names, singular, one to three words each, as "Bone Hound".
+boss: the boss's name, one to three words, built on the word Hermit.
+title: the card's headline, two to four words naming the foes, the place or the prize.
+hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: rescue someone taken. As: "Hunt the wolf that drags off the miller's goats!"
+drops: a line for each find, in this order: a common recruit; a common recruit; a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness). Each under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
 
 === schema
 {

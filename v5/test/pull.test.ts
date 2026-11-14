@@ -169,7 +169,7 @@ describe('X2: the quest card call gets each find\'s Guaranteed leans as given fa
     const q = aiRequests(s).find(r => r.kind === 'quest')!;
     if (q.kind !== 'quest') throw new Error('no quest request');
     const user = promptFor({ ...q, drops: [{ kind: 'recruit', star: 'plain', leans: [], is: [] }, { kind: 'recruit', star: 'fine', leans: ['Doctor'], is: ['wolfkin', 'woman'] }] }).user;
-    expect(user).toContain('a common recruit (a person); a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness), in this order');
+    expect(user).toContain('in this order: a common recruit; a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness). Each'); // D-0624: a gender after the kind
   });
   it('the request splits a ticket\'s Guaranteed Trait leans (is) from its skill and quality leans (leans); Probably and Maybe ones stay chips only', async () => {
     const { questRequest } = await import('../src/engine/text');

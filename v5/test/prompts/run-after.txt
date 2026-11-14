@@ -1,24 +1,21 @@
 === system
-Write mercenary speech bubbles for a fantasy quest that has just played out. Plain spoken words, three to eight words per bubble.
+Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
 
-The lines below say what happened at each step listed (the other steps passed without note). after: one bubble said right after that step, about what just happened there to the speaker or a squadmate. A merc who went down is hurt but still talks; a merc who died says nothing after that step.
+The lines below say what happened at each step listed. after: one bubble said right after that step, about what just happened there to the speaker or a squadmate. A merc who went down still talks, hurt; a merc who died says nothing after that.
 
-speaker is a supplied merc ID (the examples show names, for reading). Each merc's speech and speechExamples set their tone, persona and traits their attitude: they colour the word choice. Every bubble is the plain thing that merc would say. A speech that ends with a quirk after a semicolon: that merc uses the quirk in one bubble only, the reward lines included.
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
 
-An example from another quest, for the writing level:
+reward, for each merc: end: what they say on the way home about how it ended, as the End line says. retreat: what they say instead if the squad pulls out early.
 
-n1 (fight with bandits): won; Isolde went down (injury: cracked rib); Lior dealt the most damage. after Lior: Isolde! Stay down, I have this. / Isolde: Just a rib. I am fine.
-
-n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. after Umber: Blasted lock. Sorry.
-
-reward: for each merc ID, what that merc says on the way home, in their own tone, three to eight words. end: about how the quest really ended, as the End line says. retreat: the line the game shows instead if the player pulls the squad out early, at any step. A merc who died is given only a retreat field.
-
-Reward example from another quest: Lior end: Next round is on me, Isolde. / Isolde end: You owe me a rib. / Lior retreat: We were not ready.
+Examples from another quest:
+n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. Umber: Blasted lock. Sorry.
+reward: Lior end: Next round is on me, Isolde. / Lior retreat: We were not ready.
 
 === user
 Quest: Hunt in the sunken chapel. Humanoid foes gather near the sunken chapel.
-Place: the sunken chapel. Foes: humanoid foes: bandits, raiders, cultists.
-Participating mercs: [{"id":"m1","name":"Ines Ashford","persona":"Silent protector","speech":"","speechExamples":[],"traits":["Kind","Brave"]}]
+Place: the sunken chapel. Foes: bandits, raiders and cultists.
+Mercs:
+m1 Ines Ashford: Silent protector; Kind, Brave.
 n3 (fight with Bandit, Cutthroat, Deserter): won; nobody got badly hurt.
 n4 (final fight, with the boss Warlord): won; Ines landed the killing blow on the boss, Warlord; nobody got badly hurt.
 End: the quest was done; brought home the full purse and a recruit.
