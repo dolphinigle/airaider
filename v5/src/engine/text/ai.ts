@@ -169,7 +169,7 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
   put(s, {
     id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: s.week, thrall: m.thrall, fixed, ...(m.captive ? { captive: true as const } : {}),
     race: traitOf(m, 'race'), gender: traitOf(m, 'gender'), background: traitOf(m, 'background'),
-    traits: m.traits.filter(t => ['body', 'mark', 'personality', 'mood'].includes(t.kind)).map(t => t.name),
+    traits: m.traits.filter(t => ['body', 'mark', 'personality'].includes(t.kind)).map(t => t.name), // D-0624: mood traits stay off (mechanics; they drew doom lines)
     found: m.ticket ? foundWords(m.ticket) : '',
     // D-0466: the leans that applied are given facts (never in a deal); the AI writes flavor around them
     known: [...ALL_SKILLS.filter(k => !isBattleSkill(k) && m.skills[k] && (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k)), ...(d.wild ? [d.wild] : [])],

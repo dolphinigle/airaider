@@ -9,7 +9,7 @@
     "Wrathful",
     "Deceitful"
    ],
-   "talk": "soft and kind, never raises their voice; asks if you are hurt or cold"
+   "talk": "soft and kind, never raises their voice; fusses over your cuts and chills"
   },
   {
    "name": "innocent",
@@ -44,7 +44,7 @@
     "Cruel",
     "Lazy"
    ],
-   "talk": "fussing; asks if you have eaten, tells you to sit up"
+   "talk": "fussing; keeps after your meals, your sleep and your posture"
   },
   {
    "name": "onee-san",
@@ -97,7 +97,7 @@
     "Reckless",
     "Wrathful"
    ],
-   "talk": "gentle and polite, small bows; asks if she can bring you tea"
+   "talk": "gentle and polite, small bows; quietly sees to your comfort"
   },
   {
    "name": "gentleman",
@@ -106,7 +106,7 @@
    "clashes": [
     "Reckless"
    ],
-   "talk": "courteous and cheerful, \"good day\"; asks politely how you are keeping"
+   "talk": "courteous and cheerful, \"good day\"; takes a polite interest in your health"
   },
   {
    "name": "workaholic",
@@ -115,7 +115,7 @@
    "clashes": [
     "Lazy"
    ],
-   "talk": "brisk and earnest; asks for the next job before this one is done"
+   "talk": "brisk and earnest; restless without work, always wants more of it"
   },
   {
    "name": "earnest rookie",
@@ -125,7 +125,7 @@
     "Lazy",
     "Cynical"
    ],
-   "talk": "eager, a bit loud; asks for a chance, promises to try hard"
+   "talk": "eager, a bit loud; keen to prove themselves"
   },
   {
    "name": "idealist",
@@ -145,7 +145,7 @@
     "Fickle",
     "Deceitful"
    ],
-   "talk": "solemn and formal, bows; asks how they can serve you today"
+   "talk": "solemn and formal, bows; treats you as their lord"
   },
   {
    "name": "hot-blooded",
@@ -155,7 +155,7 @@
     "Craven",
     "Calm"
    ],
-   "talk": "loud and fired up, shouts promises; swears to give it everything"
+   "talk": "loud and fired up; makes big promises at the top of their voice"
   },
   {
    "name": "knight in shining armor",
@@ -166,7 +166,7 @@
     "Deceitful",
     "Cruel"
    ],
-   "talk": "noble and earnest; asks who needs protecting around here"
+   "talk": "noble and earnest; looks out for the weak and anyone in danger"
   },
   {
    "name": "nerd",
@@ -318,7 +318,7 @@
     "Quiet",
     "Humble"
    ],
-   "talk": "loud and theatrical, bows; asks if anyone is watching"
+   "talk": "loud and theatrical, bows; plays to whoever might be watching"
   },
   {
    "name": "tomboy",
@@ -328,7 +328,7 @@
     "Craven",
     "Deceitful"
    ],
-   "talk": "blunt and sporty; asks if you want to race or arm-wrestle"
+   "talk": "blunt and sporty; turns everything into a contest"
   },
   {
    "name": "tsundere",
@@ -357,7 +357,7 @@
     "Humble",
     "Diligent"
    ],
-   "talk": "whiny and spoiled; asks why nobody has brought her things yet"
+   "talk": "whiny and spoiled; expects to be waited on"
   },
   {
    "name": "kamidere",
@@ -396,7 +396,7 @@
     "Craven",
     "Deceitful"
    ],
-   "talk": "proud and formal; asks for a worthy fight and fair credit"
+   "talk": "proud and formal; cares about worthy foes and fair credit"
   },
   {
    "name": "know-it-all",
@@ -464,7 +464,7 @@
    "clashes": [
     "Gregarious"
    ],
-   "talk": "low and suspicious; asks why you are being so nice"
+   "talk": "low and suspicious; distrusts kindness and new faces"
   },
   {
    "name": "jerk",
@@ -493,7 +493,7 @@
     "Humble",
     "Quiet"
    ],
-   "talk": "sassy and smug, smirks; teases to make you squirm, asks if you're mad"
+   "talk": "sassy and smug, smirks; teases to make you squirm"
   },
   {
    "name": "hinedere",
@@ -522,7 +522,7 @@
     "Humble",
     "Kind"
    ],
-   "talk": "sniffy and short; asks where you are from and who your family is"
+   "talk": "sniffy and short; judges people by their birth and family"
   },
   {
    "name": "bad boy",
@@ -532,7 +532,7 @@
     "Humble",
     "Craven"
    ],
-   "talk": "cocky, grins; asks if you are the rules type, hates rules"
+   "talk": "cocky, grins; scorns rules and anyone who follows them"
   },
   {
    "name": "bully",
@@ -542,7 +542,7 @@
     "Kind",
     "Humble"
    ],
-   "talk": "pushy; calls people soft, \"you want me or what?\""
+   "talk": "pushy and rough; sneers at anyone who looks soft"
   },
   {
    "name": "sourpuss",
@@ -580,7 +580,7 @@
     "Fickle",
     "Cynical"
    ],
-   "talk": "sweet and clingy; asks who you were just talking to"
+   "talk": "sweet and clingy; jealous of anyone else near you"
   },
   {
    "name": "psycho",
@@ -599,7 +599,7 @@
    "clashes": [
     "Craven"
    ],
-   "talk": "cheerful about fighting; asks when the next fight is"
+   "talk": "cheerful about fighting; bored by anything that isn't a fight"
   },
   {
    "name": "masochist",
@@ -609,7 +609,7 @@
     "Craven",
     "Chaste"
    ],
-   "talk": "cheery about pain; shows off bruises, asks for the hard jobs"
+   "talk": "cheery about pain; shows off bruises, wants the rough work"
   },
   {
    "name": "affably evil",
@@ -639,7 +639,7 @@
     "Lazy",
     "Humble"
    ],
-   "talk": "fussy and bossy; moves your things, asks for the schedule"
+   "talk": "fussy and bossy; rearranges your things, wants everything planned"
   },
   {
    "name": "trickster",
@@ -658,7 +658,7 @@
     "Honest",
     "Reckless"
    ],
-   "talk": "genial and patient; asks who is in charge of what"
+   "talk": "genial and patient; quietly learns who holds power here"
   },
   {
    "name": "manipulator",
@@ -687,7 +687,7 @@
    "clashes": [
     "Cruel"
    ],
-   "talk": "easy charm, a wink; asks what is worth anything around here"
+   "talk": "easy charm, a wink; eyes anything of value"
   },
   {
    "name": "flatterer",
@@ -706,7 +706,7 @@
    "clashes": [
     "Honest"
    ],
-   "talk": "sweet to your face; quietly asks what you think of the others"
+   "talk": "sweet to your face; fishes for gossip about the others"
   },
   {
    "name": "smooth talker",
@@ -735,7 +735,7 @@
    "clashes": [
     "Zealous"
    ],
-   "talk": "calm and matter-of-fact; asks about the job, the pay, the dates"
+   "talk": "calm and matter-of-fact; all business: the job and the terms"
   },
   {
    "name": "miser",
@@ -744,7 +744,7 @@
    "clashes": [
     "Reckless"
    ],
-   "talk": "short and sharp; asks the price, hates waste"
+   "talk": "short and sharp; counts every coin, hates waste"
   },
   {
    "name": "kanedere",
@@ -754,7 +754,7 @@
     "Temperate",
     "Humble"
    ],
-   "talk": "sweet when money is near; asks how rich you are"
+   "talk": "sweet when money is near; sizes up your purse"
   },
   {
    "name": "freeloader",
@@ -763,7 +763,7 @@
    "clashes": [
     "Diligent"
    ],
-   "talk": "easygoing; asks what is free, like lunch or a bed"
+   "talk": "easygoing; always after something for nothing"
   },
   {
    "name": "opportunist",
@@ -773,7 +773,7 @@
     "Stubborn",
     "Zealous"
    ],
-   "talk": "friendly but calculating, calls you \"Chief\"; asks who is winning"
+   "talk": "friendly but calculating, calls you \"Chief\"; sides with whoever is ahead"
   },
   {
    "name": "slacker",
@@ -783,7 +783,7 @@
     "Diligent",
     "Zealous"
    ],
-   "talk": "lazy drawl, yawns; asks how little work they can get away with"
+   "talk": "lazy drawl, yawns; dodges work wherever they can"
   },
   {
    "name": "laid-back",
@@ -804,7 +804,7 @@
     "Diligent",
     "Wrathful"
    ],
-   "talk": "slow and sleepy, trails off; asks where to nap"
+   "talk": "slow and sleepy, trails off; always half asleep"
   },
   {
    "name": "drunkard",
@@ -813,7 +813,7 @@
    "clashes": [
     "Temperate"
    ],
-   "talk": "merry and a bit slurred; asks where the drink is kept"
+   "talk": "merry and a bit slurred; never far from a drink"
   },
   {
    "name": "zealot",
@@ -823,7 +823,7 @@
     "Cynical",
     "Fickle"
    ],
-   "talk": "fervent, mentions their god often; asks if you pray"
+   "talk": "fervent; brings their god into everything"
   },
   {
    "name": "knight templar",
@@ -833,7 +833,7 @@
     "Cynical",
     "Fickle"
    ],
-   "talk": "stern and certain; asks if you are on the right side"
+   "talk": "stern and certain; sees everyone as righteous or wicked"
   },
   {
    "name": "crusader",
@@ -843,7 +843,7 @@
     "Craven",
     "Cynical"
    ],
-   "talk": "rousing and devout; blesses the weapons, asks when we march"
+   "talk": "rousing and devout; blesses the weapons, eager for the holy fight"
   },
   {
    "name": "saint",
@@ -853,7 +853,7 @@
     "Cruel",
     "Wrathful"
    ],
-   "talk": "gentle and calm, \"bless you\"; asks how you are and means it"
+   "talk": "gentle and calm; truly cares how you are"
   },
   {
    "name": "obsessive",
@@ -873,7 +873,7 @@
     "Deceitful",
     "Fickle"
    ],
-   "talk": "stiff and formal; asks if you keep your word"
+   "talk": "stiff and formal; holds everyone to their word"
   },
   {
    "name": "superstitious",
@@ -891,7 +891,7 @@
    "clashes": [
     "Brave"
    ],
-   "talk": "nervous and quick; asks how dangerous it is and where to run"
+   "talk": "nervous and quick; always looking for the way out"
   },
   {
    "name": "nervous wreck",
@@ -902,7 +902,7 @@
     "Reckless",
     "Brave"
    ],
-   "talk": "jittery, rushes words; asks if that noise was something"
+   "talk": "jittery, rushes words; jumps at every noise"
   },
   {
    "name": "braggart",
@@ -912,7 +912,7 @@
     "Humble",
     "Quiet"
    ],
-   "talk": "big plain claims about themselves; \"you're lucky I'm here\""
+   "talk": "big plain claims about themselves; sure the company needs them"
   },
   {
    "name": "paper tiger",
@@ -950,7 +950,7 @@
    "clashes": [
     "Lazy"
    ],
-   "talk": "excited, cackles; asks to borrow things to test"
+   "talk": "excited, cackles; itching to experiment on whatever is nearby"
   },
   {
    "name": "wild barbarian",
@@ -960,7 +960,7 @@
     "Calm",
     "Craven"
    ],
-   "talk": "loud short bursts, grunts; asks for meat, hates sitting still"
+   "talk": "loud short bursts, grunts; hungry for meat, hates sitting still"
   },
   {
    "name": "delinquent",
@@ -980,7 +980,7 @@
     "Patient",
     "Calm"
    ],
-   "talk": "talks fast, cuts you off; wants to start right now"
+   "talk": "talks fast, cuts you off; no patience for waiting"
   },
   {
    "name": "mood swinger",
@@ -1000,7 +1000,7 @@
     "Patient",
     "Temperate"
    ],
-   "talk": "quick grin, restless; offers a bet on anything, asks if you feel lucky"
+   "talk": "quick grin, restless; will bet on anything"
   },
   {
    "name": "dumb muscle",
@@ -1049,7 +1049,7 @@
     "Chaste",
     "Honest"
    ],
-   "talk": "slow and smooth, calls you \"darling\"; asks what you can do for her"
+   "talk": "slow and smooth, calls you \"darling\"; weighs what you can give her"
   },
   {
    "name": "yottadere",
@@ -1059,7 +1059,7 @@
     "Temperate",
     "Chaste"
    ],
-   "talk": "tipsy and giggly, calls you \"honey\"; asks for another drink"
+   "talk": "tipsy and giggly, calls you \"honey\"; always wants one more drink"
   },
   {
    "name": "kekkondere",
@@ -1068,7 +1068,7 @@
    "clashes": [
     "Cynical"
    ],
-   "talk": "dreamy and eager; asks if you are single, already planning a date"
+   "talk": "dreamy and eager; already imagining the two of you together"
   },
   {
    "name": "shameless flirt",
@@ -1096,7 +1096,7 @@
    "clashes": [
     "Zealous"
    ],
-   "talk": "dry and doubtful; asks what the catch is"
+   "talk": "dry and doubtful; expects every offer to hide a trick"
   },
   {
    "name": "deadpan snarker",
@@ -1114,7 +1114,7 @@
    "clashes": [
     "Fickle"
    ],
-   "talk": "crotchety and long-winded, \"in my day\"; says things used to be better"
+   "talk": "crotchety and long-winded; sure things used to be better"
   },
   {
    "name": "shundere",
@@ -1133,7 +1133,7 @@
    "clashes": [
     "Craven"
    ],
-   "talk": "short, dry and unbothered; says they need little looking after"
+   "talk": "short, dry and unbothered; gets by on very little"
   },
   {
    "name": "stepford smiler",
@@ -1204,7 +1204,7 @@
     "Reckless",
     "Greedy"
    ],
-   "talk": "slow and calm; tells you to breathe and sit a moment"
+   "talk": "slow and calm; at peace, and wants you calm too"
   },
   {
    "name": "silent protector",
@@ -1224,7 +1224,7 @@
     "Reckless",
     "Lazy"
    ],
-   "talk": "steady and level; asks what needs doing, then does it"
+   "talk": "steady and level; just gets on with what needs doing"
   },
   {
    "name": "genius",
@@ -1240,7 +1240,7 @@
    "clashes": [
     "Cynical"
    ],
-   "talk": "nervous and green; asks basic questions, like where the tents go"
+   "talk": "nervous and green; new to everything, full of basic questions"
   },
   {
    "name": "tease",
@@ -1249,7 +1249,7 @@
    "clashes": [
     "Quiet"
    ],
-   "talk": "friendly, laughs easily; pokes gentle fun at your hair or habits"
+   "talk": "friendly, laughs easily; pokes gentle fun at you"
   },
   {
    "name": "spoiled rich",
@@ -1259,7 +1259,7 @@
     "Humble",
     "Temperate"
    ],
-   "talk": "breezy and careless; surprised things cost money, asks for a servant"
+   "talk": "breezy and careless; surprised things cost money, used to servants"
   },
   {
    "name": "jaded",
@@ -1268,7 +1268,7 @@
    "clashes": [
     "Zealous"
    ],
-   "talk": "tired and flat, \"seen it\"; nothing surprises them anymore"
+   "talk": "tired and flat; nothing surprises them anymore"
   },
   {
    "name": "inudere",
@@ -1279,7 +1279,7 @@
     "Deceitful",
     "Quiet"
    ],
-   "talk": "eager and bouncy; asks if they did well, wants praise"
+   "talk": "eager and bouncy; hungry for praise"
   },
   {
    "name": "spendthrift",
@@ -1299,7 +1299,7 @@
     "Temperate",
     "Chaste"
    ],
-   "talk": "always hungry, talks with food in mouth; asks when we eat"
+   "talk": "always hungry, talks with food in mouth"
   },
   {
    "name": "by-the-book",
@@ -1310,7 +1310,7 @@
     "Reckless",
     "Deceitful"
    ],
-   "talk": "stiff and proper, \"sir\"; asks for orders and the rules"
+   "talk": "stiff and proper, \"sir\"; lives by orders and the rules"
   },
   {
    "name": "thrill-seeker",
@@ -1320,7 +1320,7 @@
     "Craven",
     "Lazy"
    ],
-   "talk": "restless and bright; asks where the most dangerous place nearby is"
+   "talk": "restless and bright; chases danger for the fun of it"
   }
  ],
  "byTrait": {
