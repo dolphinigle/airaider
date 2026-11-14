@@ -420,6 +420,26 @@ describe('E-0043 playtest round 9 fixes', () => {
     expect(housingFull(s, 'room')).toMatch(/the next room opens at Dormitory Tier 2/);
   });
 
+  it('a Stranger just met with no room has a link to the Dormitory, a link and no buy (D-0595); none while a room is free', async () => {
+    const { newMerc } = await import('../src/engine/roster');
+    let s = newGame({ seed: 109 });
+    s.phase = 'plan'; s.screen = { name: 'unknowns', from: 'base' };
+    s.roster.met.push(newMerc(s));
+    const free = s.base.buildings.Dormitory!.rooms.length - s.roster.mercs.length;
+    if (free > 0) {
+      expect(choices(s).some(c => c.id === 'toroom')).toBe(false);
+      s.base.buildings.Dormitory!.rooms.length = s.roster.mercs.length; // the Dormitory is full
+    }
+    const link = choices(s).find(c => c.id === 'toroom')!;
+    expect(link.cmd).toEqual({ t: 'open', screen: 'dorm' });
+    expect(choices(s).some(c => c.cmd.t === 'hire')).toBe(false);
+    const gold = s.gold;
+    s = step(s, link.cmd).state;
+    expect(s.screen.name).toBe('dorm');
+    expect(s.gold).toBe(gold);
+    expect(s.roster.met.length).toBe(1); // it keeps waiting on Unknowns
+  });
+
   it('the run screen shows the rest of the quest\'s odds before a check too (the boss behind it read only after the check)', async () => {
     const { renderScreen } = await import('../src/cli/screen');
     const { restOfRun } = await import('../src/engine/fight');
