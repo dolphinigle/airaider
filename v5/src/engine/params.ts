@@ -505,7 +505,11 @@ export const P = {
     // Replaces difficultyThreat (easy 1, medium 0.97, hard 0.92 a fight, with 2 / 3 / 4 fights and the boss fight's HP × 1.4: about
     // 2.4 / 3.3 / 4.0 plain fights of HP a quest). E-0217: fitted to the odds the game had (see there)
     // at the card's own level (easy a level under the world, hard one over): about 2.25 / 2.4 / 3.0 at the world level, 1 / 1.07 / 1.33 of easy's
-    enemyBudget: { easy: 2.7, medium: 2.4, hard: 2.5 } as Record<string, number>,
+    // E-0220: hard 2.5 -> 2.4. After improvised attacks (D-0631), Spirit as a damage type (D-0633) and the auto-player's Prestige fix,
+    // hard at 2.5 read won 85-86% (the target's floor) and its shown odds 40% in bench weeks 41-80 (target 50-62%); at 2.4 won 90-91%,
+    // odds 57%, hard 38-55% of the takes by 30-week band (was 13-37%), rungs at 120 39.3 (37.7). Fixed squads: 0.1 of budget is about
+    // 10 points of a plain squad's hard odds. Deaths stay near 0 at any budget the won line allows (a rule, not this number: E-0220)
+    enemyBudget: { easy: 2.7, medium: 2.4, hard: 2.4 } as Record<string, number>,
     bossShare: 1.2,          // D-0604: the boss fight's share of the budget against a normal fight's 1 (was P.fight.bossFightHp 1.4, HP only, the coordinator's ruling on E-0207 for a longer boss fight)
     // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
     // would send): squad 1 read easy 96 / medium 91 / hard 88%, squad 2 96 / 75 / 65, squad 3 88 / 59 / 54 (the founder alone out-fights the table)
