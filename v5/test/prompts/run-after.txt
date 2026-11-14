@@ -1,0 +1,128 @@
+=== system
+Write mercenary speech bubbles for a fantasy quest that has just played out. Plain spoken words, three to eight words per bubble.
+
+The lines below say what happened at each step listed (the other steps passed without note). after: one bubble said right after that step, about what just happened there to the speaker or a squadmate. A merc who went down is hurt but still talks; a merc who died says nothing after that step.
+
+speaker is a supplied merc ID (the examples show names, for reading). Each merc's speech and speechExamples set their tone, persona and traits their attitude: they colour the word choice. Every bubble is the plain thing that merc would say. A speech that ends with a quirk after a semicolon: that merc uses the quirk in one bubble only, the reward lines included.
+
+An example from another quest, for the writing level:
+
+n1 (fight with bandits): won; Isolde went down (injury: cracked rib); Lior dealt the most damage. after Lior: Isolde! Stay down, I have this. / Isolde: Just a rib. I am fine.
+
+n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. after Umber: Blasted lock. Sorry.
+
+reward: for each merc ID, what that merc says on the way home, in their own tone, three to eight words. end: about how the quest really ended, as the End line says. retreat: the line the game shows instead if the player pulls the squad out early, at any step. A merc who died is given only a retreat field.
+
+Reward example from another quest: Lior end: Next round is on me, Isolde. / Isolde end: You owe me a rib. / Lior retreat: We were not ready.
+
+=== user
+Quest: Hunt in the sunken chapel. Humanoid foes gather near the sunken chapel.
+Place: the sunken chapel. Foes: humanoid foes: bandits, raiders, cultists.
+Participating mercs: [{"id":"m1","name":"Ines Ashford","persona":"","speech":"","speechExamples":[],"traits":["Kind","Brave"]}]
+n2 (Leadership check): Ines tried it and pulled it off: more reward.
+n3 (final fight, with the boss Warlord): won; Ines landed the killing blow on the boss, Warlord; nobody got badly hurt.
+End: the quest was done; brought home the full purse and a recruit.
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "n2",
+  "n3",
+  "reward"
+ ],
+ "properties": {
+  "n2": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "after"
+   ],
+   "properties": {
+    "after": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "speaker",
+       "text"
+      ],
+      "properties": {
+       "speaker": {
+        "type": "string",
+        "enum": [
+         "m1"
+        ]
+       },
+       "text": {
+        "type": "string"
+       }
+      }
+     },
+     "minItems": 1,
+     "maxItems": 1
+    }
+   }
+  },
+  "n3": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "after"
+   ],
+   "properties": {
+    "after": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "speaker",
+       "text"
+      ],
+      "properties": {
+       "speaker": {
+        "type": "string",
+        "enum": [
+         "m1"
+        ]
+       },
+       "text": {
+        "type": "string"
+       }
+      }
+     },
+     "minItems": 1,
+     "maxItems": 1
+    }
+   }
+  },
+  "reward": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "m1"
+   ],
+   "properties": {
+    "m1": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "end",
+      "retreat"
+     ],
+     "properties": {
+      "end": {
+       "type": "string"
+      },
+      "retreat": {
+       "type": "string"
+      }
+     }
+    }
+   }
+  }
+ }
+}

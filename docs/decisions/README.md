@@ -591,4 +591,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0609](D-0609-clicking-a-unit-s-splash-opens-a-popup-with-the-art-large-an.md) | Clicking a unit's splash opens a popup with the art large and the unit card | accepted | designer | 2026-11-14 |
 | [D-0610](D-0610-a-recruit-s-greeting-is-a-gacha-style-self-introduction-its-.md) | A recruit's greeting is a gacha-style self-introduction: its name and what it is good at | accepted | designer | 2026-11-14 |
 | [D-0611](D-0611-at-most-two-held-mercs-speak-at-the-end-of-the-week-one-card.md) | At most two held mercs speak at the end of the week; one card-line and one greeting example dealt a recruit call | accepted | claude | 2026-11-14 |
+| [D-0612](D-0612-quest-dialogue-reacts-the-build-foreseen-facts-two-run-calls.md) | "Quest dialogue reacts: the build (foreseen facts, two run calls, who speaks after a node, stock lines by fact)" | accepted | claude | 2026-11-14 |
 <!-- index:end -->

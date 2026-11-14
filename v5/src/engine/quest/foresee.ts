@@ -1,0 +1,62 @@
+// D-0599 (designer: "the engine rolls quest outcome etc first? then the dialogue can eg if someone is down, someone is injured, someone
+// dealt a lot of damage, etc, comment on the fight just now", "including the end of quest dialogue"): the run foreseen at departure.
+// The whole quest plays on a deep copy of the game with no retreat (advanceRun, what the `go` command runs), and each node's facts
+// are read off it (Run.facts, recorded as a node plays). The run draws no input but Retreat, so the real run then plays out exactly
+// as foreseen unless the squad pulls out. The copy leaves the real state untouched (its rng included). Flavor only: no rule reads it.
+
+import type { GameState, NodeFacts, Run } from '../types';
+import { clone, findMerc } from '../util';
+import { starWord } from '../text';
+import { advanceRun } from './run';
+import { callName } from './dialogue';
+
+const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive', material: 'unidentified Material' };
+
+/** The real run as it will play with no Retreat: each node's facts, where and how it ends, the gold banked and the finds in words. */
+export function foresee(s: GameState): NonNullable<Run['foreseen']> {
+  const c = clone(s);
+  c.phase = 'run';
+  const run = c.quest.run!;
+  delete run.foreseen;
+  for (let i = 0; i <= run.quest.nodes.length && !run.result; i++) advanceRun(c, []);
+  const purse = s.quest.run!.quest.nodes.reduce((a, n) => a + (n.kind === 'fight' ? n.gold : 0), 0), got = run.banked.gold;
+  const finds = [
+    ...run.banked.tickets.map(t => `${t.star >= 2 ? `a ${starWord(t.star)} ` : 'a '}${KIND_WORD[t.kind] ?? t.kind}`.replace(/^a (?=[aeiou])/i, 'an ')),
+    ...Object.keys(run.banked.goods),
+  ];
+  return { nodes: run.facts ?? [], at: run.at, result: run.result ?? 'win', gold: got <= 0 ? 'none' : got >= purse ? 'full' : 'part', finds };
+}
+
+// ------------------------------------------------------------ the facts in words (the departure call's data lines; no numbers)
+
+const first = (s: GameState, id: string): string => callName(s, s.quest.run?.squad ?? [], id);
+/** a survivor's HP share left, in words */
+const leftWords = (share: number): string => (share < 0.12 ? 'was left barely standing' : 'was left badly hurt');
+
+/** One node's facts as a data line: "won; Ines went down (a broken arm); Sela dealt the most damage; Yara was left barely standing." */
+export function factWords(s: GameState, f: NodeFacts, boss: string): string {
+  const n = (id: string): string => first(s, id);
+  if (f.kind === 'check') {
+    return `${n(f.actor ?? '')} tried it and ${f.passed ? 'pulled it off: more reward' : f.ends ? 'failed: the quest is over' : 'failed: less reward, the quest goes on'}.`;
+  }
+  const out: string[] = [f.outcome === 'win' ? 'won' : f.outcome === 'wipe' ? 'lost: the whole squad went down' : f.outcome === 'stall' ? 'dragged on too long: the squad pulled back' : 'cut short: the squad pulled back'];
+  for (const d of f.down ?? []) out.push(d.dead ? `${n(d.unit)} went down and died` : `${n(d.unit)} went down (injury: ${d.injury.toLowerCase() || 'hurt'})`);
+  if (f.killer) out.push(`${n(f.killer)} landed the killing blow on the boss, ${boss}`);
+  if (f.top) out.push(`${n(f.top.unit)} dealt ${f.top.share >= 0.6 ? 'most of the' : 'the most'} damage`);
+  if (f.tank) out.push(`${n(f.tank)} took the most hits`);
+  if (f.close) out.push(`${n(f.close.unit)} ${leftWords(f.close.share)}`);
+  if (f.flawless) out.push('nobody got badly hurt');
+  if (f.slow) out.push('a long, slow fight');
+  return `${out.join('; ')}.`;
+}
+
+/** The end in words: how the run ended, who died and who came home hurt, the gold and the finds. */
+export function endWords(s: GameState, run: Run): string {
+  const f = run.foreseen!, last = f.nodes.at(-1), n = (id: string): string => first(s, id);
+  const where = last ? `n${last.index + 1}` : 'the start';
+  const how = f.result === 'win' ? 'the quest was done' : f.result === 'failed' ? `the quest failed at ${where}` : f.result === 'wipe' ? `the squad was beaten at ${where}` : `the squad pulled back at ${where}`;
+  const downs = f.nodes.flatMap(x => x.down ?? []), dead = downs.filter(d => d.dead).map(d => n(d.unit));
+  const hurt = [...new Set(downs.filter(d => !d.dead).map(d => d.unit))].filter(u => !dead.includes(n(u))).map(u => `${n(u)} (injury: ${downs.filter(d => d.unit === u).map(d => d.injury.toLowerCase()).join(', ')})`);
+  const gold = f.gold === 'full' ? 'the full purse' : f.gold === 'part' ? 'part of the purse' : 'no gold';
+  return [`End: ${how}`, ...(dead.length ? [`dead: ${dead.join(', ')}`] : []), ...(hurt.length ? [`came home hurt: ${hurt.join(', ')}`] : []), `brought home ${gold}${f.finds.length ? ` and ${f.finds.join(', ')}` : ''}`].join('; ') + '.';
+}

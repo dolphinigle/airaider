@@ -54,40 +54,37 @@ describe('D-0358 sparse dialogue', () => {
     const s = game(), run = s.quest.run!;
     const i = run.quest.nodes.findIndex(n => n.kind === 'check');
     run.at = i;
-    run.dialogue = { [i]: { before: [{ speaker: 'actor', text: 'Let me try.' }], pass: [{ speaker: 'actor', text: 'Done.' }], fail: [{ speaker: 'actor', text: 'Ouch!' }] } };
+    run.dialogue = { [i]: { before: [{ speaker: 'actor', text: 'Let me try.' }] } };
     const events: GameEvent[] = [];
     advanceRun(s, events);
     const check = events.find(e => e.t === 'check')!;
-    expect(check.t).toBe('check');
     if (check.t !== 'check') throw new Error('missing check');
     const speech = events.filter(e => e.t === 'speech');
     expect(speech).toHaveLength(2);
-    expect(speech.map(e => e.unit)).toEqual([check.unit, check.unit]);
-    expect(speech[1]!.line).toBe(check.passed ? 'Done.' : 'Ouch!');
+    expect(speech.map(e => e.unit)).toEqual([check.unit, check.unit]); // D-0599: the stock line after a check is the one who tried it
     expect(events.indexOf(speech[0]!)).toBeLessThan(events.indexOf(check));
     expect(events.indexOf(speech[1]!)).toBeGreaterThan(events.indexOf(check));
   });
 
-  it('limits solo phases and never assigns a bubble to a dead merc', () => {
+  it('never assigns a bubble to a dead merc', () => {
     const s = game(), run = s.quest.run!, [a, b, c] = run.squad;
     run.deaths.push(a!, b!);
-    run.dialogue = { 0: { before: [{ speaker: a!, text: 'Look out!' }], win: [{ speaker: b!, text: 'Ouch!' }, { speaker: c!, text: 'Still here.' }] } };
+    run.dialogue = { 0: { before: [{ speaker: a!, text: 'Look out!' }], after: [{ speaker: b!, text: 'Ouch!' }, { speaker: c!, text: 'Still here.' }] } };
+    run.facts = [clone(run.foreseen!.nodes[0]!)];
     const ev: GameEvent[] = [];
-    speakNode(s, run, 0, 'before', ev); speakNode(s, run, 0, 'win', ev);
-    expect(ev.filter(e => e.t === 'speech').map(e => e.unit)).toEqual([c, c]);
+    speakNode(s, run, 0, 'before', ev);
+    expect(ev.filter(e => e.t === 'speech').map(e => e.unit)).toEqual([c]);
   });
 
-  it('lands valid phases independently, keeps invalid fallbacks, and skips played scenes', () => {
-    const s = game(), req = aiRequests(s).find(r => r.kind === 'run') as RunReq;
-    const run = s.quest.run!, idx = req.speaking!.at(-1)!, k = `n${idx + 1}`;
+  it('lands valid bubbles independently, keeps invalid fallbacks, and skips played scenes', () => {
+    const s = game(), req = aiRequests(s).find(r => r.kind === 'run' && !r.after) as RunReq;
+    const run = s.quest.run!, idx = req.speaking.at(-1)!, k = `n${idx + 1}`;
     const before = clone(run.dialogue![idx]);
-    const out = { [k]: { before: [{ speaker: run.squad[0], text: 'I took 5 damage.' }], win: [{ speaker: run.squad[0], text: 'Ouch!' }] } };
     const rng = [...s.rng];
-    applyAiText(s, { t: 'aiText', id: req.id, out }, []);
+    applyAiText(s, { t: 'aiText', id: req.id, out: { [k]: { before: [{ speaker: run.squad[0], text: 'I took 5 damage.' }] } } }, []);
     expect(run.dialogue![idx]!.before).toEqual(before!.before);
-    expect(run.dialogue![idx]!.win?.[0]?.text).toBe('Ouch!');
-    const other = s.roster.mercs.find(m => m.id === run.squad[1])!.name.split(' ')[0]!, named = `Good work, ${other}.`;
-    expect(checkReply(req, { [k]: { win: [{ speaker: run.squad[0], text: named }] } }).ok[`${k}.win`]).toEqual([{ speaker: run.squad[0], text: named }]);
+    const other = s.roster.mercs.find(m => m.id === run.squad[1])!.name.split(' ')[0]!, named = `Watch out, ${other}.`;
+    expect(checkReply(req, { [k]: { before: [{ speaker: run.squad[0], text: named }] } }).ok[`${k}.before`]).toEqual([{ speaker: run.squad[0], text: named }]);
     expect(s.rng).toEqual(rng);
     run.at = idx + 1;
     const saved = clone(run.dialogue);
@@ -168,25 +165,24 @@ describe('D-0358 sparse dialogue', () => {
     expect(aiRequests(s).find(r => r.kind === 'run')).toEqual(planned);
   });
 
-  it('Reward comments: one per living merc, stock lines without the AI, the AI line once it lands, never a number changed', () => {
-    const s = game(), run = s.quest.run!, req = aiRequests(s).find(r => r.kind === 'run') as RunReq, [a, b, c] = run.squad;
+  it('Reward comments: one per living merc, stock lines without the AI, the AI end line once it lands, never a number changed', () => {
+    const s = game(), run = s.quest.run!, req = aiRequests(s).find(r => r.kind === 'run' && r.after) as RunReq, [a, b, c] = run.squad;
     const twin = clone(s);
-    const out = { reward: { [a!]: { win: 'Drinks on me tonight.', loss: 'We walked in blind.' }, [b!]: { win: 'I took 5 damage.', loss: 'Next time.' } } };
+    const out = { reward: { [a!]: { end: 'Drinks on me tonight.', retreat: 'We walked in blind.' }, [b!]: { end: 'I took 5 damage.', retreat: 'Next time.' } } };
     const checked = checkReply(req, out);
-    expect(checked.ok[`reward.${a}.win`]).toBe('Drinks on me tonight.');
-    expect(checked.bad).toContain(`reward.${b}.win`); // a digit: the stock line stays
+    if (req.after!.alive.includes(a!)) expect(checked.ok[`reward.${a}.end`]).toBe('Drinks on me tonight.');
+    if (req.after!.alive.includes(b!)) expect(checked.bad).toContain(`reward.${b}.end`); // a digit: the stock line stays
     applyAiText(s, { t: 'aiText', id: req.id, out }, []);
     expect(rewardComment(s, run, a!)).toBeNull(); // no result yet
     for (let i = 0; i < 12 && !run.result; i++) { advanceRun(s, []); advanceRun(twin, []); }
     expect(s.rng).toEqual(twin.rng);
     expect(run.banked).toEqual(twin.quest.run!.banked);
-    const k = run.result === 'win' ? 'win' : 'loss';
     for (const id of [a!, b!, c!]) {
       if (run.deaths.includes(id)) { expect(rewardComment(s, run, id)).toBeNull(); continue; }
       const line = rewardComment(s, run, id)!;
       expect(line).toBeTruthy();
       expect(rewardComment(twin, twin.quest.run!, id)).toBeTruthy(); // the stock line with the AI off
-      if (id === a) expect(line).toBe(k === 'win' ? 'Drinks on me tonight.' : 'We walked in blind.');
+      if (id === a) expect(line).toBe('Drinks on me tonight.');
     }
   });
 
@@ -251,14 +247,17 @@ describe('D-0358 sparse dialogue', () => {
       applyAiText(t, { t: 'aiText', id: q.id, out: { speech: 'gruff, dry' } }, []);
       expect(t.roster.mercs.find(x => x.id === q.ref)!.speech).toBe(`gruff, dry; ${QUIRKS[0]}`);
     });
-    it('the run call sees a merc\'s quirk on about one quest in quirkEvery, the tone words on the rest', () => {
+    it('the departure run call sees a merc\'s quirk on about one quest in quirkEvery, the tone words on the rest; the before call never (D-0599)', () => {
       const quirk = 'calls everyone "boss"';
       let kept = 0, cut = 0;
       for (let seed = 1; seed <= 30; seed++) {
         const s = newGame({ seed });
         for (const m of s.roster.mercs) m.speech = `blunt; ${quirk}`;
         s.quest.plan = { quest: s.quest.board[0]!.id, squad: s.roster.mercs.slice(0, s.quest.board[0]!.size).map(m => m.id) };
-        for (const p of planRun(s)?.party ?? []) {
+        for (const p of planRun(s)?.party ?? []) expect(p.speech).toBe('blunt');
+        startRun(s, []);
+        const after = aiRequests(s).find(r => r.kind === 'run' && r.after) as RunReq;
+        for (const p of after.party) {
           expect(p.speech).toBe(quirkSpeech(`blunt; ${quirk}`, `${s.seed}:${s.quest.board[0]!.id}:${p.id}:quirk`));
           if (p.speech.includes(';')) kept++; else { expect(p.speech).toBe('blunt'); cut++; }
         }

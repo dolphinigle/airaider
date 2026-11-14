@@ -1,26 +1,22 @@
 === system
-Write mercenary speech bubbles for a fantasy quest. Plain spoken words, three to eight words per bubble.
+Write mercenary speech bubbles for a fantasy quest, one said as the squad reaches each step listed, before it starts. Only some steps of the quest are listed; the rest play without a line. Plain spoken words, three to eight words per bubble.
 
-before: one bubble about the immediate obstacle. win: one or two replies after victory. pass/fail: separate replies after the check result; the engine shows only the actual branch. A solo merc has one bubble per moment. Bubbles in one moment are read in order: a later speaker may answer, tease or agree with an earlier one, and mercs may name each other by first name.
+before: one bubble about what lies just ahead.
 
-speaker is a supplied merc ID. For checks, actor means whoever actually attempts it; their pass/fail line comes first, and a companion may reply. Each merc's speech and speechExamples set their tone, persona and traits their attitude: they colour the word choice. Every bubble is the plain thing that merc would say about the moment. A speech that ends with a quirk after a semicolon: that merc uses the quirk in only one bubble of the whole quest, rewards included; all their other bubbles are plain.
+speaker is a supplied merc ID (the examples show names, for reading). Each merc's speech and speechExamples set their tone, persona and traits their attitude: they colour the word choice. Every bubble is the plain thing that merc would say. For a check, actor means whoever attempts it (the game knows who that is).
 
 Two examples from another quest, for the writing level:
 
-Combat, bandit captain: before Lior: Stay close, Isolde. / win Isolde: We earned this one, Lior. / Lior: Pay me first.
+n1 (fight with a bandit captain): before Lior: Stay close, Isolde.
 
-Crafting, jammed winch: before actor: Give me a moment with this winch. / pass actor: There, try it now. / Umber: You make that look easy. / fail actor: The teeth are stripped. / Lior: We'll find another way in.
-
-reward: for each merc ID, what that merc says on the way home, in their own tone, three to eight words; here too a later merc may answer, tease or name an earlier one. win: after the quest is done. loss: after the squad pulls out or the quest fails.
-
-Reward example from another quest: Lior win: We earned this one. / Isolde win: Pay me first, Lior. / Lior loss: We were not ready. / Isolde loss: Next time, Lior.
+n2 (Crafting obstacle): before actor: Give me a moment with this winch.
 
 === user
-Quest: Hunt in the sunken chapel. Unknown foes gather near the sunken chapel.
-Place: the sunken chapel. Foes: something nobody can name.
+Quest: Hunt in the sunken chapel. Humanoid foes gather near the sunken chapel.
+Place: the sunken chapel. Foes: humanoid foes: bandits, raiders, cultists.
 Participating mercs: [{"id":"m1","name":"Ines Ashford","persona":"","speech":"","speechExamples":[],"traits":["Kind","Brave"]}]
-n2: Lore obstacle; failure costs reward and the quest continues.
-n3: final fight with The Hunger.
+n2: Leadership obstacle; failure costs reward and the quest continues.
+n3: final fight, with the boss Warlord.
 
 === schema
 {
@@ -28,70 +24,17 @@ n3: final fight with The Hunger.
  "additionalProperties": false,
  "required": [
   "n2",
-  "n3",
-  "reward"
+  "n3"
  ],
  "properties": {
   "n2": {
    "type": "object",
    "additionalProperties": false,
    "required": [
-    "before",
-    "pass",
-    "fail"
+    "before"
    ],
    "properties": {
     "before": {
-     "type": "array",
-     "items": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-       "speaker",
-       "text"
-      ],
-      "properties": {
-       "speaker": {
-        "type": "string",
-        "enum": [
-         "actor",
-         "m1"
-        ]
-       },
-       "text": {
-        "type": "string"
-       }
-      }
-     },
-     "minItems": 1,
-     "maxItems": 1
-    },
-    "pass": {
-     "type": "array",
-     "items": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-       "speaker",
-       "text"
-      ],
-      "properties": {
-       "speaker": {
-        "type": "string",
-        "enum": [
-         "actor",
-         "m1"
-        ]
-       },
-       "text": {
-        "type": "string"
-       }
-      }
-     },
-     "minItems": 1,
-     "maxItems": 1
-    },
-    "fail": {
      "type": "array",
      "items": {
       "type": "object",
@@ -122,8 +65,7 @@ n3: final fight with The Hunger.
    "type": "object",
    "additionalProperties": false,
    "required": [
-    "before",
-    "win"
+    "before"
    ],
    "properties": {
     "before": {
@@ -149,55 +91,6 @@ n3: final fight with The Hunger.
      },
      "minItems": 1,
      "maxItems": 1
-    },
-    "win": {
-     "type": "array",
-     "items": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": [
-       "speaker",
-       "text"
-      ],
-      "properties": {
-       "speaker": {
-        "type": "string",
-        "enum": [
-         "m1"
-        ]
-       },
-       "text": {
-        "type": "string"
-       }
-      }
-     },
-     "minItems": 1,
-     "maxItems": 1
-    }
-   }
-  },
-  "reward": {
-   "type": "object",
-   "additionalProperties": false,
-   "required": [
-    "m1"
-   ],
-   "properties": {
-    "m1": {
-     "type": "object",
-     "additionalProperties": false,
-     "required": [
-      "win",
-      "loss"
-     ],
-     "properties": {
-      "win": {
-       "type": "string"
-      },
-      "loss": {
-       "type": "string"
-      }
-     }
     }
    }
   }

@@ -12,14 +12,15 @@
 // Every request expires when its week ends, and is dropped earlier when its artifact is gone (pruneAi).
 
 import { P } from '../params';
-import { ensureDialogue, greetingOf, greetingUtterance, shortUtterance, stockComment } from '../quest/dialogue';
+import { ensureDialogue, greetingOf, greetingUtterance, shortUtterance, speaksAfter } from '../quest/dialogue';
+import { endWords, factWords } from '../quest/foresee';
 import { seedRng } from '../rng';
 import {
   ALL_SKILLS, BATTLE_SKILLS, BODY_AXES, BUILDINGS, CLASS_RULE, ELEMENT_STYLE, isBattleSkill, COMMON_SKILLS, JOBS, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, QUALITY_VALUES, RACE_STYLES, STYLES, typeLabel,
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
-  AbilityMod, AiRequest, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Lean, Material, Merc, Quest, QuestDeal, Relic, Run, RunText, Ticket,
+  AbilityMod, AiRequest, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Lean, Material, Merc, Quest, QuestDeal, Relic, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
 import { bestSkill, handStars, rollCombat, skillLeans, styleOf, typeLeans } from '../roster';
@@ -95,10 +96,31 @@ const leanQuality = (g: Material, q: { group: string; value: string }): boolean 
 /** a quest's Unknown drops in node order (the card's drop lines) */
 const questTickets = (q: Quest): Ticket[] => q.nodes.flatMap(n => (n.drop?.kind === 'ticket' ? [n.drop.ticket] : []));
 
-/** D-0309: at departure (quest/run.ts startRun). */
+/** D-0309, D-0599: at departure (quest/run.ts startRun): the before lines (the call the plan already made, handed over when the
+ *  prompts match). */
 export function runRequest(s: GameState, run: Run): void {
   ensureDialogue(s, run);
   put(s, runReq(s, run));
+}
+
+/**
+ * D-0599: the second run call, at departure, from the run as foreseen (run.foreseen): the lines after each speaking node it reaches
+ * with a merc still standing, written for the branch that happens, and for each merc an end line (the mercs alive at the end) and a
+ * retreat line. Its own id, so the before call stands beside it.
+ */
+export function runAfterRequest(s: GameState, run: Run): void {
+  const f = run.foreseen;
+  if (!f) return;
+  const q = run.quest, base = runReq(s, run, true), deadBy = new Set<string>();
+  const speaking: number[] = [], facts: string[] = [];
+  for (const n of f.nodes) {
+    for (const d of n.down ?? []) if (d.dead) deadBy.add(d.unit);
+    if (!speaksAfter(s, run, n) || run.squad.every(id => deadBy.has(id))) continue;
+    const node = q.nodes[n.index]!;
+    speaking.push(n.index);
+    facts.push(`n${n.index + 1} (${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${q.bossName}` : `fight with ${q.foeNames.join(', ')}` : `${node.skill} check`}): ${factWords(s, n, q.bossName)}`);
+  }
+  put(s, { ...base, id: `runAfter:${q.id}`, speaking, after: { facts, end: endWords(s, run), alive: run.squad.filter(id => !deadBy.has(id)) }, fallback: {} });
 }
 
 /**
@@ -120,18 +142,20 @@ export function quirkSpeech(speech: string, key: string): string {
   return hash(key) % P.ai.quirkEvery === 0 ? speech : speech.split(';')[0]!.trim();
 }
 
-function runReq(s: GameState, run: Run): RunReq {
+/** The run call's request: the quest, the squad and the before lines' nodes. `quirk`: the speech quirk shows (D-0548: it stays on the
+ *  departure call, so it is used once a quest); the before call shows the tone words alone. */
+function runReq(s: GameState, run: Run, quirk = false): RunReq {
   const q = run.quest, d = q.deal;
   return {
     id: `run:${q.id}`, kind: 'run', ref: q.id, week: s.week,
     title: q.title, hook: q.hook, family: q.family, place: d?.place ?? '', atoms: d?.atoms ?? [], foes: q.foeNames, boss: q.bossName,
     nodes: q.nodes.map(n => (n.kind === 'fight' ? { kind: 'fight' as const, boss: n.boss } : { kind: 'check' as const, skill: n.skill, endsQuest: n.fail.kind === 'fail' })),
-    party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => ({ id: m.id, name: m.name, persona: m.persona ?? '', speech: quirkSpeech(m.speech ?? '', `${s.seed}:${q.id}:${m.id}:quirk`), speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name) })),
+    party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => {
+      const speech = quirkSpeech(m.speech ?? '', `${s.seed}:${q.id}:${m.id}:quirk`);
+      return { id: m.id, name: m.name, persona: m.persona ?? '', speech: quirk ? speech : speech.split(';')[0]!.trim(), speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name) };
+    }),
     speaking: Object.keys(run.dialogue ?? {}).map(Number),
-    fallback: {
-      ...Object.fromEntries(Object.entries(run.dialogue ?? {}).map(([i, d]) => [`n${Number(i) + 1}`, d])),
-      reward: Object.fromEntries(run.squad.map(id => [id, stockComment(s.seed, q.id, id)])),
-    },
+    fallback: Object.fromEntries(Object.entries(run.dialogue ?? {}).map(([i, x]) => [`n${Number(i) + 1}`, x])),
   };
 }
 
@@ -297,36 +321,25 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       break;
     }
     case 'run': {
-      if (req.party && req.speaking) {
-        const allowed = [...req.party.map(m => m.id), 'actor'];
-        for (const idx of req.speaking) {
-          const n = req.nodes[idx], k = `n${idx + 1}`, o = obj(out[k]);
-          if (!n) continue;
-          const phases = n.kind === 'fight' ? ['before', 'win'] : ['before', 'pass', 'fail'];
-          for (const phase of phases) {
-            const max = phase === 'before' || req.party.length === 1 ? 1 : P.ai.dialogueReplies;
-            const xs = Array.isArray(o[phase]) ? o[phase] as unknown[] : [];
-            const valid = xs.slice(0, max).flatMap((x, j) => {
-              const b = obj(x), text = shortUtterance(b.text), speaker = pickOne(b.speaker, allowed);
-              const actorFirst = n.kind === 'check' && phase !== 'before' && j === 0;
-              if (!text || !speaker || (n.kind === 'fight' && speaker === 'actor') || (actorFirst && speaker !== 'actor')) { bad.push(`${k}.${phase}.${j}`); return []; }
-              return [{ speaker, text }];
-            });
-            // Keep the whole phase fallback when its required performer line failed.
-            f(`${k}.${phase}`, valid.length && !(n.kind === 'check' && phase !== 'before' && valid[0]?.speaker !== 'actor') ? valid : null);
-          }
-        }
-        // the Reward screen's comment per merc (designer 2026-11-09), one for a cleared quest and one for the rest
-        const reward = obj(out.reward);
-        for (const m of req.party) for (const k of ['win', 'loss']) f(`reward.${m.id}.${k}`, shortUtterance(obj(reward[m.id])[k]));
-        break;
+      // D-0358, D-0599: the before call: one bubble a speaking node ('actor' the check's performer); the departure call: one or two
+      // bubbles after each node (one for a solo merc), an end line for each merc alive at the end and a retreat line for each
+      const ids = req.party.map(m => m.id), after = req.after;
+      for (const idx of req.speaking) {
+        const n = req.nodes[idx], k = `n${idx + 1}`, phase = after ? 'after' : 'before';
+        if (!n) continue;
+        const max = !after || req.party.length === 1 ? 1 : P.ai.dialogueReplies, allowed = !after && n.kind === 'check' ? [...ids, 'actor'] : ids;
+        const xs = Array.isArray(obj(out[k])[phase]) ? obj(out[k])[phase] as unknown[] : [];
+        const valid = xs.slice(0, max).flatMap((x, j) => {
+          const b = obj(x), text = shortUtterance(b.text), speaker = pickOne(b.speaker, allowed);
+          if (!text || !speaker) { bad.push(`${k}.${phase}.${j}`); return []; }
+          return [{ speaker, text }];
+        });
+        f(`${k}.${phase}`, valid.length ? valid : null);
       }
-      for (const k of ['start', 'win', 'retreat', 'wipe']) f(k, line(out[k], 150, { min: 4 }));
-      req.nodes.forEach((n, i) => {
-        const o = obj(out[`n${i + 1}`]), k = `n${i + 1}`;
-        f(`${k}.line`, line(o.line, 170, { min: 4 }));
-        if (n.kind === 'check') { f(`${k}.pass`, line(o.pass, 130, { min: 4, m: true })); f(`${k}.fail`, line(o.fail, 130, { min: 4, m: true })); }
-      });
+      if (after) {
+        const reward = obj(out.reward);
+        for (const m of req.party) for (const k of after.alive.includes(m.id) ? ['end', 'retreat'] : ['retreat']) f(`reward.${m.id}.${k}`, shortUtterance(obj(reward[m.id])[k]));
+      }
       break;
     }
     case 'recruit': {
@@ -449,43 +462,22 @@ function fixFoeCounts(s: GameState, q: Quest, was: BattleMod[]): void {
   });
 }
 
-function applyRun(s: GameState, req: Req<'run'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
+/** D-0358, D-0599: the bubbles land on nodes not played yet (a late reply never changes a played scene); the Reward lines until the
+ *  run has ended (a reply landing after the Reward showed keeps its stock lines). */
+function applyRun(s: GameState, req: Req<'run'>, ok: Record<string, unknown>, _ev: GameEvent[]): void {
   const run = s.quest.run;
   if (!run || run.quest.id !== req.ref) return;
-  if (req.party && req.speaking) {
-    ensureDialogue(s, run);
-    for (const idx of req.speaking) {
-      if (idx < run.at || run.result) continue; // a late reply never changes a played scene
-      const d = run.dialogue?.[idx];
-      if (!d) continue;
-      for (const phase of ['before', 'win', 'pass', 'fail'] as const) {
-        const value = ok[`n${idx + 1}.${phase}`];
-        if (Array.isArray(value)) d[phase] = value as { speaker: string; text: string }[];
-      }
-    }
-    if (!run.result) for (const m of req.party) for (const k of ['win', 'loss'] as const) { // a reply landing after the Reward showed keeps its stock lines
-      const v = ok[`reward.${m.id}.${k}`];
-      if (typeof v === 'string') ((run.comments ??= {})[m.id] ??= {})[k] = v;
-    }
-    return;
+  ensureDialogue(s, run);
+  const phase = req.after ? 'after' : 'before';
+  for (const idx of req.speaking) {
+    const value = ok[`n${idx + 1}.${phase}`];
+    if (idx < run.at || run.result || !Array.isArray(value)) continue;
+    (run.dialogue![idx] ??= { before: [] })[phase] = value as { speaker: string; text: string }[];
   }
-  const t = (k: string): string => (typeof ok[k] === 'string' ? ok[k] as string : '');
-  run.text = {
-    start: t('start'), win: t('win'), retreat: t('retreat'), wipe: t('wipe'),
-    nodes: req.nodes.map((n, i) => ({ line: t(`n${i + 1}.line`), ...(n.kind === 'check' ? { pass: t(`n${i + 1}.pass`), fail: t(`n${i + 1}.fail`) } : {}) })),
-  };
-  if (run.at === 0 && run.text.start) { run.log.push(run.text.start); ev.push({ t: 'info', text: run.text.start }); }
-}
-
-/** A run line from the AI (D-0309), into the run's log and the events; nothing when the AI wrote none. `m`: the merc's name for {m}. */
-export function aiLine(run: Run, ev: GameEvent[], which: 'line' | 'pass' | 'fail' | keyof Omit<RunText, 'nodes'>, idx = -1, m = ''): void {
-  const t = run.text;
-  if (!t) return;
-  const raw = which === 'line' || which === 'pass' || which === 'fail' ? t.nodes[idx]?.[which] : which === 'start' ? '' : t[which];
-  if (!raw) return;
-  const text = raw.replace(/\{m\}/g, m);
-  run.log.push(text);
-  ev.push({ t: 'info', text });
+  if (req.after && !run.result) for (const m of req.party) for (const k of ['end', 'retreat'] as const) {
+    const v = ok[`reward.${m.id}.${k}`];
+    if (typeof v === 'string') ((run.comments ??= {})[m.id] ??= {})[k] = v;
+  }
 }
 
 function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
@@ -607,7 +599,7 @@ export function pruneAi(s: GameState): void {
 function alive(s: GameState, r: AiRequest): boolean {
   switch (r.kind) {
     case 'quest': return s.phase === 'plan' && s.quest.board.some(q => q.id === r.ref);
-    case 'run': return s.quest.run?.quest.id === r.ref;
+    case 'run': return s.quest.run?.quest.id === r.ref && !s.quest.run.result;
     case 'recruit': return !!anyUnit(s, r.ref);
     case 'abilities': { const u = anyUnit(s, r.ref); return r.plain ? !!u && !u.battle.length : !!u?.battle.some(b => b.skill === r.skill); }
     case 'material': return s.roster.materials.some(x => x.id === r.ref);
