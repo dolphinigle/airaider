@@ -66,14 +66,14 @@ writeFileSync(new URL('samples/cards.json', root), JSON.stringify(cards, null, 2
 const q = (x: string | null): string => (x ? `“${x}”` : '(rejected)');
 const sheet = [
   '# E-0215 sample sheet: greetings and card lines (Sonnet stand-in)', '',
-  'Round 2 (the shipped prompt). Each unit: the traits its prompt shows (body, mark, mood and personality; the first personality trait is the one it was built to lead with), how it was met, its tone words, then the greeting (first words on meeting, D-0594), the card line (what it says to you when you look in on it, D-0598) and the second, everyday remark. The stock line the game shows with the AI off is under each.', '',
+  `Round ${PREFIX.slice(1)} (${PREFIX === 'r3' ? 'the shipped prompt' : 'an earlier prompt'}). Each unit: the traits its prompt shows (body, mark, mood and personality; the first personality trait is the one it was built to lead with), how it was met, its tone words, then the greeting (first words on meeting, D-0594), the card line (what it says to you when you look in on it, D-0598) and the second, everyday remark. The stock line the game shows with the AI off is under each.`, '',
   ...cards.flatMap(c => [
     `## ${c.id} ${c.name}${c.captive ? ' (captive)' : ''}: ${c.traits.join(', ')}`,
     `Met as: ${c.found} · Tone: ${c.speech || '-'}`, '',
     `- Greeting: ${q(c.greeting)}`, `- Card line: ${q(c.cardLine)}`, `- Remark: ${q(c.remark)}`,
     `- Stock (AI off): greeting “${c.stockGreeting}” · card “${c.stockCard}”`, '',
   ]),
-  'The stock tables (AI off, every personality trait, the captives\' defiant, pleading and sullen lines): GREET, CARD, DEFIANT, PLEADING, SULLEN in v5/src/engine/quest/dialogue.ts. Round 1 (the first prompt, one card-line example): samples/r1-sheet.md.', '',
+  'The stock tables (AI off, every personality trait, the captives\' defiant, pleading and sullen lines): GREET, CARD, DEFIANT, PLEADING, SULLEN in v5/src/engine/quest/dialogue.ts. Round 1 (the first prompt, one card-line example): samples/r1-sheet.md; round 2 (three card-line examples, the earlier greeting wording): samples/r2-sheet.md.', '',
 ];
 writeFileSync(new URL('sheet.md', root), sheet.join('\n'));
 console.log(JSON.stringify(cards.map(c => ({ id: c.id, traits: c.traits, greeting: c.greeting, raw: c.greeting ? undefined : c.greetingRaw, card: c.cardLine, remark: c.remark, bad: c.bad, words: c.greetingWords })), null, 1));

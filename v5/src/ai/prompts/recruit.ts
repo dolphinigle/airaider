@@ -44,10 +44,10 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
     `name: a given name that fits them, starting with ${r.initial}.`,
     `persona: ${shape}: who they are inside, not their habits. Kind traits give a kind inner life, harsh traits a harsh one that stays harsh, mixed traits a tug between them.`,
     'speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".',
-    `speechExamples: two lines in that tone, three to eight words each, no numbers: first to the company's leader looking in on them, as "Hey cutie, checking up on me?" or "Boss! Got work for me?" or "Back again? I'm fine."; second a plain everyday remark, as "Oh, lovely, soup again!"${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`,
-    'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.',
     // D-0340 keeps the captive state out of the card's introduction; D-0594: it guides the greeting, so it is said here only
-    `greeting: their first words to the company's leader on meeting, in their tone and traits, maybe nodding to how they were met; one or two short sentences, under twenty words, no numbers.${r.captive ? ' They are the company\'s captive now, so a captive\'s greeting: defiant, pleading or sullen, by their traits.' : ''}`,
+    `greeting: their first words, on meeting, to the leader of the mercenary company, in their tone and traits, maybe nodding to how they were met; one or two short sentences, under twenty words, no numbers.${r.captive ? ' They are the company\'s captive now, so a captive\'s greeting: defiant, pleading or sullen, by their traits.' : ''}`,
+    `speechExamples: two lines in their tone, three to eight words each, no numbers: first to that leader looking in on them later, as "Hey cutie, checking up on me?" or "Boss! Got work for me?" or "Back again? I'm fine."; second a plain everyday remark, as "Oh, lovely, soup again!"${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`,
+    'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.',
     'Bio and speech fit in a hundred forty characters. Examples from other characters:',
     'Persona (Kind, Diligent): Loves a full table and a job done right.',
     'Persona (Cruel, Greedy): Sure that the strong are owed whatever they can take. Once sold a partner for a horse and never looked back.',
