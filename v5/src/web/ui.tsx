@@ -7,7 +7,7 @@ import type { Choice, Merc } from '../engine/types';
 import { isBattleSkill, type SkillName } from '../engine/data';
 import { SkillStar, StarRow, type StarSize } from './icons';
 import { tip, type TipLines } from './kit/tip';
-import { BATTLE_CM, SKILL_ICON, SPLASH_CM, initials, mercFace, mercImg, mercPlay, postureFactor, unitCm, type Act, type Mood, type Pose } from './look';
+import { BATTLE_CM, SKILL_ICON, SPLASH_CM, V3_K, frameClass, initials, isV3, mercFace, mercImg, mercPlay, postureFactor, unitCm, type Act, type Mood, type Pose } from './look';
 
 export type Send = (c: Choice) => void;
 
@@ -50,7 +50,7 @@ export function Splash({ m, name, className, pose }: { m?: Merc; name: string; c
 /** The sheet's six poses in a row (Merc card, the reveal: D-0319, D-0327); nothing while the unit has no sheet. */
 const POSES: Pose[] = ['idle', 'walk', 'attack', 'hurt', 'celebrate', 'work'];
 export function Poses({ m }: { m?: Merc }) {
-  return mercImg(m, 'idle') ? <div className="poses">{POSES.map(p => <img key={p} className="cell" src={mercImg(m, p)!} alt={p} {...tip([p])} />)}</div> : null;
+  return mercImg(m, 'idle') ? <div className="poses">{POSES.map(p => <img key={p} className={`cell ${frameClass(mercImg(m, p))}`} src={mercImg(m, p)!} alt={p} {...tip([p])} />)}</div> : null;
 }
 
 /** A skill as its icon, star row and level (the name and star in the tooltip, X2). */
@@ -69,13 +69,14 @@ export function Silhouette({ name, tone, pose }: { name: string; tone: 'merc' | 
   );
 }
 
-/** A battle sprite (D-0327): a box one narrow cell wide, its height the stage's sprite height × the unit's cm ÷ BATTLE_CM. The image
+/** A battle sprite (D-0327): a box one narrow cell wide, its height the stage's sprite height × the unit's cm ÷ BATTLE_CM (v3 art: V3_K,
+ * its height is in the picture). The image
  * stands on its bottom left corner, so a double-wide pose (attack) reaches right past the box and the body stays put; the silhouette until it has art. */
 export function Sprite({ m, pose, name }: { m?: Merc; pose: Act; name?: string }) {
   const play = mercPlay(m, pose), src = mercImg(m, pose === 'serious' || pose === 'leisure' || pose === 'rest' ? 'idle' : pose);
   if (!src) return <Silhouette name={m?.name ?? name ?? '?'} tone={m?.thrall ? 'cap' : 'merc'} pose={pose as Pose} />;
-  return <span className="spr" style={{ ['--k' as string]: unitCm(m) / BATTLE_CM }}>
-    {play ? <Frames play={play} alt={m?.name ?? name ?? ''} /> : <img className="cell" src={src} alt={m?.name ?? name ?? ''} />}
+  return <span className="spr" style={{ ['--k' as string]: isV3(m) ? V3_K : unitCm(m) / BATTLE_CM }}>
+    {play ? <Frames play={play} alt={m?.name ?? name ?? ''} /> : <img className={`cell ${frameClass(src)}`} src={src} alt={m?.name ?? name ?? ''} />}
   </span>;
 }
 
@@ -91,7 +92,7 @@ export function Frames({ play, alt, className = 'cell' }: { play: { src: string[
     const t = window.setInterval(() => { k++; if (!play.loop && k >= n - 1) { setI(n - 1); window.clearInterval(t); } else setI(k % n); }, play.ms);
     return () => window.clearInterval(t);
   }, [key]); // eslint-disable-line react-hooks/exhaustive-deps
-  return <>{play.src.map((s, j) => <img key={s} className={className} src={s} alt={j === i ? alt : ''} style={j === i ? undefined : { visibility: 'hidden' }} />)}</>;
+  return <>{play.src.map((s, j) => <img key={s} className={`${className} ${frameClass(s)}`} src={s} alt={j === i ? alt : ''} style={j === i ? undefined : { visibility: 'hidden' }} />)}</>;
 }
 
 export function HpBar({ hp, max, foe }: { hp: number; max: number; foe?: boolean }) {

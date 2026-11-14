@@ -83,7 +83,7 @@
    outline, so it reads on the sky and on the ground alike. */
 .run .qstage { --now: 0; --spd: 1; }
 .run .qstage.paused * { animation-play-state: paused !important; }
-.run .actor .art { position: relative; display: block; }
+.run .actor .art { position: relative; display: block; top: 0; } /* base.css gives every .art a sticky top: 70px; on the stage that pushed every unit 70 px into the floor */
 .run .actor .art > .body { position: relative; display: block; }
 /* the bars over the unit's own head: --hd is the picture's share above the head (measured from its alpha), so the block sits a
    few px over the head; with four or more foes every other one's block sits a row higher so no two touch */

@@ -592,20 +592,23 @@ describe('mercs.md checklist: art (D-0327)', () => {
   const fighter = (skill: Merc['battle'][number]['skill'], style: string, type?: Merc['battle'][number]['type']): Fighter =>
     ({ battle: [{ skill, move: classMoves(skill)[0]!, mods: [], name: '', ...(type ? { type } : {}) }], styles: [{ kind: 'style', name: style, skill }] });
   const st = (star: number) => ({ star, level: 1, xp: 0 });
-  it('M27 (D-0561 item 13): the sheet of race, gender and highest-star skill; a combat skill\'s by its style (the old skill\'s art), else its class\'s picture', () => {
-    expect(artKey(unit('orc', 'woman', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Two-handed heavy')))).toBe('orc-woman/two-handed');
+  it('M27 (D-0561 item 13): the sheet of race, gender and highest-star skill; a combat skill\'s by its style\'s E-0208 row (E-0213), Unorthodox per class, Natural weapons and Beast form by race', () => {
+    expect(artKey(unit('orc', 'woman', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Two-handed heavy')))).toBe('orc-woman/two-handed-heavy');
     expect(artKey(unit('elf', 'man', { Nature: st(1), 'Animal Handling': st(3.5), Ranged: st(2) }, fighter('Ranged', 'Bow')))).toBe('elf-man/animal-handling');
     expect(artKey(unit('catfolk', 'woman', { Melee: st(2) }, fighter('Melee', 'Weapon and shield')))).toBe('catkin-woman/weapon-and-shield'); // the folder name
-    expect(artKey(unit('human', 'man', { Melee: st(2) }, fighter('Melee', 'Natural weapons')))).toBe('human-man/single-weapon');
-    expect(artKey(unit('human', 'man', { Ranged: st(2) }, fighter('Ranged', 'Firearm')))).toBe('human-man/shooting');
-    expect(artKey(unit('human', 'woman', { Magic: st(2) }, fighter('Magic', 'Elemental', 'Frost')))).toBe('human-woman/frost-magic');
+    expect(artKey(unit('human', 'man', { Melee: st(2) }, fighter('Melee', 'Natural weapons')))).toBe('human-man/beast-form');
+    expect(artKey(unit('human', 'man', { Ranged: st(2) }, fighter('Ranged', 'Firearm')))).toBe('human-man/firearm');
+    expect(artKey(unit('human', 'woman', { Magic: st(2) }, fighter('Magic', 'Elemental', 'Frost')))).toBe('human-woman/elemental-magic');
     expect(artKey(unit('human', 'woman', { Magic: st(2) }, fighter('Magic', 'Dark', 'Chaos')))).toBe('human-woman/dark-magic');
     expect(artKey(unit('orc', 'man', { Spirit: st(2) }, fighter('Spirit', 'Animal companion')))).toBe('orc-man/animal-companion');
-    expect(artKey(unit('orc', 'man', { Spirit: st(2) }, fighter('Spirit', 'Fae')))).toBe('orc-man/holy-magic');
+    expect(artKey(unit('orc', 'man', { Spirit: st(2) }, fighter('Spirit', 'Fae')))).toBe('orc-man/fae');
+    expect(artKey(unit('elf', 'woman', { Spirit: st(2) }, fighter('Spirit', 'Nature')))).toBe('elf-woman/spirit-nature');
+    expect(artKey(unit('wolfkin', 'man', { Ranged: st(2) }, fighter('Ranged', 'Unorthodox')))).toBe('wolfkin-man/unorthodox-ranged');
+    expect(artKey(unit('dragonkin', 'woman', { Melee: st(2) }, fighter('Melee', 'Beast form')))).toBe('dragonkin-woman/natural-weapons');
   });
   it('D-0585: a second combat skill never picks the art: the fighting one\'s style does', () => {
     const f = fighter('Ranged', 'Bow');
-    expect(artKey(unit('elf', 'man', { Melee: st(3), Ranged: st(3) }, { battle: f.battle, styles: [...f.styles, { kind: 'style', name: 'Polearm', skill: 'Melee' }] }))).toBe('elf-man/shooting');
+    expect(artKey(unit('elf', 'man', { Melee: st(3), Ranged: st(3) }, { battle: f.battle, styles: [...f.styles, { kind: 'style', name: 'Polearm', skill: 'Melee' }] }))).toBe('elf-man/bow');
   });
   it('M27: ties go to the skill listed first in the game skill order', () => {
     expect(topSkill({ skills: { Cooking: st(2), Ranged: st(2), Melee: st(2) } })).toBe('Melee');
@@ -617,14 +620,15 @@ describe('mercs.md checklist: art (D-0327)', () => {
     for (const c of cap) expect(artKey(c)).toMatch(/^(human|elf|wolfkin|catkin|dragonkin|orc)-(man|woman)\/[a-z0-9-]+$/);
     expect(artKey(unit('human', 'man', {}))).toBeNull();
   });
-  it('D-0580: Natural weapons is offered only to the beast races, Beast form only to the others; Beast form shows the Melee picture', () => {
+  it('D-0580: Natural weapons is offered only to the beast races, Beast form only to the others; each shows its own row', () => {
     const dealt = (race: string, style: string): number => Array.from({ length: 300 }, (_, k) => rollBattleSkill(seedRng(k), 'Melee', 2, 'Hunter', race)).filter(b => b.deal?.styles.includes(style)).length;
     for (const race of ['human', 'elf', 'orc']) { expect(dealt(race, 'Natural weapons'), race).toBe(0); expect(dealt(race, 'Beast form'), race).toBeGreaterThan(0); }
     for (const race of ['wolfkin', 'catfolk', 'dragonkin']) { expect(dealt(race, 'Beast form'), race).toBe(0); expect(dealt(race, 'Natural weapons'), race).toBeGreaterThan(0); }
-    expect(artKey(unit('orc', 'man', { Melee: st(2) }, fighter('Melee', 'Beast form')))).toBe('orc-man/single-weapon'); // no Beast form art yet: the class's picture
+    expect(artKey(unit('orc', 'man', { Melee: st(2) }, fighter('Melee', 'Beast form')))).toBe('orc-man/beast-form');
+    expect(artKey(unit('catfolk', 'man', { Melee: st(2) }, fighter('Melee', 'Natural weapons')))).toBe('catkin-man/natural-weapons');
   });
-  it('M27 (D-0576): both Two-handed styles show the old Two-handed art until the new set', () => {
-    expect(artKey(unit('wolfkin', 'man', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Two-handed graceful')))).toBe('wolfkin-man/two-handed');
+  it('M27 (D-0576, E-0213): each Two-handed style shows its own row', () => {
+    expect(artKey(unit('wolfkin', 'man', { Nature: st(1), Cooking: st(2), Melee: st(3) }, fighter('Melee', 'Two-handed graceful')))).toBe('wolfkin-man/two-handed-graceful');
   });
   it('M27: every style of every class names a sheet that ships', () => {
     for (const [cls, styles] of Object.entries(FIGHT_STYLES) as [string, readonly string[]][]) for (const style of styles) for (const type of cls === 'Magic' ? ['Fire', 'Frost', 'Lightning', 'Chaos'] as const : [undefined]) {

@@ -37,21 +37,35 @@ export type Pose = 'idle' | 'walk' | 'attack' | 'hurt' | 'celebrate' | 'work';
  * particular, i wanna see the animations working, the charcter working on the fields, etc."; D-0572): while only a few keys have the
  * D-0565 art, every merc and thrall wears one of them, by gender (men the first listed man's, women the first woman's). Turn off
  * (false) once the full set is cut. Looks only. */
-export const ART_STANDIN = true;
+export const ART_STANDIN = false;
 const V2 = new Set<string>((UNIT_ART as { v2?: string[] }).v2 ?? []);
+/** The E-0213 full set (D-0586 to D-0588; scripts/cut-unit-v3.py): each key's height and splash posture. Its frames are drawn to scale
+ * (a 220 cm box on a 512 px canvas, the torso on x 320 of 640), so the GUI shows them at one scale (V3_K) and shifts them (frameClass). */
+const V3 = ((UNIT_ART as { v3?: Record<string, { cm: number; posture?: string }> }).v3 ?? {});
+const hasArt = (k: string): boolean => k in V3 || V2.has(k);
 const shownKey = (m: Pick<Merc, 'skills' | 'traits'> | undefined): string | null => {
   const k = m ? artKey(m) : null;
-  if (!k || !ART_STANDIN || V2.has(k)) return k;
-  const woman = k.split('/')[0]!.endsWith('-woman');
-  return [...V2].find(x => x.split('/')[0]!.endsWith(woman ? '-woman' : '-man')) ?? k;
+  if (!k || !ART_STANDIN || hasArt(k)) return k;
+  const woman = k.split('/')[0]!.endsWith('-woman'), mine = (x: string): boolean => x.split('/')[0]!.endsWith(woman ? '-woman' : '-man');
+  return Object.keys(V3).find(mine) ?? [...V2].find(mine) ?? k;
 };
 /** A merc's or thrall's sheet: the engine's artKey (race, gender, top skill); null keeps the silhouette and initials. */
 export const mercImg = (m: Pick<Merc, 'skills' | 'traits'> | undefined, pose: Pose | 'face' | 'splash'): string | null => {
   const k = shownKey(m);
   return k ? `img/units/${k}-${pose}.webp` : null;
 };
-/** D-0565/D-0569 art (unit-art.json "v2", cut by scripts/cut-unit-v2.py): the same file names as above, plus the second frames, the
- * wind-up, serious, leisure, rest and three more faces. The frames a pose plays, in order (D-0565 to D-0567): idle, walk, work and
+/** V3 frames stand at one scale: a 220 cm canvas shown as tall as an old 192 cm unit's sprite box × 417/501 (the old figure share), so a
+ * merc's drawn height reads true next to the old art and the foes. */
+export const V3_K = (417 * 220) / (192 * 501);
+/** The class a frame image takes: 'v3' shifts a 640-wide v3 canvas so its torso (x 320) sits where the old canvases had it (x 170 of
+ * 341); 'v3 wide' the same for the 1280-wide attack (styles.css). Empty for older art. */
+export const frameClass = (src: string | null | undefined): string => {
+  const m = src?.match(FRAME_FILE);
+  return !m || !(m[1]! in V3) ? '' : m[2] === 'attack' ? 'v3 wide' : 'v3';
+};
+const FRAME_FILE = /^img\/units\/(.+)-(idle-b|idle|leisure|rest-b|rest|serious|hurt|celebrate|work-b|work|walk-b|walk|windup|attack)\.webp$/;
+/** D-0565/D-0569 art (unit-art.json "v2", cut by scripts/cut-unit-v2.py) and the v3 set: the same file names as above, plus the second
+ * frames, the wind-up, serious, leisure, rest and three more faces. The frames a pose plays, in order (D-0565 to D-0567): idle, walk, work and
  * rest loop their two frames; victory alternates with idle A; serious and leisure are held; the attack plays the wind-up, then holds
  * the blow; hurt is held (the stage already shows idle before it). */
 export type Act = Pose | 'serious' | 'leisure' | 'rest';
@@ -62,18 +76,20 @@ const PLAYS: Record<Act, { f: string[]; ms: number; loop: boolean }> = {
   celebrate: { f: ['idle', 'celebrate'], ms: 420, loop: true }, attack: { f: ['windup', 'attack'], ms: 140, loop: false },
   hurt: { f: ['hurt'], ms: 0, loop: false }, serious: { f: ['serious'], ms: 0, loop: false }, leisure: { f: ['leisure'], ms: 0, loop: false },
 };
-/** A unit's frames for an act, with the frame time and whether it loops; null without v2 art (the screen keeps mercImg's one pose). */
+/** A unit's frames for an act, with the frame time and whether it loops; null without v2 or v3 art (the screen keeps mercImg's one pose). */
 export const mercPlay = (m: Pick<Merc, 'skills' | 'traits'> | undefined, act: Act): { src: string[]; ms: number; loop: boolean } | null => {
   const k = shownKey(m);
-  if (!k || !V2.has(k)) return null;
+  if (!k || !hasArt(k)) return null;
   const p = PLAYS[act];
   return { src: p.f.map(f => `img/units/${k}-${f}.webp`), ms: p.ms, loop: p.loop };
 };
+/** Whether a unit shows v3 art (the battle sprite then stands at V3_K). */
+export const isV3 = (m: Pick<Merc, 'skills' | 'traits'> | undefined): boolean => { const k = shownKey(m); return !!k && k in V3; };
 /** A unit's face for a moment (D-0565: neutral the base card; happy a quest success or level-up; serious a boss or lost Morale;
  * shocked a failed check or botched job). Art without the four faces shows its one face. */
 export const mercFace = (m: Pick<Merc, 'skills' | 'traits'> | undefined, mood: Mood = 'neutral'): string | null => {
   const k = shownKey(m);
-  return k ? `img/units/${k}-face${mood !== 'neutral' && V2.has(k) ? '-' + mood : ''}.webp` : null;
+  return k ? `img/units/${k}-face${mood !== 'neutral' && hasArt(k) ? '-' + mood : ''}.webp` : null;
 };
 /** A foe family's sheet (D-0310, D-0323): a boss wears its family's -boss sheet; no splash, celebrate or work cells, so those show idle.
  * 'face' is the 256px head crop of the idle cell (scripts/cut-foe-faces.py), for the quest posters. */
@@ -87,6 +103,8 @@ const HEIGHTS: Record<string, [number, number]> = {
 export const BATTLE_CM = 192; // the stage's sprite height (--sh) is a unit this tall
 export const SPLASH_CM = 205; // a splash panel's full height is the tallest unit (a dragonkin man)
 export const unitCm = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number => {
+  const k = shownKey(m);
+  if (k && V3[k]) return V3[k]!.cm;
   const [race, gender] = (m && artKey(m)?.split('/')[0]?.split('-')) ?? [];
   return HEIGHTS[race ?? '']?.[gender === 'woman' ? 1 : 0] ?? BATTLE_CM;
 };
@@ -94,7 +112,7 @@ export const unitCm = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number =
 const POSTURE: Record<string, number> = { kneeling: 2 / 3, crouching: 2 / 3, sitting: 1 / 2 };
 export const postureFactor = (m: Pick<Merc, 'skills' | 'traits'> | undefined): number => {
   const k = shownKey(m);
-  return (k && POSTURE[(UNIT_ART.postures as Record<string, string>)[k] ?? '']) || 1;
+  return (k && POSTURE[(k in V3 ? V3[k]!.posture : (UNIT_ART.postures as Record<string, string>)[k]) ?? '']) || 1;
 };
 
 /** A skill's transparent icon (public/img/skills, E-0212; spaces as hyphens); the SkillIcon component falls back to the emoji. */

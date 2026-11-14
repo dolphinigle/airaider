@@ -784,16 +784,22 @@ export function topSkill(m: Pick<Merc, 'skills'>, skip?: ReadonlySet<SkillName>)
 export const ART_PENDING: ReadonlySet<SkillName> = new Set<SkillName>();
 const ART_RACE: Record<Race, string> = { human: 'human', elf: 'elf', wolfkin: 'wolfkin', catfolk: 'catkin', dragonkin: 'dragonkin', orc: 'orc' };
 /**
- * D-0561 item 13: a combat skill's art slug. A style keeps the old skill's art where one is named alike (both Two-handeds (D-0576), Polearm,
- * Weapon and shield, Dual wield, Single weapon, Unarmed, Throwing, Holy, Animal companion, and Magic's four elements);
- * the rest fall back to one picture per class (a Magic merc's by its type). No art is generated in this build (E-0206's).
+ * D-0561 item 13, D-0576: a combat skill's art slug is its fight style's row key in the E-0208 unit art table (E-0213 cut it); Unorthodox has
+ * one row per class, and the Spirit class's Nature is "spirit-nature" (the work skill Nature keeps "nature").
  */
 const STYLE_ART: Record<string, string> = {
-  'Two-handed heavy': 'two-handed', 'Two-handed graceful': 'two-handed', Polearm: 'polearm', 'Weapon and shield': 'weapon-and-shield', 'Dual wield': 'dual-wield', 'Single weapon': 'single-weapon',
-  Unarmed: 'unarmed', Throwing: 'throwing', Holy: 'holy-magic', 'Animal companion': 'animal-companion',
-  Fire: 'fire-magic', Frost: 'frost-magic', Lightning: 'lightning-magic', Dark: 'dark-magic',
+  'Two-handed heavy': 'two-handed-heavy', 'Two-handed graceful': 'two-handed-graceful', Polearm: 'polearm', 'Weapon and shield': 'weapon-and-shield',
+  'Dual wield': 'dual-wield', 'Single weapon': 'single-weapon', Unarmed: 'unarmed', 'Natural weapons': 'natural-weapons', 'Beast form': 'beast-form',
+  Bow: 'bow', Crossbow: 'crossbow', Throwing: 'throwing', Firearm: 'firearm',
+  Fire: 'fire-magic', Frost: 'frost-magic', Lightning: 'lightning-magic', Dark: 'dark-magic', Elemental: 'elemental-magic', Blood: 'blood-magic',
+  Fae: 'fae', Holy: 'holy', Nature: 'spirit-nature', Faith: 'faith', Draconic: 'draconic', 'Animal companion': 'animal-companion',
 };
-const CLASS_ART: Record<string, string> = { Melee: 'single-weapon', Ranged: 'shooting', Spirit: 'holy-magic', Fire: 'fire-magic', Frost: 'frost-magic', Lightning: 'lightning-magic', Chaos: 'dark-magic' };
+const CLASS_ART: Record<string, string> = { Melee: 'single-weapon', Ranged: 'bow', Spirit: 'holy', Fire: 'fire-magic', Frost: 'frost-magic', Lightning: 'lightning-magic', Chaos: 'dark-magic' };
+/** D-0580: Natural weapons and Beast form are one table row each, dealt by race; a merc holding the other race group's style shows its own. */
+const styleArt = (style: string | undefined, cls: string, race: string): string | undefined =>
+  style === 'Unorthodox' ? `unorthodox-${cls.toLowerCase()}`
+    : style === 'Natural weapons' || style === 'Beast form' ? (['human', 'elf', 'orc'].includes(race) ? 'beast-form' : 'natural-weapons')
+      : STYLE_ART[style ?? ''];
 const slug = (x: string): string => x.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 /** D-0327: the fixed-set sheet a merc or thrall shows, "<race>-<gender>/<skill slug>" ("orc-woman/two-handed"), from its top skill
  * that has art (ART_PENDING left out); a combat skill's by its style trait (D-0561 item 13, D-0584); null while its race, gender or skills are
@@ -802,7 +808,7 @@ export function artKey(m: Pick<Merc, 'skills' | 'traits'> & { battle?: Merc['bat
   const race = ART_RACE[m.traits.find(t => t.kind === 'race')?.name as Race], gender = m.traits.find(t => t.kind === 'gender')?.name, top = topSkill(m, ART_PENDING);
   if (!race || !gender || !top) return null;
   const b = isBattleSkill(top) ? m.battle?.[0] : undefined, cls = b?.skill ?? top; // D-0585: a second combat skill never picks the art: the fighting one does
-  const art = isBattleSkill(top) ? STYLE_ART[styleOf(m)?.name ?? ''] ?? CLASS_ART[cls === 'Magic' ? b?.type ?? 'Fire' : cls] ?? 'single-weapon' : slug(top);
+  const art = isBattleSkill(top) ? styleArt(styleOf(m)?.name, cls, race) ?? CLASS_ART[cls === 'Magic' ? b?.type ?? 'Fire' : cls] ?? 'single-weapon' : slug(top);
   return `${race}-${gender}/${art}`;
 }
 

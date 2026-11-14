@@ -4,7 +4,7 @@
 # line. So the frames are NOT normalised per merc: every box maps to one canvas (CW x 512 narrow, 2*CW x 512 the attack) with its 220 cm
 # on 501 px, feet on GROUND, the torso on the narrow canvas's centre. The GUI shows v3 frames at one scale (look.ts V3_K) and the
 # merc's height comes from the picture itself. The template's yellow head line, when the model copied it, is keyed out.
-#   python3 scripts/cut-unit-v3.py <run> [<race>-<gender>/<key> ...]    (from v5/; run = E-0213 raw/<run>; no keys: every pair there)
+#   python3 scripts/cut-unit-v3.py <run> [<run> ...] [-- <race>-<gender>/<key> ...]   (from v5/; runs = E-0213 raw/<run>, later ones win)
 import glob, importlib.util, json, os, sys
 import numpy as np
 from PIL import Image
@@ -30,19 +30,25 @@ def cyan(rgb):
     return (b > 150) & (g > 100) & (b - r > 50)
 
 def boxes(rgb):
-    """The 14 boxes in reading order, (x0, y0, x1, y1) inside their cyan lines, from the line runs (E-0211 make-pose-template2.py)."""
+    """The 14 boxes in reading order, (x0, y0, x1, y1) inside their cyan lines. A line runs most of its row, but a weapon drawn over it
+    breaks it and teal art can look like one, so each row tries thresholds from strict to loose and keeps the first that gives the
+    row its expected boxes (5, 5, then 3 narrow and the wide attack)."""
     cy = cyan(rgb); H, W = cy.shape
-    hl = runs(cy.mean(1) > 0.5)
-    if not hl or hl[0][0] > 6: hl = [(-1, -1)] + hl
-    if hl[-1][1] < H - 6: hl.append((H, H))
+    for th in (0.85, 0.7, 0.6, 0.5):
+        hl = runs(cy.mean(1) > th)
+        if not hl or hl[0][0] > 6: hl = [(-1, -1)] + hl
+        if hl[-1][1] < H - 6: hl.append((H, H))
+        bands = [(hl[k][1] + 1, hl[k + 1][0]) for k in range(len(hl) - 1) if hl[k + 1][0] - hl[k][1] - 1 >= 100]
+        if len(bands) == 3: break
     out = []
-    for k in range(len(hl) - 1):
-        y0, y1 = hl[k][1] + 1, hl[k + 1][0]
-        if y1 - y0 < 100: continue
-        vl = runs(cy[y0 + 20:y1 - 20].mean(0) > 0.5)
-        if not vl or vl[0][0] > 6: vl = [(-1, -1)] + vl
-        if vl[-1][1] < W - 6: vl.append((W, W))
-        out += [(vl[c][1] + 1, y0, vl[c + 1][0], y1) for c in range(len(vl) - 1) if vl[c + 1][0] - vl[c][1] > 60]
+    for (y0, y1), want in zip(bands, (5, 5, 4)):
+        for th in (0.85, 0.7, 0.6, 0.5, 0.4):
+            vl = runs(cy[y0 + 20:y1 - 20].mean(0) > th)
+            if not vl or vl[0][0] > 6: vl = [(-1, -1)] + vl
+            if vl[-1][1] < W - 6: vl.append((W, W))
+            row = [(vl[c][1] + 1, y0, vl[c + 1][0], y1) for c in range(len(vl) - 1) if vl[c + 1][0] - vl[c][1] > 60]
+            if len(row) == want and (want == 5 or row[-1][2] - row[-1][0] > 1.5 * (row[0][2] - row[0][0])): break
+        out += row
     return out
 
 def unline(rgba):
@@ -53,9 +59,12 @@ def unline(rgba):
     if not yel.any(): return rgba
     rows = yel.sum(1); y = int(rows.argmax())
     if rows[y] < rgba.shape[1] * 0.12: return rgba
-    lab, n = ndimage.label(yel); out = rgba.copy()
+    # the dashes and their fringe blended with the magenta (pinkish, e.g. 254,142,156): yellow-to-pink pixels near the line row
+    near = (r > 200) & (b < 190) & (g > 80) & (rgba[..., 3] > 0)
+    band = np.zeros_like(near); band[max(0, y - 6):y + 7] = True
+    lab, n = ndimage.label((yel | near) & band); out = rgba.copy()
     for i, sl in enumerate(ndimage.find_objects(lab), 1):
-        if sl[0].start >= y - 7 and sl[0].stop <= y + 8: out[lab == i, 3] = 0
+        if sl[0].start >= y - 6 and sl[0].stop <= y + 7 and sl[0].stop - sl[0].start <= 9: out[lab == i, 3] = 0
     return out
 
 def specks(rgba):
@@ -80,8 +89,10 @@ def cut(key, splash, sheet):
     report = []
     for i, ((x0, y0, x1, y1), n) in enumerate(zip(bx, NAMES)):
         rh = y1 - y0; s = GROUND / (rh * 331 / 341)  # the template's 220 cm run from 2 px under the box top to 8 px over its bottom (of a 341 px row)
-        c = old.key(rgb[y0 + 3:y1 - 3, x0 + 3:x1 - 3]); c[cyan(rgb[y0 + 3:y1 - 3, x0 + 3:x1 - 3]), 3] = 0
-        c = specks(unline(c)); a = c[..., 3] > 128
+        c = old.key(rgb[y0 + 3:y1 - 3, x0 + 3:x1 - 3])
+        band = np.zeros(c.shape[:2], bool); band[:6] = band[-6:] = True; band[:, :6] = band[:, -6:] = True
+        c[cyan(rgb[y0 + 3:y1 - 3, x0 + 3:x1 - 3]) & band, 3] = 0  # only the line's fringe at the box edge: blue and teal art inside stays
+        c = old.clean(unline(c)); a = c[..., 3] > 128  # specks, and a neighbour box's weapon tip that reached in at the side (a blob on the edge under 15% of the figure)
         if not a.any(): raise SystemExit(f'{key}: box {n} is empty')
         ys, xs = np.where(a); feet = ys.max(); box_ground = (y1 - 3) - (y0 + 3) - 8 * rh / 341
         g = feet if abs(feet - box_ground) < 14 * rh / 341 else box_ground  # feet on the line snap to it; a leap stays in the air
@@ -100,18 +111,26 @@ def cut(key, splash, sheet):
     return report
 
 if __name__ == '__main__':
-    run = sys.argv[1]; raw = os.path.join(E13, 'raw', run)
-    keys = sys.argv[2:] or sorted(os.path.basename(p)[:-len('-sheet.png')].replace('__', '/') for p in glob.glob(os.path.join(raw, '*-sheet.png')))
+    # runs in order, later ones win: python3 scripts/cut-unit-v3.py full redo1 redo2 [-- key ...]; a merc is cut from the latest run that
+    # holds both its splash and its sheet
+    args = sys.argv[1:]; run_names = args[:args.index('--')] if '--' in args else args; only = args[args.index('--') + 1:] if '--' in args else []
+    src = {}
+    for run in run_names:
+        raw = os.path.join(E13, 'raw', run)
+        for p in glob.glob(os.path.join(raw, '*-sheet.png')):
+            f = os.path.basename(p)[:-len('-sheet.png')]
+            if os.path.exists(os.path.join(raw, f + '-splash.png')): src[f.replace('__', '/')] = raw
     specs = {}
     for f in glob.glob(os.path.join(E13, 'specs', '*.json')):
         t = os.path.basename(f)[:-5]
         for k, v in json.load(open(f)).items():
             if not k.startswith('_'): specs[f'{t}/{k}'] = v
     meta = json.load(open(META)); v3 = meta.get('v3', {})
-    for key in keys:
-        f = key.replace('/', '__'); sp = specs[key]
-        rep = cut(key, os.path.join(raw, f + '-splash.png'), os.path.join(raw, f + '-sheet.png'))
+    for key in sorted(only or src):
+        raw = src[key]; f = key.replace('/', '__'); sp = specs[key]
+        try: rep = cut(key, os.path.join(raw, f + '-splash.png'), os.path.join(raw, f + '-sheet.png'))
+        except SystemExit as e: print(key, 'FAILED', e); continue
         v3[key] = {'cm': sp['height_cm'], **({'posture': sp['posture']} if sp.get('posture') else {})}
-        print(key, 'ok', '; '.join(rep))
+        print(key, os.path.basename(raw), 'ok', '; '.join(rep))
     meta['v3'] = dict(sorted(v3.items()))
     json.dump(meta, open(META, 'w'), indent=1); open(META, 'a').write('\n')

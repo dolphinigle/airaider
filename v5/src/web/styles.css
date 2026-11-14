@@ -167,6 +167,10 @@ button { font: inherit; color: inherit; }
 .log .good { color: var(--ok); } .log .bad { color: var(--blood); } .log .ai { color: var(--ink); font-style: italic; }
 @media (prefers-reduced-motion: reduce) { .actor, .qground { transition: none; } .actor .sil, .actor img, .dmg { animation: none !important; } }
 /* every sprite cell (merc poses, foes): the model often draws a limb or effect past its cell, so a soft fade at the sides and top hides the cut */
+/* v3 frames (look.ts frameClass): a 640-wide canvas with the torso on x 320 moves left so the torso sits where the old 341-wide canvases had
+   it (x 170); the attack canvas is twice as wide. Every cell container stands its image on its left edge, so one shift serves them all. */
+img.v3 { transform: translateX(calc(-150 / 640 * 100%)); }
+img.v3.wide { transform: translateX(calc(-150 / 1280 * 100%)); }
 img.cell { -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent), linear-gradient(transparent, #000 4%); -webkit-mask-composite: source-in;
   mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent), linear-gradient(transparent, #000 4%); mask-composite: intersect; }
 
