@@ -1,0 +1,485 @@
+{
+ "mix": [
+  {
+   "traits": [
+    "Proud",
+    "Kind"
+   ],
+   "dealt": [
+    "tsundere",
+    "ice queen",
+    "strict perfectionist",
+    "silent protector",
+    "rogue",
+    "saint"
+   ],
+   "persona": "Tsundere ice queen with a good heart"
+  },
+  {
+   "traits": [
+    "Proud",
+    "Cruel"
+   ],
+   "dealt": [
+    "genius",
+    "hinedere",
+    "smug",
+    "bully",
+    "knight templar",
+    "snob"
+   ],
+   "persona": "Smug genius who sneers at everyone"
+  },
+  {
+   "traits": [
+    "Proud",
+    "Cruel"
+   ],
+   "dealt": [
+    "hinedere",
+    "strict perfectionist",
+    "smug tease",
+    "snob",
+    "manipulator",
+    "sadist"
+   ],
+   "persona": "Sadistic smug tease who never lets up"
+  },
+  {
+   "traits": [
+    "Calm",
+    "Quiet"
+   ],
+   "dealt": [
+    "saint",
+    "sweetheart",
+    "cool guy",
+    "the stoic",
+    "recluse",
+    "dandere"
+   ],
+   "persona": "Stoic sweetheart who guards you silently"
+  },
+  {
+   "traits": [
+    "Wrathful",
+    "Proud",
+    "Kind"
+   ],
+   "dealt": [
+    "delinquent",
+    "loose cannon",
+    "ojou-sama",
+    "tsundere",
+    "idealist",
+    "himbo"
+   ],
+   "persona": "Delinquent ojou-sama with a big heart"
+  },
+  {
+   "traits": [
+    "Cynical",
+    "Greedy"
+   ],
+   "dealt": [
+    "cynic",
+    "miser",
+    "hinedere",
+    "spoiled rich",
+    "foodie",
+    "rogue"
+   ],
+   "persona": "Cynical rogue loyal only to coin"
+  },
+  {
+   "traits": [
+    "Brave",
+    "Kind",
+    "Lustful"
+   ],
+   "dealt": [
+    "hot-blooded",
+    "ojou-sama",
+    "himbo",
+    "saint",
+    "onee-san",
+    "narcissist"
+   ],
+   "persona": "Himbo narcissist who adores himself and you"
+  },
+  {
+   "traits": [
+    "Gregarious",
+    "Deceitful"
+   ],
+   "dealt": [
+    "tease",
+    "genki",
+    "affably evil",
+    "queen bee",
+    "femme fatale",
+    "manipulator"
+   ],
+   "persona": "Genki femme fatale nobody sees coming"
+  },
+  {
+   "traits": [
+    "Calm",
+    "Honest",
+    "Lazy"
+   ],
+   "dealt": [
+    "jaded",
+    "kuudere",
+    "blunt",
+    "lusty",
+    "cool guy",
+    "spoiled rich"
+   ],
+   "persona": "Blunt kuudere too jaded to sugarcoat"
+  },
+  {
+   "traits": [
+    "Cruel",
+    "Zealous",
+    "Lustful"
+   ],
+   "dealt": [
+    "snob",
+    "manipulator",
+    "crusader",
+    "kekkondere",
+    "masochist",
+    "gyaru"
+   ],
+   "persona": "Masochist crusader who welcomes every ordeal"
+  },
+  {
+   "traits": [
+    "Craven",
+    "Humble",
+    "Quiet"
+   ],
+   "dealt": [
+    "nervous wreck",
+    "shrinking violet",
+    "zen master",
+    "workaholic",
+    "lone wolf",
+    "secret pervert"
+   ],
+   "persona": "Shrinking violet secret pervert, flustered and filthy-minded"
+  },
+  {
+   "traits": [
+    "Wrathful",
+    "Stubborn",
+    "Honest"
+   ],
+   "dealt": [
+    "delinquent",
+    "vengeful",
+    "zealot",
+    "tomboy",
+    "the reliable one",
+    "blunt"
+   ],
+   "persona": "Blunt tomboy who never backs down"
+  }
+ ],
+ "single": [
+  {
+   "traits": [
+    "Patient",
+    "Cruel"
+   ],
+   "dealt": [
+    "strict perfectionist",
+    "schemer",
+    "laid-back",
+    "manipulator",
+    "blunt",
+    "ice queen"
+   ],
+   "persona": "Schemer always two steps ahead"
+  },
+  {
+   "traits": [
+    "Brave",
+    "Reckless",
+    "Gregarious"
+   ],
+   "dealt": [
+    "ojou-sama",
+    "knight in shining armor",
+    "psycho",
+    "blood knight",
+    "team mom",
+    "otaku"
+   ],
+   "persona": "Blood knight who laughs into every charge"
+  },
+  {
+   "traits": [
+    "Chaste",
+    "Diligent"
+   ],
+   "dealt": [
+    "gentleman",
+    "knight in shining armor",
+    "zealot",
+    "klutz",
+    "obsessive",
+    "team mom"
+   ],
+   "persona": "Klutz who tries twice as hard"
+  },
+  {
+   "traits": [
+    "Brave",
+    "Quiet",
+    "Cynical"
+   ],
+   "dealt": [
+    "proud warrior",
+    "hot-blooded",
+    "the stoic",
+    "mysterious",
+    "hinedere",
+    "genius"
+   ],
+   "persona": "Hinedere who sneers but always stays"
+  },
+  {
+   "traits": [
+    "Patient",
+    "Temperate"
+   ],
+   "dealt": [
+    "mysterious",
+    "strict perfectionist",
+    "aloof prince",
+    "consummate professional",
+    "sourpuss",
+    "tough survivor"
+   ],
+   "persona": "Aloof prince, polite to all, close to none"
+  },
+  {
+   "traits": [
+    "Craven",
+    "Greedy"
+   ],
+   "dealt": [
+    "dandere",
+    "braggart",
+    "flatterer",
+    "rogue",
+    "snob",
+    "mercenary professional"
+   ],
+   "persona": "Braggart who talks bigger than they fight"
+  }
+ ],
+ "sources": [
+  {
+   "site": "TV Tropes",
+   "url": "https://tvtropes.org/pmwiki/pmwiki.php/Main/DereTropes",
+   "what": "refused (HTTP 403); its trope pages are mirrored on All The Tropes, used instead",
+   "fetched": false
+  },
+  {
+   "site": "All The Tropes (TV Tropes fork)",
+   "url": "https://allthetropes.org/wiki/Stock_Characters",
+   "what": "stock character index: casanova, femme fatale, glory hound, big eater, trickster, the stoic, church militant, berserker, covert pervert, handsome lech, lovable sex maniac, scrooge, drill sergeant, the charmer, death seeker, mysterious waif, loony fan, the reliable one",
+   "fetched": true
+  },
+  {
+   "site": "All The Tropes",
+   "url": "https://allthetropes.org/wiki/Category:Hired_Guns",
+   "what": "lovable rogue, only in it for the money, psycho for hire, consummate professional",
+   "fetched": true
+  },
+  {
+   "site": "All The Tropes",
+   "url": "https://allthetropes.org/wiki/Character_Flaw_Index",
+   "what": "airhead (the ditz), brutal honesty, blood knight, combat sadomasochist, lazy bum, brilliant but lazy, perfectionist, extreme doormat, nervous wreck, dirty coward, drama queen / mood swinger, leeroy jenkins, gambling addict, the alcoholic, married to the job, the corruptible, revenge before reason, grumpy bear, deadpan snarker, paper tiger, heavy sleeper",
+   "fetched": true
+  },
+  {
+   "site": "All The Tropes",
+   "url": "https://allthetropes.org/wiki/The_Jerk_Index",
+   "what": "jerk with a heart of gold, rich bitch, alpha bitch, jerkass, jerk jock",
+   "fetched": true
+  },
+  {
+   "site": "All The Tropes",
+   "url": "https://allthetropes.org/wiki/Ego_Tropes",
+   "what": "narcissist / prima donna, insufferable genius, a god am I, smug snake, miles gloriosus",
+   "fetched": true
+  },
+  {
+   "site": "All The Tropes",
+   "url": "https://allthetropes.org/wiki/Extraversion_Tropes",
+   "what": "genki girl, hot-blooded, boisterous bruiser, nice guy, stepford smiler, keet, affably evil",
+   "fetched": true
+  },
+  {
+   "site": "All The Tropes",
+   "url": "https://allthetropes.org/wiki/Introversion_Tropes",
+   "what": "dandere, kuudere, the stoic, hermit, hikikomori, I work alone, beware the quiet ones, zen survivor, hermit guru, defrosting ice queen",
+   "fetched": true
+  },
+  {
+   "site": "All The Tropes",
+   "url": "https://allthetropes.org/wiki/Cynicism_Tropes",
+   "what": "the cynic, knight in sour armor, cynical mentor, sour supporter",
+   "fetched": true
+  },
+  {
+   "site": "All The Tropes",
+   "url": "https://allthetropes.org/wiki/The_Only_Righteous_Index_of_Fanatics",
+   "what": "the fundamentalist, knight templar, well-intentioned extremist, honor before reason, principles zealot",
+   "fetched": true
+  },
+  {
+   "site": "All The Tropes",
+   "url": "https://allthetropes.org/wiki/Characterization_Tropes",
+   "what": "cloudcuckoolander, cowardly lion, dumb muscle",
+   "fetched": true
+  },
+  {
+   "site": "All The Tropes",
+   "url": "https://allthetropes.org/wiki/Category:Stock_Japanese_Characters",
+   "what": "dojikko, yamato nadeshiko, japanese delinquents, ojou, bokukko, genki girl",
+   "fetched": true
+  },
+  {
+   "site": "All The Tropes",
+   "url": "https://allthetropes.org/wiki/Category:Always_Female",
+   "what": "cool big sis, onee-sama, ojou, ingenue, naive everygirl",
+   "fetched": true
+  },
+  {
+   "site": "All The Tropes",
+   "url": "https://allthetropes.org/wiki/Category:Always_Male",
+   "what": "a father to his men, papa wolf, knight in shining armor, officer and a gentleman, bastard boyfriend",
+   "fetched": true
+  },
+  {
+   "site": "All The Tropes",
+   "url": "https://allthetropes.org/wiki/Category:Elders",
+   "what": "grumpy old man, cool old guy, old retainer, elderly sensei",
+   "fetched": true
+  },
+  {
+   "site": "All The Tropes",
+   "url": "https://allthetropes.org/wiki/Category:Villains",
+   "what": "affably evil, ax crazy",
+   "fetched": true
+  },
+  {
+   "site": "All The Tropes",
+   "url": "https://allthetropes.org/wiki/Category:Usually_Female",
+   "what": "little miss snarker",
+   "fetched": true
+  },
+  {
+   "site": "All The Tropes (single pages)",
+   "url": "https://allthetropes.org/wiki/Gentle_Giant",
+   "what": "definitions read for gentle giant, team mom, manipulative bastard, noble demon, shrinking violet, wide-eyed idealist, lovable coward, big brother mentor, smug snake, ice queen (same URL pattern)",
+   "fetched": true
+  },
+  {
+   "site": "All The Tropes",
+   "url": "https://allthetropes.org/wiki/Chuunibyou",
+   "what": "404; Wikipedia used",
+   "fetched": false
+  },
+  {
+   "site": "All The Tropes",
+   "url": "https://allthetropes.org/wiki/Himbo",
+   "what": "404; Wikipedia used",
+   "fetched": false
+  },
+  {
+   "site": "TheSmartLocal Japan, 20 dere types",
+   "url": "https://thesmartlocal.jp/types-of-dere/amp",
+   "what": "tsundere, hajidere, dandere, kuudere, shundere, hinedere, darudere, himedere, deredere, yandere, dorodere, bakadere, kekkondere, yottadere, undere, usodere",
+   "fetched": true
+  },
+  {
+   "site": "Lingopie, dere types",
+   "url": "https://lingopie.com/blog/anime-types-of-dere/",
+   "what": "tsundere, yandere, kuudere, dandere, himedere, oujidere, bakadere, goudere, hiyakasudere, nemuidere, hajidere, bodere, kanedere, undere, kamidere",
+   "fetched": true
+  },
+  {
+   "site": "Tropedia (Fandom), Anime Archetypes",
+   "url": "https://tropedia.fandom.com/wiki/Category:Anime_Archetypes",
+   "what": "refused (HTTP 402)",
+   "fetched": false
+  },
+  {
+   "site": "Wikipedia, Stock character",
+   "url": "https://en.wikipedia.org/wiki/Stock_character",
+   "what": "mad scientist, bad boy, nice guy, trickster, lovable rogue, alazon / eiron",
+   "fetched": true
+  },
+  {
+   "site": "Wikipedia, Commedia dell'arte",
+   "url": "https://en.wikipedia.org/wiki/Commedia_dell%27arte",
+   "what": "Pantalone (miser), Il Dottore (pedant), Il Capitano (braggart), Arlecchino (trickster), Brighella (vindictive schemer), Pierrot (sad clown)",
+   "fetched": true
+  },
+  {
+   "site": "Project Gutenberg, The Characters of Theophrastus",
+   "url": "https://gutenberg.org/cache/epub/58242/pg58242-images.html",
+   "what": "the 30 classical types: dissembler, flatterer, surly, suspicious, thankless, superstitious, the rough, the shameless, mean / penurious, braggart, backbiter",
+   "fetched": true
+  },
+  {
+   "site": "Wikipedia, Miles gloriosus",
+   "url": "https://en.wikipedia.org/wiki/Miles_gloriosus",
+   "what": "braggart soldier",
+   "fetched": true
+  },
+  {
+   "site": "Wikipedia, Gyaru",
+   "url": "https://en.wikipedia.org/wiki/Gyaru",
+   "what": "gyaru (personality, not fashion)",
+   "fetched": true
+  },
+  {
+   "site": "Wikipedia, Himbo",
+   "url": "https://en.wikipedia.org/wiki/Himbo",
+   "what": "himbo",
+   "fetched": true
+  },
+  {
+   "site": "Wikipedia, Chunibyo",
+   "url": "https://en.wikipedia.org/wiki/Ch%C5%ABniby%C5%8D",
+   "what": "chuunibyou",
+   "fetched": true
+  },
+  {
+   "site": "Wikipedia, Tsundere",
+   "url": "https://en.wikipedia.org/wiki/Tsundere",
+   "what": "tsundere (the page does not define the other deres)",
+   "fetched": true
+  },
+  {
+   "site": "Wikipedia, Stock characters in anime and manga",
+   "url": "https://en.wikipedia.org/wiki/Stock_characters_in_anime_and_manga",
+   "what": "404",
+   "fetched": false
+  },
+  {
+   "site": "game art table",
+   "url": "/home/irvan/airaider/experiments/E-0208-unit-art-table-v3-45-rows-per-race-and-gender-for-the-new-fi/table/*.json",
+   "what": "63 archetype_family values and their personality register",
+   "fetched": true
+  }
+ ],
+ "notes": "129 archetypes after the designer's atomic-label rulings (see renames): duplicates merged under the best-known name with the rest as aliases (hot-blooded hero into hot-blooded, idol / diva into narcissist, sadistic villain into sadist, smiling schemer kept apart from manipulator, golden himbo into himbo, sly rogue into lovable rogue, stoic warrior into the stoic, ancient sage into curmudgeon, genius scientist into mad scientist, craftsman into strict perfectionist); cut as not-a-temperament: bookworm and gossip (habits), divine entity (a kind of being, the one art family left unmapped), and plot roles. Sources disagree on a few deres: dorodere is 'friendly to people they dislike' on Lingopie but 'murky feelings swinging sweet to disturbing' on TheSmartLocal (merged into two-faced), and oujoudere (kind humble princess) vs himedere (spoiled princess) are easy to confuse, so oujoudere sits as an alias of yamato nadeshiko. byTrait pools were built from each archetype's ranked trait preferences (primary trait first), capped at 3 of one family per pool and 5 pools per archetype (actual max is 4); one hand edit: genius takes brilliant but lazy's Proud slot and kamidere gives up its Proud slot, because Proud already held 3 proud-family types; fits is exactly the pools holding it. For the designer: (1) the deal ignores gender, so a man can be dealt onee-san or femme fatale; 18 archetypes are gendered and filtering by the unit's gender still deals 6 every time, so I suggest filtering; (2) a 3-trait unit sees only 2 archetypes per trait, so whether the AI should be told to anchor on two that share a trait (sharper) or may mix across traits (wider) is a core call; (3) the mood is not in the deal at all, a Depressive or Optimist tint could steer the AI's pick between the six rather than change the pool."
+}
