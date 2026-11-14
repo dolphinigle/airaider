@@ -588,4 +588,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0606](D-0606-the-blanket-prestige-for-every-upgrade-owned-is-removed.md) | The blanket Prestige for every upgrade owned is removed | accepted | designer | 2026-11-14 |
 | [D-0607](D-0607-end-of-week-a-level-up-held-by-morale-is-a-loud-warning-in-t.md) | End of week: a level-up held by Morale is a loud warning in the dialogue (a red bubble) | accepted | designer | 2026-11-14 |
 | [D-0608](D-0608-combat-beat-build-the-clock-holds-only-in-the-hold-light-bea.md) | Combat beat build: the clock holds only in the hold, light beats stay undimmed, the impact set | accepted | claude | 2026-11-14 |
+| [D-0609](D-0609-clicking-a-unit-s-splash-opens-a-popup-with-the-art-large-an.md) | Clicking a unit's splash opens a popup with the art large and the unit card | accepted | designer | 2026-11-14 |
 <!-- index:end -->
