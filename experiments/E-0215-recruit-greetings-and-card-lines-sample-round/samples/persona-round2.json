@@ -1,0 +1,3783 @@
+[
+  {
+    "id": "p01",
+    "input": {
+      "gender": "man",
+      "race": "elf",
+      "background": "Wizard",
+      "found": "a drifter at the back table",
+      "personality": [
+        "Brave"
+      ],
+      "traits": [
+        "Brave"
+      ],
+      "quirk": null,
+      "known": [
+        "Intimidation"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Leadership",
+          "Survival",
+          "Cooking",
+          "Animal Handling",
+          "Nature",
+          "Mining"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "rooms": [
+        "Elven",
+        "Rustic",
+        "Arabesque"
+      ],
+      "initial": "Ky",
+      "fightingStyle": null,
+      "topSkill": "Survival",
+      "dealt": [
+        {
+          "name": "boisterous bruiser",
+          "trait": "Brave",
+          "what": "Big, loud and jolly; loves a good fight, a good drink and good company."
+        },
+        {
+          "name": "tough survivor",
+          "trait": "Brave",
+          "what": "Hard, wry and self-reliant; has lived through worse and expects to again."
+        },
+        {
+          "name": "big brother",
+          "trait": "Brave",
+          "what": "Friendly older comrade who backs you up, advises you, and corrects you with a punch."
+        },
+        {
+          "name": "knight in shining armor",
+          "trait": "Brave",
+          "what": "Noble, brave and honourable; protects the weak simply because it is right."
+        },
+        {
+          "name": "crusader",
+          "trait": "Brave",
+          "what": "Fighting faithful; carries their creed into every battle, sword first."
+        },
+        {
+          "name": "cool guy",
+          "trait": "Brave",
+          "what": "Unhurried and unflappable; nothing rattles them and nothing impresses them."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Nature",
+        "Survival",
+        "Leadership"
+      ],
+      "room": "Elven",
+      "background": "Storm wizard",
+      "name": "Kyren",
+      "archetypes": [
+        "tough survivor",
+        "cool guy"
+      ],
+      "persona": "Cool tough survivor",
+      "speech": "dry, unhurried",
+      "speechExamples": [
+        "Boss. Anything need scaring off?",
+        "Rain by dusk. Smell it?"
+      ],
+      "bio": "A storm wizard cast out of his tower, drifting from town to town on a grudge and a staff.",
+      "greeting": "Call me Kyren. A few quiet threats, and your enemies will think twice."
+    },
+    "kept": {
+      "name": "Kyren",
+      "archetypes": [
+        "tough survivor",
+        "cool guy"
+      ],
+      "persona": "Cool tough survivor",
+      "background": "Storm wizard",
+      "speech": "dry, unhurried",
+      "greeting": "Call me Kyren. A few quiet threats, and your enemies will think twice.",
+      "cardLine": "Boss. Anything need scaring off?",
+      "remark": "Rain by dusk. Smell it?",
+      "bio": "A storm wizard cast out of his tower, drifting from town to town on a grudge and a staff.",
+      "work": [
+        "Nature",
+        "Survival",
+        "Leadership"
+      ],
+      "battle": null,
+      "room": "Elven"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Boisterous bruiser"
+  },
+  {
+    "id": "p02",
+    "input": {
+      "gender": "woman",
+      "race": "wolfkin",
+      "background": "Artisan",
+      "found": "a sellsword counting coins by the fire",
+      "personality": [
+        "Craven"
+      ],
+      "traits": [
+        "Tough",
+        "Craven"
+      ],
+      "quirk": "gives everyone a nickname",
+      "known": [
+        "Athletics"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Animal Handling",
+          "Smithing",
+          "Survival",
+          "Intimidation"
+        ],
+        "n": 2
+      },
+      "battle": {
+        "deal": [
+          "Spirit",
+          "Ranged"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Medieval",
+        "Tribal",
+        "Elven"
+      ],
+      "initial": "Ha",
+      "fightingStyle": "Holy",
+      "topSkill": "Animal Handling",
+      "dealt": [
+        {
+          "name": "smug",
+          "trait": "Craven",
+          "what": "Self-satisfied and superior; sure they are cleverer than everyone, often wrongly."
+        },
+        {
+          "name": "recluse",
+          "trait": "Craven",
+          "what": "Awkward and withdrawn; avoids people but is secretly kind."
+        },
+        {
+          "name": "dandere",
+          "trait": "Craven",
+          "what": "Silent and shy with strangers, warm and talkative once they trust you."
+        },
+        {
+          "name": "flatterer",
+          "trait": "Craven",
+          "what": "Fawning and agreeable to anyone with power, always angling for advantage."
+        },
+        {
+          "name": "superstitious",
+          "trait": "Craven",
+          "what": "Reads omens in everything and fears every unlucky sign."
+        },
+        {
+          "name": "opportunist",
+          "trait": "Craven",
+          "what": "Goes wherever the advantage is; loyal only to the winning side."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Survival",
+        "Smithing"
+      ],
+      "battle": [
+        "Ranged"
+      ],
+      "room": "Tribal",
+      "background": "Bowyer",
+      "name": "Harka",
+      "archetypes": [
+        "opportunist"
+      ],
+      "persona": "Opportunist",
+      "speech": "sly, wheedling, quick",
+      "speechExamples": [
+        "Captain Shiny! Come to check on me?",
+        "Coin first, then I fight."
+      ],
+      "bio": "A bowyer who carved bows for hunters until the debts came due.",
+      "greeting": "Call me Harka. I loose arrows from well behind you. Pay on time, yes?"
+    },
+    "kept": {
+      "name": "Harka",
+      "archetypes": [
+        "opportunist"
+      ],
+      "persona": "Opportunist",
+      "background": "Bowyer",
+      "speech": "sly, wheedling, quick",
+      "greeting": "Call me Harka. I loose arrows from well behind you. Pay on time, yes?",
+      "cardLine": "Captain Shiny! Come to check on me?",
+      "remark": "Coin first, then I fight.",
+      "bio": "A bowyer who carved bows for hunters until the debts came due.",
+      "work": [
+        "Survival",
+        "Smithing"
+      ],
+      "battle": [
+        "Ranged"
+      ],
+      "room": "Tribal"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Smug"
+  },
+  {
+    "id": "p03",
+    "input": {
+      "gender": "man",
+      "race": "wolfkin",
+      "background": "Mercenary",
+      "found": "a fighter pulled from a burning wagon",
+      "personality": [
+        "Calm"
+      ],
+      "traits": [
+        "Calm"
+      ],
+      "quirk": null,
+      "known": [
+        "Nature"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Athletics",
+          "Smithing",
+          "Intimidation",
+          "Mining",
+          "Cooking",
+          "Tailoring"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [
+          "Melee",
+          "Ranged"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Tribal",
+        "Arabesque",
+        "Tropical"
+      ],
+      "initial": "Lu",
+      "fightingStyle": "Crossbow",
+      "topSkill": "Smithing",
+      "dealt": [
+        {
+          "name": "manipulator",
+          "trait": "Calm",
+          "what": "Cold and calculating; plays people's feelings like pieces on a board."
+        },
+        {
+          "name": "deadpan snarker",
+          "trait": "Calm",
+          "what": "Meets every crisis with a dry, sarcastic one-liner."
+        },
+        {
+          "name": "saint",
+          "trait": "Calm",
+          "what": "Serene, gentle and devout; radiates calm goodness, with a sly earthy streak."
+        },
+        {
+          "name": "sweetheart",
+          "trait": "Calm",
+          "what": "Soft, forgiving and kind to everyone, but stubborn once they decide to protect someone."
+        },
+        {
+          "name": "kuudere",
+          "trait": "Calm",
+          "what": "Cool, blunt and unreadable; shows care in quiet deeds, never words."
+        },
+        {
+          "name": "jaded",
+          "trait": "Calm",
+          "what": "Worn down and hard to surprise; has seen too much to be shocked."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Athletics",
+        "Intimidation",
+        "Cooking"
+      ],
+      "battle": [
+        "Melee"
+      ],
+      "room": "Tribal",
+      "background": "Caravan Guard",
+      "name": "Lucan",
+      "archetypes": [
+        "kuudere",
+        "deadpan snarker"
+      ],
+      "persona": "Deadpan kuudere",
+      "speech": "calm, dry, few words",
+      "speechExamples": [
+        "Checking on me? Still breathing.",
+        "Soup again. Fine by me."
+      ],
+      "bio": "A caravan guard who sold his blade on dusty roads and never trusted a contract twice.",
+      "greeting": "Lucan. I fight up close. Point me at something, and I'll handle it."
+    },
+    "kept": {
+      "name": "Lucan",
+      "archetypes": [
+        "kuudere",
+        "deadpan snarker"
+      ],
+      "persona": "Deadpan kuudere",
+      "background": "Caravan Guard",
+      "speech": "calm, dry, few words",
+      "greeting": "Lucan. I fight up close. Point me at something, and I'll handle it.",
+      "cardLine": "Checking on me? Still breathing.",
+      "remark": "Soup again. Fine by me.",
+      "bio": "A caravan guard who sold his blade on dusty roads and never trusted a contract twice.",
+      "work": [
+        "Athletics",
+        "Intimidation",
+        "Cooking"
+      ],
+      "battle": [
+        "Melee"
+      ],
+      "room": "Tribal"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Manipulator"
+  },
+  {
+    "id": "p04",
+    "input": {
+      "gender": "woman",
+      "race": "human",
+      "background": "Apprentice",
+      "found": "a wanderer who bought the whole room a round",
+      "personality": [
+        "Wrathful"
+      ],
+      "traits": [
+        "Dim",
+        "Very Beautiful",
+        "Wrathful"
+      ],
+      "quirk": null,
+      "known": [
+        "Alchemy"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Tailoring",
+          "Intimidation",
+          "Mining",
+          "Negotiation"
+        ],
+        "n": 2
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "rooms": [
+        "Classical",
+        "Medieval",
+        "Rustic"
+      ],
+      "initial": "Ve",
+      "fightingStyle": null,
+      "topSkill": "Alchemy",
+      "dealt": [
+        {
+          "name": "jerk",
+          "trait": "Wrathful",
+          "what": "Rude, abrasive and self-centred; always says the nastiest thing first."
+        },
+        {
+          "name": "bully",
+          "trait": "Wrathful",
+          "what": "Coarse, loud and pushy; picks on whoever is smaller."
+        },
+        {
+          "name": "grump",
+          "trait": "Wrathful",
+          "what": "Gruff, short-tempered and blunt; complains constantly, never lets you down."
+        },
+        {
+          "name": "paper tiger",
+          "trait": "Wrathful",
+          "what": "Loud and threatening until someone calls their bluff."
+        },
+        {
+          "name": "mood swinger",
+          "trait": "Wrathful",
+          "what": "Laughing one moment, sobbing or raging the next; every feeling is huge."
+        },
+        {
+          "name": "loose cannon",
+          "trait": "Wrathful",
+          "what": "Impulsive and explosive; acts first and thinks never."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Intimidation",
+        "Tailoring"
+      ],
+      "room": "Medieval",
+      "background": "Apothecary apprentice",
+      "name": "Verena",
+      "archetypes": [
+        "loose cannon",
+        "bully"
+      ],
+      "persona": "Explosive bully",
+      "speech": "loud, blunt, hot-headed",
+      "speechExamples": [
+        "Boss! Who do I hit today?",
+        "Hah! Soup's cold again. Useless cook!"
+      ],
+      "bio": "An apothecary's apprentice who mixed potions and poisons, and swung a fist before she finished a thought.",
+      "greeting": "Verena. I make potions and poisons, and I scare people. Point me at someone."
+    },
+    "kept": {
+      "name": "Verena",
+      "archetypes": [
+        "loose cannon",
+        "bully"
+      ],
+      "persona": "Explosive bully",
+      "background": "Apothecary apprentice",
+      "speech": "loud, blunt, hot-headed",
+      "greeting": "Verena. I make potions and poisons, and I scare people. Point me at someone.",
+      "cardLine": "Boss! Who do I hit today?",
+      "remark": "Hah! Soup's cold again. Useless cook!",
+      "bio": "An apothecary's apprentice who mixed potions and poisons, and swung a fist before she finished a thought.",
+      "work": [
+        "Intimidation",
+        "Tailoring"
+      ],
+      "battle": null,
+      "room": "Medieval"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Jerk"
+  },
+  {
+    "id": "p05",
+    "input": {
+      "gender": "man",
+      "race": "orc",
+      "background": "Farmer",
+      "found": "a hunter who barely looked up",
+      "personality": [
+        "Humble"
+      ],
+      "traits": [
+        "Very Handsome",
+        "Scarred",
+        "Humble"
+      ],
+      "quirk": null,
+      "known": [
+        "Crafting"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Mining",
+          "Nature"
+        ],
+        "n": 1
+      },
+      "battle": {
+        "deal": [
+          "Spirit",
+          "Magic"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Martial",
+        "Medieval",
+        "Tropical"
+      ],
+      "initial": "Ro",
+      "fightingStyle": "Frost",
+      "topSkill": "Mining",
+      "dealt": [
+        {
+          "name": "shundere",
+          "trait": "Humble",
+          "what": "Gloomy and melancholic for no clear reason; rarely smiles, never quite gives up."
+        },
+        {
+          "name": "flatterer",
+          "trait": "Humble",
+          "what": "Fawning and agreeable to anyone with power, always angling for advantage."
+        },
+        {
+          "name": "dandere",
+          "trait": "Humble",
+          "what": "Silent and shy with strangers, warm and talkative once they trust you."
+        },
+        {
+          "name": "by-the-book",
+          "trait": "Humble",
+          "what": "Obedient and correct; follows orders and rules to the letter and buries their own wants."
+        },
+        {
+          "name": "shrinking violet",
+          "trait": "Humble",
+          "what": "Timid and self-effacing; tries to vanish into the background."
+        },
+        {
+          "name": "innocent",
+          "trait": "Humble",
+          "what": "Trusting and sweet, sees the best in everyone and is easily fooled."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Nature"
+      ],
+      "battle": [
+        "Spirit"
+      ],
+      "room": "Medieval",
+      "background": "Barley farmer",
+      "name": "Rolgar",
+      "archetypes": [
+        "dandere",
+        "shrinking violet"
+      ],
+      "persona": "Shrinking violet dandere",
+      "speech": "soft, shy, hesitant",
+      "speechExamples": [
+        "Oh! Did you need me?",
+        "The rain smells good today."
+      ],
+      "bio": "A barley farmer who worked quiet fields until a hunter found him.",
+      "greeting": "Um... I'm Rolgar. I can call nature spirits to fight for you, if you'd like."
+    },
+    "kept": {
+      "name": "Rolgar",
+      "archetypes": [
+        "dandere",
+        "shrinking violet"
+      ],
+      "persona": "Shrinking violet dandere",
+      "background": "Barley farmer",
+      "speech": "soft, shy, hesitant",
+      "greeting": "Um... I'm Rolgar. I can call nature spirits to fight for you, if you'd like.",
+      "cardLine": "Oh! Did you need me?",
+      "remark": "The rain smells good today.",
+      "bio": "A barley farmer who worked quiet fields until a hunter found him.",
+      "work": [
+        "Nature"
+      ],
+      "battle": [
+        "Spirit"
+      ],
+      "room": "Medieval"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Shundere"
+  },
+  {
+    "id": "p06",
+    "input": {
+      "gender": "woman",
+      "race": "orc",
+      "background": "Sailor",
+      "found": "a drifter at the back table",
+      "personality": [
+        "Lustful"
+      ],
+      "traits": [
+        "Lustful",
+        "Pessimist"
+      ],
+      "quirk": null,
+      "known": [
+        "Smithing"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Athletics",
+          "Animal Handling",
+          "Mining",
+          "Crafting"
+        ],
+        "n": 2
+      },
+      "battle": {
+        "deal": [
+          "Magic",
+          "Melee"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Elven",
+        "Martial",
+        "Medieval"
+      ],
+      "initial": "Ol",
+      "fightingStyle": "Dark",
+      "topSkill": "Crafting",
+      "dealt": [
+        {
+          "name": "lecher",
+          "trait": "Lustful",
+          "what": "Flirty, shameless and charming; ogles everyone and flirts with anything."
+        },
+        {
+          "name": "onee-san",
+          "trait": "Lustful",
+          "what": "Big-sister type: mature, teasing and doting, looking after everyone with amused calm."
+        },
+        {
+          "name": "casanova",
+          "trait": "Lustful",
+          "what": "Smooth, confident seducer who collects hearts and keeps none."
+        },
+        {
+          "name": "masochist",
+          "trait": "Lustful",
+          "what": "Relishes pain and hardship; every wound and ordeal is a thrill."
+        },
+        {
+          "name": "yandere",
+          "trait": "Lustful",
+          "what": "Sweet and devoted until someone threatens their beloved, then violently possessive."
+        },
+        {
+          "name": "kanedere",
+          "trait": "Lustful",
+          "what": "Affectionate exactly as far as your purse reaches; loves wealth and status first."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Athletics",
+        "Crafting"
+      ],
+      "battle": [
+        "Melee"
+      ],
+      "room": "Medieval",
+      "background": "Ship's rigger",
+      "name": "Olgra",
+      "archetypes": [
+        "lecher",
+        "onee-san"
+      ],
+      "persona": "Gloomy lecher big sister",
+      "speech": "teasing, gloomy, wry",
+      "speechExamples": [
+        "Checking on me, handsome? We'll all drown.",
+        "Soup again. Bound to go cold."
+      ],
+      "bio": "A former ship's rigger who climbed storm-lashed masts for years and still expects the next wave to sink her.",
+      "greeting": "Olgra. I fight up close, fists or blade. We're probably doomed, but hello, handsome."
+    },
+    "kept": {
+      "name": "Olgra",
+      "archetypes": [
+        "lecher",
+        "onee-san"
+      ],
+      "persona": "Gloomy lecher big sister",
+      "background": "Ship's rigger",
+      "speech": "teasing, gloomy, wry",
+      "greeting": "Olgra. I fight up close, fists or blade. We're probably doomed, but hello, handsome.",
+      "cardLine": "Checking on me, handsome? We'll all drown.",
+      "remark": "Soup again. Bound to go cold.",
+      "bio": "A former ship's rigger who climbed storm-lashed masts for years and still expects the next wave to sink her.",
+      "work": [
+        "Athletics",
+        "Crafting"
+      ],
+      "battle": [
+        "Melee"
+      ],
+      "room": "Medieval"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Lecher"
+  },
+  {
+    "id": "p07",
+    "input": {
+      "gender": "man",
+      "race": "dragonkin",
+      "background": "Artisan",
+      "found": "a sellsword counting coins by the fire",
+      "personality": [
+        "Zealous"
+      ],
+      "traits": [
+        "Zealous",
+        "Optimist"
+      ],
+      "quirk": null,
+      "known": [
+        "Mining"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Leadership",
+          "Cooking",
+          "Survival",
+          "Crafting"
+        ],
+        "n": 2
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "rooms": [
+        "Rustic",
+        "Ancient",
+        "Elven"
+      ],
+      "initial": "Ya",
+      "fightingStyle": null,
+      "topSkill": "Mining",
+      "dealt": [
+        {
+          "name": "knight templar",
+          "trait": "Zealous",
+          "what": "So sure they are righteous that any cruelty becomes justified."
+        },
+        {
+          "name": "kamidere",
+          "trait": "Zealous",
+          "what": "Utterly sure of their own superiority; expects devotion, not friendship."
+        },
+        {
+          "name": "chuunibyou",
+          "trait": "Zealous",
+          "what": "Grandiose and theatrical; convinced they hold secret powers and a dark destiny."
+        },
+        {
+          "name": "nerd",
+          "trait": "Zealous",
+          "what": "Knows everything about the thing they love and gushes about it to anyone who listens."
+        },
+        {
+          "name": "yandere",
+          "trait": "Zealous",
+          "what": "Sweet and devoted until someone threatens their beloved, then violently possessive."
+        },
+        {
+          "name": "mad scientist",
+          "trait": "Zealous",
+          "what": "Brilliant, obsessive and reckless; would blow up the camp for a breakthrough."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Crafting",
+        "Leadership"
+      ],
+      "room": "Ancient",
+      "background": "Gemcutter",
+      "name": "Yazren",
+      "archetypes": [
+        "chuunibyou"
+      ],
+      "persona": "Sunny chuunibyou",
+      "speech": "loud, theatrical, cheerful",
+      "speechExamples": [
+        "Behold! Our destiny burns brighter, commander!",
+        "Ha! Fine stew, the flames approve!"
+      ],
+      "bio": "A gemcutter who polished lords' jewels and now chases a grander fate.",
+      "greeting": "Yazren, at your service! I craft and mend with dragonfire hands, and I lead gladly."
+    },
+    "kept": {
+      "name": "Yazren",
+      "archetypes": [
+        "chuunibyou"
+      ],
+      "persona": "Sunny chuunibyou",
+      "background": "Gemcutter",
+      "speech": "loud, theatrical, cheerful",
+      "greeting": "Yazren, at your service! I craft and mend with dragonfire hands, and I lead gladly.",
+      "cardLine": "Behold! Our destiny burns brighter, commander!",
+      "remark": "Ha! Fine stew, the flames approve!",
+      "bio": "A gemcutter who polished lords' jewels and now chases a grander fate.",
+      "work": [
+        "Crafting",
+        "Leadership"
+      ],
+      "battle": null,
+      "room": "Ancient"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Knight templar"
+  },
+  {
+    "id": "p08",
+    "input": {
+      "gender": "woman",
+      "race": "dragonkin",
+      "background": "Laborer",
+      "found": "a fighter pulled from a burning wagon",
+      "personality": [
+        "Lazy"
+      ],
+      "traits": [
+        "Lazy"
+      ],
+      "quirk": null,
+      "known": [
+        "Artistry"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Nature",
+          "Cooking"
+        ],
+        "n": 1
+      },
+      "battle": {
+        "deal": [
+          "Spirit",
+          "Ranged"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Ancient",
+        "Rustic",
+        "Elven"
+      ],
+      "initial": "Is",
+      "fightingStyle": "Crossbow",
+      "topSkill": "Artistry",
+      "dealt": [
+        {
+          "name": "spoiled rich",
+          "trait": "Lazy",
+          "what": "Pampered heir who has never once heard the word no."
+        },
+        {
+          "name": "laid-back",
+          "trait": "Lazy",
+          "what": "Relaxed and carefree; nothing is worth hurrying or worrying over."
+        },
+        {
+          "name": "coward",
+          "trait": "Lazy",
+          "what": "Afraid of danger and quick to run; their own skin comes first."
+        },
+        {
+          "name": "freeloader",
+          "trait": "Lazy",
+          "what": "Shameless and cheerful; eats your food, borrows your coin, never pays back."
+        },
+        {
+          "name": "himedere",
+          "trait": "Lazy",
+          "what": "Spoiled and entitled; expects to be treated like royalty at all times."
+        },
+        {
+          "name": "nemuidere",
+          "trait": "Lazy",
+          "what": "Always drowsy, dozing anywhere, and only half awake at the best of times."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Cooking"
+      ],
+      "battle": [
+        "Ranged"
+      ],
+      "room": "Rustic",
+      "background": "Quarry hauler",
+      "name": "Isra",
+      "archetypes": [
+        "laid-back",
+        "freeloader"
+      ],
+      "persona": "Laid-back freeloader",
+      "speech": "drawling, cheerful, easygoing",
+      "speechExamples": [
+        "Oh, it's you. Got any snacks?",
+        "Nice day for doing nothing."
+      ],
+      "bio": "A quarry hauler who dodged heavy loads, pulled from a burning wagon.",
+      "greeting": "Isra. I throw a mean sling-stone, so long as I can sit down."
+    },
+    "kept": {
+      "name": "Isra",
+      "archetypes": [
+        "laid-back",
+        "freeloader"
+      ],
+      "persona": "Laid-back freeloader",
+      "background": "Quarry hauler",
+      "speech": "drawling, cheerful, easygoing",
+      "greeting": "Isra. I throw a mean sling-stone, so long as I can sit down.",
+      "cardLine": "Oh, it's you. Got any snacks?",
+      "remark": "Nice day for doing nothing.",
+      "bio": "A quarry hauler who dodged heavy loads, pulled from a burning wagon.",
+      "work": [
+        "Cooking"
+      ],
+      "battle": [
+        "Ranged"
+      ],
+      "room": "Rustic"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Spoiled rich"
+  },
+  {
+    "id": "p09",
+    "input": {
+      "gender": "woman",
+      "race": "dragonkin",
+      "background": "Bandit",
+      "found": "a wanderer who bought the whole room a round",
+      "personality": [
+        "Proud",
+        "Kind"
+      ],
+      "traits": [
+        "Proud",
+        "Kind",
+        "Pessimist"
+      ],
+      "quirk": null,
+      "known": [
+        "Survival"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Crafting",
+          "Intimidation",
+          "Mining",
+          "Athletics"
+        ],
+        "n": 2
+      },
+      "battle": {
+        "deal": [
+          "Magic",
+          "Ranged"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Ancient",
+        "Gothic",
+        "Rustic"
+      ],
+      "initial": "Um",
+      "fightingStyle": "Fire",
+      "topSkill": "Mining",
+      "dealt": [
+        {
+          "name": "smug tease",
+          "trait": "Proud",
+          "what": "Cheeky, smug and sassy; loves getting a rise out of you."
+        },
+        {
+          "name": "genius",
+          "trait": "Proud",
+          "what": "Gifted and sharp, sure of it, and usually a step ahead of everyone."
+        },
+        {
+          "name": "chuunibyou",
+          "trait": "Proud",
+          "what": "Grandiose and theatrical; convinced they hold secret powers and a dark destiny."
+        },
+        {
+          "name": "team mom",
+          "trait": "Kind",
+          "what": "Fusses over everyone, feeds them, scolds them and keeps the group together."
+        },
+        {
+          "name": "sweetheart",
+          "trait": "Kind",
+          "what": "Soft, forgiving and kind to everyone, but stubborn once they decide to protect someone."
+        },
+        {
+          "name": "gentle giant",
+          "trait": "Kind",
+          "what": "Huge and fearsome-looking, but gentle, careful and slow to anger."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Intimidation",
+        "Athletics"
+      ],
+      "battle": [
+        "Ranged"
+      ],
+      "room": "Ancient",
+      "background": "Ambush archer",
+      "name": "Umbriel",
+      "archetypes": [
+        "chuunibyou",
+        "gentle giant"
+      ],
+      "persona": "Chuunibyou gentle giant",
+      "speech": "grand, gloomy, gentle",
+      "speechExamples": [
+        "Rest. Doom can wait until morning.",
+        "Rain again. Of course it is."
+      ],
+      "bio": "An ambush archer of the high roads, now sworn to guard the folk she once robbed.",
+      "greeting": "Umbriel. My arrows fly true, if you want them. We're doomed anyway."
+    },
+    "kept": {
+      "name": "Umbriel",
+      "archetypes": [
+        "chuunibyou",
+        "gentle giant"
+      ],
+      "persona": "Chuunibyou gentle giant",
+      "background": "Ambush archer",
+      "speech": "grand, gloomy, gentle",
+      "greeting": "Umbriel. My arrows fly true, if you want them. We're doomed anyway.",
+      "cardLine": "Rest. Doom can wait until morning.",
+      "remark": "Rain again. Of course it is.",
+      "bio": "An ambush archer of the high roads, now sworn to guard the folk she once robbed.",
+      "work": [
+        "Intimidation",
+        "Athletics"
+      ],
+      "battle": [
+        "Ranged"
+      ],
+      "room": "Ancient"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Smug tease"
+  },
+  {
+    "id": "p10",
+    "input": {
+      "gender": "man",
+      "race": "human",
+      "background": "Laborer",
+      "found": "a hunter who barely looked up",
+      "personality": [
+        "Patient",
+        "Cruel"
+      ],
+      "traits": [
+        "Patient",
+        "Cruel"
+      ],
+      "quirk": null,
+      "known": [
+        "Mining"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Athletics",
+          "Crafting",
+          "Intimidation",
+          "Cooking",
+          "Survival",
+          "Tailoring"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "rooms": [
+        "Martial",
+        "Tropical",
+        "Ancient"
+      ],
+      "initial": "Fa",
+      "fightingStyle": null,
+      "topSkill": "Athletics",
+      "dealt": [
+        {
+          "name": "sadist",
+          "trait": "Patient",
+          "what": "Enjoys others' pain and mishaps; toys with people like a cat with mice."
+        },
+        {
+          "name": "paranoid",
+          "trait": "Patient",
+          "what": "Trusts nobody, checks everything twice, and suspects every kindness."
+        },
+        {
+          "name": "daddy",
+          "trait": "Patient",
+          "what": "Stern, steady and quietly caring; protects the young ones like his own children."
+        },
+        {
+          "name": "heartless sellsword",
+          "trait": "Cruel",
+          "what": "Cold, dry and businesslike; fights for coin and nothing else."
+        },
+        {
+          "name": "bully",
+          "trait": "Cruel",
+          "what": "Coarse, loud and pushy; picks on whoever is smaller."
+        },
+        {
+          "name": "two-faced",
+          "trait": "Cruel",
+          "what": "Sweet to your face, vicious behind your back."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Intimidation",
+        "Athletics",
+        "Survival"
+      ],
+      "room": "Martial",
+      "background": "Quarryman",
+      "name": "Falk",
+      "archetypes": [
+        "sadist",
+        "heartless sellsword"
+      ],
+      "persona": "Sadistic heartless sellsword",
+      "speech": "soft, cold, unhurried",
+      "speechExamples": [
+        "Oh. You came to watch.",
+        "Rain again. Good. Mud slows men."
+      ],
+      "bio": "A quarryman who spent years cutting stone and learned to enjoy waiting.",
+      "greeting": "Falk. I'm good at threats, and I never hurry the part where they beg."
+    },
+    "kept": {
+      "name": "Falk",
+      "archetypes": [
+        "sadist",
+        "heartless sellsword"
+      ],
+      "persona": "Sadistic heartless sellsword",
+      "background": "Quarryman",
+      "speech": "soft, cold, unhurried",
+      "greeting": "Falk. I'm good at threats, and I never hurry the part where they beg.",
+      "cardLine": "Oh. You came to watch.",
+      "remark": "Rain again. Good. Mud slows men.",
+      "bio": "A quarryman who spent years cutting stone and learned to enjoy waiting.",
+      "work": [
+        "Intimidation",
+        "Athletics",
+        "Survival"
+      ],
+      "battle": null,
+      "room": "Martial"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Sadist"
+  },
+  {
+    "id": "p11",
+    "input": {
+      "gender": "woman",
+      "race": "human",
+      "background": "Monk",
+      "found": "a drifter at the back table",
+      "personality": [
+        "Reckless",
+        "Gregarious"
+      ],
+      "traits": [
+        "Reckless",
+        "Gregarious"
+      ],
+      "quirk": null,
+      "known": [
+        "Animal Handling"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Athletics",
+          "Nature"
+        ],
+        "n": 1
+      },
+      "battle": {
+        "deal": [
+          "Spirit",
+          "Magic"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Medieval",
+        "Rustic",
+        "Martial"
+      ],
+      "initial": "To",
+      "fightingStyle": "Holy",
+      "topSkill": "Animal Handling",
+      "dealt": [
+        {
+          "name": "blood knight",
+          "trait": "Reckless",
+          "what": "Lives for the thrill of battle; peace bores them to tears."
+        },
+        {
+          "name": "smug tease",
+          "trait": "Reckless",
+          "what": "Cheeky, smug and sassy; loves getting a rise out of you."
+        },
+        {
+          "name": "loose cannon",
+          "trait": "Reckless",
+          "what": "Impulsive and explosive; acts first and thinks never."
+        },
+        {
+          "name": "tease",
+          "trait": "Gregarious",
+          "what": "Loves getting a rise out of people, lightly and without malice."
+        },
+        {
+          "name": "gyaru",
+          "trait": "Gregarious",
+          "what": "Flashy, bold and cheerful; does her own thing and wins everyone over."
+        },
+        {
+          "name": "queen bee",
+          "trait": "Gregarious",
+          "what": "Popular, poised and vicious; rules any group and crushes rivals with a smile."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Athletics"
+      ],
+      "battle": [
+        "Spirit"
+      ],
+      "room": "Martial",
+      "background": "Warrior monk",
+      "name": "Tora",
+      "archetypes": [
+        "blood knight",
+        "gyaru"
+      ],
+      "persona": "Gyaru blood knight",
+      "speech": "loud, cheery, rowdy",
+      "speechExamples": [
+        "Got a fight for me yet?",
+        "Ha, this ale tastes like feet!"
+      ],
+      "bio": "A warrior monk who left the quiet cloister for louder company and bigger fights.",
+      "greeting": "Tora! I fight with holy power, so point me at something big!"
+    },
+    "kept": {
+      "name": "Tora",
+      "archetypes": [
+        "blood knight",
+        "gyaru"
+      ],
+      "persona": "Gyaru blood knight",
+      "background": "Warrior monk",
+      "speech": "loud, cheery, rowdy",
+      "greeting": "Tora! I fight with holy power, so point me at something big!",
+      "cardLine": "Got a fight for me yet?",
+      "remark": "Ha, this ale tastes like feet!",
+      "bio": "A warrior monk who left the quiet cloister for louder company and bigger fights.",
+      "work": [
+        "Athletics"
+      ],
+      "battle": [
+        "Spirit"
+      ],
+      "room": "Martial"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Blood knight"
+  },
+  {
+    "id": "p12",
+    "input": {
+      "gender": "man",
+      "race": "catfolk",
+      "background": "Apprentice",
+      "found": "a sellsword counting coins by the fire",
+      "personality": [
+        "Quiet",
+        "Honest"
+      ],
+      "traits": [
+        "Scarred",
+        "Quiet",
+        "Honest"
+      ],
+      "quirk": null,
+      "known": [
+        "Athletics"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Animal Handling",
+          "Nature"
+        ],
+        "n": 1
+      },
+      "battle": {
+        "deal": [
+          "Melee",
+          "Magic"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Arabesque",
+        "Medieval",
+        "Tribal"
+      ],
+      "initial": "To",
+      "fightingStyle": "Weapon and shield",
+      "topSkill": "Athletics",
+      "dealt": [
+        {
+          "name": "cloudcuckoolander",
+          "trait": "Quiet",
+          "what": "Lives in their own odd world; says baffling things that are sometimes brilliant."
+        },
+        {
+          "name": "the stoic",
+          "trait": "Quiet",
+          "what": "Grave, disciplined and silent; feels deeply and shows almost nothing."
+        },
+        {
+          "name": "aloof prince",
+          "trait": "Quiet",
+          "what": "Regal and distant; polite to everyone and close to no one."
+        },
+        {
+          "name": "himbo",
+          "trait": "Honest",
+          "what": "Big, handsome, simple and sweet; not bright, but loyal to the bone."
+        },
+        {
+          "name": "mercenary professional",
+          "trait": "Honest",
+          "what": "Works for whoever pays, plainly and without grudge; the job is the job."
+        },
+        {
+          "name": "the reliable one",
+          "trait": "Honest",
+          "what": "Steady, dependable and level-headed; the one everyone leans on."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Animal Handling"
+      ],
+      "battle": [
+        "Melee"
+      ],
+      "room": "Tribal",
+      "background": "Farrier apprentice",
+      "name": "Torren",
+      "archetypes": [
+        "the stoic",
+        "the reliable one"
+      ],
+      "persona": "Reliable stoic",
+      "speech": "quiet, blunt, steady",
+      "speechExamples": [
+        "Boss. Nothing to report. All steady.",
+        "Soup's good. Thank the cook."
+      ],
+      "bio": "A farrier's apprentice who shoed warhorses until one kicked him, then took up the sword.",
+      "greeting": "Torren. I fight up close, blade or fist. No fuss, no lies."
+    },
+    "kept": {
+      "name": "Torren",
+      "archetypes": [
+        "the stoic",
+        "the reliable one"
+      ],
+      "persona": "Reliable stoic",
+      "background": "Farrier apprentice",
+      "speech": "quiet, blunt, steady",
+      "greeting": "Torren. I fight up close, blade or fist. No fuss, no lies.",
+      "cardLine": "Boss. Nothing to report. All steady.",
+      "remark": "Soup's good. Thank the cook.",
+      "bio": "A farrier's apprentice who shoed warhorses until one kicked him, then took up the sword.",
+      "work": [
+        "Animal Handling"
+      ],
+      "battle": [
+        "Melee"
+      ],
+      "room": "Tribal"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Cloudcuckoolander"
+  },
+  {
+    "id": "p13",
+    "input": {
+      "gender": "woman",
+      "race": "catfolk",
+      "background": "Witch",
+      "found": "a fighter pulled from a burning wagon",
+      "personality": [
+        "Stubborn",
+        "Greedy"
+      ],
+      "traits": [
+        "Sharp-eyed",
+        "Stubborn",
+        "Greedy"
+      ],
+      "quirk": null,
+      "known": [
+        "Intimidation"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Negotiation",
+          "Crafting",
+          "Nature",
+          "Survival",
+          "Athletics",
+          "Cooking"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "rooms": [
+        "Arabesque",
+        "Elven",
+        "Japanese"
+      ],
+      "initial": "No",
+      "fightingStyle": null,
+      "topSkill": "Cooking",
+      "dealt": [
+        {
+          "name": "tomboy",
+          "trait": "Stubborn",
+          "what": "Blunt, sporty and competitive; one of the lads and hates being fussed over."
+        },
+        {
+          "name": "miser",
+          "trait": "Stubborn",
+          "what": "Stingy to the bone; counts every copper and begrudges every expense."
+        },
+        {
+          "name": "disciplinarian",
+          "trait": "Stubborn",
+          "what": "Severe and exacting; demands perfect order from everyone, themselves first."
+        },
+        {
+          "name": "ojou-sama",
+          "trait": "Greedy",
+          "what": "Haughty, elegant noblewoman; commanding and pampered, but brave when it counts."
+        },
+        {
+          "name": "rogue",
+          "trait": "Greedy",
+          "what": "Charming, roguish and light-fingered, yet oddly decent at heart."
+        },
+        {
+          "name": "spoiled rich",
+          "trait": "Greedy",
+          "what": "Pampered heir who has never once heard the word no."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Nature",
+        "Crafting",
+        "Negotiation"
+      ],
+      "room": "Arabesque",
+      "background": "Hedge witch",
+      "name": "Nolwen",
+      "archetypes": [
+        "miser",
+        "rogue"
+      ],
+      "persona": "Miser rogue",
+      "speech": "sly, blunt, stingy",
+      "speechExamples": [
+        "Boss. Is it coin or chores?",
+        "That lamp oil costs too much."
+      ],
+      "bio": "A hedge witch who sold charms and hexes by the copper, and kept every coin.",
+      "greeting": "Nolwen. I bargain, and I never budge on a price. Pay up."
+    },
+    "kept": {
+      "name": "Nolwen",
+      "archetypes": [
+        "miser",
+        "rogue"
+      ],
+      "persona": "Miser rogue",
+      "background": "Hedge witch",
+      "speech": "sly, blunt, stingy",
+      "greeting": "Nolwen. I bargain, and I never budge on a price. Pay up.",
+      "cardLine": "Boss. Is it coin or chores?",
+      "remark": "That lamp oil costs too much.",
+      "bio": "A hedge witch who sold charms and hexes by the copper, and kept every coin.",
+      "work": [
+        "Nature",
+        "Crafting",
+        "Negotiation"
+      ],
+      "battle": null,
+      "room": "Arabesque"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Tomboy"
+  },
+  {
+    "id": "p14",
+    "input": {
+      "gender": "man",
+      "race": "catfolk",
+      "background": "Merchant",
+      "found": "a wanderer who bought the whole room a round",
+      "personality": [
+        "Fickle",
+        "Lustful"
+      ],
+      "traits": [
+        "Scarred",
+        "Fickle",
+        "Lustful",
+        "Sanguine"
+      ],
+      "quirk": null,
+      "known": [
+        "Smithing"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Negotiation",
+          "Intimidation"
+        ],
+        "n": 1
+      },
+      "battle": {
+        "deal": [
+          "Melee",
+          "Spirit"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Arabesque",
+        "Gothic",
+        "Rustic"
+      ],
+      "initial": "Ru",
+      "fightingStyle": "Draconic",
+      "topSkill": "Smithing",
+      "dealt": [
+        {
+          "name": "mood swinger",
+          "trait": "Fickle",
+          "what": "Laughing one moment, sobbing or raging the next; every feeling is huge."
+        },
+        {
+          "name": "doormat",
+          "trait": "Fickle",
+          "what": "Agrees to everything and cannot say no, even when used."
+        },
+        {
+          "name": "casanova",
+          "trait": "Fickle",
+          "what": "Smooth, confident seducer who collects hearts and keeps none."
+        },
+        {
+          "name": "narcissist",
+          "trait": "Lustful",
+          "what": "Vain, theatrical and in love with their own reflection; sulks without admiration."
+        },
+        {
+          "name": "kanedere",
+          "trait": "Lustful",
+          "what": "Affectionate exactly as far as your purse reaches; loves wealth and status first."
+        },
+        {
+          "name": "lecher",
+          "trait": "Lustful",
+          "what": "Flirty, shameless and charming; ogles everyone and flirts with anything."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Negotiation"
+      ],
+      "battle": [
+        "Melee"
+      ],
+      "room": "Arabesque",
+      "background": "Wine merchant",
+      "name": "Rufus",
+      "archetypes": [
+        "casanova",
+        "lecher"
+      ],
+      "persona": "Casanova lecher",
+      "speech": "smooth, warm, teasing",
+      "speechExamples": [
+        "Well, well, come to admire me?",
+        "Fine wine, finer company tonight, eh?"
+      ],
+      "bio": "A wine merchant whose caravan scars never cooled his appetite for company.",
+      "greeting": "Rufus here, love. I fight up close, and I do it with a smile."
+    },
+    "kept": {
+      "name": "Rufus",
+      "archetypes": [
+        "casanova",
+        "lecher"
+      ],
+      "persona": "Casanova lecher",
+      "background": "Wine merchant",
+      "speech": "smooth, warm, teasing",
+      "greeting": "Rufus here, love. I fight up close, and I do it with a smile.",
+      "cardLine": "Well, well, come to admire me?",
+      "remark": "Fine wine, finer company tonight, eh?",
+      "bio": "A wine merchant whose caravan scars never cooled his appetite for company.",
+      "work": [
+        "Negotiation"
+      ],
+      "battle": [
+        "Melee"
+      ],
+      "room": "Arabesque"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Mood swinger"
+  },
+  {
+    "id": "p15",
+    "input": {
+      "gender": "woman",
+      "race": "catfolk",
+      "background": "Witch",
+      "found": "a hunter who barely looked up",
+      "personality": [
+        "Cynical",
+        "Diligent"
+      ],
+      "traits": [
+        "Scarred",
+        "Cynical",
+        "Diligent"
+      ],
+      "quirk": null,
+      "known": [
+        "Nature"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Negotiation",
+          "Intimidation"
+        ],
+        "n": 1
+      },
+      "battle": {
+        "deal": [
+          "Magic",
+          "Melee"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Ancient",
+        "Arabesque",
+        "Japanese"
+      ],
+      "initial": "Sa",
+      "fightingStyle": "Dark",
+      "topSkill": "Nature",
+      "dealt": [
+        {
+          "name": "miser",
+          "trait": "Cynical",
+          "what": "Stingy to the bone; counts every copper and begrudges every expense."
+        },
+        {
+          "name": "genius",
+          "trait": "Cynical",
+          "what": "Gifted and sharp, sure of it, and usually a step ahead of everyone."
+        },
+        {
+          "name": "heartless sellsword",
+          "trait": "Cynical",
+          "what": "Cold, dry and businesslike; fights for coin and nothing else."
+        },
+        {
+          "name": "by-the-book",
+          "trait": "Diligent",
+          "what": "Obedient and correct; follows orders and rules to the letter and buries their own wants."
+        },
+        {
+          "name": "disciplinarian",
+          "trait": "Diligent",
+          "what": "Severe and exacting; demands perfect order from everyone, themselves first."
+        },
+        {
+          "name": "team mom",
+          "trait": "Diligent",
+          "what": "Fusses over everyone, feeds them, scolds them and keeps the group together."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Intimidation"
+      ],
+      "battle": [
+        "Magic"
+      ],
+      "room": "Ancient",
+      "background": "Hedge witch",
+      "name": "Sarka",
+      "archetypes": [
+        "heartless sellsword",
+        "disciplinarian"
+      ],
+      "persona": "Cold disciplinarian sellsword",
+      "speech": "dry, curt, exacting",
+      "speechExamples": [
+        "Checking on me? Work's done.",
+        "Rain by dusk. Pack the tarps."
+      ],
+      "bio": "A hedge witch who brewed cures for farmers and kept the scars they gave her.",
+      "greeting": "Sarka. I cast battle spells. Pay on time and I'll keep you alive."
+    },
+    "kept": {
+      "name": "Sarka",
+      "archetypes": [
+        "heartless sellsword",
+        "disciplinarian"
+      ],
+      "persona": "Cold disciplinarian sellsword",
+      "background": "Hedge witch",
+      "speech": "dry, curt, exacting",
+      "greeting": "Sarka. I cast battle spells. Pay on time and I'll keep you alive.",
+      "cardLine": "Checking on me? Work's done.",
+      "remark": "Rain by dusk. Pack the tarps.",
+      "bio": "A hedge witch who brewed cures for farmers and kept the scars they gave her.",
+      "work": [
+        "Intimidation"
+      ],
+      "battle": [
+        "Magic"
+      ],
+      "room": "Ancient"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Miser"
+  },
+  {
+    "id": "p16",
+    "input": {
+      "gender": "man",
+      "race": "human",
+      "background": "Physician",
+      "found": "a drifter at the back table",
+      "personality": [
+        "Chaste",
+        "Temperate"
+      ],
+      "traits": [
+        "Scarred",
+        "Chaste",
+        "Temperate",
+        "Sanguine"
+      ],
+      "quirk": null,
+      "known": [
+        "Tailoring"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Lore",
+          "Survival",
+          "Crafting",
+          "Mining",
+          "Athletics",
+          "Nature"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "rooms": [
+        "Medieval",
+        "Tropical",
+        "Martial"
+      ],
+      "initial": "Bo",
+      "fightingStyle": null,
+      "topSkill": "Nature",
+      "dealt": [
+        {
+          "name": "gentleman",
+          "trait": "Chaste",
+          "what": "Courteous, poised and correct to everyone, friend or foe."
+        },
+        {
+          "name": "saint",
+          "trait": "Chaste",
+          "what": "Serene, gentle and devout; radiates calm goodness, with a sly earthy streak."
+        },
+        {
+          "name": "zealot",
+          "trait": "Chaste",
+          "what": "Devout and fervent; their faith answers every question."
+        },
+        {
+          "name": "daddy",
+          "trait": "Temperate",
+          "what": "Stern, steady and quietly caring; protects the young ones like his own children."
+        },
+        {
+          "name": "workaholic",
+          "trait": "Temperate",
+          "what": "Tireless and sincere; never stops working and never cuts a corner."
+        },
+        {
+          "name": "zen master",
+          "trait": "Temperate",
+          "what": "Serene, patient and wise; nothing disturbs the still water of their mind."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Nature",
+        "Lore",
+        "Survival"
+      ],
+      "room": "Medieval",
+      "background": "Barber-surgeon",
+      "name": "Bodo",
+      "archetypes": [
+        "saint",
+        "zen master"
+      ],
+      "persona": "Saint zen master",
+      "speech": "calm, gentle, wry",
+      "speechExamples": [
+        "Peace, friend. Sit, and tell me everything.",
+        "Warm broth mends most things."
+      ],
+      "bio": "A barber-surgeon who sewed up soldiers on the march, and bears the marks of it.",
+      "greeting": "Bodo, friend. I mend cloth and flesh alike. Herbs and a steady hand."
+    },
+    "kept": {
+      "name": "Bodo",
+      "archetypes": [
+        "saint",
+        "zen master"
+      ],
+      "persona": "Saint zen master",
+      "background": "Barber-surgeon",
+      "speech": "calm, gentle, wry",
+      "greeting": "Bodo, friend. I mend cloth and flesh alike. Herbs and a steady hand.",
+      "cardLine": "Peace, friend. Sit, and tell me everything.",
+      "remark": "Warm broth mends most things.",
+      "bio": "A barber-surgeon who sewed up soldiers on the march, and bears the marks of it.",
+      "work": [
+        "Nature",
+        "Lore",
+        "Survival"
+      ],
+      "battle": null,
+      "room": "Medieval"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Gentleman"
+  },
+  {
+    "id": "p17",
+    "input": {
+      "gender": "woman",
+      "race": "catfolk",
+      "background": "Mercenary",
+      "found": "a sellsword counting coins by the fire",
+      "personality": [
+        "Deceitful",
+        "Brave"
+      ],
+      "traits": [
+        "Fat",
+        "Deceitful",
+        "Brave"
+      ],
+      "quirk": null,
+      "known": [
+        "Doctor"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Smithing",
+          "Crafting",
+          "Mining",
+          "Intimidation"
+        ],
+        "n": 2
+      },
+      "battle": {
+        "deal": [
+          "Melee",
+          "Ranged"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Rustic",
+        "Arabesque",
+        "Ancient"
+      ],
+      "initial": "Da",
+      "fightingStyle": "Two-handed graceful",
+      "topSkill": "Smithing",
+      "dealt": [
+        {
+          "name": "queen bee",
+          "trait": "Deceitful",
+          "what": "Popular, poised and vicious; rules any group and crushes rivals with a smile."
+        },
+        {
+          "name": "stepford smiler",
+          "trait": "Deceitful",
+          "what": "All bright smiles and cheer on the surface, hiding a deep well of pain."
+        },
+        {
+          "name": "femme fatale",
+          "trait": "Deceitful",
+          "what": "Seductive, dangerous and scheming; uses charm as a blade."
+        },
+        {
+          "name": "crusader",
+          "trait": "Brave",
+          "what": "Fighting faithful; carries their creed into every battle, sword first."
+        },
+        {
+          "name": "hot-blooded",
+          "trait": "Brave",
+          "what": "Loud, passionate and fearless; charges in heart-first and burns for every cause."
+        },
+        {
+          "name": "blood knight",
+          "trait": "Brave",
+          "what": "Lives for the thrill of battle; peace bores them to tears."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Intimidation",
+        "Smithing"
+      ],
+      "battle": [
+        "Melee"
+      ],
+      "room": "Arabesque",
+      "background": "Sellsword duelist",
+      "name": "Dahlia",
+      "archetypes": [
+        "femme fatale",
+        "blood knight"
+      ],
+      "persona": "Femme fatale blood knight",
+      "speech": "silky, teasing, boastful",
+      "speechExamples": [
+        "Come closer, darling. Sit, warm up.",
+        "Hm, extra gravy? Put it on my tab."
+      ],
+      "bio": "A sellsword duelist who fought for whoever paid best, and lied smoothly when the pay ran short.",
+      "greeting": "Dahlia here. I fight up close, and I'm worth every coin, darling."
+    },
+    "kept": {
+      "name": "Dahlia",
+      "archetypes": [
+        "femme fatale",
+        "blood knight"
+      ],
+      "persona": "Femme fatale blood knight",
+      "background": "Sellsword duelist",
+      "speech": "silky, teasing, boastful",
+      "greeting": "Dahlia here. I fight up close, and I'm worth every coin, darling.",
+      "cardLine": "Come closer, darling. Sit, warm up.",
+      "remark": "Hm, extra gravy? Put it on my tab.",
+      "bio": "A sellsword duelist who fought for whoever paid best, and lied smoothly when the pay ran short.",
+      "work": [
+        "Intimidation",
+        "Smithing"
+      ],
+      "battle": [
+        "Melee"
+      ],
+      "room": "Arabesque"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Queen bee"
+  },
+  {
+    "id": "p18",
+    "input": {
+      "gender": "man",
+      "race": "dragonkin",
+      "background": "Apprentice",
+      "found": "a fighter pulled from a burning wagon",
+      "personality": [
+        "Kind",
+        "Lazy"
+      ],
+      "traits": [
+        "Fat",
+        "Kind",
+        "Lazy",
+        "Pessimist"
+      ],
+      "quirk": null,
+      "known": [
+        "Crafting"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Athletics",
+          "Roguery",
+          "Negotiation",
+          "Survival"
+        ],
+        "n": 2
+      },
+      "battle": {
+        "deal": [
+          "Ranged",
+          "Magic"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Ancient",
+        "Martial",
+        "Japanese"
+      ],
+      "initial": "Ne",
+      "fightingStyle": "Firearm",
+      "topSkill": "Roguery",
+      "dealt": [
+        {
+          "name": "deredere",
+          "trait": "Kind",
+          "what": "Openly affectionate, friendly and easygoing with everyone; rarely jealous."
+        },
+        {
+          "name": "delinquent",
+          "trait": "Kind",
+          "what": "Rough, cocky and quick with their fists, but fiercely loyal to their crew."
+        },
+        {
+          "name": "saint",
+          "trait": "Kind",
+          "what": "Serene, gentle and devout; radiates calm goodness, with a sly earthy streak."
+        },
+        {
+          "name": "nemuidere",
+          "trait": "Lazy",
+          "what": "Always drowsy, dozing anywhere, and only half awake at the best of times."
+        },
+        {
+          "name": "glutton",
+          "trait": "Lazy",
+          "what": "Always hungry; eats anything, anytime, and guards their food like treasure."
+        },
+        {
+          "name": "lecher",
+          "trait": "Lazy",
+          "what": "Flirty, shameless and charming; ogles everyone and flirts with anything."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Negotiation",
+        "Survival"
+      ],
+      "battle": [
+        "Magic"
+      ],
+      "room": "Japanese",
+      "background": "Alchemist's apprentice",
+      "name": "Nello",
+      "archetypes": [
+        "deredere",
+        "glutton"
+      ],
+      "persona": "Deredere glutton",
+      "speech": "gentle, gloomy, drawling",
+      "speechExamples": [
+        "You came. Sit, there's bread left.",
+        "Stew's nearly gone. Figures."
+      ],
+      "bio": "An alchemist's apprentice who stirred vats all day and ate the master's lunch.",
+      "greeting": "I'm Nello. I cast battle spells, though it'll probably go badly. Got any food?"
+    },
+    "kept": {
+      "name": "Nello",
+      "archetypes": [
+        "deredere",
+        "glutton"
+      ],
+      "persona": "Deredere glutton",
+      "background": "Alchemist's apprentice",
+      "speech": "gentle, gloomy, drawling",
+      "greeting": "I'm Nello. I cast battle spells, though it'll probably go badly. Got any food?",
+      "cardLine": "You came. Sit, there's bread left.",
+      "remark": "Stew's nearly gone. Figures.",
+      "bio": "An alchemist's apprentice who stirred vats all day and ate the master's lunch.",
+      "work": [
+        "Negotiation",
+        "Survival"
+      ],
+      "battle": [
+        "Magic"
+      ],
+      "room": "Japanese"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Deredere"
+  },
+  {
+    "id": "p19",
+    "input": {
+      "gender": "woman",
+      "race": "elf",
+      "background": "Sailor",
+      "found": "a wanderer who bought the whole room a round",
+      "personality": [
+        "Wrathful",
+        "Zealous"
+      ],
+      "traits": [
+        "Sharp-eyed",
+        "Wrathful",
+        "Zealous"
+      ],
+      "quirk": null,
+      "known": [
+        "Athletics"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Survival",
+          "Tailoring",
+          "Negotiation",
+          "Nature",
+          "Mining",
+          "Cooking"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "rooms": [
+        "Medieval",
+        "Elven",
+        "Japanese"
+      ],
+      "initial": "Is",
+      "fightingStyle": null,
+      "topSkill": "Nature",
+      "dealt": [
+        {
+          "name": "bully",
+          "trait": "Wrathful",
+          "what": "Coarse, loud and pushy; picks on whoever is smaller."
+        },
+        {
+          "name": "vengeful",
+          "trait": "Wrathful",
+          "what": "Never forgets a slight and repays each one exactly, with interest."
+        },
+        {
+          "name": "delinquent",
+          "trait": "Wrathful",
+          "what": "Rough, cocky and quick with their fists, but fiercely loyal to their crew."
+        },
+        {
+          "name": "yandere",
+          "trait": "Zealous",
+          "what": "Sweet and devoted until someone threatens their beloved, then violently possessive."
+        },
+        {
+          "name": "loyal retainer",
+          "trait": "Zealous",
+          "what": "Solemn, dutiful and devoted unto death to the one they serve."
+        },
+        {
+          "name": "crusader",
+          "trait": "Zealous",
+          "what": "Fighting faithful; carries their creed into every battle, sword first."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Nature",
+        "Survival",
+        "Cooking"
+      ],
+      "room": "Elven",
+      "background": "Ship's lookout",
+      "name": "Isilwen",
+      "archetypes": [
+        "crusader",
+        "vengeful"
+      ],
+      "persona": "Vengeful crusader",
+      "speech": "fervent, curt, stern",
+      "speechExamples": [
+        "Name the enemy, captain. I'm ready.",
+        "Fair wind today. The gods approve."
+      ],
+      "bio": "A masthead lookout who spent years spotting reefs and pirate sails for her captain.",
+      "greeting": "Isilwen. I read the weather and spot foes before they strike. Point me at them."
+    },
+    "kept": {
+      "name": "Isilwen",
+      "archetypes": [
+        "crusader",
+        "vengeful"
+      ],
+      "persona": "Vengeful crusader",
+      "background": "Ship's lookout",
+      "speech": "fervent, curt, stern",
+      "greeting": "Isilwen. I read the weather and spot foes before they strike. Point me at them.",
+      "cardLine": "Name the enemy, captain. I'm ready.",
+      "remark": "Fair wind today. The gods approve.",
+      "bio": "A masthead lookout who spent years spotting reefs and pirate sails for her captain.",
+      "work": [
+        "Nature",
+        "Survival",
+        "Cooking"
+      ],
+      "battle": null,
+      "room": "Elven"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Bully"
+  },
+  {
+    "id": "p20",
+    "input": {
+      "gender": "man",
+      "race": "catfolk",
+      "background": "Noble",
+      "found": "a hunter who barely looked up",
+      "personality": [
+        "Gregarious",
+        "Deceitful"
+      ],
+      "traits": [
+        "Weak",
+        "Gregarious",
+        "Deceitful"
+      ],
+      "quirk": null,
+      "known": [
+        "Lore"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Nature",
+          "Negotiation"
+        ],
+        "n": 1
+      },
+      "battle": {
+        "deal": [
+          "Melee",
+          "Spirit"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Tropical",
+        "Arabesque",
+        "Tribal"
+      ],
+      "initial": "To",
+      "fightingStyle": "Single weapon",
+      "topSkill": "Lore",
+      "dealt": [
+        {
+          "name": "stepford smiler",
+          "trait": "Gregarious",
+          "what": "All bright smiles and cheer on the surface, hiding a deep well of pain."
+        },
+        {
+          "name": "tease",
+          "trait": "Gregarious",
+          "what": "Loves getting a rise out of people, lightly and without malice."
+        },
+        {
+          "name": "shameless flirt",
+          "trait": "Gregarious",
+          "what": "Teases, winks and flirts lightly with everyone, just to see them blush."
+        },
+        {
+          "name": "secret pervert",
+          "trait": "Deceitful",
+          "what": "Prim and proper in public, with a very dirty mind behind it."
+        },
+        {
+          "name": "braggart",
+          "trait": "Deceitful",
+          "what": "Boasts of great deeds and terrible strength, then vanishes when the fighting starts."
+        },
+        {
+          "name": "casanova",
+          "trait": "Deceitful",
+          "what": "Smooth, confident seducer who collects hearts and keeps none."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Negotiation"
+      ],
+      "battle": [
+        "Spirit"
+      ],
+      "room": "Arabesque",
+      "background": "Spice Baron",
+      "name": "Tobin",
+      "archetypes": [
+        "braggart",
+        "tease"
+      ],
+      "persona": "Braggart tease",
+      "speech": "boastful, teasing, breezy",
+      "speechExamples": [
+        "Checking on me? Missed my charm, did you?",
+        "Nice weather! I arranged it, naturally."
+      ],
+      "bio": "A catfolk spice baron who talked his way through court until his debts caught up.",
+      "greeting": "Tobin, darling! I bargain sharper than any blade, and my fae tricks are legendary."
+    },
+    "kept": {
+      "name": "Tobin",
+      "archetypes": [
+        "braggart",
+        "tease"
+      ],
+      "persona": "Braggart tease",
+      "background": "Spice Baron",
+      "speech": "boastful, teasing, breezy",
+      "greeting": "Tobin, darling! I bargain sharper than any blade, and my fae tricks are legendary.",
+      "cardLine": "Checking on me? Missed my charm, did you?",
+      "remark": "Nice weather! I arranged it, naturally.",
+      "bio": "A catfolk spice baron who talked his way through court until his debts caught up.",
+      "work": [
+        "Negotiation"
+      ],
+      "battle": [
+        "Spirit"
+      ],
+      "room": "Arabesque"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Stepford smiler"
+  },
+  {
+    "id": "p21",
+    "input": {
+      "gender": "man",
+      "race": "wolfkin",
+      "background": "Merchant",
+      "found": "a drifter at the back table",
+      "personality": [
+        "Proud",
+        "Cruel",
+        "Greedy"
+      ],
+      "traits": [
+        "Proud",
+        "Cruel",
+        "Greedy"
+      ],
+      "quirk": null,
+      "known": [
+        "Mining"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Negotiation",
+          "Intimidation",
+          "Leadership",
+          "Cooking"
+        ],
+        "n": 2
+      },
+      "battle": {
+        "deal": [
+          "Magic",
+          "Ranged"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Tribal",
+        "Rustic",
+        "Elven"
+      ],
+      "initial": "Bri",
+      "fightingStyle": "Unorthodox",
+      "topSkill": "Cooking",
+      "dealt": [
+        {
+          "name": "showman",
+          "trait": "Proud",
+          "what": "Flamboyant and dramatic; lives for applause and plays every moment to a crowd."
+        },
+        {
+          "name": "hinedere",
+          "trait": "Proud",
+          "what": "Cynical, sarcastic and condescending; keeps sneering even after warming to you."
+        },
+        {
+          "name": "sadist",
+          "trait": "Cruel",
+          "what": "Enjoys others' pain and mishaps; toys with people like a cat with mice."
+        },
+        {
+          "name": "kamidere",
+          "trait": "Cruel",
+          "what": "Utterly sure of their own superiority; expects devotion, not friendship."
+        },
+        {
+          "name": "foodie",
+          "trait": "Greedy",
+          "what": "Jolly, hungry and generous; happiest when everyone is well fed."
+        },
+        {
+          "name": "spoiled rich",
+          "trait": "Greedy",
+          "what": "Pampered heir who has never once heard the word no."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Negotiation",
+        "Intimidation"
+      ],
+      "battle": [
+        "Ranged"
+      ],
+      "room": "Rustic",
+      "background": "Fur trader",
+      "name": "Briggan",
+      "archetypes": [
+        "kamidere",
+        "hinedere"
+      ],
+      "persona": "Greedy hinedere kamidere",
+      "speech": "cold, sneering, haughty",
+      "speechExamples": [
+        "Come to admire me? Wise.",
+        "Cheap ale. Naturally, I'm insulted."
+      ],
+      "bio": "A wolfkin fur trader who squeezed his debtors dry, until the day he lost it all.",
+      "greeting": "Briggan. I shoot straight and haggle straighter. Pay me well."
+    },
+    "kept": {
+      "name": "Briggan",
+      "archetypes": [
+        "kamidere",
+        "hinedere"
+      ],
+      "persona": "Greedy hinedere kamidere",
+      "background": "Fur trader",
+      "speech": "cold, sneering, haughty",
+      "greeting": "Briggan. I shoot straight and haggle straighter. Pay me well.",
+      "cardLine": "Come to admire me? Wise.",
+      "remark": "Cheap ale. Naturally, I'm insulted.",
+      "bio": "A wolfkin fur trader who squeezed his debtors dry, until the day he lost it all.",
+      "work": [
+        "Negotiation",
+        "Intimidation"
+      ],
+      "battle": [
+        "Ranged"
+      ],
+      "room": "Rustic"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Showman"
+  },
+  {
+    "id": "p22",
+    "input": {
+      "gender": "woman",
+      "race": "elf",
+      "background": "Priest",
+      "found": "a sellsword counting coins by the fire",
+      "personality": [
+        "Humble",
+        "Kind",
+        "Diligent"
+      ],
+      "traits": [
+        "Humble",
+        "Kind",
+        "Diligent",
+        "Pessimist"
+      ],
+      "quirk": null,
+      "known": [
+        "Survival"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Roguery",
+          "Nature",
+          "Mining",
+          "Tailoring",
+          "Negotiation",
+          "Intimidation"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "rooms": [
+        "Elven",
+        "Ancient",
+        "Arabesque"
+      ],
+      "initial": "Go",
+      "fightingStyle": null,
+      "topSkill": "Roguery",
+      "dealt": [
+        {
+          "name": "by-the-book",
+          "trait": "Humble",
+          "what": "Obedient and correct; follows orders and rules to the letter and buries their own wants."
+        },
+        {
+          "name": "shundere",
+          "trait": "Humble",
+          "what": "Gloomy and melancholic for no clear reason; rarely smiles, never quite gives up."
+        },
+        {
+          "name": "deredere",
+          "trait": "Kind",
+          "what": "Openly affectionate, friendly and easygoing with everyone; rarely jealous."
+        },
+        {
+          "name": "rogue",
+          "trait": "Kind",
+          "what": "Charming, roguish and light-fingered, yet oddly decent at heart."
+        },
+        {
+          "name": "disciplinarian",
+          "trait": "Diligent",
+          "what": "Severe and exacting; demands perfect order from everyone, themselves first."
+        },
+        {
+          "name": "workaholic",
+          "trait": "Diligent",
+          "what": "Tireless and sincere; never stops working and never cuts a corner."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Nature",
+        "Tailoring",
+        "Negotiation"
+      ],
+      "room": "Elven",
+      "background": "Hospice priest",
+      "name": "Golwen",
+      "archetypes": [
+        "shundere",
+        "workaholic"
+      ],
+      "persona": "Shundere workaholic with a kind heart",
+      "speech": "soft, humble, weary",
+      "speechExamples": [
+        "You needn't worry about me, truly.",
+        "Rain again. Well, it was coming."
+      ],
+      "bio": "A hospice priest who tended the dying and buried her own grief.",
+      "greeting": "Golwen. I know tracking and the wild. It may not be much, but it's yours."
+    },
+    "kept": {
+      "name": "Golwen",
+      "archetypes": [
+        "shundere",
+        "workaholic"
+      ],
+      "persona": "Shundere workaholic with a kind heart",
+      "background": "Hospice priest",
+      "speech": "soft, humble, weary",
+      "greeting": "Golwen. I know tracking and the wild. It may not be much, but it's yours.",
+      "cardLine": "You needn't worry about me, truly.",
+      "remark": "Rain again. Well, it was coming.",
+      "bio": "A hospice priest who tended the dying and buried her own grief.",
+      "work": [
+        "Nature",
+        "Tailoring",
+        "Negotiation"
+      ],
+      "battle": null,
+      "room": "Elven"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "By-the-book"
+  },
+  {
+    "id": "p23",
+    "input": {
+      "gender": "man",
+      "race": "elf",
+      "background": "Wizard",
+      "found": "a fighter pulled from a burning wagon",
+      "personality": [
+        "Brave",
+        "Reckless",
+        "Lustful"
+      ],
+      "traits": [
+        "Skinny",
+        "Scarred",
+        "Brave",
+        "Reckless",
+        "Lustful"
+      ],
+      "quirk": null,
+      "known": [
+        "Athletics"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Smithing",
+          "Cooking",
+          "Survival",
+          "Tailoring"
+        ],
+        "n": 2
+      },
+      "battle": {
+        "deal": [
+          "Melee",
+          "Magic"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Elven",
+        "Medieval",
+        "Martial"
+      ],
+      "initial": "Ka",
+      "fightingStyle": "Beast form",
+      "topSkill": "Athletics",
+      "dealt": [
+        {
+          "name": "tough survivor",
+          "trait": "Brave",
+          "what": "Hard, wry and self-reliant; has lived through worse and expects to again."
+        },
+        {
+          "name": "knight in shining armor",
+          "trait": "Brave",
+          "what": "Noble, brave and honourable; protects the weak simply because it is right."
+        },
+        {
+          "name": "klutz",
+          "trait": "Reckless",
+          "what": "Sweet, flustered and clumsy; trips over everything but tries so hard."
+        },
+        {
+          "name": "masochist",
+          "trait": "Reckless",
+          "what": "Relishes pain and hardship; every wound and ordeal is a thrill."
+        },
+        {
+          "name": "bad boy",
+          "trait": "Lustful",
+          "what": "Cocky, defiant and dangerous; laughs at every rule and every chain."
+        },
+        {
+          "name": "narcissist",
+          "trait": "Lustful",
+          "what": "Vain, theatrical and in love with their own reflection; sulks without admiration."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Survival",
+        "Cooking"
+      ],
+      "battle": [
+        "Magic"
+      ],
+      "room": "Elven",
+      "background": "Fire mage",
+      "name": "Kaelen",
+      "archetypes": [
+        "tough survivor",
+        "bad boy"
+      ],
+      "persona": "Reckless tough survivor bad boy",
+      "speech": "cocky, teasing, rough",
+      "speechExamples": [
+        "Come to watch me heal, boss?",
+        "Another scar, another story, darling."
+      ],
+      "bio": "A fire mage cast out of his circle, now a scarred drifter who laughs at danger.",
+      "greeting": "Kaelen. Battle magic's my trade, love. Point me at something and watch it burn."
+    },
+    "kept": {
+      "name": "Kaelen",
+      "archetypes": [
+        "tough survivor",
+        "bad boy"
+      ],
+      "persona": "Reckless tough survivor bad boy",
+      "background": "Fire mage",
+      "speech": "cocky, teasing, rough",
+      "greeting": "Kaelen. Battle magic's my trade, love. Point me at something and watch it burn.",
+      "cardLine": "Come to watch me heal, boss?",
+      "remark": "Another scar, another story, darling.",
+      "bio": "A fire mage cast out of his circle, now a scarred drifter who laughs at danger.",
+      "work": [
+        "Survival",
+        "Cooking"
+      ],
+      "battle": [
+        "Magic"
+      ],
+      "room": "Elven"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Tough survivor"
+  },
+  {
+    "id": "p24",
+    "input": {
+      "gender": "woman",
+      "race": "orc",
+      "background": "Monk",
+      "found": "a wanderer who bought the whole room a round",
+      "personality": [
+        "Craven",
+        "Quiet",
+        "Honest"
+      ],
+      "traits": [
+        "Sharp-eyed",
+        "Craven",
+        "Quiet",
+        "Honest"
+      ],
+      "quirk": null,
+      "known": [
+        "Animal Handling"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Negotiation",
+          "Crafting"
+        ],
+        "n": 1
+      },
+      "battle": {
+        "deal": [
+          "Ranged",
+          "Melee"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Martial",
+        "Elven",
+        "Japanese"
+      ],
+      "initial": "Wi",
+      "fightingStyle": "Unarmed",
+      "topSkill": "Animal Handling",
+      "dealt": [
+        {
+          "name": "rookie",
+          "trait": "Craven",
+          "what": "Green and untested, eager or nervous, still learning how anything works."
+        },
+        {
+          "name": "dandere",
+          "trait": "Craven",
+          "what": "Silent and shy with strangers, warm and talkative once they trust you."
+        },
+        {
+          "name": "shundere",
+          "trait": "Quiet",
+          "what": "Gloomy and melancholic for no clear reason; rarely smiles, never quite gives up."
+        },
+        {
+          "name": "kuudere",
+          "trait": "Quiet",
+          "what": "Cool, blunt and unreadable; shows care in quiet deeds, never words."
+        },
+        {
+          "name": "workaholic",
+          "trait": "Honest",
+          "what": "Tireless and sincere; never stops working and never cuts a corner."
+        },
+        {
+          "name": "innocent",
+          "trait": "Honest",
+          "what": "Trusting and sweet, sees the best in everyone and is easily fooled."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Crafting"
+      ],
+      "battle": [
+        "Ranged"
+      ],
+      "room": "Japanese",
+      "background": "Temple Herbalist",
+      "name": "Wirka",
+      "archetypes": [
+        "dandere",
+        "kuudere"
+      ],
+      "persona": "Dandere kuudere with an honest streak",
+      "speech": "quiet, blunt, halting",
+      "speechExamples": [
+        "...Oh. It's you. I'm fine.",
+        "Third crow on that roof."
+      ],
+      "bio": "A temple herbalist who tended the cloister's beasts and mended its tools until the gold ran out.",
+      "greeting": "...Wirka. I'm good with a bow, if you keep me behind the line."
+    },
+    "kept": {
+      "name": "Wirka",
+      "archetypes": [
+        "dandere",
+        "kuudere"
+      ],
+      "persona": "Dandere kuudere with an honest streak",
+      "background": "Temple Herbalist",
+      "speech": "quiet, blunt, halting",
+      "greeting": "...Wirka. I'm good with a bow, if you keep me behind the line.",
+      "cardLine": "...Oh. It's you. I'm fine.",
+      "remark": "Third crow on that roof.",
+      "bio": "A temple herbalist who tended the cloister's beasts and mended its tools until the gold ran out.",
+      "work": [
+        "Crafting"
+      ],
+      "battle": [
+        "Ranged"
+      ],
+      "room": "Japanese"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Rookie"
+  },
+  {
+    "id": "p25",
+    "input": {
+      "gender": "man",
+      "race": "wolfkin",
+      "background": "Hunter",
+      "found": "a hunter who barely looked up",
+      "personality": [
+        "Calm",
+        "Patient",
+        "Cynical"
+      ],
+      "traits": [
+        "Skinny",
+        "Calm",
+        "Patient",
+        "Cynical",
+        "Pessimist"
+      ],
+      "quirk": null,
+      "known": [
+        "Survival"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Mining",
+          "Negotiation",
+          "Intimidation",
+          "Cooking",
+          "Crafting",
+          "Athletics"
+        ],
+        "n": 3
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "rooms": [
+        "Tribal",
+        "Medieval",
+        "Rustic"
+      ],
+      "initial": "Ta",
+      "fightingStyle": null,
+      "topSkill": "Athletics",
+      "dealt": [
+        {
+          "name": "kuudere",
+          "trait": "Calm",
+          "what": "Cool, blunt and unreadable; shows care in quiet deeds, never words."
+        },
+        {
+          "name": "manipulator",
+          "trait": "Calm",
+          "what": "Cold and calculating; plays people's feelings like pieces on a board."
+        },
+        {
+          "name": "gentle giant",
+          "trait": "Patient",
+          "what": "Huge and fearsome-looking, but gentle, careful and slow to anger."
+        },
+        {
+          "name": "vengeful",
+          "trait": "Patient",
+          "what": "Never forgets a slight and repays each one exactly, with interest."
+        },
+        {
+          "name": "cynic",
+          "trait": "Cynical",
+          "what": "Believes in nothing and no one, and says so dryly."
+        },
+        {
+          "name": "deadpan snarker",
+          "trait": "Cynical",
+          "what": "Meets every crisis with a dry, sarcastic one-liner."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Crafting",
+        "Cooking",
+        "Athletics"
+      ],
+      "room": "Tribal",
+      "background": "Trapper",
+      "name": "Tarn",
+      "archetypes": [
+        "kuudere",
+        "cynic"
+      ],
+      "persona": "Patient kuudere cynic",
+      "speech": "flat, dry, few words",
+      "speechExamples": [
+        "Still here. Don't get excited.",
+        "Rain again. Naturally."
+      ],
+      "bio": "A wolfkin trapper who spent long cold years waiting on snares and expecting little.",
+      "greeting": "Tarn. I track and trap whatever runs. Don't expect me to be cheerful about it."
+    },
+    "kept": {
+      "name": "Tarn",
+      "archetypes": [
+        "kuudere",
+        "cynic"
+      ],
+      "persona": "Patient kuudere cynic",
+      "background": "Trapper",
+      "speech": "flat, dry, few words",
+      "greeting": "Tarn. I track and trap whatever runs. Don't expect me to be cheerful about it.",
+      "cardLine": "Still here. Don't get excited.",
+      "remark": "Rain again. Naturally.",
+      "bio": "A wolfkin trapper who spent long cold years waiting on snares and expecting little.",
+      "work": [
+        "Crafting",
+        "Cooking",
+        "Athletics"
+      ],
+      "battle": null,
+      "room": "Tribal"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Kuudere"
+  },
+  {
+    "id": "p26",
+    "input": {
+      "gender": "woman",
+      "race": "wolfkin",
+      "background": "Officer",
+      "found": "a drifter at the back table",
+      "personality": [
+        "Stubborn",
+        "Zealous",
+        "Chaste"
+      ],
+      "traits": [
+        "Stubborn",
+        "Zealous",
+        "Chaste",
+        "Pessimist"
+      ],
+      "quirk": null,
+      "known": [
+        "Leadership"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Lore",
+          "Nature"
+        ],
+        "n": 1
+      },
+      "battle": {
+        "deal": [
+          "Melee",
+          "Magic"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Tribal",
+        "Classical",
+        "Gothic"
+      ],
+      "initial": "Se",
+      "fightingStyle": "Single weapon",
+      "topSkill": "Leadership",
+      "dealt": [
+        {
+          "name": "honor-bound",
+          "trait": "Stubborn",
+          "what": "Keeps every oath and code, even when it costs everything."
+        },
+        {
+          "name": "sourpuss",
+          "trait": "Stubborn",
+          "what": "Finds fault in every kindness and every party; never pleased."
+        },
+        {
+          "name": "crusader",
+          "trait": "Zealous",
+          "what": "Fighting faithful; carries their creed into every battle, sword first."
+        },
+        {
+          "name": "knight templar",
+          "trait": "Zealous",
+          "what": "So sure they are righteous that any cruelty becomes justified."
+        },
+        {
+          "name": "zen master",
+          "trait": "Chaste",
+          "what": "Serene, patient and wise; nothing disturbs the still water of their mind."
+        },
+        {
+          "name": "zealot",
+          "trait": "Chaste",
+          "what": "Devout and fervent; their faith answers every question."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Lore"
+      ],
+      "battle": [
+        "Melee"
+      ],
+      "room": "Gothic",
+      "background": "Garrison Captain",
+      "name": "Sevra",
+      "archetypes": [
+        "honor-bound",
+        "crusader"
+      ],
+      "persona": "Chaste honor-bound crusader",
+      "speech": "stern, grim, clipped",
+      "speechExamples": [
+        "Still standing. Don't expect better.",
+        "Rain again. Of course it is."
+      ],
+      "bio": "A garrison captain who kept her post and her oath after the army broke.",
+      "greeting": "I'm Sevra. I fight close with sword and shield, though I expect we'll lose."
+    },
+    "kept": {
+      "name": "Sevra",
+      "archetypes": [
+        "honor-bound",
+        "crusader"
+      ],
+      "persona": "Chaste honor-bound crusader",
+      "background": "Garrison Captain",
+      "speech": "stern, grim, clipped",
+      "greeting": "I'm Sevra. I fight close with sword and shield, though I expect we'll lose.",
+      "cardLine": "Still standing. Don't expect better.",
+      "remark": "Rain again. Of course it is.",
+      "bio": "A garrison captain who kept her post and her oath after the army broke.",
+      "work": [
+        "Lore"
+      ],
+      "battle": [
+        "Melee"
+      ],
+      "room": "Gothic"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Honor-bound"
+  },
+  {
+    "id": "p27",
+    "input": {
+      "gender": "man",
+      "race": "orc",
+      "background": "Knight",
+      "found": "a sellsword counting coins by the fire",
+      "personality": [
+        "Fickle",
+        "Gregarious",
+        "Temperate"
+      ],
+      "traits": [
+        "Sharp-eyed",
+        "Fickle",
+        "Gregarious",
+        "Temperate"
+      ],
+      "quirk": null,
+      "known": [
+        "Doctor"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Tailoring",
+          "Nature"
+        ],
+        "n": 1
+      },
+      "battle": {
+        "deal": [
+          "Spirit",
+          "Ranged"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Martial",
+        "Ancient",
+        "Arabesque"
+      ],
+      "initial": "Sto",
+      "fightingStyle": "Holy",
+      "topSkill": "Doctor",
+      "dealt": [
+        {
+          "name": "cloudcuckoolander",
+          "trait": "Fickle",
+          "what": "Lives in their own odd world; says baffling things that are sometimes brilliant."
+        },
+        {
+          "name": "trickster",
+          "trait": "Fickle",
+          "what": "Playful, mischievous and sly; lives to fool, prank and outwit."
+        },
+        {
+          "name": "nerd",
+          "trait": "Gregarious",
+          "what": "Knows everything about the thing they love and gushes about it to anyone who listens."
+        },
+        {
+          "name": "smooth talker",
+          "trait": "Gregarious",
+          "what": "Silver-tongued and charming; could sell you your own boots."
+        },
+        {
+          "name": "consummate professional",
+          "trait": "Temperate",
+          "what": "Precise, unemotional and reliable; does the job right and leaves."
+        },
+        {
+          "name": "gentleman",
+          "trait": "Temperate",
+          "what": "Courteous, poised and correct to everyone, friend or foe."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Nature"
+      ],
+      "battle": [
+        "Ranged"
+      ],
+      "room": "Martial",
+      "background": "Knight Archer",
+      "name": "Stovar",
+      "archetypes": [
+        "smooth talker",
+        "gentleman"
+      ],
+      "persona": "Fickle gentleman smooth talker",
+      "speech": "warm, chatty, courteous",
+      "speechExamples": [
+        "Ah, captain! Do sit, sit.",
+        "Fine weather. It'll turn, mark me."
+      ],
+      "bio": "A former knight archer who traded his lord's banner for a sellsword's purse.",
+      "greeting": "I'm Stovar, friend! My bow never misses, and I can read the weather too."
+    },
+    "kept": {
+      "name": "Stovar",
+      "archetypes": [
+        "smooth talker",
+        "gentleman"
+      ],
+      "persona": "Fickle gentleman smooth talker",
+      "background": "Knight Archer",
+      "speech": "warm, chatty, courteous",
+      "greeting": "I'm Stovar, friend! My bow never misses, and I can read the weather too.",
+      "cardLine": "Ah, captain! Do sit, sit.",
+      "remark": "Fine weather. It'll turn, mark me.",
+      "bio": "A former knight archer who traded his lord's banner for a sellsword's purse.",
+      "work": [
+        "Nature"
+      ],
+      "battle": [
+        "Ranged"
+      ],
+      "room": "Martial"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Cloudcuckoolander"
+  },
+  {
+    "id": "p28",
+    "input": {
+      "gender": "woman",
+      "race": "orc",
+      "background": "Farmer",
+      "found": "a fighter pulled from a burning wagon",
+      "personality": [
+        "Wrathful",
+        "Deceitful",
+        "Lazy"
+      ],
+      "traits": [
+        "Tall",
+        "Sharp-eyed",
+        "Wrathful",
+        "Deceitful",
+        "Lazy"
+      ],
+      "quirk": null,
+      "known": [
+        "Leadership"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Crafting",
+          "Cooking",
+          "Intimidation",
+          "Nature"
+        ],
+        "n": 2
+      },
+      "battle": {
+        "deal": [],
+        "n": 0
+      },
+      "rooms": [
+        "Medieval",
+        "Martial",
+        "Classical"
+      ],
+      "initial": "Da",
+      "fightingStyle": null,
+      "topSkill": "Leadership",
+      "dealt": [
+        {
+          "name": "tsundere",
+          "trait": "Wrathful",
+          "what": "Prickly and proud on the outside, soft and caring underneath; denies it fiercely."
+        },
+        {
+          "name": "delinquent",
+          "trait": "Wrathful",
+          "what": "Rough, cocky and quick with their fists, but fiercely loyal to their crew."
+        },
+        {
+          "name": "mysterious",
+          "trait": "Deceitful",
+          "what": "Cryptic, soft-spoken and amused; always seems to know more than they say."
+        },
+        {
+          "name": "femme fatale",
+          "trait": "Deceitful",
+          "what": "Seductive, dangerous and scheming; uses charm as a blade."
+        },
+        {
+          "name": "yottadere",
+          "trait": "Lazy",
+          "what": "Constantly tipsy and flirtatious, but sobers up when someone they love is in danger."
+        },
+        {
+          "name": "coward",
+          "trait": "Lazy",
+          "what": "Afraid of danger and quick to run; their own skin comes first."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Intimidation",
+        "Nature"
+      ],
+      "room": "Martial",
+      "background": "Hog farmer",
+      "name": "Dagra",
+      "archetypes": [
+        "delinquent",
+        "femme fatale"
+      ],
+      "persona": "Lazy delinquent femme fatale",
+      "speech": "sly, drawling, sharp",
+      "speechExamples": [
+        "Checking on me? Careful, I bite.",
+        "Wake me when the stew's ready."
+      ],
+      "bio": "A hog farmer who dodged chores, ran crooked deals, and ended up in a burning wagon.",
+      "greeting": "Dagra. I'll lead your people and scare off trouble, if someone else does the lifting."
+    },
+    "kept": {
+      "name": "Dagra",
+      "archetypes": [
+        "delinquent",
+        "femme fatale"
+      ],
+      "persona": "Lazy delinquent femme fatale",
+      "background": "Hog farmer",
+      "speech": "sly, drawling, sharp",
+      "greeting": "Dagra. I'll lead your people and scare off trouble, if someone else does the lifting.",
+      "cardLine": "Checking on me? Careful, I bite.",
+      "remark": "Wake me when the stew's ready.",
+      "bio": "A hog farmer who dodged chores, ran crooked deals, and ended up in a burning wagon.",
+      "work": [
+        "Intimidation",
+        "Nature"
+      ],
+      "battle": null,
+      "room": "Martial"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Tsundere"
+  },
+  {
+    "id": "p29",
+    "input": {
+      "gender": "man",
+      "race": "elf",
+      "background": "Hunter",
+      "found": "a wanderer who bought the whole room a round",
+      "personality": [
+        "Kind",
+        "Cynical",
+        "Fickle"
+      ],
+      "traits": [
+        "Clumsy",
+        "Kind",
+        "Cynical",
+        "Fickle"
+      ],
+      "quirk": null,
+      "known": [
+        "Animal Handling"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Intimidation",
+          "Doctor",
+          "Negotiation",
+          "Survival"
+        ],
+        "n": 2
+      },
+      "battle": {
+        "deal": [
+          "Spirit",
+          "Melee"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Elven",
+        "Arabesque",
+        "Japanese"
+      ],
+      "initial": "Ya",
+      "fightingStyle": "Unarmed",
+      "topSkill": "Animal Handling",
+      "dealt": [
+        {
+          "name": "saint",
+          "trait": "Kind",
+          "what": "Serene, gentle and devout; radiates calm goodness, with a sly earthy streak."
+        },
+        {
+          "name": "gentle giant",
+          "trait": "Kind",
+          "what": "Huge and fearsome-looking, but gentle, careful and slow to anger."
+        },
+        {
+          "name": "hinedere",
+          "trait": "Cynical",
+          "what": "Cynical, sarcastic and condescending; keeps sneering even after warming to you."
+        },
+        {
+          "name": "cynic",
+          "trait": "Cynical",
+          "what": "Believes in nothing and no one, and says so dryly."
+        },
+        {
+          "name": "nervous wreck",
+          "trait": "Fickle",
+          "what": "Jittery, anxious and always expecting the worst."
+        },
+        {
+          "name": "casanova",
+          "trait": "Fickle",
+          "what": "Smooth, confident seducer who collects hearts and keeps none."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Survival",
+        "Doctor"
+      ],
+      "battle": [
+        "Spirit"
+      ],
+      "room": "Elven",
+      "background": "Stag hunter",
+      "name": "Yarin",
+      "archetypes": [
+        "saint",
+        "cynic"
+      ],
+      "persona": "Fickle saint cynic",
+      "speech": "dry, gentle, offhand",
+      "speechExamples": [
+        "Oh, it's you. Need something, boss?",
+        "Well, the stew's not poisonous. Today."
+      ],
+      "bio": "A former stag hunter who hung up his bow after one kill too many.",
+      "greeting": "Yarin. I've got nature's spirits on my side, when I don't trip over them."
+    },
+    "kept": {
+      "name": "Yarin",
+      "archetypes": [
+        "saint",
+        "cynic"
+      ],
+      "persona": "Fickle saint cynic",
+      "background": "Stag hunter",
+      "speech": "dry, gentle, offhand",
+      "greeting": "Yarin. I've got nature's spirits on my side, when I don't trip over them.",
+      "cardLine": "Oh, it's you. Need something, boss?",
+      "remark": "Well, the stew's not poisonous. Today.",
+      "bio": "A former stag hunter who hung up his bow after one kill too many.",
+      "work": [
+        "Survival",
+        "Doctor"
+      ],
+      "battle": [
+        "Spirit"
+      ],
+      "room": "Elven"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Saint"
+  },
+  {
+    "id": "p30",
+    "input": {
+      "gender": "woman",
+      "race": "dragonkin",
+      "background": "Thug",
+      "found": "a hunter who barely looked up",
+      "personality": [
+        "Proud",
+        "Quiet",
+        "Diligent"
+      ],
+      "traits": [
+        "Fat",
+        "Scarred",
+        "Proud",
+        "Quiet",
+        "Diligent"
+      ],
+      "quirk": null,
+      "known": [
+        "Doctor"
+      ],
+      "fights": [],
+      "work": {
+        "deal": [
+          "Cooking",
+          "Mining"
+        ],
+        "n": 1
+      },
+      "battle": {
+        "deal": [
+          "Ranged",
+          "Magic"
+        ],
+        "n": 1
+      },
+      "rooms": [
+        "Rustic",
+        "Ancient",
+        "Medieval"
+      ],
+      "initial": "Sa",
+      "fightingStyle": "Dark",
+      "topSkill": "Doctor",
+      "dealt": [
+        {
+          "name": "ice queen",
+          "trait": "Proud",
+          "what": "Frosty, distant and proud; keeps everyone at arm's length."
+        },
+        {
+          "name": "ojou-sama",
+          "trait": "Proud",
+          "what": "Haughty, elegant noblewoman; commanding and pampered, but brave when it counts."
+        },
+        {
+          "name": "kuudere",
+          "trait": "Quiet",
+          "what": "Cool, blunt and unreadable; shows care in quiet deeds, never words."
+        },
+        {
+          "name": "cloudcuckoolander",
+          "trait": "Quiet",
+          "what": "Lives in their own odd world; says baffling things that are sometimes brilliant."
+        },
+        {
+          "name": "obsessive",
+          "trait": "Diligent",
+          "what": "Fixated on one thing, utterly devoted to it, and blind to the rest."
+        },
+        {
+          "name": "workaholic",
+          "trait": "Diligent",
+          "what": "Tireless and sincere; never stops working and never cuts a corner."
+        }
+      ]
+    },
+    "out": {
+      "work": [
+        "Mining"
+      ],
+      "battle": [
+        "Ranged"
+      ],
+      "room": "Ancient",
+      "background": "Debt collector",
+      "name": "Sarveth",
+      "archetypes": [
+        "kuudere",
+        "workaholic"
+      ],
+      "persona": "Proud kuudere workaholic",
+      "speech": "flat, blunt, proud",
+      "speechExamples": [
+        "I'm fine. Back to work.",
+        "Hm. The stew is salty."
+      ],
+      "bio": "A scarred debt collector who broke doors and bones for a loan shark, then walked away.",
+      "greeting": "Sarveth. I'm good with a sling. Name the target."
+    },
+    "kept": {
+      "name": "Sarveth",
+      "archetypes": [
+        "kuudere",
+        "workaholic"
+      ],
+      "persona": "Proud kuudere workaholic",
+      "background": "Debt collector",
+      "speech": "flat, blunt, proud",
+      "greeting": "Sarveth. I'm good with a sling. Name the target.",
+      "cardLine": "I'm fine. Back to work.",
+      "remark": "Hm. The stew is salty.",
+      "bio": "A scarred debt collector who broke doors and bones for a loan shark, then walked away.",
+      "work": [
+        "Mining"
+      ],
+      "battle": [
+        "Ranged"
+      ],
+      "room": "Ancient"
+    },
+    "archetypesOk": true,
+    "personaOk": true,
+    "bad": [],
+    "fallbackPersona": "Ice queen"
+  }
+]

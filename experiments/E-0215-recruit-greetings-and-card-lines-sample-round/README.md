@@ -6,7 +6,7 @@ status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Does the recruit call's new greeting (D-0594) and reworked first speech example (D-0598) give short, in-character lines spoken to the leader, a captive's as a captive's, on the Sonnet stand-in?
 verdict: "Automatic bar passed on all three rounds: 16/16 greetings pass the check (shipped round: mean 13.6 words, max 17), every card line and remark kept and every card line addressed to the leader, captives defiant, pleading or sullen by their traits. The card line copies its example opener ('Checking on me?' 6, then 4, then 5 of 16); mood traits (Pessimist, Depressive) make many lines gloomy. Tone is the designer's read of sheet.md (pending)."
-decisions: [D-0594, D-0598]
+decisions: [D-0594, D-0598, D-0616, D-0617, D-0618, D-0619]
 commit:                   # the code/dialogue-lines commit of Job 1
 ---
 
@@ -84,3 +84,48 @@ Two Opus researchers assigned every character an archetype (one, or two for a bl
 > inuedere good. spendthrift good. adventurer should change to thrillseeker or something like that. by-the-book good. big kid bad. glutton good. revolutionary bad. team mom change to team mom/dad. otaku should probably change to either nerd or obsessed with something or both. the unruled labels up to u.
 
 Applied as: **added** inudere, spendthrift, thrill-seeker (the proposed adventurer, renamed), by-the-book, glutton (Claude's reading of "glutton good": its own archetype beside foodie, as with the other "good" labels; the alternative was an alias of foodie); **not added** big kid, revolutionary (their characters keep their other label or the nearest one); **team mom → team mom/dad**, any gender (a woman is dealt "team mom", a man "team dad"); **otaku → nerd**, with obsessive kept as the "obsessed with something" one (Claude's choice of "both"). The unruled labels, Claude's call: strict disciplinarian → disciplinarian, strict perfectionist → perfectionist, extreme doormat → doormat, innocent sweetheart → innocent (sweetheart is already its own), big brother mentor → big brother (the pair of big sister); silent protector, proud warrior and boisterous bruiser keep their names (stock names, like the designer's kept "wild barbarian" and "tough survivor").
+
+## The Persona build and its sample round (2026-11-14, D-0619)
+
+**Built** (branch `code/persona-archetype`): `scripts/export.py` writes the engine's `v5/src/engine/data/archetypes.json` (134 archetypes: name, meaning, gender, gendered words, clashes; the 24 pools). `v5/src/engine/roster/archetypes.ts` deals six by hash of `${seed}:${id}` (6 / 3+3 / 2+2+2 over the personality traits; clashes, duplicates and the other gender's words skipped; "team mom" / "team dad"), no rng draw; a rolled unit's Persona is the first dealt archetype's name and `m.archetypes` holds it (the AI-off fallback; the golden did not move). The recruit call lists the six, each with the trait that dealt it and its meaning, asks `archetypes` (one or two of them, just before `persona` in the schema) and a Persona of two to five words, a word added only for a personality trait the archetypes leave out; the D-0548 openers are gone. The check: one or two distinct dealt names; the Persona one line of 4 to 60 characters, a closing full stop dropped. A test deals every legal hand of one, two and three traits (2,048) for each gender on three seeds: always six distinct, from the hand's pools, evenly spread, none clashing, no wrong-gender word.
+
+**Run:** `ROUND=2 v5/node_modules/.bin/tsx experiments/E-0215-…/persona-lab.mts` (`--dry` writes only the cold-read prompts, `samples/persona-prompts.txt`: a one-, a two- and a three-trait recruit and a captive). 30 hard-coded recruits (p01-p30: 8 of one personality trait, 12 of two, 10 of three; 15 women, 15 men; all 24 traits; rolled mood and body traits kept) from seed 2152, Sonnet stand-in, single-shot, cached in `raw/persona-r<N>-sonnet-*.json`. Every input and every field the call wrote is kept: `samples/persona-round1.json`/`.md`, `samples/persona-round2.json`/`.md`. Counts: `scripts/persona_counts.py <N>`, checked by eye.
+
+**Round 1** (the first prompt). No field rejected in any of the 30 replies; no sample copied word for word. 27 of 30 Personas are two to five words (p03 "Kuudere" is one; p22 and p29, "... with a kind heart", are six). 29 use every archetype they claim by its word (p01 took cool guy and wrote "Unflappable"). 15 carry a tail: 11 name a personality trait the archetypes do not show (every three-trait unit, and p20 "Gregarious braggart"): right by the rule; but 3 of the 8 one-trait units added a word from another trait (p02 "Tough opportunist", a body trait; p06 "Pessimistic lecher" and p07 "Optimistic chuunibyou", moods) and p01's "Unflappable" is a corollary. Two tails were tacked on after a comma ("Hinedere sadist, greedy", "Innocent dandere, Quiet"). **The prompt fault, fixed once:** a one-trait unit's six all show its one trait, so its line now has no tail sentence (it read "if one of their personality traits (Lustful) is not the trait of what you took" as a call to add something), and the tail's place is said: one plain word in front, or a "with a ..." phrase at the end.
+
+**Round 2** (the fixed prompt, shipped). No field rejected; no sample copied. 27 of 30 are two to five words (p02 "Opportunist" is one; p22 "Shundere workaholic with a kind heart" and p24 "Dandere kuudere with an honest streak" are six). 28 use every archetype they claim by its word (p04 wrote loose cannon as "Explosive bully", p06 onee-san as "big sister", its alias). Tails: the 10 three-trait units each add their third trait, every one a trait the archetypes leave out ("Greedy hinedere kamidere", "Chaste honor-bound crusader", "Lazy delinquent femme fatale"); 11 of the 12 two-trait units take one archetype from each trait and stand alone ("Gyaru blood knight", "Vengeful crusader", "Sadistic heartless sellsword"), p15 added "Cold" (a corollary of heartless sellsword); one-trait units mostly mix their two ("Deadpan kuudere", "Shrinking violet dandere", "Laid-back freeloader"), but the mood still leaks into two as a synonym (p06 "Gloomy lecher big sister", Pessimist; p07 "Sunny chuunibyou", Optimist). No comma tails. The model mixes two archetypes in 28 of 30 (round 1: 24).
+
+| id | traits | gender | took | Persona (round 2) |
+|---|---|---|---|---|
+| p01 | Brave | man | tough survivor (Brave) + cool guy (Brave) | Cool tough survivor |
+| p02 | Craven | woman | opportunist (Craven) | Opportunist |
+| p03 | Calm | man | kuudere (Calm) + deadpan snarker (Calm) | Deadpan kuudere |
+| p04 | Wrathful | woman | loose cannon (Wrathful) + bully (Wrathful) | Explosive bully |
+| p05 | Humble | man | dandere (Humble) + shrinking violet (Humble) | Shrinking violet dandere |
+| p06 | Lustful | woman | lecher (Lustful) + onee-san (Lustful) | Gloomy lecher big sister |
+| p07 | Zealous | man | chuunibyou (Zealous) | Sunny chuunibyou |
+| p08 | Lazy | woman | laid-back (Lazy) + freeloader (Lazy) | Laid-back freeloader |
+| p09 | Proud, Kind | woman | chuunibyou (Proud) + gentle giant (Kind) | Chuunibyou gentle giant |
+| p10 | Patient, Cruel | man | sadist (Patient) + heartless sellsword (Cruel) | Sadistic heartless sellsword |
+| p11 | Reckless, Gregarious | woman | blood knight (Reckless) + gyaru (Gregarious) | Gyaru blood knight |
+| p12 | Quiet, Honest | man | the stoic (Quiet) + the reliable one (Honest) | Reliable stoic |
+| p13 | Stubborn, Greedy | woman | miser (Stubborn) + rogue (Greedy) | Miser rogue |
+| p14 | Fickle, Lustful | man | casanova (Fickle) + lecher (Lustful) | Casanova lecher |
+| p15 | Cynical, Diligent | woman | heartless sellsword (Cynical) + disciplinarian (Diligent) | Cold disciplinarian sellsword |
+| p16 | Chaste, Temperate | man | saint (Chaste) + zen master (Temperate) | Saint zen master |
+| p17 | Deceitful, Brave | woman | femme fatale (Deceitful) + blood knight (Brave) | Femme fatale blood knight |
+| p18 | Kind, Lazy | man | deredere (Kind) + glutton (Lazy) | Deredere glutton |
+| p19 | Wrathful, Zealous | woman | crusader (Zealous) + vengeful (Wrathful) | Vengeful crusader |
+| p20 | Gregarious, Deceitful | man | braggart (Deceitful) + tease (Gregarious) | Braggart tease |
+| p21 | Proud, Cruel, Greedy | man | kamidere (Cruel) + hinedere (Proud) | Greedy hinedere kamidere |
+| p22 | Humble, Kind, Diligent | woman | shundere (Humble) + workaholic (Diligent) | Shundere workaholic with a kind heart |
+| p23 | Brave, Reckless, Lustful | man | tough survivor (Brave) + bad boy (Lustful) | Reckless tough survivor bad boy |
+| p24 | Craven, Quiet, Honest | woman | dandere (Craven) + kuudere (Quiet) | Dandere kuudere with an honest streak |
+| p25 | Calm, Patient, Cynical | man | kuudere (Calm) + cynic (Cynical) | Patient kuudere cynic |
+| p26 | Stubborn, Zealous, Chaste | woman | honor-bound (Stubborn) + crusader (Zealous) | Chaste honor-bound crusader |
+| p27 | Fickle, Gregarious, Temperate | man | smooth talker (Gregarious) + gentleman (Temperate) | Fickle gentleman smooth talker |
+| p28 | Wrathful, Deceitful, Lazy | woman | delinquent (Wrathful) + femme fatale (Deceitful) | Lazy delinquent femme fatale |
+| p29 | Kind, Cynical, Fickle | man | saint (Kind) + cynic (Cynical) | Fickle saint cynic |
+| p30 | Proud, Quiet, Diligent | woman | kuudere (Quiet) + workaholic (Diligent) | Proud kuudere workaholic |
+
+**Verdict: left for the designer.** The shape holds on the stand-in: short, archetype words, the two-trait units stand alone, the three-trait units add exactly the trait left out. Open for the designer's read: whether a mood word ("Gloomy", "Sunny") may tint a one-trait unit's Persona (D-0619 leaves the mood out of the deal; the prompt names only personality traits, yet the model reads the Traits line), and whether six-word "with a ... heart" tails are fine. Round 2's full cards (names, greetings, card lines, bios) for the next job, the ideal greetings for these same mercs: `samples/persona-round2.md`.

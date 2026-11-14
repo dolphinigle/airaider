@@ -42,7 +42,7 @@ const dealt = (r: RecruitReq, k: string, xs: [string, string][]): [string, strin
 const personalityOf = (r: RecruitReq): string[] => [...new Set(r.archetypes.map(a => a.trait))];
 
 export function recruitPrompt(r: RecruitReq): AiPrompt {
-  const props: Record<string, Schema> = {}, who = `${r.race} ${r.gender}`, pers = list(personalityOf(r));
+  const props: Record<string, Schema> = {}, who = `${r.race} ${r.gender}`, pers = list(personalityOf(r)), multi = personalityOf(r).length > 1;
   const [cardT, card] = dealt(r, 'card', CARD_SAMPLES), [greetT, greet] = dealt(r, 'greet', GREET_SAMPLES);
   const lines = [
     `A character's card: ${an(who)}, once ${an(r.background.toLowerCase())}.${r.found ? ` How they were met: ${r.found}.` : ''}`,
@@ -67,7 +67,10 @@ export function recruitPrompt(r: RecruitReq): AiPrompt {
     'Archetypes that fit them, each with the trait it shows:',
     ...r.archetypes.map(x => `- ${x.name} (${x.trait}): ${x.what}`),
     'archetypes: the one that fits them best, or two to mix.',
-    `persona: the archetype you took, or the two mixed, in two to five words. If one of their personality traits (${pers}) is not the trait of what you took, add it as one plain word or a short "with a ..." phrase.`,
+    // E-0215 round 1: a one-trait unit's archetypes all show its trait, so its line has no tail (told one, it added a mood or body word)
+    multi
+      ? `persona: the archetype you took, or the two mixed, in two to five words. If one of their personality traits (${pers}) is not the trait of what you took, add it as one plain word in front, or as a short "with a ..." phrase at the end.`
+      : 'persona: the archetype you took, or the two mixed, in one to five words.',
     'speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".',
     // D-0610: the greeting introduces them, gacha-style: the name, then what they are good at (a skill they picked or were given).
     // D-0613: a captive has no greeting and no line to the leader: two plain remarks (the voice sample), as before D-0598
