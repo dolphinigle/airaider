@@ -9,12 +9,14 @@
 // Everything is read from s.report (the engine wrote it when the week resolved), the week's history lines and engine reads.
 
 import { useState, type ReactNode } from 'react';
-import type { GameState, Merc, WorkLine } from '../../engine/types';
+import type { GameState, Merc, RungPaid, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, RESOURCE_GLYPH, hungerStatus, isHalt, levelNote, levelSummary, prestigeBar, reportTalk } from '../../engine/index';
-import { SKILL_ICON, buildingImg, byId, goodIcon, mercImg, r1, unitById, type Mood } from '../look';
+import { NEED_OF, P, RESOURCE_GLYPH, RUNG_GLYPH, hungerStatus, isHalt, levelGain, levelNote, levelSummary, prestigeBar, reportTalk, type PrestigeBar } from '../../engine/index';
+import { KIND_ICON, SKILL_ICON, buildingImg, byId, goodIcon, mercImg, r1, unitById, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
-import { ChoiceBtn, Face } from '../ui';
+import { TypeIcon } from '../TypeIcon';
+import { RewardPopup } from '../RewardPopup';
+import { ChoiceBtn, Face, Silhouette } from '../ui';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, signed, num, tip, type Tone } from '../kit';
 import { Rest } from './parts';
 import type { ScreenProps } from './props';
@@ -227,6 +229,73 @@ function newsIcon(l: string): string | null {
   return null;
 }
 
+// ------------------------------------------------------------ D-0593: the week's reward popups
+
+/** Which week's popups were shown, and how many of them (a re-render or a reload does not replay them): a module copy and a
+ *  per-browser one (view state only, never the game's). */
+const POP_KEY = 'airaider.v5.popSeen';
+interface PopSeen { seed: number; week: number; done: number }
+let popSeen: PopSeen | null = null;
+function readSeen(): PopSeen | null {
+  if (popSeen) return popSeen;
+  try { const v = JSON.parse(localStorage.getItem(POP_KEY) ?? 'null') as PopSeen | null; if (v && typeof v.seed === 'number' && typeof v.week === 'number') popSeen = v; } catch { /* storage off */ }
+  return popSeen;
+}
+function saveSeen(v: PopSeen): void {
+  popSeen = v;
+  try { localStorage.setItem(POP_KEY, JSON.stringify(v)); } catch { /* storage off: the module copy holds it for the session */ }
+}
+
+/** A rung's reward as its picture: the good's or the relic Type's image, a ticket's kind icon, the gold coin. */
+function RungArt({ r }: { r: RungPaid }) {
+  if (r.kind === 'goods' && r.good) return <GoodIcon good={r.good} />;
+  if (r.kind === 'relic') return <TypeIcon type={r.type} />;
+  return <span aria-hidden="true">{KIND_ICON[r.kind] ?? RUNG_GLYPH[r.kind] ?? '🎁'}</span>;
+}
+
+/** One unit's level-up card: the celebrate pose, the name, 'Lv 4 → 5' and what the level gave (levelGain: HP, Power, wage). */
+function LevelCard({ s, m, from, to }: { s: GameState; m: Merc; from: number; to: number }) {
+  const g = levelGain(s, m, from), src = mercImg(m, 'celebrate');
+  const rows: [string, string, [number, number]][] = [['❤', 'HP', g.hp], ...(m.thrall ? [] : [['⚔', 'Power', g.power], ['🪙', 'Wage', g.wage]] as [string, string, [number, number]][])];
+  return (
+    <figure className="rwp-unit" data-testid="levelup-unit" data-unit={m.id} style={{ margin: 0 }}>
+      <span className="rwp-ufig"><span className="rwp-rays" aria-hidden="true" />{src ? <img src={src} alt={`${m.name} celebrating`} /> : <Silhouette name={m.name} tone={m.thrall ? 'cap' : 'merc'} pose="celebrate" />}</span>
+      <b className="rwp-uname">{m.name}</b>
+      <span className="rwp-ulv"><span className="from">Lv {from}</span>→<span className="to">Lv {to}</span></span>
+      <span className="rwp-ugain">{rows.filter(([, , [a, b]]) => a !== b).map(([ic, label, [a, b]]) => (
+        <span key={label} {...tip([label, `${num(a)} → ${num(b)}`])}><span><span aria-hidden="true">{ic}</span> {label}</span><span>{num(a)} → <b>{num(b)}</b></span></span>
+      ))}</span>
+    </figure>
+  );
+}
+
+/**
+ * D-0593: as the report opens, one popup a Prestige rung paid this week (report.rungs; a big prize louder), then one popup for all
+ * the week's level-ups (report.xp's `leveled`). Each shows once a save's week.
+ */
+function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
+  const r = s.report!, rungs = r.rungs ?? [];
+  const ups = [...s.roster.mercs, ...s.roster.thralls].flatMap(m => { const lv = r.xp?.[m.id]?.leveled; return lv ? [{ m, ...lv }] : []; });
+  const n = rungs.length + (ups.length ? 1 : 0);
+  const [i, setI] = useState(() => { const v = readSeen(); return v && v.seed === s.seed && v.week === r.week ? v.done : 0; });
+  if (i >= n) return null;
+  const close = () => { saveSeen({ seed: s.seed, week: r.week, done: i + 1 }); setI(i + 1); };
+  if (i < rungs.length) {
+    const g = rungs[i]!, after = rungs[i + 1] ?? (pb.open ? pb.next : null);
+    return (
+      <RewardPopup key={i} open onClose={close} testid="rung-popup" loud={g.prize} sound="success" button={g.prize ? 'Wonderful!' : 'Nice!'}
+        title={<>{P_ICON} Prestige {num(g.at)} reached</>} art={<RungArt r={g} />} headline={g.reward}
+        lines={[g.prize ? '🎁 A big prize' : null, g.detail ?? null, after ? <span className="rwp-line next" data-testid="rung-next">next: {P_ICON} {num(after.at)}: {after.reward}</span> : null]} />
+    );
+  }
+  return (
+    <RewardPopup key={i} open onClose={close} testid="levelup-popup" wide={ups.length > 1} sound="levelUp" button="Nice!" title="⤒ Level up!"
+      lines={[ups.length > 1 ? `${ups.length} units grew stronger this week` : `${ups[0]!.m.name} grew stronger this week`]}>
+      <div className="rwp-units">{ups.map(u => <LevelCard key={u.m.id} s={s} m={u.m} from={u.from} to={u.to} />)}</div>
+    </RewardPopup>
+  );
+}
+
 export function Report({ s, cs, send }: ScreenProps) {
   const r = s.report, next = byId(cs, 'next');
   const [moraleOpen, setMoraleOpen] = useState(false);
@@ -311,6 +380,7 @@ export function Report({ s, cs, send }: ScreenProps) {
       {news.length > 0 && <div className="wr-news" data-testid="report-news">{news.map((x, i) => <div key={i} className="wr-new"><span aria-hidden="true">{x.icon}</span> {x.l.replace(/ \(D-\d+\)/g, '')}</div>)}</div>}
       {notes.length > 0 && <details className="rw-log"><summary {...tip(['This week\'s notes', `${notes.length} lines`])}>📜 {notes.length}</summary><div className="log">{notes.map((l, i) => <div key={i}>{l}</div>)}</div></details>}
       <Drawer open={moraleOpen} onClose={() => setMoraleOpen(false)} title="Morale" icon="🙂" testid="morale-list"><MoraleList s={s} /></Drawer>
+      <WeekPopups key={`${s.seed}:${r.week}`} s={s} pb={pb} />
       <Rest cs={cs} send={send} handled={['continue']} />
       {cta}
     </section>
