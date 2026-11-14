@@ -1,0 +1,596 @@
+[
+ {
+  "id": "catkin-man/unorthodox-ranged",
+  "path": "poses.work",
+  "new": {
+   "trade": "Alchemy",
+   "pose": "sitting on his heels, the blowpipe leaning upright against his shoulder, grinding purple jungle leaves into a salve in one small stone mortar on his knee with a pestle, a cold smirk",
+   "a": "the pestle pressed down into the mortar",
+   "b": "the pestle ground round, a purple smear on its tip"
+  },
+  "why": "work redo (audit: prepares his own blowpipe ammo, nothing the lab makes): grinding a salve with pestle and mortar"
+ },
+ {
+  "id": "catkin-woman/firearm",
+  "path": "poses.work",
+  "new": {
+   "trade": "Alchemy",
+   "pose": "standing with her feet planted wide, the brass hand cannon leaning upright against her leg, cranking the screw of one small oil press at waist height, golden oil dribbling from its spout",
+   "a": "the screw handle cranked round with a grunt",
+   "b": "golden oil dribbling from the spout, a loud laugh"
+  },
+  "why": "work redo (audit: ammo for her own hand cannon): pressing oil in a small oil press"
+ },
+ {
+  "id": "dragonkin-man/unorthodox-ranged",
+  "path": "poses.work",
+  "new": {
+   "trade": "Alchemy",
+   "pose": "kneeling on one knee, the launcher slung across his back by its strap, swirling one round flask of fizzing red potion over a small brass burner at his knee, grinning",
+   "a": "the flask swirled over the blue flame",
+   "b": "the flask held up at chest height, red sparks fizzing inside, a delighted laugh"
+  },
+  "why": "work redo (audit: loads his own weapon): heating a potion flask over a burner"
+ },
+ {
+  "id": "catkin-man/bow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with one hip out, the longbow upright in one paw at his side, plucking its string like a harp in a bouncy tune and whistling along, a lopsided grin",
+   "a": "a claw plucking the bowstring, lips pursed in a whistle",
+   "b": "the head bobbed to the beat, a wink"
+  },
+  "why": "work redo (audit: not a performance; his own kit): plays a whistled tune on his bowstring for the room"
+ },
+ {
+  "id": "catkin-woman/throwing",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "rising on the toes of one boot in a dancer's spin, three throwing knives fanned in one hand at shoulder height, the other knives in the bandolier across her chest, a vain smile",
+   "a": "mid-spin on her toes, the knives fanned out wide",
+   "b": "landing in a dancer's pose, the knives flashed at her hip, a vain smile"
+  },
+  "why": "work redo (audit: weapon practice gear, not entertaining): dances a knife dance for the room"
+ },
+ {
+  "id": "human-man/single-weapon",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with his feet apart and his weight on one hip, twirling the rapier in a flashy figure-eight at his side for the crowd, the free hand flourished, a flirty smile",
+   "a": "the rapier spun low at his hip in a silver blur",
+   "b": "caught by the hilt and swept up into a salute at his chin, a wink"
+  },
+  "why": "work redo (audit: vanity hobby): a flashy rapier-twirling show"
+ },
+ {
+  "id": "human-man/unorthodox-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with his feet apart, one tattooed forearm held out at chest height, making one ink serpent peel off his skin and dance in loops for the crowd, a cocky grin",
+   "a": "the ink serpent coiling up off his wrist",
+   "b": "the serpent looped round and bowing its head, a wink"
+  },
+  "why": "work redo (audit: done for himself, not a performance): an ink-serpent trick for the crowd"
+ },
+ {
+  "id": "human-woman/throwing",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with her weight on one hip and her feet apart, juggling three throwing axes in an arc at chest height, the axe bandolier at her hips, calling the next catch with a grin",
+   "a": "one axe flipped up to head height, mouth open calling it",
+   "b": "the axe caught by its haft, a proud grin"
+  },
+  "why": "work redo (audit: decorates her own weapon): juggles axes for the room"
+ },
+ {
+  "id": "orc-man/artistry",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with his ankles crossed and his hip cocked, strumming the carved lute against his chest and singing a ballad about himself, head tipped back, eyes closed",
+   "a": "the strum swept down, mouth wide on a high note",
+   "b": "a flick of the hair between verses, a vain smirk"
+  },
+  "why": "work redo (audit: posing, no performance): plays the lute and sings"
+ },
+ {
+  "id": "wolfkin-man/throwing",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with his feet apart, the other throwing axes on his belt, balancing one throwing axe upright by its haft on a fingertip at chest height, his free paw flourished out, a smug grin",
+   "a": "the axe wobbling on his fingertip, eyes on it",
+   "b": "flicked up and caught by the haft, a smug bow of the head"
+  },
+  "why": "work redo (audit: posing, no performance): an axe-balancing trick"
+ },
+ {
+  "id": "catkin-man/weapon-and-shield",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee with his other boot pinning a plank, sawing its end with a handsaw, the kite shield slung on his back, the broadsword sheathed at his hip, unblinking",
+   "a": "the saw pushed through the plank",
+   "b": "the saw drawn back, a puff of sawdust"
+  },
+  "why": "work redo (audit: repairs his own kit): saws a plank"
+ },
+ {
+  "id": "dragonkin-man/firearm",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee beside one small three-legged stool, knocking its leg home with a wooden mallet, both pistols in his bandolier, the hand cannon on his back",
+   "a": "the mallet raised to shoulder height",
+   "b": "the mallet struck, the leg driven home, an eager grin"
+  },
+  "why": "work redo (audit: his own ammo, and closer to smithing): hammers a stool joint"
+ },
+ {
+  "id": "dragonkin-woman/bow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her feet apart, the gilded recurve bow slung on her back, carving one wooden spoon at chest height with a small knife, chatting away, tail swaying",
+   "a": "the knife drawn along the spoon's bowl",
+   "b": "a curl of wood flicked off, the spoon held up, a wink"
+  },
+  "why": "work redo (audit: decorates her own weapon): carves a wooden spoon"
+ },
+ {
+  "id": "elf-man/bow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee, the longbow slung on his back, pushing a wooden hand plane along one short plank laid across his other knee, a quiet, steady look",
+   "a": "the plane at the near end of the plank",
+   "b": "pushed to the far end, one long curl of shaving"
+  },
+  "why": "work redo (audit: weapon upkeep): planes a plank"
+ },
+ {
+  "id": "elf-woman/throwing",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "sitting on her heels, the chakrams on her belt, rubbing oil into one carved wooden bowl in her lap with a cloth until it gleams, chattering",
+   "a": "the cloth swirled round inside the bowl",
+   "b": "the bowl held up to the light, gleaming, a delighted squeal"
+  },
+  "why": "work redo (audit: decorates her own weapon): oils a finished wooden bowl"
+ },
+ {
+  "id": "human-man/crossbow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with his feet planted apart, the arbalest standing upright beside him, splicing two ends of one thick rope with a wooden fid at chest height, a level stare",
+   "a": "the fid pushed between the strands",
+   "b": "the strand tucked and pulled tight, a curt nod"
+  },
+  "why": "work redo (audit: weapon upkeep): splices rope"
+ },
+ {
+  "id": "orc-woman/single-weapon",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing side-on with her feet apart, one stool leg held upright in her free hand, shaving it to shape with quick precise strokes of the scimitar's edge, deadpan",
+   "a": "the scimitar edge at the top of the leg",
+   "b": "one stroke down, a curl of wood falling, one eyebrow raised"
+  },
+  "why": "work redo (audit: her own kit, and leatherwork): shaves a stool leg with her scimitar"
+ },
+ {
+  "id": "wolfkin-man/unorthodox-spirit",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "sitting cross-legged, the mask staff leaning upright against his shoulder, scooping out one wooden bowl in his lap with a curved gouge, humming, an easy crooked grin",
+   "a": "the gouge pushed into the bowl",
+   "b": "a curl of wood lifted out, a wink"
+  },
+  "why": "work redo (audit: his own kit): gouges out a wooden bowl"
+ },
+ {
+  "id": "wolfkin-woman/crossbow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her feet apart, the arbalest leaning upright against her shoulder, braiding three hemp strands into one rope at chest height, the finished length coiled at her boots, grumbling",
+   "a": "one strand crossed over the others",
+   "b": "the braid yanked tight, a gruff scowl"
+  },
+  "why": "work redo (audit: weapon upkeep): braids rope"
+ },
+ {
+  "id": "orc-woman/crafting",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "squatting deep on her heels, boring a hole into one small wooden board at her feet with the wooden brace drill, cranking fast, an excited grin",
+   "a": "the drill cranked round, wood curls spiralling up",
+   "b": "the bit punched through, eyes wide with delight"
+  },
+  "why": "work redo (audit: a gag that wrecks things, makes nothing): drills a wooden board"
+ },
+ {
+  "id": "dragonkin-woman/unorthodox-ranged",
+  "path": "poses.work",
+  "new": {
+   "trade": "Alchemy",
+   "pose": "standing with her feet apart, the bamboo tube slung on her back, pouring glowing orange potion from one small copper pot into a glass vial held at chest height, bubbly",
+   "a": "the pot tipped, a thin orange stream into the vial",
+   "b": "the full vial corked and shaken, sparkles swirling inside, a delighted grin"
+  },
+  "why": "work redo (audit: fireworks or munitions, not lab output): bottling a potion into a vial"
+ },
+ {
+  "id": "wolfkin-man/firearm",
+  "path": "poses.work",
+  "new": {
+   "trade": "Alchemy",
+   "pose": "kneeling on one knee, the musket leaning upright against his shoulder, the grenadoes on his bandolier, stirring a small iron pot of bubbling soap at his knee with a wooden paddle, pipe in his fangs",
+   "a": "the paddle pushed round the pot",
+   "b": "the paddle lifted dripping soap, a puff from his pipe, a grin"
+  },
+  "why": "work redo (audit: munitions, not lab output): boiling soap in a small pot"
+ },
+ {
+  "id": "human-man/alchemy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Alchemy",
+   "pose": "standing with his feet apart, the smoking brass flask held up at chest height, dripping its brew drop by drop into one glowing green flask in his other hand, peering close, gleeful",
+   "a": "one purple drop falling into the green flask",
+   "b": "the green flask swirled, a puff of purple smoke, a gleeful grin"
+  },
+  "why": "work redo (audit: testing as a gag): mixing a potion drop by drop"
+ },
+ {
+  "id": "elf-man/throwing",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with his feet apart, the star belt at his hip, doing a sleight-of-hand trick for the room: one throwing star shown flat on his open palm, then plucked from behind his ear",
+   "a": "the throwing star shown on his open palm",
+   "b": "the palm empty, the star plucked from behind his ear, a cocky grin"
+  },
+  "why": "work redo (audit: a show trick, but practice for himself): a sleight-of-hand trick with a throwing star"
+ },
+ {
+  "id": "wolfkin-woman/bow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing side-on with her boots together, the shortbow slung on her back, playing one wooden flute held level at her lips, eyes half closed, deadpan",
+   "a": "fingers lifted on the flute, deadpan",
+   "b": "a long low note, her tail swaying, a tiny blush"
+  },
+  "why": "work redo (audit: visual art, not entertaining anyone): plays the flute"
+ },
+ {
+  "id": "dragonkin-woman/frost-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with her heels together, chin raised, the frost-crystal orb spinning on her upturned palm, swirling out glittering snowflakes that form a tiny waltzing pair at chest height for the crowd",
+   "a": "the orb spinning on her palm, snowflakes swirling up",
+   "b": "the snowflakes waltzing in a ring before her, an aloof smile"
+  },
+  "why": "work redo (audit: visual art, not entertaining anyone): a snowflake conjuring show"
+ },
+ {
+  "id": "dragonkin-woman/draconic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with her feet together, the dragon-headed bell staff held upright at her side, shaking it so its bells ring in time as she sings a hymn, eyes closed",
+   "a": "the staff lifted a hand's width, its bells chiming",
+   "b": "the staff tapped down by her sandal, a long held note, a serene smile"
+  },
+  "why": "work redo (audit: visual art, not entertaining anyone): sings a hymn to her ringing bell staff"
+ },
+ {
+  "id": "dragonkin-woman/artistry",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "strutting on her bare toes, the palette on her thumb, the long brush held under her nose like a moustache, mimicking a pompous rival for laughs, chest puffed out",
+   "a": "puffed up mid-strut, the brush moustache twitching",
+   "b": "the brush dropped from her nose, a spiteful cackle"
+  },
+  "why": "work redo (audit: visual art, not entertaining anyone): a comic impression of a pompous rival"
+ },
+ {
+  "id": "elf-man/single-weapon",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "a slow soft-shoe dance on the toes of his polished boots, the rapier held point-down in one hand like a cane, the free hand tucked behind his back, humming",
+   "a": "one boot heel tapped out, the rapier point tapped beside it",
+   "b": "a slow turn round the rapier, a relaxed half-smile"
+  },
+  "why": "work redo (audit: visual art, not entertaining anyone): a soft-shoe cane dance with his rapier"
+ },
+ {
+  "id": "elf-woman/unorthodox-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "a slow ribbon dance on her wooden sandals, sweeping the long brush through the air so one ribbon of glowing ink loops round her body, a serene look",
+   "a": "stepping onto one sandal, the brush swept low, the ink ribbon curling round her waist",
+   "b": "turned on her toes, the brush at her shoulder, the ribbon spiralling up to her head"
+  },
+  "why": "work redo (audit: visual art, not entertaining anyone): a ribbon dance with a glowing ink ribbon"
+ },
+ {
+  "id": "orc-man/firearm",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with his bare feet apart, the blunderbuss leaning upright against his leg, stamping out a sea shanty and pounding one fist on his chest in time, singing loud",
+   "a": "one bare foot stamped, mouth wide on the chorus",
+   "b": "the other foot stamped, a roguish wink"
+  },
+  "why": "work redo (audit: visual art, not entertaining anyone): sings a stamping sea shanty"
+ },
+ {
+  "id": "orc-woman/artistry",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with her sandals apart, clinking the mallet on the chisel in a steady beat at chest height and belting out a gruff work song, one sandal stamping",
+   "a": "the mallet clinked on the chisel, mouth open on a verse",
+   "b": "a sandal stamped on the low note, a gruff scowl"
+  },
+  "why": "work redo (audit: visual art, not entertaining anyone): sings a work song, beating time with mallet on chisel"
+ },
+ {
+  "id": "wolfkin-man/unorthodox-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "bouncing on the balls of his feet, the big war drum at his hip, beating it with both paws in a booming rhythm, faint rings of force rolling out, a huge grin",
+   "a": "both paws lifted to chest height",
+   "b": "both paws slammed on the drumskin, a booming ring"
+  },
+  "why": "work redo (audit: decorating, not playing): drums for the room"
+ },
+ {
+  "id": "catkin-woman/artistry",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "slouched back on one heel, the other boot tapping, the fiddle tucked under her chin, sawing the bow across it in a fast jig, tail swishing, a cheeky grin",
+   "a": "the bow drawn up across the strings",
+   "b": "the bow swept down, the boot tapped, a wink"
+  },
+  "why": "work redo (audit: prep, no music): plays a fiddle jig"
+ },
+ {
+  "id": "elf-man/artistry",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "kneeling on one knee, the gilded lute held at his chest, strumming it and crooning a love ballad to the room, eyes half-lidded, a lazy charming smile",
+   "a": "the strum swept down, crooning",
+   "b": "a soft pluck, eyes half-lidded, a shameless smile"
+  },
+  "why": "work redo (audit: prep, not a performance): serenades on the lute"
+ },
+ {
+  "id": "catkin-woman/unorthodox-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "swaying from foot to foot, the silver music box open on her left palm at chest height, winding its key so glowing notes spin out round her in a ring for the room",
+   "a": "two fingers winding the key, a knowing smile",
+   "b": "the glowing notes spinning round her in a ring, eyes half closed"
+  },
+  "why": "work redo (audit: prep, not a performance): a glowing music-box light show"
+ },
+ {
+  "id": "elf-woman/fire-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Cooking",
+   "pose": "standing with her weight on one hip, toasting one round loaf on a long fork over the flame from the wand in her other hand, chin tilted up grandly",
+   "a": "the loaf turned over the wand's flame",
+   "b": "the loaf held up golden and steaming, a grandiose smile"
+  },
+  "why": "work redo (audit: no food in it): toasts bread over her wand's flame"
+ },
+ {
+  "id": "catkin-woman/two-handed-heavy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her feet planted wide, the war hammer gripped short by the haft at waist height, tapping an iron hoop down onto one small wooden keg at her feet, grinning",
+   "a": "the pink hammer head lifted to her knee",
+   "b": "tapped down on the hoop, a ringing clank, a flashy grin"
+  },
+  "why": "work redo (audit: armour work (Smithing)): hoops a small keg with her war hammer"
+ },
+ {
+  "id": "dragonkin-woman/crossbow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her feet apart, the ornate crossbow slung on her back, sanding one wooden cutting board held against her hip with a block of sandstone, lips pursed",
+   "a": "the sandstone pushed across the board",
+   "b": "a fingertip run along the edge, checking it, a small satisfied smile"
+  },
+  "why": "work redo (audit: her own ammo): sands a cutting board"
+ },
+ {
+  "id": "dragonkin-woman/unorthodox-spirit",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her feet apart, the paper talismans tucked in her red cord belt, whittling one wooden peg with a small knife at chest height, brows knit in focus",
+   "a": "the knife shaving down the peg",
+   "b": "the peg turned and checked, a flustered little smile"
+  },
+  "why": "work redo (audit: spellwork, not carpentry): whittles a wooden peg"
+ },
+ {
+  "id": "dragonkin-woman/crafting",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her boots apart, the hand drill in her apron pocket, a froe set into one short log at her feet, striking it with the brass mallet to rive off a plank, scowling",
+   "a": "the brass mallet raised to her chest over the froe",
+   "b": "struck, one plank splitting off the log, a grudging grunt"
+  },
+  "why": "work redo (audit: tool upkeep, makes nothing): rives a plank with froe and mallet"
+ },
+ {
+  "id": "elf-man/crossbow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee, the crossbow slung on his back, nailing the lid onto one small wooden crate with a claw hammer, a spare nail between his lips, a bored squint",
+   "a": "the hammer lifted to chin height",
+   "b": "tapped down, the nail driven flush"
+  },
+  "why": "work redo (audit: woodwork, but his own ammo): nails a crate shut"
+ },
+ {
+  "id": "human-woman/crossbow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "sitting on the ground with her legs folded under her, the crossbow standing upright beside her, carving one small wooden bird with a knife, a faint blush",
+   "a": "the knife shaving a wing",
+   "b": "the bird held up and blown clean, a shy smile"
+  },
+  "why": "work redo (audit: her own ammo): carves a wooden toy bird"
+ },
+ {
+  "id": "orc-man/bow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing side-on with his feet apart, the longbow slung on his back, one short wooden handle braced against his hip, shaving it smooth with a spokeshave, a broody squint",
+   "a": "the spokeshave at the top of the handle",
+   "b": "drawn down, a thin curl falling, a sardonic snort"
+  },
+  "why": "work redo (audit: his own ammo): shapes a tool handle with a spokeshave"
+ },
+ {
+  "id": "orc-man/unorthodox-melee",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with his bare feet apart, the oar leaning upright against his shoulder, hollowing out one wooden cup held at his chest with a hooked knife, a dry scowl",
+   "a": "the hooked knife dug into the cup",
+   "b": "twisted out, a curl of wood dropping"
+  },
+  "why": "work redo (audit: woodwork, but on his own weapon): hollows a wooden cup"
+ },
+ {
+  "id": "orc-man/crafting",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee, one short wooden beam across his other knee, cutting a joint into it with the mallet and chisel, a gentle smile",
+   "a": "the mallet raised to shoulder height",
+   "b": "struck on the chisel, a chip of wood flying, a warm smile"
+  },
+  "why": "work redo (audit: cobbling (boots are Tailoring)): cuts a joint with mallet and chisel"
+ },
+ {
+  "id": "dragonkin-man/elemental-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Mining",
+   "pose": "kneeling on one knee, smashing open one rock at his knee with the stone orb gripped in his fist, the other three orbs circling him, a possessive glare",
+   "a": "the stone orb raised to chest height",
+   "b": "struck down, the rock cracked open on a glittering gem, a greedy grin"
+  },
+  "why": "work redo (audit: smelting (Smithing)): cracks rock for gems"
+ },
+ {
+  "id": "catkin-woman/weapon-and-shield",
+  "path": "poses.work",
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with her feet apart, the tower shield propped upright beside her, hammering a glowing iron horseshoe on one small anvil with the flanged mace, scowling, ears flat",
+   "a": "the mace raised to shoulder height",
+   "b": "the mace struck down, a burst of sparks"
+  },
+  "why": "work redo (audit: upkeep of her own weapon (fine if read as Quartermaster)): forges a horseshoe on an anvil"
+ },
+ {
+  "id": "dragonkin-woman/two-handed-graceful",
+  "path": "poses.work",
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with her heels together, the zweihander slung on her back, plunging one glowing new sword blade held in tongs into a small water bucket at her feet, utterly calm",
+   "a": "the glowing blade held above the bucket in the tongs",
+   "b": "plunged in, a hiss of steam rising"
+  },
+  "why": "work redo (audit: upkeep of her own weapon (fine if read as Quartermaster)): quenches a new blade"
+ },
+ {
+  "id": "elf-woman/two-handed-heavy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Smithing",
+   "pose": "kneeling on one knee, the great axe leaning upright against her shoulder, pumping one small hand bellows at her knee to stoke the forge, humming a lullaby, solemn",
+   "a": "the bellows pressed shut, a gust of sparks to her right",
+   "b": "the bellows drawn open, a calm solemn gaze"
+  },
+  "why": "work redo (audit: upkeep of her own weapon (fine if read as Quartermaster)): works the forge bellows"
+ },
+ {
+  "id": "elf-woman/weapon-and-shield",
+  "path": "poses.work",
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with her feet apart, the kite shield slung on her back, the flanged mace at her belt, setting one company spear upright into the armory rack beside her, a stern frown",
+   "a": "the spear lifted upright in both hands",
+   "b": "the spear slotted into the rack, a curt nod"
+  },
+  "why": "work redo (audit: upkeep of her own weapon (fine if read as Quartermaster)): racks the company's spears (Quartermaster)"
+ },
+ {
+  "id": "human-woman/weapon-and-shield",
+  "path": "poses.work",
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with her feet together, the kite shield slung on her back, the broadsword hanging point-down at her belt, closing rings into one small patch of chain mail with pliers, a flat stare",
+   "a": "the pliers pinching one ring shut",
+   "b": "the mail patch shaken out to check it, a flat look"
+  },
+  "why": "work redo (audit: upkeep of her own weapon (fine if read as Quartermaster)): links chain mail for the armory"
+ },
+ {
+  "id": "wolfkin-man/dual-wield",
+  "path": "poses.work",
+  "new": {
+   "trade": "Smithing",
+   "pose": "kneeling on his heels over a whetstone on the ground, sharpening one plain company sword from the armory, the katana and wakizashi sheathed at his sash, cold-eyed",
+   "a": "the blade laid at the far end of the stone",
+   "b": "drawn back along the stone, a bright gleam on the edge"
+  },
+  "why": "work redo (audit: upkeep of his own weapon (fine if read as Quartermaster)): sharpens a company sword (Quartermaster)"
+ },
+ {
+  "id": "wolfkin-woman/firearm",
+  "path": "poses.work",
+  "new": {
+   "trade": "Smithing",
+   "pose": "kneeling on one knee, the musket leaning upright against her shoulder, pouring molten lead from a small ladle into a bullet mould for the company's cartridges, steady",
+   "a": "the ladle tipped, a glowing stream into the mould",
+   "b": "the mould snapped open, one shiny lead ball dropping out"
+  },
+  "why": "work redo (audit: upkeep of her own weapon (fine if read as Quartermaster)): casts musket balls for the company"
+ }
+]

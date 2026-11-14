@@ -1,5 +1,5 @@
 === system
-You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
 A rare material for the company's forge, first seen as a bundle of oily hides.
@@ -7,8 +7,8 @@ It carries fire power, the Rustic look.
 The forge could make it into a tool.
 It suits Mining (digging and rock) work.
 
-name: what the forge shelf calls it, one to three plain words: the stuff it is, with a word for its look or what it carries.
-line: the flavor text under the name, one short sentence on how it looks or feels, plain and a little wry.
+name: one to three words: the stuff it is, with a word for its look or what it carries.
+line: one short sentence on how it looks or feels, a little wry.
 
 === schema
 {

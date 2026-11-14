@@ -384,7 +384,7 @@
   "poses": {
    "splash": "crouched wide on bent legs in a wrestler's stance, both huge arms spread and curved as if to grapple a bear, the great-falchion stuck point-down in the ground beside him, roaring a boast at the viewer with his chin raised",
    "idle": "a wide wrestler's crouch on bent legs, the great-falchion gripped low in his right fist, its tip angled down ahead of his boot, the left arm hanging wide to grab, a boastful grin",
-   "windup": "crouched on wide-planted feet, the great-falchion angled down behind him in both hands with its broad tip near the ground, torso twisted away, ready to sweep up",
+   "windup": "crouched on wide-planted feet, torso coiled, both hands on the hilt at his right hip, the great-falchion hanging straight down beside his right leg, its broad tip just above the ground, ready to sweep up",
    "attack": "a huge rising cleave to the right from a deep lunge, the great-falchion swept up from the ground at full reach in both hands, a wide arc trail ending inside the box, roaring",
    "hurt": "knocked back onto his rear heel, the great-falchion held upright in front of him to block, roaring through gritted tusks, the breastplate straps snapped and the plate torn open off his chest, the fur mantle and a pant leg torn",
    "victory": "standing with his feet wide, the great-falchion planted point-down beside him, both arms curled in a double-biceps flex with the fists by his ears, chest out, roaring with laughter",
@@ -675,9 +675,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "standing with his feet apart, one small strongbox tucked under his arm, prying its lid with the edge of one hand axe, the other axe hooked on his belt",
-    "a": "the axe edge wedged under the lid",
-    "b": "the lid popped open, a cocky smirk"
+    "pose": "standing with one foot forward in a flirty bow, both red-handled hand axes hooked on his belt, one goblet of wine on a small silver tray balanced on his palm, a cocky smirk",
+    "a": "upright, the tray with its goblet balanced at chest height",
+    "b": "bowed low, the tray with its goblet offered out to the right, a wink"
    }
   },
   "_kit": [
@@ -951,9 +951,9 @@
    },
    "work": {
     "trade": "Crafting",
-    "pose": "standing with his bare feet apart, the oar propped upright before him, shaving its blade smooth with a drawknife held in both hands",
-    "a": "the drawknife at the top of the blade",
-    "b": "drawn down, one curl of wood falling"
+    "pose": "standing with his bare feet apart, the oar leaning upright against his shoulder, hollowing out one wooden cup held at his chest with a hooked knife, a dry scowl",
+    "a": "the hooked knife dug into the cup",
+    "b": "twisted out, a curl of wood dropping"
    }
   },
   "_kit": [
@@ -1020,9 +1020,9 @@
    },
    "work": {
     "trade": "Crafting",
-    "pose": "sitting cross-legged, the longbow laid on the ground beside him, fletching one arrow, pressing a grey feather onto its shaft",
-    "a": "the feather pressed onto the glued shaft",
-    "b": "blowing on the glue, squinting along the arrow"
+    "pose": "standing side-on with his feet apart, the longbow slung on his back, one short wooden handle braced against his hip, shaving it smooth with a spokeshave, a broody squint",
+    "a": "the spokeshave at the top of the handle",
+    "b": "drawn down, a thin curl falling, a sardonic snort"
    }
   },
   "_kit": [
@@ -1089,9 +1089,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "standing with his feet apart, the arbalest leaning upright against his leg, practising a card palm with one playing card at chest height",
-    "a": "the card held up between two fingers",
-    "b": "the card vanished into his fist, a smug grin"
+    "pose": "standing with his feet apart, the huge arbalest leaning upright against his leg, downing one foaming tankard in one go for the salon's drinking game, the other fist on his hip",
+    "a": "the tankard tipped up to his tusks, chugging, eyes squeezed shut",
+    "b": "the empty tankard turned upside down at chest height, foam on his tusks, a brash grin"
    }
   },
   "_kit": [
@@ -1229,9 +1229,9 @@
    },
    "work": {
     "trade": "Artistry",
-    "pose": "sitting cross-legged, the blunderbuss laid beside him, carving a scrimshaw ship into one whale tooth with a small knife",
-    "a": "the knife tip scratching a line",
-    "b": "blowing the dust off, admiring it"
+    "pose": "standing with his bare feet apart, the blunderbuss leaning upright against his leg, stamping out a sea shanty and pounding one fist on his chest in time, singing loud",
+    "a": "one bare foot stamped, mouth wide on the chorus",
+    "b": "the other foot stamped, a roguish wink"
    }
   },
   "_kit": [
@@ -1439,9 +1439,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "kneeling on one knee, the bone staff laid on the ground beside him, splitting kindling on one small log with a hatchet",
-    "a": "the hatchet raised to shoulder height",
-    "b": "the hatchet struck down, a split stick falling"
+    "pose": "kneeling on one knee, the ice-crusted bone staff laid on the ground beside him, packing one fresh fish into a small crate of snow at his knee, frost mist round his boots",
+    "a": "the fish laid in the snow",
+    "b": "his palm pressed over it, frost spreading, a solemn nod"
    }
   },
   "_kit": [
@@ -1650,9 +1650,9 @@
    },
    "work": {
     "trade": "Lore",
-    "pose": "standing with his feet apart, one open book floating before him at chest height, turning its pages with a little gust from one fingertip",
-    "a": "one finger raised, a page lifting",
-    "b": "the page turning over, eyes half-lidded"
+    "pose": "standing with his feet apart, one rolled record scroll in his hand, melting a drop of wax onto its seam with a tiny flame on one fingertip, then sealing it with his thumb",
+    "a": "the fingertip flame dripping wax onto the scroll's seam",
+    "b": "the flame out, his thumb pressed into the wax on the scroll, a lazy half-smile"
    }
   },
   "posture": "sitting",
@@ -1719,9 +1719,9 @@
    },
    "work": {
     "trade": "Doctor",
-    "pose": "kneeling on one knee, the bone knife laid beside him, stitching a cut on his own forearm with a curved needle and thread",
-    "a": "the needle pushed through",
-    "b": "the thread pulled tight, a sour wince"
+    "pose": "standing with his feet apart, cutting one long strip of linen bandage off a small roll with the bone knife, the roll held in his other hand, a sour look",
+    "a": "the bone knife set at the linen",
+    "b": "one strip sliced free and draped over his wrist, a sour huff"
    }
   },
   "_kit": [
@@ -1926,9 +1926,9 @@
    },
    "work": {
     "trade": "Lore",
-    "pose": "standing with his feet apart, the censer hanging from his belt, reading aloud from one heavy scripture open on his forearm",
-    "a": "a finger tracing a line",
-    "b": "turning the page, mid-sentence"
+    "pose": "standing with his feet together, the gold censer hanging from his belt and swinging light, pouring red wine from one bottle into one gold chalice held at chest height, a serene smile",
+    "a": "the bottle tipped, wine pouring into the chalice",
+    "b": "the bottle lowered, the full chalice offered out to the right, a teasing smile"
    }
   },
   "_kit": [
@@ -1995,9 +1995,9 @@
    },
    "work": {
     "trade": "Nature",
-    "pose": "standing with his feet apart, the spear upright in one fist, waving one smouldering herb bundle in a slow arc, the spirit wolf sitting at his feet sniffing the smoke",
-    "a": "the bundle swept to one side, smoke trailing",
-    "b": "the bundle swept back, the spirit wolf sneezing"
+    "pose": "crouched on wide bare feet, the totem spear leaning upright beside him, pulling one big turnip up by its leaves, the waist-high glowing spirit wolf digging at the soil beside it",
+    "a": "both fists tugging the leaves",
+    "b": "the turnip yanked free, dirt flying, a wild laugh"
    }
   },
   "_kit": [
@@ -2415,8 +2415,8 @@
    },
    "work": {
     "trade": "Athletics",
-    "pose": "feet planted wide, felling: chopping into one thick upright log at waist height with side swings of the felling axe in both hands",
-    "a": "the felling axe drawn back beside his right hip",
+    "pose": "feet planted wide, felling: chopping into one thick knee-high log stood on end right in front of his boots with side swings of the felling axe in both hands",
+    "a": "the felling axe drawn back beside his right hip, the log standing before him",
     "b": "the felling axe bitten deep into the log, chips flying"
    }
   },
@@ -2625,9 +2625,9 @@
    },
    "work": {
     "trade": "Crafting",
-    "pose": "sitting on the ground with his knees apart, one worn leather boot held sole-up on his knee, tapping new nails into its sole with the mallet, the chisel beside him",
-    "a": "the mallet raised to his shoulder",
-    "b": "tapped, a nail driven home, a warm smile"
+    "pose": "kneeling on one knee, one short wooden beam across his other knee, cutting a joint into it with the mallet and chisel, a gentle smile",
+    "a": "the mallet raised to shoulder height",
+    "b": "struck on the chisel, a chip of wood flying, a warm smile"
    }
   },
   "posture": "sitting",
@@ -2766,9 +2766,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "standing with his feet apart, the hunting knife in the bandolier, tying a set of iron manacles to the end of the rope with a hard knot",
-    "a": "the knot looped",
-    "b": "yanked tight, a cold nod"
+    "pose": "kneeling on one knee, the hunting knife in the bandolier, rolling one cured fox pelt tight against his thigh and binding it with the rope, a cold flat look",
+    "a": "the pelt rolled tight under both hands",
+    "b": "the rope yanked round it in a hard knot, a cold nod"
    }
   },
   "_kit": [
@@ -2837,9 +2837,9 @@
    },
    "work": {
     "trade": "Artistry",
-    "pose": "standing with his feet apart, the carved lute held at his side by its neck, rehearsing a dramatic bow, his free arm swept out low",
-    "a": "bowing deep from the waist, the arm swept",
-    "b": "upright again, a vain smirk"
+    "pose": "standing with his ankles crossed and his hip cocked, strumming the carved lute against his chest and singing a ballad about himself, head tipped back, eyes closed",
+    "a": "the strum swept down, mouth wide on a high note",
+    "b": "a flick of the hair between verses, a vain smirk"
    }
   },
   "_kit": [
@@ -3259,9 +3259,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "kneeling on one knee, the dagger in his belt and the dice in his pouch, wrapping one contraband bottle tight in oilcloth",
-    "a": "the oilcloth folded round the bottle",
-    "b": "the bundle tied off, a cheeky grin"
+    "pose": "standing with his feet apart, the hooked dagger in his belt and the dice in his pouch, pulling the cork from one dusty wine bottle with his gold-capped tusk, a cheeky grin",
+    "a": "the bottle's cork gripped in his tusk, tugging",
+    "b": "the cork in his fingers, the bottle presented on his forearm to the right like a sommelier"
    }
   },
   "posture": "crouching",

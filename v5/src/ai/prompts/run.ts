@@ -5,18 +5,27 @@
 
 import type { RunReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
-import { FAMILY, arr, obj, str, strEnum, type Schema } from './common';
+import { BUBBLE, FAMILY, arr, obj, str, strEnum, type Schema } from './common';
 
-const VOICE = "speaker is a supplied merc ID (the examples show names, for reading). Each merc's speech and speechExamples set their tone, persona and traits their attitude: they colour the word choice. Every bubble is the plain thing that merc would say.";
+// E-0218, D-0624 (the designer: "cheap ai models need clear concise instruction"): one plain line a merc, the shared bubble length
+const VOICE = 'speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.';
 
 export function runPrompt(r: RunReq): AiPrompt {
   return r.after ? afterPrompt(r) : beforePrompt(r);
 }
 
+/** a merc as one plain line: id, name, persona and traits, then how they talk, a dealt quirk (D-0548: the part after the semicolon,
+ *  on the departure call of one quest in P.ai.quirkEvery) and their own sample lines; empty parts left out */
+function mercLine(m: RunReq['party'][number]): string {
+  const [tone = '', quirk = ''] = m.speech.split(';').map(x => x.trim()), who = [m.persona, m.traits.join(', ')].filter(Boolean).join('; ');
+  const says = (m.speechExamples ?? []).map(x => `"${x}"`).join(' ');
+  return `${m.id} ${m.name}${who ? `: ${who}` : ''}.${tone ? ` Talks: ${tone}.` : ''}${quirk ? ` Habit, used in just one of their lines: ${quirk}.` : ''}${says ? ` Says things like: ${says}` : ''}`;
+}
 const header = (r: RunReq): string[] => [
   `Quest: ${r.title}. ${r.hook}`,
   `Place: ${r.place}. Foes: ${FAMILY[r.family] ?? r.family}.`,
-  `Participating mercs: ${JSON.stringify(r.party)}`,
+  'Mercs:',
+  ...r.party.map(mercLine),
 ];
 
 /** D-0358: one bubble before each speaking node (the squad has not seen how it goes). */
@@ -25,15 +34,13 @@ function beforePrompt(r: RunReq): AiPrompt {
   const situations = r.speaking.map(i => {
     const node = r.nodes[i]!, key = `n${i + 1}`;
     props[key] = obj({ before: arr(obj({ speaker: strEnum([...(node.kind === 'check' ? ['actor'] : []), ...ids]), text: str }), 1, 1) });
-    return `${key}: ${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${r.boss}` : `fight with ${r.foes.join(', ')}` : `${node.skill} obstacle; failure ${node.endsQuest ? 'ends the quest' : 'costs reward and the quest continues'}`}.`;
+    return `${key}: ${node.kind === 'fight' ? node.boss ? `final fight, with the boss ${r.boss}` : `fight with ${r.foes.join(', ')}` : `${node.skill} check; a fail ${node.endsQuest ? 'ends the quest' : 'costs reward, the quest goes on'}`}.`;
   });
+  const check = r.speaking.some(i => r.nodes[i]?.kind === 'check');
   return { name: 'quest_run', system: [
-    'Write mercenary speech bubbles for a fantasy quest, one said as the squad reaches each step listed, before it starts. Only some steps of the quest are listed; the rest play without a line. Plain spoken words, three to eight words per bubble.',
-    'before: one bubble about what lies just ahead.',
-    `${VOICE} For a check, actor means whoever attempts it (the game knows who that is).`,
-    'Two examples from another quest, for the writing level:',
-    'n1 (fight with a bandit captain): before Lior: Stay close, Isolde.',
-    'n2 (Crafting obstacle): before actor: Give me a moment with this winch.',
+    `Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. ${BUBBLE}`,
+    `${VOICE}${check ? ' For a check, speaker actor is whoever attempts it.' : ''}`,
+    [check ? 'Examples from another quest:' : 'An example from another quest:', 'n1 (fight with a bandit captain): Lior: Stay close, Isolde.', ...(check ? ['n2 (Crafting check): actor: Give me a moment with this winch.'] : [])].join('\n'),
   ].join('\n\n'), user: [...header(r), ...situations].join('\n'), schema: obj(props) };
 }
 
@@ -43,13 +50,13 @@ function afterPrompt(r: RunReq): AiPrompt {
   r.speaking.forEach(i => { props[`n${i + 1}`] = obj({ after: arr(obj({ speaker: strEnum(ids), text: str }), solo ? 1 : 2, 1) }); });
   props.reward = obj(Object.fromEntries(r.party.map(m => [m.id, a.alive.includes(m.id) ? obj({ end: str, retreat: str }) : obj({ retreat: str })])));
   return { name: 'quest_run', system: [
-    'Write mercenary speech bubbles for a fantasy quest that has just played out. Plain spoken words, three to eight words per bubble.',
-    `The lines below say what happened at each step listed (the other steps passed without note). after: ${solo ? 'one bubble' : 'one or two bubbles, from different mercs,'} said right after that step, about what just happened there to the speaker or a squadmate. ${solo ? '' : 'Bubbles are read in order: the second speaker may answer, tease or agree with the first, and mercs may call each other by the names the lines use. '}A merc who went down is hurt but still talks; a merc who died says nothing after that step.`,
-    `${VOICE} A speech that ends with a quirk after a semicolon: that merc uses the quirk in one bubble only, the reward lines included.`,
-    'An example from another quest, for the writing level:',
-    'n1 (fight with bandits): won; Isolde went down (injury: cracked rib); Lior dealt the most damage. after Lior: Isolde! Stay down, I have this. / Isolde: Just a rib. I am fine.',
-    'n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. after Umber: Blasted lock. Sorry.',
-    "reward: for each merc ID, what that merc says on the way home, in their own tone, three to eight words. end: about how the quest really ended, as the End line says. retreat: the line the game shows instead if the player pulls the squad out early, at any step. A merc who died is given only a retreat field.",
-    'Reward example from another quest: Lior end: Next round is on me, Isolde. / Isolde end: You owe me a rib. / Lior retreat: We were not ready.',
+    `Write speech bubbles for mercenaries on a fantasy quest that has just played out. ${BUBBLE}`,
+    `The lines below say what happened at each step listed. after: ${solo ? 'one bubble' : 'one or two bubbles from different mercs,'} said right after that step, about what just happened there to the speaker or a squadmate.${solo ? '' : ' The second may answer or agree with the first, by first name.'} A merc who went down still talks, hurt; a merc who died says nothing after that.`,
+    VOICE,
+    'reward, for each merc: end: what they say on the way home about how it ended, as the End line says. retreat: what they say instead if the squad pulls out early.',
+    ['Examples from another quest:',
+      ...(solo ? [] : ["n1 (fight with bandits): won; Isolde went down (injury: cracked rib); Lior dealt the most damage. Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine."]),
+      'n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. Umber: Blasted lock. Sorry.',
+      "reward: Lior end: Next round is on me, Isolde. / Lior retreat: We weren't ready."].join('\n'),
   ].join('\n\n'), user: [...header(r), ...a.facts, a.end].join('\n'), schema: obj(props) };
 }

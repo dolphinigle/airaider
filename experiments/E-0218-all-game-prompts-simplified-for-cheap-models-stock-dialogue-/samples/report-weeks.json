@@ -1,0 +1,146 @@
+[
+  {
+    "week": "standing",
+    "call": 1,
+    "note": "a new standing, five on it, and a held merc",
+    "prompt": "The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about what their line says, in the tone in brackets. They speak in order, so a later one may answer an earlier one.\nA habit after a semicolon in the brackets: that speaker uses it in their line.\nSpeakers on the same thing are talking together: a later one may answer or name an earlier one.\ntext: the spoken words only. face: the one that fits the line.\nLines from another company, for the level only: We earned this one. / Pay me first, Hale!\n\nn1: Sela Thorne (quiet, unsure), who wanted to level up but Morale is too low.\nn2: Ines Ashford (blunt, few words), who saw the company rise to a new standing, Talk of the Town, a middling one.\nn3: Yara Stone (cheerful, chatty), who saw the company rise to a new standing, Talk of the Town, a middling one.\nn4: Brakka Vane (gruff, loud; calls everyone \"boss\"), who saw the company rise to a new standing, Talk of the Town, a middling one.\nn5: Odile Reed (gentle, earnest), who saw the company rise to a new standing, Talk of the Town, a middling one.\nn6: Tarn Holt (dry, slow), who saw the company rise to a new standing, Talk of the Town, a middling one.",
+    "lines": [
+      {
+        "who": "Sela Thorne",
+        "about": "wanted to level up but Morale is too low",
+        "text": "I wanted to level up... morale's too low.",
+        "face": "serious"
+      },
+      {
+        "who": "Ines Ashford",
+        "about": "saw the company rise to a new standing, Talk of the Town, a middling one",
+        "text": "Talk of the Town. Fine.",
+        "face": "neutral"
+      },
+      {
+        "who": "Yara Stone",
+        "about": "saw the company rise to a new standing, Talk of the Town, a middling one",
+        "text": "Talk of the Town! People are noticing us!",
+        "face": "happy"
+      },
+      {
+        "who": "Brakka Vane",
+        "about": "saw the company rise to a new standing, Talk of the Town, a middling one",
+        "text": "Talk of the Town, boss! Hear that?",
+        "face": "happy"
+      },
+      {
+        "who": "Odile Reed",
+        "about": "saw the company rise to a new standing, Talk of the Town, a middling one",
+        "text": "Maybe this will lift morale, Sela.",
+        "face": "happy"
+      },
+      {
+        "who": "Tarn Holt",
+        "about": "saw the company rise to a new standing, Talk of the Town, a middling one",
+        "text": "Talk of the Town. Middling talk, mostly.",
+        "face": "neutral"
+      }
+    ],
+    "bad": []
+  },
+  {
+    "week": "standing",
+    "call": 2,
+    "note": "a new standing, five on it, and a held merc",
+    "prompt": "The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about what their line says, in the tone in brackets. They speak in order, so a later one may answer an earlier one.\nA habit after a semicolon in the brackets: that speaker uses it in their line.\nSpeakers on the same thing are talking together: a later one may answer or name an earlier one.\ntext: the spoken words only. face: the one that fits the line.\nLines from another company, for the level only: We earned this one. / Pay me first, Hale!\n\nn1: Sela Thorne (quiet, unsure), who wanted to level up but Morale is too low.\nn2: Ines Ashford (blunt, few words), who saw the company rise to a new standing, Talk of the Town, a middling one.\nn3: Yara Stone (cheerful, chatty), who saw the company rise to a new standing, Talk of the Town, a middling one.\nn4: Brakka Vane (gruff, loud; calls everyone \"boss\"), who saw the company rise to a new standing, Talk of the Town, a middling one.\nn5: Odile Reed (gentle, earnest), who saw the company rise to a new standing, Talk of the Town, a middling one.\nn6: Tarn Holt (dry, slow), who saw the company rise to a new standing, Talk of the Town, a middling one.",
+    "lines": [
+      {
+        "who": "Sela Thorne",
+        "about": "wanted to level up but Morale is too low",
+        "text": "I wanted to level up. Morale's too low.",
+        "face": "neutral"
+      },
+      {
+        "who": "Ines Ashford",
+        "about": "saw the company rise to a new standing, Talk of the Town, a middling one",
+        "text": "Talk of the Town now. Fine.",
+        "face": "neutral"
+      },
+      {
+        "who": "Yara Stone",
+        "about": "saw the company rise to a new standing, Talk of the Town, a middling one",
+        "text": "Talk of the Town! People are noticing us!",
+        "face": "happy"
+      },
+      {
+        "who": "Brakka Vane",
+        "about": "saw the company rise to a new standing, Talk of the Town, a middling one",
+        "text": "Talk of the Town, boss! About time!",
+        "face": "happy"
+      },
+      {
+        "who": "Odile Reed",
+        "about": "saw the company rise to a new standing, Talk of the Town, a middling one",
+        "text": "I'm glad people speak well of us.",
+        "face": "happy"
+      },
+      {
+        "who": "Tarn Holt",
+        "about": "saw the company rise to a new standing, Talk of the Town, a middling one",
+        "text": "Middling. But better than being nobody.",
+        "face": "neutral"
+      }
+    ],
+    "bad": []
+  },
+  {
+    "week": "shortage",
+    "call": 1,
+    "note": "a shortage, the week's event, a good about to run out",
+    "prompt": "The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about what their line says, in the tone in brackets. They speak in order, so a later one may answer an earlier one.\ntext: the spoken words only. face: the one that fits the line.\nLines from another company, for the level only: We earned this one. / Pay me first, Hale!\n\nn1: Ines Ashford (blunt, few words), who lived through the week's event, Locust Summer: the farm makes far less this week.\nn2: Yara Stone (cheerful, chatty), who saw the company run out of flour.\nn3: Brakka Vane (gruff, loud), who saw the water will run out in a week or two.",
+    "lines": [
+      {
+        "who": "Ines Ashford",
+        "about": "lived through the week's event, Locust Summer: the farm makes far less this week",
+        "text": "Locusts ate the crops. The farm earns little.",
+        "face": "serious"
+      },
+      {
+        "who": "Yara Stone",
+        "about": "saw the company run out of flour",
+        "text": "And the flour's gone! No bread, friends!",
+        "face": "shocked"
+      },
+      {
+        "who": "Brakka Vane",
+        "about": "saw the water will run out in a week or two",
+        "text": "Water runs dry soon! Ration it now!",
+        "face": "serious"
+      }
+    ],
+    "bad": []
+  },
+  {
+    "week": "shortage",
+    "call": 2,
+    "note": "a shortage, the week's event, a good about to run out",
+    "prompt": "The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about what their line says, in the tone in brackets. They speak in order, so a later one may answer an earlier one.\ntext: the spoken words only. face: the one that fits the line.\nLines from another company, for the level only: We earned this one. / Pay me first, Hale!\n\nn1: Ines Ashford (blunt, few words), who lived through the week's event, Locust Summer: the farm makes far less this week.\nn2: Yara Stone (cheerful, chatty), who saw the company run out of flour.\nn3: Brakka Vane (gruff, loud), who saw the water will run out in a week or two.",
+    "lines": [
+      {
+        "who": "Ines Ashford",
+        "about": "lived through the week's event, Locust Summer: the farm makes far less this week",
+        "text": "Locusts hit. The farm gives far less.",
+        "face": "serious"
+      },
+      {
+        "who": "Yara Stone",
+        "about": "saw the company run out of flour",
+        "text": "And we ran out of flour, can you believe it?",
+        "face": "happy"
+      },
+      {
+        "who": "Brakka Vane",
+        "about": "saw the water will run out in a week or two",
+        "text": "Water runs dry soon! Ration it now!",
+        "face": "shocked"
+      }
+    ],
+    "bad": []
+  }
+]

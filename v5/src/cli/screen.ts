@@ -63,7 +63,7 @@ function effectOf(s: GameState, building: string, w?: { unit: string; note?: str
   // a gatherer or workshop whose work made no goods says so (E-0042 r7: a T1 Smithy's Smith read "→ its effect" for weeks)
   const cat = BUILDINGS[building]?.category;
   if (cat === 'Gatherers' || cat === 'Workshops') return 'made nothing (no ticked good it can make now: see its card)';
-  return ({ Inn: 'recruits (Strangers at the Inn next week)', Market: 'opens the full stall and its premium tickets', 'Training Ground': 'teaches its students', 'Training Pit': 'trains the Trainees and the captives\' lessons', 'Contracts Office': 'raises what next week\'s offers pay' } as Record<string, string>)[building] ?? 'its effect';
+  return ({ Inn: 'recruits (Strangers at the Inn next week)', Market: 'opens the full stall and its premium Unknowns', 'Training Ground': 'teaches its students', 'Training Pit': 'trains the Trainees and the captives\' lessons', 'Contracts Office': 'raises what next week\'s offers pay' } as Record<string, string>)[building] ?? 'its effect';
 }
 
 const arrow = (d: number): string => (d > 0.05 ? ` ▲${r1(d)}` : d < -0.05 ? ` ▼${r1(-d)}` : '');
@@ -116,7 +116,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
       `Week ${r.week} report${r.quest ? ` · quest: ${r.quest.title} (${r.quest.outcome})` : ' · no quest'}`,
       ...(r.events?.length ? [`  Events this week: ${r.events.join(', ')}`] : []),
       ...xpLines(s),
-      ...reportTalk(r).map(t => `  ${t.about === 'held' ? '! ' : ''}"${t.line}" (${unitName(s, t.unit)}${t.why ? `: ${t.why}` : ''})`), // D-0590: one dialogue block, the reason after the name; D-0607: a held level-up marked "!"
+      ...reportTalk(r).map(t => `  ${t.about === 'held' ? '! ' : ''}"${t.line}" (${unitName(s, t.unit)}${t.face ? `, ${t.face}` : ''}${t.why ? `: ${t.why}` : ''})`), // D-0590: one dialogue block, the reason after the name; D-0607: a held level-up marked "!"
       ...(r.heldMore?.length ? [`  ! ${r.heldMore.length} more held by Morale: ${r.heldMore.map(id => unitName(s, id)).join(', ')}`] : []), // D-0607: past the two who speak
       ...r.work.map(w => `  ${unitName(s, w.unit)} (${roles(w.building) > 1 ? `${w.job} @ ${w.building}` : w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),
       `  Made: ${Object.entries(r.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'} · Used: ${Object.entries(r.used).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`,
@@ -172,4 +172,4 @@ export async function openByName(s: GameState, name: string, go: (s: GameState, 
 }
 
 /** One event as a line (empty to skip). */
-export const eventLine = (e: GameEvent): string => (e.t === 'error' ? `! ${e.text}` : e.t === 'speech' ? `💬 ${e.text}` : e.text);
+export const eventLine = (e: GameEvent): string => (e.t === 'error' ? `! ${e.text}` : e.t === 'speech' || e.t === 'bark' ? `💬 ${e.text}` : e.text);

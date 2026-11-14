@@ -84,7 +84,11 @@ export interface Choice {
 
 export interface CoreEvent { t: 'info' | 'error' | 'screen' | 'week' | 'event'; text: string; week?: number; event?: string }
 /** Emitted in the order things happen; every event has a ready `text` line (CLI, log); the GUI animates from the fields. */
-export type GameEvent = CoreEvent | BaseEvent | RosterEvent | QuestEvent | FightEvent | ContractsEvent;
+/** D-0625, D-0626: what a merc is spoken to about: given a job, sent on a quest, given a relic (for itself or its room) */
+export type BarkOn = 'job' | 'quest' | 'gift';
+/** D-0625, D-0626: the merc's line at the moment of that action (flavor only: no rule reads it) */
+export interface BarkEvent { t: 'bark'; unit: string; on: BarkOn; line: string; text: string }
+export type GameEvent = BarkEvent | CoreEvent | BaseEvent | RosterEvent | QuestEvent | FightEvent | ContractsEvent;
 export interface StepResult { state: GameState; events: GameEvent[] }
 
 // ------------------------------------------------------------ the week report (Base report screen, D-0320)
@@ -95,7 +99,7 @@ export interface WorkLine { unit: string; building: string; job: string; wp: num
 export interface WeekReport {
   week: number;                          // the week this reports on
   quest: { quest: string; title: string; outcome: string } | null;
-  bubbles: { unit: string; line: string; about?: string }[]; // 2–3 speech bubbles; empty with the AI off (D-0320); about: the event the speaker was dealt, in words (D-0590)
+  bubbles: { unit: string; line: string; about?: string; face?: string }[]; // face: D-0627, the AI's pick of the speaker's expression // 2–3 speech bubbles; empty with the AI off (D-0320); about: the event the speaker was dealt, in words (D-0590)
   work: WorkLine[];
   made: Record<string, number>;          // goods made, all buildings
   used: Record<string, number>;          // goods consumed (needs, dreads, toggles, recipes)
@@ -119,7 +123,8 @@ export interface ReportSkillUp { unit: string; skill: string; from: number; to: 
 export type ReportDid = 'quest' | 'work' | 'lesson' | 'patient' | 'loan' | 'idle';
 /** D-0600: what a report note is about, most notable first (week/notes.ts NOTE_RANK): its stock lines' key and the face's mood. */
 export type NoteKind = 'death' | 'left' | 'leveled' | 'held' | 'hurt' | 'rung' | 'ticket' | 'rich' | 'skill' | 'win' | 'loss' | 'newcomer' | 'built' | 'hungry' | 'sank' | 'cheered'
-  | 'lesson' | 'loan' | 'patient' | 'idle' | 'work';
+  | 'lesson' | 'loan' | 'patient' | 'idle' | 'work'
+  | 'shortage' | 'runout' | 'request' | 'event' | 'season' | 'forged' | 'rare'; // D-0629, D-0630
 /** D-0600: one of the week's notable things and who speaks of it: `why` in plain words, no numbers (the reason beside the bubble and the
  *  AI's `about`), its rank (higher first) and the stock line said with the AI off or until its reply lands. */
 export interface ReportNote { unit: string; kind: NoteKind; why: string; rank: number; line: string }

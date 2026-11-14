@@ -114,6 +114,11 @@ def cut(key, splash, sheet):
     for i, n in enumerate(FACES):
         fy0, fy1, fx0, fx1 = faces[i]
         f = old.key(img[fy0:fy1, fx0:fx1])
+        cf = cyan(img[fy0:fy1, fx0:fx1]); line = np.zeros_like(cf)  # a slanted or thick box line's last pixels at the crop edge:
+        for k in list(range(6)) + list(range(-6, 0)):                 # an edge row or column that is mostly line (blue art stays)
+            if cf[k].mean() > 0.25: line[k] = cf[k]
+            if cf[:, k].mean() > 0.25: line[:, k] = cf[:, k]
+        f[line, 3] = 0
         Image.fromarray(f, 'RGBA').resize((256, 256), Image.LANCZOS).save(dest + f'-{n}.webp', 'WEBP', quality=90, method=4)
     rgb = np.asarray(Image.open(sheet).convert('RGB')); bx = boxes(rgb)
     if len(bx) != 14: raise SystemExit(f'{key}: {len(bx)} boxes in {sheet}')

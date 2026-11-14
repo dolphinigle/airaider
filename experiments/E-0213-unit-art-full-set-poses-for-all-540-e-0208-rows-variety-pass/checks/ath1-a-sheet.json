@@ -1,0 +1,22 @@
+{
+ "redraw": {
+  "dragonkin-man/athletics": "Work A and B: the dragged log runs past the box's right line and is sliced off by it in both frames (A at about x1020, B at x1278); the job, hook and log otherwise read right.",
+  "dragonkin-man/holy": "Work A shows no log, stump or wedge at all, only the hammer raised; work B shows a bare stump with the hammer struck straight onto it, no log on it, no iron wedge and nothing cracking open, and the stump's roots reach the right line. The job (driving a wedge into a log) does not read and the stump pops in and out between the frames.",
+  "dragonkin-man/unarmed": "Work A has no stump or log, only the maul raised (its head touching the left line); the log on the stump appears only in work B, so the object pops in and out when the two frames alternate.",
+  "dragonkin-man/throwing": "Work A has no woodpile (only the armful of logs); the woodpile appears only in work B, against the box's right line, so it pops in and out between the frames (spec: standing beside one low woodpile in both).",
+  "dragonkin-woman/athletics": "Work B has no sand heap: the heap she digs from in work A vanishes in B, so it pops in and out between the frames. Otherwise good (beam strapped on her back, spade, sand toss inside the box).",
+  "dragonkin-woman/single-weapon": "Serious: the longsword aimed right runs past the box's right line into the hurt box (tip at about x298, line at x256), the same defect as the last sheet. Work A and B: the jeweled longsword is missing; no sword or scabbard at her hip in either frame (spec: in its scabbard at her hip).",
+  "elf-woman/athletics": "Work A and B: there is no log; the rope runs straight off to the right and is cut by the box's right line in both frames, and the two frames are nearly identical (spec: hauling one log in on the rope, the hook in its far end, a step back in B). Hurt: two grappling hooks are drawn (one at her elbow, one at the rope end by her knee)."
+ },
+ "note": {
+  "catkin-man/polearm": "Work is good (bow saw on a sawhorse, halberd upright beside him), but the push and pull frames differ only slightly. The halberd's spear tip touches the top line in the standing boxes, and in serious the spike ends just inside the right line.",
+  "catkin-man/unarmed": "Hurt: two round bare pink skin patches show through the torn shorts on his thighs (on a furry, and away from the crotch). Work is good: two buckets, squat then stand.",
+  "catkin-woman/athletics": "Work: the bundle is round logs, not split firewood, and she leans over it rather than standing astride it; rope binding and the yank tight read fine.",
+  "catkin-woman/crossbow": "In every box the catsuit is drawn high-cut like a leotard with bare skin at the hips above the thigh straps (the splash has a full-leg catsuit); in victory a pale patch sits at the crotch under the belt. Not nudity, but the outfit drifts from the splash. Work is good (sand sieve tipped left then right, crossbow slung on her back).",
+  "catkin-woman/dual-wield": "Hurt holds only one dagger (spec: both crossed). In the leisure handstand the boots touch the top line. Work A: the raised boot is above the spade rather than on its blade; the sheathed daggers at the belt are hard to make out.",
+  "elf-man/athletics": "Work B: the billhook is held blade-down at his hip and the branch is cut off by the handle's top end. The upright log and the two frames are otherwise right.",
+  "elf-man/beast-form": "Work: the figure fills the box; his fur leg wrap touches the left line in A and the sawhorse touches the right line in B (not cut). Victory shows a full stag head, not the half change with antlers on his own brow.",
+  "elf-man/unorthodox-ranged": "Work shows only one boomerang tucked at his hip (spec: both). Kneeling hatchet work on the block reads well in both frames.",
+  "elf-woman/single-weapon": "Across the sheet she reads boyish next to the splash: the bust is nearly gone and the heeled boots became flat ones. Work: she rakes bare ground with no sand patch, and the rake head barely moves between A and B. The estoc is sheathed at her hip as specced. In victory the estoc tip touches the top line."
+ }
+}

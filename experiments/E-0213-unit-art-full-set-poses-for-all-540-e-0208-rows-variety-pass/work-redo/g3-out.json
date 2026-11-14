@@ -1,0 +1,607 @@
+[
+ {
+  "id": "orc-woman/animal-handling",
+  "path": "poses.work",
+  "new": {
+   "trade": "Animal handling",
+   "pose": "squatting on her heels beside one knee-high nanny goat, the herding crook leaning upright against her side, milking the goat into the feed bucket, a big open laugh",
+   "a": "one squeeze, milk spurting into the bucket",
+   "b": "the goat bleating, a big laugh"
+  },
+  "why": "work redo (audit: practice, with no animal): milking a goat into her feed bucket (Pasture, Herder)"
+ },
+ {
+  "id": "elf-woman/doctor",
+  "path": "poses.work",
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with her feet together, the satchel of herbs open at her hip, folding crushed herbs into one linen poultice pad and tying it shut, a soft smile",
+   "a": "the herbs pressed into the folded linen",
+   "b": "the pad tied off with a neat knot, a soft smile"
+  },
+  "why": "work redo (audit: training herself): making a herb poultice pad (Infirmary, Doctor)"
+ },
+ {
+  "id": "orc-woman/doctor",
+  "path": "poses.work",
+  "new": {
+   "trade": "Doctor",
+   "pose": "kneeling in seiza on her heels, the satchel open beside her, grinding herbs in one small stone mortar in her lap with a pestle, the head tilted, a vacant sunny smile",
+   "a": "the pestle ground round the mortar",
+   "b": "the pestle lifted, sniffing the green paste, a sunny smile"
+  },
+  "why": "work redo (audit: training herself): grinding a remedy in a mortar (Infirmary, Doctor)"
+ },
+ {
+  "id": "orc-woman/polearm",
+  "path": "poses.work",
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with her heels together, the boar spear upright in one hand with its butt between her boots, ringing one small silver bell at chin height to call the guild masters to dine, chin raised",
+   "a": "the bell lifted at chin height",
+   "b": "the bell rung with a crisp flick, a haughty smile"
+  },
+  "why": "work redo (audit: vanity posing): ringing the dinner bell for the guild masters (Guild Hall, Steward)"
+ },
+ {
+  "id": "orc-man/spirit-nature",
+  "path": "poses.work",
+  "new": {
+   "trade": "Nature",
+   "pose": "crouched on wide bare feet, the totem spear leaning upright beside him, pulling one big turnip up by its leaves, the waist-high glowing spirit wolf digging at the soil beside it",
+   "a": "both fists tugging the leaves",
+   "b": "the turnip yanked free, dirt flying, a wild laugh"
+  },
+  "why": "work redo (audit: ritual, not farming): harvesting turnips (Farm, Farmer)"
+ },
+ {
+  "id": "orc-woman/spirit-nature",
+  "path": "poses.work",
+  "new": {
+   "trade": "Nature",
+   "pose": "standing with her weight on one hip, the tusk-topped staff upright in one hand, the glowing spirit serpent coiled round her hips, sowing grain from her other fist in a low sweep, a wink",
+   "a": "a fistful of grain drawn back at her hip",
+   "b": "the grain flung out low to the right in a fan, a wink"
+  },
+  "why": "work redo (audit: divination): sowing grain (Farm, Farmer)"
+ },
+ {
+  "id": "catkin-man/survival",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with his feet apart, the hunting bow slung on the ration pack on his back, slicing one slab of venison into jerky strips with the skinning knife, grumbling",
+   "a": "the skinning knife set at the slab's end",
+   "b": "one thin strip peeled off and dropped, a grumble"
+  },
+  "why": "work redo (audit: Work Yard (Athletics) job): cutting venison into jerky strips (Hunter's Lodge: meat)"
+ },
+ {
+  "id": "elf-woman/beast-form",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, both bearded hatchets hanging at her belt, hanging a brace of hares by their hind legs on a hook at head height, a cool faint smile",
+   "a": "the brace of hares lifted to the hook",
+   "b": "hung, her hand smoothing their fur, a cool smile"
+  },
+  "why": "work redo (audit: Work Yard (Athletics) job): hanging game (Hunter's Lodge: meat)"
+ },
+ {
+  "id": "human-man/survival",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "crouched on the balls of his feet, the bedroll on his back, setting one wire snare at his boots, tapping its little stake in with the back of the hatchet, a wry smirk",
+   "a": "the snare loop opened wide over the stake",
+   "b": "the stake tapped down with the hatchet, a wry smirk"
+  },
+  "why": "work redo (audit: Work Yard (Athletics) job): setting a snare (Hunter's Lodge, Hunter)"
+ },
+ {
+  "id": "orc-man/frost-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the ice-crusted bone staff laid on the ground beside him, packing one fresh fish into a small crate of snow at his knee, frost mist round his boots",
+   "a": "the fish laid in the snow",
+   "b": "his palm pressed over it, frost spreading, a solemn nod"
+  },
+  "why": "work redo (audit: Work Yard (Athletics) job): packing the catch in snow to keep (Hunter's Lodge: fish)"
+ },
+ {
+  "id": "catkin-man/frost-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "sitting cross-legged beside one small hole frozen in the ice at his knee, the crystal wand tucked under his arm, a short fishing line dangling into the hole, sleepy-eyed",
+   "a": "the line dangling, his head nodding",
+   "b": "one fish yanked up flapping, a sleepy blink"
+  },
+  "why": "work redo (audit: gathers nothing): ice fishing (Hunter's Lodge: fish)"
+ },
+ {
+  "id": "dragonkin-man/faith",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the long iron staff laid beside him, the gold reliquary hanging at his belt, picking mountain herbs into one small basket at his knee, serene",
+   "a": "one herb sprig pinched off",
+   "b": "dropped into the basket, a calm nod"
+  },
+  "why": "work redo (audit: ritual or waymark, not hunting): picking mountain herbs (Hunter's Lodge: herbs)"
+ },
+ {
+  "id": "orc-man/survival",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the hunting knife in the bandolier, rolling one cured fox pelt tight against his thigh and binding it with the rope, a cold flat look",
+   "a": "the pelt rolled tight under both hands",
+   "b": "the rope yanked round it in a hard knot, a cold nod"
+  },
+  "why": "work redo (audit: captive-taking (Intimidation), not hunting): rolling and binding cured pelts (Hunter's Lodge: hides)"
+ },
+ {
+  "id": "wolfkin-woman/tailoring",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with her heels together, the measuring tape round her neck, cutting one length of pink cloth into a frill with the tailor's shears, nose in the air",
+   "a": "the shears opened along the cloth",
+   "b": "snipped through, a dreamy gasp"
+  },
+  "why": "work redo (audit: done for herself, a gag, makes nothing): cutting cloth for a frilled dress (Tailor)"
+ },
+ {
+  "id": "wolfkin-woman/animal-handling",
+  "path": "poses.work",
+  "new": {
+   "trade": "Animal handling",
+   "pose": "kneeling on one knee beside one knee-high lamb, the coiled lead rope at her hip, brushing its fleece with the curry brush, a quiet gentle look, eyes lowered",
+   "a": "the brush stroked down the lamb's back",
+   "b": "the lamb nuzzling her hand, a small smile"
+  },
+  "why": "work redo (audit: closer to doctoring): grooming a lamb with her curry brush (Pasture, Herder)"
+ },
+ {
+  "id": "human-woman/animal-companion",
+  "path": "poses.work",
+  "new": {
+   "trade": "Animal handling",
+   "pose": "standing with her feet apart, the big grey wolf standing at her right side, the coiled whip at her belt, tipping raw meat from one small bucket at its paws for the crowd",
+   "a": "the bucket tipped, the wolf lunging in to eat",
+   "b": "her free arm swept out at shoulder height, a showy bow"
+  },
+  "why": "work redo (audit: a pet trick rather than herding or keeping): feeding her wolf its meal for the crowd (Zoo, Keeper)"
+ },
+ {
+  "id": "elf-man/blood-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with his feet apart, the sickle-knife tucked in his sash, counting drops of red tonic from one small dropper bottle into a dosing spoon, a sardonic squint",
+   "a": "one drop gathering at the dropper's tip",
+   "b": "the spoon held up and checked, a sour nod"
+  },
+  "why": "work redo (audit: magic, no healing shown): measuring out a dose of tonic (Infirmary, Doctor)"
+ },
+ {
+  "id": "human-man/holy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with his feet apart, the kite shield slung on his back and the mace hanging at his belt, folding one big white bath towel against his huge chest, a soft smile",
+   "a": "the towel shaken out at chest height",
+   "b": "folded neatly over his thick forearm, a soft smile"
+  },
+  "why": "work redo (audit: hygiene only): folding bath towels (Bathhouse, Attendant)"
+ },
+ {
+  "id": "orc-man/blood-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with his feet apart, cutting one long strip of linen bandage off a small roll with the bone knife, the roll held in his other hand, a sour look",
+   "a": "the bone knife set at the linen",
+   "b": "one strip sliced free and draped over his wrist, a sour huff"
+  },
+  "why": "work redo (audit: treats himself): cutting bandage strips for the infirmary (Infirmary, Doctor)"
+ },
+ {
+  "id": "wolfkin-woman/doctor",
+  "path": "poses.work",
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with her feet apart, the brass-capped cane hooked over her forearm, the herb satchel at her hip, wiping one small bone saw clean with a white cloth, a cold clinical look",
+   "a": "the cloth drawn along the saw's blade",
+   "b": "the saw held up and checked against the light, a cold nod"
+  },
+  "why": "work redo (audit: reads as checking the time): cleaning and checking her instruments (Infirmary, Doctor)"
+ },
+ {
+  "id": "elf-woman/intimidation",
+  "path": "poses.work",
+  "new": {
+   "trade": "Intimidation",
+   "pose": "standing with her feet planted wide, the spiked flail swinging in slow loops by her knee, rattling one big ring of iron keys at chest height in her other fist, a cocky sneer",
+   "a": "the keys rattled hard, a sneer to the right",
+   "b": "the flail's ball snapped round by her knee, a cocky grin"
+  },
+  "why": "work redo (audit: reads as rope work, no menace): rattling the cell keys at the thralls (Torture Chamber, Thrall master)"
+ },
+ {
+  "id": "human-man/two-handed-heavy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Intimidation",
+   "pose": "standing with his feet wide, the iron maul gripped in both big hands, thumping its head down beside his boot to start the next bout, a stern looming frown",
+   "a": "the maul lifted to knee height, a stern frown",
+   "b": "thumped down by his boot, a booming shout to the right"
+  },
+  "why": "work redo (audit: the gag undoes the menace): starting the bouts in the pit (Training Pit, Trainer)"
+ },
+ {
+  "id": "dragonkin-man/blood-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Intimidation",
+   "pose": "standing with his feet apart, the obsidian dagger in his right hand, cracking a whipping crimson blood chain from it down at the ground to the right, a thin cruel smile",
+   "a": "the blood chain drawn back coiling at his side",
+   "b": "cracked down low to the right, a thin cruel smile"
+  },
+  "why": "work redo (audit: spellcasting rather than menace): cracking a blood-chain whip at the thralls (Torture Chamber, Thrall master)"
+ },
+ {
+  "id": "dragonkin-man/polearm",
+  "path": "poses.work",
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with his feet together and his back straight, the halberd leaning upright against his side, pouring from one silver wine jug into a goblet held in his other claw, a regal look",
+   "a": "the jug tipped, wine pouring into the goblet",
+   "b": "the goblet offered out to the right, a regal nod"
+  },
+  "why": "work redo (audit: his own ambition, not a base job): pouring wine for the guild masters (Guild Hall, Steward)"
+ },
+ {
+  "id": "human-man/leadership",
+  "path": "poses.work",
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with his feet apart, the banner pole planted upright in his right fist, the rolled map tucked under his left arm, roaring the cadence to drilling recruits off to the right",
+   "a": "a roared count, his mouth wide",
+   "b": "the banner pole thumped on the ground on the beat, a jovial grin"
+  },
+  "why": "work redo (audit: campaign planning, not one of the listed jobs): calling cadence for the drill (Training Ground, Trainer)"
+ },
+ {
+  "id": "wolfkin-man/elemental-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with his feet apart, the iron staff leaning upright against his side, holding one hiring contract up in one paw, sealing it with the glowing thumb of his other paw, a tired stare",
+   "a": "the glowing thumb pressed to the parchment",
+   "b": "the scorched seal blown on, a tired nod"
+  },
+  "why": "work redo (audit: campaign planning, not one of the listed jobs): sealing hiring contracts (Inn, Recruiter)"
+ },
+ {
+  "id": "elf-man/holy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with his feet apart, the spear of light held upright in his right hand, its butt by his toe, waving new recruits in to the right with his other arm, an eager grin",
+   "a": "the arm waved at shoulder height, calling out",
+   "b": "the arm swept in toward the door, a beaming earnest grin"
+  },
+  "why": "work redo (audit: rehearsal): waving in recruits (Inn, Recruiter)"
+ },
+ {
+  "id": "catkin-woman/polearm",
+  "path": "poses.work",
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing straight with her feet a stride apart, the glaive upright in one gloved hand, its butt by her front boot, blowing one silver drill whistle to call the drill, a cold stare",
+   "a": "the whistle lifted to her lips",
+   "b": "a sharp blast, her gloved hand chopping to the right"
+  },
+  "why": "work redo (audit: guard duty): whistling the drill for recruits (Training Ground, Trainer)"
+ },
+ {
+  "id": "catkin-woman/spirit-nature",
+  "path": "poses.work",
+  "new": {
+   "trade": "Nature",
+   "pose": "standing with her feet planted apart, the bone-hung staff leaning upright against her side, cutting ripe wheat with a small sickle, the white tiger spirit sitting at her feet, a calm look",
+   "a": "a handful of wheat gathered, the sickle set at the stalks",
+   "b": "the stalks cut, laid in the crook of her arm, the tiger watching"
+  },
+  "why": "work redo (audit: foraging (Survival)): harvesting wheat with a sickle (Farm, Farmer)"
+ },
+ {
+  "id": "human-woman/spirit-nature",
+  "path": "poses.work",
+  "new": {
+   "trade": "Nature",
+   "pose": "standing with her feet apart, the bone-hung staff leaning upright against her side, the glowing fox spirit at her feet, picking ripe apples into one small basket on her arm",
+   "a": "one red apple plucked at head height",
+   "b": "dropped in the basket, a sneaky greedy bite"
+  },
+  "why": "work redo (audit: foraging (Survival)): picking apples (Farm, Farmer: fruit)"
+ },
+ {
+  "id": "human-woman/nature",
+  "path": "poses.work",
+  "new": {
+   "trade": "Nature",
+   "pose": "standing with her feet together, the willow staff upright in her right hand with the bog-lantern swaying, tipping one small watering can over a row of seedlings at her feet",
+   "a": "the can tipped, water pouring",
+   "b": "the can righted, a sweet motherly smile"
+  },
+  "why": "work redo (audit: foraging (Survival)): watering seedlings (Garden, Gardener)"
+ },
+ {
+  "id": "wolfkin-man/blood-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Nature",
+   "pose": "crouched on his heels on bare paws, cutting one ripe pumpkin from its vine with the jagged bone dagger, the small blood-orange moon hovering by his ear, lighting the patch",
+   "a": "the dagger sawing the thick stem",
+   "b": "the pumpkin hefted in his other paw, a gleeful grin"
+  },
+  "why": "work redo (audit: foraging (Survival)): harvesting pumpkins (Farm, Farmer: vegetables)"
+ },
+ {
+  "id": "elf-man/spirit-nature",
+  "path": "poses.work",
+  "new": {
+   "trade": "Nature",
+   "pose": "standing on bare feet apart, the root staff leaning upright against his side, hoeing a furrow with a wooden hoe, the knee-high glowing spirit badger grumbling by his feet",
+   "a": "the hoe lifted to chest height",
+   "b": "the hoe chopped into the soil, the badger grumbling at the dirt"
+  },
+  "why": "work redo (audit: herbalism, not growing): hoeing a furrow (Farm, Farmer)"
+ },
+ {
+  "id": "human-man/bow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Nature",
+   "pose": "kneeling on one knee, the longbow laid on the ground beside him, planting one young oak sapling in the soil at his knee, pressing the earth round it, a quiet look",
+   "a": "the sapling set upright in its hole",
+   "b": "the soil pressed down with both hands, a quiet nod"
+  },
+  "why": "work redo (audit: feeding wild birds, not farming): planting a sapling (Garden, Gardener)"
+ },
+ {
+  "id": "dragonkin-man/bow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with his feet apart, side-on to the right, the longbow slung diagonally across his back, plucking one shot duck held by its feet, feathers drifting, a bored look",
+   "a": "a pinch of feathers plucked from the breast",
+   "b": "the feathers flicked away drifting, a bored sigh"
+  },
+  "why": "work redo (audit: a camp chore, gathers nothing): plucking a game bird (Hunter's Lodge: meat)"
+ },
+ {
+  "id": "dragonkin-woman/natural-weapons",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, her tail lashing, one small hide held up taut in her left hand, scraping it clean with the long claws of her right, a flushed scowl",
+   "a": "the claws set at the top of the hide",
+   "b": "the claws dragged down, scraps falling, a huffy pout"
+  },
+  "why": "work redo (audit: a camp chore, gathers nothing): scraping a hide with her claws (Hunter's Lodge: hides)"
+ },
+ {
+  "id": "elf-man/draconic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with his feet apart, the long spear leaning upright against his side, tying one bundle of fresh herbs by the stems with twine to hang and dry, a dreamy look",
+   "a": "the twine wound round the stems",
+   "b": "the knot pulled, the bundle held up, a soft smile"
+  },
+  "why": "work redo (audit: a camp chore, gathers nothing): bundling herbs to dry (Hunter's Lodge: herbs)"
+ },
+ {
+  "id": "human-woman/unorthodox-ranged",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, both boomerangs hooked in her belt, threading one fresh fish by its gills onto a cord of caught fish held in her other hand, a cool look",
+   "a": "the cord pushed through the fish's gills",
+   "b": "the fish slid down onto the string, a cool nod"
+  },
+  "why": "work redo (audit: a camp chore, gathers nothing): stringing the catch (Hunter's Lodge: fish)"
+ },
+ {
+  "id": "human-woman/survival",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the long hunting spear leaning upright against her side, cutting wild mushrooms into one small basket with the hunting knife, a faint knowing smile",
+   "a": "the hunting knife set at one mushroom stem",
+   "b": "the mushroom dropped into the basket, a faint smile"
+  },
+  "why": "work redo (audit: a camp chore, gathers nothing): gathering mushrooms (Hunter's Lodge: herbs)"
+ },
+ {
+  "id": "wolfkin-woman/faith",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her bare feet apart, the gourd at her hip, prising one wild root out of the soil with the tip of her pilgrim's staff, a serene look",
+   "a": "the staff tip pushed into the soil",
+   "b": "the root levered up and held up, a delighted smile"
+  },
+  "why": "work redo (audit: a camp chore, gathers nothing): digging wild roots (Hunter's Lodge: herbs)"
+ },
+ {
+  "id": "wolfkin-woman/natural-weapons",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, her tail wagging, holding one hare up by its hind legs at chest height, peeling its pelt down with the claws of her other hand, a wild grin",
+   "a": "the claws hooked in at the hind legs",
+   "b": "the pelt peeled down, a happy grin"
+  },
+  "why": "work redo (audit: a camp chore, gathers nothing): skinning a hare with her claws (Hunter's Lodge: hides)"
+ },
+ {
+  "id": "elf-man/polearm",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the glaive laid on the ground beside him, lacing one goat hide onto a small wooden stretching frame at his knee with cord, calm and patient",
+   "a": "the cord threaded through the hide's edge",
+   "b": "the cord pulled taut, the hide stretched flat, a calm nod"
+  },
+  "why": "work redo (audit: pitching camp): lacing a hide onto a stretching frame (Hunter's Lodge: hides)"
+ },
+ {
+  "id": "wolfkin-man/animal-companion",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing loose with his feet apart, the staff leaning upright against his side, picking wild berries into one small basket in the crook of his arm, the knee-high wolverine begging at his boots",
+   "a": "one berry picked at chest height",
+   "b": "one berry dropped down to the wolverine, a shy smile"
+  },
+  "why": "work redo (audit: pitching camp): picking wild berries (Hunter's Lodge: herbs)"
+ },
+ {
+  "id": "catkin-woman/survival",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "crouched on her heels, the ash staff laid beside her and the hunting knife at her hip, baiting one small wicker fish trap with a worm, ears twitching, eyes darting",
+   "a": "the worm pushed into the trap's mouth",
+   "b": "the trap set down at her feet, a nervous glance"
+  },
+  "why": "work redo (audit: close to the Work Yard's drawing water): baiting a fish trap (Hunter's Lodge: fish)"
+ },
+ {
+  "id": "catkin-woman/animal-companion",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, the big grey lynx sitting at her boots, taking one white ptarmigan from its jaws and holding it up by the feet, a wry little smile",
+   "a": "the bird taken from the lynx's jaws",
+   "b": "held up to look it over, a scratch for the lynx"
+  },
+  "why": "work redo (audit: makes gear): taking the catch from her hunting lynx (Hunter's Lodge: meat)"
+ },
+ {
+  "id": "elf-woman/survival",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "crouched on her bare heels, the waterskin at her hip, filleting one river fish held flat on her palm with the hunting knife, a dry look",
+   "a": "the hunting knife run along the spine",
+   "b": "one fillet lifted off clean, a dry nod"
+  },
+  "why": "work redo (audit: rope-making (Crafting)): filleting fish (Hunter's Lodge: fish)"
+ },
+ {
+  "id": "orc-woman/survival",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her bare feet apart, the hatchet in her rope belt, the fishing spear held upright in both hands point-down, jabbing at the fish by her feet, a sunny grin",
+   "a": "the spear poised point-down, eyes on the water",
+   "b": "jabbed down, one fish wriggling on its tip"
+  },
+  "why": "work redo (audit: a craft): spear fishing (Hunter's Lodge: fish)"
+ },
+ {
+  "id": "orc-woman/throwing",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, the javelin quiver on her back, one javelin planted upright with a fresh hare speared on its tip, sliding it off, a cocky grin",
+   "a": "the hare gripped on the javelin's tip",
+   "b": "pulled off and held up by the ears, a cocky grin"
+  },
+  "why": "work redo (audit: her own weapon): bringing in a hare from the hunt (Hunter's Lodge: meat)"
+ },
+ {
+  "id": "orc-woman/unorthodox-ranged",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet planted wide, the harpoon leaning upright against her side, gutting one big cod held by the gills with a small knife, a booming grin",
+   "a": "the knife set at the cod's throat",
+   "b": "drawn down its belly, a booming laugh"
+  },
+  "why": "work redo (audit: gear upkeep): gutting a big fish (Hunter's Lodge: fish)"
+ },
+ {
+  "id": "wolfkin-man/unorthodox-ranged",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with his feet apart, the harpoon standing upright beside him, rubbing a fistful of coarse salt into one split fish laid open on his other paw, a broad salty grin",
+   "a": "a fistful of salt scattered over the fish",
+   "b": "the salt rubbed in with his thumb, a satisfied nod"
+  },
+  "why": "work redo (audit: gear upkeep): salting fish (Hunter's Lodge: fish)"
+ },
+ {
+  "id": "human-woman/two-handed-graceful",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, the nodachi slung on her back, flicking one small hand net out low to the right to catch fish, a lazy smile",
+   "a": "the net gathered in one hand at her hip",
+   "b": "the net flung out low to the right, spreading wide"
+  },
+  "why": "work redo (audit: reads as idle): casting a fishing net (Hunter's Lodge: fish)"
+ },
+ {
+  "id": "catkin-woman/dark-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with her feet together, the black grimoire floating open at her hip, weaving one strip of black linen on a small hand loom held at her waist, a haughty smirk",
+   "a": "the shuttle passed through the threads",
+   "b": "the weave beaten tight, a haughty laugh"
+  },
+  "why": "work redo (audit: a hobby): weaving linen on a hand loom (Tailor)"
+ },
+ {
+  "id": "human-woman/unorthodox-spirit",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "sitting on her heels, the knee-high wooden marionette slumped beside her knee with its strings slack, scrubbing the captain's shirt on a small washboard propped against her knees, a sweet smile",
+   "a": "the shirt pushed down the washboard",
+   "b": "pulled back up, sniffed, a sweet blush"
+  },
+  "why": "work redo (audit: her own puppet): scrubbing a shirt on a washboard (Laundry, Launderer)"
+ },
+ {
+  "id": "wolfkin-man/tailoring",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with his feet apart, one hip cocked, the silver shears tucked in his vest pocket, stitching a sleeve onto one shirt held up at chest height, a smug look",
+   "a": "the needle drawn through with a flourish",
+   "b": "the shirt held up and admired, a smug smirk"
+  },
+  "why": "work redo (audit: vanity piece): sewing a shirt (Tailor)"
+ },
+ {
+  "id": "wolfkin-woman/single-weapon",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with her weight on one hip, the curved sabre sheathed at her hip, snapping one wet white shirt out straight to hang, then smoothing it flat, a perfectionist frown",
+   "a": "the shirt held out at chest height, snapped straight",
+   "b": "smoothed flat with one hand, chin up"
+  },
+  "why": "work redo (audit: a weapon trick): shaking out washing to hang (Laundry, Launderer)"
+ }
+]

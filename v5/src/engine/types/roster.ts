@@ -3,6 +3,7 @@
 
 import type { AbilityModName, Attr, BattleSkill, DamageType, QualityGroup, RelicTrait, RelicType, SkillName, TraitKind, WorkSkill } from '../data/content';
 import type { RelicSlotRef, Want } from './base';
+import type { BarkOn } from './core';
 
 /** 1–5 in half steps (D-0298). */
 export type Star = number;
@@ -66,6 +67,7 @@ export interface Merc {
   worn?: WornEffect | null; // D-0431: what its equipped relic adds, a derived read of Relic.slot kept by base's syncWorn after every step
   speech?: string;         // D-0358: optional phrasing habit; empty means ordinary speech
   speechExamples?: string[]; // D-0361: two distinct short remarks
+  barks?: Partial<Record<BarkOn, string[]>>; // D-0625, D-0626: two lines each for being given a job, sent on a quest, given a relic (the recruit call); absent or empty: the stock lines
   greeting?: string;       // D-0594: its first words to the leader on meeting (the recruit call); absent: the stock line (dialogue's greetingOf)
   speechExample?: string;  // legacy saves/queued replies; retained until a new pair is generated
   persona?: string;        // D-0339, D-0618: the archetypes and maybe one word ("Tsundere ice queen with a good heart"); optional for older saves
@@ -161,6 +163,7 @@ export interface Relic {
   traits: RelicTrait[];    // 0–2, unaimed, binary (forge.md rule 6)
   slot: RelicSlotRef | null; // where it sits: the ONE source of truth for relic placement (base's relicIn reads it)
   text: string;            // the Material's line (D-0304: the reveal never contradicts it), or the AI's flavor line
+  forged?: { week: number; by?: string }; // D-0630: the week it was forged and the smith (the report's rare-relic note); absent for a prize or an older save
 }
 
 /** The forge screen's picks so far (forge.md rules 2–4): what `fgo` would forge. `skill` null: unaimed (random, usually a Skill lean). */

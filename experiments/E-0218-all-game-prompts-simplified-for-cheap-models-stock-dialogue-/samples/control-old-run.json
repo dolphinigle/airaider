@@ -1,0 +1,438 @@
+[
+  {
+    "id": "run-s1",
+    "out": {
+      "n2": {
+        "before": [
+          {
+            "speaker": "actor",
+            "text": "Fascinating growth. Let me study it carefully."
+          }
+        ]
+      },
+      "n4": {
+        "before": [
+          {
+            "speaker": "m1",
+            "text": "The Grave Lord awaits. Fascinating specimen, truly!"
+          }
+        ]
+      }
+    },
+    "bad": []
+  },
+  {
+    "id": "run-after-s1",
+    "out": {
+      "n2": {
+        "after": [
+          {
+            "speaker": "m1",
+            "text": "Fascinating! The specimens behaved exactly as I predicted."
+          }
+        ]
+      },
+      "n4": {
+        "after": [
+          {
+            "speaker": "m1",
+            "text": "Grave Lord, defeated! Science wins again!"
+          }
+        ]
+      },
+      "reward": {
+        "m1": {
+          "end": "Splendid data, and a full purse besides!",
+          "retreat": "Premature! My experiments were incomplete!"
+        }
+      }
+    },
+    "bad": []
+  },
+  {
+    "id": "run-s2",
+    "out": {
+      "n3": {
+        "before": [
+          {
+            "speaker": "m1",
+            "text": "Such fine shards and drones, please spare me."
+          }
+        ]
+      },
+      "n4": {
+        "before": [
+          {
+            "speaker": "m1",
+            "text": "Mighty Colossus, you honor us with your size."
+          }
+        ]
+      }
+    },
+    "bad": []
+  },
+  {
+    "id": "run-after-s2",
+    "out": {
+      "n3": {
+        "after": [
+          {
+            "speaker": "m1",
+            "text": "Fine work, friends. Those drones never stood a chance."
+          }
+        ]
+      },
+      "n4": {
+        "after": [
+          {
+            "speaker": "m1",
+            "text": "The Colossus falls! I just got lucky, truly."
+          }
+        ]
+      },
+      "reward": {
+        "m1": {
+          "end": "Such a fine purse. You all earned it.",
+          "retreat": "Wise choice, friends. Better to walk away."
+        }
+      }
+    },
+    "bad": []
+  },
+  {
+    "id": "run-s3",
+    "out": {
+      "n3": {
+        "before": [
+          {
+            "speaker": "actor",
+            "text": "Watch me crack this rock like a legend."
+          }
+        ]
+      },
+      "n4": {
+        "before": [
+          {
+            "speaker": "m1",
+            "text": "A Lich? I've bested worse before breakfast."
+          }
+        ]
+      }
+    },
+    "bad": []
+  },
+  {
+    "id": "run-after-s3",
+    "out": {
+      "n3": {
+        "after": [
+          {
+            "speaker": "m1",
+            "text": "Rich vein, and I found it first!"
+          }
+        ]
+      },
+      "n4": {
+        "after": [
+          {
+            "speaker": "m1",
+            "text": "Bow to Edda, bony Lich! Finished!"
+          }
+        ]
+      },
+      "reward": {
+        "m1": {
+          "end": "Sing of me; the Lich fell to Edda!",
+          "retreat": "Fine, we leave. The dead can wait."
+        }
+      }
+    },
+    "bad": []
+  },
+  {
+    "id": "run-s4",
+    "out": {
+      "n1": {
+        "before": [
+          {
+            "speaker": "m1",
+            "text": "Dreadful creatures. Hopefully their bones carry something valuable."
+          }
+        ]
+      },
+      "n4": {
+        "before": [
+          {
+            "speaker": "m1",
+            "text": "A Lich? Its hoard had better be worth it."
+          }
+        ]
+      }
+    },
+    "bad": [
+      "n1.before.0",
+      "n1.before"
+    ]
+  },
+  {
+    "id": "run-after-s4",
+    "out": {
+      "n1": {
+        "after": [
+          {
+            "speaker": "m1",
+            "text": "Bones and mongrels. How terribly unrefined."
+          }
+        ]
+      },
+      "n4": {
+        "after": [
+          {
+            "speaker": "m1",
+            "text": "The Lich falls to me. Naturally."
+          }
+        ]
+      },
+      "reward": {
+        "m1": {
+          "end": "A full purse and a recruit. Splendid.",
+          "retreat": "This quarry is beneath me anyway. Leaving."
+        }
+      }
+    },
+    "bad": []
+  },
+  {
+    "id": "run-s5",
+    "out": {
+      "n2": {
+        "before": [
+          {
+            "speaker": "m1",
+            "text": "Stone, iron, and shards. Good, let them come."
+          }
+        ]
+      },
+      "n4": {
+        "before": [
+          {
+            "speaker": "m1",
+            "text": "The Warden Engine. Maybe this one finishes me."
+          }
+        ]
+      }
+    },
+    "bad": []
+  },
+  {
+    "id": "run-after-s5",
+    "out": {
+      "n2": {
+        "after": [
+          {
+            "speaker": "m1",
+            "text": "Pity. Still standing. Next one, then."
+          }
+        ]
+      },
+      "n3": {
+        "after": [
+          {
+            "speaker": "m1",
+            "text": "Talking never works. I prefer swinging."
+          }
+        ]
+      },
+      "n4": {
+        "after": [
+          {
+            "speaker": "m1",
+            "text": "Dead engine. And I'm still breathing. Odd."
+          }
+        ]
+      },
+      "reward": {
+        "m1": {
+          "end": "Part a purse, and a recruit. Fine.",
+          "retreat": "Running. Death can wait, apparently."
+        }
+      }
+    },
+    "bad": []
+  },
+  {
+    "id": "run-s6",
+    "out": {
+      "n3": {
+        "before": [
+          {
+            "speaker": "actor",
+            "text": "Ash-choked rock! Fascinating. I'll dig it out."
+          }
+        ]
+      },
+      "n4": {
+        "before": [
+          {
+            "speaker": "m1",
+            "text": "A Lich! Marvelous! Let's dissect it!"
+          }
+        ]
+      }
+    },
+    "bad": []
+  },
+  {
+    "id": "run-after-s6",
+    "out": {
+      "n3": {
+        "after": [
+          {
+            "speaker": "m1",
+            "text": "Ha! The ore sings. Pure, glorious ash-iron!"
+          }
+        ]
+      },
+      "n4": {
+        "after": [
+          {
+            "speaker": "m1",
+            "text": "The Lich is dust! Science wins again!"
+          }
+        ]
+      },
+      "reward": {
+        "m1": {
+          "end": "A full purse and a recruit! Marvelous results!",
+          "retreat": "Retreat? Fine, but I wanted more data."
+        }
+      }
+    },
+    "bad": []
+  },
+  {
+    "id": "run-v-check",
+    "out": {
+      "n1": {
+        "before": [
+          {
+            "speaker": "actor",
+            "text": "Something's blocking the way. Let me look."
+          }
+        ]
+      },
+      "n3": {
+        "before": [
+          {
+            "speaker": "m2",
+            "text": "Bandits ahead. Good. I'm ready."
+          }
+        ]
+      },
+      "n4": {
+        "before": [
+          {
+            "speaker": "m3",
+            "text": "That's the Warlord, isn't it? Sorry..."
+          }
+        ]
+      }
+    },
+    "bad": []
+  },
+  {
+    "id": "run-after-v-squad",
+    "out": {
+      "n1": {
+        "after": [
+          {
+            "speaker": "m2",
+            "text": "Fixed it. Ugly, but it'll hold."
+          },
+          {
+            "speaker": "m3",
+            "text": "Oh. That's actually good. Thank you."
+          }
+        ]
+      },
+      "n3": {
+        "after": [
+          {
+            "speaker": "m1",
+            "text": "Tess... I couldn't reach her."
+          },
+          {
+            "speaker": "m2",
+            "text": "Not your fault. Boss, sit down. Ribs."
+          }
+        ]
+      },
+      "n4": {
+        "after": [
+          {
+            "speaker": "m2",
+            "text": "Good swing. Warlord's finished."
+          },
+          {
+            "speaker": "m1",
+            "text": "That one was for Tess."
+          }
+        ]
+      },
+      "reward": {
+        "m1": {
+          "end": "We bring her name home with us.",
+          "retreat": "Enough. We pull back, together."
+        },
+        "m2": {
+          "end": "Purse is full. Still feels empty.",
+          "retreat": "Not worth it. Pull out."
+        },
+        "m3": {
+          "retreat": "Sorry, can we go home now?"
+        }
+      }
+    },
+    "bad": []
+  },
+  {
+    "id": "run-after-v-pair",
+    "out": {
+      "n3": {
+        "after": [
+          {
+            "speaker": "m2",
+            "text": "I'm still standing... I think. Sorry."
+          },
+          {
+            "speaker": "m1",
+            "text": "Stay behind me, Tess."
+          }
+        ]
+      },
+      "n4": {
+        "after": [
+          {
+            "speaker": "m2",
+            "text": "Is it over? Ines, you did it!"
+          },
+          {
+            "speaker": "m1",
+            "text": "It is done. Well fought, Tess."
+          }
+        ]
+      },
+      "reward": {
+        "m1": {
+          "end": "Good company. Glad you came, Tess.",
+          "retreat": "Not today. We go home."
+        },
+        "m2": {
+          "end": "We did it? Sorry, I'm just surprised.",
+          "retreat": "Yes, please, let's go. Sorry."
+        }
+      }
+    },
+    "bad": []
+  }
+]

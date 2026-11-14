@@ -74,6 +74,18 @@ export function rungsPaid(s: GameState): number {
   return p.rungs;
 }
 
+/** D-0629: the company's standing at `rungs` rungs paid: its name, its place (0 the lowest) and how high it is in words (no digits:
+ *  the report prompt says it). The names and bands are P.prestige.standings. */
+export interface Standing { name: string; index: number; height: string }
+export function standingAt(rungs: number): Standing {
+  const t = P.prestige.standings;
+  let i = 0;
+  while (i + 1 < t.length && rungs >= t[i + 1]![0]) i++;
+  const q = i / Math.max(1, t.length - 1);
+  return { name: t[i]![1], index: i, height: q < 0.25 ? 'one of the lowest' : q < 0.55 ? 'a middling one' : q < 0.8 ? 'a high one' : 'among the highest' };
+}
+export const standingOf = (s: GameState): Standing => standingAt(rungsPaid(s));
+
 export interface RungView { at: number; reward: string; left: number; prize: boolean }
 /**
  * The next rung and how far held is from it, and (D-0426 item 4) the next big prize when the next rung is a small one: the top

@@ -4,7 +4,7 @@
 
 import type { MaterialReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
-import { SYSTEM, gloss, list, obj, str, strEnum, typeWord, type Schema } from './common';
+import { LINE, SYSTEM, gloss, list, obj, str, strEnum, typeWord, type Schema } from './common';
 
 const ASK: Record<string, string> = { Style: 'its look', Element: 'the power it carries', Attribute: 'what it lends whoever bears it' };
 const ATTR: Record<string, string> = { STR: 'strength', DEX: 'deftness', INT: 'wits', CHA: 'charm', CON: 'toughness' };
@@ -24,8 +24,8 @@ export function materialPrompt(r: MaterialReq): AiPrompt {
     props[k] = strEnum(q.deal);
   }
   lines.push(
-    `name: what the forge shelf calls it, one to three plain words: the stuff it is${r.found ? '' : ` (${r.stuff})`}, with a word for its look or what it carries.`,
-    'line: the flavor text under the name, one short sentence on how it looks or feels, plain and a little wry.',
+    `name: one to three words: the stuff it is${r.found ? '' : ` (${r.stuff})`}, with a word for its look or what it carries.`,
+    LINE,
   );
   props.name = str; props.line = str;
   return { name: 'material', system: SYSTEM, user: lines.join('\n'), schema: obj(props) };

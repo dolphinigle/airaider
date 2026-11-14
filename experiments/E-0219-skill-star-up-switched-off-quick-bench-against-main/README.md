@@ -2,10 +2,10 @@
 id: E-0219
 title: Skill Star-up switched off: quick bench against main
 date: 2026-11-15
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: With Skill Star-up switched off (D-0632), does losing star growth and its gold sink break quest odds, deaths, gold or the Prestige ladder over 120 weeks?
-verdict:                  # one line, filled in when done: the answer
+verdict: Nothing breaks without star growth (6 seeds x 120 weeks): hard quests 90% won, no deaths, the same Prestige, gold no higher; no number tuned
 decisions: [D-0632]           # decisions it led to or proposed, e.g. [D-0005]
 commit: code/no-starup
 ---
@@ -48,7 +48,7 @@ Key observations:
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+Switching Skill Star-up off (D-0632) breaks nothing: over six seeds and 120 weeks the quests are won as often or a little more (easy 100, medium 95, hard 90%; weeks 61 to 120: 100 / 96 / 94), nobody dies, the Prestige ladder ends at the same rung (38.2) and gold at the end is no higher (1,692 against 1,918). Star-up was a small sink (93 steps, 2 to 4% of home spending, nothing above two and a half stars). No number is tuned. Merged to main 2026-11-15.
 
 ## Next
 

@@ -30,6 +30,12 @@ export function recruitSamples(r: RecruitReq, skip?: string): { greets: GoldSamp
   return { greets: order('greet', ok).slice(0, 2), cards: order('card', ok.filter(g => g.card)).slice(0, 1) };
 }
 
+/** D-0624: one everyday remark dealt by hash per call, each on a different subject (work, food, a squadmate, the camp, an animal,
+ *  gear, sleep, the road), so the second small-talk line stops defaulting to the weather (E-0215 round 6: 15 of 30 about rain) */
+export const REMARKS = ['Got the fence fixed. Took all morning.', 'Whoever made the porridge, thank you.', 'My tentmate snores all night.',
+  'Somebody left the gate open again.', 'That grey mule bit me.', 'My boots are falling apart.', 'I slept badly. The cot creaks.',
+  'My feet hurt from all that walking.'];
+
 /** `skip`: a gold id whose own lines stay out of the deal (the lab, so a round is not an echo of the gold) */
 export function recruitPrompt(r: RecruitReq, skip?: string): AiPrompt {
   const props: Record<string, Schema> = {}, who = `${r.race} ${r.gender}`, { greets, cards } = recruitSamples(r, skip);
@@ -59,17 +65,20 @@ export function recruitPrompt(r: RecruitReq, skip?: string): AiPrompt {
     'persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.',
     'speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".',
     r.captive
-      ? `speechExamples: two plain everyday remarks in their tone, three to eight words each, no numbers, as "Fine. I will go." or "Oh, lovely, soup again!"${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`
-      : `speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`,
+      ? `speechExamples: two plain everyday remarks in their tone, three to eight words each, no numbers, as "Fine. I'll go." or "Oh, lovely, soup again!"${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`
+      : `speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then an everyday remark like the Remark below.${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`,
     // D-0620, D-0622: the first words a real person says to a stranger, the name dealt (D-0614). D-0613: a captive has no greeting
     ...(r.captive ? [] : [
-      `greeting: their first words to the leader, a stranger: ${r.named ? 'their first name, ' : ''}one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.`,
+      // D-0624: an unnamed greeting starts from what they do (E-0215 round 6: 5 of 14 unnamed said their name anyway)
+      `greeting: their first words to the leader, a stranger${r.named ? ': their first name, then' : ', starting with'} one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.`,
+      // D-0625, D-0626: two short lines each for the three things the player does to them again and again
+      'lines: what they say when given a job, sent on a quest, or given an item: two of each, three to seven words, plain, not about any one job, quest or item, as "Fine. I\'ll get started."',
     ]),
     'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.',
     'Bio and speech fit in a hundred forty characters. Examples from other characters:',
     'Bio: A border guide who led caravans and smugglers through the marshes for a price.',
-    ...(r.captive ? [] : [...greets.map(g => `Greeting (${g.persona}): ${g.greeting}`), ...cards.map(g => `Card line (${g.persona}): ${g.card}`)]),
+    ...(r.captive ? [] : [...greets.map(g => `Greeting (${g.persona}): ${g.greeting}`), ...cards.map(g => `Card line (${g.persona}): ${g.card}`), `Remark: ${REMARKS[hash(`${r.ref}:${r.initial}:remark`) % REMARKS.length]}`]),
   );
-  Object.assign(props, { room: strEnum(r.styles), background: str, name: str, archetypes: arr(strEnum(r.archetypes.map(x => x.name)), 2, 1), persona: str, speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str, ...(r.captive ? {} : { greeting: str }) });
+  Object.assign(props, { room: strEnum(r.styles), background: str, name: str, archetypes: arr(strEnum(r.archetypes.map(x => x.name)), 2, 1), persona: str, speech: str, speechExamples: arr(str, P.ai.speechExamples), bio: str, ...(r.captive ? {} : { greeting: str, lines: obj({ job: arr(str, 2), quest: arr(str, 2), gift: arr(str, 2) }) }) });
   return { name: 'recruit', system: 'You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.', user: lines.join('\n'), schema: obj(props) };
 }

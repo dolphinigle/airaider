@@ -3,7 +3,10 @@
 // (weeklyXp's own amount: 0 with the bar full or frozen) and its week; 2–3 stock comments go to the most notable weeks, the same
 // on a replay.
 import { describe, expect, it } from 'vitest';
-import { P, choices, jobOf, newGame, reportTalk, skillCap, step, weekNotes, xpToNext } from '../src/engine';
+import { P, choices, jobOf, newGame, reportTalk, rungsPaid, skillCap, standingAt, step, weekNotes, xpToNext } from '../src/engine';
+import { reportPrompt } from '../src/ai/prompts/report';
+import { reportRequest } from '../src/engine/text';
+import { seasonAt } from '../src/engine/calendar';
 import { JOBS } from '../src/engine/data';
 import { renderScreen, textChoices } from '../src/cli/screen';
 import { resolveWeek } from '../src/engine/week';
@@ -125,7 +128,7 @@ describe('the week\'s notes (D-0600, D-0607)', () => {
   it('a week with a ticket found and a rich quest picks those over routine work, spoken by the squad', () => {
     const { s, squad } = questWeek(300, 100), notes = weekNotes(s, s.report!, squad, []);
     expect(notes.slice(0, 2).map(n => n.kind)).toEqual(['ticket', 'rich']);
-    expect(notes[0]!.why).toBe('found a rare recruit ticket');
+    expect(notes[0]!.why).toBe('found a talented potential recruit'); // E-0218 G, D-0630: a 3★ find is talented
     for (const n of notes.slice(0, 2)) expect(squad).toContain(n.unit);
     expect(notes.some(n => n.kind === 'work')).toBe(false);
     expect(weekNotes(s, s.report!, squad, [])).toEqual(notes); // the same on a replay
@@ -184,5 +187,57 @@ describe('the report\'s one dialogue section (D-0590, D-0600)', () => {
     const req = s.ai.requests.find(x => x.kind === 'report');
     if (req?.kind !== 'report') throw new Error('no report request');
     expect(req.speakers.map(x => [x.unit, x.about])).toEqual(s.report!.notes!.map(n => [n.unit, n.why]));
+  });
+});
+
+describe('D-0629, D-0630: more to talk about at the end of the week', () => {
+  /** week 3 resolved, no quest, every bar empty: a plain week to add one thing to */
+  const plainWeek = (): GameState => { const s = clone(planAt(3)); for (const m of s.roster.mercs) m.xp = 0; resolveWeek(s, [], []); if (s.events) s.events.active = []; return s; };
+  const kinds = (s: GameState, evs: Parameters<typeof weekNotes>[3] = []) => weekNotes(s, s.report!, [], evs);
+  const one = (s: GameState, kind: string, evs: Parameters<typeof weekNotes>[3] = []) => kinds(s, evs).find(n => n.kind === kind);
+  it('a shortage, a good about to run out, a finished request, the week\'s event and the season each make a note', () => {
+    let s = plainWeek();
+    expect(one(s, 'shortage', [{ t: 'shortage', good: 'flour/grain', text: '' }])?.why).toBe('saw the company run out of flour');
+    s = plainWeek(); s.report!.used = { water: 3 }; s.report!.net = { water: -3 }; s.stock.water = 4;
+    expect(one(s, 'runout')?.why).toBe('saw the water will run out in a week or two');
+    s = plainWeek(); s.contracts = { ...(s.contracts ?? {}), offers: [{ id: 'o1', kind: 'supply', client: 'the miller', status: 'done', result: 'Delivered.' }] } as never;
+    expect(one(s, 'request')?.why).toBe('saw the company finish a request for the miller');
+    s = plainWeek(); s.events = { ...(s.events ?? {}), active: [{ id: 'free.recruit' }] } as never;
+    expect(one(s, 'event')?.why).toMatch(/^lived through the week's event, Wandering Sellsword: a sellsword turns up/);
+    s = plainWeek();
+    const se = seasonAt(s, s.report!.week), want = se.week === 1 || se.week === se.weeks;
+    expect(!!one(s, 'season')).toBe(want);
+  });
+  it('a rare relic forged, a rare find at the Inn, and a newcomer with how talented it is', () => {
+    let s = plainWeek();
+    s.roster.relics.push({ id: 'rx', name: 'Moon Pick', type: 'Tool', star: 4, level: 5, craftsmanship: 4.5, qualities: [], traits: [], slot: null, text: '', forged: { week: s.report!.week, by: s.roster.mercs[0]!.id } });
+    expect(one(s, 'forged')).toMatchObject({ why: 'saw a fine tool forged, Moon Pick', unit: s.roster.mercs[0]!.id });
+    s = plainWeek();
+    s.roster.tickets.push({ id: 'ti', kind: 'captive', star: 4.5, level: 3, leans: [], text: 'Stranger (captive): x', from: 'inn', week: s.report!.week });
+    expect(one(s, 'rare')?.why).toBe('heard of a captive worth a fortune at the Inn');
+    s = plainWeek(); const m = s.roster.mercs[0]!; m.joined = s.report!.week;
+    expect(one(s, 'newcomer')?.why).toMatch(/^is new to the company this week, (promising|talented|a rare talent)$/);
+  });
+  it('the standing: names lowest to highest by rungs paid, how high in words; a new standing is a big occasion several speak of, six bubbles at most', () => {
+    expect(standingAt(0)).toMatchObject({ name: 'Nobodies', index: 0, height: 'one of the lowest' });
+    expect(standingAt(6).name).toBe('Talk of the Town');
+    expect(standingAt(100)).toMatchObject({ name: 'Living Legends', height: 'among the highest' });
+    const s = plainWeek();
+    while (s.roster.mercs.length < 7) s.roster.mercs.push({ ...clone(s.roster.mercs[0]!), id: `mx${s.roster.mercs.length}` });
+    s.base.prestige.rungs = 6;
+    const rung = { t: 'prestige' as const, held: 0, inUse: 0, milestone: true as const, text: '' };
+    s.report!.notes = kinds(s, [rung]);
+    const big = s.report!.notes.filter(n => n.kind === 'rung');
+    expect(big.length).toBe(P.ai.bigSpeakers);
+    expect(big[0]!.why).toBe(`saw the company rise to a new standing, ${standingAt(6).name}, ${standingAt(6).height}`);
+    expect(s.report!.notes.length).toBeLessThanOrEqual(P.ai.reportMax);
+    expect(new Set(big.map(n => n.unit)).size).toBe(big.length);
+    s.ai.requests = []; reportRequest(s);
+    const p = reportPrompt(s.ai.requests.find(r => r.kind === 'report') as never);
+    expect(p.user).toContain('Speakers on the same thing are talking together');
+    expect(p.user.replace(/\bn\d+:/g, '')).not.toMatch(/\d/); // no digit in the user text but the n<k> keys
+    s.base.prestige.rungs = 7;
+    expect(kinds(s, [rung]).filter(n => n.kind === 'rung')).toHaveLength(1); // a small step: one speaker
+    expect(rungsPaid(s)).toBe(7);
   });
 });

@@ -56,7 +56,7 @@ export function findView(s: GameState, f: { kind: FindKind; ref: string }): Find
   const m = [...ro.met, ...ro.pens, ...ro.mercs, ...ro.thralls].find(x => x.id === f.ref);
   if (m) {
     const where = ro.met.includes(m) ? (m.captive ? 'just met: keep it in a pen, sell it or let it go' : 'just met: hire it or let it go') : ro.pens.includes(m) ? 'in the pens' : ro.thralls.includes(m) ? 'in the cells' : 'on the roster';
-    return { name: m.name, lines: [unitSummary(m), `Who they are: ${whoText(m)}`, `Ticket leans: ${leanResultsText(m.leans)}`, ...(m.backstory ? [m.backstory] : [])], where, unit: m };
+    return { name: m.name, lines: [unitSummary(m), `Who they are: ${whoText(m)}`, `Leans: ${leanResultsText(m.leans)}`, ...(m.backstory ? [m.backstory] : [])], where, unit: m };
   }
   const g = ro.materials.find(x => x.id === f.ref);
   if (g) return { name: `${g.name} ${starText(g.star)}`, lines: [materialSummary(g), ...(g.text ? [g.text] : [])], where: s.base.buildings.Smithy ? 'Materials: forge it at the Smithy' : 'Materials: forge it once a Smithy stands', material: g };

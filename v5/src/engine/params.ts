@@ -274,6 +274,11 @@ export const P = {
       gold: [20, 6] as [number, number],   // gold at rung k: a + b k
       goods: [6, 2] as [number, number],   // D-0426 item 4 (was wood): WP of goods at rung k (a + b k), paid in the base's next cost rung's material (P.base.costMaterials at its top tier; wood at T1)
     },
+    // D-0629 (the designer: "for prestige one do comment on WHAT prestige tier it is up. if its unnamed you should name them"): the
+    // company's standing by rungs paid, lowest to highest: [rungs paid at least, name]. Bands from the ladder's pace (buildingPerTier's
+    // note: about 25 rungs by week 60 and 37 to 39 by week 120), so the last is reached near the end of a long game. Tuned in play.
+    standings: [[0, 'Nobodies'], [1, 'A Name in the Village'], [3, 'Known in the Valley'], [6, 'Talk of the Town'], [10, 'A Respected Company'],
+      [14, 'A Famed Company'], [19, 'Renowned Across the Realm'], [25, 'Feared and Honoured'], [31, 'Legends'], [37, 'Living Legends']] as [number, string][],
     bonusShare: 0.2,         // D-0300: the unique bonus = 20% × max × x / (x + k)
     bonusK: { Library: 600, Colosseum: 2, Armory: 2, Museum: 2, Garden: 30, 'Guild Hall': 100 } as Record<string, number>, // sketch: k ≈ the stat around week 120 from balance.md's walk (Prestige in use ~600, goods made ~30 WP/wk, ~100 quests won, relic Craftsmanship ~2)
     research: {              // balance.md "Prestige cost"
@@ -765,6 +770,9 @@ export const P = {
     richQuest: 1.5,          // D-0600: a quest paying this many times the mean of the last richWeeks quests' gold is a rich quest the dialogue speaks of
     richWeeks: 4,            // D-0600
     moraleSwing: 1,          // D-0600: a Morale change this big in a week is something to talk about
+    bigSpeakers: 5,          // D-0629: on a big occasion (a death, a new Prestige standing) up to this many mercs speak of it
+    reportMax: 6,            // D-0629: the most bubbles a report holds (held mercs included), a big week's cap
+    rareStar: 4,             // D-0630: a find, a newcomer or a forged relic at this star or more is rare, something to talk about
   },
 };
 

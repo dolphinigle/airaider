@@ -1,0 +1,1287 @@
+######## quest-s1 (seed 1)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A quest card on the company's board. Foes: bandits, raiders and cultists. Place: the ash woods. The card may mention ferry or teeth, as things found there.
+
+mods: the fight twist that fits best, from: Thorns (foes that hurt whoever hits them), Single target (one big foe), Swarm (many weak foes), Evasive (foes that are hard to hit).
+checks: the two skills the squad uses on the way, fitting the place, from: Athletics (climbing and running), Leadership (leading people).
+foes: two different foe names, singular, one to three words each, as "Bone Hound".
+boss: the boss's name, one to three words, built on the word Fool.
+title: the card's headline, two to four words naming the foes, the place or the prize.
+hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: find what went missing. As: "Hunt the wolf that drags off the miller's goats!"
+drops: a line for each find, in this order: a common recruit; a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness). Each under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
+
+######## run-s1 (seed 1)
+=== system
+Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. Plain spoken words, three to eight words a bubble.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. For a check, speaker actor is whoever attempts it.
+
+Examples from another quest:
+n1 (fight with a bandit captain): Lior: Stay close, Isolde.
+n2 (Crafting check): actor: Give me a moment with this winch.
+
+=== user
+Quest: Hunt in the border fort. Undead foes gather near the border fort.
+Place: the border fort. Foes: the undead.
+Mercs:
+m1 Pell Crane: Mad scientist; Diligent.
+n2: Nature check; a fail costs reward, the quest goes on.
+n4: final fight, with the boss Grave Lord.
+
+######## run-after-s1 (seed 1)
+=== system
+Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
+
+The lines below say what happened at each step listed. after: one bubble said right after that step, about what just happened there to the speaker or a squadmate. A merc who went down still talks, hurt; a merc who died says nothing after that.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
+
+reward, for each merc: end: what they say on the way home about how it ended, as the End line says. retreat: what they say instead if the squad pulls out early.
+
+Examples from another quest:
+n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. Umber: Blasted lock. Sorry.
+reward: Lior end: Next round is on me, Isolde. / Lior retreat: We weren't ready.
+
+=== user
+Quest: Hunt in the border fort. Undead foes gather near the border fort.
+Place: the border fort. Foes: the undead.
+Mercs:
+m1 Pell Crane: Mad scientist; Diligent.
+n2 (Nature check): Pell tried it and pulled it off: more reward.
+n4 (final fight, with the boss Grave Lord): won; Pell landed the killing blow on the boss, Grave Lord; nobody got badly hurt.
+End: the quest was done; brought home the full purse.
+
+######## report-s1 (seed 1)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about what their line says, in the tone in brackets. They speak in order, so a later one may answer an earlier one.
+Lines from another company, for the level only:
+Hale (blunt): "We earned this one." Moss (cheerful): "Pay me first, Hale!"
+
+n1: Pell Crane (plain), who wanted to level up but Morale is too low.
+n2: Gale Pike (plain), who is new to the company this week.
+n3: Jory Ember (plain), who went without food.
+
+######## abilities-s1 (seed 1)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Rook Northway, a mercenary: wolfkin woman.
+Personality: Deceitful, Quiet.
+They fight as Magic: slow blasts that hit every foe.
+
+style: the flavour of their magic, from: Lightning, Fire, Unorthodox.
+element: what their magic deals, from: Lightning, Fire.
+weapon: the focus or weapon they fight with, two to four words, as "rune-cut staff", fitting the style.
+move: the move that fits them best:
+- Staggering Blast: knocks every foe's attack bar back
+- Quick Blasts: half the blast, twice as often
+- Blast: the biggest blast
+mods: the touch that shapes the move, from: Quick (faster), Potent (more damage).
+name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+######## abilities-plain-s1 (seed 1)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Tamsin Northway, a mercenary: wolfkin woman.
+Personality: Greedy, Kind.
+They have no fighting skill: in a fight they hit with their Smithing skill (metal and forges), one simple hit.
+
+name: a fantasy-skill name for that hit, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+######## forge-s1 (seed 1)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A relic just forged from Fire reed bundle: a tool.
+It carries fire power, toughness, help with Mining (digging and rock).
+It came out sturdy.
+
+name: two to four words naming what it is, with its look.
+line: one short sentence on how it looks or feels, a little wry.
+
+######## material-s1 (seed 1)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A rare material for the company's forge, first seen as a bundle of oily hides.
+It carries fire power, toughness.
+The forge could make it into a tool.
+It suits Mining (digging and rock) work.
+
+name: one to three words: the stuff it is, with a word for its look or what it carries.
+line: one short sentence on how it looks or feels, a little wry.
+
+######## theme-s1 (seed 1)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A building in a mercenary company's base: Work Yard, making wood. Its worker: Laborer, working with Athletics (climbing and running).
+The player's theme for it: "a moonlit grove tended by woodcutters".
+
+title: what a Laborer here is called under this theme, one to three words.
+flavor: one short sentence on how the place looks under this theme.
+traits: none, one or two worker traits that suit this place, from: Handsome, Lustful, Optimist, Scarred, Clumsy.
+style: the look a relic here should have, from: Gothic, Martial, Tropical.
+
+######## quest-s2 (seed 2)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A quest card on the company's board. Foes: eldritch horrors. Place: the old mill. The card may mention scarecrow or rope, as things found there.
+
+mods: the fight twist that fits best, from: Single target (one big foe), Regenerating (foes that heal), Thorns (foes that hurt whoever hits them), Swarm (many weak foes).
+checks: the two skills the squad uses on the way, fitting the place, from: Lore (old writing and riddles), Nature (plants and weather).
+foes: three different foe names, singular, one to three words each, as "Bone Hound".
+boss: the boss's name, one to three words, built on the word Matron.
+title: the card's headline, two to four words naming the foes, the place or the prize.
+hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: clear them out. As: "Hunt the wolf that drags off the miller's goats!"
+drops: a line for each find, in this order: a common recruit; a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness). Each under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
+
+######## run-s2 (seed 2)
+=== system
+Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. Plain spoken words, three to eight words a bubble.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
+
+An example from another quest:
+n1 (fight with a bandit captain): Lior: Stay close, Isolde.
+
+=== user
+Quest: Escort through the north road. Construct foes gather near the north road.
+Place: the north road. Foes: golems and clockwork.
+Mercs:
+m1 Pell Fallow: Flatterer; Humble, Brave.
+n3: fight with Golem Shard, Brass Drone.
+n4: final fight, with the boss Iron Colossus.
+
+######## run-after-s2 (seed 2)
+=== system
+Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
+
+The lines below say what happened at each step listed. after: one bubble said right after that step, about what just happened there to the speaker or a squadmate. A merc who went down still talks, hurt; a merc who died says nothing after that.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
+
+reward, for each merc: end: what they say on the way home about how it ended, as the End line says. retreat: what they say instead if the squad pulls out early.
+
+Examples from another quest:
+n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. Umber: Blasted lock. Sorry.
+reward: Lior end: Next round is on me, Isolde. / Lior retreat: We weren't ready.
+
+=== user
+Quest: Escort through the north road. Construct foes gather near the north road.
+Place: the north road. Foes: golems and clockwork.
+Mercs:
+m1 Pell Fallow: Flatterer; Humble, Brave.
+n3 (fight with Golem Shard, Brass Drone): won; nobody got badly hurt.
+n4 (final fight, with the boss Iron Colossus): won; Pell landed the killing blow on the boss, Iron Colossus.
+End: the quest was done; brought home the full purse and wood.
+
+######## report-s2 (seed 2)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about what their line says, in the tone in brackets. They speak in order, so a later one may answer an earlier one.
+Lines from another company, for the level only:
+Hale (blunt): "We earned this one." Moss (cheerful): "Pay me first, Hale!"
+
+n1: Pell Fallow (plain), who wanted to level up but Morale is too low.
+n2: Gale Vale (plain), who is new to the company this week.
+n3: Vane Ironside (plain), who went without food.
+
+######## abilities-s2 (seed 2)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Gale Thorne, a mercenary: wolfkin man.
+Personality: Quiet, Cruel.
+They fight as Magic: slow blasts that hit every foe.
+
+style: the flavour of their magic, from: Lightning, Fire, Elemental.
+element: what their magic deals, from: Lightning, Fire.
+weapon: the focus or weapon they fight with, two to four words, as "rune-cut staff", fitting the style.
+move: the move that fits them best:
+- Blast: the biggest blast
+- Withering Blast: foes it hits cannot heal for a while
+- Staggering Blast: knocks every foe's attack bar back
+mods: the touch that shapes the move, from: Guarded (takes less damage), Focused (strong against a lone foe).
+name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+######## abilities-plain-s2 (seed 2)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Edda Stone, a mercenary: wolfkin woman.
+Personality: Greedy, Calm.
+They have no fighting skill: in a fight they hit with their Artistry skill (art, song and show), one simple hit.
+
+name: a fantasy-skill name for that hit, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+######## forge-s2 (seed 2)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A relic just forged from Fire glass shards: a tool.
+It carries fire power, the Tribal look, help with Mining (digging and rock).
+It came out sturdy.
+
+name: two to four words naming what it is, with its look.
+line: one short sentence on how it looks or feels, a little wry.
+
+######## material-s2 (seed 2)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A rare material for the company's forge, first seen as a bundle of oily hides.
+It carries fire power, the Tribal look.
+The forge could make it into a tool.
+It suits Mining (digging and rock) work.
+
+name: one to three words: the stuff it is, with a word for its look or what it carries.
+line: one short sentence on how it looks or feels, a little wry.
+
+######## theme-s2 (seed 2)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A building in a mercenary company's base: Work Yard, making wood. Its worker: Laborer, working with Athletics (climbing and running).
+The player's theme for it: "a moonlit grove tended by woodcutters".
+
+title: what a Laborer here is called under this theme, one to three words.
+flavor: one short sentence on how the place looks under this theme.
+traits: none, one or two worker traits that suit this place, from: Cynical, Weak, Wrathful, Sanguine, Sharp-eyed.
+style: the look a relic here should have, from: Gothic, Tribal, Japanese.
+
+######## quest-s3 (seed 3)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A quest card on the company's board. Foes: golems and clockwork. Place: the salt marsh. The card may mention rust or banners, as things found there.
+
+mods: the fight twist that fits best, from: Evasive (foes that are hard to hit), Thorns (foes that hurt whoever hits them), Swarm (many weak foes), Regenerating (foes that heal).
+checks: the two skills the squad uses on the way, fitting the place, from: Mining (digging and rock), Athletics (climbing and running).
+foes: two different foe names, singular, one to three words each, as "Bone Hound".
+boss: the boss's name, one to three words, built on the word Warden.
+title: the card's headline, two to four words naming the foes, the place or the prize.
+hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: avenge someone. As: "Hunt the wolf that drags off the miller's goats!"
+drops: a line for each find, in this order: a common recruit; a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness). Each under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
+
+######## run-s3 (seed 3)
+=== system
+Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. Plain spoken words, three to eight words a bubble.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. For a check, speaker actor is whoever attempts it.
+
+Examples from another quest:
+n1 (fight with a bandit captain): Lior: Stay close, Isolde.
+n2 (Crafting check): actor: Give me a moment with this winch.
+
+=== user
+Quest: Clear the river ford. Undead foes gather near the river ford.
+Place: the river ford. Foes: the undead.
+Mercs:
+m1 Edda Ember: Braggart; Deceitful, Lustful.
+n3: Mining check; a fail costs reward, the quest goes on.
+n4: final fight, with the boss Lich.
+
+######## run-after-s3 (seed 3)
+=== system
+Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
+
+The lines below say what happened at each step listed. after: one bubble said right after that step, about what just happened there to the speaker or a squadmate. A merc who went down still talks, hurt; a merc who died says nothing after that.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
+
+reward, for each merc: end: what they say on the way home about how it ended, as the End line says. retreat: what they say instead if the squad pulls out early.
+
+Examples from another quest:
+n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. Umber: Blasted lock. Sorry.
+reward: Lior end: Next round is on me, Isolde. / Lior retreat: We weren't ready.
+
+=== user
+Quest: Clear the river ford. Undead foes gather near the river ford.
+Place: the river ford. Foes: the undead.
+Mercs:
+m1 Edda Ember: Braggart; Deceitful, Lustful.
+n3 (Mining check): Edda tried it and pulled it off: more reward.
+n4 (final fight, with the boss Lich): won; Edda landed the killing blow on the boss, Lich; nobody got badly hurt.
+End: the quest was done; brought home the full purse and linen.
+
+######## report-s3 (seed 3)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about what their line says, in the tone in brackets. They speak in order, so a later one may answer an earlier one.
+Lines from another company, for the level only:
+Hale (blunt): "We earned this one." Moss (cheerful): "Pay me first, Hale!"
+
+n1: Edda Ember (plain), who wanted to level up but Morale is too low.
+n2: Ines Blackwell (plain), who is new to the company this week.
+n3: Dara Crane (plain), who went without food.
+
+######## abilities-s3 (seed 3)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Ines Dunmore, a mercenary: wolfkin woman.
+Personality: Lustful, Lazy, Honest.
+They fight as Magic: slow blasts that hit every foe.
+
+style: the flavour of their magic, from: Frost, Lightning, Unorthodox.
+element: what their magic deals, from: Frost, Lightning.
+weapon: the focus or weapon they fight with, two to four words, as "rune-cut staff", fitting the style.
+move: the move that fits them best:
+- Staggering Blast: knocks every foe's attack bar back
+- Quick Blasts: half the blast, twice as often
+- Blast: the biggest blast
+mods: two different touches that shape the move, from: Guarded (takes less damage), Slayer (strong against bosses), Quick (faster), Heavy (slow but huge).
+name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+######## abilities-plain-s3 (seed 3)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Pell Rook, a mercenary: catfolk woman.
+Personality: Humble, Calm.
+They have no fighting skill: in a fight they hit with their Alchemy skill (potions and poisons), one simple hit.
+
+name: a fantasy-skill name for that hit, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+######## forge-s3 (seed 3)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A relic just forged from Fire clay crate: a tool.
+It carries fire power, charm, help with Mining (digging and rock).
+It came out sturdy.
+
+name: two to four words naming what it is, with its look.
+line: one short sentence on how it looks or feels, a little wry.
+
+######## material-s3 (seed 3)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A rare material for the company's forge, first seen as a bundle of oily hides.
+It carries fire power, charm.
+The forge could make it into a tool.
+It suits Mining (digging and rock) work.
+
+name: one to three words: the stuff it is, with a word for its look or what it carries.
+line: one short sentence on how it looks or feels, a little wry.
+
+######## theme-s3 (seed 3)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A building in a mercenary company's base: Work Yard, making wood. Its worker: Laborer, working with Athletics (climbing and running).
+The player's theme for it: "a moonlit grove tended by woodcutters".
+
+title: what a Laborer here is called under this theme, one to three words.
+flavor: one short sentence on how the place looks under this theme.
+traits: none, one or two worker traits that suit this place, from: Optimist, Tough, Gregarious, Reckless, Patient.
+style: the look a relic here should have, from: Rustic, Elven, Arabesque.
+
+######## quest-s4 (seed 4)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A quest card on the company's board. Foes: the undead. Place: the north road. The card may mention ledger or salt, as things found there.
+
+mods: the two fight twists that fit best, from: Swarm (many weak foes), Regenerating (foes that heal), Thorns (foes that hurt whoever hits them), Single target (one big foe). Pick Swarm or Single target, not both.
+checks: the skill the squad uses on the way, fitting the place, from: Intimidation (threats), Mining (digging and rock).
+foes: two different foe names, singular, one to three words each, as "Bone Hound".
+boss: the boss's name, one to three words, built on the word Sow.
+title: the card's headline, two to four words naming the foes, the place or the prize.
+hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: burn their nest. As: "Bandits infest a deep cave rumoured full of riches!"
+drops: a line for each find, in this order: a common recruit; a common recruit; a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness). Each under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
+
+######## run-s4 (seed 4)
+=== system
+Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. Plain spoken words, three to eight words a bubble.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
+
+An example from another quest:
+n1 (fight with a bandit captain): Lior: Stay close, Isolde.
+
+=== user
+Quest: Scout the quarry. Undead foes gather near the quarry.
+Place: the quarry. Foes: the undead.
+Mercs:
+m1 Gale Vale: Snob; Greedy.
+n1: fight with Bone Hound, Skeleton.
+n4: final fight, with the boss Lich.
+
+######## run-after-s4 (seed 4)
+=== system
+Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
+
+The lines below say what happened at each step listed. after: one bubble said right after that step, about what just happened there to the speaker or a squadmate. A merc who went down still talks, hurt; a merc who died says nothing after that.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
+
+reward, for each merc: end: what they say on the way home about how it ended, as the End line says. retreat: what they say instead if the squad pulls out early.
+
+Examples from another quest:
+n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. Umber: Blasted lock. Sorry.
+reward: Lior end: Next round is on me, Isolde. / Lior retreat: We weren't ready.
+
+=== user
+Quest: Scout the quarry. Undead foes gather near the quarry.
+Place: the quarry. Foes: the undead.
+Mercs:
+m1 Gale Vale: Snob; Greedy.
+n1 (fight with Bone Hound, Skeleton): won; nobody got badly hurt.
+n4 (final fight, with the boss Lich): won; Gale landed the killing blow on the boss, Lich; nobody got badly hurt.
+End: the quest was done; brought home the full purse and a recruit.
+
+######## report-s4 (seed 4)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about what their line says, in the tone in brackets. They speak in order, so a later one may answer an earlier one.
+Lines from another company, for the level only:
+Hale (blunt): "We earned this one." Moss (cheerful): "Pay me first, Hale!"
+
+n1: Gale Vale (plain), who wanted to level up but Morale is too low.
+n2: Gale Greaves (plain), who is new to the company this week.
+n3: Ines Fallow (plain), who went without food.
+
+######## abilities-s4 (seed 4)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Kael Stone, a mercenary: wolfkin man.
+Personality: Proud, Lustful.
+They fight as Magic: slow blasts that hit every foe.
+
+style: the flavour of their magic, from: Lightning, Fire, Elemental.
+element: what their magic deals, from: Lightning, Fire.
+weapon: the focus or weapon they fight with, two to four words, as "rune-cut staff", fitting the style.
+move: the move that fits them best:
+- Withering Blast: foes it hits cannot heal for a while
+- Staggering Blast: knocks every foe's attack bar back
+- Quick Blasts: half the blast, twice as often
+mods: the touch that shapes the move, from: Guarded (takes less damage), Quick (faster).
+name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+######## abilities-plain-s4 (seed 4)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Mira Thorne, a mercenary: orc woman.
+Personality: Cruel, Calm.
+They have no fighting skill: in a fight they hit with their Lore skill (old writing and riddles), one simple hit.
+
+name: a fantasy-skill name for that hit, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+######## forge-s4 (seed 4)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A relic just forged from Fire glass shards: a tool.
+It carries fire power, the Japanese look, help with Mining (digging and rock).
+It came out sturdy.
+
+name: two to four words naming what it is, with its look.
+line: one short sentence on how it looks or feels, a little wry.
+
+######## material-s4 (seed 4)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A rare material for the company's forge, first seen as a bundle of oily hides.
+It carries fire power, the Japanese look.
+The forge could make it into a tool.
+It suits Mining (digging and rock) work.
+
+name: one to three words: the stuff it is, with a word for its look or what it carries.
+line: one short sentence on how it looks or feels, a little wry.
+
+######## theme-s4 (seed 4)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A building in a mercenary company's base: Work Yard, making wood. Its worker: Laborer, working with Athletics (climbing and running).
+The player's theme for it: "a moonlit grove tended by woodcutters".
+
+title: what a Laborer here is called under this theme, one to three words.
+flavor: one short sentence on how the place looks under this theme.
+traits: none, one or two worker traits that suit this place, from: Lustful, Weak, Diligent, Clumsy, Lazy.
+style: the look a relic here should have, from: Tribal, Gothic, Ancient.
+
+######## quest-s5 (seed 5)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A quest card on the company's board. Foes: something nobody can name. Place: the sunken chapel. The card may mention moss or anvil, as things found there.
+
+mods: the two fight twists that fit best, from: Thorns (foes that hurt whoever hits them), Single target (one big foe), Swarm (many weak foes), Regenerating (foes that heal). Pick Swarm or Single target, not both.
+checks: the skill the squad uses on the way, fitting the place, from: Nature (plants and weather), Mining (digging and rock).
+pair: what these strange foes are weak to and resist, from: "no weakness, no resistance", "weak to frost, resists physical", "weak to physical, resists fire", "weak to physical, resists fire".
+foes: three different foe names, singular, one to three words each, as "Bone Hound".
+boss: the boss's name, one to three words, built on the word Jailer.
+title: the card's headline, two to four words naming the foes, the place or the prize.
+hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: hold the place until dawn. As: "Bandits infest a deep cave rumoured full of riches!"
+drops: a line for each find, in this order: a common recruit; a fine recruit known for Artistry (art, song and show). Each under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
+
+######## run-s5 (seed 5)
+=== system
+Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. Plain spoken words, three to eight words a bubble.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
+
+An example from another quest:
+n1 (fight with a bandit captain): Lior: Stay close, Isolde.
+
+=== user
+Quest: Raid the old mill. Construct foes gather near the old mill.
+Place: the old mill. Foes: golems and clockwork.
+Mercs:
+m1 Quin Thorne: Death seeker; Reckless, Honest.
+n2: fight with Stone Sentinel, Iron Hound, Golem Shard.
+n4: final fight, with the boss Warden Engine.
+
+######## run-after-s5 (seed 5)
+=== system
+Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
+
+The lines below say what happened at each step listed. after: one bubble said right after that step, about what just happened there to the speaker or a squadmate. A merc who went down still talks, hurt; a merc who died says nothing after that.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
+
+reward, for each merc: end: what they say on the way home about how it ended, as the End line says. retreat: what they say instead if the squad pulls out early.
+
+Examples from another quest:
+n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. Umber: Blasted lock. Sorry.
+reward: Lior end: Next round is on me, Isolde. / Lior retreat: We weren't ready.
+
+=== user
+Quest: Raid the old mill. Construct foes gather near the old mill.
+Place: the old mill. Foes: golems and clockwork.
+Mercs:
+m1 Quin Thorne: Death seeker; Reckless, Honest.
+n2 (fight with Stone Sentinel, Iron Hound, Golem Shard): won; nobody got badly hurt.
+n3 (Negotiation check): Quin tried it and failed: less reward, the quest goes on.
+n4 (final fight, with the boss Warden Engine): won; Quin landed the killing blow on the boss, Warden Engine; nobody got badly hurt.
+End: the quest was done; brought home part of the purse and a recruit.
+
+######## report-s5 (seed 5)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about what their line says, in the tone in brackets. They speak in order, so a later one may answer an earlier one.
+Lines from another company, for the level only:
+Hale (blunt): "We earned this one." Moss (cheerful): "Pay me first, Hale!"
+
+n1: Quin Thorne (plain), who wanted to level up but Morale is too low.
+n2: Quin Holt (plain), who is new to the company this week.
+n3: Ines Ashford (plain), who went without food.
+
+######## abilities-s5 (seed 5)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Ulla Thorne, a mercenary: wolfkin man.
+Personality: Proud, Temperate.
+They fight as Magic: slow blasts that hit every foe.
+
+style: the flavour of their magic, from: Lightning, Fire, Blood.
+element: what their magic deals, from: Lightning, Fire.
+weapon: the focus or weapon they fight with, two to four words, as "rune-cut staff", fitting the style.
+move: the move that fits them best:
+- Blast: the biggest blast
+- Quick Blasts: half the blast, twice as often
+- Withering Blast: foes it hits cannot heal for a while
+mods: two different touches that shape the move, from: Potent (more damage), Charging (strong early in the fight), Slow Start (weak at first, strong later), Heavy (slow but huge).
+name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+######## abilities-plain-s5 (seed 5)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Edda Stone, a mercenary: wolfkin woman.
+Personality: Stubborn.
+They have no fighting skill: in a fight they hit with their Artistry skill (art, song and show), one simple hit.
+
+name: a fantasy-skill name for that hit, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+######## forge-s5 (seed 5)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A relic just forged from Fire clay crate: a tool.
+It carries fire power, the Tribal look, help with Mining (digging and rock).
+It came out sturdy.
+
+name: two to four words naming what it is, with its look.
+line: one short sentence on how it looks or feels, a little wry.
+
+######## material-s5 (seed 5)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A rare material for the company's forge, first seen as a bundle of oily hides.
+It carries fire power, the Tribal look.
+The forge could make it into a tool.
+It suits Mining (digging and rock) work.
+
+name: one to three words: the stuff it is, with a word for its look or what it carries.
+line: one short sentence on how it looks or feels, a little wry.
+
+######## theme-s5 (seed 5)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A building in a mercenary company's base: Work Yard, making wood. Its worker: Laborer, working with Athletics (climbing and running).
+The player's theme for it: "a moonlit grove tended by woodcutters".
+
+title: what a Laborer here is called under this theme, one to three words.
+flavor: one short sentence on how the place looks under this theme.
+traits: none, one or two worker traits that suit this place, from: Brave, Frail, Proud, Diligent, Handsome.
+style: the look a relic here should have, from: Elven, Japanese, Tropical.
+
+######## quest-s6 (seed 6)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A quest card on the company's board. Foes: golems and clockwork. Place: the salt marsh. The card may mention ice or rust, as things found there.
+
+mods: the two fight twists that fit best, from: Evasive (foes that are hard to hit), Thorns (foes that hurt whoever hits them), Regenerating (foes that heal), Swarm (many weak foes).
+checks: the skill the squad uses on the way, fitting the place, from: Leadership (leading people), Athletics (climbing and running).
+foes: two different foe names, singular, one to three words each, as "Bone Hound".
+boss: the boss's name, one to three words, built on the word Smith.
+title: the card's headline, two to four words naming the foes, the place or the prize.
+hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: find what went missing. As: "Bandits infest a deep cave rumoured full of riches!"
+drops: a line for each find, in this order: a common recruit; a common recruit; a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness). Each under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
+
+######## run-s6 (seed 6)
+=== system
+Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. Plain spoken words, three to eight words a bubble.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. For a check, speaker actor is whoever attempts it.
+
+Examples from another quest:
+n1 (fight with a bandit captain): Lior: Stay close, Isolde.
+n2 (Crafting check): actor: Give me a moment with this winch.
+
+=== user
+Quest: Secure the ash woods. Undead foes gather near the ash woods.
+Place: the ash woods. Foes: the undead.
+Mercs:
+m1 Dara Blackwell: Mad scientist; Zealous, Reckless, Honest.
+n3: Mining check; a fail costs reward, the quest goes on.
+n4: final fight, with the boss Lich.
+
+######## run-after-s6 (seed 6)
+=== system
+Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
+
+The lines below say what happened at each step listed. after: one bubble said right after that step, about what just happened there to the speaker or a squadmate. A merc who went down still talks, hurt; a merc who died says nothing after that.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
+
+reward, for each merc: end: what they say on the way home about how it ended, as the End line says. retreat: what they say instead if the squad pulls out early.
+
+Examples from another quest:
+n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. Umber: Blasted lock. Sorry.
+reward: Lior end: Next round is on me, Isolde. / Lior retreat: We weren't ready.
+
+=== user
+Quest: Secure the ash woods. Undead foes gather near the ash woods.
+Place: the ash woods. Foes: the undead.
+Mercs:
+m1 Dara Blackwell: Mad scientist; Zealous, Reckless, Honest.
+n3 (Mining check): Dara tried it and pulled it off: more reward.
+n4 (final fight, with the boss Lich): won; Dara landed the killing blow on the boss, Lich; nobody got badly hurt.
+End: the quest was done; brought home the full purse and a recruit.
+
+######## report-s6 (seed 6)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about what their line says, in the tone in brackets. They speak in order, so a later one may answer an earlier one.
+Lines from another company, for the level only:
+Hale (blunt): "We earned this one." Moss (cheerful): "Pay me first, Hale!"
+
+n1: Dara Blackwell (plain), who wanted to level up but Morale is too low.
+n2: Vane Pike (plain), who is new to the company this week.
+n3: Dara Ember (plain), who went without food.
+
+######## abilities-s6 (seed 6)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Nox Dunmore, a mercenary: wolfkin man.
+Personality: Patient, Cruel.
+They fight as Magic: slow blasts that hit every foe.
+
+style: the flavour of their magic, from: Lightning, Frost, Elemental.
+element: what their magic deals, from: Lightning, Frost.
+weapon: the focus or weapon they fight with, two to four words, as "rune-cut staff", fitting the style.
+move: the move that fits them best:
+- Staggering Blast: knocks every foe's attack bar back
+- Withering Blast: foes it hits cannot heal for a while
+- Blast: the biggest blast
+mods: two different touches that shape the move, from: Heavy (slow but huge), Slow Start (weak at first, strong later), Focused (strong against a lone foe), Quick (faster).
+name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+######## abilities-plain-s6 (seed 6)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+Edda Rook, a mercenary: wolfkin woman.
+Personality: Cruel.
+They have no fighting skill: in a fight they hit with their Animal Handling skill (calming beasts), one simple hit.
+
+name: a fantasy-skill name for that hit, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+
+######## forge-s6 (seed 6)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A relic just forged from Fire reed bundle: a tool.
+It carries fire power, toughness, help with Mining (digging and rock).
+It came out sturdy.
+
+name: two to four words naming what it is, with its look.
+line: one short sentence on how it looks or feels, a little wry.
+
+######## material-s6 (seed 6)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A rare material for the company's forge, first seen as a bundle of oily hides.
+It carries fire power, toughness.
+The forge could make it into a tool.
+It suits Mining (digging and rock) work.
+
+name: one to three words: the stuff it is, with a word for its look or what it carries.
+line: one short sentence on how it looks or feels, a little wry.
+
+######## theme-s6 (seed 6)
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A building in a mercenary company's base: Work Yard, making wood. Its worker: Laborer, working with Athletics (climbing and running).
+The player's theme for it: "a moonlit grove tended by woodcutters".
+
+title: what a Laborer here is called under this theme, one to three words.
+flavor: one short sentence on how the place looks under this theme.
+traits: none, one or two worker traits that suit this place, from: Reckless, Stubborn, Scarred, Short, Fat.
+style: the look a relic here should have, from: Japanese, Gothic, Tropical.
+
+######## run-v-check (a check node, a squad of three)
+=== system
+Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. Plain spoken words, three to eight words a bubble.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. For a check, speaker actor is whoever attempts it.
+
+Examples from another quest:
+n1 (fight with a bandit captain): Lior: Stay close, Isolde.
+n2 (Crafting check): actor: Give me a moment with this winch.
+
+=== user
+Quest: Hunt in the sunken chapel. Humanoid foes gather near the sunken chapel.
+Place: the sunken chapel. Foes: bandits, raiders and cultists.
+Mercs:
+m1 Ines Ashford: Silent protector; Kind, Brave.
+m2 Brakka Vane: Grumpy brawler; Wrathful. Talks: blunt, few words. Says things like: "Pay first." "My boots are soaked."
+m3 Tess Moore: Nervous rookie; Craven. Talks: quiet, unsure. Says things like: "Sorry, is this my tent?"
+n1: Crafting check; a fail costs reward, the quest goes on.
+n3: fight with Bandit, Cutthroat, Deserter.
+n4: final fight, with the boss Warlord.
+
+######## run-after-v-squad (a squad of three, a quirk merc, a dead merc)
+=== system
+Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
+
+The lines below say what happened at each step listed. after: one or two bubbles from different mercs, said right after that step, about what just happened there to the speaker or a squadmate. The second may answer or agree with the first, by first name. A merc who went down still talks, hurt; a merc who died says nothing after that.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
+
+reward, for each merc: end: what they say on the way home about how it ended, as the End line says. retreat: what they say instead if the squad pulls out early.
+
+Examples from another quest:
+n1 (fight with bandits): won; Isolde went down (injury: cracked rib); Lior dealt the most damage. Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine.
+n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. Umber: Blasted lock. Sorry.
+reward: Lior end: Next round is on me, Isolde. / Lior retreat: We weren't ready.
+
+=== user
+Quest: Hunt in the sunken chapel. Humanoid foes gather near the sunken chapel.
+Place: the sunken chapel. Foes: bandits, raiders and cultists.
+Mercs:
+m1 Ines Ashford: Silent protector; Kind, Brave.
+m2 Brakka Vane: Grumpy brawler; Wrathful. Talks: blunt, few words. Habit, in one line only: calls everyone "boss". Says things like: "Pay first." "My boots are soaked."
+m3 Tess Moore: Nervous rookie; Craven. Talks: quiet, unsure. Says things like: "Sorry, is this my tent?"
+n1 (Crafting check): Brakka tried it and passed.
+n3 (fight with Bandit, Cutthroat, Deserter): won; Tess died; Ines went down (injury: cracked rib); Brakka dealt the most damage.
+n4 (final fight, with the boss Warlord): won; Ines landed the killing blow on the boss, Warlord; nobody got badly hurt.
+End: the quest was done; Tess died; Ines came home hurt; brought home the full purse and a recruit.
+
+######## run-after-v-pair (a squad of two, a close call)
+=== system
+Write speech bubbles for mercenaries on a fantasy quest that has just played out. Plain spoken words, three to eight words a bubble.
+
+The lines below say what happened at each step listed. after: one or two bubbles from different mercs, said right after that step, about what just happened there to the speaker or a squadmate. The second may answer or agree with the first, by first name. A merc who went down still talks, hurt; a merc who died says nothing after that.
+
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
+
+reward, for each merc: end: what they say on the way home about how it ended, as the End line says. retreat: what they say instead if the squad pulls out early.
+
+Examples from another quest:
+n1 (fight with bandits): won; Isolde went down (injury: cracked rib); Lior dealt the most damage. Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine.
+n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. Umber: Blasted lock. Sorry.
+reward: Lior end: Next round is on me, Isolde. / Lior retreat: We weren't ready.
+
+=== user
+Quest: Hunt in the sunken chapel. Humanoid foes gather near the sunken chapel.
+Place: the sunken chapel. Foes: bandits, raiders and cultists.
+Mercs:
+m1 Ines Ashford: Silent protector; Kind, Brave.
+m2 Tess Moore: Nervous rookie; Craven. Talks: quiet, unsure. Says things like: "Sorry, is this my tent?"
+n3 (fight with Bandit, Cutthroat, Deserter): won; Tess was left barely standing; Ines dealt the most damage.
+n4 (final fight, with the boss Warlord): won; Ines landed the killing blow on the boss, Warlord; nobody got badly hurt.
+End: the quest was done; brought home the full purse and a recruit.
+
+######## recruit-01 (seed 2180; mood Pessimist; named; personality Temperate, Calm, Diligent)
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: a wolfkin man, once a sailor. How they were met: a drifter at the back table.
+Traits: Scarred, Temperate, Calm, Diligent.
+They already know Alchemy (potions and poisons).
+work: the three other skills that fit them best, from: Nature (plants and weather), Lore (old writing and riddles), Tailoring (cloth and sewing), Athletics (climbing and running), Crafting (making and mending), Intimidation (threats).
+room: their room's style, from: Tribal, Ancient, Classical.
+background: their exact former trade in one or two words, a specific kind of sailor.
+name: a given name that fits them, starting with Pe.
+Archetypes that fit them, and how each talks:
+- laid-back: relaxed, "no rush"; tells you to slow down and take it easy
+- daddy: warm and loud, calls you "kiddo"; checks you are sleeping and eating
+- affably evil: warm and very polite; kindly offers to handle any troublemakers
+- gentle giant: slow, soft and careful; worries about bumping into things or people
+- team dad: fussing; keeps after your meals, your sleep and your posture
+- workaholic: brisk and earnest; restless without work, always wants more of it
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger: their first name, then one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Sharp-eyed miser): I'm Nolwen. I cook. What's the pay? No, tell me now.
+Greeting (Stoic himbo): Uh, hi. Torren. I'm good with a shield. That's about it.
+Card line (Kanedere casanova): Back again, love? Did you bring coin?
+Remark: Somebody left the gate open again.
+
+######## recruit-02 (seed 2181; mood Pessimist; not named; personality Chaste, Patient)
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: a wolfkin man, once a farmer. How they were met: a drifter at the back table.
+Traits: Sharp-eyed, Chaste, Patient.
+They already know Survival (tracking and the wild).
+work: the other skill that fits them best, from: Crafting (making and mending), Nature (plants and weather).
+battle: the way of fighting that fits them best, from: Spirit (holy, nature or fae powers that strike and help), Magic (battle spells).
+room: their room's style, from: Ancient, Tribal, Rustic.
+background: their exact former trade in one or two words, a specific kind of farmer.
+name: a given name that fits them, starting with Um.
+Archetypes that fit them, and how each talks:
+- the stoic: few slow, serious words; reports facts, never says how they feel
+- hajidere: friendly, then red and stammering; flustered when you are kind
+- zen master: slow and calm; at peace, and wants you calm too
+- sadist: pleasant and calm; enjoys other people's small mishaps
+- laid-back: relaxed, "no rush"; tells you to slow down and take it easy
+- vengeful: quiet and hard; remembers who wronged whom, keeps score
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger, starting with one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Braggart tease): Tobin! I'm kind of a big deal in spices. I read a lot, too. You're lucky I'm here.
+Greeting (Hinedere foodie): Hm. So you're the boss. I shoot, and I cook better than whoever feeds you now.
+Card line (Diligent ice queen): Hold still. Don't thank me.
+Remark: My tentmate snores all night.
+
+######## recruit-03 (seed 2182; mood Depressive; named; personality Fickle, Gregarious, Deceitful)
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: a dragonkin woman, once a farmer. How they were met: a drifter at the back table.
+Traits: Tough, Sharp-eyed, Fickle, Gregarious, Deceitful.
+They already know Mining (digging and rock).
+work: the other skill that fits them best, from: Negotiation (talk and bargains), Animal Handling (calming beasts).
+battle: the way of fighting that fits them best, from: Ranged (bows, slings and thrown weapons), Magic (battle spells).
+room: their room's style, from: Ancient, Gothic, Tribal.
+background: their exact former trade in one or two words, a specific kind of farmer.
+name: a given name that fits them, starting with Dre.
+Archetypes that fit them, and how each talks:
+- slacker: lazy drawl, yawns; dodges work wherever they can
+- doormat: quick to agree, "sure, okay"; says yes to anything asked
+- stepford smiler: very bright and a bit too fast; says everything is fine
+- shameless flirt: playful, winks, calls you "cutie"; teases just to make you blush
+- secret pervert: prim and polite; blushes and changes the subject too fast
+- trickster: playful and sly, giggles; hints they have pulled a little prank
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger: their first name, then one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Friendly farmer): Name's Erik. Hear ya looking for someone good with plants?
+Greeting (Masochist bad boy): Thanks for getting me out. I do fire magic. Got any fights? I don't mind getting hit.
+Card line (Shundere rogue): Sorry... was this yours? It was in my bag.
+Remark: Got the fence fixed. Took all morning.
+
+######## recruit-04 (seed 2183; mood Optimist; not named; personality Lazy, Craven, Temperate)
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: a human woman, once an apprentice. How they were met: a drifter at the back table.
+Traits: Lazy, Craven, Temperate.
+They already know Lore (old writing and riddles).
+work: the three other skills that fit them best, from: Tailoring (cloth and sewing), Survival (tracking and the wild), Nature (plants and weather), Crafting (making and mending), Athletics (climbing and running), Cooking (food).
+room: their room's style, from: Tropical, Medieval, Elven.
+background: their exact former trade in one or two words, a specific kind of apprentice.
+name: a given name that fits them, starting with Ve.
+Archetypes that fit them, and how each talks:
+- shundere: low voice, sighs a lot; expects small things to go a bit wrong
+- lecher: openly admiring, a bit too keen; compliments your arms and your looks
+- recluse: awkward and mumbling; wants to get back to their own tent
+- braggart: big plain claims about themselves; sure the company needs them
+- jaded: tired and flat; nothing surprises them anymore
+- laid-back: relaxed, "no rush"; tells you to slow down and take it easy
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger, starting with one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Honor-bound sourpuss): I ran a garrison. I lead and I fight. Do you keep your word? Most don't.
+Greeting (Gentleman trickster): Good day! I hear you're hiring. I'm Stovar. Archer, and a bit of a doctor.
+Card line (Sunny chuunibyou): Behold! A shiny rock! ...Want it?
+Remark: I slept badly. The cot creaks.
+
+######## recruit-05 (seed 2184; mood Pessimist; named; personality Stubborn, Wrathful, Quiet)
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: a wolfkin woman, once an assassin. How they were met: a drifter at the back table.
+Traits: Nimble, Tall, Stubborn, Wrathful, Quiet.
+Speech quirk: gives everyone a nickname.
+They already know Crafting (making and mending).
+work: the other skill that fits them best, from: Negotiation (talk and bargains), Roguery (locks, traps and sneaking).
+battle: the way of fighting that fits them best, from: Melee (close combat, with weapons or bare hands), Ranged (bows, slings and thrown weapons).
+room: their room's style, from: Tribal, Japanese, Classical.
+background: their exact former trade in one or two words, a specific kind of assassin.
+name: a given name that fits them, starting with Ha.
+Archetypes that fit them, and how each talks:
+- know-it-all: lecturing, "actually"; corrects the small things you say
+- lone wolf: short and guarded; says they work alone and sleep apart
+- blood knight: cheerful about fighting; bored by anything that isn't a fight
+- paper tiger: loud and threatening, backs down fast if pushed; wants you to think they're tough
+- shundere: low voice, sighs a lot; expects small things to go a bit wrong
+- cloudcuckoolander: cheerful and off-topic; talks about whatever they are looking at
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else. Exactly one of the two shows the quirk.
+greeting: their first words to the leader, a stranger: their first name, then one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Braggart tease): Tobin! I'm kind of a big deal in spices. I read a lot, too. You're lucky I'm here.
+Greeting (Hinedere foodie): Hm. So you're the boss. I shoot, and I cook better than whoever feeds you now.
+Card line (Sadistic heartless sellsword): Someone fell in the mud. I laughed.
+Remark: My boots are falling apart.
+
+######## recruit-06 (seed 2185; mood none; not named; personality Temperate, Zealous, Kind)
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: a wolfkin man, once a scholar. How they were met: a drifter at the back table.
+Traits: Scarred, Temperate, Zealous, Kind.
+They already know Animal Handling (calming beasts).
+work: the other skill that fits them best, from: Negotiation (talk and bargains), Mining (digging and rock).
+battle: the way of fighting that fits them best, from: Magic (battle spells), Spirit (holy, nature or fae powers that strike and help).
+room: their room's style, from: Tribal, Martial, Medieval.
+background: their exact former trade in one or two words, a specific kind of scholar.
+name: a given name that fits them, starting with Dre.
+Archetypes that fit them, and how each talks:
+- daddy: warm and loud, calls you "kiddo"; checks you are sleeping and eating
+- sourpuss: sour, never pleased; finds the fault in any good news
+- mad scientist: excited, cackles; itching to experiment on whatever is nearby
+- kamidere: slow and certain, like a ruler; expects thanks for joining
+- idealist: bright and hopeful; sure people are good, even the bandits
+- deredere: warm and open, lots of exclamations; happy to meet you, asks about you
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger, starting with one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Vengeful crusader): I was a ship's lookout. I've got good eyes. So who do you lot fight?
+Greeting (Kanedere casanova): Hello, gorgeous. I sell wine, and I'm good at haggling. So, are you rich?
+Card line (Braggart tease): Did I ever tell you how rich I was?
+Remark: Somebody left the gate open again.
+
+######## recruit-07 (seed 2186; mood none; named; personality Greedy)
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: an orc woman, once a merchant. How they were met: a drifter at the back table.
+Traits: Greedy.
+They already know Tailoring (cloth and sewing).
+work: the three other skills that fit them best, from: Smithing (metal and forges), Cooking (food), Nature (plants and weather), Crafting (making and mending), Intimidation (threats), Mining (digging and rock).
+room: their room's style, from: Martial, Tropical, Arabesque.
+background: their exact former trade in one or two words, a specific kind of merchant.
+name: a given name that fits them, starting with Ca.
+Archetypes that fit them, and how each talks:
+- foodie: judges the food; sure they cook better than you
+- miser: short and sharp; counts every coin, hates waste
+- heartless sellsword: cold and dry; names the price, wants it up front
+- gyaru: breezy, "like", stretched words ("Heyyy"); bored easily
+- spoiled rich: breezy and careless; surprised things cost money, used to servants
+- ojou-sama: proper and commanding, laughs "Ohoho"; gives orders like you are her staff
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger: their first name, then one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Sleepy freeloader): Oh, hey... I'm Isra. I shoot a crossbow. Do you guys do lunch?
+Greeting (Chuunibyou team mom): I am Umbriel, the Dread Arrow! ...I shoot a bow. Have you eaten today?
+Card line (Deredere glutton): Here, try this. It's so good.
+Remark: Somebody left the gate open again.
+
+######## recruit-08 (seed 2187; mood none; not named; personality Fickle, Zealous)
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: a wolfkin man, once a noble. How they were met: a drifter at the back table.
+Traits: Nimble, Fickle, Zealous.
+They already know Crafting (making and mending).
+work: the three other skills that fit them best, from: Mining (digging and rock), Athletics (climbing and running), Intimidation (threats), Survival (tracking and the wild), Cooking (food), Negotiation (talk and bargains).
+battle: the way of fighting that fits them best, from: Magic (battle spells), Ranged (bows, slings and thrown weapons).
+room: their room's style, from: Tribal, Japanese, Martial.
+background: their exact former trade in one or two words, a specific kind of noble.
+name: a given name that fits them, starting with Ti.
+Archetypes that fit them, and how each talks:
+- mood swinger: laughing, then sulking; everything is the best or the worst
+- casanova: smooth and confident, calls you "love"; sweet-talks you, then eyes someone else
+- tease: friendly, laughs easily; pokes gentle fun at you
+- mad scientist: excited, cackles; itching to experiment on whatever is nearby
+- idealist: bright and hopeful; sure people are good, even the bandits
+- kekkondere: dreamy and eager; already imagining the two of you together
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger, starting with one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Friendly farmer): Name's Erik. Hear ya looking for someone good with plants?
+Greeting (Cheerful daddy): Hey there, kiddo! Name's Bodo. I patch people up. You sleeping okay? You look tired.
+Card line (Sleepy freeloader): Mm... is it lunch yet?
+Remark: My tentmate snores all night.
+
+######## recruit-09 (seed 2188; mood Optimist; named; personality Cruel)
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: a wolfkin man, once a sailor. How they were met: a drifter at the back table.
+Traits: Clever, Cruel.
+Speech quirk: often starts with "Look,".
+They already know Animal Handling (calming beasts).
+work: the two other skills that fit them best, from: Mining (digging and rock), Nature (plants and weather), Athletics (climbing and running), Cooking (food).
+battle: the way of fighting that fits them best, from: Ranged (bows, slings and thrown weapons), Magic (battle spells).
+room: their room's style, from: Japanese, Tribal, Gothic.
+background: their exact former trade in one or two words, a specific kind of sailor.
+name: a given name that fits them, starting with Pe.
+Archetypes that fit them, and how each talks:
+- bully: pushy and rough; sneers at anyone who looks soft
+- blunt: plain and direct; says exactly what they think of you, no softening
+- knight templar: stern and certain; sees everyone as righteous or wicked
+- psycho: giggly and too cheerful; a bit too keen to break things
+- snob: sniffy and short; judges people by their birth and family
+- kamidere: slow and certain, like a ruler; expects thanks for joining
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else. Exactly one of the two shows the quirk.
+greeting: their first words to the leader, a stranger: their first name, then one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Cynical saint): I look after animals, and people. Your lot look like they need it.
+Greeting (Lazy delinquent): Yeah, I raised hogs. I can boss people around. I'm not lifting stuff, though.
+Card line (Honest dandere): ...Your horse likes me.
+Remark: Whoever made the porridge, thank you.
+
+######## recruit-10 (seed 2189; mood none; not named; personality Diligent)
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: an orc man, once an artisan. How they were met: a drifter at the back table.
+Traits: Scarred, Diligent.
+They already know Lore (old writing and riddles).
+work: the two other skills that fit them best, from: Cooking (food), Doctor (wounds and sickness), Tailoring (cloth and sewing), Athletics (climbing and running).
+room: their room's style, from: Elven, Martial, Ancient.
+background: their exact former trade in one or two words, a specific kind of artisan.
+name: a given name that fits them, starting with Ti.
+Archetypes that fit them, and how each talks:
+- mad scientist: excited, cackles; itching to experiment on whatever is nearby
+- disciplinarian: clipped; points out mess, lateness and slouching
+- nice guy: warm and helpful; offers to fix or carry things before you ask
+- genki: loud, fast and bouncy; wants to do everything right now
+- earnest rookie: eager, a bit loud; keen to prove themselves
+- team dad: fussing; keeps after your meals, your sleep and your posture
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger, starting with one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Deredere glutton): You saved me! Thank you! I'm Nello. I mix potions. Are you hungry? I'm starving.
+Greeting (Vengeful crusader): I was a ship's lookout. I've got good eyes. So who do you lot fight?
+Card line (Gloomy onee-san): Sweetie, you've got a button loose.
+Remark: That grey mule bit me.
+
+######## recruit-11 (seed 2190; mood none; named; personality Proud, Zealous, Gregarious)
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: a wolfkin man, once a bandit. How they were met: a drifter at the back table.
+Traits: Sharp-eyed, Proud, Zealous, Gregarious.
+They already know Lore (old writing and riddles).
+work: the other skill that fits them best, from: Tailoring (cloth and sewing), Mining (digging and rock).
+battle: the way of fighting that fits them best, from: Magic (battle spells), Melee (close combat, with weapons or bare hands).
+room: their room's style, from: Tribal, Rustic, Tropical.
+background: their exact former trade in one or two words, a specific kind of bandit.
+name: a given name that fits them, starting with Ky.
+Archetypes that fit them, and how each talks:
+- smug: pleased with themselves, chuckles; sure they are smarter than you
+- showman: loud and theatrical, bows; plays to whoever might be watching
+- loyal retainer: solemn and formal, bows; treats you as their lord
+- knight templar: stern and certain; sees everyone as righteous or wicked
+- smug tease: sassy and smug, smirks; teases to make you squirm
+- genki: loud, fast and bouncy; wants to do everything right now
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger: their first name, then one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Tough survivor): You the one hiring? I can live off the land. Don't need much looking after.
+Greeting (Deadpan sweetheart): Thanks for pulling me out. I guard wagons. I can cook, too.
+Card line (Diligent ice queen): Hold still. Don't thank me.
+Remark: Whoever made the porridge, thank you.
+
+######## recruit-12 (seed 2191; mood Depressive; not named; personality Quiet, Stubborn, Humble)
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: an orc woman, once a cook. How they were met: a drifter at the back table.
+Traits: Tough, Sharp-eyed, Quiet, Stubborn, Humble.
+They already know Alchemy (potions and poisons).
+work: the two other skills that fit them best, from: Cooking (food), Nature (plants and weather), Crafting (making and mending), Athletics (climbing and running).
+battle: the way of fighting that fits them best, from: Melee (close combat, with weapons or bare hands), Magic (battle spells).
+room: their room's style, from: Martial, Ancient, Elven.
+background: their exact former trade in one or two words, a specific kind of cook.
+name: a given name that fits them, starting with Sto.
+Archetypes that fit them, and how each talks:
+- recluse: awkward and mumbling; wants to get back to their own tent
+- kuudere: flat and brief, no greeting; wants this over with and to be left alone
+- lone wolf: short and guarded; says they work alone and sleep apart
+- zealot: fervent; brings their god into everything
+- earnest rookie: eager, a bit loud; keen to prove themselves
+- workaholic: brisk and earnest; restless without work, always wants more of it
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger, starting with one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Lazy delinquent): Yeah, I raised hogs. I can boss people around. I'm not lifting stuff, though.
+Greeting (Friendly farmer): Name's Erik. Hear ya looking for someone good with plants?
+Card line (Gentleman trickster): Good morning, captain! Don't look in your hat.
+Remark: My boots are falling apart.

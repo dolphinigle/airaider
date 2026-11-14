@@ -65,6 +65,8 @@ The template already says the layout, the style, the scale, the walk and the fra
 - **Work (D-0565, D-0568):** `{ trade, pose, a, b }`. The trade is the sheet's `work` skill, done as one repeating motion.
   - Minimal props: the tool in hand and at most one small object (a rock, a small anvil, a bucket, a pouch). The building tile under the sprite brings the furniture and the room.
   - `a` and `b` are the two ends of the motion (the hammer raised, the hammer struck). Left out, they default to its start and its end.
+  - **Name the tool and the object in both `a` and `b`** ("the axe drawn up, the log still on the stump"; "the axe struck down, the log split on the stump"). The model draws the object in whichever frame's line names it, so a stump, woodpile or sand heap named once came and went between the two frames (E-0213 Athletics redo: 4 of 17 sheets). Keep the object compact and close: a short log, a small heap, one bucket; a dragged log or a rope running off to the side crossed the box line.
+  - **The job is the trade's real job in its building** (the designer: "atheltcis is related to work yard stuffs. so can just make him chop wood etc"): not exercise, weapon drills, reading for oneself, upkeep of one's own weapon, or a hobby. The jobs per trade are in E-0213 `work-redo/brief.md`.
   - It fits one cell, like rest.
 
 ## Faces

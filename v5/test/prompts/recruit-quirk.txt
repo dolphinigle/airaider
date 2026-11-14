@@ -3,7 +3,7 @@ You write character cards for a fantasy mercenary game. People talk plainly, as 
 
 === user
 A character's card: a wolfkin woman, once a scholar. How they were met: a drifter from the salt marsh.
-Traits: Sharp-eyed, Lazy, Cruel, Pessimist.
+Traits: Sharp-eyed, Lazy, Cruel.
 Speech quirk: often ends a line with ", friend".
 They already know Doctor (wounds and sickness), Animal Handling (calming beasts).
 They fight with Magic (battle spells).
@@ -13,21 +13,23 @@ name: a given name that fits them, starting with Ma.
 Archetypes that fit them, and how each talks:
 - lecher: openly admiring, a bit too keen; compliments your arms and your looks
 - laid-back: relaxed, "no rush"; tells you to slow down and take it easy
-- slacker: lazy drawl, yawns; asks how little work they can get away with
+- slacker: lazy drawl, yawns; dodges work wherever they can
 - kamidere: slow and certain, like a ruler; expects thanks for joining
-- snob: sniffy and short; asks where you are from and who your family is
+- snob: sniffy and short; judges people by their birth and family
 - blunt: plain and direct; says exactly what they think of you, no softening
 archetypes: two of the six that are unlike each other, or one alone.
 persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
 speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
-speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else. Exactly one of the two shows the quirk.
-greeting: their first words to the leader, a stranger: one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then an everyday remark like the Remark below. Exactly one of the two shows the quirk.
+greeting: their first words to the leader, a stranger, starting with one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+lines: what they say when given a job, sent on a quest, or given an item: two of each, three to seven words, plain, not about any one job, quest or item, as "Fine. I'll get started."
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
 Bio and speech fit in a hundred forty characters. Examples from other characters:
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
 Greeting (Lazy delinquent): Yeah, I raised hogs. I can boss people around. I'm not lifting stuff, though.
 Greeting (Cynical saint): I look after animals, and people. Your lot look like they need it.
 Card line (Chuunibyou team mom): Fear me! ...Also, your soup's getting cold.
+Remark: My feet hurt from all that walking.
 
 === schema
 {
@@ -42,7 +44,8 @@ Card line (Chuunibyou team mom): Fear me! ...Also, your soup's getting cold.
   "speech",
   "speechExamples",
   "bio",
-  "greeting"
+  "greeting",
+  "lines"
  ],
  "properties": {
   "room": {
@@ -94,6 +97,41 @@ Card line (Chuunibyou team mom): Fear me! ...Also, your soup's getting cold.
   },
   "greeting": {
    "type": "string"
+  },
+  "lines": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "job",
+    "quest",
+    "gift"
+   ],
+   "properties": {
+    "job": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
+    "quest": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
+    "gift": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    }
+   }
   }
  }
 }
