@@ -73,5 +73,4 @@
 .evi-title { margin: 0; font: 700 var(--t-lg)/1.2 var(--display); color: var(--ink); }
 .evi-flavor { margin: 0; font-style: italic; color: var(--ink); }
 .evintro .ev-chips { justify-content: center; }
-.evi-answer { margin: 0; font-size: var(--t-sm); color: var(--ink); text-align: left; justify-self: stretch; }
 .evi-go { align-self: center; }

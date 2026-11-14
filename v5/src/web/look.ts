@@ -3,7 +3,7 @@
 // engine's state, choices() or its read helpers.
 
 import type { Choice, Command, GameState, Merc } from '../engine/types';
-import { BATTLE_GLYPH, SKILL_GLYPH, artKey } from '../engine/index';
+import { BATTLE_GLYPH, SKILL_GLYPH, TYPE_GLYPH, artKey } from '../engine/index';
 import UNIT_ART from './unit-art.json';
 
 /** X2: the skills' glyphs from the engine's one icon registry (data/icons.ts). */
@@ -122,6 +122,8 @@ export const postureFactor = (m: Pick<Merc, 'skills' | 'traits'> | undefined): n
 
 /** A skill's transparent icon (public/img/skills, E-0212; spaces as hyphens); the SkillIcon component falls back to the emoji. */
 export const skillImg = (skill: string): string => `img/skills/${skill.toLowerCase().replace(/ /g, '-')}.png`;
+/** A relic Type's transparent icon (public/img/relics, E-0214, D-0589); no Type or an unknown one: the plain relic. TypeIcon falls back to the emoji. */
+export const typeImg = (type?: string): string => `img/relics/${type && type in TYPE_GLYPH ? type.toLowerCase() : 'relic'}.png`;
 /** D-0556: a combat class's glyph (data/icons.ts) and its picture (its skill icon, E-0212). */
 export const classIcon = (cls: string): string => BATTLE_GLYPH[cls] ?? '⚔';
 export const CLASS_IMG: Record<string, string> = Object.fromEntries(['Melee', 'Ranged', 'Magic', 'Spirit'].map(c => [c, skillImg(c)]));

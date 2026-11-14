@@ -573,5 +573,19 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0591](D-0591-morale-breakdown-the-top-bar-s-morale-opens-where-the-base-s.md) | Morale breakdown: the top bar's Morale opens where the base's Morale comes from | accepted | designer | 2026-11-14 |
 | [D-0592](D-0592-combat-animation-each-action-is-a-held-beat-after-darkest-du.md) | Combat animation: each action is a held beat, after Darkest Dungeon | accepted | designer | 2026-11-14 |
 | [D-0593](D-0593-reward-popups-for-special-thresholds-a-prestige-rung-reached.md) | Reward popups for special thresholds: a Prestige rung reached and level-ups | accepted | designer | 2026-11-14 |
-| [D-0594](D-0594-combat-beat-build-the-clock-holds-only-in-the-hold-light-bea.md) | Combat beat build: the clock holds only in the hold, light beats stay undimmed, the impact set | accepted | claude | 2026-11-14 |
+| [D-0594](D-0594-a-just-met-recruit-greets-the-player-a-face-and-a-speech-bub.md) | A just-met recruit greets the player: a face and a speech bubble on its card | accepted | designer | 2026-11-14 |
+| [D-0595](D-0595-no-room-on-a-just-met-recruit-a-link-to-where-a-room-is-boug.md) | No room on a just-met recruit: a link to where a room is bought | accepted | designer | 2026-11-14 |
+| [D-0596](D-0596-base-rail-research-and-quests-are-links-on-the-left-the-libr.md) | Base rail: Research and Quests are links on the left; the Library's cell opens its own card | accepted | designer | 2026-11-14 |
+| [D-0597](D-0597-events-show-no-advice-lines-the-answer-and-use-it-lines-are-.md) | Events show no advice lines (the Answer and Use it lines are removed) | accepted | designer | 2026-11-14 |
+| [D-0598](D-0598-the-unit-card-shows-the-merc-s-line-to-the-leader-the-first-.md) | The unit card shows the merc's line to the leader; the first speech example is that line | accepted | designer | 2026-11-14 |
+| [D-0599](D-0599-quest-dialogue-reacts-to-what-just-happened-the-end-of-quest.md) | Quest dialogue reacts to what just happened, the end-of-quest lines included | accepted | designer | 2026-11-14 |
+| [D-0600](D-0600-end-of-week-dialogue-comments-on-more-of-the-week.md) | End-of-week dialogue comments on more of the week | accepted | designer | 2026-11-14 |
+| [D-0601](D-0601-merc-detail-screen-switch-to-the-other-mercs-from-the-card.md) | Merc detail screen: switch to the other mercs from the card | accepted | designer | 2026-11-14 |
+| [D-0602](D-0602-a-ticket-for-sale-in-the-market-shows-its-level-on-the-card.md) | A ticket for sale in the Market shows its level on the card | accepted | designer | 2026-11-14 |
+| [D-0603](D-0603-key-events-one-time-events-at-a-milestone-the-first-is-the-i.md) | Key events: one-time events at a milestone; the first is the Inn's opening (free recruits) | accepted | designer | 2026-11-14 |
+| [D-0604](D-0604-harder-quests-have-fewer-combat-nodes-difficulty-comes-from-.md) | Harder quests have fewer combat nodes; difficulty comes from the enemy budget | accepted | designer | 2026-11-14 |
+| [D-0605](D-0605-a-stranger-just-met-waits-a-few-weeks-then-leaves-a-timer-on.md) | A Stranger just met waits a few weeks, then leaves: a timer on unhired recruits | accepted | designer | 2026-11-14 |
+| [D-0606](D-0606-the-blanket-prestige-for-every-upgrade-owned-is-removed.md) | The blanket Prestige for every upgrade owned is removed | accepted | designer | 2026-11-14 |
+| [D-0607](D-0607-end-of-week-a-level-up-held-by-morale-is-a-loud-warning-in-t.md) | End of week: a level-up held by Morale is a loud warning in the dialogue (a red bubble) | accepted | designer | 2026-11-14 |
+| [D-0608](D-0608-combat-beat-build-the-clock-holds-only-in-the-hold-light-bea.md) | Combat beat build: the clock holds only in the hold, light beats stay undimmed, the impact set | accepted | claude | 2026-11-14 |
 <!-- index:end -->

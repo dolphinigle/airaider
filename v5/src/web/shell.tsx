@@ -132,8 +132,9 @@ function PrestigeBlock({ pb, live, onPrestige }: { pb: PrestigeBar; live: boolea
 }
 
 /** Morale: the mercs' mean with this week's projection as the gauge's ghost, and "▲N can level" (the tip: who, and for the blocked
- * the Morale each needs). The lowest level cap is one tip line. */
-function MoraleBlock({ s, live, mean, levelCap, lv }: { s: GameState; live: boolean; mean: number; levelCap: number; lv: LevelSummary }) {
+ * the Morale each needs). The lowest level cap is one tip line. D-0591: it opens the Needs screen (its breakdown), as Prestige's opens
+ * the Prestige screen. */
+function MoraleBlock({ s, live, mean, levelCap, lv, onMorale }: { s: GameState; live: boolean; mean: number; levelCap: number; lv: LevelSummary; onMorale?: () => void }) {
   const ms = s.roster.mercs, pm: Record<string, number> = live ? previewMorale(s) : {}; // live: as PrestigeBlock
   // display only: the mean of the engine's per-merc projection (previewMorale), as topBar takes the mean of the Morale now
   const proj = ms.length ? Math.round(ms.reduce((a, m) => a + (pm[m.id] ?? m.morale), 0) / ms.length * 10) / 10 : 0;
@@ -146,21 +147,22 @@ function MoraleBlock({ s, live, mean, levelCap, lv }: { s: GameState; live: bool
     ...lv.ready.map(id => `⤒ ${name(id)}`),
     ...lv.blocked.map(b => `${name(b.id)}: 🙂 ${num(b.morale)} → needs ${num(b.need)}`),
   ];
-  return (
-    <div className="tb-block tb-mor" data-testid="morale">
-      <span className="tb-pnum">
-        <span className="tb-mval" tabIndex={0} {...tip(['Morale', "the mercs' mean", live && `after this week ${num(mean)} → ${num(proj)}`, `lowest level cap Lv ${levelCap}`,
-          ...lv.blocked.map(b => `${name(b.id)}: 🙂 ${num(b.morale)} → needs ${num(b.need)}`)])}>
-          <span className="tb-ic" aria-hidden="true">🙂</span><b className="tb-mid">{live ? <MoraleArrow now={mean} after={proj} /> : num(mean)}</b>
-        </span>
-        {ready > 0 && <span className="tb-lvl" data-testid="can-level" tabIndex={0} {...tip(lvTip)}><span className="tb-lg-wide">▲</span><span className="tb-lg-phone" aria-hidden="true">⤒</span>{ready}<span className="tb-word tb-lw"> can level</span></span>}
-      </span>
-      <Gauge size="sm" tone="morale" onDark value={mean} max={max} ghost={live ? proj : undefined} />
-    </div>
-  );
+  const lines = ['Morale', "the mercs' mean", live && `after this week ${num(mean)} → ${num(proj)}`, `lowest level cap Lv ${levelCap}`,
+    ...lv.blocked.map(b => `${name(b.id)}: 🙂 ${num(b.morale)} → needs ${num(b.need)}`), onMorale && 'Press: where it comes from'];
+  // the "can level" chip keeps its own tip; inside the button it is not a second focus stop
+  const body = <>
+    <span className="tb-pnum">
+      <span className="tb-mval"><span className="tb-ic" aria-hidden="true">🙂</span><b className="tb-mid">{live ? <MoraleArrow now={mean} after={proj} /> : num(mean)}</b></span>
+      {ready > 0 && <span className="tb-lvl" data-testid="can-level" tabIndex={onMorale ? undefined : 0} {...tip(lvTip)}><span className="tb-lg-wide">▲</span><span className="tb-lg-phone" aria-hidden="true">⤒</span>{ready}<span className="tb-word tb-lw"> can level</span></span>}
+    </span>
+    <Gauge size="sm" tone="morale" onDark value={mean} max={max} ghost={live ? proj : undefined} />
+  </>;
+  return onMorale
+    ? <button type="button" className="tb-block tb-mor" data-testid="morale" onClick={onMorale} {...tip(lines)}>{body}</button>
+    : <div className="tb-block tb-mor" data-testid="morale" tabIndex={0} {...tip(lines)}>{body}</div>;
 }
 
-export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void; onPrestige?: () => void }) {
+export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void; onPrestige?: () => void; onMorale?: () => void }) {
   const b = topBar(s), pb = prestigeBar(s), lv = levelSummary(s), live = s.phase === 'plan' || s.phase === 'run';
   const [menu, setMenu] = useState(false);
   // the sticky resource rail sits just under the bar (E-0123)
@@ -180,7 +182,7 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige }: { s: Game
       <Calendar week={b.week} c={b.calendar} />
       <Chip icon="🪙" n={b.gold} tone="gold" short={b.gold < 0} tip={['Gold', b.gold < 0 ? 'In debt: wages were paid into debt' : null]} />
       <PrestigeBlock pb={pb} live={live} onPrestige={onPrestige} />
-      <MoraleBlock s={s} live={live} mean={b.morale} levelCap={b.levelCap} lv={lv} />
+      <MoraleBlock s={s} live={live} mean={b.morale} levelCap={b.levelCap} lv={lv} onMorale={onMorale} />
       {b.terror != null && <Chip icon="⛓" n={b.terror} tone="terror" tip={['Terror', "the thralls' mean"]} />}
       <span className="tb-end">
         {aiBusy > 0 && ai.mode !== 'off' && <span className="sh-busy" {...tip(['AI writing', `${aiBusy} waiting`])}>✍<span className="ai-dots" /></span>}

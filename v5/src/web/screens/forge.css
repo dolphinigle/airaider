@@ -104,6 +104,7 @@
   font-family: "Game Emoji", var(--body); font-size: var(--t-xs); background: var(--panel); border: 1px solid var(--edge); }
 .fg-fk { bottom: -6px; right: -6px; }
 .fg-fcur { top: -6px; left: -6px; opacity: .85; }
+.fg-fcur .gi { width: 18px; height: 18px; vertical-align: 0; }
 .fg-wants { display: inline-flex; gap: var(--s1); font-family: "Game Emoji", var(--body); font-size: var(--t-xs); }
 .fg-wants span { opacity: .35; filter: grayscale(1); }
 .fg-wants span.hit { opacity: 1; filter: none; }

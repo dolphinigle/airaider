@@ -1,5 +1,5 @@
 ---
-id: D-0594
+id: D-0608
 title: Combat beat build: the clock holds only in the hold, light beats stay undimmed, the impact set
 status: accepted          # proposed | accepted | rejected | superseded
 date: 2026-11-14

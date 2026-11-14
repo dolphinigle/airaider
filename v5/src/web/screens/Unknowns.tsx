@@ -22,6 +22,7 @@ import { AttrIcon } from '../AttrIcon';
 import type { ScreenProps } from './props';
 import './unknowns.css';
 import { SkillIcon } from '../SkillIcon';
+import { TypeIcon } from '../TypeIcon';
 
 const FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize' };
 const price = (c?: Choice): string => String(c?.preview?.price ?? '');
@@ -88,8 +89,10 @@ function MetCard({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProp
         <div className="un-acts">
           {!m.captive && <ChoiceBtn c={hire} send={send} kind="go big" why={room}>{`Hire 🪙${wage(m)}/wk`}</ChoiceBtn>}
           {!m.captive && !hire && <span data-testid="no-room"><Chip icon="🛏" text="No room" tone="bad" tip={['No room', room]} /></span>}
+          {!m.captive && !hire && byId(cs, 'toroom') && <span data-testid="to-room"><ChoiceBtn c={byId(cs, 'toroom')} send={send} kind="big">🛏 Get a room ▸</ChoiceBtn></span>}
           {m.captive && <ChoiceBtn c={keep} send={send} kind="go big" why={pen}>Keep in pen</ChoiceBtn>}
           {m.captive && !keep && <span data-testid="no-pen"><Chip icon="⛓" text="No pen" tone="bad" tip={['No pen', pen]} /></span>}
+          {m.captive && !keep && byId(cs, 'topen') && <span data-testid="to-pen"><ChoiceBtn c={byId(cs, 'topen')} send={send} kind="big">⛓ More pens ▸</ChoiceBtn></span>}
           {sell && <ChoiceBtn c={sell} send={send} kind="big">{`Sell 💰${price(sell)}`}</ChoiceBtn>}
           <ChoiceBtn c={pass} send={send} kind="big">Let go</ChoiceBtn>
         </div>
@@ -98,14 +101,14 @@ function MetCard({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProp
   );
 }
 
-/** One leftover sale in the drawer: the thing drawn from itself (a face, 🏺 or 🪨, its star row) and Sell 💰n. */
+/** One leftover sale in the drawer: the thing drawn from itself (a face, a relic's Type picture or 🪨, its star row) and Sell 💰n. */
 function SellRow({ s, c, send }: { s: GameState; c: Choice; send: ScreenProps['send'] }) {
   const cmd = c.cmd as { kind: string; id: string }, ro = s.roster;
   const m = [...ro.thralls, ...ro.pens, ...ro.met].find(x => x.id === cmd.id);
   const r = ro.relics.find(x => x.id === cmd.id), g = ro.materials.find(x => x.id === cmd.id), t = ro.tickets.find(x => x.id === cmd.id);
   const name = m?.name ?? r?.name ?? g?.name ?? (t ? pullKindName(t.kind) : c.label);
   const star = m ? unitStar(m) : r?.star ?? g?.star ?? t?.star;
-  const icon = m ? (m.thrall ? '⛓' : '🔒') : r ? '🏺' : g ? '🪨' : t ? KIND_ICON[t.kind] ?? '❔' : '💰';
+  const icon = m ? (m.thrall ? '⛓' : '🔒') : r ? <TypeIcon type={r.type} /> : g ? '🪨' : t ? KIND_ICON[t.kind] ?? '❔' : '💰';
   return (
     <div className="un-srow" data-testid={c.id}>
       <span className="un-sic" aria-hidden="true">{icon}</span>

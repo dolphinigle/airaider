@@ -13,6 +13,7 @@ import { P, TYPE_GLYPH, awayIds, choices, isHalt, marketMult, merchantStall, pro
 import { traderAtWork, wareOffer } from '../../engine/roster';
 import { KIND_ICON, buildingImg, cap, findChoice, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';
+import { TypeIcon } from '../TypeIcon';
 import { ChoiceBtn } from '../ui';
 import { IconKey, LeanChips, StarRow, TicketStar, starNum } from '../icons';
 import { Badge, Chip, NodeCard, Panel, Popover, PortraitCard, ScreenHead, Slot, Tabs, num, tip, type NodeState, type TipLines } from '../kit';
@@ -22,12 +23,14 @@ import './stock.css';
 
 type Send = ScreenProps['send'];
 
-/** An Unknown face down: its kind icon and its star (a Material's real base star; a unit ticket's label from its leans). */
-function TicketBack({ t, size = 'md' }: { t: Pick<Ticket, 'kind' | 'star'>; size?: 'sm' | 'md' }) {
+/** An Unknown face down: its kind icon, its star (a Material's real base star; a unit ticket's label from its leans) and its level
+ *  (D-0602: read without a hover; the small fan of waiting tickets shows the icon alone). */
+function TicketBack({ t, size = 'md' }: { t: Pick<Ticket, 'kind' | 'star' | 'level'>; size?: 'sm' | 'md' }) {
   return (
     <span className={`mk-back ${size}`} aria-hidden="true">
       <span className="mk-bkind">{KIND_ICON[t.kind] ?? '❔'}</span>
       <TicketStar kind={t.kind} star={t.star} size="xs" />
+      {size === 'md' && <span className="mk-blv" data-testid="ticket-lv">Lv {t.level}</span>}
     </span>
   );
 }
@@ -157,7 +160,7 @@ function BagItem({ s, c, send }: { s: GameState; c: Choice; send: Send }) {
     if (r) {
       placed = r.slot ? slotName(s, r.slot) : undefined;
       lines = [r.name, `${TYPE_GLYPH[r.type] ?? ''} ${r.type}`, `Craftsmanship ${starNum(r.craftsmanship)} · Material ${starNum(r.star)}`, placed && `placed: ${placed}`];
-      pic = <><span className="mk-ipic"><span className="st-picic" aria-hidden="true">🏺</span><span className="st-type" aria-hidden="true">{TYPE_GLYPH[r.type] ?? '🏺'}</span>
+      pic = <><span className="mk-ipic"><TypeIcon type={r.type} className="st-picic" />
         {placed && <span className="mk-ipin"><Badge kind="pin" tip={['Placed', placed]} /></span>}</span><StarRow n={r.craftsmanship} size="xs" tip={false} /></>;
     }
   } else if (cmd.kind === 'thrall' || cmd.kind === 'captive') {

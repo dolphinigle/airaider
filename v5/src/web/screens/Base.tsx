@@ -23,13 +23,14 @@ import { focusResearch } from '../researchView';
 import './base-grid.css';
 import { SkillIcon } from '../SkillIcon';
 
-/** The doors with no cell of their own (ui-language.md: names in the tips). */
+/** The doors with no cell of their own (ui-language.md: names in the tips). D-0596: Quests (the quest board) and Research are doors;
+ *  the Library's cell opens its own card. */
 const DOORS: [string, string, string][] = [
-  ['weekplan', 'Week plan', '📋'], ['jobs', 'Jobs', '🧰'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['needs', 'Needs', '🍲'], ['stock', 'Stock', '📦'], ['prestige', 'Prestige', '◆'],
+  ['board', 'Quests', '⚔️'], ['research', 'Research', '🌳'], ['weekplan', 'Week plan', '📋'], ['jobs', 'Jobs', '🧰'], ['roster', 'Roster', '👥'], ['unknowns', 'Unknowns', '❔'], ['needs', 'Needs', '🍲'], ['stock', 'Stock', '📦'], ['prestige', 'Prestige', '◆'],
 ];
 /** A building that owns a screen opens it from its cell (the base screen's listed open choice); the ⋯ opens its card. */
 const SCREEN_OF: Record<string, string> = {
-  Library: 'research', Market: 'market', Smithy: 'forge', Dormitory: 'dorm', 'Captive Quarters': 'cells', "Captives' Yard": 'pens', 'Training Ground': 'training', 'Contracts Office': 'contracts',
+  Market: 'market', Smithy: 'forge', Dormitory: 'dorm', 'Captive Quarters': 'cells', "Captives' Yard": 'pens', 'Training Ground': 'training', 'Contracts Office': 'contracts',
 };
 
 /** The drag state the cells and the bench read: the face picked up, where it may go (the Job board's choices), the target under it. */
@@ -463,7 +464,6 @@ export function BaseGrid({ s, cs, send, act, toast, aiWait }: ScreenProps) {
   const doors = DOORS.flatMap(([id, label, icon]) => { const c = byId(cs, id); return c ? [{ id, label, icon, c }] : []; });
   // what this screen shows: the doors, the cells' own screens and cards, the + plot's research; the rest of the list goes to Rest
   const shown = new Set(['end', 'board', ...doors.map(d => d.id), ...list.flatMap(b => [SCREEN_OF[b.name] ?? '']), ...cs.filter(c => c.cmd.t === 'open' && c.cmd.screen === 'building').map(c => c.id)]);
-  if (!buildable(s).length) shown.add('research');
   return (
     <section className="screen bscreen">
       <div className="bguide"><LibraryGuide s={s} cs={cs} send={send} /></div>

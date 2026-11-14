@@ -61,8 +61,8 @@ export interface Merc {
   unmet?: string[];        // D-0546: the basic needs last week left unmet (P.morale.unmetPenalty's keys; consumeNeeds sets it, setMorale reads it); mercs only
   moraleLevel: number;     // the highest level that score supports: caps every trained skill (D-0298)
   wants: Want[];           // its room's (cell's) relic wants (D-0299)
-  roomAsk: RelicType[];    // D-0427: the Type(s) its room's (a thrall's cell's) relic slot takes, "A or B"; dealt when made (D-0431)
-  equipAsk: RelicType[];   // D-0427: the Type(s) its equipped relic slot takes; [] for a thrall (no equipped slot)
+  roomAsk: RelicType[];    // D-0427: the one Type its room's (a thrall's cell's) relic slot takes (D-0589); dealt when made (D-0431)
+  equipAsk: RelicType[];   // D-0427: the one Type its equipped relic slot takes (D-0589); [] for a thrall (no equipped slot)
   worn?: WornEffect | null; // D-0431: what its equipped relic adds, a derived read of Relic.slot kept by base's syncWorn after every step
   speech?: string;         // D-0358: optional phrasing habit; empty means ordinary speech
   speechExamples?: string[]; // D-0361: two distinct short remarks

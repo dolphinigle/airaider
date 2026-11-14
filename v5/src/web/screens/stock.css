@@ -40,8 +40,7 @@
 .st-top { display: flex; align-items: center; gap: var(--s3); min-width: 0; }
 .st-pic { position: relative; display: grid; place-items: center; flex: none; width: var(--face-sm); height: var(--face-sm); border-radius: var(--r); background: var(--sunk); border: 1px solid var(--edge); }
 .st-picic { font-size: var(--i-xl); line-height: 1; font-family: "Game Emoji", var(--body); }
-.st-type { position: absolute; right: -6px; bottom: -6px; display: grid; place-items: center; width: 24px; height: 24px; border-radius: var(--r-pill); background: var(--panel); border: 1.5px solid var(--edge);
-  font-size: var(--t-sm); line-height: 1; font-family: "Game Emoji", var(--body); box-shadow: var(--sh1); }
+.gi.st-picic { width: 1.1em; height: 1.1em; vertical-align: 0; }
 .st-id { display: grid; gap: var(--s1); min-width: 0; }
 .st-name { font: 600 var(--t-md)/1.2 var(--display); color: var(--ink); overflow-wrap: anywhere; }
 .st-chips { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
@@ -71,7 +70,8 @@
 
 /* an Unknown's card back (the pull screen's): the kind icon over its star row, on a dark card */
 .mk-back { display: inline-grid; justify-items: center; align-content: center; gap: 2px; flex: none; border-radius: var(--r-sm); background: var(--dark-2); border: 2px solid var(--gold-l); }
-.mk-back.md { width: 56px; height: 64px; }
+.mk-back.md { width: 56px; height: 68px; gap: 1px; }
+.mk-blv { font: 700 var(--t-xs)/1 var(--mono); color: var(--dark-ink); }
 .mk-back.sm { width: 32px; height: 40px; border-width: 1.5px; }
 .mk-bkind { font-size: var(--i-lg); line-height: 1; font-family: "Game Emoji", var(--body); }
 .mk-back.sm .mk-bkind { font-size: var(--i-sm); }
