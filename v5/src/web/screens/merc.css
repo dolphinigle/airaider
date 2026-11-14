@@ -2,6 +2,18 @@
    block (XP, Morale with its gold target tick), vitals, attribute tiles, ability tiles, skill bars, the trait grid and the relic
    sockets. Tokens only (tokens.css); the kit parts keep their own look (kit.css). `.mcard.mc` outranks base.css's old `.mcard`. */
 
+/* ---------------------------------------------------------------- D-0601 the switcher: the roster's faces, ◀ ▶ (a phone scrolls the strip) */
+.mc-switch { display: flex; align-items: center; gap: var(--s2); min-width: 0; margin: 0 0 var(--s3); }
+.mc-switch .mc-swarrow { flex: none; min-width: 40px; min-height: 40px; font-size: var(--t-md); }
+.mc-swstrip { flex: 0 1 auto; min-width: 0; display: flex; gap: var(--s2); overflow-x: auto; overscroll-behavior-x: contain; padding: 6px 6px 8px; scrollbar-width: thin;
+  background: var(--card); border: 1px solid var(--hair); border-radius: var(--r-lg); }
+.mc-swface { flex: none; display: grid; }
+.mc-swface .k-pc.xs { --pcs: 40px; }
+.mc-swface:not(.on) .k-pc-face { opacity: .78; }
+.mc-swface:not(.on) .k-pc:hover .k-pc-face { opacity: 1; }
+.mc-swface.on .k-pc-face { box-shadow: 0 0 10px 2px color-mix(in srgb, var(--focus) 70%, transparent); }
+.mc-swface:not(.thrall):not(.captive) + .mc-swface.thrall, .mc-swface:not(.captive) + .mc-swface.captive { margin-left: var(--s3); }
+
 .mcard.mc { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--s4); align-items: start; }
 
 /* ---------------------------------------------------------------- the splash column */

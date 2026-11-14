@@ -127,6 +127,13 @@ export function levelUpPreview(s: GameState, m: Merc): LevelUpPreview | null {
   return { level: u.level, wage: [wage(m), wage(u)], hp: [maxHp(m), maxHp(u)], power: [power(s, m), power(c, u)] };
 }
 
+/** D-0593: what a level-up that already happened gave (the report's popup): the wage, max HP and Power the unit had at `from`
+ * (a copy of it at that level, the same reads as levelUpPreview) and has now. */
+export function levelGain(s: GameState, m: Merc, from: number): LevelUpPreview {
+  const was: Merc = { ...m, level: from };
+  return { level: m.level, wage: [wage(was), wage(m)], hp: [maxHp(was), maxHp(m)], power: [power(s, was), power(s, m)] };
+}
+
 /** A unit's Morale (a thrall's Terror) after this week as planned, in setMorale's parts: its need (dread) scores, and its own
  * modifiers, its traits (mercs, D-0298), its room (cell) relic and a penalty for each basic need left unmet (mercs, D-0546). */
 export interface MoraleParts {
