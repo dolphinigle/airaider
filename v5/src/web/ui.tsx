@@ -1,4 +1,3 @@
-import { voiceExamples } from '../engine/index';
 // Shared GUI pieces: faces (image or initials), stars, skill chips, splash panels, battle sprites and the silhouette, HP bars and choice buttons.
 // Pure rendering: every button sends a listed choice (D-0201).
 
@@ -27,13 +26,16 @@ export function Face({ m, name, away, big, title, mood }: { m?: Merc; name?: str
 }
 
 /** D-0344: unlabelled Bio, then Persona. Older saves can have only Bio. */
-export function Profile({ m, voice = false }: { m: Merc; voice?: boolean }) {
+export function Profile({ m }: { m: Merc }) {
   return <div className="profile">
     {m.backstory && <p className="flav">{m.backstory}</p>}
     {m.persona && <p className="flav">{m.persona}</p>}
-    {voice && m.speech && <p className="flav">Voice: {m.speech}</p>}
-    {voice && voiceExamples(m).map((text, i) => <p key={i} className="flav">“{text}”</p>)}
   </div>;
+}
+
+/** D-0594, D-0598 (the report's look, D-0590): a unit's face with its line to the leader in a speech bubble, the tail at the face. */
+export function SpeechBubble({ m, line, testid }: { m: Merc; line: string; testid?: string }) {
+  return <div className="say" data-testid={testid}><Face m={m} big /><p className="sayb">{line}</p></div>;
 }
 
 /** A splash panel (Merc card, Reward): the trimmed figure stands on the panel's bottom line at the panel's height × its height in

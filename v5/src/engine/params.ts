@@ -740,6 +740,8 @@ export const P = {
     dialogueChars: 60,       // D-0548
     quirkChance: 0.1,        // D-0548 (designer: "RARELY they should add speech quirks (engine triggered only)"): a recruit's chance of a dealt quirk
     quirkEvery: 3,           // D-0548: a quirk merc's report bubble carries the quirk on one week in this many, its run call on one quest in this many (hashed)
+    greetingWords: 22,       // D-0594: a met recruit's greeting, one or two short sentences (the prompt asks under twenty words; two words of slack)
+    greetingChars: 140,      // D-0594
     personaChars: 180,       // D-0548: a Persona's length cap (the belief and its flaw run longer than Bio's 140)
     dialogueReplies: 2,
     model: 'gpt-6-luna',     // D-0124: every Luna text call, reasoning effort low
@@ -750,7 +752,10 @@ export const P = {
     styleDeal: 3,            // sketch: a room's Style deal (D-0299: its race's Style about half the time) and a theme's Style deal (D-0303)
     traitDeal: 5,            // sketch: a theme's wanted-trait deal (D-0303: it picks 0–2)
     materialDeal: 3,         // sketch: each non-wild found quality's value deal at a Material's reveal, the engine's pick first (mercs.md: the merc picker, D-0299, D-0304, D-0427)
-    reportSpeakers: [2, 3],  // D-0320: the Base report's speech bubbles, two or three speakers (min, max)
+    reportSpeakers: [2, 3],  // D-0320: the Base report's speech bubbles, two or three speakers (min, max); D-0607: each held merc speaks on top
+    richQuest: 1.5,          // D-0600: a quest paying this many times the mean of the last richWeeks quests' gold is a rich quest the dialogue speaks of
+    richWeeks: 4,            // D-0600
+    moraleSwing: 1,          // D-0600: a Morale change this big in a week is something to talk about
   },
 };
 
