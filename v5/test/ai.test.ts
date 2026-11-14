@@ -237,14 +237,16 @@ describe('the Base report\'s speech bubbles (ui-ai.md checklist 19, 21; D-0320)'
     for (let i = 0; i < 400 && s.phase !== 'report'; i++) s = step(s, autoPick(s, choices(s))!.cmd as Command).state;
     return s;
   };
-  it('one request a week with two or three speakers; with the AI off the report has no bubbles', () => {
+  it('one request a week with two or three speakers (the report\'s notes); with the AI off the report has no bubbles', () => {
     const s = toReport(4), reqs = aiRequests(s).filter(r => r.kind === 'report');
     expect(s.report!.bubbles).toEqual([]);
     expect(reqs.length).toBe(1);
     const req = reqs[0]!;
     if (req.kind !== 'report') throw new Error('no report request');
-    expect(req.speakers.length).toBeGreaterThanOrEqual(2);
-    expect(req.speakers.length).toBeLessThanOrEqual(3);
+    const held = s.report!.notes!.filter(n => n.kind === 'held').length; // D-0607: each held merc speaks on top
+    expect(req.speakers.map(x => x.unit)).toEqual(s.report!.notes!.map(n => n.unit)); // D-0600: the one list
+    expect(req.speakers.length - held).toBeGreaterThanOrEqual(2);
+    expect(req.speakers.length - held).toBeLessThanOrEqual(3);
     expect(new Set(req.speakers.map(x => x.unit)).size).toBe(req.speakers.length);
   });
   it('a reply lands as bubbles; a line with a digit is skipped; the request expires with the week', () => {

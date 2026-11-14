@@ -250,7 +250,7 @@ describe('D-0358 sparse dialogue', () => {
     it('the report keeps a merc\'s quirk on about one week in quirkEvery, the tone words on the rest', () => {
       const s = game(), quirk = 'calls everyone "boss"';
       for (const m of s.roster.mercs) m.speech = `blunt; ${quirk}`;
-      s.report = { week: 1, quest: null, bubbles: [], work: [] } as unknown as typeof s.report;
+      s.report = { week: 1, quest: null, bubbles: [], work: [], notes: s.roster.mercs.map(m => ({ unit: m.id, kind: 'work', why: 'worked', rank: 10, line: 'Honest work.' })) } as unknown as typeof s.report;
       let kept = 0, cut = 0;
       for (let week = 1; week <= 30; week++) {
         s.report!.week = week; s.ai.requests = [];

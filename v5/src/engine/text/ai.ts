@@ -22,7 +22,7 @@ import type {
   AbilityMod, AiRequest, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Lean, Material, Merc, Quest, QuestDeal, Relic, Run, RunText, Ticket,
 } from '../types';
 import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
-import { bestSkill, canLevelUp, handStars, rollCombat, skillLeans, styleOf, typeLeans } from '../roster';
+import { bestSkill, handStars, rollCombat, skillLeans, styleOf, typeLeans } from '../roster';
 import { ATOMS, BOSS_WORDS, GOALS, INITIALS, QUIRKS, STUFF, hashDeal } from './atoms';
 import { materialLead, materialName, questPlace, ticketPrefix } from './index';
 
@@ -235,39 +235,18 @@ export function themeRequest(s: GameState, b: BuildingState): void {
 }
 
 /**
- * D-0320: the Base report's speech bubbles, one call a week. The engine picks the speakers with the week's most notable events
- * (ui-ai.md Open details "Report speakers": an injury, the quest, a level-up ready, a need gone short, the best output) and deals
- * what each reacts to, in words. No reply (the AI off): the bubbles stay empty and the report skips them.
+ * D-0320: the Base report's speech bubbles, one call a week. D-0600: the speakers are the report's notes (week/notes.ts, the same
+ * list the stock lines read), each with what it speaks of in words (`about`, the reason shown beside its bubble). No reply (the AI
+ * off): the stock lines stand.
  */
 export function reportRequest(s: GameState): void {
   const r = s.report;
-  if (!r) return;
-  const run = r.quest, [min, max] = P.ai.reportSpeakers as [number, number];
-  const outcome: Record<string, string> = { win: 'won', retreat: 'pulled back from', wipe: 'barely lived through', failed: 'failed' };
-  const best = [...r.work].sort((a, b) => b.wp - a.wp);
-  /** what a merc reacts to and how notable it is (lower first) */
-  const about = (m: Merc): [number, string] => {
-    const hurt = m.injuries.find(i => i.week === s.week);
-    if (hurt) return [0, `came home hurt (${hurt.name.toLowerCase()})${run ? ` from ${run.title}` : ''}`];
-    if (run && s.quest.run?.squad.includes(m.id)) return [1, `${outcome[run.outcome] ?? 'came back from'} the job: ${run.title}`];
-    if (canLevelUp(m)) return [2, 'is ready to grow stronger'];
-    const short = Object.entries(m.needs).find(([, v]) => v <= 0)?.[0];
-    if (short) return [3, `went without ${short.toLowerCase()} this week`];
-    const w = best.find(x => x.unit === m.id);
-    if (w) {
-      const goods = Object.keys(w.made);
-      return [w === best[0] ? 4 : 5, `worked at the ${w.building}${goods.length ? `, making ${goods.slice(0, 2).join(' and ').toLowerCase()}` : ''}`];
-    }
-    return [6, 'had a quiet week at the base'];
-  };
-  const picked = s.roster.mercs.map(m => ({ m, a: about(m) })).sort((x, y) => x.a[0] - y.a[0])
-    .filter((x, i) => i < min || (i < max && x.a[0] <= 4)); // two or three: a third only when it has news
+  if (!r?.notes?.length) return;
   // D-0548: the speaker's tone in brackets; race, gender and trade stay out (the trade became the joke). A quirk (after the semicolon)
   // stays on one week in P.ai.quirkEvery, by hash, so it stays rare.
-  const tone = (m: Merc): string => quirkSpeech(m.speech ?? '', `${s.seed}:${r.week}:${m.id}:quirk`);
-  const speakers: Req<'report'>['speakers'] = picked.map(({ m, a }) => ({ unit: m.id, who: `${m.name} (${tone(m) || 'plain'})`, about: a[1] }));
-  if (!speakers.length) return;
-  put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: s.week, speakers, fallback: { lines: [] } });
+  const tone = (m: Merc | undefined): string => quirkSpeech(m?.speech ?? '', `${s.seed}:${r.week}:${m?.id ?? ''}:quirk`);
+  const speakers: Req<'report'>['speakers'] = r.notes.map(n => { const m = findMerc(s, n.unit); return { unit: n.unit, who: `${m?.name ?? n.unit} (${tone(m) || 'plain'})`, about: n.why }; });
+  put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: s.week, speakers, fallback: { lines: r.notes.map(n => n.line) } });
 }
 
 // ------------------------------------------------------------ checking a reply against its request (request-only, pure)

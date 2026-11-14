@@ -622,6 +622,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       s.base.buildings[name] = makeBuilding(name, pos, wants, isHousing(name) ? [] : dealAsk(s.rng, 'building'));
       applyEff(s);
       tally(s, 'build');
+      (s.raised ??= []).push({ building: name, built: true }); // D-0600: the report's dialogue speaks of it
       ev.push({ t: 'built', building: name, text: `Built ${name} (${costText(cost)}).` });
       return;
     }
@@ -667,7 +668,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       b.nodes[n.id] = copy;
       // D-0455: a node that costs no Prestige (an unlimited Job's slot) holds no entry: it never dims and has no Disable
       if (st.cost.prestige > 0) newEntry(s, { kind: 'upgrade', building: b.name, node: n.max === 1 ? n.id : `${n.id}#${copy}`, label: `${b.name}: ${lbl}`, cost: st.cost.prestige });
-      if (n.kind === 'tier') b.tier = Math.max(b.tier, n.tier) as BuildingState['tier'];
+      if (n.kind === 'tier') { b.tier = Math.max(b.tier, n.tier) as BuildingState['tier']; (s.raised ??= []).push({ building: b.name, built: false }); } // D-0600
       if (n.kind === 'slot') b.jobs[n.job!]!.slots++;
       if (n.kind === 'room') b.rooms.push({ variant: b.rooms.length % 4, occupant: null });
       if (n.kind === 'toggle') b.toggles[n.id] = true;

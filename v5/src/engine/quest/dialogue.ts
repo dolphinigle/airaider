@@ -1,6 +1,6 @@
 // D-0358: presentation-only selection, short fallbacks and actual-speaker delivery. Never draws gameplay RNG.
 import { P } from '../params';
-import type { EncounterDialogue, GameEvent, GameState, Merc, ReportAbout, ReportComment, ReportXp, RewardComment, Run, SpeechLine, WeekReport } from '../types';
+import type { EncounterDialogue, GameEvent, GameState, Merc, NoteKind, RewardComment, Run, SpeechLine, WeekReport } from '../types';
 import { findMerc, hash, hashPick, voiceExamples } from '../util';
 
 export function dialogueNodes(seed: number, quest: string, count: number): number[] {
@@ -47,66 +47,49 @@ export function rewardComment(s: GameState, run: Run, unit: string): string | nu
 }
 
 /**
- * D-0540: the Base report's stock comments (the designer, 2026-11-10: "preferably the dialogue should comment on some of those"),
- * keyed by what the unit's week was about; flavor only (D-0467): the facts are the numbers on its face.
+ * D-0540, D-0600: the Base report's stock lines (the designer, 2026-11-10: "preferably the dialogue should comment on some of those";
+ * 2026-11-14: "it should comment on more"), keyed by the note a speaker speaks of; flavor only (D-0467): the facts are on its face.
  */
-const REPORT_LINES: Record<ReportAbout, readonly string[]> = {
+const REPORT_LINES: Record<NoteKind, readonly string[]> = {
+  death: ['We lost a good one.', 'I keep looking for them.', 'Drink one for the fallen.', 'It should have been me.', 'Say their name tonight.'],
+  left: ['One less bed to fill.', 'They just walked out.', 'Can you blame them?', 'Who is next, then?', 'Gone without a word.'],
   leveled: ['I feel sharper already.', 'Moved up at last.', 'I have learned a thing or two.', 'Ready for more.', 'Watch what I can do now.'],
-  skill: ['Getting good at this.', 'My hands know the work now.', 'Practice pays off.', 'Did you see that?', 'One step better.'], // D-0543
   held: ['I have more in me. Not today.', 'My heart is not in it.', 'Give me a reason to try harder.', 'I know I can do better.', 'Cheer me up first.'],
   hurt: ['It only hurts when I breathe.', 'Stitch me up, please.', 'That one will leave a scar.', 'Not my best week.', 'Someone get me a bandage.'],
-  hungry: ['When do we eat?', 'My belly is empty.', 'I could eat a horse.', 'Water, anyone?', 'A full plate would be nice.'],
+  rung: ['People speak our name now.', 'The company is moving up.', 'Folk tip their hats at us.', 'We are somebody now.', 'Word of us is spreading.'],
+  ticket: ['Look what we brought back!', 'Found something worth keeping.', 'Open it, boss!', 'Not a bad haul.', 'Lucky find, that one.'],
+  rich: ['Now that is a payday.', 'Heavy purse this week.', 'Drinks are on the quest.', 'We should do that again.', 'The coin was good this time.'],
+  skill: ['Getting good at this.', 'My hands know the work now.', 'Practice pays off.', 'Did you see that?', 'One step better.'], // D-0543
   win: STOCK_WIN,
   loss: STOCK_LOSS,
+  newcomer: ['Still finding my way around.', 'Nice place you have.', 'Where do I sleep again?', 'Everyone seems friendly enough.', 'So many new faces.'],
+  built: ['Look at the new place!', 'Smells of fresh timber.', 'The base keeps growing.', 'Good work on the building.', 'More room for all of us.'],
+  hungry: ['When do we eat?', 'My belly is empty.', 'We are short of the basics.', 'Water, anyone?', 'A little comfort would be nice.'],
+  sank: ['I feel low today.', 'Everything feels heavy.', 'Leave me be today.', 'I miss better days.', 'Something has to change.'],
+  cheered: ['Good week, all round.', 'I feel like singing.', 'Life is not so bad.', 'Spirits are high!', 'I could get used to this.'],
   lesson: ['I learned something today.', 'My teacher is hard on me.', 'Practice, practice.', 'It is starting to make sense.', 'Again tomorrow.'],
   loan: ['Strange work for strangers.', 'Their coin spends the same.', 'Glad to be back.', 'They worked me hard out there.', 'Good to see home.'],
   patient: ['The bed is soft at least.', 'I am healing.', 'Let me sleep.', 'Better every day.', 'The healer has cold hands.'],
   idle: ['Nothing to do again.', 'I counted the ceiling beams.', 'Give me a job.', 'A quiet week.', 'I am getting bored.'],
   work: ['Honest work.', 'My back aches.', 'Another week, another pile.', 'The work got done.', 'Good tools make good work.'],
 };
-/** How notable each kind of week is: the report comments on the top units (ties: the bigger XP gain, then the hash). */
-const REPORT_RANK: Record<ReportAbout, number> = { leveled: 10, skill: 9.5, hurt: 9, held: 8, hungry: 7, win: 6, loss: 6, lesson: 4, loan: 3, patient: 3, idle: 2, work: 1 };
 const reportKey = (seed: number, week: number, unit: string): string => `${seed}:${week}:${unit}:report`;
-/** D-0540: a unit's report line for what its week was about (hashed per seed, week and unit, so a reload shows the same); a line
- *  in `used` is passed over for the table's next, so two units in one report never say the same. */
-export function reportComment(seed: number, week: number, unit: string, about: ReportAbout, used: ReadonlySet<string> = new Set()): string {
-  const xs = REPORT_LINES[about], at = hash(reportKey(seed, week, unit)) % xs.length;
+/** D-0540: a unit's stock line for a note (hashed per seed, week and unit, so a reload shows the same); a line in `used` is passed
+ *  over for the table's next, so two units in one report never say the same. */
+export function reportComment(seed: number, week: number, unit: string, kind: NoteKind, used: ReadonlySet<string> = new Set()): string {
+  const xs = REPORT_LINES[kind], at = hash(reportKey(seed, week, unit)) % xs.length;
   return xs.map((_, i) => xs[(at + i) % xs.length]!).find(l => !used.has(l)) ?? xs[at]!;
 }
-/** D-0540: the 2–3 mercs whose week was most notable, each with its line; a third only when its week is more than routine work. */
-export function reportComments(s: GameState, week: number, xp: Record<string, ReportXp>): ReportComment[] {
-  const ids = s.roster.mercs.map(m => m.id).filter(id => xp[id]);
-  const tie = (id: string): number => hash(reportKey(s.seed, week, id));
-  const top = ids.sort((a, b) => REPORT_RANK[xp[b]!.about] - REPORT_RANK[xp[a]!.about] || xp[b]!.got - xp[a]!.got || tie(a) - tie(b) || (a < b ? -1 : 1))
-    .filter((id, i) => i < 2 || (i < 3 && REPORT_RANK[xp[id]!.about] > REPORT_RANK.work));
-  const used = new Set<string>();
-  return top.map(unit => { const line = reportComment(s.seed, week, unit, xp[unit]!.about, used); used.add(line); return { unit, about: xp[unit]!.about, line }; });
-}
 
-/** D-0590: a report line's speaker, its line, why it was said in a few words ('' when there is nothing to say) and what the week was about (the face's mood). */
-export interface ReportTalk { unit: string; line: string; why: string; about?: ReportAbout }
-const WHY: Record<ReportAbout, string> = {
-  leveled: 'levelled up', skill: 'a skill went up', hurt: 'hurt this week', held: 'level-up held back', hungry: 'went hungry or thirsty',
-  win: 'won the quest', loss: 'lost the quest', lesson: 'took a lesson', loan: 'out on loan', patient: 'in a sickbed', idle: 'no Job this week', work: 'worked',
-};
-/** D-0590: why a stock comment was said: its `about` in words with the week's detail (the levels, the skill, the building). */
-function whyText(r: WeekReport, c: ReportComment): string {
-  const x = r.xp?.[c.unit], up = (r.skillUps ?? []).find(u => u.unit === c.unit);
-  if (c.about === 'leveled' && x?.leveled) return `levelled up: Lv ${x.leveled.from} → ${x.leveled.to}`;
-  if (c.about === 'skill' && up) return `${up.skill} ${up.from} → ${up.to}`;
-  if (c.about === 'work' && x?.at) return `worked at the ${x.at}`;
-  if (c.about === 'lesson' && x?.at) return `took a ${x.at} lesson`;
-  if (c.about === 'patient' && x?.at) return `resting in the ${x.at}`;
-  return WHY[c.about];
-}
+/** D-0590: a report line's speaker, its line, why it was said in a few words and what it speaks of (the face's mood; D-0607: 'held' is the warning). */
+export interface ReportTalk { unit: string; line: string; why: string; about?: NoteKind }
 /**
- * D-0590 (designer: "only one section of dialogues ... a small text on the right indicating why they said that, if any"): the
- * report's one dialogue list. The AI's bubbles when they have arrived (D-0320), each with the event its speaker was dealt; else the
- * stock comments (D-0540) with their `about` in words. Flavor only (D-0467).
+ * D-0590 (designer: "only one section of dialogues ... a small text on the right indicating why they said that, if any"), D-0600: the
+ * report's one dialogue list, the week's notes (week/notes.ts) in order: each speaker's AI line when it has landed (D-0320), else its
+ * stock line, with the same reason either way. Flavor only (D-0467).
  */
 export function reportTalk(r: WeekReport): ReportTalk[] {
-  if (r.bubbles.length) return r.bubbles.map(b => ({ unit: b.unit, line: b.line, why: b.about ?? '', about: r.xp?.[b.unit]?.about }));
-  return (r.comments ?? []).map(c => ({ unit: c.unit, line: c.line, why: whyText(r, c), about: c.about }));
+  return (r.notes ?? []).map(n => ({ unit: n.unit, line: r.bubbles.find(b => b.unit === n.unit)?.line ?? n.line, why: n.why, about: n.kind }));
 }
 
 /** A spoken line within `words` and `chars`; wrapping quotes are stripped as line() does. Reject bad fields, never rewrite the model. */

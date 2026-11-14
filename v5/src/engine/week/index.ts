@@ -8,8 +8,8 @@
 //   phase 'run'    go / go all / retreat (quest module); when run.result is set, settle() banks it and resolves the week
 //   phase 'reward' → continue → 'report' → continue → startNextWeek (step 8) → next week's board
 
-import type { Choice, GameEvent, GameState, ReportAbout, ReportDid, ReportSkillUp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
-import { reportComments } from '../quest/dialogue';
+import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
+import { weekNotes } from './notes';
 import { consumeNeeds, isConsumed, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { autoLevelUps, canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, newWeekRoster, payWages, pensOpen, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, NEED_BUILDING, type LeaveNeed } from '../data';
@@ -252,7 +252,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     rungs: ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : [])), // D-0593: the rungs paid this week, for the popup
     lines: [`Gold ${gold0} → ${s.gold}.`, ...homeLines, ...hungerLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
-  report.comments = reportComments(s, s.week, report.xp!); // D-0540: stock lines from the most notable weeks (flavor, D-0467)
+  report.notes = weekNotes(s, report, away, ev.slice(ev0)); // D-0600, D-0607: the week's speakers, one list for the stock lines and the AI (flavor, D-0467)
   s.report = report;
   reportRequest(s);                               // D-0320: the report's speech bubbles, one AI call (none with the AI off)
   s.history.push(weekLog(s, report));
@@ -261,8 +261,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
 /**
  * D-0540: each merc's and thrall's week for the report: the merc XP weeklyXp added (`got`: 0 with the bar full or frozen; `before`
  * the XP before step 7), the bar after the week's level-ups and the next level's need, the level-ups (D-0544: `leveled`, from → to),
- * what it did (its work line, the quest, a loan, or idle) and what the week was about, most notable first: a level-up, hurt on the
- * quest, held by Morale, hungry or thirsty, the quest's result, then what it did.
+ * and what it did (its work line, the quest, a loan, or idle). What the dialogue speaks of is week/notes.ts (D-0600).
  */
 function reportXp(s: GameState, away: string[], work: WorkLine[], xp0: Map<string, number>, got: Map<string, number>, leveled: Record<string, { from: number; to: number }>, ups: ReportSkillUp[]): Record<string, ReportXp> {
   const run = away.length ? s.quest.run : null, loans = loanedOut(s), out: Record<string, ReportXp> = {};
@@ -270,14 +269,7 @@ function reportXp(s: GameState, away: string[], work: WorkLine[], xp0: Map<strin
     const before = xp0.get(m.id) ?? m.xp, bar = xpBar(m), w = work.find(x => x.unit === m.id), lv = leveled[m.id];
     const did: ReportDid = away.includes(m.id) ? 'quest' : loans.includes(m.id) ? 'loan' : !w ? 'idle' : w.note === 'lesson' ? 'lesson' : w.note === 'patient' ? 'patient' : 'work';
     const at = did === 'lesson' ? w?.skill : did === 'work' || did === 'patient' ? w?.building : did === 'quest' ? run?.quest.title : undefined;
-    const about: ReportAbout = lv ? 'leveled'
-      : ups.some(u => u.unit === m.id) ? 'skill'
-      : run?.injuries[m.id]?.length ? 'hurt'
-      : bar.blocked ? 'held'
-      : hungerStatus(m).length ? 'hungry'
-      : did === 'quest' ? (run?.result === 'win' ? 'win' : 'loss')
-      : did;
-    out[m.id] = { got: got.get(m.id) ?? 0, before, after: m.xp, need: bar.need, did, ...(at ? { at } : {}), about, ...(lv ? { leveled: lv } : {}) };
+    out[m.id] = { got: got.get(m.id) ?? 0, before, after: m.xp, need: bar.need, did, ...(at ? { at } : {}), ...(lv ? { leveled: lv } : {}) };
   }
   return out;
 }
@@ -298,6 +290,7 @@ function reportSkillUps(s: GameState, evs: GameEvent[]): ReportSkillUp[] {
 export function startNextWeek(s: GameState, ev: GameEvent[]): void {
   s.week++;
   s.tally = {};
+  delete s.raised;                                // D-0600: the report's dialogue read last week's
   newWeekRoster(s);
   drawEvents(s, ev);                              // D-0406: this week's events, before the board, Inn and Market are made
   nextWeekQuest(s, ev);
@@ -486,7 +479,7 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     relicsPlaced: s.roster.relics.filter(x => x.slot).length,
     goodsMade: Object.values(r.made).reduce((a, b) => a + b, 0), goodsUsed: Object.values(r.used).reduce((a, b) => a + b, 0),
     stockUnits: Object.values(s.stock).reduce((a, b) => a + b, 0), wages: r.wages,
-    quest: run ? { difficulty: run.quest.difficulty, level: run.quest.level, outcome: run.result ?? '' } : null,
+    quest: run ? { difficulty: run.quest.difficulty, level: run.quest.level, outcome: run.result ?? '', gold: run.paid ?? run.banked.gold } : null, // D-0600: gold, the rich quest's yardstick
     tally: { ...s.tally },
     events: (s.events?.active ?? []).map(a => a.id), hard: isHardWeek(s),
     ...(s.contracts && s.contracts.taken.gold + s.contracts.taken.supply + s.contracts.taken.loan + s.contracts.taken.relic + (s.contracts.taken.captive ?? 0) > 0 ? { contracts: { ...s.contracts.taken } } : {}),

@@ -3,13 +3,13 @@
 // (weeklyXp's own amount: 0 with the bar full or frozen) and its week; 2–3 stock comments go to the most notable weeks, the same
 // on a replay.
 import { describe, expect, it } from 'vitest';
-import { P, choices, jobOf, newGame, reportComments, reportTalk, skillCap, step, xpToNext } from '../src/engine';
+import { P, choices, jobOf, newGame, reportTalk, skillCap, step, weekNotes, xpToNext } from '../src/engine';
 import { JOBS } from '../src/engine/data';
 import { renderScreen, textChoices } from '../src/cli/screen';
 import { resolveWeek } from '../src/engine/week';
 import { clone } from '../src/engine/util';
 import { makeBuilding } from '../src/engine/base';
-import type { GameState, ReportXp } from '../src/engine/types';
+import type { GameState } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
 
 /** The auto-player plays until the base of week `week`, End week not yet pressed. */
@@ -46,27 +46,18 @@ describe('report XP (D-0540)', () => {
     resolve(s);
     expect(s.report!.xp![a.id]!.got).toBe(0);
     expect(s.report!.xp![b.id]!.got).toBe(0);
-    expect(s.report!.xp![b.id]!.about).toBe('held');
+    expect(s.report!.notes!.some(n => n.unit === b.id && n.kind === 'held')).toBe(false); // frozen, not a full bar held (D-0607 speaks of the full one)
   });
 
-  it('comments are the same on a replay, 2 or 3 of them', () => {
-    const r1 = resolve(clone(s0)).report!.comments!, r2 = resolve(clone(s0)).report!.comments!;
+  it('the notes are the same on a replay, 2 or 3 of them (each held merc on top), no line said twice', () => {
+    const r1 = resolve(clone(s0)).report!.notes!, r2 = resolve(clone(s0)).report!.notes!;
     expect(r1).toEqual(r2);
-    expect(r1.length).toBeGreaterThanOrEqual(Math.min(2, s0.roster.mercs.length));
-    expect(r1.length).toBeLessThanOrEqual(3);
-    for (const c of r1) expect(c.line.length).toBeGreaterThan(0);
-  });
-
-  it('a unit that levelled or was injured is chosen over units with nothing notable', () => {
-    const s = clone(s0), ids = s.roster.mercs.map(m => m.id);
-    expect(ids.length).toBeGreaterThanOrEqual(4);
-    const row = (about: ReportXp['about'], got = 10): ReportXp => ({ got, before: 0, after: got, need: 50, did: 'work', about });
-    const xp: Record<string, ReportXp> = Object.fromEntries(ids.map(id => [id, row('work', 30)]));
-    xp[ids[ids.length - 1]!] = row('leveled', 1);
-    xp[ids[ids.length - 2]!] = row('hurt', 0);
-    const picked = reportComments(s, s.week, xp).map(c => c.unit);
-    expect(picked.slice(0, 2)).toEqual([ids[ids.length - 1], ids[ids.length - 2]]);
-    expect(picked.length).toBe(2);                    // the third would be routine work: left out
+    const others = r1.filter(n => n.kind !== 'held');
+    expect(others.length).toBeGreaterThanOrEqual(Math.min(2, s0.roster.mercs.length));
+    expect(others.length).toBeLessThanOrEqual(3);
+    for (const c of r1) { expect(c.line.length).toBeGreaterThan(0); expect(c.why).not.toMatch(/\d/); }
+    expect(new Set(r1.map(n => n.line)).size).toBe(r1.length);
+    expect(new Set(r1.map(n => n.unit)).size).toBe(r1.length);
   });
 
   it('a bar newly full this week levels at once and is about the level-up (D-0544)', () => {
@@ -76,9 +67,8 @@ describe('report XP (D-0540)', () => {
     resolve(s);
     const x = s.report!.xp![m.id]!;
     expect(x.got).toBeGreaterThan(0);
-    expect(x.about).toBe('leveled');
     expect(x.leveled).toEqual({ from: 1, to: 2 });
-    expect(s.report!.comments!.map(c => c.unit)).toContain(m.id);
+    expect(s.report!.notes!.map(c => c.unit)).toContain(m.id);
   });
 });
 
@@ -102,8 +92,7 @@ describe('report skill level-ups (D-0543)', () => {
     resolveWeek(s, [], []);
     expect(sk.level).toBe(2);
     expect(s.report!.skillUps).toContainEqual({ unit: m.id, skill, from: 1, to: 2 });
-    expect(s.report!.xp![m.id]!.about).toBe('skill');
-    expect(s.report!.comments!.map(c => c.unit)).toContain(m.id);
+    expect(s.report!.notes!.find(n => n.unit === m.id)?.kind).toBe('skill');
     s.phase = 'report'; s.screen = { name: 'report' };
     const text = renderScreen(s, textChoices(s));
     expect(text).toContain(`${m.name}: ${skill} 1 → 2`);
@@ -120,27 +109,63 @@ describe('report skill level-ups (D-0543)', () => {
   });
 });
 
-describe('report comments, one report', () => {
-  it('two units with the same kind of week never say the same line', () => {
-    const s = newGame({ seed: 7 }), ids = s.roster.mercs.map(m => m.id);
-    const xp: Record<string, ReportXp> = Object.fromEntries(ids.map(id => [id, { got: 0, before: 0, after: 0, need: 20, did: 'idle' as const, about: 'idle' as const }]));
-    for (let week = 1; week <= 30; week++) {
-      const lines = reportComments(s, week, xp).map(c => c.line);
-      expect(new Set(lines).size).toBe(lines.length);
-    }
+describe('the week\'s notes (D-0600, D-0607)', () => {
+  /** week 3 resolved with every bar empty (no level-ups), then a won quest put back as `away`'s run: its finds, its gold */
+  const questWeek = (gold: number, past: number) => {
+    const s = clone(planAt(3));
+    for (const m of s.roster.mercs) m.xp = 0;
+    resolveWeek(s, [], []);
+    const squad = s.roster.mercs.slice(0, 2).map(m => m.id);
+    const ticket = { id: 'tq', kind: 'recruit' as const, star: 3, level: 3, leans: [], text: 'Stranger (recruit) ★★★: a drifter', from: 'quest' as const, week: s.week };
+    s.quest.run = { squad, deaths: [], result: 'win', quest: { title: 'Rats at the Ford' }, banked: { gold, goods: {}, tickets: [ticket] }, paid: gold } as unknown as typeof s.quest.run;
+    for (const h of s.history) h.quest = { difficulty: 'easy', level: 1, outcome: 'win', gold: past };
+    return { s, squad };
+  };
+
+  it('a week with a ticket found and a rich quest picks those over routine work, spoken by the squad', () => {
+    const { s, squad } = questWeek(300, 100), notes = weekNotes(s, s.report!, squad, []);
+    expect(notes.slice(0, 2).map(n => n.kind)).toEqual(['ticket', 'rich']);
+    expect(notes[0]!.why).toBe('found a rare recruit ticket');
+    for (const n of notes.slice(0, 2)) expect(squad).toContain(n.unit);
+    expect(notes.some(n => n.kind === 'work')).toBe(false);
+    expect(weekNotes(s, s.report!, squad, [])).toEqual(notes); // the same on a replay
+    const plain = questWeek(110, 100);
+    expect(weekNotes(plain.s, plain.s.report!, plain.squad, []).some(n => n.kind === 'rich')).toBe(false); // a usual purse is no news
+  });
+
+  it('a held merc always speaks, first, on top of the week\'s other two or three (D-0607)', () => {
+    const { s, squad } = questWeek(300, 100), h = s.roster.mercs[s.roster.mercs.length - 1]!;
+    h.level = 9; h.morale = 0; h.xp = xpToNext(h);           // a full bar Morale holds: Lv 10 needs far more
+    s.report!.notes = weekNotes(s, s.report!, squad, []);
+    const notes = s.report!.notes;
+    expect(notes[0]).toMatchObject({ unit: h.id, kind: 'held', why: 'wanted to level up but Morale is too low' });
+    expect(notes.slice(1).map(n => n.kind)).toEqual(expect.arrayContaining(['ticket', 'rich']));
+    expect(notes.length).toBe(4);                             // the held merc and three more notable things
+    expect(reportTalk(s.report!)[0]!.about).toBe('held');
+    s.phase = 'report'; s.screen = { name: 'report' };
+    expect(renderScreen(s, textChoices(s))).toContain(`! "${notes[0]!.line}" (${h.name}: `);
   });
 });
 
-describe('the report\'s one dialogue section (D-0590)', () => {
-  it('the stock comments each carry why they were said; the AI\'s lines replace them with the event their speaker was dealt', () => {
+describe('the report\'s one dialogue section (D-0590, D-0600)', () => {
+  it('the stock lines each carry why they were said; an AI line replaces its speaker\'s stock line under the same reason', () => {
     const s = clone(planAt(3));
     resolveWeek(s, [], []);
     const r = s.report!, talk = reportTalk(r);
-    expect(talk.map(t => [t.unit, t.line])).toEqual(r.comments!.map(c => [c.unit, c.line]));
+    expect(talk.map(t => [t.unit, t.line, t.why])).toEqual(r.notes!.map(c => [c.unit, c.line, c.why]));
     for (const t of talk) expect(t.why.length).toBeGreaterThan(0);
     s.phase = 'report'; s.screen = { name: 'report' };
     expect(renderScreen(s, textChoices(s))).toContain(`"${talk[0]!.line}" (${s.roster.mercs.find(m => m.id === talk[0]!.unit)!.name}: ${talk[0]!.why})`);
-    r.bubbles = [{ unit: talk[0]!.unit, line: 'Bread again.', about: 'worked at the Farm' }, { unit: talk[1]!.unit, line: 'Fine by me.' }];
-    expect(reportTalk(r).map(t => [t.line, t.why])).toEqual([['Bread again.', 'worked at the Farm'], ['Fine by me.', '']]);
+    r.bubbles = [{ unit: talk[0]!.unit, line: 'Bread again.', about: talk[0]!.why }];
+    expect(reportTalk(r).map(t => [t.line, t.why])).toEqual([['Bread again.', talk[0]!.why], ...talk.slice(1).map(t => [t.line, t.why])]); // a missing AI line keeps the stock one
+  });
+
+  it('the AI\'s speakers and the stock lines name the same units and reasons', () => {
+    const s = clone(planAt(3));
+    s.ai.requests = [];
+    resolveWeek(s, [], []);
+    const req = s.ai.requests.find(x => x.kind === 'report');
+    if (req?.kind !== 'report') throw new Error('no report request');
+    expect(req.speakers.map(x => [x.unit, x.about])).toEqual(s.report!.notes!.map(n => [n.unit, n.why]));
   });
 });

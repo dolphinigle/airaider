@@ -4,12 +4,14 @@ You write text for a gritty fantasy mercenary game. Plain, concrete words. The g
 === user
 The week ends at a mercenary company's base. Each speaker says one plain remark about their week, three to eight words, in the tone in brackets after their name, as a speech bubble by their face.
 The bubbles are read in order, so a later speaker may answer, tease or agree with an earlier one.
+Some speak of the company's news rather than their own week; it is theirs to share all the same.
 A tone that ends with a quirk after a semicolon: that speaker uses it in this line.
 Lines from another company, for the level only:
 Hale (blunt): "We earned this one." Moss (cheerful): "Pay me first, Hale!" Edda (formal): "A quiet week, thank you."
 
-n1: Ines Ashford (plain), who won the job: Hunt in the sunken chapel.
-n2: Yara Stone (plain), who had a quiet week at the base.
+n1: Ines Ashford (plain), who wanted to level up but Morale is too low.
+n2: Yara Stone (plain), who is new to the company this week.
+n3: Sela Thorne (plain), who went without food.
 
 === schema
 {
@@ -17,13 +19,17 @@ n2: Yara Stone (plain), who had a quiet week at the base.
  "additionalProperties": false,
  "required": [
   "n1",
-  "n2"
+  "n2",
+  "n3"
  ],
  "properties": {
   "n1": {
    "type": "string"
   },
   "n2": {
+   "type": "string"
+  },
+  "n3": {
    "type": "string"
   }
  }
