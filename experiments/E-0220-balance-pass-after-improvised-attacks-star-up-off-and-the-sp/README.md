@@ -94,3 +94,46 @@ One lever, `P.quest.enemyBudget.hard`. Columns: won % (taken) on `games.ts` 12 x
 | explore | 2.4, maxInjuries 2 | 100 / 94 / 88% (79 / 270 / 366) | 100 / 93 / 92% (91 / 291 / 331) | 61% / 59% | 41 / 56 / 50 / 40% | 15.3 / 20.9 | 1.9; 1.3 (9 deaths, starters alive 17 of 18) | - / 38.3 | 1,485 | all pass (gold-short 60-76%) |
 
 R1 moves the shown hard odds from 40 to 57% (into the window's middle) and hard won from 85-86 to 90-91% (inside); the change is real (16 points of odds counted every week of 1,080 independent seed-weeks; about 5 points of won rate, twice its standard error). The take mix shifts to hard (hard 319 against 178 takes over 6 x 120; medium 275 against 385), which is what a hard card at 57% should get. Easy and medium won stay put. Fights lengthen a little (normal 14.4 → 15.1 s, boss 19.7 → 20.6 s; hard boss fights without Spirit reach the clock in 3-4%, under 5%). The ladder ends a rung higher (37.7 → 39.3) and gold a little lower (1,722 → 1,501), both inside seed noise. No second step: 2.4 sits mid-window on both hard lines, and another 0.05 would be inside the won rate's noise.
+
+### Final (R1: hard 2.4) against the targets
+
+| line | target | baseline (hard 2.5) | final (hard 2.4) | holds? |
+|---|---|---|---|---|
+| won easy / medium / hard, 12 x 60 | 97-100 / 90-96 / 85-93% | 97 / 92 / 86% | 99 / 92 / 91% | yes |
+| won easy / medium / hard, 6 x 120 (weeks 61-120) | same | 98 / 94 / 85% (98 / 94 / 85%) | 99 / 94 / 90% (100 / 97 / 89%) | yes (late medium 97% of 132 takes: one point over, inside noise) |
+| shown hard odds, bench wk 41-80 (games all weeks) | 50-62% | 40% (45%) | 57% (56%; wk 1-20 46-51%, wk 61+ 52%) | yes (was a miss) |
+| normal / boss fight s (12 x 60; 6 x 120) | 10-18 / 16-26 | 14.4 / 19.7; 15.3 / 20.0 | 15.1 / 20.6; 14.5 / 19.5 | yes |
+| clock without Spirit, normal / boss (hard boss) | under 5% | 0 / 1% (3%) | 0 / 3% (4%) | yes |
+| easy normal fight s | over 4 | 12.1 | 12.9 | yes |
+| deaths per 100 weeks (12 x 60; 6 x 120) | 0.8-2.5 | 0.4; 0.3 | 0.0; 0.1 | **no** (a rule, below) |
+| first rung | wk 2-3 | 3, 2, 2, 3, 2, 2 | 3, 2, 2, 3, 2, 2 | yes |
+| rungs at 60 / 120 (6 x 120) | about 25-30 / 37-40 | 31, 29, 27, 21, 27, 27 / 37.7 | 31, 29, 26, 28, 28, 27 / 39.3 (45, 38, 36, 39, 38, 40) | yes |
+| gold at the end (6 x 120 mean) | no pile | 1,722 | 1,501 | yes |
+| pass lines (6 x 120; quick) | all | gold-short line fails seed 4 (51%); quick 2 x 60 fails it (48, 58%) | fails seeds 4, 6 (55, 56%); quick all pass | as before: one line, one or two seeds in six, just under 60% |
+
+### What changed
+
+- `P.quest.enemyBudget.hard` 2.5 → 2.4. Why: after D-0631, D-0633 and the policy fix hard quests read harder than E-0217 left them (won 85-86%, shown odds 40% in weeks 41-80 against 50-62%). At 2.4 both hard lines sit mid-window and nothing else moves off target. Its reason is beside it in `params.ts`.
+- Checks: typecheck clean, full suite 816 of 816 (the re-based golden included).
+- The golden re-based (`v5/test/wp-golden.json`; the first differing week on each seed is its first hard quest or the first pick the hard card's odds changed; logged in `v5/test/wp-golden.md` and the test header).
+
+### What did not change, and why
+
+- `P.fight.improvised` 0.5: in line (question (a)): an improvised merc is worth a slot and never a fighter's equal; its heals and wards are half a Spirit fighter's, not a free second healer. 0.6 would bring the improvised healers close to a fighter on medium (91 against 100%).
+- Easy 2.7 and medium 2.4: on target in every run (easy 97-100%, medium 92-94%).
+- `bossShare` 1.2: boss fights 19.5-20.6 s and won 92-99% by difficulty, inside their window; no miss for it to fix.
+- `sizeThreat`: the early hard odds (weeks 1-20) 46-51% and early won rates are on target; not touched.
+- Injury and healing numbers (`healPatientShare`, `healPerDoctorWp`): their meaning is how long a hurt merc sits out, not how often one dies; the deaths miss is the kill rule, so they were left.
+- Prestige and gold numbers: the ladder and gold are on target without Star-up.
+
+### Proposals (need a rule or the designer)
+
+1. **Deaths sit near 0 by the rules, not the numbers.** With 2 or 3 fights a quest (D-0604) and the 4th injury killing (D-0305), a merc who leaves with at most one injury cannot die on a quest; only a merc sent with two (a sure pick) can. No enemy budget the won line allows brings deaths to 0.8-2.5 (0.0-0.4 at 2.4 and 2.5; raising it puts hard won under 85% and its odds further under 50%). Two ways, for the designer: (a) the 3rd injury kills (`P.roster.maxInjuries` 3 → 2, a number, but it changes D-0305's "at most 3, the next one kills"): measured at hard 2.4 deaths 1.3 (6 x 120) and 1.9 (12 x 60) per 100 weeks, won 100 / 93 / 92%, every pass line, starters alive 17 of 18; or (b) retire the deaths target for 2-3 fight quests (a careful player loses nobody; deaths come only from pushing a hurt merc). Not changed here.
+2. **The auto-player leaves unskilled mercs out of its squad pool** (`policy.ts fitFighters`: `m.battle.length`; its comment still describes D-0331's weak abilities). Since D-0631 an unskilled merc has a real move at half strength; a sensible player compares by Power and would send a high-level improvised merc over a fresh recruit with a combat skill. A `policy.ts` change (not a number, so not done here); it moves no target in this pass.
+3. The gold-short pass line ("the goal short of gold in over 60% of weeks 13-120") fails on one or two seeds in six at 51-56%, as it did after E-0217. No number was chased for it: gold is not piling, and the line moves by seed in both directions between rounds.
+
+## Verdict
+
+## Next
+
+For the coordinator: proposal 1 to the designer (the 3rd injury kills, or deaths stay rare); proposal 2 as a small policy change with a quick bench.
