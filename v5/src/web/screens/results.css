@@ -170,3 +170,8 @@
 .wr-why { margin-left: auto; text-align: right; font: 600 var(--t-xs)/1.3 var(--body); color: color-mix(in srgb, var(--bubble-ink) 62%, var(--bubble-bg)); }
 .wr-sayb p { margin: 0; font: 600 var(--t-lg)/1.35 var(--body); }
 @media (max-width: 700px) { .wr-say .face.big { width: 64px; height: 64px; } .wr-sayb p { font-size: var(--t-md); } }
+/* D-0607: a level-up held by Morale: the loud line of the report */
+.wr-say.warn .wr-sayb { border-color: var(--bad); border-width: 3px; background: var(--bad-soft); box-shadow: 0 0 0 3px color-mix(in srgb, var(--bad) 22%, transparent), var(--sh-bubble); }
+.wr-say.warn .wr-sayb::before { background: var(--bad-soft); border-color: var(--bad); border-width: 3px; }
+.wr-say.warn .wr-why { color: var(--bad); font: 700 var(--t-md)/1.3 var(--body); }
+.wr-say.warn .face.big { border-color: var(--bad); box-shadow: 0 0 0 2px var(--bad); }

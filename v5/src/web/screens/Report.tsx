@@ -206,11 +206,13 @@ function Talk({ s }: { s: GameState }) {
   return (
     <div className="wr-talk" data-testid="report-talk">{talk.map(t => {
       const m = unitById(s, t.unit), n = m?.name ?? t.unit;
+      // D-0607: a level-up held by Morale is the screen's loud warning: a red bubble, the engine's own line as the reason
+      const held = t.about === 'held', note = held && m ? levelNote(s, m) : null, why = note?.state === 'held' ? note.line : t.why;
       return (
-        <div key={t.unit} className="wr-say" data-testid="report-say" data-unit={t.unit}>
+        <div key={t.unit} className={`wr-say${held ? ' warn' : ''}`} data-testid="report-say" data-unit={t.unit} data-warn={held || undefined}>
           <Face m={m} name={n} big mood={TALK_MOOD[t.about ?? ''] ?? 'neutral'} />
           <div className="wr-sayb">
-            <span className="wr-sayh"><b className="wr-sayn">{n}</b>{t.why && <span className="wr-why" data-testid="report-why">{t.why}</span>}</span>
+            <span className="wr-sayh"><b className="wr-sayn">{n}</b>{why && <span className="wr-why" data-testid="report-why">{held && <span aria-hidden="true">🔒 </span>}{why}</span>}</span>
             <p>{t.line}</p>
           </div>
         </div>

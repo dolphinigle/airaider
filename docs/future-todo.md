@@ -38,6 +38,12 @@ Contextual explanations for Prestige production, Morale/food and workforce bottl
 
 Add factions later; requests could come from named factions and connect to relationships and differing interests. Persistent reputation, competing employers and faction-specific demand/rewards are possible future design questions, not accepted mechanics. V5 requests work without factions. Do not introduce a v5 faction dependency or revive rejected sponsored expeditions/paid burdens through this TODO. Designer's verbatim instruction is in D-0376.
 
+## FT-007 — Merc relationships
+
+**Status:** future todo, not designed, not approved for building · **Reported:** 2026-11-14
+
+The designer, during the 2026-11-14 playtest, verbatim: "add a future todo: merc relationship". Nothing more was said about its shape. Related ideas already on record and not built: events that involve certain mercs (NOW.md, idea only); the quest and end-of-week dialogue already lets mercs answer and name each other (D-0358, D-0590). The design (what a relationship is, what it changes, how it is shown) is the designer's to open.
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.

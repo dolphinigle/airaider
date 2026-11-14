@@ -7,7 +7,7 @@ import type { Choice, Merc } from '../engine/types';
 import { isBattleSkill, type SkillName } from '../engine/data';
 import { SkillStar, StarRow, type StarSize } from './icons';
 import { tip, type TipLines } from './kit/tip';
-import { BATTLE_CM, SKILL_ICON, SPLASH_CM, V3_K, frameClass, initials, isV3, mercFace, mercImg, mercPlay, postureFactor, unitCm, type Act, type Mood, type Pose } from './look';
+import { BATTLE_CM, SKILL_ICON, SPLASH_CM, V3_K, frameClass, initials, isV3, mercFace, mercImg, mercPlay, postureFactor, stillPose, unitCm, type Act, type Mood, type Pose } from './look';
 
 export type Send = (c: Choice) => void;
 
@@ -73,8 +73,8 @@ export function Silhouette({ name, tone, pose }: { name: string; tone: 'merc' | 
  * its height is in the picture). The image
  * stands on its bottom left corner, so a double-wide pose (attack) reaches right past the box and the body stays put; the silhouette until it has art. */
 export function Sprite({ m, pose, name }: { m?: Merc; pose: Act; name?: string }) {
-  const play = mercPlay(m, pose), src = mercImg(m, pose === 'serious' || pose === 'leisure' || pose === 'rest' ? 'idle' : pose);
-  if (!src) return <Silhouette name={m?.name ?? name ?? '?'} tone={m?.thrall ? 'cap' : 'merc'} pose={pose as Pose} />;
+  const play = mercPlay(m, pose), src = mercImg(m, stillPose(pose));
+  if (!src) return <Silhouette name={m?.name ?? name ?? '?'} tone={m?.thrall ? 'cap' : 'merc'} pose={stillPose(pose)} />;
   return <span className="spr" style={{ ['--k' as string]: isV3(m) ? V3_K : unitCm(m) / BATTLE_CM }}>
     {play ? <Frames play={play} alt={m?.name ?? name ?? ''} all={unitFrames(m)} /> : <img className={`cell ${frameClass(src)}`} src={src} alt={m?.name ?? name ?? ''} />}
   </span>;
@@ -94,7 +94,7 @@ const STAGE_ACTS: Act[] = ['idle', 'walk', 'attack', 'hurt', 'celebrate', 'work'
 const unitFrames = (m: Merc | undefined): string[] => [...new Set(STAGE_ACTS.flatMap(a => mercPlay(m, a)?.src ?? []))];
 export function preloadUnit(m: Merc | undefined): void {
   if (!m) return;
-  preloadArt(STAGE_ACTS.flatMap(a => mercPlay(m, a)?.src ?? [mercImg(m, a === 'serious' || a === 'leisure' || a === 'rest' ? 'idle' : a)]));
+  preloadArt(STAGE_ACTS.flatMap(a => mercPlay(m, a)?.src ?? [mercImg(m, stillPose(a))]));
   preloadArt((['neutral', 'happy', 'serious', 'shocked'] as Mood[]).map(md => mercFace(m, md)));
 }
 
