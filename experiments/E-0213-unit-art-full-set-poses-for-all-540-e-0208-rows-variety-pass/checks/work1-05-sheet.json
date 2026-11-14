@@ -1,0 +1,29 @@
+{
+ "redraw": {
+  "human-woman/two-handed-graceful": "work A and B near-identical: the hand net is flung out to the right in both (A should hold it gathered at her hip); in B the net's hoop runs into the box's right line (the sheet edge) and is cut",
+  "human-woman/unorthodox-magic": "the quill is gone in work B: the hand at her chest is empty, so the tool appears in A only (spec B: 'the quill lowered')",
+  "human-woman/unorthodox-ranged": "both boomerangs are missing from both work frames (spec: hooked in her belt; the belt shows only rope coils); the fish count jumps from 3 in A (one in hand, two on the cord) to 1 in B. Also the skintight suit draws a camel-toe crotch line in the hurt box and several others",
+  "orc-man/artistry": "work A and B near-identical: same strumming pose, same lute position, only the face changes; the hair flick spec'd for B is not drawn",
+  "orc-man/blood-magic": "the wind-up's blood glaive crosses its box's left line: the blade tip, shaft and blood trail spill into the walk B box",
+  "orc-man/bow": "work A and B near-identical (the knife moves a few pixels down the stick, body the same); the spokeshave is drawn as a knife whittling a loose stick, and the handle is not braced on his hip",
+  "orc-man/firearm": "work A and B near-identical: the same right foot is stamped in both (spec B: the other foot); only the face and two music notes change",
+  "orc-man/roguery": "the hooked dagger is missing from both work frames (spec: in his belt; the belt shows only pouches)",
+  "orc-man/survival": "the hunting knife is missing from both work frames (spec: in the bandolier; only the shackles are on it); the fox pelt is drawn as a big brown hide roll, like a bedroll",
+  "orc-man/unorthodox-melee": "work A and B near-identical (the hooked knife sits in the same spot; B only adds a small curl of wood); the oar shows only its shaft down to his hip in both frames, and its iron-shod blade end is missing",
+  "orc-woman/animal-handling": "work A and B near-identical: her squat and hands on the goat are the same and only the faces change (milk spurts in both). The spec's B line ('the goat bleating, a big laugh') is only a reaction, so the spec needs a different B end of the motion before the redraw",
+  "orc-woman/artistry": "work A and B near-identical: same pose, mallet and chisel; only the mouth changes; the stamped sandal spec'd for B is not drawn",
+  "orc-woman/athletics": "in work A the log stack at her feet runs into the box's right line: the right-hand log ends are cut",
+  "orc-woman/crafting": "hurt box: the blue bikini top is gone, and the bare bust is hidden only by the drill and her fist, with a red dot under the fist at chest height. Work A and B are also near-identical (same crank pose, only the eyes widen); the spec's B line is mostly an expression, so the spec needs a different end of the motion"
+ },
+ "note": {
+  "human-woman/unorthodox-spirit": "the washboard is drawn as a wooden wash tub with suds; the marionette sits upright beside her, strings not slack; the laundry still reads",
+  "orc-man/crossbow": "work B: the tankard is still held up high, not turned upside down at chest height; A and B still differ enough",
+  "orc-man/blood-magic": "work A/B: same pose, B only adds a hanging cut strip (not draped over the wrist), which is borderline",
+  "orc-man/holy": "the censer hangs at his left hip in work A and his right in work B",
+  "orc-man/frost-magic": "the crate of snow is drawn as a block of ice; the fish is hidden under his palms in B; the staff's frosted end comes within a few px of the right line in both work boxes",
+  "orc-man/spirit-nature": "the serious box's spear butt touches the left line; the spirit wolf stands by and does not dig in the work frames",
+  "orc-man/two-handed-heavy": "work A raises the great-falchion overhead (spec: chest height); in B the blade is mostly buried in the log",
+  "orc-man/dual-wield": "work A grips one axe at his hip instead of both being hooked on the belt",
+  "orc-woman/artistry": "in most boxes a hammer-like tool hangs in the apron while the mallet is in her hand, which reads like a second mallet"
+ }
+}

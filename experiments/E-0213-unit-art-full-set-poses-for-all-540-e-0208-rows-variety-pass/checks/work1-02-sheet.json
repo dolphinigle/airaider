@@ -1,0 +1,30 @@
+{
+  "redraw": {
+    "dragonkin-woman/crafting": "hurt box: the tunic is torn off her left breast, which is drawn bare with a nipple shape (zoomed). Work A/B are fine (froe, log, mallet in both, plank splitting in B)",
+    "dragonkin-woman/crossbow": "work B: the sandstone block is gone (she runs a fingertip along the board with an empty hand), so the tool shows in A only. Wind-up: the crossbow's front tip crosses the right box line into the attack box",
+    "dragonkin-woman/dark-magic": "work A: the outstretched hand's claw tips cross the right box line, so the cut will clip the fingertips. The rest is fine",
+    "dragonkin-woman/draconic": "work A and B are nearly the same: the bell staff is at the same height in both, only the eyes change (spec: staff lifted a hand's width in A, tapped down in B). Note: the hurt face reads as a happy open smile",
+    "dragonkin-woman/elemental-magic": "hurt box: dark nipple dots show through the light torn wrap on both breasts (zoomed). Serious box: the lantern's elemental swirl is drawn across the right line into the hurt box",
+    "dragonkin-woman/firearm": "work: there is no quill in either frame; she just holds an open book in both hands. A and B are the same pose, only the eyes change (open, then closed)",
+    "dragonkin-woman/frost-magic": "work A and B are nearly the same: the orb and both snow-waltzer figures are already there in A, and only the expression changes (spec: A snowflakes swirling up, B the waltzing ring)",
+    "dragonkin-woman/natural-weapons": "walk B: the dragon tail is gone, her bare legs have turned into dark leggings, and the scaled vambrace and pauldron are missing (clothes changed outside the hurt box)",
+    "dragonkin-woman/single-weapon": "work A and B: the jeweled longsword (scabbard at her hip, per the spec) is missing from both frames. In B the tail is nearly gone too",
+    "dragonkin-woman/unorthodox-ranged": "work B: the copper pot is gone (only the corked vial is in her hand), so the pot shows in A only",
+    "dragonkin-woman/unorthodox-spirit": "work A and B are nearly the same: the knife and peg are in the same place at the same angle, and only the expression changes (spec B: the peg turned and checked)",
+    "elf-man/artistry": "work A and B are nearly the same: the kneeling pose, lute and both hands are in the same place, and only the mouth and the music note change (spec: strum swept down vs a soft pluck)",
+    "elf-man/blood-magic": "work: in A the dropper bottle floats in the air above the spoon with no hand on it, and in B the dropper bottle is gone",
+    "elf-man/bow": "work A and B: the longbow (slung on his back, per the spec) is missing from both frames; only the quiver shows. The plane barely moves between A and B (the shaving curl is the only cue)",
+    "elf-man/crossbow": "work B: the claw hammer is gone; both hands pinch the nail, which still stands proud (spec: hammer tapped down, nail flush)",
+    "elf-man/dark-magic": "work A and B are nearly the same: the invitation is held out at the same spot in both, and only the eyes change (spec A: drawing it from his coat; B: bowed, holding it out)"
+  },
+  "note": {
+    "dragonkin-woman/crossbow": "hurt box: the greaves turn bronze or brown instead of steel",
+    "dragonkin-woman/firearm": "hurt box: a pale V at the crotch, most likely the cape lining seen between her legs; looks fine but worth a glance",
+    "dragonkin-woman/natural-weapons": "work: the long claws hardly read (the hands look like gloved fists on the hide); the hurt-box knees are odd round shiny knobs",
+    "dragonkin-woman/elemental-magic": "work A and B are close (scroll rolled vs cord knotted)",
+    "dragonkin-woman/two-handed-graceful": "work: A and B are close (the blade sits a little lower in B and steam rises); the wind-up blade tip touches the left box line",
+    "dragonkin-woman/single-weapon": "work: the buckets look empty (no water shown)",
+    "elf-man/crossbow": "hurt box: a magenta-tinted patch between his legs (a see-through hole in the trousers) may key out as a hole in the cutout",
+    "elf-man/draconic": "the spear tips sit within a few px of the top line in most boxes, but none is cut; work A and B are fine (twine wound, then the bundle held up)"
+  }
+}

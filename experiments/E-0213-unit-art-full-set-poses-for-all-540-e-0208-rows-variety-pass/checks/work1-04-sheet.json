@@ -1,0 +1,26 @@
+{
+  "redraw": {
+    "human-man/bow": "work A and B are near-identical: same kneel, same hands pressing soil, sapling already planted in both; A never shows the sapling being set into its hole, only the head tilt changes",
+    "human-man/crossbow": "work B: the wooden fid is gone (both hands just hold the rope); the tool must be in both frames. Rope and arbalest fine",
+    "human-man/faith": "the heavy flanged mace is missing from both work frames (only an empty strap and pouch at the rope belt); a stray red cord hangs at the left edge of work A",
+    "human-man/lore": "the job does not read: no needle visible (only a faint thread), no loose page held flat, and A and B are near-identical (same seated pose, fists in the same place); it reads as reading a book with clenched hands",
+    "human-man/roguery": "work A and B are near-identical (hand on heart plus the other hand swept out in both; only eyes closed vs open, and the extended hand bare in A, gloved in B); the dagger sheathed at his hip is not drawn in either work frame",
+    "human-man/survival": "work A and B are near-identical: same crouch, hatchet held the same way over the stake in both; A does not show the snare loop being opened, B only adds impact marks",
+    "human-man/two-handed-heavy": "work A and B are near-identical: the maul head rests on the ground in both (spec A has it lifted to knee height); only the face changes from frown to shout",
+    "human-woman/animal-companion": "the coiled whip (her weapon) is missing from both work frames; also the wolf jumps from her left (A) to her right (B) and the bucket changes hand between frames",
+    "human-woman/bow": "the longbow (spec: slung on her back) is missing from both work frames; A and B are also near-identical (both already flinging coins with the arm out, A should cup the coins at her hip)",
+    "human-woman/crossbow": "work B: the crossbow standing beside her is gone, and the carving knife is gone too; both must stay in both frames",
+    "human-woman/faith": "work A and B are near-identical (same stance, tag already hanging from the book in both, hands in the same place); also the hurt box draws the holy-water sprinkler with a dagger blade sticking out of it"
+  },
+  "note": {
+    "human-man/two-handed-graceful": "the planted zweihander swaps sides between work A (his right) and work B (his left); the sand heap moves too",
+    "human-man/survival": "victory box: the hatchet blade's corner crosses the box's right line by a few px into work A (in addition to the redraw reason)",
+    "human-man/unorthodox-magic": "work A and B keep an identical body pose; only the ink serpent's shape and the wink change (reads, but weak motion); the victory box also uses near the same pose",
+    "human-man/leadership": "work B: the banner pole is barely lowered, not visibly thumped on the beat; reads as roar then grin",
+    "human-woman/fae": "work A and B have the same body pose; only the gift box lid and the wisp of light change",
+    "human-woman/survival": "work A and B differ only in the mushroom hand (held at her side vs over the basket); the knife hand is the same in both",
+    "human-woman/elemental-magic": "the bust emblems from the splash design (orange on one breast, blue on the other) sit at nipple height on the dark bodysuit in every box, most visibly in the hurt box; designer to judge",
+    "human-woman/nature": "one seedling, not a row of seedlings",
+    "human-woman/throwing": "juggling shows two axes, not three"
+  }
+}

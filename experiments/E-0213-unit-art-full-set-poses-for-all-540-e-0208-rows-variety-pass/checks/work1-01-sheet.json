@@ -1,0 +1,30 @@
+{
+  "redraw": {
+    "catkin-woman/unorthodox-spirit": "work B: the quill is gone. Her right hand holds the roll and the left the lantern, so the tool shows in work A only. In work A the quill is held up by her chest and not on the roll (the spec has her writing a name on it)",
+    "catkin-woman/weapon-and-shield": "work B: she strikes the anvil with a plain block hammer head, not the spiked flanged mace (work A has the mace raised), and the horseshoe is gone under the sparks. Attack: still two maces, one swung back in the left hand and a second spiked head beside the shield",
+    "dragonkin-man/blood-magic": "work A and B are near-identical: the same stance, the chain hanging from the right hand to the same blood splash on the ground in both. The spec's A coils the chain back at his side, and B cracks it down to the right. The obsidian dagger is not visible in either work frame",
+    "dragonkin-man/bow": "the longbow the spec slings across his back is missing in work A and B. It is also missing in idle A/B and walk A/B: only the quiver is on his back (the long strip behind him is the quiver body). Serious, hurt, victory, wind-up and attack hold it, so it pops in and out",
+    "dragonkin-man/dark-magic": "work A and B: the black-glass lantern and the soul contract the spec hangs and tucks at his belt cord are both missing. The belt carries only the small cyan contract tags. The snuffbox bow reads well",
+    "dragonkin-man/draconic": "work A and B are near-identical: the same quill-on-ledger pose and the same lowered brow, and only the ghost dragon shifts. The spec's B stops the quill and gives a flat stare at the ancestor. Wind-up: the greatsword's blade tip runs into the box's left line and is sliced there (about x515 y735)",
+    "dragonkin-man/elemental-magic": "work A: the stone orb appears twice (one raised in his fist, one floating at the left) and the storm orb is missing. Work B also floats a second stone orb beside the one in his fist. The rock at his knee runs into the right line in work A (sliced at about x1022 y600-660) and reaches the sheet edge in work B",
+    "dragonkin-man/faith": "work A: the tail tip runs past the box's left line (sliced at about x768 y600-640). Work A and B: the gold reliquary the spec hangs at his belt is missing (only the chest relic case shows). The staff laid beside him shows as just its head behind the basket",
+    "dragonkin-man/firearm": "work A and B: neither wheellock pistol is visible. The spec tucks both in his bandolier, which shows only cartridges. They are also missing in leisure and rest A/B, while idle, serious, hurt, victory, walk and attack hold them. Work tool: an iron hammer, not a wooden mallet; B's blow lands in the air beside the stool top, not on a leg",
+    "dragonkin-man/lore": "his hands change between brown scaled claws and smooth peach human hands with nails. In work B both hands are human-pink, but work A's writing hand is the scaled claw. Leisure and rest A/B also show one pink human hand next to one scaled one. Every other box has scaled claws",
+    "dragonkin-man/polearm": "work A and B: the great halberd is missing. The spec leans it upright against his side, but both frames show only the jug and goblet. Every other box holds the halberd",
+    "dragonkin-man/roguery": "work A and B are near-identical: the same stance, and the same card flicked from the same hand at the same height. Only the card face changes. The spec's two frames are 'one card' and 'the next card', which gives the model no motion to draw. The jeweled idol the spec tucks in a pouch strap is not visible",
+    "dragonkin-man/unarmed": "work A: no log stands on the stump. A grey iron wedge sits on the bare stump top, and the log appears only in work B, bursting in two. The spec stands the log on the stump in both frames",
+    "dragonkin-man/unorthodox-ranged": "work A and B: the bamboo launcher the spec slings across his back is missing (only the rocket quiver). It is also missing in leisure, where the spec slings it on his back too. Work B shows two flasks, one held up and a second one over the burner, a duplicated prop",
+    "dragonkin-woman/bow": "work A and B are near-identical: the same stance, and the knife and spoon at the same height in the same hands. Only her eyes close and a small wood curl appears in B. The spec's B holds the spoon up with a wink. In A the knife is not on the spoon's bowl"
+  },
+  "note": {
+    "catkin-woman/unorthodox-spirit": "attack: the ghost-light swarm's outer skulls touch the box's right edge (effect only). Hurt is fixed: the bodysuit covers the torso, and only the thighs are torn",
+    "catkin-woman/weapon-and-shield": "rest A/B: the tower shield is back. Hurt: she sits rather than being knocked onto her rear heel; armor covered",
+    "dragonkin-man/athletics": "work A: the log stack sits flush on the box's right line, its end grain just touching. The stack doesn't grow in B (three high in both; A's fourth log on the ground is gone). The stack is waist-high, not knee-high",
+    "dragonkin-man/holy": "work B: the teal cape sits flush on the box's left line, and the helm at his hip is gone (work A has it). The stake is the stump itself; no separate log stands on it",
+    "dragonkin-man/crossbow": "clean: the ledger and stamp read well (stamp raised in A, thumped in B), the arbalest is against his hip in both, and the leisure arbalest is back",
+    "dragonkin-man/throwing": "clean: A scoops an armful of split logs, B stacks it on a taller pile, and the quiver is in both",
+    "dragonkin-woman/artistry": "hurt is fixed: the smock stays tied over the bust, and only the hems are torn. Work: the brush moustache in A, and in B the brush dropping down past her hip (reads)",
+    "dragonkin-woman/athletics": "hurt: the cornflower jerkin washes out to a pale grey-blue, torn but covered. The beam blocks the crotch",
+    "dragonkin-woman/bow": "hurt: the bow is held at her side with an arrow, not clutched to her chest; covered"
+  }
+}

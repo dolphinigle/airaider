@@ -1,0 +1,27 @@
+{
+  "redraw": {
+    "elf-man/frost-magic": "work A and B are near-identical: same stance, same ledger angle, the quill only lifts a hair off the page; the two ends of the copying motion do not read (B should show the quill clearly off the page and the nod).",
+    "elf-man/spirit-nature": "the root staff is missing from both work frames (spec: leaning upright against his side); only the hoe and the badger are drawn.",
+    "elf-man/throwing": "work A and B are the same pose; B's star 'plucked from behind his ear' is not drawn (the hand at the ear is empty, zoom checked), so B is just A with the star erased and the trick does not read.",
+    "elf-woman/athletics": "the iron grappling hook is missing from both work frames (spec: hanging from her harness at her hip; only carabiners there), and the rope is just a short bucket handle, so 'drawing the bucket up hand over hand on the rope' reads as carrying a bucket.",
+    "elf-woman/holy": "hurt box: the light white top has pink-brown blotches on the bust (her left breast, near where a nipple would sit; idle boxes are clean), the dirt-spot-on-light-cloth case. Also: a second dice cup hangs at her hip while she holds one (work A, work B, serious, hurt).",
+    "elf-woman/intimidation": "work A and B are near-identical: same stance, keys raised in the same fist, the flail ball sits by the knee in both, moved only slightly; B should show the ball snapped round. Also in hurt her black boots turn brown.",
+    "elf-woman/roguery": "outfit drift into the hurt box: the sheet draws thigh-high stockings with bare upper thighs and purple briefs instead of the splash's full leather catsuit, and in the hurt box the purple briefs show as panties between the bare thighs (zoom checked). The hurt box also has two daggers, one raised in her right hand and one held low in her left.",
+    "elf-woman/weapon-and-shield": "work boxes: the armory rack runs into the box's right line in both frames (cut); A and B are near-identical (spear upright beside the rack in both, never slotted in, only the eyes close); the flanged mace (spec: at her belt) is missing from both frames.",
+    "human-man/athletics": "work A and B are near-identical: the bow saw sits in the same place in both, with no push-to-pull travel and no sawdust in B. Also the attack's caber runs off the wide box's right line with its end cut."
+    ,"human-man/blood-magic": "the silver bloodletting knife is missing from both work frames (spec: tucked in his belt beside the chalice; zoom shows only the chalice at the belt)."
+  },
+  "note": {
+    "elf-man/firearm": "work B shows only one pistol (the second, sash pistol from A is not visible); the victory box is almost the same picture as work A (pistol spinning over a raised finger), because the spec gives both the same trick.",
+    "elf-man/holy": "the model drew its own grid: the middle-row box lines sit at x 290/513/756/1033 and the bottom row at 251/488/759 instead of 256/512/768/1024 (cut-unit-v3 reads lines, so it should still cut). Work B is a fist on the heart instead of the arm sweeping toward the door, but it still reads as a second frame.",
+    "elf-man/lore": "the rolled star chart (spec: under his arm) is missing from both work frames; the astrolabe is there. The placard job reads fine.",
+    "elf-man/polearm": "in both work frames the glaive shows only as a short butt with its jade tassel behind his boot; the broad blade is hidden, so the weapon barely reads.",
+    "elf-woman/beast-form": "the hook is never drawn, so the hares are only held up, never hung; A and B differ only in the other hand reaching to stroke the fur and her eyes closing (close frames). Only one hatchet is clearly visible at her belt.",
+    "elf-woman/crossbow": "the spyglass at her neck is not visible in the work frames; the crossbow on her back is there in both.",
+    "elf-woman/doctor": "work A and B are close (same pose, the bundle at chest in both; B is the tied pad held a bit higher). The hurt top has grime smudges on the bust, with no nipple read on zoom.",
+    "elf-woman/fire-magic": "the loaf on its fork is held away from the wand's flame (the wand is in the far hand), so the toasting doesn't really read; A and B close (B raises the loaf a little, with steam). The 'wand' is drawn staff-length in every box.",
+    "elf-woman/survival": "the waterskin (spec: at her hip) is not visible in the work frames; in hurt the knife is reduced to a small handle stub.",
+    "elf-woman/throwing": "hurt top: a small gold swirl print on one cup of the teal top (the idle top is plain); teal is not light cloth and the print reads as a pattern, but the designer may glance at it.",
+    "elf-woman/unorthodox-magic": "in work B the brush's bristle head is lost in the ink ribbon (a dark blob), so the brush reads as a stick."
+  }
+}
