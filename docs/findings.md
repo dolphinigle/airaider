@@ -212,6 +212,7 @@ Rules:
 - **Cutting a cheap-model prompt to short plain instructions (a third fewer words) kept replies passing the checks and made lines better; authored data dealt as one short line (an archetype's talk cue) beats instructions that ask the model to invent a manner** (E-0218)
 - **Skill Star-up for gold was a minor system in practice (the auto-player spent 2 to 4% of home gold on it, nothing above two and a half stars); switching it off changed win rates, deaths, Prestige and gold by nothing that matters** (E-0219)
 - **A work pose shows the trade's job in its building, written from the job list.** Writers left alone drew Athletics as exercise and Roguery as crime; an audit against each trade's building jobs (E-0213 work-redo/brief.md) found 200 of 540 off; two redraw rounds put 190 of them in the game (E-0213)
+- **On two-to-three-fight quests one 0.1 step of a difficulty's enemy budget moves a plain squad's odds about ten points; the shown hard odds (bench weeks 41-80) separate budget steps far better than won rates do** (E-0220)
 ## Doesn't work
 
 - **A Persona that restates personality descriptors duplicates Traits instead of adding a character concept.** E-0056 successfully produced descriptors, but the designer rejected that goal. Persona should add a distinctive pattern, relationship or surprising side grounded in the traits; E-0057 tests that direction. (E-0056, E-0057, D-0343)
@@ -308,6 +309,7 @@ Rules:
 - **A prompt field's example opener gets copied: the card line's one example ('Hey cutie, checking up on me?') gave 'Checking on me?' on 6 of 16 Sonnet card lines; three examples split the copies (4 'Checking', 4 'Back again') instead of removing them.** Variety comes from dealt inputs, not more examples (E-0195). (E-0215)
 - **Asking a cheap model to invent a verbal habit or a 'cares' field makes mechanical lines: the habit becomes a catchphrase on every line, and a dealt stance label is said back word for word** (E-0215)
 - **A unit-art sprite prompt that tells the second work frame to keep 'the same scene' freezes the body.** It fixed props drawn in one frame only but drew ~50 of 185 A/B pairs near-identical; 'the same tool, object and carried items at the other end of its motion (the arms, hands and tool clearly moved)' gave distinct frames, and asking for every item in both frames then brought duplicates and extra hands (E-0213)
+- **Deaths cannot be tuned by quest difficulty while the fourth injury kills and a quest holds two or three fights: a merc leaving with at most one injury cannot die; raising the budget only loses quests** (E-0220)
 ## Open
 
 - **Does a party coin autobattle make quests more fun?** Proxies say it beats plain coin tests: setup choices swing fights 0-95%, the best order changes by foe, close wins happen (E-0003). But nobody has played one as a player; win rates are not fun. Needs a playable, displayed fight the designer judges. (E-0001, E-0002, E-0003, D-0004)
