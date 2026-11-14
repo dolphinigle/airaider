@@ -1,7 +1,8 @@
 // D-0308, D-0468 (readings D-0474): Skill Star-up. Any held skill of a merc or thrall rises ½★ a step to 5★, once the Library
 // stands, for gold and the target tier's cost-rung goods, never Prestige, each step dearer; the skill keeps its level and XP.
 // Both UIs: the CLI merc card's lines and the listed su<k> choices; the auto-player buys it as a gold sink.
-import { describe, expect, it } from 'vitest';
+// D-0632: switched off (P.starUp.on false) until the rare endgame item uses it; the mechanism's tests turn it on here and restore it.
+import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { P, choices, newGame, prestigeInUse, starCap, starUpCost, starUpId, starUpLines, starUpRows, step, unitStar, unitWorth } from '../src/engine';
 import { applyBaseCommand } from '../src/engine/base';
 import type { GameEvent, GameState, Merc } from '../src/engine/types';
@@ -22,7 +23,32 @@ function card(seed = 1, library = true): GameState {
 const first = (s: GameState): Merc => s.roster.mercs[0]!;
 const lowest = (m: Merc): SkillName => (Object.keys(m.skills) as SkillName[]).sort((a, b) => m.skills[a]!.star - m.skills[b]!.star)[0]!;
 
-describe('D-0474: Skill Star-up', () => {
+describe('D-0632: Skill Star-up switched off', () => {
+  it('lists no choice, no row and no line, and the auto-player buys none', () => {
+    expect(P.starUp.on).toBe(false);
+    const s = card(), m = first(s);
+    expect(choices(s).filter(c => c.cmd.t === 'starUp')).toEqual([]);
+    expect(starUpRows(s, m)).toEqual([]);
+    expect(starUpLines(s, m)).toEqual([]);
+    expect(renderScreen(s, textChoices(s))).not.toMatch(/Star-up|Raise /);
+    const k = m.battle[0]!.skill;
+    m.skills[k]!.level = starCap(m.skills[k]!.star);
+    let t = s;
+    for (let i = 0; i < 400 && t.phase === 'plan'; i++) {
+      const c = autoPick(t, choices(t));
+      if (!c || c.id === 'end') break;
+      const r = step(t, c.cmd);
+      expect(r.events.some(e => e.t === 'starUp')).toBe(false);
+      t = r.state;
+    }
+  });
+});
+
+describe('D-0474: Skill Star-up (the mechanism, turned on)', () => {
+  let was = false;
+  beforeAll(() => { was = P.starUp.on; P.starUp.on = true; });
+  afterAll(() => { P.starUp.on = was; });
+
   it('costs gold and the target tier\'s cost-rung goods, never Prestige, each half star dearer', () => {
     let gold = 0, wp = 0;
     for (let to = 1.5; to <= 5; to += 0.5) {

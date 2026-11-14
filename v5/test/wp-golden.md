@@ -47,3 +47,7 @@ The refactor target: one `buildingWp(s, building) -> { base, eff, wp, parts }` r
 ## What the golden holds
 
 Per seed 1-6, week 1-60, snapshots `start` (first plan state), `end` (End week pick) and `done` (week resolved): gold; stock of every good; per building `base.output`, `eff`, tier; Prestige held / in use / sources / entries; per merc Morale, Morale level, needs. Full values at weeks 1, 2, 5, 10, 20, 40, 60, hashes elsewhere. Not in it: `buildingKey` figures and goods made (stock and gold carry them).
+
+## Regenerations
+
+The list of regenerations and their reasons is the header of `wp-golden.test.ts`. The latest: D-0632 (2026-11-15), Skill Star-up switched off. With `P.starUp.on` true the replay matched the old golden on every snapshot of seeds 1-6, so the flag is the only change. The first difference on every seed is the End week snapshot of the auto-player's first star-up week (seed 1 week 54, 2 week 33, 3 week 44, 4 week 49, 5 week 50, 6 week 38): the star-up's gold and wood stay in stock, and on seed 2 a Captive Quarters step and Prestige entries are not bought in that same plan.

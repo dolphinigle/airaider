@@ -31,6 +31,9 @@ A merc has a name, a star, a level with XP, Morale, five attributes, skills (eac
 - **The Training Ground** teaches through trainer slots and student places (D-0405, D-0414, [training.md](training.md)). The Training Pit's Trainee Job gives character XP to thralls only (D-0300, D-0428); detail: [base.md](base.md).
 
 ### Skill Star-up (D-0308, D-0468; readings D-0474)
+**Switched off (D-0632, designer):** the designer ruled raising a star for gold and goods broken, so `P.starUp.on` is false and neither UI nor the auto-player offers it.
+A star will rise only through a very rare endgame item, not built yet (FT-010), which will use the mechanism below; units last for now through levels, training and relics.
+
 No unit is a dead end (D-0468 item 3: "Skill Star-up (D-0308) and training give a path for any unit"). D-0308 had deferred it to after v5 ("defer postgame"); D-0468 (designer, 2026-11-08) makes it the lever that keeps a unit worth keeping, and D-0464 left its price open within the frame "gold and goods, not Prestige, each step dearer".
 - **Any held skill of a merc or thrall rises ½★ a step, up to 5★,** once the **Library** stands (D-0474, Claude's reading: learning, on every player's path, not the semi-optional Training Pit). Captives in the pens have none (they are stock, D-0428).
 - **The cost is gold and goods, never Prestige, each step dearer:** gold 80 for the step to 1½★, ×1.6 each half star above (2,147 g to 5★); goods 4 WP for the first, ×1.6 the same way, paid in the base's cost-rung materials of the target's tier (1½–2★ wood, 2½–3★ wood, 3½–4★ planks or stone, 4½–5★ iron or clay). Placeholders for the balancer (BT-012). Nothing refunds it (D-0308 Q28).
