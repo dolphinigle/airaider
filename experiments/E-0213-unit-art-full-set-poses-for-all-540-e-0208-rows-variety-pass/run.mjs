@@ -13,7 +13,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { splashFacesPrompt, spritePrompt } from '../E-0206-sprite-art-style-test-animatable-sprites-walk-frames-work-on/prompt-final.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url));
-const MODEL = 'gpt-image-2.5-sunburst', Q = 'medium';
+const MODEL = 'gpt-image-2.5-sunburst', Q = process.env.QUALITY || 'medium'; // QUALITY=high for a one-off the designer asks for
 const env = fs.readFileSync(path.resolve(here, '../../.env'), 'utf8');
 const KEY = process.env.OPENAI_API_KEY || env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim();
 const loadSpecs = () => {
