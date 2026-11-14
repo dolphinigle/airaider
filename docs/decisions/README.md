@@ -573,4 +573,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0591](D-0591-morale-breakdown-the-top-bar-s-morale-opens-where-the-base-s.md) | Morale breakdown: the top bar's Morale opens where the base's Morale comes from | accepted | designer | 2026-11-14 |
 | [D-0592](D-0592-combat-animation-each-action-is-a-held-beat-after-darkest-du.md) | Combat animation: each action is a held beat, after Darkest Dungeon | accepted | designer | 2026-11-14 |
 | [D-0593](D-0593-reward-popups-for-special-thresholds-a-prestige-rung-reached.md) | Reward popups for special thresholds: a Prestige rung reached and level-ups | accepted | designer | 2026-11-14 |
+| [D-0594](D-0594-a-just-met-recruit-greets-the-player-a-face-and-a-speech-bub.md) | A just-met recruit greets the player: a face and a speech bubble on its card | accepted | designer | 2026-11-14 |
 <!-- index:end -->
