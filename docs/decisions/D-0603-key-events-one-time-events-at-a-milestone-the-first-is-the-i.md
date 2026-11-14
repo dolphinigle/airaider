@@ -16,18 +16,23 @@ Events (D-0406) are weekly draws: good or bad, one week long. Nothing marks a mi
 
 > some key events that should be done: a one time event that happens when inn is first opened (free recruits)
 
+> same with market
+
+> (it happens the next week)
+
 ## Decision
 
-(designer) **Key events: one-time events that happen at a milestone. The first: when the Inn is first opened, free recruits arrive.**
+(designer) **Key events: one-time events that happen at a milestone. The first: when the Inn is first opened, free recruits arrive. The same for the Market. A key event happens the week after its milestone.**
 
 Claude's build, the designer may overrule; the numbers are placeholders:
 
-- **A key event fires once a game**, the moment its milestone is reached, and is remembered as done. A small table holds them (the milestone, the title, the effect), so the next ones are one row each.
-- **The Inn's opening:** the first time the Inn stands, two free recruit Unknowns arrive (the usual recruit tickets at the Inn's level, opened on the Unknowns screen like any other; a recruit still needs a free room).
-- **Shown as a reward popup** (D-0593): the title, a line of flavour, what arrived, and a button to the Unknowns screen. The text UI prints it as an event line.
+- **A key event fires once a game**, at the start of the week after its milestone is reached, with that week's event banner, and is remembered as done. A small table holds them (the milestone, the title, the effect), so the next ones are one row each. It comes on top of the week's ordinary event draw.
+- **The Inn's opening:** the week after the Inn first stands, two free recruit Strangers arrive (the existing free-recruit arrival, twice; a recruit still needs a free room).
+- **The Market's opening:** the week after the Market first stands, a visiting merchant's stall comes for the week (the existing merchant event: the stall sells without a Trader and carries premium tickets).
+- **Shown as a reward popup** (D-0593) when the week opens: the title, a line of flavour, what arrived, and a button to where it is used (Unknowns, the Market). The text UI prints it with the week's events.
 - The designer names the further key events; none is invented here.
 
 ## Consequences
 
-- A small rule with random draws (the tickets): the suite and the golden, which changes from the week the auto-player builds the Inn.
+- A small rule with random draws (the tickets): the suite and the golden, which changes from the week after the auto-player builds the Inn or the Market.
 - Two recruits once is a small push to the early game; no bench unless play shows otherwise.
