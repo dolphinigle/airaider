@@ -586,4 +586,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0604](D-0604-harder-quests-have-fewer-combat-nodes-difficulty-comes-from-.md) | Harder quests have fewer combat nodes; difficulty comes from the enemy budget | accepted | designer | 2026-11-14 |
 | [D-0605](D-0605-a-stranger-just-met-waits-a-few-weeks-then-leaves-a-timer-on.md) | A Stranger just met waits a few weeks, then leaves: a timer on unhired recruits | accepted | designer | 2026-11-14 |
 | [D-0606](D-0606-the-blanket-prestige-for-every-upgrade-owned-is-removed.md) | The blanket Prestige for every upgrade owned is removed | accepted | designer | 2026-11-14 |
+| [D-0607](D-0607-end-of-week-a-level-up-held-by-morale-is-a-loud-warning-in-t.md) | End of week: a level-up held by Morale is a loud warning in the dialogue (a red bubble) | accepted | designer | 2026-11-14 |
 <!-- index:end -->
