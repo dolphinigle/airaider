@@ -27,8 +27,8 @@ export const BOSS_WORDS = [
 /** D-0548: rare speech quirks the engine deals a recruit (P.ai.quirkChance); each fits the word cap and holds no digit. */
 export const QUIRKS = [
   'often ends a line with ", friend"', 'often ends a line with ", eh?"', 'gives everyone a nickname', 'calls everyone "boss"',
-  'speaks of themselves by their own name', 'often says "mark my words"', 'often starts with "Right then"', 'often starts with "Hm."',
-  'tells everyone "easy now"', 'calls their weapon "old girl"', 'says "aye" and "nay"', 'often says "by the old gods"',
+  'speaks of themselves by their own name', 'often says "honestly"', 'often starts with "Right then"', 'often starts with "Hm."',
+  'tells everyone "easy now"', 'often says "you know"', 'often starts with "Look,"', 'says "gods" when surprised',
 ];
 /** What a material is made of, for its name. */
 export const STUFF = ['hide', 'iron', 'cloth', 'bone', 'bronze', 'leather', 'wood', 'silk', 'scale', 'steel', 'wool', 'chitin', 'felt', 'horn'];

@@ -5,24 +5,39 @@
 // D-0607: every merc whose level-up Morale holds speaks first, on top of the others. Dialogue only: no rule, no rng (hashed).
 import { P } from '../params';
 import type { GameEvent, GameState, Merc, NoteKind, ReportNote, Ticket, WeekReport } from '../types';
-import { canLevelUp, hungerStatus, xpBar } from '../roster';
+import { canLevelUp, hungerStatus, unitStar, xpBar } from '../roster';
+import { activeDefs } from '../events/read';
+import { seasonAt } from '../calendar';
+import { rungsPaid, standingAt } from '../base/ladder';
 import { reportComment } from '../quest/dialogue';
-import { starWord } from '../text';
 import { findMerc, hash } from '../util';
 
 /** How notable each kind is (higher first): a death or a leaving, a level-up, a held one, an injury, a Prestige rung, a find, a
  *  rich quest, a skill up, the quest's result, a newcomer, a building, a need gone short, a big Morale swing, then the plain weeks. */
 const NOTE_RANK: Record<NoteKind, number> = {
-  death: 100, left: 95, leveled: 90, held: 85, hurt: 80, rung: 75, ticket: 70, rich: 65, skill: 60, win: 55, loss: 55, newcomer: 50, built: 45,
-  hungry: 40, sank: 36, cheered: 35, lesson: 20, loan: 18, patient: 16, idle: 12, work: 10,
+  death: 100, left: 95, leveled: 90, rare: 88, held: 85, hurt: 80, rung: 75, ticket: 70, forged: 66, rich: 65, event: 62, skill: 60, win: 55, loss: 55,
+  request: 54, newcomer: 50, built: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, season: 21, lesson: 20, loan: 18, patient: 16,
+  idle: 12, work: 10, // D-0629, D-0630: shortage, runout, request, event, season (just above the plain weeks), forged, rare
 };
 /** the plain weeks' top rank: a third speaker only when its note ranks above it */
 const PLAIN = NOTE_RANK.lesson;
 const OUTCOME: Record<string, string> = { win: 'won', retreat: 'pulled back from', wipe: 'barely lived through', failed: 'failed' };
-const KIND_WORDS: Record<Ticket['kind'], string> = { recruit: 'recruit ticket', captive: 'captive ticket', material: 'unidentified Material' };
+// E-0218 G (the designer: "dont mention "ticket" on dialogues etc."): a find in the player's words; the material as the Unknowns screen names it
+const KIND_WORDS: Record<Ticket['kind'], string> = { recruit: 'potential recruit', captive: 'captive', material: 'unidentified material' };
+/** D-0630 (the designer: "by rare recurit its probably like talented, for captive probably valuable?"): how good a find is, by kind and
+ *  star, in plain words: under 3★, under P.ai.rareStar, rare */
+const GRADE: Record<Ticket['kind'], [string, string, string]> = { recruit: ['promising', 'talented', 'a rare talent'], captive: ['worth a little', 'valuable', 'worth a fortune'], material: ['odd', 'fine', 'rare'] };
+const grade = (kind: Ticket['kind'], star: number): string => GRADE[kind][star >= P.ai.rareStar ? 2 : star >= 3 ? 1 : 0];
+const rare = (star: number): boolean => star >= P.ai.rareStar;
+/** "found a talented potential recruit", "took a valuable captive", "found a rare talent, a potential recruit" */
+const findWords = (kind: Ticket['kind'], star: number, verb = kind === 'captive' ? 'took' : 'found'): string => {
+  const g = grade(kind, star);
+  return kind === 'captive' ? (g.startsWith('worth') ? `${verb} a captive ${g}` : `${verb} a ${g} captive`) : g.startsWith('a ') ? `${verb} ${g}, ${an(KIND_WORDS[kind])}` : `${verb} ${an(`${g} ${KIND_WORDS[kind]}`)}`;
+};
+const an = (w: string): string => `${/^[aeiou]/i.test(w) ? 'an' : 'a'} ${w}`;
 
 /** a note before its speaker is chosen: one unit (its own week) or the units who may speak of it (the company's news), in hashed order */
-interface Raw { kind: NoteKind; why: string; who: string[] }
+interface Raw { kind: NoteKind; why: string; who: string[]; big?: true } // big: D-0629, a big occasion several speak of
 
 /** The week's notes as resolveWeek has them (after the level-ups): `away` the squad, `evs` this week's resolution events. Sets
  *  r.heldMore: the held mercs past the P.ai.heldSpeakers who speak. */
@@ -37,7 +52,7 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   const own = (m: Merc, kind: NoteKind, why: string): void => { raw.push({ kind, why, who: [m.id] }); };
 
   for (const f of s.roster.fallen.filter(x => x.week === s.week && x.cause !== 'dismissed')) {
-    raw.push(f.cause === 'injury' ? { kind: 'death', why: `lost ${f.name} on the job`, who: there } : { kind: 'left', why: `saw ${f.name} leave the company`, who: all });
+    raw.push(f.cause === 'injury' ? { kind: 'death', why: `lost ${f.name} on the job`, who: there, big: true } : { kind: 'left', why: `saw ${f.name} leave the company`, who: all });
   }
   for (const m of mercs) {
     const x = r.xp?.[m.id], bar = xpBar(m), up = (r.skillUps ?? []).find(u => u.unit === m.id), hurt = m.injuries.find(i => i.week === s.week);
@@ -45,7 +60,11 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
     if (bar.full && !canLevelUp(m) && m.level < P.roster.maxLevel) own(m, 'held', 'wanted to level up but Morale is too low');
     if (hurt) own(m, 'hurt', `came home hurt, a ${hurt.name.toLowerCase()}`);
     if (up) own(m, 'skill', `got better at ${up.skill}`);
-    if (m.joined === s.week) own(m, 'newcomer', 'is new to the company this week');
+    if (m.joined === s.week) { // D-0630: and how talented the newcomer is; a rare talent met (not a starter) is the company's news too
+      const st = unitStar(m);
+      own(m, 'newcomer', `is new to the company this week, ${grade('recruit', st) === 'a rare talent' ? 'a rare talent' : grade('recruit', st)}`);
+      if (rare(st) && m.ticket) raw.push({ kind: 'rare', why: `saw ${m.name} join, a rare talent`, who: all.filter(id => id !== m.id) });
+    }
     const short = hungerStatus(m)[0]?.need ?? m.unmet?.[0];
     if (short) own(m, 'hungry', `went without ${short.toLowerCase()}`);
     const mo = r.morale.find(y => y.unit === m.id);
@@ -60,12 +79,37 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   if (run?.result) {
     raw.push({ kind: run.result === 'win' ? 'win' : 'loss', why: `${OUTCOME[run.result] ?? 'came back from'} the job: ${run.quest.title}`, who: squad });
     const best = [...run.banked.tickets].sort((a, b) => b.star - a.star)[0];
-    if (best) raw.push({ kind: 'ticket', why: `found ${best.star >= 2 ? `a ${starWord(best.star)} ` : 'a '}${KIND_WORDS[best.kind]}`, who: there });
+    if (best) raw.push({ kind: rare(best.star) ? 'rare' : 'ticket', why: findWords(best.kind, best.star), who: there }); // D-0630: by kind and star
     const gold = run.paid ?? run.banked.gold;
     const past = s.history.slice(-P.ai.richWeeks).flatMap(h => (h.quest?.gold ? [h.quest.gold] : []));
     if (gold > 0 && past.length >= 2 && gold >= P.ai.richQuest * (past.reduce((a, b) => a + b, 0) / past.length)) raw.push({ kind: 'rich', why: 'brought home a rich purse', who: there });
   }
-  if (evs.some(e => e.t === 'prestige' && e.milestone)) raw.push({ kind: 'rung', why: 'saw the company reach a new Prestige rung', who: all });
+  // D-0629: the rung by its standing, how high in words, a small step or a NEW standing (a new one is a big occasion)
+  const paid = evs.filter(e => e.t === 'prestige' && e.milestone).length;
+  if (paid) {
+    const now = standingAt(rungsPaid(s)), was = standingAt(rungsPaid(s) - paid), up = now.index > was.index;
+    raw.push({ kind: 'rung', why: up ? `saw the company rise to a new standing, ${now.name}, ${now.height}` : `saw the company climb a step, still ${now.name}, ${now.height}`, who: all, ...(up ? { big: true as const } : {}) });
+  }
+  // D-0630: finds met at the Inn or bought at the Market this week (a quest's are above)
+  const shop = s.roster.tickets.filter(t => t.week === r.week && (t.from === 'inn' || t.from === 'market')).sort((a, b) => b.star - a.star)[0];
+  if (shop && shop.star >= 3) raw.push({ kind: rare(shop.star) ? 'rare' : 'ticket', why: `${findWords(shop.kind, shop.star, shop.from === 'inn' ? 'heard of' : 'bought')} ${shop.from === 'inn' ? 'at the Inn' : 'at the Market'}`, who: all });
+  // D-0630: a relic forged this week at the rare star, the smith first
+  const forged = s.roster.relics.filter(x => x.forged?.week === r.week && rare(x.craftsmanship)).sort((a, b) => b.craftsmanship - a.craftsmanship)[0];
+  if (forged) raw.push({ kind: 'forged', why: `saw a fine ${forged.type.toLowerCase()} forged, ${forged.name}`, who: [...(forged.forged?.by && findMerc(s, forged.forged.by) ? [forged.forged.by] : []), ...all.filter(id => id !== forged.forged?.by)] });
+  // D-0629: a good the base needed ran out; D-0630: one that runs out in a week or two at this week's use and making
+  const out = [...new Set(evs.flatMap(e => (e.t === 'shortage' ? [e.good.split('/')[0]!] : [])))][0];
+  if (out) raw.push({ kind: 'shortage', why: `saw the company run out of ${out}`, who: all });
+  const soon = Object.keys(r.used).filter(g => g !== out && (r.used[g] ?? 0) > 0 && (s.stock[g] ?? 0) > 1e-9 && (r.net?.[g] ?? 0) < -1e-9 && (s.stock[g] ?? 0) / -(r.net![g]!) <= 2).sort()[0];
+  if (soon) raw.push({ kind: 'runout', why: `saw the ${soon} will run out in a week or two`, who: all });
+  // D-0629: a request (contract) finished this week
+  const done = (s.contracts?.offers ?? []).find(o => o.status === 'done' && o.result);
+  if (done) raw.push({ kind: 'request', why: `saw the company finish a request for ${done.client}`, who: all });
+  // D-0629: the week's event, its name and what it did (its flavour line, when it holds no number)
+  const ev0 = activeDefs(s)[0];
+  if (ev0) raw.push({ kind: 'event', why: `lived through the week's event, ${ev0.title}${/\d/.test(ev0.flavor) ? '' : `: ${ev0.flavor.charAt(0).toLowerCase()}${ev0.flavor.slice(1).replace(/\.$/, '')}`}`, who: all });
+  // D-0629: the season, only the week it starts or its last week (the third voice at most)
+  const se = seasonAt(s, r.week);
+  if (se.week === 1 || se.week === se.weeks) raw.push({ kind: 'season', why: se.week === 1 ? `saw ${se.name.toLowerCase()} come` : `saw ${se.name.toLowerCase()} nearly over`, who: all });
   for (const b of s.raised ?? []) raw.push({ kind: 'built', why: `saw the ${b.building} ${b.built ? 'built' : 'raised'}`, who: all });
   const { notes, heldMore } = pickNotes(s, r.week, raw);
   r.heldMore = heldMore;
@@ -93,8 +137,15 @@ function pickNotes(s: GameState, week: number, raw: Raw[]): { notes: ReportNote[
   for (const id of heldMore) used.add(id); // named on the red line: not again as a speaker
   const [min, max] = P.ai.reportSpeakers as [number, number];
   let others = 0;
+  // D-0629: a big occasion (a death, a new standing), the most notable first: up to P.ai.bigSpeakers speak of it, talking together;
+  // the other notes share the room left (P.ai.reportMax bubbles in all, the held mercs included)
+  const big = sorted.find(n => n.big);
+  if (big) {
+    for (const unit of big.who.filter(id => !used.has(id)).slice(0, Math.min(P.ai.bigSpeakers, P.ai.reportMax - out.length))) take(big, unit);
+    others = 1;
+  }
   for (const n of sorted) {
-    if (others >= max || (others >= min && NOTE_RANK[n.kind] <= PLAIN)) break;
+    if (out.length >= P.ai.reportMax || others >= max || (others >= min && NOTE_RANK[n.kind] <= PLAIN)) break;
     if (n.kind === 'held' || kinds.has(n.kind)) continue;
     const unit = n.who.find(id => !used.has(id));
     if (!unit) continue;

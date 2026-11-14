@@ -17,7 +17,7 @@ export function metLines(s: GameState): string[] {
   const ro = s.roster;
   if (!ro.met.length) return [];
   // D-0466, D-0467: the ticket's leans as given, each with its roll (the reveal output); who they are, as the GUI's met card draws it (X2 review)
-  const out = ['Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(unitStar(m))} ${metLeaveText(s, m)}: ${unitSummary(m)}${greetingOf(s, m) ? `\n     “${greetingOf(s, m)}”` : ''}\n     Who they are: ${whoText(m)}\n     Ticket leans: ${leanResultsText(m.leans)}\n     ${m.backstory}${m.persona ? `\n     ${m.persona}` : ''}`)];
+  const out = ['Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(unitStar(m))} ${metLeaveText(s, m)}: ${unitSummary(m)}${greetingOf(s, m) ? `\n     “${greetingOf(s, m)}”` : ''}\n     Who they are: ${whoText(m)}\n     Leans: ${leanResultsText(m.leans)}\n     ${m.backstory}${m.persona ? `\n     ${m.persona}` : ''}`)];
   if (ro.met.some(m => !m.captive) && freeRooms(s) <= 0) out.push(`  ${housingFull(s, 'room')}`);
   if (ro.met.some(m => m.captive) && freePens(s) <= 0) out.push(`  ${pensFull(s)}`); // D-0428: a captive Stranger is kept into a pen
   return out;

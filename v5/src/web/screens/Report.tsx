@@ -11,7 +11,7 @@
 import { useState, type ReactNode } from 'react';
 import type { GameState, Merc, ReportSkillUp, RungPaid, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, RESOURCE_GLYPH, RUNG_GLYPH, hungerStatus, isHalt, levelGain, levelNote, levelSummary, prestigeBar, reportTalk, type PrestigeBar } from '../../engine/index';
+import { NEED_OF, P, RESOURCE_GLYPH, RUNG_GLYPH, hungerStatus, isHalt, levelGain, levelNote, levelSummary, prestigeBar, reportTalk, rungsPaid, standingAt, type PrestigeBar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, buildingImg, byId, goodIcon, mercImg, r1, unitById, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TypeIcon } from '../TypeIcon';
@@ -43,7 +43,7 @@ function effectChip(s: GameState, w: WorkLine): { key: string; icon: ReactNode; 
   // a gatherer or workshop whose work made no goods says so, as the text report's effectOf does
   const cat = BUILDINGS[w.building]?.category;
   if (cat === 'Gatherers' || cat === 'Workshops') return { key: 'nothing', icon: '⚠', text: 'made nothing', tone: 'warn', tip: [w.building, 'no ticked good it can make now: see its card'] };
-  const said = ({ Inn: 'recruits: Strangers at the Inn next week', Market: 'opens the full stall and its premium tickets', 'Training Pit': 'trains the Trainees and the captives\' lessons', 'Contracts Office': 'raises what next week\'s offers pay' } as Record<string, string>)[w.building];
+  const said = ({ Inn: 'recruits: Strangers at the Inn next week', Market: 'opens the full stall and its premium Unknowns', 'Training Pit': 'trains the Trainees and the captives\' lessons', 'Contracts Office': 'raises what next week\'s offers pay' } as Record<string, string>)[w.building];
   return said ? { key: 'said', icon: '✓', tip: [w.building, said] } : null;
 }
 
@@ -197,7 +197,8 @@ function XpStrip({ s }: { s: GameState }) {
 }
 
 /** D-0590: the face for what the week was about. */
-const TALK_MOOD: Partial<Record<string, Mood>> = { leveled: 'happy', skill: 'happy', win: 'happy', hurt: 'shocked', loss: 'serious', hungry: 'serious', held: 'serious' };
+const TALK_MOOD: Partial<Record<string, Mood>> = { leveled: 'happy', skill: 'happy', win: 'happy', hurt: 'shocked', loss: 'serious', hungry: 'serious', held: 'serious',
+  shortage: 'serious', runout: 'serious', request: 'happy', forged: 'happy', rare: 'happy', death: 'serious' }; // D-0629, D-0630: the new kinds
 /**
  * D-0590 (designer: bigger faces, "only one section of dialogues", "a small text on the right indicating why they said that, if
  * any"): the report's one dialogue section (engine reportTalk: the AI's lines when they arrived, else the stock comments). A row
@@ -213,7 +214,7 @@ function Talk({ s }: { s: GameState }) {
       const held = t.about === 'held', note = held && m ? levelNote(s, m) : null, why = note?.state === 'held' ? note.line : t.why;
       return (
         <div key={t.unit} className={`wr-say${held ? ' warn' : ''}`} data-testid="report-say" data-unit={t.unit} data-warn={held || undefined}>
-          <Face m={m} name={n} big mood={TALK_MOOD[t.about ?? ''] ?? 'neutral'} />
+          <Face m={m} name={n} big mood={(t.face as Mood | undefined) ?? TALK_MOOD[t.about ?? ''] ?? 'neutral'} />
           <div className="wr-sayb">
             <span className="wr-sayh"><b className="wr-sayn">{n}</b>{why && <span className="wr-why" data-testid="report-why">{held && <span aria-hidden="true">🔒 </span>}{why}</span>}</span>
             <p>{t.line}</p>
@@ -303,10 +304,11 @@ function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
   const close = () => { saveSeen({ seed: s.seed, week: r.week, done: i + 1 }); setI(i + 1); };
   if (i < rungs.length) {
     const g = rungs[i]!, after = rungs[i + 1] ?? (pb.open ? pb.next : null);
+    const k = rungsPaid(s) - (rungs.length - 1 - i), st = standingAt(k), fresh = st.index > standingAt(k - 1).index; // D-0629: the standing at this rung
     return (
       <RewardPopup key={i} open onClose={close} testid="rung-popup" loud={g.prize} sound="success" button={g.prize ? 'Wonderful!' : 'Nice!'}
         title={<>{P_ICON} Prestige {num(g.at)} reached</>} art={<RungArt r={g} />} headline={g.reward}
-        lines={[g.prize ? '🎁 A big prize' : null, g.detail ?? null, after ? <span className="rwp-line next" data-testid="rung-next">next: {P_ICON} {num(after.at)}: {after.reward}</span> : null]} />
+        lines={[<span key="st" className="rwp-line" data-testid="rung-standing">🏅 {fresh ? `A new standing: ${st.name}!` : st.name}</span>, g.prize ? '🎁 A big prize' : null, g.detail ?? null, after ? <span className="rwp-line next" data-testid="rung-next">next: {P_ICON} {num(after.at)}: {after.reward}</span> : null]} />
     );
   }
   return (

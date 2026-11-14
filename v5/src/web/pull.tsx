@@ -112,9 +112,9 @@ function Summary({ cards, onClose, note }: { cards: PullCard[]; onClose: () => v
   return (
     <div className="summary" data-testid="pull-summary">
       <div className="sstrip">
-        {sm.unit && <span className="emb" {...tipProps([`Best unit star ${starNum(sm.unit.best)}`, `ticket #${sm.unit.bestNo}`, high(sm.unit.high, 'unit skills')])}>
+        {sm.unit && <span className="emb" {...tipProps([`Best unit star ${starNum(sm.unit.best)}`, `Unknown #${sm.unit.bestNo}`, high(sm.unit.high, 'unit skills')])}>
           <span aria-hidden="true">⭐</span><StarRow n={sm.unit.best} size="md" tip={false} /></span>}
-        {sm.material && <span className="emb" {...tipProps([`Best Craftsmanship ${starNum(sm.material.best)}`, `ticket #${sm.material.bestNo}`, high(sm.material.high, 'Material stars')])}>
+        {sm.material && <span className="emb" {...tipProps([`Best Craftsmanship ${starNum(sm.material.best)}`, `Unknown #${sm.material.bestNo}`, high(sm.material.high, 'Material stars')])}>
           <span aria-hidden="true">⭐{BASE_GLYPH}</span><StarRow n={sm.material.best} size="md" tip={false} /></span>}
         {sm.hit > 0 && <span className="emb" {...tipProps([`${sm.hit} lean${sm.hit === 1 ? '' : 's'} hit`])}><HitMark hit />{sm.hit}</span>}
         {sm.miss > 0 && <span className="emb" {...tipProps([`${sm.miss} lean${sm.miss === 1 ? '' : 's'} missed`])}><HitMark hit={false} />{sm.miss}</span>}

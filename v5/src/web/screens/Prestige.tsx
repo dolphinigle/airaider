@@ -5,7 +5,7 @@
 
 import { useState } from 'react';
 import type { GameState } from '../../engine/types';
-import { RESOURCE_GLYPH, prestigeBar, prestigeBreakdown, type PrestigeBar } from '../../engine/index';
+import { RESOURCE_GLYPH, prestigeBar, prestigeBreakdown, standingOf, type PrestigeBar } from '../../engine/index';
 import { buildingImg, findChoice } from '../look';
 import { Badge, Chip, Delta, Gauge, Panel, num, tip } from '../kit';
 import { ScreenHead } from './common';
@@ -86,6 +86,7 @@ export function Prestige({ s, cs, send }: ScreenProps) {
       <ScreenHead title="Prestige" icon={P_ICON} cs={cs} send={send} />
       <Panel className="pr-head" testid="prestige-track">
         <div className="pr-top">
+          <span className="pr-standing" data-testid="prestige-standing" {...tip(['Standing', standingOf(s).height])} tabIndex={0}>🏅 {standingOf(s).name}</span>{/* D-0629 */}
           {(pb.open || pb.held > 0 || pb.projected > 0) ? <span className="pr-proj" data-testid="prestige-projected" {...tip(keyTip)} tabIndex={0}><span className="pr-dia" aria-hidden="true">{P_ICON}</span><Delta from={pb.held} to={pb.projected} /></span> : <span />}
           <span className={`pr-key${short ? ' neg' : ''}`} data-testid="prestige-free" tabIndex={0} {...tip(keyTip)}>
             <span className="pr-dia" aria-hidden="true">{P_ICON}</span><b>{num(pb.open ? pb.free : pb.held)}</b>{pb.open && <span className="pr-word">{short ? 'short' : 'free'}</span>}

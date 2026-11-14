@@ -18,6 +18,7 @@ import { eventMarket, merchantStall, quietRoad } from '../events/read';
 import { isLoaned } from '../contracts/read';
 import { TARGET_KINDS, dropGoods, makeBoard, questGold, targetingOpen } from './board';
 import { advanceRun, checkChance, checker, goldMult, retreatRun } from './run';
+import { bark } from './dialogue';
 import type { Quest, QuestEstimate } from '../types';
 
 export { makeBoard, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, TARGET_KINDS, worldView } from './board';
@@ -159,7 +160,7 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
     }
     case 'squad': {
       const at = plan.squad.indexOf(cmd.unit);
-      if (cmd.op === 'add' && at < 0) plan.squad.push(cmd.unit);
+      if (cmd.op === 'add' && at < 0) { plan.squad.push(cmd.unit); bark(s, findMerc(s, cmd.unit), 'quest', ev); } // D-0625
       if (cmd.op === 'remove' && at >= 0) plan.squad.splice(at, 1);
       if (cmd.op === 'up' && at > 0) [plan.squad[at - 1], plan.squad[at]] = [plan.squad[at]!, plan.squad[at - 1]!];
       return;

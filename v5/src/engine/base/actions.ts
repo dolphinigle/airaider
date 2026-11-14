@@ -14,8 +14,9 @@ import { needFree } from '../events/read';
 import { awayIds, loanedOut } from '../contracts/read';
 import {
   activeNodes, activeSlots, activeTier, applyEff, askText, canWork, costText, dimsAt, fitsSlot, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
-  slotAsk, slotOpen, slotScore, slotWants, workerMods, workerW,
+  slotAsk, slotOpen, slotScore, slotUnit, slotWants, workerMods, workerW,
 } from './rules';
+import { bark } from '../quest/dialogue';
 import { AUTO_NODE, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isHousing, isProduction, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, hasAccess, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, unlockedGoods } from './week';
@@ -780,7 +781,8 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (b.jobs[cmd.job]!.workers.filter(w => w !== m.id).length >= activeSlots(activeNodes(s, b), cmd.job, b.name)) return err(ev, `${j.name}: no free slot.`);
       for (const x of Object.values(s.base.buildings)) for (const y of x.jobs) y.workers = y.workers.filter(w => w !== m.id); // one Job each
       b.jobs[cmd.job]!.workers.push(m.id);
-      return info(ev, `${m.name} works as ${j.name} at ${b.name}.`);
+      info(ev, `${m.name} works as ${j.name} at ${b.name}.`);
+      return bark(s, m, 'job', ev); // D-0625
     }
     case 'unassign': {
       const m = findUnit(s, cmd.unit);
@@ -804,7 +806,8 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (cur && cur.id !== r.id) cur.slot = null;
       if (!r.slot) tally(s, 'place'); // moving a placed relic is not progress (D-0292: no reward for rotating)
       r.slot = cmd.slot;
-      return info(ev, `${r.name} placed in ${slotName(s, cmd.slot)}.`);
+      info(ev, `${r.name} placed in ${slotName(s, cmd.slot)}.`);
+      return cmd.slot.kind === 'equip' || cmd.slot.kind === 'room' ? bark(s, slotUnit(s, cmd.slot), 'gift', ev) : undefined; // D-0626: its own slot or its room's
     }
     case 'unplaceRelic': {
       const r = s.roster.relics.find(x => x.id === cmd.relic);

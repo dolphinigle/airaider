@@ -1,13 +1,13 @@
 === system
-You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A relic just forged from Fire salvage hoard: a tool, a fine thing a mercenary carries, keeps in a room, or the company sets in a workshop.
+A relic just forged from Fire salvage hoard: a tool.
 It carries fire power, the Rustic look, help with Mining (digging and rock).
 It came out sturdy.
 
-name: what the stock list calls it, two to four plain words naming what it is, with its look.
-line: the flavor text under the name, one short sentence on how it looks or feels, plain and a little wry.
+name: two to four words naming what it is, with its look.
+line: one short sentence on how it looks or feels, a little wry.
 
 === schema
 {

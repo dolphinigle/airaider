@@ -61,18 +61,18 @@ export function Icon({ shape, glyph, tip, lean, big }: { shape: IconShape; glyph
 /** A skill as an icon with its star row (cards, the reveal): the name and star in the tooltip. */
 export function SkillStar({ name, star, battle, lean, level }: { name: string; star: number; battle?: boolean; lean?: boolean; level?: number }) {
   return (
-    <span className={`sk${lean ? ' lean' : ''}`} {...tipProps([`${name} ${starNum(star)}`, `${battle ? 'Battle skill' : 'Skill'}${lean ? ', from a lean on the ticket' : ''}`, level != null && `Level ${Math.floor(level)}`])}>
+    <span className={`sk${lean ? ' lean' : ''}`} {...tipProps([`${name} ${starNum(star)}`, `${battle ? 'Battle skill' : 'Skill'}${lean ? ', from a lean on the Unknown' : ''}`, level != null && `Level ${Math.floor(level)}`])}>
       <Icon shape={battle ? 'battle' : 'skill'} glyph={<SkillIcon skill={name} />} lean={lean} /><StarRow n={star} size="xs" tip={false} />{level != null && <b className="sklv">{Math.floor(level)}</b>}
     </span>
   );
 }
 /** A trait as an icon (race, gender, body, mark, personality, mood): the name and kind in the tooltip. */
 export const TraitIcon = ({ kind, name, lean, extra }: { kind: string; name: string; lean?: boolean; extra?: string }) =>
-  <Icon shape="trait" glyph={traitGlyph(kind, name)} lean={lean} tip={[name.charAt(0).toUpperCase() + name.slice(1), `${kind.charAt(0).toUpperCase() + kind.slice(1)}${lean ? ', from a lean on the ticket' : ''}`, extra ?? '']} />;
+  <Icon shape="trait" glyph={traitGlyph(kind, name)} lean={lean} tip={[name.charAt(0).toUpperCase() + name.slice(1), `${kind.charAt(0).toUpperCase() + kind.slice(1)}${lean ? ', from a lean on the Unknown' : ''}`, extra ?? '']} />;
 /** A found or forged quality as an icon with its star row. */
 export function QualityStar({ group, value, star, lean, hit }: { group: string; value: string; star: number; lean?: boolean; hit?: boolean }) {
   return (
-    <span className={`sk${hit ? ' qhit' : ''}`} {...tipProps([`${group}: ${value} ${starNum(star)}`, lean ? 'from a lean on the ticket' : '', hit ? 'a quality this slot wants' : ''])}>
+    <span className={`sk${hit ? ' qhit' : ''}`} {...tipProps([`${group}: ${value} ${starNum(star)}`, lean ? 'from a lean on the Unknown' : '', hit ? 'a quality this slot wants' : ''])}>
       <Icon shape={group === 'Skill' ? 'skill' : 'quality'} glyph={qualityIcon(group, value, qualityGlyph(group, value))} lean={lean} /><StarRow n={star} size="xs" tip={false} />
     </span>
   );
@@ -106,7 +106,7 @@ export const BaseStar = ({ n }: { n: number }) =>
 /** A ticket's star: a Material's real base star, a unit ticket's label computed from its leans. */
 export function TicketStar({ kind, star, size = 'sm' }: { kind: string; star: number; size?: StarSize }) {
   return kind === 'material' ? <StarRow n={star} size={size} tip={[`Base star ${starNum(star)}`, 'real: it becomes Craftsmanship']} focus />
-    : <StarRow n={star} size={size} tip={[`Ticket star ${starNum(star)}`, 'a label computed from the leans']} focus />;
+    : <StarRow n={star} size={size} tip={[`Star ${starNum(star)}`, 'a label computed from the leans']} focus />;
 }
 /** The flavor line under a ticket's chips, italic and unlabelled (D-0467: it never carries a fact the chips lack). */
 export const Flavor = ({ t }: { t: { text: string } }) => <p className="tflav">{ticketFlavor(t)}</p>;

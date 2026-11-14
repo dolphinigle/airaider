@@ -1,20 +1,16 @@
 === system
-Write mercenary speech bubbles for a fantasy quest, one said as the squad reaches each step listed, before it starts. Only some steps of the quest are listed; the rest play without a line. Plain spoken words, three to eight words per bubble.
+Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. Plain spoken words, three to eight words a bubble.
 
-before: one bubble about what lies just ahead.
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
 
-speaker is a supplied merc ID (the examples show names, for reading). Each merc's speech and speechExamples set their tone, persona and traits their attitude: they colour the word choice. Every bubble is the plain thing that merc would say. For a check, actor means whoever attempts it (the game knows who that is).
-
-Two examples from another quest, for the writing level:
-
-n1 (fight with a bandit captain): before Lior: Stay close, Isolde.
-
-n2 (Crafting obstacle): before actor: Give me a moment with this winch.
+An example from another quest:
+n1 (fight with a bandit captain): Lior: Stay close, Isolde.
 
 === user
 Quest: Hunt in the sunken chapel. Humanoid foes gather near the sunken chapel.
-Place: the sunken chapel. Foes: humanoid foes: bandits, raiders, cultists.
-Participating mercs: [{"id":"m1","name":"Ines Ashford","persona":"Silent protector","speech":"","speechExamples":[],"traits":["Kind","Brave"]}]
+Place: the sunken chapel. Foes: bandits, raiders and cultists.
+Mercs:
+m1 Ines Ashford: Silent protector; Kind, Brave.
 n3: fight with Bandit, Cutthroat, Deserter.
 n4: final fight, with the boss Warlord.
 

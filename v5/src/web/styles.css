@@ -67,6 +67,10 @@ button { font: inherit; color: inherit; }
   background: var(--bubble-bg); color: var(--bubble-ink); box-shadow: var(--sh-bubble); font: 600 var(--t-md)/1.35 var(--body); }
 .sayb::before { content: ''; position: absolute; top: 50%; right: 100%; width: var(--s2); height: var(--s2); background: var(--bubble-bg); border-left: 2px solid var(--bubble-line); border-bottom: 2px solid var(--bubble-line);
   transform: translate(5px, -50%) rotate(45deg); }
+/* D-0625, D-0626: a merc's line as it is given a job, a quest or a relic (App.tsx), over the screen bottom centre, fading out */
+.barkpop { position: fixed; z-index: var(--z-toast); left: 50%; bottom: calc(var(--k-dock-h, 0px) + var(--s6, 48px)); transform: translateX(-50%); pointer-events: none;
+  animation: barkpop 2.6s var(--ease) forwards; }
+@keyframes barkpop { 0% { opacity: 0; translate: 0 8px; } 8% { opacity: 1; translate: 0 0; } 80% { opacity: 1; } 100% { opacity: 0; } }
 .empty { width: var(--face-size); height: var(--face-size); border-radius: 6px; border: 1.5px dashed var(--edge); display: inline-block; flex: none; }
 
 /* ---------------------------------------------------------------- screen chrome */

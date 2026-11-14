@@ -1,13 +1,13 @@
 === system
-You write text for a gritty fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-The player themes a building in their mercenary company's base. Building: Work Yard, making wood. Its job: Laborer, working with Athletics (climbing and running).
-The player's theme: "a moonlit grove tended by woodcutters".
+A building in a mercenary company's base: Work Yard, making wood. Its worker: Laborer, working with Athletics (climbing and running).
+The player's theme for it: "a moonlit grove tended by woodcutters".
 
-title: what a Laborer here is called under this theme, one to three words naming the worker, fitting the theme.
-flavor: the building card's text, one short sentence on how the place looks under this theme.
-traits: the worker traits that suit this place best, none, one or two, from: Calm, Cruel, Nimble, Quiet, Clever.
+title: what a Laborer here is called under this theme, one to three words.
+flavor: one short sentence on how the place looks under this theme.
+traits: none, one or two worker traits that suit this place, from: Calm, Cruel, Nimble, Quiet, Clever.
 style: the look a relic here should have, from: Rustic, Japanese, Ancient.
 
 === schema

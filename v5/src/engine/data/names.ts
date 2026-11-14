@@ -199,7 +199,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   },
   Zoo: {
     icon: '🦁', gold: 'Bigger Pens', role: 'Keepers show strange beasts to paying crowds.', build: 'A cage and a curious beast.',
-    steps: [s('Menagerie', 'A row of cages and a ticket stall.'), s('Beast Garden', 'Moats instead of bars.'), s('Royal Zoo', 'Beasts from the edge of the map.')],
+    steps: [s('Menagerie', 'A row of cages and a gate fee.'), s('Beast Garden', 'Moats instead of bars.'), s('Royal Zoo', 'Beasts from the edge of the map.')],
     items: { Grazing: 'Grazing', Feeding: 'Feeding Time', 'New Stock': 'New Stock' },
   },
   Colosseum: {

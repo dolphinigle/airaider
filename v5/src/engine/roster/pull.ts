@@ -119,12 +119,12 @@ const KIND_NAME: Record<TicketKind, string> = { recruit: 'Stranger', captive: 'C
 export const pullKindName = (k: TicketKind): string => KIND_NAME[k];
 /** The ticket's star in words: a unit's label, a Material's real base star. */
 export const ticketStarText = (c: Pick<PullCard, 'kind' | 'star'>): string =>
-  c.kind === 'material' ? `base star ${starText(c.star)} (real: it becomes Craftsmanship, the ladder climbs it)` : `ticket star ${starText(c.star)} (a label from its leans)`;
+  c.kind === 'material' ? `base star ${starText(c.star)} (real: it becomes Craftsmanship, the ladder climbs it)` : `star ${starText(c.star)} (a label from its leans)`;
 
 /** A card in words (the CLI's result screen): the ticket, what it promised with ✓ and ✗, what came out. */
 export function cardLines(c: PullCard): string[] {
   const mark = (l: LeanResult): string => (c.kind === 'material' && isMaterialLean(l) ? '  ' : l.hit ? '✓ ' : '✗ ');
-  const out = [`Ticket #${c.no} · ${KIND_NAME[c.kind]} · Lv ${c.level} · ${ticketStarText(c)}`,
+  const out = [`Unknown #${c.no} · ${KIND_NAME[c.kind]} · Lv ${c.level} · ${ticketStarText(c)}`,
     `  promised: ${c.promised.length ? c.promised.map(l => mark(l) + leanResultText(l, c.kind === 'material')).join(' · ') : 'no leans (everything rolled free)'}`];
   if (!c.found) return [...out, `  got: ${c.result}`];
   if (c.kind === 'material') {
@@ -141,7 +141,7 @@ export function cardLines(c: PullCard): string[] {
 /** The summary strip in words: each kind's side with its own label and ticket. */
 export function summaryLine(sm: PullSummary): string {
   const side = (b: PullBest, label: string, what: string): string =>
-    `best ${label} ${starText(b.best)} (ticket #${b.bestNo}) · ${what} at 3★+ ${b.high[0]}, 4★+ ${b.high[1]}, 5★ ${b.high[2]}`;
+    `best ${label} ${starText(b.best)} (Unknown #${b.bestNo}) · ${what} at 3★+ ${b.high[0]}, 4★+ ${b.high[1]}, 5★ ${b.high[2]}`;
   const sides = [sm.unit && side(sm.unit, 'unit star', 'skills'), sm.material && side(sm.material, 'Craftsmanship', 'Material qualities and Craftsmanship')].filter(Boolean);
   return `Pull x${sm.count}: ${sides.join(' · ')} · leans hit ${sm.hit}, missed ${sm.miss}${sm.ups ? ` · climbed above the base star ${sm.up} of ${sm.ups}` : ''}`;
 }
@@ -171,7 +171,7 @@ const pc = (p: number): string => `${Math.round(p * 1000) / 10}%`;
  * then the card. The engine has already rolled everything: the steps only retell it.
  */
 export function revealSteps(c: PullCard): RevealStep[] {
-  const out: RevealStep[] = [{ k: 'start', text: `Ticket #${c.no} · ${KIND_NAME[c.kind]} · ${ticketStarText(c)}: ${c.promised.length ? `${c.promised.length} lean${c.promised.length === 1 ? '' : 's'}; first, each lean rolls its strength.` : 'no leans: everything rolls free.'}` }];
+  const out: RevealStep[] = [{ k: 'start', text: `Unknown #${c.no} · ${KIND_NAME[c.kind]} · ${ticketStarText(c)}: ${c.promised.length ? `${c.promised.length} lean${c.promised.length === 1 ? '' : 's'}; first, each lean rolls its strength.` : 'no leans: everything rolls free.'}` }];
   const material = c.kind === 'material';
   for (const l of c.promised) {
     if (material && isMaterialLean(l)) { out.push({ k: 'lean', lean: l, chance: leanChance(l), text: `${leanChipText(l)}: kept for the forge (${strengthText(l.strength)})` }); continue; }

@@ -1,0 +1,286 @@
+[
+  {
+    "order": "face after",
+    "week": 1,
+    "speakers": [
+      {
+        "about": "lost Tess Moore on the job",
+        "text": "Tess should be sitting here with us.",
+        "face": "serious"
+      },
+      {
+        "about": "came home hurt, a cracked rib",
+        "text": "Oh, Ines, she'd laugh at my rib!",
+        "face": "happy"
+      },
+      {
+        "about": "won the job: Ash Woods Ambush",
+        "text": "We won the Ash Woods. Didn't feel right.",
+        "face": "neutral"
+      }
+    ],
+    "bad": []
+  },
+  {
+    "order": "face after",
+    "week": 2,
+    "speakers": [
+      {
+        "about": "brought home a rich purse",
+        "text": "Purse is heavy. Drinks are on me.",
+        "face": "happy"
+      },
+      {
+        "about": "levelled up",
+        "text": "Ooh, and I levelled up this week!",
+        "face": "happy"
+      },
+      {
+        "about": "is new to the company this week",
+        "text": "I'm new here. Is this how it goes?",
+        "face": "neutral"
+      }
+    ],
+    "bad": []
+  },
+  {
+    "order": "face after",
+    "week": 3,
+    "speakers": [
+      {
+        "about": "failed the job: Old Mill Horrors",
+        "text": "Old Mill Horrors beat us. My fault.",
+        "face": "serious"
+      },
+      {
+        "about": "went without food",
+        "text": "Well, at least nobody ate my share!",
+        "face": "happy"
+      },
+      {
+        "about": "is in low spirits",
+        "text": "I keep thinking about the mill, honestly.",
+        "face": "neutral"
+      },
+      {
+        "about": "had no Job this week",
+        "text": "I sat idle! Give me real work next!",
+        "face": "serious"
+      }
+    ],
+    "bad": []
+  },
+  {
+    "order": "face after",
+    "week": 4,
+    "speakers": [
+      {
+        "about": "saw the company reach a new Prestige rung",
+        "text": "We climbed higher. People will notice us now.",
+        "face": "serious"
+      },
+      {
+        "about": "got better at Cooking",
+        "text": "And my stew finally tastes like real food!",
+        "face": "happy"
+      },
+      {
+        "about": "worked at the Farm",
+        "text": "The farm was fine. I think. Maybe.",
+        "face": "neutral"
+      }
+    ],
+    "bad": []
+  },
+  {
+    "order": "face after",
+    "week": 5,
+    "speakers": [
+      {
+        "about": "saw Edda Ember leave the company",
+        "text": "Edda Ember left. Packed up at dawn.",
+        "face": "serious"
+      },
+      {
+        "about": "wanted to level up but Morale is too low",
+        "text": "Oh no! And I can't level up, morale's too low!",
+        "face": "shocked"
+      },
+      {
+        "about": "found a fine potential recruit",
+        "text": "Maybe... I found someone good. A fine recruit.",
+        "face": "happy"
+      }
+    ],
+    "bad": []
+  },
+  {
+    "order": "face after",
+    "week": 6,
+    "speakers": [
+      {
+        "about": "came home hurt, a broken arm",
+        "text": "Arm's broken. I'll live. Barely.",
+        "face": "serious"
+      },
+      {
+        "about": "saw the Smithy built",
+        "text": "Ines! Sit down! The Smithy's finally finished!",
+        "face": "happy"
+      },
+      {
+        "about": "took a Lore lesson",
+        "text": "I learned a little about old magic.",
+        "face": "neutral"
+      },
+      {
+        "about": "rested in the sickbed",
+        "text": "Sickbed's too soft. I'm leaving it!",
+        "face": "serious"
+      }
+    ],
+    "bad": []
+  },
+  {
+    "order": "face first",
+    "week": 1,
+    "speakers": [
+      {
+        "about": "lost Tess Moore on the job",
+        "text": "Tess should be here. She isn't.",
+        "face": "serious"
+      },
+      {
+        "about": "came home hurt, a cracked rib",
+        "text": "Ines, I'm sorry. My rib's fine, honestly, just loud.",
+        "face": "happy"
+      },
+      {
+        "about": "won the job: Ash Woods Ambush",
+        "text": "We won the Ash Woods job. Doesn't feel right.",
+        "face": "neutral"
+      }
+    ],
+    "bad": []
+  },
+  {
+    "order": "face first",
+    "week": 2,
+    "speakers": [
+      {
+        "about": "brought home a rich purse",
+        "text": "The purse is heavy. Drinks are on me.",
+        "face": "happy"
+      },
+      {
+        "about": "levelled up",
+        "text": "Drinks, yes! I grew stronger this week, too!",
+        "face": "happy"
+      },
+      {
+        "about": "is new to the company this week",
+        "text": "Um, I'm Sela. May I sit here?",
+        "face": "neutral"
+      }
+    ],
+    "bad": []
+  },
+  {
+    "order": "face first",
+    "week": 3,
+    "speakers": [
+      {
+        "about": "failed the job: Old Mill Horrors",
+        "text": "Old Mill Horrors beat us. My fault.",
+        "face": "serious"
+      },
+      {
+        "about": "went without food",
+        "text": "Well, at least nobody ate my share! Oh wait.",
+        "face": "happy"
+      },
+      {
+        "about": "is in low spirits",
+        "text": "I keep thinking we could've done better.",
+        "face": "neutral"
+      },
+      {
+        "about": "had no Job this week",
+        "text": "Quit moping! I sat idle all week!",
+        "face": "serious"
+      }
+    ],
+    "bad": []
+  },
+  {
+    "order": "face first",
+    "week": 4,
+    "speakers": [
+      {
+        "about": "saw the company reach a new Prestige rung",
+        "text": "We climbed higher. People will notice us now.",
+        "face": "happy"
+      },
+      {
+        "about": "got better at Cooking",
+        "text": "And my stew finally tastes right, too!",
+        "face": "happy"
+      },
+      {
+        "about": "worked at the Farm",
+        "text": "I... the farm went fine, I think.",
+        "face": "neutral"
+      }
+    ],
+    "bad": []
+  },
+  {
+    "order": "face first",
+    "week": 5,
+    "speakers": [
+      {
+        "about": "saw Edda Ember leave the company",
+        "text": "Edda Ember left. Took her gear and went.",
+        "face": "serious"
+      },
+      {
+        "about": "wanted to level up but Morale is too low"
+      },
+      {
+        "about": "found a fine potential recruit",
+        "text": "Maybe... I found someone good. Could we hire them?",
+        "face": "happy"
+      }
+    ],
+    "bad": [
+      "n2"
+    ]
+  },
+  {
+    "order": "face first",
+    "week": 6,
+    "speakers": [
+      {
+        "about": "came home hurt, a broken arm",
+        "text": "Broke my arm. Still better than losing.",
+        "face": "serious"
+      },
+      {
+        "about": "saw the Smithy built",
+        "text": "Ines, rest up! The Smithy's finally standing, though!",
+        "face": "happy"
+      },
+      {
+        "about": "took a Lore lesson",
+        "text": "I learned a little. Maybe it helped.",
+        "face": "neutral"
+      },
+      {
+        "about": "rested in the sickbed",
+        "text": "Sickbed's boring! I'm ready to fight!",
+        "face": "serious"
+      }
+    ],
+    "bad": []
+  }
+]

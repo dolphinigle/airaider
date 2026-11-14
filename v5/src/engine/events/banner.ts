@@ -69,7 +69,7 @@ function lines(s: GameState, d: EventDef, note?: string): Pick<EventBanner, 'eff
     case 'washedRoad': {
       const n = s.quest.market.length;
       return {
-        effects: [`The Market holds ${r1(E.washedRoadKeep * 100)}% of its stock (${n} wares this week) and no premium tickets. Selling works as always.`],
+        effects: [`The Market holds ${r1(E.washedRoadKeep * 100)}% of its stock (${n} wares this week) and no premium Unknowns. Selling works as always.`],
         target: { screen: 'market' },
       };
     }
