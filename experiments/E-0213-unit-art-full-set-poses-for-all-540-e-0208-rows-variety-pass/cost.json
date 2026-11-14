@@ -27206,5 +27206,68 @@
    "total_tokens": 4112
   },
   "cost": 0.03558
+ },
+ {
+  "at": "2026-11-14T16:37:06.226Z",
+  "run": "wolf2",
+  "tag": "sheet-wolfkin-man/two-handed-heavy",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3730,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1874
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4108
+  },
+  "cost": 0.03556
+ },
+ {
+  "at": "2026-11-14T16:37:47.993Z",
+  "run": "wolf3",
+  "tag": "splash-wolfkin-man/two-handed-heavy",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 904,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 904
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1343
+  },
+  "cost": 0.01769
+ },
+ {
+  "at": "2026-11-14T16:38:13.448Z",
+  "run": "wolf3",
+  "tag": "sheet-wolfkin-man/two-handed-heavy",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3730,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1874
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4108
+  },
+  "cost": 0.03556
  }
 ]

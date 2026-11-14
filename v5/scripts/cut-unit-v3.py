@@ -65,6 +65,11 @@ def unline(rgba):
     lab, n = ndimage.label((yel | near) & band); out = rgba.copy()
     for i, sl in enumerate(ndimage.find_objects(lab), 1):
         if sl[0].start >= y - 6 and sl[0].stop <= y + 7 and sl[0].stop - sl[0].start <= 9: out[lab == i, 3] = 0
+    # what is left of the dashes: their dark outline, as loose bits (1 to 40 px) wholly inside the band; anything bigger or reaching
+    # out of the band (an ear, a hair tip, a juggled apple) is the figure and stays
+    lab, n = ndimage.label(out[..., 3] > 40)
+    for i, sl in enumerate(ndimage.find_objects(lab), 1):
+        if sl[0].start >= y - 9 and sl[0].stop <= y + 10 and (lab[sl] == i).sum() < 120: out[lab == i, 3] = 0
     return out
 
 def specks(rgba):
