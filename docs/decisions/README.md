@@ -608,4 +608,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0626](D-0626-a-merc-also-has-a-line-for-being-given-an-item-a-relic-to-we.md) | A merc also has a line for being given an item (a relic to wear or for its room) | accepted | designer | 2026-11-14 |
 | [D-0627](D-0627-the-ai-picks-each-end-of-week-speaker-s-expression.md) | The AI picks each end-of-week speaker's expression | accepted | designer | 2026-11-14 |
 | [D-0628](D-0628-ending-the-week-asks-for-confirmation-showing-the-job-distri.md) | Ending the week asks for confirmation, showing the job distribution and the expected gain and loss | accepted | designer | 2026-11-14 |
+| [D-0629](D-0629-more-end-of-week-reactions-shortages-requests-events-seasons.md) | More end-of-week reactions: shortages, requests, events, seasons, named Prestige standings, and up to six speakers on a big occasion | accepted | designer | 2026-11-14 |
 <!-- index:end -->
