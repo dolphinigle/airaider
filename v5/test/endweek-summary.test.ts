@@ -1,0 +1,48 @@
+// D-0628: the End week confirmation's content (endWeekSummary) is the Week plan's lanes and warnings and previewWeek's gold and goods,
+// read without changing the state; the text UI prints the same summary.
+import { describe, expect, it } from 'vitest';
+import { endWeekSummary, newGame, previewWeek, weekPlan, type GameState } from '../src/engine';
+import { makeBuilding } from '../src/engine/base';
+import { endWeekText } from '../src/cli/screens/contracts';
+
+function fixture(): GameState {
+  const s = newGame({ seed: 179772 });
+  s.screen = { name: 'base' };
+  s.stock = { wood: 10, vegetables: 10 };
+  ['Work Yard', 'Workshop'].forEach((name, i) => {
+    const b = s.base.buildings[name] ??= makeBuilding(name, i + 3), m = s.roster.mercs[i]!;
+    b.jobs[0]!.workers = [m.id];
+  });
+  return s;
+}
+
+describe('End week summary (D-0628)', () => {
+  it('lanes, warnings, gold and the changing goods come from the engine views, the state unchanged', () => {
+    const s = fixture(), before = JSON.stringify(s), w = endWeekSummary(s), plan = weekPlan(s), e = previewWeek(s);
+    expect(JSON.stringify(s)).toBe(before);
+    // every unit sits in exactly one lane, the lanes in the Week plan's order
+    expect(w.lanes.flatMap(l => l.rows.map(r => r.unit)).sort()).toEqual(plan.rows.map(r => r.unit).sort());
+    expect(w.lanes.find(l => l.kind === 'work')!.rows.length).toBe(plan.counts.work);
+    expect(w.idle).toBe(plan.counts.idle);
+    expect(w.idle).toBeGreaterThan(0);
+    expect(w.warnings).toEqual(plan.warnings);
+    expect(w.gold).toEqual({ before: e.gold.before, after: e.gold.after, change: e.gold.change, wages: e.wages, income: e.gold.change + e.wages });
+    // each listed good is previewWeek's line; short goods first, then the biggest change
+    for (const g of w.goods) {
+      const f = e.goods.find(x => x.good === g.good);
+      if (f) expect([g.made, g.used, g.net, g.after]).toEqual([f.made, f.used, f.net, f.after]);
+    }
+    expect(w.goods.length).toBeGreaterThan(0);
+    for (let i = 1; i < w.goods.length; i++) {
+      const a = w.goods[i - 1]!, b = w.goods[i]!;
+      expect(Number(a.short) > Number(b.short) || (a.short === b.short && Math.abs(a.net) >= Math.abs(b.net))).toBe(true);
+    }
+  });
+  it('the text UI prints the lanes with names, the gold, the goods and the confirm word', () => {
+    const s = fixture(), w = endWeekSummary(s), text = endWeekText(s).join('\n');
+    for (const l of w.lanes) expect(text).toContain(`${l.name}${l.kind === 'idle' ? ' (!)' : ''} ${l.rows.length}: ${l.rows.map(r => r.name).join(', ')}`);
+    expect(text).toMatch(/Gold \d+ -> -?\d+/);
+    for (const g of w.goods) expect(text).toContain(`  ${g.good}: made`);
+    expect(text).toContain('do end yes');
+  });
+});

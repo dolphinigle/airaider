@@ -70,6 +70,7 @@ await click('.tile.add');
 await shot('base-build');
 await page.keyboard.press('Escape'); // the Build palette is a drawer
 await click('button:has-text("End week")');
+await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week asks first
 await page.waitForSelector('.qstage');
 await page.waitForTimeout(2600);
 await shot('run-travel', false);

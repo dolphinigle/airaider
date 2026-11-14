@@ -77,6 +77,7 @@ await page.waitForTimeout(300);
 await shot('squad');
 await click('[data-testid="squad-send"]'); await page.waitForSelector('.tile');
 await click('button:has-text("End week")');
+await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week asks first
 const caught = sel => page.waitForFunction(q => !!document.querySelector(q), sel, { polling: 'raf', timeout: 20000 }).then(() => true, () => false);
 await page.waitForSelector('.qstage .actor', { timeout: 30000 });
 if (await caught('.qspeech .face')) { await page.waitForTimeout(250); await page.screenshot({ path: join(OUT, 'battle-speech.png') }); console.log('speaker pose:', await page.evaluate(() => document.querySelector('.actor:has(.qspeech)')?.className)); } else console.log('no stage speech caught');

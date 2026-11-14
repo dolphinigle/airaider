@@ -50,6 +50,7 @@ await click('[data-testid="squad-fill"]');
 await click('[data-testid="squad-send"]');
 await page.waitForSelector('.tile');
 await click('button:has-text("End week")');
+await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week asks first
 await page.waitForSelector('.qstage');
 await page.waitForSelector('.r-atk', { timeout: 30000 }); // the fight's stage is up
 const mercs = await page.locator('.actor.merc').count(), foes = await page.locator('.actor.foe').count();

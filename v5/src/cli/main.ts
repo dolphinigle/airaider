@@ -12,6 +12,7 @@ import { baselineBench } from './bench-cache';
 import { availableParallelism } from 'node:os';
 import { calib, curve } from './calib';
 import { eventLine, openByName, renderScreen, textChoices } from './screen';
+import { endWeekText } from './screens/contracts';
 import { aiOptions, printAiLog, renderPrompts, settleAi } from './ai';
 import type { AiOptions } from '../ai/index';
 
@@ -20,7 +21,7 @@ const DEFAULT_SAVE = resolve(ROOT, 'saves/cli.json');
 const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli show [screen] [--json]            the open screen, or open a screen by name (jobs, needs …); --json: the whole state
        cli show research [<group>|<building>|boosts [cost|building] [affordable]|all]   Research's outline, a group's or a building's panels, the gold sinks, or everything (D-0462)
-       cli do <id or number...>              apply choices in a row, then show
+       cli do <id or number...>              apply choices in a row, then show (End week asks first: `do end` shows the week's summary, `do end yes` ends it)
        cli auto --weeks N [--quiet false] [--ignore]   the auto-player plays N whole weeks (--ignore: it ignores the pens and the forge, BT-011)
        cli bench --seeds N --weeks N [--from S] [--set k=v,k2=v2] [--profile spread|quest|requests] [--ignore] [--dump file.json] [--quick|--full] [--jobs N] [--baseline <commit>]   the balance bench: seeds S..S+N-1 (S 1) offline, progress metrics (balance.md §2); the profile is the auto-player's gold-avenue spec (BT-009); --ignore plays a player who ignores the pens and the forge (BT-011); --quick seeds 1-2 x 60 wk and seed 1 x 120 (the prototype default; --seeds/--from/--weeks ignored), --full 8 x 120 (on request); --jobs seeds in parallel (default min(3, cores-1)); --baseline the same bench of another commit, cached (bench.ts header)
        cli calib --seeds N --weeks N [--every 3] [--runs 40] [--node-runs 6] [--from S] [--set k=v]   shown odds against the real run (calibration bins)
@@ -129,9 +130,14 @@ async function main(): Promise<void> {
     case 'do':
       s = load(path);
       if (!rest.length) throw new Error('do <choice id or number> [...]');
-      for (const key of rest) {
-        const c = find(textChoices(s), key);
-        if (!c) { console.log(`! No choice "${key}" now.`); break; }
+      for (let i = 0; i < rest.length; i++) {
+        const c = find(textChoices(s), rest[i]!);
+        if (!c) { console.log(`! No choice "${rest[i]}" now.`); break; }
+        // D-0628: End week asks first: `do end` prints the week's summary and stops; `do end yes` ends it
+        if (c.cmd.t === 'endWeek') {
+          if (rest[i + 1] !== 'yes') { save(path, s); console.log(endWeekText(s).join('\n')); return; }
+          i++;
+        }
         s = await play(s, c);
       }
       save(path, s);
