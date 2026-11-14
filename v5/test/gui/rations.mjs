@@ -79,6 +79,7 @@ check((await page.locator('[data-testid="goods-table"] .rp-more').count()) === 0
 // 3. one week from the base (nobody away): the stock moves
 const before = await page.locator('[data-testid="ration-Drink"]').innerText();
 await click('button:has-text("End week")');
+await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week asks first
 await page.waitForSelector('button:has-text("Next week ▸")');
 await shot('report-panel');
 await click('button:has-text("Next week ▸")');

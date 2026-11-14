@@ -3,7 +3,7 @@
 import type { GameState, Offer } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import {
-  OFFICE, P, unitStar, baseLevel, captiveDear, captiveMatches, captiveNear, captivePrice, boardSize, closedReason, loanCandidates, loanCost, payFactor, relicMatches, starText, supplyUnit, unknownValue, weekPlan, effLevelText,
+  OFFICE, P, unitStar, baseLevel, captiveDear, captiveMatches, captiveNear, captivePrice, boardSize, closedReason, loanCandidates, loanCost, payFactor, relicMatches, starText, supplyUnit, unknownValue, weekPlan, effLevelText, endWeekSummary,
 } from '../../engine/index';
 import { r1, type Render } from './common';
 
@@ -60,5 +60,19 @@ const WEEKPLAN: Render = s => {
   } else out.push('No warnings: everyone has something to do and every need is covered.');
   return out;
 };
+
+/** D-0628: what `do end` prints before the week ends (the GUI popup's content): each lane with its units' names, the warnings, the
+ *  expected gold, every good that changes (short ones first, marked SHORT, then the biggest change), and how to confirm. */
+export function endWeekText(s: GameState): string[] {
+  const w = endWeekSummary(s), g = w.gold, sg = (n: number): string => `${n > 0.05 ? '+' : n < -0.05 ? '-' : ''}${r1(Math.abs(n))}`;
+  return [
+    `End week ${s.week}? Jobs this week:`,
+    ...w.lanes.map(l => `  ${l.name}${l.kind === 'idle' ? ' (!)' : ''} ${l.rows.length}: ${l.rows.map(r => r.name).join(', ')}`),
+    ...(w.warnings.length ? [`  Warnings: ${w.warnings.map(x => x.text).join(' · ')}`] : []),
+    `Expected (quest pay and casualties not counted): Gold ${r1(g.before)} -> ${r1(g.after)} (${sg(g.change)}: income ${sg(g.income)}, wages -${r1(g.wages)})`,
+    ...(w.goods.length ? w.goods.map(x => `  ${x.good}: made ${r1(x.made)} · used ${r1(x.used)} · net ${sg(x.net)} · after ${r1(x.after)}${x.short ? ' · SHORT' : ''}`) : ['  No goods change this week.']),
+    'Confirm: do end yes (or the end number then yes) · anything else keeps planning.',
+  ];
+}
 
 export const CONTRACT_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = { contracts: CONTRACTS, weekplan: WEEKPLAN };

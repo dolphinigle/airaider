@@ -29,6 +29,7 @@ import { Prestige } from './screens/Prestige';
 import { Training } from './screens/Training';
 import { Contracts } from './screens/Contracts';
 import { WeekPlan } from './screens/WeekPlan';
+import { EndWeekConfirm } from './screens/EndWeekConfirm';
 import { Pens } from './screens/Pens';
 import type { ScreenProps } from './screens/props';
 import { TipLayer } from './icons';
@@ -123,9 +124,9 @@ export function App() {
   // End week waits for the planned run's AI call (the designer, 2026-11-09), at most END_WAIT_MS; with the AI off nothing waits
   const [aiWait, setAiWait] = useState(false);
   const waiting = useRef(false);
-  const send = useCallback((c: Choice) => {
+  const endNow = useCallback((c: Choice) => {
     const g = gameRef.current;
-    if (c.cmd.t !== 'endWeek' || !g || !ai.pending(g)) { sendNow(c); return; }
+    if (!g || !ai.pending(g)) { sendNow(c); return; }
     if (waiting.current) return;
     waiting.current = true; setAiWait(true);
     void ai.wait(g, END_WAIT_MS).then(() => {
@@ -134,6 +135,11 @@ export function App() {
       if (again && now.screen.name === g.screen.name) sendNow(again);
     });
   }, [ai, sendNow]);
+  // D-0628: End week asks first; the popup's Confirm ends it as above, Back closes it
+  const [asking, setAsking] = useState<Choice | null>(null);
+  const send = useCallback((c: Choice) => { if (c.cmd.t === 'endWeek') setAsking(c); else sendNow(c); }, [sendNow]);
+  const closeAsk = useCallback(() => setAsking(null), []);
+  const confirmEnd = useCallback(() => { const a = asking; setAsking(null); if (a) endNow(a); }, [asking, endNow]);
 
   const closePull = useCallback(() => setPull(null), []);
   // D-0547: the week the event card was put away for (the shell's own state, not the save: a reload shows it again)
@@ -182,6 +188,7 @@ export function App() {
       <ToastLayer />
       {pull && <PullScreen s={game} events={pull} onClose={closePull} />}
       {weekOpen && keyEv && <KeyEventPopup key={keyEv.id} s={game} b={keyEv} cs={cs} send={send} onDone={() => setKeyTick(x => x + 1)} />}{/* D-0603: a key event first */}
+      {asking && weekOpen && <EndWeekConfirm s={game} cs={cs} send={send} act={act} onConfirm={confirmEnd} onClose={closeAsk} />}
       <EventIntro s={game} open={weekOpen && !keyEv && introDone !== introKey} onClose={closeIntro} />{/* D-0547: the week's event card, once a week */}
       <TipLayer />
     </div>

@@ -3,7 +3,7 @@
 // the one on its base tile). A pure read of the engine's weekPlan(): each card's facts are the warning's fields, its sentence is
 // the card's tip (D-0467).
 
-import { NEED_GLYPH, buildingKey, hungerPreview, weekPlan, type PlanKind, type PlanRow, type PlanWarning } from '../../engine/index';
+import { NEED_GLYPH, PLAN_LANES as LANES, buildingKey, hungerPreview, weekPlan, type PlanRow, type PlanWarning } from '../../engine/index';
 import type { Choice, Merc } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import { goodIcon, unitById } from '../look';
@@ -13,13 +13,6 @@ import { ChoiceBtn } from '../ui';
 import { ScreenHead } from './common';
 import type { ScreenProps } from './props';
 import './weekplan.css';
-
-/** The lanes, in the order the brief lists them: icon and name (the name is the lane's tip and its one word). */
-const LANES: { kind: PlanKind; icon: string; name: string }[] = [
-  { kind: 'quest', icon: '⚔️', name: 'Quest' }, { kind: 'work', icon: '🔨', name: 'Working' }, { kind: 'teach', icon: '🎓', name: 'Teaching' },
-  { kind: 'study', icon: '📖', name: 'Studying' }, { kind: 'rest', icon: '🛏️', name: 'Resting' }, { kind: 'loan', icon: '🤝', name: 'On loan' },
-  { kind: 'idle', icon: '💤', name: 'Idle' },
-];
 
 /** The fix button's one word, by where the fix is (the destination is in its tip). */
 function fixWord(w: PlanWarning): string {
@@ -56,7 +49,7 @@ function head(w: PlanWarning): { icon: string; title: string; tone: 'bad' | 'war
 }
 
 /** A unit's face: a click opens its card popup (D-0545). */
-function Face({ m, row, mark, size = 'sm', badges = [] }: { m: Merc; row?: PlanRow; mark?: string; size?: 'xs' | 'sm'; badges?: BadgeSpec[] }) {
+export function Face({ m, row, mark, size = 'sm', badges = [] }: { m: Merc; row?: PlanRow; mark?: string; size?: 'xs' | 'sm'; badges?: BadgeSpec[] }) {
   const away = row?.kind === 'quest' || row?.kind === 'loan';
   const at = row?.building && (row.kind === 'work' || row.kind === 'rest') ? row.building : null;
   const where = at ? ((JOBS[at]?.length ?? 0) > 1 ? `${at}: ${row!.job}` : at) : row && row.kind !== 'quest' && (row.kind !== 'idle' || row.building) ? row.what : null;
@@ -70,7 +63,7 @@ function Face({ m, row, mark, size = 'sm', badges = [] }: { m: Merc; row?: PlanR
   );
 }
 
-function Alert({ w, fix, s, cs, act, send, calendar }: { w: PlanWarning; fix: Choice | undefined; calendar: string } & Pick<ScreenProps, 's' | 'cs' | 'act' | 'send'>) {
+export function Alert({ w, fix, s, cs, act, send, calendar }: { w: PlanWarning; fix: Choice | undefined; calendar: string } & Pick<ScreenProps, 's' | 'cs' | 'act' | 'send'>) {
   const h = head(w);
   const units = (w.units ?? []).map(id => unitById(s, id)).filter((m): m is Merc => !!m);
   return (

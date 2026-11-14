@@ -1,0 +1,76 @@
+// D-0628: End week asks first. The popup shows the Week plan's lanes (faces under each activity, a count; Idle stands out), its
+// warnings as one row of the alert cards, and the week's expected gold and goods (made, used, net, after; a short good red). A pure
+// read of the engine's endWeekSummary (weekPlan, previewWeek, stockView); Confirm (Enter) ends the week, Back (Esc, outside) closes.
+
+import { useEffect } from 'react';
+import { endWeekSummary, type EndWeekGood } from '../../engine/index';
+import type { Merc } from '../../engine/types';
+import { cap, unitById } from '../look';
+import { GoodIcon } from '../GoodIcon';
+import { Chip, Modal, num, tip } from '../kit';
+import { Alert, Face } from './WeekPlan';
+import type { ScreenProps } from './props';
+import './weekplan.css';
+import './endweek.css';
+
+const signed = (n: number): string => `${n > 0.05 ? '+' : ''}${num(n)}`;
+
+function GoodRow({ g }: { g: EndWeekGood }) {
+  return (
+    <div className={`ew-good${g.short ? ' short' : ''}`} data-testid="ew-good" data-good={g.good}
+      {...tip([cap(g.good), `made ${num(g.made)} · used ${num(g.used)}`, `stock ${num(g.stock)} → ${num(g.after)}`, g.short ? (g.stock <= 1e-9 ? 'out' : g.weeks != null ? `runs short: lasts ${g.weeks} wk` : 'short for the needs') : null])}>
+      <span className="ew-gic" aria-hidden="true"><GoodIcon good={g.good} /></span>
+      <span className="ew-gname">{cap(g.good)}</span>
+      <b className={`ew-net ${g.net > 0.05 ? 'up' : g.net < -0.05 ? 'down' : ''}`}>{signed(g.net)}</b>
+      <span className="ew-after">→ {num(g.after)}</span>
+    </div>
+  );
+}
+
+export function EndWeekConfirm({ s, cs, send, act, onConfirm, onClose }: Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'> & { onConfirm: () => void; onClose: () => void }) {
+  const w = endWeekSummary(s), gold = w.gold;
+  // Enter confirms (a focused button keeps its own Enter: Back on Back)
+  useEffect(() => {
+    const key = (e: KeyboardEvent): void => { if (e.key === 'Enter' && !(e.target instanceof HTMLButtonElement)) { e.preventDefault(); onConfirm(); } };
+    document.addEventListener('keydown', key);
+    return () => document.removeEventListener('keydown', key);
+  }, [onConfirm]);
+  return (
+    <Modal open onClose={onClose} title={`End week ${s.week}?`} icon="🗓️" wide testid="endweek-confirm">
+      <div className="ew-body">
+        <section className="ew-sec" data-testid="ew-lanes">
+          <div className="ew-lanes">
+            {w.lanes.map(l => (
+              <div key={l.kind} className={`ew-lane${l.kind === 'idle' ? ' idle' : ''}`} data-testid={`ew-lane-${l.kind}`} >
+                <header className="ew-lhead" {...tip([l.name, `${l.rows.length}`])}><span aria-hidden="true">{l.icon}</span><span>{l.name}</span><b>{l.rows.length}</b></header>
+                <div className="ew-faces">{l.rows.map(r => { const m = unitById(s, r.unit) as Merc | undefined; return m ? <Face key={r.unit} m={m} row={r} size="xs" /> : null; })}</div>
+              </div>
+            ))}
+          </div>
+          {w.warnings.length > 0 && <div className="wp-alerts ew-alerts" data-testid="ew-alerts">
+            {w.warnings.map((x, i) => <Alert key={i} w={x} fix={undefined} s={s} cs={cs} act={act} send={send} calendar={w.calendar} />)}
+          </div>}
+        </section>
+        <section className="ew-sec" data-testid="ew-gold">
+          <div className="ew-gold">
+            <span className="ew-key" {...tip(['Gold after this week', `${num(gold.before)} → ${num(gold.after)}`, 'quest pay comes on top'])}>
+              <span aria-hidden="true">🪙</span> {num(gold.before)} → <b>{num(gold.after)}</b>
+              <span className={`ew-net ${gold.change > 0 ? 'up' : gold.change < 0 ? 'down' : ''}`}>{signed(gold.change)}</span>
+            </span>
+            {gold.income !== 0 && <Chip size="sm" icon="💰" text={`income ${signed(gold.income)}`} tone="gold" tip={['Income at home this week', 'loans and home work; quest pay comes on top']} />}
+            <Chip size="sm" icon="👛" text={`wages −${num(gold.wages)}`} tone={gold.after < 0 ? 'bad' : 'plain'} tip={['Wages paid at End week']} />
+          </div>
+        </section>
+        <section className="ew-sec" data-testid="ew-goods">
+          {w.goods.length
+            ? <div className="ew-goods">{w.goods.map(g => <GoodRow key={g.good} g={g} />)}</div>
+            : <p className="ew-none">📦 No goods change this week</p>}
+        </section>
+      </div>
+      <footer className="ew-acts">
+        <button type="button" className="btn" data-testid="ew-back" onClick={onClose}>← Back</button>
+        <button type="button" className="btn go big" data-testid="ew-confirm" onClick={onConfirm}>End week ▸</button>
+      </footer>
+    </Modal>
+  );
+}

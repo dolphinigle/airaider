@@ -79,6 +79,8 @@ Brief; detail in [mercs.md](mercs.md) and [base.md](base.md).
 
 Before End week, **Stock** shows this week’s forecast in its existing Made / wk and Used / wk columns, with Net and After columns (D-0351). Alongside it: Prestige held and change, wages and gold afterward, and each good’s production, use, net change and stock afterward. It follows current staffing, quest absences, targets, recipes, toggles and needs using the same home-resolution rules. Quest rewards and casualties can change the final outcome. GUI and CLI share the engine preview; reading it changes no save or RNG.
 
+**End week asks first** (D-0628). Pressing End week opens a confirmation: the Week plan's lanes (each activity's icon, name, count and faces; the Idle lane outlined when anyone is in it), the plan's warnings as one row of its alert cards, then the expected gold (before → after, home income and wages; quest pay comes on top) and every good that changes this week (made, used, net, stock after), short goods first in red, then the biggest change. Confirm (Enter) ends the week as before, including the wait for the squad's AI lines; Back (Esc, a click outside) keeps planning. The text UI prints the same summary on `do end` and ends the week on `do end yes`. It is one read, `endWeekSummary` (weekPlan, previewWeek, stockView); the engine's endWeek command and the auto-player are unchanged.
+
 ## Unmet needs and negative gold
 
 - **Nobody leaves over Morale or gold** (only a Food or Drink shortfall makes a merc leave, D-0426, D-0449). A merc whose Morale supports only a lower level works and fights with every skill capped at that level; HP and the merc's level stay. It lifts as soon as Morale recovers (D-0298).

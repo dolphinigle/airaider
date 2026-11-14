@@ -77,6 +77,9 @@ export type { EventBanner, EventChip, EventDef } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, planRunRequest, starText } from './text';
 export { mercCardLine, greetingOf, rewardComment, reportComment, reportTalk, type ReportTalk } from './quest/dialogue';
 export { weekNotes } from './week/notes';
+// D-0628 (week/summary.ts): the End week confirmation's content, both UIs
+export { PLAN_LANES, endWeekSummary } from './week/summary';
+export type { EndWeekGood, EndWeekLane, EndWeekSummary } from './week/summary';
 
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts'> = {

@@ -76,6 +76,7 @@ async function play(aiOn) {
   if (aiOn && runCalls.length !== 1) fail(`confirming the plan should start one run call, saw ${runCalls.length}`);
   const tClick = Date.now();
   await page.locator('button:has-text("End week")').first().click();
+  await page.locator('[data-testid="ew-confirm"]').click(); // D-0628: End week asks first
   if (aiOn) {
     if (!(await page.locator('[data-testid="end-wait"]').count())) fail('End week shows no spinner while the run call is out');
     await page.screenshot({ path: join(OUT, 'aitiming-wait.png') });

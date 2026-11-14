@@ -1,0 +1,27 @@
+/* D-0628: the End week confirmation (the kit's Modal): the lanes, the warnings row, gold, the goods that change. Tokens only. */
+.ew-body { display: grid; gap: var(--s3); }
+.ew-sec { display: grid; gap: var(--s2); }
+.ew-lanes { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.ew-lane { display: grid; gap: var(--s1); padding: var(--s1) var(--s2); background: var(--card); border: 1px solid var(--edge); border-radius: var(--r); min-width: 0; }
+.ew-lane.idle { border: 2px solid var(--gold); background: var(--warn-soft); }
+.ew-lhead { display: flex; align-items: center; gap: var(--s1); font: 600 var(--t-sm) var(--body); color: var(--ink); }
+.ew-lhead > span:first-child { font-family: "Game Emoji", var(--body); }
+.ew-lhead b { font: 700 var(--t-md) var(--mono); color: var(--muted); margin-left: var(--s1); }
+.ew-lane.idle .ew-lhead b { color: var(--gold); }
+.ew-faces { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.ew-alerts { margin: 0; }
+.ew-gold { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.ew-key { display: inline-flex; align-items: baseline; gap: var(--s1); font: 600 var(--t-lg) var(--mono); color: var(--ink); }
+.ew-key > span:first-child { font-family: "Game Emoji", var(--body); }
+.ew-net { font: 700 var(--t-md) var(--mono); color: var(--muted); }
+.ew-net.up { color: var(--ok); } .ew-net.down { color: var(--bad); }
+.ew-goods { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: var(--s1); }
+.ew-good { display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: var(--s2); padding: var(--s1) var(--s2);
+  background: var(--card); border: 1px solid var(--edge); border-radius: var(--r); color: var(--ink); }
+.ew-good.short { border: 2px solid var(--bad); background: var(--bad-soft); }
+.ew-good.short .ew-gname, .ew-good.short .ew-after { color: var(--bad); font-weight: 700; }
+.ew-gic { font-size: var(--i-sm); line-height: 1; font-family: "Game Emoji", var(--body); }
+.ew-gname { font: 600 var(--t-sm) var(--body); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ew-after { font: 600 var(--t-sm) var(--mono); color: var(--muted); }
+.ew-none { margin: 0; color: var(--muted); }
+.ew-acts { display: flex; justify-content: flex-end; gap: var(--s2); padding-top: var(--s3); }
