@@ -86,7 +86,7 @@ export function previewWeek(s: GameState): WeekPreview {
 /** D-0353: the held snapshot and expected sources from the same simulation as Stock. */
 export function prestigeBreakdown(s: GameState) {
   const expected = previewWeek(s).prestige, inUse = prestigeInUse(s);
-  const names: Record<string, string> = { buildings: 'Buildings standing', upgrades: 'Enabled upgrades', relics: 'Placed relics' };
+  const names: Record<string, string> = { buildings: 'Buildings standing', relics: 'Placed relics' };
   const keys = [...new Set([...Object.keys(s.base.prestige.sources), ...Object.keys(expected.sources)])];
   return {
     held: s.base.prestige.held, inUse, free: s.base.prestige.held - inUse, expected: expected.held,

@@ -187,15 +187,13 @@ export function projectedPrestigeWp(s: GameState, away: string[]): Record<string
  * Prestige buildings' work points to count (this week's by default, as runHomeWork stored them; projectedPrestigeWp for next week). */
 export function prestigeContributions(s: GameState, wps: Record<string, Wp> = s.base.wp): { sources: Record<string, number>; details: Record<string, PrestigeDetail[]> } {
   const pr = P.prestige, bs = Object.values(s.base.buildings);
-  const upgradeEntries = s.base.prestige.entries.filter(e => e.kind === 'upgrade' && !e.disabled); // D-0292, D-0308: each upgrade owned
   const src: Record<string, number> = {
     ...(pr.perBuilding ? { buildings: bs.length * pr.perBuilding } : {}), // D-0363: no blanket Prestige for a standing building (perBuilding 0); a tuning run may set it back
-    upgrades: upgradeEntries.length * pr.perUpgrade,
+    // D-0606: no source for the upgrades owned (the blanket Prestige an upgrade is removed)
     relics: relicsInUse(s).reduce((a, r) => a + (r.star * pr.perRelicStar + traitPrestige(r)) * slotEff(s, r.slot!), 0), // balance.md: a placed relic gives its star (× its slot node's efficiency, D-0292); Gleaming +1 (D-0427)
   };
   const details: Record<string, PrestigeDetail[]> = {
     ...(pr.perBuilding ? { buildings: bs.map(b => ({ id: b.name, name: b.name, amount: pr.perBuilding })) } : {}),
-    upgrades: upgradeEntries.map(e => ({ id: e.id, name: e.label, amount: pr.perUpgrade })),
     relics: relicsInUse(s).map(r => {
       const slot = r.slot!;
       const where = slot.kind === 'building' ? slot.building : slot.kind === 'equip' ? `equipped by ${allUnits(s).find(u => u.id === slot.unit)?.name ?? 'a merc'}` : `${slot.kind === 'room' ? 'Dormitory room' : 'Captive Quarters cell'} ${slot.index + 1}`;

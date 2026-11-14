@@ -112,12 +112,12 @@ All sketches; the decision named is the one each number serves.
 | Source | Prestige held |
 |---|---|
 | ~~Each building standing~~ | 0: removed (D-0363, BT-001; was 3) |
-| Each upgrade owned that holds Prestige (each capped slot copy, room and cell; not an unlimited Job's slot, D-0455, nor a boost, D-0549: its entry holds Prestige and adds none) | 1 |
+| ~~Each upgrade owned that holds Prestige~~ | 0: removed (D-0606; was 1, each capped slot copy, room and cell) |
 | Each relic placed | its star (1–5) |
-| A **staffed** Prestige building | 13 × its tier + 26 × Σ worker W × (1 + building mods) ÷ the Job's max slots (BT-001, E-0101: was 10 and 20, the offset for the removed blanket 3) |
+| A **staffed** Prestige building | 14.5 × its tier + 26 × Σ worker W × (1 + building mods) ÷ the Job's max slots (BT-001, E-0101: was 10 and 20, the offset for the removed blanket 3; D-0606, E-0216: 13 → 14.5, the offset for the removed Prestige an upgrade) |
 | Unique bonus (not walked) | 20% × the building's max × x ÷ (x + k), k = the stat around week 120 |
 
-The Prestige ladder (D-0366, D-0367, E-0101): rung k at 30 + 11k + 0.5k² held, plus 16 from rung 1 on (30, 58, 70, 84, 98, 114 …; D-0478, E-0143: was 32; 30 is still above a lone staffed Library at 26 to 28 in weeks 1-4, so the baseline never pays it, and the Library plus two Prestige-holding buys reach it in weeks 2 to 4; the 16 puts rung 1 beyond the second Prestige source's lump), the first a 3★ recruit Unknown, then gold, goods, gold and a prize in a cycle, the prizes a relic, a captive and a recruit at 3★ rising ½★ a round to 4★, no Material (D-0426 item 4, D-0443 after D-0366, [prestige.md](prestige.md) "The ladder"; a captive prize pays a recruit before the pens); paid once, on the weekly recount. A maxed, well-staffed Prestige building holds about 220 plus its bonus (replaces prestige.md's "about 80"). Unstaffed, it holds nothing (D-0300).
+The Prestige ladder (D-0366, D-0367, E-0101): rung k at 30 + 11k + 0.5k² held, plus 16 from rung 1 on (30, 58, 70, 84, 98, 114 …; D-0478, E-0143: was 32; 30 is above a lone staffed Library in week 1 and, since D-0606 removed the Prestige an upgrade, the Library's growing worker reaches it in weeks 2 to 3 (E-0216; before, the Library plus two Prestige-holding buys did); the 16 puts rung 1 beyond the second Prestige source's lump), the first a 3★ recruit Unknown, then gold, goods, gold and a prize in a cycle, the prizes a relic, a captive and a recruit at 3★ rising ½★ a round to 4★, no Material (D-0426 item 4, D-0443 after D-0366, [prestige.md](prestige.md) "The ladder"; a captive prize pays a recruit before the pens); paid once, on the weekly recount. A maxed, well-staffed Prestige building holds about 220 plus its bonus (replaces prestige.md's "about 80"). Unstaffed, it holds nothing (D-0300).
 
 | Prestige cost | Value |
 |---|---|

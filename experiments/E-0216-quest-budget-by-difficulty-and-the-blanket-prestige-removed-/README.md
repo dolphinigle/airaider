@@ -2,12 +2,12 @@
 id: E-0216
 title: Quest budget by difficulty and the blanket Prestige removed: balance round
 date: 2026-11-14
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: What enemy budget by difficulty (D-0604, fights 3 / 2 / 2) keeps the quest odds and fight lengths where the game has them, and what Prestige building numbers restore the ladder's pace once the blanket Prestige an upgrade (D-0606) is gone?
-verdict:                  # one line, filled in when done: the answer
+verdict: Enemy budget 2.7 / 2.4 / 2.5 (boss share 1.2) with a squad of two at 1.06 keeps the odds and economy; buildingPerTier 14.5 and a disable-to-research habit restore the ladder without the upgrade Prestige
 decisions: [D-0604, D-0606]             # decisions it led to or proposed, e.g. [D-0005]
-commit:                   # the commit or tag of the code it ran on, if any
+commit: code/quest-budget (Part 1 685dd61e; Part 2 the commit after it)
 ---
 
 ## Question
@@ -84,10 +84,60 @@ At 1.06 the take mix and the early odds are main's; weeks 21-40 stay harder and 
 | stalls; pass lines | longest 1; 4 lines fail (seed 1) | longest 0; all pass | longest 1; all pass |
 
 Part 1's game path happens to miss seed 1's Prestige stall (its first quests differ), so the ladder reads near E-0207's healthy pace; the stall's cause is an auto-player habit (Part 2 below). Deaths 0 on the bench and in `games.ts`: an accepted miss (fewer fights, less attrition; the lever is hard's budget), the coordinator's ruling.
+### The seed-1 Prestige stall on main: an auto-player habit
+
+Main's seed 1 (`raw/main/v5/diag.ts`, the bench's spread profile): from week 10 to 56 it held 39 Prestige with 38 in use, its goal "research Garden" (5 Prestige) short of Prestige alone. The Library was its only Prestige building (33.9, flat: its mercs Morale-walled, and the Morale upgrades cost Prestige), and the gold piled to 6,000. At week 55 a Prestige dip disabled an entry (in use 38 → 35), the Garden was bought at 56, and the ladder paid ten rungs in four weeks. Not a rule wall: a player sitting at 1 free of 5 for the building that earns 50 a week switches an upgrade off for a week. The habit (`policy.ts prestigeAct`): when the goal is a Prestige building's research short of Prestige alone, and the newest entries that are no need's and not essential cover the gap, disable them one by one; while any entry is off, a Prestige building's research the free Prestige covers is bought before any re-enable. On main's code it breaks seed 1's stall at week 14 (the Garden and the Guild Hall at week 15, held 164). Two loops found on the way and closed: the goal's rank drops once the wall lifts, so a re-enable took the Prestige back (seed 1, week 26 and week 40, the bench's seed ending early); the fix is the buy-first clause and carrying the habit on any walled Prestige research while an entry is off (the pool plus the free Prestige is unchanged by one disable or enable, so it cannot ping-pong).
+
+### Part 2: D-0606, the blanket Prestige an upgrade removed
+
+`P.prestige.perUpgrade` and the `upgrades` source are deleted (`base/week.ts prestigeContributions`, the breakdown's name in `week/index.ts`); the Prestige screen's tile and the Research screen's "◆ held" line for a plain upgrade go with the source (both read the engine's count). An upgrade's Prestige cost (in use) is unchanged. The habit above is in every row. Quick bench (`raw/p2-*-bench.txt`):
+
+| buildingPerTier / buildingPerW | first rung (seeds 1, 2) | rungs at 60 / at 120 | Prestige-walled share (2 x 60 / 1 x 120) | quest gold wk 1-30 / 31-60 (2 x 60) | pass lines |
+|---|---|---|---|---|---|
+| Part 1 (upgrades still +1) | wk 3, 2 | 30, 28 / 43 | 12, 26 / 7% | 329 / 720 | all |
+| 13 / 26 (removed, no refit) | wk 4, 2 | 23, 23 / 39 | 15, 24 / 8% | 277 / 652 | gold-short line fails on 2 x 60 |
+| 14.5 / 29 | wk 1, 1 | 28, 27 / 38 | 29, 17 / 14% | 292 / 646 | gold-short line fails on 2 x 60 |
+| 14.5 / 26 (before the habit's second loop fix) | wk 3, 2 | 25, 30 / 37 | 11, 16 / 6% | 253 / 753 | all |
+| **14.5 / 26, final habit** | wk 3, 2 | 22, 30 / 40 | 7, 16 / 4% | 253 / 744 | gold-short line on 2 x 60 seed 1 (54% against 60%; 67% on its 120 weeks) |
+| 14.5 / 27 | (seed 1 looped at week 40; the loop fix came after) | | | | |
+
+14.5 / 26: buildingPerTier carries the restoration because a tier part sits idle at week 1 (a lone staffed Library at 28.8, under the first rung's 30) and grows with every tier step later; raising buildingPerW too put the Library over 30 in week 1. Rungs by 60 25 and 30 (E-0207's 29, 28: −14% and +7%, mean −4%), by 120 37 (40: −8%).
+
+### Final round (everything in: Part 1, the habit, Part 2 at 14.5 / 26)
+
+**Quest lines** (`games.ts` seeds 1-4 x 60, raw `raw/final-games.txt`; board = the bench's weeks 41-80 on 2 x 60):
+
+| | main bdc6729b | final |
+|---|---|---|
+| quests won easy / medium / hard (taken) | 92 / 90 / 93% (38 / 120 / 81) | 100 / 91 / 87% (57 / 112 / 70) |
+| normal fight / boss fight, mean s | 14.3 / 21.1 | 12.6 / 17.4 |
+| easy / medium / hard normal fight s | 14.7 / 13.0 / 15.4 | 11.5 / 13.3 / 13.4 |
+| the clock reached, normal / boss (no Spirit) | 2% / 3% (0 / 2%) | 0% / 1% (0 / 0%) |
+| shown odds all weeks (games.ts) e / m / h | 92 / 77 / 37% | 95 / 80 / 38% |
+| board odds wk 41-80 (bench 2 x 60) e / m / h | 86 / 56 / 17% | 96 / 86 / 67% |
+| deaths per 100 weeks (games.ts / bench) | 2.1 / 1.7 and 3.3 | 0 / 0 |
+
+**Economy and Prestige** (quick bench, raw `raw/p2-final-bench.txt`):
+
+| | main bdc6729b | final | E-0207's healthy rows |
+|---|---|---|---|
+| first rung (seeds 1, 2) | wk 3, wk 2 | wk 3, wk 2 | wk 2, wk 3 |
+| rungs at 60 (2 x 60) / at 120 (1 x 120) | 11, 31 / 34 | 22, 30 / 40 | 29, 28 / 40 |
+| Prestige-walled share of blocked weeks (2 x 60 / 1 x 120) | 90%, 20% / 69% | 7%, 16% / 4% | |
+| quest gold a week wk 1-30 / 31-60 (2 x 60) | 302 / 563 | 253 / 744 | 284 / 791 |
+| quest gold a week wk 1-30 / 31-60 / 61-90 / 91-120 (1 x 120) | 210 / 166 / 588 / 962 | 226 / 687 / 1256 / 1405 | |
+| stalls; pass lines | longest 1; 4 lines fail | longest 0; the gold-short line on one 60-week seed | longest 1; all pass |
+
+**Class parity** (`balance.ts --runs 300 --parity --place`, raw `raw/final-parity*.txt`): at E-0207's per-fight foe scale (0.97) every cell reads as E-0207's merged and tuned table (L5 Melee 57, Ranged 55, Magic 63, 2 Melee + Spirit 56, Melee + 2 Spirit 43%; L12 75 / 74 / 79 / 74 / 57%; the orders 73 / 41% and 92 / 59%; each trait's class ahead). At a hard quest's normal fight (`--scale 1.136`, the same levels): L5 Melee 25, Ranged 24, Magic 29, 2 Melee + Spirit 26, Melee + 2 Spirit 19%; L12 37 / 40 / 42 / 41 / 30%: the one-class squads within 5 points, two Melee + Spirit with three Melee, each trait's class still ahead (Swarm Magic 42 against 2-9%, Evasive Ranged 24 against 1-7%, Regenerating Magic 22 against 0%). The stronger hard fights break no parity line.
+
+**Drops on hard quests:** the count is unchanged (P.quest.drops 1 / 2 / 3) and so is the reward budget; a hard quest's three drops now fill its three nodes (the boss's node, the other fight, the check), where they sat on three of six. Its gold is split over two fights, not four (more banked per fight won, a larger share kept on a retreat after the first). Hard has one check, not two, so its check gold swings less.
+
+**Misses:** deaths 0 (target 0.8 to 2.5; the coordinator's accepted miss: fewer fights, less attrition; the lever is hard's budget). Rungs by 60 on seed 1 22 against E-0207's 29 (seed 2 30; the mean 26 against 28.5, −9%, inside the bench's noise). The gold-short pass line on seed 1's 60 weeks, 54% against over 60% (it passes on the same seed's 120 weeks, 67%; main fails it at 2% and 44%). Medium won 100% on the 1 x 120 Part 1 bench (32 taken; 95% in the final).
+
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+A quest's difficulty now lives in one enemy budget a difficulty (easy 2.7, medium 2.4, hard 2.5 plain fights at the card's level, the boss fight 1.2 shares), with 3 / 2 / 2 fights; with a squad of two's foes 1.12 → 1.06 the odds, fight lengths and economy sit where main had them (hard a little easier late, harder in weeks 21-40). The blanket Prestige an upgrade is gone, buildingPerTier 13 → 14.5 restores the ladder (22, 30 / 40 rungs), and an auto-player habit (switch an upgrade off to afford the next Prestige building) removes main's seed-1 Prestige stall.
 
 ## Next
 
-Optional. The follow-up it suggests.
+For the designer: whether the hard card's extra difficulty should show more in the budget itself (at the card's level medium and hard are 2.4 and 2.5; the hard card's +1 level and two mods carry most of it, 1.33 an easy quest's foe at the world level), and whether the late game's easier hard cards (board 57 to 67% in weeks 41-80 against main's 17 to 29%) should be taken back by the hard budget. Deaths at 0: the hard budget is the lever if the designer wants them back.
