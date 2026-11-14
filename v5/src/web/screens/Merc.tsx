@@ -58,12 +58,13 @@ function Art({ m }: { m: Merc }) {
   const has = !!mercImg(m, 'idle'), v2 = mercPlay(m, 'idle');
   return (
     <div className="mc-art">
-      <button type="button" className="mc-splash" aria-pressed={strip} aria-label={`${m.name}: show the poses`} disabled={!has} onClick={() => setStrip(x => !x)}
-        {...tip(has ? [m.name, 'Tap for the poses'] : [m.name])}>
+      {/* D-0609: the splash zooms (Splash's own press); the poses' corner loop shows the strip */}
+      <div className="mc-splash">
         <Splash m={m} name={m.name} className="mc-splashimg" />
-        {has && !v2 && <span className="mc-loop" aria-hidden="true">{POSES.map((p, i) => <img key={p} className="cell" src={mercImg(m, p)!} alt="" style={{ animationDelay: `${i * 1.2}s` }} />)}</span>}
-        {v2 && <span className="mc-loop v2" aria-hidden="true"><Frames play={v2} alt="" /></span>}
-      </button>
+        {has && <button type="button" className={`mc-loop${v2 ? ' v2' : ''}`} aria-pressed={strip} aria-label={`${m.name}: show the poses`} onClick={() => setStrip(x => !x)} {...tip([m.name, 'Tap for the poses'])}>
+          {v2 ? <Frames play={v2} alt="" /> : POSES.map((p, i) => <img key={p} className="cell" src={mercImg(m, p)!} alt="" style={{ animationDelay: `${i * 1.2}s` }} />)}
+        </button>}
+      </div>
       {has && strip && !v2 && <div className="mc-strip">{POSES.map(p => <img key={p} className="cell" src={mercImg(m, p)!} alt={p} {...tip([p])} />)}</div>}
       {v2 && strip && <div className="mc-strip v2">
         {ACTS.map(([a, label]) => <span key={a} className={`mc-act${a === 'attack' ? ' wide' : ''}`} {...tip([label])}><Frames play={mercPlay(m, a)!} alt={label} /></span>)}
