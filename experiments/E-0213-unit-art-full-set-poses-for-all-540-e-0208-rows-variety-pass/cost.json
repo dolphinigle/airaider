@@ -26856,5 +26856,27 @@
   },
   "syncPrice": 0.03468,
   "cost": 0.01734
+ },
+ {
+  "at": "2026-11-14T01:24:08.181Z",
+  "run": "redo3",
+  "tag": "human-woman__polearm-sheet",
+  "quality": "medium",
+  "batch": "batch_6af7b425a26c81908e7737c57e471bc8",
+  "usage": {
+   "input_tokens": 3587,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1731
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3965
+  },
+  "syncPrice": 0.03484,
+  "cost": 0.01742
  }
 ]

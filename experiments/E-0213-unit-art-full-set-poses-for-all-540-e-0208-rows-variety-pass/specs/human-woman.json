@@ -3210,7 +3210,7 @@
   "body": "a voluptuous, strong adult build: a big full bust, a cinched waist, wide hips, thick strong thighs, muscular forearms",
   "face": "a short tousled honey-brown bob, warm tanned skin with soot smudges, shining warm brown eyes, a big beaming grin, a mature face",
   "details": "a small burn scar on one forearm",
-  "clothes": "a buttoned cream linen smith's work shirt with the sleeves rolled to the elbows, a heavy brown leather apron tied tight at the waist, fitted brown work trousers, thick leather gloves, heavy boots",
+  "clothes": "a buttoned brown canvas smith's work shirt with the sleeves rolled to the elbows, a heavy brown leather bib apron covering her chest and tied tight at the waist, fitted brown work trousers, thick leather gloves, heavy boots",
   "gear": "a smithing hammer and tongs",
   "colors": [
    [
@@ -3419,7 +3419,7 @@
   "body": "a voluptuous, mature adult build: a big full bust, a cinched waist, wide hips, full thighs",
   "face": "long wavy dark-chestnut hair in a loose low side braid with stray strands, fair skin, gentle tired green eyes with faint shadows under them, soft lips, a mature face",
   "details": "a small mole under her lip",
-  "clothes": "a short fitted royal-blue coat dress with a deep neckline, a sage corset belt cinching her waist, a crimson cross armband, white thigh-high stockings, sage heeled boots",
+  "clothes": "a short fitted royal-blue coat dress with a deep neckline over fitted black shorts, a sage corset belt cinching her waist, a crimson cross armband, white thigh-high stockings, sage heeled boots",
   "gear": "a satchel of bandages and herbs",
   "colors": [
    [
@@ -3449,14 +3449,14 @@
    "idle": "slumped a little on one leg, head tilted with tiredness, the satchel at her hip under her left hand, one rolled bandage at her waist in her right, a calm gentle look to the right",
    "windup": "feet set apart, one hand drawn back beside her ear holding a small powder pouch taken from the satchel at her hip",
    "attack": "a throwing step to the right, a small pouch of herbal sleeping powder tossed to the right and bursting into a drifting lilac cloud at the end of the box, her other hand on the satchel",
-   "hurt": "knocked back onto her rear heel, the satchel clutched to her side, one arm raised to guard, a tired wince, the coat dress's sleeve and hem and one stocking torn",
+   "hurt": "staggered back a step, standing on both feet, the satchel clutched to her side, one arm raised to guard, a tired wince, the coat dress's sleeve and hem and one stocking torn",
    "victory": "standing with her feet apart, one hand on the satchel at her hip, a gentle thumbs-up to the right at chest height, a warm tired smile",
    "serious": "feet planted apart, the satchel at her hip, a slim surgeon's knife held up at her chest, the gentle smile gone, tired eyes sharp and cold to the right",
    "leisure": "standing with her feet apart, the satchel at her hip, gulping from one big mug of black coffee held in both hands, eyes half-shut",
    "rest": {
-    "pose": "sitting on the ground with her knees drawn up, slumped asleep against the satchel set beside her",
-    "a": "fast asleep, a small snore bubble",
-    "b": "eyes cracked open, mumbling"
+    "pose": "sitting on the satchel with her legs crossed at the ankle, slumped asleep against her own shoulder",
+    "a": "asleep, the head drooping",
+    "b": "the head jerking up, blinking"
    },
    "work": {
     "trade": "Doctor",

@@ -1453,7 +1453,7 @@
     "expression": "a big beaming grin, eyes shining",
     "clothing_family": "uniform, plain",
     "clothing_subtype": "smith's shirt and leather apron",
-    "clothing": "a buttoned cream linen smith's work shirt with the sleeves rolled to the elbows, a heavy brown leather apron tied tight at the waist, fitted brown work trousers, thick leather gloves, heavy boots",
+    "clothing": "a buttoned brown canvas smith's work shirt with the sleeves rolled to the elbows, a heavy brown leather bib apron covering her chest and tied tight at the waist, fitted brown work trousers, thick leather gloves, heavy boots",
     "colors": [
       [
         "cream linen",
@@ -1473,7 +1473,7 @@
     "work": "smithing",
     "transform": "",
     "height_cm": 165,
-    "change": "audit: twist no longer about naming blades"
+    "change": "audit: twist no longer about naming blades; E-0213 sheet check 2: a structural cover or shorts under a slit"
   },
   {
     "key": "roguery",
@@ -1561,7 +1561,7 @@
     "expression": "a calm, gentle smile",
     "clothing_family": "revealing",
     "clothing_subtype": "short coat dress",
-    "clothing": "a short fitted royal-blue coat dress with a deep neckline, a sage corset belt cinching her waist, a crimson cross armband, white thigh-high stockings, sage heeled boots",
+    "clothing": "a short fitted royal-blue coat dress with a deep neckline over fitted black shorts, a sage corset belt cinching her waist, a crimson cross armband, white thigh-high stockings, sage heeled boots",
     "colors": [
       [
         "royal blue",
@@ -1581,7 +1581,7 @@
     "work": "doctor",
     "transform": "",
     "height_cm": 168,
-    "change": "colors: white -> royal blue"
+    "change": "colors: white -> royal blue; E-0213 sheet check 2: a structural cover or shorts under a slit"
   },
   {
     "key": "alchemy",
