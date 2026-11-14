@@ -1,62 +1,64 @@
 === system
-You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: a wolfkin man, once a wizard. How they were met: a chained smuggler from the river docks.
-Traits: Deceitful, Stubborn.
-They already know Roguery (locks, traps and sneaking), Survival (tracking and the wild).
-work: the three other skills that fit them best, from: Alchemy (potions and poisons), Negotiation (talk and bargains), Nature (plants and weather), Tailoring (cloth and sewing), Athletics (climbing and running), Mining (digging and rock).
-room: their room's style, from: Martial, Tribal, Japanese.
-background: their exact former trade in one or two words, a specific kind of wizard.
-name: a given name that fits them, starting with Ma.
-persona: two short sentences, under twenty-five words, the first starting "Trusts", the second "Lost": who they are inside, not their habits. Kind traits give a kind inner life, harsh traits a harsh one that stays harsh, mixed traits a tug between them.
+A character's card: a dragonkin woman, once a farmer. How they were met: a chained smuggler from the river docks.
+Traits: Weak, Kind, Quiet, Diligent.
+They already know Roguery (locks, traps and sneaking), Mining (digging and rock).
+battle: the two ways of fighting that fit them best, from: Spirit (holy, nature or fae powers that strike and help), Ranged (bows, slings and thrown weapons), Magic (battle spells), Melee (close combat, with weapons or bare hands).
+room: their room's style, from: Rustic, Ancient, Japanese.
+background: their exact former trade in one or two words, a specific kind of farmer.
+name: a given name that fits them, starting with He.
+Archetypes that fit them, and how each talks:
+- rogue: easy charm, a wink; asks what is worth anything around here
+- sweetheart: soft and kind, never raises their voice; asks if you are hurt or cold
+- the stoic: few slow, serious words; reports facts, never says how they feel
+- shundere: low voice, sighs a lot; expects small things to go a bit wrong
+- by-the-book: stiff and proper, "sir"; asks for orders and the rules
+- control freak: fussy and bossy; moves your things, asks for the schedule
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
 speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
-greeting: their first words to the leader of the mercenary company, like a character's first line in a gacha game: their first name, then what they are good at, as an offer: a way of fighting they have, else a skill they have (given or picked above), in plain words; one or two short sentences, eight to sixteen words, no numbers. Their traits colour how they say it. They are the company's captive now: said with a captive's attitude, defiant, pleading or sullen, by their traits.
-speechExamples: two lines in their tone, three to eight words each, no numbers: first to that leader looking in on them later, as a Cynical one might say "Let me guess. More work?"; second a plain everyday remark, as "Oh, lovely, soup again!"
+speechExamples: two plain everyday remarks in their tone, three to eight words each, no numbers, as "Fine. I will go." or "Oh, lovely, soup again!"
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
 Bio and speech fit in a hundred forty characters. Examples from other characters:
-Persona (Kind, Diligent): Loves a full table and a job done right.
-Persona (Cruel, Greedy): Sure that the strong are owed whatever they can take. Once sold a partner for a horse and never looked back.
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
-Greeting (captive, Craven; good at Cooking): I-I'm Tamsin. I can cook! Please don't hurt me.
 
 === schema
 {
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "work",
+  "battle",
   "room",
   "background",
   "name",
+  "archetypes",
   "persona",
   "speech",
   "speechExamples",
-  "bio",
-  "greeting"
+  "bio"
  ],
  "properties": {
-  "work": {
+  "battle": {
    "type": "array",
    "items": {
     "type": "string",
     "enum": [
-     "Alchemy",
-     "Negotiation",
-     "Nature",
-     "Tailoring",
-     "Athletics",
-     "Mining"
+     "Spirit",
+     "Ranged",
+     "Magic",
+     "Melee"
     ]
    },
-   "minItems": 3,
-   "maxItems": 3
+   "minItems": 2,
+   "maxItems": 2
   },
   "room": {
    "type": "string",
    "enum": [
-    "Martial",
-    "Tribal",
+    "Rustic",
+    "Ancient",
     "Japanese"
    ]
   },
@@ -65,6 +67,22 @@ Greeting (captive, Craven; good at Cooking): I-I'm Tamsin. I can cook! Please do
   },
   "name": {
    "type": "string"
+  },
+  "archetypes": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "rogue",
+     "sweetheart",
+     "the stoic",
+     "shundere",
+     "by-the-book",
+     "control freak"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 2
   },
   "persona": {
    "type": "string"
@@ -81,9 +99,6 @@ Greeting (captive, Craven; good at Cooking): I-I'm Tamsin. I can cook! Please do
    "maxItems": 2
   },
   "bio": {
-   "type": "string"
-  },
-  "greeting": {
    "type": "string"
   }
  }

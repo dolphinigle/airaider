@@ -68,7 +68,8 @@ export interface Merc {
   speechExamples?: string[]; // D-0361: two distinct short remarks
   greeting?: string;       // D-0594: its first words to the leader on meeting (the recruit call); absent: the stock line (dialogue's greetingOf)
   speechExample?: string;  // legacy saves/queued replies; retained until a new pair is generated
-  persona?: string;        // D-0339: temperament and individual twist; optional for older saves
+  persona?: string;        // D-0339, D-0618: the archetypes and maybe one word ("Tsundere ice queen with a good heart"); optional for older saves
+  archetypes?: string[];   // D-0619: the one or two dealt archetypes the Persona took (the AI's, else the first dealt); read by nothing yet
   backstory: string;       // D-0341: short life-so-far bio (older saves keep their original text)
   joined: number;          // week hired or kept
   metWeek?: number;        // D-0605: a met Stranger's first week of waiting (the week it was met; the next one when met after the week resolved); absent on an old save: counts from now

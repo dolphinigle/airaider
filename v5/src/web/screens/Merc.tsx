@@ -93,7 +93,7 @@ function PowerEmblem({ s, m }: { s: GameState; m: Merc }) {
 /** D-0344 and ui-language.md 4 (AI lines): the Bio, then the Persona, as one italic muted line cut to one line; the tip holds the
  * whole Bio and Persona. Nothing when the unit has none (older saves). D-0598: the merc's own words are the card's speech bubble. */
 function Bio({ m }: { m: Merc }) {
-  const line = [m.backstory, m.persona].filter(Boolean).join(' ');
+  const line = [m.backstory, m.persona && !/[.!?]$/.test(m.persona) ? `${m.persona}.` : m.persona].filter(Boolean).join(' '); // D-0619: the Persona is a phrase, a full stop joins it
   if (!line) return null;
   return <p className="mc-bio" data-testid="merc-bio" {...tip([m.backstory, m.persona])}>{line}</p>;
 }

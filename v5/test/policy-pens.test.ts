@@ -198,14 +198,14 @@ describe('D-0428 S5: the Pens door and the captive reveal call', () => {
     expect(reqs).toHaveLength(1);
     const p = promptFor(reqs[0]!);
     expect(p.user).toMatch(/^A character's card: /);
-    expect(p.user.length + p.system.length).toBeLessThan(2500); // D-0594: the recruit call writes nine fields, the greeting among them (ai.test.ts)
+    expect(p.user.length + p.system.length).toBeLessThan(3400); // D-0594: the recruit call writes nine fields, the greeting among them (ai.test.ts); D-0622: six Persona samples; E-0215 round 5: a Talks cue per archetype
     const fallback = m.name;
     s = step(s, choices(s).find(c => c.cmd.t === 'keep')!.cmd).state;
     expect(s.roster.pens.at(-1)!.name).toBe(fallback); // AI off: nothing answers, the engine's name stands
     const req = aiRequests(s).find(r => r.ref === m.id)!;
     const name = `${(req as { initial: string }).initial}ova`;
-    const after = step(s, { t: 'aiText', id: req.id, out: { name, persona: 'Counts every exit before she sits down anywhere.', bio: 'A salt-marsh ferrywoman who knew every channel and every smuggler.' } } as Command).state;
+    const after = step(s, { t: 'aiText', id: req.id, out: { name, persona: 'Paranoid rogue with a soft heart', bio: 'A salt-marsh ferrywoman who knew every channel and every smuggler.' } } as Command).state;
     expect(after.roster.pens.at(-1)!.name).toBe(name);
-    expect(after.roster.pens.at(-1)!.persona).toBe('Counts every exit before she sits down anywhere.');
+    expect(after.roster.pens.at(-1)!.persona).toBe('Paranoid rogue with a soft heart');
   });
 });

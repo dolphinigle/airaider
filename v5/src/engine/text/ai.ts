@@ -23,7 +23,7 @@ import type {
   AbilityMod, AiRequest, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Lean, Material, Merc, Quest, QuestDeal, Relic, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, hash, hashPick, voiceExamples } from '../util';
-import { bestSkill, handStars, rollCombat, skillLeans, styleOf, typeLeans } from '../roster';
+import { bestSkill, handStars, rollCombat, skillLeans, styleOf, typeLeans, unitArchetypes } from '../roster';
 import { ATOMS, BOSS_WORDS, GOALS, INITIALS, QUIRKS, STUFF, hashDeal } from './atoms';
 import { materialLead, materialName, questPlace, ticketPrefix } from './index';
 
@@ -177,7 +177,10 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
     work: fixed ? { deal: d.picked.work, n: 0 } : { deal: d.work, n: d.workN },
     battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },
     styles: d.styles, initial: hashPick(`${key}:initial`, INITIALS), atom: hashPick(`${key}:atom`, ATOMS), ...(quirk ? { quirk } : {}),
-    fallback: { name: m.name, persona: m.persona ?? '', speech: m.speech ?? '', speechExamples: voiceExamples(m), bio: m.backstory, greeting: greetingOf(s, m), work: d.picked.work, battle: d.picked.battle, room: m.wants[0]?.value ?? '' },
+    archetypes: unitArchetypes(s.seed, m), // D-0619
+    // D-0614, D-0622: a merc's greeting is dealt whether it gives the name (about half); a captive has no greeting (D-0613)
+    ...(m.captive ? {} : { named: hash(`${key}:named`) % 2 === 0 }),
+    fallback: { name: m.name, persona: m.persona ?? '', archetypes: m.archetypes ?? [], speech: m.speech ?? '', speechExamples: voiceExamples(m), bio: m.backstory, greeting: greetingOf(s, m), work: d.picked.work, battle: d.picked.battle, room: m.wants[0]?.value ?? '' },
   });
 }
 
@@ -285,10 +288,6 @@ export function line(x: unknown, max: number, o: { min?: number; m?: boolean } =
   if (o.m && !s.includes('{m}')) return null;
   return s;
 }
-/** a unit's first name, and whether a line holds it as a whole word (any case) (D-0610: the greeting introduces the unit) */
-export const firstName = (name: string): string => name.trim().split(/\s+/)[0] ?? '';
-export const namesIn = (text: string, first: string): boolean =>
-  !!first && new RegExp(`(^|[^\\p{L}])${first.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^\\p{L}])`, 'iu').test(text);
 /** names: Latin letters, spaces, hyphens and apostrophes (the game's names are romanized) */
 export const NAME = /^[\p{Script=Latin}\p{M}'’ -]+$/u;
 const nameOf = (x: unknown, max: number, min = 2): string | null => { const s = line(x, max, { min }); return s && NAME.test(s) ? s : null; };
@@ -348,7 +347,9 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       f('room', pickOne(out.room, req.styles));
       f('background', nameOf(out.background, 24));
       f('name', nameOf(out.name, 24));
-      f('persona', line(out.persona, P.ai.personaChars, { min: 8 }));
+      // D-0619: one or two of the dealt six; the Persona one short line (a closing full stop dropped: it is a phrase)
+      f('archetypes', pickN(out.archetypes, req.archetypes.map(a => a.name), 2, 1));
+      f('persona', line(out.persona, P.ai.personaChars, { min: 4 })?.replace(/\.$/, '') ?? null);
       f('bio', line(out.bio, 140, { min: 8 }));
       if ('speech' in out) f('speech', out.speech === '' ? '' : line(out.speech, 140, { min: 3 }));
       if ('speechExamples' in out) {
@@ -358,10 +359,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
         f('speechExamples', xs.length ? xs : null);
       }
       if ('speechExample' in out) f('speechExample', out.speechExample === '' ? '' : shortUtterance(out.speechExample));
-      if ('greeting' in out) { // D-0594; D-0610: the self-introduction holds the unit's first name (the reply's name, else the unit's own)
-        const g = greetingUtterance(out.greeting), first = firstName(typeof ok.name === 'string' ? ok.name : String(req.fallback.name));
-        f('greeting', g && namesIn(g, first) ? g : null);
-      }
+      if ('greeting' in out) f('greeting', greetingUtterance(out.greeting)); // D-0594; D-0622: the name is dealt, not checked (D-0614)
       break;
     }
     case 'abilities': {
@@ -491,11 +489,12 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   if (open && typeof ok.room === 'string' && m.wants[0]?.group === 'Style') m.wants[0] = { group: 'Style', value: ok.room };
   if (freeName(s, m.id, ok.name)) m.name = ok.name;
   if (typeof ok.persona === 'string') m.persona = ok.persona;
+  if (Array.isArray(ok.archetypes)) m.archetypes = ok.archetypes as string[];
   if (typeof ok.speech === 'string') m.speech = req.quirk ? `${ok.speech.split(';')[0]!.trim() || 'plain'}; ${req.quirk}` : ok.speech; // D-0548: tone words; quirk
   if (Array.isArray(ok.speechExamples)) m.speechExamples = ok.speechExamples as string[];
   if (typeof ok.speechExample === 'string') m.speechExample = ok.speechExample;
   if (typeof ok.bio === 'string') m.backstory = ok.bio;
-  if (typeof ok.greeting === 'string' && namesIn(ok.greeting, firstName(m.name))) m.greeting = ok.greeting; // D-0594; D-0610: its own name (a refused name keeps the stock line)
+  if (typeof ok.greeting === 'string') m.greeting = ok.greeting; // D-0594
   const bg = m.traits.find(t => t.kind === 'background');
   if (bg && typeof ok.background === 'string' && ok.background.toLowerCase() !== bg.name.toLowerCase()) bg.skin = ok.background;
   say(ev, `${m.name}${bg?.skin ? `, once a ${bg.skin.toLowerCase()}` : ''}: ${m.backstory}`);

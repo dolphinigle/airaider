@@ -67,7 +67,7 @@ describe('requests and prompts (ui-ai.md)', () => {
       for (const r of reqs) {
         const p: AiPrompt = promptFor(r);
         expect(p.user.replace(/\b[nm]\d+\b/g, ''), `${r.kind} has a digit`).not.toMatch(/\d/); // node/speaker IDs (n1, m1…) are labels, not game numbers
-        expect(p.system.length + p.user.length).toBeLessThan(r.kind === 'recruit' ? 2500 : 2200); // D-0278: short; D-0594: the recruit call writes nine fields, the greeting among them
+        expect(p.system.length + p.user.length).toBeLessThan(r.kind === 'recruit' ? 4600 : 2200); // D-0278: short; D-0594: the recruit call writes nine fields, the greeting among them; D-0619: and lists six archetypes with their meanings; D-0622: and six Persona samples; E-0215 round 5: a Talks cue per archetype and five gold examples
         const walk = (sc: Sc & { required?: string[]; additionalProperties?: boolean }): void => {
           if (sc.type === 'object') { expect(sc.required).toEqual(Object.keys(sc.properties!)); expect(sc.additionalProperties).toBe(false); Object.values(sc.properties!).forEach(walk); }
           if (sc.type === 'array') walk(sc.items!);
@@ -83,7 +83,7 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     const s = newGame({ seed: 135496 }), m = s.roster.mercs[0]!;
     delete m.persona; // Older saves have only the original backstory field.
     const req = aiRequests(s).find(r => r.kind === 'recruit' && r.ref === m.id)!;
-    const persona = 'A loud, affectionate show-off with a sharp mind nobody expects.';
+    const persona = 'Genki show-off with a sharp mind';
     const bio = 'A veteran mercenary famous throughout the town for his bravado and skill.';
     const result = step(s, { t: 'aiText', id: req.id, out: { persona, bio } }).state;
     expect(result.roster.mercs[0]).toMatchObject({ persona, backstory: bio });
@@ -93,6 +93,11 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     const badPersona = step(s, { t: 'aiText', id: req.id, out: { persona: '<b>Smart</b>', bio } }).state;
     expect(badPersona.roster.mercs[0]!.persona).toBeUndefined();
     expect(badPersona.roster.mercs[0]!.backstory).toBe(bio);
+    // D-0619: the archetypes taken land on the merc; a rejected list keeps the first dealt one
+    if (req.kind !== 'recruit') throw new Error('recruit');
+    const took = [req.archetypes[1]!.name, req.archetypes[4]!.name];
+    expect(step(s, { t: 'aiText', id: req.id, out: { archetypes: took } }).state.roster.mercs[0]!.archetypes).toEqual(took);
+    expect(step(s, { t: 'aiText', id: req.id, out: { archetypes: ['nobody'] } }).state.roster.mercs[0]!.archetypes).toEqual([req.archetypes[0]!.name]);
   });
 
   it('a good answer passes every field, for every kind', () => {

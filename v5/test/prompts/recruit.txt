@@ -1,35 +1,42 @@
 === system
-You write character cards for a gritty fantasy mercenary game. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: a wolfkin man, once a merchant. How they were met: a drifter from the salt marsh.
-Traits: Lazy.
-They already know Doctor (wounds and sickness), Athletics (climbing and running).
+A character's card: a wolfkin woman, once a scholar. How they were met: a drifter from the salt marsh.
+Traits: Sharp-eyed, Lazy, Cruel, Pessimist.
+They already know Doctor (wounds and sickness), Animal Handling (calming beasts).
 They fight with Magic (battle spells).
-work: the other skill that fits them best, from: Nature (plants and weather), Artistry (art, song and show).
-room: their room's style, from: Ancient, Tribal, Japanese.
-background: their exact former trade in one or two words, a specific kind of merchant.
-name: a given name that fits them, starting with Li.
-persona: two short sentences, under twenty-five words, the first starting "Wants", the second "Thinks": who they are inside, not their habits. Kind traits give a kind inner life, harsh traits a harsh one that stays harsh, mixed traits a tug between them.
+room: their room's style, from: Tribal, Gothic, Rustic.
+background: their exact former trade in one or two words, a specific kind of scholar.
+name: a given name that fits them, starting with Ma.
+Archetypes that fit them, and how each talks:
+- lecher: openly admiring, a bit too keen; compliments your arms and your looks
+- laid-back: relaxed, "no rush"; tells you to slow down and take it easy
+- slacker: lazy drawl, yawns; asks how little work they can get away with
+- kamidere: slow and certain, like a ruler; expects thanks for joining
+- snob: sniffy and short; asks where you are from and who your family is
+- blunt: plain and direct; says exactly what they think of you, no softening
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
 speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
-greeting: their first words to the leader of the mercenary company, like a character's first line in a gacha game: their first name, then what they are good at, as an offer: a way of fighting they have, else a skill they have (given or picked above), in plain words; one or two short sentences, eight to sixteen words, no numbers. Their traits colour how they say it.
-speechExamples: two lines in their tone, three to eight words each, no numbers: first to that leader looking in on them later, as a Lazy one might say "Shh. I was napping."; second a plain everyday remark, as "Oh, lovely, soup again!"
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger: one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
 Bio and speech fit in a hundred forty characters. Examples from other characters:
-Persona (Kind, Diligent): Loves a full table and a job done right.
-Persona (Cruel, Greedy): Sure that the strong are owed whatever they can take. Once sold a partner for a horse and never looked back.
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
-Greeting (Cynical, Calm; good at Nature): Name's Erik. Hear ya looking for someone good with plants?
+Greeting (Lazy delinquent): Yeah, I raised hogs. I can boss people around. I'm not lifting stuff, though.
+Greeting (Cynical saint): I look after animals, and people. Your lot look like they need it.
+Card line (Chuunibyou team mom): Fear me! ...Also, your soup's getting cold.
 
 === schema
 {
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "work",
   "room",
   "background",
   "name",
+  "archetypes",
   "persona",
   "speech",
   "speechExamples",
@@ -37,24 +44,12 @@ Greeting (Cynical, Calm; good at Nature): Name's Erik. Hear ya looking for someo
   "greeting"
  ],
  "properties": {
-  "work": {
-   "type": "array",
-   "items": {
-    "type": "string",
-    "enum": [
-     "Nature",
-     "Artistry"
-    ]
-   },
-   "minItems": 1,
-   "maxItems": 1
-  },
   "room": {
    "type": "string",
    "enum": [
-    "Ancient",
     "Tribal",
-    "Japanese"
+    "Gothic",
+    "Rustic"
    ]
   },
   "background": {
@@ -62,6 +57,22 @@ Greeting (Cynical, Calm; good at Nature): Name's Erik. Hear ya looking for someo
   },
   "name": {
    "type": "string"
+  },
+  "archetypes": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "lecher",
+     "laid-back",
+     "slacker",
+     "kamidere",
+     "snob",
+     "blunt"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 2
   },
   "persona": {
    "type": "string"

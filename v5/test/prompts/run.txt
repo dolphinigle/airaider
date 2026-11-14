@@ -14,20 +14,20 @@ n2 (Crafting obstacle): before actor: Give me a moment with this winch.
 === user
 Quest: Hunt in the sunken chapel. Humanoid foes gather near the sunken chapel.
 Place: the sunken chapel. Foes: humanoid foes: bandits, raiders, cultists.
-Participating mercs: [{"id":"m1","name":"Ines Ashford","persona":"","speech":"","speechExamples":[],"traits":["Kind","Brave"]}]
-n2: Leadership obstacle; failure costs reward and the quest continues.
-n3: final fight, with the boss Warlord.
+Participating mercs: [{"id":"m1","name":"Ines Ashford","persona":"Silent protector","speech":"","speechExamples":[],"traits":["Kind","Brave"]}]
+n3: fight with Bandit, Cutthroat, Deserter.
+n4: final fight, with the boss Warlord.
 
 === schema
 {
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "n2",
-  "n3"
+  "n3",
+  "n4"
  ],
  "properties": {
-  "n2": {
+  "n3": {
    "type": "object",
    "additionalProperties": false,
    "required": [
@@ -47,7 +47,6 @@ n3: final fight, with the boss Warlord.
        "speaker": {
         "type": "string",
         "enum": [
-         "actor",
          "m1"
         ]
        },
@@ -61,7 +60,7 @@ n3: final fight, with the boss Warlord.
     }
    }
   },
-  "n3": {
+  "n4": {
    "type": "object",
    "additionalProperties": false,
    "required": [

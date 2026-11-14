@@ -1,0 +1,298 @@
+[
+ {
+  "id": "p01",
+  "persona": "Tough survivor",
+  "archetypes": [
+   "tough survivor"
+  ],
+  "greeting": "You the one hiring? I can live off the land. Don't need much looking after.",
+  "card": "Rain's coming. I'd bring the washing in."
+ },
+ {
+  "id": "p02",
+  "persona": "Smug opportunist",
+  "archetypes": [
+   "smug",
+   "opportunist"
+  ],
+  "greeting": "Hey, Chief. I make bows. I shoot 'em better than anyone here. What's it pay?",
+  "card": "Hey, Chief. Anyone paying more than you?"
+ },
+ {
+  "id": "p03",
+  "persona": "Deadpan sweetheart",
+  "archetypes": [
+   "deadpan snarker",
+   "sweetheart"
+  ],
+  "greeting": "Thanks for pulling me out. I guard wagons. I can cook, too.",
+  "card": "Made too much stew. You want some?"
+ },
+ {
+  "id": "p04",
+  "persona": "Dim bully",
+  "archetypes": [
+   "bully"
+  ],
+  "greeting": "I'm Verena. I make potions and stuff. Your guys look soft. You want me or what?",
+  "card": "What're you looking at? ...Oh. Hi."
+ },
+ {
+  "id": "p05",
+  "persona": "Handsome shrinking violet",
+  "archetypes": [
+   "shrinking violet"
+  ],
+  "greeting": "Oh! Um, hi. I'm Rolgar. I'm okay at digging. Is... is that useful?",
+  "card": "Oh! Um. Hi. Did you need me?"
+ },
+ {
+  "id": "p06",
+  "persona": "Gloomy onee-san",
+  "archetypes": [
+   "onee-san"
+  ],
+  "greeting": "Hey, sweetie. I fix things. Ropes, nets, whatever's broken. Might as well be here as anywhere.",
+  "card": "Sweetie, you've got a button loose."
+ },
+ {
+  "id": "p07",
+  "persona": "Sunny chuunibyou",
+  "archetypes": [
+   "chuunibyou"
+  ],
+  "greeting": "I am Yazren, Breaker of Stone! I cut gems. And I dig. When do we start?",
+  "card": "Behold! A shiny rock! ...Want it?"
+ },
+ {
+  "id": "p08",
+  "persona": "Sleepy freeloader",
+  "archetypes": [
+   "nemuidere",
+   "freeloader"
+  ],
+  "greeting": "Oh, hey... I'm Isra. I shoot a crossbow. Do you guys do lunch?",
+  "card": "Mm... is it lunch yet?"
+ },
+ {
+  "id": "p09",
+  "persona": "Chuunibyou team mom",
+  "archetypes": [
+   "chuunibyou",
+   "team mom"
+  ],
+  "greeting": "I am Umbriel, the Dread Arrow! ...I shoot a bow. Have you eaten today?",
+  "card": "Fear me! ...Also, your soup's getting cold."
+ },
+ {
+  "id": "p10",
+  "persona": "Sadistic heartless sellsword",
+  "archetypes": [
+   "sadist",
+   "heartless sellsword"
+  ],
+  "greeting": "I'm strong and I don't mind hurting people. Day rate, up front.",
+  "card": "Someone fell in the mud. I laughed."
+ },
+ {
+  "id": "p11",
+  "persona": "Gyaru blood knight",
+  "archetypes": [
+   "blood knight",
+   "gyaru"
+  ],
+  "greeting": "Heyyy, I'm Tora! I do holy magic. Like, the hitting kind. We fighting soon?",
+  "card": "Ugh, so bored. Can we hit something?"
+ },
+ {
+  "id": "p12",
+  "persona": "Stoic himbo",
+  "archetypes": [
+   "the stoic",
+   "himbo"
+  ],
+  "greeting": "Uh, hi. Torren. I'm good with a shield. That's about it.",
+  "card": "Fed the horses. Should I feed them again?"
+ },
+ {
+  "id": "p13",
+  "persona": "Sharp-eyed miser",
+  "archetypes": [
+   "miser"
+  ],
+  "greeting": "I'm Nolwen. I cook. What's the pay? No, tell me now.",
+  "card": "Who left the lamp on? That's oil."
+ },
+ {
+  "id": "p14",
+  "persona": "Kanedere casanova",
+  "archetypes": [
+   "casanova",
+   "kanedere"
+  ],
+  "greeting": "Hello, gorgeous. I sell wine, and I'm good at haggling. So, are you rich?",
+  "card": "Back again, love? Did you bring coin?"
+ },
+ {
+  "id": "p15",
+  "persona": "Cynical disciplinarian",
+  "archetypes": [
+   "disciplinarian"
+  ],
+  "greeting": "Sarka. I know herbs. Your camp's a mess, you know.",
+  "card": "You're late. Again."
+ },
+ {
+  "id": "p16",
+  "persona": "Cheerful daddy",
+  "archetypes": [
+   "daddy"
+  ],
+  "greeting": "Hey there, kiddo! Name's Bodo. I patch people up. You sleeping okay? You look tired.",
+  "card": "Hey, kiddo. Where's it hurt?"
+ },
+ {
+  "id": "p17",
+  "persona": "Femme fatale blood knight",
+  "archetypes": [
+   "femme fatale",
+   "blood knight"
+  ],
+  "greeting": "Hello, darling. I fight with a big sword. Pay me on time.",
+  "card": "Darling, I'm bored. Is there a fight?"
+ },
+ {
+  "id": "p18",
+  "persona": "Deredere glutton",
+  "archetypes": [
+   "deredere",
+   "glutton"
+  ],
+  "greeting": "You saved me! Thank you! I'm Nello. I mix potions. Are you hungry? I'm starving.",
+  "card": "Here, try this. It's so good."
+ },
+ {
+  "id": "p19",
+  "persona": "Vengeful crusader",
+  "archetypes": [
+   "vengeful",
+   "crusader"
+  ],
+  "greeting": "I was a ship's lookout. I've got good eyes. So who do you lot fight?",
+  "card": "Did someone wrong you today? Tell me."
+ },
+ {
+  "id": "p20",
+  "persona": "Braggart tease",
+  "archetypes": [
+   "braggart",
+   "tease"
+  ],
+  "greeting": "Tobin! I'm kind of a big deal in spices. I read a lot, too. You're lucky I'm here.",
+  "card": "Did I ever tell you how rich I was?"
+ },
+ {
+  "id": "p21",
+  "persona": "Hinedere foodie",
+  "archetypes": [
+   "hinedere",
+   "foodie"
+  ],
+  "greeting": "Hm. So you're the boss. I shoot, and I cook better than whoever feeds you now.",
+  "card": "Chew your food. Honestly."
+ },
+ {
+  "id": "p22",
+  "persona": "Shundere rogue",
+  "archetypes": [
+   "shundere",
+   "rogue"
+  ],
+  "greeting": "Hello... I heard you need people. I was a priest. I know herbs, and I can sew.",
+  "card": "Sorry... was this yours? It was in my bag."
+ },
+ {
+  "id": "p23",
+  "persona": "Masochist bad boy",
+  "archetypes": [
+   "masochist",
+   "bad boy"
+  ],
+  "greeting": "Thanks for getting me out. I do fire magic. Got any fights? I don't mind getting hit.",
+  "card": "Look, new scar. Pretty good, right?"
+ },
+ {
+  "id": "p24",
+  "persona": "Honest dandere",
+  "archetypes": [
+   "dandere"
+  ],
+  "greeting": "...Hi. Wirka. I'm good with animals. I don't talk much.",
+  "card": "...Your horse likes me."
+ },
+ {
+  "id": "p25",
+  "persona": "Cynical kuudere",
+  "archetypes": [
+   "kuudere",
+   "cynic"
+  ],
+  "greeting": "Tarn. I set traps. Is this going to take long?",
+  "card": "Fine. Same as yesterday."
+ },
+ {
+  "id": "p26",
+  "persona": "Honor-bound sourpuss",
+  "archetypes": [
+   "honor-bound",
+   "sourpuss"
+  ],
+  "greeting": "I ran a garrison. I lead and I fight. Do you keep your word? Most don't.",
+  "card": "Your guards were asleep again."
+ },
+ {
+  "id": "p27",
+  "persona": "Gentleman trickster",
+  "archetypes": [
+   "gentleman",
+   "trickster"
+  ],
+  "greeting": "Good day! I hear you're hiring. I'm Stovar. Archer, and a bit of a doctor.",
+  "card": "Good morning, captain! Don't look in your hat."
+ },
+ {
+  "id": "p28",
+  "persona": "Lazy delinquent",
+  "archetypes": [
+   "delinquent"
+  ],
+  "greeting": "Yeah, I raised hogs. I can boss people around. I'm not lifting stuff, though.",
+  "card": "What? I'm resting my eyes."
+ },
+ {
+  "id": "p29",
+  "persona": "Cynical saint",
+  "archetypes": [
+   "saint",
+   "cynic"
+  ],
+  "greeting": "I look after animals, and people. Your lot look like they need it.",
+  "card": "Bless you. You still look awful."
+ },
+ {
+  "id": "p30",
+  "persona": "Diligent ice queen",
+  "archetypes": [
+   "ice queen"
+  ],
+  "greeting": "Sarveth. I set bones. I don't do small talk. What's the rate?",
+  "card": "Hold still. Don't thank me."
+ },
+ {
+  "id": "erik",
+  "persona": "Friendly farmer",
+  "archetypes": [],
+  "greeting": "Name's Erik. Hear ya looking for someone good with plants?",
+  "card": null
+ }
+]

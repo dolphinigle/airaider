@@ -3,8 +3,9 @@ import { aiRequests, checkReply, greetingOf, mercCardLine, newGame, planRunReque
 import { advanceRun, startRun } from '../src/engine/quest';
 import { dialogueNodes, ensureDialogue, shortUtterance, speakNode } from '../src/engine/quest/dialogue';
 import { applyAiText, planRunRequest as planRun, quirkSpeech, recruitRequest, reportRequest } from '../src/engine/text';
+import { ARCHETYPES } from '../src/engine/roster/archetypes';
 import { QUIRKS } from '../src/engine/text/atoms';
-import { CARD_SAMPLES, GREET_SAMPLES, SHAPES, personaShape, recruitPrompt } from '../src/ai/prompts/recruit';
+import { GOLD_SAMPLES, recruitPrompt } from '../src/ai/prompts/recruit';
 import { P } from '../src/engine/params';
 import { clone } from '../src/engine/util';
 
@@ -106,10 +107,18 @@ describe('D-0358 sparse dialogue', () => {
     expect(checked.ok.speech).toBe('');
     expect(checked.ok.speechExample).toBe('Ouch!');
     expect(checkReply(req, { speechExample: 'I took 5 damage.' }).bad).toContain('speechExample');
-    // D-0548: a Persona may run to P.ai.personaChars (the belief and its flaw), one character more fails
-    const persona = (n: number): string => 'Wants coin'.padEnd(n, 'a');
+    // D-0619: a Persona may run to P.ai.personaChars (a short phrase), one character more fails; a closing full stop is dropped
+    const persona = (n: number): string => 'Genki femme fatale'.padEnd(n, 'a');
     expect(checkReply(req, { persona: persona(P.ai.personaChars) }).ok.persona).toBe(persona(P.ai.personaChars));
     expect(checkReply(req, { persona: persona(P.ai.personaChars + 1) }).bad).toContain('persona');
+    expect(checkReply(req, { persona: 'Diligent klutz.' }).ok.persona).toBe('Diligent klutz');
+    // D-0619: archetypes, one or two distinct names of the dealt six
+    if (req.kind === 'recruit') {
+      const [a, b, c] = req.archetypes.map(x => x.name);
+      expect(checkReply(req, { archetypes: [a] }).ok.archetypes).toEqual([a]);
+      expect(checkReply(req, { archetypes: [a, b] }).ok.archetypes).toEqual([a, b]);
+      for (const bad of [[], [a, a], [a, b, c], ['someone else'], a]) expect(checkReply(req, { archetypes: bad }).bad).toContain('archetypes');
+    }
     expect(checkReply(req, { speechExamples: ['Ouch!', 'Keep your head down.'] }).ok.speechExamples).toEqual(['Ouch!', 'Keep your head down.']);
     // D-0548: each valid example is kept, deduped; the field fails only when none is valid
     expect(checkReply(req, { speechExamples: ['Ouch!', 'ouch!'] }).ok.speechExamples).toEqual(['Ouch!']);
@@ -122,12 +131,11 @@ describe('D-0358 sparse dialogue', () => {
     const m = s.roster.mercs.find(x => x.id === req.ref)!, stock = greetingOf(s, m);
     expect(stock.length).toBeGreaterThan(0);
     expect(req.fallback.greeting).toBe(stock);
-    const first = m.name.split(' ')[0]!, good = `I'm ${first}. It's not like I want to cook for you or anything!`;
+    const first = m.name.split(' ')[0]!, good = `Uh, hi. ${first}. I'm good with a shield. That's about it.`;
     expect(checkReply(req, { greeting: good }).ok.greeting).toBe(good);
-    // D-0610: the self-introduction holds the unit's first name (the reply's own name when it wrote one)
-    expect(checkReply(req, { greeting: "It's not like I want to join you or anything!" }).bad).toContain('greeting');
-    expect(checkReply(req, { name: 'Erik', greeting: "Name's Erik. Hear ya looking for someone good with plants?" }).ok.greeting).toBeTruthy();
-    expect(checkReply(req, { name: 'Erik', greeting: `Name's ${first}. Plants?` }).bad).toContain('greeting');
+    // D-0622: the name is dealt (D-0614), so a greeting without it, or with another name, lands
+    expect(checkReply(req, { greeting: 'Tarn. I set traps. Is this going to take long?' }).ok.greeting).toBeTruthy();
+    expect(checkReply(req, { greeting: "Hm. So you're the boss. I shoot. Who cooks here?" }).ok.greeting).toBeTruthy();
     expect(stock).toMatch(new RegExp(`\\b${first}\\b`));
     const long = 'I have walked a very long way across the hills and the cold marsh to find you and your famous company, leader, truly I have.';
     expect(checkReply(req, { greeting: long }).bad).toContain('greeting');
@@ -205,31 +213,43 @@ describe('D-0358 sparse dialogue', () => {
     for (const g of new Set([...Object.keys(stock0), ...Object.keys(s.stock)])) expect(net[g] ?? 0).toBeCloseTo((s.stock[g] ?? 0) - (stock0[g] ?? 0), 6);
   });
 
-  it('D-0548: the Persona has a dealt shape (a pair of openers or one), hashed from the request, the same on a rerun, varied across recruits', () => {
-    const seen = new Set<string>();
-    for (let seed = 1; seed <= 20; seed++) for (const r of aiRequests(newGame({ seed }))) {
+  it('D-0619, E-0215 round 6: the recruit prompt lists the six dealt archetypes, each with how it talks, the archetypes field picks one or two of them, before the Persona', () => {
+    for (let seed = 1; seed <= 5; seed++) for (const r of aiRequests(newGame({ seed }))) {
       if (r.kind !== 'recruit') continue;
-      const shape = personaShape(r), [a, b] = shape, user = recruitPrompt(r).user;
-      expect(SHAPES).toContainEqual(shape);
-      expect(user).toContain(b ? `the first starting "${a}", the second "${b}"` : `one short sentence, under fifteen words, starting "${a}"`);
-      expect(personaShape(aiRequests(newGame({ seed })).find(x => x.id === r.id) as typeof r)).toEqual(shape);
-      seen.add(shape.join('/'));
+      const p = recruitPrompt(r), props = Object.keys((p.schema as { properties: Record<string, unknown> }).properties);
+      expect(r.archetypes).toHaveLength(6);
+      for (const a of r.archetypes) { expect(a.talk).toBeTruthy(); expect(p.user).toContain(`- ${a.name}: ${a.talk}`); }
+      expect(props.indexOf('archetypes')).toBe(props.indexOf('persona') - 1);
+      expect((p.schema as { properties: Record<string, unknown> }).properties.archetypes).toEqual({ type: 'array', items: { type: 'string', enum: r.archetypes.map(a => a.name) }, minItems: 1, maxItems: 2 });
     }
-    expect(seen.size).toBe(SHAPES.length);
   });
-  it('E-0215: each recruit call shows ONE dealt card line and ONE dealt greeting, hashed (the same on a rerun), varied across recruits', () => {
-    const cards = new Set<string>(), greets = new Set<string>();
+  it('E-0215 round 5: each recruit call shows two gold greetings and one gold card line, from Personas sharing no archetype with its six, hashed (the same on a rerun), varied', () => {
+    const greets = new Set<string>(), forms = (n: string): string[] => { const a = ARCHETYPES.find(x => x.name === n || Object.values(x.words ?? {}).includes(n)); return a ? [a.name, ...Object.values(a.words ?? {})] : [n]; };
     for (let seed = 1; seed <= 20; seed++) for (const r of aiRequests(newGame({ seed }))) {
       if (r.kind !== 'recruit') continue;
-      const user = recruitPrompt(r).user;
-      const card = CARD_SAMPLES.filter(([, l]) => user.includes(`"${l}"`)), greet = GREET_SAMPLES.filter(([t, l]) => user.includes(`Greeting (${t}): ${l}`));
-      expect(card.length).toBe(1);
-      expect(greet.length).toBe(1);
+      const user = recruitPrompt(r).user, mine = new Set(r.archetypes.flatMap(a => forms(a.name)));
+      const g = GOLD_SAMPLES.filter(x => user.includes(`Greeting (${x.persona}): ${x.greeting}`)), c = GOLD_SAMPLES.filter(x => x.card && user.includes(`Card line (${x.persona}): ${x.card}`));
+      expect([g.length, c.length]).toEqual([2, 1]);
+      for (const x of [...g, ...c]) expect(x.archetypes.some(a => mine.has(a))).toBe(false);
+      expect(recruitPrompt(r, g[0]!.id).user).not.toContain(g[0]!.greeting); // the lab's skip: that id's own lines stay out
       expect(recruitPrompt(aiRequests(newGame({ seed })).find(x => x.id === r.id) as typeof r).user).toBe(user);
-      cards.add(card[0]![1]); greets.add(greet[0]![1]);
+      g.forEach(x => greets.add(x.id));
     }
-    expect(cards.size).toBeGreaterThanOrEqual(6);
-    expect(greets.size).toBeGreaterThanOrEqual(6);
+    expect(greets.size).toBeGreaterThanOrEqual(15);
+  });
+  it('D-0614, D-0622: about half of the mercs\' greetings are dealt the name, by hash, no rng drawn; a captive has no greeting to deal', () => {
+    let named = 0, total = 0;
+    for (let seed = 1; seed <= 60; seed++) {
+      const s = newGame({ seed }), rng = [...s.rng];
+      for (const r of aiRequests(s)) if (r.kind === 'recruit') { total++; if (r.named) named++; }
+      expect(s.rng).toEqual(rng);
+    }
+    expect(named / total).toBeGreaterThan(0.35);
+    expect(named / total).toBeLessThan(0.65);
+    const s = newGame({ seed: 3 }), c = { ...s.roster.mercs[0]!, captive: true };
+    s.ai.requests = []; recruitRequest(s, c, false);
+    const cr = aiRequests(s)[0]!;
+    expect(cr.kind === 'recruit' && cr.named).toBeUndefined();
   });
   describe('D-0548 rare speech quirks (engine-dealt, hashed)', () => {
     it('about one recruit in ten is dealt a quirk from the table, the same on a rerun, with no rng drawn', () => {

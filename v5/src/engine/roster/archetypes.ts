@@ -1,0 +1,53 @@
+// D-0616, D-0617, D-0619: the Persona's archetype deal. The list and the trait pools are data (data/archetypes.json, exported by
+// experiments/E-0215-…/scripts/export.py). Pure and hashed: no s.rng draw, so a replay deals the same and the golden never moves.
+
+import { P } from '../params';
+import data from '../data/archetypes.json';
+import { hash } from '../util';
+import type { Merc } from '../types';
+
+export interface Archetype { name: string; what: string; gender: string; words?: Record<string, string>; clashes: string[]; talk?: string }
+/** A dealt archetype: its name for this unit (the gendered word where it has one), its meaning, the trait whose pool dealt it and how it
+ *  talks (E-0215 round 5: an authored cue, since the cheap model cannot invent an archetype's manner). */
+export interface DealtArchetype { name: string; what: string; trait: string; talk: string }
+
+export const ARCHETYPES: readonly Archetype[] = data.archetypes;
+export const ARCHETYPE_POOLS: Readonly<Record<string, readonly string[]>> = data.byTrait;
+const BY_NAME = new Map(ARCHETYPES.map(a => [a.name, a]));
+
+/**
+ * D-0619 the deal: P.ai.archetypeDeal archetypes spread evenly over the unit's personality traits (6 / 3+3 / 2+2+2), each pool
+ * ordered by hash of `key` (`${seed}:${id}`). Skipped: a clash with any of its personality traits, one already dealt, a gendered
+ * word of the other gender (a gender that is neither man nor woman gets the `any` ones, by their neutral name). A short hand is
+ * topped up from the unit's pools in turn.
+ */
+export function dealArchetypes(key: string, personality: readonly string[], gender: string): DealtArchetype[] {
+  const n = P.ai.archetypeDeal, traits = personality.filter(t => ARCHETYPE_POOLS[t]);
+  if (!traits.length) return [];
+  const g = gender === 'man' || gender === 'woman' ? gender : '';
+  const fits = (a: Archetype): boolean => (a.gender === 'any' || a.gender === g) && !a.clashes.some(c => personality.includes(c));
+  const order = traits.map(t => ARCHETYPE_POOLS[t]!.filter(x => fits(BY_NAME.get(x)!))
+    .map(x => [x, hash(`${key}:arch:${t}:${x}`)] as const).sort((a, b) => a[1] - b[1]).map(x => x[0]));
+  const taken = new Set<string>(), out: DealtArchetype[] = [], at = traits.map(() => 0);
+  const next = (i: number): boolean => {
+    const pool = order[i]!;
+    while (at[i]! < pool.length) {
+      const x = pool[at[i]!++]!;
+      if (taken.has(x)) continue;
+      const a = BY_NAME.get(x)!;
+      taken.add(x); out.push({ name: (g && a.words?.[g]) || a.name, what: a.what, trait: traits[i]!, talk: a.talk ?? '' });
+      return true;
+    }
+    return false;
+  };
+  traits.forEach((_, i) => { for (let k = 0; k < Math.floor(n / traits.length) + (i < n % traits.length ? 1 : 0); k++) next(i); });
+  for (let moved = true; out.length < n && moved;) { moved = false; for (let i = 0; i < traits.length && out.length < n; i++) moved = next(i) || moved; }
+  return out;
+}
+
+/** A unit's deal, keyed by the game's seed and its id. */
+export const unitArchetypes = (seed: number, m: Pick<Merc, 'id' | 'traits'>): DealtArchetype[] =>
+  dealArchetypes(`${seed}:${m.id}`, m.traits.filter(t => t.kind === 'personality').map(t => t.name), m.traits.find(t => t.kind === 'gender')?.name ?? '');
+
+/** D-0619: the Persona with the AI off: the first dealt archetype's name, capitalised ('' with no deal). */
+export const fallbackPersona = (deal: readonly DealtArchetype[]): string => (deal[0] ? deal[0].name[0]!.toUpperCase() + deal[0].name.slice(1) : '');

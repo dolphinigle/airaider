@@ -1,0 +1,374 @@
+######## recruit, one trait (Brave; man; named)
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: an elf man, once a wizard. How they were met: a drifter at the back table.
+Traits: Brave.
+They already know Intimidation (threats).
+work: the three other skills that fit them best, from: Leadership (leading people), Survival (tracking and the wild), Cooking (food), Animal Handling (calming beasts), Nature (plants and weather), Mining (digging and rock).
+room: their room's style, from: Elven, Rustic, Arabesque.
+background: their exact former trade in one or two words, a specific kind of wizard.
+name: a given name that fits them, starting with Ky.
+Archetypes that fit them, and how each talks:
+- boisterous bruiser: big laugh, loud, "Ha!"; wants a drink and a friendly scrap
+- tough survivor: short, dry and unbothered; says they need little looking after
+- big brother: friendly and easy, calls you "buddy"; gives you a bit of advice
+- knight in shining armor: noble and earnest; asks who needs protecting around here
+- crusader: rousing and devout; blesses the weapons, asks when we march
+- cool guy: unhurried and relaxed, "sure"; shrugs, nothing impresses them
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger: their first name, one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Gyaru blood knight): Heyyy, I'm Tora! I do holy magic. Like, the hitting kind. We fighting soon?
+Greeting (Sadistic heartless sellsword): I'm strong and I don't mind hurting people. Day rate, up front.
+Card line (Diligent ice queen): Hold still. Don't thank me.
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "work",
+  "room",
+  "background",
+  "name",
+  "archetypes",
+  "persona",
+  "speech",
+  "speechExamples",
+  "bio",
+  "greeting"
+ ],
+ "properties": {
+  "work": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Leadership",
+     "Survival",
+     "Cooking",
+     "Animal Handling",
+     "Nature",
+     "Mining"
+    ]
+   },
+   "minItems": 3,
+   "maxItems": 3
+  },
+  "room": {
+   "type": "string",
+   "enum": [
+    "Elven",
+    "Rustic",
+    "Arabesque"
+   ]
+  },
+  "background": {
+   "type": "string"
+  },
+  "name": {
+   "type": "string"
+  },
+  "archetypes": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "boisterous bruiser",
+     "tough survivor",
+     "big brother",
+     "knight in shining armor",
+     "crusader",
+     "cool guy"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 2
+  },
+  "persona": {
+   "type": "string"
+  },
+  "speech": {
+   "type": "string"
+  },
+  "speechExamples": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "bio": {
+   "type": "string"
+  },
+  "greeting": {
+   "type": "string"
+  }
+ }
+}
+
+######## recruit, two traits (Proud, Kind; woman; not named)
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: a dragonkin woman, once a bandit. How they were met: a wanderer who bought the whole room a round.
+Traits: Proud, Kind, Pessimist.
+They already know Survival (tracking and the wild).
+work: the two other skills that fit them best, from: Crafting (making and mending), Intimidation (threats), Mining (digging and rock), Athletics (climbing and running).
+battle: the way of fighting that fits them best, from: Magic (battle spells), Ranged (bows, slings and thrown weapons).
+room: their room's style, from: Ancient, Gothic, Rustic.
+background: their exact former trade in one or two words, a specific kind of bandit.
+name: a given name that fits them, starting with Um.
+Archetypes that fit them, and how each talks:
+- smug tease: sassy and smug, smirks; teases to make you squirm, asks if you're mad
+- genius: quick and confident, a bit impatient; has already worked it out
+- chuunibyou: grand, gives themselves a title in simple words; then says something ordinary
+- team mom: fussing; asks if you have eaten, tells you to sit up
+- sweetheart: soft and kind, never raises their voice; asks if you are hurt or cold
+- gentle giant: slow, soft and careful; worries about bumping into things or people
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger: one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Deredere glutton): You saved me! Thank you! I'm Nello. I mix potions. Are you hungry? I'm starving.
+Greeting (Vengeful crusader): I was a ship's lookout. I've got good eyes. So who do you lot fight?
+Card line (Smug opportunist): Hey, Chief. Anyone paying more than you?
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "work",
+  "battle",
+  "room",
+  "background",
+  "name",
+  "archetypes",
+  "persona",
+  "speech",
+  "speechExamples",
+  "bio",
+  "greeting"
+ ],
+ "properties": {
+  "work": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Crafting",
+     "Intimidation",
+     "Mining",
+     "Athletics"
+    ]
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "battle": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Magic",
+     "Ranged"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 1
+  },
+  "room": {
+   "type": "string",
+   "enum": [
+    "Ancient",
+    "Gothic",
+    "Rustic"
+   ]
+  },
+  "background": {
+   "type": "string"
+  },
+  "name": {
+   "type": "string"
+  },
+  "archetypes": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "smug tease",
+     "genius",
+     "chuunibyou",
+     "team mom",
+     "sweetheart",
+     "gentle giant"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 2
+  },
+  "persona": {
+   "type": "string"
+  },
+  "speech": {
+   "type": "string"
+  },
+  "speechExamples": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "bio": {
+   "type": "string"
+  },
+  "greeting": {
+   "type": "string"
+  }
+ }
+}
+
+######## recruit, three traits (Proud, Cruel, Greedy; man; named)
+=== system
+You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
+
+=== user
+A character's card: a wolfkin man, once a merchant. How they were met: a drifter at the back table.
+Traits: Proud, Cruel, Greedy.
+They already know Mining (digging and rock).
+work: the two other skills that fit them best, from: Negotiation (talk and bargains), Intimidation (threats), Leadership (leading people), Cooking (food).
+battle: the way of fighting that fits them best, from: Magic (battle spells), Ranged (bows, slings and thrown weapons).
+room: their room's style, from: Tribal, Rustic, Elven.
+background: their exact former trade in one or two words, a specific kind of merchant.
+name: a given name that fits them, starting with Bri.
+Archetypes that fit them, and how each talks:
+- showman: loud and theatrical, bows; asks if anyone is watching
+- hinedere: looks down on everyone, "Hm."; finds things beneath them
+- sadist: pleasant and calm; enjoys other people's small mishaps
+- kamidere: slow and certain, like a ruler; expects thanks for joining
+- foodie: judges the food; sure they cook better than you
+- spoiled rich: breezy and careless; surprised things cost money, asks for a servant
+archetypes: two of the six that are unlike each other, or one alone.
+persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
+speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then a plain remark about something else.
+greeting: their first words to the leader, a stranger: their first name, one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
+Bio and speech fit in a hundred forty characters. Examples from other characters:
+Bio: A border guide who led caravans and smugglers through the marshes for a price.
+Greeting (Diligent ice queen): Sarveth. I set bones. I don't do small talk. What's the rate?
+Greeting (Masochist bad boy): Thanks for getting me out. I do fire magic. Got any fights? I don't mind getting hit.
+Card line (Sleepy freeloader): Mm... is it lunch yet?
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "work",
+  "battle",
+  "room",
+  "background",
+  "name",
+  "archetypes",
+  "persona",
+  "speech",
+  "speechExamples",
+  "bio",
+  "greeting"
+ ],
+ "properties": {
+  "work": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Negotiation",
+     "Intimidation",
+     "Leadership",
+     "Cooking"
+    ]
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "battle": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Magic",
+     "Ranged"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 1
+  },
+  "room": {
+   "type": "string",
+   "enum": [
+    "Tribal",
+    "Rustic",
+    "Elven"
+   ]
+  },
+  "background": {
+   "type": "string"
+  },
+  "name": {
+   "type": "string"
+  },
+  "archetypes": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "showman",
+     "hinedere",
+     "sadist",
+     "kamidere",
+     "foodie",
+     "spoiled rich"
+    ]
+   },
+   "minItems": 1,
+   "maxItems": 2
+  },
+  "persona": {
+   "type": "string"
+  },
+  "speech": {
+   "type": "string"
+  },
+  "speechExamples": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
+  "bio": {
+   "type": "string"
+  },
+  "greeting": {
+   "type": "string"
+  }
+ }
+}
