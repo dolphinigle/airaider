@@ -23,12 +23,14 @@ import './stock.css';
 
 type Send = ScreenProps['send'];
 
-/** An Unknown face down: its kind icon and its star (a Material's real base star; a unit ticket's label from its leans). */
-function TicketBack({ t, size = 'md' }: { t: Pick<Ticket, 'kind' | 'star'>; size?: 'sm' | 'md' }) {
+/** An Unknown face down: its kind icon, its star (a Material's real base star; a unit ticket's label from its leans) and its level
+ *  (D-0602: read without a hover; the small fan of waiting tickets shows the icon alone). */
+function TicketBack({ t, size = 'md' }: { t: Pick<Ticket, 'kind' | 'star' | 'level'>; size?: 'sm' | 'md' }) {
   return (
     <span className={`mk-back ${size}`} aria-hidden="true">
       <span className="mk-bkind">{KIND_ICON[t.kind] ?? '❔'}</span>
       <TicketStar kind={t.kind} star={t.star} size="xs" />
+      {size === 'md' && <span className="mk-blv" data-testid="ticket-lv">Lv {t.level}</span>}
     </span>
   );
 }

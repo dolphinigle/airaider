@@ -70,7 +70,8 @@
 
 /* an Unknown's card back (the pull screen's): the kind icon over its star row, on a dark card */
 .mk-back { display: inline-grid; justify-items: center; align-content: center; gap: 2px; flex: none; border-radius: var(--r-sm); background: var(--dark-2); border: 2px solid var(--gold-l); }
-.mk-back.md { width: 56px; height: 64px; }
+.mk-back.md { width: 56px; height: 68px; gap: 1px; }
+.mk-blv { font: 700 var(--t-xs)/1 var(--mono); color: var(--dark-ink); }
 .mk-back.sm { width: 32px; height: 40px; border-width: 1.5px; }
 .mk-bkind { font-size: var(--i-lg); line-height: 1; font-family: "Game Emoji", var(--body); }
 .mk-back.sm .mk-bkind { font-size: var(--i-sm); }
