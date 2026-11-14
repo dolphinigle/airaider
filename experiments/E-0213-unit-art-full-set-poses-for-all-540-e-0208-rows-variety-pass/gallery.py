@@ -1,10 +1,10 @@
 # E-0213 review gallery: python3 gallery.py <out dir>  ->  <out>/index.html and <out>/img/<race>-<gender>__<key>.jpg
-# One card per merc: the newest splash and sheet side by side (runs in order full, redo1, redo2, sheet1, redo3; later wins), what was
+# One card per merc: the newest splash and sheet side by side (runs in order full, redo1, redo2, sheet1, redo3, redo4, sheet2, redo5; later wins), what was
 # redrawn tonight and why, the frame defects proposed for a re-roll (checks/sheet-redraws.json), and the checkers' notes.
 import glob, html, json, os, sys
 from PIL import Image
 here = os.path.dirname(os.path.abspath(__file__)); out = sys.argv[1]; os.makedirs(os.path.join(out, 'img'), exist_ok=True)
-RUNS = ['full', 'redo1', 'redo2', 'sheet1', 'redo3']
+RUNS = ['full', 'redo1', 'redo2', 'sheet1', 'redo3', 'redo4', 'sheet2', 'redo5']
 specs = {}
 for f in sorted(glob.glob(os.path.join(here, 'specs', '*.json'))):
     t = os.path.basename(f)[:-5]
@@ -30,7 +30,7 @@ for f in glob.glob(os.path.join(here, 'checks', '*.json')):
 sr = json.load(open(os.path.join(here, 'checks', 'sheet-redraws.json')))
 for id, v in sr['frame_proposed'].items(): add(id, 'reroll', v)
 redrawn = {}
-for fx in ['fixes-redraw1.json', 'fixes-redraw2.json', 'fixes-sheet1.json', 'fixes-sheet2.json']:
+for fx in ['fixes-redraw1.json', 'fixes-redraw2.json', 'fixes-sheet1.json', 'fixes-sheet2.json', 'fixes-sheet3.json', 'fixes-sheet4.json']:
     for f in json.load(open(os.path.join(here, 'variety', fx))): redrawn.setdefault(f['id'], f['why'].split(':', 1)[-1].strip())
 for id in sr['sfw_redrawn_tonight']: redrawn.setdefault(id, 'sheet redrawn for a safe-for-work slip (hurt box, rest or show-through)')
 cards = []

@@ -27054,5 +27054,115 @@
   },
   "syncPrice": 0.03488,
   "cost": 0.01744
+ },
+ {
+  "at": "2026-11-14T01:41:20.769Z",
+  "run": "redo4",
+  "tag": "catkin-woman__smithing-sheet",
+  "quality": "medium",
+  "batch": "batch_6af7b965a2848190a9860ee94783e17e",
+  "usage": {
+   "input_tokens": 3627,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1771
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4005
+  },
+  "syncPrice": 0.03504,
+  "cost": 0.01752
+ },
+ {
+  "at": "2026-11-14T01:41:20.778Z",
+  "run": "redo4",
+  "tag": "dragonkin-woman__unorthodox-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6af7b965a2848190a9860ee94783e17e",
+  "usage": {
+   "input_tokens": 3618,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1762
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3996
+  },
+  "syncPrice": 0.035,
+  "cost": 0.0175
+ },
+ {
+  "at": "2026-11-14T01:41:20.784Z",
+  "run": "redo4",
+  "tag": "human-woman__smithing-sheet",
+  "quality": "medium",
+  "batch": "batch_6af7b965a2848190a9860ee94783e17e",
+  "usage": {
+   "input_tokens": 3574,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1718
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3952
+  },
+  "syncPrice": 0.03478,
+  "cost": 0.01739
+ },
+ {
+  "at": "2026-11-14T01:41:48.528Z",
+  "run": "redo5",
+  "tag": "catkin-woman__tailoring-splash",
+  "quality": "medium",
+  "batch": "batch_6af7bb675614819095dccd91d2a8b1b3",
+  "usage": {
+   "input_tokens": 834,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 834
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1273
+  },
+  "syncPrice": 0.01734,
+  "cost": 0.00867
+ },
+ {
+  "at": "2026-11-14T01:46:00.546Z",
+  "run": "redo5",
+  "tag": "catkin-woman__tailoring-sheet",
+  "quality": "medium",
+  "batch": "batch_6af7bc621c888190b767c69d606a1b4a",
+  "usage": {
+   "input_tokens": 3604,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1748
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3982
+  },
+  "syncPrice": 0.03493,
+  "cost": 0.01746
  }
 ]
