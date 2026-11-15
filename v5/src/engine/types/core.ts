@@ -4,8 +4,8 @@
 
 import type { RngState } from '../rng';
 import type { BaseCommand, BaseEvent, BaseState, RungPaid, Stock } from './base';
-import type { RosterCommand, RosterEvent, RosterState } from './roster';
-import type { QuestCommand, QuestEvent, QuestState } from './quest';
+import type { Merc, RosterCommand, RosterEvent, RosterState, Ticket } from './roster';
+import type { Quest, QuestCommand, QuestEvent, QuestState, Ware } from './quest';
 import type { FightEvent } from './fight';
 import type { AiState, TextCommand } from './text';
 import type { EventsState } from './events';
@@ -53,6 +53,27 @@ export interface GameState {
   tally: Tally;            // this week's progress events (balance.md §2), counted by each module with util.tally(); reset each week
   raised?: { building: string; built: boolean }[]; // D-0600: this week's buildings built (or raised a tier), for the report's dialogue only; reset each week
   nextId: number;          // id counter for everything the game makes (mercs, tickets, relics, Materials, quests, wares)
+  prep?: PrepWeek;         // D-0720, D-0721: next week, prepared at the End week click and hidden until the report is left (week/prep.ts)
+}
+
+/**
+ * D-0720, D-0721: the next week as the foresee copy made it at the End week click (the run played out, the week resolved, the next
+ * week's start dealt), kept hidden; leaving the report adopts it (week/prep.ts). Thrown away when the real week does not resolve
+ * the way the copy's did (`key`).
+ */
+export interface PrepWeek {
+  week: number;            // the week it is for
+  key: string;             // the copy's resolved week (week/prep.ts prepKey); the real week must resolve to the same key
+  nextId: number;          // the copy's id counter after the start: the real counter jumps to it, so the prepared ids stay unique
+  events: EventsState;     // drawEvents' result
+  board: Quest[];          // the three quests (their AI calls are asked at the click)
+  market: Ware[];
+  contracts: ContractsState;
+  tickets: Ticket[];       // the Unknowns the start gave (the Inn's, an event's), in order
+  hidden: Record<string, Merc>; // D-0721 part 3: their recruits, by ticket id
+  stock: Record<string, number>; // goods an event gave (added to the stock as it stands)
+  tally: Tally;            // the new week's tally from the start
+  ev: GameEvent[];         // the start's events, replayed on adopting
 }
 
 export interface NewGameOpts { seed: number }

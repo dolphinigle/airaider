@@ -266,7 +266,8 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
     title: '', hook: '', foeNames: [], bossName: '', targeted: false,
   };
   Object.assign(quest, questText(s, quest), questFoes(s, quest));
-  quest.deal = questDeal(s, quest, deal, skills, pairs); // ui-ai.md: the quest card call picks from these (engine/text/ai.ts)
+  // ui-ai.md: the quest card call picks from these (engine/text/ai.ts); D-0721: the skills a quest-ending check may take, so a swap re-checks it
+  quest.deal = questDeal(s, quest, deal, skills, pairs, skills.filter(k => cd.best(k) >= q.gateMinChance));
   return quest;
 }
 

@@ -5,7 +5,7 @@ import { existsSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { aiRequests, choices, newGame, step } from '../src/engine/index';
-import type { AiRequest, Command, GameState } from '../src/engine/types';
+import type { AiRequest, Command, GameState, Ticket } from '../src/engine/types';
 import { aiCommand, aiLog, promptFor, settle } from '../src/ai/index';
 import { claudeArgs, limiter, parseClaudeOutput } from '../src/ai/claude';
 import { callCodex, codexArgs, parseCodexOutput } from '../src/ai/codex';
@@ -15,7 +15,7 @@ import { sampleKey, sampleRequests } from '../src/cli/ai';
 import { autoPick } from '../src/cli/policy';
 import { abilitiesRequest, checkReply } from '../src/engine/text';
 import { ELEMENT_STYLE, MOVES, typeLabel } from '../src/engine/data';
-import { bestSkill, newMerc, rollBattleSkill, styleOf, styleTrait } from '../src/engine/roster';
+import { bestSkill, newMerc, prepareUnit, rollBattleSkill, styleOf, styleTrait } from '../src/engine/roster';
 import { seedRng } from '../src/engine/rng';
 
 type Sc = { type?: string; enum?: string[]; items?: Sc; maxItems?: number; properties?: Record<string, Sc> };
@@ -39,6 +39,8 @@ function fakeOut(sc: Sc, key = '', alt = false): unknown {
   if (sc.type === 'object') return Object.fromEntries(Object.entries(sc.properties ?? {}).map(([k, v]) => [k, fakeOut(v, k, alt)]));
   return TEXT[key]?.() ?? 'A cold wind moves through the reeds.';
 }
+/** D-0721 part 3: an Unknown held now (the Inn's, an event's), its recruit rolled and hidden, its AI call asked; the Unknowns screen open */
+const hide = (s: GameState, t: Ticket): GameState => { s.roster.tickets.push(t); prepareUnit(s, t); s.screen = { name: 'unknowns' }; return s; };
 const fake = (alt = false): Transport => async p => ({ text: JSON.stringify(fakeOut(p.schema as Sc, '', alt)), tokensIn: 10, tokensOut: 10 });
 /** the engine's own picks with new text: an answer that changes no play */
 const sameAnswer = (req: AiRequest): Record<string, unknown> => {
@@ -117,56 +119,55 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     expect(aiRequests(after).some(r => r.id === req.id)).toBe(false);         // one call per artifact
   });
 
-  it('quest picks land on the card: battle mods, check skills, names, drop lines', () => {
-    const games = Array.from({ length: 20 }, (_, i) => newGame({ seed: i + 1 }));
-    const s = games.find(g => aiRequests(g).some(r => r.kind === 'quest' && r.drops.length && r.checks.n))!;
-    const req = aiRequests(s).find(r => r.kind === 'quest' && r.drops.length && r.checks.n)!;
+  it('quest picks land on the card: battle mods, check skills, names, drop lines (D-0721: a card of the week prepared at End week)', () => {
+    const games = Array.from({ length: 20 }, (_, i) => [{ t: 'skipQuest' }, { t: 'endWeek' }].reduce((g, c) => step(g, c as Command).state, newGame({ seed: i + 1 })));
+    const prepared = (g: GameState, r: AiRequest): boolean => r.kind === 'quest' && r.drops.length > 0 && r.checks.n > 0 && !!g.prep?.board.some(q => q.id === r.ref);
+    const s = games.find(g => aiRequests(g).some(r => prepared(g, r)))!;
+    const req = aiRequests(s).find(r => prepared(s, r))!;
     if (req.kind !== 'quest') throw new Error('no quest with drops and checks');
     const out = fakeOut(promptFor(req).schema as Sc, '', true) as Record<string, unknown>;
-    const q = step(s, { t: 'aiText', id: req.id, out }).state.quest.board.find(x => x.id === req.ref)!;
+    const q = step(s, { t: 'aiText', id: req.id, out }).state.prep!.board.find(x => x.id === req.ref)!;
     if (checkReply(req, out).ok.mods) expect(q.mods).toEqual(out.mods);
     expect(q.nodes.filter(n => n.kind === 'check').map(n => n.kind === 'check' && n.skill)[0]).toBe((out.checks as string[])[0]);
     expect(q.nodes.flatMap(n => (n.drop?.kind === 'ticket' ? [n.drop.ticket.text] : []))[0]).toContain('a cold wind moves through the reeds') // E-0040: a drop line lands as a phrase;
     expect(q.title).toBe('Reeds and Bones');
   });
 
-  it('a met recruit takes the AI\'s skill picks from its deal, then asks for its abilities; a hired one keeps its skills', () => {
-    let s = newGame({ seed: 3 });
-    s.roster.tickets.push({ id: 'tx', kind: 'recruit', star: 3, level: 1, leans: [], text: 'Stranger ★★★ (recruit): a tall woman with a crossbow', from: 'inn', week: 1 });
-    s.screen = { name: 'unknowns' };
-    s = step(s, choices(s).find(c => c.cmd.t === 'reveal' && c.cmd.ticket === 'tx')!.cmd).state;
+  it('a recruit hidden in its ticket takes the AI\'s skill picks from its deal, then asks for its abilities; a revealed one keeps its skills (D-0721)', () => {
+    const s = hide(newGame({ seed: 3 }), { id: 'tx', kind: 'recruit', star: 3, level: 1, leans: [], text: 'Stranger ★★★ (recruit): a tall woman with a crossbow', from: 'inn', week: 1 });
     const req = aiRequests(s).find(r => r.kind === 'recruit' && !r.fixed)!;
-    if (req.kind !== 'recruit') throw new Error('no reveal request');
-    const m0 = s.roster.met[0]!, out = fakeOut(promptFor(req).schema as Sc, '', true) as Record<string, unknown>;
-    const s2 = step(s, { t: 'aiText', id: req.id, out }).state, m = s2.roster.met[0]!;
+    if (req.kind !== 'recruit') throw new Error('no recruit request');
+    const m0 = s.roster.hidden!.tx!, out = fakeOut(promptFor(req).schema as Sc, '', true) as Record<string, unknown>;
+    const s2 = step(s, { t: 'aiText', id: req.id, out }).state, m = s2.roster.hidden!.tx!;
     if (req.work.n) for (const k of out.work as string[]) expect(m.skills[k as keyof typeof m.skills]).toBeTruthy();
     for (const k of req.known) expect(m.skills[k as keyof typeof m.skills]).toBeTruthy(); // D-0466: the given facts (the wild, a lean's skill) stand
     expect(m.name).not.toBe(m0.name);
     expect(m.backstory).toBe('A cold wind moves through the reeds.');
     expect(s2.rng).toEqual(s.rng); // ui-ai.md checklist 18
     expect(aiRequests(s2).filter(r => r.kind === 'abilities').length).toBe(1); // D-0561 item 8: one fight call a merc
-    // a late reply (the Stranger already hired) lands its text, never its picks
-    const hired = clone(s); const u = hired.roster.met.shift()!; hired.roster.mercs.push(u);
-    const late = step(hired, { t: 'aiText', id: req.id, out }).state.roster.mercs.find(x => x.id === u.id)!;
-    expect(late.skills).toEqual(u.skills);
-    expect(late.backstory).toBe('A cold wind moves through the reeds.');
+    expect(step(s2, { t: 'reveal', ticket: 'tx' }).state.roster.met[0]!.skills).toEqual(m.skills); // the reveal shows it as written
+    // a late reply (the Stranger already revealed, then hired) lands its text, never its picks
+    for (const late0 of [step(s, { t: 'reveal', ticket: 'tx' }).state]) {
+      const u = late0.roster.met[0]!, met = step(late0, { t: 'aiText', id: req.id, out }).state.roster.met[0]!;
+      expect(met.skills).toEqual(u.skills);
+      expect(met.backstory).toBe('A cold wind moves through the reeds.');
+      const hired = clone(late0); hired.roster.mercs.push(hired.roster.met.shift()!);
+      expect(step(hired, { t: 'aiText', id: req.id, out }).state.roster.mercs.find(x => x.id === u.id)!.skills).toEqual(u.skills);
+    }
   });
 
   it('D-0466, D-0472 item 3: the AI\'s other picks never move a lean\'s battle skill: it keeps its skill and its fighting state', () => {
     let hits = 0;
     for (let seed = 1; seed <= 12; seed++) {
-      let s = newGame({ seed });
-      s.roster.tickets.push({ id: 'tx', kind: 'recruit', star: 3, level: 1, leans: [{ group: 'Skill', name: 'Melee', star: 3, strength: 'guaranteed' }], text: 'Stranger (recruit): a spear on a shoulder', from: 'inn', week: 1 });
-      s.screen = { name: 'unknowns' };
-      s = step(s, { t: 'reveal', ticket: 'tx' }).state;
+      const s = hide(newGame({ seed }), { id: 'tx', kind: 'recruit', star: 3, level: 1, leans: [{ group: 'Skill', name: 'Melee', star: 3, strength: 'guaranteed' }], text: 'Stranger (recruit): a spear on a shoulder', from: 'inn', week: 1 });
       const req = aiRequests(s).find(r => r.kind === 'recruit' && !r.fixed)!;
-      if (req.kind !== 'recruit') throw new Error('no reveal request');
-      const m0 = s.roster.met[0]!, d = m0.deal!;
+      if (req.kind !== 'recruit') throw new Error('no recruit request');
+      const m0 = s.roster.hidden!.tx!, d = m0.deal!;
       const altWork = req.work.deal.filter(k => !d.picked.work.includes(k as never)).slice(0, req.work.n);
       if (!req.work.n || altWork.length < req.work.n) continue; // the work picks must differ, so the AI's pick re-hands the stars
       hits++;
       const out = { ...(fakeOut(promptFor(req).schema as Sc, '', true) as Record<string, unknown>), work: altWork, battle: [...d.picked.battle] };
-      const m = step(s, { t: 'aiText', id: req.id, out }).state.roster.met[0]!;
+      const m = step(s, { t: 'aiText', id: req.id, out }).state.roster.hidden!.tx!;
       expect(m.deal!.picked.work).toEqual(altWork);
       expect(m.skills.Melee!.star).toBe(m0.skills.Melee!.star);
       expect(m.battle.find(b => b.skill === 'Melee')).toEqual(m0.battle.find(b => b.skill === 'Melee')); // its move, mods, style and deal

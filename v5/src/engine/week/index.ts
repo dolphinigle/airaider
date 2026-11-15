@@ -10,8 +10,8 @@
 
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
-import { consumeNeeds, figText, isConsumed, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
-import { autoLevelUps, canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
+import { consumeNeeds, figText, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
+import { autoLevelUps, canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, type LeaveNeed } from '../data';
 import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary, usedAt } from '../stock';
 import { needFree } from '../events/read';
@@ -21,10 +21,13 @@ import { reportRequest } from '../text';
 import { drawEvents, eventTitles, isHardWeek } from '../events';
 import { weekPlan } from './plan';
 import { awayIds, dealBoard, loanedOut, resolveContracts } from '../contracts';
-import { allUnits, clone, err, idNum } from '../util';
+import { allUnits, clone, err, hash, idNum } from '../util';
+import { seedRng } from '../rng';
+import { adoptPrep, checkPrep, keepPrep, prepMark } from './prep';
 import { P } from '../params';
 
 export { weekPlan } from './plan';
+export { prepPending } from './prep';
 export type { PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan } from './plan';
 
 export interface WeekPreview {
@@ -204,11 +207,13 @@ export function applyWeekCommand(s: GameState, cmd: WeekCommand, ev: GameEvent[]
   }
 }
 
-/** D-0320: End week. A full plan departs (phase 'run'); otherwise the week resolves with nobody away (D-0305: skip). */
+/** D-0320: End week. A full plan departs (phase 'run'); otherwise the week resolves with nobody away (D-0305: skip). D-0721: either
+ *  way the next week is prepared now, on a copy (prepareWeek). */
 export function endWeek(s: GameState, ev: GameEvent[]): void {
   const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest);
   if (q && plan.squad.length === q.size) {
-    startRun(s, ev);
+    const copy = startRun(s, ev); // the foresee copy, the run played to its end (D-0599)
+    prepareWeek(s, copy, s.quest.run!.squad);
     s.phase = 'run';
     s.screen = { name: 'run' };
     return;
@@ -216,14 +221,36 @@ export function endWeek(s: GameState, ev: GameEvent[]): void {
   if (q) ev.push({ t: 'info', text: `The squad for ${q.title} is not full: no quest this week.` });
   s.quest.run = null;
   resolveWeek(s, [], ev);
+  prepareWeek(s, { ...clone({ ...s, history: [] }), history: s.history.slice() }, []);
+  checkPrep(s); // the copy is this very week: it stands, its ids reserved
   s.phase = 'report';
   s.screen = { name: 'report' };
 }
 
-/** After any command: a run that just ended resolves the week, banking it first (phase 'run' → 'reward'). */
+/**
+ * D-0720, D-0721: prepare next week on `c`, a copy of the real state at the End week click (with a squad away, foresee's copy, the
+ * run played to its end): the week resolves on it (as settle would), then next week's start is dealt (events, board, Inn ticket,
+ * Market, contracts) and kept hidden in s.prep, its AI calls asked now. The copy is dropped; s.rng draws nothing for it.
+ */
+function prepareWeek(s: GameState, c: GameState, away: string[]): void {
+  syncWorn(c); // as step() runs it before settle (and, with nobody away, after End week)
+  if (away.length) {
+    c.quest.run!.foreseen = s.quest.run!.foreseen;
+    resolveWeek(c, away, []);
+  }
+  const mark = prepMark(c), ev: GameEvent[] = [];
+  syncWorn(c);
+  turnWeek(c);
+  dealWeek(c, ev);
+  keepPrep(s, c, mark, ev);
+}
+
+/** After any command: a run that just ended resolves the week, banking it first (phase 'run' → 'reward'). D-0721: the prepared
+ *  week stands only if the week resolved as the copy's did (a Retreat throws it away). */
 export function settle(s: GameState, ev: GameEvent[]): void {
   if (s.phase === 'run' && s.quest.run?.result) {
     resolveWeek(s, s.quest.run.squad, ev);
+    checkPrep(s);
     s.phase = 'reward';
     s.screen = { name: 'reward' };
   }
@@ -306,18 +333,41 @@ function reportSkillUps(s: GameState, evs: GameEvent[]): ReportSkillUp[] {
   return out;
 }
 
-/** Step 8, on leaving the Base report: the week advances; the week's events are dealt (D-0406); next week's board (War Room target as set), the Inn's Strangers, the Market's restock (D-0303, D-0305, D-0320). */
+/**
+ * Step 8, on leaving the Base report: the week advances; the week's events are dealt (D-0406); next week's board (War Room target as
+ * set), the Inn's Strangers, the Market's restock (D-0303, D-0305, D-0320). D-0721: the week prepared at the End week click is adopted
+ * when it still stands; else it is dealt now, as before.
+ */
 export function startNextWeek(s: GameState, ev: GameEvent[]): void {
+  const p = s.prep;
+  delete s.prep;
+  turnWeek(s);
+  if (p?.week === s.week) adoptPrep(s, p, ev); else dealWeek(s, ev);
+  s.phase = 'plan';
+  s.screen = { name: 'board' };
+  ev.push({ t: 'week', week: s.week, text: `Week ${s.week} begins.` });
+}
+
+/** Step 8's fixed part: the week number, the tally, the HP between quests (no dice). */
+function turnWeek(s: GameState): void {
   s.week++;
   s.tally = {};
   delete s.raised;                                // D-0600: the report's dialogue read last week's
   newWeekRoster(s);
+  pruneHidden(s);                                 // D-0721: a hidden recruit whose ticket is gone goes with the week
+}
+
+/**
+ * Step 8's dealt part. D-0721: from the week's own stream (seeded by the seed and the week), so the main stream never draws for it:
+ * a prepared week and one made at the report draw alike, and the adopted week's dice are never drawn again by the week's play.
+ */
+function dealWeek(s: GameState, ev: GameEvent[]): void {
+  const main = s.rng;
+  s.rng = seedRng(hash(`${s.seed}:week:${s.week}`));
   drawEvents(s, ev);                              // D-0406: this week's events, before the board, Inn and Market are made
   nextWeekQuest(s, ev);
   dealBoard(s, ev);                               // D-0405, D-0508: the Contracts Office board, dealt every week the office stands lit
-  s.phase = 'plan';
-  s.screen = { name: 'board' };
-  ev.push({ t: 'week', week: s.week, text: `Week ${s.week} begins.` });
+  s.rng = main;
 }
 
 /**

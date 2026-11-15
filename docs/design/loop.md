@@ -53,6 +53,8 @@ Claude's reading of the order (the decisions fix the screens, not the steps). Af
 7c. **Level-ups:** every merc and thrall whose XP bar is full and whose Morale (Terror) meets the next level's need levels up, after this week's wages, so the new wage starts next week (D-0544).
 8. **Next week:** a new board (War Room targeting applies to it), the Inn's recruit tickets, the Market's restock, the Contracts Office's offers (dealt unstaffed, a Broker raises the pay, D-0508) (D-0303, D-0305, D-0320, D-0418).
 
+**Prepared ahead (D-0720, D-0721, [preload.md](preload.md)):** steps 1–8 are already decided at the End week click (the run draws no input but Retreat), so the engine plays them then, on a copy, and keeps step 8's result hidden as the prepared week; the AI writes it while the player watches the run, the Reward and the report, and leaving the report adopts it. The real week still plays steps 1–7 as the player watches; if it does not resolve as the copy's did (a Retreat), the prepared week is thrown away and step 8 runs on leaving the report, as before. Step 8 draws from the week's own random stream, so the main stream never draws for it.
+
 ### Early weeks and later weeks
 
 - **Early, resource weeks alternate with quest weeks;** later the player wants a quest every week (D-0291). Both come from the skip choice, not a rule.

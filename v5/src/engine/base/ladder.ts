@@ -8,7 +8,7 @@
 import { P } from '../params';
 import { GOODS } from '../data';
 import type { GameEvent, GameState, RungPaid } from '../types';
-import { newTicket, pensOpen, prizeRelic, promiseLean, pushFind, starNum, ticketShown } from '../roster';
+import { newTicket, pensOpen, prepareUnit, prizeRelic, promiseLean, pushFind, starNum, ticketShown } from '../roster';
 import { tally } from '../util';
 import { starText } from '../text';
 
@@ -122,6 +122,7 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
       // computed star is at least the rung's; the rest of its leans are dealt at that quality as any ticket's
       const t = newTicket(s, r.kind, r.star, medianLevel(s), 'prestige', [promiseLean(s.rng, r.star)]);
       s.roster.tickets.push(t);
+      prepareUnit(s, t); // D-0721 part 3: the recruit rolled now, its AI calls asked
       tally(s, 'unknown');
       where = ' (see Unknowns)';
       paid.detail = `Lv ${t.level}: reveal it on Unknowns`;

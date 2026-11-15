@@ -11,7 +11,7 @@ import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
 import { err, findMerc, idNum, tally } from '../util';
 import { power, restOfRun } from '../fight';
-import { buyWare, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, restockMarket, sellables, sellThing, wareOffer } from '../roster';
+import { buyWare, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, restockMarket, sellables, sellThing, wareOffer } from '../roster';
 import { awayCost, buildingOutput, resting } from '../base';
 import { starText } from '../text';
 import { eventMarket, merchantStall, quietRoad } from '../events/read';
@@ -206,6 +206,7 @@ export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
     for (let i = 0; i < P.quest.innRecruits; i++) {
       const t = innTicket(s), seek = innSeek(s); // D-0669, D-0690: a named skill comes with every recruit, at worse odds
       s.roster.tickets.push(t);
+      prepareUnit(s, t); // D-0721 part 3: the recruit rolled now (at the End week click when the week is prepared), its AI calls asked
       tally(s, 'unknown');
       ev.push({ t: 'info', text: `The Inn${seek ? ` (looking for ${seek})` : ''}: ${ticketShown(t)}.` });
     }

@@ -15,6 +15,8 @@
 
 ### 1. The next week is prepared at the End week click
 
+**Built** (2026-11-15; `v5/src/engine/week/prep.ts`, `week/index.ts` endWeek, settle, startNextWeek; D-0722). `s.prep` holds the week it is for, the copy's key, its id counter, and what step 8 made: the events, the board, the Market, the Contracts board, the Unknowns it gave (the Inn's, an event's) with their hidden recruits, an event's goods, the tally and the start's events (replayed on adopting). The real id counter jumps past the prepared ids once the real week resolves. **Thrown away** when the real week does not resolve to the copy's key (the rng stream, the id counter, gold, stock, Prestige held, each unit's level, XP, HP, Morale and injuries, the Unknowns): a Retreat always moves it. Step 8 draws from the week's own random stream (seeded by the seed and the week), so a prepared week and one made at the report draw alike and the main stream never draws for it (D-0722). The prepared content names no unit (board, Market, Contracts offers and events keep no unit id), so a hire or a pass on the Reward screen cannot leave it pointing at nobody.
+
 - At departure the engine already plays the quest on a copy. It now carries that copy on through the week's resolution (`resolveWeek`) and the start of the next week (events, board, Inn ticket, Market, contracts), and keeps what the copy made as the **prepared week** in the real state (`s.prep`): hidden, with the week number it is for.
 - A week with no squad sent prepares at the same click (there is no run; the copy resolves the week and prepares).
 - The AI calls for the prepared content (each quest's card; the prepared recruits of part 3) are asked at once, in the real state's request list, and their answers land in the prepared content while the player watches the run, the reward and the report. They are not dropped when the week turns.
@@ -23,11 +25,22 @@
 
 ### 2. Facts freeze when a thing is shown
 
+**Built** (`v5/src/engine/text/ai.ts` applyQuest, applyRecruit, applyAbilities; the GUI's wait `PREP_WAIT_MS` 6 s in `v5/src/web/App.tsx`, a spinner on the report's Next week). Shown means: a quest on the board (week 1's too: it is shown from the start, so its call writes text only, a change from before), a recruit revealed (met, hired, kept). A met Stranger no longer takes picks. A reply for a hidden recruit or a prepared quest prints no "✍" line until the thing is shown. The 50% rule is re-checked on a prepared quest from the deal's `gate` (the dealt skills the board squad passed at least 50% when the board was made).
+
 - An AI answer may set game facts only on content the player has not been shown: a prepared quest, a prepared recruit. Once it is shown (the week adopted, the ticket revealed), a late answer writes names and text only; the engine's own picks stand as the facts.
 - Leaving the report waits a short time (the End week spinner's pattern, a few seconds, one number) for the prepared quests' answers; after that the board opens with whatever has landed, facts frozen.
 - So the board's odds, a check's skill and a recruit's skills never move in front of the player.
 
 ### 3. A ticket's recruit exists before the click
+
+**Built** (`v5/src/engine/roster/index.ts` ticketUnit, prepareUnit, reveal; D-0723). A unit ticket's recruit rolls from the ticket's own stream (seeded by the seed and the ticket's id; its id is the ticket's number), so it is the same recruit whenever it is rolled. It is rolled, kept hidden (`roster.hidden`, by ticket id) and its two calls asked when the ticket becomes the player's: it joins the Unknowns (the Inn's weekly ticket, an event's free recruits and free Unknown, a Prestige prize, a Market buy) or the squad departs carrying it as a quest drop. A Market ware never bought and a drop on a quest not sent are never rolled (no calls for them). The ticket kinds and their paths:
+- **Inn ticket** (`from: 'inn'`): made by step 8, so on the copy at the End week click; its recruit rides in `s.prep` by ticket id and joins `roster.hidden` on adopting. After a Retreat: made on leaving the report, rolled then. The Wanted notice's skill is read when the ticket is made (a Guaranteed lean on the ticket), so it is frozen in the ticket at the click; the player cannot change it between the click and the report.
+- **Event tickets** (free recruit, caravan, free Unknown of a unit kind): made by step 8, as the Inn's.
+- **Quest drops** (recruit, captive; `from: 'quest'`): made with the board a week earlier, so they exist in the real state at the click: rolled at departure (startRun), before the foresee copy, so the copy and the real run carry the same recruit. Not carried from the copy: they never were made on it.
+- **Prestige prize** (`from: 'prestige'`): made when the real week resolves (the run's last node), rolled then, before any reveal click; not carried from the copy (the copy's own is dropped with it).
+- **Market tickets** (the 1★ recruit, unit wares, premiums): rolled on the buy. Bought and opened at once: its calls land after the reveal, text only.
+- **Materials** reveal no unit: their call stays at the identify (section 4).
+A ticket with no hidden recruit (an older save) is rolled at the reveal from the same stream, its call asked then, facts frozen from then.
 
 - When a recruit ticket comes into being (the Inn's weekly ticket, a quest's reward tickets, a Prestige prize, a Market ticket: every kind that reveals a unit), its recruit is rolled at once, hidden, and its AI calls are asked then. The reveal click shows a finished recruit.
 - The Inn ticket of the prepared week and the reward tickets of the foreseen quest are made on the copy, so their recruits are prepared at the End week click and carried over by the ticket's identity; when the real week makes the same ticket it finds its recruit ready.
@@ -40,7 +53,7 @@
 - Both UIs: the text UI answers every AI call after each step already, so it adopts a fully written week; the web UI gains only the short wait at the report and loses the swap on the board.
 - With the AI off, everything is the engine's stand-in content, prepared the same way.
 
-## Found while tracing, to settle in the same build
+## Found while tracing, to settle in the same build (both built)
 
 - The engine only lets a check end the quest when the board squad passes it at least half the time; the AI's swap of that check's skill could break the promise. The swap now happens before the quest is shown, so the promise is re-checked on the prepared quest after the answer lands (a check that no longer holds stops being quest-ending).
 - A recruit revealed on the Reward screen whose answer came late kept its stand-in text for good; with part 3 its answer has the whole run to arrive.

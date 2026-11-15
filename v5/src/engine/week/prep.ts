@@ -1,0 +1,70 @@
+// D-0720 (designer: "create the quests when the end week is clicked so it becomes ready when the week start"), D-0721: the prepared
+// week. At the End week click the foresee copy (quest/foresee.ts) is carried on through the week's resolution and the next week's
+// start; what that start made is kept hidden in the real state (s.prep) and its AI calls are asked at once, in the real state's
+// request list (their `week` is the prepared week's, so they live through the week turn). Leaving the report adopts it.
+//
+// Valid: the real week resolves to the copy's key (prepKey: the rng stream, the id counter, gold, stock, Prestige and the units).
+// A Retreat always breaks it (fewer dice drawn); so does anything else that made the real week differ. Then it is thrown away and
+// the next week is made at the report as before. Reward-screen choices (hire, keep, pass, a reveal) come after the check: they
+// never throw it away (the one-week lag D-0721 accepts). The prepared content names no unit (the board, the Market, the Contracts
+// offers and the events read the roster but keep no unit id), so a hire or a pass cannot leave it pointing at nobody.
+
+import type { GameEvent, GameState, PrepWeek } from '../types';
+import { allUnits } from '../util';
+
+/** The resolved week's fingerprint: cheap, and any difference in the week's play moves it (the dice above all). */
+export function prepKey(s: GameState): string {
+  return JSON.stringify([s.rng, s.nextId, s.week, s.gold, s.stock, s.base.prestige.held, [...allUnits(s), ...(s.roster.pens ?? [])].map(m => [m.id, m.level, m.xp, m.hp, m.morale, m.injuries.length]), s.roster.tickets.map(t => t.id)]);
+}
+
+/** What the copy held before its next-week start, so the start's own additions can be told apart. */
+export interface PrepMark { key: string; requests: Set<string>; tickets: Set<string>; hidden: Set<string>; stock: Record<string, number> }
+export function prepMark(c: GameState): PrepMark {
+  return {
+    key: prepKey(c), requests: new Set(c.ai.requests.map(r => r.id)), tickets: new Set(c.roster.tickets.map(t => t.id)),
+    hidden: new Set(Object.keys(c.roster.hidden ?? {})), stock: { ...c.stock },
+  };
+}
+
+/** Keep the copy's next-week start in the real state (s.prep) and file its new AI requests there. */
+export function keepPrep(s: GameState, c: GameState, mark: PrepMark, ev: GameEvent[]): void {
+  const stock: Record<string, number> = {};
+  for (const [g, n] of Object.entries(c.stock)) { const d = n - (mark.stock[g] ?? 0); if (Math.abs(d) > 1e-9) stock[g] = d; }
+  const hidden = Object.fromEntries(Object.entries(c.roster.hidden ?? {}).filter(([id]) => !mark.hidden.has(id)));
+  const prep: PrepWeek = {
+    week: c.week, key: mark.key, nextId: c.nextId, events: c.events, board: c.quest.board, market: c.quest.market, contracts: c.contracts,
+    tickets: c.roster.tickets.filter(t => !mark.tickets.has(t.id)), hidden, stock, tally: { ...c.tally }, ev,
+  };
+  s.prep = prep;
+  s.ai.requests.push(...c.ai.requests.filter(r => !mark.requests.has(r.id) && !s.ai.requests.some(x => x.id === r.id)));
+}
+
+/** After the real week resolved: the prepared week stands if the week resolved as the copy's did (its ids reserved), else it goes. */
+export function checkPrep(s: GameState): void {
+  const p = s.prep;
+  if (!p) return;
+  if (p.week !== s.week + 1 || p.key !== prepKey(s)) { delete s.prep; return; } // pruneAi drops its requests
+  s.nextId = Math.max(s.nextId, p.nextId);
+}
+
+/** Leaving the report with a prepared week: take what the copy made; s.rng draws nothing for it. */
+export function adoptPrep(s: GameState, p: PrepWeek, ev: GameEvent[]): void {
+  s.events = p.events;
+  s.quest.run = null;
+  s.quest.plan = { quest: null, squad: [] };
+  s.quest.board = p.board;
+  s.quest.market = p.market;
+  s.contracts = p.contracts;
+  s.roster.tickets.push(...p.tickets);
+  if (Object.keys(p.hidden).length) Object.assign(s.roster.hidden ??= {}, p.hidden);
+  for (const [g, n] of Object.entries(p.stock)) s.stock[g] = (s.stock[g] ?? 0) + n;
+  for (const [k, n] of Object.entries(p.tally)) s.tally[k as keyof typeof s.tally] = (s.tally[k as keyof typeof s.tally] ?? 0) + (n ?? 0);
+  s.nextId = Math.max(s.nextId, p.nextId);
+  ev.push(...p.ev);
+}
+
+/** Read helper (the GUI's wait on leaving the report): the prepared quests' AI calls not answered yet. */
+export const prepPending = (s: GameState): number => {
+  const ids = new Set((s.prep?.board ?? []).map(q => q.id));
+  return ids.size ? s.ai.requests.filter(r => r.kind === 'quest' && ids.has(r.ref)).length : 0;
+};

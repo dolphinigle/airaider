@@ -3,7 +3,7 @@
 // screen moves on (the engine is already on the Reward by then), like v4's fight ghost.
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { aiRequests, choices, newGame, step } from '../engine/index';
+import { aiRequests, choices, newGame, prepPending, step } from '../engine/index';
 import type { Choice, Command, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
 import { FindBanner, ResourcePanel, TopBar, StartScreen, stepToasts, type Find } from './shell';
@@ -47,6 +47,8 @@ export interface Prefs { seed: number; speed: 1 | 2 | 4 }
 const DEFAULT_PREFS: Prefs = { seed: 7, speed: 1 };
 /** End week waits at most this long for the planned run's AI call; then the stock lines stand (ui-ai.md: AI text is flavor) */
 const END_WAIT_MS = 20000;
+/** D-0721: leaving the report waits at most this long for the prepared week's quest cards; then the board opens with what landed, its facts frozen */
+const PREP_WAIT_MS = 6000;
 
 export const load = <T,>(k: string): T | null => { try { const s = localStorage.getItem(k); return s ? (JSON.parse(s) as T) : null; } catch { return null; } };
 const store = (k: string, v: unknown): void => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage off: play on */ } };
@@ -146,9 +148,29 @@ export function App() {
       if (again && now.screen.name === g.screen.name) sendNow(again);
     });
   }, [ai, sendNow]);
+  // D-0721: leaving the report waits for the prepared quests' AI calls, at most PREP_WAIT_MS (the End week spinner's pattern), so the
+  // board opens with its twists, checks and odds as they stay; with the AI off, or every card back, nothing waits
+  const continueNow = useCallback((c: Choice) => {
+    const g = gameRef.current;
+    if (!g || !ai.enabled || !prepPending(g)) { sendNow(c); return; }
+    if (waiting.current) return;
+    waiting.current = true; setAiWait(true);
+    const until = Date.now() + PREP_WAIT_MS;
+    const tick = setInterval(() => { // the replies land through setGame; gameRef follows each render
+      const now = gameRef.current;
+      if (now && now.phase === 'report' && prepPending(now) && Date.now() < until) return;
+      clearInterval(tick); waiting.current = false; setAiWait(false);
+      const again = now?.phase === 'report' ? choices(now).find(x => x.cmd.t === 'continue') : undefined; // still on the report
+      if (again) sendNow(again);
+    }, 150);
+  }, [ai, sendNow]);
   // D-0628: End week asks first; the popup's Confirm ends it as above, Back closes it
   const [asking, setAsking] = useState<Choice | null>(null);
-  const send = useCallback((c: Choice) => { if (c.cmd.t === 'endWeek') setAsking(c); else sendNow(c); }, [sendNow]);
+  const send = useCallback((c: Choice) => {
+    if (c.cmd.t === 'endWeek') setAsking(c);
+    else if (c.cmd.t === 'continue' && gameRef.current?.phase === 'report') continueNow(c);
+    else sendNow(c);
+  }, [sendNow, continueNow]);
   const closeAsk = useCallback(() => setAsking(null), []);
   const confirmEnd = useCallback(() => { const a = asking; setAsking(null); if (a) endNow(a); }, [asking, endNow]);
 

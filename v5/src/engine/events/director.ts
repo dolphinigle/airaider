@@ -16,7 +16,7 @@ import { chance, pick, weighted } from '../rng';
 import { NEED_BUILDING } from '../data';
 import type { GameEvent, GameState, Ticket } from '../types';
 import { buildingOutput, freeRooms, goodValue, needServing, ownGoods } from '../base';
-import { drawKind, innFloorStar, newTicket, pushFind, rareTicket, ticketShown } from '../roster';
+import { drawKind, innFloorStar, newTicket, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
 import { tally } from '../util';
 import { isHalt } from '../calendar';
 import { EVENTS, EVENT_BY_ID, KEY_EVENTS, type EventDef, type EventKey } from './data';
@@ -81,6 +81,7 @@ export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | un
   const E = P.events, e = d.effect;
   const free = (t: Ticket): string => {
     s.roster.tickets.push(t);
+    prepareUnit(s, t); // D-0721 part 3: the recruit rolled now, its AI calls asked
     tally(s, 'unknown');
     if (rareTicket(t)) finds.push(t);
     return ticketShown(t);

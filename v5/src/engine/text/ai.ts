@@ -6,10 +6,12 @@
 // battle skill's ability) rolls from a local rng seeded by the game's seed and the artifact's id, so the rng stream is the same
 // with the AI on or off; only the AI's own picks change play, by design (v4's contract, D-0322).
 //
-// Picks land only while the artifact is unused (ui-ai.md Open details "a late reply lands its text fields but never its picks"):
-// a quest still on the plan's board, a Stranger still met, a starter before the first End week. A Material's and a forged relic's
-// calls only word them (D-0427: the forge's picks are the player's).
-// Every request expires when its week ends, and is dropped earlier when its artifact is gone (pruneAi).
+// D-0720, D-0721: picks (the game facts) land only while the artifact is not shown yet: a quest of the week prepared at the End
+// week click (s.prep), a recruit still hidden in its ticket (roster.hidden), a starter before the first End week. Once shown (the
+// board adopted, the ticket revealed) a reply lands its names and text only, so a number the player has seen never moves. A
+// Material's and a forged relic's calls only word them (D-0427: the forge's picks are the player's).
+// Every request expires when its week ends (a prepared week's requests carry that week), and is dropped earlier when its artifact
+// is gone (pruneAi).
 
 import { P } from '../params';
 import { ensureDialogue, greetingOf, greetingUtterance, shortUtterance, speaksAfter } from '../quest/dialogue';
@@ -56,9 +58,9 @@ const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind ===
 // ------------------------------------------------------------ deals the engine adds by hash (never the rng)
 
 /** D-0310: the quest card's deals: the engine's own (mods, skills, pairs) and its words (the fallback's place, two atoms). */
-export function questDeal(s: GameState, q: Quest, mods: BattleMod[], skills: SkillName[], pairs: ([DamageType, DamageType] | null)[]): QuestDeal {
+export function questDeal(s: GameState, q: Quest, mods: BattleMod[], skills: SkillName[], pairs: ([DamageType, DamageType] | null)[], gate: SkillName[] = []): QuestDeal {
   const place = questPlace(s, q);
-  return { mods: [...mods], skills: [...skills], pairs, place, atoms: hashDeal(`${s.seed}:${q.id}:atoms`, ATOMS, 2) };
+  return { mods: [...mods], skills: [...skills], pairs, place, atoms: hashDeal(`${s.seed}:${q.id}:atoms`, ATOMS, 2), gate: [...gate] };
 }
 /** D-0299: a room's Style deal beside the engine's pick: one of its race's Styles where it has another, the rest any Style. */
 export function styleDeal(key: string, race: Race, own: string): string[] {
@@ -204,11 +206,11 @@ export const ruleWords = (rule: string): string => rule.replace(/\s*\([^)]*\)/g,
  * the move's name. D-0631: an improvised attack (no combat skill) the same call, with `uses` its best skill and no style or
  * weapon (its look stays its work skill's). With the AI off the engine's picks and the plain names stand.
  */
-export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState): void {
+export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState, week = s.week): void {
   if (!b.deal) return;
   const st = styleOf(m), improvised = !m.battle.length;
   put(s, {
-    id: `abilities:${m.id}:${b.skill}`, kind: 'abilities', ref: m.id, week: s.week, skill: b.skill, name: m.name, who: abilitiesWho(m),
+    id: `abilities:${m.id}:${b.skill}`, kind: 'abilities', ref: m.id, week, skill: b.skill, name: m.name, who: abilitiesWho(m), // D-0721 `week`: a prepared recruit's second call lives as long as its first
     ...(improvised ? { uses: bestSkill(m) } : {}),
     rule: ruleWords(CLASS_RULE[b.skill]), elements: (b.deal.elements ?? []).map(typeLabel),
     deal: b.deal.moves.map(id => ({ name: MOVES[id]?.name ?? id, text: ruleWords(MOVES[id]?.rule ?? '') })),
@@ -417,11 +419,14 @@ export const auditAi = (req: AiRequest, out: Record<string, unknown>): string[] 
 
 // ------------------------------------------------------------ applying (never draws from s.rng)
 
-/** a unit anywhere: hired, kept, in the pens (D-0428) or met */
-const anyUnit = (s: GameState, id: string): Merc | undefined => allUnits(s).find(u => u.id === id) ?? s.roster.pens?.find(u => u.id === id) ?? s.roster.met.find(u => u.id === id);
-/** picks still land: a Stranger met and not yet taken, or a starter before the first End week */
+/** D-0721 part 3: a recruit still hidden in its ticket (the Unknowns' or the prepared week's) */
+const hiddenUnit = (s: GameState, id: string): Merc | undefined =>
+  Object.values(s.roster.hidden ?? {}).find(u => u.id === id) ?? Object.values(s.prep?.hidden ?? {}).find(u => u.id === id);
+/** a unit anywhere: hired, kept, in the pens (D-0428), met, or hidden in its ticket (D-0721) */
+const anyUnit = (s: GameState, id: string): Merc | undefined => allUnits(s).find(u => u.id === id) ?? s.roster.pens?.find(u => u.id === id) ?? s.roster.met.find(u => u.id === id) ?? hiddenUnit(s, id);
+/** picks still land (D-0721: the unit not shown yet): a recruit hidden in its ticket, or a starter before the first End week */
 const picksOpen = (s: GameState, m: Merc): boolean =>
-  s.roster.met.some(x => x.id === m.id) || (m.ticket === null && s.history.length === 0 && s.phase === 'plan');
+  hiddenUnit(s, m.id) === m || (m.ticket === null && s.history.length === 0 && s.phase === 'plan');
 /** a name no other unit wears */
 const freeName = (s: GameState, id: string, n: unknown): n is string =>
   typeof n === 'string' && ![...allUnits(s), ...(s.roster.pens ?? []), ...s.roster.met].some(u => u.id !== id && u.name.toLowerCase() === n.toLowerCase());
@@ -448,24 +453,38 @@ export function applyAiText(s: GameState, cmd: Extract<Command, { t: 'aiText' }>
   }
 }
 
+/** D-0720, D-0721: a quest of the prepared week takes the AI's picks (twists, checks, the Unknown pair); a quest on the shown board
+ *  (week 1's, one made at the report after a Retreat, a prepared one adopted before its reply came) takes its names and text only. */
 function applyQuest(s: GameState, req: Req<'quest'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
-  const q = s.quest.board.find(x => x.id === req.ref);
-  if (!q?.deal || s.phase !== 'plan') return;
-  if (ok.mods) { const was = q.mods; q.mods = ok.mods as BattleMod[]; fixFoeCounts(s, q, was); }
-  if (ok.checks) { const ks = ok.checks as SkillName[]; let i = 0; for (const n of q.nodes) if (n.kind === 'check') n.skill = ks[i++ % ks.length]!; }
-  if (typeof ok.pair === 'string' && req.pairs) {
-    const p = q.deal.pairs[req.pairs.indexOf(ok.pair)] ?? null;
-    [q.weak, q.resist] = p ?? [null, null];
-    if (!q.resist) q.immune = false;
+  const prepared = s.prep?.board.find(x => x.id === req.ref);
+  const q = prepared ?? (s.phase === 'plan' ? s.quest.board.find(x => x.id === req.ref) : undefined), board = prepared ? s.prep!.board : s.quest.board;
+  if (!q?.deal) return;
+  if (prepared) {
+    if (ok.mods) { const was = q.mods; q.mods = ok.mods as BattleMod[]; fixFoeCounts(s, q, was); }
+    if (ok.checks) { const ks = ok.checks as SkillName[]; let i = 0; for (const n of q.nodes) if (n.kind === 'check') n.skill = ks[i++ % ks.length]!; regate(q); }
+    if (typeof ok.pair === 'string' && req.pairs) {
+      const p = q.deal.pairs[req.pairs.indexOf(ok.pair)] ?? null;
+      [q.weak, q.resist] = p ?? [null, null];
+      if (!q.resist) q.immune = false;
+    }
   }
   const foes = ok.foes as (string | null)[], used = new Set<string>();
   q.foeNames = q.foeNames.map((f, i) => { const n = foes[i] && titled(foes[i]!); if (n && !used.has(n.toLowerCase())) { used.add(n.toLowerCase()); return n; } return f; });
   if (typeof ok.boss === 'string' && !used.has(ok.boss.toLowerCase())) q.bossName = ok.boss;
-  if (typeof ok.title === 'string' && !s.quest.board.some(o => o.id !== q.id && o.title === ok.title)) q.title = ok.title;
+  if (typeof ok.title === 'string' && !board.some(o => o.id !== q.id && o.title === ok.title)) q.title = ok.title;
   if (typeof ok.hook === 'string') q.hook = ok.hook;
   const drops = (ok.drops as (string | null)[] | undefined) ?? [];
   questTickets(q).forEach((t, i) => { const d = drops[i]; if (d) t.text = `${ticketPrefix(t)}: ${d}`; }); // D-0304: the line the reveal never contradicts
-  say(ev, `Quest card: ${q.title}. ${q.hook}`);
+  if (!prepared) say(ev, `Quest card: ${q.title}. ${q.hook}`); // a prepared card is news only once shown
+}
+
+/** D-0721 (quests.md Open details "Check skills"): after the AI swapped a prepared quest's check skills, a quest-ending check stays one
+ *  only on a skill the board's squad passes at least P.quest.gateMinChance (the deal's `gate`); else its fail shrinks the reward. */
+function regate(q: Quest): void {
+  for (const n of q.nodes) {
+    if (n.kind !== 'check' || n.fail.kind !== 'fail' || (q.deal?.gate ?? []).includes(n.skill)) continue;
+    n.fail = { kind: 'shrink', amount: Math.round((n.pass.kind === 'grow' ? n.pass.amount : 0) * P.quest.checkStake) };
+  }
 }
 
 /** D-0310: Swarm and Single target set every fight's foe count; leaving them, a fight takes a count in the usual range (hashed, no rng). */
@@ -501,7 +520,7 @@ function applyRun(s: GameState, req: Req<'run'>, ok: Record<string, unknown>, _e
 function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
   const m = anyUnit(s, req.ref);
   if (!m) return;
-  const open = picksOpen(s, m);
+  const open = picksOpen(s, m), hidden = hiddenUnit(s, m.id) === m;
   if (open && !req.fixed && m.deal) {
     const work = (ok.work as SkillName[] | undefined) ?? m.deal.picked.work, battle = (ok.battle as BattleSkill[] | undefined) ?? m.deal.picked.battle;
     if (!sameSet(work, m.deal.picked.work) || !sameSet(battle, m.deal.picked.battle)) repick(s, m, work, battle); // the engine's own picks: nothing moves
@@ -518,9 +537,10 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   if (ok.lines && !m.captive && !m.thrall) m.barks = ok.lines as Merc['barks']; // D-0625, D-0626
   const bg = m.traits.find(t => t.kind === 'background');
   if (bg && typeof ok.background === 'string' && ok.background.toLowerCase() !== bg.name.toLowerCase()) bg.skin = ok.background;
-  say(ev, `${m.name}${bg?.skin ? `, once a ${bg.skin.toLowerCase()}` : ''}: ${m.backstory}`);
+  if (!hidden) say(ev, `${m.name}${bg?.skin ? `, once a ${bg.skin.toLowerCase()}` : ''}: ${m.backstory}`); // a hidden recruit is news only at its reveal
   const b = attackOf(m); // D-0561 item 8: then the merc's fight call, now that its class and name stand (D-0631: an improvised attack's too)
-  if (open && b) abilitiesRequest(s, m, b);
+  // D-0721: asked for a recruit not hired yet (hidden: its picks land; met: its names and text only) and a starter before the first End week
+  if ((open || s.roster.met.some(x => x.id === m.id)) && b) abilitiesRequest(s, m, b, Math.max(s.week, req.week));
 }
 
 /** D-0298 step 6 on the AI's picks: the old picks go, the new ones take the rolled stars (handed by a local rng, never s.rng). */
@@ -562,7 +582,7 @@ function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, 
   }
   if (st && typeof ok.weapon === 'string') st.skin = ok.weapon;
   if (typeof ok.name === 'string' && chosen === b.move) b.name = ok.name; // the name fits the pick
-  say(ev, `${m.name}'s ${b.skill}${req.uses ? ` (improvised, ${req.uses})` : ''}: ${b.name} (${MOVES[b.move]?.name ?? b.move}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''})${st ? `, ${st.name}${st.skin ? `: ${st.skin}` : ''}` : ''}${b.type ? `, ${typeLabel(b.type)}` : ''}.`);
+  if (hiddenUnit(s, m.id) !== m) say(ev, `${m.name}'s ${b.skill}${req.uses ? ` (improvised, ${req.uses})` : ''}: ${b.name} (${MOVES[b.move]?.name ?? b.move}${b.mods.length ? `; ${b.mods.map(modLabel).join(', ')}` : ''})${st ? `, ${st.name}${st.skin ? `: ${st.skin}` : ''}` : ''}${b.type ? `, ${typeLabel(b.type)}` : ''}.`);
 }
 
 /**
@@ -617,7 +637,7 @@ export function pruneAi(s: GameState): void {
 }
 function alive(s: GameState, r: AiRequest): boolean {
   switch (r.kind) {
-    case 'quest': return s.phase === 'plan' && s.quest.board.some(q => q.id === r.ref);
+    case 'quest': return (s.phase === 'plan' && s.quest.board.some(q => q.id === r.ref)) || !!s.prep?.board.some(q => q.id === r.ref); // D-0721: a prepared quest's too
     case 'run': return s.quest.run?.quest.id === r.ref && !s.quest.run.result;
     case 'recruit': return !!anyUnit(s, r.ref);
     case 'abilities': { const u = anyUnit(s, r.ref); return r.uses ? !!u && !u.battle.length && u.improvised?.skill === r.skill : !!u?.battle.some(b => b.skill === r.skill); }
