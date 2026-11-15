@@ -48,7 +48,9 @@ for (const [i, n] of NAMES.entries()) {
   await click('[data-door="roster"]'); await page.waitForSelector('[data-testid="roster-cards"]');
   if (i === 0) await shot('roster');
   await click(`[data-testid="roster-card"]:has-text("${n}") .k-pc.press`); await click('[data-testid="unit-popup"] [data-testid="inspect-open"]'); await page.waitForSelector('.mcard');
-  await click('.mc-splash'); await page.waitForSelector('.mc-strip.v2', { timeout: 5000 }).catch(() => console.log('no v2 strip for', n));
+  // D-0609: a click on the splash opens the zoom popup; the corner loop button shows the strip
+  if (i === 0) { await click('.mc-splash'); await page.waitForSelector('[data-testid="splash-zoom"]'); await page.waitForTimeout(300); await shot('zoom'); await page.keyboard.press('Escape'); await page.waitForSelector('[data-testid="splash-zoom"]', { state: 'detached' }); }
+  await click('.mc-loop'); await page.waitForSelector('.mc-strip.v2', { timeout: 5000 }).catch(() => console.log('no v2 strip for', n));
   await page.waitForTimeout(300);
   await shot(`merc-${i}`);
   await click('.shead button:has-text("←")'); await page.waitForSelector('.tile');
