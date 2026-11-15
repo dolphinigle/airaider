@@ -91,12 +91,20 @@
 .wr-face.bad { border-color: var(--bad); background: var(--bad-soft); }
 .wr-ft { font: 600 var(--t-sm) var(--body); }
 
-.wr-spot { justify-self: start; max-width: 100%; display: flex; flex-wrap: wrap; align-items: end; gap: var(--s3); padding: var(--s2) var(--s3); background: var(--brass-soft);
-  border: 1px solid var(--gold); border-radius: var(--r-lg); }
-.wr-spot-h { align-self: center; font-size: var(--i-xl); font-family: "Game Emoji", var(--body); }
-.wr-spot-c { margin: 0; display: grid; justify-items: center; gap: var(--s1); }
-.wr-spot-c img { height: 140px; width: 186px; object-fit: contain; object-position: center bottom; }
-.wr-spot-c figcaption { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--s1); font-size: var(--t-sm); }
+.wr-week { display: flex; flex-wrap: wrap; gap: var(--s3); }
+.wr-scene { margin: 0; display: grid; grid-template-rows: auto 1fr; width: 190px; overflow: hidden; background: var(--card); border: 1px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--sh1); }
+.wr-scene:hover { border-color: var(--gold); }
+.wr-stage { position: relative; display: grid; place-items: end center; height: 170px; overflow: hidden; background: var(--sunk); }
+.wr-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .55; filter: saturate(.8); -webkit-user-drag: none; user-select: none; }
+.wr-ground { position: absolute; inset: 0; background: linear-gradient(to bottom, color-mix(in srgb, var(--morale-l) 22%, var(--panel)) 0 62%, color-mix(in srgb, var(--hp) 30%, var(--sunk)) 62% 100%); }
+.wr-fig { position: relative; --sh: 170px; padding-bottom: var(--s1); }
+.wr-fig .spr { position: relative; display: block; height: calc(var(--sh) * var(--k, 1)); width: calc(var(--sh) * var(--k, 1) * 341 / 512); }
+.wr-fig .spr img { position: absolute; left: 0; bottom: 0; height: 100%; }
+.wr-fig > .sil, .wr-fig > svg { height: 150px; }
+.wr-scene figcaption { display: grid; justify-items: center; align-content: start; gap: 2px; padding: var(--s1) var(--s2) var(--s2); text-align: center; color: var(--ink); }
+.wr-scene figcaption b { font: 700 var(--t-md)/1.2 var(--display); }
+.wr-fact { font: 600 var(--t-sm)/1.25 var(--body); color: var(--muted); }
+.wr-made { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s1); }
 
 .wr-work { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--s3); }
 .wr-btile { position: relative; display: block; aspect-ratio: 4 / 3; border-radius: var(--r-lg); overflow: hidden; background: var(--dark);
@@ -135,9 +143,9 @@
   .wr-tile.t-terror { grid-column: 1 / -1; }
   .wr-mbtn { margin-left: 0; }
   .wr-work { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s2); }
-  .wr-spot { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); justify-self: stretch; gap: var(--s2); padding: var(--s2); }
-  .wr-spot-h { display: none; }
-  .wr-spot-c img { height: 96px; width: 100%; }
+  .wr-scene { width: calc(50% - var(--s2)); }
+  .wr-stage { height: 130px; }
+  .wr-fig { --sh: 130px; }
   .rw-skills { gap: var(--s1); }
 }
 
