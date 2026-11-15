@@ -102,6 +102,7 @@ The card shows, before the pick (D-0305, D-0310):
 - **The Inn's Recruiter (Leadership, max 1) ends each staffed week with recruit Strangers** (D-0300). Unstaffed, it makes none (D-0300).
 - **The Inn's effectiveness raises recruit quality, not their number:** its output shifts the odds of the Strangers' quality star upward (D-0300), and the quality sets the ticket's lean budget: more and stronger leans (D-0466 item 7, D-0472 item 1). Starting sketch: v4's Merchant star odds table as the quality rows (1★ 90%, 1½★ 8%, 2★ 2% at the lowest row), one row up per point of output above 1 (E × the Recruiter's W, so the Recruiter's Leadership counts too); never a 5★ quality.
 - **Inn toggles:** wood T2, beer T3, feast T4, each raising effectiveness (D-0300).
+- **The Wanted notice (the Inn's tier-1 upgrade, D-0669, D-0690):** bought like any first upgrade (Prestige 1 plus the tier-1 goods and gold), it lets the player name one skill on the Inn's screen, change it or switch it off. While a skill is named, every recruit the Inn brings comes with it (its ticket carries a Guaranteed lean on that skill at the skill's minimum star, or at the star a dealt lean on it gave; the star rolls on the curve as any skill's), and the Inn's star odds are read `P.quest.innSeekRows` (2) points of work lower, never below the first row. The Inn's screen shows both odds rows, with and without the notice, in the open. The auto-player names a skill only when a built building's Job has nobody who can take it, or the squad is short of fighters.
 - **Recruits are never artificially enhanced;** the junk rate rises by itself as the roster improves (D-0321).
 
 ## Materials
@@ -125,7 +126,7 @@ The card shows, before the pick (D-0305, D-0310):
 
 - Branches and "???" nodes in quests (D-0305).
 - Player skills used during a quest, from buildings (D-0289).
-- Harder or elite quest unlocks, a second squad, scouting by region, the Inn's role focus (D-0300).
+- Harder or elite quest unlocks, a second squad, scouting by region, the Inn's role focus beyond the one named skill (D-0300; the skill is D-0669).
 - The AI game master; AI-written merc quests (D-0289).
 - Hone, Chaos Orb-like relic rerolls, the relic star reroll (D-0289, D-0299). Material currencies come later, after the core settles ([forge.md](forge.md), D-0427).
 - Tier 5 for the War Room, Inn, Smithy and Market (D-0303).
