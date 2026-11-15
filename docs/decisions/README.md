@@ -665,4 +665,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0786](D-0786-the-week-at-the-base-strip-shows-more-cards-and-more-kinds.md) | The week-at-the-base strip shows more cards and more kinds | accepted | designer | 2026-11-16 |
 | [D-0787](D-0787-the-market-s-plain-recruit-ticket-is-priced-at-the-threat-level.md) | The Market's plain recruit ticket is priced at the threat level | superseded → D-0788 | designer | 2026-11-16 |
 | [D-0788](D-0788-the-market-sells-unknowns-only-with-a-trader-at-work-the-always-stocked-plain-recruit-is-gone.md) | The Market sells Unknowns only with a Trader at work; the always-stocked plain recruit is gone | accepted | designer | 2026-11-16 |
+| [D-0789](D-0789-the-overnight-balance-pass-goods-budgets-by-how-hard-a-good-is-to-make-the-work-yard-s-boots.md) | "The overnight balance pass: consumption budgeted by how hard a good is to make; the Work Yard's boots become Rope" | accepted | designer | 2026-11-16 |
 <!-- index:end -->
