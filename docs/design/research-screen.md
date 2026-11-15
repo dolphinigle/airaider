@@ -476,6 +476,8 @@ These are today's D-0453 per-good boosts, with unchanged numbers. (Claude's read
 - Inn "Finds recruits"
 - Relic Shelves "Each building can hold a relic · after your first step"
 
+A building with a skilled Job adds who works it after the line: "Earns ◆ when staffed · Gardener: Nature", "Makes vegetables · Farmer: Nature", "(thralls only)" on the Colosseum (the designer, 2026-11-15: the card should tell what skill the building uses). The building's own view shows the same under its role.
+
 Each card shows its research price with the lane's ramp, and the Build price in its panel.
 
 ## Data needed

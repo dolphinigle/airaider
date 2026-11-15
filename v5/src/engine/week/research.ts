@@ -520,20 +520,26 @@ function makeTree(s: GameState, name: string): RTree {
 /** Every node of a tree, in order (Build row, steps with their extras, the gold row). */
 export const treeNodes = (t: RTree): RNode[] => [...t.rows.flatMap(r => [...(r.step ? [r.step] : []), ...r.nodes]), ...t.gold];
 
-/** A research card's line (research-screen.md "Research card wording"): what it opens, makes or serves. */
+/** The designer, 2026-11-15 ("should tell ... what the skill is, eg. garden tests what"): the Job a building is worked with and its
+ *  skill, "Gardener: Nature" ("(thralls only)" where it is); '' for a building with no skilled Job (housing, the War Room). */
+export function jobLine(name: string): string {
+  const j = JOBS[name]?.find(x => x.kind === 'worker' && x.skill);
+  return j ? `${j.name}: ${j.skill}${j.who === 'thrall' ? ' (thralls only)' : ''}` : '';
+}
+/** A research card's line (research-screen.md "Research card wording"): what it opens, makes or serves, then who works it (jobLine). */
 export function cardLine(name: string): string {
-  const nm = namesOf(name), need = NEED_OF[name];
-  if (nm.card) return nm.card;
-  if (need) return `Opens ${need}`;
+  const nm = namesOf(name), need = NEED_OF[name], job = jobLine(name), withJob = (x: string): string => (job ? `${x} · ${job}` : x);
+  if (nm.card) return withJob(nm.card);
+  if (need) return withJob(`Opens ${need}`);
   const goods = BUILDINGS[name]?.base.goods ?? [];
-  if (isProduction(name)) return goods.length ? `Makes ${goods.join(' and ')}` : `Makes ${boostGoods(name).slice(0, 2).join(' and ')}`;
-  if (isPrestigeBuilding(name)) return 'Earns ◆ when staffed';
-  return nm.role;
+  if (isProduction(name)) return withJob(goods.length ? `Makes ${goods.join(' and ')}` : `Makes ${boostGoods(name).slice(0, 2).join(' and ')}`);
+  if (isPrestigeBuilding(name)) return withJob('Earns ◆ when staffed');
+  return withJob(nm.role);
 }
 /** The Build node's line: what the building starts with. */
 function buildLine(name: string): string {
   const need = NEED_OF[name];
-  if (need) return `Opens ${need}`;
+  if (need) return cardLine(name);
   if (isHousing(name)) return `${HOUSING[name]![0]} ${name === 'Dormitory' ? 'rooms' : 'cells'}`;
   return cardLine(name);
 }

@@ -8,7 +8,7 @@ import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKey } 
 import type { Choice, GameState } from '../../engine/types';
 import {
   GOALS, LANE_BUILDINGS, buildingTree, gaugeScale, namesOf, defaultBuilding, libraryOpen, needsBar, prestigeBar, previewBuy, workChange, readyCount, readyList, globalNodes, GLOBAL_LANE, researchMap, treeNodes, upkeep, upkeepState,
-  type BuyPreview, type Goal, type MapCard, type RNode, type RTree,
+  type BuyPreview, type Goal, type MapCard, type RNode, type RTree, jobLine
 } from '../../engine/index';
 import { buildingImg, byId } from '../look';
 import { ChoiceBtn } from '../ui';
@@ -147,6 +147,7 @@ function TreeView({ s, t, pickKey, pick, preview, cs, send, goal }: { s: GameSta
           <h3 className="rs-tname">{t.building}{built && t.tier > 1 && <span className="rs-step"> · {t.stepName}</span>}
             {card && <span className="rs-tcard" data-testid="rs-card"><IconBtn icon="⋯" size="sm" tip={[`${t.building}: card`]} c={card} send={send} /></span>}</h3>
           <p className="rs-role">{t.role}</p>
+          {jobLine(t.building) && <p className="rs-job" data-testid="rs-job"><span aria-hidden="true">👤</span> {jobLine(t.building)}</p>}
           {built && (
             <div className="rs-key">
               <span className="rs-klabel">{k.icon} {k.kind === 'goods' ? 'a week' : `${k.label}${k.unit ? ` ${k.unit}` : ''}`}</span>

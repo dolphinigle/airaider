@@ -75,6 +75,8 @@ img.grey { filter: grayscale(1) opacity(.65); }
 .rs-step { font-weight: 400; color: var(--muted); }
 .rs-tcard { display: inline-block; margin-left: var(--s2); vertical-align: middle; }
 .rs-role { margin: 0; color: var(--muted); font-size: var(--t-sm); }
+.rs-job { margin: 0; color: var(--ink); font: 700 var(--t-sm) var(--body); }
+.rs-job > span { font-family: "Game Emoji", var(--body); }
 .rs-key { display: grid; grid-template-columns: auto minmax(120px, 1fr) auto; gap: var(--s2); align-items: center; }
 .rs-klabel { font: 600 var(--t-sm) var(--body); white-space: nowrap; }
 .rs-ready-n { display: inline-flex; gap: var(--s1); align-items: center; font-size: var(--t-sm); color: var(--muted); }
