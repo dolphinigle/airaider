@@ -2406,5 +2406,53 @@
   "id": "tq-coral-italian",
   "secs": 7.3,
   "usd": 0.010684
+ },
+ {
+  "when": "2026-11-15T18:18:37.467Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1",
+  "id": "tv-ash-vfast-a",
+  "secs": 4.65,
+  "usd": 0.007822
+ },
+ {
+  "when": "2026-11-15T18:18:40.973Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1",
+  "id": "tv-ash-vfast-b",
+  "secs": 6.05,
+  "usd": 0.008944
+ },
+ {
+  "when": "2026-11-15T18:18:43.950Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1",
+  "id": "tv-ash-uk",
+  "secs": 6.55,
+  "usd": 0.009294
+ },
+ {
+  "when": "2026-11-15T18:18:48.949Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1",
+  "id": "tv-coral-vfast-a",
+  "secs": 5.75,
+  "usd": 0.01017
+ },
+ {
+  "when": "2026-11-15T18:18:52.143Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1",
+  "id": "tv-coral-vfast-b",
+  "secs": 5.5,
+  "usd": 0.00854
+ },
+ {
+  "when": "2026-11-15T18:18:55.116Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1",
+  "id": "tv-coral-uk",
+  "secs": 5.9,
+  "usd": 0.008452
  }
 ]

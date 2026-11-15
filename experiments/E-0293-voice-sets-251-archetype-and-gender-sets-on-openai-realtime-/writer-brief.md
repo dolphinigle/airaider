@@ -61,3 +61,16 @@ Verbatim: "ok im convinced, we dont want sentences for this i think. we just wan
 - **cues**: still one per item, now about how to deliver those few words (a sigh before "Fine...", "Yes!" shouted, "Roger." clipped and military).
 - **sounds**: unchanged (six wordless reactions).
 - Checker: each job, quest and thanks item at most 3 words (a grunt counts as one).
+
+## ADDED 4 (the designer, 2026-11-16): the approved voice toolbox, and a `style` field
+
+The designer listened to every tested instruction on the full model. Verbatim: "bad: hoarse. smoker on men only. screams bad. remove fast talker. very fast instruction so be more explicit, make them speak like really really fast or something. slow works for example, slow is excellent. irish bad. cockney excellent. australian good. newyork bad. russian good. french bad. probably want uk. italian german also bad." Earlier: Scottish "seems good", Southern "very very good", raspy works on men.
+
+**Use these, where they fit the archetype (each is a strong extra; most sets need at most one or two):**
+- Accents: **Cockney** (excellent), **Southern drawl** (very good), **Scottish**, **Australian**, **Russian**, **British (UK)** (standard British; posh British for nobles). Write it into the direction as "a strong Cockney accent" etc. Spread them: about a third of the sets get an accent, no accent on more than about 20 sets, and fit them to the character (a Cockney rogue or delinquent, a Southern laid-back or gentleman type, a Scottish bruiser or barbarian, a Russian stoic or ice-cold type, a posh British noble, an Australian easygoing or thrill-seeker type). Never mock an accent; the character is the joke, never the accent.
+- Delivery: **slow** (excellent: "speaking very slowly, drawing out every word"); **very fast** (weak: use only the explicit wording "speaking REALLY, REALLY FAST, like an auctioneer, cramming the words together at double speed").
+- Men only: **raspy**, and **smoker** ("as if smoking a cigarette while talking: low, dry and lazy, a smoker's rasp").
+
+**Never use:** hoarse, screams, fast talker, Irish, New York, French, Italian, German, Texan, booming, reedy, bright, husky, nasal, smoky, breathy.
+
+**New field `style`**: an array of the toolbox tags this set uses, from: "cockney", "southern", "scottish", "australian", "russian", "uk", "posh-uk", "slow", "very-fast", "raspy", "smoker" (empty array when none). The direction must contain the matching wording. Check: tags from the list only; raspy and smoker only on men; each accent on at most about 20 sets.
