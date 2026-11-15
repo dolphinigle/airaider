@@ -5,15 +5,13 @@
 // slot or the tray takes it; every drop is the Job board's own listed choices (tray/drag.tsx), a refused one shows the engine's
 // reason. The week's warnings and End week sit in the tray's head.
 
-import { useEffect, useMemo, useRef, useState, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
-import type { BuildingState, Choice, Command, GameEvent, GameState, Merc } from '../../engine/types';
-import type { HungerLine } from '../../engine/index';
+import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
+import type { BuildingState, Choice, Command, GameEvent, GameState } from '../../engine/types';
 import { BUILDINGS, JOBS } from '../../engine/data';
 import { GoodIcon } from '../GoodIcon';
-import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, awayIds, basePlots, buildCost, buildable, buildingKey, buildingTree, choices, laneOf, costView, eventBanner, goodGlyph, idleUnits, jobOf, loansOf, relicIn, skillGlyph, slotOpen } from '../../engine/index';
+import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, awayIds, basePlots, buildCost, buildable, buildingKey, buildingTree, laneOf, costView, eventBanner, relicIn, skillGlyph, slotOpen } from '../../engine/index';
 import { buildingImg, byId, findChoice, unitById } from '../look';
-import { ChoiceBtn } from '../ui';
-import { Badge, Chip, Dock, Drawer, IconBtn, NodeCard, PortraitCard, Slot, num, tip, useNarrow, type BadgeSpec, type NodeState } from '../kit';
+import { Badge, Chip, Drawer, IconBtn, NodeCard, PortraitCard, Slot, num, tip, useNarrow, type BadgeSpec, type NodeState } from '../kit';
 import { EventBannerBox, LibraryGuide } from './common';
 import { Rest } from './parts';
 import type { DropAt } from './jobdrag';
