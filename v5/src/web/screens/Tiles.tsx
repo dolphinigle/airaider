@@ -136,6 +136,8 @@ function CropCard({ s, b, g, v, cs, send }: { s: GameState; b: BuildingState; g:
       </button>
       <span className="tl-pips">{mine.length ? mine.map(c => <span key={c.index} className={`tl-pip ${c.state}`} style={{ ['--f' as string]: c.share }} {...tip(c.tip)} />) : <small className="tl-none">no tiles</small>}</span>
       <span className="tl-units"><b>{g.units > 0.004 ? `+${num(g.units)}` : '0'}</b> <small>/ wk</small></span>
+      {/* the designer, 2026-11-15: a converting building says its ratio, in the open; and what one full tile makes */}
+      <small className="tl-ratio" data-testid="crop-ratio">{g.ratio ? `${g.ratio} · ` : ''}{num(g.perTile)} a full tile</small>
       {g.inputs.length > 0 && <span className="tl-eats"><small>eats</small>{g.inputs.map(x => <Chip key={x.good} size="sm" icon={<GoodIcon good={x.good} />} n={x.have} short={x.have < 0.05} tip={[x.good, `${num(x.have)} in stock`]} />)}</span>}
       <Gauge size="sm" tone="ok" value={g.stock} max={Math.max(1, g.stock, g.target ?? 0) * 1.15} target={g.target ?? undefined} tip={[g.good, `stock ${num(g.stock)}`, g.target != null ? `make until ${g.target}` : 'no target']} />
       <small className="tl-stock">{num(g.stock)} / {g.target ?? '–'}</small>

@@ -6,7 +6,7 @@ import { BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEEDS } from '../../eng
 import {
   P, SHORTAGE_RULE, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
-  unlockedGoods, prestigeBreakdown, standingOf, previewWeek, stockView, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
+  unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, stockView, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
   choices, buildingTree, basePlots, tileView, healFeeText,
   assignAdd, buildingKey, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
@@ -119,7 +119,7 @@ function tileLines(s: GameState, b: BuildingState, cs: Choice[]): string[] {
   if (v.warns.length) out.push(`  ${v.warns.join(' · ')}`);
   out.push('  Production this week:');
   for (const g of v.goods) {
-    const ins = g.inputs.length ? ` · eats ${g.inputs.map(x => `${x.good} ${r1(x.have)}`).join(', ')}` : '';
+    const ins = g.inputs.length ? ` · ${g.ratio ?? 'eats'} (in stock: ${g.inputs.map(x => `${x.good} ${r1(x.have)}`).join(', ')})` : '';
     out.push(`    ${g.good}${g.gateText ? ` [${g.gateText}${g.met ? '' : `; best here ${v.best}`}]` : ''}: ${g.tiles} tile${g.tiles === 1 ? '' : 's'} (+${r1(g.perTile)} a full tile) · +${r1(g.units)} this week · stock ${r1(g.stock)}${g.target != null ? `/${g.target}` : ' (no target)'}${ins}`);
   }
   const ta = cs.find(c => c.cmd.t === 'tileMode');
@@ -137,6 +137,8 @@ const BUILDING: Render = s => {
     ...(note ? [`  ${note}`] : []),
     // buildingKey: the key number this week and last, the workers, the efficiency the week runs at (the GUI tile's tip)
     ...(b.jobs.length || k.kind === 'housing' ? [`  ${k.tip.slice(1).filter(l => l !== k.workText).join(' · ')}`] : []),
+    ...(workDoes(s, b.name) ?? []).map(l => `  ${l}`), // what a service building's work buys (the Inn, the Market)
+    ...(() => { const pf = k.kind === 'prestige' ? prestigeFormula(s, b.name) : null; return pf ? [`  Prestige ${r1(pf.total)} = ${pf.parts.map(x => `${r1(x.amount)} ${x.label.toLowerCase()} (${x.how})`).join(' + ')}`] : []; })(), // D-0664
     // E-0039 playtest r2: the Prestige buildings' data text is empty; say what they do
     `  ${def.base.text || (def.category === 'Prestige' ? 'Its Job\'s work adds Prestige held each week.' : '')}${b.theme ? ` · theme "${b.theme.text}"` : ''}`,
   ];

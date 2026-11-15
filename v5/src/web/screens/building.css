@@ -83,11 +83,11 @@
 .jb-fee.short { color: var(--bad); } /* D-0662: a Patient whose treatment fee the gold cannot pay */
 .jb-off { display: inline-flex; opacity: .45; filter: grayscale(1); }
 .jb-w.dark .k-slot { opacity: .45; filter: grayscale(1); }
-.jb-picks { display: grid; gap: var(--s1); min-width: 260px; }
-.jb-pick { display: flex; align-items: center; gap: var(--s2); width: 100%; min-height: 40px; padding: var(--s1) var(--s2); text-align: left; border: 1px solid var(--hair);
+.jb-picks { display: grid; gap: var(--s1); min-width: min(260px, 100%); }
+.jb-pick { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s2); width: 100%; box-sizing: border-box; min-height: 40px; padding: var(--s1) var(--s2); text-align: left; border: 1px solid var(--hair);
   border-radius: var(--r); background: var(--card); color: var(--ink); font: inherit; cursor: pointer; }
 .jb-pick:hover { border-color: var(--gold); }
-.jb-pname { flex: 1; min-width: 0; font: 600 var(--t-sm) var(--body); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.jb-pname { flex: 1 1 8ch; min-width: 8ch; font: 600 var(--t-sm) var(--body); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .jb-plv { font: 700 var(--t-sm) var(--mono); }
 
 /* the body: workers, production, Hunt for, the captives */
@@ -136,3 +136,14 @@
 .bs-work b { font-family: var(--mono); }
 .bs-wsplit { color: var(--muted); }
 .bs-note { margin: var(--s1) 0 0; font-size: var(--t-sm); color: var(--muted); }
+/* D-0664: how the number adds up, in the open (the work's parts, a Prestige building's sum) */
+.bs-adds { margin-top: var(--s2); padding: var(--s2) var(--s3); background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r); display: grid; gap: var(--s1); }
+.bs-addsh { font: 700 var(--t-xs) var(--body); letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+.bs-addsl { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; font-size: var(--t-sm); }
+.bs-addsl + .bs-addsl { margin-top: var(--s1); padding-top: var(--s1); border-top: 1px solid var(--hair); }
+.bs-addsl li { display: grid; grid-template-columns: 7ch minmax(0, 1fr); gap: var(--s2); align-items: baseline; color: var(--ink); }
+.bs-addsl .fig { font: 700 var(--t-sm) var(--mono); text-align: right; white-space: nowrap; }
+.bs-addsl li.sum { font-weight: 700; }
+.bs-addsl small { color: var(--muted); font-size: var(--t-xs); }
+.bs-addsl.does li { grid-template-columns: 3ch minmax(0, 1fr); }
+.bs-addsl.does .fig { font-family: "Game Emoji", var(--mono); }

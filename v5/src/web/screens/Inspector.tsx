@@ -4,10 +4,7 @@
 // a column beside the screen on wide screens (an empty hint when nothing is), a floating card below that, a drawer on a phone.
 
 import { useEffect, useState, type ReactNode } from 'react';
-import type { GameState, Merc } from '../../engine/types';
-import { unitById } from '../look';
-import { Drawer, useNarrow } from '../kit';
-import { MercInspect } from './Merc';
+import type { GameState } from '../../engine/types';
 import './inspector.css';
 
 export interface Inspect { unit: string | null; pinned: boolean; look: (unit: string | null, pin?: boolean) => void; close: () => void }
@@ -23,17 +20,13 @@ export function useInspect(): Inspect {
 }
 
 /** Pointer handlers for a face: a mouse over it previews its card (touch has no hover; a tap or the ⋯ pins). */
-export const hoverProps = (ins: Pick<Inspect, 'look'>, unit: string) => ({
-  onPointerEnter: (e: React.PointerEvent) => { if (e.pointerType === 'mouse') ins.look(unit); },
-  onPointerLeave: (e: React.PointerEvent) => { if (e.pointerType === 'mouse') ins.look(null); },
-});
+/** The designer, 2026-11-15: the hover card column is gone everywhere ("keep the right click thing thats good enough": the unit card
+ *  popup, unitcard.tsx). No hover preview any more; the callers keep spreading this, so it stays as an empty set of handlers. */
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export const hoverProps = (_ins: Pick<Inspect, 'look'>, _unit: string): Record<string, never> => ({});
 
 export function Inspector({ s, unit, pinned, onClose, open, actions, hideEmpty }: { s: GameState; unit: string | null; pinned: boolean; onClose: () => void; open?: () => void; actions?: ReactNode; hideEmpty?: boolean }) {
-  const narrow = useNarrow();
-  const m = unit ? unitById(s, unit) as Merc | undefined : undefined;
-  if (narrow && (!m || !pinned)) return null;
-  if (!m) return hideEmpty ? null : <aside className="binspect empty" aria-hidden="true"><span className="mi-hint">🪪 Hover or tap a merc to see its card</span></aside>;
-  const card = <MercInspect s={s} m={m} open={open} onClose={pinned ? onClose : undefined} actions={actions} />;
-  if (narrow) return <Drawer open onClose={onClose} title={m.name} icon="🪪" testid="inspect-drawer">{card}</Drawer>;
-  return <aside className={`binspect${pinned ? ' pinned' : ''}`} aria-label={`${m.name}: card`}>{card}</aside>;
+  // the designer, 2026-11-15: no card column beside the base or the quest board; a right-click (a long press) on a face opens the unit card popup
+  void s; void unit; void pinned; void onClose; void open; void actions; void hideEmpty;
+  return null;
 }

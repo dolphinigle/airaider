@@ -14,6 +14,7 @@ import './weekplan.css';
 import './endweek.css';
 
 const signed = (n: number): string => `${n > 0.05 ? '+' : ''}${num(n)}`;
+const pctOf = (x: number): string => `${Math.round(x * 100)}%`;
 
 function GoodRow({ g }: { g: EndWeekGood }) {
   return (
@@ -39,6 +40,31 @@ export function EndWeekConfirm({ s, cs, send, act, onConfirm, onClose }: Pick<Sc
   return (
     <Modal open onClose={onClose} title={`End week ${s.week}?`} icon="🗓️" wide testid="endweek-confirm">
       <div className="ew-body">
+        {/* the designer, 2026-11-15: the quest gets its own block: what it pays, the finds on its path, the squad's odds and risks, in the open */}
+        <section className="ew-sec" data-testid="ew-quest">
+          {w.quest ? (
+            <div className={`ew-quest${w.quest.full ? '' : ' off'}`}>
+              <div className="ew-qhead">
+                <span aria-hidden="true">⚔️</span><b className="ew-qtitle">{w.quest.title}</b>
+                <span className="ew-qmeta">{cap(w.quest.difficulty)} · level {w.quest.level} · {w.quest.fights} fight{w.quest.fights === 1 ? '' : 's'}{w.quest.checks ? ` · ${w.quest.checks} check${w.quest.checks === 1 ? '' : 's'}` : ''}</span>
+                <span className={`ew-qwin${w.quest.win >= 0.75 ? ' up' : w.quest.win < 0.5 ? ' down' : ''}`} data-testid="ew-qwin">win <b>{pctOf(w.quest.win)}</b></span>
+              </div>
+              <div className="ew-qrow">
+                <span className="ew-key" {...tip(['Gold if won', 'banked fight by fight; the squad\'s CHA sets the final sum'])}><span aria-hidden="true">🪙</span> <b>+{num(w.quest.gold)}</b><span className="ew-qif">if won</span></span>
+                {w.quest.drops.map((d, i) => (
+                  <span key={i} className="wp-goodrow" data-testid="ew-qdrop">
+                    <span className="wp-good" aria-hidden="true">{d.kind === 'goods' ? <GoodIcon good={d.good} /> : '🎁'}</span>
+                    <span className="wp-gname">{d.kind === 'goods' ? `${num(d.qty)} ${d.good}` : w.quest!.dropWords[i]}</span>
+                  </span>
+                ))}
+                {w.quest.hurt >= 0.05 && <span className="wp-goodrow"><span className="wp-good" aria-hidden="true">🩹</span><span className="wp-gname">someone hurt</span><b className="wp-gnum">{pctOf(w.quest.hurt)}</b></span>}
+                {w.quest.dies >= 0.01 && <span className="wp-goodrow"><span className="wp-good" aria-hidden="true">☠</span><span className="wp-gname">a death</span><b className="wp-gnum bad">{pctOf(w.quest.dies)}</b></span>}
+                {w.quest.gate < 1 && <span className="wp-goodrow"><span className="wp-good" aria-hidden="true">⛔</span><span className="wp-gname">passes its checks</span><b className="wp-gnum">{pctOf(w.quest.gate)}</b></span>}
+              </div>
+              {!w.quest.full && <p className="ew-qoff" data-testid="ew-qoff">Squad {w.quest.squad.length}/{w.quest.size}: the quest will not run this week</p>}
+            </div>
+          ) : <p className="ew-none">⚔️ No quest this week</p>}
+        </section>
         <section className="ew-sec" data-testid="ew-lanes">
           <div className="ew-lanes">
             {w.lanes.map(l => (

@@ -33,3 +33,16 @@
 .ew-short { font: 700 var(--t-xs) var(--body); color: var(--bad); text-transform: uppercase; letter-spacing: .04em; }
 .ew-none { margin: 0; color: var(--muted); }
 .ew-acts { display: flex; justify-content: flex-end; gap: var(--s2); padding-top: var(--s3); }
+/* the quest's own block: its title line, then what it pays and risks */
+.ew-quest { display: grid; gap: var(--s2); padding: var(--s2) var(--s3); background: var(--card); border: 1px solid var(--edge); border-left: 4px solid var(--gold); border-radius: var(--r); }
+.ew-quest.off { border-left-color: var(--bad); background: var(--bad-soft); }
+.ew-qhead { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s1) var(--s2); }
+.ew-qhead > span:first-child { font-family: "Game Emoji", var(--body); }
+.ew-qtitle { font: 700 var(--t-md) var(--display); color: var(--ink); }
+.ew-qmeta { font: 500 var(--t-sm) var(--body); color: var(--muted); }
+.ew-qwin { margin-left: auto; font: 600 var(--t-sm) var(--body); color: var(--ink); }
+.ew-qwin b { font: 700 var(--t-lg) var(--mono); }
+.ew-qwin.up b { color: var(--ok); } .ew-qwin.down b { color: var(--bad); }
+.ew-qrow { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.ew-qif { font: 500 var(--t-sm) var(--body); color: var(--muted); }
+.ew-qoff { margin: 0; font: 700 var(--t-sm) var(--body); color: var(--bad); }

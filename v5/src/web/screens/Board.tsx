@@ -13,7 +13,7 @@ import {
 import { FAMILY_ICON, KIND_ICON, SKILL_ICON, byId, findChoice, foeImg, goodIcon, pct } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { StarRow, TicketChips, starNum } from '../icons';
-import { Badge, Chip, Dock, NodeChip, Pips, PortraitCard, Ring, ScreenHead, Slot, Tabs, num, tip, type BadgeSpec } from '../kit';
+import { Badge, Chip, Dock, NodeChip, Pips, PortraitCard, Ring, ScreenHead, Slot, Tabs, num, tip, useUnitCard, type BadgeSpec } from '../kit';
 import { EventBannerBox, LibraryGuide } from './common';
 import { ModChips, Rest, TypeChips } from './parts';
 import type { ScreenProps } from './props';
@@ -252,7 +252,7 @@ function SquadBar({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; se
 }
 
 function Picker({ s, q, cs, send, ins }: { s: GameState; q: Quest; cs: Choice[]; send: Send; ins: Inspect }) {
-  const [sort, setSort] = useState<Sort>('power');
+  const [sort, setSort] = useState<Sort>('power'), card = useUnitCard(); // the designer, 2026-11-15: a right-click (or ⋯) opens the unit card popup; the card column is gone
   const plan = s.quest.plan, loaned = new Set(loansOf(s).map(o => o.unit));
   const goes = new Set(checkPreview(s, q, plan.squad).flatMap(c => (c.unit ? [`${c.skill}:${c.unit}`] : [])));
   const list = [...s.roster.mercs].sort((a, b) => (sort === 'fit' ? fitScore(s, b, q) - fitScore(s, a, q) : 0) || power(s, b) - power(s, a));
@@ -264,7 +264,7 @@ function Picker({ s, q, cs, send, ins }: { s: GameState; q: Quest; cs: Choice[];
       <div className="qb-grid" data-testid="roster-grid">
         {list.map(m => {
           const at = plan.squad.indexOf(m.id);
-          return <Tile key={m.id} s={s} m={m} q={q} at={at} acts={mercActs(cs, m, at >= 0)} goes={goes} send={send} away={loaned.has(m.id)} ins={ins} onInfo={() => ins.look(m.id, true)} />;
+          return <Tile key={m.id} s={s} m={m} q={q} at={at} acts={mercActs(cs, m, at >= 0)} goes={goes} send={send} away={loaned.has(m.id)} ins={ins} onInfo={() => card.openUnit(m.id)} />;
         })}
       </div>
     </div>

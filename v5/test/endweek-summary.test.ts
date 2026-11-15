@@ -48,6 +48,7 @@ describe('End week summary (D-0628)', () => {
     expect(text).toContain(`Prestige held ${Math.round(w.prestige.before * 10) / 10} -> `); // D-0637: the Prestige change too
     expect(w.prestige.after - w.prestige.before).toBeCloseTo(w.prestige.change, 6);
     for (const g of w.goods) expect(text).toContain(`  ${g.good}: made`);
+    expect(text).toContain(w.quest ? `Quest: ${w.quest.title}` : 'Quest: none this week'); // the quest's own line: pay, finds, odds
     expect(text).toContain('do end yes');
   });
   it('D-0662: a heal due this week shows its treatment fee in the expected gold, and one short of gold says so', () => {
