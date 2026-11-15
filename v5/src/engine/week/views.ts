@@ -9,7 +9,7 @@ import { P } from '../params';
 import { NEED_OF, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp } from '../base/rules';
 import { goodValue, isPrestigeBuilding } from '../base/tree';
-import { applyRosterCommand, canLevelUp, maxHp, pitOutput, skillLevel, wage, xpBar, type XpBar } from '../roster';
+import { applyRosterCommand, canLevelUp, maxHp, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { needFree, outputMult } from '../events/read';
@@ -549,17 +549,18 @@ export const pitXp = (s: GameState): number => Math.round(pitOutput(s) * P.capti
  */
 export function workDoes(s: GameState, name: string): string[] | null {
   if (name !== 'Inn' && name !== 'Market') return null;
-  const wp = buildingKey(s, name).wp, rows = P.quest.innRows;
-  const row = Math.max(0, Math.min(rows.length - 1, Math.floor(wp - 1)));
+  const wp = buildingKey(s, name).wp, top = P.quest.innRows.length, steps = Math.max(0, Math.min(top - 1, wp - 1));
   const star = (k: number): string => `${1 + Math.floor(k / 2)}${k % 2 ? '½' : ''}★`;
-  const odds = (i: number): string => rows[i]!.map((x, k) => `${star(k)} ${x}%`).join(' · ');
+  const pc = (x: number): string => `${Math.round(x * 10) / 10}%`;
+  const odds = (st: number): string => starRow(st).map((x, k) => (x > 0.04 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ');
   const what = name === 'Inn'
     ? 'One recruit comes each week the Inn is staffed. More work brings better recruits, never more of them.'
     : "The Trader's work raises the quality of the Unknowns on the stall, never their price or their number.";
+  const next = Math.floor(steps) + 1; // the next whole row; between two rows the odds blend, so every bit of work counts (D-0667)
   return [
     what,
-    `This week's work ${figText(wp)} is row ${row + 1} of ${rows.length}: ${odds(row)}.`,
-    ...(row + 1 < rows.length ? [`At work ${row + 2}, row ${row + 2}: ${odds(row + 1)}.`] : ['This is the best row.']),
+    `This week's work ${figText(wp)}: ${odds(steps)}.`,
+    ...(next <= top - 1 ? [`At work ${next + 1}: ${odds(next)}. In between, the odds move smoothly.`] : ['This is the best it gets.']),
   ];
 }
 

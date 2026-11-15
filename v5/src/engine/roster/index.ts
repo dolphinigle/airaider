@@ -654,8 +654,17 @@ export function sellThing(s: GameState, kind: SellKind, id: string, ev: GameEven
 
 /** A ticket quality from v4's rows (P.quest.innRows, balance.md "Tickets") at `steps` output steps above 1, clamped to the table; never 5★ (D-0466: the lean budget). */
 function rowStar(s: GameState, steps: number): number {
-  const rows = P.quest.innRows, row = rows[Math.max(0, Math.min(rows.length - 1, Math.floor(steps)))]!;
+  const row = starRow(steps);
   return weighted(s.rng, row.map((_, i) => 1 + 0.5 * i), x => row[(x - 1) * 2]!);
+}
+/**
+ * D-0667 (the designer: "the inn chance should smooth when its between two tiers"): the odds row at `steps` (% for 1 / 1½ / 2 ...★),
+ * clamped to the table; between two rows the odds are blended by the fraction, so every bit of work counts, not only a whole point.
+ */
+export function starRow(steps: number): number[] {
+  const rows = P.quest.innRows, x = Math.max(0, Math.min(rows.length - 1, steps)), i = Math.floor(x), f = x - i;
+  const a = rows[i]!, b = rows[Math.min(rows.length - 1, i + 1)]!;
+  return Array.from({ length: Math.max(a.length, b.length) }, (_, k) => (a[k] ?? 0) * (1 - f) + (b[k] ?? 0) * f);
 }
 
 /**
@@ -668,7 +677,7 @@ export const innFloorStar = (s: GameState): number => rowStar(s, innSteps(s));
 export const innSteps = (s: GameState): number => (buildingOutput(s, 'Inn') - 1) / P.quest.innRowPerOutput;
 /** A star row's mean quality star (rowStar's draw read as its expectation, no rng): the Research screen's Inn and Market key number. */
 export function rowMeanStar(steps: number): number {
-  const rows = P.quest.innRows, row = rows[Math.max(0, Math.min(rows.length - 1, Math.floor(steps)))]!;
+  const row = starRow(steps);
   const w = row.reduce((a, x) => a + x, 0);
   return w > 0 ? row.reduce((a, x, i) => a + (1 + 0.5 * i) * x, 0) / w : 1;
 }

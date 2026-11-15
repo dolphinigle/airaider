@@ -633,4 +633,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0664](D-0664-a-number-s-formula-is-shown-in-the-open-how-a-building-s-wor.md) | A number's formula is shown in the open: how a building's work and Prestige add up | accepted | designer | 2026-11-15 |
 | [D-0665](D-0665-each-worker-gives-a-prestige-building-the-same-prestige-what.md) | Each worker gives a Prestige building the same Prestige, whatever its places | accepted | designer | 2026-11-15 |
 | [D-0666](D-0666-a-prestige-building-holds-prestige-only-through-its-workers-.md) | A Prestige building holds Prestige only through its workers' work | accepted | designer | 2026-11-15 |
+| [D-0667](D-0667-the-inn-s-and-the-market-s-star-odds-blend-between-two-rows.md) | The Inn's and the Market's star odds blend between two rows | accepted | designer | 2026-11-15 |
 <!-- index:end -->
