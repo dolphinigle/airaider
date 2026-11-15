@@ -16,11 +16,11 @@ describe('D-0390: the merc XP bar', () => {
     m.level = 4; m.morale = moraleFor(9); m.moraleLevel = 9;
     weeklyXp(s, trainee(m, 100), false, []); // 2,000 XP offered
     expect(m.xp).toBe(xpToNext(m));
-    expect(P.roster.xpToNext[4]).toBe(68);
+    expect(P.roster.xpToNext[4]).toBe(78); // D-0711: 68 x 1.15
     weeklyXp(s, trainee(m, 100), false, []);
-    expect(m.xp).toBe(68);
+    expect(m.xp).toBe(78);
     expect(canLevelUp(m)).toBe(true);
-    expect(xpBar(m)).toMatchObject({ full: true, frozen: false, blocked: false, need: 68 });
+    expect(xpBar(m)).toMatchObject({ full: true, frozen: false, blocked: false, need: 78 });
   });
 
   it('the click empties the bar (no leftover), and it fills again', () => {
@@ -38,7 +38,7 @@ describe('D-0390: the merc XP bar', () => {
 
   it('the event reports what was kept and what the full bar did not keep', () => {
     const { s, m } = setup();
-    m.level = 2; m.morale = moraleFor(9); m.moraleLevel = 9; m.xp = 30; // need 32
+    m.level = 2; m.morale = moraleFor(9); m.moraleLevel = 9; m.xp = 35; // need 37 (D-0711)
     const ev: GameEvent[] = [];
     weeklyXp(s, trainee(m, 1), false, ev); // +traineeXp offered, 2 fit
     const e = ev.find(x => x.t === 'xp')!;
