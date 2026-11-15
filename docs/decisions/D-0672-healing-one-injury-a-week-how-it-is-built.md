@@ -6,7 +6,7 @@ date: 2026-11-15
 decided-by: claude        # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # e.g. [D-0003]
 superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
-evidence: [E-0251]              # experiments behind it, e.g. [E-0002]
+evidence: []              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
 
@@ -24,6 +24,6 @@ D-0671 (the designer, verbatim: "i think it should heal one injury per week as l
 
 ## Consequences
 
-- An injured fighter is benched one week an injury when the gold is there; the quest lines move (E-0251), and the fee is the balance pass's to re-read (not tuned here).
+- An injured fighter is benched one week an injury when the gold is there; the quest lines move, unbenched here (E-0251: the one balance pass at the end reads them); the fee is not tuned.
 - The Visiting Surgeon is gone from the event pool; if the designer wants it back it needs a new effect (a design call).
 - Design pages: quests.md, base.md, mercs.md, balance.md, events.md.

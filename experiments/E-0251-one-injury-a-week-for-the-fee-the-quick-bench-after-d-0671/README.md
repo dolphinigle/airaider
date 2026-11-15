@@ -2,10 +2,10 @@
 id: E-0251
 title: One injury a week for the fee: the quick bench after D-0671
 date: 2026-11-15
-status: running           # planned | running | done | abandoned
+status: planned            # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: After D-0671 (a Patient bed heals one injury a week for its fee, no Doctor, no work counted), where do E-0250's lines land: weeks benched by injury, won by difficulty, hard's shown odds, gold at 120, fees a week, rungs?
-verdict:                  # one line, filled in when done: the answer
+verdict: Unbenched by the designer's call ("if we're going to balance several things its better to just bench one at the end"): the one balance pass at the end reads D-0671's lines; the scripts here (E-0250's, plus bed-weeks a heal in games.ts) are ready for it
 decisions: [D-0671, D-0672]             # decisions it led to or proposed, e.g. [D-0005]
 commit: code/heal-weekly
 ---
@@ -20,4 +20,8 @@ Worktree `code/heal-weekly`, AI off, under the heavy lock, from `v5/`. E-0250's 
 
 ## Result
 
-(running)
+Not run. The designer, 2026-11-15, verbatim: "if we're going to balance several things its better to just bench one at the end". The one balance pass at the end reads this rule's lines (weeks benched a heal, won by difficulty, hard's shown odds, gold at 120, fees a week, rungs) against E-0250's final table, with these scripts (`round.sh weekly g120` / `b120`, then `lines.mjs`, `fees.mjs`, `summarise.mjs`; `games.ts` prints the merc-weeks in a Patient bed a heal).
+
+## Verdict
+
+Unbenched; the end-of-night balance pass decides.
