@@ -11,6 +11,12 @@
 .wp-atitle { font: 700 var(--t-sm) var(--body); color: var(--ink); white-space: nowrap; }
 .wp-afaces, .wp-agoods { display: inline-flex; align-items: center; gap: var(--s1); flex-wrap: wrap; min-width: 0; }
 .wp-good { font-size: var(--i-sm); line-height: 1; font-family: "Game Emoji", var(--body); }
+.wp-goodrow { display: inline-flex; align-items: center; gap: var(--s1); padding: 2px var(--s2); background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r-pill); white-space: nowrap; }
+.wp-gname { font: 600 var(--t-sm) var(--body); color: var(--ink); }
+.wp-gnum { font: 700 var(--t-sm) var(--mono); color: var(--ink); }
+.wp-gnum.bad { color: var(--bad); font-family: "Game Emoji", var(--mono); }
+.wp-gwho { font: 500 var(--t-sm) var(--body); color: var(--muted); }
+.wp-atext { font: 500 var(--t-sm) var(--body); color: var(--ink); min-width: 0; }
 .wp-more { font: 700 var(--t-xs) var(--mono); color: var(--muted); }
 .wp-down { font: 700 var(--t-sm) "Game Emoji", var(--body); color: var(--bad); }
 .wp-alert .btn { margin-left: var(--s1); white-space: nowrap; }

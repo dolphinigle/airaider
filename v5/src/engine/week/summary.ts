@@ -13,7 +13,9 @@ export const PLAN_LANES: { kind: PlanKind; icon: string; name: string }[] = [
   { kind: 'idle', icon: '💤', name: 'Idle' },
 ];
 
-export interface EndWeekLane { kind: PlanKind; icon: string; name: string; rows: PlanRow[] }
+/** D-0637: a lane's units by where they are: the quest (its title), a building (work, rest, a dark slot); `label` null when the lane's name says it all */
+export interface EndWeekGroup { label: string | null; building?: string; rows: PlanRow[] }
+export interface EndWeekLane { kind: PlanKind; icon: string; name: string; rows: PlanRow[]; groups: EndWeekGroup[] }
 /** A good this week changes: stockView's line, `short` when the plan names it short for the needs or the stock runs low (LOW/OUT). */
 export interface EndWeekGood extends GoodLine { short: boolean }
 export interface EndWeekSummary {
@@ -23,12 +25,24 @@ export interface EndWeekSummary {
   calendar: string;              // the Week plan's season line (a forecast warning's tip)
   /** previewWeek's gold: before, after and change (wages paid); `income` is the change with the wages put back (quest pay not counted) */
   gold: { before: number; after: number; change: number; wages: number; income: number };
+  /** D-0637: Prestige held before and after this week's work (previewWeek's), with the sources that dim */
+  prestige: { before: number; after: number; change: number; dims: { label: string; eff: number }[] };
   goods: EndWeekGood[];          // short ones first, then the biggest weekly change first
 }
 
 export function endWeekSummary(s: GameState): EndWeekSummary {
   const plan = weekPlan(s), e = previewWeek(s);
-  const lanes = PLAN_LANES.map(l => ({ ...l, rows: plan.rows.filter(r => r.kind === l.kind) })).filter(l => l.rows.length);
+  const questTitle = s.quest.board.find(q => q.id === s.quest.plan.quest)?.title ?? null;
+  const groupsOf = (kind: PlanKind, rows: PlanRow[]): EndWeekGroup[] => {
+    if (kind === 'quest') return [{ label: questTitle, rows }];
+    const out: EndWeekGroup[] = [];
+    for (const r of rows) {
+      const label = r.building ?? null, g = out.find(x => x.label === label);
+      if (g) g.rows.push(r); else out.push({ label, ...(r.building ? { building: r.building } : {}), rows: [r] });
+    }
+    return out;
+  };
+  const lanes = PLAN_LANES.map(l => { const rows = plan.rows.filter(r => r.kind === l.kind); return { ...l, rows, groups: groupsOf(l.kind, rows) }; }).filter(l => l.rows.length);
   const shortGoods = new Set(plan.warnings.flatMap(w => (w.kind === 'short' ? (w.goods ?? []).map(g => g.good) : [])));
   const goods = stockView(s, e).goods
     .filter(g => Math.abs(g.net) > 0.05 || shortGoods.has(g.good) || (g.low && g.used > 0))
@@ -37,5 +51,6 @@ export function endWeekSummary(s: GameState): EndWeekSummary {
   return {
     lanes, idle: plan.counts.idle, warnings: plan.warnings, calendar: plan.calendar, goods,
     gold: { before: e.gold.before, after: e.gold.after, change: e.gold.change, wages: e.wages, income: e.gold.change + e.wages },
+    prestige: { before: e.prestige.before, after: e.prestige.held, change: e.prestige.change, dims: e.prestige.dims },
   };
 }

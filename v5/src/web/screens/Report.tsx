@@ -199,6 +199,9 @@ function XpStrip({ s }: { s: GameState }) {
 /** D-0590: the face for what the week was about. */
 const TALK_MOOD: Partial<Record<string, Mood>> = { leveled: 'happy', skill: 'happy', win: 'happy', hurt: 'shocked', loss: 'serious', hungry: 'serious', held: 'serious',
   shortage: 'serious', runout: 'serious', request: 'happy', forged: 'happy', rare: 'happy', death: 'serious' }; // D-0629, D-0630: the new kinds
+/** D-0638: a bubble's colour by what the line is about (the note's kind): green good news, red bad news, yellow commentary (the rest). */
+const TALK_TONE: Partial<Record<string, 'good' | 'bad'>> = { leveled: 'good', skill: 'good', win: 'good', rung: 'good', rich: 'good', ticket: 'good', newcomer: 'good', built: 'good', cheered: 'good', forged: 'good', rare: 'good', loan: 'good',
+  held: 'bad', death: 'bad', left: 'bad', hurt: 'bad', loss: 'bad', hungry: 'bad', sank: 'bad', shortage: 'bad', runout: 'bad' };
 /**
  * D-0590 (designer: bigger faces, "only one section of dialogues", "a small text on the right indicating why they said that, if
  * any"): the report's one dialogue section (engine reportTalk: the AI's lines when they arrived, else the stock comments). A row
@@ -213,7 +216,7 @@ function Talk({ s }: { s: GameState }) {
       // D-0607: a level-up held by Morale is the screen's loud warning: a red bubble, the engine's own line as the reason
       const held = t.about === 'held', note = held && m ? levelNote(s, m) : null, why = note?.state === 'held' ? note.line : t.why;
       return (
-        <div key={t.unit} className={`wr-say${held ? ' warn' : ''}`} data-testid="report-say" data-unit={t.unit} data-warn={held || undefined}>
+        <div key={t.unit} className={`wr-say ${TALK_TONE[t.about ?? ''] ?? 'note'}${held ? ' warn' : ''}`} data-testid="report-say" data-unit={t.unit} data-tone={TALK_TONE[t.about ?? ''] ?? 'note'} data-warn={held || undefined}>
           <Face m={m} name={n} big mood={(t.face as Mood | undefined) ?? TALK_MOOD[t.about ?? ''] ?? 'neutral'} />
           <div className="wr-sayb">
             <span className="wr-sayh"><b className="wr-sayn">{n}</b>{why && <span className="wr-why" data-testid="report-why">{held && <span aria-hidden="true">🔒 </span>}{why}</span>}</span>
@@ -264,14 +267,14 @@ function RungArt({ r }: { r: RungPaid }) {
   return <span aria-hidden="true">{KIND_ICON[r.kind] ?? RUNG_GLYPH[r.kind] ?? '🎁'}</span>;
 }
 
-/** One unit's card in the week's growth popup: the celebrate pose, the name, 'Lv 4 → 5' and what the level gave (levelGain: HP, Power,
+/** One unit's card in the week's growth popup: the splash art, the name, 'Lv 4 → 5' and what the level gave (levelGain: HP, Power,
  *  wage) when it leveled, then each skill it raised this week (the designer, 2026-11-14: skill level-ups are popup news too). */
 function LevelCard({ s, m, lv, skills }: { s: GameState; m: Merc; lv?: { from: number; to: number }; skills: ReportSkillUp[] }) {
-  const g = lv ? levelGain(s, m, lv.from) : null, src = mercImg(m, 'celebrate');
+  const g = lv ? levelGain(s, m, lv.from) : null, src = mercImg(m, 'splash') ?? mercImg(m, 'celebrate'); // the designer, 2026-11-15: "level up popup probably better use splash art?" (the celebrate pose only when a unit has no splash)
   const rows: [string, string, [number, number]][] = !g ? [] : [['❤', 'HP', g.hp], ...(m.thrall ? [] : [['⚔', 'Power', g.power], ['🪙', 'Wage', g.wage]] as [string, string, [number, number]][])];
   return (
     <figure className="rwp-unit" data-testid="levelup-unit" data-unit={m.id} style={{ margin: 0 }}>
-      <span className="rwp-ufig"><span className="rwp-rays" aria-hidden="true" />{src ? <img src={src} alt={`${m.name} celebrating`} /> : <Silhouette name={m.name} tone={m.thrall ? 'cap' : 'merc'} pose="celebrate" />}</span>
+      <span className="rwp-ufig"><span className="rwp-rays" aria-hidden="true" />{src ? <img src={src} alt={`${m.name}, splash art`} /> : <Silhouette name={m.name} tone={m.thrall ? 'cap' : 'merc'} pose="celebrate" />}</span>
       <b className="rwp-uname">{m.name}</b>
       {lv && <span className="rwp-ulv"><span className="from">Lv {lv.from}</span>→<span className="to">Lv {lv.to}</span></span>}
       <span className="rwp-ugain">

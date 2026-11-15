@@ -6,9 +6,9 @@
 import { NEED_GLYPH, PLAN_LANES as LANES, buildingKey, hungerPreview, weekPlan, type PlanRow, type PlanWarning } from '../../engine/index';
 import type { Choice, Merc } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { goodIcon, unitById } from '../look';
+import { cap, goodIcon, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
-import { Chip, PortraitCard, tip, type BadgeSpec } from '../kit';
+import { Chip, PortraitCard, num, tip, type BadgeSpec } from '../kit';
 import { ChoiceBtn } from '../ui';
 import { ScreenHead } from './common';
 import type { ScreenProps } from './props';
@@ -63,7 +63,8 @@ export function Face({ m, row, mark, size = 'sm', badges = [] }: { m: Merc; row?
   );
 }
 
-export function Alert({ w, fix, s, cs, act, send, calendar }: { w: PlanWarning; fix: Choice | undefined; calendar: string } & Pick<ScreenProps, 's' | 'cs' | 'act' | 'send'>) {
+/** D-0637: `open` (the End week popup) also writes the warning's sentence on the card when its facts are not already shown as goods or needs. */
+export function Alert({ w, fix, s, cs, act, send, calendar, open }: { w: PlanWarning; fix: Choice | undefined; calendar: string; open?: boolean } & Pick<ScreenProps, 's' | 'cs' | 'act' | 'send'>) {
   const h = head(w);
   const units = (w.units ?? []).map(id => unitById(s, id)).filter((m): m is Merc => !!m);
   return (
@@ -71,7 +72,11 @@ export function Alert({ w, fix, s, cs, act, send, calendar }: { w: PlanWarning; 
       <span className="wp-aic" aria-hidden="true">{h.icon}</span>
       <b className="wp-atitle">{h.title}</b>
       {units.length > 0 && <span className="wp-afaces">{units.slice(0, 4).map(m => <Face key={m.id} m={m} size="xs" />)}{units.length > 4 && <span className="wp-more">+{units.length - 4}</span>}</span>}
-      {w.goods && <span className="wp-agoods">{w.goods.map(g => <span key={g.good} className="wp-good" role="img" {...tip([g.good, `have ${g.have} of ${g.need}`])}><GoodIcon good={g.good} /></span>)}</span>}
+      {w.goods && w.goods.length > 0 && <span className="wp-agoods">{w.goods.map(g => <span key={g.good} className="wp-goodrow" data-testid="alert-good" {...tip([cap(g.good), `have ${num(g.have)} of the ${num(g.need)} needed`])}>
+        <span className="wp-good" aria-hidden="true"><GoodIcon good={g.good} /></span><span className="wp-gname">{cap(g.good)}</span><b className="wp-gnum">{num(g.have)}/{num(g.need)}</b></span>)}</span>}
+      {w.unmet && <span className="wp-agoods">{w.unmet.map(u => <span key={u.need} className="wp-goodrow" data-testid="alert-unmet" {...tip([`${u.need} unmet`, `−${u.penalty} Morale each`, u.names.join(', ')])}>
+        <span className="wp-good" aria-hidden="true">{NEED_GLYPH[u.need] ?? '📦'}</span><span className="wp-gname">{u.need} unmet</span><b className="wp-gnum bad">🙂−{u.penalty}</b><span className="wp-gwho">{u.names.length > 3 ? `${u.names.length} mercs` : u.names.join(', ')}</span></span>)}</span>}
+      {open && w.kind !== 'short' && <span className="wp-atext">{w.text}</span>}
       {w.kind === 'unstaffed' && <span className="wp-down" role="img" {...tip(['Morale falls', `${w.need} not served`])}>🙂▼</span>}
       {fix && <ChoiceBtn c={fix} send={send} kind="small">{fixWord(w)} ▸</ChoiceBtn>}
     </div>

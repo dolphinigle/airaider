@@ -40,8 +40,13 @@ describe('End week summary (D-0628)', () => {
   });
   it('the text UI prints the lanes with names, the gold, the goods and the confirm word', () => {
     const s = fixture(), w = endWeekSummary(s), text = endWeekText(s).join('\n');
-    for (const l of w.lanes) expect(text).toContain(`${l.name}${l.kind === 'idle' ? ' (!)' : ''} ${l.rows.length}: ${l.rows.map(r => r.name).join(', ')}`);
+    // D-0637: each lane's names by where they are (the quest's title, a workplace)
+    for (const l of w.lanes) expect(text).toContain(`${l.name}${l.kind === 'idle' ? ' (!)' : ''} ${l.rows.length}: ${l.groups.map(g => `${g.label ? `${g.label}: ` : ''}${g.rows.map(r => r.name).join(', ')}`).join(' · ')}`);
+    for (const l of w.lanes) expect(l.groups.flatMap(g => g.rows)).toHaveLength(l.rows.length);
+    for (const g of w.lanes.find(l => l.kind === 'work')?.groups ?? []) expect(g.rows.every(r => r.building === g.label)).toBe(true);
     expect(text).toMatch(/Gold \d+ -> -?\d+/);
+    expect(text).toContain(`Prestige held ${Math.round(w.prestige.before * 10) / 10} -> `); // D-0637: the Prestige change too
+    expect(w.prestige.after - w.prestige.before).toBeCloseTo(w.prestige.change, 6);
     for (const g of w.goods) expect(text).toContain(`  ${g.good}: made`);
     expect(text).toContain('do end yes');
   });

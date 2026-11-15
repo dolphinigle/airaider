@@ -617,4 +617,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0635](D-0635-what-a-proper-spirit-damage-type-adds-the-to-spirit-conversi.md) | What a proper Spirit damage type adds: the to-Spirit conversion, one six-name vocabulary for types and Element qualities, its glyph | accepted | claude | 2026-11-14 |
 | [D-0636](D-0636-forge-and-material-flavor-lines-are-plain-no-wry.md) | Forge and material flavor lines are plain, no wry | accepted | designer | 2026-11-15 |
 | [D-0637](D-0637-no-hover-only-facts-end-week-popup-shows-unmet-goods-quest-a.md) | No hover-only facts; End week popup shows unmet goods, quest and workplaces; unit faces twice the size | accepted | designer | 2026-11-15 |
+| [D-0638](D-0638-end-of-week-lines-colour-coded-green-good-red-bad-yellow-com.md) | End-of-week lines colour coded: green good, red bad, yellow commentary | accepted | designer | 2026-11-15 |
+| [D-0639](D-0639-upgrades-give-no-effectiveness-the-consumed-goods-toggles-gi.md) | Upgrades give no Effectiveness; the consumed-goods toggles give a larger one | accepted | designer | 2026-11-15 |
 <!-- index:end -->

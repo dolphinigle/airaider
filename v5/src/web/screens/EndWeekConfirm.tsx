@@ -1,9 +1,9 @@
 // D-0628: End week asks first. The popup shows the Week plan's lanes (faces under each activity, a count; Idle stands out), its
-// warnings as one row of the alert cards, and the week's expected gold and goods (made, used, net, after; a short good red). A pure
+// warnings as alert cards with their facts written on them (D-0637: nothing needed sits in a hover tip; lanes grouped by quest and workplace, names under faces), and the week's expected gold and goods (made, used, net, after; a short good red). A pure
 // read of the engine's endWeekSummary (weekPlan, previewWeek, stockView); Confirm (Enter) ends the week, Back (Esc, outside) closes.
 
 import { useEffect } from 'react';
-import { endWeekSummary, type EndWeekGood } from '../../engine/index';
+import { RESOURCE_GLYPH, buildingKey, endWeekSummary, type EndWeekGood } from '../../engine/index';
 import type { Merc } from '../../engine/types';
 import { cap, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -23,6 +23,7 @@ function GoodRow({ g }: { g: EndWeekGood }) {
       <span className="ew-gname">{cap(g.good)}</span>
       <b className={`ew-net ${g.net > 0.05 ? 'up' : g.net < -0.05 ? 'down' : ''}`}>{signed(g.net)}</b>
       <span className="ew-after">→ {num(g.after)}</span>
+      {g.short && <span className="ew-short">{g.stock <= 1e-9 ? 'out' : g.weeks != null ? `lasts ${g.weeks} wk` : 'short'}</span>}
     </div>
   );
 }
@@ -43,12 +44,19 @@ export function EndWeekConfirm({ s, cs, send, act, onConfirm, onClose }: Pick<Sc
             {w.lanes.map(l => (
               <div key={l.kind} className={`ew-lane${l.kind === 'idle' ? ' idle' : ''}`} data-testid={`ew-lane-${l.kind}`} >
                 <header className="ew-lhead" {...tip([l.name, `${l.rows.length}`])}><span aria-hidden="true">{l.icon}</span><span>{l.name}</span><b>{l.rows.length}</b></header>
-                <div className="ew-faces">{l.rows.map(r => { const m = unitById(s, r.unit) as Merc | undefined; return m ? <Face key={r.unit} m={m} row={r} size="xs" /> : null; })}</div>
+                <div className="ew-groups">
+                  {l.groups.map((g, i) => (
+                    <div key={g.label ?? i} className="ew-group" data-testid="ew-group">
+                      {g.label && <span className="ew-glabel">{g.building && <span aria-hidden="true">{buildingKey(s, g.building).icon}</span>}{g.label}</span>}
+                      <div className="ew-faces">{g.rows.map(r => { const m = unitById(s, r.unit) as Merc | undefined; return m ? <span key={r.unit} className="ew-face"><Face m={m} row={r} size="xs" /><span className="ew-fname">{m.name.split(' ')[0]}</span></span> : null; })}</div>
+                    </div>
+                  ))}
+                </div>
               </div>
             ))}
           </div>
           {w.warnings.length > 0 && <div className="wp-alerts ew-alerts" data-testid="ew-alerts">
-            {w.warnings.map((x, i) => <Alert key={i} w={x} fix={undefined} s={s} cs={cs} act={act} send={send} calendar={w.calendar} />)}
+            {w.warnings.map((x, i) => <Alert key={i} w={x} fix={undefined} s={s} cs={cs} act={act} send={send} calendar={w.calendar} open />)}
           </div>}
         </section>
         <section className="ew-sec" data-testid="ew-gold">
@@ -59,6 +67,13 @@ export function EndWeekConfirm({ s, cs, send, act, onConfirm, onClose }: Pick<Sc
             </span>
             {gold.income !== 0 && <Chip size="sm" icon="💰" text={`income ${signed(gold.income)}`} tone="gold" tip={['Income at home this week', 'loans and home work; quest pay comes on top']} />}
             <Chip size="sm" icon="👛" text={`wages −${num(gold.wages)}`} tone={gold.after < 0 ? 'bad' : 'plain'} tip={['Wages paid at End week']} />
+          </div>
+          <div className="ew-gold" data-testid="ew-prestige">
+            <span className="ew-key" {...tip(['Prestige held after this week', `${num(w.prestige.before)} → ${num(w.prestige.after)}`])}>
+              <span aria-hidden="true">{RESOURCE_GLYPH.prestige}</span> {num(w.prestige.before)} → <b>{num(w.prestige.after)}</b>
+              <span className={`ew-net ${w.prestige.change > 0.05 ? 'up' : w.prestige.change < -0.05 ? 'down' : ''}`}>{Math.abs(w.prestige.change) > 0.05 ? signed(w.prestige.change) : '±0'}</span>
+            </span>
+            {w.prestige.dims.map(d => <Chip key={d.label} size="sm" icon="▼" text={`${d.label} dims to ${Math.round(d.eff * 100)}%`} tone="bad" tip={[d.label, 'short of what it needs this week, so it holds less Prestige']} />)}
           </div>
         </section>
         <section className="ew-sec" data-testid="ew-goods">
