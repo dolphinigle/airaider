@@ -806,7 +806,7 @@ innRows: [
     richQuest: 1.5,          // D-0600: a quest paying this many times the mean of the last richWeeks quests' gold is a rich quest the dialogue speaks of
     richWeeks: 4,            // D-0600
     moraleSwing: 1,          // D-0600: a Morale change this big in a week is something to talk about
-    bigSpeakers: 5,          // D-0629: on a big occasion (a death, a new Prestige standing) up to this many mercs speak of it
+    bigSpeakers: 5,          // D-0629, D-0782: on a big occasion (a death, a Prestige rung paid: a step or a new standing) up to this many mercs speak of it
     reportMax: 6,            // D-0629: the most bubbles a report holds (held mercs included), a big week's cap
     rareStar: 4,             // D-0630: a find, a newcomer or a forged relic at this star or more is rare, something to talk about
   },

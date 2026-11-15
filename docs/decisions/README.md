@@ -658,4 +658,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0771](D-0771-morale-building-worker-places-open-at-tier-2-standing-work-1.md) | Morale buildings' worker places open at tier 2; they stand for 1 work with nobody in them | accepted | claude | 2026-11-16 |
 | [D-0780](D-0780-the-market-s-trader-place-opens-at-a-later-tier.md) | The Market's Trader place opens at a later tier | accepted | designer | 2026-11-15 |
 | [D-0781](D-0781-reused-voice-sets-use-full-gpt-realtime-2-1-on-demand-voices.md) | Reused voice sets use full gpt-realtime-2.1; on-demand voices use gpt-realtime-2.1-mini | accepted | designer | 2026-11-16 |
+| [D-0782](D-0782-every-prestige-rung-paid-is-a-big-occasion-in-the-report.md) | Every Prestige rung paid is a big occasion in the report | accepted | designer | 2026-11-16 |
 <!-- index:end -->
