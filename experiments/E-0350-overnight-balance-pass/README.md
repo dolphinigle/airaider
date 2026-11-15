@@ -6,7 +6,7 @@ status: running           # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Which need, dread and toggle draws break the designer's budgeting principle (what an item draws follows how hard its good is to make), what one rule fixes the class, which steps ask goods the base cannot reach by then, and what one bench pass at the end must read and tune?
 verdict:                  # one line, filled in when done: the answer
-decisions: [D-0789, D-0790]             # decisions it led to or proposed, e.g. [D-0005]
+decisions: [D-0789, D-0790, D-0791]             # decisions it led to or proposed, e.g. [D-0005]
 commit: code/balance-2026-11-16 (from main c828e8cea)
 ---
 
@@ -86,6 +86,13 @@ Every consumer's good is makeable by its own tier (no step asks a good of a high
 
 Build and step materials (T1-T2 wood, T3 planks or stone, T4 iron or clay) are all reachable a tier early.
 
+### Built after the coordinator's ruling (D-0791)
+
+- The rule: `P.morale.itemWp` 1 / 2.5 / 5.5 / 14 and `itemDrawShare(good, tier)` (`base/tree.ts`; `goodValue`, the chain cost a toggle divides by) in the engine's `draws`, the ration note, and the auto-player's `rationDraws` and `wantedAccess`. Every screen that prints a draw reads the engine (flow lines, `needsShort`, the week preview); the Needs drawer and the item cards print points and who draws, no units. Checked by reading the code, not in a browser.
+- Swaps (page, re-ported): Gear Belts draws leather; Preserving draws **soap** (salt opens only at the Workshop's tier 4, so not reachable by a tier-3 base). `minSkill` parchment 6 -> 4, fruit 6 -> 4.
+- Drawn goods whose chain value differs from the tier frame by over 1.5x (25, all above it): `value-vs-frame.txt`, for a later look.
+- Typecheck clean; the touched tests (rations, base, food, tiles, policy-winter, events, event-screens, plots, roster, boosts, preload) pass after six expectations moved to the rule (B23, B24, D-0531's draw sum, the two ration draws, the Museum's toggle). The golden is not re-based (once, at the end of the bench).
+
 ### C. The bench plan
 
 On main after the decay branch (D-0790) and this branch (the Work Yard swap, the budget rule if ruled) merge into the bench tree. Every heavy step under the machine's lock, one at a time. A round is: `bench --seeds 6 --weeks 120 --jobs 3 --dump` (about 5 min; the lines), `bench --seeds 12 --weeks 60 --jobs 3 --dump` (about 5 min; the opening and the Prestige trap on twice the seeds), and E-0290's `games.ts` 6 x 120 (about 17 min; fights, deaths, injuries and bed-weeks, the three paces, roster size by week). About 30 minutes a full round; fix rounds run only the parts their lever touches.
@@ -101,9 +108,10 @@ Lines and windows (E-0241's, E-0290's, and the new ones):
 | gold at 120; longest pile | 1,500-2,000; 10 wk or less | decay (D-0790) |
 | decay, wk 1-30 | gold lost under 2% of the week's income; goods lost under 2% of goods made | the designer: "not noticable early game" |
 | decay, wk 90-120 | gold and goods stocks level off (slope wk 100-120 near 0 on the seeds that hoard) | "you cant hoard too much" |
+| decay control | gold and the top goods stocks at weeks 60 / 120 with the three rates at 0, one seed set in the same round | what decay changed, for the morning summary |
 | Morale-walled; held by Morale wk 1-20 / later | 10-40%; about 10-15% | D-0771 put it at 9.8%; the budget rule moves Morale goods |
 | mercs who left | none | |
-| roster size by week 10 / 20 / 40 | E-0290's medians 8 / 10 / 15 (no slower opening) | D-0788 (no plain Market recruit), D-0780 (Trader at T2) |
+| roster size by week 10 / 20 / 40, and the week the first Trader works, by seed | E-0290's medians 8 / 10 / 15 (no slower opening) | D-0788 (no plain Market recruit), D-0780 (Trader at T2) |
 | XP pace (a level every N wk by band), held share | E-0290's 3 / 5 / 8 / 12.5 wk, held 11-14% | D-0711 (XP +15% a level from Lv 2) |
 | deaths; injuries; bed-weeks a seed-week, share injured | 0.8-2.5 (open); reported | the bed habit |
 | goods out, seed-weeks (water / wood / linen / herbs), no-medicine weeks | not worse than E-0290 (7 / 15 / 123 / 38; 30) | the budget rule's herbs, wood, water |

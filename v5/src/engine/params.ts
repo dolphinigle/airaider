@@ -193,11 +193,11 @@ export const P = {
       // the Job skill level a good's tiles need, by good (an unlisted good: none); placeholders for the balancer
       // D-0552 table (RimWorld-strict, the designer: "like in rimworld for example strawberry needs skill req"), levels on the 1-20 scale
       minSkill: {
-        flax: 2, flowers: 4, fruit: 6,                                                  // Farm (E-0200: flax 3 -> 2, the Clothing ration's only input waited up to 35 weeks)
+        flax: 2, flowers: 4, fruit: 4,                                                  // Farm (E-0200: flax 3 -> 2, the Clothing ration's only input waited up to 35 weeks; D-0791 (E-0350): fruit 6 -> 4, the Mess Hall's and Tavern's tier-2 good)
         wool: 3, honey: 6, beasts: 8,                                                   // Pasture (its hides ungated)
         "Hunter's Lodge:hides": 3, fish: 4,                                             // Hunter's Lodge
         'iron ore': 4, gems: 8,                                                         // Mine
-        rope: 3, salt: 3, pottery: 4, 'practice weapons': 5, parchment: 6, games: 5,   // Workshop (E-0200: games 6 -> 5, made 12-25 weeks later than ungated)
+        rope: 3, salt: 3, pottery: 4, 'practice weapons': 5, parchment: 4, games: 5,   // Workshop (E-0200: games 6 -> 5, made 12-25 weeks later than ungated; D-0791 (E-0350): parchment 6 -> 4, three buildings' tier-2 toggle)
         leather: 3, bandages: 3, boots: 4, 'belts and clasps': 5, cloak: 6, 'fine clothes': 10, 'fine boots': 10, // Tailor
         cages: 4, 'iron tools': 5, steel: 7, glassware: 8, 'steel tools': 9, jewelry: 11, // Smithy
         soap: 3, dye: 4, salve: 4, ink: 5, spirits: 5, liqueur: 7, potion: 8, medicines: 9, // Alchemy Lab
@@ -227,6 +227,11 @@ export const P = {
   morale: {
     basketQ: 0.15,           // balance.md: units per need, per merc, per week, split across the goods that merc gets (D-0302)
     itemPoints: [1, 2, 3, 4], // balance.md: a served item gives its tier in points
+    // D-0789 (designer: "it cant be the same consumption as say boots consumption since boots is way harder to create"), D-0791 (E-0350):
+    // an item draws its tier's WP budget of its good: its basket share x itemWp[tier] / goodValue(good) units (the value toggles divide by),
+    // so a cheap good is drawn in bulk and a dear one sparingly for the same points (Washing 0.15 -> 0.375 water, Boots 0.15 -> 0.075 alone).
+    // The budget is today's mean value of each tier's consumed item goods (1.08 / 2.48 / 5.35 / 13.95): total demand within 4% at wk 20 / 60 / 120
+    itemWp: [1, 2.5, 5.5, 14],
     servicePerWp: 0.4,       // balance.md: service points = need building output × 0.4, added to each served merc's need score (E-0039 r1: was ÷ 4)
     // D-0546 (designer 2026-11-11: "it should give negative morale when unfulfilled"): the Morale a merc loses for each basic need its
     // week leaves unmet: Food when it gives no Food Morale (D-0307, D-0456 item 2: the ration alone included, as before), the others

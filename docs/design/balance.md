@@ -103,7 +103,8 @@ All sketches; the decision named is the one each number serves.
 | Tunable | Value |
 |---|---|
 | Basket Q (per need, per merc, per week) | **0.15 units**, split across the goods that merc gets; a short good is shared out by the part the stock covers and keeps its share (E-0043 round 8b); in Food and Drink a good with none in stock leaves the basket and its share goes to the need's other goods (D-0531) |
-| Basket by need tier served (all items) | a unit averages 1 / 1.75 / 2.7 / 4.3 WP at T1 / T2 / T3 / T4, so a merc's need costs 0.15 / 0.26 / 0.41 / 0.65 WP a week |
+| An item's draw (D-0791, D-0789) | its basket share × **`itemWp` 1 / 2.5 / 5.5 / 14 WP** by the item's tier ÷ its good's value (`goodValue`, the chain cost toggles divide by): every item of a tier costs the same WP of goods for its points, a cheap good drawn in bulk (Washing 0.375 water alone in a basket, was 0.15), a dear one sparingly (Boots 0.075, was 0.15); durables at 1/4 of that; the tier-1 ration the same (linen 0.10). The budget is the mean value of each tier's item goods, so total demand held within 4% (E-0350) |
+| Basket by need tier served (all items) | before D-0791 a unit averaged 1 / 1.75 / 2.7 / 4.3 WP at T1 / T2 / T3 / T4 (the sketch; measured on the ledger 1.08 / 2.48 / 5.35 / 13.95); since D-0791 an item's share costs exactly its tier's `itemWp` |
 | Thrall dread basket | 2Q per dread (Keep, Discipline) = 4Q, two thirds of a merc's 6Q; captives in the pens draw none (D-0428) |
 | Terror | each served dread item gives 2 × its tier; Discipline adds the Thrall masters' service; Keep adds the Yard's effectiveness |
 | Terror needed per level | the Morale column above |

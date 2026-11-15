@@ -41,6 +41,14 @@ export function goodValue(good: string): number {
   return firstRecipe(good).reduce((a, x) => a + goodValue(x), 0) + unitWork(good);
 }
 
+/**
+ * D-0791 (D-0789): the units of a good an item draws per unit of its basket share: its tier's WP budget (P.morale.itemWp) over the
+ * good's value (goodValue, the same value a toggle divides by), a durable at P.base.durableRate of that. A tier-1 good worth 1 WP draws 1.
+ */
+export function itemDrawShare(good: string, tier: number): number {
+  return ((P.morale.itemWp[tier - 1] ?? 1) / goodValue(good)) * (P.base.durableGoods.includes(good) ? P.base.durableRate : 1);
+}
+
 // ------------------------------------------------------------ need and dread items (base.md "Morale: the six needs", "Terror")
 
 export interface NeedItem { need: string; tier: number; label: string; goods: string[]; node: string | null } // node null: comes with Build

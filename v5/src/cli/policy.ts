@@ -29,7 +29,7 @@ import {
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
-import { needItems, openSlots, seedGold, servedItems, unlockedGoods } from '../engine/base';
+import { itemDrawShare, needItems, openSlots, seedGold, servedItems, unlockedGoods } from '../engine/base';
 
 // ------------------------------------------------------------ the policy's own knobs (a player's habits, not game rules)
 
@@ -206,7 +206,7 @@ function rationDraws(s: GameState): Map<string, { need: string; draw: number }> 
         if (!isConsumed(g) || (anyIn && !stocked(g))) continue;
         const eaters = s.roster.mercs.filter(m => hasAccess(s, m.id, g)).length;
         const cur = out.get(g) ?? { need, draw: 0 };
-        cur.draw += (eaters * P.morale.basketQ) / items.length / i.goods.length;
+        cur.draw += ((eaters * P.morale.basketQ) / items.length / i.goods.length) * itemDrawShare(g, i.tier); // D-0791
         out.set(g, cur);
       }
     }
@@ -1168,7 +1168,7 @@ function wantedAccess(s: GameState): Map<string, Set<string>> {
     const items = servedItems(s, need).filter(i => i.goods.length);
     if (!items.length) continue;
     for (const g of new Set(items.flatMap(i => i.goods))) {
-      const draw = (P.morale.basketQ / items.length) * (P.base.durableGoods.includes(g) ? P.base.durableRate : 1);
+      const draw = (P.morale.basketQ / items.length) * itemDrawShare(g, items.find(i => i.goods.includes(g))!.tier); // D-0791
       const keep = Math.floor(((s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0)) / draw + 1e-9);
       if (keep >= order.length || keep <= 0) continue; // all can have it, or nobody could
       for (const m of order.slice(keep)) { const set = off.get(m.id) ?? new Set<string>(); set.add(g); off.set(m.id, set); }

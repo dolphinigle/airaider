@@ -49,7 +49,7 @@ All take the building shape: tiers 1–4, one Job, one relic slot, toggles at ti
 | Colosseum | Gladiator (Athletics, thralls only, 3; slots at T2, T3; D-0428) | Cutmen (bandages) | Armed Bouts (practice weapons) | Beast Fights (beasts) | average Craftsmanship of the relics in the thralls' cells |
 | Salon | Courtier (Roguery, 2; slot 2 at T3) | Gaming Tables (games) | Wine Service (wine) | Banquet (feast) | none in v5 |
 | Armory | Quartermaster (Smithing, 1) | Oiling (oil) | Scouring (soap) | Refitting (belts and clasps) | average Craftsmanship of the relics the mercs have equipped |
-| Museum | Curator (Lore, 1) | Draping (linen) | Preserving (spirits) | Vitrines (glassware) | average quality of relics in use (an empty slot counts 0) |
+| Museum | Curator (Lore, 1) | Draping (linen) | Preserving (soap; spirits before D-0791) | Vitrines (glassware) | average quality of relics in use (an empty slot counts 0) |
 | Garden | Gardener (Nature, 1) | Running Water (water) | Fertilizing (fertilizer) | Rich Soil (strong fertilizer) | total value of goods produced |
 | Zoo | Keeper (Animal Handling, 1) | Grazing (vegetables) | Feeding (meat) | New Stock (beasts) | none in v5 |
 | Guild Hall | Steward (Leadership, 1) | Carpets (linen) | Guest Ale (beer) | Sweetmeats (sweets) | quests completed |
