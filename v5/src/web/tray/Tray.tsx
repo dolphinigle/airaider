@@ -108,7 +108,7 @@ function Card({ s, m, f, q, inSquad, sortKey }: { s: GameState; m: Merc; f: Card
   // The designer: "when you sort by power, it should show the power. when you sort by level, it should show the level. etc": the
   // card carries the value it is sorted by, inside the photo's top edge (place: where the unit is this week)
   const idle = sortKey === 'place' && f.row?.kind === 'idle';
-  const keyText = sortKey === 'power' ? (m.thrall ? '⛓' : `⚔ ${num(power(s, m))}`) : sortKey === 'level' ? `Lv ${m.level}`
+  const keyText = sortKey === 'power' ? (m.thrall ? '⛓' : `⚔ ${num(power(s, m))}`) : sortKey === 'level' ? '' // the level is always at the top right (the designer: "it should always show level at to pr ight anyways")
     : f.row?.kind === 'idle' ? 'Idle' : f.row?.kind === 'work' ? f.row.building ?? '' : f.row?.kind === 'rest' ? f.row.building ?? 'Infirmary'
     : f.row?.kind === 'teach' ? 'Teaching' : f.row?.kind === 'study' ? 'Studying' : f.row?.kind === 'quest' ? 'Quest' : f.row?.kind === 'loan' ? 'On loan' : '';
   const lines = [m.thrall ? `⛓ ${m.name}` : m.name, `Level ${m.level} · ❤ ${num(m.hp)}/${num(maxHp(m))}${q && !m.thrall ? ` · ⚔ ${num(power(s, m))}` : ''}`,
@@ -121,6 +121,7 @@ function Card({ s, m, f, q, inSquad, sortKey }: { s: GameState; m: Merc; f: Card
       onContextMenu={e => { e.preventDefault(); card.openUnit(m.id); }}>
       <PortraitCard m={m} size="xs" level={false} name={false} dim={away} tip={lines} />
       <span className={`tc-key${idle ? ' idle' : ''}`} data-testid="tray-key" aria-hidden="true">{keyText}</span>
+      <span className="tc-lv" data-testid="tray-lv" aria-hidden="true">{m.level}</span>
       <span className="tc-name" aria-hidden="true">{first(m)}</span>
     </div>
   );
