@@ -237,7 +237,7 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
     s = plainWeek(); const m = s.roster.mercs[0]!; m.joined = s.report!.week;
     expect(one(s, 'newcomer')?.why).toMatch(/^is new to the company this week, (promising|talented|a rare talent)$/);
   });
-  it('the standing: names lowest to highest by rungs paid, how high in words; a new standing is a big occasion several speak of, six bubbles at most', () => {
+  it('the standing: names lowest to highest by rungs paid, how high in words; every rung paid is a big occasion several speak of (D-0782), six bubbles at most', () => {
     expect(standingAt(0)).toMatchObject({ name: 'Nobodies', index: 0, height: 'one of the lowest' });
     expect(standingAt(6).name).toBe('Talk of the Town');
     expect(standingAt(100)).toMatchObject({ name: 'Living Legends', height: 'among the highest' });
@@ -256,7 +256,9 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
     expect(p.user).toContain('Speakers on the same thing are talking together');
     expect(p.user.replace(/\bn\d+:/g, '')).not.toMatch(/\d/); // no digit in the user text but the n<k> keys
     s.base.prestige.rungs = 7;
-    expect(kinds(s, [rung]).filter(n => n.kind === 'rung')).toHaveLength(1); // a small step: one speaker
+    const step = kinds(s, [rung]).filter(n => n.kind === 'rung'); // D-0782: a step inside the same standing is a big occasion too
+    expect(step).toHaveLength(P.ai.bigSpeakers);
+    expect(step[0]!.why).toBe(`saw the company climb a step, still ${standingAt(7).name}, ${standingAt(7).height}`);
     expect(rungsPaid(s)).toBe(7);
   });
 });
