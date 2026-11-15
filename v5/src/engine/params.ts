@@ -772,7 +772,7 @@ export const P = {
     reportSpeakers: [2, 3],  // D-0320: the Base report's speech bubbles, two or three speakers (min, max); D-0607: the held mercs speak on top
     closeCall: 0.3,          // D-0599: a survivor left under this HP share is a close call the dialogue speaks of (sketch)
     flawless: 0.7,           // D-0599: a won fight with nobody down and nobody under this HP share is flawless (sketch)
-    heldSpeakers: 2,         // D-0607: at most this many held mercs speak (the closest to their Morale need); the rest share one red line (WeekReport.heldMore)
+    heldSpeakers: 1,         // D-0607, D-0640 (designer, 2026-11-15: "max one comment per week"; was 2): at most this many held mercs speak (the closest to their Morale need); the rest share one red line (WeekReport.heldMore)
     richQuest: 1.5,          // D-0600: a quest paying this many times the mean of the last richWeeks quests' gold is a rich quest the dialogue speaks of
     richWeeks: 4,            // D-0600
     moraleSwing: 1,          // D-0600: a Morale change this big in a week is something to talk about

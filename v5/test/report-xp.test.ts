@@ -151,19 +151,19 @@ describe('the week\'s notes (D-0600, D-0607)', () => {
     expect(s.report!.heldMore).toEqual([]);
   });
 
-  it('at most two held mercs speak, the closest to their Morale need; the rest share one red line (D-0607)', () => {
+  it('at most one held merc speaks, the closest to their Morale need; the rest share one red line (D-0607, D-0640)', () => {
     const { s, squad } = questWeek(300, 100), hs = s.roster.mercs.slice(0, 4);
     if (hs.length < 4) throw new Error('fixture: four mercs wanted');
     const need = P.morale.forLevel[10]!;
     hs.forEach((h, i) => { h.level = 9; h.morale = need - 1 - i; h.xp = xpToNext(h); }); // hs[0] is the closest, hs[3] the farthest
     s.report!.notes = weekNotes(s, s.report!, squad, []);
     const notes = s.report!.notes, held = notes.filter(n => n.kind === 'held');
-    expect(held.map(n => n.unit)).toEqual([hs[0]!.id, hs[1]!.id]);
-    expect(notes.slice(0, 2)).toEqual(held);
-    expect(s.report!.heldMore).toEqual([hs[2]!.id, hs[3]!.id]);
+    expect(held.map(n => n.unit)).toEqual([hs[0]!.id]);
+    expect(notes.slice(0, 1)).toEqual(held);
+    expect(s.report!.heldMore).toEqual([hs[1]!.id, hs[2]!.id, hs[3]!.id]);
     expect(notes.some(n => s.report!.heldMore!.includes(n.unit))).toBe(false);
     s.phase = 'report'; s.screen = { name: 'report' };
-    expect(renderScreen(s, textChoices(s))).toContain(`! 2 more held by Morale: ${hs[2]!.name}, ${hs[3]!.name}`);
+    expect(renderScreen(s, textChoices(s))).toContain(`! 3 more held by Morale: ${hs[1]!.name}, ${hs[2]!.name}, ${hs[3]!.name}`);
   });
 });
 
