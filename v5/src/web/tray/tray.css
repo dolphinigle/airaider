@@ -45,6 +45,13 @@
   text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 0 0 3px #000;
   background: linear-gradient(to top, rgb(0 0 0 / .55), rgb(0 0 0 / 0)); }
 .tcard.away .tc-name { color: var(--dark-muted); }
+/* the value the panel is sorted by (power, level, place), inside the photo's top edge, in the name's white-on-black-outline */
+.tc-key { position: absolute; left: 2px; right: 2px; top: 2px; padding: 1px 2px 6px; border-radius: 2px 2px 0 0; box-sizing: border-box; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  text-align: left; font: 700 var(--t-xs)/1.1 var(--body); color: #fff; pointer-events: none;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 0 0 3px #000;
+  background: linear-gradient(to bottom, rgb(0 0 0 / .55), rgb(0 0 0 / 0)); }
+.tc-key:empty { display: none; }
+.tc-key.idle { color: #ffd76a; }
 
 /* the foot: the week's warnings, then End week, the most prominent control on the screen */
 .tray-end { display: grid; gap: var(--s1); padding: var(--tray-pad); border-top: 1px solid var(--hair); }
@@ -65,7 +72,7 @@
 .tghost .k-pc { filter: drop-shadow(var(--sh2)); }
 
 @media (min-width: 1700px) and (min-height: 1000px) {
-  .tc-name { font-size: var(--t-sm); }
+  .tc-name, .tc-key { font-size: var(--t-sm); }
   .tray-b { min-height: 30px; font-size: var(--t-sm); padding: 0 var(--s2); }
   .tray-b b { font-size: var(--t-sm); }
 }

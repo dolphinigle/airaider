@@ -83,7 +83,7 @@ interface CardFacts { row?: PlanRow; ready: boolean; blocked?: { need: number; m
 /** One card: the photo in its rarity (star tier) border with the first name inside along its bottom edge (the designer: "just be the
  *  photo card with the rarity border color", "put the name INSIDE the card", "white with black border"). Away units dim; the held
  *  card and, on the board, a squad member get a ring outside the border. Level, place and state are in the tip and the filters. */
-function Card({ s, m, f, q, inSquad }: { s: GameState; m: Merc; f: CardFacts; q?: Quest; inSquad: boolean }) {
+function Card({ s, m, f, q, inSquad, sortKey }: { s: GameState; m: Merc; f: CardFacts; q?: Quest; inSquad: boolean; sortKey: Sort }) {
   const d = useTrayDrag(), card = useUnitCard();
   const held = d.hold?.unit === m.id;
   const away = f.row?.kind === 'quest' || f.row?.kind === 'loan';
@@ -105,6 +105,12 @@ function Card({ s, m, f, q, inSquad }: { s: GameState; m: Merc; f: CardFacts; q?
     m.wound ? `✚ unhealed: ${m.wound} HP short` : null,
     f.lv || f.ready ? '⤒ can level up' : f.blocked ? `🔒 level held by Morale (needs ${num(f.blocked.need)})` : null,
   ];
+  // The designer: "when you sort by power, it should show the power. when you sort by level, it should show the level. etc": the
+  // card carries the value it is sorted by, inside the photo's top edge (place: where the unit is this week)
+  const idle = sortKey === 'place' && f.row?.kind === 'idle';
+  const keyText = sortKey === 'power' ? (m.thrall ? '⛓' : `⚔ ${num(power(s, m))}`) : sortKey === 'level' ? `Lv ${m.level}`
+    : f.row?.kind === 'idle' ? 'Idle' : f.row?.kind === 'work' ? f.row.building ?? '' : f.row?.kind === 'rest' ? f.row.building ?? 'Infirmary'
+    : f.row?.kind === 'teach' ? 'Teaching' : f.row?.kind === 'study' ? 'Studying' : f.row?.kind === 'quest' ? 'Quest' : f.row?.kind === 'loan' ? 'On loan' : '';
   const lines = [m.thrall ? `⛓ ${m.name}` : m.name, `Level ${m.level} · ❤ ${num(m.hp)}/${num(maxHp(m))}${q && !m.thrall ? ` · ⚔ ${num(power(s, m))}` : ''}`,
     q && inSquad ? '⚔ In the squad' : placeText(m, f.row), ...state, fitLine, what, 'right-click: the card'];
   return (
@@ -114,6 +120,7 @@ function Card({ s, m, f, q, inSquad }: { s: GameState; m: Merc; f: CardFacts; q?
       onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); press(e); } }}
       onContextMenu={e => { e.preventDefault(); card.openUnit(m.id); }}>
       <PortraitCard m={m} size="xs" level={false} name={false} dim={away} tip={lines} />
+      <span className={`tc-key${idle ? ' idle' : ''}`} data-testid="tray-key" aria-hidden="true">{keyText}</span>
       <span className="tc-name" aria-hidden="true">{first(m)}</span>
     </div>
   );
@@ -184,7 +191,7 @@ export function Tray({ s, cs, send, aiWait }: { s: GameState; cs: Choice[]; send
       </div>
       <div className="trayp-grid" data-testid="tray-cards">
         {list.length ? list.map(m => (
-          <Card key={m.id} s={s} m={m} q={q} inSquad={squad.has(m.id)}
+          <Card key={m.id} s={s} m={m} q={q} inSquad={squad.has(m.id)} sortKey={sort}
             f={{ row: facts.rows.get(m.id), ready: facts.ready.has(m.id), blocked: facts.blocked.get(m.id), leaving: facts.leaving.get(m.id),
               lv: findChoice(cs, 'levelUp', c => c.unit === m.id) }} />
         )) : <span className="tray-none">✓ {none}</span>}
