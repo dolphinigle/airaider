@@ -18,7 +18,7 @@ Until now a Patient in the Infirmary healed 40% of an injury a week with no Doct
 
 A merc in a Patient bed heals ONE injury a week, as long as its treatment fee is paid. No Doctor is needed and no work is counted toward an injury: the bed and the gold are the whole price, as in Darkest Dungeon's Sanitarium. Short of the gold, the injury stays and heals the first week the fee can be paid (as D-0670).
 
-What the Doctor does now is Claude's call until the designer says otherwise (asked, recommended): a Doctor's work in the Infirmary lowers the treatment fee, up to a cap; the numbers are the balancer's (D-0645).
+The Doctor: the designer, same day, verbatim: "isnt doctor a morale staff like server in common room?" Yes: the Infirmary is the Medicine need's building (`NEED_BUILDING`), and the Doctor is its staff, whose work serves Medicine for the whole company as the Common Room's staff serves Entertainment. So the Doctor keeps that one role and has NO part in healing: no fee discount, no extra heals. (Claude's first default, a Doctor lowering the fee, was dropped before it was built.)
 
 ## Consequences
 
