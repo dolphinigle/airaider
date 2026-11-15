@@ -18,6 +18,7 @@ In v5 a quest is generated first and the AI fills it afterwards, so the player c
 - "including rolling the tickets, it should be done behind the scenes too"
 - "not when the player lcicks rolls"
 - "this rule of "preloading" should be recorded for when we later decide to make the real, non prototype version. i think v5 will be the last prototype"
+- "us hould implement the preload thing in v5."
 
 ## Decision
 
@@ -27,7 +28,7 @@ In v5 a quest is generated first and the AI fills it afterwards, so the player c
 - A recruit ticket's roll is prepared the same way: the recruit and its AI text exist before the player clicks; the click reveals, it does not start the work.
 - A number the player has seen (a quest's odds) never changes because a late answer arrived. A thing is shown only when it is complete.
 
-How v5 builds this (what can be prepared at End week, what the AI may still decide, the order of the dice) is Claude's, recorded separately once the current code has been read.
+**It is built in v5 now** (the designer's fifth line), not left for the real version. How v5 builds this (what can be prepared at End week, what the AI may still decide, the order of the dice) is Claude's, recorded separately once the current code has been read.
 
 **The designer also said v5 will probably be the last prototype;** the next version is meant to be the real game, and this rule goes with it.
 
