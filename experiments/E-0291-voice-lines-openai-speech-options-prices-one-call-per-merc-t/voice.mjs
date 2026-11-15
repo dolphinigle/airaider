@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const env = fs.readFileSync(path.resolve(here, '../../.env'), 'utf8');
 const KEY = process.env.OPENAI_API_KEY || env.match(/^OPENAI_API_KEY=(.*)$/m)?.[1].trim();
-const MERCS = JSON.parse(fs.readFileSync(path.join(here, 'mercs.json'), 'utf8'));
+const MERCS = JSON.parse(fs.readFileSync(path.join(here, process.env.MERCS || 'mercs.json'), 'utf8')); // MERCS=voices.json for the voice sampler
 // $ per 1M tokens, from https://developers.openai.com/api/docs/pricing (2026-11-16)
 const PRICE = {
   'gpt-4o-mini-tts': { textIn: 0.6, audioOut: 12 },
