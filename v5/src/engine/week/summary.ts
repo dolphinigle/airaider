@@ -56,7 +56,7 @@ export function endWeekSummary(s: GameState): EndWeekSummary {
   const lanes = PLAN_LANES.map(l => { const rows = plan.rows.filter(r => r.kind === l.kind); return { ...l, rows, groups: groupsOf(l.kind, rows) }; }).filter(l => l.rows.length);
   const shortGoods = new Set(plan.warnings.flatMap(w => (w.kind === 'short' ? (w.goods ?? []).map(g => g.good) : [])));
   const goods = stockView(s, e).goods
-    .filter(g => Math.abs(g.net) > 0.05 || shortGoods.has(g.good) || (g.low && g.used > 0))
+    .filter(g => (Math.abs(g.net) > 0.05 && (g.made > 0.005 || g.used > 0.005)) || shortGoods.has(g.good) || (g.low && g.used > 0)) // D-0790: a good that only decays stays off the list
     .map(g => ({ ...g, short: g.low || shortGoods.has(g.good) }))
     .sort((a, b) => Number(b.short) - Number(a.short) || Math.abs(b.net) - Math.abs(a.net) || a.good.localeCompare(b.good));
   const q = s.quest.board.find(x => x.id === s.quest.plan.quest), sq = s.quest.plan.squad;

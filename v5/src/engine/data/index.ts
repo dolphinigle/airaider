@@ -11,7 +11,7 @@ export * from './icons';
 // ------------------------------------------------------------ ledger.json (docs/production-chains.html)
 
 export interface GoodSource { building: string; gathered: boolean; recipes: string[][]; note: string; flagged: boolean }
-export interface GoodDef { name: string; tier: number; raw: boolean; sources: GoodSource[] }
+export interface GoodDef { name: string; tier: number; raw: boolean; perishable?: boolean; sources: GoodSource[] } // perishable: D-0790, decays faster
 export interface NeedItem { tier: number; label: string; goods: string[] }
 export interface JobRow { name: string; skill: string; slots: number | null; note: string }
 export type UpgradeDef =

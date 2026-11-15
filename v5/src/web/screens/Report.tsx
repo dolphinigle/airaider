@@ -13,7 +13,7 @@ import { useState, type ReactNode } from 'react';
 import { faceKey, useSpeakOnShow } from '../voice';
 import type { GameState, Merc, ReportSkillUp, RungPaid, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, RESOURCE_GLYPH, RUNG_GLYPH, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, prestigeBar, reportTalk, rungsPaid, standingAt, type PrestigeBar } from '../../engine/index';
+import { NEED_OF, P, RESOURCE_GLYPH, RUNG_GLYPH, decayText, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, prestigeBar, reportTalk, rungsPaid, standingAt, type PrestigeBar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, buildingImg, byId, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TicketChips } from '../icons';
@@ -423,9 +423,10 @@ export function Report({ s, cs, send, aiWait }: ScreenProps) {
   const questGold = run ? run.paid ?? run.banked.gold : 0;
   const goldD = r.gold ? r.gold.after - r.gold.before : null;
   const treat = r.treatment ?? 0; // D-0662: treatment fees paid
-  const rest = goldD == null ? 0 : goldD - questGold + r.wages + treat;
+  const infl = r.decay?.gold ?? 0; // D-0790: the week's inflation
+  const rest = goldD == null ? 0 : goldD - questGold + r.wages + treat + infl;
   const goldTip = ['Gold this week', r.gold && `🪙 ${r.gold.before} → ${r.gold.after}`, run && `quest +${num(questGold)}`, `wages −${num(r.wages)}`, treat > 0 && `treatment −${num(treat)}`,
-    Math.abs(rest) >= 0.5 && `loans and the rest ${rest > 0 ? '+' : '−'}${num(Math.abs(rest))}`];
+    infl > 0 && `inflation −${num(infl)}`, Math.abs(rest) >= 0.5 && `loans and the rest ${rest > 0 ? '+' : '−'}${num(Math.abs(rest))}`];
 
   // ◆ Prestige held with its change and the gauge (in use hatched, free bright, the next rung as the tick)
   const pb = prestigeBar(s), held = r.prestige.held, free = held - r.prestige.inUse, presD = was ? held - was.prestigeHeld : undefined;
@@ -445,8 +446,9 @@ export function Report({ s, cs, send, aiWait }: ScreenProps) {
   // used; an old save's report has made − used), the losses first
   const brought = run?.banked.goods ?? {};
   const goods = [...new Set([...Object.keys(r.net ?? {}), ...Object.keys(r.made), ...Object.keys(r.used)])]
-    .map(g => ({ g, made: r.made[g] ?? 0, used: r.used[g] ?? 0, quest: brought[g] ?? 0, net: r.net ? r.net[g] ?? 0 : (r.made[g] ?? 0) - (r.used[g] ?? 0) }))
-    .filter(x => Math.abs(x.net) >= EPS).sort((a, b) => a.net - b.net);
+    .map(g => ({ g, made: r.made[g] ?? 0, used: r.used[g] ?? 0, quest: brought[g] ?? 0, decayed: r.decay?.goods[g] ?? 0, net: r.net ? r.net[g] ?? 0 : (r.made[g] ?? 0) - (r.used[g] ?? 0) }))
+    .filter(x => Math.abs(x.net) >= EPS && (x.made > EPS || x.used > EPS || x.quest > EPS)).sort((a, b) => a.net - b.net); // D-0790: decay alone is the line below
+  const decayed = decayText(r.decay);
 
   // the work, building by building in the report's order
   const byBuilding = new Map<string, WorkLine[]>();
@@ -467,7 +469,7 @@ export function Report({ s, cs, send, aiWait }: ScreenProps) {
       {r.events?.length ? <div className="wr-events">{r.events.map(e => <Chip key={e} size="sm" icon="📣" text={e} tip={['This week\'s event', e]} />)}</div> : null}
       <div className="wr-tiles" data-testid="result-tiles">
         <Tile testid="tile-gold" icon="🪙" tone="gold" n={num(r.gold ? r.gold.after : s.gold)} delta={goldD ?? undefined} tipLines={goldTip}>
-          {r.gold && <span className="wr-tsub mono" data-testid="gold-was">was {num(r.gold.before)}</span>}
+          {r.gold && <span className="wr-tsub mono" data-testid="gold-was">was {num(r.gold.before)}{infl > 0 ? ` · inflation −${num(infl)}` : ''}</span>}
         </Tile>
         <Tile testid="tile-prestige" icon={P_ICON} tone="prestige" n={num(held)} delta={presD} tipLines={presTip}>
           {pb.open && <Gauge size="md" tone="prestige" value={held} max={pmax} target={{ at: pb.next.at, icon: pb.next.prize ? '🎁' : undefined }}
@@ -485,9 +487,10 @@ export function Report({ s, cs, send, aiWait }: ScreenProps) {
       {goods.length > 0 && (
         <div className="wr-goods" data-testid="goods-net" {...tip(['Goods this week', 'each good\'s stock change'])}>{goods.map(x => (
           <span key={x.g} data-good={x.g} data-net={x.net > 0 ? 'up' : 'down'}><Chip size="sm" icon={<GoodIcon good={x.g} />} n={`${x.net > 0 ? '+' : '−'}${num(Math.abs(x.net))}`} tone={x.net > 0 ? 'ok' : 'bad'}
-            tip={[`${x.g} ${x.net > 0 ? '+' : '−'}${num(Math.abs(x.net))}`, x.quest > EPS && `from the quest +${num(x.quest)}`, x.made > EPS && `made +${num(x.made)}`, x.used > EPS && `used −${num(x.used)}`]} /></span>
+            tip={[`${x.g} ${x.net > 0 ? '+' : '−'}${num(Math.abs(x.net))}`, x.quest > EPS && `from the quest +${num(x.quest)}`, x.made > EPS && `made +${num(x.made)}`, x.used > EPS && `used −${num(x.used)}`, x.decayed > EPS && `decayed −${num(x.decayed)}`]} /></span>
         ))}</div>
       )}
+      {decayed && <p className="note small" data-testid="report-decay">🕸 {decayed}</p>}
       <Alerts s={s} />
       <XpStrip s={s} />
       <Talk s={s} />
