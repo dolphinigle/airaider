@@ -13,7 +13,7 @@ import { useMemo, useState, type KeyboardEvent as ReactKeyboardEvent, type Mouse
 import type { Choice, GameState, Merc, Quest } from '../../engine/types';
 import type { HungerLine, PlanRow } from '../../engine/index';
 import { NEED_GLYPH, RESOURCE_GLYPH, buildingKey, effLevel, fightMerc, goodGlyph, levelSummary, matchups, maxHp, power, weekPlan } from '../../engine/index';
-import { byId, findChoice } from '../look';
+import { findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
 import { Chip, PortraitCard, num, tip, useUnitCard } from '../kit';
 import { useTrayDrag } from './drag';
@@ -39,13 +39,13 @@ type EndPreview = {
 };
 
 /** The End-week preview's warnings as icon chips (the old End-week dock's), then End week (its spinner while the AI writes). */
-function EndGroup({ s, end, send, wait }: { s: GameState; end: Choice; send: Send; wait?: boolean }) {
+export function EndGroup({ s, end, send, wait }: { s: GameState; end: Choice; send: Send; wait?: boolean }) {
   const pv = end.preview as EndPreview | undefined;
   const hungry = (need: 'Food' | 'Drink') => (pv?.hunger ?? []).filter(h => h.need === need && !h.leaving);
   const leaving = (pv?.hunger ?? []).filter(h => h.leaving);
   return (
-    <span className="tray-end" onClick={e => e.stopPropagation()}>
-      <span className="tray-warn">
+    <span className="tb-week" data-testid="end-group">
+      <span className="tb-warn">
       {leaving.length > 0 && <span data-testid="leaving"><Chip size="sm" icon="🚪" n={leaving.length} short
         tip={leaving.map(h => `${h.name} WILL LEAVE if ${h.need} is short this week (${h.streak} short weeks in a row)`)} /></span>}
       {(['Food', 'Drink'] as const).map(n => hungry(n).length ? <Chip key={n} size="sm" icon={n === 'Food' ? '🍽' : '🥤'} n={hungry(n).length} tone="warn"
@@ -59,7 +59,7 @@ function EndGroup({ s, end, send, wait }: { s: GameState; end: Choice; send: Sen
       </span>
       {wait // the squad's lines are still being written: End week goes on once they are back (at most 20 s)
         ? <button type="button" className="btn go tray-endbtn" disabled data-testid="end-wait" {...tip(['Writing the squad\'s lines', 'End week goes on by itself'], { named: true })}><span className="tray-spin" aria-hidden="true" /> End week</button>
-        : <ChoiceBtn c={end} send={send} kind="go tray-endbtn" title={end.label}>End week ▸</ChoiceBtn>}
+        : <span data-testid="end"><ChoiceBtn c={end} send={send} kind="go tray-endbtn" title={end.label}>End week ▸</ChoiceBtn></span>}
     </span>
   );
 }
@@ -143,7 +143,7 @@ const FILTERS: { key: Filter; icon: string; label: string; none: string }[] = [
 ];
 
 /** The tray (App.tsx renders it after the stage on every planning screen). */
-export function Tray({ s, cs, send, aiWait }: { s: GameState; cs: Choice[]; send: Send; aiWait?: boolean }) {
+export function Tray({ s, cs }: { s: GameState; cs: Choice[] }) {
   const d = useTrayDrag();
   const [filter, setFilter] = useState<Filter>('all');
   const [sortPick, setSort] = useState<Sort | null>(null);
@@ -175,7 +175,6 @@ export function Tray({ s, cs, send, aiWait }: { s: GameState; cs: Choice[]; send
     return (q ? (fit.get(b.id) ?? 0) - (fit.get(a.id) ?? 0) : 0) || pw.get(b.id)! - pw.get(a.id)!;
   });
   const squad = new Set(s.quest.plan.squad);
-  const end = byId(cs, 'end');
   const heldM = d.hold ? units.find(m => m.id === d.hold!.unit) : undefined;
   const benchOk = !!d.hold && d.plans?.get('bench')?.ok === true;
   const why = d.overWhy ?? d.refused; // a refusal: under the pointer now, or the drop just refused
@@ -190,13 +189,6 @@ export function Tray({ s, cs, send, aiWait }: { s: GameState; cs: Choice[]; send
     <aside className={`trayp${benchOk ? ' can' : ''}${benchOk && d.over === 'bench' ? ' over' : ''}`} data-drop="bench" data-testid="tray" aria-label="Mercs"
       onClick={() => { if (d.hold) d.drop('bench'); }}>
       {note && <div className={`tray-strip${why ? ' bad' : ''}`} role="status" aria-live="polite" data-testid="tray-note">{note}</div>}
-      <div className="trayp-head" data-testid="tray-ctl">
-        {shownFilters.map(f => <button key={f.key} type="button" className={`tray-b${active === f.key ? ' on' : ''}`} aria-pressed={active === f.key} data-testid={`tray-f-${f.key}`}
-          aria-label={`${f.label}: ${units.filter(is[f.key]).length}`} {...tip([f.label, 'show only these'])}
-          onClick={e => { e.stopPropagation(); setFilter(f.key); }}><span className={f.key === 'all' ? '' : 'tray-ic'} aria-hidden="true">{f.icon}</span><b>{units.filter(is[f.key]).length}</b></button>)}
-        <button type="button" className="tray-b tray-sort" data-testid="tray-sort" aria-label={`Sort: ${cur.label}, next ${nextSort.label}`} {...tip(['Sort', `now ${cur.label}; click for ${nextSort.label}`])}
-          onClick={e => { e.stopPropagation(); setSort(nextSort.key); }}><span className="tray-ic" aria-hidden="true">{cur.icon}</span>{cur.label}<span className="tray-cyc" aria-hidden="true">⇄</span></button>
-      </div>
       <div className="trayp-grid" data-testid="tray-cards">
         {list.length ? list.map(m => (
           <Card key={m.id} s={s} m={m} q={q} inSquad={squad.has(m.id)} sortKey={sort}
@@ -204,7 +196,13 @@ export function Tray({ s, cs, send, aiWait }: { s: GameState; cs: Choice[]; send
               lv: findChoice(cs, 'levelUp', c => c.unit === m.id) }} />
         )) : <span className="tray-none">✓ {none}</span>}
       </div>
-      {end && <EndGroup s={s} end={end} send={send} wait={aiWait} />}
+      <div className="trayp-ctl" data-testid="tray-ctl">
+        {shownFilters.map(f => <button key={f.key} type="button" className={`tray-b${active === f.key ? ' on' : ''}`} aria-pressed={active === f.key} data-testid={`tray-f-${f.key}`}
+          aria-label={`${f.label}: ${units.filter(is[f.key]).length}`} {...tip([f.label, 'show only these'])}
+          onClick={e => { e.stopPropagation(); setFilter(f.key); }}><span className={f.key === 'all' ? 'tray-all' : 'tray-ic'} aria-hidden="true">{f.icon}</span><b>{units.filter(is[f.key]).length}</b></button>)}
+        <button type="button" className="tray-b tray-sort" data-testid="tray-sort" aria-label={`Sort: ${cur.label}, next ${nextSort.label}`} {...tip(['Sort', `now ${cur.label}; click for ${nextSort.label}`])}
+          onClick={e => { e.stopPropagation(); setSort(nextSort.key); }}><span className="tray-ic" aria-hidden="true">{cur.icon}</span><span className="tray-sl">{cur.label}</span></button>
+      </div>
     </aside>
   );
 }

@@ -83,8 +83,9 @@
      are not faces (relics, goods, Materials, a building's thumb, the merc's pose cells) */
   --face-xs: 64px; --face-sm: 112px; --face-md: 192px; --face-lg: 256px;
   --pic-xs: 32px; --pic-sm: 56px; --pic-md: 96px; --pic-lg: 128px;
-  /* D-0700: the unit tray's face: the base cells' 64 px, 112 px on a big screen (below) */
-  --tray-face: var(--face-xs);
+  /* D-0700: the hero list's face: ten rows fit between the top bar and the screen's bottom (the designer: "it should hold 20 from top to
+     bottom"): the viewport less the bar (--res-top, the bar + 8), the list's frame (2 x 4 px padding, 2 px border, 4 px below) and 9 gaps of 2 px */
+  --tray-face: calc((100vh - var(--res-top, 64px) - 32px) / 10);
 
   /* elevation, layers, motion */
   --sh1: 0 1px 0 rgba(35,32,27,.10), 0 1px 3px rgba(35,32,27,.14);
@@ -102,6 +103,5 @@
 
   color-scheme: light;
 }
-@media (min-width: 1700px) and (min-height: 1000px) { :root { --tray-face: var(--face-sm); } }
 /* a dark surface (top bar, docks, overlays): its own ink and track */
 .on-dark { --ink: var(--dark-ink); --muted: var(--dark-muted); --sunk: var(--dark-track); color: var(--dark-ink); }
