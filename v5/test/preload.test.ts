@@ -129,6 +129,8 @@ describe('D-0721 part 3: a ticket\'s recruit exists before the reveal', () => {
     const out = repick(r), s1 = go(s, { t: 'aiText', id: r.id, out }), hid = s1.roster.hidden![t.id]!;
     if (r.work.n && !r.work.deal.slice(0, r.work.n).every(k => (out.work as string[]).includes(k))) expect(hid.skills).not.toEqual(m0.skills);
     expect(hid.name).toBe('Nessa Vane');
+    const ab = aiRequests(s1).find(x => x.kind === 'abilities' && x.ref === hid.id);
+    if (hid.battle.length || hid.improvised) expect(ab && [ab.kind === 'abilities' && ab.skill, ab.week]).toEqual([(hid.battle[0] ?? hid.improvised)!.skill, r.week]); // then its fight call, as long-lived
     const s2 = go(s1, { t: 'reveal', ticket: t.id }), met = s2.roster.met.at(-1)!;
     expect(met.id).toBe(hid.id);
     expect(met.skills).toEqual(hid.skills);

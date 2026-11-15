@@ -210,7 +210,7 @@ export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState, wee
   if (!b.deal) return;
   const st = styleOf(m), improvised = !m.battle.length;
   put(s, {
-    id: `abilities:${m.id}:${b.skill}`, kind: 'abilities', ref: m.id, week, // D-0721: a prepared recruit's second call lives as long as its first skill: b.skill, name: m.name, who: abilitiesWho(m),
+    id: `abilities:${m.id}:${b.skill}`, kind: 'abilities', ref: m.id, week, skill: b.skill, name: m.name, who: abilitiesWho(m), // D-0721 `week`: a prepared recruit's second call lives as long as its first
     ...(improvised ? { uses: bestSkill(m) } : {}),
     rule: ruleWords(CLASS_RULE[b.skill]), elements: (b.deal.elements ?? []).map(typeLabel),
     deal: b.deal.moves.map(id => ({ name: MOVES[id]?.name ?? id, text: ruleWords(MOVES[id]?.rule ?? '') })),
