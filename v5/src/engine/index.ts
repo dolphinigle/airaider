@@ -60,7 +60,7 @@ export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './b
 export { checkChance, checkPreview, gateChance, restClear, shownSquad, goldMult, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, worldView } from './quest';
 export { attackType, estimateFight, estimateQuest, fightMerc, fighterView, improvisedText, makeFoes, matchups, nextFight, oddsText, placeBonus, placeRule, power, quickQuest, restOfRun, rulesFor, rulesOf, traitWants } from './fight';
 export type { FighterView, Matchup } from './fight';
-export { goodsView, hungerPreview, idleUnits, mainScreen, medicineNote, mercRing, needNotes, prestigeBreakdown, prestigeFormula, previewWeek, rationView, stockView, topBar, weekPlan } from './week';
+export { goodsView, hungerPreview, idleUnits, mainScreen, medicineNote, mercRing, needNotes, prepPending, prestigeBreakdown, prestigeFormula, previewWeek, rationView, stockView, topBar, weekPlan } from './week';
 export type { GoodLine, GoodsGroupView, HungerLine, RationView, StockGroupView, PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan, WeekPreview } from './week';
 // ui-language.md sections 5, 6 and 9 (week/views.ts): the gauges' and costs' reads (the projection with Morale, the level gate, a building's key number, the Prestige track, a cost's chips, the Pit's XP)
 export { buildingWp, weekTiles, figText, raisesOf, raisesText, autoPaint, lastGood, planTiles, recipesAt, tilePrice, tileTotals, tileYield } from './base';

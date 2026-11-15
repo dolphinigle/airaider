@@ -14,7 +14,16 @@ const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captiv
 
 /** The real run as it will play with no Retreat: each node's facts, where and how it ends, the gold banked and the finds in words. */
 export function foresee(s: GameState): NonNullable<Run['foreseen']> {
-  const c = clone(s);
+  return foreseeCopy(s).foreseen;
+}
+
+/**
+ * foresee, with the copy it played on (the run ended, the week not yet resolved): D-0721 carries that copy on through the week's
+ * resolution and the next week's start (week/prep.ts), so the quest is played once on a copy. History lines are never changed, so
+ * the copy shares them (as step() does).
+ */
+export function foreseeCopy(s: GameState): { foreseen: NonNullable<Run['foreseen']>; copy: GameState } {
+  const c: GameState = { ...clone({ ...s, history: [] }), history: s.history.slice() };
   c.phase = 'run';
   const run = c.quest.run!;
   delete run.foreseen;
@@ -24,7 +33,7 @@ export function foresee(s: GameState): NonNullable<Run['foreseen']> {
     ...run.banked.tickets.map(t => `${t.star >= 2 ? `a ${starWord(t.star)} ` : 'a '}${KIND_WORD[t.kind] ?? t.kind}`.replace(/^a (?=[aeiou])/i, 'an ')),
     ...Object.keys(run.banked.goods),
   ];
-  return { nodes: run.facts ?? [], at: run.at, result: run.result ?? 'win', gold: got <= 0 ? 'none' : got >= purse ? 'full' : 'part', finds };
+  return { foreseen: { nodes: run.facts ?? [], at: run.at, result: run.result ?? 'win', gold: got <= 0 ? 'none' : got >= purse ? 'full' : 'part', finds }, copy: c };
 }
 
 // ------------------------------------------------------------ the facts in words (the departure call's data lines; no numbers)

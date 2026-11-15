@@ -51,6 +51,7 @@ export interface QuestDeal {
   pairs: ([DamageType, DamageType] | null)[]; // Unknown only: Weak/Resist pairs dealt, null = none
   place: string;           // a place word
   atoms: string[];         // two keyword atoms
+  gate?: SkillName[];      // D-0721: the dealt skills the board's squad passes at least P.quest.gateMinChance; a quest-ending check takes one of these
 }
 
 /** D-0358: speaker IDs are mercs, or "actor" for the actual check performer (a `before` line only). */

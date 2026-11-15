@@ -174,6 +174,7 @@ export interface RosterState {
   thralls: Merc[];   // D-0428: the shipped captives, in Captive Quarters cells
   pens: Merc[];      // D-0428: the captives, free stock in the Captives' Yard's pens (captive: true), up to the pen cap
   tickets: Ticket[];       // Unknowns not yet revealed
+  hidden?: Record<string, Merc>; // D-0721 part 3: a unit ticket's recruit, rolled before the reveal (its AI calls asked then), by ticket id; never shown
   met: Merc[];             // revealed Strangers waiting for hire / keep / pass (a captive one, captive: true, also sells)
   relics: Relic[];         // every relic owned, placed or not (Stock screen)
   materials: Material[];   // identified, unforged Materials (forge or sell, D-0427)

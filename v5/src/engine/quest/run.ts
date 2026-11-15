@@ -7,10 +7,10 @@ import { isBattleSkill, type SkillName } from '../data';
 import type { Drop, FightResult, GameEvent, GameState, Merc, NodeFacts, Quest, Run } from '../types';
 import { clamp, clone, findMerc, tally } from '../util';
 import { fightMerc, makeFoes, runFight, startHp } from '../fight';
-import { attrFrom10, effLevel, hasTrait, injure, maxHp, pushFind, rareTicket, ticketShown } from '../roster';
+import { attrFrom10, effLevel, hasTrait, injure, maxHp, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
 import { runAfterRequest, runRequest } from '../text';
 import { ensureDialogue, speakAfter, speakNode } from './dialogue';
-import { foresee } from './foresee';
+import { foreseeCopy } from './foresee';
 
 /** The squad's living mercs, in order (a dead merc has left the roster, D-0305). */
 export const living = (s: GameState, run: Run): Merc[] => run.squad.filter(id => !run.deaths.includes(id)).map(id => findMerc(s, id)).filter((m): m is Merc => !!m);
@@ -39,8 +39,9 @@ export function checker(mercs: Merc[], skill: SkillName): Merc | undefined {
 
 export const dropText = (d: Drop): string => (d.kind === 'goods' ? `${d.qty} ${d.good}` : ticketShown(d.ticket)); // D-0466: its leans as data
 
-/** End week with a full plan: the squad departs (D-0305). Sets s.quest.run; the week module sets the phase. */
-export function startRun(s: GameState, ev: GameEvent[]): void {
+/** End week with a full plan: the squad departs (D-0305). Sets s.quest.run; the week module sets the phase. Returns the foresee copy
+ *  (D-0599), the run played to its end on it, which the week module carries on to prepare next week (D-0721). */
+export function startRun(s: GameState, ev: GameEvent[]): GameState {
   const quest = s.quest.board.find(x => x.id === s.quest.plan.quest)!;
   const squad = s.quest.plan.squad.filter(id => findMerc(s, id));
   s.quest.run = {
@@ -51,8 +52,12 @@ export function startRun(s: GameState, ev: GameEvent[]): void {
   s.quest.run.log.push(text);
   ev.push({ t: 'depart', quest: quest.id, text });
   runRequest(s, s.quest.run); // ui-ai.md: the run call at departure (its before lines; precomputed at plan time)
-  s.quest.run.foreseen = foresee(s); // D-0599: the whole run played on a copy; the real state is untouched
+  // D-0721 part 3: the squad carries the quest's Unknowns: each unit one's recruit is rolled now (hidden), its AI calls asked
+  for (const n of s.quest.run.quest.nodes) if (n.drop?.kind === 'ticket') prepareUnit(s, n.drop.ticket);
+  const f = foreseeCopy(s);
+  s.quest.run.foreseen = f.foreseen; // D-0599: the whole run played on a copy; the real state is untouched
   runAfterRequest(s, s.quest.run);   // D-0599: the lines after each node and the way home, from the foreseen facts
+  return f.copy;
 }
 
 /** Passing a node banks its drop (D-0305). */
@@ -233,6 +238,7 @@ export function bankRun(s: GameState, ev: GameEvent[]): void {
   s.gold += paid;
   for (const [g, n] of Object.entries(run.banked.goods)) s.stock[g] = (s.stock[g] ?? 0) + n;
   s.roster.tickets.push(...run.banked.tickets);
+  for (const t of run.banked.tickets) prepareUnit(s, t); // D-0721: rolled at departure already; nothing new
   tally(s, 'unknown', run.banked.tickets.length);
   if (run.result === 'win') s.quest.completed++;
   ev.push({ t: 'info', text: `Quest rewards banked: ${paid} gold${Object.entries(run.banked.goods).map(([g, n]) => `, ${n} ${g}`).join('')}${run.banked.tickets.length ? `, ${run.banked.tickets.length} Unknowns` : ''}.` });

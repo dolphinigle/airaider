@@ -226,7 +226,10 @@ export function climbStar(r: RngState, floor: number): number {
 // ------------------------------------------------------------ making mercs (mercs.md "Rolling a merc's skills", "Traits")
 
 /** `leans`: the ticket's leans as given (D-0466); rolled first, at the reveal. */
-export interface NewMercOpts { thrall?: boolean; captive?: boolean; leans?: readonly Lean[]; battle?: 0 | 1; level?: number; ticket?: string | null; dropLevel?: number }
+export interface NewMercOpts {
+  thrall?: boolean; captive?: boolean; leans?: readonly Lean[]; battle?: 0 | 1; level?: number; ticket?: string | null; dropLevel?: number;
+  id?: string; rng?: RngState; // D-0721 part 3: a ticket's recruit: its id and dice from the ticket (ticketUnit); else a new id and s.rng
+}
 
 /**
  * D-0464 item 2: a unit's star, its best skill star: a readout for display and flavor only. No rule, price, odds, cap or board
@@ -480,7 +483,7 @@ function rollWants(r: RngState, race: Race): Want[] {
 export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   // D-0428: a captive is made as a thrall-to-be (its `c` id, its cell's slot Type, no equipped slot), so the upgrade keeps it whole
   const held = !!(opts.thrall || opts.captive);
-  const r = s.rng, p = P.roster, id = newId(s, held ? 'c' : 'm');
+  const r = opts.rng ?? s.rng, p = P.roster, id = opts.id ?? newId(s, held ? 'c' : 'm');
   const leans = rollLeans(r, opts.leans ?? []), hit = leans.filter(l => l.hit);                             // D-0466: the leans first
   const trait = (k: string): string | undefined => hit.find(l => l.group === 'Trait' && l.kind === k)?.name;
   const attrs = Object.fromEntries(ATTRS.map(a => [a, rollAttr(r)])) as Record<Attr, number>;
@@ -795,7 +798,7 @@ export function buyWare(s: GameState, wareId: string, ev: GameEvent[]): boolean 
   if (o.why) return false;
   s.gold -= o.price;
   w.sold = true;
-  if (w.ticket) { s.roster.tickets.push(w.ticket); tally(s, 'unknown'); }
+  if (w.ticket) { s.roster.tickets.push(w.ticket); tally(s, 'unknown'); prepareUnit(s, w.ticket); } // D-0721: rolled on the buy
   if (w.good) s.stock[w.good] = (s.stock[w.good] ?? 0) + o.qty;
   tally(s, 'buy');
   ev.push({ t: 'market', text: `Bought ${w.ticket ? ticketShown(w.ticket) : `${o.qty} ${w.good}`} for ${o.price} gold (gold ${s.gold}).` });
@@ -803,6 +806,37 @@ export function buyWare(s: GameState, wareId: string, ev: GameEvent[]): boolean 
 }
 
 // ------------------------------------------------------------ the reveal (D-0304: instant, one picker)
+
+/**
+ * D-0721 part 3: a unit ticket's recruit. Its dice are the ticket's own (a stream seeded by the game's seed and the ticket's id) and
+ * its id the ticket's number, so it is the same recruit whenever it is rolled: when the ticket becomes the player's (prepareUnit) or,
+ * failing that, at the reveal. s.rng never draws for it.
+ */
+export function ticketUnit(s: GameState, t: Ticket): Merc {
+  return newMerc(s, { captive: t.kind === 'captive', leans: t.leans ?? [], ticket: t.text, dropLevel: t.level, id: `${t.kind === 'captive' ? 'c' : 'm'}${idNum(t.id) || t.id}`, rng: seedRng(hash(`${s.seed}:${t.id}:unit`)) });
+}
+
+/**
+ * D-0720, D-0721 part 3: a unit ticket that is now the player's or sure to be (it joins the Unknowns: the Inn, an event, a Prestige
+ * prize, a Market buy; or the squad departs carrying it as a drop): its recruit is rolled now and kept hidden by the ticket's id, and
+ * its AI calls (the recruit, then its abilities) are asked now, so the reveal shows a finished recruit. A Material: nothing (its
+ * call stays at the reveal). Once only per ticket.
+ */
+export function prepareUnit(s: GameState, t: Ticket): void {
+  if (t.kind === 'material' || s.roster.hidden?.[t.id]) return;
+  const m = ticketUnit(s, t);
+  (s.roster.hidden ??= {})[t.id] = m;
+  recruitRequest(s, m, false);
+}
+
+/** D-0721 part 3: the hidden recruits whose ticket is gone (revealed, sold, a drop never reached) leave with the week. */
+export function pruneHidden(s: GameState): void {
+  const h = s.roster.hidden;
+  if (!h) return;
+  const held = new Set(s.roster.tickets.map(t => t.id));
+  for (const id of Object.keys(h)) if (!held.has(id)) delete h[id];
+  if (!Object.keys(h).length) delete s.roster.hidden;
+}
 
 /**
  * Meet or Identify one Unknown: a recruit or a captive ticket's Stranger waits in roster.met; a material is identified into a
@@ -814,10 +848,13 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[], no: number): void {
   ro.tickets = ro.tickets.filter(x => x.id !== t.id);
   let result: string, star: number;
   if (t.kind === 'recruit' || t.kind === 'captive') {
-    const m = newMerc(s, { captive: t.kind === 'captive', leans: t.leans ?? [], ticket: t.text, dropLevel: t.level }); // D-0428: a captive, kept into a pen
+    // D-0721 part 3: the recruit rolled when the ticket became the player's (its AI calls asked then); none: rolled now, the same dice
+    const ready = ro.hidden?.[t.id], m = ready ?? ticketUnit(s, t); // D-0428: a captive, kept into a pen
+    if (ready) delete ro.hidden![t.id];
+    if ([...allUnits(s), ...(ro.pens ?? []), ...ro.met].some(u => u.name === m.name)) m.name = fallbackName(s, m.id); // rolled before a namesake joined
     m.metWeek = s.report?.week === s.week ? s.week + 1 : s.week; // D-0605: met after this week resolved (the Reward, the report): its wait starts next week
     ro.met.push(m);
-    recruitRequest(s, m, false); // ui-ai.md: one reveal call per ticket
+    if (!ready) recruitRequest(s, m, false); // ui-ai.md: one reveal call per ticket (asked at the reveal: its facts frozen from now, D-0721)
     star = unitStar(m);
     result = `${m.name} ${starText(star)}: ${unitSummary(m)} · leans ${leanResultsText(m.leans)}`;
   } else {
