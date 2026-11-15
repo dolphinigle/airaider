@@ -313,11 +313,12 @@ div#tip b { font-size: var(--t-sm); font-weight: 700; }
 .k-pc.tier5 .k-pc-face { box-shadow: 0 0 0 1px var(--tier-d), 0 0 8px 1px color-mix(in srgb, var(--tier) 60%, transparent); }
 .k-pc-img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: calc(var(--r) - 3px); -webkit-user-drag: none; user-select: none; }
 .k-pc-ini { display: grid; place-items: center; width: 100%; height: 100%; font: 700 var(--t-md) var(--display); color: var(--muted); }
-.k-pc.xs .k-pc-ini { font-size: var(--t-xs); }
-.k-pc.lg .k-pc-ini { font-size: var(--t-xl); }
+.k-pc-ini { font-size: var(--t-xl); }
+.k-pc.xs .k-pc-ini { font-size: var(--t-md); }
+.k-pc.lg .k-pc-ini { font-size: var(--t-2xl); }
 .k-pc-lv { position: absolute; left: -6px; bottom: -6px; min-width: 22px; height: 22px; padding: 0 3px; box-sizing: border-box; display: grid; place-items: center;
   border-radius: var(--r-pill); background: var(--dark); color: var(--gold-l); border: 1.5px solid var(--tier); font: 700 var(--t-xs) var(--mono); }
-.k-pc.lg .k-pc-lv { min-width: 28px; height: 28px; font-size: var(--t-sm); }
+.k-pc:is(.md, .lg) .k-pc-lv { min-width: 28px; height: 28px; font-size: var(--t-sm); }
 .k-pc .k-corner { top: -7px; right: -7px; }
 .k-more-b .k-bn { color: var(--ink); }
 .k-pc-bars { display: grid; gap: 2px; width: var(--pcs); }

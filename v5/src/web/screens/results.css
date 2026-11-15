@@ -156,13 +156,13 @@
 .wr-xpc .rw-lvl { padding: 0 var(--s1); font-size: var(--t-xs, 11px); }
 /* D-0565: talking shows a face picked by the moment (ui.tsx Face mood) */
 .rw-say { display: flex; align-items: center; gap: var(--s1); }
-.rw-say .face { flex: none; width: 34px; height: 34px; }
+.rw-say .face { flex: none; width: 68px; height: 68px; }
 
 /* D-0590: the report's one dialogue section: a large face and the line in a bubble (the --bubble tokens, its tail pointing at the
    face); the bubble's head row holds the name at the left and why it was said, small, at the right */
 .wr-talk { display: grid; gap: var(--s3); }
 .wr-say { display: flex; align-items: center; gap: var(--s3); } /* flex: a grid's auto face column took the row's spare width (a wide gap before the bubble) */
-.wr-say .face.big { width: 96px; height: 96px; border-radius: var(--r-lg); }
+.wr-say .face.big { width: 192px; height: 192px; border-radius: var(--r-lg); }
 .wr-sayb { position: relative; flex: 1 1 auto; min-width: 0; max-width: 760px; display: grid; gap: var(--s1); padding: var(--s2) var(--s3); border: 2px solid var(--bubble-line); border-radius: var(--r-bubble); background: var(--bubble-bg); color: var(--bubble-ink); box-shadow: var(--sh-bubble); }
 .wr-sayb::before { content: ''; position: absolute; top: 50%; right: 100%; width: var(--s2); height: var(--s2); background: var(--bubble-bg); border-left: 2px solid var(--bubble-line); border-bottom: 2px solid var(--bubble-line);
   transform: translate(5px, -50%) rotate(45deg); }
@@ -170,7 +170,7 @@
 .wr-sayn { font: 700 var(--t-sm) var(--body); }
 .wr-why { margin-left: auto; text-align: right; font: 600 var(--t-xs)/1.3 var(--body); color: color-mix(in srgb, var(--bubble-ink) 62%, var(--bubble-bg)); }
 .wr-sayb p { margin: 0; font: 600 var(--t-lg)/1.35 var(--body); }
-@media (max-width: 700px) { .wr-say .face.big { width: 64px; height: 64px; } .wr-sayb p { font-size: var(--t-md); } }
+@media (max-width: 700px) { .wr-say .face.big { width: 128px; height: 128px; } .wr-sayb p { font-size: var(--t-md); } }
 /* D-0607: a level-up held by Morale: the loud line of the report */
 .wr-say.warn .wr-sayb { border-color: var(--bad); border-width: 3px; background: var(--bad-soft); box-shadow: 0 0 0 3px color-mix(in srgb, var(--bad) 22%, transparent), var(--sh-bubble); }
 .wr-say.warn .wr-sayb::before { background: var(--bad-soft); border-color: var(--bad); border-width: 3px; }

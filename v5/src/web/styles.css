@@ -62,7 +62,7 @@ button { font: inherit; color: inherit; }
 .face.away { opacity: .45; filter: grayscale(.6); }
 /* D-0594, D-0598: a unit's line to the leader (ui.tsx SpeechBubble): its face and a bubble (the --bubble tokens), the tail at the face */
 .say { display: flex; align-items: center; gap: var(--s3); }
-.say .face.big { width: 64px; height: 64px; border-radius: var(--r-lg); }
+.say .face.big { width: 128px; height: 128px; border-radius: var(--r-lg); }
 .sayb { position: relative; flex: 0 1 auto; min-width: 0; max-width: 560px; margin: 0; padding: var(--s2) var(--s3); border: 2px solid var(--bubble-line); border-radius: var(--r-bubble);
   background: var(--bubble-bg); color: var(--bubble-ink); box-shadow: var(--sh-bubble); font: 600 var(--t-md)/1.35 var(--body); }
 .sayb::before { content: ''; position: absolute; top: 50%; right: 100%; width: var(--s2); height: var(--s2); background: var(--bubble-bg); border-left: 2px solid var(--bubble-line); border-bottom: 2px solid var(--bubble-line);
@@ -264,6 +264,6 @@ img.cell { -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000
 .qspeech { position: absolute; bottom: calc(100% + 9px); left: 50%; transform: translateX(-50%); width: clamp(150px, 17vw, 250px); padding: 10px 13px; border: 2px solid var(--bubble-line); border-radius: var(--r-bubble); background: var(--bubble-bg); color: var(--bubble-ink); font: 600 1rem/1.35 var(--body); text-align: center; z-index: 8; box-shadow: var(--sh-bubble); }
 .qspeech::after { content: ''; position: absolute; top: 100%; left: clamp(12px, var(--tail, 50%), calc(100% - 12px)); width: 10px; height: 10px; background: var(--bubble-bg); border-right: 2px solid var(--bubble-line); border-bottom: 2px solid var(--bubble-line); transform: translate(-50%, -5px) rotate(45deg); }
 @media (max-width: 600px) { .qspeech { width: 150px; padding: 7px 9px; font-size: .85rem; } }
-.qspeech { display: flex; align-items: center; gap: 8px; text-align: left; } .qspeech .face { flex: none; width: 40px; height: 40px; } /* D-0565: the speaker's face for the moment */
+.qspeech { display: flex; align-items: center; gap: 8px; text-align: left; } .qspeech .face { flex: none; width: 80px; height: 80px; } /* D-0565: the speaker's face for the moment */
 
 .actor.down:has(.qspeech) { opacity: 1; filter: none; } /* The speaking survivor remains readable. */

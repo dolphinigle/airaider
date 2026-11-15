@@ -118,5 +118,5 @@ button.matcard:hover { border-color: var(--brass); }
 .box.bench { display: grid; gap: 6px; }
 .box.bench.can { border: 2px dashed var(--ok); }
 .box.bench.can.over { background: var(--ok-soft); }
-.dragghost { position: fixed; left: 0; top: 0; z-index: 40; pointer-events: none; margin: calc(var(--face-size) / -2) 0 0 calc(var(--face-size) / -2); filter: drop-shadow(0 6px 10px rgba(0,0,0,.35)); }
+.dragghost { position: fixed; left: 0; top: 0; z-index: 40; pointer-events: none; margin: calc(var(--face-xs) / -2) 0 0 calc(var(--face-xs) / -2); filter: drop-shadow(0 6px 10px rgba(0,0,0,.35)); }
 .dragghost .face { opacity: .95; }

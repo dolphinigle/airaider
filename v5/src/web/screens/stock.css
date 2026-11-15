@@ -7,8 +7,8 @@
 
 /* ---------------------------------------------------------------- building thumbnails */
 .st-thumb { display: inline-grid; place-items: center; flex: none; overflow: hidden; border-radius: var(--r-sm); background: var(--sunk); box-shadow: inset 0 0 0 1px var(--edge); }
-.st-thumb.sm { width: var(--face-xs); height: var(--face-xs); }
-.st-thumb.md { width: var(--face-sm); height: var(--face-sm); }
+.st-thumb.sm { width: var(--pic-xs); height: var(--pic-xs); }
+.st-thumb.md { width: var(--pic-sm); height: var(--pic-sm); }
 .st-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .st-thini { font: 700 var(--t-sm) var(--display); color: var(--muted); }
 .st-thic { font-size: var(--i-md); line-height: 1; font-family: "Game Emoji", var(--body); }
@@ -38,7 +38,7 @@
 .st-card { position: relative; display: grid; gap: var(--s2); padding: var(--s3); min-width: 0; background: var(--card); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1); }
 .st-card.loose { border: 2px solid var(--gold); animation: k-glow 1.6s ease-in-out infinite; }
 .st-top { display: flex; align-items: center; gap: var(--s3); min-width: 0; }
-.st-pic { position: relative; display: grid; place-items: center; flex: none; width: var(--face-sm); height: var(--face-sm); border-radius: var(--r); background: var(--sunk); border: 1px solid var(--edge); }
+.st-pic { position: relative; display: grid; place-items: center; flex: none; width: var(--pic-sm); height: var(--pic-sm); border-radius: var(--r); background: var(--sunk); border: 1px solid var(--edge); }
 .st-picic { font-size: var(--i-xl); line-height: 1; font-family: "Game Emoji", var(--body); }
 .gi.st-picic { width: 1.1em; height: 1.1em; vertical-align: 0; }
 .st-id { display: grid; gap: var(--s1); min-width: 0; }
@@ -103,7 +103,7 @@
 .mk-item { display: grid; justify-items: center; align-content: start; gap: var(--s2); padding: var(--s2); min-width: 0; background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r); }
 .mk-ibody { display: grid; justify-items: center; gap: var(--s1); }
 .mk-ibody:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-.mk-ipic { position: relative; display: grid; place-items: center; width: var(--face-sm); height: var(--face-sm); border-radius: var(--r); background: var(--sunk); border: 1px solid var(--edge); }
+.mk-ipic { position: relative; display: grid; place-items: center; width: var(--pic-sm); height: var(--pic-sm); border-radius: var(--r); background: var(--sunk); border: 1px solid var(--edge); }
 .mk-ipin { position: absolute; top: -8px; left: -8px; }
 .mk-item .btn { min-width: 64px; }
 .mk-confirm { display: grid; gap: var(--s2); justify-items: start; font: 400 var(--t-sm) var(--body); }

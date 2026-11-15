@@ -26,8 +26,8 @@
 .wp-lane.idle .wp-ln { color: var(--gold); }
 .wp-lfaces { display: flex; flex-wrap: wrap; gap: var(--s2); min-width: 0; }
 .wp-face { position: relative; display: inline-flex; }
-.wp-bic { position: absolute; left: -3px; top: -3px; display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: var(--r-pill);
-  background: var(--panel); border: 1px solid var(--edge); box-shadow: var(--sh1); font-size: var(--t-xs); line-height: 1; font-family: "Game Emoji", var(--body); pointer-events: none; }
+.wp-bic { position: absolute; left: -3px; top: -3px; display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: var(--r-pill);
+  background: var(--panel); border: 1px solid var(--edge); box-shadow: var(--sh1); font-size: var(--t-sm); line-height: 1; font-family: "Game Emoji", var(--body); pointer-events: none; }
 
 /* ------------------------------------------------------------ the week's event: the card, then the pill */
 .evbanner { display: grid; gap: var(--s2); margin: 0 0 var(--s3); }

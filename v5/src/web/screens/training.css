@@ -40,7 +40,7 @@
 .tg-lock { font-size: var(--i-xl); line-height: 1; opacity: .6; }
 
 /* the pickers (Popovers) */
-.tg-faces { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: var(--s2); min-width: 240px; }
+.tg-faces { display: grid; grid-template-columns: repeat(auto-fill, minmax(88px, 1fr)); gap: var(--s2); min-width: 240px; }
 .tg-face { display: grid; justify-items: center; gap: var(--s1); padding: var(--s1); border: 1px solid var(--edge); border-radius: var(--r); background: var(--card); color: var(--ink); cursor: pointer; font: inherit; }
 .tg-face:hover { border-color: var(--gold); }
 .tg-face:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }

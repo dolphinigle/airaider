@@ -17,7 +17,7 @@
 .run .r-node.done + .r-node::before { background: var(--ok); }
 .run .r-node.done + .r-node.failed::before { background: var(--bad); }
 .run .r-squad { position: absolute; bottom: calc(100% + var(--s2)); left: 50%; transform: translateX(-50%); display: grid; place-items: center; }
-.run .r-squad .face { width: 22px; height: 22px; border-radius: var(--r-pill); border: 2px solid var(--focus); box-shadow: var(--sh1); }
+.run .r-squad .face { width: 44px; height: 44px; border-radius: var(--r-pill); border: 2px solid var(--focus); box-shadow: var(--sh1); }
 
 /* ---------------------------------------------------------------- the stage HUD: rest-of-quest Ring and loot counter */
 .run .r-hud { position: absolute; top: var(--s2); right: var(--s2); z-index: 5; display: flex; align-items: center; gap: var(--s2); }
@@ -170,7 +170,7 @@
   font: 600 var(--t-xs) var(--body); color: #d8d2c6; }
 .run .r-rr { display: contents; }
 .run .r-rn { display: inline-flex; align-items: center; gap: var(--s1); color: #fff; font: 600 var(--t-sm) var(--body); white-space: nowrap; }
-.run .r-rn .face { width: 26px; height: 26px; }
+.run .r-rn .face { width: 52px; height: 52px; }
 .run .r-rn small { color: #ff9a8f; font-weight: 700; }
 .run .r-rr.down .face { filter: grayscale(1); opacity: .6; }
 .run .r-rs { display: flex; align-items: center; gap: var(--s1); }
