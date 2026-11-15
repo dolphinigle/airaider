@@ -87,11 +87,11 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
     const past = s.history.slice(-P.ai.richWeeks).flatMap(h => (h.quest?.gold ? [h.quest.gold] : []));
     if (gold > 0 && past.length >= 2 && gold >= P.ai.richQuest * (past.reduce((a, b) => a + b, 0) / past.length)) raw.push({ kind: 'rich', why: 'brought home a rich purse', who: there });
   }
-  // D-0629: the rung by its standing, how high in words, a small step or a NEW standing (a new one is a big occasion)
+  // D-0629: the rung by its standing, how high in words, a small step or a NEW standing; D-0782 (designer): every rung paid is a big occasion
   const paid = evs.filter(e => e.t === 'prestige' && e.milestone).length;
   if (paid) {
     const now = standingAt(rungsPaid(s)), was = standingAt(rungsPaid(s) - paid), up = now.index > was.index;
-    raw.push({ kind: 'rung', why: up ? `saw the company rise to a new standing, ${now.name}, ${now.height}` : `saw the company climb a step, still ${now.name}, ${now.height}`, who: all, ...(up ? { big: true as const } : {}) });
+    raw.push({ kind: 'rung', why: up ? `saw the company rise to a new standing, ${now.name}, ${now.height}` : `saw the company climb a step, still ${now.name}, ${now.height}`, who: all, big: true });
   }
   // D-0630: finds met at the Inn or bought at the Market this week (a quest's are above)
   const shop = s.roster.tickets.filter(t => t.week === r.week && (t.from === 'inn' || t.from === 'market')).sort((a, b) => b.star - a.star)[0];
@@ -141,7 +141,7 @@ function pickNotes(s: GameState, week: number, raw: Raw[]): { notes: ReportNote[
   // the week's other news; barring them left a big occasion with too few voices in a company with many held mercs
   const [min, max] = P.ai.reportSpeakers as [number, number];
   let others = 0;
-  // D-0629: a big occasion (a death, a new standing), the most notable first: up to P.ai.bigSpeakers speak of it, talking together;
+  // D-0629, D-0782: a big occasion (a death, a Prestige rung), the most notable first: up to P.ai.bigSpeakers speak of it, talking together;
   // the other notes share the room left (P.ai.reportMax bubbles in all, the held mercs included)
   const big = sorted.find(n => n.big);
   if (big) {

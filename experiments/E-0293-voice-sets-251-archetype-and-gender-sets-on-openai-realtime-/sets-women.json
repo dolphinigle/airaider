@@ -91,7 +91,7 @@
   ],
   "quest": [
    "Oh. Me? Okay.",
-   "I'll go. Gently."
+   "Sure. I'll come."
   ],
   "thanks": [
    "Oh... thank you.",
@@ -109,7 +109,7 @@
    "slow and calm, a gentle breath before 'Okay'",
    "a slow, warm, reassuring offer",
    "slow and surprised, then a calm, willing 'Okay'",
-   "slow and warm, a shy promise on 'Gently'",
+   "slow and warm, a shy, willing nod in the voice",
    "touched; the 'Oh...' drawn out, then a shy thank you",
    "slow and amazed, a shy, warm rise",
    "a low, calm, rumbling hum",
@@ -134,7 +134,7 @@
   ],
   "quest": [
    "Oh, me? Alright.",
-   "Someone must, love."
+   "Alright, I'm coming."
   ],
   "thanks": [
    "Oh, you!",
@@ -152,7 +152,7 @@
    "a weary sigh, then fond and brisk",
    "scolding and firm, like a mother at dinner",
    "surprised, then a fond, brisk 'Alright'",
-   "a weary motherly sigh, then fond on 'love'",
+   "a weary motherly sigh, then fond and brisk",
    "flattered and fluttering, a laughing scold",
    "warm and fond, a motherly smile",
    "a brisk 'what is it' hum",
@@ -262,7 +262,7 @@
   ],
   "thanks": [
    "Oh. Thanks.",
-   "Thanks! Back!"
+   "Thanks! Now, work."
   ],
   "sounds": {
    "base": "Hm?",
@@ -278,7 +278,7 @@
    "brisk and clipped, like giving orders",
    "rapid and relieved, already running off",
    "distracted, a quick, hurried thanks",
-   "quick thanks, then turning away fast",
+   "quick thanks, then turning away fast to work",
    "a quick, busy 'yes?' hum",
    "a short, satisfied laugh",
    "a frustrated groan at wasted time",
@@ -336,7 +336,7 @@
   "direction": "a starry-eyed idealist adult woman: hopeful and sincere, smiling through every word, sure everyone is good deep down, even the bandits",
   "job": [
    "Happy to!",
-   "For the people!"
+   "Who's it helping?"
   ],
   "quest": [
    "Let's help them!",
@@ -356,7 +356,7 @@
   },
   "cues": [
    "sunny and sincere, beaming",
-   "inspired, a ringing, hopeful call",
+   "eager and hopeful, rising on 'helping'",
    "hopeful and warm, rising on 'help'",
    "surprised, then glowing, a hopeful 'Gladly!'",
    "glowing, a happy rise on 'kind'",
@@ -453,14 +453,14 @@
  {
   "id": "knight-in-shining-armor--woman",
   "voice": "coral",
-  "direction": "a knight in shining armor adult woman: noble, brave and earnest, speaking clearly and proudly like a hero in a storybook, warm to the weak, fearless to danger",
+  "direction": "a knight in shining armor adult woman: noble, brave and earnest, speaking clearly and steadily with sincere warmth, warm to the weak, fearless to danger",
   "job": [
    "Gladly.",
-   "On my honor."
+   "Right away."
   ],
   "quest": [
    "Honored. I'll go.",
-   "For the people!"
+   "Who needs help?"
   ],
   "thanks": [
    "I'm honored.",
@@ -476,9 +476,9 @@
   },
   "cues": [
    "noble and warm, a steady resolve",
-   "proud and clear, ringing on 'honor'",
+   "earnest and steady, a warm, ready nod",
    "proud and noble, a ringing promise on 'go'",
-   "a ringing, heroic rallying call",
+   "earnest and concerned, leaning in on 'help'",
    "humbled and dignified, warm",
    "sincere, slow and dignified",
    "a calm, alert hum",
@@ -782,7 +782,7 @@
   ],
   "quest": [
    "Let's GO!",
-   "Adventure!"
+   "Really?! Yay!"
   ],
   "thanks": [
    "Yay! Thank you!",
@@ -800,7 +800,7 @@
    "EXCITED, shout each 'Yes!' louder, bouncing",
    "almost yelling, waving her hand, breathless",
    "SHOUT 'Let's GO!' at full energy, bouncing",
-   "a loud, joyful yell, racing off laughing",
+   "SHOUT 'Really?!', then a squealing 'Yay!', bouncing",
    "a squealing 'Yay!', then gushing thanks",
    "YELL 'LOVE', bouncing with joy",
    "a bouncy, eager hum",
@@ -1313,12 +1313,12 @@
    "A real foe?"
   ],
   "quest": [
-   "For glory!",
+   "Rightly so.",
    "An honor."
   ],
   "thanks": [
    "I am honored.",
-   "With pride."
+   "I'll wear it."
   ],
   "sounds": {
    "base": "Hm.",
@@ -1331,10 +1331,10 @@
   "cues": [
    "proud and formal, firm and slow",
    "hungry, a rising challenge",
-   "a proud, ringing battle cry",
+   "proud and pleased, chin up, slow and firm",
    "proud and solemn, a slow, deep nod",
    "dignified and solemn, a slow, proud bow of thanks",
-   "proud, slow, chin raised",
+   "proud and pleased, slow, a firm nod",
    "a proud, low acknowledgment",
    "a short, fierce laugh",
    "a deep, fierce growl",
@@ -1516,7 +1516,7 @@
   "direction": "a mysterious adult woman of secrets, speaking very slowly, drawing out every word: calm and amused, a knowing smile, as if she already knows how the story ends",
   "job": [
    "Hm. Why me?",
-   "As foretold."
+   "If you like."
   ],
   "quest": [
    "Shall we?",
@@ -1536,7 +1536,7 @@
   },
   "cues": [
    "amused and slow, letting it hang",
-   "knowing, a faint smile, slow",
+   "amused and slow, a faint smile, unhurried",
    "intriguing and slow, letting the question hang",
    "teasing, a long pause before 'sure'",
    "intrigued, slowly savoring 'curious'",
@@ -1680,7 +1680,7 @@
   "direction": "a smug, bratty tease adult woman: sassy and mocking, a smirk you can hear, teasing laughs, loving to make you flustered",
   "job": [
    "Aww, need me?",
-   "Watch and learn."
+   "So helpless~"
   ],
   "quest": [
    "Aww, picked me~?",
@@ -1700,7 +1700,7 @@
   },
   "cues": [
    "teasing, a mocking, stretched 'Aww'",
-   "smug and cocky, showing off",
+   "smug and mocking, a stretched, sing-song 'helpless'",
    "teasing, a smug, stretched 'Aww'",
    "smug and sing-song, a smirk you can hear",
    "a smug, teasing sing-song",
@@ -1971,12 +1971,12 @@
    "I'll be thorough."
   ],
   "quest": [
-   "Who cries first?",
+   "Oh, how fun.",
    "I'll watch."
   ],
   "thanks": [
    "How lovely.",
-   "You'll see."
+   "I'll enjoy it."
   ],
   "sounds": {
    "base": "Hm?",
@@ -1989,10 +1989,10 @@
   "cues": [
    "pleasant and calm, a smile on 'fun'",
    "slow and savoring 'thorough'",
-   "a delighted, cruel lilt",
+   "slow and pleased, a delighted chuckle on 'fun'",
    "slow, eager anticipation, savoring 'watch'",
    "a chilling, pleased tone",
-   "a pleasant promise, slow and dark",
+   "slow and pleasant, savoring 'enjoy' a bit too much",
    "a pleasant, interested hum",
    "a slow, delighted, sinister chuckle",
    "a disappointed, cold tongue click",
@@ -2017,7 +2017,7 @@
    "Nobody else."
   ],
   "thanks": [
-   "Forever mine~",
+   "I'll treasure it~",
    "Only from you?"
   ],
   "sounds": {
@@ -2033,7 +2033,7 @@
    "sunny, then a cold drop at the end",
    "adoring and clingy, sing-song",
    "dead cold and flat, then a sweet smile",
-   "breathless, obsessive delight, a cold edge on 'mine'",
+   "breathless, adoring delight, a cold edge on 'treasure'",
    "sweet, then a possessive edge",
    "a sweet, clingy hum",
    "a lovestruck, dreamy, sugary giggle",
@@ -2050,7 +2050,7 @@
   "direction": "an unhinged psycho adult woman: giggly and far too cheerful, laughing at the wrong moments, gleeful and thrilled by violence",
   "job": [
    "Ooh! Break stuff?",
-   "Smashing time!"
+   "Hehe, really?!"
   ],
   "quest": [
    "Yay, blood!",
@@ -2070,7 +2070,7 @@
   },
   "cues": [
    "a gleeful squeal, far too eager",
-   "giggling, unhinged, sing-song, bouncing on 'Smashing'",
+   "giggling, unhinged, sing-song, far too excited",
    "a delighted shriek, gleeful",
    "giddy, almost laughing, far too excited",
    "eager and hopeful, a dark lift",
@@ -2218,11 +2218,11 @@
   ],
   "quest": [
    "Someone owes me.",
-   "I keep score."
+   "Good. I'll go."
   ],
   "thanks": [
    "I'll repay this.",
-   "Every debt."
+   "...Thanks."
   ],
   "sounds": {
    "base": "Hm.",
@@ -2236,9 +2236,9 @@
    "cold, a hard, slow edge",
    "flat and hard, like a threat",
    "grim satisfaction, low and slow",
-   "cold and steady, a hard stress on 'score'",
+   "cold and steady, a hard, flat 'Good'",
    "solemn, a grateful vow",
-   "grim, hard emphasis on 'Every'",
+   "a long pause, then a low, grudging 'Thanks'",
    "a cold, hard, low hum",
    "a grim, short, humorless laugh",
    "a low, simmering, furious growl",
@@ -2260,7 +2260,7 @@
   ],
   "quest": [
    "Fine. I'll plan.",
-   "Who else? List!"
+   "Who's packing what?"
   ],
   "thanks": [
    "Where's it go?",
@@ -2278,7 +2278,7 @@
    "bossy, a sigh, then firm",
    "fussy, already listing things",
    "bossy, a sigh, already planning",
-   "fussy and brisk, demanding a list",
+   "fussy and brisk, already checking a list",
    "pleased, then fretting, already looking for the spot",
    "grateful, then a fussy, thinking hum",
    "a fussy, impatient 'what now?' hum",
@@ -2339,7 +2339,7 @@
    "Who else goes?"
   ],
   "quest": [
-   "As planned.",
+   "Happy to.",
    "Excellent."
   ],
   "thanks": [
@@ -2357,7 +2357,7 @@
   "cues": [
    "genial, a thoughtful pause",
    "friendly, then probing, a casual question with an edge",
-   "calm and knowing, a slow smile",
+   "genial and warm, a slow knowing smile",
    "genial and pleased, a slow knowing smile",
    "pleasant and calculating, a slow, thoughtful 'useful'",
    "smooth, a hint of leverage",
@@ -2464,7 +2464,7 @@
   ],
   "thanks": [
    "Ooh, pretty.",
-   "Not even stolen!"
+   "Nice. Real gold?"
   ],
   "sounds": {
    "base": "Hm?",
@@ -2480,7 +2480,7 @@
    "playful and hopeful, eyes lighting up on 'shiny'",
    "sly and casual, a wink on 'quick'",
    "appraising, a low admiring whistle in the voice",
-   "a laughing, cheeky thanks",
+   "a cheeky grin, then sly and hopeful on 'gold'",
    "a charming, curious hum",
    "a roguish, low chuckle",
    "an annoyed tongue click",
@@ -3041,7 +3041,7 @@
    "Holy work!"
   ],
   "quest": [
-   "Gods walk ahead!",
+   "Praise the gods!",
    "We are blessed!"
   ],
   "thanks": [
@@ -3059,7 +3059,7 @@
   "cues": [
    "fervent, voice rising like a sermon",
    "zealous and burning, eyes to the sky",
-   "a ringing, fervent proclamation",
+   "fervent, voice rising like a sermon on 'Praise'",
    "fervent, rising to a shout",
    "an ecstatic, devout cry",
    "fervent and loud, arms raised",
@@ -3077,15 +3077,15 @@
   "voice": "marin",
   "direction": "a fanatic knight templar adult woman: stern and absolutely certain, speaking slowly and coldly, each word a judgment, merciless to the wicked",
   "job": [
-   "It is righteous.",
-   "Justice demands it."
+   "It is right.",
+   "Good. Necessary."
   ],
   "quest": [
-   "Purge the wicked.",
-   "No mercy."
+   "Wicked ones? Good.",
+   "Of course."
   ],
   "thanks": [
-   "Righteous.",
+   "Thank you. Good.",
    "Worthy."
   ],
   "sounds": {
@@ -3098,10 +3098,10 @@
   },
   "cues": [
    "stern and certain, cold",
-   "grim and absolute, slow",
-   "a cold, hard judgment",
-   "cold and merciless, slow",
-   "stern approval, a rare nod",
+   "grim and absolute, slow, a pause between words",
+   "cold, a hard stress on 'Wicked', then grim approval",
+   "cold and certain, slow, no doubt at all",
+   "stern, a rare nod, the 'Good' cold and final",
    "stern, solemn approval, one slow grave word",
    "a stern, judging hum",
    "a grim, satisfied chuckle",
@@ -3122,7 +3122,7 @@
   ],
   "quest": [
    "To battle!",
-   "Charge!"
+   "Finally! Yes!"
   ],
   "thanks": [
    "A holy gift!",
@@ -3140,7 +3140,7 @@
    "devout and resolute, ringing",
    "rousing and earnest, a ringing, eager 'Gladly!'",
    "SHOUT 'To battle!', a war cry",
-   "a rousing, holy battle shout",
+   "rousing and eager, SHOUT 'Yes!' with holy joy",
    "joyful, devout thanks, lifting it high",
    "proud and fervent, ringing",
    "a fervent, ready grunt",
@@ -3241,7 +3241,7 @@
    "I swore."
   ],
   "quest": [
-   "My oath.",
+   "Agreed. I'll go.",
    "As sworn."
   ],
   "thanks": [
@@ -3259,7 +3259,7 @@
   "cues": [
    "stiff and formal, firm",
    "firm and resolute, slow",
-   "solemn and resolute, a vow",
+   "stiff and formal, a firm, solemn nod",
    "stiff and formal, a solemn nod",
    "grave and sincere, a deep bow",
    "formal, a solemn vow",
@@ -3522,7 +3522,7 @@
   "direction": "a chuunibyou adult woman: grandly dramatic, speaking her big dark lines slowly and theatrically like an anime villain, then snapping back to plain and ordinary",
   "job": [
    "Dark Blade accepts!",
-   "Fate calls."
+   "...Okay, sure."
   ],
   "quest": [
    "Darkness awaits!",
@@ -3542,7 +3542,7 @@
   },
   "cues": [
    "DEEP and grand, like an anime villain",
-   "slow and dramatic, a heavy pause",
+   "snapping back to plain and ordinary, a casual shrug",
    "ominous and deep, theatrical",
    "SHOUT 'awakens!' with a grand dark flourish",
    "a dramatic, thrilled gasp",
@@ -3608,7 +3608,7 @@
   ],
   "quest": [
    "Fight! Go!",
-   "Raah! Run!"
+   "Raah! Yes!"
   ],
   "thanks": [
    "Ha! Shiny!",
@@ -3626,7 +3626,7 @@
    "loud, barking bursts, impatient",
    "a grunt, then hungry and loud",
    "a wild laugh, then ROARING",
-   "a wild roar, bursting free",
+   "a wild roar, then a loud, eager bark",
    "a loud bark of a laugh",
    "a deep, proud bark",
    "a deep, wild grunt, sniffing",
@@ -3692,7 +3692,7 @@
   ],
   "quest": [
    "GO! Now!",
-   "Charge!"
+   "Now?! Yes!"
   ],
   "thanks": [
    "Cool! Mine!",
@@ -3710,7 +3710,7 @@
    "rapid-fire, cutting in, no breath",
    "fast shouts, already running off",
    "impatient, then EXPLODE on 'GO!'",
-   "yelling, already charging away",
+   "yelling, impatient, already running off",
    "fast and grabby, snatching it with a whoop",
    "rapid, already running off mid-word",
    "an impatient, sharp 'hm?!'",
@@ -3769,7 +3769,7 @@
   "voice": "coral",
   "direction": "a gambler adult woman with a strong Cockney accent: grinning and restless, sly and lively, a laugh in every line, betting on everything",
   "job": [
-   "Double or nothing?",
+   "Sure, why not?",
    "Bet on it."
   ],
   "quest": [
@@ -3789,7 +3789,7 @@
    "attack": "Hup!"
   },
   "cues": [
-   "quick, grinning, tempting you",
+   "quick and grinning, a restless shrug",
    "a cocky, playful wager",
    "restless excitement, a grin",
    "quick, calculating, then eager",
@@ -3898,7 +3898,7 @@
   ],
   "quest": [
    "Wine, then!",
-   "Ha ha! Trip!"
+   "Ha! I'm in!"
   ],
   "thanks": [
    "You spoil me!",
@@ -3916,7 +3916,7 @@
    "a loud, hearty promise of a party",
    "a big laugh, then easy",
    "loud and frank, a big laugh on 'Wine'",
-   "a big, earthy, roaring laugh",
+   "a big, earthy, roaring laugh, then eager",
    "a loud, delighted laugh",
    "a rich, savoring 'Mm', warm and frank",
    "a rich, earthy hum",
@@ -4061,11 +4061,11 @@
   "direction": "a kekkondere adult woman: hopelessly lovestruck, already planning the wedding, sighing dreamily, rushing ahead of herself, squealing with joy",
   "job": [
    "Anything, darling!",
-   "Together forever!"
+   "For you? Yes!"
   ],
   "quest": [
    "Like a honeymoon!",
-   "Always with you!"
+   "With you? Yes!"
   ],
   "thanks": [
    "A ring?!",
@@ -4081,9 +4081,9 @@
   },
   "cues": [
    "swooning, a lovesick sigh",
-   "dreamy and lovesick, stretching 'forever' with a sigh",
+   "dreamy and lovesick, a happy sigh on 'Yes!'",
    "a thrilled squeal on 'honeymoon'",
-   "a lovestruck, breathless vow",
+   "breathless and lovestruck, squealing 'Yes!'",
    "breathless, rising hope, almost squealing",
    "dreamy, a sigh of longing",
    "a dreamy, lovesick hum",
@@ -4184,7 +4184,7 @@
    "Pointless. Fine."
   ],
   "quest": [
-   "Heroes. Right.",
+   "Sure. Why not.",
    "Back by dinner?"
   ],
   "thanks": [
@@ -4202,8 +4202,8 @@
   "cues": [
    "a dry scoff, suspicious",
    "flat, resigned pessimism, a shrug before 'Fine'",
-   "a sarcastic scoff, dragging out 'Right'",
-   "dry, a doubting pause before 'Maybe'",
+   "flat and dry, a skeptical shrug, no enthusiasm",
+   "dry, a doubting pause before 'dinner'",
    "a dry, skeptical scoff",
    "flat and suspicious, narrowing on 'for'",
    "a dry, unimpressed hum",
@@ -4639,11 +4639,11 @@
   "direction": "a zen master adult woman, speaking very slowly, drawing out every word: serene and peaceful, long calm breaths between words, patient and wise, nothing disturbs her",
   "job": [
    "Calmly, then.",
-   "All work's good."
+   "Mm. Gladly."
   ],
   "quest": [
    "Mm. I go.",
-   "The road waits."
+   "Yes. Alright."
   ],
   "thanks": [
    "A fine gift.",
@@ -4659,9 +4659,9 @@
   },
   "cues": [
    "serene, a long calm breath first",
-   "slow and peaceful, a calm hum",
+   "slow and peaceful, a calm hum first",
    "a long calm breath, then serene",
-   "slow and serene, unhurried",
+   "slow and serene, a long calm breath between",
    "calm, warm gratitude, a slow breath after",
    "a serene, slow thanks",
    "a serene, calm hum",
@@ -5127,7 +5127,7 @@
   "direction": "an adrenaline-junkie thrill-seeker adult woman with a strong Australian accent: restless, bold and excited, laughing with adrenaline, always itching for the next danger",
   "job": [
    "Anything risky?",
-   "Make it wild!"
+   "Sure! Fun one?"
   ],
   "quest": [
    "Danger? YES!",
@@ -5147,7 +5147,7 @@
   },
   "cues": [
    "bored, then hopeful, perking up on 'risky'",
-   "restless and eager, stressing 'wild'",
+   "restless and eager, perking up on 'Fun'",
    "thrilled, SHOUT 'YES' with a big whoop",
    "a loud, joyful whoop",
    "excited and eager, already climbing in her head",

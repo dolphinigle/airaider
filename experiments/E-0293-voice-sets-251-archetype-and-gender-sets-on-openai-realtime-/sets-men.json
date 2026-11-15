@@ -50,7 +50,7 @@
   ],
   "quest": [
    "Is it far?",
-   "Yay, a trip!"
+   "Oh, a trip!"
   ],
   "thanks": [
    "Wow! For me?",
@@ -68,7 +68,7 @@
    "cheerful and eager, rising high on 'Me?'",
    "amazed 'Really?', then a happy 'Okay!'",
    "a curious, trusting question, wide-eyed",
-   "cheering 'Yay', bouncing with delight",
+   "delighted and wide-eyed, rising high on 'trip'",
    "breathless WONDER on 'Wow!', climbing on 'For me?'",
    "beaming, loud and sincere, overflowing",
    "a curious little rising hum, head tilted",
@@ -417,11 +417,11 @@
   "style": [],
   "job": [
    "Gladly!",
-   "It matters."
+   "Of course!"
   ],
   "quest": [
    "We can help!",
-   "Onward!"
+   "Count me in!"
   ],
   "thanks": [
    "That's so kind!",
@@ -437,9 +437,9 @@
   },
   "cues": [
    "cheerful and sincere, glowing",
-   "earnest, a warm emphasis on 'matters'",
+   "earnest and glad, a warm lift on 'course'",
    "hopeful and uplifting, rising",
-   "full of conviction, cheerful and ringing",
+   "hopeful and cheerful, sincere and ringing",
    "moved and grateful, warm and open",
    "triumphant and happy, like he proved a point",
    "a hopeful, curious little hum",
@@ -461,7 +461,7 @@
   ],
   "quest": [
    "I serve.",
-   "My life, yours."
+   "Gladly, my lord."
   ],
   "thanks": [
    "I'm unworthy.",
@@ -479,7 +479,7 @@
    "solemn and deep, a reverent bow",
    "grave and slow, spoken like a vow",
    "steady and devoted, unshakable",
-   "a fierce, low oath",
+   "steady and devoted, a low bow in the voice",
    "humbled, voice lowering with emotion",
    "deeply moved, a pause after 'lord'",
    "a low, attentive hum, awaiting orders",
@@ -543,7 +543,7 @@
   ],
   "quest": [
    "I'll protect you.",
-   "With honor!"
+   "Gladly. I'm ready."
   ],
   "thanks": [
    "You honor me.",
@@ -561,7 +561,7 @@
    "noble and warm, ringing on 'honor'",
    "steady and reassuring, a hero's promise",
    "protective and brave, firm",
-   "noble and ready, ringing out proudly",
+   "earnest and ready, firm and warm",
    "humbled and gracious, a slight bow",
    "sincere and warm, slow on 'truly'",
    "a calm, attentive hum",
@@ -1317,7 +1317,7 @@
    "I accept."
   ],
   "quest": [
-   "To battle!",
+   "A worthy fight?",
    "The front's mine."
   ],
   "thanks": [
@@ -1335,7 +1335,7 @@
   "cues": [
    "proud and formal, weight on 'worthy'",
    "firm and dignified, a curt nod",
-   "fierce and hungry, ringing out",
+   "proud and eager, a hungry lift on 'worthy'",
    "proud and stubborn, hard on 'front'",
    "solemn and proud, a warrior's bow",
    "dignified, a deep respectful thanks",
@@ -1606,7 +1606,7 @@
   "style": [],
   "job": [
    "Ugh. Fine.",
-   "Don't screw up."
+   "Why me? Ugh."
   ],
   "quest": [
    "Ugh. Me?",
@@ -1626,7 +1626,7 @@
   },
   "cues": [
    "a contemptuous groan, sneering",
-   "dismissive and rude, mocking",
+   "rude and put-upon, a sneering groan on 'Ugh'",
    "a contemptuous groan, sneering at the choice",
    "rude and dismissive, a sneer on 'losers'",
    "scornful 'Cheap', then a grudging mutter",
@@ -1688,7 +1688,7 @@
   "direction": "a smug tease adult man, the cheeky brat: sly and smirking, a teasing sing-song lilt, a cheeky laugh at the end of lines, loving to get a rise out of you",
   "style": [],
   "job": [
-   "Watch and learn.",
+   "Oh, me? Sure.",
    "Easy~"
   ],
   "quest": [
@@ -1708,7 +1708,7 @@
    "attack": "Hyah!"
   },
   "cues": [
-   "smug and cocky, smirking",
+   "smug and cocky, smirking on 'me?'",
    "teasing and sing-song, stretching 'Easy'",
    "smug and teasing, sing-song",
    "teasing and smug, a cheeky laugh after",
@@ -1858,7 +1858,7 @@
    "Rules? Nah."
   ],
   "quest": [
-   "Let's raise hell.",
+   "Heh. I'm in.",
    "Finally, fun."
   ],
   "thanks": [
@@ -1902,7 +1902,7 @@
   ],
   "quest": [
    "Ha! Finally!",
-   "Fresh meat? Ha!"
+   "Ha! Weaklings there?"
   ],
   "thanks": [
    "Ha! About time.",
@@ -1920,7 +1920,7 @@
    "rough and dismissive, a grudging shrug",
    "a mocking laugh, sneering",
    "a mocking laugh, eager for trouble",
-   "a cruel, eager laugh on 'Ha!'",
+   "a cruel laugh on 'Ha!', then sneering and eager",
    "a pushy laugh, demanding more",
    "suspicious, then an awkward grudging thanks",
    "a rough, threatening 'Huh?'",
@@ -1984,7 +1984,7 @@
   ],
   "quest": [
    "Fun, fun.",
-   "Someone'll cry."
+   "Oh? Lovely."
   ],
   "thanks": [
    "How sweet.",
@@ -2002,7 +2002,7 @@
    "pleasant, then a hopeful, eager lift on 'hurt?'",
    "smooth and amused, relishing it",
    "calm, a cruel little smile, sing-song",
-   "pleasant and slow, delighted",
+   "pleasant and slow, a cold little smile",
    "sweet tone with a cold edge",
    "smooth, a menacing weight on 'use'",
    "a pleasant, curious hum",
@@ -2023,12 +2023,12 @@
    "You'll stay, right?"
   ],
   "quest": [
-   "By your side.",
+   "Me? With you?",
    "Just us?"
   ],
   "thanks": [
    "Only for me?",
-   "Forever. Forever."
+   "I'll treasure it."
   ],
   "sounds": {
    "base": "Hm?",
@@ -2041,10 +2041,10 @@
   "cues": [
    "sweet, then cold and flat on 'Only'",
    "cheerful and clingy, needy on 'right?'",
-   "adoring, a bit too intense",
+   "adoring and breathless, a bit too intense on 'you'",
    "sweet, then the question goes cold",
    "breathless and adoring, hard on 'Only'",
-   "sweet, then slow and intense on the second 'Forever'",
+   "sweet, then slow and intense on 'treasure'",
    "a sweet, attentive hum",
    "a sweet, slightly too happy giggle",
    "a cold, flat, menacing hum",
@@ -2231,12 +2231,12 @@
    "I'll remember."
   ],
   "quest": [
-   "Payback time.",
+   "Them again? Good.",
    "I owe them."
   ],
   "thanks": [
    "I'll repay this.",
-   "...Remembered."
+   "...I won't forget."
   ],
   "sounds": {
    "base": "Hm.",
@@ -2249,10 +2249,10 @@
   "cues": [
    "cold and flat, a threat in it",
    "low and hard, slow and menacing",
-   "a cold satisfaction, raspy and low",
+   "a cold satisfaction, raspy and low on 'Good'",
    "simmering, bitter on 'owe'",
    "slow and grave, like a promise",
-   "a pause, then low, keeping score",
+   "a pause, then low and hard, keeping score",
    "a cold, flat hum",
    "a grim, short laugh",
    "a long, simmering growl",
@@ -2434,7 +2434,7 @@
   ],
   "quest": [
    "Good choice.",
-   "Relax. Figured out."
+   "Who else?"
   ],
   "thanks": [
    "Naturally.",
@@ -2452,7 +2452,7 @@
    "a smug chuckle, drawling it out",
    "self-satisfied, showing off, slow",
    "smug, a chuckle, very pleased with himself",
-   "smug and lazy, drawn out",
+   "smug and lazy, drawn out, a small chuckle",
    "smug, like he predicted it",
    "pleased, a smug drawl on 'finally'",
    "a smug, knowing hum",
@@ -3095,15 +3095,15 @@
   "style": [],
   "job": [
    "It is right.",
-   "Justly done."
+   "Of course."
   ],
   "quest": [
-   "The wicked answer.",
-   "Righteousness. Onward."
+   "Rightly so.",
+   "Good. I'm ready."
   ],
   "thanks": [
    "You chose well.",
-   "Righteous."
+   "Good. Thank you."
   ],
   "sounds": {
    "base": "Hm.",
@@ -3115,11 +3115,11 @@
   },
   "cues": [
    "stern and certain, hard on 'right'",
-   "cold, righteous approval, slow and heavy",
-   "a cold judgment, slow and menacing",
-   "a stern, iron command",
+   "cold, certain approval, slow and heavy",
+   "stern and certain, slow and heavy",
+   "stern and firm, a hard nod on 'Good'",
    "stern and approving, a nod",
-   "grave approval, slow, a verdict",
+   "grave approval, slow, a curt nod",
    "a cold, judging hum",
    "a grim, satisfied hum",
    "a stern, righteous huff",
@@ -3255,10 +3255,10 @@
   "style": [],
   "job": [
    "My word.",
-   "To the end."
+   "Yes. I will."
   ],
   "quest": [
-   "Our word holds.",
+   "As promised.",
    "I swore."
   ],
   "thanks": [
@@ -3275,8 +3275,8 @@
   },
   "cues": [
    "solemn, spoken like a vow",
-   "grave and firm, decided",
-   "a stern, firm reminder",
+   "grave and firm, decided, a stiff nod",
+   "stiff and formal, steady and proud",
    "solemn and steady, proud",
    "grave, accepting a debt",
    "a solemn oath, slow and grave",
@@ -3496,7 +3496,7 @@
   "direction": "a cloudcuckoolander adult man, the cheerful weirdo: odd and sunny, sing-song and wandering, unhurried, drifting off-topic with a happy little laugh",
   "style": [],
   "job": [
-   "The rock agrees!",
+   "Okay! Ooh, clouds.",
    "Spoons, okay!"
   ],
   "quest": [
@@ -3516,7 +3516,7 @@
    "attack": "Wheee!"
   },
   "cues": [
-   "cheerful and dreamily off-topic",
+   "a cheerful yes, then dreamily off-topic on 'clouds'",
    "agreeable and odd, sing-song",
    "cheerful and odd, sing-song",
    "delighted and rambling happily",
@@ -3713,7 +3713,7 @@
   ],
   "quest": [
    "Finally! Go!",
-   "Charge!"
+   "Now? Yes!"
   ],
   "thanks": [
    "Ha! Bye!",
@@ -3731,7 +3731,7 @@
    "impatient and fast, already moving",
    "cutting you off, rushing",
    "impatient and fast, already moving",
-   "reckless, shouting the charge",
+   "reckless and fast, shouting 'Yes!', already moving",
    "fast, already leaving mid-thanks",
    "eager and impatient, grabbing it",
    "an impatient, cut-off 'Huh?!'",
@@ -3791,7 +3791,7 @@
   ],
   "job": [
    "Bet I'm first.",
-   "Double or nothing!"
+   "Feeling lucky. Sure."
   ],
   "quest": [
    "Odds are good.",
@@ -3811,7 +3811,7 @@
   },
   "cues": [
    "cocky, a challenge in it",
-   "excited and reckless, grinning",
+   "excited and reckless, a grin on 'lucky'",
    "confident and grinning, quick like dealing cards",
    "a bet, eager and quick",
    "delighted, laughing at his luck",
@@ -4545,7 +4545,7 @@
   ],
   "thanks": [
    "Well chosen.",
-   "Keep it clean."
+   "Neat. Thank you."
   ],
   "sounds": {
    "base": "Hm!",
@@ -4561,7 +4561,7 @@
    "a sharp drill-sergeant snap",
    "barked, one clipped command to himself",
    "stern and approving, a curt nod",
-   "clipped and stern, an order",
+   "clipped and stern, a curt approving nod",
    "a sharp, stern grunt",
    "a stern, satisfied huff",
    "a barked shout of anger",
@@ -4620,15 +4620,15 @@
    "slow"
   ],
   "job": [
-   "All is work.",
+   "Mm. Very well.",
    "Slowly. Carefully."
   ],
   "quest": [
    "So be it.",
-   "The road waits."
+   "Mm. I'll come."
   ],
   "thanks": [
-   "A kind heart.",
+   "Ah. Thank you.",
    "I'm grateful."
   ],
   "sounds": {
@@ -4644,7 +4644,7 @@
    "calm and slow, savoring each word",
    "serene, a long calm breath first",
    "serene and unhurried, smiling",
-   "warm and serene, slow",
+   "warm and serene, slow, a small smile",
    "calm and grateful, a small bow",
    "a calm, deep, resonant hum",
    "a warm, serene chuckle",
@@ -4664,7 +4664,7 @@
    "Got it."
   ],
   "quest": [
-   "Your back.",
+   "Okay. I'm coming.",
    "I'm with you."
   ],
   "thanks": [
@@ -4682,7 +4682,7 @@
   "cues": [
    "low and steady, watchful",
    "brief and firm, one nod",
-   "protective and calm, low",
+   "low and steady, one firm nod",
    "low and steady, a steady promise",
    "a pause, then warm and low",
    "brief and warm, a small smile",
