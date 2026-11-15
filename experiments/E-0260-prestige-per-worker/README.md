@@ -24,7 +24,17 @@ Worktree `code/prestige-per-worker` from main `bed0044f2`, AI off, under the hea
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+### Rounds (bench 6 x 120)
+
+| round | change | won e / m / h | hard odds wk 41-80 | rungs 60 by seed (mean) | rungs 120 by seed (mean) | first rung wk by seed | gold 120 mean | left | Prestige walls (share of blocked wk) by seed |
+|---|---|---|---|---|---|---|---|---|---|
+| base | main bed0044f2 (old rule) | 98 / 95 / 93 | 55.5% | 28,29,27,22,30,29 (27.5) | 38,38,39,38,40,45 (39.7) | 2,2,2,2,2,2 | 2,641 | 0 | 3 12 11 11 8 10% |
+| r1 | new rule, buildingPerW 26, ladder.first 30; policy: a second Prestige place 55 (80 on a Prestige wall; was 40), a Prestige tier step 50 / 15 unstaffed (was 55 / 20), neededPrestige's unstaffed worth one worker's | 96 / 94 / 90 | **36.0%** | 23,30,15,13,21,25 (21.2) | 38,41,20,34,35,37 (34.2) | 2,3,3,4,2,4 | 1,830 | 2 | 41 26 51 46 31 22% |
+| r2 | r1 + buildingPerW 34, ladder.first 40 | 99 / 92 / 90 | 46.6% | 29,**14,9**,33,30,31 (24.3) | 41,**19,26**,42,42,44 (35.7) | 3,3,3,4,2,4 | 3,105 | **8** | 10 51 40 7 6 8% |
+
+r1: one-place buildings (most of them) lose the whole flat 14.5 a tier, so the early base holds less: seeds stay at 1 rung for weeks 5-10 (base 4-10) and seed 3 stalls at 15 rungs from week 27 to 110. r2's healthy seeds (1, 4, 5, 6) sit a little over the pace (rungs 29-33 / 41-44); seeds 2 and 3 fall into a Prestige trap (`trace.ts --seed 2`): rung 0 is paid by the Library alone in week 3, so the auto-player's ladder push (`HABITS.ladderPushRungs` 1) stops before the second Prestige building is built; with no spare hand its build is cut 40 points, so it waits to week 20; Prestige held runs at in use, Dormitory rooms are switched off over and over, the roster stays at 7-9 mercs and the Prestige buildings' workers go on the squad (0 ◆ that week). The old rule hid this: the second Prestige building was built unstaffed in week 2 for its standing sliver while the push still ran. With the push at 3 rungs (`trace.ts --seed 2`, buildingPerW 31): the Garden in week 9, 14 mercs by week 25, no room switched off.
+
+
 
 ## Verdict
 

@@ -93,7 +93,7 @@ export const HABITS = {
   prestigeHoldSlot: 101,
   ladderPush: 25,         // D-0367: a Prestige building's research or build ranks this much higher while the ladder's first rungs are unpaid (the visible opening goal pulls a player to the Prestige source)
   starvedNeed: 99,        // BT-002: research of the maker of a good the built Mess Hall's first item lacks (above every other research but the Mess Hall's 100)
-  ladderPushRungs: 1,     // ... for the first this many rungs
+  ladderPushRungs: 3,     // ... for the first this many rungs (E-0260: was 1; with no Prestige unstaffed the second Prestige building, built for the first rungs, waited 20 weeks for a spare hand on 2 of 6 seeds)
   idlePrestigePush: true, // B5 loop 2 (E-0158): ... and while gold piles past the reserve and pileWeeks of wages (the next rung waits on Prestige)
   avenueTier: 60,         // an avenue building's tier step ranks here at weight 1 (the weight scales it); its "special" upgrades one more
   avenueFocus: 1,         // a weight at or above this is an all-in avenue: its building is researched sooner and its Jobs staffed first
