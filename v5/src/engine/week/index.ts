@@ -278,6 +278,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const pitLines = trainCaptives(s, ev);          // 7a. D-0428: captives' Training Pit lessons (skill XP only, from this week's Pit output)
   const contractLines = resolveContracts(s, ev);  // 7b. Merc loans pay their fee and skill XP (D-0405); the Supply and Relic deals made this week are listed
   const got = new Map(allUnits(s).map(m => [m.id, m.xp - (xp0.get(m.id) ?? m.xp)]));
+  s.quest.skipped = away.length ? 0 : (s.quest.skipped ?? 0) + 1; // D-0750: a week with no quest sent eases next week's board by one more level
   const leveled = autoLevelUps(s, ev);            // 7c. D-0544: every unit that can level up does, after this week's wages (the new wage from next week)
   const metLines = metWeekEnd(s, ev);             // 7d. D-0605: a met Stranger whose wait is up leaves
 

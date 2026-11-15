@@ -21,7 +21,7 @@ import { advanceRun, checkChance, checker, goldMult } from './run';
 import { bark } from './dialogue';
 import type { Quest, QuestEstimate } from '../types';
 
-export { makeBoard, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, TARGET_KINDS, worldView } from './board';
+export { easedNext, makeBoard, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, TARGET_KINDS, worldView } from './board';
 export { advanceRun, bankRun, checkChance, checker, goldMult, startRun } from './run';
 
 /** Read helper (board, squad picker): each check on a quest, the squad's merc who would take it and the odds (D-0305, D-0308). */

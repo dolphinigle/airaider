@@ -37,6 +37,7 @@ export interface Quest {
   foeNames: string[];      // 2–3 foe names (AI or fallback, D-0310)
   bossName: string;
   targeted: boolean;       // carries the War Room's wanted drop (D-0305)
+  eased?: number;          // D-0750: threat levels taken off the world level for this board (no quest sent for that many weeks; never below Lv 1)
   deal?: QuestDeal;        // what the engine dealt for the quest card call (D-0310); the engine's own picks stand without the AI
   // D-0406: the week's event stamped on the card when the board is made (Quest Danger / Boon); absent = no change
   foeMult?: number;        // foes' HP and damage factor (Foul Weather 1.25, Blood Moon 1.4, Hero's Welcome 0.85)
@@ -142,6 +143,7 @@ export interface QuestState {
   target: WarRoomTarget;
   market: Ware[];          // the week's stall (~7 wares, D-0320)
   completed: number;       // quests won (the Guild Hall's bonus stat)
+  skipped?: number;        // D-0750: weeks in a row ended with no quest sent (absent: 0); next week's board eases one threat level a week
 }
 
 // ------------------------------------------------------------ commands (engine/quest)

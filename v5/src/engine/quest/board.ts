@@ -122,15 +122,22 @@ export function worldLevel(s: GameState, size: number): number {
  * Read helper (the board's threat line, both UIs; D-0521): the board's world level (its medium card's level as dealt), the board
  * squad's fighting level now, and the rungs until the world rises (projected from worldFromRungs; null while the clamp holds it).
  */
-export function worldView(s: GameState): { threat: number; band: number; risesIn: number | null; line: string } | null {
+export function worldView(s: GameState): { threat: number; full: number; band: number; risesIn: number | null; line: string } | null {
   const med = s.quest.board.find(q => q.difficulty === 'medium');
   if (!med) return null;
-  const threat = med.level - (P.quest.levelOffset.medium ?? 0), rungs = rungsPaid(s);
+  // `threat` the level the board's quests are made at; `full` the world level before D-0750's easing (they differ after skipped weeks)
+  const threat = med.level - (P.quest.levelOffset.medium ?? 0), full = threat + (med.eased ?? 0), rungs = rungsPaid(s), weeks = s.quest.skipped ?? 0;
   let risesIn: number | null = null;
-  if (worldFromRungs(rungs) === threat) { let n = 1; while (worldFromRungs(rungs + n) <= threat && n < 100) n++; risesIn = n; }
+  if (worldFromRungs(rungs) === full) { let n = 1; while (worldFromRungs(rungs + n) <= full && n < 100) n++; risesIn = n; }
   const band = squadLevel(s, med.size);
-  const line = `Threat Lv ${threat} · your band Lv ${band} · ${risesIn == null ? 'held to your band' : `rises in ${risesIn} rung${risesIn === 1 ? '' : 's'}`}`;
-  return { threat, band, risesIn, line };
+  const lv = med.eased ? `Threat Lv ${full}, eased to Lv ${threat}: no quest for ${weeks} week${weeks === 1 ? '' : 's'}` : `Threat Lv ${threat}`;
+  const line = `${lv} · your band Lv ${band} · ${risesIn == null ? 'held to your band' : `rises in ${risesIn} rung${risesIn === 1 ? '' : 's'}`}`;
+  return { threat, full, band, risesIn, line };
+}
+
+/** D-0750: with no quest sent this week, the level next week's board eases to (the world level now, one more level off; never below 1). */
+export function easedNext(s: GameState): number {
+  return Math.max(1, worldLevel(s, squadSize(s)) - (s.quest.skipped ?? 0) - 1);
 }
 
 /**
@@ -323,8 +330,10 @@ function wantedDrop(s: GameState, board: Quest[]): { quest: Quest; drop: Drop } 
  * board squad's fighting level), War Room output (the star) and the target as it stands now.
  */
 export function makeBoard(s: GameState): Quest[] {
-  const size = squadSize(s), level = worldLevel(s, size), starP = starOdds(s), squad = boardSquad(s, size);
+  const size = squadSize(s), world = worldLevel(s, size), starP = starOdds(s), squad = boardSquad(s, size);
+  const level = Math.max(1, world - (s.quest.skipped ?? 0)); // D-0750: one level off a week with no quest sent, never below Lv 1
   const board = DIFFS.map(d => makeQuest(s, d, size, level, starP, squad));
+  if (level < world) for (const q of board) q.eased = world - level;
   const wanted = wantedDrop(s, board);
   const tilt = targetingOpen(s) ? s.quest.target.kinds : [];
   for (const q of board) fillRewards(s, q, wanted?.quest === q ? wanted.drop : null, tilt);
