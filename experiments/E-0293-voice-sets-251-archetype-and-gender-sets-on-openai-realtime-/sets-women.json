@@ -1,0 +1,4916 @@
+[
+ {
+  "id": "sweetheart--woman",
+  "voice": "coral",
+  "direction": "a kind, motherly sweetheart adult woman: gentle and caring, speaking slowly and sweetly, fussing over you like you scraped your knee, then suddenly firm and stubborn when protecting someone",
+  "job": [
+   "Of course, sweetheart! But did you eat?",
+   "Leave it to me. You go rest."
+  ],
+  "quest": [
+   "Stay close, okay? I've got bandages.",
+   "Let's all come home safe. Promise?"
+  ],
+  "thanks": [
+   "Oh, for me? You're such a dear!",
+   "Thank you. I'll keep it safe, always."
+  ],
+  "sounds": {
+   "base": "Mm?",
+   "happy": "Hehe.",
+   "angry": "Mm-mm!",
+   "surprised": "Oh!",
+   "hurt": "Ah!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "warm and glad, then fussing and worried on 'did you eat?'",
+   "gentle but firm, insisting you rest, a caring push",
+   "worried, fussing, a little fret on 'okay?'",
+   "earnest and pleading, rising hope on 'Promise?'",
+   "touched, a delighted gasp on 'Oh', then warm and doting",
+   "sincere and moved, slowing down on 'always'",
+   "a gentle, curious hum, rising at the end",
+   "a sweet, happy little laugh",
+   "a firm, disapproving 'no-no' hum, scolding",
+   "a small startled gasp, bright and open",
+   "a sharp gasp of pain, brave right after",
+   "a determined little effort shout"
+  ]
+ },
+ {
+  "id": "innocent--woman",
+  "voice": "sage",
+  "direction": "a pure, naive innocent adult woman: wide-eyed and trusting, every line an amazed question, believing everything you say, sounding delighted and sincere, never once suspicious",
+  "job": [
+   "Okay! What do I do first?",
+   "Really? You trust me with this?"
+  ],
+  "quest": [
+   "Wow, a real quest? Let's go!",
+   "Is it far? Don't worry, I'll keep up!"
+  ],
+  "thanks": [
+   "For me? Really? Thank you!",
+   "I love it! Wait, is it magic?"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ehehe!",
+   "angry": "Nnn!",
+   "surprised": "Eh?!",
+   "hurt": "Ow!",
+   "attack": "Ya!"
+  },
+  "cues": [
+   "eager, a bright rising 'Okay!', then curious",
+   "amazed and honored, voice climbing on 'Really?'",
+   "starry-eyed, a gasp on 'Wow', then thrilled",
+   "earnest and reassuring, a little breathless",
+   "stunned joy, three rising beats, then grateful",
+   "gushing, then lowering in awe on 'magic?'",
+   "a curious, rising hum, head tilted",
+   "a giggly, delighted laugh",
+   "a pouting, frustrated hum, not truly angry",
+   "a big surprised yelp, eyes wide",
+   "a hurt yelp, surprised more than pained",
+   "a light, earnest effort cry"
+  ]
+ },
+ {
+  "id": "gentle-giant--woman",
+  "voice": "marin",
+  "direction": "a gentle giant adult woman: slow, warm and careful, speaking low and calm like she is afraid of breaking something, kind and shy, with a slow warm chuckle",
+  "job": [
+   "Okay. I'll be careful with it.",
+   "I can carry that. No trouble at all."
+  ],
+  "quest": [
+   "I'll go in front. You stay behind me.",
+   "Mind your step, everyone. Slowly now."
+  ],
+  "thanks": [
+   "Oh... that's very kind. Thank you.",
+   "I'll hold it gently. I promise."
+  ],
+  "sounds": {
+   "base": "Mm.",
+   "happy": "Ha ha.",
+   "angry": "Hrm.",
+   "surprised": "Oh?",
+   "hurt": "Oof!",
+   "attack": "Hnngh!"
+  },
+  "cues": [
+   "slow and careful, a calm breath before 'Okay'",
+   "easy and reassuring, a warm low chuckle in it",
+   "protective, slow and steady, firm on 'behind me'",
+   "gentle and slow, like calming a frightened animal",
+   "touched; the 'Oh...' drawn out, then a shy thank you",
+   "earnest and tender, slow on 'gently'",
+   "a low, calm, rumbling hum",
+   "a low, warm, slow chuckle",
+   "a deep, reluctant grumble, holding back",
+   "a slow, deep, puzzled 'Oh?'",
+   "a heavy grunt, like being shoved",
+   "a deep, heavy straining heave"
+  ]
+ },
+ {
+  "id": "team-mom-dad--woman",
+  "voice": "marin",
+  "direction": "a team mom adult woman: the fussing mother of the group, brisk and scolding one moment, doting the next, sighing over your meals, your sleep and your posture",
+  "job": [
+   "Fine, but you're eating first.",
+   "I'll handle it. Now sit up straight."
+  ],
+  "quest": [
+   "Did everyone pack a warm coat?",
+   "Come on, all of you. Move it!"
+  ],
+  "thanks": [
+   "Oh, you shouldn't have, dear!",
+   "Thank you. Now go eat something!"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ah ha ha.",
+   "angry": "Tsk!",
+   "surprised": "Oh!",
+   "hurt": "Ow!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "a weary sigh, then scolding and firm on 'eating'",
+   "brisk, then a sharp correcting snap on 'straight'",
+   "fussing, counting heads, a worried rise",
+   "calling everyone like a busy mother, loud and brisk",
+   "flattered and fluttering, a laughing protest",
+   "grateful, then right back to bossing you, firm",
+   "a brisk 'what is it' hum",
+   "a warm, fond, motherly laugh",
+   "a sharp scolding tongue click",
+   "a startled, motherly 'Oh!'",
+   "a sharp 'ow', more annoyed than hurt",
+   "a brisk, practical effort grunt"
+  ]
+ },
+ {
+  "id": "onee-san--woman",
+  "voice": "marin",
+  "direction": "an ara-ara onee-san adult woman: gentle, motherly and teasing, speaking slowly and sweetly with a warm smile in every word, like she is indulging a younger friend",
+  "job": [
+   "Ara ara, you need me, dear?",
+   "Leave it to big sister, dear."
+  ],
+  "quest": [
+   "Ara, so eager. Stay close, dear.",
+   "Don't worry, dear. I've got you."
+  ],
+  "thanks": [
+   "Ara ara, for me? How sweet.",
+   "Thank you, dear. I'll treasure it."
+  ],
+  "sounds": {
+   "base": "Hmm?",
+   "happy": "Fufu.",
+   "angry": "Tsk.",
+   "surprised": "Oh?",
+   "hurt": "Ah!",
+   "attack": "Hah."
+  },
+  "cues": [
+   "slow and sweet, a teasing, drawn-out 'Ara ara'",
+   "doting and amused, warm on 'dear'",
+   "an amused 'Ara', then motherly and slow",
+   "reassuring and motherly, a warm smile",
+   "a delighted, slow 'Ara ara', melting",
+   "warm and slow, a smile in it",
+   "a lazy, amused, drawn-out hum",
+   "a low, knowing, motherly laugh",
+   "a mild, disappointed tongue click",
+   "an amused, interested 'Oh?'",
+   "a short gasp, still composed",
+   "a relaxed, easy exhale on the swing"
+  ]
+ },
+ {
+  "id": "yamato-nadeshiko--woman",
+  "voice": "coral",
+  "direction": "a yamato nadeshiko adult woman: the ideal graceful lady, polite and modest, speaking slowly and carefully with small bows, gentle and devoted, calm steel underneath",
+  "job": [
+   "Yes. I will see to it.",
+   "Please leave it in my hands."
+  ],
+  "quest": [
+   "I am ready. Shall we go?",
+   "I will follow you anywhere."
+  ],
+  "thanks": [
+   "You are far too kind. Thank you.",
+   "I will treasure this always."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Ufufu.",
+   "angry": "Mm!",
+   "surprised": "Ah!",
+   "hurt": "Kh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "calm and graceful, a small bow in the voice",
+   "gentle and sincere, warm and steady",
+   "composed and resolute, a polite lift on the question",
+   "devoted, slow and certain, heartfelt",
+   "modest and humbled, a little shy",
+   "moved, slow and tender on 'always'",
+   "a polite, attentive hum",
+   "a modest, refined little laugh",
+   "a short, firm, displeased hum, still polite",
+   "a small, graceful gasp",
+   "a stifled cry, holding composure",
+   "a sharp, focused, controlled shout"
+  ]
+ },
+ {
+  "id": "workaholic--woman",
+  "voice": "coral",
+  "direction": "a workaholic adult woman: talking fast and briskly, always in a hurry, earnest and focused, already asking for the next task before finishing this one",
+  "job": [
+   "Great. What's after this one?",
+   "On it. I'll finish it tonight."
+  ],
+  "quest": [
+   "Finally. Let's not waste daylight.",
+   "Right. Moving out. Keep the pace."
+  ],
+  "thanks": [
+   "Oh. Thanks. Back to work now.",
+   "Thank you! I'll put it to use."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Heh.",
+   "angry": "Ugh!",
+   "surprised": "Huh?!",
+   "hurt": "Agh!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "fast and eager, already asking for more",
+   "brisk and certain, rattled off quickly",
+   "impatient relief on 'Finally', then quick",
+   "clipped and fast, like giving orders",
+   "distracted, quick thanks, already turning away",
+   "sincere but brisk, a quick nod in the voice",
+   "a quick, busy 'yes?' hum",
+   "a short, satisfied laugh",
+   "a frustrated groan at wasted time",
+   "a quick, startled 'huh?'",
+   "a sharp cry, annoyed at the delay",
+   "a brisk, efficient effort grunt"
+  ]
+ },
+ {
+  "id": "earnest-rookie--woman",
+  "voice": "sage",
+  "direction": "an eager earnest rookie adult woman: too loud and too keen, every line pushed out with full effort, trying hard to sound brave, desperate to prove herself",
+  "job": [
+   "Yes! I won't let you down!",
+   "I can do it! Just watch me!"
+  ],
+  "quest": [
+   "I'm ready! Really, I am!",
+   "I'll do my best out there!"
+  ],
+  "thanks": [
+   "For me? I'll earn it, I swear!",
+   "Thank you! I'll work even harder!"
+  ],
+  "sounds": {
+   "base": "Hm?!",
+   "happy": "Ehehe!",
+   "angry": "Grr!",
+   "surprised": "Wah?!",
+   "hurt": "Ugh!",
+   "attack": "Hyaah!"
+  },
+  "cues": [
+   "shout 'Yes!' at full volume, eager and earnest",
+   "determined, loud, pushing to prove herself",
+   "too loud, insisting, a crack on 'Really'",
+   "fired up, almost shouting 'best'",
+   "overwhelmed, then a loud earnest vow",
+   "grateful and loud, fists clenched in the voice",
+   "an alert, eager 'yes?' hum",
+   "a bashful, happy giggle",
+   "a frustrated, determined growl",
+   "a loud, startled yelp",
+   "a pained grunt, refusing to quit",
+   "a big, straining battle shout"
+  ]
+ },
+ {
+  "id": "idealist--woman",
+  "voice": "sage",
+  "direction": "a starry-eyed idealist adult woman: bright, hopeful and sincere, smiling through every word, sure everyone is good deep down, even the bandits, lines lifting with hope",
+  "job": [
+   "Sure! It'll help someone, right?",
+   "Happy to! Every little bit counts!"
+  ],
+  "quest": [
+   "Let's go! People need us!",
+   "Maybe we can just talk to them first?"
+  ],
+  "thanks": [
+   "Thank you! People are so kind!",
+   "This means a lot. Really, it does."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Haha!",
+   "angry": "Hmph!",
+   "surprised": "Oh!",
+   "hurt": "Ah!",
+   "attack": "Hyah!"
+  },
+  "cues": [
+   "cheerful and hopeful, rising on 'right?'",
+   "bright and sincere, beaming",
+   "inspired, a ringing lift on 'need us'",
+   "hopeful and earnest, pleading a little",
+   "glowing, a happy rise on 'so kind'",
+   "heartfelt, slowing down, moved",
+   "a bright, curious hum",
+   "an open, sunny laugh",
+   "a disappointed huff, more hurt than angry",
+   "a bright, surprised 'Oh!'",
+   "a short cry, surprised anyone would hurt her",
+   "a hopeful, reluctant effort cry"
+  ]
+ },
+ {
+  "id": "loyal-retainer--woman",
+  "voice": "coral",
+  "direction": "a loyal retainer adult woman: a sworn knight to her lord, solemn and formal, speaking slowly and solemnly like swearing an oath every time, bowing with each word",
+  "job": [
+   "As you command, my lord.",
+   "It shall be done. Without fail."
+  ],
+  "quest": [
+   "I march at your side, my lord.",
+   "Lead on. I will follow you."
+  ],
+  "thanks": [
+   "I am unworthy. Thank you, my lord.",
+   "I will carry this with honor."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Heh.",
+   "angry": "Hn!",
+   "surprised": "Ah?!",
+   "hurt": "Guh!",
+   "attack": "Haah!"
+  },
+  "cues": [
+   "solemn, a deep bow in the voice",
+   "grave and certain, firm on 'Without fail'",
+   "formal and proud, steady like a vow",
+   "devoted, low and unwavering",
+   "humbled, slow and emotional on 'unworthy'",
+   "solemn pride, slow and deliberate",
+   "a low, attentive acknowledgment",
+   "a brief, restrained, proud breath of a laugh",
+   "a hard, offended grunt",
+   "a sharp, alarmed gasp",
+   "a stifled grunt, refusing to cry out",
+   "a strong, disciplined battle shout"
+  ]
+ },
+ {
+  "id": "hot-blooded--woman",
+  "voice": "sage",
+  "direction": "a hot-blooded shonen-hero adult woman: SHOUTING with passion, fast and fired up, every line a battle cry, fists clenched, burning to charge in right now",
+  "job": [
+   "Leave it to me! I'll crush it!",
+   "Yeah! Give me the hardest one!"
+  ],
+  "quest": [
+   "Let's GO! Nothing can stop us!",
+   "I'm all fired up! Move out!"
+  ],
+  "thanks": [
+   "Whoa, thanks! I'm fired up now!",
+   "Thanks! I'll fight twice as hard!"
+  ],
+  "sounds": {
+   "base": "Hm!",
+   "happy": "Ha ha!",
+   "angry": "Grr!",
+   "surprised": "Wha?!",
+   "hurt": "Gah!",
+   "attack": "Raaah!"
+  },
+  "cues": [
+   "shouting, fist-pumping, CRUSH it hard",
+   "a roaring 'Yeah!', hungry for a challenge",
+   "SCREAM 'Let's GO!', a rallying war cry",
+   "shouting at the top of her lungs, burning, fast",
+   "loud and thrilled, then a fierce vow",
+   "pumped, almost shouting 'twice'",
+   "a sharp, ready grunt",
+   "a big, loud, fearless laugh",
+   "a fierce, angry growl through teeth",
+   "a loud, shocked 'Wha?!'",
+   "a furious pained shout",
+   "a long, roaring war cry"
+  ]
+ },
+ {
+  "id": "knight-in-shining-armor--woman",
+  "voice": "coral",
+  "direction": "a knight in shining armor adult woman: noble, brave and earnest, speaking clearly and proudly like a hero in a storybook, warm to the weak, fearless to danger",
+  "job": [
+   "Gladly. Someone has to do it.",
+   "Consider it done, on my honor."
+  ],
+  "quest": [
+   "Stay behind me. I'll shield you.",
+   "Let's go. People are counting on us."
+  ],
+  "thanks": [
+   "Thank you. I'll use it well.",
+   "I'm honored. Truly, thank you."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Ha!",
+   "angry": "Hmph!",
+   "surprised": "Ah?!",
+   "hurt": "Ugh!",
+   "attack": "Haa!"
+  },
+  "cues": [
+   "noble and warm, a steady resolve",
+   "proud and clear, ringing on 'honor'",
+   "protective and commanding, firm and loud",
+   "rousing, earnest, rising on 'counting'",
+   "sincere and dignified, a warm, steady thank you",
+   "humbled, warm, a slight bow in it",
+   "a calm, alert hum",
+   "a bright, confident laugh",
+   "a stern, disapproving huff",
+   "a sharp, alert gasp",
+   "a strong grunt, holding her ground",
+   "a ringing, heroic battle shout"
+  ]
+ },
+ {
+  "id": "nerd--woman",
+  "voice": "sage",
+  "direction": "an otaku nerd adult woman: talking very fast and excitedly, words tumbling over each other, gushing about her favourite thing, pitch jumping up whenever something interesting appears",
+  "job": [
+   "Ooh, can I take notes on it?",
+   "Sure! Wait, is there reading involved?"
+  ],
+  "quest": [
+   "A real expedition? I'm bringing books!",
+   "Ooh, maybe we'll find something old!"
+  ],
+  "thanks": [
+   "Wait, is this real? This is AMAZING!",
+   "Oh wow, I have to study this!"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Eheh!",
+   "angry": "Ugh!",
+   "surprised": "Ooh?!",
+   "hurt": "Eep!",
+   "attack": "Hya!"
+  },
+  "cues": [
+   "excited, a long rising 'Ooh', then fast",
+   "fast, then eager hope on 'reading'",
+   "thrilled, talking faster and faster",
+   "gushing, voice jumping up on 'old'",
+   "stunned, then shout 'AMAZING' at full gush",
+   "breathless, words tumbling, delighted",
+   "a distracted, curious hum",
+   "a quick, nerdy giggle",
+   "an exasperated groan at being interrupted",
+   "a gasp of fascination",
+   "a high, startled squeak of pain",
+   "a clumsy, effortful little cry"
+  ]
+ },
+ {
+  "id": "dandere--woman",
+  "voice": "coral",
+  "direction": "a shy dandere adult woman: pausing before she speaks, few words, slow and hesitant, then warm and sincere, like it took courage to say anything at all",
+  "job": [
+   "...Okay. I can do it.",
+   "...Mm. Leave it to me."
+  ],
+  "quest": [
+   "...I'll come. Stay near me.",
+   "...Okay. Let's go, then."
+  ],
+  "thanks": [
+   "...For me? ...Thank you.",
+   "...I like it. A lot."
+  ],
+  "sounds": {
+   "base": "...Mm?",
+   "happy": "Hehe.",
+   "angry": "Mm!",
+   "surprised": "Ah!",
+   "hurt": "Ow!",
+   "attack": "Ya!"
+  },
+  "cues": [
+   "a shy pause, then a small brave nod",
+   "a hesitant hum, then clear and sure",
+   "shy, then a little trusting lift on 'near me'",
+   "a pause, then gentle and willing",
+   "startled shyness, a long pause, then warm thanks",
+   "shy, then the 'A lot' bursts out warm",
+   "a hesitant, shy hum after a pause",
+   "a small, shy, happy giggle",
+   "a short, pouty, stubborn hum",
+   "a little startled gasp",
+   "a startled 'ow', more surprise than pain",
+   "a small, brave effort cry"
+  ]
+ },
+ {
+  "id": "shrinking-violet--woman",
+  "voice": "sage",
+  "direction": "a timid shrinking violet adult woman: hesitant and apologetic, starting with 'um', unsure of every word, trailing off at the end, like she wants to disappear",
+  "job": [
+   "Um, me? Okay. I'll try...",
+   "I'll do my best. Sorry."
+  ],
+  "quest": [
+   "Um, should I really come?",
+   "Okay. I'll stay at the back."
+  ],
+  "thanks": [
+   "F-for me? Um, thank you...",
+   "Oh. I don't deserve this."
+  ],
+  "sounds": {
+   "base": "Um?",
+   "happy": "Ehe.",
+   "angry": "Mm...",
+   "surprised": "Eek!",
+   "hurt": "Ow!",
+   "attack": "Ei!"
+  },
+  "cues": [
+   "startled, a nervous 'Um', trailing off at the end",
+   "timid, an apologetic drop on 'Sorry'",
+   "unsure, voice rising nervously",
+   "meek, small and relieved",
+   "stuttering the 'F-for', shy and overwhelmed",
+   "stunned, sincere, a little sad",
+   "a timid, unsure 'um?'",
+   "a tiny, embarrassed laugh",
+   "a meek, frustrated hum, giving up",
+   "a high, frightened squeak",
+   "a startled, pained cry",
+   "a timid, wobbly effort cry"
+  ]
+ },
+ {
+  "id": "hajidere--woman",
+  "voice": "sage",
+  "direction": "a blushing hajidere adult woman: friendly and cheerful until feelings come up, then flustered, stammering and talking too fast, laughing nervously from embarrassment",
+  "job": [
+   "Sure! Happy to help out!",
+   "O-oh, you picked me? Okay!"
+  ],
+  "quest": [
+   "Let's go! I'm right behind you!",
+   "S-stay close, okay? For safety!"
+  ],
+  "thanks": [
+   "W-wait, for me? Th-thanks!",
+   "Ah, you didn't have to! Thanks..."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ahaha!",
+   "angry": "Mmn!",
+   "surprised": "Hwah?!",
+   "hurt": "Ow!",
+   "attack": "Hya!"
+  },
+  "cues": [
+   "friendly and bright, easy and cheerful",
+   "flustered, stuttering the 'O-oh', voice cracking up",
+   "cheerful and upbeat, a bright, sunny bounce",
+   "stammering 'S-stay', then too fast, embarrassed",
+   "flustered, stuttering 'W-wait' and 'Th-thanks', too loud",
+   "embarrassed, flapping, then trailing off shyly",
+   "a friendly, curious hum",
+   "a nervous, embarrassed laugh",
+   "a flustered, pouty hum",
+   "a high, flustered yelp",
+   "a startled cry of pain",
+   "a flustered, squeaky effort cry"
+  ]
+ },
+ {
+  "id": "recluse--woman",
+  "voice": "coral",
+  "direction": "a hikikomori recluse adult woman: awkward and reluctant, short sighs between words, uncomfortable talking to anyone, in a hurry to end the conversation and go back to her tent",
+  "job": [
+   "Fine. Can I do it alone?",
+   "Okay. Just don't watch me."
+  ],
+  "quest": [
+   "Do I have to? ...Fine.",
+   "I'll come. I'm walking at the back."
+  ],
+  "thanks": [
+   "Oh. Um. Thanks, I guess.",
+   "...That's nice. Thank you."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Heh.",
+   "angry": "Ugh.",
+   "surprised": "Eh?!",
+   "hurt": "Ow.",
+   "attack": "Hngh!"
+  },
+  "cues": [
+   "reluctant, a sigh, then hopeful on 'alone?'",
+   "awkward, uncomfortable, a bit fast",
+   "a heavy groan, a pause, then a defeated 'Fine'",
+   "resigned, muttered fast, then done",
+   "caught off guard, halting, awkward pauses",
+   "a pause, then a genuinely touched thanks",
+   "a reluctant, low hum",
+   "a short, awkward breath of a laugh",
+   "an annoyed groan, wanting to leave",
+   "a startled, awkward 'eh?!'",
+   "a flat, pained grunt",
+   "a reluctant, effortful grunt"
+  ]
+ },
+ {
+  "id": "klutz--woman",
+  "voice": "sage",
+  "direction": "a dojikko klutz adult woman: sweet and flustered, apologizing constantly, little panicked gasps like she just tripped, trying so hard, then laughing at herself",
+  "job": [
+   "Okay! I won't break anything this time!",
+   "Sure! Oops. Sorry! Yes, sure!"
+  ],
+  "quest": [
+   "Coming! Wait, my bag! Okay, coming!",
+   "I'll be careful. Really careful!"
+  ],
+  "thanks": [
+   "Thank you! I won't drop it!",
+   "Oh! Thank you, sorry, thank you!"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ehehe.",
+   "angry": "Mmh!",
+   "surprised": "Wah!",
+   "hurt": "Ow!",
+   "attack": "Ya!"
+  },
+  "cues": [
+   "eager, then a nervous laugh on 'this time'",
+   "bright, a panicked 'Oops', rushed apology, recovering",
+   "flustered and rushing, a gasp on 'Wait'",
+   "earnest, a little nervous, stressing 'Really'",
+   "grateful, then nervously promising",
+   "flustered thanks and apologies tumbling over each other",
+   "a bright, startled hum",
+   "an embarrassed, sheepish giggle",
+   "a frustrated, flustered hum",
+   "a panicked yelp, like tripping",
+   "a sharp 'ow', like stubbing a toe",
+   "a clumsy, wobbly effort cry"
+  ]
+ },
+ {
+  "id": "doormat--woman",
+  "voice": "coral",
+  "direction": "a pushover doormat adult woman: agreeing to everything before you finish asking, eager to please, nervous little laughs, saying yes and sorry far too often",
+  "job": [
+   "Sure, okay! No problem at all!",
+   "Yes, of course. Whatever you need."
+  ],
+  "quest": [
+   "Okay! Sure. Whatever you think.",
+   "Sure, I'll go. I don't mind."
+  ],
+  "thanks": [
+   "Oh, you didn't have to! Thanks!",
+   "Okay, thank you. Sorry. Thank you."
+  ],
+  "sounds": {
+   "base": "Mm?",
+   "happy": "Ahaha.",
+   "angry": "Mm...",
+   "surprised": "Oh!",
+   "hurt": "Ah!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "quick to agree, a nervous laugh in it",
+   "rushed and eager to please",
+   "agreeing fast, almost interrupting",
+   "meek, swallowing her own worry",
+   "flustered, feeling unworthy, a bright rushed thanks",
+   "apologetic, stumbling over thanks",
+   "an eager, attentive 'yes?' hum",
+   "a nervous, people-pleasing laugh",
+   "a small, swallowed, unhappy hum",
+   "a startled, compliant 'Oh!'",
+   "a quick cry, then pretending it's fine",
+   "a polite, small effort grunt"
+  ]
+ },
+ {
+  "id": "genki--woman",
+  "voice": "sage",
+  "direction": "a genki adult woman: LOUD, fast and excited, almost shouting, every line jumping up in pitch, laughing between words, she can barely stand still",
+  "job": [
+   "Yes! Can I start RIGHT now?",
+   "Ooh, fun! Done before lunch!"
+  ],
+  "quest": [
+   "Let's go, let's go, let's GO!",
+   "Adventure! Race you to the gate!"
+  ],
+  "thanks": [
+   "Yay! Wait, for me? Thank you!",
+   "I LOVE it! Thank you so much!"
+  ],
+  "sounds": {
+   "base": "Hm?!",
+   "happy": "Ahaha!",
+   "angry": "Mmh!",
+   "surprised": "Wah?!",
+   "hurt": "Ow ow!",
+   "attack": "Yaah!"
+  },
+  "cues": [
+   "EXCITED, shout 'Yes!' at full energy, then fast",
+   "a squealing 'Ooh', bouncing, breathless",
+   "almost screaming, faster each time, SHOUT the last 'GO'",
+   "shouting 'Adventure!', then racing off laughing",
+   "a squealing 'Yay!', then stunned, then gushing",
+   "SCREAM 'LOVE', bouncing with joy",
+   "a bouncy, eager hum",
+   "a big, loud, bright laugh",
+   "a frustrated, puffy-cheeked hum",
+   "a loud, excited yelp",
+   "a fast, hopping 'ow ow'",
+   "a loud, joyful battle yell"
+  ]
+ },
+ {
+  "id": "deredere--woman",
+  "voice": "sage",
+  "direction": "a lovey-dovey deredere adult woman: openly affectionate and cheerful, happy to see you every time, warm and bubbly, full of exclamations and giggles",
+  "job": [
+   "Sure thing! Happy to help you!",
+   "Of course! Anything for you!"
+  ],
+  "quest": [
+   "Yay, together! Let's go!",
+   "This'll be so fun with you here!"
+  ],
+  "thanks": [
+   "Aww, I love it! Thank you!",
+   "You're the best! Really, the best!"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ehehe!",
+   "angry": "Mm-mm!",
+   "surprised": "Oh!",
+   "hurt": "Ah!",
+   "attack": "Hyah!"
+  },
+  "cues": [
+   "warm and bright, a happy bounce",
+   "affectionate, gushing on 'for you'",
+   "delighted squeal on 'Yay', then cheerful",
+   "beaming, voice rising with joy",
+   "a melting 'Aww', then gushing",
+   "affectionate, stressing the second 'best'",
+   "a happy, curious hum",
+   "a sweet, delighted giggle",
+   "a disapproving, playful 'no-no' hum",
+   "a bright, surprised 'Oh!'",
+   "a short gasp of pain, then brave",
+   "a cheerful, bright effort cry"
+  ]
+ },
+ {
+  "id": "airhead--woman",
+  "voice": "sage",
+  "direction": "a spacey airhead adult woman: dreamy and slow, drifting off mid-sentence, confused little 'huh?'s, cheerful and carefree, distracted by birds and clouds",
+  "job": [
+   "Huh? Oh, okay! What was it again?",
+   "Sure! ...Wait, which one?"
+  ],
+  "quest": [
+   "Ooh, look, a bird! Oh, we're going?",
+   "Okay! Um, which way is it?"
+  ],
+  "thanks": [
+   "Ooh, shiny! Thank you!",
+   "For me? Huh. Nice!"
+  ],
+  "sounds": {
+   "base": "Huh?",
+   "happy": "Ehehe~",
+   "angry": "Mmm!",
+   "surprised": "Oh?",
+   "hurt": "Ow!",
+   "attack": "Ei!"
+  },
+  "cues": [
+   "dreamy and lost, a slow 'Huh?', then sunny",
+   "cheerful, then a long blank pause",
+   "distracted and delighted, drifting off, then surprised",
+   "sunny, then lost, a puzzled rise",
+   "a delighted gasp at the shine, airy",
+   "puzzled, slow, then happy",
+   "a slow, dreamy 'huh?'",
+   "a floaty, happy giggle",
+   "a pouty, puzzled hum",
+   "a slow, dreamy 'Oh?'",
+   "a late, surprised 'ow', a beat too slow",
+   "a breezy, airy little effort cry"
+  ]
+ },
+ {
+  "id": "gyaru--woman",
+  "voice": "sage",
+  "direction": "a gyaru adult woman: a trendy party girl, casual and sassy, stretching words like 'sooo' and 'like', bored easily, laughing loudly, totally confident",
+  "job": [
+   "Ugh, fine. Like, how long?",
+   "Sure, whatever. I got this."
+  ],
+  "quest": [
+   "Okay, let's gooo! This better be fun.",
+   "Like, finally. I was sooo bored."
+  ],
+  "thanks": [
+   "Ooh, cute! Thanks, babe!",
+   "Like, for me? Love it!"
+  ],
+  "sounds": {
+   "base": "Hmm?",
+   "happy": "Ahaha!",
+   "angry": "Ugh!",
+   "surprised": "Ehh?!",
+   "hurt": "Ow!",
+   "attack": "Hyaa!"
+  },
+  "cues": [
+   "a long bored groan, stretching 'fine', 'like' drawn out",
+   "breezy and careless, popping the words",
+   "stretch 'gooo' long and bright, then sassy",
+   "stretch 'sooo' long, bored and dramatic",
+   "a squealing 'Ooh, cute!', bubbly",
+   "drawled 'Like', then a bright 'Love it!'",
+   "a bored, drawn-out hum",
+   "a big, breezy laugh",
+   "an over-the-top annoyed groan",
+   "a stretched, shocked 'Ehh?!'",
+   "a dramatic 'ow', offended more than hurt",
+   "a sassy, sharp effort cry"
+  ]
+ },
+ {
+  "id": "boisterous-bruiser--woman",
+  "voice": "marin",
+  "direction": "a boisterous bruiser adult woman: big, LOUD and jolly, laughing through her words like a tavern brawler, booming, ready for a fight and a drink",
+  "job": [
+   "Ha! Easy. What else you got?",
+   "Sure! Then the drinks are on you!"
+  ],
+  "quest": [
+   "Ha ha! Finally, some fun!",
+   "Let's go! I want a good scrap!"
+  ],
+  "thanks": [
+   "Ha! That's a good one! Thanks!",
+   "For me? I'll show it off tonight!"
+  ],
+  "sounds": {
+   "base": "Hm!",
+   "happy": "Ha ha ha!",
+   "angry": "Grr!",
+   "surprised": "Ho?!",
+   "hurt": "Oof!",
+   "attack": "Raah!"
+  },
+  "cues": [
+   "a booming 'Ha!', cocky and loud",
+   "loud and jolly, laughing on 'drinks'",
+   "a big belly laugh, then roaring with joy",
+   "shouting, eager, punching the air",
+   "a loud, hearty laugh, then thanks",
+   "boisterous and proud, booming",
+   "a loud, ready grunt",
+   "a huge, booming belly laugh",
+   "a deep, rough growl",
+   "a loud, surprised 'Ho?!'",
+   "a big grunt, laughing it off",
+   "a roaring, brawling war cry"
+  ]
+ },
+ {
+  "id": "foodie--woman",
+  "voice": "coral",
+  "direction": "a foodie adult woman: jolly and chatty, picky about every meal, savoring words like a good bite, proud that she cooks better than anyone",
+  "job": [
+   "Fine. But I'm cooking tonight.",
+   "Sure. Who made lunch? It wasn't great."
+  ],
+  "quest": [
+   "I'm packing the food. Not you.",
+   "Let's go! I've got snacks for later."
+  ],
+  "thanks": [
+   "Ooh, nice! Can you eat it?",
+   "Thank you! I'll cook you something good."
+  ],
+  "sounds": {
+   "base": "Mm?",
+   "happy": "Mmm!",
+   "angry": "Hmph!",
+   "surprised": "Oh?",
+   "hurt": "Agh!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "agreeable, then firm and proud on 'I'm cooking'",
+   "friendly, then a picky, judging sigh on 'great'",
+   "firm and protective of the food",
+   "cheerful, a tasty lilt on 'snacks'",
+   "delighted, then honestly hopeful",
+   "warm and generous, savoring 'good'",
+   "a curious, hungry hum",
+   "a long, savoring 'mmm' of delight",
+   "a picky, offended huff",
+   "a curious 'oh?', like smelling something",
+   "a pained cry, like burning a hand",
+   "a sturdy, kitchen-strong effort grunt"
+  ]
+ },
+ {
+  "id": "showman--woman",
+  "voice": "coral",
+  "direction": "a showman adult woman: a stage performer, loud and theatrical, big dramatic pauses and sweeping pitch, playing every line to an audience, bowing for applause",
+  "job": [
+   "At last! A job worthy of me!",
+   "Leave it to me. Watch closely!"
+  ],
+  "quest": [
+   "Onward, everyone! Watch this!",
+   "Our grand adventure begins NOW!"
+  ],
+  "thanks": [
+   "For me? Oh, you're too kind!",
+   "Thank you, thank you! I'm touched!"
+  ],
+  "sounds": {
+   "base": "Hmm?",
+   "happy": "Ahaha!",
+   "angry": "Hmph!",
+   "surprised": "Oho?!",
+   "hurt": "Agh!",
+   "attack": "Hyah!"
+  },
+  "cues": [
+   "a grand, sweeping 'At last!', projecting to a crowd",
+   "dramatic, a pause, then a flourish on 'closely'",
+   "rallying, booming like a stage herald",
+   "building suspense, then a big reveal on 'NOW'",
+   "over-the-top swoon, hand on heart",
+   "bowing to applause, theatrical and grand",
+   "a theatrical, inquiring hum",
+   "a big, stagey, ringing laugh",
+   "a dramatic, wounded huff",
+   "an exaggerated, delighted 'Oho?!'",
+   "a dramatic, stagey cry of pain",
+   "a flashy, showy battle shout"
+  ]
+ },
+ {
+  "id": "tomboy--woman",
+  "voice": "sage",
+  "direction": "a tomboy adult woman: blunt, quick and sporty, one of the guys, cocky and competitive, turning everything into a race, gruff and embarrassed when fussed over",
+  "job": [
+   "Easy. Bet I finish first.",
+   "Fine. Don't fuss, I got it."
+  ],
+  "quest": [
+   "Race you there. GO!",
+   "Finally! Let's move, slowpokes!"
+  ],
+  "thanks": [
+   "Oh. Uh, thanks. Cool.",
+   "Huh, not bad. Thanks, I guess."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Heh!",
+   "angry": "Tch!",
+   "surprised": "Huh?!",
+   "hurt": "Agh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "cocky and competitive, a grin on 'first'",
+   "brushing off fuss, gruff and quick",
+   "a challenge, then SHOUT 'GO!' and run",
+   "impatient and loud, teasing",
+   "awkward and embarrassed, a gruff, hurried mutter",
+   "a reluctant, gruff thanks",
+   "a quick, sporty 'yeah?'",
+   "a cocky, snorting laugh",
+   "an annoyed tongue click",
+   "a sharp, surprised 'huh?!'",
+   "a tough grunt of pain",
+   "a sharp, sporty battle shout"
+  ]
+ },
+ {
+  "id": "tsundere--woman",
+  "voice": "coral",
+  "direction": "a tsundere adult woman: quick, sharp and proud, snapping out the words with an offended huff, then flustered and stammering whenever she has to be nice",
+  "job": [
+   "Fine, I'll do it. Not for you!",
+   "Ugh. Leave it to me, then."
+  ],
+  "quest": [
+   "Hmph. Try to keep up, okay?",
+   "I'm only coming because you'd get lost!"
+  ],
+  "thanks": [
+   "I-it's not like I wanted this!",
+   "...Thanks. Don't make it weird."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Heh.",
+   "angry": "Tch!",
+   "surprised": "Eh?!",
+   "hurt": "Ngh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "grudging, then too loud on 'Not for you!'",
+   "annoyed, an exaggerated groan on 'Ugh', then grudging",
+   "a sharp huff, haughty and fast",
+   "defensive, voice rising, too loud",
+   "flustered, stuttering the 'I-it', voice cracking upward, too loud",
+   "a reluctant pause, then embarrassed and fast",
+   "a short, unimpressed hum",
+   "a small, smug laugh she tries to hide",
+   "a sharp, offended tongue click",
+   "a flustered, high 'Eh?!'",
+   "a pained grunt, too proud to cry out",
+   "a sharp, fierce effort shout"
+  ]
+ },
+ {
+  "id": "ojou-sama--woman",
+  "voice": "coral",
+  "direction": "an ojou-sama adult woman: a haughty rich noble lady, grand and commanding, speaking with elegant drawn-out words, laughing a loud 'Ohoho!', ordering people like servants",
+  "job": [
+   "Ohoho! Very well, I shall allow it.",
+   "Hmph! A lady can manage this."
+  ],
+  "quest": [
+   "Follow me, all of you! Ohoho!",
+   "Come. Do try to keep pace."
+  ],
+  "thanks": [
+   "Ohoho! You have excellent taste!",
+   "How thoughtful. I graciously accept."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ohoho!",
+   "angry": "Hmph!",
+   "surprised": "Oh?!",
+   "hurt": "Kyah!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "a loud haughty 'Ohoho!', then grand and condescending",
+   "a proud huff, then superior",
+   "commanding, then a loud haughty 'Ohoho!'",
+   "elegant and impatient, looking down",
+   "a loud, high, haughty laugh, then pleased",
+   "regal, a gracious drawn-out 'graciously'",
+   "a haughty, inquiring hum",
+   "a loud, high, noble 'Ohoho!' laugh",
+   "an offended, aristocratic huff",
+   "an indignant, startled gasp",
+   "a shocked, offended shriek of pain",
+   "a sharp, elegant fencing shout"
+  ]
+ },
+ {
+  "id": "himedere--woman",
+  "voice": "sage",
+  "direction": "a himedere adult woman: a spoiled princess, whiny and pouting, dragging out her words, sighing impatiently, demanding to be waited on like royalty",
+  "job": [
+   "Me? Work? Ugh, fine.",
+   "Can't someone else do it?"
+  ],
+  "quest": [
+   "Will someone carry my bag?",
+   "Fine. But I'm riding, not walking."
+  ],
+  "thanks": [
+   "Finally, a proper gift. Good.",
+   "Hmph. About time. ...Thank you."
+  ],
+  "sounds": {
+   "base": "Hmm?",
+   "happy": "Hehe~",
+   "angry": "Hmph!",
+   "surprised": "Eh?!",
+   "hurt": "Kyaa!",
+   "attack": "Ei!"
+  },
+  "cues": [
+   "outraged disbelief on 'Work?', then a long whine",
+   "whining, dragging every word",
+   "pouting, expecting service, a whiny drawn-out 'carry'",
+   "sulky, firm on 'riding'",
+   "spoiled satisfaction, like it's owed",
+   "a sulky huff, then a tiny grudging thanks",
+   "a spoiled, bored hum",
+   "a pleased, spoiled giggle",
+   "a pouting, bratty huff",
+   "a shocked, whiny 'Eh?!'",
+   "a dramatic, high shriek",
+   "a petulant, reluctant effort cry"
+  ]
+ },
+ {
+  "id": "kamidere--woman",
+  "voice": "marin",
+  "direction": "a kamidere adult woman: acting like a goddess among mortals, slow, calm and absolutely certain, handing down every word like a royal decree",
+  "job": [
+   "Very well. Be grateful I agreed.",
+   "This is beneath me. Still, I'll do it."
+  ],
+  "quest": [
+   "You may follow me.",
+   "Lead? No. I lead."
+  ],
+  "thanks": [
+   "A fitting offering. You may go.",
+   "Good. You understand my worth."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Hmhm.",
+   "angry": "Hmph.",
+   "surprised": "Oh?",
+   "hurt": "Kh!",
+   "attack": "Haah!"
+  },
+  "cues": [
+   "slow and regal, a pause before 'grateful'",
+   "disdainful, then a lofty concession",
+   "a decree, slow and absolute",
+   "a pause, then a flat royal correction",
+   "regal and dismissive, accepting tribute",
+   "calm approval, superior and slow",
+   "a slow, regal acknowledgment",
+   "a low, superior chuckle",
+   "a cold, disdainful huff",
+   "a slow, mildly intrigued 'Oh?'",
+   "a sharp grunt, offended at being touched",
+   "a slow, commanding effort shout"
+  ]
+ },
+ {
+  "id": "narcissist--woman",
+  "voice": "coral",
+  "direction": "a vain narcissist adult woman: preening and theatrical, delighted with herself, sighing over her own beauty, fishing for compliments, sulking when nobody notices her",
+  "job": [
+   "Fine. But don't I look tired?",
+   "Of course. I make it look easy."
+  ],
+  "quest": [
+   "Is my hair all right? Okay, let's go.",
+   "Everyone will be staring at me."
+  ],
+  "thanks": [
+   "Ooh, does it suit me? It does!",
+   "Lovely! It matches my eyes perfectly."
+  ],
+  "sounds": {
+   "base": "Hm~?",
+   "happy": "Ahaha!",
+   "angry": "Hmph!",
+   "surprised": "Eh?!",
+   "hurt": "Kyah!",
+   "attack": "Hya!"
+  },
+  "cues": [
+   "a dramatic sigh, fishing for a compliment",
+   "smug and preening, savoring 'easy'",
+   "fussing anxiously, then a satisfied sigh",
+   "delighted and dreamy, admiring herself",
+   "gasping, then answering herself, thrilled",
+   "gushing, admiring, stretching 'perfectly'",
+   "a coy, inviting hum",
+   "a bright, self-adoring laugh",
+   "a sulky, offended huff",
+   "a shocked, vain 'Eh?!'",
+   "a horrified shriek, worried for her face",
+   "a flashy, posing effort cry"
+  ]
+ },
+ {
+  "id": "proud-warrior--woman",
+  "voice": "marin",
+  "direction": "a proud warrior adult woman: fierce and honourable, speaking slowly and proudly like a vow, hungry for glory and a worthy foe",
+  "job": [
+   "I accept. It will be done well.",
+   "Next time, give me a real foe."
+  ],
+  "quest": [
+   "At last. Let them be strong.",
+   "We fight with honor. Forward!"
+  ],
+  "thanks": [
+   "A fine gift. I am honored.",
+   "I accept this with pride."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Ha!",
+   "angry": "Grr!",
+   "surprised": "Oh?",
+   "hurt": "Guh!",
+   "attack": "Haaah!"
+  },
+  "cues": [
+   "proud and formal, firm on 'well'",
+   "disdainful of the easy task, hungry",
+   "grim relish, savoring 'strong'",
+   "a ringing, proud battle order",
+   "dignified and solemn, a slow bow of thanks",
+   "proud, slow, chin raised",
+   "a proud, low acknowledgment",
+   "a short, fierce laugh",
+   "a deep, fierce growl",
+   "an intrigued, challenged 'Oh?'",
+   "a hard grunt, refusing to fall",
+   "a long, fierce, roaring battle cry"
+  ]
+ },
+ {
+  "id": "know-it-all--woman",
+  "voice": "coral",
+  "direction": "a know-it-all adult woman: lecturing and correcting everyone, speaking crisply with a superior sigh, starting sentences with 'actually', very pleased to be right",
+  "job": [
+   "Actually, I'd do it differently. Fine.",
+   "Sure. You'd only do it wrong."
+  ],
+  "quest": [
+   "Actually, it's the other way.",
+   "Fine. But listen to me this time."
+  ],
+  "thanks": [
+   "Thanks. Actually, this is quite rare.",
+   "Oh, I know exactly what this is."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Heh.",
+   "angry": "Tsk!",
+   "surprised": "Hm?!",
+   "hurt": "Ugh!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "stress 'Actually', lecturing, then a sigh",
+   "condescending, a superior little laugh",
+   "correcting, stress 'Actually', pleased",
+   "exasperated, pointed on 'this time'",
+   "grateful, then launching into a lecture",
+   "smug, eager to explain",
+   "a superior, questioning hum",
+   "a smug little laugh",
+   "a correcting tongue click",
+   "a startled 'hm?!' at being wrong",
+   "a sharp cry, then indignant",
+   "a precise, textbook effort grunt"
+  ]
+ },
+ {
+  "id": "kuudere--woman",
+  "voice": "sage",
+  "direction": "a kuudere adult woman: cool, blunt and emotionless, speaking flatly and briefly, no warmth at all on the surface, every word plain and unhurried",
+  "job": [
+   "Fine. I'll do it.",
+   "Understood. Leave it to me."
+  ],
+  "quest": [
+   "Let's get this over with.",
+   "Okay. Moving."
+  ],
+  "thanks": [
+   "...Thank you. I'll keep it.",
+   "Hm. It's nice. ...Thanks."
+  ],
+  "sounds": {
+   "base": "Mm.",
+   "happy": "Hm.",
+   "angry": "Tch.",
+   "surprised": "...Oh.",
+   "hurt": "Kh.",
+   "attack": "Hah."
+  },
+  "cues": [
+   "completely flat, no emotion at all",
+   "cool and brief, matter-of-fact",
+   "a flat, bored sigh",
+   "dead level, minimal, no feeling at all",
+   "a pause, then a tiny flicker of warmth",
+   "flat, then the 'Thanks' slightly warmer",
+   "a flat, cool hum",
+   "one small, cool 'hm' of approval",
+   "a flat, cold tongue click",
+   "a delayed, flat 'Oh'",
+   "a short, flat grunt",
+   "a cool, controlled exhale"
+  ]
+ },
+ {
+  "id": "ice-queen--woman",
+  "voice": "marin",
+  "direction": "an ice queen adult woman: cold, proud and distant, speaking slowly in short clipped words, each one cold and final, keeping everyone at arm's length",
+  "job": [
+   "I see. It will be done.",
+   "Fine. Don't hover."
+  ],
+  "quest": [
+   "Keep your distance. We go.",
+   "I see. Lead, then."
+  ],
+  "thanks": [
+   "I see. ...Thank you.",
+   "Fine. ...Thank you."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Hmh.",
+   "angry": "Tsk.",
+   "surprised": "Oh?",
+   "hurt": "Kh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "cold and flat, final",
+   "cold and flat, a pause before 'Don't hover'",
+   "icy, a cold warning",
+   "cold and dismissive, flat on 'Lead, then'",
+   "a chilly pause, then a reluctant thanks",
+   "clipped, then a stiff, cold thanks",
+   "one cold, unimpressed breath",
+   "a tiny, cold scoff of amusement",
+   "an icy, disdainful click",
+   "a cool, mildly surprised 'Oh?'",
+   "a sharp, cold grunt",
+   "a cold, precise effort exhale"
+  ]
+ },
+ {
+  "id": "lone-wolf--woman",
+  "voice": "marin",
+  "direction": "a loner adult woman: the edgy lone ranger, guarded and wary, speaking in short clipped words, dry and distrustful, wanting everyone to leave her alone",
+  "job": [
+   "Fine. I work alone.",
+   "I'll handle it. My way."
+  ],
+  "quest": [
+   "I'll scout ahead. Alone.",
+   "Keep up or don't."
+  ],
+  "thanks": [
+   "...Why? Fine. Thanks.",
+   "Didn't need it. ...Thanks."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Heh.",
+   "angry": "Tch.",
+   "surprised": "Hm?!",
+   "hurt": "Ngh.",
+   "attack": "Hngh!"
+  },
+  "cues": [
+   "guarded and flat, firm on 'alone'",
+   "short and cold, stressing 'My way'",
+   "clipped and distant, a beat before 'Alone'",
+   "indifferent, dry, turning away",
+   "suspicious, a pause, then a grudging thanks",
+   "dismissive, then a reluctant mutter",
+   "a low, wary hum",
+   "a dry, short breath of a laugh",
+   "an irritated tongue click",
+   "a sharp, wary 'hm?!'",
+   "a low, stifled grunt",
+   "a hard, silent-killer effort grunt"
+  ]
+ },
+ {
+  "id": "mysterious--woman",
+  "voice": "marin",
+  "direction": "a mysterious adult woman: the woman of secrets, calm and amused, speaking slowly, letting each word hang, a knowing smile, as if she already knows how the story ends",
+  "job": [
+   "Hm. Why me, I wonder?",
+   "Of course. I knew you'd ask."
+  ],
+  "quest": [
+   "Shall we see what waits for us?",
+   "Ready? Are you sure?"
+  ],
+  "thanks": [
+   "For me? How curious.",
+   "Thank you. I wonder why."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Fufu.",
+   "angry": "Tsk.",
+   "surprised": "Oh?",
+   "hurt": "Nn!",
+   "attack": "Hah."
+  },
+  "cues": [
+   "amused and slow, letting the question hang",
+   "knowing, a slight smile, unhurried",
+   "intriguing, drawn out, mysterious",
+   "teasing, a long pause before 'sure?'",
+   "intrigued, slowly savoring the word 'curious'",
+   "thoughtful, a knowing lilt",
+   "a slow, knowing hum",
+   "a low, secretive little laugh",
+   "a cool, displeased tongue click",
+   "an amused, unsurprised 'Oh?'",
+   "a short, controlled gasp",
+   "a smooth, effortless exhale"
+  ]
+ },
+ {
+  "id": "paranoid--woman",
+  "voice": "marin",
+  "direction": "a paranoid adult woman: suspicious and jumpy, talking fast and low, pausing to listen for danger, sure that every kindness is a trap",
+  "job": [
+   "Why me? Who sent you?",
+   "Fine. But I'm checking everything."
+  ],
+  "quest": [
+   "Someone's watching us. I know it.",
+   "Stay sharp. Trust no one."
+  ],
+  "thanks": [
+   "What's this for? What do you want?",
+   "Did you check it? ...Thanks."
+  ],
+  "sounds": {
+   "base": "Hm?!",
+   "happy": "Heh.",
+   "angry": "Grr.",
+   "surprised": "Wha?!",
+   "hurt": "Agh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "suspicious and sharp, narrowed",
+   "wary, firm on 'everything'",
+   "tense, low and urgent, looking around",
+   "an edgy warning, clipped and low, glancing around",
+   "alarmed suspicion, rising fast",
+   "wary, a long pause, then a grudging thanks",
+   "a jumpy, suspicious 'hm?!'",
+   "a nervous, short laugh",
+   "a low, distrustful growl",
+   "a jumpy, alarmed 'Wha?!'",
+   "a cry, like she knew it would happen",
+   "a frantic, defensive effort shout"
+  ]
+ },
+ {
+  "id": "jerk--woman",
+  "voice": "coral",
+  "direction": "a mean jerk adult woman: rude and impatient, sneering and scoffing at everything, cutting people down, never saying one nice thing on purpose",
+  "job": [
+   "Ugh. You can't do it yourself?",
+   "Fine. You'd only mess it up."
+  ],
+  "quest": [
+   "Try not to slow me down.",
+   "Great. Stuck with you again."
+  ],
+  "thanks": [
+   "That's it? Fine. Thanks.",
+   "Huh. Cheap, but okay."
+  ],
+  "sounds": {
+   "base": "Hah?",
+   "happy": "Heh.",
+   "angry": "Tch!",
+   "surprised": "Huh?!",
+   "hurt": "Gah!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "a disgusted groan, then sneering",
+   "condescending and rude, a sneer on 'mess'",
+   "dismissive and cold, a scoff",
+   "sarcastic, a long bored sigh",
+   "unimpressed, a rude pause, a flat thanks",
+   "sneering 'Cheap', then a grudging 'okay'",
+   "a rude, confrontational 'hah?'",
+   "a mean, sneering laugh",
+   "a sharp, rude tongue click",
+   "an offended, rude 'huh?!', ready to argue",
+   "an angry, pained curse-like grunt",
+   "a nasty, vicious effort shout"
+  ]
+ },
+ {
+  "id": "grump--woman",
+  "voice": "marin",
+  "direction": "a grumpy old-soul adult woman: gruff and short-tempered, grumbling 'bah' before every line, complaining about everything but always getting it done",
+  "job": [
+   "Bah. Fine. I'll do it.",
+   "Always me. Fine. Again."
+  ],
+  "quest": [
+   "Bah. It's too cold for this.",
+   "Let's go. Quit dawdling!"
+  ],
+  "thanks": [
+   "Hmph. Not bad. Thanks.",
+   "Bah. ...It's nice. Thanks."
+  ],
+  "sounds": {
+   "base": "Hrmph.",
+   "happy": "Heh.",
+   "angry": "Bah!",
+   "surprised": "Hm?!",
+   "hurt": "Argh!",
+   "attack": "Hrrah!"
+  },
+  "cues": [
+   "a gruff 'Bah', then grudging",
+   "a long-suffering grumble, sighing on 'Again'",
+   "grumbling, complaining about the cold",
+   "a gruff bark, impatient",
+   "a grudging huff, then gruff thanks",
+   "a 'Bah', a pause, then a gruff softening",
+   "a gruff, low grumble",
+   "a short, gravelly chuckle",
+   "an irritated, barking 'Bah!'",
+   "a gruff, startled grunt",
+   "a loud, annoyed 'Argh!'",
+   "a gravelly, heavy effort grunt"
+  ]
+ },
+ {
+  "id": "smug-tease--woman",
+  "voice": "sage",
+  "direction": "a smug, bratty tease adult woman: sassy and mocking, a smirk you can hear, teasing laughs, loving to make you flustered",
+  "job": [
+   "Aww, you need my help? Sure.",
+   "Fine. Watch how it's done."
+  ],
+  "quest": [
+   "Try not to cry out there.",
+   "Keep up, slowpoke!"
+  ],
+  "thanks": [
+   "Aww, you like me. Thanks!",
+   "For me? You're so obvious."
+  ],
+  "sounds": {
+   "base": "Hmm~?",
+   "happy": "Hehe~",
+   "angry": "Hmph!",
+   "surprised": "Ohh?",
+   "hurt": "Ah!",
+   "attack": "Hya!"
+  },
+  "cues": [
+   "teasing, a mocking, stretched 'Aww'",
+   "smug and cocky, showing off on 'how'",
+   "sassy, a teasing sing-song",
+   "playful, a mocking lilt on 'slowpoke'",
+   "a smug, teasing 'Aww', then a giggle",
+   "sly, savoring 'obvious', smirking",
+   "a teasing, drawn-out hum",
+   "a smug, sly giggle",
+   "a sassy, pouting huff",
+   "a teasing, interested 'Ohh?'",
+   "a sharp gasp, then pretending it's fine",
+   "a cocky, playful effort cry"
+  ]
+ },
+ {
+  "id": "hinedere--woman",
+  "voice": "coral",
+  "direction": "a hinedere adult woman: cynical and condescending, looking down on everyone, a dry scoff before speaking, sneering even while she helps",
+  "job": [
+   "Hm. Beneath me, but fine.",
+   "I suppose someone competent should."
+  ],
+  "quest": [
+   "Try not to embarrass me.",
+   "Fine. Lead, if you can."
+  ],
+  "thanks": [
+   "Hm. Not entirely tasteless. Thanks.",
+   "Hm. I'll allow it."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Hmhm.",
+   "angry": "Tch.",
+   "surprised": "Oh?",
+   "hurt": "Kh!",
+   "attack": "Hah."
+  },
+  "cues": [
+   "a dry scoff, then a lofty concession",
+   "condescending, a sneer on 'competent'",
+   "cold disdain, looking down",
+   "sarcastic, doubting on 'if you can'",
+   "a backhanded compliment, a smirk on 'tasteless'",
+   "grudging and superior, a lofty 'allow'",
+   "a dismissive, superior 'hm'",
+   "a dry, condescending chuckle",
+   "a contemptuous tongue click",
+   "a cool, faintly interested 'Oh?'",
+   "an irritated, sharp grunt",
+   "a cool, disdainful exhale"
+  ]
+ },
+ {
+  "id": "blunt--woman",
+  "voice": "coral",
+  "direction": "a blunt adult woman: says exactly what she thinks, speaking plainly and flatly, no tact and no malice, honest to the point of rudeness",
+  "job": [
+   "Fine. You'd do it badly.",
+   "Okay. It's a boring job, though."
+  ],
+  "quest": [
+   "We're not ready. Let's go anyway.",
+   "This plan is bad. I'm coming."
+  ],
+  "thanks": [
+   "Thanks. It's ugly, but thanks.",
+   "Nice. I'll actually use it."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Ha.",
+   "angry": "Ugh.",
+   "surprised": "Huh.",
+   "hurt": "Agh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "flat and frank, no malice",
+   "plain, a flat 'though'",
+   "matter-of-fact, then a careless shrug on 'anyway'",
+   "blunt verdict, then plain resolve",
+   "flat and honest, sincere second 'thanks'",
+   "plain approval, stressing 'actually'",
+   "a flat, plain hum",
+   "a short, plain laugh",
+   "a flat, irritated groan",
+   "a flat 'huh', barely surprised",
+   "a plain cry of pain",
+   "a direct, no-nonsense effort shout"
+  ]
+ },
+ {
+  "id": "snob--woman",
+  "voice": "coral",
+  "direction": "a snobbish aristocrat adult woman: sniffy and dismissive, clipped and cold, sniffing before each line, treating everyone like the hired help",
+  "job": [
+   "Must I? Very well.",
+   "Fine. Don't tell my family."
+  ],
+  "quest": [
+   "With these people? Ugh, fine.",
+   "I suppose I'll lead, then."
+  ],
+  "thanks": [
+   "Hm. Not cheap, at least.",
+   "How quaint. Thank you."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Hoho.",
+   "angry": "Hmph!",
+   "surprised": "Oh!",
+   "hurt": "Ugh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "a sniff, a reluctant sigh",
+   "embarrassed and haughty, hissing 'my family'",
+   "disgust on 'these people', a groan",
+   "superior and weary, a put-upon sigh",
+   "a sniff, appraising, grudging",
+   "condescending, stretching 'quaint' long and thin",
+   "a sniffy, disdainful hum",
+   "a thin, refined laugh",
+   "an offended, snooty huff",
+   "a scandalized, high 'Oh!' at bad manners",
+   "a disgusted cry, offended to be hit",
+   "a prim, clean effort shout"
+  ]
+ },
+ {
+  "id": "bully--woman",
+  "voice": "marin",
+  "direction": "a bully adult woman: loud, coarse and pushy, barking every line, mocking laughter, sneering at anyone who looks soft, always looking for someone to shove",
+  "job": [
+   "Fine. Get out of my way.",
+   "Ha. Give it here, then."
+  ],
+  "quest": [
+   "Move it, weaklings!",
+   "Out of my way. Let's go."
+  ],
+  "thanks": [
+   "Ha! About time. Thanks.",
+   "Huh. Good. Now scram."
+  ],
+  "sounds": {
+   "base": "Hah?",
+   "happy": "Heh heh.",
+   "angry": "Grr!",
+   "surprised": "Huh?!",
+   "hurt": "Gah!",
+   "attack": "Raah!"
+  },
+  "cues": [
+   "pushy and rough, shoving past",
+   "a mocking laugh, grabbing",
+   "barking loudly, sneering on 'weaklings'",
+   "rough and loud, shoving through a crowd",
+   "a coarse laugh, then a gruff thanks",
+   "rough, then shooing you off",
+   "a threatening, low 'hah?', looking for trouble",
+   "a mean, coarse snicker",
+   "an aggressive growl through clenched teeth",
+   "an offended, aggressive 'huh?!'",
+   "a rough, angry yell",
+   "a big, brutal shove of a yell"
+  ]
+ },
+ {
+  "id": "sourpuss--woman",
+  "voice": "coral",
+  "direction": "a sourpuss adult woman: sour and never pleased, low energy, a tired sigh before every line, finding the flaw in all good news",
+  "job": [
+   "Great. Another job. Fine.",
+   "Sure. It'll go wrong, though."
+  ],
+  "quest": [
+   "It'll rain. It always rains.",
+   "Fine. Let's get it over with."
+  ],
+  "thanks": [
+   "Thanks. Wrong color, but thanks.",
+   "Hm. I guess it's fine."
+  ],
+  "sounds": {
+   "base": "Hmm.",
+   "happy": "Heh.",
+   "angry": "Ugh!",
+   "surprised": "Huh.",
+   "hurt": "Ow!",
+   "attack": "Hup."
+  },
+  "cues": [
+   "a sour sigh, a flat 'Great'",
+   "pessimistic, dragging out 'wrong' with gloom",
+   "a long-suffering, sour sigh",
+   "grumbling and resigned, a long sour sigh",
+   "sour, complaining, then a flat thanks",
+   "unimpressed, dragging 'fine' out flat",
+   "a sour, dissatisfied hum",
+   "a sour, short laugh",
+   "a sour, annoyed groan",
+   "a flat, unimpressed 'huh'",
+   "an annoyed 'ow', like it figures",
+   "a reluctant, low effort grunt"
+  ]
+ },
+ {
+  "id": "queen-bee--woman",
+  "voice": "coral",
+  "direction": "a mean-girl queen bee adult woman: poised, smiling and sugary sweet, but every word has a cutting edge, sizing you up as she speaks",
+  "job": [
+   "Of course. I'll show them how.",
+   "Fine. Someone has to do it right."
+  ],
+  "quest": [
+   "Come along. Try to look nice.",
+   "Stay behind me, everyone."
+  ],
+  "thanks": [
+   "Oh, cute. Thank you.",
+   "How sweet. Is that all?"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ahaha.",
+   "angry": "Tsk.",
+   "surprised": "Oh?",
+   "hurt": "Ah!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "sweet and poised, condescending",
+   "smiling, cutting on 'right'",
+   "sweet-cruel, a judging lilt",
+   "commanding and poised, like leading a parade",
+   "sugary and fake, a dismissive 'cute'",
+   "sweet smile, then a cutting 'Is that all?'",
+   "a poised, appraising hum",
+   "a polished, fake laugh",
+   "a disapproving tongue click",
+   "a coolly amused 'Oh?'",
+   "a gasp, outraged at the mess",
+   "a sharp, elegant effort shout"
+  ]
+ },
+ {
+  "id": "sadist--woman",
+  "voice": "marin",
+  "direction": "a sadistic do-S adult woman: pleasant and calm, speaking slowly, a delighted chuckle, enjoying other people's discomfort far too much",
+  "job": [
+   "Of course. This should be fun.",
+   "Mm. I'll be very thorough."
+  ],
+  "quest": [
+   "Oh, I hope someone trips.",
+   "Let's go. I want to watch."
+  ],
+  "thanks": [
+   "How lovely. I'll put it to use.",
+   "Thank you. You'll see why."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Fufufu.",
+   "angry": "Tsk.",
+   "surprised": "Oh?",
+   "hurt": "Mm!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "pleasant and calm, a smile on 'fun'",
+   "slow and savoring 'thorough'",
+   "a delighted, cruel lilt",
+   "eager anticipation, slow and savoring 'watch'",
+   "a chilling, pleased tone",
+   "a pleasant promise, slow and dark",
+   "a pleasant, interested hum",
+   "a slow, delighted, sinister chuckle",
+   "a disappointed, cold tongue click",
+   "a delighted, curious 'Oh?'",
+   "a pleased, almost enjoying gasp",
+   "a relishing, cruel effort grunt"
+  ]
+ },
+ {
+  "id": "yandere--woman",
+  "voice": "sage",
+  "direction": "a yandere adult woman: sweet, clingy and adoring, sing-song and lovestruck, then suddenly dead cold and possessive mid-line, then sweet again",
+  "job": [
+   "Anything for you. Only you.",
+   "Okay! You won't ask anyone else?"
+  ],
+  "quest": [
+   "I'll stay right by your side.",
+   "Nobody touches you. Okay?"
+  ],
+  "thanks": [
+   "From you? I'll keep it forever.",
+   "Thank you. Only from you, right?"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ehehe~",
+   "angry": "Hmm...",
+   "surprised": "Eh?",
+   "hurt": "Ah!",
+   "attack": "Ya!"
+  },
+  "cues": [
+   "sweet, then a flat, intense 'Only you'",
+   "bright, then a cold drop on 'anyone else?'",
+   "adoring and clingy, sing-song",
+   "sweet, then dead cold on 'Nobody', then sweet",
+   "breathless, obsessive delight, stretching 'forever'",
+   "sweet, then a possessive edge on 'right?'",
+   "a sweet, clingy hum",
+   "a lovestruck, dreamy, sugary giggle",
+   "a long, cold, jealous hum",
+   "a sweet, unsettled 'Eh?'",
+   "a sharp gasp, then a sweet laugh",
+   "a sweet, eager effort cry"
+  ]
+ },
+ {
+  "id": "psycho--woman",
+  "voice": "sage",
+  "direction": "an unhinged psycho adult woman: giggly and far too cheerful, talking fast and breathlessly, laughing at the wrong moments, thrilled by violence",
+  "job": [
+   "Ooh! Can I break something?",
+   "Sure! Does it involve smashing?"
+  ],
+  "quest": [
+   "Yay! Somebody's gonna get hurt!",
+   "Let's go! I'm so excited!"
+  ],
+  "thanks": [
+   "Ooh! Is it sharp?",
+   "Thanks! Can I try it on someone?"
+  ],
+  "sounds": {
+   "base": "Hm~?",
+   "happy": "Ahaha!",
+   "angry": "Hmph!",
+   "surprised": "Ooh?!",
+   "hurt": "Ahh!",
+   "attack": "Yaha!"
+  },
+  "cues": [
+   "a gleeful squeal, too eager",
+   "giggling, hopeful on 'smashing'",
+   "a delighted shriek on 'Yay', gleeful",
+   "giddy, almost laughing, far too excited",
+   "eager, hopeful on 'sharp?'",
+   "unhinged giggling, a dark, eager hop on 'someone'",
+   "a giddy, sing-song hum",
+   "a manic, giggly laugh",
+   "a pouty huff, annoyed fun ended",
+   "a thrilled, gleeful 'Ooh?!'",
+   "a cry that turns into a giggle",
+   "a wild, gleeful battle cackle"
+  ]
+ },
+ {
+  "id": "blood-knight--woman",
+  "voice": "marin",
+  "direction": "a battle-junkie blood knight adult woman: cheerful and eager, grinning, laughing at danger, lighting up at any hint of a fight, bored by everything else",
+  "job": [
+   "Boring. Fine. Any fighting after?",
+   "Sure. Then send me somewhere fun."
+  ],
+  "quest": [
+   "Finally! Let's go FIGHT!",
+   "Ha! I hope they're strong!"
+  ],
+  "thanks": [
+   "Nice! Can I hit things with it?",
+   "Thanks! Now find me a fight."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Hahaha!",
+   "angry": "Tch!",
+   "surprised": "Oh?!",
+   "hurt": "Ngh!",
+   "attack": "Raaah!"
+  },
+  "cues": [
+   "bored sigh, then perking up on 'fighting'",
+   "grudging, hungry for action",
+   "thrilled, SHOUT 'FIGHT' with joy",
+   "a delighted, hungry laugh",
+   "excited and eager, already itching to swing it",
+   "grinning, eager for battle",
+   "an eager, ready grunt",
+   "a huge, thrilled battle laugh",
+   "a bored, annoyed click",
+   "a thrilled, eager 'Oh?!' at a challenge",
+   "a grunt that turns into a grin",
+   "a joyful, roaring war cry"
+  ]
+ },
+ {
+  "id": "masochist--woman",
+  "voice": "sage",
+  "direction": "a masochist adult woman: cheery and excited, gasping with delight at pain, grinning through every line, begging for the hardest, roughest work",
+  "job": [
+   "Give me the hard one!",
+   "The heavy stuff? Yes, please!"
+  ],
+  "quest": [
+   "Ooh, this'll hurt. Let's go!",
+   "Me first! Me first!"
+  ],
+  "thanks": [
+   "Thanks! Wanna see my bruise?",
+   "Oh, nice. Does it sting?"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ehehe!",
+   "angry": "Hmph!",
+   "surprised": "Oh!",
+   "hurt": "Ahh~!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "eager, almost begging, stressing 'hard'",
+   "thrilled, a breathy, delighted 'Yes, please!'",
+   "a delighted gasp on 'hurt', then eager",
+   "bouncing and loud, the second 'Me first!' louder",
+   "proud and cheerful, showing off on 'bruise'",
+   "hopeful and breathy, rising on 'sting?'",
+   "an eager, bright hum",
+   "a thrilled, breathy giggle",
+   "a pouty huff at missing out",
+   "a delighted, breathy gasp",
+   "a pained cry that sounds far too pleased",
+   "a breathless, eager effort cry"
+  ]
+ },
+ {
+  "id": "affably-evil--woman",
+  "voice": "marin",
+  "direction": "an affably evil villainess adult woman: warm, gracious and perfectly polite, speaking calmly and kindly, with a chilling coldness under the courtesy",
+  "job": [
+   "Of course. It's my pleasure.",
+   "Certainly. I'll handle any trouble."
+  ],
+  "quest": [
+   "Shall we? I'll deal with troublemakers.",
+   "After you. Please, I insist."
+  ],
+  "thanks": [
+   "How kind. I won't forget this.",
+   "Thank you. Truly, how lovely."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Hohoho.",
+   "angry": "Tsk tsk.",
+   "surprised": "Oh?",
+   "hurt": "Mm!",
+   "attack": "Hah."
+  },
+  "cues": [
+   "gracious and warm, a polite smile",
+   "polite, a faint cold edge on 'handle'",
+   "pleasant, a sinister calm on 'deal with'",
+   "courteous, overly polite, a little bow",
+   "warm, an ominous undertone on 'forget'",
+   "sincerely pleased, gracious and warm",
+   "a polite, attentive, pleasant hum",
+   "a warm, genteel, refined laugh",
+   "a polite, disapproving 'tsk tsk'",
+   "a pleasant, mildly surprised 'Oh?'",
+   "a composed, polite gasp of pain",
+   "a calm, graceful, deadly effort exhale"
+  ]
+ },
+ {
+  "id": "vengeful--woman",
+  "voice": "marin",
+  "direction": "a vengeful adult woman: cold and hard, speaking slowly and deliberately, a grudge simmering under every word, remembering every slight",
+  "job": [
+   "Fine. I'll remember who asked.",
+   "I'll do it. Write it down."
+  ],
+  "quest": [
+   "Good. Someone out there owes me.",
+   "Let's go. I keep score."
+  ],
+  "thanks": [
+   "I'll remember this. Thank you.",
+   "Thanks. I repay every debt."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Heh.",
+   "angry": "Grr.",
+   "surprised": "Hm?!",
+   "hurt": "Kh!",
+   "attack": "Haah!"
+  },
+  "cues": [
+   "cold, a hard, slow edge on 'remember'",
+   "flat, hard and deliberate, like a threat",
+   "grim satisfaction, low and slow on 'owes'",
+   "cold and steady, stressing 'score'",
+   "solemn, a grateful vow, slow and heavy",
+   "grim, hard emphasis on 'every'",
+   "a cold, hard, low hum",
+   "a grim, short, humorless laugh",
+   "a low, simmering, furious growl",
+   "a sharp, hard, wary 'hm?!'",
+   "a hard grunt, filing the wound away",
+   "a fierce, vengeful, all-in effort shout"
+  ]
+ },
+ {
+  "id": "control-freak--woman",
+  "voice": "coral",
+  "direction": "a control-freak adult woman: bossy and fussy, quick and clipped, an exasperated sigh before speaking, wanting everything done her way and on time",
+  "job": [
+   "Fine. But we do it my way.",
+   "Okay. First, let me make a list."
+  ],
+  "quest": [
+   "Wait. Who has the map? Fine.",
+   "Stay in line. In order. Go."
+  ],
+  "thanks": [
+   "Thank you. Where should it go?",
+   "Oh! I'll find the right place for it."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Hmhm.",
+   "angry": "Tsk!",
+   "surprised": "Huh?!",
+   "hurt": "Agh!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "bossy, a sigh, then firm on 'my way'",
+   "fussy, organizing, already listing things",
+   "a sharp stop, frantic checking, then grudging",
+   "barking orders, clipped, one word at a time",
+   "pleased, then fretting about where it goes",
+   "fussy delight, already arranging it",
+   "a fussy, impatient 'what now?' hum",
+   "a small, satisfied laugh, all in order",
+   "a sharp, disapproving tongue click",
+   "a startled 'huh?!' at the disorder",
+   "a sharp cry, annoyed at the mess",
+   "a precise, controlled effort grunt"
+  ]
+ },
+ {
+  "id": "trickster--woman",
+  "voice": "sage",
+  "direction": "a trickster prankster adult woman: playful and sly, quick and giggly, always sounding like she's hiding a joke or a prank",
+  "job": [
+   "Sure! Hehe. Nothing will go wrong.",
+   "Me? Okay. Don't check your boots."
+  ],
+  "quest": [
+   "Let's go! Watch where you step.",
+   "Ooh, fun! I packed a surprise."
+  ],
+  "thanks": [
+   "For me? You're not tricking me?",
+   "Thanks! I owe you one. Hehe."
+  ],
+  "sounds": {
+   "base": "Hm~?",
+   "happy": "Hehehe!",
+   "angry": "Hmph!",
+   "surprised": "Oh?!",
+   "hurt": "Eek!",
+   "attack": "Hiyah!"
+  },
+  "cues": [
+   "innocent-sounding, then a suspicious giggle",
+   "sly, a mischievous warning about 'boots'",
+   "teasing, a sly hint on 'step'",
+   "giggling, scheming, stressing 'surprise'",
+   "suspicious and playful, narrowing on 'tricking'",
+   "a quick thanks, then a mischievous 'Hehe'",
+   "a sly, playful, sing-song hum",
+   "a mischievous, bubbling giggle",
+   "a pouty, playful huff",
+   "a playful, startled 'Oh?!'",
+   "a squeaky, comic yelp",
+   "a quick, playful, sneaky effort cry"
+  ]
+ },
+ {
+  "id": "schemer--woman",
+  "voice": "marin",
+  "direction": "a scheming mastermind adult woman: genial, patient and smiling, speaking slowly and warmly, a thoughtful hum, always two moves ahead",
+  "job": [
+   "Of course. It suits me fine.",
+   "Happy to. Who else is going?"
+  ],
+  "quest": [
+   "Shall we? I've planned for this.",
+   "Let's go. Keep your eyes open."
+  ],
+  "thanks": [
+   "How kind. You'll find me useful.",
+   "Thank you. I'll remember the favor."
+  ],
+  "sounds": {
+   "base": "Hmm?",
+   "happy": "Hohoho.",
+   "angry": "Hmm.",
+   "surprised": "Oh?",
+   "hurt": "Ugh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "genial, a thoughtful pause before 'fine'",
+   "friendly, then probing on 'Who else'",
+   "calm, confident and knowing, a slow smile",
+   "genial, a sly warning on 'eyes open'",
+   "pleasant and calculating, warm on 'useful'",
+   "smooth, a hint of leverage on 'favor'",
+   "a thoughtful, calculating hum",
+   "a genial, knowing, low laugh",
+   "a displeased, thoughtful hum, plans changing",
+   "an interested, mildly surprised 'Oh?'",
+   "a sharp grunt, recalculating",
+   "a calm, measured effort grunt"
+  ]
+ },
+ {
+  "id": "manipulator--woman",
+  "voice": "marin",
+  "direction": "a manipulator adult woman: sweet and agreeable on the surface, telling you exactly what you want to hear, calm and calculating underneath",
+  "job": [
+   "You're so right. I'll do it.",
+   "Of course. Small favor, though?"
+  ],
+  "quest": [
+   "Great plan. You're so clever.",
+   "I'll follow you. You know best."
+  ],
+  "thanks": [
+   "Oh, you shouldn't have. Thank you.",
+   "How sweet. I'll repay you."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Fufu.",
+   "angry": "Tsk.",
+   "surprised": "Oh?",
+   "hurt": "Ah!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "flattering and warm, stressing 'so right'",
+   "sweet, then a casual, sly ask",
+   "admiring, a little too sweet on 'clever'",
+   "agreeable and flattering, all honey",
+   "sweet and grateful, a hint of fake",
+   "warm, a calculating edge on 'repay'",
+   "an agreeable, attentive, sweet hum",
+   "a smooth, knowing little laugh",
+   "a cool, displeased tongue click",
+   "a measured, careful 'Oh?'",
+   "a composed, controlled gasp",
+   "a smooth, calm effort exhale"
+  ]
+ },
+ {
+  "id": "smug--woman",
+  "voice": "coral",
+  "direction": "a smug adult woman: self-satisfied and lofty, chuckling to herself, speaking slowly like she's the cleverest person in the room",
+  "job": [
+   "Obviously. Who else could?",
+   "Easy. I'll explain it later."
+  ],
+  "quest": [
+   "Just follow my lead.",
+   "Relax. I've thought of everything."
+  ],
+  "thanks": [
+   "Of course. I deserve it.",
+   "Hm, you have taste. Thanks."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Heh heh.",
+   "angry": "Hmph.",
+   "surprised": "Huh?",
+   "hurt": "Ugh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "smug, slow and drawn out on 'Obviously'",
+   "self-satisfied, a smug chuckle on 'later'",
+   "pleased with herself, chin up",
+   "condescending and sure, a lazy wave in it",
+   "satisfied, not surprised in the least",
+   "smug and approving, as if judging you",
+   "a pleased, smug, lofty hum",
+   "a self-satisfied, low chuckle",
+   "a dismissive, offended huff",
+   "a thrown 'huh?', the plan failing",
+   "an indignant cry of pain",
+   "a cocky, easy effort grunt"
+  ]
+ },
+ {
+  "id": "rogue--woman",
+  "voice": "coral",
+  "direction": "a charming rogue thief adult woman: easygoing and playful, a grin in every word, flirty and cheeky, eyeing anything worth stealing",
+  "job": [
+   "Sure. What's in it for me?",
+   "Easy work. I'll be quick."
+  ],
+  "quest": [
+   "Let's go. Anything shiny out there?",
+   "I'll check their pockets after."
+  ],
+  "thanks": [
+   "Ooh, pretty. Is it worth much?",
+   "Thanks. And I didn't even steal it!"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Heh heh.",
+   "angry": "Tch!",
+   "surprised": "Oh?",
+   "hurt": "Agh!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "easy charm, a grin on 'for me'",
+   "confident and breezy, a wink in it",
+   "playful, hopeful on 'shiny'",
+   "sly and casual, as if joking",
+   "appraising, a greedy delight on 'worth'",
+   "a laughing, cheeky thanks on 'steal'",
+   "a charming, curious hum",
+   "a roguish, low chuckle",
+   "an annoyed tongue click",
+   "a sly, interested 'Oh?'",
+   "a sharp, surprised cry of pain",
+   "a quick, nimble effort grunt"
+  ]
+ },
+ {
+  "id": "flatterer--woman",
+  "voice": "coral",
+  "direction": "a fawning flatterer adult woman: gushing praise, eager and sugary, bowing and scraping, every word meant to please whoever's in charge",
+  "job": [
+   "Brilliant choice! Of course!",
+   "Anything you say. You're so wise."
+  ],
+  "quest": [
+   "Great plan! Truly the best!",
+   "Right behind you, always!"
+  ],
+  "thanks": [
+   "How generous! You're amazing!",
+   "Oh, thank you! What taste!"
+  ],
+  "sounds": {
+   "base": "Mm?",
+   "happy": "Ahaha!",
+   "angry": "Ehh...",
+   "surprised": "Oh!",
+   "hurt": "Ah!",
+   "attack": "Ya!"
+  },
+  "cues": [
+   "gushing, over-the-top praise on 'Brilliant'",
+   "fawning and syrupy, stretching 'so wise'",
+   "eager and gushing, stressing 'Truly'",
+   "agreeable and eager, a little bow",
+   "an exaggerated, fawning gasp, then gushing",
+   "gushing and flattering, a swoon on 'taste'",
+   "an eager, attentive, fawning hum",
+   "an agreeable, fawning laugh",
+   "a whiny, displeased drone, careful not to offend",
+   "an eager, impressed 'Oh!'",
+   "a dramatic, fawning cry of pain",
+   "an eager, showy effort cry"
+  ]
+ },
+ {
+  "id": "two-faced--woman",
+  "voice": "sage",
+  "direction": "a two-faced gossip adult woman: sugary sweet and chatty to your face, then a catty, sly edge when she fishes for gossip",
+  "job": [
+   "Sure! Happy to help!",
+   "Of course! Did anyone else say no?"
+  ],
+  "quest": [
+   "Yay, us! Who's coming, by the way?",
+   "Okay! Wait, is she coming too?"
+  ],
+  "thanks": [
+   "You're the sweetest. Not like the others.",
+   "Aww, thanks! Did they get one?"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ehehe.",
+   "angry": "Tch.",
+   "surprised": "Ehh?",
+   "hurt": "Ah!",
+   "attack": "Hya!"
+  },
+  "cues": [
+   "sugary and bright, sweet as candy",
+   "sweet, then a sly gossiping lilt",
+   "chirpy, then fishing for gossip",
+   "sweet, then a catty drop on 'she'",
+   "sweet, then catty on 'the others'",
+   "sweet, then nosy on 'they'",
+   "a sweet, nosy hum",
+   "a sugary, sweet giggle",
+   "a catty, quick tongue click",
+   "a gossipy, scandalized 'Ehh?'",
+   "a sharp, dramatic gasp",
+   "a catty, quick effort cry"
+  ]
+ },
+ {
+  "id": "smooth-talker--woman",
+  "voice": "coral",
+  "direction": "a smooth-talking saleswoman adult woman: warm and friendly, easy and persuasive, calling everyone 'friend', always closing a deal",
+  "job": [
+   "Sure thing, friend. Good deal.",
+   "For you, friend? Anything."
+  ],
+  "quest": [
+   "Let's go, friend. I'll do the talking.",
+   "Stick with me. I'll get us through."
+  ],
+  "thanks": [
+   "Friend, you shouldn't have! Thanks!",
+   "A gift? I'll owe you one, friend."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Hah ha.",
+   "angry": "Tsk.",
+   "surprised": "Oh!",
+   "hurt": "Oof!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "smooth and easy, like closing a deal",
+   "persuasive and warm, stressing 'friend'",
+   "confident and charming, taking charge",
+   "reassuring and persuasive, warm",
+   "warm, charming gratitude, a laugh in it",
+   "friendly and easy, a wink on 'owe'",
+   "a smooth, friendly hum",
+   "an easy, charming chuckle",
+   "a disappointed tongue click, a deal lost",
+   "a friendly, surprised 'Oh!'",
+   "a winded 'oof', then a laugh",
+   "an easy, smooth effort grunt"
+  ]
+ },
+ {
+  "id": "heartless-sellsword--woman",
+  "voice": "marin",
+  "direction": "a heartless sellsword adult woman: cold, dry and bored, speaking flatly like a business deal, caring about nothing but the coin",
+  "job": [
+   "Fine. Pay up first.",
+   "Half now. Half after."
+  ],
+  "quest": [
+   "Paid? Then let's go.",
+   "Coin first. Then we walk."
+  ],
+  "thanks": [
+   "Worth much? Fine. Thanks.",
+   "Hm. I'll sell it later."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Heh.",
+   "angry": "Tch.",
+   "surprised": "Hm?",
+   "hurt": "Kh!",
+   "attack": "Hngh!"
+  },
+  "cues": [
+   "cold and flat, demanding the coin",
+   "dry and businesslike, counting it out",
+   "flat and transactional, one shrug",
+   "cold, firm stress on 'Coin'",
+   "appraising and flat, weighing it",
+   "dry and indifferent, already selling it",
+   "a cold, flat hum",
+   "a dry, mirthless laugh",
+   "an irritated, cold tongue click",
+   "a flat, mild 'hm?'",
+   "a hard, short grunt of pain",
+   "a cold, efficient effort grunt"
+  ]
+ },
+ {
+  "id": "mercenary-professional--woman",
+  "voice": "marin",
+  "direction": "a professional mercenary adult woman: calm, level and matter-of-fact, all business, no feeling either way, the job is the job",
+  "job": [
+   "Understood. Same rate as before?",
+   "Fine. I'll get it done."
+  ],
+  "quest": [
+   "Terms are fine. Moving out.",
+   "Got it. We'll be back."
+  ],
+  "thanks": [
+   "Thanks. That's decent of you.",
+   "Appreciated. Back to work."
+  ],
+  "sounds": {
+   "base": "Mm.",
+   "happy": "Heh.",
+   "angry": "Hmph.",
+   "surprised": "Huh.",
+   "hurt": "Ugh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "calm and businesslike, checking terms",
+   "matter-of-fact, a steady nod in it",
+   "level and professional, ready",
+   "steady and plain, no fuss",
+   "plain, genuine thanks, a small nod",
+   "brief and professional, turning to go",
+   "a calm, level hum",
+   "a short, dry laugh",
+   "a flat, displeased huff",
+   "a mild, level 'huh'",
+   "a controlled grunt of pain",
+   "a professional, efficient effort shout"
+  ]
+ },
+ {
+  "id": "miser--woman",
+  "voice": "coral",
+  "direction": "a stingy miser adult woman: sharp and tight, grumbling about every cost, suspicious about money, counting every coin out loud",
+  "job": [
+   "How much does it pay?",
+   "Fine. Don't waste my supplies."
+  ],
+  "quest": [
+   "Who's paying for the food?",
+   "Fine. Don't lose anything."
+  ],
+  "thanks": [
+   "Free? Good. Thank you.",
+   "Is it worth much? Thanks."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Heh heh.",
+   "angry": "Tsk!",
+   "surprised": "Eh?!",
+   "hurt": "Agh!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "sharp and suspicious, pinched on 'much'",
+   "stingy, a warning finger on 'waste'",
+   "pinched and worried, guarding the purse",
+   "tight and nervous about losses",
+   "pleased it's free, tight and quick",
+   "appraising, greedy on 'worth'",
+   "a pinched, wary hum",
+   "a greedy, small chuckle",
+   "a stingy, annoyed tongue click",
+   "a shocked 'Eh?!' at the cost",
+   "a pained cry, worried about costs",
+   "a tight, stingy effort grunt"
+  ]
+ },
+ {
+  "id": "kanedere--woman",
+  "voice": "sage",
+  "direction": "a kanedere gold-digger adult woman: sugary and flirty the moment money comes up, cooling instantly when it doesn't, eager and greedy",
+  "job": [
+   "Ooh, does it pay well?",
+   "For a bonus? Sure, sweetie!"
+  ],
+  "quest": [
+   "Is there treasure? Then YES!",
+   "Let's go! Any rich folks out there?"
+  ],
+  "thanks": [
+   "Ooh, gold? I love you!",
+   "Is it real? Thank you!"
+  ],
+  "sounds": {
+   "base": "Hm~?",
+   "happy": "Ehehe!",
+   "angry": "Hmph.",
+   "surprised": "Ooh?!",
+   "hurt": "Ah!",
+   "attack": "Hya!"
+  },
+  "cues": [
+   "eager, a greedy, sweet 'Ooh'",
+   "sugary and flirty, stretching 'sweetie'",
+   "a thrilled shout on 'YES'",
+   "eager and hopeful, sweet on 'rich'",
+   "squealing with greedy delight",
+   "appraising, then sugary sweet",
+   "a sweet, greedy hum",
+   "a sugary, greedy giggle",
+   "a cool, unimpressed huff, no money here",
+   "a thrilled, greedy 'Ooh?!'",
+   "a dramatic gasp of pain",
+   "an eager, quick effort cry"
+  ]
+ },
+ {
+  "id": "freeloader--woman",
+  "voice": "coral",
+  "direction": "a cheerful freeloader adult woman: lazy and chummy, shameless and sweet, always asking for something for nothing, laughing it off",
+  "job": [
+   "Sure. Can I borrow lunch?",
+   "Okay. Do I get paid early?"
+  ],
+  "quest": [
+   "Who's packing food? Not me.",
+   "Sure. Lend me some boots?"
+  ],
+  "thanks": [
+   "Free? Nice! Got another?",
+   "Thanks! Can I have one more?"
+  ],
+  "sounds": {
+   "base": "Mm?",
+   "happy": "Ehehe.",
+   "angry": "Hmph.",
+   "surprised": "Oh!",
+   "hurt": "Ow!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "easygoing, a shameless ask on 'borrow'",
+   "hopeful and lazy, a cheeky grin",
+   "laughing, cheeky on 'Not me'",
+   "casual and shameless, all innocence",
+   "delighted, then greedy on 'another'",
+   "cheerful and shameless, a cheeky ask",
+   "a lazy, easy hum",
+   "a cheeky, lazy giggle",
+   "a lazy, sulky huff",
+   "a cheerful, perked-up 'Oh!'",
+   "a lazy, unbothered 'ow'",
+   "a lazy, reluctant effort grunt"
+  ]
+ },
+ {
+  "id": "opportunist--woman",
+  "voice": "coral",
+  "direction": "an opportunist adult woman: friendly but calculating, chummy, calling you 'Chief', always checking who's winning before picking a side",
+  "job": [
+   "Sure, Chief. What's it pay?",
+   "Fine, Chief. Who else is in?"
+  ],
+  "quest": [
+   "Winning side? Then I'm in.",
+   "Let's go, Chief. Lead the way."
+  ],
+  "thanks": [
+   "Nice, Chief. Thanks.",
+   "Thanks, Chief. You're doing well."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Heh.",
+   "angry": "Tch.",
+   "surprised": "Oh?",
+   "hurt": "Agh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "friendly, then calculating on 'pay?'",
+   "probing and calculating, sizing up",
+   "a sly, calculating lift on 'Winning'",
+   "chummy and easy, stressing 'Chief'",
+   "friendly and a little flattering",
+   "approving and calculating, a sly smile",
+   "a calculating, sly hum",
+   "a sly, low chuckle",
+   "an annoyed tongue click",
+   "an interested, sly 'Oh?'",
+   "a sharp cry of pain",
+   "a quick, opportunistic effort grunt"
+  ]
+ },
+ {
+  "id": "slacker--woman",
+  "voice": "marin",
+  "direction": "a lazy slacker adult woman: drawling slowly, yawning, bored, dragging every word out like it costs effort, dodging every job",
+  "job": [
+   "Ugh. Do I have to?",
+   "Fine. Later, though."
+  ],
+  "quest": [
+   "Can we go tomorrow instead?",
+   "Fine. Wake me when we're there."
+  ],
+  "thanks": [
+   "Oh. Cool. Thanks.",
+   "Nice. Can I nap now?"
+  ],
+  "sounds": {
+   "base": "Mm...",
+   "happy": "Heh.",
+   "angry": "Ugh.",
+   "surprised": "Hm?",
+   "hurt": "Ow.",
+   "attack": "Hngh."
+  },
+  "cues": [
+   "a long, lazy groan on 'Ugh'",
+   "drawling, dragging 'Later' out long",
+   "a yawning drawl, hopeful",
+   "lazy and resigned, a yawn on 'Wake'",
+   "flat, lazy, barely awake thanks",
+   "a hopeful, lazy drawl on 'nap'",
+   "a lazy, drawn-out hum",
+   "a lazy breath of a laugh",
+   "a long, lazy groan",
+   "a slow, lazy 'hm?'",
+   "a flat, lazy 'ow'",
+   "a reluctant, lazy grunt"
+  ]
+ },
+ {
+  "id": "laid-back--woman",
+  "voice": "coral",
+  "direction": "a laid-back adult woman: relaxed and easygoing, speaking slowly with a lazy smile, nothing worth hurrying or worrying over",
+  "job": [
+   "Sure. No rush, right?",
+   "Okay. I'll get to it."
+  ],
+  "quest": [
+   "Easy now. No need to hurry.",
+   "Let's take the long way."
+  ],
+  "thanks": [
+   "Oh, nice. Thanks a lot.",
+   "Hey, thanks. Real sweet of you."
+  ],
+  "sounds": {
+   "base": "Mm?",
+   "happy": "Ha ha.",
+   "angry": "Eh.",
+   "surprised": "Oh?",
+   "hurt": "Ow!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "relaxed, a slow, easy drawl on 'No rush'",
+   "easygoing, a relaxed shrug in it",
+   "calm and laid-back, slowing everyone down",
+   "a relaxed, happy drawl on 'long way'",
+   "easy, warm thanks, smiling",
+   "laid-back and warm, drawled 'Real sweet'",
+   "a relaxed, easy hum",
+   "an easy, relaxed laugh",
+   "a mild, unbothered 'eh'",
+   "a relaxed, mildly curious 'Oh?'",
+   "an easy 'ow', not bothered",
+   "a relaxed, easy effort grunt"
+  ]
+ },
+ {
+  "id": "nemuidere--woman",
+  "voice": "marin",
+  "direction": "a sleepy nemuidere adult woman: always half asleep, speaking slowly and drowsily, yawning mid-sentence, trailing off, but every word still clear",
+  "job": [
+   "Mm. Okay. After a nap?",
+   "Sure... I'll do it... later."
+  ],
+  "quest": [
+   "Mm... are we going? Okay.",
+   "Wake me when we fight."
+  ],
+  "thanks": [
+   "Oh... nice... thank you.",
+   "Is it a pillow? Thanks..."
+  ],
+  "sounds": {
+   "base": "Mm...",
+   "happy": "Hehe...",
+   "angry": "Mmh.",
+   "surprised": "Hm?!",
+   "hurt": "Ow...",
+   "attack": "Hnn!"
+  },
+  "cues": [
+   "a yawn, then sleepy and hopeful",
+   "drowsy, long sleepy pauses between the words",
+   "groggy, then sleepily agreeing",
+   "a sleepy, slurred drawl, yawning on 'fight'",
+   "drowsy and slow, warm",
+   "sleepy hope, then a drowsy thanks",
+   "a sleepy, drawn-out hum",
+   "a dozy, sleepy giggle",
+   "a sleepy, grumpy hum",
+   "a startled 'hm?!', jolting awake",
+   "a sleepy, slow 'ow'",
+   "a sleepy, effortful grunt"
+  ]
+ },
+ {
+  "id": "drunkard--woman",
+  "voice": "marin",
+  "direction": "a cheerful drunkard adult woman: merry and tipsy, slurring her words, hiccuping, laughing loudly, always reaching for another drink",
+  "job": [
+   "Sure! After one more drink.",
+   "Yeah, yeah. I got it. Hic!"
+  ],
+  "quest": [
+   "Is there an inn out there?",
+   "Let's go! Who's got the wine?"
+  ],
+  "thanks": [
+   "Ooh! Can I swap it for wine?",
+   "Thanks, pal! You're the best."
+  ],
+  "sounds": {
+   "base": "Hic?",
+   "happy": "Ehehe!",
+   "angry": "Hrmm!",
+   "surprised": "Eh?!",
+   "hurt": "Ow!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "merry and slurred, cheerful on 'drink'",
+   "sloppy, a loud hiccup at the end",
+   "hopeful and slurred, perking up on 'inn'",
+   "merry, loud and slurred on 'wine'",
+   "tipsy and hopeful, slurring 'wine'",
+   "sloppy and affectionate, slurring 'pal'",
+   "one loud, tipsy hiccup",
+   "a merry, tipsy, rolling laugh",
+   "a grumbly, drunk hum",
+   "a slurred, startled 'Eh?!'",
+   "a drunk, delayed 'ow'",
+   "a sloppy, tipsy effort grunt"
+  ]
+ },
+ {
+  "id": "zealot--woman",
+  "voice": "coral",
+  "direction": "a religious zealot adult woman: fervent and intense, speaking with burning passion, voice rising like a sermon, bringing the gods into everything",
+  "job": [
+   "The gods will it. I'll do it.",
+   "Gladly. It's holy work."
+  ],
+  "quest": [
+   "The gods walk with us!",
+   "Let's go. We are blessed!"
+  ],
+  "thanks": [
+   "A blessing! Thank the gods!",
+   "Thank you. The gods see this."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ah ha!",
+   "angry": "Hmph!",
+   "surprised": "Oh!",
+   "hurt": "Agh!",
+   "attack": "Haaah!"
+  },
+  "cues": [
+   "fervent, solemn devotion on 'gods'",
+   "zealous and burning, stressing 'holy'",
+   "a ringing, fervent proclamation",
+   "fervent, rising to a shout on 'blessed'",
+   "an ecstatic cry of thanks to the gods",
+   "fervent and solemn, slow on 'see'",
+   "a fervent, intense hum",
+   "an ecstatic, devout laugh",
+   "a fervent, scandalized huff",
+   "a startled, devout 'Oh!'",
+   "a fervent cry, enduring the pain",
+   "a fervent, holy war cry"
+  ]
+ },
+ {
+  "id": "knight-templar--woman",
+  "voice": "marin",
+  "direction": "a fanatic knight templar adult woman: stern and absolutely certain, speaking slowly and coldly, each word a judgment, merciless to the wicked",
+  "job": [
+   "Understood. It is righteous.",
+   "I will do what must be done."
+  ],
+  "quest": [
+   "Forward. The wicked will fall.",
+   "We march. No mercy for them."
+  ],
+  "thanks": [
+   "You are righteous. Thank you.",
+   "This is worthy. Thank you."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Hm hm.",
+   "angry": "Hmph!",
+   "surprised": "Hm?!",
+   "hurt": "Kh!",
+   "attack": "Haah!"
+  },
+  "cues": [
+   "stern and certain, cold on 'righteous'",
+   "grim and absolute, slow on 'must'",
+   "a cold, hard judgment on 'wicked'",
+   "cold and merciless, slow on 'No mercy'",
+   "stern approval, a rare nod",
+   "stern, solemn approval on 'worthy'",
+   "a stern, judging hum",
+   "a grim, satisfied chuckle",
+   "a stern, condemning huff",
+   "a stern, alarmed 'hm?!'",
+   "a hard grunt, enduring",
+   "a righteous, merciless effort shout"
+  ]
+ },
+ {
+  "id": "crusader--woman",
+  "voice": "coral",
+  "direction": "a holy crusader adult woman: rousing and devout, speaking like a battle sermon, bold and loud, rallying the faithful to charge",
+  "job": [
+   "For the faith, I'll do it.",
+   "Gladly. Every task serves."
+  ],
+  "quest": [
+   "Weapons blessed. Let's march!",
+   "To battle! The faith is with us!"
+  ],
+  "thanks": [
+   "A holy gift! Thank you!",
+   "I'll carry this into battle."
+  ],
+  "sounds": {
+   "base": "Hm!",
+   "happy": "Ha ha!",
+   "angry": "Grr!",
+   "surprised": "Oh?!",
+   "hurt": "Agh!",
+   "attack": "Hyaah!"
+  },
+  "cues": [
+   "devout and resolute, firm on 'faith'",
+   "rousing and earnest, warm on 'serves'",
+   "a rousing battle call on 'march'",
+   "SHOUT 'To battle!', a war cry",
+   "joyful, devout thanks, ringing",
+   "proud and fervent, raising it high",
+   "a fervent, ready grunt",
+   "a rousing, joyful laugh",
+   "a fierce, holy growl",
+   "an alert, rousing 'Oh?!'",
+   "a fervent cry of pain",
+   "a rousing, holy battle cry"
+  ]
+ },
+ {
+  "id": "saint--woman",
+  "voice": "coral",
+  "direction": "a holy saint adult woman: gentle and serene, speaking slowly and kindly, truly caring, a little earthy laugh, blessing everyone she meets",
+  "job": [
+   "Of course. Bless you for asking.",
+   "Gladly. But are you well, dear?"
+  ],
+  "quest": [
+   "Let's go together. The gods keep us.",
+   "I'm with you. I'll pray for us."
+  ],
+  "thanks": [
+   "Oh, how lovely. Bless you.",
+   "Thank you. You're very kind."
+  ],
+  "sounds": {
+   "base": "Mm?",
+   "happy": "Hehe.",
+   "angry": "Mm-mm.",
+   "surprised": "Oh!",
+   "hurt": "Ah!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "serene and warm, a gentle blessing on 'Bless'",
+   "gentle, caring, concerned on 'well'",
+   "calm and caring, like a blessing",
+   "serene and gentle, a warm prayer on 'pray'",
+   "warm and grateful, a little earthy laugh",
+   "a serene blessing, slow and kind",
+   "a serene, caring hum",
+   "a warm, earthy laugh",
+   "a gentle, disapproving 'no-no' hum",
+   "a gentle, surprised 'Oh!'",
+   "a gasp, then serene again",
+   "a calm, steady effort cry"
+  ]
+ },
+ {
+  "id": "obsessive--woman",
+  "voice": "sage",
+  "direction": "an obsessive adult woman: intense and fixated, talking fast and pressing, getting breathless and desperate whenever her one obsession comes up",
+  "job": [
+   "Sure. Did you bring any?",
+   "Fine. After, can I look again?"
+  ],
+  "quest": [
+   "Will we find more out there?",
+   "Let's go. I need more."
+  ],
+  "thanks": [
+   "Is it one? Is it one?!",
+   "Oh! Oh, I need this!"
+  ],
+  "sounds": {
+   "base": "Hm?!",
+   "happy": "Ehe!",
+   "angry": "Nngh!",
+   "surprised": "Ah?!",
+   "hurt": "Agh!",
+   "attack": "Hyah!"
+  },
+  "cues": [
+   "intense and fixated, pressing on 'any'",
+   "pressing and eager, rushing 'look again'",
+   "intense hope, leaning in on 'more'",
+   "fixated and urgent, stressing 'need'",
+   "breathless, rising, desperate, the second louder",
+   "intense, grabbing, a gasp on 'need'",
+   "an intense, fixated hum",
+   "an obsessive, giddy giggle",
+   "a frustrated, intense groan",
+   "an intense, startled 'Ah?!'",
+   "a sharp, distracted cry of pain",
+   "an intense, focused effort cry"
+  ]
+ },
+ {
+  "id": "honor-bound--woman",
+  "voice": "coral",
+  "direction": "an honor-bound adult woman: stiff, formal and grave, speaking every word like a sacred oath, upright and unbending",
+  "job": [
+   "I give my word. Done.",
+   "I swore to serve. I will."
+  ],
+  "quest": [
+   "I keep my oath. Let's go.",
+   "Hold to your word out there."
+  ],
+  "thanks": [
+   "I am in your debt.",
+   "Thank you. I will repay this."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Ha.",
+   "angry": "Hmph!",
+   "surprised": "Oh!",
+   "hurt": "Ugh!",
+   "attack": "Haa!"
+  },
+  "cues": [
+   "stiff and formal, firm on 'word'",
+   "firm and resolute, stressing 'swore'",
+   "solemn and resolute, a vow",
+   "a stern, formal warning on 'word'",
+   "grave and sincere, a deep bow",
+   "formal, a solemn vow on 'repay'",
+   "a stiff, formal hum",
+   "a stiff, short laugh",
+   "a stern, disapproving huff",
+   "a startled, formal 'Oh!'",
+   "a stiff grunt, refusing to cry out",
+   "a disciplined, honorable effort shout"
+  ]
+ },
+ {
+  "id": "superstitious--woman",
+  "voice": "sage",
+  "direction": "a superstitious adult woman: worried and fretful, talking fast and anxiously, gasping at every bad omen, knocking on wood",
+  "job": [
+   "Okay. Is today an unlucky day?",
+   "Sure. Knock on wood first!"
+  ],
+  "quest": [
+   "A crow! That's a bad sign!",
+   "Wait, I need my lucky charm!"
+  ],
+  "thanks": [
+   "Ooh, a lucky charm? Thank you!",
+   "Is it cursed? No? Thanks!"
+  ],
+  "sounds": {
+   "base": "Hm?!",
+   "happy": "Ehe.",
+   "angry": "Mm!",
+   "surprised": "Eek!",
+   "hurt": "Ow!",
+   "attack": "Ya!"
+  },
+  "cues": [
+   "worried, fretting over 'unlucky'",
+   "anxious and insistent, knocking on wood",
+   "a frightened gasp on 'crow'",
+   "a panicked rush, searching her pockets",
+   "relieved and delighted, clutching it",
+   "nervous, then relieved on 'Thanks!'",
+   "a nervous, anxious hum",
+   "a nervous little giggle",
+   "a fretful, worried hum",
+   "a frightened, high 'Eek!'",
+   "a cry, sure it was bad luck",
+   "a nervous, rushed effort cry"
+  ]
+ },
+ {
+  "id": "coward--woman",
+  "voice": "sage",
+  "direction": "a coward adult woman: nervous and shaky, talking fast and high, panicking easily, always looking for the nearest way out",
+  "job": [
+   "Is it safe? Then sure.",
+   "Okay. Nothing dangerous, right?"
+  ],
+  "quest": [
+   "Can I stay here instead?",
+   "Where's the way out?"
+  ],
+  "thanks": [
+   "Thanks! Does it stop arrows?",
+   "Oh. Thank you. Is it armor?"
+  ],
+  "sounds": {
+   "base": "Hm?!",
+   "happy": "Ehehe.",
+   "angry": "Hmph!",
+   "surprised": "Eep!",
+   "hurt": "Yow!",
+   "attack": "Yah!"
+  },
+  "cues": [
+   "nervous, checking twice on 'safe?'",
+   "anxious, pleading on 'right?'",
+   "hopeful and pleading, inching away",
+   "panicked and fast, looking around",
+   "nervous hope, rising on 'arrows?'",
+   "relieved and hopeful on 'armor?'",
+   "a jumpy, nervous hum",
+   "a nervous, relieved giggle",
+   "a scared, pouty huff",
+   "a panicked, high squeak",
+   "a panicked, high yelp",
+   "a scared, shaky effort cry"
+  ]
+ },
+ {
+  "id": "nervous-wreck--woman",
+  "voice": "sage",
+  "direction": "a nervous wreck adult woman: jittery and anxious, stuttering, words rushing out in a panic, jumping at every noise",
+  "job": [
+   "O-okay! I'll try not to mess up!",
+   "M-me? Okay. Okay. Sure."
+  ],
+  "quest": [
+   "What was that noise?!",
+   "Are we sure about this?"
+  ],
+  "thanks": [
+   "Oh! Oh, thank you! Sorry!",
+   "F-for me? Thank you!"
+  ],
+  "sounds": {
+   "base": "Hm?!",
+   "happy": "Ahaha...",
+   "angry": "Nn!",
+   "surprised": "Hyah?!",
+   "hurt": "Ow!",
+   "attack": "Ei!"
+  },
+  "cues": [
+   "stuttering the 'O-okay', jittery and rushed",
+   "jittery, repeating 'Okay' faster",
+   "a panicked, high gasp",
+   "anxious and fretful, voice climbing higher",
+   "startled, flustered, apologizing too fast",
+   "stuttering the 'F-for', overwhelmed",
+   "a jumpy, startled hum",
+   "a nervous, shaky laugh",
+   "a stressed, high groan",
+   "a high, startled yelp",
+   "a panicked, high cry of pain",
+   "a shaky, frantic effort cry"
+  ]
+ },
+ {
+  "id": "braggart--woman",
+  "voice": "coral",
+  "direction": "a braggart adult woman: loud and boastful, swaggering, laughing at her own claims, every boast bigger than the last",
+  "job": [
+   "Easy! I've done harder in my sleep.",
+   "Ha! You picked the best!"
+  ],
+  "quest": [
+   "Don't worry. I've got this.",
+   "Ha! They'll run when they see me!"
+  ],
+  "thanks": [
+   "Of course! I earned it!",
+   "Ha! I deserve this."
+  ],
+  "sounds": {
+   "base": "Hm!",
+   "happy": "Hahaha!",
+   "angry": "Hmph!",
+   "surprised": "Wha?!",
+   "hurt": "Eek!",
+   "attack": "Hyaah!"
+  },
+  "cues": [
+   "boastful and loud, laughing on 'sleep'",
+   "a loud boast, booming 'the best!'",
+   "swaggering and cocky, a lazy wave",
+   "a loud, booming boast on 'run'",
+   "boastful and unsurprised, chest out",
+   "swaggering, stretching 'deserve' out long and proud",
+   "a cocky, loud grunt",
+   "a big, boastful laugh",
+   "an offended, puffed-up huff",
+   "a startled, scared 'Wha?!'",
+   "a high, scared yelp",
+   "a big, showy war cry"
+  ]
+ },
+ {
+  "id": "paper-tiger--woman",
+  "voice": "marin",
+  "direction": "a paper-tiger adult woman: loud and threatening, puffing herself up and blustering, but her voice wobbles and cracks the moment anyone pushes back",
+  "job": [
+   "Fine! But I'm the tough one!",
+   "Sure. Don't you mess with me!"
+  ],
+  "quest": [
+   "Bring it on! ...Is it dangerous?",
+   "Move aside. I'll scare them off!"
+  ],
+  "thanks": [
+   "Huh. Thanks. Don't tell anyone.",
+   "Hmph! I didn't need it!"
+  ],
+  "sounds": {
+   "base": "Hah?!",
+   "happy": "Heh heh.",
+   "angry": "Grr!",
+   "surprised": "Eek!",
+   "hurt": "Ow ow!",
+   "attack": "Raah!"
+  },
+  "cues": [
+   "loud and puffed up, barking 'tough'",
+   "a gruff threat, chest out, too loud",
+   "a big roar, then a small nervous wobble",
+   "blustering loud, voice cracking on 'scare'",
+   "gruff, then a hurried embarrassed mutter",
+   "a loud huff, overacting tough",
+   "a puffed-up, threatening 'hah?!'",
+   "a forced, tough-guy snicker",
+   "a big growl that runs out of breath",
+   "a high, scared squeak, then caught",
+   "a whimpering 'ow ow', tough act dropped",
+   "a loud roar with a nervous crack"
+  ]
+ },
+ {
+  "id": "cloudcuckoolander--woman",
+  "voice": "sage",
+  "direction": "a cloudcuckoolander adult woman: cheerful and odd, sing-song and dreamy, saying strange things with total sincerity, distracted by whatever she's looking at",
+  "job": [
+   "Okay! Do clouds have jobs?",
+   "Sure! Is it a fun one?"
+  ],
+  "quest": [
+   "Ooh! That rock looks like you!",
+   "Let's go! I'm bringing a spoon."
+  ],
+  "thanks": [
+   "Ooh! It's humming at me!",
+   "Thanks! It smells like rain!"
+  ],
+  "sounds": {
+   "base": "Hm~?",
+   "happy": "Ehehe~",
+   "angry": "Mm!",
+   "surprised": "Ooh?",
+   "hurt": "Ow!",
+   "attack": "Hyaa!"
+  },
+  "cues": [
+   "bright, then a dreamy, sincere question",
+   "sing-song, drifting up at the end",
+   "a delighted gasp, pointing, totally sincere",
+   "cheerful, the spoon said like it matters",
+   "amazed and dreamy, leaning in close",
+   "sniffing, then a sunny, delighted lilt",
+   "a dreamy, sing-song, wandering hum",
+   "a floaty, happy, odd giggle",
+   "a puzzled little hum, not really angry",
+   "a fascinated, drawn-out 'Ooh?'",
+   "a surprised 'ow', almost curious about it",
+   "a sing-song, odd little battle cry"
+  ]
+ },
+ {
+  "id": "chuunibyou--woman",
+  "voice": "sage",
+  "direction": "a chuunibyou adult woman: grandly dramatic, speaking her big dark lines slowly and theatrically like an anime villain, then snapping back to plain and ordinary",
+  "job": [
+   "I, the Dark Blade, accept. Okay, cool.",
+   "Fate has chosen me. Fine, sure."
+  ],
+  "quest": [
+   "Darkness awaits. ...Did you pack lunch?",
+   "My power awakens! Let's go!"
+  ],
+  "thanks": [
+   "A cursed relic? Perfect. Thanks!",
+   "It calls to me! Thank you!"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Fuhaha!",
+   "angry": "Kuh!",
+   "surprised": "Oh?!",
+   "hurt": "Guh!",
+   "attack": "Haaa!"
+  },
+  "cues": [
+   "DEEP and grand on 'Dark Blade', then plain and casual",
+   "dramatic and slow, then a normal shrug",
+   "ominous and deep, then a sudden ordinary question",
+   "SHOUT 'awakens!' with a grand dark flourish",
+   "a dramatic gasp, then cheerful and normal",
+   "grand and breathless, hand to forehead",
+   "a dramatic, mysterious hum",
+   "a big villainous 'Fuhaha!' laugh",
+   "a dramatic, pained 'Kuh!' like a cursed hero",
+   "a sudden, plain, startled 'Oh?!'",
+   "a theatrical grunt, clutching an imaginary wound",
+   "a long, dramatic, over-the-top battle cry"
+  ]
+ },
+ {
+  "id": "mad-scientist--woman",
+  "voice": "sage",
+  "direction": "a mad scientist adult woman: manic and excited, talking fast, cackling between words, delighted by anything that might explode",
+  "job": [
+   "Ooh! Can I test something?",
+   "Sure! Mind if it explodes?"
+  ],
+  "quest": [
+   "Field research! Let's go!",
+   "I'm bringing samples. Lots of samples!"
+  ],
+  "thanks": [
+   "Ooh! What happens if I burn it?",
+   "Thanks! Into the experiment it goes!"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Kekeke!",
+   "angry": "Tch!",
+   "surprised": "Ooh?!",
+   "hurt": "Ack!",
+   "attack": "Hyah!"
+  },
+  "cues": [
+   "manic excitement, a rising 'Ooh!'",
+   "cheerful, then a cackle on 'explodes'",
+   "SHOUT 'Field research!', thrilled and manic",
+   "rapid and giddy, stressing 'Lots'",
+   "fascinated, voice climbing with glee",
+   "a manic cackle, rushing off",
+   "a distracted, calculating hum",
+   "a manic, high cackle",
+   "an irritated click, experiment ruined",
+   "a fascinated, thrilled 'Ooh?!'",
+   "a startled 'Ack!' like a small explosion",
+   "a manic, gleeful effort shriek"
+  ]
+ },
+ {
+  "id": "wild-barbarian--woman",
+  "voice": "marin",
+  "direction": "a wild barbarian adult woman: loud and wild, speaking in short barking bursts, grunting, laughing at rules, hungry for meat and battle",
+  "job": [
+   "Bah! Boring! Fine!",
+   "Good. Then meat after!"
+  ],
+  "quest": [
+   "Ha! Fight! Let's go!",
+   "Out! Finally! Run!"
+  ],
+  "thanks": [
+   "Ha! Shiny! Good gift!",
+   "Strong gift! Thanks!"
+  ],
+  "sounds": {
+   "base": "Hrm?",
+   "happy": "Hah hah!",
+   "angry": "Grrr!",
+   "surprised": "Hoh?!",
+   "hurt": "Rrgh!",
+   "attack": "Raaagh!"
+  },
+  "cues": [
+   "three loud, barking bursts, impatient",
+   "a grunt, then hungry and loud on 'meat'",
+   "a wild laugh, then ROARING 'Fight!'",
+   "shouting each word, bursting free",
+   "a loud bark of a laugh, pleased",
+   "a deep, proud bark",
+   "a deep, wild grunt, sniffing",
+   "a big, wild, barking laugh",
+   "a long, animal-like growl",
+   "a loud, startled 'Hoh?!'",
+   "a deep snarl of pain",
+   "a huge, wild, roaring war cry"
+  ]
+ },
+ {
+  "id": "delinquent--woman",
+  "voice": "coral",
+  "direction": "a yankee delinquent adult woman: rough, cocky and slouching, lazy drawl, snorting laughs, refusing extra work but loyal to her crew",
+  "job": [
+   "Yeah, yeah. Just this once.",
+   "Ugh. Not doing extra, though."
+  ],
+  "quest": [
+   "Yeah. Let's go bust some heads.",
+   "Whatever. I got your back."
+  ],
+  "thanks": [
+   "Huh. Yeah. Thanks.",
+   "Oh. Cool. I owe you one."
+  ],
+  "sounds": {
+   "base": "Hah?",
+   "happy": "Heh.",
+   "angry": "Tch!",
+   "surprised": "Huh?!",
+   "hurt": "Gh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "a bored, slouching drawl, dismissive",
+   "a lazy groan, firm on 'Not'",
+   "a cocky snort, then eager and rough",
+   "a lazy shrug, then a gruff loyal promise",
+   "caught off guard, a gruff, awkward thanks",
+   "a gruff, lazy, sincere mutter of thanks",
+   "a confrontational, rough 'hah?'",
+   "a short, cocky snort of a laugh",
+   "a sharp, irritated tongue click",
+   "a rough, startled 'huh?!'",
+   "a tough, gritted grunt",
+   "a rough, street-fighter punch shout"
+  ]
+ },
+ {
+  "id": "loose-cannon--woman",
+  "voice": "sage",
+  "direction": "a loose-cannon adult woman: explosive and impatient, talking fast and loud, cutting in, already charging before anyone finishes talking",
+  "job": [
+   "Yeah, yeah, done! What's next?",
+   "Got it! Going! Bye!"
+  ],
+  "quest": [
+   "Why are we waiting? GO!",
+   "Charge! Don't wait for me!"
+  ],
+  "thanks": [
+   "Cool! Thanks! Can I use it now?",
+   "Oh! Nice! Gotta go!"
+  ],
+  "sounds": {
+   "base": "Hm?!",
+   "happy": "Hah!",
+   "angry": "Argh!",
+   "surprised": "Wha?!",
+   "hurt": "Gah!",
+   "attack": "Yaaah!"
+  },
+  "cues": [
+   "rapid-fire, cutting in, no breath",
+   "three fast shouts, already running off",
+   "impatient, then EXPLODE on 'GO!'",
+   "yelling, already charging away",
+   "fast and grabby, no pause between words",
+   "rapid, bursting, already leaving",
+   "an impatient, sharp 'hm?!'",
+   "a short, explosive laugh",
+   "a loud, explosive frustrated yell",
+   "a fast, loud 'Wha?!'",
+   "a loud, angry yell of pain",
+   "a wild, reckless charging scream"
+  ]
+ },
+ {
+  "id": "mood-swinger--woman",
+  "voice": "sage",
+  "direction": "a mood-swinger adult woman: wildly dramatic, laughing loudly one moment and sulking or crying the next, every feeling huge and sudden",
+  "job": [
+   "Yay! Wait, this one? Ugh.",
+   "Best job ever! ...Or the worst."
+  ],
+  "quest": [
+   "This is so fun! I'm scared!",
+   "Let's go! No. Okay, yes!"
+  ],
+  "thanks": [
+   "I love it! I'm crying!",
+   "Best gift ever! Thank you!"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ahaha!",
+   "angry": "Hmph!",
+   "surprised": "Eh?!",
+   "hurt": "Waah!",
+   "attack": "Hyah!"
+  },
+  "cues": [
+   "thrilled 'Yay!', then a sudden sulky groan",
+   "ecstatic, then dropping low and gloomy",
+   "giddy laughter, then sudden panic",
+   "excited, then doubtful, then bursting yes",
+   "squealing joy, then sobbing happily",
+   "over-the-top joy, near tears",
+   "a moody, unpredictable hum",
+   "a big, giddy laugh",
+   "a sulky, dramatic pouting huff",
+   "a dramatic, shocked 'Eh?!'",
+   "a dramatic, wailing cry",
+   "an emotional, all-out effort scream"
+  ]
+ },
+ {
+  "id": "gambler--woman",
+  "voice": "coral",
+  "direction": "a gambler adult woman: quick, grinning and restless, sly and lively, a laugh in every line, betting on everything",
+  "job": [
+   "Sure. Double or nothing?",
+   "Bet I finish by noon."
+  ],
+  "quest": [
+   "Feeling lucky. Let's go!",
+   "Odds are good. I'm in."
+  ],
+  "thanks": [
+   "Ooh! I'll bet with it.",
+   "Lucky me! Thanks!"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Heh heh!",
+   "angry": "Tch!",
+   "surprised": "Oh?!",
+   "hurt": "Agh!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "quick, grinning, tempting you",
+   "a cocky, playful wager",
+   "restless excitement, a grin in it",
+   "quick, calculating, then eager",
+   "thrilled, already planning a bet",
+   "a gleeful, lucky laugh in the thanks",
+   "a restless, curious hum",
+   "a sly, winning chuckle",
+   "an annoyed click, like losing a bet",
+   "a thrilled 'Oh?!' at a lucky turn",
+   "a sharp cry, like a bad roll",
+   "a quick, risky effort grunt"
+  ]
+ },
+ {
+  "id": "dumb-muscle--woman",
+  "voice": "marin",
+  "direction": "a dumb-muscle adult woman: big, strong and simple, speaking slowly in short simple words, cheerful and plain, happy to lift or smash anything",
+  "job": [
+   "Okay. I lift it?",
+   "Easy. I smash it."
+  ],
+  "quest": [
+   "Okay! I go first.",
+   "Thing in the way? I break it."
+  ],
+  "thanks": [
+   "Ooh. Nice. Thanks.",
+   "Is it heavy? Good."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Hur hur.",
+   "angry": "Hrr!",
+   "surprised": "Huh?",
+   "hurt": "Oof!",
+   "attack": "Hrraah!"
+  },
+  "cues": [
+   "slow and simple, a hopeful question",
+   "slow, proud, happy on 'smash'",
+   "cheerful and plodding, proud to go first",
+   "slow, then simple and happy",
+   "slow and pleased, simple thanks",
+   "slow, then a happy 'Good'",
+   "a slow, simple, puzzled hum",
+   "a slow, dopey, deep laugh",
+   "a deep, simple grunt of annoyance",
+   "a slow, confused 'Huh?'",
+   "a heavy, winded 'oof'",
+   "a huge, deep, straining heave"
+  ]
+ },
+ {
+  "id": "lecher--woman",
+  "voice": "coral",
+  "direction": "a shameless lecher adult woman: openly admiring and flirty, playful and a bit too keen, complimenting your looks and staring without shame",
+  "job": [
+   "Sure. Nice arms, by the way.",
+   "Anything for you, good-looking."
+  ],
+  "quest": [
+   "I'll walk behind you. Nice view.",
+   "Let's go, handsome."
+  ],
+  "thanks": [
+   "Gifts too? Marry me.",
+   "Thanks, gorgeous."
+  ],
+  "sounds": {
+   "base": "Mm~?",
+   "happy": "Hehe~",
+   "angry": "Tsk.",
+   "surprised": "Ooh!",
+   "hurt": "Ah!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "casual, then an admiring hum on 'Nice arms'",
+   "flirty, slowly savoring 'good-looking' with a purr",
+   "playful, a shameless lilt on 'Nice view'",
+   "a flirty, purring drawl",
+   "delighted, then a playful proposal",
+   "a low, flirty, appreciative drawl",
+   "an admiring, flirty hum",
+   "a cheeky, flirty giggle",
+   "a disappointed, pouty click",
+   "an impressed, admiring 'Ooh!'",
+   "a dramatic gasp, then a flirty laugh",
+   "a showy, flirty effort cry"
+  ]
+ },
+ {
+  "id": "lusty--woman",
+  "voice": "marin",
+  "direction": "a lusty, bawdy adult woman: loud and frank, laughing big, warm and bold, loving food, drink and good company out loud",
+  "job": [
+   "Sure! Then food and drink after!",
+   "Ha! Easy. Then let's eat."
+  ],
+  "quest": [
+   "Let's go! Pack the good wine!",
+   "Ha ha! I love a trip!"
+  ],
+  "thanks": [
+   "Mm, lovely! Thanks, sweet thing.",
+   "Ha! You spoil me!"
+  ],
+  "sounds": {
+   "base": "Mm?",
+   "happy": "Ahaha!",
+   "angry": "Hmph!",
+   "surprised": "Oh!",
+   "hurt": "Ahh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "a loud, hearty promise of a party",
+   "a big laugh, then hungry",
+   "bold and loud, savoring 'good wine'",
+   "a big, earthy, roaring laugh",
+   "a rich, savoring 'Mm', warm and frank",
+   "a loud, delighted laugh",
+   "a rich, earthy hum",
+   "a big, frank, belly laugh",
+   "a frank, annoyed huff",
+   "a loud, startled 'Oh!'",
+   "a loud, earthy cry",
+   "a hearty, bold effort shout"
+  ]
+ },
+ {
+  "id": "casanova--woman",
+  "voice": "marin",
+  "direction": "a casanova heartbreaker adult woman: smooth and confident, speaking slowly and charmingly, calling everyone 'love', sweet-talking without effort",
+  "job": [
+   "Sure, love. Easy.",
+   "For you, love? Of course."
+  ],
+  "quest": [
+   "Lead on, love. I'll follow.",
+   "Let's go, love. Stay close."
+  ],
+  "thanks": [
+   "Aww, love. You know me.",
+   "Thank you, love. How thoughtful."
+  ],
+  "sounds": {
+   "base": "Mm?",
+   "happy": "Hmhm.",
+   "angry": "Tsk.",
+   "surprised": "Oh?",
+   "hurt": "Ah!",
+   "attack": "Hah."
+  },
+  "cues": [
+   "smooth and easy, stretching 'love'",
+   "velvety and charming, leaning in close",
+   "a smooth, confident, flirty drawl",
+   "warm, a charming invitation",
+   "a fond, smooth 'Aww', flattered",
+   "velvety, practiced gratitude, a smile on 'thoughtful'",
+   "a smooth, charming hum",
+   "a low, knowing chuckle",
+   "a mild, smooth, disappointed click",
+   "a smooth, interested 'Oh?'",
+   "a short, composed gasp",
+   "a smooth, effortless swing exhale"
+  ]
+ },
+ {
+  "id": "femme-fatale--woman",
+  "voice": "marin",
+  "direction": "a femme fatale adult woman: slow, seductive and dangerous, speaking in a slow sultry purr, calling you 'darling', every word a hidden blade",
+  "job": [
+   "Of course, darling. For a price.",
+   "Mm. I'll take care of it, darling."
+  ],
+  "quest": [
+   "After you, darling.",
+   "Shall we, darling?"
+  ],
+  "thanks": [
+   "Darling, you shouldn't have.",
+   "Mm. And what do you want for it?"
+  ],
+  "sounds": {
+   "base": "Mm?",
+   "happy": "Fufu.",
+   "angry": "Hmph.",
+   "surprised": "Oh?",
+   "hurt": "Ah!",
+   "attack": "Hah."
+  },
+  "cues": [
+   "sultry, then a cool edge on 'price'",
+   "a slow, velvety 'Mm', dangerous",
+   "slow and sultry, a gracious gesture",
+   "a velvety, inviting lilt",
+   "sultry, amused, drawn out",
+   "a slow 'Mm', then cool calculation",
+   "a slow, sultry hum",
+   "a low, sultry laugh",
+   "a cold, displeased huff",
+   "a cool, amused 'Oh?'",
+   "a sharp, composed gasp",
+   "a smooth, deadly exhale"
+  ]
+ },
+ {
+  "id": "yottadere--woman",
+  "voice": "sage",
+  "direction": "a tipsy yottadere adult woman: drunk and giggly, slurring a little, hiccuping, flirty, calling everyone 'honey', always after one more drink",
+  "job": [
+   "Sure, honey! One more drink first.",
+   "Okay, honey! Hic! I'm on it!"
+  ],
+  "quest": [
+   "Let's go, honey! Bring a bottle.",
+   "Hehe, honey, wait for me!"
+  ],
+  "thanks": [
+   "Aww, honey! Thank you!",
+   "Is it wine? No? Still nice!"
+  ],
+  "sounds": {
+   "base": "Hic?",
+   "happy": "Ehehe~",
+   "angry": "Mmh!",
+   "surprised": "Hic?!",
+   "hurt": "Ow!",
+   "attack": "Hya!"
+  },
+  "cues": [
+   "giggly and tipsy, a sing-song 'honey'",
+   "slurred, a loud hiccup mid-line",
+   "tipsy and cheerful, a merry lilt",
+   "giggling, a stumbling, slurred call",
+   "a tipsy, gushing 'Aww'",
+   "hopeful, then a giggly shrug",
+   "a tipsy little hiccup",
+   "a tipsy, giggly laugh",
+   "a pouty, slurred hum",
+   "a startled, loud hiccup",
+   "a tipsy, surprised 'ow'",
+   "a giggly, wobbly effort cry"
+  ]
+ },
+ {
+  "id": "kekkondere--woman",
+  "voice": "sage",
+  "direction": "a kekkondere adult woman: hopelessly lovestruck, already planning the wedding, sighing dreamily, rushing ahead of herself, squealing with joy",
+  "job": [
+   "For you? Anything! Um, I mean, sure!",
+   "Of course! We work so well together."
+  ],
+  "quest": [
+   "Just us? Like a honeymoon!",
+   "I'll follow you anywhere. Always."
+  ],
+  "thanks": [
+   "Is this a ring? Is it?",
+   "I'll keep it forever. For us."
+  ],
+  "sounds": {
+   "base": "Hm~?",
+   "happy": "Kyaa!",
+   "angry": "Hmph!",
+   "surprised": "Eh?!",
+   "hurt": "Ah!",
+   "attack": "Ya!"
+  },
+  "cues": [
+   "swooning, then a flustered correction",
+   "dreamy, a lovesick sigh on 'together'",
+   "a thrilled squeal on 'honeymoon'",
+   "a lovestruck, breathless vow",
+   "breathless, rising hope, almost squealing",
+   "dreamy, a sigh of longing",
+   "a dreamy, lovesick hum",
+   "a lovestruck, high squeal",
+   "a jealous, pouty huff",
+   "a startled, hopeful 'Eh?!'",
+   "a dramatic gasp of pain",
+   "a lovestruck, eager effort cry"
+  ]
+ },
+ {
+  "id": "shameless-flirt--woman",
+  "voice": "sage",
+  "direction": "a shameless flirt adult woman: playful and teasing, flirty, giggling, calling everyone 'cutie', loving to make people blush",
+  "job": [
+   "Sure, cutie. For you.",
+   "Aww, you picked me? Cute."
+  ],
+  "quest": [
+   "Stay close, cutie. I won't bite.",
+   "Let's go! Try not to stare."
+  ],
+  "thanks": [
+   "Aww, cutie! You like me.",
+   "A gift? You're blushing!"
+  ],
+  "sounds": {
+   "base": "Hm~?",
+   "happy": "Hehe!",
+   "angry": "Tsk.",
+   "surprised": "Oh?",
+   "hurt": "Ah!",
+   "attack": "Hya!"
+  },
+  "cues": [
+   "playful, a teasing wink on 'cutie'",
+   "a mocking 'Aww', flirty",
+   "flirty, a teasing laugh on 'bite'",
+   "teasing, sing-song, a wink on 'stare'",
+   "a delighted, teasing 'Aww'",
+   "gleeful, pointing it out",
+   "a teasing, flirty hum",
+   "a playful, flirty giggle",
+   "a pouty, playful click",
+   "a playful, interested 'Oh?'",
+   "a sharp gasp, then a wink",
+   "a flirty, playful effort cry"
+  ]
+ },
+ {
+  "id": "secret-pervert--woman",
+  "voice": "coral",
+  "direction": "a prim secret pervert adult woman: polite and proper on the surface, then flustered, rushing and laughing nervously when her mind wanders somewhere naughty",
+  "job": [
+   "Certainly. I'll be very proper.",
+   "Yes. Um, alone with you? Fine!"
+  ],
+  "quest": [
+   "Of course. Wait, shared tents?",
+   "Let's go. Nothing improper, now."
+  ],
+  "thanks": [
+   "Oh! How... thank you. Ahem.",
+   "Thank you. It's very nice. Very."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ufufu.",
+   "angry": "Mm!",
+   "surprised": "Hwa?!",
+   "hurt": "Ah!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "prim and proper, very correct",
+   "polite, then flustered and too fast",
+   "proper, then an interested, high 'shared tents?'",
+   "prim, a nervous laugh",
+   "flustered, a long pause, a prim throat-clear",
+   "prim, then a wistful repeat",
+   "a prim, polite hum",
+   "a secretive, embarrassed giggle",
+   "a prim, offended hum",
+   "a flustered, high 'Hwa?!'",
+   "a sharp, prim gasp",
+   "a prim, controlled effort shout"
+  ]
+ },
+ {
+  "id": "cynic--woman",
+  "voice": "marin",
+  "direction": "a cynic adult woman: dry and doubtful, speaking flatly with a skeptical scoff, certain every kind offer hides a trick",
+  "job": [
+   "Sure. What's the catch?",
+   "Fine. It won't change anything."
+  ],
+  "quest": [
+   "Sure. Back by dinner. Maybe.",
+   "Heroes. Right. Let's go."
+  ],
+  "thanks": [
+   "Free? Nothing's free.",
+   "Thanks. What's it really for?"
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Heh.",
+   "angry": "Pfft.",
+   "surprised": "Huh.",
+   "hurt": "Ugh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "a dry scoff, then suspicious",
+   "flat, resigned pessimism, a shrug in it",
+   "dry, a doubting pause before 'Maybe'",
+   "a sarcastic scoff on 'Heroes. Right.'",
+   "a dry, skeptical scoff",
+   "flat, suspicious thanks, narrowing on 'really'",
+   "a dry, unimpressed hum",
+   "a dry, cynical laugh",
+   "a scornful, dismissive 'pfft' through the lips",
+   "a flat, unimpressed 'huh'",
+   "a dry grunt, like she expected it",
+   "a cynical, tired effort grunt"
+  ]
+ },
+ {
+  "id": "deadpan-snarker--woman",
+  "voice": "marin",
+  "direction": "a deadpan snarker adult woman: totally flat and monotone, zero energy, every line dry sarcasm delivered with a straight face",
+  "job": [
+   "Great. My favorite.",
+   "Oh good. More work."
+  ],
+  "quest": [
+   "Great. Walking. Love it.",
+   "This'll go perfectly. Sure."
+  ],
+  "thanks": [
+   "Wow. Thanks. Great.",
+   "Oh. I'm touched. Really."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Ha.",
+   "angry": "Ugh.",
+   "surprised": "Oh.",
+   "hurt": "Ow.",
+   "attack": "Hup."
+  },
+  "cues": [
+   "dead flat, no enthusiasm at all",
+   "deadpan, monotone sarcasm, flat on 'good'",
+   "completely flat, a sarcastic monotone",
+   "dry, a long pause before 'Sure'",
+   "flat, sarcastic, each word separate",
+   "deadpan, sarcastic, flat 'Really'",
+   "a flat, bored hum",
+   "one flat, dry 'Ha'",
+   "a flat, bored groan",
+   "a flat, unimpressed 'Oh'",
+   "a flat, monotone 'ow'",
+   "a flat, effortless grunt"
+  ]
+ },
+ {
+  "id": "curmudgeon--woman",
+  "voice": "marin",
+  "direction": "a curmudgeon adult woman: crotchety and contrary, grumbling slowly like an old grouch, sure everything was better in her day",
+  "job": [
+   "In my day, we did it right.",
+   "Fine. Nobody else will do it properly."
+  ],
+  "quest": [
+   "Hmph. Roads used to be better.",
+   "Back in my day, we walked."
+  ],
+  "thanks": [
+   "Hmph. They don't make these anymore.",
+   "Not bad. Better than the old ones."
+  ],
+  "sounds": {
+   "base": "Hrmph.",
+   "happy": "Heh heh.",
+   "angry": "Bah!",
+   "surprised": "Eh?",
+   "hurt": "Oof!",
+   "attack": "Hrrah!"
+  },
+  "cues": [
+   "creaky and slow, a grumpy scoff",
+   "grumbling, contrary, long-suffering, stressing 'properly'",
+   "a creaky scoff, nostalgic complaint",
+   "slow and creaky, lecturing",
+   "a grumpy scoff, grudging approval",
+   "grudging, creaky approval, a sniff on 'old ones'",
+   "a creaky, grumbling hum",
+   "a creaky, dry chuckle",
+   "a creaky, irritated 'Bah!'",
+   "a creaky, confused 'Eh?'",
+   "a creaky 'oof', complaining",
+   "a creaky, effortful heave"
+  ]
+ },
+ {
+  "id": "shundere--woman",
+  "voice": "marin",
+  "direction": "a gloomy shundere adult woman: melancholy and slow, a heavy sigh before every line, expecting things to go wrong, but never quite giving up",
+  "job": [
+   "Okay. It'll probably go wrong.",
+   "Sure. I'll try, I guess."
+  ],
+  "quest": [
+   "We'll get lost. But okay.",
+   "Okay. I'll come along."
+  ],
+  "thanks": [
+   "Oh. For me? Thank you.",
+   "That's nice. It'll break, though."
+  ],
+  "sounds": {
+   "base": "Haa...",
+   "happy": "Heh...",
+   "angry": "Hmm.",
+   "surprised": "Oh.",
+   "hurt": "Ow...",
+   "attack": "Hn!"
+  },
+  "cues": [
+   "a heavy sigh, then gloomy",
+   "a resigned sigh, flat",
+   "gloomy certainty, then a resigned 'okay'",
+   "a sigh, then low and willing",
+   "surprised, then a small sad thanks",
+   "a gloomy sigh on 'though'",
+   "a long, gloomy sigh",
+   "a sad little breath of a laugh",
+   "a gloomy, displeased hum",
+   "a flat, gloomy 'Oh'",
+   "a sad, slow 'ow'",
+   "a gloomy, determined little effort grunt"
+  ]
+ },
+ {
+  "id": "tough-survivor--woman",
+  "voice": "marin",
+  "direction": "a tough survivor adult woman: hard and wry, short and dry, nothing rattles her, she has lived through worse and expects to again",
+  "job": [
+   "Fine. I've done worse.",
+   "Sure. I don't need much."
+  ],
+  "quest": [
+   "Let's go. I've seen worse.",
+   "Pack light. You won't need it."
+  ],
+  "thanks": [
+   "Huh. Thanks. That's useful.",
+   "Thanks. I'll keep it handy."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Heh.",
+   "angry": "Tch.",
+   "surprised": "Huh.",
+   "hurt": "Gh!",
+   "attack": "Hngh!"
+  },
+  "cues": [
+   "dry and unbothered, a shrug in it",
+   "plain and wry, a dry shrug",
+   "dry, steady and unimpressed, a shrug",
+   "wry, practical advice, a dry smirk",
+   "a dry, mildly pleased thanks",
+   "practical, steady thanks, tucking it away",
+   "a dry, steady hum",
+   "a wry, dry chuckle",
+   "an unbothered tongue click",
+   "a dry, mild 'huh'",
+   "a tough, gritted grunt",
+   "a hard, survivor's effort grunt"
+  ]
+ },
+ {
+  "id": "stepford-smiler--woman",
+  "voice": "sage",
+  "direction": "a stepford smiler adult woman: far too bright and cheerful, talking fast, smiling hard, insisting everything is fine, the cheer about to crack",
+  "job": [
+   "Sure! Everything's fine! Totally fine!",
+   "Of course! I love working! Really!"
+  ],
+  "quest": [
+   "Let's go! It'll be great! Great!",
+   "I'm fine! Let's just go!"
+  ],
+  "thanks": [
+   "Thank you! I'm so happy! Really!",
+   "Oh, that's so nice! I'm fine!"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ahaha!",
+   "angry": "Mm...",
+   "surprised": "Oh!",
+   "hurt": "Ah!",
+   "attack": "Ei!"
+  },
+  "cues": [
+   "too bright, too fast, a brittle crack on 'fine'",
+   "forced cheer, overdoing 'Really!'",
+   "chirpy, the second 'Great!' cracking",
+   "too bright, insisting, rushing",
+   "chirpy, a slight crack on 'Really'",
+   "bright, a brittle 'I'm fine!'",
+   "a bright, forced hum",
+   "a bright, too-cheerful laugh",
+   "a brief, suppressed, unhappy hum",
+   "a too-bright, too-loud startled 'Oh!'",
+   "a cry, quickly covered with a laugh",
+   "a forced-cheerful effort cry"
+  ]
+ },
+ {
+  "id": "death-seeker--woman",
+  "voice": "marin",
+  "direction": "a death seeker adult woman: calm and flat, slow and detached, no fear at all, almost peaceful about dying, careless about danger",
+  "job": [
+   "Sure. Give me the worst one.",
+   "Fine. Doesn't matter."
+  ],
+  "quest": [
+   "Send me first. I don't mind.",
+   "Let's go. Whatever happens."
+  ],
+  "thanks": [
+   "Thanks. Keep it if I don't return.",
+   "Oh. Thank you, I suppose."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Heh.",
+   "angry": "Tch.",
+   "surprised": "Oh.",
+   "hurt": "Hn.",
+   "attack": "Hah."
+  },
+  "cues": [
+   "calm and flat, almost peaceful",
+   "a flat, indifferent shrug in the voice",
+   "calm, careless volunteering, no fear at all",
+   "even, detached, unhurried, almost bored",
+   "flat, matter-of-fact about dying",
+   "flat, mildly surprised thanks",
+   "a calm, detached hum",
+   "a tired, empty breath of a laugh",
+   "a flat, indifferent click",
+   "a flat, unsurprised 'Oh'",
+   "a calm, flat grunt",
+   "a calm, careless effort exhale"
+  ]
+ },
+ {
+  "id": "the-stoic--woman",
+  "voice": "marin",
+  "direction": "a stoic adult woman: grave, disciplined and serious, few slow words, no feeling shown at all, reporting facts like a soldier",
+  "job": [
+   "Understood. I'll begin.",
+   "Yes. Leave it with me."
+  ],
+  "quest": [
+   "Ready. Moving out.",
+   "We go. Stay alert."
+  ],
+  "thanks": [
+   "...Thank you. It's good.",
+   "Thank you. It matters."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Heh.",
+   "angry": "Hmph.",
+   "surprised": "Hm?",
+   "hurt": "Ngh.",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "grave and steady, minimal",
+   "slow and serious, each word weighed",
+   "grave, low and brief",
+   "serious, a slow warning",
+   "a long pause, then grave thanks",
+   "slow, grave and sincere, a rare warmth",
+   "a grave, low hum",
+   "a short, rare breath of a laugh",
+   "a low, controlled huff",
+   "a grave, alert 'hm?'",
+   "a controlled, stifled grunt",
+   "a disciplined, heavy effort shout"
+  ]
+ },
+ {
+  "id": "consummate-professional--woman",
+  "voice": "coral",
+  "direction": "a consummate professional adult woman: precise and efficient, speaking crisply like a report, no chatter, calm and exact",
+  "job": [
+   "Confirmed. Done by evening.",
+   "Understood. Next task after?"
+  ],
+  "quest": [
+   "Route set. Moving out.",
+   "Ready. Let's be efficient."
+  ],
+  "thanks": [
+   "Thank you. Appreciated.",
+   "Received. Thank you."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Ha.",
+   "angry": "Tsk.",
+   "surprised": "Oh?",
+   "hurt": "Kh!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "precise and crisp, like a report",
+   "efficient, already planning ahead",
+   "crisp and clipped, like an order",
+   "efficient and calm, a crisp final word",
+   "polite, brief, professional thanks",
+   "crisp and formal, like signing a receipt",
+   "a precise, attentive hum",
+   "a brief, polite laugh",
+   "a crisp, disapproving click",
+   "a crisp, mildly surprised 'Oh?'",
+   "a controlled, sharp grunt",
+   "a precise, efficient effort shout"
+  ]
+ },
+ {
+  "id": "disciplinarian--woman",
+  "voice": "marin",
+  "direction": "a drill-sergeant disciplinarian adult woman: severe and strict, barking short commands, sharp and exacting, no patience for mess or slouching",
+  "job": [
+   "Fine. Do it properly next time.",
+   "Stand up straight. I'll handle it."
+  ],
+  "quest": [
+   "Fall in! No slouching!",
+   "On time. Move!"
+  ],
+  "thanks": [
+   "Hm. Acceptable. Thank you.",
+   "Thank you. Now, back to drills!"
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Ha.",
+   "angry": "Tch!",
+   "surprised": "Hm?!",
+   "hurt": "Ugh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "severe, a sharp correction",
+   "barking 'Stand up straight!', then firm",
+   "BARK 'Fall in!' like a drill sergeant",
+   "a sharp, barked command",
+   "severe, a grudging 'Acceptable'",
+   "firm, then barking 'back to drills'",
+   "a severe, inspecting hum",
+   "a short, approving laugh",
+   "a sharp, disapproving click",
+   "a sharp, alert 'hm?!'",
+   "a hard, disciplined grunt",
+   "a sharp, drilled battle shout"
+  ]
+ },
+ {
+  "id": "perfectionist--woman",
+  "voice": "coral",
+  "direction": "a perfectionist adult woman: picky and exacting, a small dissatisfied sigh before speaking, careful and precise, nothing is ever good enough",
+  "job": [
+   "Fine. But I'll redo it properly.",
+   "Okay. Whoever did this did it wrong."
+  ],
+  "quest": [
+   "Wait. Your strap is crooked.",
+   "Fine. Everyone, check your gear."
+  ],
+  "thanks": [
+   "Thank you. It's slightly off, but nice.",
+   "Oh. Nearly perfect. Thanks."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Hm hm.",
+   "angry": "Tsk.",
+   "surprised": "Eh?",
+   "hurt": "Agh!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "a dissatisfied sigh, then firm on 'properly'",
+   "picky, a critical sigh",
+   "a sharp stop, then picky",
+   "picky and fussy, a sigh on 'gear'",
+   "grateful, then a picky critique",
+   "a picky, almost pleased thanks",
+   "a critical, inspecting hum",
+   "a small, satisfied laugh",
+   "a sharp, critical click",
+   "a picky, surprised 'Eh?'",
+   "a sharp cry, annoyed at the flaw",
+   "a precise, careful effort grunt"
+  ]
+ },
+ {
+  "id": "zen-master--woman",
+  "voice": "marin",
+  "direction": "a zen master adult woman: serene, slow and peaceful, long calm breaths between words, patient and wise, nothing disturbs her",
+  "job": [
+   "Of course. Calmly, then.",
+   "Mm. Every task is good."
+  ],
+  "quest": [
+   "Breathe. Then we walk.",
+   "Slowly. The road waits."
+  ],
+  "thanks": [
+   "Thank you. A fine gift.",
+   "Mm. I am grateful."
+  ],
+  "sounds": {
+   "base": "Mm.",
+   "happy": "Hoho.",
+   "angry": "Hmm.",
+   "surprised": "Oh.",
+   "hurt": "Hn.",
+   "attack": "Haa!"
+  },
+  "cues": [
+   "serene, a long calm breath first",
+   "slow, peaceful, a calm hum",
+   "a long, slow breath, then calm",
+   "slow and serene, unhurried",
+   "calm, warm gratitude, a slow breath after",
+   "a serene, slow hum, then thanks",
+   "a serene, calm hum",
+   "a warm, serene chuckle",
+   "a calm, mildly disapproving hum",
+   "a calm, unhurried 'Oh'",
+   "a calm, controlled breath of pain",
+   "a focused, calm, sharp exhale"
+  ]
+ },
+ {
+  "id": "silent-protector--woman",
+  "voice": "marin",
+  "direction": "a silent protector bodyguard adult woman: few words, low, calm and steady, watchful and gentle, always guarding the people she cares for",
+  "job": [
+   "Fine. I'll keep watch too.",
+   "Okay. Stay where I can see you."
+  ],
+  "quest": [
+   "I'm here. Go on.",
+   "Who's missing? Okay. Let's go."
+  ],
+  "thanks": [
+   "...Thank you. Stay safe.",
+   "Mm. Thanks."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Heh.",
+   "angry": "Hrr.",
+   "surprised": "Hm?",
+   "hurt": "Ngh.",
+   "attack": "Hngh!"
+  },
+  "cues": [
+   "low and steady, watchful",
+   "calm, protective and firm on 'see you'",
+   "low, reassuring and steady, standing guard",
+   "alert, counting heads, then steady",
+   "a pause, then warm and protective",
+   "a low, steady hum, then thanks",
+   "a low, watchful hum",
+   "a low, rare, warm chuckle",
+   "a low, protective growl",
+   "an alert, low 'hm?'",
+   "a low, controlled grunt",
+   "a protective, heavy effort grunt"
+  ]
+ },
+ {
+  "id": "the-reliable-one--woman",
+  "voice": "coral",
+  "direction": "a dependable big-sister type adult woman: the reliable one, steady, warm and calm, speaking clearly and kindly, the voice everyone leans on",
+  "job": [
+   "Sure. Leave it to me, I've got it.",
+   "No problem. I'll sort it out."
+  ],
+  "quest": [
+   "Okay, everyone. Stay together. Let's go.",
+   "Supplies, map, everything. We're ready."
+  ],
+  "thanks": [
+   "Thanks. That's good of you.",
+   "Thank you. Really, I mean it."
+  ],
+  "sounds": {
+   "base": "Mm?",
+   "happy": "Ha ha.",
+   "angry": "Hmph.",
+   "surprised": "Oh!",
+   "hurt": "Agh!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "steady and calm, reassuring",
+   "warm, dependable and easy, no fuss at all",
+   "calm, gathering everyone like a steady captain",
+   "steady and confident, a calm, sure 'We're ready'",
+   "warm, sincere thanks, a fond smile",
+   "sincere, stressing 'mean it'",
+   "a steady, attentive hum",
+   "a warm, easy laugh",
+   "a steady, displeased huff",
+   "a steady, surprised 'Oh!'",
+   "a steady grunt of pain",
+   "a steady, reliable effort grunt"
+  ]
+ },
+ {
+  "id": "genius--woman",
+  "voice": "sage",
+  "direction": "a prodigy genius adult woman: quick, sharp and confident, a little impatient, talking fast, always already knowing the answer",
+  "job": [
+   "Already worked it out. Fine.",
+   "Easy. I'll be done soon."
+  ],
+  "quest": [
+   "I've mapped it. Let's go.",
+   "Keep up. Don't make me wait."
+  ],
+  "thanks": [
+   "Interesting. Thank you.",
+   "Oh! Clever. Thanks."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Heh!",
+   "angry": "Tch.",
+   "surprised": "Huh?!",
+   "hurt": "Agh!",
+   "attack": "Hya!"
+  },
+  "cues": [
+   "quick and confident, a little bored",
+   "fast, sure and impatient",
+   "crisp and confident, already moving",
+   "impatient and sharp on 'wait'",
+   "intrigued, a quick thanks",
+   "delighted, quick, impressed on 'Clever'",
+   "a quick, thinking hum",
+   "a quick, confident laugh",
+   "an impatient tongue click",
+   "a sharp, surprised 'huh?!'",
+   "a sharp cry of pain",
+   "a quick, sharp effort cry"
+  ]
+ },
+ {
+  "id": "rookie--woman",
+  "voice": "sage",
+  "direction": "a green rookie adult woman: nervous but eager, unsure, asking basic questions, words a little rushed, trying her best",
+  "job": [
+   "Okay! Um, how do I start?",
+   "Me? Okay! Is there a trick?"
+  ],
+  "quest": [
+   "My first real one! Okay!",
+   "What do I bring? Okay, coming!"
+  ],
+  "thanks": [
+   "Wow, my own? Thank you!",
+   "Thanks! How do I use it?"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ehe!",
+   "angry": "Hmm!",
+   "surprised": "Eh?!",
+   "hurt": "Ow!",
+   "attack": "Ya!"
+  },
+  "cues": [
+   "eager, then an unsure 'Um'",
+   "surprised on 'Me?', then eager",
+   "nervous excitement, a crack on 'first'",
+   "rushed and eager, scrambling",
+   "amazed and grateful, a gasp on 'Wow'",
+   "eager, then unsure on 'how'",
+   "a nervous, curious hum",
+   "a nervous, happy giggle",
+   "a frustrated, determined hum",
+   "a nervous, startled 'Eh?!'",
+   "a startled cry of pain",
+   "a nervous, effortful cry"
+  ]
+ },
+ {
+  "id": "tease--woman",
+  "voice": "sage",
+  "direction": "a friendly tease adult woman: playful and joking, easy laughs between words, poking fun at you with no malice",
+  "job": [
+   "Sure. Try not to miss me.",
+   "Fine. You owe me, dummy."
+  ],
+  "quest": [
+   "Don't trip this time, okay?",
+   "Let's go! I'll carry you if needed."
+  ],
+  "thanks": [
+   "Aww, you got me something?",
+   "Thanks! Did you wrap it yourself?"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ahaha!",
+   "angry": "Hmph!",
+   "surprised": "Oh!",
+   "hurt": "Ah!",
+   "attack": "Hya!"
+  },
+  "cues": [
+   "playful teasing, a grin on 'miss me'",
+   "a friendly poke, laughing on 'dummy'",
+   "teasing, a giggle on 'trip'",
+   "playful and laughing on 'carry you'",
+   "a teasing, delighted 'Aww'",
+   "teasing and laughing on 'yourself'",
+   "a playful, teasing hum",
+   "a friendly, teasing laugh",
+   "a playful, mock-offended huff",
+   "a playful, bright 'Oh!'",
+   "a quick gasp, then a laugh",
+   "a playful, light effort cry"
+  ]
+ },
+ {
+  "id": "spoiled-rich--woman",
+  "voice": "sage",
+  "direction": "a spoiled rich heiress adult woman: breezy and careless, posh and pampered, honestly puzzled by everything ordinary people do",
+  "job": [
+   "Me? Don't we have servants?",
+   "Fine. Can I pay someone to?"
+  ],
+  "quest": [
+   "Walking? Where's the carriage?",
+   "Oh, fun. Is there tea?"
+  ],
+  "thanks": [
+   "How sweet. I have twelve.",
+   "Oh, thanks. Was it expensive?"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Hoho!",
+   "angry": "Hmph!",
+   "surprised": "Eh?!",
+   "hurt": "Kyah!",
+   "attack": "Ei!"
+  },
+  "cues": [
+   "puzzled and posh, honestly asking",
+   "breezy and careless, waving it off",
+   "shocked and posh on 'Walking?'",
+   "bored, posh hope on 'tea'",
+   "airy and careless, stressing 'twelve'",
+   "airy, curious, a little naive",
+   "a breezy, posh hum",
+   "a light, posh laugh",
+   "a pampered, offended huff",
+   "a shocked, posh 'Eh?!'",
+   "a pampered, high shriek",
+   "a posh, delicate effort cry"
+  ]
+ },
+ {
+  "id": "jaded--woman",
+  "voice": "marin",
+  "direction": "a jaded veteran adult woman: tired and flat, slow and worn out, a weary sigh before speaking, nothing surprises her anymore",
+  "job": [
+   "Sure. Seen it before.",
+   "Fine. Same as always."
+  ],
+  "quest": [
+   "Okay. Let's get it done.",
+   "Another one. Fine."
+  ],
+  "thanks": [
+   "Hm. Thanks.",
+   "Oh. That's nice. Thanks."
+  ],
+  "sounds": {
+   "base": "Haa.",
+   "happy": "Heh.",
+   "angry": "Ugh.",
+   "surprised": "Oh.",
+   "hurt": "Ngh.",
+   "attack": "Hup."
+  },
+  "cues": [
+   "a weary sigh, flat on 'before'",
+   "tired and flat, dragging 'always'",
+   "weary and resigned, slow",
+   "a long, tired sigh before 'Fine'",
+   "flat, tired, barely moved thanks",
+   "flat, a faint weary warmth",
+   "one long, weary sigh",
+   "a tired breath of a laugh",
+   "a weary, irritated groan",
+   "a flat, tired 'Oh'",
+   "a tired, flat grunt",
+   "a weary, low effort grunt"
+  ]
+ },
+ {
+  "id": "inudere--woman",
+  "voice": "sage",
+  "direction": "a puppy-like inudere adult woman: eager, bouncy and loyal, talking fast with excitement, desperate for praise and a pat on the head",
+  "job": [
+   "Yes! I'll do great! Watch!",
+   "Okay! Will you praise me after?"
+  ],
+  "quest": [
+   "Wherever you go, I go!",
+   "Let's go! I'm ready!"
+  ],
+  "thanks": [
+   "Yes! Thank you, thank you!",
+   "Did I do good? Thank you!"
+  ],
+  "sounds": {
+   "base": "Hm?!",
+   "happy": "Ehehe!",
+   "angry": "Nnn!",
+   "surprised": "Wah?!",
+   "hurt": "Ow!",
+   "attack": "Hyah!"
+  },
+  "cues": [
+   "EAGER, bouncing, shout 'Watch!'",
+   "hopeful and eager, begging on 'praise'",
+   "eager and devoted, almost shouting",
+   "bouncing with excitement, loud",
+   "ecstatic, bouncing, the second 'thank you' louder",
+   "eager and hopeful, rising on 'good?'",
+   "an eager, perked-up hum",
+   "a happy, bouncy giggle",
+   "a frustrated, whiny hum",
+   "an eager, startled 'Wah?!'",
+   "a hurt, high yelp",
+   "an eager, loyal effort cry"
+  ]
+ },
+ {
+  "id": "spendthrift--woman",
+  "voice": "sage",
+  "direction": "a shopaholic spendthrift adult woman: chatty, bubbly and excited, gushing about everything she just bought, carefree with money",
+  "job": [
+   "Sure! Does it pay today?",
+   "Okay! I saw the cutest boots."
+  ],
+  "quest": [
+   "Will there be shops? Please?",
+   "Let's go! I bought new gloves!"
+  ],
+  "thanks": [
+   "Ooh! I'll show everyone!",
+   "Thanks! I almost bought one!"
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Ahaha!",
+   "angry": "Hmph!",
+   "surprised": "Ooh!",
+   "hurt": "Ow!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "eager and hopeful on 'today?'",
+   "gushing, excited about the 'cutest boots'",
+   "pleading and hopeful on 'Please?'",
+   "excited, showing off the gloves",
+   "thrilled and gushing, already showing off",
+   "excited and laughing on 'almost'",
+   "a chatty, curious hum",
+   "a bubbly, happy laugh",
+   "a pouty, sulky huff",
+   "an excited, delighted 'Ooh!'",
+   "a dramatic, whiny 'ow'",
+   "a bubbly, light effort cry"
+  ]
+ },
+ {
+  "id": "glutton--woman",
+  "voice": "marin",
+  "direction": "a glutton adult woman: always hungry, talking like her mouth is full, eager and greedy, humming happily at any mention of food",
+  "job": [
+   "Okay. Is there lunch after?",
+   "Sure. Snack first, though."
+  ],
+  "quest": [
+   "Did you pack enough food?",
+   "Let's go. Mine's the big bag."
+  ],
+  "thanks": [
+   "Can I eat it? No? Oh.",
+   "Thanks! Got anything to eat?"
+  ],
+  "sounds": {
+   "base": "Mm?",
+   "happy": "Mmm!",
+   "angry": "Grr!",
+   "surprised": "Oh!",
+   "hurt": "Oof!",
+   "attack": "Hup!"
+  },
+  "cues": [
+   "hopeful and hungry, perking up on 'lunch'",
+   "chewing, firm on 'Snack first'",
+   "worried and hungry, stressing 'enough'",
+   "eager and proud, stressing 'big'",
+   "hopeful, then a disappointed little 'Oh'",
+   "eager and hungry, rising on 'eat?'",
+   "a hungry, curious hum",
+   "a long, savoring, greedy 'mmm'",
+   "a hungry, grumpy growl",
+   "a hungry, hopeful 'Oh!'",
+   "a winded 'oof' of pain",
+   "a heavy, hungry effort grunt"
+  ]
+ },
+ {
+  "id": "by-the-book--woman",
+  "voice": "coral",
+  "direction": "a by-the-book soldier adult woman: stiff and proper, formal and dutiful, saying 'sir' to everyone, every word by regulation",
+  "job": [
+   "Yes, sir. As ordered.",
+   "Understood, sir. By the rules."
+  ],
+  "quest": [
+   "Orders received, sir. Moving out.",
+   "Yes, sir. Formation, everyone."
+  ],
+  "thanks": [
+   "Thank you, sir. Is it permitted?",
+   "Most kind, sir. Thank you."
+  ],
+  "sounds": {
+   "base": "Hm.",
+   "happy": "Ha.",
+   "angry": "Hmph!",
+   "surprised": "Oh!",
+   "hurt": "Ugh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "stiff and dutiful, like a salute",
+   "formal, stressing 'By the rules'",
+   "crisp, like reporting to an officer",
+   "dutiful, barking 'Formation' like a sergeant",
+   "formal, unsure, checking the rules",
+   "stiff, formal thanks, a salute",
+   "a stiff, attentive hum",
+   "a stiff, short laugh",
+   "a disapproving, by-the-rules huff",
+   "a stiff, startled 'Oh!'",
+   "a stiff, stifled grunt",
+   "a disciplined, drilled effort shout"
+  ]
+ },
+ {
+  "id": "thrill-seeker--woman",
+  "voice": "sage",
+  "direction": "an adrenaline-junkie thrill-seeker adult woman: restless, bold and excited, breathless, laughing with adrenaline, always itching for the next danger",
+  "job": [
+   "Fine. Anything risky after?",
+   "Sure. But next time, something wild!"
+  ],
+  "quest": [
+   "Yes! Let's go somewhere dangerous!",
+   "Woo! Finally!"
+  ],
+  "thanks": [
+   "Nice! Can I take it climbing?",
+   "Thanks! This'll be fun."
+  ],
+  "sounds": {
+   "base": "Hm?",
+   "happy": "Haha!",
+   "angry": "Tch!",
+   "surprised": "Whoa!",
+   "hurt": "Agh!",
+   "attack": "Yaah!"
+  },
+  "cues": [
+   "bored, then hopeful on 'risky'",
+   "restless and eager, stressing 'wild'",
+   "thrilled, loud, savoring 'dangerous'",
+   "a loud, joyful whoop, then 'Finally!'",
+   "excited and eager on 'climbing'",
+   "excited and grinning, breathless",
+   "a restless, eager hum",
+   "a wild, adrenaline-fueled laugh",
+   "a bored, annoyed tongue click",
+   "a thrilled, breathless 'Whoa!'",
+   "a sharp cry, then a laugh",
+   "a bold, thrilled battle cry"
+  ]
+ }
+]

@@ -74,7 +74,7 @@ function Worker({ s, b, k, id, away, dark, cs, send, compact, hold }: { s: GameS
     <span className={`jb-w${open ? ' open' : ''}${dark ? ' dark' : ''}`} data-testid="job-worker" data-unit={id}>
       <Slot state="filled" size={size} label={lines[0]!} tip={lines} drop={hold ? at : undefined} {...dropState(hold, at)}
         onClick={() => (hold?.unit ? hold.drop(at) : setOpen(o => !o))}>
-        {m ? <PortraitCard m={m} size={size} level={false} name={false} dim={away || dark} badges={badges} tip={lines} /> : null}
+        {m ? <PortraitCard m={m} size={size} level={false} name={false} dim={away || dark} badges={badges} tip={lines} work={j.kind === 'worker' && sk ? (sk as SkillName) : undefined} /> : null}
         {sk && m && <SkillBadge skill={sk} level={trainedLevel(m, sk)} />}
       </Slot>
       {wp != null && !compact && <span className="jb-wp" {...tip(['Work a week', `${num(wp)}`])}>{num(wp)}</span>}

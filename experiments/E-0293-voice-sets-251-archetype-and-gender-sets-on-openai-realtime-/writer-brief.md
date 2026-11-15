@@ -44,3 +44,20 @@ So each set also gets **`cues`**: an array of 12 short acting cues, one per item
 - ice queen: "cold and flat, a pause before 'Don't hover'" / "one cold, unimpressed breath"
 
 The `direction` stays (who they are and how the voice sounds overall), written as a performance too: push the archetype hard so two sets on the same voice sound like two different people. Make the lines carry the archetype as well (the tsundere's stutter, the ojou-sama's grand phrasing, the genki's exclamations), still plain talk a real person says. The checker adds: `cues` has 12 entries, each 4 to 15 words, none containing "whisper", "quiet" or "hush".
+
+## ADDED 2 (the designer, 2026-11-16): explicit voice-actor direction; the lines do the heavy lifting
+
+A grid of voice-quality words (husky, nasal, smoky, accents...) mostly did not change the voices; the designer, verbatim: "ok doesnt really work, except raspy for men, and few others. ok lets go back to our original plan then. i think dialgoeu should do the heavy lifting. you should try to voice actor direct it as much as psosible, be as explicit as possible (eg for onee san, do instruct it to sound like an ara-ara mommy: gentle, speaking slowly, in general instructions the ai can follow)."
+
+- **direction**: write it as a voice director briefing an actor. Name the trope the way fans know it, then say plainly how to perform it, in instructions anyone could follow: speed, warmth, attitude, what they do with their voice, the feeling behind it. Example (onee-san): "an ara-ara onee-san adult woman: gentle, motherly and teasing, speaking slowly and sweetly with a warm smile in every word, like she is indulging a younger friend". Example (genki): "a genki adult woman: LOUD, fast and excited, almost shouting, every line jumping up in pitch, laughing between words, she can barely stand still". Do not lean on voice-quality words (husky, smoky, nasal, breathy, accents): they barely work. **Exception: "raspy" works on men's voices**; use it where it fits (rough, gravelly, older, hard men).
+- **lines**: they carry the character most. Make each line unmistakably that archetype (the tsundere's denial, the onee-san's "ara ara" and "dear", the genki's exclamations, the chuunibyou's grand words), still something a real person in that trope would say.
+- **cues**: unchanged (one per item, explicit and performable).
+
+## ADDED 3 (the designer, 2026-11-16): NO SENTENCES: every line is a grunt or one to three words
+
+Verbatim: "ok im convinced, we dont want sentences for this i think. we just want grunts or one-three words. eg for going on quest just say like \"sure\", \"on it\", \"roger\", or \"ugh\", etc depending on the character. same as assigned to task, thanks, etc."
+
+- **job, quest, thanks**: still two each, but each is now a grunt or 1 to 3 words: "Sure.", "On it.", "Roger.", "Ugh.", "Fine...", "Yes!", "Leave it.", "Hmph. Fine.", "Ara ara~", "Thanks!", "...Thanks.", "Oh? For me?". The character is in the word choice and the delivery: the tsundere "Hmph. Fine." / "W-whatever!", the genki "Yes! Yes!" / "Let's go!", the ice queen "Understood." / "...Fine.", the onee-san "Ara ara~" / "Leave it to me, dear" is too long: "Of course, dear." is the limit. The two items of an event differ.
+- **cues**: still one per item, now about how to deliver those few words (a sigh before "Fine...", "Yes!" shouted, "Roger." clipped and military).
+- **sounds**: unchanged (six wordless reactions).
+- Checker: each job, quest and thanks item at most 3 words (a grunt counts as one).

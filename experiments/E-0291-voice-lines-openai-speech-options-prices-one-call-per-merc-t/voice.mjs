@@ -17,6 +17,8 @@ const PRICE = {
   'gpt-4o-mini-tts': { textIn: 0.6, audioOut: 12 },
   'gpt-audio-1.5': { textIn: 2.5, textOut: 10, audioOut: 64 },
   'gpt-realtime-2.1-mini': { textIn: 0.6, textOut: 2.4, audioOut: 20 },
+  // gpt-realtime-2.1: audio out $64 (pricing page); its text rates were not on the page we read: gpt-audio-1.5's $2.50 / $10 assumed
+  'gpt-realtime-2.1': { textIn: 2.5, textOut: 10, audioOut: 64 },
 };
 const GAP = 'Leave a clear one-second silence between lines.';
 const script = m => m.lines.map(l => l.text).join('\n\n');
@@ -61,7 +63,8 @@ async function audio(m) {
 
 function rt(m) {
   return new Promise((resolve, reject) => {
-    const ws = new WebSocket('wss://api.openai.com/v1/realtime?model=gpt-realtime-2.1-mini', { headers: { Authorization: `Bearer ${KEY}` } });
+    const RT = process.env.RT_MODEL || 'gpt-realtime-2.1-mini'; // RT_MODEL=gpt-realtime-2.1 for the full model
+    const ws = new WebSocket(`wss://api.openai.com/v1/realtime?model=${RT}`, { headers: { Authorization: `Bearer ${KEY}` } });
     const parts = []; let text = '';
     const timer = setTimeout(() => { ws.close(); reject(new Error('rt timeout')); }, 90000);
     ws.onerror = e => { clearTimeout(timer); reject(new Error('rt socket error ' + (e.message || ''))); };
@@ -74,7 +77,7 @@ function rt(m) {
         ws.send(JSON.stringify({ type: 'response.create' }));
       } else if (e.type === 'response.output_audio.delta' || e.type === 'response.audio.delta') parts.push(Buffer.from(e.delta, 'base64'));
       else if (e.type === 'response.output_audio_transcript.delta' || e.type === 'response.audio_transcript.delta') text += e.delta;
-      else if (e.type === 'response.done') { clearTimeout(timer); ws.close(); resolve({ model: 'gpt-realtime-2.1-mini', pcm: Buffer.concat(parts), usage: e.response.usage, text, status: e.response.status }); }
+      else if (e.type === 'response.done') { clearTimeout(timer); ws.close(); resolve({ model: RT, pcm: Buffer.concat(parts), usage: e.response.usage, text, status: e.response.status }); }
       else if (e.type === 'error') { clearTimeout(timer); ws.close(); reject(new Error('rt ' + JSON.stringify(e.error).slice(0, 300))); }
     };
   });

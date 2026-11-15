@@ -51,7 +51,8 @@
   text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 0 0 3px #000;
   background: linear-gradient(to bottom, rgb(0 0 0 / .55), rgb(0 0 0 / 0)); }
 .tc-key:empty { display: none; }
-.tc-key { padding-right: 2.6em; } /* room for the level at the top right */
+.tc-key { right: auto; max-width: calc(100% - 2.3em); } /* the level sits at the top right */
+.tc-kw { display: none; } /* the wordy part: shown from the 112 px photo up */
 .tc-lv.at { color: #ffd76a; } /* at the level its Morale supports: it cannot level until Morale rises */
 /* the level, always at the photo's top right */
 .tc-lv { position: absolute; right: 3px; top: 2px; font: 800 var(--t-sm)/1.1 var(--body); color: #fff; pointer-events: none;
@@ -79,6 +80,8 @@
 @media (min-width: 1700px) and (min-height: 1000px) {
   .tc-name, .tc-key { font-size: var(--t-sm); }
   .tc-lv { font-size: var(--t-md); }
+  .tc-kw { display: inline; }
+  .tc-key { max-width: calc(100% - 3em); }
   .tray-b { min-height: 30px; font-size: var(--t-sm); padding: 0 var(--s2); }
   .tray-b b { font-size: var(--t-sm); }
 }
