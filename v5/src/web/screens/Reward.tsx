@@ -14,6 +14,7 @@ import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn, Face, Profile, Poses, Splash, Stars } from '../ui';
 import { Rest } from './parts';
 import { LeanChips, TicketStar, BaseStar, UnitIcons } from '../icons';
+import { NamedTraits } from './common';
 import type { ScreenProps } from './props';
 import { Badge, Chip, CountUp, Gauge, MoraleArrow, NodeChip, Panel, PortraitCard, num, tip, useUnitCard, type BadgeSpec } from '../kit';
 import './results.css';
@@ -147,6 +148,7 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
       <div>
         <b>{m.name}</b> <Stars n={unitStar(m)} /> {m.captive ? <Chip size="sm" icon="⛓" tip={['Captive', 'no wage']} /> : <Chip size="sm" icon="🪙" n={wage(m)} tip={['Wage', `Lv ${m.level}`]} />}
         <div><UnitIcons m={m} /></div>
+        <NamedTraits m={m} />
         <p className="note">{abilityText(m)} · {attrsText(m)}</p>
         <div className="row"><LeanChips leans={m.leans ?? []} /></div>
         <Profile m={m} />
