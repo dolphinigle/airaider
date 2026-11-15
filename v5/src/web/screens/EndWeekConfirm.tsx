@@ -3,7 +3,7 @@
 // read of the engine's endWeekSummary (weekPlan, previewWeek, stockView); Confirm (Enter) ends the week, Back (Esc, outside) closes.
 
 import { useEffect } from 'react';
-import { buildingKey, endWeekSummary, type EndWeekGood } from '../../engine/index';
+import { RESOURCE_GLYPH, buildingKey, endWeekSummary, type EndWeekGood } from '../../engine/index';
 import type { Merc } from '../../engine/types';
 import { cap, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -67,6 +67,13 @@ export function EndWeekConfirm({ s, cs, send, act, onConfirm, onClose }: Pick<Sc
             </span>
             {gold.income !== 0 && <Chip size="sm" icon="💰" text={`income ${signed(gold.income)}`} tone="gold" tip={['Income at home this week', 'loans and home work; quest pay comes on top']} />}
             <Chip size="sm" icon="👛" text={`wages −${num(gold.wages)}`} tone={gold.after < 0 ? 'bad' : 'plain'} tip={['Wages paid at End week']} />
+          </div>
+          <div className="ew-gold" data-testid="ew-prestige">
+            <span className="ew-key" {...tip(['Prestige held after this week', `${num(w.prestige.before)} → ${num(w.prestige.after)}`])}>
+              <span aria-hidden="true">{RESOURCE_GLYPH.prestige}</span> {num(w.prestige.before)} → <b>{num(w.prestige.after)}</b>
+              <span className={`ew-net ${w.prestige.change > 0.05 ? 'up' : w.prestige.change < -0.05 ? 'down' : ''}`}>{Math.abs(w.prestige.change) > 0.05 ? signed(w.prestige.change) : '±0'}</span>
+            </span>
+            {w.prestige.dims.map(d => <Chip key={d.label} size="sm" icon="▼" text={`${d.label} dims to ${Math.round(d.eff * 100)}%`} tone="bad" tip={[d.label, 'short of what it needs this week, so it holds less Prestige']} />)}
           </div>
         </section>
         <section className="ew-sec" data-testid="ew-goods">

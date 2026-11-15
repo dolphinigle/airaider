@@ -70,6 +70,7 @@ export function endWeekText(s: GameState): string[] {
     ...w.lanes.map(l => `  ${l.name}${l.kind === 'idle' ? ' (!)' : ''} ${l.rows.length}: ${l.groups.map(g => `${g.label ? `${g.label}: ` : ''}${g.rows.map(r => r.name).join(', ')}`).join(' · ')}`),
     ...(w.warnings.length ? [`  Warnings: ${w.warnings.map(x => x.text).join(' · ')}`] : []),
     `Expected (quest pay and casualties not counted): Gold ${r1(g.before)} -> ${r1(g.after)} (${sg(g.change)}: income ${sg(g.income)}, wages -${r1(g.wages)})`,
+    `Prestige held ${r1(w.prestige.before)} -> ${r1(w.prestige.after)} (${sg(w.prestige.change) || '0'})${w.prestige.dims.length ? `; dims ${w.prestige.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : ''}`,
     ...(w.goods.length ? w.goods.map(x => `  ${x.good}: made ${r1(x.made)} · used ${r1(x.used)} · net ${sg(x.net)} · after ${r1(x.after)}${x.short ? ' · SHORT' : ''}`) : ['  No goods change this week.']),
     'Confirm: do end yes (or the end number then yes) · anything else keeps planning.',
   ];

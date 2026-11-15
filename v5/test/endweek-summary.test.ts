@@ -45,6 +45,8 @@ describe('End week summary (D-0628)', () => {
     for (const l of w.lanes) expect(l.groups.flatMap(g => g.rows)).toHaveLength(l.rows.length);
     for (const g of w.lanes.find(l => l.kind === 'work')?.groups ?? []) expect(g.rows.every(r => r.building === g.label)).toBe(true);
     expect(text).toMatch(/Gold \d+ -> -?\d+/);
+    expect(text).toContain(`Prestige held ${Math.round(w.prestige.before * 10) / 10} -> `); // D-0637: the Prestige change too
+    expect(w.prestige.after - w.prestige.before).toBeCloseTo(w.prestige.change, 6);
     for (const g of w.goods) expect(text).toContain(`  ${g.good}: made`);
     expect(text).toContain('do end yes');
   });
