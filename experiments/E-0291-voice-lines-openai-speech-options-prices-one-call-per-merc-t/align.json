@@ -1,0 +1,323 @@
+{
+ "tts/orc-brash": {
+  "heard": "Fine. I'll get started. This again? Fine. About time. Let's go. Good. I need a fight. For me? Huh. Not bad. I'll take it.",
+  "lines": [
+   {
+    "from": 0,
+    "to": 2.59,
+    "words": "4/4"
+   },
+   {
+    "from": 2.59,
+    "to": 5.11,
+    "words": "3/3"
+   },
+   {
+    "from": 5.11,
+    "to": 8.18,
+    "words": "4/4"
+   },
+   {
+    "from": 8.18,
+    "to": 10.52,
+    "words": "5/5"
+   },
+   {
+    "from": 10.52,
+    "to": 13.62,
+    "words": "5/5"
+   },
+   {
+    "from": 13.62,
+    "to": 14.85,
+    "words": "3/3"
+   }
+  ],
+  "found": 6,
+  "of": 6
+ },
+ "tts/elf-warm": {
+  "heard": "on it. Sure, I can do that. Okay, let's go. I'm coming. Wait for me. Oh, this is nice. For me? Thank you.",
+  "lines": [
+   {
+    "from": 0,
+    "to": 0.83,
+    "words": "2/2"
+   },
+   {
+    "from": 0.83,
+    "to": 2.47,
+    "words": "5/5"
+   },
+   {
+    "from": 2.47,
+    "to": 3.84,
+    "words": "3/3"
+   },
+   {
+    "from": 3.84,
+    "to": 5.88,
+    "words": "5/5"
+   },
+   {
+    "from": 5.88,
+    "to": 7.17,
+    "words": "4/4"
+   },
+   {
+    "from": 7.17,
+    "to": 8.9,
+    "words": "4/4"
+   }
+  ],
+  "found": 6,
+  "of": 6
+ },
+ "tts/cat-timid": {
+  "heard": "Okay, I'll try my best. Um, sure, I can do that. Me? Okay, I'll come. I'll try not to slow you down. For me? Thanks. Are you sure? Thank you.",
+  "lines": [
+   {
+    "from": 0.43,
+    "to": 2.62,
+    "words": "5/5"
+   },
+   {
+    "from": 2.62,
+    "to": 4.62,
+    "words": "6/6"
+   },
+   {
+    "from": 4.62,
+    "to": 6.78,
+    "words": "4/4"
+   },
+   {
+    "from": 6.78,
+    "to": 8.98,
+    "words": "7/7"
+   },
+   {
+    "from": 8.98,
+    "to": 10.57,
+    "words": "3/3"
+   },
+   {
+    "from": 10.57,
+    "to": 12.25,
+    "words": "5/5"
+   }
+  ],
+  "found": 6,
+  "of": 6
+ },
+ "audio/orc-brash": {
+  "heard": "This again? Fine. About time. Let's go. Good. I need a fight. For me? Not bad. I'll take it.",
+  "lines": [
+   null,
+   null,
+   {
+    "from": 2.69,
+    "to": 5.37,
+    "words": "4/4"
+   },
+   {
+    "from": 5.37,
+    "to": 8.21,
+    "words": "5/5"
+   },
+   {
+    "from": 8.21,
+    "to": 11.43,
+    "words": "4/5"
+   },
+   {
+    "from": 11.43,
+    "to": 13.25,
+    "words": "3/3"
+   }
+  ],
+  "found": 4,
+  "of": 6
+ },
+ "audio/elf-warm": {
+  "heard": "on it. Sure, I can do that. Okay, let's go. I'm coming, wait for me. Oh, this is nice. For me? Thank you.",
+  "lines": [
+   {
+    "from": 0,
+    "to": 1.26,
+    "words": "2/2"
+   },
+   {
+    "from": 1.26,
+    "to": 3.5,
+    "words": "5/5"
+   },
+   {
+    "from": 3.5,
+    "to": 5.78,
+    "words": "3/3"
+   },
+   {
+    "from": 5.78,
+    "to": 8.22,
+    "words": "5/5"
+   },
+   {
+    "from": 8.22,
+    "to": 10.41,
+    "words": "4/4"
+   },
+   {
+    "from": 10.41,
+    "to": 12.91,
+    "words": "4/4"
+   }
+  ],
+  "found": 6,
+  "of": 6
+ },
+ "audio/cat-timid": {
+  "heard": "Um, sure. I can do that. Me? Okay, I'll come. I'll try not to slow you down. For me? Thanks. Are you sure? Thank you.",
+  "lines": [
+   null,
+   {
+    "from": 0,
+    "to": 4.45,
+    "words": "6/6"
+   },
+   {
+    "from": 4.45,
+    "to": 9.59,
+    "words": "4/4"
+   },
+   {
+    "from": 9.59,
+    "to": 13.16,
+    "words": "7/7"
+   },
+   {
+    "from": 13.16,
+    "to": 17.44,
+    "words": "3/3"
+   },
+   {
+    "from": 17.44,
+    "to": 20.63,
+    "words": "5/5"
+   }
+  ],
+  "found": 5,
+  "of": 6
+ },
+ "rt/orc-brash": {
+  "heard": "Fine. I'll get started. This again? Fine. About time. Let's go. Good. I need a fight. For me? Huh. Not bad. I'll take it.",
+  "lines": [
+   {
+    "from": 0,
+    "to": 2.22,
+    "words": "4/4"
+   },
+   {
+    "from": 2.22,
+    "to": 4.58,
+    "words": "3/3"
+   },
+   {
+    "from": 4.58,
+    "to": 7.08,
+    "words": "4/4"
+   },
+   {
+    "from": 7.08,
+    "to": 9.12,
+    "words": "5/5"
+   },
+   {
+    "from": 9.12,
+    "to": 12.18,
+    "words": "5/5"
+   },
+   {
+    "from": 12.18,
+    "to": 13.5,
+    "words": "3/3"
+   }
+  ],
+  "found": 6,
+  "of": 6
+ },
+ "rt/elf-warm": {
+  "heard": "on it. Sure, I can do that. Okay, let's go. I'm coming. Wait for me. Oh, this is nice. For me? Thank you.",
+  "lines": [
+   {
+    "from": 0,
+    "to": 1.01,
+    "words": "2/2"
+   },
+   {
+    "from": 1.01,
+    "to": 2.8,
+    "words": "5/5"
+   },
+   {
+    "from": 2.8,
+    "to": 5.05,
+    "words": "3/3"
+   },
+   {
+    "from": 5.05,
+    "to": 7.32,
+    "words": "5/5"
+   },
+   {
+    "from": 7.32,
+    "to": 9.15,
+    "words": "4/4"
+   },
+   {
+    "from": 9.15,
+    "to": 11.2,
+    "words": "4/4"
+   }
+  ],
+  "found": 6,
+  "of": 6
+ },
+ "rt/cat-timid": {
+  "heard": "Okay, I'll try my best. Um, sure, I can do that. Me? Okay, I'll come. I'll try not to slow you down. For me? Thanks. Are you sure? Thank you.",
+  "lines": [
+   {
+    "from": 0,
+    "to": 2.1,
+    "words": "5/5"
+   },
+   {
+    "from": 2.1,
+    "to": 4.51,
+    "words": "6/6"
+   },
+   {
+    "from": 4.51,
+    "to": 6.71,
+    "words": "4/4"
+   },
+   {
+    "from": 6.71,
+    "to": 8.63,
+    "words": "7/7"
+   },
+   {
+    "from": 8.63,
+    "to": 10.53,
+    "words": "3/3"
+   },
+   {
+    "from": 10.53,
+    "to": 12.5,
+    "words": "5/5"
+   }
+  ],
+  "found": 6,
+  "of": 6
+ }
+}

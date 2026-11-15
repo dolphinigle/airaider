@@ -1,0 +1,51 @@
+---
+id: E-0291
+title: voice lines: OpenAI speech options, prices, one-call-per-merc test
+date: 2026-11-16
+status: done
+type: research
+question: Which OpenAI speech route can voice each merc's repeatable lines (job, quest, gift barks) in one call per merc that we cut ourselves, and what does it cost per merc and for the whole set?
+verdict: "Yes: gpt-realtime-2.1-mini reads a merc's six barks in one call word for word (18 of 18) for about $0.0055, cut by whisper-1 word timings ($0.0014); gpt-4o-mini-tts is cheaper but shuts down 2027-01-06; gpt-audio-1.5 skips lines"
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+The designer (2026-11-16, verbatim): "chatgpt has a voice generation ai right? pls figure out what options and prices are there if we want to voice the repeatable dialogues (eg the \"assigned to quest\" or \"assigned to work\" dialgoues)", then "ideally they should be generated all together then cut by us -- so that the sound is consistent. but yea price first".
+
+The lines: each merc's six barks (D-0625, D-0626: two each for a job, a quest, a relic; `src/engine/quest/dialogue.ts` `barkOf`), plus the 36 stock lines (4 voices x 3 events x 3). Read OpenAI's own pricing, TTS, models, deprecations and custom-voice pages, then voice three sample mercs, all of a merc's lines in ONE request per route, cut the clip on silence, and price it from the returned usage. What would change our minds: a route that paraphrases or skips lines in a joint read, cuts that don't split cleanly, or per-merc costs well above a cent.
+
+## Setup
+
+- Sources (OpenAI's own docs, read 2026-11-16 by a web-fetch agent): developers.openai.com/api/docs/pricing, /guides/text-to-speech, /deprecations, /models, /guides/custom-voices.
+- `mercs.json`: three sample mercs, the stock barks of `dialogue.ts` (brash orc man / voice ash, warm elf woman / marin, timid catkin woman / shimmer), two lines each for job, quest, gift, and a one-line voice direction.
+- `voice.mjs [tts|audio|rt|all] [ids]`: one request per merc per route, the six lines joined by blank lines, the direction plus "Leave a clear one-second silence between lines." Routes: `tts` gpt-4o-mini-tts on /v1/audio/speech (instructions, pcm, sse for usage); `audio` gpt-audio-1.5 on chat completions (system: read exactly, word for word); `rt` gpt-realtime-2.1-mini on the Realtime websocket (same system text). Usage from the response, priced from the pricing page; `cost.json`.
+- `cut.py`: cutting on silence (the N-1 longest gaps). `align.mjs`: whisper-1 word timestamps, the script's words matched in order, each cut halfway between one line's last word and the next's first. `ear2.mjs`: a second transcription (gpt-4o-transcribe) for the disputed clips.
+- Listening page: https://claude.ai/artifact/PWfteAra7oVyiwdYPKB6Xo (cut lines for rt and tts, whole takes for all three; loudnorm -16 LUFS after cutting).
+
+## Result
+
+**Options (OpenAI docs, 2026-11-16):** tts-1 $15 / 1M chars, tts-1-hd $30 / 1M chars, gpt-4o-mini-tts $0.60 text in + $12 / 1M audio tokens out: all three deprecated, shutdown 2027-01-06, replacement gpt-realtime-2.1-mini (not on /v1/audio/speech: a Realtime workflow). gpt-realtime-2.1-mini $20 / 1M audio out ($0.60 text in, $2.40 text out); gpt-audio-1.5 and gpt-realtime-2.1 $64 / 1M audio out. No Batch API for speech. 13 voices (alloy, ash, ballad, coral, echo, fable, nova, onyx, sage, shimmer, verse, marin, cedar), English-optimized; instructions steer tone. Prompt-made custom voices only in GPT-Live; cloning from a recording is sales-gated (eligible customers, 20 a org). The usage policy requires telling players the voice is AI-generated.
+
+**Measured (one request per merc, six lines, about 12 s of speech; audio ≈ 20 tokens a second):**
+
+| Route | Per merc | Lines read exactly |
+|---|---|---|
+| gpt-realtime-2.1-mini | $0.0049-0.0061 (mean $0.0055; reasoning text tokens are about 1/8 of it) | 18 / 18 |
+| gpt-4o-mini-tts | $0.0028-0.0043 (mean $0.0036) | 18 / 18 |
+| gpt-audio-1.5 | $0.0176-0.0275 (mean $0.0210) | 16 / 18: dropped the first line in 2 of 3 takes |
+
+Cut step whisper-1 ≈ $0.0014 a merc. Per 100 mercs with the cut: realtime mini ≈ $0.69, mini-tts ≈ $0.50, gpt-audio-1.5 ≈ $2.24. The offline stock set (4 tones x 9 lines, each tone in all 13 voices = 52 calls) ≈ $0.36. Spent on the test: $0.126.
+
+**Cutting:** silence alone fails: the voices pause inside a line ("Fine. ... I'll get started.") as long as between lines, so the longest-gap split put cuts mid-line on most clips (`cut.json`). Word timings found and cut all 36 lines on the two good routes.
+
+**Direction:** "soft, ... quiet but clear" for the shy catkin made Realtime whisper half her lines almost inaudibly (the loudness trace near zero where they belong) while its own transcript listed every line; the transcriber heard 3 of 6. "always at a normal, even speaking volume, never whispering" fixed it (6 of 6). A route's own transcript is no proof the audio holds the line.
+
+## Verdict
+
+Voicing barks is cheap enough to ignore (under a cent a merc), and one call per merc cut by us works when the cut uses word timings and the direction fixes the volume. Use gpt-realtime-2.1-mini (current, verbatim in this test); gpt-4o-mini-tts only for files made before 2027-01-06. Voice quality is the designer's ear: not judged here. No decision yet: whether to voice at all is the designer's.
+
+## Next
+
+If the designer likes the voices: a voice-per-merc rule (which of the 13 voices by race, gender and tone, plus the direction line), the offline stock set (52 calls), and the online path (voice a merc's own lines on hire through the proxy). Other vendors (ElevenLabs and the like) not compared yet.
