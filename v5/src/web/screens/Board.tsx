@@ -1,23 +1,24 @@
-// Quest board (D-0305, D-0310, D-0320; ui-ai.md "The weekly path"; ui-language.md): three contract posters, then the squad picker
-// (a roster grid of portrait tiles and a sticky squad bar). Every press is a listed choice: a poster or a tab (selectQuest), a tile
-// (squad add / remove), ↑ (squad up), ⤒ (levelUp), Auto-pick (fill), Skip, Send (ok); anything else stays in Rest. Odds, check
+// Quest board (D-0305, D-0310, D-0320; ui-ai.md "The weekly path"; ui-language.md): three contract posters, then the picked poster
+// over the squad panel; the mercs are the unit tray's cards (D-0700: a click adds one to the next free slot or takes it out, a drag
+// puts it in a chosen slot or reorders). Every press is a listed choice: a poster or a tab (selectQuest), a slot or a tray card
+// (squad add / remove / up), ↑ (squad up), Auto-pick (fill), Skip, Send (ok); anything else stays in Rest. Odds, check
 // goers and costs are the engine's (estimateQuest, checkPreview, the ok choice's preview, awayCost); the GUI only shows them.
 
 import { useState, type ReactNode } from 'react';
 import type { Choice, Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import {
-  NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, loansOf, matchups, maxHp, nextSquadStep, power, questGold,
+  NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, matchups, maxHp, nextSquadStep, power, questGold,
   attackOf, placeBonus, placeRule, shownSquad, targetingOpen, ticketShown, worldView,
 } from '../../engine/index';
 import { FAMILY_ICON, KIND_ICON, SKILL_ICON, byId, findChoice, foeImg, goodIcon, pct } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { StarRow, TicketChips, starNum } from '../icons';
-import { Badge, Chip, Dock, NodeChip, Pips, PortraitCard, Ring, ScreenHead, Slot, Tabs, num, tip, useUnitCard, type BadgeSpec } from '../kit';
+import { Chip, NodeChip, Pips, PortraitCard, Ring, ScreenHead, Slot, num, tip } from '../kit';
 import { EventBannerBox, LibraryGuide } from './common';
 import { ModChips, Rest, TypeChips } from './parts';
 import type { ScreenProps } from './props';
-import { Inspector, hoverProps, useInspect, type Inspect } from './Inspector';
+import { useTrayDrag } from '../tray/drag';
 import './board.css';
 import { SkillIcon } from '../SkillIcon';
 
@@ -145,96 +146,69 @@ function Act({ c, send, kind, testid, why, tipLines, children }: { c?: Choice; s
   );
 }
 
-// ------------------------------------------------------------ the squad picker
+// ------------------------------------------------------------ the squad panel
 
-interface MercActs { toggle?: Choice; up?: Choice; lv?: Choice; open?: Choice }
-const mercActs = (cs: Choice[], m: Merc, on: boolean): MercActs => ({
-  toggle: findChoice(cs, 'squad', c => c.unit === m.id && c.op === (on ? 'remove' : 'add')),
-  up: findChoice(cs, 'squad', c => c.unit === m.id && c.op === 'up'),
-  lv: findChoice(cs, 'levelUp', c => c.unit === m.id),
-  open: findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id),
-});
+/** The commands the board draws itself (posters, the squad panel); every other listed choice stays in Rest. */
+const HANDLED = ['selectQuest', 'squad', 'fillSquad', 'confirmPlan', 'skipQuest'];
 
-/** D-0561 item 9: the merc's matchup chips on this quest (the engine's matchups: good or bad, with the reason). */
-const chipsOf = (s: GameState, m: Merc, q: Quest) => matchups(fightMerc(s, m, m.hp), q);
-
-/** One roster tile: the face, its level and stars, the HP bar, ⚔ Power, the quest fit (Weak type, each check skill's level). */
-function Tile({ s, m, q, at, acts, goes, send, away, onInfo, ins }: {
-  s: GameState; m: Merc; q: Quest; at: number; acts: MercActs; goes: Set<string>; send: Send; away: boolean; onInfo: () => void; ins: Inspect;
-}) {
-  const on = at >= 0, mx = maxHp(m), skills = [...new Set(q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : [])))];
-  const chips = chipsOf(s, m, q);
-  const badges: BadgeSpec[] = [];
-  if (away) badges.push({ kind: 'away', tip: ['On loan', 'away this week'] });
-  if (m.injuries.length) badges.push({ kind: 'hurt', n: m.injuries.length, tip: ['Injuries', ...m.injuries.map(x => x.name)] });
-  if (!jobOf(s, m.id) && !away) badges.push({ kind: 'idle', tip: ['No Job', 'idle at home this week'] });
-  const lines = [m.name, `Level ${m.level} · ⚔ Power ${power(s, m)}`, `❤ ${m.hp} of ${mx}`, m.wound ? '✚ unhealed: no medicine' : null,
-    on ? (at === 0 ? 'front: takes the hits' : `slot ${at + 1}`) : null, acts.toggle?.label ?? (away ? 'on loan' : on ? null : 'the squad is full'), 'hover: the card · ⋯: pin it'];
+/** One squad slot: the face (a drop target for a tray card, D-0700; it drags to another slot or back to the tray; a click takes it
+ *  out), the name, ⚔ Power, the merc's fit to the quest (Weak / Resist, each check skill's level) and its place passive. */
+function SquadSlot({ s, q, i, cs, send, goes }: { s: GameState; q: Quest; i: number; cs: Choice[]; send: Send; goes: Set<string> }) {
+  const d = useTrayDrag(), id = s.quest.plan.squad[i], m = id ? mercOf(s, id) : undefined;
+  const at = { squad: i, unit: id }, mine = !!id && d.hold?.unit === id, st = mine ? null : d.state(at);
+  const x = m && findChoice(cs, 'squad', c => c.unit === m.id && c.op === 'remove'), up = m && findChoice(cs, 'squad', c => c.unit === m.id && c.op === 'up');
+  const place = m ? Math.round(placeBonus(m, i === 0) * 100) : 0; // D-0583: the class's place passive in this slot
+  const skills = [...new Set(q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : [])))];
+  const where = i === 0 ? 'front: takes the hits' : `slot ${i + 1}`;
+  const click = (): void => { if (d.hold) { if (mine) d.put(); else d.drop(at); } else if (x) send(x); };
   return (
-    <div className={`qb-tile${on ? ' on' : ''}${m.wound ? ' unhealed' : ''}${away ? ' away' : ''}`} data-testid="merc-tile" data-merc={m.id} {...hoverProps(ins, m.id)}
-      onContextMenu={e => { e.preventDefault(); onInfo(); }}>
-      <PortraitCard m={m} size="md" stars selected={on} dim={away} badges={badges} bars={{ hp: { hp: m.hp, max: mx } }}
-        keyNumber={<Chip size="sm" icon="⚔" n={power(s, m)} tip={['⚔ Power', 'abilities × damage × speed × HP']} />}
-        onClick={() => { ins.look(m.id, true); if (acts.toggle) send(acts.toggle); }} tip={lines} testid={`tile-${m.id}`} />
-      {on && <span className="qb-order" aria-hidden="true">{at === 0 ? '🛡' : at + 1}</span>}
-      {acts.lv && <button type="button" className="qb-lv" data-testid="tile-lv" onClick={() => send(acts.lv!)} {...tip(['Level up', acts.lv.label], { named: true })}><Badge kind="level" /></button>}
-      <button type="button" className="qb-info" data-testid="tile-info" onClick={onInfo} {...tip(['Details'], { named: true })} aria-label={`Details: ${m.name}`}>⋯</button>
-      <span className="qb-fit">
+    <span className="qb-slot">
+      {i === 0 && <span className="qb-front" {...tip(['Front', 'takes the hits'])}>🛡</span>}
+      {m ? <Slot state="filled" size="md" drop={at} unit={m.id} label={m.name} tip={[m.name, where, x ? 'click: take out · drag: move' : null]} testid="squad-slot"
+          lit={st?.lit} dim={st?.dim} over={st?.over} held={mine} onPointerDown={d.grab(m.id, 'squad')} onClick={click}>
+          <PortraitCard m={m} size="md" name={false} bars={{ hp: { hp: m.hp, max: maxHp(m) } }} />
+        </Slot>
+        : <Slot state="empty" size="md" drop={at} label={`Empty: ${where}`} tip={['Empty', 'click a card in the tray, or drag one here']} testid="squad-slot"
+          lit={st?.lit} dim={st?.dim} over={st?.over} onClick={click} />}
+      {m && place ? <span className="qb-place" data-testid="squad-place"><Chip size="sm" icon="⚔" delta={place}
+        tip={['Place', `${place > 0 ? '+' : '−'}${Math.abs(place)}% damage ${i === 0 ? 'at the front' : 'behind'}`, `${attackOf(m)!.skill}: ${placeRule(attackOf(m)!.skill)}`]} /></span> : null}
+      {up && <button type="button" className="qb-up" data-testid="squad-up" onClick={() => send(up)} {...tip(['Forward', up.label], { named: true })}>↑</button>}
+      <span className="qb-sname">{m ? m.name.split(' ')[0] : i === 0 ? 'Front' : `Slot ${i + 1}`}</span>
+      {m && <span className="qb-fit">
+        <Chip size="sm" icon="⚔" n={power(s, m)} tip={['⚔ Power', 'abilities × damage × speed × HP']} />
         {m.wound ? <span className="qb-unhealed" data-testid="unhealed" {...tip(['✚ Unhealed', `${m.wound} HP short of max`, 'every Medicine good was out when the squad came home; it carries until a week with Medicine in stock'])}>✚</span> : null}
-        {chips.map(c => <Chip key={c.trait} size="sm" tone={c.good ? 'ok' : 'bad'} icon={c.good ? '▲' : '▼'} tip={[c.trait, c.why]} />)}
+        {matchups(fightMerc(s, m, m.hp), q).map(c => <Chip key={c.trait} size="sm" tone={c.good ? 'ok' : 'bad'} icon={c.good ? '▲' : '▼'} tip={[c.trait, c.why]} />)}
         {skills.map(k => {
           const lv = effLevel(m, k);
           return lv >= 1 ? <Chip key={k} size="sm" tone={goes.has(`${k}:${m.id}`) ? 'ok' : 'plain'} icon={<SkillIcon skill={k} />} n={Math.floor(lv)}
             tip={[`${k} ${num(lv)}`, goes.has(`${k}:${m.id}`) ? 'takes this check' : 'for this quest\'s check']} /> : null;
         })}
-      </span>
-    </div>
+      </span>}
+    </span>
   );
 }
 
-type Sort = 'power' | 'fit';
-/** The commands the board draws itself (posters, tiles, the squad bar); every other listed choice stays in Rest. */
-const HANDLED = ['selectQuest', 'squad', 'fillSquad', 'confirmPlan', 'skipQuest'];
-/** The fit sort (display only): has the quest's Weak type, then the summed levels of its check skills, then Power. */
-function fitScore(s: GameState, m: Merc, q: Quest): number {
-  const skills = [...new Set(q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : [])))];
-  return chipsOf(s, m, q).reduce((a, c) => a + (c.good ? 1000 : -1000), 0) + skills.reduce((a, k) => a + effLevel(m, k), 0);
-}
-
-/** The sticky squad bar: the slots front to back, ↑ to move forward, the win Ring, the gold, the warnings, then the three verbs. */
-function SquadBar({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; send: Send }) {
+/** The squad panel under the picked poster: the slots front to back, the win Ring, the gold, the warnings, then the three verbs. */
+function SquadPanel({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; send: Send }) {
   const plan = s.quest.plan, ok = byId(cs, 'ok'), fill = byId(cs, 'fill'), skip = byId(cs, 'skip');
   const est = plan.squad.length ? estimateQuest(s, q, plan.squad) : null;
   const pv = ok?.preview as { goldMult?: number; gold?: number; brink?: string[]; away?: ReturnType<typeof awayCost> } | undefined;
   const away = pv?.away ?? (plan.squad.length ? awayCost(s, plan.squad) : null);
   const mult = plan.squad.length ? (pv?.goldMult ?? goldMult(plan.squad.map(id => mercOf(s, id)).filter((m): m is Merc => !!m))) : null;
-  const step = nextSquadStep(s);
+  const next = nextSquadStep(s);
   const sims = est?.sims?.of ? `from ${est.sims.of} test fights` : null;
+  const goes = new Set(checkPreview(s, q, plan.squad).flatMap(c => (c.unit ? [`${c.skill}:${c.unit}`] : [])));
   return (
-    <Dock className="qb-dock" testid="squad-bar">
+    <section className="qb-squad" data-testid="squad-bar">
       <span className="qb-slots">
-        {Array.from({ length: q.size }, (_, i) => {
-          const id = plan.squad[i], m = id ? mercOf(s, id) : undefined;
-          const x = m && findChoice(cs, 'squad', c => c.unit === m.id && c.op === 'remove'), up = m && findChoice(cs, 'squad', c => c.unit === m.id && c.op === 'up');
-          const place = m ? Math.round(placeBonus(m, i === 0) * 100) : 0; // D-0583: the class's place passive in this slot
-          return (
-            <span key={i} className="qb-slot">
-              {i === 0 && <span className="qb-front" {...tip(['Front', 'takes the hits'])}>🛡</span>}
-              {m ? <Slot state="filled" size="sm" label={m.name} tip={[m.name, i === 0 ? 'front: takes the hits' : `slot ${i + 1}`, x ? 'press to remove' : null]} onClick={x ? () => send(x) : undefined} testid="squad-slot">
-                <PortraitCard m={m} size="sm" name={false} bars={{ hp: { hp: m.hp, max: maxHp(m) } }} />
-              </Slot>
-                : <Slot state="empty" size="sm" tip={['Empty', 'press a merc in the grid']} testid="squad-slot" />}
-              {m && place ? <span className="qb-place" data-testid="squad-place"><Chip size="sm" icon="⚔" delta={place}
-                tip={['Place', `${place > 0 ? '+' : '−'}${Math.abs(place)}% damage ${i === 0 ? 'at the front' : 'behind'}`, `${attackOf(m)!.skill}: ${placeRule(attackOf(m)!.skill)}`]} /></span> : null}
-              {up && <button type="button" className="qb-up" data-testid="squad-up" onClick={() => send(up)} {...tip(['Forward', up.label], { named: true })}>↑</button>}
-            </span>
-          );
-        })}
-        {step && step.size > q.size && <Slot state="locked" size="sm" testid="squad-locked"
-          tip={['Locked', `a Lv ${step.level} fighter opens this slot`, `your ${step.size === 2 ? '2nd' : '3rd'} best fighter is Lv ${step.best}`]} />}
+        {Array.from({ length: q.size }, (_, i) => <SquadSlot key={i} s={s} q={q} i={i} cs={cs} send={send} goes={goes} />)}
+        {next && next.size > q.size && <span className="qb-slot locked">
+          <Slot state="locked" size="md" testid="squad-locked" tip={['Locked', `a Lv ${next.level} fighter opens this slot`, `your ${next.size === 2 ? '2nd' : '3rd'} best fighter is Lv ${next.best}`]} />
+          <span className="qb-lockwhy">Lv {next.level} fighter opens this</span>
+        </span>}
       </span>
       <span className="qb-sum">
-        {est ? <Ring pct={est.win * 100} size="sm" tip={[`Win ${pct(est.win)}`, est.fights.length ? `per fight ${est.fights.map(f => pct(f.win)).join(' · ')}` : null,
+        {est ? <Ring pct={est.win * 100} size="md" tip={[`Win ${pct(est.win)}`, est.fights.length ? `per fight ${est.fights.map(f => pct(f.win)).join(' · ')}` : null,
           est.hurt >= 0.05 ? `🩹 someone goes down in ${pct(est.hurt)} of runs` : null, est.dies >= 0.01 ? `☠ a merc dies in ${pct(est.dies)} of runs` : null, sims]} /> : null}
         <span className="qb-dgold" data-testid="squad-gold" {...tip(['Gold', mult != null ? `🪙 ${questGold(q)} × ${mult.toFixed(2)} (the squad's CHA and traits)` : `🪙 ${questGold(q)} before the squad's CHA`])}>
           <span aria-hidden="true">🪙</span>{num(pv?.gold ?? questGold(q))}</span>
@@ -247,49 +221,19 @@ function SquadBar({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; se
         <Act c={skip} send={send} kind="small" testid="skip" tipLines={skip ? [skip.label] : undefined}>Skip</Act>
         <Act c={ok} send={send} kind="go" testid="squad-send" why={`Pick ${q.size - plan.squad.length} more`}>Send ▸</Act>
       </span>
-    </Dock>
-  );
-}
-
-function Picker({ s, q, cs, send, ins }: { s: GameState; q: Quest; cs: Choice[]; send: Send; ins: Inspect }) {
-  const [sort, setSort] = useState<Sort>('power'), card = useUnitCard(); // the designer, 2026-11-15: a right-click (or ⋯) opens the unit card popup; the card column is gone
-  const plan = s.quest.plan, loaned = new Set(loansOf(s).map(o => o.unit));
-  const goes = new Set(checkPreview(s, q, plan.squad).flatMap(c => (c.unit ? [`${c.skill}:${c.unit}`] : [])));
-  const list = [...s.roster.mercs].sort((a, b) => (sort === 'fit' ? fitScore(s, b, q) - fitScore(s, a, q) : 0) || power(s, b) - power(s, a));
-  return (
-    <div className="qb-pick">
-      <div className="qb-sort">
-        <Tabs value={sort} onChange={k => setSort(k as Sort)} items={[{ key: 'power', icon: '⚔', label: 'Power' }, { key: 'fit', icon: '🎯', label: 'Fit', tip: ['Fit', 'the Weak type, then the check skills'] }]} />
-      </div>
-      <div className="qb-grid" data-testid="roster-grid">
-        {list.map(m => {
-          const at = plan.squad.indexOf(m.id);
-          return <Tile key={m.id} s={s} m={m} q={q} at={at} acts={mercActs(cs, m, at >= 0)} goes={goes} send={send} away={loaned.has(m.id)} ins={ins} onInfo={() => card.openUnit(m.id)} />;
-        })}
-      </div>
-    </div>
+    </section>
   );
 }
 
 // ------------------------------------------------------------ the screen
 
 export function Board({ s, cs, send }: ScreenProps) {
-  const ins = useInspect();
   const plan = s.quest.plan, sel = s.quest.board.find(q => q.id === plan.quest);
   const skip = byId(cs, 'skip'), wp = byId(cs, 'weekplan'), pick = (q: Quest) => findChoice(cs, 'selectQuest', x => x.quest === q.id);
   const t = s.quest.target, targetOn = targetingOpen(s) && (t.kinds.length > 0 || !!t.good), wv = worldView(s);
-  // what the screen shows itself; the rest of the list stays reachable in Rest
-  // the pinned or hovered merc's card verbs: Add or Remove, Forward, Level up (Open card is the card's own button)
-  const cardM = sel && ins.unit ? mercOf(s, ins.unit) : undefined, cardAct = cardM ? mercActs(cs, cardM, plan.squad.includes(cardM.id)) : undefined;
-  const cardActions = cardM && cardAct && (
-    <>
-      {cardAct.toggle && <Act c={cardAct.toggle} send={send} kind="small" testid="inspect-toggle">{cardAct.toggle.cmd.t === 'squad' && (cardAct.toggle.cmd as { op?: string }).op === 'remove' ? 'Remove' : 'Add'}</Act>}
-      {cardAct.up && <Act c={cardAct.up} send={send} kind="small" testid="inspect-up">↑ Forward</Act>}
-      {cardAct.lv && <Act c={cardAct.lv} send={send} kind="small go" testid="inspect-lv">⤒ Level up</Act>}
-    </>
-  );
+  // what the screen shows itself (the tray holds ⤒ and the unit card); the rest of the list stays reachable in Rest
   const shown = new Set(['weekplan', 'skip', 'ok', 'fill']);
-  if (sel) for (const m of s.roster.mercs) { const a = mercActs(cs, m, plan.squad.includes(m.id)); for (const c of [a.lv, a.open]) if (c) shown.add(c.id); }
+  for (const c of cs) if (c.cmd.t === 'levelUp' || (c.cmd.t === 'open' && c.cmd.screen === 'merc')) shown.add(c.id);
   return (
     <section className="screen qb-screen">
       <ScreenHead title="Quest board" icon="⚔️" cs={cs} send={send} right={<>
@@ -304,18 +248,12 @@ export function Board({ s, cs, send }: ScreenProps) {
       <EventBannerBox s={s} cs={cs} send={send} />
       {sel ? (
         <>
-          <div className="insp-wrap">
-            <div className="qb-main">
-              <div className="qb-top">
-                <Poster s={s} q={sel} picked wide send={send} />
-                <span className="qb-tabs">{s.quest.board.filter(q => q.id !== sel.id).map(q => <QuestTab key={q.id} s={s} q={q} c={pick(q)} send={send} />)}</span>
-              </div>
-              <Picker s={s} q={sel} cs={cs} send={send} ins={ins} />
-            </div>
-            <Inspector s={s} unit={ins.unit} pinned={ins.pinned} onClose={ins.close} actions={cardActions} open={cardAct?.open ? () => send(cardAct.open!) : undefined} />
+          <div className="qb-top">
+            <Poster s={s} q={sel} picked wide send={send} />
+            <span className="qb-tabs">{s.quest.board.filter(q => q.id !== sel.id).map(q => <QuestTab key={q.id} s={s} q={q} c={pick(q)} send={send} />)}</span>
           </div>
+          <SquadPanel s={s} q={sel} cs={cs} send={send} />
           <Rest cs={cs} send={send} handled={HANDLED} skip={[...shown]} />
-          <SquadBar s={s} q={sel} cs={cs} send={send} />
         </>
       ) : (
         <>

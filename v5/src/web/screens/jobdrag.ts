@@ -6,12 +6,16 @@ import type { Choice, Command, GameEvent, GameState } from '../../engine/types';
 import { choices, clone, jobOf, step } from '../../engine/index';
 import { applyBaseCommand } from '../../engine/base';
 
-/** Where a face is dropped: a Job slot (its building, Job and the worker in it, if any) or the bench (no Job). */
-export type DropAt = { building: string; job: number; unit?: string } | 'bench';
+/** Where a face is dropped: a Job slot (its building, Job and the worker in it, if any), a squad slot (its index and the merc in it,
+ *  the quest board, D-0700) or the bench (the unit tray: no Job, not in the squad). */
+export type JobAt = { building: string; job: number; unit?: string };
+export type SquadAt = { squad: number; unit?: string };
+export type DropAt = JobAt | SquadAt | 'bench';
+export const isSquadAt = (at: DropAt): at is SquadAt => at !== 'bench' && 'squad' in at;
 /** A drop's plan: the Job board's choices in order, or the engine's reason it is refused; null when the drop changes nothing. */
 export type Plan = { ok: true; steps: Choice[] } | { ok: false; why: string } | null;
 
-export const dropKey = (at: DropAt): string => (at === 'bench' ? 'bench' : `${at.building}|${at.job}|${at.unit ?? ''}`);
+export const dropKey = (at: DropAt): string => (at === 'bench' ? 'bench' : isSquadAt(at) ? `squad|${at.squad}|${at.unit ?? ''}` : `${at.building}|${at.job}|${at.unit ?? ''}`);
 
 const sameCmd = (c: Command, cmd: Command): boolean => {
   if (c.t !== cmd.t || !('unit' in c) || !('unit' in cmd) || c.unit !== cmd.unit) return false;
@@ -34,6 +38,7 @@ export const boardOf = (s: GameState, door: Choice): GameState => step(s, door.c
  * the worker's `assign` into the unit's old Job (from the bench, the worker goes to the bench).
  */
 export function planDrop(board: GameState, unit: string, to: DropAt): Plan {
+  if (isSquadAt(to)) return null; // a squad slot is the quest board's (tray/drops.ts planSquad)
   const from = jobOf(board, unit), cmds: Command[] = [];
   if (to === 'bench') {
     if (!from) return null;

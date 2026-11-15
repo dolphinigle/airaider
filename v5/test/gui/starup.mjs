@@ -82,11 +82,11 @@ await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('airaider.
 await page.reload();
 await page.locator('button:has-text("Continue")').first().click();
 await page.locator('button[data-testid="poster"]').first().click(); // pick a quest: the squad picker's tiles show
-await page.locator('[data-testid="tile-info"]').first().click();     // the tile's ⋯ pins its merc's card
-const ins = page.locator('[data-testid="inspect"]');
+await page.locator('[data-testid="tray-card"]').first().click({ button: 'right' }); // D-0700: a tray card's right-click opens its unit card
+const ins = page.locator('[data-testid="unit-popup"] [data-testid="inspect"]');
 await ins.waitFor();
 await ins.locator('[data-testid="morale-gauge"]').click();
-check((await page.locator('[data-testid="morale-list"] [data-testid="morale-row"]').count()) >= 6, 'the pinned inspector card opens the same Morale list');
+check((await page.locator('[data-testid="morale-list"] [data-testid="morale-row"]').count()) >= 6, 'the unit card popup opens the same Morale list');
 await page.waitForTimeout(300);
 await shot('board-inspect-morale-list', false);
 await page.keyboard.press('Escape');

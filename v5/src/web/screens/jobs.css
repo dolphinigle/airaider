@@ -1,5 +1,5 @@
 /* The Job board (ui-language.md): foldable sections by kind, dense building tiles (thumbnail, name, one output Gauge, compact
-   JobSlots), the idle tray as a Dock. Tokens only (tokens.css); the kit parts keep their own look (kit.css). */
+   JobSlots); the unit tray (tray/tray.css) holds the units. Tokens only (tokens.css); the kit parts keep their own look (kit.css). */
 
 .jboard { gap: var(--s3); }
 .jboard > * { min-width: 0; }
@@ -48,23 +48,10 @@
 .jb-more:hover { border-color: var(--gold); background: var(--sunk); }
 .jb-more:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
 
-/* the idle tray: the units with no Job */
-.jtray { flex-wrap: nowrap; }
-.jtray-ic { font-size: var(--i-md); line-height: 1; font-family: "Game Emoji", var(--body); }
-.jtray-faces { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); flex: 1; min-width: 0; }
-.jtray .k-slot.s-filled { border-radius: var(--r-pill); }
-.jtray .k-pc.xs .k-pc-face, .jtray .k-pc.xs .k-pc-img { border-radius: var(--r-pill); }
-.jtray-note { flex: none; font: 600 var(--t-sm) var(--body); color: var(--dark-muted); }
-.jghost .k-pc { filter: drop-shadow(var(--sh2)); }
-.jghost .k-pc.xs .k-pc-face, .jghost .k-pc.xs .k-pc-img { border-radius: var(--r-pill); }
-
-/* phone: one column of tiles, the tray a bottom sheet strip that scrolls sideways */
+/* phone: one column of tiles */
 @media (max-width: 700px) {
   .jt-grid { grid-template-columns: minmax(0, 1fr); }
-  .jtray-faces { flex-wrap: nowrap; overflow-x: auto; padding: var(--s1) 0; }
-  .jtray-faces > * { flex: none; }
   .jb.compact .jb-w .jb-x { width: 32px; height: 32px; }
-  .jtray .k-slot.s-filled { touch-action: pan-x; } /* a sideways swipe scrolls the strip; a pull up starts the drag */
   .jb-more { min-width: 40px; height: 40px; }
   .js-head { min-height: 40px; }
 }

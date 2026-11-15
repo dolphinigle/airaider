@@ -67,6 +67,7 @@ await page.reload();
 await click('button:has-text("Continue")');
 await page.waitForSelector('.tile');
 await shot('base');
+check(await page.locator('[data-testid="tray"] [data-testid="tray-card"]').count() >= 1 && await page.locator('[data-testid="bench"], [data-testid="enddock"]').count() === 0, 'Base: the unit tray, no bench or second bottom bar');
 await popup('[data-drop="slot"] .k-pc', 'Base worker slot', 'right'); // the slot's click picks the worker up; right-click is the card
 
 await door('Job board', '[data-testid="job-tile"]'); await shot('jobs'); await back();
@@ -107,14 +108,14 @@ if (await card.count()) { await card.click(); await page.waitForSelector('[data-
 // the weekly path from here: board, run, reward, report
 await click('[data-door="board"]'); await page.waitForSelector('[data-testid="poster"]');
 await click('[data-testid="poster"] >> nth=0'); await click('[data-testid="squad-fill"]'); await shot('board');
-{ // a face with its own press (the board tile toggles the squad) keeps it on a click and opens the popup on right-click
-  const tile = page.locator('[data-testid="merc-tile"] [data-testid^="tile-"]').first(), was = await tile.getAttribute('aria-pressed');
-  await tile.click(); const now = await tile.getAttribute('aria-pressed');
-  check(now !== was && await page.locator(POP).count() === 0, 'Board: a tile click still toggles the squad (no popup)');
-  await tile.click(); check(await tile.getAttribute('aria-pressed') === was, 'Board: a second click toggles it back');
-  check(/right-click or hold: card/.test(await tile.getAttribute('data-tip') ?? ''), 'Board: the tile tip names right-click or hold');
-  await popup('[data-testid="merc-tile"] [data-testid^="tile-"]', 'Board', 'right');
-  check(await tile.getAttribute('aria-pressed') === was, 'Board: the right-click left the squad as it was');
+{ // D-0700: the mercs are the unit tray's cards; on the board a click adds one to the squad or takes it out, a right-click is the popup
+  const card = page.locator('[data-testid="tray"] [data-testid="tray-card"]:not(.thrall)').first(), was = await card.getAttribute('aria-pressed');
+  await card.click(); const now = await card.getAttribute('aria-pressed');
+  check(now !== was && await page.locator(POP).count() === 0, 'Board: a tray card click toggles the squad (no popup)');
+  await card.click(); check(await card.getAttribute('aria-pressed') === was, 'Board: a second click toggles it back');
+  check(await page.locator('[data-testid="squad-bar"] [data-testid="squad-slot"]').count() >= 1, 'Board: the squad panel shows its slots');
+  await popup('[data-testid="tray"] [data-testid="tray-card"]:not(.thrall)', 'Board', 'right');
+  check(await card.getAttribute('aria-pressed') === was, 'Board: the right-click left the squad as it was');
 }
 await click('[data-testid="squad-send"]'); await page.waitForSelector('.tile');
 await click('button:has-text("End week")');

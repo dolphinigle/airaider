@@ -117,8 +117,8 @@ await shot('needs-locked');
 // 6. a no-medicine week
 await load('rations-medicine.json', '[data-testid="poster"]');
 check((await page.locator('[data-testid="ration-Medicine"].low').count()) === 1, 'the Medicine row is OUT');
-await click('[data-testid="poster"] >> nth=0'); await page.waitForSelector('[data-testid="roster-grid"]'); // the picker opens on a picked poster (no merc cards before)
-check((await page.locator('[data-testid="unhealed"]').count()) >= 2, 'the squad picker marks the wounded unhealed');
+await click('[data-testid="poster"] >> nth=0'); await page.waitForSelector('[data-testid="squad-bar"]'); // the squad panel opens on a picked poster
+check((await page.locator('[data-testid="unhealed"]').count()) >= 2, 'the tray cards and the squad mark the wounded unhealed');
 await shot('medicine-board');
 await click('[data-testid="skip"]');
 await page.waitForSelector('.tile');
