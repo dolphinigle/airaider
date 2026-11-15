@@ -549,10 +549,11 @@ export const pitXp = (s: GameState): number => Math.round(pitOutput(s) * P.capti
  */
 export function workDoes(s: GameState, name: string): string[] | null {
   if (name !== 'Inn' && name !== 'Market') return null;
-  const wp = buildingKey(s, name).wp, top = P.quest.innRows.length, steps = Math.max(0, Math.min(top - 1, wp - 1));
+  const rows = name === 'Inn' ? P.quest.innRows : P.quest.marketRows; // D-0668: the Market keeps the old table
+  const wp = buildingKey(s, name).wp, top = rows.length, grows = name === 'Inn', steps = Math.max(0, grows ? wp - 1 : Math.min(top - 1, wp - 1));
   const star = (k: number): string => `${1 + Math.floor(k / 2)}${k % 2 ? '½' : ''}★`;
-  const pc = (x: number): string => `${Math.round(x * 10) / 10}%`;
-  const odds = (st: number): string => starRow(st).map((x, k) => (x > 0.04 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ');
+  const pc = (x: number): string => `${x >= 1 ? Math.round(x * 10) / 10 : Math.round(x * 100) / 100}%`; // a tiny chance keeps two decimals (0.01%), never "0%"
+  const odds = (st: number): string => starRow(st, rows).map((x, k) => (x >= 0.005 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ');
   const what = name === 'Inn'
     ? 'One recruit comes each week the Inn is staffed. More work brings better recruits, never more of them.'
     : "The Trader's work raises the quality of the Unknowns on the stall, never their price or their number.";
@@ -560,7 +561,7 @@ export function workDoes(s: GameState, name: string): string[] | null {
   return [
     what,
     `This week's work ${figText(wp)}: ${odds(steps)}.`,
-    ...(next <= top - 1 ? [`At work ${next + 1}: ${odds(next)}. In between, the odds move smoothly.`] : ['This is the best it gets.']),
+    ...(next <= top - 1 || grows ? [`At work ${next + 1}: ${odds(next)}. In between, the odds move smoothly.`] : ['This is the best it gets.']),
   ];
 }
 

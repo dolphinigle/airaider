@@ -653,18 +653,23 @@ export function sellThing(s: GameState, kind: SellKind, id: string, ev: GameEven
 }
 
 /** A ticket quality from v4's rows (P.quest.innRows, balance.md "Tickets") at `steps` output steps above 1, clamped to the table; never 5★ (D-0466: the lean budget). */
-function rowStar(s: GameState, steps: number): number {
-  const row = starRow(steps);
+function rowStar(s: GameState, steps: number, rows: number[][] = P.quest.innRows): number {
+  const row = starRow(steps, rows);
   return weighted(s.rng, row.map((_, i) => 1 + 0.5 * i), x => row[(x - 1) * 2]!);
 }
 /**
  * D-0667 (the designer: "the inn chance should smooth when its between two tiers"): the odds row at `steps` (% for 1 / 1½ / 2 ...★),
  * clamped to the table; between two rows the odds are blended by the fraction, so every bit of work counts, not only a whole point.
  */
-export function starRow(steps: number): number[] {
-  const rows = P.quest.innRows, x = Math.max(0, Math.min(rows.length - 1, steps)), i = Math.floor(x), f = x - i;
-  const a = rows[i]!, b = rows[Math.min(rows.length - 1, i + 1)]!;
-  return Array.from({ length: Math.max(a.length, b.length) }, (_, k) => (a[k] ?? 0) * (1 - f) + (b[k] ?? 0) * f);
+export function starRow(steps: number, rows: number[][] = P.quest.innRows): number[] {
+  const last = rows.length - 1, x = Math.max(0, Math.min(last, steps)), i = Math.floor(x), f = x - i;
+  const a = rows[i]!, b = rows[Math.min(last, i + 1)]!;
+  const row = Array.from({ length: Math.max(a.length, b.length) }, (_, k) => (a[k] ?? 0) * (1 - f) + (b[k] ?? 0) * f);
+  // D-0668 (the designer: "after 10 i think just add a rule for incrementing it"): past the Inn's last row every further point of work
+  // repeats the table's last step (row 10 less row 9), never under zero, the row scaled back to 100. The Market's old table stops at its top.
+  if (steps <= last || rows !== P.quest.innRows || last < 1) return row;
+  const prev = rows[last - 1]!, grown = row.map((v, k) => Math.max(0, v + (steps - last) * (v - (prev[k] ?? 0)))), sum = grown.reduce((t, v) => t + v, 0);
+  return sum > 0 ? grown.map(v => (v * 100) / sum) : row;
 }
 
 /**
@@ -676,8 +681,8 @@ export const innFloorStar = (s: GameState): number => rowStar(s, innSteps(s));
 /** The Inn's quality-star row steps: one up per P.quest.innRowPerOutput of its output above 1 (D-0300). */
 export const innSteps = (s: GameState): number => (buildingOutput(s, 'Inn') - 1) / P.quest.innRowPerOutput;
 /** A star row's mean quality star (rowStar's draw read as its expectation, no rng): the Research screen's Inn and Market key number. */
-export function rowMeanStar(steps: number): number {
-  const row = starRow(steps);
+export function rowMeanStar(steps: number, rows: number[][] = P.quest.innRows): number {
+  const row = starRow(steps, rows);
   const w = row.reduce((a, x) => a + x, 0);
   return w > 0 ? row.reduce((a, x, i) => a + (1 + 0.5 * i) * x, 0) / w : 1;
 }
@@ -733,14 +738,14 @@ export function restockMarket(s: GameState): Ware[] {
       out.push(ware({ kind: 'goods', ticket: null, good: g.name, qty: ro.marketGoodsQty, price: goodsPrice(g.name, ro.marketGoodsQty), needsTrader }));
     } else {
       const kind = drawKind(s); // D-0427: no relic kind; a Material only once the forge stands
-      out.push(ticketWare(newTicket(s, kind, rowStar(s, marketSteps(s)), level, 'market'), needsTrader));
+      out.push(ticketWare(newTicket(s, kind, rowStar(s, marketSteps(s), P.quest.marketRows), level, 'market'), needsTrader));
     }
   }
   // D-0329: premium tickets, the late gold sink: at the roster's top level, the quality-star row P.roster.premiumRows above the wares'
   // and P.roster.premiumStarUp on top, so a premium is always better than the same row's plain ware (never a 5★ floor)
   for (let i = 0; i < ro.premiumPerTier * mt; i++) {
     const kind = drawKind(s);
-    const star = Math.min(4.5, rowStar(s, marketSteps(s) + ro.premiumRows) + ro.premiumStarUp);
+    const star = Math.min(4.5, rowStar(s, marketSteps(s) + ro.premiumRows, P.quest.marketRows) + ro.premiumStarUp);
     // a unit premium promises its star (roster's promiseLean, D-0464 item 3 with D-0466), so it is never the plain 1★; a Material's star is inherent
     out.push({ ...ticketWare(newTicket(s, kind, star, top, 'market', kind === 'material' ? [] : [promiseLean(s.rng, star)]), true, q.premiumMarkup), premium: true });
   }

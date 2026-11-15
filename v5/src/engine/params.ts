@@ -589,7 +589,15 @@ export const P = {
                              //   (r7: was 0.3; gates at 48% ended 3 hards in playtest 5, the only hard losses once squad 3 came)
     unknownPairDeal: 3,      // combat.md: an Unknown family deals about 3 Weak/Resist pairs or none
     // balance.md: Inn quality-star rows (v4; the lean budget, D-0472 item 1), % for 1 / 1½ / 2 / 2½ / 3 / 3½ / 4★; row = 1 + the Inn's output above 1 (innRowPerOutput)
-    innRows: [
+innRows: [
+      // D-0668 (the designer, 2026-11-15: "i think 1star should be gone by wp 4, 1.5 by wp 8", a tiny chance of 3★ and up even at one work, rows past 7,
+      // and past the last row the last step repeats, roster starRow): the
+      // common band slides up with work, 3★ and up stay rare; % for 1 / 1½ / 2 / 2½ / 3 / 3½ / 4★, work 1 to 10; between rows the odds blend (D-0667)
+      [54.86, 33, 10, 2, 0.1, 0.03, 0.01], [36.57, 41, 17, 5, 0.3, 0.1, 0.03], [18, 43, 27, 10.6, 1, 0.3, 0.1], [0, 42, 36, 18.8, 2, 1, 0.2],
+      [0, 31.5, 40, 22.5, 4, 1.5, 0.5], [0, 21, 42, 29, 5, 2, 1], [0, 10.5, 42, 36.5, 6, 3.5, 1.5], [0, 0, 41, 45.5, 7.5, 4, 2], [0, 0, 35, 49, 9, 4.5, 2.5], [0, 0, 29, 52.5, 10.5, 5, 3],
+    ] as number[][],
+    // D-0668: the Market's Unknowns keep the old rows (v4's; the Inn's table before D-0668), one row a point of the Trader's work above 1
+    marketRows: [
       [90, 8, 2], [82, 12, 5, 1], [74, 15, 7, 3, 1], [66, 17, 9, 5, 2, 1], [58, 19, 11, 6, 4, 1.5, 0.5], [50, 21, 13, 8, 5, 2, 1], [43, 22, 14, 10, 6, 3.5, 1.5],
     ] as number[][],
     innRecruits: 1,          // balance.md: 1 recruit Stranger per staffed week

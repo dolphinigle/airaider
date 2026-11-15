@@ -634,4 +634,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0665](D-0665-each-worker-gives-a-prestige-building-the-same-prestige-what.md) | Each worker gives a Prestige building the same Prestige, whatever its places | accepted | designer | 2026-11-15 |
 | [D-0666](D-0666-a-prestige-building-holds-prestige-only-through-its-workers-.md) | A Prestige building holds Prestige only through its workers' work | accepted | designer | 2026-11-15 |
 | [D-0667](D-0667-the-inn-s-and-the-market-s-star-odds-blend-between-two-rows.md) | The Inn's and the Market's star odds blend between two rows | accepted | designer | 2026-11-15 |
+| [D-0668](D-0668-the-inn-s-odds-table-the-common-band-slides-up-with-work-the.md) | The Inn's odds table: the common band slides up with work, the rare stars stay rare, past work 10 the last step repeats | accepted | designer | 2026-11-15 |
+| [D-0669](D-0669-the-inn-s-tier-1-upgrade-look-for-a-skill-at-worse-odds.md) | The Inn's tier-1 upgrade: look for a skill, at worse odds | accepted | designer | 2026-11-15 |
 <!-- index:end -->
