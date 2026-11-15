@@ -20,10 +20,11 @@ describe('D-0790: weekly decay', () => {
     expect(goldDecay(s, -50)).toBe(0);
     s.stock = { wood: 50, vegetables: 20 }; s.gold = 450;
     const d = decayWeek(s);
-    expect(d.goods.wood).toBeCloseTo(0.5);
-    expect(d.goods.vegetables).toBeCloseTo(0.6);
-    expect(d.gold).toBe(4);
-    expect([s.stock.wood, s.stock.vegetables, s.gold]).toEqual([49.5, 19.4, 446]);
+    const dw = 50 * P.base.decay.goods, dv = 20 * P.base.decay.perishable, dg = Math.floor(450 * P.base.decay.gold); // D-0792's rates (E-0350)
+    expect(d.goods.wood).toBeCloseTo(dw);
+    expect(d.goods.vegetables).toBeCloseTo(dv);
+    expect(d.gold).toBe(dg);
+    expect(s.stock.wood).toBeCloseTo(50 - dw); expect(s.stock.vegetables).toBeCloseTo(20 - dv); expect(s.gold).toBe(450 - dg);
   });
 
   it('the Market\'s tier-4 research slows every rate 10% a level, 8 levels at most', () => {
@@ -34,7 +35,7 @@ describe('D-0790: weekly decay', () => {
     expect(decayFactor(s)).toBe(1);
     b.nodes[DECAY_NODE] = 3;
     expect(decayFactor(s)).toBeCloseTo(0.7);
-    expect(goodDecay(s, 'wood', 100)).toBeCloseTo(0.7);
+    expect(goodDecay(s, 'wood', 100)).toBeCloseTo(100 * P.base.decay.goods * 0.7);
     b.nodes[DECAY_NODE] = 8;
     expect(decayFactor(s)).toBeCloseTo(0.2);
     b.nodes.t4 = 0; // the node sits under tier 4: without it, no level counts

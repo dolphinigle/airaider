@@ -1,0 +1,225 @@
+  Library: Lamplight (toggle) T2: oil · made at T2 · 2 buildings (Alchemy Lab, Farm) · skill gate 4 · research depth 2
+  Library: Copying (toggle) T3: parchment · made at T2 · 2 buildings (Workshop, Hunter's Lodge) · skill gate 6 · research depth 1
+  Library: Annals (toggle) T4: ink · made at T4 · 3 buildings (Alchemy Lab, Mine, Farm) · skill gate 5 · research depth 2
+  Colosseum: Cutmen (toggle) T2: bandages · made at T2 · 2 buildings (Tailor, Farm) · skill gate 3 · research depth 2
+  Colosseum: Armed Bouts (toggle) T3: practice weapons · made at T3 · 3 buildings (Workshop, Work Yard, Farm) · skill gate 5 · research depth 1
+! Colosseum: Beast Fights (toggle) T4: beasts · made at T4 · 6 buildings (Pasture, Smithy, Mine, Workshop, Farm, Hunter's Lodge) · skill gate 8 · research depth 2 · 6 buildings
+! Salon: Gaming Tables (toggle) T2: games · made at T2 · 2 buildings (Workshop, Work Yard) · skill gate 5 · research depth 1 · skill 5
+! Salon: Wine Service (toggle) T3: wine · made at T3 · 4 buildings (Kitchen, Farm, Workshop, Mine) · skill gate 7 · research depth 2 · skill 7
+! Salon: Banquet (toggle) T4: feast · made at T4 · 4 buildings (Kitchen, Farm, Hunter's Lodge, Pasture) · skill gate 10 · research depth 2 · skill 10
+  Armory: Oiling (toggle) T2: oil · made at T2 · 2 buildings (Alchemy Lab, Farm) · skill gate 4 · research depth 2
+  Armory: Scouring (toggle) T3: soap · made at T2 · 2 buildings (Alchemy Lab, Farm) · skill gate 4 · research depth 2
+! Armory: Refitting (toggle) T4: belts and clasps · made at T3 · 6 buildings (Tailor, Hunter's Lodge, Smithy, Mine, Workshop, Farm) · skill gate 5 · research depth 2 · 6 buildings
+  Museum: Draping (toggle) T2: linen · made at T1 · 2 buildings (Tailor, Farm) · skill gate 2 · research depth 2
+! Museum: Preserving (toggle) T3: spirits · made at T3 · 5 buildings (Alchemy Lab, Kitchen, Farm, Workshop, Mine) · skill gate 5 · research depth 2 · 5 buildings
+  Museum: Vitrines (toggle) T4: glassware · made at T3 · 3 buildings (Smithy, Work Yard, Mine) · skill gate 8 · research depth 1
+  Garden: Running Water (toggle) T2: water · made at T1 · 1 buildings (Work Yard) · skill gate 0 · research depth 0
+  Garden: Fertilizing (toggle) T3: fertilizer · made at T3 · 1 buildings (Pasture) · skill gate 0 · research depth 2
+  Garden: Rich Soil (toggle) T4: strong fertilizer · made at T4 · 5 buildings (Laboratory, Smithy, Mine, Work Yard, Pasture) · skill gate 8 · research depth 2
+  Zoo: Grazing (toggle) T2: vegetables · made at T1 · 1 buildings (Farm) · skill gate 0 · research depth 1
+  Zoo: Feeding (toggle) T3: meat · made at T2 · 1 buildings (Hunter's Lodge) · skill gate 0 · research depth 1
+! Zoo: New Stock (toggle) T4: beasts · made at T4 · 6 buildings (Pasture, Smithy, Mine, Workshop, Farm, Hunter's Lodge) · skill gate 8 · research depth 2 · 6 buildings
+  Guild Hall: Carpets (toggle) T2: linen · made at T1 · 2 buildings (Tailor, Farm) · skill gate 2 · research depth 2
+  Guild Hall: Guest Ale (toggle) T3: beer · made at T3 · 4 buildings (Kitchen, Farm, Workshop, Mine) · skill gate 4 · research depth 2
+! Guild Hall: Sweetmeats (toggle) T4: sweets · made at T4 · 6 buildings (Kitchen, Pasture, Farm, Alchemy Lab, Workshop, Mine) · skill gate 8 · research depth 2 · 6 buildings
+  Farm: Watering (toggle) T2: water · made at T1 · 1 buildings (Work Yard) · skill gate 0 · research depth 0
+  Farm: Fertilizing (toggle) T3: fertilizer · made at T3 · 1 buildings (Pasture) · skill gate 0 · research depth 2
+  Farm: Rich Soil (toggle) T4: strong fertilizer · made at T4 · 5 buildings (Laboratory, Smithy, Mine, Work Yard, Pasture) · skill gate 8 · research depth 2
+  Pasture: Animal Treats (toggle) T2: gruel · made at T2 · 3 buildings (Kitchen, Farm, Work Yard) · skill gate 0 · research depth 2
+  Pasture: Salt Lick (toggle) T4: salt · made at T4 · 2 buildings (Workshop, Mine) · skill gate 3 · research depth 1
+! Pasture: Blessed Herd (toggle) T4: spirit essence · made at T4 · 7 buildings (Shrine, Kitchen, Pasture, Farm, Alchemy Lab, Workshop, Mine) · skill gate 8 · research depth 3 · 7 buildings
+  Hunter's Lodge: Snares (toggle) T2: rope · made at T2 · 2 buildings (Workshop, Farm) · skill gate 3 · research depth 1
+! Hunter's Lodge: Gear Belts (toggle) T3: belts and clasps · made at T3 · 6 buildings (Tailor, Hunter's Lodge, Smithy, Mine, Workshop, Farm) · skill gate 5 · research depth 2 · 6 buildings
+  Hunter's Lodge: Cage Traps (toggle) T3: cages · made at T3 · 4 buildings (Smithy, Mine, Workshop, Farm) · skill gate 4 · research depth 1
+! Work Yard: Work Boots (toggle) T2: boots · made at T2 · 4 buildings (Tailor, Hunter's Lodge, Workshop, Farm) · skill gate 4 · research depth 2 · 4 buildings
+  Work Yard: Iron Tools (toggle) T3: iron tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 5 · research depth 1
+! Work Yard: Hobnailed Boots (toggle) T4: fine boots · made at T4 · 7 buildings (Tailor, Hunter's Lodge, Smithy, Mine, Workshop, Farm, Alchemy Lab) · skill gate 10 · research depth 2 · 7 buildings, skill 10
+  Mine: Lamps (toggle) T2: oil · made at T2 · 2 buildings (Alchemy Lab, Farm) · skill gate 4 · research depth 2
+  Mine: Iron Tools (toggle) T3: iron tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 5 · research depth 1
+! Mine: Steel Tools (toggle) T4: steel tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 9 · research depth 1 · skill 9
+! Workshop: Blueprints (toggle) T2: parchment · made at T2 · 2 buildings (Workshop, Hunter's Lodge) · skill gate 6 · research depth 1 · skill 6
+  Workshop: Iron Tools (toggle) T3: iron tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 5 · research depth 1
+! Workshop: Steel Tools (toggle) T4: steel tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 9 · research depth 1 · skill 9
+! Tailor: Patterns (toggle) T2: parchment · made at T2 · 2 buildings (Workshop, Hunter's Lodge) · skill gate 6 · research depth 1 · skill 6
+  Tailor: Fulling (toggle) T3: soap · made at T2 · 2 buildings (Alchemy Lab, Farm) · skill gate 4 · research depth 2
+! Tailor: Steel Needles (toggle) T4: steel tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 9 · research depth 1 · skill 9
+  Smithy: Coal Fire (toggle) T3: coal · made at T2 · 1 buildings (Mine) · skill gate 0 · research depth 1
+  Smithy: Whetstones (toggle) T4: stone · made at T2 · 1 buildings (Mine) · skill gate 0 · research depth 1
+! Smithy: Fire Forge (toggle) T4: fire essence · made at T4 · 6 buildings (Laboratory, Alchemy Lab, Kitchen, Farm, Workshop, Mine) · skill gate 5 · research depth 2 · 6 buildings
+  Alchemy Lab: Clean Water (toggle) T2: water · made at T1 · 1 buildings (Work Yard) · skill gate 0 · research depth 0
+  Alchemy Lab: Coal Burner (toggle) T3: coal · made at T2 · 1 buildings (Mine) · skill gate 0 · research depth 1
+  Alchemy Lab: Glassware (toggle) T4: glassware · made at T3 · 3 buildings (Smithy, Work Yard, Mine) · skill gate 8 · research depth 1
+  Kitchen: Firewood (toggle) T2: wood · made at T1 · 1 buildings (Work Yard) · skill gate 0 · research depth 0
+  Kitchen: Iron Pots (toggle) T3: iron tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 5 · research depth 1
+! Kitchen: Ice Cellar (toggle) T4: frost essence · made at T4 · 9 buildings (Laboratory, Alchemy Lab, Hunter's Lodge, Kitchen, Farm, Workshop, Mine, Smithy, Work Yard) · skill gate 8 · research depth 2 · 9 buildings
+  Bathhouse: Soap (toggle) T2: soap · made at T2 · 2 buildings (Alchemy Lab, Farm) · skill gate 4 · research depth 2
+  Bathhouse: Basic clothes (toggle) T2: basic clothes · made at T2 · 2 buildings (Tailor, Farm) · skill gate 2 · research depth 2
+  Bathhouse: Very hot bath (toggle) T2: coal · made at T2 · 1 buildings (Mine) · skill gate 0 · research depth 1
+  Bathhouse: Barber (iron or steel tools) (toggle) T3: iron tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 5 · research depth 1
+! Bathhouse: Barber (iron or steel tools) (toggle) T3: steel tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 9 · research depth 1 · skill 9
+  Bathhouse: Cloaks (toggle) T3: cloak · made at T3 · 3 buildings (Tailor, Pasture, Farm) · skill gate 6 · research depth 2
+  Bathhouse: Herbal bath (toggle) T3: herbs · made at T1 · 1 buildings (Hunter's Lodge) · skill gate 0 · research depth 1
+! Bathhouse: Steam room (toggle) T4: fire essence · made at T4 · 6 buildings (Laboratory, Alchemy Lab, Kitchen, Farm, Workshop, Mine) · skill gate 5 · research depth 2 · 6 buildings
+  Bathhouse: Spa (toggle) T4: salt · made at T4 · 2 buildings (Workshop, Mine) · skill gate 3 · research depth 1
+  Bathhouse: Hair dye (toggle) T4: dye · made at T4 · 4 buildings (Alchemy Lab, Farm, Workshop, Mine) · skill gate 4 · research depth 2
+  Mess Hall: Meat (toggle) T2: meat · made at T2 · 1 buildings (Hunter's Lodge) · skill gate 0 · research depth 1
+  Mess Hall: Fish (toggle) T2: fish · made at T2 · 1 buildings (Hunter's Lodge) · skill gate 4 · research depth 1
+! Mess Hall: Fruit (toggle) T2: fruit · made at T2 · 1 buildings (Farm) · skill gate 6 · research depth 1 · skill 6
+  Mess Hall: Woodenware (toggle) T2: woodenware · made at T2 · 2 buildings (Workshop, Work Yard) · skill gate 0 · research depth 1
+  Mess Hall: Meal (toggle) T3: meal · made at T3 · 3 buildings (Kitchen, Farm, Hunter's Lodge) · skill gate 4 · research depth 2
+  Mess Hall: Bread (toggle) T3: bread · made at T3 · 2 buildings (Kitchen, Farm) · skill gate 3 · research depth 2
+  Mess Hall: Cheese (toggle) T3: cheese · made at T3 · 3 buildings (Kitchen, Pasture, Farm) · skill gate 4 · research depth 2
+! Mess Hall: Sweets (toggle) T4: sweets · made at T4 · 6 buildings (Kitchen, Pasture, Farm, Alchemy Lab, Workshop, Mine) · skill gate 8 · research depth 2 · 6 buildings
+! Mess Hall: Feast (toggle) T4: feast · made at T4 · 4 buildings (Kitchen, Farm, Hunter's Lodge, Pasture) · skill gate 10 · research depth 2 · skill 10
+  Mess Hall: Pottery (toggle) T4: pottery · made at T3 · 2 buildings (Workshop, Mine) · skill gate 4 · research depth 1
+  Tavern: Milk (toggle) T2: milk · made at T2 · 2 buildings (Pasture, Farm) · skill gate 0 · research depth 2
+! Tavern: Juice (toggle) T2: juice · made at T2 · 2 buildings (Kitchen, Farm) · skill gate 6 · research depth 2 · skill 6
+  Tavern: Woodenware (toggle) T2: woodenware · made at T2 · 2 buildings (Workshop, Work Yard) · skill gate 0 · research depth 1
+  Tavern: Beer (toggle) T3: beer · made at T3 · 4 buildings (Kitchen, Farm, Workshop, Mine) · skill gate 4 · research depth 2
+! Tavern: Wine (toggle) T3: wine · made at T3 · 4 buildings (Kitchen, Farm, Workshop, Mine) · skill gate 7 · research depth 2 · skill 7
+  Tavern: Tea (toggle) T3: tea · made at T3 · 3 buildings (Kitchen, Hunter's Lodge, Farm) · skill gate 6 · research depth 2
+! Tavern: Liqueur (toggle) T4: liqueur · made at T4 · 6 buildings (Alchemy Lab, Kitchen, Farm, Workshop, Mine, Pasture) · skill gate 7 · research depth 2 · 6 buildings
+  Tavern: Glassware (toggle) T4: glassware · made at T3 · 3 buildings (Smithy, Work Yard, Mine) · skill gate 8 · research depth 1
+! Tavern: Iced drinks (toggle) T4: frost essence · made at T4 · 9 buildings (Laboratory, Alchemy Lab, Hunter's Lodge, Kitchen, Farm, Workshop, Mine, Smithy, Work Yard) · skill gate 8 · research depth 2 · 9 buildings
+  Laundry: Basic clothes (toggle) T2: basic clothes · made at T2 · 2 buildings (Tailor, Farm) · skill gate 2 · research depth 2
+! Laundry: Boots (toggle) T2: boots · made at T2 · 4 buildings (Tailor, Hunter's Lodge, Workshop, Farm) · skill gate 4 · research depth 2 · 4 buildings
+  Laundry: Washing (toggle) T2: water · made at T1 · 1 buildings (Work Yard) · skill gate 0 · research depth 0
+! Laundry: Belts and clasps (toggle) T3: belts and clasps · made at T3 · 6 buildings (Tailor, Hunter's Lodge, Smithy, Mine, Workshop, Farm) · skill gate 5 · research depth 2 · 6 buildings
+  Laundry: Cloak (toggle) T3: cloak · made at T3 · 3 buildings (Tailor, Pasture, Farm) · skill gate 6 · research depth 2
+  Laundry: Laundry soap (toggle) T3: soap · made at T2 · 2 buildings (Alchemy Lab, Farm) · skill gate 4 · research depth 2
+! Laundry: Fine clothes (toggle) T4: fine clothes · made at T4 · 6 buildings (Tailor, Farm, Alchemy Lab, Workshop, Mine, Hunter's Lodge) · skill gate 10 · research depth 2 · 6 buildings, skill 10
+! Laundry: Jewelry (toggle) T4: jewelry · made at T4 · 5 buildings (Smithy, Mine, Alchemy Lab, Farm, Workshop) · skill gate 11 · research depth 2 · skill 11
+! Laundry: Fine boots (toggle) T4: fine boots · made at T4 · 7 buildings (Tailor, Hunter's Lodge, Smithy, Mine, Workshop, Farm, Alchemy Lab) · skill gate 10 · research depth 2 · 7 buildings, skill 10
+  Infirmary: Bandages (toggle) T2: bandages · made at T2 · 2 buildings (Tailor, Farm) · skill gate 3 · research depth 2
+  Infirmary: Salve (toggle) T2: salve · made at T2 · 3 buildings (Alchemy Lab, Hunter's Lodge, Farm) · skill gate 4 · research depth 2
+  Infirmary: Splints (toggle) T2: planks · made at T2 · 2 buildings (Workshop, Work Yard) · skill gate 0 · research depth 1
+! Infirmary: Potions (toggle) T3: potion · made at T3 · 8 buildings (Alchemy Lab, Hunter's Lodge, Kitchen, Farm, Workshop, Mine, Smithy, Work Yard) · skill gate 8 · research depth 2 · 8 buildings, skill 8
+  Infirmary: Surgery (toggle) T3: iron tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 5 · research depth 1
+! Infirmary: Spirits (toggle) T3: spirits · made at T3 · 5 buildings (Alchemy Lab, Kitchen, Farm, Workshop, Mine) · skill gate 5 · research depth 2 · 5 buildings
+! Infirmary: Medicines (toggle) T4: medicines · made at T4 · 7 buildings (Alchemy Lab, Tailor, Farm, Hunter's Lodge, Kitchen, Workshop, Mine) · skill gate 9 · research depth 2 · 7 buildings, skill 9
+! Infirmary: Spirit essence (toggle) T4: spirit essence · made at T4 · 7 buildings (Shrine, Kitchen, Pasture, Farm, Alchemy Lab, Workshop, Mine) · skill gate 8 · research depth 3 · 7 buildings
+! Infirmary: Prosthetics (toggle) T4: steel tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 9 · research depth 1 · skill 9
+! Common Room: Games (toggle) T2: games · made at T2 · 2 buildings (Workshop, Work Yard) · skill gate 5 · research depth 1 · skill 5
+  Common Room: Brawling Cage (toggle) T3: bandages · made at T2 · 2 buildings (Tailor, Farm) · skill gate 3 · research depth 2
+! Common Room: Theatre (toggle) T4: fine clothes · made at T4 · 6 buildings (Tailor, Farm, Alchemy Lab, Workshop, Mine, Hunter's Lodge) · skill gate 10 · research depth 2 · 6 buildings, skill 10
+  Common Room: Magicians (toggle) T4: lightning essence · made at T4 · 4 buildings (Laboratory, Smithy, Mine, Work Yard) · skill gate 8 · research depth 2
+  Captives' Yard: Gruel (toggle) T2: gruel · made at T2 · 3 buildings (Kitchen, Farm, Work Yard) · skill gate 0 · research depth 2
+  Captives' Yard: Basic clothes (toggle) T2: basic clothes · made at T2 · 2 buildings (Tailor, Farm) · skill gate 2 · research depth 2
+  Captives' Yard: Herbs (toggle) T2: herbs · made at T1 · 1 buildings (Hunter's Lodge) · skill gate 0 · research depth 1
+  Captives' Yard: Linen (toggle) T2: linen · made at T1 · 2 buildings (Tailor, Farm) · skill gate 2 · research depth 2
+  Captives' Yard: Soap (toggle) T2: soap · made at T2 · 2 buildings (Alchemy Lab, Farm) · skill gate 4 · research depth 2
+  Captives' Yard: Bandages (toggle) T2: bandages · made at T2 · 2 buildings (Tailor, Farm) · skill gate 3 · research depth 2
+  Captives' Yard: Bread (toggle) T3: bread · made at T3 · 2 buildings (Kitchen, Farm) · skill gate 3 · research depth 2
+  Captives' Yard: Juice (toggle) T3: juice · made at T2 · 2 buildings (Kitchen, Farm) · skill gate 6 · research depth 2
+  Captives' Yard: Boots (toggle) T3: boots · made at T2 · 4 buildings (Tailor, Hunter's Lodge, Workshop, Farm) · skill gate 4 · research depth 2
+  Captives' Yard: Woodenware (toggle) T3: woodenware · made at T2 · 2 buildings (Workshop, Work Yard) · skill gate 0 · research depth 1
+  Captives' Yard: Yard bath (toggle) T3: wood · made at T1 · 1 buildings (Work Yard) · skill gate 0 · research depth 0
+  Captives' Yard: Meal (toggle) T4: meal · made at T3 · 3 buildings (Kitchen, Farm, Hunter's Lodge) · skill gate 4 · research depth 2
+  Captives' Yard: Cloak (toggle) T4: cloak · made at T3 · 3 buildings (Tailor, Pasture, Farm) · skill gate 6 · research depth 2
+  Captives' Yard: Cheese (toggle) T4: cheese · made at T3 · 3 buildings (Kitchen, Pasture, Farm) · skill gate 4 · research depth 2
+! Captives' Yard: Potions (toggle) T4: potion · made at T3 · 8 buildings (Alchemy Lab, Hunter's Lodge, Kitchen, Farm, Workshop, Mine, Smithy, Work Yard) · skill gate 8 · research depth 2 · 8 buildings
+  Captives' Yard: Beer (toggle) T4: beer · made at T3 · 4 buildings (Kitchen, Farm, Workshop, Mine) · skill gate 4 · research depth 2
+  Captives' Yard: Games (toggle) T4: games · made at T2 · 2 buildings (Workshop, Work Yard) · skill gate 5 · research depth 1
+  Torture Chamber: Rope (toggle) T2: rope · made at T2 · 2 buildings (Workshop, Farm) · skill gate 3 · research depth 1
+  Torture Chamber: Meat (toggle) T2: meat · made at T2 · 1 buildings (Hunter's Lodge) · skill gate 0 · research depth 1
+  Torture Chamber: Leather (toggle) T2: leather · made at T2 · 2 buildings (Tailor, Hunter's Lodge) · skill gate 3 · research depth 2
+  Torture Chamber: Iron tools (toggle) T3: iron tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 5 · research depth 1
+  Torture Chamber: Practice weapons (toggle) T3: practice weapons · made at T3 · 3 buildings (Workshop, Work Yard, Farm) · skill gate 5 · research depth 1
+  Torture Chamber: Cages (toggle) T3: cages · made at T3 · 4 buildings (Smithy, Mine, Workshop, Farm) · skill gate 4 · research depth 1
+! Torture Chamber: Dark essence (toggle) T4: dark essence · made at T4 · 8 buildings (Laboratory, Pasture, Smithy, Mine, Workshop, Farm, Hunter's Lodge, Alchemy Lab) · skill gate 8 · research depth 2 · 8 buildings
+! Torture Chamber: Steel tools (toggle) T4: steel tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 9 · research depth 1 · skill 9
+! Torture Chamber: Beasts (toggle) T4: beasts · made at T4 · 6 buildings (Pasture, Smithy, Mine, Workshop, Farm, Hunter's Lodge) · skill gate 8 · research depth 2 · 6 buildings
+  Inn: Hearth (toggle) T2: wood · made at T1 · 1 buildings (Work Yard) · skill gate 0 · research depth 0
+  Inn: Guest Ale (toggle) T3: beer · made at T3 · 4 buildings (Kitchen, Farm, Workshop, Mine) · skill gate 4 · research depth 2
+! Inn: Fine Rooms (toggle) T4: feast · made at T4 · 4 buildings (Kitchen, Farm, Hunter's Lodge, Pasture) · skill gate 10 · research depth 2 · skill 10
+! Training Ground: Manuals (toggle) T2: parchment · made at T2 · 2 buildings (Workshop, Hunter's Lodge) · skill gate 6 · research depth 1 · skill 6
+  Training Ground: Armed Drills (toggle) T3: practice weapons · made at T3 · 3 buildings (Workshop, Work Yard, Farm) · skill gate 5 · research depth 1
+! Training Ground: Steel Drills (toggle) T4: steel tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 9 · research depth 1 · skill 9
+  Training Pit: Ropes (toggle) T2: rope · made at T2 · 2 buildings (Workshop, Farm) · skill gate 3 · research depth 1
+  Training Pit: Cage Fights (toggle) T3: cages · made at T3 · 4 buildings (Smithy, Mine, Workshop, Farm) · skill gate 4 · research depth 1
+! Training Pit: Beast Bouts (toggle) T4: beasts · made at T4 · 6 buildings (Pasture, Smithy, Mine, Workshop, Farm, Hunter's Lodge) · skill gate 8 · research depth 2 · 6 buildings
+  Market: Awnings (toggle) T2: linen · made at T1 · 2 buildings (Tailor, Farm) · skill gate 2 · research depth 2
+  Market: Scales (toggle) T3: iron tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 5 · research depth 1
+  Market: Display Cases (toggle) T4: glassware · made at T3 · 3 buildings (Smithy, Work Yard, Mine) · skill gate 8 · research depth 1
+  Food: Meat (item) T2: meat · made at T2 · 1 buildings (Hunter's Lodge) · skill gate 0 · research depth 1
+  Food: Fish (item) T2: fish · made at T2 · 1 buildings (Hunter's Lodge) · skill gate 4 · research depth 1
+! Food: Fruit (item) T2: fruit · made at T2 · 1 buildings (Farm) · skill gate 6 · research depth 1 · skill 6
+  Food: Woodenware (item) T2: woodenware · made at T2 · 2 buildings (Workshop, Work Yard) · skill gate 0 · research depth 1
+  Food: Meal (item) T3: meal · made at T3 · 3 buildings (Kitchen, Farm, Hunter's Lodge) · skill gate 4 · research depth 2
+  Food: Bread (item) T3: bread · made at T3 · 2 buildings (Kitchen, Farm) · skill gate 3 · research depth 2
+  Food: Cheese (item) T3: cheese · made at T3 · 3 buildings (Kitchen, Pasture, Farm) · skill gate 4 · research depth 2
+! Food: Sweets (item) T4: sweets · made at T4 · 6 buildings (Kitchen, Pasture, Farm, Alchemy Lab, Workshop, Mine) · skill gate 8 · research depth 2 · 6 buildings
+! Food: Feast (item) T4: feast · made at T4 · 4 buildings (Kitchen, Farm, Hunter's Lodge, Pasture) · skill gate 10 · research depth 2 · skill 10
+  Food: Pottery (item) T4: pottery · made at T3 · 2 buildings (Workshop, Mine) · skill gate 4 · research depth 1
+  Drink: Milk (item) T2: milk · made at T2 · 2 buildings (Pasture, Farm) · skill gate 0 · research depth 2
+! Drink: Juice (item) T2: juice · made at T2 · 2 buildings (Kitchen, Farm) · skill gate 6 · research depth 2 · skill 6
+  Drink: Woodenware (item) T2: woodenware · made at T2 · 2 buildings (Workshop, Work Yard) · skill gate 0 · research depth 1
+  Drink: Beer (item) T3: beer · made at T3 · 4 buildings (Kitchen, Farm, Workshop, Mine) · skill gate 4 · research depth 2
+! Drink: Wine (item) T3: wine · made at T3 · 4 buildings (Kitchen, Farm, Workshop, Mine) · skill gate 7 · research depth 2 · skill 7
+  Drink: Tea (item) T3: tea · made at T3 · 3 buildings (Kitchen, Hunter's Lodge, Farm) · skill gate 6 · research depth 2
+! Drink: Liqueur (item) T4: liqueur · made at T4 · 6 buildings (Alchemy Lab, Kitchen, Farm, Workshop, Mine, Pasture) · skill gate 7 · research depth 2 · 6 buildings
+  Drink: Glassware (item) T4: glassware · made at T3 · 3 buildings (Smithy, Work Yard, Mine) · skill gate 8 · research depth 1
+! Drink: Iced drinks (item) T4: frost essence · made at T4 · 9 buildings (Laboratory, Alchemy Lab, Hunter's Lodge, Kitchen, Farm, Workshop, Mine, Smithy, Work Yard) · skill gate 8 · research depth 2 · 9 buildings
+  Hygiene: Soap (item) T2: soap · made at T2 · 2 buildings (Alchemy Lab, Farm) · skill gate 4 · research depth 2
+  Hygiene: Basic clothes (item) T2: basic clothes · made at T2 · 2 buildings (Tailor, Farm) · skill gate 2 · research depth 2
+  Hygiene: Very hot bath (item) T2: coal · made at T2 · 1 buildings (Mine) · skill gate 0 · research depth 1
+  Hygiene: Barber (iron or steel tools) (item) T3: iron tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 5 · research depth 1
+  Hygiene: Cloaks (item) T3: cloak · made at T3 · 3 buildings (Tailor, Pasture, Farm) · skill gate 6 · research depth 2
+  Hygiene: Herbal bath (item) T3: herbs · made at T1 · 1 buildings (Hunter's Lodge) · skill gate 0 · research depth 1
+! Hygiene: Steam room (item) T4: fire essence · made at T4 · 6 buildings (Laboratory, Alchemy Lab, Kitchen, Farm, Workshop, Mine) · skill gate 5 · research depth 2 · 6 buildings
+  Hygiene: Spa (item) T4: salt · made at T4 · 2 buildings (Workshop, Mine) · skill gate 3 · research depth 1
+  Hygiene: Hair dye (item) T4: dye · made at T4 · 4 buildings (Alchemy Lab, Farm, Workshop, Mine) · skill gate 4 · research depth 2
+  Clothing: Basic clothes (item) T2: basic clothes · made at T2 · 2 buildings (Tailor, Farm) · skill gate 2 · research depth 2
+! Clothing: Boots (item) T2: boots · made at T2 · 4 buildings (Tailor, Hunter's Lodge, Workshop, Farm) · skill gate 4 · research depth 2 · 4 buildings
+  Clothing: Washing (item) T2: water · made at T1 · 1 buildings (Work Yard) · skill gate 0 · research depth 0
+! Clothing: Belts and clasps (item) T3: belts and clasps · made at T3 · 6 buildings (Tailor, Hunter's Lodge, Smithy, Mine, Workshop, Farm) · skill gate 5 · research depth 2 · 6 buildings
+  Clothing: Cloak (item) T3: cloak · made at T3 · 3 buildings (Tailor, Pasture, Farm) · skill gate 6 · research depth 2
+  Clothing: Laundry soap (item) T3: soap · made at T2 · 2 buildings (Alchemy Lab, Farm) · skill gate 4 · research depth 2
+! Clothing: Fine clothes (item) T4: fine clothes · made at T4 · 6 buildings (Tailor, Farm, Alchemy Lab, Workshop, Mine, Hunter's Lodge) · skill gate 10 · research depth 2 · 6 buildings, skill 10
+! Clothing: Jewelry (item) T4: jewelry · made at T4 · 5 buildings (Smithy, Mine, Alchemy Lab, Farm, Workshop) · skill gate 11 · research depth 2 · skill 11
+! Clothing: Fine boots (item) T4: fine boots · made at T4 · 7 buildings (Tailor, Hunter's Lodge, Smithy, Mine, Workshop, Farm, Alchemy Lab) · skill gate 10 · research depth 2 · 7 buildings, skill 10
+  Medicine: Bandages (item) T2: bandages · made at T2 · 2 buildings (Tailor, Farm) · skill gate 3 · research depth 2
+  Medicine: Salve (item) T2: salve · made at T2 · 3 buildings (Alchemy Lab, Hunter's Lodge, Farm) · skill gate 4 · research depth 2
+  Medicine: Splints (item) T2: planks · made at T2 · 2 buildings (Workshop, Work Yard) · skill gate 0 · research depth 1
+! Medicine: Potions (item) T3: potion · made at T3 · 8 buildings (Alchemy Lab, Hunter's Lodge, Kitchen, Farm, Workshop, Mine, Smithy, Work Yard) · skill gate 8 · research depth 2 · 8 buildings, skill 8
+  Medicine: Surgery (item) T3: iron tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 5 · research depth 1
+! Medicine: Spirits (item) T3: spirits · made at T3 · 5 buildings (Alchemy Lab, Kitchen, Farm, Workshop, Mine) · skill gate 5 · research depth 2 · 5 buildings
+! Medicine: Medicines (item) T4: medicines · made at T4 · 7 buildings (Alchemy Lab, Tailor, Farm, Hunter's Lodge, Kitchen, Workshop, Mine) · skill gate 9 · research depth 2 · 7 buildings, skill 9
+! Medicine: Spirit essence (item) T4: spirit essence · made at T4 · 7 buildings (Shrine, Kitchen, Pasture, Farm, Alchemy Lab, Workshop, Mine) · skill gate 8 · research depth 3 · 7 buildings
+! Medicine: Prosthetics (item) T4: steel tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 9 · research depth 1 · skill 9
+! Entertainment: Games (item) T2: games · made at T2 · 2 buildings (Workshop, Work Yard) · skill gate 5 · research depth 1 · skill 5
+  Entertainment: Brawling Cage (item) T3: bandages · made at T2 · 2 buildings (Tailor, Farm) · skill gate 3 · research depth 2
+! Entertainment: Theatre (item) T4: fine clothes · made at T4 · 6 buildings (Tailor, Farm, Alchemy Lab, Workshop, Mine, Hunter's Lodge) · skill gate 10 · research depth 2 · 6 buildings, skill 10
+  Entertainment: Magicians (item) T4: lightning essence · made at T4 · 4 buildings (Laboratory, Smithy, Mine, Work Yard) · skill gate 8 · research depth 2
+  Keep: Gruel (item) T2: gruel · made at T2 · 3 buildings (Kitchen, Farm, Work Yard) · skill gate 0 · research depth 2
+  Keep: Basic clothes (item) T2: basic clothes · made at T2 · 2 buildings (Tailor, Farm) · skill gate 2 · research depth 2
+  Keep: Herbs (item) T2: herbs · made at T1 · 1 buildings (Hunter's Lodge) · skill gate 0 · research depth 1
+  Keep: Linen (item) T2: linen · made at T1 · 2 buildings (Tailor, Farm) · skill gate 2 · research depth 2
+  Keep: Soap (item) T2: soap · made at T2 · 2 buildings (Alchemy Lab, Farm) · skill gate 4 · research depth 2
+  Keep: Bandages (item) T2: bandages · made at T2 · 2 buildings (Tailor, Farm) · skill gate 3 · research depth 2
+  Keep: Bread (item) T3: bread · made at T3 · 2 buildings (Kitchen, Farm) · skill gate 3 · research depth 2
+  Keep: Juice (item) T3: juice · made at T2 · 2 buildings (Kitchen, Farm) · skill gate 6 · research depth 2
+  Keep: Boots (item) T3: boots · made at T2 · 4 buildings (Tailor, Hunter's Lodge, Workshop, Farm) · skill gate 4 · research depth 2
+  Keep: Woodenware (item) T3: woodenware · made at T2 · 2 buildings (Workshop, Work Yard) · skill gate 0 · research depth 1
+  Keep: Yard bath (item) T3: wood · made at T1 · 1 buildings (Work Yard) · skill gate 0 · research depth 0
+  Keep: Meal (item) T4: meal · made at T3 · 3 buildings (Kitchen, Farm, Hunter's Lodge) · skill gate 4 · research depth 2
+  Keep: Cloak (item) T4: cloak · made at T3 · 3 buildings (Tailor, Pasture, Farm) · skill gate 6 · research depth 2
+  Keep: Cheese (item) T4: cheese · made at T3 · 3 buildings (Kitchen, Pasture, Farm) · skill gate 4 · research depth 2
+! Keep: Potions (item) T4: potion · made at T3 · 8 buildings (Alchemy Lab, Hunter's Lodge, Kitchen, Farm, Workshop, Mine, Smithy, Work Yard) · skill gate 8 · research depth 2 · 8 buildings
+  Keep: Beer (item) T4: beer · made at T3 · 4 buildings (Kitchen, Farm, Workshop, Mine) · skill gate 4 · research depth 2
+  Keep: Games (item) T4: games · made at T2 · 2 buildings (Workshop, Work Yard) · skill gate 5 · research depth 1
+  Discipline: Rope (item) T2: rope · made at T2 · 2 buildings (Workshop, Farm) · skill gate 3 · research depth 1
+  Discipline: Meat (item) T2: meat · made at T2 · 1 buildings (Hunter's Lodge) · skill gate 0 · research depth 1
+  Discipline: Leather (item) T2: leather · made at T2 · 2 buildings (Tailor, Hunter's Lodge) · skill gate 3 · research depth 2
+  Discipline: Iron tools (item) T3: iron tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 5 · research depth 1
+  Discipline: Practice weapons (item) T3: practice weapons · made at T3 · 3 buildings (Workshop, Work Yard, Farm) · skill gate 5 · research depth 1
+  Discipline: Cages (item) T3: cages · made at T3 · 4 buildings (Smithy, Mine, Workshop, Farm) · skill gate 4 · research depth 1
+! Discipline: Dark essence (item) T4: dark essence · made at T4 · 8 buildings (Laboratory, Pasture, Smithy, Mine, Workshop, Farm, Hunter's Lodge, Alchemy Lab) · skill gate 8 · research depth 2 · 8 buildings
+! Discipline: Steel tools (item) T4: steel tools · made at T3 · 4 buildings (Smithy, Mine, Workshop, Work Yard) · skill gate 9 · research depth 1 · skill 9
+! Discipline: Beasts (item) T4: beasts · made at T4 · 6 buildings (Pasture, Smithy, Mine, Workshop, Farm, Hunter's Lodge) · skill gate 8 · research depth 2 · 6 buildings
+  a tier-1 build or step (material) T1: wood · made at T1 · 1 buildings (Work Yard) · skill gate 0 · research depth 0
+  a tier-2 build or step (material) T2: wood · made at T1 · 1 buildings (Work Yard) · skill gate 0 · research depth 0
+  a tier-3 build or step (material) T3: planks · made at T2 · 2 buildings (Workshop, Work Yard) · skill gate 0 · research depth 1
+  a tier-3 build or step (material) T3: stone · made at T2 · 1 buildings (Mine) · skill gate 0 · research depth 1
+  a tier-4 build or step (material) T4: iron · made at T3 · 2 buildings (Smithy, Mine) · skill gate 4 · research depth 1
+  a tier-4 build or step (material) T4: clay · made at T3 · 2 buildings (Workshop, Mine) · skill gate 0 · research depth 1

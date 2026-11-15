@@ -17,6 +17,7 @@
 //   reward / report: reveals, then on.
 
 import type { Choice, Command, Difficulty, GameState, Merc, PrestigeEntry, Relic, ScreenName } from '../engine/types';
+import type { NodeDef } from '../engine/base/tree';
 import {
   P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
@@ -29,7 +30,7 @@ import {
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
-import { needItems, openSlots, seedGold, servedItems, unlockedGoods } from '../engine/base';
+import { itemDrawShare, needItems, openSlots, seedGold, servedItems, unlockedGoods } from '../engine/base';
 
 // ------------------------------------------------------------ the policy's own knobs (a player's habits, not game rules)
 
@@ -117,7 +118,7 @@ export const HABITS = {
   rationPush: { Drink: 70, Medicine: 45, Hygiene: 30, Clothing: 25 } as Record<string, number>, // the research, build or yield node that first makes a need's ration good scores this much more (Food: foodBasePush)
   rationSlot: { Food: 100, Drink: 100, Medicine: 90, Hygiene: 80, Clothing: 72 } as Record<string, number>, // a ration good's maker's first hand, while the good runs low, ranks just below this
   rationCostSlot: 97.5,   // W1 (E-0128): the maker of a good a leave need's first ration maker still costs (wood for the water yield): its first hand ranks here until that maker is bought (above the Mess Hall's Server foodSlot 97, Morale only; below the ration makers and a Prestige hold)
-  rationShortSlot: { Medicine: 92 } as Record<string, number>, // ... and just below this while its need holds under twice rationBuyFor weeks of the draw: above the goal's makers (90; E-0124 seed 3's only Hunter carried wood while the herbs ran out; always above them starved the wood, E-0125)
+  rationShortSlot: { Food: 102, Drink: 102, Medicine: 92 } as Record<string, number>, // ... and just below this while its need holds under twice rationBuyFor weeks of the draw: above the goal's makers (90; E-0124 seed 3's only Hunter carried wood while the herbs ran out; always above them starved the wood, E-0125). E-0350 (D-0792): Food and Drink 102, above prestigeHoldSlot: since D-0666 every Prestige building holds only with its workers, and the hold took the water maker's hands while mercs left over Drink (seeds 2, 6, 10, 2 to 8 mercs)
   rationBuyWeeks: { Food: 2, Drink: 2, Medicine: 1.5, Hygiene: 1.5, Clothing: 1.5 } as Record<string, number>, // buys a ration good at the Market when stock plus last week's making is under this many weeks of the draw (rationBuyFor: Hygiene and Clothing only once their core building stands)
   rationDropBonus: 1,     // a quest's drop of a ration good under rationBuyWeeks x 2 weeks of the draw counts this many times its value again (D-0452 item 3: quests that pay them)
   minHpToGo: 0.5,         // D-0451: a merc with a carried wound below this share of its max HP stays home (unless on a risky pick)
@@ -206,7 +207,7 @@ function rationDraws(s: GameState): Map<string, { need: string; draw: number }> 
         if (!isConsumed(g) || (anyIn && !stocked(g))) continue;
         const eaters = s.roster.mercs.filter(m => hasAccess(s, m.id, g)).length;
         const cur = out.get(g) ?? { need, draw: 0 };
-        cur.draw += (eaters * P.morale.basketQ) / items.length / i.goods.length;
+        cur.draw += ((eaters * P.morale.basketQ) / items.length / i.goods.length) * itemDrawShare(g, i.tier); // D-0791
         out.set(g, cur);
       }
     }
@@ -1168,7 +1169,7 @@ function wantedAccess(s: GameState): Map<string, Set<string>> {
     const items = servedItems(s, need).filter(i => i.goods.length);
     if (!items.length) continue;
     for (const g of new Set(items.flatMap(i => i.goods))) {
-      const draw = (P.morale.basketQ / items.length) * (P.base.durableGoods.includes(g) ? P.base.durableRate : 1);
+      const draw = (P.morale.basketQ / items.length) * itemDrawShare(g, items.find(i => i.goods.includes(g))!.tier); // D-0791
       const keep = Math.floor(((s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0)) / draw + 1e-9);
       if (keep >= order.length || keep <= 0) continue; // all can have it, or nobody could
       for (const m of order.slice(keep)) { const set = off.get(m.id) ?? new Set<string>(); set.add(g); off.set(m.id, set); }
@@ -1202,6 +1203,7 @@ function toggleAct(s: GameState): Act | null {
   for (const [name, b] of Object.entries(s.base.buildings)) {
     const work = s.base.wp[name]?.work ?? 0, act = activeNodes(s, b);
     for (const n of treeOf(name)) {
+      if (n.kind === 'toggle' && n.item && act[n.id]) { const a = itemToggleAct(s, name, b, n); if (a) return a; continue; }
       if (n.kind !== 'toggle' || n.item || !n.consumes?.length || !act[n.id]) continue;
       const on = b.toggles[n.id] !== false;
       const covered = n.consumes.some(g => {
@@ -1215,6 +1217,35 @@ function toggleAct(s: GameState): Act | null {
     }
   }
   return null;
+}
+
+/** E-0350 (D-0792): the needs whose draw a sensible player keeps a shared good for: the leave needs and the wounded's Medicine. */
+const RESERVE_NEEDS = ['Food', 'Drink', 'Medicine'] as const;
+/** The weekly draw of `good` by a need's items (every merc on it; D-0791's units). */
+function needDraw(s: GameState, need: string, good: string): number {
+  const items = rationItems(s, need).filter(i => i.goods.length), n = s.roster.mercs.length;
+  return items.filter(i => i.goods.includes(good)).reduce((a, i) => a + ((n * P.morale.basketQ) / items.length / i.goods.length) * itemDrawShare(good, i.tier), 0);
+}
+/**
+ * E-0350 (D-0792): a Morale item outside Food and Drink (Wash Day on water, the Herbal bath on herbs) whose good the Food, Drink or
+ * Medicine baskets also draw is switched off while the stock cannot cover HABITS.urgentWeeks of their draw plus the item's own, and
+ * back on after: with D-0791 a cheap good's luxury item draws it in bulk, and left on it took the Drink ration's water (mercs left
+ * over Drink on seeds 6 and 10, E-0350 R2) and the wounded's herbs.
+ */
+function itemToggleAct(s: GameState, name: string, b: GameState['base']['buildings'][string], n: NodeDef): Act | null {
+  const need = n.item!;
+  if ((LEAVE_NEEDS as readonly string[]).includes(need) || !n.consumes?.length) return null;
+  const goods = n.consumes.filter(g => RESERVE_NEEDS.some(r => r !== need && needDraw(s, r, g) > 0));
+  if (!goods.length) return null;
+  const on = b.toggles[n.id] !== false;
+  const items = servedItems(s, need, true).filter(i => i.goods.length).length || 1;
+  const covered = goods.every(g => {
+    const reserve = RESERVE_NEEDS.filter(r => r !== need).reduce((a, r) => a + needDraw(s, r, g), 0);
+    const own = ((s.roster.mercs.length * P.morale.basketQ) / items) * itemDrawShare(g, n.tier);
+    return (s.stock[g] ?? 0) + (s.base.flows[g]?.made ?? 0) >= HABITS.urgentWeeks * reserve + own;
+  });
+  if (on === covered) return null;
+  return listed(s, { screen: 'building', id: name }, { t: 'toggle', building: name, toggle: n.id, on: covered });
 }
 
 /**
