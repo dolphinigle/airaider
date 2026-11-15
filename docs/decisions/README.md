@@ -628,4 +628,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0650](D-0650-tier-steps-read-off-the-tier-toggles-fed-and-switched-like-a-player-the-morale-research-ramp-flattened.md) | The War Room reads its tier steps off the tier; the auto-player buys, feeds and switches toggles; the Morale research ramp flattened | accepted | claude | 2026-11-15 |
 | [D-0660](D-0660-d-0644-as-built-office-table-by-tier-no-seed-for-a-tier-1-yield.md) | D-0644 as built: the office table by tier, no seed for a tier-1 yield, quest fights 2 / 2 / 3 | accepted | claude | 2026-11-15 |
 | [D-0661](D-0661-the-auto-player-moves-a-hand-to-a-need-building-the-xp-moral.md) | The auto-player moves a hand to a need building; the XP, Morale and gold numbers stay (E-0241) | accepted | claude | 2026-11-15 |
+| [D-0662](D-0662-healing-an-injury-costs-gold.md) | Healing an injury costs gold | accepted | designer | 2026-11-15 |
 <!-- index:end -->
