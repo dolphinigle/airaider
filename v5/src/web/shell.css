@@ -2,9 +2,11 @@
    drawer's pieces. Tokens only (tokens.css); the kit's parts (kit.css) draw the chips, gauges, drawers and toasts. */
 
 /* ---------------------------------------------------------------- the page */
-.app { min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr auto; }
+.app { min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
 .stagewrap { max-width: 1600px; width: 100%; margin: 0 auto; padding: var(--s3) max(var(--s4), env(safe-area-inset-left, 0px)) var(--s6); }
 .stagewrap.withres { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s3); align-items: start; align-content: start; }
+/* D-0700: the merc panel on the right mirrors the stock panel on the left */
+.stagewrap.withres.withtray { grid-template-columns: auto minmax(0, 1fr) auto; }
 .stagecol { min-width: 0; }
 
 /* ---------------------------------------------------------------- the top bar: icon and one number each, gauges for the progress resources */
@@ -164,7 +166,7 @@ button.rp-good { font: inherit; cursor: pointer; }
   .gamebar .k-ibtn { --bs: 36px; }
   .tb-end { gap: var(--s1); }
   .stagewrap { padding: var(--s2) var(--s3) var(--s6); }
-  .stagewrap.withres { grid-template-columns: minmax(0, 1fr); gap: var(--s2); }
+  .stagewrap.withres, .stagewrap.withres.withtray { grid-template-columns: minmax(0, 1fr); gap: var(--s2); }
   .respanel.strip { position: static; width: auto; max-height: none; overflow: visible; padding: 0; }
   .rp-strip { display: flex; align-items: center; gap: var(--s1); padding: 2px var(--s1); }
   .respanel.strip .rp-rows { display: flex; align-items: center; gap: var(--s1); overflow-x: auto; flex: 1 1 auto; min-width: 0; scrollbar-width: thin; }

@@ -231,9 +231,9 @@ export function Board({ s, cs, send }: ScreenProps) {
   const plan = s.quest.plan, sel = s.quest.board.find(q => q.id === plan.quest);
   const skip = byId(cs, 'skip'), wp = byId(cs, 'weekplan'), pick = (q: Quest) => findChoice(cs, 'selectQuest', x => x.quest === q.id);
   const t = s.quest.target, targetOn = targetingOpen(s) && (t.kinds.length > 0 || !!t.good), wv = worldView(s);
-  // what the screen shows itself (the tray holds ⤒ and the unit card); the rest of the list stays reachable in Rest
+  // what the screen shows itself (the tray holds the unit card); the rest of the list stays reachable in Rest
   const shown = new Set(['weekplan', 'skip', 'ok', 'fill']);
-  for (const c of cs) if (c.cmd.t === 'levelUp' || (c.cmd.t === 'open' && c.cmd.screen === 'merc')) shown.add(c.id);
+  for (const c of cs) if (c.cmd.t === 'open' && c.cmd.screen === 'merc') shown.add(c.id); // level-up stays in Rest (the tray's photos carry no buttons)
   return (
     <section className="screen qb-screen">
       <ScreenHead title="Quest board" icon="⚔️" cs={cs} send={send} right={<>

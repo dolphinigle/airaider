@@ -278,6 +278,9 @@ div#tip b { font-size: var(--t-sm); font-weight: 700; }
   border-top: 1px solid var(--dark-2); border-radius: var(--r-lg) var(--r-lg) 0 0; box-shadow: var(--sh2); }
 @media (max-width: 700px) { .k-dock { padding-inline: var(--s3); gap: var(--s2); } }
 
+/* the merc panel (D-0700) takes the right edge on a planning screen: toasts stand left of it */
+.app:has(.trayp) .k-toasts { right: calc(max(0px, (100vw - 1600px) / 2) + var(--s4) + var(--tray-w, 0px) + var(--s3)); }
+@media (max-width: 700px) { .app:has(.trayp) .k-toasts { right: 0; } }
 /* ---------------------------------------------------------------- Toast: bottom-right (bottom-centre on a phone), above the dock */
 .k-toasts { position: fixed; z-index: var(--z-toast); right: var(--s4); bottom: calc(var(--k-dock-h, 0px) + var(--s3)); display: flex; flex-direction: column; align-items: flex-end;
   gap: var(--s2); pointer-events: none; background: none; }

@@ -199,6 +199,7 @@ export function App() {
   const toNeeds = game.phase === 'plan' && game.screen.name !== 'needs' && cs.some(c => c.cmd.t === 'back' || (c.cmd.t === 'open' && c.cmd.screen === 'needs'));
   const props: ScreenProps = { s: game, cs, send, act, toast, prefs, setPrefs, aiOn: ai.mode !== 'off', aiWait };
   const showRun = game.phase === 'run' || runHold;
+  const trayOn = !showRun && game.phase === 'plan';
   const weekOpen = !showRun && !pull && game.phase === 'plan', keyEv = weekOpen ? keyPending(game) : undefined;
   const View = SCREENS[game.screen.name];
   if (!showRun) runBar.current = null;
@@ -209,7 +210,7 @@ export function App() {
     <div className="app">
       <TopBar s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}
         onMorale={!showRun && toNeeds ? () => { for (const c of needsPath(gameRef.current ?? game) ?? []) act(c.cmd); } : undefined} />
-      <main className={`stagewrap${showRun ? '' : ' withres'}`}>
+      <main className={`stagewrap${showRun ? '' : ' withres'}${trayOn ? ' withtray' : ''}`}>
         {/* D-0451, D-0452 (E-0123): the resource rail; hidden while the run plays, so the battle takes the full width */}
         {!showRun && <ResourcePanel s={game} cs={cs} act={act} send={send} />}
         <div className="stagecol">
@@ -218,9 +219,9 @@ export function App() {
             ? <Run key={`run-${game.week}`} {...props} hold={setRunHold} />
             : View ? <View key={`${game.screen.name}:${game.screen.id ?? ""}`} {...props} /> : <Stub {...props} />}
         </div>
+        {/* D-0700: the merc panel on the right, mirroring the stock panel (every planning screen; not the run, the reward, the report) */}
+        {trayOn && <Tray s={game} cs={cs} send={send} aiWait={aiWait} />}
       </main>
-      {/* D-0700: the unit tray, on every planning screen (not the run, the reward, the report) */}
-      {!showRun && game.phase === 'plan' && <Tray s={game} cs={cs} send={send} aiWait={aiWait} />}
       <ToastLayer />
       {barkPop && (() => { const m = game.roster.mercs.find(x => x.id === barkPop.unit); return m ? <div className="barkpop" key={barkPop.n}><SpeechBubble m={m} line={barkPop.line} testid="bark" /></div> : null; })()}
       {pull && <PullScreen s={game} events={pull} onClose={closePull} />}

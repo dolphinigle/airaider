@@ -25,8 +25,10 @@ export interface TrayDrag {
   over: string | null;
   /** a target's drag state while a unit is held: lit (legal), dim (refused), over */
   state: (at: DropAt) => { lit: boolean; dim: boolean; over: boolean };
-  /** the refusal under the pointer, in the engine's words (the tray head writes it) */
+  /** the refusal under the pointer, in the engine's words (the tray's strip writes it) */
   overWhy: string | null;
+  /** the last drop's refusal, for a few seconds */
+  refused: string | null;
   pick: (unit: string, from: HoldFrom) => void;
   put: () => void;
   /** drop the held unit on a place */
@@ -39,7 +41,7 @@ export interface TrayDrag {
 
 const Ctx = createContext<TrayDrag | null>(null);
 const NONE: TrayDrag = {
-  hold: null, mode: null, plans: null, over: null, overWhy: null, state: () => ({ lit: false, dim: false, over: false }),
+  hold: null, mode: null, plans: null, over: null, overWhy: null, refused: null, state: () => ({ lit: false, dim: false, over: false }),
   pick: () => undefined, put: () => undefined, drop: () => undefined, grab: () => () => undefined, squadClick: () => undefined,
 };
 export const useTrayDrag = (): TrayDrag => useContext(Ctx) ?? NONE;
@@ -59,6 +61,8 @@ export function TrayDragProvider({ s, act, toast, children }: {
 }) {
   const [hold, setHold] = useState<Hold | null>(null);
   const [over, setOver] = useState<string | null>(null);
+  const [refused, setRefused] = useState<{ why: string; n: number } | null>(null);
+  useEffect(() => { if (!refused) return; const t = setTimeout(() => setRefused(null), 3500); return () => clearTimeout(t); }, [refused]);
   const live = useRef(s); live.current = s;
   const ghost = useRef<HTMLDivElement | null>(null), pos = useRef({ x: 0, y: 0 });
   const screenKey = `${s.phase}:${s.screen.name}:${s.screen.id ?? ''}:${s.quest.plan.quest ?? ''}`;
@@ -76,7 +80,7 @@ export function TrayDragProvider({ s, act, toast, children }: {
   /** send a drop's plan; a Job drop off the Job board walks its listed door first (planned again on the live board) and back after */
   const run = useCallback((plan: Plan, route: Command[], replan?: (g: GameState) => Plan) => {
     if (!plan) return;
-    if (!plan.ok) { toast([{ t: 'error', text: plan.why }]); return; }
+    if (!plan.ok) { toast([{ t: 'error', text: plan.why }]); setRefused({ why: plan.why, n: Date.now() }); return; }
     let r: StepResult | null = null;
     for (const c of route) { r = act(c); if (!r) return; }
     const p = route.length && r && replan ? replan(r.state) : plan, said: GameEvent[] = [];
@@ -85,7 +89,7 @@ export function TrayDragProvider({ s, act, toast, children }: {
       for (const c of p.steps) { const x = act(c.cmd); if (!x) break; r = x; if (!assigns || c.cmd.t === 'assign') said.push(...x.events); }
     }
     if (route.length && r) { const back = choices(r.state).find(c => c.cmd.t === 'back'); if (back) act(back.cmd); }
-    if (p && !p.ok) toast([{ t: 'error', text: p.why }]); else toast(said);
+    if (p && !p.ok) { toast([{ t: 'error', text: p.why }]); setRefused({ why: p.why, n: Date.now() }); } else toast(said);
   }, [act, toast]);
 
   // a drop reads the state as it is then (a drag's release runs in a closure from its start)
@@ -140,9 +144,9 @@ export function TrayDragProvider({ s, act, toast, children }: {
   const overWhy = op && !op.ok ? op.why : null;
 
   const value = useMemo<TrayDrag>(() => ({
-    hold, mode, plans, over, state, overWhy, put, drop, grab, squadClick,
+    hold, mode, plans, over, state, overWhy, refused: refused?.why ?? null, put, drop, grab, squadClick,
     pick: (unit, from) => { setOver(null); setHold(h => (h?.unit === unit ? null : { unit, from, drag: false })); },
-  }), [hold, mode, plans, over, state, overWhy, put, drop, grab, squadClick]);
+  }), [hold, mode, plans, over, state, overWhy, refused, put, drop, grab, squadClick]);
 
   const m = hold?.drag ? unitById(s, hold.unit) : undefined;
   return (

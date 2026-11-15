@@ -1,72 +1,77 @@
-/* The unit tray (D-0700, design/ui-tray.md): one dark bar at the bottom of every planning screen, a head of filters, sort, the note
-   and End week over one row of cards that scrolls sideways. Tokens only (tokens.css); --tray-face sets the face (64 px, 112 px on a
-   big screen). Dark surface: ink --dark-ink, muted --dark-muted, refusals --hp-foe-l, the light hues (-l) for marks. */
+/* The merc panel (D-0700, design/ui-tray.md): on the right, mirroring the stock panel on the left (.respanel: the same surface,
+   border, radius, shadow and sticky top). A header of filters and the sort, then the photos side by side in a grid (three across;
+   two across at the 112 px face), then the week's warnings and End week at its foot. Tokens only (tokens.css). */
 
-.k-dock.tray { display: block; padding: 0 0 env(safe-area-inset-bottom); border-radius: 0; border-top: 2px solid var(--gold); }
-.tray.can { box-shadow: inset 0 0 0 2px var(--hp-l), var(--sh2); }
-.tray.over { box-shadow: inset 0 0 0 4px var(--hp-l), var(--sh2); }
-.tray-in { display: grid; grid-template-columns: minmax(0, 1fr); }
+:root { --tray-cols: 3; --tray-gap: 2px; --tray-pad: var(--s1);
+  --tray-w: calc(var(--tray-cols) * var(--tray-face) + (var(--tray-cols) - 1) * var(--tray-gap) + 2 * var(--tray-pad) + 2px); }
+@media (min-width: 1700px) and (min-height: 1000px) { :root { --tray-cols: 2; } }
 
-/* the head: filters, sort, the note, the week's warnings and End week */
-.tray-head { display: flex; align-items: center; gap: var(--s3); min-height: 34px; padding: 2px var(--s3); box-sizing: border-box; border-bottom: 1px solid var(--dark-2); min-width: 0; }
-.tray-seg { display: inline-flex; gap: 3px; flex: none; }
-.tray-b { display: inline-flex; align-items: center; gap: 3px; min-height: 26px; padding: 0 var(--s2); border: 1px solid var(--dark-track); border-radius: var(--r-pill);
-  background: var(--dark-2); color: var(--dark-ink); font: 600 var(--t-xs) var(--body); white-space: nowrap; cursor: pointer; box-shadow: none; }
-.tray-b b { font: 700 var(--t-xs) var(--mono); color: var(--gold-l); }
-.tray-b:hover { border-color: var(--gold-l); background: var(--dark-2); }
-.tray-b.on { background: var(--gold-l); border-color: var(--gold-l); color: var(--dark); }
-.tray-b.on b { color: var(--dark); }
-.tray-b:focus-visible, .tray .btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.trayp { position: sticky; top: var(--res-top, 64px); width: var(--tray-w); box-sizing: border-box; max-height: calc(100vh - var(--res-top, 64px) - var(--s3));
+  display: flex; flex-direction: column; min-height: 0; background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1); color: var(--ink); }
+.trayp.can { border-color: var(--ok); box-shadow: 0 0 0 2px var(--ok), var(--sh1); }
+.trayp.over { background: var(--ok-soft); }
+
+/* the header: the filters (icon + count) and the one cycling sort */
+.trayp-head { display: flex; flex-wrap: wrap; gap: 3px; padding: var(--tray-pad); border-bottom: 1px solid var(--hair); }
+.tray-b { display: inline-flex; align-items: center; justify-content: center; gap: 2px; min-height: 26px; padding: 0 5px; border: 1px solid var(--edge); border-radius: var(--r-pill);
+  background: var(--card); color: var(--ink); font: 600 var(--t-xs) var(--body); white-space: nowrap; cursor: pointer; box-shadow: none; }
+.tray-b b { font: 700 var(--t-xs) var(--mono); }
+.tray-b:hover { border-color: var(--gold); background: var(--card); }
+.tray-b.on { background: var(--dark); border-color: var(--dark); color: var(--dark-ink); }
+.tray-b.on b { color: var(--gold-l); }
+.tray-b:focus-visible, .trayp .btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
 .tray-ic { font-family: "Game Emoji", var(--body); line-height: 1; }
-.tray-note { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 600 var(--t-sm) var(--body); color: var(--dark-muted); }
-.tray-note.bad { color: var(--hp-foe-l); }
-.tray-end { display: inline-flex; align-items: center; gap: var(--s2); flex: none; }
-.tray-end .btn { min-height: 28px; padding: 2px var(--s3); font-size: var(--t-sm); }
+.tray-sort { flex: 1 1 auto; }
+.tray-cyc { color: var(--muted); margin-left: 2px; }
+.tray-b.on .tray-cyc { color: var(--dark-muted); }
+
+/* the photos: side by side, the minimal gap; the grid scrolls inside the panel past the screen's bottom */
+.trayp-grid { display: grid; grid-template-columns: repeat(var(--tray-cols), var(--tray-face)); gap: var(--tray-gap); align-content: start; padding: var(--tray-pad);
+  overflow-y: auto; overflow-x: hidden; min-height: 0; flex: 0 1 auto; scrollbar-width: thin; }
+.tray-none { grid-column: 1 / -1; padding: var(--s2) var(--s1); font: 600 var(--t-sm) var(--body); color: var(--muted); }
+.trayp .k-pc.xs { --pcs: var(--tray-face); }
+.tcard { position: relative; display: block; width: var(--tray-face); height: var(--tray-face); border-radius: var(--r-sm); cursor: grab; user-select: none; -webkit-user-select: none;
+  touch-action: none; }
+.tcard .k-pc-face { border-radius: var(--r-sm); }
+.tcard:hover .k-pc-face { filter: brightness(1.08); }
+.tcard:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; z-index: 1; }
+/* a ring OUTSIDE the rarity border: gold while held, green for a squad member on the board */
+.tcard.held .k-pc-face { box-shadow: 0 0 0 1px var(--dark), 0 0 0 3px var(--gold-l); }
+.tcard.squad .k-pc-face { box-shadow: 0 0 0 1px var(--dark), 0 0 0 3px var(--hp-l); }
+.tcard.held, .tcard.squad { z-index: 1; }
+/* the first name inside the photo, along its bottom edge: white with a black outline over a thin dark fade (reads on any photo) */
+.tc-name { position: absolute; left: 2px; right: 2px; bottom: 2px; padding: 6px 2px 1px; border-radius: 0 0 2px 2px; box-sizing: border-box; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  text-align: center; font: 700 var(--t-xs)/1.1 var(--body); color: #fff; pointer-events: none;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 0 0 3px #000;
+  background: linear-gradient(to top, rgb(0 0 0 / .55), rgb(0 0 0 / 0)); }
+.tcard.away .tc-name { color: var(--dark-muted); }
+
+/* the foot: the week's warnings, then End week, the most prominent control on the screen */
+.tray-end { display: grid; gap: var(--s1); padding: var(--tray-pad); border-top: 1px solid var(--hair); }
+.tray-warn { display: flex; flex-wrap: wrap; gap: 3px; }
+.tray-warn:empty { display: none; }
+.tray-endbtn { width: 100%; min-height: 40px; font-size: var(--t-md); }
 .tray-spin { display: inline-block; width: 1em; height: 1em; margin-right: .35em; vertical-align: -0.15em; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%;
   animation: tray-spin .8s linear infinite; }
 @keyframes tray-spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .tray-spin { animation-duration: 2.4s; } }
 
-/* the row: one line of cards, never wraps */
-.tray-row { display: flex; gap: var(--s1); overflow-x: auto; overflow-y: hidden; padding: var(--s1) var(--s3) var(--s2); scrollbar-width: thin; scrollbar-color: var(--dark-track) transparent; }
-.tray-none { display: flex; align-items: center; min-height: calc(var(--tray-face) + 42px); padding: 0 var(--s2); font: 600 var(--t-sm) var(--body); color: var(--dark-muted); }
+/* the hint or a refusal: a strip floating beside the panel, only while a card is held or a drop was refused */
+.tray-strip { position: absolute; right: calc(100% + var(--s2)); top: var(--s2); z-index: var(--z-dock); max-width: 320px; width: max-content; padding: var(--s1) var(--s3);
+  border-radius: var(--r); background: var(--dark); color: var(--dark-ink); font: 600 var(--t-sm)/1.3 var(--body); box-shadow: var(--sh2); pointer-events: none; }
+.tray-strip.bad { color: var(--hp-foe-l); border-left: 4px solid var(--hp-foe-l); }
 
-/* a card: face, marks, level, HP, first name, the fact line */
-.tray .k-pc.xs, .tray .k-slot.xs { --pcs: var(--tray-face); }
-.tcard { flex: none; position: relative; display: grid; justify-items: center; align-content: start; gap: 2px; width: calc(var(--tray-face) + 20px); padding: var(--s1) 0 2px;
-  box-sizing: border-box; border-radius: var(--r); cursor: grab; user-select: none; -webkit-user-select: none; touch-action: pan-x; }
-.tcard:hover { background: var(--dark-2); }
-.tcard:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
-.tcard.held { background: var(--dark-2); box-shadow: inset 0 0 0 3px var(--gold-l); }
-.tcard.squad { background: var(--dark-2); box-shadow: inset 0 0 0 2px var(--hp-l); }
-.tcard.thrall .k-pc-face { border-color: var(--terror-l); box-shadow: 0 0 0 1px var(--terror); }
-.tc-face { position: relative; display: block; }
-.tc-face .k-pc-face { border-radius: var(--r-sm); }
-.tc-lv { position: absolute; left: -5px; top: calc(var(--tray-face) - 15px); min-width: 20px; height: 20px; padding: 0 3px; box-sizing: border-box; display: grid; place-items: center;
-  border-radius: var(--r-pill); background: var(--dark); color: var(--gold-l); border: 1.5px solid var(--gold-l); font: 700 var(--t-xs) var(--mono); pointer-events: none; }
-.tc-mark { position: absolute; top: -6px; right: -6px; z-index: 1; }
-.tc-up { position: absolute; top: -6px; left: -6px; z-index: 1; display: inline-grid; padding: 0; margin: 0; border: 0; background: none; box-shadow: none; }
-button.tc-up { cursor: pointer; }
-button.tc-up:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; border-radius: var(--r-pill); }
-.tc-unhealed { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: var(--r-pill); background: var(--bad-soft); border: 1.5px solid var(--bad);
-  color: var(--bad); font: 700 var(--t-sm)/1 var(--body); }
-.tc-name, .tc-fact { max-width: 100%; padding: 0 var(--s1); box-sizing: border-box; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1.25; }
-.tc-name { font: 700 var(--t-xs)/1.25 var(--body); color: var(--dark-ink); }
-.tc-fact { font: 600 var(--t-xs)/1.25 var(--body); color: var(--dark-muted); }
-.tc-fact.idle { color: var(--warn); background: var(--warn-soft); border-radius: var(--r-pill); padding: 0 6px; }
-.tc-fact.sq { color: var(--hp-l); }
-.tc-fact.pw { font-family: var(--mono); color: var(--dark-ink); }
-.tc-fact .up { color: var(--hp-l); }
-.tc-fact .down { color: var(--hp-foe-l); }
-
-/* the drag ghost: above the tray, under the drawers */
+/* the drag ghost: above the panels, under the drawers */
 .tghost .k-pc { filter: drop-shadow(var(--sh2)); }
 
-/* a big screen: the 112 px face, the head a little taller */
 @media (min-width: 1700px) and (min-height: 1000px) {
-  .tray-head { min-height: 38px; }
-  .tray-b { min-height: 30px; font-size: var(--t-sm); }
+  .tc-name { font-size: var(--t-sm); }
+  .tray-b { min-height: 30px; font-size: var(--t-sm); padding: 0 var(--s2); }
   .tray-b b { font-size: var(--t-sm); }
-  .tc-name, .tc-fact { font-size: var(--t-sm); }
-  .tc-lv { min-width: 24px; height: 24px; top: calc(var(--tray-face) - 18px); font-size: var(--t-sm); }
+}
+/* phone: the panel goes under the screen, full width */
+@media (max-width: 700px) {
+  .trayp { position: static; width: auto; max-height: none; }
+  .trayp-grid { grid-template-columns: repeat(auto-fill, var(--tray-face)); }
+  .tray-strip { right: auto; left: var(--s2); top: auto; bottom: calc(100% + var(--s2)); }
 }
