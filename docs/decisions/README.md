@@ -655,4 +655,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0760](D-0760-a-morale-building-s-worker-place-opens-at-tier-2.md) | A Morale building's worker place opens at tier 2 | accepted | designer | 2026-11-15 |
 | [D-0761](D-0761-merc-voices-two-options-a-pre-made-voice-per-archetype-and-g.md) | Merc voices: two options, a pre-made voice per archetype and gender picked by the AI, or the API voicing only hired mercs | accepted | designer | 2026-11-16 |
 | [D-0770](D-0770-the-market-s-rarity-follows-the-inn-s-table.md) | The Market's rarity follows the Inn's table; with no Trader it stays as it is | accepted | designer | 2026-11-15 |
+| [D-0771](D-0771-morale-building-worker-places-open-at-tier-2-standing-work-1.md) | Morale buildings' worker places open at tier 2; they stand for 1 work with nobody in them | accepted | claude | 2026-11-16 |
 <!-- index:end -->

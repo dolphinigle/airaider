@@ -72,7 +72,7 @@ describe('the board (quests.md "The board")', () => {
     expect(levels(40)).toEqual([8, 9, 10]); // world 13, held at the squad + 1
     s.base.prestige.rungs = 15;
     s.quest.board = makeBoard(s);
-    expect(worldView(s)).toEqual({ threat: 8, band: 8, risesIn: 3, line: 'Threat Lv 8 · your band Lv 8 · rises in 3 rungs' }); // 18 rungs: round(8.6) = 9
+    expect(worldView(s)).toEqual({ threat: 8, full: 8, band: 8, risesIn: 3, line: 'Threat Lv 8 · your band Lv 8 · rises in 3 rungs' }); // 18 rungs: round(8.6) = 9
     s.base.prestige.rungs = 40;
     s.quest.board = makeBoard(s);
     expect(worldView(s)?.risesIn).toBeNull();

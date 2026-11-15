@@ -11,7 +11,7 @@ import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import type { SkillName } from '../../engine/data/content';
 import { JOBS } from '../../engine/data';
-import { activeNodes, activeSlots, awayIds, effLevelText, healFee, jobOf, jobOutput, skillGlyph, starCap, trainedLevel } from '../../engine/index';
+import { activeNodes, activeSlots, awayIds, placeTier, effLevelText, healFee, jobOf, jobOutput, skillGlyph, starCap, trainedLevel } from '../../engine/index';
 import { findChoice, unitById } from '../look';
 import { StarRow } from '../icons';
 import { Badge, Chip, Popover, PortraitCard, Slot, num, tip, type BadgeSpec } from '../kit';
@@ -134,7 +134,7 @@ function JobRow({ s, b, k, multi, cs, send, compact, hold }: { s: GameState; b: 
           {...tip([`${hidden} more`, ...hiddenW.map(id => unitById(s, id)?.name ?? id), hiddenF ? `${hiddenF} free` : null])}>+{hidden}</button>}
         {fold && more && <button type="button" className="jb-more" onClick={() => setMore(false)} {...tip(['Fold'])}>−</button>}
         {Array.from({ length: dark }, (_, i) => <Slot key={`d${i}`} state="locked" size={size} label="Slot dark" tip={darkTip(s, b, k)} testid="job-dark" />)}
-        {js.slots === 0 && js.workers.length === 0 && <Slot state="locked" size={size} label={j.name} tip={[j.name, j.note, 'The slot is an upgrade: 🌳 Upgrades']} />}
+        {js.slots === 0 && js.workers.length === 0 && !(j.kind === 'worker' && b.tier < placeTier(b.name)) && <Slot state="locked" size={size} label={j.name} tip={[j.name, j.note, 'The slot is an upgrade: 🌳 Upgrades']} />}
       </span>
       <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={multi ? j.name : 'Assign'} testid="assign-pop">
         <div className="jb-picks">{assign.map(c => <Pick key={c.id} s={s} c={c} j={j} send={send} done={() => setAt(null)} />)}</div>

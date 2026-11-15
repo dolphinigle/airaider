@@ -6,6 +6,11 @@ import { applyBaseCommand } from '../src/engine/base';
 import { checkChance } from '../src/engine/quest/run';
 import { WORK_SKILLS, type SkillName } from '../src/engine/data';
 
+// D-0760 (E-0340): these tests read rules from before a Morale building's worker place moved to tier 2 and its standing work
+// (they put a worker in a tier-1 Mess Hall or Infirmary); D-0760's own rules are tested in need-places.test.ts
+P.base.needPlaceTier = {}; P.base.needStanding = 0; // each test file runs in its own module scope
+
+
 describe('E-0043 r8b: Send says what the squad leaves at home', () => {
   it('D-0495: a need whose only worker goes costs nothing (the building serves unstaffed), and Send names no need', () => {
     let s: GameState = newGame({ seed: 4 });

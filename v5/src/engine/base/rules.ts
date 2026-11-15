@@ -105,7 +105,13 @@ export function activeTier(act: Record<string, number>): number {
   return act.t4 ? 4 : act.t3 ? 3 : act.t2 ? 2 : 1;
 }
 /** Job slots usable this week: Build's slots plus enabled purchased copies (D-0303, D-0349). */
-export const activeSlots = (act: Record<string, number>, job: number, building: string): number => baseSlots(building, job) + (act[`slot${job}`] ?? 0);
+/** D-0760: the tier a building stands at from its active nodes (a dark tier step counts as not reached). */
+const tierOf = (act: Record<string, number>): number => 1 + ['t2', 't3', 't4'].filter(t => (act[t] ?? 0) > 0).length;
+/** D-0760: the tier at which a building's worker places open (P.base.needPlaceTier; 1 for every other building). */
+export const placeTier = (building: string): number => P.base.needPlaceTier[building] ?? 1;
+/** A Job's usable places: its base place and the bought ones; D-0760: a Morale building's worker places none below placeTier. */
+export const activeSlots = (act: Record<string, number>, job: number, building: string): number =>
+  JOBS[building]?.[job]?.kind === 'worker' && tierOf(act) < placeTier(building) ? 0 : baseSlots(building, job) + (act[`slot${job}`] ?? 0);
 
 // ------------------------------------------------------------ relic slots (D-0299, D-0300, mercs.md "Relic slots and the rating")
 
