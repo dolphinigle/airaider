@@ -62,10 +62,6 @@ The designer, 2026-11-14, verbatim: "pls add todo on the quests to rework how th
 
 The designer, 2026-11-14, on finding the gold-and-goods Skill Star-up button, verbatim: "YOU CAN RAISE STARS???? ISNT THAT BROKEN?" and "it should be via a very very rare item in endgame that we havent implemented isnt it?" (D-0632). What exists: the star-up code (`v5/src/engine/roster/starup.ts`, half a star a step to 5 stars) switched off by `P.starUp.on`; the earlier v3/v4 ideas of a star-up item (D-0029, D-0037 in the archive). To design then: what the item is, how rare, where it drops, and whether it raises half a star or sets a star.
 
-## Source and priority
-
-Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.
-
 ## FT-011 — Major UI rework: the roster as an always-there card tray; assign by dragging cards
 
 **Asked for TONIGHT (2026-11-15), the designer, verbatim:** "pls add major UI rework to todolist tonight: things like rimworld, sultan game, keeps the mercs list as a "always there" (either top or bottom). i think we want similar to sultan game where we keep all mercs/thralls as cards at the bottom of the screen, filterable by idle etc. Assignments can just drag the cards to the slots eg for quests and job assignment"
@@ -77,3 +73,6 @@ Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-037
 - Bears on: the base's bottom bar and idle bench, the quest board's squad picker and squad bar, the Job board, the roster screen. Text-UI parity stays (the text UI assigns by command).
 - Same day, already done: the hover card column is gone (a right-click opens the unit card), the base grid is five buildings wide.
 
+## Source and priority
+
+Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.
