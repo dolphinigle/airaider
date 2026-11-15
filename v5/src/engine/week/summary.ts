@@ -2,7 +2,10 @@
 // expected gold and goods (previewWeek, stockView). A pure read that composes those views: no rule, no number of its own, the state
 // never changed. Both UIs render it (the GUI's End week popup, the text UI's `do end` summary).
 
-import type { GameState } from '../types';
+import type { Drop, GameState } from '../types';
+import { estimateQuest } from '../fight';
+import { gateChance, questGold } from '../quest';
+import { ticketShown } from '../roster/tickets';
 import { previewWeek, stockView, type GoodLine } from './index';
 import { weekPlan, type PlanKind, type PlanRow, type PlanWarning } from './plan';
 
@@ -25,6 +28,11 @@ export interface EndWeekSummary {
   calendar: string;              // the Week plan's season line (a forecast warning's tip)
   /** previewWeek's gold: before, after and change (wages paid); `income` is the change with the wages put back (quest pay not counted) */
   gold: { before: number; after: number; change: number; wages: number; income: number };
+  /** The designer, 2026-11-15 ("quest should get its own thing too eg what the rewards are"): this week's quest, or null when none is
+   *  planned: its pay, the finds on its path (as data and in words), the squad's estimated odds and risks. `full`: the squad is filled
+   *  (an unfilled squad means no quest runs). */
+  quest: { title: string; difficulty: string; level: number; size: number; squad: string[]; full: boolean; gold: number; fights: number; checks: number;
+    win: number; gate: number; hurt: number; dies: number; drops: Drop[]; dropWords: string[] } | null;
   /** D-0637: Prestige held before and after this week's work (previewWeek's), with the sources that dim */
   prestige: { before: number; after: number; change: number; dims: { label: string; eff: number }[] };
   goods: EndWeekGood[];          // short ones first, then the biggest weekly change first
@@ -48,7 +56,16 @@ export function endWeekSummary(s: GameState): EndWeekSummary {
     .filter(g => Math.abs(g.net) > 0.05 || shortGoods.has(g.good) || (g.low && g.used > 0))
     .map(g => ({ ...g, short: g.low || shortGoods.has(g.good) }))
     .sort((a, b) => Number(b.short) - Number(a.short) || Math.abs(b.net) - Math.abs(a.net) || a.good.localeCompare(b.good));
+  const q = s.quest.board.find(x => x.id === s.quest.plan.quest), sq = s.quest.plan.squad;
+  const est = q ? estimateQuest(s, q, sq) : null, drops = q ? q.nodes.flatMap(n => (n.drop ? [n.drop] : [])) : [];
+  const quest = q && est ? {
+    title: q.title, difficulty: q.difficulty, level: q.level, size: q.size, squad: [...sq], full: sq.length === q.size, gold: questGold(q),
+    fights: q.nodes.filter(n => n.kind === 'fight').length, checks: q.nodes.filter(n => n.kind === 'check').length,
+    win: est.win, gate: gateChance(s, q, sq), hurt: est.hurt, dies: est.dies, drops,
+    dropWords: drops.map(d => (d.kind === 'goods' ? `${d.qty} ${d.good}` : ticketShown(d.ticket))),
+  } : null;
   return {
+    quest,
     lanes, idle: plan.counts.idle, warnings: plan.warnings, calendar: plan.calendar, goods,
     gold: { before: e.gold.before, after: e.gold.after, change: e.gold.change, wages: e.wages, income: e.gold.change + e.wages },
     prestige: { before: e.prestige.before, after: e.prestige.held, change: e.prestige.change, dims: e.prestige.dims },
