@@ -200,7 +200,9 @@ export function moraleSources(s: GameState, m: Merc): MoraleSources {
   }
   for (const t of parts.traits) rows.push({ kind: 'trait', label: t.name, icon: traitGlyph(m.traits.find(x => x.name === t.name)?.kind ?? 'personality', t.name), value: t.v, tip: [`trait: ${t.v > 0 ? '+' : ''}${n1(t.v)} ${terror ? 'Terror' : 'Morale'}`] });
   if (Math.abs(parts.relic) >= 0.005) rows.push({ kind: 'relic', label: terror ? 'Cell relic' : 'Room relic', icon: RUNG_GLYPH.relic!, value: parts.relic, tip: [`the relic in ${terror ? 'its cell' : 'its room'}`] });
-  for (const x of parts.unmet) rows.push({ kind: 'penalty', label: `No ${x.need}`, icon: NEED_GLYPH[x.need] ?? '•', value: x.v, tip: x.need === 'Food' ? ['no Food Morale this week', ...(whys.Food ? [whys.Food] : [])] : [`got none of its ${x.need} goods this week: all out`] });
+  // The designer, 2026-11-15: "change \"no food\" to \"no mess hall\" or osmething, its misleading": the penalty row names its cause
+  // ("Mess Hall has no worker", "Tavern not built"), or that the need's goods ran out, never a bare "No Food"
+  for (const x of parts.unmet) rows.push({ kind: 'penalty', label: whys[x.need] ?? `${x.need} goods ran out`, icon: NEED_GLYPH[x.need] ?? '•', value: x.v, tip: x.need === 'Food' ? ['no Food Morale this week', ...(whys.Food ? [whys.Food] : [])] : [`got none of its ${x.need} goods this week: all out`] });
   rows.sort((a, b) => b.value - a.value); // stable: needs keep their order among equals
   const g = levelGate(s, m);
   return { stat: g.stat, rows, total: parts.total, now: m.morale, level: m.level, need: g.need, short: g.need != null ? Math.max(0, round1(g.need - parts.total)) : 0 };
