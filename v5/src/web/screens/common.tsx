@@ -2,13 +2,30 @@
 // nothing, ui-language.md section 3), the Library guide and the week's event banner.
 import { useEffect, useRef, useState } from 'react';
 import type { ScreenProps } from './props';
-import { KEY_EVENTS, eventBanner, type EventBanner } from '../../engine/index';
+import { KEY_EVENTS, RESOURCE_GLYPH, eventBanner, workDoes, type EventBanner } from '../../engine/index';
 import { RewardPopup } from '../RewardPopup';
 import type { Choice, GameState } from '../../engine/types';
 import { ChoiceBtn } from '../ui';
 import { Chip, Modal, tip } from '../kit';
 import './weekplan.css';
+import './building.css';
 export { ScreenHead } from '../kit/frames';
+
+/**
+ * What a service building's work buys, in the open on the building's OWN screen (the designer, 2026-11-15: "buildings like market,
+ * training grounds, contract office should explain what WP does"; D-0664, D-0637: not in a hover tip). The engine's workDoes lines,
+ * the same ones the building card's "How it adds up" box and the text UI print. Nothing for a building with no such line.
+ */
+export function WorkDoes({ s, name }: { s: GameState; name: string }) {
+  const does = workDoes(s, name);
+  if (!does) return null;
+  return (
+    <div className="bs-adds" data-testid="work-does">
+      <b className="bs-addsh">What work does here</b>
+      <ul className="bs-addsl does">{does.map((l, i) => <li key={i}><span className="fig" aria-hidden="true">{i === 0 ? RESOURCE_GLYPH.work : ''}</span><span>{l}</span></li>)}</ul>
+    </div>
+  );
+}
 
 /** D-0349: show the next step until the Library is built: the Library's icon, three words, and its Build (or the way to the base). */
 export function LibraryGuide({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {

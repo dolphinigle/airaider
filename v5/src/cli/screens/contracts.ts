@@ -3,7 +3,7 @@
 import type { GameState, Offer } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import {
-  OFFICE, P, unitStar, baseLevel, captiveDear, captiveMatches, captiveNear, captivePrice, boardSize, closedReason, officeLines, loanCandidates, loanCost, payFactor, relicMatches, starText, supplyUnit, unknownValue, weekPlan, effLevelText, endWeekSummary,
+  OFFICE, P, unitStar, baseLevel, captiveDear, captiveMatches, captiveNear, captivePrice, boardSize, closedReason, officeLines, workDoes, loanCandidates, loanCost, payFactor, relicMatches, starText, supplyUnit, unknownValue, weekPlan, effLevelText, endWeekSummary,
 } from '../../engine/index';
 import { r1, type Render } from './common';
 
@@ -40,6 +40,7 @@ const CONTRACTS: Render = s => {
   const out = [
     `${OFFICE} T${b.tier}${b.eff < 1 ? ` eff ${Math.round(b.eff * 100)}%` : ''} · Broker ${broker.length ? broker.map(m => `${m!.name} (${JOBS[OFFICE]![0]!.skill} ${effLevelText(m!, 'Negotiation')})`).join(', ') : '(none: a Broker adds pay)'} · pay x${payFactor(s).toFixed(2)}${broker.length ? ` (output last week ${r1(s.base.output[OFFICE] ?? 0)} WP, +${Math.round(P.contracts.payPerWp * 100)}% a WP above 1, cap x${P.contracts.payCap})` : ''} · ${boardSize(s)} offers a week`,
     ...officeLines(s).map(l => `  ${l}`), // D-0644: what the office deals at its tier, and what the next tier step gives
+    ...(workDoes(s, OFFICE) ?? []).map(l => `  ${l}`), // what the Broker's work buys, in the open (D-0664)
     `Supply, Relic and Captive buyer deals are delivered and paid when you accept; a Merc loan sends the merc away the whole week (their home Job idles) and pays the fee and skill XP at End week. Offers vanish at End week; a Captive buyer stands until its last week (${P.contracts.captiveWeeks} weeks), so a captive can train toward it at the Training Pit.`,
   ];
   if (c.closed) out.push(c.closed);
