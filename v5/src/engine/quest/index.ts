@@ -16,7 +16,7 @@ import { awayCost, buildingOutput, resting } from '../base';
 import { starText } from '../text';
 import { eventMarket, merchantStall, quietRoad } from '../events/read';
 import { isLoaned } from '../contracts/read';
-import { TARGET_KINDS, dropGoods, makeBoard, questGold, targetingOpen } from './board';
+import { TARGET_KINDS, dropGoods, makeBoard, questGold, targetingOpen, worldView } from './board';
 import { advanceRun, checkChance, checker, goldMult } from './run';
 import { bark } from './dialogue';
 import type { Quest, QuestEstimate } from '../types';
@@ -208,6 +208,7 @@ export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
   }
   // D-0320: the Market restocks weekly once built (quests.md Open details: no stall before the Market stands)
   // D-0406: Washed-Out Road halves the stall; the Travelling Merchant sets one up even with no Market, open to all
-  s.quest.market = s.base.buildings.Market || merchantStall(s) ? eventMarket(s, restockMarket(s)) : [];
+  // D-0787: the plain recruit ware at the threat level of the board just made (its full level before D-0750's easing), so the copy and the real week agree
+  s.quest.market = s.base.buildings.Market || merchantStall(s) ? eventMarket(s, restockMarket(s, worldView(s)?.full ?? 1)) : [];
   if (s.quest.market.length) ev.push({ t: 'market', text: `The Market restocks: ${s.quest.market.length} wares.` });
 }

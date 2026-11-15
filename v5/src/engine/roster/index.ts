@@ -738,12 +738,13 @@ export function marketTable(s: GameState, up = 0): { steps: number; rows: number
 /**
  * The week's stall (D-0300, D-0305, D-0320, D-0329; balance.md "Market"): P.start.marketWares wares, P.roster.marketGoodsShare goods
  * bundles (goods of tier ≤ the base's highest tier + 1, most of them goods the base uses or builds with), the rest Unknowns of every kind at the roster's
- * median level, plus one plain 1★ recruit Stranger always (quests.md Open details), the standing goods, and P.roster.premiumPerTier
+ * median level, plus one plain 1★ recruit Stranger always (quests.md Open details; D-0787: its ticket at `threat`, the board's threat level
+ * before D-0750's easing, so its price follows late gold; the recruit still joins at Lv 1, D-0468), the standing goods, and P.roster.premiumPerTier
  * premium tickets a Market tier. Every price is P.quest.marketMarkup × value (premium: P.quest.premiumMarkup), so a bought Unknown
  * always costs more than it sells for (D-0300). The small stock (needsTrader false) is the 1★ recruit, the first
  * P.roster.marketSmallWares wares and the standing goods up to P.roster.marketSmallGoodTier at the smallest bundle (D-0329).
  */
-export function restockMarket(s: GameState): Ware[] {
+export function restockMarket(s: GameState, threat = 1): Ware[] {
   const r = s.rng, q = P.quest, ro = P.roster, levels = s.roster.mercs.map(m => m.level).sort((a, b) => a - b);
   const level = levels.length ? levels[Math.floor(levels.length / 2)]! : 1, top = levels.at(-1) ?? 1;
   const topTier = Math.max(1, ...Object.values(s.base.buildings).map(b => b.tier));
@@ -754,7 +755,7 @@ export function restockMarket(s: GameState): Ware[] {
   const ticketWare = (t: Ticket, needsTrader: boolean, markup = q.marketMarkup): Ware => ware({ kind: 'ticket', ticket: t, good: null, qty: 1, price: Math.round(markup * ticketValue(t)), needsTrader });
   // D-0426: food costs P.calendar.winterFoodMult times as much in a halt week (winter), the week the stall is stocked
   const goodsPrice = (g: string, qty: number): number => Math.round(q.marketMarkup * qty * (P.base.goodValueWp[(GOODS[g]?.tier ?? 1) - 1] ?? 1) * P.base.wpToGold * marketMult(s, g));
-  const out: Ware[] = [ticketWare(newTicket(s, 'recruit', 1, 1, 'market'), false)];
+  const out: Ware[] = [ticketWare(newTicket(s, 'recruit', 1, Math.max(1, threat), 'market'), false)];
   // quests.md Open details "Market stock" (Claude's reading, E-0039 r4, ruling e): the stall always stocks the tier-1 goods,
   // wood first, and the build materials up to its own tier, each a bundle that deepens with its tier, so gold always has a use
   // (r3: gold piled to 1,290 while every build waited on wood the stall never offered)
