@@ -429,11 +429,11 @@ The balancer may change any of them (D-0491, D-0492, BT-014). Names and flavour 
 | Build | **Work Yard** | "Makes wood" | owned at start |
 | Build | (man) **+1 place** (oo) | "places 2 -> 3" (with "wood about +2.3 a week once filled", *e.g.*) | wd 1, $10; then wd 1.5, $15; wd 2, $20; … (+50% each) |
 | Build | (water) **Dig a Well** ("A rope, a bucket, a deep hole.") | "also draws water" | ◆1, wd 1, wa 3, $15. Short of water: the Buy button reads "BUY ◆1 wd1 $39" and the hover says "$15 + $24 for the missing 1.2 water" |
-| Step | **Timber Sheds** ("Dry wood stacks faster.") | "+15% yard work: wood 4.7 -> 5.4 a week · opens Work Boots" | ◆3, wd 3, $150 |
-| Timber Sheds | (boot) Work Boots | "uses boots: +8% yard work" | ◆2, wd 1.5, $60 |
-| Step | **Lumber Camp** ("Saw pits and a log slide.") | "+15% yard work · opens Sand Pit, Iron Axes" | ◆6, pl or st 7.5, $500 |
+| Step | **Timber Sheds** ("Dry wood stacks faster.") | "+15% yard work: wood 4.7 -> 5.4 a week · opens Rope Slings" | ◆3, wd 3, $150 |
+| Timber Sheds | (rope) Rope Slings | "uses rope: +8% yard work" (D-0789: was Work Boots on boots) | ◆2, wd 1.5, $60 |
+| Step | **Lumber Camp** ("Saw pits and a log slide.") | "+15% yard work · opens Sand Pit, Work Boots" | ◆6, pl or st 7.5, $500 |
 | Lumber Camp | (sand) Sand Pit ("Sieve the riverbank.") | "also digs sand" | ◆4, pl or st 3, sand 3, $200 (the Market fills missing sand into the gold) |
-| Lumber Camp | (axe) Iron Axes | "uses iron tools: +8% yard work · tools last" | ◆4, pl or st 3, $200 |
+| Lumber Camp | (boot) Work Boots | "uses boots: +8% yard work" (D-0789: was Iron Axes on iron tools) | ◆4, pl or st 3, $200 |
 | Step | **Great Lumber Yard** ("Cranes, carts and a foreman's bell.") | "+15% yard work · opens Hobnailed Boots" | ◆10, ir 8.7 or cl 12, $1,600 |
 | Great Lumber Yard | (boot) Hobnailed Boots | "uses fine boots: +8% yard work" | ◆6, ir 3.3 or cl 4.5, $600 |
 | Gold | **Sharper Axes** (oo) | "wood +20% a level: 4.7 -> 5.6 a week" | $80, $100, $125, $156 … (x1.25) |

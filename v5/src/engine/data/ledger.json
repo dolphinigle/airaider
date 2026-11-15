@@ -2916,7 +2916,7 @@
     "tier": 3,
     "label": "Preserving",
     "goods": [
-     "spirits"
+     "soap"
     ]
    },
    {
@@ -3234,7 +3234,7 @@
      "name": "Preserving",
      "tier": 3,
      "consumes": [
-      "spirits"
+      "soap"
      ]
     },
     {
@@ -3588,7 +3588,7 @@
      "name": "Gear Belts",
      "tier": 3,
      "consumes": [
-      "belts and clasps"
+      "leather"
      ]
     },
     {
@@ -3636,18 +3636,18 @@
     },
     {
      "kind": "toggle",
-     "name": "Work Boots",
+     "name": "Rope Slings",
      "tier": 2,
      "consumes": [
-      "boots"
+      "rope"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Iron Tools",
+     "name": "Work Boots",
      "tier": 3,
      "consumes": [
-      "iron tools"
+      "boots"
      ]
     },
     {

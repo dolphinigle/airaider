@@ -124,7 +124,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'Work Yard': {
     icon: '🪓', role: 'Laborers cut wood here, and later draw water and dig sand.', build: 'Clear a yard.', gold: 'Sharper Axes', verb: 'draws',
     steps: [s('Timber Sheds', 'Dry wood stacks faster.'), s('Lumber Camp', 'Saw pits and a log slide.'), s('Great Lumber Yard', "Cranes, carts and a foreman's bell.")],
-    items: { 'yield:water': 'Dig a Well', 'yield:sand': 'Sand Pit', 'Work Boots': 'Work Boots', 'Iron Tools': 'Iron Axes', 'Hobnailed Boots': 'Hobnailed Boots' },
+    items: { 'yield:water': 'Dig a Well', 'yield:sand': 'Sand Pit', 'Rope Slings': 'Rope Slings', 'Work Boots': 'Work Boots', 'Hobnailed Boots': 'Hobnailed Boots' },
   },
   Mine: {
     icon: '⛏️', role: 'Miners dig coal here, and later stone, iron ore and gems.', build: 'Sink the first shaft.', gold: 'Deeper Shafts', verb: 'digs',

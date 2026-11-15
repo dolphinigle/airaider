@@ -139,7 +139,7 @@ export const P = {
     // D-0790 (the designer: "add song of syx style of resource "decay", including gold (inflation decay), with perishable decaying more ...
     // it should be very small so its not noticable early game but becomes more noticable at end game"): a week's share of the stock lost
     // (perishable: GoodDef.perishable, the food and drink) and of the gold held (rounded down; a debt does not decay). First values, the balancer's
-    decay: { gold: 0.01, goods: 0.01, perishable: 0.03 },
+    decay: { gold: 0.0075, goods: 0.0025, perishable: 0.01 }, // E-0350 (D-0792): 1% / 1% / 3% -> 0.75% / 0.25% / 1%: at the first values goods decay took 30% of the goods made in wk 1-30 and hard's shown odds fell 34.5% against 53.7% with no decay (the Morale goods it ate)
     // D-0790 ("a repeatble -10% decay up to max 80% or something (but its endgame!!!!)"): one repeatable node at the Market's tier 4, each
     // level slows all decay by `perLevel` (rates × (1 − perLevel × levels)); level k (from 0) costs the tier-4 other node's goods and gold ×
     // growth^k and its Prestige + k
@@ -201,11 +201,11 @@ export const P = {
       // the Job skill level a good's tiles need, by good (an unlisted good: none); placeholders for the balancer
       // D-0552 table (RimWorld-strict, the designer: "like in rimworld for example strawberry needs skill req"), levels on the 1-20 scale
       minSkill: {
-        flax: 2, flowers: 4, fruit: 6,                                                  // Farm (E-0200: flax 3 -> 2, the Clothing ration's only input waited up to 35 weeks)
+        flax: 2, flowers: 4, fruit: 4,                                                  // Farm (E-0200: flax 3 -> 2, the Clothing ration's only input waited up to 35 weeks; D-0791 (E-0350): fruit 6 -> 4, the Mess Hall's and Tavern's tier-2 good)
         wool: 3, honey: 6, beasts: 8,                                                   // Pasture (its hides ungated)
         "Hunter's Lodge:hides": 3, fish: 4,                                             // Hunter's Lodge
         'iron ore': 4, gems: 8,                                                         // Mine
-        rope: 3, salt: 3, pottery: 4, 'practice weapons': 5, parchment: 6, games: 5,   // Workshop (E-0200: games 6 -> 5, made 12-25 weeks later than ungated)
+        rope: 3, salt: 3, pottery: 4, 'practice weapons': 5, parchment: 4, games: 5,   // Workshop (E-0200: games 6 -> 5, made 12-25 weeks later than ungated; D-0791 (E-0350): parchment 6 -> 4, three buildings' tier-2 toggle)
         leather: 3, bandages: 3, boots: 4, 'belts and clasps': 5, cloak: 6, 'fine clothes': 10, 'fine boots': 10, // Tailor
         cages: 4, 'iron tools': 5, steel: 7, glassware: 8, 'steel tools': 9, jewelry: 11, // Smithy
         soap: 3, dye: 4, salve: 4, ink: 5, spirits: 5, liqueur: 7, potion: 8, medicines: 9, // Alchemy Lab
@@ -235,6 +235,11 @@ export const P = {
   morale: {
     basketQ: 0.15,           // balance.md: units per need, per merc, per week, split across the goods that merc gets (D-0302)
     itemPoints: [1, 2, 3, 4], // balance.md: a served item gives its tier in points
+    // D-0789 (designer: "it cant be the same consumption as say boots consumption since boots is way harder to create"), D-0791 (E-0350):
+    // an item draws its tier's WP budget of its good: its basket share x itemWp[tier] / goodValue(good) units (the value toggles divide by),
+    // so a cheap good is drawn in bulk and a dear one sparingly for the same points (Washing 0.15 -> 0.375 water, Boots 0.15 -> 0.075 alone).
+    // The budget is today's mean value of each tier's consumed item goods (1.08 / 2.48 / 5.35 / 13.95): total demand within 4% at wk 20 / 60 / 120
+    itemWp: [1, 2.5, 5.5, 14],
     servicePerWp: 0.4,       // balance.md: service points = need building output × 0.4, added to each served merc's need score (E-0039 r1: was ÷ 4)
     // D-0546 (designer 2026-11-11: "it should give negative morale when unfulfilled"): the Morale a merc loses for each basic need its
     // week leaves unmet: Food when it gives no Food Morale (D-0307, D-0456 item 2: the ration alone included, as before), the others
@@ -537,7 +542,7 @@ export const P = {
     // share, so easy's two fights at 2.7 were each half again an old easy fight (shown odds 94 -> 85%, won 91-93%) and hard's three
     // at 2.4 each two thirds of an old one (shown odds 52 -> 77%, hard 80% of the takes, gold 1,501 -> 4,457 at week 120); medium's
     // shown odds sat at 77% (82-84% before) with won on the 90% floor. At 1.9 / 2.3 / 2.8: won 97-100 / 92-94 / 89%, hard odds 53-54%
-    enemyBudget: { easy: 1.9, medium: 2.3, hard: 2.8 } as Record<string, number>,
+    enemyBudget: { easy: 1.9, medium: 2.3, hard: 2.75 } as Record<string, number>, // E-0350 (D-0792): hard 2.8 -> 2.75 (after the decay retune: 2.8 read 43% in bench wk 41-80, 2.7 read 67%)
     bossShare: 1.2,          // D-0604: the boss fight's share of the budget against a normal fight's 1 (was P.fight.bossFightHp 1.4, HP only, the coordinator's ruling on E-0207 for a longer boss fight)
     // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
     // would send): squad 1 read easy 96 / medium 91 / hard 88%, squad 2 96 / 75 / 65, squad 3 88 / 59 / 54 (the founder alone out-fights the table)

@@ -19,7 +19,7 @@ import { TRAINING, lessonLines } from './training';
 import { buildingWp, outputToggles, servicePoints, staffOf, wpCtx } from './wp';
 import { unlockedGoods } from './tiles';
 import { claimRungs } from './ladder';
-import { NEED_OF, WORK_ORDER, goodValue, isDread, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
+import { NEED_OF, WORK_ORDER, goodValue, isDread, itemDrawShare, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
 
 const EPS = 1e-9;
@@ -394,11 +394,11 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
   }
   return out;
 }
-/** Units of each good a basket asks for: Q split evenly across the goods items the unit gets; durables at 1/4 (balance.md). */
+/** Units of each good a basket asks for: Q split evenly across the goods items the unit gets, each share x its tier's WP budget over the good's value (D-0791, itemDrawShare; durables at 1/4 of that). */
 function draws(b: Basket): Record<string, number> {
   if (b.free) return {}; // D-0406: met free, nothing drawn
   const goods = b.items.filter(i => i.good), out: Record<string, number> = {};
-  for (const i of goods) add(out, i.good!, (b.q / goods.length) * (P.base.durableGoods.includes(i.good!) ? P.base.durableRate : 1));
+  for (const i of goods) add(out, i.good!, (b.q / goods.length) * itemDrawShare(i.good!, i.tier));
   return out;
 }
 

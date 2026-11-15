@@ -9,6 +9,7 @@ import { BUILDINGS, GOODS, JOBS, LEDGER, RELIC_TYPES, RESEARCH } from '../src/en
 import { restockMarket, sellables } from '../src/engine/roster';
 import { clone } from '../src/engine/util';
 import { applyEff, buildingMods, entryEffs } from '../src/engine/base/rules';
+import { itemDrawShare } from '../src/engine/base/tree';
 import { starOdds } from '../src/engine/quest/board';
 import type { BaseCommand, GameEvent, GameState, Merc, Relic } from '../src/engine/types';
 
@@ -413,8 +414,10 @@ describe('Morale and Terror (B21–B26)', () => {
     run(s, { t: 'buy', building: 'Mess Hall', node: 'toggle:Meat' });
     s.stock.meat = 100;
     week(s);
-    expect((100 - s.stock.vegetables!) + (100 - s.stock.meat!)).toBeCloseTo(ms.length * P.morale.basketQ);
-    expect(s.stock.meat).toBeCloseTo(100 - (ms.length * P.morale.basketQ) / 2);
+    // D-0791: each half share is drawn at its item tier's WP budget over its good's value (vegetables T1 at 1 WP: 1; meat T2 at 2 WP: 1.25)
+    const half = (ms.length * P.morale.basketQ) / 2;
+    expect((100 - s.stock.vegetables!) + (100 - s.stock.meat!)).toBeCloseTo(half * (itemDrawShare('vegetables', 1) + itemDrawShare('meat', 2)));
+    expect(s.stock.meat).toBeCloseTo(100 - half * itemDrawShare('meat', 2));
     expect(ms[1]!.needs.Food).toBeCloseTo((P.morale.itemPoints[0]! + P.morale.itemPoints[1]!) + s.base.output['Mess Hall']! * P.morale.servicePerWp);
   });
   it('P8, D-0292: a dimmed upgrade scales only what it unlocked; at 0% it goes dark as Disable does, and its building keeps serving', () => {
@@ -463,8 +466,9 @@ describe('Morale and Terror (B21–B26)', () => {
     week(s);
     const m1 = s.roster.mercs.find(x => x.id === ms[1]!.id)!; // `refused` restores the state into new objects
     expect(m1.needs.Food).toBeCloseTo(P.morale.itemPoints[1]! + s.base.output['Mess Hall']! * P.morale.servicePerWp); // the Meat item alone
-    expect(s.stock.vegetables).toBeCloseTo(100 - (ms.length - 1) * P.morale.basketQ / 2);
-    expect(s.stock.meat).toBeCloseTo(100 - (ms.length - 1) * P.morale.basketQ / 2 - P.morale.basketQ);
+    const sm = itemDrawShare('meat', 2); // D-0791
+    expect(s.stock.vegetables).toBeCloseTo(100 - (ms.length - 1) * P.morale.basketQ / 2 * itemDrawShare('vegetables', 1));
+    expect(s.stock.meat).toBeCloseTo(100 - (ms.length - 1) * P.morale.basketQ / 2 * sm - P.morale.basketQ * sm);
   });
   it('shortage: a good the stock can\'t cover for everyone is shared out, each item counting for its part (base.md Open details, E-0043 r8b)', () => {
     const { s, ms } = fed();
@@ -508,11 +512,12 @@ describe('Morale and Terror (B21–B26)', () => {
     });
     it('the stock draw adds up: a thin item keeps its share and is shared out, the out items\' share goes to the stocked ones', () => {
       const r0 = four({ vegetables: 100, meat: 100 }), k = r0.ms.length, half = k * P.morale.basketQ / 2;
-      const r = four({ vegetables: 100, meat: half / 4 }); // fish and fruit out; meat covers a quarter of its half share
-      expect(r.used('vegetables')).toBeCloseTo(half);
-      expect(r.used('meat')).toBeCloseTo(half / 4);
+      const hv = half * itemDrawShare('vegetables', 1), hm = half * itemDrawShare('meat', 2); // D-0791: each half share in its good's units
+      const r = four({ vegetables: 100, meat: hm / 4 }); // fish and fruit out; meat covers a quarter of its half share
+      expect(r.used('vegetables')).toBeCloseTo(hv);
+      expect(r.used('meat')).toBeCloseTo(hm / 4);
       expect(r.s.stock.meat).toBeCloseTo(0);
-      expect(r.used('vegetables') + r.used('meat') + r.used('fish') + r.used('fruit')).toBeCloseTo(k * P.morale.basketQ * (1 + 0.25) / 2);
+      expect(r.used('vegetables') + r.used('meat') + r.used('fish') + r.used('fruit')).toBeCloseTo(hv + hm / 4);
       for (const m of r.ms) expect(r.f.Food[m.id]).toBeCloseTo((1 + 0.25) / 2);
       expect(r.ev.some(e => e.t === 'shortage' && e.good === 'meat' && /25%/.test(e.text))).toBe(true);
     });
@@ -792,7 +797,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
       Colosseum: ['Gladiator', 'Athletics', 3, [2, 3], ['Cutmen:bandages', 'Armed Bouts:practice weapons', 'Beast Fights:beasts']],
       Salon: ['Courtier', 'Roguery', 2, [3], ['Gaming Tables:games', 'Wine Service:wine', 'Banquet:feast']],
       Armory: ['Quartermaster', 'Smithing', 1, [], ['Oiling:oil', 'Scouring:soap', 'Refitting:belts and clasps']],
-      Museum: ['Curator', 'Lore', 1, [], ['Draping:linen', 'Preserving:spirits', 'Vitrines:glassware']],
+      Museum: ['Curator', 'Lore', 1, [], ['Draping:linen', 'Preserving:soap', 'Vitrines:glassware']],
       Garden: ['Gardener', 'Nature', 1, [], ['Running Water:water', 'Fertilizing:fertilizer', 'Rich Soil:strong fertilizer']],
       Zoo: ['Keeper', 'Animal Handling', 1, [], ['Grazing:vegetables', 'Feeding:meat', 'New Stock:beasts']],
       'Guild Hall': ['Steward', 'Leadership', 1, [], ['Carpets:linen', 'Guest Ale:beer', 'Sweetmeats:sweets']],

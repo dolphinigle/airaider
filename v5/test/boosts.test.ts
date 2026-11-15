@@ -251,7 +251,7 @@ describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the 
   it('`show research <building>`: the tree by named steps (never "Tier"), each node\'s state marker, effect line, cost and id, the gold row', () => {
     const s = late(), one = show(s, ['work', 'yard']);
     expect(one).toMatch(/WORK YARD · Work Yard · Laborers cut wood here/);
-    expect(one).toMatch(/^\[\^\] Timber Sheds: \+5% output effectiveness · opens Work Boots · ◆3 · 🪙 150 · .*\[ru\d+n2\]$/m);
+    expect(one).toMatch(/^\[\^\] Timber Sheds: \+5% output effectiveness · opens Rope Slings · ◆3 · 🪙 150 · .*\[ru\d+n2\]$/m);
     expect(one).toMatch(/^ {4}\[v\] .+ Dig a Well: also draws water$/m);
     expect(one).toMatch(/^ {4}\[\^\] 👤 Extra place: \+1 place \(1 → 2\) · .*\[ru\d+n\d+\]$/m);
     expect(one).toMatch(/^Gold, again and again$/m);
