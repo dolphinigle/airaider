@@ -324,10 +324,13 @@ function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
   );
 }
 
-export function Report({ s, cs, send }: ScreenProps) {
+export function Report({ s, cs, send, aiWait }: ScreenProps) {
   const r = s.report, next = byId(cs, 'next');
   const [moraleOpen, setMoraleOpen] = useState(false);
-  const cta = <div className="row end"><ChoiceBtn c={next} send={send} kind="go big">Next week ▸</ChoiceBtn></div>;
+  // D-0721: next week's quest cards are still being written: the board opens once they are back (at most 6 s)
+  const cta = <div className="row end">{aiWait
+    ? <button type="button" className="btn go big" disabled data-testid="next-wait" {...tip(['Writing next week\'s quests', 'The board opens by itself'], { named: true })}><span className="tray-spin" aria-hidden="true" /> Next week</button>
+    : <ChoiceBtn c={next} send={send} kind="go big">Next week ▸</ChoiceBtn>}</div>;
   if (!r) return <section className="screen wr">{cta}</section>;
   const h = s.history.find(x => x.week === r.week), was = s.history.find(x => x.week === r.week - 1);
 
