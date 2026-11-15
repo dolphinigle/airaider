@@ -74,3 +74,12 @@ The designer listened to every tested instruction on the full model. Verbatim: "
 **Never use:** hoarse, screams, fast talker, Irish, New York, French, Italian, German, Texan, booming, reedy, bright, husky, nasal, smoky, breathy.
 
 **New field `style`**: an array of the toolbox tags this set uses, from: "cockney", "southern", "scottish", "australian", "russian", "uk", "posh-uk", "slow", "very-fast", "raspy", "smoker" (empty array when none). The direction must contain the matching wording. Check: tags from the list only; raspy and smoker only on men; each accent on at most about 20 sets.
+
+## ADDED 5 (the designer, 2026-11-16): each line is the merc's REPLY to the leader's action
+
+Verbatim, on the onee-san's quest line "Stay close, dear.": "stay close, dear is wrong. this is BEING assigned to a quest the rest looks good."
+
+- **job**: what the merc says back when the leader GIVES them a job ("Fine.", "On it!", "Ara ara~", "Of course, dear.").
+- **quest**: what the merc says back when the leader PICKS them for a quest ("Me? Okay.", "Roger.", "Finally!", "Ara, you want me?", "I'm in."). Never an order or advice to the squad ("Stay close", "Careful now", "Keep up", "Behind me", "Formation!"), never a remark from the road.
+- **thanks**: what the merc says back when the leader GIVES them a gift or relic.
+- Recheck every set's six lines against this and rewrite any that fail, with their cues.

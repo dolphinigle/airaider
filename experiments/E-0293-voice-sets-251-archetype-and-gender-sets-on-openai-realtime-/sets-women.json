@@ -2,7 +2,7 @@
  {
   "id": "sweetheart--woman",
   "voice": "coral",
-  "direction": "a kind, motherly sweetheart adult woman: gentle and caring, speaking slowly and sweetly, fussing over you like you scraped your knee, then suddenly firm and stubborn when protecting someone",
+  "direction": "a kind sweetheart adult woman with a strong Southern drawl: a warm Southern belle, gentle and caring, fussing over you, then stubborn when protecting someone",
   "job": [
    "Of course!",
    "Leave it, sweetie."
@@ -33,9 +33,12 @@
    "a gentle, curious hum, rising at the end",
    "a sweet, happy little laugh",
    "a firm, disapproving 'no-no' hum, scolding",
-   "a small startled gasp, bright and open",
+   "a small startled gasp, sunny and open",
    "a sharp gasp of pain, brave right after",
    "a determined little effort shout"
+  ],
+  "style": [
+   "southern"
   ]
  },
  {
@@ -63,7 +66,7 @@
    "attack": "Ya!"
   },
   "cues": [
-   "bright and eager, a happy rising 'Okay!'",
+   "sunny and eager, a happy rising 'Okay!'",
    "amazed, voice climbing in disbelief on each word",
    "starry-eyed, a delighted gasp on 'Wow'",
    "cheerful and trusting, running to catch up",
@@ -75,12 +78,13 @@
    "a big surprised yelp, eyes wide",
    "a hurt yelp, surprised more than pained",
    "a light, earnest effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "gentle-giant--woman",
   "voice": "marin",
-  "direction": "a gentle giant adult woman: slow, warm and careful, speaking low and calm like she is afraid of breaking something, kind and shy, with a slow warm chuckle",
+  "direction": "a gentle giant adult woman with a strong Southern drawl, speaking very slowly, drawing out every word: warm and careful, kind and shy, like she's afraid of breaking something",
   "job": [
    "Okay.",
    "I can carry."
@@ -114,12 +118,16 @@
    "a slow, deep, puzzled 'Oh?'",
    "a heavy grunt, like being shoved",
    "a deep, heavy straining heave"
+  ],
+  "style": [
+   "southern",
+   "slow"
   ]
  },
  {
   "id": "team-mom-dad--woman",
   "voice": "marin",
-  "direction": "a team mom adult woman: the fussing mother of the group, brisk and scolding one moment, doting the next, sighing over your meals, your sleep and your posture",
+  "direction": "a team mom adult woman with a strong Cockney accent: the fussing mum of the group, scolding one moment and doting the next, sighing over everyone's meals",
   "job": [
    "Fine, fine.",
    "Eat first!"
@@ -153,12 +161,15 @@
    "a startled, motherly 'Oh!'",
    "a sharp 'ow', more annoyed than hurt",
    "a brisk, practical effort grunt"
+  ],
+  "style": [
+   "cockney"
   ]
  },
  {
   "id": "onee-san--woman",
   "voice": "marin",
-  "direction": "an ara-ara onee-san adult woman: gentle, motherly and teasing, speaking slowly and sweetly with a warm smile in every word, like she is indulging a younger friend",
+  "direction": "an ara-ara onee-san adult woman, speaking very slowly, drawing out every word: gentle, motherly and teasing, sweet, with a warm smile in every word, indulging a younger friend",
   "job": [
    "Ara ara~",
    "Of course, dear."
@@ -192,6 +203,9 @@
    "an amused, interested 'Oh?'",
    "a short gasp, still composed",
    "a relaxed, easy exhale on the swing"
+  ],
+  "style": [
+   "slow"
   ]
  },
  {
@@ -231,12 +245,13 @@
    "a small, graceful gasp",
    "a stifled cry, holding composure",
    "a sharp, focused, controlled shout"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "workaholic--woman",
   "voice": "coral",
-  "direction": "a workaholic adult woman: talking fast and briskly, always in a hurry, earnest and focused, already asking for the next task before finishing this one",
+  "direction": "a workaholic adult woman, speaking REALLY, REALLY FAST, like an auctioneer, cramming the words together at double speed, earnest, always demanding the next task",
   "job": [
    "On it!",
    "What's next?"
@@ -270,6 +285,9 @@
    "a quick, startled 'huh?'",
    "a sharp cry, annoyed at the delay",
    "a brisk, efficient effort grunt"
+  ],
+  "style": [
+   "very-fast"
   ]
  },
  {
@@ -309,12 +327,13 @@
    "a loud, startled yelp",
    "a pained grunt, refusing to quit",
    "a big, straining battle shout"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "idealist--woman",
   "voice": "sage",
-  "direction": "a starry-eyed idealist adult woman: bright, hopeful and sincere, smiling through every word, sure everyone is good deep down, even the bandits, lines lifting with hope",
+  "direction": "a starry-eyed idealist adult woman: hopeful and sincere, smiling through every word, sure everyone is good deep down, even the bandits",
   "job": [
    "Happy to!",
    "For the people!"
@@ -336,19 +355,20 @@
    "attack": "Hyah!"
   },
   "cues": [
-   "bright and sincere, beaming",
+   "sunny and sincere, beaming",
    "inspired, a ringing, hopeful call",
    "hopeful and warm, rising on 'help'",
    "gentle and hopeful, a pleading lift",
    "glowing, a happy rise on 'kind'",
    "sincere, warm, delighted thanks",
-   "a bright, curious hum",
+   "a sunny, curious hum",
    "an open, sunny laugh",
    "a disappointed huff, more hurt than angry",
-   "a bright, surprised 'Oh!'",
+   "a sunny, surprised 'Oh!'",
    "a short cry, surprised anyone would hurt her",
    "a hopeful, reluctant effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "loyal-retainer--woman",
@@ -387,12 +407,13 @@
    "a sharp, alarmed gasp",
    "a stifled grunt, refusing to cry out",
    "a strong, disciplined battle shout"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "hot-blooded--woman",
   "voice": "sage",
-  "direction": "a hot-blooded shonen-hero adult woman: SHOUTING with passion, fast and fired up, every line a battle cry, fists clenched, burning to charge in right now",
+  "direction": "a hot-blooded shonen-hero adult woman: SHOUTING with passion, fired up, every line a battle cry, fists clenched, burning to charge in right now",
   "job": [
    "Leave it!",
    "Yeah! Bring it!"
@@ -416,7 +437,7 @@
   "cues": [
    "SHOUTING, fist-pumping, full of fire",
    "a roaring 'Yeah!', hungry for a challenge",
-   "SCREAM 'Let's GO!', a rallying war cry",
+   "YELL 'Let's GO!', a rallying war cry",
    "shouting at the top of her lungs",
    "loud and thrilled, almost shouting thanks",
    "a roaring, joyful shout",
@@ -426,7 +447,8 @@
    "a loud, shocked 'Wha?!'",
    "a furious pained shout",
    "a long, roaring war cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "knight-in-shining-armor--woman",
@@ -460,17 +482,18 @@
    "humbled and dignified, warm",
    "sincere, slow and dignified",
    "a calm, alert hum",
-   "a bright, confident laugh",
+   "a sunny, confident laugh",
    "a stern, disapproving huff",
    "a sharp, alert gasp",
    "a strong grunt, holding her ground",
    "a ringing, heroic battle shout"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "nerd--woman",
   "voice": "sage",
-  "direction": "an otaku nerd adult woman: talking very fast and excitedly, words tumbling over each other, gushing about her favourite thing, pitch jumping up whenever something interesting appears",
+  "direction": "an otaku nerd adult woman, speaking REALLY, REALLY FAST, like an auctioneer, cramming the words together at double speed, gushing about her favourite thing",
   "job": [
    "Ooh, notes!",
    "Wait, really?"
@@ -504,6 +527,9 @@
    "a gasp of fascination",
    "a high, startled squeak of pain",
    "a clumsy, effortful little cry"
+  ],
+  "style": [
+   "very-fast"
   ]
  },
  {
@@ -543,7 +569,8 @@
    "a little startled gasp",
    "a startled 'ow', more surprise than pain",
    "a small, brave effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "shrinking-violet--woman",
@@ -582,12 +609,13 @@
    "a high, frightened squeak",
    "a startled, pained cry",
    "a timid, wobbly effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "hajidere--woman",
   "voice": "sage",
-  "direction": "a blushing hajidere adult woman: friendly and cheerful until feelings come up, then flustered, stammering and talking too fast, laughing nervously from embarrassment",
+  "direction": "a blushing hajidere adult woman: friendly and cheerful until feelings come up, then flustered and stammering, laughing nervously from embarrassment",
   "job": [
    "Sure thing!",
    "O-oh, me?"
@@ -609,9 +637,9 @@
    "attack": "Hya!"
   },
   "cues": [
-   "friendly and bright, easy and cheerful",
+   "friendly and sunny, easy and cheerful",
    "flustered, stuttering the 'O-oh', voice cracking up",
-   "cheerful and upbeat, a bright bounce",
+   "cheerful and upbeat, a sunny bounce",
    "stammering the 'S-stay', then too fast, embarrassed",
    "flustered, stuttering 'W-wait', too loud",
    "embarrassed stammer, trailing off shyly",
@@ -621,12 +649,13 @@
    "a high, flustered yelp",
    "a startled cry of pain",
    "a flustered, squeaky effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "recluse--woman",
   "voice": "coral",
-  "direction": "a hikikomori recluse adult woman: awkward and reluctant, short sighs between words, uncomfortable talking to anyone, in a hurry to end the conversation and go back to her tent",
+  "direction": "a hikikomori recluse adult woman: awkward and reluctant, short sighs between words, uncomfortable talking to anyone, wanting to end the conversation and go back to her tent",
   "job": [
    "...Fine.",
    "Can I go?"
@@ -660,7 +689,8 @@
    "a startled, awkward 'eh?!'",
    "a flat, pained grunt",
    "a reluctant, effortful grunt"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "klutz--woman",
@@ -687,19 +717,20 @@
    "attack": "Ya!"
   },
   "cues": [
-   "bright, then a panicked 'Oops!' like dropping something",
+   "sunny, then a panicked 'Oops!' like dropping something",
    "flustered, a rushed apology, then eager",
    "rushing, a gasp on 'Wait!' like tripping",
    "earnest and nervous, stressing 'careful'",
    "grateful, then a panicked fumble on 'Oops!'",
    "flustered thanks and apologies tumbling over each other",
-   "a bright, startled hum",
+   "a sunny, startled hum",
    "an embarrassed, sheepish giggle",
    "a frustrated, flustered hum",
    "a panicked yelp, like tripping",
    "a sharp 'ow', like stubbing a toe",
    "a clumsy, wobbly effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "doormat--woman",
@@ -730,7 +761,7 @@
    "rushed and eager to please",
    "agreeing fast, almost interrupting",
    "meek, swallowing her own worry",
-   "flustered and grateful, bright",
+   "flustered and grateful, sunny",
    "apologetic, stumbling over the thanks",
    "an eager, attentive 'yes?' hum",
    "a nervous, people-pleasing laugh",
@@ -738,12 +769,13 @@
    "a startled, compliant 'Oh!'",
    "a quick cry, then pretending it's fine",
    "a polite, small effort grunt"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "genki--woman",
   "voice": "sage",
-  "direction": "a genki adult woman: LOUD, fast and excited, almost shouting, every line jumping up in pitch, laughing between words, she can barely stand still",
+  "direction": "a genki adult woman: LOUD and excited, almost shouting, every line jumping up in pitch, laughing between words, she can barely stand still",
   "job": [
    "Yes! Yes!",
    "Me! Me!"
@@ -766,18 +798,19 @@
   },
   "cues": [
    "EXCITED, shout each 'Yes!' louder, bouncing",
-   "almost screaming, waving her hand, breathless",
+   "almost yelling, waving her hand, breathless",
    "SHOUT 'Let's GO!' at full energy, bouncing",
    "a loud, joyful yell, racing off laughing",
    "a squealing 'Yay!', then gushing thanks",
-   "SCREAM 'LOVE', bouncing with joy",
+   "YELL 'LOVE', bouncing with joy",
    "a bouncy, eager hum",
-   "a big, loud, bright laugh",
+   "a big, loud, sunny laugh",
    "a frustrated, puffy-cheeked hum",
    "a loud, excited yelp",
    "a fast, hopping 'ow ow'",
    "a loud, joyful battle yell"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "deredere--woman",
@@ -805,7 +838,7 @@
   },
   "cues": [
    "affectionate and gushing, beaming",
-   "warm and bright, a happy bounce",
+   "warm and sunny, a happy bounce",
    "a delighted squeal on 'Yay', cheerful",
    "warm and cheerful, a happy skip",
    "a melting 'Aww', then gushing",
@@ -813,10 +846,11 @@
    "a happy, curious hum",
    "a sweet, delighted giggle",
    "a disapproving, playful 'no-no' hum",
-   "a bright, surprised 'Oh!'",
+   "a sunny, surprised 'Oh!'",
    "a short gasp of pain, then brave",
-   "a cheerful, bright effort cry"
-  ]
+   "a cheerful, sunny effort cry"
+  ],
+  "style": []
  },
  {
   "id": "airhead--woman",
@@ -855,7 +889,8 @@
    "a slow, dreamy 'Oh?'",
    "a late, surprised 'ow', a beat too slow",
    "a breezy, airy little effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "gyaru--woman",
@@ -884,22 +919,23 @@
   "cues": [
    "a long bored groan, stretching 'fine'",
    "drawled and careless, 'Like' stretched out",
-   "stretch 'gooo' long and bright, sassy",
+   "stretch 'gooo' long and sunny, sassy",
    "dramatic and bored, stretching 'Finally'",
    "a squealing, bubbly 'Ooh, cute!'",
-   "bright and breezy, popping the words",
+   "sunny and breezy, popping the words",
    "a bored, drawn-out hum",
    "a big, breezy laugh",
    "an over-the-top annoyed groan",
    "a stretched, shocked 'Ehh?!'",
    "a dramatic 'ow', offended more than hurt",
    "a sassy, sharp effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "boisterous-bruiser--woman",
   "voice": "marin",
-  "direction": "a boisterous bruiser adult woman: big, LOUD and jolly, laughing through her words like a tavern brawler, booming, ready for a fight and a drink",
+  "direction": "a boisterous bruiser adult woman with a strong Scottish accent: big, LOUD and jolly, laughing through her words like a tavern brawler, ready for a fight and a drink",
   "job": [
    "Ha! Easy!",
    "Sure! Drinks after!"
@@ -921,24 +957,27 @@
    "attack": "Raah!"
   },
   "cues": [
-   "a booming 'Ha!', cocky and loud",
+   "a big, loud 'Ha!', cocky and loud",
    "loud and jolly, laughing on 'Drinks'",
    "a big belly laugh, then roaring with joy",
    "shouting, eager, punching the air",
    "a loud, hearty laugh, then thanks",
-   "a booming laugh, delighted",
+   "a big, loud laugh, delighted",
    "a loud, ready grunt",
-   "a huge, booming belly laugh",
+   "a huge, big, loud belly laugh",
    "a deep, rough growl",
    "a loud, surprised 'Ho?!'",
    "a big grunt, laughing it off",
    "a roaring, brawling war cry"
+  ],
+  "style": [
+   "scottish"
   ]
  },
  {
   "id": "foodie--woman",
   "voice": "coral",
-  "direction": "a foodie adult woman: jolly and chatty, picky about every meal, savoring words like a good bite, proud that she cooks better than anyone",
+  "direction": "a foodie adult woman with a strong Southern drawl: a jolly home cook, chatty and proud, savoring words like a good bite, picky about everyone's cooking",
   "job": [
    "I'm cooking.",
    "Who made lunch?"
@@ -964,7 +1003,7 @@
    "a picky, judging sigh on 'lunch'",
    "cheerful, a tasty lilt on 'snacks'",
    "firm and jolly, stressing 'Food'",
-   "delighted, honestly hopeful, as she takes the gift",
+   "delighted, sniffing it, a hungry hopeful rise on 'tasty?'",
    "warm and savoring, a long happy 'Yum'",
    "a curious, hungry hum",
    "a long, savoring 'mmm' of delight",
@@ -972,6 +1011,9 @@
    "a curious 'oh?', like smelling something",
    "a pained cry, like burning a hand",
    "a sturdy, kitchen-strong effort grunt"
+  ],
+  "style": [
+   "southern"
   ]
  },
  {
@@ -1001,7 +1043,7 @@
   "cues": [
    "a grand, sweeping 'At last!', projecting to a crowd",
    "dramatic, a pause, then a flourish",
-   "rallying, booming like a stage herald",
+   "rallying, big, loud like a stage herald",
    "a big, ringing stage announcement",
    "an over-the-top swoon, hand on heart",
    "bowing to applause, theatrical and grand",
@@ -1011,12 +1053,13 @@
    "an exaggerated, delighted 'Oho?!'",
    "a dramatic, stagey cry of pain",
    "a flashy, showy battle shout"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "tomboy--woman",
   "voice": "sage",
-  "direction": "a tomboy adult woman: blunt, quick and sporty, one of the guys, cocky and competitive, turning everything into a race, gruff and embarrassed when fussed over",
+  "direction": "a tomboy adult woman with a strong Australian accent: blunt and sporty, one of the guys, cocky and competitive, gruff and embarrassed when fussed over",
   "job": [
    "Easy.",
    "Bet you!"
@@ -1050,6 +1093,9 @@
    "a sharp, surprised 'huh?!'",
    "a tough grunt of pain",
    "a sharp, sporty battle shout"
+  ],
+  "style": [
+   "australian"
   ]
  },
  {
@@ -1089,12 +1135,13 @@
    "a flustered, high 'Eh?!'",
    "a pained grunt, too proud to cry out",
    "a sharp, fierce effort shout"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "ojou-sama--woman",
   "voice": "coral",
-  "direction": "an ojou-sama adult woman: a haughty rich noble lady, grand and commanding, speaking with elegant drawn-out words, laughing a loud 'Ohoho!', ordering people like servants",
+  "direction": "an ojou-sama adult woman with a posh British accent: a haughty rich noble lady, grand and commanding, laughing a loud 'Ohoho!', ordering people like servants",
   "job": [
    "Ohoho! Very well.",
    "I shall allow."
@@ -1118,7 +1165,7 @@
   "cues": [
    "a loud haughty 'Ohoho!', then grand and condescending",
    "regal and slow, condescending",
-   "commanding, grand, ringing, as she heads out",
+   "commanding, one hand raised, ringing like a royal order",
    "a long, loud, haughty noble laugh",
    "pleased and haughty, a laugh in it",
    "regal and gracious, drawn out",
@@ -1128,12 +1175,15 @@
    "an indignant, startled gasp",
    "a shocked, offended shriek of pain",
    "a sharp, elegant fencing shout"
+  ],
+  "style": [
+   "posh-uk"
   ]
  },
  {
   "id": "himedere--woman",
   "voice": "sage",
-  "direction": "a himedere adult woman: a spoiled princess, whiny and pouting, dragging out her words, sighing impatiently, demanding to be waited on like royalty",
+  "direction": "a himedere adult woman with a posh British accent: a spoiled princess, whiny and pouting, sighing impatiently, demanding to be waited on like royalty",
   "job": [
    "Me? Ugh.",
    "Carry it."
@@ -1157,7 +1207,7 @@
   "cues": [
    "outraged disbelief, then a long whine",
    "a spoiled, bossy demand",
-   "pouting, expecting service, as she heads out",
+   "a whiny, spoiled demand, stretching 'me' into a pout",
    "a whiny, drawn-out complaint",
    "spoiled satisfaction, like it's owed",
    "a sulky huff, then a tiny grudging thanks",
@@ -1167,12 +1217,15 @@
    "a shocked, whiny 'Eh?!'",
    "a dramatic, high shriek",
    "a petulant, reluctant effort cry"
+  ],
+  "style": [
+   "posh-uk"
   ]
  },
  {
   "id": "kamidere--woman",
   "voice": "marin",
-  "direction": "a kamidere adult woman: acting like a goddess among mortals, slow, calm and absolutely certain, handing down every word like a royal decree",
+  "direction": "a kamidere adult woman acting like a goddess among mortals, speaking very slowly, drawing out every word: calm and absolutely certain, every word a royal decree",
   "job": [
    "Very well.",
    "Be grateful."
@@ -1206,6 +1259,9 @@
    "a slow, mildly intrigued 'Oh?'",
    "a sharp grunt, offended at being touched",
    "a slow, commanding effort shout"
+  ],
+  "style": [
+   "slow"
   ]
  },
  {
@@ -1238,14 +1294,15 @@
    "preening, delighted, a dramatic flourish",
    "dreamy and pleased with herself",
    "coy, fishing for a compliment",
-   "answering herself, thrilled, as she takes the gift",
+   "answering her own question, thrilled, a delighted twirl in it",
    "a coy, inviting hum",
-   "a bright, self-adoring laugh",
+   "a sunny, self-adoring laugh",
    "a sulky, offended huff",
    "a shocked, vain 'Eh?!'",
    "a horrified shriek, worried for her face",
    "a flashy, posing effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "proud-warrior--woman",
@@ -1276,7 +1333,7 @@
    "hungry, a rising challenge",
    "a proud, ringing battle cry",
    "a fierce, proud command",
-   "dignified and solemn, as she takes the gift",
+   "dignified and solemn, a slow, proud bow of thanks",
    "proud, slow, chin raised",
    "a proud, low acknowledgment",
    "a short, fierce laugh",
@@ -1284,12 +1341,13 @@
    "an intrigued, challenged 'Oh?'",
    "a hard grunt, refusing to fall",
    "a long, fierce, roaring battle cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "know-it-all--woman",
   "voice": "coral",
-  "direction": "a know-it-all adult woman: lecturing and correcting everyone, speaking crisply with a superior sigh, starting sentences with 'actually', very pleased to be right",
+  "direction": "a know-it-all adult woman with a British accent: lecturing and correcting everyone, a superior sigh, starting sentences with 'actually', very pleased to be right",
   "job": [
    "Actually, fine.",
    "Obviously."
@@ -1314,7 +1372,7 @@
    "stress 'Actually', lecturing, then a sigh",
    "a superior sigh, drawn out",
    "correcting, pleased, a little sigh",
-   "exasperated and pointed, as she heads out",
+   "exasperated, a sigh, then stressing every word slowly",
    "eager to lecture, a delighted lift",
    "smug, eager to explain",
    "a superior, questioning hum",
@@ -1323,12 +1381,15 @@
    "a startled 'hm?!' at being wrong",
    "a sharp cry, then indignant",
    "a precise, textbook effort grunt"
+  ],
+  "style": [
+   "uk"
   ]
  },
  {
   "id": "kuudere--woman",
   "voice": "sage",
-  "direction": "a kuudere adult woman: cool, blunt and emotionless, speaking flatly and briefly, no warmth at all on the surface, every word plain and unhurried",
+  "direction": "a kuudere adult woman with a strong Russian accent: cool, blunt and emotionless, speaking flatly and briefly, no warmth on the surface at all",
   "job": [
    "Fine.",
    "Understood."
@@ -1353,7 +1414,7 @@
    "completely flat, no emotion at all",
    "cool and brief, matter-of-fact",
    "a flat, bored delivery",
-   "dead level, minimal, as she heads out",
+   "one flat word, no feeling, already walking",
    "a pause, then a tiny flicker of warmth",
    "flat, but slightly warmer at the end",
    "a flat, cool hum",
@@ -1362,12 +1423,15 @@
    "a delayed, flat 'Oh'",
    "a short, flat grunt",
    "a cool, controlled exhale"
+  ],
+  "style": [
+   "russian"
   ]
  },
  {
   "id": "ice-queen--woman",
   "voice": "marin",
-  "direction": "an ice queen adult woman: cold, proud and distant, speaking slowly in short clipped words, each one cold and final, keeping everyone at arm's length",
+  "direction": "an ice queen adult woman with a strong Russian accent: cold, proud and distant, short clipped words, each one cold and final, keeping everyone at arm's length",
   "job": [
    "Understood.",
    "...Fine."
@@ -1392,7 +1456,7 @@
    "cold and flat, final",
    "a cold pause before 'Fine', clipped",
    "icy, a cold warning",
-   "cold and dismissive, as she heads out",
+   "cold and dismissive, a pause before 'then'",
    "cold, one unimpressed breath",
    "a chilly pause, then a stiff thanks",
    "one cold, unimpressed breath",
@@ -1401,6 +1465,9 @@
    "a cool, mildly surprised 'Oh?'",
    "a sharp, cold grunt",
    "a cold, precise effort exhale"
+  ],
+  "style": [
+   "russian"
   ]
  },
  {
@@ -1431,7 +1498,7 @@
    "guarded and flat, firm",
    "short and cold, stressing 'My'",
    "clipped and distant, turning away",
-   "indifferent, dry, as she heads out",
+   "indifferent and dry, not looking back",
    "suspicious, a long pause",
    "dismissive, then a reluctant mutter",
    "a low, wary hum",
@@ -1440,12 +1507,13 @@
    "a sharp, wary 'hm?!'",
    "a low, stifled grunt",
    "a hard, silent-killer effort grunt"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "mysterious--woman",
   "voice": "marin",
-  "direction": "a mysterious adult woman: the woman of secrets, calm and amused, speaking slowly, letting each word hang, a knowing smile, as if she already knows how the story ends",
+  "direction": "a mysterious adult woman of secrets, speaking very slowly, drawing out every word: calm and amused, a knowing smile, as if she already knows how the story ends",
   "job": [
    "Hm. Why me?",
    "As foretold."
@@ -1469,7 +1537,7 @@
   "cues": [
    "amused and slow, letting it hang",
    "knowing, a faint smile, slow",
-   "intriguing, drawn out, as she heads out",
+   "intriguing and slow, letting the question hang",
    "teasing, a long pause before 'sure'",
    "intrigued, slowly savoring 'curious'",
    "thoughtful, a knowing lilt, trailing off",
@@ -1479,12 +1547,15 @@
    "an amused, unsurprised 'Oh?'",
    "a short, controlled gasp",
    "a smooth, effortless exhale"
+  ],
+  "style": [
+   "slow"
   ]
  },
  {
   "id": "paranoid--woman",
   "voice": "marin",
-  "direction": "a paranoid adult woman: suspicious and jumpy, talking fast and low, pausing to listen for danger, sure that every kindness is a trap",
+  "direction": "a paranoid adult woman: suspicious and jumpy, tense and low, pausing to listen for danger, sure that every kindness is a trap",
   "job": [
    "Who sent you?",
    "What's the catch?"
@@ -1518,7 +1589,8 @@
    "a jumpy, alarmed 'Wha?!'",
    "a cry, like she knew it would happen",
    "a frantic, defensive effort shout"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "jerk--woman",
@@ -1557,12 +1629,13 @@
    "an offended, rude 'huh?!', ready to argue",
    "an angry, pained curse-like grunt",
    "a nasty, vicious effort shout"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "grump--woman",
   "voice": "marin",
-  "direction": "a grumpy old-soul adult woman: gruff and short-tempered, grumbling 'bah' before every line, complaining about everything but always getting it done",
+  "direction": "a grumpy adult woman with a strong Scottish accent: gruff and short-tempered, grumbling 'bah' before every line, complaining but always getting it done",
   "job": [
    "Bah. Fine.",
    "Always me."
@@ -1585,8 +1658,8 @@
   },
   "cues": [
    "a gruff 'Bah', then grudging",
-   "a long-suffering grumble, as she takes the job",
-   "grumbling, complaining, as she heads out",
+   "a long-suffering grumble, stressing 'Always'",
+   "grumbling, a shiver and a complaint",
    "a gruff, impatient bark",
    "a grudging huff, then gruff thanks",
    "a gruff, reluctant approval",
@@ -1596,6 +1669,9 @@
    "a gruff, startled grunt",
    "a loud, annoyed 'Argh!'",
    "a gravelly, heavy effort grunt"
+  ],
+  "style": [
+   "scottish"
   ]
  },
  {
@@ -1635,7 +1711,8 @@
    "a teasing, interested 'Ohh?'",
    "a sharp gasp, then pretending it's fine",
    "a cocky, playful effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "hinedere--woman",
@@ -1665,21 +1742,22 @@
    "a dry scoff, looking down",
    "a lofty, weary concession",
    "cold disdain, looking down",
-   "sarcastic, doubting, as she heads out",
+   "sarcastic, doubting 'if you can' with a scoff",
    "a backhanded compliment, smirking",
-   "grudging and superior, as she takes the gift",
+   "grudging and superior, a lofty, slow 'allow'",
    "a dismissive, superior 'hm'",
    "a dry, condescending chuckle",
    "a contemptuous tongue click",
    "a cool, faintly interested 'Oh?'",
    "an irritated, sharp grunt",
    "a cool, disdainful exhale"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "blunt--woman",
   "voice": "coral",
-  "direction": "a blunt adult woman: says exactly what she thinks, speaking plainly and flatly, no tact and no malice, honest to the point of rudeness",
+  "direction": "a blunt adult woman with a strong Australian accent: says exactly what she thinks, plain and flat, no tact and no malice, honest to the point of rudeness",
   "job": [
    "Fine.",
    "Boring job."
@@ -1702,7 +1780,7 @@
   },
   "cues": [
    "flat and frank, no malice",
-   "plain and flat, as she takes the job",
+   "plain and flat, an honest shrug on 'Boring'",
    "a blunt verdict, flat",
    "plain, a careless shrug",
    "flat and honest, no malice",
@@ -1713,12 +1791,15 @@
    "a flat 'huh', barely surprised",
    "a plain cry of pain",
    "a direct, no-nonsense effort shout"
+  ],
+  "style": [
+   "australian"
   ]
  },
  {
   "id": "snob--woman",
   "voice": "coral",
-  "direction": "a snobbish aristocrat adult woman: sniffy and dismissive, clipped and cold, sniffing before each line, treating everyone like the hired help",
+  "direction": "a snobbish aristocrat adult woman with a posh British accent: sniffy and dismissive, clipped and cold, treating everyone like the hired help",
   "job": [
    "Must I?",
    "How common."
@@ -1743,8 +1824,8 @@
    "a sniff, a reluctant sigh",
    "a disdainful sniff, drawn out",
    "disgust on 'these people'",
-   "a put-upon groan, as she heads out",
-   "condescending, stretching 'quaint', as she takes the gift",
+   "a put-upon groan, then a sniffy 'fine'",
+   "condescending, stretching 'quaint' long and thin",
    "a sniff, appraising, grudging",
    "a sniffy, disdainful hum",
    "a thin, refined laugh",
@@ -1752,12 +1833,15 @@
    "a scandalized, high 'Oh!' at bad manners",
    "a disgusted cry, offended to be hit",
    "a prim, clean effort shout"
+  ],
+  "style": [
+   "posh-uk"
   ]
  },
  {
   "id": "bully--woman",
   "voice": "marin",
-  "direction": "a bully adult woman: loud, coarse and pushy, barking every line, mocking laughter, sneering at anyone who looks soft, always looking for someone to shove",
+  "direction": "a bully adult woman with a strong Cockney accent: loud, coarse and pushy, barking every line, mocking laughter, sneering at anyone who looks soft",
   "job": [
    "Outta my way.",
    "Give it here."
@@ -1791,6 +1875,9 @@
    "an offended, aggressive 'huh?!'",
    "a rough, angry yell",
    "a big, brutal shove of a yell"
+  ],
+  "style": [
+   "cockney"
   ]
  },
  {
@@ -1822,7 +1909,7 @@
    "pessimistic, dragging out 'fail'",
    "a long-suffering, sour groan",
    "a sigh before 'Fine', dragging it out",
-   "sour and complaining, as she takes the gift",
+   "sour and complaining, a disappointed sigh first",
    "unimpressed, dragging 'Fine' out flat",
    "a sour, dissatisfied hum",
    "a sour, short laugh",
@@ -1830,12 +1917,13 @@
    "a flat, unimpressed 'huh'",
    "an annoyed 'ow', like it figures",
    "a reluctant, low effort grunt"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "queen-bee--woman",
   "voice": "coral",
-  "direction": "a mean-girl queen bee adult woman: poised, smiling and sugary sweet, but every word has a cutting edge, sizing you up as she speaks",
+  "direction": "a mean-girl queen bee adult woman with a posh British accent: poised, smiling and sugary sweet, but every word has a cutting edge",
   "job": [
    "Of course.",
    "Watch me."
@@ -1860,7 +1948,7 @@
    "sweet and poised, condescending",
    "smiling, cutting and confident",
    "sweet-cruel, a judging lilt",
-   "commanding and poised, as she heads out",
+   "commanding and poised, like leading a parade",
    "sugary and fake, dismissive",
    "a sweet smile, then cutting",
    "a poised, appraising hum",
@@ -1869,12 +1957,15 @@
    "a coolly amused 'Oh?'",
    "a gasp, outraged at the mess",
    "a sharp, elegant effort shout"
+  ],
+  "style": [
+   "posh-uk"
   ]
  },
  {
   "id": "sadist--woman",
   "voice": "marin",
-  "direction": "a sadistic do-S adult woman: pleasant and calm, speaking slowly, a delighted chuckle, enjoying other people's discomfort far too much",
+  "direction": "a sadistic do-S adult woman, speaking very slowly, drawing out every word: pleasant and calm, a delighted chuckle, enjoying other people's discomfort far too much",
   "job": [
    "How fun.",
    "I'll be thorough."
@@ -1899,7 +1990,7 @@
    "pleasant and calm, a smile on 'fun'",
    "slow and savoring 'thorough'",
    "a delighted, cruel lilt",
-   "slow, eager anticipation, as she heads out",
+   "slow, eager anticipation, savoring 'watch'",
    "a chilling, pleased tone",
    "a pleasant promise, slow and dark",
    "a pleasant, interested hum",
@@ -1908,6 +1999,9 @@
    "a delighted, curious 'Oh?'",
    "a pleased, almost enjoying gasp",
    "a relishing, cruel effort grunt"
+  ],
+  "style": [
+   "slow"
   ]
  },
  {
@@ -1936,10 +2030,10 @@
   },
   "cues": [
    "sweet, then a flat, intense 'you'",
-   "bright, then a cold drop at the end",
+   "sunny, then a cold drop at the end",
    "adoring and clingy, sing-song",
    "dead cold and flat, then a sweet smile",
-   "breathless, obsessive delight, as she takes the gift",
+   "breathless, obsessive delight, a cold edge on 'mine'",
    "sweet, then a possessive edge",
    "a sweet, clingy hum",
    "a lovestruck, dreamy, sugary giggle",
@@ -1947,12 +2041,13 @@
    "a sweet, unsettled 'Eh?'",
    "a sharp gasp, then a sweet laugh",
    "a sweet, eager effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "psycho--woman",
   "voice": "sage",
-  "direction": "an unhinged psycho adult woman: giggly and far too cheerful, talking fast and breathlessly, laughing at the wrong moments, thrilled by violence",
+  "direction": "an unhinged psycho adult woman: giggly and far too cheerful, laughing at the wrong moments, gleeful and thrilled by violence",
   "job": [
    "Ooh! Break stuff?",
    "Smashing time!"
@@ -1975,9 +2070,9 @@
   },
   "cues": [
    "a gleeful squeal, far too eager",
-   "giggling, unhinged, sing-song, as she takes the job",
+   "giggling, unhinged, sing-song, bouncing on 'Smashing'",
    "a delighted shriek, gleeful",
-   "giddy, almost laughing, as she heads out",
+   "giddy, almost laughing, far too excited",
    "eager and hopeful, a dark lift",
    "unhinged giggling, then thanks",
    "a giddy, sing-song hum",
@@ -1986,12 +2081,13 @@
    "a thrilled, gleeful 'Ooh?!'",
    "a cry that turns into a giggle",
    "a wild, gleeful battle cackle"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "blood-knight--woman",
   "voice": "marin",
-  "direction": "a battle-junkie blood knight adult woman: cheerful and eager, grinning, laughing at danger, lighting up at any hint of a fight, bored by everything else",
+  "direction": "a battle-junkie blood knight adult woman with a strong Scottish accent: cheerful and eager, laughing at danger, lighting up at any hint of a fight",
   "job": [
    "Boring. Fine.",
    "Any fighting?"
@@ -2014,7 +2110,7 @@
   },
   "cues": [
    "a bored sigh, then grudging",
-   "perking up, eager, as she takes the job",
+   "perking up, eager and hopeful on 'fighting'",
    "thrilled, SHOUT 'FIGHT' with joy",
    "a delighted, hungry laugh",
    "excited, already itching to swing it",
@@ -2025,6 +2121,9 @@
    "a thrilled, eager 'Oh?!' at a challenge",
    "a grunt that turns into a grin",
    "a joyful, roaring war cry"
+  ],
+  "style": [
+   "scottish"
   ]
  },
  {
@@ -2052,24 +2151,25 @@
    "attack": "Hah!"
   },
   "cues": [
-   "eager, almost begging, as she takes the job",
-   "thrilled, a breathy, delighted 'Yes, please!'",
+   "eager, almost begging, stressing 'hard'",
+   "thrilled, a gasping, delighted 'Yes, please!'",
    "a delighted gasp, eager sing-song",
-   "bouncing and loud, as she heads out",
+   "bouncing and loud, hand waving, eager",
    "thrilled, a delighted gasp",
    "hopeful, rising on 'sting'",
-   "an eager, bright hum",
-   "a thrilled, breathy giggle",
+   "an eager, sunny hum",
+   "a thrilled, gasping giggle",
    "a pouty huff at missing out",
-   "a delighted, breathy gasp",
+   "a delighted, gasping gasp",
    "a pained cry that sounds far too pleased",
    "a breathless, eager effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "affably-evil--woman",
   "voice": "marin",
-  "direction": "an affably evil villainess adult woman: warm, gracious and perfectly polite, speaking calmly and kindly, with a chilling coldness under the courtesy",
+  "direction": "an affably evil villainess adult woman with a posh British accent: warm, gracious and perfectly polite, with a chilling coldness under the courtesy",
   "job": [
    "My pleasure.",
    "Certainly."
@@ -2095,7 +2195,7 @@
    "polite, a faint cold edge",
    "pleasant, a sinister calm",
    "courteous, overly polite, a little bow",
-   "warm, sincerely pleased, as she takes the gift",
+   "warm and sincerely pleased, a gracious little bow",
    "warm, an ominous undertone on 'forget'",
    "a polite, attentive, pleasant hum",
    "a warm, genteel, refined laugh",
@@ -2103,12 +2203,15 @@
    "a pleasant, mildly surprised 'Oh?'",
    "a composed, polite gasp of pain",
    "a calm, graceful, deadly effort exhale"
+  ],
+  "style": [
+   "posh-uk"
   ]
  },
  {
   "id": "vengeful--woman",
   "voice": "marin",
-  "direction": "a vengeful adult woman: cold and hard, speaking slowly and deliberately, a grudge simmering under every word, remembering every slight",
+  "direction": "a vengeful adult woman with a strong Russian accent: cold and hard, deliberate, a grudge simmering under every word, remembering every slight",
   "job": [
    "I'll remember.",
    "Noted."
@@ -2133,7 +2236,7 @@
    "cold, a hard, slow edge",
    "flat and hard, like a threat",
    "grim satisfaction, low and slow",
-   "cold and steady, as she heads out",
+   "cold and steady, a hard stress on 'score'",
    "solemn, a grateful vow",
    "grim, hard emphasis on 'Every'",
    "a cold, hard, low hum",
@@ -2142,6 +2245,9 @@
    "a sharp, hard, wary 'hm?!'",
    "a hard grunt, filing the wound away",
    "a fierce, vengeful, all-in effort shout"
+  ],
+  "style": [
+   "russian"
   ]
  },
  {
@@ -2171,9 +2277,9 @@
   "cues": [
    "bossy, a sigh, then firm",
    "fussy, already listing things",
-   "barking orders, clipped, as she heads out",
+   "barking orders, clipped, one word at a time",
    "a sharp, bossy command",
-   "pleased, then fretting, as she takes the gift",
+   "pleased, then fretting, already looking for the spot",
    "grateful, then a fussy, thinking hum",
    "a fussy, impatient 'what now?' hum",
    "a small, satisfied laugh, all in order",
@@ -2181,7 +2287,8 @@
    "a startled 'huh?!' at the disorder",
    "a sharp cry, annoyed at the mess",
    "a precise, controlled effort grunt"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "trickster--woman",
@@ -2212,7 +2319,7 @@
    "sly and sing-song, far too innocent",
    "teasing, a sly warning",
    "a mischievous, giggly shout",
-   "suspicious and playful, as she takes the gift",
+   "suspicious and playful, sniffing it for a prank",
    "a quick thanks, mischievous giggle",
    "a sly, playful, sing-song hum",
    "a mischievous, bubbling giggle",
@@ -2220,7 +2327,8 @@
    "a playful, startled 'Oh?!'",
    "a squeaky, comic yelp",
    "a quick, playful, sneaky effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "schemer--woman",
@@ -2248,10 +2356,10 @@
   },
   "cues": [
    "genial, a thoughtful pause",
-   "friendly, then probing, as she takes the job",
+   "friendly, then probing, a casual question with an edge",
    "calm and knowing, a slow smile",
    "genial, a sly warning",
-   "pleasant and calculating, as she takes the gift",
+   "pleasant and calculating, a slow, thoughtful 'useful'",
    "smooth, a hint of leverage",
    "a thoughtful, calculating hum",
    "a genial, knowing, low laugh",
@@ -2259,7 +2367,8 @@
    "an interested, mildly surprised 'Oh?'",
    "a sharp grunt, recalculating",
    "a calm, measured effort grunt"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "manipulator--woman",
@@ -2289,7 +2398,7 @@
    "flattering and warm, all honey",
    "sweet, then a casual, sly ask",
    "admiring, a little too sweet",
-   "agreeable and flattering, as she heads out",
+   "agreeable and flattering, all honey and smiles",
    "sweet, a hint of fake",
    "warm, a calculating edge on 'repay'",
    "an agreeable, attentive, sweet hum",
@@ -2298,7 +2407,8 @@
    "a measured, careful 'Oh?'",
    "a composed, controlled gasp",
    "a smooth, calm effort exhale"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "smug--woman",
@@ -2328,7 +2438,7 @@
    "smug, slow and drawn out",
    "self-satisfied, a smug chuckle",
    "pleased with herself, chin up",
-   "condescending and sure, as she heads out",
+   "condescending and sure, a lazy wave in it",
    "satisfied, not surprised in the least",
    "smug and approving, like judging you",
    "a pleased, smug, lofty hum",
@@ -2337,12 +2447,13 @@
    "a thrown 'huh?', the plan failing",
    "an indignant cry of pain",
    "a cocky, easy effort grunt"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "rogue--woman",
   "voice": "coral",
-  "direction": "a charming rogue thief adult woman: easygoing and playful, a grin in every word, flirty and cheeky, eyeing anything worth stealing",
+  "direction": "a charming rogue thief adult woman with a strong Cockney accent: cheeky and playful, a grin in every word, eyeing anything worth nicking",
   "job": [
    "What's it pay?",
    "Easy work."
@@ -2366,9 +2477,9 @@
   "cues": [
    "easy charm, a grin",
    "confident and breezy, a wink",
-   "playful and hopeful, as she heads out",
-   "sly and casual, as she heads out",
-   "appraising, greedy delight, as she takes the gift",
+   "playful and hopeful, eyes lighting up on 'shiny'",
+   "sly and casual, a wink on 'quick'",
+   "appraising, a low admiring whistle in the voice",
    "a laughing, cheeky thanks",
    "a charming, curious hum",
    "a roguish, low chuckle",
@@ -2376,6 +2487,9 @@
    "a sly, interested 'Oh?'",
    "a sharp, surprised cry of pain",
    "a quick, nimble effort grunt"
+  ],
+  "style": [
+   "cockney"
   ]
  },
  {
@@ -2403,19 +2517,20 @@
    "attack": "Ya!"
   },
   "cues": [
-   "gushing, over-the-top praise, as she takes the job",
+   "gushing, over-the-top praise, clapping her hands",
    "fawning and syrupy, stretched",
-   "eager and gushing, as she heads out",
+   "eager and gushing, almost swooning on 'Great'",
    "agreeable and eager, a little bow",
    "an exaggerated, fawning gasp",
-   "gushing and swooning, as she takes the gift",
+   "gushing and swooning, hand on her heart",
    "an eager, attentive, fawning hum",
    "an agreeable, fawning laugh",
    "a whiny, displeased drone, careful not to offend",
    "an eager, impressed 'Oh!'",
    "a dramatic, fawning cry of pain",
    "an eager, showy effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "two-faced--woman",
@@ -2442,24 +2557,25 @@
    "attack": "Hya!"
   },
   "cues": [
-   "sugary and bright, sweet as candy",
+   "sugary and sunny, sweet as candy",
    "sweet, then a sly gossiping lilt",
    "chirpy, fishing for gossip",
    "sweet, then a catty drop on 'SHE'",
    "sweet, a little too much",
-   "sweet, then nosy, as she takes the gift",
+   "sweet, then nosy, dropping her voice on 'Theirs'",
    "a sweet, nosy hum",
    "a sugary, sweet giggle",
    "a catty, quick tongue click",
    "a gossipy, scandalized 'Ehh?'",
    "a sharp, dramatic gasp",
    "a catty, quick effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "smooth-talker--woman",
   "voice": "coral",
-  "direction": "a smooth-talking saleswoman adult woman: warm and friendly, easy and persuasive, calling everyone 'friend', always closing a deal",
+  "direction": "a smooth-talking saleswoman adult woman with a strong Southern drawl: warm, friendly and persuasive, calling everyone 'friend', always closing a deal",
   "job": [
    "Deal, friend.",
    "For you? Anything."
@@ -2482,9 +2598,9 @@
   },
   "cues": [
    "smooth and easy, like closing a deal",
-   "persuasive and warm, as she takes the job",
-   "confident and charming, as she heads out",
-   "reassuring and persuasive, as she heads out",
+   "persuasive and warm, a charming smile on 'Anything'",
+   "confident and charming, patting your shoulder",
+   "reassuring and persuasive, warm and easy",
    "warm, a charming laugh in it",
    "friendly and easy, a wink",
    "a smooth, friendly hum",
@@ -2493,12 +2609,15 @@
    "a friendly, surprised 'Oh!'",
    "a winded 'oof', then a laugh",
    "an easy, smooth effort grunt"
+  ],
+  "style": [
+   "southern"
   ]
  },
  {
   "id": "heartless-sellsword--woman",
   "voice": "marin",
-  "direction": "a heartless sellsword adult woman: cold, dry and bored, speaking flatly like a business deal, caring about nothing but the coin",
+  "direction": "a heartless sellsword adult woman with a strong Russian accent: cold, dry and bored, speaking flatly like a business deal, caring only about the coin",
   "job": [
    "Pay first.",
    "Half now."
@@ -2521,23 +2640,26 @@
   },
   "cues": [
    "cold and flat, demanding the coin",
-   "dry and businesslike, as she takes the job",
-   "flat and transactional, as she heads out",
+   "dry and businesslike, holding out a hand",
+   "flat and transactional, one short nod",
    "cold, firm stress on 'Coin'",
    "appraising and flat, weighing it",
-   "dry and indifferent, as she takes the gift",
+   "dry and indifferent, already counting the price",
    "a cold, flat hum",
    "a dry, mirthless laugh",
    "an irritated, cold tongue click",
    "a flat, mild 'hm?'",
    "a hard, short grunt of pain",
    "a cold, efficient effort grunt"
+  ],
+  "style": [
+   "russian"
   ]
  },
  {
   "id": "mercenary-professional--woman",
   "voice": "marin",
-  "direction": "a professional mercenary adult woman: calm, level and matter-of-fact, all business, no feeling either way, the job is the job",
+  "direction": "a professional mercenary adult woman with a strong Russian accent: calm, level and matter-of-fact, all business, the job is the job",
   "job": [
    "Understood.",
    "Same rate?"
@@ -2560,17 +2682,20 @@
   },
   "cues": [
    "calm and businesslike, a nod",
-   "matter-of-fact, checking terms, as she takes the job",
-   "level and professional, as she heads out",
-   "steady and plain, as she heads out",
-   "brief and professional, as she takes the gift",
-   "plain, genuine thanks, as she takes the gift",
+   "matter-of-fact, checking the terms, a level question",
+   "level and professional, a calm order",
+   "steady and plain, a satisfied nod",
+   "brief and professional, a nod of thanks",
+   "plain, genuine thanks, a small approving nod",
    "a calm, level hum",
    "a short, dry laugh",
    "a flat, displeased huff",
    "a mild, level 'huh'",
    "a controlled grunt of pain",
    "a professional, efficient effort shout"
+  ],
+  "style": [
+   "russian"
   ]
  },
  {
@@ -2600,17 +2725,18 @@
   "cues": [
    "sharp and suspicious, pinched",
    "stingy, a warning finger",
-   "pinched and worried, as she heads out",
-   "tight and nervous, as she heads out",
+   "pinched and worried, clutching the purse",
+   "tight and nervous, a fretful warning finger",
    "pleased it's free, tight and quick",
-   "appraising, greedy, as she takes the gift",
+   "appraising, a hopeful, money-hungry lift on 'much'",
    "a pinched, wary hum",
    "a greedy, small chuckle",
    "a stingy, annoyed tongue click",
    "a shocked 'Eh?!' at the cost",
    "a pained cry, worried about costs",
    "a tight, stingy effort grunt"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "kanedere--woman",
@@ -2642,19 +2768,20 @@
    "a thrilled shout on 'YES'",
    "eager and hopeful, sweet",
    "squealing with greedy delight",
-   "sugary sweet, gushing, as she takes the gift",
+   "sugary sweet and gushing, a kiss in the voice",
    "a sweet, greedy hum",
    "a sugary, greedy giggle",
    "a cool, unimpressed huff, no money here",
    "a thrilled, greedy 'Ooh?!'",
    "a dramatic gasp of pain",
    "an eager, quick effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "freeloader--woman",
   "voice": "coral",
-  "direction": "a cheerful freeloader adult woman: lazy and chummy, shameless and sweet, always asking for something for nothing, laughing it off",
+  "direction": "a cheerful freeloader adult woman with a strong Cockney accent: lazy and chummy, shameless and sweet, always after something for nothing",
   "job": [
    "Sure. Lunch?",
    "Pay me early?"
@@ -2678,9 +2805,9 @@
   "cues": [
    "easygoing, a shameless ask",
    "hopeful and lazy, a cheeky grin",
-   "laughing, cheeky, as she heads out",
-   "casual and shameless, as she heads out",
-   "delighted, cheeky, as she takes the gift",
+   "laughing and cheeky, waving it off",
+   "casual and shameless, already holding out a hand",
+   "delighted and cheeky, snatching it up",
    "greedy, a cheeky ask",
    "a lazy, easy hum",
    "a cheeky, lazy giggle",
@@ -2688,12 +2815,15 @@
    "a cheerful, perked-up 'Oh!'",
    "a lazy, unbothered 'ow'",
    "a lazy, reluctant effort grunt"
+  ],
+  "style": [
+   "cockney"
   ]
  },
  {
   "id": "opportunist--woman",
   "voice": "coral",
-  "direction": "an opportunist adult woman: friendly but calculating, chummy, calling you 'Chief', always checking who's winning before picking a side",
+  "direction": "an opportunist adult woman with a strong Cockney accent: friendly but calculating, calling you 'Chief', always checking who's winning first",
   "job": [
    "Sure, Chief.",
    "What's it pay?"
@@ -2716,23 +2846,26 @@
   },
   "cues": [
    "friendly and chummy, a sly grin",
-   "calculating, quick, as she takes the job",
+   "calculating and quick, a sly, sideways question",
    "a sly, calculating lift",
-   "chummy and easy, as she heads out",
+   "chummy and easy, a friendly slap on the back",
    "friendly and a little flattering",
-   "approving and calculating, as she takes the gift",
+   "approving and calculating, a sly little nod",
    "a calculating, sly hum",
    "a sly, low chuckle",
    "an annoyed tongue click",
    "an interested, sly 'Oh?'",
    "a sharp cry of pain",
    "a quick, opportunistic effort grunt"
+  ],
+  "style": [
+   "cockney"
   ]
  },
  {
   "id": "slacker--woman",
   "voice": "marin",
-  "direction": "a lazy slacker adult woman: drawling slowly, yawning, bored, dragging every word out like it costs effort, dodging every job",
+  "direction": "a lazy slacker adult woman with a strong Southern drawl, speaking very slowly, drawing out every word: yawning and bored, dodging every job she can",
   "job": [
    "Ugh. Must I?",
    "Later."
@@ -2766,12 +2899,16 @@
    "a slow, lazy 'hm?'",
    "a flat, lazy 'ow'",
    "a reluctant, lazy grunt"
+  ],
+  "style": [
+   "southern",
+   "slow"
   ]
  },
  {
   "id": "laid-back--woman",
   "voice": "coral",
-  "direction": "a laid-back adult woman: relaxed and easygoing, speaking slowly with a lazy smile, nothing worth hurrying or worrying over",
+  "direction": "a laid-back adult woman with a strong Southern drawl, speaking very slowly, drawing out every word: relaxed and easygoing, a lazy smile, nothing worth worrying over",
   "job": [
    "No rush.",
    "Sure, sure."
@@ -2795,7 +2932,7 @@
   "cues": [
    "relaxed, a slow, easy drawl",
    "easygoing, a relaxed shrug",
-   "calm and laid-back, as she heads out",
+   "calm and laid-back, slowing everyone down",
    "a relaxed, happy drawl",
    "easy and warm, smiling",
    "laid-back and warm, drawled",
@@ -2805,12 +2942,16 @@
    "a relaxed, mildly curious 'Oh?'",
    "an easy 'ow', not bothered",
    "a relaxed, easy effort grunt"
+  ],
+  "style": [
+   "southern",
+   "slow"
   ]
  },
  {
   "id": "nemuidere--woman",
   "voice": "marin",
-  "direction": "a sleepy nemuidere adult woman: always half asleep, speaking slowly and drowsily, yawning mid-sentence, trailing off, but every word still clear",
+  "direction": "a sleepy nemuidere adult woman, speaking very slowly, drawing out every word: always half asleep, yawning mid-sentence, trailing off, but every word still clear",
   "job": [
    "Mm... okay.",
    "After a nap..."
@@ -2844,12 +2985,15 @@
    "a startled 'hm?!', jolting awake",
    "a sleepy, slow 'ow'",
    "a sleepy, effortful grunt"
+  ],
+  "style": [
+   "slow"
   ]
  },
  {
   "id": "drunkard--woman",
   "voice": "marin",
-  "direction": "a cheerful drunkard adult woman: merry and tipsy, slurring her words, hiccuping, laughing loudly, always reaching for another drink",
+  "direction": "a cheerful drunkard adult woman with a strong Scottish accent: merry and tipsy, slurring her words, hiccuping, laughing loudly, always reaching for another drink",
   "job": [
    "One more drink!",
    "Yeah, yeah. Hic!"
@@ -2873,16 +3017,19 @@
   "cues": [
    "merry and slurred, cheerful",
    "sloppy, a loud hiccup at the end",
-   "hopeful and slurred, as she heads out",
+   "hopeful and slurred, perking up on 'taverns'",
    "merry, loud and slurred",
    "tipsy delight, then a hiccup",
-   "sloppy and affectionate, as she takes the gift",
+   "sloppy and affectionate, a slurred hug in the voice",
    "one loud, tipsy hiccup",
    "a merry, tipsy, rolling laugh",
    "a grumbly, drunk hum",
    "a slurred, startled 'Eh?!'",
    "a drunk, delayed 'ow'",
    "a sloppy, tipsy effort grunt"
+  ],
+  "style": [
+   "scottish"
   ]
  },
  {
@@ -2911,7 +3058,7 @@
   },
   "cues": [
    "fervent, voice rising like a sermon",
-   "zealous and burning, as she takes the job",
+   "zealous and burning, eyes to the sky",
    "a ringing, fervent proclamation",
    "fervent, rising to a shout",
    "an ecstatic, devout cry",
@@ -2922,7 +3069,8 @@
    "a startled, devout 'Oh!'",
    "a fervent cry, enduring the pain",
    "a fervent, holy war cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "knight-templar--woman",
@@ -2954,14 +3102,15 @@
    "a cold, hard judgment",
    "cold and merciless, slow",
    "stern approval, a rare nod",
-   "stern, solemn approval, as she takes the gift",
+   "stern, solemn approval, one slow grave word",
    "a stern, judging hum",
    "a grim, satisfied chuckle",
    "a stern, condemning huff",
    "a stern, alarmed 'hm?!'",
    "a hard grunt, enduring",
    "a righteous, merciless effort shout"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "crusader--woman",
@@ -2989,10 +3138,10 @@
   },
   "cues": [
    "devout and resolute, ringing",
-   "rousing and earnest, as she takes the job",
+   "rousing and earnest, a ringing, eager 'Gladly!'",
    "SHOUT 'To battle!', a war cry",
    "a rousing, holy battle shout",
-   "joyful, devout thanks, as she takes the gift",
+   "joyful, devout thanks, lifting it high",
    "proud and fervent, ringing",
    "a fervent, ready grunt",
    "a rousing, joyful laugh",
@@ -3000,7 +3149,8 @@
    "an alert, rousing 'Oh?!'",
    "a fervent cry of pain",
    "a rousing, holy battle cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "saint--woman",
@@ -3029,7 +3179,7 @@
   "cues": [
    "serene and warm, a gentle smile",
    "a gentle blessing, slow and kind",
-   "calm and caring, as she heads out",
+   "calm and caring, taking your hand",
    "serene and gentle, worried for you",
    "warm and grateful, an earthy laugh",
    "a serene blessing, slow and kind",
@@ -3039,12 +3189,13 @@
    "a gentle, surprised 'Oh!'",
    "a gasp, then serene again",
    "a calm, steady effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "obsessive--woman",
   "voice": "sage",
-  "direction": "an obsessive adult woman: intense and fixated, talking fast and pressing, getting breathless and desperate whenever her one obsession comes up",
+  "direction": "an obsessive adult woman: intense and fixated, pressing every word, getting desperate whenever her one obsession comes up",
   "job": [
    "Brought any?",
    "Need more."
@@ -3069,8 +3220,8 @@
    "intense and fixated, pressing",
    "urgent, a desperate edge",
    "intense hope, leaning in",
-   "fixated and urgent, as she heads out",
-   "breathless, rising, desperate, as she takes the gift",
+   "fixated and urgent, stressing 'need' hard",
+   "breathless, rising, desperate, almost begging",
    "grabbing, breathless and intense",
    "an intense, fixated hum",
    "an obsessive, giddy giggle",
@@ -3078,7 +3229,8 @@
    "an intense, startled 'Ah?!'",
    "a sharp, distracted cry of pain",
    "an intense, focused effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "honor-bound--woman",
@@ -3117,12 +3269,13 @@
    "a startled, formal 'Oh!'",
    "a stiff grunt, refusing to cry out",
    "a disciplined, honorable effort shout"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "superstitious--woman",
   "voice": "sage",
-  "direction": "a superstitious adult woman: worried and fretful, talking fast and anxiously, gasping at every bad omen, knocking on wood",
+  "direction": "a superstitious adult woman: worried and fretful, gasping at every bad omen, knocking on wood, sure bad luck is coming",
   "job": [
    "Bad omen...",
    "Knock on wood!"
@@ -3146,22 +3299,23 @@
   "cues": [
    "worried and fretting, trailing off",
    "anxious and insistent, quick",
-   "a frightened gasp, as she heads out",
-   "a panicked rush, as she heads out",
+   "a frightened gasp, pointing at the sky",
+   "a panicked rush, patting her pockets",
    "relieved and delighted, clutching it",
-   "nervous, then relieved, as she takes the gift",
+   "nervous, then relieved, a big sigh after",
    "a nervous, anxious hum",
    "a nervous little giggle",
    "a fretful, worried hum",
    "a frightened, high 'Eek!'",
    "a cry, sure it was bad luck",
    "a nervous, rushed effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "coward--woman",
   "voice": "sage",
-  "direction": "a coward adult woman: nervous and shaky, talking fast and high, panicking easily, always looking for the nearest way out",
+  "direction": "a coward adult woman: nervous and shaky, panicking easily, voice going up in fear, always looking for the nearest way out",
   "job": [
    "Is it safe?",
    "Nothing dangerous?"
@@ -3183,11 +3337,11 @@
    "attack": "Yah!"
   },
   "cues": [
-   "nervous, checking twice, as she takes the job",
-   "anxious and pleading, as she takes the job",
+   "nervous, checking twice, voice wobbling",
+   "anxious and pleading, hoping for a 'no'",
    "hopeful and pleading, inching away",
    "panicked and fast, looking around",
-   "nervous hope, rising, as she takes the gift",
+   "nervous hope, voice rising on 'proof'",
    "relieved, a little shaky",
    "a jumpy, nervous hum",
    "a nervous, relieved giggle",
@@ -3195,12 +3349,13 @@
    "a panicked, high squeak",
    "a panicked, high yelp",
    "a scared, shaky effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "nervous-wreck--woman",
   "voice": "sage",
-  "direction": "a nervous wreck adult woman: jittery and anxious, stuttering, words rushing out in a panic, jumping at every noise",
+  "direction": "a nervous wreck adult woman, speaking REALLY, REALLY FAST, like an auctioneer, cramming the words together at double speed, jittery, stuttering and panicking",
   "job": [
    "O-okay!",
    "M-me?!"
@@ -3234,6 +3389,9 @@
    "a high, startled yelp",
    "a panicked, high cry of pain",
    "a shaky, frantic effort cry"
+  ],
+  "style": [
+   "very-fast"
   ]
  },
  {
@@ -3262,23 +3420,24 @@
   },
   "cues": [
    "boastful and loud, laughing",
-   "a loud boast, booming",
-   "swaggering and loud, as she heads out",
-   "a loud, booming boast",
-   "boastful and unsurprised, as she takes the gift",
-   "swaggering, chest out, as she takes the gift",
+   "a loud boast, big, loud",
+   "swaggering and loud, shoving to the front",
+   "a loud, big, loud boast",
+   "boastful and unsurprised, chest puffed out",
+   "swaggering, as if it was obvious all along",
    "a cocky, loud grunt",
    "a big, boastful laugh",
    "an offended, puffed-up huff",
    "a startled, scared 'Wha?!'",
    "a high, scared yelp",
    "a big, showy war cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "paper-tiger--woman",
   "voice": "marin",
-  "direction": "a paper-tiger adult woman: loud and threatening, puffing herself up and blustering, but her voice wobbles and cracks the moment anyone pushes back",
+  "direction": "a paper-tiger adult woman with a strong Cockney accent: loud and threatening, blustering, but her voice wobbles the moment anyone pushes back",
   "job": [
    "Bring it!",
    "Don't test me!"
@@ -3312,6 +3471,9 @@
    "a high, scared squeak, then caught",
    "a whimpering 'ow ow', tough act dropped",
    "a loud roar with a nervous crack"
+  ],
+  "style": [
+   "cockney"
   ]
  },
  {
@@ -3339,11 +3501,11 @@
    "attack": "Hyaa!"
   },
   "cues": [
-   "bright and dreamy, totally sincere",
-   "sing-song, drifting up, as she takes the job",
+   "sunny and dreamy, totally sincere",
+   "sing-song, drifting up dreamily at the end",
    "cheerful, like it matters",
    "a delighted gasp, pointing",
-   "amazed and dreamy, as she takes the gift",
+   "amazed and dreamy, holding it to her face",
    "sniffing, then a sunny lilt",
    "a dreamy, sing-song, wandering hum",
    "a floaty, happy, odd giggle",
@@ -3351,7 +3513,8 @@
    "a fascinated, drawn-out 'Ooh?'",
    "a surprised 'ow', almost curious about it",
    "a sing-song, odd little battle cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "chuunibyou--woman",
@@ -3390,12 +3553,13 @@
    "a sudden, plain, startled 'Oh?!'",
    "a theatrical grunt, clutching an imaginary wound",
    "a long, dramatic, over-the-top battle cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "mad-scientist--woman",
   "voice": "sage",
-  "direction": "a mad scientist adult woman: manic and excited, talking fast, cackling between words, delighted by anything that might explode",
+  "direction": "a mad scientist adult woman, speaking REALLY, REALLY FAST, like an auctioneer, cramming the words together at double speed, manic, cackling, delighted by explosions",
   "job": [
    "Ooh! Test subject!",
    "Will it explode?"
@@ -3429,12 +3593,15 @@
    "a fascinated, thrilled 'Ooh?!'",
    "a startled 'Ack!' like a small explosion",
    "a manic, gleeful effort shriek"
+  ],
+  "style": [
+   "very-fast"
   ]
  },
  {
   "id": "wild-barbarian--woman",
   "voice": "marin",
-  "direction": "a wild barbarian adult woman: loud and wild, speaking in short barking bursts, grunting, laughing at rules, hungry for meat and battle",
+  "direction": "a wild barbarian adult woman with a strong Scottish accent: loud and untamed, short barking bursts, grunting, laughing at rules, hungry for meat and battle",
   "job": [
    "Bah! Fine!",
    "Meat after!"
@@ -3468,12 +3635,15 @@
    "a loud, startled 'Hoh?!'",
    "a deep snarl of pain",
    "a huge, wild, roaring war cry"
+  ],
+  "style": [
+   "scottish"
   ]
  },
  {
   "id": "delinquent--woman",
   "voice": "coral",
-  "direction": "a yankee delinquent adult woman: rough, cocky and slouching, lazy drawl, snorting laughs, refusing extra work but loyal to her crew",
+  "direction": "a yankee delinquent adult woman with a strong Cockney accent: rough, cocky and slouching, a lazy drawl and snorting laughs, loyal only to her crew",
   "job": [
    "Yeah, yeah.",
    "Not doing extra."
@@ -3507,12 +3677,15 @@
    "a rough, startled 'huh?!'",
    "a tough, gritted grunt",
    "a rough, street-fighter punch shout"
+  ],
+  "style": [
+   "cockney"
   ]
  },
  {
   "id": "loose-cannon--woman",
   "voice": "sage",
-  "direction": "a loose-cannon adult woman: explosive and impatient, talking fast and loud, cutting in, already charging before anyone finishes talking",
+  "direction": "a loose-cannon adult woman, speaking REALLY, REALLY FAST, like an auctioneer, cramming the words together at double speed, explosive and impatient, already charging",
   "job": [
    "Done! Next!",
    "Going! Bye!"
@@ -3536,16 +3709,19 @@
   "cues": [
    "rapid-fire, cutting in, no breath",
    "fast shouts, already running off",
-   "impatient, then EXPLODE, as she heads out",
+   "impatient, then EXPLODE on 'GO!'",
    "yelling, already charging away",
-   "fast and grabby, as she takes the gift",
-   "rapid, already leaving, as she takes the gift",
+   "fast and grabby, snatching it with a whoop",
+   "rapid, already running off mid-word",
    "an impatient, sharp 'hm?!'",
    "a short, explosive laugh",
    "a loud, explosive frustrated yell",
    "a fast, loud 'Wha?!'",
    "a loud, angry yell of pain",
-   "a wild, reckless charging scream"
+   "a wild, reckless charging yell"
+  ],
+  "style": [
+   "very-fast"
   ]
  },
  {
@@ -3584,13 +3760,14 @@
    "a sulky, dramatic pouting huff",
    "a dramatic, shocked 'Eh?!'",
    "a dramatic, wailing cry",
-   "an emotional, all-out effort scream"
-  ]
+   "an emotional, all-out effort yell"
+  ],
+  "style": []
  },
  {
   "id": "gambler--woman",
   "voice": "coral",
-  "direction": "a gambler adult woman: quick, grinning and restless, sly and lively, a laugh in every line, betting on everything",
+  "direction": "a gambler adult woman with a strong Cockney accent: grinning and restless, sly and lively, a laugh in every line, betting on everything",
   "job": [
    "Double or nothing?",
    "Bet on it."
@@ -3624,12 +3801,15 @@
    "a thrilled 'Oh?!' at a lucky turn",
    "a sharp cry, like a bad roll",
    "a quick, risky effort grunt"
+  ],
+  "style": [
+   "cockney"
   ]
  },
  {
   "id": "dumb-muscle--woman",
   "voice": "marin",
-  "direction": "a dumb-muscle adult woman: big, strong and simple, speaking slowly in short simple words, cheerful and plain, happy to lift or smash anything",
+  "direction": "a dumb-muscle adult woman, speaking very slowly, drawing out every word: big, strong and simple, short simple words, cheerful and plain, happy to lift or smash anything",
   "job": [
    "I lift?",
    "I smash."
@@ -3652,10 +3832,10 @@
   },
   "cues": [
    "slow and simple, hopeful",
-   "slow, proud, happy, as she takes the job",
+   "slow, proud and happy, stressing 'smash'",
    "cheerful and plodding, proud",
    "slow, simple and happy",
-   "slow and pleased, as she takes the gift",
+   "slow and pleased, a big simple grin",
    "slow, then a happy 'Good'",
    "a slow, simple, puzzled hum",
    "a slow, dopey, deep laugh",
@@ -3663,6 +3843,9 @@
    "a slow, confused 'Huh?'",
    "a heavy, winded 'oof'",
    "a huge, deep, straining heave"
+  ],
+  "style": [
+   "slow"
   ]
  },
  {
@@ -3692,7 +3875,7 @@
   "cues": [
    "an admiring hum, flirty",
    "flirty, savoring 'handsome' with a purr",
-   "playful and shameless, as she heads out",
+   "playful and shameless, an admiring hum on 'view'",
    "a flirty, purring drawl",
    "delighted, a playful proposal",
    "a low, flirty, appreciative drawl",
@@ -3702,12 +3885,13 @@
    "an impressed, admiring 'Ooh!'",
    "a dramatic gasp, then a flirty laugh",
    "a showy, flirty effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "lusty--woman",
   "voice": "marin",
-  "direction": "a lusty, bawdy adult woman: loud and frank, laughing big, warm and bold, loving food, drink and good company out loud",
+  "direction": "a lusty, bawdy adult woman with a strong Australian accent: loud and frank, laughing big, warm and bold, loving food, drink and good company",
   "job": [
    "Then drinks!",
    "Ha! Easy."
@@ -3741,6 +3925,9 @@
    "a loud, startled 'Oh!'",
    "a loud, earthy cry",
    "a hearty, bold effort shout"
+  ],
+  "style": [
+   "australian"
   ]
  },
  {
@@ -3773,19 +3960,20 @@
    "a smooth, confident, flirty drawl",
    "warm, a charming invitation",
    "a fond, smooth 'Aww', flattered",
-   "velvety, practiced gratitude, as she takes the gift",
+   "practiced, charming gratitude, a slow smile",
    "a smooth, charming hum",
    "a low, knowing chuckle",
    "a mild, smooth, disappointed click",
    "a smooth, interested 'Oh?'",
    "a short, composed gasp",
    "a smooth, effortless swing exhale"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "femme-fatale--woman",
   "voice": "marin",
-  "direction": "a femme fatale adult woman: slow, seductive and dangerous, speaking in a slow sultry purr, calling you 'darling', every word a hidden blade",
+  "direction": "a femme fatale adult woman with a strong Southern drawl, speaking very slowly, drawing out every word: seductive and dangerous, calling you 'darling', every word a hidden blade",
   "job": [
    "For a price.",
    "Of course, darling."
@@ -3819,12 +4007,16 @@
    "a cool, amused 'Oh?'",
    "a sharp, composed gasp",
    "a smooth, deadly exhale"
+  ],
+  "style": [
+   "southern",
+   "slow"
   ]
  },
  {
   "id": "yottadere--woman",
   "voice": "sage",
-  "direction": "a tipsy yottadere adult woman: drunk and giggly, slurring a little, hiccuping, flirty, calling everyone 'honey', always after one more drink",
+  "direction": "a tipsy yottadere adult woman with a strong Southern drawl: drunk and giggly, slurring a little, hiccuping, flirty, calling everyone 'honey'",
   "job": [
    "Sure, honey!",
    "Hic! On it!"
@@ -3848,16 +4040,19 @@
   "cues": [
    "giggly and tipsy, a sing-song 'honey'",
    "a loud hiccup, then slurred and cheerful",
-   "tipsy and merry, as she heads out",
+   "tipsy and merry, a hiccup on 'bottle'",
    "giggling, a stumbling, slurred call",
    "a tipsy, gushing 'Aww'",
-   "hopeful, slurred, giggly, as she takes the gift",
+   "hopeful, slurred and giggly, peeking at it",
    "a tipsy little hiccup",
    "a tipsy, giggly laugh",
    "a pouty, slurred hum",
    "a startled, loud hiccup",
    "a tipsy, surprised 'ow'",
    "a giggly, wobbly effort cry"
+  ],
+  "style": [
+   "southern"
   ]
  },
  {
@@ -3886,7 +4081,7 @@
   },
   "cues": [
    "swooning, a lovesick sigh",
-   "dreamy, stretching 'forever', as she takes the job",
+   "dreamy and lovesick, stretching 'forever' with a sigh",
    "a thrilled squeal on 'honeymoon'",
    "a lovestruck, breathless vow",
    "breathless, rising hope, almost squealing",
@@ -3897,7 +4092,8 @@
    "a startled, hopeful 'Eh?!'",
    "a dramatic gasp of pain",
    "a lovestruck, eager effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "shameless-flirt--woman",
@@ -3925,9 +4121,9 @@
   },
   "cues": [
    "playful, a teasing wink on 'cutie'",
-   "flirty, sing-song, as she takes the job",
+   "flirty and sing-song, a wink in it",
    "flirty, a teasing laugh",
-   "teasing, sing-song, as she heads out",
+   "teasing and sing-song, a giggle on 'stare'",
    "a delighted, teasing sing-song",
    "gleeful, pointing it out, laughing",
    "a teasing, flirty hum",
@@ -3936,7 +4132,8 @@
    "a playful, interested 'Oh?'",
    "a sharp gasp, then a wink",
    "a flirty, playful effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "secret-pervert--woman",
@@ -3975,7 +4172,8 @@
    "a flustered, high 'Hwa?!'",
    "a sharp, prim gasp",
    "a prim, controlled effort shout"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "cynic--woman",
@@ -4003,23 +4201,24 @@
   },
   "cues": [
    "a dry scoff, suspicious",
-   "flat, resigned pessimism, as she takes the job",
-   "a sarcastic scoff, as she heads out",
+   "flat, resigned pessimism, a shrug before 'Fine'",
+   "a sarcastic scoff, dragging out 'Right'",
    "dry, a doubting pause before 'Maybe'",
    "a dry, skeptical scoff",
-   "flat and suspicious, as she takes the gift",
+   "flat and suspicious, narrowing on 'for'",
    "a dry, unimpressed hum",
    "a dry, cynical laugh",
    "a scornful, dismissive 'pfft' through the lips",
    "a flat, unimpressed 'huh'",
    "a dry grunt, like she expected it",
    "a cynical, tired effort grunt"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "deadpan-snarker--woman",
   "voice": "marin",
-  "direction": "a deadpan snarker adult woman: totally flat and monotone, zero energy, every line dry sarcasm delivered with a straight face",
+  "direction": "a deadpan snarker adult woman with a strong Australian accent: totally flat and monotone, zero energy, every line dry sarcasm with a straight face",
   "job": [
    "Great.",
    "My favorite."
@@ -4042,23 +4241,26 @@
   },
   "cues": [
    "dead flat, no enthusiasm at all",
-   "deadpan, monotone sarcasm, as she takes the job",
+   "deadpan monotone, zero joy in 'favorite'",
    "completely flat, a monotone 'Yay'",
    "dry and sarcastic, flat",
    "flat, sarcastic, each word separate",
-   "deadpan, flat sarcasm, as she takes the gift",
+   "deadpan, flat sarcasm, not touched at all",
    "a flat, bored hum",
    "one flat, dry 'Ha'",
    "a flat, bored groan",
    "a flat, unimpressed 'Oh'",
    "a flat, monotone 'ow'",
    "a flat, effortless grunt"
+  ],
+  "style": [
+   "australian"
   ]
  },
  {
   "id": "curmudgeon--woman",
   "voice": "marin",
-  "direction": "a curmudgeon adult woman: crotchety and contrary, grumbling slowly like an old grouch, sure everything was better in her day",
+  "direction": "a curmudgeon adult woman with a strong Scottish accent: crotchety and contrary, grumbling like an old grouch, sure everything was better in her day",
   "job": [
    "In my day...",
    "Hmph. Properly."
@@ -4085,13 +4287,16 @@
    "a creaky, nostalgic complaint",
    "slow and creaky, lecturing",
    "a grumpy scoff, grudging approval",
-   "grudging, creaky approval, as she takes the gift",
+   "grudging, creaky approval, a reluctant sniff",
    "a creaky, grumbling hum",
    "a creaky, dry chuckle",
    "a creaky, irritated 'Bah!'",
    "a creaky, confused 'Eh?'",
    "a creaky 'oof', complaining",
    "a creaky, effortful heave"
+  ],
+  "style": [
+   "scottish"
   ]
  },
  {
@@ -4121,7 +4326,7 @@
   "cues": [
    "a heavy sigh, then gloomy",
    "a long sigh, then resigned",
-   "gloomy certainty, slow, as she heads out",
+   "gloomy certainty, a heavy sigh first",
    "a sigh, then low and willing",
    "surprised, then a small sad lift",
    "a gloomy sigh, sure of it",
@@ -4131,12 +4336,13 @@
    "a flat, gloomy 'Oh'",
    "a sad, slow 'ow'",
    "a gloomy, determined little effort grunt"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "tough-survivor--woman",
   "voice": "marin",
-  "direction": "a tough survivor adult woman: hard and wry, short and dry, nothing rattles her, she has lived through worse and expects to again",
+  "direction": "a tough survivor adult woman with a strong Australian accent: hard, wry and dry, nothing rattles her, she has lived through worse and expects to again",
   "job": [
    "Done worse.",
    "Don't need much."
@@ -4159,9 +4365,9 @@
   },
   "cues": [
    "dry and unbothered, a shrug",
-   "plain and wry, as she takes the job",
+   "plain and wry, a dry little shrug",
    "dry, steady and unimpressed",
-   "wry, practical advice, as she heads out",
+   "wry, practical advice, a dry smirk",
    "a dry, mildly pleased thanks",
    "practical, tucking it away",
    "a dry, steady hum",
@@ -4170,12 +4376,15 @@
    "a dry, mild 'huh'",
    "a tough, gritted grunt",
    "a hard, survivor's effort grunt"
+  ],
+  "style": [
+   "australian"
   ]
  },
  {
   "id": "stepford-smiler--woman",
   "voice": "sage",
-  "direction": "a stepford smiler adult woman: far too bright and cheerful, talking fast, smiling hard, insisting everything is fine, the cheer about to crack",
+  "direction": "a stepford smiler adult woman, speaking REALLY, REALLY FAST, like an auctioneer, cramming the words together at double speed, far too cheerful, insisting everything is fine",
   "job": [
    "Totally fine!",
    "I love work!"
@@ -4197,24 +4406,27 @@
    "attack": "Ei!"
   },
   "cues": [
-   "too bright, too fast, a brittle crack on 'fine'",
+   "too sunny, too fast, a brittle crack on 'fine'",
    "forced cheer, overdoing it",
    "chirpy, cracking a little at the end",
-   "too bright, insisting, rushing",
+   "too sunny, insisting, rushing",
    "chirpy, a slight crack",
-   "bright, then brittle on 'fine'",
-   "a bright, forced hum",
-   "a bright, too-cheerful laugh",
+   "sunny, then brittle on 'fine'",
+   "a sunny, forced hum",
+   "a sunny, too-cheerful laugh",
    "a brief, suppressed, unhappy hum",
-   "a too-bright, too-loud startled 'Oh!'",
+   "a too-sunny, too-loud startled 'Oh!'",
    "a cry, quickly covered with a laugh",
    "a forced-cheerful effort cry"
+  ],
+  "style": [
+   "very-fast"
   ]
  },
  {
   "id": "death-seeker--woman",
   "voice": "marin",
-  "direction": "a death seeker adult woman: calm and flat, slow and detached, no fear at all, almost peaceful about dying, careless about danger",
+  "direction": "a death seeker adult woman, speaking very slowly, drawing out every word: calm, flat and detached, no fear at all, almost peaceful about dying",
   "job": [
    "The worst one.",
    "Doesn't matter."
@@ -4238,22 +4450,25 @@
   "cues": [
    "calm and flat, almost peaceful",
    "a flat, indifferent shrug",
-   "calm, careless volunteering, as she heads out",
-   "even, detached, unhurried, as she heads out",
+   "calm, careless volunteering, no fear at all",
+   "even, detached and unhurried, almost bored",
    "flat, matter-of-fact about dying",
-   "flat, mildly surprised, as she takes the gift",
+   "flat, mildly surprised, then indifferent",
    "a calm, detached hum",
    "a tired, empty breath of a laugh",
    "a flat, indifferent click",
    "a flat, unsurprised 'Oh'",
    "a calm, flat grunt",
    "a calm, careless effort exhale"
+  ],
+  "style": [
+   "slow"
   ]
  },
  {
   "id": "the-stoic--woman",
   "voice": "marin",
-  "direction": "a stoic adult woman: grave, disciplined and serious, few slow words, no feeling shown at all, reporting facts like a soldier",
+  "direction": "a stoic adult woman with a strong Russian accent: grave, disciplined and serious, few words, no feeling shown, reporting facts like a soldier",
   "job": [
    "Understood.",
    "I'll begin."
@@ -4276,7 +4491,7 @@
   },
   "cues": [
    "grave and steady, minimal",
-   "slow and serious, as she takes the job",
+   "slow and serious, each word weighed",
    "grave, low and brief",
    "serious, a slow warning",
    "a long pause, then grave thanks",
@@ -4287,12 +4502,15 @@
    "a grave, alert 'hm?'",
    "a controlled, stifled grunt",
    "a disciplined, heavy effort shout"
+  ],
+  "style": [
+   "russian"
   ]
  },
  {
   "id": "consummate-professional--woman",
   "voice": "coral",
-  "direction": "a consummate professional adult woman: precise and efficient, speaking crisply like a report, no chatter, calm and exact",
+  "direction": "a consummate professional adult woman with a British accent: precise and efficient, speaking crisply like a report, no chatter, calm and exact",
   "job": [
    "Confirmed.",
    "Next task?"
@@ -4315,10 +4533,10 @@
   },
   "cues": [
    "precise and crisp, like a report",
-   "efficient, already planning, as she takes the job",
+   "efficient, already planning, a crisp question",
    "crisp and clipped, like an order",
    "efficient and calm, final",
-   "polite, brief, professional, as she takes the gift",
+   "polite, brief and professional, a crisp nod",
    "crisp and formal, like signing a receipt",
    "a precise, attentive hum",
    "a brief, polite laugh",
@@ -4326,12 +4544,15 @@
    "a crisp, mildly surprised 'Oh?'",
    "a controlled, sharp grunt",
    "a precise, efficient effort shout"
+  ],
+  "style": [
+   "uk"
   ]
  },
  {
   "id": "disciplinarian--woman",
   "voice": "marin",
-  "direction": "a drill-sergeant disciplinarian adult woman: severe and strict, barking short commands, sharp and exacting, no patience for mess or slouching",
+  "direction": "a drill-sergeant disciplinarian adult woman with a British accent: severe and strict, barking short commands, no patience for mess or slouching",
   "job": [
    "Properly, this time.",
    "Stand up straight!"
@@ -4357,7 +4578,7 @@
    "BARK it like a drill sergeant",
    "BARK 'Fall in!' like a drill sergeant",
    "a sharp, barked command",
-   "severe, grudging, slow, as she takes the gift",
+   "severe and grudging, a slow, cold inspection",
    "firm, barking the order",
    "a severe, inspecting hum",
    "a short, approving laugh",
@@ -4365,12 +4586,15 @@
    "a sharp, alert 'hm?!'",
    "a hard, disciplined grunt",
    "a sharp, drilled battle shout"
+  ],
+  "style": [
+   "uk"
   ]
  },
  {
   "id": "perfectionist--woman",
   "voice": "coral",
-  "direction": "a perfectionist adult woman: picky and exacting, a small dissatisfied sigh before speaking, careful and precise, nothing is ever good enough",
+  "direction": "a perfectionist adult woman with a British accent: picky and exacting, a small dissatisfied sigh before speaking, nothing is ever good enough",
   "job": [
    "I'll redo it.",
    "Hmm. Wrong."
@@ -4404,12 +4628,15 @@
    "a picky, surprised 'Eh?'",
    "a sharp cry, annoyed at the flaw",
    "a precise, careful effort grunt"
+  ],
+  "style": [
+   "uk"
   ]
  },
  {
   "id": "zen-master--woman",
   "voice": "marin",
-  "direction": "a zen master adult woman: serene, slow and peaceful, long calm breaths between words, patient and wise, nothing disturbs her",
+  "direction": "a zen master adult woman, speaking very slowly, drawing out every word: serene and peaceful, long calm breaths between words, patient and wise, nothing disturbs her",
   "job": [
    "Calmly, then.",
    "All work's good."
@@ -4435,7 +4662,7 @@
    "slow and peaceful, a calm hum",
    "a long, slow breath, then calm",
    "slow and serene, unhurried",
-   "calm, warm gratitude, as she takes the gift",
+   "calm, warm gratitude, a slow breath after",
    "a serene, slow thanks",
    "a serene, calm hum",
    "a warm, serene chuckle",
@@ -4443,6 +4670,9 @@
    "a calm, unhurried 'Oh'",
    "a calm, controlled breath of pain",
    "a focused, calm, sharp exhale"
+  ],
+  "style": [
+   "slow"
   ]
  },
  {
@@ -4473,7 +4703,7 @@
    "low and steady, watchful",
    "calm, protective and firm",
    "low, reassuring and steady",
-   "low, steady, encouraging, as she heads out",
+   "low, steady and encouraging, a nod",
    "a pause, then warm",
    "warm and protective, low",
    "a low, watchful hum",
@@ -4482,7 +4712,8 @@
    "an alert, low 'hm?'",
    "a low, controlled grunt",
    "a protective, heavy effort grunt"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "the-reliable-one--woman",
@@ -4512,8 +4743,8 @@
    "steady and calm, reassuring",
    "warm and dependable, no fuss",
    "calm, gathering everyone like a captain",
-   "steady and confident, as she heads out",
-   "warm, sincere thanks, as she takes the gift",
+   "steady and confident, a calm, sure 'Ready'",
+   "warm, sincere thanks, stressing 'really'",
    "warm and kind, a fond smile",
    "a steady, attentive hum",
    "a warm, easy laugh",
@@ -4521,12 +4752,13 @@
    "a steady, surprised 'Oh!'",
    "a steady grunt of pain",
    "a steady, reliable effort grunt"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "genius--woman",
   "voice": "sage",
-  "direction": "a prodigy genius adult woman: quick, sharp and confident, a little impatient, talking fast, always already knowing the answer",
+  "direction": "a prodigy genius adult woman: sharp, confident and a little impatient, always already knowing the answer, bored of waiting for everyone else",
   "job": [
    "Already solved.",
    "Easy."
@@ -4550,17 +4782,18 @@
   "cues": [
    "quick and confident, a little bored",
    "fast, sure and impatient",
-   "crisp and confident, as she heads out",
-   "impatient and sharp, as she heads out",
-   "intrigued, quick, as she takes the gift",
-   "delighted, quick, impressed, as she takes the gift",
+   "crisp and confident, tapping her head",
+   "impatient and sharp, already ahead",
+   "intrigued, turning it over, a quick hum",
+   "delighted, quick and impressed, a short laugh",
    "a quick, thinking hum",
    "a quick, confident laugh",
    "an impatient tongue click",
    "a sharp, surprised 'huh?!'",
    "a sharp cry of pain",
    "a quick, sharp effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "rookie--woman",
@@ -4588,18 +4821,19 @@
   },
   "cues": [
    "eager, then an unsure 'Um'",
-   "surprised, then eager, as she takes the job",
+   "surprised, then eager, pointing at herself",
    "nervous excitement, a crack in it",
    "rushed and eager, scrambling",
    "amazed and grateful, a gasp",
-   "eager, then unsure, as she takes the gift",
+   "eager, then unsure, a confused rise on 'How?'",
    "a nervous, curious hum",
    "a nervous, happy giggle",
    "a frustrated, determined hum",
    "a nervous, startled 'Eh?!'",
    "a startled cry of pain",
    "a nervous, effortful cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "tease--woman",
@@ -4628,22 +4862,23 @@
   "cues": [
    "playful teasing, a grin",
    "a friendly poke, laughing",
-   "teasing, a giggle, as she heads out",
-   "playful and laughing, as she heads out",
+   "teasing, a giggle on 'trip'",
+   "playful and laughing, stressing 'dummy'",
    "a teasing, delighted 'Aww'",
-   "teasing and laughing, as she takes the gift",
+   "teasing and laughing, faking amazement",
    "a playful, teasing hum",
    "a friendly, teasing laugh",
    "a playful, mock-offended huff",
-   "a playful, bright 'Oh!'",
+   "a playful, sunny 'Oh!'",
    "a quick gasp, then a laugh",
    "a playful, light effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "spoiled-rich--woman",
   "voice": "sage",
-  "direction": "a spoiled rich heiress adult woman: breezy and careless, posh and pampered, honestly puzzled by everything ordinary people do",
+  "direction": "a spoiled rich heiress adult woman with a posh British accent: breezy, careless and pampered, honestly puzzled by everything ordinary people do",
   "job": [
    "Servants?",
    "Pay someone?"
@@ -4666,9 +4901,9 @@
   },
   "cues": [
    "puzzled and posh, honestly asking",
-   "breezy and careless, as she takes the job",
-   "shocked and posh, as she heads out",
-   "bored, posh hope, as she heads out",
+   "breezy and careless, honestly offering money",
+   "shocked and posh, appalled at the idea",
+   "bored, posh hope, a delicate sigh",
    "airy and careless, stressing 'twelve'",
    "airy, curious, a little naive",
    "a breezy, posh hum",
@@ -4677,12 +4912,15 @@
    "a shocked, posh 'Eh?!'",
    "a pampered, high shriek",
    "a posh, delicate effort cry"
+  ],
+  "style": [
+   "posh-uk"
   ]
  },
  {
   "id": "jaded--woman",
   "voice": "marin",
-  "direction": "a jaded veteran adult woman: tired and flat, slow and worn out, a weary sigh before speaking, nothing surprises her anymore",
+  "direction": "a jaded veteran adult woman, speaking very slowly, drawing out every word: tired and flat, worn out, a weary sigh before speaking, nothing surprises her anymore",
   "job": [
    "Sure.",
    "Same as always."
@@ -4716,12 +4954,15 @@
    "a flat, tired 'Oh'",
    "a tired, flat grunt",
    "a weary, low effort grunt"
+  ],
+  "style": [
+   "slow"
   ]
  },
  {
   "id": "inudere--woman",
   "voice": "sage",
-  "direction": "a puppy-like inudere adult woman: eager, bouncy and loyal, talking fast with excitement, desperate for praise and a pat on the head",
+  "direction": "a puppy-like inudere adult woman: eager, bouncy and loyal, bursting with excitement, desperate for praise and a pat on the head",
   "job": [
    "Yes! Watch me!",
    "Praise me?"
@@ -4746,7 +4987,7 @@
    "EAGER, bouncing, shout 'Watch!'",
    "hopeful and eager, begging",
    "eager and devoted, almost shouting",
-   "bouncing, devoted, loud, as she heads out",
+   "bouncing, devoted and loud, practically wagging",
    "ecstatic, the second one louder",
    "eager and hopeful, rising",
    "an eager, perked-up hum",
@@ -4755,7 +4996,8 @@
    "an eager, startled 'Wah?!'",
    "a hurt, high yelp",
    "an eager, loyal effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "spendthrift--woman",
@@ -4782,19 +5024,20 @@
    "attack": "Hup!"
   },
   "cues": [
-   "eager and hopeful, as she takes the job",
-   "gushing, excited, as she takes the job",
-   "pleading and hopeful, as she heads out",
-   "excited, showing off, as she heads out",
-   "thrilled and gushing, as she takes the gift",
-   "excited and laughing, as she takes the gift",
+   "eager and hopeful, already planning to spend it",
+   "gushing and excited, showing off her feet",
+   "pleading and hopeful, hands together",
+   "excited, showing off, a happy squeal",
+   "thrilled and gushing, holding it up",
+   "excited and laughing, a little embarrassed",
    "a chatty, curious hum",
    "a bubbly, happy laugh",
    "a pouty, sulky huff",
    "an excited, delighted 'Ooh!'",
    "a dramatic, whiny 'ow'",
    "a bubbly, light effort cry"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "glutton--woman",
@@ -4823,22 +5066,23 @@
   "cues": [
    "hopeful and hungry, perking up",
    "chewing, firm on 'Snack'",
-   "worried and hungry, as she heads out",
-   "eager and proud, as she heads out",
-   "hopeful and hungry, as she takes the gift",
-   "eager, rising, hungry, as she takes the gift",
+   "worried and hungry, a stomach-rumble groan first",
+   "eager and proud, patting the bag",
+   "hopeful and hungry, sniffing it",
+   "eager, rising and hungry, a hopeful grin",
    "a hungry, curious hum",
    "a long, savoring, greedy 'mmm'",
    "a hungry, grumpy growl",
    "a hungry, hopeful 'Oh!'",
    "a winded 'oof' of pain",
    "a heavy, hungry effort grunt"
-  ]
+  ],
+  "style": []
  },
  {
   "id": "by-the-book--woman",
   "voice": "coral",
-  "direction": "a by-the-book soldier adult woman: stiff and proper, formal and dutiful, saying 'sir' to everyone, every word by regulation",
+  "direction": "a by-the-book soldier adult woman with a British accent: stiff and proper, formal and dutiful, saying 'sir' to everyone, every word by regulation",
   "job": [
    "Yes, sir!",
    "As ordered."
@@ -4861,7 +5105,7 @@
   },
   "cues": [
    "stiff and dutiful, like a salute",
-   "formal and clipped, as she takes the job",
+   "formal and clipped, a sharp salute in it",
    "crisp and military, clipped",
    "dutiful, barking it like a sergeant",
    "formal and unsure, checking the rules",
@@ -4872,12 +5116,15 @@
    "a stiff, startled 'Oh!'",
    "a stiff, stifled grunt",
    "a disciplined, drilled effort shout"
+  ],
+  "style": [
+   "uk"
   ]
  },
  {
   "id": "thrill-seeker--woman",
   "voice": "sage",
-  "direction": "an adrenaline-junkie thrill-seeker adult woman: restless, bold and excited, breathless, laughing with adrenaline, always itching for the next danger",
+  "direction": "an adrenaline-junkie thrill-seeker adult woman with a strong Australian accent: restless, bold and excited, laughing with adrenaline, always itching for the next danger",
   "job": [
    "Anything risky?",
    "Make it wild!"
@@ -4899,11 +5146,11 @@
    "attack": "Yaah!"
   },
   "cues": [
-   "bored, then hopeful, as she takes the job",
-   "restless and eager, as she takes the job",
-   "thrilled, SHOUT 'YES', as she heads out",
+   "bored, then hopeful, perking up on 'risky'",
+   "restless and eager, stressing 'wild'",
+   "thrilled, SHOUT 'YES' with a big whoop",
    "a loud, joyful whoop",
-   "excited and eager, as she takes the gift",
+   "excited and eager, already climbing in her head",
    "excited and grinning, breathless",
    "a restless, eager hum",
    "a wild, adrenaline-fueled laugh",
@@ -4911,6 +5158,9 @@
    "a thrilled, breathless 'Whoa!'",
    "a sharp cry, then a laugh",
    "a bold, thrilled battle cry"
+  ],
+  "style": [
+   "australian"
   ]
  }
 ]

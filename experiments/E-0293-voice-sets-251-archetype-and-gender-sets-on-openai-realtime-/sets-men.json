@@ -3,6 +3,7 @@
   "id": "sweetheart--man",
   "voice": "cedar",
   "direction": "a sweetheart adult man, the gentle kind-hearted guy: speak warmly and unhurriedly with a smile in every word, fussing over people, but turn firm and steady the moment someone needs protecting",
+  "style": [],
   "job": [
    "Sure, okay.",
    "I'll be careful."
@@ -33,7 +34,7 @@
    "a gentle, curious little hum, rising",
    "a shy, warm giggle",
    "a stubborn, pouting hum, lips pressed tight",
-   "a startled, bright gasp",
+   "a startled, cheerful gasp",
    "a sharp gasp of pain, bravely cut short",
    "a firm effort breath, determined, not cruel"
   ]
@@ -41,7 +42,8 @@
  {
   "id": "innocent--man",
   "voice": "cedar",
-  "direction": "an innocent adult man, the trusting sweet guy: speak brightly and openly, wide-eyed, every sentence lifting into an eager question, amazed and delighted by everything, laughing easily",
+  "direction": "an innocent adult man, the trusting sweet guy: open and wide-eyed, every sentence lifting into an eager question, amazed and delighted by everything, laughing easily",
+  "style": [],
   "job": [
    "Okay! Me?",
    "Really? Okay!"
@@ -63,14 +65,14 @@
    "attack": "Yah!"
   },
   "cues": [
-   "bright and eager, rising high on 'Me?'",
+   "cheerful and eager, rising high on 'Me?'",
    "amazed 'Really?', then a happy 'Okay!'",
    "a curious, trusting question, wide-eyed",
    "cheering 'Yay', bouncing with delight",
    "breathless WONDER on 'Wow!', climbing on 'For me?'",
    "beaming, loud and sincere, overflowing",
    "a curious little rising hum, head tilted",
-   "a bright, happy, open giggle",
+   "a cheerful, happy, open giggle",
    "a frustrated little whine, more upset than angry",
    "a big surprised gasp, voice jumping up high",
    "a startled yelp, surprised it hurt",
@@ -80,7 +82,11 @@
  {
   "id": "gentle-giant--man",
   "voice": "ash",
-  "direction": "a gentle giant adult man: speak very slowly and very carefully, low and warm, as if afraid to break something, shy and kind, with a slow bashful chuckle",
+  "direction": "a gentle giant adult man: a strong Southern accent, speaking very slowly, drawing out every word, low and warm, shy and kind, as if afraid to break something",
+  "style": [
+   "southern",
+   "slow"
+  ],
   "job": [
    "Mm. Okay.",
    "I'll carry it."
@@ -120,6 +126,7 @@
   "id": "team-mom-dad--man",
   "voice": "echo",
   "direction": "a team dad adult man, the fussing father of the squad: sigh before you nag, scold warmly and briskly about food, sleep and posture, then chuckle proudly like a dad",
+  "style": [],
   "job": [
    "Fine. Eat first.",
    "I'll handle it."
@@ -158,7 +165,10 @@
  {
   "id": "big-brother--man",
   "voice": "echo",
-  "direction": "a big brother adult man, the reliable older bro: easygoing and confident, grinning while you speak, relaxed and friendly, giving advice with a hearty laugh and a clap on the shoulder",
+  "direction": "a big brother adult man, the reliable older bro: a strong Southern accent, easygoing and confident, grinning while he speaks, friendly advice with a hearty laugh",
+  "style": [
+   "southern"
+  ],
   "job": [
    "Got it, buddy.",
    "Leave it."
@@ -197,7 +207,10 @@
  {
   "id": "daddy--man",
   "voice": "ash",
-  "direction": "a daddy adult man, the big protective father figure: loud, warm and booming, steady as a rock, fond and fiercely protective, laughing a huge warm laugh",
+  "direction": "a daddy adult man, the big protective father figure: a strong Southern accent, loud and warm, steady as a rock, fond and fiercely protective, laughing a huge warm laugh",
+  "style": [
+   "southern"
+  ],
   "job": [
    "On it, champ.",
    "Leave it."
@@ -221,12 +234,12 @@
   "cues": [
    "deep and warm, a fatherly drop on 'champ'",
    "steady as a rock, reassuring",
-   "BOOMING and protective, an order",
+   "LOUD and protective, an order",
    "loud, like calling the family to dinner",
-   "a big booming laugh on 'Ha!'",
+   "a big loud laugh on 'Ha!'",
    "gruffly touched, voice going warm and low",
    "a deep, steady, watchful hum",
-   "a big, booming belly laugh",
+   "a big, loud belly laugh",
    "a stern, deep, disapproving huff",
    "a deep, amused, surprised 'Oh ho'",
    "a loud, gruff grunt of pain",
@@ -237,6 +250,7 @@
   "id": "nice-guy--man",
   "voice": "echo",
   "direction": "a nice guy adult man: eager to help, upbeat and friendly, talking a little fast as you offer to fix or carry things, always smiling, an easy light laugh",
+  "style": [],
   "job": [
    "Sure thing!",
    "No problem!"
@@ -259,7 +273,7 @@
   },
   "cues": [
    "cheerful and quick, eager to help",
-   "bright and smiling, rising on 'problem'",
+   "cheerful and smiling, rising on 'problem'",
    "already offering, warm and quick",
    "eager and helpful, a little fast",
    "genuinely surprised 'Oh, wow', then warm gratitude",
@@ -267,7 +281,7 @@
    "an attentive, friendly hum",
    "a warm, easy little laugh",
    "a mildly bothered hum, too nice to be angry",
-   "a bright, surprised 'Oh!'",
+   "a cheerful, surprised 'Oh!'",
    "a quick wince, trying not to make a fuss",
    "a brisk, cheerful effort grunt"
   ]
@@ -275,7 +289,10 @@
  {
   "id": "gentleman--man",
   "voice": "echo",
-  "direction": "a gentleman adult man, the courteous English-style gentleman: speak crisply and politely, every word polished and correct, cheerful and gracious like a host at a garden party, a light refined laugh",
+  "direction": "a gentleman adult man, the Southern gentleman: a strong Southern accent, courteous and gracious, every word polite and polished, warm and charming, a light refined laugh",
+  "style": [
+   "southern"
+  ],
   "job": [
    "Certainly.",
    "With pleasure."
@@ -314,7 +331,10 @@
  {
   "id": "workaholic--man",
   "voice": "echo",
-  "direction": "a workaholic adult man: brisk, restless and driven, fire off short words fast with no pauses, already impatient for the next task, sincere and earnest about work",
+  "direction": "a workaholic adult man: brisk and driven, speaking REALLY, REALLY FAST, like an auctioneer, cramming the words together at double speed, impatient for the next task",
+  "style": [
+   "very-fast"
+  ],
   "job": [
    "On it. Next?",
    "Done. More?"
@@ -354,6 +374,7 @@
   "id": "earnest-rookie--man",
   "voice": "cedar",
   "direction": "an earnest rookie adult man, the eager shonen newbie: LOUD and fired up, words rushing out, voice cracking with excitement, desperate to prove himself, never giving up",
+  "style": [],
   "job": [
    "Yes! Leave it!",
    "Watch me!"
@@ -392,7 +413,8 @@
  {
   "id": "idealist--man",
   "voice": "cedar",
-  "direction": "an idealist adult man, the hopeful dreamer: speak brightly and sincerely, full of conviction, every line lifting with optimism, like he truly believes everyone is good",
+  "direction": "an idealist adult man, the hopeful dreamer: sincere and warm, full of conviction, every line lifting with optimism, like he truly believes everyone is good",
+  "style": [],
   "job": [
    "Gladly!",
    "It matters."
@@ -414,24 +436,25 @@
    "attack": "Haah!"
   },
   "cues": [
-   "bright and sincere, glowing",
+   "cheerful and sincere, glowing",
    "earnest, a warm emphasis on 'matters'",
    "hopeful and uplifting, rising",
-   "full of conviction, bright and ringing",
+   "full of conviction, cheerful and ringing",
    "moved and grateful, warm and open",
    "triumphant and happy, like he proved a point",
    "a hopeful, curious little hum",
-   "a bright, joyful laugh",
+   "a cheerful, joyful laugh",
    "a troubled, disappointed hum",
    "an open, startled 'Oh!'",
    "a sharp cry, quickly brave",
-   "a bright, determined effort shout"
+   "a cheerful, determined effort shout"
   ]
  },
  {
   "id": "loyal-retainer--man",
   "voice": "ash",
   "direction": "a loyal retainer adult man, the devoted samurai-style servant: speak slowly, solemnly and formally, every line like a bow, solemn as an oath, addressing you as 'my lord'",
+  "style": [],
   "job": [
    "As you command.",
    "Yes, my lord."
@@ -471,6 +494,9 @@
   "id": "hot-blooded--man",
   "voice": "ash",
   "direction": "a hot-blooded adult man, the shonen hero who yells everything: SHOUT every line at full force, passionate and fearless, burning with energy, a raspy voice from all the yelling",
+  "style": [
+   "raspy"
+  ],
   "job": [
    "YEAH!",
    "Full power!"
@@ -494,7 +520,7 @@
   "cues": [
    "a huge roaring shout, fists raised",
    "yelling, loudest on 'power!'",
-   "screaming the battle cry at full force",
+   "shouting the battle cry at full force",
    "roaring with excitement, punching each word",
    "shocked 'Whoa!', then a loud sincere thanks",
    "overjoyed, shouting it at the top of his lungs",
@@ -503,13 +529,14 @@
    "a furious, long roar",
    "a loud, shocked 'Huh?!'",
    "a loud grunt, angry at the pain",
-   "a long, screaming battle cry"
+   "a long, shouting battle cry"
   ]
  },
  {
   "id": "knight-in-shining-armor--man",
   "voice": "echo",
   "direction": "a knight in shining armor adult man, the noble hero: speak clearly and nobly, steady and sincere, warm and brave, like a storybook knight swearing to protect the weak",
+  "style": [],
   "job": [
    "My honor.",
    "Count on me."
@@ -548,7 +575,10 @@
  {
   "id": "nerd--man",
   "voice": "cedar",
-  "direction": "a nerd adult man, the excitable otaku: talk FAST and excited, tumbling over your words, gushing about the thing you love, little giggly laughs, unable to hold the excitement in",
+  "direction": "a nerd adult man, the excitable otaku: speaking REALLY, REALLY FAST, like an auctioneer, cramming the words together at double speed, gushing, little giggly laughs",
+  "style": [
+   "very-fast"
+  ],
   "job": [
    "Ooh, neat!",
    "Actually, yes!"
@@ -588,6 +618,7 @@
   "id": "dandere--man",
   "voice": "cedar",
   "direction": "a dandere adult man, the shy silent type: pause before every line, speak hesitantly in very few words, shy and gentle, then let a small sudden warmth slip through",
+  "style": [],
   "job": [
    "...Okay.",
    "...Sure."
@@ -627,6 +658,7 @@
   "id": "shrinking-violet--man",
   "voice": "cedar",
   "direction": "a shrinking violet adult man, the timid wallflower: speak hesitantly with 'um' before words, apologetic and unsure, every sentence trailing up into a nervous question",
+  "style": [],
   "job": [
    "Um... okay.",
    "Me? Sorry..."
@@ -666,6 +698,7 @@
   "id": "hajidere--man",
   "voice": "cedar",
   "direction": "a hajidere adult man, the guy who blushes at everything: friendly and easy at first, then FLUSTERED, stammering and rushing the moment feelings come up, an embarrassed laugh breaking through",
+  "style": [],
   "job": [
    "Sure! Easy.",
    "Oh, me?"
@@ -705,6 +738,7 @@
   "id": "recluse--man",
   "voice": "echo",
   "direction": "a recluse adult man, the awkward hermit: sigh before speaking, reluctant and flat, short halting words, clearly wanting the conversation over so he can go back to his tent",
+  "style": [],
   "job": [
    "Fine. Alone.",
    "Ugh. Okay."
@@ -744,6 +778,7 @@
   "id": "klutz--man",
   "voice": "cedar",
   "direction": "a klutz adult man, the clumsy dork: flustered and eager, apologizing constantly, words tripping over each other, a nervous laugh, trying SO hard and failing anyway",
+  "style": [],
   "job": [
    "Okay! Oops.",
    "Sorry! Yes!"
@@ -783,6 +818,7 @@
   "id": "doormat--man",
   "voice": "echo",
   "direction": "a doormat adult man, the pushover: say yes before the question even ends, mild and eager to please, a nervous little laugh, never once pushing back",
+  "style": [],
   "job": [
    "Sure, okay.",
    "Yeah, okay."
@@ -822,6 +858,7 @@
   "id": "genki--man",
   "voice": "cedar",
   "direction": "a genki adult man: LOUD, fast and excited, almost shouting, every line jumping up in pitch, laughing between words, bouncing with energy, he can barely stand still",
+  "style": [],
   "job": [
    "YES! YES!",
    "Me! Me!"
@@ -845,11 +882,11 @@
   "cues": [
    "SHOUT both 'YES!' at full energy, bouncing",
    "jumping up and down, loud and repeating",
-   "almost screaming 'GO!', breathless",
+   "almost shouting 'GO!', breathless",
    "challenging you, laughing, already running",
-   "screaming 'AWESOME!' with joy",
-   "squealing 'Yay!', fast and bright",
-   "a bright, bouncy, eager hum",
+   "shouting 'AWESOME!' with joy",
+   "squealing 'Yay!', fast and cheerful",
+   "a cheerful, bouncy, eager hum",
    "a big, loud, cheering 'Yahoo!'",
    "a pouting, frustrated grunt",
    "a loud, amazed 'Whoa!'",
@@ -861,6 +898,7 @@
   "id": "deredere--man",
   "voice": "echo",
   "direction": "a deredere adult man, the openly lovey-dovey sweetheart: sunny and affectionate, full of happy exclamations, beaming at you, a fond laugh in every line",
+  "style": [],
   "job": [
    "Sure! Happy to!",
    "For you? Sure!"
@@ -882,24 +920,27 @@
    "attack": "Hah!"
   },
   "cues": [
-   "beaming and bright, warm",
+   "beaming and cheerful, warm",
    "affectionate, a smile on 'For you?'",
    "delighted, glowing on 'Together!'",
-   "cheerful and affectionate, bright",
+   "cheerful and affectionate, cheerful",
    "a happy gasp, overjoyed and loving",
    "sincere and warm, slow and fond",
    "a warm, happy hum",
-   "a bright, affectionate laugh",
+   "a cheerful, affectionate laugh",
    "a pouty, unconvincing grumble",
    "a happy, surprised 'Oh!'",
    "a quick 'Ouch!', bouncing back with a smile",
-   "a bright, upbeat effort shout"
+   "a cheerful, upbeat effort shout"
   ]
  },
  {
   "id": "airhead--man",
   "voice": "cedar",
-  "direction": "an airhead adult man, the spacey dreamer: slow, sunny and drifting, losing your place mid-sentence, distracted by clouds and birds, vague happy hums and an easy laugh",
+  "direction": "an airhead adult man, the spacey dreamer: sunny and drifting, speaking very slowly, drawing out every word, losing his place mid-sentence, vague happy hums",
+  "style": [
+   "slow"
+  ],
   "job": [
    "Huh? Oh, sure.",
    "Um... which?"
@@ -938,7 +979,10 @@
  {
   "id": "boisterous-bruiser--man",
   "voice": "ash",
-  "direction": "a boisterous bruiser adult man, the jolly tavern brawler: LOUD and booming, roaring with laughter in every line, rough and hearty, like shouting across a crowded tavern",
+  "direction": "a boisterous bruiser adult man, the jolly tavern brawler: a strong Scottish accent, LOUD and hearty, roaring with laughter in every line, rough and rowdy, like shouting across a tavern",
+  "style": [
+   "scottish"
+  ],
   "job": [
    "Ha! I'm in!",
    "Easy work!"
@@ -960,7 +1004,7 @@
    "attack": "Hraaah!"
   },
   "cues": [
-   "a booming 'Ha!', loud and jolly",
+   "a loud 'Ha!', loud and jolly",
    "laughing, loud and rough",
    "gleeful and loud, savoring 'scrap'",
    "rowdy, rough and cheerful",
@@ -977,7 +1021,10 @@
  {
   "id": "himbo--man",
   "voice": "ash",
-  "direction": "a himbo adult man, the big sweet dumb hunk: speak slowly and simply, earnest and friendly, a little puzzled, proudly saying the obvious, with a big easy laugh",
+  "direction": "a himbo adult man, the big sweet dumb hunk: a strong Southern accent, slow and simple, earnest and friendly, a little puzzled, proudly saying the obvious, a big easy laugh",
+  "style": [
+   "southern"
+  ],
   "job": [
    "Okay! Lifting.",
    "Uh, sure."
@@ -1017,6 +1064,7 @@
   "id": "foodie--man",
   "voice": "echo",
   "direction": "a foodie adult man, the opinionated camp cook: jolly and fussy, savoring every food word, judging everyone's cooking, a hungry chuckle and an offended sniff at bad food",
+  "style": [],
   "job": [
    "Who's cooking?",
    "Not my pot!"
@@ -1056,6 +1104,7 @@
   "id": "showman--man",
   "voice": "echo",
   "direction": "a showman adult man, the flamboyant stage performer: big and THEATRICAL, grand pauses and flourishes, playing every line to an audience, a delighted stage laugh",
+  "style": [],
   "job": [
    "Behold!",
    "Watch closely!"
@@ -1095,6 +1144,7 @@
   "id": "tsundere--man",
   "voice": "cedar",
   "direction": "a tsundere adult man: proud and prickly, snap the words out with annoyance, deny any kindness fiercely, then stumble, stutter and get flustered when you have to be nice",
+  "style": [],
   "job": [
    "Hmph. Fine.",
    "W-whatever!"
@@ -1133,7 +1183,11 @@
  {
   "id": "kamidere--man",
   "voice": "ash",
-  "direction": "a kamidere adult man, the arrogant god-king: speak slowly and commandingly, utterly certain of your superiority, each word a royal decree, with a low superior chuckle",
+  "direction": "a kamidere adult man, the arrogant god-king: a posh British accent, speaking very slowly, drawing out every word, commanding and utterly certain of his superiority, a low superior chuckle",
+  "style": [
+   "posh-uk",
+   "slow"
+  ],
   "job": [
    "I permit it.",
    "Very well."
@@ -1172,7 +1226,10 @@
  {
   "id": "narcissist--man",
   "voice": "echo",
-  "direction": "a narcissist adult man, the vain pretty boy: preening and theatrical, lingering lovingly on every word about yourself, a pleased little laugh, pouting and sulky when ignored",
+  "direction": "a narcissist adult man, the vain pretty boy: a posh British accent, preening and theatrical, lingering lovingly on every word about himself, sulky when ignored",
+  "style": [
+   "posh-uk"
+  ],
   "job": [
    "For me? Obviously.",
    "My hair okay?"
@@ -1211,7 +1268,10 @@
  {
   "id": "aloof-prince--man",
   "voice": "echo",
-  "direction": "an aloof prince adult man, the cool distant prince: speak slowly and elegantly, polite but detached, a bored sigh before lines, warmth always kept at arm's length",
+  "direction": "an aloof prince adult man, the cool distant prince: a posh British accent, elegant and detached, polite but cold, a bored sigh before lines, warmth kept at arm's length",
+  "style": [
+   "posh-uk"
+  ],
   "job": [
    "Very well.",
    "As you wish."
@@ -1251,6 +1311,7 @@
   "id": "proud-warrior--man",
   "voice": "ash",
   "direction": "a proud warrior adult man, the honor-bound fighter: fierce and formal, chin raised, every word spoken with pride, a hard battle-hungry edge, respectful of worthy foes",
+  "style": [],
   "job": [
    "A worthy task.",
    "I accept."
@@ -1289,7 +1350,10 @@
  {
   "id": "know-it-all--man",
   "voice": "cedar",
-  "direction": "a know-it-all adult man: lecture and correct everyone, crisp and fast, a smug little sigh before each correction, leaning hard on the word 'actually'",
+  "direction": "a know-it-all adult man: a British accent, lecturing and correcting everyone, crisp and precise, a smug little sigh before each correction, leaning hard on the word 'actually'",
+  "style": [
+   "uk"
+  ],
   "job": [
    "Actually, yes.",
    "Fine. Properly."
@@ -1328,7 +1392,10 @@
  {
   "id": "kuudere--man",
   "voice": "echo",
-  "direction": "a kuudere adult man, the cool emotionless type: flat, slow and blunt, very few words, no warmth on the surface, unreadable, every line cut short",
+  "direction": "a kuudere adult man, the ice-cold emotionless type: a strong Russian accent, flat and blunt, very few words, no warmth on the surface, unreadable, every line cut short",
+  "style": [
+   "russian"
+  ],
   "job": [
    "Fine.",
    "Understood."
@@ -1368,6 +1435,9 @@
   "id": "lone-wolf--man",
   "voice": "ash",
   "direction": "a lone wolf adult man, the brooding loner: guarded and terse, a low raspy voice, short hard words, keeping everyone at a distance, trusting nobody",
+  "style": [
+   "raspy"
+  ],
   "job": [
    "My way.",
    "Fine."
@@ -1406,7 +1476,10 @@
  {
   "id": "mysterious--man",
   "voice": "echo",
-  "direction": "a mysterious adult man, the cryptic stranger: low, slow and amused, a knowing smile in every word, pausing as if hiding a secret, answering questions with questions",
+  "direction": "a mysterious adult man, the cryptic stranger: low and amused, speaking very slowly, drawing out every word, a knowing smile, pausing as if hiding a secret",
+  "style": [
+   "slow"
+  ],
   "job": [
    "Oh? Very well.",
    "Interesting..."
@@ -1445,7 +1518,10 @@
  {
   "id": "cool-guy--man",
   "voice": "echo",
-  "direction": "a cool guy adult man, the unflappable cool dude: relaxed and lazy, drawling slowly, shrugging in every word, completely unimpressed by anything",
+  "direction": "a cool guy adult man, the unflappable cool dude: a strong Australian accent, relaxed and lazy, a slow easy drawl, shrugging in every word, completely unimpressed",
+  "style": [
+   "australian"
+  ],
   "job": [
    "Sure.",
    "No big deal."
@@ -1485,6 +1561,9 @@
   "id": "paranoid--man",
   "voice": "ash",
   "direction": "a paranoid adult man, the conspiracy-minded loner: tense and suspicious, low and raspy, quick edgy words, a wary pause before answering, as if someone might be listening",
+  "style": [
+   "raspy"
+  ],
   "job": [
    "Why me?",
    "Who knows?"
@@ -1524,6 +1603,7 @@
   "id": "jerk--man",
   "voice": "echo",
   "direction": "a jerk adult man, the rude jerk: sneering and dismissive, quick and cutting, a scoffing laugh, every word dripping with contempt for whoever he's talking to",
+  "style": [],
   "job": [
    "Ugh. Fine.",
    "Don't screw up."
@@ -1562,7 +1642,11 @@
  {
   "id": "grump--man",
   "voice": "ash",
-  "direction": "a grump adult man, the grumpy old soldier: gruff and grumbling, a raspy voice, a heavy sigh before speaking, short-tempered and blunt, complaining about everything",
+  "direction": "a grump adult man, the grumpy old soldier: a strong Scottish accent, gruff and grumbling, a raspy voice, a heavy sigh before speaking, short-tempered, complaining about everything",
+  "style": [
+   "scottish",
+   "raspy"
+  ],
   "job": [
    "Bah. Fine.",
    "Again? Ugh."
@@ -1602,6 +1686,7 @@
   "id": "smug-tease--man",
   "voice": "cedar",
   "direction": "a smug tease adult man, the cheeky brat: sly and smirking, a teasing sing-song lilt, a cheeky laugh at the end of lines, loving to get a rise out of you",
+  "style": [],
   "job": [
    "Watch and learn.",
    "Easy~"
@@ -1640,7 +1725,10 @@
  {
   "id": "hinedere--man",
   "voice": "echo",
-  "direction": "a hinedere adult man, the cynical sneering type: cool, slow and condescending, a contemptuous sigh before speaking, looking down on everyone and everything",
+  "direction": "a hinedere adult man, the cynical sneering type: a posh British accent, cool and condescending, a contemptuous sigh before speaking, looking down on everyone",
+  "style": [
+   "posh-uk"
+  ],
   "job": [
    "Beneath me.",
    "Hm. Fine."
@@ -1680,6 +1768,7 @@
   "id": "blunt--man",
   "voice": "ash",
   "direction": "a blunt adult man, the tactless straight shooter: flat, plain and direct, steady even words, no politeness at all, saying exactly what he thinks",
+  "style": [],
   "job": [
    "Fine.",
    "Doing it right."
@@ -1718,7 +1807,10 @@
  {
   "id": "snob--man",
   "voice": "echo",
-  "direction": "a snob adult man, the stuck-up aristocrat: sniffy and superior, crisp and posh, a disdainful sniff before speaking, every word looking down his nose",
+  "direction": "a snob adult man, the stuck-up aristocrat: a posh British accent, sniffy and superior, a disdainful sniff before speaking, every word looking down his nose",
+  "style": [
+   "posh-uk"
+  ],
   "job": [
    "Must I?",
    "Hardly my work."
@@ -1757,7 +1849,10 @@
  {
   "id": "bad-boy--man",
   "voice": "echo",
-  "direction": "a bad boy adult man, the cocky rebel: lazy, defiant and dangerous, a raspy grin in every word, laughing at the rules, completely sure of himself",
+  "direction": "a bad boy adult man, the cocky rebel: as if smoking a cigarette while talking, low, dry and lazy, a smoker's rasp, defiant and dangerous, laughing at the rules",
+  "style": [
+   "smoker"
+  ],
   "job": [
    "My way.",
    "Rules? Nah."
@@ -1796,7 +1891,11 @@
  {
   "id": "bully--man",
   "voice": "ash",
-  "direction": "a bully adult man, the schoolyard thug grown up: loud, coarse and pushy, a raspy sneer, mocking everyone smaller, a nasty laugh after every jab",
+  "direction": "a bully adult man, the thug: a strong Cockney accent, loud, coarse and pushy, a raspy sneer, mocking anyone smaller, a nasty laugh after every jab",
+  "style": [
+   "cockney",
+   "raspy"
+  ],
   "job": [
    "Move.",
    "Ha! Easy."
@@ -1836,6 +1935,7 @@
   "id": "sourpuss--man",
   "voice": "ash",
   "direction": "a sourpuss adult man, the wet blanket: sour, slow and droning, a disappointed sigh before every line, finding the fault in any good news",
+  "style": [],
   "job": [
    "Great. Work.",
    "It'll fail."
@@ -1874,7 +1974,10 @@
  {
   "id": "sadist--man",
   "voice": "echo",
-  "direction": "a sadist adult man, the smiling sadist: calm and pleasant, slow and amused, gentle on the surface with a cruel smile underneath, a low delighted chuckle at others' pain",
+  "direction": "a sadist adult man, the smiling sadist: calm and pleasant, speaking very slowly, drawing out every word, gentle on the surface, a cruel delighted chuckle underneath",
+  "style": [
+   "slow"
+  ],
   "job": [
    "Will it hurt?",
    "Gladly."
@@ -1914,6 +2017,7 @@
   "id": "yandere--man",
   "voice": "cedar",
   "direction": "a yandere adult man, the obsessive sweetheart: sweet, adoring and clingy, a little too eager, then let the sweetness go suddenly flat and cold when anyone else comes up",
+  "style": [],
   "job": [
    "For you. Only.",
    "You'll stay, right?"
@@ -1936,7 +2040,7 @@
   },
   "cues": [
    "sweet, then cold and flat on 'Only'",
-   "bright and clingy, needy on 'right?'",
+   "cheerful and clingy, needy on 'right?'",
    "adoring, a bit too intense",
    "sweet, then the question goes cold",
    "breathless and adoring, hard on 'Only'",
@@ -1953,6 +2057,7 @@
   "id": "psycho--man",
   "voice": "cedar",
   "direction": "a psycho adult man, the giggling maniac: unhinged and gleeful, too cheerful and too fast, laughing at odd moments, thrilled by the idea of breaking things",
+  "style": [],
   "job": [
    "Break it? Yay!",
    "Fun! Fun!"
@@ -1991,7 +2096,11 @@
  {
   "id": "blood-knight--man",
   "voice": "ash",
-  "direction": "a blood knight adult man, the battle maniac: hungry for a fight, cheerful and eager, a raspy gleeful growl, sounding bored by anything that isn't combat",
+  "direction": "a blood knight adult man, the battle maniac: a strong Scottish accent, hungry for a fight, cheerful and eager, a raspy gleeful growl, bored by anything that isn't combat",
+  "style": [
+   "scottish",
+   "raspy"
+  ],
   "job": [
    "Boring. Fight after?",
    "Fine. Then fight."
@@ -2030,7 +2139,8 @@
  {
   "id": "masochist--man",
   "voice": "cedar",
-  "direction": "a masochist adult man, the guy who loves pain: bright and breathless, cheery and eager, gasping with delight at pain and hard work, a little too excited",
+  "direction": "a masochist adult man, the guy who loves pain: cheery and eager, gasping with delight at pain and hard work, a little too excited about bruises",
+  "style": [],
   "job": [
    "The hard one!",
    "Heavy? Good!"
@@ -2058,18 +2168,21 @@
    "eager, volunteering loudly, hand up",
    "grateful, then curiously eager",
    "excited, delighted by the weight",
-   "an eager, bright hum",
-   "a giddy, bright laugh",
+   "an eager, cheerful hum",
+   "a giddy, cheerful laugh",
    "a pouty, unconvincing huff",
    "a thrilled, breathless 'Ooh!'",
    "a pained gasp that sounds almost happy",
-   "an eager, bright battle shout"
+   "an eager, cheerful battle shout"
   ]
  },
  {
   "id": "affably-evil--man",
   "voice": "echo",
-  "direction": "an affably evil adult man, the charming villain: warm, gracious and very polite, unhurried and friendly, with a pleasant chill hidden under every kind word",
+  "direction": "an affably evil adult man, the charming villain: a posh British accent, warm, gracious and very polite, unhurried and friendly, a pleasant chill under every kind word",
+  "style": [
+   "posh-uk"
+  ],
   "job": [
    "A pleasure.",
    "Leave it."
@@ -2108,7 +2221,11 @@
  {
   "id": "vengeful--man",
   "voice": "ash",
-  "direction": "a vengeful adult man, the grudge-holder: cold and hard, slow clipped raspy words, a grudge simmering under a flat calm, keeping score of every slight",
+  "direction": "a vengeful adult man, the grudge-holder: a strong Russian accent, cold and hard, slow clipped raspy words, a grudge simmering under a flat calm, keeping score",
+  "style": [
+   "russian",
+   "raspy"
+  ],
   "job": [
    "Noted.",
    "I'll remember."
@@ -2148,6 +2265,7 @@
   "id": "control-freak--man",
   "voice": "echo",
   "direction": "a control freak adult man, the bossy organizer: tight, fussy and fast, an impatient sigh at every mess, giving orders, needing everything just so",
+  "style": [],
   "job": [
    "My way.",
    "Give. I'll plan."
@@ -2186,7 +2304,10 @@
  {
   "id": "trickster--man",
   "voice": "cedar",
-  "direction": "a trickster adult man, the prankster: sly and playful, bouncy, giggling between words, a mischievous sing-song lilt, clearly up to something",
+  "direction": "a trickster adult man, the prankster: a strong Cockney accent, sly and playful, giggling between words, a mischievous sing-song lilt, clearly up to something",
+  "style": [
+   "cockney"
+  ],
   "job": [
    "Sure~ Hee hee.",
    "Nothing funny!"
@@ -2226,6 +2347,7 @@
   "id": "schemer--man",
   "voice": "echo",
   "direction": "a schemer adult man, the patient plotter: genial and pleasant, unhurried, a knowing smile, a polite little laugh that hides constant calculation",
+  "style": [],
   "job": [
    "Of course.",
    "Happy to."
@@ -2265,6 +2387,7 @@
   "id": "manipulator--man",
   "voice": "echo",
   "direction": "a manipulator adult man, the smooth-talking puppet master: agreeable and flattering, warm on the surface and cold underneath, calm and measured, every word chosen to please",
+  "style": [],
   "job": [
    "You're so right.",
    "A favor, though?"
@@ -2304,6 +2427,7 @@
   "id": "smug--man",
   "voice": "cedar",
   "direction": "a smug adult man, the self-satisfied smartass: pleased with himself, a chuckle before lines, drawling slowly over his own cleverness, sure he's the smartest here",
+  "style": [],
   "job": [
    "Obviously.",
    "Easy. Watch."
@@ -2342,7 +2466,10 @@
  {
   "id": "rogue--man",
   "voice": "echo",
-  "direction": "a rogue adult man, the charming thief: easy and relaxed, a grin and a wink in every word, a low playful laugh, always eyeing anything valuable",
+  "direction": "a rogue adult man, the charming Cockney thief: a strong Cockney accent, easy and relaxed, a grin and a wink in every word, a low playful laugh, eyeing anything valuable",
+  "style": [
+   "cockney"
+  ],
   "job": [
    "What's it worth?",
    "Easy money."
@@ -2381,7 +2508,8 @@
  {
   "id": "flatterer--man",
   "voice": "cedar",
-  "direction": "a flatterer adult man, the fawning yes-man: gushing and eager, overly bright, praising every choice, a nervous agreeable laugh after every line",
+  "direction": "a flatterer adult man, the fawning yes-man: gushing and eager, overly cheerful, praising every choice, a nervous agreeable laugh after every line",
+  "style": [],
   "job": [
    "Brilliant choice!",
    "So wise!"
@@ -2403,7 +2531,7 @@
    "attack": "Hyah!"
   },
   "cues": [
-   "gushing and much too bright",
+   "gushing and much too cheerful",
    "fawning, fast and eager",
    "over the top praise, rushing",
    "fawning, eager, nodding along",
@@ -2420,7 +2548,8 @@
  {
   "id": "two-faced--man",
   "voice": "echo",
-  "direction": "a two-faced adult man, the sweet gossip: sugary and bright to your face, giggling, then let a snide, nosy edge slip out whenever others come up",
+  "direction": "a two-faced adult man, the sweet gossip: sugary and cheerful to your face, giggling, then a snide, nosy edge slips out whenever others come up",
+  "style": [],
   "job": [
    "Anything for you!",
    "They said no?"
@@ -2442,7 +2571,7 @@
    "attack": "Hah!"
   },
   "cues": [
-   "sugary sweet, too bright",
+   "sugary sweet, too cheerful",
    "sweet, then a snide drop",
    "nosy, eager for gossip",
    "sweet, then sly and conspiratorial",
@@ -2459,7 +2588,11 @@
  {
   "id": "smooth-talker--man",
   "voice": "echo",
-  "direction": "a smooth talker adult man, the silver-tongued salesman: warm, friendly and quick, calling everyone 'friend', an easy salesman's laugh, always closing a deal",
+  "direction": "a smooth talker adult man, the market-stall salesman: a strong Cockney accent, speaking REALLY, REALLY FAST, like an auctioneer, cramming the words together at double speed, all friendly charm",
+  "style": [
+   "cockney",
+   "very-fast"
+  ],
   "job": [
    "Deal, friend.",
    "Done, friend."
@@ -2498,7 +2631,11 @@
  {
   "id": "heartless-sellsword--man",
   "voice": "ash",
-  "direction": "a heartless sellsword adult man, the cold mercenary: flat, dry and raspy, clipped businesslike words, no warmth at all, bored by anything but the price",
+  "direction": "a heartless sellsword adult man, the cold mercenary: a strong Russian accent, flat, dry and raspy, clipped businesslike words, no warmth at all, bored by anything but the price",
+  "style": [
+   "russian",
+   "raspy"
+  ],
   "job": [
    "Price first.",
    "Pay up front."
@@ -2537,7 +2674,10 @@
  {
   "id": "mercenary-professional--man",
   "voice": "echo",
-  "direction": "a mercenary professional adult man, the calm hired pro: matter-of-fact and steady, crisp businesslike words, no fuss and no feelings, all about the job and the terms",
+  "direction": "a mercenary professional adult man, the calm hired pro: as if smoking a cigarette while talking, low, dry and lazy, a smoker's rasp, all about the job and the terms",
+  "style": [
+   "smoker"
+  ],
   "job": [
    "Understood.",
    "Terms accepted."
@@ -2577,6 +2717,7 @@
   "id": "miser--man",
   "voice": "cedar",
   "direction": "a miser adult man, the penny-pincher: pinched and stingy, quick clipped words, a fretful tut at every cost, horrified by waste, thrilled by anything free",
+  "style": [],
   "job": [
    "Who's paying?",
    "Don't waste it!"
@@ -2615,7 +2756,8 @@
  {
   "id": "kanedere--man",
   "voice": "cedar",
-  "direction": "a kanedere adult man, the gold digger: sweet only when money is near, brightening the moment coin comes up, quick and calculating, an eager laugh at anything valuable",
+  "direction": "a kanedere adult man, the gold digger: sweet only when money is near, perking up the moment coin comes up, calculating, an eager laugh at anything valuable",
+  "style": [],
   "job": [
    "How much?",
    "With a bonus!"
@@ -2638,7 +2780,7 @@
   },
   "cues": [
    "flat, then eager on 'much?'",
-   "sweet and greedy, bright on 'bonus'",
+   "sweet and greedy, cheerful on 'bonus'",
    "hopeful, greedy lift on 'Treasure'",
    "flirty and calculating, a wink",
    "a long greedy 'Ooh'",
@@ -2654,7 +2796,10 @@
  {
   "id": "freeloader--man",
   "voice": "cedar",
-  "direction": "a freeloader adult man, the shameless moocher: cheerful, lazy and easygoing, a breezy laugh, drawling hopefully whenever he asks for something free",
+  "direction": "a freeloader adult man, the shameless moocher: a strong Cockney accent, cheerful, lazy and easygoing, a cheeky laugh, drawling hopefully whenever he asks for something free",
+  "style": [
+   "cockney"
+  ],
   "job": [
    "Feed me?",
    "Lend a coin?"
@@ -2693,7 +2838,10 @@
  {
   "id": "opportunist--man",
   "voice": "echo",
-  "direction": "an opportunist adult man, the turncoat: friendly but calculating, quick to agree, calling you 'Chief', an easy chuckle, always weighing which side is winning",
+  "direction": "an opportunist adult man, the turncoat: a strong Cockney accent, friendly but calculating, quick to agree, calling you 'Chief', an easy chuckle, always weighing which side is winning",
+  "style": [
+   "cockney"
+  ],
   "job": [
    "Sure, Chief.",
    "Pays well?"
@@ -2732,7 +2880,11 @@
  {
   "id": "slacker--man",
   "voice": "ash",
-  "direction": "a slacker adult man, the lazy bum: drowsy and unbothered, yawning while you speak, dragging every word out as slowly as possible, dodging any work",
+  "direction": "a slacker adult man, the lazy bum: a strong Southern drawl, drowsy and unbothered, yawning, speaking very slowly, drawing out every word, dodging any work",
+  "style": [
+   "southern",
+   "slow"
+  ],
   "job": [
    "Ugh. Must I?",
    "Later..."
@@ -2771,7 +2923,11 @@
  {
   "id": "laid-back--man",
   "voice": "echo",
-  "direction": "a laid-back adult man, the chill surfer type: relaxed and carefree, slow and cheerful, a lazy warm chuckle, never in a hurry, telling everyone to take it easy",
+  "direction": "a laid-back adult man, the easygoing country boy: a strong Southern drawl, relaxed and carefree, speaking very slowly, drawing out every word, a lazy warm chuckle",
+  "style": [
+   "southern",
+   "slow"
+  ],
   "job": [
    "Sure. No rush.",
    "Sure. Eventually."
@@ -2810,7 +2966,10 @@
  {
   "id": "nemuidere--man",
   "voice": "ash",
-  "direction": "a nemuidere adult man, the always-sleepy type: half asleep, yawning before speaking, slow and drowsy, words stretching out lazily, barely awake",
+  "direction": "a nemuidere adult man, the always-sleepy type: half asleep, yawning before speaking, speaking very slowly, drawing out every word, barely awake",
+  "style": [
+   "slow"
+  ],
   "job": [
    "Mm... okay...",
    "After a nap..."
@@ -2849,7 +3008,11 @@
  {
   "id": "drunkard--man",
   "voice": "ash",
-  "direction": "a drunkard adult man, the merry tavern drunk: sloshed and loose, slurring your words, pitch wobbling, a hiccup now and then, a big boozy raspy laugh",
+  "direction": "a drunkard adult man, the merry tavern drunk: a strong Scottish accent, sloshed and loose, slurring the words, pitch wobbling, a hiccup now and then, a big raspy laugh",
+  "style": [
+   "scottish",
+   "raspy"
+  ],
   "job": [
    "One more drink!",
    "Sure, why not!"
@@ -2889,6 +3052,7 @@
   "id": "zealot--man",
   "voice": "ash",
   "direction": "a zealot adult man, the fanatic preacher: fervent and intense, preaching every word, urgent and burning with certainty, rising toward a shout at the end of lines",
+  "style": [],
   "job": [
    "If gods will!",
    "I'll pray."
@@ -2914,7 +3078,7 @@
    "solemn and devout, steady",
    "preaching, rising to an ecstatic shout",
    "intense and urgent, insisting",
-   "a passionate blessing, booming",
+   "a passionate blessing, loud",
    "reverent and fervent, slow",
    "a low, devout hum",
    "a fervent, joyful laugh",
@@ -2928,6 +3092,7 @@
   "id": "knight-templar--man",
   "voice": "ash",
   "direction": "a knight templar adult man, the merciless holy judge: stern, slow and certain, cold righteous conviction, each word a judgment handed down",
+  "style": [],
   "job": [
    "It is right.",
    "Justly done."
@@ -2967,6 +3132,7 @@
   "id": "crusader--man",
   "voice": "ash",
   "direction": "a crusader adult man, the holy warrior: rousing and devout, loud and fiery, rallying the troops, every line like a battle cry for the faith",
+  "style": [],
   "job": [
    "For the faith!",
    "The gods watch!"
@@ -2992,7 +3158,7 @@
    "devout and firm, ringing",
    "a ROARING battle cry",
    "rallying the troops, loud",
-   "warm and booming, a blessing",
+   "warm and loud, a blessing",
    "fired up, loud on 'harder!'",
    "a strong, ready grunt",
    "a hearty, rousing laugh",
@@ -3006,6 +3172,7 @@
   "id": "saint--man",
   "voice": "cedar",
   "direction": "a saint adult man, the serene holy man: calm, warm and gentle, kind in every word, with a sly earthy chuckle slipping out now and then",
+  "style": [],
   "job": [
    "Gladly.",
    "Of course."
@@ -3045,6 +3212,7 @@
   "id": "obsessive--man",
   "voice": "cedar",
   "direction": "an obsessive adult man, the fixated collector: intense and urgent, fast, circling back to the one thing you want, a tight eager breath before each line",
+  "style": [],
   "job": [
    "Any out there?",
    "Then we search."
@@ -3084,6 +3252,7 @@
   "id": "honor-bound--man",
   "voice": "ash",
   "direction": "an honor-bound adult man, the oath-keeper: stiff, slow and grave, precise formal words, a solemn promise in every line, utterly serious",
+  "style": [],
   "job": [
    "My word.",
    "To the end."
@@ -3123,6 +3292,7 @@
   "id": "superstitious--man",
   "voice": "cedar",
   "direction": "a superstitious adult man, the omen-reader: worried and jittery, quick and fretful, a nervous breath before speaking, jumping at every sign of bad luck",
+  "style": [],
   "job": [
    "Knock wood!",
    "Lucky day?"
@@ -3162,6 +3332,7 @@
   "id": "coward--man",
   "voice": "cedar",
   "direction": "a coward adult man, the yellow-bellied runner: shaky and panicky, rushing your words, a gulp before speaking, always looking for the way out",
+  "style": [],
   "job": [
    "Dangerous? No?",
    "Nobody shooting?"
@@ -3200,7 +3371,10 @@
  {
   "id": "nervous-wreck--man",
   "voice": "cedar",
-  "direction": "a nervous wreck adult man, the anxious mess: jittery and breathless, stuttering and rushing your words, jumping at every sound, sure the worst will happen",
+  "direction": "a nervous wreck adult man, the anxious mess: speaking REALLY, REALLY FAST, like an auctioneer, cramming the words together at double speed, stuttering, sure the worst will happen",
+  "style": [
+   "very-fast"
+  ],
   "job": [
    "O-okay...",
    "Now? Okay, okay!"
@@ -3239,7 +3413,8 @@
  {
   "id": "braggart--man",
   "voice": "ash",
-  "direction": "a braggart adult man, the boastful blowhard: loud and puffed up, booming and pleased with himself, a bellowing laugh after each of his own claims",
+  "direction": "a braggart adult man, the boastful blowhard: loud and puffed up, very pleased with himself, a bellowing laugh after each of his own claims",
+  "style": [],
   "job": [
    "Easy! For me!",
    "You need me!"
@@ -3261,14 +3436,14 @@
    "attack": "Hraah!"
   },
   "cues": [
-   "boastful and booming, chest puffed out",
+   "boastful and loud, chest puffed out",
    "a bellowing laugh, smug",
    "grand and reassuring, chest out",
    "boasting loudly, very sure",
    "a big laugh, self-satisfied",
    "puffed up and grand",
    "a loud, puffed-up hum",
-   "a booming, boastful laugh",
+   "a loud, boastful laugh",
    "an offended, puffed-up huff",
    "a startled, loud 'Eh?!'",
    "a high, surprised yelp that breaks the act",
@@ -3279,6 +3454,7 @@
   "id": "paper-tiger--man",
   "voice": "ash",
   "direction": "a paper tiger adult man, the all-bark-no-bite tough guy: blustering and threatening, loud big talk, then a nervous crack in the voice the moment he's pushed",
+  "style": [],
   "job": [
    "Don't push me!",
    "Fine! Tough!"
@@ -3317,7 +3493,8 @@
  {
   "id": "cloudcuckoolander--man",
   "voice": "cedar",
-  "direction": "a cloudcuckoolander adult man, the cheerful weirdo: odd and sunny, sing-song and wandering, unhurried, drifting off-topic with a bright little laugh",
+  "direction": "a cloudcuckoolander adult man, the cheerful weirdo: odd and sunny, sing-song and wandering, unhurried, drifting off-topic with a happy little laugh",
+  "style": [],
   "job": [
    "The rock agrees!",
    "Spoons, okay!"
@@ -3357,6 +3534,7 @@
   "id": "chuunibyou--man",
   "voice": "cedar",
   "direction": "a chuunibyou adult man, the edgy dark-lord wannabe: drop into a deep, dramatic villain voice for the grand words, then snap back to a normal cheerful tone",
+  "style": [],
   "job": [
    "Fate accepts!",
    "The Dark rises!"
@@ -3379,8 +3557,8 @@
   },
   "cues": [
    "deep dark villain voice, grand",
-   "dramatic and booming, then a giggle",
-   "a dramatic, booming declaration",
+   "dramatic and loud, then a giggle",
+   "a dramatic, loud declaration",
    "grand, then casual on 'Snacks?'",
    "dramatic and dark, gasping",
    "grand and triumphant, arms raised",
@@ -3395,7 +3573,11 @@
  {
   "id": "mad-scientist--man",
   "voice": "cedar",
-  "direction": "a mad scientist adult man: manic and brilliant, quick, cackling, rushing ideas out, pitch shooting up whenever something excites you",
+  "direction": "a mad scientist adult man: a strong Russian accent, manic and brilliant, speaking REALLY, REALLY FAST, like an auctioneer, cramming the words together at double speed, cackling",
+  "style": [
+   "russian",
+   "very-fast"
+  ],
   "job": [
    "Excellent!",
    "Hand it over!"
@@ -3434,7 +3616,11 @@
  {
   "id": "wild-barbarian--man",
   "voice": "ash",
-  "direction": "a wild barbarian adult man: loud, raspy and untamed, short shouted bursts, grunting between words, joyful and wild, a roaring laugh",
+  "direction": "a wild barbarian adult man: a strong Scottish accent, loud, raspy and untamed, short barked bursts, grunting between words, joyful and wild, a roaring laugh",
+  "style": [
+   "scottish",
+   "raspy"
+  ],
   "job": [
    "Hm! Meat after!",
    "Ha! Fast!"
@@ -3473,7 +3659,11 @@
  {
   "id": "delinquent--man",
   "voice": "ash",
-  "direction": "a delinquent adult man, the yankee street punk: slouching and cocky, a lazy raspy drawl, bored and defiant, a sharp edge the moment he's riled",
+  "direction": "a delinquent adult man, the street punk: a strong Cockney accent, slouching and cocky, a lazy raspy drawl, bored and defiant, a sharp edge the moment he's riled",
+  "style": [
+   "cockney",
+   "raspy"
+  ],
   "job": [
    "Yeah, yeah.",
    "Ugh. No extra."
@@ -3512,7 +3702,11 @@
  {
   "id": "loose-cannon--man",
   "voice": "echo",
-  "direction": "a loose cannon adult man, the hothead: explosive and impatient, fast and loud, cutting people off, words fired off all at once",
+  "direction": "a loose cannon adult man, the hothead: a strong Australian accent, explosive and impatient, speaking REALLY, REALLY FAST, like an auctioneer, cramming the words together at double speed",
+  "style": [
+   "australian",
+   "very-fast"
+  ],
   "job": [
    "Going! Now!",
    "Done talking? Go!"
@@ -3552,6 +3746,7 @@
   "id": "mood-swinger--man",
   "voice": "cedar",
   "direction": "a mood swinger adult man, the drama queen: wildly changeable, swinging from loud laughter to sulking mid-line, huge jumps in pitch and energy",
+  "style": [],
   "job": [
    "Yes! ...Ugh.",
    "Ugh. No, yes!"
@@ -3578,7 +3773,7 @@
    "excited, then a sudden gloomy drop",
    "whiny and dramatic, then fine",
    "overjoyed, a sob in it",
-   "screaming with joy, voice cracking high",
+   "shouting with joy, voice cracking high",
    "a moody, questioning hum",
    "a huge, sudden laugh",
    "a sulky, dramatic huff",
@@ -3590,7 +3785,10 @@
  {
   "id": "gambler--man",
   "voice": "echo",
-  "direction": "a gambler adult man, the reckless card sharp: restless and grinning, quick, a gleeful chuckle, every line sounding like he's placing a bet",
+  "direction": "a gambler adult man, the reckless card sharp: a strong Cockney accent, restless and grinning, a gleeful chuckle, every line sounding like he's placing a bet",
+  "style": [
+   "cockney"
+  ],
   "job": [
    "Bet I'm first.",
    "Double or nothing!"
@@ -3629,7 +3827,10 @@
  {
   "id": "dumb-muscle--man",
   "voice": "ash",
-  "direction": "a dumb muscle adult man, the big brute: speak slowly and simply in short heavy words, earnest and proud of your strength, a big dopey laugh",
+  "direction": "a dumb muscle adult man, the big brute: speaking very slowly, drawing out every word, short heavy words, earnest and proud of his strength, a big dopey laugh",
+  "style": [
+   "slow"
+  ],
   "job": [
    "Me lift.",
    "Smash? Okay."
@@ -3669,6 +3870,7 @@
   "id": "lecher--man",
   "voice": "echo",
   "direction": "a lecher adult man, the shameless flirt who ogles everyone: openly admiring, lingering on every compliment, an appreciative low chuckle",
+  "style": [],
   "job": [
    "Gladly, gorgeous.",
    "Nice arms."
@@ -3707,7 +3909,10 @@
  {
   "id": "lusty--man",
   "voice": "ash",
-  "direction": "a lusty adult man, the bawdy party guy: loud, frank and hearty, enjoying every word about food, drink and fun, a big laugh after almost every line",
+  "direction": "a lusty adult man, the bawdy party guy: a strong Southern accent, loud, frank and hearty, enjoying every word about food, drink and fun, a big laugh after almost every line",
+  "style": [
+   "southern"
+  ],
   "job": [
    "Then drinks!",
    "Then a feast!"
@@ -3730,7 +3935,7 @@
   },
   "cues": [
    "hearty and eager, loud on 'drinks!', licking his lips",
-   "a big laugh, booming on 'feast!'",
+   "a big laugh, loud on 'feast!'",
    "eager and frank, hungry on 'food'",
    "bawdy and loud, a wink in 'Fun'",
    "a hearty laugh, delighted, chest-deep",
@@ -3746,7 +3951,10 @@
  {
   "id": "casanova--man",
   "voice": "echo",
-  "direction": "a casanova adult man, the smooth seducer: low, slow and confident, unhurried, a warm seductive smile in every word, calling everyone 'love'",
+  "direction": "a casanova adult man, the smooth seducer: low and confident, speaking very slowly, drawing out every word, a warm seductive smile in every word, calling everyone 'love'",
+  "style": [
+   "slow"
+  ],
   "job": [
    "For you, love.",
    "Easy, love."
@@ -3786,6 +3994,7 @@
   "id": "yottadere--man",
   "voice": "ash",
   "direction": "a yottadere adult man, the affectionate drunk: tipsy and giggly, slurring a little, calling everyone 'honey', playful, a hiccupy laugh between words",
+  "style": [],
   "job": [
    "Sure, honey!",
    "One more drink!"
@@ -3825,6 +4034,7 @@
   "id": "kekkondere--man",
   "voice": "cedar",
   "direction": "a kekkondere adult man, the guy already planning the wedding: lovestruck and dreamy, sighing happily, rushing with excitement about your future together",
+  "style": [],
   "job": [
    "Anything, dear!",
    "Like newlyweds!"
@@ -3863,7 +4073,8 @@
  {
   "id": "shameless-flirt--man",
   "voice": "cedar",
-  "direction": "a shameless flirt adult man, the teasing charmer: playful, bright and cheeky, a wink in every word, calling you 'cutie', laughing to make you blush",
+  "direction": "a shameless flirt adult man, the teasing charmer: playful and cheeky, a wink in every word, calling you 'cutie', laughing to make you blush",
+  "style": [],
   "job": [
    "For you, cutie.",
    "Watch me, cutie."
@@ -3892,7 +4103,7 @@
    "delighted and teasing, sing-song",
    "teasing, stretching 'Blushing' slowly",
    "a flirty, inviting hum",
-   "a cheeky, bright giggle",
+   "a cheeky, cheerful giggle",
    "a playful, dismissive scoff",
    "a flirty, surprised 'Oh!'",
    "a dramatic, playful 'Ouch!'",
@@ -3903,6 +4114,7 @@
   "id": "secret-pervert--man",
   "voice": "echo",
   "direction": "a secret pervert adult man, the prim closet pervert: prim, polite and proper, then a flustered rush, a cough and a far too fast change of subject",
+  "style": [],
   "job": [
    "Certainly. Ahem.",
    "Very proper."
@@ -3941,7 +4153,10 @@
  {
   "id": "cynic--man",
   "voice": "ash",
-  "direction": "a cynic adult man, the jaded skeptic: dry and doubtful, slow, a tired raspy scoff before speaking, unimpressed by any offer or promise",
+  "direction": "a cynic adult man, the jaded skeptic: as if smoking a cigarette while talking, low, dry and lazy, a smoker's rasp, a tired scoff before speaking, unimpressed by anything",
+  "style": [
+   "smoker"
+  ],
   "job": [
    "What's the catch?",
    "Won't help."
@@ -3980,7 +4195,10 @@
  {
   "id": "deadpan-snarker--man",
   "voice": "echo",
-  "direction": "a deadpan snarker adult man, the sarcastic straight face: completely flat and dry, no emotion at all, a slow sardonic drag on words he doesn't mean",
+  "direction": "a deadpan snarker adult man, the sarcastic straight face: as if smoking a cigarette while talking, low, dry and lazy, a smoker's rasp, completely flat, sardonic",
+  "style": [
+   "smoker"
+  ],
   "job": [
    "Great.",
    "Oh, wonderful."
@@ -4019,7 +4237,11 @@
  {
   "id": "curmudgeon--man",
   "voice": "ash",
-  "direction": "a curmudgeon adult man, the crotchety old man: grumbling, slow and long-winded, a raspy old voice, long sighs, sure everything was better in the old days",
+  "direction": "a curmudgeon adult man, the crotchety old man: a strong Scottish accent, grumbling and long-winded, a raspy old voice, long sighs, sure everything was better in the old days",
+  "style": [
+   "scottish",
+   "raspy"
+  ],
   "job": [
    "In my day...",
    "Hmph. Fine."
@@ -4058,7 +4280,10 @@
  {
   "id": "shundere--man",
   "voice": "ash",
-  "direction": "a shundere adult man, the gloomy melancholic: low, slow and sighing, gloomy and resigned, a tired sigh before most lines, expecting small things to go wrong",
+  "direction": "a shundere adult man, the gloomy melancholic: low and sighing, speaking very slowly, drawing out every word, gloomy and resigned, expecting small things to go wrong",
+  "style": [
+   "slow"
+  ],
   "job": [
    "Okay... fine.",
    "It'll rain."
@@ -4097,7 +4322,11 @@
  {
   "id": "tough-survivor--man",
   "voice": "ash",
-  "direction": "a tough survivor adult man, the weathered veteran: dry, wry and raspy, short and unbothered, steady and plain, like he has lived through far worse",
+  "direction": "a tough survivor adult man, the weathered outback veteran: a strong Australian accent, dry, wry and raspy, short and unbothered, like he has lived through far worse",
+  "style": [
+   "australian",
+   "raspy"
+  ],
   "job": [
    "Done worse.",
    "Need nothing."
@@ -4136,7 +4365,8 @@
  {
   "id": "stepford-smiler--man",
   "voice": "cedar",
-  "direction": "a stepford smiler adult man, the guy smiling through the pain: VERY bright and a bit too fast, smiling hard through every word, a brittle laugh close to cracking",
+  "direction": "a stepford smiler adult man, the guy smiling through the pain: VERY cheerful and a bit too fast, smiling hard through every word, a brittle laugh close to cracking",
+  "style": [],
   "job": [
    "Sure! I'm great!",
    "Love it! Fine!"
@@ -4158,24 +4388,28 @@
    "attack": "Hah!"
   },
   "cues": [
-   "too bright, forced cheer, much too fast",
+   "too cheerful, forced cheer, much too fast",
    "too fast, smiling hard on 'Fine!'",
    "brittle cheer, a tiny crack on 'fine'",
-   "forced and too fast, each word bright",
-   "too bright, a brittle laugh after",
+   "forced and too fast, each word cheerful",
+   "too cheerful, a brittle laugh after",
    "startled, then a forced, shaky cheer",
-   "a bright, forced little hum",
-   "a brittle, too-bright laugh",
+   "a cheerful, forced little hum",
+   "a brittle, too-cheerful laugh",
    "a sudden flat hum, cheer dropped",
-   "a forced, bright 'Oh!'",
+   "a forced, cheerful 'Oh!'",
    "a pained yelp turned into a laugh",
-   "a bright, forced effort shout"
+   "a cheerful, forced effort shout"
   ]
  },
  {
   "id": "death-seeker--man",
   "voice": "ash",
-  "direction": "a death seeker adult man, the man with nothing to lose: calm, slow and hollow, no fear and no hurry, a dull even tone that cares about nothing",
+  "direction": "a death seeker adult man, the man with nothing to lose: a strong Russian accent, calm and hollow, speaking very slowly, drawing out every word, no fear, caring about nothing",
+  "style": [
+   "russian",
+   "slow"
+  ],
   "job": [
    "The worst one.",
    "Dangerous? Good."
@@ -4214,7 +4448,11 @@
  {
   "id": "the-stoic--man",
   "voice": "ash",
-  "direction": "a stoic adult man, the silent soldier: grave and disciplined, slow and serious, very few words, level and unshaken, every word weighed",
+  "direction": "a stoic adult man, the silent soldier: a strong Russian accent, grave and disciplined, speaking very slowly, drawing out every word, few words, level and unshaken",
+  "style": [
+   "russian",
+   "slow"
+  ],
   "job": [
    "Understood.",
    "Beginning now."
@@ -4253,7 +4491,10 @@
  {
   "id": "consummate-professional--man",
   "voice": "echo",
-  "direction": "a consummate professional adult man, the perfect operator: precise and calm, efficient, no chatter, clipped clear words like a mission report",
+  "direction": "a consummate professional adult man, the perfect operator: a British accent, precise and calm, efficient, no chatter, clipped clear words like a mission report",
+  "style": [
+   "uk"
+  ],
   "job": [
    "Understood.",
    "Accepted. Next?"
@@ -4293,6 +4534,7 @@
   "id": "disciplinarian--man",
   "voice": "ash",
   "direction": "a disciplinarian adult man, the drill sergeant: severe and exacting, bark every order, a sharp drill-sergeant snap on every command",
+  "style": [],
   "job": [
    "Do it right!",
    "On time!"
@@ -4331,7 +4573,10 @@
  {
   "id": "perfectionist--man",
   "voice": "cedar",
-  "direction": "a perfectionist adult man, the nitpicker: picky and tight, a small fussy sigh before speaking, careful exact words, always finding what is slightly off",
+  "direction": "a perfectionist adult man, the nitpicker: a British accent, picky and tight, a small fussy sigh before speaking, careful exact words, always finding what is slightly off",
+  "style": [
+   "uk"
+  ],
   "job": [
    "Properly, then.",
    "Exactly right."
@@ -4370,7 +4615,10 @@
  {
   "id": "zen-master--man",
   "voice": "ash",
-  "direction": "a zen master adult man, the serene sage: slow, calm and unhurried, a long easy breath between lines, warm and steady, nothing can disturb him",
+  "direction": "a zen master adult man, the serene sage: speaking very slowly, drawing out every word, calm and warm, a long easy breath between lines, nothing can disturb him",
+  "style": [
+   "slow"
+  ],
   "job": [
    "All is work.",
    "Slowly. Carefully."
@@ -4410,6 +4658,7 @@
   "id": "silent-protector--man",
   "voice": "ash",
   "direction": "a silent protector adult man, the watchful bodyguard: low and steady, very few words, calm warmth with an iron edge, always guarding someone",
+  "style": [],
   "job": [
    "I'll watch.",
    "Got it."
@@ -4449,6 +4698,7 @@
   "id": "the-reliable-one--man",
   "voice": "echo",
   "direction": "a dependable adult man, the reliable one of the team: steady, warm and level, calm and plain, sure and unhurried, the voice everyone leans on in a crisis",
+  "style": [],
   "job": [
    "I've got it.",
    "Leave it."
@@ -4488,6 +4738,7 @@
   "id": "genius--man",
   "voice": "cedar",
   "direction": "a genius adult man, the arrogant prodigy: quick, sharp and confident, a bit impatient, rapid words, a small amused laugh at slower minds",
+  "style": [],
   "job": [
    "Done already.",
    "Solved it."
@@ -4514,7 +4765,7 @@
    "impatient and quick, waving you along",
    "impatient and amused, hurrying you",
    "intrigued and quick, sharp",
-   "impressed for once, brief and bright",
+   "impressed for once, brief and cheerful",
    "a quick, curious hum",
    "a small, amused laugh",
    "an impatient click of the tongue",
@@ -4527,6 +4778,7 @@
   "id": "rookie--man",
   "voice": "cedar",
   "direction": "a rookie adult man, the green new recruit: nervous and eager, quick, a hopeful lift at the end of every line, a little shaky but trying",
+  "style": [],
   "job": [
    "Me? Okay!",
    "Um, how?"
@@ -4548,11 +4800,11 @@
    "attack": "Hyaa!"
   },
   "cues": [
-   "startled 'Me?', then eager and bright",
+   "startled 'Me?', then eager and cheerful",
    "eager, then unsure on 'Um'",
    "nervous and excited, voice cracking",
    "a nervous, honest question, rising",
-   "amazed and grateful, bright on 'sir!'",
+   "amazed and grateful, cheerful on 'sir!'",
    "awed and excited, slow on 'first'",
    "a nervous, eager hum",
    "a nervous, happy giggle",
@@ -4565,7 +4817,10 @@
  {
   "id": "tease--man",
   "voice": "echo",
-  "direction": "a tease adult man, the friendly joker: playful and warm, laughing easily, ribbing you lightly, a grin in every word, never mean",
+  "direction": "a tease adult man, the friendly joker: a strong Australian accent, playful and warm, laughing easily, ribbing you lightly, a grin in every word, never mean",
+  "style": [
+   "australian"
+  ],
   "job": [
    "Miss me?",
    "Lost without me."
@@ -4604,7 +4859,10 @@
  {
   "id": "spoiled-rich--man",
   "voice": "cedar",
-  "direction": "a spoiled rich adult man, the pampered young lord: breezy, careless and bored, drawling airily, never once worried about cost or anyone else",
+  "direction": "a spoiled rich adult man, the pampered young lord: a posh British accent, breezy, careless and bored, drawling airily, never once worried about cost or anyone else",
+  "style": [
+   "posh-uk"
+  ],
   "job": [
    "Can't a servant?",
    "A nice chair?"
@@ -4643,7 +4901,10 @@
  {
   "id": "jaded--man",
   "voice": "ash",
-  "direction": "a jaded adult man, the burnt-out veteran: tired, slow and flat, a weary raspy sigh before speaking, nothing left that could surprise him",
+  "direction": "a jaded adult man, the burnt-out veteran: as if smoking a cigarette while talking, low, dry and lazy, a smoker's rasp, a weary sigh, nothing left to surprise him",
+  "style": [
+   "smoker"
+  ],
   "job": [
    "Seen it.",
    "Same as always."
@@ -4683,6 +4944,7 @@
   "id": "inudere--man",
   "voice": "cedar",
   "direction": "an inudere adult man, the loyal puppy: eager, bouncy and adoring, quick and excited, a happy laugh, desperate for praise and a pat on the head",
+  "style": [],
   "job": [
    "Yes! Watch me!",
    "Praise me?"
@@ -4710,18 +4972,21 @@
    "excited, then hopeful and high on 'good?'",
    "overjoyed and adoring, almost squealing",
    "eager and determined, chest out",
-   "an eager, alert, bright hum",
+   "an eager, alert, cheerful hum",
    "a happy, bouncy giggle",
    "a playful, puppyish growl",
    "an eager, startled 'Ah!'",
    "a sharp yelp, then brave",
-   "an eager, bright strike"
+   "an eager, cheerful strike"
   ]
  },
  {
   "id": "spendthrift--man",
   "voice": "echo",
-  "direction": "a spendthrift adult man, the shopaholic: chatty and excited, quick and bubbling over, a happy laugh about everything he could buy",
+  "direction": "a spendthrift adult man, the shopaholic: chatty and giddy, speaking REALLY, REALLY FAST, like an auctioneer, cramming the words together at double speed, a happy laugh",
+  "style": [
+   "very-fast"
+  ],
   "job": [
    "Paid soon?",
    "Shopping time!"
@@ -4746,10 +5011,10 @@
    "eager and hopeful, fast",
    "excited and bubbly, thrilled",
    "hopeful and eager, voice lifting",
-   "excited and generous, fast and bright",
+   "excited and generous, fast and cheerful",
    "thrilled and bubbly, a laugh",
    "excited and happy, hard on 'New'",
-   "an excited, bright hum",
+   "an excited, cheerful hum",
    "a bubbly, happy laugh",
    "a disappointed, long whine",
    "an excited, greedy 'Ooh!'",
@@ -4761,6 +5026,7 @@
   "id": "glutton--man",
   "voice": "ash",
   "direction": "a glutton adult man, the bottomless stomach: always hungry, slow and greedy, talking as if chewing, a happy hungry rumble and a satisfied laugh",
+  "style": [],
   "job": [
    "Food after?",
    "Pass the bread."
@@ -4799,7 +5065,10 @@
  {
   "id": "by-the-book--man",
   "voice": "echo",
-  "direction": "a by-the-book adult man, the rule-following soldier: stiff and proper, formal and correct, clear clipped words, snapping 'sir' like a salute",
+  "direction": "a by-the-book adult man, the rule-following soldier: a British accent, stiff and proper, formal and correct, clear clipped words, snapping 'sir' like a salute",
+  "style": [
+   "uk"
+  ],
   "job": [
    "Yes, sir!",
    "As ordered, sir."
@@ -4838,7 +5107,10 @@
  {
   "id": "thrill-seeker--man",
   "voice": "cedar",
-  "direction": "a thrill-seeker adult man, the adrenaline junkie: restless and bold, quick and eager, breathless with excitement, a reckless laugh",
+  "direction": "a thrill-seeker adult man, the adrenaline junkie: a strong Australian accent, restless and bold, eager and excited, laughing recklessly, always ready for the next danger",
+  "style": [
+   "australian"
+  ],
   "job": [
    "Dangerous? Yes!",
    "Something wild?"
