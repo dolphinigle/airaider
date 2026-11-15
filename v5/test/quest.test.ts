@@ -431,7 +431,7 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
     expect(JOBS.Infirmary![1]).toMatchObject({ kind: 'patient', max: 2 });
     expect(JSON.stringify(treeOf('Infirmary')).match(/slot1"/g)).toHaveLength(1); // 1 slot + one copy node
     const [, pat, other] = s.roster.mercs; // no Doctor: a Patient heals a share of an injury a week alone (Open details)
-    const inj = (name: string, week: number) => ({ name, attr: 'CON' as const, wp: 0, week });
+    const inj = (name: string, week: number) => ({ name, attr: 'CON' as const, week });
     pat!.injuries = [inj('Old Wound', 1), inj('New Wound', 2)];
     other!.injuries = [inj('Limp', 1)];
     const ev: GameEvent[] = [];

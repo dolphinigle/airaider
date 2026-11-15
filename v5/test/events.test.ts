@@ -22,7 +22,7 @@ function mid(seed = 1, week = 40): GameState {
   ['Farm', 'Pasture', "Hunter's Lodge", 'Mine', 'Workshop', 'Tailor', 'Smithy', 'Alchemy Lab', 'Kitchen', 'Shrine', 'Laboratory',
     'Bathhouse', 'Mess Hall', 'Tavern', 'Laundry', 'Infirmary', 'Inn', 'Market'].forEach((b, i) => { s.base.buildings[b] = makeBuilding(b, 10 + i); });
   for (const b of Object.keys(s.base.buildings)) s.base.output[b] = 2;
-  s.roster.mercs[0]!.injuries.push({ name: 'Bruised', attr: 'CON', wp: 0, week: 1 });
+  s.roster.mercs[0]!.injuries.push({ name: 'Bruised', attr: 'CON', week: 1 });
   s.events.keysDone = ['key.inn', 'key.market']; // D-0603: a mid-game base's key events fired long ago
   return s;
 }
@@ -160,7 +160,7 @@ describe('D-0406: the director schedule', () => {
       for (const good of [false, true]) {
         const e = pickEvent(s, good, new Set(), false)!;
         if (e.effect.kind === 'output') expect(e.effect.building, e.id).toBe('Work Yard');
-        expect(['drain', 'free', 'washedRoad', 'quietRoad', 'surgeon']).not.toContain(e.effect.kind);
+        expect(['drain', 'free', 'washedRoad', 'quietRoad']).not.toContain(e.effect.kind);
       }
     }
   });
@@ -425,28 +425,9 @@ describe('D-0406: Market and Inn events', () => {
     expect(base.roster.tickets.length - t0).toBe(P.quest.innRecruits);
     expect(quiet.roster.tickets.length).toBe(t0);
   });
-  it('Visiting Surgeon: the Infirmary heals ×2', () => {
-    const heal = (event?: string): number => { // injury work points put in this week, across the injuries (a healed one counts whole)
-      const s = newGame({ seed: 3 });
-      s.gold = 1e6; // D-0662: the treatment fees paid, so the heals measure the work alone
-      s.base.buildings.Infirmary = makeBuilding('Infirmary', 6);
-      const [doc, pat] = s.roster.mercs as [Merc, Merc];
-      pat.level = 20;
-      for (let i = 0; i < 3; i++) pat.injuries.push({ name: `Bruise ${i}`, attr: 'CON', wp: 0, week: 1 });
-      s.base.buildings.Infirmary.jobs[0]!.workers = [doc.id];
-      s.base.buildings.Infirmary.jobs[1]!.workers = [pat.id];
-      if (event) force(s, event);
-      runHomeWork(s, [], []);
-      const m = s.roster.mercs[1]!, need = P.roster.healWpBase + P.roster.healWpPerLevel * m.level;
-      return (3 - m.injuries.length) * need + (m.injuries[0]?.wp ?? 0);
-    };
-    const base = heal();
-    expect(base).toBeGreaterThan(0);
-    expect(heal('infirmary.surgeon')).toBeCloseTo(base * 2);
-  });
-  it('the Market events need a Market; Quiet Road needs a staffed Inn; the Surgeon needs someone hurt', () => {
+  it('the Market events need a Market; Quiet Road needs a staffed Inn', () => {
     const s = newGame({ seed: 1 });
-    for (let i = 0; i < 300; i++) { s.rng = seedRng(i + 1); for (const good of [false, true]) expect(['washedRoad', 'quietRoad', 'surgeon']).not.toContain(pickEvent(s, good, new Set(), false)!.effect.kind); }
+    for (let i = 0; i < 300; i++) { s.rng = seedRng(i + 1); for (const good of [false, true]) expect(['washedRoad', 'quietRoad']).not.toContain(pickEvent(s, good, new Set(), false)!.effect.kind); }
     // restockMarket is unchanged by an event on its own (the hook filters it in nextWeekQuest)
     expect(restockMarket(mid(1, 20)).length).toBeGreaterThan(0);
   });

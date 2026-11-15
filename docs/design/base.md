@@ -48,7 +48,7 @@ The Contracts Office unlocks the weekly [board](requests.md) of Supply, Merc loa
 | Morale | Mess Hall | Server (Cooking, 1) | Food: raw vegetables |
 | Morale | Tavern | Barkeep (Lore, 1) | Drink: water |
 | Morale | Laundry | Launderer (Tailoring, 1) | Clothing: linen |
-| Morale | Infirmary | Doctor (Doctor, 1) + Patient (injured merc, 2) | Medicine: herbs; heals injuries |
+| Morale | Infirmary | Doctor (Doctor, 1) + Patient (injured merc, 2) | Medicine: herbs; a bed heals one injury a week for its fee |
 | Morale | Common Room | Entertainer (Artistry, 4) | Entertainment: the Common Room |
 | Morale | Dormitory | none | 4 rooms |
 | Captives | Captive Quarters | none | 2 cells, one thrall each (the few, D-0428) |
@@ -100,7 +100,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 ### Special effects (the essentials only in v5)
 
 - **Library:** Prestige and research open once it is built (D-0300, D-0307).
-- **Infirmary:** the Doctor's output fills each Patient's injury requirement in work points, more for a higher-level merc (D-0305); a Patient also heals slowly with no Doctor ([quests.md](quests.md) Open details). Each injury healed costs a treatment fee in gold (D-0662: base + a part a merc level; short of it the injury waits in the bed); the building's card shows each Patient's fee, "can't pay" when gold is short. Detail: [mercs.md](mercs.md).
+- **Infirmary:** a Patient bed heals one injury a week as long as its treatment fee is paid (D-0671; the fee D-0662, D-0670: base + a part a merc level; short of it the injury waits in the bed); no Doctor is needed. The Doctor is the Medicine need's staff, like any need building's worker: its work serves Medicine. The building's card says "A bed heals one injury a week for its fee. The Doctor serves Medicine." and shows each Patient's fee, "can't pay" when gold is short. Detail: [mercs.md](mercs.md).
 - **War Room** (no Job): output raises the quality of quests offered, not their number; reward targeting at T2; no toggles (D-0300). **Inn:** recruit tickets each staffed week; output raises their quality, not their number (D-0300). **Market:** a small stock sells without a Trader; the Trader opens the full stall and its premium tickets, the late gold sink; output raises the wares' quality, never a discount; selling always works (D-0300, D-0320, D-0329). **Training Ground:** trainer slots with student places ([training.md](training.md), D-0405). **Training Pit:** its Trainee Job (thralls only) gains character XP, the Trainer's output setting how much (D-0300, D-0428); the Trainer's work points also become skill XP in one chosen skill for a captive in training ([training.md](training.md), D-0428). Quest-side detail: [quests.md](quests.md).
 - **Every other upgrade on a quest building only raises effectiveness** (D-0300).
 

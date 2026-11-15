@@ -638,5 +638,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0669](D-0669-the-inn-s-tier-1-upgrade-look-for-a-skill-at-worse-odds.md) | The Inn's tier-1 upgrade: look for a skill, at worse odds | accepted | designer | 2026-11-15 |
 | [D-0670](D-0670-treatment-fee-how-it-is-charged-and-its-two-numbers.md) | Treatment fee: how it is charged and its two numbers | accepted | claude | 2026-11-15 |
 | [D-0671](D-0671-a-patient-heals-one-injury-a-week-when-the-fee-is-paid.md) | A Patient heals one injury a week when the fee is paid | accepted | designer | 2026-11-15 |
+| [D-0672](D-0672-healing-one-injury-a-week-how-it-is-built.md) | Healing one injury a week: how it is built | accepted | claude | 2026-11-15 |
 | [D-0700](D-0700-the-unit-tray-the-ui-rework-s-plan-ft-011.md) | The unit tray: the UI rework's plan (FT-011) | accepted | claude | 2026-11-15 |
 <!-- index:end -->

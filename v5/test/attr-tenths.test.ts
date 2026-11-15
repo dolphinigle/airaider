@@ -64,7 +64,7 @@ describe('D-0457: shifts, the relic and the formulas', () => {
     expect(attrFrom10(m, 'CON')).toBeCloseTo(1.3, 9);
     m.traits.push({ kind: 'body', name: 'Tough' });
     expect(attrTenths(m, 'CON')).toBe(123);
-    m.injuries.push({ name: 'Fever', attr: 'CON', wp: 0, week: 1 });
+    m.injuries.push({ name: 'Fever', attr: 'CON', week: 1 });
     expect(attrTenths(m, 'CON')).toBe(123 + P.roster.injuryAttrTenths);
     expect(P.roster.injuryAttrTenths).toBe(-40);
   });

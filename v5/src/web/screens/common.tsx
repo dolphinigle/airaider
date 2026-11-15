@@ -24,7 +24,7 @@ export function LibraryGuide({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'se
 /** An event's big icon (display only): the fixed events by id, the building and need events by their first effect chip's icon. */
 const EVENT_ICON: Record<string, string> = {
   'danger.moon': '🌕', 'danger.foul': '⛈️', 'danger.fog': '🌫️', 'boon.omens': '🌟', 'boon.hero': '🎉', 'market.washed': '🌧️', 'market.merchant': '🛒',
-  'inn.caravan': '🐫', 'inn.quiet': '🛤️', 'infirmary.surgeon': '🩺', 'free.recruit': '🗡️', 'free.goods': '📦', 'free.unknown': '🎁',
+  'inn.caravan': '🐫', 'inn.quiet': '🛤️', 'free.recruit': '🗡️', 'free.goods': '📦', 'free.unknown': '🎁',
   'key.inn': '🍺', 'key.market': '🎪',
 };
 const eventIcon = (b: EventBanner): string => EVENT_ICON[b.id] ?? b.chips[0]?.icon ?? (b.tag === 'GOOD' ? '✨' : '⚠');

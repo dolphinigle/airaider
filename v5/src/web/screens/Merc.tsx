@@ -273,11 +273,11 @@ function Traits({ s, m }: { s: GameState; m: Merc }) {
   return (
     <div className="mc-traits" data-testid="traits">
       {rest.map((t, i) => <span key={i} className="mc-trait" {...tip([t.name, t.kind, ...traitLines(m, t, mor)])}><span aria-hidden="true">{traitIcon(t.kind, t.name)}</span></span>)}
-      {m.injuries.map((x, i) => <span key={`i${i}`} className="mc-trait inj" {...tip([`✚ ${x.name}`, `${x.attr} ${signedTenths(P.roster.injuryAttrTenths)} until healed`, 'the Infirmary heals it'])}><span aria-hidden="true">✚</span></span>)}
+      {m.injuries.map((x, i) => <span key={`i${i}`} className="mc-trait inj" {...tip([`✚ ${x.name}`, `${x.attr} ${signedTenths(P.roster.injuryAttrTenths)} until healed`, 'a bed in the Infirmary heals one a week for its fee'])}><span aria-hidden="true">✚</span></span>)}
       {n > 0 && <span className="mc-injpips" role="img" {...tip(['Injuries', `${n} of ${max}`, `the ${max === 3 ? 'third' : 'last'} one kills`])}>
         ✚ {Array.from({ length: max }, (_, i) => i === max - 1 ? <span key={i} className={`mc-ip skull${i < n ? ' on' : ''}`}>☠</span> : <span key={i} className={`mc-ip${i < n ? ' on' : ''}`} />)}
       </span>}
-      {n > 0 && !m.thrall && !m.captive && <span className={`mc-injfee${s.gold < healFee(m) ? ' short' : ''}`} data-testid="heal-fee" {...tip(['Treatment fee', `${healFee(m)} gold an injury, paid when the Infirmary heals it`, 'short of gold, it waits in the bed'])}>🩹 {healFeeText(s, m)}</span>}
+      {n > 0 && !m.thrall && !m.captive && <span className={`mc-injfee${s.gold < healFee(m) ? ' short' : ''}`} data-testid="heal-fee" {...tip(['Treatment fee', `${healFee(m)} gold an injury; a bed heals one a week`, 'short of gold, it waits in the bed'])}>🩹 {healFeeText(s, m)}</span>}
     </div>
   );
 }

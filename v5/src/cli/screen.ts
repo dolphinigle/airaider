@@ -52,7 +52,7 @@ function effectOf(s: GameState, building: string, w?: { unit: string; note?: str
   if (w?.note === 'patient') { // E-0039 playtest r3: a Patient read "serves Medicine"; show the healing left (D-0305, balance.md)
     const m = s.roster.mercs.find(u => u.id === w.unit), inj = m?.injuries[0];
     if (!m || !inj) return 'healed';
-    return `heals ${inj.name} ${r1(inj.wp)}/${P.roster.healWpBase + P.roster.healWpPerLevel * m.level} WP (${m.injuries.length} injur${m.injuries.length > 1 ? 'ies' : 'y'} left; ${healFeeText(s, m)})`; // D-0662
+    return `in bed: ${inj.name} next (${m.injuries.length} injur${m.injuries.length > 1 ? 'ies' : 'y'} left, one a week; ${healFeeText(s, m)})`; // D-0671
   }
   // E-0043 playtest r9: a Trainee's line read "trains the Trainees" (the Trainer's words); the GUI says "training" (text parity)
   if (w?.note === 'lesson') return `learns ${w.skill} (its XP shows in the week's XP lines)`; // D-0405

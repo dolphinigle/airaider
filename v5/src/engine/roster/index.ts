@@ -1200,7 +1200,7 @@ export function injure(s: GameState, id: string, ev: GameEvent[]): boolean {
   const m = findUnit(s, id);
   if (!m) return false;
   const name = pick(s.rng, Object.keys(INJURIES).filter(n => !m.injuries.some(i => i.name === n)));
-  m.injuries.push({ name, attr: INJURIES[name]!, wp: 0, week: s.week });
+  m.injuries.push({ name, attr: INJURIES[name]!, week: s.week });
   ev.push({ t: 'injury', unit: id, injury: name, text: `${m.name} is injured: ${name} (${INJURIES[name]} ${signedTenths(P.roster.injuryAttrTenths)}; ${m.injuries.length}/${P.roster.maxInjuries}).` });
   if (m.injuries.length > P.roster.maxInjuries) { killMerc(s, id, ev); return true; }
   return false;

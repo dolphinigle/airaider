@@ -115,7 +115,6 @@ export const P = {
     dreadFogHp: 0.5,         // the squad starts a quest at this share of its HP
     omensGold: 0.25,         // Quest Boon: quest gold +25%
     heroFoes: -0.15,         // Hero's Welcome: foes -15%
-    surgeonMult: 2,          // Visiting Surgeon: the Infirmary heals ×2
     washedRoadKeep: 0.5,     // Washed-Out Road: the Market keeps this share of its stock (every other ware), no premium tickets
     caravanTickets: 1,       // Mercenary Caravan: recruit Strangers (Inn odds) on top of the Inn's
     freeGoodsWp: 8,          // Windfall Cart: the bundle's worth in WP (a base good, as the Market's own-goods ware)
@@ -344,14 +343,10 @@ export const P = {
     moodChance: 0.3,         // sketch: chance of one mood trait
     injuryAttrTenths: -40,   // D-0305: −4 to one attribute; D-0457: in tenths
     maxInjuries: 3,          // D-0305: the 4th kills
-    healWpBase: 2,           // balance.md: one injury needs 2 + the merc's level WP of Doctor output
-    healWpPerLevel: 1,
-    healPerDoctorWp: 2.5,    // E-0039 r4: a Doctor's output heals this many injury WP a point (1.7–2.8 WP a week against 9–12 benched a fighter 5 weeks an injury)
-    healPatientShare: 0.4,   // E-0039 r4 (Claude's reading, ruling d): a Patient heals this share of an injury a week with no Doctor, × the Infirmary's mods
-                             // r5: 0.2 → 0.4 (playtest 4: no Doctor among ~30 Strangers, the two best fighters benched 8–13 weeks)
     // D-0662, D-0670 (E-0250): an injury healed costs base + perLevel × the merc's level in gold (Darkest Dungeon's treatment fee);
     // short of it the injury waits one step from healed. 15 + 8: Lv 3 39, Lv 12 111; about 100 gold a week late (9% of quest pay),
     // gold at 120 2,641 -> 1,560, rungs 39.7 -> 38.0, hard's odds 55.5 -> 51.2%; 20 + 10 cost the ladder (35 rungs at 120)
+    // D-0671: a Patient bed heals one injury a week as long as this fee is paid
     healFee: { base: 15, perLevel: 8 },
     ladderStop: [[1, 0.5], [1.5, 0.6], [2, 0.7], [2.5, 0.52], [3, 0.7], [3.5, 0.75], [4, 0.8], [4.5, 0.85], [5, 1]] as [number, number][], // D-0304 / balance.md (v4): stop chance per step; D-0466 item 8: a Material's inherent star only (units have no ladder)
     levelStarCap: [[5, 1], [7, 1.5], [9, 2], [11, 2.5], [13, 3], [15, 3.5], [17, 4], [19, 4.5], [999, 5]] as [number, number][], // D-0299/D-0304: level ≤ n → max quality star
