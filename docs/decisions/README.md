@@ -624,4 +624,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0642](D-0642-an-injury-healed-is-an-end-of-week-comment.md) | An injury healed is an end-of-week comment | accepted | designer | 2026-11-15 |
 | [D-0643](D-0643-balancer-notes-a-small-upgrade-effectiveness-is-fine-the-inf.md) | Balancer notes: a small upgrade Effectiveness is fine, the Infirmary near 7 Prestige, the Contracts Office cheaper to get | accepted | designer | 2026-11-15 |
 | [D-0644](D-0644-contracts-office-grows-with-its-upgrades-the-first-water-nee.md) | Contracts Office grows with its upgrades; the first water needs no water; a medium quest has two fights | accepted | designer | 2026-11-15 |
+| [D-0660](D-0660-d-0644-as-built-office-table-by-tier-no-seed-for-a-tier-1-yield.md) | D-0644 as built: the office table by tier, no seed for a tier-1 yield, quest fights 2 / 2 / 3 | accepted | claude | 2026-11-15 |
 <!-- index:end -->

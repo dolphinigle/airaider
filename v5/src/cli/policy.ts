@@ -1426,7 +1426,7 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   // production: goods served now (or the next cost rung's materials) first; the next need tier's goods later
   else if (sec === 'Gatherers' || sec === 'Workshops') v = starvesNeed(s, id) ? HABITS.starvedNeed : makesWanted(id, nowGoods(s)) ? 60 : makesWanted(id, wanted) ? 35 : 12;
   else if (id === 'Training Ground') v = 25;
-  else if (id === 'Contracts Office') v = s.roster.mercs.length >= 6 ? 66 : s.roster.mercs.length >= 4 ? 55 : 30; // D-0409: the second gold avenue, once there are hands to spare for a Broker and loans
+  else if (id === 'Contracts Office') v = s.roster.mercs.length >= 6 ? 66 : 55; // D-0409: the second gold avenue; D-0644: cheap, and its first board needs no hand (a Broker only raises the pay, D-0508)
   return v - 45 * unbuilt; // finish what it started first
 }
 
@@ -1455,7 +1455,8 @@ function slotFull(s: GameState, b: string, job: number): boolean {
 function avenueNode(s: GameState, b: string, kind: string, staffed: boolean): number | null {
   const w = avenueWeight(b);
   if (w <= 0) return 0;
-  const own = staffed ? 1 : 0.3; // an avenue building nobody works makes nothing
+  // an avenue building nobody works makes nothing; D-0508, D-0644: the office deals its board unstaffed, and each tier step adds offers and kinds
+  const own = staffed || b === 'Contracts Office' ? 1 : 0.3;
   if (kind === 'special') return (HABITS.avenueTier + 4) * w * own;
   if (kind === 'tier') return HABITS.avenueTier * w * own;
   return null;
