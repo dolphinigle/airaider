@@ -74,10 +74,13 @@ export function buildingWp(s: GameState, name: string, o: WpOpts = {}): Wp {
     const boost = Object.fromEntries(Object.entries(boostMods(s, b)).map(([g, v]) => [g, v * scale]));
     plan = planTiles(s, b, { goods: auto ? autoPaint(s, b, { workers, eff, boost }).tiles : b.tiles, workers, eff, boost, auto }); // D-0549: Auto paints, then the same plan
   }
-  const base = plan ? plan.used : hasJob ? st.raw : 1;
+  // D-0760: a Morale building stands for P.base.needStanding with nobody in it (every tier); its workers add on top
+  const standing = NEED_OF[name] && !isDread(NEED_OF[name]!) ? P.base.needStanding : 0;
+  const base = plan ? plan.used : hasJob ? st.raw + standing : 1;
   const job = jobs.find(j => j.kind === 'worker');
   const parts: WpPart[] = [
     ...(hasJob ? st.present.map((m, i): WpPart => ({ label: m.name, kind: 'base', value: st.powers[i]!, source: `${job!.name} work` })) : [{ label: 'Standing', kind: 'base', value: 1, source: 'the building itself' } as WpPart]),
+    ...(standing ? [{ label: 'Standing', kind: 'base', value: standing, source: 'the building itself, with nobody in it' } as WpPart] : []),
     ...(plan && plan.unused > 1e-6 ? [{ label: 'No tile', kind: 'base', value: -plan.unused, source: 'work no tile could take (buy a tile, or paint one)' } as WpPart] : []),
     ...mods.filter(p => p.value !== 0).map((p): WpPart => ({ ...p, kind: 'eff' })),
     ...(b.eff < 1 - EPS ? [{ label: 'Prestige short', kind: 'eff', value: b.eff, source: `dimmed to ${Math.round(b.eff * 100)}%` } as WpPart] : []),

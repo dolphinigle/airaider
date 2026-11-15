@@ -131,6 +131,11 @@ export const P = {
     goodValueWp: [1, 2, 4, 8], // balance.md: T1–T4 goods ≈ 1 / 2 / 4 / 8 WP (D-0302: value is computed from recipes; this is the frame)
     wpBase: 1,               // balance.md / D-0302: W = wpBase + wpPerLevel × (skill − 1)
     wpPerLevel: 0.35,        //   1.0 at 1, 3.8 at 9, 5.55 at 14, 7.65 at 20
+    // D-0760 (the designer: "most morale buildings should start unlocking theri worker slot when you reach tier 2 on them"; the tiers the
+    // balancer's, D-0771): the tier at which a Morale building's worker place opens (below it, no place); the Infirmary's Patient beds are not
+    // worker places and stay from tier 1. The Torture Chamber (a dread, Terror's side) keeps its tier-1 Thrall master place and its staffing gate.
+    needPlaceTier: { 'Mess Hall': 2, Tavern: 2, Bathhouse: 2, Laundry: 2, Infirmary: 2, 'Common Room': 2 } as Record<string, number>,
+    needStanding: 1,         // D-0760, D-0771: a Morale building's work with nobody in it, every tier (one starter worker's work: W at skill 1); a worker adds on top
     // building mods (D-0302; balance.md "Work output"): they add up, then multiply the workers' sum. D-0639, D-0643: the toggles carry the bulk
     tierStepMod: 0.05,       // D-0643 (E-0230): each tier step T2–T4, small (was 0.15; D-0639 first set 0; the designer's "you can still add small eff (eg +5%)")
     toggleMod: 0.25,         // D-0639 (E-0230): each running toggle (was 0.08; the designer's "eg 25%" so running one is worth the good it eats)

@@ -4,7 +4,7 @@
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import { BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEEDS } from '../../engine/data';
 import {
-  P, SHORTAGE_RULE, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
+  P, SHORTAGE_RULE, placeTier, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, stockView, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
@@ -45,6 +45,8 @@ function jobsLine(s: GameState, b: BuildingState): string {
   const gone = away(s), one = singleJob(b);
   return b.jobs.map((j, k) => {
     const def = JOBS[b.name]![k]!, who = j.workers.map(w => workerText(s, b, k, w, gone));
+    // D-0760: a Morale building below its opening tier has no worker place; it serves with nobody in it
+    if (def.kind === 'worker' && b.tier < placeTier(b.name) && !j.workers.length) return `${one ? '' : `${def.name} `}no worker place until Tier ${placeTier(b.name)} (it serves with nobody in it)`;
     return `${one ? '' : `${def.name} `}${j.workers.length}/${j.slots}${def.max == null ? '' : ` (max ${def.max})`}${j.slots === 0 ? ` [${def.note}]` : ''}${who.length ? ` [${who.join('; ')}]` : ''}`;
   }).join(' · ');
 }
