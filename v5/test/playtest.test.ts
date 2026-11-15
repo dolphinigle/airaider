@@ -8,6 +8,12 @@ import { fallbackName } from '../src/engine/text';
 import { line } from '../src/engine/text/ai';
 import type { FightInput, FightMerc, Foe, GameEvent, GameState } from '../src/engine/types';
 
+import { P as PL } from '../src/engine/params';
+// D-0760 (E-0340): these tests read rules from before a Morale building's worker place moved to tier 2 and its standing work
+// (they put a worker in a tier-1 Mess Hall or Infirmary); D-0760's own rules are tested in need-places.test.ts
+PL.base.needPlaceTier = {}; PL.base.needStanding = 0; // each test file runs in its own module scope
+
+
 describe('E-0039 playtest r2 fixes', () => {
   it('a fallback name skips a name already held in the fort, among thralls or met Strangers', () => {
     const s = newGame({ seed: 102 });
