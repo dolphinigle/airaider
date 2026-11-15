@@ -115,6 +115,16 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - **Durable goods** (vessels and tools) are consumed weekly at a lower rate, standing in for wear (D-0301).
 - **A goods screen shows each good's stock and its production and use per week** (D-0308).
 
+## Decay (D-0790, built)
+
+The designer: "add song of syx style of resource "decay", including gold (inflation decay), with perishable decaying more. decay is percentage happens at each week. it should be very small so its not noticable early game but becomes more noticable at end game (you cant hoard too much, song of syx did this perfectly i think) (can have some ENDGAME tier research options that slows decay, e.g., a repeatble -10% decay up to max 80% or something (but its endgame!!!!)"
+
+- **When:** as the week resolves, step 7e (loop.md), after the week's making, use, wages, the quest's pay and the loans: every good in stock loses its rate × what is left, the gold held loses floor(rate × gold). A debt and a small purse (under 100 gold at 1%) lose nothing. Only goods and gold decay (not Prestige, Unknowns, relics, Materials or XP).
+- **Rates** (`P.base.decay`, the balancer's): goods 1% a week, perishable goods 3%, gold 1%. Perishable is a flag on the good (`PERISHABLE` in production-chains.html → ledger.json): vegetables, grain, fruit, milk, meat, fish, bread, meal, cheese, sweets, feast, gruel, juice, beer, wine, tea, liqueur. Water, the vessels, herbs, honey and spirits keep at the plain rate.
+- **The research:** Guild Vaults, one repeatable node at the Market's tier 4 (`P.base.decaySlow`): each level slows every rate by 10% (rates × (1 − 0.1 × levels)), eight levels (−80%). Level k costs the tier-4 other node × 1.5^(k−1) in goods and gold and its Prestige + (k − 1): ◆6 / 600 g at the first, ◆13 / 10,252 g at the eighth.
+- **In the open:** the goods breakdown (D-0740) shows each good's "−0.4 Decay (3% a week, perishable)" line from the projection, so the End week preview's after and net and the "lasts N weeks" read true; the Base report shows one line, "decayed: 2.1 vegetables, 0.4 wood · inflation −12 gold", and the gold tile's sub-line and tip "inflation −N"; the text UI prints the same line. The report's goods row and the End week popup list only goods made, used or brought home (a good that only decays is on the decay line).
+- **The prepared week** (D-0721) resolves on the copy with the same step, so its key holds.
+
 ## Work points and output
 
 - **The work point (WP)** is a week of work by a skill-1 worker; it is the one value unit, pegged to gold at a rate found by testing (D-0302, D-0321).

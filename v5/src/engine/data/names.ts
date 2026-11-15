@@ -218,6 +218,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '🛒', gold: 'Louder Criers', role: 'A Trader buys and sells goods and Unknowns here.', build: 'A stall and an awning.',
     steps: [s('Bazaar', 'Stalls in a row.'), s('Trading Post', 'Wagons from three kingdoms.'), s('Merchant Quarter', 'Gold changes hands by the hour.')],
     card: 'Buy goods and Unknowns', items: { Awnings: 'Awnings', Scales: 'Honest Scales', 'Display Cases': 'Display Cases' },
+    specials: { 'Guild Vaults': 'stock and gold decay 10% slower (a level, up to 8 levels)' }, // D-0790: the decay research (P.base.decaySlow)
   },
   Inn: {
     icon: '🏨', gold: 'Warmer Welcome', role: 'A Recruiter finds new mercs here.', build: 'A room with a bed for strangers.',

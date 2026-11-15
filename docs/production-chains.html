@@ -271,6 +271,9 @@ const GOOD_TIER = {
   "wool": 3, "honey": 3, "fertilizer": 3, "sand": 3, "iron ore": 3, "clay": 3, "pottery": 3, "practice weapons": 3, "cloak": 3, "belts and clasps": 3, "iron": 3, "steel": 3, "iron tools": 3, "steel tools": 3, "glassware": 3, "cages": 3, "spirits": 3, "potion": 3, "meal": 3, "bread": 3, "cheese": 3, "tea": 3, "beer": 3, "wine": 3,
   "beasts": 4, "gems": 4, "stone": 2, "salt": 4, "fine clothes": 4, "fine boots": 4, "jewelry": 4, "dye": 4, "medicines": 4, "liqueur": 4, "ink": 4, "feast": 4, "sweets": 4, "frost essence": 4, "spirit essence": 4, "dark essence": 4, "fire essence": 4, "lightning essence": 4, "strong fertilizer": 4,
 };
+// D-0790: the perishable goods (food and drink and their edible inputs): they decay faster each week (P.base.decay.perishable). Water,
+// the vessels (woodenware, pottery, glassware), herbs, honey and the distilled spirits keep; liqueur is listed with the drinks.
+const PERISHABLE = ["vegetables", "grain", "fruit", "milk", "meat", "fish", "bread", "meal", "cheese", "sweets", "feast", "gruel", "juice", "beer", "wine", "tea", "liqueur"];
 // Consumers. [label, goods] ; goods [] = a room or service with no upkeep.
 const NEEDS = {
   Hygiene: {1: [["Hot bath", ["wood"]]], 2: [["Soap", ["soap"]], ["Basic clothes", ["basic clothes"]], ["Very hot bath", ["coal"]]],

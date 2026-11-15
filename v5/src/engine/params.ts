@@ -136,6 +136,14 @@ export const P = {
     // buildings; D-0780 (the designer: "market trader slot should be unlocked later"): the Market's Trader, below it the no-Trader stall.
     // The Infirmary's Patient beds are not worker places and stay from tier 1. The Torture Chamber keeps its tier-1 Thrall master place.
     placeTier: { 'Mess Hall': 2, Tavern: 2, Bathhouse: 2, Laundry: 2, Infirmary: 2, 'Common Room': 2, Market: 2 } as Record<string, number>,
+    // D-0790 (the designer: "add song of syx style of resource "decay", including gold (inflation decay), with perishable decaying more ...
+    // it should be very small so its not noticable early game but becomes more noticable at end game"): a week's share of the stock lost
+    // (perishable: GoodDef.perishable, the food and drink) and of the gold held (rounded down; a debt does not decay). First values, the balancer's
+    decay: { gold: 0.01, goods: 0.01, perishable: 0.03 },
+    // D-0790 ("a repeatble -10% decay up to max 80% or something (but its endgame!!!!)"): one repeatable node at the Market's tier 4, each
+    // level slows all decay by `perLevel` (rates × (1 − perLevel × levels)); level k (from 0) costs the tier-4 other node's goods and gold ×
+    // growth^k and its Prestige + k
+    decaySlow: { building: 'Market', label: 'Guild Vaults', perLevel: 0.1, levels: 8, growth: 1.5 },
     needStanding: 1,         // D-0760, D-0771: a Morale building's work with nobody in it, every tier (one starter worker's work: W at skill 1); a worker adds on top
     // building mods (D-0302; balance.md "Work output"): they add up, then multiply the workers' sum. D-0639, D-0643: the toggles carry the bulk
     tierStepMod: 0.05,       // D-0643 (E-0230): each tier step T2–T4, small (was 0.15; D-0639 first set 0; the designer's "you can still add small eff (eg +5%)")

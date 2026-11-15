@@ -10,7 +10,7 @@
 
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
-import { consumeNeeds, figText, itemDrawShare, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
+import { consumeNeeds, decayWeek, figText, itemDrawShare, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { autoLevelUps, canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, type LeaveNeed } from '../data';
 import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary, usedAt } from '../stock';
@@ -36,7 +36,8 @@ export interface WeekPreview {
   treatShort: string[];    // D-0662: the heals the week leaves unpaid, short of gold (their event lines)
   gold: { before: number; after: number; change: number };
   prestige: { before: number; held: number; change: number; inUse: number; sources: Record<string, number>; details: Record<string, PrestigeDetail[]>; dims: { label: string; eff: number }[] };
-  goods: { good: string; before: number; made: number; used: number; net: number; after: number }[];
+  goods: { good: string; before: number; made: number; used: number; decayed?: number; net: number; after: number }[]; // D-0790: decayed is in net
+  decayGold?: number;      // D-0790: the inflation the week takes off the gold (in gold.after)
   fed: FedShares;          // D-0426, D-0449: each merc's projected share of its Food and of its Drink basket this week (1 fed; below P.food.fedShare short)
   unmet: Record<string, string[]>; // D-0546: each basic need this week leaves unmet, and the mercs (names) it leaves unmet
 }
@@ -55,7 +56,7 @@ export function unmetText(unmet: Record<string, string[]>): string | null {
 
 /** The projected copy previewWeek reads (and week/views.ts, which adds setMorale on it): `away` the squad when the plan is full;
  *  `ranEff` each building's efficiency as this week's work runs (after liftDims, before the recount resets it). */
-export interface HomeProjection { projected: GameState; away: string[]; fed: FedShares; wages: number; treatment: number; treatShort: string[]; ranEff: Record<string, number> }
+export interface HomeProjection { projected: GameState; away: string[]; fed: FedShares; wages: number; treatment: number; treatShort: string[]; ranEff: Record<string, number>; decay: { goods: Record<string, number>; gold: number } }
 /** D-0350: resolve deterministic home work/upkeep on a copy (homeComing, liftDims, home work, the Prestige recount, consumption,
  *  wages); quest rewards and casualties remain unknown. The state passed in is never changed and no s.rng draw reaches it. */
 export function projectHome(s: GameState): HomeProjection {
@@ -73,19 +74,23 @@ export function projectHome(s: GameState): HomeProjection {
   const fed = noFed();
   consumeNeeds(projected, ev, fed);
   const wages = payWages(projected, ev);
+  const decay = decayWeek(projected); // D-0790: as the week resolves (step 7e); quest pay unknown, so the gold's is on the gold before the quest
   const treatShort = ev.flatMap(e => (e.t === 'injury' && e.short != null ? [e.text] : []));
-  return { projected, away, fed, wages, treatment, treatShort, ranEff };
+  return { projected, away, fed, wages, treatment, treatShort, ranEff, decay };
 }
 
 /** D-0350: resolve deterministic home work/upkeep on a copy; quest rewards and casualties remain unknown. */
 export function previewWeek(s: GameState): WeekPreview {
-  const { projected, fed, wages, treatment, treatShort } = projectHome(s);
+  const { projected, fed, wages, treatment, treatShort, decay } = projectHome(s);
   return {
     fed, wages, treatment, treatShort, unmet: unmetByNeed(projected), gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
     prestige: { before: s.base.prestige.held, held: projected.base.prestige.held, change: projected.base.prestige.held - s.base.prestige.held, inUse: prestigeInUse(projected), sources: projected.base.prestige.sources, details: projected.base.prestige.sourceDetails ?? {}, dims: projected.base.prestige.entries.filter(e => !e.disabled && e.eff < 1 - 1e-9).map(e => ({ label: e.label, eff: e.eff })) },
-    goods: Object.entries(projected.base.flows).filter(([, f]) => f.made > 1e-9 || f.used > 1e-9).sort(([a], [b]) => a.localeCompare(b)).map(([good, f]) => ({
-      good, before: s.stock[good] ?? 0, made: f.made, used: f.used, net: f.made - f.used, after: projected.stock[good] ?? 0,
-    })),
+    // D-0790: a good's net carries its decay (`decayed`); a good that only decays is listed too
+    goods: [...new Set([...Object.keys(projected.base.flows).filter(g => projected.base.flows[g]!.made > 1e-9 || projected.base.flows[g]!.used > 1e-9), ...Object.keys(decay.goods)])].sort((a, b) => a.localeCompare(b)).map(good => {
+      const f = projected.base.flows[good] ?? { made: 0, used: 0 }, d = decay.goods[good] ?? 0;
+      return { good, before: s.stock[good] ?? 0, made: f.made, used: f.used, decayed: d, net: f.made - f.used - d, after: projected.stock[good] ?? 0 };
+    }),
+    decayGold: decay.gold,
   };
 }
 
@@ -281,6 +286,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   s.quest.skipped = away.length ? 0 : (s.quest.skipped ?? 0) + 1; // D-0750: a week with no quest sent eases next week's board by one more level
   const leveled = autoLevelUps(s, ev);            // 7c. D-0544: every unit that can level up does, after this week's wages (the new wage from next week)
   const metLines = metWeekEnd(s, ev);             // 7d. D-0605: a met Stranger whose wait is up leaves
+  const decay = decayWeek(s);                     // 7e. D-0790: the stock and the gold held decay, on what the week left
 
   const made: Record<string, number> = {};
   for (const w of work) for (const [g, n] of Object.entries(w.made)) made[g] = (made[g] ?? 0) + n;
@@ -291,7 +297,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const report: WeekReport = {
     week: s.week,
     quest: run ? { quest: run.quest.id, title: run.quest.title, outcome: run.result ?? '' } : null,
-    bubbles: [], work, made, used, net,
+    bubbles: [], work, made, used, net, decay,
     morale: [...s.roster.mercs, ...s.roster.thralls].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
     wages, treatment: work.reduce((a, w) => a + (w.fee ?? 0), 0), gold: { before: gold0, after: s.gold }, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
     events: eventTitles(s),                         // D-0406: this week's events, named on the report

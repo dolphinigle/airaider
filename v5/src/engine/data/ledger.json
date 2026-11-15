@@ -5,6 +5,7 @@
    "name": "vegetables",
    "tier": 1,
    "raw": true,
+   "perishable": true,
    "sources": [
     {
      "building": "Farm",
@@ -19,6 +20,7 @@
    "name": "grain",
    "tier": 2,
    "raw": true,
+   "perishable": true,
    "sources": [
     {
      "building": "Farm",
@@ -47,6 +49,7 @@
    "name": "fruit",
    "tier": 2,
    "raw": true,
+   "perishable": true,
    "sources": [
     {
      "building": "Farm",
@@ -75,6 +78,7 @@
    "name": "milk",
    "tier": 2,
    "raw": false,
+   "perishable": true,
    "sources": [
     {
      "building": "Pasture",
@@ -135,6 +139,7 @@
    "name": "meat",
    "tier": 2,
    "raw": true,
+   "perishable": true,
    "sources": [
     {
      "building": "Pasture",
@@ -238,6 +243,7 @@
    "name": "fish",
    "tier": 2,
    "raw": true,
+   "perishable": true,
    "sources": [
     {
      "building": "Hunter's Lodge",
@@ -973,6 +979,7 @@
    "name": "liqueur",
    "tier": 4,
    "raw": false,
+   "perishable": true,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -1012,6 +1019,7 @@
    "name": "meal",
    "tier": 3,
    "raw": false,
+   "perishable": true,
    "sources": [
     {
      "building": "Kitchen",
@@ -1047,6 +1055,7 @@
    "name": "feast",
    "tier": 4,
    "raw": false,
+   "perishable": true,
    "sources": [
     {
      "building": "Kitchen",
@@ -1067,6 +1076,7 @@
    "name": "bread",
    "tier": 3,
    "raw": false,
+   "perishable": true,
    "sources": [
     {
      "building": "Kitchen",
@@ -1085,6 +1095,7 @@
    "name": "cheese",
    "tier": 3,
    "raw": false,
+   "perishable": true,
    "sources": [
     {
      "building": "Kitchen",
@@ -1103,6 +1114,7 @@
    "name": "sweets",
    "tier": 4,
    "raw": false,
+   "perishable": true,
    "sources": [
     {
      "building": "Kitchen",
@@ -1124,6 +1136,7 @@
    "name": "juice",
    "tier": 2,
    "raw": false,
+   "perishable": true,
    "sources": [
     {
      "building": "Kitchen",
@@ -1142,6 +1155,7 @@
    "name": "tea",
    "tier": 3,
    "raw": false,
+   "perishable": true,
    "sources": [
     {
      "building": "Kitchen",
@@ -1170,6 +1184,7 @@
    "name": "beer",
    "tier": 3,
    "raw": false,
+   "perishable": true,
    "sources": [
     {
      "building": "Kitchen",
@@ -1189,6 +1204,7 @@
    "name": "wine",
    "tier": 3,
    "raw": false,
+   "perishable": true,
    "sources": [
     {
      "building": "Kitchen",
@@ -1208,6 +1224,7 @@
    "name": "gruel",
    "tier": 2,
    "raw": false,
+   "perishable": true,
    "sources": [
     {
      "building": "Kitchen",

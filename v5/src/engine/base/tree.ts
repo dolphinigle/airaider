@@ -142,8 +142,12 @@ function buildTree(name: string): NodeDef[] {
     if (need && needItems(need).some(i => i.node === n.id)) n.item = need;
     out.push(n);
   }
+  // D-0790: the decay research, one repeatable node at the building's last tier
+  if (name === P.base.decaySlow.building) out.push({ id: DECAY_NODE, label: P.base.decaySlow.label, kind: 'special', tier: 4, parent: 't4', max: P.base.decaySlow.levels, copyTiers: [4] });
   return out;
 }
+/** D-0790: the decay research node's id (in P.base.decaySlow.building's tree). */
+export const DECAY_NODE = 'special:decay';
 export const nodeDef = (building: string, id: string): NodeDef | undefined => treeOf(building).find(n => n.id === id);
 
 /** The tier a copy (0-based) of a repeatable node opens at. */
@@ -185,6 +189,8 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
       return priced(c.slot![t - 1]!, t, mult, n.kind === 'slot' && n.max == null ? 0 : pr.slotBase + copies);
     }
     default: {
+      // D-0790: the decay research: each level the tier-4 other node's price × growth^level, its Prestige + level
+      if (n.id === DECAY_NODE) return priced(c.other![n.tier - 1]!, n.tier, Math.pow(P.base.decaySlow.growth, copies), pr.otherNode[n.tier - 1]! + copies);
       const cost = priced(c.other![n.tier - 1]!, n.tier, 1, pr.otherNode[n.tier - 1]!);
       // D-0305, D-0308: a raw gatherable's yield upgrade costs some of that good (a seed); recipes and starting goods do not.
       // D-0644: nor a tier-1 good (P.base.seedFromTier): the opening's first source of a basic good never costs that good
