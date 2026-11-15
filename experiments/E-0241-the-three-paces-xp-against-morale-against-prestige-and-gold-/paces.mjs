@@ -64,3 +64,21 @@ if (argv.includes('--roles')) for (const set of sets) {
     console.log(`  ${`${a}-${b}`.padEnd(8)} fighters: ${line(ms.filter(x => x[8]))} | home: ${line(ms.filter(x => !x[8]))}`);
   }
 }
+// level-ups by how long the merc had waited held before it (0 = levelled the week its bar filled), by band of the level-up week
+if (argv.includes('--waits')) for (const set of sets) {
+  const [label, files] = set.split('='); const rows = []; const seen = new Set();
+  for (const f of files.split(',')) for (const r of JSON.parse(readFileSync(f, 'utf8')).pace) { const k = `${r.seed}:${r.w}`; if (!seen.has(k)) { seen.add(k); rows.push(r); } }
+  const bySeed = {}; for (const r of rows) (bySeed[r.seed] ??= []).push(r);
+  const ups = []; // [week, waited]
+  for (const rs of Object.values(bySeed)) {
+    rs.sort((a, b) => a.w - b.w); let prev = new Map(); const wait = new Map();
+    for (const r of rs) {
+      for (const x of r.m) { const p = prev.get(x[0]); if (p && x[1] > p[1]) { ups.push([r.w, wait.get(x[0]) ?? 0]); for (let k = 1; k < x[1] - p[1]; k++) ups.push([r.w, 0]); } }
+      for (const x of r.m) wait.set(x[0], x[3] ? (wait.get(x[0]) ?? 0) + 1 : 0);
+      prev = new Map(r.m.map(x => [x[0], x]));
+    }
+  }
+  console.log(`\n${label}: level-ups by the weeks held before (0 = the week the bar filled)`);
+  for (const [a, b] of bands) { const u = ups.filter(x => x[0] >= a && x[0] <= b); const n = u.length || 1;
+    console.log(`  ${`${a}-${b}`.padEnd(8)} ${String(u.length).padStart(5)} level-ups · at once ${pct(u.filter(x => x[1] === 0).length / n)} · within 2 wk ${pct(u.filter(x => x[1] <= 2).length / n)} · waited 6+ wk ${pct(u.filter(x => x[1] >= 6).length / n)} · mean wait ${r1(mean(u.map(x => x[1])))} wk`); }
+}

@@ -216,6 +216,7 @@ Rules:
 - **Forge and material flavor lines come out plain once the tone word goes and a twelve-word count is given (16 of 16 stand-in lines, no jokes)** (E-0221)
 - **A fight's foe is the enemy budget's share, so changing a quest's fight count changes its odds even at the same budget.** E-0240: hard 2 -> 3 fights at budget 2.4 moved its shown odds 52 -> 77% (each fight two thirds of an old one) and easy 3 -> 2 moved 94 -> 85%; refit the budget with the shape (easy 1.9, medium 2.3, hard 2.8) (E-0240)
 - **A consumed-goods toggle pays exactly 2:1 at home value whatever its good (its draw is half the work it adds), so its worth is its size: at +25% a Prestige building's toggle turns a few gold of water or linen into 8 to 25 Prestige held; the auto-player must be told to buy, feed and switch it (on main it ran none), and with that every E-0220 line held with the tier step cut to +5% and no production number moved** (E-0230)
+- **The auto-player's opening Morale wall was a habit: need buildings cut for want of a hand.** Exempting merc need buildings from the no-hands cut took held-by-Morale from 43% to 10% of mercs in weeks 1-20; after week 20 the held 10-15% are the questing squad at D-0300's Morale cap, which no XP or Morale number tried moved without breaking hard's odds (E-0241)
 
 ## Doesn't work
 

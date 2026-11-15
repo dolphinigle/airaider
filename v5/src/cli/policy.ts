@@ -1666,7 +1666,10 @@ function rawCandidates(s: GameState): Candidate[] {
   const spare = spareHands(s), idle = spare;
   // manpower (the walk's main wall): a new building with a Job needs a hand to run it
   const hurt = s.roster.mercs.some(m => m.injuries.length >= 2);
-  const hands = (b: string): number => ((JOBS[b] ?? []).some(j => j.kind === 'worker') && b !== 'Mess Hall' && !(b === 'Infirmary' && hurt) && spare <= 0 ? -HABITS.noHandsCut : 0);
+  // E-0241: a merc need building is Morale for every merc at once, so a player moves a hand to it (the no-hands cut held the second
+  // need building back 20-30 weeks on four seeds in six, Morale 1-2 and over a third of the mercs held by Morale, gold piling)
+  const moraleFor = (b: string): boolean => !!NEED_OF[b] && !['Keep', 'Discipline'].includes(NEED_OF[b]!);
+  const hands = (b: string): number => ((JOBS[b] ?? []).some(j => j.kind === 'worker') && !moraleFor(b) && spare <= 0 ? -HABITS.noHandsCut : 0);
   // a buy that earns Prestige (a Prestige building, its research or tier step) may spend the margin: it raises held
   const lack = (c: { prestige: number; gold: number; wp: number; materials: string[]; seed?: { good: string; units: number } | null }, earns = false): string[] => {
     const sh: string[] = [];
