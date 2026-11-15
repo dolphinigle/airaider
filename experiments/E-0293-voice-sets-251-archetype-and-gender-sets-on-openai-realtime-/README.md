@@ -16,6 +16,12 @@ D-0761 (accepted, option A): a pre-made voice set per archetype and gender, pick
 
 ## Setup
 
+**Sample round, 2026-11-16 (8 sets: tsundere, genki, gentle giant, grump men; tsundere, genki, onee-san, ice queen women; 1-to-3-word lines):**
+- First cut (word timings only): mini 4 of 8, full 3 of 8. Causes: stutters ("W-whatever" heard as "Whatever"), unusual words ("Ara ara" heard as "Ah-da", "Otter"), mini reading the sound labels from the instruction aloud ("Neutral. Happy. Angry..."), sounds running together.
+- Silence alone does not separate items either: the 11th and 12th longest quiet runs are close in most takes.
+- Cutter fixes in `run.mjs`: stutter-proof, fuzzy word match (prefix or edit distance 1 to 2); a run of k missed lines between found ones (or the start) is cut from that stretch at its k-1 longest quiet runs; trailing missed lines join the sound tail; no label list in the instruction. `RECUT=1` re-cuts saved takes without a new voice call. Recut: mini 6 of 8, full 4 of 8.
+- Full model with "a long two-second silence between items" (`GAP`, folder `raw-full-gap`): **7 of 8**, $0.026 to $0.043 a set; the failure (onee-san) opened with a spoken preamble, caught by the clip-length check (job-1 8.3 s). Plan: flagged sets get another take.
+
 Exactly what was run, so someone else could rerun it: the build, scripts in this folder, prompts, models, seeds, sample size, judges.
 
 ## Result

@@ -4,16 +4,16 @@
   "voice": "cedar",
   "direction": "a sweetheart adult man, the gentle kind-hearted guy: speak warmly and unhurriedly with a smile in every word, fussing over people, but turn firm and steady the moment someone needs protecting",
   "job": [
-   "Sure, I can do that for you.",
-   "Okay. I'll take good care of it."
+   "Sure, okay.",
+   "I'll be careful."
   ],
   "quest": [
-   "Stay close to me, okay? Please.",
-   "We all come back safe. Promise me."
+   "Stay close, okay?",
+   "Let's be safe."
   ],
   "thanks": [
-   "Oh, for me? Thank you so much!",
-   "You didn't have to... Thank you."
+   "Oh! Thank you!",
+   "Aww... thanks."
   ],
   "sounds": {
    "base": "Mm?",
@@ -24,12 +24,12 @@
    "attack": "Hah!"
   },
   "cues": [
-   "warm and smiling, an easy yes, gentle and kind",
-   "reassuring, a little pat in the voice on 'good care'",
-   "worried and caring, a pleading lift on 'Please'",
-   "suddenly FIRM, low and steady on 'Promise me'",
-   "delighted gasp on 'Oh', then a warm, glowing thank you",
-   "touched, a long pause on the dots, voice almost breaking",
+   "warm and smiling, an easy gentle yes",
+   "reassuring and kind, a little pat in the voice",
+   "worried and caring, a pleading lift on 'okay?'",
+   "suddenly FIRM and steady, protective",
+   "a delighted gasp on 'Oh!', then glowing thanks",
+   "touched, a long melting 'Aww', voice almost breaking",
    "a gentle, curious little hum, rising",
    "a shy, warm giggle",
    "a stubborn, pouting hum, lips pressed tight",
@@ -43,16 +43,16 @@
   "voice": "cedar",
   "direction": "an innocent adult man, the trusting sweet guy: speak brightly and openly, wide-eyed, every sentence lifting into an eager question, amazed and delighted by everything, laughing easily",
   "job": [
-   "Okay! What do I do first?",
-   "Really? You trust me with this?"
+   "Okay! Me?",
+   "Really? Okay!"
   ],
   "quest": [
-   "Is it far? I'll bring snacks!",
-   "Everyone there will be nice, right?"
+   "Is it far?",
+   "Yay, a trip!"
   ],
   "thanks": [
-   "Wow, really? For me?",
-   "Thank you! I'll keep it forever!"
+   "Wow! For me?",
+   "Thank you!!"
   ],
   "sounds": {
    "base": "Hm?",
@@ -63,12 +63,12 @@
    "attack": "Yah!"
   },
   "cues": [
-   "eager and bright, the question rising high and hopeful",
-   "amazed, 'Really?' stretched up in wonder, then shy pride",
-   "cheerful, then excited on 'snacks!', bouncing",
-   "totally sincere, trusting, the 'right?' lifting up sweetly",
-   "breathless WONDER on 'Wow', voice climbing on 'For me?'",
-   "beaming and earnest, loud on 'forever!'",
+   "bright and eager, rising high on 'Me?'",
+   "amazed 'Really?', then a happy 'Okay!'",
+   "a curious, trusting question, wide-eyed",
+   "cheering 'Yay', bouncing with delight",
+   "breathless WONDER on 'Wow!', climbing on 'For me?'",
+   "beaming, loud and sincere, overflowing",
    "a curious little rising hum, head tilted",
    "a bright, happy, open giggle",
    "a frustrated little whine, more upset than angry",
@@ -82,16 +82,16 @@
   "voice": "ash",
   "direction": "a gentle giant adult man: speak very slowly and very carefully, low and warm, as if afraid to break something, shy and kind, with a slow bashful chuckle",
   "job": [
-   "Okay. I'll be careful with it.",
-   "I can carry that. No trouble."
+   "Mm. Okay.",
+   "I'll carry it."
   ],
   "quest": [
-   "I'll go first. Stay behind me.",
-   "Mind the step there. Careful now."
+   "I'll go first.",
+   "Careful now."
   ],
   "thanks": [
-   "For me? Oh... thank you.",
-   "I'll hold it gently. Thank you."
+   "Oh... thank you.",
+   "For me...?"
   ],
   "sounds": {
    "base": "Mm.",
@@ -102,12 +102,12 @@
    "attack": "Hrrah!"
   },
   "cues": [
-   "slow and deep, careful, a pause before 'careful'",
-   "easy and warm, an unbothered rumble, slight smile",
-   "protective, low and calm, slow on 'Stay behind me'",
-   "worried and kind, drawing out 'Careful now' slowly",
+   "slow and low, a careful hum before 'Okay'",
+   "easy and warm, a slow steady promise",
+   "protective and calm, slow and sure",
+   "slow and kind, gently warning everyone",
    "touched; the 'Oh...' drawn out, then a shy thank you",
-   "tender and slow, each word set down gently",
+   "shy and amazed, voice going low and tender",
    "a low, slow, thoughtful hum",
    "a low, warm, slow chuckle",
    "a deep, reluctant growl, holding back",
@@ -121,16 +121,16 @@
   "voice": "echo",
   "direction": "a team dad adult man, the fussing father of the squad: sigh before you nag, scold warmly and briskly about food, sleep and posture, then chuckle proudly like a dad",
   "job": [
-   "Fine, but you eat something first.",
-   "I'll handle it. Sit up straight!"
+   "Fine. Eat first.",
+   "I'll handle it."
   ],
   "quest": [
-   "Did everyone pack a warm coat?",
-   "Drink some water. I mean it."
+   "Coats on!",
+   "Water. Now."
   ],
   "thanks": [
-   "Aw, you shouldn't have. Really.",
-   "Thank you. Now go and eat."
+   "Aw, you!",
+   "Thanks. Now eat."
   ],
   "sounds": {
    "base": "Hmm?",
@@ -141,12 +141,12 @@
    "attack": "Hup!"
   },
   "cues": [
-   "a weary sigh first, then stern and loving on 'eat'",
-   "brisk, then SNAPPING 'Sit up straight!' like a dad",
-   "fussing, counting heads, worried rise on 'coat?'",
-   "stern finger-wagging tone, hard on 'I mean it'",
-   "touched and flustered, a warm 'Aw', proud",
-   "grateful, then instantly bossy again on 'go and eat'",
+   "a weary sigh, then a stern fatherly 'Eat first'",
+   "brisk and capable, a dad taking charge",
+   "SNAPPING 'Coats on!' like calling the whole squad",
+   "stern finger-wag, hard on 'Now'",
+   "touched and flustered, a warm 'Aw'",
+   "grateful, then instantly bossy on 'Now eat'",
    "an attentive, checking-on-you hum",
    "a proud, fond dad chuckle",
    "a sharp disapproving click of the tongue",
@@ -160,16 +160,16 @@
   "voice": "echo",
   "direction": "a big brother adult man, the reliable older bro: easygoing and confident, grinning while you speak, relaxed and friendly, giving advice with a hearty laugh and a clap on the shoulder",
   "job": [
-   "Sure thing, buddy. I got this.",
-   "Leave it to me, buddy."
+   "Got it, buddy.",
+   "Leave it."
   ],
   "quest": [
-   "Stick by me out there, buddy.",
-   "Keep your guard up. Let's go!"
+   "Stick close.",
+   "Let's roll!"
   ],
   "thanks": [
-   "Ha! Thanks, buddy. Nice one.",
-   "You got me something? Aw, thanks."
+   "Ha! Thanks!",
+   "Aw, buddy."
   ],
   "sounds": {
    "base": "Mm-hm?",
@@ -180,12 +180,12 @@
    "attack": "Hyah!"
   },
   "cues": [
-   "relaxed and grinning, easy confidence on 'I got this'",
-   "warm and sure, a reassuring drop on 'buddy'",
-   "protective but cheerful, steady and calm",
-   "advice tone, then a pumped-up 'Let's go!'",
+   "relaxed and grinning, easy on 'buddy'",
+   "confident and casual, a wink in it",
+   "protective but cheerful, steady",
+   "pumped-up and friendly, a grin on 'roll'",
    "a hearty laugh on 'Ha!', genuinely pleased",
-   "surprised and touched, a grin on 'Aw, thanks'",
+   "touched and warm, a fond drop on 'buddy'",
    "an easy, friendly questioning hum",
    "a big, open, hearty laugh",
    "an annoyed click, like scolding a little brother",
@@ -199,16 +199,16 @@
   "voice": "ash",
   "direction": "a daddy adult man, the big protective father figure: loud, warm and booming, steady as a rock, fond and fiercely protective, laughing a huge warm laugh",
   "job": [
-   "Leave it with me, kiddo.",
-   "Got it. You get some sleep!"
+   "On it, champ.",
+   "Leave it."
   ],
   "quest": [
-   "Stay behind me, kiddo. Always.",
-   "Everybody eat before we go!"
+   "Behind me!",
+   "Eat first!"
   ],
   "thanks": [
-   "Ha! Thank you, kiddo!",
-   "Aw. I'll keep it safe."
+   "Ha! Thanks!",
+   "Aw, champ."
   ],
   "sounds": {
    "base": "Hm.",
@@ -219,12 +219,12 @@
    "attack": "Hraah!"
   },
   "cues": [
-   "deep, steady and warm, a fatherly drop on 'kiddo'",
-   "loud and caring, booming 'get some sleep!'",
-   "low and protective, firm and slow on 'Always'",
-   "BOOMING like calling the family to dinner",
-   "a big laugh on 'Ha!', loud and proud",
-   "gruffly touched, voice going warm and deep",
+   "deep and warm, a fatherly drop on 'champ'",
+   "steady as a rock, reassuring",
+   "BOOMING and protective, an order",
+   "loud, like calling the family to dinner",
+   "a big booming laugh on 'Ha!'",
+   "gruffly touched, voice going warm and low",
    "a deep, steady, watchful hum",
    "a big, booming belly laugh",
    "a stern, deep, disapproving huff",
@@ -238,16 +238,16 @@
   "voice": "echo",
   "direction": "a nice guy adult man: eager to help, upbeat and friendly, talking a little fast as you offer to fix or carry things, always smiling, an easy light laugh",
   "job": [
-   "Sure! Anything else I can do?",
-   "No problem! I'll have it done."
+   "Sure thing!",
+   "No problem!"
   ],
   "quest": [
-   "I'll carry the heavy stuff, okay?",
-   "Need anything? Just ask me!"
+   "Need a hand?",
+   "I'll carry it!"
   ],
   "thanks": [
-   "Oh, wow. Thank you!",
-   "You didn't have to! Thanks!"
+   "Oh, wow! Thanks!",
+   "You shouldn't have!"
   ],
   "sounds": {
    "base": "Hm?",
@@ -258,12 +258,12 @@
    "attack": "Hup!"
   },
   "cues": [
-   "cheerful and quick, eager on 'Anything else'",
-   "bright and reliable, smiling on 'No problem!'",
-   "already offering, quick and helpful",
-   "warm and eager, rising on 'Just ask me!'",
+   "cheerful and quick, eager to help",
+   "bright and smiling, rising on 'problem'",
+   "already offering, warm and quick",
+   "eager and helpful, a little fast",
    "genuinely surprised 'Oh, wow', then warm gratitude",
-   "flustered and pleased, fast 'You didn't have to!'",
+   "flustered and pleased, fast and bashful",
    "an attentive, friendly hum",
    "a warm, easy little laugh",
    "a mildly bothered hum, too nice to be angry",
@@ -277,16 +277,16 @@
   "voice": "echo",
   "direction": "a gentleman adult man, the courteous English-style gentleman: speak crisply and politely, every word polished and correct, cheerful and gracious like a host at a garden party, a light refined laugh",
   "job": [
-   "Certainly. Consider it done.",
-   "With pleasure. I'll see to it."
+   "Certainly.",
+   "With pleasure."
   ],
   "quest": [
-   "After you. Shall we go?",
-   "A fine day for it, old friend."
+   "After you.",
+   "Shall we?"
   ],
   "thanks": [
-   "How kind. Thank you very much.",
-   "Oh, splendid. I'm most grateful."
+   "How kind.",
+   "Most grateful."
   ],
   "sounds": {
    "base": "Hmm?",
@@ -297,12 +297,12 @@
    "attack": "Haa!"
   },
   "cues": [
-   "crisp and polished, a little bow in 'Certainly'",
-   "warm and courteous, gracious on 'With pleasure'",
-   "polite, holding the door, gentle rise on 'Shall we go?'",
-   "cheerful small talk, pleased, savoring 'fine day'",
+   "crisp and polished, a little bow in it",
+   "warm and courteous, gracious",
+   "polite, holding the door, gentle and smiling",
+   "a light, courteous lift on 'we?'",
    "sincere and elegant, precise diction",
-   "delighted, 'splendid' crisp and bright",
+   "delighted, crisp and refined",
    "a polite, inquiring hum",
    "a light, refined chuckle",
    "a dignified huff of disapproval",
@@ -316,16 +316,16 @@
   "voice": "echo",
   "direction": "a workaholic adult man: brisk, restless and driven, fire off short words fast with no pauses, already impatient for the next task, sincere and earnest about work",
   "job": [
-   "Good. What's next after this?",
-   "On it. Got anything else?"
+   "On it. Next?",
+   "Done. More?"
   ],
   "quest": [
-   "Finally. Let's get moving!",
-   "Right. Let's move. No breaks."
+   "Finally!",
+   "Moving. Now."
   ],
   "thanks": [
-   "Thanks. Back to work, then.",
-   "Oh. Thank you. Anything to do?"
+   "Thanks. Back.",
+   "Oh. Thanks."
   ],
   "sounds": {
    "base": "Hm.",
@@ -336,12 +336,12 @@
    "attack": "Hup!"
   },
   "cues": [
-   "fast and businesslike, hungry on 'What's next'",
-   "clipped, instant, already turning away to work",
-   "relieved and impatient, 'Finally' exhaled hard",
-   "brisk command, sharp on 'No breaks'",
-   "a quick thanks, then straight back to business",
-   "caught off guard, then eager again on 'Anything to do?'",
+   "fast, hungry on 'Next?'",
+   "clipped, instantly asking for more",
+   "relieved and impatient, 'Finally!' exhaled hard",
+   "brisk command, sharp and fast",
+   "a quick thanks, already turning back to work",
+   "caught off guard, a short distracted thanks",
    "a short, busy, distracted hum",
    "a brief, satisfied huff of a laugh",
    "an impatient click, time is wasting",
@@ -355,16 +355,16 @@
   "voice": "cedar",
   "direction": "an earnest rookie adult man, the eager shonen newbie: LOUD and fired up, words rushing out, voice cracking with excitement, desperate to prove himself, never giving up",
   "job": [
-   "Yes! I won't let you down!",
-   "I'll do it! Watch me!"
+   "Yes! Leave it!",
+   "Watch me!"
   ],
   "quest": [
-   "I'm ready! Let's GO!",
-   "I'll work so hard out there!"
+   "Let's GO!",
+   "I'm ready!"
   ],
   "thanks": [
-   "Really? Thank you so much!",
-   "I'll earn this, I promise!"
+   "Really?! Thanks!",
+   "I'll earn it!"
   ],
   "sounds": {
    "base": "Hm?!",
@@ -375,12 +375,12 @@
    "attack": "Hyaaah!"
   },
   "cues": [
-   "SHOUT 'Yes!' at full energy, then fast and determined",
-   "loud and proud, pushing hard on 'Watch me!'",
-   "bursting, almost yelling 'Let's GO!'",
-   "earnest and fired up, stretching 'so hard'",
-   "voice cracking upward on 'Really?', overwhelmed",
-   "solemn and fierce, a fist-clench on 'I promise!'",
+   "SHOUT 'Yes!' at full energy, then fast",
+   "loud and proud, pushing hard on 'Watch'",
+   "bursting, almost yelling 'GO!'",
+   "fired up, fists clenched, loud",
+   "voice cracking upward on 'Really?!'",
+   "solemn and fierce, a promise",
    "an alert, eager hum, ready for orders",
    "an excited, proud giggle",
    "a frustrated growl at himself",
@@ -394,16 +394,16 @@
   "voice": "cedar",
   "direction": "an idealist adult man, the hopeful dreamer: speak brightly and sincerely, full of conviction, every line lifting with optimism, like he truly believes everyone is good",
   "job": [
-   "Sure! It'll help someone.",
-   "Gladly. This really matters."
+   "Gladly!",
+   "It matters."
   ],
   "quest": [
-   "Maybe we can talk them down.",
-   "There's good in everyone. Let's go!"
+   "We can help!",
+   "Onward!"
   ],
   "thanks": [
-   "That's so kind. Thank you!",
-   "See? People are good."
+   "That's so kind!",
+   "See? Good people."
   ],
   "sounds": {
    "base": "Mm?",
@@ -414,10 +414,10 @@
    "attack": "Haah!"
   },
   "cues": [
-   "bright and sincere, glowing on 'help someone'",
-   "earnest, a warm emphasis on 'really matters'",
-   "hopeful, gently persuasive, rising at the end",
-   "full of conviction, uplifting, a smile on 'Let's go!'",
+   "bright and sincere, glowing",
+   "earnest, a warm emphasis on 'matters'",
+   "hopeful and uplifting, rising",
+   "full of conviction, bright and ringing",
    "moved and grateful, warm and open",
    "triumphant and happy, like he proved a point",
    "a hopeful, curious little hum",
@@ -433,16 +433,16 @@
   "voice": "ash",
   "direction": "a loyal retainer adult man, the devoted samurai-style servant: speak slowly, solemnly and formally, every line like a bow, solemn as an oath, addressing you as 'my lord'",
   "job": [
-   "As you command, my lord.",
-   "It will be done, my lord."
+   "As you command.",
+   "Yes, my lord."
   ],
   "quest": [
-   "I go where you go, my lord.",
-   "I'll guard you with my life."
+   "I follow.",
+   "My life, yours."
   ],
   "thanks": [
-   "I'm unworthy of this, my lord.",
-   "My lord. I'll treasure it always."
+   "I'm unworthy.",
+   "My lord... thanks."
   ],
   "sounds": {
    "base": "Hm.",
@@ -453,12 +453,12 @@
    "attack": "Haa!"
   },
   "cues": [
-   "solemn and deep, a reverent drop on 'my lord'",
+   "solemn and deep, a reverent bow",
    "grave and slow, spoken like a vow",
    "steady and devoted, unshakable",
-   "a fierce, low oath, hard on 'my life'",
+   "a fierce, low oath",
    "humbled, voice lowering with emotion",
-   "deeply moved, slow and formal",
+   "deeply moved, a pause after 'lord'",
    "a low, attentive hum, awaiting orders",
    "a small, restrained hum of satisfaction",
    "a stern grunt of disapproval",
@@ -472,16 +472,16 @@
   "voice": "ash",
   "direction": "a hot-blooded adult man, the shonen hero who yells everything: SHOUT every line at full force, passionate and fearless, burning with energy, a raspy voice from all the yelling",
   "job": [
-   "Yeah! Leave it all to me!",
-   "I'll do it! Full power!"
+   "YEAH!",
+   "Full power!"
   ],
   "quest": [
-   "Let's go! I'm all fired up!",
-   "Nobody's stopping us today!"
+   "LET'S GO!",
+   "I'm fired up!"
   ],
   "thanks": [
-   "Whoa! Thanks, I mean it!",
-   "This is great! Thank you!"
+   "Whoa! Thanks!",
+   "This rocks!"
   ],
   "sounds": {
    "base": "Hm?!",
@@ -492,12 +492,12 @@
    "attack": "Oraaa!"
   },
   "cues": [
-   "SHOUT 'Yeah!' with fists raised, then booming",
-   "yelling, loudest on 'Full power!'",
-   "roaring with excitement, hard on 'fired up!'",
-   "a battle cry, every word punched",
-   "shocked 'Whoa!', then a loud, sincere thanks",
-   "overjoyed, shouting the thanks",
+   "a huge roaring shout, fists raised",
+   "yelling, loudest on 'power!'",
+   "screaming the battle cry at full force",
+   "roaring with excitement, punching each word",
+   "shocked 'Whoa!', then a loud sincere thanks",
+   "overjoyed, shouting it at the top of his lungs",
    "a loud, alert, fired-up hum",
    "a huge, roaring laugh",
    "a furious, long roar",
@@ -511,16 +511,16 @@
   "voice": "echo",
   "direction": "a knight in shining armor adult man, the noble hero: speak clearly and nobly, steady and sincere, warm and brave, like a storybook knight swearing to protect the weak",
   "job": [
-   "It would be my honor.",
-   "Gladly. You can count on me."
+   "My honor.",
+   "Count on me."
   ],
   "quest": [
-   "Stay close. I'll protect you.",
-   "Anyone in trouble, we help."
+   "I'll protect you.",
+   "Stay close."
   ],
   "thanks": [
-   "You honor me. Thank you.",
-   "Thank you. I'll carry it proudly."
+   "You honor me.",
+   "Thank you, truly."
   ],
   "sounds": {
    "base": "Hm.",
@@ -532,11 +532,11 @@
   },
   "cues": [
    "noble and warm, ringing on 'honor'",
-   "steady and reassuring, calm confidence on 'count on me'",
-   "protective and brave, firm on 'protect you'",
-   "resolute, a hero's conviction",
+   "steady and reassuring, a hero's promise",
+   "protective and brave, firm",
+   "a gentle but firm order",
    "humbled and gracious, a slight bow",
-   "proud and sincere, lifting on 'proudly'",
+   "sincere and warm, slow on 'truly'",
    "a calm, attentive hum",
    "a warm, noble laugh",
    "a righteous grunt of anger",
@@ -550,16 +550,16 @@
   "voice": "cedar",
   "direction": "a nerd adult man, the excitable otaku: talk FAST and excited, tumbling over your words, gushing about the thing you love, little giggly laughs, unable to hold the excitement in",
   "job": [
-   "Oh, neat! Can I look closer?",
-   "Sure! Actually, I know this one!"
+   "Ooh, neat!",
+   "Actually, yes!"
   ],
   "quest": [
-   "Do they have old books there?",
-   "Ooh, I read about this!"
+   "Old books there?",
+   "Ooh! Ooh!"
   ],
   "thanks": [
-   "No way! Oh, this is great!",
-   "For me? Oh, thank you, thank you!"
+   "No way!",
+   "This is great!"
   ],
   "sounds": {
    "base": "Hm?",
@@ -570,12 +570,12 @@
    "attack": "Hyup!"
   },
   "cues": [
-   "thrilled, fast, leaning in on 'look closer?'",
-   "rushing, proud, hitting 'I know this one!'",
-   "hopeful and fast, voice lifting on 'old books'",
-   "a long excited 'Ooh', then gushing fast",
-   "disbelief on 'No way!', then giddy",
-   "overjoyed, repeating 'thank you' faster each time",
+   "thrilled and fast, a long excited 'Ooh'",
+   "rushing, proud of knowing the answer",
+   "hopeful and fast, voice lifting",
+   "bouncing, repeating 'Ooh!' faster each time",
+   "disbelief, then giddy laughter",
+   "gushing, words tumbling out fast",
    "a curious, excited little hum",
    "a giddy, nerdy snicker",
    "an exasperated, whiny grunt",
@@ -589,16 +589,16 @@
   "voice": "cedar",
   "direction": "a dandere adult man, the shy silent type: pause before every line, speak hesitantly in very few words, shy and gentle, then let a small sudden warmth slip through",
   "job": [
-   "...Okay. I'll do it.",
-   "...Sure. Leave it to me."
+   "...Okay.",
+   "...Sure."
   ],
   "quest": [
-   "...Okay. I'll stay close.",
-   "...Will there be animals?"
+   "...I'll come.",
+   "...Animals?"
   ],
   "thanks": [
-   "...Thank you. Really.",
-   "...Oh. I like it. Thanks."
+   "...Thank you.",
+   "...I like it."
   ],
   "sounds": {
    "base": "...Mm.",
@@ -609,11 +609,11 @@
    "attack": "Hn!"
   },
   "cues": [
-   "a long hesitant pause first, then a shy, gentle yes",
-   "a pause, then a little more confident",
+   "a long hesitant pause first, then a shy yes",
+   "a pause, then a small gentle 'Sure'",
    "a pause, then gentle and trusting",
-   "pause, then a sudden small spark of hope on 'animals?'",
-   "pause, then shy and sincere, warm on 'Really'",
+   "a pause, then a small spark of hope",
+   "a pause, then shy and sincere",
    "surprised pause, then a shy smile you can hear",
    "a shy, hesitant hum",
    "a small, shy giggle",
@@ -628,16 +628,16 @@
   "voice": "cedar",
   "direction": "a shrinking violet adult man, the timid wallflower: speak hesitantly with 'um' before words, apologetic and unsure, every sentence trailing up into a nervous question",
   "job": [
-   "Um, okay. If you're sure...",
-   "Me? Um. I'll try. Sorry."
+   "Um... okay.",
+   "Me? Sorry..."
   ],
   "quest": [
-   "Um... I'll try not to slow you.",
-   "Should I... go in the back?"
+   "Um... sure.",
+   "Should I...?"
   ],
   "thanks": [
-   "Oh! Um. For me? Thank you.",
-   "You... really? Thank you."
+   "Oh! Um... thanks.",
+   "R-really?"
   ],
   "sounds": {
    "base": "Um?",
@@ -648,12 +648,12 @@
    "attack": "Nn-hah!"
   },
   "cues": [
-   "hesitant 'Um', nervous, unsure rise at the end",
-   "startled on 'Me?', then a tiny apologetic 'Sorry'",
-   "worried and halting, stretching the 'Um...'",
-   "timid, pausing, hoping to hide",
-   "startled 'Oh!', flustered stumbling thanks",
-   "disbelief, a shaky pause, then grateful",
+   "a nervous 'Um', trailing off unsure",
+   "startled on 'Me?', then a tiny apology",
+   "hesitant and halting, a timid yes",
+   "timid and unsure, trailing off",
+   "startled 'Oh!', then a flustered stumbling thanks",
+   "disbelief, a shaky stammer",
    "a timid, questioning 'Um?'",
    "a nervous, embarrassed little laugh",
    "a frustrated whimper, holding it in",
@@ -667,16 +667,16 @@
   "voice": "cedar",
   "direction": "a hajidere adult man, the guy who blushes at everything: friendly and easy at first, then FLUSTERED, stammering and rushing the moment feelings come up, an embarrassed laugh breaking through",
   "job": [
-   "Sure! Easy. Leave it to me.",
-   "Oh, me? Okay, sure!"
+   "Sure! Easy.",
+   "Oh, me?"
   ],
   "quest": [
-   "Let's go! I-I mean, ready?",
-   "Right behind you. Um, not too close!"
+   "L-let's go!",
+   "I-I'm ready!"
   ],
   "thanks": [
-   "Wh-what? For me? Th-thanks!",
-   "Y-you didn't have to! Thank you."
+   "Th-thanks!",
+   "Wh-what? For me?"
   ],
   "sounds": {
    "base": "Hm?",
@@ -687,12 +687,12 @@
    "attack": "Yah!"
   },
   "cues": [
-   "friendly and confident, easy and bright",
-   "surprised, then a bit flustered and fast",
-   "excited, then stammering 'I-I mean', red-faced",
-   "calm, then panicking on 'not too close!'",
-   "STUTTERING hard, voice cracking upward on 'Th-thanks!'",
-   "flustered stammer, then a rushed, sincere thanks",
+   "friendly and confident, easy",
+   "surprised, a bit flustered",
+   "excited, then stammering, red-faced",
+   "STUTTERING, voice cracking upward",
+   "STUTTERING hard, voice cracking high on 'Th-thanks!'",
+   "flustered stammer, rushing the words",
    "a friendly questioning hum",
    "an embarrassed, flustered laugh",
    "a frustrated, flustered groan",
@@ -706,16 +706,16 @@
   "voice": "echo",
   "direction": "a recluse adult man, the awkward hermit: sigh before speaking, reluctant and flat, short halting words, clearly wanting the conversation over so he can go back to his tent",
   "job": [
-   "Fine. I'll do it alone.",
-   "Okay. Then I'm going back."
+   "Fine. Alone.",
+   "Ugh. Okay."
   ],
   "quest": [
-   "Do I have to talk to people?",
-   "Okay. Let's be quick about it."
+   "Must I?",
+   "Fine. Quick."
   ],
   "thanks": [
    "Oh. Uh. Thanks.",
-   "...Thanks. I'll keep it."
+   "...Thanks."
   ],
   "sounds": {
    "base": "...Hm.",
@@ -726,9 +726,9 @@
    "attack": "Hff!"
   },
   "cues": [
-   "a heavy sigh first, then flat, firm on 'alone'",
-   "reluctant, already turning away",
-   "dread, a groan in 'talk to people?'",
+   "a heavy sigh first, then flat",
+   "a reluctant groan, already turning away",
+   "a dreading groan on 'Must I?'",
    "resigned, hurrying, wanting it over",
    "caught off guard, awkward stumbling thanks",
    "a pause, then a small, shy warmth",
@@ -745,16 +745,16 @@
   "voice": "cedar",
   "direction": "a klutz adult man, the clumsy dork: flustered and eager, apologizing constantly, words tripping over each other, a nervous laugh, trying SO hard and failing anyway",
   "job": [
-   "Okay! I won't drop it. Probably.",
-   "Sorry, yes! I'll be careful!"
+   "Okay! Oops.",
+   "Sorry! Yes!"
   ],
   "quest": [
-   "Sorry! I'm coming, wait up!",
-   "I'll watch my step this time!"
+   "Wait up!",
+   "Coming! Sorry!"
   ],
   "thanks": [
-   "For me? Oops, almost dropped it!",
-   "Thank you! Sorry, thank you!"
+   "Oops! Thanks!",
+   "Sorry! Thank you!"
   ],
   "sounds": {
    "base": "Huh?",
@@ -765,12 +765,12 @@
    "attack": "Hyaa!"
   },
   "cues": [
-   "confident, then unsure, a nervous drop on 'Probably'",
+   "eager, then a panicked 'Oops' like dropping something",
    "flustered, fast apology, then earnest",
-   "out of breath, scrambling, panicky 'wait up!'",
-   "determined, overly careful, slow on 'this time'",
-   "happy gasp, then a panicked yelp on 'Oops'",
-   "flustered, tumbling over the thanks",
+   "out of breath, scrambling, panicky",
+   "stumbling, rushed apology mid-run",
+   "happy gasp, then a panicked 'Oops', then thanks",
+   "flustered, tumbling over the words",
    "a confused, startled 'Huh?'",
    "a nervous, sheepish laugh",
    "a whiny, frustrated groan",
@@ -784,16 +784,16 @@
   "voice": "echo",
   "direction": "a doormat adult man, the pushover: say yes before the question even ends, mild and eager to please, a nervous little laugh, never once pushing back",
   "job": [
-   "Sure, okay. Whatever you need.",
-   "Yeah, okay. I can do that too."
+   "Sure, okay.",
+   "Yeah, okay."
   ],
   "quest": [
-   "Sure, okay. I'll go.",
-   "Okay. Whatever you think is best."
+   "Okay. Sure.",
+   "If you want."
   ],
   "thanks": [
-   "Oh, okay. Thank you!",
-   "You're sure? Okay. Thanks."
+   "Oh, okay. Thanks.",
+   "You're sure?"
   ],
   "sounds": {
    "base": "Mm?",
@@ -806,10 +806,10 @@
   "cues": [
    "instant agreement, rushed, eager to please",
    "a tiny tired sigh, then agreeing anyway",
-   "agreeable and fast, no questions asked",
-   "meek, deferring, voice dropping at the end",
+   "agreeable and fast, no questions",
+   "meek, deferring, voice dropping",
    "surprised, then grateful and nervous",
-   "unsure, double-checking, then a small thanks",
+   "unsure, double-checking, voice rising",
    "a mild, waiting-for-orders hum",
    "a nervous, people-pleasing laugh",
    "a meek, swallowed complaint",
@@ -823,16 +823,16 @@
   "voice": "cedar",
   "direction": "a genki adult man: LOUD, fast and excited, almost shouting, every line jumping up in pitch, laughing between words, bouncing with energy, he can barely stand still",
   "job": [
-   "YES! Right now? Let's do it!",
-   "Ooh, me! Me! I'll do it!"
+   "YES! YES!",
+   "Me! Me!"
   ],
   "quest": [
-   "Let's go, let's GO!",
-   "Race you there! Come on!"
+   "Let's GO!",
+   "Race you!"
   ],
   "thanks": [
-   "Whoa, for me? AWESOME!",
-   "Yay! Thank you SO much!"
+   "AWESOME!",
+   "Yay! Thanks!"
   ],
   "sounds": {
    "base": "Hm?!",
@@ -843,12 +843,12 @@
    "attack": "Yaaah!"
   },
   "cues": [
-   "SHOUT 'YES!' at full energy, then fast and bouncy",
-   "jumping up and down, loud and repeating 'Me!'",
+   "SHOUT both 'YES!' at full energy, bouncing",
+   "jumping up and down, loud and repeating",
    "almost screaming 'GO!', breathless",
-   "challenging, laughing, loud on 'Come on!'",
-   "gasping 'Whoa', then screaming 'AWESOME!'",
-   "squealing 'Yay!', hard on 'SO much'",
+   "challenging you, laughing, already running",
+   "screaming 'AWESOME!' with joy",
+   "squealing 'Yay!', fast and bright",
    "a bright, bouncy, eager hum",
    "a big, loud, cheering 'Yahoo!'",
    "a pouting, frustrated grunt",
@@ -862,16 +862,16 @@
   "voice": "echo",
   "direction": "a deredere adult man, the openly lovey-dovey sweetheart: sunny and affectionate, full of happy exclamations, beaming at you, a fond laugh in every line",
   "job": [
-   "Sure! Happy to help you!",
-   "For you? Of course!"
+   "Sure! Happy to!",
+   "For you? Sure!"
   ],
   "quest": [
-   "Great, a trip together!",
-   "Let's go! How are you feeling?"
+   "Together! Yay!",
+   "Let's go!"
   ],
   "thanks": [
-   "Aw, I love it! Thank you!",
-   "You're the best. Really, thanks!"
+   "I love it!",
+   "You're the best!"
   ],
   "sounds": {
    "base": "Hm?",
@@ -882,12 +882,12 @@
    "attack": "Hah!"
   },
   "cues": [
-   "beaming and bright, warm on 'Happy'",
+   "beaming and bright, warm",
    "affectionate, a smile on 'For you?'",
-   "delighted, glowing on 'together!'",
-   "cheerful, then caring and warm on the question",
-   "a happy 'Aw', overjoyed and loving",
-   "sincere and warm, slow and fond on 'the best'",
+   "delighted, glowing on 'Together!'",
+   "cheerful and affectionate, bright",
+   "a happy gasp, overjoyed and loving",
+   "sincere and warm, slow and fond",
    "a warm, happy hum",
    "a bright, affectionate laugh",
    "a pouty, unconvincing grumble",
@@ -901,16 +901,16 @@
   "voice": "cedar",
   "direction": "an airhead adult man, the spacey dreamer: slow, sunny and drifting, losing your place mid-sentence, distracted by clouds and birds, vague happy hums and an easy laugh",
   "job": [
-   "Huh? Oh, sure. What was it?",
-   "Okay! Um... which one again?"
+   "Huh? Oh, sure.",
+   "Um... which?"
   ],
   "quest": [
-   "Ooh, look at the clouds today.",
-   "Are we going now? Okay!"
+   "Ooh, clouds.",
+   "Oh, now? Okay!"
   ],
   "thanks": [
-   "Oh, pretty! Thanks!",
-   "For me? Huh. Neat, thanks."
+   "Ooh, pretty!",
+   "Huh. Neat."
   ],
   "sounds": {
    "base": "Huh?",
@@ -921,9 +921,9 @@
    "attack": "Hup!"
   },
   "cues": [
-   "startled from a daydream, then vague and cheerful",
-   "bright, then lost, a long confused 'Um...'",
-   "distracted and dreamy, drawn out 'Ooh'",
+   "startled from a daydream, then vague",
+   "lost, a long confused 'Um...'",
+   "distracted and dreamy, drawn out",
    "just catching on, then happily cheerful",
    "delighted by something shiny, slow and sunny",
    "puzzled, then pleased, drifting",
@@ -940,16 +940,16 @@
   "voice": "ash",
   "direction": "a boisterous bruiser adult man, the jolly tavern brawler: LOUD and booming, roaring with laughter in every line, rough and hearty, like shouting across a crowded tavern",
   "job": [
-   "Ha! Easy work! I'm in!",
-   "Sure! Then drinks are on you!"
+   "Ha! I'm in!",
+   "Easy work!"
   ],
   "quest": [
-   "Ha! Finally, a good scrap!",
-   "Let's go knock some heads!"
+   "A scrap! Ha!",
+   "Let's brawl!"
   ],
   "thanks": [
-   "Ha ha! Now THAT'S a gift!",
-   "Thanks! Let's drink to it!"
+   "Now THAT'S good!",
+   "Ha! Drinks!"
   ],
   "sounds": {
    "base": "Hm?",
@@ -961,8 +961,8 @@
   },
   "cues": [
    "a booming 'Ha!', loud and jolly",
-   "laughing, shouting 'drinks are on you!'",
-   "gleeful and loud, savoring 'good scrap!'",
+   "laughing, loud and rough",
+   "gleeful and loud, savoring 'scrap'",
    "rowdy, rough and cheerful",
    "a huge laugh, loudest on 'THAT'S'",
    "roaring like raising a mug",
@@ -979,16 +979,16 @@
   "voice": "ash",
   "direction": "a himbo adult man, the big sweet dumb hunk: speak slowly and simply, earnest and friendly, a little puzzled, proudly saying the obvious, with a big easy laugh",
   "job": [
-   "Okay! I can lift that.",
-   "Sure. What am I doing?"
+   "Okay! Lifting.",
+   "Uh, sure."
   ],
   "quest": [
-   "Okay. Which way is it?",
-   "Cool. I'll hit the bad guys."
+   "Which way?",
+   "Cool. Okay."
   ],
   "thanks": [
-   "Oh. Nice. Thanks.",
-   "For me? Huh. Thanks, boss."
+   "Oh. Nice.",
+   "Thanks, boss!"
   ],
   "sounds": {
    "base": "Huh.",
@@ -999,12 +999,12 @@
    "attack": "Hngh!"
   },
   "cues": [
-   "proud and simple, happy on 'lift that'",
-   "cheerful, then honestly puzzled on the question",
+   "proud and simple, happy",
+   "cheerful, then honestly puzzled",
    "earnest and slow, looking around",
-   "pleased with himself, simple and proud",
-   "slow, honest, a pause between words",
-   "slowly surprised, then a big grin on 'boss'",
+   "slow and simple, a happy shrug",
+   "slow and honest, a pause between words",
+   "a big grin, proud on 'boss'",
    "a slow, simple 'Huh.'",
    "a big, dopey, happy laugh",
    "a confused, grumbling hum",
@@ -1018,16 +1018,16 @@
   "voice": "echo",
   "direction": "a foodie adult man, the opinionated camp cook: jolly and fussy, savoring every food word, judging everyone's cooking, a hungry chuckle and an offended sniff at bad food",
   "job": [
-   "Fine. Who's cooking tonight?",
-   "Sure. Don't you touch my pot."
+   "Who's cooking?",
+   "Not my pot!"
   ],
   "quest": [
-   "Did you pack the good salt?",
-   "I'll cook. You'd burn it."
+   "Got the salt?",
+   "I'll cook."
   ],
   "thanks": [
-   "Ooh, does it go with soup?",
-   "Thank you! I'll make you dinner!"
+   "Ooh, tasty?",
+   "Thanks! I'll cook!"
   ],
   "sounds": {
    "base": "Mm?",
@@ -1038,12 +1038,12 @@
    "attack": "Hup!"
   },
   "cues": [
-   "agreeable, then suspicious and fussy on 'cooking'",
-   "jolly, then sternly protective on 'my pot'",
-   "worried, fussy, a judging sniff",
-   "confident and teasing, a smug chuckle",
+   "suspicious and fussy, judging",
+   "sternly protective, hard on 'my'",
+   "worried and fussy, a judging sniff",
+   "confident and smug, no arguing",
    "a long hungry 'Ooh', savoring",
-   "jolly and generous, warm and loud on 'dinner!'",
+   "jolly and generous, loud on 'cook!'",
    "a hungry, curious hum",
    "a satisfied, savoring laugh",
    "an offended, fussy huff",
@@ -1057,16 +1057,16 @@
   "voice": "echo",
   "direction": "a showman adult man, the flamboyant stage performer: big and THEATRICAL, grand pauses and flourishes, playing every line to an audience, a delighted stage laugh",
   "job": [
-   "Ah! A job worthy of me!",
-   "Watch closely, everyone!"
+   "Behold!",
+   "Watch closely!"
   ],
   "quest": [
-   "Our audience awaits! Let's go!",
-   "Ah, the open road! I love it!"
+   "The stage awaits!",
+   "Ta-da! Onward!"
   ],
   "thanks": [
-   "For me? Oh, how wonderful!",
-   "A gift! How dramatic! Thank you!"
+   "How wonderful!",
+   "Bravo! Thanks!"
   ],
   "sounds": {
    "base": "Hmm?",
@@ -1077,12 +1077,12 @@
    "attack": "Hyah!"
   },
   "cues": [
-   "a grand, stretched 'Ah!', then booming",
-   "announcing to a crowd, a dramatic pause before 'everyone!'",
+   "a grand, stretched 'Behold!', arms wide",
+   "announcing to a crowd, a dramatic pause",
    "sweeping and grand, like opening night",
-   "a dramatic sigh of joy, arms wide",
+   "a showy flourish on 'Ta-da!'",
    "theatrical gasp, swooning on 'wonderful!'",
-   "over the top, each phrase bigger",
+   "over the top, clapping on 'Bravo!'",
    "a dramatic, inquiring hum",
    "a big, theatrical stage laugh",
    "an exaggerated, offended huff",
@@ -1096,16 +1096,16 @@
   "voice": "cedar",
   "direction": "a tsundere adult man: proud and prickly, snap the words out with annoyance, deny any kindness fiercely, then stumble, stutter and get flustered when you have to be nice",
   "job": [
-   "Fine! Only because nobody else will.",
-   "Ugh. Leave it to me, then."
+   "Hmph. Fine.",
+   "W-whatever!"
   ],
   "quest": [
-   "Just don't slow me down, okay?",
-   "I-I'm not going for you!"
+   "Keep up!",
+   "N-not for you!"
   ],
   "thanks": [
-   "It's not like I wanted it!",
-   "...Th-thanks. Don't make it weird."
+   "I-it's nothing!",
+   "...Th-thanks."
   ],
   "sounds": {
    "base": "Hmph.",
@@ -1116,12 +1116,12 @@
    "attack": "Hah!"
   },
   "cues": [
-   "annoyed, a groan on 'Fine', then fast and grudging",
-   "an exaggerated groan on 'Ugh', then grudging",
-   "sharp and bossy, snapping the words",
-   "flustered, stuttering 'I-I'm', too loud",
+   "annoyed, a huff, then grudging 'Fine'",
+   "flustered, stuttering, too loud",
+   "sharp and bossy, snapping",
    "flustered, voice cracking upward, too loud",
-   "a long embarrassed pause, then gruff and fast",
+   "flustered, stuttering, denying everything",
+   "a long embarrassed pause, then a mumbled stutter",
    "a short, offended huff through the nose",
    "a small, smug, satisfied laugh",
    "a sharp, irritated click of the tongue",
@@ -1135,16 +1135,16 @@
   "voice": "ash",
   "direction": "a kamidere adult man, the arrogant god-king: speak slowly and commandingly, utterly certain of your superiority, each word a royal decree, with a low superior chuckle",
   "job": [
-   "You may thank me for agreeing.",
-   "Very well. I permit it."
+   "I permit it.",
+   "Very well."
   ],
   "quest": [
-   "Follow me. Stay behind.",
-   "You're lucky I'm coming."
+   "Follow me.",
+   "Be grateful."
   ],
   "thanks": [
-   "A fitting tribute. I accept.",
-   "Hm. You learn quickly."
+   "A fitting tribute.",
+   "You learn."
   ],
   "sounds": {
    "base": "Hm.",
@@ -1155,10 +1155,10 @@
    "attack": "Hah!"
   },
   "cues": [
-   "slow and regal, expecting gratitude",
-   "a bored, lordly drawl on 'Very well'",
+   "slow and regal, a royal decree",
+   "a bored, lordly drawl",
    "commanding, cold, a ruler's order",
-   "condescending, slow, deeply pleased with himself",
+   "condescending, slow, deeply pleased",
    "grandly accepting, like from a throne",
    "faintly impressed, superior and slow",
    "a low, regal hum",
@@ -1174,16 +1174,16 @@
   "voice": "echo",
   "direction": "a narcissist adult man, the vain pretty boy: preening and theatrical, lingering lovingly on every word about yourself, a pleased little laugh, pouting and sulky when ignored",
   "job": [
-   "Fine. But did you see my hair?",
-   "Only someone as good as me could."
+   "For me? Obviously.",
+   "My hair okay?"
   ],
   "quest": [
-   "Don't let me get dirty, please.",
-   "Try not to stand in my light."
+   "Not in mud.",
+   "Admire me."
   ],
   "thanks": [
-   "Of course. I deserve it.",
-   "Ooh, it matches my eyes!"
+   "I deserve it.",
+   "It matches me!"
   ],
   "sounds": {
    "base": "Hmm?",
@@ -1194,10 +1194,10 @@
    "attack": "Hah!"
   },
   "cues": [
-   "bored, then preening and eager on 'my hair?'",
-   "smug, savoring 'as good as me'",
-   "fussy and vain, a disgusted pause on 'dirty'",
-   "dismissive and smug, drawn out",
+   "smug, savoring 'Obviously' slowly",
+   "fussy and vain, anxious on 'hair'",
+   "disgusted, a vain pause on 'mud'",
+   "preening, slow and theatrical",
    "smug and pleased, totally sincere",
    "delighted, preening, high and admiring",
    "a vain, fishing-for-praise hum",
@@ -1213,16 +1213,16 @@
   "voice": "echo",
   "direction": "an aloof prince adult man, the cool distant prince: speak slowly and elegantly, polite but detached, a bored sigh before lines, warmth always kept at arm's length",
   "job": [
-   "Very well. I suppose I'll see to it.",
-   "As you wish. I suppose."
+   "Very well.",
+   "As you wish."
   ],
   "quest": [
-   "Shall we? Lead on.",
-   "I'll come. Let's not dawdle."
+   "Shall we.",
+   "Lead on."
   ],
   "thanks": [
-   "Thank you. That's very kind.",
-   "How thoughtful. Thank you."
+   "How thoughtful.",
+   "...Thank you."
   ],
   "sounds": {
    "base": "Hm.",
@@ -1233,12 +1233,12 @@
    "attack": "Hah."
   },
   "cues": [
-   "a bored sigh before speaking, 'I suppose' dropped low",
-   "polite but distant, slow and elegant",
-   "cool and courteous, unhurried, a royal ease",
-   "a faint, elegant impatience on 'dawdle'",
-   "polite, formal, carefully reserved",
-   "gracious but distant, a small nod",
+   "a bored sigh before speaking, slow and elegant",
+   "polite but distant, dropped low",
+   "cool and courteous, unhurried",
+   "a faint, elegant impatience",
+   "polite and formal, reserved",
+   "a pause, then gracious but distant",
    "a cool, detached hum",
    "a faint, elegant breath of a laugh",
    "a restrained, princely click of the tongue",
@@ -1252,16 +1252,16 @@
   "voice": "ash",
   "direction": "a proud warrior adult man, the honor-bound fighter: fierce and formal, chin raised, every word spoken with pride, a hard battle-hungry edge, respectful of worthy foes",
   "job": [
-   "I accept. This task is worthy.",
-   "A fair task. I'll do it."
+   "A worthy task.",
+   "I accept."
   ],
   "quest": [
-   "May we meet worthy foes!",
-   "I take the front. It's my right."
+   "To battle!",
+   "The front's mine."
   ],
   "thanks": [
-   "I accept this with honor.",
-   "A worthy gift. Thank you."
+   "An honor.",
+   "A worthy gift."
   ],
   "sounds": {
    "base": "Hm.",
@@ -1274,8 +1274,8 @@
   "cues": [
    "proud and formal, weight on 'worthy'",
    "firm and dignified, a curt nod",
-   "fierce and hungry, ringing out like a toast",
-   "proud and stubborn, hard on 'my right'",
+   "fierce and hungry, ringing out",
+   "proud and stubborn, hard on 'front'",
    "solemn and proud, a warrior's bow",
    "dignified, a deep respectful thanks",
    "a deep, proud, measuring hum",
@@ -1291,16 +1291,16 @@
   "voice": "cedar",
   "direction": "a know-it-all adult man: lecture and correct everyone, crisp and fast, a smug little sigh before each correction, leaning hard on the word 'actually'",
   "job": [
-   "Actually, there's a better way.",
-   "Fine. I'll show you properly."
+   "Actually, yes.",
+   "Fine. Properly."
   ],
   "quest": [
-   "Actually, that's the long way.",
-   "Pack properly this time, please."
+   "Actually, wait.",
+   "Pack properly."
   ],
   "thanks": [
-   "Actually, this is quite good.",
-   "Thank you. It's the good kind."
+   "Actually, nice.",
+   "The good kind!"
   ],
   "sounds": {
    "base": "Ahem.",
@@ -1312,8 +1312,8 @@
   },
   "cues": [
    "a smug sigh, then hitting 'Actually' hard",
-   "condescending and patient, slow on 'properly'",
-   "correcting you, a lecturing 'Actually'",
+   "condescending and patient, slow on 'Properly'",
+   "correcting you, lecturing like a teacher",
    "exasperated, a tired teacher's tone",
    "surprised approval, 'Actually' lifted up",
    "pleased, showing off his knowledge",
@@ -1330,16 +1330,16 @@
   "voice": "echo",
   "direction": "a kuudere adult man, the cool emotionless type: flat, slow and blunt, very few words, no warmth on the surface, unreadable, every line cut short",
   "job": [
-   "Fine. I'll handle it.",
-   "Understood. Leave it to me."
+   "Fine.",
+   "Understood."
   ],
   "quest": [
-   "Let's go. Keep up.",
-   "Let's get this over with."
+   "Let's go.",
+   "Keep up."
   ],
   "thanks": [
-   "...I'll keep it. Thanks.",
-   "Hm. Useful. ...Thanks."
+   "...Thanks.",
+   "Hm. Useful."
   ],
   "sounds": {
    "base": "Hm.",
@@ -1350,12 +1350,12 @@
    "attack": "Hn!"
   },
   "cues": [
-   "flat and cold, clipped short",
+   "flat and cold, one clipped word",
    "flat, no emotion, a slight pause",
    "cold, blunt, already walking away",
-   "bored and flat, a sigh in 'over with'",
+   "flat and bored, a command",
    "a pause, then flat, barely warm",
-   "deadpan, one tiny hint of warmth on 'Thanks'",
+   "deadpan, one tiny hint of warmth",
    "one cold, flat hum",
    "a tiny, barely-there pleased hum",
    "a cold, curt click of the tongue",
@@ -1369,16 +1369,16 @@
   "voice": "ash",
   "direction": "a lone wolf adult man, the brooding loner: guarded and terse, a low raspy voice, short hard words, keeping everyone at a distance, trusting nobody",
   "job": [
-   "Fine. I'll do it my way.",
-   "I work alone. Got it?"
+   "My way.",
+   "Fine."
   ],
   "quest": [
-   "Stay out of my way.",
-   "Don't count on me watching you."
+   "Stay back.",
+   "Don't follow."
   ],
   "thanks": [
-   "Hm. Didn't ask for this.",
-   "...Thanks. Don't expect much."
+   "Didn't ask.",
+   "...Thanks."
   ],
   "sounds": {
    "base": "Hm.",
@@ -1389,10 +1389,10 @@
    "attack": "Hraa!"
   },
   "cues": [
-   "gruff and curt, firm on 'my way'",
-   "cold, a warning on 'Got it?'",
+   "gruff and curt, firm",
+   "a low, raspy grunt of a yes",
    "low and hard, almost a threat",
-   "dismissive, rough and dry",
+   "cold and dismissive, a warning",
    "guarded, suspicious, low and slow",
    "a reluctant pause, then gruff and short",
    "a low, guarded grunt",
@@ -1408,16 +1408,16 @@
   "voice": "echo",
   "direction": "a mysterious adult man, the cryptic stranger: low, slow and amused, a knowing smile in every word, pausing as if hiding a secret, answering questions with questions",
   "job": [
-   "Is that all? Very well.",
-   "Interesting. Why me, I wonder?"
+   "Oh? Very well.",
+   "Interesting..."
   ],
   "quest": [
-   "Do you know what waits there?",
-   "Shall we see what happens?"
+   "Shall we see?",
+   "Curious..."
   ],
   "thanks": [
-   "For me? How curious.",
-   "Thank you. I'll keep it close."
+   "How curious.",
+   "I'll keep it."
   ],
   "sounds": {
    "base": "Hmm?",
@@ -1428,10 +1428,10 @@
    "attack": "Ha."
   },
   "cues": [
-   "amused and slow, a pause after 'all?'",
-   "intrigued, the 'I wonder' drawn out playfully",
+   "amused and slow, a pause after 'Oh?'",
+   "intrigued, the word drawn out playfully",
    "teasing and low, a knowing pause",
-   "a smile in the voice, slow and amused",
+   "drawn out, a smile in the voice",
    "faintly amused, slow on 'curious'",
    "low and warm, a secret in it",
    "a low, knowing hum",
@@ -1447,16 +1447,16 @@
   "voice": "echo",
   "direction": "a cool guy adult man, the unflappable cool dude: relaxed and lazy, drawling slowly, shrugging in every word, completely unimpressed by anything",
   "job": [
-   "Sure. No big deal, man.",
-   "Yeah, sure. I got it."
+   "Sure.",
+   "No big deal."
   ],
   "quest": [
-   "Sure. Let's head out.",
-   "Whatever. I'm ready."
+   "Whatever.",
+   "Let's bounce."
   ],
   "thanks": [
-   "Huh. Nice. Thanks.",
-   "Cool. Appreciate it, man."
+   "Cool. Thanks.",
+   "Nice, man."
   ],
   "sounds": {
    "base": "Mm.",
@@ -1468,10 +1468,10 @@
   },
   "cues": [
    "a lazy shrug, slow and easy",
-   "laid back, drawling the 'sure'",
-   "unhurried, a casual cool drawl",
-   "a bored shrug on 'Whatever'",
-   "mildly pleased, relaxed and cool",
+   "laid back, drawling it out slowly",
+   "a bored shrug, unimpressed",
+   "unhurried, a casual drawl",
+   "mildly pleased, cool and relaxed",
    "cool and easy, a small nod",
    "a cool, lazy hum",
    "a low, relaxed chuckle",
@@ -1486,16 +1486,16 @@
   "voice": "ash",
   "direction": "a paranoid adult man, the conspiracy-minded loner: tense and suspicious, low and raspy, quick edgy words, a wary pause before answering, as if someone might be listening",
   "job": [
-   "Why me? ...Fine. I'll check it.",
-   "Who else knows about this?"
+   "Why me?",
+   "Who knows?"
   ],
   "quest": [
-   "Someone's watching us. I'm sure.",
-   "Check your gear. Twice."
+   "Someone's watching.",
+   "Check twice."
   ],
   "thanks": [
-   "What's this for? What's the catch?",
-   "...Thanks. I'll check it later."
+   "What's the catch?",
+   "...Thanks. Maybe."
   ],
   "sounds": {
    "base": "Hm?!",
@@ -1506,12 +1506,12 @@
    "attack": "Hngh!"
   },
   "cues": [
-   "suspicious 'Why me?', a pause, then grudging",
-   "low, tense, glancing around the room",
+   "suspicious and sharp, a wary pause",
+   "low and tense, glancing around",
    "nervous and certain, low and fast",
-   "intense, hard on 'Twice'",
-   "suspicious, rising fast on each question",
-   "a wary pause, then distrustful",
+   "intense, hard on 'twice'",
+   "suspicious, voice rising fast",
+   "a wary pause, then distrustful on 'Maybe'",
    "a sharp, startled, suspicious grunt",
    "a nervous, uneasy chuckle",
    "an edgy, defensive growl",
@@ -1525,16 +1525,16 @@
   "voice": "echo",
   "direction": "a jerk adult man, the rude jerk: sneering and dismissive, quick and cutting, a scoffing laugh, every word dripping with contempt for whoever he's talking to",
   "job": [
-   "Ugh. Fine, since you can't.",
-   "Sure. Don't mess it up after."
+   "Ugh. Fine.",
+   "Don't screw up."
   ],
   "quest": [
-   "Try not to trip, idiot.",
-   "You look terrible. Let's go."
+   "Move, idiot.",
+   "Keep up."
   ],
   "thanks": [
-   "This? Cheap. ...Thanks.",
-   "Huh. Didn't think you'd bother."
+   "Cheap. ...Thanks.",
+   "Huh. You bothered?"
   ],
   "sounds": {
    "base": "Hah?",
@@ -1545,10 +1545,10 @@
    "attack": "Hah!"
   },
   "cues": [
-   "a contemptuous groan, sneering on 'can't'",
-   "dismissive and rude, openly mocking",
+   "a contemptuous groan, sneering",
+   "dismissive and rude, mocking",
    "sneering, nasty on 'idiot'",
-   "blunt and rude, a scoff in it",
+   "rude and impatient, a scoff",
    "scornful 'Cheap', then a grudging mutter",
    "mocking surprise, dry and rude",
    "a rude, challenging 'Hah?'",
@@ -1564,16 +1564,16 @@
   "voice": "ash",
   "direction": "a grump adult man, the grumpy old soldier: gruff and grumbling, a raspy voice, a heavy sigh before speaking, short-tempered and blunt, complaining about everything",
   "job": [
-   "Bah. Fine. I'll do it.",
-   "Again? Ugh. Give it here."
+   "Bah. Fine.",
+   "Again? Ugh."
   ],
   "quest": [
-   "Bah. It's cold out there.",
-   "Fine. Keep the noise down."
+   "Bah. Cold.",
+   "Pipe down."
   ],
   "thanks": [
-   "Bah. ...Thanks, I suppose.",
-   "Hmph. It's alright. Thanks."
+   "Bah. ...Thanks.",
+   "Hmph. Alright."
   ],
   "sounds": {
    "base": "Hmph.",
@@ -1585,11 +1585,11 @@
   },
   "cues": [
    "a heavy sigh, then a gruff 'Bah', grudging",
-   "complaining, a groan on 'Ugh'",
-   "grumbling, hard on 'cold'",
-   "irritated, snapping 'Keep the noise down'",
+   "complaining, a long groan on 'Ugh'",
+   "grumbling, hard on 'Cold'",
+   "irritated, snapping it out",
    "gruff, then a reluctant mutter",
-   "grudging, gruff, a tiny warmth",
+   "grudging and gruff, a tiny warmth",
    "a gruff, grumpy huff",
    "a rare, gruff chuckle",
    "a loud, dismissive 'Bah!'",
@@ -1603,16 +1603,16 @@
   "voice": "cedar",
   "direction": "a smug tease adult man, the cheeky brat: sly and smirking, a teasing sing-song lilt, a cheeky laugh at the end of lines, loving to get a rise out of you",
   "job": [
-   "Me? Sure. Watch and learn.",
-   "Fine. Try to keep up."
+   "Watch and learn.",
+   "Easy~"
   ],
   "quest": [
-   "Scared? Stay close, then.",
+   "Scared?",
    "Keep up, slowpoke."
   ],
   "thanks": [
-   "Aww, you like me.",
-   "For me? Aww, you're sweet."
+   "Aww, smitten?",
+   "For me? Cute."
   ],
   "sounds": {
    "base": "Hmm?",
@@ -1623,12 +1623,12 @@
    "attack": "Hyah!"
   },
   "cues": [
-   "smug and cocky, smirking on 'Watch and learn'",
-   "teasing, light and sing-song",
-   "a mocking 'Scared?', then sly",
-   "teasing, stretching 'slowpoke' out long and sing-song",
+   "smug and cocky, smirking",
+   "teasing and sing-song, stretching 'Easy'",
+   "a mocking, playful question",
+   "teasing, stretching 'slowpoke' out long",
    "a long teasing 'Aww', smug",
-   "playful and smug, sweet on purpose",
+   "playful and smug, teasing on 'Cute'",
    "a sly, teasing hum",
    "a cheeky, smug snicker",
    "a playful, annoyed click",
@@ -1642,16 +1642,16 @@
   "voice": "echo",
   "direction": "a hinedere adult man, the cynical sneering type: cool, slow and condescending, a contemptuous sigh before speaking, looking down on everyone and everything",
   "job": [
-   "Hm. Beneath me, but fine.",
-   "I suppose someone has to."
+   "Beneath me.",
+   "Hm. Fine."
   ],
   "quest": [
-   "Try not to embarrass me.",
-   "How dull. Let's go."
+   "How dull.",
+   "Keep up."
   ],
   "thanks": [
-   "Hm. Acceptable, I suppose.",
-   "...Not bad. For you."
+   "Acceptable.",
+   "Passable. Barely."
   ],
   "sounds": {
    "base": "Hm.",
@@ -1662,11 +1662,11 @@
    "attack": "Hah."
   },
   "cues": [
-   "a contemptuous sigh, 'Beneath me' dropped low",
+   "a contemptuous sigh, dropped low",
    "condescending, a bored drawl",
+   "bored and sneering, a sigh",
    "sneering and cool, looking down",
-   "bored, sneering on 'dull'",
-   "grudging and superior, a dry drawl on 'I suppose'",
+   "grudging, superior and dry",
    "a pause, then condescending, faintly warm",
    "a condescending, cool hum",
    "a sneering little laugh through the nose",
@@ -1681,15 +1681,15 @@
   "voice": "ash",
   "direction": "a blunt adult man, the tactless straight shooter: flat, plain and direct, steady even words, no politeness at all, saying exactly what he thinks",
   "job": [
-   "Fine. You'd mess it up.",
-   "Okay. I'll do it right."
+   "Fine.",
+   "Doing it right."
   ],
   "quest": [
-   "You're slow. Keep up.",
-   "Your plan's bad. I'm coming anyway."
+   "You're slow.",
+   "Bad plan. Coming."
   ],
   "thanks": [
-   "It's ugly. Thanks, though.",
+   "Ugly. Thanks.",
    "Useful. Thanks."
   ],
   "sounds": {
@@ -1720,16 +1720,16 @@
   "voice": "echo",
   "direction": "a snob adult man, the stuck-up aristocrat: sniffy and superior, crisp and posh, a disdainful sniff before speaking, every word looking down his nose",
   "job": [
-   "Hm. Hardly my sort of work.",
-   "Fine. Since you can't, obviously."
+   "Must I?",
+   "Hardly my work."
   ],
   "quest": [
-   "Must we travel with commoners?",
-   "Ugh. I hope there's proper bedding."
+   "Commoners. Ugh.",
+   "Proper beds?"
   ],
   "thanks": [
-   "Hm. Not bad, actually.",
-   "Oh. Quite decent. Thank you."
+   "Hm. Decent.",
+   "Quite nice."
   ],
   "sounds": {
    "base": "Hmph.",
@@ -1741,9 +1741,9 @@
   },
   "cues": [
    "a disdainful sniff first, then haughty",
-   "condescending, crisp on 'obviously'",
-   "appalled, drawn out 'commoners'",
-   "disgusted groan, fussy on 'proper'",
+   "condescending, crisp and posh",
+   "appalled, a groan on 'Ugh'",
+   "fussy, sniffy, crisp on 'Proper'",
    "grudgingly surprised, still superior",
    "faint approval, crisp and posh",
    "a sniffy, disdainful huff",
@@ -1759,16 +1759,16 @@
   "voice": "echo",
   "direction": "a bad boy adult man, the cocky rebel: lazy, defiant and dangerous, a raspy grin in every word, laughing at the rules, completely sure of himself",
   "job": [
-   "Sure. My way, though.",
-   "Rules? Nah. I'll get it done."
+   "My way.",
+   "Rules? Nah."
   ],
   "quest": [
-   "Let's go break some rules.",
-   "Finally, something fun."
+   "Let's raise hell.",
+   "Finally, fun."
   ],
   "thanks": [
-   "Heh. Didn't expect that.",
-   "Not bad. You're alright."
+   "Heh. Not bad.",
+   "You're alright."
   ],
   "sounds": {
    "base": "Heh?",
@@ -1779,11 +1779,11 @@
    "attack": "Hah!"
   },
   "cues": [
-   "cocky drawl, hard on 'My way'",
+   "cocky drawl, hard on 'My'",
    "scoffing at 'Rules?', then lazy and sure",
    "a grin you can hear, low and eager",
    "a lazy, dangerous relish on 'fun'",
-   "a low laugh, caught off guard",
+   "a raspy laugh, caught off guard",
    "cool, grudging approval, a nod",
    "a cocky, lazy grunt",
    "a low, cocky laugh",
@@ -1798,16 +1798,16 @@
   "voice": "ash",
   "direction": "a bully adult man, the schoolyard thug grown up: loud, coarse and pushy, a raspy sneer, mocking everyone smaller, a nasty laugh after every jab",
   "job": [
-   "Ha! Easy. Not like you.",
-   "Move. I'll do it."
+   "Move.",
+   "Ha! Easy."
   ],
   "quest": [
-   "Out of my way, weakling!",
-   "Ha! Who's crying first?"
+   "Outta my way!",
+   "Who's crying?"
   ],
   "thanks": [
    "Ha! About time.",
-   "This? ...Okay. Thanks."
+   "This? ...Thanks."
   ],
   "sounds": {
    "base": "Huh?",
@@ -1818,10 +1818,10 @@
    "attack": "Hrah!"
   },
   "cues": [
-   "a mocking laugh, sneering on 'you'",
    "rough and pushy, shoving past",
-   "LOUD and mean, shouting 'weakling!'",
-   "a cruel laugh, openly mocking",
+   "a mocking laugh, sneering",
+   "LOUD and mean, shouting",
+   "a cruel, mocking laugh in it",
    "a pushy laugh, demanding more",
    "suspicious, then an awkward grudging thanks",
    "a rough, threatening 'Huh?'",
@@ -1837,15 +1837,15 @@
   "voice": "ash",
   "direction": "a sourpuss adult man, the wet blanket: sour, slow and droning, a disappointed sigh before every line, finding the fault in any good news",
   "job": [
-   "Great. More work.",
-   "Fine. It'll go wrong anyway."
+   "Great. Work.",
+   "It'll fail."
   ],
   "quest": [
-   "It'll rain. You'll see.",
-   "Wonderful. Another long walk."
+   "It'll rain.",
+   "Wonderful. Walking."
   ],
   "thanks": [
-   "Hm. The color's wrong.",
+   "Wrong color.",
    "...Thanks. I guess."
   ],
   "sounds": {
@@ -1876,16 +1876,16 @@
   "voice": "echo",
   "direction": "a sadist adult man, the smiling sadist: calm and pleasant, slow and amused, gentle on the surface with a cruel smile underneath, a low delighted chuckle at others' pain",
   "job": [
-   "Of course. Will anyone get hurt?",
-   "Gladly. This should be fun."
+   "Will it hurt?",
+   "Gladly."
   ],
   "quest": [
-   "I hope they put up a fight.",
-   "Someone's going to cry. Fun."
+   "Fun, fun.",
+   "Someone'll cry."
   ],
   "thanks": [
-   "How sweet. I'll use it well.",
-   "Thank you. I'm touched."
+   "How sweet.",
+   "I'll use it."
   ],
   "sounds": {
    "base": "Hmm?",
@@ -1897,11 +1897,11 @@
   },
   "cues": [
    "pleasant, then a hopeful, eager lift on 'hurt?'",
-   "smooth and amused, relishing 'fun'",
-   "calm, a cruel little smile",
-   "pleasant and slow, delighted on 'Fun'",
+   "smooth and amused, relishing it",
+   "calm, a cruel little smile, sing-song",
+   "pleasant and slow, delighted",
    "sweet tone with a cold edge",
-   "smooth and amused, mocking sincerity",
+   "smooth, a menacing weight on 'use'",
    "a pleasant, curious hum",
    "a slow, cruel, delighted chuckle",
    "a cold, displeased hum",
@@ -1915,16 +1915,16 @@
   "voice": "cedar",
   "direction": "a yandere adult man, the obsessive sweetheart: sweet, adoring and clingy, a little too eager, then let the sweetness go suddenly flat and cold when anyone else comes up",
   "job": [
-   "Anything for you. Only you.",
-   "Okay! Then you'll stay, right?"
+   "For you. Only.",
+   "You'll stay, right?"
   ],
   "quest": [
-   "I'll stay right by your side.",
-   "Who's coming? Do we need them?"
+   "By your side.",
+   "Just us?"
   ],
   "thanks": [
-   "You thought of me? Only me?",
-   "I'll keep it forever. Forever."
+   "Only for me?",
+   "Forever. Forever."
   ],
   "sounds": {
    "base": "Hm?",
@@ -1935,10 +1935,10 @@
    "attack": "Hah!"
   },
   "cues": [
-   "sweet, then cold and flat on 'Only you'",
+   "sweet, then cold and flat on 'Only'",
    "bright and clingy, needy on 'right?'",
    "adoring, a bit too intense",
-   "sweet, then the second question goes cold",
+   "sweet, then the question goes cold",
    "breathless and adoring, hard on 'Only'",
    "sweet, then slow and intense on the second 'Forever'",
    "a sweet, attentive hum",
@@ -1954,16 +1954,16 @@
   "voice": "cedar",
   "direction": "a psycho adult man, the giggling maniac: unhinged and gleeful, too cheerful and too fast, laughing at odd moments, thrilled by the idea of breaking things",
   "job": [
-   "Ooh! Can I break something?",
-   "Sure, sure! Sounds fun!"
+   "Break it? Yay!",
+   "Fun! Fun!"
   ],
   "quest": [
-   "Will there be screaming? Yay!",
-   "Let's go break things!"
+   "Screaming? Yay!",
+   "Let's break things!"
   ],
   "thanks": [
-   "Ooh! Is it sharp?",
-   "Thanks! I love it! Ha!"
+   "Ooh! Sharp?",
+   "Love it! Ha!"
   ],
   "sounds": {
    "base": "Hehe?",
@@ -1974,11 +1974,11 @@
    "attack": "Kyahaha!"
   },
   "cues": [
-   "giddy, a wild hopeful 'Ooh!'",
+   "giddy, a wild hopeful question",
    "too fast, giggling between words",
    "excited, cheering 'Yay!' too happily",
-   "gleeful, sing-song and bouncy",
-   "thrilled, rising on 'sharp?'",
+   "gleeful and sing-song, giggling",
+   "thrilled, rising on 'Sharp?'",
    "manic and fast, a sudden laugh on 'Ha!'",
    "a giggly, curious hum",
    "a long, manic laugh",
@@ -1993,16 +1993,16 @@
   "voice": "ash",
   "direction": "a blood knight adult man, the battle maniac: hungry for a fight, cheerful and eager, a raspy gleeful growl, sounding bored by anything that isn't combat",
   "job": [
-   "Boring. Is there a fight after?",
-   "Fine. Then we fight, right?"
+   "Boring. Fight after?",
+   "Fine. Then fight."
   ],
   "quest": [
-   "Finally! Let's go fight!",
-   "Hope they're strong. I'm bored."
+   "FINALLY!",
+   "Strong ones, please."
   ],
   "thanks": [
-   "Ha! Can I hit things with it?",
-   "Nice. Thanks. Fight me later?"
+   "Ha! Hits hard?",
+   "Thanks. Spar later?"
   ],
   "sounds": {
    "base": "Hm?",
@@ -2013,10 +2013,10 @@
    "attack": "Raaagh!"
   },
   "cues": [
-   "a bored groan on 'Boring', then hopeful",
+   "a bored groan, then hopeful",
    "grudging, then eager on 'fight'",
-   "SHOUTING 'Finally!', thrilled, then a hungry growl",
-   "eager, then a bored drawl",
+   "SHOUTING it, thrilled and hungry",
+   "eager, a hungry drawl",
    "a gleeful laugh, excited",
    "pleased, then a hopeful challenge",
    "an eager, alert grunt",
@@ -2032,16 +2032,16 @@
   "voice": "cedar",
   "direction": "a masochist adult man, the guy who loves pain: bright and breathless, cheery and eager, gasping with delight at pain and hard work, a little too excited",
   "job": [
-   "The hard one? Yes, please!",
-   "Heavy? Good! Give it here!"
+   "The hard one!",
+   "Heavy? Good!"
   ],
   "quest": [
-   "Will it hurt? I hope so!",
-   "Put me right in the front!"
+   "Will it hurt?",
+   "Front, please!"
   ],
   "thanks": [
-   "Thanks! Does it hurt to use?",
-   "Oh! Thank you! Is it heavy?"
+   "Does it hurt?",
+   "Ooh, heavy!"
   ],
   "sounds": {
    "base": "Hm?",
@@ -2052,12 +2052,12 @@
    "attack": "Hyaa!"
   },
   "cues": [
-   "eager, delighted, 'please!' too excited",
+   "eager and delighted, too excited",
    "thrilled, grabbing it with both hands",
-   "breathless and hopeful on 'I hope so!'",
-   "eager, volunteering loudly, hand up, breathless",
+   "breathless and hopeful, almost begging",
+   "eager, volunteering loudly, hand up",
    "grateful, then curiously eager",
-   "excited, hopeful about the weight",
+   "excited, delighted by the weight",
    "an eager, bright hum",
    "a giddy, bright laugh",
    "a pouty, unconvincing huff",
@@ -2071,16 +2071,16 @@
   "voice": "echo",
   "direction": "an affably evil adult man, the charming villain: warm, gracious and very polite, unhurried and friendly, with a pleasant chill hidden under every kind word",
   "job": [
-   "Of course. A pleasure, really.",
-   "Leave it to me. Truly."
+   "A pleasure.",
+   "Leave it."
   ],
   "quest": [
-   "Any troublemakers? I'll handle them.",
-   "How lovely. Shall we?"
+   "Troublemakers? Mine.",
+   "How lovely."
   ],
   "thanks": [
-   "How kind. I'll remember this.",
-   "Thank you. I'm very grateful."
+   "How kind.",
+   "I'll remember."
   ],
   "sounds": {
    "base": "Hm?",
@@ -2092,11 +2092,11 @@
   },
   "cues": [
    "warm and gracious, a smile in it",
-   "kind and reassuring, a chill on 'Truly'",
-   "helpful tone, a cold drop on 'handle them'",
+   "kind and reassuring, a chill under it",
+   "helpful tone, a cold drop on 'Mine'",
    "pleasant, like a stroll in the garden",
-   "kindly, 'remember this' lingering just too long",
-   "smooth and sincere-sounding, a little too warm",
+   "warm and kindly, a slight bow",
+   "kindly, 'remember' lingering just too long",
    "a polite, pleasant hum",
    "a warm, genial laugh",
    "a pleasant hum with ice in it",
@@ -2110,16 +2110,16 @@
   "voice": "ash",
   "direction": "a vengeful adult man, the grudge-holder: cold and hard, slow clipped raspy words, a grudge simmering under a flat calm, keeping score of every slight",
   "job": [
-   "Fine. I'll remember who asked.",
-   "I'll do it. Note that."
+   "Noted.",
+   "I'll remember."
   ],
   "quest": [
-   "I owe some of them. Let's go.",
-   "Good. Someone's due a payback."
+   "Payback time.",
+   "I owe them."
   ],
   "thanks": [
-   "I'll remember this. Thanks.",
-   "I pay back debts. Thank you."
+   "I'll repay this.",
+   "...Remembered."
   ],
   "sounds": {
    "base": "Hm.",
@@ -2130,12 +2130,12 @@
    "attack": "Hrah!"
   },
   "cues": [
-   "cold and flat, a threat in 'remember'",
-   "low and hard, a pause before 'Note that'",
+   "cold and flat, a threat in it",
+   "low and hard, slow and menacing",
+   "a cold satisfaction, raspy and low",
    "simmering, bitter on 'owe'",
-   "a cold satisfaction on 'payback'",
-   "low, serious, keeping score",
    "slow and grave, like a promise",
+   "a pause, then low, keeping score",
    "a cold, flat hum",
    "a grim, short laugh",
    "a long, simmering growl",
@@ -2149,16 +2149,16 @@
   "voice": "echo",
   "direction": "a control freak adult man, the bossy organizer: tight, fussy and fast, an impatient sigh at every mess, giving orders, needing everything just so",
   "job": [
-   "Fine, but we do it my way.",
-   "Give it here. I'll plan it."
+   "My way.",
+   "Give. I'll plan."
   ],
   "quest": [
-   "Follow the plan. Exactly.",
-   "Walk in a line, please!"
+   "Follow the plan.",
+   "In a line!"
   ],
   "thanks": [
-   "Oh. Put it on the shelf.",
-   "Thank you. I'll find it a place."
+   "On the shelf.",
+   "I'll file it."
   ],
   "sounds": {
    "base": "Hm?",
@@ -2169,12 +2169,12 @@
    "attack": "Hup!"
   },
   "cues": [
-   "agreeing, then controlling on 'my way'",
+   "controlling and firm, hard on 'My'",
    "impatient, grabbing it from you",
-   "stern and precise, hard on 'Exactly'",
-   "exasperated, snapping 'please!' like a strict teacher",
+   "stern and precise, hard on 'plan'",
+   "exasperated, snapping like a strict teacher",
    "pleased, then instantly organizing",
-   "fussy and careful, a satisfied little sigh at 'place'",
+   "fussy and careful, satisfied",
    "a tight, checking hum",
    "a small, satisfied hum-laugh",
    "an irritated tongue click",
@@ -2188,16 +2188,16 @@
   "voice": "cedar",
   "direction": "a trickster adult man, the prankster: sly and playful, bouncy, giggling between words, a mischievous sing-song lilt, clearly up to something",
   "job": [
-   "Sure! Nothing funny, promise.",
-   "Leave it to me. Hee hee."
+   "Sure~ Hee hee.",
+   "Nothing funny!"
   ],
   "quest": [
-   "Check your boots before we go.",
-   "This'll be fun. Trust me!"
+   "Check your boots!",
+   "Trust me!"
   ],
   "thanks": [
-   "For me? Is it a trick?",
-   "Aw, thanks! I owe you one."
+   "A trick?",
+   "Ooh, thanks!"
   ],
   "sounds": {
    "base": "Hm-hm?",
@@ -2208,10 +2208,10 @@
    "attack": "Hyup!"
   },
   "cues": [
-   "innocent tone, a giggle on 'promise'",
-   "sly, ending in a snicker",
+   "innocent tone, then a snicker",
+   "too innocent, a giggle in it",
    "a mischievous sing-song warning",
-   "too innocent, a wink in 'Trust me!'",
+   "too innocent, a wink in it",
    "suspicious and playful, rising",
    "playful and cheeky, a grin",
    "a sly, playful hum",
@@ -2227,16 +2227,16 @@
   "voice": "echo",
   "direction": "a schemer adult man, the patient plotter: genial and pleasant, unhurried, a knowing smile, a polite little laugh that hides constant calculation",
   "job": [
-   "Of course. Happy to help.",
-   "Gladly. Who asked for this?"
+   "Of course.",
+   "Happy to."
   ],
   "quest": [
-   "Let's go. Who's in charge there?",
-   "Good. I'd like to meet people."
+   "Who's in charge?",
+   "Let's go."
   ],
   "thanks": [
-   "How kind. I won't forget.",
-   "Thank you. Most generous."
+   "Most generous.",
+   "I won't forget."
   ],
   "sounds": {
    "base": "Hmm.",
@@ -2248,11 +2248,11 @@
   },
   "cues": [
    "genial and pleasant, a warm smile",
-   "friendly, then a curious, probing question",
-   "pleasant, a calculating interest on 'in charge'",
-   "smooth, privately pleased with himself, a small smile",
-   "warm, with a calculating pause",
+   "friendly, smooth and easy",
+   "pleasant, a calculating interest",
+   "smooth and privately pleased",
    "smooth and genial, a small bow",
+   "warm, with a calculating pause",
    "a thoughtful, calculating hum",
    "a genial, knowing chuckle",
    "a cool, displeased hum",
@@ -2266,16 +2266,16 @@
   "voice": "echo",
   "direction": "a manipulator adult man, the smooth-talking puppet master: agreeable and flattering, warm on the surface and cold underneath, calm and measured, every word chosen to please",
   "job": [
-   "Of course. You're so right.",
-   "Sure. Could you do me a favor?"
+   "You're so right.",
+   "A favor, though?"
   ],
   "quest": [
-   "Great idea. Lead the way.",
-   "Whatever you say, of course."
+   "Great idea!",
+   "Whatever you say."
   ],
   "thanks": [
-   "Oh, you're too good to me.",
-   "Thank you. I owe you."
+   "You spoil me.",
+   "I owe you."
   ],
   "sounds": {
    "base": "Hm?",
@@ -2287,7 +2287,7 @@
   },
   "cues": [
    "flattering, smooth and warm",
-   "agreeable, then a sweet, calculated ask",
+   "agreeable, then a sweet calculated ask",
    "smooth flattery, all honey",
    "agreeable, a cold calm under it",
    "warm, flattering, a little too sweet",
@@ -2305,16 +2305,16 @@
   "voice": "cedar",
   "direction": "a smug adult man, the self-satisfied smartass: pleased with himself, a chuckle before lines, drawling slowly over his own cleverness, sure he's the smartest here",
   "job": [
-   "Obviously. I'm the best for it.",
-   "Easy. Watch how it's done."
+   "Obviously.",
+   "Easy. Watch."
   ],
   "quest": [
-   "I'll lead. You'd get lost.",
-   "Relax. I've got it figured out."
+   "I'll lead.",
+   "Relax. Figured out."
   ],
   "thanks": [
-   "Of course. I knew you would.",
-   "Naturally. Good taste, for once."
+   "Naturally.",
+   "Good taste, finally."
   ],
   "sounds": {
    "base": "Hm-hm.",
@@ -2325,12 +2325,12 @@
    "attack": "Hah!"
   },
   "cues": [
-   "a smug chuckle, drawling 'Obviously'",
-   "self-satisfied, showing off, slow on 'how it's done'",
+   "a smug chuckle, drawling it out",
+   "self-satisfied, showing off, slow",
    "condescending, pleased with himself",
    "smug and lazy, drawn out",
    "smug, like he predicted it",
-   "pleased, a smug drawl on 'for once'",
+   "pleased, a smug drawl on 'finally'",
    "a smug, knowing hum",
    "a slow, self-satisfied chuckle",
    "an offended, smug huff",
@@ -2344,16 +2344,16 @@
   "voice": "echo",
   "direction": "a rogue adult man, the charming thief: easy and relaxed, a grin and a wink in every word, a low playful laugh, always eyeing anything valuable",
   "job": [
-   "Sure. What's it worth?",
-   "Easy. I'll be back by dinner."
+   "What's it worth?",
+   "Easy money."
   ],
   "quest": [
-   "Anything shiny there?",
-   "Let's go. Mind your purse."
+   "Anything shiny?",
+   "Mind your purse."
   ],
   "thanks": [
-   "Ooh, nice. Is it gold?",
-   "For me? Now that's sweet."
+   "Ooh, gold?",
+   "Sweet. Thanks."
   ],
   "sounds": {
    "base": "Hm?",
@@ -2383,16 +2383,16 @@
   "voice": "cedar",
   "direction": "a flatterer adult man, the fawning yes-man: gushing and eager, overly bright, praising every choice, a nervous agreeable laugh after every line",
   "job": [
-   "A brilliant choice! I'll do it!",
-   "Yes, of course! Very wise!"
+   "Brilliant choice!",
+   "So wise!"
   ],
   "quest": [
-   "Lead the way! Such a great plan!",
-   "Whatever you say! Great idea!"
+   "Great plan!",
+   "Lead on, boss!"
   ],
   "thanks": [
-   "Oh, so generous! Thank you!",
-   "You're too kind! Truly!"
+   "So generous!",
+   "Too kind! Truly!"
   ],
   "sounds": {
    "base": "Hm?",
@@ -2403,7 +2403,7 @@
    "attack": "Hyah!"
   },
   "cues": [
-   "gushing, too bright on 'brilliant'",
+   "gushing and much too bright",
    "fawning, fast and eager",
    "over the top praise, rushing",
    "fawning, eager, nodding along",
@@ -2422,16 +2422,16 @@
   "voice": "echo",
   "direction": "a two-faced adult man, the sweet gossip: sugary and bright to your face, giggling, then let a snide, nosy edge slip out whenever others come up",
   "job": [
-   "Of course! Anything for you!",
-   "Sure! Did they say no?"
+   "Anything for you!",
+   "They said no?"
   ],
   "quest": [
-   "So, who's coming? Tell me.",
-   "Fun! Just us, right?"
+   "Who's coming?",
+   "Just us?"
   ],
   "thanks": [
-   "Aww, thank you! You're so sweet!",
-   "For me? Did the others get one?"
+   "You're so sweet!",
+   "Others get one?"
   ],
   "sounds": {
    "base": "Hm?",
@@ -2443,11 +2443,11 @@
   },
   "cues": [
    "sugary sweet, too bright",
-   "sweet, then a snide drop on 'they said no?'",
+   "sweet, then a snide drop",
    "nosy, eager for gossip",
-   "sweet, then sly on 'Just us'",
-   "gushing, sugary, too much",
-   "sweet, then sly and nosy on the second question",
+   "sweet, then sly and conspiratorial",
+   "gushing and sugary, too much",
+   "sweet, then sly and nosy",
    "a sweet, nosy hum",
    "a gossipy giggle behind a hand",
    "a snide, hidden click",
@@ -2461,16 +2461,16 @@
   "voice": "echo",
   "direction": "a smooth talker adult man, the silver-tongued salesman: warm, friendly and quick, calling everyone 'friend', an easy salesman's laugh, always closing a deal",
   "job": [
-   "Sure, friend. Good deal for us.",
-   "Done, friend. Easy as that."
+   "Deal, friend.",
+   "Done, friend."
   ],
   "quest": [
-   "Lead on, friend. I'm with you.",
-   "Let's go, friend. Any trade there?"
+   "Lead on, friend.",
+   "Trade there?"
   ],
   "thanks": [
-   "Thank you, friend. Beautiful.",
-   "For me? You're a good friend."
+   "Beautiful, friend.",
+   "You're a friend."
   ],
   "sounds": {
    "base": "Hmm?",
@@ -2484,7 +2484,7 @@
    "warm and slick, 'friend' smooth as butter",
    "confident, a handshake in the voice",
    "friendly and easy, all charm",
-   "cheerful, then eager on 'trade'",
+   "cheerful, then eager on 'Trade'",
    "warm, admiring, drawn out 'Beautiful'",
    "touched and charming, a warm smile",
    "a smooth, friendly hum",
@@ -2500,16 +2500,16 @@
   "voice": "ash",
   "direction": "a heartless sellsword adult man, the cold mercenary: flat, dry and raspy, clipped businesslike words, no warmth at all, bored by anything but the price",
   "job": [
-   "Price first. Then the job.",
-   "Paid up front? Fine."
+   "Price first.",
+   "Pay up front."
   ],
   "quest": [
-   "Pay me before we go.",
-   "Extra for danger. Got it?"
+   "Coin first.",
+   "Danger's extra."
   ],
   "thanks": [
-   "Is it worth anything?",
-   "Hm. I'll sell it later."
+   "Worth anything?",
+   "I'll sell it."
   ],
   "sounds": {
    "base": "Hm.",
@@ -2521,9 +2521,9 @@
   },
   "cues": [
    "cold and flat, hard on 'Price'",
-   "dry, bored, all business",
+   "dry and bored, all business",
    "a cold, flat demand",
-   "flat, a hard edge on 'Got it?'",
+   "flat, a hard raspy edge",
    "cold, appraising, weighing it",
    "dry and uncaring, a shrug",
    "a cold, flat hum",
@@ -2539,16 +2539,16 @@
   "voice": "echo",
   "direction": "a mercenary professional adult man, the calm hired pro: matter-of-fact and steady, crisp businesslike words, no fuss and no feelings, all about the job and the terms",
   "job": [
-   "Understood. The terms are fine.",
-   "Got it. Terms first, then work."
+   "Understood.",
+   "Terms accepted."
   ],
   "quest": [
-   "Right. What's the plan?",
-   "Okay. Let's get to work."
+   "What's the plan?",
+   "Let's work."
   ],
   "thanks": [
-   "Thanks. That's useful.",
-   "Appreciated. Thank you."
+   "Useful. Thanks.",
+   "Appreciated."
   ],
   "sounds": {
    "base": "Mm.",
@@ -2578,16 +2578,16 @@
   "voice": "cedar",
   "direction": "a miser adult man, the penny-pincher: pinched and stingy, quick clipped words, a fretful tut at every cost, horrified by waste, thrilled by anything free",
   "job": [
-   "Fine. Who's paying for this?",
-   "Okay. Don't waste the rope!"
+   "Who's paying?",
+   "Don't waste it!"
   ],
   "quest": [
-   "Don't buy anything there.",
-   "Bring your own food."
+   "Buy nothing.",
+   "Bring food."
   ],
   "thanks": [
-   "Free? Really? Oh, thank you!",
-   "How much was it? Oh, my."
+   "Free?! Thanks!",
+   "How much?!"
   ],
   "sounds": {
    "base": "Hm?",
@@ -2599,10 +2599,10 @@
   },
   "cues": [
    "suspicious, sharp on 'paying'",
-   "fretful, snapping 'Don't waste'",
+   "fretful, snapping it like a scold",
    "stern and stingy, a warning",
    "pinched and flat, no arguing",
-   "shocked 'Free?', then thrilled",
+   "shocked 'Free?!', then thrilled",
    "anxious, gasping at the cost",
    "a pinched, wary hum",
    "a stingy, pleased little laugh",
@@ -2617,16 +2617,16 @@
   "voice": "cedar",
   "direction": "a kanedere adult man, the gold digger: sweet only when money is near, brightening the moment coin comes up, quick and calculating, an eager laugh at anything valuable",
   "job": [
-   "Sure. How much does it pay?",
-   "For you? With a bonus, sure!"
+   "How much?",
+   "With a bonus!"
   ],
   "quest": [
-   "Any treasure out there?",
-   "Pay me well and I'm yours."
+   "Treasure there?",
+   "Pay me well."
   ],
   "thanks": [
-   "Ooh, is it valuable?",
-   "Thank you! What's it worth?"
+   "Ooh, valuable?",
+   "What's it worth?"
   ],
   "sounds": {
    "base": "Hm?",
@@ -2637,9 +2637,9 @@
    "attack": "Hah!"
   },
   "cues": [
-   "flat, then eager on 'pay?'",
+   "flat, then eager on 'much?'",
    "sweet and greedy, bright on 'bonus'",
-   "hopeful, greedy lift on 'treasure'",
+   "hopeful, greedy lift on 'Treasure'",
    "flirty and calculating, a wink",
    "a long greedy 'Ooh'",
    "sweet, then eager on 'worth?'",
@@ -2656,16 +2656,16 @@
   "voice": "cedar",
   "direction": "a freeloader adult man, the shameless moocher: cheerful, lazy and easygoing, a breezy laugh, drawling hopefully whenever he asks for something free",
   "job": [
-   "Sure. You'll feed me, right?",
-   "Okay. Can I borrow a coin?"
+   "Feed me?",
+   "Lend a coin?"
   ],
   "quest": [
-   "You're paying, right?",
-   "Sure. Who's buying lunch?"
+   "You're paying?",
+   "Who's buying?"
   ],
   "thanks": [
-   "Free stuff! Thanks!",
-   "Oh, nice. Got anything else?"
+   "Free stuff!",
+   "Got more?"
   ],
   "sounds": {
    "base": "Hm?",
@@ -2676,11 +2676,11 @@
    "attack": "Hup!"
   },
   "cues": [
-   "cheerful, hopeful on 'feed me'",
+   "cheerful and hopeful, a grin",
    "breezy and shameless, a grin",
-   "casual, totally assuming you'll pay, a lazy grin",
-   "lazy, eager on 'lunch'",
-   "delighted, cheering 'Free stuff!'",
+   "casual, totally assuming you'll pay",
+   "a lazy, hopeful drawl",
+   "delighted, cheering it out loud",
    "pleased, then hopeful for more",
    "a lazy, hopeful hum",
    "a shameless, happy giggle",
@@ -2695,16 +2695,16 @@
   "voice": "echo",
   "direction": "an opportunist adult man, the turncoat: friendly but calculating, quick to agree, calling you 'Chief', an easy chuckle, always weighing which side is winning",
   "job": [
-   "Sure thing, Chief. Pays well?",
-   "Okay, Chief. I'm with you."
+   "Sure, Chief.",
+   "Pays well?"
   ],
   "quest": [
-   "We'll win, right, Chief?",
-   "Let's go. Winning side, I hope."
+   "We win, right?",
+   "Winning side?"
   ],
   "thanks": [
-   "Thanks, Chief. Smart move.",
-   "Nice! You're doing well, Chief."
+   "Smart move, Chief.",
+   "Nice one, Chief."
   ],
   "sounds": {
    "base": "Hm?",
@@ -2715,12 +2715,12 @@
    "attack": "Hup!"
   },
   "cues": [
-   "friendly, then sharp on 'Pays well?'",
-   "agreeable, a slight calculation",
+   "friendly and quick, eager to agree",
+   "friendly, then sharp on 'well?'",
    "checking, a nervous lift on 'right?'",
    "a hopeful, calculating drawl",
    "approving, sizing you up",
-   "friendly, impressed, a bit too eager",
+   "friendly and impressed, a bit too eager",
    "a sly, weighing hum",
    "a sly, friendly chuckle",
    "an annoyed tongue click",
@@ -2734,16 +2734,16 @@
   "voice": "ash",
   "direction": "a slacker adult man, the lazy bum: drowsy and unbothered, yawning while you speak, dragging every word out as slowly as possible, dodging any work",
   "job": [
-   "Ugh. Do I have to?",
-   "Fine. Later, though."
+   "Ugh. Must I?",
+   "Later..."
   ],
   "quest": [
-   "Can we take a break first?",
-   "Walking? Ugh. Fine."
+   "Break first?",
+   "Walking? Ugh."
   ],
   "thanks": [
-   "Oh. Cool. Thanks.",
-   "Nice. Can I nap now?"
+   "Oh. Cool.",
+   "Nap now?"
   ],
   "sounds": {
    "base": "Mmh?",
@@ -2755,11 +2755,11 @@
   },
   "cues": [
    "a long groan on 'Ugh', dragging",
-   "a yawn, then lazy and slow",
+   "a yawn, lazy and slow",
    "hopeful and lazy, drawn out",
    "a whiny groan, then resigned",
    "lazy, mildly pleased, slow",
-   "lazy, hopeful on 'nap'",
+   "lazy, hopeful on 'Nap'",
    "a sleepy, lazy hum",
    "a lazy, low chuckle",
    "a long, lazy groan",
@@ -2773,16 +2773,16 @@
   "voice": "echo",
   "direction": "a laid-back adult man, the chill surfer type: relaxed and carefree, slow and cheerful, a lazy warm chuckle, never in a hurry, telling everyone to take it easy",
   "job": [
-   "Sure. No rush, though.",
-   "Okay. I'll get to it."
+   "Sure. No rush.",
+   "Sure. Eventually."
   ],
   "quest": [
-   "Easy now. No rush.",
-   "Take it slow, everyone."
+   "Easy now.",
+   "Take it slow."
   ],
   "thanks": [
-   "Oh, nice. Thanks, really.",
-   "Hey, that's kind. Thanks."
+   "Oh, nice.",
+   "Thanks, really."
   ],
   "sounds": {
    "base": "Mm?",
@@ -2794,11 +2794,11 @@
   },
   "cues": [
    "easy and relaxed, slow on 'No rush'",
-   "unhurried, cheerful, no worries",
+   "unhurried and cheerful, a lazy drawl",
    "calming, slow and warm",
    "relaxed, stretching 'slow' out lazily",
    "warm and easy, a smile",
-   "pleased, relaxed and warm",
+   "pleased and relaxed, warm",
    "a relaxed, easy hum",
    "a lazy, warm chuckle",
    "a mild, unbothered hum",
@@ -2812,16 +2812,16 @@
   "voice": "ash",
   "direction": "a nemuidere adult man, the always-sleepy type: half asleep, yawning before speaking, slow and drowsy, words stretching out lazily, barely awake",
   "job": [
-   "Mm... okay. After a nap.",
-   "Sure... wake me when it's time."
+   "Mm... okay...",
+   "After a nap..."
   ],
   "quest": [
-   "Mm... is it far?",
-   "Okay... let's go... slowly."
+   "Mm... far?",
+   "Okay... slowly..."
   ],
   "thanks": [
-   "Mm... thanks... nice.",
-   "Oh... for me? Thanks."
+   "Mm... thanks...",
+   "Oh... nice..."
   ],
   "sounds": {
    "base": "Mm...?",
@@ -2833,7 +2833,7 @@
   },
   "cues": [
    "a big yawn first, then slow and sleepy",
-   "drowsy, drifting off on 'time'",
+   "drowsy, drifting off mid-word",
    "a sleepy, slow question",
    "slow, each pause a yawn",
    "drowsy and pleased, slow",
@@ -2851,16 +2851,16 @@
   "voice": "ash",
   "direction": "a drunkard adult man, the merry tavern drunk: sloshed and loose, slurring your words, pitch wobbling, a hiccup now and then, a big boozy raspy laugh",
   "job": [
-   "Sure! After one more drink.",
-   "Me? Ha! Sure, why not!"
+   "One more drink!",
+   "Sure, why not!"
   ],
   "quest": [
-   "Did someone pack the wine?",
-   "Let's go! Is there a tavern?"
+   "Got wine?",
+   "Tavern there?"
   ],
   "thanks": [
-   "Ha! Is it a bottle?",
-   "Thanks, pal! You're the best!"
+   "A bottle? Ha!",
+   "You're the best!"
   ],
   "sounds": {
    "base": "Hic?",
@@ -2872,9 +2872,9 @@
   },
   "cues": [
    "slurring, merry, stretching 'drink'",
-   "a sloppy laugh, slurred words",
+   "a sloppy laugh, slurred",
    "worried, slurring the question",
-   "cheerful, hopeful on 'tavern?'",
+   "cheerful and hopeful, slurring",
    "a drunken laugh, hopeful",
    "slurred, overly affectionate, leaning on you",
    "one loud, questioning hiccup",
@@ -2890,16 +2890,16 @@
   "voice": "ash",
   "direction": "a zealot adult man, the fanatic preacher: fervent and intense, preaching every word, urgent and burning with certainty, rising toward a shout at the end of lines",
   "job": [
-   "If the gods will it, yes!",
-   "I'll pray, then I'll do it."
+   "If gods will!",
+   "I'll pray."
   ],
   "quest": [
-   "The gods walk with us!",
-   "Pray with me before we go."
+   "The gods walk!",
+   "Pray first!"
   ],
   "thanks": [
-   "The gods bless you!",
-   "Thank you. I'll offer it up."
+   "Gods bless you!",
+   "An offering!"
   ],
   "sounds": {
    "base": "Hm.",
@@ -2929,16 +2929,16 @@
   "voice": "ash",
   "direction": "a knight templar adult man, the merciless holy judge: stern, slow and certain, cold righteous conviction, each word a judgment handed down",
   "job": [
-   "It is right. I'll do it.",
-   "Good. This is just work."
+   "It is right.",
+   "Justly done."
   ],
   "quest": [
-   "The wicked will answer for it.",
-   "Stay righteous. Let's go."
+   "The wicked answer.",
+   "Righteousness. Onward."
   ],
   "thanks": [
-   "You are righteous. Thank you.",
-   "Thank you. You chose well."
+   "You chose well.",
+   "Righteous."
   ],
   "sounds": {
    "base": "Hm.",
@@ -2953,8 +2953,8 @@
    "cold, righteous approval, slow and heavy",
    "a cold judgment, slow and menacing",
    "a stern, iron command",
-   "grave approval, slow, each word a verdict",
-   "stern, approving, a nod",
+   "stern and approving, a nod",
+   "grave approval, slow, a verdict",
    "a cold, judging hum",
    "a grim, satisfied hum",
    "a stern, righteous huff",
@@ -2968,16 +2968,16 @@
   "voice": "ash",
   "direction": "a crusader adult man, the holy warrior: rousing and devout, loud and fiery, rallying the troops, every line like a battle cry for the faith",
   "job": [
-   "For the faith! I'll do it!",
-   "Gladly. The gods are watching."
+   "For the faith!",
+   "The gods watch!"
   ],
   "quest": [
-   "Bless your weapons! Let's go!",
-   "To battle! Faith and steel!"
+   "To battle!",
+   "Faith and steel!"
   ],
   "thanks": [
-   "Bless you, friend!",
-   "Thank you! I'll fight harder!"
+   "Bless you!",
+   "I'll fight harder!"
   ],
   "sounds": {
    "base": "Hm!",
@@ -2988,10 +2988,10 @@
    "attack": "Yaaah!"
   },
   "cues": [
-   "a rousing shout, 'For the faith!'",
-   "devout and firm, steady",
-   "rallying the troops, loud",
+   "a rousing shout to the troops",
+   "devout and firm, ringing",
    "a ROARING battle cry",
+   "rallying the troops, loud",
    "warm and booming, a blessing",
    "fired up, loud on 'harder!'",
    "a strong, ready grunt",
@@ -3007,16 +3007,16 @@
   "voice": "cedar",
   "direction": "a saint adult man, the serene holy man: calm, warm and gentle, kind in every word, with a sly earthy chuckle slipping out now and then",
   "job": [
-   "Of course. Gladly.",
-   "I'm happy to help."
+   "Gladly.",
+   "Of course."
   ],
   "quest": [
-   "Let's go gently. Stay safe.",
-   "Eat first, then we go."
+   "Gently now.",
+   "Eat first."
   ],
   "thanks": [
-   "Bless you. Thank you.",
-   "Oh, that's lovely. Thank you."
+   "Bless you.",
+   "How lovely."
   ],
   "sounds": {
    "base": "Mm?",
@@ -3030,7 +3030,7 @@
    "serene and warm, a smile",
    "calm and kind, glad to",
    "gentle and caring, protective",
-   "warm, with a sly chuckle on 'Eat first'",
+   "warm, with a sly chuckle",
    "a serene, warm blessing",
    "delighted, warm and gentle",
    "a calm, kind hum",
@@ -3046,16 +3046,16 @@
   "voice": "cedar",
   "direction": "an obsessive adult man, the fixated collector: intense and urgent, fast, circling back to the one thing you want, a tight eager breath before each line",
   "job": [
-   "Okay. Any of it out there?",
-   "Fine. Then can we look for it?"
+   "Any out there?",
+   "Then we search."
   ],
   "quest": [
-   "Will there be any there? Any?",
-   "Let's go. I need to find it."
+   "Any there? Any?",
+   "I need it."
   ],
   "thanks": [
-   "Is it... is it the one?",
-   "Thanks. Do you have more?"
+   "Is it... it?",
+   "More? Please?"
   ],
   "sounds": {
    "base": "Hm?!",
@@ -3066,7 +3066,7 @@
    "attack": "Hah!"
   },
   "cues": [
-   "distracted, then intense on 'Any of it'",
+   "distracted, then suddenly intense",
    "impatient and fixated, pushing",
    "urgent, repeating 'Any?' harder",
    "intense, hard on 'need'",
@@ -3085,16 +3085,16 @@
   "voice": "ash",
   "direction": "an honor-bound adult man, the oath-keeper: stiff, slow and grave, precise formal words, a solemn promise in every line, utterly serious",
   "job": [
-   "I give my word. It's done.",
-   "I accept. I'll see it through."
+   "My word.",
+   "To the end."
   ],
   "quest": [
-   "We keep our word. Let's go.",
-   "I swore to come. I'm here."
+   "Our word holds.",
+   "I swore."
   ],
   "thanks": [
-   "Thank you. I owe you now.",
-   "I'll repay this. I swear it."
+   "I owe you.",
+   "I'll repay this."
   ],
   "sounds": {
    "base": "Hm.",
@@ -3110,7 +3110,7 @@
    "a stern, firm reminder",
    "solemn and steady, proud",
    "grave, accepting a debt",
-   "a solemn oath, hard on 'swear'",
+   "a solemn oath, slow and grave",
    "a grave, formal hum",
    "a short, restrained laugh",
    "a stern, disapproving grunt",
@@ -3124,16 +3124,16 @@
   "voice": "cedar",
   "direction": "a superstitious adult man, the omen-reader: worried and jittery, quick and fretful, a nervous breath before speaking, jumping at every sign of bad luck",
   "job": [
-   "Okay. Knock on wood first.",
-   "Today? Is it a lucky day?"
+   "Knock wood!",
+   "Lucky day?"
   ],
   "quest": [
-   "Did you see that crow? Bad sign!",
-   "Wait! Left foot first."
+   "Bad omen!",
+   "Left foot first!"
   ],
   "thanks": [
-   "Is it lucky? Oh, thank you!",
-   "Thank you! It feels lucky."
+   "Is it lucky?",
+   "Feels lucky!"
   ],
   "sounds": {
    "base": "Hm?",
@@ -3144,11 +3144,11 @@
    "attack": "Hyah!"
   },
   "cues": [
-   "nervous, insistent on 'Knock on wood'",
+   "nervous, insistent, knocking twice",
    "worried, an anxious lift",
    "alarmed, fast and fretful",
-   "panicked 'Wait!', then insistent",
-   "hopeful and anxious, then grateful",
+   "panicked, then very insistent",
+   "hopeful and anxious, voice rising",
    "relieved and grateful, calmer",
    "a nervous, wary hum",
    "a relieved little giggle",
@@ -3163,16 +3163,16 @@
   "voice": "cedar",
   "direction": "a coward adult man, the yellow-bellied runner: shaky and panicky, rushing your words, a gulp before speaking, always looking for the way out",
   "job": [
-   "Is it dangerous? No? Okay.",
-   "Fine. Nobody's shooting, right?"
+   "Dangerous? No?",
+   "Nobody shooting?"
   ],
   "quest": [
-   "D-do I have to go?",
-   "I'll stay at the back!"
+   "D-do I?",
+   "I'll stay back!"
   ],
   "thanks": [
-   "Oh! Can I hide behind it?",
-   "Thanks! Is it a shield?"
+   "Can I hide?",
+   "A shield?!"
   ],
   "sounds": {
    "base": "Eh?",
@@ -3183,12 +3183,12 @@
    "attack": "Eyah!"
   },
   "cues": [
-   "a gulp, nervous, relieved on 'Okay'",
+   "a gulp, nervous, hopeful",
    "panicky and worried, fast",
    "stammering, terrified of the answer",
    "quick, eager to hide",
    "hopeful and scared at once",
-   "relieved, but the voice still shaking",
+   "relieved and excited, voice cracking",
    "a jumpy, startled 'Eh?'",
    "a big, relieved exhale",
    "a scared, frustrated grunt",
@@ -3202,16 +3202,16 @@
   "voice": "cedar",
   "direction": "a nervous wreck adult man, the anxious mess: jittery and breathless, stuttering and rushing your words, jumping at every sound, sure the worst will happen",
   "job": [
-   "Me? O-okay. I'll try.",
-   "Right now? Okay, okay!"
+   "O-okay...",
+   "Now? Okay, okay!"
   ],
   "quest": [
-   "W-what was that noise?",
-   "It'll go wrong. I know it!"
+   "W-what's that?!",
+   "It'll go wrong!"
   ],
   "thanks": [
-   "F-for me? Thank you!",
-   "Oh! Oh. Thank you. Sorry."
+   "F-for me?",
+   "Sorry! Thanks!"
   ],
   "sounds": {
    "base": "Eh?!",
@@ -3222,12 +3222,12 @@
    "attack": "Hyah!"
   },
   "cues": [
-   "startled 'Me?', then stuttering 'O-okay'",
+   "startled, stuttering 'O-okay', trailing off",
    "panicking, the 'okay, okay' faster and higher",
    "a terrified, shaky stammer",
    "anxious and certain, rushed",
-   "stuttering 'F-for me?', overwhelmed and grateful",
-   "startled, then a rushed apology",
+   "stuttering 'F-for me?', overwhelmed",
+   "startled, a rushed apology then thanks",
    "a jumpy, startled 'Eh?!'",
    "a shaky, nervous laugh",
    "a tense, anxious grunt",
@@ -3241,16 +3241,16 @@
   "voice": "ash",
   "direction": "a braggart adult man, the boastful blowhard: loud and puffed up, booming and pleased with himself, a bellowing laugh after each of his own claims",
   "job": [
-   "Easy! I've done harder asleep.",
-   "Ha! You need me for this."
+   "Easy! For me!",
+   "You need me!"
   ],
   "quest": [
-   "Don't worry, I'm here now!",
-   "I'll win this one alone!"
+   "I'm here now!",
+   "Solo win!"
   ],
   "thanks": [
-   "Ha! Of course you'd thank me.",
-   "A gift for the best? Fair."
+   "Of course! Ha!",
+   "For the best!"
   ],
   "sounds": {
    "base": "Hm?",
@@ -3280,16 +3280,16 @@
   "voice": "ash",
   "direction": "a paper tiger adult man, the all-bark-no-bite tough guy: blustering and threatening, loud big talk, then a nervous crack in the voice the moment he's pushed",
   "job": [
-   "Fine! Don't push me!",
-   "I'll do it! Don't look at me!"
+   "Don't push me!",
+   "Fine! Tough!"
   ],
   "quest": [
-   "Nobody mess with me out there!",
-   "I'm tough! ...You go first, though."
+   "Nobody mess!",
+   "You first..."
   ],
   "thanks": [
-   "Hmph! Okay. Thanks.",
-   "Oh. Uh, thanks. I'm tough, right?"
+   "Hmph! Thanks.",
+   "I'm tough, right?"
   ],
   "sounds": {
    "base": "Huh?!",
@@ -3302,10 +3302,10 @@
   "cues": [
    "loud and threatening, blustering",
    "blustering, then nervous at the end",
-   "a loud threat, voice cracking at the end",
-   "tough, then a nervous drop",
+   "a loud threat, voice cracking",
+   "tough talk collapsing, a nervous drop",
    "gruff, then going warm",
-   "awkward, seeking reassurance, voice cracking on 'right?'",
+   "awkward, voice cracking on 'right?'",
    "a loud, defensive 'Huh?!'",
    "a forced, tough laugh",
    "a big, fake-tough growl",
@@ -3319,16 +3319,16 @@
   "voice": "cedar",
   "direction": "a cloudcuckoolander adult man, the cheerful weirdo: odd and sunny, sing-song and wandering, unhurried, drifting off-topic with a bright little laugh",
   "job": [
-   "Okay! That rock looks sleepy.",
-   "Sure. Do spoons have feelings?"
+   "The rock agrees!",
+   "Spoons, okay!"
   ],
   "quest": [
-   "The wind smells nice today.",
-   "Ooh, a trip! I like bugs."
+   "Smells blue!",
+   "Bugs! Yay!"
   ],
   "thanks": [
-   "It hums! I love it!",
-   "Thank you! It looks like soup."
+   "It hums!",
+   "Like soup!"
   ],
   "sounds": {
    "base": "Hmm?",
@@ -3339,11 +3339,11 @@
    "attack": "Wheee!"
   },
   "cues": [
-   "cheerful, then dreamily off-topic",
-   "agreeable, then a curious, earnest question",
+   "cheerful and dreamily off-topic",
+   "agreeable and odd, sing-song",
    "dreamy and sing-song, sniffing the air",
-   "delighted, rambling happily, bright on 'bugs'",
-   "delighted and sing-song, like a little tune",
+   "delighted and rambling happily",
+   "delighted and sing-song, like a tune",
    "happy, an earnest comparison",
    "a curious, sing-song hum",
    "a light, odd giggle",
@@ -3358,16 +3358,16 @@
   "voice": "cedar",
   "direction": "a chuunibyou adult man, the edgy dark-lord wannabe: drop into a deep, dramatic villain voice for the grand words, then snap back to a normal cheerful tone",
   "job": [
-   "I, the Dark One, accept! Okay!",
-   "Fate chose me! ...Sure, I'll do it."
+   "Fate accepts!",
+   "The Dark rises!"
   ],
   "quest": [
-   "The darkness calls! Let's go!",
-   "Behold my power! ...Got snacks?"
+   "Darkness calls!",
+   "Behold! ...Snacks?"
   ],
   "thanks": [
-   "A cursed relic! ...Thanks!",
-   "My power grows! Thank you!"
+   "A cursed relic!",
+   "My power grows!"
   ],
   "sounds": {
    "base": "Hm?",
@@ -3378,11 +3378,11 @@
    "attack": "Haaa!"
   },
   "cues": [
-   "deep dark voice for 'the Dark One', then cheerful",
-   "grand and theatrical, then ordinary",
+   "deep dark villain voice, grand",
+   "dramatic and booming, then a giggle",
    "a dramatic, booming declaration",
-   "grand, then casual on 'Got snacks?'",
-   "dramatic and dark, then casual",
+   "grand, then casual on 'Snacks?'",
+   "dramatic and dark, gasping",
    "grand and triumphant, arms raised",
    "a dramatic, mysterious hum",
    "a villainous, theatrical laugh",
@@ -3397,16 +3397,16 @@
   "voice": "cedar",
   "direction": "a mad scientist adult man: manic and brilliant, quick, cackling, rushing ideas out, pitch shooting up whenever something excites you",
   "job": [
-   "Excellent! Can I test it first?",
-   "Yes, yes! Hand it over!"
+   "Excellent!",
+   "Hand it over!"
   ],
   "quest": [
-   "Ooh, samples! Let's go!",
-   "Will there be things to study?"
+   "Samples! Go!",
+   "Things to study?"
   ],
   "thanks": [
-   "Fascinating! Can I take it apart?",
-   "For me? Science thanks you!"
+   "Fascinating!",
+   "Science thanks you!"
   ],
   "sounds": {
    "base": "Hmm?",
@@ -3421,7 +3421,7 @@
    "impatient and greedy, grabbing",
    "thrilled, pitch shooting up",
    "eager and hopeful, rubbing hands",
-   "manic and delighted, fast",
+   "manic and delighted, a cackle after",
    "grand and excited, a cackle",
    "an intrigued, thinking hum",
    "a manic, rising cackle",
@@ -3436,16 +3436,16 @@
   "voice": "ash",
   "direction": "a wild barbarian adult man: loud, raspy and untamed, short shouted bursts, grunting between words, joyful and wild, a roaring laugh",
   "job": [
-   "Hm! Easy. Then meat!",
-   "Ha! I do it. Fast!"
+   "Hm! Meat after!",
+   "Ha! Fast!"
   ],
   "quest": [
-   "Go now! Fight!",
-   "Ha! Run! Fight! Eat!"
+   "Go! Fight!",
+   "Run! Fight! Eat!"
   ],
   "thanks": [
-   "Ha! Good! Mine now!",
-   "Meat? No? Still good!"
+   "Mine now!",
+   "Good! Ha!"
   ],
   "sounds": {
    "base": "Hrm?",
@@ -3461,7 +3461,7 @@
    "roaring, excited, impatient to run",
    "loud, joyful barked shouts",
    "a roaring, possessive laugh",
-   "hopeful, then cheerful anyway",
+   "cheerful, a roaring laugh",
    "a deep, rough grunt",
    "a roaring, wild laugh",
    "a wild, furious roar",
@@ -3475,16 +3475,16 @@
   "voice": "ash",
   "direction": "a delinquent adult man, the yankee street punk: slouching and cocky, a lazy raspy drawl, bored and defiant, a sharp edge the moment he's riled",
   "job": [
-   "Yeah, yeah. Just this once.",
-   "Ugh. Fine. No extra, though."
+   "Yeah, yeah.",
+   "Ugh. No extra."
   ],
   "quest": [
-   "Yeah. Let's go, then.",
-   "Anyone messes with us, I'm swinging."
+   "Let's go, then.",
+   "I'm swinging."
   ],
   "thanks": [
-   "Huh. Yeah. Thanks.",
-   "...Cool. Owe ya one."
+   "Huh. Thanks.",
+   "Owe ya."
   ],
   "sounds": {
    "base": "Ha?",
@@ -3498,7 +3498,7 @@
    "a bored, lazy drawl",
    "a groan, defiant and short",
    "bored but willing, slouching",
-   "a threatening edge, low",
+   "a threatening raspy edge, low",
    "an awkward, gruff thanks",
    "a pause, then gruff and grateful",
    "a rough, challenging 'Ha?'",
@@ -3514,16 +3514,16 @@
   "voice": "echo",
   "direction": "a loose cannon adult man, the hothead: explosive and impatient, fast and loud, cutting people off, words fired off all at once",
   "job": [
-   "Yeah, yeah, I'm going! Now!",
-   "Got it! Done talking? Go!"
+   "Going! Now!",
+   "Done talking? Go!"
   ],
   "quest": [
-   "Why are we waiting? Move!",
-   "Let's go! Charge right in!"
+   "Why wait? Move!",
+   "Charge!"
   ],
   "thanks": [
-   "Ha! Thanks! Okay, bye!",
-   "Cool! Can I use it now?"
+   "Ha! Bye!",
+   "Use it now?"
   ],
   "sounds": {
    "base": "Huh?!",
@@ -3553,16 +3553,16 @@
   "voice": "cedar",
   "direction": "a mood swinger adult man, the drama queen: wildly changeable, swinging from loud laughter to sulking mid-line, huge jumps in pitch and energy",
   "job": [
-   "Yes! Best job ever! ...Ugh, wait.",
-   "Fine. Ugh. No, I love it!"
+   "Yes! ...Ugh.",
+   "Ugh. No, yes!"
   ],
   "quest": [
-   "This'll be amazing! Or awful.",
-   "I hate walking! Let's go!"
+   "Amazing! Or awful.",
+   "I hate walking!"
   ],
   "thanks": [
-   "I love it! I'm crying!",
-   "This is the best day ever!"
+   "I'm crying!",
+   "Best day ever!"
   ],
   "sounds": {
    "base": "Hm?",
@@ -3576,7 +3576,7 @@
    "thrilled, then a sudden sulky 'Ugh'",
    "sulky, then suddenly thrilled",
    "excited, then a sudden gloomy drop",
-   "whiny, then suddenly excited",
+   "whiny and dramatic, then fine",
    "overjoyed, a sob in it",
    "screaming with joy, voice cracking high",
    "a moody, questioning hum",
@@ -3592,16 +3592,16 @@
   "voice": "echo",
   "direction": "a gambler adult man, the reckless card sharp: restless and grinning, quick, a gleeful chuckle, every line sounding like he's placing a bet",
   "job": [
-   "Sure. Bet I'm done first.",
-   "Double or nothing? I'm in."
+   "Bet I'm first.",
+   "Double or nothing!"
   ],
   "quest": [
-   "Odds are good. Let's go.",
-   "Ten coins says we win."
+   "Odds are good.",
+   "Ten says win."
   ],
   "thanks": [
-   "Lucky me! Thanks!",
-   "Ha! Thanks. Wanna bet it?"
+   "Lucky me!",
+   "Wanna bet it?"
   ],
   "sounds": {
    "base": "Hm?",
@@ -3631,16 +3631,16 @@
   "voice": "ash",
   "direction": "a dumb muscle adult man, the big brute: speak slowly and simply in short heavy words, earnest and proud of your strength, a big dopey laugh",
   "job": [
-   "Me lift. Okay.",
-   "Smash it? Okay. I do it."
+   "Me lift.",
+   "Smash? Okay."
   ],
   "quest": [
-   "Okay. Who I smash?",
-   "Go now? Okay."
+   "Who I smash?",
+   "Go now?"
   ],
   "thanks": [
-   "Oh. Shiny. Thanks.",
-   "For me? Thanks. Strong!"
+   "Shiny. Thanks.",
+   "Strong!"
   ],
   "sounds": {
    "base": "Uhh?",
@@ -3656,7 +3656,7 @@
    "simple and eager, slow",
    "slow and simple, agreeable",
    "slow, delighted by shiny",
-   "proud and simple, flexing on 'Strong!'",
+   "proud and simple, flexing",
    "a slow, confused 'Uhh?'",
    "a big, dopey laugh",
    "a deep, simple growl",
@@ -3670,16 +3670,16 @@
   "voice": "echo",
   "direction": "a lecher adult man, the shameless flirt who ogles everyone: openly admiring, lingering on every compliment, an appreciative low chuckle",
   "job": [
-   "For you? Gladly, gorgeous.",
-   "Sure. Nice arms, by the way."
+   "Gladly, gorgeous.",
+   "Nice arms."
   ],
   "quest": [
-   "Lead on. I like the view.",
-   "Lots of pretty faces out there?"
+   "Nice view.",
+   "Pretty faces there?"
   ],
   "thanks": [
-   "For me? You're sweet, gorgeous.",
-   "Thank you, handsome. I mean it."
+   "You're sweet.",
+   "Thanks, handsome."
   ],
   "sounds": {
    "base": "Mm?",
@@ -3691,7 +3691,7 @@
   },
   "cues": [
    "flirty, lingering on 'gorgeous'",
-   "admiring, a low chuckle",
+   "admiring, a low chuckle after",
    "shameless and flirty, slow",
    "hopeful and eager, grinning",
    "flirty and warm, lingering",
@@ -3709,16 +3709,16 @@
   "voice": "ash",
   "direction": "a lusty adult man, the bawdy party guy: loud, frank and hearty, enjoying every word about food, drink and fun, a big laugh after almost every line",
   "job": [
-   "Sure! Then food and a drink!",
-   "Ha! Easy. Then we feast!"
+   "Then drinks!",
+   "Then a feast!"
   ],
   "quest": [
-   "Is the food good there?",
-   "Ha! Let's go have some fun!"
+   "Good food there?",
+   "Fun time! Ha!"
   ],
   "thanks": [
-   "Ha! I love it! Thanks!",
-   "Now that feels good. Thanks!"
+   "Ha! Love it!",
+   "Feels good!"
   ],
   "sounds": {
    "base": "Mm?",
@@ -3729,12 +3729,12 @@
    "attack": "Hwaah!"
   },
   "cues": [
-   "hearty and eager, loud on 'drink!', licking his lips",
-   "a big laugh on 'Ha!', booming on 'feast!'",
+   "hearty and eager, loud on 'drinks!', licking his lips",
+   "a big laugh, booming on 'feast!'",
    "eager and frank, hungry on 'food'",
-   "bawdy and loud, a wink in 'fun!'",
+   "bawdy and loud, a wink in 'Fun'",
    "a hearty laugh, delighted, chest-deep",
-   "warm and frank, savoring 'feels good' slowly",
+   "warm and frank, savoring 'good' slowly",
    "an interested, deep, rumbling hum",
    "a big, lusty, rolling laugh",
    "a loud, rough growl of annoyance",
@@ -3748,16 +3748,16 @@
   "voice": "echo",
   "direction": "a casanova adult man, the smooth seducer: low, slow and confident, unhurried, a warm seductive smile in every word, calling everyone 'love'",
   "job": [
-   "For you, love? Anything.",
-   "Of course, love. Easy."
+   "For you, love.",
+   "Easy, love."
   ],
   "quest": [
-   "Stay close to me, love.",
-   "Lead on, love. I'll follow."
+   "Lead on, love.",
+   "Close to me."
   ],
   "thanks": [
-   "You spoil me, love.",
-   "For me? I'm touched, love."
+   "You spoil me.",
+   "I'm touched, love."
   ],
   "sounds": {
    "base": "Mm?",
@@ -3768,12 +3768,12 @@
    "attack": "Hah."
   },
   "cues": [
-   "warm and slow, lingering on 'love'",
-   "smooth and confident, a slow smile on 'Easy'",
+   "low and slow, lingering on 'love'",
+   "smooth and confident, a slow smile",
+   "charming and unhurried, a bow in it",
    "intimate, warm and low, drawing you in",
-   "charming and unhurried, a bow in 'I'll follow'",
    "seductive and pleased, a low laugh after",
-   "warm and charming, a touched pause on 'touched'",
+   "warm and charming, a touched pause",
    "a low, warm, inviting hum",
    "a smooth, low, knowing chuckle",
    "a cool, annoyed click of the tongue",
@@ -3787,16 +3787,16 @@
   "voice": "ash",
   "direction": "a yottadere adult man, the affectionate drunk: tipsy and giggly, slurring a little, calling everyone 'honey', playful, a hiccupy laugh between words",
   "job": [
-   "Sure, honey! One more drink first.",
-   "Okay, honey! Then a drink?"
+   "Sure, honey!",
+   "One more drink!"
   ],
   "quest": [
-   "Bring a bottle, honey!",
-   "Let's go, honey! Hold my arm."
+   "Bottle, honey?",
+   "Hold my arm!"
   ],
   "thanks": [
-   "Aww, honey! I love you!",
-   "Thank you, honey! Cheers!"
+   "Love you, honey!",
+   "Cheers!"
   ],
   "sounds": {
    "base": "Hmm?",
@@ -3808,11 +3808,11 @@
   },
   "cues": [
    "tipsy and slurring, affectionate on 'honey'",
-   "giggly and hopeful, rising on 'a drink?'",
-   "cheerful and tipsy, too loud on 'bottle'",
-   "affectionate and wobbly, leaning on 'Hold my arm'",
-   "slurred and loving, giggling, LOUD on 'love you'",
-   "a drunken toast, loud and happy on 'Cheers!'",
+   "giggly and hopeful, wobbly",
+   "cheerful and tipsy, too loud",
+   "affectionate and wobbly, leaning",
+   "slurred and loving, giggling, LOUD",
+   "a drunken toast, loud and happy",
    "a tipsy, curious, wobbly hum",
    "a giggly, hiccupy tipsy laugh",
    "a tipsy, pouty little huff",
@@ -3826,16 +3826,16 @@
   "voice": "cedar",
   "direction": "a kekkondere adult man, the guy already planning the wedding: lovestruck and dreamy, sighing happily, rushing with excitement about your future together",
   "job": [
-   "For you? Anything, dear.",
-   "Okay! Like a married couple!"
+   "Anything, dear!",
+   "Like newlyweds!"
   ],
   "quest": [
-   "Our first trip together!",
-   "Hold my hand? Just in case."
+   "Our first trip!",
+   "Hold hands?"
   ],
   "thanks": [
-   "A gift? Like a ring?!",
-   "I'll keep it for our home!"
+   "A ring?!",
+   "For our home!"
   ],
   "sounds": {
    "base": "Hm?",
@@ -3847,11 +3847,11 @@
   },
   "cues": [
    "dreamy, a happy sigh before 'dear'",
-   "giddy and excited, squealing 'married couple!'",
-   "lovestruck and thrilled, glowing on 'together!'",
-   "shy and hopeful, a nervous little pause",
+   "giddy and excited, squealing",
+   "lovestruck and thrilled, glowing",
+   "shy and hopeful, a nervous pause",
    "breathless, voice soaring on 'ring?!'",
-   "dreamy and eager, sighing on 'our home'",
+   "dreamy and eager, sighing",
    "a dreamy, lovesick hum",
    "a giddy, lovestruck giggle",
    "a pouty, jealous little huff",
@@ -3865,16 +3865,16 @@
   "voice": "cedar",
   "direction": "a shameless flirt adult man, the teasing charmer: playful, bright and cheeky, a wink in every word, calling you 'cutie', laughing to make you blush",
   "job": [
-   "For you, cutie? Sure.",
-   "Easy. Watch me, cutie."
+   "For you, cutie.",
+   "Watch me, cutie."
   ],
   "quest": [
-   "Stay close, cutie.",
-   "Ooh, a trip with you?"
+   "Stay close~",
+   "A date?"
   ],
   "thanks": [
-   "Aw, cutie! You like me!",
-   "For me? You're blushing, cutie."
+   "You like me!",
+   "Blushing, cutie?"
   ],
   "sounds": {
    "base": "Hm?",
@@ -3887,10 +3887,10 @@
   "cues": [
    "flirty, teasing 'cutie' with a wink",
    "cocky, a wink in 'Watch me'",
-   "teasing and playful, low on 'close'",
-   "a long, flirty 'Ooh', delighted",
-   "delighted and teasing, sing-song 'You like me!'",
-   "teasing, stretching 'blushing' slowly",
+   "teasing and playful, low",
+   "a flirty question, delighted",
+   "delighted and teasing, sing-song",
+   "teasing, stretching 'Blushing' slowly",
    "a flirty, inviting hum",
    "a cheeky, bright giggle",
    "a playful, dismissive scoff",
@@ -3904,16 +3904,16 @@
   "voice": "echo",
   "direction": "a secret pervert adult man, the prim closet pervert: prim, polite and proper, then a flustered rush, a cough and a far too fast change of subject",
   "job": [
-   "Certainly. Nothing improper here.",
-   "Yes. Proper work. Very proper."
+   "Certainly. Ahem.",
+   "Very proper."
   ],
   "quest": [
-   "Ahem. Let's keep it decent.",
-   "Of course. Shall we go?"
+   "Keep it decent.",
+   "Ahem. Shall we?"
   ],
   "thanks": [
-   "Oh! Ahem. Thank you.",
-   "How... thoughtful. Thank you."
+   "Oh! Ahem. Thanks.",
+   "How... thoughtful."
   ],
   "sounds": {
    "base": "Ahem.",
@@ -3924,12 +3924,12 @@
    "attack": "Hah!"
   },
   "cues": [
-   "prim, then flustered and too fast on 'improper'",
-   "proper, then repeating 'Very proper' too fast",
+   "prim, then a flustered cough",
+   "proper, then repeating too fast",
    "a nervous cough, then prim and stiff",
    "prim and polite, a little too quick",
-   "startled 'Oh!', a flustered cough, then prim",
-   "a flustered pause on 'How...', then prim",
+   "startled, a flustered cough, then prim",
+   "a flustered pause, then prim",
    "a prim, proper throat clear",
    "a prim, restrained little chuckle",
    "a prim huff of disapproval",
@@ -3943,16 +3943,16 @@
   "voice": "ash",
   "direction": "a cynic adult man, the jaded skeptic: dry and doubtful, slow, a tired raspy scoff before speaking, unimpressed by any offer or promise",
   "job": [
-   "Sure. What's the catch?",
-   "Fine. It won't help."
+   "What's the catch?",
+   "Won't help."
   ],
   "quest": [
-   "It'll be a trap. Sure.",
-   "Whatever. Let's get it over with."
+   "A trap. Sure.",
+   "Whatever."
   ],
   "thanks": [
-   "What do you want for it?",
-   "Hm. Thanks, I guess."
+   "What's it for?",
+   "Thanks. I guess."
   ],
   "sounds": {
    "base": "Hm.",
@@ -3963,7 +3963,7 @@
    "attack": "Hngh."
   },
   "cues": [
-   "a scoff, then doubtful on 'catch?'",
+   "a raspy scoff, then doubtful",
    "flat, sure it's pointless, a shrug",
    "dry and sarcastic, a scoff on 'Sure'",
    "bored and doubtful, a long sigh",
@@ -3982,16 +3982,16 @@
   "voice": "echo",
   "direction": "a deadpan snarker adult man, the sarcastic straight face: completely flat and dry, no emotion at all, a slow sardonic drag on words he doesn't mean",
   "job": [
-   "Great. Just what I wanted.",
-   "Wonderful. My favorite thing."
+   "Great.",
+   "Oh, wonderful."
   ],
   "quest": [
-   "Great. A long walk.",
+   "A walk. Yay.",
    "Oh good. Danger."
   ],
   "thanks": [
-   "Wow. Thrilled. Thanks.",
-   "Thanks. I'll treasure it."
+   "Wow. Thrilled.",
+   "I'll treasure it."
   ],
   "sounds": {
    "base": "Mm.",
@@ -4002,9 +4002,9 @@
    "attack": "Hup."
   },
   "cues": [
-   "completely flat, a sarcastic drag on 'Great'",
-   "deadpan, dragging 'Wonderful' out slowly",
-   "flat and dry, no change at all",
+   "completely flat, a sarcastic drag",
+   "deadpan, dragging 'wonderful' out slowly",
+   "flat and dry, a dead 'Yay'",
    "deadpan, no emotion, a pause before 'Danger'",
    "flat 'Thrilled', dry as dust",
    "deadpan, but sincere for once",
@@ -4021,16 +4021,16 @@
   "voice": "ash",
   "direction": "a curmudgeon adult man, the crotchety old man: grumbling, slow and long-winded, a raspy old voice, long sighs, sure everything was better in the old days",
   "job": [
-   "Back in my day... fine.",
-   "Hmph. Nobody works properly anymore."
+   "In my day...",
+   "Hmph. Fine."
   ],
   "quest": [
-   "Roads were better before.",
-   "Fine. My knees hate this."
+   "Roads were better.",
+   "My knees..."
   ],
   "thanks": [
-   "Hmph. They made these better once.",
-   "Well. Thank you, I suppose."
+   "They made better.",
+   "Well. Thanks."
   ],
   "sounds": {
    "base": "Hrmm.",
@@ -4041,11 +4041,11 @@
    "attack": "Hngh!"
   },
   "cues": [
-   "a long sigh, crotchety, trailing into 'fine'",
-   "grumbling and contrary, hard on 'anymore'",
+   "a long sigh, crotchety, trailing off",
+   "grumbling and contrary, a huff",
    "crotchety and nostalgic, a long grumble",
-   "grumbling and cranky, groaning on 'knees'",
-   "crotchety, disapproving, a sniff on 'once'",
+   "grumbling, groaning on 'knees'",
+   "crotchety, disapproving, a sniff",
    "grudging, then a surprising warmth",
    "a crotchety, cranky grumble",
    "a cranky, old chuckle",
@@ -4060,16 +4060,16 @@
   "voice": "ash",
   "direction": "a shundere adult man, the gloomy melancholic: low, slow and sighing, gloomy and resigned, a tired sigh before most lines, expecting small things to go wrong",
   "job": [
-   "Okay. It'll go wrong, but okay.",
-   "Sure. It'll probably rain."
+   "Okay... fine.",
+   "It'll rain."
   ],
   "quest": [
-   "Fine. I'll probably trip.",
-   "Okay. Somebody has to."
+   "I'll trip.",
+   "Somebody must."
   ],
   "thanks": [
-   "Oh. That's... nice. Thanks.",
-   "It'll break, but thank you."
+   "Oh... nice.",
+   "It'll break..."
   ],
   "sounds": {
    "base": "Haah...",
@@ -4080,12 +4080,12 @@
    "attack": "Hnn!"
   },
   "cues": [
-   "a heavy sigh first, then gloomy and resigned",
-   "resigned and gloomy, low on 'rain'",
-   "a sigh, then gloomy on 'trip'",
+   "a heavy sigh, then gloomy and resigned",
+   "resigned and gloomy, low",
+   "a sigh, then gloomy",
    "resigned and slow, a heavy shrug",
-   "a surprised, sad warmth on 'nice'",
-   "gloomy but grateful, a sigh before 'thank you'",
+   "a surprised, sad warmth",
+   "gloomy but grateful, a sigh first",
    "a long, gloomy sigh",
    "a small, sad laugh",
    "a gloomy, low hum",
@@ -4099,16 +4099,16 @@
   "voice": "ash",
   "direction": "a tough survivor adult man, the weathered veteran: dry, wry and raspy, short and unbothered, steady and plain, like he has lived through far worse",
   "job": [
-   "Fine. I've done worse.",
-   "Okay. I need nothing for it."
+   "Done worse.",
+   "Need nothing."
   ],
   "quest": [
-   "Pack light. Let's move.",
-   "I'll be fine. You stay close."
+   "Pack light.",
+   "Stay close."
   ],
   "thanks": [
-   "Didn't need it. Thanks, though.",
-   "I'll make it last. Thanks."
+   "Didn't need it.",
+   "It'll last."
   ],
   "sounds": {
    "base": "Hm.",
@@ -4119,10 +4119,10 @@
    "attack": "Hah!"
   },
   "cues": [
-   "dry and wry, a shrug on 'worse'",
+   "dry and wry, a raspy shrug",
    "plain and steady, totally unbothered",
    "brisk and practical, a soldier's order",
-   "calm and protective, low on 'stay close'",
+   "calm and protective, low",
    "dry and grudging, a half smile",
    "plain and grateful, a slow nod",
    "a dry, unbothered hum",
@@ -4138,16 +4138,16 @@
   "voice": "cedar",
   "direction": "a stepford smiler adult man, the guy smiling through the pain: VERY bright and a bit too fast, smiling hard through every word, a brittle laugh close to cracking",
   "job": [
-   "Sure! I'm great! I love it!",
-   "Of course! Everything's fine!"
+   "Sure! I'm great!",
+   "Love it! Fine!"
   ],
   "quest": [
-   "Let's go! I'm totally fine!",
-   "Great! Fun! Let's go!"
+   "Totally fine!",
+   "Fun! Let's go!"
   ],
   "thanks": [
-   "Thank you! I'm so happy!",
-   "Oh! Wow! I'm fine, really!"
+   "I'm so happy!",
+   "Wow! I'm fine!"
   ],
   "sounds": {
    "base": "Hm!",
@@ -4159,7 +4159,7 @@
   },
   "cues": [
    "too bright, forced cheer, much too fast",
-   "too fast, smiling hard on 'fine!'",
+   "too fast, smiling hard on 'Fine!'",
    "brittle cheer, a tiny crack on 'fine'",
    "forced and too fast, each word bright",
    "too bright, a brittle laugh after",
@@ -4177,16 +4177,16 @@
   "voice": "ash",
   "direction": "a death seeker adult man, the man with nothing to lose: calm, slow and hollow, no fear and no hurry, a dull even tone that cares about nothing",
   "job": [
-   "Fine. The worst one, please.",
-   "Give me the dangerous one."
+   "The worst one.",
+   "Dangerous? Good."
   ],
   "quest": [
-   "I'll go first. Doesn't matter.",
-   "Don't wait for me."
+   "I'll go first.",
+   "Don't wait."
   ],
   "thanks": [
-   "Thanks. Won't need it long.",
-   "Hm. Give it to someone else."
+   "Won't need it.",
+   "Give it away."
   ],
   "sounds": {
    "base": "Hm.",
@@ -4198,10 +4198,10 @@
   },
   "cues": [
    "flat and indifferent, a calm request",
-   "calm and hollow, almost bored",
-   "flat and uncaring, a shrug on 'Doesn't matter'",
+   "calm and hollow, almost pleased",
+   "flat and uncaring, a shrug",
    "calm and hollow, no emotion",
-   "flat and grim, slow on 'long'",
+   "flat and grim, slow",
    "indifferent and hollow, pushing it away",
    "a hollow, empty hum",
    "a hollow, single breath of a laugh",
@@ -4216,16 +4216,16 @@
   "voice": "ash",
   "direction": "a stoic adult man, the silent soldier: grave and disciplined, slow and serious, very few words, level and unshaken, every word weighed",
   "job": [
-   "Understood. It'll be done.",
-   "Yes. I'll begin now."
+   "Understood.",
+   "Beginning now."
   ],
   "quest": [
-   "Ready. Moving out.",
-   "Supplies checked. We go."
+   "Ready.",
+   "Moving out."
   ],
   "thanks": [
    "...Thank you.",
-   "Thank you. It's good."
+   "It's good."
   ],
   "sounds": {
    "base": "Hm.",
@@ -4241,7 +4241,7 @@
    "steady and disciplined, a soldier's report",
    "grave and brief, no wasted breath",
    "a long pause, then deep and sincere",
-   "grave, with one tiny warmth on 'good'",
+   "grave, with one tiny warmth",
    "a deep, steady hum",
    "a small, restrained hum",
    "a low, displeased grunt",
@@ -4255,16 +4255,16 @@
   "voice": "echo",
   "direction": "a consummate professional adult man, the perfect operator: precise and calm, efficient, no chatter, clipped clear words like a mission report",
   "job": [
-   "Understood. Done by evening.",
-   "Accepted. Next task after this?"
+   "Understood.",
+   "Accepted. Next?"
   ],
   "quest": [
-   "Gear checked. Moving out.",
-   "Objective clear. Let's go."
+   "Gear checked.",
+   "Objective clear."
   ],
   "thanks": [
-   "Noted. Thank you.",
-   "Thank you. Very useful."
+   "Noted. Thanks.",
+   "Very useful."
   ],
   "sounds": {
    "base": "Mm.",
@@ -4294,16 +4294,16 @@
   "voice": "ash",
   "direction": "a disciplinarian adult man, the drill sergeant: severe and exacting, bark every order, a sharp drill-sergeant snap on every command",
   "job": [
-   "Do it right. On time.",
-   "Fine. Stand up straight!"
+   "Do it right!",
+   "On time!"
   ],
   "quest": [
-   "Line up! No stragglers!",
-   "Boots tied? Then march!"
+   "Line up!",
+   "March!"
   ],
   "thanks": [
-   "Thank you. Well chosen.",
-   "Good. Keep it clean."
+   "Well chosen.",
+   "Keep it clean."
   ],
   "sounds": {
    "base": "Hm!",
@@ -4315,9 +4315,9 @@
   },
   "cues": [
    "barked and clipped, hard on 'right'",
-   "a sharp drill-sergeant snap on 'Stand up straight!'",
-   "barking orders, LOUD on 'No stragglers!'",
-   "a drill-sergeant bark, then 'march!'",
+   "a sharp drill-sergeant snap",
+   "barking orders, LOUD and sharp",
+   "a drill-sergeant bark, one word",
    "stern and approving, a curt nod",
    "clipped and stern, an order",
    "a sharp, stern grunt",
@@ -4333,16 +4333,16 @@
   "voice": "cedar",
   "direction": "a perfectionist adult man, the nitpicker: picky and tight, a small fussy sigh before speaking, careful exact words, always finding what is slightly off",
   "job": [
-   "Fine. I'll redo it properly.",
-   "Okay. It must be exact."
+   "Properly, then.",
+   "Exactly right."
   ],
   "quest": [
-   "Wait. Your strap is crooked.",
-   "Okay. Everything packed right?"
+   "Strap's crooked.",
+   "Packed right?"
   ],
   "thanks": [
-   "Oh. It's a bit off. Thanks.",
-   "Thank you. Almost perfect."
+   "A bit off.",
+   "Almost perfect."
   ],
   "sounds": {
    "base": "Hm.",
@@ -4353,11 +4353,11 @@
    "attack": "Hup!"
   },
   "cues": [
-   "a fussy sigh, then precise on 'properly'",
-   "picky and firm, hard on 'exact'",
-   "fussy and alarmed, stopping you on 'Wait'",
-   "picky, checking twice, rising on 'right?'",
-   "picky, then grateful, a small sigh",
+   "a fussy sigh, then precise",
+   "picky and firm, hard on 'Exactly'",
+   "fussy and alarmed, stopping you",
+   "picky, checking twice, rising",
+   "picky, a small sigh",
    "pleased but picky, slow on 'Almost'",
    "a fussy, inspecting hum",
    "a small, satisfied hum",
@@ -4372,16 +4372,16 @@
   "voice": "ash",
   "direction": "a zen master adult man, the serene sage: slow, calm and unhurried, a long easy breath between lines, warm and steady, nothing can disturb him",
   "job": [
-   "Mm. All work is good work.",
-   "Of course. Slowly, carefully."
+   "All is work.",
+   "Slowly. Carefully."
   ],
   "quest": [
-   "Breathe first. Then we walk.",
-   "Calm now. The road waits."
+   "Breathe first.",
+   "The road waits."
   ],
   "thanks": [
-   "Thank you. A kind heart.",
-   "Mm. I'm grateful."
+   "A kind heart.",
+   "I'm grateful."
   ],
   "sounds": {
    "base": "Mm.",
@@ -4393,10 +4393,10 @@
   },
   "cues": [
    "a long, slow breath first, then serene",
-   "calm and slow, savoring 'carefully'",
+   "calm and slow, savoring each word",
    "a slow breath, then calming, deep",
    "serene and unhurried, smiling",
-   "warm and serene, slow on 'kind heart'",
+   "warm and serene, slow",
    "calm and grateful, a small bow",
    "a calm, deep, resonant hum",
    "a warm, serene chuckle",
@@ -4411,16 +4411,16 @@
   "voice": "ash",
   "direction": "a silent protector adult man, the watchful bodyguard: low and steady, very few words, calm warmth with an iron edge, always guarding someone",
   "job": [
-   "Okay. I'll watch it.",
-   "Got it. I'll guard it."
+   "I'll watch.",
+   "Got it."
   ],
   "quest": [
-   "I'll watch your back.",
-   "Stay where I can see you."
+   "Your back.",
+   "Stay near."
   ],
   "thanks": [
-   "...Thank you. I'll keep it.",
-   "Thanks. It's good."
+   "...Thank you.",
+   "Good."
   ],
   "sounds": {
    "base": "Mm.",
@@ -4433,7 +4433,7 @@
   "cues": [
    "low and steady, watchful",
    "brief and firm, one nod",
-   "protective and calm, low on 'your back'",
+   "protective and calm, low",
    "protective and firm, a gentle order",
    "a pause, then warm and low",
    "brief and warm, a small smile",
@@ -4450,16 +4450,16 @@
   "voice": "echo",
   "direction": "a dependable adult man, the reliable one of the team: steady, warm and level, calm and plain, sure and unhurried, the voice everyone leans on in a crisis",
   "job": [
-   "Sure. I'll take care of it.",
-   "Got it. Leave it with me."
+   "I've got it.",
+   "Leave it."
   ],
   "quest": [
-   "Ready when you are.",
-   "I've got the map. Stick with me."
+   "Say when.",
+   "Got the map."
   ],
   "thanks": [
-   "Thanks. That's good of you.",
-   "Thank you. I'll use it well."
+   "Good of you.",
+   "Thanks. Really."
   ],
   "sounds": {
    "base": "Mm.",
@@ -4473,7 +4473,7 @@
    "steady and warm, no fuss at all",
    "calm and reassuring, a sure nod",
    "steady and ready, easy confidence",
-   "calm and sure, a smile on 'Let's go'",
+   "calm and sure, a smile",
    "warm and plain, sincere",
    "steady and grateful, a nod",
    "a steady, attentive hum",
@@ -4489,16 +4489,16 @@
   "voice": "cedar",
   "direction": "a genius adult man, the arrogant prodigy: quick, sharp and confident, a bit impatient, rapid words, a small amused laugh at slower minds",
   "job": [
-   "Done already. What else?",
-   "Easy. I solved it already."
+   "Done already.",
+   "Solved it."
   ],
   "quest": [
-   "I've planned the route. Come on.",
-   "Keep up. I'll explain later."
+   "Route's planned.",
+   "Keep up."
   ],
   "thanks": [
-   "Interesting. Thank you.",
-   "Ah, clever. Thanks."
+   "Interesting.",
+   "Clever. Thanks."
   ],
   "sounds": {
    "base": "Hm?",
@@ -4513,7 +4513,7 @@
    "confident and quick, a little smug",
    "impatient and quick, waving you along",
    "impatient and amused, hurrying you",
-   "intrigued and quick, a sharp 'Interesting'",
+   "intrigued and quick, sharp",
    "impressed for once, brief and bright",
    "a quick, curious hum",
    "a small, amused laugh",
@@ -4528,16 +4528,16 @@
   "voice": "cedar",
   "direction": "a rookie adult man, the green new recruit: nervous and eager, quick, a hopeful lift at the end of every line, a little shaky but trying",
   "job": [
-   "Me? Okay! How do I start?",
-   "Sure! Um, where's that kept?"
+   "Me? Okay!",
+   "Um, how?"
   ],
   "quest": [
-   "My first real quest! Okay!",
-   "Do I need a helmet?"
+   "First quest!",
+   "Need a helmet?"
   ],
   "thanks": [
-   "Really? Thank you, sir!",
-   "Wow. My first one. Thanks!"
+   "Thank you, sir!",
+   "My first!"
   ],
   "sounds": {
    "base": "Hm?",
@@ -4550,10 +4550,10 @@
   "cues": [
    "startled 'Me?', then eager and bright",
    "eager, then unsure on 'Um'",
-   "nervous and excited, voice cracking on 'Okay!'",
+   "nervous and excited, voice cracking",
    "a nervous, honest question, rising",
    "amazed and grateful, bright on 'sir!'",
-   "awed and excited, slow on 'first one'",
+   "awed and excited, slow on 'first'",
    "a nervous, eager hum",
    "a nervous, happy giggle",
    "a frustrated grunt at himself",
@@ -4567,16 +4567,16 @@
   "voice": "echo",
   "direction": "a tease adult man, the friendly joker: playful and warm, laughing easily, ribbing you lightly, a grin in every word, never mean",
   "job": [
-   "Sure. Don't miss me too much.",
-   "Fine. You'd be lost without me."
+   "Miss me?",
+   "Lost without me."
   ],
   "quest": [
-   "Keep up, sleepyhead.",
-   "Don't trip, now. Ha!"
+   "Keep up, sleepyhead!",
+   "Don't trip!"
   ],
   "thanks": [
-   "Aw, you DO like me!",
-   "A gift? From you? Wow."
+   "You DO care!",
+   "From you? Wow."
   ],
   "sounds": {
    "base": "Hm?",
@@ -4587,12 +4587,12 @@
    "attack": "Hup!"
   },
   "cues": [
-   "playful and teasing, a grin on 'miss me'",
+   "playful and teasing, a grin",
    "teasing and grinning, mock-proud",
    "teasing and warm, stretching 'sleepyhead'",
-   "playful, a laugh bursting out on 'Ha!'",
+   "playful, a laugh bursting out",
    "playful, hitting 'DO' with a laugh",
-   "mock surprise, teasing on each question",
+   "mock surprise, teasing and warm",
    "a playful, teasing hum",
    "a warm, easy laugh",
    "a mock-offended little huff",
@@ -4606,16 +4606,16 @@
   "voice": "cedar",
   "direction": "a spoiled rich adult man, the pampered young lord: breezy, careless and bored, drawling airily, never once worried about cost or anyone else",
   "job": [
-   "Oh, me? Can't a servant do it?",
-   "Fine. Is there a nice chair?"
+   "Can't a servant?",
+   "A nice chair?"
   ],
   "quest": [
-   "Who's carrying my things?",
-   "Do they have good wine there?"
+   "Who carries this?",
+   "Good wine there?"
   ],
   "thanks": [
-   "Oh, how cute. Thanks.",
-   "I have ten. But thank you."
+   "How cute.",
+   "I have ten."
   ],
   "sounds": {
    "base": "Hm?",
@@ -4626,12 +4626,12 @@
    "attack": "Hyah!"
   },
   "cues": [
-   "airy and puzzled, truly baffled on 'servant'",
-   "bored and demanding, drawling 'nice chair'",
+   "airy and puzzled, truly baffled",
+   "bored and demanding, drawling",
    "careless and airy, expecting service",
    "airy and hopeful, perking up on 'wine'",
    "condescending and airy, like a toy",
-   "bored and careless, a yawn on 'ten'",
+   "bored and careless, a yawn",
    "an airy, bored hum",
    "a posh, airy laugh",
    "a spoiled, offended huff",
@@ -4645,15 +4645,15 @@
   "voice": "ash",
   "direction": "a jaded adult man, the burnt-out veteran: tired, slow and flat, a weary raspy sigh before speaking, nothing left that could surprise him",
   "job": [
-   "Sure. Seen it before.",
-   "Fine. Same as always."
+   "Seen it.",
+   "Same as always."
   ],
   "quest": [
-   "Same road, same trouble.",
-   "Okay. Wake me when it's over."
+   "Same road.",
+   "Wake me after."
   ],
   "thanks": [
-   "Thanks. Nice of you.",
+   "Nice of you.",
    "Huh. Thanks."
   ],
   "sounds": {
@@ -4665,10 +4665,10 @@
    "attack": "Hngh."
   },
   "cues": [
-   "a weary sigh, flat on 'before'",
+   "a weary raspy sigh, flat",
    "tired and flat, nothing new",
-   "worn and slow, a sigh between halves",
-   "tired and dry, slow on 'over'",
+   "worn and slow, a sigh",
+   "tired and dry, slow",
    "tired, but a little warmth shows",
    "flat, only mildly surprised",
    "a tired, worn hum",
@@ -4684,16 +4684,16 @@
   "voice": "cedar",
   "direction": "an inudere adult man, the loyal puppy: eager, bouncy and adoring, quick and excited, a happy laugh, desperate for praise and a pat on the head",
   "job": [
-   "Yes! I'll do it right! Watch!",
-   "Okay! Will you praise me?"
+   "Yes! Watch me!",
+   "Praise me?"
   ],
   "quest": [
-   "I'll stay right with you!",
-   "Let's go! Was I good?"
+   "Right beside you!",
+   "Was I good?"
   ],
   "thanks": [
-   "For me? You're the best!",
-   "Thank you! I'll do even better!"
+   "You're the best!",
+   "I'll do better!"
   ],
   "sounds": {
    "base": "Hm?!",
@@ -4704,8 +4704,8 @@
    "attack": "Hah!"
   },
   "cues": [
-   "eager and bouncing, loud on 'Watch!'",
-   "hopeful and eager, begging on 'praise me?'",
+   "eager and bouncing, loud on 'Watch'",
+   "hopeful and eager, begging",
    "devoted and eager, close and warm",
    "excited, then hopeful and high on 'good?'",
    "overjoyed and adoring, almost squealing",
@@ -4723,16 +4723,16 @@
   "voice": "echo",
   "direction": "a spendthrift adult man, the shopaholic: chatty and excited, quick and bubbling over, a happy laugh about everything he could buy",
   "job": [
-   "Sure! Do I get paid soon?",
-   "Okay! Then I'm going shopping."
+   "Paid soon?",
+   "Shopping time!"
   ],
   "quest": [
-   "Are there shops there?",
-   "Great! I'll buy us souvenirs!"
+   "Shops there?",
+   "Souvenirs!"
   ],
   "thanks": [
-   "Ooh! I'll show everyone!",
-   "Thanks! I love new things!"
+   "Ooh! Showing off!",
+   "New stuff!"
   ],
   "sounds": {
    "base": "Hm?",
@@ -4743,12 +4743,12 @@
    "attack": "Hup!"
   },
   "cues": [
-   "eager and hopeful, fast on 'paid soon?'",
-   "excited and bubbly, thrilled on 'shopping'",
-   "hopeful and eager, voice lifting on 'shops'",
+   "eager and hopeful, fast",
+   "excited and bubbly, thrilled",
+   "hopeful and eager, voice lifting",
    "excited and generous, fast and bright",
-   "thrilled and bubbly, showing off",
-   "excited and happy, hard on 'love'",
+   "thrilled and bubbly, a laugh",
+   "excited and happy, hard on 'New'",
    "an excited, bright hum",
    "a bubbly, happy laugh",
    "a disappointed, long whine",
@@ -4762,16 +4762,16 @@
   "voice": "ash",
   "direction": "a glutton adult man, the bottomless stomach: always hungry, slow and greedy, talking as if chewing, a happy hungry rumble and a satisfied laugh",
   "job": [
-   "Sure. Is there food after?",
-   "Okay. Pass me that bread."
+   "Food after?",
+   "Pass the bread."
   ],
   "quest": [
-   "Bring snacks. Lots of snacks.",
-   "Wait, let me finish eating."
+   "Bring snacks!",
+   "Wait. Eating."
   ],
   "thanks": [
-   "Can I eat it?",
-   "Food? No? Thanks anyway."
+   "Edible?",
+   "Not food? Okay."
   ],
   "sounds": {
    "base": "Mm?",
@@ -4782,12 +4782,12 @@
    "attack": "Hngh!"
   },
   "cues": [
-   "hungry and hopeful, savoring 'food'",
-   "greedy and chewing, mouth full on 'bread'",
-   "greedy and insistent, hard on 'Lots'",
+   "hungry and hopeful, savoring 'Food'",
+   "greedy, chewing as he speaks",
+   "greedy and insistent, loud",
    "mouth full, chewing between words",
-   "hopeful and hungry, eyes wide",
-   "hopeful, then disappointed, then fine",
+   "hopeful and hungry, rising on 'Edible?'",
+   "disappointed, then fine with it",
    "a hungry, rumbling hum",
    "a satisfied, hungry 'Mmm!'",
    "a hungry, possessive growl",
@@ -4801,16 +4801,16 @@
   "voice": "echo",
   "direction": "a by-the-book adult man, the rule-following soldier: stiff and proper, formal and correct, clear clipped words, snapping 'sir' like a salute",
   "job": [
-   "Yes, sir. As ordered.",
-   "Understood, sir. By the rules."
+   "Yes, sir!",
+   "As ordered, sir."
   ],
   "quest": [
-   "Orders received, sir. Moving out.",
-   "Ready, sir. Formation, please."
+   "Moving out, sir.",
+   "Formation, please."
   ],
   "thanks": [
-   "Thank you, sir. Is this allowed?",
-   "Sir. Thank you, sir."
+   "Is this allowed?",
+   "Thank you, sir!"
   ],
   "sounds": {
    "base": "Hm.",
@@ -4821,12 +4821,12 @@
    "attack": "Hah!"
   },
   "cues": [
-   "a crisp salute in 'sir'",
-   "stiff and dutiful, hard on 'rules'",
+   "a crisp salute in 'sir!'",
+   "stiff and dutiful, by the book",
    "a clipped report, crisp as a drill",
-   "formal and crisp, insisting on formation",
-   "grateful, then worried on 'allowed?'",
-   "stiff and formal, a salute on each 'sir'",
+   "formal and crisp, insisting",
+   "grateful, then worried about rules",
+   "stiff and formal, a salute on 'sir'",
    "a crisp, attentive hum",
    "a short, stiff laugh",
    "a stiff, disapproving grunt",
@@ -4840,16 +4840,16 @@
   "voice": "cedar",
   "direction": "a thrill-seeker adult man, the adrenaline junkie: restless and bold, quick and eager, breathless with excitement, a reckless laugh",
   "job": [
-   "Sure. Anything dangerous after?",
-   "Okay. Then something wild?"
+   "Dangerous? Yes!",
+   "Something wild?"
   ],
   "quest": [
-   "Yes! The scary one!",
-   "Let's go! Faster!"
+   "The scary one!",
+   "Faster!"
   ],
   "thanks": [
-   "Ha! Can I climb with it?",
-   "Thanks! Let's go test it!"
+   "Ha! Climbing gear?",
+   "Let's test it!"
   ],
   "sounds": {
    "base": "Hm?!",
@@ -4860,10 +4860,10 @@
    "attack": "Yaaah!"
   },
   "cues": [
-   "restless and hopeful, eager on 'dangerous'",
-   "eager and restless, grinning on 'wild'",
-   "thrilled, shouting 'scary one!'",
-   "breathless and urgent, LOUD on 'Faster!'",
+   "thrilled, shouting the 'Yes!'",
+   "eager and restless, grinning",
+   "thrilled, shouting it out",
+   "breathless and urgent, LOUD",
    "an excited laugh, then eager",
    "eager and reckless, already running",
    "a restless, eager hum",
