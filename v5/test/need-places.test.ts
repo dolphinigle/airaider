@@ -6,6 +6,7 @@ import type { GameEvent, GameState } from '../src/engine/types';
 import { JOBS, type SkillName } from '../src/engine/data';
 import { applyBaseCommand, makeBuilding, needServing } from '../src/engine/base';
 import { buildingWp } from '../src/engine/base/wp';
+import { innSteps, marketTable, starRow } from '../src/engine/roster';
 
 const NEEDS = ['Mess Hall', 'Tavern', 'Bathhouse', 'Laundry', 'Infirmary', 'Common Room'];
 /** a game with `name` standing at `tier` (its tier steps bought, the worker place as the engine stores it), its screen open */
@@ -67,5 +68,20 @@ describe('D-0760: a Morale building\'s worker place opens at its tier', () => {
     applyBaseCommand(s, { t: 'buy', building: 'Mess Hall', node: 't2' }, ev);
     expect(ev.filter(e => e.t === 'error')).toEqual([]);
     expect(s.base.buildings['Mess Hall']!.jobs[0]!.slots).toBe(1);
+  });
+});
+
+describe('D-0770: the Market\'s rarity follows the Inn\'s table', () => {
+  it('no Trader at work: today\'s odds (the old no-Trader row); with a Trader the row is the Inn\'s at the same work', () => {
+    const s = newGame({ seed: 12 });
+    s.base.buildings.Market = makeBuilding('Market', 22);
+    s.base.buildings.Inn ??= makeBuilding('Inn', 23);
+    s.base.output.Market = 0;
+    expect(marketTable(s)).toEqual({ steps: 0, rows: [[90, 8, 2]] });
+    for (const work of [1, 2.5, 4, 12]) {
+      s.base.output.Market = work; s.base.output.Inn = work;
+      const t = marketTable(s);
+      expect(starRow(t.steps, t.rows)).toEqual(starRow(innSteps(s)));
+    }
   });
 });

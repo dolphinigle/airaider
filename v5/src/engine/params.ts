@@ -360,7 +360,6 @@ export const P = {
     styleDeal: 3,            // D-0556 item 13c, D-0561 item 5: three fight styles dealt (a Magic merc: its type's own and two that fit)
     wantRaceStyle: 0.5,      // mercs.md: a room's Style want is the merc's race's Style about half the time (D-0299)
     wantSkillShare: 0.5,     // sketch: a room's quality want is a Skill this often, else an Element (D-0299, D-0303)
-    marketRowPerOutput: 1,   // sketch: the Market wares' quality-star row (the lean budget, D-0472 item 1) (P.quest.innRows) rises one per this much Trader output above 1 (D-0300)
     marketGoodsQty: 5,       // sketch: units in one goods ware
     marketStandingQty: [5, 8, 12, 16], // E-0039 r4 (ruling e): units in each always-stocked ware (T1 goods, build materials up to the Market's tier), by Market tier
                              // r5: from Market T2 also the need items' goods up to its tier (gold buys Morale without a production chain)
@@ -600,10 +599,10 @@ innRows: [
       [54.86, 33, 10, 2, 0.1, 0.03, 0.01], [36.57, 41, 17, 5, 0.3, 0.1, 0.03], [18, 43, 27, 10.6, 1, 0.3, 0.1], [0, 42, 36, 18.8, 2, 1, 0.2],
       [0, 31.5, 40, 22.5, 4, 1.5, 0.5], [0, 21, 42, 29, 5, 2, 1], [0, 10.5, 42, 36.5, 6, 3.5, 1.5], [0, 0, 41, 45.5, 7.5, 4, 2], [0, 0, 35, 49, 9, 4.5, 2.5], [0, 0, 29, 52.5, 10.5, 5, 3],
     ] as number[][],
-    // D-0668: the Market's Unknowns keep the old rows (v4's; the Inn's table before D-0668), one row a point of the Trader's work above 1
-    marketRows: [
-      [90, 8, 2], [82, 12, 5, 1], [74, 15, 7, 3, 1], [66, 17, 9, 5, 2, 1], [58, 19, 11, 6, 4, 1.5, 0.5], [50, 21, 13, 8, 5, 2, 1], [43, 22, 14, 10, 6, 3.5, 1.5],
-    ] as number[][],
+    // D-0770 (the designer: "market rarity increase should follow inn. but since it has a 0 WP, the 0 WP should stay like current"): with a
+    // Trader at work the Market's Unknowns read innRows at the Trader's work as the Inn reads its own (innRowPerOutput); with no Trader
+    // (work 0) the stall keeps its old odds, this row (% for 1 / 1½ / 2★; the first of D-0668's old Market table)
+    marketNoTrader: [90, 8, 2] as number[],
     innRecruits: 1,          // balance.md: 1 recruit Stranger per staffed week
     innRowPerOutput: 1,      // D-0300 (sketch, as P.roster.marketRowPerOutput): the Inn's quality-star row rises one a point of its output above 1
     innSeekRows: 2,          // D-0669, D-0690 (E-0270): while the Inn looks for a skill its star odds read this many points of work lower (never below the first row)

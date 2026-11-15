@@ -581,8 +581,9 @@ export function workDoes(s: GameState, name: string): string[] | null {
     ];
   }
   if (name !== 'Inn' && name !== 'Market') return null;
-  const rows = name === 'Inn' ? P.quest.innRows : P.quest.marketRows; // D-0668: the Market keeps the old table
-  const wp = buildingKey(s, name).wp, top = rows.length, grows = name === 'Inn', steps = Math.max(0, grows ? wp - 1 : Math.min(top - 1, wp - 1));
+  // D-0770: the Market reads the Inn's table at the Trader's work; with no Trader (work 0) its old no-Trader row
+  const wp = buildingKey(s, name).wp, grows = name === 'Inn', idle = !grows && wp <= 0;
+  const rows = idle ? [P.quest.marketNoTrader] : P.quest.innRows, steps = Math.max(0, wp - 1);
   const star = (k: number): string => `${1 + Math.floor(k / 2)}${k % 2 ? '½' : ''}★`;
   const pc = (x: number): string => `${x >= 1 ? Math.round(x * 10) / 10 : Math.round(x * 100) / 100}%`; // a tiny chance keeps two decimals (0.01%), never "0%"
   const odds = (st: number): string => starRow(st, rows).map((x, k) => (x >= 0.005 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ');
@@ -597,7 +598,7 @@ export function workDoes(s: GameState, name: string): string[] | null {
     `This week's work ${figText(wp)}: ${odds(steps)}.`,
     // D-0712: and the named skill comes at its lowest star
     ...(seek === undefined ? [] : seek ? [`Looking for ${seek}: every recruit comes with it at its lowest star (${starNum(minStar(seek))}), and ${lower}.`] : [`Looking for a skill (the Wanted notice): the named skill comes at its lowest star, and ${lower}.`]),
-    ...(next <= top - 1 || grows ? [`At work ${next + 1}: ${odds(next)}. In between, the odds move smoothly.`] : ['This is the best it gets.']),
+    ...(idle ? [`With a Trader at work the odds read the Inn's table: at work 1: ${starRow(0).map((x, k) => (x >= 0.005 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ')}.`] : [`At work ${next + 1}: ${odds(next)}. In between, the odds move smoothly.`]),
   ];
 }
 
