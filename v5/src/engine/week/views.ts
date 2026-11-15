@@ -7,7 +7,7 @@
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, TileRow, WpPart } from '../types';
 import { P } from '../params';
 import { NEED_OF, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
-import { jobsOf, materialWp } from '../base/rules';
+import { jobsOf, materialWp, placeTier } from '../base/rules';
 import { goodValue, isPrestigeBuilding } from '../base/tree';
 import { applyRosterCommand, canLevelUp, innSeek, innSeekOpen, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
@@ -610,6 +610,8 @@ export function workDoes(s: GameState, name: string): string[] | null {
     `This week's work ${figText(wp)}: ${odds(steps)}.`,
     // D-0712: and the named skill comes at its lowest star
     ...(seek === undefined ? [] : seek ? [`Looking for ${seek}: every recruit comes with it at its lowest star (${starNum(minStar(seek))}), and ${lower}.`] : [`Looking for a skill (the Wanted notice): the named skill comes at its lowest star, and ${lower}.`]),
+    // D-0780: while the Trader place is closed, when it opens
+    ...(!grows && (s.base.buildings.Market?.tier ?? 1) < placeTier('Market') ? [`The Trader place opens at Tier ${placeTier('Market')}; until then the stall sells its small stock without one.`] : []),
     ...(idle ? [`With a Trader at work the odds read the Inn's table: at work 1: ${starRow(0).map((x, k) => (x >= 0.005 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ')}.`] : [`At work ${next + 1}: ${odds(next)}. In between, the odds move smoothly.`]),
   ];
 }

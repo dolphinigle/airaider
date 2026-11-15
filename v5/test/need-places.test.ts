@@ -1,12 +1,12 @@
-// D-0760, D-0771: a Morale building's worker place opens at its tier (P.base.needPlaceTier); below it the building serves with
+// D-0760, D-0771: a Morale building's worker place opens at its tier (P.base.placeTier); below it the building serves with
 // nobody in it at P.base.needStanding work and shows no place; at the tier the place opens and a worker adds work on top.
 import { describe, expect, it } from 'vitest';
-import { P, activeNodes, activeSlots, choices, newGame } from '../src/engine';
+import { P, activeNodes, activeSlots, choices, newGame, workDoes } from '../src/engine';
 import type { GameEvent, GameState } from '../src/engine/types';
 import { JOBS, type SkillName } from '../src/engine/data';
 import { applyBaseCommand, makeBuilding, needServing } from '../src/engine/base';
 import { buildingWp } from '../src/engine/base/wp';
-import { innSteps, marketTable, starRow } from '../src/engine/roster';
+import { innSteps, marketTable, starRow, traderAtWork } from '../src/engine/roster';
 
 const NEEDS = ['Mess Hall', 'Tavern', 'Bathhouse', 'Laundry', 'Infirmary', 'Common Room'];
 /** a game with `name` standing at `tier` (its tier steps bought, the worker place as the engine stores it), its screen open */
@@ -15,7 +15,7 @@ function withBuilding(name: string, tier: number): GameState {
   const b = makeBuilding(name, 20);
   for (let t = 2; t <= tier; t++) b.nodes[`t${t}`] = 1;
   b.tier = tier as typeof b.tier;
-  if (tier >= (P.base.needPlaceTier[name] ?? 1)) b.jobs.forEach((j, k) => { if (j.slots === 0 && k === 0) j.slots = 1; });
+  if (tier >= (P.base.placeTier[name] ?? 1)) b.jobs.forEach((j, k) => { if (j.slots === 0 && k === 0) j.slots = 1; });
   s.base.buildings[name] = b;
   const skill = JOBS[name]![0]!.skill as SkillName; // somebody can take the Job
   for (const m of s.roster.mercs) m.skills[skill] ??= { star: 1.5, level: 1, xp: 0 };
@@ -27,7 +27,7 @@ const assigns = (s: GameState, name: string, job = 0) => choices(s).filter(c => 
 describe('D-0760: a Morale building\'s worker place opens at its tier', () => {
   it('below the tier: no place, nothing to assign, and it serves its need at the standing work with nobody in it', () => {
     for (const name of NEEDS) {
-      const tier = P.base.needPlaceTier[name]!;
+      const tier = P.base.placeTier[name]!;
       expect(tier).toBeGreaterThan(1);
       const s = withBuilding(name, tier - 1), b = s.base.buildings[name]!;
       if (tier - 1 === 1) expect(makeBuilding(name, 1).jobs[0]!.slots).toBe(0);
@@ -40,7 +40,7 @@ describe('D-0760: a Morale building\'s worker place opens at its tier', () => {
 
   it('at the tier: the place opens, a worker can be assigned, and adds work on top of the standing work', () => {
     for (const name of NEEDS) {
-      const s = withBuilding(name, P.base.needPlaceTier[name]!), b = s.base.buildings[name]!;
+      const s = withBuilding(name, P.base.placeTier[name]!), b = s.base.buildings[name]!;
       expect(activeSlots(activeNodes(s, b), 0, name)).toBe(1);
       const a = assigns(s, name);
       expect(a.length).toBeGreaterThan(0);
@@ -52,7 +52,7 @@ describe('D-0760: a Morale building\'s worker place opens at its tier', () => {
   it('the Infirmary\'s Patient beds are not worker places: open from tier 1; the Torture Chamber keeps its tier-1 place', () => {
     const s = withBuilding('Infirmary', 1), b = s.base.buildings.Infirmary!;
     expect(activeSlots(activeNodes(s, b), 1, 'Infirmary')).toBeGreaterThan(0);
-    expect(P.base.needPlaceTier['Torture Chamber']).toBeUndefined();
+    expect(P.base.placeTier['Torture Chamber']).toBeUndefined();
     const t = withBuilding('Torture Chamber', 1);
     expect(activeSlots(activeNodes(t, t.base.buildings['Torture Chamber']!), 0, 'Torture Chamber')).toBe(1);
   });
@@ -83,5 +83,24 @@ describe('D-0770: the Market\'s rarity follows the Inn\'s table', () => {
       const t = marketTable(s);
       expect(starRow(t.steps, t.rows)).toEqual(starRow(innSteps(s)));
     }
+  });
+});
+
+describe('D-0780: the Market\'s Trader place opens at its tier', () => {
+  it('below the tier: no Trader place, a Trader left there (an old save) is no Trader, the no-Trader stall; at the tier the place opens', () => {
+    const s = newGame({ seed: 12 });
+    s.base.buildings.Market = makeBuilding('Market', 22);
+    const b = s.base.buildings.Market;
+    expect(P.base.placeTier.Market).toBe(2);
+    expect(b.jobs[0]!.slots).toBe(0);
+    expect(activeSlots(activeNodes(s, b), 0, 'Market')).toBe(0);
+    b.jobs[0]!.workers = [s.roster.mercs[0]!.id]; // as an old save left it
+    expect(traderAtWork(s)).toBe(false);
+    s.base.output.Market = 0;
+    expect(marketTable(s).rows).toEqual([P.quest.marketNoTrader]);
+    expect(workDoes(s, 'Market')!.join('\n')).toContain('The Trader place opens at Tier 2');
+    b.nodes.t2 = 1; b.tier = 2; b.jobs[0]!.slots = 1;
+    expect(activeSlots(activeNodes(s, b), 0, 'Market')).toBe(1);
+    expect(traderAtWork(s)).toBe(true);
   });
 });
