@@ -601,7 +601,7 @@ export function workDoes(s: GameState, name: string): string[] | null {
   const odds = (st: number): string => starRow(st, rows).map((x, k) => (x >= 0.005 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ');
   const what = name === 'Inn'
     ? 'One recruit comes each week the Inn is staffed. More work brings better recruits, never more of them.'
-    : "The Trader's work raises the quality of the Unknowns on the stall, never their price or their number.";
+    : `The Trader's work raises the quality of the Unknowns on the stall, never their price or their number.${idle ? ' No Trader at work: goods only (D-0788: recruits and other Unknowns need a Trader).' : ''}`;
   const next = Math.floor(steps) + 1; // the next whole row; between two rows the odds blend, so every bit of work counts (D-0667)
   // D-0669, D-0690: the Wanted notice's price in the open, beside the odds without it, before it is switched on and while it is
   const seek = grows && innSeekOpen(s) ? innSeek(s) : undefined, lower = `the star odds read ${P.quest.innSeekRows} work lower: ${odds(Math.max(0, steps - P.quest.innSeekRows))}`;
@@ -611,7 +611,7 @@ export function workDoes(s: GameState, name: string): string[] | null {
     // D-0712: and the named skill comes at its lowest star
     ...(seek === undefined ? [] : seek ? [`Looking for ${seek}: every recruit comes with it at its lowest star (${starNum(minStar(seek))}), and ${lower}.`] : [`Looking for a skill (the Wanted notice): the named skill comes at its lowest star, and ${lower}.`]),
     // D-0780: while the Trader place is closed, when it opens
-    ...(!grows && (s.base.buildings.Market?.tier ?? 1) < placeTier('Market') ? [`The Trader place opens at Tier ${placeTier('Market')}; until then the stall sells its small stock without one.`] : []),
+    ...(!grows && (s.base.buildings.Market?.tier ?? 1) < placeTier('Market') ? [`The Trader place opens at Tier ${placeTier('Market')}; until then the stall sells goods only (recruits and other Unknowns need a Trader).`] : []),
     ...(idle ? [`With a Trader at work the odds read the Inn's table: at work 1: ${starRow(0).map((x, k) => (x >= 0.005 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ')}.`] : [`At work ${next + 1}: ${odds(next)}. In between, the odds move smoothly.`]),
   ];
 }

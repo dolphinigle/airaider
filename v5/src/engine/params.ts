@@ -25,7 +25,7 @@ export const P = {
     founderClasses: ['Melee', 'Ranged', 'Magic'] as readonly string[],
     starterSkills: ['Lore', 'Cooking', 'Leadership'], // loop.md Open details (Claude, D-0309): the starters cover the opening Jobs (Mess Hall Server, Inn Recruiter); D-0363/BT-001: Lore too, the Library's Scribe is the opening's one Prestige source once no building gives it for standing (a roster with no Scribe could earn none)
     buildings: ['Dormitory', 'Work Yard', 'War Room'], // D-0349: built at tier 1
-    marketWares: 7,          // D-0320 / balance.md: about seven wares, plus one plain 1★ recruit Stranger
+    marketWares: 7,          // D-0320 / balance.md: about seven wares (D-0788: no always-stocked plain recruit)
   },
 
   // ------------------------------------------------------------ the Training Ground: trainer slots and student places (D-0405, D-0385, D-0386; design/training.md)
@@ -366,8 +366,8 @@ export const P = {
                              // r5: from Market T2 also the need items' goods up to its tier (gold buys Morale without a production chain)
     marketNeedFrom: 2,       // E-0039 r5: the Market tier from which it stocks the built need buildings' item goods (up to its tier)
     marketGoodsShare: 0.3,   // E-0039 r2 sketch: share of the stall's wares that are goods (was the quest drops' 0.25)
-    marketSmallWares: 2,     // D-0329 (sketch): of the week's wares, this many sell without a Trader (with the plain 1★ recruit and the
-                             //   standing goods at the smallest bundle, P.roster.marketStandingQty[0]); the rest need one
+    marketSmallWares: 2,     // D-0329 (sketch): of the week's wares, the goods among this many first sell without a Trader (with the
+                             //   standing goods at the smallest bundle, P.roster.marketStandingQty[0]); the rest, and every Unknown (D-0788), need one
     marketSmallGoodTier: 1,  // D-0329 ("SMALL amount of items"): standing goods up to this tier sell without a Trader (tier 1: wood,
                              //   water, vegetables, flax, herbs, linen); exit check: all standing goods made 26 of 34 wares buyable without one
     premiumPerTier: 1,       // D-0329 (sketch): premium tickets on the stall per Market tier (a Trader at work to buy)

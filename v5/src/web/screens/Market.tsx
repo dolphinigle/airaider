@@ -48,12 +48,12 @@ function TraderSlot({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send })
   const closed = !!b && b.tier < placeTier('Market'); // D-0780: no Trader place below its tier
   if (closed) return (
     <span className="mk-trader" data-testid="market-trader">
-      <Slot state="locked" size="sm" icon="🤝" label={`Trader at Tier ${placeTier('Market')}`} tip={['Trader', `The Trader place opens at Tier ${placeTier('Market')}`, 'until then the stall sells its small stock without one']} />
+      <Slot state="locked" size="sm" icon="🤝" label={`Trader at Tier ${placeTier('Market')}`} tip={['Trader', `The Trader place opens at Tier ${placeTier('Market')}`, 'until then the stall sells goods only', 'recruits and other Unknowns need a Trader']} />
     </span>
   );
   const lines: TipLines = [
     job?.name ?? 'Trader', m ? `${m.name}${away ? ', away on the quest' : ''}` : 'empty', `🤝 ${job?.skill ?? 'Negotiation'}`,
-    'A Trader at work opens the full stall; their work raises its quality, never its price.', open ? 'Tap to open the Market' : null,
+    'A Trader at work opens the full stall: recruits and other Unknowns need one (D-0788); their work raises its quality, never its price.', open ? 'Tap to open the Market' : null,
   ];
   return (
     <span className="mk-trader" data-testid="market-trader">
@@ -110,7 +110,7 @@ function Stall({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
       {ws.length ? <>
         {open.length > 0 && <div className="mk-shelf">{open.map(card)}</div>}
         {locked.length > 0 && <>
-          <div className="mk-lock" data-testid="market-lock" {...tip(['Needs the Trader', closed ? `the Trader place opens at Tier ${placeTier('Market')}` : traders ? 'the Trader is away on the quest this week' : 'put a worker on the Market\'s Job'])}>
+          <div className="mk-lock" data-testid="market-lock" {...tip(['Needs the Trader', 'recruits and other Unknowns need a Trader at work', closed ? `the Trader place opens at Tier ${placeTier('Market')}` : traders ? 'the Trader is away on the quest this week' : 'put a worker on the Market\'s Job'])}>
             🔒 {locked.length} more: {closed ? `the Trader place opens at Tier ${placeTier('Market')}` : traders ? 'the Trader is away' : 'put a Trader to work'}
           </div>
           <div className="mk-shelf dim">{locked.map(card)}</div>
