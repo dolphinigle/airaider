@@ -2,11 +2,11 @@
 id: E-0350
 title: Overnight balance pass: goods budgets by making cost, reachability, the waiting list
 date: 2026-11-15
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Which need, dread and toggle draws break the designer's budgeting principle (what an item draws follows how hard its good is to make), what one rule fixes the class, which steps ask goods the base cannot reach by then, and what one bench pass at the end must read and tune?
-verdict:                  # one line, filled in when done: the answer
-decisions: [D-0789, D-0790, D-0791]             # decisions it led to or proposed, e.g. [D-0005]
+verdict: An item now draws its tier's WP budget of its good (D-0791); with decay retuned to 0.75% gold / 0.25% goods / 1% perishable, hard's budget 2.75 and two auto-player habits (a luxury item gives way to the basic needs' share of its good; a thirsting base staffs its water first), every 6 x 120 line holds but won easy 96% and one Prestige-trap seed; no merc leaves
+decisions: [D-0789, D-0790, D-0791, D-0792]             # decisions it led to or proposed, e.g. [D-0005]
 commit: code/balance-2026-11-16 (from main c828e8cea)
 ---
 
@@ -129,6 +129,86 @@ Order (each fix only after the line before it holds, so one change does not hide
 
 Rounds expected: R0, then 3 to 5 fix rounds (most a part round, 5-10 min; two full), then R-final: 5 to 7 rounds, 3 to 4 hours of machine time, inside the night.
 
+## Phase 2: the bench
+
+Tree: branch `code/balance-2026-11-16` after `git merge main` (cf7aa570f, D-0790's decay: gold 1%, goods 1%, perishable 3% a week; the Guild Vaults node), with D-0791 and the Work Yard swap. Scripts copied from E-0290 (`round.sh` now also `b60`: bench 12 x 60), `games.ts`'s pace row now also carries the week's decay (gold, goods in WP), the goods made in WP, the gold in at the resolution, a Trader at work, the Guild Vaults levels, the stock in WP and the stocks at weeks 60 / 120; `decay.mjs` reads them. Main's code for comparison was run from a `git archive` snapshot in the scratchpad (not `--baseline`, which writes a cache into the main checkout).
+
+### R0: the merged tree as it landed
+
+| line | window | R0 | decay off (control, same tree) | E-0290 merged |
+|---|---|---|---|---|
+| won e / m / h (bench 6 x 120) | 97-100 / 90-96 / 85-93 | 98 / 94 / 90 | (games) 96 / 93 / 92 | 99 / 92 / 89 |
+| hard's shown odds, bench wk 41-80 | 50-62% | **34.5%** (wk 81+ 45.6) | games wk 41-60 / 61+: 51 / 57% (R0 games 40 / 40%) | 49.5% |
+| fight s normal / boss | 10-18 / 16-26 | 13.6 / 17.7 | 13.6 / 18.4 | 13.7 / 18.0 |
+| rungs 60 / 120 (6 x 120) | 25-30 / 37-40 | **23.0 / 34.8** (seeds 1, 6 at 14, 16 by 60) | | 28.3 / 39.2 |
+| rungs 60, 12 x 60 | no seed under 20 | **14, 28, 25, 28, 27, 16, 16, 31, 25, 26, 28, 29** | | |
+| gold at 120 | 1,500-2,000 | **1,136** | games 4,163 held wk 91-120 (seed 6 19,512) | 1,458 |
+| mercs who left | none | 0 (6 x 120); **7 on 12 x 60** (seed 7, Drink, wk 33-57: water out 18 wk, the Market unbuilt 31 wk for its wood with 15,843 gold) | | 0 |
+| deaths per 100 wk | 0.8-2.5 (open) | 0.3 | 0.4 | 1.4 |
+| herbs out, seed-weeks (water / wood / linen / herbs) | not worse than 7 / 15 / 123 / 38 | 5 / 16 / 132 / **237**; no medicine 66 | | |
+| decay wk 1-30 | under 2% | gold 2.1% of gold in; **goods 30% of goods made (WP)** | 0 | |
+| decay wk 91-120 | hoards level off | gold 1.7% of gold in, goods 15%; gold slope wk 100-120 -174 to +43 a wk | gold slope up to +233 a wk | |
+| mercs wk 10 / 20 / 40 (games) | not under 8 / 10 / 15 | 7-9 / 8-13 / 8-16 (seed 6 8 / 8 / 8) | 8 / 8-12 / 8-19 | |
+| first Trader at work (games) | reported | wk 27, 34, 101, 103, 105, never | 36, 43, 44, 45, never, never | |
+| Guild Vaults bought | a hoarder buys it | never | | |
+| XP a level every N wk (games) | | 3.0 / 5.7 / 10.2 / 11.6 (fighters) | | 2.9 / 5.0 / 8.2 / 12.6 |
+
+Attribution on seeds 1-7 x 60 (rungs at 60 by seed; left): R0 14, 28, 25, 28, 27, 16, 16 (7 left); the same tree with decay off 29, 21, 25, 29, 32, 13, 30 (1); main's code (decay, no D-0791) 20, 34, 28, 27, 30, 26, 28 (0). The Prestige opening trap shows on 2-3 seeds in 7 with D-0791 (with or without decay) and at most one on main's: the shift of early demand onto water and wood moves the auto-player's path into it (as hard's budget did in E-0290). Decay is the bigger driver of hard's odds (11-17 points, the control) and of gold.
+
+The trap traced (`early.ts` seed 6, both trees): both sit at 8 mercs (the Dormitory's tier-1 rooms) to week 30; on R0 in week 32 the squad takes the Prestige buildings' workers (D-0666: an unstaffed one holds 0), held falls 252 -> 172 against 248 in use, the need items dim, Morale falls to -0.3 with every merc unmet, and the auto-player switches rooms and research off to free Prestige: a spiral to week 54. Tried on 12 x 60, not kept: `HABITS.ladderPushRungs` 3 -> 5 and 3 -> 8 (no change on the trap seeds: the push is not the lever); `HABITS.dimLine` 0.5 -> 0.25 (the squad's absence counted when it dims a quarter of what is in use: seed 1 14 -> 24 rungs, seeds 6 and 7 unchanged, seed 10 26 -> 21).
+
+### The rounds (bench 6 x 120 unless said; 12 x 60 for the opening and leaves)
+
+| round | change | won e / m / h | hard odds wk 41-80 | rungs 60 / 120 | gold 120 | left (6 x 120; 12 x 60) | rungs 60 under 20 (12 x 60) | herbs out (median a seed) |
+|---|---|---|---|---|---|---|---|---|
+| R0 | merged tree (decay 1 / 1 / 3%, hard 2.8) | 98 / 94 / 90 | **34.5** | **23.0 / 34.8** | **1,136** | 0; **7** | 14, 16, 16 | 37 |
+| dA | decay 1 / 0.5 / 1.5% | 99 / 91 / 88 | 37.8 | 27.2 / 37.0 | 1,234 | 1 | | 19 |
+| dB | decay 0.75 / 0.25 / 1% | 97 / 94 / 91 | 43.2 | 27.0 / 36.5 | 1,397 | 0 | | 32 |
+| off | decay 0 | 96 / 93 / 92 | 53.7 | 24.8 / 36.0 | 4,917 (one 19,512) | 6 | | 12 |
+| R1 | dB + hard 2.7 | 100 / 95 / 93 | **67.3** | 28.2 / 39.7 | 2,643 | 0; 0 | none | 23 |
+| R2 | dB + hard 2.75 | 97 / 94 / 94 | 57.2 | 26.3 / 38.8 | 1,412 | 1; **5** (Drink, wk 25) | 18 | 30 |
+| R3 | R2 + the luxury-item habit | 98 / 91 / 91 | 55.2 | 25.8 / 38.5 | 1,849 | 8 (seed 2, Drink); 8 | 20, 20 | **4** |
+| **R4 (final)** | R3 + Food / Drink makers above the Prestige hold | 96 / 94 / 93 | **50.9** (81+: 57.8) | **26.5 / 37.3** | **1,933** | **0; 0** | 19 | 5 |
+
+Probes not kept (12 x 60): `ladderPushRungs` 5 and 8 (no change on the trap seeds), `dimLine` 0.25 (seed 1 fixed, seed 10 worse).
+
+### Final (R4) against the windows
+
+| line | window | final | E-0290 merged | holds? |
+|---|---|---|---|---|
+| won easy / medium / hard | 97-100 / 90-96 / 85-93 | 96 / 94 / 93 (2nd half 100 / 95 / 93) | 99 / 92 / 89 | easy a point under |
+| hard's shown odds, bench wk 41-80 | 50-62% | 50.9% (wk 81+ 57.8%; games 53 / 55%) | 49.5% | yes (near the floor) |
+| fight s normal / boss | 10-18 / 16-26 | 14.1 / 18.5 | 13.7 / 18.0 | yes |
+| first rung; rungs 60 / 120 | wk 2-3; 25-30 / 37-40 | wk 2-3; 26.5 / 37.3 | 28.3 / 39.2 | yes |
+| rungs 60 on 12 x 60 | no seed under 20 | 30, 27, 28, 30, 25, **19**, 31, 33, 27, 22, 28, 31 (first rung wk 2-4) | | one seed |
+| gold at 120; longest pile | 1,500-2,000; 10 wk or less | 1,933; 8 wk | 1,458; 8 | yes |
+| goal short of gold over 60% of wk 13-120 | every seed | fails seeds 2, 4, 6 (58, 52, 3%) | fails 2 | no (as every bench; goods-walled) |
+| Morale-walled; held by Morale wk 1-20 / 21-40 / 41-80 / 81-120 | 10-40%; 10-15% | 8-12%; 2 / 13 / 11 / 12% | 7-18%; 11 / 11 / 12 / 14% | yes |
+| mercs who left | none | 0 (6 x 120), 0 (12 x 60) | 0 | yes |
+| deaths per 100 wk | 0.8-2.5 (open) | 1.4 | 1.4 | yes |
+| goods out, seed-weeks (water / wood / linen / herbs); no medicine | not worse than 7 / 15 / 123 / 38; 30 | 8 / 26 / 120 / 86; 32 (seed 6: 8 / 24 / 52 / 48; 19) | | no on seed 6 |
+| decay, wk 1-30 | under 2% | gold 1.6% of gold in; goods 0.39 WP a week (9.5% of the goods the base makes, most early goods come from quests) | | gold yes; goods by the base's own making no |
+| decay, late | hoards level off | gold held 3,154 wk 91-120, slope -40 to +55 a wk by seed; stock 565 WP, slopes -11 to +15 | | yes |
+| decay-off control (R0 tree) | | gold held 4,163 late (one seed 19,512), top stocks 30-70 units | | |
+| mercs wk 10 / 20 / 40 (games) | not under E-0290's 8 / 10 / 15 | 8-9 / 8-15 / 10-16 (seed 6: 8 / 10 / 10) | | about the same |
+| first Trader at work (games) | reported | wk 19, 27, 38, 70, 106, 107 | | |
+| XP a level every N wk (fighters / home) | E-0290 3 / 5 / 8 / 12.5 | 2.8 / 6.1 / 8.6 / 13.1; home 3.9 / 6.6 / 8.5 / 13.0 (D-0711's slower XP) | | |
+| Morale: the supported level rises one every N wk | | 2.6 / flat / 16.5 / 16.4 | 2.5 / 48 / 22 / 21 | |
+| Prestige rungs a week | | 0.62 / 0.49 / 0.20 / 0.18 | 0.46 / 0.58 / 0.29 / 0.17 | |
+| injured share; in bed | | 21-27%; 2-5% | 23-28%; 3-5% | |
+| Guild Vaults bought | a hoarder | never (its first level returns about 3 gold a week at 3,000 gold) | | price kept |
+| peak skill star at hire | | 2.8★ | 2.7★ | |
+
+Other checks: the Contracts Broker left unstaffed to week 24 on seeds 1 and 4 with decay (the decay builder's note) is the same seed churn its test has recorded since D-0431 (two or three seeds flip with every rng change), not an early squeeze. Herbs on seed 2: the Hunter's Lodge (the herb maker) is built in week 23 after eight Prestige buildings and its one worker is often taken; the luxury-item habit stops the Herbal bath taking the Medicine's herbs.
+
 ## Verdict
 
-(phase 1 done: the rule and the swaps are proposals awaiting the coordinator's ruling; the bench has not run)
+**D-0791's rule holds the economy** (an item draws its tier's WP budget of its good; total demand within 4%), but it moved early demand onto water and wood, and two auto-player habits it exposed were fixed in the policy: a Morale item gives way to Food, Drink and Medicine's share of its good, and Food and Drink makers rank above holding Prestige while their ration runs low. **D-0790's decay at its first values was too strong early** (goods decay 30% of the goods made in weeks 1-30, hard's shown odds 34.5% against 53.7% without it); at 0.75% gold / 0.25% goods / 1% perishable it takes 1.6% of the early gold and still levels the late hoards. Hard's enemy budget 2.75 puts hard's odds at 50.9% (2.7 overshot to 67%). Final: every 6 x 120 line holds but won easy (96%, the second half 100%); no merc leaves on 18 seeds; one seed in each set falls into the Prestige opening trap (19 rungs by week 60) with its goods running out.
+
+## Next
+
+1. **The Prestige opening trap** (one seed in six to twelve, every round): a roster held at 8-10 by the Dormitory's rooms while the squad takes the Prestige workers (D-0666), held falls under in use, the need items dim; neither the ladder push nor `dimLine` fixed it. Next lever: the auto-player keeps a Prestige building's only worker home when its absence drops held under in use (a habit), or the Dormitory's tier-1 rooms 8 -> 10 (a number).
+2. **Hard's shown odds near the floor** (50.9%): `enemyBudget.hard` 2.75 -> 2.73 if play reads it hard.
+3. **Herbs and wood** on the trap seed; the Hunter's Lodge built late behind Prestige buildings (a habit: the herb maker before the fifth Prestige building).
+4. **Beds idle** while a fifth to a quarter of the roster carries an injury (deaths 1.4, inside the window): the auto-player beds only fighters and two-injury mercs.
+5. Decay's early goods share against the base's own making (9.5%) cannot fall much further without losing the late cap: a flat rate on the stock bites in proportion to the stock, and the early stock is mostly quest goods. If the designer wants it unfelt early, the shape (an allowance below which nothing decays) is a rule for them.

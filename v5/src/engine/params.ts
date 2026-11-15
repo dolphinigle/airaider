@@ -139,7 +139,7 @@ export const P = {
     // D-0790 (the designer: "add song of syx style of resource "decay", including gold (inflation decay), with perishable decaying more ...
     // it should be very small so its not noticable early game but becomes more noticable at end game"): a week's share of the stock lost
     // (perishable: GoodDef.perishable, the food and drink) and of the gold held (rounded down; a debt does not decay). First values, the balancer's
-    decay: { gold: 0.01, goods: 0.01, perishable: 0.03 },
+    decay: { gold: 0.0075, goods: 0.0025, perishable: 0.01 }, // E-0350 (D-0792): 1% / 1% / 3% -> 0.75% / 0.25% / 1%: at the first values goods decay took 30% of the goods made in wk 1-30 and hard's shown odds fell 34.5% against 53.7% with no decay (the Morale goods it ate)
     // D-0790 ("a repeatble -10% decay up to max 80% or something (but its endgame!!!!)"): one repeatable node at the Market's tier 4, each
     // level slows all decay by `perLevel` (rates × (1 − perLevel × levels)); level k (from 0) costs the tier-4 other node's goods and gold ×
     // growth^k and its Prestige + k
@@ -542,7 +542,7 @@ export const P = {
     // share, so easy's two fights at 2.7 were each half again an old easy fight (shown odds 94 -> 85%, won 91-93%) and hard's three
     // at 2.4 each two thirds of an old one (shown odds 52 -> 77%, hard 80% of the takes, gold 1,501 -> 4,457 at week 120); medium's
     // shown odds sat at 77% (82-84% before) with won on the 90% floor. At 1.9 / 2.3 / 2.8: won 97-100 / 92-94 / 89%, hard odds 53-54%
-    enemyBudget: { easy: 1.9, medium: 2.3, hard: 2.8 } as Record<string, number>,
+    enemyBudget: { easy: 1.9, medium: 2.3, hard: 2.75 } as Record<string, number>, // E-0350 (D-0792): hard 2.8 -> 2.75 (after the decay retune: 2.8 read 43% in bench wk 41-80, 2.7 read 67%)
     bossShare: 1.2,          // D-0604: the boss fight's share of the budget against a normal fight's 1 (was P.fight.bossFightHp 1.4, HP only, the coordinator's ruling on E-0207 for a longer boss fight)
     // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
     // would send): squad 1 read easy 96 / medium 91 / hard 88%, squad 2 96 / 75 / 65, squad 3 88 / 59 / 54 (the founder alone out-fights the table)

@@ -668,4 +668,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0789](D-0789-the-overnight-balance-pass-goods-budgets-by-how-hard-a-good-is-to-make-the-work-yard-s-boots.md) | "The overnight balance pass: consumption budgeted by how hard a good is to make; the Work Yard's boots become Rope" | accepted | designer | 2026-11-16 |
 | [D-0790](D-0790-song-of-syx-style-decay-goods-and-gold-lose-a-small-share-of-their-stock-each-week.md) | "Song of Syx style decay: goods and gold lose a small share of their stock each week" | accepted | designer | 2026-11-16 |
 | [D-0791](D-0791-an-item-draws-its-tier-s-wp-budget-of-its-good-the-gear-belts-and-preserving-swaps.md) | "An item draws its tier's WP budget of its good; Gear Belts draws leather, Preserving soap; parchment and fruit gates 6 -> 4" | accepted | claude | 2026-11-16 |
+| [D-0792](D-0792-overnight-balance-numbers-decay-0-75-0-25-1-hard-budget-2-75-two-auto-player-habits.md) | "The overnight balance pass's numbers: decay 0.75% gold / 0.25% goods / 1% perishable, hard's enemy budget 2.75, and two auto-player habits" | accepted | claude | 2026-11-16 |
 <!-- index:end -->

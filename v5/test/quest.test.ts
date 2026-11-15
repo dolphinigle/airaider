@@ -122,11 +122,11 @@ describe('the quest card (quests.md "The quest card")', () => {
       expect(fs.reduce((a, n) => a + fightShare(q, n.kind === 'fight' && n.boss), 0)).toBeCloseTo(P.quest.enemyBudget[q.difficulty]!, 9);
       expect(fightShare(q, true)).toBeCloseTo(P.quest.bossShare * fightShare(q, false), 9);
     }
-    expect(fightShare(hard, false)).toBeGreaterThan(fightShare(easy, false));
+    expect(fightShare(hard, false)).toBeGreaterThan(0.95 * fightShare(easy, false)); // D-0792 (E-0350): hard 2.75 over three fights: a normal fight takes about an easy one's share (0.86), at a card two levels higher
     const same = { ...hard, level: easy.level, size: easy.size, star: easy.star, mods: [], foeMult: 1, foeExtra: 0 }; // the same plain fight on each
     const at = (q: Quest) => q.nodes.findIndex(n => n.kind === 'fight' && !n.boss);
     const hp = (q: Quest) => makeFoes(q, at(q)).reduce((a, f) => a + f.hp, 0); // a normal fight's foe HP (its total, whatever the foe count)
-    expect(hp(same)).toBeGreaterThan(hp({ ...easy, mods: [], foeMult: 1, foeExtra: 0 }));
+    expect(hp(same)).toBeGreaterThan(0.95 * hp({ ...easy, mods: [], foeMult: 1, foeExtra: 0 })); // D-0792: at the same level a hard normal fight is about an easy one (1% under at 2.75)
   });
 
   it('battle mods set the foe count (Swarm 5, Single target 1, else 2–4)', () => {
