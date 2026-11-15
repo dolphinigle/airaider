@@ -19,6 +19,7 @@ In v5 a quest is generated first and the AI fills it afterwards, so the player c
 - "not when the player lcicks rolls"
 - "this rule of "preloading" should be recorded for when we later decide to make the real, non prototype version. i think v5 will be the last prototype"
 - "us hould implement the preload thing in v5."
+- "but when we do the real thing we should redo the design from scratch is what i meant, so its fundamentally there isnteda of "patched on""
 
 ## Decision
 
@@ -30,7 +31,7 @@ In v5 a quest is generated first and the AI fills it afterwards, so the player c
 
 **It is built in v5 now** (the designer's fifth line), not left for the real version. How v5 builds this (what can be prepared at End week, what the AI may still decide, the order of the dice) is Claude's, recorded separately once the current code has been read.
 
-**The designer also said v5 will probably be the last prototype;** the next version is meant to be the real game, and this rule goes with it.
+**The designer also said v5 will probably be the last prototype.** For the real game the design is redone from scratch with this rule as a foundation: the week's order, the dice and the AI calls are laid out around preparing ahead from the first day, not patched on afterwards. In v5 it is fitted onto the prototype as it stands; that is accepted for a prototype and is not the model for the real one.
 
 ## Consequences
 
