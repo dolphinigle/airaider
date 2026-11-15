@@ -4,7 +4,7 @@
 // them for every tile stays cheap. previewWeek itself is untouched: the auto-player and the bench keep calling it as before.
 // D-0492 (docs/design/wp-model.md): when the work-point refactor lands, only buildingKey changes.
 
-import type { BuildingState, GameEvent, GameState, Merc, TileRow, WpPart } from '../types';
+import type { BuildingState, FlowLine, GameEvent, GameState, Merc, TileRow, WpPart } from '../types';
 import { P } from '../params';
 import { NEED_OF, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp } from '../base/rules';
@@ -19,7 +19,7 @@ import { boostMods, lastGood, recipesAt, tileGate, tilePrice, tileYield } from '
 import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, traitGlyph, type SkillName } from '../data';
 import { allUnits, clone, moraleArrowText, round1 } from '../util';
 import { figText } from '../base/wp';
-import { projectHome, unmetByNeed, type HomeProjection } from './index';
+import { previewWeek, projectHome, stockView, unmetByNeed, type HomeProjection, type WeekPreview } from './index';
 
 const EPS = 1e-9;
 const n1 = (x: number): string => String(round1(x) || 0); // one decimal at most, never "-0" (ui-language.md section 4)
@@ -601,3 +601,48 @@ export function workDoes(s: GameState, name: string): string[] | null {
   ];
 }
 
+
+// ------------------------------------------------------------ the goods breakdown (D-0740)
+
+export interface GoodsCard {
+  good: string; glyph: string; stock: number; after: number; net: number;
+  made: FlowLine[]; used: FlowLine[]; short: FlowLine[]; // largest first; `short`: what went without for want of this good
+  weeks: number | null; low: boolean; netText: string;   // "= +0.8 a week", "= −1.6 a week: lasts 2 weeks", "= −3 a week: runs out this week"
+}
+export interface GoodsBreakdown { running: GoodsCard[]; moving: GoodsCard[]; idle: GoodsCard[] }
+/** A flow figure with its sign ("+2.4", "−1.6"); a small one keeps two decimals, never "+0". */
+export const flowFig = (x: number): string => `${x < 0 ? '−' : '+'}${Math.abs(x) >= 0.095 ? n1(Math.abs(x)) : Math.abs(x).toFixed(2)}`;
+/**
+ * D-0740 (the designer: "need a screen that explains what goods are consumed each week and by what and by how much"): each good's
+ * week as its lines, from the projection's flowLines (base/week.ts writes one wherever it adds to `flows`, so they sum to stockView's
+ * made and used): who made it, who used it, how much, the net and how long the stock lasts. Groups: `running` (out, low within
+ * P.food.lowWeeks, or short for something this week), soonest first; `moving` (any other flow), stockView's order; `idle` (stock,
+ * nothing made or used). Quest drops, the Market and contracts are not in the week's projection and are not lines.
+ */
+export function goodsBreakdown(s: GameState, expected: WeekPreview = previewWeek(s)): GoodsBreakdown {
+  const ls = projectedState(s).base.flowLines ?? [], { goods } = stockView(s, expected);
+  const by = new Map<string, FlowLine[]>();
+  for (const l of ls) by.set(l.good, [...(by.get(l.good) ?? []), l]);
+  const seen = new Set(goods.map(g => g.good));
+  const rows = [...goods.map(g => ({ good: g.good, stock: g.stock, after: g.after, net: g.net, weeks: g.weeks, low: g.low })),
+    ...[...by.keys()].filter(g => !seen.has(g)).map(g => ({ good: g, stock: s.stock[g] ?? 0, after: s.stock[g] ?? 0, net: 0, weeks: null, low: true }))];
+  const big = (a: FlowLine, b: FlowLine): number => Math.abs(b.amount) - Math.abs(a.amount);
+  const cards = rows.map((g): GoodsCard => {
+    const xs = by.get(g.good) ?? [];
+    const lasts = g.weeks == null ? '' : g.weeks < 1 || g.after < 0.05 ? ': runs out this week' : `: lasts ${g.weeks} week${g.weeks === 1 ? '' : 's'}`;
+    return {
+      ...g, glyph: goodGlyph(g.good),
+      made: xs.filter(l => l.amount > EPS).sort(big), used: xs.filter(l => l.amount < -EPS).sort(big), short: xs.filter(l => l.short),
+      netText: Math.abs(g.net) < 0.005 ? '= no change' : `= ${flowFig(g.net)} a week${lasts}`,
+    };
+  });
+  const flows = (c: GoodsCard): boolean => c.made.length + c.used.length + c.short.length > 0;
+  const running = cards.filter(c => flows(c) && (c.low || c.short.length)).sort((a, b) => (a.weeks ?? 99) - (b.weeks ?? 99) || a.good.localeCompare(b.good));
+  return { running, moving: cards.filter(c => flows(c) && !running.includes(c)), idle: cards.filter(c => !flows(c)) };
+}
+/** D-0740: a good's card as one text block (the text UI): "wheat 14.9: +2.4 Farm (3 Farmers on 4 wheat tiles) −1.2 Mess Hall (Food for 9 mercs) = +1.2 a week". */
+export function goodsCardText(c: GoodsCard): string {
+  const line = (l: FlowLine): string => `${flowFig(l.amount)} ${l.who} (${l.how})`;
+  const parts = [...c.made, ...c.used].map(line);
+  return `${c.good} ${n1(c.stock)}: ${parts.join(' ') || (c.short.length ? 'none to draw' : 'nothing made or used')} ${c.netText}${c.short.length ? ` · SHORT: ${c.short.map(l => `${l.short} (${l.who})`).join('; ')}` : ''}`;
+}

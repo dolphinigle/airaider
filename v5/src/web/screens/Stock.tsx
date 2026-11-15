@@ -1,15 +1,16 @@
-// Stock (D-0308, D-0320; ui-language.md): an icon warehouse in three Tabs. Goods: a tile per good (a big icon, the stock, a ▲/▼
-// arrow, a weeks pip only when low, red under two weeks) grouped under the building that makes it (madeAt: its picture and name
-// once); made, used, after and the buildings that use it (usedAt) in the tip. Relics: inventory cards (the Type, Craftsmanship stars, quality
+// Stock (D-0308, D-0320; ui-language.md): the warehouse in three Tabs. Goods (D-0740, the goods breakdown): a card per good with its
+// icon, name and stock (the key number), every line of its week in the open (green made, red used: who and how, D-0637), what went
+// without for want of it, and the net a week with how long the stock lasts; running out or short first, then the goods moving, then
+// the idle stock folded under one "Nothing made or used". Relics: inventory cards (the Type, Craftsmanship stars, quality
 // icon chips, trait chips with their effect in the tip, a footer of where it sits); a loose relic glows and shows its best fitting
 // slots (slotFits) as thumbnails with fit, gain and the projected Prestige (the choice's preview), each the listed place or swap choice (D-0426 item 5). Materials: the same
 // cards (the level found at in the tip) and ⚒ Forge when that choice is listed. The left bar's Goods rows open it lit on a good
-// (`focusStock`, D-0484). Numbers are the engine's: stockView (usedAt too), previewWeek, slotFits, slotFit, equipText, projectDims.
+// (`focusStock`, D-0484). Numbers are the engine's: goodsBreakdown, previewWeek, slotFits, slotFit, equipText, projectDims.
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Material, Relic, RelicSlotRef } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { TYPE_GLYPH, equipText, previewWeek, projectDims, slotFit, slotFits, slotName, slotWants, stockView, traitText, type GoodLine, type SlotFit } from '../../engine/index';
+import { TYPE_GLYPH, equipText, flowFig, goodsBreakdown, previewWeek, projectDims, slotFit, slotFits, slotName, slotWants, traitText, type GoodsCard, type SlotFit } from '../../engine/index';
 import { buildingImg, cap, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TypeIcon } from '../TypeIcon';
@@ -25,7 +26,7 @@ type Tab = 'Goods' | 'Relics' | 'Materials';
 // ------------------------------------------------------------ Goods
 
 /** A building's small picture at its current step (step 1 while unbuilt); its initial while the file is missing. */
-function BuildingThumb({ s, name, size = 'sm' }: { s: GameState; name: string; size?: 'sm' | 'md' }) {
+function BuildingThumb({ s, name, size = 'sm' }: { s: GameState; name: string; size?: 'xs' | 'sm' | 'md' }) {
   const src = buildingImg(name, s.base.buildings[name]?.tier ?? 1), [bad, setBad] = useState('');
   return (
     <span className={`st-thumb ${size}`} aria-hidden="true">
@@ -34,43 +35,56 @@ function BuildingThumb({ s, name, size = 'sm' }: { s: GameState; name: string; s
   );
 }
 
-function GoodTile({ g, lit }: { g: GoodLine; lit: boolean }) {
-  const weeks = g.weeks ?? 0, red = g.low && weeks < 2;
-  const arrow = g.net > 0.05 ? '▲' : g.net < -0.05 ? '▼' : '';
-  const lines: TipLines = [
-    cap(g.good),
-    `stock ${num(g.stock)}`,
-    (g.made || g.used) ? `made ${num(g.made)} · used ${num(g.used)} · after ${num(g.after)}` : null,
-    g.usedAt ? `used by ${g.usedAt}` : null,
-    g.low ? (g.stock <= 1e-9 ? 'out' : `lasts ${weeks} wk at this week's use`) : null,
-  ];
+/** D-0740: who a flow line names: a building's picture, a ration's bowl. */
+function WhoThumb({ s, who }: { s: GameState; who: string }) {
+  return BUILDINGS[who] ? <BuildingThumb s={s} name={who} size="xs" /> : <span className="st-thumb xs st-thic" aria-hidden="true">🥣</span>;
+}
+
+/** D-0740: a good's week in the open: icon, name, the stock now (the key number), each line made (green) and used (red) with who and
+ *  how, what went without for want of it, and the net a week with how long the stock lasts (red when falling). */
+function GoodCard({ s, c, lit }: { s: GameState; c: GoodsCard; lit: boolean }) {
+  const down = c.net < -0.005;
   return (
-    <div className={`st-good${g.low ? ' low' : ''}${red ? ' red' : ''}${lit ? ' lit' : ''}`} data-testid="stock-good" data-good={g.good} tabIndex={0} {...tip(lines)}>
-      <span className="st-gic" aria-hidden="true"><GoodIcon good={g.good} /></span>
-      <span className="st-gn"><CountUp n={g.stock} float={false} />{arrow && <span className={`st-arr ${arrow === '▲' ? 'up' : 'down'}`} aria-hidden="true">{arrow}</span>}</span>
-      {g.low && <span className="st-wk" aria-hidden="true">{weeks} wk</span>}
-    </div>
+    <article className={`st-fcard${c.low ? ' low' : ''}${lit ? ' lit' : ''}`} data-testid="stock-good" data-good={c.good} tabIndex={0}>
+      <header className="st-fhead">
+        <span className="st-gic" aria-hidden="true"><GoodIcon good={c.good} /></span>
+        <span className="st-fname">{cap(c.good)}</span>
+        <b className="st-fn"><CountUp n={c.stock} float={false} /></b>
+      </header>
+      {(c.made.length > 0 || c.used.length > 0) && <ul className="st-flines">
+        {[...c.made, ...c.used].map((l, i) => (
+          <li key={i} className={`st-fl ${l.amount > 0 ? 'up' : 'down'}`} data-testid="flow-line">
+            <b className="st-famt">{flowFig(l.amount)}</b><WhoThumb s={s} who={l.who} />
+            <span className="st-fwhat"><b>{l.who}</b> {l.how}</span>
+          </li>
+        ))}
+      </ul>}
+      {c.short.map((l, i) => <p key={i} className="st-fshort" data-testid="flow-short"><span aria-hidden="true">⚠</span> {l.short} ({l.who})</p>)}
+      <footer className={`st-fnet${down ? ' down' : c.net > 0.005 ? ' up' : ''}`} data-testid="flow-net">{c.netText}</footer>
+    </article>
   );
 }
 
-function Goods({ s, goods, focus }: { s: GameState; goods: GoodLine[]; focus: string | null }) {
-  if (!goods.length) return <p className="st-empty">📦 Empty: Jobs fill it</p>;
-  const groups = new Map<string, GoodLine[]>();
-  for (const g of goods) groups.set(g.madeAt, [...(groups.get(g.madeAt) ?? []), g]);
+function Goods({ s, focus }: { s: GameState; focus: string | null }) {
+  const b = goodsBreakdown(s, previewWeek(s));
+  if (!b.running.length && !b.moving.length && !b.idle.length) return <p className="st-empty">📦 Empty: Jobs fill it</p>;
+  const idleOpen = !!focus && b.idle.some(c => c.good === focus);
+  const cards = (cs: GoodsCard[]) => <div className="st-fcards">{cs.map(c => <GoodCard key={c.good} s={s} c={c} lit={focus === c.good} />)}</div>;
   return (
-    <div className="st-groups">
-      {[...groups].map(([at, gs]) => {
-        const bs = at.split(', ').filter(b => BUILDINGS[b]);
-        return (
-          <section key={at} className="st-group" data-testid="stock-group">
-            <header className="st-ghead" {...tip([at, bs.length ? 'makes these goods' : 'from quests and the Market'])}>
-              {bs.length ? bs.map(b => <BuildingThumb key={b} s={s} name={b} />) : <span className="st-thumb sm st-thic" aria-hidden="true">🎁</span>}
-              <span className="st-gname">{at === 'drops, Market' ? 'Drops, Market' : at}</span>
-            </header>
-            <div className="st-tiles">{gs.map(g => <GoodTile key={g.good} g={g} lit={focus === g.good} />)}</div>
-          </section>
-        );
-      })}
+    <div className="st-flow">
+      <p className="st-fnote">Each good this week, as planned now: what makes it, what uses it and how much. Quest finds, the Market and contracts come on top.</p>
+      {b.running.length > 0 && <section className="st-fgroup" data-testid="goods-running"><h3 className="st-fgh bad">Running out or short</h3>{cards(b.running)}</section>}
+      {b.moving.length > 0 && <section className="st-fgroup" data-testid="goods-moving"><h3 className="st-fgh">Made or used this week</h3>{cards(b.moving)}</section>}
+      {b.idle.length > 0 && <details key={idleOpen ? 'open' : 'shut'} className="st-fgroup st-idle" data-testid="goods-idle" open={idleOpen}>
+        <summary className="st-fgh">Nothing made or used ({b.idle.length})</summary>
+        <div className="st-tiles">{b.idle.map(c => (
+          <span key={c.good} className={`st-good${focus === c.good ? ' lit' : ''}`} data-testid="stock-good" data-good={c.good} tabIndex={0}>
+            <span className="st-gic" aria-hidden="true"><GoodIcon good={c.good} /></span>
+            <span className="st-iname">{cap(c.good)}</span>
+            <span className="st-gn">{num(c.stock)}</span>
+          </span>
+        ))}</div>
+      </details>}
     </div>
   );
 }
@@ -242,12 +256,11 @@ export function Stock({ s, cs, send }: ScreenProps) {
     const t = setTimeout(() => document.querySelector(`[data-testid="stock-good"][data-good="${CSS.escape(focus.good)}"]`)?.scrollIntoView({ block: 'center', behavior: 'smooth' }), 80);
     return () => clearTimeout(t);
   }, [focus]);
-  const goods = stockView(s, previewWeek(s)).goods;
   const n: Record<Tab, number> = { Goods: Object.values(s.stock).filter(x => x > 0.05).length, Relics: s.roster.relics.length, Materials: s.roster.materials.length };
   const forge = cs.find(isForge);
   const ICON: Record<Tab, string> = { Goods: '📦', Relics: '🏺', Materials: '🪨' };
   let body: ReactNode;
-  if (tab === 'Goods') body = <Goods s={s} goods={goods} focus={focus?.good ?? null} />;
+  if (tab === 'Goods') body = <Goods s={s} focus={focus?.good ?? null} />;
   else if (tab === 'Relics') body = <Relics s={s} cs={cs} send={send} />;
   else body = <Materials s={s} />;
   return (
