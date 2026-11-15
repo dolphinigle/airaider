@@ -1,0 +1,386 @@
+[
+ {
+  "id": "c-orc-man-gentlegiant",
+  "who": "orc man, gentle giant",
+  "voice": "ash",
+  "voiceNote": "Voice a huge orc man, a gentle giant: very deep, slow and warm, a soft rumble, careful with every word. Normal, even speaking volume, never whispering. Start directly with the first line: no introduction, no comments. The last item is a short wordless laugh, acted, not read as a word.",
+  "lines": [
+   {
+    "on": "job",
+    "text": "Fine. I'll get started."
+   },
+   {
+    "on": "quest",
+    "text": "About time. Let's go."
+   },
+   {
+    "on": "thanks",
+    "text": "Oh. Thanks, I guess."
+   },
+   {
+    "on": "sound",
+    "text": "Heh heh."
+   }
+  ]
+ },
+ {
+  "id": "c-human-man-tsundere",
+  "who": "human man, tsundere",
+  "voice": "ash",
+  "voiceNote": "Voice a young adult human man, a tsundere: quick, sharp and defensive, a bit higher and tighter in his voice, embarrassed under the snap. Normal, even speaking volume, never whispering. Start directly with the first line: no introduction, no comments. The last item is a short wordless laugh, acted, not read as a word.",
+  "lines": [
+   {
+    "on": "job",
+    "text": "Fine. I'll get started."
+   },
+   {
+    "on": "quest",
+    "text": "About time. Let's go."
+   },
+   {
+    "on": "thanks",
+    "text": "Oh. Thanks, I guess."
+   },
+   {
+    "on": "sound",
+    "text": "Heh heh."
+   }
+  ]
+ },
+ {
+  "id": "c-elf-man-aloofprince",
+  "who": "elf man, aloof prince",
+  "voice": "ash",
+  "voiceNote": "Voice an elf nobleman, an aloof prince: light, smooth and airy, crisp refined diction, cool and unhurried, faintly bored. Normal, even speaking volume, never whispering. Start directly with the first line: no introduction, no comments. The last item is a short wordless laugh, acted, not read as a word.",
+  "lines": [
+   {
+    "on": "job",
+    "text": "Fine. I'll get started."
+   },
+   {
+    "on": "quest",
+    "text": "About time. Let's go."
+   },
+   {
+    "on": "thanks",
+    "text": "Oh. Thanks, I guess."
+   },
+   {
+    "on": "sound",
+    "text": "Heh heh."
+   }
+  ]
+ },
+ {
+  "id": "c-catkin-man-genki",
+  "who": "catkin man, genki",
+  "voice": "ash",
+  "voiceNote": "Voice an energetic young adult catkin man, genki: bright, bouncy and fast, lifting his pitch, grinning as he talks. Normal, even speaking volume, never whispering. Start directly with the first line: no introduction, no comments. The last item is a short wordless laugh, acted, not read as a word.",
+  "lines": [
+   {
+    "on": "job",
+    "text": "Fine. I'll get started."
+   },
+   {
+    "on": "quest",
+    "text": "About time. Let's go."
+   },
+   {
+    "on": "thanks",
+    "text": "Oh. Thanks, I guess."
+   },
+   {
+    "on": "sound",
+    "text": "Heh heh."
+   }
+  ]
+ },
+ {
+  "id": "c-dragonkin-man-bloodknight",
+  "who": "dragonkin man, blood knight",
+  "voice": "ash",
+  "voiceNote": "Voice a dragonkin warrior who loves battle: resonant and gravelly, a low growl at the edges, hungry and intense. Normal, even speaking volume, never whispering. Start directly with the first line: no introduction, no comments. The last item is a short wordless laugh, acted, not read as a word.",
+  "lines": [
+   {
+    "on": "job",
+    "text": "Fine. I'll get started."
+   },
+   {
+    "on": "quest",
+    "text": "About time. Let's go."
+   },
+   {
+    "on": "thanks",
+    "text": "Oh. Thanks, I guess."
+   },
+   {
+    "on": "sound",
+    "text": "Heh heh."
+   }
+  ]
+ },
+ {
+  "id": "c-wolfkin-man-laidback",
+  "who": "wolfkin man, laid-back",
+  "voice": "ash",
+  "voiceNote": "Voice a laid-back wolfkin man: lazy drawl, relaxed and husky, half a yawn, in no hurry at all. Normal, even speaking volume, never whispering. Start directly with the first line: no introduction, no comments. The last item is a short wordless laugh, acted, not read as a word.",
+  "lines": [
+   {
+    "on": "job",
+    "text": "Fine. I'll get started."
+   },
+   {
+    "on": "quest",
+    "text": "About time. Let's go."
+   },
+   {
+    "on": "thanks",
+    "text": "Oh. Thanks, I guess."
+   },
+   {
+    "on": "sound",
+    "text": "Heh heh."
+   }
+  ]
+ },
+ {
+  "id": "c-x-woman-from-ash",
+  "who": "(woman attempted on a low voice) human woman, onee-san",
+  "voice": "ash",
+  "voiceNote": "Voice a mature, confident adult woman, an onee-san: warm, teasing and alluring, a woman's voice. Normal, even speaking volume, never whispering. Start directly with the first line: no introduction, no comments. The last item is a short wordless laugh, acted, not read as a word.",
+  "lines": [
+   {
+    "on": "job",
+    "text": "Fine. I'll get started."
+   },
+   {
+    "on": "quest",
+    "text": "About time. Let's go."
+   },
+   {
+    "on": "thanks",
+    "text": "Oh. Thanks, I guess."
+   },
+   {
+    "on": "sound",
+    "text": "Heh heh."
+   }
+  ]
+ },
+ {
+  "id": "c-catkin-woman-shy",
+  "who": "catkin woman, shrinking violet",
+  "voice": "coral",
+  "voiceNote": "Voice a shy adult catgirl: hesitant and soft-edged, a little breathy, flustered, voice rising at the ends. Normal, even speaking volume, never whispering. Start directly with the first line: no introduction, no comments. The last item is a short wordless laugh, acted, not read as a word.",
+  "lines": [
+   {
+    "on": "job",
+    "text": "Fine. I'll get started."
+   },
+   {
+    "on": "quest",
+    "text": "About time. Let's go."
+   },
+   {
+    "on": "thanks",
+    "text": "Oh. Thanks, I guess."
+   },
+   {
+    "on": "sound",
+    "text": "Heh heh."
+   }
+  ]
+ },
+ {
+  "id": "c-elf-woman-icequeen",
+  "who": "elf woman, ice queen",
+  "voice": "coral",
+  "voiceNote": "Voice an elf ice queen: cold, low and precise, every word clipped and controlled, no warmth at all. Normal, even speaking volume, never whispering. Start directly with the first line: no introduction, no comments. The last item is a short wordless laugh, acted, not read as a word.",
+  "lines": [
+   {
+    "on": "job",
+    "text": "Fine. I'll get started."
+   },
+   {
+    "on": "quest",
+    "text": "About time. Let's go."
+   },
+   {
+    "on": "thanks",
+    "text": "Oh. Thanks, I guess."
+   },
+   {
+    "on": "sound",
+    "text": "Heh heh."
+   }
+  ]
+ },
+ {
+  "id": "c-orc-woman-bruiser",
+  "who": "orc woman, boisterous bruiser",
+  "voice": "coral",
+  "voiceNote": "Voice a big boisterous orc woman: loud, brassy and rough, a husky chest voice, laughing easily. Normal, even speaking volume, never whispering. Start directly with the first line: no introduction, no comments. The last item is a short wordless laugh, acted, not read as a word.",
+  "lines": [
+   {
+    "on": "job",
+    "text": "Fine. I'll get started."
+   },
+   {
+    "on": "quest",
+    "text": "About time. Let's go."
+   },
+   {
+    "on": "thanks",
+    "text": "Oh. Thanks, I guess."
+   },
+   {
+    "on": "sound",
+    "text": "Heh heh."
+   }
+  ]
+ },
+ {
+  "id": "c-human-woman-oneesan",
+  "who": "human woman, onee-san",
+  "voice": "coral",
+  "voiceNote": "Voice a mature human woman, an onee-san: warm, teasing and alluring, slow and amused. Normal, even speaking volume, never whispering. Start directly with the first line: no introduction, no comments. The last item is a short wordless laugh, acted, not read as a word.",
+  "lines": [
+   {
+    "on": "job",
+    "text": "Fine. I'll get started."
+   },
+   {
+    "on": "quest",
+    "text": "About time. Let's go."
+   },
+   {
+    "on": "thanks",
+    "text": "Oh. Thanks, I guess."
+   },
+   {
+    "on": "sound",
+    "text": "Heh heh."
+   }
+  ]
+ },
+ {
+  "id": "c-dragonkin-woman-ojou",
+  "who": "dragonkin woman, ojou-sama",
+  "voice": "coral",
+  "voiceNote": "Voice a haughty dragonkin noblewoman, an ojou-sama: proud and commanding, refined and theatrical. Normal, even speaking volume, never whispering. Start directly with the first line: no introduction, no comments. The last item is a short wordless laugh, acted, not read as a word.",
+  "lines": [
+   {
+    "on": "job",
+    "text": "Fine. I'll get started."
+   },
+   {
+    "on": "quest",
+    "text": "About time. Let's go."
+   },
+   {
+    "on": "thanks",
+    "text": "Oh. Thanks, I guess."
+   },
+   {
+    "on": "sound",
+    "text": "Heh heh."
+   }
+  ]
+ },
+ {
+  "id": "c-wolfkin-woman-genki",
+  "who": "wolfkin woman, genki",
+  "voice": "coral",
+  "voiceNote": "Voice an energetic wolfkin girl in her twenties, genki: bright, fast and loud, bubbling with excitement. Normal, even speaking volume, never whispering. Start directly with the first line: no introduction, no comments. The last item is a short wordless laugh, acted, not read as a word.",
+  "lines": [
+   {
+    "on": "job",
+    "text": "Fine. I'll get started."
+   },
+   {
+    "on": "quest",
+    "text": "About time. Let's go."
+   },
+   {
+    "on": "thanks",
+    "text": "Oh. Thanks, I guess."
+   },
+   {
+    "on": "sound",
+    "text": "Heh heh."
+   }
+  ]
+ },
+ {
+  "id": "c-x-man-from-coral",
+  "who": "(man attempted on a high voice) human man, gruff veteran",
+  "voice": "coral",
+  "voiceNote": "Voice a gruff middle-aged man, a veteran mercenary: deep, rough and tired, a man's voice. Normal, even speaking volume, never whispering. Start directly with the first line: no introduction, no comments. The last item is a short wordless laugh, acted, not read as a word.",
+  "lines": [
+   {
+    "on": "job",
+    "text": "Fine. I'll get started."
+   },
+   {
+    "on": "quest",
+    "text": "About time. Let's go."
+   },
+   {
+    "on": "thanks",
+    "text": "Oh. Thanks, I guess."
+   },
+   {
+    "on": "sound",
+    "text": "Heh heh."
+   }
+  ]
+ },
+ {
+  "id": "c-verse-man",
+  "who": "man on verse, cool guy",
+  "voice": "verse",
+  "voiceNote": "Voice a cool, confident young adult man: smooth, low-key and relaxed, a man's voice. Normal, even speaking volume, never whispering. Start directly with the first line: no introduction, no comments. The last item is a short wordless laugh, acted, not read as a word.",
+  "lines": [
+   {
+    "on": "job",
+    "text": "Fine. I'll get started."
+   },
+   {
+    "on": "quest",
+    "text": "About time. Let's go."
+   },
+   {
+    "on": "thanks",
+    "text": "Oh. Thanks, I guess."
+   },
+   {
+    "on": "sound",
+    "text": "Heh heh."
+   }
+  ]
+ },
+ {
+  "id": "c-verse-woman",
+  "who": "woman on verse, deredere",
+  "voice": "verse",
+  "voiceNote": "Voice a sweet, affectionate young adult woman, deredere: warm and gentle, a woman's voice. Normal, even speaking volume, never whispering. Start directly with the first line: no introduction, no comments. The last item is a short wordless laugh, acted, not read as a word.",
+  "lines": [
+   {
+    "on": "job",
+    "text": "Fine. I'll get started."
+   },
+   {
+    "on": "quest",
+    "text": "About time. Let's go."
+   },
+   {
+    "on": "thanks",
+    "text": "Oh. Thanks, I guess."
+   },
+   {
+    "on": "sound",
+    "text": "Heh heh."
+   }
+  ]
+ }
+]

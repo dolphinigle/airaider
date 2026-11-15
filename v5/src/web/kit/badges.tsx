@@ -21,6 +21,7 @@ export const BADGES = {
   short: { glyph: '❗', name: 'Not served', tone: 'bad' },        // a need or good not served (red ring)
   lowEff: { glyph: '🔻', name: 'Efficiency under 100%', tone: 'warn' },
   relic: { glyph: '🏺', name: 'Open relic socket', tone: 'plain' },
+  capped: { glyph: '🔝', name: 'Skill at its limit', tone: 'plain' }, // a worker whose Job skill has reached its star's cap: it grows very slowly here
   thrall: { glyph: '⛓', name: 'Thrall', tone: 'plain' },
   pin: { glyph: '📌', name: 'Placed', tone: 'plain' },          // a relic that would be pulled out
   new: { glyph: '✨', name: 'New', tone: 'plain' },              // rare or new

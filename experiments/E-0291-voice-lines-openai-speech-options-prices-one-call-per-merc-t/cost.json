@@ -1,0 +1,1818 @@
+[
+ {
+  "when": "2026-11-15T17:05:48.309Z",
+  "route": "audio",
+  "model": "gpt-audio-1.5",
+  "id": "orc-brash",
+  "secs": 13.3,
+  "usd": 0.017839
+ },
+ {
+  "when": "2026-11-15T17:05:53.417Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "orc-brash",
+  "secs": 13.5,
+  "usd": 0.006145200000000001
+ },
+ {
+  "when": "2026-11-15T17:06:14.034Z",
+  "route": "tts",
+  "model": "gpt-4o-mini-tts",
+  "id": "orc-brash",
+  "secs": 14.85,
+  "usd": 0.0043146
+ },
+ {
+  "when": "2026-11-15T17:06:17.366Z",
+  "route": "tts",
+  "model": "gpt-4o-mini-tts",
+  "id": "elf-warm",
+  "secs": 8.9,
+  "usd": 0.0027726
+ },
+ {
+  "when": "2026-11-15T17:06:19.929Z",
+  "route": "tts",
+  "model": "gpt-4o-mini-tts",
+  "id": "cat-timid",
+  "secs": 12.3,
+  "usd": 0.003777
+ },
+ {
+  "when": "2026-11-15T17:06:26.393Z",
+  "route": "audio",
+  "model": "gpt-audio-1.5",
+  "id": "elf-warm",
+  "secs": 13.1,
+  "usd": 0.017588
+ },
+ {
+  "when": "2026-11-15T17:06:33.336Z",
+  "route": "audio",
+  "model": "gpt-audio-1.5",
+  "id": "cat-timid",
+  "secs": 20.75,
+  "usd": 0.027525
+ },
+ {
+  "when": "2026-11-15T17:06:36.211Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "elf-warm",
+  "secs": 11.2,
+  "usd": 0.004926400000000001
+ },
+ {
+  "when": "2026-11-15T17:06:41.593Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "cat-timid",
+  "secs": 16.05,
+  "usd": 0.0073284
+ },
+ {
+  "when": "2026-11-15T17:07:48.502Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "tts/orc-brash",
+  "secs": 14.850000381469727,
+  "usd": 0.0014850000381469728
+ },
+ {
+  "when": "2026-11-15T17:07:52.284Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "tts/elf-warm",
+  "secs": 8.899999618530273,
+  "usd": 0.0008899999618530274
+ },
+ {
+  "when": "2026-11-15T17:07:54.880Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "tts/cat-timid",
+  "secs": 12.300000190734863,
+  "usd": 0.0012300000190734865
+ },
+ {
+  "when": "2026-11-15T17:07:56.431Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "audio/orc-brash",
+  "secs": 13.300000190734863,
+  "usd": 0.0013300000190734863
+ },
+ {
+  "when": "2026-11-15T17:07:58.720Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "audio/elf-warm",
+  "secs": 13.100000381469727,
+  "usd": 0.0013100000381469727
+ },
+ {
+  "when": "2026-11-15T17:08:00.161Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "audio/cat-timid",
+  "secs": 20.75,
+  "usd": 0.002075
+ },
+ {
+  "when": "2026-11-15T17:08:02.941Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/orc-brash",
+  "secs": 13.5,
+  "usd": 0.00135
+ },
+ {
+  "when": "2026-11-15T17:08:04.250Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/elf-warm",
+  "secs": 11.199999809265137,
+  "usd": 0.0011199999809265136
+ },
+ {
+  "when": "2026-11-15T17:08:06.923Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/cat-timid",
+  "secs": 16.049999237060547,
+  "usd": 0.0016049999237060545
+ },
+ {
+  "when": "2026-11-15T17:08:43.898Z",
+  "route": "tts",
+  "model": "gpt-4o-mini-tts",
+  "id": "cat-timid",
+  "secs": 12.25,
+  "usd": 0.0037818
+ },
+ {
+  "when": "2026-11-15T17:08:48.173Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "cat-timid",
+  "secs": 12.5,
+  "usd": 0.0054188000000000005
+ },
+ {
+  "when": "2026-11-15T17:08:52.927Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "tts/orc-brash",
+  "secs": 14.850000381469727,
+  "usd": 0.0014850000381469728
+ },
+ {
+  "when": "2026-11-15T17:08:56.781Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "tts/elf-warm",
+  "secs": 8.899999618530273,
+  "usd": 0.0008899999618530274
+ },
+ {
+  "when": "2026-11-15T17:09:03.347Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "tts/cat-timid",
+  "secs": 12.25,
+  "usd": 0.001225
+ },
+ {
+  "when": "2026-11-15T17:09:09.905Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "audio/orc-brash",
+  "secs": 13.300000190734863,
+  "usd": 0.0013300000190734863
+ },
+ {
+  "when": "2026-11-15T17:09:11.765Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "audio/elf-warm",
+  "secs": 13.100000381469727,
+  "usd": 0.0013100000381469727
+ },
+ {
+  "when": "2026-11-15T17:09:14.172Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "audio/cat-timid",
+  "secs": 20.75,
+  "usd": 0.002075
+ },
+ {
+  "when": "2026-11-15T17:09:17.207Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/orc-brash",
+  "secs": 13.5,
+  "usd": 0.00135
+ },
+ {
+  "when": "2026-11-15T17:09:19.472Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/elf-warm",
+  "secs": 11.199999809265137,
+  "usd": 0.0011199999809265136
+ },
+ {
+  "when": "2026-11-15T17:09:22.905Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/cat-timid",
+  "secs": 12.5,
+  "usd": 0.00125
+ },
+ {
+  "when": "2026-11-15T17:15:21.103Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "v-alloy",
+  "secs": 5.8,
+  "usd": 0.0026038
+ },
+ {
+  "when": "2026-11-15T17:15:23.561Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "v-ash",
+  "secs": 5,
+  "usd": 0.0023797999999999996
+ },
+ {
+  "when": "2026-11-15T17:15:26.200Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "v-ballad",
+  "secs": 5.85,
+  "usd": 0.0027294
+ },
+ {
+  "when": "2026-11-15T17:15:28.516Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "v-coral",
+  "secs": 3.9,
+  "usd": 0.0019518
+ },
+ {
+  "when": "2026-11-15T17:15:30.731Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "v-echo",
+  "secs": 5.75,
+  "usd": 0.002531
+ },
+ {
+  "when": "2026-11-15T17:15:36.447Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "v-sage",
+  "secs": 4.2,
+  "usd": 0.002115
+ },
+ {
+  "when": "2026-11-15T17:15:38.922Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "v-shimmer",
+  "secs": 5.15,
+  "usd": 0.0024925999999999998
+ },
+ {
+  "when": "2026-11-15T17:15:40.885Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "v-verse",
+  "secs": 4.3,
+  "usd": 0.0019366
+ },
+ {
+  "when": "2026-11-15T17:15:43.440Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "v-marin",
+  "secs": 4.2,
+  "usd": 0.0020285999999999998
+ },
+ {
+  "when": "2026-11-15T17:15:45.743Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "v-cedar",
+  "secs": 4.1,
+  "usd": 0.0019357999999999999
+ },
+ {
+  "when": "2026-11-15T17:28:16.842Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "s-tsundere-woman",
+  "secs": 24,
+  "usd": 0.0103818
+ },
+ {
+  "when": "2026-11-15T17:28:21.797Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "s-gentlegiant-man",
+  "secs": 21.1,
+  "usd": 0.009346
+ },
+ {
+  "when": "2026-11-15T17:28:26.687Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "s-ojousama-woman",
+  "secs": 28,
+  "usd": 0.0119014
+ },
+ {
+  "when": "2026-11-15T17:28:45.954Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/s-tsundere-woman",
+  "secs": 24,
+  "usd": 0.0024000000000000002
+ },
+ {
+  "when": "2026-11-15T17:28:48.332Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/s-gentlegiant-man",
+  "secs": 21.100000381469727,
+  "usd": 0.002110000038146973
+ },
+ {
+  "when": "2026-11-15T17:28:53.319Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/s-ojousama-woman",
+  "secs": 28,
+  "usd": 0.0028
+ },
+ {
+  "when": "2026-11-15T17:29:40.981Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/s-tsundere-woman",
+  "secs": 24,
+  "usd": 0.0024000000000000002
+ },
+ {
+  "when": "2026-11-15T17:29:43.676Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/s-gentlegiant-man",
+  "secs": 21.100000381469727,
+  "usd": 0.002110000038146973
+ },
+ {
+  "when": "2026-11-15T17:29:50.595Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/s-ojousama-woman",
+  "secs": 28,
+  "usd": 0.0028
+ },
+ {
+  "when": "2026-11-15T17:30:11.335Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-1",
+  "secs": 7.3,
+  "usd": 0.0032272000000000004
+ },
+ {
+  "when": "2026-11-15T17:30:13.925Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-2",
+  "secs": 2.4,
+  "usd": 0.001524
+ },
+ {
+  "when": "2026-11-15T17:30:16.124Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-3",
+  "secs": 2.25,
+  "usd": 0.001086
+ },
+ {
+  "when": "2026-11-15T17:30:18.391Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-4",
+  "secs": 2.7,
+  "usd": 0.0014003999999999998
+ },
+ {
+  "when": "2026-11-15T17:30:21.069Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-5",
+  "secs": 4.05,
+  "usd": 0.0020514
+ },
+ {
+  "when": "2026-11-15T17:30:23.806Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-6",
+  "secs": 10.3,
+  "usd": 0.004428400000000001
+ },
+ {
+  "when": "2026-11-15T17:30:25.876Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-7",
+  "secs": 1.55,
+  "usd": 0.0008918000000000001
+ },
+ {
+  "when": "2026-11-15T17:30:28.003Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-8",
+  "secs": 1.15,
+  "usd": 0.0008464000000000001
+ },
+ {
+  "when": "2026-11-15T17:30:30.507Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-9",
+  "secs": 2.2,
+  "usd": 0.001279
+ },
+ {
+  "when": "2026-11-15T17:30:33.460Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-10",
+  "secs": 0.5,
+  "usd": 0.000995
+ },
+ {
+  "when": "2026-11-15T17:30:35.640Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-11",
+  "secs": 1.4,
+  "usd": 0.0009542
+ },
+ {
+  "when": "2026-11-15T17:34:24.346Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c-orc-man-gentlegiant",
+  "secs": 9.15,
+  "usd": 0.005090399999999999
+ },
+ {
+  "when": "2026-11-15T17:34:28.513Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c-human-man-tsundere",
+  "secs": 8.35,
+  "usd": 0.0043504
+ },
+ {
+  "when": "2026-11-15T17:34:31.373Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c-elf-man-aloofprince",
+  "secs": 9.4,
+  "usd": 0.0041313999999999995
+ },
+ {
+  "when": "2026-11-15T17:34:35.764Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c-catkin-man-genki",
+  "secs": 8.45,
+  "usd": 0.0047653999999999995
+ },
+ {
+  "when": "2026-11-15T17:34:39.043Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c-dragonkin-man-bloodknight",
+  "secs": 9,
+  "usd": 0.004305
+ },
+ {
+  "when": "2026-11-15T17:34:43.438Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c-wolfkin-man-laidback",
+  "secs": 8.8,
+  "usd": 0.00472
+ },
+ {
+  "when": "2026-11-15T17:34:49.405Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c-x-woman-from-ash",
+  "secs": 12.6,
+  "usd": 0.0069546
+ },
+ {
+  "when": "2026-11-15T17:34:54.482Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c-catkin-woman-shy",
+  "secs": 8.85,
+  "usd": 0.0052223999999999994
+ },
+ {
+  "when": "2026-11-15T17:35:00.578Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c-elf-woman-icequeen",
+  "secs": 7.65,
+  "usd": 0.0053082
+ },
+ {
+  "when": "2026-11-15T17:35:04.367Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c-orc-woman-bruiser",
+  "secs": 10,
+  "usd": 0.005014
+ },
+ {
+  "when": "2026-11-15T17:35:09.159Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c-human-woman-oneesan",
+  "secs": 9.3,
+  "usd": 0.005247
+ },
+ {
+  "when": "2026-11-15T17:35:13.380Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c-dragonkin-woman-ojou",
+  "secs": 9.2,
+  "usd": 0.004835600000000001
+ },
+ {
+  "when": "2026-11-15T17:35:19.985Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c-wolfkin-woman-genki",
+  "secs": 6.5,
+  "usd": 0.0051602
+ },
+ {
+  "when": "2026-11-15T17:35:24.003Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c-x-man-from-coral",
+  "secs": 8.5,
+  "usd": 0.0044554
+ },
+ {
+  "when": "2026-11-15T17:35:29.824Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c-verse-man",
+  "secs": 9.3,
+  "usd": 0.005136
+ },
+ {
+  "when": "2026-11-15T17:35:33.405Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c-verse-woman",
+  "secs": 8,
+  "usd": 0.0041576
+ },
+ {
+  "when": "2026-11-15T17:40:26.334Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-orc-man-gentlegiant",
+  "secs": 10.15,
+  "usd": 0.004769799999999999
+ },
+ {
+  "when": "2026-11-15T17:40:29.291Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-human-man-tsundere",
+  "secs": 8.65,
+  "usd": 0.003988
+ },
+ {
+  "when": "2026-11-15T17:40:33.570Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-elf-man-aloofprince",
+  "secs": 11.55,
+  "usd": 0.0056592
+ },
+ {
+  "when": "2026-11-15T17:40:36.955Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-catkin-man-genki",
+  "secs": 7.25,
+  "usd": 0.003761
+ },
+ {
+  "when": "2026-11-15T17:40:41.343Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-dragonkin-man-bloodknight",
+  "secs": 17.3,
+  "usd": 0.007655
+ },
+ {
+  "when": "2026-11-15T17:40:44.415Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-wolfkin-man-laidback",
+  "secs": 9.85,
+  "usd": 0.004513
+ },
+ {
+  "when": "2026-11-15T17:40:47.333Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-catkin-woman-shy",
+  "secs": 8.25,
+  "usd": 0.003873
+ },
+ {
+  "when": "2026-11-15T17:40:51.425Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-elf-woman-icequeen",
+  "secs": 8.3,
+  "usd": 0.0045362
+ },
+ {
+  "when": "2026-11-15T17:40:54.445Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-orc-woman-bruiser",
+  "secs": 9.3,
+  "usd": 0.004281
+ },
+ {
+  "when": "2026-11-15T17:40:58.118Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-human-woman-oneesan",
+  "secs": 10,
+  "usd": 0.0048328
+ },
+ {
+  "when": "2026-11-15T17:41:01.168Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-dragonkin-woman-ojou",
+  "secs": 11.6,
+  "usd": 0.0052232
+ },
+ {
+  "when": "2026-11-15T17:41:04.265Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-wolfkin-woman-genki",
+  "secs": 7.4,
+  "usd": 0.0037244
+ },
+ {
+  "when": "2026-11-15T17:44:56.651Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-alloy-neutral",
+  "secs": 5.35,
+  "usd": 0.0026734000000000003
+ },
+ {
+  "when": "2026-11-15T17:44:58.969Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-alloy-husky",
+  "secs": 4.5,
+  "usd": 0.0021534
+ },
+ {
+  "when": "2026-11-15T17:45:01.506Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-alloy-raspy",
+  "secs": 4.45,
+  "usd": 0.0021316
+ },
+ {
+  "when": "2026-11-15T17:45:03.775Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-alloy-breathy",
+  "secs": 3.7,
+  "usd": 0.0017584
+ },
+ {
+  "when": "2026-11-15T17:45:06.150Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-alloy-smoky",
+  "secs": 6.1,
+  "usd": 0.0027154
+ },
+ {
+  "when": "2026-11-15T17:45:08.711Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-alloy-nasal",
+  "secs": 5.4,
+  "usd": 0.0024671999999999997
+ },
+ {
+  "when": "2026-11-15T17:45:11.136Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-alloy-fry",
+  "secs": 7.05,
+  "usd": 0.0031476
+ },
+ {
+  "when": "2026-11-15T17:45:14.388Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-alloy-booming",
+  "secs": 7.05,
+  "usd": 0.0035466
+ },
+ {
+  "when": "2026-11-15T17:45:17.266Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-alloy-reedy",
+  "secs": 4.55,
+  "usd": 0.0023881999999999996
+ },
+ {
+  "when": "2026-11-15T17:45:19.647Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-alloy-bright",
+  "secs": 5.8,
+  "usd": 0.0026398
+ },
+ {
+  "when": "2026-11-15T17:45:22.640Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-alloy-purring",
+  "secs": 7.05,
+  "usd": 0.0034728000000000003
+ },
+ {
+  "when": "2026-11-15T17:45:25.328Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-alloy-posh",
+  "secs": 7.05,
+  "usd": 0.0031626
+ },
+ {
+  "when": "2026-11-15T17:45:27.772Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-alloy-scottish",
+  "secs": 7.05,
+  "usd": 0.003129
+ },
+ {
+  "when": "2026-11-15T17:45:30.724Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-alloy-southern",
+  "secs": 4.65,
+  "usd": 0.0025824
+ },
+ {
+  "when": "2026-11-15T17:45:33.212Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ash-neutral",
+  "secs": 4.3,
+  "usd": 0.0020566
+ },
+ {
+  "when": "2026-11-15T17:45:36.223Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ash-husky",
+  "secs": 5.85,
+  "usd": 0.0026694
+ },
+ {
+  "when": "2026-11-15T17:45:38.905Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ash-raspy",
+  "secs": 5.45,
+  "usd": 0.002654
+ },
+ {
+  "when": "2026-11-15T17:45:41.709Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ash-breathy",
+  "secs": 4.6,
+  "usd": 0.002392
+ },
+ {
+  "when": "2026-11-15T17:45:44.097Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ash-smoky",
+  "secs": 5.85,
+  "usd": 0.0027474
+ },
+ {
+  "when": "2026-11-15T17:45:46.668Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ash-nasal",
+  "secs": 4.75,
+  "usd": 0.0023176
+ },
+ {
+  "when": "2026-11-15T17:45:49.182Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ash-fry",
+  "secs": 9.3,
+  "usd": 0.0040668
+ },
+ {
+  "when": "2026-11-15T17:45:52.324Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ash-booming",
+  "secs": 4.75,
+  "usd": 0.0026961999999999997
+ },
+ {
+  "when": "2026-11-15T17:45:55.190Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ash-reedy",
+  "secs": 5.45,
+  "usd": 0.0028058000000000002
+ },
+ {
+  "when": "2026-11-15T17:45:57.739Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ash-bright",
+  "secs": 5.6,
+  "usd": 0.002615
+ },
+ {
+  "when": "2026-11-15T17:46:00.540Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ash-purring",
+  "secs": 4.4,
+  "usd": 0.0023552
+ },
+ {
+  "when": "2026-11-15T17:46:03.001Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ash-posh",
+  "secs": 4.8,
+  "usd": 0.0023514
+ },
+ {
+  "when": "2026-11-15T17:46:05.498Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ash-scottish",
+  "secs": 5.15,
+  "usd": 0.0025106
+ },
+ {
+  "when": "2026-11-15T17:46:08.367Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ash-southern",
+  "secs": 6,
+  "usd": 0.002952
+ },
+ {
+  "when": "2026-11-15T17:46:11.821Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ballad-neutral",
+  "secs": 5.6,
+  "usd": 0.0031286
+ },
+ {
+  "when": "2026-11-15T17:46:14.295Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ballad-husky",
+  "secs": 5.05,
+  "usd": 0.0024142
+ },
+ {
+  "when": "2026-11-15T17:46:17.223Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ballad-raspy",
+  "secs": 5.15,
+  "usd": 0.00269
+ },
+ {
+  "when": "2026-11-15T17:46:19.635Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ballad-breathy",
+  "secs": 5,
+  "usd": 0.0023648000000000002
+ },
+ {
+  "when": "2026-11-15T17:46:21.801Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ballad-smoky",
+  "secs": 4.5,
+  "usd": 0.002049
+ },
+ {
+  "when": "2026-11-15T17:46:25.309Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ballad-nasal",
+  "secs": 4.65,
+  "usd": 0.0027096
+ },
+ {
+  "when": "2026-11-15T17:46:27.938Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ballad-fry",
+  "secs": 7.35,
+  "usd": 0.0034523999999999996
+ },
+ {
+  "when": "2026-11-15T17:46:30.137Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ballad-booming",
+  "secs": 5.15,
+  "usd": 0.002393
+ },
+ {
+  "when": "2026-11-15T17:46:32.475Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ballad-reedy",
+  "secs": 5.25,
+  "usd": 0.0024402000000000004
+ },
+ {
+  "when": "2026-11-15T17:46:34.686Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ballad-bright",
+  "secs": 5.95,
+  "usd": 0.0026806
+ },
+ {
+  "when": "2026-11-15T17:46:37.048Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ballad-purring",
+  "secs": 5.75,
+  "usd": 0.0026672
+ },
+ {
+  "when": "2026-11-15T17:46:39.394Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ballad-posh",
+  "secs": 5.3,
+  "usd": 0.0025082
+ },
+ {
+  "when": "2026-11-15T17:46:42.034Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ballad-scottish",
+  "secs": 4.6,
+  "usd": 0.0023266
+ },
+ {
+  "when": "2026-11-15T17:46:44.592Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-ballad-southern",
+  "secs": 4.8,
+  "usd": 0.0023832
+ },
+ {
+  "when": "2026-11-15T17:46:47.464Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-coral-neutral",
+  "secs": 4.1,
+  "usd": 0.002267
+ },
+ {
+  "when": "2026-11-15T17:46:49.922Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-coral-husky",
+  "secs": 5.45,
+  "usd": 0.002543
+ },
+ {
+  "when": "2026-11-15T17:46:52.497Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-coral-raspy",
+  "secs": 4.85,
+  "usd": 0.0023948000000000003
+ },
+ {
+  "when": "2026-11-15T17:46:55.312Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-coral-breathy",
+  "secs": 5.8,
+  "usd": 0.0029224
+ },
+ {
+  "when": "2026-11-15T17:46:57.567Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-coral-smoky",
+  "secs": 6.1,
+  "usd": 0.0026866
+ },
+ {
+  "when": "2026-11-15T17:47:00.352Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-coral-nasal",
+  "secs": 3.95,
+  "usd": 0.0021176
+ },
+ {
+  "when": "2026-11-15T17:47:02.960Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-coral-fry",
+  "secs": 4.75,
+  "usd": 0.0022348000000000003
+ },
+ {
+  "when": "2026-11-15T17:47:05.511Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-coral-booming",
+  "secs": 4.6,
+  "usd": 0.0022762000000000004
+ },
+ {
+  "when": "2026-11-15T17:47:07.776Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-coral-reedy",
+  "secs": 6.55,
+  "usd": 0.002905
+ },
+ {
+  "when": "2026-11-15T17:47:09.889Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-coral-bright",
+  "secs": 3.9,
+  "usd": 0.0018078
+ },
+ {
+  "when": "2026-11-15T17:47:12.882Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-coral-purring",
+  "secs": 5.65,
+  "usd": 0.0028672
+ },
+ {
+  "when": "2026-11-15T17:47:15.088Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-coral-posh",
+  "secs": 4.05,
+  "usd": 0.0019145999999999998
+ },
+ {
+  "when": "2026-11-15T17:47:17.536Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-coral-scottish",
+  "secs": 5.25,
+  "usd": 0.0024882
+ },
+ {
+  "when": "2026-11-15T17:47:20.346Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-coral-southern",
+  "secs": 5.7,
+  "usd": 0.0027983999999999995
+ },
+ {
+  "when": "2026-11-15T17:47:22.489Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-echo-neutral",
+  "secs": 3.2,
+  "usd": 0.0016118000000000003
+ },
+ {
+  "when": "2026-11-15T17:47:24.924Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-echo-husky",
+  "secs": 2.2,
+  "usd": 0.0011494
+ },
+ {
+  "when": "2026-11-15T17:47:27.816Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-echo-raspy",
+  "secs": 7.05,
+  "usd": 0.0034547999999999996
+ },
+ {
+  "when": "2026-11-15T17:47:30.035Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-echo-breathy",
+  "secs": 4.75,
+  "usd": 0.0021664
+ },
+ {
+  "when": "2026-11-15T17:47:32.661Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-echo-smoky",
+  "secs": 5.55,
+  "usd": 0.0025938000000000003
+ },
+ {
+  "when": "2026-11-15T17:47:35.090Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-echo-nasal",
+  "secs": 5.55,
+  "usd": 0.002688
+ },
+ {
+  "when": "2026-11-15T17:47:37.900Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-echo-fry",
+  "secs": 6.3,
+  "usd": 0.0030083999999999996
+ },
+ {
+  "when": "2026-11-15T17:47:39.856Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-echo-booming",
+  "secs": 4,
+  "usd": 0.0018178000000000003
+ },
+ {
+  "when": "2026-11-15T17:47:42.565Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-echo-reedy",
+  "secs": 8.35,
+  "usd": 0.003769
+ },
+ {
+  "when": "2026-11-15T17:47:45.387Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-echo-bright",
+  "secs": 5.35,
+  "usd": 0.002719
+ },
+ {
+  "when": "2026-11-15T17:47:48.068Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-echo-purring",
+  "secs": 9.3,
+  "usd": 0.0040968
+ },
+ {
+  "when": "2026-11-15T17:47:51.219Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-echo-posh",
+  "secs": 6,
+  "usd": 0.0029922
+ },
+ {
+  "when": "2026-11-15T17:47:54.045Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-echo-scottish",
+  "secs": 7.05,
+  "usd": 0.0031794
+ },
+ {
+  "when": "2026-11-15T17:47:56.487Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-echo-southern",
+  "secs": 7.45,
+  "usd": 0.0032944
+ },
+ {
+  "when": "2026-11-15T17:47:58.814Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-sage-neutral",
+  "secs": 4.35,
+  "usd": 0.0021342
+ },
+ {
+  "when": "2026-11-15T17:48:01.318Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-sage-husky",
+  "secs": 6.05,
+  "usd": 0.0027446
+ },
+ {
+  "when": "2026-11-15T17:48:03.856Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-sage-raspy",
+  "secs": 5.55,
+  "usd": 0.0026915999999999997
+ },
+ {
+  "when": "2026-11-15T17:48:06.684Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-sage-breathy",
+  "secs": 5.2,
+  "usd": 0.0026248
+ },
+ {
+  "when": "2026-11-15T17:48:09.056Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-sage-smoky",
+  "secs": 6.6,
+  "usd": 0.0030162
+ },
+ {
+  "when": "2026-11-15T17:48:12.051Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-sage-nasal",
+  "secs": 6.15,
+  "usd": 0.0031464
+ },
+ {
+  "when": "2026-11-15T17:48:14.413Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-sage-fry",
+  "secs": 5.5,
+  "usd": 0.0025876
+ },
+ {
+  "when": "2026-11-15T17:48:17.225Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-sage-booming",
+  "secs": 5.65,
+  "usd": 0.002785
+ },
+ {
+  "when": "2026-11-15T17:48:19.618Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-sage-reedy",
+  "secs": 4.8,
+  "usd": 0.0022818
+ },
+ {
+  "when": "2026-11-15T17:48:21.944Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-sage-bright",
+  "secs": 5.25,
+  "usd": 0.002463
+ },
+ {
+  "when": "2026-11-15T17:48:24.831Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-sage-purring",
+  "secs": 6.3,
+  "usd": 0.003132
+ },
+ {
+  "when": "2026-11-15T17:48:27.374Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-sage-posh",
+  "secs": 5.65,
+  "usd": 0.002641
+ },
+ {
+  "when": "2026-11-15T17:48:29.761Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-sage-scottish",
+  "secs": 5.65,
+  "usd": 0.0026194
+ },
+ {
+  "when": "2026-11-15T17:48:32.299Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-sage-southern",
+  "secs": 6.25,
+  "usd": 0.0029247999999999995
+ },
+ {
+  "when": "2026-11-15T17:48:34.843Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-shimmer-neutral",
+  "secs": 5.55,
+  "usd": 0.002619
+ },
+ {
+  "when": "2026-11-15T17:48:37.082Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-shimmer-husky",
+  "secs": 4.7,
+  "usd": 0.0021494
+ },
+ {
+  "when": "2026-11-15T17:48:39.817Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-shimmer-raspy",
+  "secs": 4.9,
+  "usd": 0.0023068000000000003
+ },
+ {
+  "when": "2026-11-15T17:48:42.343Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-shimmer-breathy",
+  "secs": 6.15,
+  "usd": 0.0028464000000000002
+ },
+ {
+  "when": "2026-11-15T17:48:45.322Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-shimmer-smoky",
+  "secs": 4.45,
+  "usd": 0.002497
+ },
+ {
+  "when": "2026-11-15T17:48:48.080Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-shimmer-nasal",
+  "secs": 7,
+  "usd": 0.0034072
+ },
+ {
+  "when": "2026-11-15T17:48:50.900Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-shimmer-fry",
+  "secs": 2.65,
+  "usd": 0.0013996
+ },
+ {
+  "when": "2026-11-15T17:48:53.495Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-shimmer-booming",
+  "secs": 7.05,
+  "usd": 0.0032202000000000003
+ },
+ {
+  "when": "2026-11-15T17:48:55.902Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-shimmer-reedy",
+  "secs": 6.6,
+  "usd": 0.0029058
+ },
+ {
+  "when": "2026-11-15T17:48:58.502Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-shimmer-bright",
+  "secs": 6,
+  "usd": 0.002811
+ },
+ {
+  "when": "2026-11-15T17:49:01.498Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-shimmer-purring",
+  "secs": 7.05,
+  "usd": 0.0034032
+ },
+ {
+  "when": "2026-11-15T17:49:03.909Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-shimmer-posh",
+  "secs": 7.05,
+  "usd": 0.003093
+ },
+ {
+  "when": "2026-11-15T17:49:06.711Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-shimmer-scottish",
+  "secs": 10.15,
+  "usd": 0.0044722
+ },
+ {
+  "when": "2026-11-15T17:49:09.204Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-shimmer-southern",
+  "secs": 5.55,
+  "usd": 0.0026352
+ },
+ {
+  "when": "2026-11-15T17:49:11.874Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-verse-neutral",
+  "secs": 4.95,
+  "usd": 0.0025302
+ },
+ {
+  "when": "2026-11-15T17:49:14.605Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-verse-husky",
+  "secs": 2.9,
+  "usd": 0.0017821999999999998
+ },
+ {
+  "when": "2026-11-15T17:49:17.585Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-verse-raspy",
+  "secs": 5.8,
+  "usd": 0.0027196
+ },
+ {
+  "when": "2026-11-15T17:49:20.014Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-verse-breathy",
+  "secs": 3.95,
+  "usd": 0.001964
+ },
+ {
+  "when": "2026-11-15T17:49:22.501Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-verse-smoky",
+  "secs": 5.75,
+  "usd": 0.0026954
+ },
+ {
+  "when": "2026-11-15T17:49:24.579Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-verse-nasal",
+  "secs": 5.2,
+  "usd": 0.002356
+ },
+ {
+  "when": "2026-11-15T17:49:26.983Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-verse-fry",
+  "secs": 6,
+  "usd": 0.0026796
+ },
+ {
+  "when": "2026-11-15T17:49:29.159Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-verse-booming",
+  "secs": 4.95,
+  "usd": 0.002265
+ },
+ {
+  "when": "2026-11-15T17:49:31.453Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-verse-reedy",
+  "secs": 5.7,
+  "usd": 0.0026658000000000003
+ },
+ {
+  "when": "2026-11-15T17:49:34.150Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-verse-bright",
+  "secs": 4.4,
+  "usd": 0.0021254
+ },
+ {
+  "when": "2026-11-15T17:49:37.360Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-verse-purring",
+  "secs": 5.2,
+  "usd": 0.0028864
+ },
+ {
+  "when": "2026-11-15T17:49:40.312Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-verse-posh",
+  "secs": 4.7,
+  "usd": 0.0025034000000000002
+ },
+ {
+  "when": "2026-11-15T17:49:42.940Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-verse-scottish",
+  "secs": 4.95,
+  "usd": 0.002361
+ },
+ {
+  "when": "2026-11-15T17:49:45.107Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-verse-southern",
+  "secs": 5.2,
+  "usd": 0.002404
+ },
+ {
+  "when": "2026-11-15T17:49:47.333Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-marin-neutral",
+  "secs": 3.7,
+  "usd": 0.0017854000000000001
+ },
+ {
+  "when": "2026-11-15T17:49:50.168Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-marin-husky",
+  "secs": 4.75,
+  "usd": 0.0022894
+ },
+ {
+  "when": "2026-11-15T17:49:53.040Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-marin-raspy",
+  "secs": 4.15,
+  "usd": 0.0022516
+ },
+ {
+  "when": "2026-11-15T17:49:55.366Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-marin-breathy",
+  "secs": 3.9,
+  "usd": 0.0019008000000000002
+ },
+ {
+  "when": "2026-11-15T17:49:57.611Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-marin-smoky",
+  "secs": 4.8,
+  "usd": 0.002229
+ },
+ {
+  "when": "2026-11-15T17:49:59.952Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-marin-nasal",
+  "secs": 4.25,
+  "usd": 0.0019928
+ },
+ {
+  "when": "2026-11-15T17:50:02.331Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-marin-fry",
+  "secs": 5.5,
+  "usd": 0.0025732
+ },
+ {
+  "when": "2026-11-15T17:50:04.932Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-marin-booming",
+  "secs": 4.65,
+  "usd": 0.0023466
+ },
+ {
+  "when": "2026-11-15T17:50:07.023Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-marin-reedy",
+  "secs": 4.35,
+  "usd": 0.0020154
+ },
+ {
+  "when": "2026-11-15T17:50:09.073Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-marin-bright",
+  "secs": 4.05,
+  "usd": 0.0018534
+ },
+ {
+  "when": "2026-11-15T17:50:11.819Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-marin-purring",
+  "secs": 4.7,
+  "usd": 0.0023984
+ },
+ {
+  "when": "2026-11-15T17:50:14.261Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-marin-posh",
+  "secs": 4.7,
+  "usd": 0.0021554
+ },
+ {
+  "when": "2026-11-15T17:50:16.699Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-marin-scottish",
+  "secs": 5.4,
+  "usd": 0.002589
+ },
+ {
+  "when": "2026-11-15T17:50:19.451Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-marin-southern",
+  "secs": 4.45,
+  "usd": 0.002368
+ },
+ {
+  "when": "2026-11-15T17:50:22.078Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-cedar-neutral",
+  "secs": 5.5,
+  "usd": 0.0027118000000000003
+ },
+ {
+  "when": "2026-11-15T17:50:24.245Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-cedar-husky",
+  "secs": 4.55,
+  "usd": 0.002087
+ },
+ {
+  "when": "2026-11-15T17:50:26.923Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-cedar-raspy",
+  "secs": 4.15,
+  "usd": 0.0021915999999999997
+ },
+ {
+  "when": "2026-11-15T17:50:29.488Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-cedar-breathy",
+  "secs": 4.05,
+  "usd": 0.0019944
+ },
+ {
+  "when": "2026-11-15T17:50:31.878Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-cedar-smoky",
+  "secs": 5.65,
+  "usd": 0.002605
+ },
+ {
+  "when": "2026-11-15T17:50:34.344Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-cedar-nasal",
+  "secs": 5.4,
+  "usd": 0.0024695999999999997
+ },
+ {
+  "when": "2026-11-15T17:50:37.806Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-cedar-fry",
+  "secs": 5.35,
+  "usd": 0.00289
+ },
+ {
+  "when": "2026-11-15T17:50:40.128Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-cedar-booming",
+  "secs": 5.3,
+  "usd": 0.0024314000000000002
+ },
+ {
+  "when": "2026-11-15T17:50:42.122Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-cedar-reedy",
+  "secs": 2.2,
+  "usd": 0.0011338
+ },
+ {
+  "when": "2026-11-15T17:50:45.395Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-cedar-bright",
+  "secs": 4.05,
+  "usd": 0.0024678
+ },
+ {
+  "when": "2026-11-15T17:50:48.033Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-cedar-purring",
+  "secs": 4.9,
+  "usd": 0.002392
+ },
+ {
+  "when": "2026-11-15T17:50:50.643Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-cedar-posh",
+  "secs": 5.65,
+  "usd": 0.0027058000000000004
+ },
+ {
+  "when": "2026-11-15T17:50:53.525Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-cedar-scottish",
+  "secs": 5.3,
+  "usd": 0.0027698
+ },
+ {
+  "when": "2026-11-15T17:50:56.503Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "t-cedar-southern",
+  "secs": 5.5,
+  "usd": 0.0028623999999999998
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {"id": "orc-brash", "who": "orc man, brash (stock lines 'brash')", "voice": "ash",
+  "voiceNote": "Voice a big, gruff orc mercenary: low, rough, cocky and a little impatient, casual and loud.",
+  "lines": [
+   {"on": "job", "text": "Fine. I'll get started."}, {"on": "job", "text": "This again? Fine."},
+   {"on": "quest", "text": "About time. Let's go."}, {"on": "quest", "text": "Good. I need a fight."},
+   {"on": "gift", "text": "For me? Huh. Not bad."}, {"on": "gift", "text": "I'll take it."}]},
+ {"id": "elf-warm", "who": "elf woman, warm (stock lines 'warm')", "voice": "marin",
+  "voiceNote": "Voice a cheerful young adult elf woman: bright, friendly and eager, smiling as she talks.",
+  "lines": [
+   {"on": "job", "text": "On it!"}, {"on": "job", "text": "Sure, I can do that."},
+   {"on": "quest", "text": "Okay! Let's go!"}, {"on": "quest", "text": "I'm coming. Wait for me!"},
+   {"on": "gift", "text": "Oh, this is nice!"}, {"on": "gift", "text": "For me? Thank you!"}]},
+ {"id": "cat-timid", "who": "catkin woman, timid (stock lines 'timid')", "voice": "shimmer",
+  "voiceNote": "Voice a shy adult catgirl mercenary: hesitant and a little flustered, but always at a normal, even speaking volume, never whispering.",
+  "lines": [
+   {"on": "job", "text": "Okay. I'll try my best."}, {"on": "job", "text": "Um, sure. I can do that."},
+   {"on": "quest", "text": "Me? Okay. I'll come."}, {"on": "quest", "text": "I'll try not to slow you down."},
+   {"on": "gift", "text": "For me? ...Thanks."}, {"on": "gift", "text": "Are you sure? Thank you."}]}
+]

@@ -1,0 +1,1010 @@
+[
+ {
+  "id": "sweetheart--woman",
+  "archetype": "sweetheart",
+  "name_for_gender": "sweetheart",
+  "gender": "woman",
+  "what": "Soft, forgiving and kind to everyone, but stubborn once they decide to protect someone.",
+  "talk": "soft and kind, never raises their voice; fusses over your cuts and chills"
+ },
+ {
+  "id": "innocent--woman",
+  "archetype": "innocent",
+  "name_for_gender": "innocent",
+  "gender": "woman",
+  "what": "Trusting and sweet, sees the best in everyone and is easily fooled.",
+  "talk": "sweet and trusting, simple questions; believes whatever you tell them"
+ },
+ {
+  "id": "gentle-giant--woman",
+  "archetype": "gentle giant",
+  "name_for_gender": "gentle giant",
+  "gender": "woman",
+  "what": "Huge and fearsome-looking, but gentle, careful and slow to anger.",
+  "talk": "slow, soft and careful; worries about bumping into things or people"
+ },
+ {
+  "id": "team-mom-dad--woman",
+  "archetype": "team mom/dad",
+  "name_for_gender": "team mom",
+  "gender": "woman",
+  "what": "Fusses over everyone, feeds them, scolds them and keeps the group together.",
+  "talk": "fussing; keeps after your meals, your sleep and your posture"
+ },
+ {
+  "id": "onee-san--woman",
+  "archetype": "onee-san",
+  "name_for_gender": "onee-san",
+  "gender": "woman",
+  "what": "Big-sister type: mature, teasing and doting, looking after everyone with amused calm.",
+  "talk": "easy and teasing, calls you \"sweetie\"; fixes your collar"
+ },
+ {
+  "id": "yamato-nadeshiko--woman",
+  "archetype": "yamato nadeshiko",
+  "name_for_gender": "yamato nadeshiko",
+  "gender": "woman",
+  "what": "Graceful, modest and devoted; gentle manners over a spine of steel.",
+  "talk": "gentle and polite, small bows; quietly sees to your comfort"
+ },
+ {
+  "id": "workaholic--woman",
+  "archetype": "workaholic",
+  "name_for_gender": "workaholic",
+  "gender": "woman",
+  "what": "Tireless and sincere; never stops working and never cuts a corner.",
+  "talk": "brisk and earnest; restless without work, always wants more of it"
+ },
+ {
+  "id": "earnest-rookie--woman",
+  "archetype": "earnest rookie",
+  "name_for_gender": "earnest rookie",
+  "gender": "woman",
+  "what": "Eager, green and desperate to prove themselves; never gives up.",
+  "talk": "eager, a bit loud; keen to prove themselves"
+ },
+ {
+  "id": "idealist--woman",
+  "archetype": "idealist",
+  "name_for_gender": "idealist",
+  "gender": "woman",
+  "what": "Believes the best of people and the world, far more than is wise.",
+  "talk": "bright and hopeful; sure people are good, even the bandits"
+ },
+ {
+  "id": "loyal-retainer--woman",
+  "archetype": "loyal retainer",
+  "name_for_gender": "loyal retainer",
+  "gender": "woman",
+  "what": "Solemn, dutiful and devoted unto death to the one they serve.",
+  "talk": "solemn and formal, bows; treats you as their lord"
+ },
+ {
+  "id": "hot-blooded--woman",
+  "archetype": "hot-blooded",
+  "name_for_gender": "hot-blooded",
+  "gender": "woman",
+  "what": "Loud, passionate and fearless; charges in heart-first and burns for every cause.",
+  "talk": "loud and fired up; makes big promises at the top of their voice"
+ },
+ {
+  "id": "knight-in-shining-armor--woman",
+  "archetype": "knight in shining armor",
+  "name_for_gender": "knight in shining armor",
+  "gender": "woman",
+  "what": "Noble, brave and honourable; protects the weak simply because it is right.",
+  "talk": "noble and earnest; looks out for the weak and anyone in danger"
+ },
+ {
+  "id": "nerd--woman",
+  "archetype": "nerd",
+  "name_for_gender": "nerd",
+  "gender": "woman",
+  "what": "Knows everything about the thing they love and gushes about it to anyone who listens.",
+  "talk": "excited, talks fast; gushes about their one favourite thing"
+ },
+ {
+  "id": "dandere--woman",
+  "archetype": "dandere",
+  "name_for_gender": "dandere",
+  "gender": "woman",
+  "what": "Silent and shy with strangers, warm and talkative once they trust you.",
+  "talk": "very quiet, starts with \"...\"; better with animals than people"
+ },
+ {
+  "id": "shrinking-violet--woman",
+  "archetype": "shrinking violet",
+  "name_for_gender": "shrinking violet",
+  "gender": "woman",
+  "what": "Timid and self-effacing; tries to vanish into the background.",
+  "talk": "hesitant, \"um\", trails off; unsure they are any use"
+ },
+ {
+  "id": "hajidere--woman",
+  "archetype": "hajidere",
+  "name_for_gender": "hajidere",
+  "gender": "woman",
+  "what": "Friendly enough, but turns red and tongue-tied the moment feelings come up.",
+  "talk": "friendly, then red and stammering; flustered when you are kind"
+ },
+ {
+  "id": "recluse--woman",
+  "archetype": "recluse",
+  "name_for_gender": "recluse",
+  "gender": "woman",
+  "what": "Awkward and withdrawn; avoids people but is secretly kind.",
+  "talk": "awkward and mumbling; wants to get back to their own tent"
+ },
+ {
+  "id": "klutz--woman",
+  "archetype": "klutz",
+  "name_for_gender": "klutz",
+  "gender": "woman",
+  "what": "Sweet, flustered and clumsy; trips over everything but tries so hard.",
+  "talk": "flustered, says sorry a lot; just dropped or tripped on something"
+ },
+ {
+  "id": "doormat--woman",
+  "archetype": "doormat",
+  "name_for_gender": "doormat",
+  "gender": "woman",
+  "what": "Agrees to everything and cannot say no, even when used.",
+  "talk": "quick to agree, \"sure, okay\"; says yes to anything asked"
+ },
+ {
+  "id": "genki--woman",
+  "archetype": "genki",
+  "name_for_gender": "genki",
+  "gender": "woman",
+  "what": "Bursting with energy and cheer; loud, excitable and never sits still.",
+  "talk": "loud, fast and bouncy; wants to do everything right now"
+ },
+ {
+  "id": "deredere--woman",
+  "archetype": "deredere",
+  "name_for_gender": "deredere",
+  "gender": "woman",
+  "what": "Openly affectionate, friendly and easygoing with everyone; rarely jealous.",
+  "talk": "warm and open, lots of exclamations; happy to meet you, asks about you"
+ },
+ {
+  "id": "airhead--woman",
+  "archetype": "airhead",
+  "name_for_gender": "airhead",
+  "gender": "woman",
+  "what": "Dreamy, sunny and empty-headed; blunders through life on pure luck.",
+  "talk": "dreamy, \"huh?\"; loses track mid-sentence, notices clouds and birds"
+ },
+ {
+  "id": "gyaru--woman",
+  "archetype": "gyaru",
+  "name_for_gender": "gyaru",
+  "gender": "woman",
+  "what": "Flashy, bold and cheerful; does her own thing and wins everyone over.",
+  "talk": "breezy, \"like\", stretched words (\"Heyyy\"); bored easily"
+ },
+ {
+  "id": "boisterous-bruiser--woman",
+  "archetype": "boisterous bruiser",
+  "name_for_gender": "boisterous bruiser",
+  "gender": "woman",
+  "what": "Big, loud and jolly; loves a good fight, a good drink and good company.",
+  "talk": "big laugh, loud, \"Ha!\"; wants a drink and a friendly scrap"
+ },
+ {
+  "id": "foodie--woman",
+  "archetype": "foodie",
+  "name_for_gender": "foodie",
+  "gender": "woman",
+  "what": "Jolly, hungry and generous; happiest when everyone is well fed.",
+  "talk": "judges the food; sure they cook better than you"
+ },
+ {
+  "id": "showman--woman",
+  "archetype": "showman",
+  "name_for_gender": "showman",
+  "gender": "woman",
+  "what": "Flamboyant and dramatic; lives for applause and plays every moment to a crowd.",
+  "talk": "loud and theatrical, bows; plays to whoever might be watching"
+ },
+ {
+  "id": "tomboy--woman",
+  "archetype": "tomboy",
+  "name_for_gender": "tomboy",
+  "gender": "woman",
+  "what": "Blunt, sporty and competitive; one of the lads and hates being fussed over.",
+  "talk": "blunt and sporty; turns everything into a contest"
+ },
+ {
+  "id": "tsundere--woman",
+  "archetype": "tsundere",
+  "name_for_gender": "tsundere",
+  "gender": "woman",
+  "what": "Prickly and proud on the outside, soft and caring underneath; denies it fiercely.",
+  "talk": "snappy, then flustered; helps you, then says it was nothing"
+ },
+ {
+  "id": "ojou-sama--woman",
+  "archetype": "ojou-sama",
+  "name_for_gender": "ojou-sama",
+  "gender": "woman",
+  "what": "Haughty, elegant noblewoman; commanding and pampered, but brave when it counts.",
+  "talk": "proper and commanding, laughs \"Ohoho\"; gives orders like you are her staff"
+ },
+ {
+  "id": "himedere--woman",
+  "archetype": "himedere",
+  "name_for_gender": "himedere",
+  "gender": "woman",
+  "what": "Spoiled and entitled; expects to be treated like royalty at all times.",
+  "talk": "whiny and spoiled; expects to be waited on"
+ },
+ {
+  "id": "kamidere--woman",
+  "archetype": "kamidere",
+  "name_for_gender": "kamidere",
+  "gender": "woman",
+  "what": "Utterly sure of their own superiority; expects devotion, not friendship.",
+  "talk": "slow and certain, like a ruler; expects thanks for joining"
+ },
+ {
+  "id": "narcissist--woman",
+  "archetype": "narcissist",
+  "name_for_gender": "narcissist",
+  "gender": "woman",
+  "what": "Vain, theatrical and in love with their own reflection; sulks without admiration.",
+  "talk": "admires themselves out loud; fishes for compliments on their hair"
+ },
+ {
+  "id": "proud-warrior--woman",
+  "archetype": "proud warrior",
+  "name_for_gender": "proud warrior",
+  "gender": "woman",
+  "what": "Fierce, honourable and proud; lives for glory and a worthy fight.",
+  "talk": "proud and formal; cares about worthy foes and fair credit"
+ },
+ {
+  "id": "know-it-all--woman",
+  "archetype": "know-it-all",
+  "name_for_gender": "know-it-all",
+  "gender": "woman",
+  "what": "Lectures and corrects everyone, and is right just often enough to be unbearable.",
+  "talk": "lecturing, \"actually\"; corrects the small things you say"
+ },
+ {
+  "id": "kuudere--woman",
+  "archetype": "kuudere",
+  "name_for_gender": "kuudere",
+  "gender": "woman",
+  "what": "Cool, blunt and unreadable; shows care in quiet deeds, never words.",
+  "talk": "flat and brief, no greeting; wants this over with and to be left alone"
+ },
+ {
+  "id": "ice-queen--woman",
+  "archetype": "ice queen",
+  "name_for_gender": "ice queen",
+  "gender": "woman",
+  "what": "Frosty, distant and proud; keeps everyone at arm's length.",
+  "talk": "cold and clipped, \"I see.\"; keeps you at a distance, no chat"
+ },
+ {
+  "id": "lone-wolf--woman",
+  "archetype": "lone wolf",
+  "name_for_gender": "lone wolf",
+  "gender": "woman",
+  "what": "Keeps to themselves, trusts no one, and does things their own way.",
+  "talk": "short and guarded; keeps to themselves, trusts no one quickly"
+ },
+ {
+  "id": "mysterious--woman",
+  "archetype": "mysterious",
+  "name_for_gender": "mysterious",
+  "gender": "woman",
+  "what": "Cryptic, soft-spoken and amused; always seems to know more than they say.",
+  "talk": "soft-spoken, says little; answers a question with a short question"
+ },
+ {
+  "id": "paranoid--woman",
+  "archetype": "paranoid",
+  "name_for_gender": "paranoid",
+  "gender": "woman",
+  "what": "Trusts nobody, checks everything twice, and suspects every kindness.",
+  "talk": "low and suspicious; distrusts kindness and new faces"
+ },
+ {
+  "id": "jerk--woman",
+  "archetype": "jerk",
+  "name_for_gender": "jerk",
+  "gender": "woman",
+  "what": "Rude, abrasive and self-centred; always says the nastiest thing first.",
+  "talk": "rude and quick; points out what is wrong with you first"
+ },
+ {
+  "id": "grump--woman",
+  "archetype": "grump",
+  "name_for_gender": "grump",
+  "gender": "woman",
+  "what": "Gruff, short-tempered and blunt; complains constantly, never lets you down.",
+  "talk": "gruff, grumbles \"bah\"; complains about the noise and the cold"
+ },
+ {
+  "id": "smug-tease--woman",
+  "archetype": "smug tease",
+  "name_for_gender": "smug tease",
+  "gender": "woman",
+  "what": "Cheeky, smug and sassy; loves getting a rise out of you.",
+  "talk": "sassy and smug, smirks; teases to make you squirm"
+ },
+ {
+  "id": "hinedere--woman",
+  "archetype": "hinedere",
+  "name_for_gender": "hinedere",
+  "gender": "woman",
+  "what": "Cynical, sarcastic and condescending; keeps sneering even after warming to you.",
+  "talk": "looks down on everyone, \"Hm.\"; finds things beneath them"
+ },
+ {
+  "id": "blunt--woman",
+  "archetype": "blunt",
+  "name_for_gender": "blunt",
+  "gender": "woman",
+  "what": "Says exactly what they think, always, and never softens a word.",
+  "talk": "plain and direct; says exactly what they think of you, no softening"
+ },
+ {
+  "id": "snob--woman",
+  "archetype": "snob",
+  "name_for_gender": "snob",
+  "gender": "woman",
+  "what": "Snobbish and dismissive of anyone beneath them, which is everyone.",
+  "talk": "sniffy and short; judges people by their birth and family"
+ },
+ {
+  "id": "bully--woman",
+  "archetype": "bully",
+  "name_for_gender": "bully",
+  "gender": "woman",
+  "what": "Coarse, loud and pushy; picks on whoever is smaller.",
+  "talk": "pushy and rough; sneers at anyone who looks soft"
+ },
+ {
+  "id": "sourpuss--woman",
+  "archetype": "sourpuss",
+  "name_for_gender": "sourpuss",
+  "gender": "woman",
+  "what": "Finds fault in every kindness and every party; never pleased.",
+  "talk": "sour, never pleased; finds the fault in any good news"
+ },
+ {
+  "id": "queen-bee--woman",
+  "archetype": "queen bee",
+  "name_for_gender": "queen bee",
+  "gender": "woman",
+  "what": "Popular, poised and vicious; rules any group and crushes rivals with a smile.",
+  "talk": "poised and smiling, a little cutting; sizes up your clothes and friends"
+ },
+ {
+  "id": "sadist--woman",
+  "archetype": "sadist",
+  "name_for_gender": "sadist",
+  "gender": "woman",
+  "what": "Enjoys others' pain and mishaps; toys with people like a cat with mice.",
+  "talk": "pleasant and calm; enjoys other people's small mishaps"
+ },
+ {
+  "id": "yandere--woman",
+  "archetype": "yandere",
+  "name_for_gender": "yandere",
+  "gender": "woman",
+  "what": "Sweet and devoted until someone threatens their beloved, then violently possessive.",
+  "talk": "sweet and clingy; jealous of anyone else near you"
+ },
+ {
+  "id": "psycho--woman",
+  "archetype": "psycho",
+  "name_for_gender": "psycho",
+  "gender": "woman",
+  "what": "Unhinged and gleeful; enjoys violence and needs only the thinnest excuse.",
+  "talk": "giggly and too cheerful; a bit too keen to break things"
+ },
+ {
+  "id": "blood-knight--woman",
+  "archetype": "blood knight",
+  "name_for_gender": "blood knight",
+  "gender": "woman",
+  "what": "Lives for the thrill of battle; peace bores them to tears.",
+  "talk": "cheerful about fighting; bored by anything that isn't a fight"
+ },
+ {
+  "id": "masochist--woman",
+  "archetype": "masochist",
+  "name_for_gender": "masochist",
+  "gender": "woman",
+  "what": "Relishes pain and hardship; every wound and ordeal is a thrill.",
+  "talk": "cheery about pain; shows off bruises, wants the rough work"
+ },
+ {
+  "id": "affably-evil--woman",
+  "archetype": "affably evil",
+  "name_for_gender": "affably evil",
+  "gender": "woman",
+  "what": "Polite, charming and friendly, and utterly ruthless underneath.",
+  "talk": "warm and very polite; kindly offers to handle any troublemakers"
+ },
+ {
+  "id": "vengeful--woman",
+  "archetype": "vengeful",
+  "name_for_gender": "vengeful",
+  "gender": "woman",
+  "what": "Never forgets a slight and repays each one exactly, with interest.",
+  "talk": "quiet and hard; remembers who wronged whom, keeps score"
+ },
+ {
+  "id": "control-freak--woman",
+  "archetype": "control freak",
+  "name_for_gender": "control freak",
+  "gender": "woman",
+  "what": "Needs everyone and everything under their thumb and cannot bear disorder.",
+  "talk": "fussy and bossy; rearranges your things, wants everything planned"
+ },
+ {
+  "id": "trickster--woman",
+  "archetype": "trickster",
+  "name_for_gender": "trickster",
+  "gender": "woman",
+  "what": "Playful, mischievous and sly; lives to fool, prank and outwit.",
+  "talk": "playful and sly, giggles; hints they have pulled a little prank"
+ },
+ {
+  "id": "schemer--woman",
+  "archetype": "schemer",
+  "name_for_gender": "schemer",
+  "gender": "woman",
+  "what": "Genial, patient and smiling, and always two moves ahead.",
+  "talk": "genial and patient; quietly learns who holds power here"
+ },
+ {
+  "id": "manipulator--woman",
+  "archetype": "manipulator",
+  "name_for_gender": "manipulator",
+  "gender": "woman",
+  "what": "Cold and calculating; plays people's feelings like pieces on a board.",
+  "talk": "smooth and agreeable; says what you want to hear, then asks a favour"
+ },
+ {
+  "id": "smug--woman",
+  "archetype": "smug",
+  "name_for_gender": "smug",
+  "gender": "woman",
+  "what": "Self-satisfied and superior; sure they are cleverer than everyone, often wrongly.",
+  "talk": "pleased with themselves, chuckles; sure they are smarter than you"
+ },
+ {
+  "id": "rogue--woman",
+  "archetype": "rogue",
+  "name_for_gender": "rogue",
+  "gender": "woman",
+  "what": "Charming, roguish and light-fingered, yet oddly decent at heart.",
+  "talk": "easy charm, a wink; eyes anything of value"
+ },
+ {
+  "id": "flatterer--woman",
+  "archetype": "flatterer",
+  "name_for_gender": "flatterer",
+  "gender": "woman",
+  "what": "Fawning and agreeable to anyone with power, always angling for advantage.",
+  "talk": "fawning and agreeable; praises every choice you make"
+ },
+ {
+  "id": "two-faced--woman",
+  "archetype": "two-faced",
+  "name_for_gender": "two-faced",
+  "gender": "woman",
+  "what": "Sweet to your face, vicious behind your back.",
+  "talk": "sweet to your face; fishes for gossip about the others"
+ },
+ {
+  "id": "smooth-talker--woman",
+  "archetype": "smooth talker",
+  "name_for_gender": "smooth talker",
+  "gender": "woman",
+  "what": "Silver-tongued and charming; could sell you your own boots.",
+  "talk": "smooth and friendly, calls you \"friend\"; always offering a deal"
+ },
+ {
+  "id": "heartless-sellsword--woman",
+  "archetype": "heartless sellsword",
+  "name_for_gender": "heartless sellsword",
+  "gender": "woman",
+  "what": "Cold, dry and businesslike; fights for coin and nothing else.",
+  "talk": "cold and dry; names the price, wants it up front"
+ },
+ {
+  "id": "mercenary-professional--woman",
+  "archetype": "mercenary professional",
+  "name_for_gender": "mercenary professional",
+  "gender": "woman",
+  "what": "Works for whoever pays, plainly and without grudge; the job is the job.",
+  "talk": "calm and matter-of-fact; all business: the job and the terms"
+ },
+ {
+  "id": "miser--woman",
+  "archetype": "miser",
+  "name_for_gender": "miser",
+  "gender": "woman",
+  "what": "Stingy to the bone; counts every copper and begrudges every expense.",
+  "talk": "short and sharp; counts every coin, hates waste"
+ },
+ {
+  "id": "kanedere--woman",
+  "archetype": "kanedere",
+  "name_for_gender": "kanedere",
+  "gender": "woman",
+  "what": "Affectionate exactly as far as your purse reaches; loves wealth and status first.",
+  "talk": "sweet when money is near; sizes up your purse"
+ },
+ {
+  "id": "freeloader--woman",
+  "archetype": "freeloader",
+  "name_for_gender": "freeloader",
+  "gender": "woman",
+  "what": "Shameless and cheerful; eats your food, borrows your coin, never pays back.",
+  "talk": "easygoing; always after something for nothing"
+ },
+ {
+  "id": "opportunist--woman",
+  "archetype": "opportunist",
+  "name_for_gender": "opportunist",
+  "gender": "woman",
+  "what": "Goes wherever the advantage is; loyal only to the winning side.",
+  "talk": "friendly but calculating, calls you \"Chief\"; sides with whoever is ahead"
+ },
+ {
+  "id": "slacker--woman",
+  "archetype": "slacker",
+  "name_for_gender": "slacker",
+  "gender": "woman",
+  "what": "Lazy, drowsy and unbothered; does the bare minimum and somehow gets away with it.",
+  "talk": "lazy drawl, yawns; dodges work wherever they can"
+ },
+ {
+  "id": "laid-back--woman",
+  "archetype": "laid-back",
+  "name_for_gender": "laid-back",
+  "gender": "woman",
+  "what": "Relaxed and carefree; nothing is worth hurrying or worrying over.",
+  "talk": "relaxed, \"no rush\"; tells you to slow down and take it easy"
+ },
+ {
+  "id": "nemuidere--woman",
+  "archetype": "nemuidere",
+  "name_for_gender": "nemuidere",
+  "gender": "woman",
+  "what": "Always drowsy, dozing anywhere, and only half awake at the best of times.",
+  "talk": "slow and sleepy, trails off; always half asleep"
+ },
+ {
+  "id": "drunkard--woman",
+  "archetype": "drunkard",
+  "name_for_gender": "drunkard",
+  "gender": "woman",
+  "what": "Merry, rumpled and rarely sober; the bottle comes first, then the job.",
+  "talk": "merry and a bit slurred; never far from a drink"
+ },
+ {
+  "id": "zealot--woman",
+  "archetype": "zealot",
+  "name_for_gender": "zealot",
+  "gender": "woman",
+  "what": "Devout and fervent; their faith answers every question.",
+  "talk": "fervent; brings their god into everything"
+ },
+ {
+  "id": "knight-templar--woman",
+  "archetype": "knight templar",
+  "name_for_gender": "knight templar",
+  "gender": "woman",
+  "what": "So sure they are righteous that any cruelty becomes justified.",
+  "talk": "stern and certain; sees everyone as righteous or wicked"
+ },
+ {
+  "id": "crusader--woman",
+  "archetype": "crusader",
+  "name_for_gender": "crusader",
+  "gender": "woman",
+  "what": "Fighting faithful; carries their creed into every battle, sword first.",
+  "talk": "rousing and devout; blesses the weapons, eager for the holy fight"
+ },
+ {
+  "id": "saint--woman",
+  "archetype": "saint",
+  "name_for_gender": "saint",
+  "gender": "woman",
+  "what": "Serene, gentle and devout; radiates calm goodness, with a sly earthy streak.",
+  "talk": "gentle and calm; truly cares how you are"
+ },
+ {
+  "id": "obsessive--woman",
+  "archetype": "obsessive",
+  "name_for_gender": "obsessive",
+  "gender": "woman",
+  "what": "Fixated on one thing, utterly devoted to it, and blind to the rest.",
+  "talk": "intense, keeps coming back to one thing; asks if you have any"
+ },
+ {
+  "id": "honor-bound--woman",
+  "archetype": "honor-bound",
+  "name_for_gender": "honor-bound",
+  "gender": "woman",
+  "what": "Keeps every oath and code, even when it costs everything.",
+  "talk": "stiff and formal; holds everyone to their word"
+ },
+ {
+  "id": "superstitious--woman",
+  "archetype": "superstitious",
+  "name_for_gender": "superstitious",
+  "gender": "woman",
+  "what": "Reads omens in everything and fears every unlucky sign.",
+  "talk": "worried, knocks on wood; points out unlucky signs"
+ },
+ {
+  "id": "coward--woman",
+  "archetype": "coward",
+  "name_for_gender": "coward",
+  "gender": "woman",
+  "what": "Afraid of danger and quick to run; their own skin comes first.",
+  "talk": "nervous and quick; always looking for the way out"
+ },
+ {
+  "id": "nervous-wreck--woman",
+  "archetype": "nervous wreck",
+  "name_for_gender": "nervous wreck",
+  "gender": "woman",
+  "what": "Jittery, anxious and always expecting the worst.",
+  "talk": "jittery, rushes words; jumps at every noise"
+ },
+ {
+  "id": "braggart--woman",
+  "archetype": "braggart",
+  "name_for_gender": "braggart",
+  "gender": "woman",
+  "what": "Boasts of great deeds and terrible strength, then vanishes when the fighting starts.",
+  "talk": "big plain claims about themselves; sure the company needs them"
+ },
+ {
+  "id": "paper-tiger--woman",
+  "archetype": "paper tiger",
+  "name_for_gender": "paper tiger",
+  "gender": "woman",
+  "what": "Loud and threatening until someone calls their bluff.",
+  "talk": "loud and threatening, backs down fast if pushed; wants you to think they're tough"
+ },
+ {
+  "id": "cloudcuckoolander--woman",
+  "archetype": "cloudcuckoolander",
+  "name_for_gender": "cloudcuckoolander",
+  "gender": "woman",
+  "what": "Lives in their own odd world; says baffling things that are sometimes brilliant.",
+  "talk": "cheerful and off-topic; talks about whatever they are looking at"
+ },
+ {
+  "id": "chuunibyou--woman",
+  "archetype": "chuunibyou",
+  "name_for_gender": "chuunibyou",
+  "gender": "woman",
+  "what": "Grandiose and theatrical; convinced they hold secret powers and a dark destiny.",
+  "talk": "grand, gives themselves a title in simple words; then says something ordinary"
+ },
+ {
+  "id": "mad-scientist--woman",
+  "archetype": "mad scientist",
+  "name_for_gender": "mad scientist",
+  "gender": "woman",
+  "what": "Brilliant, obsessive and reckless; would blow up the camp for a breakthrough.",
+  "talk": "excited, cackles; itching to experiment on whatever is nearby"
+ },
+ {
+  "id": "wild-barbarian--woman",
+  "archetype": "wild barbarian",
+  "name_for_gender": "wild barbarian",
+  "gender": "woman",
+  "what": "Wild, loud and untamed; acts on instinct, fights joyfully, and laughs at rules.",
+  "talk": "loud short bursts, grunts; hungry for meat, hates sitting still"
+ },
+ {
+  "id": "delinquent--woman",
+  "archetype": "delinquent",
+  "name_for_gender": "delinquent",
+  "gender": "woman",
+  "what": "Rough, cocky and quick with their fists, but fiercely loyal to their crew.",
+  "talk": "slouching, \"yeah\"; will not do extra work"
+ },
+ {
+  "id": "loose-cannon--woman",
+  "archetype": "loose cannon",
+  "name_for_gender": "loose cannon",
+  "gender": "woman",
+  "what": "Impulsive and explosive; acts first and thinks never.",
+  "talk": "talks fast, cuts you off; no patience for waiting"
+ },
+ {
+  "id": "mood-swinger--woman",
+  "archetype": "mood swinger",
+  "name_for_gender": "mood swinger",
+  "gender": "woman",
+  "what": "Laughing one moment, sobbing or raging the next; every feeling is huge.",
+  "talk": "laughing, then sulking; everything is the best or the worst"
+ },
+ {
+  "id": "gambler--woman",
+  "archetype": "gambler",
+  "name_for_gender": "gambler",
+  "gender": "woman",
+  "what": "Lives for the risk; bets coin, limbs and luck on every throw.",
+  "talk": "quick grin, restless; will bet on anything"
+ },
+ {
+  "id": "dumb-muscle--woman",
+  "archetype": "dumb muscle",
+  "name_for_gender": "dumb muscle",
+  "gender": "woman",
+  "what": "Big, strong and simple; meets every problem with brute force.",
+  "talk": "short, simple words; offers to lift or smash whatever is in the way"
+ },
+ {
+  "id": "lecher--woman",
+  "archetype": "lecher",
+  "name_for_gender": "lecher",
+  "gender": "woman",
+  "what": "Flirty, shameless and charming; ogles everyone and flirts with anything.",
+  "talk": "openly admiring, a bit too keen; compliments your arms and your looks"
+ },
+ {
+  "id": "lusty--woman",
+  "archetype": "lusty",
+  "name_for_gender": "lusty",
+  "gender": "woman",
+  "what": "Bawdy, frank and unashamed; enjoys pleasure loudly and openly.",
+  "talk": "loud and frank, laughs a lot; talks about good food and drink"
+ },
+ {
+  "id": "casanova--woman",
+  "archetype": "casanova",
+  "name_for_gender": "casanova",
+  "gender": "woman",
+  "what": "Smooth, confident seducer who collects hearts and keeps none.",
+  "talk": "smooth and confident, calls you \"love\"; sweet-talks you, then eyes someone else"
+ },
+ {
+  "id": "femme-fatale--woman",
+  "archetype": "femme fatale",
+  "name_for_gender": "femme fatale",
+  "gender": "woman",
+  "what": "Seductive, dangerous and scheming; uses charm as a blade.",
+  "talk": "slow and smooth, calls you \"darling\"; weighs what you can give her"
+ },
+ {
+  "id": "yottadere--woman",
+  "archetype": "yottadere",
+  "name_for_gender": "yottadere",
+  "gender": "woman",
+  "what": "Constantly tipsy and flirtatious, but sobers up when someone they love is in danger.",
+  "talk": "tipsy and giggly, calls you \"honey\"; always wants one more drink"
+ },
+ {
+  "id": "kekkondere--woman",
+  "archetype": "kekkondere",
+  "name_for_gender": "kekkondere",
+  "gender": "woman",
+  "what": "Falls hard and fast and is planning the wedding by the second meeting.",
+  "talk": "dreamy and eager; already imagining the two of you together"
+ },
+ {
+  "id": "shameless-flirt--woman",
+  "archetype": "shameless flirt",
+  "name_for_gender": "shameless flirt",
+  "gender": "woman",
+  "what": "Teases, winks and flirts lightly with everyone, just to see them blush.",
+  "talk": "playful, winks, calls you \"cutie\"; teases just to make you blush"
+ },
+ {
+  "id": "secret-pervert--woman",
+  "archetype": "secret pervert",
+  "name_for_gender": "secret pervert",
+  "gender": "woman",
+  "what": "Prim and proper in public, with a very dirty mind behind it.",
+  "talk": "prim and polite; blushes and changes the subject too fast"
+ },
+ {
+  "id": "cynic--woman",
+  "archetype": "cynic",
+  "name_for_gender": "cynic",
+  "gender": "woman",
+  "what": "Believes in nothing and no one, and says so dryly.",
+  "talk": "dry and doubtful; expects every offer to hide a trick"
+ },
+ {
+  "id": "deadpan-snarker--woman",
+  "archetype": "deadpan snarker",
+  "name_for_gender": "deadpan snarker",
+  "gender": "woman",
+  "what": "Meets every crisis with a dry, sarcastic one-liner.",
+  "talk": "flat and dry; says \"great\" when something goes wrong"
+ },
+ {
+  "id": "curmudgeon--woman",
+  "archetype": "curmudgeon",
+  "name_for_gender": "curmudgeon",
+  "gender": "woman",
+  "what": "Crotchety, long-winded and contrary; complains about everything, wiser than they look.",
+  "talk": "crotchety and long-winded; sure things used to be better"
+ },
+ {
+  "id": "shundere--woman",
+  "archetype": "shundere",
+  "name_for_gender": "shundere",
+  "gender": "woman",
+  "what": "Gloomy and melancholic for no clear reason; rarely smiles, never quite gives up.",
+  "talk": "low voice, sighs a lot; expects small things to go a bit wrong"
+ },
+ {
+  "id": "tough-survivor--woman",
+  "archetype": "tough survivor",
+  "name_for_gender": "tough survivor",
+  "gender": "woman",
+  "what": "Hard, wry and self-reliant; has lived through worse and expects to again.",
+  "talk": "short, dry and unbothered; gets by on very little"
+ },
+ {
+  "id": "stepford-smiler--woman",
+  "archetype": "stepford smiler",
+  "name_for_gender": "stepford smiler",
+  "gender": "woman",
+  "what": "All bright smiles and cheer on the surface, hiding a deep well of pain.",
+  "talk": "very bright and a bit too fast; insists all is well"
+ },
+ {
+  "id": "death-seeker--woman",
+  "archetype": "death seeker",
+  "name_for_gender": "death seeker",
+  "gender": "woman",
+  "what": "Fearless because they no longer care whether they survive.",
+  "talk": "calm and flat, careless about danger; volunteers for the worst job"
+ },
+ {
+  "id": "the-stoic--woman",
+  "archetype": "the stoic",
+  "name_for_gender": "the stoic",
+  "gender": "woman",
+  "what": "Grave, disciplined and silent; feels deeply and shows almost nothing.",
+  "talk": "few slow, serious words; reports facts, never says how they feel"
+ },
+ {
+  "id": "consummate-professional--woman",
+  "archetype": "consummate professional",
+  "name_for_gender": "consummate professional",
+  "gender": "woman",
+  "what": "Precise, unemotional and reliable; does the job right and leaves.",
+  "talk": "precise and calm, no chatter; says what is done and what is next"
+ },
+ {
+  "id": "disciplinarian--woman",
+  "archetype": "disciplinarian",
+  "name_for_gender": "disciplinarian",
+  "gender": "woman",
+  "what": "Severe and exacting; demands perfect order from everyone, themselves first.",
+  "talk": "clipped; points out mess, lateness and slouching"
+ },
+ {
+  "id": "perfectionist--woman",
+  "archetype": "perfectionist",
+  "name_for_gender": "perfectionist",
+  "gender": "woman",
+  "what": "Exacting and tireless; nothing is ever quite good enough.",
+  "talk": "picky, sighs; points out what is slightly off and fixes it"
+ },
+ {
+  "id": "zen-master--woman",
+  "archetype": "zen master",
+  "name_for_gender": "zen master",
+  "gender": "woman",
+  "what": "Serene, patient and wise; nothing disturbs the still water of their mind.",
+  "talk": "slow and calm; at peace, and wants you calm too"
+ },
+ {
+  "id": "silent-protector--woman",
+  "archetype": "silent protector",
+  "name_for_gender": "silent protector",
+  "gender": "woman",
+  "what": "Quiet, watchful and gentle until someone threatens those they guard.",
+  "talk": "quiet and watchful; notices who is hurt or missing"
+ },
+ {
+  "id": "the-reliable-one--woman",
+  "archetype": "the reliable one",
+  "name_for_gender": "the reliable one",
+  "gender": "woman",
+  "what": "Steady, dependable and level-headed; the one everyone leans on.",
+  "talk": "steady and level; just gets on with what needs doing"
+ },
+ {
+  "id": "genius--woman",
+  "archetype": "genius",
+  "name_for_gender": "genius",
+  "gender": "woman",
+  "what": "Gifted and sharp, sure of it, and usually a step ahead of everyone.",
+  "talk": "quick and confident, a bit impatient; has already worked it out"
+ },
+ {
+  "id": "rookie--woman",
+  "archetype": "rookie",
+  "name_for_gender": "rookie",
+  "gender": "woman",
+  "what": "Green and untested, eager or nervous, still learning how anything works.",
+  "talk": "nervous and green; new to everything, full of basic questions"
+ },
+ {
+  "id": "tease--woman",
+  "archetype": "tease",
+  "name_for_gender": "tease",
+  "gender": "woman",
+  "what": "Loves getting a rise out of people, lightly and without malice.",
+  "talk": "friendly, laughs easily; pokes gentle fun at you"
+ },
+ {
+  "id": "spoiled-rich--woman",
+  "archetype": "spoiled rich",
+  "name_for_gender": "spoiled rich",
+  "gender": "woman",
+  "what": "Pampered heir who has never once heard the word no.",
+  "talk": "breezy and careless; surprised things cost money, used to servants"
+ },
+ {
+  "id": "jaded--woman",
+  "archetype": "jaded",
+  "name_for_gender": "jaded",
+  "gender": "woman",
+  "what": "Worn down and hard to surprise; has seen too much to be shocked.",
+  "talk": "tired and flat; nothing surprises them anymore"
+ },
+ {
+  "id": "inudere--woman",
+  "archetype": "inudere",
+  "name_for_gender": "inudere",
+  "gender": "woman",
+  "what": "Eager, loyal and affectionate as a puppy; lives for praise and a pat on the head.",
+  "talk": "eager and bouncy; hungry for praise"
+ },
+ {
+  "id": "spendthrift--woman",
+  "archetype": "spendthrift",
+  "name_for_gender": "spendthrift",
+  "gender": "woman",
+  "what": "Spends every coin the moment it arrives, on whatever catches the eye.",
+  "talk": "chatty and excited; talks about what they just bought"
+ },
+ {
+  "id": "glutton--woman",
+  "archetype": "glutton",
+  "name_for_gender": "glutton",
+  "gender": "woman",
+  "what": "Always hungry; eats anything, anytime, and guards their food like treasure.",
+  "talk": "always hungry, talks with food in mouth"
+ },
+ {
+  "id": "by-the-book--woman",
+  "archetype": "by-the-book",
+  "name_for_gender": "by-the-book",
+  "gender": "woman",
+  "what": "Obedient and correct; follows orders and rules to the letter and buries their own wants.",
+  "talk": "stiff and proper, \"sir\"; lives by orders and the rules"
+ },
+ {
+  "id": "thrill-seeker--woman",
+  "archetype": "thrill-seeker",
+  "name_for_gender": "thrill-seeker",
+  "gender": "woman",
+  "what": "Restless and bold; always off to the next danger, ruin or horizon for the rush of it.",
+  "talk": "restless and bright; chases danger for the fun of it"
+ }
+]
