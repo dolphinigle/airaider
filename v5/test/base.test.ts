@@ -621,6 +621,30 @@ describe('the Infirmary (D-0305)', () => {
   });
 });
 
+describe('the treatment fee (D-0662)', () => {
+  it('a heal pays base + perLevel × level gold; short of it the injury waits filled in the bed, and heals the first week the fee is paid', () => {
+    const s = rich(), [doc, pat] = s.roster.mercs;
+    plain(doc!, { Doctor: 9 }); plain(pat!);
+    pat!.level = 4;
+    const need = P.roster.healWpBase + 4 * P.roster.healWpPerLevel, fee = Math.round(P.roster.healFee.base + 4 * P.roster.healFee.perLevel);
+    pat!.injuries = [{ name: 'Fever', attr: 'CON', wp: need - 0.1, week: 1 }];
+    build(s, 'Infirmary');
+    run(s, { t: 'assign', unit: doc!.id, building: 'Infirmary', job: 0 });
+    run(s, { t: 'assign', unit: pat!.id, building: 'Infirmary', job: 1 });
+    s.gold = fee - 1;
+    const ev = week(s);
+    expect(s.gold).toBe(fee - 1);
+    expect(pat!.injuries[0]!.wp).toBeCloseTo(need);
+    expect(s.base.buildings.Infirmary!.jobs[1]!.workers).toEqual([pat!.id]);
+    expect(ev.find(e => e.t === 'injury')).toMatchObject({ healed: false, short: 1, fee });
+    s.gold = fee + 5;
+    const ev2 = week(s);
+    expect(s.gold).toBe(5);
+    expect(pat!.injuries).toEqual([]);
+    expect(ev2.find(e => e.t === 'injury')).toMatchObject({ healed: true, fee, text: expect.stringContaining(`treatment ${fee} gold`) });
+  });
+});
+
 describe('healing without a Doctor (E-0039 r4, ruling d)', () => {
   it('a Patient heals slowly with nobody in the Doctor Job', () => {
     const s = rich(), [, pat] = s.roster.mercs;

@@ -69,6 +69,7 @@ The card shows, before the pick (D-0305, D-0310):
 - **After each fight in a run, every merc in the squad heals a fixed share of max HP** (sketch 15%; the downed from their 1 HP); injuries stay (D-0324). The autobattler stays light on healing (D-0293).
 - **HP heals fully when the squad comes home; injuries stay until treated** (D-0305, D-0450). **Medicine shortage** (D-0451, built): from week 1, if every Medicine good is out of stock when the squad comes home, the wounded do not heal that week and carry their HP into the next quest; the Week plan and the home report say "no medicine: the wounded stay wounded", and the squad picker and the shown odds read the carried HP ([mercs.md](mercs.md) "Injuries and death").
 - **The Infirmary's Patient Job heals injuries:** an injured merc in a Patient slot (max 2) has one injury treated at a time, the worst first; each injury needs work points from the Doctor's output, more for a higher-level merc (D-0305). The curve is the balancer's. Detail: [base.md](base.md).
+- **Healing an injury costs gold, as in Darkest Dungeon** (D-0662, built): when the Infirmary would heal an injury the company pays a treatment fee, a base plus a part a merc level (`P.roster.healFee`: 15 + 8 × level, the balancer's: [balance.md](balance.md)). Short of the gold, the injury waits filled one step from healed, the merc keeps its bed, and it heals the first week the fee can be paid ("Ines's Cracked Ribs is ready to heal: 40 gold short"). The fee shows in the open on the Infirmary (each Patient, "can't pay" when short), on the merc's card beside its injuries and in the End week popup ("treatment −N" in the expected gold; an unpaid heal on its own line); the report lists each fee paid.
 
 ## Tickets: Unknowns
 
@@ -189,6 +190,7 @@ None.
 16. After a quest every merc has full HP and keeps its injuries (D-0305, D-0450), unless every Medicine good is out of stock: then the wounded keep their HP into next week (D-0451, built).
 16a. After each won fight in a run, every merc in the squad regains 15% of max HP (sketch), capped at max; injuries are unchanged (D-0324).
 17. Only a merc in the Infirmary's Patient Job (max 2) loses injuries, one at a time, the worst first, at a WP cost rising with its level (D-0305).
+17a. Each injury healed pays the treatment fee (base + perLevel × level gold); short of it the injury stays filled, the merc in the bed, and heals the first week the fee is paid (D-0662).
 18. Recruits, captives and materials are all tickets with a kind, star, level, leans and text; the player-facing text never says "ticket" (D-0304, D-0466).
 19. A starred lean that applies never yields a skill or quality star below the lean's star; a Material's reveal never yields a star below its inherent star (D-0304, D-0466 items 3, 8). A unit ticket's star is a label: its unit's best skill star may come out lower when a lean misses (D-0464 item 2).
 20. Revealing takes no in-game time, and several reveals can run at once (D-0304).

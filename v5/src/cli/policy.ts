@@ -177,8 +177,13 @@ function peek(s: GameState, at: Target): Choice[] {
 const find = (cs: Choice[], cmd: Command): Choice | undefined => cs.find(c => sameCmd(c.cmd, cmd));
 const byId = (cs: Choice[], id: string): Choice | undefined => cs.find(c => c.id === id);
 const weeklyWages = (s: GameState): number => s.roster.mercs.reduce((a, m) => a + wage(m), 0);
-// D-0662: a sensible player keeps the treatment fee of each injured merc's next heal (it still beds them: staffing is unchanged)
-const feesDue = (s: GameState): number => s.roster.mercs.reduce((a, m) => a + (m.injuries.length ? healFee(m) : 0), 0);
+// D-0662 (E-0250): a sensible player keeps the treatment fee of each Patient's next heal, the mercs in an Infirmary bed (it still beds
+// them: staffing is unchanged); E-0250 r1 kept every injured merc's fee and held gold idle (gold held wk 81-120 1,790 -> 2,453)
+const feesDue = (s: GameState): number => {
+  const inf = s.base.buildings.Infirmary, k = JOBS.Infirmary?.findIndex(j => j.kind === 'patient') ?? -1;
+  const beds = inf && k >= 0 ? inf.jobs[k]?.workers ?? [] : [];
+  return s.roster.mercs.reduce((a, m) => a + (m.injuries.length && beds.includes(m.id) ? healFee(m) : 0), 0);
+};
 export const goldReserve = (s: GameState): number => Math.max(5, HABITS.wageReserveWeeks * weeklyWages(s) + feesDue(s));
 const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
 

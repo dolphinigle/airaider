@@ -1,7 +1,7 @@
 // D-0628: the End week confirmation's content (endWeekSummary) is the Week plan's lanes and warnings and previewWeek's gold and goods,
 // read without changing the state; the text UI prints the same summary.
 import { describe, expect, it } from 'vitest';
-import { endWeekSummary, newGame, previewWeek, weekPlan, type GameState } from '../src/engine';
+import { P, endWeekSummary, healFee, newGame, previewWeek, weekPlan, type GameState } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
 import { endWeekText } from '../src/cli/screens/contracts';
 
@@ -26,7 +26,7 @@ describe('End week summary (D-0628)', () => {
     expect(w.idle).toBe(plan.counts.idle);
     expect(w.idle).toBeGreaterThan(0);
     expect(w.warnings).toEqual(plan.warnings);
-    expect(w.gold).toEqual({ before: e.gold.before, after: e.gold.after, change: e.gold.change, wages: e.wages, income: e.gold.change + e.wages });
+    expect(w.gold).toEqual({ before: e.gold.before, after: e.gold.after, change: e.gold.change, wages: e.wages, income: e.gold.change + e.wages + e.treatment, treatment: e.treatment, treatShort: e.treatShort });
     // each listed good is previewWeek's line; short goods first, then the biggest change
     for (const g of w.goods) {
       const f = e.goods.find(x => x.good === g.good);
@@ -49,5 +49,21 @@ describe('End week summary (D-0628)', () => {
     expect(w.prestige.after - w.prestige.before).toBeCloseTo(w.prestige.change, 6);
     for (const g of w.goods) expect(text).toContain(`  ${g.good}: made`);
     expect(text).toContain('do end yes');
+  });
+  it('D-0662: a heal due this week shows its treatment fee in the expected gold, and one short of gold says so', () => {
+    const s = fixture(), m = s.roster.mercs[2]!, inf = s.base.buildings.Infirmary ??= makeBuilding('Infirmary', 6);
+    inf.jobs[1]!.workers = [m.id];
+    m.injuries = [{ name: 'Fever', attr: 'CON', wp: P.roster.healWpBase + P.roster.healWpPerLevel * m.level, week: 1 }];
+    const fee = healFee(m);
+    s.gold = fee + 50;
+    const w = endWeekSummary(s);
+    expect(w.gold.treatment).toBe(fee);
+    expect(w.gold.change).toBe(w.gold.income - w.gold.wages - fee);
+    expect(endWeekText(s).join('\n')).toContain(`treatment -${fee}`);
+    s.gold = fee - 10;
+    const v = endWeekSummary(s);
+    expect(v.gold.treatment).toBe(0);
+    expect(v.gold.treatShort).toEqual([`${m.name}'s Fever is ready to heal: 10 gold short (treatment ${fee} gold).`]);
+    expect(endWeekText(s).join('\n')).toContain('ready to heal: 10 gold short');
   });
 });

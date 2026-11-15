@@ -629,4 +629,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0660](D-0660-d-0644-as-built-office-table-by-tier-no-seed-for-a-tier-1-yield.md) | D-0644 as built: the office table by tier, no seed for a tier-1 yield, quest fights 2 / 2 / 3 | accepted | claude | 2026-11-15 |
 | [D-0661](D-0661-the-auto-player-moves-a-hand-to-a-need-building-the-xp-moral.md) | The auto-player moves a hand to a need building; the XP, Morale and gold numbers stay (E-0241) | accepted | claude | 2026-11-15 |
 | [D-0662](D-0662-healing-an-injury-costs-gold.md) | Healing an injury costs gold | accepted | designer | 2026-11-15 |
+| [D-0670](D-0670-treatment-fee-how-it-is-charged-and-its-two-numbers.md) | Treatment fee: how it is charged and its two numbers | accepted | claude | 2026-11-15 |
 <!-- index:end -->
