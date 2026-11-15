@@ -21,7 +21,7 @@ import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, pres
 import { starOdds } from '../quest/board';
 import { OFFICE, officeText, payFactor } from '../contracts/index';
 import { awayNow, trainerOutput, trainersOf } from '../base/training';
-import { innSteps, marketSteps, rowMeanStar } from '../roster/index';
+import { INN_SEEK_NODE, innDealSteps, marketSteps, rowMeanStar } from '../roster/index';
 import { choices, step } from '../index';
 
 const EPS = 1e-9;
@@ -94,7 +94,7 @@ function serviceValue(s: GameState, name: string): number {
   const p = projectedState(s);
   switch (name) {
     case 'War Room': return Math.round(starOdds(p) * 100);
-    case 'Inn': return r1(rowMeanStar(innSteps(p)));
+    case 'Inn': return r1(rowMeanStar(innDealSteps(p))); // D-0690: read lower while the Wanted notice names a skill
     case 'Market': return r1(rowMeanStar(marketSteps(p), P.quest.marketRows));
     case 'Training Ground': {
       const away = new Set(awayNow(s)), ts = trainersOf(s).filter(m => !away.has(m.id));
@@ -347,6 +347,8 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
         const extra = nm.specials?.[n.label] ? ` · ${nm.specials[n.label]}` : '';
         return { effect: e('base', `need:${n.item}`, pts, 'points', goods.length ? (durable ? 'lasts' : 'stock') : null), line: `${raisesText(rs)} ${unit}${cond}${extra}` };
       }
+      // D-0690: the Wanted notice's line carries its price (P.quest.innSeekRows)
+      if (n.id === INN_SEEK_NODE && name === 'Inn') return { effect: e('special', 'building', 0, ''), line: `name a skill: every recruit comes with it, the star odds read ${P.quest.innSeekRows} work lower while it is on` };
       if (n.kind === 'special') return { effect: e('special', 'building', 0, ''), line: nm.specials?.[n.label] ?? cap(n.label) };
       const pct = Math.round(P.base.toggleMod * 100);
       return { effect: e('eff', 'building', pct, '%', 'stock'), line: `uses ${list(n.consumes ?? [])}: ${raisesText(rs)}` };

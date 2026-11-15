@@ -9,7 +9,7 @@ import { P } from '../params';
 import { NEED_OF, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp } from '../base/rules';
 import { goodValue, isPrestigeBuilding } from '../base/tree';
-import { applyRosterCommand, canLevelUp, maxHp, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
+import { applyRosterCommand, canLevelUp, innSeek, innSeekOpen, maxHp, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { needFree, outputMult } from '../events/read';
@@ -558,9 +558,12 @@ export function workDoes(s: GameState, name: string): string[] | null {
     ? 'One recruit comes each week the Inn is staffed. More work brings better recruits, never more of them.'
     : "The Trader's work raises the quality of the Unknowns on the stall, never their price or their number.";
   const next = Math.floor(steps) + 1; // the next whole row; between two rows the odds blend, so every bit of work counts (D-0667)
+  // D-0669, D-0690: the Wanted notice's price in the open, beside the odds without it, before it is switched on and while it is
+  const seek = grows && innSeekOpen(s) ? innSeek(s) : undefined, lower = `the odds read ${P.quest.innSeekRows} work lower: ${odds(Math.max(0, steps - P.quest.innSeekRows))}`;
   return [
     what,
     `This week's work ${figText(wp)}: ${odds(steps)}.`,
+    ...(seek === undefined ? [] : seek ? [`Looking for ${seek} (every recruit comes with it): ${lower}.`] : [`Looking for a skill (the Wanted notice): ${lower}.`]),
     ...(next <= top - 1 || grows ? [`At work ${next + 1}: ${odds(next)}. In between, the odds move smoothly.`] : ['This is the best it gets.']),
   ];
 }

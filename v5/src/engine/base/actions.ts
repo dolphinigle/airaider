@@ -4,10 +4,10 @@
 // ids"). Design: base.md, prestige.md, ui-ai.md "Screens".
 
 import { P } from '../params';
-import { BUILDINGS, BUILDING_NAMES, DREADS, JOBS, NEEDS, QUALITY_VALUES, RELIC_SKILLS, RESEARCH, RESEARCH_NODES, SKILL_ATTR, isBattleSkill, type RelicType, type SkillName } from '../data';
+import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, JOBS, NEEDS, QUALITY_VALUES, RELIC_SKILLS, RESEARCH, RESEARCH_NODES, SKILL_ATTR, isBattleSkill, type RelicType, type SkillName } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, RelicSlotRef, Want } from '../types';
 import { pick, seedRng } from '../rng';
-import { dealAsk, effLevel, effLevelText, equipText, traitMorale } from '../roster';
+import { INN_SEEK_NODE, dealAsk, effLevel, effLevelText, equipText, traitMorale } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import { needFree } from '../events/read';
@@ -405,6 +405,12 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
     const on = b.toggles[n.id] !== false;
     out.push({ id: `tog${i + 1}`, label: `Switch ${n.label} ${on ? 'off' : 'on'}`, group: 'toggle', cmd: { t: 'toggle', building: b.name, toggle: n.id, on: !on } });
   });
+  // D-0669, D-0690: the Inn's Wanted notice, once bought: name one skill (sk<n>, by its place in ALL_SKILLS) or stop looking (skx)
+  if (b.name === 'Inn' && act[INN_SEEK_NODE]) {
+    const rows = P.quest.innSeekRows;
+    if (b.seek) out.push({ id: 'skx', label: `Stop looking for ${b.seek} (the star odds come back ${rows} work up)`, group: 'seek', cmd: { t: 'innSeek', skill: null } });
+    ALL_SKILLS.forEach((k, i) => { if (k !== b.seek) out.push({ id: `sk${i + 1}`, label: `Look for ${k} recruits (every recruit comes with ${k}; the star odds read ${rows} work lower)`, group: 'seek', cmd: { t: 'innSeek', skill: k } }); });
+  }
   if (isProduction(b.name)) {
     // D-0549: the dashed "+ Tile" plot buys a tile in place (gold only); painting is the free `paint` command (any tile, any good)
     if (s.base.autoTiles) out.push({ id: 'ta', label: `Switch ${b.name}'s tiles to ${b.auto ? 'Manual' : 'Auto (lowest stock first until its target)'}`, group: 'production', cmd: { t: 'tileMode', building: b.name, auto: !b.auto } });
@@ -725,6 +731,13 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (!b || !activeNodes(s, b)[cmd.toggle]) return err(ev, 'No such toggle.');
       b.toggles[cmd.toggle] = cmd.on;
       return info(ev, `${b.name}: ${treeOf(b.name).find(n => n.id === cmd.toggle)?.label} ${cmd.on ? 'on' : 'off'}.`);
+    }
+    case 'innSeek': { // D-0669, D-0690
+      const b = s.base.buildings.Inn;
+      if (!b || !activeNodes(s, b)[INN_SEEK_NODE]) return err(ev, 'The Inn has no Wanted notice.');
+      if (cmd.skill !== null && !(ALL_SKILLS as readonly string[]).includes(cmd.skill)) return err(ev, `No skill ${cmd.skill}.`);
+      if (cmd.skill) b.seek = cmd.skill; else delete b.seek;
+      return info(ev, cmd.skill ? `Inn: looking for ${cmd.skill} recruits (the star odds read ${P.quest.innSeekRows} work lower).` : 'Inn: no longer looking for a skill.');
     }
     case 'place': { // D-0317 (show only): a building to a plot; a building already there takes the moved one's plot
       const b = s.base.buildings[cmd.building];

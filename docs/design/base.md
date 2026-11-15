@@ -101,7 +101,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 
 - **Library:** Prestige and research open once it is built (D-0300, D-0307).
 - **Infirmary:** the Doctor's output fills each Patient's injury requirement in work points, more for a higher-level merc (D-0305); a Patient also heals slowly with no Doctor ([quests.md](quests.md) Open details). Each injury healed costs a treatment fee in gold (D-0662: base + a part a merc level; short of it the injury waits in the bed); the building's card shows each Patient's fee, "can't pay" when gold is short. Detail: [mercs.md](mercs.md).
-- **War Room** (no Job): output raises the quality of quests offered, not their number; reward targeting at T2; no toggles (D-0300). **Inn:** recruit tickets each staffed week; output raises their quality, not their number (D-0300). **Market:** a small stock sells without a Trader; the Trader opens the full stall and its premium tickets, the late gold sink; output raises the wares' quality, never a discount; selling always works (D-0300, D-0320, D-0329). **Training Ground:** trainer slots with student places ([training.md](training.md), D-0405). **Training Pit:** its Trainee Job (thralls only) gains character XP, the Trainer's output setting how much (D-0300, D-0428); the Trainer's work points also become skill XP in one chosen skill for a captive in training ([training.md](training.md), D-0428). Quest-side detail: [quests.md](quests.md).
+- **War Room** (no Job): output raises the quality of quests offered, not their number; reward targeting at T2; no toggles (D-0300). **Inn:** recruit tickets each staffed week; output raises their quality, not their number (D-0300); its tier-1 Wanted notice names one skill every recruit comes with, at odds read 2 work lower (D-0669, D-0690; [quests.md](quests.md)). **Market:** a small stock sells without a Trader; the Trader opens the full stall and its premium tickets, the late gold sink; output raises the wares' quality, never a discount; selling always works (D-0300, D-0320, D-0329). **Training Ground:** trainer slots with student places ([training.md](training.md), D-0405). **Training Pit:** its Trainee Job (thralls only) gains character XP, the Trainer's output setting how much (D-0300, D-0428); the Trainer's work points also become skill XP in one chosen skill for a captive in training ([training.md](training.md), D-0428). Quest-side detail: [quests.md](quests.md).
 - **Every other upgrade on a quest building only raises effectiveness** (D-0300).
 
 ## Goods
@@ -199,7 +199,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - A goods-for-goods trading building; day labor (D-0308).
 - Storage caps and spoilage (D-0301).
 - Custom Prestige mechanics (a Zoo that collects animals); more Prestige upgrades beyond toggles (D-0300, D-0303).
-- Harder or elite quest unlocks, a second squad, the Inn's role focus, the Training Ground's skill focus, scouting by region, a memorial (D-0300).
+- Harder or elite quest unlocks, a second squad, the Inn's role focus beyond the one named skill (D-0669), the Training Ground's skill focus, scouting by region, a memorial (D-0300).
 - Unique bonuses for the Salon and Zoo, until play finds one (D-0300).
 
 ## Open details

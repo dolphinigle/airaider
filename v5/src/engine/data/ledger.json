@@ -5160,6 +5160,11 @@
    },
    "upgrades": [
     {
+     "kind": "special",
+     "name": "Wanted notice",
+     "tier": 1
+    },
+    {
      "kind": "toggle",
      "name": "Hearth",
      "tier": 2,
