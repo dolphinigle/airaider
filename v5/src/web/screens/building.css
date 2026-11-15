@@ -80,6 +80,7 @@
   background: var(--dark); color: var(--gold-l); border: 1.5px solid var(--edge); font: 700 var(--t-xs) var(--mono); pointer-events: none; }
 .jb-sk-ic { font-size: var(--t-xs); font-family: "Game Emoji", var(--body); }
 .jb-wp { font: 600 var(--t-xs) var(--mono); color: var(--muted); }
+.jb-fee.short { color: var(--bad); } /* D-0662: a Patient whose treatment fee the gold cannot pay */
 .jb-off { display: inline-flex; opacity: .45; filter: grayscale(1); }
 .jb-w.dark .k-slot { opacity: .45; filter: grayscale(1); }
 .jb-picks { display: grid; gap: var(--s1); min-width: min(260px, 100%); }

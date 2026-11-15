@@ -489,7 +489,7 @@ export function stepToasts(events: GameEvent[], before?: GameState | null, after
   [...made].sort((a, b) => b[1] - a[1]).slice(0, 3).forEach(([g, n]) => pushToast({ icon: <GoodIcon good={g} />, n: Math.round(n * 10) / 10, text: cap(g), kind: `made:${g}` }));
   for (const e of events) {
     if (e.t === 'shortage') pushToast({ icon: <GoodIcon good={e.good} />, text: `${cap(e.good)} short`, tone: 'bad', kind: `short:${e.good}` });
-    else if (e.t === 'injury') pushToast({ icon: e.healed ? '💚' : '🩹', text: `${name(e.unit)}: ${e.injury}${e.healed ? ' healed' : ''}`, tone: e.healed ? 'ok' : 'bad' });
+    else if (e.t === 'injury') pushToast({ icon: e.healed ? '💚' : '🩹', text: `${name(e.unit)}: ${e.injury}${e.healed ? ` healed${e.fee ? ` (treatment ${e.fee} gold)` : ''}` : e.short != null ? ` ready to heal: ${e.short} gold short` : ''}`, tone: e.healed ? 'ok' : 'bad' }); // D-0662
     else if (e.t === 'levelUp') pushToast({ icon: '⤒', text: `${name(e.unit)} Lv ${e.level}`, tone: 'ok' });
     else if (e.t === 'find') pushToast({ icon: '✨', text: e.headline, tone: 'gold' });
   }

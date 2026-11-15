@@ -12,7 +12,7 @@ import { ATTRS, JOBS, MOVES, typeLabel, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, 
 import {
   P, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
-  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, type StarUpRow,
+  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, healFee, healFeeText, type StarUpRow,
 } from '../../engine/index';
 import { MOD } from '../../ai/prompts/common';
 import { CLASS_IMG, SKILL_ICON, TYPE_ICON, byId, mercFace, mercImg, mercPlay, pct, r1, type Act, type Mood, type Pose } from '../look';
@@ -277,6 +277,7 @@ function Traits({ s, m }: { s: GameState; m: Merc }) {
       {n > 0 && <span className="mc-injpips" role="img" {...tip(['Injuries', `${n} of ${max}`, `the ${max === 3 ? 'third' : 'last'} one kills`])}>
         ✚ {Array.from({ length: max }, (_, i) => i === max - 1 ? <span key={i} className={`mc-ip skull${i < n ? ' on' : ''}`}>☠</span> : <span key={i} className={`mc-ip${i < n ? ' on' : ''}`} />)}
       </span>}
+      {n > 0 && !m.thrall && !m.captive && <span className={`mc-injfee${s.gold < healFee(m) ? ' short' : ''}`} data-testid="heal-fee" {...tip(['Treatment fee', `${healFee(m)} gold an injury, paid when the Infirmary heals it`, 'short of gold, it waits in the bed'])}>🩹 {healFeeText(s, m)}</span>}
     </div>
   );
 }
