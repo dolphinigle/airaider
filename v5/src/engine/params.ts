@@ -348,6 +348,10 @@ export const P = {
     healPerDoctorWp: 2.5,    // E-0039 r4: a Doctor's output heals this many injury WP a point (1.7–2.8 WP a week against 9–12 benched a fighter 5 weeks an injury)
     healPatientShare: 0.4,   // E-0039 r4 (Claude's reading, ruling d): a Patient heals this share of an injury a week with no Doctor, × the Infirmary's mods
                              // r5: 0.2 → 0.4 (playtest 4: no Doctor among ~30 Strangers, the two best fighters benched 8–13 weeks)
+    // D-0662, D-0670 (E-0250): an injury healed costs base + perLevel × the merc's level in gold (Darkest Dungeon's treatment fee);
+    // short of it the injury waits one step from healed. 15 + 8: Lv 3 39, Lv 12 111; about 100 gold a week late (9% of quest pay),
+    // gold at 120 2,641 -> 1,560, rungs 39.7 -> 38.0, hard's odds 55.5 -> 51.2%; 20 + 10 cost the ladder (35 rungs at 120)
+    healFee: { base: 15, perLevel: 8 },
     ladderStop: [[1, 0.5], [1.5, 0.6], [2, 0.7], [2.5, 0.52], [3, 0.7], [3.5, 0.75], [4, 0.8], [4.5, 0.85], [5, 1]] as [number, number][], // D-0304 / balance.md (v4): stop chance per step; D-0466 item 8: a Material's inherent star only (units have no ladder)
     levelStarCap: [[5, 1], [7, 1.5], [9, 2], [11, 2.5], [13, 3], [15, 3.5], [17, 4], [19, 4.5], [999, 5]] as [number, number][], // D-0299/D-0304: level ≤ n → max quality star
     veryLooksChance: 0.25,   // sketch: a Looks body trait is the Very step (±2 CHA) this often
@@ -588,7 +592,15 @@ export const P = {
                              //   (r7: was 0.3; gates at 48% ended 3 hards in playtest 5, the only hard losses once squad 3 came)
     unknownPairDeal: 3,      // combat.md: an Unknown family deals about 3 Weak/Resist pairs or none
     // balance.md: Inn quality-star rows (v4; the lean budget, D-0472 item 1), % for 1 / 1½ / 2 / 2½ / 3 / 3½ / 4★; row = 1 + the Inn's output above 1 (innRowPerOutput)
-    innRows: [
+innRows: [
+      // D-0668 (the designer, 2026-11-15: "i think 1star should be gone by wp 4, 1.5 by wp 8", a tiny chance of 3★ and up even at one work, rows past 7,
+      // and past the last row the last step repeats, roster starRow): the
+      // common band slides up with work, 3★ and up stay rare; % for 1 / 1½ / 2 / 2½ / 3 / 3½ / 4★, work 1 to 10; between rows the odds blend (D-0667)
+      [54.86, 33, 10, 2, 0.1, 0.03, 0.01], [36.57, 41, 17, 5, 0.3, 0.1, 0.03], [18, 43, 27, 10.6, 1, 0.3, 0.1], [0, 42, 36, 18.8, 2, 1, 0.2],
+      [0, 31.5, 40, 22.5, 4, 1.5, 0.5], [0, 21, 42, 29, 5, 2, 1], [0, 10.5, 42, 36.5, 6, 3.5, 1.5], [0, 0, 41, 45.5, 7.5, 4, 2], [0, 0, 35, 49, 9, 4.5, 2.5], [0, 0, 29, 52.5, 10.5, 5, 3],
+    ] as number[][],
+    // D-0668: the Market's Unknowns keep the old rows (v4's; the Inn's table before D-0668), one row a point of the Trader's work above 1
+    marketRows: [
       [90, 8, 2], [82, 12, 5, 1], [74, 15, 7, 3, 1], [66, 17, 9, 5, 2, 1], [58, 19, 11, 6, 4, 1.5, 0.5], [50, 21, 13, 8, 5, 2, 1], [43, 22, 14, 10, 6, 3.5, 1.5],
     ] as number[][],
     innRecruits: 1,          // balance.md: 1 recruit Stranger per staffed week

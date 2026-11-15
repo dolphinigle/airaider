@@ -8,7 +8,7 @@ import {
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, stockView, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
-  choices, buildingTree, basePlots, tileView,
+  choices, buildingTree, basePlots, tileView, healFeeText,
   assignAdd, buildingKey, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
@@ -33,6 +33,7 @@ const singleJob = (b: BuildingState): boolean => (JOBS[b.name]?.length ?? 0) ===
  */
 function workerText(s: GameState, b: BuildingState, k: number, id: string, gone: Set<string>): string {
   const def = JOBS[b.name]![k]!, m = unit(s, id), off = gone.has(id) ? ' (away)' : '';
+  if (m && def.kind === 'patient') return `${m.name} · ${m.injuries[0] ? `${m.injuries[0].name}, ${healFeeText(s, m)}` : 'healed'}${off}`; // D-0662: the fee in the open
   if (!m || !def.skill) return `${m?.name ?? id}${off}`;
   const lv = r1(trainedLevel(m, def.skill)), eff = r1(effLevel(m, def.skill));
   const wp = def.kind === 'worker' && !off ? ` · ${r1(jobOutput(s, id, b.name, k))} WP` : ''; // an away worker adds nothing this week
@@ -118,7 +119,7 @@ function tileLines(s: GameState, b: BuildingState, cs: Choice[]): string[] {
   if (v.warns.length) out.push(`  ${v.warns.join(' · ')}`);
   out.push('  Production this week:');
   for (const g of v.goods) {
-    const ins = g.inputs.length ? ` · eats ${g.inputs.map(x => `${x.good} ${r1(x.have)}`).join(', ')}` : '';
+    const ins = g.inputs.length ? ` · ${g.ratio ?? 'eats'} (in stock: ${g.inputs.map(x => `${x.good} ${r1(x.have)}`).join(', ')})` : '';
     out.push(`    ${g.good}${g.gateText ? ` [${g.gateText}${g.met ? '' : `; best here ${v.best}`}]` : ''}: ${g.tiles} tile${g.tiles === 1 ? '' : 's'} (+${r1(g.perTile)} a full tile) · +${r1(g.units)} this week · stock ${r1(g.stock)}${g.target != null ? `/${g.target}` : ' (no target)'}${ins}`);
   }
   const ta = cs.find(c => c.cmd.t === 'tileMode');

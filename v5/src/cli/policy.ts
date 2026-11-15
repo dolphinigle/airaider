@@ -25,6 +25,7 @@ import {
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, rationItems, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
+  healFee,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -176,7 +177,14 @@ function peek(s: GameState, at: Target): Choice[] {
 const find = (cs: Choice[], cmd: Command): Choice | undefined => cs.find(c => sameCmd(c.cmd, cmd));
 const byId = (cs: Choice[], id: string): Choice | undefined => cs.find(c => c.id === id);
 const weeklyWages = (s: GameState): number => s.roster.mercs.reduce((a, m) => a + wage(m), 0);
-export const goldReserve = (s: GameState): number => Math.max(5, HABITS.wageReserveWeeks * weeklyWages(s));
+// D-0662 (E-0250): a sensible player keeps the treatment fee of each Patient's next heal, the mercs in an Infirmary bed (it still beds
+// them: staffing is unchanged); E-0250 r1 kept every injured merc's fee and held gold idle (gold held wk 81-120 1,790 -> 2,453)
+const feesDue = (s: GameState): number => {
+  const inf = s.base.buildings.Infirmary, k = JOBS.Infirmary?.findIndex(j => j.kind === 'patient') ?? -1;
+  const beds = inf && k >= 0 ? inf.jobs[k]?.workers ?? [] : [];
+  return s.roster.mercs.reduce((a, m) => a + (m.injuries.length && beds.includes(m.id) ? healFee(m) : 0), 0);
+};
+export const goldReserve = (s: GameState): number => Math.max(5, HABITS.wageReserveWeeks * weeklyWages(s) + feesDue(s));
 const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
 
 // ------------------------------------------------------------ D-0426: Food and the winter halt (a player who reads the forecast)

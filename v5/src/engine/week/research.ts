@@ -95,7 +95,7 @@ function serviceValue(s: GameState, name: string): number {
   switch (name) {
     case 'War Room': return Math.round(starOdds(p) * 100);
     case 'Inn': return r1(rowMeanStar(innSteps(p)));
-    case 'Market': return r1(rowMeanStar(marketSteps(p)));
+    case 'Market': return r1(rowMeanStar(marketSteps(p), P.quest.marketRows));
     case 'Training Ground': {
       const away = new Set(awayNow(s)), ts = trainersOf(s).filter(m => !away.has(m.id));
       return ts.length ? r1(ts.reduce((a, m) => a + P.training.xpPerWp * trainerOutput(s, m), 0) / ts.length) : 0;

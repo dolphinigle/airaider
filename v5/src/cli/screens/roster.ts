@@ -6,6 +6,7 @@ import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
   equipText, fighterView, hungerStatus, levelUpPreview, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
+  healFeeText,
 } from '../../engine/index';
 import { gateText, mercLine, r1, type Render } from './common';
 
@@ -79,7 +80,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     `  Work skills: ${work.map(k => skillRow(m, k)).join(' · ')}`,
     ...starUpLines(s, m), // D-0308, D-0468, D-0474: every skill's next ½★ and its cost (the listed su<k> choices buy it)
     `  Traits: ${m.traits.map(t => `${t.name} (${t.kind}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,
-    `  Injuries: ${m.injuries.map(i => `${i.name} ${i.attr} ${signedTenths(P.roster.injuryAttrTenths)}`).join(', ') || 'none'} (${m.injuries.length}/${P.roster.maxInjuries})`,
+    `  Injuries: ${m.injuries.map(i => `${i.name} ${i.attr} ${signedTenths(P.roster.injuryAttrTenths)}`).join(', ') || 'none'} (${m.injuries.length}/${P.roster.maxInjuries})${m.injuries.length ? ` · ${healFeeText(s, m)} (each injury, paid as it heals)` : ''}`,
     ...slotLines(s, m),
   ];
 }

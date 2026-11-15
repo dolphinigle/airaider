@@ -583,13 +583,14 @@ function pressureTable(runs: SeedRun[], weeks: number): string {
  *  D-0524 (E-0180): and the tuning targets' inputs: at the Morale gate (at), fighters Morale-walled (fw), Job hands and need-chain hands (h, nh),
  *  hungry mercs (hu), wages (wg), gold at the week's end (gold), the goal (gl: 0 none, 1 met, 2 short not of gold, 3 short of gold), starters alive (st), mercs (m).
  *  D-0546 (E-0194): the mercs carrying each unmet-need penalty (un), and the weeks of the Food and Drink leaves (left).
- *  D-0549: gold spent at home (sp), tile and boost gold so far (tg, bg), the production work no tile took and the workers' (uw, rw), the gold wall's depth (gg). */
+ *  D-0549: gold spent at home (sp), tile and boost gold so far (tg, bg), the production work no tile took and the workers' (uw, rw), the gold wall's depth (gg).
+ *  D-0662: treatment fees paid (tr). */
 function dumpRuns(runs: SeedRun[], file: string): void {
   writeFileSync(file, JSON.stringify(runs.map(r => ({
     seed: r.seed, star: r.final.roster.mercs.map(m => unitStar(m)), // D-0632: each merc's best skill star at the end (star growth on or off)
     deaths: r.final.roster.fallen.filter(f => f.cause === 'injury').map(f => f.week), left: r.final.roster.fallen.filter(f => f.cause === 'hunger' || f.cause === 'thirst').map(f => f.week),
     weeks: r.weeks.map(w => ({ w: w.week, o: Object.fromEntries(Object.entries(w.odds).map(([d, x]) => [d, x!.win])), q: w.log.quest?.difficulty ?? null, out: w.log.quest?.outcome ?? null, g: w.gold.quest, r: w.rungs, med: w.world?.med ?? null, band: w.world?.band ?? null,
-      at: Math.round(w.atGate * 1000) / 1000, fw: Math.round(w.fightersWalled * 1000) / 1000, h: w.hands, nh: w.needHands, hu: w.hungry, wg: w.log.wages, gold: w.log.gold,
+      at: Math.round(w.atGate * 1000) / 1000, fw: Math.round(w.fightersWalled * 1000) / 1000, h: w.hands, nh: w.needHands, hu: w.hungry, wg: w.log.wages, tr: w.log.treatment ?? 0, gold: w.log.gold,
       gl: !w.goal ? 0 : !w.goal.short.length ? 1 : w.goal.short.includes('gold') ? 3 : 2, st: w.starters, m: w.log.mercs, un: w.unmet,
       sp: w.goldSpent, tg: w.tileGold, bg: w.boostGold, uw: Math.round(w.unusedWp * 100) / 100, rw: Math.round(w.rawWp * 100) / 100, gg: w.goal?.goldGap ?? null,
       gu: Math.round(w.gateUnused * 100) / 100, mk: w.madeGoods, gs: w.goal?.short.includes('goods') ? { l: w.goal.label, m: w.goal.materials ?? [] } : null })),

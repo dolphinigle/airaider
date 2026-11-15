@@ -29,6 +29,8 @@ export type { PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan } 
 
 export interface WeekPreview {
   wages: number;
+  treatment: number;       // D-0662: the treatment fees the week's healing pays (quest pay not counted, so one short now may still pay)
+  treatShort: string[];    // D-0662: the heals the week leaves unpaid, short of gold (their event lines)
   gold: { before: number; after: number; change: number };
   prestige: { before: number; held: number; change: number; inUse: number; sources: Record<string, number>; details: Record<string, PrestigeDetail[]>; dims: { label: string; eff: number }[] };
   goods: { good: string; before: number; made: number; used: number; net: number; after: number }[];
@@ -50,7 +52,7 @@ export function unmetText(unmet: Record<string, string[]>): string | null {
 
 /** The projected copy previewWeek reads (and week/views.ts, which adds setMorale on it): `away` the squad when the plan is full;
  *  `ranEff` each building's efficiency as this week's work runs (after liftDims, before the recount resets it). */
-export interface HomeProjection { projected: GameState; away: string[]; fed: FedShares; wages: number; ranEff: Record<string, number> }
+export interface HomeProjection { projected: GameState; away: string[]; fed: FedShares; wages: number; treatment: number; treatShort: string[]; ranEff: Record<string, number> }
 /** D-0350: resolve deterministic home work/upkeep on a copy (homeComing, liftDims, home work, the Prestige recount, consumption,
  *  wages); quest rewards and casualties remain unknown. The state passed in is never changed and no s.rng draw reaches it. */
 export function projectHome(s: GameState): HomeProjection {
@@ -63,19 +65,20 @@ export function projectHome(s: GameState): HomeProjection {
   liftDims(projected, away);
   const ranEff: Record<string, number> = {};
   for (const b of Object.values(projected.base.buildings)) ranEff[b.name] = b.eff;
-  runHomeWork(projected, away, ev);
+  const treatment = runHomeWork(projected, away, ev).reduce((a, w) => a + (w.fee ?? 0), 0); // D-0662
   recountPrestige(projected, ev);
   const fed = noFed();
   consumeNeeds(projected, ev, fed);
   const wages = payWages(projected, ev);
-  return { projected, away, fed, wages, ranEff };
+  const treatShort = ev.flatMap(e => (e.t === 'injury' && e.short != null ? [e.text] : []));
+  return { projected, away, fed, wages, treatment, treatShort, ranEff };
 }
 
 /** D-0350: resolve deterministic home work/upkeep on a copy; quest rewards and casualties remain unknown. */
 export function previewWeek(s: GameState): WeekPreview {
-  const { projected, fed, wages } = projectHome(s);
+  const { projected, fed, wages, treatment, treatShort } = projectHome(s);
   return {
-    fed, wages, unmet: unmetByNeed(projected), gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
+    fed, wages, treatment, treatShort, unmet: unmetByNeed(projected), gold: { before: s.gold, after: projected.gold, change: projected.gold - s.gold },
     prestige: { before: s.base.prestige.held, held: projected.base.prestige.held, change: projected.base.prestige.held - s.base.prestige.held, inUse: prestigeInUse(projected), sources: projected.base.prestige.sources, details: projected.base.prestige.sourceDetails ?? {}, dims: projected.base.prestige.entries.filter(e => !e.disabled && e.eff < 1 - 1e-9).map(e => ({ label: e.label, eff: e.eff })) },
     goods: Object.entries(projected.base.flows).filter(([, f]) => f.made > 1e-9 || f.used > 1e-9).sort(([a], [b]) => a.localeCompare(b)).map(([good, f]) => ({
       good, before: s.stock[good] ?? 0, made: f.made, used: f.used, net: f.made - f.used, after: projected.stock[good] ?? 0,
@@ -262,12 +265,12 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     quest: run ? { quest: run.quest.id, title: run.quest.title, outcome: run.result ?? '' } : null,
     bubbles: [], work, made, used, net,
     morale: [...s.roster.mercs, ...s.roster.thralls].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
-    wages, gold: { before: gold0, after: s.gold }, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
+    wages, treatment: work.reduce((a, w) => a + (w.fee ?? 0), 0), gold: { before: gold0, after: s.gold }, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
     events: eventTitles(s),                         // D-0406: this week's events, named on the report
     xp: reportXp(s, away, work, xp0, got, leveled, skillUps), // D-0540: each unit's XP this week and what it did; D-0544: its level-ups; D-0543: its skill-ups
     skillUps,
     rungs: ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : [])), // D-0593: the rungs paid this week, for the popup
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...homeLines, ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
   report.notes = weekNotes(s, report, away, ev.slice(ev0)); // D-0600, D-0607: the week's speakers, one list for the stock lines and the AI (flavor, D-0467)
   s.report = report;
@@ -495,7 +498,7 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     materials: s.roster.materials.length, // D-0427
     relicsPlaced: s.roster.relics.filter(x => x.slot).length,
     goodsMade: Object.values(r.made).reduce((a, b) => a + b, 0), goodsUsed: Object.values(r.used).reduce((a, b) => a + b, 0),
-    stockUnits: Object.values(s.stock).reduce((a, b) => a + b, 0), wages: r.wages,
+    stockUnits: Object.values(s.stock).reduce((a, b) => a + b, 0), wages: r.wages, treatment: r.treatment ?? 0,
     quest: run ? { difficulty: run.quest.difficulty, level: run.quest.level, outcome: run.result ?? '', gold: run.paid ?? run.banked.gold } : null, // D-0600: gold, the rich quest's yardstick
     tally: { ...s.tally },
     events: (s.events?.active ?? []).map(a => a.id), hard: isHardWeek(s),

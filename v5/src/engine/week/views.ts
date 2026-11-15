@@ -9,7 +9,7 @@ import { P } from '../params';
 import { NEED_OF, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp } from '../base/rules';
 import { goodValue, isPrestigeBuilding } from '../base/tree';
-import { applyRosterCommand, canLevelUp, maxHp, pitOutput, skillLevel, wage, xpBar, type XpBar } from '../roster';
+import { applyRosterCommand, canLevelUp, maxHp, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { needFree, outputMult } from '../events/read';
@@ -334,6 +334,7 @@ export interface TileCell extends TileRow { index: number; caption: string; tip:
 /** One good's line in the production summary (the GUI's crop cards): tiles painted, this week's units, stock against target, inputs. */
 export interface TileGood {
   good: string; icon: string; tiles: number; units: number; perTile: number; stock: number; target: number | null; inputs: { good: string; icon: string; have: number }[];
+  ratio: string | null;      // the designer, 2026-11-15 ("should say the ratio"): what a unit eats, "1 flax → 1 linen" (alternatives joined by "or"); null: made from nothing
   gate: number;              // D-0552: the Job skill level its tiles need (1: none)
   gateText: string | null;   // "Cooking 3" (null: no gate)
   met: boolean;              // a present worker meets the gate
@@ -389,6 +390,7 @@ export function tileView(s: GameState, name: string): TileView | null {
     gate: tileGate(name, g), gateText: tileGate(name, g) > 1 && skill ? `${skill} ${tileGate(name, g)}` : null, met: tileGate(name, g) <= 1 || best + 1e-9 >= tileGate(name, g),
     good: g, icon: goodGlyph(g), tiles: plan.tiles.filter(x => x.good === g).length, units: plan.made[g] ?? 0, perTile: tileYield(g, eff, (mods[g] ?? 0) * b.eff * outputMult(s, name)),
     stock: s.stock[g] ?? 0, target: b.targets?.[g] ?? null, inputs: [...new Set(recipesAt(name, g).flat())].map(x => ({ good: x, icon: goodGlyph(x), have: s.stock[x] ?? 0 })),
+    ratio: recipesAt(name, g).length ? `${recipesAt(name, g).map(r => r.map(x => `1 ${x}`).join(' + ')).join(' or ')} → 1 ${g}` : null,
   }));
   const away = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(activeNodes(s, b), wi, name)).filter(id => p.gone.has(id));
   // D-0552: the work left unused and whose: a worker below the lowest gate of the tiles left unworked, else no tile for it
@@ -543,17 +545,19 @@ export const pitXp = (s: GameState): number => Math.round(pitOutput(s) * P.capti
  */
 export function workDoes(s: GameState, name: string): string[] | null {
   if (name !== 'Inn' && name !== 'Market') return null;
-  const wp = buildingKey(s, name).wp, rows = P.quest.innRows;
-  const row = Math.max(0, Math.min(rows.length - 1, Math.floor(wp - 1)));
+  const rows = name === 'Inn' ? P.quest.innRows : P.quest.marketRows; // D-0668: the Market keeps the old table
+  const wp = buildingKey(s, name).wp, top = rows.length, grows = name === 'Inn', steps = Math.max(0, grows ? wp - 1 : Math.min(top - 1, wp - 1));
   const star = (k: number): string => `${1 + Math.floor(k / 2)}${k % 2 ? '½' : ''}★`;
-  const odds = (i: number): string => rows[i]!.map((x, k) => `${star(k)} ${x}%`).join(' · ');
+  const pc = (x: number): string => `${x >= 1 ? Math.round(x * 10) / 10 : Math.round(x * 100) / 100}%`; // a tiny chance keeps two decimals (0.01%), never "0%"
+  const odds = (st: number): string => starRow(st, rows).map((x, k) => (x >= 0.005 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ');
   const what = name === 'Inn'
     ? 'One recruit comes each week the Inn is staffed. More work brings better recruits, never more of them.'
     : "The Trader's work raises the quality of the Unknowns on the stall, never their price or their number.";
+  const next = Math.floor(steps) + 1; // the next whole row; between two rows the odds blend, so every bit of work counts (D-0667)
   return [
     what,
-    `This week's work ${figText(wp)} is row ${row + 1} of ${rows.length}: ${odds(row)}.`,
-    ...(row + 1 < rows.length ? [`At work ${row + 2}, row ${row + 2}: ${odds(row + 1)}.`] : ['This is the best row.']),
+    `This week's work ${figText(wp)}: ${odds(steps)}.`,
+    ...(next <= top - 1 || grows ? [`At work ${next + 1}: ${odds(next)}. In between, the odds move smoothly.`] : ['This is the best it gets.']),
   ];
 }
 

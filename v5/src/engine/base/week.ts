@@ -111,11 +111,19 @@ function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Rec
   return { made, starved };
 }
 
+/** D-0662: the gold an injury's treatment costs when it heals: base + perLevel × the merc's level (P.roster.healFee). */
+export const healFee = (m: Merc): number => Math.round(P.roster.healFee.base + P.roster.healFee.perLevel * m.level);
+/** D-0662: the fee line both UIs show beside an injured merc ("treatment 50 gold", "treatment 50 gold: can't pay"); null with no injury. */
+export const healFeeText = (s: GameState, m: Merc): string | null =>
+  m.injuries.length ? `treatment ${healFee(m)} gold${s.gold < healFee(m) ? ": can't pay" : ''}` : null;
+
 /**
  * D-0305: healing fills a Patient's oldest injury in WP (2 + its level each, balance.md); a healed merc leaves the Job.
  * quests.md Open details (Claude's reading, E-0039 r4): a Patient heals P.roster.healPatientShare of an injury a week with no
  * Doctor, × the Infirmary's mods (tiers, effectiveness, toggles: `mult`); the Doctor adds output × P.roster.healPerDoctorWp
  * (`wp`, shared by the Patients). At 1.7–2.8 WP a week against 9–12 WP an injury, one fight benched a fighter 5 weeks.
+ * D-0662: an injury heals only when the company pays its treatment fee (healFee); short of the gold its WP fills, it stays, the
+ * merc keeps the bed, and it heals the first week the fee can be paid. The line carries the fees paid (`fee`) and the gold short.
  */
 function heal(s: GameState, b: BuildingState, id: string, wp: number, mult: number, ev: GameEvent[]): WorkLine {
   const m = s.roster.mercs.find(u => u.id === id);
@@ -126,9 +134,18 @@ function heal(s: GameState, b: BuildingState, id: string, wp: number, mult: numb
   while (left > EPS && m.injuries.length) {
     const inj = m.injuries[0]!, need = P.roster.healWpBase + P.roster.healWpPerLevel * m.level - inj.wp;
     if (left + EPS >= need) {
+      const fee = healFee(m);
+      if (s.gold < fee) { // D-0662: ready to heal, the fee unpaid: the WP fills, the injury stays
+        inj.wp += Math.max(0, need);
+        line.short = fee - s.gold;
+        ev.push({ t: 'injury', unit: m.id, injury: inj.name, healed: false, fee, short: fee - s.gold, text: `${m.name}'s ${inj.name} is ready to heal: ${fee - s.gold} gold short (treatment ${fee} gold).` });
+        break;
+      }
+      s.gold -= fee;
+      line.fee = (line.fee ?? 0) + fee;
       m.injuries.shift();
-      left -= need;
-      ev.push({ t: 'injury', unit: m.id, injury: inj.name, healed: true, text: `${m.name}'s ${inj.name} is healed.` });
+      left -= Math.max(0, need);
+      ev.push({ t: 'injury', unit: m.id, injury: inj.name, healed: true, fee, text: `${m.name}'s ${inj.name} is healed: treatment ${fee} gold.` });
     } else { inj.wp += left; left = 0; }
   }
   if (!m.injuries.length) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== id);

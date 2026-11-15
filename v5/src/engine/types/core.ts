@@ -94,7 +94,7 @@ export interface StepResult { state: GameState; events: GameEvent[] }
 // ------------------------------------------------------------ the week report (Base report screen, D-0320)
 
 /** What one worker made this week (the report's middle part). */
-export interface WorkLine { unit: string; building: string; job: string; wp: number; made: Record<string, number>; note?: string; skill?: string; trainer?: string; target?: number }
+export interface WorkLine { unit: string; building: string; job: string; wp: number; made: Record<string, number>; note?: string; skill?: string; trainer?: string; target?: number; fee?: number; short?: number } // D-0662: a Patient's treatment fees paid, the gold short of one
 
 export interface WeekReport {
   week: number;                          // the week this reports on
@@ -106,6 +106,7 @@ export interface WeekReport {
   net?: Record<string, number>;          // each good's stock change over the week's resolution: the quest's goods, made, used (absent on an old save's report)
   morale: { unit: string; before: number; after: number; level: number }[]; // Morale/Terror and the level it supports
   wages: number;
+  treatment?: number;                    // D-0662: the treatment fees paid this week (absent on an old save's report)
   gold?: { before: number; after: number }; // gold as the week resolves and after it (absent on an old save's report)
   prestige: { held: number; inUse: number };
   lines: string[];                       // anything else worth a line (level-ups ready, deaths, Inn recruits …)
@@ -175,6 +176,7 @@ export interface WeekLog {
   goodsUsed: number;       // total units used this week (piles: stock above 20 weeks of use)
   stockUnits: number;      // total units in stock after the week
   wages: number;           // gold paid this week (piles: gold above 20 weeks of wages)
+  treatment?: number;      // D-0662: treatment fees paid this week
   quest: { difficulty: string; level: number; outcome: string; gold?: number } | null; // gold: what the quest paid home (D-0600: a rich quest beats the last few)
   tally: Tally;            // the week's progress events (balance.md §2)
   events?: string[];       // D-0406: the ids of this week's events (absent on an old save's line)
