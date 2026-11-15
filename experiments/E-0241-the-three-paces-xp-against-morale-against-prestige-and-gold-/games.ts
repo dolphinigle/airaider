@@ -9,6 +9,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { P } from '../../v5/src/engine/params';
 import { choices, newGame, step } from '../../v5/src/engine/index';
 import { autoPick, boardOdds } from '../../v5/src/cli/policy';
+import { applySets } from '../../v5/src/cli/bench';
 import type { GameEvent, GameState, Merc } from '../../v5/src/engine/types';
 import { BATTLE_SKILLS } from '../../v5/src/engine/data';
 import { supportLevel, xpToNext } from '../../v5/src/engine/roster';
@@ -16,12 +17,7 @@ import { rungsPaid } from '../../v5/src/engine/base/ladder';
 import { prestigeInUse } from '../../v5/src/engine/base/rules';
 
 const arg = (k: string, d: string): string => { const i = process.argv.indexOf(`--${k}`); return i >= 0 ? process.argv[i + 1]! : d; };
-for (const kv of arg('set', '').split(',').filter(Boolean)) {
-  const [path, v] = kv.split('='); const ks = path!.split('.'); let o: any = P;
-  for (const k of ks.slice(0, -1)) { if (!(k in o)) throw new Error(`no P.${path}`); o = o[k]; }
-  if (!(ks.at(-1)! in o)) throw new Error(`no P.${path}`);
-  o[ks.at(-1)!] = JSON.parse(v!);
-}
+applySets(arg('set', '') || undefined); // E-0241: the bench's parser (nested values stay whole)
 interface G { n: number; sec: number[]; clock: number; won: number; taken: number; healed: number }
 interface T {
   seeds: number[]; weeks: number;

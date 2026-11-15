@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 const argv = process.argv.slice(2);
 const bi = argv.indexOf('--bands');
 const bands = (bi >= 0 ? argv[bi + 1] : '1-20,21-40,41-80,81-120').split(',').map(b => b.split('-').map(Number));
-const sets = argv.filter((a, i) => a.includes('=') && i !== bi + 1);
+const sets = argv.filter((a, i) => a.includes('=') && (bi < 0 || i !== bi + 1));
 const pct = x => `${Math.round(100 * x)}%`;
 const r1 = x => (Math.round(10 * x) / 10).toFixed(1);
 const mean = xs => (xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : NaN);
@@ -52,4 +52,15 @@ for (const set of sets) {
   console.log(`  held merc-weeks by the level waited for: ${Object.entries(byLv).sort((p, q) => p[0] - q[0]).map(([l, n]) => `Lv ${l} ${pct(n / tot)}`).join(' · ')} (of ${tot})`);
   const lens = runs.map(x => x.len);
   console.log(`  held runs all: ${runs.length}, median ${med(lens)} wk, mean ${r1(mean(lens))}, <=2 wk ${pct(lens.filter(l => l <= 2).length / Math.max(1, lens.length))}, >=6 wk ${pct(lens.filter(l => l >= 6).length / Math.max(1, lens.length))}; held weeks in runs of 6+: ${pct(lens.filter(l => l >= 6).reduce((a, b) => a + b, 0) / Math.max(1, lens.reduce((a, b) => a + b, 0)))}`);
+}
+// fighters against home mercs by band: mean level, support, weeks a bar (XP flowing), held, frozen
+if (argv.includes('--roles')) for (const set of sets) {
+  const [label, files] = set.split('='); const rows = []; const seen = new Set();
+  for (const f of files.split(',')) for (const r of JSON.parse(readFileSync(f, 'utf8')).pace) { const k = `${r.seed}:${r.w}`; if (!seen.has(k)) { seen.add(k); rows.push(r); } }
+  console.log(`\n${label} by role (fighter = a battle skill)`);
+  for (const [a, b] of bands) {
+    const ms = rows.filter(r => r.w >= a && r.w <= b).flatMap(r => r.m).filter(x => x[10] > 0);
+    const line = xs => { const fl = xs.filter(x => x[9] >= 0 && !x[2] && !x[4]); return `n ${xs.length} Lv ${r1(mean(xs.map(x => x[1])))} support ${r1(mean(xs.map(x => x[7])))} xp/wk ${r1(mean(fl.map(x => x[9])))} wk/bar ${r1(mean(xs.map(x => x[10])) / mean(fl.map(x => x[9])))} held ${pct(mean(xs.map(x => x[3])))} frozen ${pct(mean(xs.map(x => x[4])))}`; };
+    console.log(`  ${`${a}-${b}`.padEnd(8)} fighters: ${line(ms.filter(x => x[8]))} | home: ${line(ms.filter(x => !x[8]))}`);
+  }
 }
