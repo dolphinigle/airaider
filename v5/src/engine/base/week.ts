@@ -4,7 +4,7 @@
 
 import { P } from '../params';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, LEAVE_NEEDS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
-import type { BuildingState, GameEvent, GameState, Merc, PrestigeDetail, TilePlan, WorkLine, Wp } from '../types';
+import type { BuildingState, FlowLine, GameEvent, GameState, Merc, PrestigeDetail, TilePlan, WorkLine, Wp } from '../types';
 import { allUnits, round1 } from '../util';
 import { traitMorale, traitPrestige } from '../roster';
 import { drainMult, needFree, outputMult } from '../events/read';
@@ -29,6 +29,12 @@ const flow = (s: GameState, g: string, key: 'made' | 'used' | 'drawn', n: number
   const f = (s.base.flows[g] ??= { made: 0, used: 0 });
   if (key === 'drawn') { f.drawn = (f.drawn ?? 0) + n; f.used += n; } else f[key] += n;
 };
+/** D-0740: a line of the week's flows beside `flow` (amount + made, − used; 0 with `short`), merged with a line of the same words. */
+const flowLine = (s: GameState, good: string, amount: number, who: string, how: string, short?: string): void => {
+  const ls = (s.base.flowLines ??= []), x = ls.find(l => l.good === good && l.who === who && l.how === how && Math.sign(l.amount) === Math.sign(amount));
+  if (x) { x.amount += amount; if (short) x.short = short; } else ls.push({ good, amount, who, how, ...(short ? { short } : {}) } satisfies FlowLine);
+};
+const plural = (n: number, w: string): string => `${n} ${w}${n === 1 || w.endsWith('s') ? '' : 's'}`;
 
 export { unlockedGoods };
 // ------------------------------------------------------------ step 3: home work
@@ -43,6 +49,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
   const away = [...away0, ...loanedOut(s).filter(u => !away0.includes(u))]; // D-0405: the mercs on a Merc loan are away too (their Job slots idle)
   const ctx = wpCtx(s, away0), gone = ctx.gone, lines: WorkLine[] = []; // ctx.taught: a taught student's home Job idles this week (D-0405)
   s.base.flows = {};
+  s.base.flowLines = [];
   s.base.output = {};
   s.base.wp = {};
   s.base.made = {};
@@ -59,10 +66,15 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
       for (const t of outputToggles(s, b, act)) {
         const extraWp = raw * P.base.toggleMod * b.eff;
         const good = t.consumes!.find(g => (s.stock[g] ?? 0) + EPS >= (P.base.toggleInputShare * extraWp) / goodValue(g));
-        if (!good) { ev.push({ t: 'shortage', good: t.consumes!.join('/'), text: `${name}: ${t.label} did not run (not enough ${t.consumes!.join(' or ')}).` }); continue; }
+        if (!good) {
+          ev.push({ t: 'shortage', good: t.consumes!.join('/'), text: `${name}: ${t.label} did not run (not enough ${t.consumes!.join(' or ')}).` });
+          for (const g of t.consumes!) flowLine(s, g, 0, name, `${t.label} switched on`, `${t.label} did not run: not enough ${t.consumes!.join(' or ')}`);
+          continue;
+        }
         const units = (P.base.toggleInputShare * extraWp) / goodValue(good);
         s.stock[good] = (s.stock[good] ?? 0) - units;
         flow(s, good, 'drawn', units);
+        flowLine(s, good, -units, name, `${t.label} switched on`);
         run += ne[t.id] ?? 1; // D-0292: a toggle adds its mod at its node's efficiency
       }
     }
@@ -98,14 +110,26 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
 function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Record<string, number>; starved: Record<string, string[]> } {
   const made: Record<string, number> = {}, starved: Record<string, string[]> = {};
   if (plan.auto) b.tiles = plan.tiles.map(r => r.good); // the Auto planner's paint stays on the tiles (Manual picks up from it)
+  const tiles: Record<string, number> = {}, hands: Record<string, Set<string>> = {};
   for (const r of plan.tiles) {
     if (!r.good) continue;
-    if (r.state === 'skip' && r.why === 'input' && !starved[r.good]) starved[r.good] = r.needs ?? [];
+    if (r.state === 'skip' && r.why === 'input' && !starved[r.good]) {
+      starved[r.good] = r.needs ?? [];
+      for (const x of r.needs ?? []) flowLine(s, x, 0, b.name, `used to make ${r.good}`, `${r.good} not made: not enough ${(r.needs ?? []).join(' or ')}`);
+    }
     if (r.units <= EPS) continue;
-    for (const x of r.recipe) { s.stock[x] = (s.stock[x] ?? 0) - r.units; flow(s, x, 'drawn', r.units); }
+    for (const x of r.recipe) { s.stock[x] = (s.stock[x] ?? 0) - r.units; flow(s, x, 'drawn', r.units); flowLine(s, x, -r.units, b.name, `used to make ${r.good}`); }
     s.stock[r.good] = (s.stock[r.good] ?? 0) + r.units;
     flow(s, r.good, 'made', r.units);
     add(made, r.good, r.units);
+    add(tiles, r.good, 1);
+    for (const w of r.workers) (hands[r.good] ??= new Set()).add(w);
+  }
+  // D-0740: one line a good made here: "3 Farmers on 4 wheat tiles"
+  const job = jobsOf(b.name).find(j => j.kind === 'worker')?.name;
+  for (const [g, n] of Object.entries(made)) {
+    const k = hands[g]?.size ?? 0;
+    flowLine(s, g, n, b.name, `${k && job ? `${plural(k, job)} on ` : ''}${plural(tiles[g]!, `${g} tile`)}`);
   }
   for (const g of Object.keys(s.stock)) if (Math.abs(s.stock[g]!) < EPS) s.stock[g] = 0;
   return { made, starved };
@@ -441,11 +465,23 @@ export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: FedShares): Re
   for (const [g, c] of Object.entries(cover)) if (c < 1 - EPS) ev.push({ t: 'shortage', good: g, text: `Not enough ${g} for everyone: each gets ${Math.round(c * 100)}% of their share this week.` });
   for (const u of allUnits(s)) { u.needs = {}; if (!u.thrall) u.unmet = Object.keys(P.morale.unmetPenalty); } // a need with no basket is unmet
   if (fed) for (const need of LEAVE_NEEDS) { fed[need] = {}; for (const m of s.roster.mercs) fed[need][m.id] = 0; }
+  const lines = new Map<string, { good: string; amount: number; who: string; need: string; units: number; thrall: boolean; cover: number; wear: boolean }>();
   for (const b of bs) {
-    for (const [g, n] of Object.entries(draws(b))) { const x = n * (cover[g] ?? 1); s.stock[g] = Math.max(0, (s.stock[g] ?? 0) - x); flow(s, g, 'used', x); }
+    for (const [g, n] of Object.entries(draws(b))) {
+      const x = n * (cover[g] ?? 1); s.stock[g] = Math.max(0, (s.stock[g] ?? 0) - x); flow(s, g, 'used', x);
+      // D-0740: the need's line: its building, or the ration drawn while that building is not serving
+      const who = b.ration ? 'Ration' : NEED_BUILDING[b.need as keyof typeof NEED_BUILDING], key = `${g}|${who}|${b.need}|${b.unit.thrall ? 't' : 'm'}`;
+      const l = lines.get(key) ?? { good: g, amount: 0, who, need: b.need, units: 0, thrall: !!b.unit.thrall, cover: cover[g] ?? 1, wear: !isConsumed(g) };
+      l.amount -= x; l.units += 1; lines.set(key, l);
+    }
     if (!b.ration) b.unit.needs[b.need] = needScore(s, b);
     if (fed && !b.unit.thrall && (LEAVE_NEEDS as readonly string[]).includes(b.need)) fed[b.need as LeaveNeed][b.unit.id] = fedShare(b);
     if (!b.unit.thrall && isMet(b)) b.unit.unmet = b.unit.unmet!.filter(n => n !== b.need);
+  }
+  for (const l of lines.values()) {
+    const bname = NEED_BUILDING[l.need as keyof typeof NEED_BUILDING], who = plural(l.units, l.thrall ? 'thrall' : 'merc');
+    const how = `${l.need} for ${who}${l.wear ? ' (wears out slowly)' : ''}${l.who === 'Ration' ? (s.base.buildings[bname] ? `: the ${bname} is not serving` : `: no ${bname}`) : ''}`;
+    flowLine(s, l.good, l.amount, l.who, how, l.cover < 1 - EPS ? `${l.need} for ${who}: each got ${Math.round(l.cover * 100)}% of their share` : undefined);
   }
   const used: Record<string, number> = {};
   for (const [g, f] of Object.entries(s.base.flows)) if (f.used > 0) used[g] = f.used;

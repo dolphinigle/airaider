@@ -111,7 +111,7 @@ function Card({ s, m, f, q, inSquad, sortKey }: { s: GameState; m: Merc; f: Card
   const keyText = sortKey === 'power' ? (m.thrall ? '⛓' : `⚔ ${num(power(s, m))}`) : sortKey === 'level' ? '' // the level is always at the top right (the designer: "it should always show level at to pr ight anyways")
     : f.row?.kind === 'idle' ? 'Idle' : f.row?.kind === 'work' ? f.row.building ?? '' : f.row?.kind === 'rest' ? f.row.building ?? 'Infirmary'
     : f.row?.kind === 'teach' ? 'Teaching' : f.row?.kind === 'study' ? 'Studying' : f.row?.kind === 'quest' ? 'Quest' : f.row?.kind === 'loan' ? 'On loan' : '';
-  const lines = [m.thrall ? `⛓ ${m.name}` : m.name, `Level ${m.level} · ❤ ${num(m.hp)}/${num(maxHp(m))}${q && !m.thrall ? ` · ⚔ ${num(power(s, m))}` : ''}`,
+  const lines = [m.thrall ? `⛓ ${m.name}` : m.name, `Level ${m.level} of ${m.moraleLevel} its ${m.thrall ? 'Terror' : 'Morale'} supports · ❤ ${num(m.hp)}/${num(maxHp(m))}${q && !m.thrall ? ` · ⚔ ${num(power(s, m))}` : ''}`,
     q && inSquad ? '⚔ In the squad' : placeText(m, f.row), ...state, fitLine, what, 'right-click: the card'];
   return (
     <div className={`tcard${held ? ' held' : ''}${q && inSquad ? ' squad' : ''}${away ? ' away' : ''}`} role="button" tabIndex={0} data-testid="tray-card" data-u={m.id}
@@ -121,7 +121,8 @@ function Card({ s, m, f, q, inSquad, sortKey }: { s: GameState; m: Merc; f: Card
       onContextMenu={e => { e.preventDefault(); card.openUnit(m.id); }}>
       <PortraitCard m={m} size="xs" level={false} name={false} dim={away} tip={lines} />
       <span className={`tc-key${idle ? ' idle' : ''}`} data-testid="tray-key" aria-hidden="true">{keyText}</span>
-      <span className="tc-lv" data-testid="tray-lv" aria-hidden="true">{m.level}</span>
+      {/* the designer: "the level at the face card on the right should show 1/5 (eg 5 is the morale cap)": its level / the level its Morale (Terror) supports */}
+      <span className={`tc-lv${m.level >= m.moraleLevel ? ' at' : ''}`} data-testid="tray-lv" aria-hidden="true">{m.level}/{m.moraleLevel}</span>
       <span className="tc-name" aria-hidden="true">{first(m)}</span>
     </div>
   );

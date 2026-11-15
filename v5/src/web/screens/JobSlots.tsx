@@ -11,7 +11,7 @@ import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import type { SkillName } from '../../engine/data/content';
 import { JOBS } from '../../engine/data';
-import { activeNodes, activeSlots, awayIds, effLevelText, healFee, jobOf, jobOutput, skillGlyph, trainedLevel } from '../../engine/index';
+import { activeNodes, activeSlots, awayIds, effLevelText, healFee, jobOf, jobOutput, skillGlyph, starCap, trainedLevel } from '../../engine/index';
 import { findChoice, unitById } from '../look';
 import { StarRow } from '../icons';
 import { Badge, Chip, Popover, PortraitCard, Slot, num, tip, type BadgeSpec } from '../kit';
@@ -63,7 +63,12 @@ function Worker({ s, b, k, id, away, dark, cs, send, compact, hold }: { s: GameS
   // D-0662: a Patient's treatment fee, in the open under the face (red "can't pay" while gold is short of it)
   const fee = j.kind === 'patient' && m?.injuries.length ? healFee(m) : null, cant = fee != null && s.gold < fee;
   const lines = [m?.name ?? id, sk && m ? `${skillGlyph(sk)} ${sk} ${effLevelText(m, sk)}` : j.name, wp != null ? `${num(wp)} work a week` : null, fee != null ? `Treatment ${fee} gold when healed${cant ? ": can't pay" : ''}` : null, away ? 'Away this week: the slot idles' : null, ...dt];
-  const badges: BadgeSpec[] = dark ? [{ kind: 'lock', tip: dt }] : away ? [{ kind: 'away', tip: ['Away this week'] }] : [];
+  // The designer: "for workers assigned to workplace, add icon on their face card in the workplace if their skill on that is at or
+  // exceeding their skill soft cap": the Job's skill at its star's cap (starCap), where it takes only a sliver of XP
+  const st = sk && m ? m.skills[sk] : undefined, capped = j.kind === 'worker' && !!st && st.level >= starCap(st.star);
+  const capTip = capped && sk && st ? [`${sk} is at its limit`, `Lv ${st.level}: a ${st.star}★ skill grows very slowly past Lv ${starCap(st.star)}`, 'another Job, or a lesson in another skill, would teach more'] : [];
+  const badges: BadgeSpec[] = dark ? [{ kind: 'lock', tip: dt }] : away ? [{ kind: 'away', tip: ['Away this week'] }] : capped ? [{ kind: 'capped', tip: capTip }] : [];
+  if (capped) lines.push(...capTip.slice(0, 2));
   const at: DropAt = { building: b.name, job: k, unit: id }, size = compact ? 'xs' : 'sm';
   return (
     <span className={`jb-w${open ? ' open' : ''}${dark ? ' dark' : ''}`} data-testid="job-worker" data-unit={id}>

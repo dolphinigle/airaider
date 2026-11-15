@@ -106,7 +106,10 @@ export function PortraitCard({ m, size = 'sm', level, stars, badges, bars, keyNu
   const showName = name !== false && size !== 'xs';
   const shown = typeof name === 'string' ? name : m.name;
   const cap = size === 'xs' ? 1 : 2, bs = badges ?? [], more = bs.length - cap;
-  const cls = `k-pc ${size} tier${tier}${selected ? ' sel' : ''}${dim ? ' dim' : ''}`;
+  // a half star's frame is half its own star's colour and half the next star's (the designer: "dont use the same for four star and
+  // four and a half... for the half just make their border half purple half gold")
+  const half = tier < 5 && star - Math.floor(star + 1e-9) > 0.25;
+  const cls = `k-pc ${size} tier${tier}${half ? ' half' : ''}${selected ? ' sel' : ''}${dim ? ' dim' : ''}`;
   const card = useContext(UnitCardContext), inAction = useContext(InAction);
   const cardOpen = !!c && c.cmd.t === 'open' && c.cmd.screen === 'merc' && c.cmd.id === m.id; // the popup stands in for the full card's door
   const own = cardOpen && card ? undefined : c && send ? () => send(c) : onClick;
