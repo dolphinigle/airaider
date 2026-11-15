@@ -124,7 +124,8 @@ export interface WeekReport {
   work: WorkLine[];
   made: Record<string, number>;          // goods made, all buildings
   used: Record<string, number>;          // goods consumed (needs, dreads, toggles, recipes)
-  net?: Record<string, number>;          // each good's stock change over the week's resolution: the quest's goods, made, used (absent on an old save's report)
+  net?: Record<string, number>;          // each good's stock change over the week's resolution: the quest's goods, made, used, decayed (absent on an old save's report)
+  decay?: { goods: Record<string, number>; gold: number }; // D-0790: what the week's decay took (in `net` and in the gold before / after already)
   morale: { unit: string; before: number; after: number; level: number }[]; // Morale/Terror and the level it supports
   wages: number;
   treatment?: number;                    // D-0662: the treatment fees paid this week (absent on an old save's report)

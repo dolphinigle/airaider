@@ -1,0 +1,57 @@
+// D-0790: Song of Syx style decay: each week every good in stock and the gold held lose a share (perishable goods more), as the week
+// resolves (step 7e); the Market's tier-4 research slows it 10% a level. In the report, the goods breakdown and the End week preview.
+import { describe, expect, it } from 'vitest';
+import { P, newGame, step } from '../src/engine';
+import type { Command, GameState } from '../src/engine/types';
+import { DECAY_NODE, decayFactor, decayWeek, goldDecay, goodDecay, makeBuilding } from '../src/engine/base';
+import { GOODS } from '../src/engine/data';
+
+const go = (s: GameState, ...cmds: Command[]): GameState => { for (const c of cmds) { const r = step(s, c); if (r.events.some(e => e.t === 'error')) throw new Error(JSON.stringify(r.events)); s = r.state; } return s; };
+
+describe('D-0790: weekly decay', () => {
+  it('a durable good loses goods × stock, a perishable one perishable × stock, the gold floor(gold × rate); a small purse and a debt lose nothing', () => {
+    const s = newGame({ seed: 5 });
+    expect(GOODS.wood!.perishable).toBeFalsy();
+    expect(GOODS.vegetables!.perishable).toBe(true);
+    expect(goodDecay(s, 'wood', 100)).toBeCloseTo(100 * P.base.decay.goods);
+    expect(goodDecay(s, 'vegetables', 100)).toBeCloseTo(100 * P.base.decay.perishable);
+    expect(goldDecay(s, 1000)).toBe(Math.floor(1000 * P.base.decay.gold));
+    expect(goldDecay(s, 99)).toBe(0);
+    expect(goldDecay(s, -50)).toBe(0);
+    s.stock = { wood: 50, vegetables: 20 }; s.gold = 450;
+    const d = decayWeek(s);
+    expect(d.goods.wood).toBeCloseTo(0.5);
+    expect(d.goods.vegetables).toBeCloseTo(0.6);
+    expect(d.gold).toBe(4);
+    expect([s.stock.wood, s.stock.vegetables, s.gold]).toEqual([49.5, 19.4, 446]);
+  });
+
+  it('the Market\'s tier-4 research slows every rate 10% a level, 8 levels at most', () => {
+    const s = newGame({ seed: 5 }), b = makeBuilding('Market', 20);
+    s.base.buildings.Market = b;
+    for (const t of ['t2', 't3', 't4']) b.nodes[t] = 1;
+    b.tier = 4;
+    expect(decayFactor(s)).toBe(1);
+    b.nodes[DECAY_NODE] = 3;
+    expect(decayFactor(s)).toBeCloseTo(0.7);
+    expect(goodDecay(s, 'wood', 100)).toBeCloseTo(0.7);
+    b.nodes[DECAY_NODE] = 8;
+    expect(decayFactor(s)).toBeCloseTo(0.2);
+    b.nodes.t4 = 0; // the node sits under tier 4: without it, no level counts
+    expect(decayFactor(s)).toBe(1);
+  });
+
+  it('the report counts the week\'s decay inside its net and gold; the prepared week still matches its key', () => {
+    let s = newGame({ seed: 5 });
+    s.gold = 900;
+    s = go(s, { t: 'selectQuest', quest: s.quest.board[0]!.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' });
+    expect(s.prep).toBeTruthy();
+    s = go(s, { t: 'goAll' });
+    expect(s.prep).toBeTruthy(); // the copy decayed as the real week did: the key held
+    const r = s.report!;
+    expect(r.decay!.gold).toBeGreaterThan(0);
+    expect(r.gold!.after).toBe(s.gold);
+    for (const [g, n] of Object.entries(r.decay!.goods)) if (!r.made[g] && !r.used[g]) expect(r.net![g] ?? 0).toBeCloseTo(-n); // a good only decaying: its net is the decay
+    expect(Object.keys(r.decay!.goods).length).toBeGreaterThan(0);
+  });
+});

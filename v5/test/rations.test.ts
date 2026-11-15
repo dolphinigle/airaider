@@ -48,8 +48,9 @@ describe('D-0452: the starting stock', () => {
     expect(view.find(r => r.need === 'Food')).toMatchObject({ goods: ['vegetables'], stock: s.stock.vegetables });
     const drink = view.find(r => r.need === 'Drink')!; // Drink: no trait changes the draw (Fat and Skinny eat more or less Food)
     expect(drink).toMatchObject({ goods: ['water'], stock: s.stock.water });
-    expect(drink.change).toBeCloseTo(-draw, 5);
-    expect(drink.weeks).toBe(Math.floor(s.stock.water! / draw + 1e-9));
+    const loss = draw + (s.stock.water! - draw) * P.base.decay.goods; // D-0790: the week's draw, then decay on what is left
+    expect(drink.change).toBeCloseTo(-loss, 5);
+    expect(drink.weeks).toBe(Math.floor(s.stock.water! / loss + 1e-9));
   });
 });
 
@@ -348,7 +349,9 @@ describe('D-0451, D-0452: the stock view (the resource panel, the Stock screens,
     expect(goodsView(s)).toEqual([]);
     s.stock.fruit = 3; // Food beside the vegetables ration: the header is the fruit's, the vegetables named, never counted
     const e = previewWeek(s), food = goodsView(s, e).find(g => g.name === 'Food')!;
-    expect(food).toMatchObject({ total: 3, change: 0, weeks: null, low: false, rations: ['vegetables'] });
+    expect(food).toMatchObject({ total: 3, low: false, rations: ['vegetables'] });
+    expect(food.change).toBeCloseTo(-3 * P.base.decay.perishable, 9); // D-0790: the fruit only decays
+    expect(food.weeks).toBe(Math.floor(1 / P.base.decay.perishable + 1e-9));
     expect(food.goods.map(x => x.good)).toEqual(['fruit']);
     expect(goodsView(s, e).flatMap(g => g.goods).some(x => rationView(s, e).some(r => r.goods.includes(x.good)))).toBe(false);
     // the vegetables running low do not mark the Food header; the fruit running low does, with its own weeks left
