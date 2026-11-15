@@ -49,5 +49,17 @@ export function dealArchetypes(key: string, personality: readonly string[], gend
 export const unitArchetypes = (seed: number, m: Pick<Merc, 'id' | 'traits'>): DealtArchetype[] =>
   dealArchetypes(`${seed}:${m.id}`, m.traits.filter(t => t.kind === 'personality').map(t => t.name), m.traits.find(t => t.kind === 'gender')?.name ?? '');
 
+/** An archetype's own name from any name it goes by ("team mom" → "team mom/dad"); undefined when none matches. */
+export const archetypeName = (word: string): string | undefined => {
+  const w = word.toLowerCase();
+  return ARCHETYPES.find(a => a.name === w || Object.values(a.words ?? {}).includes(w))?.name;
+};
+/** D-0761, D-0785: a unit's voice set (E-0293's ids: the archetype's name in hyphens, then the gender): its `voice` pick, else its first
+ *  archetype; null without either. Looks only: the GUI plays the set's clips. */
+export function voiceSetOf(m: Pick<Merc, 'voice' | 'archetypes' | 'traits'>): string | null {
+  const g = m.traits.find(t => t.kind === 'gender')?.name, a = archetypeName(m.voice ?? m.archetypes?.[0] ?? '');
+  return a && (g === 'man' || g === 'woman') ? `${a.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}--${g}` : null;
+}
+
 /** D-0619: the Persona with the AI off: the first dealt archetype's name, capitalised ('' with no deal). */
 export const fallbackPersona = (deal: readonly DealtArchetype[]): string => (deal[0] ? deal[0].name[0]!.toUpperCase() + deal[0].name.slice(1) : '');

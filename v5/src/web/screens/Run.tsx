@@ -18,10 +18,11 @@ import { memo, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { FightHit, Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
 import { P, attackOf, bestSkill, checkPreview, choices, improvisedText, maxHp, modLabel, nextFight, restClear, styleOf } from '../../engine/index';
-import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, mercImg, pct, stillPose, tokenLabel, type Act, type Pose } from '../look';
+import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, mercImg, pct, stillPose, tokenLabel, unitById, type Act, type Pose } from '../look';
 import { Face, HpBar, Sprite, Stars, preloadArt, preloadUnit } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
 import { sfx } from '../sound';
+import { preloadVoices, speak, speakFace } from '../voice';
 import { ModChips, TypeChips } from './parts';
 import type { ScreenProps } from './props';
 import './run.css';
@@ -45,6 +46,7 @@ interface FightUi { clockAt: number; rate: number | null }
 const TRAVEL_MS = 1000;
 // the stage's motion at 1× (real ms; at 2× and 4× they run 1/√speed as long, so they stay readable while the fight runs faster)
 const WAVE_MS = 520, POP_MS = 900;
+const ATTACK_SHOUT = 0.5;      // D-0785: the share of a merc's attacks it shouts (every one would grate)
 // D-0592: an action's beat, after Darkest Dungeon (real ms at 1×, through anim() like every motion); the fight clock stands still in the hold
 const WINDUP_MS = 90;          // D-0592: the wind-up frame, leaning back
 const STRIKE_MS = 90;          // D-0592: the dash to reach, the bolt's flight; the hit lands at its end (the wave peaks near it)
@@ -299,6 +301,7 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
   const [view, setView] = useState<GameState>(s);            // the state after the last node played out (track, banked)
   const [actors, setActors] = useState<Actor[]>(() => (run0 ? mercActors(first.current) : []));
   useEffect(() => { for (const id of run0?.squad ?? []) preloadUnit(first.current.roster.mercs.find(x => x.id === id)); }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { preloadVoices(actors.filter(a => a.side === 'merc').map(a => a.merc)); }, [actors.length]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { preloadArt(actors.filter(a => a.side === 'foe').flatMap(a => (['idle', 'walk', 'attack', 'hurt'] as Pose[]).map(p => foeImg(a.family ?? '', p, a.boss)))); }, [actors.length]); // eslint-disable-line react-hooks/exhaustive-deps
   const [pops, setPops] = useState<Pop[]>([]);
   const [bolts, setBolts] = useState<Bolt[]>([]);
@@ -482,6 +485,7 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
       }
       // wind-up (the wave starts with it, so it peaks as the hits land)
       patch(e.unit, () => ({ pose: 'windup' }));
+      if (e.side === 'merc' && Math.random() < ATTACK_SHOUT) speak(unitById(s, e.unit), 'attack'); // D-0785
       if (main && motion === 'wave') wave(e.unit, tone);
       await sleep(W);
       // strike
@@ -490,6 +494,8 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
       await sleep(S);
       // impact: the hits, the help, the sound
       setActors(as => as.map(a => (struck.includes(a.id) && !a.down ? { ...a, pose: 'hurt' } : a)));
+      const ow = shown.find(x => !x.h.dodged && unitById(s, x.h.to)); // D-0785: a merc struck cries out (it cuts a shout in)
+      if (ow) speak(unitById(s, ow.h.to), 'hurt', true);
       for (const x of shown) land(x.h, x.onMerc, x.tag);
       for (const x of e.help) {
         if (x.kind === 'heal') { patch(x.to, () => ({ hp: x.hp })); if (fmt(x.amount)) pop(x.to, `+${fmt(x.amount)}`, 'heal'); }
@@ -542,6 +548,7 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
           case 'speech': {
             c.hold = true; // reading time is not fight time (the fight's clock stands still)
             setSpeech({ unit: e.unit, text: e.line, moment: e.moment });
+            speakFace(unitById(s, e.unit), e.moment === 'before' ? 'serious' : 'happy'); // D-0785: the bubble's face
             // D-0565/D-0566: before an encounter (the final fight and bosses included) the speaker holds the serious pose; after it, victory
             patch(e.unit, a => (a.down ? {} : { pose: e.moment === 'before' ? 'serious' : 'celebrate' }));
             say(e.text, 'ai');

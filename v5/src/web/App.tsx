@@ -3,6 +3,7 @@
 // screen moves on (the engine is already on the Reward by then), like v4's fight ghost.
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { speak } from './voice';
 import { aiRequests, choices, newGame, prepPending, step } from '../engine/index';
 import type { Choice, Command, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
@@ -130,6 +131,7 @@ export function App() {
     if (found.length) setFinds(f => [...f, ...found]);
     const said = r.events.filter(e => e.t === 'bark').at(-1);
     setBarkPop(said?.t === 'bark' ? { unit: said.unit, line: said.line, n: Date.now() } : null);
+    if (said?.t === 'bark') speak(r.state.roster.mercs.find(x => x.id === said.unit), said.on === 'gift' ? 'thanks' : said.on, true); // D-0785
     if (r.events.some(e => e.t === 'reveal')) setPull(r.events); // the engine has revealed it all; the screen only presents it
     return r;
   }, [ai]);
@@ -223,7 +225,7 @@ export function App() {
         {trayOn && <Tray s={game} cs={cs} />}
       </main>
       <ToastLayer />
-      {barkPop && (() => { const m = game.roster.mercs.find(x => x.id === barkPop.unit); return m ? <div className="barkpop" key={barkPop.n}><SpeechBubble m={m} line={barkPop.line} testid="bark" /></div> : null; })()}
+      {barkPop && (() => { const m = game.roster.mercs.find(x => x.id === barkPop.unit); return m ? <div className="barkpop" key={barkPop.n}><SpeechBubble m={m} line={barkPop.line} testid="bark" voice={null} /></div> : null; })()}
       {pull && <PullScreen s={game} events={pull} onClose={closePull} />}
       {weekOpen && keyEv && <KeyEventPopup key={keyEv.id} s={game} b={keyEv} cs={cs} send={send} onDone={() => setKeyTick(x => x + 1)} />}{/* D-0603: a key event first */}
       {asking && weekOpen && <EndWeekConfirm s={game} cs={cs} send={send} act={act} onConfirm={confirmEnd} onClose={closeAsk} />}

@@ -7,6 +7,7 @@ import { isBattleSkill, type SkillName } from '../engine/data';
 import { SkillStar, StarRow, type StarSize } from './icons';
 import { tip, type TipLines } from './kit/tip';
 import { useUnitCard } from './kit/portrait';
+import { useSpeakOnShow, type VoiceKey } from './voice';
 import { BATTLE_CM, SKILL_ICON, V3_K, frameClass, initials, isV3, mercFace, mercImg, mercPlay, stillPose, unitCm, type Act, type Mood, type Pose } from './look';
 
 export type Send = (c: Choice) => void;
@@ -34,7 +35,8 @@ export function Profile({ m }: { m: Merc }) {
 }
 
 /** D-0594, D-0598 (the report's look, D-0590): a unit's face with its line to the leader in a speech bubble, the tail at the face. */
-export function SpeechBubble({ m, line, testid }: { m: Merc; line: string; testid?: string }) {
+export function SpeechBubble({ m, line, testid, voice = 'base' }: { m: Merc; line: string; testid?: string; voice?: VoiceKey | null }) {
+  useSpeakOnShow(m, line ? voice : null, `${m.id}:${line}`); // D-0785: the face's sound (a bark plays its own line: null)
   if (!line) return null; // D-0613: a captive has no line
   return <div className="say" data-testid={testid}><Face m={m} big /><p className="sayb">{line}</p></div>;
 }
