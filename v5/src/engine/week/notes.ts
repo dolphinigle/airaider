@@ -137,7 +137,8 @@ function pickNotes(s: GameState, week: number, raw: Raw[]): { notes: ReportNote[
   const held = sorted.filter(n => n.kind === 'held').sort((a, b) => gap(a.who[0]!) - gap(b.who[0]!) || tie(a) - tie(b));
   for (const n of held.slice(0, P.ai.heldSpeakers)) take(n, n.who[0]!);
   const heldMore = held.slice(P.ai.heldSpeakers).map(n => n.who[0]!);
-  for (const id of heldMore) used.add(id); // named on the red line: not again as a speaker
+  // D-0663 (the designer saw three speak of a new standing): a held merc past the speaker is named on the red line and may still speak of
+  // the week's other news; barring them left a big occasion with too few voices in a company with many held mercs
   const [min, max] = P.ai.reportSpeakers as [number, number];
   let others = 0;
   // D-0629: a big occasion (a death, a new standing), the most notable first: up to P.ai.bigSpeakers speak of it, talking together;

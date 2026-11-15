@@ -158,6 +158,18 @@ describe('the week\'s notes (D-0600, D-0607)', () => {
     expect(n).toMatchObject({ unit: m.id, why: 'recovered from a cracked rib' });
     expect(n!.line.length).toBeGreaterThan(0);
   });
+  it('a big occasion is spoken of by up to five, held mercs on the red line among them (D-0629, D-0663)', () => {
+    const { s } = questWeek(300, 100), ms = s.roster.mercs;
+    if (ms.length < 4) throw new Error('fixture: four mercs wanted');
+    const need = P.morale.forLevel[10]!;
+    ms.forEach((h, i) => { h.level = 9; h.morale = need - 1 - i; h.xp = xpToNext(h); }); // every merc held: one speaks of it, the rest are on the red line
+    s.roster.fallen.push({ id: 'gone', name: 'Old Bram', week: s.week, cause: 'injury' } as never);
+    const notes = weekNotes(s, s.report!, [], []); // nobody away: the whole company speaks of it
+    const mourners = notes.filter(n => n.kind === 'death');
+    expect(notes.filter(n => n.kind === 'held')).toHaveLength(1);
+    expect(mourners.length).toBe(Math.min(P.ai.bigSpeakers, ms.length - 1, P.ai.reportMax - 1));
+    expect(mourners.length).toBeGreaterThanOrEqual(3);
+  });
   it('at most one held merc speaks, the closest to their Morale need; the rest share one red line (D-0607, D-0640)', () => {
     const { s, squad } = questWeek(300, 100), hs = s.roster.mercs.slice(0, 4);
     if (hs.length < 4) throw new Error('fixture: four mercs wanted');
@@ -168,7 +180,7 @@ describe('the week\'s notes (D-0600, D-0607)', () => {
     expect(held.map(n => n.unit)).toEqual([hs[0]!.id]);
     expect(notes.slice(0, 1)).toEqual(held);
     expect(s.report!.heldMore).toEqual([hs[1]!.id, hs[2]!.id, hs[3]!.id]);
-    expect(notes.some(n => s.report!.heldMore!.includes(n.unit))).toBe(false);
+    expect(notes.filter(n => n.kind === 'held' && s.report!.heldMore!.includes(n.unit))).toEqual([]); // D-0663: named on the red line, never a second held bubble (they may speak of other news)
     s.phase = 'report'; s.screen = { name: 'report' };
     expect(renderScreen(s, textChoices(s))).toContain(`! 3 more held by Morale: ${hs[1]!.name}, ${hs[2]!.name}, ${hs[3]!.name}`);
   });
