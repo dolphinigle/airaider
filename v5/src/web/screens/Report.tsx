@@ -240,6 +240,8 @@ function newsIcon(l: string): string | null {
   if (/^Prestige \d+ reached: /.test(l)) return '🎁';
   if (/^Contracts: /.test(l)) return '📜';
   if (/^No medicine: /.test(l)) return '🩹';
+  if (/ is healed: treatment \d+ gold\.$/.test(l)) return '💚'; // D-0662: the treatment fee paid
+  if (/ is ready to heal: \d+ gold short/.test(l)) return '🩹'; // ... or short of gold
   return null;
 }
 
@@ -333,8 +335,9 @@ export function Report({ s, cs, send }: ScreenProps) {
   const run = r.quest && s.quest.run?.quest.id === r.quest.quest ? s.quest.run : null;
   const questGold = run ? run.paid ?? run.banked.gold : 0;
   const goldD = r.gold ? r.gold.after - r.gold.before : null;
-  const rest = goldD == null ? 0 : goldD - questGold + r.wages;
-  const goldTip = ['Gold this week', r.gold && `🪙 ${r.gold.before} → ${r.gold.after}`, run && `quest +${num(questGold)}`, `wages −${num(r.wages)}`,
+  const treat = r.treatment ?? 0; // D-0662: treatment fees paid
+  const rest = goldD == null ? 0 : goldD - questGold + r.wages + treat;
+  const goldTip = ['Gold this week', r.gold && `🪙 ${r.gold.before} → ${r.gold.after}`, run && `quest +${num(questGold)}`, `wages −${num(r.wages)}`, treat > 0 && `treatment −${num(treat)}`,
     Math.abs(rest) >= 0.5 && `loans and the rest ${rest > 0 ? '+' : '−'}${num(Math.abs(rest))}`];
 
   // ◆ Prestige held with its change and the gauge (in use hatched, free bright, the next rung as the tick)

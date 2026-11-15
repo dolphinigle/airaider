@@ -11,7 +11,7 @@ import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import type { SkillName } from '../../engine/data/content';
 import { JOBS } from '../../engine/data';
-import { activeNodes, activeSlots, awayIds, effLevelText, jobOf, jobOutput, skillGlyph, trainedLevel } from '../../engine/index';
+import { activeNodes, activeSlots, awayIds, effLevelText, healFee, jobOf, jobOutput, skillGlyph, trainedLevel } from '../../engine/index';
 import { findChoice, unitById } from '../look';
 import { StarRow } from '../icons';
 import { Badge, Chip, Popover, PortraitCard, Slot, num, tip, type BadgeSpec } from '../kit';
@@ -60,7 +60,9 @@ function Worker({ s, b, k, id, away, dark, cs, send, compact, hold }: { s: GameS
   const wp = j.kind === 'worker' && !dark ? jobOutput(s, id, b.name, k) : null;
   const sk = j.skill && m ? j.skill : null;
   const dt = dark ? darkTip(s, b, k) : [];
-  const lines = [m?.name ?? id, sk && m ? `${skillGlyph(sk)} ${sk} ${effLevelText(m, sk)}` : j.name, wp != null ? `${num(wp)} work a week` : null, away ? 'Away this week: the slot idles' : null, ...dt];
+  // D-0662: a Patient's treatment fee, in the open under the face (red "can't pay" while gold is short of it)
+  const fee = j.kind === 'patient' && m?.injuries.length ? healFee(m) : null, cant = fee != null && s.gold < fee;
+  const lines = [m?.name ?? id, sk && m ? `${skillGlyph(sk)} ${sk} ${effLevelText(m, sk)}` : j.name, wp != null ? `${num(wp)} work a week` : null, fee != null ? `Treatment ${fee} gold when healed${cant ? ": can't pay" : ''}` : null, away ? 'Away this week: the slot idles' : null, ...dt];
   const badges: BadgeSpec[] = dark ? [{ kind: 'lock', tip: dt }] : away ? [{ kind: 'away', tip: ['Away this week'] }] : [];
   const at: DropAt = { building: b.name, job: k, unit: id }, size = compact ? 'xs' : 'sm';
   return (
@@ -71,6 +73,7 @@ function Worker({ s, b, k, id, away, dark, cs, send, compact, hold }: { s: GameS
         {sk && m && <SkillBadge skill={sk} level={trainedLevel(m, sk)} />}
       </Slot>
       {wp != null && !compact && <span className="jb-wp" {...tip(['Work a week', `${num(wp)}`])}>{num(wp)}</span>}
+      {fee != null && !compact && <span className={`jb-wp jb-fee${cant ? ' short' : ''}`} data-testid="heal-fee" {...tip(['Treatment fee', `${fee} gold when healed`, cant ? "can't pay: short of gold, the injury waits" : null])}>🪙{num(fee)}{cant ? " can't pay" : ''}</span>}
       {un && !hold?.unit && <button type="button" className="jb-x" aria-label={`Unassign ${m?.name ?? id}`} {...tip([`Unassign ${m?.name ?? id}`], { named: true })} onClick={() => send(un)}>×</button>}
     </span>
   );

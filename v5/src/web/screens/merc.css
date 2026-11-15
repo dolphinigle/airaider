@@ -125,6 +125,8 @@
   font-size: var(--i-md); font-family: "Game Emoji", var(--body); }
 .mc-trait.inj { background: var(--bad-soft); border-color: var(--bad); color: var(--bad); font: 700 var(--t-lg) var(--body); }
 .mc-injpips { display: inline-flex; align-items: center; gap: var(--s1); font: 700 var(--t-sm) var(--body); color: var(--bad); }
+.mc-injfee { font: 600 var(--t-sm) var(--body); color: var(--muted); } /* D-0662: the treatment fee in the open */
+.mc-injfee.short { color: var(--bad); }
 .mc-ip { width: 10px; height: 10px; border-radius: var(--r-pill); border: 1.5px solid var(--bad); }
 .mc-ip.on { background: var(--bad); }
 .mc-ip.skull { width: auto; height: auto; border: 0; font-size: var(--t-sm); opacity: .5; font-family: "Game Emoji", var(--body); }

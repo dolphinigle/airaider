@@ -25,6 +25,7 @@ import {
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, rationItems, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
+  healFee,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -176,7 +177,9 @@ function peek(s: GameState, at: Target): Choice[] {
 const find = (cs: Choice[], cmd: Command): Choice | undefined => cs.find(c => sameCmd(c.cmd, cmd));
 const byId = (cs: Choice[], id: string): Choice | undefined => cs.find(c => c.id === id);
 const weeklyWages = (s: GameState): number => s.roster.mercs.reduce((a, m) => a + wage(m), 0);
-export const goldReserve = (s: GameState): number => Math.max(5, HABITS.wageReserveWeeks * weeklyWages(s));
+// D-0662: a sensible player keeps the treatment fee of each injured merc's next heal (it still beds them: staffing is unchanged)
+const feesDue = (s: GameState): number => s.roster.mercs.reduce((a, m) => a + (m.injuries.length ? healFee(m) : 0), 0);
+export const goldReserve = (s: GameState): number => Math.max(5, HABITS.wageReserveWeeks * weeklyWages(s) + feesDue(s));
 const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
 
 // ------------------------------------------------------------ D-0426: Food and the winter halt (a player who reads the forecast)
