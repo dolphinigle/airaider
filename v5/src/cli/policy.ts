@@ -25,7 +25,7 @@ import {
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, rationItems, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
-  healFee,
+  healFee, innSeekOpen,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -453,7 +453,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? toggleAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? targetAct(s);
+  return prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? toggleAct(s) ?? seekAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -1222,6 +1222,26 @@ function toggleAct(s: GameState): Act | null {
   return null;
 }
 
+/**
+ * D-0669, D-0690: the skill a sensible player names on the Inn's Wanted notice: a built building's merc Job nobody on the roster
+ * (or met at the Inn) can take, in base order (no Doctor with an Infirmary); else, while the squad is short of fighters, the combat
+ * skill the roster holds least; else none (the open table's better odds).
+ */
+function seekWanted(s: GameState): string | null {
+  const units = [...allUnits(s), ...s.roster.met];
+  for (const b of Object.keys(s.base.buildings)) for (const j of JOBS[b] ?? []) if (j.kind === 'worker' && j.skill && j.who !== 'thrall' && !units.some(u => canWork(u, j))) return j.skill;
+  if (!fighterShort(s)) return null;
+  const held = (k: string): number => s.roster.mercs.filter(m => m.battle.some(x => x.skill === k)).length;
+  return (['Melee', 'Ranged', 'Magic', 'Spirit'] as const).reduce((a, k) => (held(k) < held(a) ? k : a));
+}
+/** Name (or switch off) the Inn's Wanted notice to match seekWanted, once it is bought. */
+function seekAct(s: GameState): Act | null {
+  const b = s.base.buildings.Inn;
+  if (!b || !innSeekOpen(s)) return null;
+  const want = seekWanted(s);
+  return (b.seek ?? null) === want ? null : listed(s, { screen: 'building', id: 'Inn' }, { t: 'innSeek', skill: want });
+}
+
 // ------------------------------------------------------------ production tiles (D-0549): focus a building on what is short
 
 /**
@@ -1532,6 +1552,8 @@ function nodeScore(s: GameState, b: string, kind: string, n: { good?: string; it
     case 'tier': return b === 'Dormitory' ? (freeRooms(s) <= 0 ? (roomAtTier(s) ? 55 : handsShort ? 87 : 78) : 30)
       : b === 'Captive Quarters' ? (freeCells(s) <= 0 && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 55 : 20) : staffed ? 35 : 15;
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
+    // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
+    case 'special': return b === 'Inn' && seekWanted(s) ? 50 : b === 'Inn' ? 25 : 15;
     case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now
     case 'toggle': {
       // a need item whose goods sit in stock is Morale for everyone next week, for a small price (E-0039 r2: games, coal,

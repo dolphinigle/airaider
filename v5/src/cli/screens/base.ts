@@ -159,6 +159,11 @@ const BUILDING: Render = s => {
     if (unfitText(s, slot)) out.push(`    ${unfitText(s, slot)}`);
   } // a closed slot prints nothing (ui-language.md section 4: no empty rows); Research lists the slot's node
   if (b.rooms.length) out.push(`  ${b.name === 'Dormitory' ? 'Rooms' : 'Cells'}: ${b.rooms.length} (see ${b.name === 'Dormitory' ? 'dorm' : 'cells'})`);
+  if (b.name === 'Inn' && cs.some(c => c.cmd.t === 'innSeek')) { // D-0669, D-0690: the Wanted notice (its odds are in the work lines above)
+    const seek = b.seek ?? null, ids = cs.filter(c => c.cmd.t === 'innSeek' && (c.cmd as { skill: string | null }).skill).map(c => `${(c.cmd as { skill: string }).skill} ${skillGlyph((c.cmd as { skill: string }).skill)} [${c.id}]`);
+    out.push(`  Wanted notice: ${seek ? `looking for ${seek} ${skillGlyph(seek)}: every recruit comes with it [skx stops]` : 'not looking for a skill'}`);
+    out.push(`    Look for: ${ids.join(' · ')}`);
+  }
   if (b.name === OFFICE) out.push(...officeLines(s).map(l => `  ${l}`)); // D-0644: the office's offers by tier
   if (b.name === YARD) out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a tier)`); // D-0428
   if (b.name === PIT) { // D-0428: the Pit's captive lessons (cpt / cpx choices below)

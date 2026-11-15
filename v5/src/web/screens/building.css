@@ -147,3 +147,6 @@
 .bs-addsl small { color: var(--muted); font-size: var(--t-xs); }
 .bs-addsl.does li { grid-template-columns: 3ch minmax(0, 1fr); }
 .bs-addsl.does .fig { font-family: "Game Emoji", var(--mono); }
+/* D-0690: the Inn's Wanted notice picker: every skill, icon and name, in columns */
+.bs-seekpicks { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); min-width: min(440px, 100%); }
+.bs-seekline { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }

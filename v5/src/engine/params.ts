@@ -606,6 +606,7 @@ innRows: [
     ] as number[][],
     innRecruits: 1,          // balance.md: 1 recruit Stranger per staffed week
     innRowPerOutput: 1,      // D-0300 (sketch, as P.roster.marketRowPerOutput): the Inn's quality-star row rises one a point of its output above 1
+    innSeekRows: 2,          // D-0669, D-0690 (E-0270): while the Inn looks for a skill its star odds read this many points of work lower (never below the first row)
     marketMarkup: 2,         // balance.md: the Market buys at 2 × value, Unknowns and goods alike
     premiumMarkup: 4,        // D-0329 (sketch 3–5×): a premium ticket's price × its value, above the usual markup (the late gold sink)
   },
