@@ -853,7 +853,9 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   // Market replaces day labor; D-0329: the small stock sells without one) (E-0039 r3: at 15 weeks of wages the Trader stayed
   // home while 1.3k gold sat and the goal waited on goods for months); a pile staffs one too (the full stall, premium tickets)
   // B2 (E-0110): a premium ticket the player would buy now (gold past the goal's and a few weeks of wages) puts a Trader to work too
-  if (b === 'Market') return (x.goodsWall && s.gold > HABITS.traderWeeks * wages + x.goalGold) || premiumWanted(s, x.goalGold) ? 91 : s.gold > HABITS.pileWeeks * wages ? 55 : 15;
+  // D-0788: the Market's Unknowns need a Trader: a player who wants bodies (a free room, or short of fighters) and has the gold staffs one too
+  const bodies = (freeRooms(s) > 0 || fighterShort(s)) && s.gold > HABITS.traderWeeks * wages + x.goalGold;
+  if (b === 'Market') return (x.goodsWall && s.gold > HABITS.traderWeeks * wages + x.goalGold) || premiumWanted(s, x.goalGold) || bodies ? 91 : s.gold > HABITS.pileWeeks * wages ? 55 : 15;
   if (b === PIT) return s.roster.pens.length && !HABITS.ignoreOptional ? HABITS.pitSlot : 20; // D-0428: the Trainer's WP are the captives' lessons
   if (b === 'Training Ground') return 20;
   if (b === 'Contracts Office') return copy ? 30 : HABITS.brokerSlot; // D-0508: the board is dealt unstaffed; the Broker only raises the pay (x1.5 at most), a hand worth staffing above a hand that would idle

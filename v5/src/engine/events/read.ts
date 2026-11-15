@@ -43,7 +43,7 @@ export const quietRoad = (s: GameState): boolean => has(s, 'quietRoad');
 /** D-0406 Travelling Merchant: a stall stands this week whether or not the Market does, and it sells without a Trader. */
 export const merchantStall = (s: GameState): boolean => has(s, 'merchant');
 
-/** D-0406: the week's stall after the Market events. Washed-Out Road keeps every other ware (the first, the plain recruit, stays) and drops the premium tickets; the Merchant opens every ware to buy at full size with no Trader. */
+/** D-0406: the week's stall after the Market events. Washed-Out Road keeps every other ware (the first stays) and drops the premium tickets; the Merchant opens every ware to buy at full size with no Trader. */
 export function eventMarket(s: GameState, wares: Ware[]): Ware[] {
   let out = wares;
   if (has(s, 'washedRoad')) {
