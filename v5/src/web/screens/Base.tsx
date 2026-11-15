@@ -8,8 +8,9 @@
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
 import type { BuildingState, Choice, Command, GameEvent, GameState } from '../../engine/types';
 import { BUILDINGS, JOBS } from '../../engine/data';
+import type { SkillName } from '../../engine/data/content';
 import { GoodIcon } from '../GoodIcon';
-import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, awayIds, basePlots, buildCost, buildable, buildingKey, buildingTree, laneOf, costView, eventBanner, relicIn, skillGlyph, slotOpen } from '../../engine/index';
+import { NEED_GLYPH, NEED_OF, RESOURCE_GLYPH, starCap, awayIds, basePlots, buildCost, buildable, buildingKey, buildingTree, laneOf, costView, eventBanner, relicIn, skillGlyph, slotOpen } from '../../engine/index';
 import { buildingImg, byId, findChoice, unitById } from '../look';
 import { Badge, Chip, Drawer, IconBtn, NodeCard, PortraitCard, Slot, num, tip, useNarrow, type BadgeSpec, type NodeState } from '../kit';
 import { EventBannerBox, LibraryGuide } from './common';
@@ -36,6 +37,9 @@ const SCREEN_OF: Record<string, string> = {
 function DragSlot({ s, at, unit, free = 1, label, away, open }: { s: GameState; at: DropAt; unit?: string; free?: number; label: string; away?: boolean; open?: () => void }) {
   const d = useTrayDrag(), mine = !!unit && d.hold?.unit === unit, st = mine ? null : d.state(at);
   const m = unit ? unitById(s, unit) : undefined;
+  // the Job's skill at its star's cap: the 🔝 badge (the designer's note; JobSlots.tsx's Worker shows the same)
+  const job = at !== 'bench' && 'building' in at ? JOBS[at.building]?.[at.job] : undefined, sk = job?.kind === 'worker' ? job.skill : undefined;
+  const skl = sk && m ? m.skills[sk as SkillName] : undefined, capped = !!skl && skl.level >= starCap(skl.star);
   return (
     <Slot state={m ? 'filled' : 'empty'} size="xs" drop={at} unit={unit} label={label} icon={!m && free > 1 ? `+${free}` : undefined}
       lit={st?.lit} dim={st?.dim} over={st?.over} held={mine} onPointerDown={unit ? d.grab(unit, 'job') : undefined}
@@ -44,7 +48,7 @@ function DragSlot({ s, at, unit, free = 1, label, away, open }: { s: GameState; 
         else if (unit) { e.stopPropagation(); d.pick(unit, 'job'); }
         else if (open) { e.stopPropagation(); open(); }
       }}>
-      {m && <PortraitCard m={m} size="xs" level={false} dim={away} badges={away ? [{ kind: 'away', tip: ['Away this week'] }] : undefined} tip={[label]} />}
+      {m && <PortraitCard m={m} size="xs" level={false} dim={away} badges={away ? [{ kind: 'away', tip: ['Away this week'] }] : capped && sk && skl ? [{ kind: 'capped', tip: [`${sk} is at its limit`, `Lv ${skl.level}: a ${skl.star}★ skill grows very slowly past Lv ${starCap(skl.star)}`] }] : undefined} tip={[label]} />}
     </Slot>
   );
 }
