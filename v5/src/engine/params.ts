@@ -45,7 +45,7 @@ export const P = {
     // Fifth offer upgrades are gone: the tier steps carry the count). Placeholders for the balancer.
     byTier: [
       { offers: 1, goodTier: 1, supplyWp: [2, 4], kinds: ['supply'] },
-      { offers: 2, goodTier: 2, supplyWp: [3, 8], kinds: ['supply', 'loan'] },
+      { offers: 2, goodTier: 2, supplyWp: [3, 8], kinds: ['supply', 'loan', 'captive'] }, // E-0240: the Captive buyer at T2 (at T3 the auto-player never reached it in 120 weeks: 65 captives sold to buyers -> 0)
       { offers: 3, goodTier: 3, supplyWp: [4, 12], kinds: ['supply', 'loan', 'relic', 'captive'] },
       { offers: 5, goodTier: 4, supplyWp: [6, 16], kinds: ['supply', 'loan', 'relic', 'captive'] },
     ] as { offers: number; goodTier: number; supplyWp: [number, number]; kinds: string[] }[],
@@ -521,10 +521,11 @@ export const P = {
     // hard at 2.5 read won 85-86% (the target's floor) and its shown odds 40% in bench weeks 41-80 (target 50-62%); at 2.4 won 90-91%,
     // odds 57%, hard 38-55% of the takes by 30-week band (was 13-37%), rungs at 120 39.3 (37.7). Fixed squads: 0.1 of budget is about
     // 10 points of a plain squad's hard odds. Deaths stay near 0 at any budget the won line allows (a rule, not this number: E-0220)
-    // E-0240 (D-0644: easy 2 fights, hard 3): easy 2.7 -> 1.9, hard 2.4 -> 2.9. A fight's foe is the budget's share, so easy's two
-    // fights at 2.7 were each half again an old easy fight (shown odds 94 -> 85%, won 91-93%) and hard's three at 2.4 each two thirds
-    // of an old one (shown odds 52 -> 77%, hard 80% of the takes, gold 1,501 -> 4,457 at week 120)
-    enemyBudget: { easy: 1.9, medium: 2.4, hard: 2.9 } as Record<string, number>,
+    // E-0240 (D-0644: easy 2 fights, hard 3): easy 2.7 -> 1.9, medium 2.4 -> 2.3, hard 2.4 -> 2.8. A fight's foe is the budget's
+    // share, so easy's two fights at 2.7 were each half again an old easy fight (shown odds 94 -> 85%, won 91-93%) and hard's three
+    // at 2.4 each two thirds of an old one (shown odds 52 -> 77%, hard 80% of the takes, gold 1,501 -> 4,457 at week 120); medium's
+    // shown odds sat at 77% (82-84% before) with won on the 90% floor. At 1.9 / 2.3 / 2.8: won 97-100 / 92-94 / 89%, hard odds 53-54%
+    enemyBudget: { easy: 1.9, medium: 2.3, hard: 2.8 } as Record<string, number>,
     bossShare: 1.2,          // D-0604: the boss fight's share of the budget against a normal fight's 1 (was P.fight.bossFightHp 1.4, HP only, the coordinator's ruling on E-0207 for a longer boss fight)
     // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
     // would send): squad 1 read easy 96 / medium 91 / hard 88%, squad 2 96 / 75 / 65, squad 3 88 / 59 / 54 (the founder alone out-fights the table)
