@@ -29,7 +29,7 @@ const SAVE = readFileSync(join(DIR, 'drag.json'), 'utf8');
 
 async function open(viewport, touch = false) {
   const ctx = await browser.newContext({ viewport, hasTouch: touch, isMobile: touch });
-  await ctx.route(u => new globalThis.URL(u).pathname.startsWith('/ai/'), r => r.abort()); // the AI proxy only (not src/ai/)
+  await ctx.route(u => new globalThis.URL(String(u)).pathname.startsWith('/ai/'), r => r.abort()); // the AI proxy only (not src/ai/)
   await ctx.addInitScript(() => { try { localStorage.setItem('airaider.v5.ai', 'off'); } catch { /* */ } });
   page = await ctx.newPage();
   page.on('console', m => { if (m.type() === 'error' && !/ai\/|Failed to load resource/.test(m.text())) errors.push(m.text()); });
