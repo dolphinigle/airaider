@@ -4,7 +4,8 @@
 
 import { createContext, useContext, useRef, useState, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
 import type { Choice, Merc } from '../../engine/types';
-import { unitStar, type LevelGate } from '../../engine/index';
+import { skillGlyph, starCap, unitStar, type LevelGate } from '../../engine/index';
+import type { SkillName } from '../../engine/data/content';
 import { initials, mercImg } from '../look';
 import { StarRow, tierOf } from '../icons';
 import { tip, type TipLines } from './tip';
@@ -97,11 +98,16 @@ function FaceImg({ m }: { m: Pick<Merc, 'name' | 'skills' | 'traits'> }) {
  * whose press only opened the unit's full card) opens the unit card popup on a click; a face with a press of its own, or inside a
  * Slot or button that has one, keeps it and opens the popup on right-click or a press-and-hold, with CARD_HINT in its tip.
  */
-export function PortraitCard({ m, size = 'sm', level, stars, badges, bars, keyNumber, name, selected, dim, c, send, onClick, tip: t, testid }: {
+export function PortraitCard({ m, size = 'sm', level, stars, badges, bars, keyNumber, name, selected, dim, c, send, onClick, tip: t, testid, work }: {
   m: Merc; size?: PortraitSize; level?: number | false; stars?: boolean; badges?: readonly BadgeSpec[]; bars?: PortraitBars; keyNumber?: ReactNode;
   name?: string | false; selected?: boolean; dim?: boolean; c?: Choice; send?: Send; onClick?: () => void; tip?: TipLines; testid?: string;
+  /** A worker's face in its Job place: the Job's skill. The face then carries, inside the photo, the unit's level / the level its
+   *  Morale supports (top left) and the skill's level / its star's cap (bottom), amber at the cap (the designer: "the unit icon
+   *  assigned to workplace ... should show their skill and their skill cap and their level too", "and their level cap too"). */
+  work?: SkillName;
 }) {
   const star = unitStar(m), tier = tierOf(star);
+  const wsk = work ? m.skills[work] : undefined, wcap = wsk ? starCap(wsk.star) : 0;
   const lv = level === false ? null : (level ?? (m.captive ? null : m.level));
   const showName = name !== false && size !== 'xs';
   const shown = typeof name === 'string' ? name : m.name;
@@ -121,6 +127,8 @@ export function PortraitCard({ m, size = 'sm', level, stars, badges, bars, keyNu
     <span className="k-pc-face">
       <FaceImg m={m} />
       {lv != null && size !== 'xs' && <span className="k-pc-lv" aria-hidden="true">{lv}</span>}
+      {work && <span className={`k-pc-wl${m.level >= m.moraleLevel ? ' at' : ''}`} data-testid="work-level" aria-hidden="true">{m.level}/{m.moraleLevel}</span>}
+      {work && <span className={`k-pc-ws${wsk && wsk.level >= wcap ? ' at' : ''}`} data-testid="work-skill" aria-hidden="true">{skillGlyph(work)} {wsk ? `${wsk.level}/${wcap}` : '–'}</span>}
       {bs.length > 0 && <span className="k-corner">{bs.slice(0, cap).map((b, i) => <Badge key={i} kind={b.kind} n={b.n} tip={b.tip} />)}
         {more > 0 && <span className="k-badge b-plain k-more-b" {...tip(bs.slice(cap).map(b => b.tip?.[0] ?? b.kind))}><span className="k-bn">+{more}</span></span>}</span>}
     </span>

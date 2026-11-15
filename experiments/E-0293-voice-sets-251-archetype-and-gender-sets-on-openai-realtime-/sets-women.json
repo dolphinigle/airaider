@@ -2,9 +2,9 @@
  {
   "id": "sweetheart--woman",
   "voice": "coral",
-  "direction": "a sweetheart adult woman: a warm, caring mid-pitch voice, unhurried and tender, a fond smile in every word, fussing over you, then turning firm as a wall when she means it",
+  "direction": "a kind, motherly sweetheart adult woman: gentle and caring, speaking slowly and sweetly, fussing over you like you scraped your knee, then suddenly firm and stubborn when protecting someone",
   "job": [
-   "Of course! I'll take good care of it.",
+   "Of course, sweetheart! But did you eat?",
    "Leave it to me. You go rest."
   ],
   "quest": [
@@ -12,7 +12,7 @@
    "Let's all come home safe. Promise?"
   ],
   "thanks": [
-   "Oh, for me? That's so kind of you.",
+   "Oh, for me? You're such a dear!",
    "Thank you. I'll keep it safe, always."
   ],
   "sounds": {
@@ -24,11 +24,11 @@
    "attack": "Hah!"
   },
   "cues": [
-   "warm and glad, a happy lift on 'Of course!'",
+   "warm and glad, then fussing and worried on 'did you eat?'",
    "gentle but firm, insisting you rest, a caring push",
    "worried, fussing, a little fret on 'okay?'",
    "earnest and pleading, rising hope on 'Promise?'",
-   "touched, a delighted gasp on 'Oh', then warm",
+   "touched, a delighted gasp on 'Oh', then warm and doting",
    "sincere and moved, slowing down on 'always'",
    "a gentle, curious hum, rising at the end",
    "a sweet, happy little laugh",
@@ -41,7 +41,7 @@
  {
   "id": "innocent--woman",
   "voice": "sage",
-  "direction": "an innocent adult woman: a bright, open, wide-eyed voice, every line lifting into an amazed question, trusting and delighted, sincere to the bone, unmistakably a grown woman",
+  "direction": "a pure, naive innocent adult woman: wide-eyed and trusting, every line an amazed question, believing everything you say, sounding delighted and sincere, never once suspicious",
   "job": [
    "Okay! What do I do first?",
    "Really? You trust me with this?"
@@ -80,7 +80,7 @@
  {
   "id": "gentle-giant--woman",
   "voice": "marin",
-  "direction": "a gentle giant adult woman: a deep, slow, warm voice, each word set down gently as if afraid to break it, careful and kind, a low rumbling chuckle under everything",
+  "direction": "a gentle giant adult woman: slow, warm and careful, speaking low and calm like she is afraid of breaking something, kind and shy, with a slow warm chuckle",
   "job": [
    "Okay. I'll be careful with it.",
    "I can carry that. No trouble at all."
@@ -119,7 +119,7 @@
  {
   "id": "team-mom-dad--woman",
   "voice": "marin",
-  "direction": "a team mom adult woman: a full, warm, mature voice, brisk and fussing, scolding in one breath and doting in the next, a busy sigh over everyone's meals and posture",
+  "direction": "a team mom adult woman: the fussing mother of the group, brisk and scolding one moment, doting the next, sighing over your meals, your sleep and your posture",
   "job": [
    "Fine, but you're eating first.",
    "I'll handle it. Now sit up straight."
@@ -158,18 +158,18 @@
  {
   "id": "onee-san--woman",
   "voice": "marin",
-  "direction": "an onee-san adult woman: a smooth, low, mature voice, relaxed and teasing, amused calm with a lazy little laugh behind the words, doting like a big sister, never in a hurry",
+  "direction": "an ara-ara onee-san adult woman: gentle, motherly and teasing, speaking slowly and sweetly with a warm smile in every word, like she is indulging a younger friend",
   "job": [
-   "Sure, sweetie. Leave it to me.",
-   "Hmm, you need me? How cute."
+   "Ara ara, you need me, dear?",
+   "Leave it to big sister, dear."
   ],
   "quest": [
-   "Come along, sweetie. Stay close.",
-   "Don't worry. Big sister's got you."
+   "Ara, so eager. Stay close, dear.",
+   "Don't worry, dear. I've got you."
   ],
   "thanks": [
-   "Aww, for me? How sweet.",
-   "Thank you, sweetie. I'll treasure it."
+   "Ara ara, for me? How sweet.",
+   "Thank you, dear. I'll treasure it."
   ],
   "sounds": {
    "base": "Hmm?",
@@ -180,14 +180,14 @@
    "attack": "Hah."
   },
   "cues": [
-   "easy and doting, stretching 'sweetie' fondly",
-   "teasing, a long amused 'Hmm', a laugh on 'cute'",
-   "calm and fond, like taking your hand",
-   "reassuring, playful and confident",
-   "an amused, fond 'Aww', drawn out",
+   "slow and sweet, a teasing, drawn-out 'Ara ara'",
+   "doting and amused, warm on 'dear'",
+   "an amused 'Ara', then motherly and slow",
+   "reassuring and motherly, a warm smile",
+   "a delighted, slow 'Ara ara', melting",
    "warm and slow, a smile in it",
    "a lazy, amused, drawn-out hum",
-   "a low, knowing little laugh",
+   "a low, knowing, motherly laugh",
    "a mild, disappointed tongue click",
    "an amused, interested 'Oh?'",
    "a short gasp, still composed",
@@ -197,7 +197,7 @@
  {
   "id": "yamato-nadeshiko--woman",
   "voice": "coral",
-  "direction": "a yamato nadeshiko adult woman: a gentle, graceful, polite voice, clear and measured, every word placed with care like a small bow, modest and warm, with steel beneath the grace",
+  "direction": "a yamato nadeshiko adult woman: the ideal graceful lady, polite and modest, speaking slowly and carefully with small bows, gentle and devoted, calm steel underneath",
   "job": [
    "Yes. I will see to it.",
    "Please leave it in my hands."
@@ -236,7 +236,7 @@
  {
   "id": "workaholic--woman",
   "voice": "coral",
-  "direction": "a workaholic adult woman: a crisp, brisk, fast voice, earnest and driven, words clipped by hurry, restless energy, always half thinking about the next task",
+  "direction": "a workaholic adult woman: talking fast and briskly, always in a hurry, earnest and focused, already asking for the next task before finishing this one",
   "job": [
    "Great. What's after this one?",
    "On it. I'll finish it tonight."
@@ -275,7 +275,7 @@
  {
   "id": "earnest-rookie--woman",
   "voice": "sage",
-  "direction": "an earnest rookie adult woman: a bright, eager, slightly too-loud voice, quick and keen, trying hard to sound brave, every line pushed out with full effort, voice cracking with zeal",
+  "direction": "an eager earnest rookie adult woman: too loud and too keen, every line pushed out with full effort, trying hard to sound brave, desperate to prove herself",
   "job": [
    "Yes! I won't let you down!",
    "I can do it! Just watch me!"
@@ -314,7 +314,7 @@
  {
   "id": "idealist--woman",
   "voice": "sage",
-  "direction": "an idealist adult woman: a bright, hopeful, clear voice, warm and earnest, a smile in every word, lines lifting at the end like she believes every good thing about people",
+  "direction": "a starry-eyed idealist adult woman: bright, hopeful and sincere, smiling through every word, sure everyone is good deep down, even the bandits, lines lifting with hope",
   "job": [
    "Sure! It'll help someone, right?",
    "Happy to! Every little bit counts!"
@@ -353,7 +353,7 @@
  {
   "id": "loyal-retainer--woman",
   "voice": "coral",
-  "direction": "a loyal retainer adult woman: a solemn, formal, steady voice, pitched low and measured, crisp diction, grave devotion in every word, as if swearing an oath to her lord each time",
+  "direction": "a loyal retainer adult woman: a sworn knight to her lord, solemn and formal, speaking slowly and solemnly like swearing an oath every time, bowing with each word",
   "job": [
    "As you command, my lord.",
    "It shall be done. Without fail."
@@ -392,7 +392,7 @@
  {
   "id": "hot-blooded--woman",
   "voice": "sage",
-  "direction": "a hot-blooded adult woman: a loud, fiery, full voice, fast and fired up, shouting with passion, every line driven out like a battle cry, burning to charge in",
+  "direction": "a hot-blooded shonen-hero adult woman: SHOUTING with passion, fast and fired up, every line a battle cry, fists clenched, burning to charge in right now",
   "job": [
    "Leave it to me! I'll crush it!",
    "Yeah! Give me the hardest one!"
@@ -431,7 +431,7 @@
  {
   "id": "knight-in-shining-armor--woman",
   "voice": "coral",
-  "direction": "a knight in shining armor adult woman: a clear, noble, confident voice, steady and earnest, ringing with conviction, warm toward the weak and hard as iron toward danger, every line a pledge",
+  "direction": "a knight in shining armor adult woman: noble, brave and earnest, speaking clearly and proudly like a hero in a storybook, warm to the weak, fearless to danger",
   "job": [
    "Gladly. Someone has to do it.",
    "Consider it done, on my honor."
@@ -470,7 +470,7 @@
  {
   "id": "nerd--woman",
   "voice": "sage",
-  "direction": "a nerd adult woman: a quick, bright, excited voice, words tumbling out at double speed, breathless enthusiasm, pitch jumping up the moment anything interesting comes up",
+  "direction": "an otaku nerd adult woman: talking very fast and excitedly, words tumbling over each other, gushing about her favourite thing, pitch jumping up whenever something interesting appears",
   "job": [
    "Ooh, can I take notes on it?",
    "Sure! Wait, is there reading involved?"
@@ -509,7 +509,7 @@
  {
   "id": "dandere--woman",
   "voice": "coral",
-  "direction": "a dandere adult woman: a gentle, hesitant voice, slow to start, a shy pause before each line, short words, but clear and warm and bravely sincere once she does speak",
+  "direction": "a shy dandere adult woman: pausing before she speaks, few words, slow and hesitant, then warm and sincere, like it took courage to say anything at all",
   "job": [
    "...Okay. I can do it.",
    "...Mm. Leave it to me."
@@ -548,7 +548,7 @@
  {
   "id": "shrinking-violet--woman",
   "voice": "sage",
-  "direction": "a shrinking violet adult woman: a light, timid, hesitant voice, starting and stopping, apologizing for existing, trailing off at the ends, nervous but clearly heard",
+  "direction": "a timid shrinking violet adult woman: hesitant and apologetic, starting with 'um', unsure of every word, trailing off at the end, like she wants to disappear",
   "job": [
    "Um, me? Okay. I'll try...",
    "I'll do my best. Sorry."
@@ -587,7 +587,7 @@
  {
   "id": "hajidere--woman",
   "voice": "sage",
-  "direction": "a hajidere adult woman: a friendly, bright voice that flips into flustered stammering the moment feelings come up, nervous laughs, words tripping over each other in embarrassment",
+  "direction": "a blushing hajidere adult woman: friendly and cheerful until feelings come up, then flustered, stammering and talking too fast, laughing nervously from embarrassment",
   "job": [
    "Sure! Happy to help out!",
    "O-oh, you picked me? Okay!"
@@ -626,7 +626,7 @@
  {
   "id": "recluse--woman",
   "voice": "coral",
-  "direction": "a recluse adult woman: an awkward, halting, low voice, flat and reluctant, little sighs between words, clearly in a hurry to be done talking and back in her tent",
+  "direction": "a hikikomori recluse adult woman: awkward and reluctant, short sighs between words, uncomfortable talking to anyone, in a hurry to end the conversation and go back to her tent",
   "job": [
    "Fine. Can I do it alone?",
    "Okay. Just don't watch me."
@@ -665,7 +665,7 @@
  {
   "id": "klutz--woman",
   "voice": "sage",
-  "direction": "a klutz adult woman: a bright, flustered, breathless voice, quick apologetic words, little gasps of panic, sweet and trying so hard, always a beat from tripping, clearly adult",
+  "direction": "a dojikko klutz adult woman: sweet and flustered, apologizing constantly, little panicked gasps like she just tripped, trying so hard, then laughing at herself",
   "job": [
    "Okay! I won't break anything this time!",
    "Sure! Oops. Sorry! Yes, sure!"
@@ -704,7 +704,7 @@
  {
   "id": "doormat--woman",
   "voice": "coral",
-  "direction": "a doormat adult woman: an agreeable, gentle, quick voice, eager to please, saying yes before the question ends, a nervous little laugh tucked in, never once pushing back",
+  "direction": "a pushover doormat adult woman: agreeing to everything before you finish asking, eager to please, nervous little laughs, saying yes and sorry far too often",
   "job": [
    "Sure, okay! No problem at all!",
    "Yes, of course. Whatever you need."
@@ -743,7 +743,7 @@
  {
   "id": "genki--woman",
   "voice": "sage",
-  "direction": "a genki adult woman: an EXCITED, loud, bouncy voice at top energy, fast and breathless, laughing between words, a grown woman bursting with cheer who can't stand still",
+  "direction": "a genki adult woman: LOUD, fast and excited, almost shouting, every line jumping up in pitch, laughing between words, she can barely stand still",
   "job": [
    "Yes! Can I start RIGHT now?",
    "Ooh, fun! Done before lunch!"
@@ -782,7 +782,7 @@
  {
   "id": "deredere--woman",
   "voice": "sage",
-  "direction": "a deredere adult woman: a warm, open, sunny voice, friendly and affectionate, full of happy lilts and exclamations, a laugh always close, delighted to see you every time",
+  "direction": "a lovey-dovey deredere adult woman: openly affectionate and cheerful, happy to see you every time, warm and bubbly, full of exclamations and giggles",
   "job": [
    "Sure thing! Happy to help you!",
    "Of course! Anything for you!"
@@ -821,7 +821,7 @@
  {
   "id": "airhead--woman",
   "voice": "sage",
-  "direction": "an airhead adult woman: a dreamy, light, airy voice, slow and wandering, drifting up into puzzled questions, losing the thread mid-line, sunny and blissfully carefree",
+  "direction": "a spacey airhead adult woman: dreamy and slow, drifting off mid-sentence, confused little 'huh?'s, cheerful and carefree, distracted by birds and clouds",
   "job": [
    "Huh? Oh, okay! What was it again?",
    "Sure! ...Wait, which one?"
@@ -860,7 +860,7 @@
  {
   "id": "gyaru--woman",
   "voice": "sage",
-  "direction": "a gyaru adult woman: a breezy, bright, bored-sounding voice, stretched-out vowels and a valley-girl drawl, confident sing-song lilt, laughing easily, totally doing her own thing",
+  "direction": "a gyaru adult woman: a trendy party girl, casual and sassy, stretching words like 'sooo' and 'like', bored easily, laughing loudly, totally confident",
   "job": [
    "Ugh, fine. Like, how long?",
    "Sure, whatever. I got this."
@@ -899,7 +899,7 @@
  {
   "id": "boisterous-bruiser--woman",
   "voice": "marin",
-  "direction": "a boisterous bruiser adult woman: a big, loud, hearty voice, deep-chested and booming, laughing through her words, rough and jolly, always ready for a brawl and a drink",
+  "direction": "a boisterous bruiser adult woman: big, LOUD and jolly, laughing through her words like a tavern brawler, booming, ready for a fight and a drink",
   "job": [
    "Ha! Easy. What else you got?",
    "Sure! Then the drinks are on you!"
@@ -938,7 +938,7 @@
  {
   "id": "foodie--woman",
   "voice": "coral",
-  "direction": "a foodie adult woman: a jolly, warm, rounded voice, relaxed and chatty, savoring words like a good bite, a fond chuckle, picky and proud about everyone's cooking",
+  "direction": "a foodie adult woman: jolly and chatty, picky about every meal, savoring words like a good bite, proud that she cooks better than anyone",
   "job": [
    "Fine. But I'm cooking tonight.",
    "Sure. Who made lunch? It wasn't great."
@@ -977,7 +977,7 @@
  {
   "id": "showman--woman",
   "voice": "coral",
-  "direction": "a showman adult woman: a loud, theatrical, ringing voice, grand dramatic swoops in pitch and big pauses, playing every line to a crowd, as if a spotlight follows her",
+  "direction": "a showman adult woman: a stage performer, loud and theatrical, big dramatic pauses and sweeping pitch, playing every line to an audience, bowing for applause",
   "job": [
    "At last! A job worthy of me!",
    "Leave it to me. Watch closely!"
@@ -1016,7 +1016,7 @@
  {
   "id": "tomboy--woman",
   "voice": "sage",
-  "direction": "a tomboy adult woman: a blunt, quick, sporty voice, crisp and boyish, cocky energy and a competitive grin you can hear, embarrassed and gruff whenever anyone fusses over her",
+  "direction": "a tomboy adult woman: blunt, quick and sporty, one of the guys, cocky and competitive, turning everything into a race, gruff and embarrassed when fussed over",
   "job": [
    "Easy. Bet I finish first.",
    "Fine. Don't fuss, I got it."
@@ -1055,7 +1055,7 @@
  {
   "id": "tsundere--woman",
   "voice": "coral",
-  "direction": "a tsundere adult woman: quick, sharp and proud, words snapped out with an offended huff, then a flustered stumble and a crack in the voice whenever she has to be nice",
+  "direction": "a tsundere adult woman: quick, sharp and proud, snapping out the words with an offended huff, then flustered and stammering whenever she has to be nice",
   "job": [
    "Fine, I'll do it. Not for you!",
    "Ugh. Leave it to me, then."
@@ -1094,9 +1094,9 @@
  {
   "id": "ojou-sama--woman",
   "voice": "coral",
-  "direction": "an ojou-sama adult woman: a proud, crisp, elegant voice, commanding and high-born, drawn-out vowels and grand phrasing, a haughty 'Ohoho' laugh never far away",
+  "direction": "an ojou-sama adult woman: a haughty rich noble lady, grand and commanding, speaking with elegant drawn-out words, laughing a loud 'Ohoho!', ordering people like servants",
   "job": [
-   "Very well. I shall allow it.",
+   "Ohoho! Very well, I shall allow it.",
    "Hmph! A lady can manage this."
   ],
   "quest": [
@@ -1116,7 +1116,7 @@
    "attack": "Hah!"
   },
   "cues": [
-   "grand and condescending, drawn out",
+   "a loud haughty 'Ohoho!', then grand and condescending",
    "a proud huff, then superior",
    "commanding, then a loud haughty 'Ohoho!'",
    "elegant and impatient, looking down",
@@ -1133,7 +1133,7 @@
  {
   "id": "himedere--woman",
   "voice": "sage",
-  "direction": "a himedere adult woman: a high, whiny, pampered voice, pouting and drawn out, impatient sighs, spoiled to the core, every line demanding that someone else do it for her",
+  "direction": "a himedere adult woman: a spoiled princess, whiny and pouting, dragging out her words, sighing impatiently, demanding to be waited on like royalty",
   "job": [
    "Me? Work? Ugh, fine.",
    "Can't someone else do it?"
@@ -1172,7 +1172,7 @@
  {
   "id": "kamidere--woman",
   "voice": "marin",
-  "direction": "a kamidere adult woman: a slow, low, absolutely certain voice, regal and unhurried, each word handed down like a decree, calm superiority, never once raised",
+  "direction": "a kamidere adult woman: acting like a goddess among mortals, slow, calm and absolutely certain, handing down every word like a royal decree",
   "job": [
    "Very well. Be grateful I agreed.",
    "This is beneath me. Still, I'll do it."
@@ -1211,7 +1211,7 @@
  {
   "id": "narcissist--woman",
   "voice": "coral",
-  "direction": "a narcissist adult woman: a bright, preening, theatrical voice, delighted by the sound of herself, little admiring sighs, fishing for compliments, sulking the instant nobody looks",
+  "direction": "a vain narcissist adult woman: preening and theatrical, delighted with herself, sighing over her own beauty, fishing for compliments, sulking when nobody notices her",
   "job": [
    "Fine. But don't I look tired?",
    "Of course. I make it look easy."
@@ -1250,7 +1250,7 @@
  {
   "id": "proud-warrior--woman",
   "voice": "marin",
-  "direction": "a proud warrior adult woman: a strong, proud, formal voice, low and steady, measured like a vow, fierce pride burning under it, starving for glory and a worthy foe",
+  "direction": "a proud warrior adult woman: fierce and honourable, speaking slowly and proudly like a vow, hungry for glory and a worthy foe",
   "job": [
    "I accept. It will be done well.",
    "Next time, give me a real foe."
@@ -1289,7 +1289,7 @@
  {
   "id": "know-it-all--woman",
   "voice": "coral",
-  "direction": "a know-it-all adult woman: a crisp, precise, lecturing voice, quick and confident, a little superior sigh before every correction, pleased with herself for being right",
+  "direction": "a know-it-all adult woman: lecturing and correcting everyone, speaking crisply with a superior sigh, starting sentences with 'actually', very pleased to be right",
   "job": [
    "Actually, I'd do it differently. Fine.",
    "Sure. You'd only do it wrong."
@@ -1328,7 +1328,7 @@
  {
   "id": "kuudere--woman",
   "voice": "sage",
-  "direction": "a kuudere adult woman: a cool, flat, level voice, unhurried and brief, no warmth on the surface, each word dropped plainly without effort, the feeling hidden far beneath",
+  "direction": "a kuudere adult woman: cool, blunt and emotionless, speaking flatly and briefly, no warmth at all on the surface, every word plain and unhurried",
   "job": [
    "Fine. I'll do it.",
    "Understood. Leave it to me."
@@ -1339,7 +1339,7 @@
   ],
   "thanks": [
    "...Thank you. I'll keep it.",
-   "Hm. It's nice. Thanks."
+   "Hm. It's nice. ...Thanks."
   ],
   "sounds": {
    "base": "Mm.",
@@ -1367,7 +1367,7 @@
  {
   "id": "ice-queen--woman",
   "voice": "marin",
-  "direction": "an ice queen adult woman: a cold, clipped, cool voice, low and precise, every word chilled and final, keeping the whole world at arm's length, not one ounce of warmth",
+  "direction": "an ice queen adult woman: cold, proud and distant, speaking slowly in short clipped words, each one cold and final, keeping everyone at arm's length",
   "job": [
    "I see. It will be done.",
    "Fine. Don't hover."
@@ -1406,7 +1406,7 @@
  {
   "id": "lone-wolf--woman",
   "voice": "marin",
-  "direction": "a loner adult woman: a low, guarded, short voice, dry and wary, few words, clipped and distrustful, plainly wanting everyone to leave her alone",
+  "direction": "a loner adult woman: the edgy lone ranger, guarded and wary, speaking in short clipped words, dry and distrustful, wanting everyone to leave her alone",
   "job": [
    "Fine. I work alone.",
    "I'll handle it. My way."
@@ -1445,7 +1445,7 @@
  {
   "id": "mysterious--woman",
   "voice": "marin",
-  "direction": "a mysterious adult woman: a smooth, low, amused voice, unhurried and knowing, a faint smile in it, letting each word hang a moment as if she knows the ending already",
+  "direction": "a mysterious adult woman: the woman of secrets, calm and amused, speaking slowly, letting each word hang, a knowing smile, as if she already knows how the story ends",
   "job": [
    "Hm. Why me, I wonder?",
    "Of course. I knew you'd ask."
@@ -1484,7 +1484,7 @@
  {
   "id": "paranoid--woman",
   "voice": "marin",
-  "direction": "a paranoid adult woman: a tense, suspicious, edgy voice, quick and wary, words clipped short, pausing to listen for danger, distrusting every kindness offered",
+  "direction": "a paranoid adult woman: suspicious and jumpy, talking fast and low, pausing to listen for danger, sure that every kindness is a trap",
   "job": [
    "Why me? Who sent you?",
    "Fine. But I'm checking everything."
@@ -1523,7 +1523,7 @@
  {
   "id": "jerk--woman",
   "voice": "coral",
-  "direction": "a jerk adult woman: a rude, sharp, quick voice, sneering and impatient, scoffing between words, cutting and mean, never a hint of kindness unless by accident",
+  "direction": "a mean jerk adult woman: rude and impatient, sneering and scoffing at everything, cutting people down, never saying one nice thing on purpose",
   "job": [
    "Ugh. You can't do it yourself?",
    "Fine. You'd only mess it up."
@@ -1562,7 +1562,7 @@
  {
   "id": "grump--woman",
   "voice": "marin",
-  "direction": "a grump adult woman: a gruff, low, gravelly voice, grumbling and short-tempered, a huff before every line, complaining about everything but never letting you down",
+  "direction": "a grumpy old-soul adult woman: gruff and short-tempered, grumbling 'bah' before every line, complaining about everything but always getting it done",
   "job": [
    "Bah. Fine. I'll do it.",
    "Always me. Fine. Again."
@@ -1601,7 +1601,7 @@
  {
   "id": "smug-tease--woman",
   "voice": "sage",
-  "direction": "a smug tease adult woman: a sassy, bright, smug voice, light and lilting, a smirk you can hear, little teasing laughs, loving every flustered reaction she gets",
+  "direction": "a smug, bratty tease adult woman: sassy and mocking, a smirk you can hear, teasing laughs, loving to make you flustered",
   "job": [
    "Aww, you need my help? Sure.",
    "Fine. Watch how it's done."
@@ -1640,7 +1640,7 @@
  {
   "id": "hinedere--woman",
   "voice": "coral",
-  "direction": "a hinedere adult woman: a cool, sneering, condescending voice, crisp and drawn out, a dry scoff before speaking, looking down on everything and everyone, even while she helps",
+  "direction": "a hinedere adult woman: cynical and condescending, looking down on everyone, a dry scoff before speaking, sneering even while she helps",
   "job": [
    "Hm. Beneath me, but fine.",
    "I suppose someone competent should."
@@ -1679,7 +1679,7 @@
  {
   "id": "blunt--woman",
   "voice": "coral",
-  "direction": "a blunt adult woman: a plain, flat, firm voice, direct and steady, nothing sugared at all, every word put down clearly and matter-of-factly, honest to the point of rudeness",
+  "direction": "a blunt adult woman: says exactly what she thinks, speaking plainly and flatly, no tact and no malice, honest to the point of rudeness",
   "job": [
    "Fine. You'd do it badly.",
    "Okay. It's a boring job, though."
@@ -1718,7 +1718,7 @@
  {
   "id": "snob--woman",
   "voice": "coral",
-  "direction": "a snob adult woman: a sniffy, crisp, nasal voice, clipped and dismissive, a disdainful sniff before each line, cultured and cold, treating everyone like hired help",
+  "direction": "a snobbish aristocrat adult woman: sniffy and dismissive, clipped and cold, sniffing before each line, treating everyone like the hired help",
   "job": [
    "Must I? Very well.",
    "Fine. Don't tell my family."
@@ -1757,7 +1757,7 @@
  {
   "id": "bully--woman",
   "voice": "marin",
-  "direction": "a bully adult woman: a coarse, loud, pushy voice, low and rough, sneering laughs, barking every line, looking for someone smaller to shove around",
+  "direction": "a bully adult woman: loud, coarse and pushy, barking every line, mocking laughter, sneering at anyone who looks soft, always looking for someone to shove",
   "job": [
    "Fine. Get out of my way.",
    "Ha. Give it here, then."
@@ -1796,7 +1796,7 @@
  {
   "id": "sourpuss--woman",
   "voice": "coral",
-  "direction": "a sourpuss adult woman: a sour, flat, grumbling voice, low energy, a tired sigh before every line, never pleased with anything, finding the flaw in all good news",
+  "direction": "a sourpuss adult woman: sour and never pleased, low energy, a tired sigh before every line, finding the flaw in all good news",
   "job": [
    "Great. Another job. Fine.",
    "Sure. It'll go wrong, though."
@@ -1835,7 +1835,7 @@
  {
   "id": "queen-bee--woman",
   "voice": "coral",
-  "direction": "a queen bee adult woman: a poised, smooth, confident voice, smiling and sugary with a cutting edge, every word a little too polite, sizing you up as she speaks",
+  "direction": "a mean-girl queen bee adult woman: poised, smiling and sugary sweet, but every word has a cutting edge, sizing you up as she speaks",
   "job": [
    "Of course. I'll show them how.",
    "Fine. Someone has to do it right."
@@ -1874,7 +1874,7 @@
  {
   "id": "sadist--woman",
   "voice": "marin",
-  "direction": "a sadist adult woman: a pleasant, calm, low voice, smooth and amused, a slow delighted chuckle, far too relaxed, savoring each word like she enjoys your discomfort",
+  "direction": "a sadistic do-S adult woman: pleasant and calm, speaking slowly, a delighted chuckle, enjoying other people's discomfort far too much",
   "job": [
    "Of course. This should be fun.",
    "Mm. I'll be very thorough."
@@ -1913,7 +1913,7 @@
  {
   "id": "yandere--woman",
   "voice": "sage",
-  "direction": "a yandere adult woman: a sweet, bright, clingy voice, sing-song and adoring, with a sudden cold, dead flat edge slipping in mid-line, then sugary sweet again",
+  "direction": "a yandere adult woman: sweet, clingy and adoring, sing-song and lovestruck, then suddenly dead cold and possessive mid-line, then sweet again",
   "job": [
    "Anything for you. Only you.",
    "Okay! You won't ask anyone else?"
@@ -1952,7 +1952,7 @@
  {
   "id": "psycho--woman",
   "voice": "sage",
-  "direction": "a psycho adult woman: a giggly, bright, too-cheerful voice, quick and breathless, laughing at the wrong moments, gleeful and unhinged, thrilled by anything that might break",
+  "direction": "an unhinged psycho adult woman: giggly and far too cheerful, talking fast and breathlessly, laughing at the wrong moments, thrilled by violence",
   "job": [
    "Ooh! Can I break something?",
    "Sure! Does it involve smashing?"
@@ -1991,7 +1991,7 @@
  {
   "id": "blood-knight--woman",
   "voice": "marin",
-  "direction": "a blood knight adult woman: a cheerful, strong, eager voice, low and grinning, quick to laugh, lighting up like a festival at any hint of a fight, bored by everything else",
+  "direction": "a battle-junkie blood knight adult woman: cheerful and eager, grinning, laughing at danger, lighting up at any hint of a fight, bored by everything else",
   "job": [
    "Boring. Fine. Any fighting after?",
    "Sure. Then send me somewhere fun."
@@ -2030,7 +2030,7 @@
  {
   "id": "masochist--woman",
   "voice": "sage",
-  "direction": "a masochist adult woman: a cheery, bright, breathy voice, eager and excited, little thrilled gasps, grinning through every line, delighted to be handed the roughest work",
+  "direction": "a masochist adult woman: cheery and excited, gasping with delight at pain, grinning through every line, begging for the hardest, roughest work",
   "job": [
    "Give me the hard one!",
    "The heavy stuff? Yes, please!"
@@ -2069,7 +2069,7 @@
  {
   "id": "affably-evil--woman",
   "voice": "marin",
-  "direction": "an affably evil adult woman: a warm, polite, smooth voice, gracious and calm, kindly and unhurried, impeccable manners with a faint cold steel underneath the courtesy",
+  "direction": "an affably evil villainess adult woman: warm, gracious and perfectly polite, speaking calmly and kindly, with a chilling coldness under the courtesy",
   "job": [
    "Of course. It's my pleasure.",
    "Certainly. I'll handle any trouble."
@@ -2108,7 +2108,7 @@
  {
   "id": "vengeful--woman",
   "voice": "marin",
-  "direction": "a vengeful adult woman: a low, hard, steady voice, slow and cold, each word pressed flat, a grudge simmering under every line, keeping a careful tally of everything",
+  "direction": "a vengeful adult woman: cold and hard, speaking slowly and deliberately, a grudge simmering under every word, remembering every slight",
   "job": [
    "Fine. I'll remember who asked.",
    "I'll do it. Write it down."
@@ -2147,7 +2147,7 @@
  {
   "id": "control-freak--woman",
   "voice": "coral",
-  "direction": "a control freak adult woman: a fussy, brisk, bossy voice, quick and clipped, an exasperated sigh before speaking, wanting everything exactly in its place and exactly on time",
+  "direction": "a control-freak adult woman: bossy and fussy, quick and clipped, an exasperated sigh before speaking, wanting everything done her way and on time",
   "job": [
    "Fine. But we do it my way.",
    "Okay. First, let me make a list."
@@ -2186,7 +2186,7 @@
  {
   "id": "trickster--woman",
   "voice": "sage",
-  "direction": "a trickster adult woman: a playful, light, sly voice, quick and lilting, giggling between words, always sounding like she's hiding a joke or a frog in your boot",
+  "direction": "a trickster prankster adult woman: playful and sly, quick and giggly, always sounding like she's hiding a joke or a prank",
   "job": [
    "Sure! Hehe. Nothing will go wrong.",
    "Me? Okay. Don't check your boots."
@@ -2225,7 +2225,7 @@
  {
   "id": "schemer--woman",
   "voice": "marin",
-  "direction": "a schemer adult woman: a genial, patient, smooth voice, low and warm, unhurried, a thoughtful hum between words, sounding always two moves ahead of you",
+  "direction": "a scheming mastermind adult woman: genial, patient and smiling, speaking slowly and warmly, a thoughtful hum, always two moves ahead",
   "job": [
    "Of course. It suits me fine.",
    "Happy to. Who else is going?"
@@ -2264,7 +2264,7 @@
  {
   "id": "manipulator--woman",
   "voice": "marin",
-  "direction": "a manipulator adult woman: a smooth, agreeable, warm voice, measured and calm, sugar on top and cool calculation underneath, each word chosen to tell you exactly what you want",
+  "direction": "a manipulator adult woman: sweet and agreeable on the surface, telling you exactly what you want to hear, calm and calculating underneath",
   "job": [
    "You're so right. I'll do it.",
    "Of course. Small favor, though?"
@@ -2303,7 +2303,7 @@
  {
   "id": "smug--woman",
   "voice": "coral",
-  "direction": "a smug adult woman: a pleased, smooth, self-satisfied voice, unhurried and lofty, chuckling to herself, utterly sure she's the cleverest woman in any room",
+  "direction": "a smug adult woman: self-satisfied and lofty, chuckling to herself, speaking slowly like she's the cleverest person in the room",
   "job": [
    "Obviously. Who else could?",
    "Easy. I'll explain it later."
@@ -2342,7 +2342,7 @@
  {
   "id": "rogue--woman",
   "voice": "coral",
-  "direction": "a rogue adult woman: a charming, easy, smooth voice, relaxed and playful, a grin in every word and a wink in the tone, eyeing anything that might be worth a coin",
+  "direction": "a charming rogue thief adult woman: easygoing and playful, a grin in every word, flirty and cheeky, eyeing anything worth stealing",
   "job": [
    "Sure. What's in it for me?",
    "Easy work. I'll be quick."
@@ -2381,7 +2381,7 @@
  {
   "id": "flatterer--woman",
   "voice": "coral",
-  "direction": "a flatterer adult woman: a sweet, bright, fawning voice, quick and agreeable, gushing and eager, every word pitched to please whoever is in charge, bowing as she talks",
+  "direction": "a fawning flatterer adult woman: gushing praise, eager and sugary, bowing and scraping, every word meant to please whoever's in charge",
   "job": [
    "Brilliant choice! Of course!",
    "Anything you say. You're so wise."
@@ -2420,7 +2420,7 @@
  {
   "id": "two-faced--woman",
   "voice": "sage",
-  "direction": "a two-faced adult woman: a sweet, bright, chatty voice, honeyed and friendly, then a sly sharp edge slipping in on the gossip, quick and catty",
+  "direction": "a two-faced gossip adult woman: sugary sweet and chatty to your face, then a catty, sly edge when she fishes for gossip",
   "job": [
    "Sure! Happy to help!",
    "Of course! Did anyone else say no?"
@@ -2459,7 +2459,7 @@
  {
   "id": "smooth-talker--woman",
   "voice": "coral",
-  "direction": "a smooth talker adult woman: a smooth, warm, friendly voice, easy and persuasive, a salesman's rhythm with an easy chuckle, always closing a deal with her friend",
+  "direction": "a smooth-talking saleswoman adult woman: warm and friendly, easy and persuasive, calling everyone 'friend', always closing a deal",
   "job": [
    "Sure thing, friend. Good deal.",
    "For you, friend? Anything."
@@ -2498,7 +2498,7 @@
  {
   "id": "heartless-sellsword--woman",
   "voice": "marin",
-  "direction": "a heartless sellsword adult woman: a cold, dry, low voice, flat and businesslike, every word clipped and bored, nothing in it but coin and the next contract",
+  "direction": "a heartless sellsword adult woman: cold, dry and bored, speaking flatly like a business deal, caring about nothing but the coin",
   "job": [
    "Fine. Pay up first.",
    "Half now. Half after."
@@ -2537,7 +2537,7 @@
  {
   "id": "mercenary-professional--woman",
   "voice": "marin",
-  "direction": "a mercenary professional adult woman: a calm, level, low voice, steady and matter-of-fact, plain and unhurried, no feeling either way, all business and no grudges",
+  "direction": "a professional mercenary adult woman: calm, level and matter-of-fact, all business, no feeling either way, the job is the job",
   "job": [
    "Understood. Same rate as before?",
    "Fine. I'll get it done."
@@ -2576,7 +2576,7 @@
  {
   "id": "miser--woman",
   "voice": "coral",
-  "direction": "a miser adult woman: a short, sharp, pinched voice, quick and tight, a grumbling huff about cost, counting every word like a coin she'd rather not spend",
+  "direction": "a stingy miser adult woman: sharp and tight, grumbling about every cost, suspicious about money, counting every coin out loud",
   "job": [
    "How much does it pay?",
    "Fine. Don't waste my supplies."
@@ -2615,7 +2615,7 @@
  {
   "id": "kanedere--woman",
   "voice": "sage",
-  "direction": "a kanedere adult woman: a sweet, sugary, bright voice, honeyed and flirty the moment money comes up, cooling fast when it doesn't, quick and eager for gold",
+  "direction": "a kanedere gold-digger adult woman: sugary and flirty the moment money comes up, cooling instantly when it doesn't, eager and greedy",
   "job": [
    "Ooh, does it pay well?",
    "For a bonus? Sure, sweetie!"
@@ -2654,7 +2654,7 @@
  {
   "id": "freeloader--woman",
   "voice": "coral",
-  "direction": "a freeloader adult woman: an easygoing, lazy, cheerful voice, relaxed and chummy, a lazy laugh, shameless and sweet, always angling for something for nothing",
+  "direction": "a cheerful freeloader adult woman: lazy and chummy, shameless and sweet, always asking for something for nothing, laughing it off",
   "job": [
    "Sure. Can I borrow lunch?",
    "Okay. Do I get paid early?"
@@ -2693,7 +2693,7 @@
  {
   "id": "opportunist--woman",
   "voice": "coral",
-  "direction": "an opportunist adult woman: a friendly, quick, calculating voice, chummy and easy, a sly grin, sizing up who's winning in every single line she says",
+  "direction": "an opportunist adult woman: friendly but calculating, chummy, calling you 'Chief', always checking who's winning before picking a side",
   "job": [
    "Sure, Chief. What's it pay?",
    "Fine, Chief. Who else is in?"
@@ -2732,7 +2732,7 @@
  {
   "id": "slacker--woman",
   "voice": "marin",
-  "direction": "a slacker adult woman: a lazy, drawling, low voice, slow and yawning, half bored, dragging every word out like it costs her, unbothered by absolutely everything",
+  "direction": "a lazy slacker adult woman: drawling slowly, yawning, bored, dragging every word out like it costs effort, dodging every job",
   "job": [
    "Ugh. Do I have to?",
    "Fine. Later, though."
@@ -2771,7 +2771,7 @@
  {
   "id": "laid-back--woman",
   "voice": "coral",
-  "direction": "a laid-back adult woman: a relaxed, warm, easy voice, slow and smiling, an unhurried drawl, cheerful and calm, sure that nothing in the world is worth a hurry",
+  "direction": "a laid-back adult woman: relaxed and easygoing, speaking slowly with a lazy smile, nothing worth hurrying or worrying over",
   "job": [
    "Sure. No rush, right?",
    "Okay. I'll get to it."
@@ -2810,7 +2810,7 @@
  {
   "id": "nemuidere--woman",
   "voice": "marin",
-  "direction": "a nemuidere adult woman: a slow, drowsy, low voice, sleepy and drawn out, a yawn breaking into the words, trailing off, warm and dazed but every word still clear",
+  "direction": "a sleepy nemuidere adult woman: always half asleep, speaking slowly and drowsily, yawning mid-sentence, trailing off, but every word still clear",
   "job": [
    "Mm. Okay. After a nap?",
    "Sure... I'll do it... later."
@@ -2849,7 +2849,7 @@
  {
   "id": "drunkard--woman",
   "voice": "marin",
-  "direction": "a drunkard adult woman: a merry, rumpled, husky voice, slurred and loose, hiccuping laughs, warm and sloppy and cheerful, never more than an arm's reach from a drink",
+  "direction": "a cheerful drunkard adult woman: merry and tipsy, slurring her words, hiccuping, laughing loudly, always reaching for another drink",
   "job": [
    "Sure! After one more drink.",
    "Yeah, yeah. I got it. Hic!"
@@ -2888,7 +2888,7 @@
  {
   "id": "zealot--woman",
   "voice": "coral",
-  "direction": "a zealot adult woman: a fervent, intense, ringing voice, quick and passionate, rising with every word, burning with holy fire, bringing the gods into absolutely everything",
+  "direction": "a religious zealot adult woman: fervent and intense, speaking with burning passion, voice rising like a sermon, bringing the gods into everything",
   "job": [
    "The gods will it. I'll do it.",
    "Gladly. It's holy work."
@@ -2927,7 +2927,7 @@
  {
   "id": "knight-templar--woman",
   "voice": "marin",
-  "direction": "a knight templar adult woman: a stern, hard, certain voice, low and cold, each word a judgment passed, unhurried and absolute, dividing the world into righteous and wicked",
+  "direction": "a fanatic knight templar adult woman: stern and absolutely certain, speaking slowly and coldly, each word a judgment, merciless to the wicked",
   "job": [
    "Understood. It is righteous.",
    "I will do what must be done."
@@ -2966,7 +2966,7 @@
  {
   "id": "crusader--woman",
   "voice": "coral",
-  "direction": "a crusader adult woman: a rousing, strong, ringing voice, fervent and bold, full of devotion and battle joy, every line a call for the faithful to charge",
+  "direction": "a holy crusader adult woman: rousing and devout, speaking like a battle sermon, bold and loud, rallying the faithful to charge",
   "job": [
    "For the faith, I'll do it.",
    "Gladly. Every task serves."
@@ -3005,18 +3005,18 @@
  {
   "id": "saint--woman",
   "voice": "coral",
-  "direction": "a saint adult woman: a gentle, serene, warm voice, calm and kind, unhurried, an earthy little laugh tucked into it, truly caring how everyone is doing",
+  "direction": "a holy saint adult woman: gentle and serene, speaking slowly and kindly, truly caring, a little earthy laugh, blessing everyone she meets",
   "job": [
-   "Of course. Happy to help.",
-   "Gladly. But are you well?"
+   "Of course. Bless you for asking.",
+   "Gladly. But are you well, dear?"
   ],
   "quest": [
-   "Let's go together. Be careful.",
-   "I'm with you. Stay safe."
+   "Let's go together. The gods keep us.",
+   "I'm with you. I'll pray for us."
   ],
   "thanks": [
-   "Oh, how lovely. Thank you.",
-   "Bless you. You're very kind."
+   "Oh, how lovely. Bless you.",
+   "Thank you. You're very kind."
   ],
   "sounds": {
    "base": "Mm?",
@@ -3027,10 +3027,10 @@
    "attack": "Hah!"
   },
   "cues": [
-   "serene and warm, a gentle smile",
+   "serene and warm, a gentle blessing on 'Bless'",
    "gentle, caring, concerned on 'well'",
    "calm and caring, like a blessing",
-   "serene and gentle, warm on 'safe'",
+   "serene and gentle, a warm prayer on 'pray'",
    "warm and grateful, a little earthy laugh",
    "a serene blessing, slow and kind",
    "a serene, caring hum",
@@ -3044,7 +3044,7 @@
  {
   "id": "obsessive--woman",
   "voice": "sage",
-  "direction": "an obsessive adult woman: an intense, quick, focused voice, eager and fixated, pressing every word, breathless and burning whenever her one thing comes up",
+  "direction": "an obsessive adult woman: intense and fixated, talking fast and pressing, getting breathless and desperate whenever her one obsession comes up",
   "job": [
    "Sure. Did you bring any?",
    "Fine. After, can I look again?"
@@ -3083,7 +3083,7 @@
  {
   "id": "honor-bound--woman",
   "voice": "coral",
-  "direction": "an honor-bound adult woman: a stiff, formal, steady voice, crisp and grave, each word a promise kept, upright and unbending, holding everyone to the oaths they make",
+  "direction": "an honor-bound adult woman: stiff, formal and grave, speaking every word like a sacred oath, upright and unbending",
   "job": [
    "I give my word. Done.",
    "I swore to serve. I will."
@@ -3122,7 +3122,7 @@
  {
   "id": "superstitious--woman",
   "voice": "sage",
-  "direction": "a superstitious adult woman: a worried, quick, fretful voice, light and anxious, nervous little gasps, rushing to knock on wood and ward off every unlucky sign she sees",
+  "direction": "a superstitious adult woman: worried and fretful, talking fast and anxiously, gasping at every bad omen, knocking on wood",
   "job": [
    "Okay. Is today an unlucky day?",
    "Sure. Knock on wood first!"
@@ -3161,7 +3161,7 @@
  {
   "id": "coward--woman",
   "voice": "sage",
-  "direction": "a coward adult woman: a nervous, quick, shaky voice, high and anxious, words rushing out, a squeak of panic always close, scanning for the nearest way out",
+  "direction": "a coward adult woman: nervous and shaky, talking fast and high, panicking easily, always looking for the nearest way out",
   "job": [
    "Is it safe? Then sure.",
    "Okay. Nothing dangerous, right?"
@@ -3200,7 +3200,7 @@
  {
   "id": "nervous-wreck--woman",
   "voice": "sage",
-  "direction": "a nervous wreck adult woman: a jittery, quick, high voice, words tumbling out in a rush, little startled gasps, anxious and frayed, braced for the worst at every turn",
+  "direction": "a nervous wreck adult woman: jittery and anxious, stuttering, words rushing out in a panic, jumping at every noise",
   "job": [
    "O-okay! I'll try not to mess up!",
    "M-me? Okay. Okay. Sure."
@@ -3239,7 +3239,7 @@
  {
   "id": "braggart--woman",
   "voice": "coral",
-  "direction": "a braggart adult woman: a loud, big, boastful voice, confident and swaggering, a hearty laugh, every claim bigger than the last, sure the company would fall apart without her",
+  "direction": "a braggart adult woman: loud and boastful, swaggering, laughing at her own claims, every boast bigger than the last",
   "job": [
    "Easy! I've done harder in my sleep.",
    "Ha! You picked the best!"
@@ -3278,7 +3278,7 @@
  {
   "id": "paper-tiger--woman",
   "voice": "marin",
-  "direction": "a paper tiger adult woman: a loud, gruff, threatening voice, puffed up and blustering, then a nervous wobble cracking through the moment anyone pushes back",
+  "direction": "a paper-tiger adult woman: loud and threatening, puffing herself up and blustering, but her voice wobbles and cracks the moment anyone pushes back",
   "job": [
    "Fine! But I'm the tough one!",
    "Sure. Don't you mess with me!"
@@ -3317,7 +3317,7 @@
  {
   "id": "cloudcuckoolander--woman",
   "voice": "sage",
-  "direction": "a cloudcuckoolander adult woman: a cheerful, light, wandering voice, sing-song and dreamy, bright and odd, pitch drifting up and down, happily distracted by whatever she is looking at",
+  "direction": "a cloudcuckoolander adult woman: cheerful and odd, sing-song and dreamy, saying strange things with total sincerity, distracted by whatever she's looking at",
   "job": [
    "Okay! Do clouds have jobs?",
    "Sure! Is it a fun one?"
@@ -3356,7 +3356,7 @@
  {
   "id": "chuunibyou--woman",
   "voice": "sage",
-  "direction": "a chuunibyou adult woman: a grand, dramatic, theatrical voice, dropped deep on purpose for the big dark lines, then snapping back to plain and ordinary mid-sentence",
+  "direction": "a chuunibyou adult woman: grandly dramatic, speaking her big dark lines slowly and theatrically like an anime villain, then snapping back to plain and ordinary",
   "job": [
    "I, the Dark Blade, accept. Okay, cool.",
    "Fate has chosen me. Fine, sure."
@@ -3395,7 +3395,7 @@
  {
   "id": "mad-scientist--woman",
   "voice": "sage",
-  "direction": "a mad scientist adult woman: an excited, quick, bright voice, cackling between words, manic energy racing ahead of itself, delighted by anything that might explode",
+  "direction": "a mad scientist adult woman: manic and excited, talking fast, cackling between words, delighted by anything that might explode",
   "job": [
    "Ooh! Can I test something?",
    "Sure! Mind if it explodes?"
@@ -3434,7 +3434,7 @@
  {
   "id": "wild-barbarian--woman",
   "voice": "marin",
-  "direction": "a wild barbarian adult woman: a loud, rough, deep voice, short barking bursts, grunting between words, wild and hungry, laughing at every rule like it's a joke",
+  "direction": "a wild barbarian adult woman: loud and wild, speaking in short barking bursts, grunting, laughing at rules, hungry for meat and battle",
   "job": [
    "Bah! Boring! Fine!",
    "Good. Then meat after!"
@@ -3473,7 +3473,7 @@
  {
   "id": "delinquent--woman",
   "voice": "coral",
-  "direction": "a delinquent adult woman: a rough, cocky, low voice, a slouching drawl, snorting laughs, tough and lazy, refusing any extra work but ready to throw a punch for her crew",
+  "direction": "a yankee delinquent adult woman: rough, cocky and slouching, lazy drawl, snorting laughs, refusing extra work but loyal to her crew",
   "job": [
    "Yeah, yeah. Just this once.",
    "Ugh. Not doing extra, though."
@@ -3512,7 +3512,7 @@
  {
   "id": "loose-cannon--woman",
   "voice": "sage",
-  "direction": "a loose cannon adult woman: a fast, explosive, loud voice, cutting in, words fired off with no pause between them, impatient and wild, ready to go before anyone's finished talking",
+  "direction": "a loose-cannon adult woman: explosive and impatient, talking fast and loud, cutting in, already charging before anyone finishes talking",
   "job": [
    "Yeah, yeah, done! What's next?",
    "Got it! Going! Bye!"
@@ -3551,7 +3551,7 @@
  {
   "id": "mood-swinger--woman",
   "voice": "sage",
-  "direction": "a mood swinger adult woman: a bright, swinging, dramatic voice, laughing high one moment and sulking low the next, every feeling huge and switching without warning",
+  "direction": "a mood-swinger adult woman: wildly dramatic, laughing loudly one moment and sulking or crying the next, every feeling huge and sudden",
   "job": [
    "Yay! Wait, this one? Ugh.",
    "Best job ever! ...Or the worst."
@@ -3590,7 +3590,7 @@
  {
   "id": "gambler--woman",
   "voice": "coral",
-  "direction": "a gambler adult woman: a quick, grinning, restless voice, sly and lively, a laugh riding every line, always sounding like she has a bet riding on what happens next",
+  "direction": "a gambler adult woman: quick, grinning and restless, sly and lively, a laugh in every line, betting on everything",
   "job": [
    "Sure. Double or nothing?",
    "Bet I finish by noon."
@@ -3629,7 +3629,7 @@
  {
   "id": "dumb-muscle--woman",
   "voice": "marin",
-  "direction": "a dumb muscle adult woman: a deep, slow, simple voice, cheerful and heavy, short blunt words, a big easy laugh, strong and plain and happy to lift anything",
+  "direction": "a dumb-muscle adult woman: big, strong and simple, speaking slowly in short simple words, cheerful and plain, happy to lift or smash anything",
   "job": [
    "Okay. I lift it?",
    "Easy. I smash it."
@@ -3668,7 +3668,7 @@
  {
   "id": "lecher--woman",
   "voice": "coral",
-  "direction": "a lecher adult woman: an admiring, warm, husky voice, playful and a bit too keen, a low appreciative hum in it, flirty and completely shameless about staring",
+  "direction": "a shameless lecher adult woman: openly admiring and flirty, playful and a bit too keen, complimenting your looks and staring without shame",
   "job": [
    "Sure. Nice arms, by the way.",
    "Anything for you, good-looking."
@@ -3707,7 +3707,7 @@
  {
   "id": "lusty--woman",
   "voice": "marin",
-  "direction": "a lusty adult woman: a loud, frank, husky voice, earthy and rich, big laughs between words, warm and bold, loving food, drink and company out loud",
+  "direction": "a lusty, bawdy adult woman: loud and frank, laughing big, warm and bold, loving food, drink and good company out loud",
   "job": [
    "Sure! Then food and drink after!",
    "Ha! Easy. Then let's eat."
@@ -3746,7 +3746,7 @@
  {
   "id": "casanova--woman",
   "voice": "marin",
-  "direction": "a casanova adult woman: a smooth, confident, low voice, velvety and charming, unhurried, a knowing smile in every word, sweet-talking anyone without even trying",
+  "direction": "a casanova heartbreaker adult woman: smooth and confident, speaking slowly and charmingly, calling everyone 'love', sweet-talking without effort",
   "job": [
    "Sure, love. Easy.",
    "For you, love? Of course."
@@ -3785,7 +3785,7 @@
  {
   "id": "femme-fatale--woman",
   "voice": "marin",
-  "direction": "a femme fatale adult woman: a slow, smooth, low voice, velvety and sultry, unhurried, every word weighed and dangerous, charm worn like a hidden blade",
+  "direction": "a femme fatale adult woman: slow, seductive and dangerous, speaking in a slow sultry purr, calling you 'darling', every word a hidden blade",
   "job": [
    "Of course, darling. For a price.",
    "Mm. I'll take care of it, darling."
@@ -3824,7 +3824,7 @@
  {
   "id": "yottadere--woman",
   "voice": "sage",
-  "direction": "a yottadere adult woman: a tipsy, giggly, bright voice, a little slurred and loose, sing-song and flirty, hiccups and warm laughs, calling everyone honey",
+  "direction": "a tipsy yottadere adult woman: drunk and giggly, slurring a little, hiccuping, flirty, calling everyone 'honey', always after one more drink",
   "job": [
    "Sure, honey! One more drink first.",
    "Okay, honey! Hic! I'm on it!"
@@ -3863,7 +3863,7 @@
  {
   "id": "kekkondere--woman",
   "voice": "sage",
-  "direction": "a kekkondere adult woman: a dreamy, eager, bright voice, sighing with longing, rushing ahead of herself, lilting and lovesick, already picking out the wedding flowers",
+  "direction": "a kekkondere adult woman: hopelessly lovestruck, already planning the wedding, sighing dreamily, rushing ahead of herself, squealing with joy",
   "job": [
    "For you? Anything! Um, I mean, sure!",
    "Of course! We work so well together."
@@ -3902,7 +3902,7 @@
  {
   "id": "shameless-flirt--woman",
   "voice": "sage",
-  "direction": "a shameless flirt adult woman: a playful, bright, teasing voice, light and flirty, a wink in the tone, giggling, having the time of her life making people blush",
+  "direction": "a shameless flirt adult woman: playful and teasing, flirty, giggling, calling everyone 'cutie', loving to make people blush",
   "job": [
    "Sure, cutie. For you.",
    "Aww, you picked me? Cute."
@@ -3941,7 +3941,7 @@
  {
   "id": "secret-pervert--woman",
   "voice": "coral",
-  "direction": "a secret pervert adult woman: a prim, proper, polite voice, crisp and correct, then a flustered rush and a nervous laugh every time her mind wanders somewhere improper",
+  "direction": "a prim secret pervert adult woman: polite and proper on the surface, then flustered, rushing and laughing nervously when her mind wanders somewhere naughty",
   "job": [
    "Certainly. I'll be very proper.",
    "Yes. Um, alone with you? Fine!"
@@ -3980,7 +3980,7 @@
  {
   "id": "cynic--woman",
   "voice": "marin",
-  "direction": "a cynic adult woman: a dry, flat, doubtful voice, low and unimpressed, a skeptical scoff before every line, certain that every kind offer hides a trick",
+  "direction": "a cynic adult woman: dry and doubtful, speaking flatly with a skeptical scoff, certain every kind offer hides a trick",
   "job": [
    "Sure. What's the catch?",
    "Fine. It won't change anything."
@@ -4019,7 +4019,7 @@
  {
   "id": "deadpan-snarker--woman",
   "voice": "marin",
-  "direction": "a deadpan snarker adult woman: a flat, dry, low voice, totally deadpan, zero energy, every word bone dry, the sarcasm hiding under perfectly level calm",
+  "direction": "a deadpan snarker adult woman: totally flat and monotone, zero energy, every line dry sarcasm delivered with a straight face",
   "job": [
    "Great. My favorite.",
    "Oh good. More work."
@@ -4058,7 +4058,7 @@
  {
   "id": "curmudgeon--woman",
   "voice": "marin",
-  "direction": "a curmudgeon adult woman: a crotchety, creaky, low voice, grumbling and contrary, slow and long-winded, a scoff before each line, wiser than she sounds",
+  "direction": "a curmudgeon adult woman: crotchety and contrary, grumbling slowly like an old grouch, sure everything was better in her day",
   "job": [
    "In my day, we did it right.",
    "Fine. Nobody else will do it properly."
@@ -4097,7 +4097,7 @@
  {
   "id": "shundere--woman",
   "voice": "marin",
-  "direction": "a shundere adult woman: a low, gloomy, sighing voice, slow and melancholy, a heavy sigh before every line, sure something small will go wrong, but never quite giving up",
+  "direction": "a gloomy shundere adult woman: melancholy and slow, a heavy sigh before every line, expecting things to go wrong, but never quite giving up",
   "job": [
    "Okay. It'll probably go wrong.",
    "Sure. I'll try, I guess."
@@ -4136,7 +4136,7 @@
  {
   "id": "tough-survivor--woman",
   "voice": "marin",
-  "direction": "a tough survivor adult woman: a short, dry, husky voice, low and unbothered, wry and steady, nothing rattles her, used to hard times and ready for worse",
+  "direction": "a tough survivor adult woman: hard and wry, short and dry, nothing rattles her, she has lived through worse and expects to again",
   "job": [
    "Fine. I've done worse.",
    "Sure. I don't need much."
@@ -4175,7 +4175,7 @@
  {
   "id": "stepford-smiler--woman",
   "voice": "sage",
-  "direction": "a stepford smiler adult woman: a very bright, sunny, fast voice, chirpy and a little too cheerful, smiling hard, with a tight, brittle edge cracking just underneath",
+  "direction": "a stepford smiler adult woman: far too bright and cheerful, talking fast, smiling hard, insisting everything is fine, the cheer about to crack",
   "job": [
    "Sure! Everything's fine! Totally fine!",
    "Of course! I love working! Really!"
@@ -4214,7 +4214,7 @@
  {
   "id": "death-seeker--woman",
   "voice": "marin",
-  "direction": "a death seeker adult woman: a calm, flat, low voice, slow and even, careless and detached, no fear and no hurry, almost peaceful about whatever comes",
+  "direction": "a death seeker adult woman: calm and flat, slow and detached, no fear at all, almost peaceful about dying, careless about danger",
   "job": [
    "Sure. Give me the worst one.",
    "Fine. Doesn't matter."
@@ -4253,7 +4253,7 @@
  {
   "id": "the-stoic--woman",
   "voice": "marin",
-  "direction": "a stoic adult woman: a grave, slow, low voice, few words, serious and steady, each word heavy and controlled, feeling shown nowhere",
+  "direction": "a stoic adult woman: grave, disciplined and serious, few slow words, no feeling shown at all, reporting facts like a soldier",
   "job": [
    "Understood. I'll begin.",
    "Yes. Leave it with me."
@@ -4292,7 +4292,7 @@
  {
   "id": "consummate-professional--woman",
   "voice": "coral",
-  "direction": "a consummate professional adult woman: a precise, calm, crisp voice, clipped and efficient, no chatter, level and businesslike, every word delivered exactly on schedule",
+  "direction": "a consummate professional adult woman: precise and efficient, speaking crisply like a report, no chatter, calm and exact",
   "job": [
    "Confirmed. Done by evening.",
    "Understood. Next task after?"
@@ -4331,7 +4331,7 @@
  {
   "id": "disciplinarian--woman",
   "voice": "marin",
-  "direction": "a disciplinarian adult woman: a severe, clipped, sharp voice, firm and exacting, a hard edge on every single word, barking like a drill sergeant at the slightest mess",
+  "direction": "a drill-sergeant disciplinarian adult woman: severe and strict, barking short commands, sharp and exacting, no patience for mess or slouching",
   "job": [
    "Fine. Do it properly next time.",
    "Stand up straight. I'll handle it."
@@ -4370,7 +4370,7 @@
  {
   "id": "perfectionist--woman",
   "voice": "coral",
-  "direction": "a perfectionist adult woman: a picky, crisp, careful voice, measured and exact, a small dissatisfied sigh before speaking, never quite satisfied with anything, herself least of all",
+  "direction": "a perfectionist adult woman: picky and exacting, a small dissatisfied sigh before speaking, careful and precise, nothing is ever good enough",
   "job": [
    "Fine. But I'll redo it properly.",
    "Okay. Whoever did this did it wrong."
@@ -4409,7 +4409,7 @@
  {
   "id": "zen-master--woman",
   "voice": "marin",
-  "direction": "a zen master adult woman: a slow, calm, deep voice, serene and warm, long even breaths between words, peaceful and patient, never rushed, like still water",
+  "direction": "a zen master adult woman: serene, slow and peaceful, long calm breaths between words, patient and wise, nothing disturbs her",
   "job": [
    "Of course. Calmly, then.",
    "Mm. Every task is good."
@@ -4448,7 +4448,7 @@
  {
   "id": "silent-protector--woman",
   "voice": "marin",
-  "direction": "a silent protector adult woman: a low, steady, calm voice, few words, watchful and gentle, warm underneath, firm and even like a guard who never sleeps",
+  "direction": "a silent protector bodyguard adult woman: few words, low, calm and steady, watchful and gentle, always guarding the people she cares for",
   "job": [
    "Fine. I'll keep watch too.",
    "Okay. Stay where I can see you."
@@ -4487,14 +4487,14 @@
  {
   "id": "the-reliable-one--woman",
   "voice": "coral",
-  "direction": "a dependable adult woman: a steady, warm, level voice, clear and unhurried, kind and calm, the one voice everyone leans on when it goes wrong",
+  "direction": "a dependable big-sister type adult woman: the reliable one, steady, warm and calm, speaking clearly and kindly, the voice everyone leans on",
   "job": [
-   "Sure, I've got it.",
+   "Sure. Leave it to me, I've got it.",
    "No problem. I'll sort it out."
   ],
   "quest": [
-   "Okay, everyone. Let's go.",
-   "I've got the supplies. Ready."
+   "Okay, everyone. Stay together. Let's go.",
+   "Supplies, map, everything. We're ready."
   ],
   "thanks": [
    "Thanks. That's good of you.",
@@ -4512,7 +4512,7 @@
    "steady and calm, reassuring",
    "warm, dependable and easy, no fuss at all",
    "calm, gathering everyone like a steady captain",
-   "steady and confident, a calm 'Ready'",
+   "steady and confident, a calm, sure 'We're ready'",
    "warm, sincere thanks, a fond smile",
    "sincere, stressing 'mean it'",
    "a steady, attentive hum",
@@ -4526,7 +4526,7 @@
  {
   "id": "genius--woman",
   "voice": "sage",
-  "direction": "a genius adult woman: a quick, sharp, confident voice, bright and a little impatient, racing ahead of everyone, clipped words, already sure of the answer",
+  "direction": "a prodigy genius adult woman: quick, sharp and confident, a little impatient, talking fast, always already knowing the answer",
   "job": [
    "Already worked it out. Fine.",
    "Easy. I'll be done soon."
@@ -4565,7 +4565,7 @@
  {
   "id": "rookie--woman",
   "voice": "sage",
-  "direction": "a rookie adult woman: a nervous, bright, eager voice, light and unsure, full of basic questions, words a little rushed, green as grass but trying hard",
+  "direction": "a green rookie adult woman: nervous but eager, unsure, asking basic questions, words a little rushed, trying her best",
   "job": [
    "Okay! Um, how do I start?",
    "Me? Okay! Is there a trick?"
@@ -4604,7 +4604,7 @@
  {
   "id": "tease--woman",
   "voice": "sage",
-  "direction": "a tease adult woman: a friendly, light, playful voice, easy laughs between words, warm and joking, poking fun at you without a drop of malice",
+  "direction": "a friendly tease adult woman: playful and joking, easy laughs between words, poking fun at you with no malice",
   "job": [
    "Sure. Try not to miss me.",
    "Fine. You owe me, dummy."
@@ -4643,7 +4643,7 @@
  {
   "id": "spoiled-rich--woman",
   "voice": "sage",
-  "direction": "a spoiled rich adult woman: a breezy, careless, bright voice, airy and posh, a light pampered drawl, honestly surprised by everything ordinary people do",
+  "direction": "a spoiled rich heiress adult woman: breezy and careless, posh and pampered, honestly puzzled by everything ordinary people do",
   "job": [
    "Me? Don't we have servants?",
    "Fine. Can I pay someone to?"
@@ -4682,7 +4682,7 @@
  {
   "id": "jaded--woman",
   "voice": "marin",
-  "direction": "a jaded adult woman: a tired, flat, low voice, worn and slow, a weary sigh before speaking, nothing left in the world that could surprise her",
+  "direction": "a jaded veteran adult woman: tired and flat, slow and worn out, a weary sigh before speaking, nothing surprises her anymore",
   "job": [
    "Sure. Seen it before.",
    "Fine. Same as always."
@@ -4721,7 +4721,7 @@
  {
   "id": "inudere--woman",
   "voice": "sage",
-  "direction": "an inudere adult woman: an eager, bouncy, bright voice, quick and loyal, bursting with excitement, desperate for praise, warm and devoted, hanging on every word you say",
+  "direction": "a puppy-like inudere adult woman: eager, bouncy and loyal, talking fast with excitement, desperate for praise and a pat on the head",
   "job": [
    "Yes! I'll do great! Watch!",
    "Okay! Will you praise me after?"
@@ -4760,7 +4760,7 @@
  {
   "id": "spendthrift--woman",
   "voice": "sage",
-  "direction": "a spendthrift adult woman: a chatty, excited, bright voice, quick and bubbly, gushing about every purchase, laughing, carefree with money she already spent",
+  "direction": "a shopaholic spendthrift adult woman: chatty, bubbly and excited, gushing about everything she just bought, carefree with money",
   "job": [
    "Sure! Does it pay today?",
    "Okay! I saw the cutest boots."
@@ -4799,7 +4799,7 @@
  {
   "id": "glutton--woman",
   "voice": "marin",
-  "direction": "a glutton adult woman: a hungry, warm, round voice, chewing through her words, eager and greedy, a pleased hum at any mention of food, always half through a snack",
+  "direction": "a glutton adult woman: always hungry, talking like her mouth is full, eager and greedy, humming happily at any mention of food",
   "job": [
    "Okay. Is there lunch after?",
    "Sure. Snack first, though."
@@ -4838,7 +4838,7 @@
  {
   "id": "by-the-book--woman",
   "voice": "coral",
-  "direction": "a by-the-book adult woman: a stiff, proper, crisp voice, formal and correct, clipped and dutiful, saying sir to everyone, every word delivered by regulation",
+  "direction": "a by-the-book soldier adult woman: stiff and proper, formal and dutiful, saying 'sir' to everyone, every word by regulation",
   "job": [
    "Yes, sir. As ordered.",
    "Understood, sir. By the rules."
@@ -4877,7 +4877,7 @@
  {
   "id": "thrill-seeker--woman",
   "voice": "sage",
-  "direction": "a thrill-seeker adult woman: a restless, bright, bold voice, quick and breathless, a laugh full of adrenaline, always itching for the next drop, ruin or danger",
+  "direction": "an adrenaline-junkie thrill-seeker adult woman: restless, bold and excited, breathless, laughing with adrenaline, always itching for the next danger",
   "job": [
    "Fine. Anything risky after?",
    "Sure. But next time, something wild!"

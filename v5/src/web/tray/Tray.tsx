@@ -12,7 +12,7 @@
 import { useMemo, useState, type KeyboardEvent as ReactKeyboardEvent, type MouseEvent as ReactMouseEvent } from 'react';
 import type { Choice, GameState, Merc, Quest } from '../../engine/types';
 import type { HungerLine, PlanRow } from '../../engine/index';
-import { NEED_GLYPH, RESOURCE_GLYPH, effLevel, fightMerc, goodGlyph, levelSummary, matchups, maxHp, power, weekPlan } from '../../engine/index';
+import { NEED_GLYPH, RESOURCE_GLYPH, buildingKey, effLevel, fightMerc, goodGlyph, levelSummary, matchups, maxHp, power, weekPlan } from '../../engine/index';
 import { findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
 import { Chip, PortraitCard, num, tip, useUnitCard } from '../kit';
@@ -108,9 +108,13 @@ function Card({ s, m, f, q, inSquad, sortKey }: { s: GameState; m: Merc; f: Card
   // The designer: "when you sort by power, it should show the power. when you sort by level, it should show the level. etc": the
   // card carries the value it is sorted by, inside the photo's top edge (place: where the unit is this week)
   const idle = sortKey === 'place' && f.row?.kind === 'idle';
-  const keyText = sortKey === 'power' ? (m.thrall ? '⛓' : `⚔ ${num(power(s, m))}`) : sortKey === 'level' ? '' // the level is always at the top right (the designer: "it should always show level at to pr ight anyways")
-    : f.row?.kind === 'idle' ? 'Idle' : f.row?.kind === 'work' ? f.row.building ?? '' : f.row?.kind === 'rest' ? f.row.building ?? 'Infirmary'
-    : f.row?.kind === 'teach' ? 'Teaching' : f.row?.kind === 'study' ? 'Studying' : f.row?.kind === 'quest' ? 'Quest' : f.row?.kind === 'loan' ? 'On loan' : '';
+  // on a 64 px photo only a few characters fit beside the level: the icon alone for a workplace and the number alone for power; the
+  // words ("⚔ 42", "🥕 Farm") show from the 112 px photo up (tray.css)
+  const rk = f.row?.kind, bld = (rk === 'work' || rk === 'rest') ? f.row?.building ?? (rk === 'rest' ? 'Infirmary' : '') : '';
+  const keyIc = sortKey === 'power' ? (m.thrall ? '⛓' : '⚔') : sortKey === 'level' ? '' : bld ? buildingKey(s, bld).icon : '';
+  const keyTx = sortKey === 'power' ? (m.thrall ? '' : num(power(s, m))) : sortKey === 'level' ? '' // the level is always at the top right
+    : rk === 'idle' ? 'Idle' : bld ? bld : rk === 'teach' ? 'Teach' : rk === 'study' ? 'Study' : rk === 'quest' ? 'Quest' : rk === 'loan' ? 'Loan' : '';
+  const keyWide = sortKey === 'place' && !!bld; // a workplace's name: only where the photo is wide enough
   const lines = [m.thrall ? `⛓ ${m.name}` : m.name, `Level ${m.level} of ${m.moraleLevel} its ${m.thrall ? 'Terror' : 'Morale'} supports · ❤ ${num(m.hp)}/${num(maxHp(m))}${q && !m.thrall ? ` · ⚔ ${num(power(s, m))}` : ''}`,
     q && inSquad ? '⚔ In the squad' : placeText(m, f.row), ...state, fitLine, what, 'right-click: the card'];
   return (
@@ -120,7 +124,9 @@ function Card({ s, m, f, q, inSquad, sortKey }: { s: GameState; m: Merc; f: Card
       onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); press(e); } }}
       onContextMenu={e => { e.preventDefault(); card.openUnit(m.id); }}>
       <PortraitCard m={m} size="xs" level={false} name={false} dim={away} tip={lines} />
-      <span className={`tc-key${idle ? ' idle' : ''}`} data-testid="tray-key" aria-hidden="true">{keyText}</span>
+      {(keyIc || keyTx) && <span className={`tc-key${idle ? ' idle' : ''}`} data-testid="tray-key" aria-hidden="true">
+        {keyIc && <span className={sortKey === 'power' ? 'tc-kw' : undefined}>{keyIc} </span>}{keyTx && <span className={keyWide ? 'tc-kw' : undefined}>{keyTx}</span>}
+      </span>}
       {/* the designer: "the level at the face card on the right should show 1/5 (eg 5 is the morale cap)": its level / the level its Morale (Terror) supports */}
       <span className={`tc-lv${m.level >= m.moraleLevel ? ' at' : ''}`} data-testid="tray-lv" aria-hidden="true">{m.level}/{m.moraleLevel}</span>
       <span className="tc-name" aria-hidden="true">{first(m)}</span>

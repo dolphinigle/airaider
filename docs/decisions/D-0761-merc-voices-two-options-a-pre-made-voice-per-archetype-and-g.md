@@ -34,6 +34,7 @@ The designer (2026-11-16, verbatim): **"ok pls record two options: one, we recor
 - **Each set: take a job (2 lines), go on a quest (2), thanks (2), and six wordless sounds: base, happy, angry, surprised (one per face of the splash), hurt (played when the merc takes damage) and attack (a grunt on its attack).** 12 clips, written for the archetype and gender.
 - The job, quest and thanks lines play when those happen; a sound plays whenever the merc speaks on its own (the card opened, a remark, a report line).
 - The voice is atmosphere: the clip need not match the text on screen. The merc's written lines stay as they are.
+- **No sentences (the designer, 2026-11-16, verbatim): "ok im convinced, we dont want sentences for this i think. we just want grunts or one-three words. eg for going on quest just say like \"sure\", \"on it\", \"roger\", or \"ugh\", etc depending on the character. same as assigned to task, thanks, etc."** Every job, quest and thanks clip is a grunt or one to three words, picked for the character; the six sounds stay.
 
 **They combine.** Option 1 covers offline play and any line without its own clip; option 2 gives hired mercs their own voiced lines online.
 
