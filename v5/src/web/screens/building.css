@@ -82,11 +82,11 @@
 .jb-wp { font: 600 var(--t-xs) var(--mono); color: var(--muted); }
 .jb-off { display: inline-flex; opacity: .45; filter: grayscale(1); }
 .jb-w.dark .k-slot { opacity: .45; filter: grayscale(1); }
-.jb-picks { display: grid; gap: var(--s1); min-width: 260px; }
-.jb-pick { display: flex; align-items: center; gap: var(--s2); width: 100%; min-height: 40px; padding: var(--s1) var(--s2); text-align: left; border: 1px solid var(--hair);
+.jb-picks { display: grid; gap: var(--s1); min-width: min(260px, 100%); }
+.jb-pick { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s2); width: 100%; box-sizing: border-box; min-height: 40px; padding: var(--s1) var(--s2); text-align: left; border: 1px solid var(--hair);
   border-radius: var(--r); background: var(--card); color: var(--ink); font: inherit; cursor: pointer; }
 .jb-pick:hover { border-color: var(--gold); }
-.jb-pname { flex: 1; min-width: 0; font: 600 var(--t-sm) var(--body); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.jb-pname { flex: 1 1 8ch; min-width: 8ch; font: 600 var(--t-sm) var(--body); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .jb-plv { font: 700 var(--t-sm) var(--mono); }
 
 /* the body: workers, production, Hunt for, the captives */
