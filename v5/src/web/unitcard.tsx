@@ -52,7 +52,7 @@ const findUnit = (s: GameState, id: string) => {
 export function UnitCardHost({ s, act, children }: { s: GameState; act: (cmd: Command) => StepResult | null; children?: ReactNode }) {
   const [id, setId] = useState<string | null>(null);
   const [zoom, setZoom] = useState<string | null>(null); // D-0609: the unit whose splash is zoomed
-  const api = useMemo<UnitCardApi>(() => ({ openUnit: (u: string) => setId(u), zoomUnit: (u: string) => setZoom(u) }), []);
+  const api = useMemo<UnitCardApi>(() => ({ openUnit: (u: string) => setId(u), zoomUnit: (u: string) => setZoom(u), openId: id ?? zoom }), [id, zoom]);
   const close = useCallback(() => setId(null), []);
   const closeZoom = useCallback(() => setZoom(null), []);
   const u = id ? findUnit(s, id) : null, z = zoom ? findUnit(s, zoom) : null;

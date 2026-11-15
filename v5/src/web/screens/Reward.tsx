@@ -122,7 +122,8 @@ function Victor({ s, id, say }: { s: GameState; id: string; say?: string }) {
   ];
   const used = [...new Set((run.skillUse[id] ?? []).map(u => u.replace(/^fight:/, '')))]; // a weak ability trains its base skill (D-0331)
   return (
-    <figure className={`rw-card${dead ? ' dead' : ''}`} data-testid="victor" data-card={m ? id : undefined} style={m ? { cursor: 'pointer' } : undefined} onClick={m ? () => card.openUnit(id) : undefined}>
+    <figure className={`rw-card${dead ? ' dead' : ''}`} data-testid="victor" data-card={m ? id : undefined} style={m ? { cursor: 'pointer' } : undefined} onClick={m ? () => card.openUnit(id) : undefined}
+      onContextMenu={m ? e => { e.preventDefault(); card.openUnit(id); } : undefined}>
       <span className="rw-badges">
         {dead && <span className="k-badge b-bad" role="img" {...tip(['Died', ...inj])}><span className="k-bg" aria-hidden="true">☠</span></span>}
         {badges.map(b => <Badge key={b.kind} kind={b.kind} n={b.n} tip={b.tip} />)}

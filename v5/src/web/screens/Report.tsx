@@ -17,7 +17,12 @@ import { GoodIcon } from '../GoodIcon';
 import { TypeIcon } from '../TypeIcon';
 import { RewardPopup } from '../RewardPopup';
 import { ChoiceBtn, Face, Silhouette } from '../ui';
-import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, signed, num, tip, type Tone } from '../kit';
+import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, signed, num, tip, useUnitCard, type Tone } from '../kit';
+
+/** A face on the report opens its unit's card (read-only here: the popup lists no choices off a planning screen), on a click and a right-click. */
+const cardPress = (open: (() => void) | undefined) => open ? {
+  style: { cursor: 'pointer' }, onClick: open, onContextMenu: (e: { preventDefault: () => void }) => { e.preventDefault(); open(); },
+} : {};
 import { Rest } from './parts';
 import type { ScreenProps } from './props';
 import './results.css';
@@ -83,6 +88,7 @@ function WorkTile({ s, name, lines }: { s: GameState; name: string; lines: WorkL
 
 /** The top producers in their work pose (the ones with art), each with what they made. */
 function Spotlight({ s, work }: { s: GameState; work: WorkLine[] }) {
+  const card = useUnitCard();
   const top = work.filter(w => positive(w.made).length && mercImg(unitById(s, w.unit), 'work')).sort((a, b) => b.wp - a.wp).slice(0, 3);
   if (!top.length) return null;
   return (
@@ -91,7 +97,7 @@ function Spotlight({ s, work }: { s: GameState; work: WorkLine[] }) {
       {top.map((w, i) => {
         const m = unitById(s, w.unit)!;
         return (
-          <figure key={i} className="wr-spot-c" {...tip([m.name, w.building, `${r1(w.wp)} work`])}>
+          <figure key={i} className="wr-spot-c" data-card={m.id} {...cardPress(() => card.openUnit(m.id))} {...tip([m.name, w.building, `${r1(w.wp)} work`, 'click: the card'])}>
             <img className="cell" src={mercImg(m, 'work')!} alt={`${m.name} at work`} />
             <figcaption><b>{m.name.split(' ')[0]}</b>{positive(w.made).map(([g, n]) => <Chip key={g} size="sm" icon={<GoodIcon good={g} />} n={n} tip={[g]} />)}</figcaption>
           </figure>
@@ -209,6 +215,7 @@ const TALK_TONE: Partial<Record<string, 'good' | 'bad'>> = { leveled: 'good', sk
  */
 function Talk({ s }: { s: GameState }) {
   const talk = reportTalk(s.report!);
+  const card = useUnitCard();
   if (!talk.length) return null;
   return (
     <div className="wr-talk" data-testid="report-talk">{talk.map(t => {
@@ -217,7 +224,7 @@ function Talk({ s }: { s: GameState }) {
       const held = t.about === 'held', note = held && m ? levelNote(s, m) : null, why = note?.state === 'held' ? note.line : t.why;
       return (
         <div key={t.unit} className={`wr-say ${TALK_TONE[t.about ?? ''] ?? 'note'}${held ? ' warn' : ''}`} data-testid="report-say" data-unit={t.unit} data-tone={TALK_TONE[t.about ?? ''] ?? 'note'} data-warn={held || undefined}>
-          <Face m={m} name={n} big mood={(t.face as Mood | undefined) ?? TALK_MOOD[t.about ?? ''] ?? 'neutral'} />
+          <span className="wr-sayface" data-card={m ? t.unit : undefined} {...cardPress(m ? () => card.openUnit(t.unit) : undefined)}><Face m={m} name={n} big mood={(t.face as Mood | undefined) ?? TALK_MOOD[t.about ?? ''] ?? 'neutral'} /></span>
           <div className="wr-sayb">
             <span className="wr-sayh"><b className="wr-sayn">{n}</b>{why && <span className="wr-why" data-testid="report-why">{held && <span aria-hidden="true">🔒 </span>}{why}</span>}</span>
             <p>{t.line}</p>

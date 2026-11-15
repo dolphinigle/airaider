@@ -165,6 +165,8 @@
 .wr-talk { display: grid; gap: var(--s3); }
 .wr-say { display: flex; align-items: center; gap: var(--s3); } /* flex: a grid's auto face column took the row's spare width (a wide gap before the bubble) */
 .wr-say .face.big { width: 144px; height: 144px; border-radius: var(--r-lg); }
+.wr-sayface { display: contents; } /* the face opens its card (Report.tsx cardPress) */
+.wr-sayface .face { cursor: pointer; }
 .wr-sayb { position: relative; flex: 1 1 auto; min-width: 0; max-width: 760px; display: grid; gap: var(--s1); padding: var(--s2) var(--s3); border: 2px solid var(--bubble-line); border-radius: var(--r-bubble); background: var(--bubble-bg); color: var(--bubble-ink); box-shadow: var(--sh-bubble); }
 .wr-sayb::before { content: ''; position: absolute; top: 50%; right: 100%; width: var(--s2); height: var(--s2); background: var(--bubble-bg); border-left: 2px solid var(--bubble-line); border-bottom: 2px solid var(--bubble-line);
   transform: translate(5px, -50%) rotate(45deg); }
