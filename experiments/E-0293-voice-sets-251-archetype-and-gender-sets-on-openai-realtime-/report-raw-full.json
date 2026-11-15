@@ -1,0 +1,1281 @@
+[
+ {
+  "id": "affably-evil--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "affably-evil--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "airhead--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "airhead--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "aloof-prince--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "bad-boy--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "big-brother--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "blood-knight--man",
+  "pass": false,
+  "bad": [
+   "job-1 3.92 s"
+  ]
+ },
+ {
+  "id": "blood-knight--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "blunt--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "blunt--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "boisterous-bruiser--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "boisterous-bruiser--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "braggart--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "braggart--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "bully--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "bully--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "by-the-book--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "by-the-book--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "casanova--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "casanova--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "chuunibyou--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "chuunibyou--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "cloudcuckoolander--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "cloudcuckoolander--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "consummate-professional--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "consummate-professional--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "control-freak--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "control-freak--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "cool-guy--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "coward--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "coward--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "crusader--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "crusader--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "curmudgeon--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "curmudgeon--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "cynic--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "cynic--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "daddy--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "dandere--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "dandere--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "deadpan-snarker--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "deadpan-snarker--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "death-seeker--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "death-seeker--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "delinquent--man",
+  "pass": false,
+  "bad": [
+   "attack missing",
+   "only 5 quiet runs in the sound tail"
+  ]
+ },
+ {
+  "id": "delinquent--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "deredere--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "deredere--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "disciplinarian--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "disciplinarian--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "doormat--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "doormat--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "drunkard--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "drunkard--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "dumb-muscle--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "dumb-muscle--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "earnest-rookie--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "earnest-rookie--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "femme-fatale--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "flatterer--man",
+  "pass": false,
+  "bad": [
+   "attack 3.62 s"
+  ]
+ },
+ {
+  "id": "flatterer--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "foodie--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "foodie--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "freeloader--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "freeloader--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "gambler--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "gambler--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "genius--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "genius--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "genki--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "genki--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "gentle-giant--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "gentle-giant--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "gentleman--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "glutton--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "glutton--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "grump--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "grump--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "gyaru--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "hajidere--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "hajidere--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "heartless-sellsword--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "heartless-sellsword--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "himbo--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "himedere--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "hinedere--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "hinedere--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "honor-bound--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "honor-bound--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "hot-blooded--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "hot-blooded--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "ice-queen--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "idealist--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "idealist--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "innocent--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "innocent--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "inudere--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "inudere--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "jaded--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "jaded--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "jerk--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "jerk--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "kamidere--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "kamidere--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "kanedere--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "kanedere--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "kekkondere--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "kekkondere--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "klutz--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "klutz--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "knight-in-shining-armor--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "knight-in-shining-armor--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "knight-templar--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "knight-templar--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "know-it-all--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "know-it-all--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "kuudere--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "kuudere--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "laid-back--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "laid-back--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "lecher--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "lecher--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "lone-wolf--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "lone-wolf--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "loose-cannon--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "loose-cannon--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "loyal-retainer--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "loyal-retainer--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "lusty--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "lusty--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "mad-scientist--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "mad-scientist--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "manipulator--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "manipulator--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "masochist--man",
+  "pass": false,
+  "bad": [
+   "attack missing",
+   "only 4 quiet runs in the sound tail"
+  ]
+ },
+ {
+  "id": "masochist--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "mercenary-professional--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "mercenary-professional--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "miser--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "miser--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "mood-swinger--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "mood-swinger--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "mysterious--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "mysterious--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "narcissist--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "narcissist--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "nemuidere--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "nemuidere--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "nerd--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "nerd--woman",
+  "pass": false,
+  "bad": [
+   "quest-1 0.20 s",
+   "thanks-1 missing",
+   "thanks-2 missing",
+   "base missing",
+   "happy missing",
+   "angry missing",
+   "surprised missing",
+   "hurt missing",
+   "attack missing",
+   "only 2 quiet runs in the sound tail"
+  ]
+ },
+ {
+  "id": "nervous-wreck--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "nervous-wreck--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "nice-guy--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "obsessive--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "obsessive--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "ojou-sama--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "onee-san--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "opportunist--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "opportunist--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "paper-tiger--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "paper-tiger--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "paranoid--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "paranoid--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "perfectionist--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "perfectionist--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "proud-warrior--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "proud-warrior--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "psycho--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "psycho--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "queen-bee--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "recluse--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "recluse--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "rogue--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "rogue--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "rookie--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "rookie--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "sadist--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "sadist--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "saint--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "saint--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "schemer--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "schemer--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "secret-pervert--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "secret-pervert--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "shameless-flirt--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "shameless-flirt--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "showman--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "showman--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "shrinking-violet--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "shrinking-violet--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "shundere--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "shundere--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "silent-protector--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "silent-protector--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "slacker--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "slacker--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "smooth-talker--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "smooth-talker--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "smug--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "smug--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "smug-tease--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "smug-tease--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "snob--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "snob--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "sourpuss--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "sourpuss--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "spendthrift--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "spendthrift--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "spoiled-rich--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "spoiled-rich--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "stepford-smiler--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "stepford-smiler--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "superstitious--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "superstitious--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "sweetheart--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "sweetheart--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "team-mom-dad--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "team-mom-dad--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "tease--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "tease--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "the-reliable-one--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "the-reliable-one--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "the-stoic--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "the-stoic--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "thrill-seeker--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "thrill-seeker--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "tomboy--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "tough-survivor--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "tough-survivor--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "trickster--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "trickster--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "tsundere--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "tsundere--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "two-faced--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "two-faced--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "vengeful--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "vengeful--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "wild-barbarian--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "wild-barbarian--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "workaholic--man",
+  "pass": false,
+  "bad": [
+   "attack missing",
+   "only 4 quiet runs in the sound tail"
+  ]
+ },
+ {
+  "id": "workaholic--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "yamato-nadeshiko--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "yandere--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "yandere--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "yottadere--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "yottadere--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "zealot--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "zealot--woman",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "zen-master--man",
+  "pass": true,
+  "bad": []
+ },
+ {
+  "id": "zen-master--woman",
+  "pass": true,
+  "bad": []
+ }
+]

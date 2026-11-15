@@ -223,6 +223,7 @@ Rules:
 - **One TTS call per merc, cut by word timings, voices its barks cheaply.** gpt-realtime-2.1-mini read 18 of 18 lines verbatim at about $0.0055 a merc (whisper-1 cut $0.0014); cutting on silence fails (pauses inside lines), gpt-audio-1.5 dropped lines, and a 'quiet' voice direction made Realtime whisper lines inaudibly while its transcript claimed them (E-0291)
 - **Per-item acting cues make one stock voice play different characters.** A plain direction left most of one voice's characters at the same pitch; a cue per line (what to shout, stutter, sigh, where the voice cracks) took a genki man from 135 to 185 Hz with double the range and spread one voice's six men over 95 to 185 Hz; the base voice still sets the gender (E-0291)
 - **A need building's place tier needs the auto-player's tier-step habit to match.** Opening Morale places at tier 2 froze them at T1 until an unstaffed need building's tier step was scored as a staffed one's; then T2 freed early hands (5.33 -> 6.15) and lifted rungs (E-0340)
+- **One realtime take per voice set, cut by word timings and trimmed to the voiced stretch, passes 98% of 251 sets within four takes at about $0.035 a take; retakes don't fix a set whose wordless sounds run together (the cutter is the weak point)** (E-0293)
 
 ## Doesn't work
 

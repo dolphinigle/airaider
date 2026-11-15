@@ -120,6 +120,13 @@ async function cut(s, pcm) {
     const lo = bounds[2 * i], hi = bounds[2 * i + 1], clip = hi == null || hi <= lo ? null : { a: Math.max(0, lo * FR - 1440), b: Math.min(s16.length, hi * FR + 2400), words: i < trailing ? 'by tail' : undefined };
     if (i < trailing) clips[lastFound + 1 + i] = clip; else clips.push(clip);
   }
+  // trim each clip to its voiced stretch (the line spans run to the midpoints of the gaps: up to two seconds of silence), keeping a
+  // short lead-in and tail so breaths and the end of a word stay
+  for (const c of clips) if (c) {
+    let f = Math.floor(c.a / FR), g = Math.min(n - 1, Math.floor((c.b - 1) / FR));
+    while (f < g && rms[f] < 0.04 * loud) f++; while (g > f && rms[g] < 0.04 * loud) g--;
+    if (g > f) { c.a = Math.max(c.a, f * FR - Math.round(0.06 * RATE)); c.b = Math.min(c.b, (g + 1) * FR + Math.round(0.15 * RATE)); }
+  }
   return { clips, heard: j.text, whisperUsd: (j.duration / 60) * 0.006, soundGaps: gaps.length, parts };
 }
 
@@ -164,5 +171,5 @@ async function worker() {
 await Promise.all(Array.from({ length: +(process.env.CONC || 4) }, worker));
 fs.writeFileSync(costFile, JSON.stringify(ledger, null, 1));
 const all = SETS.map(s => { const f = path.join(here, RAW, `${s.id}.json`); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : { id: s.id, missing: true }; });
-fs.writeFileSync(path.join(here, `report-${RAW}.json`), JSON.stringify(all.map(r => ({ id: r.id, pass: !!r.pass, bad: r.bad || ['not run'] })), null, 1));
+fs.writeFileSync(path.join(here, `report-${RAW.replace(/\//g, "-")}.json`), JSON.stringify(all.map(r => ({ id: r.id, pass: !!r.pass, bad: r.bad || ['not run'] })), null, 1));
 console.log(`passed ${all.filter(r => r.pass).length} of ${all.length}; spent $${ledger.reduce((a, x) => a + x.usd, 0).toFixed(4)}`);

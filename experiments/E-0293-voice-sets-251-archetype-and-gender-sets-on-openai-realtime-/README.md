@@ -2,10 +2,10 @@
 id: E-0293
 title: voice sets: 251 archetype and gender sets on OpenAI realtime mini (D-0761 option A)
 date: 2026-11-16
-status: running
+status: done
 type: lab
 question: Can all 251 archetype x gender voice sets (D-0761 option A) be voiced and cut cleanly in one take each on gpt-realtime-2.1-mini, and do the sets sound distinct?
-verdict:                  # one line, filled in when done: the answer
+verdict: "Yes on full gpt-realtime-2.1 (D-0781): 245 of 251 sets pass the cut check within four takes for $12.23; 6 ship with a few silent clips; distinctness is the designer's ear (listening page)"
 decisions: [D-0761]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -37,11 +37,28 @@ Exactly what was run, so someone else could rerun it: the build, scripts in this
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+**Cheesy pass (2026-11-16, the designer: "do a cheesy pass ensure that cheesy is only in character ones like chuunibyou ... only in appropraite characters"):** two Opus writers made 69 lines plain (men 30, women 39, about 5%) and rewrote their cues; theatrical lines stay only where the archetype's own text is theatrical (chuunibyou, showman, braggart, narcissist, kamidere, himedere, ojou-sama, hot-blooded, mad scientist, mood swinger, zealot, crusader, paper tiger). Examples: knight templar "Purge the wicked." -> "Wicked ones? Good.", proud warrior "For glory!" -> "Rightly so.", zen master "The road waits." -> "Yes. Alright.". Commit 8fb24abe2.
+
+**The run (full gpt-realtime-2.1, `GAP="long two-second"`, `RAW=raw/full`, CONC 4):**
+
+| Step | Sets | Passed after |
+|---|---|---|
+| first take | 251 | 187 (74%) |
+| silence trim added to the cutter, re-cut of every saved take (`RECUT=1`, no new voice call) | 251 | 195 |
+| second take of the flagged | 56 | 237 |
+| third take | 14 | 242 |
+| fourth take | 9 | 245 |
+
+- Spend: $12.23 for all of it (cost.json since 2026-11-15T18:46Z), about $0.035 a take; whisper-1 alignment is in that. No Batch API for realtime speech, so it ran direct (about 45 minutes in all).
+- The trim: line clips ran to the midpoints of the two-second gaps, so a slow line read as 3.5 to 4 s of clip with up to 2 s of silence; trimming to the voiced stretch (0.06 s lead-in, 0.15 s tail) passed 8 more sets for free and tightened every clip.
+- Flags were mostly the tail of sounds splitting into five parts, not six (the model runs "Ngh! Hup!" together or drops one), a line with a spoken extra (flatterer man added "ha!" after every item; mercenary professional man trailed into Japanese once), and a few genuinely slow lines over 3.5 s.
+- **Six never passed** (blood knight man, delinquent man, flatterer man, masochist man, nerd woman, workaholic man). They ship partial (`scripts/port-voices.mjs`): every line clip whose own check passed, the sounds only when the tail split into six; the rest stay silent in the game (`public/audio/voice/voices.json` lists them).
+- In the game: 2,983 clips, Opus 96 kb/s, 47 MB, each set peak-normalised to -3 dBFS. GUI check `v5/test/gui/voice.mjs` passes (the Merc card's bubble asks for its set's base clip; audio/ogg, HTTP 200).
+- Listening page (each set's twelve takes in one file beside its direction and cues): https://claude.ai/artifact/NHFEaZt8hZ1rMs4Bmv5uL7
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+One take per set on the full model, cut by word timings plus a silence trim, gives a usable set for 98% of the 251 within four takes, at $12. The cutter, not the voice, is the weak point: a set whose sounds run together keeps failing on retakes. Wired into the game by D-0785. Whether the sets sound distinct and right is the designer's call on the listening page; re-rolls go one set at a time (`REDO=1 ... node run.mjs <id>`, then `node v5/scripts/port-voices.mjs`).
 
 ## Next
 
