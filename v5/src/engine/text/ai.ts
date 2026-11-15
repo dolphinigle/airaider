@@ -206,11 +206,11 @@ export const ruleWords = (rule: string): string => rule.replace(/\s*\([^)]*\)/g,
  * the move's name. D-0631: an improvised attack (no combat skill) the same call, with `uses` its best skill and no style or
  * weapon (its look stays its work skill's). With the AI off the engine's picks and the plain names stand.
  */
-export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState): void {
+export function abilitiesRequest(s: GameState, m: Merc, b: BattleSkillState, week = s.week): void {
   if (!b.deal) return;
   const st = styleOf(m), improvised = !m.battle.length;
   put(s, {
-    id: `abilities:${m.id}:${b.skill}`, kind: 'abilities', ref: m.id, week: s.week, skill: b.skill, name: m.name, who: abilitiesWho(m),
+    id: `abilities:${m.id}:${b.skill}`, kind: 'abilities', ref: m.id, week, // D-0721: a prepared recruit's second call lives as long as its first skill: b.skill, name: m.name, who: abilitiesWho(m),
     ...(improvised ? { uses: bestSkill(m) } : {}),
     rule: ruleWords(CLASS_RULE[b.skill]), elements: (b.deal.elements ?? []).map(typeLabel),
     deal: b.deal.moves.map(id => ({ name: MOVES[id]?.name ?? id, text: ruleWords(MOVES[id]?.rule ?? '') })),
@@ -540,7 +540,7 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   if (!hidden) say(ev, `${m.name}${bg?.skin ? `, once a ${bg.skin.toLowerCase()}` : ''}: ${m.backstory}`); // a hidden recruit is news only at its reveal
   const b = attackOf(m); // D-0561 item 8: then the merc's fight call, now that its class and name stand (D-0631: an improvised attack's too)
   // D-0721: asked for a recruit not hired yet (hidden: its picks land; met: its names and text only) and a starter before the first End week
-  if ((open || s.roster.met.some(x => x.id === m.id)) && b) abilitiesRequest(s, m, b);
+  if ((open || s.roster.met.some(x => x.id === m.id)) && b) abilitiesRequest(s, m, b, Math.max(s.week, req.week));
 }
 
 /** D-0298 step 6 on the AI's picks: the old picks go, the new ones take the rolled stars (handed by a local rng, never s.rng). */
