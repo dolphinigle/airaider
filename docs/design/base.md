@@ -48,7 +48,7 @@ The Contracts Office unlocks the weekly [board](requests.md) of Supply, Merc loa
 | Morale | Mess Hall | Server (Cooking, 1) | Food: raw vegetables |
 | Morale | Tavern | Barkeep (Lore, 1) | Drink: water |
 | Morale | Laundry | Launderer (Tailoring, 1) | Clothing: linen |
-| Morale | Infirmary | Doctor (Doctor, 1) + Patient (injured merc, 2) | Medicine: herbs; heals injuries |
+| Morale | Infirmary | Doctor (Doctor, 1) + Patient (injured merc, 2) | Medicine: herbs; a bed heals one injury a week for its fee |
 | Morale | Common Room | Entertainer (Artistry, 4) | Entertainment: the Common Room |
 | Morale | Dormitory | none | 4 rooms |
 | Captives | Captive Quarters | none | 2 cells, one thrall each (the few, D-0428) |
@@ -79,7 +79,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - **One Job per building, one skill.** The card shows the maximum: "Scribe (Lore) (max 2)" (D-0300, D-0303).
 - **The first slot comes with the building; every further slot is bought as an upgrade.** The Inn includes its first and only Recruiter slot when built at T1 (D-0349). A capped Job notes the tier a late slot opens at ("slot 2 at T3"); an unlimited Job buys slots from the start, each costlier (D-0303, D-0300).
 - **Gatherers and workshops have unlimited slots;** every other building has a set maximum, and Morale Jobs are never unlimited (D-0300).
-- **A production building with a Job does nothing unstaffed** (zero Base WP without workers). The War Room, Dormitory, Captive Quarters and Captives' Yard have no Job and run without one; a built Prestige building keeps a small standing base value unstaffed (`P.prestige.standingBase`, D-0490, D-0500) and the Library opens Prestige and research unstaffed (D-0300, D-0303). The Terror dreads' buildings keep the staffed gate (D-0498).
+- **A production building with a Job does nothing unstaffed** (zero Base WP without workers). The War Room, Dormitory, Captive Quarters and Captives' Yard have no Job and run without one; a Prestige building with nobody working has no work and holds no Prestige (D-0666; D-0500's standing base is gone), and the Library opens Prestige and research unstaffed (D-0300, D-0303). A Morale building keeps its base value unstaffed (D-0490). The Terror dreads' buildings keep the staffed gate (D-0498).
 - **A Job on a specific skill takes only a worker who holds that skill** (the Infirmary's Doctor needs Doctor); a common-skill Job takes anyone (D-0298, D-0299). The two magic workshops' Jobs need their combat class the same way: the Laboratory's Mage the Magic class, the Shrine's Priest the Spirit class (D-0574; the Icehouse, the Pyre and the Ritual Site merged into the Laboratory).
 - **Jobs are standing:** a merc keeps its Job week to week; on a quest it is away and its slot idles (D-0320). Thralls work Jobs too, except merc-only ones; captives in the pens never work (D-0291, D-0300, D-0428).
 
@@ -100,8 +100,8 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 ### Special effects (the essentials only in v5)
 
 - **Library:** Prestige and research open once it is built (D-0300, D-0307).
-- **Infirmary:** the Doctor's output fills each Patient's injury requirement in work points, more for a higher-level merc (D-0305); a Patient also heals slowly with no Doctor ([quests.md](quests.md) Open details). Each injury healed costs a treatment fee in gold (D-0662: base + a part a merc level; short of it the injury waits in the bed); the building's card shows each Patient's fee, "can't pay" when gold is short. Detail: [mercs.md](mercs.md).
-- **War Room** (no Job): output raises the quality of quests offered, not their number; reward targeting at T2; no toggles (D-0300). **Inn:** recruit tickets each staffed week; output raises their quality, not their number (D-0300). **Market:** a small stock sells without a Trader; the Trader opens the full stall and its premium tickets, the late gold sink; output raises the wares' quality, never a discount; selling always works (D-0300, D-0320, D-0329). **Training Ground:** trainer slots with student places ([training.md](training.md), D-0405). **Training Pit:** its Trainee Job (thralls only) gains character XP, the Trainer's output setting how much (D-0300, D-0428); the Trainer's work points also become skill XP in one chosen skill for a captive in training ([training.md](training.md), D-0428). Quest-side detail: [quests.md](quests.md).
+- **Infirmary:** a Patient bed heals one injury a week as long as its treatment fee is paid (D-0671; the fee D-0662, D-0670: base + a part a merc level; short of it the injury waits in the bed); no Doctor is needed. The Doctor is the Medicine need's staff, like any need building's worker: its work serves Medicine. The building's card says "A bed heals one injury a week for its fee. The Doctor serves Medicine." and shows each Patient's fee, "can't pay" when gold is short. Detail: [mercs.md](mercs.md).
+- **War Room** (no Job): output raises the quality of quests offered, not their number; reward targeting at T2; no toggles (D-0300). **Inn:** recruit tickets each staffed week; output raises their quality, not their number (D-0300); its tier-1 Wanted notice names one skill every recruit comes with, at odds read 2 work lower (D-0669, D-0690; [quests.md](quests.md)). **Market:** a small stock sells without a Trader; the Trader opens the full stall and its premium tickets, the late gold sink; output raises the wares' quality, never a discount; selling always works (D-0300, D-0320, D-0329). **Training Ground:** trainer slots with student places ([training.md](training.md), D-0405). **Training Pit:** its Trainee Job (thralls only) gains character XP, the Trainer's output setting how much (D-0300, D-0428); the Trainer's work points also become skill XP in one chosen skill for a captive in training ([training.md](training.md), D-0428). Quest-side detail: [quests.md](quests.md).
 - **Every other upgrade on a quest building only raises effectiveness** (D-0300).
 
 ## Goods
@@ -123,7 +123,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
   - **Worker mods add up:** traits (Diligent +10%), a wanted theme trait (D-0302, D-0298). The attribute acts on the skill level inside W instead (D-0325).
   - **Building mods add up:** active toggles (the bulk), tier steps (small), gold levels, the relic. A tier step adds +5% (D-0643) and opens the tier's toggles, yields and places, so with its toggles running the multiplier runs about ×1.0 / 1.3 / 1.6 / 1.9 by tier (D-0302). Built: +25% a running toggle, +5% a tier step, +5% a gold level, the relic up to +15% ([balance.md](balance.md)).
   - **The two categories multiply** (D-0302).
-- **Effectiveness E = 1 + building mods.** A building without a Job outputs E alone; each card says what its output does (D-0300). Every building's output is WP = Base WP × Effectiveness, and how the two fill differs for production, Prestige and Morale buildings: see [wp-model.md](wp-model.md) (D-0492). **Built (D-0499):** `buildingWp(s, name)` in `engine/base/wp.ts` returns `{ base, eff, wp, work, parts }` and is the one place the formula lives; the week stores it (`base.wp`, `base.output`), and Prestige, the Morale service points and both UIs read it, so the tile, the card and the Prestige bar show the same figure. A built Prestige building adds a standing Base value of `P.prestige.standingBase` (0.1 WP, D-0500) to its workers' work; the tile's tooltip lists the parts.
+- **Effectiveness E = 1 + building mods.** A building without a Job outputs E alone; each card says what its output does (D-0300). Every building's output is WP = Base WP × Effectiveness, and how the two fill differs for production, Prestige and Morale buildings: see [wp-model.md](wp-model.md) (D-0492). **Built (D-0499):** `buildingWp(s, name)` in `engine/base/wp.ts` returns `{ base, eff, wp, work, parts }` and is the one place the formula lives; the week stores it (`base.wp`, `base.output`), and Prestige, the Morale service points and both UIs read it, so the tile, the card and the Prestige bar show the same figure. A Prestige building's Base is its workers' work alone (D-0666); the building screen lists the parts in the open (D-0664).
 - **A good's value is the WP to make it, inputs included:** inputs' value plus its own work. Each refine step about doubles value: about 1 / 2 / 4 / 8 WP for T1 / 2 / 3 / 4 goods (sketch). Value is computed, never set; prices, costs and Prestige read off it (D-0302).
 
 ## Production
@@ -199,7 +199,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 - A goods-for-goods trading building; day labor (D-0308).
 - Storage caps and spoilage (D-0301).
 - Custom Prestige mechanics (a Zoo that collects animals); more Prestige upgrades beyond toggles (D-0300, D-0303).
-- Harder or elite quest unlocks, a second squad, the Inn's role focus, the Training Ground's skill focus, scouting by region, a memorial (D-0300).
+- Harder or elite quest unlocks, a second squad, the Inn's role focus beyond the one named skill (D-0669), the Training Ground's skill focus, scouting by region, a memorial (D-0300).
 - Unique bonuses for the Salon and Zoo, until play finds one (D-0300).
 
 ## Open details

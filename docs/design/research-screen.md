@@ -355,7 +355,7 @@ Prices are today's engine numbers (tree.ts nodeCost, buildCost, boostCost; param
 - a step +5% (tierStepMod; D-0643, was +15%: the worked examples below still show the old +15%);
 - a running extra on a production or Prestige building +25% (toggleMod, D-0639; was +8%);
 - a Morale item adds its tier in points (itemPoints 1/2/3/4);
-- a Prestige step +13 base (buildingPerTier).
+- ~~a Prestige step +13 base (buildingPerTier)~~: gone (D-0666, E-0260): a Prestige step gives what every step gives.
 
 The balancer may change any of them (D-0491, D-0492, BT-014). Names and flavour lines are my drafts, to be reviewed in play. **Removed from every tree:** the Effectiveness node (◆1 wd1 $15, +5%; D-0491).
 
@@ -500,7 +500,7 @@ Each card shows its research price with the lane's ramp, and the Build price in 
 
 | Kind | Template | Example |
 |---|---|---|
-| step | [`+{base} ◆`] · `+{pct}% {key} effectiveness` [· `+{n} base work` on a Base-raising Prestige building] [· `+{pct}% 2★ quest odds` on the War Room] · `opens {n} {noun}` | "+5% Food effectiveness · opens 4 dishes" |
+| step | `+{pct}% {key} effectiveness` (D-0666: no ◆ and no base work on a Prestige step) [· `+{pct}% 2★ quest odds` on the War Room] · `opens {n} {noun}` | "+5% Food effectiveness · opens 4 dishes" |
 | extra on a need building | `+{itemPoints} base {Need} a merc` + `while {good} is in stock` or `{good} lasts` | "+2 Food a merc while meat is in stock" |
 | extra elsewhere | `uses {good}: +{toggleMod}% {key} effectiveness` | "uses boots: +25% output effectiveness" |
 | yield | `also {verb} {good}` | "also draws water" |

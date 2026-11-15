@@ -40,7 +40,7 @@ import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
 import { medicineOut } from '../stock';
 import { YARD, applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
-import { NEED_OF, buildingOutput, evictUnit, freeRooms, houseUnit, needItems, ownGoods, slotName } from '../base';
+import { NEED_OF, activeNodes, buildingOutput, evictUnit, freeRooms, houseUnit, needItems, ownGoods, slotName } from '../base';
 
 export function newRoster(): RosterState {
   return { mercs: [], thralls: [], pens: [], tickets: [], met: [], relics: [], materials: [], fallen: [] };
@@ -590,8 +590,9 @@ const traitSlotOf = (r: Relic): number => (r.traits ?? []).reduce((a, t) => a + 
  * into s.roster.tickets counts tally 'unknown' (a node's or a ware's ticket is not gained until banked or bought).
  */
 const isBattleLean = (l: Lean): boolean => l.group === 'Skill' && isBattleSkill(l.name);
-export function newTicket(s: GameState, kind: TicketKind, quality: number, level: number, from: Ticket['from'], given: readonly Lean[] = [], deal = true): Ticket {
-  const dealt = !deal ? [] : kind === 'material' ? dealMaterialLeans(s.rng, quality, levelStarCap(level)) : dealUnitLeans(s.rng, quality);
+export function newTicket(s: GameState, kind: TicketKind, quality: number, level: number, from: Ticket['from'], given: readonly Lean[] = [], deal: boolean | readonly Lean[] = true): Ticket {
+  // `deal` an array: the leans already dealt (the Inn's Wanted notice reads them first, innTicket)
+  const dealt = Array.isArray(deal) ? deal : !deal ? [] : kind === 'material' ? dealMaterialLeans(s.rng, quality, levelStarCap(level)) : dealUnitLeans(s.rng, quality);
   // a given lean (a premium's or prize's promise) wins a clash; a dealt combat-skill lean past the one a unit fights with
   // (newMerc applies at most one, D-0556) is dropped, so every lean on a ticket can apply (D-0466 item 2)
   let nb = given.filter(isBattleLean).length;
@@ -680,6 +681,28 @@ export function starRow(steps: number, rows: number[][] = P.quest.innRows): numb
 export const innFloorStar = (s: GameState): number => rowStar(s, innSteps(s));
 /** The Inn's quality-star row steps: one up per P.quest.innRowPerOutput of its output above 1 (D-0300). */
 export const innSteps = (s: GameState): number => (buildingOutput(s, 'Inn') - 1) / P.quest.innRowPerOutput;
+
+/** D-0669, D-0690: the Inn's tier-1 upgrade, the Wanted notice (the card's special; its node id in the Inn's tree). */
+export const INN_SEEK_NODE = 'special:Wanted notice';
+/** The Inn's Wanted notice is bought and running (Prestige not dark). */
+export const innSeekOpen = (s: GameState): boolean => { const b = s.base.buildings.Inn; return !!b && (activeNodes(s, b)[INN_SEEK_NODE] ?? 0) > 0; };
+/** The skill the Inn is looking for this week, or null (off, or the notice not bought or dark). */
+export const innSeek = (s: GameState): SkillName | null => (innSeekOpen(s) && s.base.buildings.Inn!.seek ? (s.base.buildings.Inn!.seek as SkillName) : null);
+/** The steps the Inn's odds are read at: its work's, P.quest.innSeekRows lower while it looks for a skill, never below the first row. */
+export const innDealSteps = (s: GameState, steps = innSteps(s)): number => (innSeek(s) ? Math.max(0, steps - P.quest.innSeekRows) : steps);
+/**
+ * The Inn's recruit ticket (D-0300; D-0669, D-0690): the quality from its odds row, the leans dealt from it. While it looks for a
+ * skill the row is read P.quest.innSeekRows lower and the ticket carries a Guaranteed lean on that skill, at its minimum star or
+ * at the star a dealt lean on it gave (that lean folds in), so the recruit always holds the skill, its star rolled on the curve.
+ */
+export function innTicket(s: GameState): Ticket {
+  const seek = innSeek(s);
+  if (!seek) return newTicket(s, 'recruit', innFloorStar(s), 1, 'inn');
+  const quality = rowStar(s, innDealSteps(s)), dealt = dealUnitLeans(s.rng, quality);
+  const same = dealt.find(l => l.group === 'Skill' && l.name === seek);
+  const lean: Lean = { group: 'Skill', name: seek, star: Math.max(minStar(seek), same?.star ?? 0), strength: 'guaranteed' };
+  return newTicket(s, 'recruit', quality, 1, 'inn', [lean], dealt);
+}
 /** A star row's mean quality star (rowStar's draw read as its expectation, no rng): the Research screen's Inn and Market key number. */
 export function rowMeanStar(steps: number, rows: number[][] = P.quest.innRows): number {
   const row = starRow(steps, rows);
@@ -1200,7 +1223,7 @@ export function injure(s: GameState, id: string, ev: GameEvent[]): boolean {
   const m = findUnit(s, id);
   if (!m) return false;
   const name = pick(s.rng, Object.keys(INJURIES).filter(n => !m.injuries.some(i => i.name === n)));
-  m.injuries.push({ name, attr: INJURIES[name]!, wp: 0, week: s.week });
+  m.injuries.push({ name, attr: INJURIES[name]!, week: s.week });
   ev.push({ t: 'injury', unit: id, injury: name, text: `${m.name} is injured: ${name} (${INJURIES[name]} ${signedTenths(P.roster.injuryAttrTenths)}; ${m.injuries.length}/${P.roster.maxInjuries}).` });
   if (m.injuries.length > P.roster.maxInjuries) { killMerc(s, id, ev); return true; }
   return false;

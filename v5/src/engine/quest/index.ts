@@ -11,7 +11,7 @@ import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
 import { err, findMerc, idNum, tally } from '../util';
 import { power, restOfRun } from '../fight';
-import { buyWare, effLevelText, innFloorStar, ticketShown, maxHp, pensOpen, newTicket, restockMarket, sellables, sellThing, wareOffer } from '../roster';
+import { buyWare, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, restockMarket, sellables, sellThing, wareOffer } from '../roster';
 import { awayCost, buildingOutput, resting } from '../base';
 import { starText } from '../text';
 import { eventMarket, merchantStall, quietRoad } from '../events/read';
@@ -204,10 +204,10 @@ export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
   // D-0300: a staffed Inn (output last week) yields recruit Strangers; output raises their quality star (roster's rows; the lean budget), not their count
   if (buildingOutput(s, 'Inn') > 0 && !quietRoad(s)) { // D-0406: Quiet Road, nobody comes
     for (let i = 0; i < P.quest.innRecruits; i++) {
-      const t = newTicket(s, 'recruit', innFloorStar(s), 1, 'inn');
+      const t = innTicket(s), seek = innSeek(s); // D-0669, D-0690: a named skill comes with every recruit, at worse odds
       s.roster.tickets.push(t);
       tally(s, 'unknown');
-      ev.push({ t: 'info', text: `The Inn: ${ticketShown(t)}.` });
+      ev.push({ t: 'info', text: `The Inn${seek ? ` (looking for ${seek})` : ''}: ${ticketShown(t)}.` });
     }
   }
   // D-0320: the Market restocks weekly once built (quests.md Open details: no stall before the Market stands)

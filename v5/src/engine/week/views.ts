@@ -9,12 +9,12 @@ import { P } from '../params';
 import { NEED_OF, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp } from '../base/rules';
 import { goodValue, isPrestigeBuilding } from '../base/tree';
-import { applyRosterCommand, canLevelUp, maxHp, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
+import { applyRosterCommand, canLevelUp, innSeek, innSeekOpen, maxHp, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { needFree, outputMult } from '../events/read';
 import { boostMods, lastGood, recipesAt, tileGate, tilePrice, tileYield } from '../base/tiles';
-import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, PRESTIGE_RAISES, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, traitGlyph, type SkillName } from '../data';
+import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, traitGlyph, type SkillName } from '../data';
 import { allUnits, clone, moraleArrowText, round1 } from '../util';
 import { figText } from '../base/wp';
 import { projectHome, unmetByNeed, type HomeProjection } from './index';
@@ -288,9 +288,7 @@ export interface BuildingKey {
   wp: number;                 // this week's projected work (the building's output): buildingWp's wp
   base: number;               // ... its Base WP (what the workers' work and the building itself fill) and Effectiveness, wp = base × eff (D-0492)
   effMult: number;
-  raises: 'base' | 'eff' | null; // a Prestige building: the half its upgrades grow, Base WP or Effectiveness (D-0501; content.ts PRESTIGE_RAISES); else null
   parts: WpPart[];            // ... and the lines that make them up, base first, for the tooltip
-  unstaffed: number | null;   // a Prestige building: the work it holds with nobody on it (its standing base x effectiveness, D-0500); else null
   workText: string;           // "work 2.8: base 2.4 x effectiveness 1.15" (housing: ''), the same words in the tile's tip, the card and the text UI
   lastWp: number;             // last week's (buildingOutput)
   goods: { good: string; icon: string; units: number; last: number }[]; // a goods building's goods this week, most first (ticked goods it makes none of: 0)
@@ -310,12 +308,12 @@ export interface BuildingKey {
 export const workText = (w: { base: number; eff: number; wp: number }): string => `work ${figText(w.wp)}: base ${figText(w.base)} × effectiveness ${(Math.round(w.eff * 100) / 100).toFixed(2)}`;
 
 /**
- * The card's one line on what feeds a building's work (D-0492, wp-model.md; D-0504): a Prestige building holds a base unstaffed and a
- * worker adds to it (`add`: what the best free worker would add, from the card's assign choices); a Morale building's goods feed its base
- * and a worker adds to it; a dread's building runs only with a worker (D-0498). null for the rest.
+ * The card's one line on what feeds a building's work (D-0492, wp-model.md; D-0504): a Prestige building with nobody working holds no
+ * Prestige (D-0666) and says a worker is needed (`add`: what the best free worker would add, from the card's assign choices); a Morale
+ * building's goods feed its base and a worker adds to it; a dread's building runs only with a worker (D-0498). null for the rest.
  */
 export function workNote(k: BuildingKey, add: number | null = null): string | null {
-  if (k.kind === 'prestige') return `Holds ${figText(k.unstaffed ?? 0)} work on its own; a worker adds${add != null && add > 0 ? ` +${figText(add)}` : ' to it'}.`;
+  if (k.kind === 'prestige') return k.idle ? `Nobody works here, so it holds no Prestige: it needs a worker${add != null && add > 0 ? ` (+${figText(add)} work)` : ''}.` : null;
   if (k.kind === 'need') return k.need === 'Keep' || k.need === 'Discipline' ? 'Runs only with a worker; the goods fed to the thralls feed its base.' : `The goods the mercs use feed its base; a worker adds to it${add != null && add > 0 ? ` (+${figText(add)})` : ''}.`;
   return null;
 }
@@ -415,7 +413,7 @@ export function tileView(s: GameState, name: string): TileView | null {
 /** A building's key number for its tile and card: this week's projected output in its own unit, with last week's in the tip. */
 export function buildingKey(s: GameState, name: string): BuildingKey {
   const b = s.base.buildings[name];
-  if (!b) return { name, kind: 'none', icon: '', value: 0, last: 0, wp: 0, base: 0, effMult: 0, raises: null, parts: [], unstaffed: null, workText: '', lastWp: 0, goods: [], need: null, serves: null, workers: [], slots: 0, away: [], idle: false, short: null, blocked: [], tip: [name] };
+  if (!b) return { name, kind: 'none', icon: '', value: 0, last: 0, wp: 0, base: 0, effMult: 0, parts: [], workText: '', lastWp: 0, goods: [], need: null, serves: null, workers: [], slots: 0, away: [], idle: false, short: null, blocked: [], tip: [name] };
   const p = projectWeek(s), pb = p.projected.base;
   const need = NEED_OF[name] ?? null;
   const kind: BuildingKind = isHousing(name) ? 'housing' : isProduction(name) ? 'goods' : isPrestigeBuilding(name) ? 'prestige' : need ? 'need' : 'service';
@@ -448,20 +446,18 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
   const short = serves === false ? need : null;
   const blocked = kind === 'goods' ? blockedGoods(p.projected, name) : [];
   const unit = kind === 'goods' ? '' : kind === 'prestige' ? ' Prestige' : kind === 'housing' ? '' : ' work';
-  const raises = kind === 'prestige' ? PRESTIGE_RAISES[name] ?? 'eff' : null;
-  const unstaffed = kind === 'prestige' ? (w.parts.find(p => p.label === 'Standing')?.value ?? 0) * w.eff : null;
   const tip = [
     name,
     kind === 'housing' ? `${value} of ${slots} ${name === 'Dormitory' ? 'rooms' : 'cells'} filled`
       : kind === 'goods' && goods.length > 1 ? `this week ${goods.map(g => `${g.icon} ${n1(g.units)}`).join(' · ')}` : `this week ${icon} ${n1(value)}${unit}`,
     ...(kind === 'housing' ? [] : [kind === 'goods' && goods.length > 1 ? `last week ${goods.map(g => `${g.icon} ${n1(g.last)}`).join(' · ')}` : `last week ${icon} ${n1(last)}${unit}`]),
-    ...(kind === 'prestige' ? [`part of ${RESOURCE_GLYPH.prestige} held`, `upgrades raise its ${raises === 'base' ? 'base work' : 'effectiveness'}`] : []),
+    ...(kind === 'prestige' ? [`part of ${RESOURCE_GLYPH.prestige} held`] : []),
     ...(kind === 'housing' ? [] : [workText(w), ...w.parts.slice(0, 6).map(partLine)]),
     ...(jobs.length ? [`${working} of ${slots} working${away.length ? ` · ${away.length} away` : ''}`] : []),
     ...(ran < 1 - EPS ? [`efficiency ${Math.round(ran * 100)}%`] : []),
     ...(short ? [`${short} not served this week`] : []),
   ];
-  return { name, kind, icon, value, last, wp, base: w.base, effMult: w.eff, raises, parts: w.parts, unstaffed, workText: kind === 'housing' ? '' : workText(w), lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
+  return { name, kind, icon, value, last, wp, base: w.base, effMult: w.eff, parts: w.parts, workText: kind === 'housing' ? '' : workText(w), lastWp, goods, need, serves, workers, slots, away, idle, short, blocked, ...(ran < 1 - EPS ? { eff: ran } : {}), tip };
 }
 
 /**
@@ -545,9 +541,10 @@ export const pitXp = (s: GameState): number => Math.round(pitOutput(s) * P.capti
 /**
  * The designer, 2026-11-15 ("inn should explain what WP does"; D-0664: a number's rule is shown in the open): what a service
  * building's work buys, in plain lines both UIs print. The Inn and the Market turn work into the quality star of what turns up
- * (P.quest.innRows: one row a point of work above 1), never into more of it. null for a building whose work is its own number.
+ * (P.quest.innRows: one row a point of work above 1), never into more of it; the Infirmary says how its beds heal (D-0671). null for a building whose work is its own number.
  */
 export function workDoes(s: GameState, name: string): string[] | null {
+  if (name === 'Infirmary') return ['A bed heals one injury a week for its fee. The Doctor serves Medicine.']; // D-0671
   if (name !== 'Inn' && name !== 'Market') return null;
   const rows = name === 'Inn' ? P.quest.innRows : P.quest.marketRows; // D-0668: the Market keeps the old table
   const wp = buildingKey(s, name).wp, top = rows.length, grows = name === 'Inn', steps = Math.max(0, grows ? wp - 1 : Math.min(top - 1, wp - 1));
@@ -558,9 +555,12 @@ export function workDoes(s: GameState, name: string): string[] | null {
     ? 'One recruit comes each week the Inn is staffed. More work brings better recruits, never more of them.'
     : "The Trader's work raises the quality of the Unknowns on the stall, never their price or their number.";
   const next = Math.floor(steps) + 1; // the next whole row; between two rows the odds blend, so every bit of work counts (D-0667)
+  // D-0669, D-0690: the Wanted notice's price in the open, beside the odds without it, before it is switched on and while it is
+  const seek = grows && innSeekOpen(s) ? innSeek(s) : undefined, lower = `the odds read ${P.quest.innSeekRows} work lower: ${odds(Math.max(0, steps - P.quest.innSeekRows))}`;
   return [
     what,
     `This week's work ${figText(wp)}: ${odds(steps)}.`,
+    ...(seek === undefined ? [] : seek ? [`Looking for ${seek} (every recruit comes with it): ${lower}.`] : [`Looking for a skill (the Wanted notice): ${lower}.`]),
     ...(next <= top - 1 || grows ? [`At work ${next + 1}: ${odds(next)}. In between, the odds move smoothly.`] : ['This is the best it gets.']),
   ];
 }

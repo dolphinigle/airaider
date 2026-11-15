@@ -573,7 +573,7 @@ describe('combat.md: HP, injuries, wipes (with the quest run)', () => {
   it('C26/C27: the 4th injury kills; when every merc is out the quest ends as a wipe', () => {
     let s = inRun(12, 14);
     const id = s.quest.run!.squad[0]!;
-    s.roster.mercs.find(m => m.id === id)!.injuries = [0, 1, 2].map(i => ({ name: 'Fever', attr: 'CON' as const, wp: 0, week: i }));
+    s.roster.mercs.find(m => m.id === id)!.injuries = [0, 1, 2].map(i => ({ name: 'Fever', attr: 'CON' as const, week: i }));
     for (let k = 0; k < 12 && !s.quest.run!.result; k++) s = go(s).s;
     expect(s.quest.run!.result).toBe('wipe');
     expect(s.roster.mercs.some(m => m.id === id)).toBe(false);

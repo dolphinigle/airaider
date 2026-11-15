@@ -25,7 +25,7 @@ import {
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, rationItems, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
-  healFee,
+  healFee, innSeekOpen,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -94,7 +94,7 @@ export const HABITS = {
   prestigeHoldSlot: 101,
   ladderPush: 25,         // D-0367: a Prestige building's research or build ranks this much higher while the ladder's first rungs are unpaid (the visible opening goal pulls a player to the Prestige source)
   starvedNeed: 99,        // BT-002: research of the maker of a good the built Mess Hall's first item lacks (above every other research but the Mess Hall's 100)
-  ladderPushRungs: 1,     // ... for the first this many rungs
+  ladderPushRungs: 3,     // ... for the first this many rungs (E-0260: was 1; with no Prestige unstaffed the second Prestige building, built for the first rungs, waited 20 weeks for a spare hand on 2 of 6 seeds)
   idlePrestigePush: true, // B5 loop 2 (E-0158): ... and while gold piles past the reserve and pileWeeks of wages (the next rung waits on Prestige)
   avenueTier: 60,         // an avenue building's tier step ranks here at weight 1 (the weight scales it); its "special" upgrades one more
   avenueFocus: 1,         // a weight at or above this is an all-in avenue: its building is researched sooner and its Jobs staffed first
@@ -453,7 +453,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? toggleAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? targetAct(s);
+  return prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? toggleAct(s) ?? seekAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -793,8 +793,9 @@ function usedGoods(s: GameState): Set<string> {
 }
 
 /** Priority of a need building's first worker (Food first: it alone has a penalty at zero, D-0307). */
-const needPrio = (need: string, injured: boolean, thralls: number): number =>
-  need === 'Food' ? 96 : need === 'Medicine' ? (injured ? 93 : 60) : need === 'Discipline' || need === 'Keep' ? (thralls ? 70 : 0) : 89;
+// D-0671: the Doctor serves Medicine like any need building's staff; healing needs only a bed and the fee
+const needPrio = (need: string, thralls: number): number =>
+  need === 'Food' ? 96 : need === 'Medicine' ? 60 : need === 'Discipline' || need === 'Keep' ? (thralls ? 70 : 0) : 89;
 
 interface JobCtx { used: Set<string>; injured: boolean; makers: Set<string>; feeds: Map<string, number>; rationCost: Map<string, string>; prestigeWall: boolean; goodsWall: boolean; goalGold: number; servable: Set<string>; jobGap: boolean }
 
@@ -828,9 +829,9 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   // a server with nothing to serve is a wasted hand, except the Doctor, who also heals (D-0305)
   // D-0426: the Mess Hall's Server outranks every slot (a merc short of Food leaves; a dimmed Prestige recovers)
   if (need === 'Food' && !copy && x.servable.has(need)) return HABITS.foodSlot;
-  if (need) return !x.servable.has(need) && !(need === 'Medicine' && x.injured) ? (copy ? 0 : 15) : copy ? 30 : needPrio(need, x.injured, s.roster.thralls.length);
+  if (need) return !x.servable.has(need) ? (copy ? 0 : 15) : copy ? 30 : needPrio(need, s.roster.thralls.length);
   if (cat === 'Prestige') {
-    if (copy) return 40;
+    if (copy) return x.prestigeWall ? 80 : 55; // D-0665: a second worker adds as much Prestige as the first (was 40 when the places divided it)
     // its Prestige holds up what was bought with it (losing it dims the newest buys), with the margin a player keeps free
     // BT-001 (E-0101): with no Prestige for a standing building, a Prestige building that holds up what is in use outranks the need servers
     // (a dimmed base serves nobody; one Cook-Scribe sent to the Mess Hall left the Library empty, held fell to 0 and nothing ever restarted)
@@ -867,7 +868,7 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
 
 /**
  * The Prestige buildings whose Prestige holds up what is in use, counted together: the rest of held first, then each
- * building's Prestige (last week's, or its tier's part when unstaffed), biggest first, until in use plus the margin is
+ * building's Prestige (last week's, or one worker's when unstaffed: D-0666, an unstaffed one holds none), biggest first, until in use plus the margin is
  * covered. Testing each alone let all of them look spare at once: E-0039 r3 saw five go unstaffed together and held swing
  * 600 ↔ 1,300 every other week. Staffed or not, the same buildings come out, so the pick holds still week to week.
  */
@@ -876,7 +877,7 @@ function neededPrestige(s: GameState): Set<string> {
   return memo(NEEDED_PR, s, () => {
     const pr = s.base.prestige, inUse = pr.entries.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0);
     const bs = Object.values(s.base.buildings).filter(b => category(b.name) === 'Prestige' && (JOBS[b.name] ?? []).length);
-    const worth = (b: (typeof bs)[number]): number => pr.sources[b.name] || P.prestige.buildingPerTier * activeTier(activeNodes(s, b));
+    const worth = (b: (typeof bs)[number]): number => pr.sources[b.name] || P.prestige.buildingPerW;
     let held = pr.held - bs.reduce((a, b) => a + (pr.sources[b.name] ?? 0), 0);
     const out = new Set<string>(), want = inUse + HABITS.prestigeMargin * pr.held;
     for (const b of bs.sort((x, y) => worth(y) - worth(x))) { if (held >= want) break; out.add(b.name); held += worth(b); }
@@ -888,8 +889,8 @@ interface Staffing { want: Map<string, string>; spare: number; waiting: number; 
 const STAFF = new WeakMap<GameState, Staffing>();
 
 /**
- * The wanted Jobs: unit → "building#job", slots by priority, best skill first; injured mercs rest as Patients when a Doctor
- * is placed. `spare`: units left over or in low-priority slots (the manpower the base can still give a new building).
+ * The wanted Jobs: unit → "building#job", slots by priority, best skill first; injured mercs rest as Patients (D-0671: no Doctor needed).
+ * `spare`: units left over or in low-priority slots (the manpower the base can still give a new building).
  */
 export function desiredJobs(s: GameState): Staffing {
   const hit = STAFF.get(s);
@@ -918,7 +919,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
   const feeds = new Map<string, number>();
   for (const [b, need] of Object.entries(NEED_OF)) {
     if (!s.base.buildings[b]) continue;
-    const p = needPrio(need, false, s.roster.thralls.length);
+    const p = needPrio(need, s.roster.thralls.length);
     for (const i of needItems(need)) if (i.tier <= s.base.buildings[b]!.tier) i.goods.forEach(g => feeds.set(g, Math.max(feeds.get(g) ?? 0, p)));
   }
   // D-0451: the rations are drawn from week 1, building or not: each ration good's maker ranks just below its need's slot while it runs low
@@ -977,9 +978,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
   const soleServer = servers.length === 1 ? servers[0] : undefined;
   const sick = inf ? s.roster.mercs.filter(m => m !== bestDoc && m !== soleServer && !away.has(m.id) && (m.injuries.length >= 2 || (m.injuries.length && m.battle.length)))
     .sort((a, b) => b.injuries.length - a.injuries.length).slice(0, inf.jobs[pk]?.slots ?? 0) : [];
-  let r = place(sick);
-  // no Doctor: only the badly hurt rest (a Patient still heals slowly, E-0039 r4)
-  if (sick.length && ![...r.out.values()].includes(`Infirmary#${JOBS.Infirmary!.findIndex(j => j.kind === 'worker')}`)) r = place(sick.filter(m => m.injuries.length >= 2));
+  const r = place(sick); // D-0671: a bed heals one injury a week for its fee, Doctor or not
   const spare = units.filter(u => !away.has(u.id) && (!r.out.has(u.id) || (r.prio.get(u.id) ?? 100) < 50)).length;
   return { want: r.out, spare, waiting: r.waiting, prio: r.prio };
 }
@@ -1220,6 +1219,26 @@ function toggleAct(s: GameState): Act | null {
     }
   }
   return null;
+}
+
+/**
+ * D-0669, D-0690: the skill a sensible player names on the Inn's Wanted notice: a built building's merc Job nobody on the roster
+ * (or met at the Inn) can take, in base order (no Doctor with an Infirmary); else, while the squad is short of fighters, the combat
+ * skill the roster holds least; else none (the open table's better odds).
+ */
+function seekWanted(s: GameState): string | null {
+  const units = [...allUnits(s), ...s.roster.met];
+  for (const b of Object.keys(s.base.buildings)) for (const j of JOBS[b] ?? []) if (j.kind === 'worker' && j.skill && j.who !== 'thrall' && !units.some(u => canWork(u, j))) return j.skill;
+  if (!fighterShort(s)) return null;
+  const held = (k: string): number => s.roster.mercs.filter(m => m.battle.some(x => x.skill === k)).length;
+  return (['Melee', 'Ranged', 'Magic', 'Spirit'] as const).reduce((a, k) => (held(k) < held(a) ? k : a));
+}
+/** Name (or switch off) the Inn's Wanted notice to match seekWanted, once it is bought. */
+function seekAct(s: GameState): Act | null {
+  const b = s.base.buildings.Inn;
+  if (!b || !innSeekOpen(s)) return null;
+  const want = seekWanted(s);
+  return (b.seek ?? null) === want ? null : listed(s, { screen: 'building', id: 'Inn' }, { t: 'innSeek', skill: want });
 }
 
 // ------------------------------------------------------------ production tiles (D-0549): focus a building on what is short
@@ -1530,8 +1549,10 @@ function nodeScore(s: GameState, b: string, kind: string, n: { good?: string; it
     case 'slot': return idle > 0 && staffed && slotFull(s, b, n.job ?? 0) ? (need || cat === 'Prestige' ? 60 : 45) : 0;
     // a staffed need building's next tier opens the next items: the Morale past each tier's levels (D-0300)
     case 'tier': return b === 'Dormitory' ? (freeRooms(s) <= 0 ? (roomAtTier(s) ? 55 : handsShort ? 87 : 78) : 30)
-      : b === 'Captive Quarters' ? (freeCells(s) <= 0 && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 55 : 20) : staffed ? 35 : 15;
+      : b === 'Captive Quarters' ? (freeCells(s) <= 0 && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
+    // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
+    case 'special': return b === 'Inn' && seekWanted(s) ? 50 : b === 'Inn' ? 25 : 15;
     case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now
     case 'toggle': {
       // a need item whose goods sit in stock is Morale for everyone next week, for a small price (E-0039 r2: games, coal,

@@ -19,7 +19,7 @@ export interface SkillState {
 export interface Trait { kind: TraitKind; name: string; skin?: string; skill?: BattleSkill }
 
 /** D-0305: an injury trait, −4 to one attribute until healed by the Infirmary's Patient Job. */
-export interface Injury { name: string; attr: Attr; wp: number; week: number } // wp: healing work points put in so far
+export interface Injury { name: string; attr: Attr; week: number } // D-0671: a bed heals one a week for its fee (no work counted)
 
 /** D-0294: one mod on a fighter's attack; a conversion is { mod: 'to', type }. */
 export interface AbilityMod { mod: AbilityModName | 'to'; type?: DamageType }

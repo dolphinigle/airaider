@@ -2,8 +2,7 @@
 // both UIs read; a built Prestige building keeps a standing base value unstaffed (D-0490, D-0500) and a worker adds to it.
 import { describe, expect, it } from 'vitest';
 import { buildingKey, newGame, P, workW } from '../src/engine';
-import { applyBaseCommand, buildingWp, libraryOpen, prestigeSources, recountPrestige, runHomeWork, servicePoints, treeOf } from '../src/engine/base';
-import { PRESTIGE_RAISES, BUILDINGS } from '../src/engine/data';
+import { applyBaseCommand, buildingWp, libraryOpen, prestigeSources, recountPrestige, runHomeWork, servicePoints } from '../src/engine/base';
 import { applyEff } from '../src/engine/base/rules';
 import { projectedState } from '../src/engine/week/views';
 import type { BaseCommand, GameEvent, GameState, Merc } from '../src/engine/types';
@@ -88,49 +87,46 @@ describe('buildingWp: one function, base x effectiveness (D-0492, D-0499)', () =
   });
 });
 
-describe('a built Prestige building keeps a base value unstaffed (D-0490, D-0500)', () => {
-  it('shows its standing base unstaffed, and a worker adds to it', () => {
+describe('a Prestige building holds work and Prestige only through its workers (D-0665, D-0666)', () => {
+  it('holds no work unstaffed; a worker brings the work', () => {
     const s = base();
     build(s, 'Garden');
     const idle = buildingWp(s, 'Garden');
-    expect(P.prestige.standingBase).toBeGreaterThan(0);
-    expect(idle.base).toBeCloseTo(P.prestige.standingBase);
-    expect(idle.wp).toBeCloseTo(P.prestige.standingBase);
-    expect(idle.work).toBe(0);
-    expect(idle.parts[0]).toMatchObject({ label: 'Standing', kind: 'base' });
+    expect(idle.base).toBe(0);
+    expect(idle.wp).toBe(0);
+    expect(idle.parts.filter(p => p.kind === 'base')).toEqual([]);
     const m = worker(s, 'Nature', 5);
     run(s, { t: 'assign', unit: m.id, building: 'Garden', job: 0 });
     const staffed = buildingWp(s, 'Garden');
-    expect(staffed.base).toBeCloseTo(P.prestige.standingBase + workW(5));
-    expect(staffed.wp).toBeGreaterThan(idle.wp);
+    expect(staffed.base).toBeCloseTo(workW(5));
     expect(staffed.work).toBeCloseTo(workW(5));
   });
-  it('gives a sliver of Prestige unstaffed (its work share only); the tier part and the bonus wait for a worker', () => {
+  it('holds no Prestige unstaffed; staffed it holds Prestige a point of work x its work, plus its bonus, with no tier part', () => {
     const s = base();
     build(s, 'Garden');
+    for (const e of s.base.prestige.entries) e.cost = 0; // nothing in use, so nothing dims while the base holds no Prestige
     week(s);
-    const idle = s.base.prestige.sources.Garden!;
-    expect(idle).toBeGreaterThan(0);
-    expect(idle).toBeLessThan(P.prestige.buildingPerTier);
-    expect(s.base.prestige.sourceDetails!.Garden!.find(d => d.id === 'tier')!.amount).toBe(0);
+    expect(s.base.prestige.sources.Garden ?? 0).toBe(0);
     const m = worker(s, 'Nature', 5);
     run(s, { t: 'assign', unit: m.id, building: 'Garden', job: 0 });
     week(s);
-    expect(s.base.prestige.sources.Garden!).toBeGreaterThan(P.prestige.buildingPerTier);
+    const d = s.base.prestige.sourceDetails!.Garden!;
+    expect(d.map(x => x.id)).toEqual(['work', 'bonus']);
+    expect(d[0]!.amount).toBeCloseTo(P.prestige.buildingPerW * s.base.output.Garden!);
   });
-  it('the Library opens Prestige and research unstaffed, and shows its base value', () => {
+  it('the Library opens Prestige and research unstaffed, and holds nothing until someone works there', () => {
     const s = base();
     expect(s.base.buildings.Library).toBeDefined();
     expect(libraryOpen(s)).toBe(true);
     week(s);
-    expect(s.base.output.Library).toBeCloseTo(P.prestige.standingBase);
+    expect(s.base.output.Library ?? 0).toBe(0);
     expect(buildingKey(s, 'Library').kind).toBe('prestige');
-    expect(buildingKey(s, 'Library').wp).toBeGreaterThan(0);
-    expect(s.base.prestige.sources.Library).toBeGreaterThan(0);
+    expect(s.base.prestige.sources.Library ?? 0).toBe(0);
   });
-  it('Prestige-short dimming still scales it: a research entry at half efficiency halves the base value', () => {
+  it('Prestige-short dimming still scales it: a research entry at half efficiency halves the work', () => {
     const s = base();
     build(s, 'Garden');
+    run(s, { t: 'assign', unit: worker(s, 'Nature', 5).id, building: 'Garden', job: 0 });
     const full = buildingWp(s, 'Garden');
     s.base.prestige.entries.find(e => e.kind === 'research' && e.building === 'Garden')!.eff = 0.5;
     s.base.buildings.Garden!.eff = 0.5;
@@ -144,23 +140,12 @@ describe('a built Prestige building keeps a base value unstaffed (D-0490, D-0500
     applyEff(s2);
     expect(buildingWp(s2, 'Garden').eff).toBeLessThan(1);
   });
-  it('each Prestige building says whether its upgrades raise Base WP or Effectiveness; a Base-raising one grows its standing with each tier step', () => {
-    const prestige = Object.values(BUILDINGS).filter(b => b.category === 'Prestige').map(b => b.name);
-    expect(Object.keys(PRESTIGE_RAISES).sort()).toEqual(prestige.sort());
-    expect(PRESTIGE_RAISES.Library).toBe('eff');
-    expect(PRESTIGE_RAISES.Garden).toBe('base');
-    expect(buildingKey(base(), 'Library').raises).toBe('eff');
+  it('a worker counts the same at a one-place and a two-place building (D-0665): no division by places', () => {
     const s = base();
-    build(s, 'Garden');
-    const g0 = buildingWp(s, 'Garden').base, l0 = buildingWp(s, 'Library').base;
-    expect(treeOf('Garden').some(n => n.id === 't2')).toBe(true);
-    run(s, { t: 'buy', building: 'Garden', node: 't2' });
-    run(s, { t: 'buy', building: 'Library', node: 't2' });
-    expect(buildingWp(s, 'Garden').base).toBeGreaterThan(g0); // Base-raising: the standing grows with the step
-    expect(buildingWp(s, 'Library').base).toBeCloseTo(l0);   // Effectiveness-raising: the base stays, the step multiplies
-    expect(buildingWp(s, 'Library').eff).toBeGreaterThan(1);
-    expect(buildingKey(s, 'Garden').tip.join('\n')).toMatch(/upgrades raise its base work/);
-    expect(buildingKey(s, 'Library').tip.join('\n')).toMatch(/upgrades raise its effectiveness/);
+    const m = worker(s, 'Lore', 5);
+    run(s, { t: 'assign', unit: m.id, building: 'Library', job: 0 });
+    week(s);
+    expect(s.base.prestige.sourceDetails!.Library!.find(x => x.id === 'work')!.amount).toBeCloseTo(P.prestige.buildingPerW * s.base.output.Library!);
   });
   it('the Prestige sources and the tile read the same projected figure (the assign preview and the top bar agree)', () => {
     const s = base();

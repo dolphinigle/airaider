@@ -249,7 +249,7 @@ describe('mercs.md checklist: rolling a merc', () => {
     for (const m of ms) for (const v of Object.values(m.attrs)) { expect(Number.isInteger(v)).toBe(true); expect(v).toBeGreaterThanOrEqual(50); expect(v).toBeLessThanOrEqual(150); }
     const m = { ...ms[0]!, traits: [] as Merc['traits'] };
     expect(attrTenths(m, 'STR')).toBe(m.attrs.STR);
-    const hurt = { ...m, injuries: [{ name: 'Broken Arm', attr: 'STR' as const, wp: 0, week: 1 }] };
+    const hurt = { ...m, injuries: [{ name: 'Broken Arm', attr: 'STR' as const, week: 1 }] };
     expect(attrTenths(hurt, 'STR')).toBe(m.attrs.STR - 40);
   });
   it('M12/M13: one race, gender, background; 1–3 personality, never both ends; backgrounds shift no attribute', () => {

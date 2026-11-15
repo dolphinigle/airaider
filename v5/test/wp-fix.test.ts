@@ -120,15 +120,12 @@ describe('the text card (review fix 3)', () => {
 });
 
 describe('a tip prints a base part like the card does (review fix 5)', () => {
-  it('a built Prestige building\'s standing value reads the same in the tile tip as the card\'s figure', () => withP(() => P.prestige, { standingBase: 0.0625 }, () => {
-    const s = rich();
-    const t2 = choices(onCard(s, 'Garden')).find(x => x.cmd.t === 'buy' && x.cmd.building === 'Garden' && x.cmd.node === 't2');
-    expect(t2, 'Garden tier step is buyable').toBeDefined();
-    run(s, t2!.cmd as BaseCommand);
-    const k = buildingKey(s, 'Garden'), standing = k.parts.find(p => p.label === 'Standing')!;
-    expect(standing).toBeDefined();
-    expect(standing.value).toBeLessThan(1);
-    expect(k.tip.join('\n')).toContain(`+${figText(standing.value)} Standing`);
-    expect(figText(standing.value)).not.toBe(String(Math.round(standing.value * 10) / 10)); // two decimals under 1, where one decimal would differ
-  }));
+  it('a worker\'s work reads the same in the tile tip as the card\'s figure', () => {
+    const s = rich(), c = assigns(s, 'Library')[0];
+    expect(c, 'someone can work the Library').toBeDefined();
+    run(s, c!.cmd as BaseCommand);
+    const k = buildingKey(s, 'Library'), part = k.parts.find(p => p.kind === 'base')!;
+    expect(part).toBeDefined();
+    expect(k.tip.join('\n')).toContain(`+${figText(part.value)} ${part.label}`);
+  });
 });

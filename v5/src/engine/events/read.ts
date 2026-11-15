@@ -38,8 +38,6 @@ export function questStamp(s: GameState): Pick<Quest, 'foeMult' | 'foeExtra' | '
 }
 /** D-0406 Dread Fog: the share of its HP a squad starts a quest with. */
 export const startHpShare = (s: GameState): number => (has(s, 'dreadFog') ? P.events.dreadFogHp : 1);
-/** D-0406 Visiting Surgeon: the Infirmary's healing factor. */
-export const surgeonMult = (s: GameState): number => (has(s, 'surgeon') ? P.events.surgeonMult : 1);
 /** D-0406 Quiet Road: the Inn's Strangers do not come this week. */
 export const quietRoad = (s: GameState): boolean => has(s, 'quietRoad');
 /** D-0406 Travelling Merchant: a stall stands this week whether or not the Market does, and it sells without a Trader. */

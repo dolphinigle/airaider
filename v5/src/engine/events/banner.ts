@@ -78,10 +78,6 @@ function lines(s: GameState, d: EventDef, note?: string): Pick<EventBanner, 'eff
       effects: ['No Strangers come to the Inn this week.'],
       target: { building: 'Inn' },
     };
-    case 'surgeon': return {
-      effects: [`The Infirmary heals ×${E.surgeonMult} this week.`],
-      target: { building: 'Infirmary' },
-    };
   }
 }
 
@@ -119,7 +115,6 @@ function chips(s: GameState, d: EventDef, note?: string): EventChip[] {
     case 'washedRoad': return last(c(MARKET, `Wares −${pct(1 - E.washedRoadKeep)}`), c(UNKNOWN, 'No premium'));
     case 'merchant': return last(c(MARKET, 'Full stall, no Trader'));
     case 'quietRoad': return last(c('🧑', 'Inn: 0 Strangers'));
-    case 'surgeon': return last(c('🩺', `Healing ×${r1(E.surgeonMult)}`));
   }
 }
 

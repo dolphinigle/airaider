@@ -10,7 +10,7 @@
 
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
-import { consumeNeeds, isConsumed, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
+import { consumeNeeds, figText, isConsumed, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { autoLevelUps, canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, type LeaveNeed } from '../data';
 import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary, usedAt } from '../stock';
@@ -93,12 +93,12 @@ export function previewWeek(s: GameState): WeekPreview {
 export function prestigeFormula(s: GameState, name: string): { total: number; parts: { label: string; amount: number; how: string }[] } | null {
   const d = previewWeek(s).prestige.details[name], j = JOBS[name]?.[0];
   if (!d || !j) return null;
-  const pr = P.prestige, max = j.max ?? 1, how: Record<string, string> = {
-    tier: `${pr.buildingPerTier} a tier it runs at, while someone works here`,
-    work: `${pr.buildingPerW} × this building's work ÷ its ${max} ${j.name} place${max === 1 ? '' : 's'}`,
+  const pr = P.prestige, work = (d.find(x => x.id === 'work')?.amount ?? 0) / pr.buildingPerW;
+  const how: Record<string, string> = { // D-0665, D-0666: Prestige a point of work × the building's work, + its bonus
+    work: `${pr.buildingPerW} a point of work × this building's work ${figText(work)}`,
     bonus: 'its unique bonus, never more than the rest',
   };
-  const parts = d.filter(x => x.amount > 1e-9 || x.id !== 'bonus').map(x => ({ label: x.id === 'tier' ? 'Tier' : x.name, amount: x.amount, how: how[x.id] ?? '' }));
+  const parts = d.filter(x => x.amount > 1e-9 || x.id !== 'bonus').map(x => ({ label: x.name, amount: x.amount, how: how[x.id] ?? '' }));
   return { total: d.reduce((a, x) => a + x.amount, 0), parts };
 }
 
