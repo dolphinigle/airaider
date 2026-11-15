@@ -45,7 +45,7 @@ describe('report XP (D-0540)', () => {
   it('a full bar and a frozen bar gain 0', () => {
     const s = clone(s0), [a, b] = s.roster.mercs as [typeof s.roster.mercs[0], typeof s.roster.mercs[0]];
     a.xp = xpToNext(a) * P.roster.xpBank;            // the bar holds one full bar and takes no more (D-0390)
-    b.level = 4; b.morale = 0; b.xp = 0;             // earned above what Morale supports: frozen
+    b.level = 12; b.morale = 0; b.xp = 0;            // earned above what Morale supports: frozen (E-0241: Lv 12 needs Morale 35, beyond any week-3 base; at Lv 4 a week-3 Tavern supported it)
     resolve(s);
     expect(s.report!.xp![a.id]!.got).toBe(0);
     expect(s.report!.xp![b.id]!.got).toBe(0);
@@ -104,10 +104,10 @@ describe('report skill level-ups (D-0543)', () => {
 
   it('a skill Morale holds does not level and is not in the report', () => {
     const s = clone(s0), { m, skill } = worker(s), sk = m.skills[skill]!;
-    m.level = 6; m.xp = 0; sk.level = 3; sk.star = Math.max(sk.star, 5); sk.xp = P.roster.skillXpToNext[3]! - 1;
+    m.level = 12; m.xp = 0; sk.level = 9; sk.star = Math.max(sk.star, 5); sk.xp = P.roster.skillXpToNext[9]! - 1;
     resolveWeek(s, [], []);
-    expect(skillCap(m)).toBeLessThanOrEqual(3);      // the fixture's Morale supports no more than Lv 3 (P.morale.forLevel[4] is 2.5)
-    expect(sk.level).toBe(3);
+    expect(skillCap(m)).toBeLessThanOrEqual(9);      // a week-3 base's Morale supports no more than Lv 9 (P.morale.forLevel[10] is 18; E-0241: was Lv 3 at 2.5, which a week-3 Tavern now reaches)
+    expect(sk.level).toBe(9);
     expect((s.report!.skillUps ?? []).some(u => u.unit === m.id && u.skill === skill)).toBe(false);
   });
 });
@@ -211,7 +211,7 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
     expect(one(s, 'request')?.why).toBe('saw the company finish a request for the miller');
     s = plainWeek(); s.events = { ...(s.events ?? {}), active: [{ id: 'free.recruit' }] } as never;
     expect(one(s, 'event')?.why).toMatch(/^lived through the week's event, Wandering Sellsword: a sellsword turns up/);
-    s = plainWeek();
+    s = plainWeek(); s.raised = []; s.report!.morale = []; // E-0241: nothing built and no Morale swing this week (the auto-played fixture's week 3 may build a need building), so the season is the third voice
     const se = seasonAt(s, s.report!.week), want = se.week === 1 || se.week === se.weeks;
     expect(!!one(s, 'season')).toBe(want);
   });
