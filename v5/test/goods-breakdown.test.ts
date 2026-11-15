@@ -17,7 +17,7 @@ function playTo(seed: number, weeks: number): GameState {
 }
 
 function sums(st: GameState): void {
-  const ls = st.base.flowLines ?? [];
+  const ls = (st.base.flowLines ?? []).filter(l => l.who !== 'Decay'); // D-0790: decay has its own lines, never in flows (made and used)
   for (const [g, f] of Object.entries(st.base.flows)) {
     const mine = ls.filter(l => l.good === g);
     expect(mine.filter(l => l.amount > 0).reduce((a, l) => a + l.amount, 0), `${g} made`).toBeCloseTo(f.made, 6);
