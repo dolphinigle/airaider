@@ -17,6 +17,7 @@ import type { Choice, GameState, Lesson, Merc } from '../../engine/types';
 import { SKILL_ICON, buildingImg, byId, findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
 import { Badge, Chip, Gauge, Panel, Popover, PortraitCard, ScreenHead, Slot, Stepper, num, tip } from '../kit';
+import { WorkDoes } from './common';
 import { Rest, unitOf } from './parts';
 import { toResearch } from './Housing';
 import type { ScreenProps } from './props';
@@ -210,6 +211,7 @@ export function Training({ s, cs, send, act }: ScreenProps) {
   return (
     <section className="screen tg" data-testid="training">
       <ScreenHead title={title} cs={cs} send={send} />
+      <WorkDoes s={s} name={TRAINING} />
       <div className="tg-benches">
         {trainers.map(t => {
           const mine = lessonsOf(s).filter(l => l.trainer === t.id), left = placesLeft(s, t.id), pace = paceOf(s, t);

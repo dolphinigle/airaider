@@ -54,14 +54,14 @@ const clearToasts = async () => {};
 
 // 1. wide: the bench and the slots
 await open({ width: 1366, height: 1500 });
-const bench = page.locator('[data-testid="tray"]'), note = page.locator('[data-testid="tray-note"]');
+const bench = page.locator('[data-testid="tray"]'), note = page.locator('[data-testid="tray-note"]'), ctl = page.locator('[data-testid="tray-ctl"]');
 check((await page.locator('[data-testid="bench"], [data-testid="enddock"]').count()) === 0, 'no bench and no second bottom bar');
-check((await bench.locator('[data-testid="tray-card"]:has(.tc-fact.idle)').count()) >= 1, 'the tray shows the worker with no Job as Idle');
+check((await bench.locator('[data-testid="tray-card"][data-idle]').count()) >= 1 && /[1-9]/.test(await page.locator('[data-testid="tray-f-idle"]').innerText()), 'the tray holds the worker with no Job (the Idle filter counts it)');
 check((await page.locator('.tile .k-slot.s-filled').count()) >= 5 && (await page.locator('.tile .k-slot.s-empty').count()) >= 1, 'the tiles show their Job slots: workers\' faces and empty slots');
 await shot('base-wide');
 
 // 2. a tray card dragged onto a free lit slot takes the Job (the Job board's assign)
-const free = bench.locator('[data-testid="tray-card"]:has(.tc-fact.idle)').first(), who = await unitAt(free);
+const free = bench.locator('[data-testid="tray-card"][data-idle]').first(), who = await unitAt(free);
 await lift(free);
 const lit = page.locator('.tile .k-slot.s-empty.lit'), unlit = page.locator('.tile .k-slot.dim');
 check((await page.locator('.dragghost').count()) === 1, 'a drag ghost follows the pointer');
@@ -112,9 +112,9 @@ await clearToasts();
 const w = page.locator('.tile .k-slot.s-filled').first(), uw = await unitAt(w);
 await lift(w);
 check(await bench.evaluate(e => e.classList.contains('can')), 'the tray is lit while a worker is dragged');
-await release(note);
+await release(ctl);
 s = await save();
-check(jobOf(s, uw) === null && (await bench.locator(`[data-testid="tray-card"][data-u="${uw}"] .tc-fact.idle`).count()) === 1, 'a worker dropped on the tray has no Job and reads Idle');
+check(jobOf(s, uw) === null && (await bench.locator(`[data-testid="tray-card"][data-u="${uw}"][data-idle]`).count()) === 1, 'a worker dropped on the tray has no Job (idle)');
 check(/has no Job/.test(await toasts()), 'the tray drop says they have no Job');
 await clearToasts();
 

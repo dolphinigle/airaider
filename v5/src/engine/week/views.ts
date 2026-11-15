@@ -12,6 +12,8 @@ import { goodValue, isPrestigeBuilding } from '../base/tree';
 import { applyRosterCommand, canLevelUp, innSeek, innSeekOpen, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
+import { payFactor, payRule } from '../contracts';
+import { starOdds } from '../quest/board';
 import { needFree, outputMult } from '../events/read';
 import { boostMods, lastGood, recipesAt, tileGate, tilePrice, tileYield } from '../base/tiles';
 import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, traitGlyph, type SkillName } from '../data';
@@ -198,7 +200,9 @@ export function moraleSources(s: GameState, m: Merc): MoraleSources {
   }
   for (const t of parts.traits) rows.push({ kind: 'trait', label: t.name, icon: traitGlyph(m.traits.find(x => x.name === t.name)?.kind ?? 'personality', t.name), value: t.v, tip: [`trait: ${t.v > 0 ? '+' : ''}${n1(t.v)} ${terror ? 'Terror' : 'Morale'}`] });
   if (Math.abs(parts.relic) >= 0.005) rows.push({ kind: 'relic', label: terror ? 'Cell relic' : 'Room relic', icon: RUNG_GLYPH.relic!, value: parts.relic, tip: [`the relic in ${terror ? 'its cell' : 'its room'}`] });
-  for (const x of parts.unmet) rows.push({ kind: 'penalty', label: `No ${x.need}`, icon: NEED_GLYPH[x.need] ?? '•', value: x.v, tip: x.need === 'Food' ? ['no Food Morale this week', ...(whys.Food ? [whys.Food] : [])] : [`got none of its ${x.need} goods this week: all out`] });
+  // The designer, 2026-11-15: "change \"no food\" to \"no mess hall\" or osmething, its misleading": the penalty row names its cause
+  // ("Mess Hall has no worker", "Tavern not built"), or that the need's goods ran out, never a bare "No Food"
+  for (const x of parts.unmet) rows.push({ kind: 'penalty', label: whys[x.need] ?? `${x.need} goods ran out`, icon: NEED_GLYPH[x.need] ?? '•', value: x.v, tip: x.need === 'Food' ? ['no Food Morale this week', ...(whys.Food ? [whys.Food] : [])] : [`got none of its ${x.need} goods this week: all out`] });
   rows.sort((a, b) => b.value - a.value); // stable: needs keep their order among equals
   const g = levelGate(s, m);
   return { stat: g.stat, rows, total: parts.total, now: m.morale, level: m.level, need: g.need, short: g.need != null ? Math.max(0, round1(g.need - parts.total)) : 0 };
@@ -548,6 +552,34 @@ const starNum = (v: number): string => `${Math.floor(v)}${v % 1 ? '½' : ''}★`
  */
 export function workDoes(s: GameState, name: string): string[] | null {
   if (name === 'Infirmary') return ['A bed heals one injury a week for its fee. The Doctor serves Medicine.']; // D-0671
+  // The designer, 2026-11-15: "buildings like market, training grounds, contract office should explain what WP does" (D-0664)
+  const pc0 = (x: number): string => `${Math.round(x * 100)}%`;
+  if (name === 'Training Ground') return [
+    `A trainer's work becomes skill XP: each student gets ${P.training.xpPerWp} XP a week for every point of the trainer's work.`,
+    'More work teaches faster, never more students.',
+  ];
+  if (name === 'Training Pit') {
+    const out = pitOutput(s);
+    return [
+      `The Trainers' work becomes XP. The thralls in the Trainee Job share it: ${P.roster.traineeXp} XP for every point of work. Each captive in a lesson gets ${P.captives.xpPerWp} skill XP a week for every point.`,
+      `This week's work ${figText(out)}: ${Math.round(out * P.roster.traineeXp)} XP between the Trainees, ${Math.round(out * P.captives.xpPerWp)} skill XP a lesson.`,
+    ];
+  }
+  if (name === 'Contracts Office') {
+    const staffed = !!s.base.buildings[name]?.jobs[0]?.workers.length, pay = payFactor(s);
+    return [
+      "The Broker's work raises what every contract pays, never how many are offered (the tier sets that).",
+      `Pay ${payRule()}. ${staffed ? `Last week's work ${figText(buildingOutput(s, name))}: pay ×${pay.toFixed(2)}.` : 'A Broker adds pay: with none, pay stays ×1.00.'}`,
+    ];
+  }
+  if (name === 'War Room') {
+    const o = starOdds(s);
+    return [
+      'The War Room raises the star of the quests on the board, never their number. A higher star pays more and finds better.',
+      `Each tier step adds ${pc0(P.quest.warRoomStarPerTier)} odds of a 2★ quest, and the same odds again of 3★; its other Effectiveness counts a step for every ${pc0(P.quest.warRoomEffPerStep)}.`,
+      `Now: ${pc0(o)} of a quest being 2★ or better, ${pc0(o * o)} of 3★.`,
+    ];
+  }
   if (name !== 'Inn' && name !== 'Market') return null;
   const rows = name === 'Inn' ? P.quest.innRows : P.quest.marketRows; // D-0668: the Market keeps the old table
   const wp = buildingKey(s, name).wp, top = rows.length, grows = name === 'Inn', steps = Math.max(0, grows ? wp - 1 : Math.min(top - 1, wp - 1));

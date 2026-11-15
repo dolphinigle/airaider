@@ -17,6 +17,7 @@ import { TypeIcon } from '../TypeIcon';
 import { ChoiceBtn } from '../ui';
 import { IconKey, LeanChips, StarRow, TicketStar, starNum } from '../icons';
 import { Badge, Chip, NodeCard, Panel, Popover, PortraitCard, ScreenHead, Slot, Tabs, num, tip, type NodeState, type TipLines } from '../kit';
+import { WorkDoes } from './common';
 import { MoreMenu } from './Stock';
 import type { ScreenProps } from './props';
 import './stock.css';
@@ -208,6 +209,7 @@ export function Market({ s, cs, send, act }: ScreenProps) {
     <section className="screen mk-screen">
       <ScreenHead title="Market" cs={cs} send={send}
         right={<><IconKey /><MoreMenu cs={cs} send={send} handled={['buyWare', 'sell', 'reveal']} skip={open ? [open.id] : []} testid="market-more" /></>} />
+      <WorkDoes s={s} name="Market" />
       <div className="mk-head">
         <span className="mk-hl">
           {b && <TraderSlot s={s} cs={cs} send={send} />}

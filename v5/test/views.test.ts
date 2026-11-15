@@ -142,7 +142,7 @@ describe('week/views: moraleSources, the Morale list (D-0541)', () => {
     const food = ms.rows.find(r => r.label === 'Food')!;
     expect(food.value).toBe(0);
     expect(food.tip[0]).toBe('Mess Hall not built');
-    expect(ms.rows.find(r => r.kind === 'penalty')).toMatchObject({ label: 'No Food', value: -P.morale.unmetPenalty.Food! });
+    expect(ms.rows.find(r => r.kind === 'penalty')).toMatchObject({ label: 'Mess Hall not built', value: -P.morale.unmetPenalty.Food! }); // the row names its cause, never a bare "No Food"
     expect(ms.rows.at(-1)!.kind).toBe('penalty'); // the negative last
   });
   it('a served need whose goods are all out is a 0 row naming the good', () => {

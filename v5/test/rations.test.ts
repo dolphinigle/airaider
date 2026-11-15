@@ -92,7 +92,8 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     const t = newGame({ seed: 2 });
     for (const g of ['water', 'wood', 'linen', 'herbs']) t.stock[g] = 0;
     const rows = moraleSources(t, t.roster.mercs[0]!).rows.filter(r => r.kind === 'penalty');
-    expect(rows.map(r => [r.label, r.value])).toEqual([['No Hygiene', -u.Hygiene!], ['No Clothing', -u.Clothing!], ['No Food', -u.Food!], ['No Drink', -u.Drink!]]);
+    expect(rows.map(r => r.value)).toEqual([-u.Hygiene!, -u.Clothing!, -u.Food!, -u.Drink!]);
+    for (const r of rows) expect(r.label, 'a penalty row names its cause, never a bare "No Food"').toMatch(/not built|has no worker|dark|ran out|out$|off$|reached/);
     expect(needNotes(t, 'Drink', unmetMercs(t).Drink).some(x => x.startsWith('UNMET this week (none of its goods): −2 Morale each'))).toBe(true);
     expect(choices({ ...t, screen: { name: 'base' } }).find(c => c.id === 'end')!.label).toContain('unmet: Food −2 Morale');
     expect(weekPlan(t).warnings.find(w => w.kind === 'short')!.text).toMatch(/unmet: Food −2 Morale \(.*\), Drink −2 \(.*\), Hygiene −1 \(.*\), Clothing −1 \(.*\)/);
