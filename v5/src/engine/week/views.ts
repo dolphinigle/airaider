@@ -541,9 +541,10 @@ export const pitXp = (s: GameState): number => Math.round(pitOutput(s) * P.capti
 /**
  * The designer, 2026-11-15 ("inn should explain what WP does"; D-0664: a number's rule is shown in the open): what a service
  * building's work buys, in plain lines both UIs print. The Inn and the Market turn work into the quality star of what turns up
- * (P.quest.innRows: one row a point of work above 1), never into more of it. null for a building whose work is its own number.
+ * (P.quest.innRows: one row a point of work above 1), never into more of it; the Infirmary says how its beds heal (D-0671). null for a building whose work is its own number.
  */
 export function workDoes(s: GameState, name: string): string[] | null {
+  if (name === 'Infirmary') return ['A bed heals one injury a week for its fee. The Doctor serves Medicine.']; // D-0671
   if (name !== 'Inn' && name !== 'Market') return null;
   const rows = name === 'Inn' ? P.quest.innRows : P.quest.marketRows; // D-0668: the Market keeps the old table
   const wp = buildingKey(s, name).wp, top = rows.length, grows = name === 'Inn', steps = Math.max(0, grows ? wp - 1 : Math.min(top - 1, wp - 1));

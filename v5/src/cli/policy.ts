@@ -793,8 +793,9 @@ function usedGoods(s: GameState): Set<string> {
 }
 
 /** Priority of a need building's first worker (Food first: it alone has a penalty at zero, D-0307). */
-const needPrio = (need: string, injured: boolean, thralls: number): number =>
-  need === 'Food' ? 96 : need === 'Medicine' ? (injured ? 93 : 60) : need === 'Discipline' || need === 'Keep' ? (thralls ? 70 : 0) : 89;
+// D-0671: the Doctor serves Medicine like any need building's staff; healing needs only a bed and the fee
+const needPrio = (need: string, thralls: number): number =>
+  need === 'Food' ? 96 : need === 'Medicine' ? 60 : need === 'Discipline' || need === 'Keep' ? (thralls ? 70 : 0) : 89;
 
 interface JobCtx { used: Set<string>; injured: boolean; makers: Set<string>; feeds: Map<string, number>; rationCost: Map<string, string>; prestigeWall: boolean; goodsWall: boolean; goalGold: number; servable: Set<string>; jobGap: boolean }
 
@@ -828,7 +829,7 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   // a server with nothing to serve is a wasted hand, except the Doctor, who also heals (D-0305)
   // D-0426: the Mess Hall's Server outranks every slot (a merc short of Food leaves; a dimmed Prestige recovers)
   if (need === 'Food' && !copy && x.servable.has(need)) return HABITS.foodSlot;
-  if (need) return !x.servable.has(need) && !(need === 'Medicine' && x.injured) ? (copy ? 0 : 15) : copy ? 30 : needPrio(need, x.injured, s.roster.thralls.length);
+  if (need) return !x.servable.has(need) ? (copy ? 0 : 15) : copy ? 30 : needPrio(need, s.roster.thralls.length);
   if (cat === 'Prestige') {
     if (copy) return x.prestigeWall ? 80 : 55; // D-0665: a second worker adds as much Prestige as the first (was 40 when the places divided it)
     // its Prestige holds up what was bought with it (losing it dims the newest buys), with the margin a player keeps free
@@ -888,8 +889,8 @@ interface Staffing { want: Map<string, string>; spare: number; waiting: number; 
 const STAFF = new WeakMap<GameState, Staffing>();
 
 /**
- * The wanted Jobs: unit → "building#job", slots by priority, best skill first; injured mercs rest as Patients when a Doctor
- * is placed. `spare`: units left over or in low-priority slots (the manpower the base can still give a new building).
+ * The wanted Jobs: unit → "building#job", slots by priority, best skill first; injured mercs rest as Patients (D-0671: no Doctor needed).
+ * `spare`: units left over or in low-priority slots (the manpower the base can still give a new building).
  */
 export function desiredJobs(s: GameState): Staffing {
   const hit = STAFF.get(s);
@@ -918,7 +919,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
   const feeds = new Map<string, number>();
   for (const [b, need] of Object.entries(NEED_OF)) {
     if (!s.base.buildings[b]) continue;
-    const p = needPrio(need, false, s.roster.thralls.length);
+    const p = needPrio(need, s.roster.thralls.length);
     for (const i of needItems(need)) if (i.tier <= s.base.buildings[b]!.tier) i.goods.forEach(g => feeds.set(g, Math.max(feeds.get(g) ?? 0, p)));
   }
   // D-0451: the rations are drawn from week 1, building or not: each ration good's maker ranks just below its need's slot while it runs low
@@ -977,9 +978,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
   const soleServer = servers.length === 1 ? servers[0] : undefined;
   const sick = inf ? s.roster.mercs.filter(m => m !== bestDoc && m !== soleServer && !away.has(m.id) && (m.injuries.length >= 2 || (m.injuries.length && m.battle.length)))
     .sort((a, b) => b.injuries.length - a.injuries.length).slice(0, inf.jobs[pk]?.slots ?? 0) : [];
-  let r = place(sick);
-  // no Doctor: only the badly hurt rest (a Patient still heals slowly, E-0039 r4)
-  if (sick.length && ![...r.out.values()].includes(`Infirmary#${JOBS.Infirmary!.findIndex(j => j.kind === 'worker')}`)) r = place(sick.filter(m => m.injuries.length >= 2));
+  const r = place(sick); // D-0671: a bed heals one injury a week for its fee, Doctor or not
   const spare = units.filter(u => !away.has(u.id) && (!r.out.has(u.id) || (r.prio.get(u.id) ?? 100) < 50)).length;
   return { want: r.out, spare, waiting: r.waiting, prio: r.prio };
 }

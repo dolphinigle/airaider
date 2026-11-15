@@ -13,7 +13,7 @@ export type EventEffect =
   | { kind: 'freeRecruit' } | { kind: 'freeGoods' } | { kind: 'freeUnknown' }
   | { kind: 'foulWeather' } | { kind: 'bloodMoon' } | { kind: 'dreadFog' } // Quest Danger
   | { kind: 'omens' } | { kind: 'hero' }    // Quest Boon
-  | { kind: 'washedRoad' } | { kind: 'merchant' } | { kind: 'caravan' } | { kind: 'quietRoad' } | { kind: 'surgeon' }; // Market and Inn
+  | { kind: 'washedRoad' } | { kind: 'merchant' } | { kind: 'caravan' } | { kind: 'quietRoad' }; // Market and Inn (D-0672: the Visiting Surgeon went with the heal work it doubled)
 
 export interface EventDef {
   id: string;
@@ -84,7 +84,6 @@ function build(): EventDef[] {
     { id: 'market.merchant', title: 'Travelling Merchant', good: true, key: 'marketGood', target: 'market', effect: { kind: 'merchant' }, flavor: 'A merchant sets up a stall for the week, no Trader needed.' },
     { id: 'inn.caravan', title: 'Mercenary Caravan', good: true, key: 'marketGood', target: 'inn', effect: { kind: 'caravan' }, flavor: 'A caravan of sellswords passes by and one wants a word.' },
     { id: 'inn.quiet', title: 'Quiet Road', good: false, key: 'marketBad', target: 'inn', effect: { kind: 'quietRoad' }, flavor: 'Nobody travels this week and nobody comes to the Inn.' },
-    { id: 'infirmary.surgeon', title: 'Visiting Surgeon', good: true, key: 'marketGood', target: 'infirmary', effect: { kind: 'surgeon' }, flavor: 'A travelling surgeon sets up in the Infirmary for the week.' },
   );
   return out;
 }
