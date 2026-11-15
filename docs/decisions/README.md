@@ -657,4 +657,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0770](D-0770-the-market-s-rarity-follows-the-inn-s-table.md) | The Market's rarity follows the Inn's table; with no Trader it stays as it is | accepted | designer | 2026-11-15 |
 | [D-0771](D-0771-morale-building-worker-places-open-at-tier-2-standing-work-1.md) | Morale buildings' worker places open at tier 2; they stand for 1 work with nobody in them | accepted | claude | 2026-11-16 |
 | [D-0780](D-0780-the-market-s-trader-place-opens-at-a-later-tier.md) | The Market's Trader place opens at a later tier | accepted | designer | 2026-11-15 |
+| [D-0781](D-0781-reused-voice-sets-use-full-gpt-realtime-2-1-on-demand-voices.md) | Reused voice sets use full gpt-realtime-2.1; on-demand voices use gpt-realtime-2.1-mini | accepted | designer | 2026-11-16 |
 <!-- index:end -->
