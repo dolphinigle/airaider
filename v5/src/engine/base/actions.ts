@@ -800,7 +800,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       for (const x of Object.values(s.base.buildings)) for (const y of x.jobs) y.workers = y.workers.filter(w => w !== m.id); // one Job each
       b.jobs[cmd.job]!.workers.push(m.id);
       info(ev, `${m.name} works as ${j.name} at ${b.name}.`);
-      return bark(s, m, 'job', ev); // D-0625
+      return bark(s, m, j.kind === 'patient' ? 'gift' : 'job', ev); // D-0625; D-0784 (designer): a Patient bed is thanked for, not taken as a job
     }
     case 'unassign': {
       const m = findUnit(s, cmd.unit);

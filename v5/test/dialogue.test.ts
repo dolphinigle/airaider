@@ -10,6 +10,7 @@ import { QUIRKS } from '../src/engine/text/atoms';
 import { GOLD_SAMPLES, recruitPrompt } from '../src/ai/prompts/recruit';
 import { P } from '../src/engine/params';
 import { clone } from '../src/engine/util';
+import { makeBuilding } from '../src/engine/base';
 
 function game(solo = false) {
   const s = newGame({ seed: 179772 });
@@ -353,6 +354,15 @@ describe('D-0625, D-0626: a merc\'s lines for a job, a quest and a gift', () => 
     r = step(s, { t: 'placeRelic', relic: 'r841', slot: { kind: 'equip', unit: u.id } });
     expect(said(r.events).map(e => [e.unit, e.on])).toEqual([[u.id, 'gift']]);
     expect(eventLine(said(r.events)[0]!)).toBe(`💬 ${u.name}: “${barkOf(s, u, 'gift')}”`);
+  });
+  it('D-0784: put in a Patient bed, a merc says its thanks (the given-an-item line), not the job line', () => {
+    const s = newGame({ seed: 9 }), m = s.roster.mercs[0]!;
+    s.base.buildings.Infirmary = makeBuilding('Infirmary', 11);
+    m.injuries = [{ name: 'Fever', attr: 'CON', week: 1 }];
+    s.phase = 'plan'; s.screen = { name: 'jobs' };
+    const r = step(s, { t: 'assign', unit: m.id, building: 'Infirmary', job: 1 });
+    expect(r.state.base.buildings.Infirmary!.jobs[1]!.workers).toEqual([m.id]);
+    expect(said(r.events).map(e => [e.unit, e.on, e.line])).toEqual([[m.id, 'gift', barkOf(s, m, 'gift')]]);
   });
 });
 
