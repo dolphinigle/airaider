@@ -663,4 +663,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0784](D-0784-a-merc-put-in-a-patient-bed-says-its-thanks-line.md) | A merc put in a Patient bed says its thanks line, not its job line | accepted | designer | 2026-11-16 |
 | [D-0785](D-0785-merc-voices-in-the-game-the-recruit-ai-picks-each-merc-s-voi.md) | "Merc voices in the game: the recruit AI picks each merc's voice set; faces, barks and fight beats play its clips" | accepted | designer | 2026-11-16 |
 | [D-0786](D-0786-the-week-at-the-base-strip-shows-more-cards-and-more-kinds.md) | The week-at-the-base strip shows more cards and more kinds | accepted | designer | 2026-11-16 |
+| [D-0787](D-0787-the-market-s-plain-recruit-ticket-is-priced-at-the-threat-level.md) | The Market's plain recruit ticket is priced at the threat level | accepted | designer | 2026-11-16 |
 <!-- index:end -->
