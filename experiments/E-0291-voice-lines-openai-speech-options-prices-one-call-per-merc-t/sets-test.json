@@ -1,0 +1,23 @@
+[
+ {"id": "s-tsundere-woman", "who": "tsundere, woman", "voice": "coral",
+  "voiceNote": "Voice a tsundere young adult woman mercenary: snappy and proud, then flustered, denying she cares. Normal, even speaking volume, never whispering. The sounds at the end are short wordless reactions, acted, not read as words.",
+  "lines": [
+   {"on": "job", "text": "Fine, I'll do it. Not for you!"}, {"on": "job", "text": "Ugh. Leave it to me, then."},
+   {"on": "quest", "text": "Hmph. Try to keep up."}, {"on": "quest", "text": "I'm only coming because you'd get lost."},
+   {"on": "thanks", "text": "I-it's not like I wanted this!"}, {"on": "thanks", "text": "...Thanks. Don't make it weird."},
+   {"on": "sound", "text": "Hmph!"}, {"on": "sound", "text": "Eh?!"}, {"on": "sound", "text": "Ugh..."}, {"on": "sound", "text": "Heh."}, {"on": "sound", "text": "Mmh."}]},
+ {"id": "s-gentlegiant-man", "who": "gentle giant, man", "voice": "ash",
+  "voiceNote": "Voice a huge, gentle man: deep, slow, soft-hearted and careful, a warm low voice. Normal, even speaking volume, never whispering. The sounds at the end are short wordless reactions, acted, not read as words.",
+  "lines": [
+   {"on": "job", "text": "Okay. I'll be careful with it."}, {"on": "job", "text": "Leave it to me. Slow and steady."},
+   {"on": "quest", "text": "I'll walk in front. Stay behind me."}, {"on": "quest", "text": "Alright. Let's go, then."},
+   {"on": "thanks", "text": "For me? That's kind of you."}, {"on": "thanks", "text": "Thank you. I'll keep it safe."},
+   {"on": "sound", "text": "Hm?"}, {"on": "sound", "text": "Ha ha."}, {"on": "sound", "text": "Mm-hm."}, {"on": "sound", "text": "Oh..."}, {"on": "sound", "text": "Hmm."}]},
+ {"id": "s-ojousama-woman", "who": "ojou-sama, woman", "voice": "sage",
+  "voiceNote": "Voice a haughty, elegant noblewoman: proper, commanding and pampered, with a refined 'ohoho' laugh. Normal, even speaking volume, never whispering. The sounds at the end are short wordless reactions, acted, not read as words.",
+  "lines": [
+   {"on": "job", "text": "Very well. I shall grace this task."}, {"on": "job", "text": "Hmph. Try not to watch me too closely."},
+   {"on": "quest", "text": "Lead the way. I'll handle the rest."}, {"on": "quest", "text": "Finally, something worthy of me."},
+   {"on": "thanks", "text": "Oh my. You have good taste."}, {"on": "thanks", "text": "I accept. Gratefully, of course."},
+   {"on": "sound", "text": "Ohohoho!"}, {"on": "sound", "text": "Hmm?"}, {"on": "sound", "text": "My!"}, {"on": "sound", "text": "Hmph."}, {"on": "sound", "text": "Ah."}]}
+]

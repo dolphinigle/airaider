@@ -310,5 +310,165 @@
   "id": "v-cedar",
   "secs": 4.1,
   "usd": 0.0019357999999999999
+ },
+ {
+  "when": "2026-11-15T17:28:16.842Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "s-tsundere-woman",
+  "secs": 24,
+  "usd": 0.0103818
+ },
+ {
+  "when": "2026-11-15T17:28:21.797Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "s-gentlegiant-man",
+  "secs": 21.1,
+  "usd": 0.009346
+ },
+ {
+  "when": "2026-11-15T17:28:26.687Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "s-ojousama-woman",
+  "secs": 28,
+  "usd": 0.0119014
+ },
+ {
+  "when": "2026-11-15T17:28:45.954Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/s-tsundere-woman",
+  "secs": 24,
+  "usd": 0.0024000000000000002
+ },
+ {
+  "when": "2026-11-15T17:28:48.332Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/s-gentlegiant-man",
+  "secs": 21.100000381469727,
+  "usd": 0.002110000038146973
+ },
+ {
+  "when": "2026-11-15T17:28:53.319Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/s-ojousama-woman",
+  "secs": 28,
+  "usd": 0.0028
+ },
+ {
+  "when": "2026-11-15T17:29:40.981Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/s-tsundere-woman",
+  "secs": 24,
+  "usd": 0.0024000000000000002
+ },
+ {
+  "when": "2026-11-15T17:29:43.676Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/s-gentlegiant-man",
+  "secs": 21.100000381469727,
+  "usd": 0.002110000038146973
+ },
+ {
+  "when": "2026-11-15T17:29:50.595Z",
+  "route": "align",
+  "model": "whisper-1",
+  "id": "rt/s-ojousama-woman",
+  "secs": 28,
+  "usd": 0.0028
+ },
+ {
+  "when": "2026-11-15T17:30:11.335Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-1",
+  "secs": 7.3,
+  "usd": 0.0032272000000000004
+ },
+ {
+  "when": "2026-11-15T17:30:13.925Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-2",
+  "secs": 2.4,
+  "usd": 0.001524
+ },
+ {
+  "when": "2026-11-15T17:30:16.124Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-3",
+  "secs": 2.25,
+  "usd": 0.001086
+ },
+ {
+  "when": "2026-11-15T17:30:18.391Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-4",
+  "secs": 2.7,
+  "usd": 0.0014003999999999998
+ },
+ {
+  "when": "2026-11-15T17:30:21.069Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-5",
+  "secs": 4.05,
+  "usd": 0.0020514
+ },
+ {
+  "when": "2026-11-15T17:30:23.806Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-6",
+  "secs": 10.3,
+  "usd": 0.004428400000000001
+ },
+ {
+  "when": "2026-11-15T17:30:25.876Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-7",
+  "secs": 1.55,
+  "usd": 0.0008918000000000001
+ },
+ {
+  "when": "2026-11-15T17:30:28.003Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-8",
+  "secs": 1.15,
+  "usd": 0.0008464000000000001
+ },
+ {
+  "when": "2026-11-15T17:30:30.507Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-9",
+  "secs": 2.2,
+  "usd": 0.001279
+ },
+ {
+  "when": "2026-11-15T17:30:33.460Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-10",
+  "secs": 0.5,
+  "usd": 0.000995
+ },
+ {
+  "when": "2026-11-15T17:30:35.640Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "one-tsundere-11",
+  "secs": 1.4,
+  "usd": 0.0009542
  }
 ]

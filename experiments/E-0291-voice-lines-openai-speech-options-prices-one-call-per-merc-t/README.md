@@ -42,6 +42,13 @@ Cut step whisper-1 ≈ $0.0014 a merc. Per 100 mercs with the cut: realtime mini
 
 **Direction:** "soft, ... quiet but clear" for the shy catkin made Realtime whisper half her lines almost inaudibly (the loudness trace near zero where they belong) while its own transcript listed every line; the transcriber heard 3 of 6. "always at a normal, even speaking volume, never whispering" fixed it (6 of 6). A route's own transcript is no proof the audio holds the line.
 
+
+**Follow-up, 2026-11-16 (the designer picked option A of D-0761: a pre-made set per archetype and gender):**
+- Voice sampler (`voices.json`): gpt-realtime-2.1-mini takes 10 voices; fable, nova and onyx are rejected ("Supported values are: 'alloy', 'ash', 'ballad', 'coral', 'echo', 'sage', 'shimmer', 'verse', 'marin', and 'cedar'"). Median pitch of the plain samples: ash 113 Hz, echo 116, cedar 140, alloy 144, verse 150, shimmer 153, marin 189, coral 197, ballad 209, sage 222 (autocorrelation, octave errors possible; which voice reads as a man or a woman is for the designer's ear).
+- Set test (`sets-test.json`: tsundere woman / coral, gentle giant man / ash, ojou-sama woman / sage): six lines plus five wordless sounds in one take, 21 to 28 s, $0.0094 to $0.0119. All 18 lines read verbatim; one take opened with a spoken preamble ("Alright, let me step into her boots..."). The word matcher now lets a line's first word sit up to 40 words ahead (it had found 0 of 11 after the preamble); the sounds, which the transcriber spells unreliably ("Ohohoho!" heard as "Ha ha ha ha"), are cut from the tail after the last line at the (sounds - 1) longest quiet runs. Result: 33 of 33 clips, sounds 0.3 to 1.7 s.
+- One take against one call per clip (`sets-one.json`, the same tsundere set): 11 calls cost $0.0187 against $0.0104 + $0.0024 cut for the one take; 1,237 reasoning tokens against 149; 2 of 11 single clips opened with chatter ("Sure, let me go ahead and read that out loud...") and one sound came doubled. One take cut by us is cheaper and cleaner.
+- Spent in all: $0.21.
+
 ## Verdict
 
 Voicing barks is cheap enough to ignore (under a cent a merc), and one call per merc cut by us works when the cut uses word timings and the direction fixes the volume. Use gpt-realtime-2.1-mini (current, verbatim in this test); gpt-4o-mini-tts only for files made before 2027-01-06. Voice quality is the designer's ear: not judged here. No decision yet: whether to voice at all is the designer's.

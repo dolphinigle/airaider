@@ -653,4 +653,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0750](D-0750-skipping-the-quest-eases-the-threat-level-by-one-a-week.md) | Skipping the quest eases the threat level by one a week | accepted | designer | 2026-11-15 |
 | [D-0751](D-0751-quest-complete-and-held-level-lines-varied-and-in-character.md) | Quest-complete and held-level lines: varied and in character | accepted | designer | 2026-11-15 |
 | [D-0760](D-0760-a-morale-building-s-worker-place-opens-at-tier-2.md) | A Morale building's worker place opens at tier 2 | accepted | designer | 2026-11-15 |
+| [D-0761](D-0761-merc-voices-two-options-a-pre-made-voice-per-archetype-and-g.md) | Merc voices: two options, a pre-made voice per archetype and gender picked by the AI, or the API voicing only hired mercs | accepted | designer | 2026-11-16 |
 <!-- index:end -->
