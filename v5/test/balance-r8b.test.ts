@@ -8,7 +8,7 @@ import { WORK_SKILLS, type SkillName } from '../src/engine/data';
 
 // D-0760 (E-0340): these tests read rules from before a Morale building's worker place moved to tier 2 and its standing work
 // (they put a worker in a tier-1 Mess Hall or Infirmary); D-0760's own rules are tested in need-places.test.ts
-P.base.needPlaceTier = {}; P.base.needStanding = 0; // each test file runs in its own module scope
+P.base.placeTier = {}; P.base.needStanding = 0; // each test file runs in its own module scope
 
 
 describe('E-0043 r8b: Send says what the squad leaves at home', () => {

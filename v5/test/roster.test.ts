@@ -14,6 +14,9 @@ import {
 } from '../src/engine/data';
 import type { Command, GameEvent, GameState, Merc, Relic, Run } from '../src/engine/types';
 
+/** D-0780: a Market at tier 2, its Trader place open (these tests read the stall with and without a Trader) */
+const marketAtTier2 = () => { const b = makeBuilding('Market', 9); b.nodes.t2 = 1; b.tier = 2; b.jobs[0]!.slots = 1; return b; };
+
 const game = (seed = 1): GameState => newGame({ seed });
 /** Many fresh mercs (and thralls) from one game's rng; `star` above 1: each with a Guaranteed Smithing lean, stepping up from it (D-0466). */
 function many(n: number, star = 1, thrall = false): Merc[] {
@@ -477,7 +480,7 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
   it('Q28/Q29/Q30: the stall sells every Unknown kind and goods; the full stall needs a Trader; a bought Unknown costs more than it sells for', async () => {
     const { restockMarket, buyWare, canBuyWare } = await import('../src/engine/roster');
     const s = game();
-    s.base.buildings.Market = makeBuilding('Market', 9);
+    s.base.buildings.Market = marketAtTier2(); // D-0780: the Trader place opens at tier 2
     s.base.buildings.Smithy = makeBuilding('Smithy', 10); // D-0427: Materials only once the forge stands
     s.base.buildings["Captives' Yard"] = makeBuilding("Captives' Yard", 11); // D-0428: captive Unknowns only once the pens stand
     const kinds = new Set<string>();
@@ -502,7 +505,7 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
     const { restockMarket } = await import('../src/engine/roster');
     const { GOODS, LEDGER } = await import('../src/engine/data');
     const s = game();
-    s.base.buildings.Market = makeBuilding('Market', 9);
+    s.base.buildings.Market = marketAtTier2(); // D-0780: the Trader place opens at tier 2
     const goods = (): string[] => restockMarket(s).filter(w => w.kind === 'goods').map(w => w.good!);
     for (let i = 0; i < 5; i++) {
       const g = goods();
@@ -518,7 +521,7 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
   it('Q28: more Trader output raises the wares\' mean floor star; prices stay 2 × value', async () => {
     const { restockMarket } = await import('../src/engine/roster');
     const s = game();
-    s.base.buildings.Market = makeBuilding('Market', 9);
+    s.base.buildings.Market = marketAtTier2(); // D-0780: the Trader place opens at tier 2
     const mean = (): number => { const t = Array.from({ length: 60 }, () => restockMarket(s).slice(1)).flat().filter(w => w.ticket && !w.premium); return t.reduce((a, w) => a + w.ticket!.star, 0) / t.length; }; // slice(1): skip the plain 1★ recruit
     s.base.output.Market = 1; const lo = mean();
     s.base.output.Market = 5; const hi = mean();
@@ -528,7 +531,7 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
   it('D-0329: without a Trader the small stock sells (2 wares, the 1★ recruit, tier-1 standing goods at the smallest bundle); a Trader opens the rest', async () => {
     const { restockMarket, buyWare, canBuyWare, wareOffer } = await import('../src/engine/roster');
     const s = game();
-    s.base.buildings.Market = makeBuilding('Market', 9);
+    s.base.buildings.Market = marketAtTier2(); // D-0780: the Trader place opens at tier 2
     s.base.buildings.Market.tier = 3;
     s.quest.market = restockMarket(s);
     s.gold = 1e6;
@@ -563,7 +566,7 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
   it('D-0329: premium tickets, 1 per Market tier, priced above the usual markup, better than the week\'s wares', async () => {
     const { restockMarket } = await import('../src/engine/roster');
     const s = game();
-    s.base.buildings.Market = makeBuilding('Market', 9);
+    s.base.buildings.Market = marketAtTier2(); // D-0780: the Trader place opens at tier 2
     s.roster.mercs[0]!.level = 9; s.roster.mercs[1]!.level = 3;
     const top = Math.max(...s.roster.mercs.map(m => m.level));
     const prem: number[] = [], wares: number[] = [];

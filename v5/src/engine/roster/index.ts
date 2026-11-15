@@ -40,7 +40,7 @@ import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
 import { medicineOut } from '../stock';
 import { YARD, applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
-import { NEED_OF, activeNodes, buildingOutput, evictUnit, freeRooms, houseUnit, needItems, ownGoods, slotName } from '../base';
+import { NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, houseUnit, needItems, ownGoods, slotName } from '../base';
 
 export function newRoster(): RosterState {
   return { mercs: [], thralls: [], pens: [], tickets: [], met: [], relics: [], materials: [], fallen: [] };
@@ -722,8 +722,9 @@ export function rowMeanStar(steps: number, rows: number[][] = P.quest.innRows): 
 /** D-0300, D-0329: the full stall and its premium tickets need the Market's Trader in its Job; the small stock and selling never do. */
 /** A Trader at work this week: one not away on the planned quest (an away worker's slot idles, as every Job's; playtest round 6). */
 export const traderAtWork = (s: GameState): boolean => {
-  const away = new Set(s.phase === 'plan' ? s.quest.plan.squad : []);
-  return (s.base.buildings.Market?.jobs[0]?.workers ?? []).some(id => !away.has(id));
+  const away = new Set(s.phase === 'plan' ? s.quest.plan.squad : []), b = s.base.buildings.Market;
+  if (!b) return false;
+  return b.jobs[0]!.workers.slice(0, activeSlots(activeNodes(s, b), 0, 'Market')).some(id => !away.has(id)); // D-0780: a Trader in a closed place is no Trader
 };
 
 /** The Market Unknowns' quality-star row steps: as the Inn's, one up per P.quest.innRowPerOutput of Trader output above 1 (D-0300: quality, never price; D-0770). */

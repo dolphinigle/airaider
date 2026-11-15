@@ -46,7 +46,9 @@ function jobsLine(s: GameState, b: BuildingState): string {
   return b.jobs.map((j, k) => {
     const def = JOBS[b.name]![k]!, who = j.workers.map(w => workerText(s, b, k, w, gone));
     // D-0760: a Morale building below its opening tier has no worker place; it serves with nobody in it
-    if (def.kind === 'worker' && b.tier < placeTier(b.name) && !j.workers.length) return `${one ? '' : `${def.name} `}no worker place until Tier ${placeTier(b.name)} (it serves with nobody in it)`;
+    if (def.kind === 'worker' && b.tier < placeTier(b.name) && !j.workers.length) return b.name === 'Market' // D-0780
+      ? `no Trader place until Tier ${placeTier(b.name)} (the stall sells its small stock without one)`
+      : `${one ? '' : `${def.name} `}no worker place until Tier ${placeTier(b.name)} (it serves with nobody in it)`;
     return `${one ? '' : `${def.name} `}${j.workers.length}/${j.slots}${def.max == null ? '' : ` (max ${def.max})`}${j.slots === 0 ? ` [${def.note}]` : ''}${who.length ? ` [${who.join('; ')}]` : ''}`;
   }).join(' · ');
 }

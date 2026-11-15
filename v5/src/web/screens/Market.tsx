@@ -9,7 +9,7 @@
 import { useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, Ticket, Ware } from '../../engine/types';
 import { JOBS } from '../../engine/data';
-import { P, TYPE_GLYPH, awayIds, choices, isHalt, marketMult, merchantStall, projectDims, slotName, ticketNo, unitStar, unplacePreview } from '../../engine/index';
+import { P, TYPE_GLYPH, awayIds, placeTier, choices, isHalt, marketMult, merchantStall, projectDims, slotName, ticketNo, unitStar, unplacePreview } from '../../engine/index';
 import { traderAtWork, wareOffer } from '../../engine/roster';
 import { KIND_ICON, buildingImg, cap, findChoice, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -45,6 +45,12 @@ function TraderSlot({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send })
   const m = id ? [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === id) : undefined;
   const away = !!id && awayIds(s).includes(id);
   const open = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'building' && c.cmd.id === 'Market');
+  const closed = !!b && b.tier < placeTier('Market'); // D-0780: no Trader place below its tier
+  if (closed) return (
+    <span className="mk-trader" data-testid="market-trader">
+      <Slot state="locked" size="sm" icon="🤝" label={`Trader at Tier ${placeTier('Market')}`} tip={['Trader', `The Trader place opens at Tier ${placeTier('Market')}`, 'until then the stall sells its small stock without one']} />
+    </span>
+  );
   const lines: TipLines = [
     job?.name ?? 'Trader', m ? `${m.name}${away ? ', away on the quest' : ''}` : 'empty', `🤝 ${job?.skill ?? 'Negotiation'}`,
     'A Trader at work opens the full stall; their work raises its quality, never its price.', open ? 'Tap to open the Market' : null,
@@ -96,7 +102,7 @@ function WareCard({ s, w, c, send }: { s: GameState; w: Ware; c: Choice | undefi
 }
 
 function Stall({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
-  const trading = traderAtWork(s), traders = s.base.buildings.Market?.jobs[0]?.workers.length ?? 0;
+  const trading = traderAtWork(s), mb = s.base.buildings.Market, closed = !!mb && mb.tier < placeTier('Market'), traders = closed ? 0 : mb?.jobs[0]?.workers.length ?? 0;
   const ws = s.quest.market, locked = ws.filter(w => !w.sold && w.needsTrader && !trading), open = ws.filter(w => !locked.includes(w));
   const card = (w: Ware) => <WareCard key={w.id} s={s} w={w} c={findChoice(cs, 'buyWare', x => x.ware === w.id)} send={send} />;
   return (
@@ -104,8 +110,8 @@ function Stall({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
       {ws.length ? <>
         {open.length > 0 && <div className="mk-shelf">{open.map(card)}</div>}
         {locked.length > 0 && <>
-          <div className="mk-lock" data-testid="market-lock" {...tip(['Needs the Trader', traders ? 'the Trader is away on the quest this week' : 'put a worker on the Market\'s Job'])}>
-            🔒 {locked.length} more: {traders ? 'the Trader is away' : 'put a Trader to work'}
+          <div className="mk-lock" data-testid="market-lock" {...tip(['Needs the Trader', closed ? `the Trader place opens at Tier ${placeTier('Market')}` : traders ? 'the Trader is away on the quest this week' : 'put a worker on the Market\'s Job'])}>
+            🔒 {locked.length} more: {closed ? `the Trader place opens at Tier ${placeTier('Market')}` : traders ? 'the Trader is away' : 'put a Trader to work'}
           </div>
           <div className="mk-shelf dim">{locked.map(card)}</div>
         </>}

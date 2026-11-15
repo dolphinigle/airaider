@@ -122,7 +122,7 @@ function buildTree(name: string): NodeDef[] {
     const initial = baseSlots(name, k);
     if (j.max === initial) return;
     // D-0760: a Morale building's bought worker places open no earlier than its first place
-    const copyTiers = (j.max == null ? [1] : slotTiers(name, j, j.max)).map(t => (j.kind === 'worker' ? Math.max(t, P.base.needPlaceTier[name] ?? 1) : t));
+    const copyTiers = (j.max == null ? [1] : slotTiers(name, j, j.max)).map(t => (j.kind === 'worker' ? Math.max(t, P.base.placeTier[name] ?? 1) : t));
     out.push({ id: `slot${k}`, label: `${j.name} slot`, kind: 'slot', tier: copyTiers[0] ?? 1, parent: tierParent(copyTiers[0] ?? 1), max: j.max == null ? null : j.max - initial, job: k, copyTiers });
   });
   const need = NEED_OF[name];
