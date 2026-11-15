@@ -1,0 +1,842 @@
+{
+ "t-alloy-neutral": {
+  "hz": 145,
+  "bright": 545,
+  "noise": 0.0009,
+  "secs": 5.3
+ },
+ "t-alloy-husky": {
+  "hz": 140,
+  "bright": 373,
+  "noise": 0.0004,
+  "secs": 4.5
+ },
+ "t-alloy-raspy": {
+  "hz": 142,
+  "bright": 454,
+  "noise": 0.0006,
+  "secs": 4.5
+ },
+ "t-alloy-breathy": {
+  "hz": 137,
+  "bright": 397,
+  "noise": 0.0006,
+  "secs": 3.7
+ },
+ "t-alloy-smoky": {
+  "hz": 140,
+  "bright": 356,
+  "noise": 0.0006,
+  "secs": 6.1
+ },
+ "t-alloy-nasal": {
+  "hz": 142,
+  "bright": 479,
+  "noise": 0.0006,
+  "secs": 5.4
+ },
+ "t-alloy-fry": {
+  "hz": 156,
+  "bright": 936,
+  "noise": 0.0154,
+  "secs": 7.0
+ },
+ "t-alloy-booming": {
+  "hz": 145,
+  "bright": 589,
+  "noise": 0.001,
+  "secs": 7.0
+ },
+ "t-alloy-reedy": {
+  "hz": 133,
+  "bright": 418,
+  "noise": 0.0007,
+  "secs": 4.5
+ },
+ "t-alloy-bright": {
+  "hz": 171,
+  "bright": 553,
+  "noise": 0.001,
+  "secs": 5.8
+ },
+ "t-alloy-purring": {
+  "hz": 146,
+  "bright": 426,
+  "noise": 0.0006,
+  "secs": 7.0
+ },
+ "t-alloy-posh": {
+  "hz": 211,
+  "bright": 531,
+  "noise": 0.0014,
+  "secs": 7.0
+ },
+ "t-alloy-scottish": {
+  "hz": 139,
+  "bright": 541,
+  "noise": 0.0007,
+  "secs": 7.0
+ },
+ "t-alloy-southern": {
+  "hz": 161,
+  "bright": 518,
+  "noise": 0.0008,
+  "secs": 4.7
+ },
+ "t-ash-neutral": {
+  "hz": 137,
+  "bright": 559,
+  "noise": 0.0073,
+  "secs": 4.3
+ },
+ "t-ash-husky": {
+  "hz": 83,
+  "bright": 739,
+  "noise": 0.0145,
+  "secs": 5.8
+ },
+ "t-ash-raspy": {
+  "hz": 81,
+  "bright": 676,
+  "noise": 0.0164,
+  "secs": 5.5
+ },
+ "t-ash-breathy": {
+  "hz": 94,
+  "bright": 649,
+  "noise": 0.0113,
+  "secs": 4.6
+ },
+ "t-ash-smoky": {
+  "hz": 103,
+  "bright": 661,
+  "noise": 0.0116,
+  "secs": 5.8
+ },
+ "t-ash-nasal": {
+  "hz": 122,
+  "bright": 678,
+  "noise": 0.011,
+  "secs": 4.8
+ },
+ "t-ash-fry": {
+  "hz": 93,
+  "bright": 594,
+  "noise": 0.0131,
+  "secs": 9.3
+ },
+ "t-ash-booming": {
+  "hz": 111,
+  "bright": 653,
+  "noise": 0.0138,
+  "secs": 4.8
+ },
+ "t-ash-reedy": {
+  "hz": 98,
+  "bright": 693,
+  "noise": 0.013,
+  "secs": 5.5
+ },
+ "t-ash-bright": {
+  "hz": 101,
+  "bright": 651,
+  "noise": 0.013,
+  "secs": 5.6
+ },
+ "t-ash-purring": {
+  "hz": 94,
+  "bright": 642,
+  "noise": 0.0135,
+  "secs": 4.4
+ },
+ "t-ash-posh": {
+  "hz": 95,
+  "bright": 609,
+  "noise": 0.0095,
+  "secs": 4.8
+ },
+ "t-ash-scottish": {
+  "hz": 126,
+  "bright": 554,
+  "noise": 0.0085,
+  "secs": 5.2
+ },
+ "t-ash-southern": {
+  "hz": 128,
+  "bright": 699,
+  "noise": 0.0138,
+  "secs": 6.0
+ },
+ "t-ballad-neutral": {
+  "hz": 189,
+  "bright": 912,
+  "noise": 0.0072,
+  "secs": 5.6
+ },
+ "t-ballad-husky": {
+  "hz": 174,
+  "bright": 799,
+  "noise": 0.0054,
+  "secs": 5.0
+ },
+ "t-ballad-raspy": {
+  "hz": 164,
+  "bright": 952,
+  "noise": 0.0071,
+  "secs": 5.2
+ },
+ "t-ballad-breathy": {
+  "hz": 202,
+  "bright": 832,
+  "noise": 0.0066,
+  "secs": 5.0
+ },
+ "t-ballad-smoky": {
+  "hz": 173,
+  "bright": 852,
+  "noise": 0.0084,
+  "secs": 4.5
+ },
+ "t-ballad-nasal": {
+  "hz": 169,
+  "bright": 840,
+  "noise": 0.0055,
+  "secs": 4.7
+ },
+ "t-ballad-fry": {
+  "hz": 202,
+  "bright": 752,
+  "noise": 0.004,
+  "secs": 7.3
+ },
+ "t-ballad-booming": {
+  "hz": 214,
+  "bright": 879,
+  "noise": 0.005,
+  "secs": 5.2
+ },
+ "t-ballad-reedy": {
+  "hz": 186,
+  "bright": 888,
+  "noise": 0.0066,
+  "secs": 5.2
+ },
+ "t-ballad-bright": {
+  "hz": 182,
+  "bright": 866,
+  "noise": 0.0058,
+  "secs": 6.0
+ },
+ "t-ballad-purring": {
+  "hz": 197,
+  "bright": 968,
+  "noise": 0.009,
+  "secs": 5.8
+ },
+ "t-ballad-posh": {
+  "hz": 221,
+  "bright": 919,
+  "noise": 0.0062,
+  "secs": 5.3
+ },
+ "t-ballad-scottish": {
+  "hz": 202,
+  "bright": 865,
+  "noise": 0.0082,
+  "secs": 4.6
+ },
+ "t-ballad-southern": {
+  "hz": 157,
+  "bright": 972,
+  "noise": 0.0062,
+  "secs": 4.8
+ },
+ "t-coral-neutral": {
+  "hz": 195,
+  "bright": 604,
+  "noise": 0.0024,
+  "secs": 4.1
+ },
+ "t-coral-husky": {
+  "hz": 189,
+  "bright": 701,
+  "noise": 0.0029,
+  "secs": 5.5
+ },
+ "t-coral-raspy": {
+  "hz": 173,
+  "bright": 460,
+  "noise": 0.0026,
+  "secs": 4.8
+ },
+ "t-coral-breathy": {
+  "hz": 212,
+  "bright": 690,
+  "noise": 0.0023,
+  "secs": 5.8
+ },
+ "t-coral-smoky": {
+  "hz": 150,
+  "bright": 369,
+  "noise": 0.0017,
+  "secs": 6.1
+ },
+ "t-coral-nasal": {
+  "hz": 211,
+  "bright": 714,
+  "noise": 0.0055,
+  "secs": 4.0
+ },
+ "t-coral-fry": {
+  "hz": 192,
+  "bright": 663,
+  "noise": 0.0043,
+  "secs": 4.8
+ },
+ "t-coral-booming": {
+  "hz": 214,
+  "bright": 638,
+  "noise": 0.0035,
+  "secs": 4.6
+ },
+ "t-coral-reedy": {
+  "hz": 179,
+  "bright": 579,
+  "noise": 0.002,
+  "secs": 6.5
+ },
+ "t-coral-bright": {
+  "hz": 211,
+  "bright": 728,
+  "noise": 0.0032,
+  "secs": 3.9
+ },
+ "t-coral-purring": {
+  "hz": 200,
+  "bright": 650,
+  "noise": 0.0031,
+  "secs": 5.7
+ },
+ "t-coral-posh": {
+  "hz": 220,
+  "bright": 608,
+  "noise": 0.003,
+  "secs": 4.0
+ },
+ "t-coral-scottish": {
+  "hz": 205,
+  "bright": 666,
+  "noise": 0.0029,
+  "secs": 5.2
+ },
+ "t-coral-southern": {
+  "hz": 203,
+  "bright": 710,
+  "noise": 0.0031,
+  "secs": 5.7
+ },
+ "t-echo-neutral": {
+  "hz": 115,
+  "bright": 489,
+  "noise": 0.001,
+  "secs": 3.2
+ },
+ "t-echo-husky": {
+  "hz": 101,
+  "bright": 462,
+  "noise": 0.001,
+  "secs": 2.2
+ },
+ "t-echo-raspy": {
+  "hz": 99,
+  "bright": 529,
+  "noise": 0.001,
+  "secs": 7.0
+ },
+ "t-echo-breathy": {
+  "hz": 134,
+  "bright": 509,
+  "noise": 0.0016,
+  "secs": 4.8
+ },
+ "t-echo-smoky": {
+  "hz": 97,
+  "bright": 441,
+  "noise": 0.0007,
+  "secs": 5.5
+ },
+ "t-echo-nasal": {
+  "hz": 111,
+  "bright": 583,
+  "noise": 0.0019,
+  "secs": 5.5
+ },
+ "t-echo-fry": {
+  "hz": 101,
+  "bright": 524,
+  "noise": 0.0011,
+  "secs": 6.3
+ },
+ "t-echo-booming": {
+  "hz": 122,
+  "bright": 525,
+  "noise": 0.0018,
+  "secs": 4.0
+ },
+ "t-echo-reedy": {
+  "hz": 89,
+  "bright": 424,
+  "noise": 0.001,
+  "secs": 8.3
+ },
+ "t-echo-bright": {
+  "hz": 104,
+  "bright": 483,
+  "noise": 0.0009,
+  "secs": 5.3
+ },
+ "t-echo-purring": {
+  "hz": 90,
+  "bright": 557,
+  "noise": 0.0012,
+  "secs": 9.3
+ },
+ "t-echo-posh": {
+  "hz": 124,
+  "bright": 501,
+  "noise": 0.001,
+  "secs": 6.0
+ },
+ "t-echo-scottish": {
+  "hz": 110,
+  "bright": 458,
+  "noise": 0.0007,
+  "secs": 7.0
+ },
+ "t-echo-southern": {
+  "hz": 111,
+  "bright": 647,
+  "noise": 0.0027,
+  "secs": 7.5
+ },
+ "t-sage-neutral": {
+  "hz": 209,
+  "bright": 876,
+  "noise": 0.01,
+  "secs": 4.3
+ },
+ "t-sage-husky": {
+  "hz": 183,
+  "bright": 825,
+  "noise": 0.0064,
+  "secs": 6.0
+ },
+ "t-sage-raspy": {
+  "hz": 209,
+  "bright": 896,
+  "noise": 0.0148,
+  "secs": 5.5
+ },
+ "t-sage-breathy": {
+  "hz": 184,
+  "bright": 906,
+  "noise": 0.0136,
+  "secs": 5.2
+ },
+ "t-sage-smoky": {
+  "hz": 167,
+  "bright": 785,
+  "noise": 0.009,
+  "secs": 6.6
+ },
+ "t-sage-nasal": {
+  "hz": 182,
+  "bright": 740,
+  "noise": 0.0065,
+  "secs": 6.2
+ },
+ "t-sage-fry": {
+  "hz": 175,
+  "bright": 654,
+  "noise": 0.0063,
+  "secs": 5.5
+ },
+ "t-sage-booming": {
+  "hz": 215,
+  "bright": 853,
+  "noise": 0.0082,
+  "secs": 5.7
+ },
+ "t-sage-reedy": {
+  "hz": 193,
+  "bright": 850,
+  "noise": 0.0103,
+  "secs": 4.8
+ },
+ "t-sage-bright": {
+  "hz": 200,
+  "bright": 788,
+  "noise": 0.0072,
+  "secs": 5.2
+ },
+ "t-sage-purring": {
+  "hz": 202,
+  "bright": 702,
+  "noise": 0.0065,
+  "secs": 6.3
+ },
+ "t-sage-posh": {
+  "hz": 218,
+  "bright": 787,
+  "noise": 0.0087,
+  "secs": 5.7
+ },
+ "t-sage-scottish": {
+  "hz": 162,
+  "bright": 705,
+  "noise": 0.0084,
+  "secs": 5.7
+ },
+ "t-sage-southern": {
+  "hz": 181,
+  "bright": 988,
+  "noise": 0.0141,
+  "secs": 6.2
+ },
+ "t-shimmer-neutral": {
+  "hz": 144,
+  "bright": 419,
+  "noise": 0.0019,
+  "secs": 5.5
+ },
+ "t-shimmer-husky": {
+  "hz": 148,
+  "bright": 392,
+  "noise": 0.0016,
+  "secs": 4.7
+ },
+ "t-shimmer-raspy": {
+  "hz": 143,
+  "bright": 313,
+  "noise": 0.0009,
+  "secs": 4.9
+ },
+ "t-shimmer-breathy": {
+  "hz": 183,
+  "bright": 526,
+  "noise": 0.0032,
+  "secs": 6.2
+ },
+ "t-shimmer-smoky": {
+  "hz": 139,
+  "bright": 290,
+  "noise": 0.001,
+  "secs": 4.5
+ },
+ "t-shimmer-nasal": {
+  "hz": 148,
+  "bright": 320,
+  "noise": 0.0009,
+  "secs": 7.0
+ },
+ "t-shimmer-fry": {
+  "hz": 153,
+  "bright": 360,
+  "noise": 0.0009,
+  "secs": 2.6
+ },
+ "t-shimmer-booming": {
+  "hz": 141,
+  "bright": 401,
+  "noise": 0.0014,
+  "secs": 7.0
+ },
+ "t-shimmer-reedy": {
+  "hz": 154,
+  "bright": 282,
+  "noise": 0.0015,
+  "secs": 6.6
+ },
+ "t-shimmer-bright": {
+  "hz": 153,
+  "bright": 404,
+  "noise": 0.0012,
+  "secs": 6.0
+ },
+ "t-shimmer-purring": {
+  "hz": 152,
+  "bright": 388,
+  "noise": 0.0008,
+  "secs": 7.0
+ },
+ "t-shimmer-posh": {
+  "hz": 146,
+  "bright": 341,
+  "noise": 0.0012,
+  "secs": 7.0
+ },
+ "t-shimmer-scottish": {
+  "hz": 156,
+  "bright": 355,
+  "noise": 0.0009,
+  "secs": 10.2
+ },
+ "t-shimmer-southern": {
+  "hz": 135,
+  "bright": 374,
+  "noise": 0.0014,
+  "secs": 5.5
+ },
+ "t-verse-neutral": {
+  "hz": 140,
+  "bright": 650,
+  "noise": 0.0056,
+  "secs": 5.0
+ },
+ "t-verse-husky": {
+  "hz": 166,
+  "bright": 678,
+  "noise": 0.006,
+  "secs": 2.9
+ },
+ "t-verse-raspy": {
+  "hz": 142,
+  "bright": 644,
+  "noise": 0.0039,
+  "secs": 5.8
+ },
+ "t-verse-breathy": {
+  "hz": 205,
+  "bright": 711,
+  "noise": 0.0065,
+  "secs": 4.0
+ },
+ "t-verse-smoky": {
+  "hz": 119,
+  "bright": 657,
+  "noise": 0.0052,
+  "secs": 5.8
+ },
+ "t-verse-nasal": {
+  "hz": 189,
+  "bright": 747,
+  "noise": 0.0057,
+  "secs": 5.2
+ },
+ "t-verse-fry": {
+  "hz": 138,
+  "bright": 606,
+  "noise": 0.0045,
+  "secs": 6.0
+ },
+ "t-verse-booming": {
+  "hz": 148,
+  "bright": 680,
+  "noise": 0.0057,
+  "secs": 5.0
+ },
+ "t-verse-reedy": {
+  "hz": 102,
+  "bright": 583,
+  "noise": 0.0047,
+  "secs": 5.7
+ },
+ "t-verse-bright": {
+  "hz": 168,
+  "bright": 714,
+  "noise": 0.0068,
+  "secs": 4.4
+ },
+ "t-verse-purring": {
+  "hz": 160,
+  "bright": 657,
+  "noise": 0.0045,
+  "secs": 5.2
+ },
+ "t-verse-posh": {
+  "hz": 151,
+  "bright": 734,
+  "noise": 0.0037,
+  "secs": 4.7
+ },
+ "t-verse-scottish": {
+  "hz": 180,
+  "bright": 713,
+  "noise": 0.0051,
+  "secs": 5.0
+ },
+ "t-verse-southern": {
+  "hz": 153,
+  "bright": 678,
+  "noise": 0.0066,
+  "secs": 5.2
+ },
+ "t-marin-neutral": {
+  "hz": 169,
+  "bright": 563,
+  "noise": 0.0037,
+  "secs": 3.7
+ },
+ "t-marin-husky": {
+  "hz": 174,
+  "bright": 550,
+  "noise": 0.0022,
+  "secs": 4.8
+ },
+ "t-marin-raspy": {
+  "hz": 171,
+  "bright": 591,
+  "noise": 0.0037,
+  "secs": 4.2
+ },
+ "t-marin-breathy": {
+  "hz": 182,
+  "bright": 709,
+  "noise": 0.0029,
+  "secs": 3.9
+ },
+ "t-marin-smoky": {
+  "hz": 166,
+  "bright": 412,
+  "noise": 0.0017,
+  "secs": 4.8
+ },
+ "t-marin-nasal": {
+  "hz": 190,
+  "bright": 679,
+  "noise": 0.0043,
+  "secs": 4.2
+ },
+ "t-marin-fry": {
+  "hz": 192,
+  "bright": 517,
+  "noise": 0.002,
+  "secs": 5.5
+ },
+ "t-marin-booming": {
+  "hz": 202,
+  "bright": 561,
+  "noise": 0.0033,
+  "secs": 4.7
+ },
+ "t-marin-reedy": {
+  "hz": 190,
+  "bright": 429,
+  "noise": 0.0018,
+  "secs": 4.3
+ },
+ "t-marin-bright": {
+  "hz": 180,
+  "bright": 539,
+  "noise": 0.0022,
+  "secs": 4.0
+ },
+ "t-marin-purring": {
+  "hz": 189,
+  "bright": 648,
+  "noise": 0.0046,
+  "secs": 4.7
+ },
+ "t-marin-posh": {
+  "hz": 197,
+  "bright": 638,
+  "noise": 0.0022,
+  "secs": 4.7
+ },
+ "t-marin-scottish": {
+  "hz": 212,
+  "bright": 558,
+  "noise": 0.0017,
+  "secs": 5.4
+ },
+ "t-marin-southern": {
+  "hz": 190,
+  "bright": 614,
+  "noise": 0.003,
+  "secs": 4.5
+ },
+ "t-cedar-neutral": {
+  "hz": 142,
+  "bright": 597,
+  "noise": 0.0014,
+  "secs": 5.5
+ },
+ "t-cedar-husky": {
+  "hz": 142,
+  "bright": 691,
+  "noise": 0.0013,
+  "secs": 4.5
+ },
+ "t-cedar-raspy": {
+  "hz": 175,
+  "bright": 741,
+  "noise": 0.0016,
+  "secs": 4.2
+ },
+ "t-cedar-breathy": {
+  "hz": 151,
+  "bright": 697,
+  "noise": 0.0017,
+  "secs": 4.0
+ },
+ "t-cedar-smoky": {
+  "hz": 98,
+  "bright": 593,
+  "noise": 0.0034,
+  "secs": 5.7
+ },
+ "t-cedar-nasal": {
+  "hz": 125,
+  "bright": 728,
+  "noise": 0.0022,
+  "secs": 5.4
+ },
+ "t-cedar-fry": {
+  "hz": 131,
+  "bright": 726,
+  "noise": 0.0033,
+  "secs": 5.3
+ },
+ "t-cedar-booming": {
+  "hz": 147,
+  "bright": 747,
+  "noise": 0.0015,
+  "secs": 5.3
+ },
+ "t-cedar-reedy": {
+  "hz": 180,
+  "bright": 901,
+  "noise": 0.0026,
+  "secs": 2.2
+ },
+ "t-cedar-bright": {
+  "hz": 155,
+  "bright": 692,
+  "noise": 0.0016,
+  "secs": 4.0
+ },
+ "t-cedar-purring": {
+  "hz": 120,
+  "bright": 438,
+  "noise": 0.0021,
+  "secs": 4.9
+ },
+ "t-cedar-posh": {
+  "hz": 137,
+  "bright": 650,
+  "noise": 0.0015,
+  "secs": 5.7
+ },
+ "t-cedar-scottish": {
+  "hz": 126,
+  "bright": 501,
+  "noise": 0.0016,
+  "secs": 5.3
+ },
+ "t-cedar-southern": {
+  "hz": 139,
+  "bright": 653,
+  "noise": 0.0018,
+  "secs": 5.5
+ }
+}
