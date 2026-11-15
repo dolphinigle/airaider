@@ -19,7 +19,7 @@ import { isConsumed } from '../base/week';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, type Raise } from '../base/wp';
 import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
 import { starOdds } from '../quest/board';
-import { payFactor } from '../contracts/index';
+import { OFFICE, officeText, payFactor } from '../contracts/index';
 import { awayNow, trainerOutput, trainersOf } from '../base/training';
 import { innSteps, marketSteps, rowMeanStar } from '../roster/index';
 import { choices, step } from '../index';
@@ -319,6 +319,7 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       // D-0639, D-0643: a step gives a small Effectiveness; it says what else it gives (◆ held, a standing Base, the War Room's 2★ odds, what it opens)
       const parts = [raisesText(rs)];
       if (isPrestigeBuilding(name)) parts.unshift(`+${P.prestige.buildingPerTier} ◆`);
+      if (name === OFFICE) parts.push(officeText(n.tier, n.tier - 1)); // D-0644: the office's board grows with its tier steps
       if (name === 'War Room') parts.push(`+${Math.round(P.quest.warRoomStarPerTier * 100)}% 2★ quest odds`);
       if (opened) parts.push(opened);
       return { effect: e('eff', 'building', Math.round(P.base.tierStepMod * 100), '%', null, opens.map(o => o.id)), line: parts.filter(Boolean).join(' · ') };

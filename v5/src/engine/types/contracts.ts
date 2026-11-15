@@ -1,4 +1,4 @@
-// The Contracts Office board (D-0405, D-0409; design/requests.md): three offers a week, each a Supply, a Merc loan or a Relic
+// The Contracts Office board (D-0405, D-0409; design/requests.md): offers a week by the office tier (D-0644), each a Supply, a Merc loan, a Relic or a Captive
 // buyer. State is plain JSON: the offers with their terms stamped when the board was dealt (terms never reset on acceptance,
 // reassignment or reload), and a small tally of the week's takings for the history line.
 

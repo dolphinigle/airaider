@@ -6,7 +6,7 @@
 // (a ghost slot of the ask when none match); a Captive buyer's weeks left as ⏳ pips; ✕ declines. Every number is the engine's
 // (the offer's stamped terms, payFactor, loanCandidates, relicMatches, captiveMatches, the choices' previews); every press a listed choice.
 
-import { OFFICE, baseLevel, boardSize, buyerWeeks, captiveDear, captiveMatches, captiveNear, captivePrice, closedReason, effLevelText, loanCandidates, payFactor, payRule, relicMatches, traitGlyph, unknownValue } from '../../engine/index';
+import { OFFICE, baseLevel, boardSize, buyerWeeks, captiveDear, captiveMatches, captiveNear, captivePrice, closedReason, effLevelText, officeLines, loanCandidates, payFactor, payRule, relicMatches, traitGlyph, unknownValue } from '../../engine/index';
 import type { SkillName } from '../../engine/data';
 import type { Choice, GameState, Offer } from '../../engine/types';
 import { SKILL_ICON, goodIcon, r1 } from '../look';
@@ -150,6 +150,7 @@ export function Contracts({ s, cs, send }: ScreenProps) {
   return (
     <section className="screen ct" data-testid="contracts">
       <ScreenHead title="Contracts Office" cs={cs} send={send} right={<Head s={s} />} />
+      <div className="ct-tiers" data-testid="office-tiers">{officeLines(s).map(l => <p key={l} className="note">{l}</p>)}</div>
       {c.closed && <p className="ct-closed" data-testid="closed">📜 {c.closed}</p>}
       <div className="ct-board">{c.offers.map((o, i) => <Notice key={o.id} s={s} cs={cs} send={send} o={o} n={i + 1} />)}</div>
       <Rest cs={cs} send={send} handled={['offer', 'declineOffer', 'cancelLoan', 'open']} />

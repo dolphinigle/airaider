@@ -233,7 +233,6 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'Contracts Office': {
     icon: '📜', gold: 'Thicker Ledgers', role: 'Brokers take work for the company: supply runs, loans, relic buyers.', build: 'A desk and a notice board.',
     steps: [s('Notice Board', 'Pinned offers flap in the wind.'), s('Brokerage', 'Clerks, ledgers and a strongbox.'), s('Trade Bureau', 'Every contract in the land comes here first.')],
-    card: 'Takes contracts', items: { 'Fourth offer': 'Fourth Offer', 'Fifth offer': 'Fifth Offer' },
-    specials: { 'Fourth offer': '+1 offer a week', 'Fifth offer': '+1 offer a week' },
+    card: 'Takes contracts',
   },
 };

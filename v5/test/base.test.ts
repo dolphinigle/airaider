@@ -307,24 +307,43 @@ describe('work and production (B9–B14, B28)', () => {
     expect(made).toBeGreaterThan(0);
     expect(s.base.flows.flax!.used).toBeCloseTo(made);
   });
-  it('B13: a raw gatherable\'s yield upgrade costs some of that good; a workshop recipe does not', () => {
-    const flax = nodeCost('Farm', treeOf('Farm').find(n => n.id === 'yield:flax')!, 0);
-    expect(flax.seed).toEqual({ good: 'flax', units: P.base.seedUnits });
+  it('B13: a raw gatherable\'s yield upgrade of tier 2 or above costs some of that good; a workshop recipe and a tier-1 good do not (D-0644)', () => {
+    const grain = nodeCost('Farm', treeOf('Farm').find(n => n.id === 'yield:grain')!, 0);
+    expect(grain.seed).toEqual({ good: 'grain', units: P.base.seedUnits });
     expect(nodeCost('Tailor', treeOf('Tailor').find(n => n.id === 'yield:leather')!, 0).seed).toBeNull();
-    const s = rich(), gold = s.gold;
-    s.gold = 0; // no flax and no gold for it
-    expect(refused(s, { t: 'buy', building: 'Farm', node: 'yield:flax' })).toBe(true);
-    s.gold = gold;
-    s.stock.flax = 3;
-    run(s, { t: 'buy', building: 'Farm', node: 'yield:flax' });
-    expect(s.stock.flax).toBe(0);
-    expect(gold - s.gold).toBe(flax.gold);
+    // D-0644: the first water (and flax) never costs itself: a base at zero water can always start it
+    expect(nodeCost('Work Yard', treeOf('Work Yard').find(n => n.id === 'yield:water')!, 0).seed).toBeNull();
+    expect(nodeCost('Farm', treeOf('Farm').find(n => n.id === 'yield:flax')!, 0).seed).toBeNull();
+    const s = rich();
+    run(s, { t: 'buy', building: 'Farm', node: 't2' });
+    const g0 = s.gold;
+    s.gold = 0; // no grain and no gold for it
+    expect(refused(s, { t: 'buy', building: 'Farm', node: 'yield:grain' })).toBe(true);
+    s.gold = g0;
+    s.stock.grain = 3;
+    run(s, { t: 'buy', building: 'Farm', node: 'yield:grain' });
+    expect(s.stock.grain).toBe(0);
+    expect(g0 - s.gold).toBe(grain.gold);
     // balance.md "Seed": the part the stock lacks is paid at the Market price
-    const t = rich(), before = t.gold;
-    t.stock.flax = 1;
-    run(t, { t: 'buy', building: 'Farm', node: 'yield:flax' });
-    expect(t.stock.flax).toBe(0);
-    expect(before - t.gold).toBe(flax.gold + Math.ceil(2 * P.quest.marketMarkup * P.base.goodValueWp[0]! * P.base.wpToGold));
+    const t = rich();
+    run(t, { t: 'buy', building: 'Farm', node: 't2' });
+    const before = t.gold;
+    t.stock.grain = 1;
+    run(t, { t: 'buy', building: 'Farm', node: 'yield:grain' });
+    expect(t.stock.grain).toBe(0);
+    expect(before - t.gold).toBe(grain.gold + Math.ceil(2 * P.quest.marketMarkup * goodValue('grain') * P.base.wpToGold));
+  });
+  it('D-0644: a new game at zero water can buy the water yield with what it starts with', () => {
+    const s = newGame({ seed: 3 });
+    s.phase = 'plan'; s.stock.water = 0;
+    run(s, { t: 'build', building: 'Library' });
+    s.base.prestige.held = Math.max(s.base.prestige.held, 5);
+    const wood = s.stock.wood!, gold = s.gold;
+    run(s, { t: 'buy', building: 'Work Yard', node: 'yield:water' });
+    expect(s.base.buildings['Work Yard']!.nodes['yield:water']).toBe(1);
+    expect(s.stock.water).toBe(0);
+    expect(gold - s.gold).toBe(P.base.cost.other![0]![1]);
+    expect(wood - s.stock.wood!).toBeGreaterThan(0);
   });
   it('B14: toggles exist only from tier 2, take goods of their tier or lower, and do not run uncovered', () => {
     for (const b of LEDGER.buildings) for (const u of b.upgrades) if (u.kind === 'toggle') {

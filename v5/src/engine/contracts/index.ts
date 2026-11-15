@@ -1,5 +1,6 @@
-// engine/contracts: the Contracts Office board (D-0405, D-0409; design/requests.md). Three offers a week, each a Supply, a Merc
-// loan or a Relic buyer, dealt every week while the Office stands lit, with no Broker needed (D-0508; startNextWeek calls `dealBoard`).
+// engine/contracts: the Contracts Office board (D-0405, D-0409; design/requests.md). Offers a week by the office's tier (D-0644,
+// P.contracts.byTier: one Supply of tier-1 goods as built, more offers, dearer goods and the other kinds with each tier step), each a
+// Supply, a Merc loan, a Relic buyer or a Captive buyer, dealt every week while the Office stands lit, with no Broker needed (D-0508; startNextWeek calls `dealBoard`).
 //   Supply       deliver named home stock for gold above its value and below the Market's price. Delivered and paid on accept.
 //   Merc loan    a merc whose BASE skill is at least the ask is away the whole week (its home Job idles); paid the fee and the
 //                skill XP when the week resolves (`resolveContracts`, after the XP step). Cancel before End week gives the merc back.
@@ -17,7 +18,7 @@ import { COMMON_SKILLS, GENDERS, GOODS, RACES, RELIC_TYPES, type RelicType, type
 import type { CaptiveOffer, Choice, ContractsCommand, ContractsState, GameEvent, GameState, LoanOffer, Merc, Offer, RelicOffer, SupplyOffer } from '../types';
 import { chance, float, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
-import { activeNodes, buildingOutput, homeJobsOf, lessonsOf, ownGoods, resting, slotName, unlockedGoods } from '../base';
+import { activeNodes, activeTier, buildingOutput, homeJobsOf, lessonsOf, ownGoods, resting, slotName, unlockedGoods } from '../base';
 import { unitStar, baseLevel, captiveFloorAt, captiveMatches, captivePrice, floorOf, gainSkillXp, holdsCond, lessonWeeks, pensOpen, pitOutput, unknownValue } from '../roster';
 import { starText } from '../text';
 import { OFFICE, loansOf, offerById } from './read';
@@ -44,10 +45,29 @@ export function payFactor(s: GameState): number {
 }
 /** The pay rule in words, for the screens' tips: "×(1 + 8% a work above 1), at most ×1.5". */
 export const payRule = (): string => `×(1 + ${Math.round(P.contracts.payPerWp * 100)}% a work above 1), at most ×${P.contracts.payCap}`;
-/** Offers on the board now: the base three plus the card's "Fourth offer" / "Fifth offer" upgrades that are on. */
-export function boardSize(s: GameState): number {
-  const b = s.base.buildings[OFFICE], act = b ? activeNodes(s, b) : {};
-  return P.contracts.offers + (act['special:Fourth offer'] ? 1 : 0) + (act['special:Fifth offer'] ? 1 : 0);
+/** D-0644: the office's row of P.contracts.byTier at a tier (1-4). */
+export const officeRow = (tier: number) => P.contracts.byTier[Math.max(1, Math.min(P.contracts.byTier.length, tier)) - 1]!;
+/** D-0644: the tier the office deals at: the tier it runs at (a dark tier step runs lower); 1 when unbuilt. */
+export function officeTier(s: GameState): number {
+  const b = s.base.buildings[OFFICE];
+  return b ? activeTier(activeNodes(s, b)) : 1;
+}
+/** Offers on the board a week: the office's tier row (D-0644). */
+export const boardSize = (s: GameState): number => officeRow(officeTier(s)).offers;
+const KIND_NAME: Record<string, string> = { loan: 'Merc loans', relic: 'Relic buyers', captive: 'Captive buyers (once the pens stand)' };
+/**
+ * D-0644: what the office offers at a tier, in words for both UIs: "1 request a week · Supply of goods up to tier 1 (about 30-60
+ * gold)"; with `from`, the kinds that tier adds over that one only ("... · Relic buyers · Captive buyers (once the pens stand)").
+ */
+export function officeText(tier: number, from?: number): string {
+  const r = officeRow(tier), o = from ? officeRow(from) : null, g = (wp: number): number => Math.round(wp * P.base.wpToGold * P.contracts.supplyMult);
+  const kinds = r.kinds.filter(k => k !== 'supply' && !o?.kinds.includes(k)).map(k => KIND_NAME[k] ?? k);
+  return [`${r.offers} request${r.offers === 1 ? '' : 's'} a week`, `Supply of goods up to tier ${r.goodTier} (about ${g(r.supplyWp[0])}-${g(r.supplyWp[1])} gold)`, ...kinds].join(' · ');
+}
+/** D-0644: the office's tier now and what its next tier step gives, both UIs' two lines (no next line past the top tier). */
+export function officeLines(s: GameState): string[] {
+  const t = officeTier(s);
+  return [`Now (T${t}): ${officeText(t)}`, ...(t < P.contracts.byTier.length ? [`Tier ${t + 1} gives: ${officeText(t + 1, t)}`] : [])];
 }
 /** Why the office offers nothing this week (D-0508: only that it is unbuilt or dark; no Broker is needed) ('' when it does), for both screens. */
 export function closedReason(s: GameState): string {
@@ -110,12 +130,13 @@ export function captiveBuyerPrice(floor: number, cond: boolean, factor: number):
 // ------------------------------------------------------------ dealing the board
 
 function dealSupply(s: GameState, factor: number): SupplyOffer {
-  const c = P.contracts, id = newId(s, 'o');
-  // the goods the base makes or holds or builds with (never a good nothing at home could ever fill)
+  const id = newId(s, 'o'), row = officeRow(officeTier(s));
+  // the goods the base makes or holds or builds with (never a good nothing at home could ever fill), up to the office's good tier (D-0644)
   const made = Object.values(s.base.buildings).flatMap(b => unlockedGoods(s, b));
   const held = Object.entries(s.stock).filter(([, n]) => n > 0.5).map(([g]) => g);
-  const goods = [...new Set([...made, ...held, ...ownGoods(s)])].filter(g => GOODS[g]).sort();
-  const good = pick(s.rng, goods), wp = c.supplyWp[0] + float(s.rng) * (c.supplyWp[1] - c.supplyWp[0]);
+  const all = [...new Set([...made, ...held, ...ownGoods(s)])].filter(g => GOODS[g]).sort();
+  const low = Math.min(...all.map(g => GOODS[g]!.tier)), goods = all.filter(g => GOODS[g]!.tier <= Math.max(row.goodTier, low)); // the base's lowest tier when it holds nothing that low
+  const good = pick(s.rng, goods), wp = row.supplyWp[0] + float(s.rng) * (row.supplyWp[1] - row.supplyWp[0]);
   const qty = Math.max(1, Math.round(wp / (frameValue(good) / P.base.wpToGold))), price = Math.round(qty * supplyUnit(good, factor)), client = clientOf(s, id);
   return { id, kind: 'supply', status: 'open', client, good, qty, price, text: `${client} wants ${qty} ${good} for ${price} gold.` };
 }
@@ -193,7 +214,8 @@ export function dealBoard(s: GameState, ev: GameEvent[]): void {
   s.contracts = { ...newContracts(), week: s.week, offers: kept, closed: s.base.buildings[OFFICE] ? closed : '' };
   if (closed || !s.base.buildings[OFFICE]) return;
   // D-0428: a Captive buyer only once the pens stand (before, the kinds and the draw are as they were)
-  const factor = payFactor(s), kinds = Object.keys(P.contracts.kindWeights).filter(k => k !== 'captive' || pensOpen(s));
+  // D-0644: the kinds the office's tier deals (P.contracts.byTier)
+  const factor = payFactor(s), allowed = officeRow(officeTier(s)).kinds, kinds = Object.keys(P.contracts.kindWeights).filter(k => allowed.includes(k) && (k !== 'captive' || pensOpen(s)));
   for (let i = kept.length, n = boardSize(s); i < n; i++) {
     const kind = weighted(s.rng, kinds, placeWeight);
     s.contracts.offers.push(kind === 'supply' ? dealSupply(s, factor) : kind === 'loan' ? dealLoan(s, factor) : kind === 'captive' ? dealCaptive(s, factor) : dealRelic(s, factor));

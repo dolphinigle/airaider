@@ -12,11 +12,14 @@ import type { Choice, GameEvent, GameState, LoanOffer, Merc, Relic, RelicOffer, 
 
 type Skill = keyof Merc['skills'];
 
-/** A game with a Contracts Office whose Broker (mercs[0], Negotiation 3) worked last week, and a freshly dealt board. */
+/** A tier-3 office (three offers of every kind, D-0644) */
+const tier = (s: GameState, t: number): void => { const b = s.base.buildings[OFFICE]!; for (let k = 2; k <= 4; k++) if (k <= t) b.nodes[`t${k}`] = 1; else delete b.nodes[`t${k}`]; b.tier = t as typeof b.tier; };
+/** A game with a tier-3 Contracts Office (D-0644: three offers of every kind) whose Broker (mercs[0], Negotiation 3) worked last week, and a freshly dealt board. */
 function office(seed = 5, deal = true): { s: GameState; broker: Merc; a: Merc; b: Merc } {
   const s = newGame({ seed });
   s.phase = 'plan'; s.screen = { name: 'base' };
   s.base.buildings[OFFICE] = makeBuilding(OFFICE, 9);
+  tier(s, 3);
   const [broker, a, b] = s.roster.mercs as [Merc, Merc, Merc];
   for (const m of [broker, a, b]) { m.level = 12; m.morale = 1e9; m.moraleLevel = 12; m.xp = 0; }
   broker.skills.Negotiation = { star: 3, level: 3, xp: 0 };
@@ -37,10 +40,11 @@ const loan = (o: Partial<LoanOffer> = {}): LoanOffer => ({ id: 'o902', kind: 'lo
 const relicAsk = (o: Partial<RelicOffer> = {}): RelicOffer => ({ id: 'o903', kind: 'relic', status: 'open', client: 'a guild factor', text: 'a guild factor will pay 100 gold for a Furniture relic.', type: 'Furniture', star: 2, price: 100, ...o });
 
 describe('D-0405, D-0409: the office, the Broker Job and the research gate', () => {
-  it('the card: a Broker Job (Negotiation, up to 2 slots), two board upgrades, a Quest-tab research root', () => {
+  it('the card: a Broker Job (Negotiation, up to 2 slots), no special upgrades (D-0644: the tier steps grow the board), a Quest-tab research root, built at tier 1', () => {
     expect(BUILDINGS[OFFICE]).toBeDefined();
     expect(JOBS[OFFICE]!.map(j => [j.name, j.skill, j.max])).toEqual([['Broker', 'Negotiation', 2]]);
-    expect(treeOf(OFFICE).filter(n => n.kind === 'special').map(n => n.id)).toEqual(['special:Fourth offer', 'special:Fifth offer']);
+    expect(treeOf(OFFICE).filter(n => n.kind === 'special')).toEqual([]);
+    expect(buildCost(OFFICE).gold).toBe(P.base.cost.build![0]![1]);
     const node = RESEARCH_NODES[OFFICE]!;
     expect(node.section).toBe('Quest');
     expect(node.parents).toEqual([]); // researched from the Library like the Farm and the Inn (D-0409)
@@ -115,7 +119,7 @@ describe('D-0405: the weekly board', () => {
     t = { ...t, screen: { name: 'base' } };
     const built = step(t, { t: 'build', building: OFFICE });
     expect(built.events.filter(e => e.t === 'error')).toEqual([]);
-    expect(built.state.contracts.offers).toHaveLength(3);
+    expect(built.state.contracts.offers).toHaveLength(P.contracts.byTier[0]!.offers); // D-0644: as built, one Supply a week
     expect(built.state.contracts.week).toBe(built.state.week);
   });
 
@@ -148,16 +152,38 @@ describe('D-0405: the weekly board', () => {
     expect(s.contracts.closed).toBe('');
   });
 
-  it('the Fourth and Fifth offer upgrades add one each', () => {
-    const { s } = office(5, false);
-    const b = s.base.buildings[OFFICE]!;
-    expect(boardSize(s)).toBe(P.contracts.offers);
-    b.nodes.t2 = 1; b.tier = 2; b.nodes['special:Fourth offer'] = 1;
-    expect(boardSize(s)).toBe(P.contracts.offers + 1);
-    b.nodes.t3 = 1; b.tier = 3; b.nodes['special:Fifth offer'] = 1;
-    expect(boardSize(s)).toBe(P.contracts.offers + 2);
-    dealBoard(s, []);
-    expect(s.contracts.offers).toHaveLength(P.contracts.offers + 2);
+  it('D-0644: the office deals by its tier: one Supply of tier-1 goods as built, more offers, dearer goods and more kinds a tier step', () => {
+    for (let t = 1; t <= 4; t++) {
+      const kinds = new Set<string>(), tiers = new Set<number>();
+      for (let seed = 1; seed <= 12; seed++) {
+        const { s } = office(seed, false);
+        tier(s, t);
+        s.stock = { wood: 40, water: 9, planks: 12, stone: 9, iron: 9, steel: 9 };
+        expect(boardSize(s)).toBe(P.contracts.byTier[t - 1]!.offers);
+        dealBoard(s, []);
+        expect(s.contracts.offers).toHaveLength(P.contracts.byTier[t - 1]!.offers);
+        for (const o of s.contracts.offers) {
+          kinds.add(o.kind);
+          expect(P.contracts.byTier[t - 1]!.kinds).toContain(o.kind);
+          if (o.kind === 'supply') { tiers.add(GOODS[o.good]!.tier); expect(GOODS[o.good]!.tier).toBeLessThanOrEqual(P.contracts.byTier[t - 1]!.goodTier); }
+        }
+      }
+      if (t === 1) { expect([...kinds]).toEqual(['supply']); expect([...tiers]).toEqual([1]); }
+      if (t === 3) expect([...kinds].sort()).toEqual(['loan', 'relic', 'supply']); // no pens: no Captive buyer
+    }
+  });
+
+  it('D-0644: both UIs say what the office deals now and what its next tier step gives', () => {
+    const { s } = office(5);
+    tier(s, 1);
+    const show = (x: GameState): string => renderScreen(x, choices(x));
+    const t = show({ ...s, screen: { name: 'contracts' } });
+    expect(t).toMatch(/Now \(T1\): 1 request a week · Supply of goods up to tier 1/);
+    expect(t).toMatch(/Tier 2 gives: 2 requests a week · Supply of goods up to tier 2 .* · Merc loans/);
+    const card = show({ ...s, screen: { name: 'building', id: OFFICE } });
+    expect(card).toMatch(/Tier 2 gives:/);
+    tier(s, 4);
+    expect(show({ ...s, screen: { name: 'contracts' } })).not.toMatch(/Tier 5/);
   });
 
   it('the Broker\'s output scales the pay, up to a cap', () => {
@@ -410,7 +436,7 @@ describe('D-0405: the week report, history and screens', () => {
     const { s } = office();
     const t = open(s, 'contracts');
     const text = renderScreen(t, choices(t));
-    expect(text).toMatch(/Contracts Office T1/);
+    expect(text).toMatch(/Contracts Office T3/);
     expect(text).toMatch(/Broker .*Negotiation/);
     expect(text).toMatch(/pay x1\.\d\d/);
     s.base.buildings[OFFICE]!.jobs[0]!.workers = [];
