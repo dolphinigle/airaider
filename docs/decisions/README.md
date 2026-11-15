@@ -642,6 +642,8 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0680](D-0680-prestige-per-worker-built.md) | "Prestige per worker built: standing base, tier part and PRESTIGE_RAISES deleted; buildingPerW 31, rung 0 at 33" | accepted | claude | 2026-11-15 |
 | [D-0690](D-0690-the-inn-s-wanted-notice-as-built.md) | The Inn's Wanted notice as built: a Guaranteed skill lean, the odds read 2 work lower | accepted | claude | 2026-11-15 |
 | [D-0700](D-0700-the-unit-tray-the-ui-rework-s-plan-ft-011.md) | The unit tray: the UI rework's plan (FT-011) | accepted | claude | 2026-11-15 |
+| [D-0711](D-0711-merc-xp-slower-from-level-2-each-step-costs-15-more.md) | Merc XP slower from level 2: each step costs 15% more | accepted | designer | 2026-11-15 |
+| [D-0712](D-0712-the-wanted-notice-s-price-the-named-skill-at-its-minimum-star.md) | The Wanted notice's price: the named skill comes at its minimum star | accepted | designer | 2026-11-15 |
 | [D-0720](D-0720-preload-what-is-already-decided-is-computed-and-written-ahead.md) | Preload: what is already decided is computed and written ahead, behind the scenes | accepted | designer | 2026-11-15 |
 | [D-0721](D-0721-preload-in-v5-the-next-week-prepared-at-end-week-facts-freeze-when-shown.md) | Preload in v5: the next week is prepared on the foresee copy at End week; facts freeze when shown | accepted | claude | 2026-11-15 |
 | [D-0722](D-0722-preload-build-the-prepared-week-stands-while-the-week-resolves-to-the-copys-key.md) | Preload build: the prepared week stands while the real week resolves to the copy's key; step 8 draws from the week's own stream | accepted | claude | 2026-11-15 |
