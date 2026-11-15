@@ -56,7 +56,7 @@ const clearToasts = async () => {};
 await open({ width: 1366, height: 1500 });
 const bench = page.locator('[data-testid="tray"]'), note = page.locator('[data-testid="tray-note"]'), ctl = page.locator('[data-testid="tray-ctl"]');
 check((await page.locator('[data-testid="bench"], [data-testid="enddock"]').count()) === 0, 'no bench and no second bottom bar');
-check((await bench.locator('[data-testid="tray-card"][data-idle]').count()) >= 1 && (await page.locator('[data-testid="tray-f-idle"]').innerText()).includes('1'), 'the tray holds the worker with no Job (the Idle filter counts it)');
+check((await bench.locator('[data-testid="tray-card"][data-idle]').count()) >= 1 && /[1-9]/.test(await page.locator('[data-testid="tray-f-idle"]').innerText()), 'the tray holds the worker with no Job (the Idle filter counts it)');
 check((await page.locator('.tile .k-slot.s-filled').count()) >= 5 && (await page.locator('.tile .k-slot.s-empty').count()) >= 1, 'the tiles show their Job slots: workers\' faces and empty slots');
 await shot('base-wide');
 

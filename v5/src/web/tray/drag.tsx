@@ -113,7 +113,7 @@ export function TrayDragProvider({ s, act, toast, children }: {
     const move = (ev: PointerEvent): void => {
       if (ev.pointerId !== id) return;
       if (!dragging && Math.hypot(ev.clientX - x0, ev.clientY - y0) < 6) return;
-      if (!dragging) { dragging = true; setHold({ unit, from, drag: true }); }
+      if (!dragging) { dragging = true; setHold({ unit, from, drag: true }); setRefused(null); }
       pos.current = { x: ev.clientX, y: ev.clientY };
       if (ghost.current) ghost.current.style.transform = `translate(${ev.clientX}px, ${ev.clientY}px)`;
       const at = targetAt(ev.clientX, ev.clientY);
@@ -145,7 +145,7 @@ export function TrayDragProvider({ s, act, toast, children }: {
 
   const value = useMemo<TrayDrag>(() => ({
     hold, mode, plans, over, state, overWhy, refused: refused?.why ?? null, put, drop, grab, squadClick,
-    pick: (unit, from) => { setOver(null); setHold(h => (h?.unit === unit ? null : { unit, from, drag: false })); },
+    pick: (unit, from) => { setOver(null); setRefused(null); setHold(h => (h?.unit === unit ? null : { unit, from, drag: false })); },
   }), [hold, mode, plans, over, state, overWhy, refused, put, drop, grab, squadClick]);
 
   const m = hold?.drag ? unitById(s, hold.unit) : undefined;
