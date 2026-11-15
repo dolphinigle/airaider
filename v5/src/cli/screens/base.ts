@@ -7,7 +7,7 @@ import {
   P, SHORTAGE_RULE, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, standingOf, previewWeek, stockView, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
-  PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
+  OFFICE, officeLines, PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
   choices, buildingTree, basePlots, tileView,
   assignAdd, buildingKey, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
@@ -156,6 +156,7 @@ const BUILDING: Render = s => {
     if (unfitText(s, slot)) out.push(`    ${unfitText(s, slot)}`);
   } // a closed slot prints nothing (ui-language.md section 4: no empty rows); Research lists the slot's node
   if (b.rooms.length) out.push(`  ${b.name === 'Dormitory' ? 'Rooms' : 'Cells'}: ${b.rooms.length} (see ${b.name === 'Dormitory' ? 'dorm' : 'cells'})`);
+  if (b.name === OFFICE) out.push(...officeLines(s).map(l => `  ${l}`)); // D-0644: the office's offers by tier
   if (b.name === YARD) out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a tier)`); // D-0428
   if (b.name === PIT) { // D-0428: the Pit's captive lessons (cpt / cpx choices below)
     const seated = pitStudents(s);

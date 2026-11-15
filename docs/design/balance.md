@@ -145,7 +145,7 @@ From T2 up the goods are 0.6–0.75 × E-0038's (E-0039 round 2: goods walled 50
 
 - A building's node tier for Build is its intro tier: the tier of its starting good (Smithy 3, the Shrine and the Laboratory 4, D-0574); need, Prestige and quest buildings 1 (the Market too, since E-0043 round 8b: the early bridge from gold to goods; E-0042: tier-1 wood walled weeks 5–13 while 472 g sat idle until the Market), captive buildings, Training Ground, Training Pit and Colosseum 2.
 - **Materials pay one rung below:** a tier-N cost is paid in the ladder's tier N−1 materials (T1 and T2 in wood; T3 in planks or stone; T4 in iron or clay). Each further worker slot copy ×1.8 (compounding, D-0549; D-0554 budget, was ×1.5), its goods too; room or cell copy +25%. A production tile 25 / 80 / 200 / 400 g by the building's Build tier, × 1.2 a tile bought (D-0549; D-0554 budget, was 20 g × 1.25 at every tier).
-- **Seed** for a raw gatherable's yield: 3 units of the good (Market price if not in stock).
+- **Seed** for a raw gatherable's yield of a tier-2 or higher good: 3 units of the good (Market price if not in stock). A tier-1 good's yield (water, flax) takes none, so the first water never costs water (D-0644; `P.base.seedFromTier`).
 
 ### Boosts (D-0453, amended by D-0549: the end-game sink; built; every number a placeholder for the balancer)
 

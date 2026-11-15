@@ -5352,22 +5352,11 @@
    ],
    "base": {
     "goods": [],
-    "text": "A board of three offers a week (D-0405): Supply (named home stock for gold above its value, below the Market's price), Merc loan (a merc with the named BASE skill, away the whole week, for a fee and skill XP) and Relic buyer (a relic of the named Type, for a fixed price). The Broker's work points raise what the offers pay (D-0409: research it in the Library tree; every upgrade holds Prestige)."
+    "text": "A board of offers a week (D-0405): Supply (named home stock for gold above its value, below the Market's price), Merc loan (a merc with the named BASE skill, away the whole week, for a fee and skill XP), Relic buyer and Captive buyer (for a fixed price). As built one Supply of tier-1 goods a week; each tier step adds offers, dearer goods and the other kinds (D-0644). The Broker's work points raise what the offers pay (D-0409: research it in the Library tree; every upgrade holds Prestige)."
    },
-   "upgrades": [
-    {
-     "kind": "special",
-     "name": "Fourth offer",
-     "tier": 2
-    },
-    {
-     "kind": "special",
-     "name": "Fifth offer",
-     "tier": 3
-    }
-   ],
+   "upgrades": [],
    "prestigeBonus": "",
-   "note": "Offers are dealt at the start of a week from the Broker's last week of work; with no Broker the board stays empty."
+   "note": "Offers are dealt at the start of a week, with or without a Broker (D-0508); the Broker raises the pay."
   }
  ]
 }

@@ -38,16 +38,24 @@ export const P = {
 
   // ------------------------------------------------------------ the Contracts Office board (D-0405, D-0409, design/requests.md; every number a placeholder for the balancer, BT-009)
   contracts: {
-    offers: 3,               // D-0405: three offers a week (the card's "Fourth offer" / "Fifth offer" upgrades add one each)
-    kindWeights: { supply: 1, loan: 1, relic: 1, captive: 1 } as Record<string, number>, // D-0405, D-0428: each offer one of the kinds, drawn at random (a Captive buyer only once the pens stand); D-0436: each kind's share of the board's places, so a Captive buyer (standing captiveWeeks) is drawn at its weight / captiveWeeks
+    // D-0644 (designer: "contract office should initially offer requests for basic things only cheaply, like wood etc, and onlhy offer 1
+    // contract per week. as u upgrade the office it can offer more quests per week and offer more valuable requests."): what the office
+    // offers at the tier it runs at (index 0 = T1, as built): requests a week, the top tier of a good a Supply asks, a Supply bundle's
+    // worth in WP, the kinds it deals. Replaces D-0405's flat three offers a week of every kind with a 4-12 WP bundle (the Fourth and
+    // Fifth offer upgrades are gone: the tier steps carry the count). Placeholders for the balancer.
+    byTier: [
+      { offers: 1, goodTier: 1, supplyWp: [2, 4], kinds: ['supply'] },
+      { offers: 2, goodTier: 2, supplyWp: [3, 8], kinds: ['supply', 'loan'] },
+      { offers: 3, goodTier: 3, supplyWp: [4, 12], kinds: ['supply', 'loan', 'relic', 'captive'] },
+      { offers: 5, goodTier: 4, supplyWp: [6, 16], kinds: ['supply', 'loan', 'relic', 'captive'] },
+    ] as { offers: number; goodTier: number; supplyWp: [number, number]; kinds: string[] }[],
+    kindWeights: { supply: 1, loan: 1, relic: 1, captive: 1 } as Record<string, number>, // D-0405, D-0428: each offer one of the kinds its tier allows (byTier), drawn at random (a Captive buyer only once the pens stand); D-0436: each kind's share of the board's places, so a Captive buyer (standing captiveWeeks) is drawn at its weight / captiveWeeks
     // the Broker's output (WP, last week's) scales what the offers pay: x (1 + payPerWp * (output - 1)), capped at payCap
     payPerWp: 0.08,          // sketch: +8% pay per WP of Broker output above 1 (a Negotiation 8 Broker alone is about +25%)
     payCap: 1.5,             // sketch: the pay factor never passes this
     // Supply (D-0405): pays supplyMult x the good's value (above value, below the Market's marketMarkup x); finite, one bundle each
     supplyMult: 1.5,         // D-0405: between the good's value (1) and the Market's price (P.quest.marketMarkup, 2)
     maxMult: 1.9,            // no Supply or Relic buyer pays more than this x its value or floor, however high the Broker's output: it stays under P.quest.marketMarkup (2), so buying at the Market to sell here never pays
-    supplyWp: [4, 12] as [number, number], // sketch: a bundle's worth in WP, drawn from this range
-    supplyTierUp: 0,         // sketch: goods asked are the base's own (used last week or build materials), up to its top tier + this
     // Merc loan (D-0405): a merc with the named BASE skill >= level, away the whole week; fee = W(level) x wpToGold x loanFeeMult x pay factor
     loanFeeMult: 1.5,        // sketch: a gold-only person-week pays more than a person-week of home work (D-0391 rule 3)
     loanXp: 20,              // sketch: skill XP the loaned merc gains in the skill used (twice a week of work, P.roster.skillXpWork)
@@ -196,11 +204,13 @@ export const P = {
     roomCopyStep: 0.25,      // balance.md: each further room or cell copy +25%
     targetStepWp: 40,        // D-0324 (Claude's reading): the listed "make until" choice raises a target by 40 WP of the good (40 wood, 10 iron)
     seedUnits: 3,            // balance.md: a raw gatherable's yield upgrade costs 3 units of that good (D-0305, D-0308)
+    seedFromTier: 2,         // D-0644 (designer: "water building should not require water to build i think. its a weird starting game wall"): only a good of this tier or above takes a seed, so a tier-1 raw good (water, flax), the opening's basics, never costs itself to start (from tier 2 the seed is a mid-game price, its shortfall paid in gold)
     // balance.md: a building's Build node tier is its intro tier: the tier of its starting good by default (need, Prestige and
     // quest buildings 1); these are the stated exceptions.
     buildTier: {
       Smithy: 3, Shrine: 4, Laboratory: 4, // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
-      'Captive Quarters': 2, "Captives' Yard": 2, 'Torture Chamber': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2, 'Contracts Office': 2, // D-0409: builds with goods and gold only (the research holds the Prestige)
+      'Captive Quarters': 2, "Captives' Yard": 2, 'Torture Chamber': 2, 'Training Ground': 2, 'Training Pit': 2, Colosseum: 2, // D-0409: builds with goods and gold only (the research holds the Prestige)
+      // D-0644: the Contracts Office builds at tier 1 (was 2: 3 wood + 120 g; now 2 wood + 25 g): it opens small and its tier steps carry the cost
       // E-0043 r8b: the Market builds at tier 1 (was 2: 3 WP + 120 g), the early bridge from gold to goods (E-0042: tier-1 wood
       // walled weeks 5–13 while 472 g sat idle until the Market came in week 13)
     } as Record<string, number>,
@@ -487,7 +497,9 @@ export const P = {
     dialogueFraction: 0.5, // D-0358: half rounded up, always final; hashed presentation selection
     // D-0604 (designer: "harder quests should have LESS combat nodes"): fights 3 / 2 / 2, checks 1 / 2 / 1, the boss in the last fight (was
     // 2 / 3 / 4 fights and 1 / 2 / 2 checks, the quests.md sketch, D-0305); every quest keeps two fights so the retreat between them stays
-    length: { easy: { fights: 3, checks: 1 }, medium: { fights: 2, checks: 2 }, hard: { fights: 2, checks: 1 } } as Record<string, { fights: number; checks: number }>,
+    // D-0644 (designer: "quests are still too long. make the medium ones two fights instead of three. reserve three for long / hard
+    // quest"): easy 2 fights + 1 check (was 3 + 1), medium 2 + 2 (as it was), hard 3 + 1 (was 2 + 1): three fights only on hard
+    length: { easy: { fights: 2, checks: 1 }, medium: { fights: 2, checks: 2 }, hard: { fights: 3, checks: 1 } } as Record<string, { fights: number; checks: number }>,
     // D-0507 item 1, D-0520, D-0521: the world level (the board's level) = round(worldBase + worldPerRung × Prestige rungs paid), clamped
     // to [the board squad's fighting level − worldClampDown, + worldClampUp] and to 1..25 (E-0175: rungs grow about linearly while the
     // squad's level flattens after week 60; a level over the squad costs 50-90 points of played-out odds, one under costs only pay, so

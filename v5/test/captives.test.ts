@@ -187,6 +187,7 @@ describe('D-0428: the captive price', () => {
 describe('D-0428: the Captive buyer (Contracts Office)', () => {
   const office = (s: GameState): void => {
     s.base.buildings[OFFICE] = makeBuilding(OFFICE, 13);
+    const o = s.base.buildings[OFFICE]!; o.nodes.t2 = 1; o.nodes.t3 = 1; o.tier = 3; // D-0644: a Captive buyer from tier 3
     const b = s.roster.mercs[1]!;
     b.skills.Negotiation = { star: 3, level: 3, xp: 0 };
     s.base.buildings[OFFICE]!.jobs[0]!.workers = [b.id];
@@ -276,7 +277,7 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
     office(s);
     pit(s);
     for (let i = 0; i < 3; i++) pen(s, 1 + i);
-    const weeks = 3000, n = P.contracts.offers;
+    const weeks = 3000, n = P.contracts.byTier[2]!.offers;
     let captive = 0, other = 0;
     for (let i = 0; i < weeks; i++) {
       s.week = i + 2;
@@ -324,7 +325,7 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
       s.week++;
       dealBoard(s, ev);
       expect(s.contracts.offers[0]).toMatchObject({ id: o.id, status: 'open', until: o.until });
-      expect(s.contracts.offers.length).toBeLessThanOrEqual(P.contracts.offers + 2);
+      expect(s.contracts.offers.length).toBeLessThanOrEqual(P.contracts.byTier[2]!.offers + 2);
       s = on(s, 'contracts');
       const fill = choices(s).find(x => x.id === `cc1u${idNum(c.id)}`);
       if (fill) { const g = s.gold; s = play(s, fill); expect(s.gold).toBe(g + o.price); filled = true; }

@@ -177,9 +177,10 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
     }
     default: {
       const cost = priced(c.other![n.tier - 1]!, n.tier, 1, pr.otherNode[n.tier - 1]!);
-      // D-0305, D-0308: a raw gatherable's yield upgrade costs some of that good (a seed); recipes and starting goods do not
+      // D-0305, D-0308: a raw gatherable's yield upgrade costs some of that good (a seed); recipes and starting goods do not.
+      // D-0644: nor a tier-1 good (P.base.seedFromTier): the opening's first source of a basic good never costs that good
       const src = n.good ? GOODS[n.good]?.sources.find(x => x.building === building) : undefined;
-      if (src && src.gathered && src.recipes.length === 0) cost.seed = { good: n.good!, units: P.base.seedUnits };
+      if (src && src.gathered && src.recipes.length === 0 && (GOODS[n.good!]?.tier ?? 1) >= P.base.seedFromTier) cost.seed = { good: n.good!, units: P.base.seedUnits };
       return cost;
     }
   }
