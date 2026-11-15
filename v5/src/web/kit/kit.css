@@ -329,6 +329,13 @@ body:has(.trayp) .k-toasts { right: calc(max(0px, (100vw - 1600px) / 2) + var(--
 .k-pc.lg .k-pc-ini { font-size: var(--t-2xl); }
 .k-pc-lv { position: absolute; left: -6px; bottom: -6px; min-width: 22px; height: 22px; padding: 0 3px; box-sizing: border-box; display: grid; place-items: center;
   border-radius: var(--r-pill); background: var(--dark); color: var(--gold-l); border: 1.5px solid var(--tier); font: 700 var(--t-xs) var(--mono); }
+/* a worker's face in its Job place: level / Morale's level at the top left, the Job skill's level / its star's cap along the bottom;
+   white with a black outline over a thin dark fade (reads on any photo), amber at the cap */
+.k-pc-wl, .k-pc-ws { position: absolute; left: 0; box-sizing: border-box; overflow: hidden; white-space: nowrap; pointer-events: none;
+  font: 700 var(--t-xs)/1.1 var(--body); color: #fff; text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 0 0 3px #000; }
+.k-pc-wl { top: 0; padding: 1px 3px 5px; border-radius: inherit; background: linear-gradient(to bottom, rgb(0 0 0 / .5), rgb(0 0 0 / 0)); }
+.k-pc-ws { right: 0; bottom: 0; padding: 5px 3px 1px; text-align: center; text-overflow: ellipsis; border-radius: 0 0 2px 2px; background: linear-gradient(to top, rgb(0 0 0 / .6), rgb(0 0 0 / 0)); }
+.k-pc-wl.at, .k-pc-ws.at { color: #ffd76a; }
 .k-pc:is(.md, .lg) .k-pc-lv { min-width: 28px; height: 28px; font-size: var(--t-sm); }
 .k-pc .k-corner { top: -7px; right: -7px; }
 .k-more-b .k-bn { color: var(--ink); }

@@ -48,7 +48,7 @@ function DragSlot({ s, at, unit, free = 1, label, away, open }: { s: GameState; 
         else if (unit) { e.stopPropagation(); d.pick(unit, 'job'); }
         else if (open) { e.stopPropagation(); open(); }
       }}>
-      {m && <PortraitCard m={m} size="xs" level={false} dim={away} badges={away ? [{ kind: 'away', tip: ['Away this week'] }] : capped && sk && skl ? [{ kind: 'capped', tip: [`${sk} is at its limit`, `Lv ${skl.level}: a ${skl.star}★ skill grows very slowly past Lv ${starCap(skl.star)}`] }] : undefined} tip={[label]} />}
+      {m && <PortraitCard m={m} size="xs" level={false} dim={away} badges={away ? [{ kind: 'away', tip: ['Away this week'] }] : capped && sk && skl ? [{ kind: 'capped', tip: [`${sk} is at its limit`, `Lv ${skl.level}: a ${skl.star}★ skill grows very slowly past Lv ${starCap(skl.star)}`] }] : undefined} tip={[label]} work={sk as SkillName | undefined} />}
     </Slot>
   );
 }
