@@ -11,9 +11,10 @@
 import { useState, type ReactNode } from 'react';
 import type { GameState, Merc, ReportSkillUp, RungPaid, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, RESOURCE_GLYPH, RUNG_GLYPH, hungerStatus, isHalt, levelGain, levelNote, levelSummary, prestigeBar, reportTalk, rungsPaid, standingAt, type PrestigeBar } from '../../engine/index';
+import { NEED_OF, P, RESOURCE_GLYPH, RUNG_GLYPH, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, prestigeBar, reportTalk, rungsPaid, standingAt, type PrestigeBar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, buildingImg, byId, goodIcon, mercImg, r1, unitById, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
+import { TicketChips } from '../icons';
 import { TypeIcon } from '../TypeIcon';
 import { RewardPopup } from '../RewardPopup';
 import { ChoiceBtn, Face, Silhouette } from '../ui';
@@ -50,6 +51,20 @@ function effectChip(s: GameState, w: WorkLine): { key: string; icon: ReactNode; 
   if (cat === 'Gatherers' || cat === 'Workshops') return { key: 'nothing', icon: '⚠', text: 'made nothing', tone: 'warn', tip: [w.building, 'no ticked good it can make now: see its card'] };
   const said = ({ Inn: 'recruits: Strangers at the Inn next week', Market: 'opens the full stall and its premium Unknowns', 'Training Pit': 'trains the Trainees and the captives\' lessons', 'Contracts Office': 'raises what next week\'s offers pay' } as Record<string, string>)[w.building];
   return said ? { key: 'said', icon: '✓', tip: [w.building, said] } : null;
+}
+
+/** The Inn's result in the open (the designer: "end of week should also show inn results right?"): the Unknown its work brought,
+ *  waiting for next week, or that nobody came and why. */
+function InnResult({ s }: { s: GameState }) {
+  const r = innResult(s);
+  if (!r) return null;
+  return (
+    <div className={`wr-new wr-inn${r.came.length ? ' ok' : ''}`} data-testid="report-inn">
+      <span aria-hidden="true">🍺</span>
+      <span>{r.line}</span>
+      {r.came.map(t => <TicketChips key={t.id} t={t} kindIcon={KIND_ICON[t.kind] ?? '❔'} />)}
+    </div>
+  );
 }
 
 /** The building's art at its current step, the ground pattern while the file is missing. */
@@ -416,6 +431,7 @@ export function Report({ s, cs, send, aiWait }: ScreenProps) {
       <Talk s={s} />
       <Spotlight s={s} work={r.work} />
       {byBuilding.size > 0 && <div className="wr-work" data-testid="work-tiles">{[...byBuilding].map(([b, lines]) => <WorkTile key={b} s={s} name={b} lines={lines} />)}</div>}
+      <InnResult s={s} />
       {news.length > 0 && <div className="wr-news" data-testid="report-news">{news.map((x, i) => <div key={i} className="wr-new"><span aria-hidden="true">{x.icon}</span> {x.l.replace(/ \(D-\d+\)/g, '')}</div>)}</div>}
       {notes.length > 0 && <details className="rw-log"><summary {...tip(['This week\'s notes', `${notes.length} lines`])}>📜 {notes.length}</summary><div className="log">{notes.map((l, i) => <div key={i}>{l}</div>)}</div></details>}
       <Drawer open={moraleOpen} onClose={() => setMoraleOpen(false)} title="Morale" icon="🙂" testid="morale-list"><MoraleList s={s} /></Drawer>

@@ -546,6 +546,18 @@ export const pitXp = (s: GameState): number => Math.round(pitOutput(s) * P.capti
 const starNum = (v: number): string => `${Math.floor(v)}${v % 1 ? '½' : ''}★`;
 
 /**
+ * The Inn's result for the week just ended, for the report in both UIs (the designer, 2026-11-16: "end of week should also show inn
+ * results right?"). With the preload (D-0721) the next week is prepared at the End week click, so the Unknown the Inn's work brought
+ * already waits in s.prep while the report is read. null when no Inn stands or no week is prepared (then it shows at the week's start).
+ */
+export function innResult(s: GameState): { came: GameState['roster']['tickets']; seek?: string; line: string } | null {
+  if (!s.base.buildings.Inn || !s.prep) return null;
+  const came = s.prep.tickets.filter(t => t.from === 'inn'), seek = innSeekOpen(s) ? innSeek(s) : undefined;
+  if (came.length) return { came, seek: seek || undefined, line: `The Inn${seek ? ` (looking for ${seek})` : ''} brought ${came.length === 1 ? 'a stranger' : `${came.length} strangers`}: meet them next week.` };
+  return { came, line: buildingOutput(s, 'Inn') > 0 ? 'The Inn: nobody came this week (the road was quiet).' : 'The Inn: nobody came. It needs someone working in it.' };
+}
+
+/**
  * The designer, 2026-11-15 ("inn should explain what WP does"; D-0664: a number's rule is shown in the open): what a service
  * building's work buys, in plain lines both UIs print. The Inn and the Market turn work into the quality star of what turns up
  * (P.quest.innRows: one row a point of work above 1), never into more of it; the Infirmary says how its beds heal (D-0671). null for a building whose work is its own number.
