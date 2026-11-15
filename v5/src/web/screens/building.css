@@ -13,7 +13,7 @@
 .bs-strip { position: absolute; top: calc(100% + var(--s2)); left: 0; z-index: var(--z-tip); display: none; gap: var(--s1); padding: var(--s2);
   background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--sh2); }
 .bs-steps:hover .bs-strip, .bs-steps:focus-within .bs-strip { display: flex; }
-.bs-thumb { display: block; width: var(--face-md); height: var(--face-md); border-radius: var(--r); overflow: hidden; border: 2px solid var(--hair); background: var(--sunk); }
+.bs-thumb { display: block; width: var(--pic-md); height: var(--pic-md); border-radius: var(--r); overflow: hidden; border: 2px solid var(--hair); background: var(--sunk); }
 .bs-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .bs-thumb.cur { border-color: var(--gold); }
 .bs-thumb.lock img { filter: grayscale(1); opacity: .55; }
@@ -40,7 +40,8 @@
 
 /* the relic socket (parts.tsx RelicSocket) */
 .rsock { position: relative; display: inline-flex; align-items: center; gap: var(--s2); }
-.rs-in { display: grid; justify-items: center; gap: 2px; width: var(--face-sm); height: var(--face-sm); place-content: center; border-radius: var(--r);
+.rsock .k-slot.sm { --pcs: var(--pic-sm); } /* a relic socket is a picture, not a face (D-0637 grew the faces only) */
+.rs-in { display: grid; justify-items: center; gap: 2px; width: var(--pic-sm); height: var(--pic-sm); place-content: center; border-radius: var(--r);
   border: 2px solid var(--edge); background: var(--card); box-sizing: border-box; }
 .rs-ic, .rs-pic { font-size: var(--i-lg); line-height: 1; font-family: "Game Emoji", var(--body); }
 .rs-pic { font-size: var(--i-md); }
@@ -63,7 +64,7 @@
 .jb-x:focus-visible, .rs-x:focus-visible, .bs-x:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
 .jb-w .jb-x, .bs-seat .jb-x { position: absolute; top: -8px; right: -8px; z-index: 2; opacity: 0; pointer-events: none; transition: opacity var(--m-fast) var(--ease); }
 .jb-w:hover .jb-x, .jb-w:focus-within .jb-x, .jb-w.open .jb-x, .bs-seat:hover .jb-x, .bs-seat:focus-within .jb-x { opacity: 1; pointer-events: auto; }
-.rsock .rs-x { position: absolute; top: -8px; left: calc(var(--face-sm) - 16px); }
+.rsock .rs-x { position: absolute; top: -8px; left: calc(var(--pic-sm) - 16px); }
 @media (hover: none) { .jb-w .jb-x, .bs-seat .jb-x { opacity: 1; pointer-events: auto; } }
 
 /* the workers (JobSlots.tsx) */

@@ -8,7 +8,7 @@
 .mc-swstrip { flex: 0 1 auto; min-width: 0; display: flex; gap: var(--s2); overflow-x: auto; overscroll-behavior-x: contain; padding: 6px 6px 8px; scrollbar-width: thin;
   background: var(--card); border: 1px solid var(--hair); border-radius: var(--r-lg); }
 .mc-swface { flex: none; display: grid; }
-.mc-swface .k-pc.xs { --pcs: 40px; }
+.mc-swface .k-pc.xs { --pcs: 80px; }
 .mc-swface:not(.on) .k-pc-face { opacity: .78; }
 .mc-swface:not(.on) .k-pc:hover .k-pc-face { opacity: 1; }
 .mc-swface.on .k-pc-face { box-shadow: 0 0 10px 2px color-mix(in srgb, var(--focus) 70%, transparent); }
@@ -23,7 +23,7 @@
 .mc-splashimg { width: 100%; aspect-ratio: 3 / 4; max-height: calc(100vh - var(--res-top, 0px) - var(--s6)); border-radius: var(--r-lg);
   background: radial-gradient(circle at 50% 40%, var(--brass-soft), var(--bg)); }
 /* the poses' idle loop: six cells stacked in the corner, each shown for a sixth of the loop */
-.mc-loop { position: absolute; right: var(--s2); bottom: var(--s2); width: var(--face-md); height: var(--face-md); border-radius: var(--r);
+.mc-loop { position: absolute; right: var(--s2); bottom: var(--s2); width: var(--pic-md); height: var(--pic-md); border-radius: var(--r);
   background: color-mix(in srgb, var(--panel) 80%, transparent); border: 1px solid var(--edge); overflow: hidden; padding: 0; cursor: pointer; }
 .mc-loop:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 .mc-loop img { position: absolute; left: 0; bottom: 0; height: 100%; width: auto; opacity: 0; animation: mc-pose 7.2s steps(1, end) infinite; }
@@ -31,7 +31,7 @@
 @media (prefers-reduced-motion: reduce) { .mc-loop img { animation: none; } .mc-loop img:first-child { opacity: 1; } }
 .mc-strip { display: flex; flex-wrap: wrap; gap: var(--s1); justify-content: center; padding: var(--s2); background: var(--card);
   border: 1px solid var(--edge); border-radius: var(--r-lg); }
-.mc-strip img { height: var(--face-md); width: auto; }
+.mc-strip img { height: var(--pic-md); width: auto; }
 
 /* ---------------------------------------------------------------- the sheet */
 .mc-sheet { display: grid; gap: var(--s3); min-width: 0; padding: var(--s3) var(--s4); background: var(--card); border: 1px solid var(--edge);
@@ -154,7 +154,7 @@
 /* D-0565 art: the corner loop and the strip play look.ts mercPlay frames (ui.tsx Frames), stacked, one visible. */
 .mc-loop.v2 img { opacity: 1; animation: none; }
 .mc-strip.v2 { align-items: flex-end; }
-.mc-act { position: relative; display: block; height: calc(var(--face-md) * 1.6); width: calc(var(--face-md) * 1.6 * 341 / 512); }
+.mc-act { position: relative; display: block; height: calc(var(--pic-md) * 1.6); width: calc(var(--pic-md) * 1.6 * 341 / 512); }
 .mc-act img { position: absolute; left: 0; bottom: 0; height: 100%; width: auto; }
 .mc-strip.v2 .face.big { height: var(--face-md); width: var(--face-md); }
-.mc-act.wide { width: calc(var(--face-md) * 1.6 * 683 / 512); }
+.mc-act.wide { width: calc(var(--pic-md) * 1.6 * 683 / 512); }

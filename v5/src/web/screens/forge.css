@@ -91,7 +91,7 @@
 /* the fits */
 .fg-fits { display: grid; gap: var(--s2); padding: var(--s3); background: var(--card); border: 1px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--sh1); }
 .fg-fhead { justify-self: start; font-family: "Game Emoji", var(--body); font-size: var(--i-md); cursor: help; }
-.fg-fgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: var(--s3) var(--s2); }
+.fg-fgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(calc(var(--face-sm) + 20px), 1fr)); gap: var(--s3) var(--s2); }
 .fg-fit { display: grid; justify-items: center; align-content: start; gap: var(--s1); min-width: 0; opacity: .7; }
 .fg-fit.lit { opacity: 1; }
 .fg-fpic { position: relative; display: grid; place-items: center; width: var(--face-sm); height: var(--face-sm); border-radius: var(--r);

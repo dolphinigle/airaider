@@ -80,8 +80,25 @@ function OutputChip({ s, b }: { s: GameState; b: BuildingState }) {
   return <Chip size="sm" icon={k.icon} n={n} short={k.kind === 'need' && !k.serves} tone={k.kind === 'prestige' ? 'prestige' : 'plain'} tip={k.tip} />;
 }
 
-/** Up to this many faces on a cell, then '+n' (the card and the Job board hold every one). */
-const FACES = { wide: 4, narrow: 2 };
+/** D-0637: a cell's faces stay on one row over its art: the most faces whose row fits the cell (a 64 px face, the next ones overlapping
+ *  it by 28, a Job icon, the 40 px free slot, the '+n' chip), the rest as '+n' (the card and the Job board hold every one). Pixel
+ *  widths from base-grid.css (--cell 192 less the padding; a phone cell is about a third of 390). */
+const ROW = { wide: 182, narrow: 100 }, FACE_W = 64, OVERLAP = 28, JOB_W = 26, FREE_W = 44, MORE_W = 32, GROUP_GAP = 4;
+function faceBudget(jobs: readonly { n: number; workers: number }[], multi: boolean, row: number): number {
+  const total = jobs.reduce((a, j) => a + j.workers, 0);
+  const width = (budget: number): number => {
+    let left = budget, w = 0;
+    for (const j of jobs) {
+      if (!j.n) continue;
+      const k = Math.min(j.workers, left); left -= k;
+      w += (multi ? JOB_W : 0) + (k ? FACE_W + (k - 1) * (FACE_W - OVERLAP) : 0) + (j.n > j.workers ? FREE_W : 0) + GROUP_GAP;
+    }
+    return w + (budget < total ? MORE_W : 0);
+  };
+  let b = total;
+  while (b > 0 && width(b) > row) b--;
+  return b;
+}
 
 function Tile({ s, b, cs, send, hit, dnd, narrow, plots, plot }: { s: GameState; b: BuildingState; hit?: boolean; dnd: Dnd; narrow: boolean; plots: Plots; plot: number } & Pick<ScreenProps, 'cs' | 'send'>) {
   const away = new Set(awayIds(s)), key = buildingKey(s, b.name);
@@ -90,7 +107,7 @@ function Tile({ s, b, cs, send, hit, dnd, narrow, plots, plot }: { s: GameState;
   const slotRef = { kind: 'building', building: b.name } as const;
   const relicOpen = b.relicAsk.length > 0 && slotOpen(s, slotRef) && !relicIn(s, slotRef);
   const multi = b.jobs.filter(j => Math.max(j.slots, j.workers.length) > 0).length > 1;
-  let budget = narrow ? FACES.narrow : FACES.wide, hidden = 0;
+  let budget = faceBudget(b.jobs.map(js => ({ n: Math.max(js.slots, js.workers.length), workers: js.workers.length })), multi, narrow ? ROW.narrow : ROW.wide), hidden = 0;
   const groups = b.jobs.map((js, k) => {
     const n = Math.max(js.slots, js.workers.length), jn = JOBS[b.name]?.[k]?.name ?? 'Job';
     if (!n) return null;
