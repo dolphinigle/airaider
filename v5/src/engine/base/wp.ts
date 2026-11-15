@@ -131,7 +131,7 @@ export const effRaise = (of: string, pct: number): Raise => ({ part: 'eff', of, 
 
 /**
  * What a tree node raises, in ONE place (the Research effect lines and the text UI read it; nothing is hand-labelled):
- * - tier step: Effectiveness +tierStepMod (every building but housing), and on a Base-raising Prestige building (PRESTIGE_RAISES) also its standing Base +standingBase (wp.ts standingOf);
+ * - tier step: Effectiveness +tierStepMod, small (D-0643; every building but housing), and on a Base-raising Prestige building (PRESTIGE_RAISES) also its standing Base +standingBase (wp.ts standingOf);
  * - output toggle (consumes goods): Effectiveness +toggleMod; need or dread item: Base +item points (the goods consumed feed Base);
  * - slot, room, relic, yield, special: nothing (a place, an unlock).
  */
@@ -151,7 +151,7 @@ export function raisesOf(name: string, n: NodeDef): Raise[] {
 /** A figure for the work readouts: two decimals under 1 (a Prestige building's 0.1 stand), one above. */
 export const figText = (x: number): string => String(Math.abs(x) < 1 && x !== 0 ? Math.round(x * 100) / 100 : Math.round(x * 10) / 10);
 const numText = figText;
-/** "+15% Food effectiveness", "+2 base Food", "+0.1 base work": a raise in game words (never "WP"). */
+/** "+25% Food effectiveness", "+2 base Food", "+0.1 base work": a raise in game words (never "WP"). */
 export const raiseText = (r: Raise): string => (r.part === 'eff' ? `+${numText(r.amount)}% ${r.of} effectiveness` : `+${numText(r.amount)} base ${r.of}`);
 /** The raises as one phrase joined with " · " ('' for none). */
 export const raisesText = (rs: readonly Raise[]): string => rs.map(raiseText).join(' · ');

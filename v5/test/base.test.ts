@@ -9,6 +9,7 @@ import { BUILDINGS, GOODS, JOBS, LEDGER, RELIC_TYPES, RESEARCH } from '../src/en
 import { restockMarket, sellables } from '../src/engine/roster';
 import { clone } from '../src/engine/util';
 import { applyEff, buildingMods, entryEffs } from '../src/engine/base/rules';
+import { starOdds } from '../src/engine/quest/board';
 import type { BaseCommand, GameEvent, GameState, Merc, Relic } from '../src/engine/types';
 
 const RICH = new WeakSet<GameState>(), PLAIN = new WeakSet<Merc>();
@@ -157,6 +158,14 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     for (let i = 0; i < 3; i++) run(s, { t: 'buy', building: 'Common Room', node: 'slot0' });
     expect(s.base.buildings['Common Room']!.jobs[0]!.slots).toBe(4);
     expect(refused(s, { t: 'buy', building: 'Common Room', node: 'slot0' })).toBe(true);
+  });
+  it('D-0639: a War Room tier step raises the 2★ odds off the tier; its small Effectiveness is not counted again', () => {
+    const s = rich();
+    expect(starOdds(s)).toBe(0);
+    run(s, { t: 'buy', building: 'War Room', node: 't2' });
+    week(s);
+    expect(buildingOutput(s, 'War Room')).toBeCloseTo(1 + P.base.tierStepMod);
+    expect(starOdds(s)).toBeCloseTo(P.quest.warRoomStarPerTier);
   });
   it('B7, B8: a Job building without a worker makes nothing; the War Room, Dormitory and Yard run without one', () => {
     const s = rich();
@@ -636,17 +645,18 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
   it('P8, P9: the newest entry dims in proportion to the shortfall; past its cost the rest carries back', () => {
     const s = rich();
     const baseline = prestigeInUse(s);
-    research(s, 'Mess Hall'); research(s, 'Tavern'); // 4, 7
+    const r = P.prestige.research, cM = r.moraleBase, cT = r.moraleBase + r.moraleStep; // E-0230: 5, 6 (was 4, 7)
+    research(s, 'Mess Hall'); research(s, 'Tavern');
     run(s, { t: 'build', building: 'Tavern' });
-    s.base.prestige.held = baseline + 2; // 9 short: Tavern (7) to 0%, Mess Hall 2 short of 4 → 50%
+    s.base.prestige.held = baseline + 2; // cM + cT - 2 short: Tavern to 0%, Mess Hall short the rest
     applyEff(s);
     const [a, b] = s.base.prestige.entries.filter(e => ['Mess Hall', 'Tavern'].includes(e.building));
     expect(b!.eff).toBe(0);
-    expect(a!.eff).toBeCloseTo(0.5);
+    expect(a!.eff).toBeCloseTo((cM - (cM + cT - 2 - cT)) / cM);
     expect(s.base.buildings.Tavern!.eff).toBe(0);
-    s.base.prestige.held = baseline + 9; // 2 short on the 7: 5/7
+    s.base.prestige.held = baseline + cM + cT - 2; // 2 short on the Tavern
     applyEff(s);
-    expect(s.base.buildings.Tavern!.eff).toBeCloseTo(5 / 7);
+    expect(s.base.buildings.Tavern!.eff).toBeCloseTo((cT - 2) / cT);
     expect(s.base.prestige.entries[0]!.eff).toBe(1);
   });
   it('P8: 6 short on a 30 entry leaves it at 80%', () => {

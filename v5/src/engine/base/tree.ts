@@ -91,7 +91,7 @@ function slotTiers(building: string, j: JobDef, max: number): number[] {
 /**
  * A building's mini tree (D-0303, D-0307), from its ledger card. Order: parents before children.
  * - housing: tier steps (no effectiveness), the repeatable room/cell, the room-/cell-relic node (D-0300, D-0318);
- * - others: tier steps t2–t4 (each its tier's effectiveness upgrade, base.md Open details), one repeatable slot node per Job,
+ * - others: tier steps t2–t4 (each opens its tier's upgrades and adds a small effectiveness, D-0643), one repeatable slot node per Job,
  *   then each card yield/toggle/special at its tier. D-0491: no Effectiveness node (its choice-id place is retired, actions.ts
  *   buyId); the gold-only repeatable branch lives outside the tree (boosts on production buildings, gold levels elsewhere).
  */

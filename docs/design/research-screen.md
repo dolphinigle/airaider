@@ -352,8 +352,8 @@ With an "I want more" chip on, matching nodes and buildings keep full colour and
 ## Worked examples
 
 Prices are today's engine numbers (tree.ts nodeCost, buildCost, boostCost; params.ts). Materials are in real units: wood 1, planks 2, stone 2, iron 5.5, clay 4 WP each. Effect sizes are today's mods:
-- a step +15% (tierStepMod);
-- a running extra on a production or Prestige building +8% (toggleMod);
+- a step +5% (tierStepMod; D-0643, was +15%: the worked examples below still show the old +15%);
+- a running extra on a production or Prestige building +25% (toggleMod, D-0639; was +8%);
 - a Morale item adds its tier in points (itemPoints 1/2/3/4);
 - a Prestige step +13 base (buildingPerTier).
 
@@ -498,9 +498,9 @@ Each card shows its research price with the lane's ramp, and the Build price in 
 
 | Kind | Template | Example |
 |---|---|---|
-| step | `+{pct}% {key} effectiveness` [· `+{n} base work` on a Base-raising Prestige building] [· `+{base} ◆`] · `opens {n} {noun}` | "+15% Food effectiveness · opens 4 dishes" |
+| step | [`+{base} ◆`] · `+{pct}% {key} effectiveness` [· `+{n} base work` on a Base-raising Prestige building] [· `+{pct}% 2★ quest odds` on the War Room] · `opens {n} {noun}` | "+5% Food effectiveness · opens 4 dishes" |
 | extra on a need building | `+{itemPoints} base {Need} a merc` + `while {good} is in stock` or `{good} lasts` | "+2 Food a merc while meat is in stock" |
-| extra elsewhere | `uses {good}: +{toggleMod}% {key} effectiveness` | "uses boots: +8% output effectiveness" |
+| extra elsewhere | `uses {good}: +{toggleMod}% {key} effectiveness` | "uses boots: +25% output effectiveness" |
 | yield | `also {verb} {good}` | "also draws water" |
 | place / bed / cell | `+1 place ({n} -> {n+1})`, with the Job name only when there are several Jobs | "+1 place (2 -> 3)" |
 | gold, production | `+{pct}% {good} effectiveness a level: {now} -> {next} a week` | "+20% wood effectiveness a level: 4.7 -> 5.6 a week" |

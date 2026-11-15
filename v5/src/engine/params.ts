@@ -124,9 +124,9 @@ export const P = {
     goodValueWp: [1, 2, 4, 8], // balance.md: T1–T4 goods ≈ 1 / 2 / 4 / 8 WP (D-0302: value is computed from recipes; this is the frame)
     wpBase: 1,               // balance.md / D-0302: W = wpBase + wpPerLevel × (skill − 1)
     wpPerLevel: 0.35,        //   1.0 at 1, 3.8 at 9, 5.55 at 14, 7.65 at 20
-    // building mods (D-0302; balance.md "Work output"): they add up, then multiply the workers' sum
-    tierStepMod: 0.15,       // balance.md: each tier step T2–T4
-    toggleMod: 0.08,         // balance.md: each running toggle
+    // building mods (D-0302; balance.md "Work output"): they add up, then multiply the workers' sum. D-0639, D-0643: the toggles carry the bulk
+    tierStepMod: 0.05,       // D-0643 (E-0230): each tier step T2–T4, small (was 0.15; D-0639 first set 0; the designer's "you can still add small eff (eg +5%)")
+    toggleMod: 0.25,         // D-0639 (E-0230): each running toggle (was 0.08; the designer's "eg 25%" so running one is worth the good it eats)
     relicModPerPoint: 0.01,  // balance.md: relic +1% a slot-score point
     relicModCap: 0.15,       //   capped at +15%
     // worker mods (D-0298, D-0302, D-0320): they add up
@@ -282,7 +282,7 @@ export const P = {
     bonusShare: 0.2,         // D-0300: the unique bonus = 20% × max × x / (x + k)
     bonusK: { Library: 600, Colosseum: 2, Armory: 2, Museum: 2, Garden: 30, 'Guild Hall': 100 } as Record<string, number>, // sketch: k ≈ the stat around week 120 from balance.md's walk (Prestige in use ~600, goods made ~30 WP/wk, ~100 quests won, relic Craftsmanship ~2)
     research: {              // balance.md "Prestige cost"
-      moraleBase: 4, moraleStep: 3,      // Morale section: 4 + 3 × Morale nodes bought
+      moraleBase: 5, moraleStep: 1,      // Morale section: 5 + 1 × Morale nodes bought. D-0643 (E-0230): was 4 + 3 (the Infirmary met 2nd to 5th: ◆7 to 16; now ◆6 to 9, the designer's "about 7")
       prestigeBase: 5, prestigeStep: 5,  // Prestige section: 5 + 5 × Prestige nodes bought
       otherBase: 2, otherPerDepth: 2, otherPerBought: 1, // Captives, Production, Quest: 2 + 2 × depth + nodes bought there
     },
@@ -535,6 +535,7 @@ export const P = {
     unknownValue: { base: 20, perHalfStar: 1.6, perLevel: 0.15 },
     thrallSell: { mult: 1, perLevel: 0.15 }, // D-0428 (was captiveSell): balance.md: a thrall sells at R, × (1 + 0.15(level − 1)) once revealed (E-0039 r3: was 1.5 × R; an early thrall, then a captive, sold for 4 quests' gold)
     warRoomStarPerTier: 0.2, // balance.md: quest star 1★; each War Room tier step adds +20% odds for a star (2★, 3★). B2 (D-0477; E-0136, E-0139): was 0.15
+    warRoomEffPerStep: 0.15, // D-0639: the War Room's Effectiveness above 1 (gold levels, a relic) counts one tier step's odds per this much (the old tierStepMod, so a gold level stays a third of a step)
     starFoeFactor: 1.0,      // D-0507 item 3, D-0518 (E-0172): a War Room star makes a card richer only (its budget, budgetPerStar), never its foes harder, so a quest spec is never punished for starring. Was 1.05: balance.md: g(L) × 1.05^(quest star − 1) on foe HP and damage. B2 (D-0477, BT-009; E-0138): was 1.1 (v4), half a quest level a star, so the all-in quest player's hard cards fell under its take line and it earned less than spreading (683 against 728 quest gold a week, E-0136); at 1.05 (a quarter level) 803 against 737
     foeCount: [2, 4],        // D-0295: most fights 2–4 foes
     modsPerQuest: { easy: 1, medium: 1, hard: 2 } as Record<string, number>, // sketch: battle mods per quest (from a deal of ~4, D-0310)

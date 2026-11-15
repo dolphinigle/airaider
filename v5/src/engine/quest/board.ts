@@ -10,7 +10,7 @@ import { newId } from '../util';
 import { questDeal, questFoes, questRequest, questText } from '../text';
 import { power } from '../fight';
 import { abilityLevel, drawKind, kindWeight, newTicket, plainTicketValue, ticketKinds, ticketValue } from '../roster';
-import { buildingOutput, goodValue, ownGoods, rungsPaid } from '../base';
+import { activeNodes, buildingOutput, goodValue, nodeEffs, ownGoods, rungsPaid, tierWeight } from '../base';
 import { questStamp } from '../events/read';
 import { checkChance } from './run';
 
@@ -134,12 +134,17 @@ export function worldView(s: GameState): { threat: number; band: number; risesIn
 }
 
 /**
- * Board quality (D-0300, D-0305; quests.md Open details "Board quality via the star"; balance.md): a quest is 1★; War Room
- * effectiveness above 1, in tier steps, gives P.quest.warRoomStarPerTier odds a step of 2★, and the same odds again of 3★.
+ * Board quality (D-0300, D-0305; quests.md Open details "Board quality via the star"; balance.md): a quest is 1★; each War Room
+ * tier step run (at its node's efficiency) gives P.quest.warRoomStarPerTier odds of 2★, and the same odds again of 3★. D-0639: the
+ * step is read off the tier, not Effectiveness; the War Room's other Effectiveness above 1 (gold levels, a relic: its output less
+ * the steps' own small mod) counts a step per P.quest.warRoomEffPerStep, as before.
  */
 export function starOdds(s: GameState): number {
-  const steps = Math.max(0, buildingOutput(s, 'War Room') - 1) / P.base.tierStepMod;
-  return Math.min(1, P.quest.warRoomStarPerTier * steps);
+  const b = s.base.buildings['War Room'];
+  if (!b) return 0;
+  const tier = (tierWeight(activeNodes(s, b), nodeEffs(s, b)) - 1) * b.eff;
+  const steps = tier + Math.max(0, buildingOutput(s, 'War Room') - 1 - P.base.tierStepMod * tier) / P.quest.warRoomEffPerStep;
+  return Math.min(1, P.quest.warRoomStarPerTier * Math.max(0, steps));
 }
 
 /** D-0305: targeting is War Room T2. */

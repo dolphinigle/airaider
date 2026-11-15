@@ -57,10 +57,10 @@ All sketches; the decision named is the one each number serves.
 | Tunable | Value |
 |---|---|
 | Worker output W(skill) | 1 + 0.35 × (skill − 1): 1.0 at 1, 3.8 at 9, 5.55 at 14, 7.65 at 20; the skill at the level its attribute makes it, × (1 + 0.05 × (attribute − 10)) (D-0346: Lv 9 with a 13 works at 10.35, W 4.27) |
-| Building mods | +5% the tier-1 effectiveness upgrade; +15% each tier step (T2–T4); +8% each running toggle; relic +1% a score point, cap +15% |
+| Building mods | +25% each running toggle (D-0639, E-0230: was +8%); +5% each tier step T2–T4 (D-0643: was +15%; D-0639 had it at 0; the War Room's 2★ odds read its tier steps, not this mod); gold levels +5% a level; relic +1% a score point, cap +15% |
 | Worker mods | Diligent +10% (Lazy −10%), a wanted trait +10% (the attribute acts on the skill level inside W) |
 | Make-until target step | the listed "make until" choice raises a good's target by 40 WP of it (40 wood, 10 iron), rounded up to 5 (D-0324) |
-| Toggle input | goods worth half the extra output it adds |
+| Toggle input | goods worth half the extra output it adds (at +25%: an eighth of the workers' work a week, in the good's value) |
 | Service points (need buildings) | building output × 0.4, added to each served merc's need score |
 
 ### Mercs: XP, Morale, wages (D-0291, D-0298, D-0300)
@@ -121,7 +121,7 @@ The Prestige ladder (D-0366, D-0367, E-0101): rung k at 30 + 11k + 0.5k² held, 
 
 | Prestige cost | Value |
 |---|---|
-| Research, Morale section | 4 + 3 × Morale nodes bought (4, 7, 10 … 19) |
+| Research, Morale section | 5 + 1 × Morale nodes bought (5, 6, 7 … 10; D-0643, E-0230: was 4 + 3, 4 … 19, so the Infirmary met second to fifth cost 7 to 16) |
 | Research, Prestige section | 5 + 5 × Prestige nodes bought (5 … 35) |
 | Research, Captives / Production / Quest | 2 + 2 × depth + nodes bought in that section |
 | Tier step to T2 / T3 / T4 | 3 / 6 / 10 |
@@ -188,7 +188,7 @@ Dormitory 4 rooms at start, up to 8 / 12 / 16 / 20 by tier; Captive Quarters 2 c
 - **Board threat (BT-003, D-0423, D-0424; E-0101, E-0102):** the foes' HP and damage also took a part level by difficulty (until D-0604's enemy budget), easy 1 / medium 0.94 / hard 0.92 (E-0101 had 1 / 1 / 0.95; a 0.03 step moves a card's shown odds by about 6 points), and by squad size 1 / 2 / 3, 1.4 / 1.12 / 1 (the founder alone out-fights the table; since E-0207's follow-up 1 / 1.12 / 1, and since D-0604's fewer and stronger fights 1 / 1.06 / 1, E-0217: at 1.12 a squad of two, weeks 5 to 30, read medium and hard odds 62 / 26% in weeks 1-20 against main's 75 / 35%). The shown odds of the squad a player would send read, over 8 seeds x 120 weeks, easy about 90 to 95%, medium 50 to 83% and hard 37 to 75% by 15-week band (seeds vary by 20 to 30 points). The cards are bimodal (a hard card is a sure win or out of reach far more often than in between; a larger fight luck, `formSpread` 0.7, and a smaller Weak/Resist swing did not change it), so a chooser who takes the best card it likely wins takes sure ones: the taken win rates stay 88 to 98%. The board shows the spread; what a careful player picks is theirs.
 - **Checks** (D-0324, D-0346, D-0325: stars never count; the attribute does): level = effective skill level × (1 + 0.05 × (attribute − 10)); pass = 70% + 65% × (level ÷ quest level − 1), clamped 5–95%: trained to the quest level 70%, with a 12–13 attribute about 77–80%, half the level 38%, no skill 5% (E-0039 round 6; rounds 4–5 counted the stars). The check-skill deal leads with up to 3 skills the board's squad answers (passes 50%+), drawn at random among all it answers, then skills someone on the roster answers, never a skill nobody holds (E-0043 round 8b: the random fill made 5% checks a recurring 48–84 g tax); each check takes a squad skill 70% of the time, else one of the rest (bring a specialist); a check fails the quest only if that squad passes it 50% or more (round 7: the top 3 by odds made nearly every check Nature or Athletics and gates at 48% were the only hard losses, playtest 5; round 5: about 3 in 4 checks asked a skill nobody in the squad held). A pass adds 10% of the budget; a fail cuts half that, 5% (E-0043 round 8b: a fair stake); the cut comes off the banked gold first.
 - **Wipe:** keeps what was banked, like a Retreat (E-0039 round 4, ruling c; was 20% of the gold).
-- **Quest star:** 1★; the War Room's effectiveness adds odds of 2★ and 3★ (each tier step +20% for a star; D-0477, was 15%). A star raises the budget +40% and leaves the foes as they are (D-0507 item 3, D-0518: was ×1.05 a star, D-0477, and ×1.1 before E-0138, which made the War Room spec a trap); a drop's ½★ odds are 25% + 30% a quest star above 1, the second ½★ 15% a quest star (D-0477: was 10% and 5%), so the quest star carries the tickets' rise over the game.
+- **Quest star:** 1★; the War Room's tier steps add odds of 2★ and 3★ (each tier step +20% for a star; D-0477, was 15%; D-0639: read off the tier, its gold levels and relic a step per 0.15 of its other Effectiveness above 1). A star raises the budget +40% and leaves the foes as they are (D-0507 item 3, D-0518: was ×1.05 a star, D-0477, and ×1.1 before E-0138, which made the War Room spec a trap); a drop's ½★ odds are 25% + 30% a quest star above 1, the second ½★ 15% a quest star (D-0477: was 10% and 5%), so the quest star carries the tickets' rise over the game.
 
 **Unknown value** R(★, L) = 20 gold × 1.6 a half star above 1★ × (1 + 0.15 × (L − 1)):
 
