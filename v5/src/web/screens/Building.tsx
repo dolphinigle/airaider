@@ -149,8 +149,8 @@ function WantedNotice({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send 
   return (
     <Panel title="Wanted notice" icon="📜" testid="inn-seek"
       right={<><button type="button" className="btn small go" data-testid="inn-seek-pick" onClick={e => setAt(e.currentTarget)}>{seek ? 'Change ▸' : 'Name a skill ▸'}</button>{stop && <ChoiceBtn c={stop} send={send} kind="small">Stop</ChoiceBtn>}</>}>
-      <p className="bs-seekline" data-testid="inn-seek-now">{seek ? <>Looking for <SkillIcon skill={seek} /> <b>{seek}</b>: every recruit comes with it.</> : 'Not looking for a skill: recruits come with any skills.'}</p>
-      <p className="note">The price: while a skill is named, the star odds read {P.quest.innSeekRows} work lower (How it adds up shows both).</p>
+      <p className="bs-seekline" data-testid="inn-seek-now">{seek ? <>Looking for <SkillIcon skill={seek} /> <b>{seek}</b>: every recruit comes with it, at its lowest star.</> : 'Not looking for a skill: recruits come with any skills.'}</p>
+      <p className="note">The price: while a skill is named, the named skill comes at its lowest star and the star odds read {P.quest.innSeekRows} work lower (How it adds up shows both). Skills that start at 3★ or more cannot be named.</p>
       <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title="Look for" testid="inn-seek-pop">
         <div className="jb-picks bs-seekpicks">{picks.map(c => {
           const k = (c.cmd as { skill: string }).skill;

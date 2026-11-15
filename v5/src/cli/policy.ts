@@ -25,7 +25,7 @@ import {
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, rationItems, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
-  healFee, innSeekOpen,
+  healFee, innSeekOpen, innSeekable,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -1222,7 +1222,8 @@ function toggleAct(s: GameState): Act | null {
  */
 function seekWanted(s: GameState): string | null {
   const units = [...allUnits(s), ...s.roster.met];
-  for (const b of Object.keys(s.base.buildings)) for (const j of JOBS[b] ?? []) if (j.kind === 'worker' && j.skill && j.who !== 'thrall' && !units.some(u => canWork(u, j))) return j.skill;
+  // D-0712: never a skill the notice cannot name (a 3★-minimum one)
+  for (const b of Object.keys(s.base.buildings)) for (const j of JOBS[b] ?? []) if (j.kind === 'worker' && j.skill && j.who !== 'thrall' && innSeekable(j.skill as SkillName) && !units.some(u => canWork(u, j))) return j.skill;
   if (!fighterShort(s)) return null;
   const held = (k: string): number => s.roster.mercs.filter(m => m.battle.some(x => x.skill === k)).length;
   return (['Melee', 'Ranged', 'Magic', 'Spirit'] as const).reduce((a, k) => (held(k) < held(a) ? k : a));
