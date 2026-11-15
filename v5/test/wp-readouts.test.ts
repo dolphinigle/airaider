@@ -4,7 +4,6 @@
 import { describe, expect, it } from 'vitest';
 import { LANE_BUILDINGS, assignAdd, buildingKey, buildingTree, choices, everyNode, newGame, previewBuy, buyPreviewText, treeNodes, workNote, workChange, type RNode } from '../src/engine';
 import { applyBaseCommand, buildingWp, raisesOf, raisesText, treeOf } from '../src/engine/base';
-import { PRESTIGE_RAISES } from '../src/engine/data';
 import { P } from '../src/engine/params';
 import type { BaseCommand, GameEvent, GameState } from '../src/engine/types';
 import { renderScreen, textChoices } from '../src/cli/screen';
@@ -51,9 +50,8 @@ describe('Research effect lines say what a node raises, from data (D-0503)', () 
     const t2 = (b: string) => raisesOf(b, treeOf(b).find(n => n.id === 't2')!);
     expect(t2('Farm')).toEqual([{ part: 'eff', of: 'output', amount: Math.round(P.base.tierStepMod * 100), unit: '%' }]);
     expect(t2('Mess Hall')[0]).toMatchObject({ part: 'eff', of: 'Food' });
-    expect(t2('Library')).toHaveLength(1);                                     // an Effectiveness-raising Prestige building
-    expect(PRESTIGE_RAISES.Garden).toBe('base');
-    expect(t2('Garden')).toEqual([expect.objectContaining({ part: 'eff', of: 'Prestige' }), { part: 'base', of: 'work', amount: P.prestige.standingBase, unit: 'work' }]);
+    expect(t2('Library')).toEqual([expect.objectContaining({ part: 'eff', of: 'Prestige' })]); // D-0666: a Prestige step gives what every step gives
+    expect(t2('Garden')).toEqual([expect.objectContaining({ part: 'eff', of: 'Prestige' })]);
     const meat = treeOf('Mess Hall').find(n => n.id === 'toggle:Meat')!;
     expect(raisesOf('Mess Hall', meat)).toEqual([{ part: 'base', of: 'Food', amount: 2, unit: 'points' }]); // goods consumed feed the base
     expect(raisesOf('Farm', treeOf('Farm').find(n => n.kind === 'slot')!)).toEqual([]);
@@ -64,7 +62,8 @@ describe('Research effect lines say what a node raises, from data (D-0503)', () 
     expect(treeNodes(mess).find(n => n.key === 't2')!.line).toBe(`+${Math.round(P.base.tierStepMod * 100)}% Food effectiveness · opens 4 dishes`);
     expect(treeNodes(mess).find(n => n.key === 'toggle:Meat')!.line).toBe('+2 base Food a merc while meat is in stock');
     const g2 = treeNodes(gar).find(n => n.key === 't2')!.line;
-    expect(g2).toContain(`+${Math.round(P.base.tierStepMod * 100)}% Prestige effectiveness · +${P.prestige.standingBase} base work`);
+    expect(g2).toContain(`+${Math.round(P.base.tierStepMod * 100)}% Prestige effectiveness`);
+    expect(g2).not.toMatch(/◆|base work/); // D-0666: no ◆ and no standing base a step
     expect(treeNodes(gar).find(n => n.key === 'toggle:Running Water')!.line).toBe(`uses water: +${Math.round(P.base.toggleMod * 100)}% Prestige effectiveness`);
     for (const b of ['Mess Hall', 'Garden']) {
       const text = renderScreen(s, textChoices(s), [b]);
@@ -83,17 +82,19 @@ describe('the building card and the tile read buildingWp (D-0504)', () => {
     expect(k.tip).toContain(k.workText);
     expect(buildingKey(s, 'Dormitory').workText).toBe('');
   });
-  it('a Prestige building shows its unstaffed base and what a worker adds; a Morale building says goods feed its base and a worker adds', () => {
+  it('an unstaffed Prestige building shows 0 and says it needs a worker; a Morale building says goods feed its base and a worker adds', () => {
     const s = rich();
     const g = buildingKey(s, 'Garden');
-    expect(g.unstaffed).toBeCloseTo(P.prestige.standingBase * g.effMult);
+    expect(g.idle).toBe(true);
+    expect(g.value).toBe(0);
     const cs = choices(onCard(s, 'Garden')), add = assignAdd(cs, 'Garden');
     expect(add).not.toBeNull();
-    expect(workNote(g, add)).toMatch(/^Holds [\d.]+ work on its own; a worker adds \+[\d.]+\.$/);
+    expect(workNote(g, add)).toMatch(/^Nobody works here, so it holds no Prestige: it needs a worker \(\+[\d.]+ work\)\.$/);
     const m = buildingKey(s, 'Mess Hall');
     expect(workNote(m, assignAdd(choices(onCard(s, 'Mess Hall')), 'Mess Hall'))).toMatch(/goods .*feed its base; a worker adds to it/);
     expect(workNote(buildingKey(s, 'Farm'))).toBeNull();
-    expect(workNote(buildingKey(s, 'Library')) ?? '').toMatch(/^Holds/);
+    const lib = buildingKey(s, 'Library');
+    expect(workNote(lib)).toBe(lib.idle ? 'Nobody works here, so it holds no Prestige: it needs a worker.' : null);
   });
   it('the GUI card and the text card print the same work line and note', () => {
     const s = onCard(rich(), 'Garden');
@@ -119,6 +120,7 @@ describe('before and after moves the work (D-0505)', () => {
   it('a tier step\'s buy preview carries the work before and after, and says which half moved', () => {
     const s = rich();
     staff(s, 'Mess Hall'); // a production-like building has no work without a worker, so its step has nothing to multiply
+    staff(s, 'Library');   // ... and a Prestige building none either (D-0666); its step raises Effectiveness only, every building alike
     const find = (b: string, key: string) => treeNodes(buildingTree(s, b)).find(n => n.key === key)!;
     const m = previewBuy(s, find('Mess Hall', 't2'));
     expect(m.ok).toBe(true);
@@ -126,9 +128,6 @@ describe('before and after moves the work (D-0505)', () => {
     expect(m.work.after!.eff).toBeGreaterThan(m.work.before!.eff);
     expect(workChange(m)).toMatch(/^work [\d.]+ → [\d.]+ \(effectiveness ×1\.\d\d → ×1\.\d\d\)$/);
     expect(buyPreviewText(m)).toContain(workChange(m));
-    const g = previewBuy(s, find('Garden', 't2'));
-    expect(g.work.after!.base).toBeGreaterThan(g.work.before!.base);   // a Base-raising Prestige building grows its standing
-    expect(workChange(g)).toMatch(/base [\d.]+ → [\d.]+, effectiveness/);
     const lib = previewBuy(s, find('Library', 't2'));
     expect(lib.work.after!.base).toBeCloseTo(lib.work.before!.base);
     expect(workChange(lib)).not.toMatch(/base/);

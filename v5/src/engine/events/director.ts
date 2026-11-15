@@ -2,7 +2,7 @@
 //
 // When it runs: `startNextWeek` calls `drawEvents` right after the week number advances and before the board, the Inn and the
 // Market are made, so every effect (the board's foes and gold, the Inn and Market stock, the home work and needs when the week
-// resolves, the Surgeon, Dread Fog at departure) sees the same events. All randomness is s.rng, drawn in a fixed order
+// resolves, Dread Fog at departure) sees the same events. All randomness is s.rng, drawn in a fixed order
 // (the bad roll, then the good roll, then a forced pick), so a seed and its commands replay the same weeks. Nothing is drawn
 // in weeks 1 and 2.
 //   weeks 1-2   nothing · week 3 a scripted good event · week 4 nothing · week 5 a scripted bad event
@@ -40,7 +40,6 @@ export function fit(s: GameState, d: EventDef): number {
     case 'merchant': return b.Market ? 0.5 : 1;
     case 'caravan': return freeRooms(s) > 0 ? 1 : 0.3;
     case 'quietRoad': return b.Inn && buildingOutput(s, 'Inn') > 0 ? 1 : 0;
-    case 'surgeon': return s.roster.mercs.some(m => m.injuries.length) ? 1 : 0;
     default: return 1;
   }
 }

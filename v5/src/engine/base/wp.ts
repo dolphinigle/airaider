@@ -3,14 +3,13 @@
 // Morale service points read it, buildingKey and both UIs show it, so the same figure appears everywhere.
 
 import { P } from '../params';
-import { PRESTIGE_RAISES } from '../data';
 import type { BuildingState, GameState, Merc, TilePlan, Wp, WpPart } from '../types';
 import { allUnits } from '../util';
 import { skillLevel } from '../roster';
 import type { SkillName } from '../data';
 import { loanedOut } from '../contracts/read';
 import { awayNow, taughtStudents } from './training';
-import { activeNodes, activeSlots, buildingModParts, jobsOf, nodeEffs, sumMods, tierWeight, workerMods, workerW } from './rules';
+import { activeNodes, activeSlots, buildingModParts, jobsOf, nodeEffs, sumMods, workerMods, workerW } from './rules';
 import { NEED_OF, goodValue, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, treeOf, type NodeDef } from './tree';
 import { outputMult } from '../events/read';
 import { autoOn, autoPaint, boostMods, planTiles, type PlanWorker } from './tiles';
@@ -58,8 +57,7 @@ export interface WpOpts {
 /**
  * A building's work points now (D-0492): { base, eff, wp, parts }, wp = base × eff.
  * Base: the workers' work Σ W × (1 + worker mods) (a production building has none without workers); a building without a Job
- * stands for 1 (D-0300: it outputs E alone); a built Prestige building adds its standing value (`standingBase`: D-0490, it holds
- * something unstaffed, and a worker adds to it). Eff: (1 + building mods: gold levels, tier steps, running toggles, relic) × the building's
+ * stands for 1 (D-0300: it outputs E alone); a Prestige building with nobody working has none (D-0666). Eff: (1 + building mods: gold levels, tier steps, running toggles, relic) × the building's
  * Prestige-short efficiency (D-0292). Pure: no state changes.
  */
 export function buildingWp(s: GameState, name: string, o: WpOpts = {}): Wp {
@@ -69,7 +67,6 @@ export function buildingWp(s: GameState, name: string, o: WpOpts = {}): Wp {
   const st = o.staff ?? staffOf(s, b, o.ctx ?? wpCtx(s), act);
   const mods = buildingModParts(s, b, act, o.run ?? projectedRun(s, b, act, st.raw));
   const E = 1 + sumMods(mods);
-  const standing = isPrestigeBuilding(name) ? standingOf(s, b, act) : 0;
   // D-0549: a production building's Base WP is the work its tiles take (the plan runs before the sum: min(the workers' work, the workable tiles))
   let plan: TilePlan | undefined;
   if (isProduction(name) && hasJob) {
@@ -77,10 +74,9 @@ export function buildingWp(s: GameState, name: string, o: WpOpts = {}): Wp {
     const boost = Object.fromEntries(Object.entries(boostMods(s, b)).map(([g, v]) => [g, v * scale]));
     plan = planTiles(s, b, { goods: auto ? autoPaint(s, b, { workers, eff, boost }).tiles : b.tiles, workers, eff, boost, auto }); // D-0549: Auto paints, then the same plan
   }
-  const base = plan ? plan.used : hasJob ? standing + st.raw : 1;
+  const base = plan ? plan.used : hasJob ? st.raw : 1;
   const job = jobs.find(j => j.kind === 'worker');
   const parts: WpPart[] = [
-    ...(standing > 0 ? [{ label: 'Standing', kind: 'base', value: standing, source: PRESTIGE_RAISES[name] === 'base' ? 'built; grows with each tier step' : 'built, nobody needed' } as WpPart] : []),
     ...(hasJob ? st.present.map((m, i): WpPart => ({ label: m.name, kind: 'base', value: st.powers[i]!, source: `${job!.name} work` })) : [{ label: 'Standing', kind: 'base', value: 1, source: 'the building itself' } as WpPart]),
     ...(plan && plan.unused > 1e-6 ? [{ label: 'No tile', kind: 'base', value: -plan.unused, source: 'work no tile could take (buy a tile, or paint one)' } as WpPart] : []),
     ...mods.filter(p => p.value !== 0).map((p): WpPart => ({ ...p, kind: 'eff' })),
@@ -94,11 +90,6 @@ const planWorkers = (st: Staff, name: string): PlanWorker[] => {
   const sk = jobsOf(name).find(j => j.kind === 'worker')?.skill;
   return st.present.map((m, i) => ({ id: m.id, power: st.powers[i]!, ...(sk ? { skill: skillLevel(m, sk as SkillName) } : {}) }));
 };
-
-/** A built Prestige building's Base WP with nobody working (D-0500, D-0501): P.prestige.standingBase, times the tier steps run when the building raises Base WP. */
-function standingOf(s: GameState, b: BuildingState, act: Record<string, number>): number {
-  return P.prestige.standingBase * (PRESTIGE_RAISES[b.name] === 'base' ? tierWeight(act, nodeEffs(s, b)) : 1);
-}
 
 /** One worker's share of a Job's work points as runHomeWork would count it now, toggles not counted (the Job board's and Building card's preview). */
 export function workerWp(s: GameState, m: Merc, building: string, job: number): number {
@@ -131,7 +122,7 @@ export const effRaise = (of: string, pct: number): Raise => ({ part: 'eff', of, 
 
 /**
  * What a tree node raises, in ONE place (the Research effect lines and the text UI read it; nothing is hand-labelled):
- * - tier step: Effectiveness +tierStepMod, small (D-0643; every building but housing), and on a Base-raising Prestige building (PRESTIGE_RAISES) also its standing Base +standingBase (wp.ts standingOf);
+ * - tier step: Effectiveness +tierStepMod, small (D-0643; every building but housing);
  * - output toggle (consumes goods): Effectiveness +toggleMod; need or dread item: Base +item points (the goods consumed feed Base);
  * - slot, room, relic, yield, special: nothing (a place, an unlock).
  */
@@ -139,7 +130,7 @@ export function raisesOf(name: string, n: NodeDef): Raise[] {
   const of = ofWord(name);
   if (n.kind === 'tier') {
     if (isHousing(name)) return [];
-    return [effRaise(of, Math.round(P.base.tierStepMod * 100)), ...(isPrestigeBuilding(name) && PRESTIGE_RAISES[name] === 'base' ? [{ part: 'base', of: 'work', amount: P.prestige.standingBase, unit: 'work' } as Raise] : [])];
+    return [effRaise(of, Math.round(P.base.tierStepMod * 100))];
   }
   if (n.kind === 'toggle' || n.kind === 'special') {
     if (n.item) { const it = needItems(n.item).find(i => i.node === n.id); return [itemRaise(n.item, it?.tier ?? n.tier)]; }
@@ -148,10 +139,10 @@ export function raisesOf(name: string, n: NodeDef): Raise[] {
   return [];
 }
 
-/** A figure for the work readouts: two decimals under 1 (a Prestige building's 0.1 stand), one above. */
+/** A figure for the work readouts: two decimals under 1, one above. */
 export const figText = (x: number): string => String(Math.abs(x) < 1 && x !== 0 ? Math.round(x * 100) / 100 : Math.round(x * 10) / 10);
 const numText = figText;
-/** "+25% Food effectiveness", "+2 base Food", "+0.1 base work": a raise in game words (never "WP"). */
+/** "+25% Food effectiveness", "+2 base Food": a raise in game words (never "WP"). */
 export const raiseText = (r: Raise): string => (r.part === 'eff' ? `+${numText(r.amount)}% ${r.of} effectiveness` : `+${numText(r.amount)} base ${r.of}`);
 /** The raises as one phrase joined with " · " ('' for none). */
 export const raisesText = (rs: readonly Raise[]): string => rs.map(raiseText).join(' · ');

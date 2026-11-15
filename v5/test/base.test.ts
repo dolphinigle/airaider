@@ -600,62 +600,57 @@ describe('housing, relics, theme (B15–B17, B27)', () => {
   });
 });
 
-describe('the Infirmary (D-0305)', () => {
-  it('the Doctor\'s output fills each Patient\'s oldest injury; healed mercs leave the Patient Job', () => {
+describe('the Infirmary: one injury a week for its fee (D-0671)', () => {
+  const setup = (level: number, injuries: number, doctor: boolean) => {
     const s = rich(), [doc, pat] = s.roster.mercs;
     plain(doc!, { Doctor: 9 }); plain(pat!);
-    pat!.level = 1;
-    pat!.injuries = [{ name: 'Fever', attr: 'CON', wp: 0, week: 1 }, { name: 'Black Eye', attr: 'CHA', wp: 0, week: 1 }];
+    pat!.level = level;
+    pat!.injuries = ['Fever', 'Black Eye', 'Bad Back'].slice(0, injuries).map(name => ({ name, attr: 'CON' as const, week: 1 }));
     build(s, 'Infirmary');
-    run(s, { t: 'assign', unit: doc!.id, building: 'Infirmary', job: 0 });
+    if (doctor) run(s, { t: 'assign', unit: doc!.id, building: 'Infirmary', job: 0 });
     run(s, { t: 'assign', unit: pat!.id, building: 'Infirmary', job: 1 });
-    const need = P.roster.healWpBase + P.roster.healWpPerLevel, E = 1 + buildingMods(s, s.base.buildings.Infirmary!, activeNodes(s, s.base.buildings.Infirmary!), 0);
-    const wp = workW(9) * E * P.roster.healPerDoctorWp + P.roster.healPatientShare * need * E; // E-0039 r4: the Doctor × healPerDoctorWp, plus the base rate
+    return { s, pat: pat!, fee: Math.round(P.roster.healFee.base + level * P.roster.healFee.perLevel) };
+  };
+  it('a Patient heals its oldest injury a week and pays the fee; two injuries take two weeks; a healed merc leaves the bed', () => {
+    const { s, pat, fee } = setup(4, 2, true);
+    s.gold = 1000;
     const ev = week(s);
-    const healed = Math.min(2, Math.floor(wp / need));
-    expect(ev.filter(e => e.t === 'injury' && e.healed).length).toBe(healed);
-    if (healed < 2) expect(pat!.injuries[0]!.wp).toBeCloseTo(wp - need);
+    expect(ev.filter(e => e.t === 'injury' && e.healed).map(e => (e as { injury: string }).injury)).toEqual(['Fever']);
+    expect(s.gold).toBe(1000 - fee);
+    expect(pat.injuries.map(i => i.name)).toEqual(['Black Eye']);
+    expect(s.base.buildings.Infirmary!.jobs[1]!.workers).toEqual([pat.id]);
     week(s);
-    expect(pat!.injuries).toEqual([]);
+    expect(pat.injuries).toEqual([]);
+    expect(s.gold).toBe(1000 - 2 * fee);
     expect(s.base.buildings.Infirmary!.jobs[1]!.workers).toEqual([]);
   });
-});
-
-describe('the treatment fee (D-0662)', () => {
-  it('a heal pays base + perLevel × level gold; short of it the injury waits filled in the bed, and heals the first week the fee is paid', () => {
-    const s = rich(), [doc, pat] = s.roster.mercs;
-    plain(doc!, { Doctor: 9 }); plain(pat!);
-    pat!.level = 4;
-    const need = P.roster.healWpBase + 4 * P.roster.healWpPerLevel, fee = Math.round(P.roster.healFee.base + 4 * P.roster.healFee.perLevel);
-    pat!.injuries = [{ name: 'Fever', attr: 'CON', wp: need - 0.1, week: 1 }];
-    build(s, 'Infirmary');
-    run(s, { t: 'assign', unit: doc!.id, building: 'Infirmary', job: 0 });
-    run(s, { t: 'assign', unit: pat!.id, building: 'Infirmary', job: 1 });
+  it('one injury a week even with three', () => {
+    const { s, pat } = setup(2, 3, true);
+    week(s);
+    expect(pat.injuries).toHaveLength(2);
+  });
+  it('short of the fee the injury waits in the bed and heals the first week the fee is paid', () => {
+    const { s, pat, fee } = setup(4, 1, true);
     s.gold = fee - 1;
     const ev = week(s);
     expect(s.gold).toBe(fee - 1);
-    expect(pat!.injuries[0]!.wp).toBeCloseTo(need);
-    expect(s.base.buildings.Infirmary!.jobs[1]!.workers).toEqual([pat!.id]);
-    expect(ev.find(e => e.t === 'injury')).toMatchObject({ healed: false, short: 1, fee });
+    expect(pat.injuries).toHaveLength(1);
+    expect(s.base.buildings.Infirmary!.jobs[1]!.workers).toEqual([pat.id]);
+    expect(ev.find(e => e.t === 'injury')).toMatchObject({ healed: false, short: 1, fee, text: expect.stringContaining('ready to heal: 1 gold short') });
     s.gold = fee + 5;
     const ev2 = week(s);
     expect(s.gold).toBe(5);
-    expect(pat!.injuries).toEqual([]);
+    expect(pat.injuries).toEqual([]);
     expect(ev2.find(e => e.t === 'injury')).toMatchObject({ healed: true, fee, text: expect.stringContaining(`treatment ${fee} gold`) });
   });
-});
-
-describe('healing without a Doctor (E-0039 r4, ruling d)', () => {
-  it('a Patient heals slowly with nobody in the Doctor Job', () => {
-    const s = rich(), [, pat] = s.roster.mercs;
-    plain(pat!);
-    pat!.level = 5;
-    pat!.injuries = [{ name: 'Fever', attr: 'CON', wp: 0, week: 1 }];
-    build(s, 'Infirmary');
-    run(s, { t: 'assign', unit: pat!.id, building: 'Infirmary', job: 1 });
-    week(s);
-    expect(pat!.injuries[0]!.wp).toBeGreaterThan(0);
-    expect(pat!.injuries[0]!.wp).toBeLessThan(P.roster.healWpBase + 5 * P.roster.healWpPerLevel);
+  it('no Doctor is needed, and the Doctor changes neither the speed nor the fee', () => {
+    const a = setup(5, 1, false), b = setup(5, 1, true);
+    a.s.gold = b.s.gold = 1000;
+    week(a.s); week(b.s);
+    expect(a.pat.injuries).toEqual([]);
+    expect(b.pat.injuries).toEqual([]);
+    expect(a.s.gold).toBe(1000 - a.fee);
+    expect(b.s.gold).toBe(1000 - b.fee);
   });
 });
 
@@ -781,7 +776,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(roots).toEqual(['Captive Quarters', 'Contracts Office', 'Dormitory', 'Farm', 'Inn', 'Library', 'War Room', 'Work Yard']); // D-0409: the Contracts Office is a root of the Quest tab like the Farm and the Inn
     expect(newGame({ seed: 1 }).base.research.sort()).toEqual(['Dormitory', 'Library', 'War Room', 'Work Yard']);
   });
-  it('P18, P19: Prestige buildings: toggles at T2–T4 only; unstaffed, only its standing base (D-0500); staffed, per tier + per W × output ÷ max', () => {
+  it('P18, P19: Prestige buildings: toggles at T2–T4 only; unstaffed, nothing (D-0666); staffed, per W × output (D-0665)', () => {
     for (const b of LEDGER.buildings.filter(x => x.category === 'Prestige')) {
       expect(b.upgrades.filter(u => u.kind === 'toggle').map(u => u.tier)).toEqual([2, 3, 4]);
       expect(BUILDINGS[b.name]!.jobs).toHaveLength(1);
@@ -807,14 +802,14 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 5 });
     build(s, 'Garden');
     week(s);
-    // D-0500: unstaffed it holds only the standing base's share of Prestige (the tier part is a worker's)
-    expect(s.base.output.Garden).toBeCloseTo(P.prestige.standingBase);
-    expect(s.base.prestige.sources.Garden).toBeCloseTo(P.prestige.buildingPerW * P.prestige.standingBase, 1);
+    // D-0666: unstaffed it holds no work and no Prestige
+    expect(s.base.output.Garden ?? 0).toBe(0);
+    expect(s.base.prestige.sources.Garden ?? 0).toBe(0);
     run(s, { t: 'assign', unit: m.id, building: 'Garden', job: 0 });
     week(s);
     const out = s.base.output.Garden!;
-    expect(out).toBeCloseTo(P.prestige.standingBase + workW(5));
-    expect(s.base.prestige.sources.Garden).toBeCloseTo(P.prestige.buildingPerTier + P.prestige.buildingPerW * out, 1);
+    expect(out).toBeCloseTo(workW(5));
+    expect(s.base.prestige.sources.Garden).toBeCloseTo(P.prestige.buildingPerW * out, 1); // D-0665, D-0666: no tier part, no division by places
   });
   it('P20: a Prestige toggle the stock can\'t cover does not run and adds nothing', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 5 });
@@ -837,12 +832,12 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     for (let i = 0; i < 40; i++) s.base.prestige.entries.push({ id: `x${i}`, kind: 'upgrade', building: '', node: 'x', label: 'x', cost: 1000, disabled: false, eff: 1, week: 1 });
     s.base.prestige.held = 1e6;
     week(s);
-    const main = P.prestige.buildingPerTier + P.prestige.buildingPerW * s.base.output.Library! / 2;
+    const main = P.prestige.buildingPerW * s.base.output.Library!;
     expect(s.base.prestige.sources.Library).toBeLessThanOrEqual(2 * main + 0.1);
     expect(s.base.prestige.sources.Library! - main).toBeLessThanOrEqual(P.prestige.bonusShare * P.prestige.buildingMax);
   });
   it('P23 (D-0606): buying an upgrade changes Prestige held by nothing; P25: every placed relic adds Prestige; moving a relic adds none by itself', () => {
-    // the relics' source only: a Prestige building's share (the Library's standing base) moves with its own dimming (D-0500)
+    // the relics' source only: a Prestige building's share moves with its own dimming
     const s = rich(), raw = (x: GameState) => x.base.prestige.sources.relics ?? 0;
     week(s);
     const h0 = raw(s), plain = clone(s);
@@ -850,7 +845,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
     week(s); week(plain);
     expect(s.base.prestige.sources.upgrades).toBeUndefined(); // D-0606: the blanket Prestige an upgrade is removed
-    // the week's Prestige with and without the two buys, the Library's own share left out (its standing base reads the base's weakest W, D-0500)
+    // the week's Prestige with and without the two buys, the Library's own share left out
     const rest = (x: GameState) => Object.entries(x.base.prestige.sources).reduce((a, [k, v]) => a + (k === 'Library' ? 0 : v), 0);
     expect(rest(s)).toBe(rest(plain));
     expect(Object.keys(s.base.prestige.sources).sort()).toEqual(Object.keys(plain.base.prestige.sources).sort());

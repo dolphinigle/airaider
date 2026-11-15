@@ -10,7 +10,7 @@ import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
-import { OFFICE, PIT, RESOURCE_GLYPH, YARD, officeLines, assignAdd, figText, workNote, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes
+import { OFFICE, P, PIT, RESOURCE_GLYPH, YARD, officeLines, assignAdd, figText, workNote, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes
 } from '../../engine/index';
 import { focusResearch } from '../researchView';
 import { KIND_ICON, buildingImg, byId, findChoice } from '../look';
@@ -44,7 +44,7 @@ const partFig = (p: BuildingKey['parts'][number]): string => (p.kind === 'base' 
 /**
  * D-0664 (the designer: "need to be able to see formula for things", D-0637: nothing needed sits in a hover tip): how the building's
  * number adds up, in the open: its work as base × Effectiveness with every part that makes them, and a Prestige building's ◆ as its
- * sum (engine prestigeFormula: tier, the workers' work over its places, the unique bonus).
+ * sum (engine prestigeFormula: Prestige a point of work × its work, the unique bonus; D-0665, D-0666).
  */
 function AddsUp({ s, name, k }: { s: GameState; name: string; k: BuildingKey }) {
   const parts = k.parts.filter(p => Math.abs(p.value) > 1e-9), pf = k.kind === 'prestige' ? prestigeFormula(s, name) : null, does = workDoes(s, name);
@@ -137,6 +137,30 @@ function HuntFor({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
   );
 }
 
+/**
+ * D-0669, D-0690: the Inn's Wanted notice, once bought: the skill it looks for in the open (or "not looking"), its price, and a
+ * picker of every skill (the sk choices, SkillIcon and name) with Stop (skx). The odds with and without it are in How it adds up.
+ */
+function WantedNotice({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
+  const [at, setAt] = useState<HTMLElement | null>(null);
+  const picks = cs.filter(c => c.cmd.t === 'innSeek' && (c.cmd as { skill: string | null }).skill), stop = byId(cs, 'skx');
+  if (!picks.length && !stop) return null;
+  const seek = s.base.buildings.Inn?.seek ?? null;
+  return (
+    <Panel title="Wanted notice" icon="📜" testid="inn-seek"
+      right={<><button type="button" className="btn small go" data-testid="inn-seek-pick" onClick={e => setAt(e.currentTarget)}>{seek ? 'Change ▸' : 'Name a skill ▸'}</button>{stop && <ChoiceBtn c={stop} send={send} kind="small">Stop</ChoiceBtn>}</>}>
+      <p className="bs-seekline" data-testid="inn-seek-now">{seek ? <>Looking for <SkillIcon skill={seek} /> <b>{seek}</b>: every recruit comes with it.</> : 'Not looking for a skill: recruits come with any skills.'}</p>
+      <p className="note">The price: while a skill is named, the star odds read {P.quest.innSeekRows} work lower (How it adds up shows both).</p>
+      <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title="Look for" testid="inn-seek-pop">
+        <div className="jb-picks bs-seekpicks">{picks.map(c => {
+          const k = (c.cmd as { skill: string }).skill;
+          return <button key={c.id} type="button" className="jb-pick" {...tip([c.label], { named: true })} onClick={() => { setAt(null); send(c); }}><SkillIcon skill={k} /><span className="jb-pname">{k}</span></button>;
+        })}</div>
+      </Popover>
+    </Panel>
+  );
+}
+
 /** The Prestige in use chip and its Drawer: each entry with its cost and Disable or Enable (dis/en choices). */
 function InUse({ s, name, cs, send }: { s: GameState; name: string; cs: Choice[]; send: Send }) {
   const [open, setOpen] = useState(false);
@@ -179,7 +203,7 @@ function Theme({ s, name, send }: { s: GameState; name: string; send: Send }) {
 
 /** The open choices the sheet draws itself (Back, 🌳 Upgrades, the Smithy's Forge, the Yard's Pens); the rest go to ⋯. */
 const SHOWN = ['back', 'research', 'forge', 'pens'];
-const HANDLED = ['buy', 'toggle', 'buyTile', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil', 'pitLesson'];
+const HANDLED = ['buy', 'toggle', 'buyTile', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil', 'pitLesson', 'innSeek'];
 
 /** ⋯: the theme (with the AI on) and every listed choice the sheet draws nowhere else (Rest). */
 function Menu({ s, name, cs, send, aiOn }: { s: GameState; name: string; cs: Choice[]; send: Send; aiOn: boolean }) {
@@ -289,6 +313,7 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
         {b.tiles.length > 0 && <TileGrid s={s} b={b} cs={cs} send={send} />}
         {b.tiles.length > 0 && <CropCards s={s} b={b} cs={cs} send={send} />}
         <HuntFor s={s} cs={cs} send={send} />
+        {name === 'Inn' && <WantedNotice s={s} cs={cs} send={send} />}
         <Captives s={s} name={name} cs={cs} send={send} />
         {name === OFFICE && <Panel className="bs-office" testid="office-tiers">{officeLines(s).map(l => <p key={l} className="note">📜 {l}</p>)}</Panel>}
       </div>

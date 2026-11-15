@@ -70,9 +70,9 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
 });
 
 describe('D-0426 item 4: the Prestige carrot ladder', () => {
-  it('rung timing keeps the 30 + 11k + 0.5k² (+16 from rung 1) curve (D-0478, E-0143: rung 0 at 30, was 32)', () => {
-    expect(rungAt(0)).toBe(30);
-    for (let k = 1; k < 60; k++) expect(rungAt(k)).toBe(Math.round(30 + 11 * k + 0.5 * k * k + 16));
+  it('rung timing keeps the 33 + 11k + 0.5k² (+16 from rung 1) curve (E-0260: rung 0 at 33; D-0478, E-0143: 30, was 32)', () => {
+    expect(rungAt(0)).toBe(33);
+    for (let k = 1; k < 60; k++) expect(rungAt(k)).toBe(Math.round(33 + 11 * k + 0.5 * k * k + 16));
   });
 
   it('small rungs (gold, goods) between prizes; the prizes cycle relic, captive, recruit (no Material, D-0443) at 3★ and rise by ½★ a round, capped', () => {

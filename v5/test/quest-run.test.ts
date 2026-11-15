@@ -97,7 +97,7 @@ describe('injuries and HP in a run (quests.md "Injuries and healing")', () => {
   it('15. a merc\'s 4th injury kills it, and it fights no more', () => {
     const { s, a } = run2(42);
     const m = s.roster.mercs.find(x => x.id === a)!;
-    m.injuries = [{ name: 'x1', attr: 'STR', wp: 0, week: 1 }, { name: 'x2', attr: 'DEX', wp: 0, week: 1 }, { name: 'x3', attr: 'CON', wp: 0, week: 1 }];
+    m.injuries = [{ name: 'x1', attr: 'STR', week: 1 }, { name: 'x2', attr: 'DEX', week: 1 }, { name: 'x3', attr: 'CON', week: 1 }];
     fight.script = [{ down: [a], won: true }, { down: [], won: true }];
     advanceRun(s, []);
     expect(s.roster.mercs.some(x => x.id === a)).toBe(false);

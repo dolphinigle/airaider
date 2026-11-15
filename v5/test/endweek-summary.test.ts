@@ -54,7 +54,7 @@ describe('End week summary (D-0628)', () => {
   it('D-0662: a heal due this week shows its treatment fee in the expected gold, and one short of gold says so', () => {
     const s = fixture(), m = s.roster.mercs[2]!, inf = s.base.buildings.Infirmary ??= makeBuilding('Infirmary', 6);
     inf.jobs[1]!.workers = [m.id];
-    m.injuries = [{ name: 'Fever', attr: 'CON', wp: P.roster.healWpBase + P.roster.healWpPerLevel * m.level, week: 1 }];
+    m.injuries = [{ name: 'Fever', attr: 'CON', week: 1 }];
     const fee = healFee(m);
     s.gold = fee + 50;
     const w = endWeekSummary(s);

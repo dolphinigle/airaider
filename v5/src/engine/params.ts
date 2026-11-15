@@ -115,7 +115,6 @@ export const P = {
     dreadFogHp: 0.5,         // the squad starts a quest at this share of its HP
     omensGold: 0.25,         // Quest Boon: quest gold +25%
     heroFoes: -0.15,         // Hero's Welcome: foes -15%
-    surgeonMult: 2,          // Visiting Surgeon: the Infirmary heals ×2
     washedRoadKeep: 0.5,     // Washed-Out Road: the Market keeps this share of its stock (every other ware), no premium tickets
     caravanTickets: 1,       // Mercenary Caravan: recruit Strangers (Inn odds) on top of the Inn's
     freeGoodsWp: 8,          // Windfall Cart: the bundle's worth in WP (a base good, as the Market's own-goods ware)
@@ -267,17 +266,16 @@ export const P = {
     perBuilding: 0,          // D-0363 (BT-001): the blanket per-building Prestige is removed (was 3, balance.md; E-0039 r1: was 2)
     // D-0606 (designer: "the blanket prestige rule should be removed"): no Prestige for an upgrade owned (was perUpgrade 1, balance.md)
     perRelicStar: 1,         // balance.md: each relic placed gives its star (1–5)
-    buildingPerTier: 14.5,   // D-0606 (E-0217): 13 -> 14.5 for the removed Prestige an upgrade owned: rungs by week 60 23, 23 -> 25, 30 and by 120 39 -> 37 (E-0207's healthy pace 29, 28 / 40), the first rung week 4 -> 3 (with buildingPerW 29 too, the first rung came in week 1)     // balance.md: a staffed Prestige building holds 10 × its tier (E-0039 r1: was 8; Prestige was the main wall); BT-001 (E-0101): 13, with buildingPerW the offset for the removed blanket 3 a building (without it a seed sat at held = in use for 100 weeks, 91% Prestige-walled)
-                             // balance.md: a staffed Prestige building holds 10 × its tier (E-0039 r1: was 8; Prestige was the main wall); BT-001 (E-0101): 13, with buildingPerW the offset for the removed blanket 3 a building (without it a seed sat at held = in use for 100 weeks, 91% Prestige-walled)
-    buildingPerW: 26,        //   + 20 × Σ worker W (BT-001, E-0101: 26) × (1 + building mods) ÷ the Job's max slots (E-0039 r1: was 12)
-    standingBase: 0.1,       // D-0500 (D-0490, D-0492): the Base WP a built Prestige building holds with nobody working: a tenth of the weakest worker's W (1), so it shows a figure and a sliver of Prestige at once and a worker still adds the real part (the balancer tunes it, BT-014); the Base-raising kinds (content.ts PRESTIGE_RAISES) grow it with each tier step
+    // D-0665, D-0666 (E-0260): a Prestige building's ◆ = buildingPerW × its work (the workers' work × its Effectiveness) + its unique
+    // bonus; no division by the Job's places, no flat part a tier (was buildingPerTier 14.5, D-0606), nothing unstaffed (was standingBase 0.1, D-0500)
+    buildingPerW: 31,        // Prestige a point of work. E-0260: 26 -> 31 for the removed tier part (at 26 rungs by week 60 fell to 21, a seed stalled at 15; at 34 the healthy seeds ran over the pace). E-0039 r1: was 12; BT-001, E-0101: 26, then ÷ the Job's max places
     buildingMax: 220,        // balance.md: a maxed, well-staffed Prestige building ≈ 220 (+ its bonus; E-0039 r1: was 160 before the per-W rise)
     // D-0367 (BT-001, BT-005): the ladder, the opening's visible goal. Rung k sits at first + linear k + quad k^2 (rounded to `round`); rung 0 pays a
     // `firstStar` recruit Unknown (D-0366, the bait), the rest cycle `cycle`. D-0426 item 4 (the carrot ladder, prestige.md "The ladder"): small
     // frequent rungs (gold, goods) and every `prize` rung one of the big prizes in `prizes` order (D-0426: "a 3-star+ ticket, a relic" at
     // known milestones; D-0366: captive tickets, no Material: materials stay a later chase, D-0443). Balancer-owned numbers.
     ladder: {
-      first: 30, linear: 11, quad: 0.5, afterFirst: 16, round: 1, firstStar: 3, // BT-001/BT-005 (E-0102; D-0478, E-0143: was 32): 30 is above a lone staffed Library (26 to 28 in weeks 1-4; 27 to 29 with D-0500's standing base) so the baseline never completes it; the Library plus two Prestige-holding buys (rooms, slot copies) reach it in weeks 2 to 4 (27 of 32 seeds; at 32 the second Prestige building, which waits on a Nature hand, set it at weeks 5-11); D-0606 (E-0217): with no Prestige for an upgrade the Library's growing worker reaches it in weeks 2 to 3 (buildingPerTier 14.5); afterFirst puts rung 1 beyond that source's lump (about 30 to 45), so a building does not sweep the early rungs
+      first: 33, linear: 11, quad: 0.5, afterFirst: 16, round: 1, firstStar: 3, // E-0260 (D-0665, D-0666): 30 -> 33, above a lone Library's starting Scribe (31 x work 1.0-1.02 in week 1) and reached as the Scribe's work grows (weeks 2 to 4 at 35 in round r3). BT-001/BT-005 (E-0102; D-0478, E-0143: was 32): 30 is above a lone staffed Library (26 to 28 in weeks 1-4; 27 to 29 with D-0500's standing base) so the baseline never completes it; the Library plus two Prestige-holding buys (rooms, slot copies) reach it in weeks 2 to 4 (27 of 32 seeds; at 32 the second Prestige building, which waits on a Nature hand, set it at weeks 5-11); D-0606 (E-0217): with no Prestige for an upgrade the Library's growing worker reaches it in weeks 2 to 3 (buildingPerTier 14.5); afterFirst puts rung 1 beyond that source's lump (about 30 to 45), so a building does not sweep the early rungs
       cycle: ['gold', 'goods', 'gold', 'prize'] as ('gold' | 'goods' | 'prize')[], // D-0426 item 4 (Claude's reading): three small rungs, then a prize (was gold, wood, captive, gold, wood, recruit)
       prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[], // D-0426 item 4, D-0443 (D-0366: no Material on the ladder): the n-th prize rung pays prizes[n % 3]; a captive pays a recruit while no pens stand (D-0428)
       prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's Material); +½★ each full round of the prizes, up to 4★
@@ -285,7 +283,7 @@ export const P = {
       goods: [6, 2] as [number, number],   // D-0426 item 4 (was wood): WP of goods at rung k (a + b k), paid in the base's next cost rung's material (P.base.costMaterials at its top tier; wood at T1)
     },
     // D-0629 (the designer: "for prestige one do comment on WHAT prestige tier it is up. if its unnamed you should name them"): the
-    // company's standing by rungs paid, lowest to highest: [rungs paid at least, name]. Bands from the ladder's pace (buildingPerTier's
+    // company's standing by rungs paid, lowest to highest: [rungs paid at least, name]. Bands from the ladder's pace (E-0260's
     // note: about 25 rungs by week 60 and 37 to 39 by week 120), so the last is reached near the end of a long game. Tuned in play.
     standings: [[0, 'Nobodies'], [1, 'A Name in the Village'], [3, 'Known in the Valley'], [6, 'Talk of the Town'], [10, 'A Respected Company'],
       [14, 'A Famed Company'], [19, 'Renowned Across the Realm'], [25, 'Feared and Honoured'], [31, 'Legends'], [37, 'Living Legends']] as [number, string][],
@@ -344,14 +342,10 @@ export const P = {
     moodChance: 0.3,         // sketch: chance of one mood trait
     injuryAttrTenths: -40,   // D-0305: −4 to one attribute; D-0457: in tenths
     maxInjuries: 3,          // D-0305: the 4th kills
-    healWpBase: 2,           // balance.md: one injury needs 2 + the merc's level WP of Doctor output
-    healWpPerLevel: 1,
-    healPerDoctorWp: 2.5,    // E-0039 r4: a Doctor's output heals this many injury WP a point (1.7–2.8 WP a week against 9–12 benched a fighter 5 weeks an injury)
-    healPatientShare: 0.4,   // E-0039 r4 (Claude's reading, ruling d): a Patient heals this share of an injury a week with no Doctor, × the Infirmary's mods
-                             // r5: 0.2 → 0.4 (playtest 4: no Doctor among ~30 Strangers, the two best fighters benched 8–13 weeks)
     // D-0662, D-0670 (E-0250): an injury healed costs base + perLevel × the merc's level in gold (Darkest Dungeon's treatment fee);
     // short of it the injury waits one step from healed. 15 + 8: Lv 3 39, Lv 12 111; about 100 gold a week late (9% of quest pay),
     // gold at 120 2,641 -> 1,560, rungs 39.7 -> 38.0, hard's odds 55.5 -> 51.2%; 20 + 10 cost the ladder (35 rungs at 120)
+    // D-0671: a Patient bed heals one injury a week as long as this fee is paid
     healFee: { base: 15, perLevel: 8 },
     ladderStop: [[1, 0.5], [1.5, 0.6], [2, 0.7], [2.5, 0.52], [3, 0.7], [3.5, 0.75], [4, 0.8], [4.5, 0.85], [5, 1]] as [number, number][], // D-0304 / balance.md (v4): stop chance per step; D-0466 item 8: a Material's inherent star only (units have no ladder)
     levelStarCap: [[5, 1], [7, 1.5], [9, 2], [11, 2.5], [13, 3], [15, 3.5], [17, 4], [19, 4.5], [999, 5]] as [number, number][], // D-0299/D-0304: level ≤ n → max quality star
@@ -606,6 +600,7 @@ innRows: [
     ] as number[][],
     innRecruits: 1,          // balance.md: 1 recruit Stranger per staffed week
     innRowPerOutput: 1,      // D-0300 (sketch, as P.roster.marketRowPerOutput): the Inn's quality-star row rises one a point of its output above 1
+    innSeekRows: 2,          // D-0669, D-0690 (E-0270): while the Inn looks for a skill its star odds read this many points of work lower (never below the first row)
     marketMarkup: 2,         // balance.md: the Market buys at 2 × value, Unknowns and goods alike
     premiumMarkup: 4,        // D-0329 (sketch 3–5×): a premium ticket's price × its value, above the usual markup (the late gold sink)
   },
