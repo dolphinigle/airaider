@@ -331,7 +331,8 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
     out: new Set<string>(), shield: new Set<string>(), renew: 0, popN: {} as Record<string, number>,
   });
   ctl.current.speed = prefs.speed;
-  ctl.current.paused = paused;
+  const carded = !!card.openId; // the designer: a merc's card opens during the watch (read-only); the watch holds while it is open
+  ctl.current.paused = paused || carded;
   const seq = useRef(1);
   const stageEl = useRef<HTMLDivElement | null>(null);
   const clockEl = useRef<HTMLSpanElement | null>(null);
@@ -687,13 +688,14 @@ export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b:
           <span data-testid="run-log-btn"><IconBtn icon="📜" tip={['Log', 'What happened so far']} onClick={() => setLogOpen(true)} /></span>
         </span>
       </div>
-      <div ref={stageEl} className={`qstage${walking ? ' walking' : ''}${paused ? ' paused' : ''}${fight ? ' fighting' : ''}${beat ? ` beat${beat.heavy ? ' beat-heavy' : ''}` : ''}`} data-testid="run-stage"
+      <div ref={stageEl} className={`qstage${walking ? ' walking' : ''}${paused || carded ? ' paused' : ''}${fight ? ' fighting' : ''}${beat ? ` beat${beat.heavy ? ' beat-heavy' : ''}` : ''}`} data-testid="run-stage"
         style={{ ['--dur' as string]: `${(ctl.current.skip ? 0 : TRAVEL_MS) / prefs.speed}ms`, ['--spd' as string]: Math.sqrt(prefs.speed) }}>
         {/* the scene layer (D-0592): what a beat's push-in scales toward the pair and its shake moves; the HUD, clock and card stay put */}
         <div className="r-scene" style={{ ['--bx' as string]: `${beatX.current.toFixed(1)}%` }}>
           <div className="qground" style={{ backgroundPositionX: `${ground}px` }} />
           {actors.map(a => (
-            <div key={a.id} data-unit={a.id} className={`actor ${a.side}${a.boss ? ' boss' : ''}${a.down ? ' down' : ''}${beat?.ids.includes(a.id) ? ' in-beat' : ''}${a.cls ? ` k-${a.cls.toLowerCase()}` : ''} pose-${a.pose}`} style={{ left: `${a.x}%`, cursor: a.side === 'merc' ? 'pointer' : undefined }} data-card={a.side === 'merc' ? a.id : undefined} onClick={a.side === 'merc' ? () => card.openUnit(a.id) : undefined}>
+            <div key={a.id} data-unit={a.id} className={`actor ${a.side}${a.boss ? ' boss' : ''}${a.down ? ' down' : ''}${beat?.ids.includes(a.id) ? ' in-beat' : ''}${a.cls ? ` k-${a.cls.toLowerCase()}` : ''} pose-${a.pose}`} style={{ left: `${a.x}%`, cursor: a.side === 'merc' ? 'pointer' : undefined }} data-card={a.side === 'merc' ? a.id : undefined} onClick={a.side === 'merc' ? () => card.openUnit(a.id) : undefined}
+              onContextMenu={a.side === 'merc' ? e => { e.preventDefault(); card.openUnit(a.id); } : undefined}>
               {speech?.unit === a.id && <div ref={fitSpeech} className="qspeech" role="status" aria-label={`${a.name} says`}><Face m={a.merc} name={a.name} mood={speech.moment === 'before' ? 'serious' : 'happy'} /><span>{speech.text}</span></div>}
               {a.side !== 'prop' && <Tokens list={a.tokens} />}
               <span className="art">
