@@ -110,12 +110,12 @@ describe('the quest card (quests.md "The quest card")', () => {
     }
   });
 
-  it('D-0604: a hard quest has fewer fights than an easy one and a larger enemy budget, shared over its fights, the boss the larger share', () => {
+  it('D-0644: a hard quest has three fights, an easy one two, and a larger enemy budget, shared over its fights, the boss the larger share', () => {
     const qs = boards(newGame({ seed: 2 }), 10).flat();
     const fights = (q: Quest) => q.nodes.filter(n => n.kind === 'fight');
     const easy = qs.find(q => q.difficulty === 'easy')!, hard = qs.find(q => q.difficulty === 'hard')!;
-    expect(fights(hard).length).toBeLessThan(fights(easy).length);
-    expect(fights(hard).length).toBeGreaterThanOrEqual(2); // the retreat between fights stays
+    expect(fights(hard).length).toBe(3); // D-0644: three fights only on hard
+    expect(fights(easy).length).toBe(2); // the retreat between fights stays
     expect(questFoeHp(hard)).toBeGreaterThan(questFoeHp(easy)); // the whole quest holds more foe (the card's level in: easy sits a level under, hard one over)
     for (const q of [easy, hard]) { // the fights' shares sum to the budget; each fight's foe HP and damage scale with its share
       const fs = fights(q);
@@ -155,7 +155,7 @@ describe('the value budget (quests.md "The value budget")', () => {
     expect(goods).toBeGreaterThan(0);
   });
 
-  it('5. at equal star a harder quest has a larger budget and a larger enemy budget, never more fights (D-0604)', () => {
+  it('5. at equal star a harder quest has a larger budget and a larger enemy budget; only hard has three fights (D-0644)', () => {
     for (const level of [1, 3, 9, 15, 20]) {
       const s = newGame({ seed: 9 });
       levelUp(s, level);
@@ -164,8 +164,7 @@ describe('the value budget (quests.md "The value budget")', () => {
       expect(e!.budget).toBeLessThan(m!.budget);
       expect(m!.budget).toBeLessThan(h!.budget);
       const fights = (q: Quest) => q.nodes.filter(n => n.kind === 'fight').length;
-      expect(fights(h!)).toBeLessThanOrEqual(fights(m!)); // D-0604: harder quests have fewer fights; their difficulty is the enemy budget
-      expect(fights(m!)).toBeLessThan(fights(e!));
+      expect([fights(e!), fights(m!), fights(h!)]).toEqual([2, 2, 3]); // D-0644: medium two fights, three reserved for hard
       expect(questFoeHp(e!)).toBeLessThan(questFoeHp(m!)); // the whole quest's foe HP, its card level in (D-0604)
       expect(questFoeHp(m!)).toBeLessThan(questFoeHp(h!));
     }

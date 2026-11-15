@@ -32,7 +32,8 @@ function fakeOut(sc: Sc, key = '', alt = false): unknown {
   if (sc.type === 'array') {
     if (key === 'speechExamples') return ['Hey cutie, checking up on me?', 'Keep your head down.'];
     const n = sc.maxItems ?? 1, it = sc.items!;
-    if (it.enum) return (alt ? [...it.enum].reverse() : it.enum).slice(0, n);
+    // a good answer never pairs Swarm with Single target (they set the foe count, D-0310)
+    if (it.enum) return (alt ? [...it.enum].reverse() : it.enum).filter((x, _, all) => !(key === 'mods' && x === 'Single target' && all.includes('Swarm'))).slice(0, n);
     return Array.from({ length: n }, () => fakeOut(it, key, alt));
   }
   if (sc.type === 'object') return Object.fromEntries(Object.entries(sc.properties ?? {}).map(([k, v]) => [k, fakeOut(v, k, alt)]));

@@ -119,7 +119,7 @@ describe('D-0405: the weekly board', () => {
     t = { ...t, screen: { name: 'base' } };
     const built = step(t, { t: 'build', building: OFFICE });
     expect(built.events.filter(e => e.t === 'error')).toEqual([]);
-    expect(built.state.contracts.offers).toHaveLength(3);
+    expect(built.state.contracts.offers).toHaveLength(P.contracts.byTier[0]!.offers); // D-0644: as built, one Supply a week
     expect(built.state.contracts.week).toBe(built.state.week);
   });
 
@@ -436,7 +436,7 @@ describe('D-0405: the week report, history and screens', () => {
     const { s } = office();
     const t = open(s, 'contracts');
     const text = renderScreen(t, choices(t));
-    expect(text).toMatch(/Contracts Office T1/);
+    expect(text).toMatch(/Contracts Office T3/);
     expect(text).toMatch(/Broker .*Negotiation/);
     expect(text).toMatch(/pay x1\.\d\d/);
     s.base.buildings[OFFICE]!.jobs[0]!.workers = [];

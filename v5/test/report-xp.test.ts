@@ -91,7 +91,7 @@ describe('report skill level-ups (D-0543)', () => {
     const s = clone(s0), { m, skill } = worker(s), sk = m.skills[skill]!;
     s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 4); s.stock.vegetables = 50; // Morale not under 0: Lv 2 is supported (P.morale.forLevel[2] is 0)
     m.level = Math.max(m.level, 2); m.xp = 0; sk.level = 1; sk.star = Math.max(sk.star, 3); sk.xp = P.roster.skillXpToNext[1]! - 1;
-    for (const o of s.roster.mercs) if (o.id !== m.id) o.xp = 0; // nobody else levels up at End week (D-0544): level-ups outrank skill-ups for the comments
+    for (const o of s.roster.mercs) if (o.id !== m.id) { o.xp = 0; for (const v of Object.values(o.skills)) v!.xp = 0; } // nobody else levels up at End week (D-0544): level-ups outrank skill-ups for the comments, and one skill-up comment is taken
     resolveWeek(s, [], []);
     expect(sk.level).toBe(2);
     expect(s.report!.skillUps).toContainEqual({ unit: m.id, skill, from: 1, to: 2 });
