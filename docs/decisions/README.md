@@ -649,4 +649,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0722](D-0722-preload-build-the-prepared-week-stands-while-the-week-resolves-to-the-copys-key.md) | Preload build: the prepared week stands while the real week resolves to the copy's key; step 8 draws from the week's own stream | accepted | claude | 2026-11-15 |
 | [D-0723](D-0723-preload-build-a-tickets-recruit-rolls-from-its-own-stream-when-the-ticket-becomes-the-players.md) | Preload build: a ticket's recruit rolls from the ticket's own stream, when the ticket becomes the player's | accepted | claude | 2026-11-15 |
 | [D-0730](D-0730-retreat-is-removed.md) | Retreat is removed | accepted | designer | 2026-11-15 |
+| [D-0740](D-0740-the-goods-breakdown.md) | The goods breakdown | accepted | claude | 2026-11-15 |
 <!-- index:end -->

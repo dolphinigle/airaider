@@ -137,7 +137,13 @@ export interface BaseState {
   /** Per building, the ticked goods produce skipped last week for short inputs (below target, WP left when tried), each with the
    * inputs short then, set by runHomeWork: the Building card's '⚠ needs' badge reads it off the projection (absent in an older save). */
   starved?: Record<string, Record<string, string[]>>;
+  /** D-0740: last week's goods flows line by line (who made or used a good, and how), written wherever `flows` is, so a good's
+   * lines sum to its made (+) and used (−); a line with `short` is something that went without (absent in an older save). */
+  flowLines?: FlowLine[];
 }
+/** D-0740: one line of a good's week: +made / −used, the building (or the ration) that did it, how in a short plain phrase, and
+ *  `short`: what went without for want of this good (amount 0 when nothing was drawn). */
+export interface FlowLine { good: string; amount: number; who: string; how: string; short?: string }
 
 // ------------------------------------------------------------ commands (engine/base)
 
