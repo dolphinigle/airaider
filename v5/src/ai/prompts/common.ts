@@ -9,7 +9,7 @@ export const SYSTEM = 'You write text for a fantasy mercenary game. Plain, concr
 
 /** E-0218, D-0624: wording shared by several calls, said one way */
 export const BUBBLE = 'Plain spoken words, three to eight words a bubble.';
-export const LINE = 'line: one short sentence on how it looks or feels, a little wry.';
+export const LINE = 'line: one plain sentence, under twelve words, on how it looks or feels.';
 
 /** D-0310: what each foe family is, in words the model can picture */
 export const FAMILY: Record<string, string> = {

@@ -615,4 +615,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0633](D-0633-spirit-is-a-proper-sixth-damage-type-there-is-no-untyped-dam.md) | Spirit is a proper sixth damage type; there is no untyped damage | accepted | designer | 2026-11-14 |
 | [D-0634](D-0634-the-holy-essence-is-renamed-spirit-essence-spirit-stays-neut.md) | The Holy essence is renamed Spirit essence; Spirit stays neutral against the five fixed families | accepted | designer | 2026-11-14 |
 | [D-0635](D-0635-what-a-proper-spirit-damage-type-adds-the-to-spirit-conversi.md) | What a proper Spirit damage type adds: the to-Spirit conversion, one six-name vocabulary for types and Element qualities, its glyph | accepted | claude | 2026-11-14 |
+| [D-0636](D-0636-forge-and-material-flavor-lines-are-plain-no-wry.md) | Forge and material flavor lines are plain, no wry | accepted | designer | 2026-11-15 |
 <!-- index:end -->

@@ -213,6 +213,7 @@ Rules:
 - **Skill Star-up for gold was a minor system in practice (the auto-player spent 2 to 4% of home gold on it, nothing above two and a half stars); switching it off changed win rates, deaths, Prestige and gold by nothing that matters** (E-0219)
 - **A work pose shows the trade's job in its building, written from the job list.** Writers left alone drew Athletics as exercise and Roguery as crime; an audit against each trade's building jobs (E-0213 work-redo/brief.md) found 200 of 540 off; two redraw rounds put 190 of them in the game (E-0213)
 - **On two-to-three-fight quests one 0.1 step of a difficulty's enemy budget moves a plain squad's odds about ten points; the shown hard odds (bench weeks 41-80) separate budget steps far better than won rates do** (E-0220)
+- **Forge and material flavor lines come out plain once the tone word goes and a twelve-word count is given (16 of 16 stand-in lines, no jokes)** (E-0221)
 ## Doesn't work
 
 - **A Persona that restates personality descriptors duplicates Traits instead of adding a character concept.** E-0056 successfully produced descriptors, but the designer rejected that goal. Persona should add a distinctive pattern, relationship or surprising side grounded in the traits; E-0057 tests that direction. (E-0056, E-0057, D-0343)
