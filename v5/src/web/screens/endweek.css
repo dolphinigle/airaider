@@ -8,20 +8,28 @@
 .ew-lhead > span:first-child { font-family: "Game Emoji", var(--body); }
 .ew-lhead b { font: 700 var(--t-md) var(--mono); color: var(--muted); margin-left: var(--s1); }
 .ew-lane.idle .ew-lhead b { color: var(--gold); }
-.ew-faces { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.ew-groups { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s3); }
+.ew-group { display: grid; gap: var(--s1); align-content: start; }
+.ew-glabel { display: inline-flex; align-items: center; gap: var(--s1); font: 600 var(--t-sm) var(--body); color: var(--muted); }
+.ew-glabel > span { font-family: "Game Emoji", var(--body); }
+.ew-faces { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s2); }
+.ew-face { display: inline-grid; justify-items: center; gap: 2px; }
+.ew-fname { font: 600 var(--t-xs) var(--body); color: var(--ink); max-width: 9ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ew-alerts .wp-alert { flex-wrap: wrap; }
 .ew-alerts { margin: 0; }
 .ew-gold { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
 .ew-key { display: inline-flex; align-items: baseline; gap: var(--s1); font: 600 var(--t-lg) var(--mono); color: var(--ink); }
 .ew-key > span:first-child { font-family: "Game Emoji", var(--body); }
 .ew-net { font: 700 var(--t-md) var(--mono); color: var(--muted); }
 .ew-net.up { color: var(--ok); } .ew-net.down { color: var(--bad); }
-.ew-goods { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: var(--s1); }
-.ew-good { display: grid; grid-template-columns: auto 1fr auto auto; align-items: center; gap: var(--s2); padding: var(--s1) var(--s2);
+.ew-goods { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: var(--s1); }
+.ew-good { display: grid; grid-template-columns: auto 1fr auto auto auto; align-items: center; gap: var(--s2); padding: var(--s1) var(--s2);
   background: var(--card); border: 1px solid var(--edge); border-radius: var(--r); color: var(--ink); }
 .ew-good.short { border: 2px solid var(--bad); background: var(--bad-soft); }
 .ew-good.short .ew-gname, .ew-good.short .ew-after { color: var(--bad); font-weight: 700; }
 .ew-gic { font-size: var(--i-sm); line-height: 1; font-family: "Game Emoji", var(--body); }
 .ew-gname { font: 600 var(--t-sm) var(--body); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .ew-after { font: 600 var(--t-sm) var(--mono); color: var(--muted); }
+.ew-short { font: 700 var(--t-xs) var(--body); color: var(--bad); text-transform: uppercase; letter-spacing: .04em; }
 .ew-none { margin: 0; color: var(--muted); }
 .ew-acts { display: flex; justify-content: flex-end; gap: var(--s2); padding-top: var(--s3); }

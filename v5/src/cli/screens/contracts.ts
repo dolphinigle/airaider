@@ -67,7 +67,7 @@ export function endWeekText(s: GameState): string[] {
   const w = endWeekSummary(s), g = w.gold, sg = (n: number): string => `${n > 0.05 ? '+' : n < -0.05 ? '-' : ''}${r1(Math.abs(n))}`;
   return [
     `End week ${s.week}? Jobs this week:`,
-    ...w.lanes.map(l => `  ${l.name}${l.kind === 'idle' ? ' (!)' : ''} ${l.rows.length}: ${l.rows.map(r => r.name).join(', ')}`),
+    ...w.lanes.map(l => `  ${l.name}${l.kind === 'idle' ? ' (!)' : ''} ${l.rows.length}: ${l.groups.map(g => `${g.label ? `${g.label}: ` : ''}${g.rows.map(r => r.name).join(', ')}`).join(' · ')}`),
     ...(w.warnings.length ? [`  Warnings: ${w.warnings.map(x => x.text).join(' · ')}`] : []),
     `Expected (quest pay and casualties not counted): Gold ${r1(g.before)} -> ${r1(g.after)} (${sg(g.change)}: income ${sg(g.income)}, wages -${r1(g.wages)})`,
     ...(w.goods.length ? w.goods.map(x => `  ${x.good}: made ${r1(x.made)} · used ${r1(x.used)} · net ${sg(x.net)} · after ${r1(x.after)}${x.short ? ' · SHORT' : ''}`) : ['  No goods change this week.']),

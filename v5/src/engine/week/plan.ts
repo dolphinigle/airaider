@@ -31,6 +31,8 @@ export type PlanWarnKind = 'leaving' | 'hungry' | 'thirsty' | 'medicine' | 'fore
 export interface PlanWarning {
   text: string; fix?: PlanFix; kind: PlanWarnKind; units?: string[]; need?: string; building?: string;
   goods?: { good: string; have: number; need: number }[]; n?: number; of?: number; dims?: { label: string; eff: number }[];
+  /** D-0637: on the short warning, each basic need this week leaves unmet: its Morale cost and the mercs (names) */
+  unmet?: { need: string; penalty: number; names: string[] }[];
 }
 export interface WeekPlan { rows: PlanRow[]; warnings: PlanWarning[]; counts: Record<PlanKind, number>; calendar: string; forecast: string | null } // D-0426: the season line and the winter forecast
 
@@ -77,8 +79,9 @@ export function weekPlan(s: GameState): WeekPlan {
   const idleIds = idleUnits(s), idle = idleIds.map(id => findUnit(s, id)?.name ?? id);
   if (idle.length) warnings.push({ text: `No Job (makes nothing this week): ${idle.join(', ')}`, fix: { screen: 'jobs', label: 'Job board' }, kind: 'idle', units: idleIds });
   for (const u of unstaffedNeeds(s)) warnings.push({ text: `${u.need} NOT SERVED: nobody home at the ${u.building}; every merc's Morale falls`, fix: { screen: 'building', id: u.building, label: `Open ${u.building}` }, kind: 'unstaffed', need: u.need, building: u.building });
-  const short = needsShort(s), unmet = unmetText(previewWeek(s).unmet); // D-0546: the needs left unmet ride on the short warning
-  if (short.length || unmet) warnings.push({ text: [short.length ? `Short for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}`).join(', ')} (unless this week's work makes it)` : null, unmet].filter(Boolean).join('; '), fix: { screen: 'stock', label: 'Stock' }, kind: 'short', goods: short.map(x => ({ good: x.good, have: x.have, need: x.need })) });
+  const short = needsShort(s), unmetBy = previewWeek(s).unmet, unmet = unmetText(unmetBy); // D-0546: the needs left unmet ride on the short warning
+  const unmetRows = Object.entries(unmetBy).filter(([, ns]) => ns.length).map(([need, names]) => ({ need, penalty: P.morale.unmetPenalty[need] ?? 0, names }));
+  if (short.length || unmet) warnings.push({ ...(unmetRows.length ? { unmet: unmetRows } : {}), text: [short.length ? `Short for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}`).join(', ')} (unless this week's work makes it)` : null, unmet].filter(Boolean).join('; '), fix: { screen: 'stock', label: 'Stock' }, kind: 'short', goods: short.map(x => ({ good: x.good, have: x.have, need: x.need })) });
   for (const l of lessonsOf(s)) {
     const st = lessonStatus(s, l, undefined, false);
     if (!st.teaching && !st.reason.startsWith('target reached')) warnings.push({ text: `${findUnit(s, l.student)?.name ?? '?'}'s ${l.skill} lesson is paused: ${st.reason}`, fix: { screen: 'training', label: 'Training Ground' }, kind: 'lesson', units: [l.student, l.trainer] });
