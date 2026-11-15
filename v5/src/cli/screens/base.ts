@@ -6,7 +6,7 @@ import { BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEEDS } from '../../eng
 import {
   P, SHORTAGE_RULE, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
-  unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, stockView, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
+  unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
   choices, buildingTree, basePlots, tileView, healFeeText,
   assignAdd, buildingKey, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
@@ -283,18 +283,17 @@ const NEEDS_SCREEN: Render = s => {
 };
 
 const STOCK: Render = s => {
-  const e = previewWeek(s), { goods: lines, groups } = stockView(s, e); // D-0451: the GUI resource panel's detailed list, the same read
-  const signed = (n: number): string => `${n > 1e-9 ? '+' : n < -1e-9 ? '-' : ''}${r1(Math.abs(n))}`;
-  const line = (g: (typeof lines)[number]): string => `    ${g.good} (T${g.tier}): ${r1(g.stock)} · made ${r1(g.made)} · used ${r1(g.used)} · net ${signed(g.net)} · after ${r1(g.after)}${g.weeks != null ? ` · ~${g.weeks} wk` : ''}${g.low ? (g.stock <= 1e-9 ? ' · OUT' : ' · LOW') : ''} · from ${g.madeAt}${g.usedAt ? ` · used by ${g.usedAt}` : ''}`;
-  // the GUI left bar's Goods groups (stockView's), each with its total and change, its goods under it
-  const grouped = new Set(groups.flatMap(g => g.goods.map(x => x.good))), loose = lines.filter(g => !grouped.has(g.good));
+  const e = previewWeek(s), signed = (n: number): string => `${n > 1e-9 ? '+' : n < -1e-9 ? '-' : ''}${r1(Math.abs(n))}`;
+  // D-0740: the goods breakdown, the GUI Stock screen's Goods tab: each good's week line by line (who makes it, who uses it, how much)
+  const gb = goodsBreakdown(s, e), lines = [...gb.running, ...gb.moving, ...gb.idle];
   const out = [
     'Expected this week (current Jobs and upkeep; quest rewards and casualties may change the result):',
     `  Prestige held ${e.prestige.before} → ${e.prestige.held} (${signed(e.prestige.change)}), ${e.prestige.inUse} in use`,
     `  Gold ${e.gold.before} → ${e.gold.after} (wages −${e.wages})`,
-    'Goods by group (stock · forecast made / wk · used / wk · net · after · weeks it lasts · where made):',
-    ...groups.filter(g => g.goods.length).flatMap(g => [`  ${g.name} ${r1(g.total)} (${signed(g.change)} this week${g.weeks != null ? `, ~${g.weeks} wk` : ''}${g.low ? ', LOW' : ''}):`, ...g.goods.map(line)]),
-    ...(loose.length ? ['  Other goods:', ...loose.map(line)] : []),
+    'Goods this week (what makes each, what uses it, a week; quest drops, the Market and contracts not counted):',
+    ...(gb.running.length ? ['  Running out or short:', ...gb.running.map(c => `    ${goodsCardText(c)}`)] : []),
+    ...(gb.moving.length ? ['  Made or used:', ...gb.moving.map(c => `    ${goodsCardText(c)}`)] : []),
+    ...(gb.idle.length ? [`  Nothing made or used: ${gb.idle.map(c => `${c.good} ${r1(c.stock)}`).join(', ')}`] : []),
   ];
   if (!lines.length) out.push('  (no goods)');
   out.push(`Relics (${relicSlotsOpen(s) ? 'building slots open' : 'building slots closed'}):`);
