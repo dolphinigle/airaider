@@ -151,6 +151,13 @@ describe('the week\'s notes (D-0600, D-0607)', () => {
     expect(s.report!.heldMore).toEqual([]);
   });
 
+  it('an injury healed this week is a comment by the healed merc (D-0642)', () => {
+    const { s, squad } = questWeek(300, 100), m = s.roster.mercs.find(x => !x.injuries.some(i => i.week === s.week))!;
+    const notes = weekNotes(s, s.report!, squad, [{ t: 'injury', unit: m.id, injury: 'Cracked rib', healed: true, text: '' }]);
+    const n = notes.find(x => x.kind === 'healed');
+    expect(n).toMatchObject({ unit: m.id, why: 'recovered from a cracked rib' });
+    expect(n!.line.length).toBeGreaterThan(0);
+  });
   it('at most one held merc speaks, the closest to their Morale need; the rest share one red line (D-0607, D-0640)', () => {
     const { s, squad } = questWeek(300, 100), hs = s.roster.mercs.slice(0, 4);
     if (hs.length < 4) throw new Error('fixture: four mercs wanted');

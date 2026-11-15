@@ -15,7 +15,7 @@ import { findMerc, hash } from '../util';
 /** How notable each kind is (higher first): a death or a leaving, a level-up, a held one, an injury, a Prestige rung, a find, a
  *  rich quest, a skill up, the quest's result, a newcomer, a building, a need gone short, a big Morale swing, then the plain weeks. */
 const NOTE_RANK: Record<NoteKind, number> = {
-  death: 100, left: 95, leveled: 90, rare: 88, held: 85, hurt: 80, rung: 75, ticket: 70, forged: 66, rich: 65, event: 62, skill: 60, win: 55, loss: 55,
+  death: 100, left: 95, leveled: 90, rare: 88, held: 85, hurt: 80, rung: 75, healed: 72, ticket: 70, forged: 66, rich: 65, event: 62, skill: 60, win: 55, loss: 55,
   request: 54, newcomer: 50, built: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, season: 21, lesson: 20, loan: 18, patient: 16,
   idle: 12, work: 10, // D-0629, D-0630: shortage, runout, request, event, season (just above the plain weeks), forged, rare
 };
@@ -59,6 +59,9 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
     if (x?.leveled) own(m, 'leveled', 'levelled up');
     if (bar.full && !canLevelUp(m) && m.level < P.roster.maxLevel) own(m, 'held', 'wanted to level up but Morale is too low');
     if (hurt) own(m, 'hurt', `came home hurt, a ${hurt.name.toLowerCase()}`);
+    // D-0642 (the designer: "injury recovery should be a comment"): an injury healed this week (the Infirmary's heal event), unless a new one came the same week
+    const healed = evs.find(e => e.t === 'injury' && e.healed && e.unit === m.id);
+    if (healed && healed.t === 'injury' && !hurt) own(m, 'healed', `recovered from a ${healed.injury.toLowerCase()}`);
     if (up) own(m, 'skill', `got better at ${up.skill}`);
     if (m.joined === s.week) { // D-0630: and how talented the newcomer is; a rare talent met (not a starter) is the company's news too
       const st = unitStar(m);

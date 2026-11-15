@@ -54,6 +54,7 @@ export interface RecruitReq extends ReqBase {
   quirk?: string;                                // D-0548: a rare dealt speech quirk (QUIRKS), stored after the tone words in speech
   archetypes: { name: string; what: string; trait: string; talk: string }[]; // D-0619: the six dealt archetypes (roster/archetypes.ts), each with its meaning, the trait that dealt it and how it talks (E-0215 round 5)
   named?: boolean;                               // D-0614, D-0622: whether its greeting gives its first name (about half); absent for a captive
+  does?: string;                                 // D-0641: the skill its greeting starts from: the highest-star skill the card gives as a fact (a starter: of all its skills), so the line matches what the unit can do
 }
 
 /**

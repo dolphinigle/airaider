@@ -2,20 +2,20 @@
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: a dragonkin woman, once a farmer. How they were met: a chained smuggler from the river docks.
-Traits: Weak, Kind, Quiet, Diligent.
-They already know Roguery (locks, traps and sneaking), Mining (digging and rock).
-battle: the two ways of fighting that fit them best, from: Spirit (holy, nature or fae powers that strike and help), Ranged (bows, slings and thrown weapons), Magic (battle spells), Melee (close combat, with weapons or bare hands).
-room: their room's style, from: Rustic, Ancient, Japanese.
-background: their exact former trade in one or two words, a specific kind of farmer.
-name: a given name that fits them, starting with He.
+A character's card: an elf man, once a wizard. How they were met: a chained smuggler from the river docks.
+Traits: Scarred, Calm, Zealous.
+They already know Roguery (locks, traps and sneaking), Smithing (metal and forges).
+battle: the way of fighting that fits them best, from: Ranged (bows, slings and thrown weapons), Spirit (holy, nature or fae powers that strike and help).
+room: their room's style, from: Elven, Rustic, Arabesque.
+background: their exact former trade in one or two words, a specific kind of wizard.
+name: a given name that fits them, starting with Ti.
 Archetypes that fit them, and how each talks:
-- rogue: easy charm, a wink; eyes anything of value
-- sweetheart: soft and kind, never raises their voice; fusses over your cuts and chills
+- affably evil: warm and very polite; kindly offers to handle any troublemakers
+- gentle giant: slow, soft and careful; worries about bumping into things or people
 - the stoic: few slow, serious words; reports facts, never says how they feel
-- shundere: low voice, sighs a lot; expects small things to go a bit wrong
-- by-the-book: stiff and proper, "sir"; lives by orders and the rules
-- control freak: fussy and bossy; rearranges your things, wants everything planned
+- loyal retainer: solemn and formal, bows; treats you as their lord
+- kamidere: slow and certain, like a ruler; expects thanks for joining
+- knight templar: stern and certain; sees everyone as righteous or wicked
 archetypes: two of the six that are unlike each other, or one alone.
 persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
 speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
@@ -45,21 +45,19 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
    "items": {
     "type": "string",
     "enum": [
-     "Spirit",
      "Ranged",
-     "Magic",
-     "Melee"
+     "Spirit"
     ]
    },
-   "minItems": 2,
-   "maxItems": 2
+   "minItems": 1,
+   "maxItems": 1
   },
   "room": {
    "type": "string",
    "enum": [
+    "Elven",
     "Rustic",
-    "Ancient",
-    "Japanese"
+    "Arabesque"
    ]
   },
   "background": {
@@ -73,12 +71,12 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
    "items": {
     "type": "string",
     "enum": [
-     "rogue",
-     "sweetheart",
+     "affably evil",
+     "gentle giant",
      "the stoic",
-     "shundere",
-     "by-the-book",
-     "control freak"
+     "loyal retainer",
+     "kamidere",
+     "knight templar"
     ]
    },
    "minItems": 1,

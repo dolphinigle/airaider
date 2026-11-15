@@ -197,10 +197,10 @@ function XpStrip({ s }: { s: GameState }) {
 }
 
 /** D-0590: the face for what the week was about. */
-const TALK_MOOD: Partial<Record<string, Mood>> = { leveled: 'happy', skill: 'happy', win: 'happy', hurt: 'shocked', loss: 'serious', hungry: 'serious', held: 'serious',
+const TALK_MOOD: Partial<Record<string, Mood>> = { healed: 'happy', leveled: 'happy', skill: 'happy', win: 'happy', hurt: 'shocked', loss: 'serious', hungry: 'serious', held: 'serious',
   shortage: 'serious', runout: 'serious', request: 'happy', forged: 'happy', rare: 'happy', death: 'serious' }; // D-0629, D-0630: the new kinds
 /** D-0638: a bubble's colour by what the line is about (the note's kind): green good news, red bad news, yellow commentary (the rest). */
-const TALK_TONE: Partial<Record<string, 'good' | 'bad'>> = { leveled: 'good', skill: 'good', win: 'good', rung: 'good', rich: 'good', ticket: 'good', newcomer: 'good', built: 'good', cheered: 'good', forged: 'good', rare: 'good', loan: 'good',
+const TALK_TONE: Partial<Record<string, 'good' | 'bad'>> = { leveled: 'good', skill: 'good', win: 'good', rung: 'good', rich: 'good', ticket: 'good', newcomer: 'good', built: 'good', cheered: 'good', forged: 'good', rare: 'good', loan: 'good', healed: 'good',
   held: 'bad', death: 'bad', left: 'bad', hurt: 'bad', loss: 'bad', hungry: 'bad', sank: 'bad', shortage: 'bad', runout: 'bad' };
 /**
  * D-0590 (designer: bigger faces, "only one section of dialogues", "a small text on the right indicating why they said that, if

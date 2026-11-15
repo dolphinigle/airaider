@@ -620,4 +620,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0638](D-0638-end-of-week-lines-colour-coded-green-good-red-bad-yellow-com.md) | End-of-week lines colour coded: green good, red bad, yellow commentary | accepted | designer | 2026-11-15 |
 | [D-0639](D-0639-upgrades-give-no-effectiveness-the-consumed-goods-toggles-gi.md) | Upgrades give no Effectiveness; the consumed-goods toggles give a larger one | accepted | designer | 2026-11-15 |
 | [D-0640](D-0640-at-most-one-morale-held-merc-speaks-a-week.md) | At most one Morale-held merc speaks a week | accepted | designer | 2026-11-15 |
+| [D-0641](D-0641-a-greeting-starts-from-a-skill-the-unit-has-dealt-by-the-eng.md) | A greeting starts from a skill the unit has, dealt by the engine | accepted | claude | 2026-11-15 |
+| [D-0642](D-0642-an-injury-healed-is-an-end-of-week-comment.md) | An injury healed is an end-of-week comment | accepted | designer | 2026-11-15 |
 <!-- index:end -->

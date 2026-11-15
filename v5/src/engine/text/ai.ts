@@ -166,14 +166,19 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
   const key = `${s.seed}:${m.id}`;
   // D-0548: a rare speech quirk, hashed (no gameplay rng)
   const quirk = hash(`${key}:quirk`) % 100 < P.ai.quirkChance * 100 ? hashPick(`${key}:quirkPick`, QUIRKS) : undefined;
+  // D-0466: the leans that applied are given facts (never in a deal); the AI writes flavor around them
+  const known = [...ALL_SKILLS.filter(k => !isBattleSkill(k) && m.skills[k] && (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k)), ...(d.wild ? [d.wild] : [])];
+  const fights = BATTLE_SKILLS.filter(k => m.skills[k]).filter(k => (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k));
+  // D-0641 (the designer: a greeting said "I mend things" with no such skill): the greeting starts from a skill the unit HAS, dealt here:
+  // the highest-star one among the card's given facts (a starter's skills are all fixed: among all of them); a tie goes to the first listed
+  const pool = fixed ? [...new Set([...fights, ...known, ...d.picked.battle, ...d.picked.work])] : [...fights, ...known];
+  const does = pool.filter(k => m.skills[k as SkillName]).sort((a, b) => (m.skills[b as SkillName]?.star ?? 0) - (m.skills[a as SkillName]?.star ?? 0))[0];
   put(s, {
     id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: s.week, thrall: m.thrall, fixed, ...(m.captive ? { captive: true as const } : {}),
     race: traitOf(m, 'race'), gender: traitOf(m, 'gender'), background: traitOf(m, 'background'),
     traits: m.traits.filter(t => ['body', 'mark', 'personality'].includes(t.kind)).map(t => t.name), // D-0624: mood traits stay off (mechanics; they drew doom lines)
     found: m.ticket ? foundWords(m.ticket) : '',
-    // D-0466: the leans that applied are given facts (never in a deal); the AI writes flavor around them
-    known: [...ALL_SKILLS.filter(k => !isBattleSkill(k) && m.skills[k] && (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k)), ...(d.wild ? [d.wild] : [])],
-    fights: BATTLE_SKILLS.filter(k => m.skills[k]).filter(k => (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k)),
+    known, fights, ...(does && !m.captive ? { does } : {}),
     work: fixed ? { deal: d.picked.work, n: 0 } : { deal: d.work, n: d.workN },
     battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },
     styles: d.styles, initial: hashPick(`${key}:initial`, INITIALS), atom: hashPick(`${key}:atom`, ATOMS), ...(quirk ? { quirk } : {}),

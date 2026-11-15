@@ -2,15 +2,15 @@
 You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-A quest card on the company's board. Foes: bandits, raiders and cultists. Place: the quarry. The card may mention teeth or masks, as things found there.
+A quest card on the company's board. Foes: golems and clockwork. Place: the quarry. The card may mention teeth or masks, as things found there.
 
-mods: the fight twist that fits best, from: Swarm (many weak foes), Thorns (foes that hurt whoever hits them), Regenerating (foes that heal), Evasive (foes that are hard to hit).
-checks: the two skills the squad uses on the way, fitting the place, from: Athletics (climbing and running), Nature (plants and weather).
+mods: the fight twist that fits best, from: Regenerating (foes that heal), Evasive (foes that are hard to hit), Single target (one big foe), Swarm (many weak foes).
+checks: the two skills the squad uses on the way, fitting the place, from: Nature (plants and weather), Mining (digging and rock).
 foes: two different foe names, singular, one to three words each, as "Bone Hound".
 boss: the boss's name, one to three words, built on the word Hermit.
 title: the card's headline, two to four words naming the foes, the place or the prize.
 hook: the card's text, a town crier's shout in one breath, under fourteen words, ending in "!": the foes, the place and the job: rescue someone taken. As: "Hunt the wolf that drags off the miller's goats!"
-drops: a line for each find, in this order: a common recruit; a common recruit; a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness). Each under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
+drops: a line for each find, in this order: a common recruit; a fine wolfkin recruit (a woman) known for Doctor (wounds and sickness). Each under ten words, shaped "a [clothing or wrapping] [the find in its given words] from [a spot there]", as "a cloaked recruit from the old well". A find known for a skill may go by that trade.
 
 === schema
 {
@@ -31,10 +31,10 @@ drops: a line for each find, in this order: a common recruit; a common recruit; 
    "items": {
     "type": "string",
     "enum": [
-     "Swarm",
-     "Thorns",
      "Regenerating",
-     "Evasive"
+     "Evasive",
+     "Single target",
+     "Swarm"
     ]
    },
    "minItems": 1,
@@ -45,8 +45,8 @@ drops: a line for each find, in this order: a common recruit; a common recruit; 
    "items": {
     "type": "string",
     "enum": [
-     "Athletics",
-     "Nature"
+     "Nature",
+     "Mining"
     ]
    },
    "minItems": 2,
@@ -74,8 +74,8 @@ drops: a line for each find, in this order: a common recruit; a common recruit; 
    "items": {
     "type": "string"
    },
-   "minItems": 3,
-   "maxItems": 3
+   "minItems": 2,
+   "maxItems": 2
   }
  }
 }

@@ -69,8 +69,8 @@ export function recruitPrompt(r: RecruitReq, skip?: string): AiPrompt {
       : `speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then an everyday remark like the Remark below.${r.quirk ? ' Exactly one of the two shows the quirk.' : ''}`,
     // D-0620, D-0622: the first words a real person says to a stranger, the name dealt (D-0614). D-0613: a captive has no greeting
     ...(r.captive ? [] : [
-      // D-0624: an unnamed greeting starts from what they do (E-0215 round 6: 5 of 14 unnamed said their name anyway)
-      `greeting: their first words to the leader, a stranger${r.named ? ': their first name, then' : ', starting with'} one thing they do, as "I cook"; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.`,
+      // D-0624: an unnamed greeting starts from what they do (E-0215 round 6: 5 of 14 unnamed said their name anyway); D-0641: the skill is dealt (`does`), so the line matches the card
+      `greeting: their first words to the leader, a stranger${r.named ? ': their first name, then' : ', starting with'} what they do, ${r.does ? gloss(r.does) : 'one of their skills above'}, in their own words; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.`,
       // D-0625, D-0626: two short lines each for the three things the player does to them again and again
       'lines: what they say when given a job, sent on a quest, or given an item: two of each, three to seven words, plain, not about any one job, quest or item, as "Fine. I\'ll get started."',
     ]),

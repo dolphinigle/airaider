@@ -66,3 +66,8 @@ The designer, 2026-11-14, verbatim: "in general prompts should be SIMPLE. if you
 ## Verdict
 
 Yes. The nine prompts went from 1,686 to 1,308 words and their replies still pass the engine's checks (all but one of 57 stand-in calls; that one a bubble a word too long); the recruit prompt holds at 440 words with six new lines. Cutting did not hurt any call; the one thing restored was a clause so a quirk is said once, not on every line. The simple-prompt rule stands for every prompt (AGENTS.md). Left for play to judge: rain as the default remark (4 of 12), a new standing's name repeated by four of five speakers, the forge and material flavor's cleverness ("a little wry", kept on purpose), theatrical battle lines from mercs with no speech style. Merged to main 2026-11-15 (34c54c7e); new game needed.
+
+## Round 3 (2026-11-15): the greeting's skill dealt (D-0641)
+
+The designer's playtest note: greetings named things the unit cannot do ("windreth. i mend things." with no Doctor skill). The prompt's greeting line now names a skill the engine deals from the unit's own (`does`). `ROUND=3 ONLY=recruit` on the same 12 recruits (Sonnet stand-in; `samples/round3.md`, `prompts-round3.txt`): 12 of 12 pass the engine's checks, 12 of 12 greetings start from the dealt skill, none from the former trade. Samples: "I'm Dreya. I dig out rock and ore. Nice boots, by the way. Want a hand?" (Mining; once a grain farmer) / "... Boriel. I sew and mend cloth. Is that your horse outside?" (Tailoring; once a highway archer) / "I brew potions and poisons. Learned it over a stew pot. Is that bread stale?" (Alchemy; once a stew cook). One line still about rain (2 of 12).
+

@@ -124,6 +124,7 @@ const REPORT_LINES: Record<NoteKind, readonly string[]> = {
   leveled: ['I feel sharper already.', 'Moved up at last.', "I've learned a thing or two.", 'Ready for more.', 'Watch what I can do now.'],
   held: ["I just don't feel like it.", "My heart's not in it.", 'Give me a reason to try harder.', 'I know I can do better.', 'Cheer me up first.'],
   hurt: ['My ribs are killing me.', 'Stitch me up, please.', "That'll leave a scar.", 'Not my best week.', 'Someone get me a bandage.'],
+  healed: ["I'm back on my feet.", 'It stopped hurting at last.', 'Finally out of that bed.', 'I can work again.', 'All healed up. Thanks.'],
   rung: ['People in town know us now.', 'The company is moving up.', 'Folk tip their hats at us.', "We're somebody now.", 'Word of us is spreading.'],
   ticket: ['Look what we brought back!', 'Found something worth keeping.', 'Come see what we found!', 'Not a bad haul.', 'Lucky find, that one.'],
   rich: ["Now that's a payday.", 'Heavy purse this week.', "Good haul. I'm buying.", 'We should do that again.', 'The coin was good this time.'],
