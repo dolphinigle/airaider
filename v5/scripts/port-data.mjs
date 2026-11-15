@@ -81,7 +81,7 @@ function load(file, names) {
 const plain = v => JSON.parse(JSON.stringify(v, (_, x) => (x === Infinity ? 'Infinity' : x)));
 
 // ---------- production-chains.html → ledger.json ----------
-const P = plain(load('production-chains.html', ['GATHER', 'MAKE', 'BUILD_MATERIALS', 'GOOD_TIER', 'NEEDS', 'TERROR', 'PRESTIGE', 'job', 'needCard', 'BUILDINGS']));
+const P = plain(load('production-chains.html', ['GATHER', 'MAKE', 'BUILD_MATERIALS', 'GOOD_TIER', 'PERISHABLE', 'NEEDS', 'TERROR', 'PRESTIGE', 'job', 'needCard', 'BUILDINGS']));
 const PC = 'production-chains.html';
 
 const gather = P.GATHER.map(([building, skill, list]) => ({
@@ -96,7 +96,7 @@ const make = P.MAKE.map(([building, skill, list]) => ({
 // the goods index, merged the way the page merges them: one entry per good, every building that makes it
 const goodsMap = new Map();
 for (const [list, gathered] of [[gather, true], [make, false]]) for (const b of list) for (const g of b.goods) {
-  const x = goodsMap.get(g.name) ?? { name: g.name, tier: P.GOOD_TIER[g.name] ?? null, raw: false, sources: [] };
+  const x = goodsMap.get(g.name) ?? { name: g.name, tier: P.GOOD_TIER[g.name] ?? null, raw: false, ...(P.PERISHABLE.includes(g.name) ? { perishable: true } : {}), sources: [] };
   if (gathered && !g.recipes.length) x.raw = true;
   x.sources.push({ building: b.building, gathered, recipes: g.recipes, note: g.note, flagged: g.flagged });
   goodsMap.set(g.name, x);
