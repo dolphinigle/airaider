@@ -325,7 +325,7 @@ export function assignAdd(cs: readonly { cmd: { t: string; building?: string }; 
   return ws.length ? Math.max(...ws) : null;
 }
 
-/** One work-point part as a tooltip line: "+1.2 Mira (Scribe work)", "+15% Tier steps (tier 2)", "×0.80 Prestige short (dimmed to 80%)". */
+/** One work-point part as a tooltip line: "+1.2 Mira (Scribe work)", "+25% Switched-on goods (goods consumed for more output)", "×0.80 Prestige short (dimmed to 80%)". */
 const partLine = (p: WpPart): string =>
   p.kind === 'base' ? `${p.value < 0 ? '−' + figText(-p.value) : '+' + figText(p.value)} ${p.label} (${p.source})` : p.label === 'Prestige short' ? `×${p.value.toFixed(2)} ${p.label} (${p.source})` : `+${Math.round(p.value * 100)}% ${p.label} (${p.source})`;
 

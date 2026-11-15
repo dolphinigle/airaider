@@ -200,7 +200,7 @@ export const relicsInUse = (s: GameState): Relic[] => s.roster.relics.filter(r =
 
 // ------------------------------------------------------------ building mods and worker output (D-0302, D-0303)
 
-/** Building mods (they add up, D-0302): the gold levels (D-0491, never dimmed: they hold no Prestige), each tier step, running toggles (`togglesRun`: their node efficiencies summed), the relic (capped). */
+/** Building mods (they add up, D-0302): the gold levels (D-0491, never dimmed: they hold no Prestige), each tier step (small, D-0643), running toggles (`togglesRun`: their node efficiencies summed, the bulk), the relic (capped). */
 export function buildingMods(s: GameState, b: BuildingState, act: Record<string, number>, togglesRun: number): number {
   return sumMods(buildingModParts(s, b, act, togglesRun));
 }

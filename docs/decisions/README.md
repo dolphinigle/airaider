@@ -625,4 +625,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0643](D-0643-balancer-notes-a-small-upgrade-effectiveness-is-fine-the-inf.md) | Balancer notes: a small upgrade Effectiveness is fine, the Infirmary near 7 Prestige, the Contracts Office cheaper to get | accepted | designer | 2026-11-15 |
 | [D-0644](D-0644-contracts-office-grows-with-its-upgrades-the-first-water-nee.md) | Contracts Office grows with its upgrades; the first water needs no water; a medium quest has two fights | accepted | designer | 2026-11-15 |
 | [D-0645](D-0645-the-balancer-has-the-final-say-on-the-playtest-s-numbers.md) | The balancer has the final say on the playtest's numbers | accepted | designer | 2026-11-15 |
+| [D-0650](D-0650-tier-steps-read-off-the-tier-toggles-fed-and-switched-like-a-player-the-morale-research-ramp-flattened.md) | The War Room reads its tier steps off the tier; the auto-player buys, feeds and switches toggles; the Morale research ramp flattened | accepted | claude | 2026-11-15 |
 <!-- index:end -->

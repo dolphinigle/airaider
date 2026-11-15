@@ -251,7 +251,7 @@ describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the 
   it('`show research <building>`: the tree by named steps (never "Tier"), each node\'s state marker, effect line, cost and id, the gold row', () => {
     const s = late(), one = show(s, ['work', 'yard']);
     expect(one).toMatch(/WORK YARD · Work Yard · Laborers cut wood here/);
-    expect(one).toMatch(/^\[\^\] Timber Sheds: \+15% output effectiveness · opens Work Boots · ◆3 · 🪙 150 · .*\[ru\d+n2\]$/m);
+    expect(one).toMatch(/^\[\^\] Timber Sheds: \+5% output effectiveness · opens Work Boots · ◆3 · 🪙 150 · .*\[ru\d+n2\]$/m);
     expect(one).toMatch(/^ {4}\[v\] .+ Dig a Well: also draws water$/m);
     expect(one).toMatch(/^ {4}\[\^\] 👤 Extra place: \+1 place \(1 → 2\) · .*\[ru\d+n\d+\]$/m);
     expect(one).toMatch(/^Gold, again and again$/m);
@@ -259,7 +259,7 @@ describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the 
     expect(one).not.toMatch(/Tier|\bT[1-4]\b|seed|no ◆/);
     const mess = show(s, ['mess', 'hall']);
     expect(mess).toMatch(/^ {4}\[#\] .+ Roast Meat: \+2 base Food a merc while meat is in stock · ! no meat yet \(Pasture, Hunter's Lodge, Market 🪙\d+ each\) · after Long Tables$/m);
-    expect(mess).toMatch(/^\[#\] Stone Hall: \+15% Food effectiveness · opens 3 dishes · after Long Tables$/m);
+    expect(mess).toMatch(/^\[#\] Stone Hall: \+5% Food effectiveness · opens 3 dishes · after Long Tables$/m);
   });
 
   it('`look <id>` prints the side panel in its order: name, effect, the before and after, needs, costs, the buy; map, want and upkeep views; a bad word errs', () => {
@@ -271,7 +271,7 @@ describe('the text UI\'s Research (research-screen.md "Text UI": Ready now, the 
     expect(look).toMatch(/^Costs: ◆3 \(free \d+\) · 🪙 150 \(have \d+\)/m);
     expect(look).toMatch(/^Buy: do ru\d+n2$/m);
     const map = show(s, ['map']);
-    expect(map).toMatch(/^🙂 MORALE · next research ◆\d+, each one \+3$/m);
+    expect(map).toMatch(new RegExp(`^🙂 MORALE · next research ◆\\d+, each one \\+${P.prestige.research.moraleStep}$`, 'm'));
     expect(map).toMatch(/└ \[v\] .+ Mess Hall · Food/);
     expect(map).toMatch(/Relic Shelves: every building holds a relic/);
     const want = show(s, ['want', 'morale']);
