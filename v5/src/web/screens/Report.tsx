@@ -9,6 +9,7 @@
 // Everything is read from s.report (the engine wrote it when the week resolved), the week's history lines and engine reads.
 
 import { useState, type ReactNode } from 'react';
+import { faceKey, useSpeakOnShow } from '../voice';
 import type { GameState, Merc, ReportSkillUp, RungPaid, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
 import { NEED_OF, P, RESOURCE_GLYPH, RUNG_GLYPH, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, prestigeBar, reportTalk, rungsPaid, standingAt, type PrestigeBar } from '../../engine/index';
@@ -231,6 +232,8 @@ const TALK_TONE: Partial<Record<string, 'good' | 'bad'>> = { leveled: 'good', sk
 function Talk({ s }: { s: GameState }) {
   const talk = reportTalk(s.report!);
   const card = useUnitCard();
+  const first = talk[0], fm = first ? unitById(s, first.unit) : undefined;
+  useSpeakOnShow(fm, first ? faceKey((first.face as Mood | undefined) ?? TALK_MOOD[first.about ?? ''] ?? 'neutral') : null, `${s.report!.week}:${first?.unit}`); // D-0785
   if (!talk.length) return null;
   return (
     <div className="wr-talk" data-testid="report-talk">{talk.map(t => {

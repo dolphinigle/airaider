@@ -6,6 +6,7 @@
 // keep / pass here). Every number is the run's or an engine read's; every button sends a listed choice.
 
 import { useEffect, useState } from 'react';
+import { faceKey, useSpeakOnShow } from '../voice';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import type { SkillName } from '../../engine/data';
 import { canLevelUp, levelNote, freePens, freeRooms, housingFull, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText } from '../../engine/index';
@@ -117,6 +118,7 @@ function LevelLine({ s, m }: { s: GameState; m: Merc }) {
 function Victor({ s, id, say }: { s: GameState; id: string; say?: string }) {
   const run = s.quest.run!, m = s.roster.mercs.find(x => x.id === id), card = useUnitCard(); // D-0545: the splash opens the card popup
   const name = nameOf(s, id), dead = run.deaths.includes(id), inj = run.injuries[id] ?? [];
+  useSpeakOnShow(m, say ? faceKey(run.result === 'win' ? 'happy' : 'serious') : null, `${id}:${say}`); // D-0785
   const badges: BadgeSpec[] = [
     ...(inj.length ? [{ kind: 'hurt' as const, n: inj.length, tip: ['Injured', ...inj] }] : []),
     ...(m && !dead && canLevelUp(m) ? [{ kind: 'level' as const, tip: ['Can level up'] }] : []),

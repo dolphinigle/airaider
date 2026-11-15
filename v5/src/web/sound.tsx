@@ -1,5 +1,5 @@
 // Sound effects (GUI only; the CLI is silent): every sound is synthesized with the Web Audio API (oscillators, a noise buffer,
-// envelopes), so there are no audio files. The AudioContext starts on the first user gesture (browsers block audio before one).
+// envelopes), so there are no audio files; the one exception is the mercs' recorded voice clips (voiceClip, web/voice.ts, D-0785). The AudioContext starts on the first user gesture (browsers block audio before one).
 // Mute and volume are a per-browser convenience in localStorage. Cosmetic only: nothing here reads or changes game state.
 import { useSyncExternalStore } from 'react';
 
@@ -12,9 +12,9 @@ export interface SfxOpts { k?: number; n?: number; heads?: boolean; rate?: numbe
 
 // ------------------------------------------------------------ prefs (mute, volume)
 
-interface SoundPrefs { muted: boolean; volume: number }
+interface SoundPrefs { muted: boolean; volume: number; voices: boolean }
 const KEY = 'airaider.v5.sound';
-const DEFAULT: SoundPrefs = { muted: false, volume: 0.5 };
+const DEFAULT: SoundPrefs = { muted: false, volume: 0.5, voices: true };
 let prefs: SoundPrefs = (() => {
   try { const s = localStorage.getItem(KEY); return s ? { ...DEFAULT, ...(JSON.parse(s) as Partial<SoundPrefs>) } : DEFAULT; } catch { return DEFAULT; }
 })();
@@ -204,6 +204,38 @@ export function sfx(name: Sfx, o: SfxOpts = {}): void {
   }
 }
 
+// ------------------------------------------------------------ recorded voice clips (D-0785)
+
+const clips = new Map<string, Promise<AudioBuffer | null>>();
+let voiceSrc: AudioBufferSourceNode | null = null, voiceEnd = 0;
+const VOICE_GAIN = 0.85, LATE_S = 1; // a clip that took longer than this to load is stale and stays silent
+
+/** One voice at a time: a clip while another plays is dropped, unless `cut` (it stops the one playing). Missing files stay silent. */
+export function voiceClip(url: string, cut = false): void {
+  if (!ctx || !master || prefs.muted || prefs.volume <= 0 || !prefs.voices) return;
+  if (!cut && ctx.currentTime < voiceEnd) return;
+  const c = ctx, at = c.currentTime;
+  let p = clips.get(url);
+  if (!p) {
+    p = fetch(url).then(r => (r.ok ? r.arrayBuffer() : Promise.reject(new Error(String(r.status))))).then(b => c.decodeAudioData(b)).catch(() => null);
+    clips.set(url, p);
+  }
+  void p.then(buf => {
+    if (!buf || !master || c.currentTime - at > LATE_S || (!cut && c.currentTime < voiceEnd)) return;
+    if (cut && voiceSrc) { try { voiceSrc.stop(); } catch { /* already ended */ } }
+    const src = c.createBufferSource(), g = c.createGain();
+    src.buffer = buf; src.playbackRate.value = vary(0.03); g.gain.value = VOICE_GAIN;
+    src.connect(g).connect(master); src.start();
+    voiceSrc = src; voiceEnd = c.currentTime + buf.duration;
+  });
+}
+/** fetch and decode clips ahead (a quest's squad), so the first line plays on time */
+export function preloadVoice(urls: readonly string[]): void {
+  if (!ctx) return;
+  const c = ctx;
+  for (const u of urls) if (!clips.has(u)) clips.set(u, fetch(u).then(r => (r.ok ? r.arrayBuffer() : Promise.reject(new Error(String(r.status))))).then(b => c.decodeAudioData(b)).catch(() => null));
+}
+
 // ------------------------------------------------------------ wiring: first gesture, button clicks
 
 let installed = false;
@@ -239,6 +271,10 @@ export function SoundControl() {
       <input type="range" className="snd-vol" min={0} max={100} step={5} value={Math.round(p.volume * 100)} aria-label="Volume" data-tip={`Volume\n${Math.round(p.volume * 100)}%`}
         onChange={e => setSoundPrefs({ volume: Number(e.target.value) / 100, muted: false })}
         onPointerUp={() => sfx('click')} onKeyUp={() => sfx('click')} />
+      <button type="button" className="btn small" aria-pressed={!p.voices} aria-label={p.voices ? 'Voices on: turn off' : 'Voices off: turn on'}
+        data-tip={p.voices ? 'Merc voices on\nPress to turn off' : 'Merc voices off\nPress to turn on'} onClick={() => setSoundPrefs({ voices: !p.voices })}>
+        <span>{p.voices ? '🗣' : '🤐'}</span>
+      </button>
     </span>
   );
 }

@@ -186,7 +186,7 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
     archetypes: unitArchetypes(s.seed, m), // D-0619
     // D-0614, D-0622: a merc's greeting is dealt whether it gives the name (about half); a captive has no greeting (D-0613)
     ...(m.captive ? {} : { named: hash(`${key}:named`) % 2 === 0 }),
-    fallback: { name: m.name, persona: m.persona ?? '', archetypes: m.archetypes ?? [], speech: m.speech ?? '', speechExamples: voiceExamples(m), bio: m.backstory, greeting: greetingOf(s, m), work: d.picked.work, battle: d.picked.battle, room: m.wants[0]?.value ?? '' },
+    fallback: { name: m.name, persona: m.persona ?? '', archetypes: m.archetypes ?? [], voice: m.voice ?? m.archetypes?.[0] ?? '', speech: m.speech ?? '', speechExamples: voiceExamples(m), bio: m.backstory, greeting: greetingOf(s, m), work: d.picked.work, battle: d.picked.battle, room: m.wants[0]?.value ?? '' },
   });
 }
 
@@ -360,6 +360,8 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       f('name', nameOf(out.name, 24));
       // D-0619: one or two of the dealt six; the Persona one short line (a closing full stop dropped: it is a phrase)
       f('archetypes', pickN(out.archetypes, req.archetypes.map(a => a.name), 2, 1));
+      // D-0785: the voice set: the one of its taken archetypes that leads how it talks (a taken list that failed its check: any of the six)
+      f('voice', pickOne(out.voice, pickN(out.archetypes, req.archetypes.map(a => a.name), 2, 1) ?? req.archetypes.map(a => a.name)));
       f('persona', line(out.persona, P.ai.personaChars, { min: 4 })?.replace(/\.$/, '') ?? null);
       f('bio', line(out.bio, 140, { min: 8 }));
       if ('speech' in out) f('speech', out.speech === '' ? '' : line(out.speech, 140, { min: 3 }));
@@ -528,6 +530,7 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   if (freeName(s, m.id, ok.name)) m.name = ok.name;
   if (typeof ok.persona === 'string') m.persona = ok.persona;
   if (Array.isArray(ok.archetypes)) m.archetypes = ok.archetypes as string[];
+  if (typeof ok.voice === 'string') m.voice = ok.voice; // D-0785
   if (typeof ok.speech === 'string') m.speech = req.quirk ? `${ok.speech.split(';')[0]!.trim() || 'plain'}; ${req.quirk}` : ok.speech; // D-0548: tone words; quirk
   if (Array.isArray(ok.speechExamples)) m.speechExamples = ok.speechExamples as string[];
   if (typeof ok.speechExample === 'string') m.speechExample = ok.speechExample;

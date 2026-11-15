@@ -5,7 +5,7 @@ import { barkOf, reportTalk, dialogueNodes, ensureDialogue, shortUtterance, spea
 import { eventLine } from '../src/cli/screen';
 import { applyAiText, planRunRequest as planRun, quirkSpeech, recruitRequest, reportRequest } from '../src/engine/text';
 import { unlabel } from '../src/engine/text/ai';
-import { ARCHETYPES } from '../src/engine/roster/archetypes';
+import { ARCHETYPES, voiceSetOf } from '../src/engine/roster/archetypes';
 import { QUIRKS } from '../src/engine/text/atoms';
 import { GOLD_SAMPLES, recruitPrompt } from '../src/ai/prompts/recruit';
 import { P } from '../src/engine/params';
@@ -225,6 +225,21 @@ describe('D-0358 sparse dialogue', () => {
       expect(props.indexOf('archetypes')).toBe(props.indexOf('persona') - 1);
       expect((p.schema as { properties: Record<string, unknown> }).properties.archetypes).toEqual({ type: 'array', items: { type: 'string', enum: r.archetypes.map(a => a.name) }, minItems: 1, maxItems: 2 });
     }
+  });
+  it('D-0785: the recruit call picks the voice set, one of the six, after the Persona; the merc keeps it; voiceSetOf names an E-0293 set for every archetype and gender', () => {
+    for (let seed = 1; seed <= 3; seed++) for (const r of aiRequests(newGame({ seed }))) {
+      if (r.kind !== 'recruit') continue;
+      const p = recruitPrompt(r), props = Object.keys((p.schema as { properties: Record<string, unknown> }).properties);
+      expect(props.indexOf('voice')).toBe(props.indexOf('persona') + 1);
+      expect((p.schema as { properties: Record<string, unknown> }).properties.voice).toEqual({ type: 'string', enum: r.archetypes.map(a => a.name) });
+      expect(p.user).toContain('voice: the one of the archetypes you took that leads how they talk.');
+    }
+    const g = (n: string) => [{ kind: 'gender' as const, name: n }] as never;
+    expect(voiceSetOf({ voice: 'team mom', traits: g('woman') })).toBe('team-mom-dad--woman');
+    expect(voiceSetOf({ archetypes: ['ice queen', 'tsundere'], traits: g('woman') })).toBe('ice-queen--woman');
+    expect(voiceSetOf({ voice: 'knight in shining armor', archetypes: ['nerd'], traits: g('man') })).toBe('knight-in-shining-armor--man');
+    expect(voiceSetOf({ traits: g('man') })).toBeNull();
+    for (const a of ARCHETYPES) for (const gd of a.gender === 'any' ? ['man', 'woman'] : [a.gender]) expect(voiceSetOf({ voice: a.words?.[gd] ?? a.name, traits: g(gd) })).toMatch(/^[a-z0-9-]+--(man|woman)$/);
   });
   it('E-0215 round 5: each recruit call shows two gold greetings and one gold card line, from Personas sharing no archetype with its six, hashed (the same on a rerun), varied', () => {
     const greets = new Set<string>(), forms = (n: string): string[] => { const a = ARCHETYPES.find(x => x.name === n || Object.values(x.words ?? {}).includes(n)); return a ? [a.name, ...Object.values(a.words ?? {})] : [n]; };

@@ -661,4 +661,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0782](D-0782-every-prestige-rung-paid-is-a-big-occasion-in-the-report.md) | Every Prestige rung paid is a big occasion in the report | accepted | designer | 2026-11-16 |
 | [D-0783](D-0783-the-report-s-worker-of-the-week-row-becomes-the-week-at-the-base-strip.md) | The report's Worker of the week row becomes an animated week-at-the-base strip | accepted | designer | 2026-11-16 |
 | [D-0784](D-0784-a-merc-put-in-a-patient-bed-says-its-thanks-line.md) | A merc put in a Patient bed says its thanks line, not its job line | accepted | designer | 2026-11-16 |
+| [D-0785](D-0785-merc-voices-in-the-game-the-recruit-ai-picks-each-merc-s-voi.md) | "Merc voices in the game: the recruit AI picks each merc's voice set; faces, barks and fight beats play its clips" | accepted | designer | 2026-11-16 |
 <!-- index:end -->
