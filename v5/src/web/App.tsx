@@ -19,7 +19,7 @@ import { Jobs } from './screens/Jobs';
 import { Building } from './screens/Building';
 import { Housing } from './screens/Housing';
 import { Roster } from './screens/Roster';
-import { Tray } from './tray/Tray';
+import { EndGroup, Tray } from './tray/Tray';
 import { TrayDragProvider } from './tray/drag';
 import { MercCard } from './screens/Merc';
 import { Unknowns } from './screens/Unknowns';
@@ -199,7 +199,7 @@ export function App() {
   const toNeeds = game.phase === 'plan' && game.screen.name !== 'needs' && cs.some(c => c.cmd.t === 'back' || (c.cmd.t === 'open' && c.cmd.screen === 'needs'));
   const props: ScreenProps = { s: game, cs, send, act, toast, prefs, setPrefs, aiOn: ai.mode !== 'off', aiWait };
   const showRun = game.phase === 'run' || runHold;
-  const trayOn = !showRun && game.phase === 'plan';
+  const trayOn = !showRun && game.phase === 'plan', endC = cs.find(c => c.id === 'end');
   const weekOpen = !showRun && !pull && game.phase === 'plan', keyEv = weekOpen ? keyPending(game) : undefined;
   const View = SCREENS[game.screen.name];
   if (!showRun) runBar.current = null;
@@ -208,7 +208,7 @@ export function App() {
     <UnitCardHost s={showRun ? runBar.current ?? game : game} act={act}>
     <TrayDragProvider s={game} act={act} toast={toast}>
     <div className="app">
-      <TopBar s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}
+      <TopBar week={trayOn && endC ? <EndGroup s={game} end={endC} send={send} wait={aiWait} /> : undefined} s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}
         onMorale={!showRun && toNeeds ? () => { for (const c of needsPath(gameRef.current ?? game) ?? []) act(c.cmd); } : undefined} />
       <main className={`stagewrap${showRun ? '' : ' withres'}${trayOn ? ' withtray' : ''}`}>
         {/* D-0451, D-0452 (E-0123): the resource rail; hidden while the run plays, so the battle takes the full width */}
@@ -220,7 +220,7 @@ export function App() {
             : View ? <View key={`${game.screen.name}:${game.screen.id ?? ""}`} {...props} /> : <Stub {...props} />}
         </div>
         {/* D-0700: the merc panel on the right, mirroring the stock panel (every planning screen; not the run, the reward, the report) */}
-        {trayOn && <Tray s={game} cs={cs} send={send} aiWait={aiWait} />}
+        {trayOn && <Tray s={game} cs={cs} />}
       </main>
       <ToastLayer />
       {barkPop && (() => { const m = game.roster.mercs.find(x => x.id === barkPop.unit); return m ? <div className="barkpop" key={barkPop.n}><SpeechBubble m={m} line={barkPop.line} testid="bark" /></div> : null; })()}

@@ -162,7 +162,7 @@ function MoraleBlock({ s, live, mean, levelCap, lv, onMorale }: { s: GameState; 
     : <div className="tb-block tb-mor" data-testid="morale" tabIndex={0} {...tip(lines)}>{body}</div>;
 }
 
-export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void; onPrestige?: () => void; onMorale?: () => void }) {
+export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, week }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void; onPrestige?: () => void; onMorale?: () => void; week?: ReactNode }) {
   const b = topBar(s), pb = prestigeBar(s), lv = levelSummary(s), live = s.phase === 'plan' || s.phase === 'run';
   const [menu, setMenu] = useState(false);
   // the sticky resource rail sits just under the bar (E-0123)
@@ -186,6 +186,7 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale }:
       {b.terror != null && <Chip icon="⛓" n={b.terror} tone="terror" tip={['Terror', "the thralls' mean"]} />}
       <span className="tb-end">
         {aiBusy > 0 && ai.mode !== 'off' && <span className="sh-busy" {...tip(['AI writing', `${aiBusy} waiting`])}>✍<span className="ai-dots" /></span>}
+        {week /* D-0700: the week's warning chips and End week (the designer: "the END WEEK should be at the TOP BAR") */}
         <span data-testid="settings-btn"><IconBtn icon="⚙" kind="on-dark" tip={['Settings', 'AI writer, AI log, sound, saves']} onClick={() => setMenu(true)} /></span>
       </span>
       <Drawer open={menu} onClose={close} title="Settings" icon="⚙" testid="settings">
