@@ -144,3 +144,5 @@
 .bs-addsl .fig { font: 700 var(--t-sm) var(--mono); text-align: right; white-space: nowrap; }
 .bs-addsl li.sum { font-weight: 700; }
 .bs-addsl small { color: var(--muted); font-size: var(--t-xs); }
+.bs-addsl.does li { grid-template-columns: 3ch minmax(0, 1fr); }
+.bs-addsl.does .fig { font-family: "Game Emoji", var(--mono); }

@@ -10,7 +10,7 @@ import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
-import { OFFICE, PIT, RESOURCE_GLYPH, YARD, officeLines, assignAdd, figText, workNote, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula
+import { OFFICE, PIT, RESOURCE_GLYPH, YARD, officeLines, assignAdd, figText, workNote, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula, workDoes
 } from '../../engine/index';
 import { focusResearch } from '../researchView';
 import { KIND_ICON, buildingImg, byId, findChoice } from '../look';
@@ -47,8 +47,8 @@ const partFig = (p: BuildingKey['parts'][number]): string => (p.kind === 'base' 
  * sum (engine prestigeFormula: tier, the workers' work over its places, the unique bonus).
  */
 function AddsUp({ s, name, k }: { s: GameState; name: string; k: BuildingKey }) {
-  const parts = k.parts.filter(p => Math.abs(p.value) > 1e-9), pf = k.kind === 'prestige' ? prestigeFormula(s, name) : null;
-  if (!parts.length && !pf) return null;
+  const parts = k.parts.filter(p => Math.abs(p.value) > 1e-9), pf = k.kind === 'prestige' ? prestigeFormula(s, name) : null, does = workDoes(s, name);
+  if (!parts.length && !pf && !does) return null;
   return (
     <div className="bs-adds" data-testid="adds-up">
       <b className="bs-addsh">How it adds up</b>
@@ -58,6 +58,7 @@ function AddsUp({ s, name, k }: { s: GameState; name: string; k: BuildingKey }) 
           {pf.parts.map(x => <li key={x.label}><span className="fig">{figText(x.amount)}</span><span>{x.label}<small> {x.how}</small></span></li>)}
         </ul>
       )}
+      {does && <ul className="bs-addsl does" data-testid="adds-does">{does.map((l, i) => <li key={i}><span className="fig" aria-hidden="true">{i === 0 ? RESOURCE_GLYPH.work : ''}</span><span>{l}</span></li>)}</ul>}
       {parts.length > 0 && (
         <ul className="bs-addsl" data-testid="adds-work">
           <li className="sum"><span className="fig">{RESOURCE_GLYPH.work} {figText(k.wp)}</span><span>= base {figText(k.base)} × Effectiveness {k.effMult.toFixed(2)}</span></li>

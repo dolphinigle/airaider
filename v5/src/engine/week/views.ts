@@ -539,3 +539,25 @@ export function costView(s: GameState, c: Cost): CostItem[] {
 
 /** The Training Pit's skill XP a week for each captive in a lesson (D-0428: the Trainers' work at home this week × P.captives.xpPerWp). */
 export const pitXp = (s: GameState): number => Math.round(pitOutput(s) * P.captives.xpPerWp);
+
+/**
+ * The designer, 2026-11-15 ("inn should explain what WP does"; D-0664: a number's rule is shown in the open): what a service
+ * building's work buys, in plain lines both UIs print. The Inn and the Market turn work into the quality star of what turns up
+ * (P.quest.innRows: one row a point of work above 1), never into more of it. null for a building whose work is its own number.
+ */
+export function workDoes(s: GameState, name: string): string[] | null {
+  if (name !== 'Inn' && name !== 'Market') return null;
+  const wp = buildingKey(s, name).wp, rows = P.quest.innRows;
+  const row = Math.max(0, Math.min(rows.length - 1, Math.floor(wp - 1)));
+  const star = (k: number): string => `${1 + Math.floor(k / 2)}${k % 2 ? '½' : ''}★`;
+  const odds = (i: number): string => rows[i]!.map((x, k) => `${star(k)} ${x}%`).join(' · ');
+  const what = name === 'Inn'
+    ? 'One recruit comes each week the Inn is staffed. More work brings better recruits, never more of them.'
+    : "The Trader's work raises the quality of the Unknowns on the stall, never their price or their number.";
+  return [
+    what,
+    `This week's work ${figText(wp)} is row ${row + 1} of ${rows.length}: ${odds(row)}.`,
+    ...(row + 1 < rows.length ? [`At work ${row + 2}, row ${row + 2}: ${odds(row + 1)}.`] : ['This is the best row.']),
+  ];
+}
+

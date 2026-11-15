@@ -6,7 +6,7 @@ import { BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEEDS } from '../../eng
 import {
   P, SHORTAGE_RULE, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
-  unlockedGoods, prestigeBreakdown, prestigeFormula, standingOf, previewWeek, stockView, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
+  unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, stockView, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
   choices, buildingTree, basePlots, tileView,
   assignAdd, buildingKey, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
@@ -136,6 +136,7 @@ const BUILDING: Render = s => {
     ...(note ? [`  ${note}`] : []),
     // buildingKey: the key number this week and last, the workers, the efficiency the week runs at (the GUI tile's tip)
     ...(b.jobs.length || k.kind === 'housing' ? [`  ${k.tip.slice(1).filter(l => l !== k.workText).join(' · ')}`] : []),
+    ...(workDoes(s, b.name) ?? []).map(l => `  ${l}`), // what a service building's work buys (the Inn, the Market)
     ...(() => { const pf = k.kind === 'prestige' ? prestigeFormula(s, b.name) : null; return pf ? [`  Prestige ${r1(pf.total)} = ${pf.parts.map(x => `${r1(x.amount)} ${x.label.toLowerCase()} (${x.how})`).join(' + ')}`] : []; })(), // D-0664
     // E-0039 playtest r2: the Prestige buildings' data text is empty; say what they do
     `  ${def.base.text || (def.category === 'Prestige' ? 'Its Job\'s work adds Prestige held each week.' : '')}${b.theme ? ` · theme "${b.theme.text}"` : ''}`,
