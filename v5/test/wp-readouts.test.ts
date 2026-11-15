@@ -120,6 +120,7 @@ describe('before and after moves the work (D-0505)', () => {
   it('a tier step\'s buy preview carries the work before and after, and says which half moved', () => {
     const s = rich();
     staff(s, 'Mess Hall'); // a production-like building has no work without a worker, so its step has nothing to multiply
+    staff(s, 'Library');   // ... and a Prestige building none either (D-0666); its step raises Effectiveness only, every building alike
     const find = (b: string, key: string) => treeNodes(buildingTree(s, b)).find(n => n.key === key)!;
     const m = previewBuy(s, find('Mess Hall', 't2'));
     expect(m.ok).toBe(true);
@@ -127,9 +128,6 @@ describe('before and after moves the work (D-0505)', () => {
     expect(m.work.after!.eff).toBeGreaterThan(m.work.before!.eff);
     expect(workChange(m)).toMatch(/^work [\d.]+ → [\d.]+ \(effectiveness ×1\.\d\d → ×1\.\d\d\)$/);
     expect(buyPreviewText(m)).toContain(workChange(m));
-    const g = previewBuy(s, find('Garden', 't2'));
-    expect(g.work.after!.base).toBeGreaterThan(g.work.before!.base);   // a Base-raising Prestige building grows its standing
-    expect(workChange(g)).toMatch(/base [\d.]+ → [\d.]+, effectiveness/);
     const lib = previewBuy(s, find('Library', 't2'));
     expect(lib.work.after!.base).toBeCloseTo(lib.work.before!.base);
     expect(workChange(lib)).not.toMatch(/base/);

@@ -1,11 +1,11 @@
 ---
 id: D-0500
 title: A built Prestige building holds a standing base of 0.1 WP unstaffed, a worker adds to it (D-0490 built)
-status: accepted
+status: superseded
 date: 2026-11-10
 decided-by: claude
 supersedes: []
-superseded-by:
+superseded-by: D-0666
 evidence: [E-0161, E-0162]
 sources: []
 ---

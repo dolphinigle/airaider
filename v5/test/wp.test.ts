@@ -104,6 +104,7 @@ describe('a Prestige building holds work and Prestige only through its workers (
   it('holds no Prestige unstaffed; staffed it holds Prestige a point of work x its work, plus its bonus, with no tier part', () => {
     const s = base();
     build(s, 'Garden');
+    for (const e of s.base.prestige.entries) e.cost = 0; // nothing in use, so nothing dims while the base holds no Prestige
     week(s);
     expect(s.base.prestige.sources.Garden ?? 0).toBe(0);
     const m = worker(s, 'Nature', 5);

@@ -284,7 +284,7 @@ export const P = {
       goods: [6, 2] as [number, number],   // D-0426 item 4 (was wood): WP of goods at rung k (a + b k), paid in the base's next cost rung's material (P.base.costMaterials at its top tier; wood at T1)
     },
     // D-0629 (the designer: "for prestige one do comment on WHAT prestige tier it is up. if its unnamed you should name them"): the
-    // company's standing by rungs paid, lowest to highest: [rungs paid at least, name]. Bands from the ladder's pace (buildingPerTier's
+    // company's standing by rungs paid, lowest to highest: [rungs paid at least, name]. Bands from the ladder's pace (E-0260's
     // note: about 25 rungs by week 60 and 37 to 39 by week 120), so the last is reached near the end of a long game. Tuned in play.
     standings: [[0, 'Nobodies'], [1, 'A Name in the Village'], [3, 'Known in the Valley'], [6, 'Talk of the Town'], [10, 'A Respected Company'],
       [14, 'A Famed Company'], [19, 'Renowned Across the Realm'], [25, 'Feared and Honoured'], [31, 'Legends'], [37, 'Living Legends']] as [number, string][],

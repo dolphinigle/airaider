@@ -88,7 +88,7 @@ describe('every building\'s tree (D-0491: roleplaying step names, effect lines f
     expect(treeNodes(farm).some(n => n.key === 'goldlv')).toBe(false); // production: one gold card per good instead
     expect(treeNodes(buildingTree(s, 'Dormitory')).some(n => n.branch === 'gold')).toBe(false);
     for (const b of LANE_BUILDINGS) expect(treeNodes(buildingTree(s, b)).some(n => n.key === 'eff'), b).toBe(false); // D-0491
-    expect(find(buildingTree(s, 'Library'), 't2').line).toBe(`+14.5 ◆ · +${Math.round(P.base.tierStepMod * 100)}% Prestige effectiveness · opens Oil Lamps`);
+    expect(find(buildingTree(s, 'Library'), 't2').line).toBe(`+${Math.round(P.base.tierStepMod * 100)}% Prestige effectiveness · opens Oil Lamps`); // D-0666: no ◆ by itself
     expect(find(buildingTree(s, 'Infirmary'), 'slot1').line).toBe('+1 Patient place (1 → 2)'); // two Jobs: the Job's name stays
   });
 });
