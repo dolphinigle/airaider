@@ -2,7 +2,7 @@
    drawer's pieces. Tokens only (tokens.css); the kit's parts (kit.css) draw the chips, gauges, drawers and toasts. */
 
 /* ---------------------------------------------------------------- the page */
-.app { min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
+.app { min-height: 100vh; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr auto; }
 .stagewrap { max-width: 1600px; width: 100%; margin: 0 auto; padding: var(--s3) max(var(--s4), env(safe-area-inset-left, 0px)) var(--s6); }
 .stagewrap.withres { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--s3); align-items: start; align-content: start; }
 .stagecol { min-width: 0; }
@@ -68,7 +68,7 @@ button.tb-block:hover { background: var(--dark-2); }
 .seed { width: 120px; font: 500 var(--t-md) var(--mono); padding: var(--s1) var(--s2); border: 1px solid var(--edge); border-radius: var(--r); background: var(--panel); color: var(--ink); }
 
 /* ---------------------------------------------------------------- the resource rail (D-0451, D-0452, D-0483, D-0484): a column left of the screen */
-.respanel { position: sticky; top: var(--res-top, 64px); width: 210px; overflow-x: hidden; max-height: calc(100vh - var(--res-top, 64px) - var(--s3)); overflow-y: auto;
+.respanel { position: sticky; top: var(--res-top, 64px); width: 210px; overflow-x: hidden; max-height: calc(100vh - var(--res-top, 64px) - var(--s3) - var(--k-dock-h, 0px)); overflow-y: auto;
   background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1); font-size: var(--t-sm); color: var(--ink); padding: var(--s1) 0; }
 .rp-rows { display: grid; }
 .rp-row { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: var(--s1) var(--s2); align-items: center; padding: 2px var(--s3); min-height: 28px; }

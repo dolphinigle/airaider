@@ -1,0 +1,154 @@
+// The one drag system (D-0700, design/ui-tray.md section 3): a unit picked up from the tray, a Job slot or a squad slot (a click, or a
+// press dragged past 6 px with a ghost face), then dropped on a place (a click, or the release). Pointer events on the window (mouse
+// and touch), so a re-render mid-drag (an AI reply) never loses the drop. Targets are found by the DOM (`[data-drop]`); where a unit
+// may go comes from tray/drops.ts (each target planned on the open screen's listed choices). A refused place is dimmed and its reason
+// is written (the tray head's note while the pointer is over it, a red toast on a drop): never hover-only (D-0637).
+
+import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
+import type { Command, GameEvent, GameState, StepResult } from '../../engine/types';
+import { choices } from '../../engine/index';
+import { unitById } from '../look';
+import { PortraitCard } from '../kit';
+import { dropKey, isSquadAt, planDrop, type DropAt, type Plan } from '../screens/jobdrag';
+import { dropMode, planAll, planSquad, planSquadClick, type DropMode } from './drops';
+
+export type HoldFrom = 'tray' | 'job' | 'squad';
+export interface Hold { unit: string; from: HoldFrom; drag: boolean }
+
+export interface TrayDrag {
+  hold: Hold | null;
+  /** what the open screen's drops are (null: nothing takes a drop here, so a tray click opens the unit card) */
+  mode: DropMode;
+  /** each target's plan for the held unit (dropKey → plan; null: no change) */
+  plans: Map<string, Plan> | null;
+  /** the target under the pointer (its dropKey) */
+  over: string | null;
+  /** a target's drag state while a unit is held: lit (legal), dim (refused), over */
+  state: (at: DropAt) => { lit: boolean; dim: boolean; over: boolean };
+  /** the refusal under the pointer, in the engine's words (the tray head writes it) */
+  overWhy: string | null;
+  pick: (unit: string, from: HoldFrom) => void;
+  put: () => void;
+  /** drop the held unit on a place */
+  drop: (at: DropAt) => void;
+  /** the pointerdown that starts a drag of `unit` (a press without moving is left to the click) */
+  grab: (unit: string, from: HoldFrom) => (e: ReactPointerEvent) => void;
+  /** the board's one click (the coordinator's amendment): add to the squad's next free slot, or take out of it */
+  squadClick: (unit: string) => void;
+}
+
+const Ctx = createContext<TrayDrag | null>(null);
+const NONE: TrayDrag = {
+  hold: null, mode: null, plans: null, over: null, overWhy: null, state: () => ({ lit: false, dim: false, over: false }),
+  pick: () => undefined, put: () => undefined, drop: () => undefined, grab: () => () => undefined, squadClick: () => undefined,
+};
+export const useTrayDrag = (): TrayDrag => useContext(Ctx) ?? NONE;
+
+/** The drop target under a point (the ghost lets the pointer through). */
+function targetAt(x: number, y: number): DropAt | null {
+  const el = (document.elementFromPoint(x, y) as HTMLElement | null)?.closest<HTMLElement>('[data-drop]');
+  if (!el) return null;
+  const d = el.dataset;
+  if (d.drop === 'bench') return 'bench';
+  if (d.drop === 'squad') return { squad: Number(d.i), unit: d.u || undefined };
+  return { building: d.b ?? '', job: Number(d.k), unit: d.u || undefined };
+}
+
+export function TrayDragProvider({ s, act, toast, children }: {
+  s: GameState; act: (cmd: Command) => StepResult | null; toast: (events: GameEvent[]) => void; children?: ReactNode;
+}) {
+  const [hold, setHold] = useState<Hold | null>(null);
+  const [over, setOver] = useState<string | null>(null);
+  const live = useRef(s); live.current = s;
+  const ghost = useRef<HTMLDivElement | null>(null), pos = useRef({ x: 0, y: 0 });
+  const screenKey = `${s.phase}:${s.screen.name}:${s.screen.id ?? ''}:${s.quest.plan.quest ?? ''}`;
+  const mode = useMemo(() => dropMode(s), [s]);
+  const plans = useMemo(() => (hold && mode ? planAll(s, mode, hold.unit) : null), [hold?.unit, s, mode]); // eslint-disable-line react-hooks/exhaustive-deps
+  const put = useCallback(() => { setHold(null); setOver(null); }, []);
+  useEffect(put, [screenKey, put]); // a new screen: nothing stays held
+  useEffect(() => {
+    if (!hold) return;
+    const esc = (e: KeyboardEvent): void => { if (e.key === 'Escape') put(); };
+    window.addEventListener('keydown', esc);
+    return () => window.removeEventListener('keydown', esc);
+  }, [hold, put]);
+
+  /** send a drop's plan; a Job drop off the Job board walks its listed door first (planned again on the live board) and back after */
+  const run = useCallback((plan: Plan, route: Command[], replan?: (g: GameState) => Plan) => {
+    if (!plan) return;
+    if (!plan.ok) { toast([{ t: 'error', text: plan.why }]); return; }
+    let r: StepResult | null = null;
+    for (const c of route) { r = act(c); if (!r) return; }
+    const p = route.length && r && replan ? replan(r.state) : plan, said: GameEvent[] = [];
+    if (p?.ok) {
+      const assigns = p.steps.some(c => c.cmd.t === 'assign'); // a move says where each one went; the tray, who lost a Job
+      for (const c of p.steps) { const x = act(c.cmd); if (!x) break; r = x; if (!assigns || c.cmd.t === 'assign') said.push(...x.events); }
+    }
+    if (route.length && r) { const back = choices(r.state).find(c => c.cmd.t === 'back'); if (back) act(back.cmd); }
+    if (p && !p.ok) toast([{ t: 'error', text: p.why }]); else toast(said);
+  }, [act, toast]);
+
+  // a drop reads the state as it is then (a drag's release runs in a closure from its start)
+  const dropRef = useRef<(at: DropAt, h: Hold) => void>(() => undefined);
+  dropRef.current = (at, h) => {
+    setHold(null); setOver(null);
+    const g = live.current, m = dropMode(g);
+    if (!m) return;
+    if (m.kind === 'squad') { if (at === 'bench' || isSquadAt(at)) run(planSquad(g, h.unit, at), []); return; }
+    if (isSquadAt(at)) return;
+    run(planAll(g, m, h.unit).get(dropKey(at)) ?? null, m.route.map(c => c.cmd), board => planDrop(board, h.unit, at));
+  };
+  const drop = useCallback((at: DropAt) => { if (hold) dropRef.current(at, hold); }, [hold]);
+  const squadClick = useCallback((unit: string) => { put(); run(planSquadClick(live.current, unit), []); }, [put, run]);
+
+  const grab = useCallback((unit: string, from: HoldFrom) => (e: ReactPointerEvent): void => {
+    if (e.button !== 0) return;
+    if (e.pointerType === 'mouse') e.preventDefault(); // no text selection while dragging
+    const id = e.pointerId, x0 = e.clientX, y0 = e.clientY;
+    let dragging = false;
+    const move = (ev: PointerEvent): void => {
+      if (ev.pointerId !== id) return;
+      if (!dragging && Math.hypot(ev.clientX - x0, ev.clientY - y0) < 6) return;
+      if (!dragging) { dragging = true; setHold({ unit, from, drag: true }); }
+      pos.current = { x: ev.clientX, y: ev.clientY };
+      if (ghost.current) ghost.current.style.transform = `translate(${ev.clientX}px, ${ev.clientY}px)`;
+      const at = targetAt(ev.clientX, ev.clientY);
+      setOver(at ? dropKey(at) : null);
+    };
+    const end = (ev: PointerEvent): void => {
+      if (ev.pointerId !== id) return;
+      window.removeEventListener('pointermove', move); window.removeEventListener('pointerup', end); window.removeEventListener('pointercancel', end);
+      if (!dragging) return; // a click: the press's own onClick picks it up
+      const swallow = (c: MouseEvent): void => { c.stopPropagation(); c.preventDefault(); };
+      const stop = (): void => window.removeEventListener('click', swallow, { capture: true });
+      window.addEventListener('click', swallow, { capture: true, once: true }); // the click a drag ends with is not a click
+      window.addEventListener('pointerdown', stop, { capture: true, once: true }); // (no click came): the next press is a new click
+      setTimeout(() => { stop(); window.removeEventListener('pointerdown', stop, { capture: true }); }, 350);
+      const at = ev.type === 'pointerup' ? targetAt(ev.clientX, ev.clientY) : null;
+      if (at) dropRef.current(at, { unit, from, drag: true });
+      else { setHold(null); setOver(null); } // dropped nowhere: it snaps back
+    };
+    window.addEventListener('pointermove', move); window.addEventListener('pointerup', end); window.addEventListener('pointercancel', end);
+  }, []);
+
+  const state = useCallback((at: DropAt) => {
+    if (!hold || !plans) return { lit: false, dim: false, over: false };
+    const k = dropKey(at), p = plans.get(k);
+    return { lit: !!p && p.ok, dim: !!p && !p.ok, over: over === k };
+  }, [hold, plans, over]);
+  const op = over && plans ? plans.get(over) : null;
+  const overWhy = op && !op.ok ? op.why : null;
+
+  const value = useMemo<TrayDrag>(() => ({
+    hold, mode, plans, over, state, overWhy, put, drop, grab, squadClick,
+    pick: (unit, from) => { setOver(null); setHold(h => (h?.unit === unit ? null : { unit, from, drag: false })); },
+  }), [hold, mode, plans, over, state, overWhy, put, drop, grab, squadClick]);
+
+  const m = hold?.drag ? unitById(s, hold.unit) : undefined;
+  return (
+    <Ctx.Provider value={value}>
+      {children}
+      {m && <div className="dragghost tghost" ref={ghost} style={{ transform: `translate(${pos.current.x}px, ${pos.current.y}px)` }} aria-hidden><PortraitCard m={m} size="xs" level={false} /></div>}
+    </Ctx.Provider>
+  );
+}

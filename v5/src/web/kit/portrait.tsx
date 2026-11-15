@@ -138,9 +138,10 @@ export function PortraitCard({ m, size = 'sm', level, stars, badges, bars, keyNu
 // ------------------------------------------------------------ Slot
 
 export type SlotState = 'empty' | 'filled' | 'locked' | 'ghost';
-/** Where a drop lands: a Job slot (its building, the Job's index, the worker in it) or the bench. The same shape as jobdrag.ts's
- * DropAt, written on the slot as Base.tsx's DragSlot did (`data-drop`, `data-b`, `data-k`, `data-u`) for its `targetAt`. */
-export type SlotDrop = { building: string; job: number; unit?: string } | 'bench';
+/** Where a drop lands: a Job slot (its building, the Job's index, the worker in it), a squad slot (its index, the merc in it) or the
+ * bench (the unit tray). The same shape as jobdrag.ts's DropAt, written on the slot (`data-drop`, `data-b`, `data-k`, `data-i`,
+ * `data-u`) for tray/drag.tsx's `targetAt`. */
+export type SlotDrop = { building: string; job: number; unit?: string } | { squad: number; unit?: string } | 'bench';
 
 /**
  * A portrait-sized socket for job, squad, relic, room, seat and trainer slots. Empty: a dashed outline with `+`; filled: its
@@ -155,7 +156,8 @@ export function Slot({ state, size = 'sm', icon, lit, dim, over, held, drop, uni
   const cls = `k-slot ${size} s-${state}${lit ? ' lit' : ''}${dim ? ' dim' : ''}${lit && over ? ' over' : ''}${held ? ' held' : ''}`;
   const data = drop == null ? {} : drop === 'bench'
     ? { 'data-drop': 'bench', 'data-u': unit ?? '' }
-    : { 'data-drop': 'slot', 'data-b': drop.building, 'data-k': drop.job, 'data-u': unit ?? drop.unit ?? '' };
+    : 'squad' in drop ? { 'data-drop': 'squad', 'data-i': drop.squad, 'data-u': unit ?? drop.unit ?? '' }
+      : { 'data-drop': 'slot', 'data-b': drop.building, 'data-k': drop.job, 'data-u': unit ?? drop.unit ?? '' };
   const lines = t ?? (label ? [label] : undefined);
   const inner = state === 'filled' ? children
     : state === 'locked' ? <span className="k-slot-ic" aria-hidden="true">🔒</span>

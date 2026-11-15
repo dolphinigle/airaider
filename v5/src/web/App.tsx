@@ -19,6 +19,8 @@ import { Jobs } from './screens/Jobs';
 import { Building } from './screens/Building';
 import { Housing } from './screens/Housing';
 import { Roster } from './screens/Roster';
+import { Tray } from './tray/Tray';
+import { TrayDragProvider } from './tray/drag';
 import { MercCard } from './screens/Merc';
 import { Unknowns } from './screens/Unknowns';
 import { Needs } from './screens/Needs';
@@ -181,6 +183,7 @@ export function App() {
   else if (!runBar.current) runBar.current = game;
   return (
     <UnitCardHost s={showRun ? runBar.current ?? game : game} act={act}>
+    <TrayDragProvider s={game} act={act} toast={toast}>
     <div className="app">
       <TopBar s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}
         onMorale={!showRun && toNeeds ? () => { for (const c of needsPath(gameRef.current ?? game) ?? []) act(c.cmd); } : undefined} />
@@ -194,6 +197,8 @@ export function App() {
             : View ? <View key={`${game.screen.name}:${game.screen.id ?? ""}`} {...props} /> : <Stub {...props} />}
         </div>
       </main>
+      {/* D-0700: the unit tray, on every planning screen (not the run, the reward, the report) */}
+      {!showRun && game.phase === 'plan' && <Tray s={game} cs={cs} send={send} aiWait={aiWait} />}
       <ToastLayer />
       {barkPop && (() => { const m = game.roster.mercs.find(x => x.id === barkPop.unit); return m ? <div className="barkpop" key={barkPop.n}><SpeechBubble m={m} line={barkPop.line} testid="bark" /></div> : null; })()}
       {pull && <PullScreen s={game} events={pull} onClose={closePull} />}
@@ -202,6 +207,7 @@ export function App() {
       <EventIntro s={game} open={weekOpen && !keyEv && introDone !== introKey} onClose={closeIntro} />{/* D-0547: the week's event card, once a week */}
       <TipLayer />
     </div>
+    </TrayDragProvider>
     </UnitCardHost>
   );
 }

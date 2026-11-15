@@ -1,5 +1,5 @@
-/* Quest board (ui-language.md): the contract posters, the shrunk quest tabs, the roster grid of portrait tiles, the sticky squad
-   bar and the merc Drawer. Tokens only (tokens.css); the kit parts keep their own look (kit.css). */
+/* Quest board (ui-language.md): the contract posters, the shrunk quest tabs, the squad panel (the mercs are the unit tray's cards,
+   D-0700) and the merc Drawer. Tokens only (tokens.css); the kit parts keep their own look (kit.css). */
 
 /* ---------------------------------------------------------------- posters */
 .qb-posters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s4); align-items: stretch; }
@@ -67,45 +67,28 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-qgold span { font-size: var(--i-sm); }
 .qb-qtab .k-ring { grid-area: ring; }
 
-/* ---------------------------------------------------------------- the roster grid */
-.qb-sort { display: flex; align-items: center; justify-content: flex-end; }
-/* the designer, 2026-11-15: the picker's cards at 192 px were too big; 144 here (the token scoped to the grid: the card, the columns and the order badge all read it) */
-.qb-grid { --face-md: 144px; display: grid; grid-template-columns: repeat(auto-fill, minmax(calc(var(--face-md) + var(--s4)), 1fr)); gap: var(--s3) var(--s2); }
-.qb-tile { position: relative; display: grid; justify-items: center; align-content: start; gap: var(--s1); padding: var(--s2) var(--s1); min-width: 0;
-  border: 1px solid transparent; border-radius: var(--r); }
-.qb-tile.on { background: var(--card); border-color: var(--gold); }
-.qb-tile .k-pc { max-width: 100%; }
-.qb-tile.unhealed .k-pc-bars .k-fill { background: var(--bad); }
-.qb-order { position: absolute; left: calc(50% + var(--face-md) / 2 - 14px); top: calc(var(--s2) + var(--face-md) - 20px); z-index: 2; display: grid; place-items: center; min-width: 22px; height: 22px; padding: 0 3px; box-sizing: border-box;
-  border-radius: var(--r-pill); background: var(--dark); color: var(--dark-ink); font: 700 var(--t-xs) var(--mono); }
-.qb-lv { position: absolute; left: calc(50% - 58px); top: calc(var(--s2) - 8px); z-index: 2; padding: 0; border: 0; background: none; cursor: pointer; }
-.qb-lv .k-badge { width: 26px; height: 26px; }
-.qb-lv:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; border-radius: var(--r-pill); }
-.qb-info { position: absolute; right: var(--s1); bottom: var(--s1); width: 28px; height: 28px; padding: 0; display: grid; place-items: center; border: 1px solid var(--hair);
-  border-radius: var(--r-pill); background: var(--panel); color: var(--muted); font: 700 var(--t-md)/1 var(--body); cursor: pointer; opacity: .75; }
-.qb-tile:hover .qb-info, .qb-info:focus-visible { opacity: 1; border-color: var(--edge); }
-.qb-fit { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px; min-height: 22px; padding-right: 24px; padding-left: 24px; }
+/* ---------------------------------------------------------------- the squad panel (D-0700): a light panel under the picked poster */
+/* the designer's 144 ruling: the squad's faces 112 px on a short screen, 144 from 900 tall (the token scoped to the panel) */
+.qb-squad { --face-md: 112px; display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3) var(--s4); padding: var(--s3) var(--s4); background: var(--card);
+  border: 1px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--sh1); }
+@media (min-height: 900px) { .qb-squad { --face-md: 144px; } }
+.qb-slots { display: inline-flex; flex-wrap: wrap; align-items: flex-start; gap: var(--s3); min-width: 0; }
+.qb-slot { position: relative; display: grid; justify-items: center; gap: 2px; width: calc(var(--face-md) + var(--s5)); min-width: 0; }
+.qb-slot .k-slot.s-filled { background: none; border: 0; }
+.qb-sname { max-width: 100%; font: 600 var(--t-sm)/1.2 var(--display); color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qb-slot .k-slot:not(.s-filled) + .qb-sname, .qb-slot.locked .qb-lockwhy { color: var(--muted); }
+.qb-lockwhy { max-width: 100%; font: 600 var(--t-xs)/1.25 var(--body); color: var(--muted); text-align: center; }
+.qb-fit { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px; max-width: 100%; }
 .qb-unhealed { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: var(--r-pill); background: var(--bad-soft); border: 1.5px solid var(--bad);
   color: var(--bad); font: 700 var(--t-sm)/1 var(--body); }
-
-/* ---------------------------------------------------------------- the squad bar */
-.qb-dock { margin: 0 calc(-1 * var(--s4)) calc(-1 * var(--s4)); justify-content: flex-start; }
-.qb-slots { display: inline-flex; align-items: flex-end; gap: var(--s3); }
-.qb-slot { position: relative; display: inline-flex; align-items: center; gap: var(--s1); }
-.qb-slot .k-slot.s-filled { background: none; border: 0; }
-.qb-slot .k-slot:not(.s-filled) { background: var(--dark-2); border-color: var(--dark-muted); }
-.qb-slot .k-slot-ic.plus { color: var(--dark-muted); }
-.qb-dock .k-slot.s-locked { background: var(--dark-track); border-color: var(--dark-2); }
-.qb-place { position: absolute; right: -6px; top: -10px; z-index: 2; } /* D-0583: the place passive chip */
-.qb-front { position: absolute; left: -8px; top: -10px; z-index: 2; font-size: var(--i-md); font-family: "Game Emoji", var(--body); }
-.qb-up { width: 28px; height: 40px; padding: 0; border: 1px solid var(--edge); border-radius: var(--r); background: var(--dark-2); color: var(--dark-ink);
-  font: 700 var(--t-md)/1 var(--body); cursor: pointer; }
-.qb-up:hover { border-color: var(--gold-l); }
+.qb-place { position: absolute; right: 0; top: -10px; z-index: 2; } /* D-0583: the place passive chip */
+.qb-front { position: absolute; left: 0; top: -10px; z-index: 2; font-size: var(--i-md); font-family: "Game Emoji", var(--body); }
+.qb-up { position: absolute; left: 0; top: calc(var(--face-md) / 2 - 20px); z-index: 2; width: 24px; height: 40px; padding: 0; border: 1px solid var(--edge); border-radius: var(--r);
+  background: var(--panel); color: var(--ink); font: 700 var(--t-md)/1 var(--body); cursor: pointer; }
+.qb-up:hover { border-color: var(--gold); }
 .qb-up:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; }
 .qb-sum { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s2); flex: 1 1 auto; min-width: 0; }
-.qb-dock .k-pct { color: var(--dark-ink); }
-.qb-dock .k-rtrack { stroke: var(--dark-track); }
-.qb-dgold { display: inline-flex; align-items: center; gap: var(--s1); font: 700 var(--t-xl)/1 var(--mono); color: var(--gold-l); font-variant-numeric: tabular-nums; }
+.qb-dgold { display: inline-flex; align-items: center; gap: var(--s1); font: 700 var(--t-xl)/1 var(--mono); color: var(--gold); font-variant-numeric: tabular-nums; }
 .qb-verbs { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s2); margin-left: auto; }
 
 /* ---------------------------------------------------------------- the merc Drawer */
@@ -132,12 +115,8 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
   .qb-poster.wide { grid-template-columns: minmax(0, 1fr); }
   .qb-poster.wide .qb-art { grid-column: 1; grid-row: auto; height: 120px; min-height: 0; }
   .qb-poster.wide > :not(.qb-art) { grid-column: 1; }
-  .qb-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2) var(--s1); }
-  .qb-fit { padding-inline: 0 26px; }
-  .qb-info { right: 0; bottom: 0; }
-  .qb-dock { margin: 0 calc(-1 * var(--s3)) calc(-1 * var(--s3)); gap: var(--s2); }
+  .qb-squad { padding: var(--s2); gap: var(--s2); }
   .qb-slots { gap: var(--s2); }
-  .qb-up { width: 24px; }
   .qb-sum { flex: 0 1 auto; }
   .qb-dgold { font-size: var(--t-lg); }
   .qb-dhead { flex-direction: column; align-items: center; }

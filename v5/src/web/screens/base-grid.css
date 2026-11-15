@@ -1,5 +1,5 @@
 /* The Base map (ui-language.md; the designer's "a grid like in loop hero"): square art cells with overlays only on a ground
-   pattern, a slim door dock (left on desktop, a strip above the End-week dock on a phone), the bench strip and the End-week Dock.
+   pattern and a slim door dock (left on desktop, a strip above the unit tray on a phone); the tray (tray/tray.css) holds the units.
    Tokens only (tokens.css); the kit parts keep their own look (kit.css). */
 
 .bscreen { --cell: 192px; gap: var(--s3); padding-bottom: 0; }
@@ -14,14 +14,6 @@
 .bscreen .door { display: inline-grid; padding: 0; border: 0; background: none; box-shadow: none; border-radius: var(--r); }
 .bscreen .door:hover { background: none; }
 .bmain { display: grid; gap: var(--s3); min-width: 0; }
-
-/* the bench: the units with no Job, a drop target that takes a Job away */
-.bbench { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); min-height: 48px; padding: var(--s1) var(--s3); background: var(--card);
-  border: 2px dashed var(--edge); border-radius: var(--r-lg); }
-.bbench .bb-ic { font-size: var(--i-md); line-height: 1; font-family: "Game Emoji", var(--body); }
-.bbench .bb-note { font: 600 var(--t-sm) var(--body); color: var(--muted); }
-.bbench.can { border-color: var(--ok); }
-.bbench.can.over { background: var(--ok-soft); }
 
 /* the map: fixed square cells on the ground, in the base's own order (a building never moves) */
 /* the designer, 2026-11-15: five buildings a row (a cell shrinks, still square, when the window is narrower than five) */
@@ -54,7 +46,7 @@
 .bc-grp > * { pointer-events: auto; }
 .bc-slots .k-slot.xs:not(.s-filled) { --pcs: 40px; background: color-mix(in srgb, var(--panel) 85%, transparent); }
 /* D-0637: a cell's faces (64 px) overlap like a hand of cards, so three and the free slot stay on one row over the art */
-.bc-grp > .dsl-look + .dsl-look > .k-slot { margin-left: -28px; }
+.bc-grp > .k-slot.s-filled + .k-slot.s-filled { margin-left: -28px; }
 .bc-slots .k-slot.xs .k-slot-ic.plus { font: 700 var(--t-sm)/1 var(--mono); color: var(--ink); }
 .bc-job { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: var(--r-pill); background: var(--dark); color: var(--dark-ink);
   font-size: var(--t-xs); line-height: 1; font-family: "Game Emoji", var(--body); }
@@ -91,19 +83,6 @@
 .bpal { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: var(--s3); }
 .bpal .k-node { width: 100%; }
 
-/* the End-week Dock */
-.bdock { margin: 0 calc(-1 * var(--s4)); justify-content: flex-start; }
-.bdock .bd-grp, .bdock .bd-warn { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s2); min-width: 0; }
-.bdock .bd-warn { flex: 1 1 auto; justify-content: flex-end; }
-.bdock .bd-leave { display: inline-flex; }
-/* End week waiting for the planned run's AI call: a small spinner in the button */
-.bdock .bd-spin { display: inline-block; width: 1em; height: 1em; margin-right: .35em; vertical-align: -0.15em; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: bd-spin .8s linear infinite; }
-@keyframes bd-spin { to { transform: rotate(360deg); } }
-@media (prefers-reduced-motion: reduce) { .bdock .bd-spin { animation-duration: 2.4s; } }
-.bdock .bd-leave .k-pc-face { box-shadow: 0 0 0 2px var(--hp-foe-l); }
-.bdock > .btn { margin-left: auto; }
-.bghost .k-pc { filter: drop-shadow(var(--sh2)); }
-
 /* phone (ui-language.md section 8): three cells a row, the doors a strip above the dock */
 @media (max-width: 700px) {
   .bscreen { --cell: auto; }
@@ -119,9 +98,5 @@
   .bc-plaque { overflow: visible; }
   .bc-menu .k-ibtn.sm { --bs: 22px; }
   .bc-menu .k-ibtn.sm::after { content: ""; position: absolute; inset: -9px; } /* a 40px tap target round the 22px glyph (ui-language.md section 8) */
-  .bdock { margin: 0 calc(-1 * var(--s3)); }
-  .bdock .btn.big { padding: var(--s2) var(--s3); font-size: var(--t-md); order: 1; }
-  .bdock .bd-warn { order: 2; flex-basis: 100%; justify-content: flex-start; }
 }
 
-.dsl-look { display: contents; }
