@@ -41,4 +41,4 @@ The designer (2026-11-16, verbatim): **"ok pls record two options: one, we recor
 
 - Either way: a voice and direction field per merc, an audio cache in the save or on disk, and an AI-voice disclosure for players (OpenAI's usage policy; Steam's AI disclosure).
 - Option 1's voice need not match the text (the designer's ruling above). Option 2 would voice every merc's own words.
-- Option 1 chosen for now. The service stays OpenAI unless E-0292 finds a clearly better one.
+- Option 1 chosen for now. **The service: OpenAI `gpt-realtime-2.1-mini`.** E-0292 found three services that rank higher on a blind leaderboard and design voices; the designer, after hearing one voice directed as many characters (E-0291), verbatim: "ok lets keep using openai for now then." With 10 stock voices the base voice sets the gender (direction moved pace, energy and some pitch, never gender), so each set's voice is picked from its gender's voices and its direction does the rest.

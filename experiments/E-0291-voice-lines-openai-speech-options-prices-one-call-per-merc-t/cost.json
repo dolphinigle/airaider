@@ -598,5 +598,101 @@
   "id": "c-verse-woman",
   "secs": 8,
   "usd": 0.0041576
+ },
+ {
+  "when": "2026-11-15T17:40:26.334Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-orc-man-gentlegiant",
+  "secs": 10.15,
+  "usd": 0.004769799999999999
+ },
+ {
+  "when": "2026-11-15T17:40:29.291Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-human-man-tsundere",
+  "secs": 8.65,
+  "usd": 0.003988
+ },
+ {
+  "when": "2026-11-15T17:40:33.570Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-elf-man-aloofprince",
+  "secs": 11.55,
+  "usd": 0.0056592
+ },
+ {
+  "when": "2026-11-15T17:40:36.955Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-catkin-man-genki",
+  "secs": 7.25,
+  "usd": 0.003761
+ },
+ {
+  "when": "2026-11-15T17:40:41.343Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-dragonkin-man-bloodknight",
+  "secs": 17.3,
+  "usd": 0.007655
+ },
+ {
+  "when": "2026-11-15T17:40:44.415Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-wolfkin-man-laidback",
+  "secs": 9.85,
+  "usd": 0.004513
+ },
+ {
+  "when": "2026-11-15T17:40:47.333Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-catkin-woman-shy",
+  "secs": 8.25,
+  "usd": 0.003873
+ },
+ {
+  "when": "2026-11-15T17:40:51.425Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-elf-woman-icequeen",
+  "secs": 8.3,
+  "usd": 0.0045362
+ },
+ {
+  "when": "2026-11-15T17:40:54.445Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-orc-woman-bruiser",
+  "secs": 9.3,
+  "usd": 0.004281
+ },
+ {
+  "when": "2026-11-15T17:40:58.118Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-human-woman-oneesan",
+  "secs": 10,
+  "usd": 0.0048328
+ },
+ {
+  "when": "2026-11-15T17:41:01.168Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-dragonkin-woman-ojou",
+  "secs": 11.6,
+  "usd": 0.0052232
+ },
+ {
+  "when": "2026-11-15T17:41:04.265Z",
+  "route": "rt",
+  "model": "gpt-realtime-2.1-mini",
+  "id": "c2-wolfkin-woman-genki",
+  "secs": 7.4,
+  "usd": 0.0037244
  }
 ]
