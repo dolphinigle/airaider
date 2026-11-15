@@ -95,7 +95,7 @@
 .wr-spot-c img { height: 140px; width: 186px; object-fit: contain; object-position: center bottom; }
 .wr-spot-c figcaption { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--s1); font-size: var(--t-sm); }
 
-.wr-work { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: var(--s3); }
+.wr-work { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--s3); }
 .wr-btile { position: relative; display: block; aspect-ratio: 4 / 3; border-radius: var(--r-lg); overflow: hidden; background: var(--dark);
   border: 1px solid var(--edge); box-shadow: var(--sh1); }
 .wr-btile.quiet { opacity: .7; }
@@ -106,6 +106,8 @@
 .wr-bfoot { position: absolute; left: 0; right: 0; bottom: 0; display: grid; gap: var(--s1); padding: var(--s1) var(--s2) var(--s2);
   background: linear-gradient(to top, color-mix(in srgb, var(--dark) 92%, transparent) 55%, transparent); }
 .wr-faces { display: flex; flex-wrap: wrap; gap: 2px; }
+/* D-0637: three or more faces overlap like a hand of cards, so a crowded tile keeps one row of the bigger faces */
+.wr-faces:has(> :nth-child(3)) > * + * { margin-left: -24px; }
 .wr-who { font: 600 var(--t-xs) var(--body); color: var(--dark-ink); }
 .wr-bname { font: 600 var(--t-sm) var(--display); color: var(--dark-ink); }
 

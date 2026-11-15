@@ -69,13 +69,13 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 
 /* ---------------------------------------------------------------- the roster grid */
 .qb-sort { display: flex; align-items: center; justify-content: flex-end; }
-.qb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); gap: var(--s3) var(--s2); }
+.qb-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(calc(var(--face-md) + var(--s4)), 1fr)); gap: var(--s3) var(--s2); }
 .qb-tile { position: relative; display: grid; justify-items: center; align-content: start; gap: var(--s1); padding: var(--s2) var(--s1); min-width: 0;
   border: 1px solid transparent; border-radius: var(--r); }
 .qb-tile.on { background: var(--card); border-color: var(--gold); }
 .qb-tile .k-pc { max-width: 100%; }
 .qb-tile.unhealed .k-pc-bars .k-fill { background: var(--bad); }
-.qb-order { position: absolute; left: calc(50% + 34px); top: calc(var(--s2) + 76px); z-index: 2; display: grid; place-items: center; min-width: 22px; height: 22px; padding: 0 3px; box-sizing: border-box;
+.qb-order { position: absolute; left: calc(50% + var(--face-md) / 2 - 14px); top: calc(var(--s2) + var(--face-md) - 20px); z-index: 2; display: grid; place-items: center; min-width: 22px; height: 22px; padding: 0 3px; box-sizing: border-box;
   border-radius: var(--r-pill); background: var(--dark); color: var(--dark-ink); font: 700 var(--t-xs) var(--mono); }
 .qb-lv { position: absolute; left: calc(50% - 58px); top: calc(var(--s2) - 8px); z-index: 2; padding: 0; border: 0; background: none; cursor: pointer; }
 .qb-lv .k-badge { width: 26px; height: 26px; }

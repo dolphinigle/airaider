@@ -11,7 +11,7 @@
 .run .r-ctl { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s2); margin-left: auto; }
 
 /* the path bar: NodeChips joined by a line (green once passed), the squad's token over the node it stands on */
-.run .r-path { display: flex; align-items: center; gap: var(--s4); padding-top: var(--s6); flex: 1 1 auto; justify-content: center; }
+.run .r-path { display: flex; align-items: center; gap: var(--s4); padding-top: calc(44px + var(--s3)); flex: 1 1 auto; justify-content: center; }
 .run .r-node { position: relative; display: inline-grid; place-items: center; }
 .run .r-node + .r-node::before { content: ''; position: absolute; right: 100%; top: 50%; width: var(--s4); height: 2px; margin-top: -1px; background: var(--edge); }
 .run .r-node.done + .r-node::before { background: var(--ok); }
@@ -63,7 +63,7 @@
 /* ---------------------------------------------------------------- phone */
 @media (max-width: 700px) {
   .run .r-top { gap: var(--s2); }
-  .run .r-path { order: 3; flex-basis: 100%; gap: var(--s3); padding-top: var(--s6); }
+  .run .r-path { order: 3; flex-basis: 100%; gap: var(--s3); padding-top: calc(44px + var(--s3)); }
   .run .r-node + .r-node::before { width: var(--s3); }
   .run .r-ctl { margin-left: 0; }
   .run .qstage { margin-inline: calc(-1 * var(--s4)); border-radius: 0; border-inline: 0; height: 280px; --sh: 100px; }
