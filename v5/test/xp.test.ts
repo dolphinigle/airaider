@@ -16,7 +16,7 @@ describe('D-0390: the merc XP bar', () => {
     m.level = 4; m.morale = moraleFor(9); m.moraleLevel = 9;
     weeklyXp(s, trainee(m, 100), false, []); // 2,000 XP offered
     expect(m.xp).toBe(xpToNext(m));
-    expect(P.roster.xpToNext[4]).toBe(68);
+    expect(P.roster.xpToNext[4]).toBe(78); // D-0711: 68 x 1.15
     weeklyXp(s, trainee(m, 100), false, []);
     expect(m.xp).toBe(68);
     expect(canLevelUp(m)).toBe(true);

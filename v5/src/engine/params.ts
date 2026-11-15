@@ -304,8 +304,9 @@ export const P = {
   roster: {
     maxLevel: 20,            // D-0291
     metWeeks: 3,             // D-0605: a met Stranger waits this many weeks (the week it is met and two more), then leaves at the week's end
-    // balance.md: XP to go from L to L+1 (index L) = 20 + 10(L − 1) + 2(L − 1)²; 6,308 from Lv 1 to 20
-    xpToNext: [0, 20, 32, 48, 68, 92, 120, 152, 188, 228, 272, 320, 372, 428, 488, 552, 620, 692, 768, 848],
+    // balance.md: XP to go from L to L+1 (index L) = 20 + 10(L − 1) + 2(L − 1)², x 1.15 from Lv 2 (D-0711); 7,251 from Lv 1 to 20 (was 6,308)
+    // D-0711 (designer: "lower XP numbers across board after level 2 a bit"): every step from Lv 2 up costs 15% more than the formula (Lv 1 to 2 stays 20)
+    xpToNext: [0, 20, 37, 55, 78, 106, 138, 175, 216, 262, 313, 368, 428, 492, 561, 635, 713, 796, 883, 975],
     workXp: 15,              // BT-007 / E-0102: 10 -> 15 (x1.5 with questXp and traineeXp: once Morale is no longer the wall the XP numbers pace the levels; mean level at week 20 3.6 -> 4.0 over 8 seeds, Morale-walled share 9 -> 11% over the first 60 weeks). balance.md: merc XP a week of home work, × (1 + workXpPerLevel × (L − 1))
     workXpPerLevel: 0.05,    // E-0039 r2: half quest XP's rise (home mercs ran 4–5 levels behind their Morale at a flat 10; 0.1 walled half the mercs on Morale late)
     traineeXp: 30,           // E-0102: x1.5 with workXp; balance.md: merc XP a week in the Trainee Job (mercs.md Open details: scaled by the training building's output)
