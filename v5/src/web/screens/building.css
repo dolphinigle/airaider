@@ -135,3 +135,12 @@
 .bs-work b { font-family: var(--mono); }
 .bs-wsplit { color: var(--muted); }
 .bs-note { margin: var(--s1) 0 0; font-size: var(--t-sm); color: var(--muted); }
+/* D-0664: how the number adds up, in the open (the work's parts, a Prestige building's sum) */
+.bs-adds { margin-top: var(--s2); padding: var(--s2) var(--s3); background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r); display: grid; gap: var(--s1); }
+.bs-addsh { font: 700 var(--t-xs) var(--body); letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+.bs-addsl { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; font-size: var(--t-sm); }
+.bs-addsl + .bs-addsl { margin-top: var(--s1); padding-top: var(--s1); border-top: 1px solid var(--hair); }
+.bs-addsl li { display: grid; grid-template-columns: 7ch minmax(0, 1fr); gap: var(--s2); align-items: baseline; color: var(--ink); }
+.bs-addsl .fig { font: 700 var(--t-sm) var(--mono); text-align: right; white-space: nowrap; }
+.bs-addsl li.sum { font-weight: 700; }
+.bs-addsl small { color: var(--muted); font-size: var(--t-xs); }

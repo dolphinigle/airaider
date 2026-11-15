@@ -12,7 +12,7 @@ import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportXp, 
 import { weekNotes } from './notes';
 import { consumeNeeds, isConsumed, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { autoLevelUps, canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
-import { BASIC_NEEDS, GOODS, NEED_BUILDING, type LeaveNeed } from '../data';
+import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, type LeaveNeed } from '../data';
 import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary, usedAt } from '../stock';
 import { needFree } from '../events/read';
 import { calendarView, type CalendarView } from '../calendar';
@@ -81,6 +81,22 @@ export function previewWeek(s: GameState): WeekPreview {
       good, before: s.stock[good] ?? 0, made: f.made, used: f.used, net: f.made - f.used, after: projected.stock[good] ?? 0,
     })),
   };
+}
+
+/**
+ * D-0664 (the designer: "need to be able to see formula for things"): a Prestige building's ◆ this week as its sum, each part with
+ * how it is counted, in words both UIs print in the open. null for another building or one that holds none this week.
+ */
+export function prestigeFormula(s: GameState, name: string): { total: number; parts: { label: string; amount: number; how: string }[] } | null {
+  const d = previewWeek(s).prestige.details[name], j = JOBS[name]?.[0];
+  if (!d || !j) return null;
+  const pr = P.prestige, max = j.max ?? 1, how: Record<string, string> = {
+    tier: `${pr.buildingPerTier} a tier it runs at, while someone works here`,
+    work: `${pr.buildingPerW} × this building's work ÷ its ${max} ${j.name} place${max === 1 ? '' : 's'}`,
+    bonus: 'its unique bonus, never more than the rest',
+  };
+  const parts = d.filter(x => x.amount > 1e-9 || x.id !== 'bonus').map(x => ({ label: x.id === 'tier' ? 'Tier' : x.name, amount: x.amount, how: how[x.id] ?? '' }));
+  return { total: d.reduce((a, x) => a + x.amount, 0), parts };
 }
 
 /** D-0353: the held snapshot and expected sources from the same simulation as Stock. */

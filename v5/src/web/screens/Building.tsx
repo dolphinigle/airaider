@@ -10,7 +10,8 @@ import { useRef, useState } from 'react';
 import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
-import { OFFICE, PIT, RESOURCE_GLYPH, YARD, officeLines, assignAdd, figText, workNote, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf } from '../../engine/index';
+import { OFFICE, PIT, RESOURCE_GLYPH, YARD, officeLines, assignAdd, figText, workNote, buildingKey, captiveLesson, goodGlyph, penCap, pitSeatsFree, pitStudents, pitXp, buildingTree, laneOf, skillGlyph, treeOf, prestigeFormula
+} from '../../engine/index';
 import { focusResearch } from '../researchView';
 import { KIND_ICON, buildingImg, byId, findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
@@ -36,6 +37,36 @@ const keyMax = (a: number, b: number): number => Math.max(1, a, b) * 1.25;
 
 /** A good stopped for want of an input, in game words ('🍚 gruel needs 🌾 grain'): buildingKey's blocked. */
 const blockedLine = (x: BuildingKey['blocked'][number]): string => `${x.icon} ${x.good} needs ${x.needs.map((g, i) => `${x.icons[i]} ${g}`).join(' and ')}`;
+
+/** A work part's figure as the screens write it: a base part in work, an Effectiveness part in percent, a Prestige dim as a factor. */
+const partFig = (p: BuildingKey['parts'][number]): string => (p.kind === 'base' ? (p.value < 0 ? '−' + figText(-p.value) : '+' + figText(p.value)) : p.label === 'Prestige short' ? '×' + p.value.toFixed(2) : (p.value < 0 ? '−' : '+') + Math.round(Math.abs(p.value) * 100) + '%');
+
+/**
+ * D-0664 (the designer: "need to be able to see formula for things", D-0637: nothing needed sits in a hover tip): how the building's
+ * number adds up, in the open: its work as base × Effectiveness with every part that makes them, and a Prestige building's ◆ as its
+ * sum (engine prestigeFormula: tier, the workers' work over its places, the unique bonus).
+ */
+function AddsUp({ s, name, k }: { s: GameState; name: string; k: BuildingKey }) {
+  const parts = k.parts.filter(p => Math.abs(p.value) > 1e-9), pf = k.kind === 'prestige' ? prestigeFormula(s, name) : null;
+  if (!parts.length && !pf) return null;
+  return (
+    <div className="bs-adds" data-testid="adds-up">
+      <b className="bs-addsh">How it adds up</b>
+      {pf && (
+        <ul className="bs-addsl" data-testid="adds-prestige">
+          <li className="sum"><span className="fig">{RESOURCE_GLYPH.prestige} {figText(pf.total)}</span><span>= {pf.parts.map(x => figText(x.amount)).join(' + ')}</span></li>
+          {pf.parts.map(x => <li key={x.label}><span className="fig">{figText(x.amount)}</span><span>{x.label}<small> {x.how}</small></span></li>)}
+        </ul>
+      )}
+      {parts.length > 0 && (
+        <ul className="bs-addsl" data-testid="adds-work">
+          <li className="sum"><span className="fig">{RESOURCE_GLYPH.work} {figText(k.wp)}</span><span>= base {figText(k.base)} × Effectiveness {k.effMult.toFixed(2)}</span></li>
+          {parts.map((p, i) => <li key={i}><span className="fig">{partFig(p)}</span><span>{p.label}<small> {p.source}</small></span></li>)}
+        </ul>
+      )}
+    </div>
+  );
+}
 
 /** The one key number (ui-language.md section 6) in big type over its Gauge: last week filled, this week's projection as the ghost. */
 function KeyNumber({ s, name, cs }: { s: GameState; name: string; cs: Choice[] }) {
@@ -65,6 +96,7 @@ function KeyNumber({ s, name, cs }: { s: GameState; name: string; cs: Choice[] }
         </div>
       )}
       {note && <p className="bs-note" data-testid="work-note">{note}</p>}
+      {k.kind !== 'housing' && k.kind !== 'none' && <AddsUp s={s} name={name} k={k} />}
       {k.kind === 'goods' && k.goods.length > 1 && (
         <div className="bs-goods">{k.goods.map(g => <Chip key={g.good} size="sm" icon={<GoodIcon good={g.good} />} n={g.units} tip={[g.good, `this week ${num(g.units)}`, `last week ${num(g.last)}`]} />)}</div>
       )}
