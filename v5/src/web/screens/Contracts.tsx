@@ -14,6 +14,7 @@ import { GoodIcon } from '../GoodIcon';
 import { StarRow } from '../icons';
 import { ChoiceBtn } from '../ui';
 import { Badge, Chip, Gauge, IconBtn, NodeCard, Pips, PortraitCard, ScreenHead, Slot, tip, type NodeState } from '../kit';
+import { WorkDoes } from './common';
 import { Rest, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import './training.css';
@@ -151,6 +152,7 @@ export function Contracts({ s, cs, send }: ScreenProps) {
     <section className="screen ct" data-testid="contracts">
       <ScreenHead title="Contracts Office" cs={cs} send={send} right={<Head s={s} />} />
       <div className="ct-tiers" data-testid="office-tiers">{officeLines(s).map(l => <p key={l} className="note">{l}</p>)}</div>
+      <WorkDoes s={s} name={OFFICE} />
       {c.closed && <p className="ct-closed" data-testid="closed">📜 {c.closed}</p>}
       <div className="ct-board">{c.offers.map((o, i) => <Notice key={o.id} s={s} cs={cs} send={send} o={o} n={i + 1} />)}</div>
       <Rest cs={cs} send={send} handled={['offer', 'declineOffer', 'cancelLoan', 'open']} />
