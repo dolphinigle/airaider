@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, bannerLines, choices, goodsView, healFeeText, isHalt, levelNote, levelSummary, moraleArrowText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
+import { NEED_OF, P, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, isHalt, levelNote, levelSummary, moraleArrowText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
 import { BUILDINGS, JOBS } from '../engine/data';
 import { r1, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
@@ -115,6 +115,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
       resultLine(s),
       `Week ${r.week} report${r.quest ? ` · quest: ${r.quest.title} (${r.quest.outcome})` : ' · no quest'}`,
       ...(r.events?.length ? [`  Events this week: ${r.events.join(', ')}`] : []),
+      ...(innResult(s) ? [`  ${innResult(s)!.line}${innResult(s)!.came.map(t => ` [${ticketShown(t)}]`).join('')}`] : []), // the Inn's result (the designer's note)
       ...xpLines(s),
       ...reportTalk(r).map(t => `  ${t.about === 'held' ? '! ' : ''}"${t.line}" (${unitName(s, t.unit)}${t.face ? `, ${t.face}` : ''}${t.why ? `: ${t.why}` : ''})`), // D-0590: one dialogue block, the reason after the name; D-0607: a held level-up marked "!"
       ...(r.heldMore?.length ? [`  ! ${r.heldMore.length} more held by Morale: ${r.heldMore.map(id => unitName(s, id)).join(', ')}`] : []), // D-0607: past the two who speak
