@@ -8,7 +8,7 @@ import {
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, stockView, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
-  choices, buildingTree, basePlots, tileView,
+  choices, buildingTree, basePlots, tileView, healFeeText,
   assignAdd, buildingKey, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
@@ -33,6 +33,7 @@ const singleJob = (b: BuildingState): boolean => (JOBS[b.name]?.length ?? 0) ===
  */
 function workerText(s: GameState, b: BuildingState, k: number, id: string, gone: Set<string>): string {
   const def = JOBS[b.name]![k]!, m = unit(s, id), off = gone.has(id) ? ' (away)' : '';
+  if (m && def.kind === 'patient') return `${m.name} · ${m.injuries[0] ? `${m.injuries[0].name}, ${healFeeText(s, m)}` : 'healed'}${off}`; // D-0662: the fee in the open
   if (!m || !def.skill) return `${m?.name ?? id}${off}`;
   const lv = r1(trainedLevel(m, def.skill)), eff = r1(effLevel(m, def.skill));
   const wp = def.kind === 'worker' && !off ? ` · ${r1(jobOutput(s, id, b.name, k))} WP` : ''; // an away worker adds nothing this week

@@ -93,7 +93,9 @@ export function EndWeekConfirm({ s, cs, send, act, onConfirm, onClose }: Pick<Sc
             </span>
             {gold.income !== 0 && <Chip size="sm" icon="💰" text={`income ${signed(gold.income)}`} tone="gold" tip={['Income at home this week', 'loans and home work; quest pay comes on top']} />}
             <Chip size="sm" icon="👛" text={`wages −${num(gold.wages)}`} tone={gold.after < 0 ? 'bad' : 'plain'} tip={['Wages paid at End week']} />
+            {gold.treatment > 0 && <Chip size="sm" icon="🩹" text={`treatment −${num(gold.treatment)}`} tone="plain" tip={['Treatment fees', 'injuries healed in the Infirmary this week']} />}
           </div>
+          {gold.treatShort.map(x => <div key={x} className="ew-gold ew-short" data-testid="ew-treat-short"><span aria-hidden="true">🩹</span> {x}</div>)}
           <div className="ew-gold" data-testid="ew-prestige">
             <span className="ew-key" {...tip(['Prestige held after this week', `${num(w.prestige.before)} → ${num(w.prestige.after)}`])}>
               <span aria-hidden="true">{RESOURCE_GLYPH.prestige}</span> {num(w.prestige.before)} → <b>{num(w.prestige.after)}</b>

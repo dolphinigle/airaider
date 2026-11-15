@@ -26,8 +26,9 @@ export interface EndWeekSummary {
   idle: number;                  // units in the Idle lane
   warnings: PlanWarning[];       // the Week plan's warnings, as listed there
   calendar: string;              // the Week plan's season line (a forecast warning's tip)
-  /** previewWeek's gold: before, after and change (wages paid); `income` is the change with the wages put back (quest pay not counted) */
-  gold: { before: number; after: number; change: number; wages: number; income: number };
+  /** previewWeek's gold: before, after and change (wages and treatment paid); `income` is the change with those put back (quest pay not counted);
+   *  D-0662: `treatment` the fees the week's heals pay, `treatShort` the heals left unpaid (their lines) */
+  gold: { before: number; after: number; change: number; wages: number; income: number; treatment: number; treatShort: string[] };
   /** The designer, 2026-11-15 ("quest should get its own thing too eg what the rewards are"): this week's quest, or null when none is
    *  planned: its pay, the finds on its path (as data and in words), the squad's estimated odds and risks. `full`: the squad is filled
    *  (an unfilled squad means no quest runs). */
@@ -67,7 +68,7 @@ export function endWeekSummary(s: GameState): EndWeekSummary {
   return {
     quest,
     lanes, idle: plan.counts.idle, warnings: plan.warnings, calendar: plan.calendar, goods,
-    gold: { before: e.gold.before, after: e.gold.after, change: e.gold.change, wages: e.wages, income: e.gold.change + e.wages },
+    gold: { before: e.gold.before, after: e.gold.after, change: e.gold.change, wages: e.wages, income: e.gold.change + e.wages + e.treatment, treatment: e.treatment, treatShort: e.treatShort },
     prestige: { before: e.prestige.before, after: e.prestige.held, change: e.prestige.change, dims: e.prestige.dims },
   };
 }

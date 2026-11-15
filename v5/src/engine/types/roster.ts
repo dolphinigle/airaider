@@ -209,7 +209,7 @@ export type RosterEvent =
   // name and AI flavor line as they stand now; `detail` what it was when found (the line to show once it is gone)
   | { t: 'find'; at: FindAt; kind: FindKind; star: number; ref: string; headline: string; detail: string; text: string }
   | { t: 'hire' | 'keep' | 'pass' | 'dismiss' | 'death' | 'leave' | 'enthrall'; unit: string; text: string } // D-0426: 'leave', a merc gone over Food
-  | { t: 'injury'; unit: string; injury: string; healed?: boolean; text: string }
+  | { t: 'injury'; unit: string; injury: string; healed?: boolean; fee?: number; short?: number; text: string } // D-0662: a heal's treatment fee; `short`: ready to heal, the fee unpaid (healed false)
   | { t: 'wage'; amount: number; gold: number; text: string }
   | { t: 'forge'; material: string; relic: string; expected: number; craftsmanship: number; text: string }
   | { t: 'skillUp'; unit: string; skill: string; level: number; text: string }

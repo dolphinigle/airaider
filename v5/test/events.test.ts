@@ -428,6 +428,7 @@ describe('D-0406: Market and Inn events', () => {
   it('Visiting Surgeon: the Infirmary heals ×2', () => {
     const heal = (event?: string): number => { // injury work points put in this week, across the injuries (a healed one counts whole)
       const s = newGame({ seed: 3 });
+      s.gold = 1e6; // D-0662: the treatment fees paid, so the heals measure the work alone
       s.base.buildings.Infirmary = makeBuilding('Infirmary', 6);
       const [doc, pat] = s.roster.mercs as [Merc, Merc];
       pat.level = 20;

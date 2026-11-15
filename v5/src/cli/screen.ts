@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, bannerLines, choices, goodsView, isHalt, levelNote, levelSummary, moraleArrowText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
+import { NEED_OF, P, bannerLines, choices, goodsView, healFeeText, isHalt, levelNote, levelSummary, moraleArrowText, prestigeBar, rationView, reportTalk, topBar } from '../engine/index';
 import { BUILDINGS, JOBS } from '../engine/data';
 import { r1, unitName, type Render } from './screens/common';
 import { BASE_SCREENS } from './screens/base';
@@ -52,7 +52,7 @@ function effectOf(s: GameState, building: string, w?: { unit: string; note?: str
   if (w?.note === 'patient') { // E-0039 playtest r3: a Patient read "serves Medicine"; show the healing left (D-0305, balance.md)
     const m = s.roster.mercs.find(u => u.id === w.unit), inj = m?.injuries[0];
     if (!m || !inj) return 'healed';
-    return `heals ${inj.name} ${r1(inj.wp)}/${P.roster.healWpBase + P.roster.healWpPerLevel * m.level} WP (${m.injuries.length} injur${m.injuries.length > 1 ? 'ies' : 'y'} left)`;
+    return `heals ${inj.name} ${r1(inj.wp)}/${P.roster.healWpBase + P.roster.healWpPerLevel * m.level} WP (${m.injuries.length} injur${m.injuries.length > 1 ? 'ies' : 'y'} left; ${healFeeText(s, m)})`; // D-0662
   }
   // E-0043 playtest r9: a Trainee's line read "trains the Trainees" (the Trainer's words); the GUI says "training" (text parity)
   if (w?.note === 'lesson') return `learns ${w.skill} (its XP shows in the week's XP lines)`; // D-0405
@@ -122,7 +122,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
       `  Made: ${Object.entries(r.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'} · Used: ${Object.entries(r.used).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`,
       ...(r.net ? [`  Stock this week: ${Object.entries(r.net).filter(([, n]) => Math.abs(n) >= 0.05).sort((a, b) => a[1] - b[1]).map(([g, n]) => `${g} ${n > 0 ? '+' : '−'}${r1(Math.abs(n))}`).join(', ') || 'no change'}`] : []),
       `  Morale: ${r.morale.map(m => `${unitName(s, m.unit)} ${moraleArrowText(m.before, m.after)} (Lv${m.level})`).join(', ')}`,
-      `  Wages ${r.wages} · Prestige ${r.prestige.held} (${r.prestige.inUse} in use, ${r.prestige.held - r.prestige.inUse} free)`,
+      `  Wages ${r.wages}${r.treatment ? ` · Treatment ${r.treatment}` : ''} · Prestige ${r.prestige.held} (${r.prestige.inUse} in use, ${r.prestige.held - r.prestige.inUse} free)`,
       ...r.lines.map(l => '  ' + l),
     ];
   },
