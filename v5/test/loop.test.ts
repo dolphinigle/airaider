@@ -78,22 +78,14 @@ describe('loop.md checklist: the week', () => {
     expect(s.base.output.Farm).toBeGreaterThan(0);
   });
 
-  it('L6: every node of a run lists Retreat; a retreat keeps the gold of the fights cleared and the drops found', () => {
+  it('L6: a run lists go and go all only (D-0730: no Retreat); the quest plays to its end and pays what was banked', () => {
     let s = newGame({ seed: 7 });
     for (const id of ['q2', 'fill', 'ok', 'end']) s = by(s, id);
-    expect(choices(s).map(c => c.id)).toEqual(expect.arrayContaining(['go', 'goall', 'retreat']));
-    s = by(s, 'go'); // node 1: a fight
-    const run = s.quest.run!;
-    expect(run.result).toBeNull();
-    expect(run.fightsWon).toBe(1);
-    const banked = run.banked.gold, drops = run.banked.tickets.length + Object.keys(run.banked.goods).length;
-    expect(banked).toBeGreaterThan(0);
-    s = by(s, 'retreat');
+    expect(choices(s).filter(c => c.group !== 'open').map(c => c.id).sort()).toEqual(['go', 'goall']);
+    s = by(s, 'goall');
     expect(s.phase).toBe('reward');
-    expect(s.quest.run!.result).toBe('retreat');
-    expect(s.quest.run!.banked.gold).toBe(banked);
-    expect(s.quest.run!.banked.tickets.length + Object.keys(s.quest.run!.banked.goods).length).toBe(drops);
-    expect(s.quest.run!.paid).toBeGreaterThan(0);
+    expect(s.quest.run!.result).not.toBeNull();
+    expect(s.quest.run!.paid).not.toBeNull();
   });
 
   it('L7: after the quest every merc\'s HP is full and injuries stay', () => {

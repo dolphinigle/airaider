@@ -38,7 +38,6 @@ export const FIGHT_EXTRAS: Partial<Record<GameState['screen']['name'], Render>> 
     return [
       `Next fight (node ${f.node + 1}): ${f.foes.map(x => `${x.name}${x.boss ? ' (boss)' : ''} ${x.hp} HP, hits ${x.hit} every ${x.timer}s`).join(' · ')}`,
       `  odds ${oddsText(e)} (${e.note}) · about ${e.seconds}s · costs about ${e.hpLost} HP · the rest of the quest: ${f.rest.note}${clear}`,
-      `  (command \`retreat <second>\`: this fight plays up to that second, then the squad leaves, D-0326)`,
     ];
   },
   merc: s => {

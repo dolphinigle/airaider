@@ -1,18 +1,21 @@
-// The unit tray (D-0700, design/ui-tray.md sections 1 and 2; the designer's "keep all mercs/thralls as cards at the bottom of the
-// screen, filterable by idle etc."): one dark bar at the bottom of every planning screen. Its head: the filters with counts, the
-// sort, a note (what is held, or a refusal in the engine's words), and on the Base the week's warning chips and End week. Under it
-// one row of cards that scrolls sideways: face, level, HP, first name and one fact line (where the unit works, or an amber Idle).
-// A click picks a card up (then a click on a place drops it); a drag does both; a right-click opens the unit card. On the quest
-// board with a quest picked a click adds the merc to the squad's next free slot, or takes it out (the coordinator's amendment).
-// Display only: every press is a listed choice (tray/drag.tsx, tray/drops.ts), every number the engine's.
+// The unit tray (D-0700, design/ui-tray.md). The designer, 2026-11-15, verbatim: "keep all mercs/thralls as cards at the bottom of the
+// screen, filterable by idle etc.", then "as thin as possible. ideally its just exactly the height of a portrait. the controls should
+// be on the left. name, idle sticker just delete", "remove the gap betwen photos or make them minimal", "or better yet put the merc
+// list on the RIGHT not botom" and "like how goods is on the left". So: a panel on the right that mirrors the stock panel on the
+// left. Its header: the filters (icon + count) and one cycling sort; then the faces in a grid, side by side; at its foot the week's
+// warning chips and End week. A face carries its marks as overlays (level, HP, one status mark, ⤒, on the board the fit arrow); who
+// it is and where it works are in its tip and its unit card (right-click). A click picks a card up (then a click on a place drops
+// it); a drag does both. On the quest board with a quest picked a click adds the merc to the squad's next free slot, or takes it out.
+// What is held, or a refusal in the engine's words, floats in a strip beside the panel. The whole panel takes a drop (unassign, out
+// of the squad). Display only: every press is a listed choice (tray/drag.tsx, tray/drops.ts), every number the engine's.
 
-import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent, type MouseEvent as ReactMouseEvent, type ReactNode } from 'react';
+import { useMemo, useState, type KeyboardEvent as ReactKeyboardEvent, type MouseEvent as ReactMouseEvent } from 'react';
 import type { Choice, GameState, Merc, Quest } from '../../engine/types';
 import type { HungerLine, PlanRow } from '../../engine/index';
-import { NEED_GLYPH, RESOURCE_GLYPH, buildingKey, effLevel, fightMerc, goodGlyph, levelSummary, matchups, maxHp, power, weekPlan } from '../../engine/index';
+import { NEED_GLYPH, RESOURCE_GLYPH, effLevel, fightMerc, goodGlyph, levelSummary, matchups, maxHp, power, weekPlan } from '../../engine/index';
 import { byId, findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
-import { Badge, Chip, Dock, PortraitCard, num, tip, useUnitCard } from '../kit';
+import { Chip, PortraitCard, num, tip, useUnitCard } from '../kit';
 import { useTrayDrag } from './drag';
 import { pickedQuest } from './drops';
 import './tray.css';
@@ -42,6 +45,7 @@ function EndGroup({ s, end, send, wait }: { s: GameState; end: Choice; send: Sen
   const leaving = (pv?.hunger ?? []).filter(h => h.leaving);
   return (
     <span className="tray-end" onClick={e => e.stopPropagation()}>
+      <span className="tray-warn">
       {leaving.length > 0 && <span data-testid="leaving"><Chip size="sm" icon="🚪" n={leaving.length} short
         tip={leaving.map(h => `${h.name} WILL LEAVE if ${h.need} is short this week (${h.streak} short weeks in a row)`)} /></span>}
       {(['Food', 'Drink'] as const).map(n => hungry(n).length ? <Chip key={n} size="sm" icon={n === 'Food' ? '🍽' : '🥤'} n={hungry(n).length} tone="warn"
@@ -52,74 +56,80 @@ function EndGroup({ s, end, send, wait }: { s: GameState; end: Choice; send: Sen
       {pv?.short?.length ? <Chip size="sm" icon="🧺" n={pv.short.length} short tip={['Short for the needs', ...pv.short.map(x => `${goodGlyph(x.good)} ${x.good} ${num(x.have)} of ${num(x.need)}`), 'unless this week\'s work makes it']} /> : null}
       {pv?.prestige && <Chip size="sm" icon={RESOURCE_GLYPH.prestige} n={`${num(s.base.prestige.held)} → ${num(pv.prestige.held)}`} tone="prestige"
         tip={['Prestige next week', `now ${num(s.base.prestige.held)}, about ${num(pv.prestige.held)} after this week`, pv.prestige.dims.length ? `dims ${pv.prestige.dims.map(d => `${d.label} ${Math.round(d.eff * 100)}%`).join(', ')}` : null]} />}
+      </span>
       {wait // the squad's lines are still being written: End week goes on once they are back (at most 20 s)
-        ? <button type="button" className="btn go" disabled data-testid="end-wait" {...tip(['Writing the squad\'s lines', 'End week goes on by itself'], { named: true })}><span className="tray-spin" aria-hidden="true" /> End week</button>
-        : <ChoiceBtn c={end} send={send} kind="go" title={end.label}>End week ▸</ChoiceBtn>}
+        ? <button type="button" className="btn go tray-endbtn" disabled data-testid="end-wait" {...tip(['Writing the squad\'s lines', 'End week goes on by itself'], { named: true })}><span className="tray-spin" aria-hidden="true" /> End week</button>
+        : <ChoiceBtn c={end} send={send} kind="go tray-endbtn" title={end.label}>End week ▸</ChoiceBtn>}
     </span>
   );
 }
 
-/** A card's fact line: where the unit is this week, or on the board with a quest picked its Power and fit. */
-function Fact({ s, m, row, q, inSquad, keyIcon }: { s: GameState; m: Merc; row?: PlanRow; q?: Quest; inSquad: boolean; keyIcon: (b: string) => string }): JSX.Element {
-  if (q) {
-    if (m.thrall) return <span className="tc-fact">⛓ no quests</span>;
-    if (inSquad) return <span className="tc-fact sq">⚔ Squad</span>;
-    if (row?.kind === 'loan') return <span className="tc-fact">🤝 On loan</span>;
-    const ch = matchups(fightMerc(s, m, m.hp), q), good = ch.filter(c => c.good).length, bad = ch.length - good;
-    return <span className="tc-fact pw">⚔ {num(power(s, m))}{good > bad ? <b className="up">▲</b> : bad > good ? <b className="down">▼</b> : null}</span>;
-  }
+/** A card's place this week in words, for its tip (the face carries no text). */
+function placeText(m: Merc, row?: PlanRow): string {
   switch (row?.kind) {
-    case 'idle': return <span className="tc-fact idle">💤 Idle</span>;
-    case 'work': return <span className="tc-fact">{keyIcon(row.building ?? '')} {row.building}</span>;
-    case 'rest': return <span className="tc-fact">🛏 {row.building ?? 'Infirmary'}</span>;
-    case 'teach': return <span className="tc-fact">🎓 Teaching</span>;
-    case 'study': return <span className="tc-fact">📖 Studying</span>;
-    case 'quest': return <span className="tc-fact">⚔ Quest</span>;
-    case 'loan': return <span className="tc-fact">🤝 On loan</span>;
-    default: return <span className="tc-fact">{' '}</span>;
+    case 'idle': return 'Idle: no Job';
+    case 'work': return `Works at ${row.building}`;
+    case 'rest': return `Resting in the ${row.building ?? 'Infirmary'}`;
+    case 'teach': return 'Teaching';
+    case 'study': return 'Studying';
+    case 'quest': return 'On the quest';
+    case 'loan': return 'On loan';
+    default: return m.thrall ? 'Thrall' : '';
   }
 }
 
 interface CardFacts { row?: PlanRow; ready: boolean; blocked?: { need: number; morale: number }; leaving?: { need: string; streak: number }; lv?: Choice }
 
-/** One card: the face (tier frame, a thrall's purple), ⤒ or 🔒 top-left, one mark top-right, the level, HP, first name, the fact. */
-function Card({ s, m, f, q, inSquad, keyIcon, send }: { s: GameState; m: Merc; f: CardFacts; q?: Quest; inSquad: boolean; keyIcon: (b: string) => string; send: Send }) {
+/** One card: the photo in its rarity (star tier) border with the first name inside along its bottom edge (the designer: "just be the
+ *  photo card with the rarity border color", "put the name INSIDE the card", "white with black border"). Away units dim; the held
+ *  card and, on the board, a squad member get a ring outside the border. Level, place and state are in the tip and the filters. */
+function Card({ s, m, f, q, inSquad, sortKey }: { s: GameState; m: Merc; f: CardFacts; q?: Quest; inSquad: boolean; sortKey: Sort }) {
   const d = useTrayDrag(), card = useUnitCard();
   const held = d.hold?.unit === m.id;
-  const away = q ? m.thrall || f.row?.kind === 'loan' : f.row?.kind === 'quest' || f.row?.kind === 'loan';
+  const away = f.row?.kind === 'quest' || f.row?.kind === 'loan';
   const press = (e: ReactMouseEvent | ReactKeyboardEvent): void => {
     e.stopPropagation();
     if (d.mode?.kind === 'squad') { if (d.hold && d.hold.from === 'squad') d.drop('bench'); else d.squadClick(m.id); return; }
     if (d.mode?.kind === 'job') { if (d.hold && d.hold.from !== 'tray' && d.hold.unit !== m.id) d.drop('bench'); else d.pick(m.id, 'tray'); return; }
     card.openUnit(m.id); // nothing on this screen takes a drop: the card
   };
-  const mark: ReactNode = f.leaving ? <Badge kind={f.leaving.need === 'Food' ? 'hungryLeaving' : 'thirstyLeaving'} n={f.leaving.streak} tip={[`${m.name} WILL LEAVE if ${f.leaving.need} is short this week`]} />
-    : m.injuries.length ? <Badge kind="hurt" n={m.injuries.length} tip={['Injuries', ...m.injuries.map(x => x.name)]} />
-      : m.wound ? <span className="tc-unhealed" data-testid="unhealed" {...tip(['✚ Unhealed', `${m.wound} HP short of max`, 'no Medicine when the squad came home'])}>✚</span> : null;
-  const what = d.mode?.kind === 'squad' ? (inSquad ? 'click: take out of the squad' : 'click: add to the squad') : d.mode ? 'click, then a place; or drag' : 'click: the card';
+  let fitLine: string | null = null;
+  if (q && !m.thrall) {
+    const ch = matchups(fightMerc(s, m, m.hp), q);
+    if (ch.length) fitLine = ch.map(c => `${c.good ? '▲' : '▼'} ${c.trait}`).join(', ');
+  }
+  const what = d.mode?.kind === 'squad' ? (m.thrall ? 'Thralls do not go on quests' : inSquad ? 'click: take out of the squad' : 'click: add to the squad') : d.mode ? 'click, then a place; or drag' : 'click: the card';
+  const state = [
+    f.leaving ? `WILL LEAVE if ${f.leaving.need} is short this week` : null,
+    m.injuries.length ? `🩹 ${m.injuries.map(x => x.name).join(', ')}` : null,
+    m.wound ? `✚ unhealed: ${m.wound} HP short` : null,
+    f.lv || f.ready ? '⤒ can level up' : f.blocked ? `🔒 level held by Morale (needs ${num(f.blocked.need)})` : null,
+  ];
+  // The designer: "when you sort by power, it should show the power. when you sort by level, it should show the level. etc": the
+  // card carries the value it is sorted by, inside the photo's top edge (place: where the unit is this week)
+  const idle = sortKey === 'place' && f.row?.kind === 'idle';
+  const keyText = sortKey === 'power' ? (m.thrall ? '⛓' : `⚔ ${num(power(s, m))}`) : sortKey === 'level' ? '' // the level is always at the top right (the designer: "it should always show level at to pr ight anyways")
+    : f.row?.kind === 'idle' ? 'Idle' : f.row?.kind === 'work' ? f.row.building ?? '' : f.row?.kind === 'rest' ? f.row.building ?? 'Infirmary'
+    : f.row?.kind === 'teach' ? 'Teaching' : f.row?.kind === 'study' ? 'Studying' : f.row?.kind === 'quest' ? 'Quest' : f.row?.kind === 'loan' ? 'On loan' : '';
+  const lines = [m.thrall ? `⛓ ${m.name}` : m.name, `Level ${m.level} of ${m.moraleLevel} its ${m.thrall ? 'Terror' : 'Morale'} supports · ❤ ${num(m.hp)}/${num(maxHp(m))}${q && !m.thrall ? ` · ⚔ ${num(power(s, m))}` : ''}`,
+    q && inSquad ? '⚔ In the squad' : placeText(m, f.row), ...state, fitLine, what, 'right-click: the card'];
   return (
-    <div className={`tcard${m.thrall ? ' thrall' : ''}${held ? ' held' : ''}${q && inSquad ? ' squad' : ''}`} role="button" tabIndex={0} data-testid="tray-card" data-u={m.id}
-      aria-label={`${m.name}: ${what}`} aria-pressed={d.mode?.kind === 'job' ? held : q ? inSquad : undefined}
+    <div className={`tcard${held ? ' held' : ''}${q && inSquad ? ' squad' : ''}${away ? ' away' : ''}`} role="button" tabIndex={0} data-testid="tray-card" data-u={m.id}
+      data-idle={f.row?.kind === "idle" || undefined} data-thrall={m.thrall || undefined} aria-label={`${m.name}: ${what}`} aria-pressed={d.mode?.kind === 'job' ? held : q ? inSquad : undefined}
       onPointerDown={d.mode ? d.grab(m.id, 'tray') : undefined} onClick={press}
       onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); press(e); } }}
       onContextMenu={e => { e.preventDefault(); card.openUnit(m.id); }}>
-      <span className="tc-face">
-        <PortraitCard m={m} size="xs" level={false} name={false} dim={away} bars={{ hp: { hp: m.hp, max: maxHp(m) } }} tip={[m.name, `Level ${m.level}`, what, 'right-click: the card']} />
-        <span className="tc-lv" aria-hidden="true">{m.level}</span>
-        {mark && <span className="tc-mark">{mark}</span>}
-        {f.lv ? <button type="button" className="tc-up" data-testid="tray-lv" aria-label={`Level up ${m.name}`} {...tip(['Level up', f.lv.label], { named: true })}
-          onPointerDown={e => e.stopPropagation()} onClick={e => { e.stopPropagation(); send(f.lv!); }}><Badge kind="level" /></button>
-          : f.ready ? <span className="tc-up"><Badge kind="level" tip={['Can level up', 'on the quest board']} /></span>
-            : f.blocked ? <span className="tc-up"><Badge kind="lock" tip={['Level held by Morale', `needs ${num(f.blocked.need)}, has ${num(f.blocked.morale)}`]} /></span> : null}
-      </span>
-      <span className="tc-name">{m.thrall ? `⛓ ${first(m)}` : first(m)}</span>
-      <Fact s={s} m={m} row={f.row} q={q} inSquad={inSquad} keyIcon={keyIcon} />
+      <PortraitCard m={m} size="xs" level={false} name={false} dim={away} tip={lines} />
+      <span className={`tc-key${idle ? ' idle' : ''}`} data-testid="tray-key" aria-hidden="true">{keyText}</span>
+      {/* the designer: "the level at the face card on the right should show 1/5 (eg 5 is the morale cap)": its level / the level its Morale (Terror) supports */}
+      <span className={`tc-lv${m.level >= m.moraleLevel ? ' at' : ''}`} data-testid="tray-lv" aria-hidden="true">{m.level}/{m.moraleLevel}</span>
+      <span className="tc-name" aria-hidden="true">{first(m)}</span>
     </div>
   );
 }
 
 const FILTERS: { key: Filter; icon: string; label: string; none: string }[] = [
-  { key: 'all', icon: '', label: 'All', none: 'Nobody here' },
+  { key: 'all', icon: 'All', label: 'All', none: 'Nobody here' },
   { key: 'idle', icon: '💤', label: 'Idle', none: 'Nobody idle' },
   { key: 'hurt', icon: '🩹', label: 'Hurt', none: 'Nobody hurt' },
   { key: 'level', icon: '⤒', label: 'Can level', none: 'Nobody can level' },
@@ -140,8 +150,6 @@ export function Tray({ s, cs, send, aiWait }: { s: GameState; cs: Choice[]; send
     const leaving = new Map(wp.warnings.filter(w => w.kind === 'leaving').flatMap(w => (w.units ?? []).map(u => [u, { need: w.need ?? 'Food', streak: w.n ?? 0 }] as const)));
     return { rows, ready, blocked, leaving };
   }, [s]);
-  const keys = useMemo(() => new Map<string, string>(), [s]); // a building's key icon, once per state
-  const keyIcon = (b: string): string => { if (!keys.has(b)) keys.set(b, buildingKey(s, b).icon || '⚒️'); return keys.get(b)!; };
   const units = [...s.roster.mercs, ...s.roster.thralls];
   const is: Record<Filter, (m: Merc) => boolean> = {
     all: () => true, idle: m => facts.rows.get(m.id)?.kind === 'idle', hurt, level: m => facts.ready.has(m.id), thralls: m => m.thrall,
@@ -164,50 +172,33 @@ export function Tray({ s, cs, send, aiWait }: { s: GameState; cs: Choice[]; send
   const end = byId(cs, 'end');
   const heldM = d.hold ? units.find(m => m.id === d.hold!.unit) : undefined;
   const benchOk = !!d.hold && d.plans?.get('bench')?.ok === true;
-  const note = d.overWhy ? d.overWhy
-    : heldM ? `Moving ${first(heldM)}: click a place (Esc)`
-      : d.mode?.kind === 'squad' ? 'Click a card to add it to the squad' : d.mode ? 'Click a card, then a Job slot; or drag it there' : '';
-
-  // the mouse wheel scrolls the row sideways
-  const row = useRef<HTMLDivElement>(null);
-  useEffect(() => {
-    const el = row.current;
-    if (!el) return;
-    const wheel = (e: WheelEvent): void => {
-      if (el.scrollWidth <= el.clientWidth || Math.abs(e.deltaX) > Math.abs(e.deltaY)) return;
-      e.preventDefault(); el.scrollLeft += e.deltaY;
-    };
-    el.addEventListener('wheel', wheel, { passive: false });
-    return () => el.removeEventListener('wheel', wheel);
-  }, []);
+  const why = d.overWhy ?? d.refused; // a refusal: under the pointer now, or the drop just refused
+  const note = why ?? (heldM ? `Moving ${first(heldM)}: click a place (Esc)` : '');
 
   const sorts: { key: Sort; icon: string; label: string }[] = [
     { key: 'place', icon: '📍', label: 'Place' }, { key: 'power', icon: '⚔', label: q ? 'Fit' : 'Power' }, { key: 'level', icon: '⤒', label: 'Level' },
   ];
+  const at = sorts.findIndex(x => x.key === sort), cur = sorts[at]!, nextSort = sorts[(at + 1) % sorts.length]!;
   const none = FILTERS.find(f => f.key === active)!.none;
   return (
-    <Dock className={`tray${benchOk ? ' can' : ''}${benchOk && d.over === 'bench' ? ' over' : ''}`} testid="tray">
-      <div className="tray-in" data-drop="bench" onClick={() => { if (d.hold) d.drop('bench'); }}>
-        <div className="tray-head">
-          <span className="tray-seg" role="group" aria-label="Filter">
-            {shownFilters.map(f => <button key={f.key} type="button" className={`tray-b${active === f.key ? ' on' : ''}`} aria-pressed={active === f.key} data-testid={`tray-f-${f.key}`}
-              onClick={e => { e.stopPropagation(); setFilter(f.key); }}>{f.icon && <span className="tray-ic" aria-hidden="true">{f.icon}</span>}{f.label} <b>{units.filter(is[f.key]).length}</b></button>)}
-          </span>
-          <span className="tray-seg" role="group" aria-label="Sort">
-            {sorts.map(x => <button key={x.key} type="button" className={`tray-b${sort === x.key ? ' on' : ''}`} aria-pressed={sort === x.key} data-testid={`tray-s-${x.key}`}
-              onClick={e => { e.stopPropagation(); setSort(x.key); }}><span className="tray-ic" aria-hidden="true">{x.icon}</span>{x.label}</button>)}
-          </span>
-          <span className={`tray-note${d.overWhy ? ' bad' : ''}`} aria-live="polite" data-testid="tray-note">{note}</span>
-          {end && <EndGroup s={s} end={end} send={send} wait={aiWait} />}
-        </div>
-        <div className="tray-row" ref={row} data-testid="tray-cards">
-          {list.length ? list.map(m => (
-            <Card key={m.id} s={s} m={m} q={q} inSquad={squad.has(m.id)} keyIcon={keyIcon} send={send}
-              f={{ row: facts.rows.get(m.id), ready: facts.ready.has(m.id), blocked: facts.blocked.get(m.id), leaving: facts.leaving.get(m.id),
-                lv: findChoice(cs, 'levelUp', c => c.unit === m.id) }} />
-          )) : <span className="tray-none">✓ {none}</span>}
-        </div>
+    <aside className={`trayp${benchOk ? ' can' : ''}${benchOk && d.over === 'bench' ? ' over' : ''}`} data-drop="bench" data-testid="tray" aria-label="Mercs"
+      onClick={() => { if (d.hold) d.drop('bench'); }}>
+      {note && <div className={`tray-strip${why ? ' bad' : ''}`} role="status" aria-live="polite" data-testid="tray-note">{note}</div>}
+      <div className="trayp-head" data-testid="tray-ctl">
+        {shownFilters.map(f => <button key={f.key} type="button" className={`tray-b${active === f.key ? ' on' : ''}`} aria-pressed={active === f.key} data-testid={`tray-f-${f.key}`}
+          aria-label={`${f.label}: ${units.filter(is[f.key]).length}`} {...tip([f.label, 'show only these'])}
+          onClick={e => { e.stopPropagation(); setFilter(f.key); }}><span className={f.key === 'all' ? '' : 'tray-ic'} aria-hidden="true">{f.icon}</span><b>{units.filter(is[f.key]).length}</b></button>)}
+        <button type="button" className="tray-b tray-sort" data-testid="tray-sort" aria-label={`Sort: ${cur.label}, next ${nextSort.label}`} {...tip(['Sort', `now ${cur.label}; click for ${nextSort.label}`])}
+          onClick={e => { e.stopPropagation(); setSort(nextSort.key); }}><span className="tray-ic" aria-hidden="true">{cur.icon}</span>{cur.label}<span className="tray-cyc" aria-hidden="true">⇄</span></button>
       </div>
-    </Dock>
+      <div className="trayp-grid" data-testid="tray-cards">
+        {list.length ? list.map(m => (
+          <Card key={m.id} s={s} m={m} q={q} inSquad={squad.has(m.id)} sortKey={sort}
+            f={{ row: facts.rows.get(m.id), ready: facts.ready.has(m.id), blocked: facts.blocked.get(m.id), leaving: facts.leaving.get(m.id),
+              lv: findChoice(cs, 'levelUp', c => c.unit === m.id) }} />
+        )) : <span className="tray-none">✓ {none}</span>}
+      </div>
+      {end && <EndGroup s={s} end={end} send={send} wait={aiWait} />}
+    </aside>
   );
 }

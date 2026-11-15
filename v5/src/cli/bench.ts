@@ -457,7 +457,7 @@ function questTable(runs: SeedRun[]): string {
   for (const d of ['easy', 'medium', 'hard']) {
     const qs = runs.flatMap(r => r.weeks.map(w => w.log.quest).filter(q => q?.difficulty === d));
     const by = (o: string): number => qs.filter(q => q!.outcome === o).length;
-    out.push(`${d.padEnd(6)} ${String(qs.length).padStart(4)} taken · win ${pct(by('win') / Math.max(1, qs.length))} · retreat ${by('retreat')} · wipe ${by('wipe')} · failed check ${by('failed')}`);
+    out.push(`${d.padEnd(6)} ${String(qs.length).padStart(4)} taken · win ${pct(by('win') / Math.max(1, qs.length))} · pulled back ${by('retreat')} · wipe ${by('wipe')} · failed check ${by('failed')}`);
   }
   // BT-003: what the board offered, by difficulty (the shown odds for the squad a player would send), not only what was taken
   for (const [label, from, to] of [['wk 1-10', 0, 10], ['wk 11-25', 10, 25], ['wk 26-40', 25, 40], ['wk 41-80', 40, 80], ['wk 81+', 80, 400]] as [string, number, number][]) {

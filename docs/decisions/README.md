@@ -650,4 +650,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0723](D-0723-preload-build-a-tickets-recruit-rolls-from-its-own-stream-when-the-ticket-becomes-the-players.md) | Preload build: a ticket's recruit rolls from the ticket's own stream, when the ticket becomes the player's | accepted | claude | 2026-11-15 |
 | [D-0730](D-0730-retreat-is-removed.md) | Retreat is removed | accepted | designer | 2026-11-15 |
 | [D-0740](D-0740-the-goods-breakdown.md) | The goods breakdown | accepted | claude | 2026-11-15 |
+| [D-0750](D-0750-skipping-the-quest-eases-the-threat-level-by-one-a-week.md) | Skipping the quest eases the threat level by one a week | accepted | designer | 2026-11-15 |
+| [D-0751](D-0751-quest-complete-and-held-level-lines-varied-and-in-character.md) | Quest-complete and held-level lines: varied and in character | accepted | designer | 2026-11-15 |
+| [D-0760](D-0760-a-morale-building-s-worker-place-opens-at-tier-2.md) | A Morale building's worker place opens at tier 2 | accepted | designer | 2026-11-15 |
 <!-- index:end -->

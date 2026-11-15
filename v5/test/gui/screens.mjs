@@ -109,12 +109,12 @@ if (await card.count()) { await card.click(); await page.waitForSelector('[data-
 await click('[data-door="board"]'); await page.waitForSelector('[data-testid="poster"]');
 await click('[data-testid="poster"] >> nth=0'); await click('[data-testid="squad-fill"]'); await shot('board');
 { // D-0700: the mercs are the unit tray's cards; on the board a click adds one to the squad or takes it out, a right-click is the popup
-  const card = page.locator('[data-testid="tray"] [data-testid="tray-card"]:not(.thrall)').first(), was = await card.getAttribute('aria-pressed');
+  const card = page.locator('[data-testid="tray"] [data-testid="tray-card"]:not([data-thrall])').first(), was = await card.getAttribute('aria-pressed');
   await card.click(); const now = await card.getAttribute('aria-pressed');
   check(now !== was && await page.locator(POP).count() === 0, 'Board: a tray card click toggles the squad (no popup)');
   await card.click(); check(await card.getAttribute('aria-pressed') === was, 'Board: a second click toggles it back');
   check(await page.locator('[data-testid="squad-bar"] [data-testid="squad-slot"]').count() >= 1, 'Board: the squad panel shows its slots');
-  await popup('[data-testid="tray"] [data-testid="tray-card"]:not(.thrall)', 'Board', 'right');
+  await popup('[data-testid="tray"] [data-testid="tray-card"]:not([data-thrall])', 'Board', 'right');
   check(await card.getAttribute('aria-pressed') === was, 'Board: the right-click left the squad as it was');
 }
 await click('[data-testid="squad-send"]'); await page.waitForSelector('.tile');

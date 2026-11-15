@@ -1,7 +1,7 @@
-// E-0043 round 8a: the shown odds play the real fight out (HP carried, injuries, D-0324's heal) and D-0326's mid-fight Retreat.
+// E-0043 round 8a: the shown odds play the real fight out (HP carried, injuries, D-0324's heal) (D-0730: no Retreat).
 import { describe, expect, it } from 'vitest';
 import { choices, estimateQuest, maxHp, newGame, nextFight, step } from '../src/engine';
-import type { FightInput, GameState, Quest } from '../src/engine/types';
+import type { Command, FightInput, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
 import { fightMerc, makeFoes, runFight } from '../src/engine/fight';
 import { advanceRun, startRun } from '../src/engine/quest';
@@ -75,41 +75,12 @@ describe('E-0043 r8a: the shown odds', () => {
   });
 });
 
-describe('D-0326: a Retreat pressed mid-fight cuts the fight at that second', () => {
-  it('the fight plays up to the second, the same as it would have, and the run ends there with the fight not cleared', () => {
-    const s = onRun(7, 1), go = step(s, { t: 'go' });
-    const end = go.events.find(e => e.t === 'fightEnd')!;
-    expect(end.t === 'fightEnd' && end.at).toBeGreaterThan(4);
-    const r = step(s, { t: 'retreat', at: 3 }), run = r.state.quest.run!;
-    expect(run.result).toBe('retreat');
-    expect(run.fightsWon).toBe(0);
-    expect(run.banked.gold).toBe(0);
-    expect(run.log.some(l => /Fight 1 cut at 3s/.test(l))).toBe(true);
-    const cutEnd = r.events.find(e => e.t === 'fightEnd')!;
-    expect(cutEnd.t === 'fightEnd' && cutEnd.outcome).toBe('retreat');
-    // everything before the second is what `go` showed (the GUI plays `go`, then sends the cut)
-    const before = (evs: typeof r.events) => evs.filter(e => 'at' in e && typeof e.at === 'number' && e.at < 3 && e.t !== 'fightEnd').map(e => e.text);
-    expect(before(r.events)).toEqual(before(go.events));
-    expect(r.state.phase).not.toBe('run'); // the week resolves, as after any Retreat
-  });
-
-  it('a second past the fight\'s end: the fight stands as fought, then the squad leaves; damage and injuries taken stand', () => {
-    const s = onRun(7, 1), go = step(s, { t: 'go' }), r = step(s, { t: 'retreat', at: 179 });
-    const run = r.state.quest.run!, ran = go.state.quest.run!;
-    expect(run.fightsWon).toBe(ran.fightsWon);
-    expect(run.banked.gold).toBe(ran.banked.gold);
-    expect(run.injuries).toEqual(ran.injuries);
-    expect(run.result).toBe(ran.result ?? 'retreat');
-  });
-
-  it('the second is checked: a bad one is refused; outside a run, retreat is illegal; a plain retreat still leaves before the next node', () => {
+describe('D-0730: no Retreat', () => {
+  it('a run lists no Retreat and the command is gone: a quest sent plays to its end', () => {
     const s = onRun(7, 1);
-    expect(step(s, { t: 'retreat', at: -1 }).events.some(e => e.t === 'error')).toBe(true);
-    expect(step(s, { t: 'retreat', at: Number.NaN }).events.some(e => e.t === 'error')).toBe(true);
-    expect(step(newGame({ seed: 7 }), { t: 'retreat', at: 3 }).events.some(e => e.t === 'error')).toBe(true);
-    const plain = step(s, { t: 'retreat' });
-    expect(plain.state.quest.run!.result).toBe('retreat');
-    expect(plain.events.some(e => e.t === 'fightEnd')).toBe(false);
-    expect(choices(s).some(c => c.id === 'retreat')).toBe(true);
+    expect(choices(s).map(c => c.id)).not.toContain('retreat');
+    expect(step(s, { t: 'retreat' } as unknown as Command).events.some(e => e.t === 'error')).toBe(true);
+    const done = step(s, { t: 'goAll' }).state;
+    expect(done.quest.run!.result).toBe(done.quest.run!.foreseen!.result);
   });
 });

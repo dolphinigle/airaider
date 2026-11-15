@@ -7,7 +7,7 @@ import { P } from '../params';
 import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, JOBS, NEEDS, QUALITY_VALUES, RELIC_SKILLS, RESEARCH, RESEARCH_NODES, SKILL_ATTR, isBattleSkill, type RelicType, type SkillName } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, RelicSlotRef, Want } from '../types';
 import { pick, seedRng } from '../rng';
-import { INN_SEEK_NODE, dealAsk, effLevel, effLevelText, equipText, traitMorale } from '../roster';
+import { INN_SEEK_NODE, dealAsk, effLevel, effLevelText, equipText, innSeekable, minStar, traitMorale } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
 import { themeRequest } from '../text';
 import { needFree } from '../events/read';
@@ -409,7 +409,8 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
   if (b.name === 'Inn' && act[INN_SEEK_NODE]) {
     const rows = P.quest.innSeekRows;
     if (b.seek) out.push({ id: 'skx', label: `Stop looking for ${b.seek} (the star odds come back ${rows} work up)`, group: 'seek', cmd: { t: 'innSeek', skill: null } });
-    ALL_SKILLS.forEach((k, i) => { if (k !== b.seek) out.push({ id: `sk${i + 1}`, label: `Look for ${k} recruits (every recruit comes with ${k}; the star odds read ${rows} work lower)`, group: 'seek', cmd: { t: 'innSeek', skill: k } }); });
+    // D-0712: a skill whose minimum star is P.quest.innSeekBelow or more is not offered
+    ALL_SKILLS.forEach((k, i) => { if (k !== b.seek && innSeekable(k)) out.push({ id: `sk${i + 1}`, label: `Look for ${k} recruits (every recruit comes with ${k} at its lowest star, ${Math.floor(minStar(k))}${minStar(k) % 1 ? '½' : ''}★; the star odds read ${rows} work lower)`, group: 'seek', cmd: { t: 'innSeek', skill: k } }); });
   }
   if (isProduction(b.name)) {
     // D-0549: the dashed "+ Tile" plot buys a tile in place (gold only); painting is the free `paint` command (any tile, any good)
@@ -736,8 +737,9 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       const b = s.base.buildings.Inn;
       if (!b || !activeNodes(s, b)[INN_SEEK_NODE]) return err(ev, 'The Inn has no Wanted notice.');
       if (cmd.skill !== null && !(ALL_SKILLS as readonly string[]).includes(cmd.skill)) return err(ev, `No skill ${cmd.skill}.`);
+      if (cmd.skill !== null && !innSeekable(cmd.skill as SkillName)) return err(ev, `The Wanted notice cannot name ${cmd.skill} (its lowest star is ${P.quest.innSeekBelow}★ or more).`); // D-0712
       if (cmd.skill) b.seek = cmd.skill; else delete b.seek;
-      return info(ev, cmd.skill ? `Inn: looking for ${cmd.skill} recruits (the star odds read ${P.quest.innSeekRows} work lower).` : 'Inn: no longer looking for a skill.');
+      return info(ev, cmd.skill ? `Inn: looking for ${cmd.skill} recruits (each comes with it at its lowest star; the star odds read ${P.quest.innSeekRows} work lower).` : 'Inn: no longer looking for a skill.');
     }
     case 'place': { // D-0317 (show only): a building to a plot; a building already there takes the moved one's plot
       const b = s.base.buildings[cmd.building];

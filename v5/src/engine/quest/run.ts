@@ -1,5 +1,5 @@
 // engine/quest/run: a quest in progress, node by node (D-0305): fights through engine/fight, checks, drops on nodes,
-// Retreat, injuries and banking. Design: docs/design/quests.md "A run", "Injuries and healing", Open details.
+// injuries and banking (D-0730: no Retreat; a quest sent plays to its end). Design: docs/design/quests.md "A run", "Injuries and healing", Open details.
 
 import { P } from '../params';
 import { chance } from '../rng';
@@ -72,7 +72,7 @@ function bankDrop(run: Run, d: Drop | null, ev: GameEvent[]): void {
 
 /**
  * A check's "reward shrinks" (D-0305): the cut comes off the banked gold first, then the gold still on the line (later fights,
- * last first). E-0039 r4: line first made a check just before a Retreat free.
+ * last first).
  */
 function shrink(run: Run, amount: number): number {
   let left = amount;
@@ -89,15 +89,14 @@ function shrink(run: Run, amount: number): number {
 
 /**
  * A fight node: HP carries; 0 HP = out, 1 injury, back at 1 HP next fight; the 4th injury kills (D-0305; roster's injure).
- * retreatAt (D-0326): a Retreat pressed mid-fight cuts it at that second; what was taken before stands, the fight is not cleared.
  */
-function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[], retreatAt?: number): void {
+function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   const node = run.quest.nodes[idx]!, q = run.quest;
   if (node.kind !== 'fight') return;
   const alive = living(s, run);
   if (!alive.length) { run.result = 'wipe'; return; }
   const mercs = alive.map(m => fightMerc(s, m, run.hp[m.id] ?? 1)), foes = makeFoes(q, idx, s.rng);
-  const res = runFight({ level: q.level, star: q.star, mods: q.mods, weak: q.weak, resist: q.resist, immune: q.immune, mercs, foes, retreatAt }, s.rng);
+  const res = runFight({ level: q.level, star: q.star, mods: q.mods, weak: q.weak, resist: q.resist, immune: q.immune, mercs, foes }, s.rng);
   ev.push(...res.events);
   const facts = fightFacts(idx, res, Object.fromEntries(mercs.map(m => [m.id, m.maxHp])), foes.find(f => f.boss)?.id);
   for (const m of res.mercs) {
@@ -128,11 +127,8 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[], retreat
     bankDrop(run, node.drop, ev);
   } else if (res.outcome === 'wipe') {
     run.result = 'wipe';
-  } else if (res.outcome === 'retreat') {
-    run.result = 'retreat'; // D-0326: the cut fight counts as not cleared
-    run.log.push(`Fight ${idx + 1} cut at ${res.seconds}s: the squad retreats.`);
   } else {
-    run.result = 'retreat'; // D-0561 item 6: the hard stop, a lost fight: the squad pulls back (Retreat's payout)
+    run.result = 'retreat'; // D-0561 item 6: the hard stop, a lost fight: the squad pulls back with what it banked
     run.log.push(`Fight ${idx + 1} runs past ${P.fight.hardStop}s: the squad pulls back.`);
   }
 }
@@ -186,9 +182,9 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
 
 /**
  * Play the next node; the run resolves on its own (D-0305). Sets run.result when the line ends, the squad wipes or a check
- * fails it. retreatAt (D-0326): a fight node is cut at that second if it still runs then.
+ * fails it.
  */
-export function advanceRun(s: GameState, ev: GameEvent[], retreatAt?: number): void {
+export function advanceRun(s: GameState, ev: GameEvent[]): void {
   const run = s.quest.run;
   if (!run || run.result) return;
   const node = run.quest.nodes[run.at]!, idx = run.at;
@@ -196,11 +192,11 @@ export function advanceRun(s: GameState, ev: GameEvent[], retreatAt?: number): v
   ensureDialogue(s, run);
   const actor = node.kind === 'check' ? checker(living(s, run), node.skill)?.id ?? '' : '';
   speakNode(s, run, idx, 'before', ev, actor);
-  if (node.kind === 'fight') { playFight(s, run, idx, ev, retreatAt); speakAfter(s, run, idx, ev); }
+  if (node.kind === 'fight') { playFight(s, run, idx, ev); speakAfter(s, run, idx, ev); }
   else playCheck(s, run, idx, ev);
   run.at++;
   if (!run.result && run.at >= run.quest.nodes.length) run.result = 'win';
-  // quests.md Open details (Claude's reading, E-0039 r4): a wipe keeps what was banked, gold and drops, like a Retreat; the
+  // quests.md Open details (Claude's reading, E-0039 r4): a wipe keeps what was banked, gold and drops; the
   // injuries are the price (v4's 20% gold and lost drops made one bad fight cost the whole week)
   if ((run.result as Run['result']) === 'wipe') run.log.push('The squad is wiped out.');
   if (run.result) endLine(run, ev);
@@ -210,23 +206,6 @@ function endLine(run: Run, ev: GameEvent[]): void {
   const text = `Quest over: ${run.result}, ${run.banked.gold} gold banked, ${Object.keys(run.banked.goods).length + run.banked.tickets.length} drops.`;
   run.log.push(text);
   ev.push({ t: 'questEnd', result: run.result!, gold: run.banked.gold, text });
-}
-
-/**
- * D-0305: Retreat, any time, never asked: keeps the drops found and the gold banked for the fights cleared. D-0326: with
- * `at`, a Retreat pressed while the next fight plays: that fight plays up to the second and the squad leaves there (a fight
- * over before it stands as fought, and the squad leaves after it; a boss won before it clears the quest).
- */
-export function retreatRun(s: GameState, ev: GameEvent[], at?: number): void {
-  const run = s.quest.run;
-  if (!run || run.result) return;
-  if (at !== undefined && run.quest.nodes[run.at]?.kind === 'fight') {
-    advanceRun(s, ev, at);
-    if (run.result) return;
-  }
-  run.result = 'retreat';
-  run.log.push('The squad retreats.');
-  endLine(run, ev);
 }
 
 /** Step 1: bank the ended run: gold × the squad's CHA and trait factor (D-0298), goods to stock, Unknowns to the roster. */

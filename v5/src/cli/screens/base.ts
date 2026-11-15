@@ -161,7 +161,7 @@ const BUILDING: Render = s => {
   if (b.rooms.length) out.push(`  ${b.name === 'Dormitory' ? 'Rooms' : 'Cells'}: ${b.rooms.length} (see ${b.name === 'Dormitory' ? 'dorm' : 'cells'})`);
   if (b.name === 'Inn' && cs.some(c => c.cmd.t === 'innSeek')) { // D-0669, D-0690: the Wanted notice (its odds are in the work lines above)
     const seek = b.seek ?? null;
-    out.push(`  Wanted notice: ${seek ? `looking for ${seek} ${skillGlyph(seek)}: every recruit comes with it [skx stops]` : 'not looking for a skill'} (sk<n> names one)`);
+    out.push(`  Wanted notice: ${seek ? `looking for ${seek} ${skillGlyph(seek)}: every recruit comes with it at its lowest star [skx stops]` : 'not looking for a skill'} (sk<n> names one; the named skill comes at its lowest star, the star odds read ${P.quest.innSeekRows} work lower; skills that start at 3★ or more cannot be named)`);
   }
   if (b.name === OFFICE) out.push(...officeLines(s).map(l => `  ${l}`)); // D-0644: the office's offers by tier
   if (b.name === YARD) out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a tier)`); // D-0428

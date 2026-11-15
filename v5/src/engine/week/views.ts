@@ -9,7 +9,7 @@ import { P } from '../params';
 import { NEED_OF, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp } from '../base/rules';
 import { goodValue, isPrestigeBuilding } from '../base/tree';
-import { applyRosterCommand, canLevelUp, innSeek, innSeekOpen, maxHp, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
+import { applyRosterCommand, canLevelUp, innSeek, innSeekOpen, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { payFactor, payRule } from '../contracts';
@@ -542,6 +542,9 @@ export function costView(s: GameState, c: Cost): CostItem[] {
 /** The Training Pit's skill XP a week for each captive in a lesson (D-0428: the Trainers' work at home this week × P.captives.xpPerWp). */
 export const pitXp = (s: GameState): number => Math.round(pitOutput(s) * P.captives.xpPerWp);
 
+/** a star as the odds lines write it: "1½★" */
+const starNum = (v: number): string => `${Math.floor(v)}${v % 1 ? '½' : ''}★`;
+
 /**
  * The designer, 2026-11-15 ("inn should explain what WP does"; D-0664: a number's rule is shown in the open): what a service
  * building's work buys, in plain lines both UIs print. The Inn and the Market turn work into the quality star of what turns up
@@ -588,11 +591,12 @@ export function workDoes(s: GameState, name: string): string[] | null {
     : "The Trader's work raises the quality of the Unknowns on the stall, never their price or their number.";
   const next = Math.floor(steps) + 1; // the next whole row; between two rows the odds blend, so every bit of work counts (D-0667)
   // D-0669, D-0690: the Wanted notice's price in the open, beside the odds without it, before it is switched on and while it is
-  const seek = grows && innSeekOpen(s) ? innSeek(s) : undefined, lower = `the odds read ${P.quest.innSeekRows} work lower: ${odds(Math.max(0, steps - P.quest.innSeekRows))}`;
+  const seek = grows && innSeekOpen(s) ? innSeek(s) : undefined, lower = `the star odds read ${P.quest.innSeekRows} work lower: ${odds(Math.max(0, steps - P.quest.innSeekRows))}`;
   return [
     what,
     `This week's work ${figText(wp)}: ${odds(steps)}.`,
-    ...(seek === undefined ? [] : seek ? [`Looking for ${seek} (every recruit comes with it): ${lower}.`] : [`Looking for a skill (the Wanted notice): ${lower}.`]),
+    // D-0712: and the named skill comes at its lowest star
+    ...(seek === undefined ? [] : seek ? [`Looking for ${seek}: every recruit comes with it at its lowest star (${starNum(minStar(seek))}), and ${lower}.`] : [`Looking for a skill (the Wanted notice): the named skill comes at its lowest star, and ${lower}.`]),
     ...(next <= top - 1 || grows ? [`At work ${next + 1}: ${odds(next)}. In between, the odds move smoothly.`] : ['This is the best it gets.']),
   ];
 }

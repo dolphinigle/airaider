@@ -186,7 +186,7 @@ describe('D-0358 sparse dialogue', () => {
   it('Reward comments: one per living merc, stock lines without the AI, the AI end line once it lands, never a number changed', () => {
     const s = game(), run = s.quest.run!, req = aiRequests(s).find(r => r.kind === 'run' && r.after) as RunReq, [a, b, c] = run.squad;
     const twin = clone(s);
-    const out = { reward: { [a!]: { end: 'Drinks on me tonight.', retreat: 'We walked in blind.' }, [b!]: { end: 'I took 5 damage.', retreat: 'Next time.' } } };
+    const out = { reward: { [a!]: { end: 'Drinks on me tonight.' }, [b!]: { end: 'I took 5 damage.' } } };
     const checked = checkReply(req, out);
     if (req.after!.alive.includes(a!)) expect(checked.ok[`reward.${a}.end`]).toBe('Drinks on me tonight.');
     if (req.after!.alive.includes(b!)) expect(checked.bad).toContain(`reward.${b}.end`); // a digit: the stock line stays

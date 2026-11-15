@@ -278,6 +278,9 @@ div#tip b { font-size: var(--t-sm); font-weight: 700; }
   border-top: 1px solid var(--dark-2); border-radius: var(--r-lg) var(--r-lg) 0 0; box-shadow: var(--sh2); }
 @media (max-width: 700px) { .k-dock { padding-inline: var(--s3); gap: var(--s2); } }
 
+/* the merc panel (D-0700) takes the right edge on a planning screen: toasts stand left of it */
+body:has(.trayp) .k-toasts { right: calc(max(0px, (100vw - 1600px) / 2) + var(--s4) + var(--tray-w, 0px) + var(--s3)); }
+@media (max-width: 700px) { body:has(.trayp) .k-toasts { right: 0; } }
 /* ---------------------------------------------------------------- Toast: bottom-right (bottom-centre on a phone), above the dock */
 .k-toasts { position: fixed; z-index: var(--z-toast); right: var(--s4); bottom: calc(var(--k-dock-h, 0px) + var(--s3)); display: flex; flex-direction: column; align-items: flex-end;
   gap: var(--s2); pointer-events: none; background: none; }
@@ -311,6 +314,13 @@ div#tip b { font-size: var(--t-sm); font-weight: 700; }
 .k-pc-face { position: relative; display: block; width: var(--pcs); height: var(--pcs); border-radius: var(--r); background: var(--sunk);
   border: 3px solid var(--tier); box-shadow: 0 0 0 1px var(--tier-d), var(--sh1); box-sizing: border-box; }
 .k-pc.xs .k-pc-face { border-width: 2px; border-radius: var(--r-sm); }
+/* a half star (1½★ to 4½★): the frame's left half in its own star's colour, its right half in the next star's */
+.k-pc.half.tier1 { --tier-n: #40b865; }
+.k-pc.half.tier2 { --tier-n: #3f90ea; }
+.k-pc.half.tier3 { --tier-n: #a660f2; }
+.k-pc.half.tier4 { --tier-n: #ffc531; }
+.k-pc.half .k-pc-face { border-color: transparent;
+  background: linear-gradient(var(--sunk), var(--sunk)) padding-box, linear-gradient(90deg, var(--tier) 50%, var(--tier-n) 50%) border-box; }
 .k-pc.tier5 .k-pc-face { box-shadow: 0 0 0 1px var(--tier-d), 0 0 8px 1px color-mix(in srgb, var(--tier) 60%, transparent); }
 .k-pc-img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: calc(var(--r) - 3px); -webkit-user-drag: none; user-select: none; }
 .k-pc-ini { display: grid; place-items: center; width: 100%; height: 100%; font: 700 var(--t-md) var(--display); color: var(--muted); }

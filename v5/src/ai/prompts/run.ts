@@ -48,15 +48,15 @@ function beforePrompt(r: RunReq): AiPrompt {
 function afterPrompt(r: RunReq): AiPrompt {
   const a = r.after!, ids = r.party.map(m => m.id), solo = ids.length === 1, props: Record<string, Schema> = {};
   r.speaking.forEach(i => { props[`n${i + 1}`] = obj({ after: arr(obj({ speaker: strEnum(ids), text: str }), solo ? 1 : 2, 1) }); });
-  props.reward = obj(Object.fromEntries(r.party.map(m => [m.id, a.alive.includes(m.id) ? obj({ end: str, retreat: str }) : obj({ retreat: str })])));
+  props.reward = obj(Object.fromEntries(r.party.filter(m => a.alive.includes(m.id)).map(m => [m.id, obj({ end: str })])));
   return { name: 'quest_run', system: [
     `Write speech bubbles for mercenaries on a fantasy quest that has just played out. ${BUBBLE}`,
     `The lines below say what happened at each step listed. after: ${solo ? 'one bubble' : 'one or two bubbles from different mercs,'} said right after that step, about what just happened there to the speaker or a squadmate.${solo ? '' : ' The second may answer or agree with the first, by first name.'} A merc who went down still talks, hurt; a merc who died says nothing after that.`,
     VOICE,
-    'reward, for each merc: end: what they say on the way home about how it ended, as the End line says. retreat: what they say instead if the squad pulls out early.',
+    'reward, for each merc alive at the end: end: what they say on the way home about how it ended, as the End line says.',
     ['Examples from another quest:',
       ...(solo ? [] : ["n1 (fight with bandits): won; Isolde went down (injury: cracked rib); Lior dealt the most damage. Lior: Isolde! Stay down, I've got this. / Isolde: Just a rib. I'm fine."]),
       'n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. Umber: Blasted lock. Sorry.',
-      "reward: Lior end: Next round is on me, Isolde. / Lior retreat: We weren't ready."].join('\n'),
+      'reward: Lior end: Next round is on me, Isolde.'].join('\n'),
   ].join('\n\n'), user: [...header(r), ...a.facts, a.end].join('\n'), schema: obj(props) };
 }

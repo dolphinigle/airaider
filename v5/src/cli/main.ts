@@ -27,7 +27,6 @@ const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli calib --seeds N --weeks N [--every 3] [--runs 40] [--node-runs 6] [--from S] [--set k=v]   shown odds against the real run (calibration bins)
        cli curve --seeds N --weeks N [--every 2] [--from S] [--set k=v]   the board's odds by week, squad size and difficulty (the fighter curve)
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest, D-0303)
-       cli retreat [second]                  retreat from the run; with a second, the next fight plays up to it and the squad leaves there (D-0326)
        cli target <building> <good> <n|off>  make a good until n in stock (D-0324; quote a building name with spaces)
        cli move <building> <plot>            move a building to a base plot, swapping with the one there (show only, D-0317)
        cli tile <building> <n|a-b|all> <good|none>   paint tiles (free, D-0549) · cli tile buy <building>   buy the next tile · cli tile auto <building> on|off   the Auto planner (once researched)
@@ -167,16 +166,6 @@ async function main(): Promise<void> {
       s = load(path);
       const [building, ...words] = rest;
       const r = step(s, { t: 'theme', building: building ?? '', text: words.join(' ') });
-      for (const e of r.events) printEvent(e);
-      s = await settled(r.state);
-      save(path, s);
-      console.log(renderScreen(s, textChoices(s)));
-      return;
-    }
-    case 'retreat': { // D-0326: a Retreat pressed mid-fight, at a chosen second (text parity with the GUI's Retreat button)
-      s = load(path);
-      const r = step(s, { t: 'retreat', ...(rest[0] != null ? { at: Number(rest[0]) } : {}) });
-      console.log(`> retreat${rest[0] != null ? ` at ${rest[0]}s` : ''}`);
       for (const e of r.events) printEvent(e);
       s = await settled(r.state);
       save(path, s);

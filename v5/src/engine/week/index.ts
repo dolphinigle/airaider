@@ -5,7 +5,7 @@
 // Path (D-0320): board → base (End week) → run → reward → report → board.
 //   phase 'plan'   screens board, base and every base screen; the quest module's confirm/skip moves board → base
 //   End week       with a full plan: startRun → phase 'run'; else resolveWeek → phase 'report'
-//   phase 'run'    go / go all / retreat (quest module); when run.result is set, settle() banks it and resolves the week
+//   phase 'run'    go / go all (quest module; D-0730: no Retreat); when run.result is set, settle() banks it and resolves the week
 //   phase 'reward' → continue → 'report' → continue → startNextWeek (step 8) → next week's board
 
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
@@ -246,7 +246,7 @@ function prepareWeek(s: GameState, c: GameState, away: string[]): void {
 }
 
 /** After any command: a run that just ended resolves the week, banking it first (phase 'run' → 'reward'). D-0721: the prepared
- *  week stands only if the week resolved as the copy's did (a Retreat throws it away). */
+ *  week stands only if the week resolved as the copy's did (the key: a safety net, D-0730). */
 export function settle(s: GameState, ev: GameEvent[]): void {
   if (s.phase === 'run' && s.quest.run?.result) {
     resolveWeek(s, s.quest.run.squad, ev);
