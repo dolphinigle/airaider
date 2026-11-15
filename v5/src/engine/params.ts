@@ -267,10 +267,9 @@ export const P = {
     perBuilding: 0,          // D-0363 (BT-001): the blanket per-building Prestige is removed (was 3, balance.md; E-0039 r1: was 2)
     // D-0606 (designer: "the blanket prestige rule should be removed"): no Prestige for an upgrade owned (was perUpgrade 1, balance.md)
     perRelicStar: 1,         // balance.md: each relic placed gives its star (1–5)
-    buildingPerTier: 14.5,   // D-0606 (E-0217): 13 -> 14.5 for the removed Prestige an upgrade owned: rungs by week 60 23, 23 -> 25, 30 and by 120 39 -> 37 (E-0207's healthy pace 29, 28 / 40), the first rung week 4 -> 3 (with buildingPerW 29 too, the first rung came in week 1)     // balance.md: a staffed Prestige building holds 10 × its tier (E-0039 r1: was 8; Prestige was the main wall); BT-001 (E-0101): 13, with buildingPerW the offset for the removed blanket 3 a building (without it a seed sat at held = in use for 100 weeks, 91% Prestige-walled)
-                             // balance.md: a staffed Prestige building holds 10 × its tier (E-0039 r1: was 8; Prestige was the main wall); BT-001 (E-0101): 13, with buildingPerW the offset for the removed blanket 3 a building (without it a seed sat at held = in use for 100 weeks, 91% Prestige-walled)
-    buildingPerW: 26,        //   + 20 × Σ worker W (BT-001, E-0101: 26) × (1 + building mods) ÷ the Job's max slots (E-0039 r1: was 12)
-    standingBase: 0.1,       // D-0500 (D-0490, D-0492): the Base WP a built Prestige building holds with nobody working: a tenth of the weakest worker's W (1), so it shows a figure and a sliver of Prestige at once and a worker still adds the real part (the balancer tunes it, BT-014); the Base-raising kinds (content.ts PRESTIGE_RAISES) grow it with each tier step
+    // D-0665, D-0666 (E-0260): a Prestige building's ◆ = buildingPerW × its work (the workers' work × its Effectiveness) + its unique
+    // bonus; no division by the Job's places, no flat part a tier (was buildingPerTier 14.5, D-0606), nothing unstaffed (was standingBase 0.1, D-0500)
+    buildingPerW: 26,        // Prestige a point of work (E-0039 r1: was 12; BT-001, E-0101: 26, then ÷ the Job's max places)
     buildingMax: 220,        // balance.md: a maxed, well-staffed Prestige building ≈ 220 (+ its bonus; E-0039 r1: was 160 before the per-W rise)
     // D-0367 (BT-001, BT-005): the ladder, the opening's visible goal. Rung k sits at first + linear k + quad k^2 (rounded to `round`); rung 0 pays a
     // `firstStar` recruit Unknown (D-0366, the bait), the rest cycle `cycle`. D-0426 item 4 (the carrot ladder, prestige.md "The ladder"): small

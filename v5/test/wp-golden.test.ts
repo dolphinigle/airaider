@@ -5,13 +5,9 @@
 // Subset while working: WP_GOLDEN_SEEDS=1,2 npx vitest run test/wp-golden.test.ts (the full check takes ~4 min).
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { P } from '../src/engine';
 import { KINDS, hashOf, playGolden, type Kind, type SeedGolden, type Snap } from './wp-golden-gen';
 
 const golden = JSON.parse(readFileSync(new URL('./wp-golden.json', import.meta.url), 'utf8')) as { meta: { weeks: number }; seeds: Record<string, SeedGolden> };
-// E-0162: WP_GOLDEN_STANDING=0 plays with the Prestige unstaffed base value off. Against the step-A golden (git e6ceaeba:v5/test/wp-golden.json) that
-// replays the pre-refactor numbers byte for byte, which proves the standing base is the only change; against the current file it must fail.
-if (process.env.WP_GOLDEN_STANDING != null) P.prestige.standingBase = Number(process.env.WP_GOLDEN_STANDING);
 const only = process.env.WP_GOLDEN_SEEDS?.split(',').map(x => x.trim()).filter(Boolean);
 
 /** Leaf paths where two snapshots differ: "buildings.Library.output: 4.7 -> 5.1". */

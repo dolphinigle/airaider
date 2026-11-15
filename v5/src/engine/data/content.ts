@@ -239,16 +239,3 @@ export const NEED_BUILDING: Record<Need | Dread, string> = {
   Food: 'Mess Hall', Drink: 'Tavern', Hygiene: 'Bathhouse', Clothing: 'Laundry', Medicine: 'Infirmary', Entertainment: 'Common Room',
   Keep: "Captives' Yard", Discipline: 'Torture Chamber',
 };
-
-// ------------------------------------------------------------ Prestige buildings: what they raise (D-0501, D-0492)
-
-/**
- * Per Prestige building, the half of WP = Base WP × Effectiveness that its upgrades grow (D-0492: "for prestige building, it depends on
- * the building. some raises base WP, some raises effectivness"). 'base': an output building, what it makes or holds stands as a Base
- * (its standing value grows with each tier step). 'eff': a research or quality building, its upgrades multiply the work put in (its
- * standing value stays flat). The card says which (buildingKey.raises). Claude's drafting of the designer's rule, reviewed in play.
- */
-export const PRESTIGE_RAISES: Record<string, 'base' | 'eff'> = {
-  Library: 'eff', Museum: 'eff', Armory: 'eff',
-  Colosseum: 'base', Garden: 'base', 'Guild Hall': 'base', Salon: 'base', Zoo: 'base',
-};

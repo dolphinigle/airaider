@@ -822,7 +822,7 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   if (need === 'Food' && !copy && x.servable.has(need)) return HABITS.foodSlot;
   if (need) return !x.servable.has(need) && !(need === 'Medicine' && x.injured) ? (copy ? 0 : 15) : copy ? 30 : needPrio(need, x.injured, s.roster.thralls.length);
   if (cat === 'Prestige') {
-    if (copy) return 40;
+    if (copy) return x.prestigeWall ? 80 : 55; // D-0665: a second worker adds as much Prestige as the first (was 40 when the places divided it)
     // its Prestige holds up what was bought with it (losing it dims the newest buys), with the margin a player keeps free
     // BT-001 (E-0101): with no Prestige for a standing building, a Prestige building that holds up what is in use outranks the need servers
     // (a dimmed base serves nobody; one Cook-Scribe sent to the Mess Hall left the Library empty, held fell to 0 and nothing ever restarted)
@@ -859,7 +859,7 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
 
 /**
  * The Prestige buildings whose Prestige holds up what is in use, counted together: the rest of held first, then each
- * building's Prestige (last week's, or its tier's part when unstaffed), biggest first, until in use plus the margin is
+ * building's Prestige (last week's, or one worker's when unstaffed: D-0666, an unstaffed one holds none), biggest first, until in use plus the margin is
  * covered. Testing each alone let all of them look spare at once: E-0039 r3 saw five go unstaffed together and held swing
  * 600 ↔ 1,300 every other week. Staffed or not, the same buildings come out, so the pick holds still week to week.
  */
@@ -868,7 +868,7 @@ function neededPrestige(s: GameState): Set<string> {
   return memo(NEEDED_PR, s, () => {
     const pr = s.base.prestige, inUse = pr.entries.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0);
     const bs = Object.values(s.base.buildings).filter(b => category(b.name) === 'Prestige' && (JOBS[b.name] ?? []).length);
-    const worth = (b: (typeof bs)[number]): number => pr.sources[b.name] || P.prestige.buildingPerTier * activeTier(activeNodes(s, b));
+    const worth = (b: (typeof bs)[number]): number => pr.sources[b.name] || P.prestige.buildingPerW;
     let held = pr.held - bs.reduce((a, b) => a + (pr.sources[b.name] ?? 0), 0);
     const out = new Set<string>(), want = inUse + HABITS.prestigeMargin * pr.held;
     for (const b of bs.sort((x, y) => worth(y) - worth(x))) { if (held >= want) break; out.add(b.name); held += worth(b); }
@@ -1522,7 +1522,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { good?: string; it
     case 'slot': return idle > 0 && staffed && slotFull(s, b, n.job ?? 0) ? (need || cat === 'Prestige' ? 60 : 45) : 0;
     // a staffed need building's next tier opens the next items: the Morale past each tier's levels (D-0300)
     case 'tier': return b === 'Dormitory' ? (freeRooms(s) <= 0 ? (roomAtTier(s) ? 55 : handsShort ? 87 : 78) : 30)
-      : b === 'Captive Quarters' ? (freeCells(s) <= 0 && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 55 : 20) : staffed ? 35 : 15;
+      : b === 'Captive Quarters' ? (freeCells(s) <= 0 && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
     case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now
     case 'toggle': {
