@@ -118,7 +118,7 @@ function tileLines(s: GameState, b: BuildingState, cs: Choice[]): string[] {
   if (v.warns.length) out.push(`  ${v.warns.join(' · ')}`);
   out.push('  Production this week:');
   for (const g of v.goods) {
-    const ins = g.inputs.length ? ` · eats ${g.inputs.map(x => `${x.good} ${r1(x.have)}`).join(', ')}` : '';
+    const ins = g.inputs.length ? ` · ${g.ratio ?? 'eats'} (in stock: ${g.inputs.map(x => `${x.good} ${r1(x.have)}`).join(', ')})` : '';
     out.push(`    ${g.good}${g.gateText ? ` [${g.gateText}${g.met ? '' : `; best here ${v.best}`}]` : ''}: ${g.tiles} tile${g.tiles === 1 ? '' : 's'} (+${r1(g.perTile)} a full tile) · +${r1(g.units)} this week · stock ${r1(g.stock)}${g.target != null ? `/${g.target}` : ' (no target)'}${ins}`);
   }
   const ta = cs.find(c => c.cmd.t === 'tileMode');

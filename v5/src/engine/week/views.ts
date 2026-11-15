@@ -336,6 +336,7 @@ export interface TileCell extends TileRow { index: number; caption: string; tip:
 /** One good's line in the production summary (the GUI's crop cards): tiles painted, this week's units, stock against target, inputs. */
 export interface TileGood {
   good: string; icon: string; tiles: number; units: number; perTile: number; stock: number; target: number | null; inputs: { good: string; icon: string; have: number }[];
+  ratio: string | null;      // the designer, 2026-11-15 ("should say the ratio"): what a unit eats, "1 flax → 1 linen" (alternatives joined by "or"); null: made from nothing
   gate: number;              // D-0552: the Job skill level its tiles need (1: none)
   gateText: string | null;   // "Cooking 3" (null: no gate)
   met: boolean;              // a present worker meets the gate
@@ -391,6 +392,7 @@ export function tileView(s: GameState, name: string): TileView | null {
     gate: tileGate(name, g), gateText: tileGate(name, g) > 1 && skill ? `${skill} ${tileGate(name, g)}` : null, met: tileGate(name, g) <= 1 || best + 1e-9 >= tileGate(name, g),
     good: g, icon: goodGlyph(g), tiles: plan.tiles.filter(x => x.good === g).length, units: plan.made[g] ?? 0, perTile: tileYield(g, eff, (mods[g] ?? 0) * b.eff * outputMult(s, name)),
     stock: s.stock[g] ?? 0, target: b.targets?.[g] ?? null, inputs: [...new Set(recipesAt(name, g).flat())].map(x => ({ good: x, icon: goodGlyph(x), have: s.stock[x] ?? 0 })),
+    ratio: recipesAt(name, g).length ? `${recipesAt(name, g).map(r => r.map(x => `1 ${x}`).join(' + ')).join(' or ')} → 1 ${g}` : null,
   }));
   const away = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(activeNodes(s, b), wi, name)).filter(id => p.gone.has(id));
   // D-0552: the work left unused and whose: a worker below the lowest gate of the tiles left unworked, else no tile for it

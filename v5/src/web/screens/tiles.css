@@ -81,6 +81,7 @@
 .tl-pip.idle { border-style: dashed; background: transparent; border-color: var(--edge); }
 .tl-pip.skip { background: repeating-linear-gradient(135deg, rgba(165, 79, 21, .55) 0 2px, transparent 2px 4px); border-color: var(--warn); }
 .tl-units b { font: 700 1.1rem var(--mono); }
+.tl-ratio { font: 600 var(--t-xs) var(--body); color: var(--ink); }
 .tl-eats { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
 .tl-target { display: flex; align-items: center; gap: var(--s2); }
 @media (max-width: 700px) {
