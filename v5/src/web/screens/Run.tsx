@@ -7,18 +7,17 @@
 // only where a rule changed the outcome, the fight clock, and a result card (dealt, taken, healed). Each action is one held beat
 // after Darkest Dungeon (D-0592): a wind-up, the strike, the hit landing with a flash and its number, then a HOLD of the blow and
 // hurt frames while the pair drifts, the others dim and the stage pushes in, then the release; actions play one after another and the
-// fight's clock (its seconds, the attack bars, Retreat's second) stands still through every hold and dialogue line, so fight time
-// runs slower than real time at 1×. All of it runs on one play clock that the speed tabs scale and Pause (or the space bar) holds. Nothing waits for a click: the screen plays each node as the engine resolves it (`go`, kept
-// once it has played) and Retreat is a button any time: pressed while a fight plays, it sends `retreat` with the fight's current
-// second instead, which cuts that fight there (D-0326; the text UI's `retreat <second>`); between nodes it sends `retreat`. Animation comes only from the events' fields (D-0208).
+// fight's clock (its seconds, the attack bars) stands still through every hold and dialogue line, so fight time
+// runs slower than real time at 1×. All of it runs on one play clock that the speed tabs scale and Pause (or the space bar) holds. Nothing waits for a click: the screen plays each node as the engine resolves it (`go`);
+// a quest sent plays to its end (D-0730: no Retreat). Animation comes only from the events' fields (D-0208).
 // The look (ui-language.md, UI pass "run"): a full-width theatre. On top the title and stars, the path bar (NodeChips, the squad's
-// token on the node it stands on, 🎁 on drop nodes), the speed Tabs, Skip, Retreat and 📜; on the stage the beats banner and, top
+// token on the node it stands on, 🎁 on drop nodes), the speed Tabs, Pause, Skip and 📜; on the stage the beats banner and, top
 // right, the loot counter and the rest-of-quest Ring; below it the party bar; the log sits in a Drawer.
 
 import { memo, useEffect, useRef, useState, type ReactNode } from 'react';
 import type { FightHit, Foe, GameEvent, GameState, Merc, Run as RunT } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, attackOf, bestSkill, checkPreview, choices, improvisedText, maxHp, modLabel, nextFight, restClear, step, styleOf } from '../../engine/index';
+import { P, attackOf, bestSkill, checkPreview, choices, improvisedText, maxHp, modLabel, nextFight, restClear, styleOf } from '../../engine/index';
 import { CLASS_IMG, KIND_ICON, PROPS, SKILL_ICON, boltTone, byId, cap, checkProp, foeImg, mercImg, pct, stillPose, tokenLabel, type Act, type Pose } from '../look';
 import { Face, HpBar, Sprite, Stars, preloadArt, preloadUnit } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
@@ -293,7 +292,7 @@ function ResultCard({ r }: { r: Card }) {
   );
 }
 
-export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b: boolean) => void }) {
+export function Run({ s, act, prefs, setPrefs, hold }: ScreenProps & { hold: (b: boolean) => void }) {
   const card = useUnitCard(); // D-0545: a merc on the stage opens its card popup
   const first = useRef(s);
   const run0 = first.current.quest.run;
@@ -321,11 +320,11 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
   const [loot, setLoot] = useState<RunT['banked']>(() => run0?.banked ?? { gold: 0, goods: {}, tickets: [] }); // ticks at each bank beat
   const [logOpen, setLogOpen] = useState(false);
   // The play clock: `ms` of play time, advanced each frame by the real time × the speed unless paused; every wait and timer of the
-  // playback runs on it. fight: a fight is on screen (D-0326: Retreat cuts it at its current second, `at` the last event shown);
+  // playback runs on it. fight: a fight is on screen;
   // f0: the play time at the fight's second 0, so the fight's second now is (ms − f0) / 1000. hold: the fight's clock stands still
   // (f0 moves with ms: a beat's hold, a dialogue line; D-0592). motion: the beat's moves, set from the play clock each frame.
   const ctl = useRef({
-    retreat: false, skip: false, all: false, speed: prefs.speed as number, paused: false, fight: false, at: 0, cut: null as number | null,
+    skip: false, all: false, speed: prefs.speed as number, paused: false, fight: false,
     ms: 0, f0: 0, frame: 0, hold: false, motion: null as ((ms: number) => void) | null,
     waits: [] as { at: number; ok: () => void }[], timers: [] as { at: number; fn: () => void }[],
     max: {} as Record<string, number>, foes: [] as string[], bosses: new Set<string>(), fell: new Set<string>(),
@@ -516,12 +515,11 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
       }
     };
 
-    /** Plays a node's events; returns the index of the first event not played when a mid-fight Retreat cut it (D-0326), else -1. */
-    const play = async (before: GameState, after_: GameState, events: GameEvent[], foes: Foe[] | null, from = 0): Promise<number> => {
+    /** Plays a node's events. */
+    const play = async (before: GameState, after_: GameState, events: GameEvent[], foes: Foe[] | null): Promise<void> => {
       const run = before.quest.run!, idx = run.at, node = run.quest.nodes[idx];
-      if (!from) setActors(as => [...mercActors(before), ...as.filter(a => a.side !== 'merc')]); // downed mercs stand again at 1 HP (D-0305)
-      c.fight = !from && node?.kind === 'fight' && events.some(e => e.t === 'node');
-      c.at = from;
+      setActors(as => [...mercActors(before), ...as.filter(a => a.side !== 'merc')]); // downed mercs stand again at 1 HP (D-0305)
+      c.fight = node?.kind === 'fight' && events.some(e => e.t === 'node');
       if (node && events.some(e => e.t === 'node')) {
         setNodeNow(idx);
         if (node.kind === 'fight' && foes) {
@@ -532,18 +530,16 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
           await travel([{ id: 'prop', name: node.skill, side: 'prop', hp: 0, max: 0, pose: 'idle', down: false, x: 66, prop: checkProp(node.skill), tokens: [] }]);
         }
       }
-      c.f0 = c.ms - from * 1000; // the fight's clock starts once the foes stand
+      c.f0 = c.ms; // the fight's clock starts once the foes stand
       const bank = (): void => { const b = after_.quest.run?.banked; if (b) setLoot(b); }; // the loot counter ticks at the node's bank beat
       const evasive = run.quest.mods.includes('Evasive'), every = P.fight.evasiveEvery;
       for (const [k, e] of events.entries()) {
-        if (tk.dead) return -1;
+        if (tk.dead) return;
         if ('at' in e && typeof e.at === 'number') await sleep(c.f0 + e.at * 1000 - c.ms); // on the fight's clock, which stands still in every beat's hold (D-0592)
-        if (c.cut !== null && c.fight) return k; // D-0326: Retreat pressed mid-fight: the rest is the engine's to redo
-        if ('at' in e && typeof e.at === 'number' && c.fight) c.at = e.at;
         if (e.t === 'fightEnd') c.fight = false;
         switch (e.t) {
           case 'speech': {
-            c.hold = true; // reading time is not fight time (the fight's clock and Retreat stand still)
+            c.hold = true; // reading time is not fight time (the fight's clock stands still)
             setSpeech({ unit: e.unit, text: e.line, moment: e.moment });
             // D-0565/D-0566: before an encounter (the final fight and bosses included) the speaker holds the serious pose; after it, victory
             patch(e.unit, a => (a.down ? {} : { pose: e.moment === 'before' ? 'serious' : 'celebrate' }));
@@ -630,15 +626,14 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
           case 'injury': pop(e.unit, '🩹', 'bad'); say(e.text, 'bad'); break;
           case 'death': say(e.text, 'bad'); break;
           case 'info': say(e.text, 'ai'); break; // the AI's narration (D-0309) goes to the log; the banner shows beats only
-          case 'questEnd': setBanner(e.result === 'win' ? 'Quest complete' : e.result === 'retreat' ? 'The squad retreats' : e.result === 'wipe' ? 'Wiped out' : 'Quest failed'); say(e.text); break;
+          case 'questEnd': setBanner(e.result === 'win' ? 'Quest complete' : e.result === 'retreat' ? 'The squad pulls back' : e.result === 'wipe' ? 'Wiped out' : 'Quest failed'); say(e.text); break;
           default: say(e.text);
         }
       }
-      if (c.fight) setFight(null); // a fight cut mid-way keeps none of its stage
+      if (c.fight) setFight(null);
       c.fight = false;
       await sleep(250);
       if (!tk.dead) { setBanner(''); setView(after_); bank(); if (after_.quest.run) setActors(as => as.map(a => (a.side === 'merc' ? { ...a, hp: a.down ? a.hp : after_.quest.run!.hp[a.id] ?? a.hp } : a))); }
-      return -1;
     };
 
     (async () => {
@@ -647,25 +642,11 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
       let cur = first.current;
       if (cur.phase === 'run') hold(true);
       while (!tk.dead && cur.phase === 'run' && cur.quest.run && !cur.quest.run.result) {
-        const list = choices(cur), ch = c.retreat ? byId(list, 'retreat') : byId(list, 'go');
+        const ch = byId(choices(cur), 'go');
         if (!ch) break;
-        const foes = ch.id === 'go' ? nextFight(cur)?.foes ?? null : null;
-        // the node as the engine resolves it, played before it is kept, so a Retreat pressed mid-fight can cut it (D-0326)
-        const shown = ch.id === 'go' ? step(cur, ch.cmd) : null;
-        let r: ReturnType<typeof act>;
-        if (shown) {
-          const k = await play(cur, shown.state, shown.events, foes);
-          if (tk.dead) return;
-          const cut = c.cut, seen = c.at;
-          r = act(k >= 0 && cut !== null ? { t: 'retreat', at: cut } : ch.cmd);
-          if (r && k >= 0) { // the same fight up to the cut (the engine is deterministic): play on from the first event not yet shown
-            const from = r.events.findIndex(e => e.t === 'fightEnd' || ('at' in e && typeof e.at === 'number' && e.at > seen));
-            await play(cur, r.state, r.events.slice(Math.max(0, from)), null, cut ?? 0);
-          }
-        } else {
-          r = act(ch.cmd);
-          if (r) await play(cur, r.state, r.events, foes);
-        }
+        const foes = nextFight(cur)?.foes ?? null;
+        const r = act(ch.cmd);
+        if (r) await play(cur, r.state, r.events, foes);
         if (!r || r.state === cur) break;
         c.skip = c.all; // Skip quest keeps skipping every node and the pause before the reward
         cur = r.state;
@@ -681,7 +662,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
 
   const run = view.quest.run;
   if (!run) return <section className="screen"><p>No quest is running.</p><button type="button" className="btn" onClick={() => hold(false)}>Continue</button></section>;
-  const q = run.quest, retreat = byId(cs, 'retreat');
+  const q = run.quest;
   const speeds = ([1, 2, 4] as const).map(n => ({ key: String(n), label: `${n}×`, tip: [`Speed ${n}×`] }));
   const mercsShown = actors.filter(a => a.side === 'merc');
   const foesShown = actors.filter(a => a.side === 'foe' && !a.leaving), foeCount = foesShown.length;
@@ -702,15 +683,7 @@ export function Run({ s, cs, act, prefs, setPrefs, hold }: ScreenProps & { hold:
           <span data-testid="run-speed"><Tabs items={speeds} value={String(prefs.speed)} onChange={k => setPrefs(p => ({ ...p, speed: Number(k) as 1 | 2 | 4 }))} /></span>
           <button type="button" className="btn small" data-testid="run-pause" aria-pressed={paused} disabled={ended} {...tip([paused ? 'Resume' : 'Pause', 'or press the space bar'], { named: true })} onClick={e => { setPaused(p => !p); e.currentTarget.blur(); }}>{paused ? '▶ Resume' : '⏸ Pause'}</button>
           <button type="button" className="btn small" disabled={ended} {...tip(['Skip', 'Play the whole quest at once and go to the reward'], { named: true })} onClick={() => { ctl.current.skip = true; ctl.current.all = true; }}>Skip ▸▸</button>
-          {ended
-            ? <button type="button" className="btn go" onClick={() => hold(false)}>See the reward ▸</button>
-            : <button type="button" className="btn danger small" disabled={!retreat || ctl.current.retreat} {...tip([retreat?.label ?? 'Retreat'], { named: true })} onClick={() => {
-              const c = ctl.current;
-              c.retreat = true;
-              // D-0326: mid-fight, the fight's current second (past the last event shown, so everything shown stands); else before the next node
-              if (c.fight) c.cut = Math.round(Math.max(c.at + 0.1, simNow()) * 10) / 10;
-              else c.skip = true;
-            }}>Retreat</button>}
+          {ended && <button type="button" className="btn go" onClick={() => hold(false)}>See the reward ▸</button>}
           <span data-testid="run-log-btn"><IconBtn icon="📜" tip={['Log', 'What happened so far']} onClick={() => setLogOpen(true)} /></span>
         </span>
       </div>

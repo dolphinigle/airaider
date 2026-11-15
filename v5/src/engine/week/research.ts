@@ -347,7 +347,7 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
         return { effect: e('base', `need:${n.item}`, pts, 'points', goods.length ? (durable ? 'lasts' : 'stock') : null), line: `${raisesText(rs)} ${unit}${cond}${extra}` };
       }
       // D-0690: the Wanted notice's line carries its price (P.quest.innSeekRows)
-      if (n.id === INN_SEEK_NODE && name === 'Inn') return { effect: e('special', 'building', 0, ''), line: `name a skill: every recruit comes with it, the star odds read ${P.quest.innSeekRows} work lower while it is on` };
+      if (n.id === INN_SEEK_NODE && name === 'Inn') return { effect: e('special', 'building', 0, ''), line: `name a skill: every recruit comes with it at its lowest star, the star odds read ${P.quest.innSeekRows} work lower while it is on` };
       if (n.kind === 'special') return { effect: e('special', 'building', 0, ''), line: nm.specials?.[n.label] ?? cap(n.label) };
       const pct = Math.round(P.base.toggleMod * 100);
       return { effect: e('eff', 'building', pct, '%', 'stock'), line: `uses ${list(n.consumes ?? [])}: ${raisesText(rs)}` };

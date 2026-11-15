@@ -1,8 +1,8 @@
 // D-0599 (designer: "the engine rolls quest outcome etc first? then the dialogue can eg if someone is down, someone is injured, someone
 // dealt a lot of damage, etc, comment on the fight just now", "including the end of quest dialogue"): the run foreseen at departure.
-// The whole quest plays on a deep copy of the game with no retreat (advanceRun, what the `go` command runs), and each node's facts
-// are read off it (Run.facts, recorded as a node plays). The run draws no input but Retreat, so the real run then plays out exactly
-// as foreseen unless the squad pulls out. The copy leaves the real state untouched (its rng included). Flavor only: no rule reads it.
+// The whole quest plays on a deep copy of the game (advanceRun, what the `go` command runs), and each node's facts are read off it
+// (Run.facts, recorded as a node plays). The run draws no input (D-0730: no Retreat), so the real run then plays out exactly as
+// foreseen. The copy leaves the real state untouched (its rng included). Flavor only: no rule reads it.
 
 import type { GameState, NodeFacts, Run } from '../types';
 import { clone, findMerc } from '../util';
@@ -12,7 +12,7 @@ import { callName } from './dialogue';
 
 const KIND_WORD: Record<string, string> = { recruit: 'recruit', captive: 'captive', material: 'unidentified Material' };
 
-/** The real run as it will play with no Retreat: each node's facts, where and how it ends, the gold banked and the finds in words. */
+/** The real run as it will play: each node's facts, where and how it ends, the gold banked and the finds in words. */
 export function foresee(s: GameState): NonNullable<Run['foreseen']> {
   return foreseeCopy(s).foreseen;
 }

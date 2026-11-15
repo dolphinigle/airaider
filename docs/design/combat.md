@@ -1,7 +1,7 @@
 # Combat and foes
 The autobattle: a squad of 1 to 3 mercs, each with one attack on one timer, against a quest's foes; it wins by Power plus the right classes for the quest's traits (D-0556, D-0561).
 
-Every number on this page is a starting sketch that testing may change (D-0321); the class, move and foe numbers live in `v5/src/engine/params.ts` (`P.fight`). Who goes on a quest, quest lines, checks, rewards and Retreat's payout: [quests.md](quests.md). Merc level, attributes, skill levels, relic slots, injury traits: [mercs.md](mercs.md). Sprites, the run screen and AI naming: [ui-ai.md](ui-ai.md).
+Every number on this page is a starting sketch that testing may change (D-0321); the class, move and foe numbers live in `v5/src/engine/params.ts` (`P.fight`). Who goes on a quest, quest lines, checks and rewards: [quests.md](quests.md). Merc level, attributes, skill levels, relic slots, injury traits: [mercs.md](mercs.md). Sprites, the run screen and AI naming: [ui-ai.md](ui-ai.md).
 
 ## Pending effective-level HP refinement (D-0389)
 
@@ -9,7 +9,7 @@ Consolidated D-0389: mercs/Thralls keep real level/EXP, effective level = min(re
 
 ## The shape of combat
 
-- **Fights are full autobattles.** The player acts before the fight, by picking the squad and its order; inside it the only input is the Retreat button (D-0289, D-0293, D-0305).
+- **Fights are full autobattles.** The player acts before the fight, by picking the squad and its order; inside it there is no input: a quest sent plays to its end (D-0289, D-0293, D-0305; D-0730 removed Retreat).
 - **A fight is mostly a Power check, with a little strategy:** more levels, more mercs or more damage solve it; the quest's traits point at classes, so the squad picked for the quest matters (D-0293, D-0556 item 7).
 - **The squad is 1, 2 or 3 mercs,** growing over the game; the quest sets the size (D-0293). Detail: [quests.md](quests.md).
 - **No per-quest loadout:** the player picks mercs, never their moves (D-0293).
@@ -24,7 +24,7 @@ Consolidated D-0389: mercs/Thralls keep real level/EXP, effective level = min(re
 - **A merc's first attack comes after two thirds of its cooldown;** each foe's first comes at a random offset within two thirds of its timer (D-0315; D-0575: the opening keeps its share of the shorter fight, `P.fight.opening`).
 - **Order:** the player sets the squad's order; the front merc is the first living one (D-0296, D-0315). Foes stand in a line; a boss's place depends on the boss (D-0295).
 - **Every single-target attack hits the front foe** (the first living one); foes always hit the front merc (D-0556 item 2, D-0315).
-- **A fight ends when one side is down** (D-0315), or at the hard stop (240 s), which counts as a lost fight: the squad pulls back with Retreat's payout (D-0561 item 6). Then the quest moves on with no click (D-0305).
+- **A fight ends when one side is down** (D-0315), or at the hard stop (240 s), which counts as a lost fight: the squad pulls back with what it banked (D-0561 item 6). Then the quest moves on with no click (D-0305).
 - **The clock** (D-0556 item 15, D-0561 item 6): from 30 s (40 s in a boss fight; D-0575, was 45 / 60 on the coordinator's ruling on E-0207) every foe hit grows 9% a second past the start (D-0575, was 6%). It sits a little after a normal fight ends, so a normal squad rarely sees it and a healer-heavy squad runs into it. An event marks its start. It replaces the 180 s stall Retreat.
 
 ## Classes
@@ -158,14 +158,14 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 - **Foes grow by a hand-tuned table per quest level, not a formula** (D-0297): about +20% HP and damage a level. Early rows keep foes level with a bare merc; later rows run ahead of skill level alone, so late quests need the right classes and decent mods (D-0297).
 - **Skill level is the main Power lever;** relics, Morale and room effects close the late gap (D-0297).
 
-## HP, injuries, death, Retreat
+## HP, injuries, death
 
 - **Merc HP comes from merc level and CON** (D-0297, D-0298).
 - **HP carries over between a quest's fights,** and heals fully when the squad comes home (D-0293, D-0305, D-0450), except in a Medicine shortage (D-0451; [mercs.md](mercs.md)). **After each won fight every merc in the squad heals 15% of max HP** (D-0324).
 - **0 HP: out of the fight and 1 injury.** The merc returns with 1 HP in the next fight, plus the heal after the fight (D-0324). No Death's Door (D-0305).
 - **The 4th injury kills** (D-0305, D-0308). Injury traits and their treatment: [mercs.md](mercs.md), [base.md](base.md).
 - **A wipe ends the quest** (D-0305).
-- **Retreat is an optional button, pressable at any time;** never a prompt (D-0305, D-0315). Payout: [quests.md](quests.md).
+- **No Retreat** (D-0730, the designer: "remove retreat. its not working anyways."): a quest sent plays to its end; a wipe or the hard stop ends it early with what was banked (D-0305, D-0315 had a Retreat button).
 - **Skill XP:** a fight trains the class skill (never a second combat skill, D-0585); a merc with no combat skill trains its best skill at the fight's rate (D-0561 item 11).
 
 ## Fight events and the result (D-0561 item 14)
@@ -194,7 +194,6 @@ The engine's events carry everything the stage draws, so no UI reads the engine 
 - **D-0575's pace (fights at two thirds):** both sides hit 1.5× as hard against the other side's HP (the foe scales); every number counted in seconds of a fight keeps its place (the opening, the clock's start and rate, Regenerating's rate, Charging's and Slow Start's opening) and Spirit's help × 1.5; the foes' hits then came back to 2.9 (from 3.0) on the quick bench (the foes' hits grew against merc HP); D-0582 set them to 3.0 again. Kept: cooldowns, timers, pushes, rallies and Evasive's 4 s renewal (they count against cooldowns, which stay), the no-heal times (they bridge the gap between a merc's hits: Withering Blast's 6 s at 4 s took Magic on Regenerating from 24% to 16% won, E-0207), Thorns (a share of a foe hit, so it grew with the hits) and the 240 s hard stop (a safety). Claude's reading (build), E-0207 "D-0575 pace".
 - **Battle mods per fight:** every fight in a quest carries the quest's battle mods and family; the boss stands in for one foe in the quest's last fight, at a place in the line hashed from its quest. Claude's reading (build).
 - **Death timing:** the merc dies when its 4th injury lands and leaves the fight at once. Claude's reading.
-- **Retreat in a run:** a Retreat pressed while a fight plays cuts that fight at that second (D-0326): the fight resolves up to it (`retreatAt`), what was taken before stands, and the cut fight counts as not cleared.
 - **Simulation:** a fixed 0.1 s step and the save's seeded RNG, so a fight replays the same and runs headless in the bench (D-0323); a `quiet` run (the odds' sims) builds no events and plays the same.
 - **Form:** each fight rolls the foes' form once, a factor on every foe hit, log-uniform with a spread of 0.3 (E-0043 round 8b). The shown odds play it out like the rest of the fight. Claude's reading (build).
 - **Shown odds:** the board, the run screen and the auto-player show the real fight played out (E-0043 round 8a): each fight left in the quest run 64 times on local seeds with HP carried, the downed back at 1 HP with an injury (the 4th kills), D-0324's heal after each won fight; win = the share of runs that clear every fight. Claude's reading.
@@ -206,7 +205,7 @@ None.
 
 ## Build checklist
 
-1. A fight runs with no player input; only Retreat can interrupt it (D-0289, D-0305).
+1. A fight runs with no player input (D-0289, D-0305, D-0730).
 2. A squad takes 1 to 3 mercs in the player's order; the quest sets the size (D-0293).
 3. Each unit has one attack on one timer; a merc's first comes after two thirds of its cooldown, a foe's within two thirds of its timer (D-0575); no queue, no tokens (D-0556 item 2).
 4. Every single-target attack hits the first living foe; Magic hits every foe; Double Shot the front two; Finishing Shot the weakest; foes hit the first living merc (D-0556, D-0315).

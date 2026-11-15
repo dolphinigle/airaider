@@ -40,10 +40,9 @@ export interface FightInput {
   resist: DamageType | null;
   immune: boolean;
   boss?: boolean;          // a boss fight: the clock starts later (D-0561 item 6)
-  retreatAt?: number;      // seconds: a Retreat pressed mid-fight cuts it here (D-0326; both UIs: the retreat command's `at`)
 }
 
-export type FightOutcome = 'win' | 'wipe' | 'stall' | 'retreat';
+export type FightOutcome = 'win' | 'wipe' | 'stall';
 
 /** D-0561 item 14: one merc's fight in numbers (the result card): damage dealt, damage taken, HP given (heals and wards it gave). */
 export interface FightStat { id: string; dealt: number; taken: number; healed: number }

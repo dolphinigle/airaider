@@ -1,4 +1,4 @@
-// The quest system: docs/design/quests.md Build checklist (board, card, budget, War Room, run, checks, Retreat, Inn, Market).
+// The quest system: docs/design/quests.md Build checklist (board, card, budget, War Room, run, checks, Inn, Market).
 import { describe, expect, it } from 'vitest';
 import { attrTenths, choices, effLevel, newGame, P, skillAttr, step, worldView } from '../src/engine';
 import type { Command, GameEvent, GameState, Quest } from '../src/engine/types';
@@ -8,7 +8,7 @@ import { ATTRS, GOODS, JOBS } from '../src/engine/data';
 import { newMaterial, sellables } from '../src/engine/roster';
 import { autoPick } from '../src/cli/policy';
 import { fightShare, makeFoes } from '../src/engine/fight';
-import { advanceRun, bankRun, checkChance, checker, goldMult, makeBoard, nextWeekQuest, questValue, retreatRun, startRun } from '../src/engine/quest';
+import { advanceRun, bankRun, checkChance, checker, goldMult, makeBoard, nextWeekQuest, questValue, startRun } from '../src/engine/quest';
 
 const ids = (s: GameState): string[] => choices(s).map(c => c.id);
 const doId = (s: GameState, id: string): GameState => {
@@ -115,7 +115,7 @@ describe('the quest card (quests.md "The quest card")', () => {
     const fights = (q: Quest) => q.nodes.filter(n => n.kind === 'fight');
     const easy = qs.find(q => q.difficulty === 'easy')!, hard = qs.find(q => q.difficulty === 'hard')!;
     expect(fights(hard).length).toBe(3); // D-0644: three fights only on hard
-    expect(fights(easy).length).toBe(2); // the retreat between fights stays
+    expect(fights(easy).length).toBe(2);
     expect(questFoeHp(hard)).toBeGreaterThan(questFoeHp(easy)); // the whole quest holds more foe (the card's level in: easy sits a level under, hard one over)
     for (const q of [easy, hard]) { // the fights' shares sum to the budget; each fight's foe HP and damage scale with its share
       const fs = fights(q);
@@ -261,12 +261,12 @@ describe('a run (quests.md "A run")', () => {
     return { s, q, x: withRun(s, q, s.roster.mercs.slice(0, q.size).map(m => m.id)) };
   };
 
-  it('10. plays every node in order with no input; Retreat is offered at every moment of the run and never asked', () => {
+  it('10. plays every node in order with no input; no Retreat is offered (D-0730)', () => {
     const { x } = setup(21);
     let s = x;
     const seen: number[] = [];
     while (s.quest.run && !s.quest.run.result && s.phase === 'run') {
-      expect(ids(s)).toContain('retreat');
+      expect(ids(s)).not.toContain('retreat');
       const r = step(s, { t: 'go' });
       seen.push(...r.events.flatMap(e => (e.t === 'node' ? [e.index] : [])));
       s = r.state;
@@ -338,7 +338,7 @@ describe('a run (quests.md "A run")', () => {
     }
   });
 
-  it('13. Retreat keeps every drop on passed nodes plus the gold for each fight cleared', () => {
+  it('13. a run that ends early (a wipe) keeps every drop on passed nodes plus the gold for each fight cleared', () => {
     const s = newGame({ seed: 24 });
     const q = clone(s.quest.board[2]!);
     const m = s.roster.mercs[0]!;
@@ -347,9 +347,8 @@ describe('a run (quests.md "A run")', () => {
     q.nodes[0] = { kind: 'fight', foes: 2, boss: false, gold: 11, drop };
     const x = withRun(s, q, [m.id]);
     advanceRun(x, []);
-    retreatRun(x, []);
     const run = x.quest.run!;
-    expect(run.result).toBe('retreat');
+    run.result = 'wipe'; // the squad goes down at the next node
     expect(run.banked.gold).toBe(11);
     expect(drop.kind === 'ticket' ? run.banked.tickets.map(t => t.id) : Object.keys(run.banked.goods)).toEqual(drop.kind === 'ticket' ? [drop.ticket.id] : [drop.good]);
     const gold0 = x.gold;
@@ -366,7 +365,7 @@ describe('a run (quests.md "A run")', () => {
     m.traits = m.traits.filter(t => t.kind !== 'personality' && t.kind !== 'mood').concat({ kind: 'personality', name: 'Greedy' }); // no other gold trait, no mood on CHA
     const x = withRun(s, q, [m.id]);
     x.quest.run!.banked.gold = 100;
-    retreatRun(x, []);
+    x.quest.run!.result = 'wipe';
     const g = x.gold;
     bankRun(x, []);
     expect(x.gold - g).toBe(Math.round(100 * (1 + 5 * P.quest.chaGold + (P.quest.traitGold.Greedy ?? 0))));

@@ -497,7 +497,8 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   const count = weighted(r, p.starredCount, x => x[1])[0];                                                   // 2
   const slots = Math.max(1, count - nBattle, lw.length), freeN = slots - lw.length;                         // non-battle slots, the leans' first (D-0585: a slot each combat skill)
   const restN = Math.max(0, freeN - 1);                                                                      // wild + combat slot
-  const leanStars = [...lw, ...lb].map(k => rollCurve(r, leanFloor(k)));                                       // D-0466 item 3: a floor
+  const exact = (k: SkillName): boolean => hit.some(l => l.group === 'Skill' && l.name === k && l.exact); // D-0712: the Wanted notice's skill
+  const leanStars = [...lw, ...lb].map(k => { const st = rollCurve(r, leanFloor(k)); return exact(k) ? leanFloor(k) : st; }); // D-0466 item 3: a floor (the draw kept, so the dice order stands)
   const workStars = Array.from({ length: freeN }, () => rollCurve(r));                                       // 3
   const battleStars = Array.from({ length: nBattle - lb.length }, () => rollCurve(r));
   const taken: SkillName[] = [...lw, ...lb];
@@ -689,21 +690,26 @@ export const innSteps = (s: GameState): number => (buildingOutput(s, 'Inn') - 1)
 export const INN_SEEK_NODE = 'special:Wanted notice';
 /** The Inn's Wanted notice is bought and running (Prestige not dark). */
 export const innSeekOpen = (s: GameState): boolean => { const b = s.base.buildings.Inn; return !!b && (activeNodes(s, b)[INN_SEEK_NODE] ?? 0) > 0; };
-/** The skill the Inn is looking for this week, or null (off, or the notice not bought or dark). */
-export const innSeek = (s: GameState): SkillName | null => (innSeekOpen(s) && s.base.buildings.Inn!.seek ? (s.base.buildings.Inn!.seek as SkillName) : null);
+/** D-0712: a skill the Wanted notice can name: its minimum star below P.quest.innSeekBelow (the notice's recruit holds it at that star). */
+export const innSeekable = (k: SkillName): boolean => minStar(k) < P.quest.innSeekBelow;
+/** The skill the Inn is looking for this week, or null (off, the notice not bought or dark, or a skill it cannot name). */
+export const innSeek = (s: GameState): SkillName | null => {
+  const k = innSeekOpen(s) ? s.base.buildings.Inn!.seek as SkillName | undefined : undefined;
+  return k && innSeekable(k) ? k : null;
+};
 /** The steps the Inn's odds are read at: its work's, P.quest.innSeekRows lower while it looks for a skill, never below the first row. */
 export const innDealSteps = (s: GameState, steps = innSteps(s)): number => (innSeek(s) ? Math.max(0, steps - P.quest.innSeekRows) : steps);
 /**
  * The Inn's recruit ticket (D-0300; D-0669, D-0690): the quality from its odds row, the leans dealt from it. While it looks for a
- * skill the row is read P.quest.innSeekRows lower and the ticket carries a Guaranteed lean on that skill, at its minimum star or
- * at the star a dealt lean on it gave (that lean folds in), so the recruit always holds the skill, its star rolled on the curve.
+ * skill the row is read P.quest.innSeekRows lower and the ticket carries a Guaranteed lean on that skill at EXACTLY its minimum star
+ * (D-0712, E-0290 option B: a dealt lean on it gives way, and the curve never raises it), so the recruit always holds the skill at
+ * its lowest star. The ticket is made at the End week click on the prepared week (D-0721), so the star is fixed there, in the lean.
  */
 export function innTicket(s: GameState): Ticket {
   const seek = innSeek(s);
   if (!seek) return newTicket(s, 'recruit', innFloorStar(s), 1, 'inn');
   const quality = rowStar(s, innDealSteps(s)), dealt = dealUnitLeans(s.rng, quality);
-  const same = dealt.find(l => l.group === 'Skill' && l.name === seek);
-  const lean: Lean = { group: 'Skill', name: seek, star: Math.max(minStar(seek), same?.star ?? 0), strength: 'guaranteed' };
+  const lean: Lean = { group: 'Skill', name: seek, star: minStar(seek), strength: 'guaranteed', exact: true };
   return newTicket(s, 'recruit', quality, 1, 'inn', [lean], dealt);
 }
 /** A star row's mean quality star (rowStar's draw read as its expectation, no rng): the Research screen's Inn and Market key number. */

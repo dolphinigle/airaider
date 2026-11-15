@@ -4,8 +4,8 @@
 // request list (their `week` is the prepared week's, so they live through the week turn). Leaving the report adopts it.
 //
 // Valid: the real week resolves to the copy's key (prepKey: the rng stream, the id counter, gold, stock, Prestige and the units).
-// A Retreat always breaks it (fewer dice drawn); so does anything else that made the real week differ. Then it is thrown away and
-// the next week is made at the report as before. Reward-screen choices (hire, keep, pass, a reveal) come after the check: they
+// With no Retreat (D-0730) nothing in play should break it; the key stays as a safety net: anything that made the real week differ
+// (a late AI answer that moved a fact the week reads) throws it away, and the next week is made at the report as before. Reward-screen choices (hire, keep, pass, a reveal) come after the check: they
 // never throw it away (the one-week lag D-0721 accepts). The prepared content names no unit (the board, the Market, the Contracts
 // offers and the events read the roster but keep no unit id), so a hire or a pass cannot leave it pointing at nobody.
 

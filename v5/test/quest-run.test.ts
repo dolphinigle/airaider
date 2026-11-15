@@ -117,7 +117,7 @@ describe('injuries and HP in a run (quests.md "Injuries and healing")', () => {
     expect(r.state.roster.mercs.find(m => m.id === b)!.injuries).toHaveLength(1);
   });
 
-  it('a wipe ends the quest and keeps what was banked, like a Retreat', () => {
+  it('a wipe ends the quest and keeps what was banked', () => {
     const { s, a, b } = run2(44);
     fight.script = [{ down: [], won: true }, { down: [a, b], won: false }];
     advanceRun(s, []);
