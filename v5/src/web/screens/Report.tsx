@@ -2,8 +2,9 @@
 // chip; three tiles (🪙 the new gold amount with the week's change, D-0590, ◆ the Prestige gauge from prestigeBar with its change, 🙂 the mercs' mean Morale with its
 // change and '▲N can level' from levelSummary; ⛓ Terror as a fourth when thralls exist); each good's overall plus or minus
 // this week (report.net: the stock before and after the week resolved); alerts as face
-// chips (level-ups, hunger and thirst streaks); one dialogue section (Talk, D-0590: large faces, the reason at the right); then the work as building tiles
-// (art, worker faces, output chips) with a 'Worker of the week' spotlight in the work pose. Per-merc Morale is in a Drawer.
+// chips (level-ups, hunger and thirst streaks); one dialogue section (Talk, D-0590: large faces, the reason at the right); the week at the
+// base (D-0783: a small animated scene per kind of week: at work with what it made, serving a need, healing, training, no Job, on loan,
+// back from the quest); then the work as building tiles (art, worker faces, output chips). Per-merc Morale is in a Drawer.
 // D-0540: 'XP this week', a face per unit with its XP gained and bar; D-0543: a chip per skill
 // level-up under the face and a '⤒ N skill level-ups' headline chip.
 // Everything is read from s.report (the engine wrote it when the week resolved), the week's history lines and engine reads.
@@ -13,12 +14,12 @@ import { faceKey, useSpeakOnShow } from '../voice';
 import type { GameState, Merc, ReportSkillUp, RungPaid, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
 import { NEED_OF, P, RESOURCE_GLYPH, RUNG_GLYPH, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, prestigeBar, reportTalk, rungsPaid, standingAt, type PrestigeBar } from '../../engine/index';
-import { KIND_ICON, SKILL_ICON, buildingImg, byId, goodIcon, mercImg, r1, unitById, type Mood } from '../look';
+import { KIND_ICON, SKILL_ICON, buildingImg, byId, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TicketChips } from '../icons';
 import { TypeIcon } from '../TypeIcon';
 import { RewardPopup } from '../RewardPopup';
-import { ChoiceBtn, Face, Silhouette } from '../ui';
+import { ChoiceBtn, Face, Silhouette, Sprite } from '../ui';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, signed, num, tip, useUnitCard, type Tone } from '../kit';
 
 /** A face on the report opens its unit's card (read-only here: the popup lists no choices off a planning screen), on a click and a right-click. */
@@ -102,20 +103,66 @@ function WorkTile({ s, name, lines }: { s: GameState; name: string; lines: WorkL
   );
 }
 
-/** The top producers in their work pose (the ones with art), each with what they made. */
-function Spotlight({ s, work }: { s: GameState; work: WorkLine[] }) {
-  const card = useUnitCard();
-  const top = work.filter(w => positive(w.made).length && mercImg(unitById(s, w.unit), 'work')).sort((a, b) => b.wp - a.wp).slice(0, 3);
-  if (!top.length) return null;
+// ------------------------------------------------------------ the week at the base (D-0783)
+
+/** A scene's kind: one per kind of week that truly happened (the work lines and each unit's week, xp.did, of s.report). */
+type SceneKind = 'quest' | 'work' | 'serve' | 'heal' | 'train' | 'leisure' | 'loan';
+interface Scene { kind: SceneKind; unit: string; act: Act; building?: string; text: string; made?: [string, number][] }
+/** A small string hash (FNV-1a): who a scene shows is dealt by the seed, the week and the kind, so the faces change week to week. */
+const hash = (k: string): number => { let h = 2166136261; for (let i = 0; i < k.length; i++) { h ^= k.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; };
+
+/** The week's scenes: each kind's candidates from the report, one dealt per kind, a unit in one scene at most, those with frames for
+ *  the act first (look.ts mercPlay). Every caption is a fact the report holds. */
+function weekScenes(s: GameState): Scene[] {
+  const r = s.report!, xp = r.xp ?? {}, out: Scene[] = [], used = new Set<string>();
+  const outcome = r.quest ? OUTCOME[r.quest.outcome] ?? r.quest.outcome : '';
+  const lines = (pred: (w: WorkLine) => boolean) => r.work.filter(w => pred(w) && unitById(s, w.unit));
+  const did = (k: string) => Object.entries(xp).filter(([u, x]) => x.did === k && unitById(s, u)).map(([u]) => u);
+  const kinds: { kind: SceneKind; act: Act; ids: string[]; make: (u: string) => Omit<Scene, 'kind' | 'unit' | 'act'> }[] = [
+    { kind: 'quest', act: r.quest?.outcome === 'win' ? 'celebrate' : 'hurt', ids: did('quest'), make: () => ({ text: r.quest ? `${outcome}: ${r.quest.title}` : 'on the quest' }) },
+    { kind: 'work', act: 'work', ids: lines(w => !w.note && positive(w.made).length > 0).map(w => w.unit), make: u => { const w = r.work.find(x => x.unit === u)!; return { building: w.building, text: `at the ${w.building}`, made: positive(w.made) }; } },
+    { kind: 'serve', act: 'work', ids: lines(w => !w.note && !positive(w.made).length && !!NEED_OF[w.building]).map(w => w.unit), make: u => { const w = r.work.find(x => x.unit === u)!; return { building: w.building, text: `serves ${NEED_OF[w.building]} at the ${w.building}` }; } },
+    { kind: 'heal', act: 'rest', ids: lines(w => w.note === 'patient').map(w => w.unit), make: u => {
+      const w = r.work.find(x => x.unit === u)!, n = unitById(s, u)?.injuries.length ?? 0;
+      return { building: w.building, text: `healing in the ${w.building}${n ? ` · ${n} ${n > 1 ? 'injuries' : 'injury'} left` : ''}` };
+    } },
+    { kind: 'train', act: 'serious', ids: lines(w => w.note === 'lesson' || w.note === 'trainee').map(w => w.unit), make: u => { const w = r.work.find(x => x.unit === u)!; return { building: w.building, text: w.skill ? `learns ${w.skill}` : `trains at the ${w.building}` }; } },
+    { kind: 'leisure', act: 'leisure', ids: did('idle'), make: () => ({ text: 'no Job this week' }) },
+    { kind: 'loan', act: 'walk', ids: did('loan'), make: () => ({ text: 'out on loan' }) },
+  ];
+  for (const k of kinds) {
+    const free = [...new Set(k.ids)].filter(u => !used.has(u));
+    if (!free.length) continue;
+    const framed = free.filter(u => mercPlay(unitById(s, u), k.act)), pool = framed.length ? framed : free;
+    const unit = pool[hash(`${s.seed}:${r.week}:${k.kind}`) % pool.length]!;
+    used.add(unit);
+    out.push({ kind: k.kind, unit, act: k.act, ...k.make(unit) });
+  }
+  return out;
+}
+
+/** The week at the base (D-0783; the designer: "a cute section where you put animations in, e.g., someone working and how much its
+ *  producing, someone resting, someone leisuring"): a small scene per kind of week, the unit's frames playing over its building's
+ *  art (a plain ground where there is none), the caption written under it. A click or right-click on a scene opens the unit's card. */
+function WeekStrip({ s }: { s: GameState }) {
+  const card = useUnitCard(), scenes = weekScenes(s);
+  if (!scenes.length) return null;
   return (
-    <div className="wr-spot" data-testid="spotlight" {...tip(['Worker of the week', 'the most work this week'])}>
-      <span className="wr-spot-h" aria-hidden="true">🏅</span>
-      {top.map((w, i) => {
-        const m = unitById(s, w.unit)!;
+    <div className="wr-week" data-testid="week-strip">
+      {scenes.map(sc => {
+        const m = unitById(s, sc.unit)!, b = sc.building ? s.base.buildings[sc.building] : undefined;
         return (
-          <figure key={i} className="wr-spot-c" data-card={m.id} {...cardPress(() => card.openUnit(m.id))} {...tip([m.name, w.building, `${r1(w.wp)} work`, 'click: the card'])}>
-            <img className="cell" src={mercImg(m, 'work')!} alt={`${m.name} at work`} />
-            <figcaption><b>{m.name.split(' ')[0]}</b>{positive(w.made).map(([g, n]) => <Chip key={g} size="sm" icon={<GoodIcon good={g} />} n={n} tip={[g]} />)}</figcaption>
+          <figure key={sc.kind} className={`wr-scene k-${sc.kind}`} data-testid="week-scene" data-kind={sc.kind} data-card={m.id} {...cardPress(() => card.openUnit(m.id))}
+            {...tip([m.name, sc.text, 'click: the card'])}>
+            <span className="wr-stage">
+              {b ? <img className="wr-bg" src={buildingImg(b.name, b.tier)} alt="" draggable={false} /> : <span className="wr-ground" aria-hidden="true" />}
+              <span className="wr-fig"><Sprite m={m} pose={sc.act} name={m.name} /></span>
+            </span>
+            <figcaption>
+              <b>{m.name.split(' ')[0]}</b>
+              <span className="wr-fact">{sc.text}</span>
+              {sc.made && sc.made.length > 0 && <span className="wr-made">{sc.made.map(([g, n]) => <Chip key={g} size="sm" icon={<GoodIcon good={g} />} n={n} tip={[g]} />)}</span>}
+            </figcaption>
           </figure>
         );
       })}
@@ -432,7 +479,7 @@ export function Report({ s, cs, send, aiWait }: ScreenProps) {
       <Alerts s={s} />
       <XpStrip s={s} />
       <Talk s={s} />
-      <Spotlight s={s} work={r.work} />
+      <WeekStrip s={s} />
       {byBuilding.size > 0 && <div className="wr-work" data-testid="work-tiles">{[...byBuilding].map(([b, lines]) => <WorkTile key={b} s={s} name={b} lines={lines} />)}</div>}
       <InnResult s={s} />
       {news.length > 0 && <div className="wr-news" data-testid="report-news">{news.map((x, i) => <div key={i} className="wr-new"><span aria-hidden="true">{x.icon}</span> {x.l.replace(/ \(D-\d+\)/g, '')}</div>)}</div>}

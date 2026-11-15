@@ -1534,8 +1534,9 @@ function avenueNode(s: GameState, b: string, kind: string, staffed: boolean): nu
 
 function nodeScore(s: GameState, b: string, kind: string, n: { good?: string; item?: string; consumes?: string[]; job?: number }, wanted: Set<string>, idle: number, gold = 0): number {
   const cat = category(b), need = NEED_OF[b], bs = s.base.buildings[b]!;
-  // D-0760 (E-0340): a Morale building below its place tier serves with nobody in it: it counts as staffed (its tier step opens the place and the next items)
-  const staffed = !bs.jobs.length || staffedBuildings(s).has(b) || (!!need && bs.tier < placeTier(b));
+  // D-0760 (E-0340), D-0780: a building below its place tier (a Morale building serving with nobody in it, the Market's small stall) counts
+  // as staffed: its tier step opens the worker place (and the next items), so it is not scored as a dead building's
+  const staffed = !bs.jobs.length || staffedBuildings(s).has(b) || bs.tier < placeTier(b);
   if (AVENUE_OF[b]) { const v = avenueNode(s, b, kind, staffed); if (v != null) return v; } // the gold avenues' upgrades are the player's spec (D-0409)
   // hands are worth a top buy while they come cheap; a room past a few weeks of wages waits behind the Morale buys
   // (a housing tier step is bought once, so its price never holds it back: E-0039 r3, late Jobs waited on the T4 rooms)
