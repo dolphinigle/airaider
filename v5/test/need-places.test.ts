@@ -6,7 +6,7 @@ import type { GameEvent, GameState } from '../src/engine/types';
 import { JOBS, type SkillName } from '../src/engine/data';
 import { applyBaseCommand, makeBuilding, needServing } from '../src/engine/base';
 import { buildingWp } from '../src/engine/base/wp';
-import { innSteps, marketTable, starRow, traderAtWork } from '../src/engine/roster';
+import { canBuyWare, innSteps, marketTable, restockMarket, starRow, traderAtWork } from '../src/engine/roster';
 
 const NEEDS = ['Mess Hall', 'Tavern', 'Bathhouse', 'Laundry', 'Infirmary', 'Common Room'];
 /** a game with `name` standing at `tier` (its tier steps bought, the worker place as the engine stores it), its screen open */
@@ -102,5 +102,17 @@ describe('D-0780: the Market\'s Trader place opens at its tier', () => {
     b.nodes.t2 = 1; b.tier = 2; b.jobs[0]!.slots = 1;
     expect(activeSlots(activeNodes(s, b), 0, 'Market')).toBe(1);
     expect(traderAtWork(s)).toBe(true);
+  });
+});
+
+describe('D-0788: the Market sells Unknowns only with a Trader', () => {
+  it('no plain recruit; with no Trader (a tier-1 Market) every Unknown needs one and only goods sell', () => {
+    const s = newGame({ seed: 12 });
+    s.base.buildings.Market = makeBuilding('Market', 22);
+    const ws = restockMarket(s);
+    expect(ws.some(w => w.ticket)).toBe(true);
+    expect(ws.filter(w => w.ticket).every(w => w.needsTrader)).toBe(true);
+    s.gold = 1e6;
+    expect(ws.filter(w => canBuyWare(s, w)).every(w => w.kind === 'goods')).toBe(true);
   });
 });

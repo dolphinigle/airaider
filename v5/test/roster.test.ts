@@ -487,7 +487,7 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
     for (let i = 0; i < 30; i++) for (const w of restockMarket(s)) kinds.add(w.kind === 'goods' ? 'goods' : w.ticket!.kind);
     expect([...kinds].sort()).toEqual(['captive', 'goods', 'material', 'recruit']);
     s.quest.market = restockMarket(s);
-    expect(s.quest.market[0]!.ticket).toMatchObject({ kind: 'recruit', star: 1 }); // the plain 1★ recruit always in stock
+    expect(s.quest.market.filter(w => w.ticket).every(w => w.needsTrader)).toBe(true); // D-0788: every Unknown needs the Trader (no plain recruit)
     s.gold = 1e6;
     const w = s.quest.market.find(x => x.kind === 'ticket' && x.needsTrader)!; // a premium ticket at least (D-0329)
     expect(canBuyWare(s, w)).toBe(false); // no Trader
@@ -522,13 +522,13 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
     const { restockMarket } = await import('../src/engine/roster');
     const s = game();
     s.base.buildings.Market = marketAtTier2(); // D-0780: the Trader place opens at tier 2
-    const mean = (): number => { const t = Array.from({ length: 60 }, () => restockMarket(s).slice(1)).flat().filter(w => w.ticket && !w.premium); return t.reduce((a, w) => a + w.ticket!.star, 0) / t.length; }; // slice(1): skip the plain 1★ recruit
+    const mean = (): number => { const t = Array.from({ length: 60 }, () => restockMarket(s)).flat().filter(w => w.ticket && !w.premium); return t.reduce((a, w) => a + w.ticket!.star, 0) / t.length; };
     s.base.output.Market = 1; const lo = mean();
     s.base.output.Market = 5; const hi = mean();
     expect(hi).toBeGreaterThan(lo);
     for (const w of restockMarket(s)) if (w.ticket && !w.premium) expect(w.price).toBe(Math.round(P.quest.marketMarkup * ticketValue(w.ticket)));
   });
-  it('D-0329: without a Trader the small stock sells (2 wares, the 1★ recruit, tier-1 standing goods at the smallest bundle); a Trader opens the rest', async () => {
+  it('D-0329, D-0788: without a Trader the small stock sells (goods only: the goods among the first 2 wares, tier-1 standing goods at the smallest bundle); a Trader opens the rest', async () => {
     const { restockMarket, buyWare, canBuyWare, wareOffer } = await import('../src/engine/roster');
     const s = game();
     s.base.buildings.Market = marketAtTier2(); // D-0780: the Trader place opens at tier 2
@@ -537,7 +537,7 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
     s.gold = 1e6;
     const open = s.quest.market.filter(w => canBuyWare(s, w));
     expect(open.filter(w => w.needsTrader)).toEqual([]);
-    expect(open[0]).toBe(s.quest.market[0]); // the plain 1★ recruit
+    expect(open.every(w => w.kind === 'goods')).toBe(true); // D-0788: goods only, no Unknown without a Trader
     expect(s.quest.market.slice(-P.roster.premiumPerTier * 3).every(w => w.premium && w.needsTrader)).toBe(true);
     // the week's wares: the first P.roster.marketSmallWares sell without a Trader, the rest need one
     // the standing goods (the tier's bundle, 12 at Market T3): tier 1 sells without a Trader, higher tiers (planks, stone) need one
@@ -547,7 +547,9 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
     expect(standing.filter(low).length).toBeGreaterThan(0);
     expect(standing.filter(w => !low(w)).length).toBeGreaterThan(0);
     expect(standing.every(w => w.needsTrader === !low(w))).toBe(true);
-    expect(s.quest.market.filter(w => !w.premium && w.needsTrader && !standing.includes(w)).length).toBe(P.start.marketWares - P.roster.marketSmallWares);
+    const dealt = s.quest.market.filter(w => !w.premium && !standing.includes(w)), first = dealt.slice(0, P.roster.marketSmallWares);
+    expect(dealt.slice(P.roster.marketSmallWares).every(w => w.needsTrader)).toBe(true);
+    expect(first.every(w => w.needsTrader === (w.kind !== 'goods'))).toBe(true); // D-0788: the first few: their goods small stock, an Unknown needs the Trader
     const wood = s.quest.market.find(w => w.good === 'wood')!;
     expect(wood.qty).toBe(P.roster.marketStandingQty[2]);
     expect(wareOffer(s, wood)).toMatchObject({ qty: P.roster.marketStandingQty[0], why: null }); // the smallest bundle

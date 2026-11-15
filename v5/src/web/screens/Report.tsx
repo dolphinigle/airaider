@@ -51,7 +51,7 @@ function effectChip(s: GameState, w: WorkLine): { key: string; icon: ReactNode; 
   // a gatherer or workshop whose work made no goods says so, as the text report's effectOf does
   const cat = BUILDINGS[w.building]?.category;
   if (cat === 'Gatherers' || cat === 'Workshops') return { key: 'nothing', icon: '⚠', text: 'made nothing', tone: 'warn', tip: [w.building, 'no ticked good it can make now: see its card'] };
-  const said = ({ Inn: 'recruits: Strangers at the Inn next week', Market: 'opens the full stall and its premium Unknowns', 'Training Pit': 'trains the Trainees and the captives\' lessons', 'Contracts Office': 'raises what next week\'s offers pay' } as Record<string, string>)[w.building];
+  const said = ({ Inn: 'recruits: Strangers at the Inn next week', Market: 'opens the full stall: recruits and other Unknowns, premiums', 'Training Pit': 'trains the Trainees and the captives\' lessons', 'Contracts Office': 'raises what next week\'s offers pay' } as Record<string, string>)[w.building];
   return said ? { key: 'said', icon: '✓', tip: [w.building, said] } : null;
 }
 

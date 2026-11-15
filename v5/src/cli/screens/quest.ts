@@ -92,8 +92,8 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
   market: s => {
     const m = s.quest.market, b = s.base.buildings.Market;
     const trader = traderAtWork(s), closed = !!b && b.tier < placeTier('Market'), away = !trader && !closed && (b?.jobs[0]?.workers.length ?? 0) > 0;
-    // D-0329: without a Trader the small stock sells; the Trader opens the full stall and its premium Unknowns
-    const out = [merchantStall(s) ? `Travelling Merchant's stall (event: every ware sells with no Trader${b ? '' : ', no Market built'}); prices ${P.quest.marketMarkup}× value, premium ${P.quest.premiumMarkup}×` : b ? `Market stall (${trader ? 'Trader at work: the full stall and premium Unknowns' : `${away ? 'the Trader is away on the quest' : closed ? `no Trader place until Tier ${placeTier('Market')}` : 'no Trader'}: the small stock only`}); prices ${P.quest.marketMarkup}× value, premium ${P.quest.premiumMarkup}×` : 'No Market built: selling only.'];
+    // D-0329, D-0788: without a Trader the small stock (goods only) sells; the Trader opens the full stall and every Unknown
+    const out = [merchantStall(s) ? `Travelling Merchant's stall (event: every ware sells with no Trader${b ? '' : ', no Market built'}); prices ${P.quest.marketMarkup}× value, premium ${P.quest.premiumMarkup}×` : b ? `Market stall (${trader ? 'Trader at work: the full stall, its Unknowns and premium Unknowns' : `${away ? 'the Trader is away on the quest' : closed ? `no Trader place until Tier ${placeTier('Market')}` : 'no Trader'}: goods only, recruits and other Unknowns need a Trader`}); prices ${P.quest.marketMarkup}× value, premium ${P.quest.premiumMarkup}×` : 'No Market built: selling only.'];
     if (isHalt(s)) out.push(`Winter (D-0426): food costs ×${P.calendar.winterFoodMult} this week (no food is gathered).`);
     out.push(...m.map((w, i) => {
       const o = wareOffer(s, w), more = !trader && w.small ? ` (${w.qty} with the Trader, ${w.price} gold)` : '';

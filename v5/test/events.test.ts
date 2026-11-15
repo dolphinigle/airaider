@@ -399,14 +399,13 @@ describe('D-0406: Quest Danger and Quest Boon', () => {
 
 describe('D-0406: Market and Inn events', () => {
   const withMarket = (): GameState => { const s = mid(1, 20); s.base.output.Market = 3; s.base.output.Inn = 3; return s; };
-  it('Washed-Out Road: the stall halves, no premium tickets, the plain recruit stays', () => {
+  it('Washed-Out Road: the stall halves, no premium tickets', () => {
     const s = withMarket(), base = copy(s), road = force(copy(s), 'market.washed');
     nextWeekQuest(base, []); nextWeekQuest(road, []);
     expect(base.quest.market.some(w => w.premium)).toBe(true);
     expect(road.quest.market.some(w => w.premium)).toBe(false);
     expect(road.quest.market.length).toBeLessThan(base.quest.market.length * 0.55);
     expect(road.quest.market.length).toBeGreaterThan(base.quest.market.length * 0.3);
-    expect(road.quest.market[0]!.ticket?.kind).toBe('recruit');
   });
   it('Travelling Merchant: a stall with no Market built, every ware buyable with no Trader', () => {
     const s = newGame({ seed: 4 });
