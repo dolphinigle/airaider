@@ -11,6 +11,7 @@ import type { Choice, GameState, Merc } from '../../engine/types';
 import { JOBS, MOVES, isWorkSkill } from '../../engine/data';
 import { P, awayIds, bestSkill, hungerStatus, improvisedText, jobOf, levelGate, maxHp, power, styleText, trainedLevel, unitStar } from '../../engine/index';
 import { SKILL_ICON, classIcon, buildingImg, findChoice, initials } from '../look';
+import { SkillStars } from '../icons';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, Tabs, num, tip, type BadgeSpec } from '../kit';
 import { Rest } from './parts';
 import type { ScreenProps } from './props';
@@ -78,6 +79,7 @@ function Card({ s, m, away, cs, send }: { s: GameState; m: Merc; away: boolean; 
           <Chip size="sm" icon={stat} tone={m.thrall ? 'terror' : 'morale'} n={<MoraleArrow now={g.morale} after={g.projected} />}
             tip={[g.stat, `now ${num(g.morale)} → ${num(g.projected)} after this week`, g.need != null ? `Lv ${m.level + 1} needs ${num(g.need)}` : 'top level']} /></span>}
         c={open} send={send} tip={[]} />
+      <SkillStars m={m} max={4} />
       <span className="ro-foot">
         {job && <span className="ro-job" {...tip([job.building, jobName])}><JobArt name={job.building} tier={s.base.buildings[job.building]?.tier ?? 1} /></span>}
         <span className="ro-xp">{lv

@@ -4,7 +4,8 @@ import { useEffect, useRef, useState } from 'react';
 import type { ScreenProps } from './props';
 import { KEY_EVENTS, RESOURCE_GLYPH, eventBanner, workDoes, type EventBanner } from '../../engine/index';
 import { RewardPopup } from '../RewardPopup';
-import type { Choice, GameState } from '../../engine/types';
+import type { Choice, GameState, Merc } from '../../engine/types';
+import { traitGlyph } from '../../engine/data';
 import { ChoiceBtn } from '../ui';
 import { Chip, Modal, tip } from '../kit';
 import './weekplan.css';
@@ -25,6 +26,18 @@ export function WorkDoes({ s, name }: { s: GameState; name: string }) {
       <ul className="bs-addsl does">{does.map((l, i) => <li key={i}><span className="fig" aria-hidden="true">{i === 0 ? RESOURCE_GLYPH.work : ''}</span><span>{l}</span></li>)}</ul>
     </div>
   );
+}
+
+/**
+ * A unit's personality, background and fighting style as named chips (the designer: "why does the "just met" doesnt show their traits
+ * like personality etc?"): the who-icons (race, gender, body, marks) leave these kinds out, and an icon alone would hide the name in a
+ * hover tip (D-0637). Nothing when the unit has none.
+ */
+const NAMED_TRAITS = ['personality', 'background', 'style'];
+export function NamedTraits({ m }: { m: Merc }) {
+  const ts = m.traits.filter(t => NAMED_TRAITS.includes(t.kind));
+  const cap = (x: string): string => x.charAt(0).toUpperCase() + x.slice(1);
+  return ts.length ? <div className="chips" data-testid="named-traits">{ts.map(t => <Chip key={`${t.kind}-${t.name}`} size="sm" icon={traitGlyph(t.kind, t.name)} text={cap(t.name)} tip={[cap(t.kind)]} />)}</div> : null;
 }
 
 /** D-0349: show the next step until the Library is built: the Library's icon, three words, and its Build (or the way to the base). */

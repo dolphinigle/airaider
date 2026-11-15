@@ -16,7 +16,22 @@ D-0761 (accepted, option A): a pre-made voice set per archetype and gender, pick
 
 ## Setup
 
+**Sample round, 2026-11-16 (8 sets: tsundere, genki, gentle giant, grump men; tsundere, genki, onee-san, ice queen women; 1-to-3-word lines):**
+- First cut (word timings only): mini 4 of 8, full 3 of 8. Causes: stutters ("W-whatever" heard as "Whatever"), unusual words ("Ara ara" heard as "Ah-da", "Otter"), mini reading the sound labels from the instruction aloud ("Neutral. Happy. Angry..."), sounds running together.
+- Silence alone does not separate items either: the 11th and 12th longest quiet runs are close in most takes.
+- Cutter fixes in `run.mjs`: stutter-proof, fuzzy word match (prefix or edit distance 1 to 2); a run of k missed lines between found ones (or the start) is cut from that stretch at its k-1 longest quiet runs; trailing missed lines join the sound tail; no label list in the instruction. `RECUT=1` re-cuts saved takes without a new voice call. Recut: mini 6 of 8, full 4 of 8.
+- Full model with "a long two-second silence between items" (`GAP`, folder `raw-full-gap`): **7 of 8**, $0.026 to $0.043 a set; the failure (onee-san) opened with a spoken preamble, caught by the clip-length check (job-1 8.3 s). Plan: flagged sets get another take.
+
 Exactly what was run, so someone else could rerun it: the build, scripts in this folder, prompts, models, seeds, sample size, judges.
+
+**State at the designer's /compact (2026-11-16):**
+- The set format (D-0761): job x2, quest x2, thanks x2, each a grunt or 1 to 3 words; six wordless sounds (base, happy, angry, surprised, hurt, attack); a director-style `direction` naming the trope; 12 per-item `cues`; a `style` array from the approved toolbox (brief section ADDED 4).
+- The approved toolbox (the designer's ear, full model): accents Cockney (excellent), Southern (very good), Scottish, Australian, Russian, UK / posh UK; slow (excellent); very fast only with the explicit auctioneer wording (weak: ash's speaking time 2.46 → 1.8 s, coral's barely moved; `E-0291 timbre3.json`); raspy and smoker on men only. Rejected: hoarse, screams, fast talker, Irish, New York, French, Italian, German; booming, reedy, bright; most quality words.
+- Reply rule (brief ADDED 5; the designer on "Stay close, dear.": "this is BEING assigned to a quest"): every line is the merc's reply to the leader's action (given a job, picked for a quest, given a gift), never an order or advice to the squad. About 105 quest lines failed it ("Keep up!", "Behind me!", "Follow me."); both writers were sent ADDED 5. After compaction, check with a scan for orders in quest lines (stay, careful, keep up, behind me, follow, formation, move, lead) before building the plan page; "Let's go!" as eager acceptance is fine.
+- Toolbox applied (ADDED 4): men 44 of 125 sets with an accent (cockney 8, southern 8, posh-uk 7, scottish 6, russian 6, australian 5, uk 4), slow 14, very-fast 7, raspy 13, smoker 5; women 45 of 126 (cockney 8, southern 8, scottish 6, australian 6, russian 6, posh-uk 6, uk 5), slow 13, very-fast 6; the women's 144 padded cues rewritten.
+- Writers: two Opus agents are applying ADDED 4 to `sets-men.json` (125) and `sets-women.json` (126) in place; their build scripts are in the scratchpad (`e293-men-writer/`, `e293/`). The coordinator's edit to sets-men.json ("kiddo" → "champ", "kids" → "the whole squad") must survive.
+- **Next, as the designer asked ("pls draft a plan for each (archetype, gender) combination what words you want to say, who is voicing them, specific voicing instructions, and eta price with batch api"):** when the writers finish, check both files (ids, voices by gender, 1 to 3 words, 12 cues, style tags and wording, banned words), then publish a plan page (all 251 sets: archetype, gender, voice, style, direction, the 12 items with cues) with the price: no Batch API for realtime speech (OpenAI's Batch table has no speech rows); full model about $0.035 a set, 251 sets about $9, about $11 with redos (mini about $3.50); run time about 30 to 40 minutes at 4 sets at once. Run only on the designer's go: `GAP="long two-second" RT_MODEL=gpt-realtime-2.1 RAW=raw-full-gap node run.mjs`, then redo flagged sets (`node run.mjs <ids>` with REDO=1), then the designer listens.
+- Voice page (all tests): https://claude.ai/artifact/PWfteAra7oVyiwdYPKB6Xo (scratchpad `voice-page/`).
 
 ## Result
 

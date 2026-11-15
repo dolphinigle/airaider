@@ -16,6 +16,7 @@ import {
 import { KIND_ICON, SKILL_ICON, classIcon, byId, findChoice } from '../look';
 import { ChoiceBtn, SpeechBubble, Splash } from '../ui';
 import { Icon, IconKey, LeanChips, StarRow, TicketStar, UnitIcons, starNum } from '../icons';
+import { NamedTraits } from './common';
 import { Badge, Chip, Drawer, IconBtn, ScreenHead, tip } from '../kit';
 import { ATTR_DOES, ATTR_ICON, Rest } from './parts';
 import { AttrIcon } from '../AttrIcon';
@@ -90,6 +91,7 @@ function MetCard({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProp
           <MetTimer s={s} m={m} />
         </div>
         <UnitIcons m={m} />
+        <NamedTraits m={m} />
         <Abilities m={m} />
         <Attrs m={m} />
         {(m.leans ?? []).length > 0 && <LeanChips leans={m.leans ?? []} />}

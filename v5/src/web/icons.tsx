@@ -128,6 +128,12 @@ export function UnitIcons({ m }: { m: Merc }) {
   const { skills, traits } = unitIcons(m);
   return <span className="chips">{skills.map(k => <SkillStar key={k.name} name={k.name} star={k.star} battle={k.battle} lean={k.lean} />)}{traits.map(t => <TraitIcon key={t.name} kind={t.kind} name={t.name} lean={t.lean} />)}</span>;
 }
+/** A unit's starred skills as icons with their star rows, best first (the roster's small cards: the designer, "the roster scren should
+ *  also show their skill stars in their small cards"); `max` keeps the row short. */
+export function SkillStars({ m, max }: { m: Merc; max?: number }) {
+  const { skills } = unitIcons(m), xs = max ? skills.slice(0, max) : skills;
+  return xs.length ? <span className="chips sk-stars" data-testid="skill-stars">{xs.map(k => <SkillStar key={k.name} name={k.name} star={k.star} battle={k.battle} lean={k.lean} />)}</span> : null;
+}
 /** Who a unit is as icons only (race, gender, body, marks), for under a name on the merc card and the roster; names on hover. */
 export function WhoIcons({ m }: { m: Merc }) {
   const { traits } = unitIcons(m);
