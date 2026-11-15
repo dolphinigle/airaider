@@ -44,7 +44,7 @@ const partFig = (p: BuildingKey['parts'][number]): string => (p.kind === 'base' 
 /**
  * D-0664 (the designer: "need to be able to see formula for things", D-0637: nothing needed sits in a hover tip): how the building's
  * number adds up, in the open: its work as base × Effectiveness with every part that makes them, and a Prestige building's ◆ as its
- * sum (engine prestigeFormula: tier, the workers' work over its places, the unique bonus).
+ * sum (engine prestigeFormula: Prestige a point of work × its work, the unique bonus; D-0665, D-0666).
  */
 function AddsUp({ s, name, k }: { s: GameState; name: string; k: BuildingKey }) {
   const parts = k.parts.filter(p => Math.abs(p.value) > 1e-9), pf = k.kind === 'prestige' ? prestigeFormula(s, name) : null, does = workDoes(s, name);

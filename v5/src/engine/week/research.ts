@@ -316,9 +316,8 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
         const caps = HOUSING[name]!, word = name === 'Dormitory' ? 'rooms' : 'cells';
         return { effect: e('place', 'housing', caps[n.tier]! - caps[n.tier - 1]!, 'places', null, opens.map(o => o.id)), line: [`${word} up to ${caps[n.tier]}`, opened].filter(Boolean).join(' · ') };
       }
-      // D-0639, D-0643: a step gives a small Effectiveness; it says what else it gives (◆ held, a standing Base, the War Room's 2★ odds, what it opens)
+      // D-0639, D-0643: a step gives a small Effectiveness; it says what else it gives (the War Room's 2★ odds, what it opens). D-0666: no ◆ by itself
       const parts = [raisesText(rs)];
-      if (isPrestigeBuilding(name)) parts.unshift(`+${P.prestige.buildingPerTier} ◆`);
       if (name === OFFICE) parts.push(officeText(n.tier, n.tier - 1)); // D-0644: the office's board grows with its tier steps
       if (name === 'War Room') parts.push(`+${Math.round(P.quest.warRoomStarPerTier * 100)}% 2★ quest odds`);
       if (opened) parts.push(opened);

@@ -1,11 +1,11 @@
 ---
 id: D-0501
 title: Each Prestige building raises Base WP or Effectiveness, set in PRESTIGE_RAISES
-status: accepted
+status: superseded
 date: 2026-11-10
 decided-by: claude
 supersedes: []
-superseded-by:
+superseded-by: D-0680
 evidence: [E-0162]
 sources: []
 ---

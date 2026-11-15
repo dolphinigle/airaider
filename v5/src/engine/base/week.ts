@@ -13,7 +13,7 @@ import { haltsGood } from '../calendar';
 import { RATION_GOOD } from '../stock';
 import {
   activeNodes, activeSlots, applyEff, jobsOf, prestigeInUse, relicIn, relicsInUse, slotEff, slotOpen, slotScore,
-  slotWants, nodeEffs, tierWeight,
+  slotWants, nodeEffs,
 } from './rules';
 import { TRAINING, lessonLines } from './training';
 import { buildingWp, outputToggles, servicePoints, staffOf, wpCtx } from './wp';
@@ -220,17 +220,13 @@ export function prestigeContributions(s: GameState, wps: Record<string, Wp> = s.
   for (const b of bs) {
     if (!isPrestigeBuilding(b.name)) continue;
     const w = wps[b.name], out = w?.wp ?? 0;
-    if (out <= 0) continue; // dimmed to 0%, or not run yet
-    const max = jobsOf(b.name)[0]?.max ?? 1;
-    // D-0500: unstaffed it holds only the share of its standing base (a work-point share); the tier part is a worker's (D-0300)
-    const tier = w!.work > 0 ? pr.buildingPerTier * tierWeight(activeNodes(s, b), nodeEffs(s, b)) * b.eff : 0, work = (pr.buildingPerW * out) / max;
-    const main = tier + work; // each tier step at its node's efficiency (D-0292)
+    if (out <= 0) continue; // nobody working (D-0666: no Prestige unstaffed), dimmed to 0%, or not run yet
+    const work = pr.buildingPerW * out; // D-0665, D-0666: each point of work counts the same, whatever the places; no flat part a tier
     const x = bonusStat(s, b.name), k = pr.bonusK[b.name];
     // D-0300: soft-capped near 20% of the building's max, never its biggest source (capped at the building's own Prestige)
-    const bonus = x != null && k ? Math.min(main, pr.bonusShare * pr.buildingMax * (x / (x + k)) * b.eff) : 0;
-    src[b.name] = main + bonus;
+    const bonus = x != null && k ? Math.min(work, pr.bonusShare * pr.buildingMax * (x / (x + k)) * b.eff) : 0;
+    src[b.name] = work + bonus;
     details[b.name] = [
-      { id: 'tier', name: 'Building tier and effectiveness', amount: tier },
       { id: 'work', name: `${jobsOf(b.name)[0]!.name} work`, amount: work },
       { id: 'bonus', name: 'Unique bonus', amount: bonus },
     ];

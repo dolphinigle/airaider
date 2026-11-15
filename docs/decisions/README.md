@@ -502,8 +502,8 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0497](D-0497-auto-player-idle-gold-pushes-a-prestige-building.md) | "Auto-player: while gold piles, a Prestige building's research and build get the ladder push (habit)" | accepted | claude | 2026-11-10 |
 | [D-0498](D-0498-the-terror-buildings-keep-the-staffed-gate-no-save-compatibility.md) | The Terror buildings keep the staffed gate; no save compatibility before the first release; the work-point refactor goes ahead | accepted | claude | 2026-11-10 |
 | [D-0499](D-0499-buildingwp-is-the-one-work-point-function.md) | buildingWp is the one work-point function (engine/base/wp.ts); runHomeWork stores its figure and Prestige, Morale and both UIs read it | accepted | claude | 2026-11-10 |
-| [D-0500](D-0500-a-built-prestige-building-holds-a-standing-base-unstaffed.md) | A built Prestige building holds a standing base of 0.1 WP unstaffed, a worker adds to it (D-0490 built) | accepted | claude | 2026-11-10 |
-| [D-0501](D-0501-each-prestige-building-raises-base-wp-or-effectiveness.md) | Each Prestige building raises Base WP or Effectiveness, set in PRESTIGE_RAISES | accepted | claude | 2026-11-10 |
+| [D-0500](D-0500-a-built-prestige-building-holds-a-standing-base-unstaffed.md) | A built Prestige building holds a standing base of 0.1 WP unstaffed, a worker adds to it (D-0490 built) | superseded → D-0666 | claude | 2026-11-10 |
+| [D-0501](D-0501-each-prestige-building-raises-base-wp-or-effectiveness.md) | Each Prestige building raises Base WP or Effectiveness, set in PRESTIGE_RAISES | superseded → D-0680 | claude | 2026-11-10 |
 | [D-0502](D-0502-the-tiles-and-cards-show-work-as-base-and-effectiveness.md) | The tiles and cards show a building's work as base x effectiveness with its parts, and say what a Prestige building's upgrades raise | accepted | claude | 2026-11-10 |
 | [D-0503](D-0503-every-research-effect-line-names-the-half-it-raises-base-or-.md) | Every Research effect line names the half it raises, Base or Effectiveness, made from raisesOf | accepted | claude | 2026-11-10 |
 | [D-0504](D-0504-the-building-card-shows-work-as-base-x-effectiveness-with-on.md) | The building card shows work as base x effectiveness with one note on what feeds it | accepted | claude | 2026-11-10 |
@@ -638,6 +638,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0669](D-0669-the-inn-s-tier-1-upgrade-look-for-a-skill-at-worse-odds.md) | The Inn's tier-1 upgrade: look for a skill, at worse odds | accepted | designer | 2026-11-15 |
 | [D-0670](D-0670-treatment-fee-how-it-is-charged-and-its-two-numbers.md) | Treatment fee: how it is charged and its two numbers | accepted | claude | 2026-11-15 |
 | [D-0671](D-0671-a-patient-heals-one-injury-a-week-when-the-fee-is-paid.md) | A Patient heals one injury a week when the fee is paid | accepted | designer | 2026-11-15 |
+| [D-0680](D-0680-prestige-per-worker-built.md) | "Prestige per worker built: standing base, tier part and PRESTIGE_RAISES deleted; buildingPerW 31, rung 0 at 33" | accepted | claude | 2026-11-15 |
 | [D-0690](D-0690-the-inn-s-wanted-notice-as-built.md) | The Inn's Wanted notice as built: a Guaranteed skill lean, the odds read 2 work lower | accepted | claude | 2026-11-15 |
 | [D-0700](D-0700-the-unit-tray-the-ui-rework-s-plan-ft-011.md) | The unit tray: the UI rework's plan (FT-011) | accepted | claude | 2026-11-15 |
 <!-- index:end -->

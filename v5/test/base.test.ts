@@ -781,7 +781,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(roots).toEqual(['Captive Quarters', 'Contracts Office', 'Dormitory', 'Farm', 'Inn', 'Library', 'War Room', 'Work Yard']); // D-0409: the Contracts Office is a root of the Quest tab like the Farm and the Inn
     expect(newGame({ seed: 1 }).base.research.sort()).toEqual(['Dormitory', 'Library', 'War Room', 'Work Yard']);
   });
-  it('P18, P19: Prestige buildings: toggles at T2–T4 only; unstaffed, only its standing base (D-0500); staffed, per tier + per W × output ÷ max', () => {
+  it('P18, P19: Prestige buildings: toggles at T2–T4 only; unstaffed, nothing (D-0666); staffed, per W × output (D-0665)', () => {
     for (const b of LEDGER.buildings.filter(x => x.category === 'Prestige')) {
       expect(b.upgrades.filter(u => u.kind === 'toggle').map(u => u.tier)).toEqual([2, 3, 4]);
       expect(BUILDINGS[b.name]!.jobs).toHaveLength(1);
@@ -807,14 +807,14 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 5 });
     build(s, 'Garden');
     week(s);
-    // D-0500: unstaffed it holds only the standing base's share of Prestige (the tier part is a worker's)
-    expect(s.base.output.Garden).toBeCloseTo(P.prestige.standingBase);
-    expect(s.base.prestige.sources.Garden).toBeCloseTo(P.prestige.buildingPerW * P.prestige.standingBase, 1);
+    // D-0666: unstaffed it holds no work and no Prestige
+    expect(s.base.output.Garden ?? 0).toBe(0);
+    expect(s.base.prestige.sources.Garden ?? 0).toBe(0);
     run(s, { t: 'assign', unit: m.id, building: 'Garden', job: 0 });
     week(s);
     const out = s.base.output.Garden!;
-    expect(out).toBeCloseTo(P.prestige.standingBase + workW(5));
-    expect(s.base.prestige.sources.Garden).toBeCloseTo(P.prestige.buildingPerTier + P.prestige.buildingPerW * out, 1);
+    expect(out).toBeCloseTo(workW(5));
+    expect(s.base.prestige.sources.Garden).toBeCloseTo(P.prestige.buildingPerW * out, 1); // D-0665, D-0666: no tier part, no division by places
   });
   it('P20: a Prestige toggle the stock can\'t cover does not run and adds nothing', () => {
     const s = rich(), m = plain(s.roster.mercs[0]!, { Nature: 5 });
@@ -837,12 +837,12 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     for (let i = 0; i < 40; i++) s.base.prestige.entries.push({ id: `x${i}`, kind: 'upgrade', building: '', node: 'x', label: 'x', cost: 1000, disabled: false, eff: 1, week: 1 });
     s.base.prestige.held = 1e6;
     week(s);
-    const main = P.prestige.buildingPerTier + P.prestige.buildingPerW * s.base.output.Library! / 2;
+    const main = P.prestige.buildingPerW * s.base.output.Library!;
     expect(s.base.prestige.sources.Library).toBeLessThanOrEqual(2 * main + 0.1);
     expect(s.base.prestige.sources.Library! - main).toBeLessThanOrEqual(P.prestige.bonusShare * P.prestige.buildingMax);
   });
   it('P23 (D-0606): buying an upgrade changes Prestige held by nothing; P25: every placed relic adds Prestige; moving a relic adds none by itself', () => {
-    // the relics' source only: a Prestige building's share (the Library's standing base) moves with its own dimming (D-0500)
+    // the relics' source only: a Prestige building's share moves with its own dimming
     const s = rich(), raw = (x: GameState) => x.base.prestige.sources.relics ?? 0;
     week(s);
     const h0 = raw(s), plain = clone(s);
@@ -850,7 +850,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
     week(s); week(plain);
     expect(s.base.prestige.sources.upgrades).toBeUndefined(); // D-0606: the blanket Prestige an upgrade is removed
-    // the week's Prestige with and without the two buys, the Library's own share left out (its standing base reads the base's weakest W, D-0500)
+    // the week's Prestige with and without the two buys, the Library's own share left out
     const rest = (x: GameState) => Object.entries(x.base.prestige.sources).reduce((a, [k, v]) => a + (k === 'Library' ? 0 : v), 0);
     expect(rest(s)).toBe(rest(plain));
     expect(Object.keys(s.base.prestige.sources).sort()).toEqual(Object.keys(plain.base.prestige.sources).sort());
