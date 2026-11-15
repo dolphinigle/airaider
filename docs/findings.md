@@ -215,6 +215,8 @@ Rules:
 - **On two-to-three-fight quests one 0.1 step of a difficulty's enemy budget moves a plain squad's odds about ten points; the shown hard odds (bench weeks 41-80) separate budget steps far better than won rates do** (E-0220)
 - **Forge and material flavor lines come out plain once the tone word goes and a twelve-word count is given (16 of 16 stand-in lines, no jokes)** (E-0221)
 - **A fight's foe is the enemy budget's share, so changing a quest's fight count changes its odds even at the same budget.** E-0240: hard 2 -> 3 fights at budget 2.4 moved its shown odds 52 -> 77% (each fight two thirds of an old one) and easy 3 -> 2 moved 94 -> 85%; refit the budget with the shape (easy 1.9, medium 2.3, hard 2.8) (E-0240)
+- **A consumed-goods toggle pays exactly 2:1 at home value whatever its good (its draw is half the work it adds), so its worth is its size: at +25% a Prestige building's toggle turns a few gold of water or linen into 8 to 25 Prestige held; the auto-player must be told to buy, feed and switch it (on main it ran none), and with that every E-0220 line held with the tier step cut to +5% and no production number moved** (E-0230)
+
 ## Doesn't work
 
 - **A Persona that restates personality descriptors duplicates Traits instead of adding a character concept.** E-0056 successfully produced descriptors, but the designer rejected that goal. Persona should add a distinctive pattern, relationship or surprising side grounded in the traits; E-0057 tests that direction. (E-0056, E-0057, D-0343)

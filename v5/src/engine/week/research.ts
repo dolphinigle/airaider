@@ -86,7 +86,7 @@ export function keyInfo(name: string): KeyInfo {
   if (isPrestigeBuilding(name)) return { kind: 'prestige', label: 'Prestige', icon: RESOURCE_GLYPH.prestige, unit: '' };
   return { kind: 'service', ...(SERVICE_KEY[name] ?? { label: 'output', icon: '⚙️', unit: 'a week' }) };
 }
-/** The word a percentage on this building is "of": its need ("+15% Food effectiveness"), "Prestige", or "output" (wp.ts ofWord). */
+/** The word a percentage on this building is "of": its need ("+25% Food effectiveness"), "Prestige", or "output" (wp.ts ofWord). */
 const multWord = ofWord;
 
 /** A Quests building's key number this week as planned (the projection's output, read by the engine's own rules). */
@@ -316,11 +316,13 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
         const caps = HOUSING[name]!, word = name === 'Dormitory' ? 'rooms' : 'cells';
         return { effect: e('place', 'housing', caps[n.tier]! - caps[n.tier - 1]!, 'places', null, opens.map(o => o.id)), line: [`${word} up to ${caps[n.tier]}`, opened].filter(Boolean).join(' · ') };
       }
-      const pct = Math.round(P.base.tierStepMod * 100), parts = [raisesText(rs)];
+      // D-0639, D-0643: a step gives a small Effectiveness; it says what else it gives (◆ held, a standing Base, the War Room's 2★ odds, what it opens)
+      const parts = [raisesText(rs)];
       if (isPrestigeBuilding(name)) parts.unshift(`+${P.prestige.buildingPerTier} ◆`);
       if (name === OFFICE) parts.push(officeText(n.tier, n.tier - 1)); // D-0644: the office's board grows with its tier steps
+      if (name === 'War Room') parts.push(`+${Math.round(P.quest.warRoomStarPerTier * 100)}% 2★ quest odds`);
       if (opened) parts.push(opened);
-      return { effect: e('eff', 'building', pct, '%', null, opens.map(o => o.id)), line: parts.join(' · ') };
+      return { effect: e('eff', 'building', Math.round(P.base.tierStepMod * 100), '%', null, opens.map(o => o.id)), line: parts.filter(Boolean).join(' · ') };
     }
     case 'slot': {
       const now = placesNow(name, n, b), many = JOBS[name]!.length > 1, job = JOBS[name]![n.job!]!;

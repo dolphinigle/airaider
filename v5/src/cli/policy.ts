@@ -23,7 +23,7 @@ import {
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
   rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
-  FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, rationItems, maxHp, MEDICINE_GOODS, RATION_GOOD,
+  FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, rationItems, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
@@ -72,6 +72,7 @@ export const HABITS = {
   fighterNeedBonus: 10,   // keep score added to a fighter recruit while fit fighters are short of a squad
   roomWageWeeks: 5,       // a room or housing tier step costing more gold than this many weeks of wages is no longer a top buy
   itemStock: 5,           // units of a need item's good in stock that make its toggle a top buy
+  toggleWant: 45,         // D-0639: an output toggle on a staffed building whose good is in stock or made at home ranks here (+25% of its output: about a hand on a building of four; was 22, at +8%)
   wantedSlot: 60,         // a Job slot at this priority or above that no hand is left for makes housing a top buy
   materialStock: 20,      // spare gold buys a build material at the Market while the stock holds fewer units than this
   reachCost: 3,           // a goal's score falls this much for each week it is off (a player prefers what it can reach; E-0039 r4: 2 → 3)
@@ -211,8 +212,29 @@ function foodDraws(s: GameState): Map<string, number> {
   for (const [g, d] of rationDraws(s)) if (d.need === 'Food' && FOOD_GOODS.has(g)) out.set(g, d.draw);
   return out;
 }
-/** A good's weekly use: last week's, or its ration draw when that is more (a good out of stock was used for nothing last week, D-0451). */
-const useOf = (s: GameState, g: string): number => Math.max(s.base.flows[g]?.used ?? 0, rationDraws(s).get(g)?.draw ?? 0);
+/**
+ * D-0639: the goods the switched-on output toggles eat a week at last week's work (week.ts's draw: toggleInputShare x work x
+ * toggleMod x efficiency / the good's value), so a player keeps making what its toggles run on (a toggle out of stock drew nothing last week).
+ */
+const TOGGLE_DRAWS = new WeakMap<GameState, Map<string, number>>();
+function toggleDraws(s: GameState): Map<string, number> {
+  return memo(TOGGLE_DRAWS, s, () => {
+    const out = new Map<string, number>();
+    for (const [name, b] of Object.entries(s.base.buildings)) {
+      const work = s.base.wp[name]?.work ?? 0;
+      if (work <= 0) continue;
+      const act = activeNodes(s, b);
+      for (const n of treeOf(name)) {
+        if (n.kind !== 'toggle' || n.item || !n.consumes?.length || !act[n.id] || !b.toggles[n.id]) continue;
+        const g = n.consumes.find(x => (s.stock[x] ?? 0) > 0) ?? n.consumes[0]!;
+        out.set(g, (out.get(g) ?? 0) + (P.base.toggleInputShare * work * P.base.toggleMod * b.eff) / goodValue(g));
+      }
+    }
+    return out;
+  });
+}
+/** A good's weekly use: last week's, or its ration draw plus the switched-on toggles' draw when that is more (a good out of stock was used for nothing last week, D-0451). */
+const useOf = (s: GameState, g: string): number => Math.max(s.base.flows[g]?.used ?? 0, (rationDraws(s).get(g)?.draw ?? 0) + (toggleDraws(s).get(g) ?? 0));
 /**
  * HABITS.rationBuyWeeks for a need, or 0 while its shortage costs nothing: a need that neither makes a merc leave (Food, Drink),
  * nor keeps the wounded wounded (Medicine), nor costs Morale when unmet (D-0546: P.morale.unmetPenalty, Hygiene and Clothing too)
@@ -423,7 +445,7 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
 
 /** The first base task that has something to do (each act is checked against the peeked screen, so it is always listed there). */
 function baseAct(s: GameState): Act | null {
-  return prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? targetAct(s);
+  return prestigeAct(s) ?? rationAct(s) ?? unknownsAct(s) ?? jobsAct(s) ?? lessonAct(s) ?? contractsAct(s) ?? pensAct(s) ?? accessAct(s) ?? toggleAct(s) ?? paintAct(s) ?? relicAct(s) ?? forgeAct(s) ?? sellAct(s) ?? buyAct(s) ?? marketAct(s) ?? starUpAct(s) ?? boostAct(s) ?? targetAct(s);
 }
 /** An act if `cmd` is listed on that screen. */
 const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null => (cmd && find(peek(s, at), cmd) ? { at, cmd } : null);
@@ -757,6 +779,7 @@ function usedGoods(s: GameState): Set<string> {
   const out = new Set<string>();
   for (const [g, f] of Object.entries(s.base.flows)) if (f.used > 0) out.add(g);
   for (const g of rationDraws(s).keys()) out.add(g); // D-0451: the rations, drawn even when the stock is out
+  for (const g of toggleDraws(s).keys()) out.add(g); // D-0639: the switched-on toggles' goods, drawn even when the stock is out
   for (const [b, need] of Object.entries(NEED_OF)) if (s.base.buildings[b]) for (const i of needItems(need)) if (i.tier === 1) i.goods.forEach(g => out.add(g));
   return out;
 }
@@ -1167,6 +1190,30 @@ function accessAct(s: GameState): Act | null {
   return null;
 }
 
+/**
+ * D-0639: a player runs an output toggle while its good covers the rest of the base's use: the toggles run before the needs are
+ * served (week.ts), so a toggle that eats a ration or a served good the stock is short of (water, linen, vegetables) switches off
+ * until HABITS.urgentWeeks of that other use plus the toggle's own draw are in stock, and back on after.
+ */
+function toggleAct(s: GameState): Act | null {
+  for (const [name, b] of Object.entries(s.base.buildings)) {
+    const work = s.base.wp[name]?.work ?? 0, act = activeNodes(s, b);
+    for (const n of treeOf(name)) {
+      if (n.kind !== 'toggle' || n.item || !n.consumes?.length || !act[n.id]) continue;
+      const on = b.toggles[n.id] !== false;
+      const covered = n.consumes.some(g => {
+        const f = s.base.flows[g], other = Math.max((f?.used ?? 0) - (f?.drawn ?? 0), rationDraws(s).get(g)?.draw ?? 0);
+        const own = (P.base.toggleInputShare * work * P.base.toggleMod * b.eff) / goodValue(g);
+        return (s.stock[g] ?? 0) >= HABITS.urgentWeeks * other + own;
+      });
+      if (on === covered) continue;
+      const a = listed(s, { screen: 'building', id: name }, { t: 'toggle', building: name, toggle: n.id, on: covered });
+      if (a) return a;
+    }
+  }
+  return null;
+}
+
 // ------------------------------------------------------------ production tiles (D-0549): focus a building on what is short
 
 /**
@@ -1482,7 +1529,8 @@ function nodeScore(s: GameState, b: string, kind: string, n: { good?: string; it
       // a need item whose goods sit in stock is Morale for everyone next week, for a small price (E-0039 r2: games, coal,
       // planks and water piled while their items waited behind tier steps and rooms)
       if (n.item) return (n.consumes ?? []).some(g => (s.stock[g] ?? 0) >= HABITS.itemStock) ? 84 : (n.consumes ?? []).some(g => makes(s, g)) ? 62 : 22;
-      return (n.consumes ?? []).some(g => (s.stock[g] ?? 0) > 2) && staffed ? 22 : 0;
+      // D-0639: an output toggle adds a quarter of a staffed building's output for goods worth half of that: bought once its good is in stock or made at home
+      return (n.consumes ?? []).some(g => (s.stock[g] ?? 0) > 2 || makes(s, g)) && staffed ? HABITS.toggleWant : 0;
     }
     default: return 15;
   }

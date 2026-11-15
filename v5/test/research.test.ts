@@ -6,6 +6,7 @@ import {
   LANE_BUILDINGS, buildingTree, choices, everyNode, newGame, needsBar, prestigeBar, previewBuy, readyList, researchMap, step, treeNodes, upkeep, type RNode,
 } from '../src/engine';
 import { atTarget, gaugeScale, keyInfo, keyValue, sourceOf } from '../src/engine/week/research';
+import { P } from '../src/engine/params';
 import { BUILDINGS, JOBS } from '../src/engine/data';
 import { canWork } from '../src/engine/base/rules';
 import { BUILDING_NAMES_DATA } from '../src/engine/data/names';
@@ -76,7 +77,7 @@ describe('every building\'s tree (D-0491: roleplaying step names, effect lines f
   it('makes effect lines from data: a step "+15% …", a need item "+2 Food a merc while meat is in stock", a place "+1 place (n → n+1)", a yield "also …"', () => {
     const s = rich(), mess = buildingTree(s, 'Mess Hall'), farm = buildingTree(s, 'Farm');
     const find = (t: ReturnType<typeof buildingTree>, key: string): RNode => treeNodes(t).find(n => n.key === key)!;
-    expect(find(mess, 't2').line).toBe('+15% Food effectiveness · opens 4 dishes');
+    expect(find(mess, 't2').line).toBe(`+${Math.round(P.base.tierStepMod * 100)}% Food effectiveness · opens 4 dishes`);
     expect(find(mess, 'toggle:Meat')).toMatchObject({ name: 'Roast Meat', line: '+2 base Food a merc while meat is in stock', effect: { lever: 'base', scope: 'need:Food', amount: 2, cond: 'stock', raises: [{ part: 'base', of: 'Food', amount: 2, unit: 'points' }] } });
     expect(find(mess, 'toggle:Woodenware').line).toBe('+2 base Food a merc · woodenware lasts');
     expect(find(farm, 'slot0').line).toMatch(/^\+1 place \(\d+ → \d+\)$/);
@@ -87,7 +88,7 @@ describe('every building\'s tree (D-0491: roleplaying step names, effect lines f
     expect(treeNodes(farm).some(n => n.key === 'goldlv')).toBe(false); // production: one gold card per good instead
     expect(treeNodes(buildingTree(s, 'Dormitory')).some(n => n.branch === 'gold')).toBe(false);
     for (const b of LANE_BUILDINGS) expect(treeNodes(buildingTree(s, b)).some(n => n.key === 'eff'), b).toBe(false); // D-0491
-    expect(find(buildingTree(s, 'Library'), 't2').line).toBe('+14.5 ◆ · +15% Prestige effectiveness · opens Oil Lamps');
+    expect(find(buildingTree(s, 'Library'), 't2').line).toBe(`+14.5 ◆ · +${Math.round(P.base.tierStepMod * 100)}% Prestige effectiveness · opens Oil Lamps`);
     expect(find(buildingTree(s, 'Infirmary'), 'slot1').line).toBe('+1 Patient place (1 → 2)'); // two Jobs: the Job's name stays
   });
 });
@@ -140,6 +141,10 @@ describe('the buy preview (research-screen.md "Honesty": the engine\'s own numbe
     for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== server.id);
     run(s, { t: 'assign', unit: server.id, building: 'Mess Hall', job: 0 });
     run(s, { t: 'buy', building: 'Mess Hall', node: 't2' });
+    // a Scribe holds the Prestige the buy needs (E-0230: with the Morale ramp at 5 + 1 the unstaffed base sat at its in-use line, so the new item would dim)
+    const scribe = s.roster.mercs.find(m => m.id !== server.id && canWork(m, JOBS.Library![0]!))!;
+    for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== scribe.id);
+    run(s, { t: 'assign', unit: scribe.id, building: 'Library', job: 0 });
     const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Meat')!;
     expect(meat.state).toBe('ready');
     expect(meat.note).toBeNull();
@@ -191,7 +196,7 @@ describe('the map and the needs bar', () => {
     const s = rich(), m = researchMap(s);
     expect(m.map(l => l.label)).toEqual(['Morale', 'Captives', 'Production', 'Prestige', 'Quests']);
     expect(m.flatMap(l => l.cards.map(c => c.building)).sort()).toEqual([...LANE_BUILDINGS].sort());
-    expect(m.find(l => l.name === 'Morale')!.ramp).toBe(3);
+    expect(m.find(l => l.name === 'Morale')!.ramp).toBe(P.prestige.research.moraleStep);
   });
   it('the needs bar has the six needs, a lowest, and the Morale now and after', () => {
     const nb = needsBar(rich());

@@ -61,10 +61,11 @@ describe('Research effect lines say what a node raises, from data (D-0503)', () 
   it('shows it in the tree and in the text UI Research screen, line for line', () => {
     const s = rich();
     const mess = buildingTree(s, 'Mess Hall'), gar = buildingTree(s, 'Garden');
-    expect(treeNodes(mess).find(n => n.key === 't2')!.line).toBe('+15% Food effectiveness · opens 4 dishes');
+    expect(treeNodes(mess).find(n => n.key === 't2')!.line).toBe(`+${Math.round(P.base.tierStepMod * 100)}% Food effectiveness · opens 4 dishes`);
     expect(treeNodes(mess).find(n => n.key === 'toggle:Meat')!.line).toBe('+2 base Food a merc while meat is in stock');
     const g2 = treeNodes(gar).find(n => n.key === 't2')!.line;
-    expect(g2).toMatch(/\+15% Prestige effectiveness · \+0\.\d+ base work/);
+    expect(g2).toContain(`+${Math.round(P.base.tierStepMod * 100)}% Prestige effectiveness · +${P.prestige.standingBase} base work`);
+    expect(treeNodes(gar).find(n => n.key === 'toggle:Running Water')!.line).toBe(`uses water: +${Math.round(P.base.toggleMod * 100)}% Prestige effectiveness`);
     for (const b of ['Mess Hall', 'Garden']) {
       const text = renderScreen(s, textChoices(s), [b]);
       for (const n of treeNodes(buildingTree(s, b)).filter(x => x.effect.raises.length && x.branch !== 'gold')) expect(text, `${b} ${n.key}`).toContain(n.line);
