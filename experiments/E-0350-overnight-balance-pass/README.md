@@ -6,7 +6,7 @@ status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Which need, dread and toggle draws break the designer's budgeting principle (what an item draws follows how hard its good is to make), what one rule fixes the class, which steps ask goods the base cannot reach by then, and what one bench pass at the end must read and tune?
 verdict: An item now draws its tier's WP budget of its good (D-0791); with decay retuned to 0.75% gold / 0.25% goods / 1% perishable, hard's budget 2.75 and two auto-player habits (a luxury item gives way to the basic needs' share of its good; a thirsting base staffs its water first), every 6 x 120 line holds but won easy 96% and one Prestige-trap seed; no merc leaves
-decisions: [D-0789, D-0790, D-0791, D-0792]             # decisions it led to or proposed, e.g. [D-0005]
+decisions: [D-0789, D-0790, D-0791, D-0792, D-0793]             # decisions it led to or proposed, e.g. [D-0005]
 commit: code/balance-2026-11-16 (from main c828e8cea)
 ---
 
@@ -200,6 +200,30 @@ Probes not kept (12 x 60): `ladderPushRungs` 5 and 8 (no change on the trap seed
 | peak skill star at hire | | 2.8★ | 2.7★ | |
 
 Other checks: the Contracts Broker left unstaffed to week 24 on seeds 1 and 4 with decay (the decay builder's note) is the same seed churn its test has recorded since D-0431 (two or three seeds flip with every rng change), not an early squeeze. Herbs on seed 2: the Hunter's Lodge (the herb maker) is built in week 23 after eight Prestige buildings and its one worker is often taken; the luxury-item habit stops the Herbal bath taking the Medicine's herbs.
+
+### Follow-up round (branch `code/balance-2026-11-16b`, from main 1e4c53092; D-0793)
+
+The coordinator's brief: build the habit that keeps a Prestige building's only worker home when its absence would dim (not the Dormitory's rooms), and the idle-beds habit; nothing else moves unless they push a line out.
+
+| line | window | R4 | **R5: both habits (final)** | beds only | keep-home only |
+|---|---|---|---|---|---|
+| won e / m / h | 97-100 / 90-96 / 85-93 | 96 / 94 / 93 | 98 / 94 / **94** (2nd half 98 / 96 / 97) | 96 / 93 / 91 | 98 / 96 / 94 |
+| hard's shown odds, wk 41-80 | 50-62% | 50.9 | 52.7 | 50.2 | 55.4 |
+| rungs 60 / 120 | 25-30 / 37-40 | 26.5 / 37.3 | 25.3 / 37.5 | 28.0 / 39.2 | 26.8 / 38.0 |
+| rungs 60, 12 x 60 (lowest) | no seed under 20 | 19 | **15** (seed 6) | 22 | 22 |
+| gold at 120 | 1,500-2,000 | 1,933 | **2,111** | 2,253 | 1,519 |
+| mercs who left (6 x 120; 12 x 60) | none | 0; 0 | **3; 3** (seed 6, Drink, wk 26-36) | 0; 0 | 0; 0 |
+| deaths per 100 wk (bench) | 0.8-2.5 | 1.4 | 0.8 | 0.8 | 0.4 |
+| injuries per 100 wk (games) | | 86.3 | 66.9 | | |
+| injured share; in bed, wk 81-120 (games) | | 22.1%; 5.4% | 13.1%; 3.1% | | |
+| herbs out (median a seed); no medicine | | 5; 1 | 5; 1 | 5; 1 | 4; 1 |
+| trap seed 6 (12 x 60): water / wood / herbs out, wk | | 8 / 24 / 45 | 23 / 24 / 47 | | |
+
+Seed 6 alone, 60 weeks (rungs at 60; left): both 15 (3 left); keep-home only 22 (0); beds only 27 (0); neither 19 (0). Seeds 1-6 of the 6 x 120 set are the first halves of the same games as the 12 x 60 set, so the trap is one game path in twelve, hit with both habits on and not with either alone.
+
+Seed 6's first 30 weeks with both habits (`early.ts`): weeks 5-15 it researches seven Prestige buildings in a row (Garden, Guild Hall, Museum, Armory, Salon, Zoo, Colosseum at ◆5 to ◆35 each), Prestige in use 39 -> 135 by week 10, with 8 mercs and two away every week (an unstaffed Prestige building holds nothing, D-0666); in week 10 in use passes held (135 against 128) and the auto-player disables the Dormitory's tier 2 and rooms 5-8 first, so the roster stays at 8 for 30 weeks while it lets one to three recruits go each week; weeks 13-14 the need buildings' research (Tavern, Bathhouse, Laundry, Infirmary) is disabled, Morale -0.2 with every merc unmet; from week 15 Enable / Disable flips each week as held swings with who is away, and wounded mercs are sent. The root is the first step: Prestige buildings researched faster than they can be staffed. Not tried (the brief: no third lever).
+
+Kept: both habits (each what a sensible player does). Golden re-based once, full suite once (below).
 
 ## Verdict
 
