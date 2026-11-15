@@ -267,14 +267,14 @@ function RungArt({ r }: { r: RungPaid }) {
   return <span aria-hidden="true">{KIND_ICON[r.kind] ?? RUNG_GLYPH[r.kind] ?? '🎁'}</span>;
 }
 
-/** One unit's card in the week's growth popup: the celebrate pose, the name, 'Lv 4 → 5' and what the level gave (levelGain: HP, Power,
+/** One unit's card in the week's growth popup: the splash art, the name, 'Lv 4 → 5' and what the level gave (levelGain: HP, Power,
  *  wage) when it leveled, then each skill it raised this week (the designer, 2026-11-14: skill level-ups are popup news too). */
 function LevelCard({ s, m, lv, skills }: { s: GameState; m: Merc; lv?: { from: number; to: number }; skills: ReportSkillUp[] }) {
-  const g = lv ? levelGain(s, m, lv.from) : null, src = mercImg(m, 'celebrate');
+  const g = lv ? levelGain(s, m, lv.from) : null, src = mercImg(m, 'splash') ?? mercImg(m, 'celebrate'); // the designer, 2026-11-15: "level up popup probably better use splash art?" (the celebrate pose only when a unit has no splash)
   const rows: [string, string, [number, number]][] = !g ? [] : [['❤', 'HP', g.hp], ...(m.thrall ? [] : [['⚔', 'Power', g.power], ['🪙', 'Wage', g.wage]] as [string, string, [number, number]][])];
   return (
     <figure className="rwp-unit" data-testid="levelup-unit" data-unit={m.id} style={{ margin: 0 }}>
-      <span className="rwp-ufig"><span className="rwp-rays" aria-hidden="true" />{src ? <img src={src} alt={`${m.name} celebrating`} /> : <Silhouette name={m.name} tone={m.thrall ? 'cap' : 'merc'} pose="celebrate" />}</span>
+      <span className="rwp-ufig"><span className="rwp-rays" aria-hidden="true" />{src ? <img src={src} alt={`${m.name}, splash art`} /> : <Silhouette name={m.name} tone={m.thrall ? 'cap' : 'merc'} pose="celebrate" />}</span>
       <b className="rwp-uname">{m.name}</b>
       {lv && <span className="rwp-ulv"><span className="from">Lv {lv.from}</span>→<span className="to">Lv {lv.to}</span></span>}
       <span className="rwp-ugain">

@@ -51,13 +51,13 @@
 
 /* the level-up: one card a unit, side by side, wrapping */
 .rwp-units { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s3); margin-top: var(--s2); width: 100%; }
-.rwp-unit { position: relative; width: 200px; display: grid; justify-items: center; gap: var(--s1); padding: var(--s2) var(--s2) var(--s3); border-radius: var(--r-lg);
+.rwp-unit { position: relative; width: 260px; display: grid; justify-items: center; gap: var(--s1); padding: var(--s2) var(--s2) var(--s3); border-radius: var(--r-lg);
   background: color-mix(in srgb, var(--dark) 70%, transparent); border: 1px solid var(--gold-l); box-shadow: 0 0 18px 2px color-mix(in srgb, var(--gold-l) 30%, transparent);
   animation: rwp-pop .5s cubic-bezier(.2, 1.5, .4, 1) both; }
-.rwp-ufig { position: relative; width: 100%; height: 170px; display: grid; place-items: end center; overflow: hidden; }
+.rwp-ufig { position: relative; width: 100%; height: 340px; display: grid; place-items: end center; overflow: hidden; }
 .rwp-ufig .rwp-rays { inset: -20%; }
-.rwp-ufig img { position: relative; height: 170px; width: 100%; object-fit: contain; object-position: center bottom; }
-.rwp-ufig .sil { position: relative; height: 150px; }
+.rwp-ufig img { position: relative; height: 340px; width: 100%; object-fit: contain; object-position: center bottom; }
+.rwp-ufig .sil { position: relative; height: 300px; }
 .rwp-uname { font: 700 var(--t-md) var(--display); color: var(--dark-ink); overflow-wrap: anywhere; }
 .rwp-ulv { font: 700 var(--t-xl) var(--mono); color: var(--gold-l); display: inline-flex; align-items: baseline; gap: var(--s2); white-space: nowrap; }
 .rwp-ulv .from { color: var(--dark-muted); font-size: var(--t-lg); }
@@ -81,9 +81,9 @@
   .rwp-pic, .rwp.loud .rwp-pic { font-size: 76px; }
   .rwp-pic img, .rwp.loud .rwp-pic img { width: 96px; height: 96px; }
   .rwp-unit { width: calc(50% - var(--s3) / 2); min-width: 140px; }
-  .rwp-ufig { height: 120px; }
-  .rwp-ufig img { height: 120px; }
-  .rwp-ufig .sil { height: 110px; }
+  .rwp-ufig { height: 240px; }
+  .rwp-ufig img { height: 240px; }
+  .rwp-ufig .sil { height: 210px; }
   .rwp-ulv { font-size: var(--t-lg); gap: var(--s1); }
   .rwp-ulv .from { font-size: var(--t-md); }
   .rwp-ulv .to { font-size: 1.5rem; }
