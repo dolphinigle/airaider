@@ -13,7 +13,7 @@ import { themeRequest } from '../text';
 import { needFree } from '../events/read';
 import { awayIds, loanedOut } from '../contracts/read';
 import {
-  activeNodes, activeSlots, activeTier, applyEff, askText, canWork, costText, dimsAt, fitsSlot, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
+  activeNodes, activeSlots, activeTier, placeTier, applyEff, askText, canWork, costText, dimsAt, fitsSlot, jobsOf, pay, prestigeFree, relicIn, sameSlot, shortOf,
   slotAsk, slotOpen, slotScore, slotUnit, slotWants, workerMods, workerW,
 } from './rules';
 import { bark } from '../quest/dialogue';
@@ -589,7 +589,8 @@ export function makeBuilding(name: string, pos: number, wants: Want[] = hashWant
   if (!def) throw new Error(`no building ${name}`);
   const rooms = name === 'Dormitory' ? P.base.dormRooms[0]! : name === 'Captive Quarters' ? P.base.cells[0]! : 0;
   return {
-    name, tier: 1, nodes: {}, jobs: (JOBS[name] ?? []).map((_, k) => ({ slots: baseSlots(name, k), workers: [] })), toggles: {},
+    // D-0760: a Morale building's worker place is not there until its opening tier (placeTier)
+    name, tier: 1, nodes: {}, jobs: (JOBS[name] ?? []).map((j, k) => ({ slots: j.kind === 'worker' && placeTier(name) > 1 ? 0 : baseSlots(name, k), workers: [] })), toggles: {},
     tiles: startTiles(name), relicWants: wants, relicAsk: isHousing(name) ? [] : ask,
     rooms: Array.from({ length: rooms }, (_, i) => ({ variant: i % 4, occupant: null })), theme: null, eff: 1, pos,
   };
@@ -678,6 +679,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       // D-0455: a node that costs no Prestige (an unlimited Job's slot) holds no entry: it never dims and has no Disable
       if (st.cost.prestige > 0) newEntry(s, { kind: 'upgrade', building: b.name, node: n.max === 1 ? n.id : `${n.id}#${copy}`, label: `${b.name}: ${lbl}`, cost: st.cost.prestige });
       if (n.kind === 'tier') { b.tier = Math.max(b.tier, n.tier) as BuildingState['tier']; (s.raised ??= []).push({ building: b.name, built: false }); } // D-0600
+      if (n.kind === 'tier' && n.tier === placeTier(b.name)) jobsOf(b.name).forEach((j, k) => { if (j.kind === 'worker') b.jobs[k]!.slots += baseSlots(b.name, k); }); // D-0760: the worker place opens
       if (n.kind === 'slot') b.jobs[n.job!]!.slots++;
       if (n.kind === 'room') b.rooms.push({ variant: b.rooms.length % 4, occupant: null });
       if (n.kind === 'toggle') b.toggles[n.id] = true;

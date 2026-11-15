@@ -11,7 +11,9 @@
 
 import { FOOD_GOODS, P, RATION_GOOD, boostPct, boostTotals, tileTotals, choices, forgePreview, isHalt, maxHp, medicineOut, newGame, rungsPaid, step, unitStar, xpToNext } from '../engine/index';
 import type { Difficulty, GameState, TallyKey, WeekLog } from '../engine/types';
-import { BUILDINGS, GOODS } from '../engine/data';
+import { BUILDINGS, GOODS, JOBS } from '../engine/data';
+import { NEED_OF } from '../engine/base';
+import { isDread } from '../engine/base/tree';
 import { squadLevel } from '../engine/quest/board';
 import { writeFileSync } from 'node:fs';
 import { fork } from 'node:child_process';
@@ -92,6 +94,7 @@ interface WeekSeen {
   atGate: number;          // D-0512: the share of mercs under the top level whose level is the one their Morale supports (no slack: Morale is the next level's gate)
   hands: number;           // D-0524 (E-0180): units standing in a Job slot (mercs and thralls)
   needHands: number;       // D-0524: of them, the ones in a need chain's Job: a Gatherers, Workshops or Morale building (goods made or served)
+  moraleHands: number;     // D-0760 (E-0340): of them, the workers in a Morale building's worker Job
   hungry: number;          // D-0524: mercs short of Food or Drink this week (hunger or thirst above 0)
   unmet: Record<string, number>; // D-0546 (E-0194): mercs carrying each basic need's unmet penalty this week
   starters: number;        // D-0524: starting mercs still in the roster
@@ -291,10 +294,11 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       pens.upgraded += log.tally.enthrall ?? 0;
       const gateable = s.roster.mercs.filter(m => m.level < P.roster.maxLevel);
       const atGate = gateable.filter(m => m.level >= m.moraleLevel).length / Math.max(1, gateable.length);
-      let hands = 0, needHands = 0;
+      let hands = 0, needHands = 0, moraleHands = 0;
       for (const [b, st] of Object.entries(s.base.buildings)) {
         const n = st.jobs.reduce((a, j) => a + j.workers.length, 0);
         hands += n; if (NEED_CHAIN.has(BUILDINGS[b]?.category ?? '')) needHands += n;
+        if (NEED_OF[b] && !isDread(NEED_OF[b]!)) moraleHands += st.jobs.reduce((a, j, k) => a + (JOBS[b]?.[k]?.kind === 'worker' ? j.workers.length : 0), 0); // D-0760 (E-0340): workers in a Morale building
       }
       const hungry = s.roster.mercs.filter(m => (m.hunger ?? 0) > 0 || (m.thirst ?? 0) > 0).length;
       const starters = units.starters.filter(id => s.roster.mercs.some(m => m.id === id)).length;
@@ -302,7 +306,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       for (const m of s.roster.mercs) for (const n of m.unmet ?? []) unmet[n] = (unmet[n] ?? 0) + 1;
       const tp = Object.values(s.base.wp).map(w => w.tiles).filter(x => !!x);
       const gateUnused = tp.filter(x => x!.tiles.some(r => r.why === 'skill' || (r.state === 'idle' && r.gate))).reduce((a, x) => a + x!.unused, 0);
-      seen.push({ gateUnused, madeGoods: Object.entries(s.base.flows).filter(([, f]) => f.made > 1e-6).map(([g]) => g), tileGold: tileTotals(s).gold, unusedWp: tp.reduce((a, x) => a + x!.unused, 0), rawWp: tp.reduce((a, x) => a + x!.raw, 0), hands, needHands, hungry, unmet, starters, atGate, pens: { ...pens }, rungs: rungsPaid(s), boosts: boostTotals(s).copies, boostGold: boostTotals(s).gold, starUps: units.starUps, starUpGold: units.gold, forge: forges, forged, forgeGold, placed, odds, world, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
+      seen.push({ gateUnused, madeGoods: Object.entries(s.base.flows).filter(([, f]) => f.made > 1e-6).map(([g]) => g), tileGold: tileTotals(s).gold, unusedWp: tp.reduce((a, x) => a + x!.unused, 0), rawWp: tp.reduce((a, x) => a + x!.raw, 0), hands, needHands, moraleHands, hungry, unmet, starters, atGate, pens: { ...pens }, rungs: rungsPaid(s), boosts: boostTotals(s).copies, boostGold: boostTotals(s).gold, starUps: units.starUps, starUpGold: units.gold, forge: forges, forged, forgeGold, placed, odds, world, size: oddsSize, gold: { quest: questGold, requests, other: Math.max(0, goldIn - questGold - requests) }, homeWp, log, goldIn, goldSpent, goal, moraleWalled: walled.length, xpShort: xpShort.length, walledIds: walled.map(m => m.id), fightersWalled, week: log.week, stockWp, usedWp, made: Object.fromEntries([...new Set([...Object.keys(s.base.flows), ...Object.keys(gained)])].map(g => [g, (s.base.flows[g]?.made ?? 0) + (gained[g] ?? 0)])), progress: big + small > 0, big, errors: weekErrors, checks, passed });
       checks = []; passed = 0; odds = {}; world = null; forges = [];
       goldIn = 0; goldSpent = 0; goal = null; guard = 0; weekErrors = 0; gained = {}; questGold = 0;
     }
@@ -590,7 +594,7 @@ function dumpRuns(runs: SeedRun[], file: string): void {
     seed: r.seed, star: r.final.roster.mercs.map(m => unitStar(m)), // D-0632: each merc's best skill star at the end (star growth on or off)
     deaths: r.final.roster.fallen.filter(f => f.cause === 'injury').map(f => f.week), left: r.final.roster.fallen.filter(f => f.cause === 'hunger' || f.cause === 'thirst').map(f => f.week),
     weeks: r.weeks.map(w => ({ w: w.week, o: Object.fromEntries(Object.entries(w.odds).map(([d, x]) => [d, x!.win])), q: w.log.quest?.difficulty ?? null, out: w.log.quest?.outcome ?? null, g: w.gold.quest, r: w.rungs, med: w.world?.med ?? null, band: w.world?.band ?? null,
-      at: Math.round(w.atGate * 1000) / 1000, fw: Math.round(w.fightersWalled * 1000) / 1000, h: w.hands, nh: w.needHands, hu: w.hungry, wg: w.log.wages, tr: w.log.treatment ?? 0, gold: w.log.gold,
+      at: Math.round(w.atGate * 1000) / 1000, fw: Math.round(w.fightersWalled * 1000) / 1000, h: w.hands, nh: w.needHands, mh: w.moraleHands, mo: Math.round(w.log.moraleAvg * 100) / 100, hu: w.hungry, wg: w.log.wages, tr: w.log.treatment ?? 0, gold: w.log.gold,
       gl: !w.goal ? 0 : !w.goal.short.length ? 1 : w.goal.short.includes('gold') ? 3 : 2, st: w.starters, m: w.log.mercs, un: w.unmet,
       sp: w.goldSpent, tg: w.tileGold, bg: w.boostGold, uw: Math.round(w.unusedWp * 100) / 100, rw: Math.round(w.rawWp * 100) / 100, gg: w.goal?.goldGap ?? null,
       gu: Math.round(w.gateUnused * 100) / 100, mk: w.madeGoods, gs: w.goal?.short.includes('goods') ? { l: w.goal.label, m: w.goal.materials ?? [] } : null })),

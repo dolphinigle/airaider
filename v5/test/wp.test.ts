@@ -74,11 +74,13 @@ describe('buildingWp: one function, base x effectiveness (D-0492, D-0499)', () =
     expect(k.parts.length).toBeGreaterThan(0);
     expect(k.tip.join('\n')).toMatch(/work \d/);
   });
-  it('a Morale building\'s service points are read from the stored figure (the worker adds them; unstaffed it serves with none)', () => {
+  it('a Morale building\'s service points are read from the stored figure (D-0760: it stands for needStanding with nobody in it; the worker adds on top once its place opens)', () => {
     const s = base();
     build(s, 'Mess Hall');
     week(s);
-    expect(servicePoints(s, 'Mess Hall')).toBe(0);
+    expect(s.base.output['Mess Hall']).toBeGreaterThan(0); // the standing work, nobody in it
+    expect(servicePoints(s, 'Mess Hall')).toBeCloseTo(s.base.output['Mess Hall']! * P.morale.servicePerWp);
+    const b = s.base.buildings['Mess Hall']!; b.nodes.t2 = 1; b.tier = 2; b.jobs[0]!.slots = 1; // the place opens at tier 2
     const m = worker(s, 'Cooking', 5);
     run(s, { t: 'assign', unit: m.id, building: 'Mess Hall', job: 0 });
     week(s);

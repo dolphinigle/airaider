@@ -726,8 +726,13 @@ export const traderAtWork = (s: GameState): boolean => {
   return (s.base.buildings.Market?.jobs[0]?.workers ?? []).some(id => !away.has(id));
 };
 
-/** The Market Unknowns' quality-star row steps: one up per P.roster.marketRowPerOutput of Trader output above 1 (D-0300: quality, never price). */
-export const marketSteps = (s: GameState): number => Math.max(0, (buildingOutput(s, 'Market') - 1) / P.roster.marketRowPerOutput);
+/** The Market Unknowns' quality-star row steps: as the Inn's, one up per P.quest.innRowPerOutput of Trader output above 1 (D-0300: quality, never price; D-0770). */
+export const marketSteps = (s: GameState): number => Math.max(0, (buildingOutput(s, 'Market') - 1) / P.quest.innRowPerOutput);
+/** D-0770: the table and steps a Market ware's star is read from: with the Trader's work (or `up` rows above, a premium) the Inn's table;
+ *  with no Trader at work and no rows up, the old no-Trader row (P.quest.marketNoTrader), as before. */
+export function marketTable(s: GameState, up = 0): { steps: number; rows: number[][] } {
+  return buildingOutput(s, 'Market') > 0 || up > 0 ? { steps: marketSteps(s) + up, rows: P.quest.innRows } : { steps: 0, rows: [P.quest.marketNoTrader] };
+}
 
 /**
  * The week's stall (D-0300, D-0305, D-0320, D-0329; balance.md "Market"): P.start.marketWares wares, P.roster.marketGoodsShare goods
@@ -770,14 +775,15 @@ export function restockMarket(s: GameState): Ware[] {
       out.push(ware({ kind: 'goods', ticket: null, good: g.name, qty: ro.marketGoodsQty, price: goodsPrice(g.name, ro.marketGoodsQty), needsTrader }));
     } else {
       const kind = drawKind(s); // D-0427: no relic kind; a Material only once the forge stands
-      out.push(ticketWare(newTicket(s, kind, rowStar(s, marketSteps(s), P.quest.marketRows), level, 'market'), needsTrader));
+      const t = marketTable(s);
+      out.push(ticketWare(newTicket(s, kind, rowStar(s, t.steps, t.rows), level, 'market'), needsTrader));
     }
   }
   // D-0329: premium tickets, the late gold sink: at the roster's top level, the quality-star row P.roster.premiumRows above the wares'
   // and P.roster.premiumStarUp on top, so a premium is always better than the same row's plain ware (never a 5★ floor)
   for (let i = 0; i < ro.premiumPerTier * mt; i++) {
     const kind = drawKind(s);
-    const star = Math.min(4.5, rowStar(s, marketSteps(s) + ro.premiumRows, P.quest.marketRows) + ro.premiumStarUp);
+    const pt = marketTable(s, ro.premiumRows), star = Math.min(4.5, rowStar(s, pt.steps, pt.rows) + ro.premiumStarUp);
     // a unit premium promises its star (roster's promiseLean, D-0464 item 3 with D-0466), so it is never the plain 1★; a Material's star is inherent
     out.push({ ...ticketWare(newTicket(s, kind, star, top, 'market', kind === 'material' ? [] : [promiseLean(s.rng, star)]), true, q.premiumMarkup), premium: true });
   }

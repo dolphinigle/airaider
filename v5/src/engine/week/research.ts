@@ -21,7 +21,7 @@ import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, pres
 import { starOdds } from '../quest/board';
 import { OFFICE, officeText, payFactor } from '../contracts/index';
 import { awayNow, trainerOutput, trainersOf } from '../base/training';
-import { INN_SEEK_NODE, innDealSteps, marketSteps, rowMeanStar } from '../roster/index';
+import { INN_SEEK_NODE, innDealSteps, marketTable, rowMeanStar } from '../roster/index';
 import { choices, step } from '../index';
 
 const EPS = 1e-9;
@@ -95,7 +95,7 @@ function serviceValue(s: GameState, name: string): number {
   switch (name) {
     case 'War Room': return Math.round(starOdds(p) * 100);
     case 'Inn': return r1(rowMeanStar(innDealSteps(p))); // D-0690: read lower while the Wanted notice names a skill
-    case 'Market': return r1(rowMeanStar(marketSteps(p), P.quest.marketRows));
+    case 'Market': { const t = marketTable(p); return r1(rowMeanStar(t.steps, t.rows)); } // D-0770
     case 'Training Ground': {
       const away = new Set(awayNow(s)), ts = trainersOf(s).filter(m => !away.has(m.id));
       return ts.length ? r1(ts.reduce((a, m) => a + P.training.xpPerWp * trainerOutput(s, m), 0) / ts.length) : 0;
