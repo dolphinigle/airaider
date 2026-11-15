@@ -643,4 +643,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0690](D-0690-the-inn-s-wanted-notice-as-built.md) | The Inn's Wanted notice as built: a Guaranteed skill lean, the odds read 2 work lower | accepted | claude | 2026-11-15 |
 | [D-0700](D-0700-the-unit-tray-the-ui-rework-s-plan-ft-011.md) | The unit tray: the UI rework's plan (FT-011) | accepted | claude | 2026-11-15 |
 | [D-0720](D-0720-preload-what-is-already-decided-is-computed-and-written-ahead.md) | Preload: what is already decided is computed and written ahead, behind the scenes | accepted | designer | 2026-11-15 |
+| [D-0721](D-0721-preload-in-v5-the-next-week-prepared-at-end-week-facts-freeze-when-shown.md) | Preload in v5: the next week is prepared on the foresee copy at End week; facts freeze when shown | accepted | claude | 2026-11-15 |
 <!-- index:end -->
