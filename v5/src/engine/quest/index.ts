@@ -1,11 +1,11 @@
-// engine/quest: the board, value budget, War Room targeting, the plan (quest + squad), the run with checks and Retreat,
+// engine/quest: the board, value budget, War Room targeting, the plan (quest + squad), the run with checks,
 // rewards, the Inn's Strangers and the Market's screen. Design: docs/design/quests.md; fights: combat.md (engine/fight).
 //
 // Hook contract (every hook): it receives the state step() already cloned and mutates it in place, pushing events in the
 // order things happen; randomness only from s.rng. Choices: one per legal action on the screens this module owns
 // (board, run, market, the War Room's building card, selling on unknowns), ids from its prefixes (ARCHITECTURE.md "Choice ids").
 //   board.ts  the three quests, budget, drops, board quality and targeting
-//   run.ts    the run node by node, checks, injuries, Retreat, banking
+//   run.ts    the run node by node, checks, injuries, banking
 
 import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
@@ -17,12 +17,12 @@ import { starText } from '../text';
 import { eventMarket, merchantStall, quietRoad } from '../events/read';
 import { isLoaned } from '../contracts/read';
 import { TARGET_KINDS, dropGoods, makeBoard, questGold, targetingOpen } from './board';
-import { advanceRun, checkChance, checker, goldMult, retreatRun } from './run';
+import { advanceRun, checkChance, checker, goldMult } from './run';
 import { bark } from './dialogue';
 import type { Quest, QuestEstimate } from '../types';
 
 export { makeBoard, nextSquadStep, questBudget, questGold, questValue, squadSize, starOdds, targetingOpen, TARGET_KINDS, worldView } from './board';
-export { advanceRun, bankRun, checkChance, checker, goldMult, retreatRun, startRun } from './run';
+export { advanceRun, bankRun, checkChance, checker, goldMult, startRun } from './run';
 
 /** Read helper (board, squad picker): each check on a quest, the squad's merc who would take it and the odds (D-0305, D-0308). */
 /** `level` is the goer's skill with its attribute counted ("1 (1.1 with INT 11)", D-0324, D-0325): the line both UIs show by the odds. */
@@ -80,7 +80,7 @@ const autoOrder = (s: GameState, ms: GameState['roster']['mercs']) => {
 };
 const KIND_LABEL: Record<string, string> = { gold: 'gold', recruit: 'recruit Strangers', captive: 'captive Strangers', goods: 'goods' };
 
-/** Choices on the board (pick, squad, skip), the run (go, go all, retreat), the Market, Unknowns (sell) and the War Room card (target). */
+/** Choices on the board (pick, squad, skip), the run (go, go all; D-0730: no Retreat), the Market, Unknowns (sell) and the War Room card (target). */
 export function questChoices(s: GameState): Choice[] {
   const out: Choice[] = [], q = s.quest, sc = s.screen.name;
   if (s.phase === 'plan' && sc === 'board') {
@@ -120,7 +120,6 @@ export function questChoices(s: GameState): Choice[] {
     const run = q.run, n = run.quest.nodes[run.at]!;
     out.push({ id: 'go', label: `On to node ${run.at + 1}/${run.quest.nodes.length}: ${n.kind === 'check' ? `${n.skill} check` : n.boss ? 'boss fight' : 'fight'}`, cmd: { t: 'go' } });
     out.push({ id: 'goall', label: 'Play the rest of the quest', cmd: { t: 'goAll' } });
-    out.push({ id: 'retreat', label: `Retreat (keep ${run.banked.gold} gold and what was found)`, cmd: { t: 'retreat' } });
   }
   if (s.phase === 'plan' && sc === 'market') {
     q.market.forEach((w, i) => {
@@ -175,10 +174,6 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
     case 'skipQuest': q.plan = { quest: null, squad: [] }; s.screen = { name: 'base' }; return; // D-0305: nobody away
     case 'go': advanceRun(s, ev); return;
     case 'goAll': while (q.run && !q.run.result) advanceRun(s, ev); return;
-    case 'retreat': // D-0326: with a second, the next fight plays up to it (a Retreat pressed mid-fight)
-      if (cmd.at !== undefined && !(Number.isFinite(cmd.at) && cmd.at >= 0)) { err(ev, 'Retreat: the second must be a number, 0 or more.'); return; }
-      retreatRun(s, ev, cmd.at);
-      return;
     case 'target': {
       const ks = q.target.kinds.filter(k => k !== cmd.kind);
       q.target = { kinds: cmd.on ? [...ks, cmd.kind] : ks, good: cmd.kind === 'goods' && !cmd.on ? null : q.target.good };

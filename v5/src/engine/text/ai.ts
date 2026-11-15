@@ -107,8 +107,7 @@ export function runRequest(s: GameState, run: Run): void {
 
 /**
  * D-0599: the second run call, at departure, from the run as foreseen (run.foreseen): the lines after each speaking node it reaches
- * with a merc still standing, written for the branch that happens, and for each merc an end line (the mercs alive at the end) and a
- * retreat line. Its own id, so the before call stands beside it.
+ * with a merc still standing, and an end line for each merc alive at the end. Its own id, so the before call stands beside it.
  */
 export function runAfterRequest(s: GameState, run: Run): void {
   const f = run.foreseen;
@@ -333,7 +332,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
     }
     case 'run': {
       // D-0358, D-0599: the before call: one bubble a speaking node ('actor' the check's performer); the departure call: one or two
-      // bubbles after each node (one for a solo merc), an end line for each merc alive at the end and a retreat line for each
+      // bubbles after each node (one for a solo merc), an end line for each merc alive at the end
       const ids = req.party.map(m => m.id), after = req.after, names = req.party.map(m => m.name);
       for (const idx of req.speaking) {
         const n = req.nodes[idx], k = `n${idx + 1}`, phase = after ? 'after' : 'before';
@@ -349,7 +348,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       }
       if (after) {
         const reward = obj(out.reward);
-        for (const m of req.party) for (const k of after.alive.includes(m.id) ? ['end', 'retreat'] : ['retreat']) f(`reward.${m.id}.${k}`, shortUtterance(unlabel(obj(reward[m.id])[k], names)));
+        for (const m of req.party) if (after.alive.includes(m.id)) f(`reward.${m.id}.end`, shortUtterance(unlabel(obj(reward[m.id]).end, names)));
       }
       break;
     }
@@ -454,7 +453,7 @@ export function applyAiText(s: GameState, cmd: Extract<Command, { t: 'aiText' }>
 }
 
 /** D-0720, D-0721: a quest of the prepared week takes the AI's picks (twists, checks, the Unknown pair); a quest on the shown board
- *  (week 1's, one made at the report after a Retreat, a prepared one adopted before its reply came) takes its names and text only. */
+ *  (week 1's, one made at the report when the prepared week failed its key, a prepared one adopted before its reply came) takes its names and text only. */
 function applyQuest(s: GameState, req: Req<'quest'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
   const prepared = s.prep?.board.find(x => x.id === req.ref);
   const q = prepared ?? (s.phase === 'plan' ? s.quest.board.find(x => x.id === req.ref) : undefined), board = prepared ? s.prep!.board : s.quest.board;
@@ -511,9 +510,9 @@ function applyRun(s: GameState, req: Req<'run'>, ok: Record<string, unknown>, _e
     if (idx < run.at || run.result || !Array.isArray(value)) continue;
     (run.dialogue![idx] ??= { before: [] })[phase] = value as { speaker: string; text: string }[];
   }
-  if (req.after && !run.result) for (const m of req.party) for (const k of ['end', 'retreat'] as const) {
-    const v = ok[`reward.${m.id}.${k}`];
-    if (typeof v === 'string') ((run.comments ??= {})[m.id] ??= {})[k] = v;
+  if (req.after && !run.result) for (const m of req.party) {
+    const v = ok[`reward.${m.id}.end`];
+    if (typeof v === 'string') ((run.comments ??= {})[m.id] ??= {}).end = v;
   }
 }
 

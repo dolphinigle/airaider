@@ -40,8 +40,8 @@ const ts = (t: number): string => `${t.toFixed(1)}s`;
 const hpText = (hp: number, max: number): string => `${Math.max(0, Math.round(hp))}/${Math.round(max)}`;
 
 /**
- * Run one fight to its end: one side down (D-0315), the hard stop (P.fight.hardStop, a lost fight), or input.retreatAt (a
- * Retreat pressed mid-fight cuts it at that second, D-0326). No other input reaches it.
+ * Run one fight to its end: one side down (D-0315) or the hard stop (P.fight.hardStop, a lost fight). No input reaches it
+ * (D-0730: no Retreat).
  */
 export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boolean } = {}): FightResult {
   // quiet (E-0043 r8a): no events, for the odds' sims; the fight itself plays the same
@@ -232,7 +232,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
   if (!livingFoes().length) outcome = 'win';
   else if (!livingMercs().length) outcome = 'wipe';
   // E-0043 r8a (speed only): with no foe regenerating, a tick where no unit acts changes nothing, so the loop jumps to a tick or
-  // two before the next one that can (Evasive's renewal, the clock's start and a Retreat second included)
+  // two before the next one that can (Evasive's renewal and the clock's start included)
   const skip = !mods.has('Regenerating');
   const quietUntil = (k: number): number => {
     let x = Infinity;
@@ -241,12 +241,10 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
     let next = Math.max(k + 1, Math.floor((x - EPS) / dt) - 1);
     if (mods.has('Evasive')) next = Math.min(next, (Math.floor(k / renew) + 1) * renew);
     if (!clocked) next = Math.min(next, Math.max(k + 1, clockTick));
-    if (input.retreatAt !== undefined) next = Math.min(next, Math.max(k + 1, Math.floor(input.retreatAt / dt) - 1));
     return Math.min(next, ticks + 1);
   };
   for (let k = 1; k <= ticks && !outcome; k++) {
     t = k * dt;
-    if (input.retreatAt !== undefined && t >= input.retreatAt - EPS) { outcome = 'retreat'; break; }
     if (!clocked && k >= clockTick) { clocked = true; quiet || events.push({ t: 'clock', at: r1(t), rate: F.clockRate, text: `${ts(t)} The clock: the foes enrage, their hits grow ${Math.round(F.clockRate * 100)}% a second.` }); }
     if (mods.has('Evasive') && k % renew === 0) for (const fo of foes) if (!fo.out) fo.shield = true; // renewed every 4 s
     if (mods.has('Regenerating')) for (const fo of foes) { // foes heal over time, none under no-heal (D-0294, D-0315)
@@ -278,7 +276,7 @@ export function runFight(input: FightInput, rng: RngState, opts: { quiet?: boole
   }
   if (!outcome) { outcome = 'stall'; t = ticks * dt; } // D-0561 item 6: the hard stop, a lost fight
   const stats: FightStat[] = mercs.map(u => ({ id: u.m.id, dealt: Math.round(u.dealt), taken: Math.round(u.taken), healed: Math.round(u.healed) }));
-  const endText = outcome === 'win' ? 'The squad wins' : outcome === 'wipe' ? 'The squad is down' : outcome === 'stall' ? 'The fight runs too long; the squad pulls back' : 'The squad retreats';
+  const endText = outcome === 'win' ? 'The squad wins' : outcome === 'wipe' ? 'The squad is down' : 'The fight runs too long; the squad pulls back';
   const table = quiet ? '' : `\n${mercs.map(u => `    ${u.m.name.padEnd(14)} dealt ${String(Math.round(u.dealt)).padStart(5)} · taken ${String(Math.round(u.taken)).padStart(5)} · healed ${String(Math.round(u.healed)).padStart(4)} · HP ${hpText(u.hp, u.m.maxHp)}${u.downed ? ' (down)' : ''}`).join('\n')}`;
   events.push({ t: 'fightEnd', at: r1(t), outcome, stats, text: `${ts(t)} ${endText}.${table}` });
   return {

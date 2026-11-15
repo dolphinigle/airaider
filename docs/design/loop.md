@@ -22,7 +22,7 @@ The screens run in a fixed loop: **Quest board → Base grid (End week) → Ques
 0. **Start of week (D-0406).** From week 3, an event banner shows above the board and the base: one-week good and bad conditions with their numbers and an answer line ([events.md](events.md)). Nothing in weeks 1 and 2.
 1. **Quest board.** Three quests: easy, medium and hard, set against the roster's Power (D-0305). The player picks one and its squad, or skips. Skipping is a legitimate choice: the whole roster stays on home jobs (D-0305). Squad size grows over the game, 1 → 2 → 3 mercs (D-0293). A merc with no battle skill may go: it does the checks and fights with its two weak abilities (D-0308, D-0331).
 2. **Base grid.** The player does everything at home, in any order, then presses **End week** (D-0320). The base screens open from here: Job board, Building card, Dormitory, Captive Quarters, Pens (D-0428), Roster, Merc card, Unknowns, Needs, Stock, Market, Research (D-0320). Detail: [base.md](base.md), [ui-ai.md](ui-ai.md).
-3. **Quest run.** The squad walks the quest's line of fights and checks; it resolves on its own, one event after another, with nothing waiting for a click (D-0305). **Retreat** is an optional button, pressable at any time; a retreat keeps what was found plus a share for the fights cleared (D-0289, D-0305, D-0308).
+3. **Quest run.** The squad walks the quest's line of fights and checks; it resolves on its own, one event after another, with nothing waiting for a click (D-0305). A quest sent plays to its end: no Retreat (D-0730); a wipe keeps what was found plus the gold of the fights cleared (D-0289, D-0305, D-0308).
 4. **Reward.** The squad's splash art and each merc's result (D-0320).
 5. **Base report.** Two or three mercs' speech bubbles (skipped with the AI off), then what each worker made, then consumption and its effect (D-0320).
 
@@ -41,7 +41,7 @@ The screens run in a fixed loop: **Quest board → Base grid (End week) → Ques
 ### How the week resolves
 
 Claude's reading of the order (the decisions fix the screens, not the steps). After End week:
-1. **The quest runs** live (Retreat is the player's only input) and its rewards are banked: gold, goods, Unknowns (D-0305).
+1. **The quest runs** live (no player input, D-0730) and its rewards are banked: gold, goods, Unknowns (D-0305).
 2. **The squad comes home:** HP heals fully at no cost; injuries stay until treated (D-0305, D-0450). **Medicine shortage** (D-0451, built): from week 1, Infirmary or not, if every Medicine good is out of stock at this step, the wounded do not heal this week and their HP carries into next week; the Week plan and the home report say "no medicine: the wounded stay wounded". Any Medicine good in stock heals everyone fully.
 3. **Home work:** every Job's workers make their output in work points; the away squad's slots idle (D-0302, D-0320). A toggle or use that the stock (or Prestige) can't cover does not run (D-0308). Prestige held is then recounted from what ran ([prestige.md](prestige.md)).
 4. **Consumption:** each merc's Food, Drink, Hygiene, Clothing and Medicine rations (always on, with or without their building, at least one good kept on per need; D-0449, D-0450, D-0451, built), its Entertainment basket (only through the staffed Common Room), and each thrall's Terror basket, draw from stock; captives in the pens draw nothing (D-0300, D-0302, D-0299, D-0428).
@@ -53,7 +53,7 @@ Claude's reading of the order (the decisions fix the screens, not the steps). Af
 7c. **Level-ups:** every merc and thrall whose XP bar is full and whose Morale (Terror) meets the next level's need levels up, after this week's wages, so the new wage starts next week (D-0544).
 8. **Next week:** a new board (War Room targeting applies to it), the Inn's recruit tickets, the Market's restock, the Contracts Office's offers (dealt unstaffed, a Broker raises the pay, D-0508) (D-0303, D-0305, D-0320, D-0418).
 
-**Prepared ahead (D-0720, D-0721, [preload.md](preload.md)):** steps 1–8 are already decided at the End week click (the run draws no input but Retreat), so the engine plays them then, on a copy, and keeps step 8's result hidden as the prepared week; the AI writes it while the player watches the run, the Reward and the report, and leaving the report adopts it. The real week still plays steps 1–7 as the player watches; if it does not resolve as the copy's did (a Retreat), the prepared week is thrown away and step 8 runs on leaving the report, as before. Step 8 draws from the week's own random stream, so the main stream never draws for it.
+**Prepared ahead (D-0720, D-0721, [preload.md](preload.md)):** steps 1–8 are already decided at the End week click (the run draws no input, D-0730), so the engine plays them then, on a copy, and keeps step 8's result hidden as the prepared week; the AI writes it while the player watches the run, the Reward and the report, and leaving the report adopts it. The real week still plays steps 1–7 as the player watches; only if it does not resolve to the copy's key (a safety net: nothing in play should break it since D-0730), the prepared week is thrown away and step 8 runs on leaving the report, as before. Step 8 draws from the week's own random stream, so the main stream never draws for it.
 
 ### Early weeks and later weeks
 
@@ -142,7 +142,7 @@ None.
 3. The player may skip the quest; then no merc is away and every merc stays on its Job (D-0305).
 4. At most one quest runs a week (D-0289).
 5. A merc on the quest keeps its Job; its slot produces nothing that week, and the merc is back in it next week with no reassignment (D-0320).
-6. Nothing in a quest run waits for a click; Retreat is available at any time and keeps found drops plus a share for fights cleared (D-0305, D-0308).
+6. Nothing in a quest run waits for a click and nothing interrupts it: a quest sent plays to its end (D-0305, D-0730).
 7. After the quest, every merc's HP is full and injuries stay (D-0305, D-0450), unless every Medicine good is out of stock: then the wounded keep their HP into next week and the Week plan and home report say "no medicine: the wounded stay wounded" (D-0451, built).
 8. Building and upgrading complete instantly, in the same week (D-0291).
 9. A toggle or use the stock or Prestige can't cover does not run that week (D-0308).

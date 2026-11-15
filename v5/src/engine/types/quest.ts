@@ -72,13 +72,13 @@ export interface EncounterDialogue {
  */
 export interface NodeFacts {
   index: number; kind: 'fight' | 'check';
-  outcome?: 'win' | 'wipe' | 'stall' | 'retreat';
+  outcome?: 'win' | 'wipe' | 'stall';
   down?: { unit: string; injury: string; dead: boolean }[];
   top?: { unit: string; share: number }; tank?: string; close?: { unit: string; share: number };
   flawless?: boolean; slow?: boolean; killer?: string;
   skill?: string; actor?: string; passed?: boolean; ends?: boolean;
 }
-/** D-0599: the run foreseen at departure (the whole quest played on a copy, no retreat): each node's facts and how it ends. */
+/** D-0599: the run foreseen at departure (the whole quest played on a copy): each node's facts and how it ends. */
 export interface Foreseen {
   nodes: NodeFacts[];
   at: number;              // the run's `at` when it ended (the nodes played)
@@ -90,7 +90,7 @@ export interface Foreseen {
 /** The week's pick: the quest and its squad in order (front first). quest null = no quest (skip). */
 export interface Plan { quest: string | null; squad: string[] }
 
-export type RunResult = 'win' | 'retreat' | 'wipe' | 'failed';
+export type RunResult = 'win' | 'retreat' | 'wipe' | 'failed'; // 'retreat': a fight ran past the hard stop and the squad pulled back (D-0561 item 6; D-0730: never the player's)
 
 /**
  * One check as it resolved (the Reward screen's checks summary): the node's index, its skill, the merc who tried it, the odds,
@@ -119,8 +119,8 @@ export interface Run {
   comments?: Record<string, RewardComment>; // the departure call's Reward line per merc (designer 2026-11-09, D-0599); absent: the hashed stock line (rewardComment)
 }
 
-/** D-0599: a merc's Reward-screen comment (flavor only, D-0467): `end` for the ending foreseen, `retreat` if the squad pulled out early instead. */
-export interface RewardComment { end?: string; retreat?: string }
+/** D-0599: a merc's Reward-screen comment (flavor only, D-0467): `end` for the ending foreseen. */
+export interface RewardComment { end?: string }
 
 /** D-0305: War Room reward targeting (T2); a standing setting read when the week ends. D-0426 item 4: never a Material (a rare find). */
 export type TargetKind = 'gold' | 'recruit' | 'captive' | 'goods';
@@ -153,7 +153,6 @@ export type QuestCommand =
   | { t: 'confirmPlan' }                                        // board → base grid with this quest and squad
   | { t: 'skipQuest' }                                          // D-0305: no quest; board → base grid
   | { t: 'go' } | { t: 'goAll' }                                // run: the next node / every node (ui-ai.md Open details)
-  | { t: 'retreat'; at?: number }                              // D-0305: any time in a run, never asked; at = the second the next fight is cut at (D-0326)
   | { t: 'target'; kind: TargetKind; on: boolean } // War Room T2 (D-0305; D-0426 item 4: no Material)
   | { t: 'targetGood'; good: string | null }
   | { t: 'buyWare'; ware: string }                              // the small stock, or the full stall with a Trader at work (D-0300, D-0329)

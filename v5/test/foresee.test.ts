@@ -2,7 +2,7 @@
 // departure call is given the facts, the stage and the Reward screen say the lines for what really happened, stock lines without the AI.
 import { describe, expect, it } from 'vitest';
 import { aiRequests, newGame, rewardComment, step, type GameEvent, type GameState, type NodeFacts, type RunReq } from '../src/engine';
-import { advanceRun, retreatRun } from '../src/engine/quest';
+import { advanceRun } from '../src/engine/quest';
 import { foresee } from '../src/engine/quest/foresee';
 import { callName, stockAfter } from '../src/engine/quest/dialogue';
 import { applyAiText } from '../src/engine/text';
@@ -98,7 +98,7 @@ describe('D-0599 the two run calls', () => {
 
   it('a reply lands its after-lines on the right nodes and its end lines on the Reward screen', () => {
     const s = find(), { after } = reqs(s), run = s.quest.run!, [a] = after.party.map(m => m.id);
-    const out: Record<string, unknown> = { reward: Object.fromEntries(after.party.map(m => [m.id, { end: `Home at last, ${m.name.split(' ')[0]}.`, retreat: 'We ran.' }])) };
+    const out: Record<string, unknown> = { reward: Object.fromEntries(after.party.map(m => [m.id, { end: `Home at last, ${m.name.split(' ')[0]}.` }])) };
     for (const i of after.speaking) out[`n${i + 1}`] = { after: [{ speaker: a, text: `Node ${'x'.repeat(i + 1)} done.` }] };
     applyAiText(s, { t: 'aiText', id: after.id, out }, []);
     const ev = playAll(s), said = ev.filter(e => e.t === 'speech' && e.moment === 'after');
@@ -106,17 +106,5 @@ describe('D-0599 the two run calls', () => {
     for (const id of run.squad.filter(x => !run.deaths.includes(x))) expect(rewardComment(s, run, id)).toMatch(/^Home at last, /);
     s.phase = 'run'; s.screen = { name: 'run' };
     expect(run.log.some(l => l.endsWith(`“Node ${'x'.repeat(after.speaking[0]! + 1)} done.”`))).toBe(true); // the text UI's log, in quotes
-  });
-
-  it('a retreat before the end shows each merc\'s retreat line, and nodes not reached say nothing', () => {
-    const s = find(), { after } = reqs(s), run = s.quest.run!;
-    const out: Record<string, unknown> = { reward: Object.fromEntries(after.party.map(m => [m.id, { end: 'We did it.', retreat: 'Not today, friends.' }])) };
-    applyAiText(s, { t: 'aiText', id: after.id, out }, []);
-    const ev: GameEvent[] = [];
-    retreatRun(s, ev);
-    expect(run.result).toBe('retreat');
-    for (const id of run.squad) expect(rewardComment(s, run, id)).toBe('Not today, friends.');
-    expect(ev.some(e => e.t === 'speech')).toBe(false);
-    expect(renderScreen({ ...s, phase: 'reward', screen: { name: 'reward' } }, textChoices({ ...s, phase: 'reward', screen: { name: 'reward' } }))).toContain('“Not today, friends.”');
   });
 });

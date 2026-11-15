@@ -62,7 +62,6 @@ export function stockAfter(s: GameState, run: Run, f: NodeFacts): SpeechLine[] {
   const alive = run.squad.filter(id => !run.deaths.includes(id) && findMerc(s, id)), key = `${s.seed}:${run.quest.id}:${f.index}`;
   const name = (id: string): string => callName(s, run.squad, id);
   const facts: [string, string][] = f.kind === 'check' ? [[f.passed ? 'pass' : f.ends ? 'ends' : 'fail', f.actor ?? '']]
-    : f.outcome === 'retreat' ? [['cut', '']]
     : f.outcome === 'wipe' || f.outcome === 'stall' ? (f.down ?? []).filter(d => !d.dead).map(d => ['hurt', d.unit] as [string, string]).concat([['cut', '']])
     : [
       ...(f.down ?? []).flatMap((d): [string, string][] => (d.dead ? [['fell', d.unit]] : [['down', d.unit], ['hurt', d.unit]])),
@@ -102,13 +101,12 @@ function stockEnd(s: GameState, run: Run, unit: string, used: Set<string>): stri
 /** the run ended as foreseen: the same result after the same nodes, the last node as foreseen */
 export const asForeseen = (run: Run): boolean => !!run.foreseen && run.result === run.foreseen.result && run.at === run.foreseen.at && same(run.facts?.at(-1), run.foreseen.nodes.at(-1));
 
-/** A merc's Reward comment: the departure call's end line when the run ended as foreseen, its retreat line when the squad pulled out
- *  early, else the stock line for how it really ended; none for a merc who died or a run still going. Flavor only (D-0467). */
+/** A merc's Reward comment: the departure call's end line when the run ended as foreseen, else the stock line for how it really
+ *  ended; none for a merc who died or a run still going. Flavor only (D-0467). */
 export function rewardComment(s: GameState, run: Run, unit: string): string | null {
   if (!run.result || run.deaths.includes(unit) || !run.squad.includes(unit)) return null;
   const c = run.comments?.[unit], fore = asForeseen(run);
   if (fore && c?.end) return c.end;
-  if (!fore && run.result === 'retreat' && c?.retreat) return c.retreat;
   const used = new Set<string>();
   for (const id of run.squad.filter(x => !run.deaths.includes(x))) { const l = stockEnd(s, run, id, used); if (id === unit) return l; used.add(l); }
   return null;
@@ -317,7 +315,7 @@ export function speakNode(s: GameState, run: Run, index: number, moment: 'before
 }
 
 /** D-0599: the lines after a node: the departure call's when the node played as foreseen and they landed, else the stock lines for
- *  the facts as they played (a Retreat cut the fight: the stock "get back"). */
+ *  the facts as they played. */
 export function speakAfter(s: GameState, run: Run, index: number, ev: GameEvent[]): void {
   const f = run.facts?.find(x => x.index === index);
   if (!f || !speaksAfter(s, run, f)) return;

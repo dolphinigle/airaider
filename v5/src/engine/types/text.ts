@@ -35,7 +35,7 @@ export interface RunReq extends ReqBase {
   party: { id: string; name: string; persona: string; speech: string; speechExamples?: string[]; speechExample?: string; traits: string[] }[];
   speaking: number[];  // node indices that speak (engine-selected, no gameplay rng): `before` lines; with `after`, the after-lines' nodes
   // D-0599: the departure call, from the run as foreseen: a fact line per speaking node (in `speaking` order), the end in words, and
-  // the mercs alive at the end (each gets an end line; every merc a retreat line). Absent: the plan-time call (before lines only).
+  // the mercs alive at the end (each gets an end line). Absent: the plan-time call (before lines only).
   after?: { facts: string[]; end: string; alive: string[] };
 }
 

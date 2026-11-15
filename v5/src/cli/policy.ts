@@ -13,12 +13,12 @@
 //           the Market · War Room targeting · End week.
 //   HABITS.ignoreOptional (BT-011, D-0428 item 9): a player who ignores the semi-optional content: never researches or builds the
 //           pens (the Captives group, the Training Pit, a building only thralls work) and never forges; Materials sell.
-//   run     node by node; retreats when the next fight looks lost.
+//   run     node by node, to the end (D-0730: no Retreat).
 //   reward / report: reveals, then on.
 
 import type { Choice, Command, Difficulty, GameState, Merc, PrestigeEntry, Relic, ScreenName } from '../engine/types';
 import {
-  P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nextFight, nodeState,
+  P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
   power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
   rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
@@ -40,7 +40,6 @@ export const HABITS = {
   deathCost: 0,           // B3 (E-0119): a merc expected to die (the shown odds' death share) costs this × the easy quest's budget in the quest's value
   maxInjuriesToGo: 1,     // a merc with more injuries than this stays home
   riskyWin: 0.9,          // ... with a badly hurt merc in the squad, only this sure and with nobody expected down
-  retreatBelow: 0.25,     // retreats when the next fight's estimate falls below this
   wageReserveWeeks: 1,    // keeps this many weeks of wages in gold after a gold purchase
   pileWeeks: 15,          // gold above this many weeks of wages is spare (the Market, forging)
   premiumWeeks: 4,        // B2 (E-0110): a premium ticket is bought from gold past the goal's own and this many weeks of wages (it was pileWeeks: the Trader almost never worked)
@@ -425,7 +424,7 @@ export function keepScore(s: GameState, m: Merc): number {
 
 /** One pick from the listed choices (undefined only if nothing is listed). */
 export function autoPick(s: GameState, cs: Choice[]): Choice | undefined {
-  if (s.phase === 'run') return runPick(s, cs);
+  if (s.phase === 'run') return byId(cs, 'go') ?? cs[0]; // D-0730: to the end
   if (s.phase === 'reward') return rewardPick(s, cs) ?? byId(cs, 'next') ?? cs[0];
   if (s.phase === 'report') return byId(cs, 'next') ?? cs[0];
   if (s.screen.name === 'board') return boardPick(s, cs) ?? cs[0];
@@ -661,11 +660,6 @@ function boardPick(s: GameState, cs: Choice[]): Choice | undefined {
 
 // ------------------------------------------------------------ the run and the reward
 
-function runPick(s: GameState, cs: Choice[]): Choice | undefined {
-  const f = nextFight(s);
-  if (f && f.estimate.win < HABITS.retreatBelow && byId(cs, 'retreat')) return byId(cs, 'retreat');
-  return byId(cs, 'go') ?? cs[0];
-}
 
 /** On the Reward screen: reveal, then hire or keep into free rooms; anything else waits for the Unknowns screen. */
 function rewardPick(s: GameState, cs: Choice[]): Choice | undefined {

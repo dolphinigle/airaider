@@ -88,7 +88,7 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   build: 'base', buy: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', innSeek: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', assign: 'base', unassign: 'base',
   lesson: 'base', endLesson: 'base', access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base', makeUntil: 'base', place: 'base',
   levelUp: 'roster', dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', forgeDraft: 'roster', forge: 'roster', pitLesson: 'roster', enthrall: 'roster', starUp: 'roster',
-  selectQuest: 'quest', squad: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest', retreat: 'quest',
+  selectQuest: 'quest', squad: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest',
   target: 'quest', targetGood: 'quest', buyWare: 'quest', sell: 'quest',
   aiText: 'text',
   offer: 'contracts', declineOffer: 'contracts', cancelLoan: 'contracts',
@@ -116,8 +116,7 @@ export function newGame(opts: NewGameOpts): GameState {
 /** Never mutates its input: clones, applies, returns. An illegal command → an error event and the state unchanged.
  *  `listed`: choices(input), when the caller has just listed them (the bench), so the check does not list them a second time. */
 export function step(input: GameState, cmd: Command, listed?: Choice[]): StepResult {
-  // D-0326: a Retreat's second is a free number on the listed `retreat` choice (its module checks it)
-  const key = cmdKey(cmd.t === 'retreat' ? { t: 'retreat' } : cmd);
+  const key = cmdKey(cmd);
   if (!OUTSIDE_CHOICES.has(cmd.t) && !(listed ?? choices(input)).some(c => c.cmd.t === cmd.t && cmdKey(c.cmd) === key)) {
     return { state: input, events: [{ t: 'error', text: `Illegal command: ${JSON.stringify(cmd)}` }] };
   }

@@ -84,7 +84,7 @@ Check lines answer each other without names: the lines are written before the ga
 
 ## Reward comments
 
-One comment per merc on the Reward screen; they may answer each other. (D-0599: the end line is written for how the quest really ended, a retreat line kept for an early pull-out; the stock lines are keyed win, costly win, fail, retreat.)
+One comment per merc on the Reward screen; they may answer each other. (D-0599: the end line is written for how the quest really ended; the stock lines are keyed win, costly win, fail, and a pull-back at the hard stop; D-0730 dropped the retreat line with Retreat.)
 
 | Result | Speaker | Line | Stock |
 |---|---|---|---|

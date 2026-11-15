@@ -24,7 +24,7 @@ The rules are the same in every mode. **🧾** beside the dropdown opens the AI 
 
 1. **Quest board:** three quests, easy, medium and hard. The odds line is honest, because it plays the fight out tens of times: wins, the injuries a run costs and the chance someone dies. Pick one and its squad (**Fill the squad** or by hand; order matters, the front merc takes the hits), or skip it so everyone works.
 2. **Base:** set Jobs, build, research, and buy at the Market. Send's label says what the squad leaves unserved at home. Then **End week**.
-3. **The run:** fights and checks node by node, with short merc speech before and after selected encounters (always the final fight when reached). **Retreat** at any time, even mid-fight: the squad keeps what it banked so far.
+3. **The run:** fights and checks node by node, with short merc speech before and after selected encounters (always the final fight when reached). A quest sent plays to its end (no Retreat); a wipe or a lost fight keeps what was banked so far.
 4. **Reward and report:** what came home, and each merc's work, Morale and Prestige. Then the next board.
 
 ## What to watch

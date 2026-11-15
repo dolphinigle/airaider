@@ -41,8 +41,10 @@ describe('D-0721 part 1: the prepared week', () => {
     }
   });
 
-  it('a Retreat throws the prepared week away; the next week is made at the report', () => {
-    const s = go(depart(5), { t: 'retreat' });
+  it('a week that does not resolve to the copy\'s key throws the prepared week away; the next week is made at the report', () => {
+    const d = depart(5);
+    d.prep!.key = 'not this week'; // D-0730: no Retreat any more; the key stays as the safety net
+    const s = go(d, { t: 'goAll' });
     expect(s.phase).toBe('reward');
     expect(s.prep).toBeUndefined();
     expect(aiRequests(s).some(r => r.week === s.week + 1)).toBe(false); // its calls dropped with it

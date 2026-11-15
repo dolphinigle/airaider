@@ -233,7 +233,7 @@ A portrait-sized socket. Empty is a dashed `--edge` outline with `+`. Filled hol
 
 - The GUI reads only: state, `choices()` and their `preview`s, and exported read helpers (`buildingKey`, `levelGate`, `levelSummary`, `previewMorale`, `prestigeBar`, `costView`, `pitXp`, `Run.checks`, the event banner's `chips`, plus the existing ones).
 - A missing number means a new read helper in `src/engine`, with a test. Reading `P` for a rule (for example `P.morale.forLevel`) in the GUI is a bug.
-- Every widget sends a listed choice; free numbers go through the existing outside-choice commands (`makeUntil`, `retreat` at a second).
+- Every widget sends a listed choice; free numbers go through the existing outside-choice commands (`makeUntil`).
 - The CLI prints the same facts. Wording cuts in the GUI (Job names, tier numbers, costs as goods) are mirrored in the CLI's lines, and the CLI keeps every number.
 
 ## 10. Done means (each screen)
