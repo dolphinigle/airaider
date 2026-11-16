@@ -9,7 +9,7 @@ import { P } from '../params';
 import { NEED_OF, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp, placeTier } from '../base/rules';
 import { goodValue, isPrestigeBuilding } from '../base/tree';
-import { applyRosterCommand, canLevelUp, innSeek, marketTicketText, innSeekOpen, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
+import { applyRosterCommand, canLevelUp, overLost, innSeek, marketTicketText, innSeekOpen, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { payFactor, payRule } from '../contracts';
@@ -208,7 +208,7 @@ export function moraleSources(s: GameState, m: Merc): MoraleSources {
   for (const x of parts.unmet) rows.push({ kind: 'penalty', label: whys[x.need] ?? `${x.need} goods ran out`, icon: NEED_GLYPH[x.need] ?? '•', value: x.v, tip: x.need === 'Food' ? ['no Food Morale this week', ...(whys.Food ? [whys.Food] : [])] : [`got none of its ${x.need} goods this week: all out`] });
   rows.sort((a, b) => b.value - a.value); // stable: needs keep their order among equals
   const g = levelGate(s, m);
-  const lost = m.captive ? 0 : (m.over ?? 0); // D-0840: one row while over the manpower limit (the captives' pens are untouched)
+  const lost = overLost(m); // D-0840: one row while over the manpower limit (the captives' pens are untouched)
   return { stat: g.stat, rows, total: parts.total, now: m.morale, level: m.level, need: g.need, short: g.need != null ? Math.max(0, round1(g.need - parts.total)) : 0, support: g.xp.support, over: lost ? overLine(s) : '', lost };
 }
 

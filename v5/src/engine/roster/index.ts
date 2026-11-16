@@ -161,9 +161,11 @@ export const xpToNext = (m: Merc): number => P.roster.xpToNext[m.level] ?? Infin
  * moraleLevel, or the score's own level), less the levels the manpower overage takes (m.over, kept by base's syncOver), floor Lv 1.
  * Every reader of "the level Morale supports" (the skill cap, the working level, the level-up click, the XP bar, the screens) goes through here.
  */
-export const supported = (m: Merc, own: number = m.moraleLevel): number => Math.max(1, own - (m.captive ? 0 : (m.over ?? 0)));
+export const supported = (m: Merc, own: number = m.moraleLevel): number => Math.max(1, own - overLost(m));
+/** D-0840: the levels the manpower overage takes off this unit now (0 within the limit; a captive none). */
+export const overLost = (m: Merc): number => (m.captive ? 0 : (m.over ?? 0));
 /** D-0298, D-0840: the Morale (Terror) Lv `level` needs now: the table's figure, as many levels up as the overage takes (Infinity past the table). */
-export const moraleNeed = (m: Merc, level: number): number => P.morale.forLevel[level + (m.captive ? 0 : (m.over ?? 0))] ?? Infinity;
+export const moraleNeed = (m: Merc, level: number): number => P.morale.forLevel[level + overLost(m)] ?? Infinity;
 /** D-0298, D-0299: the level-up click is legal when XP is full and Morale (a thrall's Terror) meets the next level's need (D-0840: over the manpower limit, a higher one). */
 export const canLevelUp = (m: Merc): boolean => m.level < P.roster.maxLevel && m.xp >= xpToNext(m) && m.morale >= moraleNeed(m, m.level + 1);
 /** D-0390: the highest level a unit's Morale (a thrall's Terror) supports now, from its score (the same comparison as the click's), through `supported`. */
@@ -192,7 +194,7 @@ export function xpBar(m: Merc): XpBar {
   const full = !maxed && m.xp >= need, frozen = !maxed && m.level > support;
   const blocked = !maxed && (frozen || (full && !canLevelUp(m)));
   const stat = m.thrall ? 'Terror' : 'Morale';
-  const lost = m.captive ? 0 : (m.over ?? 0), over = lost ? ` (${lost} fewer: over the manpower limit)` : ''; // D-0840
+  const lost = overLost(m), over = lost ? ` (${lost} fewer: over the manpower limit)` : ''; // D-0840
   const why = frozen ? `XP stops: ${stat} ${round1(m.morale)} supports Lv ${support}${over}, below Lv ${m.level}`
     : blocked ? (needMorale == null ? `bar full and held: no ${stat} reaches Lv ${m.level + 1} while over the manpower limit` : `bar full and held: Lv ${m.level + 1} needs ${stat} ${needMorale}${lost ? ' while over the manpower limit' : ''}, has ${round1(m.morale)}`)
     : full ? 'bar full: level up' : '';
