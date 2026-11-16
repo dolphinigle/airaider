@@ -95,6 +95,11 @@ export const HABITS = {
   prestigeHoldSlot: 101,
   ladderPush: 25,         // D-0367: a Prestige building's research or build ranks this much higher while the ladder's first rungs are unpaid (the visible opening goal pulls a player to the Prestige source)
   starvedNeed: 99,        // BT-002: research of the maker of a good the built Mess Hall's first item lacks (above every other research but the Mess Hall's 100)
+  staffBeforePrestige: true, // E-0350 R6 (D-0794): no further Prestige building's research or build while one stands with an empty worker place or in use would pass held with this week's squad away; a dip frees the newest unstaffed Prestige building's research first, the Dormitory last
+  prestigeAhead: 1,       // ... this many unstaffed Prestige buildings may stand ahead of the staffing
+  prestigeAwayCheck: true, // ... and the research waits while in use plus its cost would pass the held with this week's squad away
+  keepPrestigeWorker: false, // E-0350 R6 (D-0794): off: with the staffing habit on it left the trap seed at 16 rungs by week 60 (off: 30); E-0350 follow-up (D-0793): a Prestige building's only worker stays home when its absence alone drops held under in use
+  bedAnyInjured: true,    // E-0350 follow-up (D-0793): any injured merc takes a free bed while the gold past the wage reserve pays its fee
   ladderPushRungs: 3,     // ... for the first this many rungs (E-0260: was 1; with no Prestige unstaffed the second Prestige building, built for the first rungs, waited 20 weeks for a spare hand on 2 of 6 seeds)
   idlePrestigePush: true, // B5 loop 2 (E-0158): ... and while gold piles past the reserve and pileWeeks of wages (the next rung waits on Prestige)
   avenueTier: 60,         // an avenue building's tier step ranks here at weight 1 (the weight scales it); its "special" upgrades one more
@@ -554,16 +559,35 @@ function takesServers(s: GameState, squad: string[]): boolean {
  * The squad a player would send on this quest: among the top few fighters, the combination the estimate likes best (it reads
  * the quest's Weak/Resist and mods through each merc's abilities), less a little for each Job at home only a goer can work.
  */
+/**
+ * E-0350 follow-up (D-0793): the mercs a sensible player keeps home this week: the only worker of a Prestige building whose absence
+ * alone would drop Prestige held under Prestige in use (D-0666: an unstaffed Prestige building holds nothing, so its need items and
+ * upgrades would dim, newest first). The Prestige opening trap (E-0350 seed 6) began with the squad taking such a worker.
+ */
+function prestigeKeepers(s: GameState): Set<string> {
+  const out = new Set<string>(), free = prestigeFree(s);
+  for (const b of Object.values(s.base.buildings)) {
+    if (category(b.name) !== 'Prestige') continue;
+    const k = (JOBS[b.name] ?? []).findIndex(j => j.kind === 'worker'), ws = k >= 0 ? b.jobs[k]?.workers ?? [] : [];
+    if (ws.length === 1 && awayCost(s, ws).prestige > Math.max(0, free)) out.add(ws[0]!);
+  }
+  return out;
+}
+
 export function bestSquad(s: GameState, q: GameState['quest']['board'][number], risky: boolean): { squad: string[]; win: number; downs: number; checks: number; dies: number; dim: number } | null {
-  const pool = fitFighters(s, risky).slice(0, HABITS.squadPool);
+  const home = HABITS.keepPrestigeWorker ? prestigeKeepers(s) : new Set<string>(), all = fitFighters(s, risky);
+  const kept = all.filter(m => !home.has(m.id)), fills = pickSquad(s, q.size, risky).filter(id => !home.has(id));
+  // the kept-home workers stay home unless the squad cannot be filled without them
+  const keep = home.size > 0 && new Set([...kept.map(m => m.id), ...fills]).size >= q.size;
+  const pool = (keep ? kept : all).slice(0, HABITS.squadPool);
   // the best hand for each of the quest's checks may go too (a check-taker trades fight odds for check odds)
   const cap = risky ? P.roster.maxInjuries - 1 : HABITS.maxInjuriesToGo;
   if (q.size > 1) for (const n of q.nodes) {
     if (n.kind !== 'check') continue;
     const m = s.roster.mercs.filter(x => x.injuries.length <= cap).sort((a, b) => checkChance(b, n.skill, q.level) - checkChance(a, n.skill, q.level))[0];
-    if (m && !pool.includes(m)) pool.push(m);
+    if (m && !pool.includes(m) && !(keep && home.has(m.id))) pool.push(m);
   }
-  const fill = pickSquad(s, q.size, risky).filter(id => !pool.some(m => m.id === id));
+  const fill = (keep ? fills : pickSquad(s, q.size, risky)).filter(id => !pool.some(m => m.id === id));
   type Pick = { squad: string[]; win: number; downs: number; checks: number; dies: number; dim: number; v: number };
   const tries = pool.length >= q.size ? combos(pool, q.size) : [pool];
   // E-0043 r8a: the shown odds play the fight out (costly), so the analytic estimate ranks every combination first and the
@@ -702,7 +726,12 @@ const essential = (s: GameState, e: { building: string }): boolean =>
 function prestigeAct(s: GameState): Act | null {
   const es = s.base.prestige.entries, inUse = es.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0);
   if (s.base.prestige.held < inUse) {
-    const e = [...es].reverse().find(x => !x.disabled && !essential(s, x));
+    // D-0794: the newest unstaffed Prestige building's research first (it holds nothing as it stands), the Dormitory's entries last
+    // (switching them off held the trap seed's roster at 8 for 30 weeks while it turned recruits away)
+    const unst = HABITS.staffBeforePrestige ? new Set(unstaffedPrestige(s)) : new Set<string>();
+    const e = (HABITS.staffBeforePrestige ? [...es].reverse().find(x => !x.disabled && x.kind === 'research' && unst.has(x.building)) : undefined)
+      ?? [...es].reverse().find(x => !x.disabled && !essential(s, x) && !(HABITS.staffBeforePrestige && x.building === 'Dormitory'))
+      ?? [...es].reverse().find(x => !x.disabled && !essential(s, x));
     return e ? listed(s, { screen: 'research' }, { t: 'disable', entry: e.id }) : null;
   }
   const target = (c: Candidate | null | undefined): c is Candidate => !!c && c.kind === 'research' && category(c.building) === 'Prestige';
@@ -972,8 +1001,13 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
   // D-0426: the base's only home hand who can serve it never lies in a bed (the Mess Hall unserved, mercs leave)
   const server = JOBS['Mess Hall']?.find(j => j.kind === 'worker'), servers = server && s.base.buildings['Mess Hall'] ? units.filter(u => !away.has(u.id) && canWork(u, server)) : [];
   const soleServer = servers.length === 1 ? servers[0] : undefined;
-  const sick = inf ? s.roster.mercs.filter(m => m !== bestDoc && m !== soleServer && !away.has(m.id) && (m.injuries.length >= 2 || (m.injuries.length && m.battle.length)))
-    .sort((a, b) => b.injuries.length - a.injuries.length).slice(0, inf.jobs[pk]?.slots ?? 0) : [];
+  // E-0350 follow-up (D-0793): any other injured merc too, while the gold past the wage reserve pays its fee (a sensible player heals
+  // the home workers' injuries when a bed stands free; E-0350 R4 had a fifth to a quarter of the roster injured beside empty beds)
+  let spareGold = s.gold - HABITS.wageReserveWeeks * weeklyWages(s) - feesDue(s);
+  const affords = (m: Merc): boolean => { const inBed = inf?.jobs[pk]?.workers.includes(m.id); if (inBed) return true; if (spareGold < healFee(m)) return false; spareGold -= healFee(m); return true; };
+  const sick = inf ? s.roster.mercs.filter(m => m !== bestDoc && m !== soleServer && !away.has(m.id) && m.injuries.length > 0)
+    .sort((a, b) => b.injuries.length - a.injuries.length || b.battle.length - a.battle.length)
+    .filter(m => m.injuries.length >= 2 || m.battle.length > 0 || (HABITS.bedAnyInjured && affords(m))).slice(0, inf.jobs[pk]?.slots ?? 0) : [];
   const r = place(sick); // D-0671: a bed heals one injury a week for its fee, Doctor or not
   const spare = units.filter(u => !away.has(u.id) && (!r.out.has(u.id) || (r.prio.get(u.id) ?? 100) < 50)).length;
   return { want: r.out, spare, waiting: r.waiting, prio: r.prio };
@@ -1714,6 +1748,32 @@ function wallMakers(s: GameState, goals: Candidate[]): Set<string> {
 const ladderPush = (s: GameState, building: string): number =>
   (category(building) === 'Prestige' && (rungsPaid(s) < HABITS.ladderPushRungs || (HABITS.idlePrestigePush && s.gold - goldReserve(s) > HABITS.pileWeeks * weeklyWages(s))) ? HABITS.ladderPush : 0);
 
+/** E-0350 R6 (D-0794): Prestige buildings researched or built that nobody works (no worker, or researched but not built). */
+function unstaffedPrestige(s: GameState): string[] {
+  const out: string[] = [];
+  for (const e of s.base.prestige.entries) if (e.kind === 'research' && !e.disabled && category(e.building) === 'Prestige' && !s.base.buildings[e.building]) out.push(e.building);
+  for (const b of Object.values(s.base.buildings)) {
+    if (category(b.name) !== 'Prestige') continue;
+    if (!(JOBS[b.name] ?? []).some(j => j.kind === 'worker')) continue;
+    // nobody worked it last week (read from the week's resolution, not the Jobs as they stand: the plan moving a worker in or out
+    // must not flip the goal and move the worker back, E-0350 R6: seed 1 week 47 looped a Curator between the Museum and the Tavern)
+    if ((s.base.output[b.name] ?? 0) <= 0) out.push(b.name);
+  }
+  return out;
+}
+/**
+ * E-0350 R6 (D-0794): a sensible player opens a Prestige building only when it can staff it: not while one it has stands with an
+ * empty worker place, nor while Prestige in use plus this research's cost would pass the Prestige held with this week's squad away
+ * (D-0666: an unstaffed Prestige building holds nothing). The trap seed opened seven in weeks 5-15 with 8 mercs, 2 away each week.
+ */
+function prestigeOpenBlocked(s: GameState, cost: number, heldAway: number): boolean {
+  if (!HABITS.staffBeforePrestige) return false;
+  if (unstaffedPrestige(s).length > HABITS.prestigeAhead) return true; // one unstaffed Prestige building may stand ahead (E-0350 R6: none slowed the healthy ladders, rungs 22 / 32 at 60 / 120)
+  if (!HABITS.prestigeAwayCheck) return false;
+  const inUse = s.base.prestige.entries.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0);
+  return inUse + cost > heldAway;
+}
+
 function rawCandidates(s: GameState): Candidate[] {
   const out: Candidate[] = [], wanted = wantedGoods(s);
   const free = prestigeFree(s), reserve = goldReserve(s);
@@ -1721,6 +1781,7 @@ function rawCandidates(s: GameState): Candidate[] {
   // (read from the wanted Jobs, never the Jobs as they stand, so the goal holds still while units move)
   const goersAt = new Set(s.quest.plan.squad.map(id => baseline(s).want.get(id)?.split('#')[0]).filter((b): b is string => !!b && category(b) === 'Prestige'));
   const margin = Math.floor(HABITS.prestigeMargin * s.base.prestige.held + [...goersAt].reduce((a, b) => a + (s.base.prestige.sources[b] ?? 0), 0));
+  const heldAway = s.base.prestige.held - [...goersAt].reduce((a, b) => a + (s.base.prestige.sources[b] ?? 0), 0); // D-0794: held with this week's squad away
   const unbuilt = buildable(s).length, foodBase = foodBaseDue(s); // D-0440: the food base is not held back by "finish what it started"
   const spare = spareHands(s), idle = spare;
   // manpower (the walk's main wall): a new building with a Job needs a hand to run it
@@ -1741,12 +1802,14 @@ function rawCandidates(s: GameState): Candidate[] {
   if (libraryOpen(s)) {
     for (const r of researchOpen(s)) {
       if (!r.ready || ignored(r.id)) continue;
+      if (category(r.id) === 'Prestige' && prestigeOpenBlocked(s, r.cost, heldAway)) continue; // D-0794
       const score = researchScore(s, r.id, wanted, foodBase.has(r.id) || rationMakers(s).has(r.id) ? 0 : unbuilt) + hands(r.id) + ladderPush(s, r.id) + (r.id === 'Smithy' ? forgeWant() : 0);
       out.push({ kind: 'research', building: r.id, label: `research ${r.id}`, score, prestige: r.cost, gold: 0, wp: 0, materials: [], short: lack({ prestige: r.cost, gold: 0, wp: 0, materials: [] }, category(r.id) === 'Prestige') });
     }
   }
   for (const name of buildable(s)) {
     if (ignored(name)) continue;
+    if (category(name) === 'Prestige' && HABITS.staffBeforePrestige && unstaffedPrestige(s).filter(b => b !== name).length > HABITS.prestigeAhead) continue; // D-0794: its research is paid; build it, but not ahead of staffing another
     const c = buildCost(name), prod = category(name) === 'Gatherers' || category(name) === 'Workshops';
     out.push({ kind: 'build', building: name, label: `build ${name}`, score: starvesNeed(s, name) ? HABITS.starvedNeed : (prod && !makesWanted(name, wanted) ? 40 : 92) + hands(name) + ladderPush(s, name) + (name === 'Smithy' ? forgeWant() : 0), prestige: 0, gold: c.gold, wp: c.wp, materials: c.materials, short: lack(c, category(name) === 'Prestige') });
   }
