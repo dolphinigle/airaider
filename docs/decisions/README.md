@@ -671,4 +671,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0792](D-0792-overnight-balance-numbers-decay-0-75-0-25-1-hard-budget-2-75-two-auto-player-habits.md) | "The overnight balance pass's numbers: decay 0.75% gold / 0.25% goods / 1% perishable, hard's enemy budget 2.75, and two auto-player habits" | accepted | claude | 2026-11-16 |
 | [D-0795](D-0795-the-market-rarely-sells-a-ticket-rarer-still-with-no-trader.md) | The Market rarely sells a ticket, rarer still with no Trader | accepted | designer | 2026-11-16 |
 | [D-0796](D-0796-designer-answers-on-the-waiting-list-decay-stays-guild-vault.md) | Designer answers on the waiting list: decay stays, Guild Vaults an endgame chase, the week strip two rows | accepted | designer | 2026-11-16 |
+| [D-0797](D-0797-the-first-material-is-guaranteed-when-the-smithy-is-built-ma.md) | The first Material is guaranteed when the Smithy is built; Materials stay rare | accepted | designer | 2026-11-16 |
 <!-- index:end -->
