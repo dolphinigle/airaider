@@ -218,3 +218,7 @@ img.grey { filter: grayscale(1) opacity(.65); }
 .rs-kend { grid-column: 1 / -1; justify-self: end; margin-top: -2px; font-size: var(--t-xs); color: var(--muted); }
 /* a goods building its make-until target stops this week: the gauge shows what it can make, this pill says it is stopped */
 .rs-attarget { grid-column: 1 / -1; justify-self: start; margin-top: -2px; padding: 0 var(--s2); border-radius: 999px; font-size: var(--t-xs); font-weight: 600; color: var(--warn); background: var(--warn-soft); }
+
+/* D-0813: the three limits on the Dormitory's and Captive Quarters' trees */
+.rs-limits { margin: var(--s1) 0 0; padding: 0; list-style: none; font-size: var(--t-sm); color: var(--ink); display: grid; gap: 2px; }
+.rs-limits li.warn { color: var(--warn); font-weight: 600; }

@@ -1,0 +1,71 @@
+# Brief: the four human races' unit-art tables (E-0354)
+
+You write character tables for airaider's unit art: a turn-based medieval-fantasy mercenary-company game (a medieval-to-musket world: swords, crossbows, flintlocks, magic; nothing modern or sci-fi). Every merc shows a fixed image picked by race, gender and top skill. This is step 1 of 3: (1) the table (who each character is), (2) poses, (3) images. **Do not write poses and do not generate images.**
+
+Humans are no longer one race. They are four races (D-0818; the table of record is `docs/design/human-races.md`, read it first): **northerner, westerner, easterner, southerner**. The old `human-man` / `human-woman` tables (E-0208) are retired; you write their replacements, four per gender, 45 rows each. The other five races' tables are in `table/` already and are **not yours to edit**; they are there so the cross-race checks see all nine races.
+
+## Read first
+
+1. `experiments/E-0208-unit-art-table-v3-45-rows-per-race-and-gender-for-the-new-fi/brief.md`: **every rule there applies** (row fields, the style keys and how each style shows, adults only, hot not varied, persona spread, military, colors, D-0586 sheet rules: work trade, Beast form's `transform`, companions at most tiger size, no shoulder carries, one ragged outfit per table, tongue-out at most one row, bulge / cleavage / thigh window fine). Where this brief differs, this brief wins.
+2. `experiments/E-0208-.../README.md`: the lessons. Above all: a fresh reader comparing pairs caught what the code check missed (one idea per key in every race, recolored outfits, the same hook in new words).
+3. `experiments/E-0208-.../table/human-man.json` and `human-woman.json`: the old human rows. Good characters may be reused (mark `edit`, say which race they moved to); nothing is protected, every image is redrawn.
+4. `docs/design/human-races.md` and `/home/irvan/.claude/projects/-home-irvan-airaider/memory/character-art-appeal.md`.
+5. `quotas-v4.json` (this folder): keys and per-table body and clothing-family counts.
+
+## The races: what they set and what they only lean
+
+**The designer (2026-11-16, verbatim): "you DONT have to force matching clothing for races. cross clothing is fun too, e.g., a kimono on western etc. RACES should mainly affect leanings only, not making the culture them only. same with eprsoanlity, lean only not making them exclusive."** And on the own-culture share: "60% is too high".
+
+- **The race sets the face, skin and hair** (who the person is): field `heritage`, plus `skin`.
+- **Dress is a lean, by one rule.** The designer: "i think it should just make the chance A gets its culture dress DOUBLE the chance of other races getting getting A's dress culture". There are nine dress cultures, one per race: `northern`, `western`, `eastern`, `southern` (the human races, own dress described below), and the other five races' Styles: `elven` (elegant, leaf and silver, flowing), `orcish` (Martial: heavy war-gear, iron, trophies), `catfolk` (Arabesque: silks, sashes, bells, patterned), `wolfkin` (Tribal: furs, bone, beads, war paint), `dragonkin` (Ancient: old-empire bronze, scale motifs, ritual gold). Field `dress` names the one culture the outfit comes from (the nearest one, for a plain outfit). Weight own 2, every other culture 1: about **9 of 45 rows in the race's own dress** (check: 7 to 11) and **about 4-5 in each of the other eight** (check: 2 to 7). So a Western knight in a kimono, a Southerner in Northern furs, an Eastern woman in an elven gown are all normal. Cross-dress should feel like a character choice (a traveller, an exile, a fashion), not a costume swap; the person under it keeps their `heritage` looks.
+- **Personality is a lean**: the leaning families below are more common in that race; every family stays open to every race.
+- Clothing **families** (revealing, skimpy, armored ...) are counted per table in `quotas-v4.json`, ±1.
+
+### Northerner (game name "Northern human")
+- `heritage`: `nordic` 22-23, `slavic` 22-23 (50/50). Nordic and Viking, Slavic or Russian; includes the "Russian lady" of gacha rosters (tall, cool, voluptuous, a fur hat or greatcoat).
+- Look: blond, platinum, red, auburn, ash hair (gacha colors fine); fair to ruddy skin; blue, grey, green eyes. **The men are hairy**: body hair on nearly every man, about half bearded.
+- Height lean: men mostly 180-190 cm, women 168-180 (inside the human 165-190 / 155-180).
+- Own dress: furs, mail and lamellar, Viking and Slavic garments, kaftans, hussar-style officers, the greatcoat.
+- Personality lean: men stoic warrior, wild barbarian, gentle giant, boisterous bruiser, daddy, drunkard; women ice queen or kuudere, onee-san (the Russian lady), hot-blooded shieldmaiden, tough survivor.
+
+### Westerner ("Western human")
+- `heritage`: `medieval` about 20 (medieval European), `mediterranean-latin` about 16 (Greco-Roman, Latin), `gothic-victorian` about 9 (a fashion look: pale, dramatic; it sits in the West).
+- Look: fair to olive skin, any hair.
+- Own dress: knightly plate, musketeers, togas and gladiator straps, gothic and Victorian fashion, maids, courtly doublets and gowns.
+- Personality lean: men knight in shining armor, gentleman, aloof prince, bishop cynic, casanova, schemer; women ojou-sama, femme fatale, gothic mysterious, strict disciplinarian, tsundere, knight.
+
+### Easterner ("Eastern human")
+- `heritage`: `japanese` 15, `chinese` 15, `korean` 15. Not Japanese alone.
+- Look: fair to light tan skin, black and dark hair common, gacha colors fine.
+- Height lean: men 168-185 cm, women 155-172.
+- Own dress: kimono (worn off the shoulder), hakama with a bare chest, festival loincloth, samurai armor, qipao, hanfu, wuxia robes, hanbok, ninja bodysuits, shrine maidens.
+- Personality lean: men samurai stoic, cool guy, sly rogue, zen master, aloof prince, lecher; women yamato nadeshiko, kuudere, genki, femme fatale (qipao), smug tease, mysterious.
+
+### Southerner ("Southern human")
+- `heritage`: `desert`, `beach` (beach or island), `tribal`, `indian` (Indian-style looks): 11 or 12 each (equal quarters).
+- **Skin is varied: field `skin` brown about 20, tanned about 16, fair about 9. Never black skin** (the designer: "southerner should NOT have black people but just brown skin"; "the body color doesnt have to always be brown"). No real-world region or religion named anywhere in a row (no religious cue: no prayer beads, no veils of a faith, no named gods of a real religion).
+- Own dress: dancer silks, beachwear and sarongs, tribal loincloths, wraps and body paint, open desert robes and sashes, light armor, Indian-style saris, cholis and jewelry.
+- Personality lean: men golden himbo, genki, laid-back, showman, proud tribal warrior, merchant-prince schemer; women genki, tanned gyaru, femme fatale dancer, proud huntress, onee-san, laid-back.
+
+`skin` on the other three races: a short word or two (`fair`, `pale`, `olive`, `ruddy`, `light tan` ...). Every row's own description (body, clothing, details) must agree with its `heritage` and `skin`.
+
+## Row fields
+
+E-0208's fields, plus `heritage`, `skin`, `dress` (above). `furry` is `none`. The table file is `table/<race>-<gender>.json` (e.g. `table/northerner-man.json`), an array of 45 rows, one per key that applies (the 28 fight styles with **Beast form**, not Natural weapons, and the 17 work skills). `name` starts with the race's short word ("Northern ...", "Western ...", "Eastern ...", "Southern ..."), e.g. "Northern Dane-axe reaver".
+
+## Spread (what the critics will hunt)
+
+- **Each race its own take on each key**, and within a gender, the four human races must differ from each other as much as from the elves and orcs: four Firearm rows are not four musketeers in four hats.
+- **One key's archetype family in at most 3 of a gender's 9 races** (checked).
+- At most 6 rows of one family per table; twists distinct; no twist repeated word for word across all nine tables.
+- Within a borrowed culture, vary the garment: four rows in `eastern` dress are not four kimonos (qipao, hanbok, hakama, samurai armor ...).
+- Military clothing spread over several keys.
+- **Colors:** the three-color scheme must differ from every other row in your gender across all nine tables (`color-check.mjs`: under 35 within a table, under 30 across tables fails). Single hexes may repeat; the gold `#c9a23a` is already on 18 rows, prefer another.
+
+## Check your work
+
+From the repo root: `node experiments/E-0354-*/table-check.mjs <race>-<gender> ...` until ok, then once with no arguments (cross-table rules), then `node experiments/E-0354-*/color-check.mjs` until both genders print ok. Then read your four tables against this brief yourself: setting fit, persona and look spread, the style shown, heritage and dress agreeing with the description, adults only. Fix what you find.
+
+## Report
+
+Per table: rows reused from the old human tables and new; counts against quota; heritage and dress tallies; the top families. Anything unresolved. Short; the tables are the result.

@@ -7,7 +7,7 @@
 // (dreadStatus), each opening its building. Every press is a listed choice or a walk through listed choices.
 
 import type { Choice, Merc } from '../../engine/types';
-import { NEED_GLYPH, activeNodes, choices, costView, dreadStatus, housingCap, levelGate, nodeState, treeOf } from '../../engine/index';
+import { NEED_GLYPH, activeNodes, choices, costView, dreadStatus, housingCap, levelGate, limitLines, nodeState, pastCapText, treeOf } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
 import { byId, findChoice } from '../look';
 import { focusResearch, walkToResearch } from '../researchView';
@@ -64,8 +64,9 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
     <section className="screen hs">
       <ScreenHead title={name} cs={cs} send={send} right={
         <Chip icon={icon} n={`${used}/${h.rooms.length}`} tone={full ? 'warn' : 'plain'}
-          tip={[`${Kind}s`, `${h.rooms.length} built, ${used} taken`, `up to ${cap} at this step`, dorm ? 'Each room holds one merc, so rooms cap the roster.' : 'Each cell holds one thrall.']} />
+          tip={[`${Kind}s`, `${h.rooms.length} built, ${used} taken`, cap > h.rooms.length ? `up to ${cap} at this step` : 'more cost extra past the top step', dorm ? 'Each room holds one merc, so rooms cap the roster.' : 'Each cell holds one thrall.']} />
       } />
+      <ul className="hs-limits" data-testid="housing-limits">{limitLines(s).map(l => <li key={l}>{l}</li>)}{pastCapText(s, name) && <li className="warn">{pastCapText(s, name)}</li>}</ul>
       {(!dorm || !relicOpen) && <div className="hs-top">
         {!dorm && dreadStatus(s).map(d => {
           const mark = d.serving ? '✓' : d.built ? '⚠' : '🔒';

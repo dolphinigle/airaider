@@ -146,7 +146,8 @@ function buildTree(name: string): NodeDef[] {
     for (let t = 2; t <= 4; t++) out.push({ id: `t${t}`, label: `Tier ${t}`, kind: 'tier', tier: t, parent: tierParent(t - 1), max: 1 });
     const copyTiers: number[] = [];
     for (let n = start + 1; n <= caps[4]!; n++) copyTiers.push(caps.findIndex((c, i) => i >= 1 && c >= n));
-    out.push({ id: 'room', label: name === 'Dormitory' ? 'Room' : 'Cell', kind: 'room', tier: copyTiers[0] ?? 1, parent: 'b', max: copyTiers.length, copyTiers });
+    // D-0809 point 3: no hard cap; past the top tier's cap (copyTiers' length) each further copy is dearer by P.base.extraRoomGrowth (nodeCost)
+    out.push({ id: 'room', label: name === 'Dormitory' ? 'Room' : 'Cell', kind: 'room', tier: copyTiers[0] ?? 1, parent: 'b', max: null, copyTiers });
     const relic = def.upgrades.find(u => /relic/i.test(u.name));
     out.push({ id: 'relic', label: relic?.name ?? 'Relic slots', kind: 'relic', tier: relic?.tier ?? 2, parent: tierParent(relic?.tier ?? 2), max: 1 });
     return out;
@@ -175,6 +176,9 @@ function buildTree(name: string): NodeDef[] {
 /** D-0790: the decay research node's id (in P.base.decaySlow.building's tree). */
 export const DECAY_NODE = 'special:decay';
 export const nodeDef = (building: string, id: string): NodeDef | undefined => treeOf(building).find(n => n.id === id);
+
+/** D-0809 point 3: how far copy `copies` (0-based) of a room or cell node stands past the top tier's cap (0 within it; 1 the first past it). */
+export const roomsPastCap = (n: NodeDef, copies: number): number => (n.kind === 'room' ? Math.max(0, copies - (n.copyTiers?.length ?? 0) + 1) : 0);
 
 /** The tier a copy (0-based) of a repeatable node opens at. */
 export const copyTier = (n: NodeDef, copy: number): number => (n.copyTiers ? n.copyTiers[Math.min(copy, n.copyTiers.length - 1)] ?? n.tier : n.tier);
@@ -210,7 +214,8 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
     case 'slot': case 'room': {
       const t = Math.max(copyTier(n, copies), buildTier(building));
       // D-0549: a slot copy's price compounds (× slotCopyGrowth a copy); a room or cell copy keeps balance.md's linear +roomCopyStep
-      const mult = n.kind === 'slot' ? Math.pow(P.base.slotCopyGrowth, copies) : 1 + P.base.roomCopyStep * copies;
+      // D-0809 point 3: a room or cell past the top tier's cap: the rising price x extraRoomGrowth per room past it
+      const mult = n.kind === 'slot' ? Math.pow(P.base.slotCopyGrowth, copies) : (1 + P.base.roomCopyStep * copies) * Math.pow(P.base.extraRoomGrowth, roomsPastCap(n, copies));
       // D-0455: a slot of an unlimited Job (max null) is an unlimited upgrade: goods and gold, no Prestige ("prestige is ultimately LIMITED")
       return priced(c.slot![t - 1]!, t, mult, n.kind === 'slot' && n.max == null ? 0 : pr.slotBase + copies);
     }

@@ -7,7 +7,7 @@
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKey } from 'react';
 import type { Choice, GameState } from '../../engine/types';
 import {
-  GOALS, LANE_BUILDINGS, buildingTree, gaugeScale, namesOf, defaultBuilding, libraryOpen, needsBar, prestigeBar, previewBuy, workChange, readyCount, readyList, globalNodes, GLOBAL_LANE, researchMap, treeNodes, upkeep, upkeepState,
+  GOALS, LANE_BUILDINGS, buildingTree, gaugeScale, limitLines, manpowerWords, mpText, pastCapText, namesOf, defaultBuilding, libraryOpen, needsBar, prestigeBar, previewBuy, workChange, readyCount, readyList, globalNodes, GLOBAL_LANE, researchMap, treeNodes, upkeep, upkeepState,
   type BuyPreview, type Goal, type MapCard, type RNode, type RTree, jobLine
 } from '../../engine/index';
 import { buildingImg, byId } from '../look';
@@ -148,6 +148,7 @@ function TreeView({ s, t, pickKey, pick, preview, cs, send, goal }: { s: GameSta
             {card && <span className="rs-tcard" data-testid="rs-card"><IconBtn icon="⋯" size="sm" tip={[`${t.building}: card`]} c={card} send={send} /></span>}</h3>
           <p className="rs-role">{t.role}</p>
           {jobLine(t.building) && <p className="rs-job" data-testid="rs-job"><span aria-hidden="true">👤</span> {jobLine(t.building)}</p>}
+          {(t.building === 'Dormitory' || t.building === 'Captive Quarters') && <ul className="rs-limits" data-testid="rs-limits">{limitLines(s).map(l => <li key={l}>{l}</li>)}{pastCapText(s, t.building) && <li className="warn">{pastCapText(s, t.building)}</li>}</ul>}
           {built && (
             <div className="rs-key">
               <span className="rs-klabel">{k.icon} {k.kind === 'goods' ? 'a week' : `${k.label}${k.unit ? ` ${k.unit}` : ''}`}</span>
@@ -363,7 +364,7 @@ export function Research({ s, cs, send }: ScreenProps) {
                 segments={[{ n: Math.min(pb.inUse, pb.held), hatch: true, tone: 'prestige', tip: ['in use'] }, { n: Math.max(0, pb.free), tone: 'prestige' }]} tone="prestige" size="sm" />
             </button>
           ) : <Chip icon="◆" text="build the Library" size="md" tone="prestige" tip={['Prestige', 'The Library opens research and Prestige']} />}
-          <Chip icon="🎁" n={`◆${pb.next.at}`} text={pb.next.reward} size="sm" tip={['Next prize', `at ◆${pb.next.at}: ${pb.next.reward}`, `${pb.next.left} to go`]} />
+          <Chip icon="🎁" n={`◆${pb.next.at}`} text={pb.next.reward} size="sm" tip={['Next prize', `at ◆${pb.next.at}: ${pb.next.reward}`, `${manpowerWords()} (to ${mpText(pb.next.limit)})`, `${pb.next.left} to go`]} />
           <button type="button" className={`btn small rs-maptg${view.map ? ' on' : ''}`} aria-pressed={view.map} data-testid="rs-maptoggle" onClick={toggleMap} {...tip(['Research map', 'M'], { named: true })}>🗺️ Map</button>
         </div>
       } />

@@ -3,7 +3,7 @@
 import type { GameState, Merc, RelicSlotRef } from '../../engine/types';
 import { ALL_SKILLS, ATTRS, MOVES, isBattleSkill, type SkillName } from '../../engine/data';
 import {
-  P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
+  P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, handling, joinBlock, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
   equipText, fighterView, hungerStatus, levelUpPreview, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
   healFeeText, equipOpensAt, forgeStep, ticketFrom, relicSlotState,
@@ -19,7 +19,7 @@ export function metLines(s: GameState): string[] {
   if (!ro.met.length) return [];
   // D-0466, D-0467: the ticket's leans as given, each with its roll (the reveal output); who they are, as the GUI's met card draws it (X2 review)
   const out = ['Met, waiting:', ...ro.met.map((m, i) => `  ${i + 1}. ${m.name} ${starText(unitStar(m))} ${metLeaveText(s, m)}: ${unitSummary(m)}${greetingOf(s, m) ? `\n     “${greetingOf(s, m)}”` : ''}\n     Who they are: ${whoText(m)}\n     Leans: ${leanResultsText(m.leans)}\n     ${m.backstory}${m.persona ? `\n     ${m.persona}` : ''}`)];
-  if (ro.met.some(m => !m.captive) && freeRooms(s) <= 0) out.push(`  ${housingFull(s, 'room')}`);
+  if (ro.met.some(m => !m.captive) && joinBlock(s, 'merc')) out.push(`  ${joinBlock(s, 'merc')}`); // a full Dormitory, else the manpower limit (D-0813)
   if (ro.met.some(m => m.captive) && freePens(s) <= 0) out.push(`  ${pensFull(s)}`); // D-0428: a captive Stranger is kept into a pen
   return out;
 }
@@ -117,7 +117,7 @@ function slotLines(s: GameState, m: Merc): string[] {
 export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   roster: s => [
     ...s.roster.mercs.map((m, i) => mercLine(s, m, i + 1)),
-    ...(s.roster.thralls.length ? ['Thralls:', ...s.roster.thralls.map((m, i) => mercLine(s, m, i + 1))] : []),
+    ...(s.roster.thralls.length ? ['Thralls:', `  ${handling(s).text}`, ...s.roster.thralls.map((m, i) => mercLine(s, m, i + 1))] : []), // D-0812 point 3
     ...(captivesHeld(s) ? [captivesHeld(s)] : []), // D-0438: the captives held, as the GUI's Roster
     ...(s.roster.fallen.length ? [`Gone: ${s.roster.fallen.map(f => `${f.name} (${f.cause === 'hunger' ? 'left: Food short' : f.cause === 'thirst' ? 'left: Drink short' : f.cause}, week ${f.week})`).join(', ')}`] : []),
   ],

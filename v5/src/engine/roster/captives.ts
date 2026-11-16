@@ -15,7 +15,7 @@ import { ALL_SKILLS, type SkillName } from '../data';
 import type { CaptiveOffer, Choice, GameEvent, GameState, Merc } from '../types';
 import { err, idNum, round1, tally } from '../util';
 import { starText } from '../text';
-import { activeNodes, activeSlots, freeCells, houseUnit, housingFull, jobOutput } from '../base';
+import { activeNodes, activeSlots, freeCells, houseUnit, joinBlock, jobOutput, manpowerFits, manpowerFull } from '../base';
 import { awayIds } from '../contracts/read';
 import { baseLevel, gainSkillXp, lessonWeeks, maxHp, unitStar, unitWorth } from './index';
 import { unknownValue } from './tickets';
@@ -160,7 +160,7 @@ export function captiveChoices(s: GameState): Choice[] {
   if (sc.name === 'building' && sc.id === PIT) return lessonChoices(s);
   if (sc.name !== 'pens' || !pensOpen(s)) return [];
   const out = lessonChoices(s), fee = P.captives.upgradeFee;
-  if (s.base.buildings['Captive Quarters'] && freeCells(s) > 0 && s.gold >= fee) {
+  if (s.base.buildings['Captive Quarters'] && !joinBlock(s, 'thrall') && s.gold >= fee) { // D-0813: a free cell and room under the manpower limit
     for (const c of s.roster.pens ?? []) out.push({
       id: `cup${idNum(c.id)}`, group: 'enthrall', cmd: { t: 'enthrall', unit: c.id },
       label: `Upgrade ${c.name} ${starText(unitStar(c))} to a thrall for ${fee} gold (a free cell; one-way: works Jobs under Terror from Lv 1)`,
@@ -177,7 +177,7 @@ export const upgradeFee = (): number => P.captives.upgradeFee;
 export function upgradeBlock(s: GameState): string {
   if (!(s.roster.pens ?? []).length) return '';
   if (!s.base.buildings['Captive Quarters']) return 'Upgrade to a thrall: build the Captive Quarters first (its cells hold thralls).';
-  if (freeCells(s) <= 0) return `Upgrade to a thrall: ${housingFull(s, 'cell')}`;
+  if (joinBlock(s, 'thrall')) return `Upgrade to a thrall: ${joinBlock(s, 'thrall')}`; // a full cell block, then the manpower limit (D-0813)
   if (s.gold < P.captives.upgradeFee) return `Upgrade to a thrall: needs ${P.captives.upgradeFee} gold (have ${s.gold}).`;
   return '';
 }
@@ -197,6 +197,7 @@ export function applyCaptiveCommand(s: GameState, cmd: { t: 'pitLesson'; unit: s
   }
   const fee = P.captives.upgradeFee;
   if (!s.base.buildings['Captive Quarters'] || freeCells(s) <= 0) return err(ev, 'No free cell.');
+  if (!manpowerFits(s, 'thrall')) return err(ev, manpowerFull(s, 'thrall')); // D-0813, D-0815
   if (s.gold < fee) return err(ev, `The upgrade needs ${fee} gold.`);
   // D-0428 item 7: one-way; keeps identity, stars, skills (BASE levels and their XP), traits; Lv 1 with 0 XP; Terror from now on
   s.roster.pens = s.roster.pens.filter(x => x.id !== c.id);

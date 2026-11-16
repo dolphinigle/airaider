@@ -174,6 +174,9 @@ describe('week/views: costs, the level gate, the Pit', () => {
   it("a one-good cost's units times the good's value are the work it asks; several goods show the work", () => {
     const s = clone(s0);
     s.stock = { wood: 3, planks: 1, stone: 2 };
+    // no Prestige dip: with held under in use shortOf reads a 0-Prestige cost as short of Prestige, a chip costView does not draw
+    // (the fixture's game moved with D-0813's auto-player; the dip case is not what this test reads)
+    s.base.prestige.held = Math.max(s.base.prestige.held, s.base.prestige.entries.reduce((a, e) => a + (e.disabled ? 0 : e.cost), 0));
     let one = 0, several = 0;
     for (const n of Object.keys(BUILDINGS)) {
       const c = buildCost(n), items = costView(s, c), mats = items.find(i => i.kind === 'goods');

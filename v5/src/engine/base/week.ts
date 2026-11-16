@@ -19,6 +19,7 @@ import { TRAINING, lessonLines } from './training';
 import { buildingWp, outputToggles, servicePoints, staffOf, toggleUnits, toggleWork, wpCtx } from './wp';
 import { unlockedGoods } from './tiles';
 import { claimRungs } from './ladder';
+import { TORTURE, handledShare, mastersAtWork } from './manpower';
 import { FORGE, NEED_OF, WORK_ORDER, goodValue, isDread, itemDrawShare, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
 
@@ -54,6 +55,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
   s.base.wp = {};
   s.base.made = {};
   s.base.starved = {};
+  s.base.masters = 0; // D-0812 point 3: the Thrall masters at work this week (needScore's handled share)
   for (const name of WORK_ORDER) {
     const b = s.base.buildings[name];
     if (!b) continue;
@@ -79,6 +81,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
         run += ne[t.id] ?? 1; // D-0292: a toggle adds its mod at its node's efficiency
       }
     }
+    if (name === TORTURE) s.base.masters = present.filter(m => !m.thrall).length; // home mercs only (canWork keeps thralls out)
     const w = buildingWp(s, name, { ctx, act, staff: st, run }), out = w.wp; // D-0492: the one function for the building's work points
     s.base.wp[name] = charged ? { ...w, toggleWork: charged } : w;
     s.base.output[name] = out;
@@ -522,7 +525,9 @@ function needScore(s: GameState, b: Basket): number {
   if (!b.items.some(i => i.cover > EPS) && servedItems(s, b.need).length) return 0; // nothing reached the unit: not served
   const f = isDread(b.need) ? P.morale.dreadFactor : 1;
   const points = b.items.reduce((a, i) => a + P.morale.itemPoints[i.tier - 1]! * f * i.cover * i.eff, 0) * bld.eff; // a short good counts for its part (shareOut); an item at its node's efficiency (D-0292)
-  return Math.round((points + servicePoints(s, name)) * 100) / 100;
+  // D-0812 point 3, D-0814, D-0816: Discipline at the share of the thralls this week's Thrall masters handle (the goods are drawn as before)
+  const handled = b.need === 'Discipline' ? handledShare(s.base.masters ?? mastersAtWork(s, []), s.roster.thralls.length) : 1;
+  return Math.round((points + servicePoints(s, name)) * handled * 100) / 100;
 }
 
 // ------------------------------------------------------------ step 5: Morale and Terror
