@@ -145,6 +145,7 @@ export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePla
     if (tgt != null && have >= tgt - EPS) return skip('target');
     const short = recipe.filter(i => (stock[i] ?? 0) <= EPS);
     if (short.length) return skip('input', short);
+    if (!ws.length) { idle++; return { ...r, state: 'idle' }; } // E-0362: nobody works here: no hands, not a skill gate nobody meets
     const able = ws.filter(o => meetsGate(o.w, gate));
     if (!able.length) return skip('skill');
     const rem = able.length === ws.length ? rest : able.reduce((a, o) => a + o.left, 0); // every worker qualifies: the running sum (D-0549's floats)
