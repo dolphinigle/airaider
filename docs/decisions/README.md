@@ -682,4 +682,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0803](D-0803-the-forge-stands-apart-from-the-smithy-and-its-upgrades-are-.md) | The Forge stands apart from the Smithy and its upgrades are bought steps, not toggles | accepted | designer | 2026-11-16 |
 | [D-0804](D-0804-the-war-room-offers-easy-and-medium-upgrades-add-the-hard-qu.md) | The War Room offers easy and medium; upgrades add the hard quest and a standing nightmare quest | accepted | designer | 2026-11-16 |
 | [D-0807](D-0807-as-built-the-forge-building-its-research-price-need-table-and-named-upgrades.md) | "As built: the Forge building, its research, price, need table and named upgrades (readings of D-0802 and D-0803)" | accepted | claude | 2026-11-16 |
+| [D-0808](D-0808-a-material-about-every-two-to-four-weeks-once-the-forge-stands.md) | A Material about every two to four weeks, once the Forge stands | accepted | designer | 2026-11-16 |
 <!-- index:end -->
