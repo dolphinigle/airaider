@@ -749,4 +749,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0870](D-0870-thrall-art-tables-follow-the-merc-table-rules-with-a-loosene.md) | Thrall art tables follow the merc table rules with a loosened similarity check | accepted | designer | 2026-11-16 |
 | [D-0871](D-0871-one-tile-per-recipe-tea-and-meal-trimmed-mushrooms-at-the-hunter-s-lodge.md) | A production tile runs one recipe, picked with the good; tea and meal recipes trimmed; mushrooms gathered at the Hunter's Lodge | accepted | designer | 2026-11-16 |
 | [D-0872](D-0872-mushrooms-in-dye-gruel-and-the-food-need-s-tier-2.md) | Mushrooms are a tier-2 good; they also make dye and gruel and replace woodenware in the Food need's tier 2 | accepted | designer | 2026-11-17 |
+| [D-0873](D-0873-clay-is-dug-at-the-work-yard.md) | Clay is dug at the Work Yard; the Workshop's stone-to-clay recipe goes | accepted | designer | 2026-11-17 |
 <!-- index:end -->
