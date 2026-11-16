@@ -13,6 +13,7 @@ import {
   P, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
   tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, healFee, healFeeText, equipOpen, equipOpensAt, relicSlotState, type StarUpRow,
+  captiveWardNote, lockText,
 } from '../../engine/index';
 import { MOD } from '../../ai/prompts/common';
 import { CLASS_IMG, SKILL_ICON, TYPE_ICON, byId, mercFace, mercImg, mercPlay, pct, r1, type Act, type Mood, type Pose } from '../look';
@@ -407,6 +408,7 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
               </Slot>
             </span>
           </div>
+          {captiveWardNote(s, m) && <p className="warnline" data-testid="captive-ward">🔒 {captiveWardNote(s, m)}</p>}
           <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
           <Bio m={m} />
           <Attrs m={m} />
@@ -482,11 +484,11 @@ export function MercCard({ s, cs, send }: ScreenProps) {
   const captive = m ? undefined : findCaptive(s, s.screen.id ?? '');
   if (captive) return <CaptiveCard s={s} cs={cs} send={send} m={captive} />;
   if (!m) return <section className="screen"><ScreenHead title="Gone" cs={cs} send={send} /></section>;
-  const lv = byId(cs, 'lv'), dm = byId(cs, 'dm');
+  const lv = byId(cs, 'lv'), dm = byId(cs, 'dm'), pb = cs.find(c => c.cmd.t === 'toPens'), lock = lockText(s, m.id);
   return (
     <section className="screen">
       <ScreenHead title={<>{m.name} <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send}
-        right={<More cs={cs} send={send} dm={dm} name={m.name} handled={['levelUp', 'dismiss', 'placeRelic', 'unplaceRelic', 'starUp']} />} />
+        right={<More cs={cs} send={send} dm={dm} name={m.name} handled={['levelUp', 'dismiss', 'placeRelic', 'unplaceRelic', 'starUp', 'toPens']} />} />
       <Switcher s={s} cs={cs} send={send} />
       <div className="mcard mc">
         <Art m={m} />
@@ -496,6 +498,8 @@ export function MercCard({ s, cs, send }: ScreenProps) {
             <Who s={s} m={m} />
             {!m.thrall && <PowerEmblem s={s} m={m} />}
           </div>
+          {lock && <p className="warnline" data-testid="merc-lock">🔒 {lock} (unlock it on the {"Captives' Yard"} card or Pens: the progress resets)</p>}
+          {pb && <p className="row" data-testid="to-pens"><ChoiceBtn c={pb} send={send} kind="small" title={pb.label}>↩ Back to the pens</ChoiceBtn><span className="note small"> free: keeps its skills and traits, loses its level; frees its cell</span></p>}
           <SpeechBubble m={m} line={mercCardLine(s, m)} testid="merc-say" />
           <Bio m={m} />
           <LevelBlock s={s} m={m} lv={lv} send={send} />

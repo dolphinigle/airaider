@@ -24,7 +24,9 @@ export {
   askedBy, bestForger, draftRelic, firstDraft, forgeGold, forgeLines, lastForged, luckText, forgeOpen, forgePreview, forgeStarCap, forgeNeed, forgeNote, forgeRaises, forgeWork, forgerOf, needText, raiseLine, materialSummary, normDraft, previewText, qualityText, ticketKinds, traitText,
   hungerStatus, leavingMercs, restHp, streakOf,
   findHeadline, findView, rareDrops, rareReveal, rareTicket,
-  PIT, YARD, bestBase, buyerFit, buyerWeeks, captiveBuyers, captiveLesson, captivePrice, captiveStatus, captiveWants, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, pitOutput, pitSeatsFree, pitStudents, upgradeBlock, upgradeWarn, upgradeFee, upgradeLine,
+  PIT, YARD, bestBase, buyerFit, buyerWeeks, captiveBuyers, captiveLesson, captivePrice, captiveStatus, captiveWants, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, pitOutput, pitSeatsFree, pitStudents,
+  // D-0857, D-0859 (roster/ward.ts): the Captives' Yard's Warden and Captive place, the lock, the forecast; a thrall back to the pens
+  ORDERS, ORDER_ING, ORDER_INTO, ORDER_SKILL, ORDER_WORD, captiveWardNote, forecastText, isLocked, lockText, resistance, wardForecast, wardLines, wardOf, wardOpen, wardProgress, wardRoomShort, wardWarning, wardWeeks, wardWeeksLeft, wardWhy, wardenBusy, wardenOf,
   // D-0466, D-0464 (roster/tickets.ts): leans, strengths, the curve and floor, the computed ticket star, words for the chips; the unit star readout
   STRENGTHS, STRENGTH_WORD, curveText, firstType, leanChance, leanName, leanResultText, leanResultsText, leanText, leansText, plainTicketValue, skillLean, skillLeans, starCurve, ticketShown,
   // X2 (E-0127): the icon registry's lean reads (data/icons.ts holds the glyphs), tooltips, the flavor line; the pull result and careful reveal (roster/pull.ts)
@@ -54,7 +56,7 @@ export type { JobWho } from './base';
 export { basePlots, buildingOutput, healFee, healFeeText, freeCells, freeRooms, housingCap, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
   SHORTAGE_RULE, accessLock, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, placeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, jobWho, whoRefused, whoRefusedText, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
-  relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE, AUTO_NODE, BEDS_NODE, FORGE, isForgeUpgrade, forgeSkill, forgeType, workJob, equipOpen, equipOpensAt, autoNodeCost, autoNodeReady, autoOn,
+  relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE, AUTO_NODE, BEDS_NODE, WARD_NODE, FORGE, isForgeUpgrade, forgeSkill, forgeType, workJob, equipOpen, equipOpensAt, autoNodeCost, autoNodeReady, autoOn,
   askText, fitsSlot, slotAsk, slotUnit, unfitText, fitLines, slotFits, boostCost, boostPct, boostMods, boostGoods, boostText, boostTotals, boostView, paybackText, nodeCost, relicNodeCost, unplacePreview,
 } from './base';
 export type { BoostView, SlotFit } from './base';
@@ -92,7 +94,7 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   open: 'week', back: 'week', endWeek: 'week', continue: 'week',
   build: 'base', buy: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', innSeek: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', assign: 'base', unassign: 'base',
   lesson: 'base', endLesson: 'base', access: 'base', placeRelic: 'base', unplaceRelic: 'base', theme: 'base', makeUntil: 'base', place: 'base',
-  levelUp: 'roster', dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', forgeDraft: 'roster', forgeClear: 'roster', pitLesson: 'roster', enthrall: 'roster', starUp: 'roster',
+  levelUp: 'roster', dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', forgeDraft: 'roster', forgeClear: 'roster', pitLesson: 'roster', ward: 'roster', unward: 'roster', toPens: 'roster', starUp: 'roster',
   selectQuest: 'quest', squad: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest',
   target: 'quest', targetGood: 'quest', buyWare: 'quest', sell: 'quest',
   aiText: 'text',

@@ -11,7 +11,7 @@
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
 import { consumeNeeds, decayWeek, figText, itemDrawShare, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
-import { autoLevelUps, canLevelUp, supported, forgeNote, forgeOpen, forgeWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
+import { autoLevelUps, canLevelUp, supported, forgeNote, forgeOpen, forgeWeek, wardWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, type LeaveNeed } from '../data';
 import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary, usedAt } from '../stock';
 import { needFree } from '../events/read';
@@ -71,6 +71,7 @@ export function projectHome(s: GameState): HomeProjection {
   for (const b of Object.values(projected.base.buildings)) ranEff[b.name] = b.eff;
   const lines = runHomeWork(projected, away, ev), treatment = lines.reduce((a, w) => a + (w.fee ?? 0), 0); // D-0662
   forgeWeek(projected, lines, ev); // D-0802: the Forge's relic, its gold paid (the copy's own dice stream: nothing reaches s)
+  wardWeek(projected, away, lines, ev); // D-0857: the Warden's week on its captive (a conversion joins before the needs and wages)
   recountPrestige(projected, ev);
   const fed = noFed();
   consumeNeeds(projected, ev, fed);
@@ -281,6 +282,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const work: WorkLine[] = runHomeWork(s, away, ev); // 3. home work (D-0302, D-0320; runHomeWork adds the loans itself)
   const ev3 = ev.length, forgeLines = forgeWeek(s, work, ev); // 3c. D-0802: the Forge makes its relic from this week's work (its own dice stream)
   const forged = ev.slice(ev3).find((e): e is Extract<GameEvent, { t: 'forge' }> => e.t === 'forge');
+  const wardLines = wardWeek(s, away, work, ev);  // 3d. D-0857: the Warden works its captive; at full progress it converts into a free cell or room
   recountPrestige(s, ev);                         // 3b. Prestige held from what ran (prestige.md Open details)
   const fed = noFed();
   const used = consumeNeeds(s, ev, fed);          // 4. need and dread baskets; the five basic rations always (D-0300, D-0302, D-0451)
@@ -314,7 +316,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     skillUps,
     rungs: ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : [])), // D-0593: the rungs paid this week, for the popup
     forged: forged ? { relic: forged.relic, expected: forged.expected, work: forged.work, need: forged.need, gold: forged.gold, by: forged.by } : null, // D-0802: the relic the Forge made, for the reveal
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...forgeLines, ...wardLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...contractLines, ...pitLines, ...lessonSummary(s, work, gone), ...s.roster.mercs.filter(canLevelUp).map(m => `${m.name} can level up.`)],
   };
   report.notes = weekNotes(s, report, away, ev.slice(ev0)); // D-0600, D-0607: the week's speakers, one list for the stock lines and the AI (flavor, D-0467)
   s.report = report;

@@ -48,6 +48,7 @@ function head(w: PlanWarning): { icon: string; title: string; tone: 'bad' | 'war
     case 'offers': return { icon: '📜', title: `${w.n ?? 0} expire`, tone: 'warn' };
     case 'prestige': return { icon: '◆', title: `${w.dims?.length ?? 0} dim`, tone: 'warn' };
     case 'manpower': return { icon: '👥', title: `Over by ${mpText(w.n ?? 0)}: everyone −${w.of ?? 0} Lv`, tone: 'bad' };
+    case 'ward': return { icon: '⛓', title: 'No room', tone: 'warn' }; // D-0857: a converted captive waits for a cell or room
   }
 }
 

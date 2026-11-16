@@ -33,7 +33,7 @@ The screens run in a fixed loop: **Quest board → Base grid (End week) → Ques
 - **Build or upgrade.** Building and upgrading are instant; there is no construction job (D-0291). Build costs goods and gold; upgrades cost goods, gold and Prestige (D-0301, D-0307).
 - **Research** with Prestige (D-0292, D-0307). Detail: [prestige.md](prestige.md).
 - **Needs and access:** which goods each merc gets (D-0300). Detail: [base.md](base.md).
-- **Captives** (once the pens are built): keep into a pen, train one skill at the Training Pit, sell, fill a Captive buyer, or upgrade to a thrall for a free cell and a gold fee (D-0428). Detail: [mercs.md](mercs.md).
+- **Captives** (once the pens are built): keep into a pen, train one skill at the Training Pit, sell, fill a Captive buyer, or have the Captives' Yard's Warden break it into a thrall or win it over into a merc (D-0428, D-0857). Detail: [mercs.md](mercs.md).
 - **Reveal Unknowns** (meet, identify), several at once, instant in game time; put an identified Material on the Forge with its order and give it a Forger; the relic is made as the week resolves ([forge.md](forge.md), D-0304, D-0320, D-0427, D-0802).
 - **Market:** buy Unknowns and goods (a small stock without a Trader; a Trader at work opens the full stall and its premium tickets, D-0329); sell relics, captives, thralls, unforged Materials, and captive and material Unknowns (at their floor value) (D-0301, D-0304, D-0320, D-0427, D-0428). Recruit Strangers never sell (D-0291, D-0300). Detail: [quests.md](quests.md).
 - **Rooms and relics:** place relics in rooms, cells and buildings (D-0291, D-0299). Detail: [mercs.md](mercs.md).

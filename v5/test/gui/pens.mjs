@@ -1,6 +1,6 @@
 // GUI check, the Pens (D-0428): loads a save with the Captives' Yard's pens holding three captives, the Training Pit with a Trainer,
 // a free cell, the Contracts Office with a Captive buyer a captive fills, and a captive Stranger met (made with
-// `npx tsx test/gui/pens-save.ts <path>`). Drives the Pens screen (a lesson, a sale, an upgrade, a captive's card and back), the buyer
+// `npx tsx test/gui/pens-save.ts <path>`). Drives the Pens screen (a lesson, a sale, D-0857: a Warden seat and its unlock, a captive's card and back), the buyer
 // on the Contracts screen, the keep on Unknowns, the Yard's and the Pit's cards, then phone width; screenshots to --out (default test/screens/).
 //   AI_PROXY_PORT=5198 npx vite --port 5199 --strictPort &   (then)   node test/gui/pens.mjs --save <path> [--out <dir>] [--url http://localhost:5199/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
@@ -61,15 +61,19 @@ await page.waitForFunction(k => JSON.parse(localStorage.getItem('airaider.v5.sav
 st = await state();
 check(st.gold > gold0 && st.roster.pens.length === pens0 - 1, 'a captive sold from the Pens');
 
-// an upgrade: the last card (the 3-star one is the buyer's; upgrade the other)
-const thralls0 = st.roster.thralls.length;
-const up = page.locator('[data-testid="captive"] button:has-text("⛓")').first();
-check(await up.isEnabled(), 'the upgrade is listed (a free cell and the fee)');
-await up.click();
-await page.waitForFunction(k => JSON.parse(localStorage.getItem('airaider.v5.save')).roster.thralls.length === k, thralls0 + 1);
+// D-0857, D-0859: seat the first remaining captive to break beside the Warden (the forecast on the button), then unlock (a confirm first)
+const brk = page.locator('[data-testid="captive"] [data-testid="ward-break"] button').first();
+check(await brk.isEnabled(), 'Break is listed with its forecast');
+await brk.click();
+await page.waitForFunction(() => !!JSON.parse(localStorage.getItem('airaider.v5.save')).roster.ward);
+check((await page.locator('[data-testid="ward"]').textContent()).includes('LOCKED'), 'the Warden panel shows the lock');
+await shot('pens-warden-locked');
+page.once('dialog', d => d.accept());
+await click('[data-testid="ward"] button:has-text("Unlock")');
+await page.waitForFunction(() => !JSON.parse(localStorage.getItem('airaider.v5.save')).roster.ward);
 st = await state();
-check(st.roster.thralls.length === thralls0 + 1 && st.roster.pens.length === pens0 - 2, 'a captive upgraded to a thrall');
-await shot('pens-upgraded');
+check(!st.roster.ward && st.roster.pens.length === pens0 - 1, 'unlocked: the pair freed, the captive still in the pens');
+await shot('pens-unlocked');
 
 // the captive's card and its way back to the Pens
 await click('[data-testid="captive-face"] >> nth=0');
@@ -90,7 +94,7 @@ if (await pick.count()) {
   await pick.click();
   await page.waitForFunction(() => (JSON.parse(localStorage.getItem('airaider.v5.save')).contracts.taken.captive ?? 0) === 1);
   st = await state();
-  check(st.contracts.taken.captive === 1 && st.roster.pens.length === pens0 - 3, 'a captive sold to a Captive buyer');
+  check(st.contracts.taken.captive === 1 && st.roster.pens.length === pens0 - 2, 'a captive sold to a Captive buyer');
   await shot('contracts-sold');
 }
 await toBase();
@@ -102,7 +106,7 @@ await shot('unknowns-met');
 await click('button:has-text("Keep in pen")');
 await page.waitForFunction(() => JSON.parse(localStorage.getItem('airaider.v5.save')).roster.met.length === 0);
 st = await state();
-check(st.roster.pens.length === pens0 - 2, 'the met captive kept into a pen');
+check(st.roster.pens.length === pens0 - 1, 'the met captive kept into a pen');
 await toBase();
 
 // the Yard's card opens the Pens; the Pit's card lists the lessons

@@ -9,7 +9,7 @@
 import { useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
 import { JOBS, MOVES, isWorkSkill } from '../../engine/data';
-import { P, awayIds, bestSkill, handling, hungerStatus, improvisedText, jobOf, levelGate, maxHp, power, styleText, trainedLevel, unitStar } from '../../engine/index';
+import { P, awayIds, bestSkill, handling, hungerStatus, improvisedText, jobOf, levelGate, lockText, maxHp, power, styleText, trainedLevel, unitStar } from '../../engine/index';
 import { SKILL_ICON, classIcon, buildingImg, findChoice, initials } from '../look';
 import { SkillStars } from '../icons';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, Tabs, num, tip, type BadgeSpec } from '../kit';
@@ -89,6 +89,7 @@ function Card({ s, m, away, cs, send }: { s: GameState; m: Merc; away: boolean; 
               tip={[`${stat} Lv ${m.level + 1} waits on ${g.stat}`, `needs ${num(g.need!)}, has ${num(g.morale)}`, `after this week ${num(g.projected)}`]} />
             : <Gauge size="sm" tone="xp" value={xp.need == null ? 1 : xp.xp} max={xp.need ?? 1}
               tip={['XP', xp.need == null ? 'top level' : `${num(xp.xp)} of ${num(xp.need)}`, xp.why || null]} />}</span>
+ {lockText(s, m.id) && <span className="note small" data-testid="roster-lock">🔒 {lockText(s, m.id)}</span>}
         {m.wound ? <span className="ro-unhealed" data-testid="unhealed" {...tip(['✚ Unhealed', `${m.wound} HP short of max`, 'every Medicine good was out when the squad came home; it carries until a week with Medicine in stock'])}>✚</span> : null}
       </span>
       <Peek m={m} />

@@ -19,7 +19,7 @@ import type { CaptiveOffer, Choice, ContractsCommand, ContractsState, GameEvent,
 import { chance, float, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
 import { activeNodes, activeTier, buildingOutput, goodValue, homeJobsOf, lessonsOf, ownGoods, resting, slotName, unlockedGoods } from '../base';
-import { unitStar, baseLevel, captiveFloorAt, captiveMatches, captivePrice, floorOf, gainSkillXp, holdsCond, lessonWeeks, pensOpen, pickRace, pitOutput, unknownValue } from '../roster';
+import { unitStar, isLocked, baseLevel, captiveFloorAt, captiveMatches, captivePrice, floorOf, gainSkillXp, holdsCond, lessonWeeks, pensOpen, pickRace, pitOutput, unknownValue } from '../roster';
 import { starText } from '../text';
 import { OFFICE, loansOf, offerById } from './read';
 
@@ -96,7 +96,7 @@ export function relicPrice(star: number, level: number, factor: number): number 
 /** The mercs who can take a loan now: BASE skill at the ask or better, at home (not in the planned squad, not on another loan, not resting as a Patient). */
 export function loanCandidates(s: GameState, o: LoanOffer): Merc[] {
   const taken = new Set(loansOf(s).filter(x => x.id !== o.id).map(x => x.unit));
-  return s.roster.mercs.filter(m => baseLevel(m, o.skill as SkillName) >= o.level && !s.quest.plan.squad.includes(m.id) && !taken.has(m.id) && !resting(s, m.id));
+  return s.roster.mercs.filter(m => baseLevel(m, o.skill as SkillName) >= o.level && !s.quest.plan.squad.includes(m.id) && !taken.has(m.id) && !resting(s, m.id) && !isLocked(s, m.id)); // D-0859: a locked Warden stays home
 }
 /** The relics that match a Relic buyer's ask: the Type and the star or better. */
 export const relicMatches = (s: GameState, o: RelicOffer) => s.roster.relics.filter(r => r.type === o.type && r.star >= o.star);

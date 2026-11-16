@@ -81,7 +81,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(LEDGER.buildings).toHaveLength(37); // D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
     const job = (b: string, k = 0) => JOBS[b]![k]!;
     expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Scribe', 'Lore', 2]);
-    expect([job('Colosseum').skill, job('Colosseum').max, job('Colosseum').who]).toEqual(['Athletics', 3, 'thrall']);
+    expect([job('Colosseum').skill, job('Colosseum').max, job('Colosseum').who]).toEqual(['Melee', 3, 'thrall']); // D-0866
     expect(job('Torture Chamber').who).toBe('merc');
     expect([job('Farm').skill, job('Farm').max]).toEqual(['Nature', null]);
     expect(job('Infirmary', 1).kind).toBe('patient');
@@ -89,7 +89,8 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect([job('Shrine').name, job('Shrine').skill]).toEqual(['Priest', 'Spirit']);
     expect(BUILDINGS.Laboratory!.upgrades.filter(u => u.kind === 'yield').map(u => u.good)).toEqual(['frost essence', 'fire essence', 'dark essence', 'strong fertilizer']);
     for (const b of ['Icehouse', 'Pyre', 'Ritual Site']) expect(BUILDINGS[b], b).toBeUndefined();
-    for (const b of ['War Room', 'Dormitory', 'Captive Quarters', "Captives' Yard"]) expect(JOBS[b]).toEqual([]);
+    for (const b of ['War Room', 'Dormitory', 'Captive Quarters']) expect(JOBS[b]).toEqual([]);
+    expect(JOBS["Captives' Yard"]!.map(j => [j.name, j.kind, j.who])).toEqual([['Warden', 'warden', 'merc']]); // D-0857: no worker Job, its Warden works a captive
     expect([job('Forge').name, job('Forge').skill, job('Forge').max, job('Forge').kind]).toEqual(['Forger', null, 1, 'worker']); // D-0802: any craft, the ordered Type's skill
   });
   it('B2, B3: Build costs goods and gold, no Prestige, and is instant; an upgrade costs Prestige + goods + gold', () => {
@@ -798,7 +799,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     // prestige.md's table: Job (skill, max slots, slot tiers) and the T2–T4 toggles with their goods
     const TABLE: Record<string, [string, string, number, number[], string[]]> = {
       Library: ['Scribe', 'Lore', 2, [3], ['Lamplight:oil', 'Copying:parchment', 'Annals:ink']],
-      Colosseum: ['Gladiator', 'Athletics', 3, [2, 3], ['Cutmen:bandages', 'Armed Bouts:practice weapons', 'Beast Fights:beasts']],
+      Colosseum: ['Gladiator', 'Melee', 3, [2, 3], ['Cutmen:bandages', 'Armed Bouts:practice weapons', 'Beast Fights:beasts']],
       Salon: ['Courtier', 'Roguery', 2, [3], ['Gaming Tables:games', 'Wine Service:wine', 'Banquet:feast']],
       Armory: ['Quartermaster', 'Smithing', 1, [], ['Oiling:oil', 'Scouring:soap', 'Refitting:belts and clasps']],
       Museum: ['Curator', 'Lore', 1, [], ['Draping:linen', 'Preserving:soap', 'Vitrines:glassware']],

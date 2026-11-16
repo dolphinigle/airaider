@@ -1,5 +1,5 @@
 // D-0428: captives are free stock in the pens (the Captives' Yard) that train one skill at the Training Pit, sell by their best
-// BASE skill, fill a Contracts Office Captive buyer, or upgrade to a thrall for a free cell and a gold fee. Captive Unknowns only
+// BASE skill, fill a Contracts Office Captive buyer, or are broken or won over by the Yard's Warden (test/ward.test.ts). Captive Unknowns only
 // once the pens stand; no captive ever holds a Job; old saves load (a met captive Stranger becomes a captive).
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
@@ -7,7 +7,7 @@ import { ALL_SKILLS, COMMON_SKILLS, GENDERS, JOBS, RACES, type SkillName } from 
 import { canWork, claimRungs, housingCap, makeBuilding, rung, rungFor } from '../src/engine/base';
 import { captiveBuyerPrice, captiveDear, captiveMatches, captiveReach, dealBoard } from '../src/engine/contracts';
 import {
-  PIT, YARD, buyerWeeks, upgradeFee, unitStar, unitWorth, baseLevel, bestBase, captivePrice, drawKind, floorOf, lessonWeeks, newMerc, newTicket, penCap, pitOutput, restockMarket, sellables, ticketKinds, unknownValue,
+  PIT, YARD, buyerWeeks, unitStar, unitWorth, baseLevel, bestBase, captivePrice, drawKind, floorOf, lessonWeeks, newMerc, newTicket, penCap, pitOutput, restockMarket, sellables, ticketKinds, unknownValue,
 } from '../src/engine/roster';
 import { makeBoard } from '../src/engine/quest';
 import { idleUnits, resolveWeek } from '../src/engine/week';
@@ -19,6 +19,7 @@ const QUARTERS = 'Captive Quarters', OFFICE = 'Contracts Office';
 const pick = (s: GameState, pred: (c: Choice) => boolean): Choice => { const c = choices(s).find(pred); if (!c) throw new Error('no such choice'); return c; };
 const play = (s: GameState, c: Choice): GameState => { const r = step(s, c.cmd); expect(r.events.filter(e => e.t === 'error')).toEqual([]); return r.state; };
 const on = (s: GameState, name: GameState['screen']['name'], id?: string): GameState => { const x = clone(s); x.phase = 'plan'; x.screen = { name, ...(id ? { id } : {}), from: 'base' }; return x; };
+const text0 = (s: GameState): string => renderScreen(s, choices(s));
 const week = (s: GameState): { s: GameState; ev: GameEvent[] } => { const c = clone(s), ev: GameEvent[] = []; resolveWeek(c, [], ev); return { s: c, ev }; };
 
 /** A base with the Captives' Yard (the pens) built. */
@@ -349,41 +350,7 @@ describe('D-0428: the Captive buyer (Contracts Office)', () => {
   });
 });
 
-describe('D-0428: the upgrade to a thrall', () => {
-  it('a free cell and the gold fee; keeps identity, stars, BASE skills with their XP, traits; Lv 1, 0 XP, a cell, Terror', () => {
-    let s = yard();
-    const c = pen(s, 3);
-    c.skills.Cooking = { star: 3, level: 4, xp: 7 };
-    c.pitSkill = 'Cooking';
-    s.gold = 120;
-    s = on(s, 'pens');
-    expect(choices(s).some(x => x.cmd.t === 'enthrall')).toBe(false); // no Captive Quarters
-    expect(renderScreen(s, choices(s))).toMatch(/build the Captive Quarters first/);
-    s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 14);
-    const poor = clone(s); poor.gold = P.captives.upgradeFee - 1;
-    expect(choices(poor).some(x => x.cmd.t === 'enthrall')).toBe(false);
-    const before = clone(s.roster.pens[0]!);
-    const up = pick(s, x => x.cmd.t === 'enthrall');
-    expect(up.id).toBe(`cup${idNum(c.id)}`);
-    s = play(s, up);
-    const t = s.roster.thralls[0]!;
-    expect(s.roster.pens).toHaveLength(0);
-    expect(t).toMatchObject({ id: before.id, name: before.name, skills: before.skills, thrall: true, level: 1, xp: 0 });
-    expect(t.captive).toBeUndefined();
-    expect(t.pitSkill).toBeUndefined();
-    expect(t.skills).toEqual(before.skills);
-    expect(t.traits).toEqual(before.traits);
-    expect(t.roomAsk).toEqual(before.roomAsk);
-    expect(s.base.buildings[QUARTERS]!.rooms.some(r => r.occupant === t.id)).toBe(true);
-    expect(s.gold).toBe(120 - P.captives.upgradeFee);
-    expect(s.tally.enthrall).toBe(1);
-    // cells full: no upgrade
-    const full = clone(s);
-    full.base.buildings[QUARTERS]!.rooms = full.base.buildings[QUARTERS]!.rooms.slice(0, 1);
-    pen(full);
-    expect(choices(full).some(x => x.cmd.t === 'enthrall')).toBe(false);
-  });
-});
+// D-0857: the instant upgrade (a free cell and a gold fee) is gone; the Warden breaks a captive into a thrall: test/ward.test.ts
 
 describe('D-0428: the text UI', () => {
   it('the pens screen opens from the base once the Yard stands and lists each captive, its price, its lesson and the actions; ids are unique', () => {
@@ -399,7 +366,8 @@ describe('D-0428: the text UI', () => {
     s = play(s, pick(s, x => x.id === 'pens'));
     const ids = choices(s).map(x => x.id);
     expect(new Set(ids).size).toBe(ids.length);
-    for (const p of ['cpt', 'cup', 'sell']) expect(ids.some(i => i.startsWith(p))).toBe(true);
+    for (const p of ['cpt', 'sell']) expect(ids.some(i => i.startsWith(p))).toBe(true);
+    expect(text0(s)).toMatch(/Interrogation Room: not bought/); // D-0857: the Warden's pair opens with its upgrade
     const text = renderScreen(s, choices(s));
     expect(text).toMatch(/Pens 1\/4/);
     expect(text).toContain(`${c.name}`);
@@ -407,7 +375,7 @@ describe('D-0428: the text UI', () => {
     expect(text).toMatch(/lesson seats/);
   });
 
-  it('D-0438 text parity: the CLI pens screen shows the buyers (who fills, who could train toward), each captive\'s buyer, the cells, fee and gold, the waiting Strangers and pensFull; the roster names the captives held', () => {
+  it('D-0438 text parity: the CLI pens screen shows the buyers (who fills, who could train toward), each captive\'s buyer, the waiting Strangers and pensFull; the roster names the captives held', () => {
     let s = yard(4);
     s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 14);
     s.gold = 200;
@@ -420,8 +388,6 @@ describe('D-0428: the text UI', () => {
     s.roster.met.push(newMerc(s, { captive: true, dropLevel: 3 }));
     s = on(s, 'pens');
     const text = renderScreen(s, choices(s));
-    expect(text).toContain(`Upgrade: ${s.base.buildings[QUARTERS]!.rooms.filter(r => !r.occupant).length}`);
-    expect(text).toMatch(new RegExp(`fee ${P.captives.upgradeFee} gold \\(gold 200\\)`));
     expect(text).toContain('1. a spice merchant wants a cook. Fills it: ' + a.name + '.');
     expect(text).toContain(`Captive buyer: fills offer 1 (a spice merchant, 400g)`);
     expect(text).toContain(`Captive buyer: train Cooking to 3 by week ${o.until} for offer 1 (400g)`);
@@ -459,15 +425,14 @@ describe('D-0428: a captive\'s card opens from the pens (ui-ai.md Pens)', () => 
   });
 });
 
-describe('the read helpers both UIs show (housing cap, upgrade fee, a buyer\'s weeks left)', () => {
-  it('housingCap is the step\'s room or cell maximum (0 unbuilt); upgradeFee is the fee; buyerWeeks counts this week in and stops at 0', () => {
+describe('the read helpers both UIs show (housing cap, a buyer\'s weeks left)', () => {
+  it('housingCap is the step\'s room or cell maximum (0 unbuilt); buyerWeeks counts this week in and stops at 0', () => {
     const s = yard();
     expect(housingCap(s, QUARTERS)).toBe(0);
     s.base.buildings[QUARTERS] = makeBuilding(QUARTERS, 14);
     expect(housingCap(s, QUARTERS)).toBe(P.base.cells[1]); // a built step-1 building: the step-1 maximum
     expect(housingCap(s, 'Dormitory')).toBe(P.base.dormRooms[1]);
     expect(housingCap(s, QUARTERS)).toBeGreaterThanOrEqual(s.base.buildings[QUARTERS]!.rooms.length);
-    expect(upgradeFee()).toBe(P.captives.upgradeFee);
     const o = { until: s.week + 2 } as CaptiveOffer;
     expect(buyerWeeks(s, o)).toEqual({ left: 3, max: P.contracts.captiveWeeks });
     expect(buyerWeeks({ ...s, week: s.week + 9 }, o).left).toBe(0);

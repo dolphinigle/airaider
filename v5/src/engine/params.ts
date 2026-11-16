@@ -74,7 +74,7 @@ export const P = {
     captiveCondMult: 1.2,    // sketch: a condition raises the price by this (held under maxMult with the rest)
   },
 
-  // ------------------------------------------------------------ captives in the pens, thralls by upgrade (D-0428; design/mercs.md "Captives", training.md; every number a placeholder for the balancer, BT-011)
+  // ------------------------------------------------------------ captives in the pens, thralls and mercs by the Warden (D-0428, D-0857; design/mercs.md "Captives", training.md; every number a placeholder for the balancer, BT-011)
   captives: {
     pens: 4,                 // D-0428 sketch (D-0404 item 2): 4 pens when the Captives' Yard is built ...
     pensPerTier: 4,          //   ... + 4 a Yard tier above 1 (Claude's reading: the pens belong to the Yard)
@@ -82,7 +82,11 @@ export const P = {
     pitSeats: 2,             // D-0428 open (BT-011): captives the Training Pit teaches at once (Claude's reading: as many as its Trainee slots), each the Pit's full output
     xpPerWp: 30,             // D-0428 open (BT-011): skill XP a week per WP of the Pit's output (the Training Ground's P.training.xpPerWp), through the star cap
     thrallsPerMaster: 4,     // D-0812 point 3, D-0814, D-0816: one Thrall master at work handles this many thralls; with fewer, every thrall's Discipline score x masters x 4 / thralls (the balancer's; keep thrallHousing + 1 / this at about 1)
-    upgradeFee: 50,          // D-0428 item 7 (BT-011): gold to upgrade a captive to a thrall (plus a free Captive Quarters cell); about one captive's floor at 2½★
+    // D-0857, D-0859: the Captives' Yard's Warden breaks a captive into a thrall or wins it over into a merc; no gold fee. Its Resistance is
+    // the Forge's need table by the captive's unit star (P.forge.need, a half star midway); the balancer's numbers
+    winOverMult: 1.5,        // D-0857 point 3: winning over needs this x the Resistance (loyalty is harder to win than obedience)
+    slope: 6.25,             // D-0902 (was 11.25, D-0857 point 4): weeks = 1 + slope x (1 - share), share = the Warden's work / Resistance, at most 1 (100%: 1 week; 20%: 6)
+    minShare: 0.2,           // D-0857 point 4: under this share the Captive place refuses the captive ("too strong for this worker: needs work N")
   },
 
   // ------------------------------------------------------------ weekly events (D-0406, design/events.md; every number a placeholder for the balancer)

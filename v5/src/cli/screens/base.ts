@@ -7,7 +7,7 @@ import {
   P, SHORTAGE_RULE, TORTURE, handling, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
-  OFFICE, officeLines, PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
+  OFFICE, officeLines, PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents, wardLines,
   choices, buildingTree, basePlots, tileView, healFeeText, forgeOpen, equipOpen, equipOpensAt,
   assignAdd, buildingKey, jobWho, whoRefusedText, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
@@ -26,7 +26,7 @@ const unit = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs,
 const STEPS = 4;
 const pips = (tier: number): string => '●'.repeat(tier) + '○'.repeat(Math.max(0, STEPS - tier));
 /** A single-Job building names no Job (the designer, 2026-11-09: "Work Yard: Laborer ... why is the laborer even necessary here?"). */
-const singleJob = (b: BuildingState): boolean => (JOBS[b.name]?.length ?? 0) === 1;
+const singleJob = (b: BuildingState): boolean => (JOBS[b.name]?.length ?? 0) === 1 && JOBS[b.name]![0]!.kind !== 'warden'; // D-0857: the Warden is named
 
 /**
  * One worker in a Job: "Ulla Dunmore 🏃4 · 2.1 WP · works at 3.8 with CON 9.7, INT 7.3" (the Job skill's glyph and level, no stars,
@@ -51,6 +51,7 @@ function jobsLine(s: GameState, b: BuildingState): string {
       ? `${tag}no Trader place until Tier ${placeTier(b.name)} (the stall sells the small stock of goods; Strangers turn up rarely, more often with a Trader)`
       : `${tag}no worker place until Tier ${placeTier(b.name)} (it serves with nobody in it)`;
     if (def.kind === 'patient' && j.slots === 0 && !j.workers.length) return `${def.name} (${jobWho(def).text}): no bed until the Patient Beds upgrade`; // D-0799
+    if (def.kind === 'warden' && j.slots === 0 && !j.workers.length) return `${def.name} (${jobWho(def).text}): no place until the Interrogation Room upgrade`; // D-0857
     return `${tag}${j.workers.length}/${j.slots}${def.max == null ? '' : ` (max ${def.max})`}${j.slots === 0 ? ` [${def.note}]` : ''}${who.length ? ` [${who.join('; ')}]` : ''}`;
   }).join(' · ');
 }
@@ -149,7 +150,7 @@ const BUILDING: Render = s => {
     `  ${def.base.text || (def.category === 'Prestige' ? 'Its Job\'s work adds Prestige held each week.' : '')}${b.theme ? ` · theme "${b.theme.text}"` : ''}`,
   ];
   // the Job's skill when only its holders may work it (a common skill takes anyone; D-0574: the Laboratory's Mage needs Magic)
-  const needs = JOBS[b.name]!.filter(j => j.kind === 'worker' && j.skill && !(COMMON_SKILLS as readonly string[]).includes(j.skill)).map(j => `${j.name} needs ${j.skill}`).join(', ');
+  const needs = JOBS[b.name]!.filter(j => j.kind === 'worker' && j.skill && !(COMMON_SKILLS as readonly string[]).includes(j.skill)).map(j => `${j.name} ${j.anyHand ? 'works at' : 'needs'} ${j.skill}`).join(', ');
   if (b.jobs.length) out.push(`  ${singleJob(b) ? 'Workers' : 'Jobs'}: ${jobsLine(s, b)}${needs ? ` · ${needs}` : ''}`);
   // the projected work if the best free workers were added (the GUI's assign picker shows the same before and after)
   const adds = cs.filter(c => c.cmd.t === 'assign' && c.cmd.building === b.name && c.cmd.job === (JOBS[b.name]!.findIndex(j => j.kind === 'worker'))).slice(0, 3).map(c => ({ c, p: c.preview as { wp?: number; from?: number; to?: number } }));
@@ -172,7 +173,7 @@ const BUILDING: Render = s => {
     out.push(`  Wanted notice: ${seek ? `looking for ${seek} ${skillGlyph(seek)}: every recruit comes with it at its lowest star [skx stops]` : 'not looking for a skill'} (sk<n> names one; the named skill comes at its lowest star, the star odds read ${P.quest.innSeekRows} work lower; skills that start at 3★ or more cannot be named)`);
   }
   if (b.name === OFFICE) out.push(...officeLines(s).map(l => `  ${l}`)); // D-0644: the office's offers by tier
-  if (b.name === YARD) out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a tier)`); // D-0428
+  if (b.name === YARD) out.push(`  Pens: ${s.roster.pens.length}/${penCap(s)} captives (see pens; +${P.captives.pensPerTier} a tier)`, ...wardLines(s).map(l => `  ${l}`)); // D-0428; D-0857: the Warden's pair
   if (b.name === PIT) { // D-0428: the Pit's captive lessons (cpt / cpx choices below)
     const seated = pitStudents(s);
     out.push(`  Captive lessons: ${seated.length}/${P.captives.pitSeats} seats, about ${Math.round(pitOutput(s) * P.captives.xpPerWp)} skill XP a week each (${P.captives.xpPerWp} a WP of the Trainer's output): ${seated.map(c => `${c.name} ${c.pitSkill} ${c.skills[c.pitSkill!]?.level ?? '?'}${captiveLesson(s, c).why ? ` (paused: ${captiveLesson(s, c).why})` : ''}`).join(', ') || 'none'}${s.roster.pens.length ? '' : ' (no captives in the pens)'}`);

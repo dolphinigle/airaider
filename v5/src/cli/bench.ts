@@ -126,11 +126,10 @@ function spendCat(s: GameState, cmd: Command): string {
     case 'research': return 'research';
     case 'buyWare': { const w = s.quest.market.find(x => x.id === cmd.ware); return !w?.ticket ? 'mktGoods' : w.premium ? 'premiums' : 'tickets'; }
     case 'starUp': return 'starUps';
-    case 'enthrall': return 'enthrall';
     default: return 'other';
   }
 }
-const SPEND = ['wages', 'builds', 'upgrades', 'unlocks', 'goldLevels', 'boosts', 'tiles', 'research', 'mktGoods', 'tickets', 'premiums', 'forge', 'vaults', 'heal', 'starUps', 'enthrall', 'other', 'decay'];
+const SPEND = ['wages', 'builds', 'upgrades', 'unlocks', 'goldLevels', 'boosts', 'tiles', 'research', 'mktGoods', 'tickets', 'premiums', 'forge', 'vaults', 'heal', 'starUps', 'other', 'decay'];
 /**
  * E-0353: a merc's basket as the engine sets it for the week to come (week.ts baskets and draws, without Fat / Skinny, Need Drain,
  * Need Met Free or a short good's share): WP of goods a week (each goods item's share x its tier's budget, D-0791) and item points.
@@ -158,7 +157,7 @@ const NEED_CHAIN = new Set(['Gatherers', 'Workshops', 'Morale']);
 /** D-0468, D-0474 (BT-012): units are grown, not replaced: the star-ups bought (each one's target star), the starting roster's ids. */
 interface UnitsSeen { starUps: number; gold: number; to: number[]; firstWeek: number | null; starters: string[]; went: Record<string, number> } // went: each merc's last week on a quest
 /** D-0428, BT-011: what the pens did so far in a seed (cumulative over its weeks). */
-interface PensSeen { xp: number; sold: number; soldGold: number; buyer: number; buyerGold: number; upgraded: number; bought: number; boughtGold: number }
+interface PensSeen { xp: number; sold: number; soldGold: number; buyer: number; buyerGold: number; upgraded: number; wonOver: number; toPens: number; bought: number; boughtGold: number } // D-0857: upgraded = broken into thralls by the Warden
 /** D-0427, D-0802, BT-010 (no hoarding): one relic the Forge made as the bench saw it: its gold, the Forge's work that week against the Material's need, and how long the Material was held. */
 interface ForgeSeen { gold: number; work: number; need: number; held: number; aimed: boolean }
 
@@ -244,7 +243,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   let odds: WeekSeen['odds'] = {}, oddsWeek = 0, oddsSize = 1, world: WeekSeen['world'] = null;
   let goldIn = 0, goldSpent = 0, goal: WeekSeen['goal'] = null, stuck: string | null = null, guard = 0, steps = 0, weekErrors = 0, questGold = 0;
   let forges: ForgeSeen[] = [], forged = 0, forgeGold = 0, placed = 0;
-  const pens: PensSeen = { xp: 0, sold: 0, soldGold: 0, buyer: 0, buyerGold: 0, upgraded: 0, bought: 0, boughtGold: 0 };
+  const pens: PensSeen = { xp: 0, sold: 0, soldGold: 0, buyer: 0, buyerGold: 0, upgraded: 0, wonOver: 0, toPens: 0, bought: 0, boughtGold: 0 };
   const winterFood: number[] = []; // D-0426
   const rations: RationsSeen = { food: 0, drink: 0, winterLeft: 0, out: Object.fromEntries(Object.values(RATION_GOOD).map(g => [g, 0])), medOut: 0, unhealed: 0, starts: [], quests: 0, wins: 0, woundedStarts: 0, woundedWins: 0 };
   let woundedGoer = false;
@@ -357,6 +356,8 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       const homeWp = Object.entries(s.base.flows).reduce((a, [g, f]) => a + f.made * wpOf(g), 0);
       placed += log.tally.place ?? 0;
       pens.upgraded += log.tally.enthrall ?? 0;
+      pens.wonOver += log.tally.winOver ?? 0; // D-0857
+      pens.toPens += log.tally.toPens ?? 0;
       const gateable = s.roster.mercs.filter(m => m.level < P.roster.maxLevel);
       const atGate = gateable.filter(m => m.level >= supported(m)).length / Math.max(1, gateable.length);
       let hands = 0, needHands = 0, moraleHands = 0;
@@ -563,7 +564,7 @@ function trackTable(runs: SeedRun[], weeks: number): string {
     ['PrHeld', w => w.log.prestigeHeld], ['PrUse', w => w.log.prestigeInUse], ['gold', w => w.log.gold], ['goldIn', w => w.goldIn], ['wages', w => w.log.wages],
     ['stockWP', w => w.stockWp], ['usedWP', w => w.usedWp], ['bldg', w => w.log.buildings], ['upgr', w => w.log.upgrades], ['resch', w => w.log.research],
     ['relics', w => w.log.relicsPlaced], ['mats', w => w.log.materials ?? 0], ['forged', w => w.forged], ['placed', w => w.placed], ['forgeG', w => w.forgeGold],
-    ['pens', w => w.log.pens ?? 0], ['cXP', w => w.pens.xp], ['cSold', w => w.pens.sold], ['cBuy', w => w.pens.buyer], ['cUp', w => w.pens.upgraded], ['cGold', w => w.pens.soldGold + w.pens.buyerGold - w.pens.boughtGold],
+    ['pens', w => w.log.pens ?? 0], ['cXP', w => w.pens.xp], ['cSold', w => w.pens.sold], ['cBuy', w => w.pens.buyer], ['cUp', w => w.pens.upgraded], ['cWin', w => w.pens.wonOver], ['cBack', w => w.pens.toPens], ['cGold', w => w.pens.soldGold + w.pens.buyerGold - w.pens.boughtGold],
     ['rungs', w => w.rungs], ['boosts', w => w.boosts], ['boostG', w => w.boostGold], ['stUp', w => w.starUps], ['stUpG', w => w.starUpGold],
     ['gap', w => (w.goal ? Math.min(99, w.goal.gap) : 0)],
     ['goldWk', w => w.log.gold / Math.max(1, w.incomeAvg)], // E-0353: gold held in weeks of income (gold in, mean of the last 8 weeks)
@@ -665,7 +666,7 @@ function pensTable(runs: SeedRun[]): string {
   const first = runs.map(r => r.weeks.find(w => (w.log.pens ?? 0) > 0)?.week).filter((x): x is number => x != null);
   return [
     `Captives' Yard built on ${runs.filter(r => r.final.base.buildings["Captives' Yard"]).length} of ${runs.length} seeds · first captive held (median week) ${first.length ? median(first) : '-'} · captives held at the end ${last.map(w => w?.log.pens ?? 0).join(' ')} · thralls at the end ${last.map(w => w?.log.thralls ?? 0).join(' ')}`,
-    `trained at the Pit ${sum(p => p.xp)} skill XP (${last.map(w => w?.pens.xp ?? 0).join(' ')} by seed) · sold ${sum(p => p.sold)} (${sum(p => p.soldGold)} gold) · to a Captive buyer ${sum(p => p.buyer)} (${sum(p => p.buyerGold)} gold) · upgraded ${sum(p => p.upgraded)} · captive tickets bought at the Market ${sum(p => p.bought)} (${sum(p => p.boughtGold)} gold) · gold from captives net of those ${gold} (${r1(gold / Math.max(1, weeks))} a week over all weeks)`,
+    `trained at the Pit ${sum(p => p.xp)} skill XP (${last.map(w => w?.pens.xp ?? 0).join(' ')} by seed) · sold ${sum(p => p.sold)} (${sum(p => p.soldGold)} gold) · to a Captive buyer ${sum(p => p.buyer)} (${sum(p => p.buyerGold)} gold) · broken into thralls ${sum(p => p.upgraded)} · won over into mercs ${sum(p => p.wonOver)} · thralls back to the pens ${sum(p => p.toPens)} · captive tickets bought at the Market ${sum(p => p.bought)} (${sum(p => p.boughtGold)} gold) · gold from captives net of those ${gold} (${r1(gold / Math.max(1, weeks))} a week over all weeks)`,
   ].join('\n');
 }
 

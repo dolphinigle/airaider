@@ -1,20 +1,21 @@
 // Pens (D-0428; ui-ai.md "Pens", mercs.md "Captives (the pens)", training.md "Captive skill lessons"; ui-language.md, the
 // housing-pens stage). The head strip: the pens as Pips, the Training Pit as a 🎯 Chip (its skill XP a week, 🔒 when not built),
-// the free cells for the upgrade, the captive Strangers waiting; the rules sit in the ⓘ tip on the title. The Captive buyers as
+// the free cells (a broken captive's), the captive Strangers waiting; the rules sit in the ⓘ tip on the title. The Captive buyers as
 // small request cards: the want (skill icon, level, condition), the price, the captives that fill it (a face with ✓) or could
 // train toward it, the weeks left as Pips. One card per captive: a big portrait (opens its card), stars, race and gender, skills
 // as icon tiles with stars and level, traits as icons, the lesson Slot (skill icon, XP gauge with this week's ghost, weeks to the
-// next level; a press opens a Popover of the listed cpt choices with their XP previews; × is cpx), hidden without a Pit; Sell and
-// the upgrade with their prices, 🔒 and the reason when blocked. Every number is the engine's (captivePrice, captiveLesson, pitXp,
-// penCap, freePens, freeCells, captiveBuyers, captiveMatches, captiveNear, buyerFit, upgradeBlock, upgradeLine, skillBar); every
+// next level; a press opens a Popover of the listed cpt choices with their XP previews; × is cpx), hidden without a Pit; Sell with
+// its price; D-0857: Break / Win over with the forecast written on them (or why not), the Captive place note. The Warden panel
+// (Ward.tsx) heads the list; the thralls can go back to the pens (pb). Every number is the engine's (captivePrice, captiveLesson,
+// pitXp, penCap, freePens, freeCells, captiveBuyers, captiveMatches, captiveNear, buyerFit, wardForecast, wardWhy, skillBar); every
 // press a listed choice or a walk through listed ones. The CLI prints the same screen from `pensLines` (text parity).
 
 import { useState } from 'react';
 import type { CaptiveOffer, GameState, Merc } from '../../engine/types';
 import { ALL_SKILLS, raceLabel, type SkillName } from '../../engine/data';
 import {
-  PIT, YARD, buyerFit, buyerWeeks, captiveBuyers, captiveLesson, captiveMatches, captiveNear, captivePrice, captiveWants, freeCells, freePens, penCap, pensFull, pensLines,
-  pensOpen, pensWaiting, pitSeatsFree, pitStudents, pitXp, skillBar, starCap, traitGlyph, unitStar, upgradeBlock, upgradeWarn, upgradeFee, upgradeLine, weeksText,
+  PIT, YARD, buyerFit, buyerWeeks, captiveBuyers, captiveLesson, captiveMatches, captiveNear, captivePrice, captiveWants, captiveWardNote, freeCells, freePens, penCap, pensFull, pensLines,
+  pensOpen, pensWaiting, pitSeatsFree, pitStudents, pitXp, skillBar, starCap, traitGlyph, unitStar, weeksText,
 } from '../../engine/index';
 import { SKILL_ICON, byId, findChoice } from '../look';
 import { StarRow } from '../icons';
@@ -25,6 +26,7 @@ import { toResearch, walkTo } from './Housing';
 import type { ScreenProps } from './props';
 import './housing.css';
 import { SkillIcon } from '../SkillIcon';
+import { WardButtons, WardPanel } from './Ward';
 
 type Cs = Pick<ScreenProps, 's' | 'cs' | 'send'>;
 const QUARTERS = 'Captive Quarters';
@@ -90,12 +92,11 @@ function Lesson({ s, cs, send, c }: Cs & { c: Merc }) {
 }
 
 function CaptiveCard({ s, cs, send, c }: Cs & { c: Merc }) {
-  const sell = findChoice(cs, 'sell', x => x.id === c.id), up = findChoice(cs, 'enthrall', x => x.unit === c.id);
+  const sell = findChoice(cs, 'sell', x => x.id === c.id), note = captiveWardNote(s, c);
   const open = cs.find(x => x.cmd.t === 'open' && x.cmd.screen === 'merc' && x.cmd.id === c.id);
   const skills = ALL_SKILLS.filter(k => c.skills[k]).sort((a, b) => c.skills[b]!.star - c.skills[a]!.star || c.skills[b]!.level - c.skills[a]!.level);
   const who = c.traits.filter(t => WHO.includes(t.kind)), traits = c.traits.filter(t => !WHO.includes(t.kind));
-  const pv = up?.preview as { fee?: number; cellsFree?: number } | undefined, fee = pv?.fee ?? upgradeFee();
-  const price = captivePrice(c), block = upgradeBlock(s);
+  const price = captivePrice(c);
   return (
     <div className="pn-card" data-testid="captive">
       <span className="pn-face">
@@ -106,10 +107,10 @@ function CaptiveCard({ s, cs, send, c }: Cs & { c: Merc }) {
         <span className="pn-skills">{skills.map(k => <SkillTile key={k} c={c} k={k} />)}</span>
         {traits.length > 0 && <span className="pn-traits">{traits.map((t, i) => <span key={i} className="pn-ti" {...tip([t.name, t.kind])}>{traitGlyph(t.kind, t.name)}</span>)}</span>}
         {s.base.buildings[PIT] && <Lesson s={s} cs={cs} send={send} c={c} />}
+        {note && <p className="note" data-testid="captive-ward">🔒 {note}</p>}
         <span className="pn-acts">
-          <ChoiceBtn c={sell} send={send} kind="small" title={sell?.label}>🪙{price} Sell</ChoiceBtn>
-          <ChoiceBtn c={up} send={send} kind="small" why={block} title={up?.label}
-            more={pv?.cellsFree != null ? [`${pv.cellsFree} free cell${pv.cellsFree === 1 ? '' : 's'} after`] : undefined}>{up ? '' : '🔒 '}⛓ 🪙{fee}</ChoiceBtn>
+          <ChoiceBtn c={sell} send={send} kind="small" title={sell?.label} why={note ? 'locked in the Captive place' : undefined}>🪙{price} Sell</ChoiceBtn>
+          {!note && <WardButtons s={s} cs={cs} send={send} c={c} />}
         </span>
       </div>
     </div>
@@ -132,11 +133,11 @@ function Buyer({ s, o, go }: { s: GameState; o: CaptiveOffer; go?: () => void })
 }
 
 export function Pens({ s, cs, send, act }: ScreenProps) {
-  const rules = ['Pens', 'Captives never work, quest or draw a wage.', `Train one skill at the ${PIT}, sell at the Market floor, fill a Captive buyer, or upgrade one to a thrall (one-way).`];
+  const rules = ['Pens', 'Captives never work, quest or draw a wage.', `Train one skill at the ${PIT}, sell at the Market floor, fill a Captive buyer, or have the ${YARD}'s Warden break one into a thrall or win it over into a merc.`, 'A thrall can come back to the pens for free.'];
   const title = <>Pens <span className="pn-info" tabIndex={0} {...tip(rules)}>ⓘ</span></>;
   if (!pensOpen(s)) return <section className="screen pn" data-testid="pens"><ScreenHead title={title} cs={cs} send={send} /><p className="note" {...tip([pensLines(s)[0]])}>🔒 Build the {YARD}</p></section>;
   const ro = s.roster, pit = s.base.buildings[PIT], xp = pitXp(s), seated = pitStudents(s).length, seats = seated + pitSeatsFree(s);
-  const cells = s.base.buildings[QUARTERS] ? freeCells(s) : null, block = upgradeBlock(s), waiting = pensWaiting(s), bs = captiveBuyers(s);
+  const cells = s.base.buildings[QUARTERS] ? freeCells(s) : null, waiting = pensWaiting(s), bs = captiveBuyers(s), back = cs.filter(c => c.cmd.t === 'toPens');
   const strangers = ro.met.filter(m => m.captive).length;
   const researchPit = (): void => toResearch(cs, act, PIT);
   return (
@@ -146,16 +147,18 @@ export function Pens({ s, cs, send, act }: ScreenProps) {
         {pit
           ? <Chip icon="🎯" n={`+${xp}`} text="✦" tone={xp > 0 ? 'xp' : 'warn'} tip={[PIT, `${seated} of ${seats} lesson seats taken`, `${xp} skill XP a week each, from the Trainers' work`, xp <= 0 ? 'no Trainer at work: lessons pause' : null]} />
           : <Chip icon="🎯" n="🔒" tip={[PIT, 'not built', 'build it to train captives\' skills']} onClick={researchPit} />}
-        <Chip icon="⛓" n={cells == null ? '🔒' : cells} text={cells == null ? undefined : 'free'} short={cells != null && cells <= 0} tip={['Free cells', upgradeLine(s), block || null]} />
+        <Chip icon="⛓" n={cells == null ? '🔒' : cells} text={cells == null ? undefined : 'free'} short={cells != null && cells <= 0} tip={['Free cells', cells == null ? 'no Captive Quarters' : `${cells} free in the Captive Quarters`, 'a broken captive takes one']} />
         {strangers > 0 && <Chip icon="❔" n={strangers} tone={freePens(s) <= 0 ? 'warn' : 'plain'} tip={['Captive Strangers', waiting, freePens(s) <= 0 ? pensFull(s) : null]}
           onClick={() => walkTo(cs, act, now => byId(now, 'unknowns'))} />}
       </span>} />
-      {upgradeWarn(s) && <p className="note bad" data-testid="manpower-warn">👥 {upgradeWarn(s)}</p>}
+      <WardPanel s={s} cs={cs} send={send} />
       {bs.length > 0 && <div className="pn-buyers" data-testid="captive-buyers">{bs.map(({ o }) => <Buyer key={o.id} s={s} o={o} go={() => walkTo(cs, act, now => byId(now, 'contracts'))} />)}</div>}
       {ro.pens.length
         ? <div className="pn-grid">{ro.pens.map(c => <CaptiveCard key={c.id} s={s} cs={cs} send={send} c={c} />)}</div>
         : <p className="note pn-empty">⛓ No captives yet: keep one on Unknowns</p>}
-      <Rest cs={cs} send={send} handled={['sell', 'pitLesson', 'enthrall', 'open']} />
+      {back.length > 0 && <div className="row" data-testid="to-pens"><span className="note">↩ Back to the pens (free, keeps skills and traits, loses its level):</span>
+        {back.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind="small" title={c.label}>↩ {s.roster.thralls.find(t => t.id === (c.cmd as { unit: string }).unit)?.name ?? '?'}</ChoiceBtn>)}</div>}
+      <Rest cs={cs} send={send} handled={['sell', 'pitLesson', 'ward', 'unward', 'toPens', 'open']} />
     </section>
   );
 }

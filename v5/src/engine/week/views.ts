@@ -322,7 +322,7 @@ export const workText = (w: { base: number; eff: number; wp: number }): string =
  */
 export function workNote(k: BuildingKey, add: number | null = null): string | null {
   if (k.kind === 'prestige') return k.idle ? `Nobody works here, so it holds no Prestige: it needs a worker${add != null && add > 0 ? ` (+${figText(add)} work)` : ''}.` : null;
-  if (k.kind === 'need') return k.need === 'Keep' || k.need === 'Discipline' ? 'Runs only with a worker; the goods fed to the thralls feed its base.' : `The goods the mercs use feed its base; a worker adds to it${add != null && add > 0 ? ` (+${figText(add)})` : ''}.`;
+  if (k.kind === 'need') return k.need === 'Keep' ? 'Serves with nobody in it (its Warden works a captive, not the Keep); the goods fed to the thralls feed its base.' : k.need === 'Discipline' ? 'Runs only with a worker; the goods fed to the thralls feed its base.' : `The goods the mercs use feed its base; a worker adds to it${add != null && add > 0 ? ` (+${figText(add)})` : ''}.`;
   return null;
 }
 /** What the best free worker would add to a building's work: the largest `wp` among its assign choices (the engine lists them best first), null with none. */

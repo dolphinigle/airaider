@@ -34,13 +34,17 @@ export const BUILDING_NAMES: string[] = LEDGER.buildings.map(b => b.name);
 
 /**
  * A Job, normalized from the card's `skill` phrase. `skill` null = anyone (the Patient and Trainee Jobs).
- * `who`: which workers fit (D-0299: merc-only, thrall-only or either; D-0428 renamed captive-only). `kind`: a worker Job, or the Infirmary's Patient / the training Trainee Job.
+ * `who`: which workers fit (D-0299: merc-only, thrall-only or either; D-0428 renamed captive-only). `kind`: a worker Job, or the Infirmary's Patient / the training Trainee Job;
+ * D-0857: 'warden', the Captives' Yard's Warden: a merc who works at the order's skill on the captive beside it, not the building's output (its Keep).
  */
-export interface JobDef { name: string; skill: SkillName | null; max: number | null; who: 'any' | 'merc' | 'thrall'; kind: 'worker' | 'patient' | 'trainee'; note: string }
+export interface JobDef { name: string; skill: SkillName | null; max: number | null; who: 'any' | 'merc' | 'thrall'; kind: 'worker' | 'patient' | 'trainee' | 'warden'; note: string; anyHand?: true }
 
+/** D-0866: the Jobs every unit they admit may take, its skill held or not (one without it works at the unskilled floor): the
+ *  Colosseum's Gladiator, the first Job on a battle skill (Melee), which every thrall may work. */
+const ANY_HAND_JOBS = new Set(['Colosseum/Gladiator']);
 /** base.md table: the Jobs that take mercs only where the ledger card does not say it: the Torture Chamber's Thrall master (D-0428);
  *  D-0845: the Recruiter, the Trader, the Broker, the Steward and both Trainers. */
-const MERC_ONLY_JOBS = new Set(['Torture Chamber/Thrall master', 'Inn/Recruiter', 'Market/Trader', 'Contracts Office/Broker', 'Guild Hall/Steward', 'Training Ground/Trainer', 'Training Pit/Trainer']);
+const MERC_ONLY_JOBS = new Set(["Captives' Yard/Warden", 'Torture Chamber/Thrall master', 'Inn/Recruiter', 'Market/Trader', 'Contracts Office/Broker', 'Guild Hall/Steward', 'Training Ground/Trainer', 'Training Pit/Trainer']);
 
 function normJob(building: string, j: JobRow): JobDef {
   const phrase = j.skill.split(';')[0]!.trim();
@@ -48,8 +52,8 @@ function normJob(building: string, j: JobRow): JobDef {
   const fixed = OLD_SKILL_CLASS[old] ?? old;       // D-0561 item 2: an old battle skill is now its class (Frost Magic → Magic, Holy Magic → Spirit)
   const skill = isWorkSkill(fixed) || isBattleSkill(fixed) ? fixed : null;
   const who: JobDef['who'] = /thralls? only|any thrall/.test(j.skill) ? 'thrall' : /any (injured )?merc/.test(j.skill) || MERC_ONLY_JOBS.has(`${building}/${j.name}`) ? 'merc' : 'any';
-  const kind: JobDef['kind'] = /injured/.test(j.skill) ? 'patient' : /^any (merc|thrall)/.test(j.skill) ? 'trainee' : 'worker';
-  return { name: j.name, skill, max: j.slots, who, kind, note: j.note };
+  const kind: JobDef['kind'] = /injured/.test(j.skill) ? 'patient' : /^any (merc|thrall)/.test(j.skill) ? 'trainee' : /^the order's skill/.test(j.skill) ? 'warden' : 'worker';
+  return { name: j.name, skill, max: j.slots, who, kind, note: j.note, ...(ANY_HAND_JOBS.has(`${building}/${j.name}`) ? { anyHand: true as const } : {}) };
 }
 export const JOBS: Record<string, JobDef[]> = Object.fromEntries(LEDGER.buildings.map(b => [b.name, b.jobs.map(j => normJob(b.name, j))]));
 

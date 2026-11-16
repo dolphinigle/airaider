@@ -12,7 +12,7 @@ import { OFFICE, loansOf } from '../contracts/read';
 import { hungerPreview, idleUnits, medicineNote, previewWeek, unmetText } from './index';
 import { NEED_BUILDING } from '../data';
 import { P } from '../params';
-import { forgeNote, maxHp } from '../roster';
+import { forgeNote, lockText, maxHp, wardWarning } from '../roster';
 import { calendarView } from '../calendar';
 import { allUnits, findUnit } from '../util';
 import { TORTURE, handling, levelsLost, manpowerOver, overWarning, unhandledWarning } from '../base/manpower';
@@ -23,7 +23,7 @@ export interface PlanRow { unit: string; name: string; thrall: boolean; kind: Pl
 /** Where a warning is fixed: the screen to open (and its id, a building's name). The UIs match it to the listed `open` choice. */
 export interface PlanFix { screen: ScreenName; id?: string; label: string }
 /** What a warning is about, for the GUI's alert cards (the same facts as `text`, as data: D-0467). */
-export type PlanWarnKind = 'leaving' | 'hungry' | 'thirsty' | 'medicine' | 'forge' | 'handlers' | 'forecast' | 'idle' | 'unstaffed' | 'short' | 'lesson' | 'trainer' | 'squad' | 'offers' | 'prestige' | 'manpower';
+export type PlanWarnKind = 'leaving' | 'hungry' | 'thirsty' | 'medicine' | 'forge' | 'handlers' | 'forecast' | 'idle' | 'unstaffed' | 'short' | 'lesson' | 'trainer' | 'squad' | 'offers' | 'prestige' | 'manpower' | 'ward';
 /**
  * A warning: its sentence (`text`, both UIs' words) and the same facts as fields: `units` the unit ids involved, `need` and
  * `building`, `goods` short goods with have and need, `n` of `of` (a hunger streak of the leave ladder, a squad of its size, open
@@ -57,6 +57,8 @@ export function weekPlan(s: GameState): WeekPlan {
       const at = { building: home.building, job: def.name };
       if (def.kind === 'patient') return { ...base, ...at, kind: 'rest' as const, what: `resting in the ${home.building}` };
       if (!usable) return { ...base, ...at, kind: 'idle' as const, what: `no usable slot at ${home.building}/${def.name} (the slot is dark or not bought)` };
+      // D-0857, D-0859: the Warden works only with a captive seated; locked, it says so
+      if (def.kind === 'warden') return lockText(s, m.id) ? { ...base, ...at, kind: 'work' as const, what: `${def.name} at ${home.building}: ${lockText(s, m.id)}` } : { ...base, ...at, kind: 'idle' as const, what: `${def.name} at ${home.building} with no captive seated (seat one on Pens)` };
       return { ...base, ...at, kind: 'work' as const, what: `working at ${home.building}/${def.name}`, ...(paused ? { note: `lesson paused: ${paused.reason}` } : {}) };
     }
     const paused = lessonsOf(s).filter(l => l.student === m.id || l.trainer === m.id).map(l => lessonStatus(s, l, undefined, false)).find(st => !st.teaching && !st.reason.startsWith('target reached'));
@@ -75,6 +77,8 @@ export function weekPlan(s: GameState): WeekPlan {
   }
   const medicine = medicineNote(s); // D-0451: every Medicine good out of stock: no HP heals this week
   if (medicine) warnings.push({ text: medicine, fix: fixAt('Medicine'), kind: 'medicine', need: 'Medicine', units: s.roster.mercs.filter(m => m.wound).map(m => m.id) });
+  const ward = wardWarning(s); // D-0857 point 7: the captive converts (or is done) with no free cell or room: it waits locked
+  if (ward) warnings.push({ text: ward, fix: { screen: 'pens', label: 'Open the Pens' }, kind: 'ward', building: "Captives' Yard" });
   const forge = forgeNote(s); // D-0802: a Material and no Forger, a Forger and no Material, too little gold: nothing made
   if (forge) warnings.push({ text: forge, fix: { screen: 'forge', label: 'Open the Forge' }, kind: 'forge', building: 'Forge' });
   // D-0812 point 3: thralls left unhandled this week as planned (fewer Thrall masters home than they need): their Discipline falls

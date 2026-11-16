@@ -280,6 +280,10 @@ export const FORGE = 'Forge';
 export const isForgeUpgrade = (building: string, n: Pick<NodeDef, 'kind'>): boolean => building === FORGE && n.kind === 'special';
 /** D-0799: the Infirmary's tier-1 upgrade that opens its Patient beds (rules' activeSlots; none before it). */
 export const BEDS_NODE = 'special:Patient beds';
+/** D-0857 (D-0799: a named upgrade the player clicks): the Captives' Yard's tier-1 Interrogation Room, which opens its Warden place (rules' activeSlots; none before it). */
+export const WARD_NODE = 'special:Interrogation Room';
+/** D-0857: the Captives' Yard (its pens, its Keep, and the Warden's pair once the Interrogation Room is bought). */
+export const YARD_NAME = "Captives' Yard";
 /** D-0549: the one Auto tiles research: a paid (gold only) Research node, open once any production building reaches tier 2. */
 export const AUTO_NODE = 'Auto tiles';
 export const autoNodeCost = (): Cost => ({ prestige: 0, gold: P.base.tile.autoGold, wp: 0, materials: [], seed: null, tier: 2 });

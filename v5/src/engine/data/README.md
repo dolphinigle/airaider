@@ -21,7 +21,7 @@ Tiers are 1–4 everywhere (tier 5 is after v5). Goods are named by their lowerc
 
 **Building card** `{category, name, status, jobs, base, upgrades, prestigeBonus, note}`:
 - `status`: `settled` (ruled) · `draft` (Claude's) · `partial` · `todo`.
-- `jobs[]`: `{name, skill, slots, note}`. `skill` is the worker skill, or a phrase for patient/trainee jobs (`"any injured merc"`, `"Athletics; thralls only"`). `slots`: the Job's max; `null` = unlimited (gatherers, workshops). `note`: when extra slots open (`"slot 2 at T3"`). The first slot comes with the building; each further slot is an upgrade. `[]` = no Job (Dormitory, Captive Quarters, Captives' Yard, War Room); two entries = a worker Job plus a Patient/Trainee Job (Infirmary, Training Ground, Training Pit).
+- `jobs[]`: `{name, skill, slots, note}`. `skill` is the worker skill, or a phrase for patient/trainee jobs (`"any injured merc"`, `"Melee; thralls only"`: D-0866, a battle skill, every thrall may work it). `slots`: the Job's max; `null` = unlimited (gatherers, workshops). `note`: when extra slots open (`"slot 2 at T3"`). The first slot comes with the building; each further slot is an upgrade. `[]` = no Job (Dormitory, Captive Quarters, Captives' Yard, War Room); two entries = a worker Job plus a Patient/Trainee Job (Infirmary, Training Ground, Training Pit).
 - `base`: `{goods, text}`: what Build gives (its base output goods; for need buildings the need's T1 goods) and the card's build text.
 - `upgrades[]`, each unlocked separately at its `tier`:
   - `{kind: "yield", name, tier, good}`: a new good it can make (gatherer yield or workshop recipe; the recipe itself is in `goods`).

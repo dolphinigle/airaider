@@ -58,7 +58,7 @@ export function manpowerRung(s: GameState, kind?: ManKind, need = kind ? manpowe
 function wayBack(s: GameState, need: number, kind: 'merc' | 'both'): string {
   const r = manpowerRung(s, undefined, need);
   const raise = r.rungs === 1 ? `the next Prestige rung (◆${r.at}) raises the limit to ${mpText(r.limit)}` : `the Prestige rung at ◆${r.at} raises the limit to ${mpText(r.limit)}`;
-  const or = kind === 'merc' ? 'or dismiss a merc (its card)' : 'or dismiss a merc (its card) or sell a thrall (Market)';
+  const or = kind === 'merc' ? 'or dismiss a merc (its card)' : 'or dismiss a merc (its card), sell a thrall (Market) or send a thrall back to the pens (Pens)'; // D-0857: the third way back
   return `${raise}, ${or}`;
 }
 /** D-0840: whose levels fall, in words: mercs' Morale, and thralls' Terror once there are any (or one joins). */

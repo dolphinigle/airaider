@@ -5,7 +5,7 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
 import { aiRequests, choices, freePens, newGame, step } from '../src/engine';
-import { makeBuilding } from '../src/engine/base';
+import { WARD_NODE, makeBuilding } from '../src/engine/base';
 import { OFFICE } from '../src/engine/contracts';
 import { PIT, YARD, newMaterial, newMerc, newTicket } from '../src/engine/roster';
 import { HABITS, autoPick, candidates, setIgnoreOptional } from '../src/cli/policy';
@@ -109,16 +109,23 @@ describe('D-0428 S5: the auto-player with the pens', () => {
     expect(r2.s.roster.pens.filter(c => c.pitSkill)).toHaveLength(2);
   });
 
-  it('upgrades a captive to a thrall only with a free cell and the fee affordable', () => {
-    const { s, caps } = pensBase([2, 3]);
-    s.base.buildings[QUARTERS] ??= makeBuilding(QUARTERS, 13);
-    s.gold = 20; // under the fee: no upgrade
-    expect(playUntil(clone(s), c => c.t === 'enthrall').cmd).toBeNull();
+  it('D-0857: buys the Interrogation Room once the pens hold captives, and seats a captive to break only with a free cell', () => {
+    const { s, caps } = pensBase([1, 1]);
     s.gold = 400;
-    const r = playUntil(s, c => c.t === 'enthrall');
-    expect(r.cmd).toMatchObject({ t: 'enthrall' });
+    s.stock.wood = 50;
+    s.base.buildings.Library ??= makeBuilding('Library', 13); // Prestige (an upgrade holds it)
+    s.base.prestige.held = 50;
+    expect(candidates(s).some(c => c.kind === 'node' && c.building === YARD && c.node === WARD_NODE)).toBe(true);
+    const y = s.base.buildings[YARD]!; y.nodes[WARD_NODE] = 1; y.jobs[0]!.slots = 1;
+    const w = s.roster.mercs.find(m => !m.battle.length) ?? s.roster.mercs[0]!;
+    w.battle = []; w.skills.Intimidation = { star: 3, level: 8, xp: 0 }; w.level = 10; w.morale = 1e9; w.moraleLevel = 10;
+    const d = s.base.buildings.Dormitory!; // spare hands: the ration and food places take the starters first
+    for (let i = 0; i < 4; i++) { const m = newMerc(s); s.roster.mercs.push(m); while (d.rooms.length <= s.roster.mercs.length) d.rooms.push({ variant: 0, occupant: null }); d.rooms.find(r => !r.occupant)!.occupant = m.id; }
+    expect(playUntil(clone(s), c => c.t === 'ward').cmd).toBeNull(); // no Captive Quarters: no thrall
+    s.base.buildings[QUARTERS] ??= makeBuilding(QUARTERS, 13);
+    const r = playUntil(s, c => c.t === 'ward');
+    expect(r.cmd).toMatchObject({ t: 'ward', order: 'break' });
     expect(caps.map(c => c.id)).toContain((r.cmd as { unit: string }).unit);
-    expect(r.s.roster.thralls.some(t => t.id === (r.cmd as { unit: string }).unit)).toBe(true);
   });
 
   it('buys a plain captive ticket at the Market only with a free pen (a Stranger kept into full pens sells back at its floor)', () => {
@@ -156,7 +163,7 @@ describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens and the
     let s = newGame({ seed: 3 });
     for (let i = 0; i < 20000 && s.history.length < 10; i++) {
       const c = autoPick(s, choices(s))!;
-      expect(c.cmd.t === 'forgeDraft' || c.cmd.t === 'enthrall' || c.cmd.t === 'pitLesson').toBe(false);
+      expect(c.cmd.t === 'forgeDraft' || c.cmd.t === 'ward' || c.cmd.t === 'pitLesson').toBe(false);
       s = step(s, c.cmd).state;
     }
     expect(s.history.length).toBe(10);

@@ -4,10 +4,10 @@
 
 import { P, workW } from '../params';
 import { COMMON_SKILLS, JOBS, RELIC_TYPES, TYPE_SKILLS, type JobDef, type RelicType, type SkillName } from '../data';
-import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want } from '../types';
+import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want, WardOrder } from '../types';
 import { effLevel, equipEffect, hasTrait, maxHp, slotScore } from '../roster';
 import { allUnits } from '../util';
-import { BEDS_NODE, FORGE, baseSlots, copyTier, goodValue, isForgeUpgrade, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
+import { BEDS_NODE, WARD_NODE, FORGE, baseSlots, copyTier, goodValue, isForgeUpgrade, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
 import { equipOpen } from './ladder';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
@@ -111,10 +111,10 @@ const tierOf = (act: Record<string, number>): number => 1 + ['t2', 't3', 't4'].f
 /** D-0760: the tier at which a building's worker places open (P.base.placeTier; 1 for every other building). */
 export const placeTier = (building: string): number => P.base.placeTier[building] ?? 1;
 /** A Job's usable places: its base place and the bought ones; D-0760: a Morale building's worker places none below placeTier;
- *  D-0799: the Patient beds none before the Patient beds upgrade runs. */
+ *  D-0799: the Patient beds none before the Patient beds upgrade runs; D-0857: the Warden none before the Interrogation Room runs. */
 export const activeSlots = (act: Record<string, number>, job: number, building: string): number => {
   const kind = JOBS[building]?.[job]?.kind;
-  if ((kind === 'worker' && tierOf(act) < placeTier(building)) || (kind === 'patient' && !act[BEDS_NODE])) return 0;
+  if ((kind === 'worker' && tierOf(act) < placeTier(building)) || (kind === 'patient' && !act[BEDS_NODE]) || (kind === 'warden' && !act[WARD_NODE])) return 0;
   return baseSlots(building, job) + (act[`slot${job}`] ?? 0);
 };
 
@@ -250,9 +250,18 @@ export function forgeSkill(s: GameState, m: Merc, type: RelicType | null = forge
   for (const k of ks) if (m.skills[k] && effLevel(m, k) > lv) { best = k; lv = effLevel(m, k); }
   return best;
 }
-/** The Job as this worker works it: the Job itself, but at the Forge the Forger reads its forgeSkill (D-0802; same W formula). */
+/** D-0857: the skill a Warden's order reads: Intimidation to break, Negotiation to win over. */
+export const ORDER_SKILL: Record<WardOrder, SkillName> = { break: 'Intimidation', win: 'Negotiation' };
+/** D-0857: the skill the Warden works at: the seated captive's order's; with none seated, the better of the two at its working level. */
+export function wardSkill(s: GameState, m: Merc, order: WardOrder | null = s.roster.ward?.order ?? null): SkillName {
+  if (order) return ORDER_SKILL[order];
+  return effLevel(m, 'Negotiation') > effLevel(m, 'Intimidation') ? 'Negotiation' : 'Intimidation';
+}
+/** The Job as this worker works it: the Job itself, but at the Forge the Forger reads its forgeSkill (D-0802; same W formula), and the Warden its order's skill (D-0857). */
 export const workJob = (s: GameState, building: string, j: JobDef, m: Merc): JobDef =>
-  (building === FORGE && j.kind === 'worker' ? { ...j, skill: forgeSkill(s, m) } : j);
+  (building === FORGE && j.kind === 'worker' ? { ...j, skill: forgeSkill(s, m) } : j.kind === 'warden' ? { ...j, skill: wardSkill(s, m) } : j);
+/** Does the building have a worker Job (its output's)? D-0857: the Captives' Yard's Warden is not one: the Yard serves Keep with nobody in it. */
+export const hasWorkerJob = (name: string): boolean => (JOBS[name] ?? []).some(j => j.kind === 'worker');
 
 /**
  * D-0302: W = 1 + 0.35 × (skill − 1), at the Job's skill as D-0325 reads it (effective level × the attribute's 5% a point (D-0346),
@@ -278,7 +287,7 @@ export function canWork(m: Merc, j: JobDef): boolean {
   if (j.who === 'thrall' && !m.thrall) return false;
   if (j.kind === 'patient') return !m.thrall && m.injuries.length > 0;
   if (j.kind === 'trainee') return true;
-  return !j.skill || (COMMON_SKILLS as readonly string[]).includes(j.skill) || !!m.skills[j.skill]; // D-0298: a common skill, anyone
+  return !j.skill || !!j.anyHand || (COMMON_SKILLS as readonly string[]).includes(j.skill) || !!m.skills[j.skill]; // D-0298: a common skill, anyone; D-0866: the Gladiator's Melee, any thrall (none: the unskilled floor)
 }
 export const jobsOf = (name: string): JobDef[] => JOBS[name] ?? [];
 

@@ -17,6 +17,7 @@ import { KIND_ICON, buildingImg, byId, findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
 import { Badge, Chip, CountUp, Drawer, Gauge, IconBtn, Panel, Pips, Popover, PortraitCard, ScreenHead, Slot, Toggle, num, signed, tip } from '../kit';
 import { JobSlots } from './JobSlots';
+import { WardPanel } from './Ward';
 import { CropCards, TileGrid } from './Tiles';
 import { GoodIcon } from '../GoodIcon';
 import { RelicSocket, Rest } from './parts';
@@ -315,6 +316,7 @@ export function Building({ s, cs, send, aiOn }: ScreenProps) {
         <HuntFor s={s} cs={cs} send={send} />
         {name === 'Inn' && <WantedNotice s={s} cs={cs} send={send} />}
         <Captives s={s} name={name} cs={cs} send={send} />
+        {name === YARD && <WardPanel s={s} cs={cs} send={send} />}
         {name === TORTURE && (() => { const h = handling(s); return <Panel className="bs-office" testid="handling"><p className={h.share < 1 ? 'warnline' : 'note'}>🔗 {h.text}</p><p className="note">One Thrall master (a merc) handles {P.captives.thrallsPerMaster} thralls; with fewer, every thrall&apos;s Discipline falls in proportion.</p></Panel>; })()}
         {name === OFFICE && <Panel className="bs-office" testid="office-tiers">{officeLines(s).map(l => <p key={l} className="note">📜 {l}</p>)}</Panel>}
       </div>
