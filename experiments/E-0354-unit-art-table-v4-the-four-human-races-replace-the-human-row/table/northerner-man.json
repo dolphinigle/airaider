@@ -1563,8 +1563,8 @@
   "body": "musclegut",
   "bulge": "none",
   "archetype_family": "smiling schemer",
-  "twist": "fur trader who winters in the southern ports and drinks every buyer under the table before he names a price",
-  "personality": "jovial, patient, calculating",
+  "twist": "fur trader who sells the same sable pelt to three buyers in three ports and is always gone on the next tide when they compare notes",
+  "personality": "jovial, slippery, calculating; never in port long",
   "expression": "a broad, knowing smile",
   "clothing_family": "non-revealing, plain",
   "clothing_subtype": "belted coastal linen tunic and cloak",
@@ -1584,11 +1584,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a heavy purse, a pair of brass merchant's scales and a sable pelt over one arm",
+  "gear": "a heavy purse and a glossy sable pelt over one arm",
   "work": "negotiation",
   "transform": "",
   "height_cm": 182,
-  "change": "critic: coastal linen tunic and cloak"
+  "change": "critic: coastal linen tunic and cloak; critic 2: sells one pelt to three buyers; scales dropped"
  },
  {
   "key": "leadership",
@@ -1768,7 +1768,7 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Slavic river smuggler",
+  "name": "Slavic silk-prince con man",
   "heritage": "slavic",
   "skin": "fair",
   "look": "a Slavic face: messy platinum hair, stubble, fair skin, cocky ice-blue eyes, broad high cheekbones, a scar across the nose",
@@ -1778,32 +1778,32 @@
   "body": "hunk",
   "bulge": "none",
   "archetype_family": "bad boy",
-  "twist": "smuggler who bought a shinobi suit off a far-eastern sailor and swears it makes him invisible to toll-keepers",
+  "twist": "con man who poses as a far-eastern silk prince at every fur fair, and has been caught exactly once",
   "personality": "cocky, easy, charming",
   "expression": "a cocky, crooked grin",
   "clothing_family": "skintight",
-  "clothing_subtype": "shinobi suit, sleeves bound",
-  "clothing": "a skintight charcoal shinobi suit with bound sleeves and shins, a long ice-blue scarf, split-toe boots, a belt of pouches",
+  "clothing_subtype": "skintight slit silk tunic in the far-eastern cut",
+  "clothing": "a skintight ice-blue silk tunic in the far-eastern cut, closed at the side with black knotted cords and slit high at both hips, skintight charcoal silk trousers, soft brown leather shoes, a ring on every finger",
   "colors": [
    [
-    "shinobi charcoal",
+    "trouser charcoal",
     "#2e3036"
    ],
    [
-    "ice blue",
+    "silk ice blue",
     "#a8d0e8"
    ],
    [
-    "pouch leather",
+    "shoe leather",
     "#7a4a2a"
    ]
   ],
   "furry": "none",
-  "gear": "a short hooked knife and a stolen ring of toll keys",
+  "gear": "a short hooked knife and a forged silk-merchant's seal",
   "work": "roguery",
   "transform": "",
   "height_cm": 183,
-  "change": ""
+  "change": "; critic 2: con man posing as a far-eastern silk prince, in a slit silk tunic"
  },
  {
   "key": "animal-handling",
@@ -1854,7 +1854,7 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Slavic far-east pulse-reader",
+  "name": "Slavic hot-spring healer",
   "heritage": "slavic",
   "skin": "pale fair",
   "look": "a Slavic face: silver-grey hair tied back, a neat silver beard, pale fair skin, sharp grey eyes behind round spectacles, broad high cheekbones, a long nose",
@@ -1863,33 +1863,33 @@
   "dress": "eastern",
   "body": "mature",
   "bulge": "none",
-  "archetype_family": "kuudere",
-  "twist": "physician who learned from a far-eastern master to read pulses and tells you only what you must not eat",
-  "personality": "cold, precise, wordless; gentle hands",
-  "expression": "a flat, clinical gaze",
+  "archetype_family": "ancient sage",
+  "twist": "healer who learned in a far-eastern hot-spring town and prescribes a scalding soak for every wound, broken bones included",
+  "personality": "unhurried, wry, unbudgeable; gentle hands",
+  "expression": "a dry, patient half-smile",
   "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "fitted physician's jacket with frog buttons",
-  "clothing": "a fitted black silk physician's jacket with jade frog buttons and a mandarin collar, narrow grey trousers, black cloth shoes",
+  "clothing_subtype": "yukata tied snug",
+  "clothing": "a fitted dusk-indigo cotton yukata tied snug with a peach sash, a folded sand-linen towel over one shoulder, wooden geta",
   "colors": [
    [
-    "physician black",
-    "#18181c"
+    "yukata indigo",
+    "#2a3a5a"
    ],
    [
-    "jade",
-    "#3a9e7a"
+    "sash peach",
+    "#e8a080"
    ],
    [
-    "grey silk",
-    "#a0a4a8"
+    "towel sand",
+    "#d8c8a8"
    ]
   ],
   "furry": "none",
-  "gear": "a slim case of dried herbs and a jar of pungent liniment",
+  "gear": "a wooden bath bucket of steaming water and a jar of mineral salts",
   "work": "doctor",
   "transform": "",
   "height_cm": 181,
-  "change": "critic: pulse-reader instead of a third bone-setter"
+  "change": "critic: pulse-reader instead of a third bone-setter; critic 2: hot-spring healer in a yukata; ancient sage instead of kuudere"
  },
  {
   "key": "alchemy",
@@ -1897,33 +1897,33 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Slavic spirit distiller",
+  "name": "Slavic caravan-spirit distiller",
   "heritage": "slavic",
   "skin": "ruddy fair",
   "look": "a Slavic face: wavy ash-brown hair, a round ash-brown beard, ruddy fair skin, cheerful grey eyes, broad high cheekbones, a red nose",
-  "body_note": "ruddy round belly and forearms",
+  "body_note": "ruddy round belly and broad ruddy chest bare in the open robe",
   "body_hair": "no",
   "dress": "southern",
   "body": "musclegut",
   "bulge": "none",
   "archetype_family": "foodie",
-  "twist": "distiller who learned spice-brewing on a southern coast and can name the hillside of any spirit by its smell",
+  "twist": "distiller who followed the spice caravans one summer and can name the oasis of any spirit by its smell",
   "personality": "cheerful, curious, always a little tipsy",
   "expression": "a rosy, delighted grin",
   "clothing_family": "revealing",
-  "clothing_subtype": "open coastal linen shirt",
-  "clothing": "a loose white Mediterranean linen shirt open over his chest and belly with the sleeves rolled, a sea-blue sash, fitted sand linen trousers, rope sandals",
+  "clothing_subtype": "open desert robe over a bare chest",
+  "clothing": "a loose open-fronted sea-blue desert robe thrown back over his bare chest and round belly, a wide sand-coloured sash wound flat, loose white trousers gathered at the ankle, curled leather slippers",
   "colors": [
    [
-    "coastal white",
+    "trouser white",
     "#eee8db"
    ],
    [
-    "sea blue",
+    "robe sea blue",
     "#2a7fb4"
    ],
    [
-    "sand",
+    "sash sand",
     "#d8c49a"
    ]
   ],
@@ -1932,6 +1932,6 @@
   "work": "alchemy",
   "transform": "",
   "height_cm": 182,
-  "change": "critic: names the hillside by smell"
+  "change": "critic: names the hillside by smell; critic 2: learned from desert caravans; open sea-blue desert robe"
  }
 ]

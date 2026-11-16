@@ -1,0 +1,3161 @@
+{
+ "two-handed-heavy": {
+  "name": "Nordic Dane-axe reaver",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Two-handed heavy",
+  "furry": false,
+  "body": "a towering bara build: a huge barrel chest with thick round pecs, a broad solid belly over a heavy waist, massive arms and thick legs, thick red body hair across his chest, belly and forearms",
+  "face": "a Nordic Viking face: a wild mane of copper-red hair tied back in a thick braid, a full braided copper-red beard, ruddy fair skin with freckles on the shoulders, bright ice-blue eyes, a broad nose, a big weathered mature face",
+  "details": "a silver ring on one braid of the beard, an old axe scar across one pec",
+  "clothes": "a heavy grey wolf-fur mantle pinned at one shoulder over his bare hairy chest, iron arm rings, a wide studded leather belt, loose undyed wool trousers full at the front, cross-gartered with red leather strips from ankle to knee, fur-topped leather boots",
+  "gear": "a long-hafted Dane axe with a wide crescent iron blade",
+  "colors": [
+   [
+    "copper red",
+    "#b4532a"
+   ],
+   [
+    "wolf grey",
+    "#8a8d91"
+   ],
+   [
+    "undyed wool",
+    "#d9cdb4"
+   ]
+  ],
+  "persona": "Boisterous bruiser",
+  "personality": "loud, jolly, fearless, quick to hug and quicker to brawl; toasts every enemy he knocks down",
+  "expression": "a huge open-mouthed laugh, eyes bright",
+  "height_cm": 188,
+  "faces": {
+   "happy": "a roaring belly laugh, the chin tipped up, the beard bristling",
+   "serious": "the grin gone flat, the brows down hard, the beard bristling, a low growl",
+   "shocked": "cartoon: the eyes turned to big white circles, the beard puffed out, the jaw dropped"
+  },
+  "poses": {
+   "splash": "feet set wide, the Dane axe planted head-down beside his boots with both fists stacked on the haft end, the fur mantle swept back, leaning in and roaring with laughter at the viewer",
+   "idle": "side-on to the right with his feet set wide, the Dane axe held upright at his side in his right fist, its blade by his head, his left fist loose at his belt, a big grin",
+   "windup": "feet set wide, both fists on the haft, the Dane axe drawn back upright across his body, the blade by his left cheek, roaring",
+   "attack": "stepping in from the left with his feet wide, both hands swinging the Dane axe in a long level arc to the right, the crescent blade at full reach ending inside the box, the fur mantle flying, laughing",
+   "hurt": "rocked back onto his rear foot, the Dane axe held upright before his chest, grimacing through a grin, the mantle pin torn loose, the cross-garters snapped and one trouser leg torn at the knee, the belt still fastened",
+   "victory": "feet apart, the Dane axe planted head-down beside him under his left hand, his right fist punched up to head height, roaring with laughter",
+   "serious": "feet planted wide, the Dane axe gripped upright in both fists in front of him, the blade by his face, the grin gone, glaring right past the blade",
+   "leisure": "standing with his feet apart, the Dane axe leaning upright against his shoulder, one drinking horn of mead raised in a toast at chest height, laughing",
+   "rest": {
+    "pose": "sitting cross-legged on the ground, the Dane axe standing upright against his shoulder, one roast leg of mutton in his fist",
+    "a": "a huge bite off the mutton",
+    "b": "chewing, grinning, grease on his beard"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "standing with his feet apart, the Dane axe slung on his back, splitting one short log standing on end at his feet with a hand axe",
+    "a": "the hand axe drawn up beside his head, the short log whole and standing on end at his feet",
+    "b": "the hand axe struck down, the short log split in two at his feet"
+   }
+  },
+  "_kit": [
+   "Dane axe"
+  ],
+  "_sheet": {
+   "skill": "Two-handed heavy",
+   "class": "Melee",
+   "body": "bara",
+   "archetype_family": "boisterous bruiser",
+   "twist": "Dane-axe reaver who toasts every enemy he knocks down",
+   "clothing_family": "revealing",
+   "clothing_subtype": "wolf-fur mantle over a bare chest",
+   "furry": "none",
+   "work": "athletics",
+   "heritage": "nordic",
+   "skin": "ruddy fair",
+   "look": "a Nordic face: long copper-red hair half-braided back, a full braided copper-red beard, ruddy fair skin with freckles, pale blue eyes, broad high cheekbones, a scar through one brow",
+   "body_note": "broad ruddy freckled chest under thick copper-red chest hair",
+   "dress": "northern",
+   "bulge": "large",
+   "body_hair": "standard"
+  },
+  "_sample": "E-0354 sample spec (runs s1/s2, reviewed by the designer): keep its poses, bring its text in line with the final table row and the current rules (bulge, body_note, body hair, people opener)"
+ },
+ "two-handed-graceful": {
+  "_sheet": {
+   "skill": "Two-handed graceful",
+   "class": "Melee",
+   "body": "lean",
+   "archetype_family": "kuudere",
+   "twist": "sovnya dancer who speaks only to correct your grip and never smiles at a win",
+   "clothing_family": "revealing",
+   "clothing_subtype": "long sheepskin gilet open over a bare chest",
+   "furry": "none",
+   "work": "lore",
+   "heritage": "slavic",
+   "skin": "pale fair",
+   "look": "a Slavic face: straight ash-blond hair cut level at the jaw, clean-shaven, pale fair skin, cool grey eyes, broad high cheekbones, a straight narrow nose",
+   "body_note": "lean pale chest and long pale arms",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Slavic sovnya glaive dancer",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Two-handed graceful",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long white sheepskin gilet hanging open over his bare chest, a narrow berry-red woven belt, loose dove-grey wool trousers tucked into tall black boots, a white fur hat",
+  "gear": "a sovnya: a long Slavic glaive with a curved single-edged blade, held low with easy finesse",
+  "colors": [
+   [
+    "sheepskin white",
+    "#e4dbc7"
+   ],
+   [
+    "dove grey",
+    "#9a9ea6"
+   ],
+   [
+    "berry red",
+    "#a8233a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cold, sparing with words, exact; quietly patient with slow learners",
+  "expression": "a cool, unreadable gaze",
+  "height_cm": 187,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "polearm": {
+  "_sheet": {
+   "skill": "Polearm",
+   "class": "Melee",
+   "body": "bara",
+   "archetype_family": "jaded cynic",
+   "twist": "guardsman of a far southern emperor who served thirty years for the pay and says the empire was overrated",
+   "clothing_family": "armored",
+   "clothing_subtype": "gilded bronze splint cuirass of an old empire",
+   "furry": "none",
+   "work": "leadership",
+   "heritage": "nordic",
+   "skin": "fair, sun-reddened",
+   "look": "a Nordic face: long white-blond hair tied back, a forked white-blond beard, fair sun-reddened skin, ice-blue eyes, a broken nose, broad high cheekbones",
+   "body_note": "fair sun-reddened forearms with a light dusting of blond hair, ringed with gold",
+   "dress": "dragonkin",
+   "bulge": "none",
+   "body_hair": "light"
+  },
+  "name": "Nordic atgeir guardsman",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Polearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a gilded bronze splint cuirass of the old empire with long splinted tassets to the knee, over a crimson silk tunic, a crested bronze helm, embossed bronze bracers, crimson trousers wrapped at the shin, heavy boots",
+  "gear": "an atgeir: a long-hafted spear with a broad hewing blade",
+  "colors": [
+   [
+    "old bronze",
+    "#795b28"
+   ],
+   [
+    "imperial crimson",
+    "#9b1b30"
+   ],
+   [
+    "gilt",
+    "#e6c35a"
+   ]
+  ],
+  "persona": "",
+  "personality": "dry, sardonic, unshakeable; bored by every danger since the palace",
+  "expression": "a bored, half-lidded smirk",
+  "height_cm": 189,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "weapon-and-shield": {
+  "_sheet": {
+   "skill": "Weapon and shield",
+   "class": "Melee",
+   "body": "bear",
+   "archetype_family": "daddy",
+   "twist": "bogatyr who calls every recruit 'little brother' and steps in front of each one at the first volley",
+   "clothing_family": "armored",
+   "clothing_subtype": "bogatyr mail and scale",
+   "furry": "none",
+   "work": "cooking",
+   "heritage": "slavic",
+   "skin": "ruddy fair",
+   "look": "a Slavic face: long white-blond hair, a broad forked white-blond beard, ruddy fair skin, kind grey-blue eyes, broad high cheekbones, a broad nose",
+   "body_note": "massive ruddy forearms and a thick ruddy neck",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Slavic bogatyr shield-father",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Weapon and shield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a pointed steel helm with a mail neck-guard, a long mail shirt under a steel scale chest-piece, a brick-red wool cloak pinned at one shoulder, a sky-blue embroidered belt, red leather boots",
+  "gear": "a broad straight sword and a tall red teardrop shield bossed with iron",
+  "colors": [
+   [
+    "brick red",
+    "#a8322a"
+   ],
+   [
+    "mail steel",
+    "#9aa3ad"
+   ],
+   [
+    "sky blue",
+    "#6fa8d8"
+   ]
+  ],
+  "persona": "",
+  "personality": "warm, slow-spoken, immovable; feeds the company from his own pack",
+  "expression": "a calm, fatherly smile in his beard",
+  "height_cm": 190,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dual-wield": {
+  "_sheet": {
+   "skill": "Dual wield",
+   "class": "Melee",
+   "body": "bara",
+   "archetype_family": "wild barbarian",
+   "twist": "raider who sings the same three lines of a war song in every fight and swears it has a fourth",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "raider harness over a bare chest",
+   "furry": "none",
+   "work": "smithing",
+   "heritage": "nordic",
+   "skin": "fair, wind-burned",
+   "look": "a Nordic face: shaved sides with a long ash-blond braid on top, a short braided beard, fair wind-burned skin, pale green eyes, broad high cheekbones, a hooked nose",
+   "body_note": "broad fair chest and belly under thick ash-blond chest hair, criss-crossed with old scars",
+   "dress": "northern",
+   "bulge": "large",
+   "body_hair": "standard"
+  },
+  "name": "Nordic axe-and-seax raider",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Dual wield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "bare-chested under a harness of crossed leather straps and iron rings, a fur guard over one shoulder, a wide studded belt with nothing hanging from it, fitted dark brown leather trousers, fur-wrapped boots",
+  "gear": "a short Nordic hand axe and a long seax knife",
+  "colors": [
+   [
+    "harness brown",
+    "#5a3a24"
+   ],
+   [
+    "ring iron",
+    "#6d7378"
+   ],
+   [
+    "pine green",
+    "#2f5a3c"
+   ]
+  ],
+  "persona": "",
+  "personality": "wild, merry, tireless; fights grinning and sleeps anywhere",
+  "expression": "a wild, toothy grin",
+  "height_cm": 186,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "single-weapon": {
+  "_sheet": {
+   "skill": "Single weapon",
+   "class": "Melee",
+   "body": "hunk",
+   "archetype_family": "genki",
+   "twist": "Cossack who whistles a dance tune through every duel and makes the loser dance with him after",
+   "clothing_family": "revealing",
+   "clothing_subtype": "Cossack shirt open to the belly",
+   "furry": "none",
+   "work": "artistry",
+   "heritage": "slavic",
+   "skin": "fair",
+   "look": "a Slavic face: a shaved head with one long ash-brown forelock, a long drooping ash-brown moustache, fair skin, laughing grey eyes, broad high cheekbones, a snub nose",
+   "body_note": "fair broad chest with a light trail of ash-brown hair down the middle",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "light"
+  },
+  "name": "Slavic Cossack sabre dancer",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Single weapon",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a loose scarlet shirt unlaced to the belly over his bare chest, a black lambswool hat, wide royal-blue sharovary trousers tucked into tall red boots, a wide woven gold-and-blue belt",
+  "gear": "a curved Cossack shashka sabre with no guard",
+  "colors": [
+   [
+    "scarlet",
+    "#d0312d"
+   ],
+   [
+    "royal blue",
+    "#2850c8"
+   ],
+   [
+    "lambswool black",
+    "#1c1c1e"
+   ]
+  ],
+  "persona": "",
+  "personality": "cheerful, reckless, generous; laughs mid-swing",
+  "expression": "a wide, laughing grin",
+  "height_cm": 184,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unarmed": {
+  "_sheet": {
+   "skill": "Unarmed",
+   "class": "Melee",
+   "body": "bara",
+   "archetype_family": "boisterous bruiser",
+   "twist": "winter fist-fighter who leads his village against the next on the frozen river every year and patches up both sides after",
+   "clothing_family": "revealing",
+   "clothing_subtype": "embroidered shirt hanging open",
+   "furry": "none",
+   "work": "athletics",
+   "heritage": "slavic",
+   "skin": "ruddy fair",
+   "look": "a Slavic face: short strawberry-blond hair, a thick short strawberry-blond beard, ruddy fair skin, small pale blue eyes, broad high cheekbones, a flattened boxer's nose",
+   "body_note": "ruddy broad chest and arms under thick reddish chest hair, scarred knuckles",
+   "dress": "northern",
+   "bulge": "large",
+   "body_hair": "standard"
+  },
+  "name": "Slavic river-ice fist-fighter",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Unarmed",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a white linen shirt embroidered red at the collar, hanging open over his bare chest, a red woven sash knotted at the side, fitted charcoal wool trousers tucked into black boots, leather wraps on his hands",
+  "gear": "bare fists in leather wraps",
+  "colors": [
+   [
+    "linen white",
+    "#efe9dc"
+   ],
+   [
+    "embroidery red",
+    "#e50c1b"
+   ],
+   [
+    "charcoal wool",
+    "#2e2f33"
+   ]
+  ],
+  "persona": "",
+  "personality": "rowdy, warm, thick-skinned; holds no grudge past sundown",
+  "expression": "a split-lip grin, fists raised",
+  "height_cm": 185,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "beast-form": {
+  "_sheet": {
+   "skill": "Beast form",
+   "class": "Melee",
+   "body": "bara",
+   "archetype_family": "wild barbarian",
+   "twist": "bear-shirt warrior who lets the bear out on purpose and has to be coaxed back with honey",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "bear-claw necklace, fur armbands and loincloth",
+   "furry": "none",
+   "work": "survival",
+   "heritage": "nordic",
+   "skin": "pale fair",
+   "look": "a Nordic face: wild flame-red hair and a thick flame-red beard, pale fair skin, pale blue eyes ringed dark, broad high cheekbones, a heavy brow",
+   "body_note": "pale chest and belly under thick red body hair, painted with black claw marks",
+   "dress": "wolfkin",
+   "bulge": "large",
+   "body_hair": "standard"
+  },
+  "name": "Nordic bear-shirt berserker",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Beast form",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "bear claws on a thong round his neck, shaggy bear-fur armbands, black claw marks painted down his bare chest, a short fur-trimmed leather loincloth on a wide belt, bear-fur shin wraps, barefoot",
+  "gear": "no weapon: bare fists",
+  "colors": [
+   [
+    "bear brown",
+    "#5e3d26"
+   ],
+   [
+    "war-paint black",
+    "#18181a"
+   ],
+   [
+    "honey amber",
+    "#daa583"
+   ]
+  ],
+  "persona": "",
+  "personality": "silent before, roaring during, sheepish after",
+  "expression": "a wild snarl, teeth bared",
+  "height_cm": 190,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  },
+  "transform": "a huge upright bear-beast: a massive heavy-muscled build in a thick brown pelt, a pale scarred muzzle, long black claws, the black painted claw marks glowing on its chest, eyes burning amber"
+ },
+ "unorthodox-melee": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Melee",
+   "body": "musclegut",
+   "archetype_family": "genki",
+   "twist": "longship bosun who swings the ship's anchor like a club and still calls the rowing stroke mid-fight",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "longship crew smock (workwear)",
+   "furry": "none",
+   "work": "crafting",
+   "heritage": "nordic",
+   "skin": "ruddy fair",
+   "look": "a Nordic face: a shaggy strawberry-blond mane, a big bushy strawberry-blond beard, ruddy fair skin, twinkling blue eyes, broad high cheekbones, a red-tipped nose",
+   "body_note": "ruddy round belly and broad chest with a light dusting of chest hair, tattooed forearms",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "light"
+  },
+  "name": "Nordic longship anchor bosun",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short sleeveless navy-and-cream striped wool smock stretched over his broad chest and round belly, a cherry-red neckerchief, tight tarred canvas trousers rolled at the calf, bare feet",
+  "gear": "a heavy iron ship's anchor swung by its shank like a hooked war club",
+  "colors": [
+   [
+    "navy stripe",
+    "#202d6f"
+   ],
+   [
+    "sail white",
+    "#f0eeeb"
+   ],
+   [
+    "cherry red",
+    "#ec1379"
+   ]
+  ],
+  "persona": "",
+  "personality": "loud, jolly, rowdy; keeps the whole line moving in time",
+  "expression": "a huge open-mouthed laugh",
+  "height_cm": 184,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "bow": {
+  "_sheet": {
+   "skill": "Bow",
+   "class": "Ranged",
+   "body": "hunk",
+   "archetype_family": "cool guy",
+   "twist": "hunter who traded a winter of furs for an elven coat and still won't say what else he paid",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "fitted elven hunting coat",
+   "furry": "none",
+   "work": "survival",
+   "heritage": "nordic",
+   "skin": "fair",
+   "look": "a Nordic face: long platinum-blond hair loose to the shoulders, clean-shaven, fair skin, pale ice-blue eyes, broad high cheekbones, a long straight nose",
+   "body_note": "fair throat and lean fair forearms",
+   "dress": "elven",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Nordic elf-coat ski hunter",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Bow",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted amethyst-purple elven hunting coat with leaf-shaped silver clasps closed to the throat, a short hooded mantle, a silver-buckled belt, tight grey leather trousers, soft knee-high boots",
+  "gear": "a short birch-and-sinew hunting bow and a quiver of white-fletched arrows",
+  "colors": [
+   [
+    "coat amethyst",
+    "#8a4fbf"
+   ],
+   [
+    "leaf silver",
+    "#c9d1d6"
+   ],
+   [
+    "frost white",
+    "#eef3f5"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, quiet, amused; never hurries a shot",
+  "expression": "a cool, faint half-smile",
+  "height_cm": 185,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crossbow": {
+  "_sheet": {
+   "skill": "Crossbow",
+   "class": "Ranged",
+   "body": "bear",
+   "archetype_family": "gentle giant",
+   "twist": "forest warden who shoots poachers' bowstrings in half and has never once shot a poacher",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "long belted sheepskin coat",
+   "furry": "none",
+   "work": "nature",
+   "heritage": "slavic",
+   "skin": "ruddy fair",
+   "look": "a Slavic face: a mop of copper hair under a fox-fur hat, a full copper beard, ruddy fair skin, gentle green eyes, broad high cheekbones, a wide nose",
+   "body_note": "big ruddy hands and a thick ruddy neck",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Slavic forest-warden crossbowman",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Crossbow",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long belted sheepskin coat, tan side out with the fleece turned in, a red fox-fur hat, thick brown wool trousers, grey felt boots",
+  "gear": "a heavy stirrup crossbow with a carved birch stock",
+  "colors": [
+   [
+    "sheepskin tan",
+    "#c8a878"
+   ],
+   [
+    "fox red",
+    "#c4561c"
+   ],
+   [
+    "felt grey",
+    "#5f6670"
+   ]
+  ],
+  "persona": "",
+  "personality": "slow, gentle, patient; scolds poachers like a grandmother",
+  "expression": "a mild, patient frown",
+  "height_cm": 189,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "throwing": {
+  "_sheet": {
+   "skill": "Throwing",
+   "class": "Ranged",
+   "body": "bara",
+   "archetype_family": "hot-blooded hero",
+   "twist": "hammer-thrower who hurls both hammers at the first foe he sees and charges in unarmed to fetch them",
+   "clothing_family": "skintight",
+   "clothing_subtype": "sleeveless knitted jerkin and leggings",
+   "furry": "none",
+   "work": "mining",
+   "heritage": "nordic",
+   "skin": "fair, wind-reddened",
+   "look": "a Nordic face: thick ice-blond hair in two braids, a braided ice-blond beard, fair wind-reddened skin, bright blue eyes, broad high cheekbones, a square jaw",
+   "body_note": "huge fair arms bulging from the sleeveless knit",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Nordic twin-hammer thrower",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Throwing",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skintight sleeveless deep-blue knitted wool jerkin clinging to his huge chest, rawhide bracers, a belt with two hammer loops, skintight grey wool leggings cross-gartered with rawhide, fur boots",
+  "gear": "a pair of short-hafted iron throwing hammers",
+  "colors": [
+   [
+    "deep blue knit",
+    "#23407a"
+   ],
+   [
+    "rawhide",
+    "#b08a5a"
+   ],
+   [
+    "leggings grey",
+    "#9a9c9e"
+   ]
+  ],
+  "persona": "",
+  "personality": "eager, hot-headed, fearless; always first through the gap",
+  "expression": "a fierce, eager shout",
+  "height_cm": 187,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "mining",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "firearm": {
+  "_sheet": {
+   "skill": "Firearm",
+   "class": "Ranged",
+   "body": "hunk",
+   "archetype_family": "stoic warrior",
+   "twist": "strelets musketeer who has stood in the same front rank for twenty winters and fires exactly one shot per attacker",
+   "clothing_family": "military",
+   "clothing_subtype": "strelets kaftan buttoned to the knee (guard musketeer)",
+   "furry": "none",
+   "work": "mining",
+   "heritage": "slavic",
+   "skin": "pale fair",
+   "look": "a Slavic face: cropped ash-blond hair, a neat ash-blond beard, pale fair skin, narrowed grey eyes, broad high cheekbones, a straight nose",
+   "body_note": "pale broad wrists and neck above the buttoned collar",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Slavic strelets sharpshooter",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Firearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long raspberry-red strelets kaftan buttoned from throat to knee, a fur-trimmed red cap, a bandolier of wooden powder flasks, a mustard-yellow sash, yellow leather boots",
+  "gear": "a long matchlock musket resting on a crescent-bladed berdysh axe",
+  "colors": [
+   [
+    "raspberry",
+    "#a8235a"
+   ],
+   [
+    "mustard yellow",
+    "#d9a822"
+   ],
+   [
+    "cap fur",
+    "#6b4a32"
+   ]
+  ],
+  "persona": "",
+  "personality": "patient, unmoved, dutiful; counts the enemy out loud",
+  "expression": "a narrow, steady aiming squint",
+  "height_cm": 186,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "mining",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-ranged": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Ranged",
+   "body": "bara",
+   "archetype_family": "bishop cynic",
+   "twist": "steppe rider who lost his herd to a lord's tax and now brings down tax collectors' horses with bolas",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "ragged",
+   "furry": "none",
+   "work": "animal-handling",
+   "heritage": "slavic",
+   "skin": "fair, weathered",
+   "look": "a Slavic face: long strawberry-blond hair tied back, a short strawberry-blond beard, fair weathered skin, sharp pale green eyes, broad high cheekbones, a narrow scarred nose",
+   "body_note": "broad weathered fair chest under thick reddish chest hair",
+   "dress": "northern",
+   "bulge": "large",
+   "body_hair": "standard"
+  },
+  "name": "Slavic steppe bolas hunter",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "bare-chested under a short frayed hide shoulder cape torn ragged at the hem from years on the run, a plain wide hide belt, tight felt riding trousers tucked into soft felt boots, leather forearm guards",
+  "gear": "a set of three-weighted leather bolas, more coiled on his belt",
+  "colors": [
+   [
+    "steppe felt",
+    "#c9b28a"
+   ],
+   [
+    "horse brown",
+    "#5a3a24"
+   ],
+   [
+    "sky turquoise",
+    "#3aa0a8"
+   ]
+  ],
+  "persona": "",
+  "personality": "taciturn, sour, sharp-eyed; secretly feeds every stray foal",
+  "expression": "a cold, sideways sneer",
+  "height_cm": 186,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "fire-magic": {
+  "_sheet": {
+   "skill": "Fire",
+   "class": "Magic",
+   "body": "bara",
+   "archetype_family": "lazy slacker",
+   "twist": "stove-sleeper who lay thirty years on a warm stove, got up to burn out the raiders, and now wants to lie down again",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "long belted shirt-tunic and sheepskin vest",
+   "furry": "none",
+   "work": "cooking",
+   "heritage": "slavic",
+   "skin": "ruddy fair",
+   "look": "a Slavic face: tousled ice-blond hair, a big unkempt ice-blond beard, ruddy fair skin, sleepy blue eyes, broad high cheekbones, a broad nose",
+   "body_note": "ruddy thick forearms with a light dusting of ice-blond hair",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "light"
+  },
+  "name": "Slavic stove-sleeper fire-mage",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Fire",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long ember-orange linen shirt belted with a cord, a cream sheepskin vest, loose grey trousers, birch-bark shoes and leg wraps",
+  "gear": "a blackened oven poker with flames curling off its tip",
+  "colors": [
+   [
+    "ember orange",
+    "#d9692a"
+   ],
+   [
+    "sheepskin cream",
+    "#dac79b"
+   ],
+   [
+    "bark brown",
+    "#7a5a3a"
+   ]
+  ],
+  "persona": "",
+  "personality": "drowsy, slow, mild; terrifying once he is finally awake",
+  "expression": "a heavy-lidded, sleepy yawn",
+  "height_cm": 189,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "frost-magic": {
+  "_sheet": {
+   "skill": "Frost",
+   "class": "Magic",
+   "body": "bara",
+   "archetype_family": "tsundere",
+   "twist": "frozen-hearted jarl who swears he hates the stray kitten he keeps warm under his mantle",
+   "clothing_family": "armored",
+   "clothing_subtype": "frost-rimed knightly plate with fur mantle",
+   "furry": "none",
+   "work": "leadership",
+   "heritage": "nordic",
+   "skin": "pale fair",
+   "look": "a Nordic face: long silver-blond hair, a short silver-blond beard, pale fair skin, cold pale blue eyes, broad high cheekbones, a proud straight nose",
+   "body_note": "pale broad neck and jaw above the frost-rimed plate",
+   "dress": "western",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Nordic ice jarl",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Frost",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "frost-rimed steel plate in the knightly style: a breastplate moulded to his huge chest, layered pauldrons, gauntlets, a heavy white fur mantle, tight navy leather breeches, steel greaves over fur-lined boots",
+  "gear": "a frost-rimed rune staff topped with a jagged ice crystal",
+  "colors": [
+   [
+    "navy",
+    "#14244e"
+   ],
+   [
+    "frosted steel",
+    "#c3ccd4"
+   ],
+   [
+    "snow white",
+    "#f0f0f3"
+   ]
+  ],
+  "persona": "",
+  "personality": "gruff, cold-spoken, proud; soft underneath and caught at it",
+  "expression": "a cold glare that keeps slipping at the corners",
+  "height_cm": 186,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "lightning-magic": {
+  "_sheet": {
+   "skill": "Lightning",
+   "class": "Magic",
+   "body": "bara",
+   "archetype_family": "genki",
+   "twist": "storm-caller who wakes the camp every dawn by ringing the bell with a lightning bolt, whooping",
+   "clothing_family": "skintight",
+   "clothing_subtype": "wrap top and leggings",
+   "furry": "none",
+   "work": "smithing",
+   "heritage": "nordic",
+   "skin": "fair, freckled",
+   "look": "a Nordic face: a wild mane of copper hair, a short copper beard, fair freckled skin, bright green eyes, broad high cheekbones, a wide grin-creased mouth",
+   "body_note": "huge fair freckled arms with a light dusting of copper hair",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "light"
+  },
+  "name": "Nordic storm-caller",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Lightning",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skintight storm-blue sleeveless wrap top crossed over his huge chest and traced with copper rune lines, copper rings on both huge arms, a wide copper-buckled belt, skintight storm-blue leggings traced with copper runes, soft grey boots",
+  "gear": "a copper-banded oak staff crackling with lightning",
+  "colors": [
+   [
+    "storm blue",
+    "#2f4d8a"
+   ],
+   [
+    "copper",
+    "#b8692f"
+   ],
+   [
+    "spark amber",
+    "#e0a43a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cheerful, loud, energetic; the camp's unwanted alarm",
+  "expression": "a huge beaming grin, cheeks flushed",
+  "height_cm": 182,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dark-magic": {
+  "_sheet": {
+   "skill": "Dark",
+   "class": "Magic",
+   "body": "mature",
+   "archetype_family": "sadistic villain",
+   "twist": "deathless sorcerer who keeps his heart in a locked iron box and laughs when you stab him",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "fitted black velvet kaftan with sable hat",
+   "furry": "none",
+   "work": "intimidation",
+   "heritage": "slavic",
+   "skin": "pale",
+   "look": "a Slavic face: long straight platinum hair, a pointed silver beard, pale bloodless skin, icy grey eyes, sharp high cheekbones, a long thin nose",
+   "body_note": "pale long-fingered hands heavy with rings",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Slavic deathless sorcerer",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Dark",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted ankle-length black velvet kaftan closed with silver frogging from throat to hem, a blood-dark sash, a tall sable hat, black gloves, black boots with silver heels",
+  "gear": "a small locked iron box in one hand, black frost-smoke curling from the other",
+  "colors": [
+   [
+    "jet black",
+    "#2c2c31"
+   ],
+   [
+    "button silver",
+    "#c0c6cc"
+   ],
+   [
+    "blood wine",
+    "#4a1020"
+   ]
+  ],
+  "persona": "",
+  "personality": "cold, mocking, patient; savours fear",
+  "expression": "a thin, amused smile, eyes half-lidded",
+  "height_cm": 184,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "elemental-magic": {
+  "_sheet": {
+   "skill": "Elemental",
+   "class": "Magic",
+   "body": "musclegut",
+   "archetype_family": "heartless sellsword",
+   "twist": "weather-worker who keeps a ledger of every storm he has sold and has never once given a refund",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "hooded sealskin cloak over a wool tunic",
+   "furry": "none",
+   "work": "negotiation",
+   "heritage": "nordic",
+   "skin": "ruddy fair",
+   "look": "a Nordic face: thinning ash-blond hair, a big braided ash-blond beard with iron rings, ruddy fair skin, shrewd pale blue eyes, broad high cheekbones, a fleshy nose",
+   "body_note": "ruddy round belly and thick forearms, a light trail of blond hair down the belly",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "light"
+  },
+  "name": "Nordic storm-for-hire",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Elemental",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a hooded grey sealskin cloak over a knee-length slate-blue wool tunic, a belt pouch of knotted cords, thick wool trousers, sealskin boots",
+  "gear": "a crooked whalebone staff, fire, frost, wind and stone spinning round its tip",
+  "colors": [
+   [
+    "sealskin grey",
+    "#5f6366"
+   ],
+   [
+    "slate blue",
+    "#4d6a8c"
+   ],
+   [
+    "rune amber",
+    "#d99b30"
+   ]
+  ],
+  "persona": "",
+  "personality": "shrewd, cheerful, shameless; always paid up front",
+  "expression": "a sly, satisfied grin",
+  "height_cm": 183,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "blood-magic": {
+  "_sheet": {
+   "skill": "Blood",
+   "class": "Magic",
+   "body": "bara",
+   "archetype_family": "loyal retainer",
+   "twist": "blood-brother who has sworn blood oaths with half the company and remembers every name",
+   "clothing_family": "revealing",
+   "clothing_subtype": "orcish iron vambraces and war belt over a bare chest",
+   "furry": "none",
+   "work": "doctor",
+   "heritage": "nordic",
+   "skin": "fair, ruddy",
+   "look": "a Nordic face: long dark-copper hair braided on one side, a short copper beard, fair ruddy skin, steady grey eyes, broad high cheekbones, a scarred lip",
+   "body_note": "broad fair chest under thick copper chest hair, palms crossed with oath-cut scars",
+   "dress": "orcish",
+   "bulge": "large",
+   "body_hair": "standard"
+  },
+  "name": "Nordic blood-brother",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Blood",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a heavy orc-forged war belt of overlapping iron plates, iron-spiked vambraces to the elbow, a necklace of iron oath-rings over his bare chest, fitted black leather trousers, iron-shod boots",
+  "gear": "a curved iron knife, his blood rising off the cut into a whipping crimson rope",
+  "colors": [
+   [
+    "black iron",
+    "#2a2d31"
+   ],
+   [
+    "oath red",
+    "#8a163e"
+   ],
+   [
+    "bone",
+    "#e0d6bc"
+   ]
+  ],
+  "persona": "",
+  "personality": "loyal, intense, warm; takes every oath to the grave",
+  "expression": "a fierce, earnest stare",
+  "height_cm": 186,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-magic": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Magic",
+   "body": "bear",
+   "archetype_family": "daddy",
+   "twist": "fisherman who unties one knot for a breeze, two for a gale, and the third only when someone hurts his crew",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "cable-knit fisherman's sweater",
+   "furry": "none",
+   "work": "crafting",
+   "heritage": "nordic",
+   "skin": "ruddy, weathered",
+   "look": "a Nordic face: short grey-shot red hair under a knit cap, a grey-shot red beard, ruddy weathered skin, crinkled pale blue eyes, broad high cheekbones, a bulbous nose",
+   "body_note": "huge ruddy hands and thick ruddy wrists",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Nordic wind-knot fisherman",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a thick cream cable-knit wool sweater stretched over his broad chest and belly, a red knit cap, oiled brown canvas trousers, sealskin boots",
+  "gear": "knot magic: a long knotted rope, wind howling out of each knot he unties",
+  "colors": [
+   [
+    "knit cream",
+    "#efe4c4"
+   ],
+   [
+    "cap red",
+    "#c41e62"
+   ],
+   [
+    "oilcloth brown",
+    "#6b5236"
+   ]
+  ],
+  "persona": "",
+  "personality": "warm, gruff, steady; calls the whole company 'lads'",
+  "expression": "a crinkle-eyed, fatherly smile",
+  "height_cm": 188,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "fae": {
+  "_sheet": {
+   "skill": "Fae",
+   "class": "Spirit",
+   "body": "hunk",
+   "archetype_family": "sly rogue",
+   "twist": "card cheat who wins every game against the hidden folk and is running out of hills to hide in",
+   "clothing_family": "revealing",
+   "clothing_subtype": "cropped leaf-silk jacket over a bare chest",
+   "furry": "none",
+   "work": "roguery",
+   "heritage": "nordic",
+   "skin": "fair",
+   "look": "a Nordic face: tousled platinum hair with one thin braid, light stubble, fair skin, mischievous grey-green eyes, broad high cheekbones, a sharp chin",
+   "body_note": "fair lean-muscled chest bare under the open leaf jacket",
+   "dress": "elven",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Nordic hidden-folk card cheat",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Fae",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a cropped elven jacket of overlapping leaf-green silk leaves, open over his bare chest and abs, silver leaf cuffs, a toadstool-red silk sash knotted at the side, fitted dark grey trousers, silver-tipped boots",
+  "gear": "a deck of glowing fae cards, will-o'-wisps swirling round his hand",
+  "colors": [
+   [
+    "leaf green",
+    "#4a8a3a"
+   ],
+   [
+    "moonsilver",
+    "#d6dde2"
+   ],
+   [
+    "toadstool red",
+    "#b0483c"
+   ]
+  ],
+  "persona": "",
+  "personality": "sly, charming, quick; never pays a debt on time",
+  "expression": "a sly, sidelong grin",
+  "height_cm": 183,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "holy": {
+  "_sheet": {
+   "skill": "Holy",
+   "class": "Spirit",
+   "body": "hunk",
+   "archetype_family": "stoic warrior",
+   "twist": "dawn-warden who stands the long winter night with a lantern of holy light and has never let it gutter",
+   "clothing_family": "armored",
+   "clothing_subtype": "white brigandine over mail",
+   "furry": "none",
+   "work": "doctor",
+   "heritage": "nordic",
+   "skin": "pale fair",
+   "look": "a Nordic face: short ice-blond hair, a close-trimmed ice-blond beard, pale fair skin, calm blue eyes, broad high cheekbones, a straight nose",
+   "body_note": "pale fair throat and strong jaw above the bevor",
+   "dress": "western",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Nordic dawn-warden",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Holy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a white leather brigandine studded with gilt rivets over a mail shirt, a steel bevor, steel gauntlets, a short saffron cape, white leather boots",
+  "gear": "a heavy war lantern blazing with white holy light and a short flanged mace",
+  "colors": [
+   [
+    "brigandine white",
+    "#eef0f2"
+   ],
+   [
+    "rivet gilt",
+    "#e3b74a"
+   ],
+   [
+    "cape saffron",
+    "#f4b400"
+   ]
+  ],
+  "persona": "",
+  "personality": "quiet, steadfast, kind; speaks as if each word costs",
+  "expression": "a calm, steady gaze",
+  "height_cm": 187,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "spirit-nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Spirit",
+   "body": "bara",
+   "archetype_family": "wild barbarian",
+   "twist": "shaman whose spirit ravens bring him every rumour on the field before it happens",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open feathered hide coat",
+   "furry": "none",
+   "work": "lore",
+   "heritage": "nordic",
+   "skin": "fair",
+   "look": "a Nordic face: long ash-blond hair with black feathers braided in, a forked ash-blond beard, fair skin, pale grey eyes, broad high cheekbones, a hooked nose",
+   "body_note": "broad fair chest under thick ash-blond chest hair, ochre handprints on his arms",
+   "dress": "wolfkin",
+   "bulge": "large",
+   "body_hair": "standard"
+  },
+  "name": "Nordic raven-spirit shaman",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "an open hide coat fringed with black raven feathers over his bare chest, bone-bead necklaces, tight hide trousers, ochre handprints on his arms, wrapped shins",
+  "gear": "a carved staff topped with a raven skull, a pair of ghostly spirit ravens wheeling round him",
+  "colors": [
+   [
+    "raven blue-black",
+    "#22283a"
+   ],
+   [
+    "ochre",
+    "#c29e2c"
+   ],
+   [
+    "bone",
+    "#e8dfc8"
+   ]
+  ],
+  "persona": "",
+  "personality": "fierce, proud, earthy; laughs from the belly",
+  "expression": "a fierce, open-mouthed grin",
+  "height_cm": 187,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "faith": {
+  "_sheet": {
+   "skill": "Faith",
+   "class": "Spirit",
+   "body": "bear",
+   "archetype_family": "zealot",
+   "twist": "last knight of a vanished order, who has walked nine winters to find another brother and asks every stranger for the order's watchword",
+   "clothing_family": "armored",
+   "clothing_subtype": "long mail hauberk and vow-cords",
+   "furry": "none",
+   "work": "lore",
+   "heritage": "slavic",
+   "skin": "fair",
+   "look": "a Slavic face: long grey-streaked flaxen hair, a long flaxen beard to the chest, fair skin, deep-set grey eyes, broad high cheekbones, a heavy brow",
+   "body_note": "broad fair forearms with a light dusting of flaxen hair, bound in vow-cords",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "light"
+  },
+  "name": "Slavic silent vow-knight",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Faith",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long mail hauberk under a plain undyed linen surcoat, knotted blue vow-cords wound round both forearms, a wide leather belt, iron-shod boots",
+  "gear": "a heavy iron-bound songbook on a chain and a long-hafted war hammer, the pages glowing as he sings",
+  "colors": [
+   [
+    "mail grey",
+    "#8f969c"
+   ],
+   [
+    "vow-cord blue",
+    "#2a4a8a"
+   ],
+   [
+    "undyed linen",
+    "#d9d0b8"
+   ]
+  ],
+  "persona": "",
+  "personality": "solemn, fervent, gentle with the weak",
+  "expression": "a calm, fervent stare, lips sealed",
+  "height_cm": 189,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "draconic": {
+  "_sheet": {
+   "skill": "Draconic",
+   "class": "Spirit",
+   "body": "bara",
+   "archetype_family": "hot-blooded hero",
+   "twist": "dragon-slayer who tasted the dragon's heart and now hears it grumbling advice in his chest",
+   "clothing_family": "revealing",
+   "clothing_subtype": "dragon-scale cloak over a bare chest",
+   "furry": "none",
+   "work": "survival",
+   "heritage": "nordic",
+   "skin": "fair, ruddy",
+   "look": "a Nordic face: thick strawberry-red hair swept back, a short strawberry-red beard, fair ruddy skin, eyes ringed with dragon-gold, broad high cheekbones, a square jaw",
+   "body_note": "broad ruddy chest under thick red-gold chest hair, a scar of green scales over the heart",
+   "dress": "northern",
+   "bulge": "large",
+   "body_hair": "standard"
+  },
+  "name": "Nordic dragon-heart slayer",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Draconic",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short cloak of green dragon scales over his bare chest, a gold arm ring, a wide belt with nothing hanging from it, fitted dark green leather trousers, tall boots",
+  "gear": "a broad sword, a small green dragon spirit curling out of the scar on his chest",
+  "colors": [
+   [
+    "dragon green",
+    "#2f6b3a"
+   ],
+   [
+    "arm-ring gold",
+    "#d9b055"
+   ],
+   [
+    "leather black-green",
+    "#1f2a22"
+   ]
+  ],
+  "persona": "",
+  "personality": "brash, brave, a little haunted; argues with himself mid-fight",
+  "expression": "a fierce, defiant grin",
+  "height_cm": 188,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-companion": {
+  "_sheet": {
+   "skill": "Animal companion",
+   "class": "Spirit",
+   "body": "hunk",
+   "archetype_family": "stoic warrior",
+   "twist": "silent trapper whose lynx does the talking: it hisses at liars and he believes it",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "fitted felt coat with lynx collar",
+   "furry": "none",
+   "work": "animal-handling",
+   "heritage": "slavic",
+   "skin": "fair",
+   "look": "a Slavic face: shoulder-length ash-brown hair, a short ash-brown beard, fair skin, pale amber-grey eyes, broad high cheekbones, a narrow nose",
+   "body_note": "fair broad wrists and a thick fair neck",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Slavic lynx trapper",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Animal companion",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted grey felt coat with a tawny lynx-fur collar, buttoned to the chest, a wide leather belt, fitted dark trousers, fur boots",
+  "gear": "a coiled snare cord on his belt, and a big grey lynx companion with tufted ears at his side",
+  "colors": [
+   [
+    "felt grey",
+    "#8a8a86"
+   ],
+   [
+    "lynx tawny",
+    "#c29a6a"
+   ],
+   [
+    "pine black",
+    "#1e2a24"
+   ]
+  ],
+  "persona": "",
+  "personality": "taciturn, watchful, dry",
+  "expression": "a flat, watchful stare",
+  "height_cm": 185,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-spirit": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Spirit",
+   "body": "musclegut",
+   "archetype_family": "daddy",
+   "twist": "carver whose painted nesting doll holds five generations of grandmothers' ghosts, and he does what they tell him",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "embroidered smock shirt and felt vest",
+   "furry": "none",
+   "work": "tailoring",
+   "heritage": "slavic",
+   "skin": "ruddy fair, freckled",
+   "look": "a Slavic face: short copper hair, a round copper beard, ruddy fair skin with freckles, warm green eyes, broad high cheekbones, a snub nose",
+   "body_note": "ruddy round belly and freckled forearms",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Slavic nesting-doll carver",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long white smock shirt embroidered with red poppies and belted with a cord, a dark green felt vest, loose blue trousers, bast shoes",
+  "gear": "a painted wooden nesting doll, pale grandmother ghosts rising from each opened layer",
+  "colors": [
+   [
+    "poppy red",
+    "#d0385e"
+   ],
+   [
+    "smock white",
+    "#f2ede2"
+   ],
+   [
+    "vest green",
+    "#2f5a3a"
+   ]
+  ],
+  "persona": "",
+  "personality": "fond, harried, obedient to his grandmothers",
+  "expression": "a sheepish, fond smile",
+  "height_cm": 182,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Work",
+   "body": "bear",
+   "archetype_family": "innocent sweetheart",
+   "twist": "carefree hermit who lives in a hollow oak and invites every passing soldier in for honey cakes",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "leaf wrap kilt",
+   "furry": "none",
+   "work": "nature",
+   "heritage": "slavic",
+   "skin": "ruddy fair",
+   "look": "a Slavic face: long tangled flaxen hair with leaves in it, a wild flaxen beard, ruddy fair skin, bright blue eyes, broad high cheekbones, a broad nose",
+   "body_note": "huge ruddy chest and belly under thick flaxen body hair",
+   "dress": "elven",
+   "bulge": "none",
+   "body_hair": "standard"
+  },
+  "name": "Slavic hollow-oak hermit",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "bare-chested, a short elven-woven bark-and-leaf wrap kilt tied at the hips with a chartreuse vine belt, chartreuse vines wrapped round his forearms and calves, barefoot",
+  "gear": "a gnarled oak staff sprouting chartreuse leaves and honey-gold blossoms",
+  "colors": [
+   [
+    "bark brown",
+    "#6a3d27"
+   ],
+   [
+    "chartreuse",
+    "#9fc131"
+   ],
+   [
+    "honey gold",
+    "#f3ab41"
+   ]
+  ],
+  "persona": "",
+  "personality": "carefree, sweet, trusting; feeds anyone who knocks",
+  "expression": "a big carefree, sunny smile",
+  "height_cm": 186,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "athletics": {
+  "_sheet": {
+   "skill": "Athletics",
+   "class": "Work",
+   "body": "bara",
+   "archetype_family": "boisterous bruiser",
+   "twist": "stone-lifter who carries the heaviest stone in the valley round the market every year and bets his beard he can do it twice",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "iron-studded lifting belt and fitted trousers",
+   "furry": "none",
+   "work": "athletics",
+   "heritage": "nordic",
+   "skin": "fair, ruddy",
+   "look": "a Nordic face: a shaved head, a huge flame-red beard in two braids, fair ruddy skin, small bright blue eyes, broad high cheekbones, a thick neck",
+   "body_note": "huge fair chest and belly under thick flame-red chest hair, sweat-sheened",
+   "dress": "orcish",
+   "bulge": "large",
+   "body_hair": "standard"
+  },
+  "name": "Nordic lifting-stone champion",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Athletics",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "bare-chested, a wide iron-studded orc-style lifting belt with nothing hanging from it, iron trophy rings braided into his beard, fitted rust-red wool trousers, leather wrist wraps, barefoot",
+  "gear": "a huge round lifting stone",
+  "colors": [
+   [
+    "rust red",
+    "#8f3b1b"
+   ],
+   [
+    "stud iron",
+    "#55595d"
+   ],
+   [
+    "granite",
+    "#a6a49c"
+   ]
+  ],
+  "persona": "",
+  "personality": "boastful, warm, loud; cheers the man who beats him",
+  "expression": "a straining, red-faced grin",
+  "height_cm": 189,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "mining": {
+  "_sheet": {
+   "skill": "Mining",
+   "class": "Work",
+   "body": "bara",
+   "archetype_family": "jaded cynic",
+   "twist": "convict who served his sentence in the salt mine and stayed on for the wages, because nobody else will pay him",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "miner's bib overalls (workwear)",
+   "furry": "none",
+   "work": "mining",
+   "heritage": "slavic",
+   "skin": "pale fair",
+   "look": "a Slavic face: cropped ash-blond hair, heavy stubble, pale fair skin dusted with salt, tired grey eyes, broad high cheekbones, a crooked nose",
+   "body_note": "pale broad chest with a light dusting of ash-blond hair, salt-dusted",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "light"
+  },
+  "name": "Slavic salt-mine veteran",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Mining",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a low-cut sleeveless grey wool undershirt under salt-white canvas bib overalls, black braces, heavy boots, a brass lamp on his belt",
+  "gear": "a short-hafted salt pick and a brass miner's lamp",
+  "colors": [
+   [
+    "salt white",
+    "#e4e2da"
+   ],
+   [
+    "undershirt grey",
+    "#7c8084"
+   ],
+   [
+    "lamp brass",
+    "#a28238"
+   ]
+  ],
+  "persona": "",
+  "personality": "dry, tired, unbreakable",
+  "expression": "a tired, deadpan stare",
+  "height_cm": 185,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "mining",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "cooking": {
+  "_sheet": {
+   "skill": "Cooking",
+   "class": "Work",
+   "body": "musclegut",
+   "archetype_family": "daddy",
+   "twist": "cook who won't let anyone leave his table hungry or sober, enemies included",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "snug quilted cook's jacket (service)",
+   "furry": "none",
+   "work": "cooking",
+   "heritage": "slavic",
+   "skin": "ruddy fair",
+   "look": "a Slavic face: curly strawberry-blond hair, a thick curly strawberry-blond beard, ruddy fair skin, merry blue eyes, broad high cheekbones, round cheeks",
+   "body_note": "ruddy round belly and big forearms with a light dusting of reddish hair",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "light"
+  },
+  "name": "Slavic feast-table cook",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Cooking",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a snug cornflower-blue quilted cook's jacket buttoned over his belly, a white embroidered collar, a long white linen apron, fitted dark trousers, felt boots",
+  "gear": "a huge ladle and a steaming pot of dumplings",
+  "colors": [
+   [
+    "cornflower",
+    "#6488d8"
+   ],
+   [
+    "apron white",
+    "#e2ddc9"
+   ],
+   [
+    "honey",
+    "#d99b30"
+   ]
+  ],
+  "persona": "",
+  "personality": "hearty, bossy, generous",
+  "expression": "a beaming, ruddy grin",
+  "height_cm": 183,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crafting": {
+  "_sheet": {
+   "skill": "Crafting",
+   "class": "Work",
+   "body": "hunk",
+   "archetype_family": "stoic warrior",
+   "twist": "shipwright who carves a dragon prow for every ship and shows it to no one until the launch",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "fitted sleeveless work tunic",
+   "furry": "none",
+   "work": "crafting",
+   "heritage": "nordic",
+   "skin": "fair",
+   "look": "a Nordic face: long ash-blond hair tied in a knot, a short ash-blond beard, fair skin, steady blue eyes, broad high cheekbones, a long straight nose",
+   "body_note": "broad fair shoulders and thick fair arms dusted with sawdust",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Nordic dragon-prow shipwright",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Crafting",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted sleeveless moss-green wool work tunic laced at the sides, a leather tool belt, tight brown wool trousers, wrapped shins",
+  "gear": "a bearded shipwright's axe and a half-carved dragon-head prow",
+  "colors": [
+   [
+    "moss",
+    "#6c7d36"
+   ],
+   [
+    "oak brown",
+    "#8a6440"
+   ],
+   [
+    "pitch black",
+    "#1a1a1c"
+   ]
+  ],
+  "persona": "",
+  "personality": "patient, silent, exacting",
+  "expression": "a quiet, focused frown",
+  "height_cm": 188,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "tailoring": {
+  "_sheet": {
+   "skill": "Tailoring",
+   "class": "Work",
+   "body": "hunk",
+   "archetype_family": "narcissist",
+   "twist": "tailor who models every coat himself and refuses to sell one to a man who would wear it worse",
+   "clothing_family": "revealing",
+   "clothing_subtype": "silk jacket slipped off the shoulders over a bare chest",
+   "furry": "none",
+   "work": "tailoring",
+   "heritage": "slavic",
+   "skin": "pale fair",
+   "look": "a Slavic face: swept-back platinum hair, a trimmed platinum moustache, pale fair skin, pale blue eyes, broad high cheekbones, a fine straight nose",
+   "body_note": "pale fair chest bare under the jacket slipped off his shoulders",
+   "dress": "catfolk",
+   "bulge": "large",
+   "body_hair": "no"
+  },
+  "name": "Slavic court-fashion tailor",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Tailoring",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "an embroidered plum silk arabesque jacket with long hanging sleeves, slipped off both shoulders and worn like a cape, his chest bare, a narrow silver chain belt, fitted cream silk trousers, pointed embroidered slippers",
+  "gear": "long tailor's shears and a tape measure",
+  "colors": [
+   [
+    "plum silk",
+    "#6a2a5a"
+   ],
+   [
+    "thread silver",
+    "#c8ccd2"
+   ],
+   [
+    "cream silk",
+    "#efe4c4"
+   ]
+  ],
+  "persona": "",
+  "personality": "vain, exacting, witty",
+  "expression": "an appraising look down his nose",
+  "height_cm": 186,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "survival": {
+  "_sheet": {
+   "skill": "Survival",
+   "class": "Work",
+   "body": "bear",
+   "archetype_family": "gentle giant",
+   "twist": "trapper who shares his fire with anyone who finds it and leaves a lantern lit for those who don't",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "hooded fur parka with bone beads",
+   "furry": "none",
+   "work": "survival",
+   "heritage": "nordic",
+   "skin": "ruddy fair",
+   "look": "a Nordic face: long shaggy copper hair, a huge copper beard with frost in it, ruddy fair skin, gentle grey eyes, broad high cheekbones, a broad nose",
+   "body_note": "big ruddy hands and a weathered ruddy neck",
+   "dress": "wolfkin",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Nordic winter trapper",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Survival",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a hooded caribou-hide parka trimmed with wolf fur and strings of bone beads, fur mittens tied at the wrists, thick fur trousers, fur boots",
+  "gear": "a long hunting knife and a coil of snare wire",
+  "colors": [
+   [
+    "caribou tan",
+    "#d1ba9e"
+   ],
+   [
+    "bone bead",
+    "#e8dfc8"
+   ],
+   [
+    "wolf fur",
+    "#5c5f63"
+   ]
+  ],
+  "persona": "",
+  "personality": "gentle, unhurried, shy with strangers",
+  "expression": "a shy, warm smile",
+  "height_cm": 190,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "artistry": {
+  "_sheet": {
+   "skill": "Artistry",
+   "class": "Work",
+   "body": "hunk",
+   "archetype_family": "bad boy",
+   "twist": "skald who wins every quarrel with a flyting verse and keeps singing the loser's name in it for years",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open fur-trimmed tunic",
+   "furry": "none",
+   "work": "artistry",
+   "heritage": "nordic",
+   "skin": "fair",
+   "look": "a Nordic face: long wavy strawberry-blond hair, a short strawberry-blond beard, fair skin, warm blue eyes with laugh lines, broad high cheekbones, a dimpled chin",
+   "body_note": "fair broad chest with a light trail of reddish hair",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "light"
+  },
+  "name": "Nordic flyting skald",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Artistry",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sky-blue wool tunic with fur trim, unlaced and open to the belly over his chest, a gold arm ring, a red woven belt, loose grey trousers cross-gartered, soft boots",
+  "gear": "a carved six-string lyre",
+  "colors": [
+   [
+    "skald blue",
+    "#4a7ec8"
+   ],
+   [
+    "fur trim",
+    "#8a6a4a"
+   ],
+   [
+    "garter red",
+    "#b3202a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cocky, quick, shameless; always in trouble",
+  "expression": "a roguish, flirty grin",
+  "height_cm": 184,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "negotiation": {
+  "_sheet": {
+   "skill": "Negotiation",
+   "class": "Work",
+   "body": "musclegut",
+   "archetype_family": "smiling schemer",
+   "twist": "fur trader who sells the same sable pelt to three buyers in three ports and is always gone on the next tide when they compare notes",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "belted coastal linen tunic and cloak",
+   "furry": "none",
+   "work": "negotiation",
+   "heritage": "slavic",
+   "skin": "ruddy fair",
+   "look": "a Slavic face: slicked copper hair, a forked copper beard, ruddy fair skin, shrewd narrow green eyes, broad high cheekbones, a fleshy nose",
+   "body_note": "ruddy round belly and thick ruddy neck",
+   "dress": "southern",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Slavic fur-fair trader",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Negotiation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a loose belted saffron Mediterranean linen merchant's tunic, a short indigo coastal cloak pinned at one shoulder, a red sash, rings on two fingers, leather sandals",
+  "gear": "a heavy purse and a glossy sable pelt over one arm",
+  "colors": [
+   [
+    "tunic saffron",
+    "#f4b400"
+   ],
+   [
+    "cloak indigo",
+    "#26306a"
+   ],
+   [
+    "sash red",
+    "#a8322a"
+   ]
+  ],
+  "persona": "",
+  "personality": "jovial, slippery, calculating; never in port long",
+  "expression": "a broad, knowing smile",
+  "height_cm": 182,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "leadership": {
+  "_sheet": {
+   "skill": "Leadership",
+   "class": "Work",
+   "body": "hunk",
+   "archetype_family": "hot-blooded hero",
+   "twist": "hussar colonel who leads every charge and has never once looked back to see if anyone followed",
+   "clothing_family": "military",
+   "clothing_subtype": "hussar dolman, buttoned, with busby (cavalry)",
+   "furry": "none",
+   "work": "leadership",
+   "heritage": "slavic",
+   "skin": "fair",
+   "look": "a Slavic face: swept-back ash-blond hair, a long waxed ash-blond moustache, fair skin, bright pale blue eyes, broad high cheekbones, a hawk nose",
+   "body_note": "fair strong throat at the stiff collar",
+   "dress": "northern",
+   "bulge": "large",
+   "body_hair": "no"
+  },
+  "name": "Slavic hussar colonel",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Leadership",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a tight sky-blue hussar dolman buttoned to the throat and braided across the chest with gold cords, a fur busby with a white plume, tight red breeches, tall yellow boots",
+  "gear": "a curved cavalry sabre held high",
+  "colors": [
+   [
+    "hussar blue",
+    "#527dc6"
+   ],
+   [
+    "braid gold",
+    "#d9a822"
+   ],
+   [
+    "breeches red",
+    "#c41e3a"
+   ]
+  ],
+  "persona": "",
+  "personality": "dashing, loud, fearless",
+  "expression": "a dashing, shouting grin",
+  "height_cm": 185,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "intimidation": {
+  "_sheet": {
+   "skill": "Intimidation",
+   "class": "Work",
+   "body": "bara",
+   "archetype_family": "sadistic villain",
+   "twist": "raid-chief who smiles kindly while he names the price of your village, then doubles it",
+   "clothing_family": "military",
+   "clothing_subtype": "captured officer's greatcoat, buttoned (trophies)",
+   "furry": "none",
+   "work": "intimidation",
+   "heritage": "nordic",
+   "skin": "fair",
+   "look": "a Nordic face: long flame-red hair with shaved sides, a braided red beard with bone beads, fair skin, cold pale blue eyes, broad high cheekbones, a thin cruel mouth",
+   "body_note": "thick fair forearms with a light dusting of red hair, knotwork tattoos to the elbow",
+   "dress": "orcish",
+   "bulge": "none",
+   "body_hair": "light"
+  },
+  "name": "Nordic smiling raid-chief",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Intimidation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a captured long cornflower-blue officer's greatcoat buttoned to the throat, its sleeves cut off at the elbow, iron trophy rings hung from the lapels, a necklace of bone and iron raid-tokens, iron bracers, fitted black leather trousers, iron-toed boots",
+  "gear": "a bearded axe and a chain of iron trophy rings",
+  "colors": [
+   [
+    "coat cornflower",
+    "#6488d8"
+   ],
+   [
+    "trophy iron",
+    "#4a4e52"
+   ],
+   [
+    "button brass",
+    "#b0a63a"
+   ]
+  ],
+  "persona": "",
+  "personality": "soft-spoken, cruel, patient",
+  "expression": "a gentle, chilling smile",
+  "height_cm": 188,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "lore": {
+  "_sheet": {
+   "skill": "Lore",
+   "class": "Work",
+   "body": "mature",
+   "archetype_family": "ancient sage",
+   "twist": "rune-master who carves the company's deeds on standing stones and refuses to carve lies, even flattering ones",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "old-empire ochre robe with bronze clasps",
+   "furry": "none",
+   "work": "lore",
+   "heritage": "nordic",
+   "skin": "fair, weathered",
+   "look": "a Nordic face: long white hair and a long white beard in two braids, fair weathered skin, deep-set pale blue eyes, broad high cheekbones, a hooked nose",
+   "body_note": "weathered fair forearms with rune tattoos",
+   "dress": "dragonkin",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Nordic rune-master",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Lore",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long ochre silk robe of the old empire with bronze scale clasps down the front and a gold ritual collar, a dark brown travelling cloak, soft boots",
+  "gear": "a rune-carving chisel and a bag of carved rune-stones",
+  "colors": [
+   [
+    "old-empire ochre",
+    "#b07a1e"
+   ],
+   [
+    "clasp bronze",
+    "#7a5a2a"
+   ],
+   [
+    "cloak umber",
+    "#3e2a1c"
+   ]
+  ],
+  "persona": "",
+  "personality": "dry, stern, patient",
+  "expression": "a stern, knowing look",
+  "height_cm": 182,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "smithing": {
+  "_sheet": {
+   "skill": "Smithing",
+   "class": "Work",
+   "body": "bara",
+   "archetype_family": "craftsman",
+   "twist": "smith who casts bells as well as blades and tunes every sword by its ring",
+   "clothing_family": "revealing",
+   "clothing_subtype": "quilted spark-collar over a bare chest",
+   "furry": "none",
+   "work": "smithing",
+   "heritage": "slavic",
+   "skin": "ruddy fair",
+   "look": "a Slavic face: cropped copper hair, a burnt-short copper beard, ruddy fair skin with soot on the cheekbones, pale green eyes, broad high cheekbones, a broad nose",
+   "body_note": "huge ruddy sweat-sheened chest under thick copper chest hair",
+   "dress": "northern",
+   "bulge": "large",
+   "body_hair": "standard"
+  },
+  "name": "Slavic bell-and-blade smith",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Smithing",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "bare-chested, a short quilted tan leather spark-collar over both shoulders, a red woven belt, fitted soot-black wool trousers tucked into felt boots, rope-wrapped forearms",
+  "gear": "a forge hammer and a glowing sword blade held in tongs",
+  "colors": [
+   [
+    "arm-guard tan",
+    "#a07040"
+   ],
+   [
+    "forge orange",
+    "#b45519"
+   ],
+   [
+    "soot black",
+    "#222224"
+   ]
+  ],
+  "persona": "",
+  "personality": "proud, gruff, musical",
+  "expression": "a satisfied, listening half-smile",
+  "height_cm": 186,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "roguery": {
+  "_sheet": {
+   "skill": "Roguery",
+   "class": "Work",
+   "body": "hunk",
+   "archetype_family": "bad boy",
+   "twist": "con man who poses as a far-eastern silk prince at every fur fair, and has been caught exactly once",
+   "clothing_family": "skintight",
+   "clothing_subtype": "skintight slit silk tunic in the far-eastern cut",
+   "furry": "none",
+   "work": "roguery",
+   "heritage": "slavic",
+   "skin": "fair",
+   "look": "a Slavic face: messy platinum hair, stubble, fair skin, cocky ice-blue eyes, broad high cheekbones, a scar across the nose",
+   "body_note": "fair lean-muscled forearms and a fair throat",
+   "dress": "eastern",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Slavic silk-prince con man",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Roguery",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skintight ice-blue silk tunic in the far-eastern cut, closed at the side with black knotted cords and slit high at both hips, skintight charcoal silk trousers, soft brown leather shoes, a ring on every finger",
+  "gear": "a short hooked knife and a forged silk-merchant's seal",
+  "colors": [
+   [
+    "trouser charcoal",
+    "#2e3036"
+   ],
+   [
+    "silk ice blue",
+    "#a8d0e8"
+   ],
+   [
+    "shoe leather",
+    "#7a4a2a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cocky, easy, charming",
+  "expression": "a cocky, crooked grin",
+  "height_cm": 183,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-handling": {
+  "_sheet": {
+   "skill": "Animal Handling",
+   "class": "Work",
+   "body": "musclegut",
+   "archetype_family": "gentle giant",
+   "twist": "huge shy musher who plays the midwinter gift-bringer every year and hides behind the beard so nobody sees him blush",
+   "clothing_family": "costume",
+   "clothing_subtype": "themed costume (midwinter gift-bringer)",
+   "furry": "none",
+   "work": "animal-handling",
+   "heritage": "nordic",
+   "skin": "ruddy fair",
+   "look": "a Nordic face: shaggy strawberry-blond hair, a long frosty strawberry-blond beard, ruddy fair skin, shy blue eyes, broad high cheekbones, red cheeks",
+   "body_note": "ruddy round belly and thick ruddy arms",
+   "dress": "northern",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Nordic midwinter musher",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Animal Handling",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long crimson gift-bringer's coat trimmed with white fur and belted with gold, a white-fur-trimmed crimson cap, fur mittens, fitted dark trousers, felt boots",
+  "gear": "a sled-dog whip with bells on the handle and a big grey sled dog in a belled harness at his side",
+  "colors": [
+   [
+    "gift crimson",
+    "#b0182a"
+   ],
+   [
+    "snow fur",
+    "#f6f6f4"
+   ],
+   [
+    "belt gold",
+    "#8f7327"
+   ]
+  ],
+  "persona": "",
+  "personality": "shy, kind, patient with every animal",
+  "expression": "a bashful, rosy smile",
+  "height_cm": 189,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "doctor": {
+  "_sheet": {
+   "skill": "Doctor",
+   "class": "Work",
+   "body": "mature",
+   "archetype_family": "ancient sage",
+   "twist": "healer who learned in a far-eastern hot-spring town and prescribes a scalding soak for every wound, broken bones included",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "yukata tied snug",
+   "furry": "none",
+   "work": "doctor",
+   "heritage": "slavic",
+   "skin": "pale fair",
+   "look": "a Slavic face: silver-grey hair tied back, a neat silver beard, pale fair skin, sharp grey eyes behind round spectacles, broad high cheekbones, a long nose",
+   "body_note": "pale fair long-fingered hands",
+   "dress": "eastern",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Slavic hot-spring healer",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Doctor",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted dusk-indigo cotton yukata tied snug with a peach sash, a folded sand-linen towel over one shoulder, wooden geta",
+  "gear": "a wooden bath bucket of steaming water and a jar of mineral salts",
+  "colors": [
+   [
+    "yukata indigo",
+    "#2a3a5a"
+   ],
+   [
+    "sash peach",
+    "#e8a080"
+   ],
+   [
+    "towel sand",
+    "#d8c8a8"
+   ]
+  ],
+  "persona": "",
+  "personality": "unhurried, wry, unbudgeable; gentle hands",
+  "expression": "a dry, patient half-smile",
+  "height_cm": 181,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "alchemy": {
+  "_sheet": {
+   "skill": "Alchemy",
+   "class": "Work",
+   "body": "musclegut",
+   "archetype_family": "foodie",
+   "twist": "distiller who followed the spice caravans one summer and can name the oasis of any spirit by its smell",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open desert robe over a bare chest",
+   "furry": "none",
+   "work": "alchemy",
+   "heritage": "slavic",
+   "skin": "ruddy fair",
+   "look": "a Slavic face: wavy ash-brown hair, a round ash-brown beard, ruddy fair skin, cheerful grey eyes, broad high cheekbones, a red nose",
+   "body_note": "ruddy round belly and broad ruddy chest bare in the open robe",
+   "dress": "southern",
+   "bulge": "none",
+   "body_hair": "no"
+  },
+  "name": "Slavic caravan-spirit distiller",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Alchemy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a loose open-fronted sea-blue desert robe thrown back over his bare chest and round belly, a wide sand-coloured sash wound flat, loose white trousers gathered at the ankle, curled leather slippers",
+  "gear": "a copper still-flask bubbling with clear spirit and a belt of spice-filled vials",
+  "colors": [
+   [
+    "trouser white",
+    "#eee8db"
+   ],
+   [
+    "robe sea blue",
+    "#2a7fb4"
+   ],
+   [
+    "sash sand",
+    "#d8c49a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cheerful, curious, always a little tipsy",
+  "expression": "a rosy, delighted grin",
+  "height_cm": 182,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ }
+}

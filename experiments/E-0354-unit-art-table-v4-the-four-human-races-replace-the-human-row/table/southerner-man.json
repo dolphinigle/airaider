@@ -14,8 +14,8 @@
   "body": "bara",
   "bulge": "large",
   "archetype_family": "genki",
-  "twist": "island champion who invites every man he flattens to his family's feast that night",
-  "personality": "warm, loud, tireless; claps opponents on the back after he flattens them",
+  "twist": "island champion who pulls one shark tooth from his club for every man who lasts a full round with him, and has six teeth left",
+  "personality": "warm, loud, tireless; delighted by anyone who lasts",
   "expression": "a huge, delighted grin, eyes wide",
   "clothing_family": "skimpy",
   "clothing_subtype": "tapa loincloth and tattoos",
@@ -39,7 +39,7 @@
   "work": "survival",
   "transform": "",
   "height_cm": 187,
-  "change": "critic: twist: chant hook dropped, a feast invitation instead"
+  "change": "critic: twist: chant hook dropped, a feast invitation instead; critic 2: notches his club for every man who lasts a round with him"
  },
  {
   "key": "two-handed-graceful",
@@ -56,7 +56,7 @@
   "body": "hunk",
   "bulge": "none",
   "archetype_family": "aloof prince",
-  "twist": "court swordsman who walked out of the palace when the crown prince sulked over losing a duel to him, and still will not let anyone else pour his wine",
+  "twist": "court swordsman who walked out of the palace when the crown prince sulked over losing a duel to him, and still eats from no plate but his own silver one",
   "personality": "proud, graceful, distant; impeccable manners and no patience",
   "expression": "a cool, heavy-lidded look",
   "clothing_family": "revealing",
@@ -81,7 +81,7 @@
   "work": "artistry",
   "transform": "",
   "height_cm": 181,
-  "change": "critic: not exiled: he walked out"
+  "change": "critic: not exiled: he walked out; critic 2: eats only from his own silver plate"
  },
  {
   "key": "polearm",
@@ -509,7 +509,7 @@
   "class": "Ranged",
   "from": null,
   "action": "new",
-  "name": "Desert caravan-guard musketeer",
+  "name": "Desert bounty-rider musketeer",
   "heritage": "desert",
   "skin": "tanned",
   "look": "a desert face: short black curls, a big black beard, sun-tanned skin, cheerful dark eyes, a broad aquiline nose",
@@ -518,7 +518,7 @@
   "body": "bara",
   "bulge": "large",
   "archetype_family": "golden himbo",
-  "twist": "caravan guard who forgets to load half the time and clubs the raiders with the stock instead",
+  "twist": "bounty rider who forgets to load half the time and clubs his marks with the stock instead",
   "personality": "cheerful, simple, fearless",
   "expression": "a big, cheerful grin",
   "clothing_family": "revealing",
@@ -543,7 +543,7 @@
   "work": "athletics",
   "transform": "",
   "height_cm": 186,
-  "change": "critic: open iron-plated jerkin and flat sash instead of bandolier and head-cloth"
+  "change": "critic: open iron-plated jerkin and flat sash instead of bandolier and head-cloth; critic 2: bounty rider instead of a caravan guard"
  },
  {
   "key": "unorthodox-ranged",
@@ -602,7 +602,7 @@
   "body": "hunk",
   "bulge": "none",
   "archetype_family": "showman",
-  "twist": "fire-knife dancer who spins a blade burning at both ends and charges the village a coin to watch him practise",
+  "twist": "fire-knife dancer who greets every sunrise and every new recruit with a burning dance, and sulks if nobody claps",
   "personality": "showy, bold, joyful",
   "expression": "a fierce, showman's grin",
   "clothing_family": "skimpy",
@@ -627,7 +627,7 @@
   "work": "artistry",
   "transform": "",
   "height_cm": 183,
-  "change": "critic: charges a coin to watch him practise, not the bow"
+  "change": "critic: charges a coin to watch him practise, not the bow; critic 2: greets every sunrise and recruit with a burning dance"
  },
  {
   "key": "frost-magic",
@@ -845,7 +845,7 @@
   "class": "Magic",
   "from": null,
   "action": "new",
-  "name": "Indian-style marionette charmer",
+  "name": "Indian-style rope-trick charmer",
   "heritage": "indian",
   "skin": "tanned",
   "look": "an Indian-style face: soft black waves to the jaw, clean-shaven, sun-tanned skin, flirty kohl-lined dark eyes, a fine aquiline nose, full lips",
@@ -854,7 +854,7 @@
   "body": "lean",
   "bulge": "none",
   "archetype_family": "lecher",
-  "twist": "puppeteer who makes his painted marionettes act out a love scene for every pretty woman in camp, and lets them fight for him",
+  "twist": "rope-trick charmer who sends his rope climbing to every pretty woman's window in camp, and lets it fight for him",
   "personality": "charming, flirty, playful",
   "expression": "a flirty, sidelong smile",
   "clothing_family": "skintight",
@@ -870,16 +870,16 @@
     "#6d1a36"
    ],
    [
-    "puppet-wood brown",
+    "rope hemp",
     "#8a3a1a"
    ]
   ],
   "furry": "none",
-  "gear": "marionette magic: two painted wooden marionettes on glowing gold strings, dancing and stabbing",
+  "gear": "rope-trick magic: a long hemp rope rising and lashing like a cobra to the tune of his gourd flute",
   "work": "tailoring",
   "transform": "",
   "height_cm": 177,
-  "change": "critic: marionette magic instead of henna"
+  "change": "critic: marionette magic instead of henna; critic 2: rope-trick magic instead of marionettes"
  },
  {
   "key": "fae",
@@ -929,7 +929,7 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "Desert sun-healer caravan master",
+  "name": "Desert sun-healer father",
   "heritage": "desert",
   "skin": "tanned",
   "look": "a desert face: short grey-shot black curls, a full grey-shot beard, sun-tanned skin, warm crinkled dark eyes, a broad aquiline nose",
@@ -938,8 +938,8 @@
   "body": "bara",
   "bulge": "none",
   "archetype_family": "daddy",
-  "twist": "caravan master who heals with sunlight and has never lost a camel or a passenger on the road",
-  "personality": "warm, fatherly, steady; counts heads every morning",
+  "twist": "sun-healer who sets bones while telling the same story about his eight daughters, and the daughters change with every telling",
+  "personality": "warm, fatherly, rambling; steady hands",
   "expression": "a warm, fatherly smile",
   "clothing_family": "armored",
   "clothing_subtype": "embossed old-empire bronze breastplate",
@@ -963,7 +963,7 @@
   "work": "doctor",
   "transform": "",
   "height_cm": 184,
-  "change": "critic: counts heads, no \"my son\"; embossed breastplate instead of a scale shirt"
+  "change": "critic: counts heads, no \"my son\"; embossed breastplate instead of a scale shirt; critic 2: a healer who rambles about his eight daughters; no caravan"
  },
  {
   "key": "spirit-nature",
@@ -1064,7 +1064,7 @@
   "body": "bara",
   "bulge": "none",
   "archetype_family": "sadistic villain",
-  "twist": "warlord who feeds his rivals to his sand-wyrm spirit and lets the survivors serve him",
+  "twist": "warlord who marches his captives across the dunes and lets them guess which one his sand-wyrm sleeps under",
   "personality": "cruel, theatrical, patient",
   "expression": "a cruel, delighted smile",
   "clothing_family": "skimpy",
@@ -1089,7 +1089,7 @@
   "work": "intimidation",
   "transform": "",
   "height_cm": 186,
-  "change": ""
+  "change": "; critic 2: captives guess which dune the wyrm sleeps under"
  },
  {
   "key": "animal-companion",
@@ -1610,32 +1610,32 @@
   "body": "bara",
   "bulge": "large",
   "archetype_family": "heartless sellsword",
-  "twist": "press-gang boss who drags harbour drunks onto ships for a fee per head and keeps a careful ledger of every one",
+  "twist": "press-gang boss who buys each harbour drunk one last drink before he drags him aboard, and bills the captain for the drink",
   "personality": "cold, methodical, businesslike",
   "expression": "a cold, flat stare",
   "clothing_family": "revealing",
-  "clothing_subtype": "open iron-scale jerkin and wound chain",
-  "clothing": "a short sleeveless jerkin of black iron scales hanging open over his bare chest, a length of heavy chain wound round one forearm, fitted black trousers, iron-toed boots",
+  "clothing_subtype": "open iron-scale jerkin and tarred rope",
+  "clothing": "a short sleeveless jerkin of black iron scales hanging open over his bare chest, a coil of tarred rope over one shoulder, a red knit sailor's cap, fitted black trousers, iron-toed boots",
   "colors": [
    [
-    "stud black",
+    "scale black",
     "#202124"
    ],
    [
-    "chain iron",
+    "cosh iron",
     "#5a5e62"
    ],
    [
-    "ledger red",
+    "cap red",
     "#8a2a20"
    ]
   ],
   "furry": "none",
-  "gear": "a short iron cudgel and a small ledger",
+  "gear": "a short leather-wrapped cosh and a tarred rope with a slipknot",
   "work": "intimidation",
   "transform": "",
   "height_cm": 185,
-  "change": "critic: press-gang boss instead of a finger-breaker"
+  "change": "critic: press-gang boss instead of a finger-breaker; critic 2: buys the drunks a last drink and bills the captain; rope and cosh instead of chain and ledger"
  },
  {
   "key": "lore",
@@ -1695,7 +1695,7 @@
   "bulge": "none",
   "archetype_family": "stoic warrior",
   "twist": "crucible-steel smith who keeps his recipe in his head and forges only one blade each new moon",
-  "personality": "proud, immovable, few words",
+  "personality": "proud, stubborn, chatty about anything but the recipe",
   "expression": "a fierce, focused stare",
   "clothing_family": "revealing",
   "clothing_subtype": "open sleeveless vest and waist cloth",
@@ -1719,7 +1719,7 @@
   "work": "smithing",
   "transform": "",
   "height_cm": 184,
-  "change": "critic: turned down three kings; no arm-wrestling; critic: forges one blade each new moon"
+  "change": "critic: turned down three kings; no arm-wrestling; critic: forges one blade each new moon; critic 2: talkative about anything but the recipe"
  },
  {
   "key": "roguery",

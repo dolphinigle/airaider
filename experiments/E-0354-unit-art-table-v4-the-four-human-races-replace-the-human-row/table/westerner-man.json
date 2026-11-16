@@ -215,41 +215,41 @@
   "class": "Melee",
   "from": null,
   "action": "new",
-  "name": "European ronin duelist",
+  "name": "European rose duelist",
   "heritage": "european",
   "skin": "fair",
   "look": "a European face: wavy chestnut hair to the collar, fair skin, grey-blue eyes, a high-bridged nose, a clean-shaven square jaw",
-  "body_note": "fair-skinned chest bare to the waist",
+  "body_note": "fair-skinned chest bare in the open silk coat",
   "dress": "eastern",
   "body": "hunk",
   "bulge": "none",
   "archetype_family": "casanova",
-  "twist": "European swordsman in a borrowed ronin kimono who leaves a rose on every rival he spares",
+  "twist": "European swordsman in a borrowed Korean silk coat who leaves a rose on every rival he spares",
   "personality": "gallant, flirtatious, unhurried; romantic about everything",
   "expression": "a warm, knowing smile, one brow raised",
   "clothing_family": "revealing",
-  "clothing_subtype": "kimono worn open to the waist",
-  "clothing": "a white kimono worn open to the waist over his bare chest, a pale-gold obi, a slate-blue hakama, a pale-gold cord on the hilt, white tabi and straw sandals",
+  "clothing_subtype": "Korean durumagi coat worn open over a bare chest",
+  "clothing": "a flowing slate-blue silk Korean durumagi coat worn open over his bare chest, a pale-gold sash tied high, loose white baji trousers bound at the ankle with pale-gold ties, soft white shoes",
   "colors": [
    [
-    "kimono white",
+    "baji white",
     "#f2f0ea"
    ],
    [
-    "hakama slate blue",
+    "coat slate blue",
     "#5a5aa0"
    ],
    [
-    "obi pale gold",
+    "sash pale gold",
     "#e6d28a"
    ]
   ],
   "furry": "none",
-  "gear": "a katana with a pale-gold guard, a red rose tucked in his obi",
+  "gear": "a slender straight sword with a pale-gold tassel, a red rose tucked in his sash",
   "work": "artistry",
   "transform": "",
   "height_cm": 183,
-  "change": "E-0354 sample row (run s2), kept; twist says European, not Latin; critic: white kimono, slate hakama, pale-gold obi (same open-kimono idea as sample s2)"
+  "change": "E-0354 sample row (run s2), kept; twist says European, not Latin; critic: white kimono, slate hakama, pale-gold obi (same open-kimono idea as sample s2); critic 2: borrowed Korean durumagi coat and baji trousers instead of a kimono and hakama; name and twist off 'ronin'"
  },
  {
   "key": "unarmed",
@@ -555,7 +555,7 @@
   "heritage": "roman",
   "skin": "fair",
   "look": "a Greco-Roman face: shaggy black curls, a short black beard, fair skin, mischievous hazel eyes, a straight Greek nose, thick brows",
-  "body_note": "broad fair-skinned shoulder and half his chest bare",
+  "body_note": "broad fair-skinned chest bare to the belly in the slit tunic",
   "dress": "western",
   "body": "bara",
   "bulge": "none",
@@ -564,11 +564,11 @@
   "personality": "bawdy, loud, a born crowd-pleaser",
   "expression": "a wide, cheeky grin",
   "clothing_family": "revealing",
-  "clothing_subtype": "one-shoulder exomis tunic",
-  "clothing": "a short undyed exomis tunic pinned at one shoulder, baring the other shoulder and half his chest, a broad leather belt with a bullet pouch, leather wrist guards, laced sandals",
+  "clothing_subtype": "short red tunic slit to the belly",
+  "clothing": "a short sleeveless red wool tunic slit down the front to the belly, belted low with a broad leather belt and a bullet pouch, leather wrist guards, laced sandals",
   "colors": [
    [
-    "exomis undyed",
+    "pouch undyed",
     "#ddd2b6"
    ],
    [
@@ -576,7 +576,7 @@
     "#6a6f74"
    ],
    [
-    "pouch red",
+    "tunic red",
     "#d93b22"
    ]
   ],
@@ -585,7 +585,7 @@
   "work": "athletics",
   "transform": "",
   "height_cm": 180,
-  "change": "critic: eyes to the Western palette"
+  "change": "critic: eyes to the Western palette; critic 2: slit red tunic instead of a one-shoulder exomis"
  },
  {
   "key": "fire-magic",
@@ -900,11 +900,11 @@
   "personality": "silky, playful, slippery; never quite says yes",
   "expression": "a dreamy, knowing smile",
   "clothing_family": "non-revealing, plain",
-  "clothing_subtype": "long elven leaf-silk coat",
-  "clothing": "a long elven coat of moss-green silk worked with silver leaves, closed from throat to waist, a cravat of silver lace, fitted cream trousers, soft grey boots, a ring of tiny white hawthorn flowers in his hair",
+  "clothing_subtype": "long elven silk coat with silver moths",
+  "clothing": "a long lilac elven silk coat worked with silver moths, closed from throat to waist, a cravat of silver lace, fitted moss-green trousers, soft grey boots, a ring of tiny white hawthorn flowers in his hair",
   "colors": [
    [
-    "moss velvet",
+    "trouser moss",
     "#3f5a2e"
    ],
    [
@@ -912,7 +912,7 @@
     "#d0d4d8"
    ],
    [
-    "lilac",
+    "coat lilac",
     "#b49ad0"
    ]
   ],
@@ -921,7 +921,7 @@
   "work": "negotiation",
   "transform": "",
   "height_cm": 178,
-  "change": "moved to Westerner (the old human changeling courtier): European look; the frock coat became elven silk for the dress spread"
+  "change": "moved to Westerner (the old human changeling courtier): European look; the frock coat became elven silk for the dress spread; critic 2: lilac coat with silver moths, moss only on the trousers"
  },
  {
   "key": "holy",
@@ -971,7 +971,7 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "European owl-haunted hedge druid",
+  "name": "European hare-haunted hedge druid",
   "heritage": "european",
   "skin": "fair",
   "look": "a European face: long tangled dark-chestnut hair, a scruffy chestnut beard, fair skin, guilty grey-green eyes, a high-bridged nose, deep-set eyes",
@@ -1005,7 +1005,7 @@
   "work": "nature",
   "transform": "",
   "height_cm": 184,
-  "change": ""
+  "change": "; critic 2: name to hare-haunted"
  },
  {
   "key": "faith",
@@ -1405,19 +1405,19 @@
   "expression": "a catty, appraising look down his nose",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "fitted silk haori over a sheer shirt",
-  "clothing": "a fitted plum silk haori coat embroidered with gold cranes, worn open over a sheer cream silk shirt unlaced to the sternum, tight cream trousers, tall polished plum boots",
+  "clothing": "a fitted charcoal silk haori coat embroidered with cornflower-blue waves, worn open over a sheer ivory silk shirt unlaced to the sternum, tight ivory trousers, tall polished black boots",
   "colors": [
    [
-    "plum",
-    "#6b2a5a"
+    "haori charcoal",
+    "#2a2a2e"
    ],
    [
-    "cream",
-    "#efe6cf"
+    "silk ivory",
+    "#e8dcc0"
    ],
    [
-    "gold thread",
-    "#d1aa45"
+    "wave cornflower",
+    "#4a8ab0"
    ]
   ],
   "furry": "none",
@@ -1425,7 +1425,7 @@
   "work": "tailoring",
   "transform": "",
   "height_cm": 178,
-  "change": "moved to Westerner (the old human couturier): European look; the tailcoat became an eastern haori, a fashion choice; critic: jaded cynic who dressed and buried kings"
+  "change": "moved to Westerner (the old human couturier): European look; the tailcoat became an eastern haori, a fashion choice; critic: jaded cynic who dressed and buried kings; critic 2: charcoal haori with cornflower waves, ivory shirt and trousers"
  },
  {
   "key": "survival",

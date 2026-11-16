@@ -681,7 +681,7 @@
   "heritage": "korean",
   "skin": "fair",
   "look": "a Korean face: a sharp black undercut fringe, clean-shaven, fair skin, bright single-lidded eyes, a straight nose, a wide grin",
-  "body_note": "fair lean-muscled arms and abs bare below the cropped top",
+  "body_note": "fair lean-muscled abs bare below the cropped jacket",
   "dress": "eastern",
   "body": "hunk",
   "bulge": "none",
@@ -690,15 +690,15 @@
   "personality": "cheerful, competitive, bouncy; never sits still",
   "expression": "a whooping, delighted grin",
   "clothing_family": "skintight",
-  "clothing_subtype": "cropped high-collared silk top and tight trousers",
-  "clothing": "a skintight sleeveless azure silk top cropped above the navel with a high collar, violet lightning dyed across it, a wide black sash, skintight black trousers, soft black boots",
+  "clothing_subtype": "cropped long-sleeved high-collared silk jacket and tight trousers",
+  "clothing": "a skintight long-sleeved violet silk jacket cut short above the navel with a high stand collar, azure lightning embroidered down both sleeves, a wide black sash, skintight black trousers, soft black boots",
   "colors": [
    [
-    "top azure",
+    "embroidery azure",
     "#2a7fd4"
    ],
    [
-    "lightning violet",
+    "jacket violet",
     "#9668da"
    ],
    [
@@ -711,7 +711,7 @@
   "work": "athletics",
   "transform": "",
   "height_cm": 178,
-  "change": "critic: races his own bolts; cropped high-collared top; critic: azure top"
+  "change": "critic: races his own bolts; cropped high-collared top; critic: azure top; critic 2: long-sleeved high-collared violet jacket cut above the navel, azure lightning embroidered"
  },
  {
   "key": "dark-magic",
@@ -929,7 +929,7 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "Korean lantern-bearer",
+  "name": "Korean soup-pot healer",
   "heritage": "korean",
   "skin": "fair",
   "look": "a Korean face: short black hair, clean-shaven, fair skin, warm single-lidded eyes, a broad straight nose, round cheeks",
@@ -938,32 +938,32 @@
   "body": "bara",
   "bulge": "none",
   "archetype_family": "nice guy",
-  "twist": "lantern-bearer who believes every wound can be healed with enough light and a warm meal",
+  "twist": "healer who believes every wound can be healed with enough light and a warm meal, and ladles out both",
   "personality": "kind, earnest, steady; feeds the wounded first",
   "expression": "a warm, earnest smile",
   "clothing_family": "armored",
-  "clothing_subtype": "mail shirt and fur mantle",
-  "clothing": "a long mail shirt over a quilted saffron coat, a white fur mantle, fitted grey trousers, fur-lined boots",
+  "clothing_subtype": "steppe lamellar over a quilted kaftan",
+  "clothing": "a coat of small plum-lacquered steppe lamellar laced over a quilted grey kaftan, a dark sable-fur collar, iron vambraces, fitted grey trousers, felt boots",
   "colors": [
    [
-    "quilted saffron",
-    "#e9da41"
+    "lamellar plum",
+    "#6e2a4c"
    ],
    [
-    "fur white",
-    "#f2f0ea"
+    "kaftan grey",
+    "#9a9ea4"
    ],
    [
-    "mail grey",
-    "#7d8288"
+    "holy gold",
+    "#f0d070"
    ]
   ],
   "furry": "none",
-  "gear": "a tall paper lantern on a staff blazing with warm holy light",
+  "gear": "an iron ladle and a small black pot, warm holy light rising with its steam",
   "work": "doctor",
   "transform": "",
   "height_cm": 179,
-  "change": ""
+  "change": "; critic 2: soup-pot healer in plum steppe lamellar; ladle and pot instead of a lantern"
  },
  {
   "key": "spirit-nature",
@@ -971,7 +971,7 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "Japanese white-crane hermit",
+  "name": "Japanese white-fox hermit",
   "heritage": "japanese",
   "skin": "fair",
   "look": "a Japanese face: long black hair loose to the shoulders, clean-shaven, fair skin, cool single-lidded eyes, a straight narrow nose, a faint smile",
@@ -980,12 +980,12 @@
   "body": "lean",
   "bulge": "none",
   "archetype_family": "cool guy",
-  "twist": "mountain hermit followed by a white spirit crane he pretends not to notice",
-  "personality": "cool, aloof, dry; quietly fond of the crane",
+  "twist": "mountain hermit followed by a white spirit fox he pretends not to notice",
+  "personality": "cool, aloof, dry; quietly fond of the fox",
   "expression": "a cool, sideways glance",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "long elven riding coat",
-  "clothing": "a high-collared pale-gold elven riding coat of silk, cut long and split at the back, silver leaf buttons, a crane-red sash, fitted pale grey trousers, tall soft boots",
+  "clothing": "a high-collared pale-gold elven riding coat of silk, cut long and split at the back, silver leaf buttons, a vermilion sash, fitted pale grey trousers, tall soft boots",
   "colors": [
    [
     "coat pale gold",
@@ -996,16 +996,16 @@
     "#c0c8cc"
    ],
    [
-    "sash crane red",
+    "sash vermilion",
     "#d9394a"
    ]
   ],
   "furry": "none",
-  "gear": "a bamboo staff, a glowing white spirit crane gliding beside him",
+  "gear": "a bamboo staff, a glowing white spirit fox padding beside him",
   "work": "nature",
   "transform": "",
   "height_cm": 177,
-  "change": "critic: white elven coat with a crane-red sash; critic: pale-gold coat"
+  "change": "critic: white elven coat with a crane-red sash; critic: pale-gold coat; critic 2: white spirit fox instead of a crane"
  },
  {
   "key": "faith",
@@ -1657,11 +1657,11 @@
   "expression": "a cool, superior look",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "fitted old-empire official's robe with bronze rank badge",
-  "clothing": "a fitted deep-blue official's robe with a bronze rank badge on the chest, gold scale-pattern trim, a black winged official's cap, black boots",
+  "clothing": "a fitted deep-green official's robe with a bronze rank badge on the chest, gold scale-pattern trim, a black winged official's cap, black boots",
   "colors": [
    [
-    "official blue",
-    "#1a3a7a"
+    "official green",
+    "#1e5a3a"
    ],
    [
     "badge bronze",
@@ -1673,11 +1673,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a bronze armillary sphere and a star chart",
+  "gear": "a bronze armillary sphere",
   "work": "lore",
   "transform": "",
   "height_cm": 184,
-  "change": ""
+  "change": "; critic 2: deep-green official's robe; armillary sphere only"
  },
  {
   "key": "smithing",

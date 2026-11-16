@@ -1,0 +1,3115 @@
+{
+ "two-handed-heavy": {
+  "_sheet": {
+   "skill": "Two-handed heavy",
+   "class": "Melee",
+   "body": "bara",
+   "archetype_family": "hot-blooded hero",
+   "twist": "festival float-bearer who swings an iron kanabo and roars the festival chant with every blow",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "festival fundoshi and open happi",
+   "furry": "none",
+   "work": "cooking",
+   "heritage": "japanese",
+   "skin": "light tan",
+   "look": "a Japanese face: a short black topknot, a shadow of black stubble, light tan skin, narrow dark brown eyes, a broad low nose bridge, thick straight brows",
+   "body_note": "heavy light-tan chest and arms, sweat-sheened",
+   "dress": "eastern",
+   "bulge": "large"
+  },
+  "name": "Japanese kanabo float-bearer",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Two-handed heavy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short indigo happi coat worn open with the sleeves rolled, his chest bare, a twisted white cloth band round his brow, a white cotton fundoshi wound tight, white tabi socks and straw sandals",
+  "gear": "a long iron-studded kanabo war club",
+  "colors": [
+   [
+    "happi indigo",
+    "#304191"
+   ],
+   [
+    "fundoshi white",
+    "#f4f1ea"
+   ],
+   [
+    "festival red",
+    "#c8102e"
+   ]
+  ],
+  "persona": "",
+  "personality": "loud, hot-blooded, tireless; turns every fight into a festival",
+  "expression": "a fierce open-mouthed shout",
+  "height_cm": 178,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "two-handed-graceful": {
+  "name": "Japanese nodachi ronin",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Two-handed graceful",
+  "furry": false,
+  "body": "a tall lean-muscled hunk build: broad shoulders, hard defined pecs and abs, narrow hips, long legs",
+  "face": "a Japanese face: long glossy black hair tied in a high topknot with loose strands framing the face, light tan skin, sharp narrow dark eyes, a straight nose, light stubble, a calm handsome mature face",
+  "details": "a thin vertical scar over his left eye, a red cord tied round one wrist",
+  "clothes": "a deep indigo hakama, loose and full at the front, held by a white obi sash knotted at the centre front, a slate-grey kimono top slipped off his right shoulder and arm to bare half his chest, a black lacquered shoulder plate on the left shoulder, white tabi socks and straw sandals",
+  "gear": "a very long nodachi in a black scabbard",
+  "colors": [
+   [
+    "deep indigo",
+    "#2a3570"
+   ],
+   [
+    "slate grey",
+    "#7b7f86"
+   ],
+   [
+    "blood red",
+    "#8e1b1b"
+   ]
+  ],
+  "persona": "Stoic samurai",
+  "personality": "silent, disciplined, unshakeable, quietly kind; bows to every opponent before and after",
+  "expression": "a calm, cool stare, the mouth set",
+  "height_cm": 182,
+  "faces": {
+   "happy": "the faintest smile at one corner of the mouth, the eyes softened",
+   "shocked": "frozen: deadpan dot eyes, a small '...' bubble"
+  },
+  "poses": {
+   "splash": "a low wide sideways stance, the nodachi drawn and held in both hands along the diagonal behind him, the tip ending inside the panel, the empty scabbard at his left hip, cool eyes on the viewer",
+   "idle": "side-on to the right with his feet apart, the nodachi in its scabbard held upright at his side in his left hand, his right hand at the hilt, calm",
+   "windup": "feet set apart, knees bent, the nodachi drawn and held upright in both hands beside his right cheek in a high guard, eyes on the right",
+   "attack": "stepping in from the left in a long lunge, the nodachi cutting a long level sweep to the right in both hands, the long blade ending inside the box, a white streak trailing it",
+   "hurt": "knocked back on his rear foot, the nodachi upright in both hands before his face, teeth gritted, the kimono top torn off so his chest is bare, the hakama torn at one knee, the obi still knotted",
+   "victory": "feet together, the nodachi planted point-down before him with both hands stacked on the hilt, the empty scabbard at his left hip, eyes closed, a small bow of the head",
+   "serious": "feet wide in a low stance, the nodachi held angled up before him in both hands, the tip by his head, the empty scabbard at his left hip, a hard stare to the right",
+   "leisure": "standing with his feet apart, the nodachi in its scabbard leaning upright against his shoulder, one small cup of sake held up at chest height, a quiet look at it",
+   "rest": {
+    "pose": "kneeling in seiza, the nodachi in its scabbard standing upright against his shoulder, one rice ball in his hand",
+    "a": "a bite of the rice ball",
+    "b": "chewing, eyes closed"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "kneeling on one knee, the nodachi in its scabbard slung on his back, carving one small wooden figure with a short knife",
+    "a": "the short knife drawn back from the small wooden figure at chest height",
+    "b": "the short knife pressed into the small wooden figure, a curl of wood falling"
+   }
+  },
+  "_kit": [
+   "nodachi"
+  ],
+  "_sheet": {
+   "skill": "Two-handed graceful",
+   "class": "Melee",
+   "body": "hunk",
+   "archetype_family": "stoic warrior",
+   "twist": "nodachi ronin who bows to every opponent before and after",
+   "clothing_family": "revealing",
+   "clothing_subtype": "kimono slipped off one shoulder",
+   "furry": "none",
+   "work": "crafting",
+   "heritage": "japanese",
+   "skin": "light tan",
+   "look": "a Japanese face: long black hair in a loose topknot, light tan skin, single-lidded dark eyes, a straight narrow nose, a sharp jaw",
+   "body_note": "lean-muscled light-tan shoulder and half his chest bare",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "_sample": "E-0354 sample spec (runs s1/s2, reviewed by the designer): keep its poses, bring its text in line with the final table row and the current rules (bulge, body_note, body hair, people opener)"
+ },
+ "polearm": {
+  "_sheet": {
+   "skill": "Polearm",
+   "class": "Melee",
+   "body": "bara",
+   "archetype_family": "loyal retainer",
+   "twist": "sworn brother who rode a thousand miles to return to his oath-brothers and strokes his beard before every duel",
+   "clothing_family": "armored",
+   "clothing_subtype": "Chinese general's gilt lamellar over a war robe",
+   "furry": "none",
+   "work": "lore",
+   "heritage": "chinese",
+   "skin": "fair, ruddy",
+   "look": "a Chinese face: long black hair in a topknot under a red cloth, a long flowing black beard, fair ruddy skin, long narrow phoenix eyes, a broad straight nose",
+   "body_note": "broad fair ruddy forearms below the lamellar",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Chinese guandao sworn general",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Polearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless coat of gilt lamellar over a long jade-green silk war robe, a tiger-head belt buckle, a short red cloak, black boots",
+  "gear": "a guandao: a long glaive with a heavy crescent blade and a dragon-head guard",
+  "colors": [
+   [
+    "war-robe jade",
+    "#1f7a5a"
+   ],
+   [
+    "lamellar gilt",
+    "#d5b671"
+   ],
+   [
+    "cloak red",
+    "#b02a2a"
+   ]
+  ],
+  "persona": "",
+  "personality": "dignified, loyal, proud; reads old war chronicles by lamplight",
+  "expression": "a stern, proud gaze, chin raised",
+  "height_cm": 185,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "weapon-and-shield": {
+  "_sheet": {
+   "skill": "Weapon and shield",
+   "class": "Melee",
+   "body": "hunk",
+   "archetype_family": "cool guy",
+   "twist": "gate guard who has turned back three warbands behind his painted tiger shield and yawns describing it",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open soldier's vest over a bare chest",
+   "furry": "none",
+   "work": "athletics",
+   "heritage": "korean",
+   "skin": "fair",
+   "look": "a Korean face: short black hair swept back, clean-shaven, fair skin, single-lidded dark eyes, a straight nose, a strong square jaw",
+   "body_note": "fair chest and broad shoulders bare in the open vest",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Korean tiger-shield gate guard",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Weapon and shield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short sleeveless dark-blue soldier's vest open over his bare chest, a red sash, wide pale trousers bound at the shin, a black felt soldier's hat with a red tassel, straw sandals",
+  "gear": "a curved Korean sabre and a round rattan shield painted with a snarling tiger face",
+  "colors": [
+   [
+    "soldier blue",
+    "#1f3560"
+   ],
+   [
+    "tassel red",
+    "#ae403c"
+   ],
+   [
+    "trouser pale",
+    "#e8e4d8"
+   ]
+  ],
+  "persona": "",
+  "personality": "relaxed, unflappable, quietly cocky",
+  "expression": "a lazy, confident half-smile",
+  "height_cm": 180,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dual-wield": {
+  "_sheet": {
+   "skill": "Dual wield",
+   "class": "Melee",
+   "body": "lean",
+   "archetype_family": "sly rogue",
+   "twist": "river smuggler who fights with butterfly swords and never stops chewing sunflower seeds, even mid-duel",
+   "clothing_family": "skintight",
+   "clothing_subtype": "black wuxia suit, sleeves bound",
+   "furry": "none",
+   "work": "roguery",
+   "heritage": "chinese",
+   "skin": "light tan",
+   "look": "a Chinese face: a short black crop, a thin moustache, light tan skin, narrow mocking eyes, a flat straight nose, high cheekbones",
+   "body_note": "lean light-tan forearms bare from the bound sleeves",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Chinese butterfly-sword smuggler",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Dual wield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skintight black cotton wuxia suit with the sleeves bound by red cords, a mustard sash knotted at the side, black cloth shoes",
+  "gear": "a pair of Chinese butterfly swords",
+  "colors": [
+   [
+    "wuxia black",
+    "#1a1a1e"
+   ],
+   [
+    "cord red",
+    "#de5a5e"
+   ],
+   [
+    "sash mustard",
+    "#c9a227"
+   ]
+  ],
+  "persona": "",
+  "personality": "sly, lazy-eyed, quick; spits shells at his enemies",
+  "expression": "a sly, chewing smirk",
+  "height_cm": 174,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "single-weapon": {
+  "_sheet": {
+   "skill": "Single weapon",
+   "class": "Melee",
+   "body": "slender",
+   "archetype_family": "aloof prince",
+   "twist": "first-ranked scholar of the imperial exams who took up the jian because poetry bored him, and answers every challenge with a poem first",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "white hanfu with wide sleeves",
+   "furry": "none",
+   "work": "tailoring",
+   "heritage": "chinese",
+   "skin": "fair",
+   "look": "a Chinese face: long straight black hair half-tied with a jade pin, clean-shaven, fair porcelain skin, long-lashed narrow phoenix eyes, a fine straight nose",
+   "body_note": "slender fair wrists below the wide sleeves",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Chinese jian laureate",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Single weapon",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a flowing white silk hanfu with wide sleeves and a pale-blue inner robe, a jade-green sash, white cloth boots",
+  "gear": "a straight jian sword with a long white tassel",
+  "colors": [
+   [
+    "hanfu white",
+    "#f6f6f2"
+   ],
+   [
+    "inner pale blue",
+    "#b8d4ec"
+   ],
+   [
+    "sash jade",
+    "#359d79"
+   ]
+  ],
+  "persona": "",
+  "personality": "aloof, refined, faintly bored; impeccable manners",
+  "expression": "a cool, distant gaze",
+  "height_cm": 180,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unarmed": {
+  "_sheet": {
+   "skill": "Unarmed",
+   "class": "Melee",
+   "body": "hunk",
+   "archetype_family": "lazy slacker",
+   "twist": "drunken-fist master who fights better the more he drinks and claims he has never been sober in a fight",
+   "clothing_family": "revealing",
+   "clothing_subtype": "ragged",
+   "furry": "none",
+   "work": "cooking",
+   "heritage": "chinese",
+   "skin": "light tan",
+   "look": "a Chinese face: messy black hair tied in a loose knot, black stubble, light tan skin flushed with wine, half-closed narrow eyes, a broad nose, a lopsided grin",
+   "body_note": "light-tan chest and abs bare in the open jacket",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Chinese drunken-fist master",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Unarmed",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a frayed, wine-stained sleeveless wine-red silk jacket, its frog buttons long lost, hanging open over his bare chest, wide black trousers bound at the ankle, cloth shoes, a gourd of wine on a cord at his hip",
+  "gear": "bare fists and a gourd of rice wine",
+  "colors": [
+   [
+    "wine red",
+    "#7a1a2a"
+   ],
+   [
+    "trouser black",
+    "#1c1c20"
+   ],
+   [
+    "gourd gold",
+    "#d88548"
+   ]
+  ],
+  "persona": "",
+  "personality": "lazy, merry, sloppy until he is not",
+  "expression": "a woozy, lopsided grin",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "beast-form": {
+  "_sheet": {
+   "skill": "Beast form",
+   "class": "Melee",
+   "body": "bara",
+   "archetype_family": "bad boy",
+   "twist": "oni-blooded brawler who picks a fight with the biggest man in every town and lets the oni finish it",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "tiger-skin loincloth",
+   "furry": "none",
+   "work": "intimidation",
+   "heritage": "japanese",
+   "skin": "light tan",
+   "look": "a Japanese face: wild spiky black hair, a short black beard, light tan skin, fierce narrow dark eyes, a broad nose, heavy brows",
+   "body_note": "massive light-tan chest and arms",
+   "dress": "eastern",
+   "bulge": "large"
+  },
+  "name": "Japanese oni-blood brawler",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Beast form",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "bare-chested, a short tiger-striped fur loincloth on a thick red rope belt, iron cuffs on both wrists, bare legs, straw sandals",
+  "gear": "no weapon: bare fists in iron cuffs",
+  "colors": [
+   [
+    "tiger orange",
+    "#d2731f"
+   ],
+   [
+    "rope red",
+    "#a02020"
+   ],
+   [
+    "cuff iron",
+    "#4a4e52"
+   ]
+  ],
+  "persona": "",
+  "personality": "cocky, rowdy, rude; grins wider the worse it gets",
+  "expression": "a fanged, taunting grin",
+  "height_cm": 182,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  },
+  "transform": "a towering red oni: a massive bara build in deep red hide, two curved yellow horns, long tusks, a wild black mane, black iron-hard claws, eyes burning yellow"
+ },
+ "unorthodox-melee": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Melee",
+   "body": "hunk",
+   "archetype_family": "gentleman",
+   "twist": "castle retainer who disarms men with an iron war fan, then fans them cool while they get their breath back",
+   "clothing_family": "armored",
+   "clothing_subtype": "light samurai armor over a hakama",
+   "furry": "none",
+   "work": "leadership",
+   "heritage": "japanese",
+   "skin": "fair",
+   "look": "a Japanese face: neat black hair in a samurai topknot, clean-shaven, fair skin, calm single-lidded eyes, a straight nose, a gentle mouth",
+   "body_note": "fair strong forearms below the armored sleeves",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Japanese iron-fan retainer",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "light samurai armor: a lacquered plum chest plate, small shoulder plates and armored sleeves, laced with gold cord over a dark hakama, white tabi, straw sandals",
+  "gear": "a heavy iron war fan with a lacquered gold face",
+  "colors": [
+   [
+    "lacquer plum",
+    "#5a2048"
+   ],
+   [
+    "lacing gold",
+    "#d4a640"
+   ],
+   [
+    "hakama charcoal",
+    "#2e2f33"
+   ]
+  ],
+  "persona": "",
+  "personality": "courteous, gracious, unflappable",
+  "expression": "a polite, gentle smile",
+  "height_cm": 178,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "bow": {
+  "_sheet": {
+   "skill": "Bow",
+   "class": "Ranged",
+   "body": "hunk",
+   "archetype_family": "kuudere",
+   "twist": "mountain archer who answers every question with one word and every insult with one arrow",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "fitted hide hunting jacket with bone beads",
+   "furry": "none",
+   "work": "survival",
+   "heritage": "korean",
+   "skin": "fair",
+   "look": "a Korean face: short black hair under a fur cap, clean-shaven, fair skin, single-lidded calm dark eyes, a straight nose, a clean square jaw",
+   "body_note": "fair forearms bound in leather arm guards",
+   "dress": "wolfkin",
+   "bulge": "none"
+  },
+  "name": "Korean horn-bow hunter",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Bow",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted hide hunting jacket trimmed with fox fur and strings of bone beads, leather arm guards, a wide black sash, fitted grey trousers bound at the shin, fur-lined boots",
+  "gear": "a short curved Korean horn bow and a quiver of black-fletched arrows",
+  "colors": [
+   [
+    "hide brown",
+    "#5d4b3b"
+   ],
+   [
+    "fox trim",
+    "#d07a3a"
+   ],
+   [
+    "bead ivory",
+    "#efe8d6"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, silent, exact; warmer to his horse than to people",
+  "expression": "a flat, cool stare",
+  "height_cm": 181,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crossbow": {
+  "_sheet": {
+   "skill": "Crossbow",
+   "class": "Ranged",
+   "body": "bara",
+   "archetype_family": "genius scientist",
+   "twist": "tinkerer who has rebuilt his grandfather's repeating crossbow nine times and calls every version a failure",
+   "clothing_family": "military",
+   "clothing_subtype": "open engineer's frock coat and tricorne (sapper)",
+   "furry": "none",
+   "work": "crafting",
+   "heritage": "chinese",
+   "skin": "fair",
+   "look": "a Chinese face: short black hair under a brass-rimmed loupe band, a neat black goatee, fair skin, bright narrow eyes, a straight nose, ink on one cheekbone",
+   "body_note": "broad fair wrists below the pushed-up sleeves",
+   "dress": "western",
+   "bulge": "none"
+  },
+  "name": "Chinese repeating-crossbow tinkerer",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Crossbow",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long dark-green European military engineer's coat with cornflower-blue facings, worn open with the sleeves pushed up, a tool baldric across a buff waistcoat, a black tricorne pushed back, tight buff breeches, black boots",
+  "gear": "a lacquered red repeating crossbow with a brass bolt magazine and a pump lever",
+  "colors": [
+   [
+    "engineer green",
+    "#2f5a3a"
+   ],
+   [
+    "buff",
+    "#c8a878"
+   ],
+   [
+    "facing cornflower",
+    "#6488d8"
+   ]
+  ],
+  "persona": "",
+  "personality": "restless, brilliant, never satisfied",
+  "expression": "a squinting, calculating frown",
+  "height_cm": 178,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "throwing": {
+  "_sheet": {
+   "skill": "Throwing",
+   "class": "Ranged",
+   "body": "lean",
+   "archetype_family": "bishop cynic",
+   "twist": "shinobi who quit his clan and throws spikes at anyone who says its name",
+   "clothing_family": "skintight",
+   "clothing_subtype": "sleeveless shinobi top and tight trousers",
+   "furry": "none",
+   "work": "roguery",
+   "heritage": "japanese",
+   "skin": "fair",
+   "look": "a Japanese face: shaggy black hair over one eye, clean-shaven, fair skin, sharp single-lidded eyes, a narrow nose, a thin scar on the chin",
+   "body_note": "lean fair arms bare from the sleeveless top",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Japanese runaway shinobi",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Throwing",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skintight sleeveless dark indigo shinobi top, wrapped grey forearms, a black sash, skintight indigo trousers bound at the shin, split-toe tabi boots",
+  "gear": "a bandolier of bo-shuriken throwing spikes",
+  "colors": [
+   [
+    "shinobi indigo",
+    "#1e2448"
+   ],
+   [
+    "wrap grey",
+    "#9a9ea4"
+   ],
+   [
+    "blade glint",
+    "#a3aeba"
+   ]
+  ],
+  "persona": "",
+  "personality": "bitter, guarded, sardonic; trusts nobody",
+  "expression": "a cold, narrowed glare",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "firearm": {
+  "_sheet": {
+   "skill": "Firearm",
+   "class": "Ranged",
+   "body": "hunk",
+   "archetype_family": "cool guy",
+   "twist": "matchlock gunner who reloads before the smoke clears and never once looks to see if he hit",
+   "clothing_family": "armored",
+   "clothing_subtype": "black-lacquered ashigaru cuirass and jingasa hat",
+   "furry": "none",
+   "work": "smithing",
+   "heritage": "japanese",
+   "skin": "light tan",
+   "look": "a Japanese face: short black hair under a conical hat, light stubble, light tan skin, bored single-lidded eyes, a broad nose, a square jaw",
+   "body_note": "light-tan forearms bare below the armored sleeves",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Japanese ashigaru matchlock gunner",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Firearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a black-lacquered ashigaru cuirass over a short rust-orange jacket, a conical black jingasa hat, fitted rust-orange trousers bound at the shin, straw sandals",
+  "gear": "a long tanegashima matchlock with a smouldering match cord",
+  "colors": [
+   [
+    "lacquer black",
+    "#1a1a1c"
+   ],
+   [
+    "jacket rust",
+    "#d2723f"
+   ],
+   [
+    "match-cord tan",
+    "#c8b090"
+   ]
+  ],
+  "persona": "",
+  "personality": "unhurried, deadpan, steady under fire",
+  "expression": "a bored, half-lidded look",
+  "height_cm": 177,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-ranged": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Ranged",
+   "body": "hunk",
+   "archetype_family": "showman",
+   "twist": "street performer who spins a rope dart round his body between fights and catches thrown coins on its point",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "dancer's silk trousers and armlets, bare chest",
+   "furry": "none",
+   "work": "artistry",
+   "heritage": "chinese",
+   "skin": "light tan",
+   "look": "a Chinese face: a long black braid, clean-shaven, light tan skin, laughing narrow eyes, a broad straight nose, dimples",
+   "body_note": "lean-muscled light-tan chest and arms bare under gold armlets",
+   "dress": "southern",
+   "bulge": "none"
+  },
+  "name": "Chinese rope-dart street performer",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "bare-chested, loose saffron dancer's silk trousers gathered at the ankle, a scarlet waist cord, gold armlets on both arms, bare feet",
+  "gear": "a rope dart: a steel dart on a long red rope",
+  "colors": [
+   [
+    "dancer saffron",
+    "#f07418"
+   ],
+   [
+    "waist scarlet",
+    "#d0312d"
+   ],
+   [
+    "armlet gold",
+    "#b5913f"
+   ]
+  ],
+  "persona": "",
+  "personality": "showy, nimble, cheerful; passes the hat after every fight",
+  "expression": "a bright showman's grin",
+  "height_cm": 177,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "fire-magic": {
+  "_sheet": {
+   "skill": "Fire",
+   "class": "Magic",
+   "body": "hunk",
+   "archetype_family": "lecher",
+   "twist": "bathhouse fire-stoker who heats the company bath with a snap and lingers to check the temperature",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "linen bath drawers and towel",
+   "furry": "none",
+   "work": "cooking",
+   "heritage": "korean",
+   "skin": "fair, flushed",
+   "look": "a Korean face: damp black hair pushed back, clean-shaven, fair skin flushed with heat, sly single-lidded eyes, a straight nose, full lips",
+   "body_note": "fair steam-flushed chest and shoulders",
+   "dress": "southern",
+   "bulge": "none"
+  },
+  "name": "Korean bathhouse fire-stoker",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Fire",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "bare-chested, a white towel round his neck, short fitted coral linen bath drawers, a gold anklet, wooden bath clogs",
+  "gear": "a pair of iron fire tongs and a ball of flame in his palm",
+  "colors": [
+   [
+    "drawers coral",
+    "#f07a63"
+   ],
+   [
+    "towel white",
+    "#f4f2ee"
+   ],
+   [
+    "ember orange",
+    "#e05a18"
+   ]
+  ],
+  "persona": "",
+  "personality": "warm, teasing, shameless; always lingering",
+  "expression": "a sly, heated smile",
+  "height_cm": 179,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "frost-magic": {
+  "_sheet": {
+   "skill": "Frost",
+   "class": "Magic",
+   "body": "slender",
+   "archetype_family": "kuudere",
+   "twist": "winter scholar who answers to no one and leaves hot rice, unsigned, at the door of every freezing traveller",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "slate elven over-robe with silver leaves",
+   "furry": "none",
+   "work": "lore",
+   "heritage": "korean",
+   "skin": "pale fair",
+   "look": "a Korean face: long straight black hair tied low, clean-shaven, pale fair skin, cool single-lidded eyes, a fine straight nose, thin lips",
+   "body_note": "pale slender hands and throat",
+   "dress": "elven",
+   "bulge": "none"
+  },
+  "name": "Korean winter scholar",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Frost",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long flowing elven over-robe of slate-blue silk embroidered with silver leaves, an ice-blue inner layer, a thin silver circlet, soft white boots",
+  "gear": "a frost-rimed calligraphy brush trailing ice",
+  "colors": [
+   [
+    "embroidery silver",
+    "#dfe6ec"
+   ],
+   [
+    "inner ice",
+    "#c4def0"
+   ],
+   [
+    "robe slate",
+    "#4a5a70"
+   ]
+  ],
+  "persona": "",
+  "personality": "cold, terse, precise; secretly kind to the cold and hungry",
+  "expression": "a cool, indifferent stare",
+  "height_cm": 179,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "lightning-magic": {
+  "_sheet": {
+   "skill": "Lightning",
+   "class": "Magic",
+   "body": "hunk",
+   "archetype_family": "genki",
+   "twist": "lightning dancer who races his own bolts to the target and sulks when they win",
+   "clothing_family": "skintight",
+   "clothing_subtype": "cropped long-sleeved high-collared silk jacket and tight trousers",
+   "furry": "none",
+   "work": "athletics",
+   "heritage": "korean",
+   "skin": "fair",
+   "look": "a Korean face: a sharp black undercut fringe, clean-shaven, fair skin, bright single-lidded eyes, a straight nose, a wide grin",
+   "body_note": "fair lean-muscled abs bare below the cropped jacket",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Korean thunder-step dancer",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Lightning",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skintight long-sleeved violet silk jacket cut short above the navel with a high stand collar, azure lightning embroidered down both sleeves, a wide black sash, skintight black trousers, soft black boots",
+  "gear": "crackling violet lightning in both hands, a ribboned staff",
+  "colors": [
+   [
+    "embroidery azure",
+    "#2a7fd4"
+   ],
+   [
+    "jacket violet",
+    "#9668da"
+   ],
+   [
+    "trouser black",
+    "#141418"
+   ]
+  ],
+  "persona": "",
+  "personality": "cheerful, competitive, bouncy; never sits still",
+  "expression": "a whooping, delighted grin",
+  "height_cm": 178,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dark-magic": {
+  "_sheet": {
+   "skill": "Dark",
+   "class": "Magic",
+   "body": "slender",
+   "archetype_family": "bishop cynic",
+   "twist": "gloomy poet who writes a death poem for each enemy before the fight and sneers at the ones who live",
+   "clothing_family": "revealing",
+   "clothing_subtype": "Victorian velvet tailcoat open over a bare chest",
+   "furry": "none",
+   "work": "artistry",
+   "heritage": "japanese",
+   "skin": "pale fair",
+   "look": "a Japanese face: long black hair falling over one eye, clean-shaven, pale fair skin, gloomy single-lidded eyes, a fine narrow nose, thin lips",
+   "body_note": "pale slender chest bare under the open tailcoat",
+   "dress": "western",
+   "bulge": "none"
+  },
+  "name": "Japanese death-poem shadowcaster",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Dark",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a black velvet Victorian tailcoat worn open over his bare chest, a loose white cravat, a silver watch chain, narrow black trousers, pointed black boots",
+  "gear": "a brush and a scroll of death poems, black shadow pouring from the ink",
+  "colors": [
+   [
+    "gothic black",
+    "#151518"
+   ],
+   [
+    "chain silver",
+    "#8d9aa7"
+   ],
+   [
+    "ink violet",
+    "#3a1a4a"
+   ]
+  ],
+  "persona": "",
+  "personality": "gloomy, sardonic, melodramatic",
+  "expression": "a sullen, contemptuous sneer",
+  "height_cm": 178,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "elemental-magic": {
+  "_sheet": {
+   "skill": "Elemental",
+   "class": "Magic",
+   "body": "mature",
+   "archetype_family": "ancient sage",
+   "twist": "old master of the five phases who settles every argument by turning it into water, wood, fire, metal and earth in turn",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "old-empire ritual robe with five-colour hem",
+   "furry": "none",
+   "work": "alchemy",
+   "heritage": "chinese",
+   "skin": "fair",
+   "look": "a Chinese face: long white hair in a topknot, a long white beard, fair weathered skin, calm narrow eyes, a straight nose, deep laugh lines",
+   "body_note": "fair weathered hands with long fingers",
+   "dress": "dragonkin",
+   "bulge": "none"
+  },
+  "name": "Chinese five-phase master",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Elemental",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long black old-empire ritual robe banded at the hem in five colours over an ochre inner robe, a bronze collar of dragon scales, wide sleeves, black cloth boots",
+  "gear": "a long gourd-topped staff, five floating orbs of water, wood, fire, metal and earth circling him",
+  "colors": [
+   [
+    "ritual ochre",
+    "#c08a2a"
+   ],
+   [
+    "robe black",
+    "#0c0c0e"
+   ],
+   [
+    "bronze ring",
+    "#8a6a3a"
+   ]
+  ],
+  "persona": "",
+  "personality": "serene, wry, patient; laughs at impatience",
+  "expression": "a serene, amused smile",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "blood-magic": {
+  "_sheet": {
+   "skill": "Blood",
+   "class": "Magic",
+   "body": "lean",
+   "archetype_family": "smiling schemer",
+   "twist": "palace physician who keeps a vial of everyone's blood, for their health",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "arabesque silk over-robe over a fitted tunic",
+   "furry": "none",
+   "work": "doctor",
+   "heritage": "korean",
+   "skin": "pale fair",
+   "look": "a Korean face: neat black hair under a black horsehair cap, clean-shaven, pale fair skin, smiling single-lidded eyes, a thin straight nose",
+   "body_note": "pale fair wrists and long fingers stained red",
+   "dress": "catfolk",
+   "bulge": "none"
+  },
+  "name": "Korean palace blood-physician",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Blood",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long sleeveless royal-blue silk over-robe patterned with gold arabesques, worn open over a fitted black silk tunic, a black horsehair cap, narrow black trousers, soft black shoes",
+  "gear": "a rack of glass blood vials and floating needles of hardened blood",
+  "colors": [
+   [
+    "over-robe royal blue",
+    "#2850c8"
+   ],
+   [
+    "arabesque gold",
+    "#e0b84a"
+   ],
+   [
+    "tunic black",
+    "#121214"
+   ]
+  ],
+  "persona": "",
+  "personality": "smiling, gentle-voiced, quietly menacing",
+  "expression": "a sweet, unblinking smile",
+  "height_cm": 177,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-magic": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Magic",
+   "body": "lean",
+   "archetype_family": "innocent sweetheart",
+   "twist": "paper-folder who folds a thousand cranes a week and gives the spare ones to the wounded",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "plain kimono with tied-back sleeves",
+   "furry": "none",
+   "work": "tailoring",
+   "heritage": "japanese",
+   "skin": "fair",
+   "look": "a Japanese face: soft black hair tied back with a white cord, clean-shaven, fair skin, gentle single-lidded eyes, a small straight nose, a soft smile",
+   "body_note": "fair lean forearms bare from the tied-back sleeves",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Japanese paper-crane folder",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a plain sky-blue kimono with the sleeves tied back by a white cord, a navy hakama, white tabi, wooden sandals",
+  "gear": "paper magic: a swirl of folded paper cranes that cut like blades",
+  "colors": [
+   [
+    "kimono sky",
+    "#64ace4"
+   ],
+   [
+    "hakama navy",
+    "#1b2747"
+   ],
+   [
+    "crane paper",
+    "#f8f4ec"
+   ]
+  ],
+  "persona": "",
+  "personality": "sweet, earnest, endlessly patient",
+  "expression": "a soft, hopeful smile",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "fae": {
+  "_sheet": {
+   "skill": "Fae",
+   "class": "Spirit",
+   "body": "hunk",
+   "archetype_family": "lecher",
+   "twist": "drifter who flirted with a mountain fairy and has glowed in the dark ever since, which he insists is an advantage",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open riding coat over a bare chest, cravat",
+   "furry": "none",
+   "work": "artistry",
+   "heritage": "korean",
+   "skin": "fair, glowing",
+   "look": "a Korean face: tousled black hair with a glowing petal tucked behind one ear, clean-shaven, fair skin with a faint glow, flirty single-lidded eyes, a straight nose, full lips",
+   "body_note": "fair chest bare under the open riding coat, faintly glowing",
+   "dress": "western",
+   "bulge": "none"
+  },
+  "name": "Korean fairy-kissed drifter",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Fae",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long European highwayman's teal riding coat with deep cuffs, worn open over his bare chest, a rose silk cravat at his bare throat, fitted black breeches, tall soft boots",
+  "gear": "fairy glamour: glowing petals and pixie lights swirling round him",
+  "colors": [
+   [
+    "coat teal",
+    "#1a7a7a"
+   ],
+   [
+    "cravat rose",
+    "#d9607a"
+   ],
+   [
+    "breeches black",
+    "#1a1a1e"
+   ]
+  ],
+  "persona": "",
+  "personality": "flirty, careless, cheerful; hits on everyone",
+  "expression": "a flirty, sparkling wink",
+  "height_cm": 181,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "holy": {
+  "_sheet": {
+   "skill": "Holy",
+   "class": "Spirit",
+   "body": "bara",
+   "archetype_family": "nice guy",
+   "twist": "healer who believes every wound can be healed with enough light and a warm meal, and ladles out both",
+   "clothing_family": "armored",
+   "clothing_subtype": "steppe lamellar over a quilted kaftan",
+   "furry": "none",
+   "work": "doctor",
+   "heritage": "korean",
+   "skin": "fair",
+   "look": "a Korean face: short black hair, clean-shaven, fair skin, warm single-lidded eyes, a broad straight nose, round cheeks",
+   "body_note": "broad fair hands and thick wrists",
+   "dress": "northern",
+   "bulge": "none"
+  },
+  "name": "Korean soup-pot healer",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Holy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a coat of small plum-lacquered steppe lamellar laced over a quilted grey kaftan, a dark sable-fur collar, iron vambraces, fitted grey trousers, felt boots",
+  "gear": "an iron ladle and a small black pot, warm holy light rising with its steam",
+  "colors": [
+   [
+    "lamellar plum",
+    "#6e2a4c"
+   ],
+   [
+    "kaftan grey",
+    "#9a9ea4"
+   ],
+   [
+    "holy gold",
+    "#f0d070"
+   ]
+  ],
+  "persona": "",
+  "personality": "kind, earnest, steady; feeds the wounded first",
+  "expression": "a warm, earnest smile",
+  "height_cm": 179,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "spirit-nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Spirit",
+   "body": "lean",
+   "archetype_family": "cool guy",
+   "twist": "mountain hermit followed by a white spirit fox he pretends not to notice",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "long elven riding coat",
+   "furry": "none",
+   "work": "nature",
+   "heritage": "japanese",
+   "skin": "fair",
+   "look": "a Japanese face: long black hair loose to the shoulders, clean-shaven, fair skin, cool single-lidded eyes, a straight narrow nose, a faint smile",
+   "body_note": "lean fair arms and collarbones",
+   "dress": "elven",
+   "bulge": "none"
+  },
+  "name": "Japanese white-fox hermit",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a high-collared pale-gold elven riding coat of silk, cut long and split at the back, silver leaf buttons, a vermilion sash, fitted pale grey trousers, tall soft boots",
+  "gear": "a bamboo staff, a glowing white spirit fox padding beside him",
+  "colors": [
+   [
+    "coat pale gold",
+    "#e6d28a"
+   ],
+   [
+    "leaf silver",
+    "#c0c8cc"
+   ],
+   [
+    "sash vermilion",
+    "#d9394a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, aloof, dry; quietly fond of the fox",
+  "expression": "a cool, sideways glance",
+  "height_cm": 177,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "faith": {
+  "_sheet": {
+   "skill": "Faith",
+   "class": "Spirit",
+   "body": "mature",
+   "archetype_family": "daddy",
+   "twist": "family elder who carries a lacquered box of the family's names on every march and reads one aloud before each fight",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "white hanbok with a wide gat hat",
+   "furry": "none",
+   "work": "lore",
+   "heritage": "korean",
+   "skin": "fair",
+   "look": "a Korean face: grey hair in a topknot under a black gat hat, a long grey beard, fair weathered skin, gentle single-lidded eyes, a straight nose",
+   "body_note": "fair weathered hands",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Korean ancestor-rite elder",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Faith",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long white hanbok overcoat over pale-grey trousers, a wide black horsehair gat hat with a bead strap, a pale-blue sash, white padded socks",
+  "gear": "a lacquered box of name tablets, the names glowing gold as he reads them",
+  "colors": [
+   [
+    "hanbok white",
+    "#dfdaca"
+   ],
+   [
+    "gat black",
+    "#141416"
+   ],
+   [
+    "sash pale blue",
+    "#9ab8d8"
+   ]
+  ],
+  "persona": "",
+  "personality": "warm, dignified, fatherly; remembers every merc's family name",
+  "expression": "a calm, fatherly smile",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "draconic": {
+  "_sheet": {
+   "skill": "Draconic",
+   "class": "Spirit",
+   "body": "hunk",
+   "archetype_family": "cool guy",
+   "twist": "keeper of a river-dragon spirit who walks into floods with his hands in his sleeves",
+   "clothing_family": "armored",
+   "clothing_subtype": "old-empire bronze scale armor",
+   "furry": "none",
+   "work": "leadership",
+   "heritage": "chinese",
+   "skin": "light tan",
+   "look": "a Chinese face: long black hair in a high ponytail, clean-shaven, light tan skin, cool narrow eyes with gold flecks, a straight nose, a sharp jaw",
+   "body_note": "light-tan neck and strong forearms",
+   "dress": "dragonkin",
+   "bulge": "none"
+  },
+  "name": "Chinese river-dragon keeper",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Draconic",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "old-empire bronze scale armor with a gold dragon-coil breastplate, scaled shoulder guards, a long teal sash, dark trousers, black boots",
+  "gear": "a long spear, a slim teal river-dragon spirit coiling round him",
+  "colors": [
+   [
+    "scale bronze",
+    "#745427"
+   ],
+   [
+    "river teal",
+    "#1a7a7a"
+   ],
+   [
+    "coil gold",
+    "#d8b050"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, composed, unbothered",
+  "expression": "a cool, composed look",
+  "height_cm": 182,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-companion": {
+  "_sheet": {
+   "skill": "Animal companion",
+   "class": "Spirit",
+   "body": "hunk",
+   "archetype_family": "genki",
+   "twist": "big-hearted wanderer who shares every meal half and half with his white Jindo dog",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open quilted kaftan with fox collar over a bare chest",
+   "furry": "none",
+   "work": "animal-handling",
+   "heritage": "korean",
+   "skin": "fair",
+   "look": "a Korean face: messy short black hair, light stubble, fair skin, cheerful single-lidded eyes, a broad straight nose, a big grin",
+   "body_note": "fair chest bare under the open kaftan",
+   "dress": "northern",
+   "bulge": "none"
+  },
+  "name": "Korean Jindo-dog wanderer",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Animal companion",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "an open dark-red quilted kaftan with a fox-fur collar over his bare chest, loose brown trousers tucked into felt boots",
+  "gear": "a walking stick, and a big white Jindo dog companion at his side",
+  "colors": [
+   [
+    "kaftan red",
+    "#93443f"
+   ],
+   [
+    "fox fur",
+    "#d88a4a"
+   ],
+   [
+    "trouser brown",
+    "#6b5236"
+   ]
+  ],
+  "persona": "",
+  "personality": "bright, chatty, generous",
+  "expression": "a big, sunny grin",
+  "height_cm": 180,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-spirit": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Spirit",
+   "body": "hunk",
+   "archetype_family": "sly rogue",
+   "twist": "drifter who won a one-eyed haunted umbrella at dice and uses it as a weapon, a shield and a lookout",
+   "clothing_family": "revealing",
+   "clothing_subtype": "fur cape thrown back over a bare chest",
+   "furry": "none",
+   "work": "negotiation",
+   "heritage": "japanese",
+   "skin": "light tan",
+   "look": "a Japanese face: shaggy black hair, black stubble, light tan skin, sly single-lidded eyes, a broad nose, a crooked smile",
+   "body_note": "light-tan chest bare under the thrown-back fur cape",
+   "dress": "northern",
+   "bulge": "none"
+  },
+  "name": "Japanese haunted-umbrella drifter",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a hooded grey wolf-fur cape thrown back over his shoulders, his chest bare, a red sash, fitted verdigris-green trousers, tall felt boots",
+  "gear": "a haunted red paper umbrella with one blinking eye and a long tongue",
+  "colors": [
+   [
+    "trouser verdigris",
+    "#4a9a8a"
+   ],
+   [
+    "cape fur grey",
+    "#8a8a86"
+   ],
+   [
+    "umbrella red",
+    "#c41e3a"
+   ]
+  ],
+  "persona": "",
+  "personality": "sly, easy-going, lucky; talks to the umbrella",
+  "expression": "a sly, crooked smile",
+  "height_cm": 179,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Work",
+   "body": "bear",
+   "archetype_family": "gentle giant",
+   "twist": "huge tea-grower who knows every bush on the mountain by the smell of its leaves",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "tea-picker's smock (workwear)",
+   "furry": "none",
+   "work": "nature",
+   "heritage": "chinese",
+   "skin": "light tan",
+   "look": "a Chinese face: short black hair under a straw hat, a short black beard, light tan skin, gentle narrow eyes, a broad nose, round cheeks",
+   "body_note": "big light-tan forearms below rolled sleeves",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Chinese mountain tea-grower",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a loose sage-green cotton tea-picker's smock with rolled sleeves, a wide woven straw hat, loose trousers rolled to the calf, straw sandals",
+  "gear": "a woven tea basket and a small curved knife",
+  "colors": [
+   [
+    "tea sage",
+    "#9caf88"
+   ],
+   [
+    "straw",
+    "#d8c08a"
+   ],
+   [
+    "leaf green",
+    "#3a6a2a"
+   ]
+  ],
+  "persona": "",
+  "personality": "gentle, slow, soft-voiced",
+  "expression": "a shy, gentle smile",
+  "height_cm": 183,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "athletics": {
+  "_sheet": {
+   "skill": "Athletics",
+   "class": "Work",
+   "body": "musclegut",
+   "archetype_family": "gentle giant",
+   "twist": "sumo wrestler who hauls the supply cart up every hill himself so the oxen can rest",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "sumo mawashi",
+   "furry": "none",
+   "work": "athletics",
+   "heritage": "japanese",
+   "skin": "light tan",
+   "look": "a Japanese face: black hair oiled into a topknot, clean-shaven, light tan skin, small narrow eyes, a broad nose, full cheeks",
+   "body_note": "huge light-tan belly and chest",
+   "dress": "eastern",
+   "bulge": "large"
+  },
+  "name": "Japanese sumo strongman",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Athletics",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "bare-chested, a thick dark-blue silk mawashi belt wound tight round his hips, a white rope at the waist, barefoot",
+  "gear": "a handful of purifying salt and a heavy wooden cart shaft",
+  "colors": [
+   [
+    "mawashi blue",
+    "#1c3a6a"
+   ],
+   [
+    "rope white",
+    "#f0ece4"
+   ],
+   [
+    "salt grey",
+    "#718eaa"
+   ]
+  ],
+  "persona": "",
+  "personality": "gentle, polite, immovable",
+  "expression": "a calm, polite smile",
+  "height_cm": 181,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "mining": {
+  "_sheet": {
+   "skill": "Mining",
+   "class": "Work",
+   "body": "bara",
+   "archetype_family": "smiling schemer",
+   "twist": "jade miner who pockets the best stone and sells it back to the mine owner at twice the price",
+   "clothing_family": "revealing",
+   "clothing_subtype": "riveted iron chest-strap over a bare chest",
+   "furry": "none",
+   "work": "mining",
+   "heritage": "chinese",
+   "skin": "light tan",
+   "look": "a Chinese face: short black hair, a thin moustache, light tan skin dusted green with jade, shrewd narrow eyes, a straight nose",
+   "body_note": "broad light-tan chest bare under the iron chest-strap",
+   "dress": "orcish",
+   "bulge": "large"
+  },
+  "name": "Chinese jade miner",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Mining",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a riveted iron chest-strap and one iron shoulder guard over his bare chest, iron bracers, fitted black trousers tucked into iron-shod boots",
+  "gear": "a short pick and a lump of raw green jade",
+  "colors": [
+   [
+    "harness black",
+    "#3c3f45"
+   ],
+   [
+    "jade green",
+    "#2fa070"
+   ],
+   [
+    "ring iron",
+    "#6a6e72"
+   ]
+  ],
+  "persona": "",
+  "personality": "smiling, patient, crooked",
+  "expression": "a sly, satisfied smile",
+  "height_cm": 178,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "mining",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "cooking": {
+  "_sheet": {
+   "skill": "Cooking",
+   "class": "Work",
+   "body": "hunk",
+   "archetype_family": "showman",
+   "twist": "noodle-puller who stretches one lump of dough into a hundred strands and takes a bow for each",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "fitted white cook's jacket (service)",
+   "furry": "none",
+   "work": "cooking",
+   "heritage": "chinese",
+   "skin": "fair",
+   "look": "a Chinese face: short black hair under a white cloth cap, clean-shaven, fair skin, bright narrow eyes, a straight nose, a showman's grin",
+   "body_note": "fair forearms dusted with flour",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Chinese noodle-pulling chef",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Cooking",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted white cook's jacket with red frog buttons, a white cloth cap, a short red apron, fitted black trousers, cloth shoes",
+  "gear": "a long rope of pulled noodles stretched between his hands",
+  "colors": [
+   [
+    "cook white",
+    "#f6f6f2"
+   ],
+   [
+    "frog red",
+    "#c02030"
+   ],
+   [
+    "flour beige",
+    "#e8dcc0"
+   ]
+  ],
+  "persona": "",
+  "personality": "showy, cheerful, proud",
+  "expression": "a dazzling, proud grin",
+  "height_cm": 178,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crafting": {
+  "_sheet": {
+   "skill": "Crafting",
+   "class": "Work",
+   "body": "hunk",
+   "archetype_family": "strict perfectionist",
+   "twist": "castle-gate joiner who builds without a single nail and carves his mark inside every joint, where no one will ever see it",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "carpenter's haragake bib and momohiki (workwear)",
+   "furry": "none",
+   "work": "crafting",
+   "heritage": "japanese",
+   "skin": "light tan",
+   "look": "a Japanese face: short black hair under a twisted cloth band, light stubble, light tan skin, focused single-lidded eyes, a straight nose, a stern mouth",
+   "body_note": "light-tan arms and shoulders bare round the work bib",
+   "dress": "eastern",
+   "bulge": "large"
+  },
+  "name": "Japanese nail-less joiner",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Crafting",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short dark-blue carpenter's haragake work bib ending at the waist, over his bare chest and back, tight dark-blue momohiki trousers, a cloth band round his brow, split-toe work tabi",
+  "gear": "a long Japanese pull saw and a wooden mallet",
+  "colors": [
+   [
+    "bib blue",
+    "#24407a"
+   ],
+   [
+    "wood pale",
+    "#e0c89a"
+   ],
+   [
+    "band white",
+    "#dfdaca"
+   ]
+  ],
+  "persona": "",
+  "personality": "exacting, curt, proud of his work",
+  "expression": "a narrow, critical squint",
+  "height_cm": 179,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "tailoring": {
+  "_sheet": {
+   "skill": "Tailoring",
+   "class": "Work",
+   "body": "hunk",
+   "archetype_family": "kuudere",
+   "twist": "hanbok tailor who measures you once, in silence, and never gets it wrong",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "fitted hanbok jacket and trousers",
+   "furry": "none",
+   "work": "tailoring",
+   "heritage": "korean",
+   "skin": "fair",
+   "look": "a Korean face: neat black hair parted in the middle, clean-shaven, fair skin, calm single-lidded eyes, a fine straight nose",
+   "body_note": "fair long-fingered hands and wrists",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Korean hanbok tailor",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Tailoring",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted rose-pink silk hanbok jacket tied with a long ribbon, fitted ivory trousers, a pincushion on his wrist, soft white shoes",
+  "gear": "long tailor's shears and a bolt of silk",
+  "colors": [
+   [
+    "hanbok rose",
+    "#d9607a"
+   ],
+   [
+    "trouser ivory",
+    "#f2ead6"
+   ],
+   [
+    "ribbon navy",
+    "#1b2747"
+   ]
+  ],
+  "persona": "",
+  "personality": "quiet, cool, exacting; kind in deeds, not words",
+  "expression": "a calm, appraising look",
+  "height_cm": 180,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "survival": {
+  "_sheet": {
+   "skill": "Survival",
+   "class": "Work",
+   "body": "bara",
+   "archetype_family": "stoic warrior",
+   "twist": "matagi hunter who thanks every animal he kills and never takes more than the mountain gives",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "fur vest and hide leggings with bone charms",
+   "furry": "none",
+   "work": "survival",
+   "heritage": "japanese",
+   "skin": "light tan",
+   "look": "a Japanese face: rough black hair tied back, a short black beard, light tan weathered skin, steady single-lidded eyes, a broad nose",
+   "body_note": "broad light-tan neck and weathered hands",
+   "dress": "wolfkin",
+   "bulge": "none"
+  },
+  "name": "Japanese matagi mountain hunter",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Survival",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a thick serow-fur vest over a quilted grey jacket, bone charms on a cord, hide leggings, straw snow boots",
+  "gear": "a long hunting spear and a coil of rope",
+  "colors": [
+   [
+    "serow fur",
+    "#8a7a64"
+   ],
+   [
+    "quilted grey",
+    "#5c6068"
+   ],
+   [
+    "charm bone",
+    "#e0d6bc"
+   ]
+  ],
+  "persona": "",
+  "personality": "quiet, steady, respectful",
+  "expression": "a calm, weathered look",
+  "height_cm": 180,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "artistry": {
+  "_sheet": {
+   "skill": "Artistry",
+   "class": "Work",
+   "body": "bara",
+   "archetype_family": "narcissist",
+   "twist": "opera star who only plays the general and insists on wearing the paint off stage too",
+   "clothing_family": "costume",
+   "clothing_subtype": "themed costume (opera general)",
+   "furry": "none",
+   "work": "artistry",
+   "heritage": "chinese",
+   "skin": "fair",
+   "look": "a Chinese face: black hair under an opera helmet, a long black opera beard, fair skin painted red and black, fierce narrow eyes, a broad nose",
+   "body_note": "broad fair wrists under the embroidered cuffs",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Chinese painted-face opera general",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Artistry",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a Chinese opera general's costume: a stiff embroidered gold-and-red armored robe, a jewelled helmet with two long pheasant plumes, thick-soled black boots",
+  "gear": "a long red-tasselled opera spear",
+  "colors": [
+   [
+    "opera red",
+    "#c8202a"
+   ],
+   [
+    "embroidery gold",
+    "#e0b030"
+   ],
+   [
+    "jewel blue",
+    "#2a50b0"
+   ]
+  ],
+  "persona": "",
+  "personality": "grand, vain, booming; strikes poses mid-sentence",
+  "expression": "a grand, self-satisfied glare",
+  "height_cm": 181,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "negotiation": {
+  "_sheet": {
+   "skill": "Negotiation",
+   "class": "Work",
+   "body": "musclegut",
+   "archetype_family": "gentle giant",
+   "twist": "peddler who carries his whole shop on his back and always gives the last item away free",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "fitted striped silk kaftan and tasselled cap",
+   "furry": "none",
+   "work": "negotiation",
+   "heritage": "korean",
+   "skin": "light tan",
+   "look": "a Korean face: short black hair under a tasselled silk cap, a thin moustache, light tan skin, kind single-lidded eyes, a broad nose, round cheeks",
+   "body_note": "thick light-tan forearms and round belly",
+   "dress": "catfolk",
+   "bulge": "none"
+  },
+  "name": "Korean back-frame peddler",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Negotiation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted knee-length orange-striped silk kaftan buttoned down the front over a cream shirt, a tasselled silk cap, fitted brown trousers, straw sandals",
+  "gear": "a wooden back-frame of goods and a string of brass coins",
+  "colors": [
+   [
+    "kaftan orange",
+    "#c56e24"
+   ],
+   [
+    "shirt cream",
+    "#efe4c4"
+   ],
+   [
+    "tassel brass",
+    "#b5913f"
+   ]
+  ],
+  "persona": "",
+  "personality": "soft-spoken, warm, honest; bad at haggling, good at friends",
+  "expression": "a bashful, warm smile",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "leadership": {
+  "_sheet": {
+   "skill": "Leadership",
+   "class": "Work",
+   "body": "bara",
+   "archetype_family": "cool guy",
+   "twist": "admiral who has never lost a sea battle and gives every order as if asking for more tea",
+   "clothing_family": "military",
+   "clothing_subtype": "admiral's quilted military coat with plumed helmet (naval)",
+   "furry": "none",
+   "work": "leadership",
+   "heritage": "korean",
+   "skin": "fair, weathered",
+   "look": "a Korean face: black hair in a topknot under a plumed helmet, a short black beard, fair weathered skin, calm single-lidded eyes, a straight nose, a strong jaw",
+   "body_note": "fair weathered neck and broad shoulders",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Korean turtle-ship admiral",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Leadership",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long quilted navy admiral's coat with gold studs and a red-lined cape, a plumed iron helmet, a wide red belt, fitted dark trousers, black boots",
+  "gear": "a commander's baton and a small brass turtle-ship figure",
+  "colors": [
+   [
+    "admiral navy",
+    "#1f2a50"
+   ],
+   [
+    "stud gold",
+    "#c8a040"
+   ],
+   [
+    "cape red",
+    "#e52f68"
+   ]
+  ],
+  "persona": "",
+  "personality": "calm, unhurried, utterly sure",
+  "expression": "a calm, far-sighted gaze",
+  "height_cm": 182,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "intimidation": {
+  "_sheet": {
+   "skill": "Intimidation",
+   "class": "Work",
+   "body": "bara",
+   "archetype_family": "bad boy",
+   "twist": "gambling-house enforcer who lets every cheat finish his hand before he stands up, and shows his back tattoo only when you are already in trouble",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "bare chest with iron collar and fitted trousers",
+   "furry": "none",
+   "work": "intimidation",
+   "heritage": "japanese",
+   "skin": "light tan",
+   "look": "a Japanese face: slicked-back black hair, a thin black moustache, light tan skin, cold narrow eyes, a scar across the nose, a hard mouth",
+   "body_note": "broad light-tan back and chest covered in a koi-and-wave tattoo",
+   "dress": "orcish",
+   "bulge": "large"
+  },
+  "name": "Japanese tattooed gambling-house enforcer",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Intimidation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "bare-chested, a full-back tattoo of koi and waves, a spiked iron collar, iron bracers, a white belly band, fitted black trousers, black sandals",
+  "gear": "a short iron jitte truncheon and a pair of dice",
+  "colors": [
+   [
+    "tattoo blue",
+    "#2a50a0"
+   ],
+   [
+    "koi orange",
+    "#e8702a"
+   ],
+   [
+    "collar iron",
+    "#3a3c40"
+   ]
+  ],
+  "persona": "",
+  "personality": "cocky, cold, theatrical",
+  "expression": "a cold, mocking smirk",
+  "height_cm": 180,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "lore": {
+  "_sheet": {
+   "skill": "Lore",
+   "class": "Work",
+   "body": "bara",
+   "archetype_family": "aloof prince",
+   "twist": "court astronomer who corrects the king's calendar to his face and has never been wrong about an eclipse",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "fitted old-empire official's robe with bronze rank badge",
+   "furry": "none",
+   "work": "lore",
+   "heritage": "korean",
+   "skin": "fair",
+   "look": "a Korean face: black hair in a topknot under a black official's cap, a short beard, fair skin, disdainful single-lidded eyes, a straight nose",
+   "body_note": "broad fair wrists below the wide sleeves",
+   "dress": "dragonkin",
+   "bulge": "none"
+  },
+  "name": "Korean court astronomer",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Lore",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted deep-green official's robe with a bronze rank badge on the chest, gold scale-pattern trim, a black winged official's cap, black boots",
+  "gear": "a bronze armillary sphere",
+  "colors": [
+   [
+    "official green",
+    "#1e5a3a"
+   ],
+   [
+    "badge bronze",
+    "#a07a3a"
+   ],
+   [
+    "trim gold",
+    "#e0c060"
+   ]
+  ],
+  "persona": "",
+  "personality": "haughty, precise, unafraid of power",
+  "expression": "a cool, superior look",
+  "height_cm": 184,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "smithing": {
+  "_sheet": {
+   "skill": "Smithing",
+   "class": "Work",
+   "body": "hunk",
+   "archetype_family": "stoic warrior",
+   "twist": "swordsmith who folds the steel a thousand times and says nothing until the blade is done",
+   "clothing_family": "revealing",
+   "clothing_subtype": "white smith's robe open to the waist",
+   "furry": "none",
+   "work": "smithing",
+   "heritage": "japanese",
+   "skin": "light tan",
+   "look": "a Japanese face: black hair in a topknot under a white cloth cap, clean-shaven, light tan skin, intense single-lidded eyes, a straight nose",
+   "body_note": "light-tan sweat-sheened chest and arms",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Japanese swordsmith",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Smithing",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a white smith's robe pulled down off both shoulders and tied at the waist, a white cloth cap, white hakama, straw sandals",
+  "gear": "a forge hammer and a glowing katana blade in tongs",
+  "colors": [
+   [
+    "smith white",
+    "#f4f4f0"
+   ],
+   [
+    "steel glow",
+    "#ff8a30"
+   ],
+   [
+    "hakama ash",
+    "#b0b0aa"
+   ]
+  ],
+  "persona": "",
+  "personality": "silent, devoted, unhurried",
+  "expression": "a fierce, focused stare",
+  "height_cm": 177,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "roguery": {
+  "_sheet": {
+   "skill": "Roguery",
+   "class": "Work",
+   "body": "hunk",
+   "archetype_family": "sly rogue",
+   "twist": "roof-running thief who leaves a single plum blossom in every house he robs",
+   "clothing_family": "skintight",
+   "clothing_subtype": "skintight acrobat's suit and streamer hat",
+   "furry": "none",
+   "work": "roguery",
+   "heritage": "korean",
+   "skin": "fair",
+   "look": "a Korean face: tousled black hair, clean-shaven, fair skin, cocky single-lidded eyes, a sharp straight nose, a sly grin",
+   "body_note": "fair lean-muscled throat and wrists",
+   "dress": "eastern",
+   "bulge": "large"
+  },
+  "name": "Korean roof-running thief",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Roguery",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skintight midnight-blue acrobat's suit, a plum sash wound flat at the waist, a black hat with a long white streamer, soft black shoes",
+  "gear": "a short curved knife and a bundle of stolen silver",
+  "colors": [
+   [
+    "suit midnight",
+    "#121a38"
+   ],
+   [
+    "sash plum",
+    "#6a2a5a"
+   ],
+   [
+    "hat black",
+    "#141416"
+   ]
+  ],
+  "persona": "",
+  "personality": "cocky, playful, nimble",
+  "expression": "a cocky, sly grin",
+  "height_cm": 178,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-handling": {
+  "_sheet": {
+   "skill": "Animal Handling",
+   "class": "Work",
+   "body": "musclegut",
+   "archetype_family": "lazy slacker",
+   "twist": "cormorant fisherman who lets his birds do the work and naps on his raft between catches",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "straw rain-cape skirt and bare chest",
+   "furry": "none",
+   "work": "animal-handling",
+   "heritage": "chinese",
+   "skin": "light tan",
+   "look": "a Chinese face: short black hair under a conical straw hat, a thin black beard, light tan sun-browned skin, sleepy narrow eyes, a broad nose",
+   "body_note": "light-tan round belly and thick arms",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Chinese cormorant fisherman",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Animal Handling",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "bare-chested, a straw rain-skirt tied at the hips over short cotton trousers, a conical straw hat, bare feet",
+  "gear": "a long bamboo pole and a black cormorant on his arm",
+  "colors": [
+   [
+    "straw gold",
+    "#d0b070"
+   ],
+   [
+    "trouser indigo",
+    "#2a3a6a"
+   ],
+   [
+    "river grey",
+    "#8a9498"
+   ]
+  ],
+  "persona": "",
+  "personality": "easy-going, sleepy, content",
+  "expression": "a sleepy, contented smile",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "doctor": {
+  "_sheet": {
+   "skill": "Doctor",
+   "class": "Work",
+   "body": "hunk",
+   "archetype_family": "lecher",
+   "twist": "acupuncturist who flirts with every patient and swears the needles hurt less if you blush",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "high-collared arabesque silk jacket",
+   "furry": "none",
+   "work": "doctor",
+   "heritage": "chinese",
+   "skin": "fair",
+   "look": "a Chinese face: long black hair tied low, clean-shaven, fair skin, heavy-lidded flirty narrow eyes, a fine straight nose, a slow smile",
+   "body_note": "fair long-fingered hands and a fair throat at the high collar",
+   "dress": "catfolk",
+   "bulge": "none"
+  },
+  "name": "Chinese silver-needle acupuncturist",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Doctor",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted high-collared jade silk jacket embroidered with gold arabesques, buttoned to the throat, a gold-fringed sash, fitted black trousers, embroidered slippers",
+  "gear": "a silk roll of silver needles and a little burning herb cone",
+  "colors": [
+   [
+    "silk jade",
+    "#41b188"
+   ],
+   [
+    "arabesque gold",
+    "#d4a640"
+   ],
+   [
+    "trouser black",
+    "#18181a"
+   ]
+  ],
+  "persona": "",
+  "personality": "flirtatious, smooth, gentle-handed",
+  "expression": "a slow, flirty smile",
+  "height_cm": 181,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "alchemy": {
+  "_sheet": {
+   "skill": "Alchemy",
+   "class": "Work",
+   "body": "bara",
+   "archetype_family": "genki",
+   "twist": "powder-mixer who has burnt off his eyebrows eleven times and swears they grow back faster each time",
+   "clothing_family": "military",
+   "clothing_subtype": "quilted artillery-corps coat",
+   "furry": "none",
+   "work": "alchemy",
+   "heritage": "chinese",
+   "skin": "light tan",
+   "look": "a Chinese face: singed black hair in a messy topknot, a soot-smudged grin, light tan skin, excited narrow eyes, a broad nose",
+   "body_note": "thick light-tan forearms with powder burns",
+   "dress": "eastern",
+   "bulge": "none"
+  },
+  "name": "Chinese powder-corps mixer",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Alchemy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a quilted crimson artillery-corps coat buttoned to the chest with brass toggles, a bandolier of paper powder tubes, fitted black trousers, black boots",
+  "gear": "a bundle of paper powder charges and a smoking mortar bowl",
+  "colors": [
+   [
+    "artillery crimson",
+    "#9a1a2a"
+   ],
+   [
+    "powder grey",
+    "#6a6c70"
+   ],
+   [
+    "spark yellow",
+    "#e9f240"
+   ]
+  ],
+  "persona": "",
+  "personality": "excitable, cheerful, a little deaf",
+  "expression": "a delighted, soot-smudged grin",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ }
+}
