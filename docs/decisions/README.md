@@ -732,4 +732,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0853](D-0853-manpower-is-the-main-gate-rooms-follow-it.md) | The manpower limit is the workforce's main gate; rooms and cells are rebalanced if they gate instead | superseded → D-0854 | designer | 2026-11-16 |
 | [D-0854](D-0854-manpower-is-the-main-gate-and-the-lever-for-too-many-hands.md) | The manpower limit is the workforce's main gate and the one lever for too many hands; rooms and cells follow it | accepted | designer | 2026-11-16 |
 | [D-0855](D-0855-one-captive-style-image-per-person-designed-for-thralls-at-w.md) | One captive-style image per person, designed for thralls at work and reused for captives in the pens | accepted | designer | 2026-11-16 |
+| [D-0856](D-0856-thralls-go-back-to-the-pens-free-captives-join-as-mercs-at-the-inn.md) | A thrall goes back to the pens for free; a captive joins as a merc at the Inn, as the thrall upgrade does at the Captive Quarters | accepted | designer | 2026-11-16 |
 <!-- index:end -->
