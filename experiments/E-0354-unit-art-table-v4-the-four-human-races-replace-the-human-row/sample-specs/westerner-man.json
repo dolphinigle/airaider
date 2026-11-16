@@ -1,0 +1,60 @@
+{
+ "single-weapon": {
+  "name": "European ronin duelist",
+  "race": "westerner",
+  "gender": "man",
+  "skill": "Single weapon",
+  "furry": false,
+  "body": "a tall V-taper hunk build: broad shoulders, defined pecs and abs, a narrow waist, long muscular legs",
+  "face": "a medieval European face, a foreigner in Japanese dress: thick wavy chestnut-brown hair swept back with one loose lock on the brow, fair skin, light stubble along a strong square jaw, a straight high-bridged nose, deep-set grey-blue eyes, a handsome mature face",
+  "details": "a small gold hoop in one ear, a thin scar through one eyebrow",
+  "clothes": "a black kimono with a crimson lining worn open to the waist over his bare chest, tied with a crimson obi sash knotted at the centre front, its ends hanging down over the front of loose black hakama trousers full at the front, white tabi socks and straw sandals",
+  "gear": "a katana in a black lacquered scabbard",
+  "colors": [
+   [
+    "ink black",
+    "#1a1a1f"
+   ],
+   [
+    "crimson",
+    "#a8162b"
+   ],
+   [
+    "pale gold",
+    "#e3c46f"
+   ]
+  ],
+  "persona": "Casanova",
+  "personality": "charming, cocky, romantic, a swordsman who means every word; leaves a rose on every rival he spares",
+  "expression": "a slow charming smirk, one eyebrow raised",
+  "height_cm": 183,
+  "faces": {
+   "happy": "a dazzling grin with a wink",
+   "shocked": "flustered: a red blush, the smirk gone crooked, one hand rubbing the back of his neck"
+  },
+  "poses": {
+   "splash": "a long low lunge across the panel, the katana drawn and held out along the diagonal in his right hand, the empty scabbard at his left hip, one red rose held to his lips, smirking at the viewer",
+   "idle": "side-on to the right with his feet apart, the katana in its scabbard at his left hip, his left hand on the scabbard, his right hand resting on the hilt, a relaxed smirk",
+   "windup": "feet set apart, knees bent, the katana half-drawn from the scabbard at his hip, held across his body, eyes locked right",
+   "attack": "a fast draw-cut from the left, stepping forward with his feet apart, the katana slashing out level to the right in one bright arc ending inside the box, the scabbard at his hip, the kimono sleeves flying",
+   "hurt": "knocked back onto his rear foot, the katana held upright before his face, grimacing, the kimono ripped further open and torn off one shoulder, one hakama leg torn, the obi still knotted",
+   "victory": "feet together, sliding the katana home into the scabbard at his hip with his eyes closed, one red rose held between his teeth",
+   "serious": "feet apart in a low stance, the katana drawn and held upright in both hands before his face, the smirk gone, eyes cold past the blade",
+   "leisure": "standing with one ankle crossed, the katana in its scabbard at his hip, reading one perfumed love letter held in both hands, a soft smile",
+   "rest": {
+    "pose": "sitting cross-legged, the katana in its scabbard standing upright against his shoulder, one cup of red wine in his hand",
+    "a": "a slow sip",
+    "b": "the cup lowered, a satisfied sigh"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "standing with his feet apart, the katana in its scabbard at his hip, playing one lute held at his chest, singing",
+    "a": "the lute held at his chest, his strumming hand raised above the strings",
+    "b": "his strumming hand swept down across the lute strings, singing"
+   }
+  },
+  "_kit": [
+   "katana"
+  ]
+ }
+}

@@ -67,7 +67,9 @@ export const RESOURCE_GLYPH = { gold: '🪙', prestige: '◆', morale: '🙂', t
 export const RUNG_GLYPH: Record<string, string> = { recruit: '🧑', captive: '⛓️', relic: '🏺', gold: '🪙' };
 
 /** The icon tile's group (its border colour and shape in the GUI): skill (blue circle), battle (red circle), trait (rose rounded square), found quality (teal square), Material Type (brass dashed square), base star (gold double ring). */
-export type IconShape = 'skill' | 'battle' | 'trait' | 'quality' | 'type' | 'base' | 'none';
+export type IconShape = 'skill' | 'battle' | 'trait' | 'quality' | 'type' | 'base' | 'who' | 'none';
+/** D-0844: who can take a Job, one icon a kind (the Roster's Mercs and Thralls tabs use the same two). */
+export const WHO_GLYPH = { merc: '🧑', thrall: '⛓' } as const;
 
 /** A skill's glyph (work, battle or a relic Skill umbrella). */
 export const skillGlyph = (name: string): string => BATTLE_GLYPH[name] ?? SKILL_GLYPH[name] ?? '❔';

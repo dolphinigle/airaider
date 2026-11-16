@@ -38,7 +38,7 @@ export function fit(s: GameState, d: EventDef): number {
     case 'foulWeather': case 'bloodMoon': case 'dreadFog': return s.roster.mercs.length ? 1 : 0;
     case 'washedRoad': return b.Market ? 1 : 0;
     case 'merchant': return b.Market ? 0.5 : 1;
-    case 'caravan': return !joinBlock(s, 'merc') ? 1 : 0.3;
+    case 'caravan': return !joinBlock(s, 'merc') && manpowerFits(s, 'merc') ? 1 : 0.3; // as before D-0839 (joinBlock held the manpower limit then)
     case 'quietRoad': return b.Inn && buildingOutput(s, 'Inn') > 0 ? 1 : 0;
     default: return 1;
   }

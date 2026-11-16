@@ -1,0 +1,578 @@
+[
+ {
+  "table": "northerner-man",
+  "key": "polearm",
+  "problem": "two boozers on polearm (westerner landsknecht); third gilded bronze scale coat in human dragonkin dress",
+  "fix": "drinking dropped (landsknecht on the same key drinks)"
+ },
+ {
+  "table": "northerner-man",
+  "key": "weapon-and-shield",
+  "problem": "straw-blond is warm, Western-leaning",
+  "fix": "white-blond instead of straw-blond"
+ },
+ {
+  "table": "northerner-man",
+  "key": "single-weapon",
+  "problem": "dances on the table = wolfkin/artistry sword dancer",
+  "fix": "whistles a dance tune instead of dancing on the table"
+ },
+ {
+  "table": "northerner-man",
+  "key": "unarmed",
+  "problem": "second brawl-then-drink boisterous bruiser in the table (two-handed-heavy)",
+  "fix": "patches up both sides instead of drinking with them"
+ },
+ {
+  "table": "northerner-man",
+  "key": "beast-form",
+  "problem": "bear-pelt hood cape = elf/spirit-nature bear pelt with the head as a hood",
+  "fix": "bear-claw necklace and fur armbands instead of a bear-pelt hood cape"
+ },
+ {
+  "table": "northerner-man",
+  "key": "unorthodox-melee",
+  "problem": "third heavy-thing-on-a-chain (wolfkin meteor hammer, dragonkin anvil); rowing songs and mead repeat other Northern hooks",
+  "fix": "anchor swung by the shank like a club"
+ },
+ {
+  "table": "northerner-man",
+  "key": "bow",
+  "problem": "third green-and-silver elven coat (eastern spirit-nature, westerner fae)",
+  "fix": "coat to deep plum; amethyst coat"
+ },
+ {
+  "table": "northerner-man",
+  "key": "firearm",
+  "problem": "gate guard x3 (eastern and southern weapon-and-shield)",
+  "fix": "front rank, not a gate"
+ },
+ {
+  "table": "northerner-man",
+  "key": "unorthodox-ranged",
+  "problem": "exiled bishop cynic on the same key as catkin/unorthodox-ranged jungle exile",
+  "fix": "steppe rider ruined by a tax, not an exile"
+ },
+ {
+  "table": "northerner-man",
+  "key": "fire-magic",
+  "problem": "straw-blond is warm, Western-leaning",
+  "fix": "ice-blond instead of straw-blond"
+ },
+ {
+  "table": "northerner-man",
+  "key": "dark-magic",
+  "problem": "smiles at cruelty twice in the table (northern/intimidation raid-chief)",
+  "fix": "laughs when stabbed"
+ },
+ {
+  "table": "northerner-man",
+  "key": "elemental-magic",
+  "problem": "sells the same thing to both sides = elf/alchemy antidote seller; wind knots repeat northern/unorthodox-magic",
+  "fix": "never refunds instead of selling the same wind twice"
+ },
+ {
+  "table": "northerner-man",
+  "key": "blood-magic",
+  "problem": "third single-iron-pauldron-over-a-bare-chest in borrowed orcish dress (easterner mining, westerner dual-wield)",
+  "fix": "iron vambraces and war belt, no pauldron"
+ },
+ {
+  "table": "northerner-man",
+  "key": "fae",
+  "problem": "sheer gossamer shirt open to the waist = elf/fae sheer gossamer open to the navel",
+  "fix": "cropped leaf-silk jacket"
+ },
+ {
+  "table": "northerner-man",
+  "key": "holy",
+  "problem": "white-and-gold enamelled plate = wolfkin/holy white-and-gold paladin plate; white-gold-sky palette = westerner/holy",
+  "fix": "white brigandine over mail, midnight cape; saffron cape"
+ },
+ {
+  "table": "northerner-man",
+  "key": "faith",
+  "problem": "vow of silence = dragonkin/single-weapon sworn mute and catkin/faith silent until the sutra is done",
+  "fix": "last knight of a lost order asking for its watchword"
+ },
+ {
+  "table": "northerner-man",
+  "key": "athletics",
+  "problem": "dark-blond beard reads Western dark gold",
+  "fix": "flame-red beard instead of dark-blond"
+ },
+ {
+  "table": "northerner-man",
+  "key": "tailoring",
+  "problem": "short patterned silk vest with a bell sash = southern/weapon-and-shield vest with a bell sash",
+  "fix": "silk jacket slipped off the shoulders like a cape"
+ },
+ {
+  "table": "northerner-man",
+  "key": "artistry",
+  "problem": "love verse for every woman = elf/artistry minstrel love ballads, same key and family",
+  "fix": "flyting skald (bad boy) instead of a love-verse lecher"
+ },
+ {
+  "table": "northerner-man",
+  "key": "negotiation",
+  "problem": "striped desert robe, rings on every finger, curled red slippers = southern/negotiation desert robe",
+  "fix": "coastal linen tunic and cloak"
+ },
+ {
+  "table": "northerner-man",
+  "key": "leadership",
+  "problem": "never-finished song = northern/dual-wield raider whose war song lacks its fourth line",
+  "fix": "never looks back, no song"
+ },
+ {
+  "table": "northerner-man",
+  "key": "intimidation",
+  "problem": "black military coat open over a tattooed chest = westerner/intimidation torn black regimental coat",
+  "fix": "buttoned captured crimson greatcoat; cornflower greatcoat"
+ },
+ {
+  "table": "northerner-man",
+  "key": "smithing",
+  "problem": "same outfit as orc/smithing: bare chest, leather guard on the hammer arm, rust work trousers on a belt",
+  "fix": "spark-collar and felt boots instead of an arm guard on rust trousers"
+ },
+ {
+  "table": "northerner-man",
+  "key": "doctor",
+  "problem": "third bone-setter on doctor (southern, dragonkin); explains nothing = wolfkin/doctor patches you up without a word",
+  "fix": "pulse-reader instead of a third bone-setter"
+ },
+ {
+  "table": "northerner-man",
+  "key": "alchemy",
+  "problem": "tastes every batch = orc/alchemy tastes as he goes, same key and family",
+  "fix": "names the hillside by smell"
+ },
+ {
+  "table": "westerner-man",
+  "key": "two-handed-heavy",
+  "problem": "apologiser x3 in the human men (westerner 2HH, easterner athletics, southerner beast-form); gambeson length could hang over the front of a large-bulge row",
+  "fix": "twist: blanket instead of the apology"
+ },
+ {
+  "table": "westerner-man",
+  "key": "two-handed-graceful",
+  "problem": "corrects your footwork = northerner/two-handed-graceful kuudere who corrects your grip, same key",
+  "fix": "personality: dropped correcting your footwork"
+ },
+ {
+  "table": "westerner-man",
+  "key": "single-weapon",
+  "problem": "black kimono, crimson obi, black hakama and katana = dragonkin/single-weapon charcoal kimono, crimson obi, black hakama, katana",
+  "fix": "white kimono, slate hakama, pale-gold obi (same open-kimono idea as sample s2)"
+ },
+ {
+  "table": "westerner-man",
+  "key": "unorthodox-ranged",
+  "problem": "brown/dark eyes on a fair dark-haired Roman or European read Mediterranean (Southern); brief: blue, grey, green or hazel",
+  "fix": "eyes to the Western palette"
+ },
+ {
+  "table": "westerner-man",
+  "key": "lightning-magic",
+  "problem": "storm-dancer who paints bolts = southern/lightning-magic storm-dancer in zigzag paint; third hot-blooded hero on the key",
+  "fix": "wild barbarian raised by a hill tribe"
+ },
+ {
+  "table": "westerner-man",
+  "key": "elemental-magic",
+  "problem": "same multi-colour banded old-empire robe as eastern/elemental-magic, same key; brown/dark eyes on a fair dark-haired Roman or European read Mediterranean (Southern); brief: blue, grey, green or hazel",
+  "fix": "single-colour crimson old-empire tunic; eyes to the Western palette; recoloured to sky-blue silk"
+ },
+ {
+  "table": "westerner-man",
+  "key": "blood-magic",
+  "problem": "catfolk bells repeated on 5 human rows",
+  "fix": "bells removed"
+ },
+ {
+  "table": "westerner-man",
+  "key": "unorthodox-magic",
+  "problem": "open sleeveless vest with studded bracers and tight pants = orc/dual-wield bad boy",
+  "fix": "cropped orcish mail shirt instead of an open vest"
+ },
+ {
+  "table": "westerner-man",
+  "key": "holy",
+  "problem": "bronze muscle cuirass with pteruges = dragonkin/holy gilded muscle cuirass and pteruges; brown/dark eyes on a fair dark-haired Roman or European read Mediterranean (Southern); brief: blue, grey, green or hazel",
+  "fix": "banded steel cuirass instead of a bronze muscle cuirass; eyes to the Western palette"
+ },
+ {
+  "table": "westerner-man",
+  "key": "faith",
+  "problem": "late joiner proving himself = elf/holy late convert at forty; \"never X, not even Y\" constancy = orc/faith never missed a dawn prayer, not even mid-siege",
+  "fix": "no late-sworn joiner; lights every camp fire from the flame"
+ },
+ {
+  "table": "westerner-man",
+  "key": "animal-companion",
+  "problem": "brown/dark eyes on a fair dark-haired Roman or European read Mediterranean (Southern); brief: blue, grey, green or hazel",
+  "fix": "eyes to the Western palette"
+ },
+ {
+  "table": "westerner-man",
+  "key": "unorthodox-spirit",
+  "problem": "long smock could hang over the front of a large-bulge row; dark eyes read Southern; brown/dark eyes on a fair dark-haired Roman or European read Mediterranean (Southern); brief: blue, grey, green or hazel",
+  "fix": "short jerkin instead of a long smock (bulge large); eyes to the Western palette"
+ },
+ {
+  "table": "westerner-man",
+  "key": "nature",
+  "problem": "three human nature rows hand out food or drink (northern honey cakes, southern pepper); brown/dark eyes on a fair dark-haired Roman or European read Mediterranean (Southern); brief: blue, grey, green or hazel",
+  "fix": "calls the company to the harvest; eyes to the Western palette"
+ },
+ {
+  "table": "westerner-man",
+  "key": "mining",
+  "problem": "fatherly foreman = wolfkin/mining soft foreman and dragonkin/mining fatherly mine lord; overalls = northern/mining bib overalls, both in northern dress; brown/dark eyes on a fair dark-haired Roman or European read Mediterranean (Southern); brief: blue, grey, green or hazel",
+  "fix": "powder blaster, no overalls; eyes to the Western palette"
+ },
+ {
+  "table": "westerner-man",
+  "key": "crafting",
+  "problem": "brass goggles read steampunk-modern",
+  "fix": "leather band instead of brass goggles"
+ },
+ {
+  "table": "westerner-man",
+  "key": "tailoring",
+  "problem": "couturier who insults your work then mends it = elf/tailoring strict-perfectionist couturier who mends mid-battle, same key and family",
+  "fix": "jaded cynic who dressed and buried kings"
+ },
+ {
+  "table": "westerner-man",
+  "key": "negotiation",
+  "problem": "brown/dark eyes on a fair dark-haired Roman or European read Mediterranean (Southern); brief: blue, grey, green or hazel",
+  "fix": "eyes to the Western palette"
+ },
+ {
+  "table": "westerner-man",
+  "key": "leadership",
+  "problem": "pays the wounded, knows every mother = elf/leadership war-father who writes every letter home, same key and family; brown/dark eyes on a fair dark-haired Roman or European read Mediterranean (Southern); brief: blue, grey, green or hazel",
+  "fix": "walks every march beside his men; eyes to the Western palette"
+ },
+ {
+  "table": "westerner-man",
+  "key": "lore",
+  "problem": "brown/dark eyes on a fair dark-haired Roman or European read Mediterranean (Southern); brief: blue, grey, green or hazel",
+  "fix": "eyes to the Western palette"
+ },
+ {
+  "table": "westerner-man",
+  "key": "smithing",
+  "problem": "singing smith = northern/smithing tunes swords by their ring, same key and family; brown/dark eyes on a fair dark-haired Roman or European read Mediterranean (Southern); brief: blue, grey, green or hazel",
+  "fix": "casts faces on pommels, no singing; eyes to the Western palette"
+ },
+ {
+  "table": "westerner-man",
+  "key": "roguery",
+  "problem": "gentleman thief = elf/roguery highborn gentleman cat burglar, same key and family",
+  "fix": "casanova burglar in oxblood leathers; cornflower scarf"
+ },
+ {
+  "table": "westerner-man",
+  "key": "animal-handling",
+  "problem": "brown/dark eyes on a fair dark-haired Roman or European read Mediterranean (Southern); brief: blue, grey, green or hazel",
+  "fix": "eyes to the Western palette"
+ },
+ {
+  "table": "westerner-man",
+  "key": "doctor",
+  "problem": "brown/dark eyes on a fair dark-haired Roman or European read Mediterranean (Southern); brief: blue, grey, green or hazel",
+  "fix": "eyes to the Western palette"
+ },
+ {
+  "table": "easterner-man",
+  "key": "single-weapon",
+  "problem": "exiled aloof prince on the same key as orc/single-weapon exiled prince; tea before the body falls = elf/single-weapon walks off before the body falls",
+  "fix": "exam laureate who answers challenges with a poem"
+ },
+ {
+  "table": "easterner-man",
+  "key": "unorthodox-melee",
+  "problem": "second bow-to-the-opponent hook in the table (two-handed-graceful ronin)",
+  "fix": "fans the fallen cool instead of bowing"
+ },
+ {
+  "table": "easterner-man",
+  "key": "crossbow",
+  "problem": "three buttoned military jackets with white cross-belts on crossbow (westerner marine, southerner militia, this)",
+  "fix": "open engineer frock coat and tricorne instead of a buttoned musketeer coat; cornflower facings"
+ },
+ {
+  "table": "easterner-man",
+  "key": "firearm",
+  "problem": "counts each shot aloud, never needs a second = northern/firearm counts out loud, one shot each",
+  "fix": "reloads before the smoke clears"
+ },
+ {
+  "table": "easterner-man",
+  "key": "unorthodox-ranged",
+  "problem": "two crowd-pleaser showmen on the key (westerner Roman slinger)",
+  "fix": "personality: passes the hat, apart from the Roman crowd-pleaser"
+ },
+ {
+  "table": "easterner-man",
+  "key": "fire-magic",
+  "problem": "two bare-chested short wraps in southern dress on fire-magic (southern fire-knife dancer)",
+  "fix": "linen bath drawers instead of a beach sarong"
+ },
+ {
+  "table": "easterner-man",
+  "key": "frost-magic",
+  "problem": "answers in one word = eastern/bow kuudere; frosts the inkstone = elf/frost-magic frosts the wine",
+  "fix": "leaves hot rice for travellers"
+ },
+ {
+  "table": "easterner-man",
+  "key": "lightning-magic",
+  "problem": "whooping genki = northern/lightning-magic whooping storm-caller; fifth skintight bodysuit on the key",
+  "fix": "races his own bolts; azure top"
+ },
+ {
+  "table": "easterner-man",
+  "key": "blood-magic",
+  "problem": "same patterned crimson silk with bells as westerner/blood-magic, same key",
+  "fix": "open arabesque over-robe over a black tunic, no bells; royal-blue over-robe"
+ },
+ {
+  "table": "easterner-man",
+  "key": "fae",
+  "problem": "lilac poet shirt open to the navel = elf/fae sheer lilac shirt open to the navel",
+  "fix": "open teal riding coat and cravat over a bare chest"
+ },
+ {
+  "table": "easterner-man",
+  "key": "spirit-nature",
+  "problem": "green-and-silver elven coat = northern/bow, westerner/fae and the westerner green elven mantle on the same key",
+  "fix": "white elven coat with a crane-red sash; pale-gold coat"
+ },
+ {
+  "table": "easterner-man",
+  "key": "faith",
+  "problem": "third bowing hook in the table; \"calls every merc X\" daddies; ancestor rite read as a religious cue",
+  "fix": "reads a family name aloud"
+ },
+ {
+  "table": "easterner-man",
+  "key": "unorthodox-spirit",
+  "problem": "second fur-collared northern coat open over a bare chest in the table (eastern/animal-companion kaftan); colour scheme too close to westerner/firearm after the outfit change",
+  "fix": "fur cape thrown back instead of a fur-collared coat; verdigris trousers"
+ },
+ {
+  "table": "easterner-man",
+  "key": "athletics",
+  "problem": "apologiser x3 in the human men",
+  "fix": "hauls the cart so the oxen can rest"
+ },
+ {
+  "table": "easterner-man",
+  "key": "crafting",
+  "problem": "tears down imperfect work = wolfkin/crafting smashes any flawed piece; haragake bib could hang over the front of a large-bulge row",
+  "fix": "hides his mark in every joint"
+ },
+ {
+  "table": "easterner-man",
+  "key": "negotiation",
+  "problem": "catfolk vest-with-bells repeated on 5 human rows",
+  "fix": "fitted striped kaftan and tasselled cap, no bells"
+ },
+ {
+  "table": "easterner-man",
+  "key": "intimidation",
+  "problem": "debt collectors x5 on intimidation (catkin, dragonkin, orc, southern, this)",
+  "fix": "lets the cheat finish his hand"
+ },
+ {
+  "table": "easterner-man",
+  "key": "roguery",
+  "problem": "skintight eastern night suit = northern/roguery shinobi suit, same key",
+  "fix": "Korean acrobat suit with a streamer hat; midnight-blue suit"
+ },
+ {
+  "table": "easterner-man",
+  "key": "doctor",
+  "problem": "catfolk bells repeated; body_note said bare chest under an open vest but the jacket is buttoned",
+  "fix": "high-collared arabesque jacket, no bells"
+ },
+ {
+  "table": "easterner-man",
+  "key": "alchemy",
+  "problem": "test rocket as the camp alarm = northern/lightning-magic camp alarm and dragonkin/unorthodox-ranged rocketeer",
+  "fix": "powder-mixer who burns off his eyebrows"
+ },
+ {
+  "table": "southerner-man",
+  "key": "two-handed-heavy",
+  "problem": "same war-chant hook as easterner/two-handed-heavy festival chant, same key",
+  "fix": "twist: chant hook dropped, a feast invitation instead"
+ },
+ {
+  "table": "southerner-man",
+  "key": "two-handed-graceful",
+  "problem": "fourth exiled aloof prince (orc single-weapon, dragonkin polearm, elf fae)",
+  "fix": "not exiled: he walked out"
+ },
+ {
+  "table": "southerner-man",
+  "key": "weapon-and-shield",
+  "problem": "third gate guard (northern strelets, eastern Korean); catfolk vest-with-bells repeated on 5 human rows",
+  "fix": "caravan shieldman instead of a third gate guard"
+ },
+ {
+  "table": "southerner-man",
+  "key": "unarmed",
+  "problem": "cooks breakfast for the fighters = catkin/unorthodox-melee frying-pan brawler",
+  "fix": "asks to be taught the hold instead of cooking breakfast"
+ },
+ {
+  "table": "southerner-man",
+  "key": "beast-form",
+  "problem": "third bare-chested bara loincloth on beast-form (northern, eastern)",
+  "fix": "cut-off sailcloth breeches instead of a third loincloth"
+ },
+ {
+  "table": "southerner-man",
+  "key": "unorthodox-melee",
+  "problem": "sells to both sides = elf/alchemy antidote seller and northern/elemental wind seller",
+  "fix": "takes advances and never delivers, instead of selling to both sides"
+ },
+ {
+  "table": "southerner-man",
+  "key": "crossbow",
+  "problem": "same buttoned militia jacket as westerner/easterner crossbow; toll hook = wolfkin/polearm bridge toll",
+  "fix": "sleeveless militia jerkin over a white shirt"
+ },
+ {
+  "table": "southerner-man",
+  "key": "firearm",
+  "problem": "same outfit as westerner/firearm: bare chest, crossed powder-horn bandolier, desert head-cloth",
+  "fix": "open iron-plated jerkin and flat sash instead of bandolier and head-cloth"
+ },
+ {
+  "table": "southerner-man",
+  "key": "unorthodox-ranged",
+  "problem": "four Southern laid-back rows were all lazy nappers",
+  "fix": "shares the milk"
+ },
+ {
+  "table": "southerner-man",
+  "key": "fire-magic",
+  "problem": "bows after every fight = dragonkin/fire-magic bows after every kill",
+  "fix": "charges a coin to watch him practise, not the bow"
+ },
+ {
+  "table": "southerner-man",
+  "key": "frost-magic",
+  "problem": "same pale-blue silver-leaf elven coat as eastern/frost-magic",
+  "fix": "hooded swan-feather elven cloak"
+ },
+ {
+  "table": "southerner-man",
+  "key": "dark-magic",
+  "problem": "two black jackets open over a bare chest on dark-magic (eastern Victorian tailcoat); short sleeveless vest open over a bare chest with a sash and shin-bound trousers = easterner/weapon-and-shield",
+  "fix": "unbuttoned frog-button silk vest instead of a black jacket; turquoise sash; wide-sleeved robe-jacket off the shoulders instead of a short vest"
+ },
+ {
+  "table": "southerner-man",
+  "key": "elemental-magic",
+  "problem": "dim mistake joke = southern/firearm forgets to load, dragonkin anvil \"nobody told him\"",
+  "fix": "thanks each element by name"
+ },
+ {
+  "table": "southerner-man",
+  "key": "blood-magic",
+  "problem": "harness and loincloth with blood sigils = catkin/blood-magic crimson harness and loincloth, elf sigil-painted chest",
+  "fix": "spotted fur cape and laced hide shorts instead of harness and loincloth"
+ },
+ {
+  "table": "southerner-man",
+  "key": "unorthodox-magic",
+  "problem": "painted body art crawling off the skin = westerner/unorthodox-magic living tattoos",
+  "fix": "marionette magic instead of henna"
+ },
+ {
+  "table": "southerner-man",
+  "key": "fae",
+  "problem": "four Southern laid-back rows were all lazy nappers",
+  "fix": "pays the nymphs in pipe songs"
+ },
+ {
+  "table": "southerner-man",
+  "key": "holy",
+  "problem": "\"calls everyone my son\" = Northern \"lads\" and Eastern \"nephew\" daddies; third human bronze scale shirt in dragonkin dress",
+  "fix": "counts heads, no \"my son\""
+ },
+ {
+  "table": "southerner-man",
+  "key": "unorthodox-spirit",
+  "problem": "argues with ancestor ghosts = northern grandmothers in the doll and wolfkin masks taking turns, same key; \"deep\" brown skin edged toward black",
+  "fix": "outlived everyone, complains about the ghosts snoring"
+ },
+ {
+  "table": "southerner-man",
+  "key": "nature",
+  "problem": "third food-giver on nature",
+  "fix": "grows each merc a herb from home"
+ },
+ {
+  "table": "southerner-man",
+  "key": "cooking",
+  "problem": "sings over the coals = elf/cooking sings while he stirs",
+  "fix": "buys the ugliest fish, no singing"
+ },
+ {
+  "table": "southerner-man",
+  "key": "crafting",
+  "problem": "four Southern laid-back rows were all lazy nappers",
+  "fix": "never hurries a canoe"
+ },
+ {
+  "table": "southerner-man",
+  "key": "tailoring",
+  "problem": "hides luck in every garment = dragonkin/tailoring lucky charm in every coat",
+  "fix": "weaves the company battles into a cloth"
+ },
+ {
+  "table": "southerner-man",
+  "key": "survival",
+  "problem": "exploits lost travellers = westerner/survival woodsman; second heartless sellsword on the key (orc); four human survival rows in fur; grey/charcoal belted felt coat = northern/animal-companion felt coat, both northern dress",
+  "fix": "cool guy who walks the dunes by night; square-shouldered steppe felt cape"
+ },
+ {
+  "table": "southerner-man",
+  "key": "artistry",
+  "problem": "puffed-sleeve doublet, hose and lute = elf/artistry doublet, puff sleeves, hose and lute",
+  "fix": "velvet frock coat and cittern"
+ },
+ {
+  "table": "southerner-man",
+  "key": "intimidation",
+  "problem": "breaks fingers per day of debt = dragonkin/intimidation apologises before every broken finger",
+  "fix": "press-gang boss instead of a finger-breaker"
+ },
+ {
+  "table": "southerner-man",
+  "key": "smithing",
+  "problem": "arm-wrestling hook = westerner/holy healer; two silent stoic smiths on the key; turned down riches = dragonkin/crossbow turned down a fortune for each secret",
+  "fix": "turned down three kings; forges one blade each new moon"
+ },
+ {
+  "table": "southerner-man",
+  "key": "doctor",
+  "problem": "third bone-setter on doctor; grey surgeon coat with rolled sleeves = catkin/doctor charcoal surgeon coat",
+  "fix": "arrow-puller in a brocade waistcoat; oxblood waistcoat"
+ },
+ {
+  "table": "southerner-man",
+  "key": "alchemy",
+  "problem": "third mandarin-collar frog-button jacket in borrowed eastern dress (northern doctor, westerner throwing)",
+  "fix": "fitted silk kimono instead of a frog-button jacket"
+ }
+]

@@ -2,7 +2,7 @@
 // with the Job skill's icon and level as a corner badge and the work it puts in a week small under it (jobOutput, the engine's
 // number; the working-level formula in the tip); × sends the listed unassign choice. Each '+' opens a Popover of the listed assign
 // choices for that Job, in the engine's order, each with its preview's work. The Job's icon and name show only on a building with two
-// or more Jobs. Display only: every press is a listed choice, every number the engine's. `compact` (the Job board's tiles): round xs
+// or more Jobs; who can take it (D-0842, D-0844) shows on every row as icons (JobWhoIcons), and the picker names the units it refuses. Display only: every press is a listed choice, every number the engine's. `compact` (the Job board's tiles): round xs
 // faces, the work in the tip only, a Job's icon (no name) on a multi-Job building, more than six slots in a row folded into '+n'.
 // `hold` (the Job board's idle tray): while a face is held, a '+' or a worker's slot takes it (jobdrag.ts plans the drop on the
 // board's own listed choices; lit or dimmed by legalDrops) instead of opening the picker.
@@ -11,9 +11,9 @@ import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import type { SkillName } from '../../engine/data/content';
 import { JOBS } from '../../engine/data';
-import { activeNodes, activeSlots, awayIds, placeTier, effLevelText, healFee, jobOf, jobOutput, skillGlyph, starCap, trainedLevel } from '../../engine/index';
+import { activeNodes, activeSlots, awayIds, placeTier, effLevelText, healFee, jobOf, jobOutput, jobWho, skillGlyph, starCap, trainedLevel, whoRefusedText } from '../../engine/index';
 import { findChoice, unitById } from '../look';
-import { StarRow } from '../icons';
+import { StarRow, JobWhoIcons } from '../icons';
 import { Badge, Chip, Popover, PortraitCard, Slot, num, tip, type BadgeSpec } from '../kit';
 import { dropKey, type DropAt } from './jobdrag';
 import type { ScreenProps } from './props';
@@ -114,7 +114,8 @@ function JobRow({ s, b, k, multi, cs, send, compact, hold }: { s: GameState; b: 
   const [at, setAt] = useState<HTMLElement | null>(null);
   const usable = activeSlots(activeNodes(s, b), k, b.name);
   const free = Math.max(0, usable - js.workers.length), dark = Math.max(0, js.slots - Math.max(usable, js.workers.length));
-  const nobody = j.skill ? `Nobody free knows ${skillGlyph(j.skill)} ${j.skill}` : 'Nobody free';
+  const who = jobWho(j), refused = whoRefusedText(s, j);
+  const nobody = `${j.skill ? `Nobody free knows ${skillGlyph(j.skill)} ${j.skill}` : 'Nobody free'}${j.who !== 'any' ? ` (${who.text})` : ''}`;
   const [more, setMore] = useState(false), size = compact ? 'xs' : 'sm';
   // compact: past CAP slots, keep one '+' (when any is free) and the first workers, the rest folded into '+n' (a tap unfolds them)
   let showW = js.workers.length, showF = free;
@@ -124,7 +125,7 @@ function JobRow({ s, b, k, multi, cs, send, compact, hold }: { s: GameState; b: 
   const here: DropAt = { building: b.name, job: k };
   return (
     <div className="jb-row" data-testid="job-row" data-job={k}>
-      {multi && <span className="jb-job" {...tip([j.name, j.skill ? `${skillGlyph(j.skill)} ${j.skill}` : null])}><span className="jb-jic" aria-hidden="true">{jobIcon(b.name, k)}</span>{!compact && j.name}</span>}
+      <span className="jb-job">{multi && <span className="jb-jname" {...tip([j.name, j.skill ? `${skillGlyph(j.skill)} ${j.skill}` : null, who.text])}><span className="jb-jic" aria-hidden="true">{jobIcon(b.name, k)}</span>{!compact && j.name}</span>}<JobWhoIcons j={j} small={compact} /></span>
       <span className="jb-slots">
         {js.workers.slice(0, showW).map((id, i) => <Worker key={id} s={s} b={b} k={k} id={id} away={away.has(id)} dark={i >= usable} cs={cs} send={send} compact={compact} hold={hold} />)}
         {Array.from({ length: showF }, (_, i) => assign.length || hold?.unit
@@ -143,7 +144,9 @@ function JobRow({ s, b, k, multi, cs, send, compact, hold }: { s: GameState; b: 
         </>}
       </span>
       <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={multi ? j.name : 'Assign'} testid="assign-pop">
+        <p className="jb-pwho" data-testid="assign-who"><JobWhoIcons j={j} small /> {who.text.charAt(0).toUpperCase() + who.text.slice(1)}</p>
         <div className="jb-picks">{assign.map(c => <Pick key={c.id} s={s} c={c} j={j} send={send} done={() => setAt(null)} />)}</div>
+        {refused && <p className="note small jb-refused" data-testid="assign-refused">{refused}</p>}
       </Popover>
     </div>
   );

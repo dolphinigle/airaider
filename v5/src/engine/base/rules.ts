@@ -282,6 +282,21 @@ export function canWork(m: Merc, j: JobDef): boolean {
 }
 export const jobsOf = (name: string): JobDef[] => JOBS[name] ?? [];
 
+/** D-0842, D-0844: who can take a Job, read from JobDef.who: the words (the text UI, the tips, a refused unit's reason) and the kinds whose icon (WHO_GLYPH) the GUI shows. */
+export interface JobWho { text: 'mercs or thralls' | 'mercs only' | 'thralls only'; kinds: ('merc' | 'thrall')[] }
+export function jobWho(j: JobDef): JobWho {
+  const kinds: JobWho['kinds'] = j.who === 'any' ? ['merc', 'thrall'] : [j.who];
+  return { text: j.who === 'any' ? 'mercs or thralls' : j.who === 'merc' ? 'mercs only' : 'thralls only', kinds };
+}
+/** The units a Job refuses for what they are (a thrall from a mercs-only Job, a merc from a thralls-only one); the reason is jobWho's text. */
+export const whoRefused = (s: GameState, j: JobDef): Merc[] => (j.who === 'any' ? [] : allUnits(s).filter(m => (j.who === 'merc') === !!m.thrall));
+/** Where a unit is picked for a Job, the units it refuses with the reason (D-0842): "Can't take it: Ulla, Bors (mercs only)", four names then
+ *  "and n more"; '' when it refuses nobody. Both UIs print it under the Job's picks. */
+export function whoRefusedText(s: GameState, j: JobDef): string {
+  const r = whoRefused(s, j);
+  return r.length ? `Can't take it: ${r.slice(0, 4).map(m => m.name).join(', ')}${r.length > 4 ? ` and ${r.length - 4} more` : ''} (${jobWho(j).text})` : '';
+}
+
 // ------------------------------------------------------------ costs against the stock
 
 /** WP worth of a cost's materials in stock (base.md Open details "Material rung": tier N−1 materials, either listed good). */

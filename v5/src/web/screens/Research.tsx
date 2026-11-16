@@ -8,12 +8,13 @@ import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKey } 
 import type { Choice, GameState } from '../../engine/types';
 import {
   GOALS, LANE_BUILDINGS, buildingTree, gaugeScale, limitLines, manpowerWords, mpText, pastCapText, namesOf, defaultBuilding, libraryOpen, needsBar, prestigeBar, previewBuy, workChange, readyCount, readyList, globalNodes, GLOBAL_LANE, researchMap, treeNodes, upkeep, upkeepState,
-  type BuyPreview, type Goal, type MapCard, type RNode, type RTree, jobLine
+  type BuyPreview, type Goal, type MapCard, type RNode, type RTree, jobLine, treeJob
 } from '../../engine/index';
 import { buildingImg, byId } from '../look';
 import { ChoiceBtn } from '../ui';
 import { Badge, Chip, Cost, Delta, Drawer, Gauge, IconBtn, Panel, Pips, ScreenHead, num, tip, useNarrow } from '../kit';
 import { Rest } from './parts';
+import { JobWhoIcons } from '../icons';
 import type { ScreenProps } from './props';
 import { getView, setView, useResearchView } from '../researchView';
 import './research.css';
@@ -147,7 +148,7 @@ function TreeView({ s, t, pickKey, pick, preview, cs, send, goal }: { s: GameSta
           <h3 className="rs-tname">{t.building}{built && t.tier > 1 && <span className="rs-step"> · {t.stepName}</span>}
             {card && <span className="rs-tcard" data-testid="rs-card"><IconBtn icon="⋯" size="sm" tip={[`${t.building}: card`]} c={card} send={send} /></span>}</h3>
           <p className="rs-role">{t.role}</p>
-          {jobLine(t.building) && <p className="rs-job" data-testid="rs-job"><span aria-hidden="true">👤</span> {jobLine(t.building)}</p>}
+          {treeJob(t.building) && <p className="rs-job" data-testid="rs-job"><span aria-hidden="true">👤</span> {jobLine(t.building)} <JobWhoIcons j={treeJob(t.building)!} small /></p>}
           {(t.building === 'Dormitory' || t.building === 'Captive Quarters') && <ul className="rs-limits" data-testid="rs-limits">{limitLines(s).map(l => <li key={l}>{l}</li>)}{pastCapText(s, t.building) && <li className="warn">{pastCapText(s, t.building)}</li>}</ul>}
           {built && (
             <div className="rs-key">

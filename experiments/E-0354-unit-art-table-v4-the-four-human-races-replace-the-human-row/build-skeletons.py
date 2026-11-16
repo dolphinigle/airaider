@@ -3,8 +3,9 @@
 #   a row whose key and name match one of the 8 reviewed sample specs (sample-specs/) starts from that spec.
 # - the 10 non-human tables: copied from E-0213's final specs, for the cross-race checks and the variety pass; only the rows in
 #   redraw-bulge.json get `_bulge_redo` (D-0838: the clothes take the large phrase, the front is cleared, the splash keeps the front in view).
-# Refuses to overwrite a specs file that is already there.
-import json, glob, os, shutil
+# Refuses to overwrite a specs file that is already there. Optional args: the human tables to build now (e.g. northerner-woman).
+import json, glob, os, shutil, sys
+only = sys.argv[1:]
 here = os.path.dirname(os.path.abspath(__file__))
 E13 = glob.glob(os.path.join(here, '..', 'E-0213-*', 'specs'))[0]
 specs_dir = os.path.join(here, 'specs'); samp_dir = os.path.join(here, 'sample-specs')
@@ -20,6 +21,7 @@ SHEET = ('skill', 'class', 'body', 'archetype_family', 'twist', 'clothing_family
 for race in ['northerner', 'westerner', 'easterner', 'southerner']:
     for gender in ['man', 'woman']:
         t = f'{race}-{gender}'; out = os.path.join(specs_dir, t + '.json')
+        if only and t not in only: continue
         if os.path.exists(out): print('exists, skipped', out); continue
         specs = {}
         for r in json.load(open(os.path.join(here, 'table', t + '.json'))):
