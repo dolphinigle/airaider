@@ -1,0 +1,1504 @@
+{
+ "melee": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 174,
+  "skill": "Melee",
+  "name": "Dragonkin tourney-fighter thrall",
+  "body": "a voluptuous, strong adult build: a heavy full bust, a narrow waist, wide hips, thick strong thighs, a thick coral-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, a thick wavy mane of coral-pink hair tied high, warm tan skin, bright gold eyes with slit pupils, a wide laughing mouth with small fangs, short curved coral horns, a mature face",
+  "details": "a sunny yellow cloth band round one wrist, kept from her old life",
+  "clothes": "a faded oatmeal wrap bound snug round her bust and ribs and belted with a knotted cloth, snug ragged knee breeches, bare feet; no restraints",
+  "gear": "a training dummy's padded arm",
+  "colors": [
+   "oatmeal",
+   "grey",
+   "yellow"
+  ],
+  "personality": "sunny, loud, irrepressible",
+  "expression": "a big, bright grin with small fangs",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "none",
+  "splash": "mid-swing, walloping the air with the training dummy's padded arm in a big two-handed sidearm swing, the coral tail flung out for balance, the mane bouncing, a big, bright grin with small fangs at the viewer",
+  "faces": {
+   "neutral": "an easy, contented smile, the small fangs showing",
+   "happy": "a big laughing grin, the eyes squeezed shut",
+   "serious": "a puffed-cheek scowl, the brows down",
+   "shocked": "a round-mouthed 'oh', the eyes big white circles, the coral mane puffed up"
+  },
+  "sheet": {
+   "idle": "bouncing on her heels, feet apart, the padded dummy arm held upright against her shoulder in her right hand, the tail swishing, a bright grin to the right",
+   "windup": "feet apart, the body twisted, the padded dummy arm drawn back upright beside her right shoulder in both hands, the tail braced, grinning",
+   "attack": "feet planted apart with the front knee bent, a big two-handed swing of the padded dummy arm to the right, the tail whipping round behind for power, a puff of stuffing at full reach",
+   "hurt": "knocked back a step, the padded arm hugged to her chest, a wince, the horns and tail held, the wrap frayed at the ribs, the breeches torn at the knees, the wrap and the breeches stay on and whole",
+   "victory": "one foot kicked up behind her, the padded dummy arm pumped up to head height, laughing with the fangs showing",
+   "serious": "feet planted apart, both fists raised like a brawler, the padded arm tucked under one elbow, a puffed-cheek scowl to the right",
+   "leisure": "weight on one hip, feet apart, flexing one bicep and poking it, the padded dummy arm under her other arm, a proud grin",
+   "rest": {
+    "pose": "sitting with her legs stretched out and crossed at the ankle, the padded dummy arm propped upright against her shoulder, the tail across her lap",
+    "a": "gnawing one small ham hock, grinning",
+    "b": "a happy sigh, the eyes shut"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "feet apart, the padded arm under one arm, splitting one short log on a stump with a hatchet",
+    "a": "the hatchet drawn up beside her ear, the short log on the stump",
+    "b": "the hatchet struck down, the log split on the stump, the padded arm under her arm"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the padded dummy arm held upright against her shoulder in her right hand as in idle, the tail swaying",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the padded dummy arm held upright against her shoulder in her right hand, the tail swaying"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/melee",
+   "cls": "Melee",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, a thick wavy mane of coral-pink hair tied high, warm tan skin, bright gold eyes with slit pupils, a wide laughing mouth with small fangs, short curved coral horns, a mature face",
+   "body_note": "a voluptuous, strong build: a heavy full bust, a narrow waist, wide hips, thick strong thighs, a thick coral-scaled dragon tail",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "genki",
+   "before": "fought in tourney rings for prize hams and laughed through every loss",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "ranged": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 172,
+  "skill": "Ranged",
+  "name": "Dragonkin sky-archer thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, wide hips, strong legs, a long red-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, long cherry-red hair in one high braided tail, fair skin, fierce green eyes with slit pupils, sharp drawn brows, high cheekbones, a stubborn mouth, short swept-back black horns, a mature face",
+  "details": "a faded blue watchtower pennant tied round one horn, kept from her old life",
+  "clothes": "a short wrap top of faded dun cloth knotted at the front, short ragged sackcloth shorts, her midriff and legs bare, bare feet; restraints: a broad hinged iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, a snapped chain of a few broken links hanging from it, iron fetters at both ankles joined by a short chain, and heavy iron manacles on both wrists joined by a short chain",
+  "gear": "a bundle of arrow shafts to fletch",
+  "colors": [
+   "dun",
+   "sackcloth",
+   "faded blue"
+  ],
+  "personality": "proud, prickly, furious at her chains",
+  "expression": "an angry, defiant glare, the fangs bared",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "heavy",
+  "splash": "wrenching one arrow shaft in half between both chained fists, the wrist chain snapping taut, the broken collar links swinging, the fettered feet a short pace apart, the fangs bared in an angry, defiant glare at the viewer",
+  "faces": {
+   "neutral": "a sullen, angry glare, the slit pupils narrow",
+   "happy": "a mocking, defiant sneer, the fangs showing, never a friendly smile",
+   "serious": "a furious snarl, the fangs bared",
+   "shocked": "startled outrage, the eyes wide and the brows furious"
+  },
+  "sheet": {
+   "idle": "feet a short pace apart as the ankle chain allows, the bundle of arrow shafts under her left arm, both chained fists clenched before her, the tail lashing, glaring to the right",
+   "windup": "feet a short pace apart as the ankle chain allows, one arrow shaft drawn back beside her ear in both chained hands like a javelin, the tail braced",
+   "attack": "feet a short pace apart as the ankle chain allows, a hard javelin throw of one arrow shaft to the right, both chained hands snapping forward, the shaft flying straight out at full reach",
+   "hurt": "knocked back a short step, both chained hands raised before her face, a snarl, the horns and tail held, the wrap top frayed at its knot, the shorts frayed at the hems, the wrap top and the shorts stay on and whole",
+   "victory": "feet a short pace apart as the ankle chain allows, both chained fists shaken at the sky at head height, the broken collar links rattling, a mocking defiant sneer",
+   "serious": "feet a short pace apart as the ankle chain allows, straining the wrist chain taut across the bundle of shafts at her chest, a furious snarl to the right",
+   "leisure": "feet a short pace apart as the ankle chain allows, retying the blue pennant on her horn with both chained hands, the shafts under her arm, a sullen glare",
+   "rest": {
+    "pose": "sitting on the ground with her legs stretched out and the fettered ankles crossed, the bundle of shafts across her lap, both chained hands on it",
+    "a": "glaring to the right, the jaw clenched",
+    "b": "the eyes shut, a sullen huff"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "feet a short pace apart as the ankle chain allows, whittling one arrow shaft straight with a small knife in both chained hands",
+    "a": "the small knife drawing a curl down the arrow shaft in both chained hands",
+    "b": "the arrow shaft held up to one eye in both chained hands, a scowl"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the bundle of arrow shafts under her left arm, both chained hands before her as in idle",
+   "walkB": "passing: the feet together under the body, the near knee lifted a little, the ankle chain slack, the bundle of arrow shafts under her left arm, both chained hands before her"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/ranged",
+   "cls": "Ranged",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, long cherry-red hair in one high braided tail, fair skin, fierce green eyes with slit pupils, sharp drawn brows, high cheekbones, a stubborn mouth, short swept-back black horns, a mature face",
+   "body_note": "a curvy build: a full bust, a narrow waist, wide hips, strong legs, a long red-scaled dragon tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "tsundere",
+   "before": "shot for a mountain hold from its watchtowers and swore at the captain who surrendered it",
+   "rags_cut": "bare",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "broken",
+    "front": "plain"
+   }
+  }
+ },
+ "magic": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 176,
+  "skill": "Magic",
+  "name": "Dragonkin flame-witch thrall",
+  "body": "a athletic adult build: strong shoulders, a firm medium bust, a toned waist, strong legs, a long black-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, long straight jet-black hair with an ember-orange underlayer, very pale skin, cold orange eyes with slit pupils, a thin calm smile, long black horns curving back, a mature face",
+  "details": "a gold ring on one finger, kept from her old life",
+  "clothes": "a faded charcoal-grey linen shirt wrapped snug with long sleeves, belted tight with a knotted cloth, snug ragged breeches, bare feet; restraints: a thick riveted iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, a snapped chain of a few broken links hanging from it, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "gear": "a flask of glowing reagent",
+  "colors": [
+   "charcoal grey",
+   "ash",
+   "gold"
+  ],
+  "personality": "soft-spoken, cruel, dangerous",
+  "expression": "a calm, chilling smile, the slit pupils narrow",
+  "persona": "Menacing",
+  "temperament": "Menacing",
+  "weight": "heavy",
+  "splash": "drawing a slow ribbon of ember-orange flame out of the glowing flask with one fingertip, the body turned in a slow twist, the black tail curling, the broken collar links swinging, a calm, chilling smile at the viewer",
+  "faces": {
+   "neutral": "a calm, cold, watchful face, the slit pupils narrow",
+   "happy": "a slow smile that never reaches the eyes",
+   "serious": "a cold, flat, murderous stare",
+   "shocked": "a brief start: the orange eyes slightly widened, the mouth still calm"
+  },
+  "sheet": {
+   "idle": "feet a short pace apart as the ankle chain allows, the iron ball by her left foot, the glowing flask held up beside her face, swirling it slowly, a calm smile to the right",
+   "windup": "feet a short pace apart as the ankle chain allows, the iron ball by her heel, the flask drawn in to her chest, flame gathering at her lips, the eyes narrowed",
+   "attack": "feet a short pace apart as the ankle chain allows, the iron ball by her heel, a slow breath of ember-orange fire blown across the open flask, a stream of flame rolling out to the right",
+   "hurt": "knocked back a short step, the iron ball by her heel, the flask held away from her chest, the eyes narrowed, the horns and tail held, the shirt torn at the long sleeves, the shirt and the breeches stay on and whole",
+   "victory": "feet a short pace apart as the ankle chain allows, the iron ball by her foot, sipping from the glowing flask, a thin calm smile, smoke curling from her lips",
+   "serious": "feet a short pace apart as the ankle chain allows, one bare foot resting on the iron ball, the flask held before her, flame curling round her fingers, a cold flat stare to the right",
+   "leisure": "feet a short pace apart as the ankle chain allows, the iron ball by her foot, one fingertip lit like a candle and watched as it burns, the flask in her other hand",
+   "rest": {
+    "pose": "sitting on the iron ball with her legs crossed at the ankle, the flask in her lap in both hands, the black tail curled round her feet",
+    "a": "the eyes closed, perfectly still",
+    "b": "the eyes opening slowly to the right, a faint smile"
+   },
+   "work": {
+    "trade": "Alchemy",
+    "pose": "feet a short pace apart as the ankle chain allows, the iron ball by her heel, heating the flask of glowing reagent over a small flame on her palm",
+    "a": "the flask held over a small flame on her palm, the iron ball by her heel",
+    "b": "the reagent in the flask glowing bright, the flame snuffed, the iron ball by her heel"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the iron ball dragging on the ground behind the back heel, the glowing flask held up beside her face as in idle",
+   "walkB": "passing: the feet together under the body, the near knee lifted a little, the ankle chain slack, the iron ball dragging on the ground behind the back heel, the glowing flask held up beside her face"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/magic",
+   "cls": "Magic",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, long straight jet-black hair with an ember-orange underlayer, very pale skin, cold orange eyes with slit pupils, a thin calm smile, long black horns curving back, a mature face",
+   "body_note": "an athletic build: strong shoulders, a firm medium bust, a toned waist, strong legs, a long black-scaled dragon tail",
+   "body_hair": null,
+   "body": "athletic",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "sadist",
+   "before": "burned villages for a warlord and smiled as she did it",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "an iron ball on a chain at one ankle"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "broken",
+    "front": "plain"
+   }
+  }
+ },
+ "spirit": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 175,
+  "skill": "Spirit",
+  "name": "Dragonkin cloud-reader thrall",
+  "body": "a slender adult build: long legs, a slim waist, a modest bust, a slim pale-grey-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, long loose lavender-grey hair, fair skin, sleepy half-lidded silver eyes with slit pupils, a lazy smile, slender pale horns swept back, a mature face",
+  "details": "a sky-blue silk cord tied round one horn, kept from her old life",
+  "clothes": "a faded grey linen shirt with a low, loose neckline slipping off one shoulder over a wrapped grey linen chest cloth, the bust fully covered, belted with a knotted cloth, ragged knee breeches, bare feet; restraints: plain iron manacles on both wrists, nothing between them",
+  "gear": "a carved spirit charm on a cord",
+  "colors": [
+   "grey linen",
+   "oatmeal",
+   "sky blue"
+  ],
+  "personality": "lazy, relaxed, quietly amused",
+  "expression": "a calm, amused half-smile, the eyes half closed",
+  "persona": "Unruffled",
+  "temperament": "Unruffled",
+  "weight": "light",
+  "splash": "drifting in a lazy half-turn as if on a breeze, the carved spirit charm swinging out on its cord from two fingers, the lavender-grey hair floating, the pale tail curling, a calm, amused half-smile at the viewer, the eyes half closed",
+  "faces": {
+   "neutral": "a relaxed, amused look, the eyes half closed",
+   "happy": "a lazy, knowing smile",
+   "serious": "a cool, level look, unhurried",
+   "shocked": "one eyebrow raised in mild surprise, a yawn cut short"
+  },
+  "sheet": {
+   "idle": "leaning back on one hip, feet apart, the spirit charm swinging on its cord from two fingers, the other hand covering a yawn, a sleepy smile to the right",
+   "windup": "feet apart, the body turned, the spirit charm spun round on its cord beside her shoulder, a pale breeze gathering, the eyes half lidded",
+   "attack": "feet apart, a lazy flick of the spirit charm on its cord to the right, a gust of pale silver cloud rolling out to the right in a soft swirl",
+   "hurt": "knocked back a step, the charm clutched to her chest, a sleepy wince, the horns and tail held, the shirt torn at the hem and one sleeve, the chest cloth and the breeches stay on and whole",
+   "victory": "feet crossed at the ankles, stretching both arms up to head height in a long lazy yawn, the charm dangling from one hand",
+   "serious": "feet apart, the spirit charm held up still on its cord before her eyes, reading its swing, a cool level look to the right",
+   "leisure": "weight on one hip, feet apart, watching the clouds with one hand shading her eyes, the charm hanging from her wrist, a lazy smile",
+   "rest": {
+    "pose": "lying curled on one side with her knees drawn up, the tail wrapped over her legs, the charm in her loose fingers",
+    "a": "fast asleep, a small smile",
+    "b": "one eye cracked open to the right"
+   },
+   "work": {
+    "trade": "Doctor",
+    "pose": "feet apart, folding one bath towel lazily over her forearm, the spirit charm hanging from her wrist",
+    "a": "the bath towel shaken out at chest height, the charm on her wrist",
+    "b": "the bath towel folded over her forearm, a lazy yawn"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the spirit charm swinging on its cord from her right hand as in idle, the tail swaying",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the spirit charm swinging on its cord from her right hand, the tail swaying"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/spirit",
+   "cls": "Spirit",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, long loose lavender-grey hair, fair skin, sleepy half-lidded silver eyes with slit pupils, a lazy smile, slender pale horns swept back, a mature face",
+   "body_note": "a slender build: long legs, a slim waist, a modest bust, a slim pale-grey-scaled dragon tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "lazy / laid-back",
+   "before": "read the weather in the clouds for a mountain shrine and napped through most of her duties",
+   "rags_cut": "open",
+   "pieces": [
+    "iron manacles at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "nature": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 177,
+  "skill": "Nature",
+  "name": "Dragonkin rose-gardener thrall",
+  "body": "a voluptuous adult build: a heavy full bust, a narrow waist, wide hips, full thighs, a thick moss-green-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, long wavy moss-green hair falling past her hips, fair skin, bright magenta eyes with slit pupils, a dramatic arched brow, short branching antler-like horns, a mature face",
+  "details": "a dried crimson rose tucked behind one horn, kept from her old life",
+  "clothes": "a long faded oatmeal linen dress with long sleeves, belted with a knotted cloth, the hem frayed, bare feet; restraints: a rawhide cord collar, knotted and worn tan, hanging loose and low like a necklace on her collarbones with clear space at her throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and a heavy wooden block locked round one ankle",
+  "gear": "a small clay watering pot",
+  "colors": [
+   "oatmeal",
+   "ash",
+   "crimson rose"
+  ],
+  "personality": "grand, theatrical, sure she is destined for more",
+  "expression": "a wide, theatrical smile, one hand at her brow",
+  "persona": "Dramatic",
+  "temperament": "Dramatic",
+  "weight": "heavy",
+  "splash": "flinging one arm up in a grand pose, the small clay watering pot held aloft like a queen's sceptre, the long moss-green hair tossed back, the dress swirling, the fettered feet a short pace apart, a wide, theatrical smile at the viewer",
+  "faces": {
+   "neutral": "a dramatic sigh, the eyes rolled up, one brow arched",
+   "happy": "a dazzling queenly smile",
+   "serious": "a tragic, furrowed scowl",
+   "shocked": "a theatrical gasp, the back of one hand to her brow"
+  },
+  "sheet": {
+   "idle": "feet a short pace apart as the ankle chain allows, the wooden block on her left ankle, the watering pot at her hip, the other hand at her brow, a theatrical smile to the right",
+   "windup": "feet a short pace apart as the ankle chain allows, the wooden block on her ankle, the watering pot drawn back beside her right shoulder, the chin raised",
+   "attack": "feet a short pace apart as the ankle chain allows, the wooden block on her ankle, a grand sweep of the watering pot to the right, a long arc of water and rose petals flying out to the right",
+   "hurt": "knocked back a short step, the wooden block on her ankle, the horns and tail held, the dress torn at the long sleeves and the hem below the knee, the dress stays on and whole",
+   "victory": "feet a short pace apart as the ankle chain allows, the wooden block on her ankle, a deep queenly curtsy with the watering pot held out, a dazzling smile",
+   "serious": "feet a short pace apart as the ankle chain allows, the wooden block on her ankle, the watering pot held before her chest like a royal orb, a tragic scowl to the right",
+   "leisure": "feet a short pace apart as the ankle chain allows, the wooden block on her ankle, swooning over the dried crimson rose from behind her horn, the watering pot on her hip",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the wooden block on her ankle, the watering pot in her lap, fanning herself with one hand",
+    "a": "fanning, a dramatic sigh",
+    "b": "a sideways glance to the right, the chin raised"
+   },
+   "work": {
+    "trade": "Nature",
+    "pose": "feet a short pace apart as the ankle chain allows, the wooden block on her ankle, watering one potted rose at her feet with the small clay watering pot",
+    "a": "the watering pot tipped over the potted rose at her feet",
+    "b": "the watering pot raised, the potted rose dripping, a proud smile, the wooden block on her ankle"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the wooden ankle block scraping along at the back foot, the small clay watering pot at her hip as in idle, the tail swaying",
+   "walkB": "passing: the feet together under the body, the near knee lifted a little, the ankle chain slack, the wooden ankle block scraping along at the back foot, the small clay watering pot at her hip, the tail swaying"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/nature",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, long wavy moss-green hair falling past her hips, fair skin, bright magenta eyes with slit pupils, a dramatic arched brow, short branching antler-like horns, a mature face",
+   "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide hips, full thighs, a thick moss-green-scaled dragon tail",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "chuunibyou",
+   "before": "tended a lord's rose garden and announced herself the Thorn Queen to anyone who would listen",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "a heavy wooden block locked round one ankle"
+   ],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "athletics": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 177,
+  "skill": "Athletics",
+  "name": "Dragonkin cliff-climber thrall",
+  "body": "a curvy, strong adult build: strong shoulders, toned arms, a full bust, a toned waist, wide hips, strong legs, a thick grey-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, a short choppy ash-blonde crop, sun-browned skin, steady grey eyes with slit pupils, a firm closed mouth, a few small grey scales along the cheekbones, short thick grey horns, a mature face",
+  "details": "a sea-green glass float bead on a cord round her wrist, kept from her old life",
+  "clothes": "a sleeveless faded sackcloth shirt with a deep open neckline over a wrapped sackcloth chest cloth, the bust fully covered, belted with a knotted cloth, ragged grey breeches, bare feet; restraints: iron manacles on both wrists joined by a short chain",
+  "gear": "a small cask on one shoulder",
+  "colors": [
+   "sackcloth",
+   "grey",
+   "sea green"
+  ],
+  "personality": "stoic, quiet, tireless",
+  "expression": "a calm, tired, steady look",
+  "persona": "Enduring",
+  "temperament": "Enduring",
+  "weight": "middle",
+  "splash": "mid-stride, heaving the small cask up onto one shoulder with both chained hands, the body leaning hard into the climb, the thick grey tail braced out behind, a calm, tired, steady look at the viewer",
+  "faces": {
+   "neutral": "a calm, steady look",
+   "happy": "a slow, quiet smile",
+   "serious": "a hard, level stare, the jaw set",
+   "shocked": "the eyes wide, the brows up, a sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, the small cask on her right shoulder in both chained hands, the top no higher than her head, the tail braced, a steady look to the right",
+   "windup": "feet apart, knees bent, the cask swung down to her chest in both chained hands, the jaw set",
+   "attack": "feet planted apart with the front knee bent, a two-handed heave of the small cask to the right, the cask flying out at full reach and bursting in a splash, the wrist chain taut",
+   "hurt": "knocked back a step, the cask hugged to her chest in both chained hands, a grimace, the horns and tail held, the shirt torn at the hem and armholes, the chest cloth and the breeches stay on and whole",
+   "victory": "feet apart, the cask set down at her feet, both chained hands pressed to the small of her back in a long stretch, a slow quiet smile",
+   "serious": "crouched low with feet apart, both chained hands gripping the cask at her chest, the tail braced flat behind, a hard level stare to the right",
+   "leisure": "weight on one hip, feet apart, the cask stood upright at her feet, rolling the sea-green glass float bead between both chained hands, a faint far-off smile",
+   "rest": {
+    "pose": "sitting on the upright cask with her feet apart, both chained wrists resting on her knees, the tail curled round",
+    "a": "a long slow breath, the eyes shut",
+    "b": "the head lifted to the right"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "feet apart, lifting the small cask from her feet up onto the stack at shoulder height with both chained hands",
+    "a": "both chained hands lifting the small cask from her feet",
+    "b": "the small cask pushed up onto the stack at shoulder height in both chained hands"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small cask on her right shoulder in both chained hands, the top no higher than her head as in idle, the tail swaying",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the small cask on her right shoulder in both chained hands, the top no higher than her head, the tail swaying"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/athletics",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, a short choppy ash-blonde crop, sun-browned skin, steady grey eyes with slit pupils, a firm closed mouth, a few small grey scales along the cheekbones, short thick grey horns, a mature face",
+   "body_note": "a curvy, strong build: strong shoulders, toned arms, a full bust, a toned waist, wide hips, strong legs, a thick grey-scaled dragon tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "stoic warrior",
+   "before": "climbed the sea cliffs for gull eggs every spring and never once fell",
+   "rags_cut": "open",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "mining": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 172,
+  "skill": "Mining",
+  "name": "Dragonkin gold-panner thrall",
+  "body": "a voluptuous adult build: a heavy full bust, a narrow waist, wide round hips, soft thighs, a thick bronze-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, long wavy chestnut-brown hair in a loose low braid, warm golden-tan skin, gentle brown eyes with slit pupils, a soft smile, short curled bronze horns, a mature face",
+  "details": "a rose-pink quartz pebble on a cord round her wrist, kept from her old life",
+  "clothes": "a long faded dun wool dress with the sleeves pushed up, belted with a knotted cloth, the hem damp and frayed, bare feet; no restraints",
+  "gear": "a wide wooden panning dish",
+  "colors": [
+   "dun",
+   "oatmeal",
+   "rose quartz"
+  ],
+  "personality": "sweet, warm, devoted",
+  "expression": "a warm, devoted smile",
+  "persona": "Devoted",
+  "temperament": "Devoted",
+  "weight": "none",
+  "splash": "swirling the wide panning dish round in both hands mid-turn so water and gravel spin out in a glittering ring, the bronze tail sweeping, the loose braid swinging, a warm, devoted smile at the viewer",
+  "faces": {
+   "neutral": "a gentle, attentive look",
+   "happy": "a glowing, adoring smile",
+   "serious": "a worried frown, eager to help",
+   "shocked": "dismay: the eyes wide, a hand to the chest"
+  },
+  "sheet": {
+   "idle": "swaying gently, feet apart, the wide panning dish held at her waist in both hands, swirling it, an attentive smile to the right",
+   "windup": "feet apart, the body twisted, the panning dish drawn back beside her right shoulder in both hands, the tail braced",
+   "attack": "feet apart with the front knee bent, a two-handed sling of the panning dish to the right, a spray of water and gravel flying out to the right",
+   "hurt": "knocked back a step, the panning dish hugged to her chest, a wince, the horns and tail held, the dress torn at the pushed-up sleeves and the hem below the knee, the dress stays on and whole",
+   "victory": "up on her toes, the panning dish held up at chest height showing one gold nugget, a glowing adoring smile",
+   "serious": "crouched low on her heels with the dress tucked round her legs, the panning dish held level before her, a worried frown to the right",
+   "leisure": "weight on one hip, feet apart, the panning dish on her hip, turning the rose quartz pebble at her wrist to catch the light, humming",
+   "rest": {
+    "pose": "sitting sideways with her legs folded under the long dress, the panning dish in her lap, the tail curled round her",
+    "a": "humming, the eyes shut",
+    "b": "a gentle smile to the right"
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "kneeling on one knee with the dress over her knees, panning gravel in the wide dish, swirling it in both hands",
+    "a": "the wide panning dish dipped low, full of gravel",
+    "b": "the wide panning dish tilted up, one gold fleck shining in it, a happy smile"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the wide panning dish held at her waist in both hands as in idle, the tail swaying",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the wide panning dish held at her waist in both hands, the tail swaying"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/mining",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, long wavy chestnut-brown hair in a loose low braid, warm golden-tan skin, gentle brown eyes with slit pupils, a soft smile, short curled bronze horns, a mature face",
+   "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide round hips, soft thighs, a thick bronze-scaled dragon tail",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "sweetheart",
+   "before": "panned for gold in mountain streams with her whole family and sang while she worked",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "cooking": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 173,
+  "skill": "Cooking",
+  "name": "Dragonkin pastry-cook thrall",
+  "body": "a voluptuous adult build: a heavy full bust, a narrow waist, wide hips, full thighs, a thick honey-gold-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, a sleek honey-blonde chignon, light tan skin, cool grey-green eyes with slit pupils, a long straight nose, a thin unreadable mouth, short sharp honey-gold horns, a mature face",
+  "details": "a lilac ribbon tied round her knot of hair, kept from her old life",
+  "clothes": "a faded bone linen shirt wrapped snug and belted with a knotted cloth, the sleeves rolled, a snug wrap skirt to the calf, a dusting of flour, bare feet; restraints: rough rawhide cuffs on both wrists, tied with cord, nothing joining them",
+  "gear": "a tray of fresh pastries",
+  "colors": [
+   "bone",
+   "grey",
+   "lilac"
+  ],
+  "personality": "cool, precise, unreadable",
+  "expression": "a cool, blank, unreadable face",
+  "persona": "Cold",
+  "temperament": "Cold",
+  "weight": "light",
+  "splash": "pivoting sharply on one heel with the tray of fresh pastries swung up level on one palm, the wrap skirt flaring, the honey-gold tail snapping round, a cool, blank, unreadable face at the viewer",
+  "faces": {
+   "neutral": "a blank, unreadable face",
+   "happy": "the faintest hint of a smile at one corner of the mouth",
+   "serious": "a cold, level stare",
+   "shocked": "a rare crack: the grey-green eyes slightly widened, a fleck of flour on the nose"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet together, the tray of pastries on her right palm at shoulder height, the other hand at her side, a blank look to the right",
+   "windup": "feet apart, the body turned, the tray drawn back across her chest in both hands, the eyes flat",
+   "attack": "feet apart with the front knee bent, a flat backhand sweep of the tray to the right, pastries flying out to the right in a puff of sugar",
+   "hurt": "knocked back a step, the tray raised, a flat wince, the horns and tail held, the shirt torn at the rolled sleeves, the skirt torn at the hem below the knee, the shirt and the skirt stay on and whole",
+   "victory": "feet together, one perfect pastry lifted from the tray and inspected at eye level, a single small nod",
+   "serious": "feet apart, the tray held upright at her side like a shield, the rawhide cuffs showing, a cold level stare to the right",
+   "leisure": "weight on one hip, feet apart, the tray on one palm, dusting sugar from her fingers, the eyes closed, the faintest smile",
+   "rest": {
+    "pose": "sitting with her legs out crossed at the ankle, the wrap skirt over them, the tray in her lap, the tail laid straight beside her",
+    "a": "perfectly still, the eyes shut",
+    "b": "the eyes opened to the right, cold and alert"
+   },
+   "work": {
+    "trade": "Cooking",
+    "pose": "feet apart, piping cream onto one pastry on the tray balanced on her left forearm",
+    "a": "the piping bag squeezed over one pastry on the tray",
+    "b": "the pastry finished on the tray, the piping bag lifted, a small nod"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the tray of pastries on her right palm at shoulder height as in idle, the tail swaying",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the tray of pastries on her right palm at shoulder height, the tail swaying"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/cooking",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, a sleek honey-blonde chignon, light tan skin, cool grey-green eyes with slit pupils, a long straight nose, a thin unreadable mouth, short sharp honey-gold horns, a mature face",
+   "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide hips, full thighs, a thick honey-gold-scaled dragon tail",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "kuudere",
+   "before": "made pastries for a palace kitchen and never once smiled at a compliment",
+   "rags_cut": "fitted",
+   "pieces": [
+    "rough hide cuffs at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "crafting": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 174,
+  "skill": "Crafting",
+  "name": "Dragonkin jewel-setter thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, wide hips, shapely legs, a long midnight-blue-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, long straight ink-blue hair with a fringe over one eye, very pale skin, cool violet eyes with slit pupils, a small closed mouth, long slender black horns swept back, a mature face",
+  "details": "a single ruby stud in one ear, kept from her old life",
+  "clothes": "a sleeveless faded ash shirt with a low, loose neckline over a wrapped ash chest cloth, the bust fully covered, belted with a knotted cloth, ragged grey breeches, bare feet; restraints: a thin hammered iron collar hanging loose and low on her collarbones with clear space at her throat, with an iron ring at its front",
+  "gear": "a small tray of rough gems",
+  "colors": [
+   "ash",
+   "grey",
+   "ruby"
+  ],
+  "personality": "silent, guarded, unreadable",
+  "expression": "a cool, blank stare",
+  "persona": "Cold",
+  "temperament": "Cold",
+  "weight": "light",
+  "splash": "flicking one rough gem up off the small tray with a snap of her fingers and catching it mid-turn, the tray balanced on her other palm, the ink-blue fringe swinging, the midnight tail curling, a cool, blank stare at the viewer",
+  "faces": {
+   "neutral": "a cool, blank stare",
+   "happy": "the faintest hint of a smile at one corner of the mouth",
+   "serious": "a cold, level stare through the fringe",
+   "shocked": "a rare crack: one violet eye widened behind the fringe, the mouth a thin line"
+  },
+  "sheet": {
+   "idle": "weight on the back foot, feet apart, the small tray of gems on her left palm at chest height, one gem pinched in her right fingers, a blank look to the right",
+   "windup": "feet apart, the body turned, one rough gem drawn back beside her ear between two fingers, the tray at her hip",
+   "attack": "feet apart with the front knee bent, a flicking sidearm throw to the right, a spray of sharp rough gems glittering out to the right, the tray at her hip",
+   "hurt": "knocked back a step, the tray clutched to her chest, a tight grimace, the horns and tail held, the shirt torn at the armholes and hem, the chest cloth and the breeches stay on and whole",
+   "victory": "feet together, one gem held up to the light at eye level, the tray at her hip, the faintest hint of a smile",
+   "serious": "feet apart, peering through one gem held up to one eye, the tray in her other hand, a cold level stare to the right",
+   "leisure": "weight on one hip, feet crossed at the ankles, the tray on her palm, touching the ruby stud in her ear with one fingertip, gazing at nothing",
+   "rest": {
+    "pose": "sitting sideways with her legs folded to one side, the tray of gems in her lap, sorting them with one fingertip",
+    "a": "sorting, the eyes lowered",
+    "b": "the eyes lifted to the right, blank"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "feet apart, the tray of gems at her hip, carving one small wooden bowl with a gouge",
+    "a": "the gouge drawing a curl from the small wooden bowl",
+    "b": "the small bowl turned and checked, the gouge lowered, the tray at her hip"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small tray of gems on her left palm at chest height as in idle, the tail swaying",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the small tray of gems on her left palm at chest height, the tail swaying"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/crafting",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, long straight ink-blue hair with a fringe over one eye, very pale skin, cool violet eyes with slit pupils, a small closed mouth, long slender black horns swept back, a mature face",
+   "body_note": "a curvy build: a full bust, a narrow waist, wide hips, shapely legs, a long midnight-blue-scaled dragon tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "mysterious",
+   "before": "set gems for a jewellers' guild and never told anyone where she came from",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "ring"
+   }
+  }
+ },
+ "tailoring": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 175,
+  "skill": "Tailoring",
+  "name": "Dragonkin sail-mender thrall",
+  "body": "a curvy, strong adult build: strong shoulders, a full bust, a narrow waist, wide hips, strong legs, a thick copper-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, shoulder-length wind-tangled copper hair, weathered tan skin with freckles, steady sea-grey eyes with slit pupils, a straight firm mouth, short weathered brown horns, a mature woman's face in her thirties",
+  "details": "a braided scarlet sail-twine bracelet round one wrist, kept from her old life",
+  "clothes": "a faded sailcloth shirt wrapped snug and belted with a knotted cloth, snug rolled-up ash trousers, bare feet; no restraints",
+  "gear": "a bundle of sailcloth with a big needle through it",
+  "colors": [
+   "sailcloth",
+   "ash",
+   "scarlet"
+  ],
+  "personality": "tough, steady, quietly enduring",
+  "expression": "a calm, tired, steady look",
+  "persona": "Enduring",
+  "temperament": "Enduring",
+  "weight": "none",
+  "splash": "hauling the bundle of sailcloth up in both arms mid-twist as it unfurls in the wind, the copper hair whipping, the thick copper tail braced, a calm, tired, steady look at the viewer",
+  "faces": {
+   "neutral": "a calm, tired, steady look",
+   "happy": "a slow, quiet smile",
+   "serious": "a hard, level stare, the jaw set",
+   "shocked": "the eyes wide, the brows up, a big sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, weight on the back foot, the bundle of sailcloth on her left hip under one arm, the big needle in her right hand, a steady look to the right",
+   "windup": "feet apart, the body twisted, the bundle of sailcloth gathered up beside her right shoulder in both arms, the jaw set",
+   "attack": "feet apart with the front knee bent, the sailcloth flung out to the right in a great flapping sheet at full reach, the tail swinging behind",
+   "hurt": "knocked back a step, the sailcloth hugged to her chest, a grimace, the horns and tail held, the shirt torn at the sleeves and midriff, the shirt and the trousers stay on and whole",
+   "victory": "feet apart, the bundle stood at her feet, wiping her brow with one forearm, a slow quiet smile",
+   "serious": "feet planted apart, the big needle held up point-first before her eye, the sailcloth under her arm, a hard level stare to the right",
+   "leisure": "weight on one hip, feet apart, the sailcloth under her arm, twisting the scarlet sail-twine bracelet on her wrist, a far-off look",
+   "rest": {
+    "pose": "sitting with one knee up, the sailcloth bundled behind her back as a cushion, the forearm on her knee, the tail across her feet",
+    "a": "the eyes shut, a long breath",
+    "b": "the head turned to the right"
+   },
+   "work": {
+    "trade": "Tailoring",
+    "pose": "kneeling on one knee, sewing a patch onto the sailcloth spread over her raised knee with the big needle",
+    "a": "the big needle pushed through the sailcloth on her knee",
+    "b": "the thread drawn out at arm's length, the sailcloth on her knee"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the bundle of sailcloth on her left hip under one arm as in idle, the tail swaying",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the bundle of sailcloth on her left hip under one arm, the tail swaying"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/tailoring",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, shoulder-length wind-tangled copper hair, weathered tan skin with freckles, steady sea-grey eyes with slit pupils, a straight firm mouth, short weathered brown horns, a mature woman's face in her thirties",
+   "body_note": "a curvy, strong build: strong shoulders, a full bust, a narrow waist, wide hips, strong legs, a thick copper-scaled dragon tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "tough survivor",
+   "before": "mended sails for a fishing fleet and rowed home alone the night her boat went down",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "survival": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 176,
+  "skill": "Survival",
+  "name": "Dragonkin desert-scout thrall",
+  "body": "a slender adult build: long legs, a slim waist, a modest bust, a long sand-gold-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, long sleek black hair in a loose side braid, warm bronze skin, half-lidded amber eyes with slit pupils lined with kohl, full lips in a slow smile, long smooth sand-gold horns curving back, a mature face",
+  "details": "a turquoise bead anklet, kept from her old life",
+  "clothes": "a long faded flax linen dress with long sleeves, belted low at the hips with a knotted cloth, bare feet; restraints: iron manacles on both wrists joined by a short chain",
+  "gear": "a full water skin",
+  "colors": [
+   "flax",
+   "dun",
+   "turquoise"
+  ],
+  "personality": "smooth, sultry, dangerously charming",
+  "expression": "a warm, knowing wink",
+  "persona": "Charmer",
+  "temperament": "Charmer",
+  "weight": "middle",
+  "splash": "swaying through a slow desert dance step, the water skin lifted to her lips in both chained hands for a teasing sip, the long dress swinging at the hips, the sand-gold tail curling, a warm, knowing wink at the viewer",
+  "faces": {
+   "neutral": "a sly, warm little smile, the kohl-lined eyes half lidded",
+   "happy": "a playful wink and a grin",
+   "serious": "a sulky frown, the brows lowered",
+   "shocked": "a hand to the mouth, the cheeks pink"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the water skin hanging from both chained hands at her hip, the tail curling, a slow smile to the right",
+   "windup": "feet apart, the body turned, the water skin swung up beside her right shoulder by its strap in both chained hands, a wink",
+   "attack": "feet apart with the front knee bent, a two-handed squeeze of the water skin to the right, a long glittering jet of water spraying out to the right, the wrist chain taut",
+   "hurt": "knocked back a step, the water skin hugged to her chest in both chained hands, a gasp, the horns and tail held, the dress torn at the long sleeves and the hem below the knee, the dress stays on and whole",
+   "victory": "feet crossed at the ankles, the water skin held up in both chained hands in a toast, a playful wink and a grin",
+   "serious": "feet apart, one chained hand shading her eyes as she scans to the right, the other hand following on the chain, a sulky frown",
+   "leisure": "weight on one hip, feet apart, one toe pointed to show off the turquoise anklet, both chained hands holding the water skin at her waist, a sly smile",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the long dress over them, the water skin in her lap, both chained hands fanning her face",
+    "a": "fanning, a lazy smile",
+    "b": "a wink to the right"
+   },
+   "work": {
+    "trade": "Survival",
+    "pose": "kneeling on one knee with the dress over her knees, setting one small snare loop on the ground with both chained hands, the water skin at her hip",
+    "a": "both chained hands opening the small snare loop on the ground",
+    "b": "the small snare set and pegged, both chained hands lifted, a sly smile"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the water skin hanging from both chained hands at her hip as in idle",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the water skin hanging from both chained hands at her hip"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/survival",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, long sleek black hair in a loose side braid, warm bronze skin, half-lidded amber eyes with slit pupils lined with kohl, full lips in a slow smile, long smooth sand-gold horns curving back, a mature face",
+   "body_note": "a slender build: long legs, a slim waist, a modest bust, a long sand-gold-scaled dragon tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "femme fatale",
+   "before": "scouted the dunes for a caravan prince and charmed her way out of every ambush",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "artistry": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 173,
+  "skill": "Artistry",
+  "name": "Dragonkin sculptor thrall",
+  "body": "a voluptuous, strong adult build: strong shoulders, thick muscular arms, a heavy full bust, wide hips, thick thighs, a thick dark-red-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, a short messy dark-auburn crop with marble dust in it, ruddy fair skin, fierce amber eyes with slit pupils, thick drawn brows, a set jaw, short thick dark-red horns, a mature face",
+  "details": "a faded orange headscarf knotted round one wrist, kept from her old life",
+  "clothes": "a faded stone-grey linen shirt wrapped snug with the sleeves rolled, belted tight with a knotted cloth, snug ragged breeches, dusty bare feet; restraints: iron manacles on both wrists joined by a short chain",
+  "gear": "a half-carved block of stone in one arm",
+  "colors": [
+   "stone grey",
+   "oatmeal",
+   "faded orange"
+  ],
+  "personality": "tough, hot-tempered, stubborn",
+  "expression": "a sullen, angry glare, the jaw set",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "middle",
+  "splash": "rearing back with the half-carved block of stone hoisted in both chained hands as if to smash it, the wrist chain taut, the thick tail lashing, marble dust flying, an angry, defiant glare at the viewer",
+  "faces": {
+   "neutral": "a sullen, angry glare, the jaw set",
+   "happy": "a mocking, defiant sneer, never a friendly smile",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage, the eyes wide and the brows furious"
+  },
+  "sheet": {
+   "idle": "feet apart, leaning forward, the half-carved stone held against her hip in both chained hands, the tail lashing, glaring to the right",
+   "windup": "feet apart, the body twisted, the half-carved stone drawn back beside her right shoulder in both chained hands, teeth gritted",
+   "attack": "feet planted apart with the front knee bent, a furious hurl of the half-carved stone to the right, both chained hands snapping forward, the stone crashing out at full reach",
+   "hurt": "knocked back a step, both chained hands raised with the stone before her face, a snarl, the horns and tail held, the shirt torn at the rolled sleeves and the midriff, the shirt and the breeches stay on and whole",
+   "victory": "feet apart, both chained fists shaken at the sky at head height, the stone at her feet, a mocking defiant sneer",
+   "serious": "feet planted apart, wrenching the wrist chain taut over the stone at her chest, every muscle straining, a furious snarl to the right",
+   "leisure": "weight on one hip, feet apart, blowing marble dust off the half-carved face in the stone held in both chained hands, a grudging scowl",
+   "rest": {
+    "pose": "sitting on the ground with one knee up, the stone propped against her shin, both chained wrists on her knee",
+    "a": "glaring to the right",
+    "b": "the eyes shut, a sullen huff"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "feet apart, drumming a hard rhythm on the half-carved stone at her hip with both chained fists, singing a defiant work song",
+    "a": "both chained fists raised over the stone at her hip, singing",
+    "b": "both chained fists struck down on the stone, the mouth open in a shout"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the half-carved stone held against her hip in both chained hands as in idle, the tail lashing",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the half-carved stone held against her hip in both chained hands, the tail lashing"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/artistry",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, a short messy dark-auburn crop with marble dust in it, ruddy fair skin, fierce amber eyes with slit pupils, thick drawn brows, a set jaw, short thick dark-red horns, a mature face",
+   "body_note": "a voluptuous, strong build: strong shoulders, thick muscular arms, a heavy full bust, wide hips, thick thighs, a thick dark-red-scaled dragon tail",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "tomboy",
+   "before": "carved marble in a city workshop and threw a chisel at the slaver who bought her",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "negotiation": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 172,
+  "skill": "Negotiation",
+  "name": "Dragonkin contract-clerk thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, wide hips, shapely legs, a sleek slate-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, long straight platinum hair in a tight braided crown, fair skin, sharp steel-grey eyes with slit pupils, a straight stern mouth, neat short dark horns, a mature woman's face in her thirties",
+  "details": "a brass reading lens on a cord at her hip, kept from her old life",
+  "clothes": "a short wrap top of faded undyed linen tied at the front, a short ragged wrap skirt over snug linen shorts to mid-thigh, her midriff and legs bare, bare feet; no restraints",
+  "gear": "a sheaf of contracts and a quill",
+  "colors": [
+   "undyed linen",
+   "grey",
+   "brass"
+  ],
+  "personality": "strict, exacting, proud of perfect work",
+  "expression": "a focused, satisfied look, one brow raised",
+  "persona": "Earnest worker",
+  "temperament": "Earnest worker",
+  "weight": "none",
+  "splash": "striding with purpose, snapping the sheaf of contracts out at arm's length to the side and stabbing the quill at one line, the slate tail swinging, the braided crown neat, a focused, satisfied look at the viewer, one brow raised",
+  "faces": {
+   "neutral": "an earnest, attentive look, one brow raised",
+   "happy": "a proud, honest grin",
+   "serious": "a focused frown, the brows knit",
+   "shocked": "the eyes wide, the mouth open, a big sweat drop, the braided crown slipping"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the sheaf of contracts on her left forearm, the quill tapping her chin, a focused look to the right",
+   "windup": "feet apart, the body turned, the rolled sheaf of contracts drawn back beside her right shoulder, the brows knit",
+   "attack": "feet apart with the front knee bent, a sharp swat of the rolled contracts to the right, a burst of blank pages flying out to the right",
+   "hurt": "knocked back a step, the contracts clutched to her chest, a wince, the horns and tail held, the wrap top's loose ends torn, the skirt frayed at the hem, the wrap top and the shorts stay on and whole",
+   "victory": "feet apart, the sheaf of contracts held up at shoulder height, one page signed with a flourish of the quill, a proud honest grin",
+   "serious": "feet apart, peering through the brass reading lens at the contracts held close, a focused frown to the right",
+   "leisure": "weight on one hip, feet crossed at the ankles, polishing the brass reading lens on her wrap top, the contracts under her arm, a small satisfied smile",
+   "rest": {
+    "pose": "sitting very straight with her legs folded to one side, the skirt over them, the contracts squared neatly in her lap",
+    "a": "tapping the edges straight, satisfied",
+    "b": "a sharp glance to the right"
+   },
+   "work": {
+    "trade": "Negotiation",
+    "pose": "feet apart, the contracts on her forearm, checking one page and marking it with a neat tick of the quill",
+    "a": "the quill poised over the page on her forearm",
+    "b": "a neat tick made, the page turned over on her forearm"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the sheaf of contracts on her left forearm, the quill in her right hand as in idle",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the sheaf of contracts on her left forearm, the quill in her right hand"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/negotiation",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, long straight platinum hair in a tight braided crown, fair skin, sharp steel-grey eyes with slit pupils, a straight stern mouth, neat short dark horns, a mature woman's face in her thirties",
+   "body_note": "a curvy build: a full bust, a narrow waist, wide hips, shapely legs, a sleek slate-scaled dragon tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "strict disciplinarian",
+   "before": "drew up contracts for a merchant guild and caught every loophole before it was signed",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "leadership": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 178,
+  "skill": "Leadership",
+  "name": "Dragonkin hold-heiress thrall",
+  "body": "a slender, tall adult build: long legs, a slim waist, a modest bust, a slim ivory-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, long rose-gold hair in loose waves, fair skin, haughty violet eyes with slit pupils under half-lowered lids, a small proud mouth, long elegant ivory horns swept back like a crown, a mature face",
+  "details": "a jade comb in her hair, kept from her old life",
+  "clothes": "a faded bone-coloured linen wrap bound snug round her bust and waist and belted with a knotted cloth, a snug wrap skirt to the calf, bare feet; no restraints",
+  "gear": "a scrubbing brush",
+  "colors": [
+   "bone",
+   "ash",
+   "jade"
+  ],
+  "personality": "proud, imperious, appalled by hardship",
+  "expression": "a haughty, offended look down her nose",
+  "persona": "Captured noble",
+  "temperament": "Captured noble",
+  "weight": "none",
+  "splash": "pointing the scrubbing brush out to the side like a commander's baton as if ordering it to scrub by itself, the other hand on her hip, the rose-gold waves tossed back, a haughty, offended look down her nose at the viewer",
+  "faces": {
+   "neutral": "an aloof, offended look, the chin raised",
+   "happy": "a thin, superior smile, the lids half lowered",
+   "serious": "an icy, outraged glare",
+   "shocked": "affronted: the eyes wide, the mouth open, a soap bubble on the nose"
+  },
+  "sheet": {
+   "idle": "weight on the back foot, feet together, the scrubbing brush held away from her body between finger and thumb, the nose wrinkled to the right",
+   "windup": "feet apart, the body turned, the scrubbing brush drawn back beside her ear, the chin raised, the lips pressed thin",
+   "attack": "feet apart with the front knee bent, a disdainful backhand throw of the scrubbing brush to the right, the brush spinning out to the right in a spray of soapsuds",
+   "hurt": "knocked back a step, the brush clutched to her chest, a sharp gasp, the horns and tail held, the skirt torn at the hem below the knee, the wrap and the skirt stay on and whole",
+   "victory": "feet together, the scrubbing brush raised in a stiff salute like a baton, the chin high, a thin superior smile",
+   "serious": "feet apart, the scrubbing brush pointed out to the right like a baton, the other hand on her hip, an icy outraged glare",
+   "leisure": "weight on one hip, feet apart, the brush tucked under one arm, sliding the jade comb through her hair, a satisfied look at nothing",
+   "rest": {
+    "pose": "sitting sideways with her legs folded to one side, the skirt over them, the scrubbing brush in her lap, one hand pressed to her brow",
+    "a": "a weary, offended sigh",
+    "b": "a haughty sniff to the right"
+   },
+   "work": {
+    "trade": "Leadership",
+    "pose": "feet apart, directing the scrubbing off to the right with the brush pointed like a baton, the chin raised",
+    "a": "the scrubbing brush pointed out to the right, the mouth open giving orders",
+    "b": "the scrubbing brush rapped against her palm, an impatient frown"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the scrubbing brush held away from her body in her right hand as in idle, the tail swaying",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the scrubbing brush held away from her body in her right hand, the tail swaying"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/leadership",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, long rose-gold hair in loose waves, fair skin, haughty violet eyes with slit pupils under half-lowered lids, a small proud mouth, long elegant ivory horns swept back like a crown, a mature face",
+   "body_note": "a slender, tall build: long legs, a slim waist, a modest bust, a slim ivory-scaled dragon tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "ojou-sama",
+   "before": "was heiress to a mountain hold and gave its guards orders from the day she could speak",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "intimidation": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 171,
+  "skill": "Intimidation",
+  "name": "Dragonkin dockside-enforcer thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, wide hips, thick thighs, a thick pink-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, long bleached-gold hair with pink tips, deep sun-tanned skin, bright pink eyes with slit pupils, a wide grin, short curved pink horns, a mature face",
+  "details": "a string of lime-green glass beads round one wrist, kept from her old life",
+  "clothes": "a faded oatmeal cloth wrapped snug round her bust and waist and belted with a knotted cloth, snug ragged shorts to mid-thigh, bare feet; restraints: one plain iron cuff on her right ankle, nothing joined to it",
+  "gear": "a small keg under one arm",
+  "colors": [
+   "oatmeal",
+   "grey",
+   "lime"
+  ],
+  "personality": "bubbly, loud, fearless",
+  "expression": "a big, bright grin, two fingers flashing up",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "light",
+  "splash": "spinning the small keg up on one fingertip like a top mid-step, the other hand flashing two fingers up, the pink-tipped hair bouncing, the pink tail swishing, a big, bright grin at the viewer",
+  "faces": {
+   "neutral": "an easy, contented smile",
+   "happy": "a big laughing grin, two fingers flashing up",
+   "serious": "a puffed-cheek scowl, the brows down",
+   "shocked": "a round-mouthed 'oh', the pink eyes big white circles"
+  },
+  "sheet": {
+   "idle": "bouncing on her heels, feet apart, the small keg propped on her left hip, the right fist punching the air at chest height, a bright grin to the right",
+   "windup": "feet apart, the body twisted, the small keg drawn back across her chest in both arms, the tail braced, grinning",
+   "attack": "feet planted apart, a spinning tail-whip to the right, the thick pink tail swinging out at full reach, the small keg hugged to her hip",
+   "hurt": "knocked back a step, the keg hugged to her hip, a wince, the horns and tail held, the wrap frayed at the waist, the shorts frayed at the hems, the wrap and the shorts stay on and whole",
+   "victory": "one foot kicked up behind her, the small keg held up at shoulder height, two fingers flashing up, laughing",
+   "serious": "feet planted apart, knuckles cracked over the keg on her hip, a puffed-cheek scowl to the right",
+   "leisure": "weight on one hip, the keg at her feet, one bare foot propped on it, counting the lime-green beads on her wrist, grinning",
+   "rest": {
+    "pose": "sitting on the upright keg with her legs swinging, the tail curled round the keg, both hands on her knees",
+    "a": "a big grin, swinging her legs",
+    "b": "a huge yawn to the right"
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "feet apart, the keg at her feet, shadow-boxing to show the moves off to the right like a pit trainer",
+    "a": "the keg at her feet, one fist jabbed out to the right",
+    "b": "the keg at her feet, the other fist hooked round, grinning"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small keg propped on her left hip as in idle, the tail swaying",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the small keg propped on her left hip, the tail swaying"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/intimidation",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, long bleached-gold hair with pink tips, deep sun-tanned skin, bright pink eyes with slit pupils, a wide grin, short curved pink horns, a mature face",
+   "body_note": "a curvy build: a full bust, a narrow waist, wide hips, thick thighs, a thick pink-scaled dragon tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "gyaru",
+   "before": "kept order on the docks for a harbour gang, grinning the whole time",
+   "rags_cut": "fitted",
+   "pieces": [
+    "one iron cuff at an ankle, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "lore": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 174,
+  "skill": "Lore",
+  "name": "Dragonkin ruin-digger thrall",
+  "body": "a athletic adult build: toned shoulders, a firm medium bust, a toned midriff, strong legs, a thick blue-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, a tousled jaw-length dark-blue crop, tan skin with freckles, bright yellow eyes with slit pupils, a strong jaw, a wide grin, short thick orange horns, a mature face",
+  "details": "an old copper coin from a ruin on a cord round her wrist, kept from her old life",
+  "clothes": "a short wrap top of faded dun cloth tied at the front, short ragged sackcloth shorts, her midriff and legs bare, dusty bare feet; restraints: plain iron manacles on both wrists, nothing between them",
+  "gear": "a stack of old books held against her hip",
+  "colors": [
+   "dun",
+   "sackcloth",
+   "copper"
+  ],
+  "personality": "eager, cheerful, endlessly curious",
+  "expression": "a big, bright grin",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "light",
+  "splash": "spinning round mid-step with one old book flung open in her raised hand, reading aloud with gusto, the stack of books on her hip, the blue crop bouncing, the tail flicking, a big, bright grin at the viewer",
+  "faces": {
+   "neutral": "an easy, eager smile",
+   "happy": "a big laughing grin, the eyes squeezed shut",
+   "serious": "a puffed-cheek scowl over a hard page",
+   "shocked": "a round-mouthed 'oh', the yellow eyes wide, a puff of dust off the book"
+  },
+  "sheet": {
+   "idle": "bouncing on the balls of her feet, the stack of old books against her left hip, one book open in her right hand, reading, a bright grin to the right",
+   "windup": "feet apart, the body twisted, one heavy book drawn back beside her right shoulder, the stack on her hip",
+   "attack": "feet apart with the front knee bent, a spinning overhand throw of one heavy book to the right, the book whirling out to the right, a cloud of old dust bursting from it",
+   "hurt": "knocked back a step, the books hugged to her chest, a wince, the horns and tail held, the wrap top's ends torn, the shorts frayed at the hems, the wrap top and the shorts stay on and whole",
+   "victory": "one foot kicked up behind her, one book hugged to her cheek, the stack on her hip, laughing with the eyes squeezed shut",
+   "serious": "feet apart, the nose deep in one open book held close, the stack on her hip, a puffed-cheek scowl to the right",
+   "leisure": "weight on one hip, feet apart, the stack of books on her hip, rubbing the old copper coin on her wrist with one thumb, a grin",
+   "rest": {
+    "pose": "sitting with her legs stretched out, the tail across her lap, leaning back on the stack of books with one open on her chest",
+    "a": "reading, the eyes wide",
+    "b": "asleep under the open book"
+   },
+   "work": {
+    "trade": "Lore",
+    "pose": "feet apart, the stack of books on her hip, dusting one old book with a soft brush to put it on show",
+    "a": "the soft brush sweeping dust off the old book in her hand",
+    "b": "the old book held up at chest height, clean, a proud grin"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the stack of old books against her left hip as in idle, the tail swaying",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the stack of old books against her left hip, the tail swaying"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/lore",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, a tousled jaw-length dark-blue crop, tan skin with freckles, bright yellow eyes with slit pupils, a strong jaw, a wide grin, short thick orange horns, a mature face",
+   "body_note": "an athletic build: toned shoulders, a firm medium bust, a toned midriff, strong legs, a thick blue-scaled dragon tail",
+   "body_hair": null,
+   "body": "athletic",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "genki",
+   "before": "dug through old ruins for lost books and read every one of them aloud",
+   "rags_cut": "bare",
+   "pieces": [
+    "iron manacles at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "smithing": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 171,
+  "skill": "Smithing",
+  "name": "Dragonkin coin-smith thrall",
+  "body": "a slender, wiry adult build: long legs, a slim waist, a small bust, lean strong arms, a long thin silver-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, a choppy silver-white bob with soot in it, fair skin with soot smudges, sly red eyes with slit pupils, a crooked smirk with one fang, short sharp black horns, a mature face",
+  "details": "a magenta silk scrap knotted round one horn, kept from her old life",
+  "clothes": "a long-sleeved scorched oatmeal smock to the knee, a scorched apron strip tied over it, ragged trousers, bare feet; restraints: a rough rawhide collar, stitched and tied with cord, worn and stained tan, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, and rough rawhide cuffs at both wrists tied together with cord",
+  "gear": "a small smith's hammer",
+  "colors": [
+   "oatmeal",
+   "scorched brown",
+   "magenta"
+  ],
+  "personality": "sly, quick, mischievous",
+  "expression": "a sly, knowing smirk",
+  "persona": "Schemer",
+  "temperament": "Schemer",
+  "weight": "middle",
+  "splash": "mid-strike, the small smith's hammer swung up in both cord-tied hands, sparks bursting round her, the body twisted, the thin silver tail flicking, a sly, knowing smirk at the viewer with one fang showing",
+  "faces": {
+   "neutral": "a cool, sly little smile, one fang showing",
+   "happy": "a smug, satisfied grin",
+   "serious": "a cold, calculating stare",
+   "shocked": "caught out: the eyes wide, a sweat drop, the soot smudge streaked"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the small hammer tapped against her palm in both cord-tied hands, a sly smirk to the right",
+   "windup": "feet apart, the body turned, the small hammer drawn back beside her ear in both cord-tied hands, the eyes narrowed",
+   "attack": "feet apart with the front knee bent, an overhand throw of the small hammer to the right from both cord-tied hands, the hammer spinning out to the right",
+   "hurt": "knocked back a step, both cord-tied hands raising the hammer before her face, a hiss, the horns and tail held, the smock torn at the sleeves and the hem below the knee, the smock stays on and whole",
+   "victory": "feet crossed at the ankles, both cord-tied hands flipping one bright coin off a thumb, a smug satisfied grin",
+   "serious": "feet apart, both cord-tied hands holding one coin up to her mouth, testing it with one fang, a cold calculating stare to the right",
+   "leisure": "weight on one hip, feet apart, the hammer tucked in her apron strip, both cord-tied hands retying the magenta scrap on her horn, a sly smile",
+   "rest": {
+    "pose": "squatting on her heels with the smock tucked round her knees, both cord-tied hands stacking a short pile of coins on the ground",
+    "a": "stacking, a smug little smile",
+    "b": "a quick glance to the right, the hands over the pile"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "feet apart, both cord-tied hands hammering one small glowing nail on a small anvil with the small smith's hammer",
+    "a": "the small hammer raised beside her ear in both cord-tied hands, the nail on the small anvil",
+    "b": "the small hammer struck down, sparks off the nail on the small anvil"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, both cord-tied hands holding the small smith's hammer at her waist as in idle, the tail swaying",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, both cord-tied hands holding the small smith's hammer at her waist, the tail swaying"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/smithing",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, a choppy silver-white bob with soot in it, fair skin with soot smudges, sly red eyes with slit pupils, a crooked smirk with one fang, short sharp black horns, a mature face",
+   "body_note": "a slender, wiry build: long legs, a slim waist, a small bust, lean strong arms, a long thin silver-scaled dragon tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "trickster",
+   "before": "struck false coins in a cellar forge and passed every one of them with a smile",
+   "rags_cut": "covered",
+   "pieces": [
+    "hide cuffs at the wrists tied together with cord"
+   ],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "roguery": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 176,
+  "skill": "Roguery",
+  "name": "Dragonkin dice-house keeper thrall",
+  "body": "a voluptuous adult build: a heavy full bust, a narrow waist, wide round hips, full thighs, a long plum-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, long wavy dark-plum hair over one shoulder, warm olive skin, half-lidded honey eyes with slit pupils, a beauty mark under one eye, an amused mouth, long curling dark horns, a mature woman's face in her thirties",
+  "details": "an emerald ring on one finger, kept from her old life",
+  "clothes": "a faded ash linen shirt with a low, loose neckline showing her cleavage over a wrapped ash chest cloth, the bust fully covered, belted with a knotted cloth, ragged knee breeches, bare feet; restraints: iron manacles on both wrists joined by a short chain",
+  "gear": "a wooden dice cup",
+  "colors": [
+   "ash",
+   "grey",
+   "emerald"
+  ],
+  "personality": "relaxed, teasing, quietly amused",
+  "expression": "a calm, amused half-smile",
+  "persona": "Unruffled",
+  "temperament": "Unruffled",
+  "weight": "middle",
+  "splash": "mid-throw, flinging three dice out of the wooden dice cup in both chained hands with a lazy flick, the dice tumbling out to the side, the plum hair swinging, a calm, amused half-smile at the viewer",
+  "faces": {
+   "neutral": "a relaxed, amused look, the honey eyes half lidded",
+   "happy": "a lazy, knowing smile",
+   "serious": "a cool, level look, unhurried",
+   "shocked": "one eyebrow raised in mild surprise"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, slowly shaking the dice cup in both chained hands at her waist, the long tail curling, a lazy smile to the right",
+   "windup": "feet apart, the body turned, the dice cup drawn back beside her right shoulder in both chained hands, one brow raised",
+   "attack": "feet apart with the front knee bent, a flick of the dice cup to the right in both chained hands, a spray of dice flying out to the right like shot",
+   "hurt": "knocked back a step, the dice cup held to her chest in both chained hands, a wry wince, the horns and tail held, the shirt torn at the hem, the chest cloth and the breeches stay on and whole",
+   "victory": "feet crossed at the ankles, lifting the dice cup in both chained hands to peek underneath, a lazy knowing smile",
+   "serious": "feet apart, the dice cup upturned on one palm, both chained hands still, a cool level look to the right",
+   "leisure": "weight on one hip, feet apart, admiring the emerald ring on her finger, the dice cup hanging from two fingers, both chained hands raised",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, both chained hands rolling dice from the cup onto the ground beside her knee",
+    "a": "the dice rolled, a lazy smile",
+    "b": "one eye on the dice, a slow smile to the right"
+   },
+   "work": {
+    "trade": "Roguery",
+    "pose": "feet apart, shaking the dice cup with a flourish for the salon's game in both chained hands",
+    "a": "the dice cup shaken at shoulder height in both chained hands",
+    "b": "the dice cup slapped down on her palm in both chained hands, a slow smile"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, both chained hands holding the dice cup at her waist as in idle, the tail swaying",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, both chained hands holding the dice cup at her waist, the tail swaying"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/roguery",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, long wavy dark-plum hair over one shoulder, warm olive skin, half-lidded honey eyes with slit pupils, a beauty mark under one eye, an amused mouth, long curling dark horns, a mature woman's face in her thirties",
+   "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide round hips, full thighs, a long plum-scaled dragon tail",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "onee-san",
+   "before": "ran a dice house by the docks and never lost her temper or a wager",
+   "rags_cut": "open",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "animal-handling": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 170,
+  "skill": "Animal Handling",
+  "name": "Dragonkin goatherd thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, wide hips, shapely legs, a long seafoam-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, long straight seafoam-green hair with a single red streak, fair skin, wide fixed crimson eyes with slit pupils, high cheekbones, a sweet smile, short smooth rose-coloured horns, a mature face",
+  "details": "a small bronze bell on a cord round her wrist, kept from her old life",
+  "clothes": "a faded grey wool shirt with a low, loose neckline over a wrapped grey wool chest cloth, the bust fully covered, belted with a knotted cloth, ragged knee breeches, muddy bare feet; restraints: a pair of rough rawhide cuffs on her wrists, stitched with cord, unjoined",
+  "gear": "a bundle of hay under one arm",
+  "colors": [
+   "grey wool",
+   "oatmeal",
+   "bronze"
+  ],
+  "personality": "sweet, devoted, frighteningly possessive",
+  "expression": "a sweet smile with intense, fixed eyes",
+  "persona": "Obsessive",
+  "temperament": "Obsessive",
+  "weight": "light",
+  "splash": "spinning round mid-step, hugging the bundle of hay to her cheek like something dear, the seafoam hair whipping, the tail curling round her leg, a sweet smile with intense, fixed eyes at the viewer",
+  "faces": {
+   "neutral": "a sweet, fixed smile, the eyes never leaving you",
+   "happy": "a rapturous, too-wide smile",
+   "serious": "a dark, jealous stare, the smile gone",
+   "shocked": "a sudden blank stare, the pupils small"
+  },
+  "sheet": {
+   "idle": "swaying slowly, feet apart, the bundle of hay hugged under her left arm, ringing the bronze bell on her wrist softly with one finger, a fixed smile to the right",
+   "windup": "feet apart, the body twisted, a fistful of hay drawn back beside her ear, the bundle under her arm, the fixed eyes wide",
+   "attack": "feet apart with the front knee bent, a two-handed fling of the hay bundle to the right, a whirling cloud of straw flying out to the right",
+   "hurt": "knocked back a step, the hay clutched to her chest, a blank stare, the horns and tail held, the shirt torn at the hem, the breeches torn at the knees, the chest cloth and the breeches stay on and whole",
+   "victory": "up on her toes, the hay bundle hugged tight, ringing the bronze bell beside her ear, a rapturous too-wide smile",
+   "serious": "feet apart, the hay hugged close, peering over it with a dark jealous stare to the right",
+   "leisure": "weight on one hip, feet together, braiding a small goat shape out of hay stalks, the bundle under her arm, a sweet fixed smile",
+   "rest": {
+    "pose": "sitting on the hay bundle with her legs folded to one side, the tail wrapped round her, the bell held to her ear",
+    "a": "listening to the bell, a sweet smile",
+    "b": "the head snapping up to the right, the fixed stare"
+   },
+   "work": {
+    "trade": "Animal Handling",
+    "pose": "feet apart, tossing hay from the bundle under her arm into one small manger at her feet",
+    "a": "one armful of hay lifted from the bundle under her arm",
+    "b": "the hay dropped into the small manger at her feet, a sweet fixed smile"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the bundle of hay hugged under her left arm as in idle, the tail swaying",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the bundle of hay hugged under her left arm, the tail swaying"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/animal-handling",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, long straight seafoam-green hair with a single red streak, fair skin, wide fixed crimson eyes with slit pupils, high cheekbones, a sweet smile, short smooth rose-coloured horns, a mature face",
+   "body_note": "a curvy build: a full bust, a narrow waist, wide hips, shapely legs, a long seafoam-scaled dragon tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "yandere",
+   "before": "raised goats on a mountain farm and still talks about the one she never let anyone else touch",
+   "rags_cut": "open",
+   "pieces": [
+    "rough hide cuffs at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "doctor": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 171,
+  "skill": "Doctor",
+  "name": "Dragonkin fever-nurse thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, wide hips, shapely legs, a long grey-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, long straight ash-brown hair pulled back with loose strands, pale skin with faint shadows under the eyes, wide fixed dark-teal eyes with slit pupils, a sweet small smile, slim grey horns, a mature woman's face in her thirties",
+  "details": "a navy-blue ribbon round her wrist, kept from her old life",
+  "clothes": "a faded undyed linen shirt wrapped snug with the sleeves rolled, belted with a knotted cloth, a snug wrap skirt to the calf, bare feet; no restraints",
+  "gear": "a small clay cup of medicine",
+  "colors": [
+   "undyed linen",
+   "ash",
+   "navy"
+  ],
+  "personality": "devoted, intense, unable to let go",
+  "expression": "a sweet smile with intense, fixed eyes",
+  "persona": "Obsessive",
+  "temperament": "Obsessive",
+  "weight": "none",
+  "splash": "spinning to the side mid-step with the small clay cup of medicine held high and steady in one hand, the other hand counting off on its fingers, the grey tail curling, a sweet smile with intense, fixed eyes at the viewer",
+  "faces": {
+   "neutral": "a sweet small smile, the fixed eyes never blinking",
+   "happy": "a rapturous, too-wide smile",
+   "serious": "a dark, jealous stare, the smile gone",
+   "shocked": "a sudden blank stare, the pupils pinpricks"
+  },
+  "sheet": {
+   "idle": "leaning forward on the balls of her feet, the small clay cup of medicine held out at her chest in both hands, a sweet fixed smile to the right",
+   "windup": "feet apart, the body turned, the clay cup drawn back beside her right shoulder, the other hand cupped under it, the fixed eyes wide",
+   "attack": "feet apart with the front knee bent, a flick of the clay cup to the right, a splash of bitter green medicine flying out to the right in a long arc",
+   "hurt": "knocked back a step, the clay cup cradled to her chest, a blank stare, the horns and tail held, the skirt torn at the hem below the knee, the shirt and the skirt stay on and whole",
+   "victory": "up on her toes, the empty clay cup held up at chest height, a rapturous too-wide smile",
+   "serious": "feet apart, the clay cup held close, stirring it with one finger, a dark fixed stare to the right",
+   "leisure": "weight on one hip, feet apart, the clay cup in one hand, twisting the navy ribbon round her wrist, humming, a sweet fixed smile",
+   "rest": {
+    "pose": "kneeling upright on both knees, the wrap skirt over them, the clay cup held in her lap in both hands",
+    "a": "watching the cup, a sweet smile",
+    "b": "one hand tucking the loose strands back, a fixed look to the right"
+   },
+   "work": {
+    "trade": "Doctor",
+    "pose": "feet apart, filling the small clay cup with one measured dose from one small bottle",
+    "a": "the small bottle tipped over the clay cup, counting drops",
+    "b": "the clay cup filled and held up to her eye, a sweet satisfied smile"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small clay cup of medicine held at her chest in both hands as in idle",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the small clay cup of medicine held at her chest in both hands"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/doctor",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, long straight ash-brown hair pulled back with loose strands, pale skin with faint shadows under the eyes, wide fixed dark-teal eyes with slit pupils, a sweet small smile, slim grey horns, a mature woman's face in her thirties",
+   "body_note": "a curvy build: a full bust, a narrow waist, wide hips, shapely legs, a long grey-scaled dragon tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "obsessive",
+   "before": "nursed fever patients through a plague year and kept a list of every one she saved",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "alchemy": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 172,
+  "skill": "Alchemy",
+  "name": "Dragonkin crucible-tender thrall",
+  "body": "a slender, wiry adult build: long legs, a slim waist, a modest bust, lean strong arms, a long orange-scaled dragon tail, smooth human skin, a grown woman's figure",
+  "face": "a human face, a short shaggy ember-orange crop, fair skin smudged with soot, bright gold-green eyes with slit pupils, a broad grin with small fangs, short thick soot-blackened horns, a mature face",
+  "details": "a violet glass bead on a cord round one horn, kept from her old life",
+  "clothes": "a long faded smoke-grey smock to the shin with the sleeves pushed up, belted with a knotted cloth, bare feet; restraints: a rough rawhide collar, stitched and tied with cord, worn and stained tan, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "gear": "a pair of crucible tongs",
+  "colors": [
+   "smoke grey",
+   "oatmeal",
+   "violet"
+  ],
+  "personality": "a hardy toiler; tireless, eager, proud of her collar and her work",
+  "expression": "a broad, satisfied grin, glad of the hard work",
+  "persona": "hardy toiler",
+  "temperament": "Masochistic",
+  "weight": "light",
+  "splash": "heaving a glowing crucible up in the crucible tongs mid-twist with both hands, the heat rolling off it, the soot-blackened horns gleaming, the orange tail braced, a broad, satisfied grin at the viewer, glad of the hard work",
+  "faces": {
+   "neutral": "a contented, satisfied look",
+   "happy": "a broad, eager grin, glad of the work, the small fangs showing",
+   "serious": "a fierce, focused stare, relishing the strain",
+   "shocked": "startled: the eyes wide, then a grin"
+  },
+  "sheet": {
+   "idle": "feet apart, rocking on her heels, the crucible tongs held upright in both hands at her chest, an eager grin to the right",
+   "windup": "feet apart, the body turned, the crucible tongs drawn back beside her right shoulder in both hands, the jaw set in a grin",
+   "attack": "feet planted apart with the front knee bent, a two-handed swing of the crucible tongs to the right, a gout of glowing sparks flung out to the right",
+   "hurt": "knocked back a step, the tongs raised before her face, laughing through a wince, the horns and tail held, the smock torn at the pushed-up sleeves and the hem below the knee, the smock stays on and whole",
+   "victory": "feet apart, the crucible tongs raised to head height in one fist, the other fist pumped, a broad delighted grin, sweat on the brow",
+   "serious": "feet planted apart, the crucible tongs gripped upright before her in both hands, a fierce focused stare to the right, relishing the heat",
+   "leisure": "weight on one hip, feet apart, the tongs under one arm, rolling her stiff shoulders with a happy groan, the eyes shut",
+   "rest": {
+    "pose": "sitting on the ground with one knee up, the tongs across her lap, wiping soot from her face with one forearm",
+    "a": "wiping, grinning",
+    "b": "leaning back on both hands, the eyes shut, a satisfied sigh"
+   },
+   "work": {
+    "trade": "Alchemy",
+    "pose": "feet apart, pouring a glowing potion from one small crucible held in the crucible tongs into one small flask at her feet",
+    "a": "the small crucible gripped in the tongs over the heat, bubbling",
+    "b": "the crucible tipped in the tongs, a glowing stream into the small flask at her feet"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the crucible tongs held upright in both hands at her chest as in idle, the tail swaying",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the crucible tongs held upright in both hands at her chest, the tail swaying"
+  },
+  "_sheet": {
+   "id": "dragonkin-woman/alchemy",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face, a short shaggy ember-orange crop, fair skin smudged with soot, bright gold-green eyes with slit pupils, a broad grin with small fangs, short thick soot-blackened horns, a mature face",
+   "body_note": "a slender, wiry build: long legs, a slim waist, a modest bust, lean strong arms, a long orange-scaled dragon tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "horns",
+   "archetype_family": "inudere",
+   "before": "tended the crucibles of an alchemist's workshop and always asked for the hottest, heaviest work",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ }
+}

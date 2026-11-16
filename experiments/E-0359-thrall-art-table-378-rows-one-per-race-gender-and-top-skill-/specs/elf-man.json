@@ -1,0 +1,1518 @@
+{
+ "melee": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 186,
+  "skill": "Melee",
+  "name": "Elf court-duellist thrall",
+  "body": "a lean, hard mature adult build: long strong limbs, lean pale chest and strong forearms",
+  "face": "long silver-grey hair worn loose with a fringe, pale fair skin, long pointed ears, cold pale-grey eyes, a long fine nose, sharp lines at the mouth, a mature older face",
+  "details": "a dark-blue silk ribbon tying back his hair, kept from his old life",
+  "clothes": "the faded remains of a fencing shirt in bone linen, laced snug to the chest and belted with a strip of cloth, snug grey breeches, bare feet; restraints: a single plain iron cuff at one ankle, dark and worn",
+  "gear": "a wooden practice sword",
+  "colors": [
+   "bone linen",
+   "grey",
+   "dark blue"
+  ],
+  "personality": "proud, aloof, offended by every hardship",
+  "expression": "a haughty, offended look down his nose",
+  "persona": "Captured noble",
+  "temperament": "Captured noble",
+  "weight": "light",
+  "splash": "mid-flourish in a fencer's half-turn, the wooden practice sword whipped up in a crisp salute beside his face, the other hand flicking dust from his sleeve in disgust, the chin raised, looking down his nose at the viewer",
+  "faces": {
+   "neutral": "an aloof, offended look, the chin raised, the mouth thin",
+   "happy": "a thin, superior smile at one corner of the mouth",
+   "serious": "an icy, outraged glare down the long nose",
+   "shocked": "affronted: the eyes wide, the mouth open in a scandalised O, one brow twitching"
+  },
+  "sheet": {
+   "idle": "side-on in a fencer's stance, weight on the back foot, the wooden practice sword held point-up before him, the free hand tucked behind his back, the iron cuff on one bare ankle, a cold look to the right",
+   "windup": "feet apart in a fencer's stance, the front knee bent, the wooden practice sword drawn back upright beside his ear, the free hand raised behind him, the eyes narrowed",
+   "attack": "a quick double-step to the right, the front knee bent, a flicking backhand cut of the wooden practice sword to the right at full reach, the free hand behind his back, the silver hair swinging",
+   "hurt": "knocked back onto his heels, the wooden sword upright in his right hand, the left forearm up before his face, a grimace through gritted teeth, the pointed ears flat, the fencing shirt burst open on his chest, the breeches torn",
+   "victory": "feet together, the wooden practice sword brought up in a stiff duellist's salute before his face, the other hand brushing off his shoulder, the chin raised, a thin superior smile",
+   "serious": "turned side-on, feet apart, the wooden sword held upright before him with the hilt at chin height, the free hand behind his back, an icy glare down his nose to the right",
+   "leisure": "weight on one hip, feet apart, the wooden practice sword tucked upright under one arm, retying the dark-blue ribbon in his silver hair with both hands, a sour look at the dust on it",
+   "rest": {
+    "pose": "sitting very upright on his heels in seiza, the wooden practice sword laid across his thighs, the back straight",
+    "a": "the eyes shut, the nose wrinkled at the dirt",
+    "b": "a long disdainful sigh, the chin raised to the right"
+   },
+   "work": {
+    "trade": "Leadership",
+    "pose": "feet apart, drilling recruits off to the right, beating time with the wooden practice sword, the free hand behind his back",
+    "a": "the wooden practice sword raised upright at head height, the mouth open calling the count",
+    "b": "the wooden practice sword tapped down to point at the ground before his feet, a curt nod"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the wooden practice sword held point-up in his right hand as in idle, the free hand behind his back",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the wooden practice sword held point-up in his right hand, the free hand behind his back"
+  },
+  "_sheet": {
+   "id": "elf-man/melee",
+   "cls": "Melee",
+   "heritage": null,
+   "skin": null,
+   "look": "long silver-grey hair worn loose with a fringe, pale fair skin, long pointed ears, cold pale-grey eyes, a long fine nose, sharp lines at the mouth, a mature older face",
+   "body_note": "lean pale chest and strong forearms",
+   "body_hair": null,
+   "body": "mature",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "aloof prince",
+   "before": "taught swordplay to the lords of a forest court and duelled for its honour for two hundred years",
+   "rags_cut": "fitted",
+   "pieces": [
+    "one iron cuff at an ankle, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "ranged": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 184,
+  "skill": "Ranged",
+  "name": "Elf border-archer thrall",
+  "body": "a tall hunk adult build: broad shoulders, a firm muscled chest, a narrow waist, long strong legs, tanned broad shoulders and arms",
+  "face": "short messy ash-brown hair, weathered tanned skin, long pointed ears, tired hazel eyes with crow's feet, a straight nose, two days of stubble, a mature face",
+  "details": "a white owl feather tucked behind one ear, kept from his old life",
+  "clothes": "a dun linen shirt wrapped snug and belted with a cloth strip, the sleeves rolled, snug ash breeches, bare feet; restraints: rough rawhide cuffs at both wrists tied together with cord, and a thin hammered iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a bundle of arrow shafts to fletch",
+  "colors": [
+   "dun",
+   "ash",
+   "owl white"
+  ],
+  "personality": "dry, tired, past caring",
+  "expression": "a tired, resigned half-smile",
+  "persona": "Resigned",
+  "temperament": "Resigned",
+  "weight": "middle",
+  "splash": "twisting at the waist mid-stride, both cord-tied hands hefting the bundle of arrow shafts up onto his hip, the owl feather fluttering behind his ear, a tired, resigned half-smile tossed back at the viewer",
+  "faces": {
+   "neutral": "a quiet, tired look, the crow's feet deep",
+   "happy": "a faint, tired, lopsided smile",
+   "serious": "a weary frown, the stubbled jaw set",
+   "shocked": "a tired flinch, the eyes wide, then a slow blink"
+  },
+  "sheet": {
+   "idle": "weight sagging onto one hip, feet apart, the bundle of arrow shafts held upright against his chest in both cord-tied hands, the shoulders slumped, a tired half-smile to the right",
+   "windup": "feet apart, knees bent, the bundle of arrow shafts drawn back upright beside his right shoulder in both cord-tied hands, a weary squint",
+   "attack": "feet planted apart, the front knee bent, both cord-tied hands flinging the arrow shafts to the right, the shafts fanning out to the right in a spray like a volley",
+   "hurt": "knocked back a step, the arrow shafts hugged to his chest in both cord-tied hands, a grunt through gritted teeth, the pointed ears flat, the dun shirt burst open on his chest, the breeches torn at the shin",
+   "victory": "feet apart, both cord-tied hands lifting the arrow shafts in a lazy half-raise at chest height, a shrug of one shoulder, a faint tired smile",
+   "serious": "feet apart, sighting down one straight arrow shaft held upright before his face in both cord-tied hands, the eyes narrowed, a weary frown to the right",
+   "leisure": "weight on one leg, feet crossed at the ankles, chewing the end of one arrow shaft like a grass stalk, both cord-tied hands holding the bundle at his waist, the eyes half shut",
+   "rest": {
+    "pose": "squatting on his heels, the bundle of arrow shafts propped upright against one knee, both cord-tied hands hanging between his knees",
+    "a": "the head down, a long breath out",
+    "b": "the head tipped up to the right, a dry half-smile"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "feet apart, the bundle of arrow shafts under one arm, both cord-tied hands binding one feather onto one arrow shaft with thread at chest height",
+    "a": "the thread wrapped round one arrow shaft, the feather held in place",
+    "b": "the arrow shaft lifted to his eye to check it, the feather set"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, both cord-tied hands holding the arrow shafts upright at his chest as in idle",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, both cord-tied hands holding the arrow shafts upright at his chest"
+  },
+  "_sheet": {
+   "id": "elf-man/ranged",
+   "cls": "Ranged",
+   "heritage": null,
+   "skin": null,
+   "look": "short messy ash-brown hair, weathered tanned skin, long pointed ears, tired hazel eyes with crow's feet, a straight nose, two days of stubble, a mature face",
+   "body_note": "tanned broad shoulders and arms",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "jaded cynic",
+   "before": "held a forest border with his bow for forty years, until the forest was sold",
+   "rags_cut": "fitted",
+   "pieces": [
+    "hide cuffs at the wrists tied together with cord"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "magic": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 187,
+  "skill": "Magic",
+  "name": "Elf lamp-lighter mage thrall",
+  "body": "a tall hunk adult build: broad shoulders, a firm muscled chest, a narrow waist, long strong legs, broad sun-warmed shoulders and arms",
+  "face": "short tousled golden hair, sun-warmed fair skin, long pointed ears, soft sky-blue eyes, a broad straight nose, a square dimpled jaw, a mature face, fine lines at the eyes, a mature face",
+  "details": "an amber bead on a cord at his wrist, kept from his old life",
+  "clothes": "a long-sleeved oatmeal tunic ending at the waist, belted snug with nothing hanging from it, fitted grey-brown trousers to the ankle whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, bare feet; restraints: a rawhide cord collar, knotted, worn and stained tan, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a dim spell-lamp in one hand",
+  "colors": [
+   "oatmeal",
+   "grey-brown",
+   "amber"
+  ],
+  "personality": "sunny, simple, eager to please",
+  "expression": "a soft, eager-to-please smile",
+  "persona": "Docile",
+  "temperament": "Docile",
+  "weight": "light",
+  "splash": "striding to the side with the legs apart, the dim spell-lamp swung up beside his face as he puffs a warm spark into it, the free arm flung out for balance, a soft, eager-to-please smile at the viewer",
+  "faces": {
+   "neutral": "a soft, easygoing look, waiting to be told what to do",
+   "happy": "a big, simple, happy grin, the dimples deep",
+   "serious": "trying to look stern: a puzzled frown, the square jaw pushed out",
+   "shocked": "cartoonish: the eyes turned to big white circles, a squiggle mouth, a huge sweat drop"
+  },
+  "sheet": {
+   "idle": "bouncing lightly on the balls of his feet, feet apart, the spell-lamp held up beside his shoulder in his right hand, the free hand at his side, a soft eager smile to the right",
+   "windup": "feet apart, knees bent, the spell-lamp drawn in to his chest in both hands, the cheeks puffed as he blows into it, the flame swelling",
+   "attack": "feet planted apart with the front knee bent, the spell-lamp thrust out to the right at arm's length, a burst of warm golden light flaring out to the right in a wide bright cone",
+   "hurt": "knocked back a step, the spell-lamp hugged to his chest, a dazed grimace through gritted teeth, the pointed ears flat, the oatmeal tunic burst open on his chest, the trousers torn at the knees",
+   "victory": "feet apart, the spell-lamp held up at shoulder height glowing bright, the other hand waving, beaming with the eyes squeezed shut",
+   "serious": "feet planted apart, the spell-lamp held before his chest in both hands, the glow steady, trying to look stern with a puzzled frown to the right",
+   "leisure": "crouched on his heels with the feet apart, the spell-lamp on the ground by his foot, warming both hands over its glow with a happy sigh",
+   "rest": {
+    "pose": "sitting on the ground with his legs stretched out and crossed at the ankle, the spell-lamp in his lap in both hands",
+    "a": "the head up, smiling at the glow",
+    "b": "the head nodded forward, dozing, the glow dimmed"
+   },
+   "work": {
+    "trade": "Doctor",
+    "pose": "feet apart, bent over one wooden bucket of bath water at his feet, warming it with the spell-lamp held low over it",
+    "a": "the spell-lamp held low over the wooden bucket, the water still",
+    "b": "the spell-lamp glowing bright, steam rising from the wooden bucket"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the spell-lamp held up beside his shoulder in his right hand as in idle, the free arm swinging",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the spell-lamp held up beside his shoulder in his right hand, the free arm swinging"
+  },
+  "_sheet": {
+   "id": "elf-man/magic",
+   "cls": "Magic",
+   "heritage": null,
+   "skin": null,
+   "look": "short tousled golden hair, sun-warmed fair skin, long pointed ears, soft sky-blue eyes, a broad straight nose, a square dimpled jaw, a mature face",
+   "body_note": "broad sun-warmed shoulders and arms",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "large",
+   "furry": "none",
+   "archetype_family": "golden himbo",
+   "before": "lit lamps and warmed baths with small magic for a noble household and never once argued",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "spirit": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 182,
+  "skill": "Spirit",
+  "name": "Elf grove-oracle thrall",
+  "body": "a tall hunk adult build: broad shoulders, a firm muscled chest, a narrow waist, long strong legs, pale broad chest, hard abs and long strong legs",
+  "face": "long straight platinum hair falling past the waist, pale skin, long pointed ears, cold violet eyes, a fine high-bridged nose, sharp cheekbones, faint lines at the eyes, a thin disdainful mouth, a mature face",
+  "details": "a violet silk cord braided into his hair, kept from his old life",
+  "clothes": "a short undyed loincloth of bone linen with a knotted cloth belt, his chest and legs bare, bare feet; restraints: a hinged iron collar with a small iron ring at its front, hanging loose and low on his collarbones with clear space at his throat",
+  "gear": "a carved spirit charm of pale wood",
+  "colors": [
+   "bone linen",
+   "cloth grey",
+   "violet"
+  ],
+  "personality": "vain, haughty, appalled by dirt",
+  "expression": "a haughty, offended look, the chin raised",
+  "persona": "Captured noble",
+  "temperament": "Captured noble",
+  "weight": "light",
+  "splash": "twisting away mid-step with the carved spirit charm held out at arm's length as if to ward off the dirt, the long platinum hair swinging, the chin raised, looking down his nose at the viewer in disgust",
+  "faces": {
+   "neutral": "an aloof, offended look, the chin raised",
+   "happy": "a thin, superior smile, the eyes half closed",
+   "serious": "an icy, outraged glare, the nostrils flared",
+   "shocked": "affronted: the eyes wide, the mouth open, the pointed ears shot straight up"
+  },
+  "sheet": {
+   "idle": "weight on the back foot, feet apart, the carved spirit charm held up at chest height between two fingers, the other hand on his hip, a disdainful look down his nose to the right",
+   "windup": "feet close together, the loincloth hanging straight, the body turned, the carved spirit charm drawn back beside his ear, pale light gathering round it, the eyes narrowed",
+   "attack": "feet apart, a sweeping backhand of the carved spirit charm to the right, a wave of pale silver starlight rolling out to the right and ending in a scatter of sparks",
+   "hurt": "knocked back a step, the carved charm clutched to his chest, a snarl through gritted teeth, the pointed ears flat, the knotted cloth belt torn at one end and the violet hair cord snapped loose, the loincloth still tied",
+   "victory": "feet together, flicking his long platinum hair back with one hand, the carved spirit charm held up beside his face, a thin superior smile",
+   "serious": "feet apart, the carved spirit charm held upright before his eyes and glowing pale, the other hand open at his side, an icy outraged glare to the right",
+   "leisure": "weight on one hip, feet together, gazing at his reflection in the polished face of the spirit charm held up at eye level, smoothing one brow with a fingertip",
+   "rest": {
+    "pose": "sitting with his legs folded to one side, the loincloth hanging down over them, the spirit charm in his lap, one hand fanning his face",
+    "a": "fanning, the nose wrinkled",
+    "b": "a long affronted sigh, the eyes rolled up"
+   },
+   "work": {
+    "trade": "Lore",
+    "pose": "feet apart, polishing the carved spirit charm with a scrap of cloth and setting it on show on his open palm at chest height",
+    "a": "the cloth rubbing the carved spirit charm, the nose wrinkled",
+    "b": "the carved spirit charm held up gleaming on his palm, a thin satisfied smile"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the carved spirit charm held at chest height in his right hand as in idle, the other hand on his hip",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the carved spirit charm held at chest height in his right hand, the other hand on his hip"
+  },
+  "_sheet": {
+   "id": "elf-man/spirit",
+   "cls": "Spirit",
+   "heritage": null,
+   "skin": null,
+   "look": "long straight platinum hair falling past the waist, pale skin, long pointed ears, cold violet eyes, a fine high-bridged nose, sharp cheekbones, faint lines at the eyes, a thin disdainful mouth, a mature face",
+   "body_note": "pale broad chest, hard abs and long strong legs",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "narcissist",
+   "before": "read the stars for a forest queen and was told every day how beautiful his visions were",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "ring"
+   }
+  }
+ },
+ "nature": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 185,
+  "skill": "Nature",
+  "name": "Elf vineyard-keeper thrall",
+  "body": "a tall, slender grown man's build: narrow shoulders, a lean flat chest, long limbs, pale slender forearms and narrow shoulders",
+  "face": "long dark-auburn hair tied loosely at the nape, fair skin, long pointed ears, tired grey-green eyes with shadows under them, a long straight nose, a short dark beard, a mature face",
+  "details": "a wine-red wax seal from his lord's best barrel, on a cord, kept from his old life",
+  "clothes": "a long knee-length tunic of faded ash wool with the sleeves pushed up, belted with a cloth strip, bare feet; restraints: a rawhide collar, stitched and tied with cord, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a basket of grapes on one hip",
+  "colors": [
+   "ash wool",
+   "dun",
+   "wine red"
+  ],
+  "personality": "sardonic, weary, quietly bitter",
+  "expression": "a tired, resigned half-smile, one brow raised",
+  "persona": "Resigned",
+  "temperament": "Resigned",
+  "weight": "light",
+  "splash": "mid-stride, swinging the basket of grapes up onto his hip while dropping one grape into his mouth with the other hand, the knee-length tunic swinging, a tired, resigned half-smile at the viewer, one brow raised",
+  "faces": {
+   "neutral": "a quiet, tired look, the shadows under the eyes",
+   "happy": "a faint, tired smile into his beard",
+   "serious": "a weary frown, one brow raised",
+   "shocked": "a tired flinch, the eyes wide, the beard bristling"
+  },
+  "sheet": {
+   "idle": "weight on one leg, feet apart, the basket of grapes on his left hip under one arm, the other hand plucking a grape, a tired half-smile to the right",
+   "windup": "feet apart, twisting back at the waist, one fat bunch of grapes drawn back beside his ear in his right hand, the basket on his left hip",
+   "attack": "feet apart, the front knee bent, a sidearm throw of the bunch of grapes to the right, the grapes bursting out to the right in a purple splatter, the basket on his hip",
+   "hurt": "knocked back a step, the basket clutched to his hip, a grimace through gritted teeth, the pointed ears flat, the wool tunic burst open on his chest and torn at the hem",
+   "victory": "feet apart, one bunch of grapes raised at shoulder height in a lazy toast, the basket on his hip, a dry tired smile",
+   "serious": "feet apart, the basket held before him on both forearms, the shoulders squared, a weary flat frown to the right",
+   "leisure": "weight on one hip, feet crossed at the ankles, the basket on his hip, squeezing one grape over his open mouth with the eyes shut",
+   "rest": {
+    "pose": "sitting with his legs stretched out and crossed at the ankle, the basket of grapes in the crook of one arm",
+    "a": "eating one grape, the eyes half shut",
+    "b": "the head tipped back, a long weary sigh"
+   },
+   "work": {
+    "trade": "Nature",
+    "pose": "feet apart, cutting one bunch of grapes free with a small curved knife, the basket of grapes on his hip",
+    "a": "the curved knife at the stem of one bunch of grapes held up at chest height, the basket on his hip",
+    "b": "the bunch of grapes dropped into the basket on his hip, the curved knife lowered"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the basket of grapes on his left hip under one arm as in idle, the free arm swinging",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the basket of grapes on his left hip under one arm, the free arm swinging"
+  },
+  "_sheet": {
+   "id": "elf-man/nature",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "long dark-auburn hair tied loosely at the nape, fair skin, long pointed ears, tired grey-green eyes with shadows under them, a long straight nose, a short dark beard, a mature face",
+   "body_note": "pale slender forearms and narrow shoulders",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "bishop cynic",
+   "before": "tended a lord's vineyard and drank the poorest barrels himself",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "athletics": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 183,
+  "skill": "Athletics",
+  "name": "Elf courier-runner thrall",
+  "body": "a lean, hard mature adult build: long strong limbs, lean, hard pale chest and long legs",
+  "face": "short-cropped iron-grey hair, weathered pale skin, long pointed ears, flat ice-grey eyes, high sharp cheekbones, a thin closed mouth, a lean older face, deep lines at the eyes, a hard square jaw, a mature face",
+  "details": "a slate-blue ribbon tied round one bicep, kept from his old life",
+  "clothes": "an open sleeveless vest of faded grey linen over his bare chest, knee-length oatmeal breeches, bare feet; restraints: iron manacles on both wrists joined by a short iron chain, and a riveted iron collar with a short length of chain hanging from its side, loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "two water skins slung over one arm",
+  "colors": [
+   "grey linen",
+   "oatmeal",
+   "slate blue"
+  ],
+  "personality": "cool, silent, exact",
+  "expression": "a cool, blank, unreadable face",
+  "persona": "Cold",
+  "temperament": "Cold",
+  "weight": "middle",
+  "splash": "mid-stride at a long runner's lope to the side, both chained hands together before his chest, the two water skins swinging from his forearm, the open vest flying back, a cool, blank, unreadable face turned to the viewer",
+  "faces": {
+   "neutral": "a blank, unreadable face",
+   "happy": "the faintest twitch at one corner of the mouth",
+   "serious": "a cold, level stare under flat brows",
+   "shocked": "a rare crack: one eye twitching wide, the mouth a thin line"
+  },
+  "sheet": {
+   "idle": "rocking lightly heel to toe, feet apart, both chained hands together at his waist, the two water skins hanging from his left forearm, a cold blank look to the right",
+   "windup": "feet apart, knees bent, the two water skins gathered by their straps in both chained hands and drawn up across his chest, the eyes flat",
+   "attack": "a fast sprinting step to the right, both chained hands whipping the two water skins out to the right on their straps at full reach, water spraying from them",
+   "hurt": "knocked back a step, both chained hands raised before his face, the water skins hanging from his forearm, a grunt through gritted teeth, the pointed ears flat, the vest torn loose at one shoulder, the breeches torn at the thighs",
+   "victory": "feet together, a single curt nod to the right, both chained hands at his waist, the water skins on his forearm, the faintest twitch of a smile",
+   "serious": "low in a runner's start crouch, feet a stride apart, both chained hands touching the ground before him, the water skins hanging from his forearm, a cold level stare to the right",
+   "leisure": "weight on one leg, stretching the other leg back with the heel held in both chained hands, the water skins on his forearm, the eyes half shut",
+   "rest": {
+    "pose": "squatting low on his heels, both chained hands draped over his knees, the water skins in the crook of one elbow",
+    "a": "the eyes closed, breathing slow",
+    "b": "one eye opened to the right"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "feet apart, hauling the two full water skins up from the ground onto his forearm with both chained hands",
+    "a": "bent at the knees, both chained hands gripping the two water skins by their straps at his feet",
+    "b": "standing straight, the two water skins hung on his forearm, both chained hands at his waist"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, both chained hands together at his waist, the two water skins on his left forearm as in idle",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, both chained hands together at his waist, the two water skins on his left forearm"
+  },
+  "_sheet": {
+   "id": "elf-man/athletics",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "short-cropped iron-grey hair, weathered pale skin, long pointed ears, flat ice-grey eyes, high sharp cheekbones, a thin closed mouth, a lean older face",
+   "body_note": "lean, hard pale chest and long legs",
+   "body_hair": null,
+   "body": "mature",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "kuudere",
+   "before": "carried sealed messages between the forest courts on foot, faster than horses",
+   "rags_cut": "open",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "hanging",
+    "front": "plain"
+   }
+  }
+ },
+ "mining": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 190,
+  "skill": "Mining",
+  "name": "Elf crystal-digger thrall",
+  "body": "a massive bara adult build: a huge thick chest, cut heavy abs, massive arms, thick legs, massive freckled tanned arms and chest under the tunic",
+  "face": "a shaggy mop of copper hair, freckled tanned skin, long pointed ears, bright green eyes, a broad nose broken once, a strong stubbled jaw, a mature face",
+  "details": "a chip of rose quartz on a cord, kept from his old life",
+  "clothes": "a long-sleeved knee-length tunic of dust-grey canvas belted with a cloth strip, the sleeves rolled, patched at the knee, rough foot wraps; restraints: his wrists bound in front with rope",
+  "gear": "a short pick held in his bound hands",
+  "colors": [
+   "dust grey",
+   "foot-wrap tan",
+   "rose quartz"
+  ],
+  "personality": "cheerful, loud, unsinkable",
+  "expression": "a big, bright, gap-toothed grin",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "middle",
+  "splash": "mid-swing, the short pick hauled back high in both rope-bound hands, the body twisted and the feet planted wide, singing at the top of his lungs with a big, bright, gap-toothed grin at the viewer",
+  "faces": {
+   "neutral": "an easy, contented smile, the stubble dusty",
+   "happy": "a big laughing gap-toothed grin, the eyes squeezed shut",
+   "serious": "a puffed-cheek scowl, the stubbled jaw pushed out",
+   "shocked": "a round-mouthed 'oh', the eyes turned to big white dots, dust puffing from his hair"
+  },
+  "sheet": {
+   "idle": "bouncing on his heels, feet apart, the short pick held upright in both rope-bound hands at his chest, humming, a big gap-toothed grin to the right",
+   "windup": "feet apart, the body twisted, the short pick drawn back upright beside his right shoulder in both rope-bound hands, the pick head beside his ear, grinning",
+   "attack": "feet planted wide with the front knee bent, a big two-handed overhand swing of the short pick to the right, both rope-bound hands on the haft, the pick head biting down at full reach, rock chips flying",
+   "hurt": "knocked back a step, both rope-bound hands clutching the short pick upright to his chest, a grimace through gritted teeth, the pointed ears flat, the canvas tunic burst open on his chest and torn at the knee",
+   "victory": "one foot stamping, both rope-bound hands pumping the short pick up to head height, singing out loud with the eyes squeezed shut",
+   "serious": "feet planted apart, the short pick held upright before him in both rope-bound hands, the cheeks puffed in a stern scowl to the right",
+   "leisure": "weight on one hip, feet apart, the short pick tucked under one arm, holding the rose quartz chip up to the light in both rope-bound hands, grinning at it",
+   "rest": {
+    "pose": "sitting on the ground with the legs stretched out, leaning on the short pick planted upright beside him, both rope-bound hands on the haft",
+    "a": "singing with the eyes shut",
+    "b": "a huge yawn, the head tipped back"
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "feet apart, breaking one crystal-veined rock at his feet with the short pick in both rope-bound hands",
+    "a": "the short pick drawn up to shoulder height, the rock whole at his feet",
+    "b": "the short pick struck down, the rock split at his feet, a crystal showing"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, both rope-bound hands holding the short pick upright at his chest as in idle, humming",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, both rope-bound hands holding the short pick upright at his chest, humming"
+  },
+  "_sheet": {
+   "id": "elf-man/mining",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a shaggy mop of copper hair, freckled tanned skin, long pointed ears, bright green eyes, a broad nose broken once, a strong stubbled jaw, a mature face",
+   "body_note": "massive freckled tanned arms and chest under the tunic",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "genki",
+   "before": "dug crystal in the mountain halls and sang the loudest song on every shift",
+   "rags_cut": "covered",
+   "pieces": [
+    "wrists bound in front with rope"
+   ],
+   "collar": "none"
+  }
+ },
+ "cooking": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 186,
+  "skill": "Cooking",
+  "name": "Elf banquet-cook thrall",
+  "body": "a tall hunk adult build: broad shoulders, a firm muscled chest, a narrow waist, long strong legs, pale broad chest and arms",
+  "face": "sleek jet-black hair slicked back, very pale skin, long pointed ears, cold pale-gold eyes, sharp cheekbones, a too-polite mouth, a mature face, fine lines at the eyes, a hard square jaw, a mature face",
+  "details": "a garnet stud in one ear, kept from his old life",
+  "clothes": "short faded grey trousers to mid-thigh with a knotted cloth belt, his chest bare, a stained bone-white cloth tucked at his hip, bare feet; restraints: a broad, heavy iron collar with an iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, heavy iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "gear": "a long wooden spoon",
+  "colors": [
+   "grey",
+   "bone",
+   "garnet"
+  ],
+  "personality": "polite, patient, quietly cruel",
+  "expression": "a calm, chilling smile",
+  "persona": "Menacing",
+  "temperament": "Menacing",
+  "weight": "heavy",
+  "splash": "leaning in at the viewer from the waist, the long wooden spoon raised to his lips in both chained hands as if offering a taste, the wrist chain pulled taut, the fettered feet a short pace apart, a calm, chilling smile",
+  "faces": {
+   "neutral": "a calm, cold, watchful face, the mouth too polite",
+   "happy": "a slow polite smile that never reaches the eyes",
+   "serious": "a cold, flat, murderous stare",
+   "shocked": "a brief start: one brow lifting, the smile never moving"
+  },
+  "sheet": {
+   "idle": "feet a short pace apart as the ankle chain allows, slowly drawing the wrist chain taut between his fists, the long wooden spoon upright in his right fist, a calm smile to the right",
+   "windup": "feet a short pace apart as the ankle chain allows, the long wooden spoon drawn back upright beside his ear in both chained hands, the head tilted, a cold smile",
+   "attack": "feet a short pace apart as the ankle chain allows, a flick of the long wooden spoon to the right in both chained hands, a long splash of hot broth flying out to the right, the wrist chain taut",
+   "hurt": "knocked back a short step, both chained hands raised with the spoon, a snarl through the teeth, the pointed ears flat, the hip cloth torn loose, the trousers torn at the hems, the belt still tied",
+   "victory": "feet a short pace apart as the ankle chain allows, tasting from the long wooden spoon held in both chained hands, the eyes closed, a slow satisfied smile",
+   "serious": "feet a short pace apart as the ankle chain allows, the long wooden spoon held upright before his face in both chained hands like a blade, a cold flat stare to the right",
+   "leisure": "feet a short pace apart as the ankle chain allows, sniffing one sprig of herbs in both chained hands, the long wooden spoon tucked in his knotted belt, a private smile",
+   "rest": {
+    "pose": "kneeling upright with the fettered ankles behind him, both chained hands resting on the long wooden spoon laid across his thighs",
+    "a": "the eyes half closed, a polite smile",
+    "b": "one eye opened to the right, the smile widening"
+   },
+   "work": {
+    "trade": "Cooking",
+    "pose": "bent forward, feet a short pace apart as the ankle chain allows, stirring one small iron pot on the ground with the long wooden spoon in both chained hands",
+    "a": "the long wooden spoon stirring in the small pot, steam rising",
+    "b": "the long wooden spoon lifted to his lips to taste, the small pot steaming at his feet, a slow smile"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, both chained hands holding the long wooden spoon upright at his chest as in idle",
+   "walkB": "passing: the feet together under the body, the near knee lifted a little, the ankle chain slack, both chained hands holding the long wooden spoon upright at his chest"
+  },
+  "_sheet": {
+   "id": "elf-man/cooking",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "sleek jet-black hair slicked back, very pale skin, long pointed ears, cold pale-gold eyes, sharp cheekbones, a too-polite mouth, a mature face",
+   "body_note": "pale broad chest and arms",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "sadistic villain",
+   "before": "cooked for a tyrant's banquets and poisoned only the guests he disliked",
+   "rags_cut": "bare",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "ring"
+   }
+  }
+ },
+ "crafting": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 188,
+  "skill": "Crafting",
+  "name": "Elf cabinetmaker thrall",
+  "body": "a tall hunk adult build: broad shoulders, a firm muscled chest, a narrow waist, long strong legs, tanned forearms dusted with sawdust",
+  "face": "short brown hair, a full brown beard, warm tanned skin, long pointed ears, sly warm brown eyes, a broad nose, a crooked smile, a mature face",
+  "details": "a carved oak-leaf pendant stained green, kept from his old life",
+  "clothes": "a long sawdust-flecked oatmeal smock to the knee with the sleeves rolled, belted with a cloth strip, bare feet; restraints: only a rawhide cord collar, knotted and worn tan, hanging loose and low on his collarbones like a necklace, with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a small wooden plane in one hand",
+  "colors": [
+   "oatmeal",
+   "dun",
+   "leaf green"
+  ],
+  "personality": "flirty, smooth, easy charm",
+  "expression": "a warm, knowing wink",
+  "persona": "Charmer",
+  "temperament": "Charmer",
+  "weight": "light",
+  "splash": "mid-turn, looking back over one shoulder at the viewer with a warm, knowing wink, the small wooden plane twirled in one hand, the other hand brushing sawdust off his smock, the hem swinging",
+  "faces": {
+   "neutral": "a sly, warm little smile in the beard",
+   "happy": "a playful wink and a crooked grin",
+   "serious": "a sulky frown, the brows lowered, the beard jutting",
+   "shocked": "a hand to the mouth, the eyebrows shot up, the cheeks red"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, tossing the small wooden plane up and catching it in one hand at chest height, the other thumb hooked in his belt, a crooked smile to the right",
+   "windup": "feet apart, the body twisted, the small wooden plane drawn back beside his ear in his right hand, a wink",
+   "attack": "feet apart with the front knee bent, a spinning sidearm throw of the small wooden plane to the right, the plane whirling out to the right trailing curled wood shavings",
+   "hurt": "knocked back a step, the small plane held to his chest, a grimace through gritted teeth, the pointed ears flat, the smock burst open on his chest and torn at the hem",
+   "victory": "feet apart, blowing the sawdust off the small wooden plane held up beside his face, a wink over it",
+   "serious": "feet apart, sighting along the sole of the small wooden plane held up at eye level, one eye shut, a sulky frown to the right",
+   "leisure": "weight on one hip, feet crossed at the ankles, whittling one small wooden flower with a little knife, the plane tucked in his belt, a sly smile at it",
+   "rest": {
+    "pose": "sitting sideways with his legs folded to one side, the smock hem over his knees, the small wooden plane in his lap, combing sawdust from his beard with his fingers",
+    "a": "combing, a lazy smile",
+    "b": "a wink to the right"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "feet apart, bent over one short plank held against his hip, planing it with the small wooden plane in both hands",
+    "a": "the small wooden plane at the near end of the short plank, the elbows back",
+    "b": "the small wooden plane pushed to the far end of the short plank, a curl of shaving rising"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small wooden plane in his right hand at his chest as in idle, the other thumb hooked in his belt",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the small wooden plane in his right hand at his chest, the other thumb hooked in his belt"
+  },
+  "_sheet": {
+   "id": "elf-man/crafting",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "short brown hair, a full brown beard, warm tanned skin, long pointed ears, sly warm brown eyes, a broad nose, a crooked smile, a mature face",
+   "body_note": "tanned forearms dusted with sawdust",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "lecher",
+   "before": "carved fine chairs for a forest court and flirted with every lady who ordered one",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "tailoring": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 189,
+  "skill": "Tailoring",
+  "name": "Elf war-cloak stitcher thrall",
+  "body": "a tall hunk adult build: broad shoulders, a firm muscled chest, a narrow waist, long strong legs, tanned broad chest and heavy arms",
+  "face": "a wild mane of rust-red hair, tanned skin, long pointed ears, pale yellow eyes, a heavy jaw with rough stubble, faded red war-paint lines under the eyes, a mature face",
+  "details": "a red-painted wooden bead braided at his temple, kept from his old life",
+  "clothes": "an open sleeveless vest of faded dun sackcloth over his bare chest, knee-length grey trousers, bare feet; restraints: iron manacles on both wrists with the chain between them snapped, broken links trailing from each, and a rough rawhide collar, stitched and tied with cord, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a folded cloak with a bone needle stuck in it",
+  "colors": [
+   "dun",
+   "grey",
+   "red"
+  ],
+  "personality": "wild, grinning, waiting for his chance",
+  "expression": "a calm, chilling smile, the teeth just showing",
+  "persona": "Menacing",
+  "temperament": "Menacing",
+  "weight": "middle",
+  "splash": "mid-twist, snapping the folded cloak open with both hands so it cracks out to the side, the broken links swinging from each manacle, leaning in with a calm, chilling smile, the teeth just showing",
+  "faces": {
+   "neutral": "a calm, cold, watchful face, the war-paint sharp",
+   "happy": "a slow smile with the teeth just showing, never reaching the eyes",
+   "serious": "a cold, flat, murderous stare",
+   "shocked": "a brief start: the yellow eyes slightly widened, the mouth still calm"
+  },
+  "sheet": {
+   "idle": "feet apart, weight shifting forward, slowly winding the broken links of one manacle round two fingers, the folded cloak over his left forearm, a calm smile to the right",
+   "windup": "feet apart, the folded cloak gathered in both hands at his chest, the broken links swinging from each manacle, the head lowered, a cold smile",
+   "attack": "feet apart with the front knee bent, the cloak cracked out to the right like a whip, its edge snapping at full reach, the broken links flying from each manacle",
+   "hurt": "knocked back a step, the cloak clutched in one fist, the broken links swinging, a snarl through bared teeth, the pointed ears flat, the vest torn loose at the shoulder, the trousers torn at the knees",
+   "victory": "feet apart, slowly drawing the bone needle out of the folded cloak and admiring its point at eye level, the broken links swinging from the manacles, a slow grin",
+   "serious": "feet apart, the bone needle held point-out at chest height, the folded cloak over his left forearm, the broken links hanging from the manacles, a cold flat stare to the right",
+   "leisure": "weight on one hip, feet apart, re-braiding the red wooden bead at his temple with both hands, the folded cloak over his forearm, the broken links swinging, a lazy smile",
+   "rest": {
+    "pose": "sitting with one knee up and one arm draped over it, the broken links hanging from the manacle, the folded cloak in his lap",
+    "a": "the eyes half shut, a calm smile",
+    "b": "the eyes snapping open to the right"
+   },
+   "work": {
+    "trade": "Tailoring",
+    "pose": "feet apart, stitching the hem of the folded cloak held against his chest with the bone needle, the broken links swinging from the manacles",
+    "a": "the bone needle pushed into the folded cloak's hem",
+    "b": "the bone needle drawn out to the side at arm's length, the thread taut, the folded cloak at his chest"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the folded cloak over his left forearm, the broken links swinging from each manacle as in idle",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the folded cloak over his left forearm, the broken links swinging from each manacle"
+  },
+  "_sheet": {
+   "id": "elf-man/tailoring",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a wild mane of rust-red hair, tanned skin, long pointed ears, pale yellow eyes, a heavy jaw with rough stubble, faded red war-paint lines under the eyes, a mature face",
+   "body_note": "tanned broad chest and heavy arms",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "wild barbarian",
+   "before": "stitched war-cloaks for a raiding clan and rode with it on every raid",
+   "rags_cut": "open",
+   "pieces": [
+    "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+   ],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "survival": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 176,
+  "skill": "Survival",
+  "name": "Elf forest-scout thrall",
+  "body": "a lean, wiry adult build: a hard flat chest, long sinewy limbs, lean sun-weathered arms and legs",
+  "face": "long sandy hair in a single braid, sun-weathered fair skin, long pointed ears, warm amber eyes, a narrow straight nose, a short sandy beard, a mature face",
+  "details": "a faded russet scarf knotted round his upper arm, kept from his old life",
+  "clothes": "a faded dun tunic wrapped snug and belted with a cloth strip, snug ash leg wraps to the knee, bare feet; no restraints",
+  "gear": "a basket of wild mushrooms in one hand",
+  "colors": [
+   "dun",
+   "ash",
+   "russet"
+  ],
+  "personality": "loyal, attentive, quietly glad to serve",
+  "expression": "a warm, devoted smile",
+  "persona": "Devoted",
+  "temperament": "Devoted",
+  "weight": "none",
+  "splash": "leaning out mid-stride to the side, the basket of wild mushrooms held out in one hand as an offering, the other hand on his chest, the sandy braid swinging, the russet scarf flying, a warm, devoted smile at the viewer",
+  "faces": {
+   "neutral": "a gentle, attentive look",
+   "happy": "a glowing, adoring smile into his beard",
+   "serious": "a worried frown, eager to help",
+   "shocked": "dismay: the eyes wide, a hand to the chest, the pointed ears drooping"
+  },
+  "sheet": {
+   "idle": "leaning forward on the balls of his feet, feet apart, the basket of wild mushrooms held out at his waist in both hands, an eager attentive smile to the right",
+   "windup": "feet apart, the body twisted, one fat mushroom drawn back beside his ear in his right hand, the basket on his left forearm, the brows knit",
+   "attack": "feet apart with the front knee bent, a quick throw to the right, a handful of puffball mushrooms bursting out to the right in a choking cloud of spores, the basket on his left forearm",
+   "hurt": "knocked back a step, the basket hugged to his chest, a grimace through gritted teeth, the pointed ears flat, the dun tunic burst open on his chest, the leg wraps torn at the knee",
+   "victory": "up on his toes, the basket of mushrooms lifted at chest height in both hands as an offering, a glowing adoring smile",
+   "serious": "crouched low on the balls of his feet, the basket held close at his hip, one hand raised flat beside his ear, listening, a worried frown to the right",
+   "leisure": "weight on one hip, feet apart, the basket on his forearm, smoothing the russet scarf on his upper arm with two fingers, a fond far-off smile",
+   "rest": {
+    "pose": "sitting on his heels in seiza, the basket of mushrooms set upright against his knees, both hands resting on its rim",
+    "a": "the eyes closed, a contented sigh",
+    "b": "the head lifted to the right, alert and smiling"
+   },
+   "work": {
+    "trade": "Survival",
+    "pose": "crouched on his heels, picking one wild mushroom from the ground at his feet into the basket of mushrooms on his knee",
+    "a": "his fingers at the stem of one wild mushroom by his foot, the basket on his knee",
+    "b": "the mushroom laid in the basket on his knee, a pleased smile"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the basket of wild mushrooms on his left forearm as in idle, the free arm swinging",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the basket of wild mushrooms on his left forearm, the free arm swinging"
+  },
+  "_sheet": {
+   "id": "elf-man/survival",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "long sandy hair in a single braid, sun-weathered fair skin, long pointed ears, warm amber eyes, a narrow straight nose, a short sandy beard, a mature face",
+   "body_note": "lean sun-weathered arms and legs",
+   "body_hair": null,
+   "body": "lean",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "loyal retainer",
+   "before": "scouted the deep woods for a hunting lord he would still die for",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "artistry": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 181,
+  "skill": "Artistry",
+  "name": "Elf tavern-lutist thrall",
+  "body": "a tall, slender grown man's build: narrow shoulders, a lean flat chest, long limbs, pale lean chest and long legs",
+  "face": "long black hair falling loose over one eye, pale skin, long pointed ears, heavy-lidded dark brown eyes, a long straight nose, a shadow of stubble, a thin wry mouth, a mature face",
+  "details": "a plum-purple ribbon tied round one upper arm, kept from his old life",
+  "clothes": "short frayed oatmeal trousers to mid-thigh, his chest bare, a knotted grey cloth belt, bare feet; restraints: rough rawhide cuffs at both wrists, tied with cord, not joined",
+  "gear": "a battered lute",
+  "colors": [
+   "oatmeal",
+   "grey",
+   "plum"
+  ],
+  "personality": "cool, cynical, tired of everything",
+  "expression": "a tired, resigned half-smile",
+  "persona": "Resigned",
+  "temperament": "Resigned",
+  "weight": "light",
+  "splash": "spinning lazily on one bare heel, strumming the battered lute held high across his ribs, the long black hair swinging off his eye, a tired, resigned half-smile at the viewer",
+  "faces": {
+   "neutral": "a quiet, tired look under the fringe",
+   "happy": "a faint, tired, crooked smile",
+   "serious": "a weary frown, the mouth a wry line",
+   "shocked": "a tired flinch, the heavy-lidded eyes snapping wide, a sweat drop"
+  },
+  "sheet": {
+   "idle": "weight sagging onto one hip, feet apart, the battered lute hanging from one hand by its neck at his side, the other hand pushing back his hair, a tired half-smile to the right",
+   "windup": "feet apart, the body twisted, the battered lute gripped by its neck in both hands and drawn back upright beside his right shoulder, a weary grimace",
+   "attack": "feet apart with the front knee bent, a two-handed swing of the battered lute to the right by its neck, the body of the lute crashing out at full reach, splinters and musical notes flying",
+   "hurt": "knocked back a step, the lute hugged to his chest, a grimace through gritted teeth, the pointed ears flat, the plum ribbon torn loose from his arm, the short trousers torn at the hems, the knotted belt still tied",
+   "victory": "feet apart, one lazy strum on the lute held low at his hip, the other hand raised in a tired little salute at the brow, a dry crooked smile",
+   "serious": "feet apart, the lute held upright before him by its neck like a club, both rawhide cuffs showing, a weary flat frown to the right",
+   "leisure": "weight on one leg, feet crossed at the ankles, plucking one slow note on the battered lute held up under his ear, the eyes shut, lost in it",
+   "rest": {
+    "pose": "sitting hunched over the battered lute in his lap, the legs stretched out and crossed at the ankle",
+    "a": "turning one tuning peg, the eyes half shut",
+    "b": "the head drooped, dozing over the lute"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "feet apart, swaying, playing a tavern tune on the battered lute held across his chest",
+    "a": "the strumming hand raised above the strings of the lute, the hips swayed left",
+    "b": "the strumming hand swept down across the lute strings, the hips swayed right, singing"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the battered lute hanging by its neck from his right hand as in idle, the free arm swinging",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the battered lute hanging by its neck from his right hand, the free arm swinging"
+  },
+  "_sheet": {
+   "id": "elf-man/artistry",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "long black hair falling loose over one eye, pale skin, long pointed ears, heavy-lidded dark brown eyes, a long straight nose, a shadow of stubble, a thin wry mouth, a mature face",
+   "body_note": "pale lean chest and long legs",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "heartless sellsword",
+   "before": "sang ballads for coin in roadside taverns and sold his sword on the side",
+   "rags_cut": "bare",
+   "pieces": [
+    "rough hide cuffs at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "negotiation": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 185,
+  "skill": "Negotiation",
+  "name": "Elf wine-merchant thrall",
+  "body": "a tall hunk adult build: broad shoulders, a firm muscled chest, a narrow waist, long strong legs, golden-skinned broad chest and abs",
+  "face": "chin-length wavy honey-brown hair, warm golden skin, long pointed ears, gentle green eyes with laugh lines, a neat short beard, a broad easy smile, a mature face",
+  "details": "a gold hoop earring in one ear, kept from his old life",
+  "clothes": "a short undyed loincloth of oatmeal cloth with a knotted belt, his chest and thighs bare, bare feet; no restraints",
+  "gear": "a clay wine jug in one hand",
+  "colors": [
+   "oatmeal",
+   "belt grey",
+   "gold"
+  ],
+  "personality": "gentle, agreeable, eager to please",
+  "expression": "a soft, eager-to-please smile",
+  "persona": "Docile",
+  "temperament": "Docile",
+  "weight": "none",
+  "splash": "swinging the clay wine jug up in a big cheerful toast mid-stride, the legs apart, the free hand open in welcome, the honey-brown hair bouncing, a soft, eager-to-please smile at the viewer",
+  "faces": {
+   "neutral": "a soft, easygoing look, waiting to be told what to do",
+   "happy": "a big, simple, happy grin, the laugh lines deep",
+   "serious": "trying to look stern: a puzzled frown in the beard",
+   "shocked": "blinking, red-faced confusion, the pointed ears drooping"
+  },
+  "sheet": {
+   "idle": "swaying a little on his feet, feet apart, the clay wine jug held at his chest in both hands, a soft eager smile to the right",
+   "windup": "feet close together, the loincloth hanging straight, the clay wine jug drawn back across his chest in both hands, the cheeks puffed",
+   "attack": "feet apart with the front knee bent, a big two-handed fling of the clay wine jug to the right, a long arc of red wine splashing out to the right",
+   "hurt": "knocked back a step, the clay jug hugged to his chest, a dazed grimace through gritted teeth, the pointed ears flat, the loose end of the knotted belt torn away, the loincloth still tied",
+   "victory": "feet apart, the clay wine jug held up at shoulder height in a happy toast, the free hand patting his stomach, beaming with the eyes squeezed shut",
+   "serious": "feet planted apart, the clay wine jug held before him in both hands, the chin tucked, trying to look stern with a puzzled frown to the right",
+   "leisure": "weight on one hip, feet apart, sniffing the open mouth of the clay wine jug held up in both hands, the eyes closed, a dreamy smile",
+   "rest": {
+    "pose": "sitting with his legs folded to one side, the loincloth hanging down over them, the clay wine jug cradled in his lap",
+    "a": "a sip from the jug, the eyes shut",
+    "b": "the head nodded forward, dozing with a smile"
+   },
+   "work": {
+    "trade": "Negotiation",
+    "pose": "feet apart, pouring a sample from the clay wine jug into one small clay cup and holding it out to the right with a hopeful smile",
+    "a": "the clay wine jug tipped over the small clay cup, wine pouring",
+    "b": "the small clay cup held out to the right, the jug at his chest, a hopeful smile"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the clay wine jug held at his chest in both hands as in idle",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the clay wine jug held at his chest in both hands"
+  },
+  "_sheet": {
+   "id": "elf-man/negotiation",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "chin-length wavy honey-brown hair, warm golden skin, long pointed ears, gentle green eyes with laugh lines, a neat short beard, a broad easy smile, a mature face",
+   "body_note": "golden-skinned broad chest and abs",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "gentle giant",
+   "before": "poured and sold wine at a forest court's feasts and gave the last cup away every night",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "leadership": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 192,
+  "skill": "Leadership",
+  "name": "Elf royal huntsman thrall",
+  "body": "a massive bara adult build: a huge thick chest, cut heavy abs, massive arms, thick legs, huge fair shoulders and arms",
+  "face": "short tidy black hair going grey at the temples, a short black beard, fair skin, long pointed ears, worried dark-blue eyes, a heavy brow, a square jaw, a mature face",
+  "details": "a tarnished silver button from his old coat, sewn to his tunic, kept from his old life",
+  "clothes": "a long knee-length tunic of faded grey wool, patched at one shoulder, belted with a cloth strip, rough foot wraps; restraints: rough rawhide cuffs at both wrists tied together with cord",
+  "gear": "a wooden bucket of water in one hand",
+  "colors": [
+   "grey wool",
+   "foot-wrap tan",
+   "silver"
+  ],
+  "personality": "anxious, kind, ashamed of his fear",
+  "expression": "wide, frightened eyes, the brows knit in worry",
+  "persona": "Fearful",
+  "temperament": "Fearful",
+  "weight": "middle",
+  "splash": "shrinking back mid-step, the big body twisted away, the wooden bucket of water clutched up before his chest in both cord-tied hands like a shield, water slopping over the rim, wide, frightened eyes at the viewer",
+  "faces": {
+   "neutral": "a worried, uneasy look, the brows knit",
+   "happy": "a timid, relieved little smile in the beard",
+   "serious": "a trembling attempt at a brave frown",
+   "shocked": "the eyes wide with fright, a big sweat drop, the beard bristling"
+  },
+  "sheet": {
+   "idle": "feet apart, knees slightly bent, the wooden bucket of water held before his belly in both cord-tied hands, the shoulders hunched, glancing nervously to the right",
+   "windup": "feet apart, flinching back, the wooden bucket drawn up beside his right shoulder in both cord-tied hands, the eyes squeezed shut",
+   "attack": "feet apart with the front knee bent, eyes squeezed shut, a panicked fling of the wooden bucket in both cord-tied hands to the right, a big wave of water sloshing out to the right",
+   "hurt": "knocked back a step, the bucket hugged to his chest in both cord-tied hands, a grimace through gritted teeth, the pointed ears flat, the wool tunic burst open on his chest and torn at the hem",
+   "victory": "feet apart, sagging with relief, the bucket lowered to his knees in both cord-tied hands, a timid relieved smile, a sweat drop on the brow",
+   "serious": "feet planted apart, the bucket held up before his chest in both cord-tied hands, the chin set, a trembling brave frown to the right",
+   "leisure": "weight on one hip, the bucket hanging from both cord-tied hands at his thigh, rubbing the tarnished silver button on his tunic with one thumb, a wistful look",
+   "rest": {
+    "pose": "sitting hunched on the upturned wooden bucket, feet apart, both cord-tied hands clasped between his knees",
+    "a": "the head down, a shaky breath",
+    "b": "a nervous glance to the right"
+   },
+   "work": {
+    "trade": "Leadership",
+    "pose": "feet apart, the wooden bucket of water at his feet, calling a drill cadence to the right through both cord-tied hands cupped at his mouth",
+    "a": "both cord-tied hands cupped at his mouth, calling, the wooden bucket at his feet",
+    "b": "both cord-tied hands lowered, flinching at his own loud voice, the wooden bucket at his feet"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, both cord-tied hands holding the wooden bucket before his belly as in idle",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, both cord-tied hands holding the wooden bucket before his belly"
+  },
+  "_sheet": {
+   "id": "elf-man/leadership",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "short tidy black hair going grey at the temples, a short black beard, fair skin, long pointed ears, worried dark-blue eyes, a heavy brow, a square jaw, a mature face",
+   "body_note": "huge fair shoulders and arms",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "nervous wreck",
+   "before": "led a lord's great hunts and fled the field in a panic the day the raiders rode in",
+   "rags_cut": "covered",
+   "pieces": [
+    "hide cuffs at the wrists tied together with cord"
+   ],
+   "collar": "none"
+  }
+ },
+ "intimidation": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 178,
+  "skill": "Intimidation",
+  "name": "Elf bounty-collector thrall",
+  "body": "a lean, wiry adult build: a hard flat chest, long sinewy limbs, lean tanned arms and chest",
+  "face": "spiky white hair, tanned skin, long pointed ears, lazy sharp grey eyes, a narrow straight nose, light stubble, a crooked mouth, a mature face",
+  "details": "a faded teal bandana knotted round one bicep, kept from his old life",
+  "clothes": "a snug sleeveless dun tunic belted tight with a cloth strip, snug grey breeches, bare feet; restraints: iron manacles on both wrists joined by a short iron chain",
+  "gear": "a bundle of fence stakes under one arm",
+  "colors": [
+   "dun",
+   "grey",
+   "teal"
+  ],
+  "personality": "cool, unbothered, quietly amused",
+  "expression": "a calm, amused half-smile",
+  "persona": "Unruffled",
+  "temperament": "Unruffled",
+  "weight": "middle",
+  "splash": "sauntering mid-step to the side, the bundle of fence stakes stood on end against his shoulder in both chained hands, the head tilted back, the white hair spiking, a calm, amused half-smile at the viewer",
+  "faces": {
+   "neutral": "a relaxed, amused look",
+   "happy": "a lazy, knowing, crooked smile",
+   "serious": "a cool, level look, unhurried",
+   "shocked": "one white eyebrow raised in mild surprise"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet crossed at the ankles, the bundle of fence stakes stood on end against his shoulder in both chained hands, the top no higher than his head, an amused look to the right",
+   "windup": "feet apart, the body turned, one fence stake drawn from the bundle and held upright beside his ear in both chained hands, the bundle under his arm, a lazy smile",
+   "attack": "feet apart with the front knee bent, a lazy two-handed jab of one fence stake to the right like a spear, both chained hands on it, the point at full reach, the bundle under his arm",
+   "hurt": "knocked back a step, both chained hands raised with the bundle of stakes, a grimace through gritted teeth, the pointed ears flat, the dun tunic torn open on his chest, the breeches torn at the knee",
+   "victory": "feet apart, both chained hands lifting the bundle of stakes in a lazy shrug, the head tipped, a knowing smile, one eye closed",
+   "serious": "feet apart, one fence stake planted point-down before his feet with both chained hands stacked on its top, a cool level look to the right",
+   "leisure": "weight on one hip, feet apart, the bundle of stakes on end against his shoulder, picking his teeth with one splinter held in both chained hands, the eyes half shut",
+   "rest": {
+    "pose": "squatting on his heels, the bundle of fence stakes stood upright against his shoulder, both chained hands loose between his knees",
+    "a": "the eyes closed, a lazy smile",
+    "b": "one eye opened to the right"
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "feet apart, slowly rattling his wrist chain along one fence stake held upright, a lazy warning look to the right, the bundle under his arm",
+    "a": "both chained hands rattling the short chain against the upright fence stake, a lazy stare to the right",
+    "b": "the fence stake tapped against one palm in both chained hands, one brow raised to the right"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, both chained hands holding the bundle of fence stakes on end against his shoulder as in idle",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, both chained hands holding the bundle of fence stakes on end against his shoulder"
+  },
+  "_sheet": {
+   "id": "elf-man/intimidation",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "spiky white hair, tanned skin, long pointed ears, lazy sharp grey eyes, a narrow straight nose, light stubble, a crooked mouth, a mature face",
+   "body_note": "lean tanned arms and chest",
+   "body_hair": null,
+   "body": "lean",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "cool guy",
+   "before": "collected bounties along the river roads and never once hurried",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "lore": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 180,
+  "skill": "Lore",
+  "name": "Elf library-copyist thrall",
+  "body": "a tall, slender grown man's build: narrow shoulders, a lean flat chest, long limbs, pale slender ink-stained hands and forearms",
+  "face": "neat shoulder-length dark-brown hair tucked behind his ears, pale skin, long pointed ears, mild grey eyes behind thin round wire spectacles, a long fine nose, a long angular face with fine lines at the eyes, a mature face",
+  "details": "a pressed blue cornflower in a glass locket, kept from his old life",
+  "clothes": "a long ankle-length tunic of faded bone linen with ink-stained sleeves, belted with a cloth strip, bare feet; restraints: a thin hammered iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a stack of books held in one arm",
+  "colors": [
+   "bone linen",
+   "belt grey",
+   "cornflower blue"
+  ],
+  "personality": "mild, gentle, does as he is asked",
+  "expression": "a soft, eager-to-please smile",
+  "persona": "Docile",
+  "temperament": "Docile",
+  "weight": "light",
+  "splash": "stumbling mid-step with the stack of books toppling from one arm, the free hand flung out to catch the top book, the long tunic swinging, the spectacles askew, a soft, eager-to-please smile at the viewer",
+  "faces": {
+   "neutral": "a soft, easygoing look, waiting to be told what to do",
+   "happy": "a big, simple, happy grin behind the spectacles",
+   "serious": "trying to look stern: a puzzled frown, the spectacles pushed up",
+   "shocked": "cartoonish: the spectacles knocked crooked, the eyes big white dots, a squiggle mouth"
+  },
+  "sheet": {
+   "idle": "swaying a little, feet apart, the stack of books held in the crook of his left arm, the free hand pushing up his spectacles, a soft smile to the right",
+   "windup": "feet apart, the body twisted, the top book drawn back beside his ear in his right hand, the stack in his left arm, the eyes squeezed shut",
+   "attack": "feet apart with the front knee bent, a sidearm throw of the top book to the right, the book spinning out to the right with its pages flapping, the stack in his left arm",
+   "hurt": "knocked back a step, the stack of books hugged to his chest, the spectacles knocked crooked, a grimace through gritted teeth, the pointed ears flat, the linen tunic burst open on his chest and torn at the hem",
+   "victory": "feet apart, the stack of books hugged to his chest in both arms, one foot kicked up behind in a happy little hop, beaming",
+   "serious": "feet apart, one open book held up before his face in both hands, peering over it, the stack under his arm, a puzzled stern frown to the right",
+   "leisure": "weight on one hip, feet crossed at the ankles, the stack of books in one arm, gazing into the glass locket with the pressed cornflower, a soft smile",
+   "rest": {
+    "pose": "sitting in seiza with the stack of books on his thighs, one hand resting on top",
+    "a": "the head up, a soft content smile",
+    "b": "the head nodded forward onto the books, dozing"
+   },
+   "work": {
+    "trade": "Lore",
+    "pose": "feet apart, the stack of books propped on his left forearm with the top book open, copying lines of neat abstract strokes into it with one quill",
+    "a": "the quill dipped to the open book, the eyes on the page",
+    "b": "the quill lifted from the open book, blowing on the page, a proud smile"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the stack of books in the crook of his left arm as in idle, the free arm swinging",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the stack of books in the crook of his left arm, the free arm swinging"
+  },
+  "_sheet": {
+   "id": "elf-man/lore",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "neat shoulder-length dark-brown hair tucked behind his ears, pale skin, long pointed ears, mild grey eyes behind thin round wire spectacles, a long fine nose, a long angular face with fine lines at the eyes, a mature face",
+   "body_note": "pale slender ink-stained hands and forearms",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "gentle giant",
+   "before": "copied old songbooks by hand in a forest library and loved the quiet",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "smithing": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 190,
+  "skill": "Smithing",
+  "name": "Elf silversmith thrall",
+  "body": "a heavy musclegut adult build: a thick muscled chest, a round solid belly, massive arms, thick legs, thick tanned chest, round belly and heavy arms",
+  "face": "short spiky dark-grey hair, a thick grey beard, soot-smudged tanned skin, long pointed ears, sharp critical brown eyes, heavy brows, a mature face",
+  "details": "a cobalt-blue enamel ring on his little finger, kept from his old life",
+  "clothes": "a snug sleeveless shirt of scorched oatmeal linen belted tight with nothing hanging from it, the shirt tails tucked into the breeches, snug soot-grey breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, a scorched cloth band round one forearm, bare feet; no restraints",
+  "gear": "a small smith's hammer",
+  "colors": [
+   "oatmeal",
+   "soot grey",
+   "cobalt"
+  ],
+  "personality": "exacting, earnest, proud of good work",
+  "expression": "a focused, satisfied look",
+  "persona": "Earnest worker",
+  "temperament": "Earnest worker",
+  "weight": "none",
+  "splash": "planted wide with the legs apart, the small smith's hammer swung up beside his head mid-blow, the other arm braced out, sparks flying round him, a focused, satisfied look at the viewer",
+  "faces": {
+   "neutral": "an earnest, critical look under the heavy brows",
+   "happy": "a proud, honest grin in the grey beard",
+   "serious": "a focused frown, the brows knit",
+   "shocked": "the eyes wide, the mouth open in the beard, a sweat drop, one spark on his nose"
+  },
+  "sheet": {
+   "idle": "feet apart, rocking on his heels, the small smith's hammer tapping against his open left palm, a critical look to the right",
+   "windup": "feet apart, knees bent, the small smith's hammer raised beside his ear, the left fist forward, the jaw set",
+   "attack": "feet planted apart, the front knee bent, a hard overhand throw of the small smith's hammer to the right, the hammer spinning out to the right trailing sparks",
+   "hurt": "knocked back a step, the hammer held up in his right hand, a grunt through gritted teeth, the pointed ears flat, the scorched shirt burst open on his chest, the breeches torn at the knees",
+   "victory": "feet apart, holding up one finished silver filigree leaf at eye level between two fingers, the hammer in his other hand, a proud honest grin",
+   "serious": "feet apart, the small smith's hammer held upright before his face, squinting along its head for flaws, a focused frown to the right",
+   "leisure": "weight on one hip, feet apart, the hammer in his left hand, turning the cobalt-blue enamel ring on his little finger with his thumb, a soft proud look at it",
+   "rest": {
+    "pose": "sitting on the ground with his legs stretched out and crossed at the ankle, the hammer across his lap, wiping soot from his brow with the scorched forearm band",
+    "a": "wiping, a satisfied puff",
+    "b": "leaning back on both hands, the eyes shut"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "feet apart, hammering one small glowing silver bar on a small anvil at knee height with the small smith's hammer",
+    "a": "the small smith's hammer raised beside his ear, the silver bar glowing on the small anvil",
+    "b": "the small smith's hammer struck down, sparks off the silver bar on the small anvil"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small smith's hammer in his right hand at his hip as in idle, the free arm swinging",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the small smith's hammer in his right hand at his hip, the free arm swinging"
+  },
+  "_sheet": {
+   "id": "elf-man/smithing",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "short spiky dark-grey hair, a thick grey beard, soot-smudged tanned skin, long pointed ears, sharp critical brown eyes, heavy brows, a mature face",
+   "body_note": "thick tanned chest, round belly and heavy arms",
+   "body_hair": null,
+   "body": "musclegut",
+   "bulge": "large",
+   "furry": "none",
+   "archetype_family": "strict perfectionist",
+   "before": "hammered silver filigree for a court jeweller and never let a flawed piece leave his bench",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "roguery": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 186,
+  "skill": "Roguery",
+  "name": "Elf stage-forger thrall",
+  "body": "a tall hunk adult build: broad shoulders, a firm muscled chest, a narrow waist, long strong legs, fair broad chest",
+  "face": "long sleek black hair with one silver streak tied in a tail, fair skin, long pointed ears, bright mischievous amber eyes, a thin black moustache, a mature face",
+  "details": "a scarlet silk handkerchief tucked in his belt, kept from his old life",
+  "clothes": "an open shirt of faded bone linen with billowing sleeves, hanging open to the waist, snug grey breeches, bare feet; restraints: a broad flat iron collar with a small iron ring at its front, hanging loose and low on his collarbones with clear space at his throat",
+  "gear": "a bucket and a scrubbing brush",
+  "colors": [
+   "bone",
+   "grey",
+   "scarlet"
+  ],
+  "personality": "flamboyant, vain, loves an audience",
+  "expression": "a wide, theatrical smile",
+  "persona": "Dramatic",
+  "temperament": "Dramatic",
+  "weight": "light",
+  "splash": "mid-pirouette on one bare foot, the scrubbing brush flourished high like a rapier, the bucket swinging from the other hand, the billowing sleeves flaring, a wide, theatrical smile at the viewer",
+  "faces": {
+   "neutral": "a dramatic sigh, the eyes rolled up",
+   "happy": "a dazzling showman's smile, the moustache curled",
+   "serious": "a tragic, furrowed scowl",
+   "shocked": "a theatrical gasp, a hand to the cheek, the eyes turned to big white circles"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet crossed at the ankles, the bucket hanging from his left hand, the scrubbing brush twirled in his right at shoulder height, a theatrical smile to the right",
+   "windup": "feet apart, the body turned, the scrubbing brush drawn back beside his ear, the bucket in his other hand, one brow arched",
+   "attack": "a sweeping step to the right, the front knee bent, the bucket swung out to the right at full reach, a great sheet of soapy water flying out to the right, the brush raised behind",
+   "hurt": "knocked back a step, the brush and the bucket flung out to the sides, a grimace through gritted teeth, the pointed ears flat, the open shirt torn at the sleeves and off one shoulder, the breeches torn at the knee",
+   "victory": "feet apart, a deep showman's bow with the scrubbing brush swept out to the side, the bucket held at his hip, a dazzling smile",
+   "serious": "feet apart, the scrubbing brush held upright before his face like a duelling sword, the bucket at his side, a tragic furrowed scowl to the right",
+   "leisure": "weight on one hip, feet apart, the bucket at his feet, blowing one soap bubble off the scrubbing brush and watching it float up, a delighted smile",
+   "rest": {
+    "pose": "sitting on the upturned bucket with his legs crossed at the knee, the scrubbing brush in his lap, one hand at his brow in a tragic swoon",
+    "a": "the hand at his brow, a dramatic sigh",
+    "b": "peeking out from under the hand to the right"
+   },
+   "work": {
+    "trade": "Roguery",
+    "pose": "feet apart, the bucket at his feet, the scrubbing brush tucked behind his back, a deep court bow with a flourish of the scarlet silk handkerchief",
+    "a": "the scarlet handkerchief swept out to the side, bowing low, the bucket at his feet",
+    "b": "straightened, the handkerchief pressed to his heart, a dazzling smile, the bucket at his feet"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the bucket hanging from his left hand, the scrubbing brush in his right as in idle",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the bucket hanging from his left hand, the scrubbing brush in his right"
+  },
+  "_sheet": {
+   "id": "elf-man/roguery",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "long sleek black hair with one silver streak tied in a tail, fair skin, long pointed ears, bright mischievous amber eyes, a thin black moustache, a mature face",
+   "body_note": "fair broad chest",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "showman",
+   "before": "a stage actor who forged noble seals between performances and bowed to his own forgeries",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "ring"
+   }
+  }
+ },
+ "animal-handling": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 183,
+  "skill": "Animal Handling",
+  "name": "Elf stable-hand thrall",
+  "body": "a tall hunk adult build: broad shoulders, a firm muscled chest, a narrow waist, long strong legs, fair broad chest and strong arms",
+  "face": "long straight ash-blond hair falling over one eye, fair skin, long pointed ears, shy grey-green eyes under a heavy fringe, a long angular jaw, high sharp cheekbones, the face of a man in his thirties, fine lines at the eyes, light stubble on the jaw, a mature face",
+  "details": "a braided horsehair bracelet threaded with an orange bead, kept from his old life",
+  "clothes": "an open sleeveless shirt of faded dun linen over his chest, knee-length oatmeal breeches, bare feet; no restraints",
+  "gear": "a curry brush in one hand",
+  "colors": [
+   "dun",
+   "oatmeal",
+   "orange bead"
+  ],
+  "personality": "shy, gentle, easily flustered",
+  "expression": "a shy, blushing glance away",
+  "persona": "Shy",
+  "temperament": "Shy",
+  "weight": "none",
+  "splash": "turning away mid-step, the curry brush raised before his mouth in one hand, the other hand rubbing the back of his head, the fringe swinging, the face turned to the viewer with a shy, blushing sidelong glance",
+  "faces": {
+   "neutral": "a shy look, the eyes lowered under the fringe",
+   "happy": "a small, bashful smile, the cheeks pink",
+   "serious": "a nervous, determined frown",
+   "shocked": "flustered: the face bright red, the eyes big white circles, steam puffs from the ears"
+  },
+  "sheet": {
+   "idle": "weight on one foot, the other toe scuffing the ground, the curry brush held at his chest in both hands, glancing shyly down and to the right",
+   "windup": "feet apart, the body turned, the curry brush drawn back beside his ear in his right hand, the eyes squeezed shut",
+   "attack": "feet apart with the front knee bent, a quick sidearm throw of the curry brush to the right, the brush spinning out to the right in a puff of loose horsehair",
+   "hurt": "knocked back a step, the curry brush hugged to his chest, a grimace through gritted teeth, the pointed ears flat, the open shirt torn off one shoulder, the breeches torn at the shin",
+   "victory": "feet apart, the curry brush held up at shoulder height, the other hand scratching his cheek, a small bashful smile, the cheeks pink",
+   "serious": "feet apart, the curry brush gripped before his chest in both hands, the shoulders squared, a nervous determined frown to the right",
+   "leisure": "weight on one hip, feet apart, the curry brush in one hand, the other hand turning the horsehair bracelet on his wrist, smiling softly down at it",
+   "rest": {
+    "pose": "sitting with his knees drawn up and the arms wrapped round them, the curry brush in one hand, the chin on his knees",
+    "a": "the eyes lowered, a small smile",
+    "b": "a shy peek to the right over his knees"
+   },
+   "work": {
+    "trade": "Animal Handling",
+    "pose": "feet apart, the curry brush tucked in his belt, shaking a scoop of oats into one small wooden feed trough at his feet",
+    "a": "the curry brush in his belt, the scoop of oats tipped over the small trough at his feet",
+    "b": "the scoop shaken empty into the small trough at his feet, a small pleased smile"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the curry brush held at his chest in his right hand as in idle, the free arm swinging",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, the curry brush held at his chest in his right hand, the free arm swinging"
+  },
+  "_sheet": {
+   "id": "elf-man/animal-handling",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "long straight ash-blond hair falling over one eye, fair skin, long pointed ears, shy grey-green eyes under a heavy fringe, a long angular jaw, high sharp cheekbones, the face of a man in his thirties",
+   "body_note": "fair broad chest and strong arms",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "hajidere",
+   "before": "groomed a lord's horses and spoke more to them than to people",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "doctor": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 191,
+  "skill": "Doctor",
+  "name": "Elf court-physician thrall",
+  "body": "a massive bara adult build: a huge thick chest, cut heavy abs, massive arms, thick legs, huge olive-skinned chest and arms",
+  "face": "short neat chestnut hair parted in the middle, a trim pointed beard, olive skin, long pointed ears, narrow knowing hazel eyes, a polite thin smile, a mature face",
+  "details": "a small black onyx ring, kept from his old life",
+  "clothes": "an open sleeveless smock of faded ash linen hanging off his chest, knee-length dun breeches, a pouch of herbs at the hip, bare feet; restraints: his wrists bound in front with rope, and a riveted iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a bundle of clean bandages",
+  "colors": [
+   "ash",
+   "dun",
+   "onyx"
+  ],
+  "personality": "polite, smiling, calculating",
+  "expression": "a sly, knowing smirk",
+  "persona": "Schemer",
+  "temperament": "Schemer",
+  "weight": "middle",
+  "splash": "mid-turn, unrolling a long streamer of clean bandage between both rope-bound hands with a flick so it ripples out to the side, one eye narrowed, a sly, knowing smirk at the viewer",
+  "faces": {
+   "neutral": "a cool, sly little smile, the eyes narrowed",
+   "happy": "a smug, satisfied grin in the pointed beard",
+   "serious": "a cold, calculating stare",
+   "shocked": "caught out: the eyes wide, a sweat drop, the polite smile frozen"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, rolling the bundle of bandages between both rope-bound hands at his waist, a polite sly smile to the right",
+   "windup": "feet apart, the body turned, both rope-bound hands drawing a long loop of bandage back beside his right shoulder, the eyes narrowed",
+   "attack": "feet apart with the front knee bent, both rope-bound hands lashing a long strip of bandage out to the right like a whip, its end snapping at full reach",
+   "hurt": "knocked back a step, both rope-bound hands clutching the bandages to his chest, a grimace through gritted teeth, the pointed ears flat, the ash smock torn off his chest, the breeches torn at the knee",
+   "victory": "feet apart, both rope-bound hands tucking one small coin into the herb pouch at his hip, a smug satisfied grin",
+   "serious": "feet apart, one strip of bandage pulled taut between both rope-bound hands at chest height, a cold calculating stare to the right",
+   "leisure": "weight on one hip, feet crossed at the ankles, sniffing a pinch of herbs from the pouch at his hip in both rope-bound hands, the bandages under one arm, the eyes half closed",
+   "rest": {
+    "pose": "sitting on his heels with the bundle of bandages in his lap, both rope-bound hands folded on it, the back straight",
+    "a": "the eyes half shut, a polite smile",
+    "b": "one narrowed eye slid to the right"
+   },
+   "work": {
+    "trade": "Doctor",
+    "pose": "feet apart, rolling one long strip of clean bandage into a tight roll at his chest with both rope-bound hands",
+    "a": "the loose bandage end hanging, both rope-bound hands turning the roll",
+    "b": "the bandage roll finished and tucked tight in both rope-bound hands, a smug little smile"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, both rope-bound hands holding the bandages at his waist as in idle",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, both rope-bound hands holding the bandages at his waist"
+  },
+  "_sheet": {
+   "id": "elf-man/doctor",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "short neat chestnut hair parted in the middle, a trim pointed beard, olive skin, long pointed ears, narrow knowing hazel eyes, a polite thin smile, a mature face",
+   "body_note": "huge olive-skinned chest and arms",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "smiling schemer",
+   "before": "physicked a royal family and quietly profited from every illness",
+   "rags_cut": "open",
+   "pieces": [
+    "wrists bound in front with rope"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "alchemy": {
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 185,
+  "skill": "Alchemy",
+  "name": "Elf potion-brewer thrall",
+  "body": "a tall hunk adult build: broad shoulders, a firm muscled chest, a narrow waist, long strong legs, golden-tan broad chest and arms",
+  "face": "short dark-teal hair, golden-tan skin, long pointed ears, steady sea-grey eyes, a strong straight nose, a short dark beard, a mature face",
+  "details": "a small bright-yellow glass bead on a cord at his ear, kept from his old life",
+  "clothes": "a snug sleeveless shirt of stain-blotched grey linen belted tight, snug oatmeal breeches, bare feet; restraints: heavy iron manacles on both wrists joined by a short iron chain",
+  "gear": "a glass flask of bubbling green reagent",
+  "colors": [
+   "grey",
+   "oatmeal",
+   "yellow"
+  ],
+  "personality": "stoic, steady, unbreakable",
+  "expression": "a calm, tired, steady look",
+  "persona": "Enduring",
+  "temperament": "Enduring",
+  "weight": "middle",
+  "splash": "braced mid-step against a sudden puff of green smoke, the bubbling flask held out to the side at arm's length in both chained hands, the body leaning away, a calm, tired, steady look at the viewer",
+  "faces": {
+   "neutral": "a calm, steady look",
+   "happy": "a slow, quiet smile in the dark beard",
+   "serious": "a hard, level stare, the jaw set",
+   "shocked": "the eyes wide, the brows up, a sweat drop, green smoke puffing round his ears"
+  },
+  "sheet": {
+   "idle": "feet apart, weight on the back foot, the bubbling flask held at chest height in both chained hands, swirling it slowly, a calm steady look to the right",
+   "windup": "feet apart, the body twisted, the flask drawn back beside his right shoulder in both chained hands, the jaw set",
+   "attack": "feet apart with the front knee bent, a two-handed lob of the flask to the right, both chained hands following through, the flask bursting at full reach in a cloud of green smoke",
+   "hurt": "knocked back a step, the flask held up and away from his chest in both chained hands, a grunt through gritted teeth, the pointed ears flat, the grey shirt burst open on his chest, the breeches torn at the thigh",
+   "victory": "feet apart, the flask held up to the light at eye level in both chained hands, checking its colour, a slow quiet smile",
+   "serious": "feet planted apart, the flask held low before him in both chained hands, green smoke curling round the manacles, a hard level stare to the right",
+   "leisure": "weight on one hip, feet apart, both chained hands cupping the flask, warming his fingers on it and breathing in the steam with the eyes closed",
+   "rest": {
+    "pose": "sitting with one knee up and both chained wrists resting on it, the flask held loosely in his hands",
+    "a": "a long slow breath, the eyes shut",
+    "b": "the head lifted, a slow quiet smile"
+   },
+   "work": {
+    "trade": "Alchemy",
+    "pose": "feet apart, pouring the green reagent from the flask into one small glass vial, both chained hands close together at chest height",
+    "a": "the flask tipped over the small vial, both chained hands close together",
+    "b": "the small vial held up full and glowing, the flask lowered in the other chained hand"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, both chained hands holding the flask at his chest as in idle",
+   "walkB": "passing: the legs together under the body, the near knee lifted as that foot passes forward, the body at its highest, both chained hands holding the flask at his chest"
+  },
+  "_sheet": {
+   "id": "elf-man/alchemy",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "short dark-teal hair, golden-tan skin, long pointed ears, steady sea-grey eyes, a strong straight nose, a short dark beard, a mature face",
+   "body_note": "golden-tan broad chest and arms",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "stoic warrior",
+   "before": "brewed healing draughts for a border fort's soldiers through two sieges",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ }
+}
