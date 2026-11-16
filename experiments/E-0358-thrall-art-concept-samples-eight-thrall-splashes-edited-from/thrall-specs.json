@@ -188,5 +188,284 @@
    "shocked": "the eyes wide with fright, the mouth open, a big sweat drop on the brow"
   },
   "splash": "standing with her shoulders hunched, the small stack of books clutched tight to her chest in her chained hands, peeking at the viewer with wide, frightened eyes"
+ },
+ "easterner-man/artistry#2": {
+  "new": true,
+  "temperament": "Captured noble",
+  "weight": "light",
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 183,
+  "skill": "Artistry",
+  "name": "Japanese court-poet thrall",
+  "body": "a tall hunk build: broad shoulders, a lean muscular chest, defined abs, long strong arms and legs, fair skin on his bare shoulder and chest",
+  "face": "a Japanese face: long straight black hair fallen loose from a courtly topknot, a fine straight nose, narrow elegant dark eyes, refined brows, a thin proud mouth, fair skin, a handsome, aloof mature face",
+  "details": "a red lacquered hair comb still tucked in his loose hair; a smudge of ink on two fingers",
+  "clothes": "the ruined remains of his court robes: a faded indigo silk over-robe, stained and frayed, slipping off one shoulder and open over his chest, tied with a frayed cord, loose ragged pale grey hakama trousers torn short at the shin, bare feet; restraints: only a plain thick iron band round his neck, dull and worn, riveted shut at the back",
+  "gear": "a writing brush",
+  "colors": [
+   "faded indigo",
+   "pale grey",
+   "lacquer red"
+  ],
+  "persona": "Captured noble",
+  "personality": "refined, aloof, proud; never used to hardship",
+  "expression": "a cold, offended look down his nose",
+  "faces": {
+   "neutral": "an aloof, offended look, the chin raised",
+   "happy": "a thin, superior smile, the eyes half closed",
+   "serious": "an icy glare, the brows drawn",
+   "shocked": "affronted: the eyes wide, the mouth open, a sweat drop on the brow"
+  },
+  "splash": "standing straight with his chin raised and one hand at his chest holding the writing brush delicately between two fingers, the other hand behind his back, looking down his nose at the viewer, offended dignity in every line of him"
+ },
+ "wolfkin-man/melee#t2": {
+  "temperament": "Defiant",
+  "weight": "heavy",
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 195,
+  "skill": "Melee",
+  "name": "Wolfkin arena thrall",
+  "body": "a massive bara furry build: huge furry pecs, broad boulder shoulders, thick furry arms, a solid waist, heavy legs, a thick bushy grey tail",
+  "face": "silver-grey fur with a white muzzle, chest and belly, fierce amber eyes, one notched ear, a shaggy mane of darker grey hair falling to his shoulders",
+  "details": "a faded green cloth band, the last of his old warband's colours, tied round one furry wrist",
+  "clothes": "ragged undyed linen shorts belted with rope, one battered iron arm guard strapped on his right forearm, bare feet; restraints: a broad, heavy iron collar hanging loose and low on his collarbones, with clear space at his throat and two or three broken chain links dangling from it, iron fetters at both ankles joined by a short chain, and a heavy iron chain looped over one shoulder and hanging to his hip",
+  "gear": "a blunt wooden practice sword",
+  "colors": [
+   "undyed linen",
+   "iron",
+   "faded green"
+  ],
+  "persona": "Defiant captive",
+  "personality": "proud, fierce, unbroken",
+  "expression": "a bared-teeth snarl of defiance",
+  "faces": {
+   "neutral": "a hard glare, the ears pinned back",
+   "happy": "a fierce, toothy grin, the ears up",
+   "serious": "a snarl, the teeth bared, the hackles up",
+   "shocked": "the ears shot straight up, the eyes wide, the jaw dropped, a sweat drop on the brow"
+  },
+  "splash": "standing with his feet planted wide, the wooden practice sword gripped low in one fist and the other fist clenched, chest out and chin high, glaring at the viewer with a defiant snarl, as if daring anyone to come closer",
+  "new": true
+ },
+ "orc-woman/animal-handling#t2": {
+  "temperament": "Cheerful survivor",
+  "weight": "none",
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 172,
+  "skill": "Animal Handling",
+  "name": "Orc pig-keeper thrall",
+  "body": "a thick, strong adult build: broad shoulders, muscled arms, a heavy full bust, a soft round belly, wide hips, thick thighs",
+  "face": "a messy short black bob, moss-green orc skin, warm brown eyes, small lower tusks, a wide gap-toothed grin, a mature face",
+  "details": "a sprig of wildflowers tucked behind one ear; a small bone bead earring from home",
+  "clothes": "a sleeveless frayed undyed sackcloth tunic dress belted with rope and hitched up at the knee, a patched apron, bare muddy feet; no restraints",
+  "gear": "a wooden feed bucket",
+  "colors": [
+   "oatmeal sackcloth",
+   "muddy brown",
+   "moss green"
+  ],
+  "persona": "Cheerful survivor",
+  "personality": "sunny, loud, easygoing; makes friends with every animal",
+  "expression": "a big gap-toothed grin",
+  "faces": {
+   "neutral": "an easy, contented smile",
+   "happy": "a big laughing grin, the eyes squeezed shut",
+   "serious": "a puffed-cheek pout, the brows down",
+   "shocked": "the eyes wide, the mouth a round 'oh', a sweat drop on the brow"
+  },
+  "splash": "standing with one hip out, the wooden feed bucket propped on her hip, the other hand raised in a cheerful wave, laughing at the viewer with a big gap-toothed grin",
+  "new": true
+ },
+ "elf-man/spirit#t2": {
+  "temperament": "Serene",
+  "weight": "none",
+  "race": "elf",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 186,
+  "skill": "Spirit",
+  "name": "Elf shrine-keeper thrall",
+  "body": "a tall lean elf build: long limbs, broad shoulders, a lean defined chest, a slim waist, fair skin on his bare chest",
+  "face": "long silver-white hair loosely tied at the nape, pale fair skin, long pointed ears, calm half-lidded sea-green eyes, a soft serene mouth, a mature face",
+  "details": "plain wooden prayer beads wrapped round one wrist; a small silver leaf pendant on a cord, kept from home",
+  "clothes": "a long, plain, faded undyed linen robe with frayed sleeves, belted with rope and open at the chest, bare feet; no restraints",
+  "gear": "a small lit clay oil lamp",
+  "colors": [
+   "undyed linen",
+   "faded grey",
+   "silver"
+  ],
+  "persona": "Serene",
+  "personality": "gentle, patient, calm",
+  "expression": "a calm, peaceful half-smile",
+  "faces": {
+   "neutral": "a calm, peaceful face, the eyes half closed",
+   "happy": "a warm, gentle smile",
+   "serious": "a quiet, grave look, the brows slightly drawn",
+   "shocked": "the eyes opened wide, the brows up, a small sweat drop, the mouth slightly open"
+  },
+  "splash": "standing quietly with his feet together, the lit clay oil lamp held in both hands at his chest, a calm, peaceful half-smile at the viewer",
+  "new": true
+ },
+ "catkin-woman/roguery#t2": {
+  "temperament": "Schemer",
+  "weight": "middle",
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 165,
+  "skill": "Roguery",
+  "name": "Catkin dice-sharp thrall",
+  "body": "a curvy, lithe adult build: a full bust, a slim waist, round hips, long legs, ginger-and-cream cat ears and a long ginger cat tail",
+  "face": "a human face with no fur, a tousled ginger bob, freckled fair skin, sly narrowed green eyes, a small knowing smirk, a mature face",
+  "details": "one small gold hoop earring in a cat ear, kept hidden from her captors",
+  "clothes": "a frayed undyed off-shoulder linen tunic belted with rope, ragged knee-length linen breeches, bare feet; restraints: a rough rawhide cord collar, knotted, worn and stained tan-brown, hanging loose like a necklace low on her collarbones, and iron manacles on both wrists joined by a short chain",
+  "gear": "a pair of bone dice",
+  "colors": [
+   "undyed linen",
+   "rawhide tan",
+   "ginger"
+  ],
+  "persona": "Schemer",
+  "personality": "sly, patient, quick-fingered; always two moves ahead",
+  "expression": "a sly, knowing smirk",
+  "faces": {
+   "neutral": "a cool, sly little smile, the eyes narrowed",
+   "happy": "a smug, catlike grin",
+   "serious": "a cold, calculating stare",
+   "shocked": "the ears flat, the eyes wide, the mouth open, a sweat drop on the brow"
+  },
+  "splash": "standing with her weight on one hip and her chained hands raised before her, rolling the bone dice between her fingers, a sly sidelong smirk at the viewer",
+  "new": true
+ },
+ "dragonkin-man/mining#t2": {
+  "temperament": "Enduring",
+  "weight": "light",
+  "race": "dragonkin",
+  "gender": "man",
+  "furry": "scales",
+  "height_cm": 198,
+  "skill": "Mining",
+  "name": "Dragonkin quarry thrall",
+  "body": "a massive bara build: a huge bare scaled chest, cut heavy abs, massive arms, thick legs, a thick tail",
+  "face": "rust-red scales with a cream throat and belly, a long scarred snout, steady deep amber eyes, short swept-back black horns, one horn chipped, no head hair",
+  "details": "a dented copper ring on one horn, kept from home",
+  "clothes": "ragged undyed canvas breeches torn at the knee and belted with rope, a frayed cloth headwrap, bare clawed feet; restraints: only a pair of plain iron cuffs on his wrists, with no chain",
+  "gear": "a heavy iron pick",
+  "colors": [
+   "undyed canvas",
+   "rust red",
+   "copper"
+  ],
+  "persona": "Enduring",
+  "personality": "quiet, steady, unbreakable",
+  "expression": "a calm, tired, steady look",
+  "faces": {
+   "neutral": "a calm, steady look",
+   "happy": "a slow, quiet smile",
+   "serious": "a hard, level stare, the snout set",
+   "shocked": "the eyes wide, the snout open, a sweat drop on the brow"
+  },
+  "splash": "standing with his feet apart, the iron pick resting across one broad shoulder, stone dust on his scales, looking at the viewer with a calm, tired, steady look, unbowed",
+  "new": true
+ },
+ "southerner-man/crafting#t2": {
+  "temperament": "Earnest worker",
+  "weight": "none",
+  "race": "southerner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 180,
+  "skill": "Crafting",
+  "name": "Mediterranean cooper thrall",
+  "body": "a hunk build: broad shoulders, a solid muscular chest, strong arms, a trim waist, sturdy legs, warm olive skin on his bare sweat-sheened chest and arms",
+  "face": "a Mediterranean face: short curly black hair, a neat short black beard, warm olive skin, earnest dark brown eyes, thick brows, a strong nose, a focused mature face",
+  "details": "a small blue glass bead on a cord at his neck, kept from home",
+  "clothes": "bare-chested, ragged knee-length undyed breeches with a rope belt, a worn tool belt with a mallet and two chisels, worn sandals; no restraints",
+  "gear": "a small half-hooped wooden barrel and a mallet",
+  "colors": [
+   "undyed cotton",
+   "oak brown",
+   "glass blue"
+  ],
+  "persona": "Earnest worker",
+  "personality": "earnest, diligent, proud of good work",
+  "expression": "a focused, satisfied look",
+  "faces": {
+   "neutral": "an earnest, attentive look",
+   "happy": "a proud, honest grin",
+   "serious": "a focused frown, the brows knit",
+   "shocked": "the eyes wide, the brows up, the mouth open, a sweat drop on the brow"
+  },
+  "splash": "standing with his feet apart, the half-hooped wooden barrel held against his hip under one arm and the mallet in the other hand, a focused, satisfied look at the viewer, proud of the work",
+  "new": true
+ },
+ "westerner-woman/doctor#t2": {
+  "temperament": "Resigned",
+  "weight": "light",
+  "race": "westerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 170,
+  "skill": "Doctor",
+  "name": "European sickroom-nurse thrall",
+  "body": "a slender, tall adult build: a modest bust, a slim waist, long legs, pale fair skin on her forearms",
+  "face": "a European face: long straight dark-auburn hair tied back loosely, pale fair skin, tired grey-green eyes with faint shadows, a straight nose, a soft resigned mouth, a mature face",
+  "details": "a small silver ring on a cord round her neck, kept from home",
+  "clothes": "a long frayed undyed linen shift with the sleeves rolled to the elbow, belted with rope, a stained cloth apron with rolled bandages tucked in its pocket, bare feet; restraints: only a thin, plain iron ring hanging loose and low round her neck, dull and worn, resting on her collarbones with clear space at her throat",
+  "gear": "a rolled bandage and a small clay pot of salve",
+  "colors": [
+   "undyed linen",
+   "bandage white",
+   "silver"
+  ],
+  "persona": "Resigned",
+  "personality": "quiet, tired, kind",
+  "expression": "a tired, resigned half-smile",
+  "faces": {
+   "neutral": "a quiet, tired look",
+   "happy": "a faint, tired smile",
+   "serious": "a weary frown",
+   "shocked": "the eyes wide, a hand at her collar, a sweat drop on the brow"
+  },
+  "splash": "standing with her shoulders a little slumped, rolling a bandage between her hands, a tired, resigned half-smile at the viewer",
+  "new": true
+ },
+ "northerner-woman/ranged#t2": {
+  "temperament": "Dramatic",
+  "weight": "light",
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 172,
+  "skill": "Ranged",
+  "name": "Slavic arena-archer thrall",
+  "body": "an athletic adult build: strong shoulders, toned arms, a firm medium bust, a toned bare midriff, strong legs, fair skin",
+  "face": "a Slavic face: a long honey-blonde braid over one shoulder, wide high cheekbones, bright blue eyes, arched brows, a wide dramatic smile, fair skin, a mature face",
+  "details": "a red ribbon tied at the end of her braid, kept from home",
+  "clothes": "a frayed undyed linen wrap top tied at one shoulder, a short ragged linen skirt belted with rope, one battered iron shoulder guard, worn rawhide sandals; restraints: only a pair of plain iron cuffs on her wrists, with no chain",
+  "gear": "a plain practice bow and one blunt-tipped arrow",
+  "colors": [
+   "undyed linen",
+   "iron",
+   "red"
+  ],
+  "persona": "Dramatic",
+  "personality": "theatrical, bold, loves an audience",
+  "expression": "a wide, theatrical smile",
+  "faces": {
+   "neutral": "a dramatic sigh, the eyes rolled up",
+   "happy": "a dazzling showman's smile",
+   "serious": "a tragic, furrowed scowl",
+   "shocked": "a theatrical gasp, a hand to her cheek, the eyes wide"
+  },
+  "splash": "posing with one arm flung wide and the practice bow raised high in the other hand like a champion's salute, a wide, theatrical smile at the viewer",
+  "new": true
  }
 }

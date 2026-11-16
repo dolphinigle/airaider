@@ -1,23 +1,337 @@
 {
- "_note": "D-0861: the 20 thrall temperaments and the merc archetypes (v5/src/engine/data/archetypes.json, 134) that map to each; weight = restraint weight.",
- "Defiant": {"weight": "heavy", "archetypes": ["hot-blooded", "tomboy", "tsundere", "bad boy", "delinquent", "boisterous bruiser", "proud warrior", "knight in shining armor", "crusader"]},
- "Dangerous": {"weight": "heavy", "archetypes": ["wild barbarian", "loose cannon", "blood knight", "sadist", "psycho", "affably evil", "vengeful", "knight templar"]},
- "Shy": {"weight": "light", "archetypes": ["dandere", "shrinking violet", "hajidere", "recluse"]},
- "Devoted": {"weight": "light", "archetypes": ["loyal retainer", "sweetheart", "nice guy", "yamato nadeshiko", "kekkondere", "deredere"]},
- "Docile": {"weight": "light", "archetypes": ["gentle giant", "himbo", "doormat", "by-the-book", "innocent", "dumb muscle"]},
- "Obsessive": {"weight": "middle", "archetypes": ["yandere", "obsessive"]},
- "Captured noble": {"weight": "middle", "archetypes": ["ojou-sama", "himedere", "kamidere", "aloof prince", "narcissist", "spoiled rich", "snob", "gentleman", "queen bee"]},
- "Unruffled": {"weight": "middle", "archetypes": ["onee-san", "cool guy", "laid-back", "slacker", "nemuidere", "tease"]},
- "Cheerful survivor": {"weight": "light", "archetypes": ["genki", "airhead", "gyaru", "klutz", "foodie", "glutton", "freeloader", "spendthrift", "idealist", "cloudcuckoolander", "stepford smiler", "drunkard", "thrill-seeker"]},
- "Charmer": {"weight": "light", "archetypes": ["smug tease", "lecher", "lusty", "casanova", "femme fatale", "yottadere", "shameless flirt", "secret pervert", "smooth talker", "kanedere"]},
- "Schemer": {"weight": "middle", "archetypes": ["schemer", "trickster", "manipulator", "rogue", "two-faced", "opportunist", "flatterer", "smug", "gambler"]},
- "Enduring": {"weight": "middle", "archetypes": ["the stoic", "tough survivor", "daddy", "big brother", "team mom/dad", "honor-bound", "silent protector", "the reliable one"]},
- "Resigned": {"weight": "middle", "archetypes": ["cynic", "jaded", "deadpan snarker", "curmudgeon", "heartless sellsword", "mercenary professional", "death seeker", "miser"]},
- "Earnest worker": {"weight": "light", "archetypes": ["workaholic", "earnest rookie", "rookie", "perfectionist", "disciplinarian", "control freak", "consummate professional", "nerd", "genius", "know-it-all", "mad scientist"]},
- "Serene": {"weight": "middle", "archetypes": ["saint", "zen master", "zealot", "superstitious"]},
- "Dramatic": {"weight": "middle", "archetypes": ["showman", "chuunibyou", "mood swinger", "braggart"]},
- "Cold": {"weight": "middle", "archetypes": ["kuudere", "ice queen", "lone wolf", "mysterious"]},
- "Fearful": {"weight": "middle", "archetypes": ["coward", "nervous wreck", "paranoid", "paper tiger"]},
- "Resentful": {"weight": "heavy", "archetypes": ["jerk", "bully", "blunt", "sourpuss", "grump", "hinedere", "shundere"]},
- "Masochistic": {"weight": "light", "archetypes": ["masochist", "inudere"]}
+ "_note": "D-0861, D-0863: the 20 thrall temperaments, the merc archetypes (v5/src/engine/data/archetypes.json, 134) that map to each, and the ideal share (%) of each restraint weight: none = rags only; light = one piece, a collar or cuffs, no chain; middle = chained wrists or rope, with or without a collar; heavy = fetters, body chain, the rare wooden pieces. Claude's draft numbers, tuned on samples.",
+ "Defiant": {
+  "archetypes": [
+   "hot-blooded",
+   "tomboy",
+   "tsundere",
+   "bad boy",
+   "delinquent",
+   "boisterous bruiser",
+   "proud warrior",
+   "knight in shining armor",
+   "crusader"
+  ],
+  "restraints": {
+   "none": 0,
+   "light": 10,
+   "middle": 40,
+   "heavy": 50
+  }
+ },
+ "Dangerous": {
+  "archetypes": [
+   "wild barbarian",
+   "loose cannon",
+   "blood knight",
+   "sadist",
+   "psycho",
+   "affably evil",
+   "vengeful",
+   "knight templar"
+  ],
+  "restraints": {
+   "none": 0,
+   "light": 0,
+   "middle": 30,
+   "heavy": 70
+  }
+ },
+ "Shy": {
+  "archetypes": [
+   "dandere",
+   "shrinking violet",
+   "hajidere",
+   "recluse"
+  ],
+  "restraints": {
+   "none": 50,
+   "light": 40,
+   "middle": 10,
+   "heavy": 0
+  }
+ },
+ "Devoted": {
+  "archetypes": [
+   "loyal retainer",
+   "sweetheart",
+   "nice guy",
+   "yamato nadeshiko",
+   "kekkondere",
+   "deredere"
+  ],
+  "restraints": {
+   "none": 70,
+   "light": 30,
+   "middle": 0,
+   "heavy": 0
+  }
+ },
+ "Docile": {
+  "archetypes": [
+   "gentle giant",
+   "himbo",
+   "doormat",
+   "by-the-book",
+   "innocent",
+   "dumb muscle"
+  ],
+  "restraints": {
+   "none": 60,
+   "light": 30,
+   "middle": 10,
+   "heavy": 0
+  }
+ },
+ "Obsessive": {
+  "archetypes": [
+   "yandere",
+   "obsessive"
+  ],
+  "restraints": {
+   "none": 60,
+   "light": 30,
+   "middle": 10,
+   "heavy": 0
+  }
+ },
+ "Captured noble": {
+  "archetypes": [
+   "ojou-sama",
+   "himedere",
+   "kamidere",
+   "aloof prince",
+   "narcissist",
+   "spoiled rich",
+   "snob",
+   "gentleman",
+   "queen bee"
+  ],
+  "restraints": {
+   "none": 20,
+   "light": 50,
+   "middle": 30,
+   "heavy": 0
+  }
+ },
+ "Unruffled": {
+  "archetypes": [
+   "onee-san",
+   "cool guy",
+   "laid-back",
+   "slacker",
+   "nemuidere",
+   "tease"
+  ],
+  "restraints": {
+   "none": 30,
+   "light": 50,
+   "middle": 20,
+   "heavy": 0
+  }
+ },
+ "Cheerful survivor": {
+  "archetypes": [
+   "genki",
+   "airhead",
+   "gyaru",
+   "klutz",
+   "foodie",
+   "glutton",
+   "freeloader",
+   "spendthrift",
+   "idealist",
+   "cloudcuckoolander",
+   "stepford smiler",
+   "drunkard",
+   "thrill-seeker"
+  ],
+  "restraints": {
+   "none": 60,
+   "light": 30,
+   "middle": 10,
+   "heavy": 0
+  }
+ },
+ "Charmer": {
+  "archetypes": [
+   "smug tease",
+   "lecher",
+   "lusty",
+   "casanova",
+   "femme fatale",
+   "yottadere",
+   "shameless flirt",
+   "secret pervert",
+   "smooth talker",
+   "kanedere"
+  ],
+  "restraints": {
+   "none": 40,
+   "light": 50,
+   "middle": 10,
+   "heavy": 0
+  }
+ },
+ "Schemer": {
+  "archetypes": [
+   "schemer",
+   "trickster",
+   "manipulator",
+   "rogue",
+   "two-faced",
+   "opportunist",
+   "flatterer",
+   "smug",
+   "gambler"
+  ],
+  "restraints": {
+   "none": 10,
+   "light": 30,
+   "middle": 50,
+   "heavy": 10
+  }
+ },
+ "Enduring": {
+  "archetypes": [
+   "the stoic",
+   "tough survivor",
+   "daddy",
+   "big brother",
+   "team mom/dad",
+   "honor-bound",
+   "silent protector",
+   "the reliable one"
+  ],
+  "restraints": {
+   "none": 20,
+   "light": 50,
+   "middle": 20,
+   "heavy": 10
+  }
+ },
+ "Resigned": {
+  "archetypes": [
+   "cynic",
+   "jaded",
+   "deadpan snarker",
+   "curmudgeon",
+   "heartless sellsword",
+   "mercenary professional",
+   "death seeker",
+   "miser"
+  ],
+  "restraints": {
+   "none": 30,
+   "light": 50,
+   "middle": 20,
+   "heavy": 0
+  }
+ },
+ "Earnest worker": {
+  "archetypes": [
+   "workaholic",
+   "earnest rookie",
+   "rookie",
+   "perfectionist",
+   "disciplinarian",
+   "control freak",
+   "consummate professional",
+   "nerd",
+   "genius",
+   "know-it-all",
+   "mad scientist"
+  ],
+  "restraints": {
+   "none": 70,
+   "light": 30,
+   "middle": 0,
+   "heavy": 0
+  }
+ },
+ "Serene": {
+  "archetypes": [
+   "saint",
+   "zen master",
+   "zealot",
+   "superstitious"
+  ],
+  "restraints": {
+   "none": 60,
+   "light": 30,
+   "middle": 10,
+   "heavy": 0
+  }
+ },
+ "Dramatic": {
+  "archetypes": [
+   "showman",
+   "chuunibyou",
+   "mood swinger",
+   "braggart"
+  ],
+  "restraints": {
+   "none": 20,
+   "light": 50,
+   "middle": 20,
+   "heavy": 10
+  }
+ },
+ "Cold": {
+  "archetypes": [
+   "kuudere",
+   "ice queen",
+   "lone wolf",
+   "mysterious"
+  ],
+  "restraints": {
+   "none": 20,
+   "light": 50,
+   "middle": 30,
+   "heavy": 0
+  }
+ },
+ "Fearful": {
+  "archetypes": [
+   "coward",
+   "nervous wreck",
+   "paranoid",
+   "paper tiger"
+  ],
+  "restraints": {
+   "none": 20,
+   "light": 50,
+   "middle": 30,
+   "heavy": 0
+  }
+ },
+ "Resentful": {
+  "archetypes": [
+   "jerk",
+   "bully",
+   "blunt",
+   "sourpuss",
+   "grump",
+   "hinedere",
+   "shundere"
+  ],
+  "restraints": {
+   "none": 0,
+   "light": 10,
+   "middle": 40,
+   "heavy": 50
+  }
+ },
+ "Masochistic": {
+  "archetypes": [
+   "masochist",
+   "inudere"
+  ],
+  "restraints": {
+   "none": 40,
+   "light": 40,
+   "middle": 20,
+   "heavy": 0
+  }
+ }
 }

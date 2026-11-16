@@ -12,19 +12,21 @@ const E354 = path.join(here, '../E-0354-unit-art-table-v4-the-four-human-races-r
 const MODEL = 'gpt-image-2.5-sunburst', Q = process.env.QUALITY || 'medium';
 const THRALLS = JSON.parse(fs.readFileSync(path.join(here, 'thrall-specs.json'), 'utf8'));
 const mercSpec = id => { const [t, k] = id.split('/'); return JSON.parse(fs.readFileSync(path.join(E354, 'specs', t + '.json'), 'utf8'))[k]; };
-const file = id => id.replace('/', '__');
+const file = id => id.replace('/', '__').replace('#', '-');
 
 const REF = 'The reference image is this person\'s earlier art: the large panel and the four face portraits on the right. Draw exactly this person again, with the same face, hair, skin, body and build, now as a captive thrall. Leave the reference\'s outfit, armour, weapons and gear out, apart from the one small keepsake the Subject names: dress and equip them only as the Subject below says. Make a new image with the same layout as the reference.';
-const THRALL = 'They are a captive worker in a fantasy RPG, held as a thrall: the rags are dull, undyed, worn cloth; each restraint is plain working gear made only of the material the Subject names, the iron dull, worn and matte, drawn simply and practically; they wear it as part of an ordinary working day.';
+const THRALL = 'They are a captive worker in a fantasy RPG, held as a thrall: the rags are dull, faded, worn cloth; each restraint is plain working gear made only of the material the Subject names, the iron dull, worn and matte, drawn simply and practically; any collar hangs loose and low on the collarbones, with clear space at the throat; they wear it as part of an ordinary working day.';
 
 export const thrallSpec = id => {
-  const m = mercSpec(id), t = THRALLS[id];
+  const t = THRALLS[id];
+  if (t.new) { const { splash, temperament, weight, new: _, ...rest } = t; return { ...rest, poses: { splash } }; } // D-0862: a new character, its own full spec
+  const m = mercSpec(id.split('#')[0]);
   const { splash, temperament, weight, ...over } = t;
   const sp = { ...m, ...over, poses: { ...m.poses, splash } };
   delete sp.posture; if (t.posture) sp.posture = t.posture;
   return sp;
 };
-export const thrallPrompt = id => [REF, splashFacesPrompt(thrallSpec(id)), THRALL].join('\n');
+export const thrallPrompt = id => [...(THRALLS[id].new ? [] : [REF]), splashFacesPrompt(thrallSpec(id)), THRALL].join('\n');
 
 const price = u => { const imgIn = u?.input_tokens_details?.image_tokens || 0; return u ? ((u.input_tokens - imgIn) * 5 + imgIn * 8 + u.output_tokens * 30) / 1e6 : 0; };
 const [mode, ...rest] = process.argv.slice(2);
@@ -43,13 +45,18 @@ if (mode === 'render') {
   await Promise.all(ids.map(async id => {
     const out = path.join(dir, file(id) + '-thrall.png');
     if (fs.existsSync(out)) return;
-    const src = path.join(E354, 'raw', 'full', file(id) + '-splash.png');
-    const fd = new FormData();
-    fd.append('model', MODEL); fd.append('prompt', thrallPrompt(id)); fd.append('size', '1024x1024'); fd.append('quality', Q);
-    fd.append('image[]', new Blob([fs.readFileSync(src)], { type: 'image/png' }), 'reference.png');
+    const isNew = !!THRALLS[id].new;
+    const src = path.join(E354, 'raw', 'full', file(id.split('#')[0]) + '-splash.png');
+    let body, endpoint, headers = { Authorization: 'Bearer ' + KEY };
+    if (isNew) { endpoint = 'images/generations'; headers['Content-Type'] = 'application/json'; body = JSON.stringify({ model: MODEL, prompt: thrallPrompt(id), size: '1024x1024', quality: Q, n: 1 }); }
+    else {
+      endpoint = 'images/edits'; body = new FormData();
+      body.append('model', MODEL); body.append('prompt', thrallPrompt(id)); body.append('size', '1024x1024'); body.append('quality', Q);
+      body.append('image[]', new Blob([fs.readFileSync(src)], { type: 'image/png' }), 'reference.png');
+    }
     let r;
     for (let tries = 0; ; tries++) {
-      r = await fetch('https://api.openai.com/v1/images/edits', { method: 'POST', headers: { Authorization: 'Bearer ' + KEY }, body: fd });
+      r = await fetch('https://api.openai.com/v1/' + endpoint, { method: 'POST', headers, body });
       if (r.ok || tries >= 3 || !(r.status === 429 || r.status >= 500)) break;
       await new Promise(res => setTimeout(res, 5000 * (tries + 1)));
     }

@@ -166,5 +166,26 @@
    "total_tokens": 2470
   },
   "cost": 0.0264
+ },
+ {
+  "at": "2026-11-16T16:00:44.515Z",
+  "run": "t1",
+  "tag": "thrall-easterner-man/artistry#2",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 916,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 916
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1355
+  },
+  "cost": 0.01775
  }
 ]
