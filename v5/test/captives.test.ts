@@ -69,7 +69,7 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
     s.base.buildings.Market = makeBuilding('Market', 10);
     expect(ticketKinds(s)).toContain('captive');
     const kinds = new Set<string>();
-    for (let i = 0; i < 30; i++) for (const w of restockMarket(s)) if (w.ticket) kinds.add(w.ticket.kind);
+    for (let i = 0; i < 600; i++) for (const w of restockMarket(s)) if (w.ticket) kinds.add(w.ticket.kind); // D-0795: an Unknown on the stall is rare
     expect(kinds.has('captive')).toBe(true);
     expect(penCap(s)).toBe(P.captives.pens);
     s.base.buildings[YARD]!.tier = 2;

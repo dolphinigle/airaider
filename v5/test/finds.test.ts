@@ -4,6 +4,7 @@
 // a gated prize's fallback),
 // the reveal moments (`find` events) in both UIs, the War Room without a Material target, and the old save's migration.
 import { describe, expect, it } from 'vitest';
+import { bedsInfirmary, forgeSmithy, openBeds, openForgeNode } from './unlock-helpers';
 import { P, choices, newGame, nextRung, step, topBar, unitStar } from '../src/engine';
 import { claimRungs, makeBuilding, openSlots, relicIn, rung, rungAt, rungFor, slotAsk } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
@@ -44,7 +45,7 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
     let materials = 0, captives = 0, all = 0, slots = 0, gold = 0;
     for (let seed = 1; seed <= 6; seed++) {
       const s = newGame({ seed });
-      s.base.buildings.Smithy = makeBuilding('Smithy', 9);
+      s.base.buildings.Smithy = forgeSmithy(9);
       s.base.buildings[YARD] = makeBuilding(YARD, 10);
       const r = boardTickets(s, 40);
       materials += r.tickets.filter(t => t.kind === 'material').length;
@@ -62,7 +63,7 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
     const s = plan(newGame({ seed: 2 }), 'building');
     s.screen.id = 'War Room';
     s.base.buildings['War Room']!.tier = 2;
-    s.base.buildings.Smithy = makeBuilding('Smithy', 9);
+    s.base.buildings.Smithy = forgeSmithy(9);
     const labels = choices(s).filter(c => c.cmd.t === 'target').map(c => (c.cmd as { kind: string }).kind);
     expect(labels).toContain('recruit');
     expect(labels).not.toContain('material');
@@ -93,7 +94,7 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     expect(rungFor(s, cap)).toMatchObject({ kind: 'recruit', star: rung(cap).star });
     expect(nextRung({ ...s, base: { ...s.base, prestige: { ...s.base.prestige, rungs: cap } } }).reward).toMatch(/recruit Unknown \(a captive one once the pens stand\)/);
     const t = clone(s);
-    t.base.buildings.Smithy = makeBuilding('Smithy', 9);
+    t.base.buildings.Smithy = forgeSmithy(9);
     t.base.buildings[YARD] = makeBuilding(YARD, 10);
     expect(rungFor(t, cap).kind).toBe('captive');
     for (let k = 0; k < 60; k++) expect(rungFor(t, k).kind).not.toBe('material');
@@ -105,9 +106,9 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
   it('a relic prize is a finished relic in a Type an empty slot asks, with its find moment; a ticket prize comes from "prestige" at the prize star', () => {
     const s = newGame({ seed: 3 }), ev: GameEvent[] = [];
     s.base.prestige.rungs = 4; s.base.prestige.held = rungAt(4);
-    const relics = s.roster.relics.length, asks = openSlots(s).filter(x => !relicIn(s, x)).flatMap(x => slotAsk(s, x));
+    const relics = s.roster.relics.length, asks = s.roster.mercs.flatMap(m => m.equipAsk); // D-0799: the first relic prize opens the mercs' own slots, in a Type one asks
     const lines = claimRungs(s, ev);
-    expect(lines[0]).toMatch(/^Prestige \d+ reached: a 3★ relic \(see Stock\): /);
+    expect(lines[0]).toMatch(/^Prestige \d+ reached: a 3★ relic \(it opens every merc's own relic slot\) \(see Stock\): /); // D-0799
     expect(s.roster.relics).toHaveLength(relics + 1);
     const x = s.roster.relics.at(-1)!;
     expect(x.star).toBe(3);
@@ -129,8 +130,8 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     expect(finds(ev)).toEqual([]);
     const g = topBar(s).goal;
     expect(g).toMatchObject({ at: rungAt(2), prize: false, reward: `${rung(2).amount} wood` });
-    expect(g.next).toMatchObject({ at: rungAt(4), prize: true, reward: 'a 3★ relic' });
-    expect(renderScreen(s, choices(s)).split('\n')[0]).toContain(`next ◆${rungAt(2)} (${rungAt(2) - s.base.prestige.held} to go): ${rung(2).amount} wood · prize at ◆${rungAt(4)}: a 3★ relic`);
+    expect(g.next).toMatchObject({ at: rungAt(4), prize: true, reward: "a 3★ relic (it opens every merc's own relic slot)" }); // D-0799
+    expect(renderScreen(s, choices(s)).split('\n')[0]).toContain(`next ◆${rungAt(2)} (${rungAt(2) - s.base.prestige.held} to go): ${rung(2).amount} wood · prize at ◆${rungAt(4)}: a 3★ relic (it opens every merc's own relic slot)`);
     s.base.prestige.rungs = 4;
     expect(topBar(s).goal).toMatchObject({ prize: true, next: null });
   });
@@ -152,7 +153,7 @@ describe('D-0426 item 4: each rare find gets a reveal moment', () => {
 
   it('identifying a material Unknown and meeting a high-star Stranger push a find; a plain 1★ recruit met below the bar does not', () => {
     let s = plan(newGame({ seed: 5 }), 'unknowns');
-    s.base.buildings.Smithy = makeBuilding('Smithy', 9);
+    s.base.buildings.Smithy = forgeSmithy(9);
     const m = newTicket(s, 'material', 2, 4, 'quest'), hi = newTicket(s, 'recruit', 3, 4, 'quest', [{ group: 'Skill', name: 'Lore', star: 5, strength: 'guaranteed' }]); // D-0464: its best skill star 5
     s.roster.tickets.push(m, hi);
     let r = step(s, { t: 'reveal', ticket: m.id });

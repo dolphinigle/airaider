@@ -1,6 +1,7 @@
 // Roster checklist tests: docs/design/mercs.md "Build checklist" (M1–M28) and the roster items of quests.md's (Q18–Q30).
 import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { bedsInfirmary, forgeSmithy, openBeds, openForgeNode } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import {
   artKey, attrTenths, canLevelUp, effLevel, effLevelText, gainSkillXp, injure, levelStarCap, maxHp, newMaterial, newMerc, newTicket, sellables, sellThing,
@@ -449,7 +450,7 @@ describe('quests.md checklist: tickets and the reveal', () => {
 describe('the roster in a played game', () => {
   it('every roster choice on every screen is accepted (unknowns, merc, roster) and the state stays plain JSON', () => {
     let s = onScreen(game(4), 'unknowns');
-    s.base.buildings.Smithy = makeBuilding('Smithy', 9);
+    s.base.buildings.Smithy = forgeSmithy(9);
     s.base.buildings['Captive Quarters'] = makeBuilding('Captive Quarters', 10);
     s.gold = 500;
     for (const k of ['recruit', 'captive', 'material', 'material'] as const) s.roster.tickets.push(newTicket(s, k, 1, 6, 'quest'));
@@ -481,7 +482,7 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
     const { restockMarket, buyWare, canBuyWare } = await import('../src/engine/roster');
     const s = game();
     s.base.buildings.Market = marketAtTier2(); // D-0780: the Trader place opens at tier 2
-    s.base.buildings.Smithy = makeBuilding('Smithy', 10); s.base.buildings.Smithy.nodes[FORGE_NODE] = 1; // D-0799: Materials only once the forge is open
+    s.base.buildings.Smithy = forgeSmithy(10); // D-0799: Materials only once the forge is open
     s.base.buildings["Captives' Yard"] = makeBuilding("Captives' Yard", 11); // D-0428: captive Unknowns only once the pens stand
     s.base.output.Market = 2; // a Trader worked the stall
     const kinds = new Set<string>();
