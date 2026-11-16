@@ -11,9 +11,9 @@
 
 import { FOOD_GOODS, P, RATION_GOOD, boostPct, boostTotals, tileTotals, choices, forgeOpen, forgePreview, isHalt, maxHp, medicineOut, newGame, rungsPaid, step, unitStar, xpToNext } from '../engine/index';
 import type { Difficulty, GameState, TallyKey, WeekLog } from '../engine/types';
-import { BUILDINGS, GOODS, JOBS } from '../engine/data';
+import { BUILDINGS, JOBS } from '../engine/data';
 import { NEED_OF } from '../engine/base';
-import { isDread } from '../engine/base/tree';
+import { goodValue, isDread } from '../engine/base/tree';
 import { squadLevel } from '../engine/quest/board';
 import { writeFileSync } from 'node:fs';
 import { fork } from 'node:child_process';
@@ -121,7 +121,7 @@ interface LeansSeen { tickets: number; leans: number; rolls: Record<string, { n:
 interface RationsSeen { food: number; drink: number; winterLeft: number; out: Record<string, number>; medOut: number; unhealed: number; starts: number[]; quests: number; wins: number; woundedStarts: number; woundedWins: number }
 interface SeedRun { seed: number; weeks: WeekSeen[]; seconds: number; deaths: number; left: number; units: UnitsSeen; winterFood: number[]; stuck: string | null; errors: string[]; steps: number; final: GameState; finds: FindsSeen; rations: RationsSeen }
 
-const wpOf = (g: string): number => (GOODS[g] ? P.base.goodValueWp[GOODS[g]!.tier - 1] ?? 1 : 1);
+const wpOf = goodValue; // D-0800: goods in WP at the one value the engine prices them at
 const median = (xs: number[]): number => { const a = [...xs].sort((x, y) => x - y); return a.length ? a[Math.floor((a.length - 1) / 2)]! : 0; };
 const r1 = (x: number): string => String(Math.round(x * 10) / 10);
 const pct = (x: number): string => `${Math.round(x * 100)}%`;

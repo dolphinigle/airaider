@@ -86,7 +86,7 @@ export interface Lesson { student: string; trainer: string; skill: string; targe
 export interface WpPart { label: string; kind: 'base' | 'eff'; value: number; source: string }
 /** A building's work points: wp = base × eff (D-0492); `work` is the workers' share of base (Σ W × (1 + worker mods)); `parts` lists base then eff.
  * D-0549: a production building's base is the workers' work its tiles use (`tiles.used`); `tiles` is the plan that used it. */
-export interface Wp { base: number; eff: number; wp: number; work: number; parts: WpPart[]; tiles?: TilePlan }
+export interface Wp { base: number; eff: number; wp: number; work: number; parts: WpPart[]; tiles?: TilePlan; toggleWork?: number } // toggleWork: the work its output toggles were charged on this week (runHomeWork, D-0800)
 
 /** D-0549: one tile's week. `share`: the base WP spent on it (0 to 1); `units`: the good made; `workers`: whose work fills it (unit ids, grid order). */
 export type TileState = 'empty' | 'worked' | 'part' | 'target' | 'idle' | 'skip';
