@@ -690,4 +690,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0813](D-0813-three-limits-mercs-by-the-dormitory-thralls-by-the-captive-quarters-and-an-overall-manpower-limit-with-its-own-upgrade.md) | "Three limits: mercs by the Dormitory, thralls by the Captive Quarters, and an overall manpower limit with its own upgrade" | accepted | designer | 2026-11-16 |
 | [D-0814](D-0814-the-mercs-needed-to-handle-thralls-make-a-thrall-cost-a-whole-merc-s-place-five-thralls-a-master.md) | The mercs needed to handle thralls make a thrall cost a whole merc's place: five thralls a master | accepted | designer | 2026-11-16 |
 | [D-0815](D-0815-the-overall-manpower-limit-rises-with-the-prestige-ladder-s-rungs.md) | The overall manpower limit rises with the Prestige ladder's rungs | accepted | designer | 2026-11-16 |
+| [D-0816](D-0816-one-thrall-master-per-four-thralls-a-thrall-counts-0-75-a-shortfall-cuts-discipline-in-proportion.md) | One Thrall master per four thralls, a thrall counts 0.75; a shortfall cuts Discipline in proportion | accepted | designer | 2026-11-16 |
 <!-- index:end -->
