@@ -26,19 +26,45 @@ export const isDread = (need: string): boolean => need === 'Keep' || need === 'D
 /** The cheapest-listed (first) recipe at a good's first source; [] for a good gathered from nothing. */
 const firstRecipe = (good: string): string[] => GOODS[good]?.sources[0]?.recipes[0] ?? [];
 
+/** The frame's reading of a good's worth: its first recipe's inputs at this reading + its own work (≈ the tier frame). Only
+ *  unitWork reads it, to back a good's own work out of the frame; every price reads goodValue (D-0800). */
+const framedValue = (good: string): number => firstRecipe(good).reduce((a, x) => a + framedValue(x), 0) + unitWork(good);
+
 /**
- * A unit's own work in WP (D-0302: "a unit costs its own work in WP"). Claude's reading (base.md Open details): the tier frame
- * (P.base.goodValueWp) minus its first recipe's inputs, at least P.base.minUnitWork, so value = inputs + own work ≈ the frame.
+ * A unit's own work in WP (D-0302: "a unit costs its own work in WP"), what a tile pays a unit whatever recipe it runs. Claude's
+ * reading (base.md Open details): the tier frame (P.base.goodValueWp) minus its first recipe's inputs, at least P.base.minUnitWork.
  */
 export function unitWork(good: string): number {
   const g = GOODS[good];
   if (!g) return 1;
-  const inputs = firstRecipe(good).reduce((a, x) => a + goodValue(x), 0);
+  const inputs = firstRecipe(good).reduce((a, x) => a + framedValue(x), 0);
   return Math.max(P.base.minUnitWork, P.base.goodValueWp[g.tier - 1]! - inputs);
 }
-/** D-0302: a good's value is the WP to make it, inputs included (computed, never set). */
+
+let VALUES: Map<string, number> | undefined, VALUES_OF: number[] = []; // the frame and minimum it was computed on (a bench --set may change them)
+/**
+ * D-0302, D-0800: a good's value is the WP to make it the cheapest way: its own work + the cheapest recipe's inputs over every
+ * source (a gathered source's recipe is nothing). Computed, never set, once for every good: costs relaxed to a fixed point, so a
+ * recipe cycle never lowers a value (every own work is above 0). Every price in WP or gold reads it.
+ */
 export function goodValue(good: string): number {
-  return firstRecipe(good).reduce((a, x) => a + goodValue(x), 0) + unitWork(good);
+  const f = P.base.goodValueWp;
+  if (!VALUES || f[0] !== VALUES_OF[0] || f[1] !== VALUES_OF[1] || f[2] !== VALUES_OF[2] || f[3] !== VALUES_OF[3] || P.base.minUnitWork !== VALUES_OF[4]) {
+    VALUES_OF = [...f, P.base.minUnitWork];
+    const v = new Map<string, number>(Object.keys(GOODS).map(g => [g, Infinity]));
+    for (let changed = true; changed;) {
+      changed = false;
+      for (const [g, def] of Object.entries(GOODS)) {
+        let best = Infinity;
+        for (const src of def.sources) for (const r of src.recipes.length ? src.recipes : [[]]) best = Math.min(best, r.reduce((a, x) => a + (v.get(x) ?? Infinity), 0));
+        const next = best + unitWork(g);
+        if (next < v.get(g)! - 1e-12) { v.set(g, next); changed = true; }
+      }
+    }
+    for (const [g, x] of v) if (!Number.isFinite(x)) v.set(g, framedValue(g)); // no source reaches it from nothing: the frame
+    VALUES = v;
+  }
+  return VALUES.get(good) ?? framedValue(good);
 }
 
 /**

@@ -74,7 +74,7 @@ export {
   relicNode, autoNode, globalNodes, GLOBAL_LANE, researchMap, sourceOf, stepName, treeNodes, upkeep, upkeepState,
 } from './week/research';
 export type { Branch, BuyPreview, Goal, KeyInfo, KeyKind, Lane, MapCard, MapLane, NeedChip, NeedsBar, REffect, RNode, RRow, RState, RTree, UpkeepRow } from './week/research';
-export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveDear, captiveMatches, captiveNear, closedReason, frameValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, officeLines, officeText, officeTier, payFactor, payRule, relicMatches, relicPrice, supplyUnit } from './contracts';
+export { OFFICE, awayIds, boardSize, captiveBuyerPrice, captiveDear, captiveMatches, captiveNear, closedReason, goldValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, officeLines, officeText, officeTier, payFactor, payRule, relicMatches, relicPrice, supplyUnit } from './contracts';
 export { EVENTS, KEY_EVENTS, bannerLines, drainMult, eventBanner, merchantStall, needFree, outputMult } from './events';
 export type { EventBanner, EventChip, EventDef } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, planRunRequest, starText } from './text';

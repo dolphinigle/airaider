@@ -6,7 +6,7 @@
 // claimed count only grows), so a fall in held takes nothing back. The numbers (spacing, quantities, stars, the cycle) are the balancer's: P.prestige.ladder; the cycle is prestige.md's.
 
 import { P } from '../params';
-import { GOODS } from '../data';
+import { goodValue } from './tree';
 import type { GameEvent, GameState, RungPaid } from '../types';
 import { newTicket, pensOpen, prepareUnit, prizeRelic, promiseLean, pushFind, starNum, ticketShown } from '../roster';
 import { tally } from '../util';
@@ -67,7 +67,7 @@ export const equipOpensAt = (): number => rungAt(Math.max(0, firstRelicRung()));
  * Rung k as it pays in this game now. D-0428 (Claude's reading, BT-011): a captive Unknown needs the pens, so while no Captives'
  * Yard stands a captive prize pays a recruit Unknown at its star. A goods rung pays its WP in the build
  * material of the base's next cost rung (P.base.costMaterials at its top tier: wood, then planks or stone, then iron or clay,
- * whichever it holds less of), whole units.
+ * whichever it holds less of), whole units at the good's value (goodValue, D-0800).
  */
 export function rungFor(s: GameState, k: number): Rung {
   const r = rung(k);
@@ -75,7 +75,7 @@ export function rungFor(s: GameState, k: number): Rung {
   if (r.kind === 'goods') {
     const mats = P.base.costMaterials, top = Math.max(1, ...Object.values(s.base.buildings).map(b => b.tier));
     const opts = mats[Math.min(mats.length - 1, top)]!, good = [...opts].sort((a, b) => (s.stock[a] ?? 0) - (s.stock[b] ?? 0))[0]!;
-    const qty = Math.max(1, Math.round(r.amount / (P.base.goodValueWp[(GOODS[good]?.tier ?? 1) - 1] ?? 1)));
+    const qty = Math.max(1, Math.round(r.amount / goodValue(good))); // D-0800: its WP at the one value
     return { ...r, amount: qty, good, text: `${qty} ${good}` };
   }
   return r;

@@ -18,7 +18,7 @@ import { COMMON_SKILLS, GENDERS, GOODS, RACES, RELIC_TYPES, type RelicType, type
 import type { CaptiveOffer, Choice, ContractsCommand, ContractsState, GameEvent, GameState, LoanOffer, Merc, Offer, RelicOffer, SupplyOffer } from '../types';
 import { chance, float, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
-import { activeNodes, activeTier, buildingOutput, homeJobsOf, lessonsOf, ownGoods, resting, slotName, unlockedGoods } from '../base';
+import { activeNodes, activeTier, buildingOutput, goodValue, homeJobsOf, lessonsOf, ownGoods, resting, slotName, unlockedGoods } from '../base';
 import { unitStar, baseLevel, captiveFloorAt, captiveMatches, captivePrice, floorOf, gainSkillXp, holdsCond, lessonWeeks, pensOpen, pitOutput, unknownValue } from '../roster';
 import { starText } from '../text';
 import { OFFICE, loansOf, offerById } from './read';
@@ -78,14 +78,13 @@ export function closedReason(s: GameState): string {
 }
 
 /**
- * A good's value as the Market prices it: the tier's frame (P.base.goodValueWp, 1 / 2 / 4 / 8 WP) x the WP peg. The Market's stall
- * (roster/restockMarket) sells at P.quest.marketMarkup x this, so the Supply is priced on the same frame: computed values
- * (goodValue) run above the frame for 40 of the 71 goods, and a Supply built on them would pay more than the Market charges.
+ * D-0800: a good's value in gold: its value (goodValue, the WP to make it the cheapest way) x the WP peg. The Market's stall
+ * (roster/restockMarket) sells at P.quest.marketMarkup x this, and the Supply is priced on the same value.
  */
-export const frameValue = (g: string): number => (P.base.goodValueWp[(GOODS[g]?.tier ?? 1) - 1] ?? 1) * P.base.wpToGold;
-/** One unit of a good as a Supply pays: supplyMult x its frame value (scaled by the pay factor, held under maxMult), always under the Market's price (marketMarkup x). */
+export const goldValue = (g: string): number => goodValue(g) * P.base.wpToGold;
+/** One unit of a good as a Supply pays: supplyMult x its value in gold (scaled by the pay factor, held under maxMult), always under the Market's price (marketMarkup x). */
 export function supplyUnit(g: string, factor: number): number {
-  const c = P.contracts, value = frameValue(g);
+  const c = P.contracts, value = goldValue(g);
   return Math.min(value * Math.min(c.maxMult, c.supplyMult * factor), value * P.quest.marketMarkup * 0.95);
 }
 /** A relic buyer's fixed price at the ask: relicMult x the Market floor at that star and level (scaled, held under maxMult x). */
@@ -137,7 +136,7 @@ function dealSupply(s: GameState, factor: number): SupplyOffer {
   const all = [...new Set([...made, ...held, ...ownGoods(s)])].filter(g => GOODS[g]).sort();
   const low = Math.min(...all.map(g => GOODS[g]!.tier)), goods = all.filter(g => GOODS[g]!.tier <= Math.max(row.goodTier, low)); // the base's lowest tier when it holds nothing that low
   const good = pick(s.rng, goods), wp = row.supplyWp[0] + float(s.rng) * (row.supplyWp[1] - row.supplyWp[0]);
-  const qty = Math.max(1, Math.round(wp / (frameValue(good) / P.base.wpToGold))), price = Math.round(qty * supplyUnit(good, factor)), client = clientOf(s, id);
+  const qty = Math.max(1, Math.round(wp / goodValue(good))), price = Math.round(qty * supplyUnit(good, factor)), client = clientOf(s, id);
   return { id, kind: 'supply', status: 'open', client, good, qty, price, text: `${client} wants ${qty} ${good} for ${price} gold.` };
 }
 function dealLoan(s: GameState, factor: number): LoanOffer {

@@ -5,7 +5,7 @@ import { choices, newGame, P, step } from '../src/engine';
 import { autoPick, setProfile } from '../src/cli/policy';
 import { BUILDINGS, GOODS, JOBS, RESEARCH_NODES } from '../src/engine/data';
 import { buildCost, evictUnit, lessonFor, makeBuilding, runHomeWork, treeOf } from '../src/engine/base';
-import { OFFICE, awayIds, boardSize, closedReason, dealBoard, frameValue, loanCandidates, loanedOut, payFactor, payRule, relicPrice, resolveContracts, supplyUnit } from '../src/engine/contracts';
+import { OFFICE, awayIds, boardSize, closedReason, dealBoard, goldValue, loanCandidates, loanedOut, payFactor, payRule, relicPrice, resolveContracts, supplyUnit } from '../src/engine/contracts';
 import { baseLevel, unknownValue } from '../src/engine/roster';
 import { resolveWeek, startNextWeek, weekPlan } from '../src/engine/week';
 import { renderScreen } from '../src/cli/screen';
@@ -142,7 +142,7 @@ describe('D-0405: the weekly board', () => {
     expect(gold(huge)).toBeGreaterThanOrEqual(gold(staffed));
     // unstaffed or maxed, no Supply reaches the Market's price
     for (const x of [base, huge]) for (const o of x.contracts.offers) if (o.kind === 'supply') {
-      expect(o.price / o.qty).toBeLessThan(P.quest.marketMarkup * P.base.goodValueWp[GOODS[o.good]!.tier - 1]! * P.base.wpToGold);
+      expect(o.price / o.qty).toBeLessThan(P.quest.marketMarkup * goldValue(o.good)); // D-0800: the Market's price on the one value
     }
   });
 
@@ -213,7 +213,7 @@ describe('D-0405: the weekly board', () => {
     const { s } = office();
     for (const g of Object.keys(GOODS)) for (const out of [1, 5, 500]) {
       s.base.output[OFFICE] = out;
-      const unit = supplyUnit(g, payFactor(s)), value = frameValue(g), market = P.quest.marketMarkup * P.base.goodValueWp[GOODS[g]!.tier - 1]! * P.base.wpToGold;
+      const unit = supplyUnit(g, payFactor(s)), value = goldValue(g), market = P.quest.marketMarkup * goldValue(g);
       expect(unit, `${g} at output ${out}`).toBeGreaterThan(value);
       expect(unit, `${g} at output ${out}`).toBeLessThan(market);
     }

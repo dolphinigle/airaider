@@ -30,7 +30,7 @@ import {
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
-import { itemDrawShare, needItems, openSlots, seedGold, servedItems, unlockedGoods } from '../engine/base';
+import { itemDrawShare, needItems, openSlots, seedGold, servedItems, toggleUnits, unlockedGoods } from '../engine/base';
 
 // ------------------------------------------------------------ the policy's own knobs (a player's habits, not game rules)
 
@@ -227,21 +227,21 @@ function foodDraws(s: GameState): Map<string, number> {
   return out;
 }
 /**
- * D-0639: the goods the switched-on output toggles eat a week at last week's work (week.ts's draw: toggleInputShare x work x
- * toggleMod x efficiency / the good's value), so a player keeps making what its toggles run on (a toggle out of stock drew nothing last week).
+ * D-0639: the goods the switched-on output toggles eat a week at last week's charged work (week.ts's draw, toggleUnits on toggleWork,
+ * D-0800), so a player keeps making what its toggles run on (a toggle out of stock drew nothing last week).
  */
 const TOGGLE_DRAWS = new WeakMap<GameState, Map<string, number>>();
 function toggleDraws(s: GameState): Map<string, number> {
   return memo(TOGGLE_DRAWS, s, () => {
     const out = new Map<string, number>();
     for (const [name, b] of Object.entries(s.base.buildings)) {
-      const work = s.base.wp[name]?.work ?? 0;
+      const work = s.base.wp[name]?.toggleWork ?? 0;
       if (work <= 0) continue;
       const act = activeNodes(s, b);
       for (const n of treeOf(name)) {
         if (n.kind !== 'toggle' || n.item || !n.consumes?.length || !act[n.id] || !b.toggles[n.id]) continue;
         const g = n.consumes.find(x => (s.stock[x] ?? 0) > 0) ?? n.consumes[0]!;
-        out.set(g, (out.get(g) ?? 0) + (P.base.toggleInputShare * work * P.base.toggleMod * b.eff) / goodValue(g));
+        out.set(g, (out.get(g) ?? 0) + toggleUnits(b, g, work));
       }
     }
     return out;
@@ -1234,14 +1234,14 @@ function accessAct(s: GameState): Act | null {
  */
 function toggleAct(s: GameState): Act | null {
   for (const [name, b] of Object.entries(s.base.buildings)) {
-    const work = s.base.wp[name]?.work ?? 0, act = activeNodes(s, b);
+    const work = s.base.wp[name]?.toggleWork ?? 0, act = activeNodes(s, b);
     for (const n of treeOf(name)) {
       if (n.kind === 'toggle' && n.item && act[n.id]) { const a = itemToggleAct(s, name, b, n); if (a) return a; continue; }
       if (n.kind !== 'toggle' || n.item || !n.consumes?.length || !act[n.id]) continue;
       const on = b.toggles[n.id] !== false;
       const covered = n.consumes.some(g => {
         const f = s.base.flows[g], other = Math.max((f?.used ?? 0) - (f?.drawn ?? 0), rationDraws(s).get(g)?.draw ?? 0);
-        const own = (P.base.toggleInputShare * work * P.base.toggleMod * b.eff) / goodValue(g);
+        const own = toggleUnits(b, g, work);
         return (s.stock[g] ?? 0) >= HABITS.urgentWeeks * other + own;
       });
       if (on === covered) continue;
@@ -1840,7 +1840,7 @@ function rawCandidates(s: GameState): Candidate[] {
 }
 /** D-0427: the forge's pull on the Smithy (none for a player who ignores the forge, BT-011: it still builds the Smithy for its goods). */
 const forgeWant = (): number => (HABITS.ignoreOptional ? 0 : HABITS.forgeWant);
-const goodValueOf = (g: string): number => (GOODS[g] ? P.base.goodValueWp[GOODS[g]!.tier - 1] ?? 1 : 1);
+const goodValueOf = goodValue; // D-0800: materials at the one value the engine pays them at
 
 /** The goal: the top-scored purchase, affordable or not (the bench's "next wanted purchase"). */
 export function wantedGoal(s: GameState): Candidate | null {
