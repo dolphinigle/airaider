@@ -214,7 +214,7 @@ describe('D-0450: the floor', () => {
     expect(needNotes(s, 'Entertainment')[0]).toMatch(/no ration/);
     expect(needNotes(s, 'Medicine').some(x => /NO MEDICINE/.test(x))).toBe(false);
     for (const g of MEDICINE_GOODS) s.stock[g] = 0;
-    expect(needNotes(s, 'Medicine')).toContain('NO MEDICINE: the wounded stay wounded (D-0451)');
+    expect(needNotes(s, 'Medicine')).toContain('NO MEDICINE: the wounded stay wounded');
     staffedMessHall(s);
     expect(needNotes(s, 'Food')).toEqual([`${P.food.leaveAt} short weeks in a row and a merc leaves`]);
   });

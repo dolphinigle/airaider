@@ -343,7 +343,7 @@ export function accessLock(s: GameState, unit: string, good: string): string | n
   const off = s.base.noAccess[unit] ?? [];
   for (const need of BASIC_NEEDS) {
     const goods = rationGoods(s, need);
-    if ((goods.includes(good) || RATION_GOOD[need] === good) && !goods.some(g => g !== good && !off.includes(g))) return `${good} is ${m.name}'s last ${need} good: a basic need stays on (D-0450)`;
+    if ((goods.includes(good) || RATION_GOOD[need] === good) && !goods.some(g => g !== good && !off.includes(g))) return `${good} is ${m.name}'s last ${need} good: a basic need stays on`;
   }
   return null;
 }

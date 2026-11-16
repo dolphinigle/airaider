@@ -12,7 +12,7 @@ import { ATTRS, JOBS, MOVES, typeLabel, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, 
 import {
   P, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
-  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, healFee, healFeeText, equipOpen, equipOpensAt, type StarUpRow,
+  tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, attackOf, improvisedText, healFee, healFeeText, equipOpen, equipOpensAt, relicSlotState, type StarUpRow,
 } from '../../engine/index';
 import { MOD } from '../../ai/prompts/common';
 import { CLASS_IMG, SKILL_ICON, TYPE_ICON, byId, mercFace, mercImg, mercPlay, pct, r1, type Act, type Mood, type Pose } from '../look';
@@ -282,7 +282,8 @@ function Traits({ s, m }: { s: GameState; m: Merc }) {
   );
 }
 
-/** A room (cell) socket; a closed one locked with the asked Type's picture and 🔒, the reason in the tip. */
+/** A room (cell) socket; a closed one locked with the asked Type's picture and 🔒, what opens it written beside it (relicSlotState). */
+const upFirst = (x: string): string => x.charAt(0).toUpperCase() + x.slice(1);
 function RoomSocket({ s, cs, send, m }: Cs & { m: Merc }) {
   const housing = s.base.buildings[m.thrall ? 'Captive Quarters' : 'Dormitory'], ri = housing?.rooms.findIndex(r => r.occupant === m.id) ?? -1;
   const where = m.thrall ? 'Captive Quarters' : 'Dormitory';
@@ -295,6 +296,7 @@ function RoomSocket({ s, cs, send, m }: Cs & { m: Merc }) {
       <Slot state="locked" size="sm" label={`${m.thrall ? 'Cell' : 'Room'} relic slot`} tip={[`${m.thrall ? 'Cell' : 'Room'} relic slot`, `Unlocks with a ${where} upgrade`, ask.length ? `takes ${ask.map(t => `${TYPE_GLYPH[t] ?? ''} ${t}`).join(' or ')}` : null]}>
         <TypeIcon type={ask[0]} className="k-slot-pic" />
       </Slot>
+      <span className="note" data-testid="room-relic-locked">🔒 {upFirst(relicSlotState(s, slot.kind === 'cell' ? 'cell' : 'room').state.replace(/^open with/, 'opens with'))}</span>
     </span>
   );
 }

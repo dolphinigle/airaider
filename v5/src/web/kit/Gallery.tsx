@@ -115,7 +115,7 @@ export function Gallery() {
           <Row cap="up"><Delta from={SAMPLE.delta.from} to={SAMPLE.delta.to + bump} unit="◆" /></Row>
           <Row cap="down"><Delta from={SAMPLE.deltaDown.from} to={SAMPLE.deltaDown.to} unit="🍞" /></Row>
           <Row cap="same"><Delta from={SAMPLE.deltaSame.from} to={SAMPLE.deltaSame.to} /></Row>
-          <Row cap="Morale now → after (D-0542)"><Chip size="sm" icon="🙂" tone="morale" n={<MoraleArrow now={4.2} after={5.1} />} tip={['Morale rises']} /><Chip size="sm" icon="🙂" tone="morale" n={<MoraleArrow now={6} after={4.8} />} tip={['Morale falls']} /><Chip size="sm" icon="⛓" tone="terror" n={<MoraleArrow now={3} after={3.04} />} tip={['Terror holds']} /></Row>
+          <Row cap="Morale now → after"><Chip size="sm" icon="🙂" tone="morale" n={<MoraleArrow now={4.2} after={5.1} />} tip={['Morale rises']} /><Chip size="sm" icon="🙂" tone="morale" n={<MoraleArrow now={6} after={4.8} />} tip={['Morale falls']} /><Chip size="sm" icon="⛓" tone="terror" n={<MoraleArrow now={3} after={3.04} />} tip={['Terror holds']} /></Row>
         </>}</Sec>
 
         <Sec title="Gauge">{() => <>

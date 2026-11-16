@@ -13,8 +13,8 @@ import type { Choice, ForgeDraft, GameEvent, GameState, Lean, LeanResult, Materi
 import { err, idNum, newId, round1, tally } from '../util';
 import { forgeRequest, materialLead, materialName, relicName, starText, ticketLine } from '../text';
 import { baseLevel, climbStar, levelStarCap } from './index';
-import { STRENGTH_WORD, ticketShown, dealMaterialLeans, leanChance, leanResultsText, rollCurve, rollLeans } from './tickets';
-import { FORGE_NODE, activeNodes, equipOpen, equipOpensAt, fitLines, openSlots, relicIn, relicSlotsOpen, slotAsk, slotName, treeOf } from '../base';
+import { STAR_NUM, STRENGTH_WORD, ticketFlavor, dealMaterialLeans, leanChance, leanResultsText, rollCurve, rollLeans } from './tickets';
+import { FORGE_NODE, activeNodes, equipOpen, equipOpensAt, fitLines, openSlots, relicIn, relicNodeReady, relicSlotsOpen, slotAsk, slotName, treeOf } from '../base';
 import { BUILDING_NAMES_DATA, RELIC_NAME } from '../data/names';
 import { pensOpen } from './captives';
 
@@ -24,36 +24,77 @@ import { pensOpen } from './captives';
  *  the Smithy's tier-1 Relic forge upgrade is bought and running (was: once the Smithy is built, D-0427); it needs no worker. */
 export const forgeOpen = (s: GameState): boolean => { const b = s.base.buildings.Smithy; return !!b && (activeNodes(s, b)[FORGE_NODE] ?? 0) > 0; };
 
+/** The kinds of relic slot, in the order the guide lists them. */
+export type SlotKindName = 'equip' | 'room' | 'building' | 'cell';
+const SLOT_KIND_LABEL: Record<SlotKindName, string> = {
+  equip: "Each merc's own relic slot", room: 'Dormitory room slots', building: 'Building slots', cell: 'Captive Quarters cell slots',
+};
+
 /**
- * D-0798, D-0799: where a relic goes, in plain words for both UIs (the forge's notice and its reveal, the merc card): each kind of
- * slot, open now or what opens it, named as the screens name it (rules' slotOpen is the truth these lines follow).
+ * D-0798, D-0799: one kind of relic slot as it stands now, in plain words for both UIs: open, bought but dark, on offer now (and
+ * where), or what opens it. `open` is rules' slotOpen for that kind (the truth these words follow).
+ */
+export function relicSlotState(s: GameState, kind: SlotKindName): { open: boolean; label: string; state: string } {
+  const names = BUILDING_NAMES_DATA, label = SLOT_KIND_LABEL[kind];
+  if (kind === 'equip') return equipOpen(s)
+    ? { open: true, label, state: 'open' }
+    : { open: false, label, state: `opens with the Prestige prize at ${equipOpensAt()} Prestige held (the first relic prize)` };
+  if (kind === 'building') {
+    if (relicSlotsOpen(s)) return { open: true, label, state: 'open' };
+    if (s.base.relicSlots) return { open: false, label, state: `the ${RELIC_NAME.name} research is bought but switched off (turn it on under Prestige in use)` };
+    if (relicNodeReady(s)) return { open: false, label, state: `on offer now: the ${RELIC_NAME.name} research, on the Research screen` };
+    return { open: false, label, state: `open with the ${RELIC_NAME.name} research, offered once any building reaches tier 2` };
+  }
+  const name = kind === 'room' ? 'Dormitory' : 'Captive Quarters', b = s.base.buildings[name];
+  const n = treeOf(name).find(x => x.kind === 'relic'), t = n?.tier ?? 2, step = names[name]?.steps[t - 2]?.name;
+  const item = names[name]?.items?.[n?.label ?? ''] ?? n?.label ?? 'relic', its = `the ${name}${name.endsWith('s') ? "'" : "'s"} ${item} upgrade`;
+  if (b && (activeNodes(s, b)[n?.id ?? 'relic'] ?? 0) > 0) return { open: true, label, state: 'open' };
+  if (b && n && (b.nodes[n.id] ?? 0) > 0) return { open: false, label, state: `${item} is bought but dark this week (short of Prestige)` };
+  if (b && b.tier >= t) return { open: false, label, state: `on offer now: ${its}, on the ${name}'s Upgrades` };
+  if (!b) return { open: false, label, state: `build the ${name}, then buy its ${item} upgrade (from its ${step ? `${step} step, ` : ''}tier ${t})` };
+  return { open: false, label, state: `open with ${its} (from its ${step ? `${step} step, ` : ''}tier ${t})` };
+}
+
+/**
+ * D-0798, D-0799: where a relic goes, in plain words for both UIs (the forge's notice and its reveal): each kind of slot as it
+ * stands now (relicSlotState).
  */
 export function relicSlotGuide(s: GameState): string[] {
-  const names = BUILDING_NAMES_DATA, dorm = s.base.buildings.Dormitory, cq = s.base.buildings['Captive Quarters'];
-  const housing = (b: string): string => {
-    const n = treeOf(b).find(x => x.kind === 'relic'), t = n?.tier ?? 2, step = names[b]?.steps[t - 2]?.name;
-    return `the ${b}${b.endsWith('s') ? "'" : "'s"} ${names[b]?.items?.[n?.label ?? ''] ?? n?.label ?? 'relic'} upgrade (from its ${step ? `${step} step, ` : ''}tier ${t})`;
-  };
-  const lit = (b: typeof dorm): boolean => !!b && (activeNodes(s, b).relic ?? 0) > 0;
-  return [
-    equipOpen(s) ? "Each merc's own relic slot: open now." : `Each merc's own relic slot: opens with the Prestige prize at ${equipOpensAt()} Prestige held (the first relic prize).`,
-    lit(dorm) ? 'Dormitory room slots: open now.' : `Dormitory room slots: open with ${housing('Dormitory')}.`,
-    relicSlotsOpen(s) ? 'Building slots: open now.' : `Building slots: open with the ${RELIC_NAME.name} research (offered once any building reaches tier 2).`,
-    lit(cq) ? 'Captive Quarters cell slots: open now.' : `Captive Quarters cell slots: open with ${housing('Captive Quarters')}.`,
-  ];
+  return (['equip', 'room', 'building', 'cell'] as const).map(k => { const x = relicSlotState(s, k); return `${x.label}: ${x.open ? 'open now' : x.state}.`; });
 }
+
+/**
+ * D-0798 item 4: a Material's next step, for both UIs (a held Material, a waiting Material Unknown, the notice): the forge when a
+ * Material is held and the forge is open, the Unknowns while only a Material Unknown waits, the Smithy's Relic Forge upgrade while
+ * the forge is shut. `cli` is the text UI's way there. Null when there is no Material and no Material Unknown.
+ */
+export interface ForgeStep { go: 'forge' | 'unknowns' | 'research'; text: string; button: string; cli: string }
+export function forgeStep(s: GameState): ForgeStep | null {
+  const ro = s.roster, waiting = ro.tickets.some(t => t.kind === 'material');
+  if (!ro.materials.length && !waiting) return null;
+  if (!forgeOpen(s)) return s.base.buildings.Smithy
+    ? { go: 'research', text: "Materials become relics once the Smithy's Relic Forge upgrade is bought.", button: 'Relic Forge upgrade ▸', cli: 'show research Smithy' }
+    : { go: 'research', text: 'Materials become relics once the Smithy is built and its Relic Forge upgrade bought.', button: 'Smithy on Research ▸', cli: 'show research Smithy' };
+  if (ro.materials.length) return { go: 'forge', text: "Materials become relics at the Smithy's forge.", button: 'To the forge ▸', cli: 'from the base: forge' };
+  return { go: 'unknowns', text: 'A Material Unknown waits: identify it on the Unknowns screen, then forge it.', button: 'Identify it ▸', cli: 'from the base: unknowns' };
+}
+
+/** A ticket in plain words for a notice: its flavor and its star, no lean chips ("a dented crate (1★, Lv 6)"). */
+const plainTicket = (t: Ticket): string => `${ticketFlavor(t)} (${STAR_NUM(t.star)}, Lv ${t.level})`;
 
 /** D-0798: the notice when the relic forge opens (the Relic forge upgrade bought): what it is, the Material that came with it, how to forge, where relics go. */
 export function forgeNotice(s: GameState, got: readonly Ticket[]): Extract<GameEvent, { t: 'notice' }> {
-  const title = 'The Relic Forge is open';
+  const title = 'The Relic Forge is open', next = forgeStep(s);
   const lines = [
     'The Smithy now forges relics: a Material becomes a relic, for gold, at once and with no worker.',
-    ...got.map(t => `A Material arrived with it: ${ticketShown(t)} (Lv ${t.level}). Identify it on the Unknowns screen, then forge it.`),
+    ...got.map(t => `A Material arrived with it: ${plainTicket(t)}. Identify it on the Unknowns screen, then forge it.`),
     'To forge: open the forge at the Smithy, pick a Material, then its Type; a Skill quality is up to you.',
     'More Materials are rare: quests drop them now and then, and the Market sometimes has one.',
     'Where a relic goes:', ...relicSlotGuide(s).map(l => `  ${l}`),
   ];
-  return { t: 'notice', id: 'forge', title, lines, go: 'forge', text: [`*** ${title.toUpperCase()} ***`, ...lines.map(l => `  ${l}`), '  (Open it from the base: forge.)'].join('\n') };
+  const go = next?.go === 'research' ? null : next?.go ?? 'forge';
+  const how = go === 'unknowns' ? '  (Identify it from the base: unknowns.)' : '  (Open it from the base: forge.)';
+  return { t: 'notice', id: 'forge', title, lines, go, text: [`*** ${title.toUpperCase()} ***`, ...lines.map(l => `  ${l}`), how].join('\n') };
 }
 
 /**
@@ -347,11 +388,11 @@ export function askedBy(s: GameState, type: RelicType): { open: number; all: num
 
 /** D-0427 (forge.md): the forge screen's text, for both UIs: the Materials, the picks so far, who lends the skill, the costs, and why it cannot forge. */
 export function forgeLines(s: GameState): string[] {
-  const ro = s.roster, out = ['The forge (D-0427): pick a Material, its Type first, then optionally the Skill quality and its stars. Picks always land and cost Craftsmanship; the result is drawn around the expected value.'];
-  if (!forgeOpen(s)) return [...out, s.base.buildings.Smithy ? "Buy the Smithy's Relic Forge upgrade to forge." : "Build the Smithy, then buy its Relic Forge upgrade to forge."];
+  const ro = s.roster, out = ['The forge: pick a Material, its Type first, then optionally the Skill quality and its stars. Picks always land and cost Craftsmanship; the result is drawn around the expected value.'];
+  if (!forgeOpen(s)) return [...out, s.base.buildings.Smithy ? "Buy the Smithy's Relic Forge upgrade to forge (show research Smithy)." : "Build the Smithy, then buy its Relic Forge upgrade to forge (show research Smithy)."];
   out.push(`Materials (${ro.materials.length}):`, ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${materialSummary(g)})`));
   const waiting = ro.tickets.filter(t => t.kind === 'material').length;
-  if (waiting) out.push(`  ${waiting} Material Unknown${waiting === 1 ? '' : 's'} waiting: identify ${waiting === 1 ? 'it' : 'them'} on the Unknowns screen first.`);
+  if (waiting) out.push(`  ${waiting} Material Unknown${waiting === 1 ? '' : 's'} waiting: identify ${waiting === 1 ? 'it' : 'them'} on the Unknowns screen first (back, then unknowns).`);
   if (!ro.materials.length && !waiting) out.push('  none: Materials drop from quests now and then, and the Market sometimes has one.');
   const last = lastForged(s);
   if (last) { // D-0426 item 5: the reveal, and where the new relic can go (its place choices are listed with the forge's)
