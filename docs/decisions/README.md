@@ -755,4 +755,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0876](D-0876-no-salted-meat.md) | No salted meat; salt stays at tier 3 for cheese | accepted | designer | 2026-11-17 |
 | [D-0877](D-0877-no-good-serves-two-morale-needs-the-five-basics-for-every-unit.md) | No good serves two Morale needs; bread is salted; mercs and thralls share the five tier-1 basics | accepted | designer | 2026-11-17 |
 | [D-0878](D-0878-stone-in-the-discipline-s-tier-2.md) | The Discipline's tier 2 adds stone (breaking stone) | accepted | designer | 2026-11-17 |
+| [D-0879](D-0879-the-brawling-cage-uses-cages.md) | The Entertainment need's tier-3 Brawling Cage uses cages | accepted | designer | 2026-11-17 |
 <!-- index:end -->
