@@ -17,14 +17,14 @@ const WORD: Record<FindKind, string> = { recruit: 'recruit', captive: 'captive',
 /** A star as a number for a headline and a rung's prize ("4★", "3½★"; the screens' ★★★★ rows stay for lists). */
 export const starNum = (n: number): string => `${Math.floor(n)}${n % 1 ? '½' : ''}★`;
 
-/** A rare Unknown (D-0426 item 4): every material one, a recruit or captive whose star (computed from its leans, D-0466) is P.finds.ticketStar or more. */
-export const rareTicket = (t: Pick<Ticket, 'kind' | 'star'>): boolean => t.kind === 'material' || t.star >= P.finds.ticketStar;
-/** A rare reveal (D-0426 item 4): every Material and relic, a recruit or captive whose best skill star (D-0464's readout) is P.finds.revealStar or more. */
-export const rareReveal = (kind: FindKind, star: number): boolean => kind === 'material' || kind === 'relic' || star >= P.finds.revealStar;
+/** A rare Unknown (D-0426 item 4): one whose star (a unit's computed from its leans, D-0466; a Material's base star) is P.finds.ticketStar or more. D-0808: a Material is no longer rare by its kind (one every few weeks). */
+export const rareTicket = (t: Pick<Ticket, 'kind' | 'star'>): boolean => t.star >= P.finds.ticketStar;
+/** A rare reveal (D-0426 item 4): every relic, a Material, recruit or captive whose best skill star (D-0464's readout) is P.finds.revealStar or more. */
+export const rareReveal = (kind: FindKind, star: number): boolean => kind === 'relic' || star >= P.finds.revealStar; // D-0808: a Material by its star, as a unit
 
-/** The engine's headline for a find: "A rare find: a material Unknown!", "A 3½★ recruit!", "A Prestige prize: a 3★ relic!". */
+/** The engine's headline for a find: "A rare find: a 2★ Material Unknown!", "A 3½★ recruit!", "A Prestige prize: a 3★ relic!". */
 export function findHeadline(at: FindAt, kind: FindKind, star: number): string {
-  if (at === 'drop') return `A rare find: ${kind === 'material' ? 'a material Unknown' : `a ${starNum(star)} ${kind} Unknown`}!`;
+  if (at === 'drop') return `A rare find: a ${starNum(star)} ${kind === 'material' ? 'Material' : kind} Unknown!`;
   if (at === 'prize') return `A Prestige prize: a ${starNum(star)} ${kind === 'relic' ? 'relic' : `${kind} Unknown`}!`;
   return `A ${starNum(star)} ${WORD[kind]}!`;
 }
