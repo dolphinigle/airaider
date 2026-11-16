@@ -12567,5 +12567,6583 @@
   },
   "syncPrice": 0.03537,
   "cost": 0.01769
+ },
+ {
+  "at": "2026-11-16T16:10:33.350Z",
+  "run": "full",
+  "tag": "northerner-woman__beast-form-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb29c9304081908a4155a7353a6e98",
+  "usage": {
+   "input_tokens": 3731,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1875
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4109
+  },
+  "syncPrice": 0.03556,
+  "cost": 0.01778
+ },
+ {
+  "at": "2026-11-16T16:34:38.519Z",
+  "run": "full",
+  "tag": "westerner-man__crossbow-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3726,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1870
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4104
+  },
+  "syncPrice": 0.03554,
+  "cost": 0.01777
+ },
+ {
+  "at": "2026-11-16T16:34:38.543Z",
+  "run": "full",
+  "tag": "westerner-man__throwing-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3714,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1858
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4092
+  },
+  "syncPrice": 0.03548,
+  "cost": 0.01774
+ },
+ {
+  "at": "2026-11-16T16:34:38.563Z",
+  "run": "full",
+  "tag": "westerner-man__firearm-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3738,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1882
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4116
+  },
+  "syncPrice": 0.0356,
+  "cost": 0.0178
+ },
+ {
+  "at": "2026-11-16T16:34:38.588Z",
+  "run": "full",
+  "tag": "westerner-man__unorthodox-ranged-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3669,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1813
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4047
+  },
+  "syncPrice": 0.03525,
+  "cost": 0.01763
+ },
+ {
+  "at": "2026-11-16T16:34:38.608Z",
+  "run": "full",
+  "tag": "westerner-man__fire-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3692,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1836
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4070
+  },
+  "syncPrice": 0.03537,
+  "cost": 0.01768
+ },
+ {
+  "at": "2026-11-16T16:34:38.631Z",
+  "run": "full",
+  "tag": "westerner-man__frost-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3730,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1874
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4108
+  },
+  "syncPrice": 0.03556,
+  "cost": 0.01778
+ },
+ {
+  "at": "2026-11-16T16:34:38.661Z",
+  "run": "full",
+  "tag": "westerner-man__lightning-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3668,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1812
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4046
+  },
+  "syncPrice": 0.03525,
+  "cost": 0.01762
+ },
+ {
+  "at": "2026-11-16T16:34:38.691Z",
+  "run": "full",
+  "tag": "westerner-man__dark-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3709,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1853
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4087
+  },
+  "syncPrice": 0.03545,
+  "cost": 0.01773
+ },
+ {
+  "at": "2026-11-16T16:34:38.716Z",
+  "run": "full",
+  "tag": "westerner-man__elemental-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3714,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1858
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4092
+  },
+  "syncPrice": 0.03548,
+  "cost": 0.01774
+ },
+ {
+  "at": "2026-11-16T16:34:38.732Z",
+  "run": "full",
+  "tag": "westerner-man__blood-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3696,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1840
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4074
+  },
+  "syncPrice": 0.03539,
+  "cost": 0.01769
+ },
+ {
+  "at": "2026-11-16T16:34:38.749Z",
+  "run": "full",
+  "tag": "westerner-man__unorthodox-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3718,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1862
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4096
+  },
+  "syncPrice": 0.0355,
+  "cost": 0.01775
+ },
+ {
+  "at": "2026-11-16T16:34:38.762Z",
+  "run": "full",
+  "tag": "westerner-man__fae-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3679,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1823
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4057
+  },
+  "syncPrice": 0.0353,
+  "cost": 0.01765
+ },
+ {
+  "at": "2026-11-16T16:34:38.789Z",
+  "run": "full",
+  "tag": "westerner-man__holy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3709,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1853
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4087
+  },
+  "syncPrice": 0.03545,
+  "cost": 0.01773
+ },
+ {
+  "at": "2026-11-16T16:34:38.804Z",
+  "run": "full",
+  "tag": "westerner-man__spirit-nature-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3715,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1859
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4093
+  },
+  "syncPrice": 0.03548,
+  "cost": 0.01774
+ },
+ {
+  "at": "2026-11-16T16:34:38.818Z",
+  "run": "full",
+  "tag": "westerner-man__faith-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3699,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1843
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4077
+  },
+  "syncPrice": 0.0354,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-11-16T16:34:38.831Z",
+  "run": "full",
+  "tag": "westerner-man__draconic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3681,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1825
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4059
+  },
+  "syncPrice": 0.03531,
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:34:38.843Z",
+  "run": "full",
+  "tag": "westerner-man__animal-companion-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3661,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1805
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4039
+  },
+  "syncPrice": 0.03521,
+  "cost": 0.01761
+ },
+ {
+  "at": "2026-11-16T16:34:38.866Z",
+  "run": "full",
+  "tag": "westerner-man__unorthodox-spirit-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3738,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1882
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4116
+  },
+  "syncPrice": 0.0356,
+  "cost": 0.0178
+ },
+ {
+  "at": "2026-11-16T16:34:38.874Z",
+  "run": "full",
+  "tag": "westerner-man__nature-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3651,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1795
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4029
+  },
+  "syncPrice": 0.03516,
+  "cost": 0.01758
+ },
+ {
+  "at": "2026-11-16T16:34:38.880Z",
+  "run": "full",
+  "tag": "westerner-man__athletics-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3662,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1806
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4040
+  },
+  "syncPrice": 0.03522,
+  "cost": 0.01761
+ },
+ {
+  "at": "2026-11-16T16:34:38.899Z",
+  "run": "full",
+  "tag": "westerner-man__mining-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3720,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1864
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4098
+  },
+  "syncPrice": 0.03551,
+  "cost": 0.01775
+ },
+ {
+  "at": "2026-11-16T16:34:38.913Z",
+  "run": "full",
+  "tag": "westerner-man__cooking-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3731,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1875
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4109
+  },
+  "syncPrice": 0.03556,
+  "cost": 0.01778
+ },
+ {
+  "at": "2026-11-16T16:34:38.938Z",
+  "run": "full",
+  "tag": "westerner-man__crafting-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3718,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1862
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4096
+  },
+  "syncPrice": 0.0355,
+  "cost": 0.01775
+ },
+ {
+  "at": "2026-11-16T16:34:38.956Z",
+  "run": "full",
+  "tag": "westerner-man__tailoring-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3701,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1845
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4079
+  },
+  "syncPrice": 0.03541,
+  "cost": 0.01771
+ },
+ {
+  "at": "2026-11-16T16:34:38.978Z",
+  "run": "full",
+  "tag": "westerner-man__survival-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3650,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1794
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4028
+  },
+  "syncPrice": 0.03516,
+  "cost": 0.01758
+ },
+ {
+  "at": "2026-11-16T16:34:38.992Z",
+  "run": "full",
+  "tag": "westerner-man__artistry-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3678,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1822
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4056
+  },
+  "syncPrice": 0.0353,
+  "cost": 0.01765
+ },
+ {
+  "at": "2026-11-16T16:34:39.011Z",
+  "run": "full",
+  "tag": "westerner-man__negotiation-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3618,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1762
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3996
+  },
+  "syncPrice": 0.035,
+  "cost": 0.0175
+ },
+ {
+  "at": "2026-11-16T16:34:39.032Z",
+  "run": "full",
+  "tag": "westerner-man__leadership-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3679,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1823
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4057
+  },
+  "syncPrice": 0.0353,
+  "cost": 0.01765
+ },
+ {
+  "at": "2026-11-16T16:34:39.040Z",
+  "run": "full",
+  "tag": "westerner-man__intimidation-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3665,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1809
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4043
+  },
+  "syncPrice": 0.03523,
+  "cost": 0.01762
+ },
+ {
+  "at": "2026-11-16T16:34:39.048Z",
+  "run": "full",
+  "tag": "westerner-man__lore-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3650,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1794
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4028
+  },
+  "syncPrice": 0.03516,
+  "cost": 0.01758
+ },
+ {
+  "at": "2026-11-16T16:34:39.053Z",
+  "run": "full",
+  "tag": "westerner-man__smithing-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3683,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1827
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4061
+  },
+  "syncPrice": 0.03532,
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:34:39.057Z",
+  "run": "full",
+  "tag": "westerner-man__roguery-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3678,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1822
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4056
+  },
+  "syncPrice": 0.0353,
+  "cost": 0.01765
+ },
+ {
+  "at": "2026-11-16T16:34:39.062Z",
+  "run": "full",
+  "tag": "westerner-man__animal-handling-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3659,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1803
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4037
+  },
+  "syncPrice": 0.0352,
+  "cost": 0.0176
+ },
+ {
+  "at": "2026-11-16T16:34:39.067Z",
+  "run": "full",
+  "tag": "westerner-man__doctor-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3721,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1865
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4099
+  },
+  "syncPrice": 0.03551,
+  "cost": 0.01776
+ },
+ {
+  "at": "2026-11-16T16:34:39.071Z",
+  "run": "full",
+  "tag": "westerner-man__alchemy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3700,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1844
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4078
+  },
+  "syncPrice": 0.03541,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-11-16T16:34:39.082Z",
+  "run": "full",
+  "tag": "westerner-woman__two-handed-heavy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3794,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1938
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4172
+  },
+  "syncPrice": 0.03588,
+  "cost": 0.01794
+ },
+ {
+  "at": "2026-11-16T16:34:39.087Z",
+  "run": "full",
+  "tag": "westerner-woman__two-handed-graceful-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3646,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1790
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4024
+  },
+  "syncPrice": 0.03514,
+  "cost": 0.01757
+ },
+ {
+  "at": "2026-11-16T16:34:39.093Z",
+  "run": "full",
+  "tag": "westerner-woman__polearm-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3651,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1795
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4029
+  },
+  "syncPrice": 0.03516,
+  "cost": 0.01758
+ },
+ {
+  "at": "2026-11-16T16:34:39.100Z",
+  "run": "full",
+  "tag": "westerner-woman__weapon-and-shield-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3732,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1876
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4110
+  },
+  "syncPrice": 0.03557,
+  "cost": 0.01778
+ },
+ {
+  "at": "2026-11-16T16:34:39.106Z",
+  "run": "full",
+  "tag": "westerner-woman__dual-wield-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3757,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1901
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4135
+  },
+  "syncPrice": 0.03569,
+  "cost": 0.01785
+ },
+ {
+  "at": "2026-11-16T16:34:39.112Z",
+  "run": "full",
+  "tag": "westerner-woman__single-weapon-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3675,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1819
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4053
+  },
+  "syncPrice": 0.03528,
+  "cost": 0.01764
+ },
+ {
+  "at": "2026-11-16T16:34:39.126Z",
+  "run": "full",
+  "tag": "westerner-woman__unarmed-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3686,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1830
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4064
+  },
+  "syncPrice": 0.03534,
+  "cost": 0.01767
+ },
+ {
+  "at": "2026-11-16T16:34:39.146Z",
+  "run": "full",
+  "tag": "westerner-woman__beast-form-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3726,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1870
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4104
+  },
+  "syncPrice": 0.03554,
+  "cost": 0.01777
+ },
+ {
+  "at": "2026-11-16T16:34:39.157Z",
+  "run": "full",
+  "tag": "westerner-woman__unorthodox-melee-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3721,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1865
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4099
+  },
+  "syncPrice": 0.03551,
+  "cost": 0.01776
+ },
+ {
+  "at": "2026-11-16T16:34:39.167Z",
+  "run": "full",
+  "tag": "westerner-woman__bow-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3641,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1785
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4019
+  },
+  "syncPrice": 0.03511,
+  "cost": 0.01756
+ },
+ {
+  "at": "2026-11-16T16:34:39.182Z",
+  "run": "full",
+  "tag": "westerner-woman__crossbow-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3687,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1831
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4065
+  },
+  "syncPrice": 0.03534,
+  "cost": 0.01767
+ },
+ {
+  "at": "2026-11-16T16:34:39.201Z",
+  "run": "full",
+  "tag": "westerner-woman__throwing-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3693,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1837
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4071
+  },
+  "syncPrice": 0.03537,
+  "cost": 0.01769
+ },
+ {
+  "at": "2026-11-16T16:34:39.221Z",
+  "run": "full",
+  "tag": "westerner-woman__firearm-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3693,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1837
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4071
+  },
+  "syncPrice": 0.03537,
+  "cost": 0.01769
+ },
+ {
+  "at": "2026-11-16T16:34:39.229Z",
+  "run": "full",
+  "tag": "westerner-woman__unorthodox-ranged-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3692,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1836
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4070
+  },
+  "syncPrice": 0.03537,
+  "cost": 0.01768
+ },
+ {
+  "at": "2026-11-16T16:34:39.249Z",
+  "run": "full",
+  "tag": "westerner-woman__fire-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3739,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1883
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4117
+  },
+  "syncPrice": 0.0356,
+  "cost": 0.0178
+ },
+ {
+  "at": "2026-11-16T16:34:39.265Z",
+  "run": "full",
+  "tag": "westerner-woman__frost-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3681,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1825
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4059
+  },
+  "syncPrice": 0.03531,
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:34:39.276Z",
+  "run": "full",
+  "tag": "westerner-woman__lightning-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3698,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1842
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4076
+  },
+  "syncPrice": 0.0354,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-11-16T16:34:39.295Z",
+  "run": "full",
+  "tag": "westerner-woman__dark-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3677,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1821
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4055
+  },
+  "syncPrice": 0.03529,
+  "cost": 0.01765
+ },
+ {
+  "at": "2026-11-16T16:34:39.318Z",
+  "run": "full",
+  "tag": "westerner-woman__elemental-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3713,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1857
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4091
+  },
+  "syncPrice": 0.03547,
+  "cost": 0.01774
+ },
+ {
+  "at": "2026-11-16T16:34:39.328Z",
+  "run": "full",
+  "tag": "westerner-woman__blood-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3734,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1878
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4112
+  },
+  "syncPrice": 0.03558,
+  "cost": 0.01779
+ },
+ {
+  "at": "2026-11-16T16:34:39.335Z",
+  "run": "full",
+  "tag": "westerner-woman__unorthodox-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3676,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1820
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4054
+  },
+  "syncPrice": 0.03529,
+  "cost": 0.01764
+ },
+ {
+  "at": "2026-11-16T16:34:39.341Z",
+  "run": "full",
+  "tag": "westerner-woman__fae-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3629,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1773
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4007
+  },
+  "syncPrice": 0.03505,
+  "cost": 0.01753
+ },
+ {
+  "at": "2026-11-16T16:34:39.349Z",
+  "run": "full",
+  "tag": "westerner-woman__holy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3704,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1848
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4082
+  },
+  "syncPrice": 0.03543,
+  "cost": 0.01771
+ },
+ {
+  "at": "2026-11-16T16:34:39.364Z",
+  "run": "full",
+  "tag": "westerner-woman__spirit-nature-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3735,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1879
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4113
+  },
+  "syncPrice": 0.03558,
+  "cost": 0.01779
+ },
+ {
+  "at": "2026-11-16T16:34:39.370Z",
+  "run": "full",
+  "tag": "westerner-woman__faith-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3726,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1870
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4104
+  },
+  "syncPrice": 0.03554,
+  "cost": 0.01777
+ },
+ {
+  "at": "2026-11-16T16:34:39.384Z",
+  "run": "full",
+  "tag": "westerner-woman__draconic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3735,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1879
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4113
+  },
+  "syncPrice": 0.03558,
+  "cost": 0.01779
+ },
+ {
+  "at": "2026-11-16T16:34:39.404Z",
+  "run": "full",
+  "tag": "westerner-woman__animal-companion-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3715,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1859
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4093
+  },
+  "syncPrice": 0.03548,
+  "cost": 0.01774
+ },
+ {
+  "at": "2026-11-16T16:34:39.424Z",
+  "run": "full",
+  "tag": "westerner-woman__unorthodox-spirit-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3703,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1847
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4081
+  },
+  "syncPrice": 0.03542,
+  "cost": 0.01771
+ },
+ {
+  "at": "2026-11-16T16:34:39.449Z",
+  "run": "full",
+  "tag": "westerner-woman__nature-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3691,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1835
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4069
+  },
+  "syncPrice": 0.03536,
+  "cost": 0.01768
+ },
+ {
+  "at": "2026-11-16T16:34:39.465Z",
+  "run": "full",
+  "tag": "westerner-woman__athletics-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3690,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1834
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4068
+  },
+  "syncPrice": 0.03536,
+  "cost": 0.01768
+ },
+ {
+  "at": "2026-11-16T16:34:39.478Z",
+  "run": "full",
+  "tag": "westerner-woman__mining-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3684,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1828
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4062
+  },
+  "syncPrice": 0.03533,
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:34:39.489Z",
+  "run": "full",
+  "tag": "westerner-woman__cooking-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3722,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1866
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4100
+  },
+  "syncPrice": 0.03552,
+  "cost": 0.01776
+ },
+ {
+  "at": "2026-11-16T16:34:39.514Z",
+  "run": "full",
+  "tag": "westerner-woman__crafting-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3769,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1913
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4147
+  },
+  "syncPrice": 0.03575,
+  "cost": 0.01788
+ },
+ {
+  "at": "2026-11-16T16:34:39.532Z",
+  "run": "full",
+  "tag": "westerner-woman__tailoring-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3664,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1808
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4042
+  },
+  "syncPrice": 0.03523,
+  "cost": 0.01761
+ },
+ {
+  "at": "2026-11-16T16:34:39.556Z",
+  "run": "full",
+  "tag": "westerner-woman__survival-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3678,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1822
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4056
+  },
+  "syncPrice": 0.0353,
+  "cost": 0.01765
+ },
+ {
+  "at": "2026-11-16T16:34:39.567Z",
+  "run": "full",
+  "tag": "westerner-woman__artistry-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3665,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1809
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4043
+  },
+  "syncPrice": 0.03523,
+  "cost": 0.01762
+ },
+ {
+  "at": "2026-11-16T16:34:39.589Z",
+  "run": "full",
+  "tag": "westerner-woman__negotiation-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3698,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1842
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4076
+  },
+  "syncPrice": 0.0354,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-11-16T16:34:39.610Z",
+  "run": "full",
+  "tag": "westerner-woman__leadership-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3731,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1875
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4109
+  },
+  "syncPrice": 0.03556,
+  "cost": 0.01778
+ },
+ {
+  "at": "2026-11-16T16:34:39.628Z",
+  "run": "full",
+  "tag": "westerner-woman__intimidation-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3723,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1867
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4101
+  },
+  "syncPrice": 0.03552,
+  "cost": 0.01776
+ },
+ {
+  "at": "2026-11-16T16:34:39.643Z",
+  "run": "full",
+  "tag": "westerner-woman__lore-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3632,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1776
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4010
+  },
+  "syncPrice": 0.03507,
+  "cost": 0.01753
+ },
+ {
+  "at": "2026-11-16T16:34:39.664Z",
+  "run": "full",
+  "tag": "westerner-woman__smithing-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3675,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1819
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4053
+  },
+  "syncPrice": 0.03528,
+  "cost": 0.01764
+ },
+ {
+  "at": "2026-11-16T16:34:39.682Z",
+  "run": "full",
+  "tag": "westerner-woman__roguery-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3679,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1823
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4057
+  },
+  "syncPrice": 0.0353,
+  "cost": 0.01765
+ },
+ {
+  "at": "2026-11-16T16:34:39.700Z",
+  "run": "full",
+  "tag": "westerner-woman__animal-handling-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3725,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1869
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4103
+  },
+  "syncPrice": 0.03553,
+  "cost": 0.01777
+ },
+ {
+  "at": "2026-11-16T16:34:39.718Z",
+  "run": "full",
+  "tag": "westerner-woman__doctor-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3652,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1796
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4030
+  },
+  "syncPrice": 0.03517,
+  "cost": 0.01758
+ },
+ {
+  "at": "2026-11-16T16:34:39.737Z",
+  "run": "full",
+  "tag": "westerner-woman__alchemy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3696,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1840
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4074
+  },
+  "syncPrice": 0.03539,
+  "cost": 0.01769
+ },
+ {
+  "at": "2026-11-16T16:34:39.755Z",
+  "run": "full",
+  "tag": "easterner-man__two-handed-heavy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3698,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1842
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4076
+  },
+  "syncPrice": 0.0354,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-11-16T16:34:39.799Z",
+  "run": "full",
+  "tag": "easterner-man__two-handed-graceful-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3714,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1858
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4092
+  },
+  "syncPrice": 0.03548,
+  "cost": 0.01774
+ },
+ {
+  "at": "2026-11-16T16:34:39.815Z",
+  "run": "full",
+  "tag": "easterner-man__polearm-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3679,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1823
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4057
+  },
+  "syncPrice": 0.0353,
+  "cost": 0.01765
+ },
+ {
+  "at": "2026-11-16T16:34:39.821Z",
+  "run": "full",
+  "tag": "easterner-man__weapon-and-shield-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3728,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1872
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4106
+  },
+  "syncPrice": 0.03555,
+  "cost": 0.01777
+ },
+ {
+  "at": "2026-11-16T16:34:39.827Z",
+  "run": "full",
+  "tag": "easterner-man__dual-wield-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3623,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1767
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4001
+  },
+  "syncPrice": 0.03502,
+  "cost": 0.01751
+ },
+ {
+  "at": "2026-11-16T16:34:39.834Z",
+  "run": "full",
+  "tag": "easterner-man__single-weapon-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3630,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1774
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4008
+  },
+  "syncPrice": 0.03506,
+  "cost": 0.01753
+ },
+ {
+  "at": "2026-11-16T16:34:39.839Z",
+  "run": "full",
+  "tag": "easterner-man__unarmed-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3675,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1819
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4053
+  },
+  "syncPrice": 0.03528,
+  "cost": 0.01764
+ },
+ {
+  "at": "2026-11-16T16:34:39.857Z",
+  "run": "full",
+  "tag": "easterner-man__beast-form-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3718,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1862
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4096
+  },
+  "syncPrice": 0.0355,
+  "cost": 0.01775
+ },
+ {
+  "at": "2026-11-16T16:34:39.867Z",
+  "run": "full",
+  "tag": "easterner-man__unorthodox-melee-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3697,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1841
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4075
+  },
+  "syncPrice": 0.03539,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-11-16T16:34:39.878Z",
+  "run": "full",
+  "tag": "easterner-man__bow-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3720,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1864
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4098
+  },
+  "syncPrice": 0.03551,
+  "cost": 0.01775
+ },
+ {
+  "at": "2026-11-16T16:34:39.891Z",
+  "run": "full",
+  "tag": "easterner-man__crossbow-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3704,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1848
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4082
+  },
+  "syncPrice": 0.03543,
+  "cost": 0.01771
+ },
+ {
+  "at": "2026-11-16T16:34:39.900Z",
+  "run": "full",
+  "tag": "easterner-man__firearm-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3668,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1812
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4046
+  },
+  "syncPrice": 0.03525,
+  "cost": 0.01762
+ },
+ {
+  "at": "2026-11-16T16:34:39.911Z",
+  "run": "full",
+  "tag": "easterner-man__unorthodox-ranged-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3653,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1797
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4031
+  },
+  "syncPrice": 0.03517,
+  "cost": 0.01759
+ },
+ {
+  "at": "2026-11-16T16:34:39.927Z",
+  "run": "full",
+  "tag": "easterner-man__fire-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3658,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1802
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4036
+  },
+  "syncPrice": 0.0352,
+  "cost": 0.0176
+ },
+ {
+  "at": "2026-11-16T16:34:39.947Z",
+  "run": "full",
+  "tag": "easterner-man__frost-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3619,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1763
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3997
+  },
+  "syncPrice": 0.035,
+  "cost": 0.0175
+ },
+ {
+  "at": "2026-11-16T16:34:39.968Z",
+  "run": "full",
+  "tag": "easterner-man__lightning-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3678,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1822
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4056
+  },
+  "syncPrice": 0.0353,
+  "cost": 0.01765
+ },
+ {
+  "at": "2026-11-16T16:34:39.980Z",
+  "run": "full",
+  "tag": "easterner-man__dark-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3644,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1788
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4022
+  },
+  "syncPrice": 0.03513,
+  "cost": 0.01756
+ },
+ {
+  "at": "2026-11-16T16:34:39.997Z",
+  "run": "full",
+  "tag": "easterner-man__elemental-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb246f165081908615f34f2bbf5ba6",
+  "usage": {
+   "input_tokens": 3698,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1842
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4076
+  },
+  "syncPrice": 0.0354,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-11-16T16:36:17.716Z",
+  "run": "full",
+  "tag": "southerner-man__mining-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3740,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1884
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4118
+  },
+  "syncPrice": 0.03561,
+  "cost": 0.0178
+ },
+ {
+  "at": "2026-11-16T16:36:17.748Z",
+  "run": "full",
+  "tag": "southerner-man__cooking-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3666,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1810
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4044
+  },
+  "syncPrice": 0.03524,
+  "cost": 0.01762
+ },
+ {
+  "at": "2026-11-16T16:36:17.753Z",
+  "run": "full",
+  "tag": "southerner-man__crafting-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3655,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1799
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4033
+  },
+  "syncPrice": 0.03518,
+  "cost": 0.01759
+ },
+ {
+  "at": "2026-11-16T16:36:17.760Z",
+  "run": "full",
+  "tag": "southerner-man__tailoring-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3652,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1796
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4030
+  },
+  "syncPrice": 0.03517,
+  "cost": 0.01758
+ },
+ {
+  "at": "2026-11-16T16:36:17.795Z",
+  "run": "full",
+  "tag": "southerner-man__survival-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3652,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1796
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4030
+  },
+  "syncPrice": 0.03517,
+  "cost": 0.01758
+ },
+ {
+  "at": "2026-11-16T16:36:17.810Z",
+  "run": "full",
+  "tag": "southerner-man__artistry-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3658,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1802
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4036
+  },
+  "syncPrice": 0.0352,
+  "cost": 0.0176
+ },
+ {
+  "at": "2026-11-16T16:36:17.825Z",
+  "run": "full",
+  "tag": "southerner-man__negotiation-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3694,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1838
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4072
+  },
+  "syncPrice": 0.03538,
+  "cost": 0.01769
+ },
+ {
+  "at": "2026-11-16T16:36:17.837Z",
+  "run": "full",
+  "tag": "southerner-man__leadership-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3611,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1755
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3989
+  },
+  "syncPrice": 0.03496,
+  "cost": 0.01748
+ },
+ {
+  "at": "2026-11-16T16:36:17.845Z",
+  "run": "full",
+  "tag": "southerner-man__intimidation-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3674,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1818
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4052
+  },
+  "syncPrice": 0.03528,
+  "cost": 0.01764
+ },
+ {
+  "at": "2026-11-16T16:36:17.853Z",
+  "run": "full",
+  "tag": "southerner-man__lore-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3621,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1765
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3999
+  },
+  "syncPrice": 0.03501,
+  "cost": 0.01751
+ },
+ {
+  "at": "2026-11-16T16:36:17.860Z",
+  "run": "full",
+  "tag": "southerner-man__smithing-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3664,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1808
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4042
+  },
+  "syncPrice": 0.03523,
+  "cost": 0.01761
+ },
+ {
+  "at": "2026-11-16T16:36:17.899Z",
+  "run": "full",
+  "tag": "southerner-man__roguery-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3659,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1803
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4037
+  },
+  "syncPrice": 0.0352,
+  "cost": 0.0176
+ },
+ {
+  "at": "2026-11-16T16:36:17.904Z",
+  "run": "full",
+  "tag": "southerner-man__animal-handling-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3686,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1830
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4064
+  },
+  "syncPrice": 0.03534,
+  "cost": 0.01767
+ },
+ {
+  "at": "2026-11-16T16:36:17.923Z",
+  "run": "full",
+  "tag": "southerner-man__doctor-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3693,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1837
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4071
+  },
+  "syncPrice": 0.03537,
+  "cost": 0.01769
+ },
+ {
+  "at": "2026-11-16T16:36:17.933Z",
+  "run": "full",
+  "tag": "southerner-man__alchemy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3630,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1774
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4008
+  },
+  "syncPrice": 0.03506,
+  "cost": 0.01753
+ },
+ {
+  "at": "2026-11-16T16:36:17.942Z",
+  "run": "full",
+  "tag": "southerner-woman__two-handed-heavy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3741,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1885
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4119
+  },
+  "syncPrice": 0.03561,
+  "cost": 0.01781
+ },
+ {
+  "at": "2026-11-16T16:36:17.952Z",
+  "run": "full",
+  "tag": "southerner-woman__two-handed-graceful-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3765,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1909
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4143
+  },
+  "syncPrice": 0.03573,
+  "cost": 0.01787
+ },
+ {
+  "at": "2026-11-16T16:36:17.970Z",
+  "run": "full",
+  "tag": "southerner-woman__polearm-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3689,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1833
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4067
+  },
+  "syncPrice": 0.03535,
+  "cost": 0.01768
+ },
+ {
+  "at": "2026-11-16T16:36:17.978Z",
+  "run": "full",
+  "tag": "southerner-woman__weapon-and-shield-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3749,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1893
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4127
+  },
+  "syncPrice": 0.03565,
+  "cost": 0.01783
+ },
+ {
+  "at": "2026-11-16T16:36:18.002Z",
+  "run": "full",
+  "tag": "southerner-woman__dual-wield-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3698,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1842
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4076
+  },
+  "syncPrice": 0.0354,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-11-16T16:36:18.019Z",
+  "run": "full",
+  "tag": "southerner-woman__single-weapon-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3779,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1923
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4157
+  },
+  "syncPrice": 0.0358,
+  "cost": 0.0179
+ },
+ {
+  "at": "2026-11-16T16:36:18.023Z",
+  "run": "full",
+  "tag": "southerner-woman__unarmed-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3665,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1809
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4043
+  },
+  "syncPrice": 0.03523,
+  "cost": 0.01762
+ },
+ {
+  "at": "2026-11-16T16:36:18.028Z",
+  "run": "full",
+  "tag": "southerner-woman__beast-form-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3803,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1947
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4181
+  },
+  "syncPrice": 0.03592,
+  "cost": 0.01796
+ },
+ {
+  "at": "2026-11-16T16:36:18.041Z",
+  "run": "full",
+  "tag": "southerner-woman__unorthodox-melee-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3686,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1830
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4064
+  },
+  "syncPrice": 0.03534,
+  "cost": 0.01767
+ },
+ {
+  "at": "2026-11-16T16:36:18.049Z",
+  "run": "full",
+  "tag": "southerner-woman__bow-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3692,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1836
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4070
+  },
+  "syncPrice": 0.03537,
+  "cost": 0.01768
+ },
+ {
+  "at": "2026-11-16T16:36:18.054Z",
+  "run": "full",
+  "tag": "southerner-woman__crossbow-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3710,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1854
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4088
+  },
+  "syncPrice": 0.03546,
+  "cost": 0.01773
+ },
+ {
+  "at": "2026-11-16T16:36:18.058Z",
+  "run": "full",
+  "tag": "southerner-woman__throwing-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3709,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1853
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4087
+  },
+  "syncPrice": 0.03545,
+  "cost": 0.01773
+ },
+ {
+  "at": "2026-11-16T16:36:18.063Z",
+  "run": "full",
+  "tag": "southerner-woman__firearm-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3705,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1849
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4083
+  },
+  "syncPrice": 0.03543,
+  "cost": 0.01772
+ },
+ {
+  "at": "2026-11-16T16:36:18.068Z",
+  "run": "full",
+  "tag": "southerner-woman__unorthodox-ranged-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3670,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1814
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4048
+  },
+  "syncPrice": 0.03526,
+  "cost": 0.01763
+ },
+ {
+  "at": "2026-11-16T16:36:18.074Z",
+  "run": "full",
+  "tag": "southerner-woman__fire-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3721,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1865
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4099
+  },
+  "syncPrice": 0.03551,
+  "cost": 0.01776
+ },
+ {
+  "at": "2026-11-16T16:36:18.079Z",
+  "run": "full",
+  "tag": "southerner-woman__frost-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3672,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1816
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4050
+  },
+  "syncPrice": 0.03527,
+  "cost": 0.01763
+ },
+ {
+  "at": "2026-11-16T16:36:18.084Z",
+  "run": "full",
+  "tag": "southerner-woman__lightning-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3681,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1825
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4059
+  },
+  "syncPrice": 0.03531,
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:36:18.089Z",
+  "run": "full",
+  "tag": "southerner-woman__dark-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3655,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1799
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4033
+  },
+  "syncPrice": 0.03518,
+  "cost": 0.01759
+ },
+ {
+  "at": "2026-11-16T16:36:18.094Z",
+  "run": "full",
+  "tag": "southerner-woman__elemental-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3763,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1907
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4141
+  },
+  "syncPrice": 0.03572,
+  "cost": 0.01786
+ },
+ {
+  "at": "2026-11-16T16:36:18.098Z",
+  "run": "full",
+  "tag": "southerner-woman__blood-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3731,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1875
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4109
+  },
+  "syncPrice": 0.03556,
+  "cost": 0.01778
+ },
+ {
+  "at": "2026-11-16T16:36:18.104Z",
+  "run": "full",
+  "tag": "southerner-woman__unorthodox-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3724,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1868
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4102
+  },
+  "syncPrice": 0.03553,
+  "cost": 0.01776
+ },
+ {
+  "at": "2026-11-16T16:36:18.109Z",
+  "run": "full",
+  "tag": "southerner-woman__fae-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3655,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1799
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4033
+  },
+  "syncPrice": 0.03518,
+  "cost": 0.01759
+ },
+ {
+  "at": "2026-11-16T16:36:18.114Z",
+  "run": "full",
+  "tag": "southerner-woman__holy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3676,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1820
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4054
+  },
+  "syncPrice": 0.03529,
+  "cost": 0.01764
+ },
+ {
+  "at": "2026-11-16T16:36:18.121Z",
+  "run": "full",
+  "tag": "southerner-woman__spirit-nature-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3738,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1882
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4116
+  },
+  "syncPrice": 0.0356,
+  "cost": 0.0178
+ },
+ {
+  "at": "2026-11-16T16:36:18.126Z",
+  "run": "full",
+  "tag": "southerner-woman__faith-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3658,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1802
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4036
+  },
+  "syncPrice": 0.0352,
+  "cost": 0.0176
+ },
+ {
+  "at": "2026-11-16T16:36:18.133Z",
+  "run": "full",
+  "tag": "southerner-woman__draconic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3826,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1970
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4204
+  },
+  "syncPrice": 0.03604,
+  "cost": 0.01802
+ },
+ {
+  "at": "2026-11-16T16:36:18.139Z",
+  "run": "full",
+  "tag": "southerner-woman__animal-companion-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3707,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1851
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4085
+  },
+  "syncPrice": 0.03544,
+  "cost": 0.01772
+ },
+ {
+  "at": "2026-11-16T16:36:18.144Z",
+  "run": "full",
+  "tag": "southerner-woman__unorthodox-spirit-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3666,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1810
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4044
+  },
+  "syncPrice": 0.03524,
+  "cost": 0.01762
+ },
+ {
+  "at": "2026-11-16T16:36:18.149Z",
+  "run": "full",
+  "tag": "southerner-woman__nature-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3747,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1891
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4125
+  },
+  "syncPrice": 0.03564,
+  "cost": 0.01782
+ },
+ {
+  "at": "2026-11-16T16:36:18.153Z",
+  "run": "full",
+  "tag": "southerner-woman__athletics-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3647,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1791
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4025
+  },
+  "syncPrice": 0.03514,
+  "cost": 0.01757
+ },
+ {
+  "at": "2026-11-16T16:36:18.159Z",
+  "run": "full",
+  "tag": "southerner-woman__mining-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3665,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1809
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4043
+  },
+  "syncPrice": 0.03523,
+  "cost": 0.01762
+ },
+ {
+  "at": "2026-11-16T16:36:18.164Z",
+  "run": "full",
+  "tag": "southerner-woman__cooking-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3745,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1889
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4123
+  },
+  "syncPrice": 0.03563,
+  "cost": 0.01782
+ },
+ {
+  "at": "2026-11-16T16:36:18.170Z",
+  "run": "full",
+  "tag": "southerner-woman__crafting-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3682,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1826
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4060
+  },
+  "syncPrice": 0.03532,
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:36:18.175Z",
+  "run": "full",
+  "tag": "southerner-woman__tailoring-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3713,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1857
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4091
+  },
+  "syncPrice": 0.03547,
+  "cost": 0.01774
+ },
+ {
+  "at": "2026-11-16T16:36:18.180Z",
+  "run": "full",
+  "tag": "southerner-woman__survival-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3685,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1829
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4063
+  },
+  "syncPrice": 0.03533,
+  "cost": 0.01767
+ },
+ {
+  "at": "2026-11-16T16:36:18.184Z",
+  "run": "full",
+  "tag": "southerner-woman__artistry-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3697,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1841
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4075
+  },
+  "syncPrice": 0.03539,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-11-16T16:36:18.189Z",
+  "run": "full",
+  "tag": "southerner-woman__negotiation-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3619,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1763
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3997
+  },
+  "syncPrice": 0.035,
+  "cost": 0.0175
+ },
+ {
+  "at": "2026-11-16T16:36:18.196Z",
+  "run": "full",
+  "tag": "southerner-woman__leadership-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3705,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1849
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4083
+  },
+  "syncPrice": 0.03543,
+  "cost": 0.01772
+ },
+ {
+  "at": "2026-11-16T16:36:18.201Z",
+  "run": "full",
+  "tag": "southerner-woman__intimidation-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3653,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1797
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4031
+  },
+  "syncPrice": 0.03517,
+  "cost": 0.01759
+ },
+ {
+  "at": "2026-11-16T16:36:18.206Z",
+  "run": "full",
+  "tag": "southerner-woman__lore-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3672,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1816
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4050
+  },
+  "syncPrice": 0.03527,
+  "cost": 0.01763
+ },
+ {
+  "at": "2026-11-16T16:36:18.210Z",
+  "run": "full",
+  "tag": "southerner-woman__smithing-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3735,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1879
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4113
+  },
+  "syncPrice": 0.03558,
+  "cost": 0.01779
+ },
+ {
+  "at": "2026-11-16T16:36:18.214Z",
+  "run": "full",
+  "tag": "southerner-woman__roguery-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3718,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1862
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4096
+  },
+  "syncPrice": 0.0355,
+  "cost": 0.01775
+ },
+ {
+  "at": "2026-11-16T16:36:18.219Z",
+  "run": "full",
+  "tag": "southerner-woman__animal-handling-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3693,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1837
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4071
+  },
+  "syncPrice": 0.03537,
+  "cost": 0.01769
+ },
+ {
+  "at": "2026-11-16T16:36:18.224Z",
+  "run": "full",
+  "tag": "southerner-woman__doctor-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3669,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1813
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4047
+  },
+  "syncPrice": 0.03525,
+  "cost": 0.01763
+ },
+ {
+  "at": "2026-11-16T16:36:18.230Z",
+  "run": "full",
+  "tag": "southerner-woman__alchemy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3700,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1844
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4078
+  },
+  "syncPrice": 0.03541,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-11-16T16:36:18.235Z",
+  "run": "full",
+  "tag": "elf-man__unorthodox-melee-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3637,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1781
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4015
+  },
+  "syncPrice": 0.03509,
+  "cost": 0.01755
+ },
+ {
+  "at": "2026-11-16T16:36:18.240Z",
+  "run": "full",
+  "tag": "elf-man__blood-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3692,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1836
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4070
+  },
+  "syncPrice": 0.03537,
+  "cost": 0.01768
+ },
+ {
+  "at": "2026-11-16T16:36:18.245Z",
+  "run": "full",
+  "tag": "elf-man__spirit-nature-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3657,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1801
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4035
+  },
+  "syncPrice": 0.03519,
+  "cost": 0.0176
+ },
+ {
+  "at": "2026-11-16T16:36:18.250Z",
+  "run": "full",
+  "tag": "elf-man__faith-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3587,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1731
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3965
+  },
+  "syncPrice": 0.03484,
+  "cost": 0.01742
+ },
+ {
+  "at": "2026-11-16T16:36:18.257Z",
+  "run": "full",
+  "tag": "elf-man__nature-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3621,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1765
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3999
+  },
+  "syncPrice": 0.03501,
+  "cost": 0.01751
+ },
+ {
+  "at": "2026-11-16T16:36:18.261Z",
+  "run": "full",
+  "tag": "orc-man__dual-wield-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3665,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1809
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4043
+  },
+  "syncPrice": 0.03523,
+  "cost": 0.01762
+ },
+ {
+  "at": "2026-11-16T16:36:18.267Z",
+  "run": "full",
+  "tag": "orc-man__beast-form-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3721,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1865
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4099
+  },
+  "syncPrice": 0.03551,
+  "cost": 0.01776
+ },
+ {
+  "at": "2026-11-16T16:36:18.272Z",
+  "run": "full",
+  "tag": "orc-man__unorthodox-melee-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3670,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1814
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4048
+  },
+  "syncPrice": 0.03526,
+  "cost": 0.01763
+ },
+ {
+  "at": "2026-11-16T16:36:18.277Z",
+  "run": "full",
+  "tag": "orc-man__crossbow-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3664,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1808
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4042
+  },
+  "syncPrice": 0.03523,
+  "cost": 0.01761
+ },
+ {
+  "at": "2026-11-16T16:36:18.285Z",
+  "run": "full",
+  "tag": "orc-man__unorthodox-ranged-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3607,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1751
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3985
+  },
+  "syncPrice": 0.03494,
+  "cost": 0.01747
+ },
+ {
+  "at": "2026-11-16T16:36:18.289Z",
+  "run": "full",
+  "tag": "orc-man__blood-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3677,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1821
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4055
+  },
+  "syncPrice": 0.03529,
+  "cost": 0.01765
+ },
+ {
+  "at": "2026-11-16T16:36:18.295Z",
+  "run": "full",
+  "tag": "orc-man__holy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3691,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1835
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4069
+  },
+  "syncPrice": 0.03536,
+  "cost": 0.01768
+ },
+ {
+  "at": "2026-11-16T16:36:18.301Z",
+  "run": "full",
+  "tag": "orc-man__spirit-nature-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3661,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1805
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4039
+  },
+  "syncPrice": 0.03521,
+  "cost": 0.01761
+ },
+ {
+  "at": "2026-11-16T16:36:18.307Z",
+  "run": "full",
+  "tag": "orc-man__mining-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3603,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1747
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3981
+  },
+  "syncPrice": 0.03492,
+  "cost": 0.01746
+ },
+ {
+  "at": "2026-11-16T16:36:18.314Z",
+  "run": "full",
+  "tag": "orc-man__smithing-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3611,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1755
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3989
+  },
+  "syncPrice": 0.03496,
+  "cost": 0.01748
+ },
+ {
+  "at": "2026-11-16T16:36:18.319Z",
+  "run": "full",
+  "tag": "orc-man__alchemy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3647,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1791
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4025
+  },
+  "syncPrice": 0.03514,
+  "cost": 0.01757
+ },
+ {
+  "at": "2026-11-16T16:36:18.325Z",
+  "run": "full",
+  "tag": "catkin-man__unarmed-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3708,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1852
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4086
+  },
+  "syncPrice": 0.03545,
+  "cost": 0.01772
+ },
+ {
+  "at": "2026-11-16T16:36:18.333Z",
+  "run": "full",
+  "tag": "catkin-man__natural-weapons-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3726,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1870
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4104
+  },
+  "syncPrice": 0.03554,
+  "cost": 0.01777
+ },
+ {
+  "at": "2026-11-16T16:36:18.339Z",
+  "run": "full",
+  "tag": "catkin-man__firearm-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3703,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1847
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4081
+  },
+  "syncPrice": 0.03542,
+  "cost": 0.01771
+ },
+ {
+  "at": "2026-11-16T16:36:18.344Z",
+  "run": "full",
+  "tag": "catkin-man__unorthodox-ranged-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3736,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1880
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4114
+  },
+  "syncPrice": 0.03559,
+  "cost": 0.01779
+ },
+ {
+  "at": "2026-11-16T16:36:18.350Z",
+  "run": "full",
+  "tag": "catkin-man__dark-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3727,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1871
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4105
+  },
+  "syncPrice": 0.03554,
+  "cost": 0.01777
+ },
+ {
+  "at": "2026-11-16T16:36:18.355Z",
+  "run": "full",
+  "tag": "catkin-man__blood-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3677,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1821
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4055
+  },
+  "syncPrice": 0.03529,
+  "cost": 0.01765
+ },
+ {
+  "at": "2026-11-16T16:36:18.360Z",
+  "run": "full",
+  "tag": "catkin-man__draconic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3709,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1853
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4087
+  },
+  "syncPrice": 0.03545,
+  "cost": 0.01773
+ },
+ {
+  "at": "2026-11-16T16:36:18.368Z",
+  "run": "full",
+  "tag": "catkin-man__mining-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3699,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1843
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4077
+  },
+  "syncPrice": 0.0354,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-11-16T16:36:18.373Z",
+  "run": "full",
+  "tag": "catkin-man__crafting-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3612,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1756
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3990
+  },
+  "syncPrice": 0.03497,
+  "cost": 0.01748
+ },
+ {
+  "at": "2026-11-16T16:36:18.379Z",
+  "run": "full",
+  "tag": "catkin-man__survival-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3755,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1899
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4133
+  },
+  "syncPrice": 0.03568,
+  "cost": 0.01784
+ },
+ {
+  "at": "2026-11-16T16:36:18.385Z",
+  "run": "full",
+  "tag": "wolfkin-man__polearm-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3744,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1888
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4122
+  },
+  "syncPrice": 0.03563,
+  "cost": 0.01781
+ },
+ {
+  "at": "2026-11-16T16:36:18.391Z",
+  "run": "full",
+  "tag": "wolfkin-man__single-weapon-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3675,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1819
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4053
+  },
+  "syncPrice": 0.03528,
+  "cost": 0.01764
+ },
+ {
+  "at": "2026-11-16T16:36:18.397Z",
+  "run": "full",
+  "tag": "wolfkin-man__unarmed-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3682,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1826
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4060
+  },
+  "syncPrice": 0.03532,
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:36:18.404Z",
+  "run": "full",
+  "tag": "wolfkin-man__bow-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3710,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1854
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4088
+  },
+  "syncPrice": 0.03546,
+  "cost": 0.01773
+ },
+ {
+  "at": "2026-11-16T16:36:18.410Z",
+  "run": "full",
+  "tag": "wolfkin-man__throwing-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3684,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1828
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4062
+  },
+  "syncPrice": 0.03533,
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:36:18.419Z",
+  "run": "full",
+  "tag": "wolfkin-man__lightning-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3690,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1834
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4068
+  },
+  "syncPrice": 0.03536,
+  "cost": 0.01768
+ },
+ {
+  "at": "2026-11-16T16:36:18.427Z",
+  "run": "full",
+  "tag": "wolfkin-man__fae-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3781,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1925
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4159
+  },
+  "syncPrice": 0.03581,
+  "cost": 0.01791
+ },
+ {
+  "at": "2026-11-16T16:36:18.432Z",
+  "run": "full",
+  "tag": "wolfkin-man__athletics-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3732,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1876
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4110
+  },
+  "syncPrice": 0.03557,
+  "cost": 0.01778
+ },
+ {
+  "at": "2026-11-16T16:36:18.438Z",
+  "run": "full",
+  "tag": "wolfkin-man__cooking-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3726,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1870
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4104
+  },
+  "syncPrice": 0.03554,
+  "cost": 0.01777
+ },
+ {
+  "at": "2026-11-16T16:36:18.443Z",
+  "run": "full",
+  "tag": "wolfkin-man__tailoring-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3680,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1824
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4058
+  },
+  "syncPrice": 0.03531,
+  "cost": 0.01765
+ },
+ {
+  "at": "2026-11-16T16:36:18.452Z",
+  "run": "full",
+  "tag": "wolfkin-man__intimidation-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3676,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1820
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4054
+  },
+  "syncPrice": 0.03529,
+  "cost": 0.01764
+ },
+ {
+  "at": "2026-11-16T16:36:18.461Z",
+  "run": "full",
+  "tag": "dragonkin-man__two-handed-heavy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3737,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1881
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4115
+  },
+  "syncPrice": 0.03559,
+  "cost": 0.0178
+ },
+ {
+  "at": "2026-11-16T16:36:18.474Z",
+  "run": "full",
+  "tag": "dragonkin-man__polearm-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3769,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1913
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4147
+  },
+  "syncPrice": 0.03575,
+  "cost": 0.01788
+ },
+ {
+  "at": "2026-11-16T16:36:18.479Z",
+  "run": "full",
+  "tag": "dragonkin-man__unarmed-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb2998d15481908e25db1b8d183a66",
+  "usage": {
+   "input_tokens": 3641,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1785
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4019
+  },
+  "syncPrice": 0.03511,
+  "cost": 0.01756
+ },
+ {
+  "at": "2026-11-16T16:44:26.907Z",
+  "run": "full",
+  "tag": "easterner-man__throwing-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313df28481908d79c4d98c749b5a",
+  "usage": {
+   "input_tokens": 3672,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1816
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4050
+  },
+  "syncPrice": 0.03527,
+  "cost": 0.01763
+ },
+ {
+  "at": "2026-11-16T16:54:04.004Z",
+  "run": "full",
+  "tag": "easterner-man__unorthodox-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3670,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1814
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4048
+  },
+  "syncPrice": 0.03526,
+  "cost": 0.01763
+ },
+ {
+  "at": "2026-11-16T16:54:04.012Z",
+  "run": "full",
+  "tag": "easterner-man__fae-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3645,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1789
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4023
+  },
+  "syncPrice": 0.03513,
+  "cost": 0.01757
+ },
+ {
+  "at": "2026-11-16T16:54:04.021Z",
+  "run": "full",
+  "tag": "easterner-man__holy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3659,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1803
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4037
+  },
+  "syncPrice": 0.0352,
+  "cost": 0.0176
+ },
+ {
+  "at": "2026-11-16T16:54:04.029Z",
+  "run": "full",
+  "tag": "easterner-man__spirit-nature-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3697,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1841
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4075
+  },
+  "syncPrice": 0.03539,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-11-16T16:54:04.036Z",
+  "run": "full",
+  "tag": "easterner-man__faith-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3656,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1800
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4034
+  },
+  "syncPrice": 0.03519,
+  "cost": 0.01759
+ },
+ {
+  "at": "2026-11-16T16:54:04.046Z",
+  "run": "full",
+  "tag": "easterner-man__draconic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3672,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1816
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4050
+  },
+  "syncPrice": 0.03527,
+  "cost": 0.01763
+ },
+ {
+  "at": "2026-11-16T16:54:04.055Z",
+  "run": "full",
+  "tag": "easterner-man__animal-companion-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3649,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1793
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4027
+  },
+  "syncPrice": 0.03515,
+  "cost": 0.01758
+ },
+ {
+  "at": "2026-11-16T16:54:04.062Z",
+  "run": "full",
+  "tag": "easterner-man__unorthodox-spirit-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3663,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1807
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4041
+  },
+  "syncPrice": 0.03522,
+  "cost": 0.01761
+ },
+ {
+  "at": "2026-11-16T16:54:04.069Z",
+  "run": "full",
+  "tag": "easterner-man__nature-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3661,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1805
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4039
+  },
+  "syncPrice": 0.03521,
+  "cost": 0.01761
+ },
+ {
+  "at": "2026-11-16T16:54:04.075Z",
+  "run": "full",
+  "tag": "easterner-man__athletics-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3646,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1790
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4024
+  },
+  "syncPrice": 0.03514,
+  "cost": 0.01757
+ },
+ {
+  "at": "2026-11-16T16:54:04.082Z",
+  "run": "full",
+  "tag": "easterner-man__mining-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3717,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1861
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4095
+  },
+  "syncPrice": 0.03549,
+  "cost": 0.01775
+ },
+ {
+  "at": "2026-11-16T16:54:04.087Z",
+  "run": "full",
+  "tag": "easterner-man__cooking-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3595,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1739
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3973
+  },
+  "syncPrice": 0.03488,
+  "cost": 0.01744
+ },
+ {
+  "at": "2026-11-16T16:54:04.096Z",
+  "run": "full",
+  "tag": "easterner-man__crafting-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3723,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1867
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4101
+  },
+  "syncPrice": 0.03552,
+  "cost": 0.01776
+ },
+ {
+  "at": "2026-11-16T16:54:04.101Z",
+  "run": "full",
+  "tag": "easterner-man__tailoring-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3673,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1817
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4051
+  },
+  "syncPrice": 0.03527,
+  "cost": 0.01764
+ },
+ {
+  "at": "2026-11-16T16:54:04.108Z",
+  "run": "full",
+  "tag": "easterner-man__survival-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3667,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1811
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4045
+  },
+  "syncPrice": 0.03524,
+  "cost": 0.01762
+ },
+ {
+  "at": "2026-11-16T16:54:04.115Z",
+  "run": "full",
+  "tag": "easterner-man__artistry-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3629,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1773
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4007
+  },
+  "syncPrice": 0.03505,
+  "cost": 0.01753
+ },
+ {
+  "at": "2026-11-16T16:54:04.122Z",
+  "run": "full",
+  "tag": "easterner-man__negotiation-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3654,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1798
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4032
+  },
+  "syncPrice": 0.03518,
+  "cost": 0.01759
+ },
+ {
+  "at": "2026-11-16T16:54:04.131Z",
+  "run": "full",
+  "tag": "easterner-man__leadership-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3649,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1793
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4027
+  },
+  "syncPrice": 0.03515,
+  "cost": 0.01758
+ },
+ {
+  "at": "2026-11-16T16:54:04.148Z",
+  "run": "full",
+  "tag": "easterner-man__intimidation-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3659,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1803
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4037
+  },
+  "syncPrice": 0.0352,
+  "cost": 0.0176
+ },
+ {
+  "at": "2026-11-16T16:54:04.157Z",
+  "run": "full",
+  "tag": "easterner-man__lore-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3649,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1793
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4027
+  },
+  "syncPrice": 0.03515,
+  "cost": 0.01758
+ },
+ {
+  "at": "2026-11-16T16:54:04.163Z",
+  "run": "full",
+  "tag": "easterner-man__smithing-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3666,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1810
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4044
+  },
+  "syncPrice": 0.03524,
+  "cost": 0.01762
+ },
+ {
+  "at": "2026-11-16T16:54:04.168Z",
+  "run": "full",
+  "tag": "easterner-man__roguery-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3640,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1784
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4018
+  },
+  "syncPrice": 0.03511,
+  "cost": 0.01755
+ },
+ {
+  "at": "2026-11-16T16:54:04.174Z",
+  "run": "full",
+  "tag": "easterner-man__animal-handling-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3717,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1861
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4095
+  },
+  "syncPrice": 0.03549,
+  "cost": 0.01775
+ },
+ {
+  "at": "2026-11-16T16:54:04.399Z",
+  "run": "full",
+  "tag": "easterner-man__doctor-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3675,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1819
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4053
+  },
+  "syncPrice": 0.03528,
+  "cost": 0.01764
+ },
+ {
+  "at": "2026-11-16T16:54:04.411Z",
+  "run": "full",
+  "tag": "easterner-man__alchemy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3651,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1795
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4029
+  },
+  "syncPrice": 0.03516,
+  "cost": 0.01758
+ },
+ {
+  "at": "2026-11-16T16:54:04.417Z",
+  "run": "full",
+  "tag": "easterner-woman__two-handed-heavy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3707,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1851
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4085
+  },
+  "syncPrice": 0.03544,
+  "cost": 0.01772
+ },
+ {
+  "at": "2026-11-16T16:54:04.423Z",
+  "run": "full",
+  "tag": "easterner-woman__two-handed-graceful-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3752,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1896
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4130
+  },
+  "syncPrice": 0.03567,
+  "cost": 0.01783
+ },
+ {
+  "at": "2026-11-16T16:54:04.435Z",
+  "run": "full",
+  "tag": "easterner-woman__polearm-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3678,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1822
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4056
+  },
+  "syncPrice": 0.0353,
+  "cost": 0.01765
+ },
+ {
+  "at": "2026-11-16T16:54:04.444Z",
+  "run": "full",
+  "tag": "easterner-woman__weapon-and-shield-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3705,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1849
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4083
+  },
+  "syncPrice": 0.03543,
+  "cost": 0.01772
+ },
+ {
+  "at": "2026-11-16T16:54:04.453Z",
+  "run": "full",
+  "tag": "easterner-woman__dual-wield-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3660,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1804
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4038
+  },
+  "syncPrice": 0.03521,
+  "cost": 0.0176
+ },
+ {
+  "at": "2026-11-16T16:54:04.462Z",
+  "run": "full",
+  "tag": "easterner-woman__single-weapon-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3695,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1839
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4073
+  },
+  "syncPrice": 0.03538,
+  "cost": 0.01769
+ },
+ {
+  "at": "2026-11-16T16:54:04.468Z",
+  "run": "full",
+  "tag": "easterner-woman__unarmed-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3659,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1803
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4037
+  },
+  "syncPrice": 0.0352,
+  "cost": 0.0176
+ },
+ {
+  "at": "2026-11-16T16:54:04.482Z",
+  "run": "full",
+  "tag": "easterner-woman__beast-form-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3744,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1888
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4122
+  },
+  "syncPrice": 0.03563,
+  "cost": 0.01781
+ },
+ {
+  "at": "2026-11-16T16:54:04.501Z",
+  "run": "full",
+  "tag": "easterner-woman__unorthodox-melee-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3717,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1861
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4095
+  },
+  "syncPrice": 0.03549,
+  "cost": 0.01775
+ },
+ {
+  "at": "2026-11-16T16:54:04.514Z",
+  "run": "full",
+  "tag": "easterner-woman__bow-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3638,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1782
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4016
+  },
+  "syncPrice": 0.0351,
+  "cost": 0.01755
+ },
+ {
+  "at": "2026-11-16T16:54:04.520Z",
+  "run": "full",
+  "tag": "easterner-woman__crossbow-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3682,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1826
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4060
+  },
+  "syncPrice": 0.03532,
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:54:04.542Z",
+  "run": "full",
+  "tag": "easterner-woman__throwing-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3700,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1844
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4078
+  },
+  "syncPrice": 0.03541,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-11-16T16:54:04.555Z",
+  "run": "full",
+  "tag": "easterner-woman__firearm-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3768,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1912
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4146
+  },
+  "syncPrice": 0.03575,
+  "cost": 0.01787
+ },
+ {
+  "at": "2026-11-16T16:54:04.570Z",
+  "run": "full",
+  "tag": "easterner-woman__unorthodox-ranged-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3681,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1825
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4059
+  },
+  "syncPrice": 0.03531,
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:54:04.585Z",
+  "run": "full",
+  "tag": "easterner-woman__fire-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3705,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1849
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4083
+  },
+  "syncPrice": 0.03543,
+  "cost": 0.01772
+ },
+ {
+  "at": "2026-11-16T16:54:04.602Z",
+  "run": "full",
+  "tag": "easterner-woman__frost-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3669,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1813
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4047
+  },
+  "syncPrice": 0.03525,
+  "cost": 0.01763
+ },
+ {
+  "at": "2026-11-16T16:54:04.620Z",
+  "run": "full",
+  "tag": "easterner-woman__lightning-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3659,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1803
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4037
+  },
+  "syncPrice": 0.0352,
+  "cost": 0.0176
+ },
+ {
+  "at": "2026-11-16T16:54:04.636Z",
+  "run": "full",
+  "tag": "easterner-woman__dark-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3706,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1850
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4084
+  },
+  "syncPrice": 0.03544,
+  "cost": 0.01772
+ },
+ {
+  "at": "2026-11-16T16:54:04.660Z",
+  "run": "full",
+  "tag": "easterner-woman__elemental-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3705,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1849
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4083
+  },
+  "syncPrice": 0.03543,
+  "cost": 0.01772
+ },
+ {
+  "at": "2026-11-16T16:54:04.677Z",
+  "run": "full",
+  "tag": "easterner-woman__blood-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3640,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1784
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4018
+  },
+  "syncPrice": 0.03511,
+  "cost": 0.01755
+ },
+ {
+  "at": "2026-11-16T16:54:04.682Z",
+  "run": "full",
+  "tag": "easterner-woman__unorthodox-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3672,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1816
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4050
+  },
+  "syncPrice": 0.03527,
+  "cost": 0.01763
+ },
+ {
+  "at": "2026-11-16T16:54:04.689Z",
+  "run": "full",
+  "tag": "easterner-woman__fae-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3692,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1836
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4070
+  },
+  "syncPrice": 0.03537,
+  "cost": 0.01768
+ },
+ {
+  "at": "2026-11-16T16:54:04.704Z",
+  "run": "full",
+  "tag": "easterner-woman__holy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3664,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1808
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4042
+  },
+  "syncPrice": 0.03523,
+  "cost": 0.01761
+ },
+ {
+  "at": "2026-11-16T16:54:04.724Z",
+  "run": "full",
+  "tag": "easterner-woman__spirit-nature-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3703,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1847
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4081
+  },
+  "syncPrice": 0.03542,
+  "cost": 0.01771
+ },
+ {
+  "at": "2026-11-16T16:54:04.734Z",
+  "run": "full",
+  "tag": "easterner-woman__faith-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3663,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1807
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4041
+  },
+  "syncPrice": 0.03522,
+  "cost": 0.01761
+ },
+ {
+  "at": "2026-11-16T16:54:04.742Z",
+  "run": "full",
+  "tag": "easterner-woman__draconic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3738,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1882
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4116
+  },
+  "syncPrice": 0.0356,
+  "cost": 0.0178
+ },
+ {
+  "at": "2026-11-16T16:54:04.747Z",
+  "run": "full",
+  "tag": "easterner-woman__animal-companion-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3766,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1910
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4144
+  },
+  "syncPrice": 0.03574,
+  "cost": 0.01787
+ },
+ {
+  "at": "2026-11-16T16:54:04.755Z",
+  "run": "full",
+  "tag": "easterner-woman__unorthodox-spirit-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3739,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1883
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4117
+  },
+  "syncPrice": 0.0356,
+  "cost": 0.0178
+ },
+ {
+  "at": "2026-11-16T16:54:04.760Z",
+  "run": "full",
+  "tag": "easterner-woman__nature-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3682,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1826
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4060
+  },
+  "syncPrice": 0.03532,
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:54:04.767Z",
+  "run": "full",
+  "tag": "easterner-woman__athletics-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3701,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1845
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4079
+  },
+  "syncPrice": 0.03541,
+  "cost": 0.01771
+ },
+ {
+  "at": "2026-11-16T16:54:04.771Z",
+  "run": "full",
+  "tag": "easterner-woman__mining-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3771,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1915
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4149
+  },
+  "syncPrice": 0.03576,
+  "cost": 0.01788
+ },
+ {
+  "at": "2026-11-16T16:54:04.801Z",
+  "run": "full",
+  "tag": "easterner-woman__cooking-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3659,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1803
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4037
+  },
+  "syncPrice": 0.0352,
+  "cost": 0.0176
+ },
+ {
+  "at": "2026-11-16T16:54:04.808Z",
+  "run": "full",
+  "tag": "easterner-woman__crafting-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3728,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1872
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4106
+  },
+  "syncPrice": 0.03555,
+  "cost": 0.01777
+ },
+ {
+  "at": "2026-11-16T16:54:04.813Z",
+  "run": "full",
+  "tag": "easterner-woman__tailoring-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3705,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1849
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4083
+  },
+  "syncPrice": 0.03543,
+  "cost": 0.01772
+ },
+ {
+  "at": "2026-11-16T16:54:04.817Z",
+  "run": "full",
+  "tag": "easterner-woman__survival-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3684,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1828
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4062
+  },
+  "syncPrice": 0.03533,
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:54:04.826Z",
+  "run": "full",
+  "tag": "easterner-woman__artistry-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3687,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1831
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4065
+  },
+  "syncPrice": 0.03534,
+  "cost": 0.01767
+ },
+ {
+  "at": "2026-11-16T16:54:04.831Z",
+  "run": "full",
+  "tag": "easterner-woman__negotiation-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3678,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1822
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4056
+  },
+  "syncPrice": 0.0353,
+  "cost": 0.01765
+ },
+ {
+  "at": "2026-11-16T16:54:04.837Z",
+  "run": "full",
+  "tag": "easterner-woman__leadership-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3672,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1816
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4050
+  },
+  "syncPrice": 0.03527,
+  "cost": 0.01763
+ },
+ {
+  "at": "2026-11-16T16:54:04.842Z",
+  "run": "full",
+  "tag": "easterner-woman__intimidation-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3750,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1894
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4128
+  },
+  "syncPrice": 0.03566,
+  "cost": 0.01783
+ },
+ {
+  "at": "2026-11-16T16:54:04.847Z",
+  "run": "full",
+  "tag": "easterner-woman__lore-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3701,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1845
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4079
+  },
+  "syncPrice": 0.03541,
+  "cost": 0.01771
+ },
+ {
+  "at": "2026-11-16T16:54:04.852Z",
+  "run": "full",
+  "tag": "easterner-woman__smithing-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3693,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1837
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4071
+  },
+  "syncPrice": 0.03537,
+  "cost": 0.01769
+ },
+ {
+  "at": "2026-11-16T16:54:04.861Z",
+  "run": "full",
+  "tag": "easterner-woman__roguery-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3699,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1843
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4077
+  },
+  "syncPrice": 0.0354,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-11-16T16:54:04.866Z",
+  "run": "full",
+  "tag": "easterner-woman__animal-handling-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3668,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1812
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4046
+  },
+  "syncPrice": 0.03525,
+  "cost": 0.01762
+ },
+ {
+  "at": "2026-11-16T16:54:04.872Z",
+  "run": "full",
+  "tag": "easterner-woman__doctor-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3706,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1850
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4084
+  },
+  "syncPrice": 0.03544,
+  "cost": 0.01772
+ },
+ {
+  "at": "2026-11-16T16:54:04.879Z",
+  "run": "full",
+  "tag": "easterner-woman__alchemy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3671,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1815
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4049
+  },
+  "syncPrice": 0.03526,
+  "cost": 0.01763
+ },
+ {
+  "at": "2026-11-16T16:54:04.890Z",
+  "run": "full",
+  "tag": "southerner-man__two-handed-heavy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3738,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1882
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4116
+  },
+  "syncPrice": 0.0356,
+  "cost": 0.0178
+ },
+ {
+  "at": "2026-11-16T16:54:04.898Z",
+  "run": "full",
+  "tag": "southerner-man__two-handed-graceful-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3727,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1871
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4105
+  },
+  "syncPrice": 0.03554,
+  "cost": 0.01777
+ },
+ {
+  "at": "2026-11-16T16:54:04.908Z",
+  "run": "full",
+  "tag": "southerner-man__polearm-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3684,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1828
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4062
+  },
+  "syncPrice": 0.03533,
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:54:04.913Z",
+  "run": "full",
+  "tag": "southerner-man__weapon-and-shield-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3713,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1857
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4091
+  },
+  "syncPrice": 0.03547,
+  "cost": 0.01774
+ },
+ {
+  "at": "2026-11-16T16:54:04.919Z",
+  "run": "full",
+  "tag": "southerner-man__dual-wield-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3683,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1827
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4061
+  },
+  "syncPrice": 0.03532,
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:54:04.924Z",
+  "run": "full",
+  "tag": "southerner-man__single-weapon-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3702,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1846
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4080
+  },
+  "syncPrice": 0.03542,
+  "cost": 0.01771
+ },
+ {
+  "at": "2026-11-16T16:54:04.930Z",
+  "run": "full",
+  "tag": "southerner-man__unarmed-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3700,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1844
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4078
+  },
+  "syncPrice": 0.03541,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-11-16T16:54:04.935Z",
+  "run": "full",
+  "tag": "southerner-man__beast-form-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3792,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1936
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4170
+  },
+  "syncPrice": 0.03587,
+  "cost": 0.01793
+ },
+ {
+  "at": "2026-11-16T16:54:04.944Z",
+  "run": "full",
+  "tag": "southerner-man__unorthodox-melee-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3673,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1817
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4051
+  },
+  "syncPrice": 0.03527,
+  "cost": 0.01764
+ },
+ {
+  "at": "2026-11-16T16:54:04.951Z",
+  "run": "full",
+  "tag": "southerner-man__bow-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3654,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1798
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4032
+  },
+  "syncPrice": 0.03518,
+  "cost": 0.01759
+ },
+ {
+  "at": "2026-11-16T16:54:04.957Z",
+  "run": "full",
+  "tag": "southerner-man__crossbow-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3698,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1842
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4076
+  },
+  "syncPrice": 0.0354,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-11-16T16:54:04.963Z",
+  "run": "full",
+  "tag": "southerner-man__throwing-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3706,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1850
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4084
+  },
+  "syncPrice": 0.03544,
+  "cost": 0.01772
+ },
+ {
+  "at": "2026-11-16T16:54:04.969Z",
+  "run": "full",
+  "tag": "southerner-man__firearm-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3681,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1825
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4059
+  },
+  "syncPrice": 0.03531,
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:54:04.975Z",
+  "run": "full",
+  "tag": "southerner-man__unorthodox-ranged-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3681,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1825
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4059
+  },
+  "syncPrice": 0.03531,
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:54:04.985Z",
+  "run": "full",
+  "tag": "southerner-man__fire-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3686,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1830
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4064
+  },
+  "syncPrice": 0.03534,
+  "cost": 0.01767
+ },
+ {
+  "at": "2026-11-16T16:54:04.991Z",
+  "run": "full",
+  "tag": "southerner-man__frost-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3686,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1830
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4064
+  },
+  "syncPrice": 0.03534,
+  "cost": 0.01767
+ },
+ {
+  "at": "2026-11-16T16:54:04.997Z",
+  "run": "full",
+  "tag": "southerner-man__lightning-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3669,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1813
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4047
+  },
+  "syncPrice": 0.03525,
+  "cost": 0.01763
+ },
+ {
+  "at": "2026-11-16T16:54:05.003Z",
+  "run": "full",
+  "tag": "southerner-man__dark-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3647,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1791
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4025
+  },
+  "syncPrice": 0.03514,
+  "cost": 0.01757
+ },
+ {
+  "at": "2026-11-16T16:54:05.009Z",
+  "run": "full",
+  "tag": "southerner-man__elemental-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3637,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1781
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4015
+  },
+  "syncPrice": 0.03509,
+  "cost": 0.01755
+ },
+ {
+  "at": "2026-11-16T16:54:05.014Z",
+  "run": "full",
+  "tag": "southerner-man__unorthodox-magic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3697,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1841
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4075
+  },
+  "syncPrice": 0.03539,
+  "cost": 0.0177
+ },
+ {
+  "at": "2026-11-16T16:54:05.023Z",
+  "run": "full",
+  "tag": "southerner-man__fae-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3727,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1871
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4105
+  },
+  "syncPrice": 0.03554,
+  "cost": 0.01777
+ },
+ {
+  "at": "2026-11-16T16:54:05.030Z",
+  "run": "full",
+  "tag": "southerner-man__holy-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3733,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1877
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4111
+  },
+  "syncPrice": 0.03557,
+  "cost": 0.01779
+ },
+ {
+  "at": "2026-11-16T16:54:05.035Z",
+  "run": "full",
+  "tag": "southerner-man__spirit-nature-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3657,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1801
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4035
+  },
+  "syncPrice": 0.03519,
+  "cost": 0.0176
+ },
+ {
+  "at": "2026-11-16T16:54:05.042Z",
+  "run": "full",
+  "tag": "southerner-man__faith-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3642,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1786
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4020
+  },
+  "syncPrice": 0.03512,
+  "cost": 0.01756
+ },
+ {
+  "at": "2026-11-16T16:54:05.052Z",
+  "run": "full",
+  "tag": "southerner-man__draconic-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3714,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1858
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4092
+  },
+  "syncPrice": 0.03548,
+  "cost": 0.01774
+ },
+ {
+  "at": "2026-11-16T16:54:05.060Z",
+  "run": "full",
+  "tag": "southerner-man__animal-companion-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3691,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1835
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4069
+  },
+  "syncPrice": 0.03536,
+  "cost": 0.01768
+ },
+ {
+  "at": "2026-11-16T16:54:05.067Z",
+  "run": "full",
+  "tag": "southerner-man__unorthodox-spirit-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3655,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1799
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4033
+  },
+  "syncPrice": 0.03518,
+  "cost": 0.01759
+ },
+ {
+  "at": "2026-11-16T16:54:05.072Z",
+  "run": "full",
+  "tag": "southerner-man__nature-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3632,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1776
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4010
+  },
+  "syncPrice": 0.03507,
+  "cost": 0.01753
+ },
+ {
+  "at": "2026-11-16T16:54:05.079Z",
+  "run": "full",
+  "tag": "southerner-man__athletics-sheet",
+  "quality": "medium",
+  "batch": "batch_6afb313ca2408190b266261c50a0c7d1",
+  "usage": {
+   "input_tokens": 3688,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1832
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4066
+  },
+  "syncPrice": 0.03535,
+  "cost": 0.01767
  }
 ]

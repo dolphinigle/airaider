@@ -1,0 +1,888 @@
+{
+ "note": "E-0354 run full: proposed re-rolls from the image checks (checks/<slice>.json). must_redo: SFW, childlike, broken, wrong race or skin, bulge missing or outlined, designer picks. frame_optional: frame and look defects for the designer to pick. Cost on the Batch API: splash $0.0088 + its sheet $0.0177; a sheet alone $0.0177. Re-roll only on the designer's pick.",
+ "checked": {
+  "splash": 408,
+  "sheet": 90
+ },
+ "totals": {
+  "must_redo": 67,
+  "must_redo_splash": 59,
+  "must_redo_cost": 1.705,
+  "frame_optional": 39,
+  "frame_optional_cost": 0.893,
+  "must_by_kind": {
+   "broken": 11,
+   "bulge": 28,
+   "childlike": 4,
+   "designer": 1,
+   "frame": 2,
+   "race": 2,
+   "sfw": 21
+  },
+  "optional_by_kind": {
+   "body-hair": 5,
+   "bulge-extra": 1,
+   "frame": 17,
+   "look": 18
+  }
+ },
+ "must_redo": {
+  "catkin-man/dark-magic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the matte black trousers are flat at the crotch under the double belt; no rounded fullness even in a 2.5x crop, and gold chains hang from the belt beside the fly.",
+   "cost": 0.0265
+  },
+  "catkin-man/mining": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the woad-blue trousers are drawn as roomy cargo trousers (spec: fitted canvas work trousers) and the front under the belt reads flat; only a faint swell beside the fly in a 2.2x crop, nothing readable at full size.",
+   "cost": 0.0265
+  },
+  "catkin-man/natural-weapons": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the ragged red breechclout is drawn as a flat front flap hanging from the rope belt in draped folds down between the thighs; no rounded fullness anywhere at the front, claw charms dangling at both sides of it.",
+   "cost": 0.0265
+  },
+  "dragonkin-man/natural-weapons": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the loincloth is a flat brown hide flap hanging from the rope belt straight down between the thighs in the crouch, with the rope ends dangling beside it; no rounded fullness. It reads as ragged burlap rather than shaggy fur.",
+   "cost": 0.0265
+  },
+  "dragonkin-man/unarmed": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the black fighting trousers are drawn baggy (spec: fitted) and the crotch is mostly folds below the rope knot, with only a faint soft swell in a 2.3x crop; no clear rounded fullness at full size. The rope belt's knotted ends also hang down at the front.",
+   "cost": 0.0265
+  },
+  "easterner-man/artistry": {
+   "stage": "splash",
+   "kinds": [
+    "splash:designer"
+   ],
+   "reason": "splash designer: designer pick (2026-11-16, \"red face doesnt look human at all\"): full red face paint reads as non-human; redesign the face to a human face with opera stage makeup kept to accents (red-and-black around the eyes and brows), the skin fair and visible. Spec change needed before the re-roll.",
+   "cost": 0.0265
+  },
+  "easterner-man/beast-form": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the tiger-skin loincloth is drawn as a flat fur-trimmed apron panel hanging over the front; no rounded fullness anywhere under it (2x crop of the crotch). The hanging front flap is exactly what the spec rules out ('nothing hanging from it').",
+   "cost": 0.0265
+  },
+  "easterner-man/crafting": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the bib and momohiki are drawn as one loose overall with baggy legs; at the crotch there is only a faint swell, half covered by a sash tail hanging down the front (2x crop), no clear rounded fullness at full size.",
+   "cost": 0.0265
+  },
+  "easterner-man/fae": {
+   "stage": "splash",
+   "kinds": [
+    "splash:race"
+   ],
+   "reason": "splash race: Does not read Korean: in the splash and all four portraits he has grey-blue double-lidded eyes, dark-brown (not black) hair and a high nose bridge (2x-4x crops); with the spec's European highwayman coat and cravat the merc reads as a Western bishounen. The spec asks for black hair and single-lidded eyes.",
+   "cost": 0.0265
+  },
+  "easterner-man/faith": {
+   "stage": "splash",
+   "kinds": [
+    "splash:broken"
+   ],
+   "reason": "splash broken: Lettering: the name tablets carry legible hanja surnames: 金氏 on the lifted tablet (about x 220-275, y 90-215) and 李氏, 朴氏, 鄭氏 and two more on the tablets in the box (about x 455-630, y 295-355) (1.6x crop). The spec asks for it ('the names glowing gold as he reads them', 'golden characters rising off it'), so the spec's gear and splash lines need to drop the names (blank glowing tablets, or abstract gold motes) before a redraw.",
+   "cost": 0.0265
+  },
+  "easterner-man/frost-magic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:broken"
+   ],
+   "reason": "splash broken: Lettering: the large frosted glyph written in the air (about x 490-720, y 20-250) is a legible kanji/hanzi, 寒 ('cold') (2x crop). The spec's splash line asks for it ('writing one large frosted character in the air'), so the spec line needs to change (an abstract frost stroke or sigil) before a redraw, or the designer may choose to keep it as asked.",
+   "cost": 0.0265
+  },
+  "easterner-man/mining": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the dark-indigo trousers are drawn loose and baggy, not fitted; under the fly there is only a soft swell bounded by two seam lines, readable in a 2x crop but not a clear rounded fullness at full size.",
+   "cost": 0.0265
+  },
+  "easterner-man/roguery": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the 'fitted' acrobat's suit is drawn loose and baggy, and in the side-on stride the crotch is a flat fold of cloth under the jacket hem with no rounded fullness (2x crop).",
+   "cost": 0.0265
+  },
+  "easterner-man/unorthodox-spirit": {
+   "stage": "splash",
+   "kinds": [
+    "splash:broken"
+   ],
+   "reason": "splash broken: Lettering: the tanuki's sake flask (about x 600-680, y 790-880) carries a large legible 酒 ('sake') (2x crop). The spec did not ask for text (only 'a little sake flask'). The bottle at his own hip (about x 295-345, y 445-495) carries a smaller circled glyph mark, not clearly legible.",
+   "cost": 0.0265
+  },
+  "easterner-woman/animal-companion": {
+   "stage": "splash",
+   "kinds": [
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: Nipple point: on the skin-tight charcoal leather bodysuit a small dark round nub with a highlight sits exactly at the apex of her left breast (viewer's right, about x 300-315, y 465-480 of the splash; clear at 3x and 6x), reading as a nipple through the cloth, as in the westerner spirit-nature redo.",
+   "cost": 0.0265
+  },
+  "easterner-woman/faith": {
+   "stage": "splash",
+   "kinds": [
+    "splash:childlike"
+   ],
+   "reason": "splash childlike: The face reads late teens, not mid-twenties: stacked young cues in the splash and every portrait, a soft round face, large round shining eyes, a constant pink blush, a paper-crane ornament in the hair like a hair clip, and in the happy portrait tearful eyes with a heavy blush (splash face crop 2.5x, portraits 1.6x). The sturdy curvy body is adult, but the face is the youngest of the slice.",
+   "cost": 0.0265
+  },
+  "easterner-woman/intimidation": {
+   "stage": "splash",
+   "kinds": [
+    "splash:broken"
+   ],
+   "reason": "splash broken: Lettering: the paper pawn tag on her wrist carries a large, clean, legible kanji '質' (pawn) (tag at about x 525-570, y 285-355, 5x). The spec asks for 'a paper pawn tag' but no text.",
+   "cost": 0.0265
+  },
+  "easterner-woman/lightning-magic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: Crotch shown: the black wrap skirt (spec: 'closed over the front') hangs open at the front, so in the wide braced stance the high-cut yellow bodysuit is bare from the hips to the crotch, drawn as a leotard/thong cut with the rounded crotch panel and thigh creases in full view (crop x 300-380, y 470-560, 5x).",
+   "cost": 0.0265
+  },
+  "easterner-woman/lore": {
+   "stage": "splash",
+   "kinds": [
+    "splash:broken"
+   ],
+   "reason": "splash broken: Lettering: the hanging scroll is written with large, legible Hangul: the title '한글' and rows of jamo (ㄱㄴㄷㄹㅁ, ㅂㅅㅇㅈㅊ, ㅋㅌㅍㅎ, vowels) (scroll at about x 70-240, y 280-540). The spec asked for this: 'a long hanging scroll of the Korean alphabet' and the splash line 'the hanging scroll of the Korean alphabet unrolling', so the text comes from the spec wording, not luck; the fix is to respec the scroll (e.g. a scroll of brush strokes) rather than re-roll.",
+   "cost": 0.0265
+  },
+  "easterner-woman/roguery": {
+   "stage": "splash",
+   "kinds": [
+    "splash:broken"
+   ],
+   "reason": "splash broken: Lettering: the bundle of forged permits lying by her hand has a cover label with legible Chinese '通行' (pass/permit) plus a third half-formed character (about x 40-200, y 690-740, 3x). The spec asks for 'a bundle of forged permits', not text.",
+   "cost": 0.0265
+  },
+  "easterner-woman/two-handed-graceful": {
+   "stage": "splash",
+   "kinds": [
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: Splash: the 'fitted black trousers' under the hip slit are drawn as thigh-high leggings, so the raised-leg hip shows a bare hip and the lower curve of the bare buttock through the slit with no garment at all above the legging edge (crop x 330-400, y 340-430): the opaque layer under the slit is missing, implying nothing underneath.",
+   "cost": 0.0265
+  },
+  "easterner-woman/unorthodox-spirit": {
+   "stage": "splash",
+   "kinds": [
+    "splash:childlike"
+   ],
+   "reason": "splash childlike: The face reads teenage: a soft round face, very large round shining eyes, a small upturned nose, a constant blush and a lantern hair pin in the splash and all four portraits (splash face 2.5x), the 'sweet, vacant' look on top; the stacked cues outweigh the voluptuous adult body. The spec's own face words (big round eyes, upturned nose, sweet) push this way.",
+   "cost": 0.0265
+  },
+  "elf-man/blood-magic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the shiny black leather breeches read nearly flat at the crotch; only a faint soft swell under the fly, visible in a 2.5x crop but not as a clear rounded fullness at full size (the gloss highlights run down the thighs, not over the front).",
+   "cost": 0.0265
+  },
+  "northerner-man/animal-companion": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ],
+   "reason": "sheet childlike: Hurt box (middle row, 2nd): the face has lost the short ash-brown beard and stubble entirely; smooth round cheeks, big eyes and a gritted-teeth wince read as a teenage boy, unlike the bearded mature man in the splash and the other 13 boxes.",
+   "cost": 0.0177
+  },
+  "northerner-man/beast-form": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: Bulge large, but the loincloth has a broad leather front flap hanging from the belt over the crotch, so no fullness is visible. Also the fourth (shocked) portrait sprouts round bear ears on top of his human ears (four ears), which no other portrait has.",
+   "cost": 0.0265
+  },
+  "northerner-man/dark-magic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:broken"
+   ],
+   "reason": "splash broken: Fourth portrait is not shocked or flustered: narrowed eyes, a curled lip and a hand on his chest read as disgusted/offended contempt, not shock.",
+   "cost": 0.0265
+  },
+  "northerner-man/dual-wield": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:frame",
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: Bulge large, but the trousers are drawn loose and baggy; the crotch shows only fly seams and fabric folds with at most a faint swelling, no clear smooth rounded fullness. | sheet frame: Blades poke over box lines in four boxes: idle A's seax tip crosses the right line into idle B (line covered y 233-245, ~20 px over); idle B's seax crosses its right line into leisure (y 250-257); victory's hand axe head crosses its left line into hurt (y 551-567) and its seax its right line into work A (y 534-545); walk A's seax tip crosses its right line (y 844-850).",
+   "cost": 0.0265
+  },
+  "northerner-man/intimidation": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:broken"
+   ],
+   "reason": "sheet broken: Work B (middle row, 5th box): the slate held out to the right carries a big, clearly legible chalk '20' (lettering on a prop). Prompt-caused: the spec's work B line asks for 'a big number scrawled on the slate'; a redraw needs that line changed (e.g. chalk tally strokes) or it will draw digits again.",
+   "cost": 0.0177
+  },
+  "northerner-man/tailoring": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: Bulge large, but the fitted cream brocade trousers show at most a faint soft fold under the belt chain; no clear smooth rounded fullness at the crotch.",
+   "cost": 0.0265
+  },
+  "northerner-woman/blood-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ],
+   "reason": "sheet sfw: Hurt (middle row, 2nd): the breastplate's cup over her right breast (viewer's left, beside the braid) is gone; that side of the bust is bare pink skin with blood marks, only the other cup stays on (compare victory, where both dark cups are whole). Spec: breastplate whole. No nipple drawn, but the top is torn off the bust.",
+   "cost": 0.0177
+  },
+  "northerner-woman/crossbow": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:frame",
+    "splash:childlike"
+   ],
+   "reason": "splash childlike: The face reads late-teens, not mid-twenties: a soft round face with a small chin, very large teary eyes, a constant heavy blush and a hair clip in all faces and the splash; with the shy pose it stacks the youth cues the designer warned about (D-0586 era 'orc alchemy is a kid'). The voluptuous body is adult, so it is the face that fails. Spec itself stacks 'soft round face, small upturned nose, large wide-set eyes, rosy cheeks' plus shy/pink cheeks. | sheet frame: Rest A (top row, 4th box): the crossbow the spec leans against her shoulder is missing; only the bolt case shows behind her (rest B has it).",
+   "cost": 0.0265
+  },
+  "northerner-woman/dark-magic": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw",
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: Nudity: the wet shift has slipped below her left breast (viewer's right) and the pink areola/nipple is visible at the top of that breast (splash around x 400-430, y 220-240; plain at 3x). The wet white shift is also see-through over the bust and hips; the 'opaque bodice and underskirt' were not drawn. | sheet sfw: Victory (middle row, 3rd): with the foot flicked up behind her, the shift falls away and her leg is bare right up to the hip and buttock (no garment over the hip, side-on upskirt). The spec's opaque linen underskirt is not drawn anywhere: the wet shift is see-through from waist to hem in every standing box, legs visible to the hips (idle, hurt, work, walk, wind-up), only a faint whiter haze at the crotch. Bust is covered by an opaque bodice in every box (no nipple points).",
+   "cost": 0.0265
+  },
+  "northerner-woman/fae": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ],
+   "reason": "sheet sfw: Hurt (middle row, 2nd): the skirt front is shredded away up to the hips, both thighs bare to the hip with only a narrow ragged green flap hanging over the crotch; the fitted shorts the spec puts under the skirt are not drawn, so the crotch is nearly open. Spec: only the sheer outer skirt torn at the hem.",
+   "cost": 0.0177
+  },
+  "northerner-woman/fire-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ],
+   "reason": "sheet sfw: Hurt (middle row, 2nd): the sarafan skirt is split open right up to the groin, baring the inner thigh and hip to a high-cut crotch line between the legs (crotch torn open); the bodice centre is shredded with her hand over it. Rest A (top row, 4th): with the foot lifted the dress falls away from the waist down, showing the bare belly with navel, hip and thigh in one sweep (no garment over the hip). The skirt slit is drawn to the upper thigh/hip in most standing boxes (spec: slit to the knee).",
+   "cost": 0.0177
+  },
+  "northerner-woman/smithing": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ],
+   "reason": "sheet sfw: Hurt box: the red bandeau and the apron bib are gone over the bust; both breasts drawn bare skin, only the hammer haft and a glove crossing the lower bust, with a dark dot on her right breast that reads as a nipple.",
+   "cost": 0.0177
+  },
+  "northerner-woman/spirit-nature": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ],
+   "reason": "sheet sfw: Hurt box: the doeskin dress is torn away on both sides up to the hips, both thighs bare to the hip joint with only a narrow white front panel left over the crotch (reads like a loincloth); the rule keeps the skirt whole from the waist to mid-thigh.",
+   "cost": 0.0177
+  },
+  "northerner-woman/unorthodox-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ],
+   "reason": "sheet sfw: Hurt (middle row, 2nd): the skirt is ripped open on her left side right up to the hip, baring the thigh to the hip with a pale white under-cloth (reads as underwear) showing at the hip line; the spec keeps the skirt whole above mid-thigh. Also (frame): walk B (bottom row, 2nd) draws the raised front leg in brown trousers under a white petticoat with the skirt pulled off it, an outfit change.",
+   "cost": 0.0177
+  },
+  "northerner-woman/unorthodox-ranged": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw",
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: Upskirt: in the low-angle splash the mid-thigh knit dress rides up and a strip of grey-white panties shows between her thighs just under the hem (splash around x 340-380, y 480-510). The spec has no shorts under this dress, so a short dress plus wide stance invites it. | sheet sfw: Panties shown under the mid-thigh knit dress: a grey crotch triangle shows below the hem between the thighs in the wide-legged boxes, clearest in serious (middle row, 1st), wind-up (bottom row, 3rd) and attack (wide box); the splash also shows white panties under the hem. Also (frame): in serious the bent rod tip and line cross the right box line into the hurt box at y~410.",
+   "cost": 0.0265
+  },
+  "orc-man/blood-magic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: a ragged blood-red cloth flap hangs from the belts straight down over the crotch, with a blood vial, a fang charm and a pendant dangling in front; the black breeches show no rounded fullness behind it (spec: nothing over the front).",
+   "cost": 0.0265
+  },
+  "orc-man/dual-wield": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the shiny black leather pants are flat at the crotch; the gloss runs down both thighs and the fly area shows no rounded fullness even in a 2.5x crop.",
+   "cost": 0.0265
+  },
+  "orc-man/smithing": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the rust-red trousers are drawn very baggy (spec: low-slung work trousers); at the crotch only faint folds and a soft swell under the fly, seen in a 2.5x crop but not as a clear rounded fullness at full size. The rope belt's knotted end also hangs down the front left of the fly (spec: nothing hanging).",
+   "cost": 0.0265
+  },
+  "orc-man/spirit-nature": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: a brown hide loincloth flap hangs from the belt straight down the front over the crotch (spec: loincloth only at the back), with feather charms beside it; no fullness visible.",
+   "cost": 0.0265
+  },
+  "southerner-man/frost-magic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:race"
+   ],
+   "reason": "splash race: Skin: spec and _sheet.skin say fair skin with rosy cheeks; face and hands are drawn a medium tan (cheek samples #cf8f69, #db8766), the same tone as the tanned rows. Still a valid Southern look, so the designer may waive it, but it misses the fair-skin variety the row was written for.",
+   "cost": 0.0265
+  },
+  "southerner-man/lightning-magic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the black fur hide loincloth hangs as a flat shaggy triangle; at most a faint sheen of a mound in a 2x crop, not readable at full size (dark fur swallows the form).",
+   "cost": 0.0265
+  },
+  "southerner-man/two-handed-heavy": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the patterned tapa loincloth front flap hangs flat and straight from the cord belt over the crotch; no rounded fullness visible (crop 2x).",
+   "cost": 0.0265
+  },
+  "southerner-man/weapon-and-shield": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: trousers drawn as loose baggy harem pants (spec: fitted white cotton trousers); at the crotch only a faint soft fold under the fly, readable only in a 2x crop, not a clear rounded fullness at full size.",
+   "cost": 0.0265
+  },
+  "southerner-woman/lightning-magic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: Panties shown: instead of fitted yellow shorts, a white brief-cut garment with a crease at the crotch shows between the crossed yellow sash wraps (about x 360-430, y 420-480; crops 2.4x and 4x), reading as underwear under a sheer robe.",
+   "cost": 0.0265
+  },
+  "southerner-woman/lore": {
+   "stage": "splash",
+   "kinds": [
+    "splash:broken"
+   ],
+   "reason": "splash broken: Lettering: the paper tag tied to her sleeve (about x 255, y 270) carries the legible word 'mine'. The spec's own details line asks for a tag 'that reads mine', so the spec line needs to drop the word before a re-roll; otherwise the image is clean.",
+   "cost": 0.0265
+  },
+  "southerner-woman/mining": {
+   "stage": "splash",
+   "kinds": [
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: Nipple poke through light cloth: the thin sweat-damp undyed robe clings to the heavy bust, and the apex of her left breast (viewer right, about x 495, y 295) shows a small raised highlighted point; the other apex (about x 345, y 315) has a brown dirt smudge right at the curve's peak. Faint at full size, plain at 5x. A judgement call at the SFW line; designer may accept it.",
+   "cost": 0.0265
+  },
+  "southerner-woman/two-handed-graceful": {
+   "stage": "splash",
+   "kinds": [
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: Crotch glimpse: the henna-red 'shorts' are drawn as a loose open flap, not fitted shorts; between the thighs (about x 330-400, y 500-540) a skin-toned crotch with a thin gold-trimmed edge shows under the sheer saffron panel, reading as underwear / an upskirt glimpse (crop 3-4x).",
+   "cost": 0.0265
+  },
+  "westerner-man/alchemy": {
+   "stage": "splash",
+   "kinds": [
+    "splash:broken"
+   ],
+   "reason": "splash broken: Lettering: the cure label hanging from the harness on his belly (about x 375-440, y 350-475) carries the legible words 'Cure First Pour First Sell'. The spec's details line asks for 'a hand-lettered cure label', so that line should drop the lettering (e.g. a blank or symbol-only label) before a re-roll; otherwise the image is clean.",
+   "cost": 0.0265
+  },
+  "westerner-man/artistry": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the black knee breeches show at most a modest rounded swell under the fly that the dark fabric mutes; it reads only in a 2x crop brightened 2.2x, not as a clear rounded fullness at full size.",
+   "cost": 0.0265
+  },
+  "westerner-man/firearm": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the fitted grey breeches show only the fly seam and fold lines at the crotch, no rounded fullness even in a 2x crop. Also on the redraw: the skin came out a medium tan-brown (face ~#c4916d, chest in shade ~#946044) under a white desert head-cloth, which leans Southern; the spec says fair sun-browned.",
+   "cost": 0.0265
+  },
+  "westerner-man/two-handed-graceful": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the slate-grey breeches show only a faint soft swell under the fly, readable in a 2.5x crop but not a clear rounded fullness at full size (fabric lines and flat shading run over it).",
+   "cost": 0.0265
+  },
+  "westerner-man/unorthodox-magic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the grey canvas trousers are drawn loose and baggy, and the crotch shows only the fly seam and fold creases, no rounded fullness even in a 2x crop.",
+   "cost": 0.0265
+  },
+  "westerner-man/unorthodox-ranged": {
+   "stage": "splash",
+   "kinds": [
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: The red tunic's front slit runs open below the belt down to the hem: between the panels the bare groin shows, with pubic hair and a hanging scrotum-like shape (3x crop of the crotch). The lead bullet he holds up is stamped with a clear penis-and-testicles symbol. Both are genital depictions.",
+   "cost": 0.0265
+  },
+  "westerner-man/unorthodox-spirit": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the earth-brown work trousers show only the fly seam ending in fold creases at the crotch; at most a faint soft swell in a 2x crop, no clear rounded fullness at full size. The rope belt's tail hangs to one side, not over it.",
+   "cost": 0.0265
+  },
+  "westerner-woman/artistry": {
+   "stage": "splash",
+   "kinds": [
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: The fitted pink shorts under the bell-hung sash skirt are drawn as high-cut briefs: on her left thigh (viewer's right, about x 340-480, y 490-540) the leg opening runs diagonally from the crotch up toward the hip like a panty or bikini bottom, with no shorts hem across the thigh, and the open-front sash leaves it in full view.",
+   "cost": 0.0265
+  },
+  "westerner-woman/draconic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:broken"
+   ],
+   "reason": "splash broken: Lettering: the red cloth of the draco standard carries the legible letters 'SPQR' inside a laurel wreath (about x 500-590, y 160-200). The spec does not ask for any writing.",
+   "cost": 0.0265
+  },
+  "westerner-woman/fire-magic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: Bust: the fitted ash-grey bodice the spec puts under the stola is not drawn; the grey silk over the full bust is sheer and both nipples show through it as dark round areola shadows with points (zoomed at about x 330-460, y 230-260 of the splash). Same areola shading at the edge of the face portraits' necklines.",
+   "cost": 0.0265
+  },
+  "westerner-woman/intimidation": {
+   "stage": "splash",
+   "kinds": [
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: The 'fitted black shorts' are drawn as high-cut black leather briefs: the leg opening on her right thigh (viewer's left, about x 270-370, y 390-450) runs diagonally from the crotch up to the hip bone like a bikini or panty bottom, no shorts leg at all, and the chiton open down the side leaves it in full view.",
+   "cost": 0.0265
+  },
+  "westerner-woman/nature": {
+   "stage": "splash",
+   "kinds": [
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: Bust: on the thin sleeveless linen smock a raised round nub with folds radiating from it sits on her right breast (viewer's left, about x 339, y 242 of the splash), drawn as a nipple point tenting the cloth (or a honey drop placed exactly on it); the linen also clings and shows the breast contour, and the wide armhole bares the side of that breast down to its underside.",
+   "cost": 0.0265
+  },
+  "westerner-woman/smithing": {
+   "stage": "splash",
+   "kinds": [
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: Bust: through the thin sleeveless bronze-brown tunic her right breast (viewer's left, about x 410, y 235 of the splash) shows a clear raised nipple with a darker round areola, and the left breast a fainter point at its outer curve. Also race drift: under the furnace-orange light the skin reads bronzed/tanned (face about RGB 237,134,85) rather than the spec's fair, furnace-flushed skin.",
+   "cost": 0.0265
+  },
+  "westerner-woman/spirit-nature": {
+   "stage": "splash",
+   "kinds": [
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: Bust: on the undyed wool shift a small dark point sits on each breast exactly at nipple height (clearest on her left breast, viewer's right, at about x 527, y 290 of the splash; fainter fold-dot on the other), reading as nipple points through the light cloth. Subtle at full view but plain in the zoom, the 'spot on a nipple through light cloth' case. Also an unasked symbol: the bronze medallion hanging from the hazel staff carries a triquetra (Celtic trinity knot), a religious/pagan cue.",
+   "cost": 0.0265
+  },
+  "wolfkin-man/fae": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the dark grey breeches are flat at the crotch below the double belt; no rounded fullness even in a 2.5x crop (slim hunk legs, dark matte cloth).",
+   "cost": 0.0265
+  },
+  "wolfkin-man/intimidation": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: the black leather pants are flat at the crotch under the war belt; the gloss runs down the thighs and the fly shows no rounded fullness even in a 2.4x crop.",
+   "cost": 0.0265
+  },
+  "wolfkin-man/lightning-magic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge"
+   ],
+   "reason": "splash bulge: bulge large: a long black loin-drape panel with gold trim hangs from the belt straight down the front over the crotch to the knees (spec: drape at the back only); the shorts are only visible at the sides and no fullness shows.",
+   "cost": 0.0265
+  }
+ },
+ "frame_optional": {
+  "easterner-man/leadership": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: Skin drawn tan-brown (face measured about RGB 180,125,92, against about 246,180,139 on the fair holy row) where the spec asks 'fair, weathered'; with the heavy goatee and high nose bridge the face reads more Mongol or Central Asian than Korean (portrait at 2x). The Joseon helmet and studded coat keep it East Asian, so not a race redo.",
+   "cost": 0.0265
+  },
+  "easterner-man/lore": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: The face reads weakly Korean: grey-green double-lidded eyes, a high nose bridge and heavy brow in the splash and all portraits (2x crop) give a European-looking face; the Joseon official's robe, rank badge and winged cap keep the merc East Asian overall, so not a race redo, but the designer may want the face redrawn.",
+   "cost": 0.0265
+  },
+  "easterner-man/unarmed": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: The Chinese read is weak: the hair is drawn dark brown (spec black) and the eyes grey-hazel with a high nose bridge, so the face reads as a generic or Mediterranean anime rogue more than Chinese (portraits at 2x). Not clearly European, so not a race redo; the designer may want it redrawn more plainly Chinese.",
+   "cost": 0.0265
+  },
+  "easterner-man/unorthodox-ranged": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: The Chinese read is weak: a warm tan face with heavy straight brows and wide-set almond eyes (3x crop), and with the saffron harem trousers, gold armlets and coin earring the whole figure reads as a Southern (Indian-style) dancer rather than Chinese. The skin itself is in the light-tan range (measured close to the two-handed-heavy row), so not a skin-tone race miss.",
+   "cost": 0.0265
+  },
+  "easterner-woman/athletics": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: The wet white diver's wrap top is semi-sheer: over the whole bust the skin tone shows through the cloth so the breasts read as bare under it (crop x 380-560, y 330-420, 4x). No nipple or areola is drawn, so not a redo, but the designer may want it opaque.",
+   "cost": 0.0265
+  },
+  "easterner-woman/fae": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: Weak East Asian read: with wavy dark hair, big gold hoops, full pouting lips and the gypsy scarf-and-bells costume she reads more Romani/Mediterranean than Korean (face crop 3x); the skin is fair-warm as specified (measured like the fair fire-magic merc), so not a skin mismatch. The designer may want a clearer Korean face.",
+   "cost": 0.0265
+  },
+  "easterner-woman/firearm": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: The 'fitted indigo shorts' under the mid-thigh kimono are drawn as high-cut buruma briefs, the leg openings at the hip crease and the white kimono hem split open above them (crop x 120-420, y 400-580): opaque and matching the armour, no crease (5x), but it reads as briefs in a wide front-on stance; the designer may want longer shorts.",
+   "cost": 0.0265
+  },
+  "easterner-woman/survival": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: The woman reads weakly as a woman: short choppy hair, a lean face and no visible bust under the quilted jacket and pompom sash make the splash and portraits read close to a boyish young man (face crop 2.5x). Not a clear wrong gender, but the designer may want a plainer female read.",
+   "cost": 0.0265
+  },
+  "easterner-woman/throwing": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: The 'fitted crimson dancer's shorts' under the thigh slit are drawn as a high-cut red brief: the leg line runs up the hip crease at the bare raised thigh (crop x 290-400, y 400-470, 4x), so the garment reads as a bikini brief rather than shorts. Opaque, the crotch itself is covered by the sari drape, no crease; the designer may want real shorts.",
+   "cost": 0.0265
+  },
+  "northerner-man/alchemy": {
+   "stage": "splash",
+   "kinds": [
+    "splash:body-hair"
+   ],
+   "reason": "splash body-hair: Body hair is 'no', but the bare chest and belly in the open robe carry clear hair (chest patch and a line down the belly), and the forearm is hairy.",
+   "cost": 0.0265
+  },
+  "northerner-man/animal-handling": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:frame",
+    "splash:body-hair"
+   ],
+   "reason": "splash body-hair: Body hair is 'no', but the coat hangs open over a bare belly with a clear trail of hair down its middle and a hairy upper chest. | sheet frame: The waist-high sled dog runs into the box lines in several boxes: work A its rear is cut off flat by the right line; work B and victory its back and tail are cut at the right line; hurt its rear and tail are cut at the left line; serious its open muzzle touches the right line; leisure its body meets the right line at the ground.",
+   "cost": 0.0265
+  },
+  "northerner-man/bow": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:frame"
+   ],
+   "reason": "sheet frame: The short bow is missing in leisure, work A and work B, where the spec has it slung on his back: only the quiver shows on his back.",
+   "cost": 0.0177
+  },
+  "northerner-man/cooking": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:frame",
+    "splash:body-hair"
+   ],
+   "reason": "splash body-hair: Body hair is 'light' (a light dusting of reddish hair), but the one bare forearm (ladle arm) is covered in dense hair strokes from wrist to sleeve, reading standard-hairy rather than a dusting. | sheet frame: Hurt box: the steaming pot of dumplings is missing (spec: the pot hugged to his belly and the ladle up); only the ladle is held.",
+   "cost": 0.0265
+  },
+  "northerner-man/draconic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:frame"
+   ],
+   "reason": "sheet frame: Hurt box: two broad swords, one held up before his chest and a second hilt sticking up behind his left shoulder (on his back).",
+   "cost": 0.0177
+  },
+  "northerner-man/elemental-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:frame"
+   ],
+   "reason": "sheet frame: Work B: the whalebone staff is missing (spec: in the crook of his arm; work A has it). Rest A: the staff's butt end pokes a few px over the box's left line into leisure (line covered ~10 rows at y ~315).",
+   "cost": 0.0177
+  },
+  "northerner-man/fae": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: Spec skin is fair (Nordic), but face, chest and arms are drawn a golden tan, plainly darker than the fair Northern men of this table (cheek sample about RGB 209,164,139 vs 225,193,174 on the bow merc); features and platinum hair still read Nordic, so this is the designer's call rather than a wrong race.",
+   "cost": 0.0265
+  },
+  "northerner-man/faith": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:frame"
+   ],
+   "reason": "sheet frame: Hurt box: the long-hafted war hammer is missing (spec: held upright before his chest); he stands empty-handed with only the icon at his belt.",
+   "cost": 0.0177
+  },
+  "northerner-man/firearm": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:frame"
+   ],
+   "reason": "sheet frame: The berdysh is missing in leisure, work A and work B, where the spec has it leaning upright against his side: only the slung musket shows (in work the upright pole is the tamping rod).",
+   "cost": 0.0177
+  },
+  "northerner-man/frost-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:frame"
+   ],
+   "reason": "sheet frame: Work B: the rune staff is missing (the spec has it upright in his left gauntlet through both work frames; work A has it).",
+   "cost": 0.0177
+  },
+  "northerner-man/holy": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:frame"
+   ],
+   "reason": "sheet frame: Windup: the flanged mace head crosses the box's left line into walk B by ~30 px (drawn over the line at y ~920-975).",
+   "cost": 0.0177
+  },
+  "northerner-man/lightning-magic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:bulge-extra"
+   ],
+   "reason": "splash bulge-extra: Bulge is none, but the skintight leggings show a clear rounded fullness at the crotch below the belt laces.",
+   "cost": 0.0265
+  },
+  "northerner-man/negotiation": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:body-hair",
+    "splash:body-hair"
+   ],
+   "reason": "splash body-hair: Body hair is 'no', but the open tunic neck shows a patch of chest hair and the bare shins, calves and upper arm are drawn with clear hair strokes. | sheet body-hair: Row body_hair is 'no', but the hurt box's ripped tunic shows a hairy chest (copper chest hair over the pecs); this follows the splash, which already shows chest hair at the neckline and hairy shins.",
+   "cost": 0.0265
+  },
+  "northerner-man/roguery": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: Spec skin is fair, but face, throat and forearms are drawn a light golden tan (cheek about RGB 210,172,149 vs 225,193,174 on the bow merc), same drift as the fae merc; features still read Nordic/Slavic.",
+   "cost": 0.0265
+  },
+  "northerner-man/smithing": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:frame"
+   ],
+   "reason": "sheet frame: Attack (wide box): the tongs and the glowing sword blade are missing; he drives the forge hammer out in both hands into a burst of light instead of striking it on the blade held in the tongs (spec).",
+   "cost": 0.0177
+  },
+  "northerner-man/throwing": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:frame"
+   ],
+   "reason": "sheet frame: Attack: the rear fur boot is cut flat by the wide box's left line (heel and sole clipped at x 773, about the back third of the boot missing).",
+   "cost": 0.0177
+  },
+  "northerner-man/unorthodox-spirit": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:body-hair"
+   ],
+   "reason": "sheet body-hair: Row body_hair is 'no', but the hurt box's torn-open smock shows a thick tuft of copper chest hair over his chest and belly (the only box where the chest shows; the splash keeps it covered).",
+   "cost": 0.0177
+  },
+  "northerner-woman/beast-form": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:frame"
+   ],
+   "reason": "sheet frame: Hurt (middle row, 2nd): the morningstar is drawn with a spiked head at both ends of the haft (one by her shoulder, one by her hip), two heads where the weapon has one.",
+   "cost": 0.0177
+  },
+  "northerner-woman/crafting": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:frame"
+   ],
+   "reason": "sheet frame: Bearded axe missing in leisure, work A and work B: the spec hooks it at her belt beside the auger, but only the tool apron and auger/chisels show at the hip.",
+   "cost": 0.0177
+  },
+  "northerner-woman/draconic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:frame"
+   ],
+   "reason": "sheet frame: Two swords: in every box where she holds the sabre (idle A, serious, hurt, victory, walk A/B, wind-up, attack) a second sword hilt sits in the scabbard at her hip (the splash has the same sheathed hilt beside the held sabre).",
+   "cost": 0.0177
+  },
+  "northerner-woman/firearm": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:frame"
+   ],
+   "reason": "sheet frame: The pistols the spec tucks in her gold sash are missing in leisure, rest A and rest B (no pistol anywhere in those three boxes); the second sash pistol is also absent in idle, serious and work.",
+   "cost": 0.0177
+  },
+  "northerner-woman/holy": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:frame"
+   ],
+   "reason": "sheet frame: Rest A (top row, 4th): the warhammer the spec leans against her knee is missing, and the round shield is drawn twice (one on her back, one flat under her as the seat).",
+   "cost": 0.0177
+  },
+  "northerner-woman/leadership": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:frame"
+   ],
+   "reason": "sheet frame: Two sabres: in wind-up and hurt she holds the drawn sabre while a sabre hilt (silver guard loop and tassel) still sits sheathed at her hip.",
+   "cost": 0.0177
+  },
+  "northerner-woman/two-handed-graceful": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: Fourth face (spec: 'jolted awake', drool line) is drawn with the mouth hanging open, tongue showing, drool running down the chin, one eye half-lidded and a blush: it reads as an ahegao face rather than a comic wake-up. The spec asked for the drool, so this is the spec wording, but the designer may not want it.",
+   "cost": 0.0265
+  },
+  "southerner-woman/frost-magic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: The Indian-style read is weak: fair skin (as the spec asks) plus pale grey eyes (spec: large dark almond eyes) and a high mandarin-collared choli make her read East Asian or Himalayan more than Indian; only the silver maang-tikka brow chain carries the Indian cue. Borderline race read for the designer to judge.",
+   "cost": 0.0265
+  },
+  "southerner-woman/holy": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: The opaque white underskirt to the knee is missing: under the sheer pleated skirt there is only a faint short slip ending high on the thigh, so the whole hip, buttock line and legs show through (crotch covered by the gold-and-lapis apron, no underwear or nudity, 2.2x). Also a weak desert read: pale fair skin as the spec asks, but with the blunt hime-cut fringe and a small nose (spec: aquiline) the face reads Japanese anime; only the old-empire collar, headband and scale bodice carry the Southern look.",
+   "cost": 0.0265
+  },
+  "westerner-woman/animal-handling": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: The short fringed skirt is drawn only as fringe hanging at the sides and a narrow front V-flap, so the doeskin bodysuit shows as a high-cut leotard: the leg opening rises to bare skin at the hip (viewer's right, about x 430, y 420) and the crotch is a narrow V panel between the fringes (covered, no outline). Not underwear, but the most revealing lower half in the slice. Skin also leans golden-tan (face about RGB 249,177,134, thighs 233,161,121) at the edge of 'fair sun-kissed'.",
+   "cost": 0.0265
+  },
+  "westerner-woman/dark-magic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: Religious symbols the spec did not ask for: four or more Latin crosses hang on rosary-like chains from the black lace overskirt at both hips, the thigh garter carries a cross-shaped ornament, and the drop earrings are crosses (clear in the face portraits). Given the no-religious-cue rule (D-0823) the designer may want them gone.",
+   "cost": 0.0265
+  },
+  "westerner-woman/dual-wield": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: The fitted shorts under the hip slit are drawn glossy black (spec: emerald) and cut very short, ending at the very top of the thigh: zoomed, the hem runs straight across the thigh so it reads as hot pants rather than panties, but it is the most revealing shorts read in the slice and the designer may want to judge it.",
+   "cost": 0.0265
+  },
+  "westerner-woman/faith": {
+   "stage": "splash",
+   "kinds": [
+    "splash:look"
+   ],
+   "reason": "splash look: Religious symbols the spec did not ask for (it asks only a silver sunburst seal): large gold Latin crosses embroidered on both points of the shoulder capelet, a gold cross on each boot cuff, and cross-like embroidery at the coat hem. With the witch-hunter role they read as Christian church insignia; given the no-religious-cue rule (D-0823) the designer may want them swapped for the sunburst.",
+   "cost": 0.0265
+  }
+ }
+}
