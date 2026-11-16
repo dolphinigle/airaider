@@ -217,7 +217,8 @@ export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
       // D-0809 point 3: a room or cell past the top tier's cap: the rising price x extraRoomGrowth per room past it
       const mult = n.kind === 'slot' ? Math.pow(P.base.slotCopyGrowth, copies) : (1 + P.base.roomCopyStep * copies) * Math.pow(P.base.extraRoomGrowth, roomsPastCap(n, copies));
       // D-0455: a slot of an unlimited Job (max null) is an unlimited upgrade: goods and gold, no Prestige ("prestige is ultimately LIMITED")
-      return priced(c.slot![t - 1]!, t, mult, n.kind === 'slot' && n.max == null ? 0 : pr.slotBase + copies);
+      // E-0357 (D-0854: the manpower limit is the gate, not the rooms): a room or cell holds P.prestige.roomPrestige (rungs already raise the limit)
+      return priced(c.slot![t - 1]!, t, mult, n.kind === 'room' ? pr.roomPrestige : n.max == null ? 0 : pr.slotBase + copies);
     }
     default: {
       // D-0790: the decay research: each level the tier-4 other node's price × growth^level, its Prestige + level

@@ -756,7 +756,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(room.max).toBeNull();
     expect(room.copyTiers).toHaveLength(P.base.dormRooms[4]! - P.base.dormRooms[0]!);
     const c0 = nodeCost('Dormitory', room, 0), c1 = nodeCost('Dormitory', room, 1);
-    expect(c1.prestige).toBe(c0.prestige + 1);
+    expect(c1.prestige).toBe(P.prestige.roomPrestige); expect(c0.prestige).toBe(P.prestige.roomPrestige); // E-0357 (D-0854): a room holds a flat P.prestige.roomPrestige (0), not 1 + copies
     expect(c1.gold).toBeGreaterThan(c0.gold);
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
     expect(s.base.buildings.Dormitory!.nodes.room).toBe(1);

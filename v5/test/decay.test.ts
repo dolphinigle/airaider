@@ -16,7 +16,7 @@ describe('D-0790: weekly decay', () => {
     expect(goodDecay(s, 'wood', 100)).toBeCloseTo(100 * P.base.decay.goods);
     expect(goodDecay(s, 'vegetables', 100)).toBeCloseTo(100 * P.base.decay.perishable);
     expect(goldDecay(s, 1000)).toBe(Math.floor(1000 * P.base.decay.gold));
-    expect(goldDecay(s, 99)).toBe(0);
+    expect(goldDecay(s, Math.ceil(1 / P.base.decay.gold) - 1)).toBe(0); // a purse under 1 / rate loses nothing (floor)
     expect(goldDecay(s, -50)).toBe(0);
     s.stock = { wood: 50, vegetables: 20 }; s.gold = 450;
     const d = decayWeek(s);
