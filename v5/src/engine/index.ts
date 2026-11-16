@@ -69,10 +69,10 @@ export type { FighterView, Matchup } from './fight';
 export { goodsView, hungerPreview, idleUnits, mainScreen, medicineNote, mercRing, needNotes, prepPending, prestigeBreakdown, prestigeFormula, previewWeek, rationView, stockView, topBar, weekPlan } from './week';
 export type { GoodLine, GoodsGroupView, HungerLine, RationView, StockGroupView, PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan, WeekPreview } from './week';
 // ui-language.md sections 5, 6 and 9 (week/views.ts): the gauges' and costs' reads (the projection with Morale, the level gate, a building's key number, the Prestige track, a cost's chips, the Pit's XP)
-export { buildingWp, weekTiles, figText, raisesOf, raisesText, autoPaint, lastGood, planTiles, recipesAt, tilePrice, tileTotals, tileYield } from './base';
+export { buildingWp, weekTiles, figText, raisesOf, raisesText, autoPaint, keysCheapFirst, lastGood, planTiles, recipeCost, recipesAt, tileGood, tileKey, tileKeys, tileLabel, tilePrice, tileRecipe, tileTotals, tileYield } from './base';
 export { innResult } from './week/views';
 export { assignAdd, assignEffect, buildingKey, tileView, workNote, workText, costView, levelGate, levelNote, levelGain, levelSummary, levelUpPreview, moraleBreakdown, moraleParts, moraleSources, needScore, pitXp, prestigeBar, previewMorale, unmetMercs, workDoes, goodsBreakdown, goodsCardText, flowFig } from './week/views';
-export type { AssignEffect, TileCell, TileGood, TileView, BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, LevelUpPreview, MoraleBreakdown, MoraleBreakdownRow, MoraleParts, MoraleRow, MoraleSources, NeedScore, PrestigeBar, PrestigeRung, GoodsBreakdown, GoodsCard } from './week/views';
+export type { AssignEffect, TileCell, TileGood, TilePick, TileView, BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, LevelUpPreview, MoraleBreakdown, MoraleBreakdownRow, MoraleParts, MoraleRow, MoraleSources, NeedScore, PrestigeBar, PrestigeRung, GoodsBreakdown, GoodsCard } from './week/views';
 // research-screen.md (week/research.ts): the Research screen's view models (building trees, the map, Ready now, the needs bar, buy previews, upkeep)
 export {
   GOALS, LANES, LANE_BUILDINGS, buildingTree, cardLine, jobLine, treeJob, defaultBuilding, everyNode, gaugeScale, goalsOf, keyInfo, keyValue, laneOf, namesOf, needsBar, previewBuy, buyPreviewText, workChange, readyCount, readyList,

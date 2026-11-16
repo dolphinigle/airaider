@@ -27,7 +27,7 @@ function rich(): GameState {
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 1000;
   for (const b of ['Garden', 'Mess Hall', 'Farm']) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
-  s.stock.meat = 30;
+  s.stock.mushrooms = 30;
   return { ...s, screen: { name: 'research' } };
 }
 const nodes = (s: GameState): RNode[] => everyNode(s);
@@ -57,15 +57,15 @@ describe('Research effect lines say what a node raises, from data (D-0503)', () 
     expect(t2('Mess Hall')[0]).toMatchObject({ part: 'eff', of: 'Food' });
     expect(t2('Library')).toEqual([expect.objectContaining({ part: 'eff', of: 'Prestige' })]); // D-0666: a Prestige step gives what every step gives
     expect(t2('Garden')).toEqual([expect.objectContaining({ part: 'eff', of: 'Prestige' })]);
-    const meat = treeOf('Mess Hall').find(n => n.id === 'toggle:Meat')!;
+    const meat = treeOf('Mess Hall').find(n => n.id === 'toggle:Mushrooms')!;
     expect(raisesOf('Mess Hall', meat)).toEqual([{ part: 'base', of: 'Food', amount: 2, unit: 'points' }]); // goods consumed feed the base
     expect(raisesOf('Farm', treeOf('Farm').find(n => n.kind === 'slot')!)).toEqual([]);
   });
   it('shows it in the tree and in the text UI Research screen, line for line', () => {
     const s = rich();
     const mess = buildingTree(s, 'Mess Hall'), gar = buildingTree(s, 'Garden');
-    expect(treeNodes(mess).find(n => n.key === 't2')!.line).toBe(`+${Math.round(P.base.tierStepMod * 100)}% Food effectiveness · opens 4 dishes`);
-    expect(treeNodes(mess).find(n => n.key === 'toggle:Meat')!.line).toBe('+2 base Food a merc while meat is in stock');
+    expect(treeNodes(mess).find(n => n.key === 't2')!.line).toBe(`+${Math.round(P.base.tierStepMod * 100)}% Food effectiveness · opens 3 dishes`);
+    expect(treeNodes(mess).find(n => n.key === 'toggle:Mushrooms')!.line).toBe('+2 base Food a merc while mushrooms is in stock');
     const g2 = treeNodes(gar).find(n => n.key === 't2')!.line;
     expect(g2).toContain(`+${Math.round(P.base.tierStepMod * 100)}% Prestige effectiveness`);
     expect(g2).not.toMatch(/◆|base work/); // D-0666: no ◆ and no standing base a step

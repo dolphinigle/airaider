@@ -33,7 +33,7 @@ function rich(): GameState {
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 200;
   for (const b of ['Mess Hall', 'Farm']) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
-  s.stock.meat = 30;
+  s.stock.mushrooms = 30;
   return { ...s, screen: { name: 'research' } };
 }
 
@@ -79,12 +79,12 @@ describe('every building\'s tree (D-0491: roleplaying step names, effect lines f
     }
   });
 
-  it('makes effect lines from data: a step "+15% …", a need item "+2 Food a merc while meat is in stock", a place "+1 place (n → n+1)", a yield "also …"', () => {
+  it('makes effect lines from data: a step "+15% …", a need item "+2 Food a merc while mushrooms is in stock", a place "+1 place (n → n+1)", a yield "also …"', () => {
     const s = rich(), mess = buildingTree(s, 'Mess Hall'), farm = buildingTree(s, 'Farm');
     const find = (t: ReturnType<typeof buildingTree>, key: string): RNode => treeNodes(t).find(n => n.key === key)!;
-    expect(find(mess, 't2').line).toBe(`+${Math.round(P.base.tierStepMod * 100)}% Food effectiveness · opens 4 dishes`);
-    expect(find(mess, 'toggle:Meat')).toMatchObject({ name: 'Roast Meat', line: '+2 base Food a merc while meat is in stock', effect: { lever: 'base', scope: 'need:Food', amount: 2, cond: 'stock', raises: [{ part: 'base', of: 'Food', amount: 2, unit: 'points' }] } });
-    expect(find(mess, 'toggle:Woodenware').line).toBe('+2 base Food a merc · woodenware lasts');
+    expect(find(mess, 't2').line).toBe(`+${Math.round(P.base.tierStepMod * 100)}% Food effectiveness · opens 3 dishes`);
+    expect(find(mess, 'toggle:Mushrooms')).toMatchObject({ name: 'Fried Mushrooms', line: '+2 base Food a merc while mushrooms is in stock', effect: { lever: 'base', scope: 'need:Food', amount: 2, cond: 'stock', raises: [{ part: 'base', of: 'Food', amount: 2, unit: 'points' }] } });
+    expect(find(buildingTree(s, 'Tavern'), 'toggle:Woodenware').line).toBe('+2 base Drink a merc · woodenware lasts'); // D-0872: woodenware left Food, a durable in Drink
     expect(find(farm, 'slot0').line).toMatch(/^\+1 place \(\d+ → \d+\)$/);
     expect(find(farm, 'yield:flax').line).toBe('also grows flax · Needs Nature 2') // D-0552: a gated good says so;
     expect(find(farm, 'gold:vegetables').line).toMatch(/^\+5% vegetables effectiveness a level/);
@@ -140,7 +140,7 @@ describe('the buy preview (research-screen.md "Honesty": the engine\'s own numbe
     }
   });
 
-  it('Roast Meat with meat in stock raises Food a merc and the mercs\' mean Morale; a short buy previews with the gold lent', () => {
+  it('Fried Mushrooms with meat in stock raises Food a merc and the mercs\' mean Morale; a short buy previews with the gold lent', () => {
     const s = rich();
     const server = s.roster.mercs.find(m => canWork(m, JOBS['Mess Hall']![0]!))!;
     for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== server.id);
@@ -150,7 +150,7 @@ describe('the buy preview (research-screen.md "Honesty": the engine\'s own numbe
     const scribe = s.roster.mercs.find(m => m.id !== server.id && canWork(m, JOBS.Library![0]!))!;
     for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== scribe.id);
     run(s, { t: 'assign', unit: scribe.id, building: 'Library', job: 0 });
-    const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Meat')!;
+    const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Mushrooms')!;
     expect(meat.state).toBe('ready');
     expect(meat.note).toBeNull();
     const p = previewBuy(s, meat);
@@ -221,7 +221,7 @@ describe('the key-number gauge (research-screen.md "The WP gauge")', () => {
     for (const e of s.base.prestige.entries) e.cost = 0; // the mark is the undimmed value: no Prestige shortage (the standing base of D-0500 moved a knife-edge one)
     const full = gaugeScale(s, 'Mess Hall');
     expect(full).toBeGreaterThanOrEqual(keyValue(s, 'Mess Hall'));
-    const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Meat')!;
+    const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Mushrooms')!;
     const after = step(s, meat.cmd!).state;
     for (const e of after.base.prestige.entries) e.cost = 0; // D-0606: the unstaffed Library is the fixture's only Prestige now, so the dish's own ◆ would dim it
     expect(keyValue(after, 'Mess Hall')).toBeGreaterThan(keyValue(s, 'Mess Hall'));

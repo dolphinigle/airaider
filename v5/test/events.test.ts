@@ -228,12 +228,12 @@ describe('D-0406: Need Drain and Need Met Free', () => {
     s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 5);
     s.base.buildings['Mess Hall']!.jobs[0]!.workers = [s.roster.mercs[0]!.id];
     s.stock.vegetables = vegetables;
-    s.stock.meat = vegetables;
+    s.stock.mushrooms = vegetables;
     if (toggles === false) for (const k of Object.keys(s.base.buildings['Mess Hall']!.toggles)) s.base.buildings['Mess Hall']!.toggles[k] = false;
     if (event) force(s, event);
     const ev: GameEvent[] = [];
     runHomeWork(s, [], ev);
-    const food = (): number => (s.stock.vegetables ?? 0) + (s.stock.meat ?? 0); // the Food goods only: the other rations draw too (D-0451)
+    const food = (): number => (s.stock.vegetables ?? 0) + (s.stock.mushrooms ?? 0); // the Food goods only: the other rations draw too (D-0451)
     const before = food();
     consumeNeeds(s, ev); setMorale(s, ev);
     const after = food();
@@ -261,20 +261,20 @@ describe('D-0406: Need Drain and Need Met Free', () => {
     const s0 = newGame({ seed: 3 });
     s0.base.buildings['Mess Hall'] = makeBuilding('Mess Hall', 5);
     const mh0 = s0.base.buildings['Mess Hall']!;
-    mh0.nodes['t2'] = 1; mh0.nodes['toggle:Meat'] = 1; mh0.tier = 2; mh0.toggles['toggle:Meat'] = false; // owned, but left off
+    mh0.nodes['t2'] = 1; mh0.nodes['toggle:Mushrooms'] = 1; mh0.tier = 2; mh0.toggles['toggle:Mushrooms'] = false; // owned, but left off
     mh0.jobs[0]!.workers = [s0.roster.mercs[0]!.id];
-    s0.stock.vegetables = 100; s0.stock.meat = 100;
-    const score = (event?: string): { food: number; meat: number } => {
+    s0.stock.vegetables = 100; s0.stock.mushrooms = 100;
+    const score = (event?: string): { food: number; mushrooms: number } => {
       const s = copy(s0);
       if (event) force(s, event);
       const ev: GameEvent[] = [];
-      runHomeWork(s, [], ev); const meat0 = s.stock.meat!; consumeNeeds(s, ev); setMorale(s, ev);
-      return { food: s.roster.mercs[1]!.needs.Food ?? 0, meat: meat0 - s.stock.meat! };
+      runHomeWork(s, [], ev); const meat0 = s.stock.mushrooms!; consumeNeeds(s, ev); setMorale(s, ev);
+      return { food: s.roster.mercs[1]!.needs.Food ?? 0, mushrooms: meat0 - s.stock.mushrooms! };
     };
     const off = score(), free = score('need.food.free');
-    expect(off.meat).toBe(0);
-    expect(free.meat).toBe(0); // no stock used, even by the switched-on item
-    expect(free.food).toBeGreaterThan(off.food); // the Meat item counts
+    expect(off.mushrooms).toBe(0);
+    expect(free.mushrooms).toBe(0); // no stock used, even by the switched-on item
+    expect(free.food).toBeGreaterThan(off.food); // the Mushrooms item counts
   });
   it('Need Met Free expires with the week: the next deal replaces it and the player\'s own toggles are back', () => {
     const s = mid(2, 12);

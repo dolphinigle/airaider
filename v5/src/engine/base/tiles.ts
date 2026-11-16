@@ -9,7 +9,7 @@ import { BUILDINGS, GOODS } from '../data';
 import type { BuildingState, GameState, TilePlan, TileRow } from '../types';
 import { haltsGood } from '../calendar';
 import { activeNodes } from './rules';
-import { buildTier, isProduction, treeOf, unitWork } from './tree';
+import { buildTier, goodValue, isProduction, treeOf, unitWork } from './tree';
 
 const EPS = 1e-9;
 
@@ -22,20 +22,49 @@ export function unlockedGoods(s: GameState, b: BuildingState, act = activeNodes(
 /** A good's recipes at a building (alternatives; [] for a good gathered from nothing). */
 export const recipesAt = (building: string, good: string): string[][] => GOODS[good]?.sources.find(x => x.building === building)?.recipes ?? [];
 
-/** D-0549: a new production building's tiles: P.base.tile.start, painted with its starting goods in turn. */
+// ------------------------------------------------------------ D-0871: one tile, one recipe
+// A tile's paint is a tile key: the good's name where the building has one way to make it (or gathers it from nothing), else the
+// good and that recipe's inputs, "oil/fish", "meal/vegetables+meat+fish". The tile draws only its own recipe's inputs.
+
+/** The tile key of a good's recipe at a building (`recipe` the inputs; the good alone when it has one way here). */
+export const tileKey = (building: string, good: string, recipe: string[]): string => (recipesAt(building, good).length > 1 ? `${good}/${recipe.join('+')}` : good);
+/** Every tile key a good has at a building, one a recipe, in the ledger's order. */
+export const tileKeys = (building: string, good: string): string[] => {
+  const rs = recipesAt(building, good);
+  return rs.length > 1 ? rs.map(r => tileKey(building, good, r)) : [good];
+};
+/** The good a tile key makes. */
+export const tileGood = (key: string): string => key.split('/')[0]!;
+/** A tile key's recipe at a building: its inputs ([] gathered from nothing), or null when the key names no recipe there. */
+export function tileRecipe(building: string, key: string): string[] | null {
+  const g = tileGood(key), rs = recipesAt(building, g);
+  if (!key.includes('/')) return rs.length <= 1 ? (rs[0] ?? []) : null;
+  return rs.find(r => tileKey(building, g, r) === key) ?? null;
+}
+/** A tile key as both UIs name it: "oil ← fish" (a good with several recipes here), else the good. */
+export const tileLabel = (key: string): string => (key.includes('/') ? `${tileGood(key)} ← ${key.slice(key.indexOf('/') + 1).split('+').join(' + ')}` : key);
+/** D-0871 (Claude's reading of "the cheaper first"): a recipe's cost here, its inputs' value plus its own work (D-0894). */
+export const recipeCost = (good: string, recipe: string[]): number => recipe.reduce((a, x) => a + goodValue(x), 0) + unitWork(good, recipe);
+/** A good's tile keys at a building, the cheapest recipe first (ledger order on a tie). */
+export const keysCheapFirst = (building: string, good: string): string[] =>
+  tileKeys(building, good).map((k, i) => ({ k, i, c: recipeCost(good, tileRecipe(building, k) ?? []) })).sort((a, z) => a.c - z.c || a.i - z.i).map(x => x.k);
+
+/** D-0549: a new production building's tiles: P.base.tile.start, painted with its starting goods in turn (each its cheapest recipe). */
 export function startTiles(name: string): (string | null)[] {
   if (!isProduction(name)) return [];
   const goods = BUILDINGS[name]!.base.goods;
-  return Array.from({ length: P.base.tile.start }, (_, i) => goods[i % goods.length] ?? null);
+  return Array.from({ length: P.base.tile.start }, (_, i) => { const g = goods[i % goods.length]; return g ? keysCheapFirst(name, g)[0]! : null; });
 }
 
 /** D-0549, D-0554: the gold of a building's bought tile `k` (0-based): P.base.tile.gold by the building's Build tier × growth^k, gold only. */
 const tileCost = (name: string, k: number): number => Math.round(P.base.tile.gold[buildTier(name) - 1]! * Math.pow(P.base.tile.growth, k));
 /** D-0549, D-0554: the next tile's gold (tileCost of the tiles bought so far). */
 export const tilePrice = (b: BuildingState): number => tileCost(b.name, Math.max(0, b.tiles.length - P.base.tile.start));
-/** The good a bought tile copies: the last painted tile's (else the building's first starting good). */
-export const lastGood = (b: BuildingState): string | null =>
-  [...b.tiles].reverse().find((g): g is string => !!g) ?? BUILDINGS[b.name]?.base.goods[0] ?? null;
+/** The paint a bought tile copies: the last painted tile's (else the building's first starting good, its cheapest recipe). */
+export const lastGood = (b: BuildingState): string | null => {
+  const g = BUILDINGS[b.name]?.base.goods[0];
+  return [...b.tiles].reverse().find((k): k is string => !!k) ?? (g ? keysCheapFirst(b.name, g)[0]! : null);
+};
 /** D-0549: the gold every tile bought so far cost (each at its price then), over the base: the bench's tile sink. */
 export function tileTotals(s: GameState): { tiles: number; gold: number } {
   let tiles = 0, gold = 0;
@@ -45,9 +74,9 @@ export function tileTotals(s: GameState): { tiles: number; gold: number } {
   return { tiles, gold };
 }
 
-/** Units of a good one full tile (1 base WP) makes: the WP's units at the good's own work (D-0302); `eff` the building's (with the
- *  week's scale), `boost` the good's own boost Effectiveness on the same scale (D-0549). */
-export const tileYield = (good: string, eff: number, boost = 0): number => (eff + boost) / unitWork(good);
+/** Units of a good one full tile (1 base WP) makes: the WP's units at the good's own work (D-0302) for the tile's recipe (D-0894;
+ *  absent: the good's first recipe); `eff` the building's (with the week's scale), `boost` the good's own boost Effectiveness on the same scale (D-0549). */
+export const tileYield = (good: string, eff: number, boost = 0, recipe?: string[]): number => (eff + boost) / unitWork(good, recipe);
 /**
  * D-0549: each good's boost Effectiveness at a building: pct × its copies, each copy at its Prestige entry's efficiency (held like every
  * Prestige cost, D-0292: a shortfall dims the newest boost first; a disabled copy adds nothing). Added to the building's Effectiveness
@@ -94,30 +123,33 @@ const pool = (ws: PlanWorker[]): { w: PlanWorker; left: number }[] =>
  * now, winter, at its target, inputs short) is skipped and costs nothing; one whose gate no present worker meets is skipped ('skill');
  * otherwise the qualified workers with work left fill it, the lowest skill level first, up to 1 WP, less where its good reaches its
  * target ('target', the rest moves on) or an input runs out ('part' with `needs`); with their work spent it idles. Work below every
- * gate is left unused. Inputs are drawn one unit each a unit made, from the first recipe whose inputs are all in stock.
+ * gate is left unused. D-0871: a tile runs its own recipe (its key), drawing one unit of each of its inputs a unit made; short of
+ * one it is skipped.
  */
 export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePlan {
   const unlocked = new Set(unlockedGoods(s, b)), targets = b.targets ?? {}, stock: Record<string, number> = { ...s.stock };
   const raw = x.workers.reduce((a, w) => a + w.power, 0), ws = pool(x.workers);
   let idle = 0, rest = raw; // the work left, kept as one running sum as D-0549 did (the same floats with no gate)
   const made: Record<string, number> = {}, drawn: Record<string, number> = {};
-  const rows = x.goods.map((g): TileRow => {
-    const r: TileRow = { good: g, state: 'empty', share: 0, units: 0, recipe: [], workers: [] };
-    if (!g) return r;
+  const rows = x.goods.map((key): TileRow => {
+    const g = key ? tileGood(key) : null;
+    const r: TileRow = { good: g, key, state: 'empty', share: 0, units: 0, recipe: [], workers: [] };
+    if (!g || !key) return r;
     const gate = tileGate(b.name, g);
     if (gate > 1) r.gate = gate;
     const skip = (why: NonNullable<TileRow['why']>, needs?: string[]): TileRow => ({ ...r, state: 'skip', why, ...(needs ? { needs } : {}) });
-    if (!unlocked.has(g)) return skip('locked');
+    const recipe = tileRecipe(b.name, key);
+    if (!unlocked.has(g) || !recipe) return skip('locked');
     if (haltsGood(s, b.name, g)) return skip('winter');
     const tgt = targets[g], have = stock[g] ?? 0;
     if (tgt != null && have >= tgt - EPS) return skip('target');
-    const recipes = recipesAt(b.name, g), recipe = recipes.length ? recipes.find(rc => rc.every(i => (stock[i] ?? 0) > EPS)) : [];
-    if (!recipe) return skip('input', recipes.map(rc => rc.filter(i => (stock[i] ?? 0) <= EPS)).sort((p, q) => p.length - q.length)[0] ?? []);
+    const short = recipe.filter(i => (stock[i] ?? 0) <= EPS);
+    if (short.length) return skip('input', short);
     const able = ws.filter(o => meetsGate(o.w, gate));
     if (!able.length) return skip('skill');
     const rem = able.length === ws.length ? rest : able.reduce((a, o) => a + o.left, 0); // every worker qualifies: the running sum (D-0549's floats)
     if (rem <= EPS) { idle++; return { ...r, state: 'idle' }; }
-    const pf = tileYield(g, x.eff, x.boost?.[g]), cap = Math.min(1, rem);
+    const pf = tileYield(g, x.eff, x.boost?.[g], recipe), cap = Math.min(1, rem);
     const room = tgt == null ? Infinity : (tgt - have) / pf;
     const roomIn = Math.min(Infinity, ...recipe.map(i => (stock[i] ?? 0) / pf));
     const fill = Math.max(0, Math.min(cap, room, roomIn)), units = fill * pf;
@@ -143,30 +175,32 @@ export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePla
 /**
  * D-0549's Auto planner, today's rule kept (D-0300, D-0324): lowest stock first among the goods below their make-until target
  * (no target: always below), as a tile at a time. Grid order: each tile the workers' work reaches is painted with the good lowest
- * in stock (counting what the tiles before it make) that can work now (not halted, inputs in stock, D-0552: a qualified worker with
- * work left), and its work is spent as planTiles would; a tile past the work, or with no good that can work, keeps its paint.
- * `goods`: the goods it may pick (the building's unlocked goods by default; the auto-player passes the ones it wants). `reach`: the
- * tiles the work reaches.
+ * in stock (counting what the tiles before it make) that can work now (not halted, a recipe's inputs in stock, D-0552: a qualified
+ * worker with work left), and its work is spent as planTiles would; a tile past the work, or with no good that can work, keeps its
+ * paint. D-0871: the good's recipe tile whose inputs are in stock, the cheaper first (keysCheapFirst). `goods`: the goods it may pick
+ * (the building's unlocked goods by default; the auto-player passes the ones it wants). `reach`: the tiles the work reaches.
  */
 export function autoPaint(s: GameState, b: BuildingState, x: Omit<PlanInput, 'goods'> & { goods?: string[] }): { tiles: (string | null)[]; reach: number } {
   const unlocked = unlockedGoods(s, b), goods = (x.goods ?? unlocked).filter(g => unlocked.includes(g) && !haltsGood(s, b.name, g));
   const targets = b.targets ?? {}, stock: Record<string, number> = { ...s.stock }, ws = pool(x.workers);
   let reach = 0, rest = x.workers.reduce((a, w) => a + w.power, 0); // the running sum as D-0549 kept it (the same floats with no gate)
   const leftFor = (g: string): number => { const able = ws.filter(o => meetsGate(o.w, tileGate(b.name, g))); return able.length === ws.length ? rest : able.reduce((a, o) => a + o.left, 0); };
+  const keyFor = (g: string): string | undefined => keysCheapFirst(b.name, g).find(k => (tileRecipe(b.name, k) ?? []).every(i => (stock[i] ?? 0) > EPS));
   const tiles = b.tiles.map(cur => {
     if (rest <= EPS) return cur;
-    const ok = goods.filter(g => (targets[g] == null || (stock[g] ?? 0) < targets[g]! - EPS) && (!recipesAt(b.name, g).length || recipesAt(b.name, g).some(rc => rc.every(i => (stock[i] ?? 0) > EPS))) && leftFor(g) > EPS);
+    const ok = goods.filter(g => (targets[g] == null || (stock[g] ?? 0) < targets[g]! - EPS) && !!keyFor(g) && leftFor(g) > EPS);
     const g = ok.sort((p, q) => (stock[p] ?? 0) - (stock[q] ?? 0))[0];
     if (!g) return cur;
     reach++;
-    const pf = tileYield(g, x.eff, x.boost?.[g]), tgt = targets[g], recipe = recipesAt(b.name, g).find(rc => rc.every(i => (stock[i] ?? 0) > EPS)) ?? [];
+    const key = keyFor(g)!, recipe = tileRecipe(b.name, key) ?? [];
+    const pf = tileYield(g, x.eff, x.boost?.[g], recipe), tgt = targets[g];
     const fill = Math.max(0, Math.min(1, leftFor(g), tgt == null ? Infinity : (tgt - (stock[g] ?? 0)) / pf, ...recipe.map(i => (stock[i] ?? 0) / pf)));
     let need = fill;
     for (const o of ws) if (need > 1e-9 && meetsGate(o.w, tileGate(b.name, g))) { const take = Math.min(o.left, need); o.left -= take; need -= take; }
     rest -= fill;
     stock[g] = (stock[g] ?? 0) + fill * pf;
     for (const i of recipe) stock[i] = (stock[i] ?? 0) - fill * pf;
-    return g;
+    return key;
   });
   return { tiles, reach };
 }

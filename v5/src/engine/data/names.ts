@@ -35,8 +35,8 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '🍲', gold: 'Hearty Portions', role: 'Mercs eat here. What they eat is their Food Morale.', build: 'Lay the tables.', noun: 'dishes',
     steps: [s('Long Tables', 'Room for the whole company at once.'), s('Stone Hall', 'Flagstones and a real hearth.'), s('Feast Hall', 'Banners on the beams, songs every night.')],
     items: {
-      'Raw vegetables': 'Raw Vegetables', Meat: 'Roast Meat', Fish: 'Fish Fry', Fruit: 'Fruit Bowls', Woodenware: 'Wooden Bowls', Meal: 'Cooked Meals',
-      Bread: 'Fresh Bread', Cheese: 'Cheese Board', Sweets: 'Honey Cakes', Feast: 'Feast Nights', Pottery: 'Glazed Crockery',
+      'Raw vegetables': 'Raw Vegetables', Fish: 'Fish Fry', Fruit: 'Fruit Bowls', Mushrooms: 'Fried Mushrooms', Meal: 'Cooked Meals',
+      Bread: 'Fresh Bread', Cheese: 'Cheese Board', Sweets: 'Honey Cakes', Feast: 'Feast Nights', Roast: 'Herb Roast',
     },
   },
   Tavern: {
@@ -51,16 +51,16 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '🛁', gold: 'Hotter Water', role: 'Mercs wash here. Their baths and kit are their Hygiene Morale.', build: 'Heat the first tub.', noun: 'comforts',
     steps: [s('Sauna', 'Hot stones and a cold plunge.'), s('Tiled Baths', 'Warm tiles, clean water.'), s('Marble Thermae', "A bath fit for a lord's guard.")],
     items: {
-      'Hot bath': 'Hot Bath', Soap: 'Soap Bars', 'Basic clothes': 'Clean Robes', 'Very hot bath': 'Coal Stove', 'Barber (iron or steel tools)': "Barber's Chair",
-      Cloaks: 'Warm Cloaks', 'Herbal bath': 'Herbal Soak', 'Steam room': 'Ember Steam Room', Spa: 'Salt Scrub', 'Hair dye': 'Dye Parlour',
+      'Hot bath': 'Hot Bath', Soap: 'Soap Bars', 'Very hot bath': 'Coal Stove', 'Bath oil': 'Bath Oil', Towels: 'Wool Towels', 'Bath salts': 'Bath Salts',
+      'Wash basins': 'Wash Basins', 'Steam room': 'Ember Steam Room', 'Hair dye': 'Dye Parlour', Perfume: 'Perfume',
     },
   },
   Laundry: {
     icon: '🧥', gold: 'Stronger Lye', role: 'Mercs get their kit mended here. What they wear is their Clothing Morale.', build: 'String a washing line.', noun: 'garments',
     steps: [s('Wash House', 'Tubs, paddles and a drying yard.'), s('Tailor Room', 'Needles, thread and a patient hand.'), s('Outfitters', 'Every merc dressed like a captain.')],
     items: {
-      Linen: 'Linen Shirts', 'Basic clothes': 'Work Clothes', Boots: 'Sturdy Boots', Washing: 'Wash Day', 'Belts and clasps': 'Belts and Clasps',
-      Cloak: 'Travel Cloaks', 'Laundry soap': 'Laundry Soap', 'Fine clothes': 'Fine Clothes', Jewelry: 'Rings and Brooches', 'Fine boots': 'Fine Boots',
+      Linen: 'Linen Shirts', 'Basic clothes': 'Work Clothes', Boots: 'Sturdy Boots', Leather: 'Leather Jerkins', 'Belts and clasps': 'Belts and Clasps',
+      Cloak: 'Travel Cloaks', Gloves: 'Wool-lined Gloves', 'Fine clothes': 'Fine Clothes', Jewelry: 'Rings and Brooches', 'Fine boots': 'Fine Boots',
     },
   },
   Infirmary: {
@@ -75,8 +75,8 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'Common Room': {
     icon: '🎻', gold: 'Livelier Nights', role: 'Mercs unwind here. The fun on offer is their Entertainment Morale.', build: 'Benches, a fire, a fiddle.', noun: 'pastimes',
     steps: [s('Gaming Hall', 'Dice, cards and loud arguments.'), s('Fight Club', 'A ring of rope and a lot of shouting.'), s('Playhouse', 'A stage, a curtain, a full house.')],
-    items: { 'Common Room': 'Fireside Songs', Den: 'The Den', Games: 'Dice and Cards', 'Brawling Cage': 'Brawling Cage', Theatre: 'Theatre Nights', Magicians: 'Magic Shows' },
-    specials: { Den: 'a back room for the rowdy ones' },
+    items: { 'Common Room': 'Fireside Songs', Den: 'The Den', Games: 'Dice and Cards', 'Brawling Cage': 'Brawling Cage', Reading: 'Reading Corner', Theatre: 'Theatre Nights', Magicians: 'Magic Shows', Painting: 'Painting' },
+    specials: { Den: 'a back room for the rowdy ones', 'Brawling Cage': 'a ring for bare-knuckle bouts', Theatre: 'a stage for the company\'s players' },
   },
   // ---------------------------------------------------------------- Captives
   'Captive Quarters': {
@@ -88,7 +88,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '🥣', gold: 'Tighter Watch', role: 'Thralls are kept fed and fit here. Their keep is their Terror.', build: 'A fence and a trough.', noun: 'rations',
     steps: [s('Work Pen', 'A yard with a gate and a roof.'), s('Labour Camp', 'Huts, a kitchen, a bell.'), s('Thrall Village', 'They almost forget the walls.')],
     items: {
-      Water: 'Water Trough', Gruel: 'Gruel Pot', 'Basic clothes': 'Rough Smocks', Herbs: 'Herb Pouches', Linen: 'Linen Blankets', Soap: 'Lye Soap', Bandages: 'Bandages',
+      Water: 'Water Trough', Vegetables: 'Turnip Sacks', Gruel: 'Gruel Pot', 'Basic clothes': 'Rough Smocks', Herbs: 'Herb Pouches', Linen: 'Linen Blankets', Soap: 'Lye Soap', Bandages: 'Bandages',
       Bread: 'Black Bread', Juice: 'Fruit Juice', Boots: 'Clogs', Woodenware: 'Wooden Bowls', 'Yard bath': 'Yard Bath', Meal: 'Hot Meals', Cloak: 'Cloaks',
       Cheese: 'Cheese Rinds', Potions: 'Tonics', Beer: 'Small Beer', Games: 'Dice',
     },
@@ -97,8 +97,8 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '🔗', gold: 'Sharper Irons', role: 'Thrall masters keep the thralls in line here. Their dread is Terror.', build: 'A cold room under the keep.', noun: 'tools',
     steps: [s('Dungeon', 'Chains on the walls.'), s('Inquisitory', 'Questions, and the means to ask them.'), s('Black Keep', 'Nobody speaks of it above ground.')],
     items: {
-      Rope: 'Rope Binds', Meat: 'Raw Meat', Leather: 'Leather Straps', 'Iron tools': 'Iron Irons', 'Practice weapons': 'Practice Blades', Cages: 'Hanging Cages',
-      'Dark essence': 'Dark Rites', 'Steel tools': 'Steel Irons', Beasts: 'The Pit Beasts',
+      'Hauling wood': 'Hauling Wood', Rope: 'Rope Binds', 'Breaking stone': 'Breaking Stone', Meat: 'Raw Meat', Leather: 'Leather Straps', 'Iron tools': 'Iron Irons', 'Practice weapons': 'Practice Blades', Cages: 'Hanging Cages',
+      'Dark essence': 'Dark Rites', 'Steel tools': 'Steel Irons', Beasts: 'The Pit Beasts', 'Roast reward': 'Roast Reward',
     },
   },
   'Training Pit': {
@@ -118,14 +118,14 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     items: { 'Animal Treats': 'Animal Treats', 'Salt Lick': 'Salt Lick', 'Blessed Herd': 'Blessed Herd' },
   },
   "Hunter's Lodge": {
-    icon: '🏹', role: 'Hunters gather herbs here, and later meat, hides and fish.', build: 'A hut at the forest edge.', gold: 'Keener Eyes', verb: 'brings in',
+    icon: '🏹', role: 'Hunters gather herbs here, and later mushrooms, meat, hides and fish.', build: 'A hut at the forest edge.', gold: 'Keener Eyes', verb: 'brings in',
     steps: [s('Trapper Camp', 'Snares on every trail.'), s('Hunting Lodge', 'Antlers over the door.'), s("Ranger's Hall", 'The woods have no secrets left.')],
-    items: { Snares: 'Snares', 'Gear Belts': 'Gear Belts', 'Cage Traps': 'Cage Traps' },
+    items: { Snares: 'Snares', 'Hunting Gloves': 'Hunting Gloves', 'Cage Traps': 'Cage Traps' },
   },
   'Work Yard': {
-    icon: '🪓', role: 'Laborers cut wood here, and later draw water and dig sand.', build: 'Clear a yard.', gold: 'Sharper Axes', verb: 'draws',
+    icon: '🪓', role: 'Laborers cut wood here, and later draw water and dig sand and clay.', build: 'Clear a yard.', gold: 'Sharper Axes', verb: 'draws',
     steps: [s('Timber Sheds', 'Dry wood stacks faster.'), s('Lumber Camp', 'Saw pits and a log slide.'), s('Great Lumber Yard', "Cranes, carts and a foreman's bell.")],
-    items: { 'yield:water': 'Dig a Well', 'yield:sand': 'Sand Pit', 'Rope Slings': 'Rope Slings', 'Work Boots': 'Work Boots', 'Hobnailed Boots': 'Hobnailed Boots' },
+    items: { 'yield:water': 'Dig a Well', 'yield:sand': 'Sand Pit', 'yield:clay': 'Clay Pit', 'Rope Slings': 'Rope Slings', 'Work Boots': 'Work Boots', 'Hobnailed Boots': 'Hobnailed Boots' },
   },
   Mine: {
     icon: '⛏️', role: 'Miners dig coal here, and later stone, iron ore and gems.', build: 'Sink the first shaft.', gold: 'Deeper Shafts', verb: 'digs',
@@ -146,7 +146,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Smithy: {
     icon: '⚒️', role: 'Smiths make iron, steel and tools here.', build: 'An anvil and a fire.', gold: 'Hotter Fire', verb: 'smelts',
     steps: [s('Smithy Yard', 'Bellows and a quench tub.'), s('Foundry', 'Molten iron in clay moulds.'), s('Master Smithy', 'Steel that sings when struck.')],
-    card: 'Metal from Foundry', items: { 'Coal Fire': 'Coal Fire', Whetstones: 'Whetstones', 'Fire Forge': 'Fire Forge' },
+    card: 'Metal from Foundry', items: { "Smith's Gloves": "Smith's Gloves", Whetstones: 'Whetstones', 'Fire Forge': 'Fire Forge' },
   },
   'Alchemy Lab': {
     icon: '⚗️', role: 'Alchemists press oil here, and later soap, salves and potions.', build: 'A still and a shelf of jars.', gold: 'Purer Reagents', verb: 'brews',
@@ -196,7 +196,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Salon: {
     icon: '🍷', gold: 'Finer Wine', role: 'Courtiers entertain the nobility here.', build: 'Two chairs and a decanter.',
     steps: [s('Parlour', 'Cushions, candles, gossip.'), s('Drawing Room', 'Music from the next room.'), s('Grand Salon', 'Every noble wants an invitation.')],
-    items: { 'Gaming Tables': 'Gaming Tables', 'Wine Service': 'Wine Service', Banquet: 'Banquets' },
+    items: { 'Gaming Tables': 'Gaming Tables', 'Wine Service': 'Wine Service', 'Perfumed Rooms': 'Perfumed Rooms' },
   },
   Zoo: {
     icon: '🦁', gold: 'Bigger Pens', role: 'Keepers show strange beasts to paying crowds.', build: 'A cage and a curious beast.',

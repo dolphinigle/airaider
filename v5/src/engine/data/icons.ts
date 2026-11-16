@@ -57,7 +57,7 @@ export const GOOD_GLYPH: Record<string, string> = {
   jewelry: '💍', 'iron tools': '🛠️', 'steel tools': '🪛', glassware: '🫙', cages: '🪤', oil: '🫒', soap: '🧼', dye: '🎨', salve: '🧴', spirits: '🥃',
   potion: '🧪', medicines: '💊', liqueur: '🍸', ink: '🖋️', meal: '🍲', feast: '🍗', bread: '🍞', cheese: '🧀', sweets: '🍬', juice: '🧃', tea: '🫖',
   beer: '🍻', wine: '🍷', gruel: '🍚', 'frost essence': '❄️', 'spirit essence': '💫', 'dark essence': '🌑', 'fire essence': '🔥', 'lightning essence': '⚡',
-  'strong fertilizer': '🪴',
+  'strong fertilizer': '🪴', mushrooms: '🍄', gloves: '🧤', fragrance: '💐', roast: '🥩', // D-0871, D-0885, D-0888, D-0895
 };
 export const goodGlyph = (good: string): string => GOOD_GLYPH[good] ?? '📦';
 /** The six needs and the two dreads (the GUI's Needs screen table). */

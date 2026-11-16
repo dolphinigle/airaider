@@ -36,7 +36,7 @@ export interface BuildingState {
   nodes: Record<string, number>; // upgrade-tree nodes bought → copies (node ids: base agent's, from the card and research.json trees)
   jobs: JobState[];
   toggles: Record<string, boolean>; // owned toggles (by toggle name) → on/off; a need or dread good is a toggle too (D-0300)
-  tiles: (string | null)[]; // D-0549: a production building's tiles in grid order, each painted with one good (a workshop's: a station running one recipe) or empty (null); [] for every other building
+  tiles: (string | null)[]; // D-0549: a production building's tiles in grid order, each painted with one tile key (D-0871: one recipe; tiles.ts tileKey: the good, or "oil/fish" where it has several recipes here) or empty (null); [] for every other building
   auto?: boolean;          // D-0549: the Auto switch (once the Auto tiles research is bought): the planner paints the tiles itself, lowest stock first until the make-until target (tiles.ts autoPaint)
   targets?: Record<string, number>; // D-0324: make-until targets by good; a ticked good at or over its target is not made (absent: none)
   boosts?: Record<string, number>;  // D-0453, D-0549: boosts bought here, by good → copies (endless; each holds a Prestige entry); tiles.ts boostMods
@@ -92,6 +92,7 @@ export interface Wp { base: number; eff: number; wp: number; work: number; parts
 export type TileState = 'empty' | 'worked' | 'part' | 'target' | 'idle' | 'skip';
 export interface TileRow {
   good: string | null;
+  key: string | null;      // D-0871: the tile's paint, its tile key (tiles.ts tileKey): the good, or "oil/fish" where the good has several recipes here
   state: TileState;        // worked: a full WP; part: the last tile part-worked (the work ran out, or an input: `needs`); target: stopped at its make-until target; idle: no hands left; skip: cannot work, its WP moves on (`why`)
   why?: 'winter' | 'target' | 'input' | 'locked' | 'skill'; // skip: a food tile in a halt week, the good at its target, inputs short (`needs`), the good not made here now, D-0552: no present worker meets its gate
   gate?: number;           // D-0552: the Job skill level its good needs here (absent: none)
@@ -158,7 +159,7 @@ export type BaseCommand =
   | { t: 'disable'; entry: string } | { t: 'enable'; entry: string } // D-0307
   | { t: 'toggle'; building: string; toggle: string; on: boolean } // D-0300
   | { t: 'innSeek'; skill: string | null }                    // D-0669, D-0690: the Inn's Wanted notice names a skill (null: off), once bought
-  | { t: 'paint'; building: string; tile: number; good: string | null } // D-0549: paint a tile (0-based) with a good, or empty it (null); free in the plan phase, outside choices (any tile, any good: checked by base)
+  | { t: 'paint'; building: string; tile: number; good: string | null } // D-0549: paint a tile (0-based) with a tile key (D-0871: the good, or "oil/fish" for one of its recipes), or empty it (null); free in the plan phase, outside choices (any tile, any key: checked by base)
   | { t: 'buyTile'; building: string }                          // D-0549: one more tile, gold only, copying the last tile's good
   | { t: 'tileMode'; building: string; auto: boolean }           // D-0549: a building's Manual/Auto switch, once the Auto tiles research is bought
   | { t: 'makeUntil'; building: string; good: string; n: number | null } // D-0324: make until n in stock (null clears); any n: outside choices
