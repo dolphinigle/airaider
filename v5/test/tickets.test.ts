@@ -148,7 +148,7 @@ describe('D-0466: every ticket\'s leans appear in the reveal as given (engine fi
     s = step(s, { t: 'reveal', ticket: t.id }).state;
     const after = renderScreen(s, choices(s)), m = s.roster.met[0]!;
     expect(after).toMatch(/Leans: ● Guaranteed 4★ Doctor 🩺: yes, (4|4½|5)★/);
-    expect(after).toContain('Guaranteed wolfkin 🐺: yes');
+    expect(after).toContain('Guaranteed Wolfkin 🐺: yes');
     expect(m.traits.find(x => x.kind === 'race')!.name).toBe('wolfkin');
   });
   it('a promised lean counts toward the cap: at most one combat-skill lean per ticket (D-0556), and every Guaranteed lean is held at the reveal', () => {
