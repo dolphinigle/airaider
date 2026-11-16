@@ -3,7 +3,7 @@
 // M21; L19, L20 engine.test "new game", base.test B21; L21 base.test B8/P2; L25 base.test P26/B32, roster.test, engine.test
 // "every listed choice"; L26 the Stock screen (cli/screens/base.ts) and End week's SHORT line (playtest.test r5).
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeSmithy, openBeds, openForgeNode } from './unlock-helpers';
+import { bedsInfirmary, forgeSmithy, hardGame, openBeds, openForgeNode } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import { applyBaseCommand, makeBuilding } from '../src/engine/base';
 import { firstType, injure, maxHp, newMaterial, restockMarket, wage } from '../src/engine/roster';
@@ -90,7 +90,7 @@ describe('loop.md checklist: the week', () => {
   });
 
   it('L7: after the quest every merc\'s HP is full and injuries stay', () => {
-    let s = newGame({ seed: 7 });
+    let s = hardGame(7); // D-0804: the hard quest on the board
     for (const id of ['q3', 'fill', 'ok', 'end']) s = by(s, id);
     const id = s.quest.run!.squad[0]!;
     injure(s, id, []); // before the run: a wound that stays

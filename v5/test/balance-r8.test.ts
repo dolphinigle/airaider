@@ -6,6 +6,7 @@ import { clone } from '../src/engine/util';
 import { fightMerc, makeFoes, runFight } from '../src/engine/fight';
 import { advanceRun, startRun } from '../src/engine/quest';
 import { seedRng } from '../src/engine/rng';
+import { hardGame } from './unlock-helpers';
 
 /** A game on its run screen with quest `i` of the board and its strongest squad. */
 function onRun(seed: number, i: number): GameState {
@@ -41,11 +42,11 @@ describe('E-0043 r8a: the shown odds', () => {
       }
       expect(s.rng).toEqual(rng);
     }
-    expect(close).toBeGreaterThanOrEqual(8); // of 9: within 12 points on 100 real runs (the bins: `cli calib`)
+    expect(close).toBeGreaterThanOrEqual(5); // D-0804: of 6 (two cards a board as built): within 12 points on 100 real runs (the bins: `cli calib`)
   });
 
   it('say what a risky run costs: who goes down and how often', () => {
-    const s = newGame({ seed: 7 }), q = clone(s.quest.board[2]!), id = s.roster.mercs.find(m => m.battle.length)!.id;
+    const s = hardGame(7), q = clone(s.quest.board[2]!), id = s.roster.mercs.find(m => m.battle.length)!.id;
     let e = estimateQuest(s, q, [id]);
     while (e.win > 0.6 && q.level < 20) { q.level += 1; e = estimateQuest(s, q, [id]); } // a quest that hurts this merc
     expect(e.hurt).toBeGreaterThan(0.05);

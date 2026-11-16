@@ -1,5 +1,7 @@
 // D-0799: the relic forge and the Infirmary's beds open with an upgrade; tests that need either open build it already bought.
 import { BEDS_NODE, FORGE_NODE, firstRelicRung, makeBuilding } from '../src/engine/base';
+import { newGame } from '../src/engine/index';
+import { makeBoard } from '../src/engine/quest/board';
 import { JOBS } from '../src/engine/data';
 import type { BuildingState, GameState } from '../src/engine/types';
 
@@ -24,3 +26,5 @@ export const openNightmare = (s: GameState): GameState => {
   if (b) { Object.assign(b.nodes, { t2: 1, t3: 1, 'special:Hard quests': 1, 'special:Nightmare quests': 1 }); b.tier = Math.max(b.tier, 3) as 3 | 4; }
   return s;
 };
+/** D-0804: a new game whose first board was dealt with Hard quests bought (easy, medium, hard; the dice move on from newGame's). */
+export const hardGame = (seed: number): GameState => { const s = openHard(newGame({ seed })); s.quest.board = makeBoard(s); return s; };

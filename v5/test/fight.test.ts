@@ -7,6 +7,7 @@ import { attackType, estimateFight, estimateQuest, fighterView, fightMerc, fight
 import { improvisedAttack, maxHp, newMerc, rollBattleSkill } from '../src/engine/roster';
 import { DAMAGE_TYPES, ELEMENTS, FAMILY_TYPES, MOVES, classMoves, qualityGlyph, typeLabel, type BattleSkill, type DamageType } from '../src/engine/data';
 import { seedRng } from '../src/engine/rng';
+import { hardGame } from './unlock-helpers';
 import { eventLine } from '../src/cli/screen';
 import type { AbilityMod, FightEvent, FightHit, FightInput, FightMerc, Foe, GameState, Merc, Quest } from '../src/engine/types';
 
@@ -438,7 +439,7 @@ describe('D-0561 items 6, 14: the clock, the events and the result', () => {
 });
 
 describe('combat.md: foes and battle mods', () => {
-  const boards = (): Quest[] => Array.from({ length: 40 }, (_, i) => newGame({ seed: 100 + i }).quest.board).flat();
+  const boards = (): Quest[] => Array.from({ length: 40 }, (_, i) => hardGame(100 + i).quest.board).flat(); // D-0804: the hard quest on (its Immune, its three fights)
 
   it('C17: Swarm fights have 5 foes, Single target fights 1, others 2–4', () => {
     for (const q of boards()) q.nodes.forEach((n, i) => {
@@ -460,7 +461,7 @@ describe('combat.md: foes and battle mods', () => {
   });
 
   it('C22: normal foes share HP, hit and timer from the level table × the foe scales (D-0561 item 7); the boss has bigger ones', () => {
-    const q = newGame({ seed: 9 }).quest.board[2]!;
+    const q = newGame({ seed: 9 }).quest.board[1]!;
     q.size = 2; q.star = 2; q.level = 8; q.difficulty = 'easy'; q.mods = [];
     q.nodes = [{ kind: 'fight', foes: 4, boss: false, gold: 0, drop: null }, { kind: 'fight', foes: 3, boss: true, gold: 0, drop: null }];
     const row = P.fight.table[7]!, g = 2 * P.quest.starFoeFactor * P.quest.sizeThreat[1]!;
@@ -650,7 +651,7 @@ describe('Power and the estimate', () => {
   });
 
   it('estimateQuest: one estimate per fight node, HP carried', () => {
-    const s = newGame({ seed: 6 }), q = s.quest.board[2]!, fighter = s.roster.mercs.find(m => m.battle.length)!;
+    const s = hardGame(6), q = s.quest.board[2]!, fighter = s.roster.mercs.find(m => m.battle.length)!;
     const e = estimateQuest(s, q, [fighter.id]);
     expect(e.fights.length).toBe(q.nodes.filter(n => n.kind === 'fight').length);
     expect(e.win).toBeLessThanOrEqual(Math.min(...e.fights.filter(f => (f.sims?.of ?? 0) > 0).map(f => f.win)));

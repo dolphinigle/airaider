@@ -1,6 +1,6 @@
 // The quest system: docs/design/quests.md Build checklist (board, card, budget, War Room, run, checks, Inn, Market).
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeSmithy, openBeds, openForgeNode, openHard } from './unlock-helpers';
+import { bedsInfirmary, forgeSmithy, hardGame, openBeds, openForgeNode, openHard } from './unlock-helpers';
 import { attrTenths, choices, effLevel, newGame, P, skillAttr, step, worldView } from '../src/engine';
 import type { Command, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
@@ -9,7 +9,7 @@ import { ATTRS, GOODS, JOBS } from '../src/engine/data';
 import { newMaterial, sellables } from '../src/engine/roster';
 import { autoPick } from '../src/cli/policy';
 import { fightShare, makeFoes } from '../src/engine/fight';
-import { advanceRun, bankRun, checkChance, checker, goldMult, makeBoard, nextWeekQuest, questValue, startRun } from '../src/engine/quest';
+import { advanceRun, bankRun, checkChance, checker, goldMult, makeBoard, nextWeekQuest, questBudget, questValue, startRun } from '../src/engine/quest';
 
 const ids = (s: GameState): string[] => choices(s).map(c => c.id);
 const doId = (s: GameState, id: string): GameState => {
@@ -63,7 +63,7 @@ describe('the board (quests.md "The board")', () => {
   });
 
   it('levels are set from the world level (D-0521, D-0522: 5 + rungs / 5, clamped to the squad -2..+1; cards -1 / 0 / +1)', () => {
-    const s = newGame({ seed: 6 });
+    const s = openHard(newGame({ seed: 6 })); // D-0804: the hard card on
     levelUp(s, 8);
     for (const u of s.roster.mercs) for (const x of ATTRS) u.attrs[x] += 100 - attrTenths(u, x); // D-0332: attributes at 10, so the squad fights at Lv 8
     const levels = (rungs: number): number[] => { s.base.prestige.rungs = rungs; return makeBoard(s).map(q => q.level); };
@@ -87,7 +87,7 @@ describe('the quest card (quests.md "The quest card")', () => {
   it('3 + 6. every card holds its full data with the AI off, a line of fights and checks ending in the boss, no other node', () => {
     for (let seed = 1; seed <= 30; seed++) {
       const s = newGame({ seed });
-      expect(s.ai.requests.filter(r => r.kind === 'quest').length).toBe(3); // stage 6: each card asks for its AI text; with the AI off nobody answers
+      expect(s.ai.requests.filter(r => r.kind === 'quest').length).toBe(2); // D-0804: easy and medium as built; stage 6: each card asks for its AI text; with the AI off nobody answers
       for (const q of s.quest.board) {
         expect(q.title && q.hook && q.bossName).toBeTruthy();
         expect(q.foeNames.length).toBeGreaterThanOrEqual(2);
@@ -158,7 +158,7 @@ describe('the value budget (quests.md "The value budget")', () => {
 
   it('5. at equal star a harder quest has a larger budget and a larger enemy budget; only hard has three fights (D-0644)', () => {
     for (const level of [1, 3, 9, 15, 20]) {
-      const s = newGame({ seed: 9 });
+      const s = openHard(newGame({ seed: 9 })); // D-0804: the hard card on
       levelUp(s, level);
       const [e, m, h] = makeBoard(s);
       expect([e!.star, m!.star, h!.star]).toEqual([1, 1, 1]); // no War Room output above 1 yet
@@ -168,7 +168,9 @@ describe('the value budget (quests.md "The value budget")', () => {
       expect([fights(e!), fights(m!), fights(h!)]).toEqual([2, 2, 3]); // D-0644: medium two fights, three reserved for hard
       expect(questFoeHp(e!)).toBeLessThan(questFoeHp(m!)); // the whole quest's foe HP, its card level in (D-0604)
       expect(questFoeHp(m!)).toBeLessThan(questFoeHp(h!));
+      expect(questBudget(h!.size, 'nightmare', h!.level, 1)).toBeGreaterThan(questBudget(h!.size, 'hard', h!.level, 1)); // D-0804: the nightmare the richest, at hard's level
     }
+    expect(P.quest.enemyBudget.nightmare!).toBeGreaterThan(P.quest.enemyBudget.hard!);
   });
 });
 
@@ -257,7 +259,7 @@ describe('the War Room (quests.md "The War Room")', () => {
 
 describe('a run (quests.md "A run")', () => {
   const setup = (seed: number) => {
-    const s = newGame({ seed });
+    const s = hardGame(seed);
     const q = s.quest.board[2]!; // hard: the longest line
     return { s, q, x: withRun(s, q, s.roster.mercs.slice(0, q.size).map(m => m.id)) };
   };
@@ -340,7 +342,7 @@ describe('a run (quests.md "A run")', () => {
   });
 
   it('13. a run that ends early (a wipe) keeps every drop on passed nodes plus the gold for each fight cleared', () => {
-    const s = newGame({ seed: 24 });
+    const s = hardGame(24);
     const q = clone(s.quest.board[2]!);
     const m = s.roster.mercs[0]!;
     const drop = s.quest.board.flatMap(b => b.nodes).find(n => n.drop)!.drop!;
