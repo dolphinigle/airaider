@@ -721,4 +721,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0842](D-0842-every-job-is-labelled-with-who-can-take-it.md) | Every Job is labelled with who can take it: mercs or thralls, mercs only, thralls only | accepted | designer | 2026-11-16 |
 | [D-0843](D-0843-a-thrall-counts-half-a-merc-of-manpower.md) | A thrall counts half a merc of manpower: one Thrall master and four thralls take three mercs' worth | accepted | designer | 2026-11-16 |
 | [D-0844](D-0844-a-jobs-who-label-is-icons-as-relics-use.md) | A Job's who-label is icons, as relics use | accepted | designer | 2026-11-16 |
+| [D-0845](D-0845-the-recruiter-trader-broker-steward-and-trainers-are-mercs-only.md) | The Recruiter, the Trader, the Broker, the Steward and the Trainers are mercs only | accepted | designer | 2026-11-16 |
 <!-- index:end -->
