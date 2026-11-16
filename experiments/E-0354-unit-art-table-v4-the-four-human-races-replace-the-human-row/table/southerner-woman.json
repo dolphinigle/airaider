@@ -374,17 +374,17 @@
   "class": "Ranged",
   "from": null,
   "action": "new",
-  "name": "Mediterranean island archer",
+  "name": "Mediterranean harbour cat-archer",
   "heritage": "mediterranean",
   "skin": "olive",
   "look": "a Mediterranean face: large dark-brown eyes, thick brows, a strong straight nose, a wide laughing mouth, long glossy black waves held back by a gold band, warm olive skin",
   "body_note": "warm olive bare shoulders, back and long legs",
   "dress": "southern",
   "body": "curvy",
-  "archetype_family": "gyaru",
-  "twist": "island archer who flirts with the whole camp, keeps score of her hits on her thigh in kohl, and is always ahead",
-  "personality": "sunny, flirty, loud; lives for an audience and a good wager",
-  "expression": "a bright, flirty wink",
+  "archetype_family": "onee-san",
+  "twist": "harbour archer who shoots fish out of the sea for the harbour's hundred cats, and mothers every stray she meets, cat or merc",
+  "personality": "warm, teasing, motherly; scolds you and feeds you in one breath",
+  "expression": "a warm, teasing smile",
   "clothing_family": "revealing",
   "clothing_subtype": "linen halter dress and sash",
   "clothing": "a short opaque white linen halter dress cut in a deep V lined with a fitted saffron band, the bust fully covered, wrapped high at the waist with a long saffron sash, over fitted saffron shorts, bare shoulders and back, laced sandals to the knee, gold bangles",
@@ -407,7 +407,7 @@
   "work": "animal-handling",
   "transform": "",
   "height_cm": 167,
-  "change": "new southerner row for Bow (Ranged); pose writer: clothing synced from the spec"
+  "change": "new southerner row for Bow (Ranged); pose writer: clothing synced from the spec; repeat: two flirty gyaru archers with a tally gimmick (kohl marks on her thigh vs a charm on every arrow); now a motherly harbour archer who shoots fish for the harbour cats"
  },
  {
   "key": "crossbow",
@@ -669,7 +669,7 @@
   "dress": "southern",
   "body": "curvy",
   "archetype_family": "smug tease",
-  "twist": "smug storm-caller who takes her fee up front and calls the lightning down on the paymaster if it is late",
+  "twist": "smug storm-caller who sells the company fair weather by the day and storms on its enemies by the hour",
   "personality": "smug, mercenary, playful; enjoys being feared a little",
   "expression": "a smug, half-lidded smirk",
   "clothing_family": "skimpy",
@@ -694,7 +694,7 @@
   "work": "negotiation",
   "transform": "",
   "height_cm": 164,
-  "change": "old human-woman lightning-magic row (\"Human storm queen\") moved to southerner: a desert storm-caller; kept; pose writer: clothing synced from the spec"
+  "change": "old human-woman lightning-magic row (\"Human storm queen\") moved to southerner: a desert storm-caller; kept; pose writer: clothing synced from the spec; repeat: tweak: she and the wolfkin storm tyrant both struck whoever paid late; now she sells fair weather to the company and storms to its enemies"
  },
  {
   "key": "dark-magic",
@@ -1407,7 +1407,7 @@
   "dress": "southern",
   "body": "curvy",
   "archetype_family": "stoic warrior",
-  "twist": "jungle tracker who can follow a trail a week cold and has never lost a scout she was leading",
+  "twist": "jungle tracker who can follow a trail a week cold, even after rain, and reads who passed from one bent leaf",
   "personality": "silent, calm, utterly reliable; speaks with her hands",
   "expression": "a calm, watchful gaze",
   "clothing_family": "revealing",
@@ -1432,7 +1432,7 @@
   "work": "survival",
   "transform": "",
   "height_cm": 170,
-  "change": "new southerner row for Survival (Work); pose writer: clothing synced from the spec"
+  "change": "new southerner row for Survival (Work); pose writer: clothing synced from the spec; repeat: tweak: she and the Western alpine guide both had never lost anyone they led; now she reads who passed from one bent leaf"
  },
  {
   "key": "artistry",
@@ -1522,20 +1522,20 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Island war-canoe captain",
+  "name": "Island paddle-race captain",
   "heritage": "beach",
   "skin": "brown",
   "look": "a Polynesian islander face: a broad soft nose, wide high cheekbones, fierce dark eyes, a broad commanding mouth, thick black hair in a high topknot with a shark-tooth pin, warm brown skin with a tattooed chin band",
   "body_note": "warm brown bare midriff, arms and legs with tattoo bands",
   "dress": "western",
   "body": "curvy",
-  "archetype_family": "hot-blooded",
-  "twist": "war-canoe captain who wears the coat of the admiral she sank and leads every boarding from the prow",
-  "personality": "fiery, rousing, fearless; loudest voice on any sea",
-  "expression": "a fierce, rousing shout",
+  "archetype_family": "smug tease",
+  "twist": "canoe captain who out-paddled a whole navy galley in a race for its admiral's coat, and drills every recruit to paddle in time",
+  "personality": "smug, cocky, sharp-tongued; never lets the navy forget it",
+  "expression": "a smug, chin-up smirk",
   "clothing_family": "military",
-  "clothing_subtype": "open admiral's coat over a bandeau",
-  "clothing": "a captured navy-blue admiral's coat with gold epaulettes worn open over a stiff woven red bandeau fully covering the bust, a bare midriff, a short woven wrap skirt over fitted navy shorts, a cutlass belt, bare feet",
+  "clothing_subtype": "won admiral's coat over a bandeau",
+  "clothing": "a navy-blue admiral's coat with gold epaulettes, won in a race, worn open over a stiff woven red bandeau fully covering the bust, a bare midriff, a short woven wrap skirt over fitted navy shorts, a cutlass belt, bare feet",
   "colors": [
    [
     "navy",
@@ -1555,7 +1555,7 @@
   "work": "leadership",
   "transform": "",
   "height_cm": 175,
-  "change": "new southerner row for Leadership (Work); pose writer: clothing synced from the spec"
+  "change": "new southerner row for Leadership (Work); pose writer: clothing synced from the spec; repeat: two hot-blooded commanders who lead every charge or boarding from the front in a conquered people's gear (the Roman legate in orc iron); now a smug canoe captain who won the admiral's coat in a paddling race and drills recruits to paddle in time"
  },
  {
   "key": "intimidation",
@@ -1604,20 +1604,20 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Mediterranean map-maker",
+  "name": "Mediterranean relic curator",
   "heritage": "mediterranean",
   "skin": "olive",
-  "look": "a Mediterranean face: large dark eyes under thick soft brows, a strong straight nose, a grumbling mouth, thick black curls tied back with a pencil behind one ear, olive skin with ink smudges",
+  "look": "a Mediterranean face: large dark eyes under thick soft brows, a strong straight nose, a pursed intent mouth, thick black curls tied back with a pencil behind one ear, olive skin with ink smudges",
   "body_note": "olive skin of the throat and ink-smudged hands",
   "dress": "elven",
   "body": "slender",
-  "archetype_family": "gruff grump",
-  "twist": "sea-chart maker who has redrawn every map the company owns and grumbles that whoever drew the old ones should be drowned",
-  "personality": "blunt, grumbling, exacting; trusts no chart she did not draw",
-  "expression": "a sour frown over a chart",
+  "archetype_family": "obsessive",
+  "twist": "relic curator who gathers one keepsake from every battlefield, labels it in her fine hand, and has started labelling the mercs",
+  "personality": "intent, precise, cheerfully relentless; everything gets a tag",
+  "expression": "an intent, delighted squint",
   "clothing_family": "uniform, body-hugging",
-  "clothing_subtype": "elven riding coat-dress",
-  "clothing": "a fitted sea-green elven riding coat-dress embroidered with silver waves, buttoned close from collar to hip, its skirts falling to the knee over fitted grey leggings, a brass compass on a chain, a satchel of rolled charts, soft knee boots",
+  "clothing_subtype": "elven riding coat-dress with a curator's satchel",
+  "clothing": "a fitted sea-green elven riding coat-dress embroidered with silver waves, buttoned close from collar to hip, its skirts falling to the knee over fitted grey leggings, a brass magnifying glass on a chain, a satchel of labelled keepsakes, soft knee boots",
   "colors": [
    [
     "coat sea green",
@@ -1633,11 +1633,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "an armful of rolled sea charts and a brass compass",
+  "gear": "a brass magnifying glass on a chain and a bundle of paper tags on strings",
   "work": "lore",
   "transform": "",
   "height_cm": 164,
-  "change": "new southerner row for Lore (Work); critic: klutz scholar in spectacles with a stick-pinned bun who recites from memory but gets lost: the same character as the Korean star-chart scholar on this key; leaf-chain elven coat-dress repeats the Roman scroll-librarian; pose writer: clothing synced from the spec"
+  "change": "new southerner row for Lore (Work); critic: klutz scholar in spectacles with a stick-pinned bun who recites from memory but gets lost: the same character as the Korean star-chart scholar on this key; leaf-chain elven coat-dress repeats the Roman scroll-librarian; pose writer: clothing synced from the spec; repeat: two cartographers who redraw every map with an error (the dragonkin man); now a curator who tags one keepsake from every battlefield and has started labelling the mercs"
  },
  {
   "key": "smithing",
@@ -1653,7 +1653,7 @@
   "dress": "southern",
   "body": "curvy",
   "archetype_family": "obsessive",
-  "twist": "goldsmith who spends a month on one filigree bangle and melts it down if a single wire sits wrong",
+  "twist": "goldsmith who spends a month on one filigree bangle and can never bear to sell a finished one, so she wears them all",
   "personality": "intense, tireless, distracted; talks to the gold more than to people",
   "expression": "a fierce, narrow-eyed stare at the work",
   "clothing_family": "revealing",
@@ -1678,7 +1678,7 @@
   "work": "smithing",
   "transform": "",
   "height_cm": 167,
-  "change": "new southerner row for Smithing (Work); critic: third tsundere smith on Smithing, same \"only made it because\" hook; twin: both Indian-style crucible / watered-steel blade smiths; now an obsessive goldsmith on one filigree bangle; pose writer: clothing synced from the spec"
+  "change": "new southerner row for Smithing (Work); critic: third tsundere smith on Smithing, same \"only made it because\" hook; twin: both Indian-style crucible / watered-steel blade smiths; now an obsessive goldsmith on one filigree bangle; pose writer: clothing synced from the spec; repeat: tweak: she and the wolfkin forge mistress both destroyed their own work at one flaw; now she cannot bear to sell a finished bangle and wears them all"
  },
  {
   "key": "roguery",
@@ -1776,7 +1776,7 @@
   "dress": "southern",
   "body": "slender",
   "archetype_family": "gyaru",
-  "twist": "reef-healer who patches up the company with seaweed poultices and winks at every patient until they forget the pain",
+  "twist": "reef-healer who patches up the company with seaweed poultices and tells jokes so bad that her patients forget the pain",
   "personality": "bubbly, flirty, competent; sunny even in the sick tent",
   "expression": "a flashy, flirty grin",
   "clothing_family": "uniform, plain",
@@ -1801,7 +1801,7 @@
   "work": "doctor",
   "transform": "",
   "height_cm": 165,
-  "change": "new southerner row for Doctor (Work); pose writer: clothing synced from the spec"
+  "change": "new southerner row for Doctor (Work); pose writer: clothing synced from the spec; repeat: tweak: she and the Chinese acupuncturist both flirted the pain away; now her jokes are so bad the patients forget the pain"
  },
  {
   "key": "alchemy",

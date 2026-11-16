@@ -1,0 +1,682 @@
+[
+ {
+  "id": "westerner-man/two-handed-heavy",
+  "same_as": "northerner-woman/two-handed-heavy",
+  "verdict": "changed",
+  "was": "European maul giant: terrifying doorway-filling bouncer who tucks a blanket over every man he knocks out",
+  "now": "European champion-breaker: maul-man who flattened an orc champion in single combat, took his iron, and must now answer a challenge from each of the champion's eleven sons, one a year",
+  "why": "both 'Gentle giant' heavy-weapon brutes tending the people round them (with the Slavic bogatyr maiden); now a grim champion-breaker who must answer the dead orc champion's eleven sons"
+ },
+ {
+  "id": "easterner-woman/two-handed-graceful",
+  "same_as": "catkin-man/two-handed-graceful",
+  "verdict": "changed",
+  "was": "Chinese miaodao swordswoman: wandering wuxia swordswoman who answers every challenge with one stroke and the word \"next\"",
+  "now": "Chinese drunken-sword heroine: drunken-sword heroine whose blade is steadiest when she is not, and who picks a fight in every tavern so the wine is on the house",
+  "why": "a cool wandering duelist who ends every challenge in one stroke (\"next\"), the catkin drifter's idea; now a merry drunken-sword heroine who picks tavern fights for free wine"
+ },
+ {
+  "id": "southerner-man/two-handed-graceful",
+  "same_as": "wolfkin-man/two-handed-graceful",
+  "verdict": "changed",
+  "was": "Indian-style exiled court swordsman: court swordsman who walked out of the palace when the crown prince sulked over losing a duel to him, and still eats from no plate but his own silver one",
+  "now": "Indian-style ascetic swordsman: wandering ascetic who has given up everything but his sword, gives away every coin of his pay before nightfall and sleeps smiling",
+  "why": "both were aloof court nobles living away from court, fussy about one possession (the silver plate vs the gloves); now a cheerful wandering ascetic who gives away all his pay"
+ },
+ {
+  "id": "northerner-woman/two-handed-graceful",
+  "same_as": "catkin-man/two-handed-graceful",
+  "verdict": "kept",
+  "was": "Nordic nodachi wanderer: carefree sell-sword who sailed east for a sword school and stayed for the hot springs; works only until she can afford the next soak, then vanishes for a week",
+  "now": "Nordic nodachi wanderer: carefree sell-sword who sailed east for a sword school and stayed for the hot springs; works only until she can afford the next soak, then vanishes for a week",
+  "why": "a different persona and hook (a laid-back hot-spring lover who works only until the next soak); the shared nodachi is common kit on this key"
+ },
+ {
+  "id": "westerner-man/two-handed-graceful",
+  "same_as": "northerner-man/two-handed-graceful",
+  "verdict": "changed",
+  "was": "European zweihander master: fencing-school master who never raises his voice or his pulse",
+  "now": "European zweihander gambler: zweihander gambler who stakes his sword on every duel and has never lost it, though he has lost his horse, his boots and his title",
+  "why": "two unflappable cool sword instructors on the key (with the Slavic sovnya glaive dancer); now a barefoot gambler who stakes his zweihander on every duel"
+ },
+ {
+  "id": "northerner-woman/polearm",
+  "same_as": "catkin-woman/polearm",
+  "verdict": "changed",
+  "was": "Slavic streltsy bardiche guard: palace guardswoman who has held the same gate through three regents and still will not say whether she likes the job",
+  "now": "Slavic streltsy camp-cook: streltsy widow who took up her late husband's bardiche and runs the regiment's field kitchen like a fortress: no one gets seconds until the sentries have eaten",
+  "why": "a second kuudere palace guard serving a throne with cool reserve (the catkin glaive sentinel); now a streltsy widow who runs the regiment's field kitchen"
+ },
+ {
+  "id": "southerner-man/weapon-and-shield",
+  "same_as": "easterner-woman/weapon-and-shield",
+  "verdict": "kept",
+  "was": "Desert caravan shieldman: caravan guard who walks beside the slowest camel so no one on the road is left behind",
+  "now": "Desert caravan shieldman: caravan guard who walks beside the slowest camel so no one on the road is left behind",
+  "why": "both are road escorts, but persona and hook differ (a warm camel-caravan guard who walks with the slowest camel vs an earnest silver-convoy guard who never lost a coin) and they are drawn apart"
+ },
+ {
+  "id": "westerner-man/dual-wield",
+  "same_as": "dragonkin-man/dual-wield",
+  "verdict": "changed",
+  "was": "European falchion turncoat: loner who sells out the party, then comes back",
+  "now": "European orc-raised foundling: foundling raised by an orc clan, who speaks their tongue better than his own, eats with his hands and calls everyone \"little brother\"",
+  "why": "a sellsword whose side is never fixed, like the Dragonkin sellsword (leisure flipped a coin to pick a side); now an orc-raised foundling who calls everyone little brother"
+ },
+ {
+  "id": "westerner-woman/dual-wield",
+  "same_as": "elf-woman/dual-wield",
+  "verdict": "kept",
+  "was": "European masked-ball rapier courtesan: masked-ball courtesan who duels in a domino mask and never tells a man whether she was the one he danced with",
+  "now": "European masked-ball rapier courtesan: masked-ball courtesan who duels in a domino mask and never tells a man whether she was the one he danced with",
+  "why": "shared femme-fatale label only: a masked-ball rapier duelist whose hook is the mystery of the mask, not a belly-dance saber dancer who gives her heart to whoever disarms her"
+ },
+ {
+  "id": "northerner-woman/dual-wield",
+  "same_as": "northerner-man/dual-wield",
+  "verdict": "changed",
+  "was": "Slavic twin-shashka cossack: steppe cossack who has ridden with four hosts and buried three, and still sings on the march",
+  "now": "Slavic twin-shashka cossack: steppe cossack who has ridden with four hosts and buried three, and keeps a silver ring from every friend she lost on a cord at her belt",
+  "why": "tweak: \"still sings on the march\" echoed the Nordic raider who sings his war song in every fight; she now keeps a silver ring from every friend she lost"
+ },
+ {
+  "id": "southerner-man/single-weapon",
+  "same_as": "westerner-man/single-weapon",
+  "verdict": "changed",
+  "was": "Mediterranean harbour cutlass rake: harbour rake who keeps a sweetheart in every port and a cutlass for every jealous husband",
+  "now": "Mediterranean seven-wrecks marine: navy marine who has survived seven sinkings, always with his cutlass in hand, and now refuses to board anything bigger than a rowboat",
+  "why": "two womanising rake duelists (a sweetheart in every port vs a rose on every rival); now a seven-times-shipwrecked marine who will not board anything bigger than a rowboat"
+ },
+ {
+  "id": "easterner-man/single-weapon",
+  "same_as": "orc-man/single-weapon",
+  "verdict": "kept",
+  "was": "Chinese jian laureate: first-ranked scholar of the imperial exams who took up the jian because poetry bored him, and answers every challenge with a poem first",
+  "now": "Chinese jian laureate: first-ranked scholar of the imperial exams who took up the jian because poetry bored him, and answers every challenge with a poem first",
+  "why": "shared aloof-prince label only: an exam laureate who answers challenges with poems vs an orc heir who despises the manners he mastered; drawn very differently"
+ },
+ {
+  "id": "northerner-man/unarmed",
+  "same_as": "elf-woman/unarmed",
+  "verdict": "changed",
+  "was": "Slavic river-ice fist-fighter: winter fist-fighter who leads his village against the next on the frozen river every year and patches up both sides after",
+  "now": "Slavic river-ice fist-fighter: winter fist-fighter who leads his village against the next on the frozen river every year, and has lost every one for twenty years, gloriously",
+  "why": "tweak: \"patches up both sides after\" repeated the elf pit-fighter who helps every opponent up; now he has lost the river fight every year for twenty years, gloriously"
+ },
+ {
+  "id": "westerner-woman/unorthodox-melee",
+  "same_as": "northerner-man/unorthodox-melee",
+  "verdict": "changed",
+  "was": "European anchor corsair: boozy pirate captain who swings a ship's anchor on a chain and sings shanties off-key",
+  "now": "European circus strongwoman: circus strongwoman who bends horseshoes between acts and swings an iron barbell like a quarterstaff",
+  "why": "a second 'Genki' sailor swinging a ship's anchor, like the Nordic longship anchor bosun; now a circus strongwoman with an iron barbell"
+ },
+ {
+  "id": "easterner-woman/unorthodox-melee",
+  "same_as": "catkin-woman/unorthodox-melee",
+  "verdict": "changed",
+  "was": "Japanese iron-fan geisha: yamato nadeshiko geisha who pours tea with perfect grace and breaks wrists just as politely with her iron fan",
+  "now": "Japanese battledore champion: New Year battledore champion who has never let a shuttlecock touch the ground, and sweetly paints an ink mark on the face of every foe she knocks down, as the game's loser must wear",
+  "why": "a graceful entertainer who pours drinks and strikes with a hidden weapon, the catkin courtesan-spy's idea; now a New Year battledore champion who smashes a weighted shuttlecock (the seed's mochi mallet is already this table's cooking row)"
+ },
+ {
+  "id": "easterner-woman/bow",
+  "same_as": "northerner-man/bow",
+  "verdict": "changed",
+  "was": "Korean gakgung sharpshooter: quiet sharpshooter who borrowed an elven ranger's tunic years ago and still has not found the nerve to give it back",
+  "now": "Korean gakgung sharpshooter: shy sharpshooter who can't say a word to anyone's face, so she sends every message tied to an arrow, sometimes a little too close",
+  "why": "borrowed an elven garment from an elf and is coy about it, the Nordic bow hunter's twist; keeps the elven tunic, now a shy sharpshooter who sends every message tied to an arrow"
+ },
+ {
+  "id": "southerner-woman/bow",
+  "same_as": "dragonkin-woman/bow",
+  "verdict": "changed",
+  "was": "Mediterranean island archer: island archer who flirts with the whole camp, keeps score of her hits on her thigh in kohl, and is always ahead",
+  "now": "Mediterranean harbour cat-archer: harbour archer who shoots fish out of the sea for the harbour's hundred cats, and mothers every stray she meets, cat or merc",
+  "why": "two flirty gyaru archers with a tally gimmick (kohl marks on her thigh vs a charm on every arrow); now a motherly harbour archer who shoots fish for the harbour cats"
+ },
+ {
+  "id": "westerner-woman/crossbow",
+  "same_as": "catkin-man/crossbow",
+  "verdict": "kept",
+  "was": "Roman gastraphetes engineer: legion engineer who drew the siege plans for three cities and makes every recruit recite the range tables before he eats",
+  "now": "Roman gastraphetes engineer: legion engineer who drew the siege plans for three cities and makes every recruit recite the range tables before he eats",
+  "why": "a siege engineer who drew plans for three cities, not a drill-master; the strict persona is shared, the idea is not"
+ },
+ {
+  "id": "southerner-woman/crossbow",
+  "same_as": "northerner-man/crossbow",
+  "verdict": "kept",
+  "was": "Desert caravan-guard arbalester: caravan guard who sings lullabies to the camels on night watch and has never let a raider within a bowshot of them",
+  "now": "Desert caravan-guard arbalester: caravan guard who sings lullabies to the camels on night watch and has never let a raider within a bowshot of them",
+  "why": "shared gentle-giant label only: a camel-caravan night guard vs a forest warden who spares poachers"
+ },
+ {
+  "id": "southerner-woman/throwing",
+  "same_as": "northerner-woman/throwing",
+  "verdict": "kept",
+  "was": "Island club-throwing champion: champion of every beach games for six islands who throws her clubs like she is still competing",
+  "now": "Island club-throwing champion: champion of every beach games for six islands who throws her clubs like she is still competing",
+  "why": "shared genki label only: an island beach-games club champion vs a Nordic axe juggler; different kit and hook"
+ },
+ {
+  "id": "northerner-man/firearm",
+  "same_as": "wolfkin-woman/firearm",
+  "verdict": "changed",
+  "was": "Slavic strelets sharpshooter: strelets musketeer who has stood in the same front rank for twenty winters and fires exactly one shot per attacker",
+  "now": "Slavic strelets pie-seller: strelets musketeer who keeps a pie stall in the garrison town and haggles over the price of pies between volleys",
+  "why": "a second stoic never-wastes-a-shot veteran musketeer beside the wolfkin grenadier; now a jolly strelets who keeps a pie stall in the garrison town"
+ },
+ {
+  "id": "easterner-woman/firearm",
+  "same_as": "dragonkin-woman/firearm",
+  "verdict": "kept",
+  "was": "Japanese castle-wall gunner: castle-wall gunner who lays a gun longer than she is tall in its forked rest and drops a rider at five hundred paces without a word",
+  "now": "Japanese castle-wall gunner: castle-wall gunner who lays a gun longer than she is tall in its forked rest and drops a rider at five hundred paces without a word",
+  "why": "shared kuudere label only, and the reviewer said the twists differ (a castle-wall gun on a forked rest vs reloading in the open)"
+ },
+ {
+  "id": "northerner-man/unorthodox-ranged",
+  "same_as": "catkin-woman/unorthodox-ranged",
+  "verdict": "changed",
+  "was": "Slavic steppe bolas hunter: steppe rider who lost his herd to a lord's tax and now brings down tax collectors' horses with bolas",
+  "now": "Slavic horseshoe-flinging horse thief: horse thief who swears every horse followed him home of its own accord, and flings their old iron shoes at anyone who says otherwise",
+  "why": "a second bolas rider who brings down horses (the catkin pampas horse-hunter); now a horse thief who flings old iron horseshoes"
+ },
+ {
+  "id": "westerner-woman/fire-magic",
+  "same_as": "elf-woman/fire-magic",
+  "verdict": "changed",
+  "was": "Roman volcano-born pyromancer: patrician who swears she was born in the mouth of the fire mountain and signs her letters \"the Ash-Born\"",
+  "now": "Roman Greek-fire keeper: last keeper of the Greek-fire recipe, who burns her notes after every reading and keeps it all in her head",
+  "why": "a grandiose self-titled fire woman, like the Elf self-proclaimed Flame Empress; now the cool last keeper of the Greek-fire recipe"
+ },
+ {
+  "id": "northerner-man/frost-magic",
+  "same_as": "wolfkin-man/frost-magic",
+  "verdict": "changed",
+  "was": "Nordic ice jarl: frozen-hearted jarl who swears he hates the stray kitten he keeps warm under his mantle",
+  "now": "Nordic frozen-hall jarl: jarl who froze his own sea-hall solid with his hoard inside rather than surrender it, and fights for the company until he has an army to take it back",
+  "why": "a second tsundere frost man who hides a kindness behind a cold excuse (the wolfkin frost mage); now a proud jarl who froze his own hall rather than surrender it"
+ },
+ {
+  "id": "easterner-woman/frost-magic",
+  "same_as": "elf-woman/frost-magic",
+  "verdict": "changed",
+  "was": "Japanese yuki-onna ice witch: ice queen who secretly knits scarves for the whole company and leaves them folded outside the tents",
+  "now": "Japanese dreamy yuki-onna: dreamy yuki-onna who forgets that other people feel the cold, and keeps inviting the whole company to sit in the snow with her",
+  "why": "an aloof kuudere ice woman who secretly cares for the company at night, the elf cryomancer's idea; same yuki-onna look, now a dreamy airhead who forgets others feel the cold and invites everyone to sit in the snow"
+ },
+ {
+  "id": "southerner-woman/lightning-magic",
+  "same_as": "wolfkin-man/lightning-magic",
+  "verdict": "changed",
+  "was": "Desert sandstorm queen: smug storm-caller who takes her fee up front and calls the lightning down on the paymaster if it is late",
+  "now": "Desert sandstorm queen: smug storm-caller who sells the company fair weather by the day and storms on its enemies by the hour",
+  "why": "tweak: she and the wolfkin storm tyrant both struck whoever paid late; now she sells fair weather to the company and storms to its enemies"
+ },
+ {
+  "id": "southerner-man/lightning-magic",
+  "same_as": "easterner-man/lightning-magic",
+  "verdict": "kept",
+  "was": "Tribal storm-stamping dancer: storm-dancer who stamps the ground until the sky answers and has never once been late for a storm",
+  "now": "Tribal storm-stamping dancer: storm-dancer who stamps the ground until the sky answers and has never once been late for a storm",
+  "why": "the reviewer said personas and twists differ: a tribal storm-stamping rain dancer vs a Korean genki who races his own bolts"
+ },
+ {
+  "id": "northerner-woman/dark-magic",
+  "same_as": "elf-woman/dark-magic",
+  "verdict": "changed",
+  "was": "Slavic rusalka witch: drowned-bride rusalka witch who fell for the company's captain and drowns anyone who looks at him twice",
+  "now": "Slavic dancing rusalka: mischievous rusalka who dances enemies into the river and comes back up laughing, soaking every merc on the way",
+  "why": "a second possessive dark witch who curses anyone near her man (the elf and orc dark witches); now a mischievous rusalka who dances enemies into the river"
+ },
+ {
+  "id": "westerner-man/dark-magic",
+  "same_as": "northerner-man/dark-magic",
+  "verdict": "kept",
+  "was": "European shadow prince: sadistic prince whose affection comes as cruelty",
+  "now": "European shadow prince: sadistic prince whose affection comes as cruelty",
+  "why": "shared sadistic-villain label only: a shadow prince vs the deathless sorcerer with his heart in a box"
+ },
+ {
+  "id": "easterner-man/blood-magic",
+  "same_as": "elf-woman/blood-magic",
+  "verdict": "changed",
+  "was": "Korean palace blood-physician: palace physician who keeps a vial of everyone's blood, for their health",
+  "now": "Korean faint-hearted blood-physician: court physician who faints at the sight of anyone else's blood, and fights only with his own",
+  "why": "kept a vial of everyone's blood, the elf blood witch's gimmick; now a squeamish court physician who faints at anyone else's blood and fights only with his own"
+ },
+ {
+  "id": "easterner-woman/blood-magic",
+  "same_as": "elf-woman/blood-magic",
+  "verdict": "changed",
+  "was": "Korean red-thread blood witch: blood witch who ties a red thread of her own blood to the one she loves, and to everyone who stands too near him",
+  "now": "Korean red-thread matchmaker: meddling matchmaker who ties red threads of her own blood between comrades she has decided belong together, whether they agree or not",
+  "why": "a yandere blood witch fixed on one man, like the elf thorn blood witch; same red threads, now a meddling big-sister matchmaker who ties comrades together with them"
+ },
+ {
+  "id": "westerner-woman/blood-magic",
+  "same_as": "dragonkin-man/blood-magic",
+  "verdict": "changed",
+  "was": "European blood countess: widowed countess who signs every contract in her own blood and holds you to it",
+  "now": "European moon-bath countess: countess past forty who swears a moonlit bath in her own blood keeps her beautiful, and makes the company tell her so daily",
+  "why": "signs contracts in blood and holds you to every clause, like the Dragonkin blood warlock; now a vain countess past forty who bathes in her own blood by moonlight to stay beautiful"
+ },
+ {
+  "id": "westerner-woman/unorthodox-magic",
+  "same_as": "catkin-man/unorthodox-magic",
+  "verdict": "changed",
+  "was": "European card seer: fortune-teller who deals each foe a card before the fight and is never wrong about the last one",
+  "now": "European laundry witch: laundress-witch whose washing flies off the line to wrap up her foes, and who cannot stop folding things, enemies included",
+  "why": "a card mage dealing glowing fortune cards, like the Catkin tarot card-reader; now a laundress-witch whose flying washing wraps up her foes"
+ },
+ {
+  "id": "westerner-man/unorthodox-magic",
+  "same_as": "orc-woman/unorthodox-magic",
+  "verdict": "changed",
+  "was": "European tattoo warlock: ex-convict whose prison tattoos crawl off his skin and fight for him",
+  "now": "European chalk-door convict: ex-convict who chalked a door on his cell wall and walked out through it, and whose chalk drawings still come alive",
+  "why": "cast through living tattoos that peel off the skin and fight, like the Orc living-tattoo witch; still the ex-convict bad boy, now his chalk drawings come alive"
+ },
+ {
+  "id": "northerner-man/fae",
+  "same_as": "easterner-woman/fae",
+  "verdict": "changed",
+  "was": "Nordic hidden-folk card cheat: card cheat who wins every game against the hidden folk and is running out of hills to hide in",
+  "now": "Nordic Fossegrim fiddler: fiddler who learned to play from the Fossegrim under a waterfall for the price of a smoked ham, and now no one can stop dancing while he plays",
+  "why": "a second gambler who beats the fae at their own games (the Korean dokkaebi dice gambler); now a fiddler taught by the Fossegrim"
+ },
+ {
+  "id": "westerner-man/fae",
+  "same_as": "catkin-man/fae",
+  "verdict": "changed",
+  "was": "European changeling courtier: traded his shadow to a fae queen and wears her glamour like a new cologne",
+  "now": "European fae-court foundling: foundling raised in a fae court who keeps every fae rule of manners, so he never says thank you, never gives his name, never eats a gift, and is thought very rude for it",
+  "why": "a 'Smiling schemer' fae bargainer paying a price, like the Catkin nine-lives trickster; now a fae-court foundling who keeps fae manners and so seems very rude"
+ },
+ {
+  "id": "northerner-woman/spirit-nature",
+  "same_as": "easterner-man/spirit-nature",
+  "verdict": "changed",
+  "was": "Slavic arctic-fox shaman: tundra shaman who fasts a week to hear the fox spirit, then eats the whole company's rations",
+  "now": "Slavic ermine-spirit shaman: tundra shaman who fasts a week to hear the ermine spirit, then eats the whole company's rations",
+  "why": "the same knee-high glowing white fox spirit as the Japanese white-fox hermit; her spirit is now a small glowing white ermine, the twist kept"
+ },
+ {
+  "id": "westerner-man/faith",
+  "same_as": "southerner-woman/faith",
+  "verdict": "changed",
+  "was": "Roman eternal-flame keeper: keeper of an old order's flame who carries it in a bronze lamp and lights every camp fire from it",
+  "now": "Roman sacred-chicken keeper: keeper of the sacred chickens who will not let the company fight until the hens have eaten, and secretly overfeeds them before every battle",
+  "why": "a vow-keeper carrying a holy lamp to war, like the Mediterranean lighthouse vow-keeper (four flame-keepers on the key); now the earnest keeper of the sacred chickens"
+ },
+ {
+  "id": "northerner-man/faith",
+  "same_as": "wolfkin-man/faith",
+  "verdict": "changed",
+  "was": "Slavic silent vow-knight: last knight of a vanished order, who has walked nine winters to find another brother and asks every stranger for the order's watchword",
+  "now": "Slavic silent vow-knight: last knight of a vanished order, who has walked nine winters to find another brother and asks every stranger for the order's watchword",
+  "why": "a second sworn knight who sings hymns from a held songbook into battle (the wolfkin vigil knight); the songbook is now a folding brass travel-icon, the twist kept"
+ },
+ {
+  "id": "westerner-man/draconic",
+  "same_as": "northerner-man/draconic",
+  "verdict": "changed",
+  "was": "Roman dragon-blood prince: disinherited prince whose family's dragon pact skipped his elder brother and chose him",
+  "now": "Roman dragon-blood prince: disinherited prince whose family's dragon pact skipped his elder brother and chose him",
+  "why": "the same green dragon spirit coming out of a mark on the bare chest and coiling round the sword arm as the Nordic dragon-heart slayer; the pact twist stays, the dragon now burns in his sword and rises as gold scales on his skin"
+ },
+ {
+  "id": "easterner-woman/draconic",
+  "same_as": "orc-woman/draconic",
+  "verdict": "changed",
+  "was": "Korean imugi-pact princess: princess who bound an imugi serpent that is not quite a dragon yet, and is helping it earn its wings whether it likes it or not",
+  "now": "Korean imugi-pearl thief: thief who stole the wish-pearl an imugi needed to become a dragon, and has had the furious serpent sulking at her heels ever since",
+  "why": "a haughty ojou-sama princess chosen by a dragon, the orc dragon-chosen heir's idea; same imugi, now a sly thief who stole the wish-pearl it needed and has the sulking serpent at her heels"
+ },
+ {
+  "id": "northerner-man/animal-companion",
+  "same_as": "catkin-woman/animal-companion",
+  "verdict": "changed",
+  "was": "Slavic lynx trapper: silent trapper whose lynx does the talking: it hisses at liars and he believes it",
+  "now": "Slavic steppe-cat trapper: silent trapper whose grumpy steppe cat does the talking: it hisses at liars and he believes it",
+  "why": "the same big grey lynx companion as the catkin lynx huntress; the lynx is now a grumpy steppe cat (a Pallas's cat), the twist kept"
+ },
+ {
+  "id": "southerner-woman/animal-companion",
+  "same_as": "northerner-woman/animal-companion",
+  "verdict": "changed",
+  "was": "Slavic borzoi countess: Russian-lady countess who hunts with a pair of borzois and expects the company to applaud each catch",
+  "now": "Slavic fox-trainer pickpocket: fox-trainer who taught her tame red fox to pick pockets, and swears she has no idea how it got your purse",
+  "why": "changed the other row of the pair, northerner-woman/animal-companion: a second pampered ojou-sama noblewoman with an elegant hunting animal (the desert cheetah princess); now a fox-trainer whose tame red fox picks pockets"
+ },
+ {
+  "id": "westerner-woman/unorthodox-spirit",
+  "same_as": "elf-man/unorthodox-spirit",
+  "verdict": "changed",
+  "was": "European puppeteer: puppeteer whose life-size fighting marionette looks a lot like the captain",
+  "now": "European ghost-seamstress: ghost-seamstress who sews a patch for each of the company's dead into her long patchwork cloak, and their ghosts rise from the patches to fight",
+  "why": "a puppeteer whose knee-high marionette fights on glowing strings, like the Elf spirit puppeteer; now a ghost-seamstress whose patchwork cloak holds the company's dead"
+ },
+ {
+  "id": "westerner-man/unorthodox-spirit",
+  "same_as": "wolfkin-woman/unorthodox-spirit",
+  "verdict": "changed",
+  "was": "European bone-casting gravedigger: gravedigger who casts his grandfather's knucklebones and takes bets from the dead on who is next",
+  "now": "European knocker-friend tin miner: tin-miner who has always left the last bite of his pasty for the knockers, and now the little mine-spirits follow him above ground and fight at his boots",
+  "why": "a morbid undertaker type casting ancestor knucklebones, like the Wolfkin bone-reading undertaker; now a tin-miner whose pasty-fed knockers follow him above ground"
+ },
+ {
+  "id": "northerner-man/nature",
+  "same_as": "westerner-woman/nature",
+  "verdict": "changed",
+  "was": "Slavic hollow-oak hermit: carefree hermit who lives in a hollow oak and invites every passing soldier in for honey cakes",
+  "now": "Slavic hollow-oak hermit: carefree hermit who lives in a hollow oak and invites every passing soldier in for mushroom soup",
+  "why": "tweak: the honey cakes repeated the westerner beekeeper; he now invites every passing soldier in for mushroom soup"
+ },
+ {
+  "id": "southerner-man/athletics",
+  "same_as": "easterner-woman/athletics",
+  "verdict": "changed",
+  "was": "Island pearl diver: pearl diver who holds his breath longer than anyone alive and will tell you so, at length",
+  "now": "Island coral-wall builder: sunny wall-builder who builds the company a little coral-stone wall at every camp, sea or no sea, and is very proud of each one",
+  "why": "two divers who hold their breath longer than anyone alive (the Korean haenyeo too), with the same leisure picture; now a sunny wall-builder who builds the camp a coral-stone wall at every stop (the Island woman is the surfer, so no sea)"
+ },
+ {
+  "id": "westerner-woman/mining",
+  "same_as": "southerner-woman/mining",
+  "verdict": "changed",
+  "was": "Roman marble quarrier: quarry boss who has cut the stone for three palaces and complains about the quality of every one",
+  "now": "Roman dreaming quarrier: marble quarrier who swears she can see a sleeping statue inside every block, and apologises to it before each blow",
+  "why": "a second 'Gruff grump' woman stone-cutter grumbling about softness, like the Desert salt-flat miner; now a dreamy quarrier who sees and apologises to the statue in every block"
+ },
+ {
+  "id": "easterner-woman/crafting",
+  "same_as": "dragonkin-woman/crafting",
+  "verdict": "kept",
+  "was": "Korean hwacha engineer: army engineer who builds rocket carts that fire a hundred arrows at once and complains that nobody aims them properly",
+  "now": "Korean hwacha engineer: army engineer who builds rocket carts that fire a hundred arrows at once and complains that nobody aims them properly",
+  "why": "shared grumpy label; the hwacha rocket-cart engineer is her own idea"
+ },
+ {
+  "id": "easterner-man/crafting",
+  "same_as": "wolfkin-man/crafting",
+  "verdict": "kept",
+  "was": "Japanese nail-less joiner: castle-gate joiner who builds without a single nail and carves his mark inside every joint, where no one will ever see it",
+  "now": "Japanese nail-less joiner: castle-gate joiner who builds without a single nail and carves his mark inside every joint, where no one will ever see it",
+  "why": "shared perfectionist label on a woodworking key; the hook differs (a hidden mark inside every nail-less joint vs smashing flawed pieces)"
+ },
+ {
+  "id": "easterner-man/tailoring",
+  "same_as": "dragonkin-woman/tailoring",
+  "verdict": "changed",
+  "was": "Korean hanbok tailor: hanbok tailor who measures you once, in silence, and never gets it wrong",
+  "now": "Korean riverside launderer: riverside launderer who beats the company's washing clean with two wooden paddles and gossips the whole time without drawing breath",
+  "why": "a silent tailor who measures you once and is never wrong, the dragonkin couturier's twist; now a chatty riverside launderer who beats the washing with two wooden paddles"
+ },
+ {
+  "id": "easterner-woman/tailoring",
+  "same_as": "elf-man/tailoring",
+  "verdict": "changed",
+  "was": "Chinese silk couturier: couturier who stops mid-battle to re-hem the captain's cloak because the line offends her",
+  "now": "Chinese silk couturier: couturier-heiress who sends the company's bills to her father and has dressed every merc in silk whether they like it or not",
+  "why": "stopped mid-battle to re-hem the captain's cloak, the elf couturier's twist word for word; same haughty couturier, now an heiress who bills her father and dresses every merc in silk"
+ },
+ {
+  "id": "westerner-woman/tailoring",
+  "same_as": "northerner-woman/tailoring",
+  "verdict": "changed",
+  "was": "European lace-maker: lace-maker who sells her lace to an eastern court, wears the silk they pay her in, and takes a year over one collar",
+  "now": "European lace-charm maker: lace-maker who stitches a tiny lace charm into the collar of every merc who leaves on a contract, and counts them home",
+  "why": "a second kuudere needlewoman trading with a foreign silk market and wearing its silk, like the Slavic silk embroideress; now a warm lace-maker who stitches a charm for every merc on contract"
+ },
+ {
+  "id": "northerner-man/tailoring",
+  "same_as": "wolfkin-man/tailoring",
+  "verdict": "changed",
+  "was": "Slavic court-fashion tailor: tailor who models every coat himself and refuses to sell one to a man who would wear it worse",
+  "now": "Slavic button-string tailor: tailor who keeps one button from every coat he has ever made on a long string, and can tell you the life of each owner",
+  "why": "a second narcissist couturier whose vanity is the whole character (the wolfkin couturier); now a warm tailor who keeps one button from every coat he made"
+ },
+ {
+  "id": "westerner-man/survival",
+  "same_as": "wolfkin-man/survival",
+  "verdict": "changed",
+  "was": "European woodsman guide: woodsman who charges travellers to lead them out of the forest he got them lost in",
+  "now": "European truffle forager: forager who can smell a truffle through a foot of frozen earth and cooks the company a forest feast from whatever he finds",
+  "why": "a 'Bishop cynic' woodsman whose hook is the way out of the woods, like the Wolfkin wilderness scout; now a foodie truffle forager"
+ },
+ {
+  "id": "westerner-woman/survival",
+  "same_as": "southerner-woman/survival",
+  "verdict": "changed",
+  "was": "Tribal jungle tracker: jungle tracker who can follow a trail a week cold and has never lost a scout she was leading",
+  "now": "Tribal jungle tracker: jungle tracker who can follow a trail a week cold, even after rain, and reads who passed from one bent leaf",
+  "why": "changed the other row of the pair, southerner-woman/survival: tweak: she and the Western alpine guide both had never lost anyone they led; now she reads who passed from one bent leaf"
+ },
+ {
+  "id": "southerner-man/survival",
+  "same_as": "northerner-woman/survival",
+  "verdict": "changed",
+  "was": "Desert night-walking guide: desert guide who crosses the dunes by night without a star or a map, and won't say how",
+  "now": "Desert night-walking guide: desert guide who crosses the dunes by night without a star or a map, steering by the singing of the sand",
+  "why": "tweak: both he and the Nordic seal hunter crossed the impossible and would not say how; his twist now gives the how (he listens to the sand sing)"
+ },
+ {
+  "id": "westerner-woman/artistry",
+  "same_as": "elf-woman/artistry",
+  "verdict": "changed",
+  "was": "European tavern siren: famous tavern singer with a song about every captain she has left, and she is already writing this one",
+  "now": "European bawdy comedienne: bawdy tavern comedienne who has a dirty limerick for every merc in the company and rhymes their names on the spot",
+  "why": "a second 'Diva' singer who lives for applause, like the Elf diva bard (the Slavic prima ballerina a third); now a bawdy tavern comedienne with a limerick for every merc"
+ },
+ {
+  "id": "easterner-woman/artistry",
+  "same_as": "southerner-woman/artistry",
+  "verdict": "changed",
+  "was": "Chinese lusty pipa singer: silk-road pipa singer who tunes her strings by plucking the arm of the strongest man in reach, and is very slow at tuning",
+  "now": "Chinese plate-spinning acrobat: plate-spinning acrobat who has never once dropped a spinning plate, and drops everything else",
+  "why": "a lusty performer who singles out one man in the show, like the Mediterranean flamenco dancer; now a klutzy plate-spinning acrobat who never drops a plate and drops everything else"
+ },
+ {
+  "id": "southerner-man/artistry",
+  "same_as": "wolfkin-woman/artistry",
+  "verdict": "changed",
+  "was": "Mediterranean tragic cittern-poet: poet who insists he only sings for money and weeps at the end of every one of his own songs",
+  "now": "Mediterranean glass-cracking tenor: opera tenor whose high note cracks every wine glass in the room, who apologises and pays for each one",
+  "why": "two tsundere singer-poets who deny the feeling in their songs; now a courteous opera tenor whose high note cracks glasses and who pays for every one"
+ },
+ {
+  "id": "northerner-man/negotiation",
+  "same_as": "southerner-man/negotiation",
+  "verdict": "changed",
+  "was": "Slavic fur-fair trader: fur trader who sells the same sable pelt to three buyers in three ports and is always gone on the next tide when they compare notes",
+  "now": "Slavic samovar tea trader: tea trader who carries a small brass samovar on every caravan and will not talk price until you have drunk three glasses with him",
+  "why": "a third smiling-schemer musclegut merchant in southern robes, and a sable trader like the Mediterranean fur factor; now an unhurried tea trader with a samovar"
+ },
+ {
+  "id": "southerner-woman/negotiation",
+  "same_as": "northerner-man/negotiation",
+  "verdict": "kept",
+  "was": "Mediterranean fur-trade factor: fur-trade factor who wears sable through the southern summer, never seems to sweat, and never drops her price by a single coin",
+  "now": "Mediterranean fur-trade factor: fur-trade factor who wears sable through the southern summer, never seems to sweat, and never drops her price by a single coin",
+  "why": "the sable overlap came from the northerner-man fur trader, which was re-concepted (now a samovar tea trader); her sable-in-summer factor stays"
+ },
+ {
+  "id": "westerner-woman/negotiation",
+  "same_as": "easterner-woman/negotiation",
+  "verdict": "kept",
+  "was": "European silk-road heiress: guild heiress sent east to marry into a silk house, who came home with the house instead of the husband",
+  "now": "European silk-road heiress: guild heiress sent east to marry into a silk house, who came home with the house instead of the husband",
+  "why": "both are schemer merchant women on the silk road, but the hooks differ (came home with the silk house instead of the husband vs bribes both sides of every war) and the reviewer named only the persona"
+ },
+ {
+  "id": "westerner-woman/leadership",
+  "same_as": "southerner-woman/leadership",
+  "verdict": "changed",
+  "was": "Island war-canoe captain: war-canoe captain who wears the coat of the admiral she sank and leads every boarding from the prow",
+  "now": "Island paddle-race captain: canoe captain who out-paddled a whole navy galley in a race for its admiral's coat, and drills every recruit to paddle in time",
+  "why": "changed the other row of the pair, southerner-woman/leadership: two hot-blooded commanders who lead every charge or boarding from the front in a conquered people's gear (the Roman legate in orc iron); now a smug canoe captain who won the admiral's coat in a paddling race and drills recruits to paddle in time"
+ },
+ {
+  "id": "northerner-man/leadership",
+  "same_as": "catkin-man/leadership",
+  "verdict": "changed",
+  "was": "Slavic hussar colonel: hussar colonel who leads every charge and has never once looked back to see if anyone followed",
+  "now": "Slavic silver-service hussar: hussar colonel who lays a white tablecloth and silver for the whole company every evening, even in a ditch under fire",
+  "why": "a second hot-blooded captain who leads every charge from the front (the catkin roaring captain); now a gallant hussar who lays a white tablecloth and silver for the company every evening"
+ },
+ {
+  "id": "westerner-woman/intimidation",
+  "same_as": "northerner-woman/intimidation",
+  "verdict": "changed",
+  "was": "Slavic bandit ataman: bandit ataman who makes every captured merchant dance for his freedom and keeps time with her whip",
+  "now": "Slavic hard-drinking ataman: bandit ataman who keeps her band in line by out-drinking, out-riding and out-shouting every one of them, and has never needed the whip on her belt",
+  "why": "changed the other row of the pair, northerner-woman/intimidation: a second sadist with a whip who enjoys captives' pleading (the Roman arena lanista, the catkin interrogator); now a hard-drinking ataman who has never needed her whip"
+ },
+ {
+  "id": "southerner-man/intimidation",
+  "same_as": "elf-woman/intimidation",
+  "verdict": "changed",
+  "was": "Mediterranean press-gang boss: press-gang boss who buys each harbour drunk one last drink before he drags him aboard, and bills the captain for the drink",
+  "now": "Mediterranean bull-grappler: bull-grappler who once stopped a charging bull with a stare, and tries the same stare on every new recruit, laughing when it works",
+  "why": "two press-gang bosses who drag drunks into service (the elf woman sergeant); now a jolly bull-grappler who stares down every recruit the way he stopped a charging bull"
+ },
+ {
+  "id": "westerner-man/intimidation",
+  "same_as": "orc-woman/intimidation",
+  "verdict": "changed",
+  "was": "European chain bruiser: tattooed enforcer who tends a rose garden between beatings",
+  "now": "European cashiered drill sergeant: cashiered drill sergeant who still wears his torn regimental coat and drills anyone who stands still long enough",
+  "why": "a 'Gentle giant' enforcer with a soft secret, like the Orc enforcer (tends roses / sweets for the kids); now a cashiered drill sergeant who drills anyone who stands still"
+ },
+ {
+  "id": "southerner-woman/lore",
+  "same_as": "dragonkin-man/lore",
+  "verdict": "changed",
+  "was": "Mediterranean map-maker: sea-chart maker who has redrawn every map the company owns and grumbles that whoever drew the old ones should be drowned",
+  "now": "Mediterranean relic curator: relic curator who gathers one keepsake from every battlefield, labels it in her fine hand, and has started labelling the mercs",
+  "why": "two cartographers who redraw every map with an error (the dragonkin man); now a curator who tags one keepsake from every battlefield and has started labelling the mercs"
+ },
+ {
+  "id": "northerner-man/lore",
+  "same_as": "elf-man/lore",
+  "verdict": "changed",
+  "was": "Nordic rune-master: rune-master who carves the company's deeds on standing stones and refuses to carve lies, even flattering ones",
+  "now": "Nordic rune-master: rune-master who carves the company's deeds on standing stones and charges by the rune, so every hero learns to keep his deeds short",
+  "why": "tweak: \"refuses to carve lies\" repeated the elf archive sage who heckles flattering war songs; he now charges by the rune"
+ },
+ {
+  "id": "westerner-woman/smithing",
+  "same_as": "elf-man/smithing",
+  "verdict": "changed",
+  "was": "Roman bronze-caster: bronze-caster who weeps over every bell she has to break down for cannon, then casts the cannon perfectly",
+  "now": "Roman flattering bronze-caster: bronze-caster who casts a statue of any merc who pays, a hand taller and much handsomer than life",
+  "why": "a second gentle-giant smith grieving over broken metal, like the Elf forgemaster; now a sly bronze-caster whose statues are a hand taller and much handsomer than life"
+ },
+ {
+  "id": "southerner-woman/smithing",
+  "same_as": "wolfkin-woman/smithing",
+  "verdict": "changed",
+  "was": "Indian-style goldsmith: goldsmith who spends a month on one filigree bangle and melts it down if a single wire sits wrong",
+  "now": "Indian-style goldsmith: goldsmith who spends a month on one filigree bangle and can never bear to sell a finished one, so she wears them all",
+  "why": "tweak: she and the wolfkin forge mistress both destroyed their own work at one flaw; now she cannot bear to sell a finished bangle and wears them all"
+ },
+ {
+  "id": "westerner-woman/roguery",
+  "same_as": "northerner-man/roguery",
+  "verdict": "changed",
+  "was": "Roman villa forger: con artist who has sold the same \"ancestral\" seaside villa to four different senators, posing each time as a southern princess",
+  "now": "Roman villa forger: con artist who has sold the same \"ancestral\" seaside villa to four different senators, posing each time as its grieving widow",
+  "why": "the same con as the Slavic silk-prince con man, posing as foreign royalty; she still sells the villa, now as its grieving widow"
+ },
+ {
+  "id": "northerner-woman/animal-handling",
+  "same_as": "dragonkin-woman/animal-handling",
+  "verdict": "changed",
+  "was": "Nordic reindeer herder: reindeer herder who sleeps in the snow beside the herd and is the warmest person in camp",
+  "now": "Nordic reindeer lasso-herder: reindeer herder who can lasso a running reindeer at forty paces, and lassoes wandering recruits back to camp the same way",
+  "why": "a second sleepy herder who naps with her herd (the dragonkin drowsy shepherdess); now a brisk onee-san herder who lassoes reindeer and stray recruits alike"
+ },
+ {
+  "id": "easterner-man/animal-handling",
+  "same_as": "dragonkin-woman/animal-handling",
+  "verdict": "changed",
+  "was": "Chinese cormorant fisherman: cormorant fisherman who lets his birds do the work and naps on his raft between catches",
+  "now": "Chinese cormorant fisherman: old-river cormorant fisherman who raises his birds like daughters and has a river proverb for every merc's trouble",
+  "why": "a lazy handler who naps while his animals work, the third on this key with the drowsy dragonkin shepherdess; the same cormorant fisher, now a fatherly one who raises his birds like daughters and has a proverb for everyone"
+ },
+ {
+  "id": "easterner-woman/animal-handling",
+  "same_as": "orc-man/animal-handling",
+  "verdict": "changed",
+  "was": "Japanese koi breeder: koi breeder who names every koi in her ponds after a merc in the company and frets over each one's health",
+  "now": "Japanese koi breeder: koi breeder who reads the company's luck in the way her koi swim each morning, and frets whenever they sulk",
+  "why": "named every animal after someone in the company, the orc shepherd's twist; same koi breeder, now she reads the company's luck in how her koi swim"
+ },
+ {
+  "id": "southerner-woman/doctor",
+  "same_as": "easterner-man/doctor",
+  "verdict": "changed",
+  "was": "Island reef-healer: reef-healer who patches up the company with seaweed poultices and winks at every patient until they forget the pain",
+  "now": "Island reef-healer: reef-healer who patches up the company with seaweed poultices and tells jokes so bad that her patients forget the pain",
+  "why": "tweak: she and the Chinese acupuncturist both flirted the pain away; now her jokes are so bad the patients forget the pain"
+ },
+ {
+  "id": "westerner-man/alchemy",
+  "same_as": "elf-woman/alchemy",
+  "verdict": "changed",
+  "was": "European reckless alchemist: reckless genius who tests every brew on himself first",
+  "now": "European ale-and-cure brewer: tavern alchemist who brews the strongest ale in the land by night and sells the hangover cure for it in the morning",
+  "why": "tested every brew on himself first, like the Elf poison alchemist and the Dragonkin potion witch; now a tavern alchemist who brews the strongest ale and sells the hangover cure"
+ },
+ {
+  "id": "southerner-man/alchemy",
+  "same_as": "wolfkin-woman/alchemy",
+  "verdict": "changed",
+  "was": "Mediterranean seductive perfumer: perfumer who brews a love-scent for every customer and swears none of them work on him",
+  "now": "Mediterranean olive-oil alchemist: olive-oil alchemist who swears his oil cures everything, and rubs a drop on every wound, burn and broken heart in camp",
+  "why": "two seductive perfumers whose scent works on others (the wolfkin poison perfumer); now a fatherly olive-oil alchemist sure his oil cures everything"
+ },
+ {
+  "id": "westerner-woman/alchemy",
+  "same_as": "wolfkin-man/alchemy",
+  "verdict": "changed",
+  "was": "European blast-proof alchemist: alchemist who has lived through three laboratory blasts and now works only in orc-forged plate, because nothing else has held",
+  "now": "European orc-warband salve-brewer: alchemist to an orc warband who brews their bone-mending salve, takes her fee in their iron, and slaps it on the wounded like a war cry",
+  "why": "walked out of every explosion unhurt, like the Wolfkin alchemist; now the orc warband's bone-salve brewer, paid in their iron (seed's berserk-draught changed: the Western man on this key now brews ale)"
+ },
+ {
+  "id": "northerner-man/alchemy",
+  "same_as": "orc-man/alchemy",
+  "verdict": "kept",
+  "was": "Slavic caravan-spirit distiller: distiller who followed the spice caravans one summer and can name the oasis of any spirit by its smell",
+  "now": "Slavic caravan-spirit distiller: distiller who followed the spice caravans one summer and can name the oasis of any spirit by its smell",
+  "why": "shared foodie label only: a spirit distiller who names an oasis by smell vs a soup-pot brewer; the reviewer marked it weaker"
+ },
+ {
+  "id": "southerner-man/beast-form",
+  "same_as": "orc-woman/beast-form",
+  "verdict": "changed",
+  "was": "Island shark-blooded fisherman: gentle fisherman who is mortified every time the shark comes out and apologises to whatever it bit",
+  "now": "Island shark-guardian fisherman: fisherman whose family guardian is the shark; he lets it out to guard the company's boats and leaves it a share of every catch",
+  "why": "both were shy gentle ones who apologise for the beast (the orc ember-demon giantess); now a steady fisherman whose family guardian is the shark and who leaves it a share of every catch (the table's crafting row is the canoe-carver, so he stays a fisherman)"
+ },
+ {
+  "id": "westerner-woman/beast-form",
+  "same_as": "elf-woman/beast-form",
+  "verdict": "changed",
+  "was": "European nightwing duchess: duchess of a shuttered manor who becomes something with wings after dusk and returns each dawn with no memory she will admit to",
+  "now": "European night-opera diva: opera singer whose highest note splits her into the bat-winged night beast, so she saves it for the finale",
+  "why": "a noblewoman by day who becomes a beast by night, like the Elf wild-hunt huntress; now an opera singer whose highest note turns her into the bat-winged night beast"
+ },
+ {
+  "id": "northerner-man/beast-form",
+  "same_as": "elf-man/beast-form",
+  "verdict": "kept",
+  "was": "Nordic bear-shirt berserker: bear-shirt warrior who lets the bear out on purpose and has to be coaxed back with honey",
+  "now": "Nordic bear-shirt berserker: bear-shirt warrior who lets the bear out on purpose and has to be coaxed back with honey",
+  "why": "shared wild-barbarian label only: a bear-shirt berserker coaxed back with honey vs a stag shapeshifter who proposes to whoever beats him"
+ }
+]

@@ -87,17 +87,17 @@
   "class": "Melee",
   "from": null,
   "action": "new",
-  "name": "Slavic streltsy bardiche guard",
+  "name": "Slavic streltsy camp-cook",
   "heritage": "slavic",
   "skin": "fair",
   "look": "a Slavic face: wide high cheekbones, a broad short nose, wide-set pale grey eyes, a square jaw, ash-blond hair in a heavy plait, fair skin rosy at the cheeks",
   "body_note": "fair rosy skin of the throat and open collar",
   "dress": "northern",
   "body": "curvy",
-  "archetype_family": "kuudere",
-  "twist": "palace guardswoman who has held the same gate through three regents and still will not say whether she likes the job",
-  "personality": "deadpan, immovable, quietly kind; feeds the gate cats and denies it",
-  "expression": "a flat, level stare, mouth set",
+  "archetype_family": "onee-san",
+  "twist": "streltsy widow who took up her late husband's bardiche and runs the regiment's field kitchen like a fortress: no one gets seconds until the sentries have eaten",
+  "personality": "warm, bossy, tireless; mothers the whole regiment",
+  "expression": "a warm, knowing smile, one brow raised",
   "clothing_family": "military",
   "clothing_subtype": "long streltsy kaftan",
   "clothing": "a long fitted scarlet streltsy kaftan with a row of brass-toggled frogging, buttoned to the waist and open at the collar, a sable-trimmed fur cap, a green sash at the waist, fitted trousers, yellow leather boots, a bandolier of powder flasks",
@@ -120,7 +120,7 @@
   "work": "cooking",
   "transform": "",
   "height_cm": 174,
-  "change": "new northerner row for Polearm (Melee)"
+  "change": "new northerner row for Polearm (Melee); repeat: a second kuudere palace guard serving a throne with cool reserve (the catkin glaive sentinel); now a streltsy widow who runs the regiment's field kitchen"
  },
  {
   "key": "weapon-and-shield",
@@ -177,7 +177,7 @@
   "dress": "northern",
   "body": "curvy",
   "archetype_family": "tough survivor",
-  "twist": "steppe cossack who has ridden with four hosts and buried three, and still sings on the march",
+  "twist": "steppe cossack who has ridden with four hosts and buried three, and keeps a silver ring from every friend she lost on a cord at her belt",
   "personality": "hard, wry, unbreakable; quick to laugh, slow to trust",
   "expression": "a wry, weathered smile",
   "clothing_family": "revealing",
@@ -202,7 +202,7 @@
   "work": "animal-handling",
   "transform": "",
   "height_cm": 172,
-  "change": "new northerner row for Dual wield (Melee)"
+  "change": "new northerner row for Dual wield (Melee); repeat: tweak: \"still sings on the march\" echoed the Nordic raider who sings his war song in every fight; she now keeps a silver ring from every friend she lost"
  },
  {
   "key": "single-weapon",
@@ -702,17 +702,17 @@
   "class": "Magic",
   "from": null,
   "action": "new",
-  "name": "Slavic rusalka witch",
+  "name": "Slavic dancing rusalka",
   "heritage": "slavic",
   "skin": "pale",
   "look": "a Slavic face: wide high cheekbones, a soft small nose, huge pale green eyes, pale lips, very long loose copper-red hair beaded with water and river weed, pale skin",
   "body_note": "pale wet bare shoulders and arms",
   "dress": "northern",
   "body": "curvy",
-  "archetype_family": "yandere",
-  "twist": "drowned-bride rusalka witch who fell for the company's captain and drowns anyone who looks at him twice",
-  "personality": "sweet, clinging, possessive; sings softly while she does terrible things",
-  "expression": "a sweet, adoring smile with too-wide eyes",
+  "archetype_family": "trickster",
+  "twist": "mischievous rusalka who dances enemies into the river and comes back up laughing, soaking every merc on the way",
+  "personality": "playful, wild, teasing; never takes anything seriously, least of all drowning",
+  "expression": "a wide, teasing grin, the eyes sparkling",
   "clothing_family": "revealing",
   "clothing_subtype": "clinging wet shift",
   "clothing": "a long white linen shift with red embroidered cuffs, clinging wet to her figure over a fitted opaque bodice and an opaque linen underskirt, slipping off both shoulders, a crown of river flowers, barefoot",
@@ -735,7 +735,7 @@
   "work": "nature",
   "transform": "",
   "height_cm": 172,
-  "change": "new northerner row for Dark (Magic); pose writer: clothing synced from the spec"
+  "change": "new northerner row for Dark (Magic); pose writer: clothing synced from the spec; repeat: a second possessive dark witch who curses anyone near her man (the elf and orc dark witches); now a mischievous rusalka who dances enemies into the river"
  },
  {
   "key": "elemental-magic",
@@ -948,7 +948,7 @@
   "class": "Spirit",
   "from": "human-woman/spirit-nature",
   "action": "edit",
-  "name": "Slavic arctic-fox shaman",
+  "name": "Slavic ermine-spirit shaman",
   "heritage": "slavic",
   "skin": "pale",
   "look": "a Slavic face: wide flat cheekbones, a small soft nose, narrow pale grey eyes, a calm mouth, long ash-white hair in many fine braids with bone beads, pale skin with blue dot tattoos on the chin",
@@ -956,12 +956,12 @@
   "dress": "wolfkin",
   "body": "curvy",
   "archetype_family": "holy saint",
-  "twist": "tundra shaman who fasts a week to hear the fox spirit, then eats the whole company's rations",
+  "twist": "tundra shaman who fasts a week to hear the ermine spirit, then eats the whole company's rations",
   "personality": "serene, ascetic, startlingly greedy after a fast; gentle with everyone",
   "expression": "a serene, faraway look",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "fitted fur-trimmed hide dress",
-  "clothing": "a fitted laced white doeskin dress fringed at the hem and hugging her figure, the sleeves pushed up, bone-bead necklaces, a white arctic-fox fur collar, painted spiral marks on her forearms, soft fringed boots",
+  "clothing": "a fitted laced white doeskin dress fringed at the hem and hugging her figure, the sleeves pushed up, bone-bead necklaces, a white hare-fur collar, painted spiral marks on her forearms, soft fringed boots",
   "colors": [
    [
     "doeskin white",
@@ -977,11 +977,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a staff hung with bones and a glowing white arctic-fox spirit bounding beside her",
+  "gear": "a staff hung with bones and a small glowing white ermine spirit",
   "work": "nature",
   "transform": "",
   "height_cm": 171,
-  "change": "old human-woman spirit-nature row (\"Human fox-spirit shaman\") moved to northerner: a Slavic tundra shaman: the fox made an arctic fox, the dress kept (dress wolfkin)"
+  "change": "old human-woman spirit-nature row (\"Human fox-spirit shaman\") moved to northerner: a Slavic tundra shaman: the fox made an arctic fox, the dress kept (dress wolfkin); repeat: the same knee-high glowing white fox spirit as the Japanese white-fox hermit; her spirit is now a small glowing white ermine, the twist kept"
  },
  {
   "key": "faith",
@@ -1071,40 +1071,40 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "Slavic borzoi countess",
+  "name": "Slavic fox-trainer pickpocket",
   "heritage": "slavic",
   "skin": "pale fair",
-  "look": "a Slavic face: wide high cheekbones, a long soft nose, heavy-lidded grey eyes, full lips, platinum hair pinned up under a white fur hat, pale fair skin",
+  "look": "a Slavic face: wide high cheekbones, a long soft nose, heavy-lidded grey eyes, full lips, platinum hair in a loose braid under the headscarf, pale fair skin",
   "body_note": "pale fair skin of the throat and deep neckline",
   "dress": "northern",
   "body": "voluptuous",
-  "archetype_family": "ojou-sama",
-  "twist": "Russian-lady countess who hunts with a pair of borzois and expects the company to applaud each catch",
-  "personality": "grand, cool, indulgent; treats her hounds better than her suitors",
-  "expression": "a cool, satisfied smile",
+  "archetype_family": "smug tease",
+  "twist": "fox-trainer who taught her tame red fox to pick pockets, and swears she has no idea how it got your purse",
+  "personality": "sly, playful, innocent-faced; loves a fair, a crowd and an unguarded purse",
+  "expression": "a sly, innocent-eyed smile",
   "clothing_family": "revealing",
-  "clothing_subtype": "open fur-trimmed greatcoat over a low-cut gown",
-  "clothing": "a long fitted ivory greatcoat with a white fur collar and cuffs, worn open over a low-cut sky-blue silk gown with a boned bodice, the bust fully covered, a white fur hat, long white gloves, heeled white riding boots",
+  "clothing_subtype": "laced bodice over an off-shoulder blouse and short embroidered skirt",
+  "clothing": "a white linen blouse slipping off both shoulders under a laced cornflower-blue bodice, the bust fully covered, a short red embroidered skirt to mid-thigh over fitted black shorts, a red headscarf knotted at the nape, soft red boots",
   "colors": [
    [
-    "greatcoat ivory",
-    "#f7f4ed"
+    "fair red",
+    "#c2303a"
    ],
    [
-    "gown sky",
-    "#8ab4d8"
+    "bodice cornflower",
+    "#2f5fa8"
    ],
    [
-    "borzoi cream",
-    "#ebe3d2"
+    "fox orange",
+    "#d9752a"
    ]
   ],
   "furry": "none",
-  "gear": "a tall silky white-and-cream borzoi hound at her side",
+  "gear": "a knee-high tame red fox companion with a white-tipped tail",
   "work": "animal-handling",
   "transform": "",
   "height_cm": 175,
-  "change": "new northerner row for Animal companion (Spirit); pose writer: clothing synced from the spec"
+  "change": "new northerner row for Animal companion (Spirit); pose writer: clothing synced from the spec; repeat: a second pampered ojou-sama noblewoman with an elegant hunting animal (the desert cheetah princess); now a fox-trainer whose tame red fox picks pockets"
  },
  {
   "key": "unorthodox-spirit",
@@ -1563,17 +1563,17 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Slavic bandit ataman",
+  "name": "Slavic hard-drinking ataman",
   "heritage": "slavic",
   "skin": "ruddy fair",
-  "look": "a Slavic face: wide high cheekbones, a broken short nose, narrow grey eyes, a cruel smile, flame-red hair in a long scalp-lock braid, ruddy fair skin with a scar through one brow",
+  "look": "a Slavic face: wide high cheekbones, a broken short nose, narrow grey eyes, a wide reckless grin, flame-red hair in a long scalp-lock braid, ruddy fair skin with a scar through one brow",
   "body_note": "ruddy fair bare midriff, arms and throat",
   "dress": "northern",
   "body": "voluptuous",
-  "archetype_family": "sadist",
-  "twist": "bandit ataman who makes every captured merchant dance for his freedom and keeps time with her whip",
-  "personality": "cruel, cheerful, theatrical; likes fear better than gold",
-  "expression": "a wide, cruel grin",
+  "archetype_family": "hot-blooded",
+  "twist": "bandit ataman who keeps her band in line by out-drinking, out-riding and out-shouting every one of them, and has never needed the whip on her belt",
+  "personality": "loud, fearless, rowdy, generous; leads from the saddle and the bottle",
+  "expression": "a wide, reckless grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "open bearskin vest and sharovary",
   "clothing": "a sleeveless brown bearskin vest open to the sternum over a red silk breast-wrap, a bare midriff, wide red sharovary trousers tucked into tall black boots, a tawny wolf tail hanging from her belt, iron arm bands",
@@ -1596,7 +1596,7 @@
   "work": "intimidation",
   "transform": "",
   "height_cm": 174,
-  "change": "new northerner row for Intimidation (Work); critic: same orcish iron + tusk-trophy outfit as her own blood-magic row and the Roman lanista and Japanese enforcer on this key; and the \"took an orc's iron\" hook repeated on three human rows"
+  "change": "new northerner row for Intimidation (Work); critic: same orcish iron + tusk-trophy outfit as her own blood-magic row and the Roman lanista and Japanese enforcer on this key; and the \"took an orc's iron\" hook repeated on three human rows; repeat: a second sadist with a whip who enjoys captives' pleading (the Roman arena lanista, the catkin interrogator); now a hard-drinking ataman who has never needed her whip"
  },
  {
   "key": "lore",
@@ -1727,17 +1727,17 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Nordic reindeer herder",
+  "name": "Nordic reindeer lasso-herder",
   "heritage": "nordic",
   "skin": "ruddy fair",
-  "look": "a Nordic face: a straight nose, high broad cheekbones, a soft round chin, sleepy pale blue eyes, platinum hair in two braids with red ribbons, ruddy fair skin",
+  "look": "a Nordic face: a straight nose, high broad cheekbones, a soft round chin, bright pale blue eyes, platinum hair in two braids with red ribbons, ruddy fair skin",
   "body_note": "ruddy fair skin of the throat and cold-pink cheeks",
   "dress": "northern",
   "body": "curvy",
-  "archetype_family": "lazy / laid-back",
-  "twist": "reindeer herder who sleeps in the snow beside the herd and is the warmest person in camp",
-  "personality": "easygoing, sleepy, warm; nothing hurries her",
-  "expression": "a sleepy, contented smile",
+  "archetype_family": "onee-san",
+  "twist": "reindeer herder who can lasso a running reindeer at forty paces, and lassoes wandering recruits back to camp the same way",
+  "personality": "warm, brisk, capable; mothers the herd and the recruits alike",
+  "expression": "a warm, capable smile",
   "clothing_family": "uniform, body-hugging",
   "clothing_subtype": "fitted embroidered herder's tunic",
   "clothing": "a fitted royal-blue wool herder's tunic banded in red and yellow at the hem, collar and cuffs, cinched at the waist with a silver-studded belt, fitted fur leggings, curled-toe reindeer-hide boots",
@@ -1760,7 +1760,7 @@
   "work": "animal-handling",
   "transform": "",
   "height_cm": 169,
-  "change": "new northerner row for Animal Handling (Work)"
+  "change": "new northerner row for Animal Handling (Work); repeat: a second sleepy herder who naps with her herd (the dragonkin drowsy shepherdess); now a brisk onee-san herder who lassoes reindeer and stray recruits alike"
  },
  {
   "key": "doctor",

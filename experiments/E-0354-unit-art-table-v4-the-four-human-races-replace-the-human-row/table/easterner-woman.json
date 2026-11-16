@@ -46,20 +46,20 @@
   "class": "Melee",
   "from": null,
   "action": "new",
-  "name": "Chinese miaodao swordswoman",
+  "name": "Chinese drunken-sword heroine",
   "heritage": "chinese",
   "skin": "fair",
   "look": "a Chinese face: upswept phoenix eyes, willow-leaf brows, high cheekbones, a small full mouth, black hair in a high bun pinned with a jade hairpin, fair skin",
   "body_note": "fair bare arm and the side of her thigh through the slit",
   "dress": "eastern",
   "body": "slender",
-  "archetype_family": "kuudere",
-  "twist": "wandering wuxia swordswoman who answers every challenge with one stroke and the word \"next\"",
-  "personality": "cool, terse, unreadable; drinks alone and pays for everyone",
-  "expression": "a cool, distant look, lips closed",
+  "archetype_family": "genki",
+  "twist": "drunken-sword heroine whose blade is steadiest when she is not, and who picks a fight in every tavern so the wine is on the house",
+  "personality": "rowdy, merry, generous; reels like a fool and never once misses",
+  "expression": "a tipsy, merry grin, one eye half shut",
   "clothing_family": "revealing",
   "clothing_subtype": "one-sleeved wuxia robe slit to the hip",
-  "clothing": "a fitted celadon wuxia robe with one sleeve left bare, cinched with a wide black sash, slit to the hip on one side over fitted black trousers, cloth-wrapped black boots, a long red tassel at her belt",
+  "clothing": "a fitted celadon wuxia robe with one sleeve left bare, cinched with a wide black sash hung with a red-lacquered wine gourd, slit to the hip on one side over fitted black trousers, cloth-wrapped black boots, a long red tassel at her belt",
   "colors": [
    [
     "celadon",
@@ -79,7 +79,7 @@
   "work": "survival",
   "transform": "",
   "height_cm": 168,
-  "change": "new easterner row for Two-handed graceful (Melee)"
+  "change": "new easterner row for Two-handed graceful (Melee); repeat: a cool wandering duelist who ends every challenge in one stroke (\"next\"), the catkin drifter's idea; now a merry drunken-sword heroine who picks tavern fights for free wine"
  },
  {
   "key": "polearm",
@@ -333,7 +333,7 @@
   "class": "Melee",
   "from": null,
   "action": "new",
-  "name": "Japanese iron-fan geisha",
+  "name": "Japanese battledore champion",
   "heritage": "japanese",
   "skin": "fair",
   "look": "a Japanese face: gentle downturned double-lidded eyes, a small nose, a soft round chin, a red-painted lower lip, glossy black hair in a high lacquered updo with tortoiseshell pins, fair skin",
@@ -341,32 +341,32 @@
   "dress": "eastern",
   "body": "slender",
   "archetype_family": "sweetheart",
-  "twist": "yamato nadeshiko geisha who pours tea with perfect grace and breaks wrists just as politely with her iron fan",
-  "personality": "gentle, modest, attentive; steel under silk when her people are threatened",
-  "expression": "a soft, modest smile, eyes lowered",
+  "twist": "New Year battledore champion who has never let a shuttlecock touch the ground, and sweetly paints an ink mark on the face of every foe she knocks down, as the game's loser must wear",
+  "personality": "sweet, polite, playful; deadly serious about the game",
+  "expression": "a sweet, playful smile",
   "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "fitted silk kimono with a wide obi",
-  "clothing": "a fitted lilac silk kimono with a wisteria pattern, the collar dipped low at the nape, tied tight with a wide gold brocade obi, a plum under-collar, white tabi and black lacquered zori",
+  "clothing_subtype": "fitted New Year kimono with the sleeves tied back",
+  "clothing": "a fitted plum-wine silk kimono patterned with pale blue plum blossoms, the long sleeves tied back with a gold cord, a wide pale sky-blue brocade obi, a gold under-collar, white tabi and black lacquered zori",
   "colors": [
    [
-    "wisteria lilac",
-    "#b9a0d8"
+    "kimono plum-wine",
+    "#7a1e3a"
    ],
    [
-    "obi gold",
-    "#d6b45a"
+    "obi pale sky",
+    "#9ec8e0"
    ],
    [
-    "plum",
-    "#5a2048"
+    "cord gold",
+    "#e0b848"
    ]
   ],
   "furry": "none",
-  "gear": "a heavy iron war fan with steel ribs",
+  "gear": "a heavy lacquered hagoita battledore painted with gold cranes, and a weighted shuttlecock with bright feathers",
   "work": "cooking",
   "transform": "",
   "height_cm": 162,
-  "change": "new easterner row for Unorthodox (Melee)"
+  "change": "new easterner row for Unorthodox (Melee); repeat: a graceful entertainer who pours drinks and strikes with a hidden weapon, the catkin courtesan-spy's idea; now a New Year battledore champion who smashes a weighted shuttlecock (the seed's mochi mallet is already this table's cooking row)"
  },
  {
   "key": "bow",
@@ -382,8 +382,8 @@
   "dress": "elven",
   "body": "slender",
   "archetype_family": "dandere",
-  "twist": "quiet sharpshooter who borrowed an elven ranger's tunic years ago and still has not found the nerve to give it back",
-  "personality": "shy, soft-spoken, steady-handed; talks to her bow more than to people",
+  "twist": "shy sharpshooter who can't say a word to anyone's face, so she sends every message tied to an arrow, sometimes a little too close",
+  "personality": "shy, soft-spoken, steady-handed; writes down what she cannot say",
   "expression": "a shy, faint smile, eyes lowered",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "elven ranger tunic",
@@ -407,7 +407,7 @@
   "work": "crafting",
   "transform": "",
   "height_cm": 166,
-  "change": "new easterner row for Bow (Ranged)"
+  "change": "new easterner row for Bow (Ranged); repeat: borrowed an elven garment from an elf and is coy about it, the Nordic bow hunter's twist; keeps the elven tunic, now a shy sharpshooter who sends every message tied to an arrow"
  },
  {
   "key": "crossbow",
@@ -620,17 +620,17 @@
   "class": "Magic",
   "from": "human-woman/frost-magic",
   "action": "edit",
-  "name": "Japanese yuki-onna ice witch",
+  "name": "Japanese dreamy yuki-onna",
   "heritage": "japanese",
   "skin": "pale",
   "look": "a Japanese face: long narrow single-lidded pale grey eyes, a small straight nose, a long oval face, pale lips, very long straight black hair, snow-pale skin",
   "body_note": "snow-pale bare shoulders and one long leg",
   "dress": "eastern",
   "body": "slender",
-  "archetype_family": "kuudere",
-  "twist": "ice queen who secretly knits scarves for the whole company and leaves them folded outside the tents",
-  "personality": "cold, aloof, few words; caring in secret and never caught at it",
-  "expression": "a cold, distant look",
+  "archetype_family": "airhead",
+  "twist": "dreamy yuki-onna who forgets that other people feel the cold, and keeps inviting the whole company to sit in the snow with her",
+  "personality": "dreamy, sweet, scatterbrained; puzzled that anyone shivers",
+  "expression": "a dreamy, faraway smile",
   "clothing_family": "revealing",
   "clothing_subtype": "white kimono off the shoulders",
   "clothing": "a white silk kimono with a pale blue snowflake pattern, worn off both shoulders with the collar wrapped snug across the bust and the bust fully covered, parted at one leg over a pale blue under-kimono, a pale blue obi, a pale blue fur-trimmed shawl, white tabi and white lacquered geta",
@@ -653,7 +653,7 @@
   "work": "tailoring",
   "transform": "",
   "height_cm": 168,
-  "change": "old human-woman frost-magic row (\"Human ice witch\") moved to easterner: a Japanese yuki-onna: the coat dress became a white kimono worn off the shoulders; pose writer: clothing synced from the spec"
+  "change": "old human-woman frost-magic row (\"Human ice witch\") moved to easterner: a Japanese yuki-onna: the coat dress became a white kimono worn off the shoulders; pose writer: clothing synced from the spec; repeat: an aloof kuudere ice woman who secretly cares for the company at night, the elf cryomancer's idea; same yuki-onna look, now a dreamy airhead who forgets others feel the cold and invites everyone to sit in the snow"
  },
  {
   "key": "lightning-magic",
@@ -784,17 +784,17 @@
   "class": "Magic",
   "from": null,
   "action": "new",
-  "name": "Korean red-thread blood witch",
+  "name": "Korean red-thread matchmaker",
   "heritage": "korean",
   "skin": "pale",
   "look": "a Korean face: large soft double-lidded eyes, delicate straight brows, a small nose, a small red mouth, a slim jaw, very long straight black hair, pale skin",
   "body_note": "pale bare arms and shoulders wound with red thread",
   "dress": "eastern",
   "body": "slender",
-  "archetype_family": "yandere",
-  "twist": "blood witch who ties a red thread of her own blood to the one she loves, and to everyone who stands too near him",
-  "personality": "gentle, devoted, unsettling; perfectly calm until someone touches her thread",
-  "expression": "a soft, devoted smile, eyes unblinking",
+  "archetype_family": "onee-san",
+  "twist": "meddling matchmaker who ties red threads of her own blood between comrades she has decided belong together, whether they agree or not",
+  "personality": "warm, teasing, meddlesome; a big sister to the whole company's love lives",
+  "expression": "a knowing, teasing smile",
   "clothing_family": "skintight",
   "clothing_subtype": "thread-bound silk bodysuit",
   "clothing": "a skin-tight black silk bodysuit with full-length legs, wound round and round with fine red threads, a short white jeogori jacket tied closed over the bust with a red ribbon, a short black wrap skirt over the hips, long sheer red sleeves, black embroidered slippers",
@@ -817,7 +817,7 @@
   "work": "tailoring",
   "transform": "",
   "height_cm": 165,
-  "change": "new easterner row for Blood (Magic); pose writer: clothing synced from the spec"
+  "change": "new easterner row for Blood (Magic); pose writer: clothing synced from the spec; repeat: a yandere blood witch fixed on one man, like the elf thorn blood witch; same red threads, now a meddling big-sister matchmaker who ties comrades together with them"
  },
  {
   "key": "unorthodox-magic",
@@ -1030,20 +1030,20 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "Korean imugi-pact princess",
+  "name": "Korean imugi-pearl thief",
   "heritage": "korean",
   "skin": "fair",
   "look": "a Korean face: elegant long double-lidded eyes, straight feathered brows, a small high nose, a proud red mouth, a slim jaw, black hair in a tall braided crown with a jade dragon pin, porcelain-fair skin",
   "body_note": "porcelain-fair bare shoulders and cleavage",
   "dress": "dragonkin",
   "body": "voluptuous",
-  "archetype_family": "ojou-sama",
-  "twist": "princess who bound an imugi serpent that is not quite a dragon yet, and is helping it earn its wings whether it likes it or not",
-  "personality": "imperious, proud, generous to the loyal; never doubts she will be obeyed",
-  "expression": "a haughty, regal smile",
+  "archetype_family": "trickster",
+  "twist": "thief who stole the wish-pearl an imugi needed to become a dragon, and has had the furious serpent sulking at her heels ever since",
+  "personality": "sly, playful, quick-tongued; would rather be chased than bored",
+  "expression": "a sly, mischievous grin",
   "clothing_family": "revealing",
-  "clothing_subtype": "strapless dragon-scale gown",
-  "clothing": "a strapless deep-jade gown worked with gold dragon-scale plates over the bust and hips, a high gold ritual collar, long sheer gold sleeves on armlets, the skirt slit to mid-thigh, gold heeled slippers",
+  "clothing_subtype": "dragon-scale bodice and wrap skirt",
+  "clothing": "a strapless deep-jade bodice worked with gold dragon-scale plates over the bust, a bare midriff, a short jade wrap skirt over fitted gold shorts, long sheer gold sleeves on armlets, a gold scale belt, soft gold-laced boots",
   "colors": [
    [
     "imugi jade",
@@ -1059,11 +1059,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a pearl orb and a slender jade-green spirit serpent coiled round her arm",
+  "gear": "a glowing wish-pearl and a slender jade-green imugi spirit serpent",
   "work": "lore",
   "transform": "",
   "height_cm": 167,
-  "change": "new easterner row for Draconic (Spirit); pose writer: clothing synced from the spec"
+  "change": "new easterner row for Draconic (Spirit); pose writer: clothing synced from the spec; repeat: a haughty ojou-sama princess chosen by a dragon, the orc dragon-chosen heir's idea; same imugi, now a sly thief who stole the wish-pearl it needed and has the sulking serpent at her heels"
  },
  {
   "key": "animal-companion",
@@ -1366,7 +1366,7 @@
   "dress": "western",
   "body": "slender",
   "archetype_family": "ojou-sama",
-  "twist": "couturier who stops mid-battle to re-hem the captain's cloak because the line offends her",
+  "twist": "couturier-heiress who sends the company's bills to her father and has dressed every merc in silk whether they like it or not",
   "personality": "haughty, exacting, theatrical; fashion is war",
   "expression": "a haughty, disdainful look",
   "clothing_family": "revealing",
@@ -1391,7 +1391,7 @@
   "work": "tailoring",
   "transform": "",
   "height_cm": 170,
-  "change": "old human-woman tailoring row (\"Human couturier\") moved to easterner: a Chinese couturier in Western fashion; kept; pose writer: clothing synced from the spec"
+  "change": "old human-woman tailoring row (\"Human couturier\") moved to easterner: a Chinese couturier in Western fashion; kept; pose writer: clothing synced from the spec; repeat: stopped mid-battle to re-hem the captain's cloak, the elf couturier's twist word for word; same haughty couturier, now an heiress who bills her father and dresses every merc in silk"
  },
  {
   "key": "survival",
@@ -1440,20 +1440,20 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Chinese lusty pipa singer",
+  "name": "Chinese plate-spinning acrobat",
   "heritage": "chinese",
   "skin": "fair",
-  "look": "a Chinese face: half-lidded upswept phoenix eyes, arched brows, a small nose, a full red mouth, black hair in a loose side braid wound with gold, fair skin flushed at the cheeks",
+  "look": "a Chinese face: bright upswept phoenix eyes, arched brows, a small nose, a full red mouth, black hair in a loose side braid wound with gold, fair skin flushed at the cheeks",
   "body_note": "fair bare shoulders, cleavage and midriff",
   "dress": "catfolk",
   "body": "voluptuous",
-  "archetype_family": "lusty",
-  "twist": "silk-road pipa singer who tunes her strings by plucking the arm of the strongest man in reach, and is very slow at tuning",
-  "personality": "flirtatious, bold, shameless; gleeful in her pursuit",
-  "expression": "a flushed, hungry smile",
+  "archetype_family": "klutz",
+  "twist": "plate-spinning acrobat who has never once dropped a spinning plate, and drops everything else",
+  "personality": "bubbly, flustered, sunny; graceful only while the plates are up",
+  "expression": "a bright, slightly frazzled smile",
   "clothing_family": "revealing",
-  "clothing_subtype": "silk wrap gown and belled scarves",
-  "clothing": "a low-cut sleeveless patterned saffron silk wrap gown over a boned saffron bodice, the bust fully covered, slit to the hip over fitted saffron shorts, long teal silk scarves knotted at one shoulder and at the hips with tiny bells, gold arm bangles, embroidered slippers",
+  "clothing_subtype": "silk wrap top and wide belled trousers",
+  "clothing": "a sleeveless patterned saffron silk wrap top over a boned saffron bodice, the bust fully covered, a bare midriff, wide teal silk trousers gathered at the ankle, teal silk scarves knotted at the hips with tiny bells, gold arm bangles, embroidered slippers",
   "colors": [
    [
     "silk saffron",
@@ -1469,11 +1469,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a pear-shaped pipa lute with silk strings",
+  "gear": "a bundle of arm-length bamboo rods and a stack of painted porcelain plates",
   "work": "artistry",
   "transform": "",
   "height_cm": 166,
-  "change": "new easterner row for Artistry (Work); critic: lusty hook \"picks the man in the front row\" repeats the Mediterranean flamenco dancer on the same key; pose writer: clothing synced from the spec"
+  "change": "new easterner row for Artistry (Work); critic: lusty hook \"picks the man in the front row\" repeats the Mediterranean flamenco dancer on the same key; pose writer: clothing synced from the spec; repeat: a lusty performer who singles out one man in the show, like the Mediterranean flamenco dancer; now a klutzy plate-spinning acrobat who never drops a plate and drops everything else"
  },
  {
   "key": "negotiation",
@@ -1735,7 +1735,7 @@
   "dress": "eastern",
   "body": "slender",
   "archetype_family": "sweetheart",
-  "twist": "koi breeder who names every koi in her ponds after a merc in the company and frets over each one's health",
+  "twist": "koi breeder who reads the company's luck in the way her koi swim each morning, and frets whenever they sulk",
   "personality": "gentle, patient, sentimental; talks softly to her fish",
   "expression": "a soft, doting smile",
   "clothing_family": "skintight",
@@ -1760,7 +1760,7 @@
   "work": "animal-handling",
   "transform": "",
   "height_cm": 162,
-  "change": "new easterner row for Animal Handling (Work); twin: both were cormorant fishers; now a sweetheart koi breeder with one koi in a bucket and a hand net"
+  "change": "new easterner row for Animal Handling (Work); twin: both were cormorant fishers; now a sweetheart koi breeder with one koi in a bucket and a hand net; repeat: named every animal after someone in the company, the orc shepherd's twist; same koi breeder, now she reads the company's luck in how her koi swim"
  },
  {
   "key": "doctor",
