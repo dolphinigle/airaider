@@ -135,7 +135,6 @@ export const HABITS = {
   wardenSlot: 96,         // D-0857: the Warden place ranks here while a captive would convert within wardWeeks (below the Mess Hall's Server and the rations); locked, it is kept
   wardWeeks: 6,           // D-0857, D-0902: a captive is seated when its forecast is this many weeks or fewer: 6 is the slope's longest (20%), so any captive not refused (E-0360: no company holds Intimidation, the first Warden works at skill 1)
   chain: true,            // E-0362: the wanted goods bring their recipe chain (chainInputs); false for the bench's A/B
-  needStepIdle: 45,       // E-0362: a need building's tier step whose items nothing the base makes can serve yet (was 80 like any staffed need step)
   chainStep: 50,          // E-0362: a production tier step that opens a yield the wanted goods' chain lacks (no maker yet): the Workshop's tier 3 for salt scored 35, and no Food, Hygiene or Drink tier-3 item was served in 120 weeks
   mastersAhead: true,     // E-0362: the Thrall master is planned once thralls are on the way (thrallsAhead), not from the Torture Chamber
   thrallRation: true,     // E-0362: rationDraws counts the thralls' five basics (D-0903)
@@ -1839,14 +1838,6 @@ function avenueNode(s: GameState, b: string, kind: string, staffed: boolean): nu
 }
 
 
-/**
- * E-0362: a need (or dread) building's tier step opens that tier's items; it serves now if one of them needs no goods (a room) or the
- * base makes one of its goods. E-0362's trace (seed 1, b0): the Mess Hall and Clothing at tier 4 by week 60 with no tier-2 Food or
- * Clothing item ever drawn in 120 weeks, the Prestige in use spent on items nothing made while the Farm and the Lodge stayed at tier 1.
- */
-function needStepServes(s: GameState, need: string, tier: number): boolean {
-  return needItems(need).some(i => i.tier === tier && (!i.goods.length || i.goods.some(g => makes(s, g))));
-}
 const n2t = (id: string | undefined): number => (id && /^t\d$/.test(id) ? Number(id.slice(1)) : 0);
 /** E-0357: what one more Guild Vaults level saves a week, in gold: perLevel of the base decay of the gold held and of the stock at the peg. */
 function vaultSaving(s: GameState): number {
@@ -1883,7 +1874,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
       // E-0362: a production building's step to the tier of a yield the wanted chain lacks (the Workshop's tier 3 for salt) scores as that yield
       if ((cat === 'Gatherers' || cat === 'Workshops') && treeOf(b).some(y => y.kind === 'yield' && y.tier === n2t(n.id) && wanted.has(y.good!) && !makes(s, y.good!))) return HABITS.chainStep;
       return b === 'Dormitory' ? (freeRooms(s) <= 0 && fitsMine(s, 'merc') ? (roomAtTier(s) ? 55 : handsShort ? 87 : 78) : 30)
-      : b === 'Captive Quarters' ? (freeCells(s) <= 0 && fitsMine(s, 'thrall') && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (!staffed ? 40 : needStepServes(s, need, n2t(n.id)) ? 80 : HABITS.needStepIdle) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
+      : b === 'Captive Quarters' ? (freeCells(s) <= 0 && fitsMine(s, 'thrall') && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
     // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
     case 'special': if (n.id === WARD_NODE) return s.roster.pens.length ? HABITS.wardWant : 0; // D-0857: once the pens hold captives
