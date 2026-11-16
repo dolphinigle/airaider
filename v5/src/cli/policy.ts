@@ -24,13 +24,13 @@ import {
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
   rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
-  FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, rationItems, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
+  FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
   healFee, innSeekOpen, innSeekable, placeTier,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
-import { itemDrawShare, needItems, openSlots, seedGold, servedItems, toggleUnits, unlockedGoods } from '../engine/base';
+import { itemDrawShare, needItems, needServing, openSlots, seedGold, servedItems, toggleUnits, unlockedGoods } from '../engine/base';
 
 // ------------------------------------------------------------ the policy's own knobs (a player's habits, not game rules)
 
@@ -43,6 +43,7 @@ export const HABITS = {
   riskyWin: 0.9,          // ... with a badly hurt merc in the squad, only this sure and with nobody expected down
   wageReserveWeeks: 1,    // keeps this many weeks of wages in gold after a gold purchase
   pileWeeks: 15,          // gold above this many weeks of wages is spare (the Market, forging)
+  traderTicketSlot: 40,   // E-0353: the Trader's place ranks here while a ticket would have a place and gold (above a hand that would idle at 35)
   premiumWeeks: 4,        // B2 (E-0110): a premium ticket is bought from gold past the goal's own and this many weeks of wages (it was pileWeeks: the Trader almost never worked)
   urgentWeeks: 2,         // a maker of the goal's goods keeps making a used good only while it has under this many weeks of use
   traderWeeks: 4,         // a goal short of goods puts a Trader to work once gold covers its gold plus this many weeks of wages
@@ -200,25 +201,36 @@ const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thral
 // ------------------------------------------------------------ D-0426: Food and the winter halt (a player who reads the forecast)
 
 /**
- * D-0451: each basic need's ration goods with their weekly draw by the mercs who have them: the need's tab goods (rationItems: the
+ * D-0451: each basic need's ration goods with their weekly draw by the mercs who have them: the need's tab goods (drawnItems: the
  * tier-1 good before its building stands, the served goods after), consumed goods only (Woodenware is not eaten). good → need, draw.
  * D-0531: a Food or Drink good with none in stock is not drawn while the need has another in stock (the engine's shareOut takes
  * its item out of the basket), so it is not bought or made for that draw (as when D-0510's habit unticked it).
  */
 const DRAWS = new WeakMap<GameState, Map<string, { need: string; draw: number }>>();
+/**
+ * E-0353 (E-0351 points 2, 3): the items a basic need draws this week as the engine's baskets set them: the served items while its
+ * building serves (needServing), else the tier-1 ration (a building built but dark draws only that, not its served items).
+ */
+const drawnItems = (s: GameState, need: string): ReturnType<typeof needItems> => (needServing(s, need) ? servedItems(s, need) : needItems(need).filter(i => i.tier === 1));
 function rationDraws(s: GameState): Map<string, { need: string; draw: number }> {
   return memo(DRAWS, s, () => {
     const out = new Map<string, { need: string; draw: number }>();
+    const stocked = (g: string): boolean => (s.stock[g] ?? 0) > 1e-9;
     for (const need of BASIC_NEEDS) {
-      const items = rationItems(s, need).filter(i => i.goods.length);
-      const stocked = (g: string): boolean => (s.stock[g] ?? 0) > 1e-9;
-      const anyIn = (LEAVE_NEEDS as readonly string[]).includes(need) && items.some(i => i.goods.some(g => isConsumed(g) && stocked(g)));
-      for (const i of items) for (const g of i.goods) {
-        if (!isConsumed(g) || (anyIn && !stocked(g))) continue;
-        const eaters = s.roster.mercs.filter(m => hasAccess(s, m.id, g)).length;
-        const cur = out.get(g) ?? { need, draw: 0 };
-        cur.draw += ((eaters * P.morale.basketQ) / items.length / i.goods.length) * itemDrawShare(g, i.tier); // D-0791
-        out.set(g, cur);
+      const served = needServing(s, need), items = drawnItems(s, need).filter(i => i.goods.length);
+      for (const m of s.roster.mercs) {
+        // each item's good as the engine picks it (week.ts itemGood): the first the merc has on that the stock holds, else the first it has on;
+        // the ration's tier-1 good whatever the ticks
+        let picks = items.map(i => { const ok = served ? i.goods.filter(g => hasAccess(s, m.id, g)) : [i.goods[0]!]; return { tier: i.tier, g: ok.find(stocked) ?? ok[0] ?? null }; })
+          .filter((x): x is { tier: number; g: string } => !!x.g);
+        // D-0531 (E-0351 point 2): in a Food or Drink basket an out good leaves while a consumed good of it is in stock, and the split is over the rest
+        if ((LEAVE_NEEDS as readonly string[]).includes(need) && picks.some(x => isConsumed(x.g) && stocked(x.g))) picks = picks.filter(x => stocked(x.g));
+        for (const x of picks) {
+          if (!isConsumed(x.g)) continue; // a durable takes its share of the split and is not eaten
+          const cur = out.get(x.g) ?? { need, draw: 0 };
+          cur.draw += (P.morale.basketQ / picks.length) * itemDrawShare(x.g, x.tier); // D-0791
+          out.set(x.g, cur);
+        }
       }
     }
     return out;
@@ -889,7 +901,10 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   // Market replaces day labor; D-0329: the small stock sells without one) (E-0039 r3: at 15 weeks of wages the Trader stayed
   // home while 1.3k gold sat and the goal waited on goods for months); a pile staffs one too (the full stall, premium tickets)
   // D-0795: an Unknown on the stall sells to whoever looks, so no Trader is staffed only to buy one (the premium habit of B2 and the bodies habit of D-0788 are gone)
-  if (b === 'Market') return x.goodsWall && s.gold > HABITS.traderWeeks * wages + x.goalGold ? 91 : s.gold > HABITS.pileWeeks * wages ? 55 : 15;
+  // E-0353 (D-0795: an Unknown shows 10% of weeks with nobody at the stall, 35% with a Trader, and premiums only with one): a hand that
+  // would idle works the stall while a ticket would have a place (a free room, a free pen) and the gold past the goal's to buy it
+  const ticketRoom = freeRooms(s) > 0 || (freePens(s) > 0 && !HABITS.ignoreOptional);
+  if (b === 'Market') return x.goodsWall && s.gold > HABITS.traderWeeks * wages + x.goalGold ? 91 : s.gold > HABITS.pileWeeks * wages ? 55 : ticketRoom && s.gold > HABITS.premiumWeeks * wages + x.goalGold ? HABITS.traderTicketSlot : 15;
   if (b === PIT) return s.roster.pens.length && !HABITS.ignoreOptional ? HABITS.pitSlot : 20; // D-0428: the Trainer's WP are the captives' lessons
   if (b === 'Training Ground') return 20;
   if (b === 'Contracts Office') return copy ? 30 : HABITS.brokerSlot; // D-0508: the board is dealt unstaffed; the Broker only raises the pay (x1.5 at most), a hand worth staffing above a hand that would idle
@@ -1261,7 +1276,7 @@ function toggleAct(s: GameState): Act | null {
 const RESERVE_NEEDS = ['Food', 'Drink', 'Medicine'] as const;
 /** The weekly draw of `good` by a need's items (every merc on it; D-0791's units). */
 function needDraw(s: GameState, need: string, good: string): number {
-  const items = rationItems(s, need).filter(i => i.goods.length), n = s.roster.mercs.length;
+  const items = drawnItems(s, need).filter(i => i.goods.length), n = s.roster.mercs.length; // E-0353: as the engine draws (a dark building: the ration)
   return items.filter(i => i.goods.includes(good)).reduce((a, i) => a + ((n * P.morale.basketQ) / items.length / i.goods.length) * itemDrawShare(good, i.tier), 0);
 }
 /**
@@ -2050,13 +2065,6 @@ function marketAct(s: GameState): Act | null {
   const goal = wantedGoal(s), lacks = new Set(goal?.short.includes('goods') ? goal.materials : []);
   const saving = goal?.short.includes('gold') ? goal.gold : 0;
   const low = (g: string): boolean => (s.stock[g] ?? 0) < HABITS.stockWeeks * Math.max(0.5, useOf(s, g));
-  // BT-011 (D-0438): the ignoring player houses no captive and no Material, so it buys neither ticket, plain or premium
-  const houses = (k: string): boolean => HABITS.ignoreOptional && (k === 'captive' || k === 'material') ? false
-    : k === 'recruit' ? freeRooms(s) > 0 : k === 'captive' ? freePens(s) > 0
-    : s.roster.materials.length < HABITS.keepMaterials; // a material Unknown (D-0427: no relic Unknown)
-  // a plain ticket needs a place only for what must be housed at once: a recruit a room, a captive a pen (a Stranger kept into
-  // full pens sells back at its floor, half the Market's markup lost); the ignoring player buys no material ticket either
-  const plainHouses = (k: string): boolean => k === 'recruit' || k === 'captive' || (HABITS.ignoreOptional && k === 'material') ? houses(k) : true;
   for (const c of cs) {
     if (c.cmd.t !== 'buyWare') continue;
     const id = c.cmd.ware, w = s.quest.market.find(x => x.id === id)!, price = Number(c.preview?.price ?? w.price);
@@ -2067,8 +2075,9 @@ function marketAct(s: GameState): Act | null {
     if (w.good && used.has(w.good) && !freeRationOnly(s, w.good) && (s.stock[w.good] ?? 0) < 1 && s.gold - price >= goldReserve(s) * 2 + saving) return { at, cmd: c.cmd };
     // spare gold stocks what the base uses and builds with (a cost material up to a few builds' worth)
     if (w.good && price <= spare && ((used.has(w.good) && low(w.good)) || (nowGoods(s).has(w.good) && (s.stock[w.good] ?? 0) < HABITS.materialStock))) return { at, cmd: c.cmd };
-    if (w.ticket && !w.premium && price <= spare && plainHouses(w.ticket.kind)) return { at, cmd: c.cmd };
-    if (w.ticket && w.premium && premiumBuys(s, w.ticket, price, goal?.gold ?? 0)) return { at, cmd: c.cmd };
+    // E-0353 (D-0795: an Unknown turns up rarely): a plain one is bought as a premium is, from the gold past the goal's and a few weeks of wages
+    // (at pileWeeks of wages it bought none: 0 of 17 shown in two games, D-0801)
+    if (w.ticket && premiumBuys(s, w.ticket, price, goal?.gold ?? 0)) return { at, cmd: c.cmd };
   }
   return null;
 }

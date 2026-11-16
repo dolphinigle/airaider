@@ -601,7 +601,7 @@ export function workDoes(s: GameState, name: string): string[] | null {
   const odds = (st: number): string => starRow(st, rows).map((x, k) => (x >= 0.005 ? `${star(k)} ${pc(x)}` : '')).filter(Boolean).join(' · ');
   const what = name === 'Inn'
     ? 'One recruit comes each week the Inn is staffed. More work brings better recruits, never more of them.'
-    : `The Trader's work raises the quality of the Unknowns on the stall, never their price. ${marketTicketText()}`; // D-0795
+    : `The Trader's work raises the quality of the Unknowns on the stall, never their price. ${marketTicketText(s)}`; // D-0795
   const next = Math.floor(steps) + 1; // the next whole row; between two rows the odds blend, so every bit of work counts (D-0667)
   // D-0669, D-0690: the Wanted notice's price in the open, beside the odds without it, before it is switched on and while it is
   const seek = grows && innSeekOpen(s) ? innSeek(s) : undefined, lower = `the star odds read ${P.quest.innSeekRows} work lower: ${odds(Math.max(0, steps - P.quest.innSeekRows))}`;

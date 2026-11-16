@@ -42,7 +42,7 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
     for (let k = 0; k < 40; k++) expect(['material', 'captive']).not.toContain(rungFor(s, k).kind);
   });
 
-  it('over seeds, Unknowns are under half of the drop slots, a Material is rare (a few %), a captive common once the pens stand', () => {
+  it('over seeds, Unknowns are under half of the drop slots, a Material is an ordinary find (D-0808: 15 of 65), a captive common once the pens stand', () => {
     let materials = 0, captives = 0, all = 0, slots = 0, gold = 0;
     for (let seed = 1; seed <= 6; seed++) {
       const s = newGame({ seed });
@@ -56,7 +56,7 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
     expect(all / slots).toBeLessThan(0.5);            // mostly gold and goods (P.quest.goldDropShare + goodsDropShare)
     expect(gold / slots).toBeGreaterThan(0.15);        // a slot that pays gold
     expect(materials).toBeGreaterThan(0);              // gated, not gone
-    expect(materials / all).toBeLessThan(0.08);        // rare: the weight is 2 of 52 (was 25 of 75)
+    expect(materials / all).toBeGreaterThan(0.12); expect(materials / all).toBeLessThan(0.35); // D-0808: the weight is 15 of 65 (was 2 of 52)
     expect(captives / all).toBeGreaterThan(0.2);       // common once the pens stand (D-0428)
   });
 
@@ -139,23 +139,25 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
 });
 
 describe('D-0426 item 4: each rare find gets a reveal moment', () => {
-  it('rare: every Material and relic, a recruit or captive at P.finds.revealStar when met, an Unknown at P.finds.ticketStar floor when found', () => {
-    expect(rareReveal('material', 1)).toBe(true);
+  it('rare: every relic, a Material, recruit or captive at P.finds.revealStar when met, an Unknown at P.finds.ticketStar floor when found (D-0808: a Material by its star)', () => {
+    expect(rareReveal('material', 1)).toBe(false);
+    expect(rareReveal('material', P.finds.revealStar)).toBe(true);
     expect(rareReveal('relic', 1)).toBe(true);
     expect(rareReveal('recruit', P.finds.revealStar - 0.5)).toBe(false);
     expect(rareReveal('captive', P.finds.revealStar)).toBe(true);
-    expect(rareTicket({ kind: 'material', star: 1 })).toBe(true);
+    expect(rareTicket({ kind: 'material', star: 1 })).toBe(false);
+    expect(rareTicket({ kind: 'material', star: P.finds.ticketStar })).toBe(true);
     expect(rareTicket({ kind: 'recruit', star: 1.5 })).toBe(false);
     expect(rareTicket({ kind: 'recruit', star: P.finds.ticketStar })).toBe(true);
     expect(findHeadline('reveal', 'material', 4)).toBe('A 4★ Material!');
     expect(findHeadline('reveal', 'recruit', 3.5)).toBe('A 3½★ recruit!');
-    expect(findHeadline('drop', 'material', 1)).toBe('A rare find: a material Unknown!');
+    expect(findHeadline('drop', 'material', 2)).toBe('A rare find: a 2★ Material Unknown!');
   });
 
-  it('identifying a material Unknown and meeting a high-star Stranger push a find; a plain 1★ recruit met below the bar does not', () => {
+  it('identifying a high-star material Unknown and meeting a high-star Stranger push a find; a plain 1★ recruit met below the bar does not', () => {
     let s = plan(newGame({ seed: 5 }), 'unknowns');
     s.base.buildings.Forge = forgeBuilding(9);
-    const m = newTicket(s, 'material', 2, 4, 'quest'), hi = newTicket(s, 'recruit', 3, 4, 'quest', [{ group: 'Skill', name: 'Lore', star: 5, strength: 'guaranteed' }]); // D-0464: its best skill star 5
+    const m = newTicket(s, 'material', P.finds.revealStar, 4, 'quest'), hi = newTicket(s, 'recruit', 3, 4, 'quest', [{ group: 'Skill', name: 'Lore', star: 5, strength: 'guaranteed' }]); // D-0464: its best skill star 5
     s.roster.tickets.push(m, hi);
     let r = step(s, { t: 'reveal', ticket: m.id });
     const f = finds(r.events)[0]!;
@@ -176,14 +178,14 @@ describe('D-0426 item 4: each rare find gets a reveal moment', () => {
 
   it('a rare Unknown come home from a quest gets its moment (the event, the Reward screen in the text UI); a plain one does not', () => {
     const s = newGame({ seed: 6 });
-    const q = s.quest.board[0]!, plain = newTicket(s, 'recruit', 1, 3, 'quest'), rare = newTicket(s, 'material', 1, 3, 'quest');
+    const q = s.quest.board[0]!, plain = newTicket(s, 'recruit', 1, 3, 'quest'), rare = newTicket(s, 'material', P.finds.ticketStar, 3, 'quest'); // D-0808: rare by its star
     s.quest.run = { quest: q, squad: [], at: q.nodes.length, hp: {}, banked: { gold: 10, goods: {}, tickets: [plain, rare] }, result: 'win', log: [], injuries: {}, deaths: [], skillUse: {}, paid: null } as unknown as GameState['quest']['run'];
     const ev: GameEvent[] = [];
     bankRun(s, ev);
-    expect(finds(ev)).toEqual([expect.objectContaining({ at: 'drop', kind: 'material', ref: rare.id, headline: 'A rare find: a material Unknown!' })]);
+    expect(finds(ev)).toEqual([expect.objectContaining({ at: 'drop', kind: 'material', ref: rare.id, headline: 'A rare find: a 2★ Material Unknown!' })]);
     expect(rareDrops([plain, rare]).map(x => x.ticket.id)).toEqual([rare.id]);
     s.phase = 'reward'; s.screen = { name: 'reward' };
-    expect(renderScreen(s, [])).toContain('*** A RARE FIND: A MATERIAL UNKNOWN! ***');
+    expect(renderScreen(s, [])).toContain('*** A RARE FIND: A 2★ MATERIAL UNKNOWN! ***');
     s.phase = 'plan'; s.screen = { name: 'unknowns', from: 'base' };
     expect(renderScreen(s, [])).toMatch(/Unidentified material.*RARE FIND/);
   });

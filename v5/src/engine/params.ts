@@ -156,7 +156,7 @@ export const P = {
     wantedTraitMod: 0.1,     // base.md Open details / balance.md: a wanted trait +10%
     toggleInputShare: 0.5,   // base.md Open details / balance.md: a toggle's inputs are worth half the extra output it adds
     minUnitWork: 0.5,        // sketch (base.md Open details "Unit work"): a unit's own work = tier value − its inputs' value, at least this
-    durableRate: 0.25,       // balance.md: durable goods drawn at 1/4 the basket rate
+    durableRate: 1,          // E-0353 (D-0806): 0.25 -> 1: a durable draws its tier's budget like any item, so switching one on never lowers the basket (at 0.25 seven durables cut it 0.022 to 0.052 WP)
     durableGoods: ['woodenware', 'pottery', 'glassware', 'iron tools', 'steel tools'], // balance.md / base.md Open details
     // build and upgrade costs (balance.md "Build and upgrade costs"): [WP of materials, gold] by the node's tier T1–T4
     // E-0039 r2: from T2 up, about 0.6–0.75 × the goods (goods walled 50–80% of blocked weeks while gold piled to 7k–27k;
@@ -227,8 +227,8 @@ export const P = {
       // E-0043 r8b: the Market builds at tier 1 (was 2: 3 WP + 120 g), the early bridge from gold to goods (E-0042: tier-1 wood
       // walled weeks 5–13 while 472 g sat idle until the Market came in week 13)
     } as Record<string, number>,
-    dormRooms: [4, 8, 12, 16, 20], // D-0300 / balance.md: 4 at start, then max by tier 1–4 (E-0039 r1: was 6/10/14/18; hands walled every need)
-    cells: [2, 4, 8, 12, 16], // D-0300 / balance.md: 2 at start, then max by tier 1–4 (E-0039 r1: was 3/6/9/12)
+    dormRooms: [4, 8, 12, 15, 17], // D-0300 / balance.md: 4 at start, then max by tier 1–4 (D-0809, the designer: "4 at build, then 8/12/15/17"; was 8/12/16/20; E-0039 r1: was 6/10/14/18)
+    cells: [2, 2, 4, 8, 10], // D-0300 / balance.md: 2 at start, then max by tier 1–4 (the designer: "at build 2. tier 1 cap: none ... tier 2: 4. tier 3: 8. tier 4: 10"; was 4/8/12/16; E-0039 r1: was 3/6/9/12)
   },
 
   // ------------------------------------------------------------ Morale and Terror (base.md, D-0291, D-0300; balance.md "Mercs", "Baskets")
@@ -239,7 +239,10 @@ export const P = {
     // an item draws its tier's WP budget of its good: its basket share x itemWp[tier] / goodValue(good) units (the value toggles divide by),
     // so a cheap good is drawn in bulk and a dear one sparingly for the same points (Washing 0.15 -> 0.375 water, Boots 0.15 -> 0.075 alone).
     // The budget is today's mean value of each tier's consumed item goods (1.08 / 2.48 / 5.35 / 13.95): total demand within 4% at wk 20 / 60 / 120
-    itemWp: [1, 2.5, 5.5, 14],
+    // E-0353 (D-0806, D-0800 point 4): 1 / 2.5 / 5.5 / 14 -> 1 / 1.5 / 3.5 / 7 inside the split basket, so a Morale point's weekly cost rises
+    // from tier 2 to tier 4 (0.031 / 0.024 / 0.039 WP a point with every item to the tier on -> 0.014 / 0.017 / 0.020) and the full tier-4
+    // basket (5.68 -> 3.46 WP a merc-week) is what a top home worker makes net of wage at week 211-240 (6.1 WP, 26 g)
+    itemWp: [1, 1.5, 3.5, 7],
     servicePerWp: 0.4,       // balance.md: service points = need building output × 0.4, added to each served merc's need score (E-0039 r1: was ÷ 4)
     // D-0546 (designer 2026-11-11: "it should give negative morale when unfulfilled"): the Morale a merc loses for each basic need its
     // week leaves unmet: Food when it gives no Food Morale (D-0307, D-0456 item 2: the ration alone included, as before), the others
@@ -381,7 +384,9 @@ export const P = {
     // D-0795 (designer: "make market RARELY sell tickets, especially when unstaffed"): the week's wares are goods; at most one of them
     // is a plain Unknown, with chance `none` when no Trader worked the stall that week, `trader` when one did; each Market tier's
     // premium shows with chance `premium`, only when a Trader worked the stall. A ticket on the stall is bought by whoever looks.
-    marketTicket: { none: 0.10, trader: 0.35, premium: 0.15 },
+    // D-0811 (the designer: "35% with one is too harsh. with one should be 50% to 100% of one ticket i think."): with a Trader at work the
+    // chance by Market tier 2 / 3 / 4 (the Trader place opens at tier 2); was 0.35 at every tier
+    marketTicket: { none: 0.10, trader: [0.5, 0.75, 1.0] as number[], premium: 0.15 },
     forgeMaterial: 1,        // D-0797, D-0802: Material Unknowns that join the Unknowns when the Forge is built (once a game)
     marketSmallWares: 2,     // D-0329 (sketch): of the week's wares, the goods among this many first sell without a Trader (with the
                              //   standing goods at the smallest bundle, P.roster.marketStandingQty[0]); the rest need one (an Unknown never does, D-0795)
@@ -501,7 +506,7 @@ export const P = {
 
   // ------------------------------------------------------------ rare finds and their reveal (D-0426 item 4: "RELICS and MATERIALS should be RARE drops and hence exciting", "HIGH STAR TICKETS are rare and exciting"; roster/finds.ts)
   finds: {
-    ticketStar: 2,           // Claude's reading: an Unknown whose star is this or more is a rare find when it comes home (D-0466: a unit ticket's star computed from its leans); every material Unknown is one
+    ticketStar: 2,           // Claude's reading: an Unknown whose star is this or more is a rare find when it comes home (D-0466: a unit ticket's star computed from its leans); a Material too since D-0808 (one every few weeks, no longer rare by kind)
     // Claude's reading: a recruit or captive met at this star or more is a rare reveal; every Material identified is one, and every relic a
     // Prestige rung pays. D-0464 item 2: the star read is the unit's best skill star now, about a star above the old unit star (at 3 a fifth
     // of plain reveals would be rare: a free unit holds a 3★+ skill about 20% of the time, a 4★+ about 3%), so 3 -> 4
@@ -570,7 +575,7 @@ export const P = {
     // captive only once the pens stand, common then. D-0426 item 4: Materials are rare: 1 in about 26 Unknowns dealt (quest drops, the Market's
     // wares and premium tickets, a free Unknown; 1 in 56 with recruits ticked at the War Room), about 2 to 3 per 100 weeks once the forge stands,
     // and the ladder pays none (D-0443) (was 25, about 1 in 3; at 1 the smoke run found none from drops in 2 x 100 weeks; tune later)
-    unknownKinds: { recruit: 30, captive: 20, material: 2 } as Record<string, number>,
+    unknownKinds: { recruit: 30, captive: 20, material: 15 } as Record<string, number>, // D-0808 (the designer: "material should be like, one every 2-4 weeks, not that rare. but should only start showing up once you build the Forge."): material 2 -> 15, a starting value
     dropHalfStar: { base: 0.25, perStar: 0.3, second: 0.15 }, // balance.md: floor 1★; +½★ at 25% + 30% a quest star above 1; another at 15% a quest star. B2 (D-0477, P4; E-0138, E-0139): was perStar 0.1, second 0.05; the quest star is the drop roll's only rise over the game, so it carries it (tickets 2★+ late 0% to 4%, 1.5★+ 3% to 14%)
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
     unknownValue: { base: 20, perHalfStar: 1.6, perLevel: 0.15 },
