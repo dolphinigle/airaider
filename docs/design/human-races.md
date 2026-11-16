@@ -1,15 +1,15 @@
 # Human races: looks, names and AI masks
 
-> **For the image-generation session and anyone writing art or text prompts: this page is the table to use.** Settled by the designer on 2026-11-16 (D-0817, D-0818, D-0820, D-0821, D-0824, D-0825, D-0833; the designer's words are quoted in those records). The engine side (the race values, the masks in prompts, the Style links) is built on branch `code/human-peoples`; unit art has not been changed for it yet. The engine's values are `northerner`, `westerner`, `easterner`, `southerner`.
+> **For the image-generation session and anyone writing art or text prompts: this page is the table to use.** Settled by the designer on 2026-11-16 (D-0817, D-0818, D-0820, D-0821, D-0824, D-0825, D-0833, D-0834; the designer's words are quoted in those records). The engine side (the race values, the masks in prompts, the Style links) is built on branch `code/human-peoples`; unit art has not been changed for it yet. The engine's values are `northerner`, `westerner`, `easterner`, `southerner`.
 
 There is no plain "human" any more. A human is one of four races, each a proper trait in the race group beside wolfkin, catfolk, elf, dragonkin and orc (D-0818).
 
 | Shown in game | Look (for art and for AI text) | Mask offered to the AI | Linked relic Style |
 |---|---|---|---|
 | **Northern human** | Cold climate: Nordic and Viking, Slavic or Russian. The men are hairy (body hair). Includes the "Russian lady" archetype of gacha rosters. | Nordic or Slavic human | Rustic |
-| **Western human** | European, from medieval to Greco-Roman (Mediterranean). Gothic or Victorian dress is a fashion and sits here. | European or Greco-Roman human | Medieval |
+| **Western human** | The castle cultures (medieval European), Roman and Greek cultures, and the like. Not olive-skinned Mediterranean (that is Southern). Gothic or Victorian dress is a fashion and sits here. | European or Greco-Roman human | Medieval |
 | **Eastern human** | Japanese, Chinese or Korean. | East Asian human | Japanese |
-| **Southern human** | Desert, beach, tribal and looks of that kind. Skin often but not always tanned or brown, **never black**. Indian-style looks sit here. No real-world region names it. | Persian or Polynesian human | Tropical |
+| **Southern human** | Desert, beach, tribal and olive-skinned Mediterranean looks, and looks of that kind. Skin often but not always tanned, olive or brown, **never black**. Indian-style looks sit here. No real-world region names it. | Persian or Polynesian human | Tropical |
 
 ## Rules
 
@@ -22,7 +22,8 @@ There is no plain "human" any more. A human is one of four races, each a proper 
 ## For art, when it follows
 
 - The engine keeps "human" as the art key today (one helper says "any human"). The four races are the new thing a human's art can key on: a Northern, Western, Eastern or Southern set per archetype and gender.
-- Northern men: body hair. Southern: vary the skin (tanned, brown, fair), never black; desert, beach and tribal dress.
+- Northern men: body hair. Southern: vary the skin (tanned, olive, brown, fair), never black; desert, beach, tribal and Mediterranean dress.
+- Western: fair-skinned; castle (medieval), Roman and Greek dress. An olive-skinned Mediterranean character is a Southern human (D-0834).
 - Eastern: spread across Japanese, Chinese and Korean dress, not Japanese alone.
 
 ## Settled on 2026-11-16 (D-0826, D-0827)
@@ -34,6 +35,6 @@ There is no plain "human" any more. A human is one of four races, each a proper 
 
 ## Check against gacha rosters (2026-11-16, read-only census)
 
-- NIKKE (160 characters, wiki text): of the 29 with a cue of a people, 27 fit the four; the two others are one Slavic and one Italian-coded character, both inside the looks as written above (Northern takes Slavic, Western takes Mediterranean). Two thirds of the cast is modern sci-fi with no cue of a people at all, and the wiki text never states skin tone, so the Southern share cannot be read from it.
+- NIKKE (160 characters, wiki text): of the 29 with a cue of a people, 27 fit the four; the two others are one Slavic and one Italian-coded character, both inside the looks as written above (Northern takes Slavic; the Italian-coded one is Western if drawn fair, Southern if olive-skinned, D-0834). Two thirds of the cast is modern sci-fi with no cue of a people at all, and the wiki text never states skin tone, so the Southern share cannot be read from it.
 - Live A Hero (120 characters, from earlier design notes): of 30 with a cue, 27 fit; outside are one Slavic, one cowboy and one luchador.
 - No look outside the four has more than two or three characters, so none calls for a race of its own.
