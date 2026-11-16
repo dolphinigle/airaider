@@ -2,26 +2,26 @@
 
 ## two-handed-heavy
 
-**who** (name | persona | twist | clothes)
+**who** (name | persona | twist; read the spec for the clothes)
 
--  catkin-man: Catkin hammer sergeant | Hot-blooded senpai | boisterous senpai who adopts every recruit, teaches all the wrong lessons | a short teal hussar pelisse trimmed with cream fur slung over one shoulder, a frogged teal dolman unbuttoned to the belly over his hairy chest, bronze bracers, tight brown leather pants, their stiff buttoned front flap pushed out round and full, heavy riding boots
--  catkin-woman: Catkin pink-hammer bruiser | Gyaru bruiser | flashy gyaru who paints her war hammer pink and flattens anyone who mocks it | a pink-enamelled steel breastplate cut above a bare midriff, a short skirt of steel tassets over tiny black shorts, one pink pauldron, pink-enamelled armored thigh-high boots
--  dragonkin-man: Dragonkin tyrant | Laughing tyrant | laughing warlord who tries to kill every recruit, keeps survivors | a cloak stitched from torn royal-purple enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt with nothing hanging from it, fitted black leather pants whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, iron-plated boots
--  dragonkin-woman: Dragonkin slab-sword glory hound | Glory hound | glory hound who drags a slab of a greatsword everywhere and challenges anything bigger than her | a sleeveless steel-and-gold half-plate cuirass covering her to the hips, a high gold-rimmed gorget, bare muscled arms with gold arm rings, a long crimson battle kilt slit at the sides, steel armored boots
-- *easterner-man: Japanese kanabo float-bearer | Hot-blooded festival hero | festival float-bearer who swings an iron kanabo and roars the festival chant with every blow | a short indigo happi coat ending at the waist, worn open with the sleeves rolled, his chest bare, a twisted white cloth band round his brow, a white cotton festival fundoshi whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, white tabi socks and straw sandals
-- *easterner-woman: Japanese kanabo sukeban | Sukeban delinquent | sukeban boss who settles every turf quarrel with one swing of her iron club, then buys the loser noodles | a long purple festival happi coat worn open with the sleeves rolled, a white sarashi wrap bound over her chest, a bare toned midriff, low-slung baggy black trousers with a red cord belt, tall wooden geta
--  elf-man: Elf grove warden | Golden himbo | claymore lunk who can't count pay, remembers every comrade's birthday | a leaf-etched steel breastplate over a sleeveless forest-green arming doublet baring his big arms, steel pauldrons, brown leather bracers, tight brown leather pants, the doublet's heavy forest-green skirt hanging below the breastplate over the front, full at the front, wrapped boots
--  elf-woman: Elf moon-axe executioner | Solemn executioner | moon-court executioner who sings each condemned a lullaby before the axe falls | a skin-tight charcoal bodysuit embroidered with silver crescent moons, a short open hooded mantle lined in pale violet, long fingerless gloves, charcoal thigh-high boots
-- *northerner-man: Nordic Dane-axe reaver | Boisterous bruiser | Dane-axe reaver who toasts every enemy he knocks down | a grey wolf-fur mantle over his bare chest, iron rings on both huge arms, a wide leather belt with nothing hanging from it, fitted undyed wool trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, cross-gartered to the knee, fur-wrapped boots
-- *northerner-woman: Slavic bogatyr maiden | Gentle giant | towering bogatyr who carries the wounded off the field two at a time and apologises to every doorframe she ducks under | a sleeveless iron lamellar coat laced over a short quilted crimson kaftan belted tight at the waist, bare muscular arms, wide sable-fur cuffs, fitted riding trousers tucked into red leather boots
--  orc-man: Orc clan champion | Champion barbarian | clan champion who wrestles a bear every spring to keep his title, and has lost exactly once | a spiked iron breastplate over his chest, a shaggy fur mantle, a bone-white fur-trimmed waist wrap over tight black leather pants, the wrap's heavy front panel pushed out round and full at the top and falling in soft folds below, iron greaves and heavy boots
--  orc-woman: Orc warmaul warlady | Courteous sadist | smiling warlady who invites each foe to beg before the maul falls | a spiked black-iron breastplate shaped to her bust, skull-studded iron pauldrons, a short iron-plated war skirt over war-red leather, iron greaves
-- *southerner-man: Island shark-tooth clubman | Genki | island champion who pulls one shark tooth from his club for every man who lasts a full round with him, and has six teeth left | bare-chested, black tattooed bands across his chest and shoulders, a short wrapped patterned tapa-cloth loincloth whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, held by a braided cord belt with nothing hanging from it, a carved whale-tooth pendant, woven anklets, barefoot
-- *southerner-woman: Island earth-oven keeper | Laid-back | earth-oven keeper who digs the umu at dawn, buries the feast on the hot stones and sleeps beside it all day; only a hand reaching for the oven wakes her | a stiff tapa-cloth halter crop top tied at the nape, fully covering the bust, a bare midriff, a short split skirt of hanging tapa strips on a cowrie-shell belt over fitted umber tapa shorts, a necklace of polished black seeds, shell anklets on bare feet
-- *westerner-man: European maul giant | Gentle giant | terrifying doorway-filling bouncer who tucks a blanket over every man he knocks out | a short sleeveless mustard-yellow quilted gambeson cut at the waist, laced open down to the belly over his huge chest, a spiked iron gorget, iron-grey orc-forged bracers, a wide black leather belt with nothing hanging from it, fitted matte black leather trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, heavy iron-toed boots
-- *westerner-woman: European landsknecht | Hot-blooded landsknecht | bawdy landsknecht who bets her pay she can out-drink and out-swing any man in the pike line | a paned and puffed cobalt-and-saffron landsknecht doublet laced over a white linen chemise to a deep neckline, the bust fully covered, puffed paned breeches cut at mid-thigh, striped cobalt-and-saffron hose, a wide fuchsia belt, a feathered fuchsia beret tilted on her head, cuffed leather boots
--  wolfkin-man: Wolfkin greatsword vanguard | Golden himbo | loud lunk who forgets every battle plan but always charges back for the fallen | a single wide red leather greatsword baldric across his bare furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants, a heavy brown leather flap hanging from the waistband over the front, its top pushed out round and full, falling in stiff folds below, heavy fur-cuffed boots
--  wolfkin-woman: Wolfkin jarl's axe-maiden | Jarl's daughter | jarl's daughter who refused every suitor who couldn't lift her great axe | a riveted bronze-and-leather cuirass cut above a bare midriff, a short fur-trimmed hide skirt, a white wolf-pelt mantle, bronze arm rings, fur-topped boots
+-  catkin-man: Catkin hammer sergeant | Hot-blooded senpai | boisterous senpai who adopts every recruit, teaches all the wrong lessons
+-  catkin-woman: Catkin pink-hammer bruiser | Gyaru bruiser | flashy gyaru who paints her war hammer pink and flattens anyone who mocks it
+-  dragonkin-man: Dragonkin tyrant | Laughing tyrant | laughing warlord who tries to kill every recruit, keeps survivors
+-  dragonkin-woman: Dragonkin slab-sword glory hound | Glory hound | glory hound who drags a slab of a greatsword everywhere and challenges anything bigger than her
+- *easterner-man: Japanese kanabo float-bearer | Hot-blooded festival hero | festival float-bearer who swings an iron kanabo and roars the festival chant with every blow
+- *easterner-woman: Japanese kanabo sukeban | Sukeban delinquent | sukeban boss who settles every turf quarrel with one swing of her iron club, then buys the loser noodles
+-  elf-man: Elf grove warden | Golden himbo | claymore lunk who can't count pay, remembers every comrade's birthday
+-  elf-woman: Elf moon-axe executioner | Solemn executioner | moon-court executioner who sings each condemned a lullaby before the axe falls
+- *northerner-man: Nordic Dane-axe reaver | Boisterous bruiser | Dane-axe reaver who toasts every enemy he knocks down
+- *northerner-woman: Slavic bogatyr maiden | Gentle giant | towering bogatyr who carries the wounded off the field two at a time and apologises to every doorframe she ducks under
+-  orc-man: Orc clan champion | Champion barbarian | clan champion who wrestles a bear every spring to keep his title, and has lost exactly once
+-  orc-woman: Orc warmaul warlady | Courteous sadist | smiling warlady who invites each foe to beg before the maul falls
+- *southerner-man: Island shark-tooth clubman | Genki | island champion who pulls one shark tooth from his club for every man who lasts a full round with him, and has six teeth left
+- *southerner-woman: Island earth-oven keeper | Laid-back | earth-oven keeper who digs the umu at dawn, buries the feast on the hot stones and sleeps beside it all day; only a hand reaching for the oven wakes her
+- *westerner-man: European maul giant | Gentle giant | terrifying doorway-filling bouncer who tucks a blanket over every man he knocks out
+- *westerner-woman: European landsknecht | Hot-blooded landsknecht | bawdy landsknecht who bets her pay she can out-drink and out-swing any man in the pike line
+-  wolfkin-man: Wolfkin greatsword vanguard | Golden himbo | loud lunk who forgets every battle plan but always charges back for the fallen
+-  wolfkin-woman: Wolfkin jarl's axe-maiden | Jarl's daughter | jarl's daughter who refused every suitor who couldn't lift her great axe
 
 **splash**
 
@@ -193,26 +193,26 @@
 
 ## two-handed-graceful
 
-**who** (name | persona | twist | clothes)
+**who** (name | persona | twist; read the spec for the clothes)
 
--  catkin-man: Catkin nodachi drifter | Cool wanderer | wandering blade who settles every duel in one draw and never asks the loser's name | an indigo sleeveless jinbaori war-vest hanging open over his black-furred panther chest, a fringed mustard-yellow scarf, loose black trousers cut at mid-calf, full at the front in their heavy folds, wrapped shins, bare paws
--  catkin-woman: Catkin temple guardian | Warrior nun | warrior-nun of a cat temple who meditates mid-battle and cuts without opening her eyes | indigo and black lacquered lamellar samurai armor: a fitted cuirass shaped to her bust and narrow waist, layered turquoise-laced shoulder guards and a split skirt of lamellar plates over a fitted black kimono, lamellar forearm guards over the kimono sleeves, an indigo obi, black tabi boots with lacquered shin guards
--  dragonkin-man: Dragonkin glaive dancer | Flirty duelist | flirts with every opponent mid-duel and keeps score in kisses | a sleeveless magenta silk tunic with a keyhole cut-out from the collar to the navel over his pearl-scaled chest, a gold collar, a gold sash, tight pearl-white trousers, the gold sash's two heavy brocade ends hanging down over the front, pushed out round and full, gold ankle cuffs, bare clawed feet
--  dragonkin-woman: Dragonkin zweihander blade-saint | Blade-saint | blade-saint sworn to cut only once per foe | a fitted royal-purple doublet-bodysuit from collar to ankles with ivory paned sleeves, a short open ivory half-cape, a royal-purple sash, royal-blue lacquered thigh-high boots
-- *easterner-man: Japanese nodachi ronin | Stoic samurai | nodachi ronin who bows to every opponent before and after | a deep indigo kimono slipped off his right shoulder, baring half his chest, a slate-grey hakama, a blood-red obi, wrapped forearms, straw sandals
-- *easterner-woman: Chinese miaodao swordswoman | Wandering swordswoman | wandering wuxia swordswoman who answers every challenge with one stroke and the word "next" | a fitted celadon wuxia robe with one sleeve left bare, cinched with a wide black sash, slit to the hip on one side over fitted black trousers, cloth-wrapped black boots, a long red tassel at her belt
--  elf-man: Elf moonblade dancer | Narcissist | swordsman who sits for a portrait after every victory and makes the company wait | a high-collared lavender silk tabard open at both sides from shoulder to hip, baring his arms and flanks, silver arm cuffs, a long trailing silver sash, tight white hose, the tabard's long, heavily embroidered front panel hanging over the hips, full at the front, silver-laced sandals
--  elf-woman: Elf moonblade avenger | Grieving avenger | avenging swordswoman who brews tea at dusk in her dead lord's cracked tea set | a skin-tight black mourning riding habit buttoned to the throat with jet buttons, a long black skirt split open at the front over skin-tight black breeches, a black lace veil pinned back from her face, a violet mourning ribbon at her throat, long white gloves, black riding boots
-- *northerner-man: Slavic sovnya glaive dancer | Kuudere | sovnya dancer who speaks only to correct your grip and never smiles at a win | a long white sheepskin gilet hanging open over his bare chest, a narrow berry-red woven belt, loose dove-grey wool trousers tucked into tall black boots, a white fur hat
-- *northerner-woman: Nordic nodachi wanderer | Laid-back drifter | carefree sell-sword who sailed east for a sword school and stayed for the hot springs; works only until she can afford the next soak, then vanishes for a week | a fitted sleeveless indigo silk bodysuit from collar to ankles hugging her figure, a short open silver-grey haori slipping off her bare shoulders, an indigo obi sash at her waist, knee-high indigo tabi boots
--  orc-man: Orc glaive master | Gentleman duelist | glaive master who pays his opponent's physician, win or lose | a sleeveless coat of fine riveted mail to the knee, split for movement, over a black silk under-robe, a white silk waist sash, steel arm guards, heavy pleated black hakama, full at the front, armoured shin guards
--  orc-woman: Orc swordmistress | Ara-ara onee-san | ara-ara swordmistress who wins every duel, then pours the loser tea and pats his head | a slate-blue travel robe crossed low and snug at the collar, the sleeves tied back baring her muscled arms, the wine-red sash cinched tight at her slim waist, wide oatmeal hakama-like trousers, straw sandals
-- *southerner-man: Indian-style exiled court swordsman | Aloof prince | court swordsman who walked out of the palace when the crown prince sulked over losing a duel to him, and still eats from no plate but his own silver one | a short sleeveless saffron brocade jacket open over his bare chest, layered gold chains and armbands, a wide jewelled waistband, loose white silk trousers gathered at the ankle, ankle bells, barefoot
-- *southerner-woman: Desert great-scimitar dancer | Femme fatale | sword dancer who performs the dance of seven cuts at weddings and the dance of one cut at duels | a boned saffron bandeau bodice fully covering the bust, hung with fine gold chains, a bare midriff, a low-slung wrap skirt of sheer saffron panels that fly apart when she spins, over fitted henna-red dancer's shorts to mid-thigh, gold arm cuffs, ankle bells on bare feet
-- *westerner-man: European zweihander master | Cool guy | fencing-school master who never raises his voice or his pulse | a skintight sleeveless crimson silk arming doublet laced up both sides over his broad chest and ending at the waist, his big arms bare to black leather vambraces, a black leather two-hander baldric across his back, fitted slate-grey wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, tall black boots
-- *westerner-woman: European headsman's daughter | Tsundere champion | headsman's daughter who inherited her father's sword and insists she only joined the company so no one at home would ask her to use it | a fitted charcoal velvet doublet-bodice laced to the throat with a stiff white ruff collar, paned sleeves showing deep crimson silk, the doublet's skirted hem falling to mid-thigh over skin-tight dark grey hose, short black boots
--  wolfkin-man: Wolfkin zweihander noble | Aloof prince | hostage-guest from a foreign court who fights for the company out of boredom and never takes off his gloves | a fitted midnight-blue brocade kaftan buttoned at the side up to a high collar, tight at the waist, white kid gloves, tight black hose, the kaftan's stiff brocade skirts falling to mid-thigh over them, pushed out round and full at the front, tall polished boots
--  wolfkin-woman: Wolfkin fencing master | Wandering duelist | wandering fencing master who challenges every salle for a free meal | a fitted black fencing master's doublet open at the chest over a crimson-laced bodice, skin-tight black breeches bound with crimson cord, a wide sand-gold sash, tall black boots
+-  catkin-man: Catkin nodachi drifter | Cool wanderer | wandering blade who settles every duel in one draw and never asks the loser's name
+-  catkin-woman: Catkin temple guardian | Warrior nun | warrior-nun of a cat temple who meditates mid-battle and cuts without opening her eyes
+-  dragonkin-man: Dragonkin glaive dancer | Flirty duelist | flirts with every opponent mid-duel and keeps score in kisses
+-  dragonkin-woman: Dragonkin zweihander blade-saint | Blade-saint | blade-saint sworn to cut only once per foe
+- *easterner-man: Japanese nodachi ronin | Stoic samurai | nodachi ronin who bows to every opponent before and after
+- *easterner-woman: Chinese miaodao swordswoman | Wandering swordswoman | wandering wuxia swordswoman who answers every challenge with one stroke and the word "next"
+-  elf-man: Elf moonblade dancer | Narcissist | swordsman who sits for a portrait after every victory and makes the company wait
+-  elf-woman: Elf moonblade avenger | Grieving avenger | avenging swordswoman who brews tea at dusk in her dead lord's cracked tea set
+- *northerner-man: Slavic sovnya glaive dancer | Kuudere | sovnya dancer who speaks only to correct your grip and never smiles at a win
+- *northerner-woman: Nordic nodachi wanderer | Laid-back drifter | carefree sell-sword who sailed east for a sword school and stayed for the hot springs; works only until she can afford the next soak, then vanishes for a week
+-  orc-man: Orc glaive master | Gentleman duelist | glaive master who pays his opponent's physician, win or lose
+-  orc-woman: Orc swordmistress | Ara-ara onee-san | ara-ara swordmistress who wins every duel, then pours the loser tea and pats his head
+- *southerner-man: Indian-style exiled court swordsman | Aloof prince | court swordsman who walked out of the palace when the crown prince sulked over losing a duel to him, and still eats from no plate but his own silver one
+- *southerner-woman: Desert great-scimitar dancer | Femme fatale | sword dancer who performs the dance of seven cuts at weddings and the dance of one cut at duels
+- *westerner-man: European zweihander master | Cool guy | fencing-school master who never raises his voice or his pulse
+- *westerner-woman: European headsman's daughter | Tsundere champion | headsman's daughter who inherited her father's sword and insists she only joined the company so no one at home would ask her to use it
+-  wolfkin-man: Wolfkin zweihander noble | Aloof prince | hostage-guest from a foreign court who fights for the company out of boredom and never takes off his gloves
+-  wolfkin-woman: Wolfkin fencing master | Wandering duelist | wandering fencing master who challenges every salle for a free meal
 
 **splash**
 
@@ -384,26 +384,26 @@
 
 ## polearm
 
-**who** (name | persona | twist | clothes)
+**who** (name | persona | twist; read the spec for the clothes)
 
--  catkin-man: Catkin literal lancer | Earnest retainer | lancer who obeys every order to the letter, jokes included | baby-blue-enamelled cuirassier half-armour: a breastplate and long tassets to mid-thigh, an open burgonet helm between his ears, his thick furry arms bare, a navy sash, fitted navy trousers, the sash's heavy knotted ends hanging over the front, pushed out round and full, steel-capped boots
--  catkin-woman: Catkin glaive sentinel | Kuudere royal guard | palace guard of a fallen throne who serves the company coolly and politely, until she finds a crown worth guarding again | a fitted black high-collared qipao-style dress with gold piping and bare shoulders, a turquoise skirt panel slit to the hip on both sides, long black opera gloves, black thigh-high stockings, turquoise heeled boots
--  dragonkin-man: Dragonkin warlord | Exiled prince | exiled prince selling his halberd to buy back his throne | an open-chested bottle-green and gold warlord coat with a high collar and long tails, cut away at the front, a gold pauldron on one shoulder, a wide black sash with nothing hanging from it, fitted black leather pants whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, armored boots
--  dragonkin-woman: Dragonkin naginata pass-warden | Strict warden | halberd-warden of a mountain pass who has never let anyone through without paying the toll, not even a king | an off-shoulder ivory wool tunic-dress gathered low across her chest and belted with a wide jade leather belt, slit high on both sides over fur-lined jade leggings, a heavy white fur mantle clasped at one hip, jade lacquered greaves, fur boots with red tassels
-- *easterner-man: Chinese guandao sworn general | Loyal sworn general | sworn brother who rode a thousand miles to return to his oath-brothers and strokes his beard before every duel | a sleeveless coat of gilt lamellar over a long jade-green silk war robe, a tiger-head belt buckle, a short red cloak, black boots
-- *easterner-woman: Chinese red-tassel spear acrobat | Genki acrobat | opera-troupe acrobat who somersaults over the shield wall and lands every time in the same flourish | a fitted sleeveless martial tunic of sky-blue silk embroidered with white cloud scrolls, side-slit to the hip, skin-tight white trousers, a wide orange waist sash, soft white cloth shoes
--  elf-man: Elf pass warden | Stoic guardian | has held the same mountain pass alone for a century | jade-lacquered leaf-scale lamellar over a fitted black gambeson that hugs his broad chest, bronze-edged shoulder plates, a black sash, fitted black leather pants, the lamellar's long heavy front tasset hanging over the front, full at the front, lamellar greaves over black boots
--  elf-woman: Elf naginata noble | Ojou-sama | refuses servants nothing, yet curries and braids her mare herself every dawn | fitted white-and-rose-gold armor: a white breastplate with rose-gold filigree shaped close to her body, a sky-blue silk skirt split on both sides over fitted white shorts, white thigh-high stockings, rose-gold-trimmed white gauntlets, white armored heeled boots, a short sky-blue half-cape
-- *northerner-man: Nordic atgeir guardsman | Jaded cynic | guardsman of a far southern emperor who served thirty years for the pay and says the empire was overrated | a gilded bronze splint cuirass of the old empire with long splinted tassets to the knee, over a crimson silk tunic, a crested bronze helm, embossed bronze bracers, crimson trousers wrapped at the shin, heavy boots
-- *northerner-woman: Slavic streltsy bardiche guard | Kuudere | palace guardswoman who has held the same gate through three regents and still will not say whether she likes the job | a long fitted scarlet streltsy kaftan with a row of brass-toggled frogging, buttoned to the waist and open at the collar, a sable-trimmed fur cap, a green sash at the waist, fitted trousers, yellow leather boots, a bandolier of powder flasks
--  orc-man: Orc halberd marshal | Veteran guardian | duty-bound veteran who holds the line long after the order to fall back | a navy tabard with an ochre stripe over a riveted iron brigandine fitted tight to his huge chest, mail sleeves to the wrist, iron pauldrons and gauntlets, a wide ochre belt, tight dark leather breeches, the tabard's heavy lower panel hanging over the front, full at the front, iron greaves over heavy boots
--  orc-woman: Orc lancer heiress | Ojou-sama | haughty lancer who has a herald announce her full titles before every charge, all forty of them | a fitted teal lancer's jacket with a gilt plastron front and epaulettes, cut snug to her bust and waist, a gilt sash, tight white breeches, tall black boots, a gilt-trimmed lancer's cap
-- *southerner-man: Tribal chief's-heir spearman | Proud warrior | chief's heir who carries his father's long spear and lets no one else touch it, not even to save his life | bare-chested, a broad collar of red and black feathers, a short red cloth loincloth on a beaded belt, ivory armlets, beaded garters, barefoot
-- *southerner-woman: Tribal lion-spear huntress | Stoic huntress | proud huntress who has stood alone against three lions and will tell you about none of them | a cropped stiff hide wrap top fully covering the bust, tied at the side, a bare midriff, a short fringed hide skirt on a beaded belt over fitted hide shorts, white dot-and-stripe body paint on her arms and thighs, copper arm rings, bare feet
-- *westerner-man: European landsknecht halberdier | Bad boy | landsknecht carouser who drinks his pay before the battle and fights hungover | an open-face steel helm with a scarlet plume, a steel breastplate fitted over his massive chest, a paned scarlet-and-saffron landsknecht doublet with puffed short sleeves that bare his huge arms, steel tassets, tight striped scarlet-and-saffron hose, broad-toed black boots
-- *westerner-woman: Roman lictor | Smug tease | lictor who clears every crowd for her magistrate with one tap of the fasces and a wink, and charges extra for the wink | a leather strophium band over her bust, a bare toned midriff, a short crimson wool wrap skirt over fitted linen shorts, a bronze-studded belt, a short crimson cloak pinned at one shoulder, laced sandals to the knee
--  wolfkin-man: Wolfkin sellsword halberdier | Heartless sellsword | halberdier who collects a toll at every bridge the company crosses, from the company | a blackened-bronze gorget and one bronze pauldron over his furry chest, a long blood-red cloak with a dark fur collar, a wide bronze-buckled war belt with nothing hanging from it, fitted dark leather pants whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, bronze-plated greaves
--  wolfkin-woman: Wolfkin spear huntress | Drill mistress | drill-mistress of the spear line who scolds the wounded | a teal sleeveless bodysuit with high-cut legs and open sides at the waist, a white half-cape on one shoulder, gold vambraces, gold-armored thigh-high greaves
+-  catkin-man: Catkin literal lancer | Earnest retainer | lancer who obeys every order to the letter, jokes included
+-  catkin-woman: Catkin glaive sentinel | Kuudere royal guard | palace guard of a fallen throne who serves the company coolly and politely, until she finds a crown worth guarding again
+-  dragonkin-man: Dragonkin warlord | Exiled prince | exiled prince selling his halberd to buy back his throne
+-  dragonkin-woman: Dragonkin naginata pass-warden | Strict warden | halberd-warden of a mountain pass who has never let anyone through without paying the toll, not even a king
+- *easterner-man: Chinese guandao sworn general | Loyal sworn general | sworn brother who rode a thousand miles to return to his oath-brothers and strokes his beard before every duel
+- *easterner-woman: Chinese red-tassel spear acrobat | Genki acrobat | opera-troupe acrobat who somersaults over the shield wall and lands every time in the same flourish
+-  elf-man: Elf pass warden | Stoic guardian | has held the same mountain pass alone for a century
+-  elf-woman: Elf naginata noble | Ojou-sama | refuses servants nothing, yet curries and braids her mare herself every dawn
+- *northerner-man: Nordic atgeir guardsman | Jaded cynic | guardsman of a far southern emperor who served thirty years for the pay and says the empire was overrated
+- *northerner-woman: Slavic streltsy bardiche guard | Kuudere | palace guardswoman who has held the same gate through three regents and still will not say whether she likes the job
+-  orc-man: Orc halberd marshal | Veteran guardian | duty-bound veteran who holds the line long after the order to fall back
+-  orc-woman: Orc lancer heiress | Ojou-sama | haughty lancer who has a herald announce her full titles before every charge, all forty of them
+- *southerner-man: Tribal chief's-heir spearman | Proud warrior | chief's heir who carries his father's long spear and lets no one else touch it, not even to save his life
+- *southerner-woman: Tribal lion-spear huntress | Stoic huntress | proud huntress who has stood alone against three lions and will tell you about none of them
+- *westerner-man: European landsknecht halberdier | Bad boy | landsknecht carouser who drinks his pay before the battle and fights hungover
+- *westerner-woman: Roman lictor | Smug tease | lictor who clears every crowd for her magistrate with one tap of the fasces and a wink, and charges extra for the wink
+-  wolfkin-man: Wolfkin sellsword halberdier | Heartless sellsword | halberdier who collects a toll at every bridge the company crosses, from the company
+-  wolfkin-woman: Wolfkin spear huntress | Drill mistress | drill-mistress of the spear line who scolds the wounded
 
 **splash**
 
@@ -575,26 +575,26 @@
 
 ## weapon-and-shield
 
-**who** (name | persona | twist | clothes)
+**who** (name | persona | twist; read the spec for the clothes)
 
--  catkin-man: Catkin banner shield | Silent guardian | shieldman who followed the company home after it saved his village and never left; nobody remembers hiring him | a coat of plates covered in oxblood velvet with brass rivets, worn over a mail shirt cut off at the shoulders to bare his thick furry arms, a steel gorget, steel gauntlets, fitted black breeches, the mail shirt's heavy hem hanging over their front, pushed out round and full, steel greaves, a short oxblood company pennant hanging from his belt
--  catkin-woman: Catkin tower guard | Tsundere rival knight | rival knight who swears she stays only until she beats the captain in a duel, and throws her shield in front of every arrow meant for him | full blackened-steel knight's plate edged in silver and fitted to her curves: a black breastplate, layered pauldrons, black faulds over her hips, black cuisses and greaves, black gauntlets, a sky-blue sash at her waist, no helmet so her ears show
--  dragonkin-man: Dragonkin shield knight | Sworn knight | disgraced knight sworn to whoever paid his debts, guards you like royalty | a fitted cobalt cavalry jacket with brass frogging buttoned tight over his broad scaled chest, a brass gorget, brass-trimmed gauntlets, a cream half-cape on one shoulder, tight dark leather breeches, a stiff cobalt leather tasset panel hanging from the waist over the front, pushed out round and full, tall boots
--  dragonkin-woman: Dragonkin shield captain | Tomboy captain | gruff tomboy captain who goes red when called pretty | a quilted crimson gambeson buttoned snug to her chest and waist, a tooled boiled-leather cuirass strapped over it, brass-studded leather tassets over black breeches, brass-capped knee boots
-- *easterner-man: Korean tiger-shield gate guard | Unflappable gate guard | gate guard who has turned back three warbands behind his painted tiger shield and yawns describing it | a short sleeveless dark-blue soldier's vest open over his bare chest, a red sash, wide pale trousers bound at the shin, a black felt soldier's hat with a red tassel, straw sandals
-- *easterner-woman: Chinese silver-convoy guard | Earnest convoy guard | silver-convoy guard who has walked a hundred shipments of silver over bandit roads and has never lost a single coin | a fitted short dark-teal quilted convoy-guard jacket with brass frog buttons and a stand collar open at the throat, the sleeves cut to the elbow, a wide leather belt with a brass convoy token, fitted dark trousers wrapped from ankle to knee in white cloth puttees, black cloth boots, a red headband
--  elf-man: Elf highborn knight | Aloof prince | won't cross blades with anyone below a baron, unless paid well | a fitted white officer's coat buttoned high with gold epaulettes and emerald facings, white gloves, a white cape lined in emerald, fitted white breeches, the coat's stiff white skirts falling over the front, full at the front, gold-trimmed knee boots
--  elf-woman: Elf shield knight | Tsundere knight | scolds every scratch on your armor, then polishes it herself at night | fitted burnished-bronze plate: a sculpted breastplate shaped to her chest, slim pauldrons and gauntlets, a sky-blue tabard split up the front over fitted cream leggings, bronze greaves on her long legs, a short sky-blue cape
-- *northerner-man: Slavic bogatyr shield-father | Daddy | bogatyr who calls every recruit 'little brother' and steps in front of each one at the first volley | a pointed steel helm with a mail neck-guard, a long mail shirt under a steel scale chest-piece, a brick-red wool cloak pinned at one shoulder, a sky-blue embroidered belt, red leather boots
-- *northerner-woman: Nordic shield-wall maiden | Hot-blooded | shield-wall maiden who sang the whole line forward at the ford and has not lowered her voice since | a short sleeveless mail byrnie belted over a blue wool tunic, both cut above her navel, a short blue wool skirt over fitted leggings, wool leg wraps, iron arm rings on bare arms, no helmet
--  orc-man: Orc shield guardian | Anxious gentle giant | self-doubting gentle tank who steps in front of every blow anyway | banded iron splint armour over a quilted forest-green gambeson, bronze shoulder bosses, bronze bracers on his hairy forearms, bronze greaves, fitted forest-green leather breeches under the gambeson's thick quilted skirt, the skirt full at the front, forest-green boots
--  orc-woman: Orc shield-maiden | Stoic shield-maiden | never takes a step back, not even to let you pass in a doorway | full fitted knight plate shaped to her curves: a polished steel breastplate fitted to her bust and cinched at the waist, layered pauldrons, steel faulds flaring over her wide hips, fitted cuisses and greaves, plated gauntlets, a burgundy tabard with a brass tower emblem over the plate, no helmet so the face shows
-- *southerner-man: Desert caravan shieldman | Nice guy | caravan guard who walks beside the slowest camel so no one on the road is left behind | a short open patterned teal silk vest over his bare chest, a saffron sash wound flat at the waist over a brass-buckled belt with nothing hanging from it, fitted white cotton trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, soft leather boots
-- *southerner-woman: Indian-style talwar queen | Onee-san | warrior queen of a little hill fort who keeps a seat at her table for every recruit and a spike on her gate for every traitor | a gilded steel breastplate shaped to her bust over a short peacock-blue silk choli, a bare midriff, a long pleated peacock-blue silk skirt slit to the hip over fitted peacock-blue silk shorts, jewelled steel arm guards, gold anklets on bare feet
-- *westerner-man: European rodelero sergeant | Stoic warrior | sword-and-buckler sergeant who walks first into every pike block behind his round steel shield and has never once asked for the pay of the man behind him | a blackened steel half-armour breastplate over a mustard-yellow paned doublet, a steel gorget, a low-combed steel morion helmet, fitted navy breeches, tall soft leather boots
-- *westerner-woman: European rose knight | Ojou-sama | rose knight who laughs "oh-ho-ho" before every duel and cries at every wedding | fitted steel plate shaped to her curves, the breastplate and pauldrons enamelled rose pink with steel edges, a forest-green tabard falling front and back, a lace jabot at her throat, plated gauntlets, no helmet so the ringlets show
--  wolfkin-man: Wolfkin guardian | Stoic shieldwall | grim shieldwall whose only words in battle are "behind me" | a short-sleeved riveted mail byrnie belted over his barrel chest, a brown wolf pelt over his shoulders, a nasal helm between his ears, iron bracers, tight dark leather pants under the byrnie's mail skirt, its heavy front pushed out round and full, wrapped leg-wraps and boots
--  wolfkin-woman: Wolfkin bouncer shieldmaiden | Grumpy bouncer | tavern bouncer-shieldmaiden who blocks every blow for you, then bills you for the dent | a sleeveless knee-length chainmail hauberk belted with a broad brown leather belt and slit at the hips over bare thighs, a forest-green hip cape, leather bracers, brown leather thigh-high boots
+-  catkin-man: Catkin banner shield | Silent guardian | shieldman who followed the company home after it saved his village and never left; nobody remembers hiring him
+-  catkin-woman: Catkin tower guard | Tsundere rival knight | rival knight who swears she stays only until she beats the captain in a duel, and throws her shield in front of every arrow meant for him
+-  dragonkin-man: Dragonkin shield knight | Sworn knight | disgraced knight sworn to whoever paid his debts, guards you like royalty
+-  dragonkin-woman: Dragonkin shield captain | Tomboy captain | gruff tomboy captain who goes red when called pretty
+- *easterner-man: Korean tiger-shield gate guard | Unflappable gate guard | gate guard who has turned back three warbands behind his painted tiger shield and yawns describing it
+- *easterner-woman: Chinese silver-convoy guard | Earnest convoy guard | silver-convoy guard who has walked a hundred shipments of silver over bandit roads and has never lost a single coin
+-  elf-man: Elf highborn knight | Aloof prince | won't cross blades with anyone below a baron, unless paid well
+-  elf-woman: Elf shield knight | Tsundere knight | scolds every scratch on your armor, then polishes it herself at night
+- *northerner-man: Slavic bogatyr shield-father | Daddy | bogatyr who calls every recruit 'little brother' and steps in front of each one at the first volley
+- *northerner-woman: Nordic shield-wall maiden | Hot-blooded | shield-wall maiden who sang the whole line forward at the ford and has not lowered her voice since
+-  orc-man: Orc shield guardian | Anxious gentle giant | self-doubting gentle tank who steps in front of every blow anyway
+-  orc-woman: Orc shield-maiden | Stoic shield-maiden | never takes a step back, not even to let you pass in a doorway
+- *southerner-man: Desert caravan shieldman | Nice guy | caravan guard who walks beside the slowest camel so no one on the road is left behind
+- *southerner-woman: Indian-style talwar queen | Onee-san | warrior queen of a little hill fort who keeps a seat at her table for every recruit and a spike on her gate for every traitor
+- *westerner-man: European rodelero sergeant | Stoic warrior | sword-and-buckler sergeant who walks first into every pike block behind his round steel shield and has never once asked for the pay of the man behind him
+- *westerner-woman: European rose knight | Ojou-sama | rose knight who laughs "oh-ho-ho" before every duel and cries at every wedding
+-  wolfkin-man: Wolfkin guardian | Stoic shieldwall | grim shieldwall whose only words in battle are "behind me"
+-  wolfkin-woman: Wolfkin bouncer shieldmaiden | Grumpy bouncer | tavern bouncer-shieldmaiden who blocks every blow for you, then bills you for the dent
 
 **splash**
 
@@ -766,26 +766,26 @@
 
 ## dual-wield
 
-**who** (name | persona | twist | clothes)
+**who** (name | persona | twist; read the spec for the clothes)
 
--  catkin-man: Catkin sai rogue | Sly pickpocket | pickpocket who duels with sai and lifts your purse during the opening bow | teal leather breeches loose at the hips, a long teal leather loincloth front hanging over them to mid-thigh, full at the front, a laced sleeveless teal jerkin open to the sternum, a ruddy-orange silk scarf knotted at the throat, stolen rings on his claws, soft wrapped boots
--  catkin-woman: Catkin blade dancer | Genki acrobat | street acrobat who flips over every wall instead of using the gate, and fights the same way | a skintight teal bodysuit with black seams from collar to ankles, hugging her lean figure, steel bracers, steel greaves over the shins, a short black cape lined in teal, a black knife belt at her hips, soft black ankle boots
--  dragonkin-man: Dragonkin sellsword | Cold sellsword | sellsword who fights for whoever is losing, because they pay double | a heavy iron-studded teal brigandine buckled closed over his huge chest, sleeveless so his thick scaled arms show, a black leather war belt, tight black leather pants under the brigandine's heavy studded teal skirt, its front panel pushed out round and full, iron-capped boots
--  dragonkin-woman: Dragonkin sickle stalker | Yandere | yandere keeping her chosen one's hair in her silver locket | a skin-tight violet silk bodysuit with sheer black lace sleeves, a high lace collar with a silver locket, a black wrap skirt open at the front, violet-lined black thigh-high boots
-- *easterner-man: Chinese butterfly-sword smuggler | Sly river smuggler | river smuggler who fights with butterfly swords and never stops chewing sunflower seeds, even mid-duel | a skintight black cotton wuxia suit with the sleeves bound by red cords, a mustard sash knotted at the side, black cloth shoes
-- *easterner-woman: Japanese twin-kodachi kunoichi | Trickster kunoichi | kunoichi who wears a different camp follower's face every week and lets the captain guess which one is her | a skin-tight sleeveless charcoal ninja bodysuit, a short violet kimono jacket tied over it with a red obi and cut high on the thighs, black thigh wraps, a long violet scarf, split-toe tabi
--  elf-man: Elf velvet sellsword | Heartless sellsword | bills the company per cut, itemised, and haggles over his own funeral price | a skintight plum leather bodysuit laced up both sides, painted on over his broad chest and arms, two rose-pink knife-harness straps crossed over his chest with silver buckles, a short plum half-cape on one shoulder, the bodysuit tight over his thighs, a heavy plum leather tasset hung from the harness over the front, full at the front, soft black knee boots
--  elf-woman: Elf saber dancer | Sultry dancer | sultry saber dancer who only gives her heart to whoever can disarm her | a turquoise silk bra top fringed with gold coins, a low-slung magenta hip scarf over a sheer magenta harem skirt slit up both legs, gold coin belts across her hips, gold arm cuffs, bare feet with gold anklets
-- *northerner-man: Nordic axe-and-seax raider | Wild barbarian | raider who sings the same three lines of a war song in every fight and swears it has a fourth | bare-chested under a harness of crossed leather straps and iron rings, a fur guard over one shoulder, a wide studded belt with nothing hanging from it, fitted dark brown wool trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, fur-wrapped boots
-- *northerner-woman: Slavic twin-shashka cossack | Tough survivor | steppe cossack who has ridden with four hosts and buried three, and still sings on the march | a fitted black cherkeska coat with rows of silver cartridge tubes on the chest, worn open to the waist over a red silk bandeau, a bare midriff, a silver-buckled belt, wide black trousers tucked into soft riding boots, a tall grey lambskin hat
--  orc-man: Orc wanted axe-man | Bad boy | deserter axe-man with a price on his head, who signs every wanted poster he finds | a cropped sleeveless olive vest hanging open over his cut abs, iron-studded black leather bracers, a low-slung black belt with a red-enamelled buckle and nothing hanging from it, fitted black leather pants whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, black boots
--  orc-woman: Orc crescent-blade princess | Warlord's princess | warlord's daughter who makes recruits carry her pack as tribute, then outfights them all | a one-shouldered magenta silk tunic-dress belted with gold plates and slit to the hip on one side, a black fur mantle over the bare shoulder, gold armlets, tall black boots
-- *southerner-man: Desert twin-axe wanderer | Laid-back | desert wanderer gone north who complains about the cold with a smile | a heavy brown fur cloak worn open over his bare chest, an ash-grey wool scarf, wide grey trousers tucked into fur-lined boots, leather bracers
-- *southerner-woman: Indian-style twin-kukri mercenary | Kuudere | hill-country mercenary who rates every enemy's form out of ten, aloud, mid-fight; nobody scores above four | a cropped black leather doublet with paned cobalt-lined sleeves, unbuttoned over a stiff boned cobalt bodice-band fully covering the bust, a bare midriff, short black paned trunk-hose with silver buckles, black thigh-high riding boots, fingerless leather gauntlets
-- *westerner-man: European falchion turncoat | Bishop cynic | loner who sells out the party, then comes back | bare-chested, a single spiked iron pauldron strapped over one shoulder with an orc trophy chain, studded oxblood leather bracers, low-slung oxblood leather breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, held up by a moss-green sash knotted at his side, scuffed knee-high boots
-- *westerner-woman: European masked-ball rapier courtesan | Femme fatale | masked-ball courtesan who duels in a domino mask and never tells a man whether she was the one he danced with | an off-shoulder emerald silk ball gown with a boned bodice cut low, the bust fully covered, the skirt slit to the hip on one side over fitted emerald shorts, black lace gloves, a black velvet ribbon choker, heeled black buckled shoes, a black domino mask
--  wolfkin-man: Wolfkin ronin | Haunted ronin | silent duelist sharpening both blades each dawn, penance for the brother he killed | black-lacquered lamellar armor laced with indigo cord: a breastplate shaped to his big chest and a short lamellar skirt, over a fitted sleeveless black kimono baring his furry arms, an indigo sash, fitted black trousers, the lamellar skirt's stiff front lames pushed out round and full over them, straw sandals
--  wolfkin-woman: Wolfkin twin-blade punk | Sleepy delinquent | back-alley gang boss who fights half-asleep and still wins | a teal silk sash wrapped tight around her chest, a long sleeveless black coat open to the ankles over it, a bare midriff, a low-slung black hip-wrap skirt slit on both sides, bandaged forearms, straw sandals
+-  catkin-man: Catkin sai rogue | Sly pickpocket | pickpocket who duels with sai and lifts your purse during the opening bow
+-  catkin-woman: Catkin blade dancer | Genki acrobat | street acrobat who flips over every wall instead of using the gate, and fights the same way
+-  dragonkin-man: Dragonkin sellsword | Cold sellsword | sellsword who fights for whoever is losing, because they pay double
+-  dragonkin-woman: Dragonkin sickle stalker | Yandere | yandere keeping her chosen one's hair in her silver locket
+- *easterner-man: Chinese butterfly-sword smuggler | Sly river smuggler | river smuggler who fights with butterfly swords and never stops chewing sunflower seeds, even mid-duel
+- *easterner-woman: Japanese twin-kodachi kunoichi | Trickster kunoichi | kunoichi who wears a different camp follower's face every week and lets the captain guess which one is her
+-  elf-man: Elf velvet sellsword | Heartless sellsword | bills the company per cut, itemised, and haggles over his own funeral price
+-  elf-woman: Elf saber dancer | Sultry dancer | sultry saber dancer who only gives her heart to whoever can disarm her
+- *northerner-man: Nordic axe-and-seax raider | Wild barbarian | raider who sings the same three lines of a war song in every fight and swears it has a fourth
+- *northerner-woman: Slavic twin-shashka cossack | Tough survivor | steppe cossack who has ridden with four hosts and buried three, and still sings on the march
+-  orc-man: Orc wanted axe-man | Bad boy | deserter axe-man with a price on his head, who signs every wanted poster he finds
+-  orc-woman: Orc crescent-blade princess | Warlord's princess | warlord's daughter who makes recruits carry her pack as tribute, then outfights them all
+- *southerner-man: Desert twin-axe wanderer | Laid-back | desert wanderer gone north who complains about the cold with a smile
+- *southerner-woman: Indian-style twin-kukri mercenary | Kuudere | hill-country mercenary who rates every enemy's form out of ten, aloud, mid-fight; nobody scores above four
+- *westerner-man: European falchion turncoat | Bishop cynic | loner who sells out the party, then comes back
+- *westerner-woman: European masked-ball rapier courtesan | Femme fatale | masked-ball courtesan who duels in a domino mask and never tells a man whether she was the one he danced with
+-  wolfkin-man: Wolfkin ronin | Haunted ronin | silent duelist sharpening both blades each dawn, penance for the brother he killed
+-  wolfkin-woman: Wolfkin twin-blade punk | Sleepy delinquent | back-alley gang boss who fights half-asleep and still wins
 
 **splash**
 
@@ -957,26 +957,26 @@
 
 ## single-weapon
 
-**who** (name | persona | twist | clothes)
+**who** (name | persona | twist; read the spec for the clothes)
 
--  catkin-man: Catkin rapier duelist | Gallant duelist | courtly duelist, scary when his honor is touched | a sky-blue musketeer's cassock tabard with a white cross over a buttoned burgundy doublet, a wide-brimmed plumed hat between his ears, a leather baldric, fitted burgundy breeches, the tabard's stiff front panel hanging over them, pushed out round and full, tall cuffed boots
--  catkin-woman: Catkin katana champion | Scheming duelist | smiling duelist who hires out as a noble's champion and quietly works for his rival too | a cropped violet jacket with a high collar and emerald lining, a white binding wrap over her bust, a bare toned belly, violet hakama-style shorts with an emerald sash, white thigh-high socks, black split-toe boots
--  dragonkin-man: Dragonkin swordmaster | Silent swordmaster | sworn silent until he loses a duel; twelve years mute | a closed charcoal kimono drawn snug across his broad chest, the sleeves tied back with a crimson cord to bare his thick scaled forearms, a crimson obi knotted at his narrow waist, heavy pleated black hakama, full at the front, straw sandals on his clawed feet
--  dragonkin-woman: Dragonkin duelist heiress | Ojou-sama duelist | duelist heiress who sneers, loses, then demands a rematch | a fitted royal-blue duelist officer's tailcoat with silver buttons and silver epaulettes, buttoned snug at the waist over an ice-blue plunging corset, tight ice-blue breeches, tall polished white boots
-- *easterner-man: Chinese jian laureate | Aloof scholar prince | first-ranked scholar of the imperial exams who took up the jian because poetry bored him, and answers every challenge with a poem first | a flowing white silk hanfu with wide sleeves and a pale-blue inner robe, a jade-green sash, white cloth boots
-- *easterner-woman: Korean geommu sword dancer | Court sword dancer | famous court sword dancer who fills a hall just to watch her draw, and fills a field the same way | a short off-shoulder jade-green jeogori jacket tied with a long red ribbon over a fitted bodice, a full high-waisted plum-pink chima skirt with a thigh-high slit over fitted plum-pink dancer's shorts, a long trailing hair ribbon, soft embroidered dance shoes
--  elf-man: Elf unhurried duelist | Cool duelist | duels in a spotless jacket, walks off before the body falls, humming | a buttoned high-collared pearl-grey fencing jacket fitted tight across his broad chest and narrow waist, silver buttons down one side, a short charcoal shoulder cape, tight charcoal breeches, the jacket's stiff short skirt flared over the front, full at the front, polished black knee boots
--  elf-woman: Elf duelist | Princely tomboy | cool tomboy duelist who plays dashing prince to swooning court ladies | a fitted burgundy fencing coat cut short at the front and long at the back, open over a low-necked ivory ruffled blouse, a tight silver-buttoned burgundy waistcoat, fitted ivory breeches, tall burgundy boots over the knee
-- *northerner-man: Slavic Cossack sabre dancer | Genki | Cossack who whistles a dance tune through every duel and makes the loser dance with him after | a loose scarlet shirt unlaced to the belly over his bare chest, a black lambswool hat, wide royal-blue sharovary trousers tucked into tall red boots, a wide woven gold-and-blue belt
-- *northerner-woman: Nordic jarl's-daughter swordswoman | Tsundere | jarl's daughter who ran off with her grandmother's sword to prove herself and writes home only to say she is fine | a fitted sleeveless pleated linen underdress and a teal wool apron-dress pinned at the shoulders by two bronze oval brooches with strings of amber beads between them, a tablet-woven belt cinching her waist, soft leather boots
--  orc-man: Orc exiled prince | Aloof prince | chieftain's heir sent south to learn manners, who learned them better than the southerners and despises them for it | a fitted teal leather jerkin pinked all over in a punched pattern, buttoned to the throat, a stiff white ruff, a wine-red silk sash, white gloves, slim teal hose under the jerkin's short stiff skirt, the skirt full at the front, polished shoes with gold buckles
--  orc-woman: Orc duelist | Deadpan duelist | deadpan duelist who notches her scabbard for every duel and has run out of scabbard | a sleeveless black leather corset vest laced in silver and open at the collar, an emerald silk sash, tight black leather trousers, tall black boots with silver buckles, a short emerald half-cape on one shoulder
-- *southerner-man: Mediterranean harbour cutlass rake | Lecher | harbour rake who keeps a sweetheart in every port and a cutlass for every jealous husband | a short white naval officer's coat with gold buttons worn open over his bare chest, a gold hoop earring, fitted dark-blue wool sailor's breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, bare feet
-- *southerner-woman: Mediterranean torera | Smug tease | torera who lets every charge brush past her hip by a finger's width, then turns her back on it to bow | a short gold-braided turquoise bolero jacket with stiff shoulders, open over a cropped white shirt and a short laced red bodice cut low, the bust fully covered, a bare midriff, a narrow black sash, fitted gold-embroidered turquoise knee breeches under a short ruffled red overskirt, pink stockings, black flat slippers, a knotted red headscarf
-- *westerner-man: European rose duelist | Casanova | European swordsman in a borrowed Korean silk coat who leaves a rose on every rival he spares | a flowing slate-blue silk Korean durumagi coat worn open over his bare chest, a pale-gold sash tied high, loose white baji trousers bound at the ankle with pale-gold ties, soft white shoes
-- *westerner-woman: European fencing-school duelist | Airhead | dreamy duelist who wins by accident and thanks her opponent for the lovely dance | a tight white fencing doublet buttoned to the throat with coral piping, stretched snug over her bust and cinched at the waist, its short skirt flaring over her hips, tight white breeches hugging her hips and thighs, a gold-buckled sword belt, tall white boots with coral cuffs
--  wolfkin-man: Wolfkin cavalier | Gallant retainer | dashing cavalier sworn to the company cook, who once saved his life with a ladle, and he announces her like royalty | a short royal-blue velvet cape over one shoulder, fastened by a silver chain across his bare furry chest, a wide silver-buckled baldric, fitted white riding breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, tall bucket-top boots
--  wolfkin-woman: Wolfkin sabre diva | Vain duelist | haughty noble duelist who checks her mirror mid-duel | a bottle-green hussar pelisse trimmed in white fur slung from one shoulder over an open gold-frogged dolman and a rose chest wrap, a bare midriff, a bottle-green skirt slit to the hip, rose thigh-high stockings, black heeled boots
+-  catkin-man: Catkin rapier duelist | Gallant duelist | courtly duelist, scary when his honor is touched
+-  catkin-woman: Catkin katana champion | Scheming duelist | smiling duelist who hires out as a noble's champion and quietly works for his rival too
+-  dragonkin-man: Dragonkin swordmaster | Silent swordmaster | sworn silent until he loses a duel; twelve years mute
+-  dragonkin-woman: Dragonkin duelist heiress | Ojou-sama duelist | duelist heiress who sneers, loses, then demands a rematch
+- *easterner-man: Chinese jian laureate | Aloof scholar prince | first-ranked scholar of the imperial exams who took up the jian because poetry bored him, and answers every challenge with a poem first
+- *easterner-woman: Korean geommu sword dancer | Court sword dancer | famous court sword dancer who fills a hall just to watch her draw, and fills a field the same way
+-  elf-man: Elf unhurried duelist | Cool duelist | duels in a spotless jacket, walks off before the body falls, humming
+-  elf-woman: Elf duelist | Princely tomboy | cool tomboy duelist who plays dashing prince to swooning court ladies
+- *northerner-man: Slavic Cossack sabre dancer | Genki | Cossack who whistles a dance tune through every duel and makes the loser dance with him after
+- *northerner-woman: Nordic jarl's-daughter swordswoman | Tsundere | jarl's daughter who ran off with her grandmother's sword to prove herself and writes home only to say she is fine
+-  orc-man: Orc exiled prince | Aloof prince | chieftain's heir sent south to learn manners, who learned them better than the southerners and despises them for it
+-  orc-woman: Orc duelist | Deadpan duelist | deadpan duelist who notches her scabbard for every duel and has run out of scabbard
+- *southerner-man: Mediterranean harbour cutlass rake | Lecher | harbour rake who keeps a sweetheart in every port and a cutlass for every jealous husband
+- *southerner-woman: Mediterranean torera | Smug tease | torera who lets every charge brush past her hip by a finger's width, then turns her back on it to bow
+- *westerner-man: European rose duelist | Casanova | European swordsman in a borrowed Korean silk coat who leaves a rose on every rival he spares
+- *westerner-woman: European fencing-school duelist | Airhead | dreamy duelist who wins by accident and thanks her opponent for the lovely dance
+-  wolfkin-man: Wolfkin cavalier | Gallant retainer | dashing cavalier sworn to the company cook, who once saved his life with a ladle, and he announces her like royalty
+-  wolfkin-woman: Wolfkin sabre diva | Vain duelist | haughty noble duelist who checks her mirror mid-duel
 
 **splash**
 
@@ -1148,26 +1148,26 @@
 
 ## unarmed
 
-**who** (name | persona | twist | clothes)
+**who** (name | persona | twist; read the spec for the clothes)
 
--  catkin-man: Catkin fairground strongman | Heel showman | fairground strongman who wrestles all comers for a penny and lets the locals win round one | fitted lemon-trimmed magenta fighter's shorts whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a black sash knotted at the hip, black hand wraps to the forearm, magenta ankle wraps, bare paws
--  catkin-woman: Catkin pit fighter | Tomboy brawler | cocky tomboy brawler who only picks fights with brutes twice her size and wears a knuckle-wrap from each loser on her belt | a chartreuse bandeau knotted at the front, a long chartreuse loincloth hanging front and back from a wide black leather belt hung with trophy knuckle-wraps, bare hips, black steel-capped boots
--  dragonkin-man: Dragonkin harbour boxer | Stoic brawler | harbour boxer who takes every punch standing so the crowd pays more, and sends the purse to his old crew | fitted black fighting trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a rope belt with nothing hanging from it, white tape wrapped round his fists and ankles, his scaled chest bare
--  dragonkin-woman: Dragonkin runaway temple fighter | Runaway brawler | temple-trained brawler who walked out before taking her vows, breaks practice boards for cheering village crowds and eats the shrine's offerings | a saffron sash wrapped crossed over her chest and tied at the back, a bare toned midriff, a short peach temple kilt split at the sides over black shorts, a string of prayer beads at her neck, purple wraps on her hands and shins
-- *easterner-man: Chinese drunken-fist master | Drunken master | drunken-fist master who fights better the more he drinks and claims he has never been sober in a fight | a frayed, wine-stained sleeveless wine-red silk jacket, its frog buttons long lost, hanging open over his bare chest, wide black trousers bound at the ankle, cloth shoes, a gourd of wine on a cord at his hip
-- *easterner-woman: Chinese tai-chi master | Laid-back tai-chi master | tai-chi master who moves so slowly she seems asleep and turns every punch thrown at her into the nearest wall | a short loose white silk tai-chi jacket with wide sleeves, hanging open over a wide jade-green cotton breast-band wrapped snug over her bust, a bare midriff, loose white silk trousers gathered at the ankle, flat dark-brown cloth shoes
--  elf-man: Elf grove monk | Gentle giant | bakes for the company, breaks shields bare-handed when comrades fall | bare-chested, a heavy jade-green hakama-style kilt to the knee, its front panel stitched closed and full at the front, over loose jade-green trousers, flour dusting his forearms only, iron knuckle guards, bare feet
--  elf-woman: Elf pit-fighter | Genki brawler | bubbly pit-fighter who helps every opponent up after the knockout | a laced sleeveless oxblood leather top hugging her bust and waist, tight oxblood leather fighting leggings laced up the outer seams, a sunflower-yellow sash at her hips, steel greaves over leather shin boots
-- *northerner-man: Slavic river-ice fist-fighter | Boisterous bruiser | winter fist-fighter who leads his village against the next on the frozen river every year and patches up both sides after | a white linen shirt embroidered red at the collar, hanging open over his bare chest, a red woven sash knotted at his side, fitted charcoal wool trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, tucked into black boots, leather wraps on his hands
-- *northerner-woman: Slavic roadhouse keeper | Onee-san | keeper of a post-road inn who throws out every brawler with her own two fists and packs each one a pie for the road | an open sleeveless white sheepskin vest over an embroidered red linen breast-band, a bare toned midriff, a long red sash knotted at the hip, loose blue trousers tucked into felt boots
--  orc-man: Orc barefoot pilgrim | Wandering monk | pilgrim fighter walking every road on the continent barefoot, who fights whoever blocks the road | a short heavy dusty-white hip wrap tied with rope over snug shorts, the top of its front flap pushed out round and full, the heavy cloth smooth over it and falling in soft folds below, a rolled bedroll strapped across his bare chest, a pilgrim's gourd at his hip, a prayer cord round one wrist, white wraps on his fists, bare calloused feet
--  orc-woman: Orc arena queen | Hot-blooded champion | clan-games wrestling champion who has never been pinned and is desperate for someone, anyone, to finally manage it | a black leather fighting top with crossed straps, a short royal-purple war-skirt over black fighting shorts, a saffron champion's belt, leather wraps from knuckles to elbows, laced sandals
-- *southerner-man: Indian-style village wrestling champion | Golden himbo | village wrestling champion who oils up at dawn, challenges the whole camp, and begs every man who pins him to teach him the hold | bare-chested, his body smeared with red earth and oil, a red cotton langot loincloth wound snug round the hips and between the legs whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a black cord at the waist with nothing hanging from it, a silver armlet, barefoot
-- *southerner-woman: Indian-style kalari fighter | Earnest hard worker | kalari fighter who wakes before the camp to train in the river and expects her sparring partners to be there | a thick, tightly wrapped short saffron cotton chest band fully covering the bust, a bare midriff, a short saffron cotton kacha wrap tucked between the legs into fitted shorts, girdled with a red cord, thin gold bangles, bare feet
-- *westerner-man: Roman pankration champion | Jaded cynic | pankration champion who has not lost a bout in ten years and has been bored of winning for nine | bare-chested, a short white linen loincloth wound firmly round his hips whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, leather thongs wound round his hands and forearms, a bronze victor's circlet of laurel leaves, barefoot
-- *westerner-woman: Roman vigiles night-watch brawler | Kuudere champion | night-watch brawler of the city vigiles who breaks up every tavern fight with her bare hands and writes each one up afterwards without a word | a short sleeveless watch-red wool tunic cut off one shoulder over a linen breast-band, hitched to mid-thigh over fitted linen shorts, a broad leather belt with a small bronze lantern, leather bracers, laced sandals
--  wolfkin-man: Wolfkin brawler | Bad boy | pit-fighter ruffian who starts every tavern brawl and darns his own socks between rounds | bare-chested, a black leather pit-fighter's neck collar and one studded black shoulder guard, a turquoise sash knotted at the hip, fitted black fighter's trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, belted low with a plain belt with nothing hanging from it, feet wrapped in white tape
--  wolfkin-woman: Wolfkin pit brawler | Pit fighter | cocky pit fighter who laughs harder the more she is hit | a mustard-yellow cloth chest wrap bound tight, black fighting shorts slit at the thighs with a mustard-yellow waistband, lime wraps on her shins, bare feet
+-  catkin-man: Catkin fairground strongman | Heel showman | fairground strongman who wrestles all comers for a penny and lets the locals win round one
+-  catkin-woman: Catkin pit fighter | Tomboy brawler | cocky tomboy brawler who only picks fights with brutes twice her size and wears a knuckle-wrap from each loser on her belt
+-  dragonkin-man: Dragonkin harbour boxer | Stoic brawler | harbour boxer who takes every punch standing so the crowd pays more, and sends the purse to his old crew
+-  dragonkin-woman: Dragonkin runaway temple fighter | Runaway brawler | temple-trained brawler who walked out before taking her vows, breaks practice boards for cheering village crowds and eats the shrine's offerings
+- *easterner-man: Chinese drunken-fist master | Drunken master | drunken-fist master who fights better the more he drinks and claims he has never been sober in a fight
+- *easterner-woman: Chinese tai-chi master | Laid-back tai-chi master | tai-chi master who moves so slowly she seems asleep and turns every punch thrown at her into the nearest wall
+-  elf-man: Elf grove monk | Gentle giant | bakes for the company, breaks shields bare-handed when comrades fall
+-  elf-woman: Elf pit-fighter | Genki brawler | bubbly pit-fighter who helps every opponent up after the knockout
+- *northerner-man: Slavic river-ice fist-fighter | Boisterous bruiser | winter fist-fighter who leads his village against the next on the frozen river every year and patches up both sides after
+- *northerner-woman: Slavic roadhouse keeper | Onee-san | keeper of a post-road inn who throws out every brawler with her own two fists and packs each one a pie for the road
+-  orc-man: Orc barefoot pilgrim | Wandering monk | pilgrim fighter walking every road on the continent barefoot, who fights whoever blocks the road
+-  orc-woman: Orc arena queen | Hot-blooded champion | clan-games wrestling champion who has never been pinned and is desperate for someone, anyone, to finally manage it
+- *southerner-man: Indian-style village wrestling champion | Golden himbo | village wrestling champion who oils up at dawn, challenges the whole camp, and begs every man who pins him to teach him the hold
+- *southerner-woman: Indian-style kalari fighter | Earnest hard worker | kalari fighter who wakes before the camp to train in the river and expects her sparring partners to be there
+- *westerner-man: Roman pankration champion | Jaded cynic | pankration champion who has not lost a bout in ten years and has been bored of winning for nine
+- *westerner-woman: Roman vigiles night-watch brawler | Kuudere champion | night-watch brawler of the city vigiles who breaks up every tavern fight with her bare hands and writes each one up afterwards without a word
+-  wolfkin-man: Wolfkin brawler | Bad boy | pit-fighter ruffian who starts every tavern brawl and darns his own socks between rounds
+-  wolfkin-woman: Wolfkin pit brawler | Pit fighter | cocky pit fighter who laughs harder the more she is hit
 
 **splash**
 
@@ -1339,14 +1339,14 @@
 
 ## natural-weapons
 
-**who** (name | persona | twist | clothes)
+**who** (name | persona | twist; read the spec for the clothes)
 
--  catkin-man: Catkin feral raider | Wild barbarian | silent grinning raider who purrs once the blood starts | a short ragged red cloth breechclout whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, tied on with a rope belt, strings of bone and claw charms across his bare furry chest, iron-studded bracers, fur-wrapped shins, bare paws
--  catkin-woman: Catkin wildcat clawdancer | Yandere wildcat | sweet, clingy camp sweetheart who laughs low while shredding anyone near her captain | a sleeveless skin-tight tawny-gold catsuit of tiger-striped hide with umber stripes from collar to ankles, shaggy fur trim at the collar and ankle cuffs, her bare tan human arms, a forest-green leather harness crossed over the catsuit, umber leather boots
--  dragonkin-man: Dragonkin pit escapee | Wild bad boy | pit escapee who wears his broken shackles as trophies | a short shaggy brown fur loincloth whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, on a rope belt, and nothing else, red war paint smeared across his bare scaled chest and arms, bare clawed feet, broken iron manacles with dangling chain links on both wrists
--  dragonkin-woman: Dragonkin crimson claw | Tsundere brawler | proud brawler who claws anyone who pities her, then sulks when nobody fusses over her wounds | crimson dragon-scale half-plate: a scaled breastplate shaped to her bust, a scaled pauldron and vambrace on one arm with the other arm bare, a fringed tan hide war-skirt to mid-thigh on a blackened iron belt, her legs bare, hide-wrapped feet
--  wolfkin-man: Wolfkin ravager | Wild berserker | blood-howl battle junkie who sheepishly asks what he did | a short kilt of grey wolf tails hanging from a bone-bead belt over snug rawhide shorts, the kilt's heavy front tails pushed out round and full, woad-blue stripes painted on his furry chest, rawhide wraps on his forearms and shins, barefoot
--  wolfkin-woman: Wolfkin blood-moon clawfighter | Feral berserker | howls and bites like a wild wolf in battle, then begs for head scratches once it is over | a riveted hide-and-iron brigandine cuirass shaped to her full bust and narrow waist, a shaggy grey fur mantle over her shoulders, iron-banded leather forearm guards, snug hide breeches, iron-banded greaves over hide boots
+-  catkin-man: Catkin feral raider | Wild barbarian | silent grinning raider who purrs once the blood starts
+-  catkin-woman: Catkin wildcat clawdancer | Yandere wildcat | sweet, clingy camp sweetheart who laughs low while shredding anyone near her captain
+-  dragonkin-man: Dragonkin pit escapee | Wild bad boy | pit escapee who wears his broken shackles as trophies
+-  dragonkin-woman: Dragonkin crimson claw | Tsundere brawler | proud brawler who claws anyone who pities her, then sulks when nobody fusses over her wounds
+-  wolfkin-man: Wolfkin ravager | Wild berserker | blood-howl battle junkie who sheepishly asks what he did
+-  wolfkin-woman: Wolfkin blood-moon clawfighter | Feral berserker | howls and bites like a wild wolf in battle, then begs for head scratches once it is over
 
 **splash**
 
@@ -1422,26 +1422,26 @@
 
 ## unorthodox-melee
 
-**who** (name | persona | twist | clothes)
+**who** (name | persona | twist; read the spec for the clothes)
 
--  catkin-man: Catkin frying-pan brawler | Friendly cook | fights with his grandmother's cast-iron pan and cooks the winners breakfast in it | a cream linen shirt straining over his round belly and broad calico furry chest, sleeves rolled, a green check apron tied high, tight brown trousers, the heavy apron hanging over their front, pushed out round and full, wooden clogs
--  catkin-woman: Catkin chain-sickle courtesan | Courtesan spy | courtesan-spy who pours your wine with one hand and hides a chain-sickle in the other | a magenta silk kimono-style robe worn off the shoulders with a deep neckline, slit to the hip, a wide saffron obi, pearl hairpins between her ears, black lacquered sandals
--  dragonkin-man: Dragonkin anvil swinger | Golden himbo | swings the camp anvil on a chain because nobody told him it's for forging | a riveted iron breastplate strapped over his orange-scaled chest, heavy iron pauldrons, a heavy mail skirt over tight leather breeches, the mail skirt full at the front, iron-capped boots
--  dragonkin-woman: Dragonkin sword-whip assassin | Femme fatale | veiled assassin who sends each mark a single black rose the night before | a peacock-teal brocade gown with a fitted bodice that fully covers the bust, cut out at the waist on both sides, a high jeweled collar, a slit to mid-thigh over fitted teal shorts, a sheer saffron veil hanging from her horns down her back, silver bangles, soft slippers
-- *easterner-man: Japanese man-catcher constable | Gentleman constable | town constable who pins brawlers to the wall with his man-catcher fork and apologises to them the whole time | a fitted chain-mail shirt under a short navy haori jacket with its hem tucked up into his belt, iron-plated armored sleeves to the elbow, a teal headband with a small iron brow plate, fitted dark-grey trousers bound at the shin, white tabi, straw sandals
-- *easterner-woman: Japanese iron-fan geisha | Yamato nadeshiko geisha | yamato nadeshiko geisha who pours tea with perfect grace and breaks wrists just as politely with her iron fan | a fitted lilac silk kimono with a wisteria pattern, the collar dipped low at the nape, tied tight with a wide gold brocade obi, a plum under-collar, white tabi and black lacquered zori
--  elf-man: Elf scythe reaper | Polite reaper | harvester-for-hire who reaps the field and the men in it for the same fee | bare-chested, a black leather harness crossed over his huge chest, a long ragged black hip-cloak hanging behind him, open at the front, fitted black leather breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, black forearm wraps
--  elf-woman: Elf parasol duelist | Parasol lady | court lady who never lets the sun touch her skin and parries with a steel-ribbed parasol | a fitted rose-and-black lace gown with long sleeves and a high collar, cinched tight at the waist, a long fitted skirt, black lace gloves, rose heeled boots
-- *northerner-man: Nordic longship anchor bosun | Genki | longship bosun who swings the ship's anchor like a club and still calls the rowing stroke mid-fight | a short sleeveless navy-and-cream striped wool smock stretched over his broad chest and round belly, a cherry-red neckerchief, tight tarred canvas trousers rolled at the calf, bare feet
-- *northerner-woman: Nordic hay-fork farmhand | Hot-blooded | farmhand who chased raiders off her farm with a hay fork and followed them all the way to the war to finish the job | a short sleeveless straw-yellow linen bodice laced tight over the bust, a bare toned midriff, short fitted brown wool shorts on a rope belt, wool leg wraps to the knee, wooden-soled leather shoes, a red kerchief tied at her throat
--  orc-man: Orc galley oarsman | Jaded veteran | freed galley slave who kept his oar and swings it at slavers for free | a skintight sleeveless oiled-leather rower's jerkin laced shut over his broad chest and belly, ending at the waist, fitted leather breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a broken iron shackle on one wrist, bare feet
--  orc-woman: Orc frying-pan tavernkeeper | Tavern onee-san | tavern-keeper who throws brawlers out with an iron frying pan and puts the dents on their tab | a sleeveless tavern-green leather jerkin laced snug over a saffron chemise with the sleeves rolled, a short leather apron at her hips, tight brown breeches, sturdy boots, a bar towel over one shoulder
-- *southerner-man: Indian-style urumi whip-swordsman | Smiling schemer | urumi master who has taken the advance to kill the same prince three times and has never quite got round to it | a fitted knee-length mail coat over a rust-orange silk tunic, a gold-edged waistband, fitted white trousers, curled leather shoes
-- *southerner-woman: Desert tiger-claw bride | Yandere | jilted bride who wears her wedding jewellery to every fight, with steel tiger claws hidden in the rings, and is still looking for the groom | a boned crimson-and-gold patterned silk bodice wrapped and sashed under the bust, fully covering it, a bare midriff, low-slung sheer crimson harem trousers over fitted gold silk shorts, a long silk sash with tiny bells, a gold head-chain, henna on her hands and bare feet
-- *westerner-man: Roman retiarius net-fighter | Lecher | arena retiarius who nets the prettiest spectator's handkerchief out of the stands before every bout | bare-chested, a bronze shoulder guard on one arm over a quilted linen sleeve, a short white linen loincloth on a wide bronze-studded belt, leather greaves, sandals
-- *westerner-woman: European anchor corsair | Genki pirate | boozy pirate captain who swings a ship's anchor on a chain and sings shanties off-key | a long sea-teal captain's coat with brass buttons worn open over a red boned bandeau top that fully covers the bust, a bare midriff, a wide brass-buckled belt, short red sash-tied shorts, tall cuffed black sea boots, a feathered tricorne
--  wolfkin-man: Wolfkin meteor-hammer performer | Showman | festival meteor-hammer performer who never quite stopped performing | a tight short-sleeved violet performer's shirt laced shut and straining over his huge furry chest and arms, a gold-fringed sash, its heavy knotted ends hanging over the front, pushed out round and full, tight brown leather breeches, wrapped boots
--  wolfkin-woman: Wolfkin harvest reaper | Serene reaper | harvest widow who swings a war scythe and hums a reaping song to each foe | a harvest-gold off-shoulder peasant blouse gathered low, a black laced corset bodice, a long black skirt hitched into her belt on one side, a straw harvest hat with a black ribbon, black boots
+-  catkin-man: Catkin frying-pan brawler | Friendly cook | fights with his grandmother's cast-iron pan and cooks the winners breakfast in it
+-  catkin-woman: Catkin chain-sickle courtesan | Courtesan spy | courtesan-spy who pours your wine with one hand and hides a chain-sickle in the other
+-  dragonkin-man: Dragonkin anvil swinger | Golden himbo | swings the camp anvil on a chain because nobody told him it's for forging
+-  dragonkin-woman: Dragonkin sword-whip assassin | Femme fatale | veiled assassin who sends each mark a single black rose the night before
+- *easterner-man: Japanese man-catcher constable | Gentleman constable | town constable who pins brawlers to the wall with his man-catcher fork and apologises to them the whole time
+- *easterner-woman: Japanese iron-fan geisha | Yamato nadeshiko geisha | yamato nadeshiko geisha who pours tea with perfect grace and breaks wrists just as politely with her iron fan
+-  elf-man: Elf scythe reaper | Polite reaper | harvester-for-hire who reaps the field and the men in it for the same fee
+-  elf-woman: Elf parasol duelist | Parasol lady | court lady who never lets the sun touch her skin and parries with a steel-ribbed parasol
+- *northerner-man: Nordic longship anchor bosun | Genki | longship bosun who swings the ship's anchor like a club and still calls the rowing stroke mid-fight
+- *northerner-woman: Nordic hay-fork farmhand | Hot-blooded | farmhand who chased raiders off her farm with a hay fork and followed them all the way to the war to finish the job
+-  orc-man: Orc galley oarsman | Jaded veteran | freed galley slave who kept his oar and swings it at slavers for free
+-  orc-woman: Orc frying-pan tavernkeeper | Tavern onee-san | tavern-keeper who throws brawlers out with an iron frying pan and puts the dents on their tab
+- *southerner-man: Indian-style urumi whip-swordsman | Smiling schemer | urumi master who has taken the advance to kill the same prince three times and has never quite got round to it
+- *southerner-woman: Desert tiger-claw bride | Yandere | jilted bride who wears her wedding jewellery to every fight, with steel tiger claws hidden in the rings, and is still looking for the groom
+- *westerner-man: Roman retiarius net-fighter | Lecher | arena retiarius who nets the prettiest spectator's handkerchief out of the stands before every bout
+- *westerner-woman: European anchor corsair | Genki pirate | boozy pirate captain who swings a ship's anchor on a chain and sings shanties off-key
+-  wolfkin-man: Wolfkin meteor-hammer performer | Showman | festival meteor-hammer performer who never quite stopped performing
+-  wolfkin-woman: Wolfkin harvest reaper | Serene reaper | harvest widow who swings a war scythe and hums a reaping song to each foe
 
 **splash**
 
@@ -1613,26 +1613,26 @@
 
 ## bow
 
-**who** (name | persona | twist | clothes)
+**who** (name | persona | twist; read the spec for the clothes)
 
--  catkin-man: Catkin rooftop archer | Shameless flirt | rooftop archer who wolf-whistles at every woman in the square and shoots her an arrow with his tent's direction tied to it | a hooded olive hunter's cloak with the hood pushed back off his ears, a brown leather jerkin laced closed over a linen shirt with the sleeves rolled to the elbow over his striped furry forearms, a red ribbon favour tied round his bicep, fitted brown trousers, the jerkin's heavy leather skirt hanging over their front, pushed out round and full, tall soft boots
--  catkin-woman: Catkin steppe archer | Deadpan huntress | deadpan huntress who claims the best cut of every kill and shares it only with the cook | a leather bracer harness over a cropped olive top, a bare toned belly, khaki riding shorts with a turquoise-studded belt, olive wrap boots to the knee, one long khaki archer's glove
--  dragonkin-man: Dragonkin ranger | Jaded ranger | ex-royal huntsman who shot the king's prize stag on a dare and has been unimpressed by royalty ever since | a skintight bodysuit painted in mottled olive-and-khaki leaf patterns flecked with lime green, a khaki quiver strap across his chest, a scrap of olive camouflage cloth tied round his horns, a heavy olive camouflage-cloth flap tied at the hips over the front, pushed out round and full, falling in soft folds, soft wrapped boots
--  dragonkin-woman: Dragonkin sun-kissed archer | Gyaru archer | sun-kissed gyaru who ties a charm to every arrow and wants them back afterwards | a hot-pink bandeau with gold rings, a bare midriff, short white wrap shorts, gold body chains, a sheer hot-pink shawl, gladiator sandals laced up the calves
-- *easterner-man: Korean pyeonjeon tube-archer | Kuudere tube-archer | coastal-fort archer who shoots short darts down a wooden half-pipe farther than any longbow and has never once explained the tube | a fitted grey sealskin hunting jacket trimmed with pale grey fur and strings of bone beads, leather arm guards, a wide deep-teal sash, fitted dark trousers bound at the shin, fur-lined boots
-- *easterner-woman: Korean gakgung sharpshooter | Shy sharpshooter | quiet sharpshooter who borrowed an elven ranger's tunic years ago and still has not found the nerve to give it back | a fitted sleeveless moss-and-silver elven ranger tunic falling to mid-thigh, embroidered with silver leaves and cinched with a slim leaf-clasp belt, fitted grey leggings, soft knee boots, a silver archer's ring on her thumb
--  elf-man: Elf peerless archer | Haunted archer | still practises at dawn since missing the one shot that mattered | a tight armored umber leather hunter's suit molded to his chest, arms and thighs, stitched leather plates over the shoulders and forearms, a brass-buckled quiver strap across his chest, a pine-green hood down on his shoulders, a heavy stitched leather tasset over the front, full at the front, soft knee boots
--  elf-woman: Elf moonbow sentinel | Last sentinel | last sentinel of a burned forest who still walks its bounds every dawn | a fitted sage-silver tunic with a deep neckline cut short at mid-thigh, a hooded midnight-green cloak, a leather bracer on her bow arm, birch-white thigh-high laced boots
-- *northerner-man: Nordic elf-coat ski hunter | Cool guy | hunter who traded a winter of furs for an elven coat and still won't say what else he paid | a fitted amethyst-purple elven hunting coat with leaf-shaped silver clasps closed to the throat, a short hooded mantle, a silver-buckled belt, tight grey leather trousers, soft knee-high boots
-- *northerner-woman: Nordic fjord-watch archer | Stoic warrior | headland watcher who stands on the fjord cliffs every dawn looking for sails and has dropped every raider's helmsman before his ship made the beach | a fitted sleeveless dark-dyed hide suit laced up the sides and hugging her figure, a long grey wolf-fur mantle clasped at the throat with a bone pin, bone-bead strings at her wrists, fur-lined leg wraps, soft hide boots
--  orc-man: Orc longbow ranger | Bitter hunter | bitter town-hating hunter who mocks rookies' aim, then fletches their arrows | a fitted reed-olive wool hunting coat buttoned to the collar with a short shoulder cape, a white feather in the cap, a tan suede bracer, fitted tan suede leggings under the coat's heavy wool skirts, the skirts full at the front, soft knee-high boots
--  orc-woman: Orc steppe horse-archer | Tomboy rider | steppe rider who shoots backwards from a galloping horse just to show off for the khan | a fitted jade silk riding vest cropped above a bare midriff, a fur-trimmed cap, loose steppe-blue trousers tucked into tall felt boots, a bow case at her hip
-- *southerner-man: Desert dune-lying archer | Laid-back | dune archer who shoots lying on his back and has never seen a reason to stand up | a long patterned rose silk robe worn open over his bare chest, a belled sash, loose white trousers, sandals, a loose white head-cloth
-- *southerner-woman: Mediterranean island archer | Gyaru | island archer who flirts with the whole camp, keeps score of her hits on her thigh in kohl, and is always ahead | a short opaque white linen halter dress cut in a deep V lined with a fitted saffron band, the bust fully covered, wrapped high at the waist with a long saffron sash, over fitted saffron shorts, bare shoulders and back, laced sandals to the knee, gold bangles
-- *westerner-man: European outlaw longbowman | Gentleman | outlaw archer who doffs his feathered cap to every lady whose coach he robs | a fitted forest-green leather jerkin laced over a cream shirt with rolled sleeves, a green feathered cap, a brown leather bracer, tight brown hose, soft knee-high boots
-- *westerner-woman: European fairground archery hustler | Delinquent outlaw | fairground hustler who plays the clumsy milkmaid at every archery butt, loses the first round, then takes the whole purse | a tight laced cornflower-blue bodice over a white puff-sleeved blouse, a short ruffled red skirt over skin-tight black hose, a quiver belt at her hip, red ankle boots
--  wolfkin-man: Wolfkin longbowman | Bishop cynic | longbowman who assumes every contract is a trap, and has been right four times | a moss-green hooded half-cloak over one shoulder, a single khaki quiver strap across his furry chest, a brown leather bracer and archer's glove, fitted khaki pants whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, tall laced leather boots
--  wolfkin-woman: Wolfkin silent archer | Deadpan ranger | deadpan ranger who secretly sketches every comrade she covers | a sage-green ranger tunic laced up the front to a high collar, fitted close over her chest, a russet leather corset belt cinching her waist, cream leggings that hug her legs, tall russet boots, a short cream hooded cape
+-  catkin-man: Catkin rooftop archer | Shameless flirt | rooftop archer who wolf-whistles at every woman in the square and shoots her an arrow with his tent's direction tied to it
+-  catkin-woman: Catkin steppe archer | Deadpan huntress | deadpan huntress who claims the best cut of every kill and shares it only with the cook
+-  dragonkin-man: Dragonkin ranger | Jaded ranger | ex-royal huntsman who shot the king's prize stag on a dare and has been unimpressed by royalty ever since
+-  dragonkin-woman: Dragonkin sun-kissed archer | Gyaru archer | sun-kissed gyaru who ties a charm to every arrow and wants them back afterwards
+- *easterner-man: Korean pyeonjeon tube-archer | Kuudere tube-archer | coastal-fort archer who shoots short darts down a wooden half-pipe farther than any longbow and has never once explained the tube
+- *easterner-woman: Korean gakgung sharpshooter | Shy sharpshooter | quiet sharpshooter who borrowed an elven ranger's tunic years ago and still has not found the nerve to give it back
+-  elf-man: Elf peerless archer | Haunted archer | still practises at dawn since missing the one shot that mattered
+-  elf-woman: Elf moonbow sentinel | Last sentinel | last sentinel of a burned forest who still walks its bounds every dawn
+- *northerner-man: Nordic elf-coat ski hunter | Cool guy | hunter who traded a winter of furs for an elven coat and still won't say what else he paid
+- *northerner-woman: Nordic fjord-watch archer | Stoic warrior | headland watcher who stands on the fjord cliffs every dawn looking for sails and has dropped every raider's helmsman before his ship made the beach
+-  orc-man: Orc longbow ranger | Bitter hunter | bitter town-hating hunter who mocks rookies' aim, then fletches their arrows
+-  orc-woman: Orc steppe horse-archer | Tomboy rider | steppe rider who shoots backwards from a galloping horse just to show off for the khan
+- *southerner-man: Desert dune-lying archer | Laid-back | dune archer who shoots lying on his back and has never seen a reason to stand up
+- *southerner-woman: Mediterranean island archer | Gyaru | island archer who flirts with the whole camp, keeps score of her hits on her thigh in kohl, and is always ahead
+- *westerner-man: European outlaw longbowman | Gentleman | outlaw archer who doffs his feathered cap to every lady whose coach he robs
+- *westerner-woman: European fairground archery hustler | Delinquent outlaw | fairground hustler who plays the clumsy milkmaid at every archery butt, loses the first round, then takes the whole purse
+-  wolfkin-man: Wolfkin longbowman | Bishop cynic | longbowman who assumes every contract is a trap, and has been right four times
+-  wolfkin-woman: Wolfkin silent archer | Deadpan ranger | deadpan ranger who secretly sketches every comrade she covers
 
 **splash**
 
@@ -1801,1149 +1801,3 @@
 - *westerner-woman: [Roguery] standing with her feet apart, the short bow slung on her back, shuffling one small deck of cards between her hands with a flourish (A: the small deck split in two halves; B: the halves riffled together, a wink)
 -  wolfkin-man: [Lore] standing with his feet apart, the longbow slung on his back, one small cask hugged under his arm, filling one tankard from its tap, sniffing the ale suspiciously (A: ale running from the cask's tap into the tankard; B: the cask under his arm, the tankard sniffed at his muzzle, a dry half-smile)
 -  wolfkin-woman: [Artistry] standing side-on with her boots together, the shortbow hanging by its string from her hip quiver, playing one wooden flute at her lips for the common room, deadpan (A: standing tall on her toes, the wooden flute tilted up at her lips, the shortbow at her hip quiver, deadpan; B: dipped low with her knees bent, the wooden flute tilted down at her lips on a long low note, the shortbow at her hip quiver, her tail swaying, a tiny blush)
-
-## crossbow
-
-**who** (name | persona | twist | clothes)
-
--  catkin-man: Catkin pavise arbalester | Strict drillmaster | drills his squad until all their bolts land in one hole | a riveted steel breastplate over a padded navy jack, a steel kettle hat between his ears, steel gauntlets, tight white breeches, the padded jack's heavy quilted skirt hanging over their front, pushed out round and full, tall black boots
--  catkin-woman: Catkin rooftop sniper | Uncanny sniper | rooftop sniper who has never once been seen climbing up | a skin-tight midnight-blue leather catsuit with amber stitching, a bolt bandolier across her chest, a short hooded tan capelet, buckled thigh straps, soft midnight-blue boots
--  dragonkin-man: Dragonkin war-wagon arbalester | Deadpan retainer | arbalester who keeps every secret the company has and has turned down a fortune for each | a padded crimson jack buttoned over his huge bronze-scaled chest, a deep steel bevor at his throat, heavy splinted steel vambraces, a broad-brimmed iron war-hat between his horns, tight black breeches under the padded jack's quilted crimson skirt, its front pushed out round and full, tall boots
--  dragonkin-woman: Dragonkin crossbow huntress | Bolt fanatic | crossbow fanatic who designs a new bolt for every kind of enemy and tests each one personally | a steel-plated bra top on black leather straps, a bare toned midriff, a short skirt of hanging steel-studded black leather strips, steel greaves over black thigh-high stockings, a bolt quiver on each hip, a short black hooded capelet
-- *easterner-man: Chinese repeating-crossbow tinkerer | Never-satisfied tinkerer | tinkerer who has rebuilt his grandfather's repeating crossbow nine times and calls every version a failure | a long dark-green European military engineer's coat with cornflower-blue facings, worn open with the sleeves pushed up, a tool baldric across a buff waistcoat, a black tricorne pushed back, tight buff breeches, black boots
-- *easterner-woman: Chinese sleeve-crossbow courtesan | Femme fatale courtesan | courtesan hired three times to kill the captain, who keeps each fee and stays for the tea instead | a skin-tight sleeveless black brocade qipao embroidered with gold peonies, a high collar with frog buttons, slit to the hip on both sides over fitted black silk shorts, long detached gold-trimmed black sleeves, black heeled slippers
--  elf-man: Elf border marksman | Jaded cynic | border sentry who has shot the same smuggler's hat off eleven times and is tired of it | a skintight grey wool knit sentry's suit with a rolled collar, a sleeveless quilted watch vest over it, its long quilted hem hanging over the front, full at the front, a knitted watch cap, a bolt quiver strapped to his thigh, soft knee boots
--  elf-woman: Elf lusty watchtower sniper | Shameless ogler | volunteers for every watch post that overlooks the river where the men bathe, and wolf-whistles down through her crossbow scope | a cropped brown leather jerkin laced half-open over a leaf-green bandeau, a bare toned midriff, short leaf-green leather shorts with a bolt belt, a hooded green half-cloak thrown back, brown laced thigh-high boots
-- *northerner-man: Slavic forest-warden crossbowman | Gentle giant | forest warden who shoots poachers' bowstrings in half and has never once shot a poacher | a long belted sheepskin coat, tan side out with the fleece turned in, a red fox-fur hat, thick brown wool trousers, grey felt boots
-- *northerner-woman: Slavic note-pinning sniper | Dandere | too shy to speak at camp, so she pins notes to the mess table with crossbow bolts | a fitted sleeveless sheepskin-lined leather jerkin buttoned high to the collar and falling to mid-thigh, skin-tight buckskin breeches, long fingerless gloves, a slate-grey wool hood down on her back, felt-lined boots
--  orc-man: Orc siege arbalester | Brash show-off | winds his arbalest one-handed to show off and still loses the bet | an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, fitted olive breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, heavy boots
--  orc-woman: Orc crossbow sniper | Kuudere sniper | cool sniper who names each bolt and writes it a short eulogy when it misses | a sleeveless high-collared slate-grey leather jerkin cropped above the midriff, a brown leather chest harness with bolt loops, a bare toned midriff, tight ochre leggings, brown thigh-high boots, a short hooded slate-grey cloak
-- *southerner-man: Mediterranean harbour-militia crossbowman | Smiling schemer | harbour militia captain who sells the patrol schedule to smugglers, then fines them for being late | a steel morion helmet, a sleeveless sea-green buff-leather militia jerkin laced over a loose white shirt with the sleeves rolled, a leather bolt baldric, fitted dark breeches, buckled shoes
-- *southerner-woman: Desert caravan-guard arbalester | Gentle giant | caravan guard who sings lullabies to the camels on night watch and has never let a raider within a bowshot of them | a sleeveless orcish hauberk of riveted blackened-iron rings and plates falling to mid-thigh, a spiked iron gorget, massive iron pauldrons hung with bone trophies, loose sand-coloured trousers, iron-shod boots
-- *westerner-man: European ship's marine | Stoic warrior | ship's marine who stands at the rail through every broadside without a flinch, then quietly throws up once it is over | a short navy marine's jacket buttoned tight across his huge chest and ending at the waist, red cuffs, crossed white belts over his chest, a black tarred round hat, heavy cuffed leather gauntlets, fitted white duck trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, buckled black shoes
-- *westerner-woman: Roman gastraphetes engineer | Strict disciplinarian | legion engineer who drew the siege plans for three cities and makes every recruit recite the range tables before he eats | a fitted short-sleeved red wool legion tunic ending above the knee, a studded cingulum belt with hanging leather straps, a bronze-buckled baldric, a short red officer's cloak pinned at one shoulder, caligae boots laced up the shin
--  wolfkin-man: Wolfkin gatehouse sergeant | Gruff sergeant | gatehouse sergeant who has never let a stranger through unasked, nor forgotten a face | a fitted padded olive gambeson laced tight over his broad furry chest with a cream chest-fur ruff at the collar, a brass watchman's lantern at his belt, iron vambraces, tight olive breeches, the gambeson's thick quilted skirt falling over the front, pushed out round and full, tall boots
--  wolfkin-woman: Wolfkin arbalest sergeant | Grumbling sergeant | gate sergeant who cranks her arbalest by hand and growls at anyone who offers to help | a gatehouse-grey leather jerkin unlaced to a deep neckline with lantern-yellow lacing, sleeves rolled, a pewter gorget, tight grey breeches, rust-leather boots and a belt with a crank-winch
-
-**splash**
-
--  catkin-man: kneeling on one knee beside the tall painted pavise planted upright on the ground, the heavy steel crossbow braced on its top edge and aimed across the panel, his stern face turned to the viewer under the hat brim
--  catkin-woman: crouched on the balls of her feet like a cat, one hand flat on the ground between her boots, the repeating crossbow at her hip in the other, a faint smile at the viewer
--  dragonkin-man: sitting on the huge steel arbalest laid on its side, one boot crossed over his knee, an elbow on that knee and his chin on his fist, a deadpan stare at the viewer
--  dragonkin-woman: hip cocked and feet apart, the ornate crossbow cradled against her chest like a beloved, her cheek pressed to its stock, one hand sliding a bolt into the groove, a small adoring smile at the viewer
-- *easterner-man: a wide braced stance, the red repeating crossbow held at his hip in both hands, pumping the lever and spraying a fan of bolts across the panel, a squinting frown at the viewer
-- *easterner-woman: standing with one heeled slipper crossed before the other, both long sleeves raised and crossed before her chest, the tips of two sleeve crossbows peeking from the cuffs, a cool red-lipped smile at the viewer over them
--  elf-man: feet crossed at the ankles and his weight on one hip, the repeating crossbow cradled against his chest, his other hand holding up a smuggler's hat shot through with a bolt, a bored squint at the viewer
--  elf-woman: standing hip-cocked with one boot forward, the heavy crossbow propped upright on her hip in one hand, the brass spyglass on its cord held to one eye with the other, a wide delighted leer at the viewer
-- *northerner-man: stooping forward with his felt boots apart and his big hands on his knees to peer at the viewer, the heavy stirrup crossbow slung across his back, a mild patient frown
-- *northerner-woman: standing with her knees turned in shyly, the crossbow cradled against her chest in one arm, one bolt with a small folded note tied to it held up toward the viewer, peeking over it with pink cheeks
-- *orc-man: a wide braced stance, the huge steel arbalest propped on his hip at his side with its prod angled up across the panel, cranking its windlass one-handed, the other fist thumping his chest, a brash tusky grin at the viewer
--  orc-woman: pressing one bolt to her lips in a solemn goodbye kiss, her feet apart, the crossbow held upright against her chest in her other arm, narrow eyes on the viewer over the bolt
-- *southerner-man: at ease with his feet apart, the heavy crossbow propped on his hip with its bow end pointing up the diagonal, his free hand rubbing finger and thumb together for coin, a greedy smile at the viewer
-- *southerner-woman: standing tall with her iron-shod boots planted wide, the heavy steel arbalest held upright at her side by its stock, her other hand raised in a slow gentle wave to the viewer, a calm kind half-smile
-- *westerner-man: rail-steady at attention on wide-planted feet, the heavy arbalest grounded upright at his side, the other fist clenched, a hard level stare at the viewer, faintly green round the gills
-- *westerner-woman: leaning forward with her feet apart, spanning the gastraphetes the old way: its curved stock pressed to her belly, its nose planted on the ground before her, both hands on the bow arms, a stern look up at the viewer
--  wolfkin-man: standing square with his feet apart, the heavy windlass crossbow held butt-down beside his right boot, the other paw raising the brass lantern from his belt to head height to peer at the viewer, a stern narrowed stare
--  wolfkin-woman: kneeling on one knee with the heavy steel arbalest standing upright before her, its stirrup on the ground, cranking the winch by hand, glaring up at the viewer with her ears flat
-
-**idle**
-
--  catkin-man: feet apart, the heavy crossbow hanging muzzle-down from his right paw by the stock, the tall pavise slung on his back, the left thumb hooked in his belt, a stern stare right
--  catkin-woman: up on the balls of her feet, the repeating crossbow held low across her hips in both hands, its muzzle angled down toward the ground on the right, a faint smile to the right
--  dragonkin-man: feet planted wide, the steel arbalest held upright against his chest in both arms, its stock braced on his hip and the prod by his collar, a deadpan stare to the right
--  dragonkin-woman: standing with her feet apart, the ornate crossbow cradled in the crook of her left arm like a beloved, her right hand stroking its stock, a small adoring smile to the right
-- *easterner-man: feet planted apart, the repeating crossbow held upright against his chest in his right hand, its brass magazine by his cheek, his left hand tapping its lever, a calculating frown to the right
-- *easterner-woman: standing tall with her slippers together and one hip out, her right sleeve lifted at waist height toward the right with the sleeve crossbow's tip peeking from the cuff, her left hand cupping her right elbow
--  elf-man: slouched on one leg, shoulders loose, the repeating crossbow held one-handed at his right hip, muzzle angled down ahead, the left thumb hooked in his vest, a bored squint right
--  elf-woman: standing with her feet apart, the heavy crossbow propped upright on her hip in one hand, the other hand toying with the spyglass on its cord, a lazy leer to the right
-- *northerner-man: feet apart, the heavy crossbow standing stirrup-down beside his right boot under his right hand, his left hand resting on his belly, a mild patient look right
-- *northerner-woman: feet apart, shoulders hunched shyly, the crossbow held in both hands at her waist with the muzzle tilted down to the right, the bolt case at her hip
--  orc-man: feet apart, the huge arbalest hugged upright against his chest in one arm, the other fist thumping his chest, a brash grin to the right
--  orc-woman: standing with her feet apart, the crossbow hanging muzzle-down from one hand by its stock, the other thumb hooked in her bolt harness, a narrow-eyed look to the right
-- *southerner-man: feet apart with his belly out, the heavy crossbow held at his hip in both hands pointing down and forward, a genial smile to the right
-- *southerner-woman: boots planted wide, the heavy arbalest held at her hip in both hands with its bow angled up and forward, a calm, kind look to the right
-- *westerner-man: feet planted wide, the heavy arbalest hanging prod-down from his right hand by the stock beside his knee, the left hand on the bolt case at his hip, a hard level stare to the right
-- *westerner-woman: standing at attention with her heels together, the gastraphetes held upright at her right side by its stock, her left hand behind her back, a stern frown to the right
--  wolfkin-man: feet apart, facing right, the heavy crossbow slung on his back, his right paw resting on the brass lantern at his belt, the left thumb hooked in the belt, a stern narrowed stare
--  wolfkin-woman: standing with her feet apart, the heavy arbalest held upright beside her by the stock like a cane, its stirrup resting by her boot, the other fist on her hip, a gruff scowl to the right
-
-**attack**
-
--  catkin-man: kneeling on one knee on the left behind the tall pavise, the crossbow aimed level to the right over its top edge, a bolt streaking right and ending inside the box
--  catkin-woman: kneeling on one knee on the left, the repeating crossbow aimed level to the right at her shoulder, three bolts rattling out of the magazine in a row and streaking right, ending inside the box
--  dragonkin-man: feet braced wide on the left, the arbalest braced level on his hip in both hands, a heavy bolt streaking out to the right with a bang of the prod and ending inside the box
--  dragonkin-woman: standing side-on, the ornate crossbow shouldered and fired level to the right, a long barbed bolt with a spiral of wind streaking out to the right and ending inside the box
-- *easterner-man: braced on wide feet on the left, the repeating crossbow levelled at his hip, the pump lever worked fast, a rapid stream of five bolts flying out to the right
-- *easterner-woman: side-on on the left with her feet apart, both arms flung out to the right, a stream of small bolts firing level from the sleeve crossbows in both cuffs, ending inside the box
--  elf-man: kneeling on one knee on the left, the crossbow aimed level to the right at his shoulder, three bolts streaking out in a line one after another and ending inside the box
--  elf-woman: side-on on the left with her feet planted, the crossbow shouldered and aimed level to the right, her eye at the brass scope, one bolt streaking out to the right and ending inside the box
-- *northerner-man: side-on on the left with his feet planted wide, the heavy crossbow fired level to the right from his cheek, the bolt streaking out to the right end of the box, the mild frown unchanged
-- *northerner-woman: standing side-on on the left with her feet apart, the crossbow shouldered and loosed, one bolt with a small paper note tied to it streaking level to the right
--  orc-man: side-on on the left, the huge arbalest braced at his hip and fired level to the right, a heavy bolt streaking out with a shock ring and ending inside the box, his heels skidding back
--  orc-woman: standing braced side-on with her feet wide, the crossbow aimed level to the right at her shoulder, one bolt shooting out with a thin spiral of air ending inside the box
-- *southerner-man: side-on on the left with his buckled shoes planted, the heavy crossbow raised to his cheek and loosed level to the right, the bolt streaking to the right edge inside the box, a smug smile
-- *southerner-woman: braced on one knee, the heavy arbalest rested on her raised knee and loosed to the right, one heavy bolt streaking out level and ending inside the box
-- *westerner-man: braced on the left with his feet wide, the arbalest fired level to the right from his shoulder, one heavy bolt streaking out and ending inside the box, not a flinch
-- *westerner-woman: side-on on the left with her feet planted, the gastraphetes braced against her belly and loosed level to the right, one heavy bolt streaking out and ending inside the box, a puff of dust at her heel
--  wolfkin-man: feet braced apart, the heavy crossbow shouldered and fired level to the right, the prod snapping forward, a heavy bolt streaking out to the right and ending inside the box
--  wolfkin-woman: standing braced with her feet apart, the heavy arbalest shouldered and fired level to the right, one heavy steel bolt streaking out and ending inside the box, the prod snapping forward
-
-**serious**
-
--  catkin-man: standing behind the tall pavise planted in front of him, both gauntleted paws on its top edge, the crossbow propped upright against it, a stern glare right over the rim
--  catkin-woman: crouched low on the balls of her feet, the repeating crossbow held upright against her cheek, sliding a fresh box magazine onto it, eyes fixed to the right
--  dragonkin-man: feet planted apart, the arbalest held upright at his side by the stock, one claw raised to his lips for silence, a flat warning stare right
--  dragonkin-woman: feet apart, holding one new barbed bolt up at eye level and sliding it slowly into the ornate crossbow's groove, a focused, adoring stare along it to the right
-- *easterner-man: feet planted wide, the brass-rimmed loupe flipped down over one eye, the repeating crossbow raised to his cheek and sighted to the right
-- *easterner-woman: side-on with her feet apart, her right arm stretched straight out to the right at shoulder height, a bolt peeking from the sleeve crossbow in the cuff, a cold stare along it
--  elf-man: feet apart, the repeating crossbow hanging from one hand at his side, the toothpick shifted to the other corner of his mouth, the bored squint hardening to the right
--  elf-woman: kneeling on one knee, the crossbow shouldered and sighted to the right, her eye pressed to the brass scope, the grin gone, utterly still
-- *northerner-man: standing very still with his feet apart, the heavy crossbow held low across his hips, his big head tilted, listening, the green eyes narrowed to the right
-- *northerner-woman: one boot in the crossbow's stirrup on the ground, bent forward and hauling the string back with both hands, her eyes fixed hard to the right
--  orc-man: feet planted wide, the huge arbalest braced on his hip with its prod angled up to the right, slapping a bolt into its groove, the grin gone, a hard glare
--  orc-woman: standing side-on with her feet apart, the crossbow held muzzle-up beside her cheek in both hands, a bolt loaded, one eye narrowed to the right, utterly still
-- *southerner-man: feet planted apart, the crossbow raised and sighted to the right at chest height, one eye closed, the genial smile gone flat
-- *southerner-woman: boots planted wide, the heavy arbalest held upright before her chest in both arms, the gentle smile gone, unmovable, eyes steady to the right
-- *westerner-man: feet planted wide as at the ship's rail, the arbalest held upright before his chest in both fists with a bolt laid in its groove, unblinking to the right
-- *westerner-woman: standing side-on with her feet apart, the gastraphetes braced against her belly and aimed up-angle to the right, one grey eye shut along it, the jaw set
--  wolfkin-man: kneeling on his right knee, the heavy crossbow shouldered and sighted level to the right, one eye shut, utterly still
--  wolfkin-woman: feet planted apart, the heavy arbalest hugged upright against her chest, cranking the winch tight with a grunt, a hard glare to the right
-
-**victory**
-
--  catkin-man: heels together beside the planted pavise, the crossbow held upright at his side, one stern approving nod with eyes closed, purring
--  catkin-woman: standing with her ankles crossed, the repeating crossbow propped upright on her hip, one finger raised to her lips in a quiet 'shh', a faint smile
--  dragonkin-man: feet planted wide, the steel arbalest held upright at his side, a short discreet clap of two claws against his palm, deadpan
--  dragonkin-woman: standing with her feet apart, the ornate crossbow in one hand, holding up one spent bolt at eye level in the other and examining its tip with an adoring smile
-- *easterner-man: standing with his feet apart, the crossbow held up at chest height, peering into its magazine and scowling: not good enough
-- *easterner-woman: standing with her slippers crossed, tucking one gold coin into her long sleeve beside the hidden sleeve crossbow, a cool smile
--  elf-man: feet apart, the crossbow propped upright on his hip in one hand, a weary shrug with the other palm turned up, an unimpressed squint
--  elf-woman: standing with her feet apart, the crossbow propped upright on her hip, two fingers of her other hand at her lips in a loud wolf-whistle, a wink
-- *northerner-man: standing with his feet apart, the crossbow tucked under one arm, wagging one big finger to the right in a grandmotherly scold
-- *northerner-woman: standing with her feet together, the crossbow hugged upright in one arm, holding up one small paper note at chest height and peeking over it, cheeks pink
--  orc-man: feet apart, the arbalest standing upright beside his boot under one hand, the other arm flexed with the fist at head height, kissing his bicep
--  orc-woman: standing with her feet apart, the crossbow upright at her side, ticking one name off a small list of bolt names with a pencil stub, one curt nod
-- *southerner-man: standing with his feet apart, the crossbow tucked under his left arm, writing out a fine on one small slip with his stub of pencil, a genial smile
-- *southerner-woman: standing with her boots apart, the arbalest slung on her back, one big hand laid on her chest, a slow relieved sigh and a gentle smile
-- *westerner-man: standing with his feet apart, the arbalest grounded upright under one gauntlet, the other hand clamped over his mouth, the cheeks puffed, gone green
-- *westerner-woman: standing with her heels together, the gastraphetes grounded upright beside her, checking the range with a pair of bronze dividers held up at eye level toward the right, satisfied
--  wolfkin-man: feet apart, the heavy crossbow slung on his back, one short gruff clap of his paws at chest height, the stern face held while his tail wags behind him
--  wolfkin-woman: standing with her feet apart, the arbalest hugged upright in one arm, rubbing her sore cranking shoulder with the other hand, ears flat, a grudging grunt of a smile
-
-**leisure**
-
--  catkin-man: sitting on the tall pavise laid flat, back straight and boots together, the crossbow beside him, turning one small wooden puzzle box in both paws, brows knit
--  catkin-woman: standing with her weight on one hip, the repeating crossbow slung on her back, rolling one bolt across her knuckles like a coin, watching it
--  dragonkin-man: squatting on his heels, playing knucklebones, tossing one bone up and scooping the rest from the ground, the arbalest leaning upright beside him
--  dragonkin-woman: sitting with her legs stretched out, the ornate crossbow leaning beside her, sketching a new bolt design in one small notebook with a pencil, lips pursed in thought
-- *easterner-man: sitting on the ground with his knees apart, the crossbow across his lap, sketching a new crossbow design in one small notebook, frowning
-- *easterner-woman: sitting with her legs folded to one side, the sleeve crossbows hidden in her long sleeves, one black go stone held between two fingers over her knee, pondering the next move
--  elf-man: standing with his ankles crossed, the crossbow slung on his back, spinning the smuggler's shot-through hat on one finger, counting the bolt holes, a bored squint
--  elf-woman: standing with her feet apart, the crossbow slung on her back, peering through the brass spyglass held to one eye, fanning herself with her free hand, a flushed delighted leer
-- *northerner-man: crouched on his heels, the crossbow slung on his back, threading one long string of dried mushrooms onto a cord, a patient smile
-- *northerner-woman: standing with her feet together, the crossbow slung on her back, cupping one small knitted doll in both hands at chest height, smiling shyly at it
--  orc-man: standing with his feet apart, the arbalest leaning upright against his leg, holding up one wooden spoon, the last-place prize, at eye level, laughing proudly at it
--  orc-woman: sitting on her heels, the crossbow laid on the ground beside her, writing a short eulogy on one scrap of paper, one spent bolt held solemnly in her other hand
-- *southerner-man: standing with his feet apart, the crossbow slung on his back, studying one folded patrol schedule held close to his nose, tapping the side of his nose with a sly smile
-- *southerner-woman: standing with her boots together, the arbalest slung on her back, braiding one bright red wool tassel for a camel's bridle at chest height, humming
-- *westerner-man: standing with his feet apart, the arbalest leaning upright against his leg, playing a slow tune on one tin whistle, eyes half-closed
-- *westerner-woman: sitting sideways with her legs folded to one side, the gastraphetes leaning upright against her shoulder, studying one unrolled siege plan held open in both hands, a pleased little frown
--  wolfkin-man: standing with his feet together, sniffing one small blue wildflower held under his muzzle, eyes closed, a soft smile, the heavy crossbow slung on his back
--  wolfkin-woman: sitting hunched on the ground with her knees apart, the arbalest leaning upright against her shoulder, darning a hole in one grey wool sock, grumbling
-
-**rest**
-
--  catkin-man: sitting on the ground with his knees up and his back against the pavise planted behind him, the crossbow across his lap, arms folded, dozing upright (A: eyes shut, a stern frown even asleep; B: a small purr, the frown easing)
--  catkin-woman: curled up on her side on the ground, knees drawn in, her head pillowed on the repeating crossbow laid flat, her tail over her nose (A: asleep, the tail tip twitching; B: one amber eye open, watching)
--  dragonkin-man: kneeling upright on his heels, back straight, cracking walnuts in one fist and eating them, the arbalest leaning upright beside him (A: squeezing a walnut, crack; B: picking out the meat, chewing deadpan)
--  dragonkin-woman: sitting on the ground with one knee up, the ornate crossbow propped upright against that knee, stroking its carved stock with one fingertip (A: stroking the stock, a doting smile; B: a happy sigh, eyes closed)
-- *easterner-man: standing with his feet apart, leaning on the crossbow stood upright on its stock beside him, eating one skewer of candied hawthorns (A: a crunchy bite of the candied hawthorns; B: chewing, frowning at the crossbow)
-- *easterner-woman: sitting with her legs crossed at the knee, the sleeve crossbows hidden in her long sleeves, her chin propped on one hand (A: eyes half-closed, a slow yawn behind one long sleeve; B: eyes open, a lazy smile)
--  elf-man: sitting with his legs stretched out and crossed at the ankles, the crossbow laid across his thighs, holding one tin mug of black coffee (A: a slow sip; B: a weary sigh, steam rising off the mug)
--  elf-woman: sitting on the ground with one long leg stretched out and the other knee up, the crossbow leaning upright beside her, the spyglass hanging at her neck, stretching both arms up to head height (A: arms stretched, a loud happy groan; B: arms dropped, a cheeky grin to the right)
-- *northerner-man: sitting on the ground with his knees drawn up and his arms round them, the crossbow propped upright against his shoulder, humming to himself (A: humming, the eyes half closed; B: a gentle smile, swaying a little)
-- *northerner-woman: sitting on the ground hugging her knees, the crossbow leaning upright against her shoulder, her chin on her knees (A: eyes closed, resting her chin on her knees; B: peeking out over her knees, cheeks pink)
--  orc-man: sitting sprawled with his back against the arbalest stood upright behind him, his legs spread, his hands clasped behind his head (A: chest heaving, eyes closed; B: one eye open, a brash grin)
--  orc-woman: sitting with her knees drawn up, the crossbow leaning upright against her shoulder, one bolt cradled in her palm, whispering its name (A: whispering, eyes closed; B: a tiny fond smile)
-- *southerner-man: sitting on the ground with his legs stretched out wide and his belly up, the crossbow standing upright against his shoulder, patting his belly after a big meal (A: patting the round belly; B: a contented sigh, the eyes closed)
-- *southerner-woman: sitting cross-legged on the ground, the arbalest laid across her lap, one small wooden bowl of camel's milk in both big hands (A: the bowl lifted to her lips; B: the bowl lowered to her lap, a white milk line on her lip, a soft sigh)
-- *westerner-man: sitting on the ground with his knees up, the arbalest leaning upright against his shoulder, his head hung between his knees, seasick (A: the head hung down, a slow deep breath; B: the head lifted, wiping his mouth with the back of one gauntlet)
-- *westerner-woman: standing with her feet apart, her back leaned against the gastraphetes planted upright behind her, one small clay cup of watered wine in her hands (A: a measured sip from the clay cup; B: the cup lowered, the eyes shut, a short exhale)
--  wolfkin-man: sitting on the ground, the heavy crossbow standing upright beside him, one tin mug of hot broth held in both paws (A: blowing on the broth; B: a long sip, eyes closed)
--  wolfkin-woman: sitting on the ground with one leg tucked under and the other knee up, the arbalest leaning upright beside her, kneading her sore cranking forearm (A: kneading the forearm, grumbling, ears flat; B: flexing the fingers, a grudging sigh)
-
-**work**
-
--  catkin-man: [Leadership] standing with his feet apart, the pavise planted beside him with the crossbow propped against it, blowing one brass whistle, one arm flung out pointing right (A: the whistle at his muzzle, cheeks puffed; B: the arm snapped out pointing right, barking an order)
--  catkin-woman: [Athletics] standing with her feet apart, shaking one wooden sand sieve held at waist height in both hands, the repeating crossbow slung on her back, a faint smile (A: the sieve tipped to the left, sand pouring through; B: the sieve tipped to the right, a few pebbles left in it)
--  dragonkin-man: [Lore] standing with his feet planted wide, the arbalest leaning upright against his hip, one ledger open on his forearm, thumping an iron record stamp down onto its page, deadpan (A: the stamp lifted at chest height over the open ledger; B: the stamp thumped onto the ledger page, a deadpan nod)
--  dragonkin-woman: [Crafting] standing with her feet apart, the ornate crossbow slung on her back, smoothing one wooden cutting board with a block of sandstone, lips pursed (A: leaning forward, the cutting board held against her hip in her left hand, the sandstone block pushed to its far end in her right; B: standing upright, the cutting board held up at eye level in her left hand, the sandstone block still in her right hand at her hip, a small satisfied smile)
-- *easterner-man: [Crafting] kneeling on one knee, the crossbow slung on his back, one short plank laid across his raised knee, planing it with a small wooden plane (A: the plane at the near end of the plank; B: the plane pushed to the far end, a curl of shaving rising)
-- *easterner-woman: [Negotiation] standing with her slippers together, the sleeve crossbows hidden in her long sleeves, counting gold coins one at a time into a small silk purse (A: one gold coin held over the silk purse; B: the gold coin dropped into the silk purse, a knowing smile)
--  elf-man: [Crafting] kneeling on one knee, the crossbow slung on his back, nailing the lid onto one small wooden crate with a claw hammer, a spare nail between his lips, a bored squint (A: upright on his knee, the claw hammer lifted to chin height in his right hand, his left hand holding the nail on the small crate's lid; B: bent forward, the claw hammer struck down on the small crate's lid, the nail driven flush, his left hand flat beside it)
--  elf-woman: [Roguery] standing with her feet apart, the crossbow slung on her back and the spyglass at her neck, one hand cupped beside her mouth, calling out juicy salon gossip to the right, a delighted leer (A: the hand cupped at her lips, mid-gossip; B: a hand slapped to her thigh, cackling, a wide leer)
-- *northerner-man: [Nature] kneeling on one knee, the crossbow slung on his back, planting one small oak sapling by his knee (A: lowering the small oak sapling into a hole by his knee; B: pressing the soil down round the small oak sapling with both big hands)
-- *northerner-woman: [Crafting] sitting on her heels, the crossbow leaning upright against her shoulder, carving one wooden spoon held in her left hand with a small knife (A: the small knife set in the bowl of the wooden spoon; B: the small knife drawn out, a curl of wood peeling off the spoon)
--  orc-man: [Roguery] standing with his feet apart, the huge arbalest leaning upright against his leg, downing one foaming tankard in one go for the salon's drinking game, the other fist on his hip (A: the tankard tipped up to his tusks, chugging, eyes squeezed shut; B: the empty tankard turned upside down at chest height, foam on his tusks, a brash grin)
--  orc-woman: [Lore] standing with her feet apart, the crossbow slung on her back, keeping the company ledger open on her forearm, ruling neat columns with a quill and one bolt as a straightedge (A: the ledger held open on her left forearm, the bolt laid across its page as a straightedge, the quill drawing along it, eyes narrowed; B: the ledger snapped shut and tucked under her left arm, the bolt and the quill held up together in her right hand, a small satisfied frown)
-- *southerner-man: [Negotiation] standing with his feet apart, the crossbow slung on his back, stamping one trade permit laid on a small wooden lap board held in his left hand with a brass seal (A: the brass seal lifted over the trade permit on the lap board; B: the brass seal pressed down on the trade permit, a satisfied nod)
-- *southerner-woman: [Animal handling] standing with her boots apart, the arbalest slung on her back, scattering grain from a small sack at her hip to one hen pecking at her boots (A: one handful of grain drawn from the small sack, the hen at her boots; B: the grain flung out low in a spray, the hen pecking at her boots)
-- *westerner-man: [Crafting] standing with his feet apart over one small wooden keg at his shoes, the arbalest leaning upright against his leg, hammering an iron hoop down onto the keg with a mallet (A: the mallet raised beside his head, the iron hoop loose on the small keg; B: the mallet struck down, the iron hoop driven snug round the small keg)
-- *westerner-woman: [Crafting] standing with her feet apart, the gastraphetes slung on her back, planing one short plank laid across a low sawhorse with long, exact strokes (A: the plane set at the near end of the plank on the sawhorse; B: the plane pushed to the far end, a curl of shaving rising from the plank)
--  wolfkin-man: [Leadership] standing with his feet apart, the heavy crossbow slung on his back, reading the watch roster on a small wooden board and ticking names with a stub of charcoal (A: the charcoal at the top of the roster, a stern squint; B: a hard tick made, a curt nod)
--  wolfkin-woman: [Crafting] standing with her feet apart, the arbalest standing upright beside her, braiding three hemp strands into one rope pinned under her boot, grumbling (A: hunched forward, crossing one hemp strand over the others at her waist, the rope's end pinned under her boot, the arbalest upright beside her; B: leaning back on her heels, both fists yanking the braid taut at chest height, the rope still pinned under her boot, the arbalest upright beside her, a gruff scowl)
-
-## throwing
-
-**who** (name | persona | twist | clothes)
-
--  catkin-man: Catkin river knife-thrower | Sunny fisherman | sunny fisherman who spears river fish with thrown knives and narrates every throw out loud | rolled-down heavy brown fisherman's waders, full at the front in their thick folds, held up by mustard braces over his bare furry chest and belly, a violet headscarf, a cord of knives across his hips, bare paws
--  catkin-woman: Catkin circus knife-thrower | Vain circus star | vain star of the knife act who only throws blindfolded, because it looks better | a long-sleeved high-cut pink circus leotard with teal sequined trim and a high collar, sheer pink stockings, short teal fingerless gloves, white heeled boots
--  dragonkin-man: Dragonkin javelineer | Cheeky bad boy | javelineer thrown out of the imperial games for spearing the judge's chair out from under him, and still proud of it | a short sleeveless teal tunic knotted up at the ribs, a brown leather harness across his back, short brown leather shorts, a heavy copper-studded leather flap hanging from the waistband over the front, pushed out round and full, copper-studded sandals laced up the calves
--  dragonkin-woman: Dragonkin chakram assassin | Trickster | laughing trickster whose chakrams always come back, and so does every purse they cut on the way | a navy halter leotard cut high on the hips, a white sash at the waist, white detached sleeves, a short navy jacket lined in green, navy thigh-high stockings with white garters, white boots
-- *easterner-man: Japanese runaway shinobi | Bitter runaway shinobi | shinobi who quit his clan and throws spikes at anyone who says its name | a skintight sleeveless dark indigo shinobi top, wrapped grey forearms, a black sash, skintight indigo trousers bound at the shin, split-toe tabi boots
-- *easterner-woman: Korean knife dancer | Mysterious knife dancer | wandering knife dancer who came north with a southern caravan, never says where she learned, and wears one knife she never throws | a cropped azure velvet bolero hung with tiny silver bells over a short crimson silk sari blouse, a bare midriff, a crimson silk sari draped low on her hips and pinned at one shoulder, slit up one thigh over fitted crimson dancer's shorts, silver anklets on bare feet
--  elf-man: Elf star slinger | Showman | trick-throwing show-off who splits apples on volunteers' heads for applause | a cropped black leather jerkin baring his abs, lime-green arm wraps, a brass-studded bandolier across his chest, tight black leather pants with lime-green wraps at the calves, a short heavy black leather belt flap over the front, full at the front, black ankle boots
--  elf-woman: Elf chakram gyaru | Sunny gyaru | sunny gyaru who blows every payday on trinkets and wears the whole haul into battle, jingling | a cropped teal tunic tied at the waist, bare shoulders and midriff, short white shorts with a coral sash, white fingerless gloves, coral-laced sandals wrapped up the calves
-- *northerner-man: Nordic twin-hammer thrower | Hot-blooded hero | hammer-thrower who hurls both hammers at the first foe he sees and charges in unarmed to fetch them | a skintight sleeveless deep-blue knitted wool jerkin clinging to his huge chest, rawhide bracers, a belt with two hammer loops, skintight grey wool leggings cross-gartered with rawhide, fur boots
-- *northerner-woman: Nordic axe juggler | Genki | show-off who juggles her throwing axes on the march and calls every throw before it lands | an orange off-shoulder wool crop top tied under her bust, a bare midriff, a teal waist sash, a bone-bead necklace, a low-slung brown hide skirt slit to mid-thigh on one side over fitted brown shorts, fur-trimmed knee boots
--  orc-man: Orc axe slinger | Eager challenger | eager rookie axe-thrower out to out-throw the veterans | a skintight sleeveless linen fighting tunic wrapped and tied across his huge pecs, a brick-red sash, its long heavy ends hanging down over the front, full at the front, a bandolier of throwing axes slung across his chest, leather bracers, tight teal breeches, wrapped shins and sturdy boots
--  orc-woman: Orc javelin champion | Tomboy huntress | boyish javelin hunter who goes after boar on foot with three javelins and a grin | a fitted high-necked sleeveless navy athlete's tunic of thick opaque wool, fully covering the bust, orange trim, down to mid-thigh, a white laurel-embroidered sash across her chest, snug orange leggings, laced navy sandal boots
-- *southerner-man: Tribal barbed-spear thrower | Proud warrior | hunter who names every spear after a rival he outran and still has spears left | bare-chested, ochre lines painted down his chest and arms, a fringed hide shoulder cape, a short hide breechclout on a woven belt, bead armbands, leather anklets, barefoot
-- *southerner-woman: Island club-throwing champion | Genki | champion of every beach games for six islands who throws her clubs like she is still competing | a woven pandanus-leaf crop top laced at the front, fully covering the bust, a bare midriff, a short swaying grass skirt of split hibiscus bark over fitted reef-blue shorts, a woven belt holding her clubs, a shark-tooth anklet, bare feet
-- *westerner-man: European gambling-den knife thrower | Bad boy | card-sharp who learned his trade in a far-eastern gambling house and settles every debt with knives | an emerald silk jacket in the Chinese cut with a mandarin collar and black frog buttons, mustard sleeve bands, a flat-crowned black hat, knife sheaths strapped to both forearms, tight black trousers, black cloth shoes
-- *westerner-woman: European grenadier | Klutz | grenadier who drops her spoon, her map and her hat on every march, and has never once dropped a lit grenade | a fitted red grenadier coat with white lace loops and blue cuffs, buttoned to the waist, its skirts falling over the hips of white breeches, a tall embroidered blue mitre cap, a white crossbelt with a grenade pouch, black gaiters to the knee
--  wolfkin-man: Wolfkin axe slinger | Swaggering showman | axe-thrower who hires the local drummers before every fight so he can walk in to a drumroll | a teal sleeveless vest hanging open, black leather straps crossing his furry chest and wrapped around his arms, a sand-colored sash knotted at the hip, fitted black pants whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, wrapped shins and sandals
--  wolfkin-woman: Wolfkin lusty knife-thrower | Shameless bookmaker | throws a knife into the tent-pole of whichever man she has claimed for the night, and the whole camp bets on whose pole is next | a cropped sunny-yellow bolero with teal sleeves over a white silk bandeau, short teal breeches, teal stockings with white tops, heeled yellow boots, a leather garter on her thigh holding spare knives
-
-**splash**
-
--  catkin-man: crouched on his heels as if on a riverbank, one throwing knife held ready by his ear, the other paw shading his eyes to spot a fish, a huge open-mouthed grin at the viewer
--  catkin-woman: a showgirl's ta-da on the toes of one foot, the other leg pointed behind, one arm flung high with three throwing knives fanned in the fingers, three more at her hip, a vain smile at the viewer
--  dragonkin-man: leaping sideways across the panel in a long running stride, one javelin cocked back by his ear ready to throw, the other arm pointing ahead, the quiver of javelins on his back, a cocky lopsided grin at the viewer
--  dragonkin-woman: standing hip-cocked with one boot crossed behind the other, one cut coin purse dangling from a claw beside her face, a poisoned chakram hooked on the other hand dripping green, a cruel playful grin at the viewer
-- *easterner-man: springing sideways across the panel off one foot, his body twisted, three throwing spikes fanned between the fingers of one hand drawn back by his ear, the other arm out for balance, a cold glare at the viewer
-- *easterner-woman: mid-spin on one bare foot, the sari swirling out, three throwing knives fanned in her raised right hand at head height, the knife bandolier across her hips, a faint unreadable smile at the viewer
--  elf-man: standing with one foot forward and his weight back, one red apple balanced on his own head, a throwing star held up between two fingers beside his cheek, a cocky grin at the viewer
--  elf-woman: standing with one hip popped and her feet apart, a steel chakram spinning on one raised finger, the other hand flashing a V-sign by her cheek, her trinkets swinging, a sly teasing smirk at the viewer
-- *northerner-man: a running double throw across the panel off one planted boot, both arms flung forward, the two throwing hammers spinning out ahead of him, the braids flying, shouting fiercely at the viewer
-- *northerner-woman: hip popped with her feet apart, juggling three throwing axes in a high arc above her open hands, one eye winking at the viewer, a cocky grin
--  orc-man: a big step forward on his front foot, one throwing axe just hurled from his raised arm and spinning across the panel, another axe ready in his other hand, an eager grin at the viewer
--  orc-woman: laughing at the viewer with one javelin laid across the back of her neck and both wrists hooked over it, her feet planted apart, the other javelins in the quiver on her back
-- *southerner-man: standing tall on wide-set bare feet, the bundle of short barbed spears held upright before him in both fists like a sheaf, chin raised, the hide cape flaring behind him, a fierce proud stare at the viewer
-- *southerner-woman: a pitcher's wind-up on one bare foot, the other knee raised high, one knobbed throwing club drawn back behind her head, the free arm pointing ahead, a huge beaming smile at the viewer
-- *westerner-man: one foot crossed behind the other, a winning hand of playing cards fanned in one hand, three throwing knives fanned between the fingers of the other, a showy smirk at the viewer
-- *westerner-woman: stumbling mid-stride across the panel on one boot, the tall mitre cap tipped askew, her left arm windmilling, one lit grenade held perfectly steady upright in her raised right hand, a flustered smile at the viewer
-- *wolfkin-man: striding in from the side with his chest out, both arms flung wide with a throwing axe in each fist, the sand-colored sash swinging, a cocky lopsided grin at the viewer as if to a drumroll
--  wolfkin-woman: hip cocked with her heeled boots crossed, the betting slate held up toward the viewer with the odds chalked on it, one slim throwing knife twirling in her other hand, a cocky hungry smirk
-
-**idle**
-
--  catkin-man: feet apart, weight on the back foot, one throwing knife held up by the blade beside his ear ready to throw, the other paw on the knife cord at his hip, grinning and chattering to the right
--  catkin-woman: standing with one foot pointed in front of the other like a dancer, three throwing knives fanned in her right hand at her hip, the left hand on her hip, a vain smile to the right
--  dragonkin-man: light on his feet with his weight on the back foot, one javelin held upright in his right hand with its butt by his sandal, the quiver of javelins on his back, a cocky grin right
--  dragonkin-woman: standing with her weight on the back foot, a poisoned chakram hooked on each index finger at her hips, dripping green, a sly grin to the right
-- *easterner-man: crouched slightly with his weight on the back foot, one throwing spike held low along his wrist, the other hand at the bandolier of spikes, a narrowed glare to the right
-- *easterner-woman: side-on to the right with her weight on her back foot, one throwing knife spinning on her right fingertip at chest height, her left hand on the knife bandolier at her hip, watchful
--  elf-man: weight on his back foot, one throwing star held up between two fingers beside his cheek, the other hand on the star belt, a cocky grin to the right
--  elf-woman: standing with one hip popped and her feet apart, one steel chakram spinning on a finger at her hip, the other chakrams hanging at her belt, a sly smirk to the right
-- *northerner-man: bouncing on his toes with his feet apart, one throwing hammer in each fist low at his thighs, leaning forward eagerly to the right
-- *northerner-woman: feet apart, bouncing on her toes, one throwing axe flipping end over end in her right hand at waist height, the rest of the axes on her belt
--  orc-man: bouncing on the balls of his feet, one throwing axe gripped in each fist at his hips, an eager grin to the right
--  orc-woman: a cocky wide stance, weight on her back foot, one javelin held upright at her right hip with its point up, the rest in the quiver on her back, the left arm loose, grinning right
-- *southerner-man: feet apart with his weight forward, one barbed spear held low by his right hip point-forward, the bundle of short spears upright in his left fist, a fierce stare to the right
-- *southerner-woman: bouncing on her bare toes with her feet apart, one knobbed club twirled in her right hand at her hip, her left fist pumped by her chin, grinning
-- *westerner-man: feet apart with his weight on the back foot, one throwing knife walking across the knuckles of his right hand at waist height, the left hand at the bandolier of knives, a smirk to the right
-- *westerner-woman: rocking on her heels with her feet apart, one round grenade held in her right hand at her hip with its fuse unlit, the smoldering slow-match in her left hand, a nervous apologetic smile to the right
--  wolfkin-man: swaggering with his feet apart, one throwing axe held upright against his shoulder by its short haft, the other thumb hooked in the sash, a cocky lopsided grin to the right
--  wolfkin-woman: standing with her hip cocked, the betting slate held at her hip in one hand, one slim throwing knife pointing down between two fingers of the other, a cocky smirk to the right
-
-**attack**
-
--  catkin-man: a sidearm throw to the right off his front foot, three throwing knives fanning out to the right with little spin lines, ending inside the box, the knife cord at his hips, shouting
--  catkin-woman: blindfolded and side-on, her throwing arm whipped out to the right, three throwing knives flying out in a spreading fan and ending inside the box, a smug smile
--  dragonkin-man: a full-stride throw to the right, his right arm whipped through, the javelin flying level out to the right and ending inside the box, his back leg kicked up behind, the quiver of javelins on his back
--  dragonkin-woman: a whipping sidearm throw to the right, one chakram spinning out to the right on a green arc with a second close behind it, both ending inside the box
-- *easterner-man: a flat whipping sidearm throw to the right off his front foot, four throwing spikes streaking out in a tight line to full reach
-- *easterner-woman: on the left, stepping through with her right arm whipped forward, three throwing knives flying out level to the right in a spread, ending inside the box, the knife bandolier at her hips
--  elf-man: a whipping sidearm throw to the right, three throwing stars streaking out in a spreading fan with lime-green trails, all ending inside the box, his back heel lifted
--  elf-woman: a backhand throw to the right, one steel chakram spinning out at full reach with a bright teal ring trail ending inside the box, her trinkets and bangles flying
-- *northerner-man: a double overarm throw to the right off a hard front step, both throwing hammers spinning out level side by side to the right end of the box
-- *northerner-woman: a spinning throw: twirling once on her front foot, two throwing axes flung out to the right one after the other, tumbling end over end across the box
--  orc-man: a big overarm throw to the right off his front foot, two throwing axes spinning out one behind the other and ending inside the box, his throwing arm following through
--  orc-woman: a full javelin throw to the right, her front leg braced, the arm whipped through, one javelin flying out level with a speed trail and ending inside the box
-- *southerner-man: a long running throw to the right off his front bare foot, one barbed spear flying level out of his hand to the right edge of the box, the bundle of short spears in his other fist
-- *southerner-woman: a sidearm skimming throw to the right, one knobbed club spinning out level end over end and ending inside the box, the throwing arm at full reach, the back heel kicked up
-- *westerner-man: a fast crossbody backhand flick to the right, three throwing knives spinning out level one after another in a row and ending inside the box, the jacket tails snapping
-- *westerner-woman: a low underarm bowling throw, one leg sliding forward, the lit grenade rolling and bouncing along the ground to the right and bursting in a ball of orange fire at the far end of the box
--  wolfkin-man: a long throwing step to the right, the right arm whipped forward, one throwing axe spinning out to the right with a whirl trail and ending inside the box
--  wolfkin-woman: a whipping throw to the right, her arm snapped out at full reach, one throwing knife after another flying in a fan of three to the right with silver streaks, ending inside the box
-
-**serious**
-
--  catkin-man: feet apart and side-on, one throwing knife held out at arm's length by the handle, sighting the foe along its blade, the other paw on the knife cord, the grin gone
--  catkin-woman: feet apart and side-on, three knives fanned between her fingers at chest height, the other hand forward palm out, a cold focused stare to the right, the smile gone
--  dragonkin-man: a sprinter's crouch on the balls of his feet, one hand on the ground, one javelin gripped upright in the other, the quiver of javelins on his back, eyes locked right
--  dragonkin-woman: feet apart, one chakram raised before her face, peering at the foe through its ring with one eye, the other hand on the ring of chakrams at her hip, the grin gone sharp
-- *easterner-man: low on one knee, one hand flat on the ground, a throwing spike in the other hand by his cheek, the shaggy hair hiding one eye, glaring right
-- *easterner-woman: a low crouch on the balls of her feet, one throwing knife in each hand held at chest height, the smile gone, eyes narrowed to the right
--  elf-man: crouched on the balls of his feet, one hand flat on the ground, one throwing star held flat between two fingers by his cheek, the grin gone, eyes narrowed to the right
--  elf-woman: feet apart, a steel chakram in each hand crossed low at her hips, ready to throw, the smirk gone, eyes narrowed to the right
-- *northerner-man: feet planted wide, both throwing hammers gripped at his hips, the chin down, the brows down hard, the nostrils flared, glaring right
-- *northerner-woman: feet apart, one throwing axe held up at eye level, squinting past its edge to the right, the cocky grin gone thin
--  orc-man: feet planted apart, a throwing axe in each fist, knocking their heads together once at chest height, a focused frown to the right
--  orc-woman: feet apart and side-on, one javelin held upright before her face, eyes narrowed along its point to the right, the grin gone
-- *southerner-man: a low hunter's crouch on the balls of his bare feet, one barbed spear poised point-forward by his cheek, the bundle of short spears in his other fist, eyes locked to the right
-- *southerner-woman: feet planted, one club held upright before her face as she sights past it to the right, the other hand on the belt of clubs, the smile gone, eyes narrowed right
-- *westerner-man: feet apart, settling the flat-crowned hat low with one finger, one throwing knife pinched in the other hand, the bandolier of knives across his chest, a cold aim to the right
-- *westerner-woman: feet planted apart, the fuse of one grenade held to the glowing slow-match at her chest, both hands perfectly steady, the eyes hard and calm to the right
--  wolfkin-man: feet apart, one throwing axe tossed spinning from his palm and caught by the haft beside his cheek, eyes never leaving the right, the cocky grin gone cold
--  wolfkin-woman: feet apart, one slim throwing knife held flat against her lips, the betting slate at her hip, the smirk gone cold, eyes narrowed to the right
-
-**victory**
-
--  catkin-man: feet apart, holding up one throwing knife with a tiny river fish wriggling on its point at chest height, laughing, the knife cord at his hips
--  catkin-woman: a deep stage bow on one pointed foot, one arm swept out low to the side with three knives fanned, the other hand on her chest, eyes on the right
--  dragonkin-man: feet crossed, leaning on one javelin planted upright beside him, a cheeky wink and a finger gun pointed to the right, the quiver of javelins on his back
--  dragonkin-woman: standing on one foot with the other heel kicked up behind her, catching the returning chakram on one finger, a cheeky wink
-- *easterner-man: standing with his feet apart and his arms folded, the bandolier of spikes across his chest, one throwing spike twirled in his fingers, a scornful sniff to the right
-- *easterner-woman: standing with one hip cocked and her ankles crossed, one throwing knife twirling in her right hand at chest height, one finger of her left hand laid to her lips
--  elf-man: feet apart, one hand cupped to his ear for applause, the other on his hip with a throwing star between two fingers, a cocky grin
--  elf-woman: a little twirl on the toes of one sandal, arms out at shoulder height with a chakram in each hand, her trinkets jingling, a sly smirk
-- *northerner-man: jogging in place with his feet apart, both throwing hammers back in his fists, already looking right for the next fight, grinning
-- *northerner-woman: a showman's ta-da with her feet apart, both arms flung out to the sides at shoulder height with one throwing axe in each hand, a big winking grin
--  orc-man: feet apart, shading his eyes to peer right where his axe landed, the other fist clenched round a throwing axe in a little 'yes', an eager tusky grin
--  orc-woman: standing with one hand on her hip and her feet apart, one javelin held upright at her side with its butt by her boot, a cocky wink
-- *southerner-man: standing with his bare feet apart, the bundle of short spears in his left fist, pointing one spear to the right and calling out a rival's name, a fierce grin
-- *southerner-woman: standing with her bare feet apart, both arms flung open wide at chest height for a hug, the clubs at her belt, a huge beaming smile
-- *westerner-man: standing with his feet together, holding up one playing card between two fingers at his cheek, a throwing knife in the other hand, the rest of the knives in the bandolier, a showy smirk
-- *westerner-woman: standing with her feet together, saluting with one hand at the mitre cap, one grenade hooked at her belt, a beaming, relieved smile on her sooty face
--  wolfkin-man: feet apart, both thumbs pointed at his own chest, chin up, a cocky lopsided grin, the throwing axes on his belt
--  wolfkin-woman: standing with her hip cocked and her feet apart, chalking a fat tally onto the betting slate at her hip, one slim throwing knife clenched crosswise in her teeth, a cocky smirk
-
-**leisure**
-
--  catkin-man: sitting with his knees drawn up, a short cane fishing rod held upright in both paws, the line hanging, chattering away to himself, the knife cord at his hips
--  catkin-woman: standing with her feet apart, the bandolier of knives across her chest, balancing one throwing knife point-down on her fingertip, eyes crossed in focus
--  dragonkin-man: standing with his feet apart, holding open his own torn ban notice from the imperial games in both hands, grinning proudly, the quiver of javelins on his back
--  dragonkin-woman: standing with her ankles crossed, the ring of chakrams at her hip, tipping one stolen coin purse out into her palm with a cruel little giggle
-- *easterner-man: sitting on the ground with one leg stretched out, the bandolier of spikes across his chest, tearing one old cloth clan crest into strips, a bitter scowl
-- *easterner-woman: standing with one ankle crossed, the knife bandolier at her hips, painting her nails red with one small brush, admiring them
--  elf-man: standing with his ankles crossed, tossing one apple up to head height and catching it on the point of a throwing star, grinning
--  elf-woman: standing with her feet together, the chakrams at her belt, holding one new sparkly bracelet up at eye level to admire it, squealing with delight
-- *northerner-man: standing on one foot with the other boot hooked behind his knee, both throwing hammers hanging in his belt loops, re-braiding one of his ice-blond braids with both hands, impatient
-- *northerner-woman: standing with her feet apart, the belt of throwing axes at her hips, balancing one throwing axe upright on one fingertip at chest height, biting her lip
--  orc-man: standing with his feet apart, the bandolier across his chest, polishing one throwing axe on his sash and admiring his reflection in the blade
--  orc-woman: standing with her feet apart, the javelin quiver on her back, tossing one big boar tusk trophy up at head height and catching it, grinning
-- *southerner-man: crouched on his bare heels, the bundle of short spears leaning against his shoulder, painting one fresh ochre line down his arm with two fingers from a small shell of paint
-- *southerner-woman: standing on her bare feet with her heels together, the clubs at her belt, holding up one shell medal on its cord at eye level, beaming at it
-- *westerner-man: standing with one foot crossed behind the other, the knives in their bandolier, making one coin vanish and reappear between his fingers at chest height, a sly smile
-- *westerner-woman: standing with her feet apart, the grenade pouch at her hip, squinting at one big folded map held upside down in both hands, a puzzled frown
--  wolfkin-man: sitting cross-legged facing right, tapping out his own drumroll on one small hand drum on his knee, head bobbing, the axe belt round his hips
--  wolfkin-woman: standing with her feet apart, the knife bandolier across her chest, leafing through one little black book of names, crossing one out with a grin
-
-**rest**
-
--  catkin-man: crouched in a deep squat with his knees wide, the knife cord at his hips, eating noodles from one bowl held at his chin with chopsticks (A: a big tangle of noodles lifted to his mouth; B: slurping, cheeks full and happy)
--  catkin-woman: sitting sideways with her legs folded, the knives tucked in the bandolier across her chest, massaging one aching wrist (A: pressing her thumb into the wrist, wincing; B: shaking the hand out, a tired, private smile)
--  dragonkin-man: sitting with one knee up, popping olives from a small paper cone, the quiver of javelins on his back (A: an olive tossed up from his claw; B: the olive caught in his jaws, chewing smugly)
--  dragonkin-woman: sitting on the ground hugging her knees, her chin resting on them, the ring of chakrams at her hip (A: eyes half-lidded, a sly little hum; B: a big lazy yawn, one fang showing)
-- *easterner-man: sitting with his knees drawn up and his arms round them, the bandolier of spikes at his chest, his chin on his knees (A: eyes half closed, a slow breath; B: one eye opened, a sour glare)
-- *easterner-woman: sitting with her legs folded to one side, the knife bandolier at her hips, one bunch of grapes held up (A: one grape bitten off the bunch; B: chewing slowly, a faint smile)
--  elf-man: sitting with his knees drawn up, the star belt at his hip, his face hidden in his folded forearms after being praised (A: face hidden in his arms, ears red; B: peeking up over his arms, a flustered grin)
--  elf-woman: squatting deep on her heels with her knees apart, the chakrams on her belt, chewing gum, her elbows on her knees (A: chewing, eyes half-lidded; B: blowing one big pink bubble)
-- *northerner-man: sitting on his heels with his knees apart, both throwing hammers in his belt loops, rolling his huge shoulders, catching his breath (A: rolling his shoulders, panting; B: a big breath out, grinning, already eager)
-- *northerner-woman: sitting with her legs folded to one side, the belt of throwing axes at her hips, fanning her face with one hand (A: fanning fast, cheeks red; B: the hand dropped, a happy puff of breath)
--  orc-man: kneeling on one knee, the bowl of stew propped on his raised knee, eating from it with a wooden spoon, the bandolier of axes across his chest (A: the spoon to his mouth; B: slurping, eyes closed happily)
--  orc-woman: kneeling on one knee with a forearm resting on it, the javelin quiver laid beside her, rolling her throwing shoulder in slow circles (A: shoulder rolled back, eyes shut; B: a cocky grin to the right)
-- *southerner-man: sitting on the ground with his legs stretched out straight, leaning back on both hands, the bundle of short spears laid across his thighs, panting after a long run (A: panting, the head tipped back; B: the head lifted, a proud smile)
-- *southerner-woman: sitting on the ground with her legs folded to one side, the clubs at her belt, one big slice of watermelon in both hands (A: a big bite taken from the watermelon; B: a seed spat out to the right with a laugh)
-- *westerner-man: sitting on the ground with one knee up, the knives in their bandolier across his chest, sipping tea from one small handleless cup (A: a small sip from the cup; B: the cup lowered, a long satisfied breath)
-- *westerner-woman: sitting on the ground with her knees drawn up, the grenade pouch at her hip, one tin bowl of porridge balanced on her knees and a spoon in her hand (A: the spoon lifted toward her mouth; B: the spoon dropped back into the bowl with a splash, a sheepish smile)
--  wolfkin-man: sitting leaned back on both paws, knees up and boots planted wide apart, the axe belt round his hips, his head tipped back lazily (A: a huge yawn showing the gold fang; B: the muzzle shut, eyes half-lidded)
--  wolfkin-woman: sitting on her heels with her knees apart, the knife bandolier across her chest, one leather wineskin in her hand (A: a long swig, head tipped back; B: wiping her mouth with the back of her hand, a hungry smirk)
-
-**work**
-
--  catkin-man: [Cooking] crouched on his heels, turning one fish on a stick over a small campfire at his feet, a throwing knife tucked in the cord at his hip (A: the fish held over the flames; B: the fish turned and sniffed, a happy grin)
--  catkin-woman: [Artistry] rising on the toes of one boot in a dancer's spin, three throwing knives fanned in one hand at shoulder height, the other knives in the bandolier across her chest, a vain smile (A: mid-spin on her toes, the knives fanned out wide; B: landing in a dancer's pose, the knives flashed at her hip, a vain smile)
--  dragonkin-man: [Athletics] standing with his feet apart, stacking split firewood on one small knee-high woodpile right in front of his boots, the quiver of javelins on his back (A: bent at the knees, an armful of split logs scooped up beside the small woodpile; B: standing, the armful laid on top of the small woodpile, a pleased nod)
--  dragonkin-woman: [Roguery] standing with her weight on her back foot, the ring of chakrams at her hip, holding one deck of cards fanned out to the right for a guest to pick from, a playful fanged grin (A: the fanned deck of cards held out to the right; B: one card flipped face up from the fanned deck, a wink)
-- *easterner-man: [Roguery] standing stiffly with his feet together, the bandolier of spikes at his chest, holding out one lacquered tray of sweets in a curt court bow, a sour scowl (A: the tray held out at chest height, a stiff bow; B: straightening up, the tray still out, a sullen glare)
-- *easterner-woman: [Artistry] dancing on her toes, the knife bandolier at her hips, one tambourine in her right hand (A: the tambourine raised at head height, one foot lifted; B: the tambourine struck against her hip, both feet down)
--  elf-man: [Artistry] standing with his feet apart, the star belt at his hip, juggling three throwing stars for the room, a cocky grin (A: crouched low on bent knees, the three throwing stars tossed in a tight arc at chest height between his hands; B: standing tall on one foot, the three throwing stars caught fanned in one hand beside his face, the other hand on his hip, a cocky grin)
--  elf-woman: [Crafting] sitting on her heels, the chakrams on her belt, rubbing oil into one carved wooden bowl in her lap with a cloth until it gleams, chattering (A: the cloth swirled round inside the bowl; B: the bowl held up to the light, gleaming, a delighted squeal)
-- *northerner-man: [Mining] standing with his feet apart over one small basket at his feet, both throwing hammers in his belt loops, tossing chunks of ore into it from his palm like a game (A: one chunk of ore tossed from his palm toward the small basket at his feet; B: the chunk of ore dropping into the small basket at his feet, a fist pump at his hip)
-- *northerner-woman: [Artistry] standing with the belt of throwing axes at her hips, stamping a lively folk dance for the room, both hands on her hips, laughing (A: the left boot stamped down, the right heel lifted; B: the right boot stamped down, the left heel lifted, the ponytail swinging)
--  orc-man: [Athletics] kneeling on one knee at a low chopping block, splitting kindling with one throwing axe, the rest in the bandolier across his chest (A: the throwing axe raised to chest height, one stick set on the block; B: the throwing axe chopped down, the stick split, an eager grin)
--  orc-woman: [Survival] standing with her feet apart, the javelin quiver on her back, one javelin planted upright beside her with a fresh hare speared on its tip, taking the hare off, a cocky grin (A: reaching up, her hand gripping the hare on the tip of the javelin planted upright beside her; B: the hare pulled off and held up by the ears at chest height, the javelin still planted upright beside her, a cocky grin)
-- *southerner-man: [Survival] kneeling on one knee, the bundle of short spears slung on his back, setting one small snare loop on a short stake before his knee (A: the snare loop held open over the short stake; B: the snare loop pegged down on the short stake, tugged to test it)
-- *southerner-woman: [Athletics] standing with her bare feet apart, the clubs at her belt, sweeping the yard with one palm-frond broom held in both hands, one small heap of leaves at her feet (A: the palm-frond broom swept to the left, the small heap of leaves at her feet; B: the palm-frond broom swept to the right, pushing the small heap of leaves along at her feet)
-- *westerner-man: [Roguery] standing with his feet together at the salon, the knives in their bandolier, dealing cards off one deck in his left hand toward the right with flicks of his right (A: one card flicked off the deck toward the right; B: the next card pinched off the deck, a showy smirk)
-- *westerner-woman: [Crafting] standing with her feet apart, the grenade pouch at her hip, twisting three strands of hemp into one short rope between her hands, frowning hard in focus (A: the three hemp strands twisted tight between her hands; B: the finished rope pulled taut at chest height, a proud little smile)
--  wolfkin-man: [Artistry] standing with his feet apart, the other throwing axes on his belt, balancing one throwing axe upright by its haft on a fingertip at chest height, his free paw flourished out, a smug grin (A: the axe wobbling on his fingertip, eyes on it; B: flicked up and caught by the haft, a smug bow of the head)
--  wolfkin-woman: [Roguery] standing with her feet apart, the knife bandolier across her chest, chalking new odds on the betting slate held up in one hand (A: the chalk tapping the slate, thinking; B: scrawling the new odds, a cocky smirk)
-
-## firearm
-
-**who** (name | persona | twist | clothes)
-
--  catkin-man: Catkin lion hand-cannoneer | Grandstanding gunner | gunner who gives a full spoken toast to the enemy's mother before every shot | a sleeveless artillery-blue gunner's jacket with brass-buttoned flaps hanging open over his bare furry lion chest, his mane spilling over the collar, a black powder bandolier, fitted black breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, cuffed boots
--  catkin-woman: Catkin hand-cannon gunner | Hot-blooded gunner | loudmouth gunner who names every shot after an ex | a fitted soot-black powder-guild gunner's tunic with lemon-yellow piping and brass buttons, buttoned snug over her bust, a lemon-yellow sash, tight black breeches, tall boots, a powder flask on a cord
--  dragonkin-man: Dragonkin powder-gunner | Hot-blooded hero | gunner who promised his dying sergeant he would hold the bridge, and still runs to every bridge first | a fitted buff leather coat buttoned to the collar, sleeveless to bare his scaled arms, a powder bandolier, tight buff breeches under the buff coat's stiff leather skirts, the skirts full at the front, tall cavalry boots
--  dragonkin-woman: Dragonkin musketeer captain | Kuudere captain | cool musketeer captain who stands in the open to reload, untouched, and calls it simple arithmetic | a skin-tight cadet-blue leather riding suit, a short open musketeer's cape with a silver cross, a wide plumed hat set between her horns, a red sash, tall cuffed boots
-- *easterner-man: Japanese ashigaru matchlock gunner | Deadpan gunner | matchlock gunner who reloads before the smoke clears and never once looks to see if he hit | a black-lacquered ashigaru cuirass over a short rust-orange jacket, a conical black jingasa hat, fitted rust-orange trousers bound at the shin, straw sandals
-- *easterner-woman: Japanese castle-wall gunner | Kuudere wall-gunner | castle-wall gunner who lays a gun longer than she is tall in its forked rest and drops a rider at five hundred paces without a word | a deep-indigo-lacquered lamellar cuirass laced with cream silk cord over a short white kimono cut at mid-thigh with fitted indigo shorts beneath, indigo lacquered shoulder plates, bare arms with indigo wrist guards, lacquered shin guards, white tabi and straw sandals, a long white headband
--  elf-man: Elf cuirassier pistoleer | Bad boy | highborn wastrel who duels with flintlocks because swords bore him | an engraved silver half-cuirass over a powder-blue silk shirt with billowing sleeves, a black sash knotted at the hip, its heavy ends hanging over the front, full at the front, tight black breeches, tall black cavalry boots
--  elf-woman: Elf rifle sharpshooter | Tsundere sharpshooter | sharpshooter who calls the captain an idiot after every order, then makes the impossible shot he asked for | a rifle-green gamekeeper's livery coat with silver buttons, worn loose and open at the collar, a buff leather shot-belt, buff breeches, tall black boots, a green felt hat with a silver feather
-- *northerner-man: Slavic strelets sharpshooter | Stoic warrior | strelets musketeer who has stood in the same front rank for twenty winters and fires exactly one shot per attacker | a long raspberry-red strelets kaftan buttoned from throat to knee, a fur-trimmed red cap, a bandolier of wooden powder flasks, a mustard-yellow sash, yellow leather boots
-- *northerner-woman: Slavic winged-hussar pistoleer | Onee-san | hussar colonel who empties both pistols before she draws her sabre and toasts every charge with the enemy's own wine | a fitted crimson hussar zupan coat with gold frogging, unbuttoned in a deep V over a white shirt, a leopard-pelt cape at one shoulder, a short backplate carrying two short arcs of white feathers that rise only a hand above her shoulders, a gold sash, fitted breeches, yellow riding boots
--  orc-man: Orc blunderbuss corsair | Rogue corsair | boisterous corsair who names every blunderbuss shot after an ex | bare-chested under a crossed leather pistol harness holding three brace of pistols, loose white sailor's pantaloons cut off at the knee, full at the front, a red headscarf, gold hoop earrings, barefoot
--  orc-woman: Orc blunderbuss quartermaster | Pirate delinquent | mutineer quartermaster who keeps a blunderbuss for "negotiations" | a battered steel cuirass buckled over a loose white shirt open at the throat, a peach sash, tight black breeches, tall cuffed boots, a battered bicorne
-- *southerner-man: Desert bounty-rider musketeer | Golden himbo | bounty rider who forgets to load half the time and clubs his marks with the stock instead | a short orc-forged leather jerkin plated with iron, hanging open over his bare chest, a tusk-trophy chain across it, iron arm guards, a striped silk sash wound flat at the waist with nothing hanging from it, fitted white cotton trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, curled leather boots
-- *southerner-woman: Desert jezail sniper | Mysterious | dune sniper who carries a jezail older than anyone can date and shoots it as if she remembers the war it was built for | a long indigo desert robe worn open over a fitted sand-coloured halter bodice fully covering the bust and a bare midriff, a wide red sash, loose split riding trousers, a loose indigo headwrap with the tail hanging at one side, soft leather boots
-- *westerner-man: European desert-deserter musketeer | Heartless sellsword | deserter who sells his musket to whichever army pays first, and kept none of their coats, only a desert sash | bare-chested and powder-blackened, a crossed powder-horn bandolier over his chest, a red desert sash wound flat at the waist with its ends tucked in, a white desert head-cloth, fitted grey breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, cuffed boots
-- *westerner-woman: European marine lieutenant | Ojou-sama | admiral's daughter who commands the flagship's marines and has never once got her white breeches dirty | a short fitted navy-blue marine jacket with rose-pink lapels and gold buttons, snug at the waist, a white waistcoat, a white crossbelt, loose white sailcloth trousers, black buckled shoes, a black bicorne worn crosswise
--  wolfkin-man: Wolfkin grenadier | Rowdy bad boy | rowdy grenadier who lights his fuses off his own pipe and grins at the bang | a blue grenadier's coat with red facings hanging open over his huge furry chest, its long skirts hanging down at his sides, a tall mitre cap between his ears, a bandolier of grenadoes, baggy white canvas trousers gathered at the knee, loose and full at the front, a short white buff-leather apron hanging from his belt over the front, black gaiters
--  wolfkin-woman: Wolfkin grenadier | Stoic veteran | veteran musketeer who reloads in the rain without a word and never wastes a volley | a fitted grey-green regimental coat with yellow facings and brass buttons, buttoned snug over her bust, white crossbelts, tight white breeches, black gaiters, a tall grenadier cap set between her wolf ears
-
-**splash**
-
-- *catkin-man: a deep side stance, back leg straight, the short brass hand cannon braced against his side under one arm and firing to the side in a flare of smoke, mane flared, a roaring grin at the viewer
--  catkin-woman: sitting on the brass hand cannon laid on its side, one boot crossed over her knee, an elbow on that knee and the powder flask swinging from her fingers, laughing wildly at the viewer
--  dragonkin-man: a wide stance, both arms flung out to the sides firing a wheellock pistol each way in bursts of flame and smoke, the hand cannon slung on his back, a reckless grin at the viewer
--  dragonkin-woman: standing tall with her feet apart, the wheel-lock musket upright before her, calmly driving the ramrod down its barrel, the pistol tucked in her sash, smoke drifting past, one brow lifted at the viewer
-- *easterner-man: kneeling on one knee, the long matchlock levelled and firing to the side in a burst of white smoke, his face already turned away from the shot toward the viewer with a bored look
-- *easterner-woman: standing side-on with her feet set wide, the very long matchlock laid in the forked gun rest and fired along the panel's diagonal in a plume of smoke, one calm eye turned to the viewer over the stock
--  elf-man: weight on his back foot and hip cocked, blowing the smoke off one silver flintlock pistol held at his lips, the other pistol dangling from a finger by its trigger guard, a reckless grin at the viewer
--  elf-woman: one boot forward, one accusing finger jabbed out to the side as if at the captain, the long rifled musket cradled upright in her other arm, her face turned to the viewer with a prickly frown and a faint blush
-- *northerner-man: boots apart, the berdysh planted upright before him with the long matchlock musket laid in its crescent blade and aimed across the panel, his face turned to the viewer in a narrow steady squint
-- *northerner-woman: standing with her weight on one hip, one wheel-lock pistol raised muzzle-up beside her cheek, the other hand lifting one silver goblet of wine toward the viewer in a toast, a knowing half-smile, the feather wings arcing behind her
--  orc-man: one bare foot forward, the brass blunderbuss propped upright on his shoulder with its flared muzzle high past his head, one hand on the grip, the other hooked in the pistol harness, a roguish tusky wink at the viewer
--  orc-woman: leaning back on one hip with her feet apart, the blunderbuss propped muzzle-up on her hip, her other thumb jabbed at its brass muzzle as her negotiator, a crooked grin at the viewer
-- *southerner-man: both boots set wide, the long musket held up beside him in one fist by the barrel with its silver-inlaid stock high, his other hand scratching his beard in confusion, a big cheerful grin at the viewer
-- *southerner-woman: kneeling on one knee, the very long jezail standing upright beside her and taller than she is, her cheek leaned against its barrel, the open robe and headwrap tail streaming sideways in the wind, an unreadable gaze at the viewer
-- *westerner-man: leaning back with his feet planted apart, the long musket held upright at his side in the crook of one arm, biting the end off one paper cartridge, a lazy lopsided smirk at the viewer
-- *westerner-woman: striding sideways across the panel at the head of a charge, the long sea-service musket thrust forward along the panel's diagonal with its bayonet leading, her other arm flung back, the ponytail flying, a haughty smile at the viewer
--  wolfkin-man: a big overhand lob on a striding front foot, the lit grenado flying off his raised paw trailing fuse sparks, the long flintlock musket low in his other paw, a cocky fanged grin round the pipe at the viewer
--  wolfkin-woman: feet a stride apart and standing tall, the long musket held diagonally across her hips in both hands, the bayonet angled down toward her front boot, the coat tails swinging, a calm level stare at the viewer
-
-**idle**
-
--  catkin-man: feet planted wide, the brass hand cannon hugged upright against his chest with the muzzle up, the smouldering match cord in his other paw, a toothy grin to the right
--  catkin-woman: feet planted wide, the brass hand cannon propped muzzle-up on her hip by its breech, the powder flask swinging from its cord in her other hand, a brash grin to the right
--  dragonkin-man: feet apart, a wheellock pistol in each fist pointing down along his thighs, the hand cannon slung on his back, an eager grin to the right
--  dragonkin-woman: weight back on one hip, ankles crossed, the musket upright with its butt by her right boot, her hand resting on its muzzle, the pistol in her sash, a cool look to the right
-- *easterner-man: feet apart, the long matchlock held muzzle-down along his right leg by the stock, the smouldering match cord coiled round his left wrist, a bored look to the right
-- *easterner-woman: standing with her sandals apart, the very long matchlock held upright at her right side by its stock, the forked gun rest held upright in her left hand like a walking staff
--  elf-man: feet apart, one flintlock pistol in his right hand pointing down along his thigh, the left hand resting on the second pistol tucked in his sash, a cocky grin to the right
--  elf-woman: standing with her feet apart and her chin up, the long musket slung on her back by its strap with the muzzle up behind her shoulder, one hand on the sling, a prickly frown to the right
-- *northerner-man: feet apart, the berdysh planted upright at his left side in his left fist, the long matchlock musket slung upright on his back, his right hand on the bandolier, a steady squint right
-- *northerner-woman: feet apart, one wheel-lock pistol in her right hand pointing down along her thigh, her left hand resting on the second pistol in her gold sash
--  orc-man: bare feet apart, the brass blunderbuss hanging muzzle-down from one hand along his thigh, the other hand resting on a pistol in his harness, a roguish grin to the right
--  orc-woman: standing with her feet apart, the blunderbuss resting muzzle-down against her boot under one hand on its grip, the other hand on her hip, a crooked grin to the right
-- *southerner-man: feet apart, the long musket held upright at his side by the barrel, its stock up by his head like a club, a big cheerful grin to the right
-- *southerner-woman: feet apart, the jezail held upright at her right side with its butt by her boot and the long barrel rising past her headwrap, her left hand loose at the sash, eyes on the right
-- *westerner-man: feet apart, the musket held upright against his right shoulder with its butt in his right palm at the hip, the left thumb hooked in his sash by a pistol, a lazy smirk to the right
-- *westerner-woman: standing with her heels together and her back straight, the musket held upright at her right side by the barrel, its butt by her shoe, her left hand on her hip, chin raised to the right
--  wolfkin-man: feet apart, facing right, the long musket held upright at his right side with the butt by his boot, a lit grenado in his left paw at hip height, the pipe in his fangs
--  wolfkin-woman: standing with her feet apart, the musket carried at the trail in her right hand at the hip, slanted with the bayonet forward and down, the left arm loose, a cool look to the right
-
-**attack**
-
--  catkin-man: braced on wide feet on the left, the hand cannon on his hip fired level to the right, a big flare of fire and a rolling smoke ball ending inside the box, his body rocking back
--  catkin-woman: braced on wide feet, the brass hand cannon fired level from her hip to the right, a huge flare-mouthed blast of fire and a ball of smoke ending inside the box, rocking back laughing
--  dragonkin-man: feet planted on the left, both arms thrust out to the right, the two wheellock pistols firing together in twin flashes and a long plume of smoke and fire ending inside the box, the hand cannon on his back
--  dragonkin-woman: standing side-on, the musket shouldered and fired level to the right, her cheek on the stock, a flash at the lock and a long plume of smoke ending inside the box, the pistol in her sash
-- *easterner-man: side-on on the left with his feet apart, the long matchlock fired level to the right from the cheek, a big white smoke cloud, the shot streaking out, his eyes already elsewhere
-- *easterner-woman: standing side-on on the left with her feet planted wide, the very long matchlock laid level in the forked gun rest and fired to the right, a long flash and a thick plume of smoke ending inside the box
--  elf-man: his arm thrust straight out to the right, the flintlock pistol firing with a flash at the pan and a burst of fire and white smoke ending inside the box, his back heel lifting
--  elf-woman: kneeling on one knee on the left, the musket shouldered and fired level to the right, cheek on the stock, a flash at the pan and a long plume of white smoke ending inside the box
-- *northerner-man: side-on on the left with his feet apart, the berdysh planted before him, the long musket rested in its crescent blade and fired level to the right, a smoke plume to the right end of the box
-- *northerner-woman: standing on the left with her feet apart, one wheel-lock pistol fired level to the right at full reach with a flash and a long puff of smoke, the second pistol held back at her hip
--  orc-man: braced on the left in a wide stance, the brass blunderbuss fired level to the right from the hip, a big flared blast of shot and a smoke ball ending inside the box, rocking back on his rear foot
--  orc-woman: braced on wide feet, the blunderbuss fired from the hip to the right, a big flare of fire and a cone of shot and smoke ending inside the box, rocking back on her rear foot
-- *southerner-man: a huge stepping swing to the right, the long musket gripped by the barrel and swung like a club in a level arc, the silver-inlaid stock at full reach ending inside the box
-- *southerner-woman: kneeling on one knee on the left, the very long jezail fired level to the right, the curved stock at her cheek, a long plume of smoke and the shot ending inside the box
-- *westerner-man: a shot from the hip: braced on the left with his feet wide, the musket fired level to the right from his hip, a burst of powder smoke and a muzzle flash at the end of the box
-- *westerner-woman: after the volley, a long bayonet lunge to the right, the musket driven out level at full reach in both hands, a wisp of smoke trailing from its muzzle, the bayonet point ending inside the box
--  wolfkin-man: a long throwing step to the right, the lit grenado lobbed out to the right in a low arc and bursting in a ball of fire and smoke inside the box, the musket upright in his other paw
--  wolfkin-woman: kneeling on one knee on the left, the musket shouldered and fired level to the right, a flash at the pan and a long plume of white smoke ending inside the box
-
-**serious**
-
--  catkin-man: feet planted, the hand cannon hugged upright against his chest, the smouldering match cord held to the touch-hole, a low glare to the right from under his mane
--  catkin-woman: feet planted wide, the brass hand cannon braced low at her hip with its muzzle angled up toward the right, ears pinned back, eyes narrowed along the barrel
--  dragonkin-man: feet planted, both pistols crossed at the wrists before his chest with the muzzles up beside his jaw, the hand cannon on his back, a hard fiery stare right
--  dragonkin-woman: standing with her feet apart, the pistol drawn and held muzzle-up beside her cheek, the musket grounded upright in her other hand, a cool sidelong stare to the right
-- *easterner-man: feet apart, the long matchlock held muzzle-up at a slant before his chest, the match cord clamped and smoking, the bored eyes gone sharp under the hat brim
-- *easterner-woman: kneeling on one knee, the very long matchlock held upright before her in both hands, the forked gun rest leaning against her shoulder, one eye shut, a cold stare to the right
--  elf-man: feet planted, one pistol held muzzle-up beside his cheek with a thumb pulling back the hammer, the other hand on the second pistol, a sidelong stare to the right
--  elf-woman: side-on with her feet planted, the musket held upright before her in both hands with the slim bayonet fixed beside her face, a cold amber glare to the right
-- *northerner-man: at attention in the front rank with his heels together, the long musket upright at his right side and the berdysh upright at his left, the eyes fixed dead ahead to the right
-- *northerner-woman: feet apart, tipping powder from a small flask into one pistol's pan, the second pistol tucked in her sash, her eyes on the right
--  orc-man: feet planted wide, the brass blunderbuss hugged upright against his chest, the other hand drawing a pistol from the harness, a hard stare to the right
--  orc-woman: feet planted apart, the blunderbuss held low at her hip and swung toward the right, its flared muzzle angled down, one brow up, the grin gone hard
-- *southerner-man: feet planted wide, the long musket held upright before him in both fists by the barrel, the grin gone, a hard squint to the right
-- *southerner-woman: side-on with her feet apart, the jezail upright before her in both hands, the headwrap tail pulled up over her nose, only the cold amber eyes showing to the right
-- *westerner-man: feet apart, the musket held upright before him, priming its pan with a pinch of powder from the horn, a cold squint to the right
-- *westerner-woman: standing with her feet apart, the musket upright before her, ramming a charge down its barrel with the ramrod, the cool blue eyes hard to the right
--  wolfkin-man: feet planted, the musket upright at his side in one paw, a grenado held to the pipe in his fangs, the fuse sputtering an inch from the shell, a hard grin, eyes narrowed right
--  wolfkin-woman: feet planted, the musket's butt grounded by her right boot and the barrel slanted away from her, driving a short ramrod down the barrel with one hand, dark eyes narrowed to the right
-
-**victory**
-
--  catkin-man: feet apart, one paw on his heart, the other raising the hand cannon muzzle-up at shoulder height in a toast, mouth open in a grand speech
--  catkin-woman: standing with her feet apart, the hand cannon hugged in one arm, the other fist pumped at shoulder height, ears pinned back, laughing wildly
--  dragonkin-man: feet apart, both wheellock pistols crossed over his chest, head thrown back in a whoop, the hand cannon on his back
--  dragonkin-woman: standing with her weight on one hip, the musket grounded upright beside her, the pistol in her sash, ticking off a sum on the fingers of her free hand, one brow lifted, unbothered
-- *easterner-man: standing with his feet apart, the matchlock grounded upright beside him, already ramming the next shot down its barrel, eyes on the ramrod, not on the shot
-- *easterner-woman: standing with her sandals together, the long matchlock grounded upright beside her and the forked gun rest under her arm, blowing the smoke off the match cord, eyes half-closed
--  elf-man: feet apart, one pistol spinning on his trigger finger at hip height, the other in his sash, a reckless wink to the right
--  elf-woman: standing with her feet apart, the musket grounded upright beside her, flicking one spent cartridge paper away with two fingers, chin up, a prickly frown with a faint blush
-- *northerner-man: standing at ease with his feet apart, the long musket grounded upright beside his right boot and the berdysh beside his left, a curt nod, the lips moving as he counts
-- *northerner-woman: standing with her feet apart, blowing the smoke off one pistol's muzzle at her lips, the other pistol at her hip, eyes smiling
--  orc-man: standing with his bare feet apart, the brass blunderbuss held muzzle-up at chest height, blowing the smoke off its flared mouth, the other thumb hooked in his pistol harness, a tusky wink
--  orc-woman: standing with one boot forward, the blunderbuss in one hand tipping the bicorne's brim with its muzzle, a crooked grin
-- *southerner-man: standing with his feet apart, the long musket grounded upright beside him, only now pouring powder down its barrel from a horn, a proud grin
-- *southerner-woman: standing with her feet together, the jezail upright beside her face, blowing the thin smoke off its long muzzle, eyes half-lidded
-- *westerner-man: standing with his feet apart, the musket grounded upright beside him, one pistol twirled on his trigger finger at hip height before it drops back into his sash, a lazy smirk
-- *westerner-woman: standing with her heels together, the musket grounded upright beside her, brushing one speck of dust off her white trousers with a fingertip, a superior smile
--  wolfkin-man: feet apart, tossing a lit grenado up and catching it at chest height, the musket upright in the other paw, a cocky grin round the pipe
--  wolfkin-woman: standing at ease with her feet apart, the musket grounded upright beside her, wiping the powder smoke off her cheek with the back of her glove, one ear flicking, a level stare
-
-**leisure**
-
--  catkin-man: standing with one hip out, combing his golden mane with one big comb, eyes half-closed in pride, the hand cannon leaning upright against his leg
--  catkin-woman: standing with her feet apart, the brass hand cannon leaning upright against her leg, scratching one more man's name onto its barrel with a nail, laughing
--  dragonkin-man: standing with his feet apart, skimming one flat stone sidearm to the right, both pistols tucked in his bandolier, the hand cannon on his back
--  dragonkin-woman: standing with her ankles crossed, the musket leaning upright against her hip, the pistol in her sash, tossing one die and catching it without even looking
-- *easterner-man: sitting on the ground with one knee up, the matchlock leaning upright against his raised knee, flicking one small wooden top spinning on the ground, bored
-- *easterner-woman: sitting on her heels, the long matchlock leaning upright against her shoulder and the forked gun rest across her knees, playing one small bamboo flute, eyes closed
--  elf-man: standing with his weight on one hip, both pistols tucked in his sash, fanning out one losing hand of cards at chest height, wincing through a grin
--  elf-woman: kneeling in seiza on her heels, the musket leaning upright against her shoulder, knitting one lopsided green scarf on two needles, blushing, glaring at it
-- *northerner-man: standing with his feet apart, the musket slung on his back, carving one more tally notch into the haft of the berdysh held upright before him with a small knife
-- *northerner-woman: standing with her weight on one hip, both pistols tucked in her gold sash, twirling the end of her long braid round one finger, winking
--  orc-man: standing with his bare feet apart, the blunderbuss leaning upright against his leg, juggling three oranges in an arc at head height, a roguish grin
--  orc-woman: standing with her ankles crossed, the blunderbuss leaning upright against her leg, playing a jaunty shanty on one tin whistle
-- *southerner-man: standing with his feet apart, balancing the long musket upright on one fingertip at chest height, eyes crossed with focus, the other arm out wide
-- *southerner-woman: standing with her feet together, the jezail slung on her back, turning one tarnished old brass medal over in her fingers at chest height, humming an old war song
-- *westerner-man: squatting on his heels, the musket leaning upright against his shoulder, holding up two rival recruiting posters, one in each hand, comparing the pay
-- *westerner-woman: standing with her ankles crossed, the musket leaning upright against her hip, adjusting the bicorne in one small silver hand mirror, a satisfied smile
--  wolfkin-man: standing with his feet apart, one foaming tankard raised to head height in a toast, laughing, the musket leaning upright against his leg, the grenadoes on his bandolier
--  wolfkin-woman: standing at ease with her feet apart, the musket leaning upright beside her, reading one folded letter from home, a rare soft look
-
-**rest**
-
--  catkin-man: sitting on the ground with one knee up, the hand cannon laid beside him, gnawing one big beef rib held in both paws (A: tearing a bite off the rib; B: chewing, a rumbling satisfied grin)
--  catkin-woman: sitting leaning back on both hands with her legs spread, the brass hand cannon laid beside her, a wet cloth draped over her sooty face (A: the cloth over her face, chest heaving; B: the cloth slid off, a big blissful sigh)
--  dragonkin-man: sitting leaned back on both hands, knees up and boots planted apart, panting, both pistols in his bandolier, the hand cannon leaning upright beside him (A: head tipped back, mouth open, panting; B: wiping his brow with a sooty forearm, a grin)
--  dragonkin-woman: kneeling on her heels with the musket laid across her thighs, the pistol in her sash (A: eyes closed, breathing slowly; B: one eye opened, one brow lifted)
-- *easterner-man: standing with his feet apart, the matchlock grounded upright beside him under one hand, munching one dried persimmon (A: a bite of the dried persimmon; B: chewing, half-lidded)
-- *easterner-woman: standing with her feet crossed at the ankle, leaning on the forked gun rest planted before her with her chin on her stacked hands, the long matchlock leaning upright against her shoulder (A: eyes closed, dozing on her feet; B: one eye opened a slit to the right)
--  elf-man: leaning back on one hand with one knee up, both pistols tucked in his sash, swigging from one silver hip flask (A: the flask tipped up; B: the flask lowered, a satisfied gasp)
--  elf-woman: sitting with her legs folded to one side, the musket leaning upright against her shoulder, arms folded tight, chin up, refusing to look tired (A: eyes drooping, chin still up; B: snapping awake, a faint blush and a glare)
-- *northerner-man: standing leaning on the berdysh planted upright before him, both hands folded on its haft and his chin on them, the musket slung on his back, eyes closed (A: eyes closed, resting on his hands; B: one eye opening, a curt nod)
-- *northerner-woman: sitting on the ground with her legs crossed at the knee, leaning back on one hand, both pistols in her gold sash, one silver goblet of wine in her other hand (A: a slow sip from the goblet; B: the goblet lowered, a warm satisfied sigh)
--  orc-man: sitting with one knee up, the blunderbuss leaning upright against his shoulder, drinking from one split coconut (A: tipping the coconut up, drinking; B: lowering it with a satisfied sigh)
--  orc-woman: sitting on the ground with her knees apart, the blunderbuss leaning upright beside her, one tin mug of grog in her hand (A: a long swig from the mug; B: the mug lowered, wiping her mouth with the back of her hand)
-- *southerner-man: sitting on the ground leaning back on one hand with his legs stretched out, the long musket across his lap, one fat roast chicken leg in his fist (A: a huge bite off the chicken leg; B: chewing, grease on his beard, a happy grin)
-- *southerner-woman: sitting with one leg tucked under her and the other knee up, the jezail leaning upright against her shoulder, one tiny cup of dark coffee in her fingers (A: the tiny cup sipped, eyes closed; B: the tiny cup lowered, a long slow breath out)
-- *westerner-man: sitting cross-legged on the ground, the musket leaning upright against his shoulder, the head-cloth pulled down over his face, napping in the heat (A: asleep, the head-cloth rising with each breath; B: one hand lifting the cloth, one lazy eye peeking out)
-- *westerner-woman: sitting cross-legged on one spread white handkerchief, the musket leaning upright against her shoulder, nibbling one ship's biscuit (A: a dainty nibble of the biscuit; B: brushing crumbs off her white trousers with a fussy frown)
--  wolfkin-man: sitting with his legs stretched out and crossed at the ankle, leaning back on one paw, the musket leaning upright beside him, the grenadoes on his bandolier, smoking his pipe (A: a long draw on the pipe; B: one smoke ring blown out, a grin)
--  wolfkin-woman: sitting on the ground with her legs stretched straight out together, the musket leaning upright against her shoulder, back straight, eyes closed, perfectly still (A: a slow even breath; B: one ear turning to the right)
-
-**work**
-
--  catkin-man: [Alchemy] kneeling on one knee, grinding black powder in a small stone mortar with a pestle, the hand cannon laid on the ground beside him (A: the pestle pressed down and turned; B: a pinch held up to his nose, about to sneeze)
--  catkin-woman: [Alchemy] standing with her feet planted wide, the brass hand cannon leaning upright against her leg, working the lever of one small knee-high oil press at her boots, laughing (A: standing tall, both hands hauling the oil press lever up to chest height, the press empty at its spout; B: knees bent, her whole weight on the oil press lever pushed down to her knees, golden oil gushing from its spout, a loud laugh)
--  dragonkin-man: [Crafting] kneeling on one knee beside one small three-legged stool, knocking its leg home with a wooden mallet, both pistols in his bandolier, the hand cannon on his back (A: the mallet raised to shoulder height; B: the mallet struck, the leg driven home, an eager grin)
--  dragonkin-woman: [Lore] standing with her ankles crossed, the musket leaning upright against her hip, the pistol in her sash, totting up the company's accounts in one ledger with a long white feather quill (A: head bowed, the ledger held low at her waist in her left hand, the long white quill writing down its column in her right; B: standing tall, the ledger held up beside her face in her left hand, the long white quill pointed at its total in her right, a cool small nod)
-- *easterner-man: [Smithing] standing with his feet apart, the matchlock slung on his back, oiling one spare company gun barrel laid across his left forearm with a rag (A: the rag at the breech end of the barrel; B: the rag run down to the muzzle, the barrel gleaming)
-- *easterner-woman: [Smithing] standing with her feet apart, the long matchlock and the forked gun rest leaning upright against her shoulder, oiling one company short sword laid across her left forearm with a cloth (A: the oiled cloth set at the hilt of the short sword; B: the cloth drawn along the short sword, the blade gleaming)
--  elf-man: [Roguery] standing with his feet apart, one flintlock pistol tucked in his sash, spinning the other pistol round his trigger finger at chest height as a parlour trick, a cocky grin (A: the pistol spinning round his finger; B: the pistol caught by the grip and pointed down, a cocky bow)
--  elf-woman: [Survival] crouched on her heels, the musket upright against her shoulder, reading a track in the ground with two fingers (A: two fingers touching the track; B: looking up to the right, a prickly 'hmph')
-- *northerner-man: [Mining] standing with his feet apart, the musket slung on his back and the berdysh leaning upright against his side, tamping black powder into a hole drilled in one rock at his feet with a rod (A: the tamping rod raised to chest height above the hole in the rock at his feet; B: the tamping rod pushed down into the hole in the rock at his feet)
-- *northerner-woman: [Leadership] standing with her feet apart, the second pistol in her gold sash, drilling the company: beating time with one pistol held muzzle-up like a baton and calling the cadence (A: the pistol up at chin height, the mouth open calling the count; B: the pistol swung down to waist height, the mouth shut on the beat)
--  orc-man: [Artistry] standing with his bare feet apart, the brass blunderbuss slung muzzle-up on his back, dancing a stomping hornpipe to a sea shanty, singing loud (A: crouched low on both bare feet, both hands slapping his knees, the blunderbuss on his back, mouth wide on the chorus; B: sprung up on one bare foot, the other knee kicked up to his waist, one fist pumped at chest height, the blunderbuss on his back, a roguish wink)
--  orc-woman: [Negotiation] standing with one boot forward, the blunderbuss resting muzzle-down against her boot, tearing one paper contract in half with both hands, a crooked grin (A: the contract held up whole in both hands; B: ripped in two, the halves spread apart)
-- *southerner-man: [Athletics] feet set wide, the long musket slung on his back, lifting one short heavy log up from the ground (A: squatting with his feet wide, both hands under the short log on the ground; B: standing up with the short log hugged against his chest, a proud grin)
-- *southerner-woman: [Survival] kneeling on one knee, the jezail leaning upright against her shoulder, plucking one sand grouse held by its feet over her raised knee (A: a pinch of feathers gripped on the sand grouse's breast; B: the feathers plucked away, drifting down from the sand grouse)
-- *westerner-man: [Negotiation] standing with his feet apart at the market, the musket slung on his back, holding up one pistol from his sash on his flat palm to show it, haggling (A: the pistol held up on his flat palm, one brow raised at the price; B: the pistol pulled back to his chest, a lazy shake of the head)
-- *westerner-woman: [Leadership] standing with her heels together, the musket upright at her side in her left hand, blowing one silver bosun's whistle at the drill, her free arm ready to point (A: the silver whistle at her lips, the cheeks puffed, the musket upright; B: the whistle dropped on its chain, her arm snapped out to point right, calling the step)
--  wolfkin-man: [Alchemy] kneeling on one knee, the musket leaning upright against his shoulder, the grenadoes on his bandolier, stirring a small iron pot of bubbling soap at his knee with a wooden paddle, pipe in his fangs (A: the paddle pushed round the pot; B: the paddle lifted dripping soap, a puff from his pipe, a grin)
--  wolfkin-woman: [Smithing] kneeling on one knee, the musket leaning upright against her shoulder, pouring molten lead from a small ladle into a bullet mould for the company's cartridges, steady (A: the ladle tipped, a glowing stream into the mould; B: the mould snapped open, one shiny lead ball dropping out)
-
-## unorthodox-ranged
-
-**who** (name | persona | twist | clothes)
-
--  catkin-man: Catkin blowpipe stalker | Cold cynic | jungle exile who poisons his darts and his employer's wine with equal care | snug leaf-green shorts whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a leaf-green loincloth hanging only at the back from his belt, a dart pouch on a cord across his bare spotted ocelot furry chest, painted arm bands, bare paws
--  catkin-woman: Catkin pampas horse-hunter | Pampas tomboy | pampas rider who brings down runaway horses with her bolas, then names every one | a laced hide bodice, a striped woven poncho thrown over one shoulder, a short split riding skirt, a flat felt hat between her ears, leather leg wraps
--  dragonkin-man: Dragonkin rocketeer | Festive genki | launches fire-rockets at enemies and at weddings alike | a fitted red quilted gunner's jacket buttoned tight over his broad scaled chest and round belly, a rocket quiver on his back, tight black trousers, a heavy quilted red flap buttoned at the waist over the front, pushed out round and full, padded boots
--  dragonkin-woman: Dragonkin firework rocketeer | Firework genki | firework-maker who sets off a rocket salute after every victory, and a few before | a skin-tight red quilted bodysuit, soot-smudged, a bandolier of paper rockets across her chest, a soot-black smoke scarf pulled down at her throat, padded boots
-- *easterner-man: Chinese rope-dart street performer | Street showman | street performer who spins a rope dart round his body between fights and catches thrown coins on its point | bare-chested, loose saffron dancer's silk trousers gathered at the ankle, a scarlet waist cord, gold armlets on both arms, bare feet
-- *easterner-woman: Chinese copper-coin flinger | Chuunibyou coin flinger | coin flinger who swears her bandaged right arm holds a sealed coin dragon and throws sharpened copper cash edge-first to keep it from breaking free | a red brocade bra top with copper frog buttons, a bare toned midriff, short black silk wrap shorts with a long red sash, a long white bandage wound round her right arm, a gold-embroidered guard on her left forearm, black cloth shoes
--  elf-man: Elf boomerang runner | Genki runner | laughing outrider who throws a bone boomerang and sprints after it to catch it | a heavy sun-faded coral loin-wrap tied high on the hips over snug shorts, its front flap pushed out round and full, falling in soft folds, a wide straw sun hat hanging on a cord at his back, white clay stripes on his bare chest and arms, carved bone arm rings, bare feet
--  elf-woman: Elf blowpipe huntress | Wry survivor | blowpipe hunter, last of a poisoned river tribe, who tastes every cup the company drinks from first | a jade wrapped bandeau, a short beaded terracotta hip skirt, gold arm bands, painted jade dots across her shoulders, barefoot with beaded anklets
-- *northerner-man: Slavic steppe bolas hunter | Bishop cynic | steppe rider who lost his herd to a lord's tax and now brings down tax collectors' horses with bolas | bare-chested under a short frayed hide shoulder cape torn ragged at the hem from years on the run, a plain wide hide belt with nothing hanging from its front, fitted felt riding trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, tucked into soft felt boots, leather forearm guards
-- *northerner-woman: Nordic ice-fishing hook-caster | Airhead | ice-fisher who reels in enemies with a hooked lure exactly like fish and apologises to them as they land | a skin-tight off-shoulder cream knit wool dress with a red-and-blue Nordic star pattern across the bust, ending at mid-thigh, thick knitted red thigh stockings, a knitted cap with a pompom, fur-lined boots
--  orc-man: Orc beekeeper | Shy sweetheart | gentle beekeeper who hurls his hives at bullies and sings to the bees afterwards to calm them | a snug honey-yellow beekeeper's smock buttoned over his huge chest and arms and tucked into fitted brown trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a veiled hat pushed back off his face, thick gloves, boots
--  orc-woman: Orc whaler harpooneer | Boisterous sea-dog | whaler who once harpooned a sea serpent and has told the story every night since | a skin-tight black oilskin bodysuit unbuttoned to the sternum, a sea-blue knit cap, a coiled rope belt, tall sea boots
-- *southerner-man: Island coconut-hurling beach bum | Laid-back | beach bum who hurls coconuts with deadly aim and shares the milk with whoever he hit | bare-chested, a lei of yellow flowers, short frayed patterned wrap shorts knotted at the side, faded by years of sun, a woven palm hat, barefoot
-- *southerner-woman: Tribal boomerang huntress | Tomboy | cool tomboy who brags she has never once had to fetch a boomerang | a sleeveless sun-ochre hide bodysuit fitted from collar to ankle with sky-blue lacing up the sides, a short sand-coloured hide wrap tied round the hips over it, a sand-coloured scarf at her throat, a belt of boomerang loops, wrapped leather sandal boots
-- *westerner-man: Roman joke-stamped slinger | Showman | slinger who stamps a rude joke on every lead bullet and reads it aloud before he lets fly | a short sleeveless red wool tunic slit down the front to the belly, belted low with a broad leather belt and a bullet pouch, leather wrist guards, laced sandals
-- *westerner-woman: Roman burning-mirror savant | Obsessive savant | harbour savant who has burned four enemy sails with her mirror and is sure the fifth will go faster with a better angle | a short sky-blue linen chiton pinned at one shoulder with a bronze pin over fitted white linen shorts, the other shoulder bare, belted with a cord at the waist, a scroll case on a strap, laced sandals, a smudge of ink on her wrist
--  wolfkin-man: Wolfkin harpoon whaler | Salty nice guy | sea-dog whaler who reels in every foe, and every comrade who falls overboard | a tight wool sea-smock hugging his broad furry chest and arms, a tarred sailcloth coat tied round his waist by its sleeves, the heavy knot and sleeves hanging over the front, pushed out round and full, tight canvas trousers, sea boots
--  wolfkin-woman: Wolfkin atlatl huntress | Cocky huntress | cocky huntress who mocks every bowman in the company as slow | a cropped grey-tan suede jerkin with fringed sleeves, laced closed over her bust, her midriff bare below it, short suede shorts, knee-high laced moccasin boots, a bone-bead circlet between her ears, ochre stripes on her cheeks
-
-**splash**
-
-- *catkin-man: crouched low on wide-spread feet with his knees bent apart, the long carved blowpipe raised to his lips and aimed across the panel, braids swinging, his narrowed eyes on the viewer over it
--  catkin-woman: standing with her feet wide, one arm swinging the weighted leather bolas in a circle above her hat, the other hand holding the hat brim, the striped poncho flaring, a cocky grin at the viewer
--  dragonkin-man: caught in a little hop off both feet, the bamboo launcher braced under one arm firing a fire-arrow rocket off to the side in a spray of sparks, his free fist pumped, laughing open-mouthed at the viewer
--  dragonkin-woman: sitting on the bamboo launching tube laid on its side, one ankle on her knee, lighting a paper rocket's fuse with a tiny flame breathed from her lips, a huge grin at the viewer
-- *easterner-man: a low wide horse stance on bare feet, the rope dart's red rope whirling round him in a big loop, the steel dart at its end spearing one flying coin, a bright grin at the viewer
-- *easterner-woman: a dramatic twist with her feet crossed, her bandaged right arm flung out across the panel loosing a fan of glinting copper coins edge-first, her left hand gripping the bandaged elbow, a fierce dramatic glare at the viewer
--  elf-man: mid-sprint across the panel on bare feet, one arm stretched out to catch a carved bone boomerang spinning back toward his hand, the other boomerang in his other fist, a whooping grin at the viewer
--  elf-woman: one shoulder leaned into the long blowpipe planted upright beside her, her bare feet crossed at the ankles, one poison dart twirled between her fingers beside her face, a wry, watchful half-smile at the viewer
-- *northerner-man: a long sideways throwing step across the panel with his legs wide, the bolas just leaving his outstretched right hand and spinning open in the air, the ragged cape flaring, a cold sideways sneer at the viewer
-- *northerner-woman: mid-cast with her feet apart, the long fishing rod swept back in both hands, the barbed lure flying out on its line in a big loop round her, a dreamy smile at the viewer
-- *orc-man: feet apart with one boot turned in shyly, holding one clay beehive up in both gloved hands at chest height like an offering, an angry swarm of bees spiralling round him, a shy, sweet smile at the viewer
--  orc-woman: mid-step across the panel telling the sea-serpent tale, both arms flung wide to show its size, the harpoon in one fist, the coiled line swinging, a booming grin at the viewer
-- *southerner-man: a big lazy sidearm swing on wide-set bare feet, one coconut drawn back in his right hand, the net bag of coconuts hanging from his left, his round belly leading, a lazy grin at the viewer
-- *southerner-woman: mid-stride across the panel, catching a returning boomerang behind her back without looking, the other boomerang twirling on one raised finger, a cool cocky smirk at the viewer
-- *westerner-man: a wide-legged showman's stance, one stamped lead bullet held up at eye level as he reads its joke aloud with a guffaw, the long sling dangling from his other hand
-- *westerner-woman: sandals planted apart, the bronze burning-mirror held up at arm's length and angled to the sun, a thin golden beam running down the panel's diagonal, her free hand counting on its fingers, an intent stare at the viewer
--  wolfkin-man: front foot forward in a throwing stance, the barbed harpoon cocked back high behind his head in one paw, the rope looped round his other forearm, a broad grin at the viewer
--  wolfkin-woman: leaping sideways across the panel mid-throw, one long dart cocked back on the carved spear-thrower at arm's length, the dart bundle at her hip, her braids flying, a cocky fanged smirk at the viewer
-
-**idle**
-
--  catkin-man: feet apart in a light crouch, the long blowpipe held upright at his side in one paw like a staff, the other paw on the dart pouch, a cold smirk to the right
--  catkin-woman: feet apart, facing right, the coiled bolas hanging from her right hand at her thigh with the weights dangling, her left thumb hooked in her belt, a cocky grin to the right
--  dragonkin-man: feet apart, the bamboo launcher held upright at his right side by its grip with its mouth beside his head and a rocket fizzing in it, the rocket quiver on his back, grinning right
--  dragonkin-woman: standing with her feet apart, the bamboo tube tucked upright under one arm with a paper rocket peeking from its mouth, the other hand twirling a second rocket at her hip, grinning to the right
-- *easterner-man: bouncing on his bare feet apart, the rope dart's red rope looped round his right forearm with the steel dart swinging in a small circle below his hand, a showman's grin to the right
-- *easterner-woman: feet a stride apart and knees bent, one string of copper coins wound round her left wrist, three sharpened coins fanned between the fingers of her bandaged right hand at chest height
--  elf-man: bouncing on the balls of his bare feet, a carved bone boomerang in each hand at his hips, a bright grin to the right
--  elf-woman: standing loose with her bare feet apart, the long blowpipe tucked upright under one arm, one poison dart held between two fingers of the other hand, watchful to the right
-- *northerner-man: feet apart, the bolas hanging from his right fist by its knot, the three weights swaying by his knee, his left hand on the spare set coiled at his hip, a cold look right
-- *northerner-woman: standing with her feet together, the fishing rod held upright in both hands before her, the barbed lure dangling on a short line by her knee, humming
--  orc-man: feet apart, one clay beehive held on his hip under one arm, a few bees circling it, the other gloved hand loose, a shy, determined look to the right
--  orc-woman: feet planted wide as if on a rolling deck, knees soft, the harpoon upright in her right hand with its barbed head beside her face, the line on her rope belt, a booming grin
-- *southerner-man: slouched with his bare feet apart and his belly out, the net bag of coconuts hanging from his left hand, one coconut tossed lightly in his right, a lazy grin to the right
-- *southerner-woman: feet apart with her weight on one leg, one boomerang held at her hip in her right hand, the other in its belt loop, a cocky look to the right
-- *westerner-man: feet apart, the loaded sling hanging from his right hand and swinging in a small lazy circle by his knee, the left hand on the bullet pouch, a cheeky grin to the right
-- *westerner-woman: side-on with her feet apart, the burning-mirror held upright before her chest by its handle, its bronze face turned to the right, peering past its rim with a fixed stare
--  wolfkin-man: left foot forward, facing right, the harpoon held upright in his right paw at arm's length forward with its butt by his right toe, the coiled rope over his left forearm
--  wolfkin-woman: standing light with her feet apart, the carved spear-thrower in her right hand with one long dart fitted upright in it, the dart bundle at her hip, a cocky smirk to the right
-
-**attack**
-
--  catkin-man: crouched on the left, the long blowpipe held level at his lips and aimed right, cheeks puffed, one feathered dart streaking right on a faint purple trail and ending inside the box
--  catkin-woman: side-on on the left, the bolas flung out to the right, the three weights spinning apart on their cords in a wide triangle and ending inside the box, her poncho flaring
--  dragonkin-man: feet braced on the left, the bamboo launcher braced level on his hip, a fire-arrow rocket screaming out to the right in a trail of sparks and bursting in a firework flower inside the box
--  dragonkin-woman: braced on wide feet, the bamboo tube on her hip tilted up, a paper fire-rocket shooting up in a high arc and curving down to burst in a shower of red sparks at the right end of the box
-- *easterner-man: a spinning kick to the right off one bare foot, the rope dart launched out on its long red rope, the steel dart shooting out to full reach
-- *easterner-woman: a sidearm fling to the right off her front foot, a spinning line of sharpened copper coins flying out edge-first to full reach, a faint glow of a coiling dragon round her bandaged arm
--  elf-man: a whipping sidearm throw, the bone boomerang spinning out to the right in a wide curving arc and turning back, ending inside the box, the other boomerang in his hand
--  elf-woman: crouched low and side-on on the left, the long blowpipe held level at her lips, cheeks puffed, one green-tipped dart streaking to the right with a thin trail ending inside the box
-- *northerner-man: a sidearm throw to the right off a wide step, the bolas spinning flat across the box with its three weights spread, the cords ending at the right edge
-- *northerner-woman: a long cast to the right, the fishing rod whipped forward level, the line shooting out and the barbed lure hooking at full reach on the right
--  orc-man: a big overarm throw to the right, one clay beehive flying out and cracking open in an angry swarm of bees that ends inside the box
--  orc-woman: a mighty harpoon throw to the right, her front leg braced, the harpoon flying out level with its line uncoiling behind it, the barbed head ending inside the box
-- *southerner-man: a big overarm hurl to the right off his front bare foot, one coconut flying level out of his hand to the right edge of the box, the net bag of coconuts swinging from his other hand
-- *southerner-woman: a whipping sidearm throw to the right, one boomerang spinning out in a flat curving arc and ending inside the box, the throwing arm at full reach, the other boomerang in her left hand
-- *westerner-man: an overhand cast to the right off his front foot, the sling's tail cracking, one stamped lead bullet streaking out level and ending inside the box
-- *westerner-woman: standing side-on on the left with her feet apart, the burning-mirror held out in both hands, a thin searing golden beam shooting level to the right and bursting into a small flame at the far end of the box
--  wolfkin-man: the barbed harpoon flung out to the right on its taut rope and hooked into the far end of the box, him leaning back on his heels hauling on the rope with both paws, a broad grin
--  wolfkin-woman: a whipping overarm fling to the right, her arm snapped forward, one long dart flying level from the spear-thrower with a streak and ending inside the box, her back foot kicked up
-
-**serious**
-
--  catkin-man: feet apart, the blowpipe planted upright beside him, one purple-tipped dart held up to his eye, studying the tip, eyes narrowed to the right
--  catkin-woman: feet planted wide, the bolas cords wound tight round one fist with the weights hanging still, the hat brim pulled low, a hard stare to the right
--  dragonkin-man: feet planted, the launcher held upright before him, one claw hovering over its fuse, the grin gone and the eyes narrowed right, a wisp of smoke from the muzzle
--  dragonkin-woman: feet planted, the bamboo tube braced upright against her hip and tilted toward the right, one eye squinted along it, the grin gone tight
-- *easterner-man: feet planted wide, the red rope of the rope dart pulled taut between both fists at chest height, the steel dart hanging still, the grin gone, eyes on the right
-- *easterner-woman: crouched low with her feet wide, the bandaged right arm held up before her face and trembling with three coins between the fingers, her left hand gripping its wrist, a dramatic glare to the right
--  elf-man: on one bare foot with the other knee raised, a bone boomerang held flat at eye level and sighted along, the other at his hip, the grin gone, eyes locked right
--  elf-woman: crouched low on the balls of her bare feet, the long blowpipe raised to her lips, a hard narrowed stare over it to the right
-- *northerner-man: feet apart and head lowered, the bolas hanging still from his fist, glaring right from under his brows with cold contempt
-- *northerner-woman: feet planted apart, the fishing rod bent in both hands, reeling in hard with the line drawn taut and short to the right, a rare frown
--  orc-man: feet planted wide, one clay beehive held up in both hands at chest height, an angry swarm buzzing round it, a fierce frown to the right
--  orc-woman: feet planted wide as on a rolling deck, the harpoon gripped upright in both hands with the barbed head beside her face, squinting right into the spray
-- *southerner-man: feet planted apart, the lazy grin gone, one coconut held up at eye level in his right hand, squinting past it to the right, the net bag of coconuts in his left
-- *southerner-woman: low on one knee with the other foot planted, both boomerangs crossed before her chest, the eyes narrowed on the right
-- *westerner-man: feet apart, the sling pulled taut between both fists at chest height with one lead bullet in its pouch, the grin gone, the eyes narrowed to the right
-- *westerner-woman: feet planted apart, the burning-mirror angled before her in both hands, a bead of white light gathering at its center, a fixed, unblinking stare to the right
--  wolfkin-man: feet planted wide, the harpoon planted upright beside him, the rope wound twice round his forearm and tested with a hard tug, jaw set, a steady look to the right
--  wolfkin-woman: crouched low on the balls of her feet, one long dart fitted to the spear-thrower and held upright beside her face, amber eyes locked to the right, the smirk gone
-
-**victory**
-
--  catkin-man: standing with his ankles crossed, the blowpipe upright at his side, twirling one feathered dart between his claws at chest height, a cold smirk
--  catkin-woman: standing with her feet apart, tipping her hat brim back with one finger, the bolas looped round her other wrist, a cocky grin
--  dragonkin-man: feet apart, the launcher upright at his side, a small burning sparkler in his other fist waved in a circle at head height, laughing
--  dragonkin-woman: standing with her feet apart, the bamboo tube tucked under one arm, both hands clapped over her ears, a small red firework popping beside her head, a huge delighted grin
-- *easterner-man: standing with his bare feet together, the rope dart coiled in one hand, the other palm held out at chest height for coins, a big grin
-- *easterner-woman: one foot stamped forward, flipping one copper coin up off her thumb and catching it, her other hand clutching the bandaged arm, laughing at her own legend
--  elf-man: on one bare foot with the other knee up, snatching the returning bone boomerang out of the air at head height, the second boomerang at his hip, whooping
--  elf-woman: standing with her bare feet apart, arms crossed with the blowpipe upright in the crook of one elbow, a wry one-shouldered shrug
-- *northerner-man: standing with his feet apart, winding the bolas cords round his fist, a sour sideways smirk, spitting to one side
-- *northerner-woman: standing with her feet together, the fishing rod upright beside her, chatting happily to the barbed lure held up at her face
--  orc-man: standing with his feet together, one clay beehive in the crook of his arm, a single bee on his raised fingertip at face height, smiling shyly at it
--  orc-woman: standing with her feet apart, the harpoon planted upright beside her boot, both hands cupped round her mouth bellowing a sea-call to the right
-- *southerner-man: standing with his bare feet apart, the net bag of coconuts hanging from his wrist, punching a hole in one coconut with his thumb and holding it out to the right to share, a lazy grin
-- *southerner-woman: standing with her feet apart, spinning one boomerang on each index finger at chest height, a cocky grin
-- *westerner-man: standing with his feet apart, the sling hanging from one fist, slapping his thigh with the other hand, a big belly laugh at his own joke
-- *westerner-woman: standing with her sandals together, the burning-mirror tucked under one arm, holding up five ink-stained fingers at chest height, a tiny fierce smile
--  wolfkin-man: feet apart, the harpoon upright in one paw, a big friendly wave with the other paw at shoulder height, a broad grin
--  wolfkin-woman: standing with her weight on one hip, the dart bundle at her hip, cupping one hand at her mouth to jeer to the right, the spear-thrower twirling in the other hand
-
-**leisure**
-
--  catkin-man: standing with his ankles crossed, the blowpipe leaning upright against his arm, watching one beetle crawl across his open palm with a cold little smile
--  catkin-woman: standing with her ankles crossed, the bolas hanging coiled at her belt, sipping mate from one round gourd through a silver straw, eyes half closed
--  dragonkin-man: dancing a happy jig on one foot beside the bamboo launcher planted upright at his side, one claw gripping it, the other arm swinging at shoulder height, laughing
--  dragonkin-woman: standing with one hip out, the bamboo tube leaning upright beside her, blowing three smoke rings from her own lips and watching them float, delighted
-- *easterner-man: sitting on the ground with his legs folded to one side, the rope dart coiled at his hip, counting a small heap of copper coins on his knee, grinning
-- *easterner-woman: standing with her feet apart, the strings of copper coins at her sash, re-winding the bandage round her right arm very tight with its end held in her teeth
--  elf-man: standing on one bare foot, keeping one leather ball bouncing up off his raised knee, both boomerangs tucked in the loin-wrap's knot, grinning in concentration
--  elf-woman: standing with her bare feet apart, the blowpipe planted upright beside her, sniffing one small clay cup held up in her hand, one eyebrow raised in suspicion
-- *northerner-man: standing with his feet apart, the bolas coiled at his hip, holding out one apple on his flat palm low before him, glancing round to check that no one is watching
-- *northerner-woman: standing with her feet together, the fishing rod leaning upright against her shoulder, knitting one red mitten on two needles at chest height
--  orc-man: sitting on his heels, one clay beehive on the ground before his knees, one gloved hand on its lid, singing softly to it with his eyes closed
--  orc-woman: sitting on her heels, the harpoon leaning upright against her shoulder, carving a sea serpent into one whale tooth with a small knife, grinning
-- *southerner-man: sitting on the ground with his bare feet stretched out, the net bag of coconuts in his lap, his face tipped up to soak in the sun, eyes shut, a blissful smile
-- *southerner-woman: standing with her ankles crossed, both boomerangs in their belt loops, painting a fresh ochre stripe on her forearm with one finger from a small shell of paint
-- *westerner-man: sitting on the ground with one knee up, the sling in his lap, scratching a new joke onto one lead bullet with an iron nail, giggling
-- *westerner-woman: sitting on her heels, the burning-mirror laid across her thighs, holding one small glass prism up to the light, a tiny rainbow on her palm, fascinated
--  wolfkin-man: standing with his feet apart, the harpoon standing upright beside him, one big seashell held to his ear, listening with a broad salty grin
--  wolfkin-woman: standing with her feet apart, the spear-thrower and darts at her hip, miming a slow, creaky bow draw to mock the archers, a fanged smirk
-
-**rest**
-
--  catkin-man: sitting on his heels perfectly still, the blowpipe upright against his shoulder, eyes half shut, only his tail tip moving (A: eyes slitted, the tail tip curling; B: one ear swivelled right, an eye cracked open)
--  catkin-woman: sitting on the ground with her knees drawn up, the hat tipped down over her face, napping, the bolas coiled beside her boots (A: asleep, the hat rising with her breath; B: one finger pushing the hat up, one eye peeking)
--  dragonkin-man: sitting with his legs stretched out and crossed at the ankle, eating a big slice of wedding cake from his palm, the launcher leaning upright beside him (A: a huge bite, frosting on his snout; B: chewing happily, eyes shut)
--  dragonkin-woman: sitting on the ground with her legs stretched out together, the bamboo tube laid beside her, both hands pressed over her ears after the last bang (A: hands over the ears, eyes squeezed shut; B: hands lowered, blinking, a bubbly grin)
-- *easterner-man: sitting with one knee up and his forearm draped over it, the rope dart coiled in his lap, fanning himself with one palm-leaf fan (A: fanning, eyes closed; B: the fan paused, a bright grin)
-- *easterner-woman: sitting on her heels, the strings of copper coins at her sash, stacking copper coins into little towers on the ground before her knees (A: one copper coin set on a little stack; B: the stack toppled, a dramatic gasp)
--  elf-man: sitting with his knees drawn up, both boomerangs laid beside him, his head hung between his knees after a sprint (A: head down, panting; B: head flung up with a whooping laugh)
--  elf-woman: sitting on the ground with one bare foot pulled up across her other knee, the blowpipe leaning upright beside her, picking a thorn out of her sole (A: squinting at the sole of her foot; B: the thorn plucked out between two fingers, relieved)
-- *northerner-man: sitting on the ground with one knee up, the bolas in his lap, drinking kumis from one small leather flask (A: the leather flask tipped to his lips; B: the flask lowered, a sour grimace)
-- *northerner-woman: sitting with her legs folded to one side, the fishing rod laid across her lap, one smoked fish on a stick in her hand (A: a bite taken from the smoked fish; B: chewing happily, the eyes closed)
--  orc-man: sitting cross-legged, the clay beehive beside him, eating one chunk of dripping honeycomb (A: a sticky bite; B: sucking honey off his gloved thumb, a shy smile)
--  orc-woman: sitting on the coiled harpoon line with her knees apart and her elbows on them, the harpoon leaning upright beside her, eating one salted herring held by the tail (A: biting into the herring; B: chewing with a booming laugh)
-- *southerner-man: sitting on the ground with his knees apart, the net bag of coconuts against his hip, sipping from one opened coconut through a reed straw (A: a slow sip through the straw; B: a lazy contented sigh, the coconut on his belly)
-- *southerner-woman: sitting on the ground with one ankle crossed over the other knee, both boomerangs in their belt loops, hands laced behind her head, eyes shut (A: eyes shut, a relaxed smile; B: one eye opened to the right, the smirk back)
-- *westerner-man: kneeling back on his heels, the sling looped round his wrist, tearing into one round of flatbread (A: a big bite torn off the flatbread; B: chewing, still giggling at something)
-- *westerner-woman: sitting on the ground with her legs folded to one side, the burning-mirror laid across her lap, one bread roll forgotten in her hand (A: staring off into a sum, the bread roll untouched; B: a sudden big bite of the bread roll, still thinking)
--  wolfkin-man: sitting on his heels, the harpoon standing upright beside him, rubbing his rope-burned palms together (A: rubbing his palms, wincing; B: blowing on them, a broad grin)
--  wolfkin-woman: sitting with one leg stretched out and the other foot tucked against its knee, the spear-thrower and dart bundle beside her, eating wild blackberries from her palm (A: popping one berry into her mouth; B: chewing with purple-stained lips, smug)
-
-**work**
-
--  catkin-man: [Alchemy] sitting on his heels, the long carved blowpipe slung on his back, grinding purple leaves into a salve in one small stone mortar on his knee with one pestle, a cold smirk (A: the one pestle lifted to his chin in his right paw, the small stone mortar held on his knee in his left paw; B: the one pestle driven down into the small stone mortar in his right paw, purple salve squeezing up its rim, his left paw on the mortar)
--  catkin-woman: [Animal handling] standing with her feet apart, the bolas looped at her belt, mixing oats in one small wooden bucket held on her hip with her hand (A: the hand scooping oats; B: oats shaken through her fingers, whistling)
--  dragonkin-man: [Alchemy] kneeling on one knee, the bamboo launcher planted upright beside him, the rocket quiver on his back, heating one round flask of red potion over a small brass burner at his knee (A: hunched low, the one flask held in his scaled claw over the burner's blue flame at his knee; B: sat up tall, the same one flask lifted to eye level, red sparks fizzing inside, the burner's flame bare at his knee, a delighted laugh)
--  dragonkin-woman: [Alchemy] standing with her feet apart, the bamboo tube slung on her back, pouring glowing orange potion from one small copper pot into a glass vial, bubbly (A: the copper pot tipped in her right hand at chest height, a thin orange stream into the vial held in her left; B: the copper pot swung down to her hip in her right hand, the full vial corked and shaken out to the right at head height in her left, sparkles inside, a delighted grin)
-- *easterner-man: [Artistry] standing on his bare feet apart, the rope dart coiled at his hip, spinning one porcelain plate on a thin stick held at chest height (A: the plate spinning on the stick at chest height; B: the plate tossed up off the stick and caught still spinning)
-- *easterner-woman: [Athletics] standing with one foot on a short log laid at her feet, sawing through it with a small bow saw, the strings of copper coins at her sash (A: the bow saw pushed forward across the log; B: the saw drawn back, the cut in the log deeper)
--  elf-man: [Athletics] kneeling on one bare knee at a low chopping block, splitting kindling with a hatchet, both boomerangs tucked in the loin-wrap's knot (A: the hatchet raised to chest height, one stick set on the block; B: the hatchet chopped down, the stick split in two)
--  elf-woman: [Alchemy] standing with her bare feet apart, the blowpipe planted upright beside her, testing her brew: one drop from a small clay cup touched to her lip (A: the drop touched to her lip, squinting; B: a wry nod, safe)
-- *northerner-man: [Animal handling] kneeling on one knee, the bolas coiled at his hip, shearing one small sheep lying at his knee with hand shears (A: the hand shears at the small sheep's neck; B: the hand shears drawn down the small sheep's back, the fleece peeling off)
-- *northerner-woman: [Cooking] standing with her feet apart, the fishing rod leaning upright against her shoulder, stirring one small pot of fish soup held by its handle in her left hand (A: the wooden spoon stirring round the small pot; B: the wooden spoon lifted from the small pot to her lips for a taste)
--  orc-man: [Animal handling] standing with his feet apart, the clay beehive at his boots, puffing a small bee smoker over it (A: squeezing the smoker's bellows, a puff of smoke; B: the bellows opened, the bees settling calmly)
--  orc-woman: [Survival] standing with her feet planted wide, the harpoon leaning upright against her side, gutting one big cod held by the gills with a small knife, a booming grin (A: the knife set at the cod's throat; B: drawn down its belly, a booming laugh)
-- *southerner-man: [Cooking] sitting on his heels with the net bag of coconuts against his knee, scraping the white flesh out of one half coconut shell into a small wooden bowl (A: the scraper set inside the half coconut shell over the small wooden bowl; B: the scraper drawn out, white coconut shavings falling into the small wooden bowl)
-- *southerner-woman: [Survival] standing with her feet apart, both boomerangs in their belt loops, picking bush berries into one small woven basket held on her hip (A: one hand reaching out low, the small woven basket on her hip; B: a handful of berries dropped into the small woven basket on her hip)
-- *westerner-man: [Athletics] standing with his feet apart, the sling looped round his wrist, emptying one sack of sand onto a small heap at his feet (A: the sack of sand hugged to his chest above the small heap; B: the sack upended, sand pouring onto the small heap at his feet)
-- *westerner-woman: [Lore] standing with her sandals apart, the burning-mirror leaning upright against her leg, dusting one small bronze astrolabe for the museum shelf with a feather brush (A: the feather brush sweeping dust off the astrolabe held in her palm; B: a little label tag tied to the astrolabe, a satisfied nod)
--  wolfkin-man: [Survival] standing with his feet apart, the harpoon standing upright beside him, rubbing a fistful of coarse salt into one split fish laid open on his other paw, a broad salty grin (A: a fistful of salt scattered over the fish; B: the salt rubbed in with his thumb, a satisfied nod)
--  wolfkin-woman: [Survival] kneeling on one knee, the spear-thrower and darts laid beside her, setting one rope snare loop on a bent stick at her knee (A: bending the stick down with one hand; B: the loop set, a cocky smirk)
-
-## fire-magic
-
-**who** (name | persona | twist | clothes)
-
--  catkin-man: Catkin pyromancer | Tsundere hothead | hothead tsundere pyromancer who yells at the people he saves | a sleeveless deep-violet battle-robe with tangerine flame trim, cut with a window over his furry belly, his thick furry arms and shoulders bare, a wide black sash, fitted black trousers, the robe's heavy front panel hanging over them, pushed out round and full, violet-laced boots
--  catkin-woman: Catkin wildfire witch | Delinquent fire witch | wild witch who torches a tavern a week and sneaks back to pay for it | a short fuchsia leather dress laced at the sides with cut-outs over her hips and a hem cut in flame-shaped points, a charred-black cropped capelet, rusted-iron arm cuffs, black sandals laced up the calf
--  dragonkin-man: Dragonkin pyromancer | Circus showman | circus fire-breather who walked out on his ringmaster and bows after every kill | a fire-dancer's red silk sash wrapped across his bare scaled chest, gold armlets, low-slung black silk trousers held by a gold cord, a heavy gold-embroidered red flap hanging from the cord over the front, pushed out round and full, gold-capped boots
--  dragonkin-woman: Dragonkin love-witch | Tsundere witch | hot-headed witch whose fires flare heart-shaped whenever she is flustered, which she denies | a crimson off-shoulder corset top with puffed sleeves and ember-orange lacing, a short black ruffled skirt, crimson-and-black striped stockings, a wide-brimmed black witch's hat with a crimson band, buckled heeled boots
-- *easterner-man: Korean bathhouse fire-stoker | Shameless bathhouse lecher | bathhouse fire-stoker who heats the company bath with a snap and lingers to check the temperature | bare-chested, a white towel round his neck, short fitted coral linen bath drawers, a gold anklet, wooden bath clogs
-- *easterner-woman: Korean fire-festival witch | Genki fire witch | festival fire-witch who rains sparks off the cliffs every spring and thinks the battlefield is a bigger stage | a short orange-red jeogori jacket open over a gold brocade bandeau, a bare midriff, a short red wrap skirt tied high at the waist, a long red hair ribbon, flame-patterned arm wraps, straw sandals
--  elf-man: Elf cruel pyromancer | Sadistic courtier | branded torturer-courtier who signs his name in scorch marks | a scarlet court doublet with a stiff high collar, cut away into a deep plunging V to the navel over his bare chest, black lace at the cuffs, amber embroidery, tight black pants, the doublet's stiff scarlet skirts falling over the front, full at the front, black heeled boots
--  elf-woman: Elf flame witch | Self-proclaimed Flame Empress | proclaims herself Flame Empress, then spends her evenings lighting the camp's cookfires on request | a plum silk halter dress with a high slit on one side, an orange sash at the waist, gold chain bracelets, plum heeled sandals laced up to the knee
-- *northerner-man: Slavic stove-sleeper fire-mage | Lazy slacker | stove-sleeper who lay thirty years on a warm stove, got up to burn out the raiders, and now wants to lie down again | a long ember-orange linen shirt belted with a cord, a cream sheepskin vest, loose grey trousers, birch-bark shoes and leg wraps
-- *northerner-woman: Slavic firebird sorceress | Ojou-sama | boyarina who claims a firebird feather in her kokoshnik and expects to be bowed to for it | a scarlet silk sarafan with gold flame embroidery, cut low and square over her bust, the skirt slit to the knee, a low gold-and-pearl kokoshnik headdress with one short glowing feather, gold-embroidered sleeves gathered at the wrist, red heeled boots
--  orc-man: Orc hearth mage | Jolly fire-mage | jolly fire-mage who lights the cook fires, the forge and the lamps every morning, whistling, and calls it the best job in the world | an open sleeveless ember-orange robe slipping off his shoulders over his hairy chest and gut, a soot-black belt with a brass buckle slung under the belly and a heavy soot-black leather flap hanging from it, full at the front, tight soot-black leather pants, brass-capped boots
--  orc-woman: Orc pyromancer | Polite schemer | arsonist-for-hire who burns rival companies' supply depots and sends each one a sympathy note | a scarlet halter top plunging to the sternum and edged in copper, a bare toned midriff, a charcoal sash skirt slit to the hip on one side, copper arm cuffs, charcoal thigh-high boots with copper heels
-- *southerner-man: Island fire-knife dancer | Showman | fire-knife dancer who greets every sunrise and every new recruit with a burning dance, and sulks if nobody claps | bare-chested, a short red-and-black patterned wrap on a woven belt, leaf-fringed anklets and armbands, barefoot
-- *southerner-woman: Island beach-bar fire-witch | Gyaru | runs the company's beach bar, lights every lamp with a snap of her fingers, and fireballs anyone rude to her staff | a fitted coral bandeau bodice, laced and stiffly boned, fully covering the bust, a bare midriff, a long opaque white cotton sarong knotted at the hip over fitted coral shorts reaching mid-thigh, sea-teal bead anklets, bare feet
-- *westerner-man: Roman silk pyromancer | Narcissist | lazy pretty-boy who won't light a spark unless someone is watching | a sheer tangerine silk shirt patterned with gold arabesques, worn open and knotted at the waist, his chest bare in the gap, little gold bells on his cuffs, gold rings on every finger, tight oxblood silk trousers, oxblood slippers with gold toes
-- *westerner-woman: Roman volcano-born pyromancer | Chuunibyou | patrician who swears she was born in the mouth of the fire mountain and signs her letters "the Ash-Born" | a sleeveless ash-grey silk stola pinned at both shoulders over a fitted ash-grey linen bodice that covers the bust, girdled under the bust with a gold cord, slit to the hip on one side over fitted ash-grey shorts, an ember-orange palla scarf trailing from her elbows, gold snake armlets, gold sandals
--  wolfkin-man: Wolfkin pyromancer | Dropout bad boy | cocky dropout mage expelled for torching the academy, still grinning | a skintight long-sleeved saffron duelling suit with a high stand collar and brass buttons down one side, a crimson flame pattern climbing from the cuffs, a short crimson cape, tight saffron leather pants, a stiff crimson front panel hanging from the waist, pushed out round and full, black boots with brass shin plates
--  wolfkin-woman: Wolfkin fire temptress | Fan-dance temptress | fan-dancing temptress who charms rival captains out of their battle plans, then can't read a word of them | a black silk off-shoulder bodice trimmed with ember-orange feathers, a long sheer black skirt cut into panels that flare when she spins, gold arm cuffs, black heeled sandals
-
-**splash**
-
--  catkin-man: leaping sideways across the panel with one knee tucked, the black iron fire tome flung open in one paw with flames roaring off its pages, the other fist punching out a burst of fire, yelling at the viewer
--  catkin-woman: dragging the ruby-tipped staff behind her in a long sideways stride across the panel, its tip drawing a line of fire along the ground, a fireball held up on her other palm, a hungry grin at the viewer
--  dragonkin-man: up on the toes of one boot like a ringmaster, the fire-crowned staff raised in one hand like a baton, a ribbon of flame looping round his body, his free arm flung out in a flourish, grinning at the viewer
--  dragonkin-woman: standing with one knee bent in, a small heart-shaped flame cupped in both hands at her chest like a candle, the ruby wand held between her fingers, her tail curling, a smoldering smile at the viewer over the flame
-- *easterner-man: lounging back on one hip with his feet apart, the iron fire tongs twirled in one hand, a ball of flame bouncing on his other palm, steam curling off his shoulders, a sly heated smile at the viewer
-- *easterner-woman: throwing her head back in a laugh with one foot kicked up behind her, the torch-staff swung out to the side in one hand, a long rain of sparks arcing off it across the panel
--  elf-man: a sweeping step across the panel, writing his own name in the air with one gauntleted fingertip in a looping trail of fire, the other iron gauntlet resting on his hip, a sweet, cruel smile at the viewer
--  elf-woman: chin up, one heeled sandal forward, a crown of little flames floating above her head, the wand held up at shoulder height like a scepter, the other hand on her hip, a vain smirk at the viewer
-- *northerner-man: mid-yawn with his feet apart, stretching both arms up with the oven poker in one fist, its flaming tip high in the panel, a heavy-lidded yawn at the viewer
-- *northerner-woman: chin raised imperiously, standing with one heeled boot forward, the glowing firebird feather held up beside her face like a fan, a ring of fire curling round her in the shape of spread wings, a proud smile at the viewer
--  orc-man: feet planted wide and belly out, roasting one fat sausage on a stick over the live coals of the brass brazier staff held upright in his other fist, sparks drifting, laughing heartily at the viewer with one eye winking
--  orc-woman: posed with her feet crossed at the ankle, a small sealed note held up in one hand catching fire at its corner, the ember orb glowing over her other palm, a sultry smirk at the viewer
-- *southerner-man: arched back on one bare foot with the other leg kicked out behind, the fire-knife spun in a blazing circle above his head, both ends trailing flame, a fierce showman's grin at the viewer
-- *southerner-woman: a hip-swaying shimmy on her bare feet set apart, the coconut-shell cup raised in a toast to the viewer, a fireball spinning on one fingertip of her other hand, a flashy wink
-- *westerner-man: feet apart, the blackened staff held out along the panel's diagonal, its ember barely glowing, his other hand cupped to his ear as if waiting for applause, a smug grin at the viewer
-- *westerner-woman: the gold-capped staff thrust up along the panel's diagonal with its ball of living fire, sandals planted apart, her other arm flung across her chest palm-out, the palla billowing like smoke, embers swirling, a smouldering look at the viewer
--  wolfkin-man: leaning back on one heel, tossing a fireball up from one paw, the brass-capped staff laid behind his neck with his other wrist hooked over it, a cocky fang-baring grin at the viewer
--  wolfkin-woman: mid-spin on the ball of one heeled foot, both war fans open and trailing ribbons of flame in a spiral around her, the paneled skirt flaring, a sultry half-lidded smile at the viewer over one fan
-
-**idle**
-
--  catkin-man: a brawler's stance, feet wide and knees bent, the fire tome tucked shut under his left arm, his right fist clenched at his hip wreathed in flame, scowling to the right
--  catkin-woman: feet apart and hip cocked, the ruby-tipped staff held low in one hand with its burning tip trailing near the ground behind her heel, the other hand on her hip, grinning to the right
--  dragonkin-man: feet apart with one heel lifted, the fire-crowned staff twirled upright like a baton in his left hand, a ribbon of flame trailing off its crown, his right hand on his hip, a cocky grin to the right
--  dragonkin-woman: knock-kneed, one boot toe turned in, the ruby wand twirled point-down at her hip trailing flame, her other hand tugging her hat brim, a smoldering look to the right
-- *easterner-man: feet apart with his weight on one hip, the iron fire tongs hanging from his right hand, a ball of flame bobbing on his left palm, a sly smile to the right
-- *easterner-woman: bouncing on her toes with her feet apart, the torch-staff held slanted forward in her right hand with its flaming head by her shoulder, sparks dripping, her left fist pumped at her hip
--  elf-man: feet together, one iron gauntlet held palm-up at chest height with a small flame dancing on it, the other gauntlet tucked behind his back, a sweet smile to the right
--  elf-woman: standing with her weight on one hip, the flame wand held up beside her face with a small flame flickering at its tip, the other hand on her hip, chin tilted up to the right
-- *northerner-man: slouched with his feet apart, the oven poker propped upright in his right hand with its flaming tip by his ear, his left hand scratching his belly, a sleepy look right
-- *northerner-woman: standing with her heels together, the firebird feather held upright in her right hand at chest height with little sparks dripping off it, her left hand on her hip, chin up
--  orc-man: feet apart, the brass brazier staff planted upright beside him with its coals glowing, his free hand patting his belly, beaming to the right
--  orc-woman: standing with her weight on one hip, the ember orb hovering by her shoulder on its own, one hand on her hip, the other holding a sealed note between two fingers, a sultry smirk to the right
-- *southerner-man: bouncing on wide-set bare feet, the fire-knife held upright in his right hand with both ends burning, his left hand flourishing out to the side at chest height, a showman's grin to the right
-- *southerner-woman: bare feet apart with one hip cocked, the coconut-shell cup held at her hip in her left hand, snapping the fingers of her right by her cheek so a little flame pops up, grinning to the right
-- *westerner-man: weight on one hip with his feet apart, the blackened staff upright in his left hand, the right hand admiring its gold-ringed nails, a small flame on one fingertip, a smug look to the right
-- *westerner-woman: weight on one hip, the gold-capped staff upright at her right side, its fire ball beside her head, a small ember cupped on her left palm, a smouldering look to the right
--  wolfkin-man: feet apart, facing right, the short staff held head-down in his right paw with the flame-cage by his knee, his left paw tossing a small fireball up and catching it, a cocky grin
--  wolfkin-woman: standing with her feet crossed and her weight on one hip, one war fan open and fanning lazily at her chest, the other fan closed in her hand at her hip, a sultry smile to the right
-
-**attack**
-
--  catkin-man: a huge punch to the right off his front foot, the fire tome open in his other paw, a giant fist of fire launched from his knuckles and blasting apart at the right end of the box, yelling
--  catkin-woman: feet wide on the left, the ruby-tipped staff thrust out to the right, a roaring stream of fire pouring from the ruby and ending inside the box, a hungry grin
--  dragonkin-man: stepping long to the right, the staff swept forward in one hand, a roaring stream of fire breathed from his jaws out to the right and ending inside the box
--  dragonkin-woman: standing side-on, the ruby wand flicked forward to the right, one heart-shaped fireball sailing out and bursting into a shower of embers inside the box
-- *easterner-man: standing on the left, the iron fire tongs flicking three glowing coals out to the right, each bursting into a hissing puff of scalding steam and flame
-- *easterner-woman: standing on the left with her feet apart, the torch-staff swung out level to the right, a rolling burst of festival sparks and little fireworks popping along its path
--  elf-man: standing on the left, one iron gauntlet whipped out to the right, a long lash of fire cracking from his palm like a whip and snapping at the right end of the box, his ponytail flaring
--  elf-woman: feet planted on the left, the wand flung out to the right, a roaring stream of fire shaped like a phoenix bursting out to the right and ending inside the box, her ponytail whipping
-- *northerner-man: a low raking sweep to the right as if raking out a stove, the oven poker dragged along the ground, a low rolling wall of embers and flame spilling out to the right end of the box
-- *northerner-woman: standing on the left, the firebird feather flicked out to the right, a flaming firebird with spread wings swooping out level and bursting at full reach
--  orc-man: standing on the left, the brazier staff swung forward like a censer in both hands, a spray of live coals flung out to the right in an arc and bursting into small flames inside the box, laughing
--  orc-woman: standing on the left with her feet apart, one arm thrust out to the right, the ember orb hurled out and bursting into a rolling wave of flame that ends inside the box
-- *southerner-man: stepping through to the right on bare feet, the fire-knife spun before him at full reach, flinging a rolling wheel of fire along the ground to the right edge of the box
-- *southerner-woman: an overarm pitch to the right from her planted bare feet, one big fireball hurled out level and bursting at the far end of the box in a splash of flame, the coconut-shell cup held safe at her hip
-- *westerner-man: a lazy one-handed toss to the right, the ember lobbed off the staff's tip in a high arc and bursting into a big round fireball at the far end of the box
-- *westerner-woman: the staff's butt struck on the ground on the left, three small lava geysers erupting one after another along the ground to the right, the last ending inside the box, the palla flying
--  wolfkin-man: feet set apart, the staff swung forward in both paws, three fireballs fired one after another from the flame-cage head, streaking to the right and bursting inside the box
--  wolfkin-woman: a sweeping fan-dance turn to the right, both war fans swung out at full reach, a crescent wave of flame rolling out to the right and ending inside the box
-
-**serious**
-
--  catkin-man: feet planted wide, the fire tome slammed shut in one paw with flames leaking out between its iron covers, the other fist clenched at his chest, a furious glare to the right
--  catkin-woman: feet planted, the ruby-tipped staff held upright before her face in both hands, the fire at its tip flaring, a hard glare to the right through the flames
--  dragonkin-man: feet apart, the staff upright in the crook of his arm, smoke curling from his nostrils as he draws a deep breath, the grin gone, eyes narrowed to the right
--  dragonkin-woman: standing with her feet planted, the hat brim tugged down over one eye, the ruby wand pointed right at chest height, a ring of small flames round her boots
-- *easterner-man: feet planted, the iron fire tongs gripped in one fist, both palms burning bright, steam hissing round his bare shoulders, the sly smile gone hot and hard
-- *easterner-woman: a wide fighting stance with her knees bent, the torch-staff planted butt-down and slanted before her in both hands, its flames roaring up beside her face, a fierce grin to the right
--  elf-man: feet apart, one iron gauntlet slowly closing into a fist at chest height with flames squeezing out between the fingers, the sweet smile gone cold, staring right
--  elf-woman: feet apart, one hand raised palm-out at shoulder height in an imperial command, the wand tucked through her sash, sparks rising off her hair, eyes glinting orange to the right
-- *northerner-man: feet planted wide, the oven poker held low at his side with its tip blazing white, the sleepy eyes snapped wide open and glowing, the beard smouldering, a hard stare right
-- *northerner-woman: feet apart, the firebird feather pointed straight to the right with flames licking along its edge, her other hand pressed to her kokoshnik, a cold glare
--  orc-man: feet planted wide, both hands on the brazier staff, its butt slammed down beside his boot, the coals flaring white-hot, the grin gone, a hard stare to the right
--  orc-woman: feet planted apart, the ember orb held up at face height in one hand and glowing white-hot, her half-lidded eyes cold to the right
-- *southerner-man: feet planted wide, the fire-knife held upright before his face with both ends roaring, the grin gone fierce, glaring to the right through the flames
-- *southerner-woman: bare feet planted apart, the coconut-shell cup set on her hip, her free hand held out flat to the right with a fireball crackling above the palm, the grin gone, a hard glare
-- *westerner-man: feet apart, the blackened staff planted beside him with its ember flaring white-hot now that he bothers, the smugness gone, the heavy-lidded eyes hard to the right
-- *westerner-woman: feet planted apart, the staff thumped upright beside her, her free hand clenched into a fist wreathed in fire at chest height, the dark eyes blazing to the right
--  wolfkin-man: feet apart, the short staff pointed at the foe at a slant in one paw, its flame-cage head blazing, the other paw balled at his hip, a snarl to the right
--  wolfkin-woman: feet planted apart, both war fans open and ablaze, crossed before her chest, a cold amber stare over them to the right
-
-**victory**
-
--  catkin-man: feet apart, arms folded with the fire tome tucked under one, muzzle turned up and aside with a 'hmph', cheeks flushed
--  catkin-woman: standing with her feet apart, the ruby-tipped staff upright in one hand, whistling innocently with her eyes turned away, a little curl of smoke rising from behind her back
--  dragonkin-man: a ringmaster's bow with one foot slid back and one arm sweeping low, the staff upright in his other hand, grinning up at the right
--  dragonkin-woman: standing with her feet apart, the ruby wand in one hand, yanking the brim of her witch's hat down over her eyes with the other, blushing, a small heart-shaped flame popping beside her head
-- *easterner-man: standing with his feet apart, the iron fire tongs tucked under one arm, blowing a little curl of flame off one fingertip, a sly wink
-- *easterner-woman: a little hop with her feet together, the torch-staff in one hand, the other fist pumped at chest height, sparks raining round her, a huge grin
--  elf-man: feet together, blowing out the small flame on one gauntleted fingertip like a candle, the other gauntlet at his chest, a sweet, half-lidded smile
--  elf-woman: standing with one leg forward, the wand pointed to the right, a little firework of sparks bursting into a crown shape at its tip at head height, a smug grin
-- *northerner-man: standing with his feet apart, the oven poker tucked under one arm, patting a huge yawn with his other hand, the eyes already closing
-- *northerner-woman: standing with her heels together, the firebird feather at her side, holding out the back of her other hand at chest height as if for a kiss, chin up
--  orc-man: feet apart, the brazier staff upright in one hand, tossing a little fireball up from his other palm that pops at head height, laughing
--  orc-woman: standing with her feet crossed, the ember orb floating by her hip, dipping into a small polite curtsy, one hand on her chest, smirking
-- *southerner-man: standing with his feet apart and his chest out, the fire-knife held upright in his right hand with both ends burning, his left fist pumped at chest height, roaring for cheers
-- *southerner-woman: standing with one hip cocked and her bare feet apart, the coconut-shell cup tipped to her lips for a long sip, a peace sign by her eye with her other hand, winking
-- *westerner-man: standing with his feet crossed, the staff in the crook of his arm, both hands framing his own face at chin height, a dazzling smug smile
-- *westerner-woman: standing with her feet crossed, the staff upright in the crook of her arm, tracing a small glowing flame sigil in the air at chest height with one fingertip, a proud smirk
--  wolfkin-man: feet apart, the staff held upright against his shoulder, flicking a tiny flame off one fingertip toward the right like a crumb, a cocky fang-baring grin
--  wolfkin-woman: standing with one foot pointed forward, one war fan open over her mouth, her eyes smiling over it, the other fan closed at her hip
-
-**leisure**
-
--  catkin-man: sitting on his heels, toasting one marshmallow on a stick over a small flame on his fingertip, scowling as if he hates it, the fire tome beside his knee
--  catkin-woman: standing with her feet apart, the ruby-tipped staff leaning upright against her hip, counting silver coins from her palm into one small pouch to repay the tavern, a guilty scowl
--  dragonkin-man: standing with his ankles crossed, juggling three small fireballs in an arc at chest height, the staff tucked under one arm, a showman's grin
--  dragonkin-woman: standing with her weight on one hip, the ruby wand tucked in her hat band, reading one love letter with a scowl and a blush, its corner smoldering in a little heart of flame
-- *easterner-man: lying on his side propped on one elbow with his knees bent, the iron fire tongs beside his hip, fanning his flushed face with one paper fan, a lazy sly smile
-- *easterner-woman: skipping in place on one foot, the torch-staff leaning slanted against her shoulder, swinging one small paper festival lantern on a string at her side, humming
--  elf-man: standing with his weight on one hip, branding a tiny flower pattern onto one leather bookmark held in one gauntlet with a glowing fingertip of the other, a sweet smile
--  elf-woman: standing with one hip out, the wand tucked through her sash, practising her signature 'Flame Empress' in big looping letters on one sheet held against her forearm, smug and pleased
-- *northerner-man: squatting on his heels with his knees wide, the oven poker held upright before him, warming both hands over the little flames on its tip, eyes closed contentedly
-- *northerner-woman: standing with her weight on one hip, the firebird feather in one hand, admiring her own reflection in one small gold hand mirror held up in the other
--  orc-man: standing with his feet apart, the brazier staff in the crook of his arm, playing one small harmonica, his belly bouncing in time, one eye winking
--  orc-woman: standing with her ankles crossed, the ember orb floating by her hip, reading one folded newssheet about a burned supply depot, a sweet smirk
-- *southerner-man: standing with his feet apart, the fire-knife held upright beside him with one end burning, roasting one small skewer of fish over its flame, eyes half-closed
-- *southerner-woman: standing with her ankles crossed, the coconut-shell cup hooked on two fingers, blowing on the freshly painted nails of her other hand, a tiny flame on one fingertip drying them
-- *westerner-man: standing with one hip out, the staff leaning upright against his shoulder, admiring himself in one small hand mirror and fixing one gold curl with a fingertip
-- *westerner-woman: standing with her ankles crossed, the staff leaning upright against her side, sealing one rolled letter with a blob of wax melted on her flaming fingertip, a grand little smile
--  wolfkin-man: standing with his ankles crossed, walking a small flame across the knuckles of one raised paw like a coin, the staff tucked under his other arm
--  wolfkin-woman: standing with her weight on one hip, both war fans closed in one hand, puzzling over one stolen battle plan held upside down in the other, head tilted
-
-**rest**
-
--  catkin-man: sitting slouched with his legs stretched out and crossed at the ankle, the fire tome beside his boots, arms folded tight, pretending he isn't tired (A: eyes shut, scowling hard; B: a huge yawn hidden behind one paw, ears flat)
--  catkin-woman: sitting leaning back on one hand with one knee up, the ruby-tipped staff laid beside her, eating one hot red pepper whole (A: a crunchy bite; B: a puff of flame from her mouth, eyes watering, grinning)
--  dragonkin-man: sitting on his heels, a clay mug of hot cinnamon cider in both hands, the staff laid beside him (A: a slow sip; B: a satisfied sigh, a smoke ring puffed from his nostrils)
--  dragonkin-woman: sitting with her knees drawn up, the ruby wand laid beside her, one mug of cocoa she heated herself held in both hands (A: a small sip; B: a heart-shaped puff of steam, scowling at it)
-- *easterner-man: sitting on the ground with his legs stretched out and crossed at the ankle, the iron fire tongs across his lap, one boiled egg in his hand (A: cracking the boiled egg on his forehead; B: a bite of the egg, a happy sigh)
-- *easterner-woman: standing with her feet apart, leaning on the torch-staff planted slanted beside her, one roasted sweet potato in her other hand (A: blowing on the hot sweet potato; B: a big happy bite of the sweet potato)
--  elf-man: standing at ease with his heels together, his gauntleted hands clasped behind his back (A: eyes half-closed, humming; B: a slow sweet smile, one eye opening)
--  elf-woman: kneeling up on both knees, the wand tucked through her sash, holding one baked sweet potato warmed by her own flame, blowing on it (A: blowing on it, cheeks puffed; B: a careful bite, eyes watering at the heat)
-- *northerner-man: curled up on his side on the ground with his knees drawn in, the oven poker hugged to his chest, its flame dimmed to a glow, fast asleep (A: asleep, a slow breath; B: a little snore bubble at his nose)
-- *northerner-woman: standing with her weight on one hip, the firebird feather in one hand, one glass of tea in a silver holder held in the other (A: a dainty sip from the glass; B: the glass lowered, a satisfied little sigh, the eyes closed)
--  orc-man: standing with his weight leaned on the brazier staff planted upright beside him, his feet apart, fanning his face with one hand, steam rising off his bald head (A: fanning fast, cheeks puffed; B: fanning slowly, eyes closed, a happy sigh)
--  orc-woman: sitting with her legs folded to one side, the ember orb floating low beside her, a tiny flame on one fingertip that she blows out and snaps alight again (A: a puff, the flame out; B: a snap, the flame back, a polite smile)
-- *southerner-man: sitting on his heels with his knees apart, the unlit fire-knife laid across his thighs, cooling his scorched fingertips in one small bowl of water (A: the fingertips dipped in the small bowl of water, a wince; B: blowing on his fingers, a relieved grin)
-- *southerner-woman: sitting with her legs folded to one side, leaning back on one hand, the coconut-shell cup balanced on her knee, her face tipped up to the sun, eyes closed (A: eyes closed, the face tipped up to the sun, the cup on her knee; B: one eye opened, a lazy grin, the cup on her knee)
-- *westerner-man: sitting sideways on the ground with his legs folded, the staff upright against his shoulder, picking seeds from one split pomegranate (A: one red seed popped between his lips; B: a bored, pretty pout, chewing)
-- *westerner-woman: sitting sideways on the ground with her legs folded to one side, the staff laid beside her, roasting one chestnut over a small flame on her fingertip (A: the chestnut held over the fingertip flame; B: the chestnut popped open, blowing on it)
--  wolfkin-man: sitting cross-legged, the staff leaning upright against his shoulder, gnawing one stick of liquorice root (A: chewing the root; B: pointing it at nobody, a cocky grin)
--  wolfkin-woman: sitting with her legs crossed at the knee, leaning back on one hand, both closed war fans in her lap, holding one small cup of chilled plum wine (A: a slow sip; B: the cup lowered, a sultry sigh)
-
-**work**
-
--  catkin-man: [Doctor] kneeling on one knee, heating a small knife blade in a flame on his palm to clean it, the fire tome laid on the ground beside him (A: the blade held in the flame; B: the glowing blade lifted and inspected, a grumpy frown)
--  catkin-woman: [Cooking] standing with her feet apart, the ruby-tipped staff leaning upright beside her, holding a small frying pan over the flame on her open palm, cooking one pancake (A: the pancake flipped up at head height; B: caught in the pan, scorched black, a sheepish grin)
--  dragonkin-man: [Artistry] standing with his feet apart, the staff upright in his left hand, shaping a small dancing flame on his right palm (A: the flame a small shapeless lump; B: the flame shaped into a tiny dancer, a proud grin)
--  dragonkin-woman: [Cooking] standing with her feet apart, one skewer of mushrooms in one hand, browning them with the flame from the ruby wand in the other (A: the flame licking the mushrooms; B: the skewer held up, the mushrooms scorched into little hearts, scowling)
-- *easterner-man: [Cooking] crouched on his heels before one small clay pot of stew, the iron fire tongs in his right hand, feeding glowing coals into the fire under it (A: a glowing coal held in the tongs over the fire; B: the coal dropped in, the stew bubbling, a sly sniff)
-- *easterner-woman: [Cooking] standing with her feet apart, the torch-staff leaning slanted against her shoulder, grilling one bunch of meat skewers over a small flame cupped in her left palm (A: the skewers held over the flame in her palm; B: the skewers turned over the flame, sizzling, a happy sniff)
--  elf-man: [Intimidation] standing with his feet apart, snapping the fingers of one iron gauntlet toward the right, each snap bursting a shower of sparks, a sweet smile (A: the gauntleted fingers poised to snap; B: the snap, a burst of sparks)
--  elf-woman: [Cooking] standing with her weight on one hip, toasting one round loaf on a long fork over the flame from the wand in her other hand, chin tilted up grandly (A: the loaf turned over the wand's flame; B: the loaf held up golden and steaming, a grandiose smile)
-- *northerner-man: [Cooking] standing with his feet apart, toasting one round flatbread held on the oven poker's flaming tip at chest height, turning it slowly (A: the round flatbread held on the oven poker's tip in the flames; B: the round flatbread turned over on the oven poker's tip, browned)
-- *northerner-woman: [Tailoring] standing with her feet apart, the firebird feather tucked into her kokoshnik, cutting one length of scarlet silk held over her forearm with shears (A: the shears open at the edge of the scarlet silk; B: the shears closed, a cut run along the scarlet silk)
--  orc-man: [Smithing] standing with his feet apart, the brazier staff leaning upright against his leg, heating one iron bar held in tongs in a flame cupped in his other hand (A: the bar held in the flame, glowing red; B: the bar glowing white-hot, a pleased grin)
--  orc-woman: [Roguery] standing with her weight on one hip and her ankles crossed, the ember orb floating under one brandy snifter held at chest height, warming it in its glow, a polite sultry smirk (A: the snifter swirled over the ember orb; B: the warm snifter lifted off the ember orb and offered out to the right, eyes half-lidded)
-- *southerner-man: [Artistry] dancing for the room on stamping bare feet, the fire-knife twirled upright at his side with both ends burning, a big showman's grin (A: the fire-knife twirled at his right side, the left bare foot stamping; B: the fire-knife passed behind his back to his left hand, the right bare foot stamping)
-- *southerner-woman: [Lore] standing with her bare feet apart, pouring a drink from one small clay jug into the coconut-shell cup, then lighting it with a snap of her fingers (A: the small clay jug tipped over the coconut-shell cup; B: a snap of her fingers over the coconut-shell cup, a little blue flame on the drink, the jug at her hip)
-- *westerner-man: [Tailoring] standing with his feet apart, the staff leaning upright against his shoulder, pressing one folded silk shirt over his forearm with a small iron heated by a flame on his palm (A: the small iron set down on the folded silk shirt over his forearm; B: the small iron slid along the silk shirt, a puff of steam)
-- *westerner-woman: [Lore] standing with her feet apart, the staff leaning upright beside her, warming one clay jug of wine over a flame on her palm to serve at the tavern (A: the clay jug held over the palm flame, steam rising; B: the steaming wine poured from the jug into one cup)
--  wolfkin-man: [Alchemy] standing with his feet apart, the staff tucked under one arm, dropping a pinch of red powder into one glass flask held at chest height (A: the pinch held over the flask's mouth; B: the powder dropped in, a puff of flame from the flask, a grin)
--  wolfkin-woman: [Artistry] up on the toes of one foot, practising one fan-dance step, one war fan open beside her face and the other low at her hip (A: both fans swept to one side, one heel lifted; B: the fans swapped in a slow half-turn)
-
-## frost-magic
-
-**who** (name | persona | twist | clothes)
-
--  catkin-man: Catkin drowsy frost mage | Sleepy slacker | snow-leopard who freezes the river only to nap on it | a fitted white long coat buttoned high to the collar and cut close to his slim waist, its sleeves pushed up over his rosetted furry forearms, a loose charcoal scarf, tight charcoal breeches, the long coat's heavy front skirts falling over them, pushed out round and full, soft white knee boots
--  catkin-woman: Catkin frost ledger-witch | Grudge-keeper schemer | petty grudge-keeper who logs every slight in a frost-bound ledger and repays each one exactly | a lavender bolero trimmed in white fur over a fitted lavender bodice cut out in a diamond at the cleavage and at the waist, the bust fully covered, a short orchid fur-trimmed skirt closed at the front over fitted orchid shorts, orchid thigh-high boots with ice-blue laces, the frost-bound ledger chained at her hip
--  dragonkin-man: Dragonkin ice king | Cool envoy | winter envoy who negotiates truces in a blizzard | a closed navy court coat with frost-white fur trim, buttoned to the throat and pulled tight over his broad chest, cinched at the waist with a silver belt, the sleeves ending at the elbow over his thick scaled forearms, tight white breeches under the court coat's stiff navy skirts, the skirts full at the front, tall navy boots
--  dragonkin-woman: Dragonkin ice duchess | Ice duchess | ice duchess who freezes a ballroom floor wherever she fights and expects her enemies to dance | a backless teal gown with a fitted bodice and a long flowing skirt slit to the hip, a white fur stole, pale gold cuffs and shoulder chains, white heeled boots
-- *easterner-man: Korean winter scholar | Kuudere frost poet | winter scholar who brushes a winter poem in frost on every enemy's armour and thaws only those who can finish the verse | a long flowing elven over-robe of slate-blue silk embroidered with silver leaves, an ice-blue inner layer, a thin silver circlet, soft white boots
-- *easterner-woman: Japanese yuki-onna ice witch | Kuudere ice witch | ice queen who secretly knits scarves for the whole company and leaves them folded outside the tents | a white silk kimono with a pale blue snowflake pattern, worn off both shoulders with the collar wrapped snug across the bust and the bust fully covered, parted at one leg over a pale blue under-kimono, a pale blue obi, a pale blue fur-trimmed shawl, white tabi and white lacquered geta
--  elf-man: Elf winter mage | Kuudere ice king | ice king who frosts the wine of anyone sitting too close, then stays to listen | a high-collared ice-blue robe trimmed in white fur, open down the front over a bare slender chest, an indigo belt, its heavy fringed ends hanging over the front, full at the front, fitted indigo pants, white fur-topped boots
--  elf-woman: Elf cryomancer | Weary kuudere | aloof cryomancer who keeps the wounded's fevers down all night and leaves before dawn | an elegant fitted midnight-blue gown with a slit to mid-thigh over fitted midnight-blue shorts, bare shoulders, silver filigree, long detached sleeves, thigh-high silver-trimmed boots
-- *northerner-man: Nordic ice jarl | Tsundere | frozen-hearted jarl who swears he hates the stray kitten he keeps warm under his mantle | frost-rimed steel plate in the knightly style: a breastplate moulded to his huge chest, layered pauldrons, gauntlets, a heavy white fur mantle, tight navy leather breeches, steel greaves over fur-lined boots
-- *northerner-woman: Slavic frost countess | Onee-san | Russian-lady frost countess in a gothic gown who scolds her squad for catching cold | a black gothic Victorian gown: a structured, boned midnight-blue velvet corset bodice cut low with the bust fully covered, a high black lace collar open at the throat, long sheer black lace sleeves, a full floor-length black skirt over a layered midnight-blue underskirt, black heeled boots
--  orc-man: Orc frost-guard | Loyal guardian | frost-guard still keeping watch over his dead chieftain's barrow | a big white fur mantle closed at the throat with an iron clasp over a high-necked quilted ice-blue winter tunic buttoned to the throat over his huge chest, slate-grey bracers, thick slate-grey wool trousers, full at the front, frost-rimed fur boots
--  orc-woman: Orc ice witch | Strict governess | prim etiquette mistress who freezes anyone who chews with their mouth open | a skin-tight high-necked dusty-rose governess dress buttoned from throat to hem, a white lace collar and cuffs, white gloves, spectacles on a silver chain, white heeled boots
-- *southerner-man: Indian-style bazaar ice-seller | Genki | freezes sherbet for the whole bazaar in the hottest week, bundled in his feather cloak against his own frost, and claps every time a cup sets | a long hooded elven cloak of white swan feathers clasped with a silver leaf, over a fitted moss-green wool jerkin, a cream scarf, snug grey trousers, soft felt boots
-- *southerner-woman: Indian-style mountain frost-witch | Serene ascetic | mountain frost-witch who came down from the high snows to the company and still meditates on the coldest ridge every dawn | a heavy white snow-leopard fur mantle over a short pale-blue silk choli, fitted and stiffly lined, fully covering the bust, a bare midriff, a long slate-grey wool wrap skirt slit to the knee, silver bangles, fur-lined boots
-- *westerner-man: European winter lord | Gentleman | winter lord who serves hot tea to the enemies he has just frozen solid, once they thaw | a long ice-grey officer's greatcoat with a wide white fur collar, silver frogging and silver epaulettes, buttoned to the chest, white gloves, grey breeches, tall black riding boots
-- *westerner-woman: European canal-skater witch | Genki witch | canal-skater witch who freezes a road across any river and races the company down it | a skin-tight periwinkle wool skating dress with a fur-trimmed collar and cuffs, a short flared skirt at mid-thigh over fitted periwinkle shorts, white knit stockings, a white fur muff on a cord, laced boots with steel skate blades
--  wolfkin-man: Wolfkin frost mage | Tsundere | frost mage who swears he froze the water barrels to annoy everyone, so they would have ice in summer | an ice-blue fur-trimmed mantle over furry shoulders, a fitted white sleeveless tunic slit open down his furry chest, silver clasps, tight ice-blue pants, the tunic's long front hem falling over them, pushed out round and full, white fur-cuffed boots
--  wolfkin-woman: Wolfkin frost maiden | Icy yandere | keeps every love letter she was ever sent frozen in ice, and wants the sender to stay just as still | a skin-tight frost-white silk gown clinging from throat to ankles, sheer violet sleeves, frosted lace at the high collar, a violet ribbon choker, silver-heeled slippers
-
-**splash**
-
--  catkin-man: floating as if lying on an invisible chaise, propped on one elbow with his ankles crossed, the crystal wand twirling a snowflake on its tip, mid-yawn, half-lidded eyes on the viewer
--  catkin-woman: posed on crossed feet, the frost-bound ledger floating open before her chest on its chain, its pages tearing loose in a spiral of ice blades, one finger on a line, looking down her nose at the viewer
--  dragonkin-man: turning on one heel in a slow courtly pivot, sweeping the ice-crystal scepter in an arc that leaves a trail of frost crystals round him, his mane and coat skirts swinging, a cool gaze at the viewer
--  dragonkin-woman: a deep ballroom curtsy, one foot slid behind, the long skirt held out wide in one hand, the frost-crystal orb on her other palm, frost ringing her heels, a condescending glance at the viewer
-- *easterner-man: a slow turning step across the panel, the frost brush swept out low to one side, a long trail of ice crystals curling up from its tip in a spiral, the robe's sleeves swirling, a cool stare at the viewer
-- *easterner-woman: drifting sideways a hand's width above the ground with her toes pointed down, her long hair and sleeves streaming in a swirl of snow, the frost wand held loosely at her side, a cold look at the viewer
--  elf-man: one palm pressed flat to the ground as he kneels on one knee, frost bursting out across the floor from it, the frost-rimed grimoire open in his other hand, a cold distant stare up at the viewer
--  elf-woman: floating a little above the ground with her legs together and her toes pointed down, the crystal staff held upright beside her, snowflakes swirling around her hem, a cool half-lidded stare at the viewer
-- *northerner-man: slamming the rune staff's butt down beside his boots set wide, frost crystals bursting up round them, the white fur mantle billowing, a cold glare at the viewer with the corners of his mouth slipping
-- *northerner-woman: turning on one heel with the full skirt swirling, the crystal staff upright in her left hand, snowflakes and ice shards spiralling off her raised right palm, a sly smile at the viewer
--  orc-man: upright with his heels together, one fist pressed over his heart in a vow, the other hand on the ice-crusted bone staff planted upright beside him, frost curling off it, a solemn stare at the viewer
--  orc-woman: standing straight with her heels together, one gloved finger raised in a scolding tut, the other hand pushing up her spectacles, the ring of ice shards circling her, a prim look down her nose at the viewer
-- *southerner-man: a happy bounce on his felt boots with the knees bent, the brass sherbet cup held out to the viewer on one palm, frost blooming from his other hand in a swirl of snowflakes round it, a delighted rosy grin
-- *southerner-woman: standing perfectly still in the eye of a whirling snowstorm, the silver staff planted upright beside her, the fur mantle and long braid whipped sideways by the wind, a serene faraway look at the viewer
-- *westerner-man: a courtly stance with one boot forward, the cane hooked over his forearm, pouring a steaming arc of tea from the raised silver teapot into a cup, frost blooming round him, a warm smile at the viewer
-- *westerner-woman: gliding sideways across the panel on one skate blade, the other leg stretched out low behind her, arms spread, the frost wand trailing a ribbon of snowflakes, a breathless grin at the viewer
--  wolfkin-man: floating a paw's width off the ground with his legs crossed, the frost-rimed tome open in his lap, frost swirling round him, his face turned to the viewer in an annoyed scowl, cheeks faintly flushed
--  wolfkin-woman: weight on one hip, the ice-crystal wand pressed to her lips for silence, one ice-sealed love letter hugged to her bust, two more orbiting her, a sweet possessive smile at the viewer
-
-**idle**
-
--  catkin-man: slouched on his feet apart, the crystal wand dangling loosely from his right paw, a small snowflake swirling over his left palm at chest height, a sleepy half-lidded look to the right
--  catkin-woman: side-on to the right, boots a short step apart, back straight, the frost-bound ledger open on her left forearm, a quill poised at chest height in her right hand, a cool look
--  dragonkin-man: feet apart with his back straight, the ice-crystal scepter upright in his right hand with its foot by his boot, his left hand behind his back, a cool gaze right
--  dragonkin-woman: standing with her heels together, the frost-crystal orb hovering above her upturned palm at chest height, her other hand resting on the fur stole, chin raised to the right
-- *easterner-man: standing with his feet together, the frost brush held point-down in his right hand by his thigh with a thin trail of ice dripping from it, his left hand tucked in his sleeve, cool
-- *easterner-woman: standing with her geta together, the frost wand held point-down at her side, her free hand tucked into the fur-trimmed shawl, a cold breath of frost curling from her lips
--  elf-man: feet together, the frost-rimed grimoire held open on one forearm, the other hand raised palm-out at chest height in a drift of frost mist, a cold stare to the right
--  elf-woman: standing with her feet together, the crystal staff held upright in one hand, its butt beside her boot, a small swirl of frost over her other palm, a cool stare to the right
-- *northerner-man: feet apart, the rune staff upright in his right gauntlet with its ice crystal by his head, his left arm folded across his breastplate, chin up, a cold glare right
-- *northerner-woman: side-on to the right with her feet together, the crystal staff upright at her side in her left hand, frost curling off the fingers of her right hand at her waist, a calm smile
--  orc-man: feet apart like a sentry, the ice-crusted bone staff held upright before his chest in both fists, frost mist pooling round his boots, a solemn stare to the right
--  orc-woman: standing with her heels together and her back straight, gloved hands folded at her waist, the ring of ice shards circling her slowly, a prim look to the right
-- *southerner-man: felt boots apart, the brass sherbet cup held at his belly in his left hand, his right palm open at his side puffing little frost clouds, a cheerful grin to the right
-- *southerner-woman: feet together, the silver staff upright at her side in her left hand, her right hand at her chest with one small snowflake spinning above the palm, serene, facing right
-- *westerner-man: feet apart, the silver-capped cane planted beside his right boot under one gloved hand with frost creeping from its tip, the silver teapot held at his chest in his left hand, a courteous smile to the right
-- *westerner-woman: standing on her skate blades with her feet apart and her knees soft, the frost wand twirled in her right hand at chest height, her left hand tucked in the fur muff, a cheerful grin to the right
--  wolfkin-man: feet apart, facing right, the frost-rimed tome tucked shut under his left arm, frost dripping off the claws of his loose right paw, an annoyed scowl, cheeks faintly flushed
--  wolfkin-woman: standing with her feet together, the ice-crystal wand held up beside her cheek in one hand, the other hand at her collar, frost curling round her slippers, an icy stare to the right
-
-**attack**
-
--  catkin-man: standing on the left, flicking the crystal wand out to the right with a lazy wrist, a jagged spray of ice shards streaking right and ending inside the box, still yawning
--  catkin-woman: side-on on the left, the frost-bound ledger held open, its pages flying out to the right as a stream of spinning ice blades that ends inside the box
--  dragonkin-man: feet planted on the left, the scepter thrust out to the right at full reach, a blizzard of ice shards streaming out to the right and ending inside the box
--  dragonkin-woman: a graceful sweep of her arm to the right, a line of ice spikes racing out along the ground to the right from the frost-crystal orb and ending inside the box
-- *easterner-man: standing on the left, one long sweeping stroke of the frost brush slashed out to the right, a jagged wall of ice crystals growing up along its line to full reach
-- *easterner-woman: standing on the left with her geta together, blowing a long gust of freezing wind out to the right over her open palm, snowflakes and ice needles in the gust, the frost wand pointing along it
--  elf-man: standing on the left with the grimoire open on one forearm, the other hand thrust to the right, a volley of ice shards streaking out and ending inside the box
--  elf-woman: standing on the left, the crystal staff swept out to the right, a line of jagged ice spikes bursting up from the ground to the right and ending inside the box
-- *northerner-man: the rune staff swung out level to the right from a wide stance, a row of jagged ice spikes bursting up from the ground in a line to the right end of the box
-- *northerner-woman: standing on the left with her feet apart, the crystal staff thrust forward level in both hands, a long blast of jagged ice shards streaming out level to the right and ending inside the box, her skirt blown back
--  orc-man: standing on the left, the bone staff thrust out to the right, a row of jagged ice spikes bursting from the ground out to the right and ending inside the box
--  orc-woman: standing on the left with her feet apart, one gloved hand flung out to the right like a slap, the ice shards shooting out in a row and ending inside the box in a burst of frost
-- *southerner-man: his right palm thrust out to the right, a blast of frost and snowflakes freezing into a cluster of ice spikes at the far end of the box, the brass sherbet cup at his hip
-- *southerner-woman: her open right palm pushed out to the right, a rolling white blizzard gust sweeping out level across the box and ending inside it, snow and ice crystals in it, the silver staff upright in her left hand
-- *westerner-man: a courteous flick of the cane out to the right, a flurry of snowflakes swirling out and freezing into a tall block of ice at the far end of the box, the teapot held safe at his chest
-- *westerner-woman: spinning on one skate blade in a skater's pirouette on the left, the frost wand swept out, a ring of sharp ice shards flung out to the right and ending inside the box
--  wolfkin-man: feet set apart on the left, slamming the tome shut in both paws, a wave of jagged frost rolling out along the ground to the right and ending inside the box, cheeks flushed
--  wolfkin-woman: standing on the left, the ice-crystal wand thrust out to the right, a spray of sharp icicles shooting out to the right and ending inside the box, frost blooming at her feet
-
-**serious**
-
--  catkin-man: feet apart, eyes finally wide open and ice-cold, the crystal wand held upright before his face in both paws, frost creeping up his arms, staring right
--  catkin-woman: feet apart, the frost-bound ledger held open before her with its pages riffling in an icy wind, frost creeping from her fingers, a cold half-lidded stare to the right
--  dragonkin-man: feet apart, the scepter held upright before him in one fist, frost creeping up its length and spreading round his boots, an icy stare right
--  dragonkin-woman: standing with her heels together, the frost-crystal orb held up before her face, its cold light on her features, eyes narrowed, frost on her lashes
-- *easterner-man: feet apart, the frost brush held out to the right at arm's length, frost spreading across the ground from his boots, the cold eyes narrowed
-- *easterner-woman: feet apart, the frost wand pointed straight down at the ground beside her, frost spreading from its tip round her geta, the eyes cold to the right
--  elf-man: feet apart, frost creeping out across the ground from his boots, one hand flat on the open grimoire's page, an icy glare to the right
--  elf-woman: feet together, the crystal staff upright in one hand, the other hand pressed to her own brow, frost spreading over her fingers, a tired, cold stare to the right
-- *northerner-man: feet planted wide, the rune staff held upright before him at arm's length in one gauntlet, frost creeping up his arm, a cold glare right
-- *northerner-woman: feet apart, the crystal staff planted beside her with frost crawling up its shaft, her free hand raised at chin height, the smile gone, a cold stare to the right
--  orc-man: feet set apart, head bowed, breathing one long plume of frost across the ground to the right, the bone staff planted upright beside him, eyes raised and unblinking
--  orc-woman: feet apart, one gloved hand raised palm-out at shoulder height, the ice shards frozen in place before her like a wall, a cold glare to the right over her spectacles
-- *southerner-man: felt boots planted apart, the brass sherbet cup held to his chest, his other palm pressed out flat to the right with frost crusting over it, the grin gone, a firm frown
-- *southerner-woman: feet apart, the silver staff planted before her in both hands, its frost crystal flaring white and frost spreading round her boots, the eyes open and cold to the right
-- *westerner-man: feet apart, the cane held upright before his chest in both gloved hands with frost crawling up its shaft, the silver teapot hooked on one finger, the warm smile gone cold
-- *westerner-woman: feet planted apart on her skate blades, the frost wand pointed down at the ground before her, a ring of frost spreading round her boots, the grin gone, the eyes narrow to the right
--  wolfkin-man: feet planted apart, the tome snapped open in one paw, ice crystals forming round the other paw at chest height, an icy glare to the right, cheeks still faintly flushed
--  wolfkin-woman: feet together, the ice-crystal wand held upright before her face, one dead-eyed stare showing past it to the right, a frozen love letter crushed in her other fist
-
-**victory**
-
--  catkin-man: feet apart, a huge yawn behind one paw, the crystal wand dangling from the other, eyes watering
--  catkin-woman: standing with her feet together, the frost-bound ledger open on her forearm, crossing out one line with a flourish of the quill, a small satisfied smile
--  dragonkin-man: back straight, feet apart, the scepter tapped once on the ground so a ring of ice blooms round his boots, his left hand behind his back, a cool thin-lipped gaze
--  dragonkin-woman: standing with her heels together, the frost-crystal orb on one palm, offering the back of her other hand to the right to be kissed, eyes closed
-- *easterner-man: standing with his feet together, tucking the frost brush into his sleeve, turning his chin aside with a cold little 'hmph'
-- *easterner-woman: standing with her geta together, turning her face away and flicking a little frost off her fingertips, the frost wand at her side
--  elf-man: feet together, the closed grimoire under one arm, one snowflake resting on his raised fingertip at chest height, the faintest smile
--  elf-woman: standing with her feet together, the staff upright at her side, breathing out one small puff of frosty air, eyes closed, unimpressed
-- *northerner-man: standing with his feet apart, the rune staff planted upright beside him, turning his face away with his nose in the air, the cheeks pink, a little huff
-- *northerner-woman: feet together, the crystal staff upright at her side in her left hand, blowing a gentle kiss of snowflakes off her right gloved palm at chest height
--  orc-man: standing at attention with his heels together, the bone staff upright beside his boot, head bowed in silent thanks, eyes closed
--  orc-woman: standing with her heels together, gloved hands folded, the ice shards circling, one small satisfied nod, the hidden smile showing
-- *southerner-man: standing with his felt boots apart, clapping both hands at chest height with the brass sherbet cup hooked on one thumb, snow puffing out between his palms, beaming
-- *southerner-woman: feet together, the silver staff upright at her side, eyes closed, one fingertip catching a single falling snowflake at chest height, a faint smile
-- *westerner-man: standing with his heels together, the cane hooked over his forearm and the teapot in that hand, holding out one steaming teacup on its saucer to the right, a warm courteous smile
-- *westerner-woman: balanced on one skate blade with the other heel kicked up behind her, arms out at shoulder height, the frost wand in one hand trailing snowflakes, laughing
--  wolfkin-man: standing with his feet apart, the frost-rimed tome tucked under one arm, tossing one small ice rose to the right without looking, eyes shut in a huff, cheeks faintly flushed
--  wolfkin-woman: standing with her feet together, the ice-crystal wand held to her lips, blowing a soft puff of snowflakes off its tip to the right, a sweet possessive smile
-
-**leisure**
-
--  catkin-man: lying curled on his side, knees drawn up, head pillowed on one arm, sculpting one tiny ice cat by his nose with the crystal wand, sleepy-eyed
--  catkin-woman: standing with her ankles crossed, the frost-bound ledger chained at her hip, reading one gossip broadsheet held in both hands, a cool, faintly blushing smirk
--  dragonkin-man: sitting sideways with his legs folded neatly to one side, turning one carved ice chess piece in his claws, deep in thought, the scepter lying beside him
--  dragonkin-woman: standing on her toes in a waltz step, waltzing alone with her eyes closed, one hand raised to shoulder height and the other holding her skirt out, the frost-crystal orb floating at her hip
-- *easterner-man: standing with his feet together, the frost brush in his right hand, reading over one short poem on a paper strip in his left hand and striking out one word with a line of frost, unimpressed
-- *easterner-woman: kneeling in seiza on her heels, the frost wand tucked into her obi, knitting a long scarf on two needles in her lap, the face carefully blank
--  elf-man: standing with his ankles crossed, the grimoire tucked under one arm, chilling one goblet of red wine with a fingertip, frost creeping up the glass, a faint smile
--  elf-woman: sitting on her heels, the crystal staff laid beside her, chin tipped up, tracing a constellation at eye level with one fingertip, a hidden faint smile
-- *northerner-man: standing with his feet apart, the rune staff leaning upright against his shoulder, one small grey kitten peeking out from his fur mantle at his chest, scratching its chin with one finger, blushing and scowling
-- *northerner-woman: standing with her weight on one hip, the crystal staff leaning upright against her shoulder, one porcelain teacup held up at chin height, blowing frost on it to cool it
--  orc-man: standing with his feet together, the bone staff leaning upright against his shoulder, cupping one lit memorial candle in both hands at his chest, eyes lowered
--  orc-woman: standing with her heels together and her back straight, one book balanced flat on her head, gloved hands folded, the ice shards circling, the hidden smile
-- *southerner-man: standing with his felt boots apart, the brass sherbet cup hooked on his belt, tossing three small ice cubes from palm to palm at chest height, humming
-- *southerner-woman: standing with her feet together, the silver staff leaning upright against her shoulder, shaping one small ice flower in her cupped hands at chest height
-- *westerner-man: standing with his feet together, the cane hooked over his arm and the teapot set by his boot, reading one small book of poetry held in his gloved hand, a gentle smile
-- *westerner-woman: standing on her blades with her ankles crossed, both hands and the frost wand tucked in the fur muff, puffing rings of frosty breath into the air, giggling
--  wolfkin-man: standing with his feet apart, shaping a small ice rose on his open palm with the other paw's fingertips, the tome tucked under his arm, cheeks flushed, a tiny hidden smile
--  wolfkin-woman: standing with her weight on one hip, the ice-crystal wand in one hand, rereading one love letter sealed in a clear block of ice held in the other, a dreamy blush
-
-**rest**
-
--  catkin-man: sitting with his knees drawn up and his long tail wrapped round them like a scarf, chin on his knees, the crystal wand tucked under his arm, dozing (A: eyes shut, a snore bubble at his nose; B: the bubble popped, one eye cracked open)
--  catkin-woman: sitting on the ground with one leg crossed over the other knee, the frost-bound ledger in her lap, sipping iced lemonade from one glass (A: a small sip through her lips; B: an icy little breath, eyes half-lidded)
--  dragonkin-man: kneeling on one knee, one forearm resting on the raised knee, the scepter laid beside him, eyes closed, breathing out slow plumes of frost (A: a cold plume of breath, eyes closed; B: frost glittering on his snout, one eye opening, unbothered)
--  dragonkin-woman: sitting with her legs crossed at the knee, leaning back on one hand, the frost-crystal orb beside her, eating from one small cup of shaved ice with a tiny spoon (A: a small spoonful; B: wincing, a hand to her brow at the cold)
-- *easterner-man: sitting with his legs folded to one side, the frost brush laid on his knee, warming his pale hands round one cup of hot barley tea, steam rising (A: breathing on his cold hands round the cup; B: a small sip, the eyes closing)
-- *easterner-woman: standing with her geta together, the frost wand tucked into her obi, the shawl pulled snug round her, dozing upright, a little drift of snow settled on her hair (A: eyes closed, a slow puff of frost from her lips; B: the eyes opening, a small sigh)
--  elf-man: curled up on his side on the ground, knees drawn in, the grimoire hugged to his chest, dozing (A: asleep, frost forming on his lashes; B: a small shiver, curling tighter)
--  elf-woman: sitting on the ground with her legs folded to one side, hugging the upright crystal staff with her cheek against it, dozing (A: eyes closed, mouth shut; B: a small snore bubble at her nose)
-- *northerner-man: sitting on the ground with his legs stretched out, leaning back on both gauntlets, the rune staff laid across his thighs (A: breathing out one long plume of frosty breath; B: a sigh, the eyes closed)
-- *northerner-woman: sitting with her legs folded to one side, the crystal staff leaning upright against her shoulder, one small jar of berry jam and a spoon in her hands (A: a spoonful lifted to her lips; B: eyes closed, savouring it, a pleased smile)
--  orc-man: sitting on the ground with his back against the bone staff stood upright behind him, his knees drawn up and his arms folded on them, keeping watch with half-closed eyes (A: eyes half-closed, frost settling on his brows; B: his head snapping up, eyes open and watchful)
--  orc-woman: kneeling on her heels with her back straight, the ice shards circling slowly, polishing her spectacles held in both gloved hands with a corner of her lace cuff (A: breathing a frosty puff onto the lenses, squinting without them; B: holding them up to the light, a satisfied little nod)
-- *southerner-man: sitting on the ground with his legs stretched out and crossed at the ankle, bundled in the swan-feather cloak, the brass sherbet cup in his hands, spooning up the last of the sherbet (A: a spoonful lifted from the brass cup to his mouth; B: a happy shiver, the spoon back in the brass cup)
-- *southerner-woman: sitting on her heels with her back straight, the silver staff leaning upright against her shoulder, hands on her knees, eyes closed in the cold (A: eyes closed, a little white breath; B: a slow breath out, snow settling on her shoulders)
-- *westerner-man: sitting on the ground with his legs out crossed at the ankle, the cane leaning against his shoulder and the silver teapot beside his hip, sipping from one teacup held on its saucer (A: a small sip from the teacup; B: the teacup lowered to its saucer, a contented sigh in his beard)
-- *westerner-woman: squatting on her heels with her knees together, the frost wand tucked in the fur muff at her chest, one small cup of steaming hot chocolate in both hands (A: a careful sip from the cup; B: the cup lowered, a happy sigh in a puff of steam)
--  wolfkin-man: sitting with one knee up, the tome stood on end beside him, chewing one frozen fish on a stick held in one paw, cheeks faintly flushed (A: a big crunching bite; B: chewing with his muzzle scrunched, eyes squeezed shut from the cold)
--  wolfkin-woman: sitting with her legs folded to one side, the wand in her lap, her fluffy tail curled round into her arms and hugged to her bust, her cheek on it, dozing (A: eyes closed, a tiny frosty breath; B: a sleepy murmur, the tail hugged tighter)
-
-**work**
-
--  catkin-man: [Survival] sitting cross-legged beside one small hole frozen in the ice at his knee, the crystal wand tucked under his arm, a short fishing line dangling into the hole, sleepy-eyed (A: the line dangling, his head nodding; B: one fish yanked up flapping, a sleepy blink)
--  catkin-woman: [Negotiation] standing with her feet apart, the frost-bound ledger open on her forearm, tallying a debt with the quill (A: the quill raised, one eyebrow arched; B: the quill stabbed at a number, a cold smile)
--  dragonkin-man: [Negotiation] standing with his feet apart, the scepter tucked upright in the crook of his arm, sealing a folded truce letter with his silver ring (A: the letter held at his chest, the ring above the wax; B: the ring pressed into the wax, a puff of frost)
--  dragonkin-woman: [Artistry] standing with her heels together, chin raised, performing an ice dance for the crowd with the frost-crystal orb, glittering snowflakes swirling round her, an aloof smile (A: risen on her toes, one arm sweeping the frost-crystal orb up to head height, snowflakes swirling up from it; B: dipped low in a curtsy, the frost-crystal orb lowered to her waist, a ring of tiny snowflake dancers waltzing round her boots)
-- *easterner-man: [Lore] kneeling upright on both knees, the frost brush in hand, writing a column of characters down one long paper record laid on the ground before his knees (A: the frost brush lifted from the paper record; B: the frost brush drawn down the record, a column of frosted characters)
-- *easterner-woman: [Tailoring] standing with her geta apart, the frost wand tucked into her obi, wringing out one wet sheet in both hands, frost crackling along the cloth (A: the wet sheet twisted tight in her hands; B: the sheet shaken out, frozen stiff and dry)
--  elf-man: [Lore] standing with his feet together, the frost-rimed grimoire tucked in his indigo belt, copying a record into one open ledger on his left forearm with a quill, the ink frosting dry behind the nib (A: head bowed, the quill's nib pressed on the open ledger page, frost trailing the nib; B: head raised, the quill swept up and away to the right at shoulder height, the ledger tilted toward the viewer, the frosted line glinting, a cold small nod)
--  elf-woman: [Doctor] kneeling on one knee, the staff laid beside her, one palm held over one small bowl of water until frost forms, then lifting out a cold cloth (A: the palm over the bowl, frost spreading; B: a cold dripping cloth lifted out and wrung)
-- *northerner-man: [Leadership] standing with his feet apart, the rune staff upright in his left gauntlet, sealing one hiring contract held on his right forearm with a frost-rimed signet ring (A: the signet ring raised above the hiring contract on his forearm; B: the signet ring pressed into the hiring contract, a frosty seal left behind)
-- *northerner-woman: [Tailoring] standing with her feet apart, the crystal staff leaning upright against her shoulder, stitching the hem of one folded cloth (A: one folded cloth in her left hand at her waist, the needle in her right hand drawn up at chin height, the thread taut; B: the needle in her right hand pushed down into the folded cloth at her waist)
--  orc-man: [Survival] kneeling on one knee, the ice-crusted bone staff laid on the ground beside him, packing one fresh fish into a small crate of snow at his knee, frost mist round his boots (A: the fish laid in the snow; B: his palm pressed over it, frost spreading, a solemn nod)
--  orc-woman: [Tailoring] standing with her heels together, the ice shards circling, sewing one white lace collar held up at chest height with a fine needle (A: the needle pushed through the lace; B: the thread drawn taut at arm's length, inspecting the stitch)
-- *southerner-man: [Lore] standing with his felt boots apart, pouring rose syrup from one small jug into the brass sherbet cup, then frosting it with a fingertip until it sets (A: the small jug tipped over the brass sherbet cup; B: one fingertip touched to the brass sherbet cup, frost blooming, the jug at his hip, a delighted grin)
-- *southerner-woman: [Doctor] sitting on her heels, the silver staff leaning upright against her shoulder, grinding healing herbs in one small stone mortar held in her lap, frost rising off it (A: the pestle pressed down at the left side of the small stone mortar; B: the pestle ground round to the right side of the small stone mortar)
-- *westerner-man: [Cooking] standing with his feet together, the cane hooked over his forearm, serving hot tea from the silver teapot into one tin mug held in his other hand for the mess line (A: the silver teapot tipped, pouring into the tin mug in his other hand; B: the teapot righted, the steaming tin mug held out to the right)
-- *westerner-woman: [Athletics] standing on her skate blades with her feet apart, the frost wand tucked in the fur muff, shovelling sand from a small heap into one wooden bucket at the work yard (A: the shovel dug into the small sand heap; B: the shovel tipped over the wooden bucket, sand pouring in)
--  wolfkin-man: [Cooking] standing with his feet apart, the tome laid at his boots, whisking cream in one small bowl held in the crook of his arm, frost misting from the whisk, cheeks flushed (A: the whisk dipped deep in the bowl; B: the whisk lifted with a stiff white peak, a grudging nod)
--  wolfkin-woman: [Lore] standing with her feet together, one small glass-domed relic in one hand, writing its label in frost on the glass with the tip of the ice-crystal wand, an icy stare (A: the wand tip writing frost letters on the glass dome; B: the wand lowered, the glass dome turned to the right to show the label, a small icy smile)
