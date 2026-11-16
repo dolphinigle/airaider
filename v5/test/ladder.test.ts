@@ -96,7 +96,7 @@ describe('D-0367: the Prestige ladder', () => {
       for (const l of s.report?.lines ?? []) if (/^Prestige \d+ reached/.test(l) && !lines.includes(l)) lines.push(l);
     }
     expect(afterWeek1).toBe(0);
-    expect(lines[0]).toMatch(/^Prestige 33 reached: a 3★ recruit Unknown \(see Unknowns\)\.$/);
+    expect(lines[0]).toMatch(/^Prestige 33 reached: a 3★ recruit Unknown \(see Unknowns\)\. The manpower limit rises to 6\.5\.$/);
     expect(rungsPaid(s)).toBeGreaterThanOrEqual(1);
   });
 });

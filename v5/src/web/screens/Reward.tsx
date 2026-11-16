@@ -9,7 +9,7 @@ import { useEffect, useState } from 'react';
 import { faceKey, useSpeakOnShow } from '../voice';
 import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import type { SkillName } from '../../engine/data';
-import { canLevelUp, levelNote, freePens, freeRooms, housingFull, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText } from '../../engine/index';
+import { canLevelUp, levelNote, freePens, joinBlock, penCap, pensFull, rareDrops, rewardComment, skillBar, wage, unitStar, abilityText, attrsText } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, byId, findChoice, goodIcon, pct, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn, Face, Profile, Poses, Splash, Stars } from '../ui';
@@ -156,7 +156,7 @@ function Met({ s, m, cs, send }: { s: GameState; m: Merc } & Pick<ScreenProps, '
         <Profile m={m} />
         <Poses m={m} />
         <div className="row">
-          {!m.captive && <ChoiceBtn c={hire} send={send} kind="small go" why={housingFull(s, 'room')}>Hire</ChoiceBtn>}
+          {!m.captive && <ChoiceBtn c={hire} send={send} kind="small go" why={joinBlock(s, 'merc')}>Hire</ChoiceBtn>}
           {m.captive && <ChoiceBtn c={keep} send={send} kind="small go" why={pensFull(s)}>{`Keep ⛓ ${s.roster.pens.length}/${penCap(s)}`}</ChoiceBtn>}
           <ChoiceBtn c={pass} send={send} kind="small">Let go</ChoiceBtn>
         </div>
@@ -196,7 +196,7 @@ export function Reward({ s, cs, send }: ScreenProps) {
       <div className="rw-squad">{run.squad.map(id => <Victor key={id} s={s} id={id} say={rewardComment(s, run, id) ?? undefined} />)}</div>
       {s.roster.met.length > 0 && (
         <Panel className="rw-met" testid="met">
-          {s.roster.met.some(m => !m.captive) && freeRooms(s) <= 0 && <p className="warnline">{housingFull(s, 'room')}</p>}
+          {s.roster.met.some(m => !m.captive) && joinBlock(s, 'merc') && <p className="warnline" data-testid="hire-block">{joinBlock(s, 'merc')}</p>}
           {s.roster.met.some(m => m.captive) && freePens(s) <= 0 && <p className="warnline">{pensFull(s)}</p>}
           {s.roster.met.map(m => <Met key={m.id} s={s} m={m} cs={cs} send={send} />)}
         </Panel>

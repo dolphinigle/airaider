@@ -8,7 +8,7 @@ import {
 } from '../src/engine/roster';
 import { makeBuilding } from '../src/engine/base';
 import {
-  BACKGROUNDS, BATTLE_SKILLS, BODY_AXES, ELEMENTS, GENDERS, ICON_SETS, MARKS, MOODS, PERSONALITY_PAIRS, RACES, RELIC_TYPES, STRENGTH_GLYPH, STYLES, WORK_SKILLS,
+  BACKGROUNDS, BATTLE_SKILLS, BODY_AXES, ELEMENTS, GENDERS, ICON_SETS, MARKS, MOODS, PERSONALITY_PAIRS, RACES, RELIC_TYPES, raceLabel, STRENGTH_GLYPH, STYLES, WORK_SKILLS,
 } from '../src/engine/data';
 import { LEAN_FLAVOR, PEOPLE, THINGS, starText } from '../src/engine/text';
 import { clone } from '../src/engine/util';
@@ -205,8 +205,8 @@ describe('X2 review: the "Ticket #n" a pull card names is on every list it comes
   it('a met Stranger\'s card, waiting, says who they are (the GUI\'s trait icons) in the CLI and the find card', () => {
     const r = step(setup('unknowns'), { t: 'reveal', ticket: 'all' }), s = r.state, m = s.roster.met[0]!;
     const who = whoText(m);
-    expect(who).toBe(unitIcons(m).traits.map(t => `${t.icon} ${t.name}${t.lean ? ' (lean)' : ''}`).join(' · '));
-    expect(who).toContain(m.traits.find(t => t.kind === 'race')!.name);
+    expect(who).toBe(unitIcons(m).traits.map(t => `${t.icon} ${t.kind === 'race' ? raceLabel(t.name) : t.name}${t.lean ? ' (lean)' : ''}`).join(' · '));
+    expect(who).toContain(raceLabel(m.traits.find(t => t.kind === 'race')!.name)); // D-0821: the race by its game name
     expect(metLines(s).join('\n')).toContain(`Who they are: ${who}`);
     expect(findView(s, { kind: 'recruit', ref: m.id })!.lines).toContain(`Who they are: ${who}`);
   });

@@ -1,29 +1,30 @@
 === system
 Write speech bubbles for mercenaries on a fantasy quest: one bubble as the squad reaches each step listed, about what lies just ahead. Plain spoken words, three to eight words a bubble.
 
-speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
+speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits. For a check, speaker actor is whoever attempts it.
 
-An example from another quest:
+Examples from another quest:
 n1 (fight with a bandit captain): Lior: Stay close, Isolde.
+n2 (Crafting check): actor: Give me a moment with this winch.
 
 === user
 Quest: Hunt in the sunken chapel. Unknown foes gather near the sunken chapel.
 Place: the sunken chapel. Foes: something nobody can name.
 Mercs:
 m1 Ines Ashford: Hot-blooded; Brave, Proud.
-n3: fight with Thing, Stalker, Mimic.
-n4: final fight, with the boss The Hunger.
+n2: Crafting check; a fail costs reward, the quest goes on.
+n3: final fight, with the boss The Hunger.
 
 === schema
 {
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "n3",
-  "n4"
+  "n2",
+  "n3"
  ],
  "properties": {
-  "n3": {
+  "n2": {
    "type": "object",
    "additionalProperties": false,
    "required": [
@@ -43,6 +44,7 @@ n4: final fight, with the boss The Hunger.
        "speaker": {
         "type": "string",
         "enum": [
+         "actor",
          "m1"
         ]
        },
@@ -56,7 +58,7 @@ n4: final fight, with the boss The Hunger.
     }
    }
   },
-  "n4": {
+  "n3": {
    "type": "object",
    "additionalProperties": false,
    "required": [

@@ -8,7 +8,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, RelicSlotRef } from '../../engine/types';
-import { ATTRS, JOBS, MOVES, typeLabel, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
+import { ATTRS, JOBS, MOVES, typeLabel, raceLabel, traitGlyph, RACE_ATTRS, TRAIT_ATTRS, isBattleSkill, type Attr, type Race, type SkillName } from '../../engine/data';
 import {
   P, awayIds, jobOf, TYPE_GLYPH, abilityLevel, attrEffects, attrTenths, attrText, captiveLesson, captivePrice, costView, effLevel, fightMerc,
   findCaptive, hungerStatus, levelGate, levelUpPreview, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillBar, slotAsk, slotOpen, starCap, starUpOpen, starUpRows,
@@ -78,7 +78,10 @@ function Art({ m }: { m: Merc }) {
 
 function Who({ s, m }: { s: GameState; m: Merc }) {
   const mor = m.thrall || m.captive ? [] : moraleParts(s, m).traits;
-  return <span className="mc-who">{m.traits.filter(t => WHO.includes(t.kind)).map(t => <TraitIcon key={t.name} kind={t.kind} name={t.name} extra={traitLines(m, t, mor).join(' · ')} />)}</span>;
+  // D-0818: the race reads as a word too (four human peoples share no one face, so the icon alone would hide which)
+  return <span className="mc-who">{m.traits.filter(t => WHO.includes(t.kind)).map(t => t.kind === 'race'
+    ? <Chip key={t.name} size="sm" icon={traitGlyph(t.kind, t.name)} text={raceLabel(t.name)} tip={[raceLabel(t.name), 'Race', traitLines(m, t, mor).join(' · ')]} />
+    : <TraitIcon key={t.name} kind={t.kind} name={t.name} extra={traitLines(m, t, mor).join(' · ')} />)}</span>;
 }
 
 function PowerEmblem({ s, m }: { s: GameState; m: Merc }) {

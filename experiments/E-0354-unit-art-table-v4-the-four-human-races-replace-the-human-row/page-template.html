@@ -1,0 +1,89 @@
+<title>Four Human Races</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* Layout: a casting lineup. Races are columns, genders are rows; the sprites stand on one ground line; details follow per merc. */
+:root {
+  --bg: #f3f1ee; --panel: #ffffff; --fg: #1f1d24; --muted: #6a6572; --line: #ddd8d2;
+  --accent: #7a3b2e; --own: #2f6b4a; --cross: #8a5a12; --stage: #2a2630;
+  --display: "Cinzel", "Times New Roman", serif; --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #17151b; --panel: #211e26; --fg: #ece8f0; --muted: #a39dab; --line: #34303b;
+  --accent: #e0a08f; --own: #7fcf9f; --cross: #e8b866; --stage: #0f0e12; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #17151b; --panel: #211e26; --fg: #ece8f0; --muted: #a39dab; --line: #34303b;
+  --accent: #e0a08f; --own: #7fcf9f; --cross: #e8b866; --stage: #0f0e12; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 16px/1.5 var(--body); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-block: 28px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 40px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; letter-spacing: .02em; }
+h1 { font-size: clamp(28px, 4vw, 40px); }
+h2 { font-size: 22px; }
+h3 { font-size: 19px; }
+.lede { max-width: 68ch; color: var(--muted); margin: 8px 0 0; }
+section { display: grid; gap: 14px; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; color: var(--muted); font-size: 14px; }
+.lineup { display: grid; grid-template-columns: 70px repeat(4, minmax(0, 1fr)); gap: 10px; align-items: start; }
+.colhead { font-family: var(--display); font-weight: 700; font-size: 15px; text-align: center; padding-bottom: 4px; border-bottom: 2px solid var(--accent); }
+.rowlab { font-family: var(--display); font-size: 14px; color: var(--muted); writing-mode: horizontal-tb; align-self: center; }
+.cell { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.cell img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+.cell figcaption { padding: 8px 10px; font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+.miss { aspect-ratio: 1; display: grid; place-items: center; color: var(--muted); }
+.chip { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; letter-spacing: .02em; }
+.chip.own { color: var(--own); } .chip.cross { color: var(--cross); } .chip.her, .chip.skin { color: var(--muted); }
+.stage { background: var(--stage); border-radius: 8px; padding: 16px 12px 10px; overflow-x: auto; }
+.sprites { display: flex; gap: 6px; justify-content: space-between; min-width: 720px; }
+.spr { margin: 0; flex: 1 1 0; text-align: center; }
+.spr img { width: 100%; max-width: 124px; display: block; margin: 0 auto; }
+.spr figcaption { color: #e9e4ee; font-size: 12px; line-height: 1.3; margin-top: 4px; }
+.spr figcaption span { color: #a39dab; }
+
+.buls { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+.bul { margin: 0; display: grid; gap: 6px; align-content: start; }
+.bul img { width: 100%; display: block; border-radius: 4px; }
+.bul figcaption { font-size: 13px; }
+@media (max-width: 900px) { .buls { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.merc { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px; display: grid; gap: 12px; }
+.merc .meta { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0 0; }
+.pics { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 5fr); gap: 10px; }
+.pics img { width: 100%; display: block; border-radius: 4px; }
+dl { display: grid; grid-template-columns: 70px minmax(0, 1fr); gap: 4px 12px; margin: 0; font-size: 14px; }
+dt { color: var(--muted); font-weight: 600; } dd { margin: 0; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 700px) {
+  .lineup { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .colhead, .rowlab { display: none; }
+  .pics { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
+<div class="wrap">
+<header>
+  <h1>Four Human Races</h1>
+  <p class="lede">Eight sample characters, one per race and gender, drawn with the current unit-art prompts (medium quality). Each race has one character in its own culture's dress and one in another culture's, because most table rows will wear borrowed dress: the face, skin and hair have to carry the race on their own.</p>
+</header>
+<section>
+  <h2>Lineup</h2>
+  <div class="legend"><span><span class="chip own">own dress</span> the race's own culture</span><span><span class="chip cross">borrowed dress</span> another race's culture</span></div>
+  <div class="lineup">
+    <div></div><div class="colhead">Northern</div><div class="colhead">Western</div><div class="colhead">Eastern</div><div class="colhead">Southern</div>
+    {{GRID}}
+  </div>
+</section>
+<section>
+  <h2>At sprite size</h2>
+  <p class="lede" style="margin:0">The idle sprite of each, cut from its sheet at the same scale (one box is 2.2 m), the size it stands at in battle.</p>
+  <div class="stage"><div class="sprites">{{SPRITES}}</div></div>
+</section>
+<section>
+  <h2>Bulge wording test</h2>
+  <p class="lede" style="margin:0">The Nordic man's splash with trouser wordings (direct, about $0.018 each): A to D the first round, E to H naming what is inside, S1 to S3 one wording at three sizes. Close-up on top, the whole figure below. The aim: the crotch of the trousers looks a little full, with no outline drawn.</p>
+  <div class="buls">{{BULGE}}</div>
+</section>
+<section>
+  <h2>Each character</h2>
+  {{DETAIL}}
+</section>
+</div>

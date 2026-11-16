@@ -14,7 +14,7 @@ import { P, levelRow, workW } from '../params';
 import { chance, float, int, pick, seedRng, shuffle, weighted, type RngState } from '../rng';
 import {
   ABILITY_MODS, ALL_SKILLS, ATTRS, BACKGROUNDS, BACKGROUND_STYLES, BATTLE_SKILLS, BODY_AXES, COMMON_SKILLS, DAMAGE_TYPES, ELEMENTS, FIGHT_STYLES, GENDERS, styleFits, GOODS, INJURIES, JOBS, LEDGER,
-  ELEMENT_STYLE, MAGIC_OTHER_STYLES, MAGIC_TYPES, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, RACES, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
+  ELEMENT_STYLE, MAGIC_OTHER_STYLES, MAGIC_TYPES, MARKS, MOODS, MOVES, PERSONALITY_PAIRS, RACE_ATTRS, RACE_STYLES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STYLES, TRAIT_ATTRS,
   SKILL_ATTR, WORK_SKILLS, classMoves, isBattleSkill, isWorkSkill, typeLabel, type Attr, type BattleSkill, type DamageType, type Race, type RelicType, type SkillName,
   type WorkSkill,
 } from '../data';
@@ -24,7 +24,7 @@ import type {
 import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenths, tally, tenths } from '../util';
 import { applyForgeCommand, drawKind, forgeChoices, forgeNotice, forgeOpen, materialSummary, newMaterial, qualityText, traitSell, traitText } from './forge';
 import { backstoryLine, fallbackName, materialRequest, recruitRequest, starText, styleDeal, ticketLine } from '../text';
-import { STAR_NUM, dealMaterialLeans, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar, unknownValue } from './tickets';
+import { STAR_NUM, pickRace, dealMaterialLeans, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar, unknownValue } from './tickets';
 
 export * from './forge';
 export * from './captives';
@@ -40,7 +40,7 @@ import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
 import { medicineOut } from '../stock';
 import { YARD, applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
-import { FORGE, NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, goodValue, houseUnit, needItems, ownGoods, placeTier, slotName } from '../base';
+import { FORGE, NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, goodValue, houseUnit, joinBlock, manpowerFits, manpowerFull, needItems, ownGoods, placeTier, slotName } from '../base';
 
 export function newRoster(): RosterState {
   return { mercs: [], thralls: [], pens: [], tickets: [], met: [], relics: [], materials: [], fallen: [] };
@@ -492,7 +492,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   const leans = rollLeans(r, opts.leans ?? []), hit = leans.filter(l => l.hit);                             // D-0466: the leans first
   const trait = (k: string): string | undefined => hit.find(l => l.group === 'Trait' && l.kind === k)?.name;
   const attrs = Object.fromEntries(ATTRS.map(a => [a, rollAttr(r)])) as Record<Attr, number>;
-  const race = (trait('race') as Race | undefined) ?? pick(r, RACES), gender = trait('gender') ?? pick(r, GENDERS), background = pick(r, Object.keys(BACKGROUNDS));
+  const race = (trait('race') as Race | undefined) ?? pickRace(r), gender = trait('gender') ?? pick(r, GENDERS), background = pick(r, Object.keys(BACKGROUNDS));
   const skew = BACKGROUNDS[background] ?? [];
   const lw = hit.filter(l => l.group === 'Skill' && isWorkSkill(l.name)).map(l => l.name as WorkSkill);
   const lb = hit.filter(l => l.group === 'Skill' && isBattleSkill(l.name)).map(l => l.name as BattleSkill).slice(0, 2); // D-0585: 0, 1 or 2 combat skills
@@ -526,7 +526,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   const roomAsk = dealAsk(r, held ? 'cell' : 'room'), equipAsk = held ? [] : dealAsk(r, 'equip');
 
   const m: Merc = {
-    id, name: fallbackName(s, id), thrall: !!opts.thrall, ...(opts.captive ? { captive: true } : {}), level: opts.level ?? 1, xp: 0, hp: 0, attrs, skills,
+    id, name: fallbackName(s, id, race, gender), thrall: !!opts.thrall, ...(opts.captive ? { captive: true } : {}), level: opts.level ?? 1, xp: 0, hp: 0, attrs, skills,
     battle: battleStates, traits: [...traits, ...combat.styles], injuries: [],
     morale: 0, needs: {}, moraleLevel: 1, wants, roomAsk, equipAsk, persona: '', backstory: backstoryLine(s, id, background, race, held),
     joined: s.week, ticket: opts.ticket ?? null, dropLevel: opts.dropLevel ?? 1,
@@ -914,7 +914,7 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[], no: number): void {
     // D-0721 part 3: the recruit rolled when the ticket became the player's (its AI calls asked then); none: rolled now, the same dice
     const ready = ro.hidden?.[t.id], m = ready ?? ticketUnit(s, t); // D-0428: a captive, kept into a pen
     if (ready) delete ro.hidden![t.id];
-    if ([...allUnits(s), ...(ro.pens ?? []), ...ro.met].some(u => u.name === m.name)) m.name = fallbackName(s, m.id); // rolled before a namesake joined
+    if ([...allUnits(s), ...(ro.pens ?? []), ...ro.met].some(u => u.name === m.name)) m.name = fallbackName(s, m.id, m.traits.find(t => t.kind === 'race')?.name, m.traits.find(t => t.kind === 'gender')?.name); // rolled before a namesake joined
     m.metWeek = s.report?.week === s.week ? s.week + 1 : s.week; // D-0605: met after this week resolved (the Reward, the report): its wait starts next week
     ro.met.push(m);
     if (!ready) recruitRequest(s, m, false); // ui-ai.md: one reveal call per ticket (asked at the reveal: its facts frozen from now, D-0721)
@@ -944,7 +944,8 @@ export function topSkill(m: Pick<Merc, 'skills'>, skip?: ReadonlySet<SkillName>)
 }
 /** Skills whose art row is not made yet: the sheet falls back to the unit's next-highest skill. Empty since Berserk's 12 sheets landed (E-0041). */
 export const ART_PENDING: ReadonlySet<SkillName> = new Set<SkillName>();
-const ART_RACE: Record<Race, string> = { human: 'human', elf: 'elf', wolfkin: 'wolfkin', catfolk: 'catkin', dragonkin: 'dragonkin', orc: 'orc' };
+/** D-0818: the four human peoples share the human sheets (a people's own art would plug in here). */
+const ART_RACE: Record<Race, string> = { northerner: 'human', westerner: 'human', easterner: 'human', southerner: 'human', elf: 'elf', wolfkin: 'wolfkin', catfolk: 'catkin', dragonkin: 'dragonkin', orc: 'orc' };
 /**
  * D-0561 item 13, D-0576: a combat skill's art slug is its fight style's row key in the E-0208 unit art table (E-0213 cut it); Unorthodox has
  * one row per class, and the Spirit class's Nature is "spirit-nature" (the work skill Nature keeps "nature").
@@ -1123,7 +1124,7 @@ export function rosterChoices(s: GameState): Choice[] {
     if (ro.tickets.length > 1) out.push({ id: 'rvall', label: `Meet and identify all ${ro.tickets.length} Unknowns`, group: 'reveal', cmd: { t: 'reveal', ticket: 'all' } });
     ro.met.forEach(m => {
       const who = `${m.name} ${starText(unitStar(m))} (${unitSummary(m)})`, n = idNum(m.id);
-      if (!m.captive && freeRooms(s) > 0) out.push({ id: `hire${n}`, label: `Hire ${who}, wage ${wage(m)}`, group: 'met', cmd: { t: 'hire', unit: m.id }, preview: { wage: wage(m) } });
+      if (!m.captive && !joinBlock(s, 'merc')) out.push({ id: `hire${n}`, label: `Hire ${who}, wage ${wage(m)}`, group: 'met', cmd: { t: 'hire', unit: m.id }, preview: { wage: wage(m) } });
       // D-0428: a captive Stranger is kept into a free pen (free stock); full pens: sell one or pass (pensFull says so)
       if (m.captive && freePens(s) > 0) out.push({ id: `keep${n}`, label: `Keep ${who} in the pens (${s.roster.pens.length + 1}/${penCapOf(s)}; sells for ${captivePrice(m)}g)`, group: 'met', cmd: { t: 'keep', unit: m.id }, preview: { price: captivePrice(m), pens: s.roster.pens.length + 1 } });
       out.push({ id: `pass${n}`, label: `Let ${m.name} go`, group: 'met', cmd: { t: 'pass', unit: m.id } });
@@ -1179,6 +1180,7 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
       const m = ro.met.find(x => x.id === cmd.unit);
       if (!m || m.captive) return err(ev, 'No such Stranger.');
       if (freeRooms(s) <= 0) return err(ev, 'No free Dormitory room.'); // D-0300
+      if (!manpowerFits(s, 'merc')) return err(ev, manpowerFull(s, 'merc')); // D-0813, D-0815: the overall manpower limit
       ro.met = ro.met.filter(x => x.id !== m.id);
       m.joined = s.week;
       ro.mercs.push(m);

@@ -1,0 +1,695 @@
+[
+ {
+  "at": "2026-11-16T08:33:22.064Z",
+  "run": "s1",
+  "tag": "splash-easterner-man/two-handed-graceful",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 832,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 832
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1271
+  },
+  "cost": 0.01733
+ },
+ {
+  "at": "2026-11-16T08:33:22.752Z",
+  "run": "s1",
+  "tag": "splash-northerner-woman/frost-magic",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 852,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 852
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1291
+  },
+  "cost": 0.01743
+ },
+ {
+  "at": "2026-11-16T08:33:25.707Z",
+  "run": "s1",
+  "tag": "splash-westerner-man/single-weapon",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 849,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 849
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1288
+  },
+  "cost": 0.01741
+ },
+ {
+  "at": "2026-11-16T08:33:26.681Z",
+  "run": "s1",
+  "tag": "splash-southerner-woman/fire-magic",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 846,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 846
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1285
+  },
+  "cost": 0.0174
+ },
+ {
+  "at": "2026-11-16T08:33:27.945Z",
+  "run": "s1",
+  "tag": "splash-northerner-man/two-handed-heavy",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 873,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 873
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1312
+  },
+  "cost": 0.01753
+ },
+ {
+  "at": "2026-11-16T08:33:28.752Z",
+  "run": "s1",
+  "tag": "splash-southerner-man/dual-wield",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 818,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 818
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1257
+  },
+  "cost": 0.01726
+ },
+ {
+  "at": "2026-11-16T08:33:29.550Z",
+  "run": "s1",
+  "tag": "splash-westerner-woman/weapon-and-shield",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 833,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 833
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1272
+  },
+  "cost": 0.01733
+ },
+ {
+  "at": "2026-11-16T08:33:31.456Z",
+  "run": "s1",
+  "tag": "splash-easterner-woman/throwing",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 848,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 848
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1287
+  },
+  "cost": 0.01741
+ },
+ {
+  "at": "2026-11-16T08:33:49.943Z",
+  "run": "s1",
+  "tag": "sheet-easterner-man/two-handed-graceful",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3691,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1835
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4069
+  },
+  "cost": 0.03536
+ },
+ {
+  "at": "2026-11-16T08:33:55.535Z",
+  "run": "s1",
+  "tag": "sheet-westerner-man/single-weapon",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3686,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1830
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4064
+  },
+  "cost": 0.03534
+ },
+ {
+  "at": "2026-11-16T08:33:58.605Z",
+  "run": "s1",
+  "tag": "sheet-northerner-man/two-handed-heavy",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3713,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1857
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4091
+  },
+  "cost": 0.03547
+ },
+ {
+  "at": "2026-11-16T08:34:00.183Z",
+  "run": "s1",
+  "tag": "sheet-westerner-woman/weapon-and-shield",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3689,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1833
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4067
+  },
+  "cost": 0.03535
+ },
+ {
+  "at": "2026-11-16T08:34:01.866Z",
+  "run": "s1",
+  "tag": "sheet-northerner-woman/frost-magic",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3700,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1844
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4078
+  },
+  "cost": 0.03541
+ },
+ {
+  "at": "2026-11-16T08:34:02.190Z",
+  "run": "s1",
+  "tag": "sheet-southerner-woman/fire-magic",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3688,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1832
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4066
+  },
+  "cost": 0.03535
+ },
+ {
+  "at": "2026-11-16T08:34:02.329Z",
+  "run": "s1",
+  "tag": "sheet-southerner-man/dual-wield",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3623,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1767
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4001
+  },
+  "cost": 0.03502
+ },
+ {
+  "at": "2026-11-16T08:34:02.668Z",
+  "run": "s1",
+  "tag": "sheet-easterner-woman/throwing",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3673,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1817
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4051
+  },
+  "cost": 0.03527
+ },
+ {
+  "at": "2026-11-16T08:46:11.875Z",
+  "run": "s2",
+  "tag": "splash-westerner-man/single-weapon",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 847,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 847
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1286
+  },
+  "cost": 0.01741
+ },
+ {
+  "at": "2026-11-16T08:46:40.494Z",
+  "run": "s2",
+  "tag": "sheet-westerner-man/single-weapon",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3684,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1828
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4062
+  },
+  "cost": 0.03533
+ },
+ {
+  "at": "2026-11-16T08:50:54.169Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-A",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 887,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 887
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1326
+  },
+  "cost": 0.0176
+ },
+ {
+  "at": "2026-11-16T08:50:54.996Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-B",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 897,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 897
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1336
+  },
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T08:50:55.821Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-C",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 899,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 899
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1338
+  },
+  "cost": 0.01767
+ },
+ {
+  "at": "2026-11-16T08:50:57.880Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-D",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 894,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 894
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1333
+  },
+  "cost": 0.01764
+ },
+ {
+  "at": "2026-11-16T08:55:22.134Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-E",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 910,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 910
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1349
+  },
+  "cost": 0.01772
+ },
+ {
+  "at": "2026-11-16T08:55:24.476Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-F",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 903,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 903
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1342
+  },
+  "cost": 0.01768
+ },
+ {
+  "at": "2026-11-16T08:55:26.235Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-H",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 904,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 904
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1343
+  },
+  "cost": 0.01769
+ },
+ {
+  "at": "2026-11-16T08:55:26.746Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-G",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 900,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 900
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1339
+  },
+  "cost": 0.01767
+ },
+ {
+  "at": "2026-11-16T08:56:13.158Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-S1",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 905,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 905
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1344
+  },
+  "cost": 0.01769
+ },
+ {
+  "at": "2026-11-16T08:56:16.007Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-S3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 910,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 910
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1349
+  },
+  "cost": 0.01772
+ },
+ {
+  "at": "2026-11-16T08:56:20.094Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-S2",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 905,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 905
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1344
+  },
+  "cost": 0.01769
+ },
+ {
+  "at": "2026-11-16T09:00:52.386Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-L",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 894,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 894
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1333
+  },
+  "cost": 0.01764
+ },
+ {
+  "at": "2026-11-16T09:00:53.634Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-N",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 878,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 878
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1317
+  },
+  "cost": 0.01756
+ },
+ {
+  "at": "2026-11-16T09:00:54.720Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-VL1",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 904,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 904
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1343
+  },
+  "cost": 0.01769
+ },
+ {
+  "at": "2026-11-16T09:00:55.963Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-VL2",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 909,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 909
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1348
+  },
+  "cost": 0.01772
+ }
+]

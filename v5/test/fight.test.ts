@@ -48,7 +48,7 @@ const hitsOn = (ev: FightEvent[], to: string, from?: string, thorns = false): (F
 function gameMerc(s: GameState, cls: BattleSkill | null, move: string | null, level = 1, mods: AbilityMod[] = []): Merc {
   const m = newMerc(s, { battle: 0, level });
   m.attrs = { STR: 100, DEX: 100, INT: 100, CHA: 100, CON: 100 };
-  m.traits = [{ kind: 'race', name: 'human' }, { kind: 'gender', name: 'man' }, { kind: 'background', name: 'Cook' }];
+  m.traits = [{ kind: 'race', name: 'westerner' }, { kind: 'gender', name: 'man' }, { kind: 'background', name: 'Cook' }];
   m.skills = { Nature: { star: 1, level, xp: 0 }, Athletics: { star: 1, level, xp: 0 }, Mining: { star: 2, level, xp: 0 } };
   if (cls) {
     m.skills[cls] = { star: 2, level, xp: 0 };

@@ -49,11 +49,36 @@ export const isWorkSkill = (s: string): s is WorkSkill => (WORK_SKILLS as readon
 
 export type TraitKind = 'race' | 'gender' | 'background' | 'body' | 'mark' | 'personality' | 'mood' | 'injury' | 'style'; // D-0584: a fighter's style is a trait
 
-export const RACES = ['human', 'wolfkin', 'catfolk', 'elf', 'dragonkin', 'orc'] as const;
+/** D-0818: the four human peoples are races in their own right (Northerner, Westerner, Easterner, Southerner); "human" is no race value. */
+export const HUMAN_RACES = ['northerner', 'westerner', 'easterner', 'southerner'] as const;
+export const RACES = [...HUMAN_RACES, 'wolfkin', 'catfolk', 'elf', 'dragonkin', 'orc'] as const;
 export type Race = (typeof RACES)[number];
-/** D-0298: race attribute shifts, in whole tenths (D-0457: +1 is 10). */
+/** D-0818: any of the four human peoples (the rules and the art that mean "a human"). */
+export const isHuman = (race: string): boolean => (HUMAN_RACES as readonly string[]).includes(race);
+/**
+ * D-0821: the one race name table. `shown` is the game name the player reads, `ai` the mask sent to the AI in its place (the recruit
+ * call's race word, any list offered to the AI); the player never sees a mask. A rename is a change to this table only (the values stay).
+ */
+export const RACE_NAMES: Record<Race, { shown: string; ai: string }> = {
+  northerner: { shown: 'Northern human', ai: 'Nordic or Slavic human' }, westerner: { shown: 'Western human', ai: 'European or Greco-Roman human' }, // D-0833
+  easterner: { shown: 'Eastern human', ai: 'East Asian human' },
+  southerner: { shown: 'Southern human', ai: 'Persian or Polynesian human' }, // D-0823 to D-0825
+  wolfkin: { shown: 'Wolfkin', ai: 'wolfkin' }, catfolk: { shown: 'Catfolk', ai: 'catfolk' }, elf: { shown: 'Elf', ai: 'elf' }, dragonkin: { shown: 'Dragonkin', ai: 'dragonkin' }, orc: { shown: 'Orc', ai: 'orc' },
+};
+/** D-0821: a race as the player reads it ("Northern human", "Wolfkin"); both UIs show a race through this. */
+export const raceLabel = (race: string): string => RACE_NAMES[race as Race]?.shown ?? race.charAt(0).toUpperCase() + race.slice(1);
+/** D-0821: a race in running player text ("a northern human", "a wolfkin"). */
+export const raceWord = (race: string): string => raceLabel(race).toLowerCase();
+/** D-0821: a race as the AI is offered it (the mask for a human race). */
+export const raceForAi = (race: string): string => RACE_NAMES[race as Race]?.ai ?? race;
+/** D-0821: an AI answer given in a mask (or a shown name, or a value), back to the race; null when it names none. */
+export const raceFromAi = (word: string): Race | null => {
+  const w = word.trim().toLowerCase();
+  return RACES.find(r => r === w || RACE_NAMES[r].ai.toLowerCase() === w || RACE_NAMES[r].shown.toLowerCase() === w) ?? null;
+};
+/** D-0298: race attribute shifts, in whole tenths (D-0457: +1 is 10). D-0818 item 3: the four peoples none for now, as the human had. */
 export const RACE_ATTRS: Record<Race, Partial<Record<Attr, number>>> = {
-  human: {}, wolfkin: { DEX: 10, INT: -10 }, catfolk: { CHA: 10, CON: -10 }, elf: { INT: 10, STR: -10 }, dragonkin: { CON: 10, DEX: -10 }, orc: { STR: 10, CHA: -10 },
+  northerner: {}, westerner: {}, easterner: {}, southerner: {}, wolfkin: { DEX: 10, INT: -10 }, catfolk: { CHA: 10, CON: -10 }, elf: { INT: 10, STR: -10 }, dragonkin: { CON: 10, DEX: -10 }, orc: { STR: 10, CHA: -10 },
 };
 export const GENDERS = ['man', 'woman'] as const;
 
@@ -84,9 +109,9 @@ export const BACKGROUND_STYLES: Record<string, string[]> = {
   Bandit: ['Throwing'], Entertainer: ['Throwing'], Mercenary: ['Two-handed graceful'], Monk: ['Unarmed'], Priest: ['Holy'], Smith: ['Two-handed heavy'],
   Officer: ['Single weapon'], Knight: ['Weapon and shield'], Noble: ['Single weapon'], Assassin: ['Throwing'],
 };
-/** D-0299: each race's Style (a merc's room wants its race's Style about half the time); humans have four regional ones. */
+/** D-0299: each race's Style (a merc's room wants its race's Style about half the time); D-0818 item 2: one each for the four peoples. */
 export const RACE_STYLES: Record<Race, string[]> = {
-  human: ['Rustic', 'Medieval', 'Japanese', 'Tropical'], wolfkin: ['Tribal'], catfolk: ['Arabesque'], elf: ['Elven'], dragonkin: ['Ancient'], orc: ['Martial'],
+  northerner: ['Rustic'], westerner: ['Medieval'], easterner: ['Japanese'], southerner: ['Tropical'], wolfkin: ['Tribal'], catfolk: ['Arabesque'], elf: ['Elven'], dragonkin: ['Ancient'], orc: ['Martial'],
 };
 
 /** Personality pairs (D-0298): [one end, other end], each with its attribute shifts. Never both ends on one merc. */
@@ -186,7 +211,7 @@ export const FIGHT_STYLES: Record<BattleSkill, readonly string[]> = {
   Spirit: ['Fae', 'Holy', 'Nature', 'Faith', 'Draconic', 'Animal companion', 'Unorthodox'],
 };
 /** D-0580: a style with a row here is offered only to these races (in the deal and a background's hint); every other style to every race. */
-export const STYLE_RACES: Record<string, readonly string[]> = { 'Natural weapons': ['wolfkin', 'catfolk', 'dragonkin'], 'Beast form': ['human', 'elf', 'orc'] };
+export const STYLE_RACES: Record<string, readonly string[]> = { 'Natural weapons': ['wolfkin', 'catfolk', 'dragonkin'], 'Beast form': [...HUMAN_RACES, 'elf', 'orc'] };
 /** A style a merc of this race can be offered (D-0580). */
 export const styleFits = (style: string, race: string): boolean => !STYLE_RACES[style] || STYLE_RACES[style]!.includes(race);
 /**

@@ -62,7 +62,7 @@ function week(s: GameState, away: string[] = []): GameEvent[] {
 /** A plain worker: no traits that change work or Morale, attributes 10, the given skills at a level. */
 function plain(m: Merc, skills: Record<string, number> = {}): Merc {
   m.traits = m.traits.filter(t => t.kind === 'race' || t.kind === 'gender');
-  m.traits = m.traits.map(t => (t.kind === 'race' ? { ...t, name: 'human' } : t));
+  m.traits = m.traits.map(t => (t.kind === 'race' ? { ...t, name: 'westerner' } : t));
   for (const a of Object.keys(m.attrs) as (keyof Merc['attrs'])[]) m.attrs[a] = 100;
   for (const [k, lv] of Object.entries(skills)) (m.skills as Record<string, unknown>)[k] = { star: 3, level: lv, xp: 0 };
   m.level = Math.max(m.level, ...Object.values(skills));
@@ -751,9 +751,10 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     run(s, { t: 'disable', entry: s.base.prestige.entries.find(e => e.building === 'Common Room' && e.node === 't2')!.id });
     expect(activeNodes(s, cr).slot0).toBe(1);
   });
-  it('P13: repeatable nodes buy up to max and cost only the next copy', () => {
+  it('P13: repeatable nodes buy up to max and cost only the next copy (D-0809 point 3: a room has no max, the price past the cap is the cap)', () => {
     const s = rich(), room = treeOf('Dormitory').find(n => n.id === 'room')!;
-    expect(room.max).toBe(P.base.dormRooms[4]! - P.base.dormRooms[0]!);
+    expect(room.max).toBeNull();
+    expect(room.copyTiers).toHaveLength(P.base.dormRooms[4]! - P.base.dormRooms[0]!);
     const c0 = nodeCost('Dormitory', room, 0), c1 = nodeCost('Dormitory', room, 1);
     expect(c1.prestige).toBe(c0.prestige + 1);
     expect(c1.gold).toBeGreaterThan(c0.gold);

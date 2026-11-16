@@ -2,22 +2,24 @@
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: an elf man, once a wizard. How they were met: a chained smuggler from the river docks.
-Traits: Scarred, Calm, Zealous.
-They already know Roguery (locks, traps and sneaking), Smithing (metal and forges).
-battle: the way of fighting that fits them best, from: Ranged (bows, slings and thrown weapons), Spirit (holy, nature or fae powers that strike and help).
-room: their room's style, from: Elven, Rustic, Arabesque.
-background: their exact former trade in one or two words, a specific kind of wizard.
-name: a given name that fits them, starting with Ti.
+A character's card: an elf man, once a sailor. How they were met: a chained smuggler from the river docks.
+Traits: Diligent.
+They already know Roguery (locks, traps and sneaking), Doctor (wounds and sickness).
+work: the two other skills that fit them best, from: Leadership (leading people), Mining (digging and rock), Athletics (climbing and running), Negotiation (talk and bargains).
+battle: the way of fighting that fits them best, from: Magic (battle spells), Ranged (bows, slings and thrown weapons).
+room: their room's style, from: Rustic, Elven, Martial.
+background: their exact former trade in one or two words, a specific kind of sailor.
+name: a given name that fits them, starting with Ve.
 Archetypes that fit them, and how each talks:
-- affably evil: warm and very polite; kindly offers to handle any troublemakers
-- gentle giant: slow, soft and careful; worries about bumping into things or people
-- the stoic: few slow, serious words; reports facts, never says how they feel
-- loyal retainer: solemn and formal, bows; treats you as their lord
-- kamidere: slow and certain, like a ruler; expects thanks for joining
-- knight templar: stern and certain; sees everyone as righteous or wicked
+- disciplinarian: clipped; points out mess, lateness and slouching
+- by-the-book: stiff and proper, "sir"; lives by orders and the rules
+- control freak: fussy and bossy; rearranges your things, wants everything planned
+- mad scientist: excited, cackles; itching to experiment on whatever is nearby
+- obsessive: intense, keeps coming back to one thing; asks if you have any
+- earnest rookie: eager, a bit loud; keen to prove themselves
 archetypes: two of the six that are unlike each other, or one alone.
 persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+voice: the one of the archetypes you took that leads how they talk.
 speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
 speechExamples: two plain everyday remarks in their tone, three to eight words each, no numbers, as "Fine. I'll go." or "Oh, lovely, soup again!"
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
@@ -29,24 +31,40 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
  "type": "object",
  "additionalProperties": false,
  "required": [
+  "work",
   "battle",
   "room",
   "background",
   "name",
   "archetypes",
   "persona",
+  "voice",
   "speech",
   "speechExamples",
   "bio"
  ],
  "properties": {
+  "work": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "enum": [
+     "Leadership",
+     "Mining",
+     "Athletics",
+     "Negotiation"
+    ]
+   },
+   "minItems": 2,
+   "maxItems": 2
+  },
   "battle": {
    "type": "array",
    "items": {
     "type": "string",
     "enum": [
-     "Ranged",
-     "Spirit"
+     "Magic",
+     "Ranged"
     ]
    },
    "minItems": 1,
@@ -55,9 +73,9 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   "room": {
    "type": "string",
    "enum": [
-    "Elven",
     "Rustic",
-    "Arabesque"
+    "Elven",
+    "Martial"
    ]
   },
   "background": {
@@ -71,12 +89,12 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
    "items": {
     "type": "string",
     "enum": [
-     "affably evil",
-     "gentle giant",
-     "the stoic",
-     "loyal retainer",
-     "kamidere",
-     "knight templar"
+     "disciplinarian",
+     "by-the-book",
+     "control freak",
+     "mad scientist",
+     "obsessive",
+     "earnest rookie"
     ]
    },
    "minItems": 1,
@@ -84,6 +102,17 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   },
   "persona": {
    "type": "string"
+  },
+  "voice": {
+   "type": "string",
+   "enum": [
+    "disciplinarian",
+    "by-the-book",
+    "control freak",
+    "mad scientist",
+    "obsessive",
+    "earnest rookie"
+   ]
   },
   "speech": {
    "type": "string"

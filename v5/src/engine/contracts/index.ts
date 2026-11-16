@@ -14,12 +14,12 @@
 // cc<n>u<captive id number> sell a captive to a Captive buyer (D-0428), cx<n> cancel a loan, cd<n> decline (n = the offer's place on the board).
 
 import { P, workW } from '../params';
-import { COMMON_SKILLS, GENDERS, GOODS, RACES, RELIC_TYPES, type RelicType, type SkillName } from '../data';
+import { COMMON_SKILLS, GENDERS, GOODS, RELIC_TYPES, raceWord, type RelicType, type SkillName } from '../data';
 import type { CaptiveOffer, Choice, ContractsCommand, ContractsState, GameEvent, GameState, LoanOffer, Merc, Offer, RelicOffer, SupplyOffer } from '../types';
 import { chance, float, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally } from '../util';
 import { activeNodes, activeTier, buildingOutput, goodValue, homeJobsOf, lessonsOf, ownGoods, resting, slotName, unlockedGoods } from '../base';
-import { unitStar, baseLevel, captiveFloorAt, captiveMatches, captivePrice, floorOf, gainSkillXp, holdsCond, lessonWeeks, pensOpen, pitOutput, unknownValue } from '../roster';
+import { unitStar, baseLevel, captiveFloorAt, captiveMatches, captivePrice, floorOf, gainSkillXp, holdsCond, lessonWeeks, pensOpen, pickRace, pitOutput, unknownValue } from '../roster';
 import { starText } from '../text';
 import { OFFICE, loansOf, offerById } from './read';
 
@@ -179,7 +179,7 @@ function dealCaptive(s: GameState, factor: number): CaptiveOffer {
   } else {
     skill = pick(s.rng, COMMON_SKILLS as readonly SkillName[]);
     const want = int(s.rng, c.captiveCommon[0], c.captiveCommon[1]);
-    if (chance(s.rng, c.captiveCond)) cond = chance(s.rng, 0.5) ? { kind: 'gender', value: pick(s.rng, GENDERS) } : { kind: 'race', value: pick(s.rng, RACES) };
+    if (chance(s.rng, c.captiveCond)) cond = chance(s.rng, 0.5) ? { kind: 'gender', value: pick(s.rng, GENDERS) } : { kind: 'race', value: pickRace(s.rng) };
     const held = pens.filter(x => x.skills[skill] && holdsCond(x, cond));
     level = Math.max(...[freshCaptive(skill), ...held].map(x => captiveReach(s, x, skill, want)));
   }
@@ -189,7 +189,7 @@ function dealCaptive(s: GameState, factor: number): CaptiveOffer {
   const levels = s.roster.mercs.map(m => m.level).sort((a, b) => a - b);
   const floor = fills.length ? Math.max(...fills.map(x => captiveFloorAt(x, level))) : floorOf(1, levels[Math.floor(levels.length / 2)] ?? 1, level);
   const price = captiveBuyerPrice(floor, !!cond, factor), client = clientOf(s, id), until = s.week + c.captiveWeeks - 1;
-  const who = cond ? (cond.kind === 'gender' ? `a ${cond.value}` : cond.kind === 'race' ? `a ${cond.value}` : `one who is ${cond.value}`) : 'a captive';
+  const who = cond ? (cond.kind === 'gender' ? `a ${cond.value}` : cond.kind === 'race' ? `${/^[aeiou]/i.test(raceWord(cond.value)) ? 'an' : 'a'} ${raceWord(cond.value)}` : `one who is ${cond.value}`) : 'a captive';
   return { id, kind: 'captive', status: 'open', client, skill, level, cond, price, until, text: `${client} will pay ${price} gold for ${who} with ${skill} ${level} or better (BASE level), to keep. The offer stands through week ${until}.` };
 }
 

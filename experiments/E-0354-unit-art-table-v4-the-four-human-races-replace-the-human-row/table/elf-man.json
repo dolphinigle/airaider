@@ -1,0 +1,1622 @@
+[
+  {
+    "key": "two-handed-heavy",
+    "skill": "Two-handed heavy",
+    "class": "Melee",
+    "from": "Two-handed",
+    "action": "edit",
+    "name": "Elf grove warden",
+    "body": "bara",
+    "archetype_family": "golden himbo",
+    "twist": "claymore lunk who can't count pay, remembers every comrade's birthday",
+    "personality": "sunny, dim, big-hearted, loyal; a claymore lunk who can't count his own pay but remembers every comrade's birthday",
+    "expression": "a warm, easy grin, mid-laugh",
+    "clothing_family": "armored",
+    "clothing_subtype": "half-plate",
+    "clothing": "a leaf-etched steel breastplate over a sleeveless forest-green arming doublet baring his big arms, steel pauldrons, brown leather bracers, tight brown leather pants with a subtle bulge at the crotch, wrapped boots",
+    "colors": [
+      [
+        "forest green",
+        "#2f5d3a"
+      ],
+      [
+        "rust orange",
+        "#b8572a"
+      ],
+      [
+        "brown leather",
+        "#5a3a22"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a leaf-etched claymore",
+    "work": "cooking",
+    "transform": "",
+    "height_cm": 194,
+    "change": "counts: armoured to balance the families after the critic moves; persona kept"
+  },
+  {
+    "key": "two-handed-graceful",
+    "skill": "Two-handed graceful",
+    "class": "Melee",
+    "from": null,
+    "action": "new",
+    "name": "Elf moonblade dancer",
+    "body": "slender",
+    "archetype_family": "narcissist",
+    "twist": "swordsman who sits for a portrait after every victory and makes the company wait",
+    "personality": "vain, languid, graceful; makes everyone wait",
+    "expression": "a languid, self-satisfied half-smile",
+    "clothing_family": "revealing",
+    "clothing_subtype": "side-open silk tabard",
+    "clothing": "a high-collared lavender silk tabard open at both sides from shoulder to hip, baring his arms and flanks, silver arm cuffs, a long trailing silver sash, tight white hose with a subtle bulge at the crotch, silver-laced sandals",
+    "colors": [
+      [
+        "moon lavender",
+        "#d5c6eb"
+      ],
+      [
+        "silver",
+        "#c9ced6"
+      ],
+      [
+        "white",
+        "#faf7ef"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a long, slender moon-steel nodachi",
+    "work": "tailoring",
+    "transform": "",
+    "height_cm": 183,
+    "change": "new row for the Two-handed graceful style; audit: reflection-admirer persona and the open robe with obi repeated; colors: moon lavender -> moon lavender; E-0213: \"held high\" left the gear line (it goes into every narrow box)"
+  },
+  {
+    "key": "polearm",
+    "skill": "Polearm",
+    "class": "Melee",
+    "from": "Polearm",
+    "action": "keep",
+    "name": "Elf pass warden",
+    "body": "hunk",
+    "archetype_family": "stoic warrior",
+    "twist": "has held the same mountain pass alone for a century",
+    "personality": "stoic, patient, steadfast, few words; has held the same mountain pass alone for a century",
+    "expression": "a calm, steady stare, jaw set",
+    "clothing_family": "armored",
+    "clothing_subtype": "lamellar",
+    "clothing": "jade-lacquered leaf-scale lamellar over a fitted black gambeson that hugs his broad chest, bronze-edged shoulder plates, a black sash, fitted black leather pants with a subtle bulge at the crotch, lamellar greaves over black boots",
+    "colors": [
+      [
+        "jade green",
+        "#2f8f6a"
+      ],
+      [
+        "black lacquer",
+        "#17191a"
+      ],
+      [
+        "bronze",
+        "#a8743a"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a long glaive with a broad bronze-edged blade and a jade tassel",
+    "work": "survival",
+    "transform": "",
+    "height_cm": 187,
+    "change": ""
+  },
+  {
+    "key": "weapon-and-shield",
+    "skill": "Weapon and shield",
+    "class": "Melee",
+    "from": "Weapon and Shield",
+    "action": "edit",
+    "name": "Elf highborn knight",
+    "body": "slender",
+    "archetype_family": "aloof prince",
+    "twist": "won't cross blades with anyone below a baron, unless paid well",
+    "personality": "proud, haughty, aloof, elitist; won't cross blades with anyone below a baron, unless paid well",
+    "expression": "a haughty look down his nose, one brow raised",
+    "clothing_family": "military",
+    "clothing_subtype": "buttoned officer's coat",
+    "clothing": "a fitted white officer's coat buttoned high with gold epaulettes and emerald facings, white gloves, a white cape lined in emerald, fitted white breeches with a subtle bulge at the crotch, gold-trimmed knee boots",
+    "colors": [
+      [
+        "white",
+        "#f4f4f0"
+      ],
+      [
+        "emerald",
+        "#0c7d48"
+      ],
+      [
+        "gold",
+        "#b59d36"
+      ]
+    ],
+    "furry": "none",
+    "gear": "an arming sword and a round leaf-crest shield",
+    "work": "leadership",
+    "transform": "",
+    "height_cm": 178,
+    "change": "military quota moved here off the crossbow and firearm rows (one look per key): a highborn officer, fitted; colors: royal blue -> white"
+  },
+  {
+    "key": "dual-wield",
+    "skill": "Dual wield",
+    "class": "Melee",
+    "from": "Dual Wield",
+    "action": "edit",
+    "name": "Elf velvet sellsword",
+    "body": "hunk",
+    "archetype_family": "heartless sellsword",
+    "twist": "bills the company per cut, itemised, and haggles over his own funeral price",
+    "personality": "cold, greedy, unflappable, exacting; bills the company per cut, itemised, and haggles over his own funeral price",
+    "expression": "a bored, cold half-smile",
+    "clothing_family": "skintight",
+    "clothing_subtype": "bodysuit with harness",
+    "clothing": "a skintight plum leather bodysuit laced up both sides, painted on over his broad chest and arms, two rose-pink knife-harness straps crossed over his chest with silver buckles, a short plum half-cape on one shoulder, the bodysuit tight over his thighs with a subtle bulge at the crotch, soft black knee boots",
+    "colors": [
+      [
+        "plum leather",
+        "#5a2048"
+      ],
+      [
+        "rose pink",
+        "#d9607a"
+      ],
+      [
+        "silver",
+        "#c0c6cc"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a pair of long straight elven knives",
+    "work": "negotiation",
+    "transform": "",
+    "height_cm": 189,
+    "change": "colors: midnight blue -> plum leather"
+  },
+  {
+    "key": "single-weapon",
+    "skill": "Single weapon",
+    "class": "Melee",
+    "from": "Single Weapon",
+    "action": "keep",
+    "name": "Elf unhurried duelist",
+    "body": "hunk",
+    "archetype_family": "cool guy",
+    "twist": "duels in a spotless jacket, walks off before the body falls, humming",
+    "personality": "cool, unhurried, unflappable; duels in a spotless jacket and walks off before the body falls, humming",
+    "expression": "a relaxed, faintly amused half-smile",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothing_subtype": "buttoned fencing jacket",
+    "clothing": "a buttoned high-collared pearl-grey fencing jacket fitted tight across his broad chest and narrow waist, silver buttons down one side, a short charcoal shoulder cape, tight charcoal breeches with a subtle bulge at the crotch, polished black knee boots",
+    "colors": [
+      [
+        "pearl grey",
+        "#c9ccd1"
+      ],
+      [
+        "charcoal",
+        "#2c2e33"
+      ],
+      [
+        "silver",
+        "#a9aeb6"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a slender rapier with a silver swept hilt",
+    "work": "artistry",
+    "transform": "",
+    "height_cm": 186,
+    "change": ""
+  },
+  {
+    "key": "unarmed",
+    "skill": "Unarmed",
+    "class": "Melee",
+    "from": "Unarmed",
+    "action": "edit",
+    "name": "Elf grove monk",
+    "body": "bara",
+    "archetype_family": "gentle giant",
+    "twist": "bakes for the company, breaks shields bare-handed when comrades fall",
+    "personality": "calm, patient, warm, food-loving; bakes for the company and breaks shields bare-handed when a comrade falls",
+    "expression": "a calm, warm smile",
+    "clothing_family": "skimpy",
+    "clothing_subtype": "split kilt, flour-dusted",
+    "clothing": "bare-chested, a heavy jade-green hakama-style kilt to the knee, its front panel stitched closed and full at the front, over loose jade-green trousers, flour dusting his forearms only, iron knuckle guards, bare feet",
+    "colors": [
+      [
+        "jade green",
+        "#3a9e7a"
+      ],
+      [
+        "flour white",
+        "#f0ece2"
+      ],
+      [
+        "iron grey",
+        "#4a4e52"
+      ]
+    ],
+    "furry": "none",
+    "gear": "iron knuckle guards over taped fists",
+    "work": "cooking",
+    "transform": "",
+    "height_cm": 192,
+    "change": "audit: three identical monk outfits; colors: saffron orange -> jade green; E-0213 sheet check: clothing made safe (structural cover, shorts under a slit, or D-0588 fullness)"
+  },
+  {
+    "key": "beast-form",
+    "skill": "Beast form",
+    "class": "Melee",
+    "from": "Berserk",
+    "action": "edit",
+    "name": "Elf wildblood shapeshifter",
+    "body": "bara",
+    "archetype_family": "wild barbarian",
+    "twist": "battle-junkie tribesman who proposes to whoever beats him",
+    "personality": "battle-crazed, loud, joyful, reckless; a battle-junkie tribesman who proposes to whoever beats him",
+    "expression": "a wild, wide-mouthed battle roar",
+    "clothing_family": "skimpy",
+    "clothing_subtype": "strip war-kilt and bone harness",
+    "clothing": "a tribal war-kilt of hanging leather strips strung with bone beads over snug dark leather shorts with a subtle bulge at the crotch, a bone-and-leather shoulder harness across his bare chest, blood-red leather wrist straps, shaggy fur leg wraps from ankle to knee, barefoot",
+    "colors": [
+      [
+        "ochre clay",
+        "#c8902e"
+      ],
+      [
+        "shaggy fur brown",
+        "#6e4a2c"
+      ],
+      [
+        "blood red",
+        "#8a1416"
+      ]
+    ],
+    "furry": "none",
+    "gear": "no weapon: bare fists in blood-red leather wrist straps",
+    "work": "athletics",
+    "transform": "a tall, lean stag-beast: a powerful sinewy build in a sleek brown pelt, forearms sheathed in antler-bone, long black talons, a sweeping crown of stag antlers, glowing green eyes",
+    "height_cm": 190,
+    "change": "Berserk row reused for Beast form (D-0580): the greataxe becomes a mid-fight stag transformation; audit: same beast-form loincloth"
+  },
+  {
+    "key": "unorthodox-melee",
+    "skill": "Unorthodox",
+    "class": "Melee",
+    "from": null,
+    "action": "new",
+    "name": "Elf scythe reaper",
+    "body": "bara",
+    "archetype_family": "heartless sellsword",
+    "twist": "harvester-for-hire who reaps the field and the men in it for the same fee",
+    "personality": "cold, calm, unhurried; polite about killing",
+    "expression": "a flat, patient stare",
+    "clothing_family": "skimpy",
+    "clothing_subtype": "ragged",
+    "clothing": "bare-chested, a black leather harness crossed over his huge chest, a long ragged black hip-cloak, tight black leather breeches with a subtle bulge at the crotch, black forearm wraps",
+    "colors": [
+      [
+        "reaper black",
+        "#141416"
+      ],
+      [
+        "wheat gold",
+        "#d8b85a"
+      ],
+      [
+        "bone grey",
+        "#a8a49c"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a huge curved war scythe",
+    "work": "nature",
+    "transform": "",
+    "height_cm": 191,
+    "change": "new row for the Unorthodox style; audit: clothing_subtype renamed from a generic label to name the variant"
+  },
+  {
+    "key": "bow",
+    "skill": "Bow",
+    "class": "Ranged",
+    "from": "Shooting",
+    "action": "edit",
+    "name": "Elf peerless archer",
+    "body": "hunk",
+    "archetype_family": "stoic warrior",
+    "twist": "still practises at dawn since missing the one shot that mattered",
+    "personality": "stoic, disciplined, patient, haunted; still practises at dawn since missing the one shot that mattered",
+    "expression": "a still, focused stare, mouth set",
+    "clothing_family": "skintight",
+    "clothing_subtype": "armored hunter's leathers",
+    "clothing": "a tight armored umber leather hunter's suit molded to his chest, arms and thighs, stitched leather plates over the shoulders and forearms, a brass-buckled quiver strap across his chest, a pine-green hood down on his shoulders, a subtle bulge at the crotch, soft knee boots",
+    "colors": [
+      [
+        "grey-green",
+        "#6a7a6a"
+      ],
+      [
+        "silver",
+        "#c4c9ce"
+      ],
+      [
+        "charcoal",
+        "#2e3034"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a tall recurved elven longbow",
+    "work": "crafting",
+    "transform": "",
+    "height_cm": 185,
+    "change": "colours: near the two-handed scheme"
+  },
+  {
+    "key": "crossbow",
+    "skill": "Crossbow",
+    "class": "Ranged",
+    "from": null,
+    "action": "new",
+    "name": "Elf border marksman",
+    "body": "hunk",
+    "archetype_family": "jaded cynic",
+    "twist": "border sentry who has shot the same smuggler's hat off eleven times and is tired of it",
+    "personality": "dry, weary, sardonic; never misses",
+    "expression": "a bored, sardonic squint",
+    "clothing_family": "skintight",
+    "clothing_subtype": "knitted watch suit",
+    "clothing": "a skintight grey wool knit sentry's suit with a rolled collar, a sleeveless quilted watch vest over it, a knitted watch cap, a bolt quiver strapped to his thigh, a subtle bulge at the crotch, soft knee boots",
+    "colors": [
+      [
+        "watch blue",
+        "#3a4e6a"
+      ],
+      [
+        "bark grey",
+        "#6a6458"
+      ],
+      [
+        "frost silver",
+        "#d6dbe0"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a slim elven repeating crossbow with a wooden bolt hopper on top",
+    "work": "crafting",
+    "transform": "",
+    "height_cm": 183,
+    "change": "new row for the Crossbow style; audit: two forest leathers in one table"
+  },
+  {
+    "key": "throwing",
+    "skill": "Throwing",
+    "class": "Ranged",
+    "from": "Throwing",
+    "action": "edit",
+    "name": "Elf star slinger",
+    "body": "lean",
+    "archetype_family": "showman",
+    "twist": "trick-throwing show-off who splits apples on volunteers' heads for applause",
+    "personality": "cocky, flashy, competitive, flustered when praised; a trick-throwing show-off who splits apples on volunteers' heads for applause",
+    "expression": "a cocky, confident grin",
+    "clothing_family": "revealing",
+    "clothing_subtype": "cropped jerkin baring abs",
+    "clothing": "a cropped black leather jerkin baring his abs, lime-green arm wraps, a brass-studded bandolier across his chest, tight black leather pants with lime-green wraps at the calves and a subtle bulge at the crotch, black ankle boots",
+    "colors": [
+      [
+        "black",
+        "#161618"
+      ],
+      [
+        "lime green",
+        "#8fd14f"
+      ],
+      [
+        "brass",
+        "#b5913a"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a belt of throwing stars",
+    "work": "artistry",
+    "transform": "",
+    "height_cm": 174,
+    "change": "colors: teal -> black"
+  },
+  {
+    "key": "firearm",
+    "skill": "Firearm",
+    "class": "Ranged",
+    "from": null,
+    "action": "new",
+    "name": "Elf cuirassier pistoleer",
+    "body": "hunk",
+    "archetype_family": "bad boy",
+    "twist": "highborn wastrel who duels with flintlocks because swords bore him",
+    "personality": "reckless, arrogant, charming; always one bet too deep",
+    "expression": "a reckless, cocky grin",
+    "clothing_family": "armored",
+    "clothing_subtype": "engraved half-cuirass",
+    "clothing": "an engraved silver half-cuirass over a powder-blue silk shirt with billowing sleeves, a black sash, tight black breeches with a subtle bulge at the crotch, tall black cavalry boots",
+    "colors": [
+      [
+        "powder blue",
+        "#b5e9f0"
+      ],
+      [
+        "engraved silver",
+        "#c0c6cc"
+      ],
+      [
+        "jet",
+        "#141418"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a pair of long silver-chased flintlock duelling pistols",
+    "work": "roguery",
+    "transform": "",
+    "height_cm": 187,
+    "change": "new row for the Firearm style; colors: hussar green -> powder blue"
+  },
+  {
+    "key": "unorthodox-ranged",
+    "skill": "Unorthodox",
+    "class": "Ranged",
+    "from": null,
+    "action": "new",
+    "name": "Elf boomerang runner",
+    "body": "hunk",
+    "archetype_family": "genki",
+    "twist": "laughing outrider who throws a bone boomerang and sprints after it to catch it",
+    "personality": "cheerful, restless, show-off; cheers every catch",
+    "expression": "a bright, whooping grin",
+    "clothing_family": "skimpy",
+    "clothing_subtype": "loin-wrap and sun hat",
+    "clothing": "a sun-faded coral loin-wrap tied high on the hips over snug shorts with a subtle bulge at the crotch, a wide straw sun hat hanging on a cord at his back, white clay stripes on his bare chest and arms, carved bone arm rings, bare feet",
+    "colors": [
+      [
+        "sky blue",
+        "#5ab0e0"
+      ],
+      [
+        "saddle tan",
+        "#c8a070"
+      ],
+      [
+        "sunset coral",
+        "#e8705a"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a pair of carved bone boomerangs",
+    "work": "athletics",
+    "transform": "",
+    "height_cm": 181,
+    "change": "new row for the Unorthodox style; audit: same steppe rider outfit; E-0213: the gear line says what is carried, not a pose (it goes into every box)"
+  },
+  {
+    "key": "fire-magic",
+    "skill": "Fire",
+    "class": "Magic",
+    "from": "Fire Magic",
+    "action": "edit",
+    "name": "Elf cruel pyromancer",
+    "body": "slender",
+    "archetype_family": "sadistic villain",
+    "twist": "branded torturer-courtier who signs his name in scorch marks",
+    "personality": "sweet-faced, cruel, elegant; burns politely",
+    "expression": "a sweet, cruel smile, eyes half-lidded",
+    "clothing_family": "revealing",
+    "clothing_subtype": "plunging court doublet",
+    "clothing": "a scarlet court doublet with a stiff high collar, cut away into a deep plunging V to the navel over his bare chest, black lace at the cuffs, amber embroidery, tight black pants with a subtle bulge at the crotch, black heeled boots",
+    "colors": [
+      [
+        "scarlet",
+        "#d2202c"
+      ],
+      [
+        "amber",
+        "#f0a020"
+      ],
+      [
+        "black",
+        "#161414"
+      ]
+    ],
+    "furry": "none",
+    "gear": "fire-runed iron gauntlets",
+    "work": "intimidation",
+    "transform": "",
+    "height_cm": 180,
+    "change": "persona: near-copied the human dark prince's twist; audit: third open robe in the elf table; E-0213: the black gloves dropped (the fire-runed gauntlets are his hands)"
+  },
+  {
+    "key": "frost-magic",
+    "skill": "Frost",
+    "class": "Magic",
+    "from": "Frost Magic",
+    "action": "edit",
+    "name": "Elf winter mage",
+    "body": "slender",
+    "archetype_family": "kuudere",
+    "twist": "ice king who frosts the wine of anyone sitting too close, then stays to listen",
+    "personality": "cool, distant, precise, secretly lonely; an ice king who frosts the wine of anyone sitting too close, then stays to listen",
+    "expression": "a cold, distant stare",
+    "clothing_family": "revealing",
+    "clothing_subtype": "robe open over bare chest",
+    "clothing": "a high-collared ice-blue robe trimmed in white fur, open down the front over a bare slender chest, an indigo belt, fitted indigo pants with a subtle bulge at the crotch, white fur-topped boots",
+    "colors": [
+      [
+        "ice blue",
+        "#d6ecf6"
+      ],
+      [
+        "white fur",
+        "#f2f4f6"
+      ],
+      [
+        "indigo",
+        "#2e2a6e"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a frost-rimed grimoire",
+    "work": "lore",
+    "transform": "",
+    "height_cm": 184,
+    "change": "colors: pale blue -> ice blue"
+  },
+  {
+    "key": "lightning-magic",
+    "skill": "Lightning",
+    "class": "Magic",
+    "from": "Lightning Magic",
+    "action": "keep",
+    "name": "Elf storm caller",
+    "body": "hunk",
+    "archetype_family": "bad boy",
+    "twist": "cocky storm brawler who notches his staff for every tavern that banned him",
+    "personality": "cocky, rowdy, reckless, loyal to his crew; notches his staff for every tavern that banned him",
+    "expression": "a cocky, crooked grin",
+    "clothing_family": "skintight",
+    "clothing_subtype": "bodysuit under open coat",
+    "clothing": "a sleeveless storm-grey fitted bodysuit hugging his chest, a short open copper-trimmed coat over it with the sleeves pushed up to show his tattooed forearms, copper bracers, a studded black belt, the bodysuit tight over his thighs with a subtle bulge at the crotch, heavy black boots",
+    "colors": [
+      [
+        "storm grey",
+        "#5a6270"
+      ],
+      [
+        "copper",
+        "#b8643a"
+      ],
+      [
+        "electric violet",
+        "#9a5cf0"
+      ]
+    ],
+    "furry": "none",
+    "gear": "an iron-shod staff crackling with violet lightning",
+    "work": "roguery",
+    "transform": "",
+    "height_cm": 186,
+    "change": ""
+  },
+  {
+    "key": "dark-magic",
+    "skill": "Dark",
+    "class": "Magic",
+    "from": "Dark Magic",
+    "action": "edit",
+    "name": "Elf shadow broker",
+    "body": "hunk",
+    "archetype_family": "smiling schemer",
+    "twist": "quietly arranges every contract the company takes, and nobody has noticed",
+    "personality": "gentle, soft-spoken, patient, all-knowing; quietly arranges every contract the company takes, and nobody has noticed",
+    "expression": "a gentle, patient smile, eyes slightly narrowed",
+    "clothing_family": "non-revealing, plain",
+    "clothing_subtype": "high-buttoned black greatcoat",
+    "clothing": "a long black greatcoat buttoned high to the throat, hanging straight from his broad shoulders, purple lining showing at the flared hem, silver clasps, black leather gloves, black pants with a subtle bulge at the crotch, polished black boots",
+    "colors": [
+      [
+        "black",
+        "#141218"
+      ],
+      [
+        "royal purple",
+        "#5a2a8a"
+      ],
+      [
+        "silver",
+        "#c0c4cc"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a black-iron orb swirling with shadow, carried in one gloved hand",
+    "work": "roguery",
+    "transform": "",
+    "height_cm": 183,
+    "change": "audit: clothing_subtype renamed from a generic label to name the variant"
+  },
+  {
+    "key": "elemental-magic",
+    "skill": "Elemental",
+    "class": "Magic",
+    "from": null,
+    "action": "new",
+    "name": "Elf elder elementalist",
+    "body": "mature",
+    "archetype_family": "lecher",
+    "twist": "silver-haired archmage who juggles all four elements and flirts with whoever is watching",
+    "personality": "playful, flirtatious; ancient and unbothered",
+    "expression": "a twinkling, flirtatious grin",
+    "clothing_family": "revealing",
+    "clothing_subtype": "one-shoulder draped mantle",
+    "clothing": "a sky-blue silk mantle draped over one shoulder and across his body, leaving half his chest bare, a sand-coloured belt hung with four rune stones, fitted trousers with a subtle bulge at the crotch, soft boots",
+    "colors": [
+      [
+        "sky blue",
+        "#7ab0d8"
+      ],
+      [
+        "sand",
+        "#d8c49a"
+      ],
+      [
+        "ember",
+        "#d8642a"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a crystal-tipped staff, four small orbs of fire, water, stone and wind orbiting his free hand",
+    "work": "alchemy",
+    "transform": "",
+    "height_cm": 184,
+    "change": "new row for the Elemental style; audit: another open robe in the elf table"
+  },
+  {
+    "key": "blood-magic",
+    "skill": "Blood",
+    "class": "Magic",
+    "from": null,
+    "action": "new",
+    "name": "Elf crimson hemomancer",
+    "body": "hunk",
+    "archetype_family": "bishop cynic",
+    "twist": "blood-mage who reads lies in a drop of blood and trusts the reading over any man's word",
+    "personality": "sardonic, cold, distrustful; secretly attached",
+    "expression": "a cold, sardonic sneer",
+    "clothing_family": "revealing",
+    "clothing_subtype": "detached silk sleeves over sigil-painted chest",
+    "clothing": "his bare chest painted with blood sigils, a necklace of tiny crystal blood vials, detached bone-white silk sleeves tied at the shoulders with blood-soaked cuffs, a black sash, tight black leather breeches with a subtle bulge at the crotch, black boots",
+    "colors": [
+      [
+        "venous crimson",
+        "#7a0c1c"
+      ],
+      [
+        "black leather",
+        "#141218"
+      ],
+      [
+        "bone ivory",
+        "#e6dccb"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a runed sickle-knife, floating spheres of his own blood hardening into spikes",
+    "work": "doctor",
+    "transform": "",
+    "height_cm": 183,
+    "change": "new row for the Blood style; audit: white shirt open to the navel repeated; oath persona repeated"
+  },
+  {
+    "key": "unorthodox-magic",
+    "skill": "Unorthodox",
+    "class": "Magic",
+    "from": null,
+    "action": "new",
+    "name": "Elf ink calligrapher",
+    "body": "musclegut",
+    "archetype_family": "strict perfectionist",
+    "twist": "writes his spells in the air with a brush and refuses to cast one with a blot in it",
+    "personality": "fussy, precise, haughty; soft on good penmanship",
+    "expression": "a pinched, critical frown",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothing_subtype": "fitted scholar's coat",
+    "clothing": "a fitted ink-black scholar's coat buttoned tight over his broad chest and round belly, a vermilion silk cravat, ink-stained cuffs, a brush case at his hip, tight pewter-grey trousers with a subtle bulge at the crotch, buckled shoes",
+    "colors": [
+      [
+        "ink black",
+        "#0f1015"
+      ],
+      [
+        "vermilion",
+        "#d03a2a"
+      ],
+      [
+        "pewter grey",
+        "#7d8288"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a long calligraphy brush trailing glowing ink characters that strike like blades",
+    "work": "lore",
+    "transform": "",
+    "height_cm": 188,
+    "change": "new row for the Unorthodox style; colors: ink black -> ink black"
+  },
+  {
+    "key": "fae",
+    "skill": "Fae",
+    "class": "Spirit",
+    "from": null,
+    "action": "new",
+    "name": "Elf exiled fae prince",
+    "body": "slender",
+    "archetype_family": "aloof prince",
+    "twist": "prince of a fae court in exile who signs every contract with his true name misspelled",
+    "personality": "aloof, whimsical, ageless; polite and never kind",
+    "expression": "a serene, faintly amused gaze",
+    "clothing_family": "revealing",
+    "clothing_subtype": "sheer gossamer",
+    "clothing": "a sheer lilac gossamer shirt glittering with dew-beads, open to the navel, a cloak of amber autumn leaves, a thorn-and-gold circlet, tight moss-green leggings with a subtle bulge at the crotch, bare feet",
+    "colors": [
+      [
+        "lilac gossamer",
+        "#c8a2c8"
+      ],
+      [
+        "autumn amber",
+        "#c8822a"
+      ],
+      [
+        "moss green",
+        "#4a6a3a"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a thorn-wood scepter, swirling autumn leaves of glamour that hide him from sight",
+    "work": "negotiation",
+    "transform": "",
+    "height_cm": 179,
+    "change": "new row for the Fae style; colors: autumn amber -> lilac gossamer"
+  },
+  {
+    "key": "holy",
+    "skill": "Holy",
+    "class": "Spirit",
+    "from": "Holy Magic",
+    "action": "edit",
+    "name": "Elf sun templar",
+    "body": "hunk",
+    "archetype_family": "earnest rookie",
+    "twist": "late convert at forty, desperate to prove the sun chose right",
+    "personality": "earnest, eager, stubborn, brave; an underdog desperate to prove the sun chose right",
+    "expression": "a determined, earnest look, brows knit",
+    "clothing_family": "armored",
+    "clothing_subtype": "scale hauberk",
+    "clothing": "a sun-bronze scale hauberk to mid-thigh, an azure tabard with a white sunburst over it, a closed bronze gorget, bronze vambraces, fitted white breeches with a subtle bulge at the crotch, bronze-capped boots",
+    "colors": [
+      [
+        "azure",
+        "#2a7fd4"
+      ],
+      [
+        "sun bronze",
+        "#b8862e"
+      ],
+      [
+        "white",
+        "#f4f2ec"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a radiant spear of white light",
+    "work": "leadership",
+    "transform": "",
+    "height_cm": 184,
+    "change": "adults and look: underdog drifted young; a sun mace in three races; colors: crimson -> azure"
+  },
+  {
+    "key": "spirit-nature",
+    "skill": "Nature",
+    "class": "Spirit",
+    "from": null,
+    "action": "new",
+    "name": "Elf badger-spirit shaman",
+    "body": "bear",
+    "archetype_family": "gentle giant",
+    "twist": "soft-voiced shaman whose badger spirit is far grumpier than he is",
+    "personality": "gentle, slow, warm; shrugs off his spirit's temper with a laugh",
+    "expression": "a sleepy, warm smile",
+    "clothing_family": "revealing",
+    "clothing_subtype": "bear-pelt hood cloak",
+    "clothing": "a whole bear pelt worn as a cloak, the bear's head as a hood over his own, open over his bare broad chest and belly, a bone-bead belt, fitted leather trousers with a subtle bulge at the crotch, barefoot",
+    "colors": [
+      [
+        "bear brown",
+        "#6a4a30"
+      ],
+      [
+        "lichen green",
+        "#8aa060"
+      ],
+      [
+        "honey amber",
+        "#e0a83a"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a staff of twisted root, a glowing green spirit badger bristling at his feet",
+    "work": "nature",
+    "transform": "",
+    "height_cm": 194,
+    "change": "new row for the Nature style; audit: shaman's open fringed coat repeated; apology quirk repeated"
+  },
+  {
+    "key": "faith",
+    "skill": "Faith",
+    "class": "Spirit",
+    "from": null,
+    "action": "new",
+    "name": "Elf penitent",
+    "body": "bara",
+    "archetype_family": "stoic warrior",
+    "twist": "penitent who wears his vows as chains and has kept every one for three hundred years",
+    "personality": "silent, devout, enduring; gentle with the weary",
+    "expression": "a calm, devout stare",
+    "clothing_family": "skimpy",
+    "clothing_subtype": "chains of vow and mantle",
+    "clothing": "bare-chested under an open grey wool mantle, scripture ribbons pinned across his chest and arms, light chains of vow crossed over his chest, a rope belt over tight leather breeches with a subtle bulge at the crotch, bare feet",
+    "colors": [
+      [
+        "pilgrim grey",
+        "#7f8287"
+      ],
+      [
+        "tree silver",
+        "#cfd5da"
+      ],
+      [
+        "reliquary bone",
+        "#e4d6b8"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a long iron-shod pilgrim's staff hung with scripture ribbons, their prayers glowing",
+    "work": "doctor",
+    "transform": "",
+    "height_cm": 190,
+    "change": "new row for the Faith style"
+  },
+  {
+    "key": "draconic",
+    "skill": "Draconic",
+    "class": "Spirit",
+    "from": null,
+    "action": "new",
+    "name": "Elf dragon-sworn warden",
+    "body": "hunk",
+    "archetype_family": "loyal retainer",
+    "twist": "sworn to a sleeping dragon he guards between contracts; he talks to it in his sleep",
+    "personality": "steadfast, solemn, protective, a little dreamy",
+    "expression": "a solemn, far-off gaze",
+    "clothing_family": "skintight",
+    "clothing_subtype": "scale-patterned silk",
+    "clothing": "skintight emerald silk patterned like dragon scales, a dragon's-eye pendant on his chest, glowing pact runes running down his bare forearms, tight leggings with a subtle bulge at the crotch, scaled boots",
+    "colors": [
+      [
+        "emerald scale",
+        "#1f7a5a"
+      ],
+      [
+        "wing gold",
+        "#d4aa3a"
+      ],
+      [
+        "dusk violet",
+        "#4a3a6a"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a long spear with a dragon-fang blade; the pact runes on his skin blaze emerald as he strikes",
+    "work": "survival",
+    "transform": "",
+    "height_cm": 185,
+    "change": "new row for the Draconic style"
+  },
+  {
+    "key": "animal-companion",
+    "skill": "Animal companion",
+    "class": "Spirit",
+    "from": "Animal Companion",
+    "action": "edit",
+    "name": "Elf falconer",
+    "body": "lean",
+    "archetype_family": "innocent sweetheart",
+    "twist": "falconer sure his eagle is his late grandmother reborn, who asks her blessing before every fight",
+    "personality": "gentle, trusting, earnest, a little dreamy",
+    "expression": "a quiet, watchful look, crow's feet at his eyes",
+    "clothing_family": "skimpy",
+    "clothing_subtype": "sarong and feather cowl",
+    "clothing": "bare-chested, a feather-trimmed falconer's cowl draped over his shoulders, a long tan leather falconry gauntlet up to the shoulder on one arm, an olive linen wrap tied low at one hip like a sarong over snug shorts with a subtle bulge at the crotch, bare feet",
+    "colors": [
+      [
+        "olive",
+        "#6b8a42"
+      ],
+      [
+        "tan leather",
+        "#c8a878"
+      ],
+      [
+        "bone white",
+        "#e8e0cc"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a golden-brown eagle companion on his gauntleted arm",
+    "work": "survival",
+    "transform": "",
+    "height_cm": 175,
+    "change": "adults: naive forest boy cues; now weathered and wary of towns; audit: trusts-only-his-animal persona and the handler harness repeated; colors: earth brown -> olive"
+  },
+  {
+    "key": "unorthodox-spirit",
+    "skill": "Unorthodox",
+    "class": "Spirit",
+    "from": null,
+    "action": "new",
+    "name": "Elf spirit puppeteer",
+    "body": "hunk",
+    "archetype_family": "smiling schemer",
+    "twist": "puppeteer who smiles politely while his marionette does the killing",
+    "personality": "polite, smooth, theatrical, unsettling",
+    "expression": "a polite, too-wide smile",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothing_subtype": "fitted tailcoat",
+    "clothing": "a fitted wine velvet tailcoat buttoned over his broad chest, a lace jabot, black gloves with silver thimble rings, tight black trousers with a subtle bulge at the crotch, polished boots",
+    "colors": [
+      [
+        "puppet wine",
+        "#5e1f3a"
+      ],
+      [
+        "string silver",
+        "#b8bec6"
+      ],
+      [
+        "mask white",
+        "#f4f2ee"
+      ]
+    ],
+    "furry": "none",
+    "gear": "silver strings from his fingers to a knee-high wooden marionette knight possessed by a pale spirit",
+    "work": "artistry",
+    "transform": "",
+    "height_cm": 181,
+    "change": "new row for the Unorthodox style; E-0213: the marionette knee-high (a waist-high knight reads as a second person)"
+  },
+  {
+    "key": "nature",
+    "skill": "Nature",
+    "class": "Work",
+    "from": "Nature",
+    "action": "edit",
+    "name": "Elf wildwood druid",
+    "body": "hunk",
+    "archetype_family": "divine entity",
+    "twist": "exiled forest god working for coin to repay a mortal",
+    "personality": "serene, ancient, proud, honour-bound; an exiled forest god working for coin to repay a mortal",
+    "expression": "a serene, faintly amused look",
+    "clothing_family": "skimpy",
+    "clothing_subtype": "flower loin-drape and antler crown",
+    "clothing": "bare-chested under a great antlered crown of living wood, a long trailing loin-drape of white flowers and ivy hanging from a gold girdle over snug shorts with a subtle bulge at the crotch, gold arm torcs, bare feet",
+    "colors": [
+      [
+        "leaf green",
+        "#4f8f3a"
+      ],
+      [
+        "moss",
+        "#6b7a3a"
+      ],
+      [
+        "gold",
+        "#d4a83a"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a living staff of twisted wood sprouting leaves and white flowers",
+    "work": "nature",
+    "transform": "",
+    "height_cm": 185,
+    "change": "audit: leaf and moss wraps repeated"
+  },
+  {
+    "key": "athletics",
+    "skill": "Athletics",
+    "class": "Work",
+    "from": "Athletics",
+    "action": "edit",
+    "name": "Elf tree trimmer",
+    "body": "hunk",
+    "archetype_family": "genki",
+    "twist": "tireless tree-trimmer who will climb anything on a dare, the enemy's walls included",
+    "personality": "energetic, cheerful, restless; can't refuse a dare",
+    "expression": "a bright, breathless grin",
+    "clothing_family": "revealing",
+    "clothing_subtype": "wet see-through shirt",
+    "clothing": "a thin sleeveless linen shirt, soaked through and clinging see-through to his chest and abs, bark-brown breeches rolled to the knee with a subtle bulge at the crotch, a moss-green sash, a coiled rope over one shoulder, bare feet",
+    "colors": [
+      [
+        "bark brown",
+        "#7a5a3c"
+      ],
+      [
+        "moss green",
+        "#5a6a44"
+      ],
+      [
+        "aqua",
+        "#3fd0d0"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a long-handled billhook",
+    "work": "athletics",
+    "transform": "",
+    "height_cm": 182,
+    "change": "adults: lean, bashful, blushing elf read young; now a hunk veteran climber; audit: racer persona and the open work vest repeated"
+  },
+  {
+    "key": "mining",
+    "skill": "Mining",
+    "class": "Work",
+    "from": "Mining",
+    "action": "edit",
+    "name": "Elf mine boss",
+    "body": "hunk",
+    "archetype_family": "bishop cynic",
+    "twist": "claim-jumper who stakes every mine before the company finds it",
+    "personality": "cynical, selfish, blunt; always one claim ahead",
+    "expression": "a sour, unimpressed squint",
+    "clothing_family": "skimpy",
+    "clothing_subtype": "miner's tool harness",
+    "clothing": "a miner's brown leather harness and tool straps crossed over his bare chest, a hammer and chisels hanging from the straps, sooty grey work trousers tight at the thighs with a subtle bulge at the crotch, a thick leather belt, heavy iron-capped boots",
+    "colors": [
+      [
+        "soot black",
+        "#1e1c1a"
+      ],
+      [
+        "brown leather",
+        "#5a3a22"
+      ],
+      [
+        "lantern amber",
+        "#f0a830"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a heavy iron pickaxe and a hanging amber lantern",
+    "work": "mining",
+    "transform": "",
+    "height_cm": 180,
+    "change": "persona: sells-out-the-crew twist repeated in five races; audit: clothing_subtype renamed from a generic label to name the variant"
+  },
+  {
+    "key": "cooking",
+    "skill": "Cooking",
+    "class": "Work",
+    "from": "Cooking",
+    "action": "edit",
+    "name": "Elf tavern cook",
+    "body": "musclegut",
+    "archetype_family": "foodie",
+    "twist": "jolly singing cook who goes frighteningly quiet when food is wasted",
+    "personality": "jolly, warm, loud, sings while he stirs; goes frighteningly quiet when food is wasted",
+    "expression": "a big carefree grin",
+    "clothing_family": "revealing",
+    "clothing_subtype": "shirt unbuttoned, apron",
+    "clothing": "an open-collared mustard-yellow shirt with sleeves rolled to the elbow and unbuttoned over a hairy chest, a white apron tied at the waist, a blue check kerchief, snug brown pants with a subtle bulge at the crotch, sturdy boots",
+    "colors": [
+      [
+        "mustard yellow",
+        "#e69d24"
+      ],
+      [
+        "white apron",
+        "#f4f2ec"
+      ],
+      [
+        "blue check",
+        "#2e6891"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a cast-iron pan and a wheel of cheese",
+    "work": "cooking",
+    "transform": "",
+    "height_cm": 185,
+    "change": "colors: mustard yellow -> mustard yellow"
+  },
+  {
+    "key": "crafting",
+    "skill": "Crafting",
+    "class": "Work",
+    "from": "Crafting",
+    "action": "edit",
+    "name": "Elf trapsmith",
+    "body": "musclegut",
+    "archetype_family": "gentle giant",
+    "twist": "hulking soft-spoken trapsmith who whittles wind-up toy birds for every village the company passes",
+    "personality": "hulking, soft-spoken, patient, kind; whittles wind-up toy birds for every village the company passes, between traps",
+    "expression": "a soft, gentle smile",
+    "clothing_family": "uniform, plain",
+    "clothing_subtype": "guild smock (workwear)",
+    "clothing": "a buttoned bottle-green guild smock over his broad chest and round belly, a plum guild tabard in house colors over it, a brass guild badge on the chest, a leather tool harness over the shoulders, snug brown trousers with a subtle bulge at the crotch, sturdy boots",
+    "colors": [
+      [
+        "bottle green",
+        "#325948"
+      ],
+      [
+        "plum",
+        "#611a56"
+      ],
+      [
+        "brass",
+        "#ba7f37"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a toolbelt of pliers and a small mallet, and a spring-loaded snare trap",
+    "work": "crafting",
+    "transform": "",
+    "height_cm": 192,
+    "change": "wording only: a youthful word in the old twist tripped the table check; same character; adults: bashful cue dropped; colors: bottle green -> bottle green"
+  },
+  {
+    "key": "tailoring",
+    "skill": "Tailoring",
+    "class": "Work",
+    "from": "Tailoring",
+    "action": "edit",
+    "name": "Elf couturier",
+    "body": "hunk",
+    "archetype_family": "strict perfectionist",
+    "twist": "stops mid-battle to mend a torn sleeve",
+    "personality": "strict, exacting, prickly, tireless; stops mid-battle to mend a torn sleeve",
+    "expression": "a stern, critical frown, one brow raised",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothing_subtype": "tailor's waistcoat and gartered sleeves",
+    "clothing": "a tailored blush-pink waistcoat buttoned tight across his broad chest, a crisp white linen shirt snug over his shoulders and arms with gartered sleeves, a black ribbon tie at the collar, fitted black trousers with a subtle bulge at the crotch, black buckled shoes",
+    "colors": [
+      [
+        "blush pink",
+        "#e89fc9"
+      ],
+      [
+        "white linen",
+        "#f9efea"
+      ],
+      [
+        "black",
+        "#141414"
+      ]
+    ],
+    "furry": "none",
+    "gear": "long tailor's shears, a tape measure and a needle threaded with gold",
+    "work": "tailoring",
+    "transform": "",
+    "height_cm": 185,
+    "change": "audit: clothing_subtype renamed from a generic label to name the variant; colors: deep emerald -> blush pink"
+  },
+  {
+    "key": "survival",
+    "skill": "Survival",
+    "class": "Work",
+    "from": "Survival",
+    "action": "edit",
+    "name": "Elf wilds tracker",
+    "body": "lean",
+    "archetype_family": "tsundere",
+    "twist": "raised feral; calls greenhorns dead weight, rings their bedrolls with snares",
+    "personality": "terse, cynical, watchful; raised feral, he calls greenhorns dead weight and rings their bedrolls with snares",
+    "expression": "a terse, watchful stare",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothing_subtype": "fitted ghillie tunic",
+    "clothing": "a fitted hooded tunic sewn all over with strips of moss and bark, laced tight to the throat, a mustard scarf, tight leather pants with a subtle bulge at the crotch, wrapped boots",
+    "colors": [
+      [
+        "moss olive",
+        "#69612e"
+      ],
+      [
+        "mustard",
+        "#c89c23"
+      ],
+      [
+        "ghillie bark",
+        "#715d3d"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a hunting knife and a hatchet",
+    "work": "survival",
+    "transform": "",
+    "height_cm": 173,
+    "change": "family only: five of six races had a bishop-cynic Survival row; his snare-the-greenhorns care reads tsundere; setting: olive drab renamed; audit: grey fur mantle repeated; colors: moss olive -> moss olive"
+  },
+  {
+    "key": "artistry",
+    "skill": "Artistry",
+    "class": "Work",
+    "from": "Performance",
+    "action": "edit",
+    "name": "Elf widow's minstrel",
+    "body": "hunk",
+    "archetype_family": "lecher",
+    "twist": "writes each patron a love ballad, sells it in the next town",
+    "personality": "laid-back, lazy, charming, shameless; writes each patron a love ballad and sells the same song in the next town",
+    "expression": "a lazy, crooked smile",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothing_subtype": "fitted doublet and hose",
+    "clothing": "a fitted violet velvet doublet buttoned closed and snug over his broad chest, paned cream puff sleeves, gold buttons, tight cream hose with a subtle bulge at the crotch, soft violet ankle boots, a tilted feathered cap",
+    "colors": [
+      [
+        "violet velvet",
+        "#7641b6"
+      ],
+      [
+        "gold",
+        "#d5ba3f"
+      ],
+      [
+        "cream",
+        "#efecd0"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a gilded lute",
+    "work": "artistry",
+    "transform": "",
+    "height_cm": 184,
+    "change": "colors: wine red -> violet velvet"
+  },
+  {
+    "key": "negotiation",
+    "skill": "Negotiation",
+    "class": "Work",
+    "from": "Negotiation",
+    "action": "keep",
+    "name": "Elf spice-road trader",
+    "body": "hunk",
+    "archetype_family": "sly rogue",
+    "twist": "gambling trader who bets his own pay on fights he's in",
+    "personality": "sly, reckless, charming, lucky; a gambling trader who bets his own pay on fights he's in",
+    "expression": "a sly, sidelong grin",
+    "clothing_family": "non-revealing, body-hugging",
+    "clothing_subtype": "fitted brocade coat",
+    "clothing": "a tight-cut long saffron brocade merchant's coat buttoned from throat to waist and fitted close over his broad chest, the skirts split for riding, a deep-teal silk sash, tight teal trousers with a subtle bulge at the crotch, pointed brown leather boots",
+    "colors": [
+      [
+        "saffron",
+        "#e0a020"
+      ],
+      [
+        "deep teal",
+        "#1a5a5e"
+      ],
+      [
+        "gold",
+        "#c9a23a"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a pair of bone dice, a heavy coin purse and a curved knife at his sash",
+    "work": "negotiation",
+    "transform": "",
+    "height_cm": 178,
+    "change": ""
+  },
+  {
+    "key": "leadership",
+    "skill": "Leadership",
+    "class": "Work",
+    "from": "Leadership",
+    "action": "edit",
+    "name": "Elf lord commander",
+    "body": "mature",
+    "archetype_family": "daddy",
+    "twist": "stern silver war-father who writes every fallen recruit's letter home himself",
+    "personality": "stern, commanding, quietly caring; a silver war-father who writes every fallen recruit's letter home himself",
+    "expression": "a commanding, imperious look",
+    "clothing_family": "military",
+    "clothing_subtype": "naval captain's coat open over the chest (naval)",
+    "clothing": "a navy naval captain's frock coat with gold-laced cuffs and epaulettes worn open over his bare chest, a gold-laced black bicorne, a crimson sash, a gold-buckled sword belt, fitted navy breeches with a subtle bulge at the crotch, tall black boots",
+    "colors": [
+      [
+        "navy",
+        "#1c2a4e"
+      ],
+      [
+        "crimson",
+        "#a81e2e"
+      ],
+      [
+        "gold braid",
+        "#c9a23a"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a commander's baton and a short furled banner on a pole as tall as his shoulder",
+    "work": "leadership",
+    "transform": "",
+    "height_cm": 186,
+    "change": "military quota moved here, worn open; audit: two open officer coats; made this one clearly naval; E-0213: the banner pole shoulder-high (a full banner pole crosses the narrow box)"
+  },
+  {
+    "key": "intimidation",
+    "skill": "Intimidation",
+    "class": "Work",
+    "from": "Intimidation",
+    "action": "edit",
+    "name": "Elf iron warlord",
+    "body": "mature",
+    "archetype_family": "stoic warrior",
+    "twist": "keeps a silent tally of every man who ran from him, and lets them",
+    "personality": "stoic, grim, few words; merciful to cowards",
+    "expression": "a grim, heavy stare",
+    "clothing_family": "armored",
+    "clothing_subtype": "chained plate with fur cape",
+    "clothing": "chain-wrapped black plate armor: a heavy black breastplate bound with iron chains, spiked pauldrons, black gauntlets and greaves, a thick wolf-grey fur cape, a black leather war skirt over fitted black leather pants, iron-shod boots",
+    "colors": [
+      [
+        "black iron",
+        "#1a1a1c"
+      ],
+      [
+        "wolf grey fur",
+        "#8a8580"
+      ],
+      [
+        "violet",
+        "#7a4aa0"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a huge chain-wrapped flanged mace",
+    "work": "intimidation",
+    "transform": "",
+    "height_cm": 187,
+    "change": "persona: pressed flowers echoed the human rose-garden enforcer"
+  },
+  {
+    "key": "lore",
+    "skill": "Lore",
+    "class": "Work",
+    "from": "Lore",
+    "action": "edit",
+    "name": "Elf archive sage",
+    "body": "mature",
+    "archetype_family": "ancient sage",
+    "twist": "heckles bards' war songs; he fought there, on the losing side",
+    "personality": "eccentric, sharp-tongued, wry, ancient; heckles bards' war songs because he fought there, on the losing side",
+    "expression": "a wry, skeptical smirk, one brow raised",
+    "clothing_family": "non-revealing, plain",
+    "clothing_subtype": "robes",
+    "clothing": "full layered navy scholar's robes closed to the throat and belted at the waist, a parchment-colored inner robe, long wide sleeves, a wide bronze-clasped belt hung with scroll cases, soft leather boots",
+    "colors": [
+      [
+        "navy",
+        "#0f3154"
+      ],
+      [
+        "parchment",
+        "#dfdcae"
+      ],
+      [
+        "bronze",
+        "#9f6a34"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a brass astrolabe and a rolled star chart",
+    "work": "lore",
+    "transform": "",
+    "height_cm": 183,
+    "change": "colors: deep teal -> navy"
+  },
+  {
+    "key": "smithing",
+    "skill": "Smithing",
+    "class": "Work",
+    "from": "Smithing",
+    "action": "edit",
+    "name": "Elf forgemaster",
+    "body": "bara",
+    "archetype_family": "gentle giant",
+    "twist": "gruff smith who names every blade he forges, mourns broken ones",
+    "personality": "gruff, patient, warm, generous; names every blade he forges and mourns the broken ones",
+    "expression": "a gruff, warm half-smile",
+    "clothing_family": "revealing",
+    "clothing_subtype": "spark cape and forge kilt",
+    "clothing": "a short heavy black leather spark-cape over one shoulder, his chest bare and sweaty, a riveted black leather forge kilt over tight black leather breeches with a subtle bulge at the crotch, steel-studded bracers, a soot-stained cobalt-blue headband, iron-capped boots",
+    "colors": [
+      [
+        "black leather",
+        "#1e1a18"
+      ],
+      [
+        "cobalt blue",
+        "#1f45a8"
+      ],
+      [
+        "steel",
+        "#8a949e"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a planishing hammer and a half-finished elven helm",
+    "work": "smithing",
+    "transform": "",
+    "height_cm": 194,
+    "change": "look: six identical hammer-and-tongs smiths; he is an armourer now; setting: steel-toed boots; audit: nine leather aprons over bare chests; colors: leather brown -> black leather"
+  },
+  {
+    "key": "roguery",
+    "skill": "Roguery",
+    "class": "Work",
+    "from": "Roguery",
+    "action": "edit",
+    "name": "Elf highborn cat burglar",
+    "body": "hunk",
+    "archetype_family": "gentleman",
+    "twist": "highborn burglar who steals only from hosts who were rude to him at dinner",
+    "personality": "courteous, charming, playful; petty about manners",
+    "expression": "a courteous, knowing smile",
+    "clothing_family": "skintight",
+    "clothing_subtype": "silk thief's suit",
+    "clothing": "a second-skin plum and charcoal silk thief's suit molded to his chest, arms and legs, a plum diamond pattern down the sides, a white silk cravat at the throat, white gloves, a short charcoal cape, a subtle bulge at the crotch, soft charcoal boots",
+    "colors": [
+      [
+        "plum",
+        "#5e2a5a"
+      ],
+      [
+        "charcoal",
+        "#2e2e32"
+      ],
+      [
+        "white",
+        "#f6f4f0"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a slim silver-tipped walking cane and a set of lockpicks",
+    "work": "roguery",
+    "transform": "",
+    "height_cm": 186,
+    "change": "audit: second gentleman thief with a gift-giving code"
+  },
+  {
+    "key": "animal-handling",
+    "skill": "Animal Handling",
+    "class": "Work",
+    "from": "Animal Handling",
+    "action": "edit",
+    "name": "Elf royal stablemaster",
+    "body": "hunk",
+    "archetype_family": "loyal retainer",
+    "twist": "stablemaster sworn to a warhorse, not a man: he serves whoever rides her",
+    "personality": "haughty, proud, loyal; gentle only with her",
+    "expression": "a haughty, aloof look down his nose",
+    "clothing_family": "uniform, body-hugging",
+    "clothing_subtype": "stable livery",
+    "clothing": "a fitted hunter-green stable livery jacket buttoned to the throat and tight across his broad chest, its long heavy skirts closed over the front to mid-thigh, full at the front, a faded gold crest on the breast, gold piping, buff riding breeches loose at the hips, tall polished black riding boots, white riding gloves",
+    "colors": [
+      [
+        "hunter green",
+        "#2e5a3a"
+      ],
+      [
+        "gold",
+        "#c9a23a"
+      ],
+      [
+        "buff tan",
+        "#c8a676"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a riding crop and a silver-bitted royal bridle",
+    "work": "animal-handling",
+    "transform": "",
+    "height_cm": 183,
+    "change": "colours: royal blue and gold doubled the weapon-and-shield scheme; audit: dead-lord retainer repeated; E-0213 image check: clothing rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word)"
+  },
+  {
+    "key": "doctor",
+    "skill": "Doctor",
+    "class": "Work",
+    "from": "Doctor",
+    "action": "edit",
+    "name": "Elf field doctor",
+    "body": "slender",
+    "archetype_family": "kuudere",
+    "twist": "court physician who diagnoses everyone he meets out loud, unasked, in a flat voice, and is always right",
+    "personality": "cool, blunt, precise; diagnoses strangers unprompted",
+    "expression": "a cool, level, assessing gaze",
+    "clothing_family": "non-revealing, plain",
+    "clothing_subtype": "barber-surgeon's apron over shirt",
+    "clothing": "a barber-surgeon's tan leather apron over a rolled-sleeve mint-green linen shirt laced to the throat, a belt hung with instrument rolls, fitted brown trousers, soft boots",
+    "colors": [
+      [
+        "mint-green linen",
+        "#a8e0c0"
+      ],
+      [
+        "tan leather",
+        "#b08a5a"
+      ],
+      [
+        "silver",
+        "#c0c6cc"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a satchel of bandages and a slim silver lancet",
+    "work": "doctor",
+    "transform": "",
+    "height_cm": 183,
+    "change": "the stethoscope is out of the setting (medieval to musket); a lancet in its place; adults and look: clumsy slender medic read young, and the white coat repeated two races; audit: second silent medic; colors: undyed linen -> mint-green linen"
+  },
+  {
+    "key": "alchemy",
+    "skill": "Alchemy",
+    "class": "Work",
+    "from": "Alchemy",
+    "action": "edit",
+    "name": "Elf two-vial alchemist",
+    "body": "hunk",
+    "archetype_family": "smiling schemer",
+    "twist": "poisoner-for-hire who brews the antidote too and sells it to the other side",
+    "personality": "smooth, polite, patient; always two vials ahead",
+    "expression": "a polite, unreadable smile",
+    "clothing_family": "non-revealing, plain",
+    "clothing_subtype": "work robe and apron",
+    "clothing": "a hooded ash-brown work robe with the hood down and the sleeves pushed up, belted at the waist, a work-stained leather apron over it, a copper-buckled vial belt across his chest, fitted brown trousers with a subtle bulge at the crotch, copper-toed boots",
+    "colors": [
+      [
+        "ash brown",
+        "#6a5444"
+      ],
+      [
+        "ruby red",
+        "#b0203a"
+      ],
+      [
+        "copper",
+        "#b8643a"
+      ]
+    ],
+    "furry": "none",
+    "gear": "a belt of glowing ruby-red vials and a bubbling flask",
+    "work": "alchemy",
+    "transform": "",
+    "height_cm": 185,
+    "change": "persona only: four races had the same reckless self-testing alchemist (rule 7); look kept"
+  }
+]

@@ -71,6 +71,7 @@ button.lv-go { cursor: pointer; }
   border: 1px solid var(--edge); font: 600 var(--t-sm) var(--body); }
 .pr-next.prize { border-color: var(--gold); }
 .pr-next b { font-family: var(--mono); }
+.pr-man { color: var(--muted); font-weight: 600; }
 .pr-gift { font-family: "Game Emoji", var(--body); }
 .pr-left { color: var(--prestige); font-family: var(--mono); }
 .pr-later { margin-left: auto; color: var(--muted); font-family: var(--mono); }

@@ -5,32 +5,32 @@ The lines below say what happened at each step listed. after: one bubble said ri
 
 speaker: the id of the merc who speaks (the examples show names). Each bubble is what that merc would really say there, in their own manner: how they talk, their persona and traits.
 
-reward, for each merc: end: what they say on the way home about how it ended, as the End line says. retreat: what they say instead if the squad pulls out early.
+reward, for each merc alive at the end: end: what they say on the way home about how it ended, as the End line says.
 
 Examples from another quest:
 n2 (Roguery check): Umber tried it and failed: less reward, the quest goes on. Umber: Blasted lock. Sorry.
-reward: Lior end: Next round is on me, Isolde. / Lior retreat: We weren't ready.
+reward: Lior end: Next round is on me, Isolde.
 
 === user
 Quest: Hunt in the sunken chapel. Unknown foes gather near the sunken chapel.
 Place: the sunken chapel. Foes: something nobody can name.
 Mercs:
 m1 Ines Ashford: Hot-blooded; Brave, Proud.
-n3 (fight with Thing, Stalker, Mimic): won; nobody got badly hurt.
-n4 (final fight, with the boss The Hunger): won; Ines landed the killing blow on the boss, The Hunger; nobody got badly hurt.
-End: the quest was done; brought home the full purse and wood.
+n2 (Crafting check): Ines tried it and failed: less reward, the quest goes on.
+n3 (final fight, with the boss The Hunger): won; Ines landed the killing blow on the boss, The Hunger; a long, slow fight.
+End: the quest was done; brought home part of the purse.
 
 === schema
 {
  "type": "object",
  "additionalProperties": false,
  "required": [
+  "n2",
   "n3",
-  "n4",
   "reward"
  ],
  "properties": {
-  "n3": {
+  "n2": {
    "type": "object",
    "additionalProperties": false,
    "required": [
@@ -63,7 +63,7 @@ End: the quest was done; brought home the full purse and wood.
     }
    }
   },
-  "n4": {
+  "n3": {
    "type": "object",
    "additionalProperties": false,
    "required": [
@@ -107,14 +107,10 @@ End: the quest was done; brought home the full purse and wood.
      "type": "object",
      "additionalProperties": false,
      "required": [
-      "end",
-      "retreat"
+      "end"
      ],
      "properties": {
       "end": {
-       "type": "string"
-      },
-      "retreat": {
        "type": "string"
       }
      }

@@ -2,18 +2,18 @@
 You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
 
 === user
-Cato Vale, a mercenary: wolfkin woman.
-Personality: Brave, Proud, Lazy.
+Katya Koval, a mercenary: Nordic or Slavic human woman.
+Personality: Diligent.
 They fight as Magic: slow blasts that hit every foe.
 
-style: the flavour of their magic, from: Dark, Lightning, Elemental.
-element: what their magic deals, from: Dark, Lightning.
+style: the flavour of their magic, from: Lightning, Dark, Unorthodox.
+element: what their magic deals, from: Lightning, Dark.
 weapon: the focus or weapon they fight with, two to four words, as "rune-cut staff", fitting the style.
 move: the move that fits them best:
-- Blast: the biggest blast
-- Staggering Blast: knocks every foe's attack bar back
 - Quick Blasts: half the blast, twice as often
-mods: the touch that shapes the move, from: Slayer (strong against bosses), Charging (strong early in the fight).
+- Withering Blast: foes it hits cannot heal for a while
+- Blast: the biggest blast
+mods: four different touches that shape the move, from: Potent (more damage), Focused (strong against a lone foe), Slow Start (weak at first, strong later), Quick (faster), Evasive (dodges more), Slayer (strong against bosses), Charging (strong early in the fight), Guarded (takes less damage).
 name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
 
 === schema
@@ -32,16 +32,16 @@ name: a fantasy-skill name for the move, two or three words saying what it does,
   "style": {
    "type": "string",
    "enum": [
-    "Dark",
     "Lightning",
-    "Elemental"
+    "Dark",
+    "Unorthodox"
    ]
   },
   "element": {
    "type": "string",
    "enum": [
-    "Dark",
-    "Lightning"
+    "Lightning",
+    "Dark"
    ]
   },
   "weapon": {
@@ -50,9 +50,9 @@ name: a fantasy-skill name for the move, two or three words saying what it does,
   "move": {
    "type": "string",
    "enum": [
-    "Blast",
-    "Staggering Blast",
-    "Quick Blasts"
+    "Quick Blasts",
+    "Withering Blast",
+    "Blast"
    ]
   },
   "mods": {
@@ -60,12 +60,18 @@ name: a fantasy-skill name for the move, two or three words saying what it does,
    "items": {
     "type": "string",
     "enum": [
+     "Potent",
+     "Focused",
+     "Slow Start",
+     "Quick",
+     "Evasive",
      "Slayer",
-     "Charging"
+     "Charging",
+     "Guarded"
     ]
    },
-   "minItems": 1,
-   "maxItems": 1
+   "minItems": 4,
+   "maxItems": 4
   },
   "name": {
    "type": "string"

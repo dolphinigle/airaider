@@ -99,3 +99,7 @@
   .pn-pick { grid-template-columns: 24px minmax(0, 1fr) auto auto; }
   .pn-pick .k-chip { grid-column: span 2; justify-self: start; }
 }
+
+/* D-0813: the three limits and what is used, written out (the screens that sell a room or a cell) */
+.hs-limits { margin: 0 0 var(--s2); padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: var(--s1) var(--s3); font-size: var(--t-sm); color: var(--ink); }
+.hs-limits li.warn { color: var(--warn); font-weight: 600; }
