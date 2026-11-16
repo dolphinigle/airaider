@@ -28,6 +28,7 @@ import { STAR_NUM, pickRace, dealMaterialLeans, dealUnitLeans, leanResultsText, 
 
 export * from './forge';
 export * from './captives';
+export * from './ward';
 export * from './hunger';
 export * from './finds';
 export * from './tickets';
@@ -39,6 +40,7 @@ import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
 import { medicineOut } from '../stock';
+import { applyWardCommand, isLocked, wardChoices, wardOf } from './ward';
 import { YARD, applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
 import { FORGE, NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, slotName } from '../base';
 
@@ -647,7 +649,7 @@ export function sellables(s: GameState): Sellable[] {
   const where = (r: Relic): string => (!r.slot ? '' : ` (placed in ${slotName(s, r.slot)})`);
   for (const x of ro.relics) out.push({ kind: 'relic', id: x.id, name: `${x.name} ${starText(x.star)}${where(x)}`, price: Math.round(unknownValue(x.star, x.level) * traitSell(x)) });
   for (const c of ro.thralls) out.push({ kind: 'thrall', id: c.id, name: `${c.name} ${starText(unitStar(c))} (thrall)`, price: thrallPrice(c) });
-  for (const c of ro.pens ?? []) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (captive)`, price: captivePrice(c) });
+  for (const c of (ro.pens ?? []).filter(x => !isLocked(s, x.id))) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (captive)`, price: captivePrice(c) }); // D-0859: a locked captive does not sell
   for (const c of ro.met.filter(m => m.captive)) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (met Stranger, a captive if kept)`, price: captivePrice(c) });
   for (const g of ro.materials) out.push({ kind: 'material', id: g.id, name: `${g.name} ${starText(g.star)} (Material)`, price: unknownValue(g.star, g.level) });
   for (const t of ro.tickets) if (t.kind !== 'recruit') out.push({ kind: 'ticket', id: t.id, name: ticketShown(t), price: ticketValue(t) });
@@ -1114,7 +1116,7 @@ const KIND_VERB: Record<TicketKind, string> = { recruit: 'Meet', captive: 'Meet'
 
 /** Choices on the roster, merc, unknowns, reward, forge and pens screens (ids: lv rv hire keep pass dm; the Forge's fm fcl fty fsk fst, forge.ts; the pens' cpt cpx cup, captives.ts; the merc card's su<k>, starup.ts). */
 export function rosterChoices(s: GameState): Choice[] {
-  const out: Choice[] = [...forgeChoices(s), ...captiveChoices(s), ...starUpChoices(s)], sc = s.screen.name, ro = s.roster, plan = s.phase === 'plan';
+  const out: Choice[] = [...forgeChoices(s), ...captiveChoices(s), ...wardChoices(s), ...starUpChoices(s)], sc = s.screen.name, ro = s.roster, plan = s.phase === 'plan';
   // D-0298, D-0299: the level-up click, gated by Morale (Terror), on the board and the Roster (and the merc card below)
   if (plan && (sc === 'board' || sc === 'roster')) {
     for (const m of allUnits(s)) if (canLevelUp(m)) out.push({ id: `lv${unitNo(s, m)}`, label: `Level up ${m.name} to ${m.level + 1}`, group: 'level', cmd: { t: 'levelUp', unit: m.id } });
@@ -1200,7 +1202,8 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
       ev.push({ t: 'hire', unit: m.id, text: `Hired ${m.name}.${out ? ` ${out} does not fit the room's slot and goes back to the stock.` : ''}${over ? ` ${over}` : ''}` }); // D-0327: its art is the fixed set's (artKey), no image call
       return;
     }
-    case 'pitLesson': case 'enthrall': return applyCaptiveCommand(s, cmd, ev);
+    case 'pitLesson': return applyCaptiveCommand(s, cmd, ev);
+    case 'ward': case 'unward': case 'toPens': return applyWardCommand(s, cmd, ev); // D-0857, D-0859
     case 'pass': {
       const m = ro.met.find(x => x.id === cmd.unit);
       if (!m) return err(ev, 'No such Stranger.');
@@ -1218,6 +1221,7 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
 export function removeUnit(s: GameState, id: string, cause: 'injury' | 'dismissed' | 'hunger' | 'thirst', ev: GameEvent[]): void {
   const ro = s.roster, m = findUnit(s, id);
   if (!m) return;
+  const ward = wardOf(s), lost = ward?.warden === id ? ro.pens.find(c => c.id === ward.captive) : undefined;
   evictUnit(s, id);
   ro.mercs = ro.mercs.filter(x => x.id !== id);
   ro.thralls = ro.thralls.filter(x => x.id !== id);
@@ -1229,6 +1233,7 @@ export function removeUnit(s: GameState, id: string, cause: 'injury' | 'dismisse
     : cause === 'hunger' ? { t: 'leave', unit: id, text: `${m.name} leaves for good: Food was short ${m.hunger ?? P.food.leaveAt} weeks in a row.` }
     : cause === 'thirst' ? { t: 'leave', unit: id, text: `${m.name} leaves for good: Drink was short ${m.thirst ?? P.food.leaveAt} weeks in a row.` }
     : { t: 'dismiss', unit: id, text: `${m.name} is dismissed and leaves for good.` });
+  if (lost) { ro.ward = null; ev.push({ t: 'info', text: `The ${YARD}'s Captive place is unlocked: the work on ${lost.name} is lost.` }); } // D-0859: the Warden gone ends the pair
   if (s.screen.name === 'merc' && s.screen.id === id) s.screen = { name: s.screen.from ?? 'base' };
 }
 

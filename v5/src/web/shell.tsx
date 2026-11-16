@@ -485,7 +485,7 @@ const NO_TEXT = new Set<GameEvent['t']>(['fightStart', 'act', 'heal', 'clock', '
   'shortage', 'injury', 'levelUp', 'xp', 'morale', 'wage', 'sell', 'contract', 'questEnd', 'notice']);
 const EVENT_ICON: Partial<Record<GameEvent['t'], string>> = {
   built: '🏗️', upgraded: '⬆️', researched: '📚', disabled: '⏸️', enabled: '▶️', prestige: '◆', hire: '🤝', keep: '🤝', pass: '👋', dismiss: '👋',
-  death: '☠️', leave: '🚪', enthrall: '⛓️', forge: '⚒️', skillUp: '✦', starUp: '✦', info: 'ℹ️', error: '⚠️', event: '📜', board: '📋', depart: '🥾', node: '🧭',
+  death: '☠️', leave: '🚪', enthrall: '⛓️', winOver: '🤝', toPens: '↩️', forge: '⚒️', skillUp: '✦', starUp: '✦', info: 'ℹ️', error: '⚠️', event: '📜', board: '📋', depart: '🥾', node: '🧭',
   check: '🎲', drop: '🎁', market: '🛒',
 };
 const TONE: Partial<Record<GameEvent['t'], Tone>> = { error: 'bad', death: 'bad', leave: 'bad', hire: 'ok', built: 'ok', upgraded: 'ok', researched: 'ok', starUp: 'ok' };

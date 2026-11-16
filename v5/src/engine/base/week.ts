@@ -13,7 +13,7 @@ import { haltsGood } from '../calendar';
 import { RATION_GOOD } from '../stock';
 import {
   activeNodes, activeSlots, applyEff, jobsOf, prestigeInUse, relicIn, relicsInUse, slotEff, slotOpen, slotScore,
-  slotWants, nodeEffs, forgeSkill,
+  slotWants, nodeEffs, forgeSkill, hasWorkerJob,
 } from './rules';
 import { TRAINING, lessonLines } from './training';
 import { buildingWp, outputToggles, servicePoints, staffOf, toggleUnits, toggleWork, wpCtx } from './wp';
@@ -303,7 +303,7 @@ export function needServing(s: GameState, need: string): boolean {
   const b = s.base.buildings[name];
   if (!b || b.eff <= 0) return false;
   // a dread's building (Terror, the thralls' side) keeps the D-0300 gate: staffed (the ruling is about the Morale buildings; the Captives' Yard has no Job)
-  return !(DREADS as readonly string[]).includes(need) || jobsOf(name).length === 0 || (s.base.output[name] ?? 0) > 0;
+  return !(DREADS as readonly string[]).includes(need) || !hasWorkerJob(name) || (s.base.output[name] ?? 0) > 0; // D-0857: the Yard's Warden is not its Keep's worker
 }
 /** The items a need's building serves now: tier-1 with Build, later ones bought, active and switched on (base.md). `allOn`: D-0406's Need Met Free, every owned item counts whatever its toggle says. */
 export function servedItems(s: GameState, need: string, allOn = false): ReturnType<typeof needItems> {
@@ -445,7 +445,7 @@ export function needsShort(s: GameState): { good: string; have: number; need: nu
   const staffed = (st: GameState, need: string): boolean => {
     const b = st.base.buildings[Object.keys(NEED_OF).find(x => NEED_OF[x] === need)!];
     if (!b || b.eff <= 0) return false;
-    return !(DREADS as readonly string[]).includes(need) || !b.jobs.length || b.jobs.some(j => j.workers.some(w => !away.has(w)));
+    return !(DREADS as readonly string[]).includes(need) || !hasWorkerJob(b.name) || b.jobs.some(j => j.workers.some(w => !away.has(w)));
   };
   const have = (g: string): number => Math.max(0, (s.stock[g] ?? 0) - (s.base.flows[g]?.drawn ?? 0));
   const { cover, demand } = shareOut(s, baskets(s, staffed), have);

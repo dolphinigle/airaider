@@ -12,7 +12,7 @@
 import { P } from '../params';
 import { START_RESEARCH } from '../data';
 import type { BaseState, BuildingState, GameState } from '../types';
-import { activeNodes, activeTier, fitsSlot, relicIn } from './rules';
+import { activeNodes, activeTier, fitsSlot, hasWorkerJob, relicIn } from './rules';
 import { buildingWp } from './wp';
 import { makeBuilding } from './actions';
 export type { BoostView, SlotFit } from './actions';
@@ -31,12 +31,12 @@ export { TORTURE, handledShare, handling, joinBlock, limitLines, levelsLost, lev
 export type { Handling, ManKind, ManpowerView } from './manpower';
 export { decayFactor, decayLevels, decayRate, decayText, decayWeek, goldDecay, goodDecay } from './decay';
 export type { Rung, RungKind, RungView, Standing } from './ladder';
-export { activeNodes, activeSlots, activeTier, placeTier, nodeEffs, tierWeight, canWork, jobWho, whoRefused, whoRefusedText, costText, ownGoods, pay, prestigeFree, seedGold, prestigeInUse, relicIn, relicSlotsOpen, shortOf, slotOpen, slotScore, slotWants, workerMods, workerW, workJob, forgeSkill, forgeType,
+export { activeNodes, activeSlots, activeTier, placeTier, nodeEffs, tierWeight, canWork, jobWho, whoRefused, whoRefusedText, costText, ownGoods, pay, prestigeFree, seedGold, prestigeInUse, relicIn, relicSlotsOpen, shortOf, slotOpen, slotScore, slotWants, workerMods, workerW, workJob, forgeSkill, forgeType, ORDER_SKILL, wardSkill, hasWorkerJob, jobsOf,
   askText, fitsSlot, slotAsk, slotUnit, syncWorn, unfitText } from './rules';
 export type { JobWho } from './rules';
 export { TRAINING, activeLessons, awayNow, dropLessons, isTrainer, lessonFor, lessonLine, lessonNote, lessonStatus, lessonSummary, lessonsOf, homeJobsOf, idlesText, paceRule, paceText, placesLeft, placesLocked, placesPerTrainer, studentsOf, taughtStudents, teachable, trainerOutput, trainersOf, weeksText } from './training';
 export type { LessonStatus } from './training';
-export { AUTO_NODE, BEDS_NODE, DECAY_NODE, FORGE, isForgeUpgrade, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, NEED_OF } from './tree';
+export { AUTO_NODE, BEDS_NODE, WARD_NODE, YARD_NAME, DECAY_NODE, FORGE, isForgeUpgrade, RELIC_NODE, autoNodeCost, baseSlots, boostCost, boostPct, boostGoods, relicNodeCost, buildCost, buildTier, goodValue, isHousing, itemDrawShare, isProduction, needItems, nodeCost, treeOf, unitWork, NEED_OF } from './tree';
 export type { Cost } from './tree';
 
 // ------------------------------------------------------------ the opening
@@ -82,7 +82,7 @@ export const moraleOf = (s: GameState, unit: string): number => [...s.roster.mer
 export function buildingOutput(s: GameState, name: string): number {
   const b = s.base.buildings[name];
   if (!b) return 0;
-  return s.base.output[name] ?? (b.jobs.length ? 0 : buildingWp(s, name).wp);
+  return s.base.output[name] ?? (hasWorkerJob(name) ? 0 : buildingWp(s, name).wp); // D-0857: the Yard's Warden is not its output's worker
 }
 
 /** Put a unit in the first free room or cell (hire / keep). */

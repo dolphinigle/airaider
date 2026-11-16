@@ -9,7 +9,7 @@ import { skillLevel } from '../roster';
 import type { SkillName } from '../data';
 import { loanedOut } from '../contracts/read';
 import { awayNow, taughtStudents } from './training';
-import { activeNodes, activeSlots, buildingModParts, jobsOf, nodeEffs, sumMods, workJob, workerMods, workerW } from './rules';
+import { activeNodes, activeSlots, buildingModParts, hasWorkerJob, jobsOf, nodeEffs, sumMods, workJob, workerMods, workerW } from './rules';
 import { FORGE, NEED_OF, goodValue, isDread, isForgeUpgrade, isHousing, isPrestigeBuilding, isProduction, needItems, treeOf, type NodeDef } from './tree';
 import { outputMult } from '../events/read';
 import { autoOn, autoPaint, boostMods, planTiles, type PlanWorker } from './tiles';
@@ -67,7 +67,7 @@ export function toggleWork(s: GameState, name: string, o: Pick<WpOpts, 'ctx' | '
   const b = s.base.buildings[name];
   if (!b) return 0;
   const act = o.act ?? activeNodes(s, b), st = o.staff ?? staffOf(s, b, o.ctx ?? wpCtx(s), act);
-  if (!isProduction(name) || !jobsOf(name).length || st.raw <= 0) return st.raw;
+  if (!isProduction(name) || !hasWorkerJob(name) || st.raw <= 0) return st.raw;
   return tilePlan(s, b, st, 1 + sumMods(buildingModParts(s, b, act, 0))).used;
 }
 
@@ -87,7 +87,7 @@ export interface WpOpts {
 export function buildingWp(s: GameState, name: string, o: WpOpts = {}): Wp {
   const b = s.base.buildings[name];
   if (!b) return { base: 0, eff: 0, wp: 0, work: 0, parts: [] };
-  const act = o.act ?? activeNodes(s, b), jobs = jobsOf(name), hasJob = jobs.length > 0;
+  const act = o.act ?? activeNodes(s, b), jobs = jobsOf(name), hasJob = hasWorkerJob(name); // D-0857: the Yard's Warden is not its output's worker
   const st = o.staff ?? staffOf(s, b, o.ctx ?? wpCtx(s), act);
   const tiled = isProduction(name) && hasJob;
   // D-0800: the toggles the stock covers on the work they are charged on (toggleWork); the plan with none running is that work
@@ -117,18 +117,19 @@ const planWorkers = (st: Staff, name: string): PlanWorker[] => {
   return st.present.map((m, i) => ({ id: m.id, power: st.powers[i]!, ...(sk ? { skill: skillLevel(m, sk as SkillName) } : {}) }));
 };
 
-/** One worker's share of a Job's work points as runHomeWork would count it now, toggles not counted (the Job board's and Building card's preview). */
-export function workerWp(s: GameState, m: Merc, building: string, job: number): number {
+/** One worker's share of a Job's work points as runHomeWork would count it now, toggles not counted (the Job board's and Building card's preview).
+ *  `skill`: read it at this skill instead (D-0857: a Warden's forecast for either order). */
+export function workerWp(s: GameState, m: Merc, building: string, job: number, skill?: SkillName): number {
   const b = s.base.buildings[building], j0 = jobsOf(building)[job];
-  if (!b || !j0 || j0.kind !== 'worker') return 0;
-  const j = workJob(s, building, j0, m), E = 1 + sumMods(buildingModParts(s, b, activeNodes(s, b), 0));
+  if (!b || !j0 || (j0.kind !== 'worker' && j0.kind !== 'warden')) return 0; // D-0857: the Warden's work, read against its captive
+  const jw = workJob(s, building, j0, m), j = skill ? { ...jw, skill } : jw, E = 1 + sumMods(buildingModParts(s, b, activeNodes(s, b), 0));
   return workerW(m, j) * (1 + workerMods(m, j, b)) * E * b.eff;
 }
 
 /** A Morale building's service points for each merc it serves (base.md "Morale building output"): its work points × P.morale.servicePerWp; the Captives' Yard (no Job) adds its output as it stands. */
 export function servicePoints(s: GameState, name: string): number {
   const out = s.base.output[name] ?? 0; // last stored buildingWp figure (runHomeWork)
-  return jobsOf(name).length ? out * P.morale.servicePerWp : out;
+  return hasWorkerJob(name) ? out * P.morale.servicePerWp : out;
 }
 
 // ------------------------------------------------------------ what an upgrade raises (D-0492 rule 5, D-0503)

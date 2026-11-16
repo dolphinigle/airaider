@@ -1,13 +1,14 @@
-// engine/roster/captives: captives, free stock in the pens, and their upgrade to thralls (D-0428; design/mercs.md "Captives and
+// engine/roster/captives: captives, free stock in the pens, and their way to a thrall or a merc (D-0428, D-0857; design/mercs.md "Captives and
 // thralls", training.md "Captive skill lessons", base.md "Housing"). A captive is a merc-shaped unit with `captive: true` in
 // `roster.pens`: no Job, Terror, wage, needs, level or character XP, and it costs nothing. The pens belong to the Captives' Yard
 // (Claude's reading): P.captives.pens when built, + P.captives.pensPerTier a Yard tier. Captive tickets are dealt only once
 // the pens stand (forge.ts `ticketKinds`). A captive learns one chosen skill at the Training Pit (its Trainer's output becomes
-// skill XP through the star cap; no Terror ceiling, no level), sells at a price from its best BASE skill, fills a Contracts Office Captive buyer, or becomes a thrall for a free cell and a gold fee (one-way, Lv 1, 0 XP).
+// skill XP through the star cap; no Terror ceiling, no level), sells at a price from its best BASE skill, fills a Contracts Office Captive buyer,
+// or is broken into a thrall or won over into a merc by the Yard's Warden (ward.ts, D-0857; no gold fee).
 //
 // Choice ids (ARCHITECTURE.md "Choice ids"): on the `pens` screen and the Training Pit's card, `cpt<captive id number>k<skill>`
-// sets a lesson (skill: its place in ALL_SKILLS, 1-based), `cpx<captive id number>` stops it; on `pens`, `cup<captive id number>`
-// upgrades to a thrall. Selling is the quest module's `sell<id number>` (the Market, Unknowns and the pens screen).
+// sets a lesson (skill: its place in ALL_SKILLS, 1-based), `cpx<captive id number>` stops it. The Warden's are ward.ts's (bk wo ulk pb).
+// Selling is the quest module's `sell<id number>` (the Market, Unknowns and the pens screen).
 // Hook contract as in index.ts: commands get the state step() cloned; nothing here draws from s.rng.
 
 import { P } from '../params';
@@ -15,9 +16,10 @@ import { ALL_SKILLS, type SkillName } from '../data';
 import type { CaptiveOffer, Choice, GameEvent, GameState, Merc } from '../types';
 import { err, idNum, round1, tally } from '../util';
 import { starText } from '../text';
-import { activeNodes, activeSlots, freeCells, houseUnit, joinBlock, jobOutput, manpowerWarn } from '../base';
+import { activeNodes, activeSlots, jobOutput } from '../base';
 import { awayIds } from '../contracts/read';
-import { baseLevel, gainSkillXp, lessonWeeks, maxHp, unitStar, unitWorth } from './index';
+import { baseLevel, gainSkillXp, lessonWeeks, unitStar, unitWorth } from './index';
+import { captiveWardNote, isLocked, wardLines } from './ward';
 import { unknownValue } from './tickets';
 
 export const YARD = "Captives' Yard";
@@ -63,7 +65,7 @@ export const holdsCond = (c: Merc, cond: CaptiveOffer['cond']): boolean => !cond
  * D-0428 item 6, D-0437: the captives in the pens that fill a Captive buyer now: BASE skill at the ask or better, the condition held, and
  * a Market floor below the buyer's fixed price (the price is "above the Market floor"; a captive worth more sells at the Market).
  */
-export const captiveMatches = (s: GameState, o: CaptiveOffer): Merc[] => (s.roster.pens ?? []).filter(c => baseLevel(c, o.skill as SkillName) >= o.level && holdsCond(c, o.cond) && captivePrice(c) < o.price);
+export const captiveMatches = (s: GameState, o: CaptiveOffer): Merc[] => (s.roster.pens ?? []).filter(c => !isLocked(s, c.id) && baseLevel(c, o.skill as SkillName) >= o.level && holdsCond(c, o.cond) && captivePrice(c) < o.price); // D-0859: a locked captive is not given away
 /** D-0428: the captives that hold the condition and the skill but sit below the level (they can be trained toward it at the Pit), their floor at the ask below the price. */
 export const captiveNear = (s: GameState, o: CaptiveOffer): Merc[] =>
   (s.roster.pens ?? []).filter(c => holdsCond(c, o.cond) && c.skills[o.skill as SkillName] && baseLevel(c, o.skill as SkillName) < o.level && Math.round(captiveFloorAt(c, o.level)) < o.price);
@@ -153,82 +155,33 @@ function lessonChoices(s: GameState): Choice[] {
   return out;
 }
 
-/** Choices on the pens screen (lessons, the upgrade) and the Training Pit's card (lessons). Selling is the quest module's. */
+/** Choices on the pens screen and the Training Pit's card (lessons). Selling is the quest module's; the Warden's pair is ward.ts's. */
 export function captiveChoices(s: GameState): Choice[] {
   if (s.phase !== 'plan') return [];
   const sc = s.screen;
   if (sc.name === 'building' && sc.id === PIT) return lessonChoices(s);
   if (sc.name !== 'pens' || !pensOpen(s)) return [];
-  const out = lessonChoices(s), fee = P.captives.upgradeFee;
-  if (s.base.buildings['Captive Quarters'] && !joinBlock(s, 'thrall') && s.gold >= fee) { // D-0813: a free cell (D-0839: the manpower limit warns, upgradeWarn)
-    for (const c of s.roster.pens ?? []) out.push({
-      id: `cup${idNum(c.id)}`, group: 'enthrall', cmd: { t: 'enthrall', unit: c.id },
-      label: `Upgrade ${c.name} ${starText(unitStar(c))} to a thrall for ${fee} gold (a free cell; one-way: works Jobs under Terror from Lv 1)`,
-      preview: { fee, gold: s.gold - fee, cellsFree: freeCells(s) - 1 },
-    });
-  }
-  return out;
+  return lessonChoices(s);
 }
 
-/** D-0428 item 7: the gold fee to upgrade a captive to a thrall, for both UIs (shown even while the upgrade is blocked). */
-export const upgradeFee = (): number => P.captives.upgradeFee;
-
-/** Why no upgrade choice is listed now ('' when they are), for both UIs. */
-export function upgradeBlock(s: GameState): string {
-  if (!(s.roster.pens ?? []).length) return '';
-  if (!s.base.buildings['Captive Quarters']) return 'Upgrade to a thrall: build the Captive Quarters first (its cells hold thralls).';
-  if (joinBlock(s, 'thrall')) return `Upgrade to a thrall: ${joinBlock(s, 'thrall')}`; // a full cell block (D-0813)
-  if (s.gold < P.captives.upgradeFee) return `Upgrade to a thrall: needs ${P.captives.upgradeFee} gold (have ${s.gold}).`;
-  return '';
-}
-
-/** D-0839, D-0840: the warning before an upgrade that would put (keep) the company over the manpower limit, both UIs; '' when it
- *  fits or the upgrade is not open (upgradeBlock says why). Nothing is blocked by it. */
-export function upgradeWarn(s: GameState): string {
-  if (!(s.roster.pens ?? []).length || upgradeBlock(s) || !s.base.buildings['Captive Quarters']) return '';
-  const w = manpowerWarn(s, 'thrall');
-  return w ? `Upgrade to a thrall: ${w}` : '';
-}
-
-/** D-0428: apply a Pit lesson or an upgrade (already checked against choices()). */
-export function applyCaptiveCommand(s: GameState, cmd: { t: 'pitLesson'; unit: string; skill: SkillName | null } | { t: 'enthrall'; unit: string }, ev: GameEvent[]): void {
+/** D-0428: apply a Pit lesson (already checked against choices()). */
+export function applyCaptiveCommand(s: GameState, cmd: { t: 'pitLesson'; unit: string; skill: SkillName | null }, ev: GameEvent[]): void {
   const c = findCaptive(s, cmd.unit);
   if (!c) return err(ev, 'No such captive.');
-  if (cmd.t === 'pitLesson') {
-    if (cmd.skill == null) { const k = c.pitSkill; delete c.pitSkill; ev.push({ t: 'info', text: `${c.name}'s ${k ?? ''} lesson stops.` }); return; }
-    if (!c.skills[cmd.skill]) return err(ev, `${c.name} does not hold ${cmd.skill}.`); // training never adds a skill (D-0389 section 4)
-    if (!c.pitSkill && pitSeatsFree(s) <= 0) return err(ev, 'Every Pit seat is taken.');
-    c.pitSkill = cmd.skill;
-    const l = captiveLesson(s, c);
-    ev.push({ t: 'info', text: `${c.name} trains ${cmd.skill} at the ${PIT}${l.why ? ` (paused: ${l.why})` : `: about ${l.xp} XP a week`}.` });
-    return;
-  }
-  const fee = P.captives.upgradeFee;
-  if (!s.base.buildings['Captive Quarters'] || freeCells(s) <= 0) return err(ev, 'No free cell.');
-  const over = manpowerWarn(s, 'thrall'); // D-0839: the overall manpower limit blocks nothing; the line says what going over costs
-  if (s.gold < fee) return err(ev, `The upgrade needs ${fee} gold.`);
-  // D-0428 item 7: one-way; keeps identity, stars, skills (BASE levels and their XP), traits; Lv 1 with 0 XP; Terror from now on
-  s.roster.pens = s.roster.pens.filter(x => x.id !== c.id);
-  delete c.captive;
-  delete c.pitSkill;
-  Object.assign(c, { thrall: true, level: 1, xp: 0, morale: 0, needs: {}, moraleLevel: 1, joined: s.week });
-  c.hp = maxHp(c);
-  s.roster.thralls.push(c);
-  const outRelic = houseUnit(s, c.id, true);
-  s.gold -= fee;
-  tally(s, 'enthrall');
-  ev.push({ t: 'enthrall', unit: c.id, text: `${c.name} becomes a thrall in a cell for ${fee} gold (gold ${s.gold}).${outRelic ? ` ${outRelic} does not fit the cell's slot and goes back to the stock.` : ''}${over ? ` ${over}` : ''}` });
+  if (cmd.skill == null) { const k = c.pitSkill; delete c.pitSkill; ev.push({ t: 'info', text: `${c.name}'s ${k ?? ''} lesson stops.` }); return; }
+  if (!c.skills[cmd.skill]) return err(ev, `${c.name} does not hold ${cmd.skill}.`); // training never adds a skill (D-0389 section 4)
+  if (!c.pitSkill && pitSeatsFree(s) <= 0) return err(ev, 'Every Pit seat is taken.');
+  c.pitSkill = cmd.skill;
+  const l = captiveLesson(s, c);
+  ev.push({ t: 'info', text: `${c.name} trains ${cmd.skill} at the ${PIT}${l.why ? ` (paused: ${l.why})` : `: about ${l.xp} XP a week`}.` });
 }
 
 /** D-0428 (ui-ai.md Pens: "opens its card"): a captive card's status line, both UIs: in the pens, its sale price, its Pit lesson. No Level, XP, wage or Morale: a captive never works. */
 export function captiveStatus(s: GameState, c: Merc): string {
   const l = captiveLesson(s, c);
-  return `Captive ${starText(unitStar(c))} in the pens (${YARD}), from a Lv ${c.dropLevel} Unknown · sells ${captivePrice(c)}g (best BASE skill ${bestBase(c)}) · ${c.pitSkill ? `${PIT} lesson: ${c.pitSkill}${l.why ? ` (paused: ${l.why})` : ` +${l.xp} XP a week, ${weeksText(l.weeks)}`}` : 'no lesson'}. Train, sell or upgrade it on Pens.`;
+  return `Captive ${starText(unitStar(c))} in the pens (${YARD}), from a Lv ${c.dropLevel} Unknown · sells ${captivePrice(c)}g (best BASE skill ${bestBase(c)}) · ${c.pitSkill ? `${PIT} lesson: ${c.pitSkill}${l.why ? ` (paused: ${l.why})` : ` +${l.xp} XP a week, ${weeksText(l.weeks)}`}` : 'no lesson'}. Train, sell, break or win it over on Pens.${captiveWardNote(s, c) ? ` ${captiveWardNote(s, c)}.` : ''}`;
 }
 
-/** D-0438: the upgrade's state on the Pens screen, both UIs: the free cells, the fee, the gold. */
-export const upgradeLine = (s: GameState): string =>
-  `${s.base.buildings['Captive Quarters'] ? `${freeCells(s)} free cell${freeCells(s) === 1 ? '' : 's'} in Captive Quarters` : 'no Captive Quarters'} · fee ${P.captives.upgradeFee} gold (gold ${s.gold})`;
 /** D-0438: the captive Strangers waiting on Unknowns, for the Pens screen ('' when none); with no free pen the screen adds `pensFull`. */
 export function pensWaiting(s: GameState): string {
   const n = s.roster.met.filter(m => m.captive).length;
@@ -237,12 +190,12 @@ export function pensWaiting(s: GameState): string {
 /** D-0438: the Roster's line on the captives held ('' when none), both UIs. */
 export function captivesHeld(s: GameState): string {
   const n = s.roster.pens?.length ?? 0;
-  return n ? `${n} captive${n === 1 ? '' : 's'} in the pens (they never work; train, sell or upgrade them on Pens). Thralls are the cells' workers.` : '';
+  return n ? `${n} captive${n === 1 ? '' : 's'} in the pens (they never work; train, sell, break or win them over on Pens). Thralls are the cells' workers.` : '';
 }
 
 /**
- * The pens screen as text (the CLI prints it; the GUI's Pens screen draws the same reads, D-0438): the cap, the Pit, the upgrade
- * (cells, fee, gold, what blocks it), the captive Strangers waiting, the open Captive buyers and who fills or could train toward
+ * The pens screen as text (the CLI prints it; the GUI's Pens screen draws the same reads, D-0438): the cap, the Pit, the Warden's
+ * pair (D-0857: the Warden, the Captive place, its order, forecast, progress and lock), the captive Strangers waiting, the open Captive buyers and who fills or could train toward
  * each, and each captive's stars, BASE skills, traits, price, lesson and the buyers that want it.
  */
 export function pensLines(s: GameState): string[] {
@@ -250,13 +203,11 @@ export function pensLines(s: GameState): string[] {
   if (!pensOpen(s)) return [`No pens: build the ${YARD} (research it in the Captives tree). Captive Unknowns are found only once the pens stand.`];
   const pit = s.base.buildings[PIT];
   const out = [
-    `Pens ${ro.pens.length}/${penCap(s)} (${YARD} T${s.base.buildings[YARD]!.tier}; +${P.captives.pensPerTier} a tier). Captives cost nothing and never work; train, sell, fill a Captive buyer (Contracts Office) or upgrade to a thrall (${P.captives.upgradeFee} gold and a free cell).`,
+    `Pens ${ro.pens.length}/${penCap(s)} (${YARD} T${s.base.buildings[YARD]!.tier}; +${P.captives.pensPerTier} a tier). Captives cost nothing and never work; train, sell, fill a Captive buyer (Contracts Office), or break into a thrall or win over into a merc at the ${YARD}'s Warden.`,
     pit ? `${PIT}: ${pitStudents(s).length}/${P.captives.pitSeats} lesson seats, Trainer output about ${pitOutput(s)} WP = ${Math.round(pitOutput(s) * P.captives.xpPerWp)} skill XP a week each (${P.captives.xpPerWp} XP a WP)` : `No ${PIT}: build it to train captives' skills.`,
-    `Upgrade: ${upgradeLine(s)}`,
+    ...wardLines(s),
   ];
-  const block = upgradeBlock(s), warn = upgradeWarn(s), waiting = pensWaiting(s), bs = captiveBuyers(s);
-  if (block) out.push(block);
-  if (warn) out.push(warn); // D-0840: before the click
+  const waiting = pensWaiting(s), bs = captiveBuyers(s);
   if (waiting) out.push(waiting, ...(freePens(s) <= 0 ? [pensFull(s)] : []));
   if (bs.length) out.push(`Captive buyers on the board (accept on the Contracts Office):`, ...bs.map(({ o, n }) => `  ${n}. ${o.text} ${buyerFit(s, o)}`));
   out.push(ro.pens.length ? 'Captives:' : '  (no captives: keep one from a captive Stranger on Unknowns)');
@@ -266,7 +217,10 @@ export function pensLines(s: GameState): string[] {
     out.push(`  ${i + 1}. ${c.name} ${starText(unitStar(c))} · sells ${captivePrice(c)}g (best BASE skill ${bestBase(c)}) · ${c.pitSkill ? `lesson: ${c.pitSkill}${l.why ? ` (paused: ${l.why})` : ` +${l.xp} XP a week, ${weeksText(l.weeks)}`}` : 'no lesson'}`,
       `     skills (BASE levels): ${skills.join(', ')}`,
       `     traits: ${c.traits.map(t => t.name).join(', ')}`,
+      ...(captiveWardNote(s, c) ? [`     ${captiveWardNote(s, c)}`] : []),
       ...captiveWants(s, c).map(w => `     Captive buyer: ${w}`));
   });
+  // D-0857 point 1: the thralls can go back to the pens (pb<n>), free
+  if (ro.thralls.length) out.push(`Thralls (${ro.thralls.length}): send one back to the pens for free with a free pen (keeps its skills and traits, loses its level; frees its cell): ${ro.thralls.map(t => `${t.name} Lv ${t.level} [pb${idNum(t.id)}]`).join(', ')}`);
   return out;
 }

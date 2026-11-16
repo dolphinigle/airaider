@@ -171,6 +171,12 @@ export interface Relic {
 /** D-0802: the Material on the Forge and its order (forge.md rules 2–4): what the Forge makes as the week ends. `skill` null: unaimed (random, usually a Skill lean). */
 export interface ForgeDraft { material: string; type: RelicType; skill: string | null; stars: number }
 
+/** D-0857: the Warden's order on the captive in the Captives' Yard's Captive place: break it into a thrall (Intimidation) or win it over into a merc (Negotiation). */
+export type WardOrder = 'break' | 'win';
+/** D-0857, D-0859: the Yard's pair at work: the captive in the Captive place (it stays in the pens), its order, the Warden locked with it,
+ *  its progress (0 to 1; it converts at 1) and the weeks worked so far. Both stay locked until it converts or the player unlocks (progress lost). */
+export interface Ward { captive: string; order: WardOrder; warden: string; progress: number; weeks: number }
+
 export interface RosterState {
   mercs: Merc[];
   thralls: Merc[];   // D-0428: the shipped captives, in Captive Quarters cells
@@ -180,6 +186,7 @@ export interface RosterState {
   met: Merc[];             // revealed Strangers waiting for hire / keep / pass (a captive one, captive: true, also sells)
   relics: Relic[];         // every relic owned, placed or not (Stock screen)
   materials: Material[];   // identified, unforged Materials (forge or sell, D-0427)
+  ward?: Ward | null;      // D-0857, D-0859: the Captives' Yard's Warden and captive locked at work (absent or null: the Captive place is empty)
   draft?: ForgeDraft | null; // D-0802: the Material on the Forge's Material place and its order, editable until End week (absent or null: the place is empty)
   forged?: { relic: string; expected: number } | null; // D-0426 item 5: the relic the Forge made last and the Craftsmanship shown before it (the forge screen's reveal and its place choices); cleared when a Material is put on the Forge
   forgeGift?: boolean;      // D-0797, D-0802: the Forge's first Material and notice came (once a game)
@@ -198,7 +205,9 @@ export type RosterCommand =
   | { t: 'hire'; unit: string }                     // a met recruit → a free Dormitory room (D-0300)
   | { t: 'keep'; unit: string }                     // D-0428: a met Stranger from a captive ticket → a free pen, as a captive
   | { t: 'pitLesson'; unit: string; skill: SkillName | null } // D-0428: a captive's Training Pit lesson (a skill it holds), or null to stop it
-  | { t: 'enthrall'; unit: string }                 // D-0428: a captive → a thrall in a free cell, for the gold fee (one-way)
+  | { t: 'ward'; unit: string; order: WardOrder }   // D-0857, D-0859: seat a captive from the pens in the Yard's Captive place with an order, beside the Warden (locks the pair)
+  | { t: 'unward' }                                 // D-0859: unlock the pair: both are free, the captive's progress goes to 0
+  | { t: 'toPens'; unit: string }                   // D-0857 point 1: a thrall back to the pens, free and at once (a free pen)
   | { t: 'pass'; unit: string }                     // let a met Stranger go
   | ({ t: 'forgeDraft' } & ForgeDraft)              // D-0427, D-0802: put a Material on the Forge or change its order (Type first, then the Skill quality and its stars)
   | { t: 'forgeClear' }                             // D-0802: take the Material off the Forge (it stays held)
@@ -218,7 +227,7 @@ export type RosterEvent =
   // D-0798: a first-time unlock's notice (the relic forge opening): a title, the lines the player needs (written, never a hover) and
   // the screen its button goes to; `text` the whole block for the text UI. The web UI shows it as the reward popup once.
   | { t: 'notice'; id: string; title: string; lines: string[]; go: 'forge' | 'unknowns' | null; text: string }
-  | { t: 'hire' | 'keep' | 'pass' | 'dismiss' | 'death' | 'leave' | 'enthrall'; unit: string; text: string } // D-0426: 'leave', a merc gone over Food
+  | { t: 'hire' | 'keep' | 'pass' | 'dismiss' | 'death' | 'leave' | 'enthrall' | 'winOver' | 'toPens'; unit: string; text: string } // D-0426: 'leave', a merc gone over Food; D-0857: 'enthrall' a captive broken into a thrall, 'winOver' won over into a merc, 'toPens' a thrall sent back
   | { t: 'injury'; unit: string; injury: string; healed?: boolean; fee?: number; short?: number; text: string } // D-0662: a heal's treatment fee; `short`: ready to heal, the fee unpaid (healed false)
   | { t: 'wage'; amount: number; gold: number; text: string }
   // D-0802: the Forge made a relic as the week resolved (`work` the Forge's work that week, `need` the Material's, `gold` paid, `by` the Forger)

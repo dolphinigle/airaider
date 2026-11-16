@@ -11,7 +11,7 @@
 import { P } from '../params';
 import { ALL_SKILLS, JOBS, type SkillName } from '../data';
 import type { BaseCommand, Choice, GameEvent, GameState, Lesson, Merc, WorkLine } from '../types';
-import { baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach } from '../roster';
+import { baseLevel, isLocked, lessonWeeks, skillCap, skillCapWhy, skillXpToReach } from '../roster';
 import { err, findUnit, info, round1 } from '../util';
 import { loanedOut } from '../contracts/read';
 import { activeNodes, activeSlots, jobsOf } from './rules';
@@ -49,7 +49,7 @@ export function placesLeft(s: GameState, trainer: string): number {
   return Math.max(0, placesPerTrainer(s) - lessonsOf(s).filter(l => l.trainer === trainer).length);
 }
 /** Mercs who could be students: not thralls, not a trainer. */
-export const studentsOf = (s: GameState): Merc[] => s.roster.mercs.filter(m => !trainersOf(s).some(t => t.id === m.id));
+export const studentsOf = (s: GameState): Merc[] => s.roster.mercs.filter(m => !trainersOf(s).some(t => t.id === m.id) && !isLocked(s, m.id)); // D-0859: a locked Warden takes no lesson
 export const isTrainer = (s: GameState, unit: string): boolean => trainersOf(s).some(t => t.id === unit);
 
 /** Who is away this week: a full squad on the quest (End week sends only a full one) and the mercs on a Merc loan (D-0405). */
@@ -204,7 +204,7 @@ function previewOf(s: GameState, student: Merc, trainer: Merc, skill: SkillName,
 /** Choices on the Training Ground screen: the overview (stop, retarget, pick a student) and, with a student's id, the program picker. */
 export function trainingChoices(s: GameState): Choice[] {
   if (!s.base.buildings[TRAINING]) return [];
-  const out: Choice[] = [], trainers = trainersOf(s), picked = s.screen.id ? s.roster.mercs.find(m => m.id === s.screen.id) : undefined;
+  const out: Choice[] = [], trainers = trainersOf(s), picked = s.screen.id ? s.roster.mercs.find(m => m.id === s.screen.id && !isLocked(s, m.id)) : undefined;
   if (picked) {
     out.push({ id: 'tov', label: 'Back to the Training Ground', group: 'open', cmd: { t: 'open', screen: 'training' } });
     const cur = lessonFor(s, picked.id);

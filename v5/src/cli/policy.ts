@@ -16,7 +16,7 @@
 //   run     node by node, to the end (D-0730: no Retreat).
 //   reward / report: reveals, then on.
 
-import type { Choice, Command, Difficulty, GameState, Merc, PrestigeEntry, Relic, ScreenName } from '../engine/types';
+import type { Choice, Command, Difficulty, GameState, Merc, PrestigeEntry, Relic, ScreenName, WardOrder } from '../engine/types';
 import type { NodeDef } from '../engine/base/tree';
 import {
   P, DECAY_NODE, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
@@ -27,7 +27,7 @@ import {
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
   healFee, innSeekOpen, innSeekable, placeTier, manpowerLimit, manpowerTake, manpowerUsed, TORTURE,
-  supported,
+  supported, YARD, ORDER_SKILL, WARD_NODE, isLocked, wardForecast, wardOf, wardOpen, wardenBusy, wardenOf, manpowerOver,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -131,7 +131,10 @@ export const HABITS = {
   masterPlaceWant: 85,    // E-0357: a Thrall master place is bought at this score once the places are full with captives waiting (was 70: a Prestige-short thrall company bought every tier step first and stayed at 4 thralls on one place to week 60)
   keepCaptiveStar: 0,     // a captive below this star sells, unless an open Captive buyer wants it (fills now or could train toward it). B3 (D-0448, E-0116): 2 -> 0, free pens hold every captive until a better one needs the room (captiveReplace): weeks ending with captives in the pens 0-48 -> 26-108 of ~100, Pit XP 519 -> 5247, Captive buyers filled 49 -> 109
   captiveReplace: 1,      // a met captive replaces the weakest captive no buyer wants when the pens are full and it scores this much higher
-  upgradeReserve: 2,      // upgrades a captive to a thrall only with a free cell and gold past the fee of this many gold reserves
+  wardWant: 75,           // D-0857: the Captives' Yard's Interrogation Room (the Warden's pair) is bought at this score once the pens hold captives
+  wardenSlot: 96,         // D-0857: the Warden place ranks here while a captive would convert within wardWeeks (below the Mess Hall's Server and the rations); locked, it is kept
+  wardWeeks: 4,           // D-0857: a captive is seated only when its forecast is this many weeks or fewer
+  winOverRecent: 3,       // D-0857: a captive is won over (a merc) only when its star beats the mean of the last this many mercs who joined
   // D-0426 (the calendar's winter halts food gathering; a merc short of Food P.food.leaveAt weeks in a row leaves)
   foodSlot: 97,           // D-0426: the Mess Hall's Server; D-0451 (D-0456 item 1): an unstaffed Mess Hall falls back to the ration, so the Server is Morale, not the merc's stay: below prestigeHoldSlot and the ration makers (rationSlot)
   winterAhead: 6,         // starts stockpiling a halted food good this many weeks before the halt (make-until targets, ticks, the Farm's hand, Market buys)
@@ -511,7 +514,7 @@ const listed = (s: GameState, at: Target, cmd: Command | undefined): Act | null 
 function fitFighters(s: GameState, risky: boolean): Merc[] {
   const cap = risky ? P.roster.maxInjuries - 1 : HABITS.maxInjuriesToGo;
   // D-0451: a merc a carried wound leaves under HABITS.minHpToGo of its max HP comes last (it goes only when the fit ones run short)
-  return s.roster.mercs.filter(m => m.injuries.length <= cap && m.battle.length).sort((a, b) => Number(woundedOut(a)) - Number(woundedOut(b)) || power(s, b) - power(s, a));
+  return s.roster.mercs.filter(m => m.injuries.length <= cap && m.battle.length && !isLocked(s, m.id)).sort((a, b) => Number(woundedOut(a)) - Number(woundedOut(b)) || power(s, b) - power(s, a));
 }
 /** D-0451: a merc whose carried wound leaves it under HABITS.minHpToGo of its max HP (it stays home but on a risky pick). */
 const woundedOut = (m: Merc): boolean => !!m.wound && m.hp < HABITS.minHpToGo * maxHp(m);
@@ -863,7 +866,7 @@ function usedGoods(s: GameState): Set<string> {
 const needPrio = (need: string, thralls: number): number =>
   need === 'Food' ? 96 : need === 'Medicine' ? 60 : need === 'Discipline' || need === 'Keep' ? (thralls ? 70 : 0) : 89;
 
-interface JobCtx { used: Set<string>; injured: boolean; makers: Set<string>; feeds: Map<string, number>; rationCost: Map<string, string>; prestigeWall: boolean; goodsWall: boolean; goalGold: number; servable: Set<string>; jobGap: boolean }
+interface JobCtx { used: Set<string>; injured: boolean; makers: Set<string>; feeds: Map<string, number>; rationCost: Map<string, string>; prestigeWall: boolean; goodsWall: boolean; goalGold: number; servable: Set<string>; jobGap: boolean; wardOrder: WardOrder | null } // D-0857: the order the Warden place is staffed for (null: not wanted)
 
 /**
  * Needs whose building can serve an item this week: an item with no goods (a room or service), or one whose good is in stock
@@ -895,6 +898,7 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   const j = JOBS[b]![k]!, cat = category(b), wages = weeklyWages(s);
   const need = NEED_OF[b];
   if (b === FORGE) return forgeReady(s) ? HABITS.forgeSlot : 0; // D-0802: a Forger only while a Material with an order waits
+  if (j.kind === 'warden') return x.wardOrder ? HABITS.wardenSlot : 0; // D-0857: while a captive would convert soon (locked: kept apart, staffing)
   // a server with nothing to serve is a wasted hand, except the Doctor, who also heals (D-0305)
   // D-0426: the Mess Hall's Server outranks every slot (a merc short of Food leaves; a dimmed Prestige recovers)
   if (need === 'Food' && !copy && x.servable.has(need)) return HABITS.foodSlot;
@@ -989,8 +993,8 @@ const staffedBuildings = (s: GameState): Set<string> => {
 };
 
 function staffing(s: GameState, goals: Candidate[]): Staffing {
-  const top = goals[0];
-  const units = allUnits(s), away = new Set(awayIds(s)); // the squad and the mercs on a Merc loan (D-0405) take no slot
+  const top = goals[0], lock = wardOf(s);
+  const units = allUnits(s), away = new Set([...awayIds(s), ...(lock ? [lock.warden] : [])]); // the squad and the mercs on a Merc loan (D-0405) take no slot; D-0859: nor a locked Warden (kept in its place)
   const feeds = new Map<string, number>();
   for (const [b, need] of Object.entries(NEED_OF)) {
     if (!s.base.buildings[b]) continue;
@@ -1003,7 +1007,8 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
     feeds.set(g, Math.max(feeds.get(g) ?? 0, p));
   }
   const x: JobCtx = { used: usedGoods(s), injured: s.roster.mercs.some(m => m.injuries.length), makers: wallMakers(s, goals), feeds, rationCost: rationCostGoods(s), prestigeWall: !!top?.short.includes('Prestige'), goodsWall: !!top?.short.includes('goods') && !smallStockCovers(s, top), goalGold: top?.gold ?? 0, servable: servableNeeds(s),
-    jobGap: Object.keys(s.base.buildings).some(b => (JOBS[b] ?? []).some(j => j.kind === 'worker' && !units.some(u => canWork(u, j)))) };
+    jobGap: Object.keys(s.base.buildings).some(b => (JOBS[b] ?? []).some(j => j.kind === 'worker' && !units.some(u => canWork(u, j)))), wardOrder: lock ? null : wardSlotOrder(s) };
+  const need = x.wardOrder ? squadNeeds(s) : new Set<string>(), wk = JOBS[YARD]?.findIndex(j => j.kind === 'warden') ?? -1;
   const slots: Slot[] = [];
   for (const b of Object.values(s.base.buildings)) {
     const act = activeNodes(s, b); // dimmed slot copies don't count (prestige.md: a disabled upgrade goes dark)
@@ -1015,8 +1020,9 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
     let waiting = 0; // wanted slots someone at home could work, left empty because every such hand is placed higher
     const pk = JOBS.Infirmary?.findIndex(j => j.kind === 'patient') ?? -1;
     for (const m of patients) out.set(m.id, `Infirmary#${pk}`);
+    if (lock) { out.set(lock.warden, `${YARD}#${wk}`); prio.set(lock.warden, 200); } // D-0859: the locked Warden stays in its place
     // the home hands each slot could take (the squad's slots idle this week, D-0320: goers take no slot)
-    const elig = slots.map(sl => units.filter(u => !away.has(u.id) && canWork(u, JOBS[sl.building]![sl.job]!)));
+    const elig = slots.map(sl => units.filter(u => !away.has(u.id) && canWork(u, JOBS[sl.building]![sl.job]!) && !(JOBS[sl.building]![sl.job]!.kind === 'warden' && need.has(u.id)))); // D-0857: never a fighter the quest needs
     slots.forEach((sl, i) => {
       if (sl.prio <= 0) return;
       const j = JOBS[sl.building]![sl.job]!, key = `${sl.building}#${sl.job}`;
@@ -1038,7 +1044,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
       }
       if (!free.length) { if (sl.prio >= HABITS.wantedSlot && elig[i]!.length) waiting++; return; }
       // never read the Jobs as they stand: the wanted Jobs must not change as the player moves units toward them
-      const lvl = (u: Merc): number => (sl.building === FORGE ? effLevel(u, forgeSkill(s, u)) : j.skill ? effLevel(u, j.skill as never) : 0); // D-0325: the level the Job works at; D-0802: the Forger at the ordered Type's skill
+      const lvl = (u: Merc): number => (sl.building === FORGE ? effLevel(u, forgeSkill(s, u)) : j.kind === 'warden' && x.wardOrder ? effLevel(u, ORDER_SKILL[x.wardOrder]) : j.skill ? effLevel(u, j.skill as never) : 0); // D-0325: the level the Job works at; D-0802: the Forger at the ordered Type's skill
       // best skill first; thralls take shared Jobs first, freeing mercs
       free.sort((a, b) => lvl(b) - lvl(a) || (a.thrall ? -1 : 1) - (b.thrall ? -1 : 1));
       out.set(free[0]!.id, key);
@@ -1204,18 +1210,8 @@ function lessonPlan(s: GameState): Map<string, SkillName> {
   return new Map(want.sort((a, b) => b.v - a.v || a.id.localeCompare(b.id)).slice(0, P.captives.pitSeats).map(w => [w.id, w.skill]));
 }
 
-/**
- * D-0428, a simple sensible player with the pens (Captive buyers are filled in contractsAct first): sell a weak captive no buyer
- * wants (below HABITS.keepCaptiveStar); upgrade the best worker among the rest to a thrall when a cell is free and the fee leaves
- * HABITS.upgradeReserve gold reserves; while a Trainer works the Pit, keep its seats on lessonPlan (seat, switch, or stop a lesson
- * for a captive the plan wants more).
- */
-function pensAct(s: GameState): Act | null {
-  if (HABITS.ignoreOptional || !pensOpen(s) || !s.roster.pens.length) return null;
-  const at: Target = { screen: 'pens' }, pens = s.roster.pens, wanted = buyerWants(s);
-  const weak = pens.find(c => unitStar(c) < HABITS.keepCaptiveStar && !wanted.has(c.id));
-  if (weak) { const a = sellCaptive(s, weak); if (a) return a; }
-  // D-0812 point 3: a thrall only while the mercs who could master it (Intimidation, not on the squad) can handle one more
+/** D-0812 point 3: a thrall only while the mercs who could master it (Intimidation, not on the squad) can handle one more. */
+function thrallHandled(s: GameState): boolean {
   // E-0357: counting only the masters the wanted Jobs would give: the one on the place, the hands ranked under a further master place,
   // and with nobody on it the first (it outranks a Prestige hold); counting every Intimidation hand upgraded a fifth to eighth thrall
   // that the hand holding the Library never mastered (seed 1: 7 thralls, 1 master, handled 57%)
@@ -1227,10 +1223,80 @@ function pensAct(s: GameState): Act | null {
   // E-0355: and only while the Thrall master places can take them (each handles thrallsPerMaster); before the Torture Chamber stands, one
   // master's worth (it is researched once a thrall stands): without it the auto-player kept 8-10 thralls on one master or none
   const places = s.base.buildings[TORTURE] ? Math.min(masters, s.base.buildings[TORTURE]!.jobs[0]?.slots ?? 0) : 1;
-  const handled = HABITS.thralls !== 'none' && s.roster.thralls.length + 1 <= places * P.captives.thrallsPerMaster;
-  if (handled && fitsMine(s, 'thrall') && s.gold - P.captives.upgradeFee >= HABITS.upgradeReserve * goldReserve(s)) { // D-0840: never over the limit by choice
-    const best = pens.filter(c => !wanted.has(c.id)).sort((a, b) => thrallScore(b) - thrallScore(a) || captiveScore(b) - captiveScore(a))[0];
-    const a = best && listed(s, at, { t: 'enthrall', unit: best.id });
+  return HABITS.thralls !== 'none' && s.roster.thralls.length + 1 <= places * P.captives.thrallsPerMaster;
+}
+
+/** D-0857: the fighters the quest squad needs (the board's biggest squad of the fittest by Power): never locked on the Warden's work. */
+function squadNeeds(s: GameState): Set<string> {
+  const size = Math.max(0, ...s.quest.board.map(q => q.size));
+  return new Set([...s.quest.plan.squad, ...fitFighters(s, false).slice(0, size).map(m => m.id)]);
+}
+/**
+ * D-0857: the orders the company wants now, best first. Win over (a merc) while a room is free within the limit and some captive's
+ * star beats the last HABITS.winOverRecent mercs who joined (not in a thrall company past its manyMercs); break (a thrall) while a
+ * cell is free within the limit and the masters can handle one more (E-0357: masters first).
+ */
+function wardOrders(s: GameState): WardOrder[] {
+  const out: WardOrder[] = [], recent = [...s.roster.mercs].sort((a, b) => b.joined - a.joined).slice(0, HABITS.winOverRecent);
+  const bar = recent.length ? recent.reduce((a, m) => a + unitStar(m), 0) / recent.length : 0;
+  if (freeRooms(s) > 0 && fitsMine(s, 'merc') && !(HABITS.thralls === 'many' && s.roster.mercs.length >= HABITS.manyMercs) && s.roster.pens.some(c => unitStar(c) > bar)) out.push('win');
+  if (s.base.buildings['Captive Quarters'] && freeCells(s) > 0 && fitsMine(s, 'thrall') && thrallHandled(s)) out.push('break');
+  return out;
+}
+/** D-0857: the captive to seat and its order for Warden `m` (the best within HABITS.wardWeeks: the fewest weeks, then the best captive), or null. */
+function wardPick(s: GameState, m: Merc | undefined): { captive: Merc; order: WardOrder; left: number } | null {
+  if (!m) return null;
+  const orders = wardOrders(s), wanted = buyerWants(s);
+  let best: { captive: Merc; order: WardOrder; left: number; v: number } | null = null;
+  for (const order of orders) {
+    const recent = [...s.roster.mercs].sort((a, b) => b.joined - a.joined).slice(0, HABITS.winOverRecent), bar = recent.length ? recent.reduce((a, x) => a + unitStar(x), 0) / recent.length : 0;
+    for (const c of s.roster.pens) {
+      if (wanted.has(c.id) || (order === 'win' && unitStar(c) <= bar)) continue;
+      const f = wardForecast(s, c, order, m);
+      if (f.left == null || f.left > HABITS.wardWeeks) continue;
+      const v = (order === 'win' ? captiveScore(c) : thrallScore(c)) - f.left; // a better unit, sooner
+      if (!best || v > best.v) best = { captive: c, order, left: f.left, v };
+    }
+  }
+  return best;
+}
+/** D-0857: the hand the Warden place would take for the order the company wants most (home, not needed on the quest), best at its skill. */
+function wardHand(s: GameState): Merc | undefined {
+  const order = wardOrders(s)[0], need = squadNeeds(s), away = new Set(awayIds(s));
+  if (!order) return undefined;
+  return s.roster.mercs.filter(m => !need.has(m.id) && !away.has(m.id) && !wardenBusy(s, m)).sort((a, b) => effLevel(b, ORDER_SKILL[order]) - effLevel(a, ORDER_SKILL[order]))[0];
+}
+/** D-0857: the order the Warden place is staffed for: the Interrogation Room stands, nothing is locked, and the best hand would convert a
+ *  captive within HABITS.wardWeeks; null otherwise. Its reads call the staffing (the masters), so a staffing inside them leaves the place out. */
+let wardDepth = 0;
+function wardSlotOrder(s: GameState): WardOrder | null {
+  if (wardDepth || HABITS.ignoreOptional || !wardOpen(s) || wardOf(s) || !s.roster.pens.length) return null;
+  wardDepth++;
+  try { return wardPick(s, wardHand(s))?.order ?? null; } finally { wardDepth--; }
+}
+
+/**
+ * D-0428, D-0857, a simple sensible player with the pens (Captive buyers are filled in contractsAct first): sell a weak captive no
+ * buyer wants (below HABITS.keepCaptiveStar); send a thrall back to the pens while over the manpower limit with masters short; seat
+ * the captive wardPick names beside the Warden (the staffing put there); while a Trainer works the Pit, keep its seats on lessonPlan
+ * (seat, switch, or stop a lesson for a captive the plan wants more).
+ */
+function pensAct(s: GameState): Act | null {
+  if (HABITS.ignoreOptional || !pensOpen(s)) return null;
+  const at: Target = { screen: 'pens' }, pens = s.roster.pens, wanted = buyerWants(s);
+  // D-0857 point 1: over the limit with masters short, the weakest thrall goes back to the pens (free; it frees 0.5 manpower and a master's share)
+  if (s.roster.thralls.length && manpowerOver(s) > 0 && mastersShort(s) && freePens(s) > 0) {
+    const worst = [...s.roster.thralls].sort((a, b) => thrallScore(a) - thrallScore(b) || a.level - b.level)[0]!;
+    const a = listed(s, at, { t: 'toPens', unit: worst.id });
+    if (a) return a;
+  }
+  if (!pens.length) return null;
+  const weak = pens.find(c => unitStar(c) < HABITS.keepCaptiveStar && !wanted.has(c.id));
+  if (weak) { const a = sellCaptive(s, weak); if (a) return a; }
+  // D-0857: the Warden the staffing seated takes the best captive it converts soon (D-0859: both lock until it converts)
+  const m = wardenOf(s);
+  if (wardOpen(s) && !wardOf(s) && m && !wardenBusy(s, m)) {
+    const p = wardPick(s, m), a = p && listed(s, at, { t: 'ward', unit: p.captive.id, order: p.order });
     if (a) return a;
   }
   if (pitOutput(s) <= 0) return null; // no Trainer at work: lessons pause and cost nothing
@@ -1742,7 +1808,8 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
       : b === 'Captive Quarters' ? (freeCells(s) <= 0 && fitsMine(s, 'thrall') && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
     // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
-    case 'special': return n.id === DECAY_NODE ? (cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0) : b === FORGE ? forgeUpgradeScore(s) : n.id === BEDS_NODE ? HABITS.bedsWant : b === 'Inn' && seekWanted(s) ? 50 : b === 'Inn' ? 25 : 15; // D-0799: the forge and the beds are upgrades
+    case 'special': if (n.id === WARD_NODE) return s.roster.pens.length ? HABITS.wardWant : 0; // D-0857: once the pens hold captives
+      return n.id === DECAY_NODE ? (cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0) : b === FORGE ? forgeUpgradeScore(s) : n.id === BEDS_NODE ? HABITS.bedsWant : b === 'Inn' && seekWanted(s) ? 50 : b === 'Inn' ? 25 : 15; // D-0799: the forge and the beds are upgrades
     case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now
     case 'toggle': {
       // a need item whose goods sit in stock is Morale for everyone next week, for a small price (E-0039 r2: games, coal,

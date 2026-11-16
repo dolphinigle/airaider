@@ -165,12 +165,12 @@ export interface ReportXp {
  * balance.md §2 "Events, logged per week by the engine". Each module counts its own with util.tally(s, key):
  * big:   hire, keep (roster) · levelUp (roster, mercs and thralls) · build, upgrade, research (base)
  * small: unknown (any Unknown gained: quest, Inn, Market) · identify (relic or material revealed) · place (relic placed, base)
- *        · forge (roster: a Material forged into a relic, D-0427) · enthrall (roster: a captive upgraded to a thrall, D-0428)
+ *        · forge (roster: a Material forged into a relic, D-0427) · enthrall (roster: a captive broken into a thrall, D-0857) · winOver (a captive won over into a merc, D-0857) · toPens (a thrall sent back to the pens, D-0857)
  *        · starUp (roster: a skill raised ½★, D-0474)
  * other: boost (base: an output boost copy, D-0453; not counted as progress by the bench: an endless buy) · dismiss, death, leave (roster: a merc left over Food or Drink, D-0426, D-0449), sell, buy (quest), contract (an accepted Supply or Relic buyer offer, a resolved Merc loan: contracts)
  * Prestige held up and Morale up are read from the history lines, not tallied.
  */
-export type TallyKey = 'hire' | 'keep' | 'levelUp' | 'build' | 'upgrade' | 'research' | 'unknown' | 'identify' | 'place' | 'forge' | 'enthrall' | 'dismiss' | 'death' | 'leave' | 'sell' | 'buy' | 'contract' | 'boost' | 'starUp';
+export type TallyKey = 'hire' | 'keep' | 'levelUp' | 'build' | 'upgrade' | 'research' | 'unknown' | 'identify' | 'place' | 'forge' | 'enthrall' | 'winOver' | 'toPens' | 'dismiss' | 'death' | 'leave' | 'sell' | 'buy' | 'contract' | 'boost' | 'starUp';
 export type Tally = Partial<Record<TallyKey, number>>;
 
 export interface WeekLog {
