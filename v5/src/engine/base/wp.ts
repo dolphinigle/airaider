@@ -38,13 +38,37 @@ export function staffOf(s: GameState, b: BuildingState, ctx: WpCtx, act = active
 export const outputToggles = (s: GameState, b: BuildingState, act: Record<string, number>): NodeDef[] =>
   treeOf(b.name).filter(n => n.kind === 'toggle' && !n.item && act[n.id] && b.toggles[n.id]);
 
-/** The toggles that would run if the week started now (no side effects; runHomeWork draws the stock one by one instead): their node efficiencies summed. */
-function projectedRun(s: GameState, b: BuildingState, act: Record<string, number>, raw: number): number {
-  if (raw <= 0) return 0;
+/** D-0800: the units of `good` one switched-on output toggle draws a week on `work` (toggleWork): input worth toggleInputShare of
+ *  the extra output it adds (toggleMod × work × the building's efficiency), at the good's value. The week, the projection and the auto-player read it. */
+export const toggleUnits = (b: BuildingState, good: string, work: number): number => (P.base.toggleInputShare * work * P.base.toggleMod * b.eff) / goodValue(good);
+
+/** The toggles that would run if the week started now on `work` (no side effects; runHomeWork draws the stock one by one instead): their node efficiencies summed. */
+function projectedRun(s: GameState, b: BuildingState, act: Record<string, number>, work: number): number {
+  if (work <= 0) return 0;
   const ne = nodeEffs(s, b);
   return outputToggles(s, b, act)
-    .filter(t => t.consumes!.some(g => (s.stock[g] ?? 0) + EPS >= (P.base.toggleInputShare * raw * P.base.toggleMod * b.eff) / goodValue(g)))
+    .filter(t => t.consumes!.some(g => (s.stock[g] ?? 0) + EPS >= toggleUnits(b, g, work)))
     .reduce((a, t) => a + (ne[t.id] ?? 1), 0);
+}
+
+/** D-0549: a production building's tile plan at Effectiveness E (with the week's Prestige efficiency, Output event and boosts). */
+function tilePlan(s: GameState, b: BuildingState, st: Staff, E: number): TilePlan {
+  const workers = planWorkers(st, b.name), scale = b.eff * outputMult(s, b.name), eff = E * scale, auto = autoOn(s, b);
+  const boost = Object.fromEntries(Object.entries(boostMods(s, b)).map(([g, v]) => [g, v * scale]));
+  return planTiles(s, b, { goods: auto ? autoPaint(s, b, { workers, eff, boost }).tiles : b.tiles, workers, eff, boost, auto }); // D-0549: Auto paints, then the same plan
+}
+
+/**
+ * D-0800 (E-0352 point 6): the work a building's output toggles are charged on, so a toggle adds toggleMod of the work it is paid on
+ * and returns 1 / toggleInputShare for its input at any tile count: a production building's the work its tiles take (its tile
+ * plan with no toggle running), any other building's the workers' work (a Prestige building's included).
+ */
+export function toggleWork(s: GameState, name: string, o: Pick<WpOpts, 'ctx' | 'act' | 'staff'> = {}): number {
+  const b = s.base.buildings[name];
+  if (!b) return 0;
+  const act = o.act ?? activeNodes(s, b), st = o.staff ?? staffOf(s, b, o.ctx ?? wpCtx(s), act);
+  if (!isProduction(name) || !jobsOf(name).length || st.raw <= 0) return st.raw;
+  return tilePlan(s, b, st, 1 + sumMods(buildingModParts(s, b, act, 0))).used;
 }
 
 export interface WpOpts {
@@ -65,15 +89,14 @@ export function buildingWp(s: GameState, name: string, o: WpOpts = {}): Wp {
   if (!b) return { base: 0, eff: 0, wp: 0, work: 0, parts: [] };
   const act = o.act ?? activeNodes(s, b), jobs = jobsOf(name), hasJob = jobs.length > 0;
   const st = o.staff ?? staffOf(s, b, o.ctx ?? wpCtx(s), act);
-  const mods = buildingModParts(s, b, act, o.run ?? projectedRun(s, b, act, st.raw));
+  const tiled = isProduction(name) && hasJob;
+  // D-0800: the toggles the stock covers on the work they are charged on (toggleWork); the plan with none running is that work
+  const plan0 = tiled && st.raw > 0 && o.run == null && outputToggles(s, b, act).length ? tilePlan(s, b, st, 1 + sumMods(buildingModParts(s, b, act, 0))) : undefined;
+  const run = o.run ?? projectedRun(s, b, act, plan0 ? plan0.used : st.raw);
+  const mods = buildingModParts(s, b, act, run);
   const E = 1 + sumMods(mods);
   // D-0549: a production building's Base WP is the work its tiles take (the plan runs before the sum: min(the workers' work, the workable tiles))
-  let plan: TilePlan | undefined;
-  if (isProduction(name) && hasJob) {
-    const workers = planWorkers(st, name), scale = b.eff * outputMult(s, name), eff = E * scale, auto = autoOn(s, b);
-    const boost = Object.fromEntries(Object.entries(boostMods(s, b)).map(([g, v]) => [g, v * scale]));
-    plan = planTiles(s, b, { goods: auto ? autoPaint(s, b, { workers, eff, boost }).tiles : b.tiles, workers, eff, boost, auto }); // D-0549: Auto paints, then the same plan
-  }
+  const plan: TilePlan | undefined = !tiled ? undefined : plan0 && run === 0 ? plan0 : tilePlan(s, b, st, E);
   // D-0760: a Morale building stands for P.base.needStanding with nobody in it (every tier); its workers add on top
   const standing = NEED_OF[name] && !isDread(NEED_OF[name]!) ? P.base.needStanding : 0;
   const base = plan ? plan.used : hasJob ? st.raw + standing : 1;

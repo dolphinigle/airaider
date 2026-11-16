@@ -23,7 +23,7 @@ import { dropLoans } from '../contracts/read';
 export { SPARE_PLOTS, applyBaseCommand, awayCost, baseChoices, basePlots, boostText, boostTotals, boostView, paybackText, dreadStatus, fitLines, slotFits, housingFull, buildable, hashAsk, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, openSlots, projectDims, relicNodeReady, researchCost, researchOpen, slotName, unplacePreview, unstaffedNeeds } from './actions';
 export { SHORTAGE_RULE, healFee, healFeeText, accessLock, hasAccess, isConsumed, noFed, rationItems, liftDims, recountPrestige, runHomeWork, consumeNeeds, needsShort, setMorale, unmetMorale, roomRelicMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeWp } from './week';
 export { autoNodeReady, autoOn, autoPaint, boostMods, lastGood, planTiles, recipesAt, startTiles, tilePrice, tileTotals, tileYield, type PlanInput, type PlanWorker } from './tiles';
-export { buildingWp, weekTiles, servicePoints, workerWp, raisesOf, raisesText, raiseText, itemRaise, effRaise, itemPoints, ofWord, figText, type Raise } from './wp';
+export { buildingWp, weekTiles, toggleUnits, toggleWork, servicePoints, workerWp, raisesOf, raisesText, raiseText, itemRaise, effRaise, itemPoints, ofWord, figText, type Raise } from './wp';
 export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, researchOutline, sinkList, sinkPayback, treeView } from './outline';
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './outline';
 export { claimRungs, nextRung, rung, rungAt, rungFor, rungsPaid, standingAt, standingOf } from './ladder';

@@ -16,7 +16,7 @@ import {
   slotWants, nodeEffs,
 } from './rules';
 import { TRAINING, lessonLines } from './training';
-import { buildingWp, outputToggles, servicePoints, staffOf, wpCtx } from './wp';
+import { buildingWp, outputToggles, servicePoints, staffOf, toggleUnits, toggleWork, wpCtx } from './wp';
 import { unlockedGoods } from './tiles';
 import { claimRungs } from './ladder';
 import { NEED_OF, WORK_ORDER, goodValue, isDread, itemDrawShare, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
@@ -59,19 +59,20 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
     if (!b) continue;
     const act = activeNodes(s, b), jobs = jobsOf(name);
     const st = staffOf(s, b, ctx, act), { present, powers, raw } = st, wi = jobs.findIndex(j => j.kind === 'worker');
-    // toggles: input worth half the extra output they add (base.md Open details), only when staffed and the stock covers it
-    let run = 0;
+    // toggles: input worth half the extra output they add (base.md Open details), only when staffed and the stock covers it;
+    // D-0800: charged on the work they add to (toggleWork: a production building's work its tiles take)
+    let run = 0, charged = 0;
     const ne = nodeEffs(s, b);
-    if (raw > 0 && b.eff > 0) {
+    if (raw > 0 && b.eff > 0 && outputToggles(s, b, act).length) charged = toggleWork(s, name, { ctx, act, staff: st });
+    if (charged > 0) {
       for (const t of outputToggles(s, b, act)) {
-        const extraWp = raw * P.base.toggleMod * b.eff;
-        const good = t.consumes!.find(g => (s.stock[g] ?? 0) + EPS >= (P.base.toggleInputShare * extraWp) / goodValue(g));
+        const good = t.consumes!.find(g => (s.stock[g] ?? 0) + EPS >= toggleUnits(b, g, charged));
         if (!good) {
           ev.push({ t: 'shortage', good: t.consumes!.join('/'), text: `${name}: ${t.label} did not run (not enough ${t.consumes!.join(' or ')}).` });
           for (const g of t.consumes!) flowLine(s, g, 0, name, `${t.label} switched on`, `${t.label} did not run: not enough ${t.consumes!.join(' or ')}`);
           continue;
         }
-        const units = (P.base.toggleInputShare * extraWp) / goodValue(good);
+        const units = toggleUnits(b, good, charged);
         s.stock[good] = (s.stock[good] ?? 0) - units;
         flow(s, good, 'drawn', units);
         flowLine(s, good, -units, name, `${t.label} switched on`);
@@ -79,7 +80,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
       }
     }
     const w = buildingWp(s, name, { ctx, act, staff: st, run }), out = w.wp; // D-0492: the one function for the building's work points
-    s.base.wp[name] = w;
+    s.base.wp[name] = charged ? { ...w, toggleWork: charged } : w;
     s.base.output[name] = out;
     // D-0549: the tile plan buildingWp ran (D-0406's Output event is in its units, never in the work output) is the week's making
     const { made, starved } = isProduction(name) && w.tiles ? applyTiles(s, b, w.tiles) : { made: {}, starved: {} };

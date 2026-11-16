@@ -1,9 +1,9 @@
 // The base system against the Build checklists of docs/design/base.md (B#) and prestige.md (P#).
 import { describe, expect, it } from 'vitest';
-import { choices, effLevel, newGame, P, step, workW } from '../src/engine';
+import { FOOD_GOODS, choices, effLevel, newGame, P, rung, rungFor, step, workW } from '../src/engine';
 import {
   activeNodes, applyBaseCommand, baseChoices, buildCost, buildingOutput, consumeNeeds, freeRooms, goodValue, moraleLevelFor, needItems, nodeCost,
-  noFed, prestigeFree, prestigeInUse, projectDims, recountPrestige, researchCost, runHomeWork, setMorale, treeOf, unitWork,
+  noFed, prestigeFree, prestigeInUse, projectDims, recountPrestige, researchCost, runHomeWork, setMorale, toggleUnits, toggleWork, treeOf, unitWork,
 } from '../src/engine/base';
 import { BUILDINGS, GOODS, JOBS, LEDGER, RELIC_TYPES, RESEARCH } from '../src/engine/data';
 import { restockMarket, sellables } from '../src/engine/roster';
@@ -367,7 +367,8 @@ describe('work and production (B9–B14, B28)', () => {
     s.stock.water = 10;
     week(s);
     expect(s.base.output.Farm! / off).toBeCloseTo((1 + P.base.tierStepMod + P.base.toggleMod) / (1 + P.base.tierStepMod));
-    expect(s.base.flows.water!.drawn).toBeCloseTo((P.base.toggleInputShare * workW(5) * P.base.toggleMod) / goodValue('water')); // drawn: the toggle's part (the Drink ration takes the rest of `used`)
+    // drawn: the toggle's part (the Drink ration takes the rest of `used`), on the work the Farm's tiles take (D-0800)
+    expect(s.base.flows.water!.drawn).toBeCloseTo((P.base.toggleInputShare * Math.min(workW(5), s.base.buildings.Farm!.tiles.filter(Boolean).length) * P.base.toggleMod) / goodValue('water'));
   });
   it('B28: grid position never changes a number', () => {
     const play = (flip: boolean): GameState => {
@@ -984,12 +985,82 @@ describe('goods (B19, B20, B31)', () => {
     expect(sellables(s).map(x => String(x.kind))).not.toContain('goods');
     expect(sellables(s).some(x => x.name.includes('vegetables') || x.name.includes('wood'))).toBe(false);
     const ware = restockMarket(s).find(x => x.kind === 'goods' && x.good === 'wood')!; // the stall always stocks wood
-    expect(ware.price).toBe(Math.round(P.quest.marketMarkup * ware.qty * P.base.goodValueWp[0]! * P.base.wpToGold));
+    expect(ware.price).toBe(Math.round(P.quest.marketMarkup * ware.qty * goodValue('wood') * P.base.wpToGold)); // D-0800: the one value
   });
   it('B20: stock has no cap and never spoils', () => {
     const s = rich();
     s.stock['spirit essence'] = 1e6; // far past any sane stock; nothing here makes or uses it
     for (let i = 0; i < 5; i++) week(s);
     expect(s.stock['spirit essence']).toBe(1e6);
+  });
+});
+
+describe('D-0800: one value for every price, the cheapest recipe, toggles charged on the work used', () => {
+  // the cheapest making cost, found independently: own work (what a tile pays) + the cheapest recipe at any source, by search
+  const minCost = (g: string, path: string[] = []): number => {
+    if (path.includes(g)) return Infinity; // a recipe cycle never makes a good cheaper
+    let best = Infinity;
+    for (const src of GOODS[g]!.sources) for (const r of src.recipes.length ? src.recipes : [[]]) best = Math.min(best, r.reduce((a, x) => a + minCost(x, [...path, g]), 0));
+    return best + unitWork(g);
+  };
+  it('a good\'s value is its cheapest way to make it, for every good (E-0351\'s "cheaper recipe" column is empty)', () => {
+    for (const g of Object.keys(GOODS)) expect(goodValue(g), g).toBeCloseTo(minCost(g), 9);
+    // the goods whose first recipe was dearer than another source (E-0352 point 5); their own work is what the tiles paid before
+    const moved: Record<string, [number, number]> = { meat: [1, 1], hides: [1, 1], parchment: [1.5, 0.5], leather: [1.5, 0.5], boots: [4, 0.5], games: [2, 0.5], meal: [4.5, 0.5], feast: [13, 0.5], 'fine boots': [22, 0.5], 'fine clothes': [22, 0.5], 'belts and clasps': [9.5, 0.5], beasts: [9.5, 0.5], 'dark essence': [18, 0.5] };
+    for (const [g, [v, w]] of Object.entries(moved)) { expect(goodValue(g), g).toBeCloseTo(v, 9); expect(unitWork(g), g).toBeCloseTo(w, 9); }
+  });
+  it('the Market prices every goods ware at the markup over its value, so the stall never sells at or below the making cost', () => {
+    const s = rich();
+    for (const b of ['Smithy', 'Laboratory', 'Workshop']) if (!s.base.buildings[b]) { run(s, { t: 'research', building: b }); run(s, { t: 'build', building: b }); }
+    for (const b of Object.values(s.base.buildings)) b.tier = 4; // every tier's goods on the stall
+    const seen = new Set<string>();
+    for (let i = 0; i < 5; i++) for (const w of restockMarket(s)) if (w.kind === 'goods' && !FOOD_GOODS.has(w.good!)) {
+      seen.add(w.good!);
+      expect(w.price, w.good!).toBe(Math.round(P.quest.marketMarkup * w.qty * goodValue(w.good!) * P.base.wpToGold));
+      expect(w.price / w.qty / P.base.wpToGold / minCost(w.good!), w.good!).toBeGreaterThan(P.quest.marketMarkup * 0.97);
+    }
+    expect(seen.size).toBeGreaterThan(5);
+  });
+  it('the Prestige ladder\'s goods rung pays its WP at the material\'s value', () => {
+    const s = rich();
+    let n = 0;
+    for (const top of [1, 3] as const) {
+      s.base.buildings.Farm!.tier = top; // wood at a tier-1 base, then a deeper material
+      for (let k = 0; k < 40; k++) { const r = rungFor(s, k); if (r.kind === 'goods') { n++; expect(r.amount, r.good).toBe(Math.max(1, Math.round(rung(k).amount / goodValue(r.good!)))); } }
+    }
+    expect(n).toBeGreaterThan(0);
+  });
+  it('a production toggle is charged on the work its tiles take: 2 WP for 1 at 1 and 2 tiles, under and over the cap', () => {
+    const cases: { tiles: number; levels: number[]; lazy?: boolean }[] = [
+      { tiles: 1, levels: [1], lazy: true }, // 0.9 work on 1 tile: under
+      { tiles: 1, levels: [5] },             // 2.4 work on 1 tile: over
+      { tiles: 2, levels: [3] },             // 1.7 work on 2 tiles: under
+      { tiles: 2, levels: [7, 7] },          // 6.2 work on 2 tiles: over (E-0352 point 6)
+    ];
+    for (const c of cases) {
+      const s = rich(), farm = s.base.buildings.Farm!;
+      run(s, { t: 'buy', building: 'Farm', node: 't2' });
+      run(s, { t: 'buy', building: 'Farm', node: 'toggle:Watering' });
+      if (c.levels.length > 1) run(s, { t: 'buy', building: 'Farm', node: 'slot0' });
+      c.levels.forEach((lv, i) => { const m = plain(s.roster.mercs[i]!, { Nature: lv }); if (c.lazy) m.traits.push({ kind: 'personality', name: 'Lazy' }); run(s, { t: 'assign', unit: m.id, building: 'Farm', job: 0 }); });
+      farm.tiles = Array(c.tiles).fill('vegetables');
+      s.stock.water = 1e3;
+      const raw = c.levels.reduce((a, lv) => a + workW(lv) * (c.lazy ? 1 + P.base.lazyMod : 1), 0), used = Math.min(raw, c.tiles);
+      expect(toggleWork(s, 'Farm'), JSON.stringify(c)).toBeCloseTo(used, 9);
+      const at = (on: boolean): GameState => { const t = clone(s); t.base.buildings.Farm!.toggles['toggle:Watering'] = on; week(t); return t; };
+      const off = at(false), on = at(true);
+      const gain = on.base.output.Farm! - off.base.output.Farm!, cost = on.base.flows.water!.drawn! * goodValue('water');
+      expect(gain / cost, JSON.stringify(c)).toBeCloseTo(1 / P.base.toggleInputShare, 9);
+      expect(on.base.flows.water!.drawn!).toBeCloseTo(toggleUnits(farm, 'water', used), 9);
+      expect(on.base.wp.Farm!.toggleWork).toBeCloseTo(used, 9); // what the auto-player's toggleDraws reads
+      // the goods made say the same: the extra vegetables at their own work
+      const madeGain = (on.base.flows.vegetables!.made - off.base.flows.vegetables!.made) * unitWork('vegetables');
+      expect(madeGain / cost, JSON.stringify(c)).toBeCloseTo(1 / P.base.toggleInputShare, 9);
+    }
+  });
+  it('a toggle on a building without tiles keeps its charge on the workers\' work', () => {
+    const s = rich(), m = plain(s.roster.mercs[0]!, { Lore: 4 });
+    run(s, { t: 'assign', unit: m.id, building: 'Library', job: 0 });
+    expect(toggleWork(s, 'Library')).toBeCloseTo(workW(4), 9);
   });
 });

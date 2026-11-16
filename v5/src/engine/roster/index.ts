@@ -40,7 +40,7 @@ import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
 import { medicineOut } from '../stock';
 import { YARD, applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
-import { NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, houseUnit, needItems, ownGoods, slotName } from '../base';
+import { NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, goodValue, houseUnit, needItems, ownGoods, slotName } from '../base';
 
 export function newRoster(): RosterState {
   return { mercs: [], thralls: [], pens: [], tickets: [], met: [], relics: [], materials: [], fallen: [] };
@@ -752,8 +752,8 @@ export function restockMarket(s: GameState): Ware[] {
   const own = ownGoods(s), mine = goods.filter(g => own.has(g.name));
   const ware = (w: Pick<Ware, 'kind' | 'ticket' | 'good' | 'qty' | 'price'> & Partial<Ware>): Ware => ({ id: newId(s, 'w'), sold: false, needsTrader: true, premium: false, small: null, ...w });
   const ticketWare = (t: Ticket, needsTrader: boolean, markup = q.marketMarkup): Ware => ware({ kind: 'ticket', ticket: t, good: null, qty: 1, price: Math.round(markup * ticketValue(t)), needsTrader });
-  // D-0426: food costs P.calendar.winterFoodMult times as much in a halt week (winter), the week the stall is stocked
-  const goodsPrice = (g: string, qty: number): number => Math.round(q.marketMarkup * qty * (P.base.goodValueWp[(GOODS[g]?.tier ?? 1) - 1] ?? 1) * P.base.wpToGold * marketMult(s, g));
+  // D-0426: food costs P.calendar.winterFoodMult times as much in a halt week (winter), the week the stall is stocked; D-0800: on goodValue, the one value
+  const goodsPrice = (g: string, qty: number): number => Math.round(q.marketMarkup * qty * goodValue(g) * P.base.wpToGold * marketMult(s, g));
   const out: Ware[] = [];
   // quests.md Open details "Market stock" (Claude's reading, E-0039 r4, ruling e): the stall always stocks the tier-1 goods,
   // wood first, and the build materials up to its own tier, each a bundle that deepens with its tier, so gold always has a use
