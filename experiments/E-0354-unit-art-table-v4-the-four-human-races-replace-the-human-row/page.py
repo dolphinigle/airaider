@@ -1,5 +1,5 @@
 # E-0354 review page: python3 page.py <run> <out dir>  ->  <out>/index.html, <out>/img/*.jpg
-import html, json, os, sys
+import html, json, os, re, sys
 from PIL import Image
 here = os.path.dirname(os.path.abspath(__file__)); run, out = sys.argv[1], sys.argv[2]
 os.makedirs(os.path.join(out, 'img'), exist_ok=True)
@@ -58,7 +58,7 @@ for i in cards.values():
 # the bulge wording test (D-0588): run "bulge", four trouser wordings on the Nordic man's splash, beside s1
 BV = json.load(open(os.path.join(here, 'tests', 'bulge.json'))) if os.path.exists(os.path.join(here, 'tests', 'bulge.json')) else {}
 bul = ''
-for k, f, txt in [('s1', os.path.join(here, 'raw', 's1', 'northerner-man__two-handed-heavy-splash.png'), 'loose undyed wool trousers full at the front (as drawn in s1)')] + [(i.split('-')[-1], os.path.join(here, 'raw', 'bulge', i.replace('/', '__') + '-splash.png'), v['clothes'].split('belt, ')[1].split(', cross-gartered')[0]) for i, v in BV.items()]:
+for k, f, txt in [('s1', os.path.join(here, 'raw', 's1', 'northerner-man__two-handed-heavy-splash.png'), 'loose undyed wool trousers full at the front (as drawn in s1)')] + [(i.split('-')[-1], os.path.join(here, 'raw', 'bulge', i.replace('/', '__') + '-splash.png'), re.split(r'belt(?: with nothing hanging from it)?, ', v['clothes'])[1].split(', cross-gartered')[0]) for i, v in BV.items()]:
     if not os.path.exists(f): continue
     full = jpg(f, f'bulge-{k}-full.jpg', size=(390, 520), box=(0, 0, 768, 1024)); zoom = jpg(f, f'bulge-{k}-zoom.jpg', size=(360, 360), box=(200, 380, 560, 740))
     bul += f'<figure class="bul"><img src="{zoom}" alt="crotch close-up {k}"><img src="{full}" alt="splash {k}" loading="lazy"><figcaption><b>{e(k)}</b> {e(txt)}</figcaption></figure>'
