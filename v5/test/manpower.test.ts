@@ -115,7 +115,7 @@ describe('D-0839: the overall limit blocks nothing; rooms and cells still do', (
     expect(manpowerFits(s, 'thrall')).toBe(false);
     expect(upgradeBlock(s)).toBe('');
     const w = upgradeWarn(s);
-    expect(w).toBe(`Upgrade to a thrall: Over the manpower limit with this thrall (8.5 of 8; a thrall takes 0.5): everyone's Morale and Terror will support 3 levels fewer. Back within: the Prestige rung at ◆${rungAt(1)} raises the limit to 8.8, or sell a thrall (Market).`);
+    expect(w).toBe(`Upgrade to a thrall: Over the manpower limit with this thrall (8.5 of 8; a thrall takes 0.5): everyone's Morale and Terror will support 3 levels fewer. Back within: the Prestige rung at ◆${rungAt(1)} raises the limit to 8.8, or dismiss a merc (its card) or sell a thrall (Market).`);
     expect(pensLines(s)).toContain(w);
     const after = step(s, has(s, up)!.cmd).state;
     expect(after.roster.thralls).toHaveLength(1);
