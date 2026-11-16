@@ -52,6 +52,21 @@ Habits (`policy.ts`): the Torture Chamber researched at 80 once one thrall stand
 
 With base 8 the opening is walled by rooms (cheap gold buys), not the limit, until about week 20; the trap seed 9 went from 9 to 20 rungs. Then 6 x 120 at 8 + 0.4 a rung for the three playstyles (h2, h2none, h2many) and 3 x 240 (h2). The coordinator then relayed D-0839/D-0840 (the limit becomes a soft cap, built elsewhere) and D-0843 (a thrall 0.5 of a merc): `P.prestige.manpower` and `P.base.thrallHousing` stay as landed on this branch; the final round runs at 6 + 0.5.
 
+Round 1b at 8 + 0.4 (6 x 120 unless noted):
+
+| run | won e/m/h/n | rungs at 120 mean (lowest) | gold at 120 mean | thralls/masters at 120 | weeks thralls unhandled | deaths /100 wk | lines failing |
+|---|---|---|---|---|---|---|---|
+| h2 (some) | 97 / 95 / 93 / 96 | 39.0 (35) | 4,006 | 8/1 10/3 10/3 7/2 8/2 8/2 | 0-69 (r0 76-100) | 0.4 | none |
+| h2none | 100 / 97 / 94 / - | 35.7 (32) | 7,136 | 0 | - | 1.4 | gap (one seed) |
+| h2many | 99 / 93 / 95 / - | 38.2 (28) | 4,927 | 5/0 4/0 8/1 8/1 12/1 8/1 | 73-107 | 1.0 | gap, gold wall, pile |
+| h2 3 x 240 | 100 / 95 / 95 / 96 | 56.3 at 240 | 14,060 at 240 | 12/3 13/4 12/3 at 240 | 17-134 | 0.3 | gold held (4.7 wk at 211-240), pile |
+
+- The Forge stands by week 15-31 on every seed; relics forged 87 (6 x 120), 129 (3 x 240), aimed 57-65%. But the Forger works at the skill-1 floor: the Forge's work at a forge median 1.0 (25th-75th 1.0-1.0) against a median need of 2.2 in weeks 1-120, met on 1-3% of forges (1.9 and 36% after 120). The Forger's place ranked 72 and got the hand left over after the need servers. Materials 16-30 per ~100 weeks after the Forge (6 x 120), 20-24 per 100 at 240: under D-0808's 25.
+- The thrall company (`many`) capped its mercs at 8 but had one or no Intimidation merc to master: thralls 4-12, masters 0-1, 5-16 captives left in the pens. A thrall company needs masters first.
+- The no-thrall company reaches 120 with 3 fewer rungs and more gold; rooms (17 and the soft cap), not the limit, bind it after week 60 (at the limit 10% of weeks 61-120).
+- Late gold: gold levels took 60-170 gold a week in weeks 121-180, then their price ran away (x1.25 a level) and nothing took the rest: idle after 120 37%, gold 7,000-21,000 at 240. No boost bought (payback 30 weeks).
+- Seed 2 no longer stuck at 240 (its path changed with the habits; the loop itself was not found).
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.

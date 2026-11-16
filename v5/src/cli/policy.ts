@@ -141,7 +141,7 @@ export const HABITS = {
   rationDropBonus: 1,     // a quest's drop of a ration good under rationBuyWeeks x 2 weeks of the draw counts this many times its value again (D-0452 item 3: quests that pay them)
   minHpToGo: 0.5,         // D-0451: a merc with a carried wound below this share of its max HP stays home (unless on a risky pick)
   // D-0453: the endless gold-only output boosts are the gold sink: bought from gold the goal does not need, the fastest payback first
-  boostPaybackWeeks: 80,  // buys a boost only while it pays back (at last week's production) within this many weeks; E-0355: 30 -> 80 (none bought in 240 weeks: late output of 6-8 WP a building pays a 400 g copy back in 100+ weeks; a player with idle gold and a long game ahead takes the slower payback)
+  boostPaybackWeeks: 30,  // buys a boost only while it pays back (at last week's production) within this many weeks (E-0355: 80 bought none either in 240 weeks: late output of 6-8 WP a building pays a 400 g copy back in 100+ weeks)
   boostKeepWeeks: 4,      // ... and keeps the goal's gold, the gold reserve, the ration base's gold and this many weeks of wages
   goldLevels: true,       // E-0355 (D-0491): gold levels on staffed Prestige and need buildings from gold the goal does not need (goldLevelAct; never bought before)
   tileUnused: 0.5,        // D-0549: buys a tile where this much of the week's work goes unused (and one more tile would take work)
