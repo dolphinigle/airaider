@@ -42,7 +42,7 @@ export type { LessonStatus } from './base';
 export type { StarUpRow } from './roster';
 export type { FindView, ForgePreview, ForgeStep, Forger, PullCard, PullSkill, PullQuality, PullTrait, PullSummary, PullBest, RevealStep } from './roster';
 // X2: the one icon registry (glyph data; the GUI draws tiles, the CLI prints glyphs beside the words)
-export { GOOD_GLYPH, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, goodGlyph } from './data';
+export { GOOD_GLYPH, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, WHO_GLYPH, goodGlyph } from './data';
 export { ATTR_GLYPH, BASE_GLYPH, BATTLE_GLYPH, ELEMENT_GLYPH, GENDER_GLYPH, ICON_SETS, NO_LEANS_GLYPH, RACE_GLYPH, SKILL_GLYPH, STRENGTH_GLYPH, STYLE_GLYPH, TRAIT_GLYPH, TRAIT_KIND_GLYPH, TYPE_GLYPH, qualityGlyph, raceLabel, skillGlyph, traitGlyph } from './data';
 export type { IconShape } from './data';
 export { limitAfter, manpowerWords, nextRung, rung, rungAt, rungFor, rungsPaid, standingAt, standingOf } from './base';
@@ -50,9 +50,10 @@ export { DECAY_NODE, decayFactor, decayLevels, decayRate, decayText, goldDecay, 
 export type { Rung, RungView } from './base';
 export { TORTURE, handledShare, handling, joinBlock, limitLines, manpowerFits, pastCapText, manpowerFull, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, unhandledWarning } from './base'; // D-0813, D-0815, D-0812 point 3
 export type { Handling, ManKind, ManpowerView } from './base';
+export type { JobWho } from './base';
 export { basePlots, buildingOutput, healFee, healFeeText, freeCells, freeRooms, housingCap, jobOf, jobOutput, resting, libraryOpen, prestigeFree, prestigeInUse, relicIn } from './base';
 export {
-  SHORTAGE_RULE, accessLock, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, placeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
+  SHORTAGE_RULE, accessLock, hasAccess, isConsumed, needsShort, rationItems, activeNodes, activeSlots, activeTier, placeTier, awayCost, buildCost, dreadStatus, housingFull, buildable, canWork, jobWho, whoRefused, whoRefusedText, costText, goodValue, moraleOf, needItems, needServing, nextTarget, nodeState, openSlots, projectDims,
   relicNodeReady, relicSlotsOpen, researchCost, researchOpen, servedItems, shortOf, slotName, slotOpen, slotWants, treeOf, unlockedGoods, NEED_OF, RELIC_NODE, AUTO_NODE, BEDS_NODE, FORGE, isForgeUpgrade, forgeSkill, forgeType, workJob, equipOpen, equipOpensAt, autoNodeCost, autoNodeReady, autoOn,
   askText, fitsSlot, slotAsk, slotUnit, unfitText, fitLines, slotFits, boostCost, boostPct, boostMods, boostGoods, boostText, boostTotals, boostView, paybackText, nodeCost, relicNodeCost, unplacePreview,
 } from './base';
@@ -72,7 +73,7 @@ export { assignAdd, assignEffect, buildingKey, tileView, workNote, workText, cos
 export type { AssignEffect, TileCell, TileGood, TileView, BuildingKey, BuildingKind, CostItem, LevelGate, LevelSummary, LevelUpPreview, MoraleBreakdown, MoraleBreakdownRow, MoraleParts, MoraleRow, MoraleSources, NeedScore, PrestigeBar, PrestigeRung, GoodsBreakdown, GoodsCard } from './week/views';
 // research-screen.md (week/research.ts): the Research screen's view models (building trees, the map, Ready now, the needs bar, buy previews, upkeep)
 export {
-  GOALS, LANES, LANE_BUILDINGS, buildingTree, cardLine, jobLine, defaultBuilding, everyNode, gaugeScale, goalsOf, keyInfo, keyValue, laneOf, namesOf, needsBar, previewBuy, buyPreviewText, workChange, readyCount, readyList,
+  GOALS, LANES, LANE_BUILDINGS, buildingTree, cardLine, jobLine, treeJob, defaultBuilding, everyNode, gaugeScale, goalsOf, keyInfo, keyValue, laneOf, namesOf, needsBar, previewBuy, buyPreviewText, workChange, readyCount, readyList,
   relicNode, autoNode, globalNodes, GLOBAL_LANE, researchMap, sourceOf, stepName, treeNodes, upkeep, upkeepState,
 } from './week/research';
 export type { Branch, BuyPreview, Goal, KeyInfo, KeyKind, Lane, MapCard, MapLane, NeedChip, NeedsBar, REffect, RNode, RRow, RState, RTree, UpkeepRow } from './week/research';

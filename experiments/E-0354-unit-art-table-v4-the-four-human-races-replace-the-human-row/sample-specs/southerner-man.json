@@ -1,0 +1,60 @@
+{
+ "dual-wield": {
+  "name": "Desert twin-axe wanderer",
+  "race": "southerner",
+  "gender": "man",
+  "skill": "Dual wield",
+  "furry": false,
+  "body": "a tall hunk build: broad shoulders, big defined pecs, a hard six-pack, thick arms, a narrow waist",
+  "face": "a desert-dweller face: short black curls cropped close at the sides, warm brown skin, an aquiline nose, deep-set warm amber-brown eyes under thick dark brows, a neat black beard, a lazy handsome mature face",
+  "details": "a gold cuff on one ear, sun-bleached tips in his curls",
+  "clothes": "a heavy brown fur cloak worn open over his bare chest, a fur-trimmed leather strap across the chest, iron arm rings, a wide leather belt, loose grey wool trousers full at the front, cross-gartered with leather strips, fur-topped boots",
+  "gear": "two bearded hand axes",
+  "colors": [
+   [
+    "fur brown",
+    "#6b4a32"
+   ],
+   [
+    "ash grey",
+    "#9a9a96"
+   ],
+   [
+    "sunset orange",
+    "#e0773a"
+   ]
+  ],
+  "persona": "Laid-back",
+  "personality": "easy-going, warm, unhurried, deadly when roused; complains about the cold with a smile",
+  "expression": "a lazy half-lidded grin",
+  "height_cm": 184,
+  "faces": {
+   "happy": "a big easy laugh, the eyes closed",
+   "shocked": "cartoon: teeth chattering, an icicle on the nose, the eyes wide, the fur cloak clutched to the chin"
+  },
+  "poses": {
+   "splash": "leaping across the panel with both hand axes swung out wide to either side, the fur cloak flaring behind him, his legs tucked mid-leap, grinning at the viewer",
+   "idle": "side-on to the right with his feet apart and loose, a hand axe hanging from each hand at his sides, a lazy grin",
+   "windup": "feet set apart, both hand axes drawn back crossed in front of his chest, eyes sharpening on the right",
+   "attack": "spinning in from the left with his feet apart, both hand axes slashing out level to the right one after the other in two arcs ending inside the box, the fur cloak swirling",
+   "hurt": "knocked back on his rear foot, both hand axes crossed before his face, grimacing, the chest strap snapped and the fur cloak torn at the edge, one trouser leg torn at the knee, the belt still fastened",
+   "victory": "standing loose with his feet apart, a hand axe hanging from each hand, a huge yawn with his head tipped back",
+   "serious": "a low crouch with his feet wide, one hand axe forward at chest height, the other drawn back at his hip, the lazy grin gone, eyes hard",
+   "leisure": "standing with his feet apart, both hand axes hooked in his belt, one steaming mug held in both hands at his chest, shivering and smiling",
+   "rest": {
+    "pose": "sitting cross-legged, both hand axes hooked in his belt, one roasted sweet potato in his hands",
+    "a": "blowing on the sweet potato",
+    "b": "a big bite, eyes closed happily"
+   },
+   "work": {
+    "trade": "Survival",
+    "pose": "kneeling on one knee, both hand axes hooked in his belt, striking a fire steel over one small pile of kindling before his knee",
+    "a": "the fire steel drawn up at chest height, the small pile of kindling before his knee",
+    "b": "the fire steel struck down, sparks landing on the small pile of kindling"
+   }
+  },
+  "_kit": [
+   "axe"
+  ]
+ }
+}

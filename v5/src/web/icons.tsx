@@ -7,9 +7,10 @@
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Lean, LeanResult, Merc, Strength } from '../engine/types';
+import type { JobDef } from '../engine/data';
 import type { IconShape } from '../engine/index';
 import {
-  BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, leanIcon, leanShape, leanTip, qualityGlyph, raceLabel, skillGlyph, strengthText, ticketFlavor, traitGlyph, unitIcons,
+  BASE_GLYPH, ICON_SETS, NO_LEANS_GLYPH, STRENGTHS, WHO_GLYPH, jobWho, leanIcon, leanShape, leanTip, qualityGlyph, raceLabel, skillGlyph, strengthText, ticketFlavor, traitGlyph, unitIcons,
 } from '../engine/index';
 import { tip } from './kit/tip';
 import { Modal } from './kit/frames';
@@ -57,6 +58,15 @@ export const HitMark = ({ hit }: { hit: boolean }) => hit
 export function Icon({ shape, glyph, tip, lean, big }: { shape: IconShape; glyph: ReactNode; tip?: string[]; lean?: boolean; big?: boolean }) {
   const cls = `ic g-${shape}${lean ? ' lean' : ''}${big ? ' big' : ''}`;
   return tip ? <span className={cls} {...tipProps(tip)}>{glyph}</span> : <span className={cls} aria-hidden="true">{glyph}</span>;
+}
+/** D-0842, D-0844: who can take a Job as icon tiles, the way a relic shows its icons: 🧑 mercs, ⛓ thralls, one tile a kind it takes; the words (jobWho) in the tip and the aria-label. `small`: a compact row. */
+export function JobWhoIcons({ j, small }: { j: JobDef; small?: boolean }) {
+  const w = jobWho(j), name = w.text.charAt(0).toUpperCase() + w.text.slice(1);
+  return (
+    <span className={`whoic${small ? ' sm' : ''}`} data-testid="job-who" data-who={j.who} {...tipProps([name, `who can take the ${j.name} Job`])}>
+      {w.kinds.map(k => <Icon key={k} shape="who" glyph={WHO_GLYPH[k]} />)}
+    </span>
+  );
 }
 /** A skill as an icon with its star row (cards, the reveal): the name and star in the tooltip. */
 export function SkillStar({ name, star, battle, lean, level }: { name: string; star: number; battle?: boolean; lean?: boolean; level?: number }) {

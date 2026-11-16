@@ -1,0 +1,1892 @@
+[
+ {
+  "key": "two-handed-heavy",
+  "skill": "Two-handed heavy",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Island shark-tooth clubman",
+  "heritage": "beach",
+  "skin": "brown",
+  "look": "a Polynesian islander face: thick black curls tied up in a knot, warm brown skin, dark brown eyes, a broad soft nose, full lips, high wide cheekbones",
+  "body_note": "huge warm-brown chest and arms banded with black tattoos",
+  "dress": "southern",
+  "body": "bara",
+  "bulge": "large",
+  "archetype_family": "genki",
+  "twist": "island champion who pulls one shark tooth from his club for every man who lasts a full round with him, and has six teeth left",
+  "personality": "warm, loud, tireless; delighted by anyone who lasts",
+  "expression": "a huge, delighted grin, eyes wide",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "tapa loincloth and tattoos",
+  "clothing": "bare-chested, black tattooed bands across his chest and shoulders, a short patterned tapa-cloth loincloth wound tight on a braided cord belt, a carved whale-tooth pendant, woven anklets, barefoot",
+  "colors": [
+   [
+    "tapa ochre",
+    "#d89a56"
+   ],
+   [
+    "tattoo black",
+    "#16161a"
+   ],
+   [
+    "whale-tooth ivory",
+    "#efe6d0"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a heavy hardwood war club edged with rows of shark teeth",
+  "work": "survival",
+  "transform": "",
+  "height_cm": 187,
+  "change": "critic: twist: chant hook dropped, a feast invitation instead; critic 2: notches his club for every man who lasts a round with him"
+ },
+ {
+  "key": "two-handed-graceful",
+  "skill": "Two-handed graceful",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Indian-style exiled court swordsman",
+  "heritage": "indian",
+  "skin": "brown",
+  "look": "an Indian-style face: long wavy black hair, a trimmed black moustache, warm brown skin, large dark kohl-lined eyes, a strong aquiline nose, thick brows",
+  "body_note": "broad warm-brown chest hung with gold chains",
+  "dress": "southern",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "aloof prince",
+  "twist": "court swordsman who walked out of the palace when the crown prince sulked over losing a duel to him, and still eats from no plate but his own silver one",
+  "personality": "proud, graceful, distant; impeccable manners and no patience",
+  "expression": "a cool, heavy-lidded look",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open brocade jacket over a bare chest",
+  "clothing": "a short sleeveless saffron brocade jacket open over his bare chest, layered gold chains and armbands, a wide jewelled waistband, loose white silk trousers gathered at the ankle, ankle bells, barefoot",
+  "colors": [
+   [
+    "brocade saffron",
+    "#e87020"
+   ],
+   [
+    "silk white",
+    "#f6f2e8"
+   ],
+   [
+    "jewel emerald",
+    "#11845b"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long slender two-handed sword with a curved tip and a tasselled hilt, spun like a dance",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 181,
+  "change": "critic: not exiled: he walked out; critic 2: eats only from his own silver plate"
+ },
+ {
+  "key": "polearm",
+  "skill": "Polearm",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Tribal chief's-heir spearman",
+  "heritage": "tribal",
+  "skin": "brown",
+  "look": "a tribal face: long black braids threaded with red beads, warm brown skin, dark brown eyes, a broad soft nose, strong high cheekbones, white paint dots under the eyes",
+  "body_note": "tall warm-brown body striped with white body paint",
+  "dress": "southern",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "proud warrior",
+  "twist": "chief's heir who carries his father's long spear and lets no one else touch it, not even to save his life",
+  "personality": "proud, aloof, dignified; warms only to the old hunters",
+  "expression": "a proud, distant look down his nose",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "feather collar and loincloth",
+  "clothing": "bare-chested, a broad collar of red and black feathers, a short red cloth loincloth on a beaded belt, ivory armlets, beaded garters, barefoot",
+  "colors": [
+   [
+    "feather red",
+    "#c0282a"
+   ],
+   [
+    "feather black",
+    "#1a1a1a"
+   ],
+   [
+    "armlet ivory",
+    "#f6f1e5"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long hunting spear with a broad leaf-shaped iron blade and a tuft of red feathers",
+  "work": "animal-handling",
+  "transform": "",
+  "height_cm": 188,
+  "change": ""
+ },
+ {
+  "key": "weapon-and-shield",
+  "skill": "Weapon and shield",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Desert caravan shieldman",
+  "heritage": "desert",
+  "skin": "tanned",
+  "look": "a desert face: short black curls, a full trimmed black beard, sun-tanned skin, warm dark eyes, a strong aquiline nose, heavy brows",
+  "body_note": "broad sun-tanned chest bare in the open silk vest",
+  "dress": "catfolk",
+  "body": "bara",
+  "bulge": "large",
+  "archetype_family": "nice guy",
+  "twist": "caravan guard who walks beside the slowest camel so no one on the road is left behind",
+  "personality": "big-hearted, steady, warm",
+  "expression": "a broad, kindly smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "patterned silk vest over a bare chest",
+  "clothing": "a short open patterned teal silk vest over his bare chest, a saffron sash wound flat at the waist over a brass-buckled belt, fitted white trousers, soft leather boots",
+  "colors": [
+   [
+    "silk teal",
+    "#16707a"
+   ],
+   [
+    "sash saffron",
+    "#f2b43a"
+   ],
+   [
+    "buckle brass",
+    "#a88a3a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a curved scimitar and a round brass-bossed buckler",
+  "work": "cooking",
+  "transform": "",
+  "height_cm": 185,
+  "change": "critic: caravan shieldman instead of a third gate guard; bells removed"
+ },
+ {
+  "key": "dual-wield",
+  "skill": "Dual wield",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Desert twin-axe wanderer",
+  "heritage": "desert",
+  "skin": "brown",
+  "look": "a desert face: short black curls, a trimmed black beard, warm brown skin, dark eyes, a strong aquiline nose, high cheekbones",
+  "body_note": "broad warm-brown chest under the open fur cloak",
+  "dress": "northern",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "laid-back",
+  "twist": "desert wanderer gone north who complains about the cold with a smile",
+  "personality": "easy-going, wry, unhurried; jokes through the blizzard",
+  "expression": "a relaxed, wry smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "fur cloak over a bare chest",
+  "clothing": "a heavy brown fur cloak over his bare chest, an ash-grey wool scarf, wide grey trousers tucked into fur-lined boots, leather bracers",
+  "colors": [
+   [
+    "fur brown",
+    "#6b4a32"
+   ],
+   [
+    "ash grey",
+    "#9a9a96"
+   ],
+   [
+    "sunset orange",
+    "#e0773a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a pair of bearded hand axes",
+  "work": "survival",
+  "transform": "",
+  "height_cm": 184,
+  "change": "E-0354 sample row (run s1), kept"
+ },
+ {
+  "key": "single-weapon",
+  "skill": "Single weapon",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Mediterranean harbour cutlass rake",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "look": "a Mediterranean face: glossy black curls, heavy black stubble, light olive skin, dark brown eyes, a strong aquiline nose, thick brows, full lips",
+  "body_note": "olive-skinned chest bare under the open naval coat",
+  "dress": "southern",
+  "body": "hunk",
+  "bulge": "large",
+  "archetype_family": "lecher",
+  "twist": "harbour rake who keeps a sweetheart in every port and a cutlass for every jealous husband",
+  "personality": "flirty, easy, shameless",
+  "expression": "a slow, flirty grin",
+  "clothing_family": "military",
+  "clothing_subtype": "naval officer's coat open over a bare chest",
+  "clothing": "a short white naval officer's coat with gold buttons worn open over his bare chest, a gold hoop earring, fitted dark-blue sailor's breeches, bare feet",
+  "colors": [
+   [
+    "naval white",
+    "#f4f4f0"
+   ],
+   [
+    "breeches blue",
+    "#1f3a70"
+   ],
+   [
+    "button gold",
+    "#b86929"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a curved cutlass with a brass basket hilt",
+  "work": "roguery",
+  "transform": "",
+  "height_cm": 182,
+  "change": ""
+ },
+ {
+  "key": "unarmed",
+  "skill": "Unarmed",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Indian-style village wrestling champion",
+  "heritage": "indian",
+  "skin": "tanned",
+  "look": "an Indian-style face: short black hair, a thick black moustache, sun-tanned skin, cheerful dark eyes, a broad nose, a wide jaw",
+  "body_note": "huge sun-tanned chest and arms smeared with red earth and oil",
+  "dress": "southern",
+  "body": "bara",
+  "bulge": "large",
+  "archetype_family": "golden himbo",
+  "twist": "village wrestling champion who oils up at dawn, challenges the whole camp, and begs every man who pins him to teach him the hold",
+  "personality": "cheerful, simple, generous; delighted by any challenge",
+  "expression": "a big, sunny grin",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "langot wrestling loincloth",
+  "clothing": "bare-chested, his body smeared with red earth and oil, a red cotton langot loincloth wound tight, a black cord at the waist, a silver armlet, barefoot",
+  "colors": [
+   [
+    "langot red",
+    "#b8202a"
+   ],
+   [
+    "earth terracotta",
+    "#b5543a"
+   ],
+   [
+    "armlet silver",
+    "#c0c6cc"
+   ]
+  ],
+  "furry": "none",
+  "gear": "his bare hands; a pair of heavy wooden training clubs at his feet",
+  "work": "cooking",
+  "transform": "",
+  "height_cm": 183,
+  "change": "critic: asks to be taught the hold instead of cooking breakfast"
+ },
+ {
+  "key": "beast-form",
+  "skill": "Beast form",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Island shark-blooded fisherman",
+  "heritage": "beach",
+  "skin": "tanned",
+  "look": "a Polynesian islander face: short salt-crusted black curls, clean-shaven, sun-tanned skin, gentle dark eyes, a broad soft nose, a shy smile",
+  "body_note": "broad sun-tanned chest and shoulders with a shark-tooth tattoo",
+  "dress": "southern",
+  "body": "bara",
+  "bulge": "large",
+  "archetype_family": "innocent sweetheart",
+  "twist": "gentle fisherman who is mortified every time the shark comes out and apologises to whatever it bit",
+  "personality": "shy, sweet, kind; horrified by his own strength",
+  "expression": "a shy, apologetic smile",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "cut-off sailcloth breeches and shell cord",
+  "clothing": "bare-chested, short tight-fitting sea-blue sailcloth breeches cut off high on the thigh and rolled, a cord of white shells at the waist, a shark-tooth necklace, woven anklets, barefoot",
+  "colors": [
+   [
+    "sea blue",
+    "#2a7fb0"
+   ],
+   [
+    "shell white",
+    "#f2ede2"
+   ],
+   [
+    "shark grey",
+    "#6a7278"
+   ]
+  ],
+  "furry": "none",
+  "gear": "no weapon: bare hands and a coil of fishing line",
+  "work": "crafting",
+  "transform": "a great shark-beast standing upright: a huge sleek build in grey sharkskin, a pale belly, a tall dorsal fin down the spine, fins along the forearms, rows of white teeth, black eyes",
+  "height_cm": 184,
+  "change": "critic: cut-off sailcloth breeches instead of a third loincloth"
+ },
+ {
+  "key": "unorthodox-melee",
+  "skill": "Unorthodox",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Indian-style urumi whip-swordsman",
+  "heritage": "indian",
+  "skin": "tanned",
+  "look": "an Indian-style face: long black hair in a high knot, a trimmed black moustache, sun-tanned skin, sly dark eyes, a long aquiline nose, a thin smile",
+  "body_note": "lean sun-tanned forearms below the mail sleeves",
+  "dress": "southern",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "smiling schemer",
+  "twist": "urumi master who has taken the advance to kill the same prince three times and has never quite got round to it",
+  "personality": "smiling, smooth, scheming; never in a hurry",
+  "expression": "a thin, knowing smile",
+  "clothing_family": "armored",
+  "clothing_subtype": "fitted mail coat over fitted trousers",
+  "clothing": "a fitted knee-length mail coat over a rust-orange silk tunic, a gold-edged waistband, fitted white trousers, curled leather shoes",
+  "colors": [
+   [
+    "mail steel",
+    "#9aa0a8"
+   ],
+   [
+    "silk rust",
+    "#c05a28"
+   ],
+   [
+    "edge gold",
+    "#e0b84a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "an urumi: a flexible whip-sword of long spring-steel blades",
+  "work": "smithing",
+  "transform": "",
+  "height_cm": 180,
+  "change": "critic: takes advances and never delivers, instead of selling to both sides"
+ },
+ {
+  "key": "bow",
+  "skill": "Bow",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Desert dune-lying archer",
+  "heritage": "desert",
+  "skin": "tanned",
+  "look": "a desert face: long black hair under a loose head-cloth, a short black beard, sun-tanned skin, sleepy dark eyes, a straight aquiline nose, a lazy smile",
+  "body_note": "sun-tanned chest bare in the open patterned robe",
+  "dress": "catfolk",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "laid-back",
+  "twist": "dune archer who shoots lying on his back and has never seen a reason to stand up",
+  "personality": "lazy, unbothered, deadly accurate",
+  "expression": "a sleepy, lazy smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open patterned silk robe with bells",
+  "clothing": "a long patterned rose silk robe worn open over his bare chest, a belled sash, loose white trousers, sandals, a loose white head-cloth",
+  "colors": [
+   [
+    "robe rose",
+    "#e3899c"
+   ],
+   [
+    "head-cloth white",
+    "#f2f0ea"
+   ],
+   [
+    "bell gold",
+    "#c9a040"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long double-curved desert bow lacquered red with gold tips, and a quiver of striped arrows",
+  "work": "nature",
+  "transform": "",
+  "height_cm": 183,
+  "change": ""
+ },
+ {
+  "key": "crossbow",
+  "skill": "Crossbow",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Mediterranean harbour-militia crossbowman",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "look": "a Mediterranean face: short black curls, a thick black moustache, olive skin, shrewd dark eyes, a big aquiline nose, heavy jowls",
+  "body_note": "thick olive-skinned neck and wrists",
+  "dress": "western",
+  "body": "bara",
+  "bulge": "none",
+  "archetype_family": "smiling schemer",
+  "twist": "harbour militia captain who sells the patrol schedule to smugglers, then fines them for being late",
+  "personality": "genial, greedy, patient",
+  "expression": "a genial, greedy smile",
+  "clothing_family": "military",
+  "clothing_subtype": "sleeveless militia jerkin and morion helmet",
+  "clothing": "a steel morion helmet, a sleeveless sea-green buff-leather militia jerkin laced over a loose white shirt with the sleeves rolled, a leather bolt baldric, fitted dark breeches, buckled shoes",
+  "colors": [
+   [
+    "jerkin sea-green",
+    "#40a189"
+   ],
+   [
+    "shirt white",
+    "#efebe2"
+   ],
+   [
+    "buckle brass",
+    "#b08a3a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a heavy steel crossbow with a cranequin crank",
+  "work": "negotiation",
+  "transform": "",
+  "height_cm": 181,
+  "change": "critic: sleeveless militia jerkin over a white shirt; sells the patrol schedule instead of a toll"
+ },
+ {
+  "key": "throwing",
+  "skill": "Throwing",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Tribal barbed-spear thrower",
+  "heritage": "tribal",
+  "skin": "brown",
+  "look": "a tribal face: short black braids, warm brown skin, fierce dark eyes, a broad soft nose, high cheekbones, ochre lines down the chin",
+  "body_note": "lean-muscled warm-brown chest and arms painted with ochre lines",
+  "dress": "southern",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "proud warrior",
+  "twist": "hunter who names every spear after a rival he outran and still has spears left",
+  "personality": "proud, fierce, competitive",
+  "expression": "a fierce, proud stare",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "hide breechclout and ochre paint",
+  "clothing": "bare-chested, ochre lines painted down his chest and arms, a fringed hide shoulder cape, a short hide breechclout on a woven belt, bead armbands, leather anklets, barefoot",
+  "colors": [
+   [
+    "ochre",
+    "#c8842a"
+   ],
+   [
+    "hide tan",
+    "#a8865a"
+   ],
+   [
+    "bead blue",
+    "#2a60b0"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a bundle of short barbed throwing spears",
+  "work": "survival",
+  "transform": "",
+  "height_cm": 186,
+  "change": ""
+ },
+ {
+  "key": "firearm",
+  "skill": "Firearm",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Desert bounty-rider musketeer",
+  "heritage": "desert",
+  "skin": "tanned",
+  "look": "a desert face: short black curls, a big black beard, sun-tanned skin, cheerful dark eyes, a broad aquiline nose",
+  "body_note": "broad sun-tanned chest bare under the open iron-plated jerkin",
+  "dress": "orcish",
+  "body": "bara",
+  "bulge": "large",
+  "archetype_family": "golden himbo",
+  "twist": "bounty rider who forgets to load half the time and clubs his marks with the stock instead",
+  "personality": "cheerful, simple, fearless",
+  "expression": "a big, cheerful grin",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open iron-plated orcish jerkin over a bare chest",
+  "clothing": "a short orc-forged leather jerkin plated with iron, hanging open over his bare chest, a tusk-trophy chain across it, iron arm guards, a striped silk sash wound flat at the waist, fitted white trousers, curled leather boots",
+  "colors": [
+   [
+    "jerkin iron",
+    "#4a4c50"
+   ],
+   [
+    "sash stripe",
+    "#c03a2a"
+   ],
+   [
+    "trouser white",
+    "#f4f0e6"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long silver-inlaid desert musket",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 186,
+  "change": "critic: open iron-plated jerkin and flat sash instead of bandolier and head-cloth; critic 2: bounty rider instead of a caravan guard"
+ },
+ {
+  "key": "unorthodox-ranged",
+  "skill": "Unorthodox",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Island coconut-hurling beach bum",
+  "heritage": "beach",
+  "skin": "tanned",
+  "look": "a Polynesian islander face: messy sun-bleached brown curls, a scruffy beard, sun-tanned skin, lazy dark eyes, a broad soft nose, a lazy grin",
+  "body_note": "round sun-tanned belly and thick arms",
+  "dress": "southern",
+  "body": "musclegut",
+  "bulge": "none",
+  "archetype_family": "laid-back",
+  "twist": "beach bum who hurls coconuts with deadly aim and shares the milk with whoever he hit",
+  "personality": "cheerful, unbothered, generous",
+  "expression": "a lazy, contented grin",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "ragged",
+  "clothing": "bare-chested, a lei of yellow flowers, short frayed patterned wrap shorts knotted at the side, faded by years of sun, a woven palm hat, barefoot",
+  "colors": [
+   [
+    "lei yellow",
+    "#f2d040"
+   ],
+   [
+    "wrap hibiscus",
+    "#e0405a"
+   ],
+   [
+    "palm green",
+    "#4a8a3a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a net bag of coconuts",
+  "work": "cooking",
+  "transform": "",
+  "height_cm": 180,
+  "change": "critic: shares the milk; less lazy"
+ },
+ {
+  "key": "fire-magic",
+  "skill": "Fire",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Island fire-knife dancer",
+  "heritage": "beach",
+  "skin": "brown",
+  "look": "a Polynesian islander face: long black hair tied back, a short beard, warm brown skin, bright dark eyes, a broad soft nose, a showman's grin",
+  "body_note": "warm-brown chest and arms glistening with oil and tattoos",
+  "dress": "southern",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "showman",
+  "twist": "fire-knife dancer who greets every sunrise and every new recruit with a burning dance, and sulks if nobody claps",
+  "personality": "showy, bold, joyful",
+  "expression": "a fierce, showman's grin",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "patterned wrap and fringed anklets",
+  "clothing": "bare-chested, a short red-and-black patterned wrap on a woven belt, leaf-fringed anklets and armbands, barefoot",
+  "colors": [
+   [
+    "wrap black",
+    "#1c1c1e"
+   ],
+   [
+    "fire red",
+    "#e03a1a"
+   ],
+   [
+    "leaf fringe",
+    "#9ab040"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long fire-knife blazing at both ends",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 183,
+  "change": "critic: charges a coin to watch him practise, not the bow; critic 2: greets every sunrise and recruit with a burning dance"
+ },
+ {
+  "key": "frost-magic",
+  "skill": "Frost",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Indian-style high-pass frost mage",
+  "heritage": "indian",
+  "skin": "fair",
+  "look": "an Indian-style face: long black hair, a short black beard, fair skin with rosy cheeks, large dark eyes, a straight aquiline nose, a round face",
+  "body_note": "fair round cheeks and broad shoulders under the feather cloak",
+  "dress": "elven",
+  "body": "musclegut",
+  "bulge": "none",
+  "archetype_family": "genki",
+  "twist": "mountain-pass frost mage who still claps every time it snows, even when he made it",
+  "personality": "cheerful, chatty, warm in the cold",
+  "expression": "a delighted, rosy grin",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "hooded swan-feather elven cloak",
+  "clothing": "a long hooded elven cloak of white swan feathers clasped with a silver leaf, over a fitted moss-green wool jerkin, a cream scarf, snug grey trousers, soft felt boots",
+  "colors": [
+   [
+    "swan white",
+    "#f4f4f0"
+   ],
+   [
+    "jerkin moss",
+    "#5d6b2e"
+   ],
+   [
+    "clasp silver",
+    "#c4ccd2"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a crystal-tipped staff swirling with snowflakes",
+  "work": "lore",
+  "transform": "",
+  "height_cm": 179,
+  "change": "critic: hooded swan-feather elven cloak"
+ },
+ {
+  "key": "lightning-magic",
+  "skill": "Lightning",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Tribal storm-stamping dancer",
+  "heritage": "tribal",
+  "skin": "brown",
+  "look": "a tribal face: a high crest of black hair, warm brown skin, fierce dark eyes, a broad soft nose, strong cheekbones, white zigzag paint across the brow",
+  "body_note": "huge warm-brown chest and arms painted with white zigzags",
+  "dress": "southern",
+  "body": "bara",
+  "bulge": "large",
+  "archetype_family": "hot-blooded hero",
+  "twist": "storm-dancer who stamps the ground until the sky answers and has never once been late for a storm",
+  "personality": "fiery, proud, impatient",
+  "expression": "a fierce, roaring shout",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "black hide loincloth and white clay paint",
+  "clothing": "bare-chested, white clay zigzag paint down his chest and arms, a short black hide loincloth on a bone-bead belt, bone cuffs, barefoot",
+  "colors": [
+   [
+    "clay white",
+    "#f0ece4"
+   ],
+   [
+    "hide black",
+    "#1a1a1c"
+   ],
+   [
+    "storm violet",
+    "#6a4ac0"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a carved hardwood rain-staff crackling with lightning",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 187,
+  "change": ""
+ },
+ {
+  "key": "dark-magic",
+  "skill": "Dark",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Mediterranean shadow smuggler",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "look": "a Mediterranean face: slicked black hair, a sharp black goatee, olive skin, sly dark eyes, a long aquiline nose, a crooked smile",
+  "body_note": "olive-skinned chest bare under the jacket slipped off his shoulders",
+  "dress": "eastern",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "sly rogue",
+  "twist": "smuggler who hides his cargo in his own shadow and charges by the crate",
+  "personality": "sly, smooth, amused",
+  "expression": "a sly, crooked smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "wide-sleeved silk robe-jacket off the shoulders",
+  "clothing": "a loose smoke-grey Chinese silk robe-jacket with wide sleeves, slipped off both shoulders over his bare chest, a turquoise sash, loose black trousers, black cloth shoes",
+  "colors": [
+   [
+    "jacket smoke grey",
+    "#7a7e86"
+   ],
+   [
+    "sash turquoise",
+    "#30c0b8"
+   ],
+   [
+    "trouser black",
+    "#0c0c0e"
+   ]
+  ],
+  "furry": "none",
+  "gear": "shadow magic: his shadow rising into grasping black hands",
+  "work": "roguery",
+  "transform": "",
+  "height_cm": 181,
+  "change": "critic: unbuttoned frog-button silk vest instead of a black jacket; critic: turquoise sash; critic: wide-sleeved robe-jacket off the shoulders instead of a short vest"
+ },
+ {
+  "key": "elemental-magic",
+  "skill": "Elemental",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Island mixed-up elementalist",
+  "heritage": "beach",
+  "skin": "tanned",
+  "look": "a Polynesian islander face: tousled sun-streaked brown curls, clean-shaven, sun-tanned skin, sunny dark eyes, a broad soft nose, a big grin",
+  "body_note": "broad sun-tanned chest and abs",
+  "dress": "southern",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "golden himbo",
+  "twist": "island beach-lunk who calls sea, wind, fire and sand at once and thanks each of them out loud, by name, after every fight",
+  "personality": "sunny, simple, cheerful",
+  "expression": "a sunny, clueless grin",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "shell belt and short sarong-wrap",
+  "clothing": "bare-chested, a short turquoise wrap knotted on a belt of shells, a shell necklace, bare feet",
+  "colors": [
+   [
+    "wrap turquoise",
+    "#30c0b8"
+   ],
+   [
+    "shell coral",
+    "#f2a08a"
+   ],
+   [
+    "sand",
+    "#e6d4a8"
+   ]
+  ],
+  "furry": "none",
+  "gear": "bare hands throwing sea water, wind, fire and sand all at once",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 185,
+  "change": "critic: thanks each element by name"
+ },
+ {
+  "key": "blood-magic",
+  "skill": "Blood",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Tribal blood-painted war-leader",
+  "heritage": "tribal",
+  "skin": "brown",
+  "look": "a tribal face: long black locks tied back with bone, warm brown skin, fierce dark eyes, a broad soft nose, strong cheekbones, red paint across the eyes",
+  "body_note": "massive warm-brown chest, his left arm striped with thin red lines",
+  "dress": "wolfkin",
+  "body": "bara",
+  "bulge": "large",
+  "archetype_family": "proud warrior",
+  "twist": "war-leader who bleeds one line on his arm for every warrior he has lost and calls their names as he casts",
+  "personality": "proud, grim, fierce",
+  "expression": "a grim, fierce stare",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "spotted fur cape and laced hide shorts",
+  "clothing": "bare-chested, a short leopard-spotted fur cape knotted at the throat, thin red lines painted down his left arm, tight laced hide shorts, beaded garters, bone anklets, barefoot",
+  "colors": [
+   [
+    "line red",
+    "#e6172e"
+   ],
+   [
+    "bone",
+    "#e8dfc8"
+   ],
+   [
+    "spotted fur",
+    "#b08848"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a curved bone knife, his blood rising off it into a whirling crimson spear",
+  "work": "intimidation",
+  "transform": "",
+  "height_cm": 187,
+  "change": "critic: spotted fur cape and laced hide shorts instead of harness and loincloth"
+ },
+ {
+  "key": "unorthodox-magic",
+  "skill": "Unorthodox",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Indian-style rope-trick charmer",
+  "heritage": "indian",
+  "skin": "tanned",
+  "look": "an Indian-style face: soft black waves to the jaw, clean-shaven, sun-tanned skin, flirty kohl-lined dark eyes, a fine aquiline nose, full lips",
+  "body_note": "lean sun-tanned arms ringed with gold bangles",
+  "dress": "southern",
+  "body": "lean",
+  "bulge": "none",
+  "archetype_family": "lecher",
+  "twist": "rope-trick charmer who sends his rope climbing to every pretty woman's window in camp, and lets it fight for him",
+  "personality": "charming, flirty, playful",
+  "expression": "a flirty, sidelong smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "skintight silk top and fitted trousers",
+  "clothing": "a skintight sleeveless marigold silk top, fitted maroon trousers, a gold waist chain, gold toe rings, barefoot",
+  "colors": [
+   [
+    "marigold",
+    "#f0a020"
+   ],
+   [
+    "maroon",
+    "#6d1a36"
+   ],
+   [
+    "rope hemp",
+    "#8a3a1a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "rope-trick magic: a long hemp rope rising and lashing like a cobra to the tune of his gourd flute",
+  "work": "tailoring",
+  "transform": "",
+  "height_cm": 177,
+  "change": "critic: marionette magic instead of henna; critic 2: rope-trick magic instead of marionettes"
+ },
+ {
+  "key": "fae",
+  "skill": "Fae",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Mediterranean nymph-courted shepherd",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "look": "a Mediterranean face: tousled black curls with a flower crown, light stubble, olive skin, sleepy dark eyes, a straight nose, full lips",
+  "body_note": "olive-skinned chest bare beside the draped mantle",
+  "dress": "elven",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "laid-back",
+  "twist": "shepherd who lets the nymphs fight his battles and pays them in songs on his pipe",
+  "personality": "dreamy, easy, charming",
+  "expression": "a sleepy, dreamy smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "elven silk mantle over one shoulder",
+  "clothing": "a pale-green elven silk mantle draped over one shoulder and leaving his chest bare, silver leaf armlets, a flower crown, fitted cream trousers, sandals",
+  "colors": [
+   [
+    "leaf pale green",
+    "#b8d39a"
+   ],
+   [
+    "silver clasp",
+    "#c8ccd2"
+   ],
+   [
+    "olive bough",
+    "#6b6b2a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a shepherd's crook and a reed pipe, fae lights and flower petals swirling round him",
+  "work": "nature",
+  "transform": "",
+  "height_cm": 182,
+  "change": "critic: pays the nymphs in pipe songs; no napping"
+ },
+ {
+  "key": "holy",
+  "skill": "Holy",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Desert sun-healer father",
+  "heritage": "desert",
+  "skin": "tanned",
+  "look": "a desert face: short grey-shot black curls, a full grey-shot beard, sun-tanned skin, warm crinkled dark eyes, a broad aquiline nose",
+  "body_note": "broad sun-tanned forearms below the white sleeves",
+  "dress": "dragonkin",
+  "body": "bara",
+  "bulge": "none",
+  "archetype_family": "daddy",
+  "twist": "sun-healer who sets bones while telling the same story about his eight daughters, and the daughters change with every telling",
+  "personality": "warm, fatherly, rambling; steady hands",
+  "expression": "a warm, fatherly smile",
+  "clothing_family": "armored",
+  "clothing_subtype": "embossed old-empire bronze breastplate",
+  "clothing": "a bronze breastplate embossed with old-empire scale and sun motifs over a long white tunic, a broad gilt ritual collar, fitted white trousers, soft leather boots",
+  "colors": [
+   [
+    "collar gilt",
+    "#cfc75e"
+   ],
+   [
+    "tunic white",
+    "#f6f2e8"
+   ],
+   [
+    "breastplate bronze",
+    "#7a5a2a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a tall staff topped with a crystal that blazes with healing light",
+  "work": "doctor",
+  "transform": "",
+  "height_cm": 184,
+  "change": "critic: counts heads, no \"my son\"; embossed breastplate instead of a scale shirt; critic 2: a healer who rambles about his eight daughters; no caravan"
+ },
+ {
+  "key": "spirit-nature",
+  "skill": "Nature",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Island sea-turtle spirit fisher",
+  "heritage": "beach",
+  "skin": "tanned",
+  "look": "a Polynesian islander face: short black curls, a round beard, sun-tanned skin, kind dark eyes, a broad soft nose, round cheeks",
+  "body_note": "round sun-tanned belly and broad arms",
+  "dress": "southern",
+  "body": "musclegut",
+  "bulge": "none",
+  "archetype_family": "nice guy",
+  "twist": "fisherman who swims with a glowing sea-turtle spirit and refuses to fish on its birthday",
+  "personality": "kind, easy, patient",
+  "expression": "a warm, easy smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "sharkskin wrap suit",
+  "clothing": "a skintight grey-green sharkskin wrap suit to the knee, a shell belt, shell bracelets, bare feet",
+  "colors": [
+   [
+    "sharkskin green",
+    "#4a6a5a"
+   ],
+   [
+    "shell pink",
+    "#f2c0b0"
+   ],
+   [
+    "turtle teal",
+    "#30a090"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a carved fishing spear, a glowing teal spirit sea-turtle swimming round him",
+  "work": "crafting",
+  "transform": "",
+  "height_cm": 181,
+  "change": ""
+ },
+ {
+  "key": "faith",
+  "skill": "Faith",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Tribal oath-drum keeper",
+  "heritage": "tribal",
+  "skin": "brown",
+  "look": "a tribal face: long grey-streaked black locks, a grey beard, warm brown skin, gentle dark eyes, a broad soft nose, white paint dots on the cheeks",
+  "body_note": "huge warm-brown chest and arms with faded ochre paint",
+  "dress": "southern",
+  "body": "bear",
+  "bulge": "none",
+  "archetype_family": "gentle giant",
+  "twist": "keeper of the tribe's oath-drum who beats it every dawn and swears it is what keeps the company alive",
+  "personality": "gentle, steadfast, soft-voiced",
+  "expression": "a calm, steadfast smile",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "long woven cloak and wrap",
+  "clothing": "a long woven cloak of red and black stripes over a knee-length bark-cloth wrap, bead necklaces, leather sandals",
+  "colors": [
+   [
+    "cloak red",
+    "#e92444"
+   ],
+   [
+    "stripe black",
+    "#1e1e20"
+   ],
+   [
+    "bark-cloth tan",
+    "#c8a878"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a big carved oath-drum, every beat ringing out in rings of warm glowing light",
+  "work": "lore",
+  "transform": "",
+  "height_cm": 188,
+  "change": ""
+ },
+ {
+  "key": "draconic",
+  "skill": "Draconic",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Desert sand-wyrm warlord",
+  "heritage": "desert",
+  "skin": "fair",
+  "look": "a desert face: long black hair tied back, a sharp black beard, fair sun-touched skin, cruel gold-flecked eyes, a hooked aquiline nose, a thin mouth",
+  "body_note": "fair sun-touched chest under a ritual gold collar",
+  "dress": "dragonkin",
+  "body": "bara",
+  "bulge": "none",
+  "archetype_family": "sadistic villain",
+  "twist": "warlord who marches his captives across the dunes and lets them guess which one his sand-wyrm sleeps under",
+  "personality": "cruel, theatrical, patient",
+  "expression": "a cruel, delighted smile",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "ritual gold collar and bronze scale loin-plate",
+  "clothing": "bare-chested under a broad ritual gold collar, a short bronze scale loin-plate over a black kilt, bronze arm bands, sandals",
+  "colors": [
+   [
+    "ritual gold",
+    "#e0b030"
+   ],
+   [
+    "scale bronze",
+    "#9e6730"
+   ],
+   [
+    "kilt black",
+    "#1a1818"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a curved sword, a sand-coloured wyrm spirit coiling up out of the ground beside him",
+  "work": "intimidation",
+  "transform": "",
+  "height_cm": 186,
+  "change": "; critic 2: captives guess which dune the wyrm sleeps under"
+ },
+ {
+  "key": "animal-companion",
+  "skill": "Animal companion",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Tribal cheetah runner",
+  "heritage": "tribal",
+  "skin": "brown",
+  "look": "a tribal face: short black hair, clean-shaven, warm brown skin, sunny dark eyes, a broad soft nose, high cheekbones",
+  "body_note": "lean-muscled warm-brown chest and long legs",
+  "dress": "southern",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "golden himbo",
+  "twist": "runner whose cheetah sleeps on his chest every night, so he never moves till it wakes",
+  "personality": "sunny, simple, devoted to the cat",
+  "expression": "a big, sunny grin",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open leopard-print hide vest",
+  "clothing": "an open spotted-hide vest over his bare chest, a short leather kilt, bead armbands, leather sandals",
+  "colors": [
+   [
+    "hide gold",
+    "#d0a050"
+   ],
+   [
+    "kilt brown",
+    "#6a4a2a"
+   ],
+   [
+    "bead red",
+    "#c02a2a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a short throwing stick, and a sleek spotted cheetah companion at his side",
+  "work": "animal-handling",
+  "transform": "",
+  "height_cm": 186,
+  "change": ""
+ },
+ {
+  "key": "unorthodox-spirit",
+  "skill": "Unorthodox",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Tribal gourd-rattle elder",
+  "heritage": "tribal",
+  "skin": "brown",
+  "look": "a tribal face: long white locks, a white beard, weathered warm-brown skin, sharp tired eyes, a broad soft nose, deep wrinkles",
+  "body_note": "lean warm-brown arms hung with bone charms",
+  "dress": "wolfkin",
+  "body": "mature",
+  "bulge": "none",
+  "archetype_family": "jaded cynic",
+  "twist": "old rattle-shaker who has outlived everyone he knew, shakes their ghosts loose for company at night and complains about their snoring",
+  "personality": "dry, cranky, unimpressed",
+  "expression": "a sour, unimpressed squint",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "fur cape and bone-strung wrap",
+  "clothing": "a shaggy brown fur cape over a long hide wrap, strings of bone and beads, leather leg wraps, bare feet",
+  "colors": [
+   [
+    "fur brown",
+    "#5a3e24"
+   ],
+   [
+    "bone white",
+    "#ece4d0"
+   ],
+   [
+    "bead green",
+    "#3a8a5a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a beaded gourd rattle, pale ancestor ghosts shaking loose from it with every rattle",
+  "work": "lore",
+  "transform": "",
+  "height_cm": 176,
+  "change": "critic: outlived everyone, complains about the ghosts snoring"
+ },
+ {
+  "key": "nature",
+  "skill": "Nature",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Indian-style spice gardener",
+  "heritage": "indian",
+  "skin": "brown",
+  "look": "an Indian-style face: short black waves, a trimmed black beard, warm brown skin, kind dark eyes, a broad aquiline nose, laugh lines",
+  "body_note": "warm-brown forearms below the rolled sleeves",
+  "dress": "southern",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "nice guy",
+  "twist": "spice gardener who learns every merc's home village and grows each of them a herb from it",
+  "personality": "kind, chatty, generous",
+  "expression": "a warm, open smile",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted cotton kurta with rolled sleeves",
+  "clothing": "a fitted turmeric-yellow cotton kurta with rolled sleeves, a green waist cloth, fitted white trousers, leather sandals",
+  "colors": [
+   [
+    "turmeric",
+    "#e0d818"
+   ],
+   [
+    "leaf green",
+    "#3a7a3a"
+   ],
+   [
+    "cotton white",
+    "#f4f2ea"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a small hoe and a basket of chillies and pepper vines",
+  "work": "nature",
+  "transform": "",
+  "height_cm": 180,
+  "change": "critic: grows each merc a herb from home"
+ },
+ {
+  "key": "athletics",
+  "skill": "Athletics",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Island pearl diver",
+  "heritage": "beach",
+  "skin": "tanned",
+  "look": "a Polynesian islander face: wet black curls slicked back, clean-shaven, sun-tanned skin, bright dark eyes, a broad soft nose, a cocky grin",
+  "body_note": "sleek sun-tanned chest and abs beaded with sea water",
+  "dress": "eastern",
+  "body": "hunk",
+  "bulge": "large",
+  "archetype_family": "golden himbo",
+  "twist": "pearl diver who holds his breath longer than anyone alive and will tell you so, at length",
+  "personality": "sunny, boastful, simple",
+  "expression": "a cocky, dripping grin",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "diver's fundoshi",
+  "clothing": "bare-chested, a white diver's fundoshi wound tight, a red cord round the waist with a pearl net, bare feet",
+  "colors": [
+   [
+    "fundoshi white",
+    "#f6f4f0"
+   ],
+   [
+    "cord red",
+    "#d02a2a"
+   ],
+   [
+    "pearl blue",
+    "#7fd8d0"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a diving knife and a net of pearls",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 184,
+  "change": ""
+ },
+ {
+  "key": "mining",
+  "skill": "Mining",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Tribal ochre-pit digger",
+  "heritage": "tribal",
+  "skin": "brown",
+  "look": "a tribal face: a shaved head, a short black beard, warm brown skin dusted red with ochre, cocky dark eyes, a broad soft nose, a gap-toothed grin",
+  "body_note": "massive warm-brown chest dusted with red ochre",
+  "dress": "wolfkin",
+  "body": "bara",
+  "bulge": "none",
+  "archetype_family": "bad boy",
+  "twist": "ochre-pit digger who wears his best finds in his ears and dares the chief to take them back",
+  "personality": "cocky, rowdy, defiant",
+  "expression": "a cocky, gap-toothed grin",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open fur vest with bone beads",
+  "clothing": "an open short fur vest strung with bone beads over his bare chest, a wide leather belt, fitted hide trousers, leather wraps on his hands",
+  "colors": [
+   [
+    "ochre red",
+    "#a8401e"
+   ],
+   [
+    "fur dun",
+    "#9a7a54"
+   ],
+   [
+    "bead bone",
+    "#ded1b2"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a heavy digging pick and a bag of red ochre",
+  "work": "mining",
+  "transform": "",
+  "height_cm": 185,
+  "change": ""
+ },
+ {
+  "key": "cooking",
+  "skill": "Cooking",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Mediterranean harbour grill cook",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "look": "a Mediterranean face: curly black hair under a striped cap, a big black moustache, olive skin, merry dark eyes, a broad aquiline nose, round cheeks",
+  "body_note": "olive-skinned round belly and thick forearms",
+  "dress": "southern",
+  "body": "musclegut",
+  "bulge": "none",
+  "archetype_family": "genki",
+  "twist": "harbour grill cook who buys the ugliest fish at every dawn market and grills it best",
+  "personality": "loud, merry, generous",
+  "expression": "a big, singing grin",
+  "clothing_family": "uniform, body-hugging",
+  "clothing_subtype": "fitted striped cook's smock (service)",
+  "clothing": "a fitted blue-and-white striped cook's smock over his round belly, a striped cap, a short white apron, fitted linen trousers, rope sandals",
+  "colors": [
+   [
+    "stripe blue",
+    "#2a5aa8"
+   ],
+   [
+    "smock white",
+    "#f4f4ee"
+   ],
+   [
+    "grill amber",
+    "#e9d744"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long grilling fork and a rack of grilled fish",
+  "work": "cooking",
+  "transform": "",
+  "height_cm": 178,
+  "change": "critic: buys the ugliest fish, no singing"
+ },
+ {
+  "key": "crafting",
+  "skill": "Crafting",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Island outrigger-canoe carver",
+  "heritage": "beach",
+  "skin": "brown",
+  "look": "a Polynesian islander face: long black hair in a top-knot, a thick black beard, warm brown skin, calm dark eyes, a broad soft nose, wide cheekbones",
+  "body_note": "huge warm-brown back and shoulders tattooed with waves",
+  "dress": "southern",
+  "body": "bear",
+  "bulge": "none",
+  "archetype_family": "laid-back",
+  "twist": "canoe carver who works only when the tide is low and has never once hurried a canoe, and none of them has ever leaked",
+  "personality": "calm, easy, patient",
+  "expression": "a calm, contented smile",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "wrapped waist cloth and tattoos",
+  "clothing": "bare-chested, wave tattoos across his back and shoulders, a knee-length patterned waist cloth on a cord, a carved bone pendant, barefoot",
+  "colors": [
+   [
+    "cloth indigo",
+    "#2a3a7a"
+   ],
+   [
+    "tattoo black",
+    "#18181a"
+   ],
+   [
+    "wood koa",
+    "#8a4a24"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a carved stone adze and a half-carved canoe prow",
+  "work": "crafting",
+  "transform": "",
+  "height_cm": 186,
+  "change": "critic: never hurries a canoe; no napping"
+ },
+ {
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Indian-style gold-thread weaver",
+  "heritage": "indian",
+  "skin": "fair",
+  "look": "an Indian-style face: soft black hair to the collar, clean-shaven, fair skin, gentle kohl-lined dark eyes, a fine aquiline nose, a soft smile",
+  "body_note": "fair slender hands and wrists ringed with gold",
+  "dress": "southern",
+  "body": "slender",
+  "bulge": "none",
+  "archetype_family": "innocent sweetheart",
+  "twist": "weaver who weaves the company's battles into one long cloth and cries at the sad parts",
+  "personality": "gentle, earnest, romantic",
+  "expression": "a soft, hopeful smile",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted silk sherwani coat",
+  "clothing": "a fitted knee-length ivory silk sherwani coat buttoned to the throat and embroidered with gold thread, fitted ivory trousers, embroidered slippers",
+  "colors": [
+   [
+    "ivory silk",
+    "#ece0c3"
+   ],
+   [
+    "gold thread",
+    "#d8b040"
+   ],
+   [
+    "embroidery rose",
+    "#c0506a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a hand spindle of gold thread and a bolt of silk",
+  "work": "tailoring",
+  "transform": "",
+  "height_cm": 175,
+  "change": "critic: weaves the company battles into a cloth"
+ },
+ {
+  "key": "survival",
+  "skill": "Survival",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Desert night-walking guide",
+  "heritage": "desert",
+  "skin": "tanned",
+  "look": "a desert face: long black hair under a dark head-cloth, a short black beard, sun-tanned skin, hard narrow dark eyes, a hooked aquiline nose",
+  "body_note": "sun-tanned throat and lean hands",
+  "dress": "northern",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "cool guy",
+  "twist": "desert guide who crosses the dunes by night without a star or a map, and won't say how",
+  "personality": "cool, unhurried, unreadable",
+  "expression": "a cool, appraising look",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "square-shouldered steppe felt cape",
+  "clothing": "a long square-shouldered black shaggy felt cape of the northern steppe over a loose grey shirt, a dark head-cloth, loose grey trousers, felt boots",
+  "colors": [
+   [
+    "cape charcoal",
+    "#3a3c40"
+   ],
+   [
+    "boot felt tan",
+    "#a0866a"
+   ],
+   [
+    "head-cloth slate",
+    "#5a6470"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a water skin, a curved knife and a coil of rope",
+  "work": "survival",
+  "transform": "",
+  "height_cm": 184,
+  "change": "critic: cool guy who walks the dunes by night; no fur lining; critic: square-shouldered steppe felt cape"
+ },
+ {
+  "key": "artistry",
+  "skill": "Artistry",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Mediterranean tragic cittern-poet",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "look": "a Mediterranean face: shoulder-length black curls, a thin black moustache, olive skin, soulful dark eyes, a straight aquiline nose, full lips",
+  "body_note": "olive-skinned throat at the open collar",
+  "dress": "western",
+  "body": "lean",
+  "bulge": "none",
+  "archetype_family": "tsundere",
+  "twist": "poet who insists he only sings for money and weeps at the end of every one of his own songs",
+  "personality": "prickly, proud, secretly sentimental",
+  "expression": "a prickly frown with wet eyes",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted velvet frock coat over a poet's shirt",
+  "clothing": "a fitted wine-red velvet frock coat buttoned close to the waist over a white linen shirt with a soft fall collar, fitted black breeches, soft boots",
+  "colors": [
+   [
+    "coat wine",
+    "#6a1a2a"
+   ],
+   [
+    "shirt white",
+    "#f2f0ea"
+   ],
+   [
+    "cittern honey",
+    "#d09040"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a cittern",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 178,
+  "change": "critic: velvet frock coat and cittern"
+ },
+ {
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Desert caravan merchant-prince",
+  "heritage": "desert",
+  "skin": "fair",
+  "look": "a desert face: oiled black curls, a forked black beard, fair skin, smiling dark eyes, a hooked aquiline nose, heavy rings in his ears",
+  "body_note": "fair round belly and ringed hands",
+  "dress": "southern",
+  "body": "musclegut",
+  "bulge": "none",
+  "archetype_family": "smiling schemer",
+  "twist": "merchant-prince who haggles in four languages at once and lets the buyer pick which one he loses in",
+  "personality": "smooth, jovial, calculating",
+  "expression": "a broad, calculating smile",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "long brocade desert robe and silk cap",
+  "clothing": "a long ruby brocade desert robe over a dark silk vest, a jewelled belt, a tall wrapped silk cap, rings on every finger, curled red slippers",
+  "colors": [
+   [
+    "brocade ruby",
+    "#9b111e"
+   ],
+   [
+    "vest dark",
+    "#3e2a1e"
+   ],
+   [
+    "jewel gold",
+    "#e0b840"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a gold merchant's scale and a fan of contracts",
+  "work": "negotiation",
+  "transform": "",
+  "height_cm": 179,
+  "change": ""
+ },
+ {
+  "key": "leadership",
+  "skill": "Leadership",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Tribal shell-armored war chief",
+  "heritage": "tribal",
+  "skin": "brown",
+  "look": "a tribal face: long black braids, a short black beard, warm brown skin, commanding dark eyes, a broad soft nose, high cheekbones, red paint on the chin",
+  "body_note": "massive warm-brown arms bare beside the shell breastplate",
+  "dress": "southern",
+  "body": "bara",
+  "bulge": "none",
+  "archetype_family": "proud warrior",
+  "twist": "war chief who walks first into every river crossing and last out of every retreat",
+  "personality": "proud, commanding, steady",
+  "expression": "a proud, commanding gaze",
+  "clothing_family": "armored",
+  "clothing_subtype": "polished shell-plate breastplate",
+  "clothing": "a breastplate of overlapping polished shell plates over his chest, a feathered headdress band, a short red loincloth over fitted hide shorts, shell greaves, barefoot",
+  "colors": [
+   [
+    "shell pearl",
+    "#d4ccbd"
+   ],
+   [
+    "feather teal",
+    "#1a7a7a"
+   ],
+   [
+    "loincloth red",
+    "#b02a20"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long carved hardwood war staff hung with feathers",
+  "work": "leadership",
+  "transform": "",
+  "height_cm": 188,
+  "change": ""
+ },
+ {
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Mediterranean press-gang boss",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "look": "a Mediterranean face: a shaved head, a thick black beard, olive skin, cold dark eyes, a broken aquiline nose, a heavy brow",
+  "body_note": "broad olive-skinned chest bare under the iron-scale jerkin",
+  "dress": "orcish",
+  "body": "bara",
+  "bulge": "large",
+  "archetype_family": "heartless sellsword",
+  "twist": "press-gang boss who buys each harbour drunk one last drink before he drags him aboard, and bills the captain for the drink",
+  "personality": "cold, methodical, businesslike",
+  "expression": "a cold, flat stare",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open iron-scale jerkin and tarred rope",
+  "clothing": "a short sleeveless jerkin of black iron scales hanging open over his bare chest, a coil of tarred rope over one shoulder, a red knit sailor's cap, fitted black trousers, iron-toed boots",
+  "colors": [
+   [
+    "scale black",
+    "#202124"
+   ],
+   [
+    "cosh iron",
+    "#5a5e62"
+   ],
+   [
+    "cap red",
+    "#8a2a20"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a short leather-wrapped cosh and a tarred rope with a slipknot",
+  "work": "intimidation",
+  "transform": "",
+  "height_cm": 185,
+  "change": "critic: press-gang boss instead of a finger-breaker; critic 2: buys the drunks a last drink and bills the captain; rope and cosh instead of chain and ledger"
+ },
+ {
+  "key": "lore",
+  "skill": "Lore",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Island star-path wayfinder",
+  "heritage": "beach",
+  "skin": "brown",
+  "look": "a Polynesian islander face: long grey-streaked black hair tied back, a grey beard, warm brown skin, wise dark eyes, a broad soft nose, deep laugh lines",
+  "body_note": "broad warm-brown chest and arms with faded wave tattoos",
+  "dress": "southern",
+  "body": "mature",
+  "bulge": "none",
+  "archetype_family": "daddy",
+  "twist": "wayfinder who crosses the open sea by stars and swells and teaches every recruit one star a night",
+  "personality": "patient, warm, wise",
+  "expression": "a patient, knowing smile",
+  "clothing_family": "uniform, plain",
+  "clothing_subtype": "sailor's sleeveless work smock (workwear)",
+  "clothing": "a sleeveless undyed sailor's work smock over his broad chest, a woven belt, short wrap trousers, a shell necklace, barefoot",
+  "colors": [
+   [
+    "smock undyed",
+    "#ddd0b0"
+   ],
+   [
+    "wave blue",
+    "#1a6275"
+   ],
+   [
+    "shell white",
+    "#f4f0e8"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a stick chart of shells and reeds",
+  "work": "lore",
+  "transform": "",
+  "height_cm": 178,
+  "change": ""
+ },
+ {
+  "key": "smithing",
+  "skill": "Smithing",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Indian-style crucible-steel smith",
+  "heritage": "indian",
+  "skin": "brown",
+  "look": "an Indian-style face: short black hair, a thick black moustache, warm brown skin, intense dark eyes, a broad aquiline nose, a stern mouth",
+  "body_note": "massive warm-brown sweat-sheened chest and arms",
+  "dress": "southern",
+  "body": "bara",
+  "bulge": "none",
+  "archetype_family": "stoic warrior",
+  "twist": "crucible-steel smith who keeps his recipe in his head and forges only one blade each new moon",
+  "personality": "proud, stubborn, chatty about anything but the recipe",
+  "expression": "a fierce, focused stare",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open sleeveless vest and waist cloth",
+  "clothing": "an open sleeveless black cotton vest over his bare chest, a rust-red waist cloth tied over fitted trousers, leather gloves, bare feet",
+  "colors": [
+   [
+    "vest black",
+    "#1a1a1c"
+   ],
+   [
+    "waist rust",
+    "#b7390b"
+   ],
+   [
+    "steel watered",
+    "#8a9aa8"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a forge hammer and a watered-steel blade in tongs",
+  "work": "smithing",
+  "transform": "",
+  "height_cm": 184,
+  "change": "critic: turned down three kings; no arm-wrestling; critic: forges one blade each new moon; critic 2: talkative about anything but the recipe"
+ },
+ {
+  "key": "roguery",
+  "skill": "Roguery",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Desert bazaar breakfast thief",
+  "heritage": "desert",
+  "skin": "fair",
+  "look": "a desert face: messy black curls, light stubble, fair sun-touched skin, bright cheeky dark eyes, a sharp aquiline nose, a cheeky grin",
+  "body_note": "lean fair sun-touched arms",
+  "dress": "southern",
+  "body": "lean",
+  "bulge": "none",
+  "archetype_family": "genki",
+  "twist": "bazaar thief who steals breakfast from the same fruit stall every morning and pays it back every evening",
+  "personality": "cheeky, bouncy, bright",
+  "expression": "a cheeky, bright grin",
+  "clothing_family": "skintight",
+  "clothing_subtype": "skintight sleeveless wrap top and trousers",
+  "clothing": "a skintight sleeveless indigo wrap top, a long red sash knotted at the hip, skintight black trousers, soft cloth shoes, a loose head-cloth round his neck",
+  "colors": [
+   [
+    "wrap indigo",
+    "#2a2a6a"
+   ],
+   [
+    "sash red",
+    "#d03030"
+   ],
+   [
+    "cloth sand",
+    "#e0d0a8"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a curved little knife and a stolen apple",
+  "work": "roguery",
+  "transform": "",
+  "height_cm": 176,
+  "change": ""
+ },
+ {
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Indian-style snake charmer",
+  "heritage": "indian",
+  "skin": "tanned",
+  "look": "an Indian-style face: long black hair in a knot, a long black moustache, sun-tanned skin, mesmerising kohl-lined dark eyes, a strong aquiline nose",
+  "body_note": "sun-tanned chest bare under the open costume jacket",
+  "dress": "southern",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "showman",
+  "twist": "snake charmer who swears his cobra understands every word and lets it vote on the company's next job",
+  "personality": "showy, mysterious, playful",
+  "expression": "a hypnotic, showman's smile",
+  "clothing_family": "costume",
+  "clothing_subtype": "themed costume (snake charmer)",
+  "clothing": "a showman's open crimson costume jacket with mirror-work over his bare chest, a tall wrapped cloth cap, loose striped trousers, curled slippers",
+  "colors": [
+   [
+    "costume crimson",
+    "#c01a30"
+   ],
+   [
+    "mirror silver",
+    "#d0d6dc"
+   ],
+   [
+    "stripe green",
+    "#2a8a4a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a gourd snake-flute and a hooded cobra in a basket",
+  "work": "animal-handling",
+  "transform": "",
+  "height_cm": 182,
+  "change": ""
+ },
+ {
+  "key": "doctor",
+  "skill": "Doctor",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Mediterranean gentle arrow-puller",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "look": "a Mediterranean face: short grey-flecked black curls, a full black beard, olive skin, soft dark eyes, a broad aquiline nose, a gentle mouth",
+  "body_note": "olive-skinned huge arms below the rolled sleeves",
+  "dress": "western",
+  "body": "bear",
+  "bulge": "none",
+  "archetype_family": "gentle giant",
+  "twist": "huge harbour surgeon who draws arrows out with one gentle twist and then brings you soup",
+  "personality": "gentle, slow, soft-spoken",
+  "expression": "a gentle, reassuring smile",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "brocade waistcoat over a rolled-sleeve shirt",
+  "clothing": "a fitted oxblood brocade European waistcoat buttoned over a white linen shirt with the sleeves rolled to the shoulder, a leather satchel strap, fitted dark breeches, boots",
+  "colors": [
+   [
+    "waistcoat oxblood",
+    "#4a0f12"
+   ],
+   [
+    "shirt white",
+    "#f6f6f2"
+   ],
+   [
+    "satchel brown",
+    "#7a4a2a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a pair of arrow forceps and a roll of bandages",
+  "work": "doctor",
+  "transform": "",
+  "height_cm": 186,
+  "change": "critic: arrow-puller in a brocade waistcoat; critic: oxblood waistcoat"
+ },
+ {
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Mediterranean seductive perfumer",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "look": "a Mediterranean face: wavy black hair swept back, a trimmed black beard, olive skin, heavy-lidded dark eyes, a straight aquiline nose, a slow smile",
+  "body_note": "olive-skinned throat at the open collar",
+  "dress": "eastern",
+  "body": "musclegut",
+  "bulge": "none",
+  "archetype_family": "lecher",
+  "twist": "perfumer who brews a love-scent for every customer and swears none of them work on him",
+  "personality": "sensual, teasing, indulgent",
+  "expression": "a slow, teasing smile",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted silk kimono",
+  "clothing": "a fitted lavender silk kimono tied snug with a black obi, fitted black trousers, embroidered slippers, a belt of tiny perfume bottles",
+  "colors": [
+   [
+    "silk lavender",
+    "#c3b1e1"
+   ],
+   [
+    "obi black",
+    "#141416"
+   ],
+   [
+    "perfume amber",
+    "#e09b1a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a cut-glass perfume flask trailing glowing scent",
+  "work": "alchemy",
+  "transform": "",
+  "height_cm": 179,
+  "change": "critic: fitted silk kimono instead of a frog-button jacket"
+ }
+]

@@ -35,7 +35,7 @@ for (const t of files) {
   if (new Set(keys).size !== keys.length) p.push('duplicate keys');
   for (const r of rows) {
     for (const f of FIELDS) if (!(f in r)) p.push(`${r.key}: no field ${f}`);
-    if (/^(northerner|westerner|easterner|southerner)-man$/.test(t) && !('bulge' in r)) p.push(`${r.key}: no field bulge`);
+    if (/^(northerner|westerner|easterner|southerner)-man$/.test(t)) for (const f of t === 'northerner-man' ? ['bulge', 'body_hair'] : ['bulge']) if (!(f in r)) p.push(`${r.key}: no field ${f}`);
     if (/^(northerner|westerner|easterner|southerner)-/.test(t)) for (const f of ['heritage', 'skin', 'look', 'body_note', 'dress']) if (!(f in r)) p.push(`${r.key}: no field ${f}`);
     if (/^(northerner|westerner|easterner|southerner)-/.test(t)) { // the race reads from the words (designer: "the looks / body / somewhere for human also should indicate their skin color / race")
       const HW = { nordic: /nordic|norse|viking|scandinavian/i, slavic: /slavic|russian|slav/i, european: /european/i, roman: /roman|greek|greco/i, japanese: /japanese/i, chinese: /chinese|han/i, korean: /korean/i, desert: /desert|bedouin|arab/i, beach: /island|polynesian|beach|coastal/i, tribal: /tribal|tribe/i, indian: /indian/i, mediterranean: /mediterranean/i }[r.heritage];
@@ -61,6 +61,23 @@ for (const t of files) {
     if (BIG.test((r.gear ?? '').replace(/horse bow|boar spear/ig, ''))) p.push(`${r.key}: gear names a companion or spirit bigger than a tiger? "${(r.gear.match(BIG) ?? [])[0]}"`);
     if (SHOULDER.test((r.gear ?? '').replace(/perch\w* (on|at) (his|her) shoulder|scales? \w+ (across|on|over) (his|her) shoulders/ig, ''))) p.push(`${r.key}: gear carries something on the shoulder (one cell: say what it is, the pose places it)`);
     if (WORN.test(r.clothing ?? '') && !/ragged/i.test(r.clothing_subtype ?? '')) p.push(`${r.key}: clothing reads worn out ("${r.clothing.match(WORN)[0]}"); only a row with clothing_subtype "ragged" wears worn clothes`);
+  }
+  { // body hair (designer: "for non nordic human race, just omit body hair altogether and let the drawer decide. body hair toggle yes/no only for northern humaen")
+    const HW = /\b(chest|body|belly|arm|leg|forearm) hair|\bhairy\b|treasure trail|smooth-chested|hairless/i, human = /^(northerner|westerner|easterner|southerner)-/.test(t);
+    if (q.body_hair) {
+      const c = {};
+      for (const r of rows) {
+        if (!['standard', 'light', 'no'].includes(r.body_hair)) { p.push(`${r.key}: body_hair "${r.body_hair}" must be standard, light or no`); continue; }
+        c[r.body_hair] = (c[r.body_hair] ?? 0) + 1;
+        if (r.body_hair === 'standard' && !['bara', 'musclegut', 'bear', 'mature', 'hunk'].includes(r.body)) p.push(`${r.key}: standard body hair on a ${r.body} man (light or no)`);
+        if (r.body_hair !== 'no' && !/hair|trail|dusting/i.test(r.body_note ?? '')) p.push(`${r.key}: body_hair ${r.body_hair} but body_note does not name it`);
+        if (r.body_hair === 'no' && HW.test([r.look, r.body_note, r.clothing].join(' '))) p.push(`${r.key}: body_hair no but the row names body hair`);
+      }
+      for (const [k, n] of Object.entries(q.body_hair)) if (Math.abs((c[k] ?? 0) - n) > 1) p.push(`body_hair ${k}: ${c[k] ?? 0}, want ${n} (+-1)`);
+    } else if (human) for (const r of rows) {
+      if ('body_hair' in r) p.push(`${r.key}: no body_hair field outside the Northern men`);
+      if (HW.test([r.look, r.body_note, r.clothing].join(' '))) p.push(`${r.key}: names body hair; outside the Northern men leave it out and let the drawer decide`);
+    }
   }
   if (/^(catkin|wolfkin)-man$/.test(t)) { const e = rows.filter(r => r.furry === 'ears').length; if (e > 2) p.push(`${e} ears-only men, max 2`); }
   if (/^(catkin|wolfkin|dragonkin)-man$/.test(t) && rows.some(r => r.body === 'mature')) p.push('no mature kemono');

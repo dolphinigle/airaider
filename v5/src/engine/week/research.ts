@@ -8,11 +8,11 @@
 // - upkeep: the Prestige in use, newest first, with its switch off / on choices.
 
 import { P } from '../params';
-import { BUILDINGS, GOODS, JOBS, NEEDS, NEED_GLYPH, RESEARCH, RESEARCH_NODES, RESOURCE_GLYPH, goodGlyph } from '../data';
+import { BUILDINGS, GOODS, JOBS, type JobDef, NEEDS, NEED_GLYPH, RESEARCH, RESEARCH_NODES, RESOURCE_GLYPH, goodGlyph } from '../data';
 import { BUILDING_NAMES_DATA, RELIC_NAME, type BuildingNames } from '../data/names';
 import { autoNodeReady, boostMods, tileGate } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
-import { activeNodes, activeSlots, materialWp, prestigeFree, shortOf } from '../base/rules';
+import { activeNodes, activeSlots, jobWho, materialWp, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
 import { AUTO_NODE, BEDS_NODE, HOUSING, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from '../base/tree';
 import { isConsumed } from '../base/week';
@@ -528,15 +528,19 @@ function makeTree(s: GameState, name: string): RTree {
 /** Every node of a tree, in order (Build row, steps with their extras, the gold row). */
 export const treeNodes = (t: RTree): RNode[] => [...t.rows.flatMap(r => [...(r.step ? [r.step] : []), ...r.nodes]), ...t.gold];
 
+/** The Job a building's tree names: its skilled worker Job (none for housing, the War Room). */
+export const treeJob = (name: string): JobDef | undefined => JOBS[name]?.find(x => x.kind === 'worker' && x.skill);
 /** The designer, 2026-11-15 ("should tell ... what the skill is, eg. garden tests what"): the Job a building is worked with and its
- *  skill, "Gardener: Nature" ("(thralls only)" where it is); '' for a building with no skilled Job (housing, the War Room). */
+ *  skill, "Gardener: Nature"; '' for a building with no skilled Job. Who can take it is jobWho (D-0842: the tree's head shows it). */
 export function jobLine(name: string): string {
-  const j = JOBS[name]?.find(x => x.kind === 'worker' && x.skill);
-  return j ? `${j.name}: ${j.skill}${j.who === 'thrall' ? ' (thralls only)' : ''}` : '';
+  const j = treeJob(name);
+  return j ? `${j.name}: ${j.skill}` : '';
 }
-/** A research card's line (research-screen.md "Research card wording"): what it opens, makes or serves, then who works it (jobLine). */
+/** A research card's line (research-screen.md "Research card wording"): what it opens, makes or serves, then who works it (jobLine,
+ *  with "(mercs only)" or "(thralls only)" where the Job is closed to one kind, D-0842). */
 export function cardLine(name: string): string {
-  const nm = namesOf(name), need = NEED_OF[name], job = jobLine(name), withJob = (x: string): string => (job ? `${x} · ${job}` : x);
+  const nm = namesOf(name), need = NEED_OF[name], j = treeJob(name), job = j ? `${jobLine(name)}${j.who !== 'any' ? ` (${jobWho(j).text})` : ''}` : '';
+  const withJob = (x: string): string => (job ? `${x} · ${job}` : x);
   if (nm.card) return withJob(nm.card);
   if (need) return withJob(`Opens ${need}`);
   const goods = BUILDINGS[name]?.base.goods ?? [];

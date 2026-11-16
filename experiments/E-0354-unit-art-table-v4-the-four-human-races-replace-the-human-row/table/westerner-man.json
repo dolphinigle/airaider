@@ -1,0 +1,1892 @@
+[
+ {
+  "key": "two-handed-heavy",
+  "skill": "Two-handed heavy",
+  "class": "Melee",
+  "from": "E-0208 human-man/two-handed-heavy",
+  "action": "edit",
+  "name": "European maul giant",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: close-cropped chestnut hair, a short chestnut beard, fair skin, warm hazel eyes, a broad high-bridged nose, deep-set eyes under heavy brows",
+  "body_note": "huge fair-skinned barrel chest and arms",
+  "dress": "orcish",
+  "body": "bear",
+  "bulge": "large",
+  "archetype_family": "gentle giant",
+  "twist": "terrifying doorway-filling bouncer who tucks a blanket over every man he knocks out",
+  "personality": "soft-spoken, tender, slow to anger; fusses over the men he flattens",
+  "expression": "a gentle, shy smile, eyes crinkling warmly",
+  "clothing_family": "revealing",
+  "clothing_subtype": "gambeson laced open under orcish iron",
+  "clothing": "a short sleeveless mustard-yellow quilted gambeson cut at the waist, laced open down to the belly over his huge chest, a spiked iron gorget, iron-grey orc-forged bracers, a wide black leather belt, tight black leather pants, heavy iron-toed boots",
+  "colors": [
+   [
+    "mustard yellow",
+    "#d2b627"
+   ],
+   [
+    "iron grey",
+    "#726c77"
+   ],
+   [
+    "black leather",
+    "#221417"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a massive two-handed iron maul",
+  "work": "intimidation",
+  "transform": "",
+  "height_cm": 189,
+  "change": "moved to Westerner (the old human maul giant): European look; orcish iron for the dress spread; critic: twist: blanket instead of the apology; gambeson cut at the waist so the front stays clear for the bulge"
+ },
+ {
+  "key": "two-handed-graceful",
+  "skill": "Two-handed graceful",
+  "class": "Melee",
+  "from": "E-0208 human-man/two-handed-graceful",
+  "action": "edit",
+  "name": "European zweihander master",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: wavy honey-brown hair tied back, a neat goatee, fair skin, grey eyes, a high-bridged nose, deep-set eyes",
+  "body_note": "broad fair-skinned arms bare to the shoulder",
+  "dress": "western",
+  "body": "hunk",
+  "bulge": "large",
+  "archetype_family": "cool guy",
+  "twist": "fencing-school master who never raises his voice or his pulse",
+  "personality": "calm, precise, dryly amused; takes his wine at the same hour, siege or no siege",
+  "expression": "a cool, faint half-smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "sleeveless arming doublet and hose",
+  "clothing": "a skintight sleeveless crimson silk arming doublet laced up both sides over his broad chest, his big arms bare to black leather vambraces, a black leather two-hander baldric across his back, tight slate-grey hose, tall black boots",
+  "colors": [
+   [
+    "slate grey",
+    "#5d6670"
+   ],
+   [
+    "crimson silk",
+    "#c90a28"
+   ],
+   [
+    "jet black",
+    "#16151a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long flame-bladed zweihander with parrying hooks, held light and high with easy finesse",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 183,
+  "change": "moved to Westerner (the old human zweihander master): European look; arming jacket now skintight for the family counts; critic: personality: dropped correcting your footwork"
+ },
+ {
+  "key": "polearm",
+  "skill": "Polearm",
+  "class": "Melee",
+  "from": "E-0208 human-man/polearm",
+  "action": "edit",
+  "name": "European landsknecht halberdier",
+  "heritage": "european",
+  "skin": "fair, ruddy",
+  "look": "a European face: shaggy auburn hair, a big auburn moustache and stubble, fair ruddy skin, green eyes, a crooked high-bridged nose",
+  "body_note": "massive fair-skinned arms bare from the puffed sleeves",
+  "dress": "western",
+  "body": "bara",
+  "bulge": "none",
+  "archetype_family": "bad boy",
+  "twist": "landsknecht carouser who drinks his pay before the battle and fights hungover",
+  "personality": "rowdy, boozy, brave; cheerful in a brawl",
+  "expression": "a hungover, cocky grin",
+  "clothing_family": "armored",
+  "clothing_subtype": "landsknecht breastplate and paned doublet",
+  "clothing": "an open-face steel helm with a scarlet plume, a steel breastplate fitted over his massive chest, a paned scarlet-and-saffron landsknecht doublet with puffed short sleeves that bare his huge arms, steel tassets, tight striped scarlet-and-saffron hose, broad-toed black boots",
+  "colors": [
+   [
+    "burnished steel",
+    "#a9b0b8"
+   ],
+   [
+    "scarlet",
+    "#c41e2a"
+   ],
+   [
+    "saffron yellow",
+    "#f2b31c"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long steel halberd and a short broad sword at his hip",
+  "work": "cooking",
+  "transform": "",
+  "height_cm": 183,
+  "change": "moved to Westerner (the old human landsknecht): European look"
+ },
+ {
+  "key": "weapon-and-shield",
+  "skill": "Weapon and shield",
+  "class": "Melee",
+  "from": "E-0208 human-man/weapon-and-shield",
+  "action": "edit",
+  "name": "European lion knight",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: short dark-gold hair, clean-shaven, fair skin, steady blue eyes, a high-bridged nose, a square cleft chin",
+  "body_note": "fair-skinned throat and strong jaw above the gorget",
+  "dress": "western",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "stoic warrior",
+  "twist": "duty-bound knight still guarding the king who exiled him",
+  "personality": "stoic, dutiful, quietly kind, still loyal to the king who exiled him",
+  "expression": "a calm, unreadable stare; at most the faintest smile",
+  "clothing_family": "armored",
+  "clothing_subtype": "polished full plate with lion tabard",
+  "clothing": "full plate armor: a polished steel breastplate with gold trim, layered pauldrons, gauntlets and greaves, a navy tabard with a gold lion over the plate, a navy half-cape",
+  "colors": [
+   [
+    "polished steel",
+    "#b8c0c8"
+   ],
+   [
+    "deep navy",
+    "#1f2d55"
+   ],
+   [
+    "gold trim",
+    "#c9a23a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a longsword and a steel heater shield painted with a gold lion",
+  "work": "leadership",
+  "transform": "",
+  "height_cm": 185,
+  "change": "moved to Westerner (the old human knight): European look"
+ },
+ {
+  "key": "dual-wield",
+  "skill": "Dual wield",
+  "class": "Melee",
+  "from": "E-0208 human-man/dual-wield",
+  "action": "edit",
+  "name": "European falchion turncoat",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: long black hair tied at the nape, a black stubble jaw, fair skin, cold blue eyes, a hawkish high-bridged nose, deep-set eyes",
+  "body_note": "broad fair-skinned chest scarred across the ribs",
+  "dress": "orcish",
+  "body": "bara",
+  "bulge": "large",
+  "archetype_family": "bishop cynic",
+  "twist": "loner who sells out the party, then comes back",
+  "personality": "cynical, aloof, a loner who sells out the party, then comes back",
+  "expression": "a sly, sidelong smirk",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "single pauldron and bracers (orcish war-gear)",
+  "clothing": "bare-chested, a single spiked iron pauldron strapped over one shoulder with an orc trophy chain, studded oxblood leather bracers, a moss-green sash knotted at the hip, low-slung oxblood leather breeches, scuffed knee-high boots",
+  "colors": [
+   [
+    "oxblood leather",
+    "#5e1e22"
+   ],
+   [
+    "pewter",
+    "#8c9097"
+   ],
+   [
+    "moss green",
+    "#4f6a2e"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a broad falchion and a long parrying dagger",
+  "work": "survival",
+  "transform": "",
+  "height_cm": 184,
+  "change": "moved to Westerner (the old human turncoat): European look; twin axes became falchion and dagger (the Southern sample has the twin axes)"
+ },
+ {
+  "key": "single-weapon",
+  "skill": "Single weapon",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "European rose duelist",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: wavy chestnut hair to the collar, fair skin, grey-blue eyes, a high-bridged nose, a clean-shaven square jaw",
+  "body_note": "fair-skinned chest bare in the open silk coat",
+  "dress": "eastern",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "casanova",
+  "twist": "European swordsman in a borrowed Korean silk coat who leaves a rose on every rival he spares",
+  "personality": "gallant, flirtatious, unhurried; romantic about everything",
+  "expression": "a warm, knowing smile, one brow raised",
+  "clothing_family": "revealing",
+  "clothing_subtype": "Korean durumagi coat worn open over a bare chest",
+  "clothing": "a flowing slate-blue silk Korean durumagi coat worn open over his bare chest, a pale-gold sash tied high, loose white baji trousers bound at the ankle with pale-gold ties, soft white shoes",
+  "colors": [
+   [
+    "baji white",
+    "#f2f0ea"
+   ],
+   [
+    "coat slate blue",
+    "#5a5aa0"
+   ],
+   [
+    "sash pale gold",
+    "#e6d28a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a slender straight sword with a pale-gold tassel, a red rose tucked in his sash",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 183,
+  "change": "E-0354 sample row (run s2), kept; twist says European, not Latin; critic: white kimono, slate hakama, pale-gold obi (same open-kimono idea as sample s2); critic 2: borrowed Korean durumagi coat and baji trousers instead of a kimono and hakama; name and twist off 'ronin'"
+ },
+ {
+  "key": "unarmed",
+  "skill": "Unarmed",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Roman pankration champion",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Greco-Roman face: short tight dark-chestnut curls, a short dark beard, fair skin, hazel eyes, a straight Greek nose, a heavy brow",
+  "body_note": "broad fair-skinned chest and huge arms",
+  "dress": "western",
+  "body": "bara",
+  "bulge": "large",
+  "archetype_family": "jaded cynic",
+  "twist": "pankration champion who has not lost a bout in ten years and has been bored of winning for nine",
+  "personality": "dry, lazy, merciless; yawns between holds",
+  "expression": "a bored, heavy-lidded look",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "athlete's loincloth and hand thongs",
+  "clothing": "bare-chested, a short white linen loincloth wound tight, leather thongs wound round his hands and forearms, a bronze victor's circlet of laurel leaves, barefoot",
+  "colors": [
+   [
+    "linen white",
+    "#f9f7f2"
+   ],
+   [
+    "thong brown",
+    "#6b4428"
+   ],
+   [
+    "laurel bronze",
+    "#a07a32"
+   ]
+  ],
+  "furry": "none",
+  "gear": "leather-thonged bare fists",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 182,
+  "change": ""
+ },
+ {
+  "key": "beast-form",
+  "skill": "Beast form",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "European gothic gargoyle count",
+  "heritage": "european",
+  "skin": "pale fair",
+  "look": "a European face: long straight black hair, clean-shaven, pale fair skin, cold grey eyes, a high-bridged aquiline nose, deep-set eyes under sharp brows",
+  "body_note": "pale fair-skinned throat above the blackened plate",
+  "dress": "western",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "aloof prince",
+  "twist": "last count of a ruined castle who lets the gargoyle out only when someone is worth the trouble",
+  "personality": "cold, proud, bored; polite to his enemies",
+  "expression": "a cool, disdainful look down his nose",
+  "clothing_family": "armored",
+  "clothing_subtype": "blackened gothic fluted plate",
+  "clothing": "blackened gothic plate with fluted ridges and pointed couters, a high collar of black mail, a long blood-red velvet cape, black greaves",
+  "colors": [
+   [
+    "gothic black",
+    "#202024"
+   ],
+   [
+    "velvet blood",
+    "#4d0a14"
+   ],
+   [
+    "pewter",
+    "#7d8288"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a slim black-hilted longsword",
+  "work": "tailoring",
+  "transform": "a tall winged gargoyle-beast of living grey stone: a lean powerful build in cracked granite hide, great bat-like stone wings, curling ram horns, long black stone talons, eyes glowing cold violet",
+  "height_cm": 186,
+  "change": ""
+ },
+ {
+  "key": "unorthodox-melee",
+  "skill": "Unorthodox",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Roman retiarius net-fighter",
+  "heritage": "roman",
+  "skin": "fair, sun-kissed",
+  "look": "a Greco-Roman face: short honey-brown curls, clean-shaven, fair sun-kissed skin, laughing hazel eyes, a straight Greek nose, a cleft chin",
+  "body_note": "fair sun-kissed chest and shoulders oiled for the arena",
+  "dress": "western",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "lecher",
+  "twist": "arena retiarius who nets the prettiest spectator's handkerchief out of the stands before every bout",
+  "personality": "flirty, quick, showy; blows kisses mid-fight",
+  "expression": "a flirty, sparkling grin",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "gladiator loincloth and arm guard",
+  "clothing": "bare-chested, a bronze shoulder guard on one arm over a quilted linen sleeve, a short white linen loincloth on a wide bronze-studded belt, leather greaves, sandals",
+  "colors": [
+   [
+    "arena bronze",
+    "#b5813a"
+   ],
+   [
+    "net hemp",
+    "#c8b48a"
+   ],
+   [
+    "aegean blue",
+    "#2a6fae"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a weighted fishing net and a long bronze trident",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 181,
+  "change": ""
+ },
+ {
+  "key": "bow",
+  "skill": "Bow",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "European outlaw longbowman",
+  "heritage": "european",
+  "skin": "fair, freckled",
+  "look": "a European face: shaggy auburn hair under a feathered cap, a short auburn beard, fair freckled skin, bright green eyes, a high-bridged nose, a crooked grin",
+  "body_note": "fair freckled forearms bare to the elbow",
+  "dress": "western",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "gentleman",
+  "twist": "outlaw archer who doffs his feathered cap to every lady whose coach he robs",
+  "personality": "gallant, merry, quick-witted; robs the rich with impeccable manners",
+  "expression": "a merry, gallant grin",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted forest jerkin and hose",
+  "clothing": "a fitted forest-green leather jerkin laced over a cream shirt with rolled sleeves, a green feathered cap, a brown leather bracer, tight brown hose, soft knee-high boots",
+  "colors": [
+   [
+    "forest green",
+    "#2f5d34"
+   ],
+   [
+    "shirt cream",
+    "#eadbb0"
+   ],
+   [
+    "cap feather red",
+    "#b8282e"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a tall ash longbow with horn nocks and a quiver of grey-goose arrows",
+  "work": "roguery",
+  "transform": "",
+  "height_cm": 182,
+  "change": ""
+ },
+ {
+  "key": "crossbow",
+  "skill": "Crossbow",
+  "class": "Ranged",
+  "from": "E-0208 human-man/crossbow",
+  "action": "edit",
+  "name": "European ship's marine",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: short black hair under a tarred hat, a black chinstrap beard, fair skin, steel-grey eyes, a high-bridged nose, a heavy jaw",
+  "body_note": "thick fair-skinned neck and broad wrists",
+  "dress": "western",
+  "body": "bara",
+  "bulge": "large",
+  "archetype_family": "stoic warrior",
+  "twist": "ship's marine who stands at the rail through every broadside without a flinch, then quietly throws up once it is over",
+  "personality": "unshakeable, terse, dutiful; seasick between battles and too proud to say so",
+  "expression": "a hard, level stare, jaw clenched",
+  "clothing_family": "military",
+  "clothing_subtype": "naval marine jacket, buttoned (naval)",
+  "clothing": "a short navy marine's jacket buttoned tight across his huge chest, red cuffs, crossed white belts, a black tarred round hat, heavy cuffed leather gauntlets, tight white duck trousers, buckled black shoes",
+  "colors": [
+   [
+    "marine navy",
+    "#1f2c4a"
+   ],
+   [
+    "cross-belt white",
+    "#fbf9f4"
+   ],
+   [
+    "cuff red",
+    "#a32a2a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a heavy steel arbalest with a windlass crank, a bolt case at his hip",
+  "work": "crafting",
+  "transform": "",
+  "height_cm": 189,
+  "change": "moved to Westerner (the old human ship's marine): European look"
+ },
+ {
+  "key": "throwing",
+  "skill": "Throwing",
+  "class": "Ranged",
+  "from": "E-0208 human-man/throwing",
+  "action": "edit",
+  "name": "European gambling-den knife thrower",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: slicked-back black hair, a thin black moustache, fair skin, sharp hazel eyes, a narrow high-bridged nose, deep-set eyes",
+  "body_note": "fair-skinned wrists strapped with knife sheaths",
+  "dress": "eastern",
+  "body": "lean",
+  "bulge": "none",
+  "archetype_family": "bad boy",
+  "twist": "card-sharp who learned his trade in a far-eastern gambling house and settles every debt with knives",
+  "personality": "showy, cocky, a card-sharp who settles debts with knives",
+  "expression": "a showy smirk, one eye narrowed as if aiming",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "Chinese-cut silk jacket with frog buttons",
+  "clothing": "an emerald silk jacket in the Chinese cut with a mandarin collar and black frog buttons, mustard sleeve bands, a flat-crowned black hat, knife sheaths strapped to both forearms, tight black trousers, black cloth shoes",
+  "colors": [
+   [
+    "emerald brocade",
+    "#058a4c"
+   ],
+   [
+    "black",
+    "#1f1a1d"
+   ],
+   [
+    "mustard",
+    "#d6a217"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a black bandolier of throwing knives across his chest, more knives at the hip and boot",
+  "work": "roguery",
+  "transform": "",
+  "height_cm": 179,
+  "change": "moved to Westerner (the old human knife thrower): European look; the gambler's waistcoat became an eastern silk jacket for the dress spread"
+ },
+ {
+  "key": "firearm",
+  "skill": "Firearm",
+  "class": "Ranged",
+  "from": "E-0208 human-man/firearm",
+  "action": "edit",
+  "name": "European desert-deserter musketeer",
+  "heritage": "european",
+  "skin": "fair, sun-browned",
+  "look": "a European face: sweat-curled chestnut hair, heavy stubble, fair sun-browned skin, lazy grey eyes, a high-bridged nose, a lopsided mouth",
+  "body_note": "fair sun-browned chest streaked with powder smoke",
+  "dress": "southern",
+  "body": "hunk",
+  "bulge": "large",
+  "archetype_family": "heartless sellsword",
+  "twist": "deserter who sells his musket to whichever army pays first, and kept none of their coats, only a desert sash",
+  "personality": "smirking, lazy, unflappable, loyal only to his wages",
+  "expression": "a lazy, lopsided smirk",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "shirtless with bandolier and desert sash",
+  "clothing": "bare-chested and powder-blackened, a crossed powder-horn bandolier over his chest, a red desert sash wound flat at the waist, a white desert head-cloth, tight grey breeches, cuffed boots",
+  "colors": [
+   [
+    "powder black",
+    "#373532"
+   ],
+   [
+    "bandolier tan",
+    "#b08a5a"
+   ],
+   [
+    "sash red",
+    "#b8282e"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long flintlock musket with a bayonet, and a brace of pistols in his sash",
+  "work": "negotiation",
+  "transform": "",
+  "height_cm": 181,
+  "change": "moved to Westerner (the old human deserter musketeer): European look; tricorne swapped for a desert head-cloth for the dress spread"
+ },
+ {
+  "key": "unorthodox-ranged",
+  "skill": "Unorthodox",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Roman joke-stamped slinger",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Greco-Roman face: shaggy black curls, a short black beard, fair skin, mischievous hazel eyes, a straight Greek nose, thick brows",
+  "body_note": "broad fair-skinned chest bare to the belly in the slit tunic",
+  "dress": "western",
+  "body": "bara",
+  "bulge": "none",
+  "archetype_family": "showman",
+  "twist": "slinger who stamps a rude joke on every lead bullet and reads it aloud before he lets fly",
+  "personality": "bawdy, loud, a born crowd-pleaser",
+  "expression": "a wide, cheeky grin",
+  "clothing_family": "revealing",
+  "clothing_subtype": "short red tunic slit to the belly",
+  "clothing": "a short sleeveless red wool tunic slit down the front to the belly, belted low with a broad leather belt and a bullet pouch, leather wrist guards, laced sandals",
+  "colors": [
+   [
+    "pouch undyed",
+    "#ddd2b6"
+   ],
+   [
+    "lead grey",
+    "#6a6f74"
+   ],
+   [
+    "tunic red",
+    "#d93b22"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long braided wool sling and a pouch of stamped lead bullets",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 180,
+  "change": "critic: eyes to the Western palette; critic 2: slit red tunic instead of a one-shoulder exomis"
+ },
+ {
+  "key": "fire-magic",
+  "skill": "Fire",
+  "class": "Magic",
+  "from": "E-0208 human-man/fire-magic",
+  "action": "edit",
+  "name": "Roman silk pyromancer",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Greco-Roman face: glossy dark-gold curls, clean-shaven, fair skin, heavy-lidded amber eyes, a straight Greek nose, full lips",
+  "body_note": "fair-skinned chest bare in the gap of the sheer silk",
+  "dress": "catfolk",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "narcissist",
+  "twist": "lazy pretty-boy who won't light a spark unless someone is watching",
+  "personality": "vain, lazy, smug, won't light a spark unless someone is watching",
+  "expression": "a smug, flirty grin, one eyebrow raised",
+  "clothing_family": "revealing",
+  "clothing_subtype": "sheer patterned silk shirt knotted at the waist",
+  "clothing": "a sheer tangerine silk shirt patterned with gold arabesques, worn open and knotted at the waist, his chest bare in the gap, little gold bells on his cuffs, gold rings on every finger, tight oxblood silk trousers, oxblood slippers with gold toes",
+  "colors": [
+   [
+    "tangerine",
+    "#f28c28"
+   ],
+   [
+    "oxblood leather",
+    "#4a0f12"
+   ],
+   [
+    "gold",
+    "#d4a838"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a blackened staff topped with a live ember",
+  "work": "tailoring",
+  "transform": "",
+  "height_cm": 183,
+  "change": "moved to Westerner (the old human pyromancer) with a Roman look; Arabesque silks and bells for the dress spread"
+ },
+ {
+  "key": "frost-magic",
+  "skill": "Frost",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "European winter lord",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: swept-back dark-chestnut hair silvering at the temples, a full chestnut beard streaked with silver, fair skin, kind blue-grey eyes, a high-bridged nose, deep-set eyes",
+  "body_note": "broad fair-skinned throat at the open fur collar",
+  "dress": "northern",
+  "body": "bear",
+  "bulge": "none",
+  "archetype_family": "gentleman",
+  "twist": "winter lord who serves hot tea to the enemies he has just frozen solid, once they thaw",
+  "personality": "courteous, warm, unhurried; terribly polite in a blizzard",
+  "expression": "a courteous, warm smile",
+  "clothing_family": "military",
+  "clothing_subtype": "fur-collared officer's greatcoat (winter)",
+  "clothing": "a long ice-grey officer's greatcoat with a wide white fur collar, silver frogging and silver epaulettes, buttoned to the chest, white gloves, grey breeches, tall black riding boots",
+  "colors": [
+   [
+    "ice grey",
+    "#d5dadf"
+   ],
+   [
+    "frog silver",
+    "#e0e4e8"
+   ],
+   [
+    "boot black",
+    "#1c1d22"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a silver-capped walking cane trailing frost, and a steaming silver teapot",
+  "work": "cooking",
+  "transform": "",
+  "height_cm": 188,
+  "change": ""
+ },
+ {
+  "key": "lightning-magic",
+  "skill": "Lightning",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "European storm-painted warrior",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: long wild auburn hair, a short auburn beard, fair skin, fierce green eyes, a high-bridged nose, deep-set eyes",
+  "body_note": "broad fair-skinned arms painted with white lightning stripes",
+  "dress": "wolfkin",
+  "body": "bara",
+  "bulge": "none",
+  "archetype_family": "wild barbarian",
+  "twist": "lowland lord's son raised by a hill tribe, who eats with his hands at the high table and calls the lightning by its tribal name",
+  "personality": "fierce, joyful, uncouth; runs toward thunder",
+  "expression": "a fierce, joyful shout",
+  "clothing_family": "armored",
+  "clothing_subtype": "painted boiled-leather cuirass with fur mantle",
+  "clothing": "a boiled-leather cuirass painted with white lightning bolts, a grey wolf-fur mantle strung with bone beads, studded leather bracers, fitted dark leather trousers, fur-wrapped boots",
+  "colors": [
+   [
+    "cuirass brown",
+    "#7a4e2c"
+   ],
+   [
+    "bolt white",
+    "#f0f0f0"
+   ],
+   [
+    "bead teal",
+    "#247676"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a bone-handled war club crackling with blue lightning",
+  "work": "smithing",
+  "transform": "",
+  "height_cm": 185,
+  "change": "critic: wild barbarian raised by a hill tribe"
+ },
+ {
+  "key": "dark-magic",
+  "skill": "Dark",
+  "class": "Magic",
+  "from": "E-0208 human-man/dark-magic",
+  "action": "edit",
+  "name": "European shadow prince",
+  "heritage": "european",
+  "skin": "pale fair",
+  "look": "a European face: slicked raven-black hair, a trimmed black goatee, pale fair skin, half-lidded emerald eyes, a high-bridged nose, sharp cheekbones",
+  "body_note": "pale fair-skinned chest at the straining laces",
+  "dress": "western",
+  "body": "bara",
+  "bulge": "large",
+  "archetype_family": "sadistic villain",
+  "twist": "sadistic prince whose affection comes as cruelty",
+  "personality": "cruel, imperious, possessive, shows his affection as cruelty",
+  "expression": "a cruel, amused smirk, eyes half-lidded",
+  "clothing_family": "skintight",
+  "clothing_subtype": "velvet doublet and hose",
+  "clothing": "a skintight black-and-emerald velvet doublet laced up the front, the laces straining over his huge chest, skintight black velvet hose, an open emerald royal mantle trimmed with ermine thrown back off his shoulders, black boots with silver buckles",
+  "colors": [
+   [
+    "black velvet",
+    "#12111b"
+   ],
+   [
+    "emerald",
+    "#008051"
+   ],
+   [
+    "ermine white",
+    "#f2efe8"
+   ]
+  ],
+  "furry": "none",
+  "gear": "black shadow tendrils coiling from his ringed hand",
+  "work": "intimidation",
+  "transform": "",
+  "height_cm": 186,
+  "change": "moved to Westerner (the old human shadow prince): European look"
+ },
+ {
+  "key": "elemental-magic",
+  "skill": "Elemental",
+  "class": "Magic",
+  "from": "E-0208 human-man/elemental-magic",
+  "action": "edit",
+  "name": "Roman four-roots philosopher-mage",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Greco-Roman face: thick dark-chestnut hair to the jaw, a full curly chestnut beard, fair skin, intense grey eyes, a straight Greek nose, a broad forehead",
+  "body_note": "broad fair-skinned arms bare from the sleeveless tunic",
+  "dress": "dragonkin",
+  "body": "bara",
+  "bulge": "none",
+  "archetype_family": "hot-blooded hero",
+  "twist": "hothead philosopher who teaches that the world is four roots, and proves it by throwing all four at once",
+  "personality": "loud, impatient, fearless; burns hot and forgives fast",
+  "expression": "a fierce, eager grin, brows knit",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted sleeveless old-empire silk tunic",
+  "clothing": "a fitted knee-length sleeveless tunic of sky-blue old-empire silk, scale-patterned in gold thread, a wide bronze belt hung with four elemental charms, bronze armlets, tight dark trousers, wrapped boots",
+  "colors": [
+   [
+    "silk sky blue",
+    "#7ab8e8"
+   ],
+   [
+    "scale gold",
+    "#d4a83a"
+   ],
+   [
+    "belt bronze",
+    "#8c6a2e"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a quarterstaff capped with four stones, fire, ice, stone and lightning swirling round it at once",
+  "work": "alchemy",
+  "transform": "",
+  "height_cm": 187,
+  "change": "moved to Westerner (the old human four-winds magus) with a Greco-Roman look; old-empire silk and gold trim for the dress spread; critic: single-colour crimson old-empire tunic; critic: eyes to the Western palette; critic: recoloured to sky-blue silk"
+ },
+ {
+  "key": "blood-magic",
+  "skill": "Blood",
+  "class": "Magic",
+  "from": "E-0208 human-man/blood-magic",
+  "action": "edit",
+  "name": "European blood rake",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: tousled black curls, a rakish thin moustache, fair skin, hungry blue eyes, a high-bridged nose, a dimpled chin",
+  "body_note": "fair-skinned throat and palms crossed with thin red scars",
+  "dress": "catfolk",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "lecher",
+  "twist": "shameless blood-mage rake who ogles every barmaid, bets the camp he'll wake in a new tent each night of the march, and seals the wager with a cut palm and a wink",
+  "personality": "bawdy, decadent, shameless; brags about his conquests over the fire and takes every bet on the next one",
+  "expression": "a slow, hungry smirk, eyes roaming, one brow raised",
+  "clothing_family": "skintight",
+  "clothing_subtype": "tight leathers with a patterned silk sash",
+  "clothing": "a skintight ivory leather doublet laced open at the throat, a patterned oxblood silk sash knotted at the hip, a fine silver chain slung at the other hip, skintight black leather breeches, a silver chalice hooked to his belt",
+  "colors": [
+   [
+    "ivory leather",
+    "#fff9df"
+   ],
+   [
+    "oxblood",
+    "#561822"
+   ],
+   [
+    "black",
+    "#0b1315"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a slim silver bloodletting knife, ribbons of his own blood whipping into crimson blades in the air",
+  "work": "roguery",
+  "transform": "",
+  "height_cm": 181,
+  "change": "moved to Westerner (the old human blood rake): European look; Arabesque sash and bells for the dress spread; critic: bells removed"
+ },
+ {
+  "key": "unorthodox-magic",
+  "skill": "Unorthodox",
+  "class": "Magic",
+  "from": "E-0208 human-man/unorthodox-magic",
+  "action": "edit",
+  "name": "European tattoo warlock",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a shaved head, a short black beard, fair skin, mocking grey eyes, a broken high-bridged nose, deep-set eyes",
+  "body_note": "broad fair-skinned arms and abs covered in living ink tattoos",
+  "dress": "orcish",
+  "body": "bara",
+  "bulge": "large",
+  "archetype_family": "bad boy",
+  "twist": "ex-convict whose prison tattoos crawl off his skin and fight for him",
+  "personality": "cocky, dangerous, wry; loyal once you have earned it",
+  "expression": "a cocky, challenging grin",
+  "clothing_family": "revealing",
+  "clothing_subtype": "cropped orcish mail shirt over tattooed abs",
+  "clothing": "a cropped sleeveless orc-forged mail shirt cut off above his tattooed abs, iron-studded orc bracers, a heavy iron belt buckle shaped like a tusked skull, a broken iron manacle on one wrist, tight grey canvas trousers, heavy black boots",
+  "colors": [
+   [
+    "ink black",
+    "#101014"
+   ],
+   [
+    "tattoo teal",
+    "#1e8a8a"
+   ],
+   [
+    "rust iron",
+    "#8a4a2a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "ink magic: black tattoo serpents and blades peeling off his arms and lashing out",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 186,
+  "change": "moved to Westerner (the old human tattoo warlock): European look; orcish trophy iron for the dress spread; critic: cropped orcish mail shirt instead of an open vest"
+ },
+ {
+  "key": "fae",
+  "skill": "Fae",
+  "class": "Spirit",
+  "from": "E-0208 human-man/fae",
+  "action": "edit",
+  "name": "European changeling courtier",
+  "heritage": "european",
+  "skin": "pale fair",
+  "look": "a European face: long wavy chestnut hair threaded with white hawthorn flowers, clean-shaven, pale fair skin, dreamy green eyes, a fine high-bridged nose",
+  "body_note": "pale fair-skinned hands and throat",
+  "dress": "elven",
+  "body": "lean",
+  "bulge": "none",
+  "archetype_family": "smiling schemer",
+  "twist": "traded his shadow to a fae queen and wears her glamour like a new cologne",
+  "personality": "silky, playful, slippery; never quite says yes",
+  "expression": "a dreamy, knowing smile",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "long elven silk coat with silver moths",
+  "clothing": "a long lilac elven silk coat worked with silver moths, closed from throat to waist, a cravat of silver lace, fitted moss-green trousers, soft grey boots, a ring of tiny white hawthorn flowers in his hair",
+  "colors": [
+   [
+    "trouser moss",
+    "#3f5a2e"
+   ],
+   [
+    "silver lace",
+    "#d0d4d8"
+   ],
+   [
+    "coat lilac",
+    "#b49ad0"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a hawthorn wand, silver moths and will-o'-wisps of fae glamour drifting round him",
+  "work": "negotiation",
+  "transform": "",
+  "height_cm": 178,
+  "change": "moved to Westerner (the old human changeling courtier): European look; the frock coat became elven silk for the dress spread; critic 2: lilac coat with silver moths, moss only on the trousers"
+ },
+ {
+  "key": "holy",
+  "skill": "Holy",
+  "class": "Spirit",
+  "from": "E-0208 human-man/holy",
+  "action": "edit",
+  "name": "Roman bronze-cuirass healer",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Greco-Roman face: short dark curls, a short neat beard, fair skin, soft hazel eyes, a straight Greek nose, a broad kind mouth",
+  "body_note": "thick fair-skinned forearms bare below the banded steel",
+  "dress": "western",
+  "body": "bara",
+  "bulge": "none",
+  "archetype_family": "nice guy",
+  "twist": "soft-spoken healer who wins every arm-wrestling bout in camp",
+  "personality": "gentle, soft-spoken, humble, kind, wins every arm-wrestling bout in camp",
+  "expression": "a soft, kind smile",
+  "clothing_family": "armored",
+  "clothing_subtype": "banded steel cuirass over a tunic",
+  "clothing": "a Roman cuirass of banded steel plates over a short white tunic, a sky-blue scarf knotted at the throat, a short sky-blue cloak pinned at one shoulder, a leather arm guard, hobnailed sandals",
+  "colors": [
+   [
+    "banded steel",
+    "#8a96a2"
+   ],
+   [
+    "tunic white",
+    "#f4f2ec"
+   ],
+   [
+    "cloak sky blue",
+    "#6aa6d8"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a bronze sun-headed mace and a round white shield painted with a gold sun, radiant light pouring from both",
+  "work": "doctor",
+  "transform": "",
+  "height_cm": 182,
+  "change": "moved to Westerner (the old human healer) with a Greco-Roman look; the cassock became a cuirass and chiton; critic: banded steel cuirass instead of a bronze muscle cuirass; critic: eyes to the Western palette"
+ },
+ {
+  "key": "spirit-nature",
+  "skill": "Nature",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "European hare-haunted hedge druid",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: long tangled dark-chestnut hair, a scruffy chestnut beard, fair skin, guilty grey-green eyes, a high-bridged nose, deep-set eyes",
+  "body_note": "fair-skinned forearms tattooed with oak leaves",
+  "dress": "elven",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "bishop cynic",
+  "twist": "hedge druid who sold his grove to a lumber baron and now travels with the spirit hare that will never forgive him",
+  "personality": "bitter, sardonic, quietly ashamed; sneers at every cause",
+  "expression": "a sour, sideways sneer",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "deep-hooded elven mantle over a high-collared jerkin",
+  "clothing": "a long sage-green elven mantle with a deep hood and an oak-leaf silver brooch, over a fitted high-collared tawny jerkin, fitted moss-brown trousers, soft boots",
+  "colors": [
+   [
+    "leafweave sage",
+    "#8ea68a"
+   ],
+   [
+    "hare tawny",
+    "#b07e46"
+   ],
+   [
+    "moss cloak",
+    "#3e4f2a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a crooked yew staff, a pale glowing spirit hare at his heel, glaring at him",
+  "work": "nature",
+  "transform": "",
+  "height_cm": 184,
+  "change": "; critic 2: name to hare-haunted"
+ },
+ {
+  "key": "faith",
+  "skill": "Faith",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Roman eternal-flame keeper",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Greco-Roman face: short dark-gold curls, clean-shaven, fair skin, earnest blue eyes, a straight Greek nose, a strong chin",
+  "body_note": "broad fair-skinned shoulder and half his chest bare under the draped toga",
+  "dress": "western",
+  "body": "bara",
+  "bulge": "none",
+  "archetype_family": "earnest rookie",
+  "twist": "keeper of an old order's flame who carries it in a bronze lamp and lights every camp fire from it",
+  "personality": "earnest, devoted, anxious; checks the flame every hour",
+  "expression": "an earnest, determined look",
+  "clothing_family": "revealing",
+  "clothing_subtype": "toga drape over one shoulder",
+  "clothing": "a white wool toga draped over one shoulder and baring half his chest, a saffron border, a leather belt, laced sandals",
+  "colors": [
+   [
+    "toga white",
+    "#f4f1ea"
+   ],
+   [
+    "border saffron",
+    "#e0a020"
+   ],
+   [
+    "lamp bronze",
+    "#9f7934"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a bronze oil lamp with an undying flame, and a short bronze-bound staff",
+  "work": "lore",
+  "transform": "",
+  "height_cm": 184,
+  "change": "critic: no late-sworn joiner; critic: lights every camp fire from the flame"
+ },
+ {
+  "key": "draconic",
+  "skill": "Draconic",
+  "class": "Spirit",
+  "from": "E-0208 human-man/draconic",
+  "action": "edit",
+  "name": "Roman dragon-blood prince",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Greco-Roman face: short black curls, clean-shaven, fair skin, cool green eyes, a straight Greek nose, a proud chin",
+  "body_note": "fair-skinned chest tattooed with a green dragon",
+  "dress": "dragonkin",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "aloof prince",
+  "twist": "disinherited prince whose family's dragon pact skipped his elder brother and chose him",
+  "personality": "proud, cool, regal; contemptuous of anyone who bows",
+  "expression": "a cool, superior look down his nose",
+  "clothing_family": "military",
+  "clothing_subtype": "old-empire officer's coat open over a tattooed chest",
+  "clothing": "an open crimson old-empire officer's coat with gold scale-pattern epaulettes over his bare chest, tattooed with a green dragon that flares alive when he fights, a gold torc, tight black leather breeches, black boots",
+  "colors": [
+   [
+    "dragon green",
+    "#2e7a4a"
+   ],
+   [
+    "torc bronze",
+    "#a8783c"
+   ],
+   [
+    "mantle crimson",
+    "#8e1a2a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a longsword; the dragon tattoo on his chest tears free as a living green dragon spirit the size of a hound, coiling round his sword arm",
+  "work": "leadership",
+  "transform": "",
+  "height_cm": 185,
+  "change": "moved to Westerner (the old human dragon-blood prince) with a Greco-Roman look; mantle became an old-empire officer's coat for the military count"
+ },
+ {
+  "key": "animal-companion",
+  "skill": "Animal companion",
+  "class": "Spirit",
+  "from": "E-0208 human-man/animal-companion",
+  "action": "edit",
+  "name": "European kennelmaster",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: short honey-brown hair, a full honey-brown beard, fair skin, steady grey eyes, a broad high-bridged nose, deep-set eyes",
+  "body_note": "broad fair-skinned hands and thick wrists",
+  "dress": "wolfkin",
+  "body": "bear",
+  "bulge": "none",
+  "archetype_family": "loyal retainer",
+  "twist": "kennelmaster who swore himself to the captain over a drunken card game and treats the oath as holy",
+  "personality": "earnest, steady, fiercely loyal; takes a drunken oath dead seriously",
+  "expression": "a steady, watchful look",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "wolf-fur huntsman's coat with bone toggles",
+  "clothing": "a closed buff leather huntsman's coat to mid-thigh with a wolf-fur collar and bone toggles, a bead-strung brass hunting horn, fitted brown breeches, tall brown boots",
+  "colors": [
+   [
+    "buff leather",
+    "#b89668"
+   ],
+   [
+    "hunter green",
+    "#2f5232"
+   ],
+   [
+    "horn ivory",
+    "#e6dcc2"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a coiled leather leash on his belt, and a big brown war-hound companion in a moss-green studded collar at his side",
+  "work": "animal-handling",
+  "transform": "",
+  "height_cm": 184,
+  "change": "moved to Westerner (the old human houndmaster) as a bear-built kennelmaster: European look; wolf fur and bone toggles for the dress spread; critic: eyes to the Western palette"
+ },
+ {
+  "key": "unorthodox-spirit",
+  "skill": "Unorthodox",
+  "class": "Spirit",
+  "from": "E-0208 human-man/unorthodox-spirit",
+  "action": "edit",
+  "name": "European bone-casting gravedigger",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: lank black hair, a grey-black stubble jaw, fair skin, tired grey eyes, a long high-bridged nose, deep-set eyes",
+  "body_note": "broad fair-skinned shoulders and round belly",
+  "dress": "western",
+  "body": "musclegut",
+  "bulge": "large",
+  "archetype_family": "jaded cynic",
+  "twist": "gravedigger who casts his grandfather's knucklebones and takes bets from the dead on who is next",
+  "personality": "dry, deadpan, morbidly funny, unafraid of the dead",
+  "expression": "a tired, deadpan half-frown",
+  "clothing_family": "uniform, plain",
+  "clothing_subtype": "short gravedigger's jerkin (workwear)",
+  "clothing": "a sleeveless grey canvas gravedigger's jerkin cut short at the waist and laced over his broad chest and round belly, a rope belt, tight earth-brown trousers, muddy boots",
+  "colors": [
+   [
+    "grave black",
+    "#1f1d24"
+   ],
+   [
+    "earth brown",
+    "#6b5236"
+   ],
+   [
+    "candle yellow",
+    "#e8c45a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a grave spade and a fistful of ancestor knucklebones cast in the air, pale ghost hands rising where they land",
+  "work": "mining",
+  "transform": "",
+  "height_cm": 179,
+  "change": "moved to Westerner (the old human gravedigger): European look; critic: short jerkin instead of a long smock (bulge large); critic: eyes to the Western palette"
+ },
+ {
+  "key": "nature",
+  "skill": "Nature",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Roman vineyard keeper",
+  "heritage": "roman",
+  "skin": "fair, sun-kissed",
+  "look": "a Greco-Roman face: tousled chestnut curls crowned with vine leaves, a short curly beard, fair sun-kissed skin, warm hazel eyes, a straight Greek nose, laughing lines",
+  "body_note": "fair sun-kissed forearms stained with grape juice",
+  "dress": "southern",
+  "body": "musclegut",
+  "bulge": "none",
+  "archetype_family": "daddy",
+  "twist": "vintner who names every vine after a friend and calls the whole company to the harvest like his own sons",
+  "personality": "warm, easy, fatherly; always offering a cup",
+  "expression": "a warm, wine-flushed smile",
+  "clothing_family": "uniform, plain",
+  "clothing_subtype": "coastal linen vineyard smock (workwear)",
+  "clothing": "a loose sleeveless coastal linen smock belted with a cord over his round belly, rolled linen trousers, rope sandals, a vine-leaf crown",
+  "colors": [
+   [
+    "linen sand",
+    "#e2d4b0"
+   ],
+   [
+    "grape purple",
+    "#5e2a6a"
+   ],
+   [
+    "vine green",
+    "#6b8a32"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a curved pruning knife and a basket of dark grapes",
+  "work": "nature",
+  "transform": "",
+  "height_cm": 180,
+  "change": "critic: calls the company to the harvest; no pouring; critic: eyes to the Western palette"
+ },
+ {
+  "key": "athletics",
+  "skill": "Athletics",
+  "class": "Work",
+  "from": "E-0208 human-man/athletics",
+  "action": "edit",
+  "name": "European caber-tossing logger",
+  "heritage": "european",
+  "skin": "fair, ruddy",
+  "look": "a European face: a mane of auburn hair, a short auburn beard, fair ruddy skin, sunny blue eyes, a high-bridged nose, a broad grin",
+  "body_note": "fair ruddy sweat-sheened chest and abs",
+  "dress": "western",
+  "body": "bara",
+  "bulge": "none",
+  "archetype_family": "golden himbo",
+  "twist": "sunny lunk who enters every village's caber toss and gives the prize ham to the loser",
+  "personality": "sunny, simple, cheerful, generous",
+  "expression": "a sweaty, confident grin",
+  "clothing_family": "revealing",
+  "clothing_subtype": "belted plaid over a bare chest",
+  "clothing": "a belted red tartan great-kilt worn low on the hips with one end thrown back, leaving his chest and abs bare, a black leather sporran, cream wool hose, laced brogues",
+  "colors": [
+   [
+    "red tartan",
+    "#d31064"
+   ],
+   [
+    "black",
+    "#201f16"
+   ],
+   [
+    "cream",
+    "#f8cec3"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a pine caber",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 186,
+  "change": "moved to Westerner (the old human logger) as a bara: European look"
+ },
+ {
+  "key": "mining",
+  "skill": "Mining",
+  "class": "Work",
+  "from": "E-0208 human-man/mining",
+  "action": "edit",
+  "name": "European mine blaster",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: short black hair, a thick black moustache, fair skin smudged with coal, warm blue eyes, a broad high-bridged nose",
+  "body_note": "fair-skinned round belly where the undershirt rides up",
+  "dress": "northern",
+  "body": "musclegut",
+  "bulge": "none",
+  "archetype_family": "daddy",
+  "twist": "black-powder blaster who lights every fuse himself so none of his crew has to, and counts them all out of the tunnel first",
+  "personality": "warm, bossy, fatherly; a soft spot for cats",
+  "expression": "an easy, warm grin",
+  "clothing_family": "revealing",
+  "clothing_subtype": "sheepskin vest over a riding-up undershirt",
+  "clothing": "an open sheepskin vest over a sweat-dark sleeveless linen shirt riding up over his round belly, fitted brown wool work trousers with leather knee patches, a wide belt, an orange neckerchief, heavy work boots",
+  "colors": [
+   [
+    "grimy grey",
+    "#6e6c68"
+   ],
+   [
+    "wool brown",
+    "#8a6a44"
+   ],
+   [
+    "lantern orange",
+    "#f2701e"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a coil of fuse cord, a small powder keg and a hanging lantern on his belt",
+  "work": "mining",
+  "transform": "",
+  "height_cm": 183,
+  "change": "moved to Westerner (the old human mine foreman): European look; northern sheepskin vest for the dress spread; critic: powder blaster, no overalls; critic: eyes to the Western palette"
+ },
+ {
+  "key": "cooking",
+  "skill": "Cooking",
+  "class": "Work",
+  "from": "E-0208 human-man/cooking",
+  "action": "edit",
+  "name": "European mess-sergeant cook",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a grey-streaked brown crew cut, heavy jowls and stubble, fair skin, flat grey eyes, a broad high-bridged nose",
+  "body_note": "thick fair-skinned forearms below rolled sleeves",
+  "dress": "western",
+  "body": "musclegut",
+  "bulge": "none",
+  "archetype_family": "jaded cynic",
+  "twist": "deadpan grump who rates every meal he serves out of ten and never gives above a six",
+  "personality": "deadpan, grumpy, jaded; secretly proud of his stew",
+  "expression": "a flat, deadpan scowl",
+  "clothing_family": "uniform, body-hugging",
+  "clothing_subtype": "mess-sergeant tunic and forage cap",
+  "clothing": "a tight sleeveless grey wool mess-sergeant's tunic laced at the sides over his broad chest and round belly, a brass regimental badge, a brick-red armband, a long canvas apron tied low, a soft grey forage cap, slate trousers, heavy black boots",
+  "colors": [
+   [
+    "mess grey",
+    "#80838a"
+   ],
+   [
+    "apron canvas",
+    "#c8b896"
+   ],
+   [
+    "brick red",
+    "#a5402d"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a heavy meat cleaver and a long iron ladle",
+  "work": "cooking",
+  "transform": "",
+  "height_cm": 183,
+  "change": "moved to Westerner (the old human army cook): European look"
+ },
+ {
+  "key": "crafting",
+  "skill": "Crafting",
+  "class": "Work",
+  "from": "E-0208 human-man/crafting",
+  "action": "edit",
+  "name": "European siege artificer",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: messy dark-gold hair held back by a leather band, a short beard, fair skin, bright hazel eyes, a high-bridged nose, a cocky mouth",
+  "body_note": "thick fair-skinned forearms below rolled sleeves",
+  "dress": "western",
+  "body": "musclegut",
+  "bulge": "none",
+  "archetype_family": "genius scientist",
+  "twist": "cocky artificer who builds siege toys",
+  "personality": "cocky, brilliant, restless, builds siege toys for fun",
+  "expression": "a cocky, lopsided grin",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted work tunic and tool harness",
+  "clothing": "a snug tan canvas work tunic hugging his thick chest and round belly, the sleeves rolled over thick forearms, a leather tool harness crossed over his chest, a brass-buckled belt hung with tools at the sides, tight teal canvas trousers, heavy work boots",
+  "colors": [
+   [
+    "canvas tan",
+    "#b89b6e"
+   ],
+   [
+    "brass",
+    "#b5913f"
+   ],
+   [
+    "teal",
+    "#2c7a7b"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a half-built brass siege-engine model and a heavy engineer's hammer",
+  "work": "crafting",
+  "transform": "",
+  "height_cm": 183,
+  "change": "moved to Westerner (the old human artificer): European look; critic: leather band instead of brass goggles"
+ },
+ {
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "class": "Work",
+  "from": "E-0208 human-man/tailoring",
+  "action": "edit",
+  "name": "European silk-haori couturier",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: sleek black hair parted sharp, a pencil moustache, fair skin, catty hazel eyes, a narrow high-bridged nose",
+  "body_note": "fair-skinned sternum bare in the unlaced shirt",
+  "dress": "eastern",
+  "body": "slender",
+  "bulge": "none",
+  "archetype_family": "jaded cynic",
+  "twist": "couturier who dressed three kings for their coronations and buried two of them in the same coats",
+  "personality": "fastidious, dry, unimpressed by crowns",
+  "expression": "a catty, appraising look down his nose",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted silk haori over a sheer shirt",
+  "clothing": "a fitted charcoal silk haori coat embroidered with cornflower-blue waves, worn open over a sheer ivory silk shirt unlaced to the sternum, tight ivory trousers, tall polished black boots",
+  "colors": [
+   [
+    "haori charcoal",
+    "#2a2a2e"
+   ],
+   [
+    "silk ivory",
+    "#e8dcc0"
+   ],
+   [
+    "wave cornflower",
+    "#4a8ab0"
+   ]
+  ],
+  "furry": "none",
+  "gear": "long tailor's shears, a tape measure and a pincushion strapped to his wrist",
+  "work": "tailoring",
+  "transform": "",
+  "height_cm": 178,
+  "change": "moved to Westerner (the old human couturier): European look; the tailcoat became an eastern haori, a fashion choice; critic: jaded cynic who dressed and buried kings; critic 2: charcoal haori with cornflower waves, ivory shirt and trousers"
+ },
+ {
+  "key": "survival",
+  "skill": "Survival",
+  "class": "Work",
+  "from": "E-0208 human-man/survival",
+  "action": "edit",
+  "name": "European woodsman guide",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: shaggy dark-brown hair, a rough black-brown beard, fair skin, wary grey eyes, a crooked high-bridged nose",
+  "body_note": "fair-skinned scarred chest under the laced shirt",
+  "dress": "northern",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "bishop cynic",
+  "twist": "woodsman who charges travellers to lead them out of the forest he got them lost in",
+  "personality": "terse, wry, mercenary; always leads you out, eventually",
+  "expression": "a terse, wary squint",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "laced shirt and fur mantle",
+  "clothing": "a grey fur mantle over his shoulders, a fitted lichen-olive linen shirt laced to the throat and tight across his scarred chest, black leather suspenders, tight black leather pants, fur-wrapped boots",
+  "colors": [
+   [
+    "fur grey",
+    "#898784"
+   ],
+   [
+    "lichen olive",
+    "#5c5f3a"
+   ],
+   [
+    "black leather",
+    "#18181a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a hatchet and a rolled bedroll",
+  "work": "survival",
+  "transform": "",
+  "height_cm": 183,
+  "change": "moved to Westerner (the old human woodsman): European look"
+ },
+ {
+  "key": "artistry",
+  "skill": "Artistry",
+  "class": "Work",
+  "from": "E-0208 human-man/artistry",
+  "action": "edit",
+  "name": "European troupe ringmaster",
+  "heritage": "european",
+  "skin": "fair, ruddy",
+  "look": "a European face: curled auburn hair, huge waxed auburn moustaches, fair ruddy skin, twinkling green eyes, a big high-bridged nose",
+  "body_note": "broad fair ruddy chest in the low-cut waistcoat",
+  "dress": "western",
+  "body": "bear",
+  "bulge": "large",
+  "archetype_family": "showman",
+  "twist": "boisterous ringmaster who sells tickets to the company's battles",
+  "personality": "boisterous, booming, larger than life, sells tickets to the company's battles",
+  "expression": "a huge booming grin, eyes twinkling",
+  "clothing_family": "costume",
+  "clothing_subtype": "themed costume (ringmaster)",
+  "clothing": "a wide-brimmed magenta cavalier hat with a big gold plume, a magenta ringmaster's tailcoat with gold frogging and long tails, worn open over a black waistcoat unbuttoned low over his broad chest, short tight black breeches buckled at the knee, tall polished black boots",
+  "colors": [
+   [
+    "magenta",
+    "#d22b5f"
+   ],
+   [
+    "gold",
+    "#d4a54e"
+   ],
+   [
+    "black",
+    "#12141d"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long ringmaster's whip",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 189,
+  "change": "moved to Westerner (the old human troupe master): European look"
+ },
+ {
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "class": "Work",
+  "from": "E-0208 human-man/negotiation",
+  "action": "edit",
+  "name": "European dowry matchmaker",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: silvering black hair, a pointed salt-and-pepper beard, fair skin, smiling grey eyes, a long high-bridged nose, deep-set eyes",
+  "body_note": "fair-skinned ringed hands",
+  "dress": "dragonkin",
+  "body": "mature",
+  "bulge": "none",
+  "archetype_family": "smiling schemer",
+  "twist": "smiling matchmaker who settles every feud by marrying somebody off, and takes a cut of every dowry",
+  "personality": "smooth, smiling, patient, calculating; always has a cousin in mind",
+  "expression": "a smooth, predatory smile that never reaches his eyes",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "old-empire gold-brocade gown",
+  "clothing": "a long burgundy gown of old-empire gold brocade woven with scale patterns, wide hanging sleeves, a gold ritual collar of office, black hose, pointed black shoes",
+  "colors": [
+   [
+    "burgundy",
+    "#49111c"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ],
+   [
+    "black",
+    "#151317"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a gold-cornered ledger of eligible names and a stiletto hidden in his sleeve",
+  "work": "negotiation",
+  "transform": "",
+  "height_cm": 176,
+  "change": "moved to Westerner (the old human matchmaker): European look; the houppelande became old-empire brocade for the dress spread; critic: eyes to the Western palette"
+ },
+ {
+  "key": "leadership",
+  "skill": "Leadership",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Roman legion legate",
+  "heritage": "roman",
+  "skin": "fair, weathered",
+  "look": "a Greco-Roman face: cropped iron-grey hair, clean-shaven, fair weathered skin, crinkled grey eyes, a strong Roman nose, a square jaw",
+  "body_note": "thick fair weathered arms bare below the cuirass",
+  "dress": "western",
+  "body": "mature",
+  "bulge": "none",
+  "archetype_family": "daddy",
+  "twist": "legate who roars the charge and has walked every mile of every march beside his men, refusing a horse",
+  "personality": "jovial, commanding, fatherly; roars the charge",
+  "expression": "a roaring, jovial grin",
+  "clothing_family": "armored",
+  "clothing_subtype": "muscle cuirass and red general's cloak",
+  "clothing": "a polished steel muscle cuirass with a red sash tied round the waist, a long red general's cloak, leather pteruges at the shoulders, steel greaves, laced sandals",
+  "colors": [
+   [
+    "cuirass steel",
+    "#9dafc4"
+   ],
+   [
+    "legate red",
+    "#a01c2a"
+   ],
+   [
+    "sash white",
+    "#f2f2ee"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a short gladius and a staff topped with a bronze eagle",
+  "work": "leadership",
+  "transform": "",
+  "height_cm": 180,
+  "change": "the old human general (daddy) as a Roman legate; armored for the family counts; critic: walks every march beside his men; critic: eyes to the Western palette"
+ },
+ {
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "class": "Work",
+  "from": "E-0208 human-man/intimidation",
+  "action": "edit",
+  "name": "European chain bruiser",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a shaved head, a heavy black stubble jaw, fair skin, calm grey eyes, a broken high-bridged nose, deep-set eyes",
+  "body_note": "fair-skinned tattooed chest and abs",
+  "dress": "western",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "gentle giant",
+  "twist": "tattooed enforcer who tends a rose garden between beatings",
+  "personality": "calm, quiet, gentle, tends a rose garden between beatings",
+  "expression": "a calm, quiet stare",
+  "clothing_family": "military",
+  "clothing_subtype": "ragged",
+  "clothing": "a black regimental coat with the sleeves torn off, hanging open over his tattooed chest and abs, tarnished brass epaulettes, a blood-red sash, tight black leather pants, iron-studded black boots",
+  "colors": [
+   [
+    "regiment black",
+    "#16141a"
+   ],
+   [
+    "bruise plum",
+    "#5a2a4a"
+   ],
+   [
+    "tarnished brass",
+    "#9a7a3a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "brass knuckles and a heavy iron chain",
+  "work": "intimidation",
+  "transform": "",
+  "height_cm": 184,
+  "change": "moved to Westerner (the old human chain bruiser): European look; still the table's one ragged outfit"
+ },
+ {
+  "key": "lore",
+  "skill": "Lore",
+  "class": "Work",
+  "from": "E-0208 human-man/lore",
+  "action": "edit",
+  "name": "Roman library giant",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Greco-Roman face: short thick black curls, a full short black beard, fair skin, soft green eyes, a straight Greek nose, a broad forehead",
+  "body_note": "huge fair-skinned arms straining the sleeves",
+  "dress": "western",
+  "body": "bara",
+  "bulge": "none",
+  "archetype_family": "gentle giant",
+  "twist": "shy bookish giant who goes quiet when asked to read aloud, then reads like thunder",
+  "personality": "shy, gentle, bookish; a voice like thunder once he starts",
+  "expression": "a soft, reserved half-smile",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted scholar's waistcoat",
+  "clothing": "a fitted ink-stained navy waistcoat buttoned tight over his huge chest, a parchment-cream shirt laced to the throat with the sleeves straining over his huge arms, tight walnut-brown breeches, soft brown boots",
+  "colors": [
+   [
+    "ink navy",
+    "#1f2a44"
+   ],
+   [
+    "parchment",
+    "#e8dcc0"
+   ],
+   [
+    "walnut brown",
+    "#5a3d28"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a huge iron-bound tome on a chain",
+  "work": "lore",
+  "transform": "",
+  "height_cm": 188,
+  "change": "moved to Westerner (the old human archivist) with a Greco-Roman look; critic: eyes to the Western palette"
+ },
+ {
+  "key": "smithing",
+  "skill": "Smithing",
+  "class": "Work",
+  "from": "E-0208 human-man/smithing",
+  "action": "edit",
+  "name": "Roman bronze-smith",
+  "heritage": "roman",
+  "skin": "fair, ruddy",
+  "look": "a Greco-Roman face: short sooty dark curls, a full curly dark beard, fair ruddy skin, proud hazel eyes, a straight Greek nose, a heavy brow",
+  "body_note": "fair ruddy sweat-sheened chest and huge arms",
+  "dress": "western",
+  "body": "bear",
+  "bulge": "none",
+  "archetype_family": "craftsman",
+  "twist": "bronze-smith who casts every customer's face on the pommel, flattering or not",
+  "personality": "cocky, loud, proud; brags at the anvil",
+  "expression": "a sweaty, proud grin",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "smith's apron",
+  "clothing": "a heavy olive leather smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, black work trousers, heavy black boots",
+  "colors": [
+   [
+    "olive leather",
+    "#6a7b2e"
+   ],
+   [
+    "ember orange",
+    "#ff7a20"
+   ],
+   [
+    "black",
+    "#141214"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a forge hammer and tongs holding an ember-orange bronze bar",
+  "work": "smithing",
+  "transform": "",
+  "height_cm": 182,
+  "change": "moved to Westerner (the old human blacksmith) as a bear-built Greco-Roman bronze-smith; critic: casts faces on pommels, no singing; critic: eyes to the Western palette"
+ },
+ {
+  "key": "roguery",
+  "skill": "Roguery",
+  "class": "Work",
+  "from": "E-0208 human-man/roguery",
+  "action": "edit",
+  "name": "European tower-climbing burglar",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: swept-back dark-gold hair, a neat moustache, fair skin, amused blue eyes, a fine high-bridged nose, a cleft chin",
+  "body_note": "fair-skinned throat at the laced collar",
+  "dress": "western",
+  "body": "hunk",
+  "bulge": "none",
+  "archetype_family": "casanova",
+  "twist": "burglar who breaks into the same countess's tower every week and leaves with nothing but her laughter",
+  "personality": "suave, courteous, playful; never takes a thing from a lady",
+  "expression": "a suave, knowing half-smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "thief's leathers and silk scarf",
+  "clothing": "skintight oxblood thief's leathers laced at the collar, a cornflower-blue silk scarf wound at his throat, a silver-buckled belt of lockpick pouches, skintight black leather pants, soft black boots",
+  "colors": [
+   [
+    "leather oxblood",
+    "#5a1418"
+   ],
+   [
+    "scarf cornflower",
+    "#6488d8"
+   ],
+   [
+    "buckle silver",
+    "#c0c6d0"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a silver-hilted dagger, a roll of lockpicks and a sealed love letter",
+  "work": "roguery",
+  "transform": "",
+  "height_cm": 180,
+  "change": "moved to Westerner (the old human gentleman thief): European look; critic: casanova burglar in oxblood leathers; critic: cornflower scarf"
+ },
+ {
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "class": "Work",
+  "from": "E-0208 human-man/animal-handling",
+  "action": "edit",
+  "name": "Roman circus stable hand",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Greco-Roman face: short sandy-brown curls, a short beard, fair skin, eager blue eyes, a straight Greek nose, a broad smile",
+  "body_note": "huge fair-skinned arms bare from the short mail sleeves",
+  "dress": "western",
+  "body": "bara",
+  "bulge": "none",
+  "archetype_family": "earnest rookie",
+  "twist": "thirty-year-old circus stable hand who still dreams of driving a chariot in the big race",
+  "personality": "eager, earnest, hardworking; a grown man who still dreams of the big race",
+  "expression": "a big eager grin",
+  "clothing_family": "armored",
+  "clothing_subtype": "hand-me-down mail shirt over a short tunic",
+  "clothing": "a hand-me-down short-sleeved mail shirt a size too small over his huge chest, a short barn-red tunic beneath, saddle-brown leather breeches, scuffed saddle-brown riding boots",
+  "colors": [
+   [
+    "buckskin tan",
+    "#cba77e"
+   ],
+   [
+    "saddle brown",
+    "#6e4426"
+   ],
+   [
+    "barn red",
+    "#9a2f24"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a coiled set of chariot reins and a long driver's whip",
+  "work": "animal-handling",
+  "transform": "",
+  "height_cm": 183,
+  "change": "moved to Westerner (the old human stable hand) with a Greco-Roman look; the quilted skirt over the front dropped, mail for the armored count; critic: eyes to the Western palette"
+ },
+ {
+  "key": "doctor",
+  "skill": "Doctor",
+  "class": "Work",
+  "from": "E-0208 human-man/doctor",
+  "action": "edit",
+  "name": "Roman field surgeon",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Greco-Roman face: short grey-flecked chestnut hair, a trimmed grey-flecked beard, fair skin, calm grey eyes, a straight Greek nose, a gentle mouth",
+  "body_note": "fair-skinned forearms below rolled sleeves",
+  "dress": "western",
+  "body": "mature",
+  "bulge": "none",
+  "archetype_family": "daddy",
+  "twist": "worrywart surgeon who fusses over every scratch",
+  "personality": "calm, caring, a worrywart who fusses over every scratch",
+  "expression": "a calm, reassuring smile",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "surgeon's chiton-gown and cap",
+  "clothing": "a closed knee-length linen surgeon's gown belted at the waist, the sleeves rolled up over his forearms, a sage-green apron, a soft linen cap, a satchel strap across his chest, fitted sage-green trousers, polished brown boots",
+  "colors": [
+   [
+    "white",
+    "#f4f4f0"
+   ],
+   [
+    "sage green",
+    "#7ab57a"
+   ],
+   [
+    "linen brown",
+    "#8a6a4a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a leather satchel of bandages and a bronze scalpel",
+  "work": "doctor",
+  "transform": "",
+  "height_cm": 180,
+  "change": "moved to Westerner (the old human field surgeon) with a Greco-Roman look; critic: eyes to the Western palette"
+ },
+ {
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "class": "Work",
+  "from": "E-0208 human-man/alchemy",
+  "action": "edit",
+  "name": "European reckless alchemist",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: wild singed dark-gold hair, a scruffy beard, fair skin, gleeful blue eyes, a high-bridged nose, soot on one cheek",
+  "body_note": "broad fair-skinned chest and round belly",
+  "dress": "western",
+  "body": "musclegut",
+  "bulge": "none",
+  "archetype_family": "genius scientist",
+  "twist": "reckless genius who tests every brew on himself first",
+  "personality": "reckless, brilliant, cheerful, tests every brew on himself first",
+  "expression": "a wild, gleeful grin",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "vial harness",
+  "clothing": "bare-chested, a leather vial harness crossed over his broad chest and round belly and hung with glowing green and purple vials, long black leather gloves to the elbow, short brown breeches to the knee, heavy buckled boots",
+  "colors": [
+   [
+    "potion green",
+    "#4fd16a"
+   ],
+   [
+    "vial purple",
+    "#8a3fbf"
+   ],
+   [
+    "leather brown",
+    "#6b4428"
+   ]
+  ],
+  "furry": "none",
+  "gear": "glowing potion flasks and a smoking brass flask",
+  "work": "alchemy",
+  "transform": "",
+  "height_cm": 179,
+  "change": "moved to Westerner (the old human alchemist): European look"
+ }
+]

@@ -1,0 +1,1847 @@
+[
+ {
+  "key": "two-handed-heavy",
+  "skill": "Two-handed heavy",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Japanese kanabo sukeban",
+  "heritage": "japanese",
+  "skin": "fair",
+  "look": "a Japanese face: sharp narrow single-lidded dark eyes, a small straight nose, a long oval face with a pointed chin, black hair bleached gold at the ends in a high ponytail, fair skin",
+  "body_note": "fair bare midriff and shoulders under the open coat",
+  "dress": "eastern",
+  "body": "curvy",
+  "archetype_family": "delinquent",
+  "twist": "sukeban boss who settles every turf quarrel with one swing of her iron club, then buys the loser noodles",
+  "personality": "brash, territorial, loyal to her own; talks tough and pays every debt twice",
+  "expression": "a lazy, challenging smirk, chin tilted up",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "sarashi and open festival coat",
+  "clothing": "a long purple festival happi coat worn open with the sleeves rolled, a white sarashi wrap bound over her chest, a bare toned midriff, low-slung baggy black trousers with a red cord belt, tall wooden geta",
+  "colors": [
+   [
+    "bruise purple",
+    "#5d2a6e"
+   ],
+   [
+    "sarashi white",
+    "#e8e2d2"
+   ],
+   [
+    "cord red",
+    "#ae2328"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a huge iron-studded kanabo club as tall as she is",
+  "work": "intimidation",
+  "transform": "",
+  "height_cm": 167,
+  "change": "new easterner row for Two-handed heavy (Melee)"
+ },
+ {
+  "key": "two-handed-graceful",
+  "skill": "Two-handed graceful",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Chinese miaodao swordswoman",
+  "heritage": "chinese",
+  "skin": "fair",
+  "look": "a Chinese face: upswept phoenix eyes, willow-leaf brows, high cheekbones, a small full mouth, black hair in a high bun pinned with a jade hairpin, fair skin",
+  "body_note": "fair bare arm and the side of her thigh through the slit",
+  "dress": "eastern",
+  "body": "slender",
+  "archetype_family": "kuudere",
+  "twist": "wandering wuxia swordswoman who answers every challenge with one stroke and the word \"next\"",
+  "personality": "cool, terse, unreadable; drinks alone and pays for everyone",
+  "expression": "a cool, distant look, lips closed",
+  "clothing_family": "revealing",
+  "clothing_subtype": "one-sleeved wuxia robe slit to the hip",
+  "clothing": "a fitted celadon wuxia robe with one sleeve left bare, cinched with a wide black sash, slit to the hip on one side over fitted black trousers, cloth-wrapped black boots, a long red tassel at her belt",
+  "colors": [
+   [
+    "celadon",
+    "#9cc8b0"
+   ],
+   [
+    "ink black",
+    "#16181c"
+   ],
+   [
+    "tassel red",
+    "#d43245"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long two-handed miaodao: a slender willow-leaf sabre with a long grip and a red tassel",
+  "work": "survival",
+  "transform": "",
+  "height_cm": 168,
+  "change": "new easterner row for Two-handed graceful (Melee)"
+ },
+ {
+  "key": "polearm",
+  "skill": "Polearm",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Chinese red-tassel spear acrobat",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "look": "a Chinese face: long upturned almond eyes, a straight narrow nose, a heart-shaped face, glossy black hair in two coiled buns, light tan skin",
+  "body_note": "light tan bare arms and the curve of her waist",
+  "dress": "eastern",
+  "body": "slender",
+  "archetype_family": "genki",
+  "twist": "opera-troupe acrobat who somersaults over the shield wall and lands every time in the same flourish",
+  "personality": "bright, tireless, bubbly; turns every drill into a show",
+  "expression": "a big open-mouthed grin, eyes sparkling",
+  "clothing_family": "skintight",
+  "clothing_subtype": "opera acrobat fitted tunic and trousers",
+  "clothing": "a fitted sleeveless martial tunic of sky-blue silk embroidered with white cloud scrolls, side-slit to the hip, skin-tight white trousers, a wide orange waist sash, soft white cloth shoes",
+  "colors": [
+   [
+    "opera sky",
+    "#5fa7e0"
+   ],
+   [
+    "cloud white",
+    "#f3f1ea"
+   ],
+   [
+    "sash orange",
+    "#f07a1a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long spear with a red horsehair tassel below the blade",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 163,
+  "change": "new easterner row for Polearm (Melee)"
+ },
+ {
+  "key": "weapon-and-shield",
+  "skill": "Weapon and shield",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Chinese tiger-shield sergeant",
+  "heritage": "chinese",
+  "skin": "fair",
+  "look": "a Chinese face: long narrow phoenix eyes, straight dark brows, a broad smooth forehead, a small nose, black hair in a tight topknot under a red headband, fair skin",
+  "body_note": "fair skin of the forearms and open collar",
+  "dress": "eastern",
+  "body": "curvy",
+  "archetype_family": "earnest hard worker",
+  "twist": "garrison sergeant who drills the shield line every dawn and sews the recruits' torn sleeves every night",
+  "personality": "diligent, strict with herself, warm with others; never late, never sloppy",
+  "expression": "a determined, earnest frown",
+  "clothing_family": "military",
+  "clothing_subtype": "padded garrison coat",
+  "clothing": "a fitted crimson padded garrison coat with brass studs, wrapped and belted tight at the waist with a black sash, the sleeves rolled to the elbow, short fitted trousers, black cloth boots, a red headband",
+  "colors": [
+   [
+    "garrison crimson",
+    "#9e1f2a"
+   ],
+   [
+    "brass stud",
+    "#c29a48"
+   ],
+   [
+    "tiger orange",
+    "#e8862a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a broad dao sabre and a round rattan shield painted with a snarling tiger face",
+  "work": "tailoring",
+  "transform": "",
+  "height_cm": 165,
+  "change": "new easterner row for Weapon and shield (Melee)"
+ },
+ {
+  "key": "dual-wield",
+  "skill": "Dual wield",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Japanese twin-kodachi kunoichi",
+  "heritage": "japanese",
+  "skin": "fair",
+  "look": "a Japanese face: large dark double-lidded eyes, a small straight nose, a soft oval face, a smirking mouth, long straight black hair in a high ponytail with a violet streak, fair skin",
+  "body_note": "fair bare thighs and shoulders",
+  "dress": "eastern",
+  "body": "slender",
+  "archetype_family": "trickster",
+  "twist": "kunoichi who wears a different camp follower's face every week and lets the captain guess which one is her",
+  "personality": "playful, sly, light on her feet; never fights fair, never fights long",
+  "expression": "a sly, sidelong smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "sleeveless ninja bodysuit and short kimono",
+  "clothing": "a skin-tight sleeveless charcoal ninja bodysuit, a short violet kimono jacket tied over it with a red obi and cut high on the thighs, black thigh wraps, a long violet scarf, split-toe tabi",
+  "colors": [
+   [
+    "charcoal",
+    "#2e2f33"
+   ],
+   [
+    "kunoichi violet",
+    "#7a3fb0"
+   ],
+   [
+    "obi red",
+    "#c41e3a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "twin kodachi short swords",
+  "work": "roguery",
+  "transform": "",
+  "height_cm": 163,
+  "change": "new easterner row for Dual wield (Melee); critic: paper-crane calling card repeats her own thousand-crane vow-keeper (Faith) and the calling-card thieves (orc tusk charm, elf note)"
+ },
+ {
+  "key": "single-weapon",
+  "skill": "Single weapon",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Korean geommu sword dancer",
+  "heritage": "korean",
+  "skin": "fair",
+  "look": "a Korean face: soft single-lidded eyes with a gentle upward tilt, straight feathered brows, a small nose, a smooth V-shaped jaw, glossy black hair in a low chignon with a long binyeo pin, clear porcelain-fair skin",
+  "body_note": "porcelain-fair bare shoulders and collarbones",
+  "dress": "eastern",
+  "body": "slender",
+  "archetype_family": "idol / diva",
+  "twist": "famous court sword dancer who fills a hall just to watch her draw, and fills a field the same way",
+  "personality": "gracious, poised, a little vain; lives for the moment the crowd goes silent",
+  "expression": "a serene, practised stage smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "off-shoulder dancer hanbok",
+  "clothing": "a short off-shoulder jade-green jeogori jacket tied with a long red ribbon over a fitted bodice, a full high-waisted plum-pink chima skirt with a thigh-high slit, a long trailing hair ribbon, soft embroidered dance shoes",
+  "colors": [
+   [
+    "jade jeogori",
+    "#3a9e7a"
+   ],
+   [
+    "plum pink",
+    "#b8487a"
+   ],
+   [
+    "ribbon red",
+    "#c8202e"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a single long sword with a ribboned hilt",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 166,
+  "change": "new easterner row for Single weapon (Melee)"
+ },
+ {
+  "key": "unarmed",
+  "skill": "Unarmed",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Chinese drunken-fist boxer",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "look": "a Chinese face: long sleepy phoenix eyes, soft arched brows, a small upturned nose, a full lower lip, long dark-brown hair in a loose braid, light tan skin flushed at the cheeks",
+  "body_note": "light tan bare midriff and arms, flushed at the throat",
+  "dress": "eastern",
+  "body": "curvy",
+  "archetype_family": "lazy / laid-back",
+  "twist": "drunken-fist boxer who sways like a reed, hiccups, and puts down three men without spilling her gourd",
+  "personality": "idle, cheerful, never in a hurry; the drunker she looks the more dangerous she is",
+  "expression": "a hazy, flushed smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "loose martial tunic over a breast-band",
+  "clothing": "a loose sleeveless ochre martial tunic hanging open over a black silk breast-band, a bare midriff, a wine-red sash, loose black trousers bound at the ankle, black cloth shoes",
+  "colors": [
+   [
+    "wine gourd ochre",
+    "#987434"
+   ],
+   [
+    "black silk",
+    "#1a1818"
+   ],
+   [
+    "wine red",
+    "#7e1f2e"
+   ]
+  ],
+  "furry": "none",
+  "gear": "bare hands and a wine gourd on a cord",
+  "work": "cooking",
+  "transform": "",
+  "height_cm": 164,
+  "change": "new easterner row for Unarmed (Melee)"
+ },
+ {
+  "key": "beast-form",
+  "skill": "Beast form",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Japanese fox-cursed noblewoman",
+  "heritage": "japanese",
+  "skin": "fair",
+  "look": "a Japanese face: long narrow eyes with red liner flicked at the corners, a small straight nose, a pointed chin, a sly mouth, long straight black hair with a white streak, fair skin",
+  "body_note": "fair bare shoulders and a long bare thigh",
+  "dress": "eastern",
+  "body": "voluptuous",
+  "archetype_family": "smug tease",
+  "twist": "noblewoman with a fox curse in her blood who lets her tails out only to win an argument",
+  "personality": "teasing, vain, playful; delights in making men stammer",
+  "expression": "a sly, smug fox smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "kimono worn off both shoulders",
+  "clothing": "a white silk kimono printed with red maple leaves worn off both shoulders, a wide black obi tied high under her bust, the skirt parting at the thigh, tall black lacquered okobo sandals",
+  "colors": [
+   [
+    "fox white",
+    "#f2ece2"
+   ],
+   [
+    "maple red",
+    "#e50c07"
+   ],
+   [
+    "obi black",
+    "#3b363f"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a folding fan and bare hands",
+  "work": "negotiation",
+  "transform": "a great white nine-tailed fox: a sleek long body, a thick white ruff, red markings around the eyes, black claws, nine fanned tails tipped with pale blue fox-fire",
+  "height_cm": 165,
+  "change": "new easterner row for Beast form (Melee)"
+ },
+ {
+  "key": "unorthodox-melee",
+  "skill": "Unorthodox",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Japanese iron-fan geisha",
+  "heritage": "japanese",
+  "skin": "fair",
+  "look": "a Japanese face: gentle downturned double-lidded eyes, a small nose, a soft round chin, a red-painted lower lip, glossy black hair in a high lacquered updo with tortoiseshell pins, fair skin",
+  "body_note": "fair skin of the long nape and bare collarbones",
+  "dress": "eastern",
+  "body": "slender",
+  "archetype_family": "sweetheart",
+  "twist": "yamato nadeshiko geisha who pours tea with perfect grace and breaks wrists just as politely with her iron fan",
+  "personality": "gentle, modest, attentive; steel under silk when her people are threatened",
+  "expression": "a soft, modest smile, eyes lowered",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted silk kimono with a wide obi",
+  "clothing": "a fitted lilac silk kimono with a wisteria pattern, the collar dipped low at the nape, tied tight with a wide gold brocade obi, a plum under-collar, white tabi and black lacquered zori",
+  "colors": [
+   [
+    "wisteria lilac",
+    "#b9a0d8"
+   ],
+   [
+    "obi gold",
+    "#d6b45a"
+   ],
+   [
+    "plum",
+    "#5a2048"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a heavy iron war fan with steel ribs",
+  "work": "cooking",
+  "transform": "",
+  "height_cm": 162,
+  "change": "new easterner row for Unorthodox (Melee)"
+ },
+ {
+  "key": "bow",
+  "skill": "Bow",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Korean gakgung sharpshooter",
+  "heritage": "korean",
+  "skin": "fair",
+  "look": "a Korean face: calm single-lidded eyes, straight dark brows, a small straight nose, a slim V-shaped jaw, straight black hair cut in a long sleek bob, clear fair skin",
+  "body_note": "clear fair skin of the bare arms and neck",
+  "dress": "elven",
+  "body": "slender",
+  "archetype_family": "dandere",
+  "twist": "quiet sharpshooter who borrowed an elven ranger's tunic years ago and still has not found the nerve to give it back",
+  "personality": "shy, soft-spoken, steady-handed; talks to her bow more than to people",
+  "expression": "a shy, faint smile, eyes lowered",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "elven ranger tunic",
+  "clothing": "a fitted sleeveless moss-and-silver elven ranger tunic falling to mid-thigh, embroidered with silver leaves and cinched with a slim leaf-clasp belt, fitted grey leggings, soft knee boots, a silver archer's ring on her thumb",
+  "colors": [
+   [
+    "elven moss",
+    "#5d6b2e"
+   ],
+   [
+    "leaf silver",
+    "#c8ccd2"
+   ],
+   [
+    "horn black",
+    "#26221e"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a short, deeply recurved horn gakgung bow and long bamboo arrows",
+  "work": "crafting",
+  "transform": "",
+  "height_cm": 166,
+  "change": "new easterner row for Bow (Ranged)"
+ },
+ {
+  "key": "crossbow",
+  "skill": "Crossbow",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Chinese sleeve-crossbow courtesan",
+  "heritage": "chinese",
+  "skin": "fair",
+  "look": "a Chinese face: long upswept phoenix eyes lined in red, sharply drawn willow brows, high cheekbones, red lips, black hair in a sleek side chignon with a gold hairpin, fair skin",
+  "body_note": "fair bare arms and one long thigh through the slit",
+  "dress": "eastern",
+  "body": "voluptuous",
+  "archetype_family": "femme fatale",
+  "twist": "courtesan hired three times to kill the captain, who keeps each fee and stays for the tea instead",
+  "personality": "silken, patient, merciless; listens to everything and forgets nothing",
+  "expression": "a cool, red-lipped smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "high-slit qipao",
+  "clothing": "a skin-tight sleeveless black silk qipao embroidered with gold peonies, a high collar with frog buttons, slit to the hip on both sides, long detached gold-trimmed black sleeves, black heeled slippers",
+  "colors": [
+   [
+    "qipao black",
+    "#0d0b0e"
+   ],
+   [
+    "peony gold",
+    "#c99a3a"
+   ],
+   [
+    "jade green",
+    "#1f5c47"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a small repeating sleeve crossbow hidden in each long sleeve",
+  "work": "negotiation",
+  "transform": "",
+  "height_cm": 168,
+  "change": "new easterner row for Crossbow (Ranged); critic: courtesan-spy who kills while serving: the same hook as the catkin chain-sickle courtesan"
+ },
+ {
+  "key": "throwing",
+  "skill": "Throwing",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Korean knife dancer",
+  "heritage": "korean",
+  "skin": "fair",
+  "look": "a Korean face: long single-lidded eyes with a teasing tilt, straight feathered brows, a small nose, full lips, a slim jaw, long straight black hair loose to the waist, clear fair skin",
+  "body_note": "clear fair bare midriff, arms and hips",
+  "dress": "southern",
+  "body": "slender",
+  "archetype_family": "mysterious",
+  "twist": "wandering knife dancer who came north with a southern caravan, never says where she learned, and wears one knife she never throws",
+  "personality": "quiet, watchful, elegant; answers questions with a spinning blade",
+  "expression": "a faint, unreadable smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "bell bolero over a low-draped sari",
+  "clothing": "a cropped azure velvet bolero hung with tiny silver bells over a short crimson silk sari blouse, a bare midriff, a crimson silk sari draped low on her hips and pinned at one shoulder, slit up one thigh, silver anklets on bare feet",
+  "colors": [
+   [
+    "sari crimson",
+    "#9b111e"
+   ],
+   [
+    "bolero azure",
+    "#2a7fd4"
+   ],
+   [
+    "bell silver",
+    "#b8c0c8"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a bandolier of slim throwing knives",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 170,
+  "change": "new row (the reviewed E-0354 sample); critic: turquoise coin-bra dancer silks and sheer trousers: the elf saber dancer's outfit and colors; and a second smug knife-throwing showgirl beside the catkin circus star on this key"
+ },
+ {
+  "key": "firearm",
+  "skill": "Firearm",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Japanese tanegashima gunner",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "look": "a Japanese face: narrow single-lidded dark eyes, straight heavy brows, a short straight nose, a firm small mouth, black hair cropped at the jaw with a long side lock, light tan skin",
+  "body_note": "light tan bare arms and thighs between the lacquer plates",
+  "dress": "eastern",
+  "body": "curvy",
+  "archetype_family": "kuudere",
+  "twist": "gunner of a mercenary matchlock band who counts her shots in a calm voice and has never needed eleven",
+  "personality": "cool, methodical, unflappable; smokes a long pipe between volleys",
+  "expression": "a calm, expressionless stare down the barrel",
+  "clothing_family": "armored",
+  "clothing_subtype": "lacquered ashigaru cuirass",
+  "clothing": "a vermilion-lacquered ashigaru cuirass laced with dark blue cord over a short dark-blue kimono cut at mid-thigh, lacquered shoulder plates, bare arms with dark-blue wrist guards, lacquered shin guards, straw sandals, a flat conical jingasa hat",
+  "colors": [
+   [
+    "vermilion lacquer",
+    "#d6452a"
+   ],
+   [
+    "cord blue",
+    "#1d2e5e"
+   ],
+   [
+    "matchcord tan",
+    "#b08a5a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long tanegashima matchlock gun with a smouldering match cord",
+  "work": "smithing",
+  "transform": "",
+  "height_cm": 165,
+  "change": "new easterner row for Firearm (Ranged)"
+ },
+ {
+  "key": "unorthodox-ranged",
+  "skill": "Unorthodox",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Chinese meteor-hammer performer",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "look": "a Chinese face: bright upturned almond eyes, thick level brows, a short nose, a wide confident mouth, black hair in two high buns with red ribbons, light tan skin",
+  "body_note": "light tan bare midriff, arms and thighs",
+  "dress": "eastern",
+  "body": "athletic",
+  "archetype_family": "chuunibyou",
+  "twist": "street performer who swears she is the lost heir of a wuxia sect that never existed, and keeps spotting its secret signs in the enemy ranks",
+  "personality": "dramatic, earnest, showy; narrates her own legend aloud",
+  "expression": "a dramatic, fierce pose-face",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "silk bra top and wrap shorts",
+  "clothing": "a red silk bra top with gold frog buttons, a bare toned midriff, short black silk wrap shorts with a long red sash, gold-embroidered arm guards, black cloth shoes",
+  "colors": [
+   [
+    "performer red",
+    "#eb534f"
+   ],
+   [
+    "frog-button gold",
+    "#e6c35a"
+   ],
+   [
+    "silk black",
+    "#141214"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a meteor hammer: two iron weights on a long rope",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 163,
+  "change": "new easterner row for Unorthodox (Ranged); critic: gives every swing a grand name: the same hook as the dragonkin storm sorceress (\"a grand name for every bolt\") and two human chuunibyou alchemists"
+ },
+ {
+  "key": "fire-magic",
+  "skill": "Fire",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Korean fire-festival witch",
+  "heritage": "korean",
+  "skin": "fair",
+  "look": "a Korean face: bright single-lidded eyes, soft straight brows, a small nose, a wide sunny smile, a slim jaw, black hair in a long braid tied with a red daenggi ribbon, fair skin flushed in the heat",
+  "body_note": "fair bare midriff, shoulders and legs flushed in the heat",
+  "dress": "eastern",
+  "body": "curvy",
+  "archetype_family": "genki",
+  "twist": "festival fire-witch who rains sparks off the cliffs every spring and thinks the battlefield is a bigger stage",
+  "personality": "bubbly, reckless, joyful; laughs louder the bigger the blast",
+  "expression": "a huge, delighted grin",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "short jeogori over a bandeau",
+  "clothing": "a short orange-red jeogori jacket open over a gold silk bandeau, a bare midriff, a short red wrap skirt tied high at the waist, a long red hair ribbon, flame-patterned arm wraps, straw sandals",
+  "colors": [
+   [
+    "festival orange",
+    "#f26a1e"
+   ],
+   [
+    "spark gold",
+    "#f6d983"
+   ],
+   [
+    "daenggi red",
+    "#b81a3a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long burning torch-staff that sheds rains of sparks",
+  "work": "cooking",
+  "transform": "",
+  "height_cm": 162,
+  "change": "new easterner row for Fire (Magic)"
+ },
+ {
+  "key": "frost-magic",
+  "skill": "Frost",
+  "class": "Magic",
+  "from": "human-woman/frost-magic",
+  "action": "edit",
+  "name": "Japanese yuki-onna ice witch",
+  "heritage": "japanese",
+  "skin": "pale",
+  "look": "a Japanese face: long narrow single-lidded pale grey eyes, a small straight nose, a long oval face, pale lips, very long straight black hair, snow-pale skin",
+  "body_note": "snow-pale bare shoulders and one long leg",
+  "dress": "eastern",
+  "body": "slender",
+  "archetype_family": "kuudere",
+  "twist": "ice queen who secretly knits scarves for the whole company and leaves them folded outside the tents",
+  "personality": "cold, aloof, few words; caring in secret and never caught at it",
+  "expression": "a cold, distant look",
+  "clothing_family": "revealing",
+  "clothing_subtype": "white kimono off the shoulders",
+  "clothing": "a thin white silk kimono with a pale blue snowflake pattern, worn off both shoulders and parted at one leg, a pale blue obi, a pale blue fur-trimmed shawl, white tabi and white lacquered geta",
+  "colors": [
+   [
+    "icy white",
+    "#f0f4f6"
+   ],
+   [
+    "pale blue",
+    "#c0daeb"
+   ],
+   [
+    "silver",
+    "#b8c0c8"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a frost-crystal wand and a breath of freezing wind",
+  "work": "tailoring",
+  "transform": "",
+  "height_cm": 168,
+  "change": "old human-woman frost-magic row (\"Human ice witch\") moved to easterner: a Japanese yuki-onna: the coat dress became a white kimono worn off the shoulders"
+ },
+ {
+  "key": "lightning-magic",
+  "skill": "Lightning",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Chinese storm-kite witch",
+  "heritage": "chinese",
+  "skin": "fair",
+  "look": "a Chinese face: sharp upswept almond eyes, straight angled brows, a small straight nose, a proud mouth, black hair in a long high ponytail with a gold ring, fair skin",
+  "body_note": "fair bare arms and thighs",
+  "dress": "eastern",
+  "body": "curvy",
+  "archetype_family": "tsundere",
+  "twist": "storm-kite witch who calls the lightning down her kite string and insists she only helped the company because she was flying that way anyway",
+  "personality": "prickly, proud, secretly caring; denies every kindness",
+  "expression": "an annoyed frown, cheeks pink",
+  "clothing_family": "skintight",
+  "clothing_subtype": "sleeveless silk bodysuit with a cloud collar",
+  "clothing": "a skin-tight sleeveless electric-yellow silk bodysuit with a black cloud-collar capelet, black silk thigh wraps, a short black wrap skirt open at the front, gold arm cuffs, black slippers",
+  "colors": [
+   [
+    "electric yellow",
+    "#f2e04a"
+   ],
+   [
+    "storm black",
+    "#1a1c22"
+   ],
+   [
+    "kite blue",
+    "#2570ba"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a storm kite on a long silk string crackling with lightning",
+  "work": "crafting",
+  "transform": "",
+  "height_cm": 164,
+  "change": "new easterner row for Lightning (Magic)"
+ },
+ {
+  "key": "dark-magic",
+  "skill": "Dark",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Chinese jiangshi-binder",
+  "heritage": "chinese",
+  "skin": "pale",
+  "look": "a Chinese face: long half-lidded phoenix eyes, thin arched brows, a small straight nose, dark plum lips, black hair in a high crown of braids with gold pins, pale skin",
+  "body_note": "pale bare midriff and the curve of her bust",
+  "dress": "dragonkin",
+  "body": "voluptuous",
+  "archetype_family": "mysterious",
+  "twist": "tomb-keeper who walks out of a sealed old-empire tomb with a line of talisman-bound corpses hopping behind her, and never says how long she was inside",
+  "personality": "calm, ancient-feeling, faintly amused; speaks of the dead as old friends",
+  "expression": "a calm, faintly amused smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open old-empire mourning coat",
+  "clothing": "a long black silk old-empire mourning coat with wide bronze-plated sleeves, worn open over a low black silk bodice and a bare midriff, a high gold ritual collar, a long black skirt split at the front, black lacquered sandals",
+  "colors": [
+   [
+    "tomb black",
+    "#1a1416"
+   ],
+   [
+    "ritual bronze",
+    "#8c6a2e"
+   ],
+   [
+    "talisman yellow",
+    "#e8d04a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a fan of yellow paper talismans and a small bronze bell that commands the dead",
+  "work": "lore",
+  "transform": "",
+  "height_cm": 166,
+  "change": "new easterner row for Dark (Magic)"
+ },
+ {
+  "key": "elemental-magic",
+  "skill": "Elemental",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Korean five-colour fan sorceress",
+  "heritage": "korean",
+  "skin": "fair",
+  "look": "a Korean face: soft double-lidded dark eyes, gentle straight brows, a small rounded nose, a soft smile, a slim jaw, long black hair in a low braided chignon, clear fair skin",
+  "body_note": "clear fair skin of the throat and bare forearms",
+  "dress": "eastern",
+  "body": "curvy",
+  "archetype_family": "onee-san",
+  "twist": "court sorceress who opens five painted fans for the five elements and fans her sweating squad between spells",
+  "personality": "warm, wry, motherly; spoils everyone and scolds them gently",
+  "expression": "a warm, indulgent smile",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted court hanbok",
+  "clothing": "a fitted white jeogori jacket banded in the five colours at the sleeves, tied with a long red ribbon, sleeves pushed up to the elbow, a fitted high-waisted blue chima skirt, a gold-embroidered belt, embroidered slippers",
+  "colors": [
+   [
+    "obangsaek blue",
+    "#2850c8"
+   ],
+   [
+    "jeogori white",
+    "#e9e6d6"
+   ],
+   [
+    "obangsaek yellow",
+    "#f2c230"
+   ]
+  ],
+  "furry": "none",
+  "gear": "five painted fans in blue, red, yellow, white and black, each loosing its own element",
+  "work": "doctor",
+  "transform": "",
+  "height_cm": 166,
+  "change": "new easterner row for Elemental (Magic)"
+ },
+ {
+  "key": "blood-magic",
+  "skill": "Blood",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Korean red-thread blood witch",
+  "heritage": "korean",
+  "skin": "pale",
+  "look": "a Korean face: large soft double-lidded eyes, delicate straight brows, a small nose, a small red mouth, a slim jaw, very long straight black hair, pale skin",
+  "body_note": "pale bare arms and shoulders wound with red thread",
+  "dress": "eastern",
+  "body": "slender",
+  "archetype_family": "yandere",
+  "twist": "blood witch who ties a red thread of her own blood to the one she loves, and to everyone who stands too near him",
+  "personality": "gentle, devoted, unsettling; perfectly calm until someone touches her thread",
+  "expression": "a soft, devoted smile, eyes unblinking",
+  "clothing_family": "skintight",
+  "clothing_subtype": "thread-bound silk bodysuit",
+  "clothing": "a skin-tight black silk bodysuit wound round and round with fine red threads, a short white jeogori bolero open at the front, long sheer red sleeves, black embroidered slippers",
+  "colors": [
+   [
+    "thread red",
+    "#f70028"
+   ],
+   [
+    "silk black",
+    "#16141a"
+   ],
+   [
+    "jeogori white",
+    "#e3e0d8"
+   ]
+  ],
+  "furry": "none",
+  "gear": "red threads of her own blood that bind and cut",
+  "work": "tailoring",
+  "transform": "",
+  "height_cm": 165,
+  "change": "new easterner row for Blood (Magic)"
+ },
+ {
+  "key": "unorthodox-magic",
+  "skill": "Unorthodox",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Chinese shadow-puppet witch",
+  "heritage": "chinese",
+  "skin": "fair",
+  "look": "a Chinese face: soft almond eyes with long lashes, thin willow brows, a small nose, a gentle closed mouth, black hair in a side braid pinned with paper flowers, fair skin",
+  "body_note": "fair skin of the bare shoulders and arms",
+  "dress": "eastern",
+  "body": "slender",
+  "archetype_family": "dandere",
+  "twist": "shadow-puppet player who never speaks above a whisper but makes her paper warriors roar",
+  "personality": "shy, gentle, intensely focused; lets her puppets do the talking",
+  "expression": "a shy, hidden smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "fitted lantern-red silk tunic and leggings",
+  "clothing": "a skin-tight sleeveless lantern-red silk tunic with a mandarin collar falling to mid-thigh, black silk leggings, long black lace gloves, a gold-tasselled belt, black cloth shoes",
+  "colors": [
+   [
+    "lantern red",
+    "#a83038"
+   ],
+   [
+    "screen parchment",
+    "#e8d8b0"
+   ],
+   [
+    "puppet black",
+    "#0e0c0c"
+   ]
+  ],
+  "furry": "none",
+  "gear": "carved leather shadow puppets on rods that leap from her lantern as living shadow warriors",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 160,
+  "change": "new easterner row for Unorthodox (Magic)"
+ },
+ {
+  "key": "fae",
+  "skill": "Fae",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Korean goblin-gambler",
+  "heritage": "korean",
+  "skin": "fair",
+  "look": "a Korean face: bright double-lidded eyes with a wicked glint, straight brows, a small nose, a wide grin, a slim jaw, black hair in a high ponytail with gold beads, clear fair skin",
+  "body_note": "clear fair bare midriff and shoulders",
+  "dress": "catfolk",
+  "body": "curvy",
+  "archetype_family": "gyaru",
+  "twist": "gambler who beat a dokkaebi goblin at dice and took its glamour as the pot, and now plays for higher stakes every night",
+  "personality": "flashy, brash, generous; spends her winnings on everyone",
+  "expression": "a flashy, cocky wink",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "jewelled corset-top and scarf-tail skirt",
+  "clothing": "a jewelled magenta silk corset-top, a bare midriff, a short skirt of many patterned silk scarf-tails hung with tiny bells, gold bangles stacked up her arms, embroidered slippers",
+  "colors": [
+   [
+    "dice magenta",
+    "#dd1b68"
+   ],
+   [
+    "bell gold",
+    "#e8c048"
+   ],
+   [
+    "goblin blue",
+    "#1a5f8a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a pair of glowing goblin dice and a fae glamour of blue goblin-fire",
+  "work": "roguery",
+  "transform": "",
+  "height_cm": 166,
+  "change": "new easterner row for Fae (Spirit)"
+ },
+ {
+  "key": "holy",
+  "skill": "Holy",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Japanese dawn-mirror healer",
+  "heritage": "japanese",
+  "skin": "fair",
+  "look": "a Japanese face: gentle long double-lidded eyes, soft arched brows, a small straight nose, a calm small mouth, straight black hair to the waist tied low with white paper, fair skin",
+  "body_note": "fair skin of the throat and bare forearms",
+  "dress": "western",
+  "body": "slender",
+  "archetype_family": "holy saint",
+  "twist": "wandering healer who came west with a bronze mirror, took a cleric's coat for the road, and turns no wounded soldier away from either army",
+  "personality": "serene, compassionate, unshakeable; calm under arrows",
+  "expression": "a serene, compassionate smile",
+  "clothing_family": "uniform, body-hugging",
+  "clothing_subtype": "fitted white cleric's coat-dress",
+  "clothing": "a fitted white cleric's coat-dress buttoned to the throat and tailored to her waist, gold sunburst embroidery at the cuffs and hem, a split skirt over fitted white trousers, a pale-gold sash, white boots",
+  "colors": [
+   [
+    "dawn white",
+    "#e0d5bf"
+   ],
+   [
+    "sunburst gold",
+    "#d8b04a"
+   ],
+   [
+    "dawn pink",
+    "#f3c1c6"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a round bronze mirror that throws a beam of radiant healing light",
+  "work": "doctor",
+  "transform": "",
+  "height_cm": 164,
+  "change": "new easterner row for Holy (Spirit)"
+ },
+ {
+  "key": "spirit-nature",
+  "skill": "Nature",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Japanese crane-spirit hermit",
+  "heritage": "japanese",
+  "skin": "pale",
+  "look": "a Japanese face: long calm single-lidded eyes, thin straight brows, a small straight nose, a still mouth, very long straight black hair with a single white streak, pale skin",
+  "body_note": "pale bare shoulders and long bare legs",
+  "dress": "northern",
+  "body": "slender",
+  "archetype_family": "recluse",
+  "twist": "mountain hermit who lives above the snowline with a crane spirit and comes down to the company only when the crane tells her to",
+  "personality": "remote, gentle, brief; uncomfortable with crowds and fires",
+  "expression": "a calm, distant look",
+  "clothing_family": "revealing",
+  "clothing_subtype": "white fur mantle over a short wrap dress",
+  "clothing": "a heavy white fur mantle with a red-lined hood over a short white wool wrap dress tied at the waist and bare at the shoulders, red cord at the wrists, fur-lined boots to the knee",
+  "colors": [
+   [
+    "crane white",
+    "#f0eeea"
+   ],
+   [
+    "crane red",
+    "#a91a24"
+   ],
+   [
+    "snow-shadow grey",
+    "#9aa4b0"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long pine staff and a glowing white red-crowned crane spirit at her side",
+  "work": "survival",
+  "transform": "",
+  "height_cm": 168,
+  "change": "new easterner row for Nature (Spirit)"
+ },
+ {
+  "key": "faith",
+  "skill": "Faith",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Japanese thousand-crane vow-keeper",
+  "heritage": "japanese",
+  "skin": "fair",
+  "look": "a Japanese face: soft round double-lidded eyes, gentle brows, a small nose, a determined small mouth, black hair in a neat low ponytail, fair skin",
+  "body_note": "fair forearms bare under the tied-back sleeves",
+  "dress": "eastern",
+  "body": "curvy",
+  "archetype_family": "earnest hard worker",
+  "twist": "vow-keeper who has folded nine hundred paper cranes for the company's wounded and will not stop until she reaches a thousand",
+  "personality": "diligent, hopeful, steady; works through every night",
+  "expression": "an earnest, hopeful look",
+  "clothing_family": "uniform, plain",
+  "clothing_subtype": "plain kimono with sleeves tied back",
+  "clothing": "a plain indigo cotton kimono with the sleeves tied back by a red tasuki cord, a plain grey obi, a white apron-cloth, white tabi and straw sandals",
+  "colors": [
+   [
+    "indigo cotton",
+    "#2a3a6a"
+   ],
+   [
+    "tasuki red",
+    "#c8323a"
+   ],
+   [
+    "crane paper",
+    "#f0e6a9"
+   ]
+  ],
+  "furry": "none",
+  "gear": "long strings of folded paper cranes that glow and shield the wounded",
+  "work": "crafting",
+  "transform": "",
+  "height_cm": 161,
+  "change": "new easterner row for Faith (Spirit)"
+ },
+ {
+  "key": "draconic",
+  "skill": "Draconic",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Korean imugi-pact princess",
+  "heritage": "korean",
+  "skin": "fair",
+  "look": "a Korean face: elegant long double-lidded eyes, straight feathered brows, a small high nose, a proud red mouth, a slim jaw, black hair in a tall braided crown with a jade dragon pin, porcelain-fair skin",
+  "body_note": "porcelain-fair bare shoulders and cleavage",
+  "dress": "dragonkin",
+  "body": "voluptuous",
+  "archetype_family": "ojou-sama",
+  "twist": "princess who bound an imugi serpent that is not quite a dragon yet, and is helping it earn its wings whether it likes it or not",
+  "personality": "imperious, proud, generous to the loyal; never doubts she will be obeyed",
+  "expression": "a haughty, regal smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "strapless dragon-scale gown",
+  "clothing": "a strapless deep-jade gown worked with gold dragon-scale plates over the bust and hips, a high gold ritual collar, long sheer gold sleeves on armlets, the skirt slit to the thigh, gold heeled slippers",
+  "colors": [
+   [
+    "imugi jade",
+    "#0f6a5a"
+   ],
+   [
+    "scale gold",
+    "#b08623"
+   ],
+   [
+    "pearl",
+    "#ece6dc"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a pearl orb and a slender jade-green spirit serpent coiled round her arm",
+  "work": "lore",
+  "transform": "",
+  "height_cm": 167,
+  "change": "new easterner row for Draconic (Spirit)"
+ },
+ {
+  "key": "animal-companion",
+  "skill": "Animal companion",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Korean jindo-dog huntress",
+  "heritage": "korean",
+  "skin": "light tan",
+  "look": "a Korean face: sharp single-lidded eyes, straight strong brows, a small straight nose, a firm mouth, a slim jaw, black hair cut short and choppy at the jaw, light tan skin",
+  "body_note": "light tan bare arms and shoulders",
+  "dress": "wolfkin",
+  "body": "athletic",
+  "archetype_family": "tomboy",
+  "twist": "mountain huntress who raised her white jindo dog from a pup and swears it is the smarter of the two",
+  "personality": "blunt, cool, sporty; awkward with compliments",
+  "expression": "a cool, blunt half-smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "fringed leather tunic-bodysuit and beads",
+  "clothing": "a skin-tight sleeveless brown leather tunic-bodysuit fringed at the hips, a bone-and-red-bead choker, a fox-fur tail hung at the belt, red painted stripes on her arms, soft hide boots",
+  "colors": [
+   [
+    "hunting brown",
+    "#5a3e2a"
+   ],
+   [
+    "jindo white",
+    "#f2ece0"
+   ],
+   [
+    "bead red",
+    "#b8322a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a white jindo dog companion with a curled tail, and a short hunting bow",
+  "work": "survival",
+  "transform": "",
+  "height_cm": 167,
+  "change": "new easterner row for Animal companion (Spirit)"
+ },
+ {
+  "key": "unorthodox-spirit",
+  "skill": "Unorthodox",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Japanese tsukumogami-keeper",
+  "heritage": "japanese",
+  "skin": "fair",
+  "look": "a Japanese face: big round double-lidded brown eyes, soft brows, a small upturned nose, a wide happy mouth, wavy black hair in a messy bun with a paper-lantern pin, fair skin",
+  "body_note": "fair bare shoulders, back and thighs",
+  "dress": "eastern",
+  "body": "curvy",
+  "archetype_family": "airhead",
+  "twist": "junk-shop keeper whose old umbrellas and lanterns came alive after a hundred years and follow her into battle like ducklings",
+  "personality": "cheerful, scatterbrained, kind to old things; never sure what day it is",
+  "expression": "a sunny, vacant smile",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "short open-back kimono-dress",
+  "clothing": "a short orange-and-white checked kimono-dress cut at the upper thigh with an open back, a wide yellow obi tied in a big bow, red-thonged geta, a lantern charm at her hip",
+  "colors": [
+   [
+    "checked orange",
+    "#e8782a"
+   ],
+   [
+    "obi yellow",
+    "#f2d040"
+   ],
+   [
+    "lantern red",
+    "#c22a2a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a one-eyed paper umbrella spirit and a hopping paper-lantern spirit that fight for her",
+  "work": "smithing",
+  "transform": "",
+  "height_cm": 163,
+  "change": "new easterner row for Unorthodox (Spirit)"
+ },
+ {
+  "key": "nature",
+  "skill": "Nature",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Chinese mountain tea-picker",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "look": "a Chinese face: round soft almond eyes, gentle arched brows, a small rounded nose, a dreamy smile, black hair in a long loose braid under a conical straw hat, light tan skin",
+  "body_note": "light tan bare forearms and calves",
+  "dress": "eastern",
+  "body": "curvy",
+  "archetype_family": "airhead",
+  "twist": "tea-picker who can name every leaf on the mountain by taste and forgets which army she is marching with",
+  "personality": "dreamy, sweet, scattered; utterly at home among plants",
+  "expression": "a dreamy, absent smile",
+  "clothing_family": "uniform, plain",
+  "clothing_subtype": "plain cotton work tunic and straw hat",
+  "clothing": "a plain sky-blue cotton work tunic with frog buttons, the sleeves rolled, cinched with a white sash, loose rolled trousers to the calf, a conical straw hat, straw sandals",
+  "colors": [
+   [
+    "tunic sky",
+    "#8ab8d8"
+   ],
+   [
+    "tea green",
+    "#6a9a3a"
+   ],
+   [
+    "straw",
+    "#d8c08a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a woven tea basket on a strap and a small pruning knife",
+  "work": "nature",
+  "transform": "",
+  "height_cm": 160,
+  "change": "new easterner row for Nature (Work)"
+ },
+ {
+  "key": "athletics",
+  "skill": "Athletics",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Korean haenyeo diver",
+  "heritage": "korean",
+  "skin": "light tan",
+  "look": "a Korean face: bright single-lidded eyes, straight strong brows, a small nose, wide sunburnt cheekbones, a wide grin, black hair tied up in a wet knot, sea-weathered light tan skin",
+  "body_note": "sea-weathered light tan bare shoulders, arms and long legs",
+  "dress": "eastern",
+  "body": "athletic",
+  "archetype_family": "genki",
+  "twist": "free-diver who holds her breath longer than anyone alive and makes the company count aloud every time",
+  "personality": "cheerful, hardy, competitive; laughs underwater",
+  "expression": "a big, breathless grin",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "diver's wrap top and shorts",
+  "clothing": "a short white cotton diver's wrap top tied at the chest, a bare toned midriff, short black cotton diving shorts, a white cotton headcloth knotted at the brow, bare feet",
+  "colors": [
+   [
+    "diver white",
+    "#e4e0d5"
+   ],
+   [
+    "deep-sea black",
+    "#1a2028"
+   ],
+   [
+    "buoy orange",
+    "#f96600"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a round gourd float, a net bag of shellfish and an iron abalone hook",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 166,
+  "change": "new easterner row for Athletics (Work); critic: glass diving goggles read modern"
+ },
+ {
+  "key": "mining",
+  "skill": "Mining",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Chinese jade miner",
+  "heritage": "chinese",
+  "skin": "fair",
+  "look": "a Chinese face: long narrow phoenix eyes, thick straight brows, a broad nose, a firm mouth, black hair bound up in a cloth wrap, fair skin dusty from the tunnels",
+  "body_note": "fair dusty bare arms and full shoulders",
+  "dress": "orcish",
+  "body": "voluptuous",
+  "archetype_family": "tough survivor",
+  "twist": "jade miner who dug her way out of a collapsed shaft with her bare hands and now wears a borrowed orc ganger's iron harness as her pit armour",
+  "personality": "hard, wry, unshakable; jokes in the dark",
+  "expression": "a wry, dusty half-smile",
+  "clothing_family": "uniform, plain",
+  "clothing_subtype": "ragged",
+  "clothing": "a plain sleeveless grey work tunic gone ragged and torn at the hem since the collapse, under a heavy orcish iron-banded leather harness, a wide studded belt, frayed trousers bound at the knee, iron-capped boots, a brass head lamp",
+  "colors": [
+   [
+    "tunnel grey",
+    "#7a7871"
+   ],
+   [
+    "jade",
+    "#3a9e7a"
+   ],
+   [
+    "harness iron",
+    "#3a3c40"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a pickaxe and a sack with a fist-sized lump of raw jade",
+  "work": "mining",
+  "transform": "",
+  "height_cm": 168,
+  "change": "new easterner row for Mining (Work)"
+ },
+ {
+  "key": "cooking",
+  "skill": "Cooking",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Japanese noodle-stall keeper",
+  "heritage": "japanese",
+  "skin": "fair",
+  "look": "a Japanese face: warm long double-lidded eyes, soft brows, a small nose, a teasing full mouth, glossy black hair in a loose low bun with a chopstick through it, fair skin",
+  "body_note": "fair bare forearms and the nape of her neck",
+  "dress": "eastern",
+  "body": "curvy",
+  "archetype_family": "onee-san",
+  "twist": "noodle-stall keeper who follows the company with her cart and hears every merc's troubles over a bowl of broth",
+  "personality": "warm, teasing, worldly; listens to everyone's troubles over broth",
+  "expression": "a warm, teasing smile",
+  "clothing_family": "uniform, plain",
+  "clothing_subtype": "cook's happi coat and headband",
+  "clothing": "a plain indigo happi coat with white crests tied with a sash, the sleeves pushed up, a white headband, a short apron over fitted black trousers, wooden geta",
+  "colors": [
+   [
+    "happi indigo",
+    "#22305a"
+   ],
+   [
+    "crest white",
+    "#d3d1cb"
+   ],
+   [
+    "broth amber",
+    "#c8862a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long-handled noodle strainer and a steaming lacquered bowl",
+  "work": "cooking",
+  "transform": "",
+  "height_cm": 165,
+  "change": "new easterner row for Cooking (Work)"
+ },
+ {
+  "key": "crafting",
+  "skill": "Crafting",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Korean hwacha engineer",
+  "heritage": "korean",
+  "skin": "fair",
+  "look": "a Korean face: sharp single-lidded eyes, straight heavy brows, a small straight nose, a grumpy mouth, a slim jaw, black hair in a short tied ponytail with a pencil, clear fair skin with soot",
+  "body_note": "clear fair skin of the throat and rolled-up forearms",
+  "dress": "eastern",
+  "body": "slender",
+  "archetype_family": "gruff grump",
+  "twist": "army engineer who builds rocket carts that fire a hundred arrows at once and complains that nobody aims them properly",
+  "personality": "gruff, impatient, brilliant; secretly proud of every launch",
+  "expression": "a grumpy, soot-smudged frown",
+  "clothing_family": "military",
+  "clothing_subtype": "studded army vest over a work shirt",
+  "clothing": "a sleeveless dark-green brass-studded cloth army vest over a white shirt with rolled sleeves, a black leather belt with tool pouches, fitted trousers bound at the knee, black boots, an ochre army headband",
+  "colors": [
+   [
+    "engineer green",
+    "#24432c"
+   ],
+   [
+    "stud brass",
+    "#b5913f"
+   ],
+   [
+    "headband ochre",
+    "#b07a1e"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a mallet and a bundle of fire-arrows for a hwacha rocket cart",
+  "work": "crafting",
+  "transform": "",
+  "height_cm": 164,
+  "change": "new easterner row for Crafting (Work); critic: 'engineer green' hex #17241c is near black; 'powder black' fine; critic: fitted belted military coat, trousers, boots and a brimmed hat with a red tassel: her own turtle-ship admiral's outfit (Leadership) recolored"
+ },
+ {
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "class": "Work",
+  "from": "human-woman/tailoring",
+  "action": "edit",
+  "name": "Chinese silk couturier",
+  "heritage": "chinese",
+  "skin": "fair",
+  "look": "a Chinese face: long elegant phoenix eyes, finely drawn brows, a small straight nose, a disdainful mouth, black hair in a glossy high chignon with a silver pin, fair skin",
+  "body_note": "fair bare shoulders and one long leg through the slit",
+  "dress": "western",
+  "body": "slender",
+  "archetype_family": "ojou-sama",
+  "twist": "couturier who stops mid-battle to re-hem the captain's cloak because the line offends her",
+  "personality": "haughty, exacting, theatrical; fashion is war",
+  "expression": "a haughty, disdainful look",
+  "clothing_family": "revealing",
+  "clothing_subtype": "corset dress under a draped jacket",
+  "clothing": "a turquoise corset dress with a high slit, a cropped lilac tailored jacket draped over her shoulders, sheer black stockings, black heels, a lilac tape measure around her neck",
+  "colors": [
+   [
+    "lilac",
+    "#c8a2c8"
+   ],
+   [
+    "turquoise",
+    "#30c0b8"
+   ],
+   [
+    "silver",
+    "#c0c6cc"
+   ]
+  ],
+  "furry": "none",
+  "gear": "tailor's shears, long ribbons and a pincushion on her wrist",
+  "work": "tailoring",
+  "transform": "",
+  "height_cm": 170,
+  "change": "old human-woman tailoring row (\"Human couturier\") moved to easterner: a Chinese couturier in Western fashion; kept"
+ },
+ {
+  "key": "survival",
+  "skill": "Survival",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Japanese matagi snow-hunter",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "look": "a Japanese face: narrow single-lidded eyes, straight dark brows, a short straight nose, a firm mouth, black hair cut short and choppy, wind-burnt light tan skin",
+  "body_note": "wind-burnt light tan bare arms and shoulders",
+  "dress": "northern",
+  "body": "athletic",
+  "archetype_family": "stoic warrior",
+  "twist": "snow-hunter of the high villages who has walked through three blizzards to bring a wounded comrade home",
+  "personality": "silent, steady, enduring; speaks with nods",
+  "expression": "a calm, steady, wind-narrowed look",
+  "clothing_family": "skintight",
+  "clothing_subtype": "quilted hunting jacket, leggings and fur cape",
+  "clothing": "a fitted quilted indigo hunting jacket with the sleeves cut off and close quilted leggings, a thick white fur shoulder cape, a straw rain-cape at her back, straw snow boots, a knife sheath at the hip",
+  "colors": [
+   [
+    "hide dark",
+    "#604c3b"
+   ],
+   [
+    "snow fur",
+    "#ecebe6"
+   ],
+   [
+    "pine green",
+    "#2e5a3a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long hunting spear and a coil of rope",
+  "work": "survival",
+  "transform": "",
+  "height_cm": 168,
+  "change": "new easterner row for Survival (Work)"
+ },
+ {
+  "key": "artistry",
+  "skill": "Artistry",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Chinese lusty pipa singer",
+  "heritage": "chinese",
+  "skin": "fair",
+  "look": "a Chinese face: half-lidded upswept phoenix eyes, arched brows, a small nose, a full red mouth, black hair in a loose side braid wound with gold, fair skin flushed at the cheeks",
+  "body_note": "fair bare shoulders, cleavage and midriff",
+  "dress": "catfolk",
+  "body": "voluptuous",
+  "archetype_family": "lusty",
+  "twist": "silk-road pipa singer who tunes her strings by plucking the arm of the strongest man in reach, and is very slow at tuning",
+  "personality": "flirtatious, bold, shameless; gleeful in her pursuit",
+  "expression": "a flushed, hungry smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "silk wrap gown and belled scarves",
+  "clothing": "a low-cut sleeveless patterned saffron silk wrap gown slit to the hip, long teal silk scarves knotted at one shoulder and at the hips with tiny bells, gold arm bangles, embroidered slippers",
+  "colors": [
+   [
+    "silk saffron",
+    "#e8a828"
+   ],
+   [
+    "silk teal",
+    "#1a7a80"
+   ],
+   [
+    "bell bronze",
+    "#a8783a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a pear-shaped pipa lute with silk strings",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 166,
+  "change": "new easterner row for Artistry (Work); critic: lusty hook \"picks the man in the front row\" repeats the Mediterranean flamenco dancer on the same key"
+ },
+ {
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Korean caravan-master",
+  "heritage": "korean",
+  "skin": "fair",
+  "look": "a Korean face: elegant long double-lidded eyes, straight brows, a high small nose, a cool mouth, a slim jaw, black hair in a long low braid, clear fair skin with sun on the nose",
+  "body_note": "clear fair bare arms and midriff",
+  "dress": "southern",
+  "body": "curvy",
+  "archetype_family": "schemer",
+  "twist": "caravan-master who runs ginseng south and spices north, and has bribed both sides of every war in between",
+  "personality": "smooth, cunning, polite; every favour has a price",
+  "expression": "a smooth, calculating smile",
+  "clothing_family": "armored",
+  "clothing_subtype": "light brigandine over desert silks",
+  "clothing": "a light red-lacquered brigandine bodice studded with brass over a sheer sand-gold silk wrap, a bare midriff, loose sheer silk trousers, a wide patterned sash, soft leather boots",
+  "colors": [
+   [
+    "brigandine red",
+    "#8f2231"
+   ],
+   [
+    "desert sand-gold",
+    "#e0c080"
+   ],
+   [
+    "ginseng cream",
+    "#f0e4c8"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a merchant's ledger and a string of silver coins",
+  "work": "negotiation",
+  "transform": "",
+  "height_cm": 167,
+  "change": "new easterner row for Negotiation (Work)"
+ },
+ {
+  "key": "leadership",
+  "skill": "Leadership",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Korean turtle-ship admiral",
+  "heritage": "korean",
+  "skin": "fair",
+  "look": "a Korean face: sharp single-lidded eyes, strong straight brows, a straight nose, a stern mouth, a slim firm jaw, black hair in a tight topknot under an admiral's hat, clear fair skin",
+  "body_note": "clear fair skin of the throat and wrists",
+  "dress": "eastern",
+  "body": "curvy",
+  "archetype_family": "strict disciplinarian",
+  "twist": "admiral of a fleet of iron-roofed turtle ships who drills her crews until they can row in their sleep",
+  "personality": "strict, calm, brilliant; expects perfection and gives it",
+  "expression": "a stern, commanding look",
+  "clothing_family": "military",
+  "clothing_subtype": "fitted admiral's coat",
+  "clothing": "a fitted royal-blue admiral's coat with gold embroidered roundels, cinched at the waist with a red belt, fitted trousers, black boots, a wide black brimmed hat with a red plume",
+  "colors": [
+   [
+    "admiral blue",
+    "#1f3a8a"
+   ],
+   [
+    "roundel gold",
+    "#d8b040"
+   ],
+   [
+    "plume red",
+    "#8c1723"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a command baton and a long admiral's sword",
+  "work": "leadership",
+  "transform": "",
+  "height_cm": 167,
+  "change": "new easterner row for Leadership (Work)"
+ },
+ {
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "class": "Work",
+  "from": "human-woman/intimidation",
+  "action": "edit",
+  "name": "Japanese gambling-den enforcer",
+  "heritage": "japanese",
+  "skin": "fair",
+  "look": "a Japanese face: narrow single-lidded eyes, sharp brows, a small straight nose, a smirking red mouth, a wide jaw, black hair in a high ponytail with a red streak, fair skin",
+  "body_note": "fair bare midriff and arms",
+  "dress": "orcish",
+  "body": "thick",
+  "archetype_family": "delinquent",
+  "twist": "gambling-den dealer who runs the dice table with a spiked chain across her lap and has never once had to stand up",
+  "personality": "cocky, loud, loyal; scary to debtors, generous to her gang",
+  "expression": "a cocky, smirking grin",
+  "clothing_family": "armored",
+  "clothing_subtype": "studded iron brigandine over a bustier",
+  "clothing": "an open orcish black-iron studded brigandine jacket over a black leather bustier, a bare midriff, short black leather breeches, oxblood-laced iron-toed boots, iron spiked knuckle rings",
+  "colors": [
+   [
+    "brigandine black",
+    "#161618"
+   ],
+   [
+    "oxblood",
+    "#4a0f12"
+   ],
+   [
+    "brass stud",
+    "#b5913f"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a spiked chain",
+  "work": "intimidation",
+  "transform": "",
+  "height_cm": 165,
+  "change": "old human-woman intimidation row (\"Human enforcer\") moved to easterner: a Japanese gambling-den enforcer; the studded jacket made an orcish iron brigandine (armored, dress orcish); critic: second debt collector on Intimidation (the orc enforcer collects debts too)"
+ },
+ {
+  "key": "lore",
+  "skill": "Lore",
+  "class": "Work",
+  "from": "human-woman/lore",
+  "action": "edit",
+  "name": "Korean star-chart scholar",
+  "heritage": "korean",
+  "skin": "fair",
+  "look": "a Korean face: round soft double-lidded eyes behind round spectacles, gentle brows, a small nose, a sheepish smile, black hair in a loose bun with a brush stuck in it, clear fair skin",
+  "body_note": "clear fair skin of the throat and the open collar",
+  "dress": "western",
+  "body": "curvy",
+  "archetype_family": "klutz",
+  "twist": "royal astronomer who can recite every eclipse in the chronicles from memory but trips over every tent rope in camp",
+  "personality": "brilliant, scatterbrained, earnest; forever apologising",
+  "expression": "a sheepish, apologetic smile",
+  "clothing_family": "uniform, body-hugging",
+  "clothing_subtype": "scholar's gown",
+  "clothing": "a long open maroon scholar's gown worn over her shoulders, a fitted cream blouse unbuttoned at the collar with a loose ink-blue cravat, a maroon corset waistcoat, a fitted high-waisted maroon wool kirtle slit at the thigh, ink-blue stockings, brown heeled ankle boots",
+  "colors": [
+   [
+    "maroon",
+    "#6d1a36"
+   ],
+   [
+    "cream",
+    "#efe4c4"
+   ],
+   [
+    "ink blue",
+    "#1b3f8b"
+   ]
+  ],
+  "furry": "none",
+  "gear": "an armful of star charts and a brass armillary sphere",
+  "work": "lore",
+  "transform": "",
+  "height_cm": 163,
+  "change": "old human-woman lore row (\"Human scholar\") moved to easterner: a Korean astronomer in Western scholar's dress; kept"
+ },
+ {
+  "key": "smithing",
+  "skill": "Smithing",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Japanese swordsmith",
+  "heritage": "japanese",
+  "skin": "fair",
+  "look": "a Japanese face: sharp long single-lidded eyes, thick straight brows, a straight nose, a stubborn mouth, black hair tied back under a white headband, fair skin glowing in the forge light",
+  "body_note": "fair forge-lit bare arms and collarbones",
+  "dress": "eastern",
+  "body": "voluptuous",
+  "archetype_family": "kuudere",
+  "twist": "swordsmith who speaks only to her blades and judges a merc by the way he holds one",
+  "personality": "cool, terse, exacting; warm only to steel that rings true",
+  "expression": "a cool, appraising look down the blade",
+  "clothing_family": "uniform, body-hugging",
+  "clothing_subtype": "fitted smith's jacket and hakama trousers",
+  "clothing": "a fitted white smith's kimono jacket with the sleeves cut off at the shoulder, open at the collar, fitted black hakama trousers, a white headband, straw sandals",
+  "colors": [
+   [
+    "smith white",
+    "#f2f0ea"
+   ],
+   [
+    "hakama black",
+    "#202033"
+   ],
+   [
+    "forge red",
+    "#9b4718"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a smith's hammer and a glowing half-forged katana blade in tongs",
+  "work": "smithing",
+  "transform": "",
+  "height_cm": 166,
+  "change": "new easterner row for Smithing (Work); critic: third tsundere smith on Smithing with the same \"not for you\" hook (Indian-style smith, dragonkin forgemistress)"
+ },
+ {
+  "key": "roguery",
+  "skill": "Roguery",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Chinese river-barge queen",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "look": "a Chinese face: lazy upswept phoenix eyes, arched brows, a small nose, a sly full mouth, black hair loose and long with gold coins braided in, light tan skin",
+  "body_note": "light tan bare shoulders and the curve of her waist",
+  "dress": "catfolk",
+  "body": "voluptuous",
+  "archetype_family": "lazy / laid-back",
+  "twist": "smuggler queen who runs half the river trade from a cushioned barge and has her rivals' boats sunk without setting down her pipe",
+  "personality": "idle, amused, untouchable; lets her crew do the running",
+  "expression": "a lazy, amused smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "patterned silk catsuit and sashes",
+  "clothing": "a skin-tight patterned plum-and-gold silk catsuit with bare shoulders, long silk sashes at her hips hung with tiny bells, gold coin chains, embroidered slippers",
+  "colors": [
+   [
+    "smuggler plum",
+    "#6a1a4a"
+   ],
+   [
+    "coin gold",
+    "#d8a838"
+   ],
+   [
+    "river green",
+    "#2a6a5a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a slim stiletto, a jade pipe and a bundle of forged permits",
+  "work": "roguery",
+  "transform": "",
+  "height_cm": 167,
+  "change": "new easterner row for Roguery (Work); critic: title \"smuggler queen\" repeats the orc smuggler queen"
+ },
+ {
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Japanese cormorant fisher",
+  "heritage": "japanese",
+  "skin": "fair",
+  "look": "a Japanese face: gentle long single-lidded eyes, soft brows, a small nose, a kind smile, black hair under a dark cloth hood, fair skin",
+  "body_note": "fair bare arms and calves",
+  "dress": "eastern",
+  "body": "slender",
+  "archetype_family": "sweetheart",
+  "twist": "river fisher who fishes at night by torchlight with her cormorants and names every bird after a merc she misses",
+  "personality": "gentle, patient, sentimental; talks softly to her birds",
+  "expression": "a soft, kind smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "fitted fisher's jacket and leggings",
+  "clothing": "a fitted sleeveless dark-blue cotton fisher's jacket and close leggings, a short woven straw skirt over the hips, a dark cloth hood, straw sandals",
+  "colors": [
+   [
+    "fisher blue",
+    "#244875"
+   ],
+   [
+    "straw skirt",
+    "#c8a868"
+   ],
+   [
+    "torchlight",
+    "#f0a030"
+   ]
+  ],
+  "furry": "none",
+  "gear": "cormorants on leashes and a torch basket on a pole",
+  "work": "animal-handling",
+  "transform": "",
+  "height_cm": 162,
+  "change": "new easterner row for Animal Handling (Work)"
+ },
+ {
+  "key": "doctor",
+  "skill": "Doctor",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Chinese needle physician",
+  "heritage": "chinese",
+  "skin": "pale",
+  "look": "a Chinese face: cool long phoenix eyes, thin arched brows, a small straight nose, a faint cruel smile, black hair in a sleek high bun pinned with silver needles, pale skin",
+  "body_note": "pale skin of the throat and bare forearms",
+  "dress": "elven",
+  "body": "slender",
+  "archetype_family": "sadist",
+  "twist": "acupuncturist whose needles always heal, and who always chooses the slowest, most uncomfortable way to do it",
+  "personality": "precise, calm, quietly gleeful; enjoys a wince",
+  "expression": "a faint, satisfied smile",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted flowing elven healer's gown",
+  "clothing": "a fitted pale silver-green elven silk healer's gown close to her figure, a high collar, long sleeves pushed up, a slim jade-clasped sash with a roll of needles tucked in it, soft slippers",
+  "colors": [
+   [
+    "healer silver-green",
+    "#a8c8b8"
+   ],
+   [
+    "needle silver",
+    "#b8bdc2"
+   ],
+   [
+    "leaf ink",
+    "#2a3a3a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a case of long silver needles and a small brass moxa burner",
+  "work": "doctor",
+  "transform": "",
+  "height_cm": 168,
+  "change": "new easterner row for Doctor (Work); critic: silver leaf-chain belt hung with cases is the elven template also on the lore rows"
+ },
+ {
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Korean steppe-border herb alchemist",
+  "heritage": "korean",
+  "skin": "light tan",
+  "look": "a Korean face: narrow single-lidded dark eyes, straight brows, a small straight nose, a secretive mouth, a slim jaw, black hair in many fine braids with bone beads, light tan skin",
+  "body_note": "light tan skin of the throat and hands, bare where the coat-robe opens",
+  "dress": "wolfkin",
+  "body": "curvy",
+  "archetype_family": "mysterious",
+  "twist": "herb alchemist from the steppe border who brews in a skull-hung yurt and will not say what is in any of it",
+  "personality": "quiet, secretive, faintly amused; knows a poison for every lie",
+  "expression": "a secretive half-smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "felt bodysuit under an open fur coat-robe",
+  "clothing": "a skin-tight black felt bodysuit under a long open steppe coat-robe of grey fur and patterned felt, bone-bead belts hung with herb pouches and vials, fur-lined boots",
+  "colors": [
+   [
+    "smoked hide",
+    "#5a4434"
+   ],
+   [
+    "steppe fur",
+    "#9a948a"
+   ],
+   [
+    "herb violet",
+    "#8a4fbf"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a bone mortar and pestle and a belt of herb vials",
+  "work": "alchemy",
+  "transform": "",
+  "height_cm": 166,
+  "change": "new easterner row for Alchemy (Work)"
+ }
+]
