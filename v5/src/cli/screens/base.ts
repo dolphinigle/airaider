@@ -9,7 +9,7 @@ import {
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
   choices, buildingTree, basePlots, tileView, healFeeText, forgeOpen, equipOpen, equipOpensAt,
-  assignAdd, buildingKey, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
+  assignAdd, buildingKey, jobWho, whoRefusedText, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
 } from '../../engine/index';
 import { slotScore } from '../../engine/base';
@@ -40,17 +40,17 @@ function workerText(s: GameState, b: BuildingState, k: number, id: string, gone:
   return `${m.name} ${skillGlyph(def.skill)}${lv}${wp}${eff !== lv ? ` · works at ${eff} with ${levelWhy(m, def.skill)}` : ''}${off}`;
 }
 
-/** One building's Jobs: "9/9 [Ulla Dunmore 🏃4 · 2.1 WP; …]", a Job's name only where the building has more than one. */
+/** One building's Jobs: "(mercs or thralls) 9/9 [Ulla Dunmore 🏃4 · 2.1 WP; …]", a Job's name only where the building has more than one, who can take it always (D-0842). */
 function jobsLine(s: GameState, b: BuildingState): string {
   const gone = away(s), one = singleJob(b);
   return b.jobs.map((j, k) => {
-    const def = JOBS[b.name]![k]!, who = j.workers.map(w => workerText(s, b, k, w, gone));
+    const def = JOBS[b.name]![k]!, who = j.workers.map(w => workerText(s, b, k, w, gone)), tag = `${one ? '' : `${def.name} `}(${jobWho(def).text}) `;
     // D-0760: a Morale building below its opening tier has no worker place; it serves with nobody in it
     if (def.kind === 'worker' && b.tier < placeTier(b.name) && !j.workers.length) return b.name === 'Market' // D-0780
-      ? `no Trader place until Tier ${placeTier(b.name)} (the stall sells the small stock of goods; Strangers turn up rarely, more often with a Trader)`
-      : `${one ? '' : `${def.name} `}no worker place until Tier ${placeTier(b.name)} (it serves with nobody in it)`;
-    if (def.kind === 'patient' && j.slots === 0 && !j.workers.length) return `${def.name}: no bed until the Patient Beds upgrade`; // D-0799
-    return `${one ? '' : `${def.name} `}${j.workers.length}/${j.slots}${def.max == null ? '' : ` (max ${def.max})`}${j.slots === 0 ? ` [${def.note}]` : ''}${who.length ? ` [${who.join('; ')}]` : ''}`;
+      ? `${tag}no Trader place until Tier ${placeTier(b.name)} (the stall sells the small stock of goods; Strangers turn up rarely, more often with a Trader)`
+      : `${tag}no worker place until Tier ${placeTier(b.name)} (it serves with nobody in it)`;
+    if (def.kind === 'patient' && j.slots === 0 && !j.workers.length) return `${def.name} (${jobWho(def).text}): no bed until the Patient Beds upgrade`; // D-0799
+    return `${tag}${j.workers.length}/${j.slots}${def.max == null ? '' : ` (max ${def.max})`}${j.slots === 0 ? ` [${def.note}]` : ''}${who.length ? ` [${who.join('; ')}]` : ''}`;
   }).join(' · ');
 }
 
@@ -152,6 +152,7 @@ const BUILDING: Render = s => {
   if (b.jobs.length) out.push(`  ${singleJob(b) ? 'Workers' : 'Jobs'}: ${jobsLine(s, b)}${needs ? ` · ${needs}` : ''}`);
   // the projected work if the best free workers were added (the GUI's assign picker shows the same before and after)
   const adds = cs.filter(c => c.cmd.t === 'assign' && c.cmd.building === b.name && c.cmd.job === (JOBS[b.name]!.findIndex(j => j.kind === 'worker'))).slice(0, 3).map(c => ({ c, p: c.preview as { wp?: number; from?: number; to?: number } }));
+  for (const j of JOBS[b.name]!) if (whoRefusedText(s, j)) out.push(`  ${j.name}: ${whoRefusedText(s, j)}`); // D-0842: whom the Job's assign list leaves out, and why
   if (adds.length && adds[0]!.p.to != null) out.push(`  A free worker adds: ${adds.map(({ c, p }) => `${unitName(s, (c.cmd as { unit: string }).unit)} +${r1(p.wp ?? 0)} (work ${r1(p.from ?? 0)} → ${r1(p.to ?? 0)}) [${c.id}]`).join(' · ')}`);
   if (!b.jobs.length) out.push('  No Job: it runs on its effectiveness alone.');
   if (b.name === TORTURE) out.push(`  ${handling(s).text} (one Thrall master, a merc, handles ${P.captives.thrallsPerMaster}; with fewer, every thrall's Discipline falls in proportion)`); // D-0812 point 3
