@@ -156,7 +156,7 @@ export const P = {
     wantedTraitMod: 0.1,     // base.md Open details / balance.md: a wanted trait +10%
     toggleInputShare: 0.5,   // base.md Open details / balance.md: a toggle's inputs are worth half the extra output it adds
     minUnitWork: 0.5,        // sketch (base.md Open details "Unit work"): a unit's own work = tier value − its inputs' value, at least this
-    durableRate: 0.25,       // balance.md: durable goods drawn at 1/4 the basket rate
+    durableRate: 1,          // E-0353 (D-0806): 0.25 -> 1: a durable draws its tier's budget like any item, so switching one on never lowers the basket (at 0.25 seven durables cut it 0.022 to 0.052 WP)
     durableGoods: ['woodenware', 'pottery', 'glassware', 'iron tools', 'steel tools'], // balance.md / base.md Open details
     // build and upgrade costs (balance.md "Build and upgrade costs"): [WP of materials, gold] by the node's tier T1–T4
     // E-0039 r2: from T2 up, about 0.6–0.75 × the goods (goods walled 50–80% of blocked weeks while gold piled to 7k–27k;
@@ -239,7 +239,10 @@ export const P = {
     // an item draws its tier's WP budget of its good: its basket share x itemWp[tier] / goodValue(good) units (the value toggles divide by),
     // so a cheap good is drawn in bulk and a dear one sparingly for the same points (Washing 0.15 -> 0.375 water, Boots 0.15 -> 0.075 alone).
     // The budget is today's mean value of each tier's consumed item goods (1.08 / 2.48 / 5.35 / 13.95): total demand within 4% at wk 20 / 60 / 120
-    itemWp: [1, 2.5, 5.5, 14],
+    // E-0353 (D-0806, D-0800 point 4): 1 / 2.5 / 5.5 / 14 -> 1 / 1.5 / 3.5 / 7 inside the split basket, so a Morale point's weekly cost rises
+    // from tier 2 to tier 4 (0.031 / 0.024 / 0.039 WP a point with every item to the tier on -> 0.014 / 0.017 / 0.020) and the full tier-4
+    // basket (5.68 -> 3.46 WP a merc-week) is what a top home worker makes net of wage at week 211-240 (6.1 WP, 26 g)
+    itemWp: [1, 1.5, 3.5, 7],
     servicePerWp: 0.4,       // balance.md: service points = need building output × 0.4, added to each served merc's need score (E-0039 r1: was ÷ 4)
     // D-0546 (designer 2026-11-11: "it should give negative morale when unfulfilled"): the Morale a merc loses for each basic need its
     // week leaves unmet: Food when it gives no Food Morale (D-0307, D-0456 item 2: the ration alone included, as before), the others

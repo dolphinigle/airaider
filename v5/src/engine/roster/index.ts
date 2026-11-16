@@ -775,13 +775,18 @@ export function restockMarket(s: GameState): Ware[] {
   const worked = buildingOutput(s, 'Market') > 0, odds = ro.marketTicket;
   // D-0795: at most one plain Unknown a week, by chance; it takes the last of the week's wares' places
   const ticketAt = chance(r, worked ? odds.trader : odds.none) ? P.start.marketWares - 1 : -1;
+  // E-0353 (D-0802): the week's wares are distinct goods, none already on the stall (the standing goods included); a repeat only
+  // when fewer goods are eligible than wares (a tier-3 stall had sold "Water x5" three times)
+  const onStall = new Set<string>(standing), fresh = (xs: typeof goods): typeof goods => xs.filter(g => !onStall.has(g.name));
   for (let i = 0; i < P.start.marketWares; i++) {
     if (i === ticketAt) {
       const kind = drawKind(s); // D-0427: no relic kind; a Material only once the forge is open
       const t = marketTable(s);
       out.push(ticketWare(newTicket(s, kind, rowStar(s, t.steps, t.rows), level, 'market')));
     } else if (goods.length) {
-      const g = pick(r, mine.length && chance(r, ro.marketOwnGoods) ? mine : goods);
+      const pool = mine.length && chance(r, ro.marketOwnGoods) ? (fresh(mine).length ? fresh(mine) : fresh(goods)) : fresh(goods);
+      const g = pick(r, pool.length ? pool : goods);
+      onStall.add(g.name);
       out.push(ware({ kind: 'goods', ticket: null, good: g.name, qty: ro.marketGoodsQty, price: goodsPrice(g.name, ro.marketGoodsQty), needsTrader: i >= ro.marketSmallWares })); // D-0329: the first few are the small stock
     }
   }
