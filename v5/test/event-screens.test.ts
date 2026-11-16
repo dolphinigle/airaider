@@ -58,7 +58,7 @@ describe('D-0406: the Travelling Merchant on both UIs', () => {
     nextWeekQuest(s, []);
     const t = onScreen(s, 'market');
     expect(gui(Market, t)).toContain('Needs the Trader'); // D-0493: the Trader's wares under one 🔒 banner
-    expect(renderScreen(t, choices(t))).toContain('Strangers turn up rarely, more often with a Trader'); // D-0795
+    expect(renderScreen(t, choices(t))).toContain('Strangers turn up rarely without a Trader, often with one'); // D-0795
   });
   it('a ware can be bought with no Market built (the Buy choice exists)', () => {
     const s = merchantWeek(false, false), buy = choices(s).find(c => c.cmd.t === 'buyWare');

@@ -102,7 +102,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     const trader = traderAtWork(s), closed = !!b && b.tier < placeTier('Market'), away = !trader && !closed && (b?.jobs[0]?.workers.length ?? 0) > 0;
     // D-0329, D-0795: without a Trader the small stock of goods sells; the Trader opens the full goods stall; an Unknown that shows sells to anyone
     const out = [merchantStall(s) ? `Travelling Merchant's stall (event: every ware sells with no Trader${b ? '' : ', no Market built'}); prices ${P.quest.marketMarkup}× value, premium ${P.quest.premiumMarkup}×` : b ? `Market stall (${trader ? 'Trader at work: the full stall' : `${away ? 'the Trader is away on the quest' : closed ? `no Trader place until Tier ${placeTier('Market')}` : 'no Trader'}: the small stock of goods`}); prices ${P.quest.marketMarkup}× value, premium ${P.quest.premiumMarkup}×` : 'No Market built: selling only.'];
-    if (b || merchantStall(s)) out.push(marketTicketText());
+    if (b || merchantStall(s)) out.push(marketTicketText(s));
     if (isHalt(s)) out.push(`Winter: food costs ×${P.calendar.winterFoodMult} this week (no food is gathered).`);
     out.push(...m.map((w, i) => {
       const o = wareOffer(s, w), more = !trader && w.small ? ` (${w.qty} with the Trader, ${w.price} gold)` : '';
