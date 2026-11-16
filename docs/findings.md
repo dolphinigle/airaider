@@ -226,6 +226,7 @@ Rules:
 - **A need building's place tier needs the auto-player's tier-step habit to match.** Opening Morale places at tier 2 froze them at T1 until an unstaffed need building's tier step was scored as a staffed one's; then T2 freed early hands (5.33 -> 6.15) and lifted rungs (E-0340)
 - **One realtime take per voice set, cut by word timings and trimmed to the voiced stretch, passes 98% of 251 sets within four takes at about $0.035 a take; retakes don't fix a set whose wordless sounds run together (the cutter is the weak point)** (E-0293)
 - **After D-0791 every need item, dread item and all 66 toggles draw exactly their tier's WP budget; a fresh read-only audit that computes from the engine's data (not the balancer's own scripts) also catches readers left on the old rule, here the End-week shortage warning** (E-0351)
+- **A fresh decision-maker given the sources, not the coordinator's conclusions, found two structural faults a night of tuning to pass lines had not (two value systems: the Market sold 17 goods at or below their making cost)** (E-0352)
 
 ## Doesn't work
 
@@ -324,6 +325,7 @@ Rules:
 - **Asking a cheap model to invent a verbal habit or a 'cares' field makes mechanical lines: the habit becomes a catchphrase on every line, and a dealt stance label is said back word for word** (E-0215)
 - **A unit-art sprite prompt that tells the second work frame to keep 'the same scene' freezes the body.** It fixed props drawn in one frame only but drew ~50 of 185 A/B pairs near-identical; 'the same tool, object and carried items at the other end of its motion (the arms, hands and tool clearly moved)' gave distinct frames, and asking for every item in both frames then brought duplicates and extra hands (E-0213)
 - **Deaths cannot be tuned by quest difficulty while the fourth injury kills and a quest holds two or three fights: a merc leaving with at most one injury cannot die; raising the budget only loses quests** (E-0220)
+- **Tuning item budgets tier by tier does not make Morale progressively dearer while a need's draw is split across the items on: the basket costs Q x the MEAN budget while points ADD, so the weekly cost of a point fell fourfold after tier 1 (0.125 / 0.031 / 0.024 / 0.039 WP); check a cost curve on the whole basket, never on one item** (E-0352)
 ## Open
 
 - **Does a party coin autobattle make quests more fun?** Proxies say it beats plain coin tests: setup choices swing fights 0-95%, the best order changes by foe, close wins happen (E-0003). But nobody has played one as a player; win rates are not fun. Needs a playable, displayed fight the designer judges. (E-0001, E-0002, E-0003, D-0004)
