@@ -693,4 +693,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0814](D-0814-the-mercs-needed-to-handle-thralls-make-a-thrall-cost-a-whole-merc-s-place-five-thralls-a-master.md) | The mercs needed to handle thralls make a thrall cost a whole merc's place: five thralls a master | accepted | designer | 2026-11-16 |
 | [D-0815](D-0815-the-overall-manpower-limit-rises-with-the-prestige-ladder-s-rungs.md) | The overall manpower limit rises with the Prestige ladder's rungs | accepted | designer | 2026-11-16 |
 | [D-0816](D-0816-one-thrall-master-per-four-thralls-a-thrall-counts-0-75-a-shortfall-cuts-discipline-in-proportion.md) | One Thrall master per four thralls, a thrall counts 0.75; a shortfall cuts Discipline in proportion | accepted | designer | 2026-11-16 |
+| [D-0817](D-0817-human-mercs-carry-one-of-the-four-peoples-again-northern-western-eastern-southern.md) | "Human mercs carry one of the four peoples again: northern, western, eastern, southern" | accepted | designer | 2026-11-16 |
+| [D-0818](D-0818-the-four-human-peoples-are-races-in-their-own-right-a-proper-trait.md) | The four human peoples are races in their own right, a proper trait | accepted | designer | 2026-11-16 |
 <!-- index:end -->
