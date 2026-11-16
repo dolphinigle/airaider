@@ -1,0 +1,1503 @@
+{
+ "melee": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 165,
+  "skill": "Melee",
+  "name": "Korean village stick-fighter thrall",
+  "body": "a tall slender adult build: a modest bust, a slim waist, long legs, clear fair slender arms and waist, fair skin",
+  "face": "a Korean face: a long face with high cheekbones, long double-lidded eyes bright with a faraway look, straight brows, a straight nose, a wide dreamy smile, a defined jaw, black hair in a long loose braid over one shoulder, fair skin, a grown woman's face, a mature face",
+  "details": "a sky-blue silk flower pinned in her hair, kept from her old life",
+  "clothes": "a faded oatmeal cotton top over a wrapped cotton chest cloth, and trousers wrapped snug to her figure with grey cloth strips, straw sandals; no restraints",
+  "gear": "a wooden practice sword",
+  "colors": [
+   "oatmeal",
+   "grey",
+   "sky blue"
+  ],
+  "personality": "dreamy, cheerful, forgets where she is",
+  "expression": "a big, bright, dreamy grin",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "none",
+  "splash": "twirling the wooden practice sword overhead in a stick-fighter's spin mid-step, the long braid flying out, the other arm out for balance, a big bright dreamy grin at the viewer",
+  "faces": {
+   "neutral": "an easy, contented, faraway smile",
+   "happy": "a big laughing grin, the eyes squeezed shut",
+   "serious": "puffed cheeks, the brows scrunched",
+   "shocked": "a round-mouthed 'oh', the eyes turned to big white dots"
+  },
+  "sheet": {
+   "idle": "swaying from foot to foot, feet apart, the wooden practice sword held upright in her right hand, gazing dreamily off to the right",
+   "windup": "feet apart, the body turned, the wooden sword drawn back upright beside her left ear in both hands",
+   "attack": "a spinning sweep to the right with the front knee bent, the wooden practice sword swung out level to the right at full reach, the braid flying",
+   "hurt": "knocked back a step with the feet apart, the wooden sword upright in her right hand, a wince, the top torn at the sleeves and midriff, the trousers torn at the knee, the chest cloth and trousers stay on and whole",
+   "victory": "hopping on one foot, the wooden sword raised upright at head height, a big laughing grin",
+   "serious": "feet apart in a low stick-fighter's stance, the wooden sword held upright before her, puffed cheeks, eyes to the right",
+   "leisure": "feet together, the wooden sword point-down under one hand, touching the sky-blue silk flower in her hair, humming with a faraway look",
+   "rest": {
+    "pose": "sitting with her legs stretched out and crossed at the ankle, leaning back on both hands, the wooden sword across her lap",
+    "a": "watching the clouds, a dreamy smile",
+    "b": "a sleepy yawn"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "feet apart, the wooden sword thrust through her sash at the hip, hauling one bucket of water up from her feet in both hands",
+    "a": "crouched, both hands on the bucket handle at her feet, the wooden sword at her hip",
+    "b": "standing, the bucket lifted to her hip, water slopping, a dreamy grin, the wooden sword at her hip"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the wooden practice sword upright in her right hand as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the wooden practice sword upright in her right hand"
+  },
+  "_sheet": {
+   "id": "easterner-woman/melee",
+   "cls": "Melee",
+   "heritage": "korean",
+   "skin": null,
+   "look": "a Korean face: a long face with high cheekbones, long double-lidded eyes bright with a faraway look, straight brows, a straight nose, a wide dreamy smile, a defined jaw, black hair in a long loose braid over one shoulder, fair skin, a grown woman's face",
+   "body_note": "clear fair slender arms and waist",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "airhead",
+   "before": "the stick-fighting champion of her village's harvest games, who forgot her own bouts' scores",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "ranged": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 166,
+  "skill": "Ranged",
+  "name": "Chinese archery-booth hostess thrall",
+  "body": "a tall slender adult build: a modest bust, a slim waist, long legs, fair slender arms, fair skin",
+  "face": "a Chinese face: long heavy-lidded phoenix eyes, arched willow brows, a small nose, a teasing red mouth, long black hair in a loose side braid, fair skin, high cheekbones, a long jaw, fine lines at the eyes, a mature face",
+  "details": "a red-and-gold tassel earring, kept from her old life",
+  "clothes": "a long-sleeved faded grey cotton dress to the ankle with a high side slit over snug grey cotton shorts to mid-thigh, a sacking sash; no restraints",
+  "gear": "a quiver of blunt practice arrows",
+  "colors": [
+   "grey",
+   "sacking",
+   "tassel red-gold"
+  ],
+  "personality": "teasing, playful, loves to tempt",
+  "expression": "a warm, knowing wink over a teasing smile",
+  "persona": "Charmer",
+  "temperament": "Charmer",
+  "weight": "none",
+  "splash": "drawing one blunt practice arrow from the quiver at her hip and twirling it under her chin mid-turn, glancing back over one shoulder, the side braid swinging, a warm knowing wink at the viewer over a teasing smile",
+  "faces": {
+   "neutral": "a sly, warm little smile",
+   "happy": "a playful wink and a grin",
+   "serious": "a sulky look, the red lips pressed",
+   "shocked": "a hand to the mouth, the cheeks pink, the eyes wide"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the quiver of blunt arrows at her left hip, one arrow tapped against her red lips, a teasing smile to the right",
+   "windup": "feet apart, the body turned, one blunt arrow drawn back beside her ear between two fingers, the quiver at her hip",
+   "attack": "a flicking throw to the right with the front knee bent, one blunt arrow flung out like a dart flying to the right, the quiver at her hip",
+   "hurt": "knocked back a step with the feet apart, the quiver clutched to her hip, a wince, the dress torn at the sleeves and hem, the shorts and dress stay on and whole over the bust and hips",
+   "victory": "feet crossed at the ankles, one blunt arrow held up between two fingers like a rose at her lips, a playful wink",
+   "serious": "feet apart, sighting along one blunt arrow at eye height, the quiver at her hip, a sulky look to the right",
+   "leisure": "weight on one hip, feet together, flicking the red-and-gold tassel earring with one finger, the quiver at her hip, a teasing smile",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the quiver across her lap, fanning herself with one hand",
+    "a": "fanning, a lazy smile",
+    "b": "a sly wink to the right"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "feet apart, juggling three blunt practice arrows for the mercs, the quiver at her hip",
+    "a": "three blunt arrows tossed spinning at head height, the quiver at her hip",
+    "b": "two arrows caught, the third spinning, a wink, the quiver at her hip"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the quiver of blunt arrows at her left hip, one arrow twirled in her right hand as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the quiver of blunt arrows at her left hip"
+  },
+  "_sheet": {
+   "id": "easterner-woman/ranged",
+   "cls": "Ranged",
+   "heritage": "chinese",
+   "skin": null,
+   "look": "a Chinese face: long heavy-lidded phoenix eyes, arched willow brows, a small nose, a teasing red mouth, long black hair in a loose side braid, fair skin",
+   "body_note": "fair slender arms",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "smug tease",
+   "before": "the hostess of an archery booth who out-shot her customers and teased them into another round",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "magic": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 166,
+  "skill": "Magic",
+  "name": "Japanese firefly-light mage thrall",
+  "body": "a voluptuous adult build: a large bust, a narrow waist, wide hips, full thighs, fair bare shoulders and collarbones above the wide neckline, fair skin",
+  "face": "a Japanese face: a long oval face with sharp cheekbones, lowered narrow single-lidded eyes, thin straight brows, a small straight nose, a pressed mouth, straight black hair to the waist with a blunt fringe, fair skin, a grown woman in her thirties, a mature face",
+  "details": "a pale-green glass bead hairpin, kept from her old life",
+  "clothes": "a faded bone cotton wrap dress, loose and low at the neckline and slipping wide over her shoulders over a wrapped cotton chest cloth, the bust fully covered, tied with a sacking sash, bare feet; restraints: a broad flat iron collar, its front smooth and plain all the way round, a short length of chain hanging from one side, hanging loose and low on her collarbones with clear space at her throat, and iron manacles on both wrists joined by a short chain",
+  "gear": "a dim spell-lamp",
+  "colors": [
+   "bone",
+   "sacking",
+   "pale green"
+  ],
+  "personality": "quiet, shy, speaks only when spoken to",
+  "expression": "a shy, blushing glance away, the lips pressed together",
+  "persona": "Shy",
+  "temperament": "Shy",
+  "weight": "middle",
+  "splash": "turning shyly away mid-step as fireflies of pale light swirl out of the dim spell-lamp held in her chained hands, the long black hair swaying, a shy blushing glance away from the viewer, the lips pressed together",
+  "faces": {
+   "neutral": "a shy look, the eyes lowered",
+   "happy": "a small, bashful smile, the cheeks pink",
+   "serious": "a nervous, determined frown",
+   "shocked": "flustered: the face bright red, the eyes wide, a big sweat drop"
+  },
+  "sheet": {
+   "idle": "feet together, turned half away, the dim spell-lamp held at her chest in both chained hands, a firefly drifting round it, glancing down and to the right",
+   "windup": "feet apart, the body turned away, the spell-lamp drawn in to her chest in both chained hands, fireflies gathering",
+   "attack": "feet apart with the front knee bent, the spell-lamp thrust out to the right in both chained hands, a swarm of glowing fireflies streaming out to the right and bursting",
+   "hurt": "knocked back a step with the feet apart, the spell-lamp hugged to her chest in both chained hands, a wince, the wrap dress torn at the sleeves and hem, the chest cloth and dress stay on and whole",
+   "victory": "feet together, the spell-lamp held up at chin height in her chained hands, one firefly landing on her nose, a small bashful smile",
+   "serious": "feet apart, the spell-lamp held before her in both chained hands, its light flaring, a nervous determined frown to the right",
+   "leisure": "kneeling in seiza, the spell-lamp on the ground before her knees, one firefly resting on a fingertip of her chained hands, a small private smile",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the spell-lamp in her lap in both chained hands, glowing low",
+    "a": "the eyes closed, the head bowed",
+    "b": "peeking to the right, a shy smile"
+   },
+   "work": {
+    "trade": "Nature",
+    "pose": "feet together, watering one potted flower at her feet from a small clay jug in her chained hands, the spell-lamp hanging from her wrist",
+    "a": "the clay jug tipped over the potted flower in her chained hands",
+    "b": "the potted flower glowing with fireflies, a bashful smile, the clay jug in her chained hands"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the dim spell-lamp held at her chest in both chained hands as in idle, the head ducked",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the dim spell-lamp at her chest in both chained hands"
+  },
+  "_sheet": {
+   "id": "easterner-woman/magic",
+   "cls": "Magic",
+   "heritage": "japanese",
+   "skin": null,
+   "look": "a Japanese face: a long oval face with sharp cheekbones, lowered narrow single-lidded eyes, thin straight brows, a small straight nose, a pressed mouth, straight black hair to the waist with a blunt fringe, fair skin, a grown woman in her thirties",
+   "body_note": "fair bare shoulders and collarbones above the wide neckline",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "dandere",
+   "before": "a quiet mage who called up fireflies of light for a lord's night gardens and spoke to no guest",
+   "rags_cut": "open",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "hanging",
+    "front": "plain"
+   }
+  }
+ },
+ "spirit": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 164,
+  "skill": "Spirit",
+  "name": "Korean lantern-festival keeper thrall",
+  "body": "a voluptuous adult build: a large bust, a narrow waist, wide hips, full thighs, warm light-tan forearms and a full figure, warm light-tan skin",
+  "face": "a Korean face: a heart-shaped face with high round cheekbones, crescent-shaped single-lidded eyes, a short straight nose, a wide smile with dimples, black hair cut in a blunt shoulder-length bob, warm light-tan skin, a mature face, a strong jaw, fine lines at the eyes, a mature face",
+  "details": "a magenta silk tassel at her wrist, kept from her old life",
+  "clothes": "a long-sleeved faded oatmeal hemp dress to the ankle, a sacking sash; restraints: only a pair of rough rawhide cuffs on her wrists, tied with cord, unchained",
+  "gear": "a carved spirit charm",
+  "colors": [
+   "oatmeal",
+   "hemp",
+   "magenta"
+  ],
+  "personality": "bubbly, energetic, cheers everyone up",
+  "expression": "a big, bright grin, the eyes crinkled",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "light",
+  "splash": "spinning on one foot with the carved spirit charm swung round her on its cord, small glowing lantern lights bobbing up in its wake, the long dress swirling, a big bright grin at the viewer, the eyes crinkled",
+  "faces": {
+   "neutral": "an easy, contented smile",
+   "happy": "a big laughing grin, the eyes squeezed shut",
+   "serious": "puffed cheeks, the brows scrunched",
+   "shocked": "a round-mouthed 'oh', the eyes wide, the bob flicked up"
+  },
+  "sheet": {
+   "idle": "bouncing on her toes with the feet apart, the carved spirit charm swinging from its cord in her right hand, a bright grin to the right",
+   "windup": "feet apart, the body turned, the spirit charm whirled back on its cord beside her shoulder",
+   "attack": "feet apart with the front knee bent, the spirit charm flung out to the right on its cord, a stream of glowing lantern lights bursting out to the right",
+   "hurt": "knocked back a step with the feet apart, the charm clutched to her chest, a wince through gritted teeth, the dress torn at the sleeves and hem, the dress stays on and whole over the bust and hips",
+   "victory": "hopping with the feet together, the spirit charm held up at head height, a ring of small lantern lights round her, laughing",
+   "serious": "feet apart, the spirit charm held up before her face on its cord, puffed cheeks, eyes to the right",
+   "leisure": "feet together, the charm hanging from her wrist, twirling the magenta silk tassel at her other wrist, singing",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the spirit charm in her lap, eating one rice cake",
+    "a": "a big bite of rice cake",
+    "b": "a happy hum, the eyes crinkled"
+   },
+   "work": {
+    "trade": "Doctor",
+    "pose": "feet apart in the bathhouse, folding one linen towel against her chest, the spirit charm hanging from her wrist",
+    "a": "the linen towel shaken out at chest height, the charm at her wrist",
+    "b": "the linen towel folded neatly to her chest, a grin, the charm at her wrist"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the carved spirit charm swinging on its cord from her right hand as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the carved spirit charm on its cord in her right hand"
+  },
+  "_sheet": {
+   "id": "easterner-woman/spirit",
+   "cls": "Spirit",
+   "heritage": "korean",
+   "skin": null,
+   "look": "a Korean face: a heart-shaped face with high round cheekbones, crescent-shaped single-lidded eyes, a short straight nose, a wide smile with dimples, black hair cut in a blunt shoulder-length bob, warm light-tan skin, a mature face",
+   "body_note": "warm light-tan forearms and a full figure",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "genki",
+   "before": "the keeper of a village's lantern festival, who hung a thousand spirit lanterns every spring",
+   "rags_cut": "covered",
+   "pieces": [
+    "rough hide cuffs at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "nature": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 167,
+  "skill": "Nature",
+  "name": "Korean ginseng-grower thrall",
+  "body": "a tall slender adult build: a modest bust, a slim waist, long legs, pale fair bare shoulders and collarbones above the open neckline, pale fair skin",
+  "face": "a Korean face: cool long single-lidded eyes, straight dark brows, a high small nose, a still mouth, a sharp V-shaped jaw, straight black hair in a chin-length bob, pale fair skin, high cheekbones, a mature face",
+  "details": "a turquoise seed bead on a cord, kept from her old life",
+  "clothes": "a sleeveless faded grey hemp top with a low open neckline over a wrapped hemp chest cloth, the bust fully covered, a long loose wrap skirt, bare feet; restraints: a thin hammered iron collar, its front smooth and plain all the way round, a short length of chain hanging from one side, hanging loose and low on her collarbones with clear space at her throat, and rawhide cuffs at the wrists tied together with a short cord",
+  "gear": "a basket of ginseng roots",
+  "colors": [
+   "grey",
+   "hemp",
+   "turquoise"
+  ],
+  "personality": "cool, quiet, distant",
+  "expression": "a cool, blank, unreadable face, the eyes far away",
+  "persona": "Cold",
+  "temperament": "Cold",
+  "weight": "middle",
+  "splash": "turning away mid-step with the basket of ginseng roots swung onto her hip in her bound hands, the long wrap skirt swirling, the bob swinging, a cool blank unreadable face at the viewer, the eyes far away",
+  "faces": {
+   "neutral": "a blank, unreadable face",
+   "happy": "the faintest hint of a smile at one corner of the mouth",
+   "serious": "a cold, level stare",
+   "shocked": "a rare crack: the eyes slightly widened, the mouth a thin line"
+  },
+  "sheet": {
+   "idle": "feet apart, the weight on one hip, the basket of ginseng roots on her left hip in both bound hands, a blank look to the right",
+   "windup": "feet apart, the body turned, one gnarled ginseng root drawn back beside her ear in both bound hands, the basket on her hip",
+   "attack": "feet apart with the front knee bent, one gnarled ginseng root hurled from her bound hands spinning out to the right, the basket on her hip",
+   "hurt": "knocked back a step with the feet apart, the basket clutched to her hip in both bound hands, a hiss, the top and skirt torn at the hem, the chest cloth and skirt stay on and whole over the bust and hips",
+   "victory": "feet together, one perfect ginseng root held up at chin height in her bound hands, the faintest smile",
+   "serious": "feet apart, the basket held tight to her hip in both bound hands, a cold level stare to the right",
+   "leisure": "feet together, the basket at her feet against her shin, rolling the turquoise seed bead on its cord between her bound fingers, a far-off look",
+   "rest": {
+    "pose": "sitting with her legs stretched out and crossed at the ankle, the basket in her lap, the bound hands on its rim",
+    "a": "watching to the right, still",
+    "b": "the eyes closed, a slow breath"
+   },
+   "work": {
+    "trade": "Nature",
+    "pose": "kneeling with the knees together, digging one ginseng root out of the soil before her knees with her bound hands, the basket by her hip",
+    "a": "both bound hands brushing soil from round the root, the basket by her hip",
+    "b": "the ginseng root lifted whole in her bound hands, the basket by her hip"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the basket of ginseng roots on her left hip in both bound hands as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the basket of ginseng roots on her left hip in both bound hands"
+  },
+  "_sheet": {
+   "id": "easterner-woman/nature",
+   "cls": "Work",
+   "heritage": "korean",
+   "skin": null,
+   "look": "a Korean face: cool long single-lidded eyes, straight dark brows, a high small nose, a still mouth, a sharp V-shaped jaw, straight black hair in a chin-length bob, pale fair skin",
+   "body_note": "pale fair bare shoulders and collarbones above the open neckline",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "kuudere",
+   "before": "a ginseng grower who tended a hidden mountain field for twelve years and told no one where it was",
+   "rags_cut": "open",
+   "pieces": [
+    "hide cuffs at the wrists tied together with cord"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "hanging",
+    "front": "plain"
+   }
+  }
+ },
+ "athletics": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 168,
+  "skill": "Athletics",
+  "name": "Korean ssireum wrestler thrall",
+  "body": "a tall slender adult build: a modest bust, a slim waist, long legs, light tan wiry arms and shoulders, light tan skin",
+  "face": "a Korean face: sharp narrow single-lidded eyes, heavy straight brows, a short straight nose, a sullen mouth, a strong jaw, black hair shaved close at the sides with a short thick braid at the back, light tan skin, a mature face",
+  "details": "a scrap of faded blue sash tied round her wrist, kept from her old life",
+  "clothes": "a long-sleeved dun hemp jacket tied closed and loose trousers wrapped at the shins, a sacking sash; restraints: rawhide cuffs at the wrists tied together with a short cord",
+  "gear": "a heavy log on one shoulder",
+  "colors": [
+   "dun",
+   "sacking",
+   "sash blue"
+  ],
+  "personality": "bullying, sullen, resents everyone",
+  "expression": "a seething, resentful scowl",
+  "persona": "Resentful",
+  "temperament": "Resentful",
+  "weight": "middle",
+  "splash": "heaving the heavy log off her shoulder in her bound hands mid-twist as if to throw it down, the feet planted wide, the short braid whipping, a seething resentful scowl at the viewer",
+  "faces": {
+   "neutral": "a sullen, resentful glower",
+   "happy": "a grudging, crooked half-smile",
+   "serious": "a furious glare, the teeth gritted",
+   "shocked": "the eyes wide under lowered brows, the mouth open"
+  },
+  "sheet": {
+   "idle": "feet apart, the heavy log stood on end against her right shoulder in both bound hands, its top no higher than her head, a sullen glower to the right",
+   "windup": "feet apart, knees bent, the log swung down to her chest in both bound hands, the teeth gritted",
+   "attack": "feet planted apart with the front knee bent, the heavy log rammed out to the right from her bound hands at full reach",
+   "hurt": "knocked back a step with the feet apart, the log hugged to her chest in both bound hands, a hiss, the jacket torn at the sleeves and hem, the trousers torn at the knee, the jacket and trousers stay on and whole",
+   "victory": "feet apart, the log stood on end before her, both bound hands slapped down on its top, a grudging crooked half-smile",
+   "serious": "feet apart, the log stood upright at her side under both bound hands, the head lowered, a furious glare to the right",
+   "leisure": "feet apart, leaning back against the log stood upright beside her, picking at the faded blue sash scrap on her wrist with her bound hands, a sulky scowl",
+   "rest": {
+    "pose": "sitting on the log laid at her feet with the knees apart and the bound wrists resting between them",
+    "a": "glaring to the right",
+    "b": "spitting aside, a bitter huff"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "feet apart, rolling the heavy log over on the ground at her feet with her bound hands to stack it",
+    "a": "bent at the knees, both bound hands gripping the log at her feet",
+    "b": "the log heaved over at her feet in her bound hands, a scowl"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the heavy log stood on end against her right shoulder in both bound hands as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the heavy log on end against her right shoulder in both bound hands"
+  },
+  "_sheet": {
+   "id": "easterner-woman/athletics",
+   "cls": "Work",
+   "heritage": "korean",
+   "skin": null,
+   "look": "a Korean face: sharp narrow single-lidded eyes, heavy straight brows, a short straight nose, a sullen mouth, a strong jaw, black hair shaved close at the sides with a short thick braid at the back, light tan skin",
+   "body_note": "light tan wiry arms and shoulders",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "bully",
+   "before": "a village wrestler who bullied her way to the harvest-games title and threw everyone who laughed",
+   "rags_cut": "covered",
+   "pieces": [
+    "hide cuffs at the wrists tied together with cord"
+   ],
+   "collar": "none"
+  }
+ },
+ "mining": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 164,
+  "skill": "Mining",
+  "name": "Chinese coal-pit hauler thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, round hips, strong legs, light tan arms and a curvy waist smudged with coal, light tan skin",
+  "face": "a Chinese face: lazy half-lidded phoenix eyes, soft arched brows, a small upturned nose, a full amused mouth, black hair bound up in a grey cloth, light tan skin smudged with coal, high cheekbones, a strong jaw, fine lines at the eyes, a mature face",
+  "details": "a cinnabar-red bead on a cord, kept from her old life",
+  "clothes": "a dun cotton top over a wrapped cotton chest cloth, and trousers wrapped snug to her figure with cloth strips, coal-dusted; no restraints",
+  "gear": "a basket of coal on one hip",
+  "colors": [
+   "dun",
+   "cloth grey",
+   "cinnabar"
+  ],
+  "personality": "lazy, easygoing, unbothered",
+  "expression": "a calm, amused half-smile, the eyes heavy and lazy",
+  "persona": "Unruffled",
+  "temperament": "Unruffled",
+  "weight": "none",
+  "splash": "swinging the basket of coal up onto her hip in one lazy heave mid-stroll, a lump of coal bouncing off the top, the free hand waving it off, a calm amused half-smile at the viewer, the eyes heavy and lazy",
+  "faces": {
+   "neutral": "a relaxed, amused look",
+   "happy": "a lazy, knowing smile",
+   "serious": "a cool, level look, unhurried",
+   "shocked": "one eyebrow raised in mild surprise, a smudge of coal on the nose"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the basket of coal on her left hip under one arm, the other hand stifling a yawn, a lazy look to the right",
+   "windup": "feet apart, the body turned, one lump of coal drawn back beside her ear, the basket on her hip",
+   "attack": "a lazy sidearm throw to the right with the front knee bent, one lump of coal flung out to the right in a puff of black dust, the basket on her hip",
+   "hurt": "knocked back a step with the feet apart, the basket clutched to her hip, coal spilling, a wince, the top torn at the sleeves and midriff, the trousers torn at the knee, the chest cloth and trousers stay on and whole",
+   "victory": "feet crossed at the ankles, the basket on her hip, a slow stretch with one arm at head height, a lazy knowing smile",
+   "serious": "feet apart, the basket at her hip, weighing one lump of coal in her palm, a cool level look to the right",
+   "leisure": "leaning back on one heel, feet apart, the basket at her feet, dusting coal from the cinnabar-red bead on its cord, a lazy smile",
+   "rest": {
+    "pose": "lying curled on one side on the ground, the head on her arm, the basket of coal by her knees",
+    "a": "dozing",
+    "b": "one eye cracked open to the right"
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "bent at the knees with the feet apart, scooping coal from a small heap at her feet into the basket on her hip with one hand",
+    "a": "one hand full of coal over the basket, the heap at her feet",
+    "b": "the coal dropped into the basket on her hip, a lazy yawn, the heap at her feet"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the basket of coal on her left hip under one arm as in idle, the free arm swinging lazily",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the basket of coal on her left hip"
+  },
+  "_sheet": {
+   "id": "easterner-woman/mining",
+   "cls": "Work",
+   "heritage": "chinese",
+   "skin": null,
+   "look": "a Chinese face: lazy half-lidded phoenix eyes, soft arched brows, a small upturned nose, a full amused mouth, black hair bound up in a grey cloth, light tan skin smudged with coal",
+   "body_note": "light tan arms and a curvy waist smudged with coal",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "lazy / laid-back",
+   "before": "a coal hauler who dragged baskets up the pit ladders, slowly, and never once hurried",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "cooking": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 165,
+  "skill": "Cooking",
+  "name": "Chinese dumpling-maker thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, round hips, strong legs, fair bare midriff, arms and legs, fair skin",
+  "face": "a Chinese face: a long angular face with high cheekbones, lowered narrow eyes, thin willow brows, a straight nose, a small serious mouth, black hair in a plain low bun, fair skin, a woman in her thirties, a mature face",
+  "details": "a jade bangle on one wrist, kept from her old life",
+  "clothes": "a short undyed cotton wrap top wrapped firmly over the bust and snug short oatmeal trousers to mid-thigh, her midriff and legs bare, flour on her hands, bare feet; restraints: only a thin iron band collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "gear": "a bamboo steamer of dumplings",
+  "colors": [
+   "undyed",
+   "oatmeal",
+   "jade"
+  ],
+  "personality": "shy, quiet, hides in her work",
+  "expression": "a shy, blushing glance down at her hands",
+  "persona": "Shy",
+  "temperament": "Shy",
+  "weight": "light",
+  "splash": "ducking her head mid-turn as she lifts the lid of the bamboo steamer of dumplings, a burst of steam billowing out to the side, a shy blushing glance down at her hands",
+  "faces": {
+   "neutral": "a shy look, the eyes lowered",
+   "happy": "a small, bashful smile, the cheeks pink",
+   "serious": "a nervous, determined frown",
+   "shocked": "flustered: the face bright red, steam puffing from the ears"
+  },
+  "sheet": {
+   "idle": "feet together, turned a little away, the bamboo steamer held at her chest in both hands, glancing down and to the right",
+   "windup": "feet apart, the body turned away, one dumpling drawn back beside her ear, the steamer in her other hand",
+   "attack": "feet apart with the front knee bent, the steamer lid flipped open, a scalding cloud of steam and one dumpling flung out to the right",
+   "hurt": "knocked back a step with the feet apart, the steamer hugged to her chest, a wince, the wrap top frayed at its loose end, the trousers torn at the hem, the wrap top and trousers stay on and whole",
+   "victory": "feet together, the steamer held up at chin height, peeking over the lid with a small bashful smile",
+   "serious": "feet apart, the steamer held close in both hands, a nervous determined frown to the right",
+   "leisure": "feet together, the steamer in the crook of one arm, nibbling one dumpling with a small hidden smile, the jade bangle on her wrist",
+   "rest": {
+    "pose": "sitting curled with the knees drawn up together, the steamer on her knees, the arms round it",
+    "a": "peeking over the steamer to the right",
+    "b": "the eyes closed, the cheek on the lid"
+   },
+   "work": {
+    "trade": "Cooking",
+    "pose": "feet together, folding one dumpling with her floury fingers, the open steamer in the crook of her arm",
+    "a": "the dumpling pinched shut between her floury fingers, the steamer in her arm",
+    "b": "the dumpling set in the open steamer, a small proud smile"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the bamboo steamer held at her chest in both hands as in idle, the head ducked",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the bamboo steamer at her chest in both hands"
+  },
+  "_sheet": {
+   "id": "easterner-woman/cooking",
+   "cls": "Work",
+   "heritage": "chinese",
+   "skin": null,
+   "look": "a Chinese face: a long angular face with high cheekbones, lowered narrow eyes, thin willow brows, a straight nose, a small serious mouth, black hair in a plain low bun, fair skin, a woman in her thirties",
+   "body_note": "fair bare midriff, arms and legs",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "recluse",
+   "before": "a dumpling maker who folded a thousand dumplings a day in a back kitchen and served none of them herself",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "crafting": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 166,
+  "skill": "Crafting",
+  "name": "Korean lacquer-box maker thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, round hips, strong legs, clear fair shoulders and cleavage at the open neckline, fair skin",
+  "face": "a Korean face: elegant long double-lidded eyes, soft straight brows, a small high nose, a knowing smile, a slim jaw, black hair in a loose low bun with a wooden pin, fair skin, high cheekbones, a mature face",
+  "details": "an oxblood-red lacquered hairpin, kept from her old life",
+  "clothes": "a faded bone hemp top with a low open neckline showing cleavage over a laced hemp bodice, the bust fully covered, a long loose grey skirt, bare feet; restraints: only a pair of rough rawhide cuffs on her wrists, tied with cord, unchained",
+  "gear": "a small lacquered wooden box",
+  "colors": [
+   "bone",
+   "grey",
+   "oxblood"
+  ],
+  "personality": "calm, warm, big-sisterly",
+  "expression": "a calm, amused half-smile, big-sisterly",
+  "persona": "Unruffled",
+  "temperament": "Unruffled",
+  "weight": "light",
+  "splash": "tossing the small lacquered box up in one lazy hand mid-stroll and catching it at her hip, the long skirt swaying, the loose bun slipping, a calm amused half-smile at the viewer",
+  "faces": {
+   "neutral": "a relaxed, amused look",
+   "happy": "a lazy, knowing smile, big-sisterly",
+   "serious": "a cool, level look, unhurried",
+   "shocked": "one eyebrow raised in mild surprise"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the small lacquered box in her left palm, tapping its lid with one finger, an amused look to the right",
+   "windup": "feet apart, the body turned, the lacquered box drawn back beside her ear",
+   "attack": "a smooth sidearm throw to the right with the front knee bent, the lacquered box skimmed out spinning to the right",
+   "hurt": "knocked back a step with the feet apart, the box clutched to her chest, a wince through a tight smile, the top and skirt torn at the hem, the bodice and skirt stay on and whole over the bust and hips",
+   "victory": "feet crossed at the ankles, the box opened at chest height to show it flawless inside, a lazy knowing smile",
+   "serious": "feet apart, the box held up at eye height, checking its seam, a cool level look to the right",
+   "leisure": "feet together, the box tucked in the crook of her arm, sliding the oxblood-red hairpin back into her bun, a lazy smile",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, leaning on one hand, the lacquered box on her knee",
+    "a": "a lazy smile, the eyes half shut",
+    "b": "a slow yawn behind one hand"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "sitting on her heels, brushing one thin coat of lacquer onto the small wooden box held in her palm",
+    "a": "the small brush stroked along the box lid",
+    "b": "the box held up and turned to the light, a slow smile"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the small lacquered box in her left palm as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the small lacquered box in her left palm"
+  },
+  "_sheet": {
+   "id": "easterner-woman/crafting",
+   "cls": "Work",
+   "heritage": "korean",
+   "skin": null,
+   "look": "a Korean face: elegant long double-lidded eyes, soft straight brows, a small high nose, a knowing smile, a slim jaw, black hair in a loose low bun with a wooden pin, fair skin",
+   "body_note": "clear fair shoulders and cleavage at the open neckline",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "onee-san",
+   "before": "a lacquer-box maker whose boxes took a year each and whose customers waited without complaint",
+   "rags_cut": "open",
+   "pieces": [
+    "rough hide cuffs at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "tailoring": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 169,
+  "skill": "Tailoring",
+  "name": "Chinese brocade-weaver thrall",
+  "body": "a tall slender adult build: a modest bust, a slim waist, long legs, pale bare midriff, arms and long legs, pale skin",
+  "face": "a Chinese face: long half-lidded almond eyes, thin arched brows, a delicate nose, an unreadable closed mouth, very long straight black hair loose to the hips, pale skin, high cheekbones, a long jaw, a mature face",
+  "details": "a gold-thread embroidered pouch at her hip, kept from her old life",
+  "clothes": "a short faded grey cotton wrap top wrapped firmly over the bust and a short undyed wrap skirt over snug cotton shorts to mid-thigh, her midriff and legs bare, bare feet; restraints: only a rawhide cord collar, knotted and worn tan, its front smooth and plain all the way round, hanging loose and low like a necklace on her collarbones with clear space at her throat",
+  "gear": "a weaver's shuttle",
+  "colors": [
+   "grey",
+   "undyed",
+   "gold thread"
+  ],
+  "personality": "mysterious, distant, unreadable",
+  "expression": "a cool, blank, unreadable face, the eyes half lidded",
+  "persona": "Cold",
+  "temperament": "Cold",
+  "weight": "light",
+  "splash": "unspooling a long silver thread from the weaver's shuttle in one slow sweeping spin, the thread curling round her in the air, the very long hair fanning out, a cool blank unreadable face at the viewer",
+  "faces": {
+   "neutral": "a blank, unreadable face, the eyes half lidded",
+   "happy": "the faintest hint of a smile at one corner of the mouth",
+   "serious": "a cold, level stare",
+   "shocked": "a rare crack: the eyes slightly widened, the mouth a thin line"
+  },
+  "sheet": {
+   "idle": "feet together, turned slightly, the weaver's shuttle held upright at her chest, the thread wrapped round her fingers, a blank look to the right",
+   "windup": "feet apart, the body turned, the shuttle drawn back beside her ear, its thread trailing",
+   "attack": "feet apart with the front knee bent, the shuttle flung out to the right, a long taut thread whipping out behind it to the right",
+   "hurt": "knocked back a step with the feet apart, the shuttle clutched to her chest, a hiss, the skirt torn at the hem, the wrap top frayed at its loose end, the wrap top and shorts stay on and whole",
+   "victory": "feet together, the shuttle spun once on its thread and caught at chin height, the faintest smile",
+   "serious": "feet apart, the thread pulled taut between her hands at chest height, a cold level stare to the right",
+   "leisure": "feet together, the shuttle in one hand, smoothing the gold-thread embroidered pouch at her hip with her fingertips, a far-off look",
+   "rest": {
+    "pose": "sitting upright in seiza, the shuttle in her lap in both hands, the long hair pooled round her",
+    "a": "the eyes closed, perfectly still",
+    "b": "one eye opened to the right"
+   },
+   "work": {
+    "trade": "Tailoring",
+    "pose": "sitting on her heels with the knees together, weaving on one small hand loom on her thighs, passing the shuttle through the threads",
+    "a": "the shuttle passed through the threads of the hand loom",
+    "b": "the weft pressed down on the hand loom, the shuttle in her fingers"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the weaver's shuttle held upright at her chest as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the weaver's shuttle upright at her chest"
+  },
+  "_sheet": {
+   "id": "easterner-woman/tailoring",
+   "cls": "Work",
+   "heritage": "chinese",
+   "skin": null,
+   "look": "a Chinese face: long half-lidded almond eyes, thin arched brows, a delicate nose, an unreadable closed mouth, very long straight black hair loose to the hips, pale skin",
+   "body_note": "pale bare midriff, arms and long legs",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "mysterious",
+   "before": "a brocade weaver of a silk house whose patterns no one else could copy, or read",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "survival": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 166,
+  "skill": "Survival",
+  "name": "Japanese bamboo-cutter thrall",
+  "body": "a tall slender adult build: a modest bust, a slim waist, long legs, light tan slender arms and legs, light tan skin",
+  "face": "a Japanese face: a long face with high cheekbones and a strong jaw, laughing almond-shaped double-lidded eyes with fine lines at the corners, a straight nose, a lopsided grin, a smudge on one cheekbone, short messy dark-brown hair with a leaf caught in it, light tan skin, a grown woman's face, a mature face",
+  "details": "a sunflower-yellow hair tie, kept from her old life",
+  "clothes": "a dun hemp top over a wrapped hemp chest cloth, and short trousers to mid-thigh wrapped snug with cloth strips, wrapped shins, straw sandals; no restraints",
+  "gear": "a bundle of bamboo canes under one arm",
+  "colors": [
+   "dun",
+   "hemp",
+   "sunflower"
+  ],
+  "personality": "clumsy, cheerful, always tripping",
+  "expression": "a big laughing grin, the eyes squeezed shut",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "none",
+  "splash": "stumbling forward mid-stride as the bundle of bamboo canes under her arm swings round, one cane slipping loose, the free arm windmilling, a big laughing grin at the viewer, the eyes squeezed shut",
+  "faces": {
+   "neutral": "an easy, contented smile",
+   "happy": "a big laughing grin, the eyes squeezed shut",
+   "serious": "puffed cheeks, the brows scrunched",
+   "shocked": "a round-mouthed 'oh', the eyes turned to big white circles, a leaf on her nose"
+  },
+  "sheet": {
+   "idle": "swaying from foot to foot, feet apart, the bundle of bamboo canes upright under her left arm, scratching her messy hair, a lopsided grin to the right",
+   "windup": "feet apart, the body turned, one bamboo cane drawn back upright beside her ear, the bundle under her arm",
+   "attack": "a stepping swing to the right with the front knee bent, one bamboo cane swept out level to the right at full reach, the bundle under her arm",
+   "hurt": "knocked back a step with the feet apart, the bamboo bundle hugged to her side, a wince, the top torn at the sleeves and midriff, the shin wraps torn, the chest cloth and short trousers stay on and whole",
+   "victory": "hopping on one foot, the bamboo bundle under one arm, a thumbs-up at shoulder height, a big laughing grin",
+   "serious": "feet apart, the bundle upright at her side, one cane held up and squinted along, puffed cheeks, eyes to the right",
+   "leisure": "feet apart, the bamboo bundle upright against her shoulder, tying her hair up with the sunflower-yellow hair tie, the leaf falling out, laughing",
+   "rest": {
+    "pose": "sitting on the bamboo bundle laid at her feet, the legs out crossed at the ankle, drinking from one bamboo cup",
+    "a": "a long gulp",
+    "b": "a happy gasp, the cup lowered"
+   },
+   "work": {
+    "trade": "Survival",
+    "pose": "crouched with the knees together, pulling one bamboo shoot from the ground at her feet, the bundle of canes against her shoulder",
+    "a": "both hands tugging the bamboo shoot at her feet, the canes against her shoulder",
+    "b": "the shoot dropped in the small basket by her foot, a grin, the canes against her shoulder"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the bundle of bamboo canes upright under her left arm as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the bundle of bamboo canes upright under her left arm"
+  },
+  "_sheet": {
+   "id": "easterner-woman/survival",
+   "cls": "Work",
+   "heritage": "japanese",
+   "skin": null,
+   "look": "a Japanese face: a long face with high cheekbones and a strong jaw, laughing almond-shaped double-lidded eyes with fine lines at the corners, a straight nose, a lopsided grin, a smudge on one cheekbone, short messy dark-brown hair with a leaf caught in it, light tan skin, a grown woman's face",
+   "body_note": "light tan slender arms and legs",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "klutz",
+   "before": "a bamboo cutter from the mountain groves who fell down every slope and got up laughing",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "artistry": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 166,
+  "skill": "Artistry",
+  "name": "Japanese koto-player thrall",
+  "body": "a voluptuous adult build: a large bust, a narrow waist, wide hips, full thighs, light tan forearms and a full figure, light tan skin",
+  "face": "a Japanese face: a long face with a high-bridged nose and a strong chin, calm heavy-lidded single-lidded eyes, straight brows, a calm full mouth, black hair cut level at the shoulders, light tan skin, a mature face, a mature face",
+  "details": "a plum-red silk koto pick on a cord, kept from her old life",
+  "clothes": "a long-sleeved faded oatmeal cotton dress to the ankle, a sacking sash, straw sandals; no restraints",
+  "gear": "a small hand drum",
+  "colors": [
+   "oatmeal",
+   "sacking",
+   "plum"
+  ],
+  "personality": "gentle, calm, kind",
+  "expression": "a calm, peaceful half-smile",
+  "persona": "Serene",
+  "temperament": "Serene",
+  "weight": "none",
+  "splash": "turning in a slow dance step on one foot, the small hand drum raised beside her face and struck with her palm, a ring of soft sound rippling out, the long dress swirling, a calm peaceful half-smile at the viewer",
+  "faces": {
+   "neutral": "a calm face, the eyes half closed",
+   "happy": "a warm, gentle smile",
+   "serious": "a quiet, grave look",
+   "shocked": "the eyes opened wide, the brows up"
+  },
+  "sheet": {
+   "idle": "feet together, swaying gently, the small hand drum held at her hip, tapping a slow beat with two fingers, a calm look to the right",
+   "windup": "feet apart, the body turned, the hand drum drawn up beside her shoulder, the palm raised",
+   "attack": "feet apart with the front knee bent, one firm palm strike on the hand drum, a wide ring of golden sound rolling out to the right",
+   "hurt": "knocked back a step with the feet apart, the drum hugged to her chest, a wince, the dress torn at the sleeves and hem, the dress stays on and whole over the bust and hips",
+   "victory": "feet together, the drum held up at chest height in both hands, a small bow of the head, a warm gentle smile",
+   "serious": "feet apart, the drum held before her in both hands like a shield, a quiet grave look to the right",
+   "leisure": "kneeling in seiza, the drum on her knees, turning the plum-red koto pick on its cord between her fingers, the eyes half closed",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the hand drum in her lap, the head tipped back, the eyes closed",
+    "a": "a slow breath",
+    "b": "a soft hum"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "feet apart, playing a steady rhythm on the small hand drum at her hip and singing softly",
+    "a": "her palm raised over the hand drum, swayed left",
+    "b": "her palm struck on the hand drum, swayed right, singing"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the small hand drum held at her hip as in idle, the free arm swinging gently",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the small hand drum at her hip"
+  },
+  "_sheet": {
+   "id": "easterner-woman/artistry",
+   "cls": "Work",
+   "heritage": "japanese",
+   "skin": null,
+   "look": "a Japanese face: a long face with a high-bridged nose and a strong chin, calm heavy-lidded single-lidded eyes, straight brows, a calm full mouth, black hair cut level at the shoulders, light tan skin, a mature face",
+   "body_note": "light tan forearms and a full figure",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "holy saint",
+   "before": "a koto player who played for a lord's tea gatherings and found peace in every note",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "negotiation": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 167,
+  "skill": "Negotiation",
+  "name": "Chinese tea-house hostess thrall",
+  "body": "a voluptuous adult build: a large bust, a narrow waist, wide hips, full thighs, fair forearms and a full figure, fair skin",
+  "face": "a Chinese face: bright upswept phoenix eyes, arched brows, a small nose, a dramatic red mouth, black hair in two looped buns with stray strands, fair skin, high cheekbones, a strong jaw, a mature face",
+  "details": "a peony-pink silk fan tucked in her sash, kept from her old life",
+  "clothes": "a long-sleeved faded grey cotton dress to the ankle with a high neckline, a sacking sash; restraints: only a rough rawhide collar, stitched and tied with cord, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "gear": "a teapot and cup on a tray",
+  "colors": [
+   "grey",
+   "sacking",
+   "peony pink"
+  ],
+  "personality": "theatrical, vain, adores an audience",
+  "expression": "a wide, theatrical smile, the red lips parted",
+  "persona": "Dramatic",
+  "temperament": "Dramatic",
+  "weight": "light",
+  "splash": "pouring tea from a theatrical height mid-twirl, the teapot raised high above the tray on her palm so a long ribbon of tea falls into the cup, the looped buns swinging, a wide theatrical smile at the viewer",
+  "faces": {
+   "neutral": "a dramatic sigh, the eyes rolled up",
+   "happy": "a dazzling showman's smile, the red lips parted",
+   "serious": "a tragic, furrowed scowl",
+   "shocked": "a theatrical gasp, a hand to the cheek"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the tray with the teapot and cup balanced on her right palm at shoulder height, the left hand flourishing the peony fan, a theatrical smile to the right",
+   "windup": "feet apart, the body turned, the teapot lifted from the tray and drawn back beside her ear, the tray on her other palm",
+   "attack": "a flourishing step to the right with the front knee bent, the teapot swung out, a long arc of hot tea splashing out to the right, the tray on her other palm",
+   "hurt": "knocked back a step with the feet apart, the tray tipped against her chest, the cup rattling, a theatrical grimace, the dress torn at the sleeves and hem, the dress stays on and whole over the bust and hips",
+   "victory": "feet apart, a deep theatrical curtsy, the tray held up at shoulder height, the peony fan snapped open in her other hand",
+   "serious": "feet apart, the tray on her palm, the fan held over her mouth, a tragic furrowed scowl to the right",
+   "leisure": "feet together, fanning herself with the peony-pink fan, the tray on her other palm, the eyes rolled up dramatically",
+   "rest": {
+    "pose": "kneeling in seiza, the tray on the ground before her knees, fanning herself",
+    "a": "fanning, a dramatic sigh",
+    "b": "the fan snapped shut, a sly look to the right"
+   },
+   "work": {
+    "trade": "Negotiation",
+    "pose": "feet apart, the tray on her palm, haggling with three fingers held up over the teapot, calling the price",
+    "a": "three fingers held up beside her face, the tray on her palm",
+    "b": "the fan snapped shut against her palm, the deal done, a dazzling smile, the tray on her other palm"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the tray with the teapot and cup on her right palm at shoulder height as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the tray with the teapot and cup on her right palm"
+  },
+  "_sheet": {
+   "id": "easterner-woman/negotiation",
+   "cls": "Work",
+   "heritage": "chinese",
+   "skin": null,
+   "look": "a Chinese face: bright upswept phoenix eyes, arched brows, a small nose, a dramatic red mouth, black hair in two looped buns with stray strands, fair skin",
+   "body_note": "fair forearms and a full figure",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "idol / diva",
+   "before": "the hostess of a famous tea house, who set its prices and its gossip and sang for the best guests",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "leadership": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 167,
+  "skill": "Leadership",
+  "name": "Korean rebel-band leader thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, round hips, strong legs, light tan strong arms and shoulders, light tan skin",
+  "face": "a Korean face: fierce single-lidded eyes, heavy angled brows, a short nose, a snarling mouth, a square jaw, black hair in a ragged short crop, light tan skin, a mature face",
+  "details": "a red cloth armband from her old band, kept from her old life",
+  "clothes": "a sleeveless dun hemp top over a wrapped hemp chest cloth, and trousers wrapped snug with grey cloth strips, wrapped forearms; restraints: a hinged iron collar, its front smooth and plain all the way round, a snapped length of chain hanging from one side, hanging loose and low on her collarbones with clear space at her throat, iron manacles on both wrists with the chain between them snapped, a short broken length trailing from each, and iron fetters at both ankles joined by a short chain",
+  "gear": "a work-gang tally board",
+  "colors": [
+   "dun",
+   "grey",
+   "band red"
+  ],
+  "personality": "rebellious, hot-tempered, never gives in",
+  "expression": "a furious snarl, the teeth gritted",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "heavy",
+  "splash": "throwing her fists apart mid-stride so the snapped wrist chains whip out from her manacles, the ankle chain pulled taut, the tally board clenched in one fist, a furious snarl at the viewer, the teeth gritted",
+  "faces": {
+   "neutral": "a sullen, angry glare",
+   "happy": "a mocking, defiant sneer, never a friendly smile",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage, the eyes wide and the brows furious"
+  },
+  "sheet": {
+   "idle": "the feet a short pace apart as the ankle chain allows, leaning forward, the tally board in her right fist, the snapped chain links swinging from both manacles, a scowling glare to the right",
+   "windup": "the feet a short pace apart as the ankle chain allows, the body twisted, the tally board drawn back beside her ear, the broken links swinging from her manacles",
+   "attack": "the feet a short pace apart as the ankle chain allows, a whipping backhand to the right, the snapped wrist chain lashed out at full reach, the tally board in her other fist",
+   "hurt": "knocked back a short step as the ankle chain allows, the tally board up before her face, a snarl, the top torn at the sleeves and midriff, the chest cloth and trousers stay on and whole, the broken links swinging",
+   "victory": "the feet a short pace apart as the ankle chain allows, both fists shaken at the sky at head height, the snapped chains rattling from her manacles, the tally board in one fist, a mocking roar",
+   "serious": "the feet a short pace apart as the ankle chain allows, the tally board gripped like a club, the broken links swinging from her manacles, a furious snarl to the right",
+   "leisure": "the feet a short pace apart as the ankle chain allows, retying the red cloth armband with her teeth and one hand, the tally board under her arm, the broken links dangling, a sullen glare",
+   "rest": {
+    "pose": "sitting with one knee up, the ankle chain run through an iron ring staked by her feet, the tally board on her knee, one fist on it, its broken links hanging",
+    "a": "glaring to the right",
+    "b": "a sullen huff, the eyes shut"
+   },
+   "work": {
+    "trade": "Leadership",
+    "pose": "the feet a short pace apart as the ankle chain allows, calling the work gang, slapping the tally board with her free hand and pointing to the right, the broken links swinging",
+    "a": "the tally board raised at shoulder height, the mouth open in a shout, the chain links swinging",
+    "b": "one notch scored on the tally board with her thumbnail, a fierce nod, the links hanging"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the tally board in her right fist as in idle, the snapped chain links swinging from both manacles",
+   "walkB": "passing: walking to the right, the feet together under the body, the near knee lifted a little, the ankle chain slack, the tally board in her right fist, the snapped chain links hanging from her manacles"
+  },
+  "_sheet": {
+   "id": "easterner-woman/leadership",
+   "cls": "Work",
+   "heritage": "korean",
+   "skin": null,
+   "look": "a Korean face: fierce single-lidded eyes, heavy angled brows, a short nose, a snarling mouth, a square jaw, black hair in a ragged short crop, light tan skin",
+   "body_note": "light tan strong arms and shoulders",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "delinquent",
+   "before": "the leader of a rebel band in the hills, who raided tax convoys until her own men sold her",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "broken",
+    "front": "plain"
+   }
+  }
+ },
+ "intimidation": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 168,
+  "skill": "Intimidation",
+  "name": "Chinese self-crowned bandit-queen thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, round hips, strong legs, light tan shoulders and cleavage at the open neckline, light tan skin",
+  "face": "a Chinese face: bold upswept almond eyes, dramatic winged brows, a proud nose, a grandiose smile, black hair in two long braids tied with white cord, light tan skin, high cheekbones, a mature face",
+  "details": "a purple silk headband, kept from her old life",
+  "clothes": "a sleeveless grey cotton top with a low open neckline over a wrapped cotton chest cloth, the bust fully covered, loose trousers tied at the ankle, a sacking sash; no restraints",
+  "gear": "a heavy water pail",
+  "colors": [
+   "grey",
+   "sacking",
+   "purple"
+  ],
+  "personality": "grandiose, theatrical, calls herself a legend",
+  "expression": "a wide, theatrical smile, the chin thrown up",
+  "persona": "Dramatic",
+  "temperament": "Dramatic",
+  "weight": "none",
+  "splash": "swinging the heavy water pail round in a grand arc mid-step, water sloshing out in a wide splash, the free arm thrown up in a flourish, the long braids flying, a wide theatrical smile at the viewer, the chin thrown up",
+  "faces": {
+   "neutral": "a dramatic sigh, the eyes rolled up",
+   "happy": "a dazzling grandiose smile",
+   "serious": "a tragic, furrowed scowl",
+   "shocked": "a theatrical gasp, the eyes turned to big white circles, a hand to the cheek"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the heavy water pail hanging from her right hand, the left fist on her hip, the chin thrown up, a grand smile to the right",
+   "windup": "feet apart, knees bent, the water pail swung back across her body in both hands",
+   "attack": "feet planted apart with the front knee bent, the pail swung out to the right in both hands, a big wave of water crashing out to the right",
+   "hurt": "knocked back a step with the feet apart, the pail clutched to her chest, water slopping, a theatrical grimace, the top torn at the hem, the trousers torn at the knee, the chest cloth and trousers stay on and whole",
+   "victory": "feet apart, the pail held up at shoulder height like a trophy, the other arm flung out, a grandiose laugh",
+   "serious": "feet apart, the pail set down at her feet, one foot on its rim, the arms folded, a tragic scowl to the right",
+   "leisure": "feet together, the pail at her feet, peering at her reflection in the water while adjusting the purple silk headband, a vain smile",
+   "rest": {
+    "pose": "sitting on the upturned water pail with the knees together, the chin in her hand",
+    "a": "a grand sigh, the eyes rolled up",
+    "b": "a sudden proud smile to the right"
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "feet apart, slamming the heavy water pail down at her feet and declaiming with one fist raised at shoulder height",
+    "a": "the water pail lifted at her chest, the mouth open in a speech",
+    "b": "the water pail slammed down at her feet, water splashing, one fist raised"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the heavy water pail hanging from her right hand as in idle, the free arm swinging grandly",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the heavy water pail hanging from her right hand"
+  },
+  "_sheet": {
+   "id": "easterner-woman/intimidation",
+   "cls": "Work",
+   "heritage": "chinese",
+   "skin": null,
+   "look": "a Chinese face: bold upswept almond eyes, dramatic winged brows, a proud nose, a grandiose smile, black hair in two long braids tied with white cord, light tan skin",
+   "body_note": "light tan shoulders and cleavage at the open neckline",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "chuunibyou",
+   "before": "a bandit who called herself the Queen of the Nine Roads and scared toll from carters with a speech",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "lore": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 164,
+  "skill": "Lore",
+  "name": "Chinese examination-hall clerk thrall",
+  "body": "an athletic adult build: a firm bust, toned arms and shoulders, a hard waist, strong legs, fair strong forearms, fair skin",
+  "face": "a Chinese face: focused narrow phoenix eyes, straight brows, a small straight nose, a determined mouth, black hair cropped short at the nape and tucked behind her ears, fair skin, high cheekbones, a strong jaw, a mature face",
+  "details": "a cobalt-blue ink-seal on a cord, kept from her old life",
+  "clothes": "a faded bone cotton top over a wrapped cotton chest cloth, and trousers wrapped snug with grey cloth strips, ink stains on the sleeves; no restraints",
+  "gear": "a stack of bound books",
+  "colors": [
+   "bone",
+   "grey",
+   "cobalt"
+  ],
+  "personality": "diligent, earnest, proud of neat work",
+  "expression": "a focused, satisfied look",
+  "persona": "Earnest worker",
+  "temperament": "Earnest worker",
+  "weight": "none",
+  "splash": "dashing forward mid-stride with the stack of bound books hugged to her chest, the top book flipped open on her forearm as she reads on the run, a focused satisfied look at the viewer",
+  "faces": {
+   "neutral": "an earnest, attentive look",
+   "happy": "a proud, honest grin",
+   "serious": "a focused frown, the brows knit",
+   "shocked": "the eyes wide, the mouth open, a sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, the stack of bound books on her left forearm, straightening the top book with her right hand, an earnest look to the right",
+   "windup": "feet apart, the body turned, the top book drawn back beside her ear, the stack on her other arm",
+   "attack": "feet apart with the front knee bent, one heavy book hurled out to the right, its pages flapping, the stack on her other arm",
+   "hurt": "knocked back a step with the feet apart, the books clutched to her chest, a wince, the top torn at the sleeves and midriff, the trousers torn at the knee, the chest cloth and trousers stay on and whole",
+   "victory": "feet together, the stack of books held up at chest height, squared perfectly, a proud honest grin",
+   "serious": "feet apart, one book held open at chest height, running a finger down the page, a focused frown to the right",
+   "leisure": "feet apart, the books under one arm, breathing on the cobalt-blue ink-seal on its cord and polishing it, a satisfied little smile",
+   "rest": {
+    "pose": "sitting upright on the stack of books with the knees together, rubbing her tired eyes with both hands",
+    "a": "rubbing her eyes",
+    "b": "a stretch, the eyes shut"
+   },
+   "work": {
+    "trade": "Lore",
+    "pose": "kneeling on one knee, pressing the cobalt ink-seal onto a page of one book open on her knee, the stack by her foot",
+    "a": "the ink-seal raised over the open book on her knee, the stack by her foot",
+    "b": "the ink-seal pressed onto the page leaving a plain square mark, the stack by her foot"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the stack of bound books on her left forearm as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the stack of bound books on her left forearm"
+  },
+  "_sheet": {
+   "id": "easterner-woman/lore",
+   "cls": "Work",
+   "heritage": "chinese",
+   "skin": null,
+   "look": "a Chinese face: focused narrow phoenix eyes, straight brows, a small straight nose, a determined mouth, black hair cropped short at the nape and tucked behind her ears, fair skin",
+   "body_note": "fair strong forearms",
+   "body_hair": null,
+   "body": "athletic",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "earnest hard worker",
+   "before": "a clerk of the examination halls who copied every candidate's paper without one blot",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "smithing": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 166,
+  "skill": "Smithing",
+  "name": "Korean ironware smith thrall",
+  "body": "an athletic adult build: a firm bust, toned arms and shoulders, a hard waist, strong legs, light tan strong arms and shoulders, light tan skin",
+  "face": "a Korean face: a broad square face, bright single-lidded eyes, strong straight brows, a short broad nose, a wide sunny grin, short black hair with sweat-damp bangs, light tan skin with soot on one cheek, a mature face, a mature face",
+  "details": "a little copper bell on a cord at her wrist, kept from her old life",
+  "clothes": "a sleeveless scorched sackcloth top with a low open neckline over a wrapped linen chest cloth, the bust fully covered, snug short dun trousers to mid-thigh, bare feet; no restraints",
+  "gear": "a pair of smith's tongs",
+  "colors": [
+   "sackcloth",
+   "dun",
+   "copper"
+  ],
+  "personality": "sunny, loud, loves the forge",
+  "expression": "a big, bright grin under the soot",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "none",
+  "splash": "swinging the smith's tongs up with a glowing horseshoe in their jaws mid-stride, sparks showering off it, the free fist pumped, a big bright grin under the soot at the viewer",
+  "faces": {
+   "neutral": "an easy, contented smile, soot on one cheek",
+   "happy": "a big laughing grin, the eyes squeezed shut",
+   "serious": "puffed cheeks, the brows scrunched",
+   "shocked": "a round-mouthed 'oh', the eyes wide, a sooty sweat drop"
+  },
+  "sheet": {
+   "idle": "bouncing on her toes with the feet apart, the smith's tongs held upright in her right hand, the copper bell jingling at her wrist, a bright grin to the right",
+   "windup": "feet apart, the body turned, the tongs drawn back upright beside her ear, a glowing horseshoe in their jaws",
+   "attack": "feet planted apart with the front knee bent, the tongs swung out to the right, the glowing horseshoe flung spinning to the right in a trail of sparks",
+   "hurt": "knocked back a step with the feet apart, the tongs clutched to her chest, a wince, the top torn at the hem and midriff, the trousers torn at the hem, the chest cloth and trousers stay on and whole",
+   "victory": "feet apart, the tongs raised at head height, ringing the copper bell at her wrist, a big laughing grin",
+   "serious": "feet apart, the tongs held upright before her, puffed cheeks, the eyes narrowed to the right",
+   "leisure": "feet apart, the tongs under her arm, wiping soot off her cheek with the back of her wrist and smearing more, laughing",
+   "rest": {
+    "pose": "sitting with her legs stretched out and crossed at the ankle, the tongs upright against her shoulder, gulping water from one ladle",
+    "a": "a long gulp",
+    "b": "a happy gasp, wiping her mouth"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "feet apart, hammering one glowing horseshoe held in the smith's tongs on a small anvil at her feet with a small hammer",
+    "a": "the small hammer raised at shoulder height, the horseshoe in the tongs on the small anvil",
+    "b": "the hammer struck on the horseshoe, sparks flying, a happy shout"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the smith's tongs upright in her right hand as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the smith's tongs upright in her right hand"
+  },
+  "_sheet": {
+   "id": "easterner-woman/smithing",
+   "cls": "Work",
+   "heritage": "korean",
+   "skin": null,
+   "look": "a Korean face: a broad square face, bright single-lidded eyes, strong straight brows, a short broad nose, a wide sunny grin, short black hair with sweat-damp bangs, light tan skin with soot on one cheek, a mature face",
+   "body_note": "light tan strong arms and shoulders",
+   "body_hair": null,
+   "body": "athletic",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "genki",
+   "before": "a village smith who forged pots and ploughshares and sang louder than her hammer",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "roguery": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 164,
+  "skill": "Roguery",
+  "name": "Japanese gambling-den dealer thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, round hips, strong legs, fair arms and a curvy waist, fair skin",
+  "face": "a Japanese face: sly narrow single-lidded eyes, sharp brows, a small straight nose, a crooked smirk, black hair in a sharp bob with one long side lock, fair skin, high cheekbones, fine lines at the eyes, a mature face",
+  "details": "a yellow-painted bone die on a cord, kept from her old life",
+  "clothes": "a faded grey cotton top over a wrapped cotton chest cloth, and trousers wrapped snug to her figure with cloth strips; restraints: only a pair of rough rawhide cuffs on her wrists, tied with cord, unchained",
+  "gear": "a bamboo dice cup",
+  "colors": [
+   "grey",
+   "undyed",
+   "die yellow"
+  ],
+  "personality": "sly, scheming, always gambling",
+  "expression": "a sly, knowing smirk",
+  "persona": "Schemer",
+  "temperament": "Schemer",
+  "weight": "light",
+  "splash": "snapping the bamboo dice cup through the air in a quick shake mid-turn, two dice flying out of it, the side lock swinging, a sly knowing smirk at the viewer",
+  "faces": {
+   "neutral": "a cool, sly little smile, the eyes narrowed",
+   "happy": "a smug, satisfied grin",
+   "serious": "a cold, calculating stare",
+   "shocked": "caught out: the eyes wide, a sweat drop"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, rattling the bamboo dice cup at her shoulder, a sly smirk to the right",
+   "windup": "feet apart, the body turned, the dice cup drawn back beside her ear, rattling",
+   "attack": "feet apart with the front knee bent, a snapping flick of the dice cup to the right, a spray of bone dice flying out to the right like pellets",
+   "hurt": "knocked back a step with the feet apart, the dice cup clutched to her chest, a hiss, the top torn at the sleeves and midriff, the trousers torn at the knee, the chest cloth and trousers stay on and whole",
+   "victory": "feet crossed at the ankles, the dice cup lifted from her other palm to show the dice, a smug satisfied grin",
+   "serious": "feet apart, the dice cup held mouth-down on her flat palm, a cold calculating stare to the right",
+   "leisure": "weight on one hip, feet together, walking the yellow bone die on its cord across her knuckles, the dice cup at her hip, a sly smile",
+   "rest": {
+    "pose": "sitting with one knee up, the dice cup on her knee, rolling two dice on the ground by her foot",
+    "a": "a roll, a sly smile",
+    "b": "another roll, the eyes narrowed"
+   },
+   "work": {
+    "trade": "Roguery",
+    "pose": "feet apart, shaking the bamboo dice cup and slamming it mouth-down on her flat palm with a dealer's flourish",
+    "a": "the dice cup shaken at shoulder height",
+    "b": "the dice cup slammed onto her flat palm, a sly wink"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the bamboo dice cup in her right hand at her hip as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the bamboo dice cup in her right hand at her hip"
+  },
+  "_sheet": {
+   "id": "easterner-woman/roguery",
+   "cls": "Work",
+   "heritage": "japanese",
+   "skin": null,
+   "look": "a Japanese face: sly narrow single-lidded eyes, sharp brows, a small straight nose, a crooked smirk, black hair in a sharp bob with one long side lock, fair skin",
+   "body_note": "fair arms and a curvy waist",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "trickster",
+   "before": "a dice dealer in a riverside gambling den who never lost a throw she did not mean to",
+   "rags_cut": "fitted",
+   "pieces": [
+    "rough hide cuffs at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "animal-handling": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 165,
+  "skill": "Animal Handling",
+  "name": "Japanese pack-horse driver thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, round hips, strong legs, light tan strong arms and legs, light tan skin",
+  "face": "a Japanese face: narrow angry single-lidded eyes, heavy straight brows, a short straight nose, a stubborn scowl, a firm jaw, long black hair in a thick braid, light tan skin, a mature face",
+  "details": "an indigo cloth band in her braid, kept from her old life",
+  "clothes": "a dun hemp top over a wrapped hemp chest cloth, and short trousers to mid-thigh wrapped snug with cloth strips, wrapped shins, straw sandals; restraints: a hinged iron collar with an iron ring at its front, hanging loose and low on her collarbones with clear space at her throat, a heavy iron chain round her waist, looped once like a belt, and iron fetters at both ankles joined by a short chain",
+  "gear": "a bundle of hay under one arm",
+  "colors": [
+   "dun",
+   "hemp",
+   "indigo"
+  ],
+  "personality": "prickly, proud, will not admit she cares",
+  "expression": "an angry, defiant glare",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "heavy",
+  "splash": "yanking against the heavy waist chain mid-step with the bundle of hay crushed under one arm, the ankle chain pulled taut, the other fist raised, the braid whipping, an angry defiant glare at the viewer",
+  "faces": {
+   "neutral": "a sullen, angry glare",
+   "happy": "a mocking, defiant sneer, never a friendly smile",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage, the eyes wide and the brows furious"
+  },
+  "sheet": {
+   "idle": "the feet a short pace apart as the ankle chain allows, leaning forward, the bundle of hay under her left arm, the right fist clenched, the waist chain swinging, a scowling glare to the right",
+   "windup": "the feet a short pace apart as the ankle chain allows, the body twisted, the hay bundle drawn back across her body in both arms",
+   "attack": "the feet a short pace apart as the ankle chain allows, the hay bundle hurled out to the right in both hands, a cloud of hay bursting out to the right, the waist chain swinging",
+   "hurt": "knocked back a short step as the ankle chain allows, the hay bundle hugged to her chest, a snarl, the top torn at the sleeves and midriff, the shin wraps torn, the chest cloth and short trousers stay on and whole",
+   "victory": "the feet a short pace apart as the ankle chain allows, one fist shaken at head height, the hay bundle under her other arm, a mocking sneer, the waist chain rattling",
+   "serious": "the feet a short pace apart as the ankle chain allows, both fists hauling the waist chain taut at her hips, the hay bundle at her feet, a furious snarl to the right",
+   "leisure": "the feet a short pace apart as the ankle chain allows, the hay bundle under her arm, stroking the indigo cloth band in her braid, a scowl",
+   "rest": {
+    "pose": "sitting on the hay bundle with the knees together, the ankle chain run through an iron ring staked by her feet, the elbows on her knees",
+    "a": "glaring to the right",
+    "b": "a sullen huff, the eyes shut"
+   },
+   "work": {
+    "trade": "Animal Handling",
+    "pose": "the feet a short pace apart as the ankle chain allows, holding a fistful of hay from the bundle down to one young goat at her feet, grumbling",
+    "a": "a fistful of hay held down to the goat, the bundle under her arm",
+    "b": "the goat chewing, her hand scratching its ears, a scowl, the bundle under her arm"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the bundle of hay under her left arm as in idle, the waist chain swinging",
+   "walkB": "passing: walking to the right, the feet together under the body, the near knee lifted a little, the ankle chain slack, the bundle of hay under her left arm, the waist chain hanging"
+  },
+  "_sheet": {
+   "id": "easterner-woman/animal-handling",
+   "cls": "Work",
+   "heritage": "japanese",
+   "skin": null,
+   "look": "a Japanese face: narrow angry single-lidded eyes, heavy straight brows, a short straight nose, a stubborn scowl, a firm jaw, long black hair in a thick braid, light tan skin",
+   "body_note": "light tan strong arms and legs",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "tsundere",
+   "before": "a pack-horse driver on the mountain post road, who swore at her horses and would have died for them",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "a heavy chain wound once round the waist"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "ring"
+   }
+  }
+ },
+ "doctor": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 163,
+  "skill": "Doctor",
+  "name": "Japanese herb-salve nurse thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, round hips, strong legs, fair bare midriff, arms and legs, fair skin",
+  "face": "a Japanese face: warm long double-lidded eyes, softly arched brows, a straight nose, a sweet full-lipped smile, a mature oval face with defined cheekbones, black hair pinned up in a loose knot with a few strands falling, fair skin, a mature face",
+  "details": "a pink cherry-blossom hairpin, kept from her old life",
+  "clothes": "a short undyed cotton wrap top wrapped firmly over the bust and a short oatmeal skirt over snug cotton shorts to mid-thigh, her midriff and legs bare, a pouch of herbs at her hip; restraints: iron manacles on both wrists, unchained",
+  "gear": "a rolled bandage",
+  "colors": [
+   "undyed",
+   "oatmeal",
+   "blossom pink"
+  ],
+  "personality": "sweet, warm, devoted to her patients",
+  "expression": "a warm, devoted smile",
+  "persona": "Devoted",
+  "temperament": "Devoted",
+  "weight": "light",
+  "splash": "rushing forward mid-stride with the rolled bandage unrolling between her hands in a long white streamer, the knot of hair slipping, a warm devoted smile at the viewer",
+  "faces": {
+   "neutral": "a gentle, attentive look",
+   "happy": "a glowing, adoring smile",
+   "serious": "a worried frown, eager to help",
+   "shocked": "dismay: the eyes wide, a hand to the chest"
+  },
+  "sheet": {
+   "idle": "feet apart, leaning forward, the rolled bandage held at her chest in both hands, a warm attentive smile to the right",
+   "windup": "feet apart, the body turned, the rolled bandage drawn back beside her ear",
+   "attack": "feet apart with the front knee bent, the bandage flung out to the right, unrolling in a long white streamer that ends in a soft glow",
+   "hurt": "knocked back a step with the feet apart, the bandage clutched to her chest, a wince, the skirt torn at the hem, the wrap top frayed at its loose end, the wrap top and shorts stay on and whole",
+   "victory": "up on her toes with the feet together, the bandage hugged to her chest, a glowing adoring smile",
+   "serious": "feet apart, the bandage pulled taut between her hands at chest height, a worried eager frown to the right",
+   "leisure": "feet together, the bandage in the crook of her arm, slipping the pink cherry-blossom hairpin back into her knot, a soft smile",
+   "rest": {
+    "pose": "kneeling in seiza with the knees together, the bandage in her lap, nodding off",
+    "a": "the head nodded, dozing",
+    "b": "jerking awake, the eyes wide to the right"
+   },
+   "work": {
+    "trade": "Doctor",
+    "pose": "feet together, spreading green herb salve from the pouch at her hip onto the rolled bandage held in her other hand",
+    "a": "two fingers of salve lifted from the pouch, the bandage in her hand",
+    "b": "the salve smoothed along the bandage, a gentle smile"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the rolled bandage held at her chest in both hands as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the rolled bandage at her chest in both hands"
+  },
+  "_sheet": {
+   "id": "easterner-woman/doctor",
+   "cls": "Work",
+   "heritage": "japanese",
+   "skin": null,
+   "look": "a Japanese face: warm long double-lidded eyes, softly arched brows, a straight nose, a sweet full-lipped smile, a mature oval face with defined cheekbones, black hair pinned up in a loose knot with a few strands falling, fair skin",
+   "body_note": "fair bare midriff, arms and legs",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "sweetheart",
+   "before": "a village nurse who made herb salves and sat with the sick through every night of a fever",
+   "rags_cut": "bare",
+   "pieces": [
+    "iron manacles at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "alchemy": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 165,
+  "skill": "Alchemy",
+  "name": "Japanese perfume-oil maker thrall",
+  "body": "a tall slender adult build: a modest bust, a slim waist, long legs, pale slender arms and waist, pale skin",
+  "face": "a Japanese face: long narrow eyes with dark liner, a small straight nose, a pointed chin, a slow sly smile, long straight black hair swept over one shoulder, pale skin, high cheekbones, a long face, a mature face",
+  "details": "a violet glass perfume bottle on a cord, kept from her old life",
+  "clothes": "a faded grey cotton wrap dress tied snug to her slender figure over a laced cotton bodice covering the bust with a sacking sash; restraints: only a thin hinged iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "gear": "a small glass flask of oil",
+  "colors": [
+   "grey",
+   "sacking",
+   "violet"
+  ],
+  "personality": "seductive, smooth, dangerous",
+  "expression": "a warm, knowing wink, the lined eyes narrowed",
+  "persona": "Charmer",
+  "temperament": "Charmer",
+  "weight": "light",
+  "splash": "spinning slowly on one bare foot with the small glass flask of oil uncorked and swirled at arm's length, a ribbon of scented violet mist curling round her, the long hair swinging over one shoulder, a warm knowing wink at the viewer",
+  "faces": {
+   "neutral": "a sly, warm little smile, the lined eyes narrowed",
+   "happy": "a playful wink and a grin",
+   "serious": "a sulky look, the brows lowered",
+   "shocked": "a hand to the mouth, the cheeks pink"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the glass flask of oil held up at shoulder height between two fingers, swirling it, a sly smile to the right",
+   "windup": "feet apart, the body turned, the flask drawn back beside her ear",
+   "attack": "feet apart with the front knee bent, the flask lobbed to the right, bursting in a cloud of dizzying violet perfume",
+   "hurt": "knocked back a step with the feet apart, the flask clutched to her chest, a wince, the wrap dress torn at the hem and sleeve, the bodice and dress stay on and whole over the bust and hips",
+   "victory": "feet crossed at the ankles, a drop of oil dabbed behind one ear from the flask, a playful wink",
+   "serious": "feet apart, the flask held up at eye height to check its colour, a sulky look to the right",
+   "leisure": "weight on one hip, feet together, sniffing the violet glass perfume bottle on its cord, the flask in her other hand, the eyes half closed",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, leaning on one hand, the flask in her lap",
+    "a": "a lazy smile, the eyes half shut",
+    "b": "a sly look to the right"
+   },
+   "work": {
+    "trade": "Alchemy",
+    "pose": "feet apart, pressing oil from one handful of petals into the small glass flask through a cloth twisted in her hands",
+    "a": "the cloth of petals twisted over the flask",
+    "b": "the oil dripping from the cloth into the flask, a slow satisfied smile"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the small glass flask of oil held at her shoulder between two fingers as in idle, the hips swaying",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the small glass flask of oil at her shoulder"
+  },
+  "_sheet": {
+   "id": "easterner-woman/alchemy",
+   "cls": "Work",
+   "heritage": "japanese",
+   "skin": null,
+   "look": "a Japanese face: long narrow eyes with dark liner, a small straight nose, a pointed chin, a slow sly smile, long straight black hair swept over one shoulder, pale skin",
+   "body_note": "pale slender arms and waist",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "femme fatale",
+   "before": "a perfumer who blended scented oils for noble ladies and knew which ones were poison",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ }
+}

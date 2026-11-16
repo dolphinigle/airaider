@@ -1,0 +1,1484 @@
+{
+ "melee": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 178,
+  "skill": "Melee",
+  "name": "Chinese street-fair sword-dancer thrall",
+  "body": "a tall hunk adult build: broad shoulders, a strong chest, a narrow waist, strong arms and legs, light tan muscular chest bare in the open shirt, light tan skin",
+  "face": "a Chinese face: spiky short black hair with a red streak, light stubble on a square jaw, light tan skin, bright laughing narrow eyes, a broad straight nose, a big grin, a mature face",
+  "details": "a red silk tassel tied round one wrist, kept from his old life",
+  "clothes": "an open sleeveless undyed cotton shirt, loose oatmeal trousers tied at the ankle, a sacking sash, straw sandals; no restraints",
+  "gear": "a wooden practice sword",
+  "colors": [
+   "undyed cotton",
+   "oatmeal",
+   "tassel red"
+  ],
+  "personality": "sunny, loud, sees every day as a new bout",
+  "expression": "a big, bright grin, ready to spar",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "none",
+  "splash": "spinning the wooden practice sword in a fast figure-eight beside him mid-step, the red tassel at his wrist flying, the open shirt flaring, the free hand beckoning, a big bright grin at the viewer, ready to spar",
+  "faces": {
+   "neutral": "an easy, contented smile",
+   "happy": "a big laughing grin, the eyes squeezed shut",
+   "serious": "puffed cheeks, a determined frown",
+   "shocked": "a round-mouthed 'oh', the eyes turned to big white dots"
+  },
+  "sheet": {
+   "idle": "bouncing on the balls of his feet, feet apart, the wooden practice sword held point-up in his right hand, the left hand beckoning, a bright grin to the right",
+   "windup": "feet apart, the body coiled to the left, the wooden sword drawn back upright beside his left ear in both hands",
+   "attack": "a spinning slash to the right, the front knee bent, the wooden practice sword swept out level to the right at full reach, the red tassel trailing",
+   "hurt": "knocked back a step with the feet apart, the wooden sword upright in his right hand, the left arm up, a grimace through gritted teeth, the open shirt torn half off, the trousers torn at the knee, the sacking sash still tied",
+   "victory": "feet apart, the wooden sword tucked under his arm, both fists punched up at shoulder height, a big laughing grin",
+   "serious": "a low horse stance with the feet wide apart, the wooden sword held upright before his face in both hands, a determined grin to the right",
+   "leisure": "weight on one leg, feet apart, balancing the wooden sword point-up on one fingertip, grinning at it",
+   "rest": {
+    "pose": "sitting with his legs stretched out and crossed at the ankle, leaning back on his hands, the wooden sword across his thighs",
+    "a": "catching his breath, grinning",
+    "b": "the head tipped back, the eyes closed"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "feet apart, the wooden practice sword thrust through his sash at the hip, splitting one short log at his feet with a hand axe",
+    "a": "the hand axe drawn up beside his head, the short log whole at his feet, the wooden sword at his hip",
+    "b": "the hand axe struck down, the log split at his feet, a grin, the wooden sword at his hip"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the wooden practice sword point-up in his right hand as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the wooden practice sword point-up in his right hand"
+  },
+  "_sheet": {
+   "id": "easterner-man/melee",
+   "cls": "Melee",
+   "heritage": "chinese",
+   "skin": null,
+   "look": "a Chinese face: spiky short black hair with a red streak, light stubble on a square jaw, light tan skin, bright laughing narrow eyes, a broad straight nose, a big grin",
+   "body_note": "light tan muscular chest bare in the open shirt",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "genki",
+   "before": "a sword-dancer who fought mock duels at street fairs and challenged any passer-by to a real one",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "ranged": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 180,
+  "skill": "Ranged",
+  "name": "Chinese hill-hunter thrall",
+  "body": "a tall hunk adult build: broad shoulders, a strong chest, a narrow waist, strong arms and legs, fair muscular arms and shoulders, fair skin",
+  "face": "a Chinese face: a long angular face, high sharp cheekbones, downcast narrow phoenix eyes, a straight nose, a firm jaw shadowed with stubble, long black hair tied low, fair skin, a man in his thirties, a mature face",
+  "details": "a small jade bead on a cord at his wrist, kept from his old life",
+  "clothes": "a faded grey cotton shirt and trousers wrapped snug to his body with strips of undyed cloth, wraps on his shins; no restraints",
+  "gear": "a bundle of arrow shafts to fletch",
+  "colors": [
+   "grey",
+   "undyed",
+   "jade"
+  ],
+  "personality": "bashful, quiet, flustered by attention",
+  "expression": "a shy, blushing glance away",
+  "persona": "Shy",
+  "temperament": "Shy",
+  "weight": "none",
+  "splash": "ducking half behind the raised bundle of arrow shafts mid-turn, one shaft pulled from it and fiddled in his fingers, the long hair swinging, a shy blushing glance away from the viewer",
+  "faces": {
+   "neutral": "a shy look, the phoenix eyes lowered",
+   "happy": "a small, bashful smile, the cheeks pink",
+   "serious": "a nervous, determined frown",
+   "shocked": "flustered: the face bright red, steam puffing from the ears"
+  },
+  "sheet": {
+   "idle": "feet together, the shoulders hunched, the bundle of arrow shafts upright in the crook of his left arm, turning one shaft in his right fingers, glancing down to the right",
+   "windup": "feet apart, the body turned away, one arrow shaft drawn back beside his ear like a dart, the bundle in the crook of his arm",
+   "attack": "a quick flat throw to the right with the front knee bent, one arrow shaft flung out like a dart flying to the right, the bundle in his arm",
+   "hurt": "knocked back a step with the feet apart, the bundle hugged to his chest, a grimace through gritted teeth, the shirt burst open on his chest, the shin wraps torn, the cloth strips still tied",
+   "victory": "feet together, one fletched arrow shaft held up at chin height, peeking over it with a bashful smile, the bundle in his arm",
+   "serious": "feet apart, sighting along one arrow shaft held at eye height, the bundle in his arm, a nervous determined frown to the right",
+   "leisure": "feet together, the bundle of shafts upright against his shoulder, rolling the jade bead at his wrist between his fingers, a small private smile",
+   "rest": {
+    "pose": "sitting curled with the knees drawn up, the arms hugged round them, the bundle of shafts upright against his shoulder",
+    "a": "peeking over his knees to the right",
+    "b": "the face hidden on his knees"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "sitting on his heels, fletching one arrow shaft, binding a grey feather to it with thread, the bundle of shafts upright against his knee",
+    "a": "the feather pressed to the arrow shaft, the thread wrapped round, the bundle at his knee",
+    "b": "the fletched arrow shaft held up and sighted, a small smile, the bundle at his knee"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the bundle of arrow shafts upright in the crook of his left arm as in idle, the head ducked",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the bundle of arrow shafts upright in the crook of his left arm"
+  },
+  "_sheet": {
+   "id": "easterner-man/ranged",
+   "cls": "Ranged",
+   "heritage": "chinese",
+   "skin": null,
+   "look": "a Chinese face: a long angular face, high sharp cheekbones, downcast narrow phoenix eyes, a straight nose, a firm jaw shadowed with stubble, long black hair tied low, fair skin, a man in his thirties",
+   "body_note": "fair muscular arms and shoulders",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "hajidere",
+   "before": "a hill hunter who shot pheasants for a lord's table and hid in the woods whenever guests came",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "magic": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 177,
+  "skill": "Magic",
+  "name": "Korean fire-ward mage thrall",
+  "body": "a lean, wiry adult build: a hard lean chest, long sinewy arms, narrow hips, fair lean chest bare in the open jacket, fair skin",
+  "face": "a Korean face: straight black hair to the shoulders with a white streak, clean-shaven, fair skin, steady single-lidded eyes, a straight nose, a sharp quiet jaw, fine lines at the eyes, a strong jaw, a mature face",
+  "details": "a blue silk cord tied in a knot at his wrist, kept from his old life",
+  "clothes": "a faded bone cotton jacket hanging open over his bare chest, loose grey trousers tied at the ankle, bare feet; restraints: iron manacles on both wrists, unchained",
+  "gear": "a cracked focus crystal",
+  "colors": [
+   "bone",
+   "grey",
+   "silk blue"
+  ],
+  "personality": "quiet, steady, unbending",
+  "expression": "a calm, tired, steady look",
+  "persona": "Enduring",
+  "temperament": "Enduring",
+  "weight": "light",
+  "splash": "sweeping the cracked focus crystal round him in a wide arc mid-step, a ring of fire-ward flame trailing from it, the open jacket and long hair blown back, a calm tired steady look at the viewer",
+  "faces": {
+   "neutral": "a calm, steady look",
+   "happy": "a slow, quiet smile",
+   "serious": "a hard, level stare, the jaw set",
+   "shocked": "the eyes wide, the brows up, a sweat drop by the white streak"
+  },
+  "sheet": {
+   "idle": "feet apart, swaying slightly, the cracked focus crystal held at chest height in his right hand, a small flame flickering in it, a steady look to the right",
+   "windup": "feet apart, the body turned, the crystal drawn in to his chest in both hands, flame curling round the iron manacles",
+   "attack": "feet planted apart with the front knee bent, the crystal thrust out to the right, a straight jet of orange flame streaming out to the right and ending in a flare",
+   "hurt": "knocked back a step with the feet apart, the crystal clutched to his chest, a grunt through gritted teeth, the open jacket torn half off one shoulder, the trousers torn at the knee, the manacles on",
+   "victory": "feet together, the crystal held up at shoulder height, a ring of small flames circling it, a slow quiet smile",
+   "serious": "feet apart, the crystal held before his face in both hands, flame banked low inside it, a hard level stare to the right",
+   "leisure": "weight on one leg, feet apart, warming his free hand at the small flame in the crystal held in his palm, a faint smile",
+   "rest": {
+    "pose": "sitting with his legs folded to one side, the crystal in his lap glowing faintly, the hands resting on it",
+    "a": "the eyes closed, a slow breath",
+    "b": "the eyes open to the right, steady"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "feet apart, heating one iron nail held in small tongs in the flame of the cracked crystal in his other palm",
+    "a": "the iron nail in the tongs held in the flame over the crystal",
+    "b": "the nail glowing red in the tongs, lifted and checked, the crystal in his palm"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the cracked focus crystal held at chest height in his right hand as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the cracked focus crystal at chest height in his right hand"
+  },
+  "_sheet": {
+   "id": "easterner-man/magic",
+   "cls": "Magic",
+   "heritage": "korean",
+   "skin": null,
+   "look": "a Korean face: straight black hair to the shoulders with a white streak, clean-shaven, fair skin, steady single-lidded eyes, a straight nose, a sharp quiet jaw",
+   "body_note": "fair lean chest bare in the open jacket",
+   "body_hair": null,
+   "body": "lean",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "stoic warrior",
+   "before": "a ward-mage who kept a mountain fortress's fire wards burning for a decade",
+   "rags_cut": "open",
+   "pieces": [
+    "iron manacles at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "spirit": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 179,
+  "skill": "Spirit",
+  "name": "Japanese pass-lantern keeper thrall",
+  "body": "a tall hunk adult build: broad shoulders, a strong chest, a narrow waist, strong arms and legs, light tan strong forearms and big hands, light tan skin",
+  "face": "a Japanese face: short black hair greying at the sides, a short neat beard, light tan skin, warm single-lidded eyes with laugh lines, a broad low nose bridge, a strong jaw, a mature face",
+  "details": "an orange-lacquered bead on a cord, kept from his old life",
+  "clothes": "a long-sleeved faded oatmeal cotton jacket closed and tied with a sacking sash, loose trousers, straw sandals; restraints: iron manacles on both wrists joined by a short chain",
+  "gear": "a little shrine lamp",
+  "colors": [
+   "oatmeal",
+   "sacking",
+   "orange lacquer"
+  ],
+  "personality": "fatherly, patient, steady",
+  "expression": "a calm, tired, steady look, warm at the eyes",
+  "persona": "Enduring",
+  "temperament": "Enduring",
+  "weight": "middle",
+  "splash": "turning into the wind mid-step with the little shrine lamp swung out on its loop from his chained hands, its flame streaming sideways, the jacket tails blown back, a calm tired steady look at the viewer, warm at the eyes",
+  "faces": {
+   "neutral": "a calm, steady look, the laugh lines deep",
+   "happy": "a slow, quiet smile in the neat beard",
+   "serious": "a hard, level stare, the jaw set",
+   "shocked": "frozen stiff, the eyes wide, a sweat drop at the temple"
+  },
+  "sheet": {
+   "idle": "feet apart, leaning into the wind, the little shrine lamp hanging from both chained hands at his waist, a steady look to the right",
+   "windup": "feet apart, the body turned, the shrine lamp drawn back beside his right shoulder in both chained hands, its flame swelling",
+   "attack": "feet planted apart with the front knee bent, the shrine lamp swung out to the right from his chained hands, a wave of warm white spirit light rolling out to the right",
+   "hurt": "knocked back a step with the feet apart, the shrine lamp hugged to his chest in both chained hands, a grunt through gritted teeth, the jacket burst open on his chest, the trousers torn at the knee, the sash still tied",
+   "victory": "feet apart, the shrine lamp raised at head height in his chained hands, its flame tall and steady, a slow quiet smile",
+   "serious": "feet apart, the shrine lamp held before his chest in both chained hands, shielding the flame with his body, a hard level stare to the right",
+   "leisure": "kneeling on one knee, the shrine lamp on the ground before his knee, shielding its flame with his chained hands, a warm faraway smile",
+   "rest": {
+    "pose": "sitting with one knee up, the shrine lamp on the ground by his foot, his chained wrists resting on his knee",
+    "a": "the head nodded, dozing",
+    "b": "the eyes open to the right, steady"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "kneeling on one knee, twisting one new lamp wick from cotton fibre in his chained hands, the shrine lamp by his knee",
+    "a": "the wick twisted between his chained hands, the shrine lamp by his knee",
+    "b": "the new wick fitted into the shrine lamp in his chained hands, a slow smile"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the little shrine lamp hanging from both chained hands at his waist as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the little shrine lamp hanging from both chained hands at his waist"
+  },
+  "_sheet": {
+   "id": "easterner-man/spirit",
+   "cls": "Spirit",
+   "heritage": "japanese",
+   "skin": null,
+   "look": "a Japanese face: short black hair greying at the sides, a short neat beard, light tan skin, warm single-lidded eyes with laugh lines, a broad low nose bridge, a strong jaw",
+   "body_note": "light tan strong forearms and big hands",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "daddy",
+   "before": "the keeper of the spirit lanterns at a mountain pass, who lit one each night for travellers lost in the snow",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "nature": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 181,
+  "skill": "Nature",
+  "name": "Korean rice-paddy farmer thrall",
+  "body": "a tall hunk adult build: broad shoulders, a strong chest, a narrow waist, strong arms and legs, light tan muscular chest bare in the open vest, sun-browned light tan skin",
+  "face": "a Korean face: shaggy black hair cropped above the ears, heavy black stubble, sun-browned light tan skin, gentle single-lidded eyes with crow's feet, a wide flat nose, a broad square jaw, a mature face",
+  "details": "a yellow-painted wooden bead on a cord, kept from his old life",
+  "clothes": "an open sleeveless undyed hemp vest, loose knee-length trousers rolled up, bare muddy feet; no restraints",
+  "gear": "a bundle of rice seedlings",
+  "colors": [
+   "hemp",
+   "undyed",
+   "yellow"
+  ],
+  "personality": "gentle, simple, eager to please",
+  "expression": "a soft, eager-to-please smile",
+  "persona": "Docile",
+  "temperament": "Docile",
+  "weight": "none",
+  "splash": "bounding forward mid-stride with the bundle of rice seedlings held up in both hands like a prize, mud flicking from his bare feet, a soft eager-to-please smile at the viewer",
+  "faces": {
+   "neutral": "a soft, easygoing look, waiting to be told what to do",
+   "happy": "a big, simple, happy grin",
+   "serious": "trying to look stern: a puzzled frown",
+   "shocked": "blinking, red-faced confusion, a big sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, swaying, the bundle of rice seedlings held in both hands at his chest, a soft smile to the right",
+   "windup": "feet apart, the body turned, the seedling bundle drawn back beside his shoulder by its roots",
+   "attack": "feet planted apart with the front knee bent, the seedling bundle swung out to the right, a spray of wet mud flying from its roots to the right",
+   "hurt": "knocked back a step with the feet apart, the seedling bundle hugged to his chest, a dazed grimace through gritted teeth, the vest torn open, the rolled trousers torn at the knee",
+   "victory": "feet apart, the seedling bundle held up at chest height, one bare foot stamped in a happy little dance, beaming",
+   "serious": "feet planted apart, the seedling bundle held at his hip, trying to look stern with a puzzled frown to the right",
+   "leisure": "feet apart, the seedling bundle in the crook of one arm, humming to one seedling held up before his face",
+   "rest": {
+    "pose": "squatting on his heels with the feet flat, the seedling bundle across his knees, eating one rice ball",
+    "a": "a big bite of the rice ball",
+    "b": "a happy chew, the eyes closed"
+   },
+   "work": {
+    "trade": "Nature",
+    "pose": "bent at the knees with the feet apart, pushing one rice seedling into the mud at his feet, the seedling bundle in his other hand",
+    "a": "one rice seedling pinched over the mud at his feet, the bundle in his other hand",
+    "b": "the seedling pushed into the mud, a happy grin, the bundle in his other hand"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the bundle of rice seedlings in both hands at his chest as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the bundle of rice seedlings in both hands at his chest"
+  },
+  "_sheet": {
+   "id": "easterner-man/nature",
+   "cls": "Work",
+   "heritage": "korean",
+   "skin": null,
+   "look": "a Korean face: shaggy black hair cropped above the ears, heavy black stubble, sun-browned light tan skin, gentle single-lidded eyes with crow's feet, a wide flat nose, a broad square jaw",
+   "body_note": "light tan muscular chest bare in the open vest",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "gentle giant",
+   "before": "a rice farmer who planted a whole valley's paddies each spring and sang to the seedlings",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "athletics": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 178,
+  "skill": "Athletics",
+  "name": "Japanese court kick-ball player thrall",
+  "body": "a slender, long-limbed adult build: lean shoulders, a flat hard chest, long legs, pale fair slender arms and long legs, pale fair skin",
+  "face": "a Japanese face: short swept-back dark-brown hair with a neat side part, clean-shaven, pale fair skin, aloof narrow eyes, a fine straight nose, a long hard jaw, faint lines at the mouth, a man near forty, a mature face",
+  "details": "a purple silk cord tied round his wrist, kept from his old life",
+  "clothes": "a faded grey cotton shirt and close trousers wrapped snug to his slender body with undyed cloth strips; no restraints",
+  "gear": "a bundle of firewood under one arm",
+  "colors": [
+   "grey",
+   "undyed",
+   "court purple"
+  ],
+  "personality": "refined, aloof, offended by labour",
+  "expression": "a haughty, offended look down his nose, the chin tilted away",
+  "persona": "Captured noble",
+  "temperament": "Captured noble",
+  "weight": "none",
+  "splash": "flicking one stick of firewood up off his instep like a court kick-ball mid-turn, the bundle tucked under one arm, the other arm held out with refined poise, a haughty offended look down his nose at the viewer",
+  "faces": {
+   "neutral": "an aloof, offended look, the chin tilted away",
+   "happy": "a thin, superior smile",
+   "serious": "an icy, outraged glare",
+   "shocked": "affronted: the eyes wide, the mouth open"
+  },
+  "sheet": {
+   "idle": "feet apart, the weight on the back foot, the firewood bundle held under his left arm away from his body, the chin raised to the right",
+   "windup": "feet apart, the body turned, one stick of firewood balanced on his right instep, ready to kick, the bundle under his arm",
+   "attack": "a crisp sideways kick to the right, one stick of firewood volleyed off his foot flying out to the right, the bundle under his arm",
+   "hurt": "knocked back a step with the feet apart, the firewood bundle hugged to his side, a grimace through gritted teeth, the shirt burst open on his chest, the trousers torn at the knee, the cloth strips still tied",
+   "victory": "balanced on one foot, one stick of firewood resting on the raised instep, the bundle under his arm, a thin superior smile",
+   "serious": "feet apart, the firewood bundle under his arm, one stick held up at arm's length with distaste, an icy glare to the right",
+   "leisure": "weight on one leg, feet apart, the bundle at his feet against his shin, smoothing the purple silk cord at his wrist, a faint wistful look",
+   "rest": {
+    "pose": "sitting primly on the bundle of firewood with the knees together, the hands folded on his knee",
+    "a": "the chin up, the eyes closed",
+    "b": "a weary sigh at his dirty hands"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "feet apart, stacking one stick of firewood onto a short neat pile at his feet, the bundle under his arm",
+    "a": "one stick held out between two fingers over the pile at his feet, the bundle under his arm",
+    "b": "the stick laid on the pile at his feet, the hands brushed off with disdain"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the firewood bundle under his left arm as in idle, the chin raised",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the firewood bundle under his left arm"
+  },
+  "_sheet": {
+   "id": "easterner-man/athletics",
+   "cls": "Work",
+   "heritage": "japanese",
+   "skin": null,
+   "look": "a Japanese face: short swept-back dark-brown hair with a neat side part, clean-shaven, pale fair skin, aloof narrow eyes, a fine straight nose, a long hard jaw, faint lines at the mouth, a man near forty",
+   "body_note": "pale fair slender arms and long legs",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "gentleman",
+   "before": "a courtier famed for kemari, the court kick-ball game, who never once let the ball touch the ground",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "mining": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 180,
+  "skill": "Mining",
+  "name": "Chinese salt-well digger thrall",
+  "body": "a massive bara adult build: a huge thick chest, heavy arms, a thick waist and thick legs, broad light-tan forearms streaked with dust, light tan skin",
+  "face": "a Chinese face: a shaved head, a short rough black beard, light tan skin, bright merry narrow eyes, a broad flat nose, a wide grin, a mature face",
+  "details": "a copper salt-well tally token on a cord at his belt, kept from his old life",
+  "clothes": "a long-sleeved dun hemp jacket and loose trousers, both crusted white at the hems, a sacking sash; restraints: iron manacles on both wrists joined by a short chain",
+  "gear": "a short miner's pick",
+  "colors": [
+   "dun",
+   "salt white",
+   "copper"
+  ],
+  "personality": "cheerful, tireless, jokes through the dark",
+  "expression": "a big, bright grin, the teeth white in a dusty face",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "middle",
+  "splash": "swinging the short miner's pick round in a wide arc in his chained hands mid-step, white salt crust flying off it, the feet planted wide, a big bright grin at the viewer, the teeth white in a dusty face",
+  "faces": {
+   "neutral": "an easy, contented smile in the rough beard",
+   "happy": "a big laughing grin, the eyes squeezed shut",
+   "serious": "puffed cheeks, the brows knotted",
+   "shocked": "a round-mouthed 'oh', the eyes wide in the dusty face"
+  },
+  "sheet": {
+   "idle": "feet apart, rocking on his heels, the short pick upright in both chained hands at his chest, whistling, a bright grin to the right",
+   "windup": "feet apart, knees bent, the short pick drawn back upright beside his right ear in both chained hands",
+   "attack": "feet planted apart with the front knee bent, a big overhand pick swing to the right in both chained hands, the pick head biting out at full reach, the wrist chain taut",
+   "hurt": "knocked back a step with the feet apart, the pick upright in both chained hands, a grimace through gritted teeth, the jacket burst open on his chest, the trousers torn at the knee, the sash still tied",
+   "victory": "feet apart, the short pick held up at head height in both chained hands, doing a little jig, a big laughing grin",
+   "serious": "feet apart, leaning on the short pick planted head-down before him, both chained hands stacked on the haft, puffed cheeks, eyes to the right",
+   "leisure": "feet apart, the pick upright in the crook of his arm, flipping the copper tally token on its cord with his chained hands, grinning",
+   "rest": {
+    "pose": "sitting with one knee up, the pick upright against his shoulder, both chained hands wiping salt dust from his face with a sleeve",
+    "a": "wiping his face, grinning",
+    "b": "a loud laugh at nothing"
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "feet apart, scraping white salt crust off one block at his feet with the short pick in both chained hands",
+    "a": "the pick drawn up in both chained hands, the salt block at his feet",
+    "b": "the pick scraped down the salt block at his feet, salt flakes flying"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the short pick upright in both chained hands at his chest as in idle, whistling",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the short pick upright in both chained hands at his chest"
+  },
+  "_sheet": {
+   "id": "easterner-man/mining",
+   "cls": "Work",
+   "heritage": "chinese",
+   "skin": null,
+   "look": "a Chinese face: a shaved head, a short rough black beard, light tan skin, bright merry narrow eyes, a broad flat nose, a wide grin",
+   "body_note": "broad light-tan forearms streaked with dust",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "genki",
+   "before": "a salt-well digger who drilled the deep brine wells and told jokes all the way down",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "cooking": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 177,
+  "skill": "Cooking",
+  "name": "Japanese skewer-grill cook thrall",
+  "body": "a tall hunk adult build: broad shoulders, a strong chest, a narrow waist, strong arms and legs, light tan muscular chest and arms bare, light tan skin",
+  "face": "a Japanese face: messy black hair tied back, light stubble, light tan skin, relaxed half-lidded eyes, a straight nose, a lazy smile, a mature face",
+  "details": "a faded indigo twisted headband from his old stall, kept from his old life",
+  "clothes": "short loose sackcloth trousers rolled to the knee, his chest bare, bare feet; restraints: iron manacles on both wrists joined by a short chain",
+  "gear": "a tray of grilled skewers",
+  "colors": [
+   "sackcloth",
+   "grey",
+   "indigo"
+  ],
+  "personality": "cool, unhurried, unbothered",
+  "expression": "a calm, amused half-smile, the eyes half lidded",
+  "persona": "Unruffled",
+  "temperament": "Unruffled",
+  "weight": "middle",
+  "splash": "flipping one grilled skewer up from the tray in his chained hands in a lazy spin mid-stride, the bare chest to the viewer, the indigo headband askew, a calm amused half-smile, the eyes half lidded",
+  "faces": {
+   "neutral": "a relaxed, amused look, the eyes half lidded",
+   "happy": "a lazy, knowing smile",
+   "serious": "a cool, level look, unhurried",
+   "shocked": "one eyebrow raised in mild surprise, a skewer drooping from his mouth"
+  },
+  "sheet": {
+   "idle": "weight on one leg, feet apart, the tray of grilled skewers held at his waist in both chained hands, one skewer between his teeth, an amused look to the right",
+   "windup": "feet together, the body turned, a fan of skewers drawn back beside his ear in both chained hands, the tray at his hip",
+   "attack": "feet apart with the front knee bent, both chained hands flicking a fan of grilled skewers out to the right like darts",
+   "hurt": "knocked back a step with the feet apart, the tray tipped against his chest in both chained hands, skewers falling, a grunt through gritted teeth, the indigo headband torn loose, the rolled trousers torn at the thigh",
+   "victory": "feet crossed at the ankles, one skewer raised at shoulder height in his chained hands in a lazy toast, the tray at his hip, a lazy smile",
+   "serious": "feet apart, the tray held level at his waist in both chained hands, a cool unhurried look to the right",
+   "leisure": "leaning back on one leg, feet apart, eating one grilled skewer from the tray in his chained hands, the eyes closed in bliss",
+   "rest": {
+    "pose": "lying curled on one side with the knees together and the head on one arm, the tray of skewers by his chest, the chained hands loose",
+    "a": "dozing",
+    "b": "one eye cracked open to the right"
+   },
+   "work": {
+    "trade": "Cooking",
+    "pose": "crouched on his heels with the knees together, turning skewers on one small clay grill at his feet with his chained hands, the tray against his shin",
+    "a": "skewers turned over on the small clay grill in his chained hands, smoke rising",
+    "b": "a skewer lifted from the small clay grill and sniffed, a lazy smile, the tray against his shin"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the tray of grilled skewers at his waist in both chained hands as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the tray of grilled skewers at his waist in both chained hands"
+  },
+  "_sheet": {
+   "id": "easterner-man/cooking",
+   "cls": "Work",
+   "heritage": "japanese",
+   "skin": null,
+   "look": "a Japanese face: messy black hair tied back, light stubble, light tan skin, relaxed half-lidded eyes, a straight nose, a lazy smile",
+   "body_note": "light tan muscular chest and arms bare",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "cool guy",
+   "before": "a night-market skewer cook who served drunks and samurai alike from one smoky grill",
+   "rags_cut": "bare",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "crafting": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 176,
+  "skill": "Crafting",
+  "name": "Japanese bowl-turner thrall",
+  "body": "a massive bara adult build: a huge thick chest, heavy arms, a thick waist and thick legs, broad light-tan weathered forearms, light tan weathered skin",
+  "face": "a Japanese face: short iron-grey hair, a clean-shaven square jaw, light tan weathered skin, calm half-closed single-lidded eyes, a broad nose, a scar across one cheek, a mature face",
+  "details": "a gold-lacquered wooden bead on a cord, kept from his old life",
+  "clothes": "a long-sleeved faded grey hemp jacket tied closed, loose trousers, wood shavings on the sleeves, straw sandals; no restraints",
+  "gear": "a turned wooden bowl",
+  "colors": [
+   "grey",
+   "hemp",
+   "gold lacquer"
+  ],
+  "personality": "calm, wise, patient",
+  "expression": "a calm, peaceful half-smile",
+  "persona": "Serene",
+  "temperament": "Serene",
+  "weight": "none",
+  "splash": "turning slowly on one foot as if in a dance, the turned wooden bowl balanced on one fingertip and spinning, wood shavings drifting off his sleeves, a calm peaceful half-smile at the viewer",
+  "faces": {
+   "neutral": "a calm face, the eyes half closed",
+   "happy": "a warm, gentle smile",
+   "serious": "a quiet, grave look",
+   "shocked": "the eyes opened wide, the brows up, a wood shaving falling from his hair"
+  },
+  "sheet": {
+   "idle": "feet apart, swaying gently, the turned wooden bowl cradled in his left palm, the right thumb tracing its rim, a calm look to the right",
+   "windup": "feet apart, the body turned, the wooden bowl drawn back beside his ear like a discus",
+   "attack": "a smooth stepping throw to the right with the front knee bent, the wooden bowl skimmed out spinning to the right like a disc",
+   "hurt": "knocked back a step with the feet apart, the bowl clutched to his chest, a grunt through gritted teeth, the jacket burst open on his chest, the trousers torn at the knee",
+   "victory": "feet together, the bowl held up in both palms at chest height like an offering, a warm gentle smile",
+   "serious": "feet apart, the bowl held before him, gazing into it, a quiet grave look to the right",
+   "leisure": "feet apart, sipping tea from the turned wooden bowl held in both hands, the eyes closed",
+   "rest": {
+    "pose": "sitting in seiza on his heels, the wooden bowl in his lap in both hands, the eyes closed",
+    "a": "a slow breath, perfectly still",
+    "b": "a faint smile, the eyes opening"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "sitting on his heels, carving the inside of the turned wooden bowl with a small curved gouge, shavings curling",
+    "a": "the gouge drawn round the inside of the wooden bowl, a shaving curling",
+    "b": "the wooden bowl held up and turned, the shaving blown away, the gouge in his hand"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the turned wooden bowl cradled in his left palm as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the turned wooden bowl cradled in his left palm"
+  },
+  "_sheet": {
+   "id": "easterner-man/crafting",
+   "cls": "Work",
+   "heritage": "japanese",
+   "skin": null,
+   "look": "a Japanese face: short iron-grey hair, a clean-shaven square jaw, light tan weathered skin, calm half-closed single-lidded eyes, a broad nose, a scar across one cheek",
+   "body_note": "broad light-tan weathered forearms",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "ancient sage",
+   "before": "a mountain bowl-turner who shaped wooden bowls on a foot lathe for sixty years",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "tailoring": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 182,
+  "skill": "Tailoring",
+  "name": "Chinese silk-weaver thrall",
+  "body": "a massive bara adult build: a huge thick chest, heavy arms, a thick waist and thick legs, massive fair-skinned chest and arms bare",
+  "face": "a Chinese face: long black hair in a loose braid over one shoulder, a neat short goatee, fair skin, lazy narrow phoenix eyes, a straight nose, an amused mouth, a mature face",
+  "details": "a twist of peacock-blue silk thread tied round one finger, kept from his old life",
+  "clothes": "short close-fitting oatmeal hemp trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, tied with twine with nothing hanging from it, his chest bare, straw sandals; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, and rawhide cuffs at the wrists tied together with a short cord",
+  "gear": "a weaver's shuttle",
+  "colors": [
+   "oatmeal",
+   "twine",
+   "peacock blue"
+  ],
+  "personality": "relaxed, unflappable, amused",
+  "expression": "a calm, amused half-smile, one brow lifted",
+  "persona": "Unruffled",
+  "temperament": "Unruffled",
+  "weight": "middle",
+  "splash": "flicking the weaver's shuttle up from his bound hands in a lazy spin mid-step, a thread of peacock-blue silk trailing from it, the legs apart and the hips square, a calm amused half-smile at the viewer, one brow lifted",
+  "faces": {
+   "neutral": "a relaxed, amused look",
+   "happy": "a lazy, knowing smile",
+   "serious": "a cool, level look, unhurried",
+   "shocked": "one eyebrow raised in mild surprise"
+  },
+  "sheet": {
+   "idle": "weight on one leg, feet apart, the weaver's shuttle twirled in his bound hands at his chest, a lazy amused look to the right",
+   "windup": "feet together, the body turned, the shuttle drawn back beside his ear in both bound hands",
+   "attack": "feet apart with the front knee bent, the shuttle flung out to the right from his bound hands, a long thread of silk unspooling behind it",
+   "hurt": "knocked back a step with the feet apart, the shuttle clutched to his chest in both bound hands, a grunt through gritted teeth, the peacock thread torn loose, the short trousers torn at the thigh, the twine still tied",
+   "victory": "feet crossed at the ankles, the shuttle spun on one fingertip of his bound hands at shoulder height, a lazy smile",
+   "serious": "feet apart, the shuttle held up before his eye in his bound hands, sighting the thread, a cool level look to the right",
+   "leisure": "feet together, winding the peacock-blue thread round one finger of his bound hands, the shuttle tucked in the twine at his side, a lazy smile",
+   "rest": {
+    "pose": "sitting with his legs folded to one side, the knees together, the shuttle in his bound hands in his lap",
+    "a": "a lazy yawn",
+    "b": "dozing, the head nodded"
+   },
+   "work": {
+    "trade": "Tailoring",
+    "pose": "sitting on his heels with the knees together, weaving on one small hand loom in his lap, passing the shuttle through with his bound hands",
+    "a": "the shuttle passed through the threads of the small hand loom in his bound hands",
+    "b": "the weft pressed down on the small hand loom, the shuttle in his bound hands"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the weaver's shuttle held at his chest in both bound hands as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the weaver's shuttle at his chest in both bound hands"
+  },
+  "_sheet": {
+   "id": "easterner-man/tailoring",
+   "cls": "Work",
+   "heritage": "chinese",
+   "skin": null,
+   "look": "a Chinese face: long black hair in a loose braid over one shoulder, a neat short goatee, fair skin, lazy narrow phoenix eyes, a straight nose, an amused mouth",
+   "body_note": "massive fair-skinned chest and arms bare",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "large",
+   "furry": "none",
+   "archetype_family": "cool guy",
+   "before": "a famed silk-weaver of a river town, who wove brocade for magistrates at his own slow pace",
+   "rags_cut": "bare",
+   "pieces": [
+    "hide cuffs at the wrists tied together with cord"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "survival": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 180,
+  "skill": "Survival",
+  "name": "Japanese mountain poacher thrall",
+  "body": "a big bear adult build: a broad heavy chest, a solid round belly, massive arms and thick legs, huge light-tan chest and belly, light tan weathered skin",
+  "face": "a Japanese face: a shaggy black mane, a thick black beard, light tan weathered skin, sly narrow eyes, a broad nose, a crooked smile, a mature face",
+  "details": "a bone toggle stained ochre-yellow at his belt, kept from his old life",
+  "clothes": "a sleeveless dun hemp jacket and trousers wrapped snug with undyed cloth strips, wrapped shins, straw boots; restraints: iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "gear": "a sack of gathered herbs over one shoulder",
+  "colors": [
+   "dun",
+   "undyed",
+   "ochre yellow"
+  ],
+  "personality": "sly, cunning, always has a way out",
+  "expression": "a sly, knowing smirk",
+  "persona": "Schemer",
+  "temperament": "Schemer",
+  "weight": "heavy",
+  "splash": "sidling into one sly step until the ankle chain pulls taut, the sack of herbs swung over one shoulder in his chained hands, peeking round it with a sly knowing smirk at the viewer",
+  "faces": {
+   "neutral": "a cool, sly little smile under the thick beard",
+   "happy": "a smug, satisfied grin",
+   "serious": "a cold, calculating stare",
+   "shocked": "caught out: the eyes wide, a sweat drop in the mane"
+  },
+  "sheet": {
+   "idle": "the feet a short pace apart as the ankle chain allows, the sack of herbs on his right shoulder in both chained hands, its top no higher than his head, the eyes sliding to the right with a sly smirk",
+   "windup": "the feet a short pace apart as the ankle chain allows, knees bent, the herb sack swung down across his body in both chained hands",
+   "attack": "the feet a short pace apart as the ankle chain allows, the herb sack swung out hard to the right in both chained hands, a burst of leaves and pollen flying out to the right",
+   "hurt": "knocked back a short step as the ankle chain allows, the sack hugged to his chest in both chained hands, a grunt through gritted teeth, the jacket torn open on his chest, the trousers torn at the knee",
+   "victory": "the feet a short pace apart as the ankle chain allows, one coin palmed from the herb sack and flashed between two fingers of his chained hands at chest height, a smug grin",
+   "serious": "the feet a short pace apart as the ankle chain allows, crouched low with the sack at his feet, both chained hands on it, a cold calculating stare to the right",
+   "leisure": "the feet a short pace apart as the ankle chain allows, the sack at his feet against his shin, rubbing the ochre bone toggle at his belt with his chained hands, a sly hum",
+   "rest": {
+    "pose": "sitting on the herb sack with one knee up, the ankle chain run through an iron ring staked by his feet, the chained wrists on his knee",
+    "a": "a sly look to the right",
+    "b": "chewing one herb stalk, smirking"
+   },
+   "work": {
+    "trade": "Survival",
+    "pose": "the feet a short pace apart as the ankle chain allows, bent at the knees, pulling one wild root from the ground at his feet with his chained hands, the sack of herbs open by his foot",
+    "a": "both chained hands gripping the root stalk, the sack by his foot",
+    "b": "the root pulled free in his chained hands and dropped in the sack by his foot, a smirk"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the sack of herbs on his right shoulder in both chained hands as in idle",
+   "walkB": "passing: walking to the right, the feet together under the body, the near knee lifted a little, the ankle chain slack, the sack of herbs on his right shoulder in both chained hands"
+  },
+  "_sheet": {
+   "id": "easterner-man/survival",
+   "cls": "Work",
+   "heritage": "japanese",
+   "skin": null,
+   "look": "a Japanese face: a shaggy black mane, a thick black beard, light tan weathered skin, sly narrow eyes, a broad nose, a crooked smile",
+   "body_note": "huge light-tan chest and belly",
+   "body_hair": null,
+   "body": "bear",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "sly rogue",
+   "before": "a poacher who hunted a lord's mountain forests for twenty years and was never caught there",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "artistry": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 181,
+  "skill": "Artistry",
+  "name": "Korean court-painter thrall",
+  "body": "a tall hunk adult build: broad shoulders, a strong chest, a narrow waist, strong arms and legs, fair long-fingered hands flecked with paint, fair skin",
+  "face": "a Korean face: neat black hair parted at the middle and falling to his jaw, clean-shaven, fair skin, cool unreadable single-lidded eyes, a high straight nose, thin lips, a strong jaw, fine lines at the eyes, a mature face",
+  "details": "a vermilion seal-stone on a cord at his wrist, kept from his old life",
+  "clothes": "a faded bone cotton shirt and trousers wrapped snug with grey cloth strips, paint flecks on the sleeves; restraints: only a thin hinged iron collar with a small iron ring at its front, hanging loose and low on his collarbones with clear space at his throat",
+  "gear": "a long painting brush",
+  "colors": [
+   "bone",
+   "grey",
+   "vermilion"
+  ],
+  "personality": "cool, aloof, says nothing",
+  "expression": "a cool, blank, unreadable face",
+  "persona": "Cold",
+  "temperament": "Cold",
+  "weight": "light",
+  "splash": "sweeping the long painting brush through the air in one wide stroke mid-turn, a ribbon of black ink arcing from its tip across the panel, the body twisted, a cool blank unreadable face at the viewer",
+  "faces": {
+   "neutral": "a blank, unreadable face",
+   "happy": "the faintest hint of a smile at one corner of the mouth",
+   "serious": "a cold, level stare",
+   "shocked": "a rare crack: the eyes slightly widened, the mouth a thin line, an ink drop on his cheek"
+  },
+  "sheet": {
+   "idle": "feet apart, the weight on one leg, the long painting brush held upright in his right hand like a pen, the left hand behind his back, a blank look to the right",
+   "windup": "feet apart, the body turned, the long brush drawn back upright beside his ear, ink beading at its tip",
+   "attack": "a long stepping stroke to the right with the front knee bent, the brush swept out to the right, a slashing arc of black ink flying out to the right",
+   "hurt": "knocked back a step with the feet apart, the brush upright in his right hand, the left arm up, a grunt through gritted teeth, the shirt burst open on his chest, the trousers torn at the knee",
+   "victory": "feet together, the brush held upright before his face, a single flick of ink from its tip, the faintest smile",
+   "serious": "feet apart, the brush held upright at his shoulder like a blade, a cold level stare to the right",
+   "leisure": "feet apart, the brush upright in one hand, turning the vermilion seal-stone on its cord at his wrist with the other, a still calm look",
+   "rest": {
+    "pose": "sitting upright in seiza, the brush across his thighs, the hands on his knees",
+    "a": "the eyes closed, perfectly still",
+    "b": "one eye open to the right"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "feet apart, performing a brush dance, sweeping the long brush through slow arcs that leave ribbons of black ink hanging in the air",
+    "a": "the brush swept up beside his head, a ribbon of ink trailing",
+    "b": "the brush swept down to his knee, the ink ribbon curling round him"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the long painting brush upright in his right hand as in idle, the free arm still",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the long painting brush upright in his right hand"
+  },
+  "_sheet": {
+   "id": "easterner-man/artistry",
+   "cls": "Work",
+   "heritage": "korean",
+   "skin": null,
+   "look": "a Korean face: neat black hair parted at the middle and falling to his jaw, clean-shaven, fair skin, cool unreadable single-lidded eyes, a high straight nose, thin lips",
+   "body_note": "fair long-fingered hands flecked with paint",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "kuudere",
+   "before": "a court painter who painted the king's portraits and never once smiled at the king",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "ring"
+   }
+  }
+ },
+ "negotiation": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 177,
+  "skill": "Negotiation",
+  "name": "Japanese sake-trader thrall",
+  "body": "a tall hunk adult build: broad shoulders, a strong chest, a narrow waist, strong arms and legs, fair strong forearms below rolled sleeves, fair skin",
+  "face": "a Japanese face: short neat black hair, clean-shaven, fair skin, earnest bright double-lidded eyes, a straight nose, a square honest jaw, fine lines at the eyes, a mature face",
+  "details": "a turquoise abacus bead on a cord, kept from his old life",
+  "clothes": "a long-sleeved oatmeal cotton jacket closed with a sacking sash, sleeves rolled, loose trousers, straw sandals; no restraints",
+  "gear": "a wooden abacus",
+  "colors": [
+   "oatmeal",
+   "sacking",
+   "turquoise"
+  ],
+  "personality": "earnest, hard-working, proud of fair dealing",
+  "expression": "a focused, satisfied look, the brows earnest",
+  "persona": "Earnest worker",
+  "temperament": "Earnest worker",
+  "weight": "none",
+  "splash": "snapping the beads of the wooden abacus across with a flick mid-stride, the abacus swung up beside his face, the free hand raised with three fingers up for a price, a focused satisfied look at the viewer",
+  "faces": {
+   "neutral": "an earnest, attentive look",
+   "happy": "a proud, honest grin",
+   "serious": "a focused frown, the brows knit",
+   "shocked": "the eyes wide, the mouth open, a big sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, leaning forward a little, the wooden abacus held at his chest in his left hand, flicking its beads with his right, an earnest look to the right",
+   "windup": "feet apart, the body turned, the wooden abacus drawn back upright beside his right shoulder in both hands",
+   "attack": "feet planted apart with the front knee bent, the abacus swung out to the right, a spray of loose wooden beads flying out to the right",
+   "hurt": "knocked back a step with the feet apart, the abacus clutched to his chest, beads rattling, a grimace through gritted teeth, the jacket burst open on his chest, the trousers torn at the knee, the sash still tied",
+   "victory": "feet apart, the abacus held up at shoulder height to show a sum, a proud honest grin",
+   "serious": "feet apart, rapidly working the abacus beads at chest height, a focused frown to the right",
+   "leisure": "feet together, polishing the turquoise abacus bead on its cord with his sleeve, the abacus under his arm, a proud little smile",
+   "rest": {
+    "pose": "sitting on his heels, the abacus on his knees, one hand rubbing his tired fingers",
+    "a": "flexing his fingers, a tired smile",
+    "b": "the eyes closed, a long breath"
+   },
+   "work": {
+    "trade": "Negotiation",
+    "pose": "feet apart, tallying a sale on the wooden abacus at his chest, calling out the price",
+    "a": "the abacus beads flicked across, the mouth open on the price",
+    "b": "the abacus held out to the right to show the sum, a firm nod"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the wooden abacus held at his chest in his left hand as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the wooden abacus at his chest in his left hand"
+  },
+  "_sheet": {
+   "id": "easterner-man/negotiation",
+   "cls": "Work",
+   "heritage": "japanese",
+   "skin": null,
+   "look": "a Japanese face: short neat black hair, clean-shaven, fair skin, earnest bright double-lidded eyes, a straight nose, a square honest jaw",
+   "body_note": "fair strong forearms below rolled sleeves",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "earnest rookie",
+   "before": "a sake trader's chief clerk who kept the casks counted and the prices honest",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "leadership": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 183,
+  "skill": "Leadership",
+  "name": "Chinese river-garrison captain thrall",
+  "body": "a massive bara adult build: a huge thick chest, heavy arms, a thick waist and thick legs, broad fair weathered chest and arms, fair weathered skin",
+  "face": "a Chinese face: long black hair in a loose topknot, a long thin moustache and goatee, fair weathered skin, narrow phoenix eyes, a broad straight nose, a weary mouth, a mature face",
+  "details": "an orange tassel from his old helmet tied to his belt, kept from his old life",
+  "clothes": "a sleeveless grey cotton shirt and trousers wrapped snug with sacking strips, wrapped forearms; restraints: only a pair of rough rawhide cuffs on his wrists, tied with cord, unchained",
+  "gear": "a brass hand-gong to call the work gang",
+  "colors": [
+   "grey",
+   "sacking",
+   "tassel orange"
+  ],
+  "personality": "cynical, dry, still commands out of habit",
+  "expression": "a tired, resigned half-smile",
+  "persona": "Resigned",
+  "temperament": "Resigned",
+  "weight": "light",
+  "splash": "striking the brass hand-gong mid-step with a heavy backhand, rings of sound shimmering out from it, the topknot swinging, the long moustache blown back, a tired resigned half-smile at the viewer",
+  "faces": {
+   "neutral": "a quiet, tired look under the long moustache",
+   "happy": "a faint, tired smile",
+   "serious": "a weary frown",
+   "shocked": "a tired flinch, the eyes wide, the moustache twitching"
+  },
+  "sheet": {
+   "idle": "feet apart, the weight on one leg, the brass hand-gong hanging by its cord from his left hand, tapping the striker against his thigh, a tired look to the right",
+   "windup": "feet apart, the body turned, the striker drawn back beside his ear, the hand-gong held out in his other hand",
+   "attack": "feet planted apart with the front knee bent, the hand-gong struck hard, a blast of booming rings of sound rolling out to the right",
+   "hurt": "knocked back a step with the feet apart, the gong clutched to his chest, a grunt through gritted teeth, the shirt burst open on his chest, the trousers torn at the knee, the cuffs on",
+   "victory": "feet apart, one slow tired tap on the hand-gong held at chest height, a faint tired smile",
+   "serious": "feet apart, the hand-gong held up before his chest like a small shield, the striker ready, a weary hard frown to the right",
+   "leisure": "feet apart, the gong hanging at his hip by its cord, smoothing the orange helmet tassel at his belt between his fingers, a faraway tired look",
+   "rest": {
+    "pose": "sitting with his legs stretched out and crossed at the ankle, leaning back on his hands, the hand-gong on his thigh",
+    "a": "a long sigh, the eyes closed",
+    "b": "one eye opened to the right"
+   },
+   "work": {
+    "trade": "Leadership",
+    "pose": "feet apart, calling the work gang to the line, striking the brass hand-gong at shoulder height",
+    "a": "the striker drawn back, the hand-gong at shoulder height, the mouth open in a call",
+    "b": "the striker struck on the hand-gong, the other arm pointing to the right"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the brass hand-gong hanging by its cord from his left hand, the striker in his right as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the brass hand-gong hanging by its cord from his left hand, the striker in his right"
+  },
+  "_sheet": {
+   "id": "easterner-man/leadership",
+   "cls": "Work",
+   "heritage": "chinese",
+   "skin": null,
+   "look": "a Chinese face: long black hair in a loose topknot, a long thin moustache and goatee, fair weathered skin, narrow phoenix eyes, a broad straight nose, a weary mouth",
+   "body_note": "broad fair weathered chest and arms",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "bishop cynic",
+   "before": "the captain of a river garrison who held his fort for two years after the capital forgot it",
+   "rags_cut": "fitted",
+   "pieces": [
+    "rough hide cuffs at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "intimidation": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 182,
+  "skill": "Intimidation",
+  "name": "Korean magistrate-lord thrall",
+  "body": "a massive bara adult build: a huge thick chest, heavy arms, a thick waist and thick legs, broad fair chest bare in the open jacket, pale fair skin",
+  "face": "a Korean face: long black hair falling loose from a noble's topknot, a neat goatee, pale fair skin, aloof single-lidded eyes, a high straight nose, a proud thin-lipped mouth, a mature face",
+  "details": "a lapis-blue cord ornament at his belt, kept from his old life",
+  "clothes": "the faded remains of a fine silk jacket, now bone-grey and patched, hanging open over his chest, close-fitting undyed trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, gathered at the ankle; no restraints",
+  "gear": "a broom held at arm's length",
+  "colors": [
+   "bone-grey",
+   "undyed",
+   "lapis"
+  ],
+  "personality": "aloof, proud, never used to hardship",
+  "expression": "a haughty, offended look down his nose, the mouth thin",
+  "persona": "Captured noble",
+  "temperament": "Captured noble",
+  "weight": "none",
+  "splash": "sweeping the broom aside in one disdainful flourish at arm's length, the legs apart and the hips square, the open silk jacket flaring, the long hair tossed, a haughty offended look down his nose at the viewer",
+  "faces": {
+   "neutral": "an aloof, offended look, the chin raised",
+   "happy": "a thin, superior smile",
+   "serious": "an icy, outraged glare",
+   "shocked": "affronted: the eyes wide, the mouth open, the goatee bristling"
+  },
+  "sheet": {
+   "idle": "feet apart, the broom held upright at arm's length from his body in his right hand by two fingers, the chin raised to the right",
+   "windup": "feet apart, the body turned, the broom drawn up upright beside his right shoulder in both hands",
+   "attack": "feet planted apart with the front knee bent, the broom swept out level to the right in a wide hard sweep, a cloud of dust flying out to the right",
+   "hurt": "knocked back a step with the feet apart, the broom upright in his right hand, the left arm up, a grunt through gritted teeth, the silk jacket torn off one shoulder, the trousers torn at the knee",
+   "victory": "feet apart, the broom planted bristles-down by his foot like a staff of office, one hand on top, the chin high, a thin superior smile",
+   "serious": "feet apart, the broom held upright before him in both hands like a magistrate's staff, an icy outraged glare to the right",
+   "leisure": "feet apart, the broom leaning upright against his shoulder, inspecting his fingernails with disdain",
+   "rest": {
+    "pose": "sitting on his heels with the knees together, the broom upright against his shoulder, the hands on his knees, the back very straight",
+    "a": "the chin up, the eyes closed",
+    "b": "a disdainful sniff to the right"
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "feet apart, rapping the broom handle hard on the ground at his feet like a magistrate's staff, glaring to the right",
+    "a": "the broom raised upright at shoulder height, an icy glare",
+    "b": "the broom handle struck down on the ground at his feet, a cold verdict"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the broom held upright at arm's length in his right hand as in idle, the chin raised",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the broom upright at arm's length in his right hand"
+  },
+  "_sheet": {
+   "id": "easterner-man/intimidation",
+   "cls": "Work",
+   "heritage": "korean",
+   "skin": null,
+   "look": "a Korean face: long black hair falling loose from a noble's topknot, a neat goatee, pale fair skin, aloof single-lidded eyes, a high straight nose, a proud thin-lipped mouth",
+   "body_note": "broad fair chest bare in the open jacket",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "large",
+   "furry": "none",
+   "archetype_family": "aloof prince",
+   "before": "a feared district magistrate of noble blood, whose verdicts made grown men faint",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "lore": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 180,
+  "skill": "Lore",
+  "name": "Korean royal-archive scribe thrall",
+  "body": "a tall hunk adult build: broad shoulders, a strong chest, a narrow waist, strong arms and legs, fair chest bare in the open jacket, fair skin",
+  "face": "a Korean face: wavy dark-brown hair to the jaw, a faint shadow of stubble, fair skin, warm single-lidded eyes with fine lines at the corners, a long straight nose, a firm square jaw, a man in his thirties, a mature face",
+  "details": "a blue silk bookmark ribbon tied at his wrist, kept from his old life",
+  "clothes": "a faded oatmeal cotton jacket open over his chest, loose grey trousers, ink stains on the sleeves, bare feet; no restraints",
+  "gear": "a stack of bound books",
+  "colors": [
+   "oatmeal",
+   "grey",
+   "ribbon blue"
+  ],
+  "personality": "loyal, warm, attentive",
+  "expression": "a warm, devoted smile",
+  "persona": "Devoted",
+  "temperament": "Devoted",
+  "weight": "none",
+  "splash": "bowing low mid-step as he holds the stack of bound books out in both hands in offering, the open jacket swinging, the wavy hair falling forward, a warm devoted smile at the viewer",
+  "faces": {
+   "neutral": "a gentle, attentive look",
+   "happy": "a glowing, adoring smile",
+   "serious": "a worried frown, eager to help",
+   "shocked": "dismay: the eyes wide, a hand to the chest"
+  },
+  "sheet": {
+   "idle": "feet apart, leaning forward attentively, the stack of bound books hugged to his chest in both arms, a warm smile to the right",
+   "windup": "feet apart, the body turned, the top book lifted from the stack and drawn back beside his ear, the stack in his other arm",
+   "attack": "feet apart with the front knee bent, one bound book flung out to the right, its pages fluttering, the stack in his other arm",
+   "hurt": "knocked back a step with the feet apart, the books clutched to his chest, a grimace through gritted teeth, the open jacket torn half off one shoulder, the trousers torn at the knee",
+   "victory": "feet together, the stack of books held up at chest height, a little bow of the head, a glowing smile",
+   "serious": "feet apart, the stack of books held close, leaning forward, a worried eager frown to the right",
+   "leisure": "feet together, the stack of books under one arm, tying the blue silk bookmark ribbon round the top book, a soft smile",
+   "rest": {
+    "pose": "sitting with his legs folded to one side, the stack of books by his hip, one book open on his knee",
+    "a": "reading, the lips moving",
+    "b": "dozing over the book"
+   },
+   "work": {
+    "trade": "Lore",
+    "pose": "kneeling on one knee, copying the annals into one bound book open on his knee with a brush in abstract strokes, the stack of books by his foot",
+    "a": "the brush making abstract strokes on the page, the stack by his foot",
+    "b": "the brush lifted and the page blown dry, a warm smile, the stack by his foot"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the stack of bound books hugged to his chest in both arms as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the stack of bound books hugged to his chest in both arms"
+  },
+  "_sheet": {
+   "id": "easterner-man/lore",
+   "cls": "Work",
+   "heritage": "korean",
+   "skin": null,
+   "look": "a Korean face: wavy dark-brown hair to the jaw, a faint shadow of stubble, fair skin, warm single-lidded eyes with fine lines at the corners, a long straight nose, a firm square jaw, a man in his thirties",
+   "body_note": "fair chest bare in the open jacket",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "loyal retainer",
+   "before": "a scribe of the royal archive who copied the annals for his old lord and still bows at his name",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "smithing": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 179,
+  "skill": "Smithing",
+  "name": "Korean brass-bowl smith thrall",
+  "body": "a tall hunk adult build: broad shoulders, a strong chest, a narrow waist, strong arms and legs, light tan sweat-sheened chest and arms, light tan skin",
+  "face": "a Korean face: damp black hair pushed back, light stubble, light tan skin, flirty single-lidded eyes, a straight nose, a crooked grin, a mature face",
+  "details": "a brass ring on his thumb, kept from his old life",
+  "clothes": "short close-fitting sackcloth trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, tied with twine with nothing hanging from it, his chest bare, a scorched cloth wrapped round one forearm; no restraints",
+  "gear": "a polished brass bowl",
+  "colors": [
+   "sackcloth",
+   "scorched",
+   "brass"
+  ],
+  "personality": "flirtatious, shameless, cheerful",
+  "expression": "a playful wink and a grin",
+  "persona": "Charmer",
+  "temperament": "Charmer",
+  "weight": "none",
+  "splash": "spinning the polished brass bowl on one fingertip at shoulder height mid-stride, the bowl catching the light in a flash, the legs apart and the hips square, a playful wink and a grin at the viewer",
+  "faces": {
+   "neutral": "a sly, warm little smile",
+   "happy": "a playful wink and a grin",
+   "serious": "a sulky look, the brows lowered",
+   "shocked": "a hand to the mouth, the eyes wide, a sweat drop"
+  },
+  "sheet": {
+   "idle": "weight on one leg, feet apart, the brass bowl held up at chest height, admiring his own reflection in it, a crooked grin to the right",
+   "windup": "feet together, the body turned, the brass bowl drawn back beside his ear like a discus",
+   "attack": "a stepping throw to the right with the front knee bent, the brass bowl skimmed out spinning to the right in a flash of light",
+   "hurt": "knocked back a step with the feet apart, the bowl clutched to his chest, a grunt through gritted teeth, the scorched forearm cloth torn loose, the short trousers torn at the thigh, the twine still tied",
+   "victory": "feet apart, the bowl held up beside his face like a mirror, a playful wink to the right",
+   "serious": "feet apart, tapping the brass bowl with a knuckle to hear it ring, a sulky frown to the right",
+   "leisure": "weight on one leg, feet together, polishing the brass bowl against his forearm wrap, whistling",
+   "rest": {
+    "pose": "sitting with his legs folded to one side, the knees together, drinking water from the brass bowl",
+    "a": "a long drink from the bowl",
+    "b": "the bowl lowered, a satisfied sigh, a wink"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "sitting on his heels with the knees together, hammering the rim of the brass bowl upside down on a small anvil before his knees with a small hammer",
+    "a": "the small hammer raised at shoulder height, the brass bowl on the small anvil",
+    "b": "the hammer struck on the brass bowl rim, a ringing flash, a grin"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the polished brass bowl held at his hip in his right hand as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the polished brass bowl at his hip in his right hand"
+  },
+  "_sheet": {
+   "id": "easterner-man/smithing",
+   "cls": "Work",
+   "heritage": "korean",
+   "skin": null,
+   "look": "a Korean face: damp black hair pushed back, light stubble, light tan skin, flirty single-lidded eyes, a straight nose, a crooked grin",
+   "body_note": "light tan sweat-sheened chest and arms",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "large",
+   "furry": "none",
+   "archetype_family": "lecher",
+   "before": "a brass smith who hammered fine bowls for noble kitchens and flirted with every cook who came for one",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "roguery": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 175,
+  "skill": "Roguery",
+  "name": "Korean fortune-teller swindler thrall",
+  "body": "a lean mature adult build, wiry and weathered, sinewy arms and a hard flat chest, fair weathered long-fingered hands, weathered pale skin",
+  "face": "a Korean face: long grey-streaked hair tied up in a loose knot, a long wispy grey goatee, weathered pale skin, twinkling crinkled single-lidded eyes, a hooked nose, a theatrical toothy smile, a mature face",
+  "details": "a little red paper fan tucked in his sash, kept from his old life",
+  "clothes": "a long faded grey cotton coat to the knee, closed with a sacking sash, loose trousers; restraints: iron manacles on both wrists, unchained",
+  "gear": "a tea tray",
+  "colors": [
+   "grey",
+   "sacking",
+   "fan red"
+  ],
+  "personality": "theatrical, grand, a born performer",
+  "expression": "a wide, theatrical smile",
+  "persona": "Dramatic",
+  "temperament": "Dramatic",
+  "weight": "light",
+  "splash": "whirling into a grand bow mid-step with the tea tray balanced high on one palm, the long coat flaring, the other arm flung out wide, a wide theatrical toothy smile at the viewer",
+  "faces": {
+   "neutral": "a dramatic sigh, the eyes rolled up",
+   "happy": "a dazzling showman's smile",
+   "serious": "a tragic, furrowed scowl",
+   "shocked": "a theatrical gasp, a hand to the cheek, the goatee standing on end"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the tea tray balanced on his right palm at shoulder height, the left hand flourishing, a theatrical smile to the right",
+   "windup": "feet apart, the body turned, one teacup snatched from the tray and drawn back beside his ear, the tray on his other palm",
+   "attack": "a flourishing throw to the right with the front knee bent, one teacup flung out to the right trailing a long arc of hot tea, the tray on his other palm",
+   "hurt": "knocked back a step with the feet apart, the tray tipped against his chest, cups rattling, a theatrical grimace through gritted teeth, the coat burst open on his chest, the trousers torn at the knee, the sash still tied",
+   "victory": "feet apart, a deep showman's bow, the tea tray held up at shoulder height, the red paper fan flicked open in the other hand",
+   "serious": "feet apart, peering into one teacup held up at eye height as if reading fortunes, the tray on his other palm, a tragic scowl to the right",
+   "leisure": "feet together, fanning himself with the red paper fan, the tea tray on his other palm, the eyes rolled up dreamily",
+   "rest": {
+    "pose": "sitting with his legs stretched out and crossed at the ankle, the tea tray on the ground by his hip, sipping from one teacup",
+    "a": "a slow sip, the little finger raised",
+    "b": "a theatrical sigh of bliss"
+   },
+   "work": {
+    "trade": "Roguery",
+    "pose": "feet apart, pouring tea with a long high flourish from one teapot into a cup on the tray on his palm",
+    "a": "the teapot raised at shoulder height, a long stream of tea falling to the cup on the tray",
+    "b": "the teapot lowered, a grand courtly nod over the tray"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the tea tray balanced on his right palm at shoulder height as in idle, the free arm swinging grandly",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the tea tray on his right palm at shoulder height"
+  },
+  "_sheet": {
+   "id": "easterner-man/roguery",
+   "cls": "Work",
+   "heritage": "korean",
+   "skin": null,
+   "look": "a Korean face: long grey-streaked hair tied up in a loose knot, a long wispy grey goatee, weathered pale skin, twinkling crinkled single-lidded eyes, a hooked nose, a theatrical toothy smile",
+   "body_note": "fair weathered long-fingered hands",
+   "body_hair": null,
+   "body": "mature",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "showman",
+   "before": "a market fortune-teller who sold the same lucky future to every customer and danced when they paid",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "animal-handling": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 179,
+  "skill": "Animal Handling",
+  "name": "Japanese mountain carter thrall",
+  "body": "a heavy musclegut adult build: a broad strong chest, a big round belly, massive arms and thick legs, thick light-tan forearms and a round belly, light tan skin",
+  "face": "a Japanese face: a short black crop, a round black beard, light tan skin, eager bright narrow eyes, a broad nose, full cheeks, a mature face",
+  "details": "a sky-blue cord bracelet with a carved wooden ox bead, kept from his old life",
+  "clothes": "a long-sleeved dun hemp shirt tied closed, its tails tucked in, close-fitting trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, wrapped at the shins, straw sandals; restraints: iron manacles on both wrists joined by a short chain",
+  "gear": "a heavy bale of hay on one shoulder",
+  "colors": [
+   "dun",
+   "hemp",
+   "sky blue"
+  ],
+  "personality": "a hardy toiler: eager, tireless, glad of every load",
+  "expression": "a broad, satisfied grin, glad of the hard work",
+  "persona": "hardy toiler",
+  "temperament": "Masochistic",
+  "weight": "middle",
+  "splash": "heaving the heavy bale of hay up onto one shoulder in his chained hands mid-stride with a glad grunt, the legs apart and the hips square, hay flying, a broad satisfied grin at the viewer, glad of the hard work",
+  "faces": {
+   "neutral": "a contented, satisfied look, the full cheeks round",
+   "happy": "a broad, eager grin, glad of the work",
+   "serious": "a fierce, focused stare, relishing the strain",
+   "shocked": "startled: the eyes wide, then a grin"
+  },
+  "sheet": {
+   "idle": "feet apart, the heavy hay bale on his right shoulder in both chained hands, its top no higher than his head, bouncing on his heels, a broad grin to the right",
+   "windup": "feet apart, knees bent, the hay bale swung down to his chest in both chained hands, the cheeks puffed",
+   "attack": "feet planted apart with the front knee bent, a huge two-handed heave to the right, the hay bale hurled from his chained hands and bursting in a cloud of hay",
+   "hurt": "knocked back a step with the feet apart, the hay bale hugged to his chest in both chained hands, a grunt through a grin, the shirt burst open on his chest, the trousers torn at the knee",
+   "victory": "feet apart, the hay bale on his shoulder in his chained hands, one foot stamped, a broad laughing grin",
+   "serious": "feet planted apart, the hay bale held against his chest in both chained hands, the jaw set, a fierce focused stare to the right",
+   "leisure": "feet apart, the hay bale at his feet against his shin, both chained hands turning the carved wooden ox bead on his bracelet, a contented smile",
+   "rest": {
+    "pose": "sitting on the hay bale with the knees together, the chained wrists on his knees, wiping his brow with a sleeve",
+    "a": "wiping his brow, grinning",
+    "b": "a satisfied sigh, the eyes shut"
+   },
+   "work": {
+    "trade": "Animal Handling",
+    "pose": "feet apart, pulling hay from the bale at his feet in both chained hands and spreading it for the oxen",
+    "a": "crouched, both chained hands pulling a thick armful of hay from the bale at his feet",
+    "b": "standing, the armful of hay tossed out to the right from his chained hands, the bale at his feet, a grin"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the heavy hay bale on his right shoulder in both chained hands as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the heavy hay bale on his right shoulder in both chained hands"
+  },
+  "_sheet": {
+   "id": "easterner-man/animal-handling",
+   "cls": "Work",
+   "heritage": "japanese",
+   "skin": null,
+   "look": "a Japanese face: a short black crop, a round black beard, light tan skin, eager bright narrow eyes, a broad nose, full cheeks",
+   "body_note": "thick light-tan forearms and a round belly",
+   "body_hair": null,
+   "body": "musclegut",
+   "bulge": "large",
+   "furry": "none",
+   "archetype_family": "inudere",
+   "before": "an ox-cart driver who hauled rice over the mountain roads and loved the heaviest loads best",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "doctor": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 176,
+  "skill": "Doctor",
+  "name": "Chinese herb-physician thrall",
+  "body": "a lean, wiry adult build: a hard lean chest, long sinewy arms, narrow hips, fair lean forearms and quick hands, fair skin",
+  "face": "a Chinese face: neat black hair tied in a small bun, a wispy moustache, fair skin, sharp focused phoenix eyes behind round spectacles, a narrow nose, thin lips, a mature face",
+  "details": "a small celadon-green pill bottle on a cord, kept from his old life",
+  "clothes": "a faded bone cotton shirt and trousers wrapped snug with grey cloth strips, a pouch of herbs at the waist; no restraints",
+  "gear": "a clay pot of herbal medicine",
+  "colors": [
+   "bone",
+   "grey",
+   "celadon"
+  ],
+  "personality": "brilliant, precise, absorbed in his work",
+  "expression": "a focused, satisfied look behind the spectacles",
+  "persona": "Earnest worker",
+  "temperament": "Earnest worker",
+  "weight": "none",
+  "splash": "stirring the clay pot of herbal medicine at a brisk pace mid-step, steam whirling up from it, pushing the round spectacles up his nose with one knuckle, a focused satisfied look at the viewer",
+  "faces": {
+   "neutral": "an earnest, attentive look behind the spectacles",
+   "happy": "a proud, honest grin",
+   "serious": "a focused frown, the brows knit",
+   "shocked": "the eyes wide behind the spectacles, the mouth open, a sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, leaning forward, the clay pot of medicine held in the crook of his left arm, stirring it with a wooden stick in his right, an earnest look to the right",
+   "windup": "feet apart, the body turned, the clay pot drawn back beside his right shoulder in both hands",
+   "attack": "a stepping throw to the right with the front knee bent, the clay pot of medicine lobbed out to the right, bursting in a puff of green herbal steam",
+   "hurt": "knocked back a step with the feet apart, the pot clutched to his chest, a grimace through gritted teeth, the shirt burst open on his chest, the trousers torn at the knee, the herb pouch torn loose",
+   "victory": "feet apart, the clay pot held up at shoulder height, sniffing its steam, a proud honest grin",
+   "serious": "feet apart, measuring one drop from the stirring stick into the pot at eye height, a focused frown to the right",
+   "leisure": "feet together, the pot in the crook of his arm, shaking one pill from the celadon-green bottle on its cord into his palm, a curious look",
+   "rest": {
+    "pose": "sitting on his heels, the clay pot in his lap, polishing his round spectacles on his shirt",
+    "a": "polishing, the eyes squinting",
+    "b": "the spectacles put back on, a blink"
+   },
+   "work": {
+    "trade": "Doctor",
+    "pose": "kneeling on one knee, grinding dried herbs in one small stone mortar on his knee, the clay pot of medicine by his foot",
+    "a": "the pestle ground in the stone mortar, the clay pot by his foot",
+    "b": "a pinch of ground herb dropped from the stone mortar into the clay pot by his foot"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the clay pot of medicine in the crook of his left arm as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the clay pot of medicine in the crook of his left arm"
+  },
+  "_sheet": {
+   "id": "easterner-man/doctor",
+   "cls": "Work",
+   "heritage": "chinese",
+   "skin": null,
+   "look": "a Chinese face: neat black hair tied in a small bun, a wispy moustache, fair skin, sharp focused phoenix eyes behind round spectacles, a narrow nose, thin lips",
+   "body_note": "fair lean forearms and quick hands",
+   "body_hair": null,
+   "body": "lean",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "genius scientist",
+   "before": "a physician who mapped the body's channels and argued with every older doctor in the province",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "alchemy": {
+  "race": "easterner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 181,
+  "skill": "Alchemy",
+  "name": "Chinese medicine-wine brewer thrall",
+  "body": "a massive bara adult build: a huge thick chest, heavy arms, a thick waist and thick legs, broad light-tan forearms stained with wine lees, light tan skin",
+  "face": "a Chinese face: a long unkempt black ponytail, heavy stubble, light tan skin, sleepy half-lidded phoenix eyes, a flat wide nose, a lazy lopsided smile, a mature face",
+  "details": "a pink silk cord knotted round one wrist, kept from his old life",
+  "clothes": "a long-sleeved wine-stained grey cotton jacket tied closed, loose trousers, a sacking sash; restraints: a riveted iron collar with an iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, and iron manacles on both wrists joined by a short chain",
+  "gear": "a stoppered jar of medicine wine",
+  "colors": [
+   "grey",
+   "sacking",
+   "ribbon pink"
+  ],
+  "personality": "lazy, unbothered, amused",
+  "expression": "a calm, amused half-smile, the eyes nearly closed",
+  "persona": "Unruffled",
+  "temperament": "Unruffled",
+  "weight": "middle",
+  "splash": "swinging the stoppered jar of medicine wine up to his lips in his chained hands mid-stroll for a lazy swig, leaning back on one heel, a calm amused half-smile at the viewer, the eyes nearly closed",
+  "faces": {
+   "neutral": "a relaxed, amused look, the eyes nearly closed",
+   "happy": "a lazy, knowing smile",
+   "serious": "a cool, level look, unhurried",
+   "shocked": "one eyebrow raised in mild surprise, a hiccup"
+  },
+  "sheet": {
+   "idle": "weight on one leg, feet apart, the stoppered jar of medicine wine hugged against his hip in both chained hands, swaying slightly, a lazy look to the right",
+   "windup": "feet apart, the body turned, the jar drawn back beside his right shoulder in both chained hands",
+   "attack": "feet apart with the front knee bent, the jar lobbed to the right from his chained hands, bursting in a gold mist of ginseng wine",
+   "hurt": "knocked back a step with the feet apart, the jar hugged to his chest in both chained hands, a grunt through gritted teeth, the jacket burst open on his chest, the trousers torn at the knee, the sash still tied",
+   "victory": "feet crossed at the ankles, the jar raised at shoulder height in a lazy toast in his chained hands, a lazy knowing smile",
+   "serious": "feet apart, the jar held level at his chest in his chained hands, a cool unhurried look to the right",
+   "leisure": "feet apart, leaning back, sniffing the uncorked jar in his chained hands, the eyes closed in bliss",
+   "rest": {
+    "pose": "sitting slumped with the legs out crossed at the ankle, the jar in his lap in both chained hands, dozing",
+    "a": "snoring softly, the head tipped back",
+    "b": "one eye cracked open to the right"
+   },
+   "work": {
+    "trade": "Alchemy",
+    "pose": "feet apart, dropping one ginseng root into the open jar of medicine wine held in his chained hands",
+    "a": "one ginseng root held over the open jar in his chained hands",
+    "b": "the root dropped in and the jar swirled in his chained hands, a lazy smile"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the stoppered jar of medicine wine against his hip in both chained hands as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the stoppered jar against his hip in both chained hands"
+  },
+  "_sheet": {
+   "id": "easterner-man/alchemy",
+   "cls": "Work",
+   "heritage": "chinese",
+   "skin": null,
+   "look": "a Chinese face: a long unkempt black ponytail, heavy stubble, light tan skin, sleepy half-lidded phoenix eyes, a flat wide nose, a lazy lopsided smile",
+   "body_note": "broad light-tan forearms stained with wine lees",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "none",
+   "archetype_family": "lazy slacker",
+   "before": "a brewer of ginseng medicine wines in a river town, who napped between batches",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "ring"
+   }
+  }
+ }
+}
