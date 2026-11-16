@@ -49,6 +49,13 @@ Humans are no longer one race. They are four races (D-0818; the table of record 
 
 `skin` on the other three races: a short word or two (`fair`, `pale`, `olive`, `ruddy`, `light tan` ...). Every row's own description (body, clothing, details) must agree with its `heritage` and `skin`.
 
+## The bulge (men's tables, D-0835)
+
+Field `bulge` on every man's row: `none`, `large` or `xlarge`, the men's equivalent of bust size. Counts per table are in `quotas-v4.json` (`tables.<t>-man.bulge`, ±1): `xlarge` only on bara, musclegut or bear men; `large` mostly on bara, musclegut or bear men plus the table's `large_hunk` hunks (2); everyone else `none`. About half of each table's bara, musclegut and bear men carry one (the designer: "i think half is good"; "mostly bara, muculetgut, bears, and FEW hunks"). Lean, mature and slender men are always `none`.
+- Do **not** write bulge words in `clothing` (no "subtle bulge", "full at the front"): the pose writer adds the size's fixed phrase later.
+- A `large` or `xlarge` man's lower garment must be able to show it: trousers, breeches, a loincloth, breechclout or fundoshi, with nothing hanging over the front (no tabard, apron, sash end, long tunic, robe, hakama, kimono or skirt; the designer: "japanese loose style clothing sometimes dont support it"). The check flags those words on a bulge row.
+- Women's rows have no `bulge` field.
+
 ## Row fields
 
 E-0208's fields, plus `heritage`, `skin`, `dress` (above). `furry` is `none`. The table file is `table/<race>-<gender>.json` (e.g. `table/northerner-man.json`), an array of 45 rows, one per key that applies (the 28 fight styles with **Beast form**, not Natural weapons, and the 17 work skills). `name` starts with the race's short word ("Northern ...", "Western ...", "Eastern ...", "Southern ..."), e.g. "Northern Dane-axe reaver".
