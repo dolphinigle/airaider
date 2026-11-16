@@ -707,4 +707,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0828](D-0828-the-nightmare-quest-is-replaced-after-any-attempt.md) | The nightmare quest is replaced after any attempt, won or lost | accepted | designer | 2026-11-16 |
 | [D-0829](D-0829-guild-vaults-are-a-late-game-thing-decay-is-only-slight-time-pressure.md) | Guild Vaults are a late-game thing; decay is only slight time pressure | accepted | designer | 2026-11-16 |
 | [D-0830](D-0830-the-split-basket-stays-with-the-benched-tier-budgets.md) | The split basket stays, with the benched tier budgets; no own-budget rule | accepted | claude | 2026-11-16 |
+| [D-0831](D-0831-manpower-limits-as-built.md) | "Manpower limits as built: two decimals shown, the blocked line names the rung that fits, cells soft-capped like rooms, master places ranked 90" | accepted | claude | 2026-11-16 |
 <!-- index:end -->
