@@ -679,4 +679,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0800](D-0800-one-value-for-every-price-the-cheapest-recipe-toggles-charge.md) | One value for every price, the cheapest recipe, toggles charged on work used; the split basket stays and its tier budgets are retuned | accepted | claude | 2026-11-16 |
 | [D-0801](D-0801-as-built-the-market-s-ticket-the-unlock-upgrades-price-and-t.md) | As built: the Market's ticket, the unlock upgrades' price and the forge notice (readings of D-0795 to D-0799) | accepted | claude | 2026-11-16 |
 | [D-0802](D-0802-the-forge-is-its-own-building-one-worker-one-material-a-reli.md) | The Forge is its own building: one worker, one Material, a relic at the week's end; its output against the Material's need | accepted | designer | 2026-11-16 |
+| [D-0803](D-0803-the-forge-stands-apart-from-the-smithy-and-its-upgrades-are-.md) | The Forge stands apart from the Smithy and its upgrades are bought steps, not toggles | accepted | designer | 2026-11-16 |
 <!-- index:end -->
