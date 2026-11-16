@@ -1,4 +1,4 @@
-// E-0213 spec check: node spec-check.mjs [<race>-<gender> ...]   (no args: every specs/*.json, plus the cross-table checks)
+// E-0354 spec check (from E-0213's, plus the human races, the bulge (D-0838) and body hair): node spec-check.mjs [<race>-<gender> ...]   (no args: every specs/*.json, plus the cross-table checks)
 // Checks what code can see of E-0206 pose-writer-rules.md in the written specs. ERR fails (exit 1); WARN is for the writer to read.
 // Writer-only helper fields (never sent to the model): _kit = the carried items' nouns that must appear in every pose ("maul"),
 // _companion = the companion's noun ("wolverine"), named in every pose; _beast = the beast form's noun, named in the wind-up and the attack;
@@ -67,7 +67,32 @@ for (const t of tables) {
       if (/\b(breechclout|loincloth|low-slung|low on (his|the) hips)\b/i.test(sp.clothes) && !/\b(tied|knotted|holds|holding|in place|still (on|fastened|buckled))\b/i.test(p.hurt || '')) warn(id, 'hurt: the belt holding up the low garment is not said to stay tied');
     }
     if (/\b(takes? off|shrug\w* off|rolled up|rolls up|set aside (his|her) (hat|coat|cloak))\b/i.test(poseText)) err(id, 'a pose changes the clothes');
-    if (sp.race !== 'human' && sp.race !== 'elf' && sp.race !== 'orc' && /beast/.test(sp.skill?.toLowerCase() || '')) err(id, 'beast form on a natural-weapons race');
+    // E-0354: human races read from the words; the bulge phrase; body hair (Northern men only)
+    const HUMAN = ['northerner', 'westerner', 'easterner', 'southerner'].includes(sp.race), sh = sp._sheet || {};
+    if (HUMAN) {
+      const op = /^(an? [^:,;]+?) face\b/i.exec(sp.face || '');
+      if (!op) err(id, 'face does not open with "a <people> face" (it becomes the people in the subject line)');
+      if (!/\bskin\b/i.test(sp.face || '')) err(id, 'face does not name the skin colour');
+      if (!/\bskin\b/i.test(sp.body || '')) err(id, 'body does not carry the skin colour (from body_note)');
+      if (/^an? (desert-dweller|dweller|warrior|fighter|merchant|noble)\b/i.test(op?.[1] || '')) warn(id, `face opener names a role, not a people: "${op[1]}"`);
+    }
+    const HAIR = /\b(chest|body|belly|arm|leg|forearm) hair|\bhairy\b|treasure trail|smooth-chested|hairless/i;
+    const allText = [sp.body, sp.face, sp.details, sp.clothes, ...Object.values(lines), p.rest?.a, p.rest?.b, p.work?.a, p.work?.b].join(' ');
+    if (HUMAN && sp.gender === 'man' && sp.race !== 'northerner' && HAIR.test(allText)) err(id, `body hair named on a ${sp.race} man ("${allText.match(HAIR)[0]}"): leave it to the drawer`);
+    if (sp.race === 'northerner' && sp.gender === 'man') {
+      if (['standard', 'light'].includes(sh.body_hair) && !/hair|trail|dusting/i.test(sp.body || '')) err(id, `body_hair ${sh.body_hair} but body does not name it`);
+      if (sh.body_hair === 'no' && HAIR.test(allText)) err(id, 'body_hair no but the spec names body hair');
+    }
+    const PHRASE = 'whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape';
+    const bulgeRow = sp.gender === 'man' && (HUMAN || sp._bulge_redo);
+    if (bulgeRow) {
+      const large = sh.bulge === 'large';
+      if (large && !sp.clothes.includes(PHRASE)) err(id, 'large bulge: clothes lack the fixed phrase word for word');
+      if (!large && /\b(bulge|bulges|full at the front|genital|filled out|package)\b/i.test(sp.clothes)) err(id, 'no bulge on this row: clothes carry bulge words');
+      if (large && /\b(apron|tabard|flap|sash ends?|loin flap|front panel|faulds|tassets|hakama|kimono|robes?|kilt|skirt|long tunic|sarong|hanging (down )?(over|in front))\b/i.test(sp.clothes.replace(/with nothing hanging from it/ig, ''))) err(id, `large bulge but something covers the front: "${sp.clothes.replace(/with nothing hanging from it/ig, '').match(/\b(apron|tabard|flap|sash ends?|loin flap|front panel|faulds|tassets|hakama|kimono|robes?|kilt|skirt|long tunic|sarong|hanging (down )?(over|in front))\b/i)[0]}"`);
+      if (large && /\b(tucked|cross(ed|ing) (his )?legs|legs crossed|knee (raised|drawn up|up)|across (his )?(crotch|groin|hips)|in front of (his )?(crotch|groin|hips))\b/i.test(p.splash || '')) err(id, 'large bulge: the splash hides the front (tucked or crossed legs, a raised knee, something across the hips)');
+    }
+    if (!['human', 'northerner', 'westerner', 'easterner', 'southerner', 'elf', 'orc'].includes(sp.race) && /beast/.test(sp.skill?.toLowerCase() || '')) err(id, 'beast form on a natural-weapons race');
   }
 }
 // per-table posture spread (E-0213: the first six tables had 37% cross-legged rests): cross-legged at most 1 in 6 rests and 1 in 8 leisure
