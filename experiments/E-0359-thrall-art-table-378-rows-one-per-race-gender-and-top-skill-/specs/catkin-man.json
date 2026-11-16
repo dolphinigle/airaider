@@ -1,0 +1,1508 @@
+{
+ "melee": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 190,
+  "skill": "Melee",
+  "name": "Catkin pit-wrestler thrall",
+  "body": "an adult bara furry build: huge furry pecs with a cream-furred chest and belly, thick spotted furry arms, a thick waist, massive furry thighs, a short bobbed tail, a thick furry chest",
+  "face": "a bobcat's broad head with tufted ears and a spotted cheek ruff, tawny-buff fur flecked with dark spots, a cream muzzle, warm honey-brown eyes, a soft rumpled crop of dark brown hair growing from his crown fur, a strong heavy jaw, a mature face",
+  "details": "a faded red wrestler's ribbon tied round one furry wrist, kept from his old life",
+  "clothes": "a strip of faded dun cloth wrapped snug across his chest and over one shoulder, snug, close-fitting knee-length oatmeal breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, belted tight with a knotted cloth strip with nothing hanging from it, bare paws; restraints: a riveted iron band collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, a short length of chain hanging from its side, and iron manacles on both wrists joined by a short chain",
+  "gear": "a training dummy's padded arm, tucked under one arm",
+  "colors": [
+   "dun",
+   "oatmeal",
+   "faded red"
+  ],
+  "personality": "warm, loyal, big-hearted; protective of the other thralls",
+  "expression": "a warm, devoted smile, the ears perked forward",
+  "persona": "Devoted",
+  "temperament": "Devoted",
+  "weight": "middle",
+  "splash": "legs planted apart and hips square to the viewer, surging up out of a wrestler's lift, both chained hands hoisting the padded dummy arm beside his head like a trophy, the tufted ears perked, a warm devoted smile",
+  "faces": {
+   "neutral": "a gentle, attentive look, the tufted ears forward",
+   "happy": "a glowing, adoring grin, the spotted cheek ruff puffed out",
+   "serious": "a worried frown, eager to help, the tufted ears tipped forward",
+   "shocked": "dismay: the honey-brown eyes wide, both chained hands pressed to his furry chest"
+  },
+  "sheet": {
+   "idle": "rocking his weight from foot to foot like a wrestler, feet apart, the padded dummy arm tucked under his right arm, both chained hands together at his chest, a warm smile to the right, the cat ears up",
+   "windup": "feet apart, knees bent, the padded dummy arm drawn up upright against his chest in both chained hands, the shoulders hunched to heave, eyes on the right, the cat ears up",
+   "attack": "feet planted apart, the front knee bent, a wrestler's two-handed shove to the right, both chained hands driving the padded dummy arm out at full reach, the short wrist chain taut between his fists",
+   "hurt": "rocked back a short step, the feet apart, both chained hands clutching the padded dummy arm to his chest, a grimace through gritted fangs, the tufted ears flattened, the furry muzzle wrinkled, the chest wrap burst open on his furry chest, the breeches torn at the knees",
+   "victory": "feet apart, the padded dummy arm balanced across both chained forearms and held out to the right like a gift, the bobbed tail flicking, a glowing proud grin, the cat ears up",
+   "serious": "in a low wrestler's crouch, feet apart, the padded dummy arm clamped under his right arm, both chained hands open and ready before him, a worried, determined frown to the right, the cat ears up",
+   "leisure": "feet apart, the padded dummy arm under one arm, both chained hands lifting the faded red ribbon on his wrist to his nose, eyes shut, a soft homesick smile, the cat ears up",
+   "rest": {
+    "pose": "sitting on the ground leaning back on both chained hands, the legs stretched out and crossed at the ankle, the padded dummy arm across his thighs, the bobbed tail beside him, the cat ears up",
+    "a": "eyes closed, a slow deep breath through the cream muzzle",
+    "b": "head tipped back, a contented hum"
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "training pit, feet apart, slapping the padded dummy arm against his palm in both chained hands, calling out a hold to the right with a warm, encouraging grin, the cat ears up",
+    "a": "the padded dummy arm raised in both chained hands, the mouth open in a call",
+    "b": "the padded dummy arm slapped into his chained palm, a nod to the right"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the padded dummy arm tucked under his right arm, both chained hands together at his chest, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the padded dummy arm tucked under his right arm, both chained hands together at his chest, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/melee",
+   "cls": "Melee",
+   "heritage": null,
+   "skin": null,
+   "look": "a bobcat's broad head with tufted ears and a spotted cheek ruff, tawny-buff fur flecked with dark spots, a cream muzzle, warm honey-brown eyes, a soft rumpled crop of dark brown hair growing from his crown fur",
+   "body_note": "a bara furry build: huge furry pecs with a cream-furred chest and belly, thick spotted furry arms, a thick waist, massive furry thighs, a short bobbed tail",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "large",
+   "furry": "furry",
+   "archetype_family": "nice guy",
+   "before": "wrestled for coin in the harbour pits and sent every winning home to his mother's farm",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "hanging",
+    "front": "plain"
+   }
+  }
+ },
+ "ranged": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 182,
+  "skill": "Ranged",
+  "name": "Catkin fen-fowler thrall",
+  "body": "an adult musclegut furry build: a broad thick furry chest with a cocoa-brown chest, thick furry arms, a big round firm furry belly, thick heavy legs, a long sable tail",
+  "face": "a Burmese cat's round head with a short muzzle, satin sable-brown fur, a paler cocoa chest and belly, half-lidded gold eyes, one crooked whisker, short fur over his crown, no head hair, a strong heavy jaw, a mature face",
+  "details": "a teal mallard feather knotted on a cord at his wrist, kept from his old life",
+  "clothes": "a long strip of faded ash linen wrapped snug round his chest and belly and tied at the side, snug grey knee breeches, bare paws; no restraints",
+  "gear": "a bundle of arrow shafts to fletch, held in one arm",
+  "colors": [
+   "ash linen",
+   "faded grey",
+   "teal"
+  ],
+  "personality": "easygoing, warm, a shameless flirt",
+  "expression": "a warm, knowing wink and a lazy grin",
+  "persona": "Charmer",
+  "temperament": "Charmer",
+  "weight": "none",
+  "splash": "strolling sideways in a lazy swagger, flipping one arrow shaft end over end above his raised paw, the bundle of shafts in the crook of his other arm, the long sable tail curled up, a warm knowing wink at the viewer",
+  "faces": {
+   "neutral": "a sly, warm little smile, the gold eyes half lidded",
+   "happy": "a playful wink and a lazy grin, the crooked whisker twitching",
+   "serious": "a sulky frown, the brows lowered, the ears tipped back",
+   "shocked": "a paw to the muzzle, the gold eyes round, the ears shot straight up"
+  },
+  "sheet": {
+   "idle": "leaning back on one hip, feet apart, the bundle of arrow shafts in the crook of his left arm, twirling one shaft between his right fingers, a lazy wink to the right, the cat ears up",
+   "windup": "feet apart, body turned side-on, one arrow shaft drawn back upright beside his ear in his right paw like a dart, the bundle in the crook of his left arm, one eye closed to aim",
+   "attack": "feet apart, the front knee bent, a flick of the wrist hurling one arrow shaft like a dart to the right, the shaft flying level to full reach, the bundle in the crook of his left arm",
+   "hurt": "knocked back a step, the feet apart, the bundle of shafts hugged to his round belly in both arms, a pained hiss through bared fangs, the cat ears flattened, the furry muzzle wrinkled, the chest wrap burst open on his furry chest, the breeches torn at the knees",
+   "victory": "feet crossed at the ankles, one arrow shaft tucked behind his ear like a quill, smoothing his crooked whisker with two fingers, the bundle in the crook of his arm, a smug wink to the right",
+   "serious": "crouched low on the balls of his feet like a fowler in the reeds, the bundle of shafts upright against his chest, the ears forward, a sulky frown to the right",
+   "leisure": "feet apart, weight on one hip, tickling his own chin with the teal mallard feather on his wrist, the bundle of shafts in the crook of his arm, a lazy grin, the cat ears up",
+   "rest": {
+    "pose": "lying curled on one side with his head propped on one paw, the bundle of arrow shafts along his belly, the sable tail curled over his feet, the cat ears up",
+    "a": "a slow yawn showing the fangs",
+    "b": "eyes half shut, a lazy smile"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "fletching, feet apart, the bundle of arrow shafts in the crook of his left arm, binding one feather onto one shaft with thread, the cat ears up, the tail behind him",
+    "a": "one feather held to the shaft, the thread wrapped round with two fingers, the bundle in the crook of his arm",
+    "b": "the finished shaft twirled at his fingertips with a wink, the bundle in the crook of his arm"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the bundle of arrow shafts in the crook of his left arm, the free paw swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the bundle of arrow shafts in the crook of his left arm, the free paw swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/ranged",
+   "cls": "Ranged",
+   "heritage": null,
+   "skin": null,
+   "look": "a Burmese cat's round head with a short muzzle, satin sable-brown fur, a paler cocoa chest and belly, half-lidded gold eyes, one crooked whisker, short fur over his crown, no head hair",
+   "body_note": "a musclegut furry build: a broad thick furry chest with a cocoa-brown chest, thick furry arms, a big round firm furry belly, thick heavy legs, a long sable tail",
+   "body_hair": null,
+   "body": "musclegut",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "lecher",
+   "before": "shot ducks on the fens for the market and flirted with every barmaid on the road home",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "magic": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 186,
+  "skill": "Magic",
+  "name": "Catkin ward-scribe thrall",
+  "body": "an adult big bear furry build: a broad soft-muscled furry chest with a pale grey chest, heavy furry shoulders, thick furry arms, a big round furry belly, thick legs, a thick blue-grey tail",
+  "face": "a Chartreux cat's broad round head with full cheeks, dense woolly blue-grey fur, a paler grey chest, bright copper eyes, a short neat parting of black hair growing from his crown fur, a strong heavy jaw, a mature face",
+  "details": "a mustard-yellow silk tassel from his old scroll case, tied at his hip, kept from his old life",
+  "clothes": "a frayed bone-coloured loincloth, snug and close-fitting, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, belted with a knotted cord with nothing hanging from it, chalk dust on one forearm, his furry chest bare, bare paws; restraints: a thin hammered iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a flask of glowing reagent held up in one paw",
+  "colors": [
+   "bone",
+   "fawn-grey",
+   "mustard"
+  ],
+  "personality": "precise, diligent, proud of exact work",
+  "expression": "a focused, satisfied look at the glowing flask",
+  "persona": "Earnest worker",
+  "temperament": "Earnest worker",
+  "weight": "light",
+  "splash": "legs planted wide and hips square to the viewer, twisting from the waist to swing the glowing flask up to the light at arm's length, the reagent flaring blue-white, the other fist on his hip, a focused, satisfied look at the viewer",
+  "faces": {
+   "neutral": "an earnest, attentive look, the copper eyes bright",
+   "happy": "a proud, honest grin, the full cheeks puffed",
+   "serious": "a focused frown, the brows knit, the ears forward",
+   "shocked": "cartoonish: the copper eyes gone to big white circles, a huge sweat drop on the brow, the woolly fur puffed out"
+  },
+  "sheet": {
+   "idle": "feet apart, rocking on his heels, the glowing flask held up at chest height in his right paw, the left paw on his round furry belly, an earnest look to the right, the cat ears up",
+   "windup": "feet together, the loincloth hanging straight, the glowing flask drawn back beside his right shoulder, blue-white sparks crackling in it, the left paw braced forward, eyes narrowed, the cat ears up",
+   "attack": "feet apart, the front knee bent, a fling of glowing reagent from the flask to the right, a bright blue-white splash of warding light arcing out and ending in a round flare at full reach",
+   "hurt": "rocked back a step, the feet apart, the flask hugged to his chest in both paws, a grimace through gritted fangs, the cat ears flattened, the furry muzzle wrinkled, the tassel's cord torn loose at his hip, the cord belt still tied",
+   "victory": "feet apart, up on his toes, the glowing flask thrust up to head height in his right paw, the left fist pumping, a proud honest grin, the thick tail up, the cat ears up",
+   "serious": "feet planted apart, the glowing flask held up before one eye to measure its glow, the left paw raised flat, a focused frown to the right, the cat ears up, the tail behind him",
+   "leisure": "feet apart, drawing one neat line in the chalk dust on his forearm with a claw, the glowing flask in his other paw, a pleased little smile, the cat ears up",
+   "rest": {
+    "pose": "sitting back on his heels in seiza, knees together, the loincloth hanging straight, the glowing flask in his lap in both paws, the thick tail beside him, the cat ears up",
+    "a": "gazing into the glow, the ears relaxed",
+    "b": "eyes shut, a deep contented sigh through the muzzle"
+   },
+   "work": {
+    "trade": "Alchemy",
+    "pose": "feet apart, the glowing flask held up in his left paw, tipping one pinch of pale powder into it from his right claws, the reagent flaring, the cat ears up, the tail behind him",
+    "a": "a pinch of pale powder held over the glowing flask",
+    "b": "the glowing flask swirled, a puff of blue-white light rising, a proud nod"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the glowing flask held up at chest height in his right paw, the free arm swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the glowing flask held up at chest height in his right paw, the free arm swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/magic",
+   "cls": "Magic",
+   "heritage": null,
+   "skin": null,
+   "look": "a Chartreux cat's broad round head with full cheeks, dense woolly blue-grey fur, a paler grey chest, bright copper eyes, a short neat parting of black hair growing from his crown fur",
+   "body_note": "a big bear furry build: a broad soft-muscled furry chest with a pale grey chest, heavy furry shoulders, thick furry arms, a big round furry belly, thick legs, a thick blue-grey tail",
+   "body_hair": null,
+   "body": "bear",
+   "bulge": "large",
+   "furry": "furry",
+   "archetype_family": "strict perfectionist",
+   "before": "drew warding glyphs on city gates and redrew any line a hair out of place",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "spirit": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 181,
+  "skill": "Spirit",
+  "name": "Catkin spirit-dancer thrall",
+  "body": "an adult hunk furry build: broad furry shoulders, a firm furry chest with a pale silver chest, spotted furry arms, a trim waist, long furry legs, a long ringed tail",
+  "face": "an Egyptian Mau's head with a fine muzzle and an M-shaped tabby mark on the brow, silver fur with charcoal spots, a pale silver chest, bright gooseberry-green eyes, a tall swept crest of bright white hair growing from his crown fur, a strong heavy jaw, a mature face",
+  "details": "a frayed magenta dance sash tied round one bicep, kept from his old life",
+  "clothes": "a short ragged stone-grey loincloth knotted at the hip, frayed ash wraps round both shins, his furry chest bare, bare paws; no restraints",
+  "gear": "a little shrine lamp held high in one paw",
+  "colors": [
+   "stone grey",
+   "ash",
+   "magenta"
+  ],
+  "personality": "theatrical, loud, loves an audience",
+  "expression": "a wide, theatrical smile, one brow arched for the crowd",
+  "persona": "Dramatic",
+  "temperament": "Dramatic",
+  "weight": "none",
+  "splash": "spinning on one foot in a spirit dance, the other leg swept out low behind, the shrine lamp swung round in an arc of golden light, the ringed tail whipping round, a wide theatrical smile at the viewer",
+  "faces": {
+   "neutral": "a dramatic sigh, the green eyes rolled up, the white crest swept back",
+   "happy": "a dazzling showman's smile, one brow arched",
+   "serious": "a tragic, furrowed scowl, the ears flattened",
+   "shocked": "a theatrical gasp, a paw flung to his cheek, the white crest standing on end"
+  },
+  "sheet": {
+   "idle": "feet apart, swaying his hips to a slow drumbeat, the little shrine lamp held up at shoulder height in his right paw, the free paw turning in the air, a showman's smile to the right, the cat ears up",
+   "windup": "feet together, legs straight, the loincloth hanging down, turning half round, the shrine lamp drawn in to his chest in both paws, its flame swelling, eyes shut in rapture, the cat ears up",
+   "attack": "feet apart, a whirling dancer's sweep of the shrine lamp out to the right at full reach, a ribbon of golden spirit flame streaming from it and ending in a bright swirl",
+   "hurt": "staggering back a step, the feet apart, the shrine lamp clutched to his furry chest, a grimace through gritted fangs, the cat ears flattened, the furry muzzle wrinkled, the magenta sash and the shin wraps torn, the loincloth still knotted at the hip",
+   "victory": "feet apart, a deep showman's bow to the right with one paw sweeping low, the shrine lamp held up beside his head, the ringed tail curled high, the cat ears up",
+   "serious": "feet apart, one paw raised flat before his face, the shrine lamp held close at his chest with its flame flaring, the crest blown back, a tragic furrowed scowl to the right, the cat ears up",
+   "leisure": "feet crossed at the ankles, admiring his own reflection in the polished base of the shrine lamp, smoothing his white crest with one claw, a pleased smile, the cat ears up",
+   "rest": {
+    "pose": "sitting with his legs stretched out and crossed at the ankle, leaning back on one paw, the shrine lamp in the other on his thigh, the ringed tail curled, the cat ears up",
+    "a": "a long theatrical sigh, eyes rolled up",
+    "b": "eyes shut, humming to himself"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "a lamp dance for the resting crew, feet apart, turning on the spot, swinging the shrine lamp round his body in a slow golden circle, the cat ears up, the tail behind him",
+    "a": "the shrine lamp swung out low to his right side, the flame trailing",
+    "b": "the shrine lamp swung up beside his head, a flourish of the free paw"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the little shrine lamp held up at shoulder height in his right paw, the free arm sweeping, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the little shrine lamp held up at shoulder height in his right paw, the free arm sweeping, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/spirit",
+   "cls": "Spirit",
+   "heritage": null,
+   "skin": null,
+   "look": "an Egyptian Mau's head with a fine muzzle and an M-shaped tabby mark on the brow, silver fur with charcoal spots, a pale silver chest, bright gooseberry-green eyes, a tall swept crest of bright white hair growing from his crown fur",
+   "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a pale silver chest, spotted furry arms, a trim waist, long furry legs, a long ringed tail",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "showman",
+   "before": "led the spirit dances at harvest shrines and swore the spirits came for his drumming alone",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "nature": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 178,
+  "skill": "Nature",
+  "name": "Catkin herb-gatherer thrall",
+  "body": "an adult lean furry build: a slim furry chest with a pale grey chest, lean furry arms, a narrow waist, long slim furry legs, a long thin tail",
+  "face": "a lean, angular Korat cat's head with a long fine muzzle and high cheekbones, silver-tipped blue-grey fur, a pale grey chest, lowered green eyes, grey frosting on the muzzle, a long fringe of ash-brown hair growing from his crown fur over his brow, an older man's face, a strong heavy jaw, a mature face",
+  "details": "a faded green cloth pouch of dried herbs tied at his belt, kept from his old life",
+  "clothes": "a faded oatmeal linen shirt wrapped close and belted snug with a knotted cloth, snug ragged grey leggings to the calf, bare paws; restraints: a hinged iron collar, dull and worn, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a bundle of wild herbs held to his chest",
+  "colors": [
+   "oatmeal",
+   "grey",
+   "faded green"
+  ],
+  "personality": "quiet, gentle, uneasy with strangers",
+  "expression": "a shy glance away, the ears tipped back",
+  "persona": "Shy",
+  "temperament": "Shy",
+  "weight": "light",
+  "splash": "twisting away mid-step as if caught, half turned, the bundle of herbs clutched up before his chest in both paws, the long thin tail wrapped round one leg, the ears tipped back, a shy glance at the viewer from under his fringe",
+  "faces": {
+   "neutral": "a shy look, the green eyes lowered under the fringe",
+   "happy": "a small, bashful smile, the ears tipped back",
+   "serious": "a nervous, determined frown, the ears half flat",
+   "shocked": "flustered: the green eyes wide, the fringe fluffed up, the ears shot back"
+  },
+  "sheet": {
+   "idle": "one foot turned in, feet apart, swaying a little, the bundle of herbs held to his chest in both paws, the ears tipped back, glancing shyly to the right, the tail behind him",
+   "windup": "feet apart, body turned side-on, the bundle of herbs drawn back upright beside his right shoulder, a puff of green pollen curling from it, eyes squeezed half shut, the cat ears up",
+   "attack": "feet apart, the front knee bent, a sweeping swing of the herb bundle to the right, a cloud of stinging green pollen and leaves bursting out and drifting at full reach",
+   "hurt": "shrinking back a step, the feet apart, the herb bundle clutched to his chest, a grimace through gritted fangs, the cat ears flattened, the furry muzzle wrinkled, the long tail tucked, the shirt burst open on his furry chest, the leggings torn at the calf",
+   "victory": "feet together, hiding the lower half of his muzzle behind the herb bundle, the long tail curled round his ankle, a small bashful smile in the green eyes, the cat ears up",
+   "serious": "feet apart, leaning forward, the herb bundle held up before him in both paws like a shield, the ears half flat, a nervous, determined frown to the right, the tail behind him",
+   "leisure": "crouched in a deep squat, sniffing one sprig from the herb bundle with his eyes closed, the bundle on his knees, the tail curled round his feet, a small private smile, the cat ears up",
+   "rest": {
+    "pose": "sitting sideways with his legs folded to one side, the herb bundle in his lap, the long tail curled round his knees, the cat ears up",
+    "a": "picking at one leaf, the eyes lowered",
+    "b": "eyes shut, the ears relaxed, a slow breath"
+   },
+   "work": {
+    "trade": "Nature",
+    "pose": "garden, kneeling on one knee, pressing one herb seedling into a small mound of soil with both paws, the herb bundle by his knee, the cat ears up, the tail behind him",
+    "a": "the herb seedling held over the soil mound, the herb bundle by his knee",
+    "b": "both paws patting soil round the planted seedling, the herb bundle by his knee"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the bundle of herbs held to his chest in both paws, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the bundle of herbs held to his chest in both paws, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/nature",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a lean, angular Korat cat's head with a long fine muzzle and high cheekbones, silver-tipped blue-grey fur, a pale grey chest, lowered green eyes, grey frosting on the muzzle, a long fringe of ash-brown hair growing from his crown fur over his brow, an older man's face",
+   "body_note": "a lean furry build: a slim furry chest with a pale grey chest, lean furry arms, a narrow waist, long slim furry legs, a long thin tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "dandere",
+   "before": "gathered wild herbs alone in the hill forests for a village healer",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "athletics": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 187,
+  "skill": "Athletics",
+  "name": "Catkin hill-courier thrall",
+  "body": "an adult hunk furry build: broad furry shoulders, a deep furry chest with a cream chest, strong furry arms, a trim waist, long runner's furry legs, a long dark-tipped tail",
+  "face": "a cougar's head with a broad blunt muzzle, plain tawny fur, dark marks at the corners of the muzzle, a cream muzzle, chest and belly, warm brown eyes under a scarred brow, short sleek fur over his crown, no head hair, a mature face",
+  "details": "a sky-blue courier's armband tied round one sleeve, kept from his old life",
+  "clothes": "a long-sleeved faded ash tunic to mid-thigh, belted with a knotted cloth, loose dun trousers, cloth foot wraps; no restraints",
+  "gear": "a sack of grain carried on one shoulder",
+  "colors": [
+   "ash",
+   "dun",
+   "sky blue"
+  ],
+  "personality": "gentle, simple, eager to please",
+  "expression": "a soft, eager-to-please smile, the ears up",
+  "persona": "Docile",
+  "temperament": "Docile",
+  "weight": "none",
+  "splash": "mid-stride, heaving the sack of grain up onto his shoulder with both paws, the front leg reaching forward, the long dark-tipped tail swinging out for balance, a soft, eager-to-please smile at the viewer",
+  "faces": {
+   "neutral": "a soft, easygoing look, waiting to be told what to do",
+   "happy": "a big, simple, happy grin, the ears up",
+   "serious": "trying to look stern: a puzzled frown, one ear cocked",
+   "shocked": "blinking confusion: the brown eyes gone to small dots, the head tilted, one ear flopped"
+  },
+  "sheet": {
+   "idle": "bouncing lightly on his toes like a runner, feet apart, the sack of grain stood on end against his right shoulder in one paw, its top no higher than his head, a soft smile to the right, the cat ears up",
+   "windup": "feet apart, knees bent, the sack of grain swung down across his body to his left hip in both paws, ready to heave, the cheeks puffed, the cat ears up, the tail behind him",
+   "attack": "feet apart, the front knee bent, a big two-handed heave of the grain sack to the right, the sack flying out at full reach and bursting into a spray of grain",
+   "hurt": "rocked back a step, the feet apart, the grain sack hugged to his chest in both arms, a grunt through gritted fangs, the cat ears flattened, the furry muzzle wrinkled, the tunic burst open on his furry chest, the trousers torn at the knees",
+   "victory": "feet apart, the grain sack hoisted up at chest height in both arms, beaming to the right, the long tail swinging proudly, the cat ears up",
+   "serious": "feet apart, the grain sack stood on end at his feet with one paw on it, the other fist on his hip, the chest puffed, a puzzled stern frown to the right, the cat ears up",
+   "leisure": "feet apart, retying the sky-blue armband on his sleeve with his teeth and one paw, the grain sack at his feet, the ears forward, the tail behind him",
+   "rest": {
+    "pose": "sitting on the ground leaning back against the upright grain sack, the legs stretched out and crossed at the ankle, the tail across his lap, the cat ears up",
+    "a": "eating one apple, the ears relaxed",
+    "b": "chewing, eyes half shut, a happy hum"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "work yard, feet apart, stacking the sack of grain onto one other sack at his feet, the cat ears up, the tail behind him",
+    "a": "bent at the knees, both paws gripping the sack of grain, one other sack at his feet",
+    "b": "the sack of grain set down on the other sack at his feet, a proud happy grin"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the sack of grain stood on end against his right shoulder in one paw, its top no higher than his head, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the sack of grain stood on end against his right shoulder in one paw, its top no higher than his head, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/athletics",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a cougar's head with a broad blunt muzzle, plain tawny fur, dark marks at the corners of the muzzle, a cream muzzle, chest and belly, warm brown eyes under a scarred brow, short sleek fur over his crown, no head hair",
+   "body_note": "a hunk furry build: broad furry shoulders, a deep furry chest with a cream chest, strong furry arms, a trim waist, long runner's furry legs, a long dark-tipped tail",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "gentle giant",
+   "before": "ran letters between hill towns for a courier house and never once lost a satchel",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "mining": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 183,
+  "skill": "Mining",
+  "name": "Catkin quarry-digger thrall",
+  "body": "an adult musclegut furry build: a broad thick furry chest with a white chest, massive furry arms, a big round firm white-furred belly, thick heavy legs, a thick black tail",
+  "face": "a broad round tomcat's head with full cheeks, black-and-white patched fur with a black patch over one ear, a white muzzle, chest and belly, small kind yellow eyes, a pink nose, a shaggy crop of black hair growing from his crown fur, a strong heavy jaw, a mature face",
+  "details": "a rose-pink quartz pebble on a cord round one wrist, kept from his old life",
+  "clothes": "short ragged sackcloth breeches, snug and close-fitting, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, belted with a knotted cloth strip with nothing hanging from it, his furry chest bare, dusty bare paws; no restraints",
+  "gear": "a short pick held in one paw",
+  "colors": [
+   "sackcloth",
+   "dun",
+   "rose pink"
+  ],
+  "personality": "easygoing, simple, endlessly obliging",
+  "expression": "a big, simple, eager-to-please smile",
+  "persona": "Docile",
+  "temperament": "Docile",
+  "weight": "none",
+  "splash": "legs planted wide and hips square to the viewer, the short pick swung back behind his head in both paws for a big blow, the black tail lashing out for balance, a big simple eager smile at the viewer",
+  "faces": {
+   "neutral": "a soft, easygoing look, the small yellow eyes kind",
+   "happy": "a big, simple, happy grin, the pink nose crinkled",
+   "serious": "trying to look stern: a puzzled frown, the full cheeks puffed",
+   "shocked": "blinking, flustered confusion: the yellow eyes squeezed into lines, a big sweat drop by the black patch"
+  },
+  "sheet": {
+   "idle": "feet apart, swaying side to side, the short pick held upright in his right paw beside his hip, the left paw scratching his white belly, a simple smile to the right, the cat ears up",
+   "windup": "feet apart, the knees close together, the short pick drawn back upright beside his right shoulder in both paws, the pick head by his ear, the cheeks puffed, the tail behind him",
+   "attack": "feet planted apart, the front knee bent, a big overhand swing of the short pick to the right, the pick head arcing down and out at full reach, chips of stone flying",
+   "hurt": "rocked back a step, the feet apart, the short pick clutched to his chest, a grunt through gritted fangs, the cat ears flattened, the furry muzzle wrinkled, the quartz pebble's cord torn from his wrist, the breeches torn at the hems, the knotted cloth belt still tied",
+   "victory": "feet apart, the short pick held up at head height in his right paw, the quartz pebble kissed in his left, a big simple beaming grin, the black tail up, the cat ears up",
+   "serious": "feet apart, the short pick planted head-down at his feet with both paws on the haft, leaning on it, the chin up, a puzzled stern frown to the right, the cat ears up",
+   "leisure": "feet apart, holding the rose-pink quartz pebble up to his eye and peering through it with a delighted grin, the short pick in his other paw at his side, the cat ears up",
+   "rest": {
+    "pose": "sitting with his knees together and the legs folded to one side, the short pick laid across his lap, the black tail curled round, the cat ears up",
+    "a": "eating one boiled potato, the ears relaxed",
+    "b": "chewing, eyes shut, the cheeks puffed"
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "quarry, feet apart, breaking one rock at his feet with the short pick, both paws on the haft at shoulder height, the haft upright, the cat ears up, the tail behind him",
+    "a": "the short pick raised beside his head, the rock whole at his feet",
+    "b": "the short pick struck down, the rock split at his feet, chips flying"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the short pick held upright in his right paw at his side, the free arm swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the short pick held upright in his right paw at his side, the free arm swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/mining",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a broad round tomcat's head with full cheeks, black-and-white patched fur with a black patch over one ear, a white muzzle, chest and belly, small kind yellow eyes, a pink nose, a shaggy crop of black hair growing from his crown fur",
+   "body_note": "a musclegut furry build: a broad thick furry chest with a white chest, massive furry arms, a big round firm white-furred belly, thick heavy legs, a thick black tail",
+   "body_hair": null,
+   "body": "musclegut",
+   "bulge": "large",
+   "furry": "furry",
+   "archetype_family": "gentle giant",
+   "before": "dug building stone in a village quarry and carried the heaviest baskets without being asked",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "cooking": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 189,
+  "skill": "Cooking",
+  "name": "Catkin galley-cook thrall",
+  "body": "an adult bara furry build: huge furry pecs with a pale buff chest, thick furry arms, a thick solid waist, massive furry thighs, a black-ringed tail, a thick furry chest",
+  "face": "a jungle cat's head with long black-tipped ears and a long muzzle, sandy-grey ticked fur, faint stripes on the cheeks, a pale buff chest and belly, bright amber eyes, short fur over his crown, no head hair, a strong heavy jaw, a mature face",
+  "details": "a copper spoon on a cord at his belt, kept from his old life",
+  "clothes": "a long, frayed oatmeal linen tunic with the sleeves pushed up, a stained cloth apron, ragged trousers, bare paws; restraints: iron manacles on both wrists joined by a short chain",
+  "gear": "a heavy iron cooking pot carried against his hip",
+  "colors": [
+   "oatmeal linen",
+   "smoke grey",
+   "copper"
+  ],
+  "personality": "a hardy toiler; cheerful, tireless, glad of the heat and the heavy pots",
+  "expression": "a broad, satisfied grin, glad of the hard work",
+  "persona": "hardy toiler",
+  "temperament": "Masochistic",
+  "weight": "middle",
+  "splash": "heaving the heavy iron cooking pot up from his hip to his chest mid-step in both chained hands, the short wrist chain taut, the big arms straining, the black-ringed tail lashing, a broad satisfied grin at the viewer, glad of the weight",
+  "faces": {
+   "neutral": "a contented, satisfied look, the amber eyes bright",
+   "happy": "a broad, eager grin, glad of the work, the long ears up",
+   "serious": "a fierce, focused stare, relishing the strain, the fangs set",
+   "shocked": "startled: the amber eyes wide, then a grin breaking out under the whiskers"
+  },
+  "sheet": {
+   "idle": "feet apart, bouncing the heavy iron pot on his hip in both chained hands like a weight, grinning to the right, the cat ears up, the tail behind him",
+   "windup": "feet apart, body twisted, the heavy iron pot drawn back to his left hip in both chained hands, the short wrist chain taut, the teeth bared in a grin, the cat ears up",
+   "attack": "feet planted apart, the front knee bent, a two-handed swing of the heavy iron pot out to the right in both chained hands, the short wrist chain taut, hot stew sloshing out in a long arc",
+   "hurt": "rocked back a step, the feet apart, the iron pot hugged to his chest in both chained hands, a grunting grin through gritted fangs, the long ears flattened, the furry muzzle wrinkled, the tunic burst open on his furry chest, the trousers torn at the knees, the apron still tied",
+   "victory": "feet apart, the heavy iron pot hoisted to chest height in both chained hands like a trophy, the wrist chain rattling, a broad proud grin, the ringed tail up, the cat ears up",
+   "serious": "feet apart, knees bent, holding the heavy iron pot out level before him in both chained hands, the arms shaking, a fierce focused stare to the right, relishing the strain, the cat ears up",
+   "leisure": "feet apart, the iron pot at his feet, tasting stew from the copper spoon held in both chained hands, eyes shut, a broad contented grin, the cat ears up, the tail behind him",
+   "rest": {
+    "pose": "squatting low on his heels, the iron pot between his feet, both chained hands warming over its rim, the ringed tail curled, the cat ears up",
+    "a": "sniffing the steam, the ears up",
+    "b": "a big contented sigh, eyes shut"
+   },
+   "work": {
+    "trade": "Cooking",
+    "pose": "galley, feet apart, the heavy iron pot held on his left hip, stirring it with the copper spoon, both chained hands close together at the rim, the cat ears up, the tail behind him",
+    "a": "the copper spoon stirring in the iron pot, both chained hands at its rim",
+    "b": "the copper spoon lifted to taste, a broad grin, the iron pot on his hip"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the heavy iron pot held against his hip in both chained hands, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the heavy iron pot held against his hip in both chained hands, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/cooking",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a jungle cat's head with long black-tipped ears and a long muzzle, sandy-grey ticked fur, faint stripes on the cheeks, a pale buff chest and belly, bright amber eyes, short fur over his crown, no head hair",
+   "body_note": "a bara furry build: huge furry pecs with a pale buff chest, thick furry arms, a thick solid waist, massive furry thighs, a black-ringed tail",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "inudere",
+   "before": "cooked over open fires in a ship's galley and loved the hottest, heaviest work aboard",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "crafting": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 180,
+  "skill": "Crafting",
+  "name": "Catkin trinket-forger thrall",
+  "body": "an adult hunk furry build: broad furry shoulders, a firm furry chest with a pale fawn chest, strong sleek furry arms, a trim waist, long furry legs, a long thin tail",
+  "face": "an Oriental cat's long wedge head with very large ears, sleek cinnamon-brown fur, a pale fawn chest, narrow sly green eyes, slicked-back black hair growing from his crown fur with one loose lock over his brow, a strong heavy jaw, a mature face",
+  "details": "a gold-leaf bead in one ear, kept from his old life",
+  "clothes": "a sleeveless faded putty-grey vest hanging open over his furry chest, patched dun trousers, a cloth belt with two small files tucked in it, bare paws; restraints: a broad flat iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, and iron manacles on both wrists joined by a short chain",
+  "gear": "a half-carved wooden box",
+  "colors": [
+   "putty grey",
+   "dun",
+   "gold leaf"
+  ],
+  "personality": "sly, patient, quick-handed",
+  "expression": "a sly, knowing smirk, one eye narrowed",
+  "persona": "Schemer",
+  "temperament": "Schemer",
+  "weight": "middle",
+  "splash": "sliding sideways in a sly half-turn, the half-carved box under his left arm, both chained hands flicking a small file up from his belt and spinning it between his fingers, the thin tail curling, a sly knowing smirk at the viewer",
+  "faces": {
+   "neutral": "a cool, sly little smile, the green eyes narrowed",
+   "happy": "a smug, satisfied grin, the big ears perked",
+   "serious": "a cold, calculating stare down the long muzzle",
+   "shocked": "caught out: the green eyes wide, the big ears shot flat, a sweat drop by the loose lock of hair"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the half-carved box held at his waist in both chained hands, turning it to inspect it, the big ears swivelling, a sly smirk to the right",
+   "windup": "feet apart, crouched, the half-carved box drawn back beside his right shoulder in both chained hands, the short chain between them, eyes narrowed, the cat ears up, the tail behind him",
+   "attack": "a quick lunge to the right, the front foot forward and the back knee bent, both chained hands hurling the half-carved box out to the right, the box spinning to full reach in a puff of sawdust",
+   "hurt": "staggered back a step, the feet apart, both chained hands clutching the box to his chest, a hiss through bared fangs, the big ears flattened, the furry muzzle wrinkled, the vest torn off one shoulder, the trousers torn at the knees",
+   "victory": "feet crossed at the ankles, the half-carved box tucked under one arm, palming one small file between his chained fingers so it vanishes, a smug satisfied grin, the cat ears up",
+   "serious": "crouched low on the balls of his feet, the half-carved box held at his chest in both chained hands like a shield, the big ears back, a cold calculating stare to the right",
+   "leisure": "leaning back on one hip, feet apart, both chained hands raised by his cheek, one claw rubbing the gold-leaf bead in his ear, the box in the crook of his arm, a pleased smirk",
+   "rest": {
+    "pose": "sitting with his knees drawn up, both chained hands round them, the half-carved box balanced on his knees, the long tail curled round his feet, the cat ears up",
+    "a": "one eye open to the right, a sly smile",
+    "b": "both eyes shut, feigning sleep"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "workshop, feet apart, the half-carved wooden box held in the crook of his left arm, carving a curl into its lid with one small file, both chained hands close, the cat ears up",
+    "a": "the small file pressed into the lid of the wooden box, a wood shaving curling up",
+    "b": "the wooden box turned to admire the curl, the small file lifted, a smug nod"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the half-carved box held at his waist in both chained hands, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the half-carved box held at his waist in both chained hands, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/crafting",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "an Oriental cat's long wedge head with very large ears, sleek cinnamon-brown fur, a pale fawn chest, narrow sly green eyes, slicked-back black hair growing from his crown fur with one loose lock over his brow",
+   "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a pale fawn chest, strong sleek furry arms, a trim waist, long furry legs, a long thin tail",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "sly rogue",
+   "before": "carved fake heirlooms for a market stall and sold each one as the last of its kind",
+   "rags_cut": "open",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "tailoring": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 179,
+  "skill": "Tailoring",
+  "name": "Catkin valet-tailor thrall",
+  "body": "an adult hunk furry build: broad furry shoulders, a firm furry chest with a cream chest, strong furry arms, a trim waist, long furry legs, white-furred paws",
+  "face": "a Birman cat's head with a long muzzle, cream fur with seal-brown points on the face, ears and tail, deep blue eyes, neat parted chestnut hair growing from his crown fur, fine lines at the eyes, a mature face, a strong heavy jaw",
+  "details": "a navy-blue pincushion tied to one wrist with thread, kept from his old life",
+  "clothes": "a faded bone-white linen shirt wrapped close and belted snug with a knotted cloth, the sleeves neatly rolled, snug grey breeches, bare paws; no restraints",
+  "gear": "a coat over one arm with a needle threaded through its sleeve",
+  "colors": [
+   "bone",
+   "grey",
+   "navy"
+  ],
+  "personality": "loyal, attentive, quietly proud of his care",
+  "expression": "a warm, devoted smile, the head tilted to listen",
+  "persona": "Devoted",
+  "temperament": "Devoted",
+  "weight": "none",
+  "splash": "turning on one heel to swing the coat off his arm and snap it open wide in both paws as if holding it out to be worn, one foot stepping forward, the seal-brown tail curling, a warm devoted smile at the viewer",
+  "faces": {
+   "neutral": "a gentle, attentive look, the head tilted to listen",
+   "happy": "a glowing, adoring smile, the deep blue eyes soft",
+   "serious": "a worried frown, eager to help, the ears forward",
+   "shocked": "dismay: the blue eyes wide, one paw pressed to his chest, the needle held up in the other"
+  },
+  "sheet": {
+   "idle": "feet apart, leaning in, brushing lint from the coat over his left arm with his right paw, the seal-brown tail curling, an attentive smile to the right, the cat ears up",
+   "windup": "feet apart, body turned, the coat whipped back across his body in both paws, the threaded needle glinting in its sleeve, eyes narrowed, the cat ears up, the tail behind him",
+   "attack": "feet apart, the front knee bent, a fast snap of the coat out to the right like a whip, its long sleeve cracking out at full reach, the threaded needle flashing at its tip",
+   "hurt": "staggered back a step, the feet apart, the coat clutched to his chest, a grimace through gritted fangs, the cat ears flattened, the furry muzzle wrinkled, the shirt burst open on his furry chest, the breeches torn at the knees",
+   "victory": "feet together, a neat servant's bow to the right, the coat draped over his forearm, one paw on his chest, a glowing proud smile, the cat ears up, the tail behind him",
+   "serious": "feet apart, the coat held up before him by its shoulders, inspecting one seam closely, the ears forward, a worried frown to the right, the tail behind him",
+   "leisure": "feet apart, holding the navy pincushion on his wrist up to his muzzle and counting its pins with one claw, the coat over his other arm, a soft smile, the cat ears up",
+   "rest": {
+    "pose": "sitting sideways with his legs folded to one side, the coat folded neatly across his lap, both paws resting on it, the seal-brown tail curled beside him, the cat ears up",
+    "a": "smoothing the coat with one paw",
+    "b": "eyes shut, a contented sigh"
+   },
+   "work": {
+    "trade": "Tailoring",
+    "pose": "feet apart, the coat held up in his left paw, sewing a button onto its front with the threaded needle in his right paw, the cat ears up, the tail behind him",
+    "a": "the threaded needle pushed through the coat, the thread drawn short",
+    "b": "the threaded needle pulled up, the thread pulled long, the coat in his left paw"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the coat over his left arm, the free paw swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the coat over his left arm, the free paw swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/tailoring",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a Birman cat's head with a long muzzle, cream fur with seal-brown points on the face, ears and tail, deep blue eyes, neat parted chestnut hair growing from his crown fur, fine lines at the eyes, a mature face",
+   "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a cream chest, strong furry arms, a trim waist, long furry legs, white-furred paws",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "loyal retainer",
+   "before": "kept a lord's wardrobe for twenty years and mended every coat the lord ever owned",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "survival": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 184,
+  "skill": "Survival",
+  "name": "Catkin fur-trapper thrall",
+  "body": "an adult hunk furry build: broad furry shoulders, a deep furry chest with a pale buff chest, strong striped furry arms, a solid waist, strong furry legs, a thick black-ringed blunt tail",
+  "face": "a Scottish wildcat's broad blunt head, thick grey-brown fur with dark tabby stripes, a pale buff chin and chest, cold pale-green eyes, a thin calm mouth, a notched ear, short dense fur over his crown, no head hair, a strong heavy jaw, a mature face",
+  "details": "a blue jay feather knotted into the fur by one ear, kept from his old life",
+  "clothes": "a long-sleeved faded dun smock to the thigh, belted with a knotted cloth, ragged ash trousers, cloth foot wraps; restraints: a rough rawhide collar, stitched and tied with cord, worn and stained tan, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and a heavy iron chain wound once round his waist",
+  "gear": "a bundle of kindling under one arm",
+  "colors": [
+   "dun",
+   "ash",
+   "jay blue"
+  ],
+  "personality": "quiet, patient, cruel",
+  "expression": "a calm, chilling smile, the pupils narrow",
+  "persona": "Menacing",
+  "temperament": "Menacing",
+  "weight": "heavy",
+  "splash": "stalking sideways in a low crouch as far as the ankle chain allows, one stick of kindling twirled slowly between his claws, the bundle under his other arm, the ringed tail flicking, a calm chilling smile at the viewer",
+  "faces": {
+   "neutral": "a calm, cold, watchful face, the pupils narrow",
+   "happy": "a slow smile that never reaches the pale-green eyes",
+   "serious": "a cold, flat, murderous stare, the notched ear flat",
+   "shocked": "a brief start: the pale-green eyes slightly widened, the thin mouth still calm"
+  },
+  "sheet": {
+   "idle": "the feet a short pace apart as the ankle chain allows, swaying slowly, the bundle of kindling under his left arm, his right claws testing one link of the waist chain, a chilling smile to the right, the cat ears up",
+   "windup": "the feet a short pace apart as the ankle chain allows, one stick of kindling drawn from the bundle and raised beside his ear like a stake, the bundle under his left arm, the pupils narrow",
+   "attack": "the feet a short pace apart as the ankle chain allows, the bundle under his left arm, hurling one sharp stick of kindling to the right like a dart, the stick flying straight to full reach",
+   "hurt": "knocked back a short step as the ankle chain allows, the bundle of kindling clutched to his side, a snarl through bared fangs, the notched ears flattened, the furry muzzle wrinkled, the smock burst open on his furry chest, the trousers torn at the knees, the waist chain still on",
+   "victory": "the feet a short pace apart as the ankle chain allows, slowly snapping one stick of kindling in his claws at chest height, the bundle under his arm, a slow cold smile, the cat ears up",
+   "serious": "the feet a short pace apart as the ankle chain allows, crouched low like a stalking cat, the bundle of kindling under his arm, the claws of his free paw spread, a cold flat stare to the right, the cat ears up",
+   "leisure": "the feet a short pace apart as the ankle chain allows, stroking the blue jay feather by his ear with one claw, the bundle of kindling under his other arm, the eyes half shut, a faint smile",
+   "rest": {
+    "pose": "sitting on the ground with one knee up and an arm over it, the fettered ankles together, the waist chain loose, the kindling bundle by his hip, the ringed tail curled, the cat ears up",
+    "a": "watching to the right, unblinking",
+    "b": "eyes shut, a slow smile"
+   },
+   "work": {
+    "trade": "Survival",
+    "pose": "hunter's lodge, crouched with the feet a short pace apart as the ankle chain allows, setting one cord snare loop on a wooden peg at his feet, the bundle of kindling under his arm, the cat ears up",
+    "a": "both paws spreading the cord snare loop over the wooden peg",
+    "b": "the cord snare loop pulled tight on the wooden peg, a slow cold smile"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the bundle of kindling under his left arm, the waist chain hanging loose, the cat ears up",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the bundle of kindling under his left arm, the waist chain hanging loose"
+  },
+  "_sheet": {
+   "id": "catkin-man/survival",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a Scottish wildcat's broad blunt head, thick grey-brown fur with dark tabby stripes, a pale buff chin and chest, cold pale-green eyes, a thin calm mouth, a notched ear, short dense fur over his crown, no head hair",
+   "body_note": "a hunk furry build: broad furry shoulders, a deep furry chest with a pale buff chest, strong striped furry arms, a solid waist, strong furry legs, a thick black-ringed blunt tail",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "sadistic villain",
+   "before": "ran a trapline in the deep woods and was said to enjoy the snare more than the pelt",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "a heavy chain wound once round the waist"
+   ],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "artistry": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 177,
+  "skill": "Artistry",
+  "name": "Catkin ducal portraitist thrall",
+  "body": "an adult musclegut build: a broad chest, a big round firm belly, thick arms, light-tan skin, a long smoke-grey cat tail",
+  "face": "a human face with no fur, wavy dark hair streaked with silver and swept back, a neat pointed beard, warm light-tan skin, heavy-lidded grey eyes, a long straight nose, smoke-grey cat ears, a mature face in his forties",
+  "details": "a faded crimson silk cravat knotted round one wrist, kept from his old life",
+  "clothes": "a long-sleeved faded oatmeal shirt with paint-stained sleeves, wrapped close and belted snug with a knotted cloth, snug grey breeches, bare feet; restraints: a hinged iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, and iron manacles on both wrists joined by a short chain",
+  "gear": "a fine brush and a small clay pot of paint",
+  "colors": [
+   "oatmeal",
+   "grey",
+   "crimson"
+  ],
+  "personality": "refined, proud, stung by every hardship",
+  "expression": "a haughty, offended look down his nose",
+  "persona": "Captured noble",
+  "temperament": "Captured noble",
+  "weight": "middle",
+  "splash": "sweeping the fine brush up in a grand painter's arc in both chained hands, the paint pot pinched in the same fingers, one foot stepping back, the long smoke-grey cat tail lifted, a haughty, offended look down his nose at the viewer",
+  "faces": {
+   "neutral": "an aloof, offended look, the chin raised over the pointed beard",
+   "happy": "a thin, superior smile under the beard",
+   "serious": "an icy, outraged glare, the grey eyes narrowed",
+   "shocked": "affronted: the eyes wide, the mouth open, the smoke-grey cat ears straight up"
+  },
+  "sheet": {
+   "idle": "feet apart, the nose in the air, both chained hands holding the fine brush and paint pot at his chest like precious things, the smoke-grey cat ears turned back, a haughty look to the right",
+   "windup": "feet apart, body turned, both chained hands drawing the paint-loaded brush back beside his right shoulder, the paint pot in the same hands, the cat ears flat, a sneer, the tail behind him",
+   "attack": "feet apart, the front knee bent, a disdainful two-handed flick of the fine brush to the right, a long ribbon of crimson paint spattering out to full reach, the wrist chain swinging",
+   "hurt": "staggered back a step, the feet apart, both chained hands clutching the brush and paint pot to his chest, a grimace through gritted teeth, the cat ears flattened, the shirt burst open on his broad chest, the breeches torn at the knees",
+   "victory": "feet together, a stiff courtly bow to the right, both chained hands holding the brush up beside his face like a salute, the cat tail raised, a thin superior smile, the cat ears up",
+   "serious": "feet apart, both chained hands holding the fine brush upright at arm's length before one eye to measure, the other eye shut, an icy glare to the right, the cat ears back",
+   "leisure": "feet apart, both chained hands lifting the crimson cravat on his wrist to his nose, eyes closed, the brush tucked behind one cat ear, a wistful sigh, the tail behind him",
+   "rest": {
+    "pose": "sitting sideways with his legs folded under him, the back straight, both chained hands in his lap holding the brush and paint pot, the long cat tail curled round, the cat ears up",
+    "a": "a pained look at his dusty bare feet",
+    "b": "eyes shut, a long offended sigh"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "performing for the resting crew, feet apart, reciting a court poem with a grand flourish of the fine brush in both chained hands like a baton, the paint pot pinched in his fingers, the cat ears up",
+    "a": "the fine brush raised beside his head in both chained hands, the mouth open in a verse",
+    "b": "the fine brush swept down to his chest in both chained hands, a deep proud bow"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, both chained hands holding the fine brush and paint pot at his chest, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, both chained hands holding the fine brush and paint pot at his chest, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/artistry",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, wavy dark hair streaked with silver and swept back, a neat pointed beard, warm light-tan skin, heavy-lidded grey eyes, a long straight nose, smoke-grey cat ears, a mature face in his forties",
+   "body_note": "a musclegut build: a broad chest, a big round firm belly, thick arms, light-tan skin, a long smoke-grey cat tail",
+   "body_hair": null,
+   "body": "musclegut",
+   "bulge": "none",
+   "furry": "ears",
+   "archetype_family": "gentleman",
+   "before": "painted portraits for a duke's court and never touched a brush without silk gloves",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "negotiation": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 188,
+  "skill": "Negotiation",
+  "name": "Catkin cargo-tallier thrall",
+  "body": "an adult bara furry build: huge furry pecs with a white chest, boulder shoulders, thick striped furry arms, a thick waist, massive furry thighs, a thick apricot-striped tail, a thick furry chest",
+  "face": "a broad cat's head with a strong square muzzle, cream fur with apricot tabby stripes, a white muzzle, chest and belly, keen hazel eyes, short fur over his crown, no head hair, a strong heavy jaw, a mature face",
+  "details": "a brass counting bead on a cord round his wrist, kept from his old life",
+  "clothes": "a sleeveless faded sackcloth shirt hanging open over his furry chest, its tails tucked in, snug, close-fitting knee-length ash breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, belted with a knotted cloth strip with nothing hanging from it, bare paws; restraints: rough rawhide cuffs on both wrists, tied with cord, nothing joining them",
+  "gear": "a tally board and a stick of chalk",
+  "colors": [
+   "sackcloth",
+   "ash",
+   "brass"
+  ],
+  "personality": "sharp, earnest, proud of a ledger that balances",
+  "expression": "a focused, satisfied look over the tally",
+  "persona": "Earnest worker",
+  "temperament": "Earnest worker",
+  "weight": "light",
+  "splash": "striding forward with the legs apart and hips square to the viewer, slapping a chalk stroke onto the tally board swung out at his side, the striped tail up, a focused, satisfied look at the viewer",
+  "faces": {
+   "neutral": "an earnest, attentive look, the hazel eyes keen",
+   "happy": "a proud, honest grin, the square muzzle lifted",
+   "serious": "a focused frown, the brows knit, the ears forward",
+   "shocked": "frozen stiff: the hazel eyes wide, the mouth open, the chalk snapped in his fingers, a sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, leaning forward, the tally board held up in his left paw, tapping the chalk against it in his right, counting under his breath, eyes to the right, the cat ears up",
+   "windup": "feet apart, body turned side-on, the stick of chalk drawn back beside his ear in his right paw like a dart, the tally board at his left side, the tail behind him",
+   "attack": "feet planted apart, the front knee bent, a sharp flick of the chalk stick to the right, the chalk flying straight and bursting in a puff of white dust at full reach, the tally board at his side",
+   "hurt": "knocked back a step, the feet apart, the tally board hugged to his chest, a grunt through gritted fangs, the cat ears flattened, the furry muzzle wrinkled, the open shirt torn off one shoulder, the breeches torn at the hems, the rawhide cuffs still on",
+   "victory": "feet apart, the tally board held up beside his head to show a neat row of tally strokes, the chalk pointing at it, a proud honest grin, the cat ears up",
+   "serious": "feet apart, the tally board held up close before his eyes, one claw running down the tally strokes, a focused frown to the right, the cat ears up, the tail behind him",
+   "leisure": "feet apart, rolling the brass counting bead on his wrist between two claws, the tally board under his arm, a quiet satisfied smile, the cat ears up, the tail behind him",
+   "rest": {
+    "pose": "sitting on the ground with one knee up, the tally board propped against it, the chalk in his paw, the striped tail across his feet, the cat ears up",
+    "a": "adding one chalk stroke to the tally board",
+    "b": "eyes shut, a satisfied sigh"
+   },
+   "work": {
+    "trade": "Negotiation",
+    "pose": "market, feet apart, the tally board held in his left paw, chalking one tally stroke for each sack counted to the right, the cat ears up, the tail behind him",
+    "a": "the chalk pressed to the tally board, the eyes to the right",
+    "b": "the chalk lifted, one new tally stroke on the tally board, a proud nod"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the tally board held in his left paw at his side, the chalk in his right, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the tally board held in his left paw at his side, the chalk in his right, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/negotiation",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a broad cat's head with a strong square muzzle, cream fur with apricot tabby stripes, a white muzzle, chest and belly, keen hazel eyes, short fur over his crown, no head hair",
+   "body_note": "a bara furry build: huge furry pecs with a white chest, boulder shoulders, thick striped furry arms, a thick waist, massive furry thighs, a thick apricot-striped tail",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "large",
+   "furry": "furry",
+   "archetype_family": "genius scientist",
+   "before": "tallied cargoes for a spice caravan and could price a wagonload at a glance",
+   "rags_cut": "open",
+   "pieces": [
+    "rough hide cuffs at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "leadership": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 191,
+  "skill": "Leadership",
+  "name": "Catkin town-reeve thrall",
+  "body": "an adult bara furry build: huge furry pecs with a dark grey chest, broad heavy shoulders, thick furry arms, a thick waist, heavy furry thighs, a long black tail greying at the tip, a thick furry chest",
+  "face": "a heavy-jowled black tomcat's head, coarse black fur greying at the muzzle and brows, a dark grey chest, tired gold eyes under heavy lids, long grey-streaked black hair growing from his crown fur and tied back at the nape, a mature older face, a strong heavy jaw",
+  "details": "a dark red carnelian ring on one finger, kept from his old life",
+  "clothes": "a long-sleeved faded grey wool tunic to the knee, belted with a knotted cloth, ragged trousers, bare paws; restraints: iron fetters at both ankles joined by a short chain, and heavy iron manacles on both wrists joined by a short chain",
+  "gear": "a slate with the day's work tallies",
+  "colors": [
+   "faded grey",
+   "dun",
+   "carnelian"
+  ],
+  "personality": "dry, weary, cynical; expects the worst and is rarely wrong",
+  "expression": "a tired, resigned half-smile, one brow raised",
+  "persona": "Resigned",
+  "temperament": "Resigned",
+  "weight": "heavy",
+  "splash": "dragging himself into a weary step forward, the ankle chain taut, both chained hands lifting the slate beside his head to call the day's work, the black tail low, a tired, resigned half-smile at the viewer, one brow raised",
+  "faces": {
+   "neutral": "a quiet, tired look under heavy lids",
+   "happy": "a faint, tired smile under the greying whiskers",
+   "serious": "a weary frown, the greying brows lowered",
+   "shocked": "a tired flinch, the gold eyes wide, the ears flicked back"
+  },
+  "sheet": {
+   "idle": "the feet a short pace apart as the ankle chain allows, the shoulders slumped, swaying, the slate held at his waist in both chained hands, the long tail low, a tired look to the right, the cat ears up",
+   "windup": "the feet a short pace apart as the ankle chain allows, the slate drawn up beside his right shoulder in both chained hands, the wrist chain between them, a weary sigh, the cat ears up",
+   "attack": "the feet a short pace apart as the ankle chain allows, a weary two-handed swing of the slate out to the right in both chained hands, the slate cracking out flat at full reach, the wrist chain taut",
+   "hurt": "knocked back a short step as the ankle chain allows, the slate clutched to his chest in both chained hands, a grunt through gritted fangs, the cat ears flattened, the furry muzzle wrinkled, the tunic burst open on his furry chest, the trousers torn at the knees",
+   "victory": "the feet a short pace apart as the ankle chain allows, the slate tipped up at chest height in both chained hands, a dry faint smile, one brow raised, the tail tip flicking, the cat ears up",
+   "serious": "the feet a short pace apart as the ankle chain allows, the slate held up before him in both chained hands, peering at the tally strokes over it, a weary frown to the right, the cat ears up",
+   "leisure": "the feet a short pace apart as the ankle chain allows, both chained hands turning the dark red carnelian ring on his finger, the slate tucked under one arm, a faint wistful smile, the cat ears up",
+   "rest": {
+    "pose": "sitting slumped on the ground with the legs out crossed at the fettered ankles, the slate in his lap under both chained hands, the long tail curled over his feet, the cat ears up",
+    "a": "rubbing his brow with both chained hands, eyes shut",
+    "b": "a long tired sigh through the grey muzzle"
+   },
+   "work": {
+    "trade": "Leadership",
+    "pose": "work-crew steward, the feet a short pace apart as the ankle chain allows, the slate held in both chained hands, tapping it with a claw and calling the next task to the right, the cat ears up",
+    "a": "a claw tapping the tally strokes on the slate, the mouth open in a call",
+    "b": "the slate lowered in both chained hands, a claw pointed to the right"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the slate held at his waist in both chained hands, the cat ears up",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the slate held at his waist in both chained hands"
+  },
+  "_sheet": {
+   "id": "catkin-man/leadership",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a heavy-jowled black tomcat's head, coarse black fur greying at the muzzle and brows, a dark grey chest, tired gold eyes under heavy lids, long grey-streaked black hair growing from his crown fur and tied back at the nape, a mature older face",
+   "body_note": "a bara furry build: huge furry pecs with a dark grey chest, broad heavy shoulders, thick furry arms, a thick waist, heavy furry thighs, a long black tail greying at the tip",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "bishop cynic",
+   "before": "ran a market town as its reeve until the town sold him to settle its debts",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "intimidation": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 193,
+  "skill": "Intimidation",
+  "name": "Catkin gambling-den doorman thrall",
+  "body": "an adult bara furry build: huge furry pecs with a cream chest, boulder shoulders, thick tabby furry arms, a thick solid waist, massive furry thighs, a huge bushy tail, a thick furry chest",
+  "face": "a big Siberian cat's head with a thick neck ruff and tufted ears, dense golden-brown tabby fur, a pale cream muzzle, chest and belly, sleepy half-lidded amber eyes, short thick fur over his crown, no head hair, a strong heavy jaw, a mature face",
+  "details": "an orange-glazed clay pipe tucked in his belt, kept from his old life",
+  "clothes": "an open sleeveless ash vest over his furry chest, wide patched dun trousers rolled to the calf, belted with a knotted cloth, bare paws; restraints: one plain iron cuff on his left ankle, nothing joined to it",
+  "gear": "a small cask carried under one arm",
+  "colors": [
+   "ash",
+   "dun",
+   "burnt orange"
+  ],
+  "personality": "lazy, unbothered, quietly amused",
+  "expression": "a calm, amused half-smile, the eyes half lidded",
+  "persona": "Unruffled",
+  "temperament": "Unruffled",
+  "weight": "light",
+  "splash": "leaning back on his heels with the feet apart, flipping the small cask up from his hip into a lazy one-paw toss, the cask spinning above his open paw, the huge bushy tail swinging, a calm, amused half-smile at the viewer",
+  "faces": {
+   "neutral": "a relaxed, amused look, the amber eyes half lidded",
+   "happy": "a lazy, knowing smile under the cream muzzle",
+   "serious": "a cool, level look, unhurried, the tufted ears forward",
+   "shocked": "one eyebrow raised in mild surprise, the neck ruff puffed out"
+  },
+  "sheet": {
+   "idle": "feet apart, leaning back on his heels, the small cask tucked under his left arm, the right thumb hooked in his belt, the huge tail swaying, a lazy smile to the right, the cat ears up",
+   "windup": "feet apart, the small cask lifted beside his right shoulder in one paw, the left paw raised, the half-lidded eyes on the right, the cat ears up, the tail behind him",
+   "attack": "feet apart, the front knee bent, a lazy underarm bowl of the small cask to the right, the cask rolling and tumbling out to full reach",
+   "hurt": "rocked back a step, the feet apart, the cask hugged to his side, a grunt through gritted fangs, the tufted ears flattened, the furry muzzle wrinkled, the vest torn off one shoulder, the trousers torn at the calves",
+   "victory": "feet apart, the small cask held up at chest height, giving it a slow pat, a lazy knowing smile, the huge tail curling, the cat ears up",
+   "serious": "feet apart, the arms folded over his furry chest with the cask under one arm, staring down the muzzle to the right, a cool level look, the cat ears up, the tail behind him",
+   "leisure": "feet crossed at the ankle, leaning back, puffing the orange clay pipe held in one paw, the cask under his other arm, a lazy smoke ring, the cat ears up, the tail behind him",
+   "rest": {
+    "pose": "kneeling on one knee, one forearm on the raised knee, the small cask under his other arm, the bushy tail curled round, the cat ears up",
+    "a": "eyes half shut, a slow blink",
+    "b": "a lazy smoke ring from the clay pipe"
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "doorman's watch, feet apart, the small cask set at his feet, slowly cracking his knuckles at chest height, a cool level stare to the right, the cat ears up, the tail behind him",
+    "a": "both paws cracking the knuckles, the small cask at his feet",
+    "b": "one claw pointed slowly to the right, the small cask at his feet"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small cask tucked under his left arm, the free arm swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the small cask tucked under his left arm, the free arm swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/intimidation",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a big Siberian cat's head with a thick neck ruff and tufted ears, dense golden-brown tabby fur, a pale cream muzzle, chest and belly, sleepy half-lidded amber eyes, short thick fur over his crown, no head hair",
+   "body_note": "a bara furry build: huge furry pecs with a cream chest, boulder shoulders, thick tabby furry arms, a thick solid waist, massive furry thighs, a huge bushy tail",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "lazy slacker",
+   "before": "kept the door of a river gambling den, mostly by looking at people until they left",
+   "rags_cut": "open",
+   "pieces": [
+    "one iron cuff at an ankle, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "lore": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 185,
+  "skill": "Lore",
+  "name": "Catkin archive-keeper thrall",
+  "body": "an adult bara furry build: huge furry pecs gone a little soft, a white-furred chest, broad shoulders, thick furry arms, a thick waist, a long white tail, a thick furry chest",
+  "face": "an old snow-white tomcat's head with a long narrow muzzle, white fur gone a little yellow with age, a pale pink nose, pale blue eyes under heavy lids, long white brow whiskers, short fur over his crown, no head hair, an old man's face, a strong heavy jaw, a mature face",
+  "details": "a faded violet ink-stone on a cord at his belt, kept from his old life",
+  "clothes": "a long, frayed parchment-coloured linen smock to the shin, belted with a knotted cloth, ink-stained sleeves, bare paws; no restraints",
+  "gear": "an armful of old scrolls",
+  "colors": [
+   "parchment",
+   "faded grey",
+   "faded violet"
+  ],
+  "personality": "dry, tired, sardonic",
+  "expression": "a tired, resigned half-smile at the corner of the muzzle",
+  "persona": "Resigned",
+  "temperament": "Resigned",
+  "weight": "none",
+  "splash": "turning mid-step as one old scroll slips from his armful, catching it with one paw as it falls, the rest of the scrolls clamped to his chest, the long white tail swinging out for balance, a tired, resigned half-smile at the viewer",
+  "faces": {
+   "neutral": "a quiet, tired look, the pale blue eyes heavy-lidded",
+   "happy": "a faint, tired smile at the corner of the muzzle",
+   "serious": "a weary frown under the long brow whiskers",
+   "shocked": "cartoonish: the pale eyes gone to white dots, the brow whiskers shot straight up, a big sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, the shoulders stooped, shifting the armful of old scrolls in both arms, one scroll sliding, the long tail low, a tired look to the right, the cat ears up",
+   "windup": "feet apart, body turned, one rolled scroll drawn back upright beside his right shoulder like a club, the other scrolls clamped under his left arm, the cat ears up, the tail behind him",
+   "attack": "feet apart, the front knee bent, a sharp rap of one plain blank scroll out to the right, the scroll unrolling to full reach with a gust of dust, the other scrolls under his left arm",
+   "hurt": "staggered back a step, the feet apart, the scrolls hugged to his chest, a grimace through gritted fangs, the cat ears flattened, the furry muzzle wrinkled, the smock burst open on his white furry chest, the hem torn",
+   "victory": "feet apart, one scroll tapped dryly against his brow in a salute, the others under his arm, a faint tired smile, one brow whisker raised, the cat ears up, the tail behind him",
+   "serious": "feet apart, peering down the long muzzle over one half-opened plain scroll held up in both paws, the others under his arm, a weary frown to the right, the cat ears up",
+   "leisure": "feet apart, rubbing the faded violet ink-stone on his belt with his thumb, the scrolls in the crook of his arm, gazing into nothing, a faint smile, the cat ears up",
+   "rest": {
+    "pose": "squatting on his heels, the armful of old scrolls hugged against his knees, the long white tail curled round his feet, the cat ears up",
+    "a": "dozing, the chin on the scrolls",
+    "b": "one eye opened to the right, a dry look"
+   },
+   "work": {
+    "trade": "Lore",
+    "pose": "archive, feet apart, the armful of scrolls in his left arm, tying a plain ribbon round one rolled scroll with his right paw, the cat ears up, the tail behind him",
+    "a": "the plain ribbon looped round one rolled scroll, the rest in his left arm",
+    "b": "the tied scroll tucked into the armful, a tired nod"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the armful of old scrolls held in both arms at his chest, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the armful of old scrolls held in both arms at his chest, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/lore",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "an old snow-white tomcat's head with a long narrow muzzle, white fur gone a little yellow with age, a pale pink nose, pale blue eyes under heavy lids, long white brow whiskers, short fur over his crown, no head hair, an old man's face",
+   "body_note": "a bara furry build: huge furry pecs gone a little soft, a white-furred chest, broad shoulders, thick furry arms, a thick waist, a long white tail",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "jaded cynic",
+   "before": "kept a temple archive for forty years and had read every lie in it",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "smithing": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 192,
+  "skill": "Smithing",
+  "name": "Catkin war-smith thrall",
+  "body": "an adult big bear furry build: a huge soft-muscled striped furry chest with a white chest and belly, heavy shoulders, massive furry arms, a big round furry belly, thick legs, a long thick striped tail",
+  "face": "a tiger's huge broad head, deep amber fur with black stripes, a white muzzle, chest and belly, cold pale-gold eyes, a long black mane of hair growing from his crown fur and falling down his back, a mature face, a strong heavy jaw",
+  "details": "a sea-green glass bead knotted in his mane, kept from his old life",
+  "clothes": "a sleeveless scorched ash vest hanging open over his furry chest, a scorched strip of apron cloth tied at the hip, ragged dun trousers, bare paws; restraints: iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "gear": "a pair of iron tongs",
+  "colors": [
+   "ash",
+   "scorched dun",
+   "sea green"
+  ],
+  "personality": "wild, calm, dangerous",
+  "expression": "a calm, chilling smile, the fangs just showing",
+  "persona": "Menacing",
+  "temperament": "Menacing",
+  "weight": "heavy",
+  "splash": "rolling his heavy shoulders in a slow, powerful stretch as far as the ankle chain allows, the iron tongs opened wide beside his head, the claws of his free paw spread, the black mane swinging, a calm chilling smile at the viewer",
+  "faces": {
+   "neutral": "a calm, cold, watchful face, the pale-gold eyes unblinking",
+   "happy": "a slow smile that never reaches the eyes, the fangs just showing",
+   "serious": "a cold, flat, murderous stare, the stripes on the brow drawn down",
+   "shocked": "a brief start: the pale-gold eyes slightly widened, the mouth still calm"
+  },
+  "sheet": {
+   "idle": "the feet a short pace apart as the ankle chain allows, the iron ball by his left foot, rolling his heavy shoulders, the iron tongs clacking slowly in his right paw, a chilling smile to the right, the cat ears up",
+   "windup": "the feet a short pace apart as the ankle chain allows, the iron ball by his heel, the iron tongs drawn back upright beside his right shoulder, the free paw's claws spread, the pupils narrow, the cat ears up",
+   "attack": "the feet a short pace apart as the ankle chain allows, the iron ball by his back heel, the iron tongs swung out to the right at full reach and snapping shut, a spray of hot sparks off their tips",
+   "hurt": "knocked back a short step as the ankle chain allows, the iron ball by his foot, the tongs clutched to his chest, a snarl through bared fangs, the round ears flattened, the furry muzzle wrinkled, the vest torn off one shoulder, the apron strip torn, the trousers torn at the knees",
+   "victory": "the feet a short pace apart as the ankle chain allows, one foot resting on the iron ball, the iron tongs clacked twice at head height, a slow smile that never reaches the eyes, the cat ears up",
+   "serious": "the feet a short pace apart as the ankle chain allows, slowly straining one leg against the iron ball until its chain is taut, the tongs held up before his chest, a cold flat stare to the right, the cat ears up",
+   "leisure": "the feet a short pace apart as the ankle chain allows, the iron ball by his foot, threading the sea-green bead back into his mane with both paws, the tongs tucked in his belt, a calm half smile, the cat ears up",
+   "rest": {
+    "pose": "sitting cross-legged, the iron ball by his knee, the iron tongs across his lap, the striped tail curled round, the cat ears up",
+    "a": "watching to the right, unblinking",
+    "b": "a slow yawn showing every fang"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "forge, the feet a short pace apart as the ankle chain allows, the iron ball by his foot, dipping one glowing iron bar held in the iron tongs into a small bucket of water at his feet, the cat ears up",
+    "a": "one glowing iron bar held in the iron tongs over the small bucket of water",
+    "b": "the iron bar plunged into the small bucket in a burst of steam, a slow smile"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the iron ball dragging behind, the iron tongs held in his right paw at his side, the cat ears up",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the iron ball behind, the iron tongs held in his right paw at his side"
+  },
+  "_sheet": {
+   "id": "catkin-man/smithing",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a tiger's huge broad head, deep amber fur with black stripes, a white muzzle, chest and belly, cold pale-gold eyes, a long black mane of hair growing from his crown fur and falling down his back, a mature face",
+   "body_note": "a big bear furry build: a huge soft-muscled striped furry chest with a white chest and belly, heavy shoulders, massive furry arms, a big round furry belly, thick legs, a long thick striped tail",
+   "body_hair": null,
+   "body": "bear",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "wild barbarian",
+   "before": "forged axes for a raider chief and tested every edge himself",
+   "rags_cut": "open",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "an iron ball on a chain at one ankle"
+   ],
+   "collar": "none"
+  }
+ },
+ "roguery": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 180,
+  "skill": "Roguery",
+  "name": "Catkin card-sharp thrall",
+  "body": "an adult hunk furry build: broad furry shoulders, a firm furry chest with a smoky-grey chest, strong furry arms, a trim waist, strong furry legs, a long black tail",
+  "face": "a Bombay cat's sleek round head, jet-black fur with a smoky-grey chest, round copper eyes, a sly smile, a long side-swept fringe of white-blond hair growing from his crown fur, a strong heavy jaw, a mature face",
+  "details": "a small silver die worn as an earring, kept from his old life",
+  "clothes": "a sleeveless oatmeal shirt hanging open to the belly, patched grey trousers belted with a knotted cloth, bare paws; restraints: a rawhide cord collar, knotted and worn tan, hanging loose and low like a necklace on his collarbones with clear space at his throat, its front smooth and plain all the way round, and rough rawhide cuffs at both wrists tied together with cord",
+  "gear": "a worn deck of cards",
+  "colors": [
+   "oatmeal",
+   "grey",
+   "silver"
+  ],
+  "personality": "charming, sly, always calculating",
+  "expression": "a sly, knowing smirk over a fanned hand of cards",
+  "persona": "Schemer",
+  "temperament": "Schemer",
+  "weight": "middle",
+  "splash": "spinning on one heel, fanning the worn deck of cards out in an arc between his bound hands, one card flicked up spinning into the air, the long black tail curling round, a sly knowing smirk at the viewer",
+  "faces": {
+   "neutral": "a cool, sly little smile, the copper eyes narrowed",
+   "happy": "a smug, satisfied grin, one fang showing",
+   "serious": "a cold, calculating stare under the white-blond fringe",
+   "shocked": "caught out: the copper eyes popped wide, a card dropping from his fingers, a sweat drop"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, shuffling the worn deck of cards between his bound hands at his waist, the long tail swaying, a sly smirk to the right, the cat ears up",
+   "windup": "crouched with the feet apart, the deck drawn back beside his right cheek in both bound hands, one card pinched ready, eyes narrowed, the cat ears up, the tail behind him",
+   "attack": "a quick lunge to the right, the front foot forward and the back knee bent, both bound hands flinging a spray of plain-backed cards to the right in a spinning fan to full reach",
+   "hurt": "staggered back a step, the feet apart, both bound hands clutching the deck to his chest, a hiss through bared fangs, the cat ears flattened, the furry muzzle wrinkled, the open shirt torn from his shoulders, the trousers torn at the knees",
+   "victory": "feet crossed at the ankles, both bound hands holding up a fanned hand of cards beside his face, the plain card backs facing out, a smug satisfied grin, the cat ears up",
+   "serious": "feet apart, leaning in, one card held up between two fingers of his bound hands before one eye, a cold calculating stare to the right, the cat ears up, the tail behind him",
+   "leisure": "leaning back on one hip, feet apart, both bound hands raised by his cheek, one claw flicking the silver die earring, the deck pinched in the other fingers, a lazy pleased smirk, the cat ears up",
+   "rest": {
+    "pose": "lying curled on one side, the head propped on his bound hands, the deck of cards by his muzzle, the black tail curled round his legs, the cat ears up",
+    "a": "building a little house of three cards",
+    "b": "the little card house falling over, a sly grin"
+   },
+   "work": {
+    "trade": "Roguery",
+    "pose": "salon courtier, feet apart, dealing cards one by one from the deck in his bound hands to the right with a gentleman's flourish, the cat ears up, the tail behind him",
+    "a": "one card flicked out to the right from the deck in his bound hands",
+    "b": "the deck squared in his bound hands, a little bow"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the worn deck of cards held at his waist in both bound hands, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the worn deck of cards held at his waist in both bound hands, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/roguery",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a Bombay cat's sleek round head, jet-black fur with a smoky-grey chest, round copper eyes, a sly smile, a long side-swept fringe of white-blond hair growing from his crown fur",
+   "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a smoky-grey chest, strong furry arms, a trim waist, strong furry legs, a long black tail",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "smiling schemer",
+   "before": "dealt crooked cards on the river barges and smiled at every mark he fleeced",
+   "rags_cut": "open",
+   "pieces": [
+    "hide cuffs at the wrists tied together with cord"
+   ],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "animal-handling": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 182,
+  "skill": "Animal Handling",
+  "name": "Catkin coaching-inn ostler thrall",
+  "body": "an adult hunk furry build: broad furry shoulders, a firm furry chest with a cream chest, strong furry arms, a trim waist, sturdy furry legs, a big bushy fox-like tail",
+  "face": "a Somali cat's head with large tufted ears, a fine muzzle and a fox-like ruff, ruddy-fawn ticked fur, a pale cream chest, bright eager hazel eyes, short fur over his crown, no head hair, a strong heavy jaw, a mature face",
+  "details": "a small yellow-painted wooden horse on a cord at his belt, kept from his old life",
+  "clothes": "a faded hemp shirt wrapped close and belted snug with a knotted cloth, snug dun breeches tucked into cloth wraps at the shin, bare paws; no restraints",
+  "gear": "a wooden grooming brush",
+  "colors": [
+   "hemp",
+   "dun",
+   "painted yellow"
+  ],
+  "personality": "earnest, eager, hardworking",
+  "expression": "a focused, satisfied look, the ears forward",
+  "persona": "Earnest worker",
+  "temperament": "Earnest worker",
+  "weight": "none",
+  "splash": "jogging a quick step sideways, tossing the wooden grooming brush up spinning from one paw to the other, the big bushy tail swinging, the large tufted ears forward, a focused, satisfied look at the viewer",
+  "faces": {
+   "neutral": "an earnest, attentive look, the large tufted ears forward",
+   "happy": "a proud, honest grin, the hazel eyes bright",
+   "serious": "a focused frown, the brows knit, the ruff bristling",
+   "shocked": "the hazel eyes wide, the mouth open, a sweat drop, the big ears shot up"
+  },
+  "sheet": {
+   "idle": "feet apart, bouncing on his toes, the wooden grooming brush in his right paw, picking loose hairs off its bristles with his left, an eager look to the right, the cat ears up",
+   "windup": "feet apart, the wooden grooming brush drawn back beside his right shoulder, the left paw braced forward, eyes on the right, the cat ears up, the tail behind him",
+   "attack": "feet apart, the front knee bent, a hard flat swat of the wooden grooming brush out to the right, a cloud of loose hair and dust bursting out at full reach",
+   "hurt": "staggered back a step, the feet apart, the grooming brush clutched to his chest, a grimace through gritted fangs, the tufted ears flattened, the furry muzzle wrinkled, the shirt burst open on his furry chest, the breeches torn at the knees",
+   "victory": "feet apart, the grooming brush twirled at chest height, the yellow wooden horse from his belt held up in the other paw, a proud honest grin, the cat ears up, the tail behind him",
+   "serious": "feet apart, one paw shading his eyes, the grooming brush held ready at his side, the ears swivelled forward to listen, a focused frown to the right, the tail behind him",
+   "leisure": "feet crossed at the ankles, brushing out his own big bushy tail with the wooden grooming brush, a proud little smile, the cat ears up",
+   "rest": {
+    "pose": "squatting low on his heels, the grooming brush on his knees, the big bushy tail wrapped round his feet, the cat ears up",
+    "a": "eating one carrot",
+    "b": "chewing, eyes half shut, the ears relaxed"
+   },
+   "work": {
+    "trade": "Animal Handling",
+    "pose": "stable, feet apart, the grooming brush tucked in his belt, pouring one scoop of oats into a wooden feed pail at his feet, the cat ears up, the tail behind him",
+    "a": "one scoop of oats held over the wooden feed pail, the brush in his belt",
+    "b": "the oats pouring into the wooden feed pail, a pleased nod, the brush in his belt"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the wooden grooming brush in his right paw, the free arm swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the wooden grooming brush in his right paw, the free arm swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/animal-handling",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a Somali cat's head with large tufted ears, a fine muzzle and a fox-like ruff, ruddy-fawn ticked fur, a pale cream chest, bright eager hazel eyes, short fur over his crown, no head hair",
+   "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a cream chest, strong furry arms, a trim waist, sturdy furry legs, a big bushy fox-like tail",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "earnest rookie",
+   "before": "worked the stables of a coaching inn and knew every horse by its step",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "doctor": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 185,
+  "skill": "Doctor",
+  "name": "Catkin hospice-healer thrall",
+  "body": "an adult hunk furry build: broad furry shoulders, a firm furry chest with a white chest, strong furry arms, a trim waist, long strong furry legs, a long plumed cream tail",
+  "face": "a long-haired cat's broad head with a soft neck ruff, cream-white fur shading to pale gold at the ears, a white muzzle and chest, calm pale-gold eyes, short fur over his crown, no head hair, a strong heavy jaw, a mature face",
+  "details": "a pale jade thumb ring, kept from his old life",
+  "clothes": "a short frayed undyed linen loincloth, snug and close-fitting, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, belted with a knotted cloth with nothing hanging from it, a roll of clean bandage tucked at his hip, his furry chest bare, bare paws; restraints: a rough rawhide collar, stitched and tied with cord, worn and stained tan, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a small clay pot of salve",
+  "colors": [
+   "undyed linen",
+   "bone",
+   "pale jade"
+  ],
+  "personality": "calm, gentle, unshakeable in his calling",
+  "expression": "a calm, peaceful half-smile, the eyes half closed",
+  "persona": "Serene",
+  "temperament": "Serene",
+  "weight": "light",
+  "splash": "stepping forward, legs apart and hips square to the viewer, the salve pot lifted high in one paw, the other sweeping a slow blessing arc of soft golden light, the plumed cream tail curling, a calm, peaceful half-smile at the viewer",
+  "faces": {
+   "neutral": "a calm face, the pale-gold eyes half closed",
+   "happy": "a warm, gentle smile",
+   "serious": "a quiet, grave look, the ears forward",
+   "shocked": "the pale-gold eyes opened wide, the brows up, the soft neck ruff puffed out"
+  },
+  "sheet": {
+   "idle": "feet apart, swaying gently, the small clay pot of salve held at his chest in his left paw, the right paw resting over it, a calm half-smile to the right, the cat ears up",
+   "windup": "feet together, the loincloth hanging straight, the right paw drawn back beside his shoulder glowing soft gold, the salve pot in his left paw, the eyes closed, the cat ears up",
+   "attack": "feet apart, the front knee bent, a calm open-palmed push to the right, a wave of soft golden light rolling out from his paw and ending in a gentle burst at full reach, the salve pot in his other paw",
+   "hurt": "rocked back a step, the feet apart, the salve pot held safe to his chest, a grimace through gritted fangs, the cat ears flattened, the furry muzzle wrinkled, the bandage roll at his hip torn and unravelling, the knotted cloth belt still tied",
+   "victory": "feet together, both paws pressed together round the salve pot before his chest in a quiet bow to the right, eyes closed, a warm gentle smile, the cat ears up, the tail behind him",
+   "serious": "feet apart, the salve pot held up before him, the other paw raised flat with the palm out, a quiet grave look to the right, the cat ears up, the tail behind him",
+   "leisure": "feet apart, turning the pale jade thumb ring with his other thumb and gazing at it, the salve pot in the crook of his arm, a faint peaceful smile, the cat ears up",
+   "rest": {
+    "pose": "sitting back on his heels in seiza, knees together, the loincloth hanging down, the salve pot in his lap, the plumed tail curled beside him, the cat ears up",
+    "a": "eyes closed in meditation",
+    "b": "a slow deep breath, the ears relaxed"
+   },
+   "work": {
+    "trade": "Doctor",
+    "pose": "infirmary, feet apart, winding one strip of clean bandage into a tight roll against his chest, the salve pot in the crook of his arm, the cat ears up, the tail behind him",
+    "a": "both paws winding the bandage strip, the salve pot in the crook of his arm",
+    "b": "the finished bandage roll held up, a calm nod, the salve pot in the crook of his arm"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small clay pot of salve held at his chest in his left paw, the free arm swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the small clay pot of salve held at his chest in his left paw, the free arm swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/doctor",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a long-haired cat's broad head with a soft neck ruff, cream-white fur shading to pale gold at the ears, a white muzzle and chest, calm pale-gold eyes, short fur over his crown, no head hair",
+   "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a white chest, strong furry arms, a trim waist, long strong furry legs, a long plumed cream tail",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "large",
+   "furry": "furry",
+   "archetype_family": "zealot",
+   "before": "tended the dying in a hill hospice and called every patient a lesson in patience",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "alchemy": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 179,
+  "skill": "Alchemy",
+  "name": "Catkin brandy-distiller thrall",
+  "body": "an adult lean furry build: a lean furry chest with a cream chest, wiry furry arms, a narrow waist, long furry legs, a long slim spotted tail",
+  "face": "a slim cat's narrow head with large round ears, rust-grey fur with small rust spots, a cream throat and chest, half-lidded lime-green eyes, a lazy smile, short fur over his crown, no head hair, a strong heavy jaw, a mature face",
+  "details": "a cobalt-blue glass stopper hung on a cord at his belt, kept from his old life",
+  "clothes": "a long faded mushroom-grey linen smock to the knee, sleeves rolled to the elbow, belted with a knotted cloth, bare paws; restraints: iron manacles on both wrists joined by a short chain",
+  "gear": "a stoppered glass flask of amber brew",
+  "colors": [
+   "mushroom grey",
+   "oatmeal",
+   "cobalt"
+  ],
+  "personality": "relaxed, wry, unhurried",
+  "expression": "a calm, amused half-smile, the eyes half lidded",
+  "persona": "Unruffled",
+  "temperament": "Unruffled",
+  "weight": "middle",
+  "splash": "twisting at the waist mid-step, flipping the stoppered flask of amber brew up end over end from his chained hands, the short chain swinging, the slim spotted tail curling, a calm, amused half-smile at the viewer",
+  "faces": {
+   "neutral": "a relaxed, amused look, the lime-green eyes half lidded",
+   "happy": "a lazy, knowing smile",
+   "serious": "a cool, level look, unhurried, the round ears forward",
+   "shocked": "one eyebrow raised in mild surprise, the whiskers twitching"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, lazily swirling the stoppered flask of amber brew at his waist in both chained hands, an amused look to the right, the cat ears up",
+   "windup": "feet apart, the flask of amber brew drawn back beside his right shoulder in both chained hands, a thumb on the stopper, the eyes half lidded, the cat ears up, the tail behind him",
+   "attack": "feet apart, the front knee bent, both chained hands flinging the flask to the right, the stopper popping and a long arc of fizzing amber brew splashing out to full reach in golden fumes",
+   "hurt": "staggered back a step, the feet apart, the flask clutched to his chest in both chained hands, a grimace through gritted fangs, the round ears flattened, the furry muzzle wrinkled, the smock burst open on his furry chest, the hem torn",
+   "victory": "feet crossed at the ankles, a lazy toast with the flask raised at chest height in both chained hands, the wrist chain swinging, a lazy knowing smile, the cat ears up",
+   "serious": "feet apart, holding the flask up to his eye in both chained hands to judge its colour, the eyes narrowed, a cool level look to the right, the cat ears up",
+   "leisure": "leaning back on one hip, feet apart, sniffing the cobalt-blue stopper drawn from the flask, both chained hands at his chin, eyes closed, a lazy smile, the cat ears up, the tail behind him",
+   "rest": {
+    "pose": "sitting slouched with one knee up, both chained hands resting on it holding the flask, the slim tail curled round, the cat ears up",
+    "a": "a small sip from the flask",
+    "b": "eyes shut, a lazy contented sigh"
+   },
+   "work": {
+    "trade": "Alchemy",
+    "pose": "still room, feet apart, pouring amber brew from the flask into one small glass vial, both chained hands close together, the cat ears up, the tail behind him",
+    "a": "the flask tipped over the small glass vial, both chained hands close",
+    "b": "the small glass vial full and held up, the flask lowered, a lazy nod"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the flask of amber brew held at his waist in both chained hands, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the flask of amber brew held at his waist in both chained hands, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-man/alchemy",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a slim cat's narrow head with large round ears, rust-grey fur with small rust spots, a cream throat and chest, half-lidded lime-green eyes, a lazy smile, short fur over his crown, no head hair",
+   "body_note": "a lean furry build: a lean furry chest with a cream chest, wiry furry arms, a narrow waist, long furry legs, a long slim spotted tail",
+   "body_hair": null,
+   "body": "lean",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "cool guy",
+   "before": "ran a still behind an inn and brewed tonics for anyone who asked no questions",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ }
+}

@@ -1,0 +1,1500 @@
+{
+ "melee": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 168,
+  "skill": "Melee",
+  "name": "Wolfkin duellist thrall",
+  "body": "an adult slender build: long legs, a slim waist, a modest bust, lean arms, a sleek ash-grey wolf tail, pale skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long straight dusky-rose hair to the waist with a blunt fringe, pale skin, a long narrow face with high cheekbones, fixed heavy-lidded amber eyes, a sweet thin-lipped smile, ash-grey wolf ears, a mature face",
+  "details": "a red silk ribbon tied round her wrist, kept from her old life",
+  "clothes": "a faded grey linen shirt wrapped snug and belted tight at the waist with a knotted cloth, snug knee breeches, bare feet; no restraints",
+  "gear": "a wooden practice sword held close to her chest",
+  "colors": [
+   "grey",
+   "ash",
+   "red"
+  ],
+  "personality": "sweet, devoted, frighteningly possessive",
+  "expression": "a sweet smile with intense, fixed eyes",
+  "persona": "Obsessive",
+  "temperament": "Obsessive",
+  "weight": "none",
+  "splash": "turning on one foot to sweep the wooden practice sword out from her chest in a long graceful arc, the dusky-rose hair flaring, the ash-grey tail streaming, a sweet smile with intense, fixed amber eyes at the viewer",
+  "faces": {
+   "neutral": "a sweet, fixed smile, the amber eyes never leaving you",
+   "happy": "a rapturous, too-wide smile",
+   "serious": "a dark, jealous stare, the smile gone",
+   "shocked": "a sudden blank stare, the pupils small"
+  },
+  "sheet": {
+   "idle": "feet apart, swaying slightly, the wooden practice sword held upright against her chest in both hands, a sweet fixed smile to the right, the wolf ears up, the tail behind her",
+   "windup": "feet apart, the practice sword drawn back upright beside her right shoulder in both hands, the eyes fixed, the wolf ears up, the tail behind her",
+   "attack": "a fast fencing lunge to the right, the front knee bent and the back leg straight, the wooden practice sword thrust out level at full reach",
+   "hurt": "staggered back a step, the feet apart, the practice sword hugged to her chest, a sharp wince through gritted teeth, the wolf ears flattened, the sleeves and hem torn, the breeches torn at one knee, the shirt and breeches stay on and whole",
+   "victory": "feet together, kissing the blade of the wooden practice sword held upright before her face, a rapturous too-wide smile, the wolf ears up, the tail behind her",
+   "serious": "feet apart, side-on in a duellist's guard, the practice sword pointed to the right, a dark jealous stare, the wolf ears up, the tail behind her",
+   "leisure": "feet together, tying the red silk ribbon from her wrist round the practice sword's hilt in a neat bow, a dreamy fixed smile, the wolf ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting in seiza on her heels, the practice sword across her knees, both hands resting on it, the grey tail curled beside her, the wolf ears up",
+    "a": "stroking the blade, a fixed smile",
+    "b": "staring to the right, unblinking"
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "training pit, feet apart, tapping the practice sword against her palm while watching the right with a sweet fixed smile, the wolf ears up, the tail behind her",
+    "a": "the practice sword raised upright in her right hand, a sweet fixed smile",
+    "b": "the practice sword tapped into her left palm, a dark stare to the right"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the wooden practice sword held upright against her chest in her right hand, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the wooden practice sword held upright against her chest in her right hand, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/melee",
+   "cls": "Melee",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long straight dusky-rose hair to the waist with a blunt fringe, pale skin, a long narrow face with high cheekbones, fixed heavy-lidded amber eyes, a sweet thin-lipped smile, ash-grey wolf ears, a mature face",
+   "body_note": "a slender build: long legs, a slim waist, a modest bust, lean arms, a sleek ash-grey wolf tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "yandere",
+   "before": "duelled for a noble house's honour and swore herself to its heir forever",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "ranged": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 167,
+  "skill": "Ranged",
+  "name": "Wolfkin trick-archer thrall",
+  "body": "an adult curvy build: a full bust, a narrow waist, wide hips, strong legs, a fluffy silver wolf tail, fair skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long silver hair in a high ponytail with one dramatic lock over her eye, fair skin, bright gold eyes, a bold grin with one fang, silver wolf ears, a mature face, a long face, high cheekbones, a firm jaw",
+  "details": "a navy silk scrap stitched with silver stars, tied round one arm, kept from her old life",
+  "clothes": "a faded oatmeal wrap bound snug round her bust and ribs and belted with a knotted cloth, snug ragged breeches to the knee, bare feet; restraints: one plain iron cuff on her left ankle, nothing joined to it",
+  "gear": "a quiver of blunt practice arrows",
+  "colors": [
+   "oatmeal",
+   "grey",
+   "navy"
+  ],
+  "personality": "theatrical, grand, loves an audience",
+  "expression": "a wide, theatrical smile, one finger pointed skyward",
+  "persona": "Dramatic",
+  "temperament": "Dramatic",
+  "weight": "light",
+  "splash": "spinning a showy pirouette on one foot, a fan of blunt practice arrows held up in one hand, the silver ponytail whipping round, the fluffy tail flaring, a bold theatrical grin at the viewer",
+  "faces": {
+   "neutral": "a dramatic sigh, the gold eyes rolled up",
+   "happy": "a dazzling showman's smile, the fang flashing",
+   "serious": "a tragic, furrowed scowl under the dramatic lock",
+   "shocked": "a theatrical gasp, a hand to her cheek, the silver wolf ears straight up"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, one blunt arrow twirled like a baton in her right hand, the quiver on her hip, a bold grin to the right, the wolf ears up",
+   "windup": "feet apart, body turned side-on, one blunt arrow drawn back beside her ear like a dart, the other arm flung out, a dramatic wink, the tail behind her",
+   "attack": "feet apart, the front knee bent, a flourishing throw of one blunt arrow to the right, the arrow flying straight to full reach and bursting into silver sparkles",
+   "hurt": "staggered back a step, the feet apart, the quiver clutched to her hip, a theatrical cry, the wolf ears flattened, the breeches torn at one knee, the wrap frayed at its end, the chest wrap and breeches stay on and whole",
+   "victory": "feet crossed at the ankles, a deep curtsy to the right, one blunt arrow held up at head height, a dazzling smile, the wolf ears up, the tail behind her",
+   "serious": "feet apart, one blunt arrow held upright before one eye, the dramatic lock over the other, a tragic furrowed scowl to the right, the wolf ears up, the tail behind her",
+   "leisure": "feet apart, holding the navy star-stitched scrap to her cheek and gazing at it, the quiver on her hip, a dramatic sigh, the wolf ears up, the tail behind her",
+   "rest": {
+    "pose": "kneeling on one knee, the quiver across her raised knee, the silver tail curled round, the wolf ears up",
+    "a": "a long dramatic sigh, the eyes rolled up",
+    "b": "fanning herself with one blunt arrow"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "a trick show for the resting crew, feet apart, juggling three blunt practice arrows at chest height, the quiver on her hip, the wolf ears up, the tail behind her",
+    "a": "three blunt arrows tossed up in a juggle at head height, the quiver on her hip",
+    "b": "the three blunt arrows caught in a fan in one hand, a bow, the quiver on her hip"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the quiver of blunt practice arrows on her hip, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the quiver of blunt practice arrows on her hip, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/ranged",
+   "cls": "Ranged",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long silver hair in a high ponytail with one dramatic lock over her eye, fair skin, bright gold eyes, a bold grin with one fang, silver wolf ears, a mature face",
+   "body_note": "a curvy build: a full bust, a narrow waist, wide hips, strong legs, a fluffy silver wolf tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "chuunibyou",
+   "before": "shot apples off heads at travelling fairs and billed herself the Huntress of the Silver Moon",
+   "rags_cut": "fitted",
+   "pieces": [
+    "one iron cuff at an ankle, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "magic": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 171,
+  "skill": "Magic",
+  "name": "Wolfkin ward-mage thrall",
+  "body": "an adult slender, wiry build: long legs, a slim waist, a small bust, lean strong arms, a scruffy brown wolf tail, weathered tan skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, short choppy dark-brown hair, weathered tan skin, steady grey eyes with tired shadows, a thin scar through one brow, a firm mouth, brown wolf ears, a mature face in her thirties, high cheekbones, a firm jaw",
+  "details": "a faded ochre-orange wool band round one wrist, kept from her old life",
+  "clothes": "a sleeveless faded dun shirt with a low, loose neckline over a wrapped chest cloth, the bust fully covered, belted with a knotted cloth, ragged grey trousers, bare feet; restraints: a thin iron band collar hanging loose and low on her collarbones with clear space at her throat, with an iron ring at its front",
+  "gear": "a cracked focus crystal held in both hands",
+  "colors": [
+   "dun",
+   "grey",
+   "ochre orange"
+  ],
+  "personality": "tough, quiet, unbreakable",
+  "expression": "a calm, tired, steady look",
+  "persona": "Enduring",
+  "temperament": "Enduring",
+  "weight": "light",
+  "splash": "bracing mid-step, the cracked focus crystal thrust out to her side in both hands, a dome of pale blue ward light flaring from it, the short hair blown back, the scruffy tail streaming, a calm, tired, steady look at the viewer",
+  "faces": {
+   "neutral": "a calm, steady look, the grey eyes shadowed",
+   "happy": "a slow, quiet smile",
+   "serious": "a hard, level stare, the scarred brow set",
+   "shocked": "the grey eyes wide, the brows up, a sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, weight on the back foot, the cracked focus crystal held at her chest in both hands, a faint blue glow on her face, a steady look to the right, the wolf ears up",
+   "windup": "feet apart, the crystal drawn back beside her right shoulder in both hands, pale blue light gathering, the jaw set, the wolf ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, the crystal pushed out to the right in both hands, a wall of pale blue ward light rolling out and ending in a bright flare at full reach",
+   "hurt": "staggered back a step, the feet apart, the crystal clutched to her chest, a grimace through gritted teeth, the wolf ears flattened, the shirt torn at the hem, the trousers torn at one knee, the chest cloth and trousers stay on and whole",
+   "victory": "feet apart, the crystal lowered, wiping her brow with the back of her wrist, a slow quiet smile, the wolf ears up, the tail behind her",
+   "serious": "feet apart, the crystal held up before her in both hands, a small ward glowing round it, a hard level stare to the right, the wolf ears up, the tail behind her",
+   "leisure": "feet apart, the crystal in the crook of her arm, rubbing the ochre wool band on her wrist, eyes half shut, a faint smile, the wolf ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting with one knee up and an arm over it, the crystal in that hand glowing faintly, the scruffy tail curled, the wolf ears up",
+    "a": "a long tired breath",
+    "b": "eyes shut, the head tipped back"
+   },
+   "work": {
+    "trade": "Doctor",
+    "pose": "bathhouse, feet apart, holding the cracked crystal over one wooden bucket of water, warming it with a soft orange glow, the wolf ears up, the tail behind her",
+    "a": "the cracked crystal glowing over the wooden bucket",
+    "b": "steam rising from the wooden bucket, a quiet nod, the cracked crystal lowered"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the cracked focus crystal held at her chest in both hands, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the cracked focus crystal held at her chest in both hands, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/magic",
+   "cls": "Magic",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, short choppy dark-brown hair, weathered tan skin, steady grey eyes with tired shadows, a thin scar through one brow, a firm mouth, brown wolf ears, a mature face in her thirties",
+   "body_note": "a slender, wiry build: long legs, a slim waist, a small bust, lean strong arms, a scruffy brown wolf tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "tough survivor",
+   "before": "held the wards of a frontier village through a winter siege, alone, until the food ran out",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "ring"
+   }
+  }
+ },
+ "spirit": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 165,
+  "skill": "Spirit",
+  "name": "Wolfkin harvest-singer thrall",
+  "body": "an adult curvy build: a full bust, a narrow waist, wide hips, strong thighs, a fluffy red-gold wolf tail, warm tan skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, a big fluffy mane of strawberry-blonde hair tied up with a cloth, warm tan skin with freckles, bright green eyes, a wide laughing mouth, fluffy red-gold wolf ears, a mature face, high cheekbones, a firm jaw",
+  "details": "a sunflower-yellow ribbon tied in her hair, kept from her old life",
+  "clothes": "a faded sackcloth wrap bound snug round her bust and waist and belted with a knotted cloth, a snug wrap skirt to the knee over snug shorts to mid-thigh, bare feet; no restraints",
+  "gear": "a bundle of dried harvest herbs",
+  "colors": [
+   "sackcloth",
+   "ash",
+   "sunflower"
+  ],
+  "personality": "sunny, loud, irrepressible",
+  "expression": "a big, bright grin, the tail wagging",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "none",
+  "splash": "mid-stamp in a harvest dance, one bare foot coming down hard, clapping the bundle of herbs against her palm above her head, golden seeds flying, the strawberry-blonde mane bouncing, the red-gold tail flaring, a big bright laughing grin at the viewer",
+  "faces": {
+   "neutral": "an easy, contented smile",
+   "happy": "a big laughing grin, the green eyes squeezed shut",
+   "serious": "puffed cheeks and a sulky frown",
+   "shocked": "a round-mouthed 'oh', the green eyes wide, the fluffy wolf ears shot up"
+  },
+  "sheet": {
+   "idle": "feet apart, bouncing on her toes, waving the herb bundle in time to a song, the red-gold wolf ears perked, a big grin to the right, the tail behind her",
+   "windup": "feet apart, the herb bundle drawn back beside her right shoulder, golden motes swirling round it, a gleeful grin, the wolf ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a big swing of the herb bundle to the right, a swirl of glowing golden seeds and leaves streaming out to full reach",
+   "hurt": "staggered back a step, the feet apart, the herb bundle clutched to her chest, a wince, the wolf ears flattened, the skirt torn at the hem, the wrap frayed at its end, the chest wrap and shorts stay on and whole",
+   "victory": "hopping on her toes, the herb bundle waved at head height, the other fist pumping, a big laughing grin, the tail flaring, the wolf ears up",
+   "serious": "feet apart, the herb bundle held up before her face, puffed cheeks and a sulky frown to the right, the wolf ears up, the tail behind her",
+   "leisure": "feet apart, tucking one sprig of herbs behind her wolf ear, humming, the bundle in her other hand, the tail behind her",
+   "rest": {
+    "pose": "sitting in seiza on her heels, the skirt over her knees, the herb bundle in her lap, the fluffy tail curled beside her, the wolf ears up",
+    "a": "singing softly, eyes shut",
+    "b": "a big happy yawn"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "singing for the resting crew, feet apart, swaying and conducting the song with the herb bundle, the wolf ears up, the tail behind her",
+    "a": "the herb bundle swept to the left, the mouth wide in song",
+    "b": "the herb bundle swept to the right, one foot tapping"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the bundle of dried harvest herbs in her right hand, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the bundle of dried harvest herbs in her right hand, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/spirit",
+   "cls": "Spirit",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, a big fluffy mane of strawberry-blonde hair tied up with a cloth, warm tan skin with freckles, bright green eyes, a wide laughing mouth, fluffy red-gold wolf ears, a mature face",
+   "body_note": "a curvy build: a full bust, a narrow waist, wide hips, strong thighs, a fluffy red-gold wolf tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "genki",
+   "before": "led the harvest songs to the field spirits and could get a whole village dancing",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "nature": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 172,
+  "skill": "Nature",
+  "name": "Wolfkin berry-forager thrall",
+  "body": "an adult slender, tall build: long legs, a slim waist, a modest bust, long arms, a grey-brown wolf tail curled round one leg, fair skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long straight ash-brown hair falling over one side of an angular face, fair skin, lowered grey-green eyes, high sharp cheekbones, a narrow nose, faint lines at the eyes, grey-brown wolf ears, a mature woman's face in her thirties",
+  "details": "a bottle-green glass bead on a cord round her wrist, kept from her old life",
+  "clothes": "a faded grey wool shirt with a low, loose neckline slipping off one shoulder over a wrapped chest cloth, the bust fully covered, belted with a knotted cloth, ragged knee breeches, bare feet; restraints: a hinged iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "gear": "a basket of wild berries",
+  "colors": [
+   "grey wool",
+   "oatmeal",
+   "bottle green"
+  ],
+  "personality": "quiet, gentle, painfully shy",
+  "expression": "a shy glance away, the ears turned back",
+  "persona": "Shy",
+  "temperament": "Shy",
+  "weight": "light",
+  "splash": "ducking sideways mid-step behind the basket of wild berries held up before her chin, the ash-brown hair swinging over one side of her face, the tail curled round one leg, a shy glance at the viewer over the basket's rim",
+  "faces": {
+   "neutral": "a shy look, the grey-green eyes lowered",
+   "happy": "a small, bashful smile, the cheeks pink",
+   "serious": "a nervous, determined frown",
+   "shocked": "flustered: the face bright red, the eyes wide, the wolf ears pinned back"
+  },
+  "sheet": {
+   "idle": "feet together with one foot turned in, the basket of berries held before her waist, the grey-brown wolf ears tipped back, glancing shyly to the right, the tail behind her",
+   "windup": "feet apart, one handful of berries drawn back beside her ear, the basket in the crook of her other arm, eyes squeezed half shut, the tail behind her",
+   "attack": "feet apart, the front knee bent, a fast throw of one handful of berries to the right, the berries scattering and bursting in purple splats at full reach",
+   "hurt": "staggered back a step, the feet apart, the basket clutched to her chest, a sharp wince through gritted teeth, the wolf ears flattened, the tail tucked, the shirt torn at the hem, the breeches torn at one knee, the chest cloth and breeches stay on and whole",
+   "victory": "feet together, popping one berry into her mouth with a small bashful smile, the basket on her arm, the ears tipped back, the tail behind her",
+   "serious": "feet apart, the basket held up before her like a shield, a nervous determined frown to the right, the wolf ears up, the tail behind her",
+   "leisure": "feet together, threading berries onto a stalk of grass one by one, the basket on her arm, a small private smile, the wolf ears up, the tail behind her",
+   "rest": {
+    "pose": "curled on her side with her knees drawn up, the basket of berries by her chest, the tail curled over her feet, the wolf ears up",
+    "a": "eating one berry",
+    "b": "eyes shut, asleep"
+   },
+   "work": {
+    "trade": "Nature",
+    "pose": "garden, crouched low, pulling one weed from a small mound of soil and tossing it aside, the basket of berries by her foot, the wolf ears up, the tail behind her",
+    "a": "one hand gripping the weed in the soil mound, the basket by her foot",
+    "b": "the weed tossed aside from the soil mound, a small satisfied smile, the basket by her foot"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the basket of wild berries held before her waist in both hands, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the basket of wild berries held before her waist in both hands, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/nature",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long straight ash-brown hair falling over one side of an angular face, fair skin, lowered grey-green eyes, high sharp cheekbones, a narrow nose, faint lines at the eyes, grey-brown wolf ears, a mature woman's face in her thirties",
+   "body_note": "a slender, tall build: long legs, a slim waist, a modest bust, long arms, a grey-brown wolf tail curled round one leg",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "dandere",
+   "before": "foraged deep in the pine woods and went whole seasons without speaking to anyone",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "athletics": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 172,
+  "skill": "Athletics",
+  "name": "Wolfkin oar-hand thrall",
+  "body": "an adult curvy, strong build: strong shoulders, powerful arms, a full bust, wide hips, thick strong thighs, a bushy russet wolf tail, ruddy sun-browned skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, a thick dark-auburn braid, ruddy sun-browned skin, smouldering brown eyes under heavy brows, a broad nose, a hard set mouth, russet wolf ears, a mature face, high cheekbones, a firm jaw",
+  "details": "a faded blue barge pennant tied round one forearm, kept from her old life",
+  "clothes": "a long faded dun tunic dress with the long sleeves pushed up, belted with a knotted cloth, the hem frayed at the shin, bare feet; restraints: iron fetters at both ankles joined by a short chain, and heavy iron manacles on both wrists joined by a short chain",
+  "gear": "a sack of river stones on one shoulder",
+  "colors": [
+   "dun",
+   "ash",
+   "faded blue"
+  ],
+  "personality": "sour, blunt, quietly furious",
+  "expression": "a seething, resentful scowl",
+  "persona": "Resentful",
+  "temperament": "Resentful",
+  "weight": "heavy",
+  "splash": "swinging the sack of river stones down off her shoulder in a furious two-handed heave, the chain between her manacles snapped taut and the ankle chain stretched, the russet tail lashing, a seething, resentful scowl at the viewer",
+  "faces": {
+   "neutral": "a sullen, resentful glower under heavy brows",
+   "happy": "a grudging, crooked half-smile",
+   "serious": "a furious glare, the teeth gritted",
+   "shocked": "the brown eyes wide under lowered brows, the mouth open, the russet ears pinned back"
+  },
+  "sheet": {
+   "idle": "the feet a short pace apart as the ankle chain allows, the sack of stones stood on end against her shoulder in both chained hands, its top below her head, a sullen glower to the right, the wolf ears up",
+   "windup": "the feet a short pace apart as the ankle chain allows, the sack swung across her body to her left hip in both chained hands, teeth gritted, the wolf ears up",
+   "attack": "the feet a short pace apart as the ankle chain allows, a two-handed swing of the sack of stones to the right in both chained hands, the sack slamming out to full reach and spilling stones",
+   "hurt": "knocked back a short step as the ankle chain allows, the sack hugged to her chest in both chained hands, a snarl through gritted teeth, the wolf ears flattened, the sleeves and the hem below the knee torn, the dress stays on and whole over the bust and hips",
+   "victory": "the feet a short pace apart as the ankle chain allows, the sack dropped with a thud, both chained fists on her hips, a grudging crooked half-smile, the wolf ears up",
+   "serious": "the feet a short pace apart as the ankle chain allows, straining the wrist chain taut before her chest, the sack at her feet, a furious glare to the right, the wolf ears up",
+   "leisure": "the feet a short pace apart as the ankle chain allows, both chained hands knotting the faded blue pennant tighter on her forearm, the sack at her feet, a sour look, the wolf ears up",
+   "rest": {
+    "pose": "sitting on the sack of stones, the fettered ankles together, the chained hands between her knees, the tunic dress over her legs, the russet tail lashing, the wolf ears up",
+    "a": "glaring to the right",
+    "b": "a sour huff, eyes shut"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "work yard, the feet a short pace apart as the ankle chain allows, shovelling sand from one small heap with a short spade in both chained hands, the sack of stones at her feet, the wolf ears up",
+    "a": "the short spade driven into the small sand heap",
+    "b": "the short spade lifted from the small sand heap, sand flung to the right, a scowl"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the sack of stones on end against her shoulder in both chained hands, the wolf ears up",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the sack of stones on end against her shoulder in both chained hands"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/athletics",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, a thick dark-auburn braid, ruddy sun-browned skin, smouldering brown eyes under heavy brows, a broad nose, a hard set mouth, russet wolf ears, a mature face",
+   "body_note": "a curvy, strong build: strong shoulders, powerful arms, a full bust, wide hips, thick strong thighs, a bushy russet wolf tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "gruff grump",
+   "before": "pulled an oar on the river barges for ten years and hated every captain she rowed for",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "mining": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 168,
+  "skill": "Mining",
+  "name": "Wolfkin tin-miner thrall",
+  "body": "an adult slender, wiry build: long legs, a slim waist, a modest bust, strong lean arms, a sandy wolf tail, fair skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, a messy short sandy-blonde crop, fair skin, high cheekbones, a square jaw, bright sky-blue eyes with laugh lines, a wide grin with one fang, sandy wolf ears, a mature face",
+  "details": "a coral-pink seashell on a cord round her wrist, kept from her old life",
+  "clothes": "a sleeveless faded sackcloth shirt with a low, loose neckline over a wrapped chest cloth, the bust fully covered, knotted at the waist, ragged knee-length breeches, dusty bare feet; restraints: a riveted iron band collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "gear": "a short pick in one hand",
+  "colors": [
+   "sackcloth",
+   "grey",
+   "coral"
+  ],
+  "personality": "cheerful, bouncy, unsinkable",
+  "expression": "a big, bright grin, a smudge of dust on one cheekbone",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "light",
+  "splash": "spinning the short pick round her wrist mid-stride, the sandy crop bouncing, the other fist raised, the sandy tail up, a big bright grin with one fang at the viewer",
+  "faces": {
+   "neutral": "an easy, contented smile, the laugh lines showing",
+   "happy": "a big laughing grin, the sky-blue eyes squeezed shut",
+   "serious": "puffed cheeks and a sulky frown",
+   "shocked": "cartoonish: the sky-blue eyes gone to big white circles, a squiggle mouth, the sandy ears shot up"
+  },
+  "sheet": {
+   "idle": "feet apart, swinging the short pick lazily at her side, humming, the sandy wolf ears perked, a big grin to the right, the tail behind her",
+   "windup": "feet apart, the short pick drawn back upright beside her right shoulder in both hands, a gleeful grin, the wolf ears up, the tail behind her",
+   "attack": "feet planted apart, the front knee bent, a big overhand swing of the short pick to the right, the pick head striking out at full reach in a burst of grey chips",
+   "hurt": "staggered back a step, the feet apart, the pick clutched to her chest, a gritted wince, the wolf ears flattened, the shirt torn at the hem, the breeches torn at one knee, the chest cloth and breeches stay on and whole",
+   "victory": "hopping on her toes, the short pick held up at head height, the other hand waving, a big laughing grin, the wolf ears up, the tail behind her",
+   "serious": "feet apart, the pick planted head-down, both hands on the haft, puffed cheeks and a sulky frown to the right, the wolf ears up, the tail behind her",
+   "leisure": "feet apart, holding the coral-pink seashell to her ear and listening with a delighted grin, the pick in her other hand, the tail behind her",
+   "rest": {
+    "pose": "sitting on the ground leaning on the upright pick haft, the legs folded to one side, the sandy tail curled, the wolf ears up",
+    "a": "singing, eyes shut",
+    "b": "a big yawn"
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "tin mine, feet apart, chipping tin ore from one rock at her feet with the short pick, singing, the wolf ears up, the tail behind her",
+    "a": "the short pick drawn back beside her head, the rock at her feet",
+    "b": "the short pick struck down, the rock cracking at her feet, a grin"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the short pick swinging in her right hand, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the short pick swinging in her right hand, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/mining",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, a messy short sandy-blonde crop, fair skin, high cheekbones, a square jaw, bright sky-blue eyes with laugh lines, a wide grin with one fang, sandy wolf ears, a mature face",
+   "body_note": "a slender, wiry build: long legs, a slim waist, a modest bust, strong lean arms, a sandy wolf tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "genki",
+   "before": "dug tin in the coastal mines and sang down the shafts to keep the crew's spirits up",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "cooking": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 166,
+  "skill": "Cooking",
+  "name": "Wolfkin street-cook thrall",
+  "body": "an adult curvy build: a full bust, a narrow waist, wide hips, strong legs, a bushy black wolf tail, tan skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, a spiky black wolf-cut with a bleached-blonde streak, tan skin, fierce narrowed gold eyes, a sneering mouth with sharp fangs, black wolf ears, a mature face, high cheekbones, a firm jaw",
+  "details": "a red glass ring on one finger, kept from her old life",
+  "clothes": "a long faded grey linen dress with the sleeves rolled up, a stained apron, belted with a knotted cloth, bare feet; restraints: iron manacles on both wrists, the chain between them snapped, a few broken links trailing from each",
+  "gear": "a wooden stirring spoon",
+  "colors": [
+   "grey linen",
+   "oatmeal",
+   "red glass"
+  ],
+  "personality": "hot-tempered, foul-mouthed, defiant",
+  "expression": "an angry, defiant glare and a bared fang",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "middle",
+  "splash": "mid-stride, swinging the wooden stirring spoon up like a club, the broken links of her manacles whipping out, the black wolf-cut flying, the bushy tail lashing, an angry glare with bared fangs at the viewer",
+  "faces": {
+   "neutral": "a sullen, angry glare, the gold eyes narrowed",
+   "happy": "a mocking, defiant sneer, the sharp fangs showing",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage: the gold eyes wide and the brows furious, the black wolf ears bolt upright"
+  },
+  "sheet": {
+   "idle": "feet apart, leaning forward, slapping the wooden stirring spoon into her palm, the broken links swinging from her manacles, the black wolf ears flat, glaring to the right, the tail behind her",
+   "windup": "feet apart, body twisted, the wooden spoon raised beside her right shoulder like a club, the snapped links trailing, the wolf ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a furious overhand thwack of the wooden spoon to the right, a splatter of stew flying out to full reach, the broken links whipping from her manacles",
+   "hurt": "knocked back a step, the feet apart, both arms up to guard, the broken links swinging from her manacles, a snarl, the wolf ears flattened, the sleeves and the hem below the knee torn, the apron still tied, the dress stays on and whole over the bust and hips",
+   "victory": "feet apart, the wooden spoon shaken at the sky at head height, the snapped links rattling, a mocking sneer with bared fangs, the wolf ears up, the tail behind her",
+   "serious": "feet apart, the wooden spoon pointed to the right like a blade, the broken links swinging from her manacles, a furious snarl, the wolf ears up, the tail behind her",
+   "leisure": "feet apart, admiring the red glass ring on her finger, the spoon tucked in her apron, the broken links swinging from her manacles, the glare softening, the wolf ears up, the tail behind her",
+   "rest": {
+    "pose": "squatting on her heels, the long dress tucked round her legs, the spoon across her knees, the broken links dangling from her manacles, the wolf ears up, the tail behind her",
+    "a": "glaring to the right",
+    "b": "eating one stolen sausage, a sneer"
+   },
+   "work": {
+    "trade": "Cooking",
+    "pose": "street kitchen, feet apart, kneading one lump of dough on a small board, the spoon tucked in her apron, the broken links swinging from her manacles, the wolf ears up, the tail behind her",
+    "a": "both fists pushing into the lump of dough on the small board, the snapped links swinging",
+    "b": "the lump of dough slapped and folded on the small board, a scowl, the snapped links swinging"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the wooden stirring spoon in her right hand, the broken links swinging from her manacles, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the wooden stirring spoon in her right hand, the broken links swinging from her manacles, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/cooking",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, a spiky black wolf-cut with a bleached-blonde streak, tan skin, fierce narrowed gold eyes, a sneering mouth with sharp fangs, black wolf ears, a mature face",
+   "body_note": "a curvy build: a full bust, a narrow waist, wide hips, strong legs, a bushy black wolf tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "delinquent",
+   "before": "ran a stew stall in the city slums with stolen meat and bit the watchman who arrested her",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+   ],
+   "collar": "none"
+  }
+ },
+ "crafting": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 167,
+  "skill": "Crafting",
+  "name": "Wolfkin potter thrall",
+  "body": "an adult voluptuous build: a heavy full bust, a narrow waist, wide round hips, full thighs, a fluffy chestnut wolf tail, warm light-brown skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long wavy chestnut hair loose to her hips, warm light-brown skin, calm half-closed brown eyes, soft full lips, a beauty mark by one eye, fluffy chestnut wolf ears, a mature face, a long face, high cheekbones, a firm jaw",
+  "details": "a turquoise-glazed clay bead on a cord round her wrist, kept from her old life",
+  "clothes": "a short wrap top of faded clay-dusted linen wrapped snug over the bust and tied under it, a short ragged wrap skirt over snug shorts to mid-thigh, her midriff and legs bare, bare feet; no restraints",
+  "gear": "a wet clay pot held in both hands",
+  "colors": [
+   "undyed linen",
+   "clay",
+   "turquoise"
+  ],
+  "personality": "gentle, calm, endlessly kind",
+  "expression": "a calm, peaceful half-smile",
+  "persona": "Serene",
+  "temperament": "Serene",
+  "weight": "none",
+  "splash": "turning slowly on one foot, the wet clay pot raised in both hands and spun so a ribbon of wet clay flicks off it, the chestnut hair swinging to her hips, the fluffy tail curling, a calm, peaceful half-smile at the viewer",
+  "faces": {
+   "neutral": "a calm face, the brown eyes half closed",
+   "happy": "a warm, gentle smile",
+   "serious": "a quiet, grave look",
+   "shocked": "the brown eyes opened wide, the brows up, a smear of clay on her nose"
+  },
+  "sheet": {
+   "idle": "feet apart, swaying gently, smoothing the rim of the wet clay pot held in both hands with her thumbs, a calm smile to the right, the wolf ears up, the tail behind her",
+   "windup": "feet together, the wet clay pot raised beside her right shoulder in both hands, eyes closed, the wolf ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a calm flick of wet clay from the pot to the right, the clay flying out and splatting at full reach",
+   "hurt": "staggered back a step, the feet apart, the pot cradled to her chest, a wince, the wolf ears flattened, the skirt torn at the hem, the wrap top frayed at its tie, the wrap top and shorts stay on and whole",
+   "victory": "feet together, holding the clay pot up at chest height to admire it, a warm gentle smile, the wolf ears up, the tail behind her",
+   "serious": "feet apart, the pot held up before her, the eyes narrowed at a crack in it, a quiet grave look to the right, the wolf ears up, the tail behind her",
+   "leisure": "feet together, pressing her thumbprint into the turquoise clay bead on her wrist, the pot in the crook of her arm, a serene smile, the wolf ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the clay pot beside her hip against her thigh, the fluffy tail curled round, the wolf ears up",
+    "a": "eyes closed, humming",
+    "b": "a slow peaceful breath"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "pottery, sitting in seiza with the knees together, shaping the wet clay pot on her knee with both hands, its walls rising, the wolf ears up, the tail behind her",
+    "a": "both hands pressing the walls of the wet clay pot",
+    "b": "the wet clay pot turned, its rim smoothed with one thumb"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the wet clay pot held at her chest in both hands, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the wet clay pot held at her chest in both hands, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/crafting",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long wavy chestnut hair loose to her hips, warm light-brown skin, calm half-closed brown eyes, soft full lips, a beauty mark by one eye, fluffy chestnut wolf ears, a mature face",
+   "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide round hips, full thighs, a fluffy chestnut wolf tail",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "holy saint",
+   "before": "threw pots in a mountain village and gave half of them away to anyone in need",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "tailoring": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 170,
+  "skill": "Tailoring",
+  "name": "Wolfkin dressmaker thrall",
+  "body": "an adult curvy build: a full bust, a cinched waist, wide hips, shapely legs, a sleek plum-grey wolf tail, fair skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long wavy dark-plum hair pinned up loosely with a needle, fair skin, half-lidded violet eyes, an amused mouth, a beauty mark under the lip, plum-grey wolf ears, a mature woman's face in her thirties, high cheekbones, a firm jaw",
+  "details": "a gold thimble on one finger, kept from her old life",
+  "clothes": "a faded bone linen wrap bound snug round her bust and waist and belted with a knotted cloth, a snug wrap skirt to the calf, bare feet; no restraints",
+  "gear": "a half-sewn gown over one arm",
+  "colors": [
+   "bone",
+   "faded grey",
+   "gold"
+  ],
+  "personality": "relaxed, teasing, quietly amused",
+  "expression": "a calm, amused half-smile",
+  "persona": "Unruffled",
+  "temperament": "Unruffled",
+  "weight": "none",
+  "splash": "mid-twirl, holding the half-sewn gown up against herself by its shoulders as if trying it on, its skirt flaring out in the turn, the plum hair loosening round its needle, the sleek tail curling, a calm, amused half-smile at the viewer",
+  "faces": {
+   "neutral": "a relaxed, amused look, the violet eyes half lidded",
+   "happy": "a lazy, knowing smile",
+   "serious": "a cool, level look, unhurried",
+   "shocked": "one eyebrow raised in mild surprise, the plum-grey wolf ears tipped"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the half-sewn gown over her left arm, a needle twirled in her right fingers, a lazy smile to the right, the wolf ears up, the tail behind her",
+   "windup": "feet apart, the gown whipped back across her body in both hands, the needle glinting, eyes half lidded, the wolf ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a flick of the wrist sending the needle and thread zipping to the right, a long silver thread trailing out to full reach",
+   "hurt": "staggered back a step, the feet apart, the gown clutched to her chest, a wince, the wolf ears flattened, the skirt torn at the hem below the knee, the wrap frayed at its end, the chest wrap and skirt stay on and whole",
+   "victory": "feet crossed at the ankles, the gown held up at her side to show it off, a lazy knowing smile, the wolf ears up, the tail behind her",
+   "serious": "feet apart, the needle held up to one eye while threading it, a cool level look to the right, the wolf ears up, the tail behind her",
+   "leisure": "leaning back on one hip, tapping the gold thimble against her lip, the gown over her arm, a lazy amused smile, the wolf ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the long skirt tucked round, the gown spread across her lap, the sleek tail curled, the wolf ears up",
+    "a": "one lazy stitch",
+    "b": "a slow yawn, eyes half shut"
+   },
+   "work": {
+    "trade": "Tailoring",
+    "pose": "dress shop, feet apart, the half-sewn gown draped over her left arm, stitching its hem with needle and thread, the gold thimble on her finger, the wolf ears up, the tail behind her",
+    "a": "the needle pushed through the gown's hem",
+    "b": "the thread drawn long, the gown on her arm"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the half-sewn gown draped over her left arm, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the half-sewn gown draped over her left arm, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/tailoring",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long wavy dark-plum hair pinned up loosely with a needle, fair skin, half-lidded violet eyes, an amused mouth, a beauty mark under the lip, plum-grey wolf ears, a mature woman's face in her thirties",
+   "body_note": "a curvy build: a full bust, a cinched waist, wide hips, shapely legs, a sleek plum-grey wolf tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "onee-san",
+   "before": "ran a dressmaker's shop where noblewomen came as much for her gossip as her gowns",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "survival": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 175,
+  "skill": "Survival",
+  "name": "Wolfkin ice-fisher thrall",
+  "body": "an adult voluptuous, strong build: broad shoulders, a heavy full bust, wide hips, thick strong thighs, a thick white wolf tail, weathered fair skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long platinum-white hair in a thick plain braid, weathered fair skin, steady pale-blue eyes, strong cheekbones, a firm closed mouth, white wolf ears, a mature woman's face in her forties",
+  "details": "a silver wedding ring on a cord round her wrist, kept from her old life",
+  "clothes": "a long faded ash wool tunic dress with long sleeves, belted with a knotted cloth, cloth wraps on her shins, bare feet; restraints: a broad flat iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "gear": "a fishing net bundled over one arm",
+  "colors": [
+   "ash wool",
+   "dun",
+   "silver"
+  ],
+  "personality": "stoic, steady, unbreakable",
+  "expression": "a calm, tired, steady look",
+  "persona": "Enduring",
+  "temperament": "Enduring",
+  "weight": "light",
+  "splash": "flinging the fishing net out in a wide sweeping cast to the side, the net fanning open in the air, the white braid whipping, the thick white tail streaming, a calm, tired, steady look at the viewer",
+  "faces": {
+   "neutral": "a calm, steady look, the pale-blue eyes level",
+   "happy": "a slow, quiet smile",
+   "serious": "a hard, level stare, the jaw set",
+   "shocked": "the pale-blue eyes wide, the brows up, a sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, the fishing net bundled over her left arm, untangling one knot with her right fingers, the white wolf ears forward, a steady look to the right, the tail behind her",
+   "windup": "feet apart, the fishing net gathered and drawn back across her body in both hands, the jaw set, the wolf ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a two-handed cast of the fishing net to the right, the net opening wide and fanning out to full reach",
+   "hurt": "staggered back a step, the feet apart, the net clutched to her chest, a grimace through gritted teeth, the wolf ears flattened, the sleeves and the hem below the knee torn, the dress stays on and whole over the bust and hips",
+   "victory": "feet apart, one silver fish held up by the tail at chest height, a slow quiet smile, the net over her arm, the wolf ears up",
+   "serious": "feet apart, the net twisted round both fists and pulled taut, a hard level stare to the right, the wolf ears up, the tail behind her",
+   "leisure": "feet apart, turning the silver wedding ring on her wrist cord with one thumb, the net over her other arm, a quiet faraway look, the wolf ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting with her legs stretched out and crossed at the ankle, the dress over her legs, the net in her lap, the thick white tail curled round, the wolf ears up",
+    "a": "mending one knot",
+    "b": "eyes shut, a long slow breath"
+   },
+   "work": {
+    "trade": "Survival",
+    "pose": "hunter's lodge, kneeling on one knee, scaling one silver fish with a small knife over one wooden bucket, the net over her arm, the wolf ears up, the tail behind her",
+    "a": "the small knife scraping scales off the silver fish over the bucket",
+    "b": "the clean silver fish dropped into the wooden bucket"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the fishing net bundled over her left arm, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the fishing net bundled over her left arm, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/survival",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long platinum-white hair in a thick plain braid, weathered fair skin, steady pale-blue eyes, strong cheekbones, a firm closed mouth, white wolf ears, a mature woman's face in her forties",
+   "body_note": "a voluptuous, strong build: broad shoulders, a heavy full bust, wide hips, thick strong thighs, a thick white wolf tail",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "stoic warrior",
+   "before": "fished through the ice of the northern lakes all winter and buried two husbands without a tear",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "artistry": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 169,
+  "skill": "Artistry",
+  "name": "Wolfkin court-dancer thrall",
+  "body": "an adult curvy build: a full bust, a narrow waist, wide hips, long shapely legs, a fluffy cream wolf tail, porcelain-fair skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long pale-gold hair in a fallen court chignon with loose locks, porcelain-fair skin, haughty pale-green eyes under half-lowered lids, a small proud mouth, cream wolf ears, a mature face, high cheekbones, a firm jaw",
+  "details": "a lavender silk fan ribbon tied round one wrist, kept from her old life",
+  "clothes": "the faded remains of a dancer's slip: a pale grey linen wrap bound snug round her bust and waist and belted with a knotted cloth, a snug wrap skirt to the knee over snug shorts to mid-thigh, bare feet; restraints: a narrow iron band collar, dull and worn, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, and iron manacles on both wrists joined by a short chain",
+  "gear": "a pair of brass finger cymbals",
+  "colors": [
+   "pale grey",
+   "oatmeal",
+   "lavender"
+  ],
+  "personality": "proud, refined, appalled by hardship",
+  "expression": "a haughty, offended look down her nose",
+  "persona": "Captured noble",
+  "temperament": "Captured noble",
+  "weight": "middle",
+  "splash": "a proud court-dance spin on the ball of one foot, both chained hands raised before her face clashing the brass finger cymbals, the wrist chain swinging, the fallen chignon loosening, the cream tail flaring, a haughty, offended look at the viewer",
+  "faces": {
+   "neutral": "an aloof, offended look, the chin raised",
+   "happy": "a thin, superior smile",
+   "serious": "an icy, outraged glare, the pale-green eyes narrowed",
+   "shocked": "affronted: the pale-green eyes wide, the mouth open, the cream wolf ears flat"
+  },
+  "sheet": {
+   "idle": "feet together, the chin raised, both chained hands clinking the finger cymbals at her chest, the cream wolf ears turned back, a haughty look to the right, the tail behind her",
+   "windup": "feet apart, both chained hands raised beside her right shoulder with the cymbals, a sneer, the wolf ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a sharp clash of the finger cymbals thrust to the right in both chained hands, a ring of golden sound waves rolling out to full reach",
+   "hurt": "staggered back a step, the feet apart, both chained hands clutching the cymbals to her chest, a wince, the wolf ears flattened, the skirt torn at the hem, the wrap frayed at its end, the chest wrap and shorts stay on and whole",
+   "victory": "feet crossed, a small proud court curtsy to the right, both chained hands holding the cymbals before her, a thin superior smile, the wolf ears up, the tail behind her",
+   "serious": "feet apart, both chained hands raised before her face with the cymbals ready, an icy outraged glare to the right, the wolf ears up, the tail behind her",
+   "leisure": "feet together, both chained hands fanning her face with the lavender ribbon on her wrist, eyes closed, a pained sigh, the wolf ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting sideways on her heels with the legs folded to one side, the skirt over her knees, both chained hands in her lap with the cymbals, the cream tail curled, the wolf ears up",
+    "a": "rubbing her sore bare feet, a pained look",
+    "b": "a long offended sigh"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "dancing for the resting crew, a court dance step on her toes, both chained hands clinking the finger cymbals, the wolf ears up, the tail behind her",
+    "a": "one foot pointed forward, both chained hands clinking the cymbals at chest height",
+    "b": "turned half round on her toes, both chained hands clinking the cymbals by her cheek"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, both chained hands holding the finger cymbals at her chest, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, both chained hands holding the finger cymbals at her chest, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/artistry",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long pale-gold hair in a fallen court chignon with loose locks, porcelain-fair skin, haughty pale-green eyes under half-lowered lids, a small proud mouth, cream wolf ears, a mature face",
+   "body_note": "a curvy build: a full bust, a narrow waist, wide hips, long shapely legs, a fluffy cream wolf tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "ojou-sama",
+   "before": "danced for a margrave's court and had never carried anything heavier than a fan",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "negotiation": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 170,
+  "skill": "Negotiation",
+  "name": "Wolfkin go-between thrall",
+  "body": "an adult curvy build: a full bust, a narrow waist, wide hips, long legs, a sleek charcoal wolf tail, cool light-brown skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, a sleek jaw-length black bob with a long fringe over one eye, cool light-brown skin, narrow dark-grey eyes, a straight nose, a thin closed mouth, sleek charcoal wolf ears, a mature face",
+  "details": "a wine-red wax seal on a cord round her wrist, kept from her old life",
+  "clothes": "a faded smoke-grey linen shirt wrapped close and belted snug with a knotted cloth, snug dark-dun breeches, bare feet; restraints: rough rawhide cuffs at both wrists tied together with cord",
+  "gear": "a folded paper closed with a plain wax seal",
+  "colors": [
+   "smoke grey",
+   "dark dun",
+   "wine red"
+  ],
+  "personality": "cool, guarded, unreadable",
+  "expression": "a cool, blank, unreadable face",
+  "persona": "Cold",
+  "temperament": "Cold",
+  "weight": "middle",
+  "splash": "a crisp half-turn on one heel, both bound hands flicking the folded paper up between two fingers, the long black fringe swinging, the charcoal tail sweeping round, a cool, blank, unreadable face at the viewer",
+  "faces": {
+   "neutral": "a blank, unreadable face, the dark-grey eyes narrow",
+   "happy": "the faintest hint of a smile at one corner of the mouth",
+   "serious": "a cold, level stare from under the fringe",
+   "shocked": "a rare crack: the dark-grey eyes slightly widened, the mouth a thin line"
+  },
+  "sheet": {
+   "idle": "feet apart, weight on the back foot, the folded paper held between two fingers of her bound hands at her waist, a blank stare to the right, the wolf ears up",
+   "windup": "feet apart, the folded paper drawn back beside her ear between two fingers of her bound hands, eyes narrowed, the tail behind her",
+   "attack": "feet apart, the front knee bent, a sharp flick of the folded paper to the right from her bound hands, the paper spinning out flat to full reach like a blade",
+   "hurt": "staggered back a step, the feet apart, both bound hands clutching the paper to her chest, a wince, the wolf ears flattened, the sleeves and hem torn, the breeches torn at one knee, the shirt and breeches stay on and whole",
+   "victory": "feet together, both bound hands tucking the folded paper into her shirt, the faintest hint of a smile, the wolf ears up, the tail behind her",
+   "serious": "feet apart, the folded paper held up before her face in both bound hands, a cold level stare to the right over it, the wolf ears up, the tail behind her",
+   "leisure": "feet apart, both bound hands turning the wine-red wax seal on her wrist cord, the folded paper tucked in her belt, a blank calm face, the wolf ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting with one knee up, both bound hands resting on it, the folded paper tucked in her belt, the charcoal tail curled, the wolf ears up",
+    "a": "watching to the right, unblinking",
+    "b": "eyes closed, very still"
+   },
+   "work": {
+    "trade": "Negotiation",
+    "pose": "contracts office, feet apart, pressing one plain wax seal onto the folded paper held in both bound hands, the wolf ears up, the tail behind her",
+    "a": "the plain wax seal pressed onto the folded paper",
+    "b": "the sealed folded paper held out to the right, a cool nod"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the folded paper held between two fingers of her bound hands at her waist, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the folded paper held between two fingers of her bound hands at her waist, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/negotiation",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, a sleek jaw-length black bob with a long fringe over one eye, cool light-brown skin, narrow dark-grey eyes, a straight nose, a thin closed mouth, sleek charcoal wolf ears, a mature face",
+   "body_note": "a curvy build: a full bust, a narrow waist, wide hips, long legs, a sleek charcoal wolf tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "mysterious",
+   "before": "carried secret terms between warring houses and never told either side what she knew",
+   "rags_cut": "fitted",
+   "pieces": [
+    "hide cuffs at the wrists tied together with cord"
+   ],
+   "collar": "none"
+  }
+ },
+ "leadership": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 166,
+  "skill": "Leadership",
+  "name": "Wolfkin village-headwoman thrall",
+  "body": "an adult voluptuous build: a heavy full bust, a narrow waist, wide hips, full thighs, a grizzled brown wolf tail tucked low, fair skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, greying dark-brown hair in a loose low bun, fair skin, wide worried hazel eyes, thin raised brows, a long angular face with faint lines at the mouth, grizzled brown wolf ears, a mature woman's face in her forties, high cheekbones, a firm jaw",
+  "details": "a brass headwoman's key on a cord at her belt, kept from her old life",
+  "clothes": "a long faded oatmeal wool dress with long sleeves, belted with a knotted cloth, bare feet; no restraints",
+  "gear": "a stack of folded linens held to her chest",
+  "colors": [
+   "oatmeal",
+   "ash",
+   "brass"
+  ],
+  "personality": "nervous, kind, easily frightened",
+  "expression": "wide, frightened eyes, the ears flat",
+  "persona": "Fearful",
+  "temperament": "Fearful",
+  "weight": "none",
+  "splash": "creeping sideways on tiptoe mid-step, frozen as if she heard a sound, the stack of folded linens hugged up to her chin, one cloth sliding off the top, the grizzled tail tucked low, wide, frightened eyes at the viewer",
+  "faces": {
+   "neutral": "a worried, uneasy look, the hazel eyes darting",
+   "happy": "a timid, relieved little smile",
+   "serious": "a trembling attempt at a brave frown, the thin brows raised",
+   "shocked": "the hazel eyes wide with fright, a big sweat drop, the grizzled wolf ears flat"
+  },
+  "sheet": {
+   "idle": "feet together, the folded linens hugged to her chest, glancing over her shoulder, the grizzled wolf ears flat, a worried look to the right, the tail behind her",
+   "windup": "feet apart, one linen shaken out and twisted up beside her right shoulder, the stack under her arm, eyes squeezed shut, the wolf ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a panicked snap of one linen sheet to the right, the sheet cracking out to full reach, the stack under her other arm",
+   "hurt": "staggered back a step, the feet apart, the linens hugged to her chest, a sharp gasp through gritted teeth, the wolf ears flattened, the tail tucked, the sleeves and the hem below the knee torn, the dress stays on and whole over the bust and hips",
+   "victory": "feet together, peeking over the top of the linen stack, a timid relieved little smile, the wolf ears up, the tail behind her",
+   "serious": "feet apart, the linens held up before her like a shield, a trembling attempt at a brave frown to the right, the wolf ears up, the tail behind her",
+   "leisure": "feet together, clutching the brass headwoman's key at her belt, eyes closed, a small relieved breath, the linens under her arm, the wolf ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting hunched with her legs folded to one side, the dress over them, the linens hugged in her lap, the grizzled tail wrapped round, the wolf ears up",
+    "a": "twisting one linen corner",
+    "b": "starting at a sound, the eyes wide"
+   },
+   "work": {
+    "trade": "Leadership",
+    "pose": "guild hall steward, feet apart, shaking out one folded linen tablecloth with both hands, the stack under her arm, the wolf ears up, the tail behind her",
+    "a": "one linen cloth held up by two corners, the stack under her arm",
+    "b": "the linen cloth snapped out flat, a nervous glance aside"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the stack of folded linens hugged to her chest in both arms, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the stack of folded linens hugged to her chest in both arms, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/leadership",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, greying dark-brown hair in a loose low bun, fair skin, wide worried hazel eyes, thin raised brows, a long angular face with faint lines at the mouth, grizzled brown wolf ears, a mature woman's face in her forties",
+   "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide hips, full thighs, a grizzled brown wolf tail tucked low",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "coward",
+   "before": "was headwoman of a river village and hid in the root cellar when the raiders came",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "intimidation": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 174,
+  "skill": "Intimidation",
+  "name": "Wolfkin bounty-hunter thrall",
+  "body": "an adult curvy, strong build: strong shoulders, a full bust, a toned waist, wide hips, strong thighs, a thick steel-grey wolf tail, warm light-brown skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, short slicked-back silver-grey hair, warm light-brown skin, cold ice-blue eyes, a nose once broken and healed crooked, a hard flat mouth, steel-grey wolf ears, a mature face, high cheekbones, a firm jaw",
+  "details": "a deep-teal stone on a cord round one wrist, kept from her old life",
+  "clothes": "a short wrap top of faded dun cloth wrapped twice round her bust and knotted at the side, short ragged grey shorts snug to mid-thigh, her midriff and legs bare, cloth foot wraps; restraints: one plain iron cuff on her right ankle, nothing joined to it",
+  "gear": "a heavy sack of grain on one shoulder",
+  "colors": [
+   "dun",
+   "grey",
+   "deep teal"
+  ],
+  "personality": "cold, quiet, intimidating",
+  "expression": "a cool, blank, unreadable stare",
+  "persona": "Cold",
+  "temperament": "Cold",
+  "weight": "light",
+  "splash": "swinging the heavy sack of grain down off her shoulder in one smooth arc mid-turn, the steel-grey tail streaming out, the slicked silver hair unmoved, a cold, flat stare at the viewer",
+  "faces": {
+   "neutral": "a blank, unreadable face, the ice-blue eyes cold",
+   "happy": "the faintest hint of a smile at one corner of the mouth",
+   "serious": "a cold, level stare",
+   "shocked": "a rare crack: the ice-blue eyes slightly widened, the mouth a hard line"
+  },
+  "sheet": {
+   "idle": "feet apart, the grain sack stood on end against her right shoulder in one hand, its top no higher than her head, a cold flat stare to the right, the wolf ears up",
+   "windup": "feet apart, the grain sack lowered to her left hip in her left hand, her right fist drawn back beside her shoulder, eyes narrowed, the wolf ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a spinning back-fist to the right, her free fist driving out to full reach, the grain sack clamped at her hip",
+   "hurt": "staggered back a step, the feet apart, the grain sack clutched to her side, a grimace through gritted teeth, the wolf ears flattened, the shorts torn at one hem, the wrap top and shorts stay on and whole",
+   "victory": "feet apart, the grain sack dropped at her feet, cracking her knuckles at chest height, the faintest hint of a smile, the wolf ears up, the tail behind her",
+   "serious": "feet apart, the grain sack at her feet, one fist raised before her chest, a cold level stare to the right, the wolf ears up, the tail behind her",
+   "leisure": "feet apart, rolling the deep-teal stone on her wrist cord between two fingers, the grain sack at her feet, a blank calm face, the wolf ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting on the grain sack with the legs out crossed at the ankle, the forearms resting on her thighs, the steel-grey tail curled, the wolf ears up",
+    "a": "watching to the right",
+    "b": "eyes closed"
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "thrall-yard warden, feet apart, the grain sack set down upright at her feet, jangling one big ring of iron keys at the right with a cold flat stare, the wolf ears up",
+    "a": "the ring of iron keys held up and shaken, the grain sack at her feet",
+    "b": "the ring of iron keys lowered, one finger pointed to the right, the grain sack at her feet"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the grain sack stood on end against her right shoulder in one hand, its top no higher than her head, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the grain sack stood on end against her right shoulder in one hand, its top no higher than her head, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/intimidation",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, short slicked-back silver-grey hair, warm light-brown skin, cold ice-blue eyes, a nose once broken and healed crooked, a hard flat mouth, steel-grey wolf ears, a mature face",
+   "body_note": "a curvy, strong build: strong shoulders, a full bust, a toned waist, wide hips, strong thighs, a thick steel-grey wolf tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "kuudere",
+   "before": "hunted bounties along the frontier and never once raised her voice",
+   "rags_cut": "bare",
+   "pieces": [
+    "one iron cuff at an ankle, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "lore": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 172,
+  "skill": "Lore",
+  "name": "Wolfkin court-astrologer thrall",
+  "body": "an adult athletic build: toned shoulders, a firm medium bust, a toned waist, strong legs, a bushy auburn wolf tail, golden-tan skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long wavy deep-auburn hair over one shoulder, golden-tan skin, half-lidded honey-brown eyes, full red-brown lips, a beauty mark on one cheek, auburn wolf ears, a mature face, high cheekbones, a firm jaw",
+  "details": "an emerald-green enamel star pin on her sash, kept from her old life",
+  "clothes": "a long faded parchment linen dress with long sleeves, belted with a knotted cloth sash, bare feet; restraints: a slim hammered iron collar hanging loose and low on her collarbones with clear space at her throat, with an iron ring at its front",
+  "gear": "a heavy book held against her hip",
+  "colors": [
+   "parchment",
+   "grey",
+   "emerald"
+  ],
+  "personality": "teasing, clever, knowingly charming",
+  "expression": "a warm, knowing wink over the book",
+  "persona": "Charmer",
+  "temperament": "Charmer",
+  "weight": "light",
+  "splash": "a flirty spin on one heel, the heavy book flipped open on one palm, a scatter of glowing star motes swirling up from its pages, the auburn hair swinging, the bushy tail curling, a warm knowing wink at the viewer",
+  "faces": {
+   "neutral": "a sly, warm little smile, the honey-brown eyes half lidded",
+   "happy": "a playful wink and a grin",
+   "serious": "a cool, narrowed frown, the brows lowered",
+   "shocked": "a hand to the mouth, the cheeks pink, the auburn wolf ears shot up"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the heavy book against her hip, tapping its cover with one finger, the auburn wolf ears tilted, a sly smile to the right, the tail behind her",
+   "windup": "feet apart, the heavy book swung up beside her right shoulder in both hands, a wink, the wolf ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, the heavy book snapped open toward the right, a spray of glowing star motes streaming out to full reach",
+   "hurt": "staggered back a step, the feet apart, the book hugged to her chest, a wince, the wolf ears flattened, the sleeves and the hem below the knee torn, the dress stays on and whole over the bust and hips",
+   "victory": "feet crossed at the ankles, the book hugged to her chest, one finger to her lips as if keeping a secret, a playful wink and a grin, the wolf ears up",
+   "serious": "feet apart, the book held open before her, peering over its top, a cool narrowed frown to the right, the wolf ears up, the tail behind her",
+   "leisure": "feet apart, polishing the emerald star pin on her sash with her thumb, the book on her hip, a pleased little smile, the wolf ears up, the tail behind her",
+   "rest": {
+    "pose": "standing at rest on one hip, the heavy book hugged to her chest, the bushy tail curled round her ankle, the wolf ears up",
+    "a": "eyes half shut, a dreamy smile",
+    "b": "a sly smile, peeking over the book"
+   },
+   "work": {
+    "trade": "Lore",
+    "pose": "court records, feet apart, the heavy book open on her left forearm, copying a star chart into it with a quill as a few plain dots and lines, the wolf ears up",
+    "a": "the quill touching the open book, a few plain dots",
+    "b": "the quill lifted, one plain line of dots on the page, a wink"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the heavy book held against her hip in her left arm, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the heavy book held against her hip in her left arm, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/lore",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long wavy deep-auburn hair over one shoulder, golden-tan skin, half-lidded honey-brown eyes, full red-brown lips, a beauty mark on one cheek, auburn wolf ears, a mature face",
+   "body_note": "an athletic build: toned shoulders, a firm medium bust, a toned waist, strong legs, a bushy auburn wolf tail",
+   "body_hair": null,
+   "body": "athletic",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "femme fatale",
+   "before": "read the stars for a duke's court and learned far more of its secrets than of its stars",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "ring"
+   }
+  }
+ },
+ "smithing": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 173,
+  "skill": "Smithing",
+  "name": "Wolfkin armourer thrall",
+  "body": "an adult voluptuous, strong build: strong shoulders, thick arms, a heavy full bust, a narrow waist, wide hips, thick thighs, a thick ash-blonde wolf tail, fair skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, thick ash-blonde hair in a tight braided bun, fair skin with a soot streak, sharp steel-grey eyes, a straight stern mouth, a strong jaw, ash-blonde wolf ears, a mature woman's face in her thirties",
+  "details": "a copper rivet on a cord round her wrist, kept from her old life",
+  "clothes": "a sleeveless scorched oatmeal shirt with a low, loose neckline over a wrapped chest cloth, the bust fully covered, a scorched apron strip tied at the hip, ragged dun trousers, cloth foot wraps; no restraints",
+  "gear": "a small riveting hammer",
+  "colors": [
+   "oatmeal",
+   "scorched dun",
+   "copper"
+  ],
+  "personality": "strict, exacting, proud of perfect work",
+  "expression": "a focused, satisfied look, one brow raised in judgement",
+  "persona": "Earnest worker",
+  "temperament": "Earnest worker",
+  "weight": "none",
+  "splash": "bringing the small riveting hammer down in a hard two-armed blow mid-step, sparks bursting off its head, the braided bun unmoved, the ash-blonde tail swinging out, a focused, satisfied look at the viewer",
+  "faces": {
+   "neutral": "an earnest, attentive look, the steel-grey eyes sharp",
+   "happy": "a proud, honest grin",
+   "serious": "a focused frown, the brows knit",
+   "shocked": "the steel-grey eyes wide, the mouth open, a sweat drop through the soot"
+  },
+  "sheet": {
+   "idle": "feet apart, tapping the small riveting hammer against her palm, the ash-blonde wolf ears forward, an earnest look to the right, the tail behind her",
+   "windup": "feet apart, the small hammer drawn back upright beside her right shoulder, the jaw set, the wolf ears up, the tail behind her",
+   "attack": "feet planted apart, the front knee bent, a sharp overhand hammer blow to the right, a shower of sparks bursting at full reach",
+   "hurt": "staggered back a step, the feet apart, the hammer clutched to her chest, a grimace through gritted teeth, the wolf ears flattened, the shirt torn at the hem, the trousers torn at one knee, the chest cloth and trousers stay on and whole",
+   "victory": "feet apart, the hammer raised at head height in a proud salute, a proud honest grin, the wolf ears up, the tail behind her",
+   "serious": "feet apart, holding one copper rivet up to her eye between finger and thumb, the hammer in her other hand, a focused frown to the right, the wolf ears up, the tail behind her",
+   "leisure": "feet apart, rubbing the copper rivet on her wrist cord with her thumb, the hammer tucked in her apron strip, a quiet satisfied smile, the wolf ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting with one knee up and an arm over it, the hammer in that hand, the ash-blonde tail curled round, the wolf ears up",
+    "a": "wiping soot off her cheek",
+    "b": "a satisfied sigh"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "armory, kneeling on one knee, riveting one ring of mail on a small anvil with the small hammer, the wolf ears up, the tail behind her",
+    "a": "the small hammer raised beside her head, the mail ring on the small anvil",
+    "b": "the small hammer struck down on the mail ring, a spark off the small anvil"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small riveting hammer in her right hand, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the small riveting hammer in her right hand, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/smithing",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, thick ash-blonde hair in a tight braided bun, fair skin with a soot streak, sharp steel-grey eyes, a straight stern mouth, a strong jaw, ash-blonde wolf ears, a mature woman's face in her thirties",
+   "body_note": "a voluptuous, strong build: strong shoulders, thick arms, a heavy full bust, a narrow waist, wide hips, thick thighs, a thick ash-blonde wolf tail",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "strict disciplinarian",
+   "before": "ran an armourer's forge with strict hours and no patience for a sloppy rivet",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "roguery": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 167,
+  "skill": "Roguery",
+  "name": "Wolfkin pickpocket thrall",
+  "body": "an adult athletic build: toned arms, a firm medium bust, a toned waist, strong legs, a bushy honey-brown wolf tail, freckled tan skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, a tousled dark-honey shag with long bangs, freckled tan skin, sly green eyes, a smug grin with one fang, honey-brown wolf ears, a mature face, sharp cheekbones, a strong jaw",
+  "details": "a stolen violet glass bead earring in one wolf ear, kept from her old life",
+  "clothes": "a sleeveless faded ash shirt open to a deep neckline over a wrapped chest cloth, the bust fully covered, knotted at the waist, ragged grey breeches, bare feet; restraints: rough rawhide cuffs on both wrists, tied with cord, nothing joining them",
+  "gear": "a small coin purse",
+  "colors": [
+   "ash",
+   "grey",
+   "violet"
+  ],
+  "personality": "playful, cocky, teasing",
+  "expression": "a warm, knowing wink and a smug grin",
+  "persona": "Charmer",
+  "temperament": "Charmer",
+  "weight": "light",
+  "splash": "tossing the small coin purse up and catching it mid-swagger, the hips swaying, one hand on her hip, the honey shag bouncing, the bushy tail curling, a smug wink at the viewer",
+  "faces": {
+   "neutral": "a sly, warm little smile, the green eyes narrowed",
+   "happy": "a playful wink and a smug grin, one fang showing",
+   "serious": "a sulky frown, the brows lowered",
+   "shocked": "a hand to the mouth, the freckled cheeks pink, the honey-brown wolf ears shot up"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, bouncing the small coin purse in her right palm, the rawhide cuffs on her wrists, a sly smile to the right, the wolf ears up",
+   "windup": "feet apart, the coin purse drawn back beside her ear, a wink, the tail behind her",
+   "attack": "feet apart, the front knee bent, a flick of the coin purse to the right, a spray of copper coins flying out to full reach",
+   "hurt": "staggered back a step, the feet apart, the coin purse clutched to her chest, a wince, the wolf ears flattened, the shirt torn at the hem, the breeches torn at one knee, the chest cloth and breeches stay on and whole",
+   "victory": "feet crossed at the ankles, biting one copper coin with a smug grin, the purse in her other hand, the wolf ears up, the tail behind her",
+   "serious": "feet apart, the coin purse hidden behind her back, a sulky frown to the right, the wolf ears up, the tail behind her",
+   "leisure": "feet apart, flicking the violet bead earring in her wolf ear, the coin purse tied at her belt, a pleased smirk, the tail behind her",
+   "rest": {
+    "pose": "sitting with one knee up and her arm draped over it, the coin purse dangling from her fingers, the bushy tail curled, the wolf ears up",
+    "a": "counting coins on her fingers",
+    "b": "a lazy yawn"
+   },
+   "work": {
+    "trade": "Roguery",
+    "pose": "salon courtier, a sweeping court curtsy, offering one sweet on her open palm to the right, the coin purse tied at her belt, the wolf ears up, the tail behind her",
+    "a": "one sweet held out on her palm, the coin purse at her belt",
+    "b": "deep in the curtsy, a wink, the coin purse at her belt"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small coin purse bouncing in her right hand, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the small coin purse bouncing in her right hand, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/roguery",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, a tousled dark-honey shag with long bangs, freckled tan skin, sly green eyes, a smug grin with one fang, honey-brown wolf ears, a mature face",
+   "body_note": "an athletic build: toned arms, a firm medium bust, a toned waist, strong legs, a bushy honey-brown wolf tail",
+   "body_hair": null,
+   "body": "athletic",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "smug tease",
+   "before": "picked pockets in the market crowds and winked at her marks as she walked away",
+   "rags_cut": "open",
+   "pieces": [
+    "rough hide cuffs at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "animal-handling": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 171,
+  "skill": "Animal Handling",
+  "name": "Wolfkin goose-herder thrall",
+  "body": "an adult slender, tall build: long legs, a slim waist, a modest bust, a fluffy white wolf tail, fair skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long fluffy white-blonde hair with a few feathers caught in it, fair skin, bright dreamy blue eyes, a wide happy smile, a long oval face with high cheekbones, fluffy white wolf ears, a mature face",
+  "details": "a sky-blue ribbon tied round her tail, kept from her old life",
+  "clothes": "a faded oatmeal linen shirt wrapped snug and belted with a knotted cloth, snug ragged breeches to the calf, muddy bare feet; no restraints",
+  "gear": "a basket of eggs",
+  "colors": [
+   "oatmeal",
+   "putty",
+   "sky blue"
+  ],
+  "personality": "dreamy, sunny, scatterbrained",
+  "expression": "a big, bright grin, the head tilted",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "none",
+  "splash": "skipping sideways mid-step, the basket of eggs swung out on one arm, one egg popping up out of it and the other hand reaching to catch it, the fluffy hair flying, the white tail flaring, a big bright grin at the viewer",
+  "faces": {
+   "neutral": "an easy, dreamy smile",
+   "happy": "a big laughing grin, the blue eyes squeezed shut",
+   "serious": "puffed cheeks and a sulky frown",
+   "shocked": "a round-mouthed 'oh', the blue eyes wide, a feather drifting off her hair"
+  },
+  "sheet": {
+   "idle": "feet apart, gently swinging the basket of eggs on her arm, humming, the fluffy white wolf ears perked, a dreamy smile to the right, the tail behind her",
+   "windup": "feet apart, one egg drawn back beside her ear, the basket on her other arm, a gleeful grin, the tail behind her",
+   "attack": "feet apart, the front knee bent, an overarm throw of one egg to the right, the egg flying to full reach and bursting in a yellow splat",
+   "hurt": "staggered back a step, the feet apart, the basket hugged to her chest, a wince, the wolf ears flattened, the shirt torn at the hem, the breeches torn at one knee, the shirt and breeches stay on and whole",
+   "victory": "hopping on her toes, one egg held up at head height like a prize, a big laughing grin, the tail flaring, the wolf ears up",
+   "serious": "feet apart, the basket held behind her, puffed cheeks and a sulky frown to the right, the wolf ears up, the tail behind her",
+   "leisure": "feet together, picking one feather out of her hair and blowing it away, the basket on her arm, a dreamy smile, the wolf ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting cross-legged, the basket of eggs in her lap, the fluffy tail curled round with the sky-blue ribbon on it, the wolf ears up",
+    "a": "counting the eggs with one finger",
+    "b": "dozing, the head nodding"
+   },
+   "work": {
+    "trade": "Animal Handling",
+    "pose": "henhouse, crouched low, lifting one egg out of a small straw nest at her feet into the basket, the wolf ears up, the tail behind her",
+    "a": "one hand reaching into the small straw nest, the basket on her arm",
+    "b": "one egg placed into the basket, a big grin, the small straw nest at her feet"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the basket of eggs swinging on her left arm, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the basket of eggs swinging on her left arm, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/animal-handling",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long fluffy white-blonde hair with a few feathers caught in it, fair skin, bright dreamy blue eyes, a wide happy smile, a long oval face with high cheekbones, fluffy white wolf ears, a mature face",
+   "body_note": "a slender, tall build: long legs, a slim waist, a modest bust, a fluffy white wolf tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "airhead",
+   "before": "herded geese on the river flats and lost them about once a week",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "doctor": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 168,
+  "skill": "Doctor",
+  "name": "Wolfkin logging-camp healer thrall",
+  "body": "an adult voluptuous build: a heavy full bust, a narrow waist, wide round hips, full thighs, a bushy dark-brown wolf tail, warm brown skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long thick wavy dark-brown hair, warm brown skin, half-lidded amber eyes with long lashes, full lips, a beauty mark on her chin, dark-brown wolf ears, a mature face, high cheekbones, a firm jaw",
+  "details": "a string of rose-pink glass beads round one ankle, kept from her old life",
+  "clothes": "a short wrap top of faded undyed linen wrapped snug over the bust and tied under it, a short ragged wrap skirt over snug shorts to mid-thigh, her midriff and legs bare, bare feet; restraints: a thin hammered iron ring collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "gear": "a small clay jar of liniment",
+  "colors": [
+   "undyed linen",
+   "ash",
+   "rose pink"
+  ],
+  "personality": "warm, flirtatious, bold",
+  "expression": "a warm, knowing wink",
+  "persona": "Charmer",
+  "temperament": "Charmer",
+  "weight": "light",
+  "splash": "sauntering forward with a sway of the hips, rubbing a dab of liniment between her palms, the small clay jar tucked against her hip, the thick dark hair swinging, the bushy tail curling, a warm knowing wink at the viewer",
+  "faces": {
+   "neutral": "a sly, warm little smile, the amber eyes half lidded",
+   "happy": "a playful wink and a grin",
+   "serious": "a sulky frown, the brows lowered",
+   "shocked": "a hand to the mouth, the cheeks pink, the dark-brown wolf ears shot up"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the clay jar of liniment in her left hand, stirring it with two fingers, a sly smile to the right, the wolf ears up, the tail behind her",
+   "windup": "feet apart, the clay jar drawn back beside her right shoulder, a wink, the wolf ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a flick of the clay jar to the right, a splash of minty green liniment flying out to full reach",
+   "hurt": "staggered back a step, the feet apart, the jar clutched to her chest, a wince, the wolf ears flattened, the skirt torn at the hem, the wrap top frayed at its tie, the wrap top and shorts stay on and whole",
+   "victory": "feet crossed at the ankles, blowing on her fingertips shining with liniment, a playful wink and a grin, the wolf ears up, the tail behind her",
+   "serious": "feet apart, the jar held up before her and sniffed, a sulky frown to the right, the wolf ears up, the tail behind her",
+   "leisure": "feet apart, rubbing a dab of liniment into her own shoulder with a satisfied sigh, the jar in her other hand, the wolf ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the jar in her lap, the bushy tail curled round her knees, the wolf ears up",
+    "a": "rubbing liniment into her ankle",
+    "b": "a lazy smile, eyes half shut"
+   },
+   "work": {
+    "trade": "Doctor",
+    "pose": "infirmary, feet apart, stirring a fresh batch of liniment in the clay jar with one wooden stick, the wolf ears up, the tail behind her",
+    "a": "the wooden stick stirring in the clay jar",
+    "b": "the wooden stick lifted from the clay jar and sniffed, a wink"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small clay jar of liniment in her left hand, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the small clay jar of liniment in her left hand, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/doctor",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long thick wavy dark-brown hair, warm brown skin, half-lidded amber eyes with long lashes, full lips, a beauty mark on her chin, dark-brown wolf ears, a mature face",
+   "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide round hips, full thighs, a bushy dark-brown wolf tail",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "lusty",
+   "before": "set bones and mixed liniments for a logging camp's woodcutters and teased every one she patched up",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "alchemy": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 172,
+  "skill": "Alchemy",
+  "name": "Wolfkin poisoner thrall",
+  "body": "an adult slender build: long legs, a slim waist, a modest bust, long elegant fingers, a sleek black wolf tail, very pale skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long straight ink-black hair parted in the middle, very pale skin, cold pale-green eyes, a thin calm smile, sharp cheekbones, black wolf ears with grey tips, a mature face",
+  "details": "an acid-green glass ring on one finger, kept from her old life",
+  "clothes": "a faded charcoal-grey linen shirt wrapped close with long sleeves, belted snug with a knotted cloth, snug breeches, bare feet; restraints: a rough rawhide collar, stitched and tied with cord, worn and stained, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, and iron manacles on both wrists joined by a short chain",
+  "gear": "a small corked vial of dark liquid",
+  "colors": [
+   "charcoal grey",
+   "oatmeal",
+   "acid green"
+  ],
+  "personality": "soft-spoken, cruel, patient",
+  "expression": "a calm, chilling smile",
+  "persona": "Menacing",
+  "temperament": "Menacing",
+  "weight": "middle",
+  "splash": "drifting sideways in a slow gliding step, both chained hands raising the corked vial to her lips as if to kiss it, the ink-black hair falling forward, the sleek tail flicking slowly, a calm chilling smile at the viewer",
+  "faces": {
+   "neutral": "a calm, cold, watchful face, the pale-green eyes unblinking",
+   "happy": "a slow smile that never reaches the eyes",
+   "serious": "a cold, flat, murderous stare",
+   "shocked": "a brief start: the pale-green eyes slightly widened, the thin mouth still calm"
+  },
+  "sheet": {
+   "idle": "feet apart, the small vial swirled slowly in both chained hands at her chest, the black wolf ears forward, a calm chilling smile to the right, the tail behind her",
+   "windup": "feet apart, both chained hands drawing the vial back beside her right shoulder, the cork thumbed loose, the eyes cold, the wolf ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, both chained hands flinging the vial to the right, a hissing cloud of dark violet fumes bursting out at full reach",
+   "hurt": "staggered back a step, the feet apart, both chained hands clutching the vial to her chest, a hiss through gritted teeth, the wolf ears flattened, the sleeves and hem torn, the breeches torn at one knee, the shirt and breeches stay on and whole",
+   "victory": "feet together, both chained hands holding the vial up to the light, a slow smile that never reaches the eyes, the wolf ears up, the tail behind her",
+   "serious": "feet apart, both chained hands slowly testing the wrist chain, the vial pinched in her fingers, a cold flat stare to the right, the wolf ears up, the tail behind her",
+   "leisure": "feet apart, admiring the acid-green ring on her finger, both chained hands at her chin with the vial pinched in them, a faint cold smile, the wolf ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting sideways with her legs folded under her, both chained hands in her lap round the vial, the sleek tail curled, the wolf ears up",
+    "a": "watching to the right, unblinking",
+    "b": "a slow cold smile, eyes shut"
+   },
+   "work": {
+    "trade": "Alchemy",
+    "pose": "alchemy lab, feet apart, letting the dark liquid drip from the corked vial into one small flask drop by drop, both chained hands close, the wolf ears up, the tail behind her",
+    "a": "one dark drop falling from the vial into the small flask",
+    "b": "the small flask swirled with a faint violet glow, a cold smile"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small corked vial held at her chest in both chained hands, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the small corked vial held at her chest in both chained hands, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-woman/alchemy",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long straight ink-black hair parted in the middle, very pale skin, cold pale-green eyes, a thin calm smile, sharp cheekbones, black wolf ears with grey tips, a mature face",
+   "body_note": "a slender build: long legs, a slim waist, a modest bust, long elegant fingers, a sleek black wolf tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "sadist",
+   "before": "brewed poisons for the city guilds and enjoyed watching her clients' rivals fail",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ }
+}
