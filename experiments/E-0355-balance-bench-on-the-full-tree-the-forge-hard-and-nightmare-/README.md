@@ -6,7 +6,7 @@ status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: With the Forge, the War Room upgrades, the one-try nightmare, the manpower limits and nine equally common races on main, where do the balance lines stand, is the manpower base of 6 and 0.5 a rung right for both playstyles, and what do the Forge and the late game need?
 verdict: The hard manpower limit at 6 + 0.5 a rung freezes the opening at 6 mercs for a median 13 weeks and traps slow seeds (8-15 rungs by week 60); at 8 + 0.4 rooms wall the opening and the limit becomes a mid-game pacing wall (the soft cap D-0839 is built apart, so the number is a recommendation). Habits fixed the unbuilt Forge, the unhandled thralls and the late idle gold (41% to 22%); hard 2.8 and Materials 20 put both in their windows; the Forger at skill level 0 and a thrall company short of masters are the next habits
-decisions: []             # proposed to the coordinator (no records written here): see Verdict
+decisions: [D-0846, D-0847]
 commit: code/balance-2026-11-16d (from main 5279d61c3; round 2 ran on e26940eeb; merged main c0a363f0d)
 ---
 
