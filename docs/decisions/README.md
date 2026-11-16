@@ -717,6 +717,8 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0838](D-0838-unit-art-a-third-of-the-bara-musclegut-and-bear-men-carry-th.md) | unit art: a third of the bara, musclegut and bear men carry the large bulge, not half | accepted | designer | 2026-11-16 |
 | [D-0839](D-0839-the-manpower-limit-is-a-soft-cap-with-a-heavy-penalty.md) | The manpower limit is a soft cap, as in Stellaris; going over it carries a heavy penalty | accepted | designer | 2026-11-16 |
 | [D-0840](D-0840-over-the-manpower-limit-morale-supports-fewer-levels.md) | Over the manpower limit, everyone's Morale (Terror) supports fewer levels; not a Prestige penalty | accepted | claude | 2026-11-16 |
-| [D-0841](D-0841-one-thrall-master-and-four-thralls-count-as-four-mercs.md) | One Thrall master and four thralls count as four mercs of manpower; the thrall's 0.75 already gives that | accepted | designer | 2026-11-16 |
+| [D-0841](D-0841-one-thrall-master-and-four-thralls-count-as-four-mercs.md) | One Thrall master and four thralls count as four mercs of manpower; the thrall's 0.75 already gives that | superseded → D-0843 | designer | 2026-11-16 |
 | [D-0842](D-0842-every-job-is-labelled-with-who-can-take-it.md) | Every Job is labelled with who can take it: mercs or thralls, mercs only, thralls only | accepted | designer | 2026-11-16 |
+| [D-0843](D-0843-a-thrall-counts-half-a-merc-of-manpower.md) | A thrall counts half a merc of manpower: one Thrall master and four thralls take three mercs' worth | accepted | designer | 2026-11-16 |
+| [D-0844](D-0844-a-jobs-who-label-is-icons-as-relics-use.md) | A Job's who-label is icons, as relics use | accepted | designer | 2026-11-16 |
 <!-- index:end -->
