@@ -2137,7 +2137,7 @@
   },
   {
    "building": "Laboratory",
-   "skill": "Magic (D-0574: the one Magic building)",
+   "skill": "Magic (the one Magic building)",
    "goods": [
     {
      "name": "lightning essence",
@@ -3008,7 +3008,7 @@
   },
   {
    "name": "Workshops",
-   "note": "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The two magic workshops come around tier 4 in the research order and are thin on purpose, no toggles (D-0574): the Laboratory (any Magic merc) makes the four element essences, lightning first and the other three as recipe upgrades, plus strong fertilizer; the Shrine (any Spirit merc) makes spirit essence."
+   "note": "Unlimited Job slots. Each starts with one good; every other good is a recipe upgrade. Tools are the general productivity sink. The two magic workshops come around tier 4 in the research order and are thin on purpose, no toggles: the Laboratory (any Magic merc) makes the four element essences, lightning first and the other three as recipe upgrades, plus strong fertilizer; the Shrine (any Spirit merc) makes spirit essence."
   },
   {
    "name": "Morale",
@@ -3016,11 +3016,11 @@
   },
   {
    "name": "Captives",
-   "note": "The thralls' dreads (D-0299) and housing (D-0428: the shipped captive is the thrall). Each dread has one core building at tier 1 and is double a merc need; thralls come around tier 2."
+   "note": "The thralls' dreads and housing (the shipped captive is the thrall). Each dread has one core building at tier 1 and is double a merc need; thralls come around tier 2."
   },
   {
    "name": "Quest and other",
-   "note": "Each building has one effectiveness number (the balancer's math). Here effectiveness raises quality, never counts or prices. Until v5 is done, every upgrade besides the listed ones only raises effectiveness (KISS). Tickets: quests.md; the forge: forge.md (D-0427)."
+   "note": "Each building has one effectiveness number (the balancer's math). Here effectiveness raises quality, never counts or prices. Until v5 is done, every upgrade besides the listed ones only raises effectiveness (KISS). Tickets: quests.md; the forge: forge.md."
   }
  ],
  "buildings": [
@@ -3111,7 +3111,7 @@
      ]
     }
    ],
-   "prestigeBonus": "average Craftsmanship of the relics in the thralls' cells (D-0427, D-0428)",
+   "prestigeBonus": "average Craftsmanship of the relics in the thralls' cells",
    "note": ""
   },
   {
@@ -3201,7 +3201,7 @@
      ]
     }
    ],
-   "prestigeBonus": "average Craftsmanship of the relics the mercs have equipped (D-0427)",
+   "prestigeBonus": "average Craftsmanship of the relics the mercs have equipped",
    "note": ""
   },
   {
@@ -3931,7 +3931,7 @@
    ],
    "base": {
     "goods": [],
-    "text": "The relic forge is the Smithy's tier-1 upgrade Relic forge (D-0799): it turns a Material into a relic for gold, instantly and with no worker; pick the Type, optionally a Skill quality (D-0427). Metalwork unlocks around tier 3."
+    "text": "The relic forge is the Smithy's tier-1 upgrade Relic forge: it turns a Material into a relic for gold, instantly and with no worker; pick the Type, optionally a Skill quality. Metalwork unlocks around tier 3."
    },
    "upgrades": [
     {
@@ -4685,7 +4685,7 @@
     "goods": [
      "herbs"
     ],
-    "text": "Medicine from tier 1 · The Doctor serves Medicine; the Patient beds are a tier-1 upgrade (D-0799): a bed heals one injury a week for its treatment fee (D-0671)."
+    "text": "Medicine from tier 1 · The Doctor serves Medicine; the Patient beds are a tier-1 upgrade: a bed heals one injury a week for its treatment fee."
    },
    "upgrades": [
     {
@@ -5243,7 +5243,7 @@
    ],
    "base": {
     "goods": [],
-    "text": "Trainer slots with attached student places (D-0405): each staffed Trainer opens one student place; the student learns a skill they hold, up to the trainer's own BASE level in it. The trainer's output sets the pace; the trainer's week is teaching and the student's home Job idles."
+    "text": "Trainer slots with attached student places: each staffed Trainer opens one student place; the student learns a skill they hold, up to the trainer's own BASE level in it. The trainer's output sets the pace; the trainer's week is teaching and the student's home Job idles."
    },
    "upgrades": [
     {
@@ -5349,7 +5349,7 @@
    ],
    "base": {
     "goods": [],
-    "text": "Buy recruit, captive and material Unknowns, and goods at a markup (D-0305, D-0427). Output raises the quality of wares, never a discount. Selling relics, thralls and Materials always works."
+    "text": "Buy recruit, captive and material Unknowns, and goods at a markup. Output raises the quality of wares, never a discount. Selling relics, thralls and Materials always works."
    },
    "upgrades": [
     {
@@ -5394,11 +5394,11 @@
    ],
    "base": {
     "goods": [],
-    "text": "A board of offers a week (D-0405): Supply (named home stock for gold above its value, below the Market's price), Merc loan (a merc with the named BASE skill, away the whole week, for a fee and skill XP), Relic buyer and Captive buyer (for a fixed price). As built one Supply of tier-1 goods a week; each tier step adds offers, dearer goods and the other kinds (D-0644). The Broker's work points raise what the offers pay (D-0409: research it in the Library tree; every upgrade holds Prestige)."
+    "text": "A board of offers a week: Supply (named home stock for gold above its value, below the Market's price), Merc loan (a merc with the named BASE skill, away the whole week, for a fee and skill XP), Relic buyer and Captive buyer (for a fixed price). As built one Supply of tier-1 goods a week; each tier step adds offers, dearer goods and the other kinds. The Broker's work points raise what the offers pay (research it in the Library tree; every upgrade holds Prestige)."
    },
    "upgrades": [],
    "prestigeBonus": "",
-   "note": "Offers are dealt at the start of a week, with or without a Broker (D-0508); the Broker raises the pay."
+   "note": "Offers are dealt at the start of a week, with or without a Broker; the Broker raises the pay."
   }
  ]
 }

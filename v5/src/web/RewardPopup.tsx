@@ -4,7 +4,7 @@
 // frame, a bigger burst. It closes on its button, the backdrop, Escape or Enter (the kit's overlay core: focus trap, focus return).
 // Display only: the caller decides when it opens and what it says. prefers-reduced-motion: no rays turning, no burst.
 
-import { useEffect, useRef, type ReactNode } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react';
 import { portal, useOverlay } from './kit';
 import { sfx, type Sfx } from './sound';
 import './reward-popup.css';
@@ -21,12 +21,32 @@ export interface RewardPopupProps {
   onButton?: () => void;       // the button's own press (a Go to a screen; default: onClose); the backdrop, Escape and Enter still only close
   loud?: boolean;              // a big prize: gold frame, bigger burst
   wide?: boolean;              // room for several cards side by side
+  compact?: boolean;           // a notice: a small picture beside the title, no rays, wider lines, so its words fit without scrolling
   sound?: Sfx;                 // an existing cue played as it opens
   testid?: string;
 }
 
-export function RewardPopup({ open, onClose, title, art, headline, lines, children, button = 'Nice!', onButton, loud, wide, sound, testid }: RewardPopupProps) {
+/** Whether a scroll box still has words below its fold (a short screen): the popup then shows its "More below" hint. */
+function useMoreBelow(open: boolean) {
+  const ref = useRef<HTMLDivElement>(null), [more, setMore] = useState(false);
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!open || !el) return;
+    const check = (): void => setMore(el.scrollTop + el.clientHeight < el.scrollHeight - 4);
+    check();
+    el.addEventListener('scroll', check, { passive: true });
+    const ro = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(check);
+    ro?.observe(el);
+    for (const c of Array.from(el.children)) ro?.observe(c);
+    window.addEventListener('resize', check);
+    return () => { el.removeEventListener('scroll', check); ro?.disconnect(); window.removeEventListener('resize', check); };
+  }, [open]);
+  return { ref, more };
+}
+
+export function RewardPopup({ open, onClose, title, art, headline, lines, children, button = 'Nice!', onButton, loud, wide, compact, sound, testid }: RewardPopupProps) {
   const box = useRef<HTMLDivElement>(null);
+  const { ref: scroll, more } = useMoreBelow(open);
   useOverlay(open, onClose, box, true);
   useEffect(() => { if (open && sound) sfx(sound); }, [open, sound]);
   if (!open) return null;
@@ -34,11 +54,11 @@ export function RewardPopup({ open, onClose, title, art, headline, lines, childr
   return portal(
     <div className="k-layer k-modal-layer rwp-layer">
       <div className="k-backdrop rwp-backdrop" onClick={onClose} aria-hidden="true" />
-      <div ref={box} className={`rwp on-dark${loud ? ' loud' : ''}${wide ? ' wide' : ''}`} role="dialog" aria-modal="true" aria-label={name} tabIndex={-1} data-testid={testid}
+      <div ref={box} className={`rwp on-dark${loud ? ' loud' : ''}${wide ? ' wide' : ''}${compact ? ' compact' : ''}`} role="dialog" aria-modal="true" aria-label={name} tabIndex={-1} data-testid={testid}
         onKeyDown={e => { if (e.key === 'Enter') { e.preventDefault(); onClose(); } }}>
-        <div className="rwp-scroll">
-          <h2 className="rwp-title">{title}</h2>
-          {art != null && (
+        <div className="rwp-scroll" ref={scroll}>
+          {compact ? <h2 className="rwp-title">{art != null && <span className="rwp-icon" aria-hidden="true">{art}</span>}{title}</h2> : <h2 className="rwp-title">{title}</h2>}
+          {art != null && !compact && (
             <div className="rwp-art">
               <span className="rwp-raybox" aria-hidden="true"><span className="rwp-rays" /></span>
               <span className="rwp-burst" aria-hidden="true" />
@@ -49,6 +69,7 @@ export function RewardPopup({ open, onClose, title, art, headline, lines, childr
           {lines?.filter(l => l != null && l !== false && l !== '').map((l, i) => <p key={i} className="rwp-line">{l}</p>)}
           {children}
         </div>
+        {more && <button type="button" className="rwp-more" data-testid={testid ? `${testid}-more` : undefined} onClick={() => scroll.current?.scrollBy({ top: scroll.current.clientHeight * 0.8, behavior: 'smooth' })}>More below ▾</button>}
         <div className="rwp-foot"><button type="button" className="rwp-btn" data-testid={testid ? `${testid}-ok` : undefined} onClick={onButton ?? onClose}>{button}</button></div>
       </div>
     </div>,

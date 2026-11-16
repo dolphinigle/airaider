@@ -2,7 +2,7 @@
 // the rule, a press the Market's card where that is listed) and the Unknowns fan with Pull all (rvall, or the one rv). The stall: a
 // shelf of ware NodeCards (a good's icon and ×qty, or an Unknown's card back; premium ones in a gold frame), each with its price
 // button (w<n>, wareOffer's price; greyed with the engine's reason in its tip); the goods that need the Trader on a second shelf
-// under one lock banner; the line on how often an Unknown turns up (D-0795, written under the stall); ↻ the weekly restock. The bag: Tabs of what sells now (relics, thralls and captives, Materials, Unknowns),
+// under one lock banner; the line on how often an Unknown turns up (in the work box above the stall); ↻ the weekly restock. The bag: Tabs of what sells now (relics, thralls and captives, Materials, Unknowns),
 // each a tile with its price button (sell<n>); a placed relic shows 📌 and asks to confirm in a Popover. No Market built: a locked
 // shop sign, and the bag still sells. Goods never sell. In winter a ❄ Chip in the head says food costs more (the CLI's winter line).
 
@@ -10,7 +10,7 @@ import { useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Merc, Ticket, Ware } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import { P, TYPE_GLYPH, awayIds, placeTier, choices, isHalt, marketMult, merchantStall, projectDims, slotName, ticketNo, unitStar, unplacePreview } from '../../engine/index';
-import { marketTicketText, traderAtWork, wareOffer } from '../../engine/roster';
+import { traderAtWork, wareOffer } from '../../engine/roster';
 import { KIND_ICON, buildingImg, cap, findChoice, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TypeIcon } from '../TypeIcon';
@@ -53,7 +53,7 @@ function TraderSlot({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send })
   );
   const lines: TipLines = [
     job?.name ?? 'Trader', m ? `${m.name}${away ? ', away on the quest' : ''}` : 'empty', `🤝 ${job?.skill ?? 'Negotiation'}`,
-    'A Trader at work opens the full goods stall; Strangers turn up rarely, more often with a Trader (D-0795); their work raises the quality, never the price.', open ? 'Tap to open the Market' : null,
+    'A Trader at work opens the full goods stall; Strangers turn up rarely, more often with a Trader; their work raises the quality, never the price.', open ? 'Tap to open the Market' : null,
   ];
   return (
     <span className="mk-trader" data-testid="market-trader">
@@ -95,7 +95,7 @@ function WareCard({ s, w, c, send }: { s: GameState; w: Ware; c: Choice | undefi
       <NodeCard size="sm" state={state} testid={`ware-${w.kind}`} tip={w.premium ? [...lines, 'Premium'] : lines}
         icon={t ? <TicketBack t={t} /> : <GoodIcon good={w.good ?? ''} />}
         badge={w.premium && !w.sold ? { kind: 'new', tip: ['Premium', 'a better star than the plain wares'] } : undefined}
-        title={t ? <LeanChips leans={t.leans} material={t.kind === 'material'} /> : <span className="mk-qty">×{num(o.qty)}</span>}
+        title={t ? <><span className="mk-wname" data-testid="ware-name">{cap(t.kind)} Unknown</span><LeanChips leans={t.leans} material={t.kind === 'material'} /></> : <><span className="mk-wname" data-testid="ware-name">{cap(w.good ?? '')}</span><span className="mk-qty">×{num(o.qty)}</span></>}
         effect={w.sold ? undefined : <ChoiceBtn c={c} send={send} kind={`small${c ? ' go' : ''}`} why={o.why ?? 'Not now'}>🪙{o.price}</ChoiceBtn>} />
     </span>
   );
@@ -116,7 +116,6 @@ function Stall({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
           <div className="mk-shelf dim">{locked.map(card)}</div>
         </>}
       </> : <p className="st-empty">🛒 Empty until the week turns</p>}
-      <p className="note" data-testid="market-odds">❓ {marketTicketText()}</p>
     </Panel>
   );
 }
