@@ -607,5 +607,89 @@
    "total_tokens": 1344
   },
   "cost": 0.01769
+ },
+ {
+  "at": "2026-11-16T09:00:52.386Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-L",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 894,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 894
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1333
+  },
+  "cost": 0.01764
+ },
+ {
+  "at": "2026-11-16T09:00:53.634Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-N",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 878,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 878
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1317
+  },
+  "cost": 0.01756
+ },
+ {
+  "at": "2026-11-16T09:00:54.720Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-VL1",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 904,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 904
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1343
+  },
+  "cost": 0.01769
+ },
+ {
+  "at": "2026-11-16T09:00:55.963Z",
+  "run": "bulge",
+  "tag": "splash-northerner-man/bulge-VL2",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 909,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 909
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1348
+  },
+  "cost": 0.01772
  }
 ]
