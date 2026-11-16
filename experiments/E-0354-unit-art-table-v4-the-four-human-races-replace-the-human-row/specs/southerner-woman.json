@@ -1316,7 +1316,7 @@
   },
   "poses": {
    "splash": "a pitcher's wind-up on one bare foot, the other knee raised high, one knobbed throwing club drawn back behind her head, the free arm pointing ahead, a huge beaming smile at the viewer",
-   "idle": "feet apart on her bare toes, rolling her right shoulder in a warm-up, one knobbed club hanging from that hand by her thigh, her left hand rubbing the shoulder, grinning to the right",
+   "idle": "feet apart on her bare toes, one knobbed club held up beside her ear ready to throw, the other hand on the club belt at her hip, a loud grin to the right",
    "windup": "side-on with her bare feet apart, one throwing club drawn back beside her right ear, the free arm pointing ahead at the right",
    "attack": "a sidearm skimming throw to the right, one knobbed club spinning out level end over end and ending inside the box, the throwing arm at full reach, the back heel kicked up",
    "hurt": "knocked back onto one bare heel, one club clutched before her, wincing, the flower lei in her bun torn apart with its petals scattering and the shark-tooth anklet snapped, the top, the skirt and the shorts whole",
@@ -1468,7 +1468,7 @@
    "shocked": "indignant: the smirk dropped, one brow shot up, a 'what?!' mouth, a boomerang bonking her on the head with a cartoon bump"
   },
   "poses": {
-   "splash": "squatting low on her heels with her knees wide, forearms on her knees, one boomerang hanging loose from each hand, head tilted, a cool cocky smirk at the viewer",
+   "splash": "standing with her arms folded and her sandal boots apart, one boomerang tucked under her arm, the other boomerang curving back toward her in a wide arc round her without a glance, a cool cocky smirk at the viewer",
    "idle": "feet apart with her weight on one leg, one boomerang held at her hip in her right hand, the other in its belt loop, a cocky look to the right",
    "windup": "side-on with her feet apart, one boomerang drawn back beside her right ear, the other in its belt loop",
    "attack": "a whipping sidearm throw to the right, one boomerang spinning out in a flat curving arc and ending inside the box, the throwing arm at full reach, the other boomerang in her left hand",
@@ -1490,8 +1490,7 @@
   },
   "_kit": [
    "boomerang"
-  ],
-  "posture": "crouching"
+  ]
  },
  "fire-magic": {
   "name": "Island beach-bar fire-witch",
@@ -1698,7 +1697,7 @@
    "shocked": "indignant: the smug smirk cracked, the eyes narrowed to slits, a tiny storm cloud rumbling over her head"
   },
   "poses": {
-   "splash": "hip cocked on one sandalled foot, one hand held out palm-up toward the viewer for her fee, the crackling forked staff upright in the other, sand and sparks swirling round her ankles, a smug half-lidded smirk",
+   "splash": "hip cocked with her sandals apart, the crackling forked staff upright in one hand, a small spinning thundercloud over her other raised palm raining sparks round her, sand swirling at her ankles, a smug half-lidded smirk at the viewer",
    "idle": "feet apart with one hip cocked, the forked staff upright at her side crackling, her free hand idly flicking sparks off her fingernails, a smug look to the right",
    "windup": "feet set apart, the forked staff held upright before her with sand swirling up round it, her free hand drawn back beside her cheek, crackling",
    "attack": "the forked staff swung out to the right, a spinning funnel of sand shot through with lightning sweeping out level across the box and ending inside it",
@@ -1850,7 +1849,7 @@
    "shocked": "frozen: the lazy smile unmoved, the half-closed eyes opening a slow fraction, a cork popping loose beside her ear with a puff of wind blowing her hair straight back"
   },
   "poses": {
-   "splash": "sitting with her legs stretched out and crossed at the ankles, leaning back on one hand, pulling the cork from one calabash gourd with her teeth, a breeze tossing her hair, a lazy smile at the viewer",
+   "splash": "bare feet apart, the cord of four corked calabash gourds held out at arm's length for someone else to carry, one gourd uncorked with a little whirlwind spilling out, her other hand on her hip, a drowsy smile",
    "idle": "bare feet apart in a slouch, the four calabash gourds hanging from the cord at her hip, one hand resting on a cork, a little breeze stirring her hair, a lazy smile to the right",
    "windup": "bare feet apart, one calabash gourd held out before her chest with its cork pinched between two fingers, the other gourds swinging at her hip",
    "attack": "one calabash gourd thrust out to the right with its cork popped, a roaring gale of wind, sea spray, embers and pebbles bursting out at full reach and ending inside the box, the other gourds at her hip",
@@ -1872,8 +1871,7 @@
   },
   "_kit": [
    "gourd"
-  ],
-  "posture": "sitting"
+  ]
  },
  "blood-magic": {
   "_sheet": {
@@ -2997,7 +2995,7 @@
   },
   "poses": {
    "splash": "standing tall with her slippers together, one hand sweeping down her side to present the long unbroken print panel of her own sheath, the carved print block held up face-out in her other hand, the bolt of printed cotton propped on her hip, one brow raised in a teasing dare at the viewer",
-   "idle": "feet together in her slippers, the bolt of printed cotton propped on her left hip, the carved print block tossed lightly on her right palm, a cool teasing look to the right",
+   "idle": "feet apart in her slippers, the bolt of printed cotton propped on her left hip, the carved print block held up face-out in her right hand as she checks it for smudges, a cool teasing look to the right",
    "windup": "feet apart, the bolt under her left arm, the carved print block drawn back beside her cheek in her right hand, its face wet with red dye",
    "attack": "a sidearm fling to the right, the carved print block spinning out level and stamping a trail of red dye flowers across the air to the far end of the box, the bolt under her arm",
    "hurt": "knocked back onto one heel, the bolt of cotton hugged to her and the print block raised, wincing, one cap sleeve ripped and a trouser leg torn at the knee, the qipao whole",
@@ -3454,7 +3452,7 @@
    "shocked": "frozen: the eyes huge behind the raised magnifying glass, a paper tag stuck to her own forehead"
   },
   "poses": {
-   "splash": "boots planted apart, holding the brass magnifying glass up to one big eye toward the viewer, a paper tag dangling from her other fingers as if about to tie it on them, a delighted intent squint",
+   "splash": "one boot forward, writing on one paper tag held flat against the satchel at her hip with the pencil, glancing up mid-word to size up the viewer, the brass magnifying glass swinging on its chain, a delighted intent smile",
    "idle": "boots apart, the bundle of paper tags in her left hand, the brass magnifying glass in her right at chest height, an intent squint to the right",
    "windup": "boots set apart, the brass magnifying glass swung in a tight loop beside her head on its chain, the paper tags in her left hand",
    "attack": "the brass magnifying glass slung out to the right on its full chain like a slingstone, cracking at full reach in a bright brass flash inside the box, the paper tags in her other hand",
@@ -3530,7 +3528,7 @@
    "shocked": "cartoonish: the eyes turned to two glowing gold rings, the mouth a wobbly squiggle, a curl of forge smoke over her coiled hair"
   },
   "poses": {
-   "splash": "poised on one bare foot with the other tucked behind her calf, the glowing gold bangle held up to the light in the fine tongs, the small hammer tapping her lips, a fierce narrow-eyed look at the viewer",
+   "splash": "sitting cross-legged on the ground, hunched over the glowing gold bangle held up close in the fine tongs, tapping it with the small hammer, her eyes lifted to the viewer as if interrupted, a fierce narrow-eyed look",
    "idle": "feet apart, the small jeweller's hammer in her right fist, the glowing gold bangle in the fine tongs in her left at chest height, her narrow eyes on the bangle",
    "windup": "feet apart, the small jeweller's hammer drawn back beside her ear, the glowing gold bangle held out in the tongs before her chest",
    "attack": "a sharp sidearm flick to the right, the glowing gold bangle flung spinning from the tongs like a burning ring and bursting into sparks at the far end of the box, the small hammer in her other fist",
@@ -3553,7 +3551,8 @@
   "_kit": [
    "hammer",
    "bangle"
-  ]
+  ],
+  "posture": "sitting"
  },
  "roguery": {
   "_sheet": {
@@ -3683,7 +3682,7 @@
    "shocked": "cartoonish: a white feather stuck to her nose, the eyes crossed looking at it, the mouth agape"
   },
   "poses": {
-   "splash": "spinning round on one bare foot with her arms out, happily unaware, the goose-sized frigatebird behind her snatching a fish from the basket on her hip, a dreamy happy smile at the viewer",
+   "splash": "standing barefoot with the goose-sized frigatebird on her raised perch-glove, offering it one fish with her other hand while its beak sneaks into the basket on her hip for another, a dreamy happy smile at the viewer",
    "idle": "bare feet apart, the goose-sized frigatebird perched on her gloved left forearm, the basket of fish on her right hip, a dreamy smile to the right",
    "windup": "bare feet apart, her gloved arm drawn back beside her head, the frigatebird crouched on it ready to launch, the basket of fish at her hip",
    "attack": "her gloved arm flung out to the right, the frigatebird diving out level at full reach with its long hooked beak striking, ending inside the box, the basket of fish at her hip",
@@ -3836,7 +3835,7 @@
    "shocked": "cartoonish: blue and yellow spots popping out on her cheeks like the frog's, the eyes two dots, a squiggle mouth"
   },
   "poses": {
-   "splash": "standing on one bare foot with the other heel lifted, the little glowing frog held up on her fingertip beside her face, the blowpipe-flask held out in her other hand, a sweet wicked smile at the viewer",
+   "splash": "standing with her feet apart and one hip out, the blowpipe-flask raised to her lips puffing one tiny glowing dart out across the panel, the little glowing frog perched on her shoulder, laughing sweetly at the viewer",
    "idle": "bare feet apart, the blowpipe-flask held upright in her right hand, the little glowing frog sitting on her left palm, a sweet wicked smile to the right",
    "windup": "bare feet apart, the blowpipe-flask raised to her lips with her cheeks filling, the glowing frog back in its gourd at her belt",
    "attack": "the blowpipe-flask at her lips, one tiny glowing dart puffed out level to the right trailing sparkly pink mist and ending inside the box, the frog's gourd at her belt",

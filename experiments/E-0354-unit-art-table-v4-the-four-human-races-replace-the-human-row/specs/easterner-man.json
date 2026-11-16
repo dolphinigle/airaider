@@ -875,7 +875,7 @@
    "shocked": "cartoonish: a sunflower seed shooting out of his mouth, the eyes two tiny dots, the thin moustache sprung straight out"
   },
   "poses": {
-   "splash": "crouched on his heels with his knees wide, both butterfly swords hanging loose from his wrists over his knees, spitting one sunflower seed shell to the side, a sly grin at the viewer",
+   "splash": "slouched on one hip with his feet apart, one butterfly sword twirling round his finger by its knuckle guard, the other hanging loose in his other hand, spitting a sunflower seed shell aside, a sly grin at the viewer",
    "idle": "light on his feet with his knees soft, both butterfly swords held reverse-grip along his forearms at his hips, chewing, a sly smirk to the right",
    "windup": "feet apart and knees bent, his torso coiled to the left, both butterfly swords drawn in and crossed before his chest",
    "attack": "a whirling double slash to the right, spinning in on his front foot, both butterfly swords slicing out at full reach, a spray of seed shells trailing behind",
@@ -897,8 +897,7 @@
   },
   "_kit": [
    "butterfly sword"
-  ],
-  "posture": "crouching"
+  ]
  },
  "single-weapon": {
   "_sheet": {
@@ -1798,7 +1797,7 @@
    "idle": "up on the balls of his feet in a runner's lean toward the right, the ribboned staff held low and slanted back in his right hand, his left arm cocked at his side, crackling, an eager grin",
    "windup": "feet apart with his knees bent like a sprinter's, the ribboned staff drawn back across his body, violet lightning coiling up his arm",
    "attack": "a lightning dash to the right, his body a violet blur from the left, the ribboned staff thrust out at full reach with a jagged bolt racing just ahead of its tip",
-   "hurt": "jolted back on one heel, the ribboned staff hugged to his chest, a yelp, the cropped jacket torn open at the collar and chest, the trouser legs ripped, smoke curling off him",
+   "hurt": "jolted back on one heel with his hair standing on end, the ribboned staff flung out wide in one hand, a yelp, the cropped jacket torn open at the collar and chest, the trouser legs ripped, smoke curling off him",
    "victory": "hopping on one foot, the ribboned staff upright in one hand, the other fist pumped at chest height, crackling with sparks",
    "serious": "crouched in a sprinter's start on one knee, the fingertips of one hand on the ground, the ribboned staff gripped upright in the other, lightning crackling down his legs, eyes locked right",
    "leisure": "bouncing in place on one foot, the ribboned staff leaning against his arm, kicking one feathered shuttlecock up off the inside of his other foot",
@@ -1871,7 +1870,7 @@
    "shocked": "frozen: the sneer stuck in place, the pale face drained paler, one single dramatic tear"
   },
   "poses": {
-   "splash": "kneeling on his heels with his back straight, the open scroll of death poems across his knees, the brush poised over it dripping black shadow, eyes raised to the viewer with a contemptuous sneer",
+   "splash": "swooning back on one heel, one hand pressed to his brow, the brush in the other trailing a long black shadow stroke to the ground, the scroll of death poems under his arm, sneering at the viewer through his fingers",
    "idle": "feet together, the scroll of death poems rolled shut in his left hand at his chest, the brush in his right hand dripping black ink-shadow, a sullen sneer to the right",
    "windup": "feet apart, the scroll held open in his left hand, the brush drawn back beside his cheek, shadow welling up from the page",
    "attack": "standing on the left, the scroll whipped open to the right, its written lines tearing off the page as a volley of black shadow characters flying out to full reach",
@@ -1893,8 +1892,7 @@
   },
   "_kit": [
    "scroll"
-  ],
-  "posture": "kneeling"
+  ]
  },
  "elemental-magic": {
   "_sheet": {
@@ -2101,7 +2099,7 @@
    "shocked": "flustered: the face pink, both hands clapped over his ears, the eyes squeezed shut"
   },
   "poses": {
-   "splash": "a light spin on the toes of one foot, the bamboo rod held out at arm's length with its three glass wind chimes ringing, pale crescent ripples of wind curling round him, a soft smile at the viewer",
+   "splash": "standing with his geta together and his head tilted to listen, the bamboo rod of three glass wind chimes held up beside his ear, pale crescent ripples of wind curling round him, a soft dreamy smile at the viewer",
    "idle": "standing with his feet apart, the bamboo rod of glass wind chimes held upright in his left hand with the chimes swaying beside his head, his right hand cupped behind his ear, a soft smile to the right",
    "windup": "feet apart, the bamboo rod of wind chimes drawn back beside his shoulder, his right hand lifted to flick the chimes, a breeze gathering round them",
    "attack": "standing on the left, the glass wind chimes flicked hard on their bamboo rod, a row of thin pale crescent blades of wind slicing out to the right to full reach",
@@ -2177,7 +2175,7 @@
    "shocked": "cartoonish: his glow flaring so bright the face washes white but for two black dot eyes, the petal behind his ear wilting"
   },
   "poses": {
-   "splash": "a low delinquent squat on the balls of his booted feet, knees wide, forearms on his knees, the open teal coat pooled behind him, one glowing petal between his teeth, his skin glowing faintly, a flirty wink at the viewer",
+   "splash": "leaning back on one heel, the open teal coat swept back by the hand on his hip, the other hand flicking one glowing petal toward the viewer, pixie lights circling him, his skin glowing faintly, a flirty wink",
    "idle": "standing loose with his weight on one hip, one thumb hooked in the lapel of his open coat, the other hand loose at his side, his skin glowing faintly, a flirty grin to the right",
    "windup": "feet apart, two fingertips pressed to his lips, his skin glowing brighter, pixie lights swirling up his arm",
    "attack": "standing on the left, a kiss blown off his fingertips to the right, one glowing pink kiss of light flying out and bursting into a dazzling flash of petals at the far end of the box",
@@ -2197,8 +2195,7 @@
     "b": "both arms opened wide on a long held note, petals swirling"
    }
   },
-  "_kit": [],
-  "posture": "crouching"
+  "_kit": []
  },
  "holy": {
   "_sheet": {
@@ -2410,7 +2407,7 @@
    "idle": "feet together, the lacquered box held closed against his chest in his left arm, his right hand resting on its lid, a calm fatherly look to the right",
    "windup": "feet apart, the lacquered box held open against his chest in both hands, its name tablets glowing gold and lifting from their rows",
    "attack": "standing on the left, the lacquered box held open toward the right, glowing golden name tablets flying out of it one after another and landing upright in a line to the far end of the box like a fence",
-   "hurt": "knocked back on one heel, the lacquered box hugged to his chest, a pained frown, the hanbok overcoat torn at the sleeves and chest, the gat hat knocked crooked with its bead strap snapped",
+   "hurt": "knocked down onto one knee, the lacquered box held level in both hands so no tablet falls, a pained frown, the hanbok overcoat torn at the sleeves and chest, the gat hat knocked crooked, its bead strap snapped",
    "victory": "standing with his feet together, the lacquered box under one arm, patting its lid gently with a proud, fatherly smile",
    "serious": "standing with his feet together, the lacquered box held open before his chest in both hands, reading one glowing name tablet in it with the eyes lowered, the calm fatherly face gone grave",
    "leisure": "sitting on his heels, the lacquered box in his lap, fanning himself slowly with one round paper fan, eyes closed, humming",
@@ -2636,7 +2633,7 @@
    "shocked": "cartoonish: caught out, the eyes two guilty dots, a squiggle grin, one huge sweat drop"
   },
   "poses": {
-   "splash": "sneaking across the panel on tiptoe mid-step with exaggerated stealth, one finger to his lips, the knee-high clay tanuki statue tiptoeing after him in the same pose, a sly crooked smile at the viewer",
+   "splash": "standing with his boots apart and one hand raised in a shrug as if to say it followed him home, the knee-high clay tanuki statue hugging his leg, its straw hat askew, a sly shameless grin at the viewer",
    "idle": "feet apart in a loose slouch, his thumbs hooked in his red sash, the knee-high clay tanuki statue standing at his right boot with its little fists up, a crooked smile to the right",
    "windup": "feet apart and knees bent, one hand pointing to the right, the clay tanuki statue crouched at his feet winding up for a charge",
    "attack": "standing on the left, flicking his hand to the right, the knee-high clay tanuki statue rolling out belly-first like a cannonball to full reach, its straw hat flying",
@@ -3400,7 +3397,7 @@
    "shocked": "frozen: the calm gaze unchanged, one brow lifted a fraction, a single sweat drop sliding down from his helmet"
   },
   "poses": {
-   "splash": "standing calmly with his feet apart, the commander's baton pointed casually out to the side, the small brass turtle-ship figure held up on his other palm, the red-lined cape sweeping, a calm far-sighted gaze at the viewer",
+   "splash": "standing at ease with his feet apart, sipping from one small teacup, the commander's baton and the brass turtle-ship figure held in his other hand, the red-lined cape sweeping, a calm far-sighted gaze at the viewer",
    "idle": "feet apart, the commander's baton held lightly in his right hand at his hip, his left hand resting on the wide red belt, a calm gaze to the right",
    "windup": "feet apart, the brass turtle-ship figure held out on his left palm, the commander's baton lifted beside his cheek",
    "attack": "standing on the left, the commander's baton swept down to point right, a volley of cannon fire booming out from the turtle-ship figure on his palm, the shots streaking to full reach",
@@ -3556,7 +3553,7 @@
    "idle": "feet together, the bronze armillary sphere cradled in the crook of his left arm, his right hand adjusting one of its rings, a superior look to the right",
    "windup": "feet apart, the bronze armillary sphere held out on his left palm with its rings spinning faster, his right hand drawn back by his cheek",
    "attack": "standing on the left, the bronze armillary sphere thrust out to the right, its glowing rings flying off spinning like discs and whirling out to full reach",
-   "hurt": "knocked back on his heels, the armillary sphere hugged to his chest, a haughty grimace, the official robe torn open at the chest, the rank badge hanging loose, the winged cap knocked crooked",
+   "hurt": "knocked back on his heels, the armillary sphere's rings knocked spinning loose round his arm, his other hand pressing the winged cap down, a haughty grimace, the official robe torn open at the chest, the rank badge hanging loose",
    "victory": "standing with his feet together, the armillary sphere under one arm, one finger raised in a correction, chin up, a smug look",
    "serious": "feet planted, arms folded with the bronze armillary sphere tucked in one elbow, chin raised, looking down his nose to the right",
    "leisure": "sitting with his legs stretched out and crossed at the ankle, leaning back on one hand, the armillary sphere in his lap, gazing up at the stars with a smug faint smile",
@@ -3937,7 +3934,7 @@
   },
   "poses": {
    "splash": "jumping back with both feet off the ground, one powder charge just tossed and bursting into a shower of sparks, the smoking mortar bowl hugged under his other arm, a soot-smudged delighted grin at the viewer",
-   "idle": "feet planted wide, the smoking mortar bowl held on his left forearm, one paper powder charge twirled in his right fingers, a delighted grin to the right",
+   "idle": "feet planted wide, the smoking mortar bowl held on his left forearm, his right hand patting the bandolier of paper powder tubes on his chest, a delighted grin to the right",
    "windup": "feet planted wide, one lit paper powder charge drawn back by his ear with its fuse fizzing, the smoking mortar bowl in his left arm",
    "attack": "standing on the left, a big overarm lob to the right, three lit powder charges sailing out and bursting into firecracker blasts along the way, the smoking mortar bowl in his other arm",
    "hurt": "blown back onto his heels in a puff of smoke, the smoking mortar bowl clutched to his chest, a coughing grin, the quilted coat burst open at the chest with brass toggles popping, the bandolier torn",
