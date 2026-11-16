@@ -678,4 +678,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0799](D-0799-features-open-by-an-upgrade-the-player-clicks-the-relic-forg.md) | Features open by an upgrade the player clicks: the relic forge, the Infirmary's beds, the equipped relic slot | accepted | designer | 2026-11-16 |
 | [D-0800](D-0800-one-value-for-every-price-the-cheapest-recipe-toggles-charge.md) | One value for every price, the cheapest recipe, toggles charged on work used; the split basket stays and its tier budgets are retuned | accepted | claude | 2026-11-16 |
 | [D-0801](D-0801-as-built-the-market-s-ticket-the-unlock-upgrades-price-and-t.md) | As built: the Market's ticket, the unlock upgrades' price and the forge notice (readings of D-0795 to D-0799) | accepted | claude | 2026-11-16 |
+| [D-0802](D-0802-the-forge-is-its-own-building-one-worker-one-material-a-reli.md) | The Forge is its own building: one worker, one Material, a relic at the week's end; its output against the Material's need | accepted | designer | 2026-11-16 |
 <!-- index:end -->
