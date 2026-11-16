@@ -50,15 +50,15 @@ describe('D-0721 part 1: the prepared week', () => {
     expect(aiRequests(s).some(r => r.week === s.week + 1)).toBe(false); // its calls dropped with it
     const next = go(s, { t: 'continue' }, { t: 'continue' });
     expect(next.week).toBe(2);
-    expect(next.quest.board).toHaveLength(3);
+    expect(next.quest.board).toHaveLength(2); // D-0804: easy and medium as built
   });
 
   it('the prepared quests\' AI calls are asked at the click and live through the week turn', () => {
     const s = depart(7), p = s.prep!;
     const ids = p.board.map(q => `quest:${q.id}`);
-    expect(aiRequests(s).filter(r => ids.includes(r.id)).map(r => r.week)).toEqual([2, 2, 2]);
+    expect(aiRequests(s).filter(r => ids.includes(r.id)).map(r => r.week)).toEqual([2, 2]);
     const after = go(s, { t: 'goAll' }, { t: 'continue' }, { t: 'continue' });
-    expect(aiRequests(after).filter(r => ids.includes(r.id))).toHaveLength(3); // not answered (AI off): still waiting, now for the shown board
+    expect(aiRequests(after).filter(r => ids.includes(r.id))).toHaveLength(2); // not answered (AI off): still waiting, now for the shown board
   });
 
   it('the AI off: a seed and its commands play the same twice', () => {

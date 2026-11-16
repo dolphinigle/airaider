@@ -66,5 +66,6 @@ export function adoptPrep(s: GameState, p: PrepWeek, ev: GameEvent[]): void {
 /** Read helper (the GUI's wait on leaving the report): the prepared quests' AI calls not answered yet. */
 export const prepPending = (s: GameState): number => {
   const ids = new Set((s.prep?.board ?? []).map(q => q.id));
-  return ids.size ? s.ai.requests.filter(r => r.kind === 'quest' && ids.has(r.ref)).length : 0;
+  // D-0804: a standing nightmare's card was asked the week it was dealt, not for the prepared week: it is not waited on
+  return ids.size ? s.ai.requests.filter(r => r.kind === 'quest' && ids.has(r.ref) && r.week === s.prep!.week).length : 0;
 };

@@ -35,11 +35,11 @@ function staffed(seed = 7): GameState {
 }
 
 describe('loop.md checklist: the week', () => {
-  it('L2, L24: every week\'s board is exactly easy, medium, hard; the phase is always one of the path\'s, with no end', () => {
+  it('L2, L24: every week\'s board is easy, medium, then the hard and the nightmare the War Room has opened; the phase is always one of the path\'s, with no end', () => {
     let s = newGame({ seed: 3 }), guard = 0;
     while (s.week <= 20 && guard++ < 3000) {
       expect(['plan', 'run', 'reward', 'report']).toContain(s.phase);
-      if (s.phase === 'plan' && s.screen.name === 'board') expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard']);
+      if (s.phase === 'plan' && s.screen.name === 'board') expect(s.quest.board.map(q => q.difficulty).join(' ')).toMatch(/^easy medium( hard)?( nightmare)?$/); // D-0804
       const c = autoPick(s, choices(s));
       expect(c, `a choice on ${s.phase}/${s.screen.name} week ${s.week}`).toBeDefined();
       s = step(s, c!.cmd).state;

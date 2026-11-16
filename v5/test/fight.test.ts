@@ -455,7 +455,7 @@ describe('combat.md: foes and battle mods', () => {
     for (const q of boards()) {
       if (q.family === 'Unknown') { if (q.weak) expect(q.resist).not.toBe(q.weak); else expect(q.resist).toBeNull(); }
       else expect({ weak: q.weak, resist: q.resist }).toEqual(FAMILY_TYPES[q.family]);
-      if (q.immune) expect(q.difficulty).toBe('hard');
+      if (q.immune) expect(['hard', 'nightmare']).toContain(q.difficulty); // D-0804: the nightmare is shaped like the hard quest
     }
   });
 

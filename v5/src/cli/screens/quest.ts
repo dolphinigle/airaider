@@ -2,7 +2,7 @@
 
 import type { Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { typeLabel } from '../../engine/data';
-import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView } from '../../engine/index';
+import { P, checkPreview, skillGlyph, goldMult, nextSquadStep, questGold, rareDrops, starText, targetingOpen, ticketShown, traderAtWork, wareOffer, marketTicketText, placeTier, merchantStall, isHalt, projectDims, placeBonus, slotName, unplacePreview, rewardComment, levelNote, traitWants, worldView, lockedPlaces, weeksLeft } from '../../engine/index';
 import { mercLine, unitName, type Render } from './common';
 import { metLines } from './roster';
 import { chipText } from './fight';
@@ -19,10 +19,17 @@ function nodeText(n: QuestNode): string {
   return `${n.skill} check (pass +${n.pass.amount}g / fail ${fail})`;
 }
 
+/** D-0804: a standing nightmare's clock in words: the weeks it has left and what replaces it. */
+export function standsText(s: GameState, q: Quest): string {
+  const n = weeksLeft(s, q) ?? 0;
+  return `${n <= 1 ? 'this is its last week' : `${n} weeks left`}; a win or the end of its weeks brings a new one, a failed try leaves it`;
+}
+
 function questCard(s: GameState, q: Quest, i: number, picked: boolean): string[] {
   const type = q.weak ? ` · weak ${typeLabel(q.weak)}, ${q.immune ? 'IMMUNE' : 'resists'} ${typeLabel(q.resist)}` : ' · no weak/resist';
   const out = [
     `${picked ? '▶' : ' '}Q${i + 1} ${q.difficulty.toUpperCase()} · ${q.title} · Lv ${q.level} ${starText(q.star)} · squad ${q.size} · ${q.family}${type}${q.targeted ? ' · TARGETED' : ''}`,
+    ...(q.stands != null ? [`     STAYS on the board: ${standsText(s, q)}`] : []), // D-0804
     `     ${q.hook} Foes: ${q.foeNames.join(', ')}; boss ${q.bossName}.`,
     `     mods: ${q.mods.join(', ') || 'none'} · gold ${questGold(q)} · budget ${q.budget}`,
     ...(traitWants(q).length ? [`     wants: ${traitWants(q).map(w => `${w.trait} ${w.wants}`).join(' · ')}`] : []), // D-0556 item 7
@@ -55,6 +62,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     const plan = s.quest.plan, sel = s.quest.board.find(q => q.id === plan.quest);
     const wv = worldView(s); // D-0521: the board's world level, the line the GUI's shield chip shows
     const out = [...(wv ? [`🛡 ${wv.line} (the land's threat grows with your Prestige; quests are set to it)`] : []), ...s.quest.board.flatMap((q, i) => questCard(s, q, i, q.id === plan.quest))];
+    for (const l of lockedPlaces(s)) out.push(`  ${l.next ? 'NEXT WEEK' : 'LOCKED'} ${l.title}: ${l.line}`); // D-0804: the places the War Room's upgrades open
     const ms = plan.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean);
     out.push(sel ? `Plan: ${sel.title} · squad ${ms.map((m, i) => `${m.name}${placeMark(m, i === 0)}`).join(', ') || '(empty)'} (${ms.length}/${sel.size}${ms.length > 1 ? ', the first holds the front and takes the hits' : ''}) · gold ×${goldMult(ms).toFixed(2)} (CHA, traits)` : 'Plan: none yet (pick a quest or skip)');
     const step = nextSquadStep(s);

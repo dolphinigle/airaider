@@ -9,7 +9,7 @@
 // in the main checkout, keyed by that commit's v5 tree hash and the args, so an experiment's main baseline is free after its
 // first run: `npm run -s cli -- bench --quick --baseline main --dump raw/base.json > raw/base.txt` (still inside the heavy lock).
 
-import { FOOD_GOODS, P, RATION_GOOD, boostPct, boostTotals, tileTotals, choices, forgeOpen, forgePreview, isHalt, maxHp, medicineOut, newGame, rungsPaid, step, unitStar, xpToNext } from '../engine/index';
+import { FOOD_GOODS, P, RATION_GOOD, boostPct, boostTotals, tileTotals, choices, forgeOpen, forgePreview, isHalt, maxHp, medicineOut, newGame, HARD_NODE, NIGHTMARE_NODE, rungsPaid, step, unitStar, xpToNext } from '../engine/index';
 import type { Difficulty, GameState, TallyKey, WeekLog } from '../engine/types';
 import { BUILDINGS, JOBS } from '../engine/data';
 import { NEED_OF } from '../engine/base';
@@ -110,7 +110,7 @@ interface ForgeSeen { gold: number; level: number; threshold: number; held: numb
 
 /** D-0426 item 4: what a seed found: Unknowns gained by kind and source, the first Material's week, the pens' first week and the
  *  captive Unknowns gained after it, the rare-find moments (`find` events) by where and kind, the relics a Prestige prize paid. */
-interface FindsSeen { tickets: Record<string, Record<string, number>>; firstMaterial: number | null; smithyWeek: number | null; pensWeek: number | null; captivesAfterPens: number; captivesBefore: number; events: Record<string, number>; leans: LeansSeen }
+interface FindsSeen { tickets: Record<string, Record<string, number>>; firstMaterial: number | null; smithyWeek: number | null; hardWeek: number | null; nightmareWeek: number | null; pensWeek: number | null; captivesAfterPens: number; captivesBefore: number; events: Record<string, number>; leans: LeansSeen }
 /** D-0466, D-0464 (X1 bench columns): Unknowns gained and their leans, each rolled lean's strength and whether it applied, and the best skill star of each merc at hire. */
 interface LeansSeen { tickets: number; leans: number; rolls: Record<string, { n: number; hit: number }>; hired: number[] }
 /**
@@ -196,7 +196,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   let woundedGoer = false;
   const units: UnitsSeen = { starUps: 0, gold: 0, to: [], firstWeek: null, starters: s.roster.mercs.map(m => m.id), went: {} }; // D-0468, D-0474 (BT-012)
   const matSeen = new Map<string, number>(); // a Material's id → the week it was first held (BT-010: how long Materials wait for the forge)
-  const finds: FindsSeen = { tickets: {}, firstMaterial: null, smithyWeek: null, pensWeek: null, captivesAfterPens: 0, captivesBefore: 0, events: {}, leans: { tickets: 0, leans: 0, rolls: {}, hired: [] } }, ticketSeen = new Set<string>(), metSeen = new Set<string>();
+  const finds: FindsSeen = { tickets: {}, firstMaterial: null, smithyWeek: null, hardWeek: null, nightmareWeek: null, pensWeek: null, captivesAfterPens: 0, captivesBefore: 0, events: {}, leans: { tickets: 0, leans: 0, rolls: {}, hired: [] } }, ticketSeen = new Set<string>(), metSeen = new Set<string>();
   while (s.history.length < weeks) {
     if (oddsWeek !== s.week && s.phase === 'plan' && s.quest.board.length) {
       odds = boardOdds(s); oddsWeek = s.week; oddsSize = s.quest.board[0]?.size ?? 1;
@@ -222,6 +222,9 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     // D-0426 item 4: every Unknown gained, by kind and source; the rare-find moments
     if (finds.pensWeek == null && r.state.base.buildings["Captives' Yard"]) finds.pensWeek = r.state.week;
     if (finds.smithyWeek == null && forgeOpen(r.state)) finds.smithyWeek = r.state.week; // D-0799: the forge's week (its upgrade bought)
+    const wr = r.state.base.buildings['War Room']?.nodes; // D-0804: the weeks the War Room's board upgrades were bought
+    if (finds.hardWeek == null && (wr?.[HARD_NODE] ?? 0) > 0) finds.hardWeek = r.state.week;
+    if (finds.nightmareWeek == null && (wr?.[NIGHTMARE_NODE] ?? 0) > 0) finds.nightmareWeek = r.state.week;
     for (const t of r.state.roster.tickets) {
       if (ticketSeen.has(t.id)) continue;
       ticketSeen.add(t.id);
@@ -458,7 +461,7 @@ function trackTable(runs: SeedRun[], weeks: number): string {
 /** Quest picks and outcomes by difficulty, all seeds. */
 function questTable(runs: SeedRun[]): string {
   const out: string[] = [];
-  for (const d of ['easy', 'medium', 'hard']) {
+  for (const d of ['easy', 'medium', 'hard', 'nightmare']) {
     const qs = runs.flatMap(r => r.weeks.map(w => w.log.quest).filter(q => q?.difficulty === d));
     const by = (o: string): number => qs.filter(q => q!.outcome === o).length;
     out.push(`${d.padEnd(6)} ${String(qs.length).padStart(4)} taken · win ${pct(by('win') / Math.max(1, qs.length))} · pulled back ${by('retreat')} · wipe ${by('wipe')} · failed check ${by('failed')}`);
@@ -466,13 +469,15 @@ function questTable(runs: SeedRun[]): string {
   // BT-003: what the board offered, by difficulty (the shown odds for the squad a player would send), not only what was taken
   for (const [label, from, to] of [['wk 1-10', 0, 10], ['wk 11-25', 10, 25], ['wk 26-40', 25, 40], ['wk 41-80', 40, 80], ['wk 81+', 80, 400]] as [string, number, number][]) {
     const lines: string[] = [];
-    for (const d of ['easy', 'medium', 'hard'] as Difficulty[]) {
+    for (const d of ['easy', 'medium', 'hard', 'nightmare'] as Difficulty[]) {
       const os = runs.flatMap(r => r.weeks.slice(from, to).map(w => w.odds[d]).filter((o): o is { win: number; downs: number } => !!o)), n = Math.max(1, os.length);
       const share = (lo: number, hi: number): string => pct(os.filter(o => o.win >= lo && o.win < hi).length / n);
       lines.push(`${d} ${r1(os.reduce((a, o) => a + o.win, 0) / n * 100)}% mean (>=90% ${share(0.9, 2)}, 60-90 ${share(0.6, 0.9)}, 30-60 ${share(0.3, 0.6)}, <30 ${share(0, 0.3)}; downs ${r1(os.reduce((a, o) => a + o.downs, 0) / n)})`);
     }
     out.push(`board odds ${label}: ${lines.join(' · ')}`);
   }
+  // D-0804: the week each War Room board upgrade was bought, by seed ('-': never)
+  out.push(`War Room upgrades bought: Hard quests week ${runs.map(r => r.finds.hardWeek ?? '-').join(' ')} · Nightmare quests week ${runs.map(r => r.finds.nightmareWeek ?? '-').join(' ')} (by seed)`);
   const all = runs.reduce((a, r) => a + r.weeks.length, 0), none = runs.reduce((a, r) => a + r.weeks.filter(w => !w.log.quest).length, 0);
   out.push(`no quest ${none} of ${all} weeks (${pct(none / Math.max(1, all))})`);
   const cs = runs.flatMap(r => r.weeks.flatMap(w => w.checks)), ok = runs.reduce((a, r) => a + r.weeks.reduce((b, w) => b + w.passed, 0), 0);

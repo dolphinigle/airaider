@@ -1,11 +1,11 @@
-// engine/quest/board: the weekly board of three quests, the value budget and its drops, War Room board quality and
+// engine/quest/board: the weekly board (easy and medium; the hard and a standing nightmare with the War Room's upgrades, D-0804), the value budget and its drops, War Room board quality and
 // targeting. Design: docs/design/quests.md ("The board", "The quest card", "The value budget", "The War Room", Open details);
 // numbers: balance.md "Quests".
 
 import { P, levelValue, workW } from '../params';
 import { chance, int, pick, shuffle, weighted } from '../rng';
 import { BATTLE_MODS, DAMAGE_TYPES, FAMILIES, FAMILY_TYPES, GOODS, WORK_SKILLS, type BattleMod, type DamageType, type Family, type SkillName } from '../data';
-import type { CheckOutcome, Difficulty, Drop, GameState, Merc, Quest, QuestNode, TargetKind, TicketKind } from '../types';
+import type { CheckOutcome, Difficulty, Drop, GameState, Merc, Quest, QuestNode, Run, TargetKind, TicketKind } from '../types';
 import { newId } from '../util';
 import { questDeal, questFoes, questRequest, questText } from '../text';
 import { power } from '../fight';
@@ -14,7 +14,19 @@ import { activeNodes, buildingOutput, goodValue, nodeEffs, ownGoods, rungsPaid, 
 import { questStamp } from '../events/read';
 import { checkChance } from './run';
 
-export const DIFFS: Difficulty[] = ['easy', 'medium', 'hard'];
+export const DIFFS: Difficulty[] = ['easy', 'medium', 'hard', 'nightmare'];
+/** D-0804: the War Room's two board upgrades (data: docs/production-chains.html, the War Room's card). */
+export const HARD_NODE = 'special:Hard quests';
+export const NIGHTMARE_NODE = 'special:Nightmare quests';
+const warRoomRuns = (s: GameState, id: string): boolean => { const b = s.base.buildings['War Room']; return !!b && (activeNodes(s, b)[id] ?? 0) > 0; };
+/** D-0804: the weekly board holds the hard quest while the Hard quests upgrade is bought and running (D-0801 item 3). */
+export const hardOpen = (s: GameState): boolean => warRoomRuns(s, HARD_NODE);
+/** D-0804: a nightmare quest is dealt while the Nightmare quests upgrade is bought and running. */
+export const nightmareOpen = (s: GameState): boolean => warRoomRuns(s, NIGHTMARE_NODE);
+/** The hard quest's shape (three fights, the Immune roll, the Long quest matchup): the hard and the nightmare (D-0804). */
+export const longQuest = (d: Difficulty): boolean => d === 'hard' || d === 'nightmare';
+/** D-0804: a standing nightmare's weeks left on the board, this one counted (1 = its last week); null for a weekly card. */
+export const weeksLeft = (s: GameState, q: Quest): number | null => (q.stands == null ? null : Math.max(0, q.stands - s.week + 1));
 /** A plain drop slot's kinds: gold, goods or an Unknown of a kind dealt now (roster's ticketKinds: D-0427 no relic, a Material only once the forge stands, D-0428 a captive only once the pens stand). */
 export type DropKind = 'gold' | TicketKind | 'goods';
 /**
@@ -234,7 +246,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
     const p = pick(r, pairs);
     [weak, resist] = p ?? [null, null];
   } else ({ weak, resist } = FAMILY_TYPES[family]);
-  const immune = difficulty === 'hard' && resist !== null && chance(r, q.immuneChance); // D-0310: rare, hard quests
+  const immune = longQuest(difficulty) && resist !== null && chance(r, q.immuneChance); // D-0310: rare, hard quests (D-0804: and the nightmare)
   // D-0295, D-0310: battle mods picked from a deal of about 4; the boss is in every last fight, so it is not dealt;
   // the pairs in P.quest.modApart never share a quest (Swarm / Single target set the foe count; r5: the stall pairs).
   const deal = shuffle(r, BATTLE_MODS.filter(m => m !== 'Boss')).slice(0, q.modDeal);
@@ -305,7 +317,7 @@ function fillRewards(s: GameState, q: Quest, wanted: Drop | null, tilt: readonly
 
 /**
  * The War Room's wanted drop for next week (D-0305; quests.md Open details): the named good's bundle, else one Unknown of a
- * ticked kind. It lands on one of the three quests at random among those it fits in. Null when targeting is closed or unset.
+ * ticked kind. It lands on one of the newly dealt quests at random among those it fits in (D-0804: never a standing nightmare). Null when targeting is closed or unset.
  */
 function wantedDrop(s: GameState, board: Quest[]): { quest: Quest; drop: Drop } | null {
   const t = s.quest.target;
@@ -326,21 +338,75 @@ function wantedDrop(s: GameState, board: Quest[]): { quest: Quest; drop: Drop } 
 }
 
 /**
- * Roll the week's three quests: easy, medium, hard (D-0305), at the world level (D-0521: the base's Prestige rungs, clamped to the
- * board squad's fighting level), War Room output (the star) and the target as it stands now.
+ * D-0804: what a failed attempt on a standing nightmare brought home leaves its card: every node the squad got past gives up its
+ * drop (that Unknown or bundle went home), a fight its gold and a passed check its gain, and the budget shrinks by as much. So
+ * a second try never pays one reward twice (nor hands the same Unknown home again).
  */
-export function makeBoard(s: GameState): Quest[] {
+function takeHome(q: Quest, run: Run): void {
+  let gone = 0;
+  const passed = new Set((run.checks ?? []).filter(c => c.pass).map(c => c.node));
+  q.nodes.slice(0, Math.max(0, run.at - 1)).forEach((n, i) => {
+    gone += n.drop?.value ?? 0;
+    n.drop = null;
+    if (n.kind === 'fight') { gone += n.gold; n.gold = 0; } else if (passed.has(i) && n.pass.kind === 'grow') { gone += n.pass.amount; n.pass = { ...n.pass, amount: 0 }; }
+  });
+  q.budget = Math.max(0, q.budget - gone);
+}
+
+/**
+ * D-0804: last week's nightmare, if it still stands this week: not won (`last`, the run that just ended: a win clears it; a failed
+ * attempt leaves it, less what it brought home) and within its P.quest.nightmareWeeks. It stands even if the upgrade went dark,
+ * until its clock ends; a new one needs the upgrade running.
+ */
+function standingNightmare(s: GameState, last: Run | null): Quest | null {
+  const q = s.quest.board.find(x => x.difficulty === 'nightmare');
+  if (!q || (q.stands ?? 0) < s.week) return null;
+  if (last?.quest.id === q.id) {
+    if (last.result === 'win') return null;
+    takeHome(q, last);
+  }
+  return q;
+}
+
+/**
+ * Roll the week's board (D-0305, D-0804): easy and medium, the hard with the War Room's Hard quests upgrade, at the world level
+ * (D-0521: the base's Prestige rungs, clamped to the board squad's fighting level), War Room output (the star) and the target as it
+ * stands now. A standing nightmare (standingNightmare) is carried as it is, its facts and AI card untouched; with none and the
+ * Nightmare quests upgrade running a new one is dealt at this week's world level (never eased, D-0750) and stands
+ * P.quest.nightmareWeeks weeks. `last`: the run of the week that just ended (null on the first board, or with no quest sent).
+ */
+export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   const size = squadSize(s), world = worldLevel(s, size), starP = starOdds(s), squad = boardSquad(s, size);
   const level = Math.max(1, world - (s.quest.skipped ?? 0)); // D-0750: one level off a week with no quest sent, never below Lv 1
-  const board = DIFFS.map(d => makeQuest(s, d, size, level, starP, squad));
-  if (level < world) for (const q of board) q.eased = world - level;
-  const wanted = wantedDrop(s, board);
+  const weekly = DIFFS.filter(d => d === 'easy' || d === 'medium' || (d === 'hard' && hardOpen(s))).map(d => makeQuest(s, d, size, level, starP, squad));
+  if (level < world) for (const q of weekly) q.eased = world - level;
+  const standing = standingNightmare(s, last);
+  const fresh = !standing && nightmareOpen(s) ? makeQuest(s, 'nightmare', size, world, starP, squad) : null;
+  if (fresh) fresh.stands = s.week + P.quest.nightmareWeeks - 1;
+  const made = fresh ? [...weekly, fresh] : weekly;
+  const wanted = wantedDrop(s, made);
   const tilt = targetingOpen(s) ? s.quest.target.kinds : [];
-  for (const q of board) fillRewards(s, q, wanted?.quest === q ? wanted.drop : null, tilt);
+  for (const q of made) fillRewards(s, q, wanted?.quest === q ? wanted.drop : null, tilt);
   const stamp = questStamp(s); // D-0406: Quest Danger / Boon, stamped on each card so the odds, the foes and the gold all read the same
-  for (const q of board) Object.assign(q, stamp);
-  for (const q of board) questRequest(s, q); // ui-ai.md: one quest card call per board quest
-  return board;
+  for (const q of made) Object.assign(q, stamp);
+  for (const q of made) questRequest(s, q); // ui-ai.md: one quest card call per new board quest (a standing nightmare keeps its card)
+  return standing ? [...weekly, standing] : made;
+}
+
+/**
+ * Read helper (both boards, D-0804): the board's places the War Room's upgrades open, while not on this week's board: the hard
+ * quest and the nightmare, each with the upgrade that opens it in words (`next`: bought, it comes with next week's board).
+ */
+export interface LockedPlace { difficulty: 'hard' | 'nightmare'; title: string; line: string; next: boolean }
+export function lockedPlaces(s: GameState): LockedPlace[] {
+  const out: LockedPlace[] = [], on = (d: Difficulty): boolean => s.quest.board.some(q => q.difficulty === d);
+  if (!on('hard')) out.push(hardOpen(s)
+    ? { difficulty: 'hard', title: 'Hard quest', line: 'Hard Quests bought: a hard quest comes with next week\'s board', next: true }
+    : { difficulty: 'hard', title: 'Hard quest', line: "Opens with the War Room's Hard Quests upgrade", next: false });
+  if (!on('nightmare')) out.push(nightmareOpen(s)
+    ? { difficulty: 'nightmare', title: 'Nightmare quest', line: "Nightmare Quests bought: a nightmare quest comes with next week's board", next: true }
+    : { difficulty: 'nightmare', title: 'Nightmare quest', line: `Opens with the War Room's Nightmare Quests upgrade (War Room tier 3). It stays ${P.quest.nightmareWeeks} weeks`, next: false });
+  return out;
 }
 
 /** Sum of a quest's drop values and gold: equals its budget as generated (quests.md checklist 4). */

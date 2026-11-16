@@ -28,7 +28,7 @@ function walk(seed: number, weeks: number, visit: (s: GameState) => void): GameS
 }
 
 describe('new game (loop.md "The opening")', () => {
-  it('starts on the board with 3 mercs, the first a fighter, the starting buildings and a 3-quest board', () => {
+  it('starts on the board with 3 mercs, the first a fighter, the starting buildings and a 2-quest board (D-0804)', () => {
     const s = newGame({ seed: 7 });
     expect(s.phase).toBe('plan');
     expect(s.screen.name).toBe('board');
@@ -37,7 +37,7 @@ describe('new game (loop.md "The opening")', () => {
     expect(Object.keys(s.base.buildings).sort()).toEqual(['Dormitory', 'War Room', 'Work Yard']);
     expect(s.base.research).toContain('Library');
     expect(s.base.buildings.Library).toBeUndefined();
-    expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard']);
+    expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'medium']); // D-0804: the hard quest is a War Room upgrade
   });
   it('round-trips through JSON', () => {
     const s = newGame({ seed: 3 });
@@ -98,7 +98,7 @@ describe('the weekly path (D-0320)', () => {
     expect(s.history).toHaveLength(1);
     s = by(s, 'next'); expect(s.screen.name).toBe('board');
     expect(s.week).toBe(2);
-    expect(s.quest.board).toHaveLength(3);
+    expect(s.quest.board).toHaveLength(2); // D-0804: easy and medium until the War Room's Hard quests upgrade
   });
   it('quest: board → base → run → reward → report → board', () => {
     let s = newGame({ seed: 2 });

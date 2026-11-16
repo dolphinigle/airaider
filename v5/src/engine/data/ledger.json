@@ -5157,13 +5157,23 @@
    "jobs": [],
    "base": {
     "goods": [],
-    "text": "Quest board. Output raises the quality of quests offered (harder, richer quests), not their number. No consumption."
+    "text": "Quest board: easy and medium quests each week. Output raises the quality of quests offered (richer quests), not their number; the Hard quests upgrade adds the weekly hard quest, the Nightmare quests upgrade a standing nightmare quest (D-0804). No consumption."
    },
    "upgrades": [
     {
      "kind": "special",
+     "name": "Hard quests",
+     "tier": 1
+    },
+    {
+     "kind": "special",
      "name": "Reward targeting (pick gold, relic, captive or material)",
      "tier": 2
+    },
+    {
+     "kind": "special",
+     "name": "Nightmare quests",
+     "tier": 3
     }
    ],
    "prestigeBonus": "",

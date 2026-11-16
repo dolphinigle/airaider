@@ -1,6 +1,6 @@
 // The quest system: docs/design/quests.md Build checklist (board, card, budget, War Room, run, checks, Inn, Market).
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeSmithy, openBeds, openForgeNode } from './unlock-helpers';
+import { bedsInfirmary, forgeSmithy, openBeds, openForgeNode, openHard } from './unlock-helpers';
 import { attrTenths, choices, effLevel, newGame, P, skillAttr, step, worldView } from '../src/engine';
 import type { Command, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
@@ -23,7 +23,7 @@ const doCmd = (s: GameState, cmd: Command): GameState => step(s, cmd).state;
 /** Many boards from one state, each from its own rng (a clone with a reseeded stream). */
 function boards(s: GameState, n: number, setup: (x: GameState) => void = () => {}): Quest[][] {
   return Array.from({ length: n }, (_, i) => {
-    const x = clone(s);
+    const x = openHard(clone(s)); // D-0804: the hard quest on the board, as with the War Room's Hard quests upgrade
     x.rng = newGame({ seed: 1000 + i }).rng;
     setup(x);
     return makeBoard(x);
@@ -42,11 +42,11 @@ function withRun(s: GameState, quest: Quest, squad: string[]): GameState {
 const levelUp = (s: GameState, level: number): void => { for (const m of s.roster.mercs) { m.level = level; for (const k of Object.values(m.skills)) if (k) k.level = level; m.moraleLevel = level; } };
 
 describe('the board (quests.md "The board")', () => {
-  it('1. offers exactly three quests, easy, medium and hard, rerolled every week', () => {
+  it('1. offers easy and medium quests (D-0804: the hard with the War Room\'s Hard quests upgrade), rerolled every week', () => {
     let s = newGame({ seed: 4 });
     const first = s.quest.board.map(q => q.id);
-    expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard']);
-    s = doId(doId(s, 'skip'), 'end');
+    expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'medium']);
+    s = doId(doId(openHard(s), 'skip'), 'end');
     s = doId(s, 'next');
     expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard']);
     expect(s.quest.board.map(q => q.id).some(id => first.includes(id))).toBe(false);
@@ -243,7 +243,7 @@ describe('the War Room (quests.md "The War Room")', () => {
     expect(new Set(tilted.map(t => t.text)).size).toBeGreaterThan(1);
   });
 
-  it('9. War Room output never changes the quest count; higher output gives a higher mean budget', () => {
+  it('9. War Room output never changes the quest count (D-0804: its two upgrades do); higher output gives a higher mean budget', () => {
     const s = newGame({ seed: 15 });
     levelUp(s, 6);
     const mean = (out: number): number => {
