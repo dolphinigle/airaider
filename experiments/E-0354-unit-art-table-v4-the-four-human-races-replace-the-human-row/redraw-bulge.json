@@ -1,6 +1,9 @@
 {
- "note": "E-0354 / D-0838: rows of the five non-human races whose splash must be redrawn because the table now gives them a large bulge (their E-0213 splash was drawn without the D-0837 phrase). Splash only: the sprite prompt drops the bulge (noBulge). Redraw later, with the human races, on the Batch API.",
- "splash_redraw": {
+ "note": "E-0354 / D-0838: rows of the five non-human races to redraw because the table now gives them a large bulge (their E-0213 splash was drawn without the D-0837 phrase). Redraw the splash AND its sprite sheet: the sheet is drawn from the splash (the designer: \"the sprite should change too if splash changed because sprite is made based ont eh spaslh\"). The bulge words stay out of the sheet prompt (noBulge). Redraw later, with the human races, on the Batch API.",
+ "keep_image": {
+  "wolfkin-man/two-handed-heavy": "the designer (2026-11-16): \"in particular do not change the wolfkin greatsword male guy\"; his E-0213 splash already shows the bulge, so the row stays large and the image stays"
+ },
+ "redraw": {
   "elf-man": [
    "unorthodox-melee",
    "blood-magic",
@@ -59,8 +62,5 @@
    "crafting",
    "smithing"
   ]
- },
- "keep_image": {
-  "wolfkin-man/two-handed-heavy": "the designer (2026-11-16): \"in particular do not change the wolfkin greatsword male guy\"; his E-0213 splash already shows the bulge, so the row stays large and the image stays"
  }
 }
