@@ -475,7 +475,9 @@ export function keepScore(s: GameState, m: Merc): number {
   let only = 0;
   for (const b of jobBuildings(s)) for (const j of JOBS[b] ?? []) {
     if (j.kind !== 'worker' || !j.skill || !canWork(m, j)) continue;
-    if (!allUnits(s).some(u => u.id !== m.id && canWork(u, j))) only++;
+    // E-0362: the Thrall masters the thralls need are each needed (seed 2's thrall company dismissed its second master a week after hiring it)
+    const need = b === TORTURE && HABITS.mastersAhead ? Math.ceil((s.roster.thralls.length + (s.roster.pens.length ? 1 : 0)) / P.captives.thrallsPerMaster) : 1;
+    if (allUnits(s).filter(u => u.id !== m.id && canWork(u, j)).length < need) only++;
   }
   return mercScore(m) + HABITS.onlyWorkerBonus * only;
 }
@@ -842,7 +844,9 @@ function unknownsAct(s: GameState): Act | null {
     const need = m.battle.length && fighterShort(s) ? HABITS.fighterNeedBonus : 0;
     const better = weakest && mercScore(m) + HABITS.onlyWorkerBonus * gapsFilled(s, m) + need > keepScore(s, weakest) + HABITS.replaceMargin;
     // a room for a recruit while the base has Jobs waiting for hands (or the roster is small), or for a better one
-    if (room && !capped && (better || ro.mercs.length < 6 || spareHands(s) <= 0)) return room;
+    // E-0362: or for one who fills a Job nobody can take (a Thrall master while thralls are on the way): seed 2's thrall company passed
+    // five Intimidation recruits in weeks 32-53 with its rooms full and 4 thralls on one master
+    if (room && !capped && (better || ro.mercs.length < 6 || spareHands(s) <= 0 || (HABITS.mastersAhead && gapsFilled(s, m) > 0))) return room;
     if (better) { const a = listed(s, { screen: 'merc', id: weakest.id }, { t: 'dismiss', unit: weakest.id }); if (a) return a; }
     const pass = find(cs, { t: 'pass', unit: m.id });
     if (pass) return { at, cmd: pass.cmd };
@@ -1771,7 +1775,7 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   const injured = s.roster.mercs.some(m => m.injuries.length);
   const prestigeBuilt = Object.keys(s.base.buildings).filter(b => category(b) === 'Prestige').length;
   let v = 10;
-  if (id === 'Inn') v = fighterShort(s) || freeRooms(s) > 0 ? 95 : 50; // D-0352: research the newly gated source of recruits
+  if (id === 'Inn') v = fighterShort(s) || freeRooms(s) > 0 || (HABITS.mastersAhead && mastersShort(s)) ? 95 : 50; // E-0362: and for its Wanted notice while masters are short // D-0352: research the newly gated source of recruits
   else if (id === 'Mess Hall') v = 100;
   else if (id === 'Infirmary') v = s.roster.mercs.some(m => m.injuries.length >= 2) ? 98 : injured ? 85 : 55; // healing before fighters run out
   else if (id === "Captives' Yard") v = s.base.buildings['Captive Quarters'] ? (HABITS.thralls === 'many' ? 85 : HABITS.pensWant) : 0; // D-0428: the pens (captive Unknowns only once they stand); thralls come only from them
