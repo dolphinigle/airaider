@@ -133,7 +133,8 @@ export const HABITS = {
   captiveReplace: 1,      // a met captive replaces the weakest captive no buyer wants when the pens are full and it scores this much higher
   wardWant: 75,           // D-0857: the Captives' Yard's Interrogation Room (the Warden's pair) is bought at this score once the pens hold captives
   wardenSlot: 96,         // D-0857: the Warden place ranks here while a captive would convert within wardWeeks (below the Mess Hall's Server and the rations); locked, it is kept
-  wardWeeks: 4,           // D-0857: a captive is seated only when its forecast is this many weeks or fewer
+  wardWeeks: 4,           // D-0857: a captive is seated only when its forecast is this many weeks or fewer ...
+  wardWeeksMany: 8,       //   ... in a thrall company ('many'), whose plan is thralls, this many
   winOverRecent: 3,       // D-0857: a captive is won over (a merc) only when its star beats the mean of the last this many mercs who joined
   // D-0426 (the calendar's winter halts food gathering; a merc short of Food P.food.leaveAt weeks in a row leaves)
   foodSlot: 97,           // D-0426: the Mess Hall's Server; D-0451 (D-0456 item 1): an unstaffed Mess Hall falls back to the ration, so the Server is Morale, not the merc's stay: below prestigeHoldSlot and the ration makers (rationSlot)
@@ -975,7 +976,7 @@ export function desiredJobs(s: GameState): Staffing {
   const hit = STAFF.get(s);
   if (hit) return hit;
   const res = staffing(s, candidates(s).slice(0, 1));
-  STAFF.set(s, res);
+  if (!wardDepth) STAFF.set(s, res); // D-0857: a staffing made inside the Warden's reads leaves its place out: never kept
   return res;
 }
 const BASELINE = new WeakMap<GameState, Staffing>();
@@ -983,12 +984,12 @@ const BASELINE = new WeakMap<GameState, Staffing>();
  * Staffing before any goal push. The goal list reads it (spare hands, which buildings get a worker), so the goal never
  * depends on the Jobs as they stand now: otherwise each assignment could change the goal and the goal the assignment.
  */
-const baseline = (s: GameState): Staffing => { let r = BASELINE.get(s); if (!r) { r = staffing(s, []); BASELINE.set(s, r); } return r; };
+const baseline = (s: GameState): Staffing => { let r = BASELINE.get(s); if (!r) { r = staffing(s, []); if (!wardDepth) BASELINE.set(s, r); } return r; };
 const spareHands = (s: GameState): number => baseline(s).spare;
 const STAFFED = new WeakMap<GameState, Set<string>>();
 const staffedBuildings = (s: GameState): Set<string> => {
   let r = STAFFED.get(s);
-  if (!r) { r = new Set([...baseline(s).want.values()].map(k => k.split('#')[0]!)); STAFFED.set(s, r); }
+  if (!r) { r = new Set([...baseline(s).want.values()].map(k => k.split("#")[0]!)); if (!wardDepth) STAFFED.set(s, r); }
   return r;
 };
 
@@ -1253,7 +1254,7 @@ function wardPick(s: GameState, m: Merc | undefined): { captive: Merc; order: Wa
     for (const c of s.roster.pens) {
       if (wanted.has(c.id) || (order === 'win' && unitStar(c) <= bar)) continue;
       const f = wardForecast(s, c, order, m);
-      if (f.left == null || f.left > HABITS.wardWeeks) continue;
+      if (f.left == null || f.left > (HABITS.thralls === 'many' ? HABITS.wardWeeksMany : HABITS.wardWeeks)) continue;
       const v = (order === 'win' ? captiveScore(c) : thrallScore(c)) - f.left; // a better unit, sooner
       if (!best || v > best.v) best = { captive: c, order, left: f.left, v };
     }
@@ -1295,7 +1296,7 @@ function pensAct(s: GameState): Act | null {
   if (weak) { const a = sellCaptive(s, weak); if (a) return a; }
   // D-0857: the Warden the staffing seated takes the best captive it converts soon (D-0859: both lock until it converts)
   const m = wardenOf(s);
-  if (wardOpen(s) && !wardOf(s) && m && !wardenBusy(s, m)) {
+  if (wardOpen(s) && !wardOf(s) && m && !wardenBusy(s, m) && !squadNeeds(s).has(m.id)) { // never lock a fighter the quest needs
     const p = wardPick(s, m), a = p && listed(s, at, { t: 'ward', unit: p.captive.id, order: p.order });
     if (a) return a;
   }
@@ -1861,7 +1862,7 @@ export function candidates(s: GameState): Candidate[] {
     if (wall.includes('goods') && c.building === 'Market' && c.kind === 'node' && marketTierServes(s, c, wallGoods)) { c.score += HABITS.wallPush; c.serves = true; }
   }
   const out = raw.filter(c => c.score + far.get(c)! >= HABITS.minScore).sort((a, b) => b.score - a.score || a.gold - b.gold);
-  CANDS.set(s, out);
+  if (!wardDepth) CANDS.set(s, out); // D-0857: not one made inside the Warden's reads (their staffing leaves its place out)
   return out;
 }
 

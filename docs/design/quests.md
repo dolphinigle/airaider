@@ -96,7 +96,7 @@ The card shows, before the pick (D-0305, D-0310):
   2. The engine deals about 2 × the remaining count from the kind's pool, plain random, filtered by its rules; binary traits are dealt with a hidden rarity weight.
   3. **One AI call** reads the ticket's text and seed nouns, picks from the deals and names the thing. Without the AI, the engine's deal stands.
 - **What each kind rolls:** mercs and captives, Materials: [mercs.md](mercs.md). What a Material becomes: Materials, below.
-- **After the reveal** (D-0300, D-0304): a recruit is hired (needs a free Dormitory room) or passed; a captive is kept (needs a free pen), sold or passed, and can later be upgraded to a thrall (a free cell and a gold fee; [mercs.md](mercs.md), D-0428); a material becomes an identified Material.
+- **After the reveal** (D-0300, D-0304): a recruit is hired (needs a free Dormitory room) or passed; a captive is kept (needs a free pen), sold or passed, and can later be broken into a thrall or won over into a merc by the Captives' Yard's Warden ([mercs.md](mercs.md), D-0428, D-0857); a material becomes an identified Material.
 
 ### Rare finds (D-0426 item 4)
 

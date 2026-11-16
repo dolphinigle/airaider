@@ -26,7 +26,7 @@ const unit = (s: GameState, id: string): Merc | undefined => [...s.roster.mercs,
 const STEPS = 4;
 const pips = (tier: number): string => '●'.repeat(tier) + '○'.repeat(Math.max(0, STEPS - tier));
 /** A single-Job building names no Job (the designer, 2026-11-09: "Work Yard: Laborer ... why is the laborer even necessary here?"). */
-const singleJob = (b: BuildingState): boolean => (JOBS[b.name]?.length ?? 0) === 1;
+const singleJob = (b: BuildingState): boolean => (JOBS[b.name]?.length ?? 0) === 1 && JOBS[b.name]![0]!.kind !== 'warden'; // D-0857: the Warden is named
 
 /**
  * One worker in a Job: "Ulla Dunmore 🏃4 · 2.1 WP · works at 3.8 with CON 9.7, INT 7.3" (the Job skill's glyph and level, no stars,

@@ -155,9 +155,9 @@ Everything about a merc that isn't a skill or an attribute is a trait. Traits ar
 - **The roster grows by finding better recruits;** some are junk and the player dismisses them (D-0291, D-0321).
 - **Dismissing removes a merc for good** and frees its room. Mercs never sell (D-0291, D-0301). A Contracts Office merc loan sends a merc away for a week and it returns (D-0405).
 
-## Captives and thralls (D-0428)
+## Captives and thralls (D-0428, D-0857, D-0859)
 
-Two states of one person: a **captive** is stock in the pens, a **thrall** is a worker in a cell. Captive to thrall is the only direction (one-way, no demotion). "Thrall" is the shipped captive system renamed; "captive" means only the one in the pens (D-0428). Both are **semi-optional**: a player who ignores them still reaches every Prestige rung, only slower (D-0428, BT-011).
+Two states of one person: a **captive** is stock in the pens, a **thrall** is a worker in a cell. The Captives' Yard's Warden breaks a captive into a thrall or wins it over into a merc, and a thrall goes back to the pens for free (D-0857). "Thrall" is the shipped captive system renamed; "captive" means only the one in the pens (D-0428). Both are **semi-optional**: a player who ignores them still reaches every Prestige rung, only slower (D-0428, BT-011).
 
 ### Captives (the pens)
 - **Found like a merc:** captive tickets (Strangers you Meet) from quests and the Market, the same generator (stars, skills, attributes, traits, race, gender, battle skills included); finding one is common, a good one is rare (D-0299, D-0428).
@@ -167,19 +167,25 @@ Two states of one person: a **captive** is stock in the pens, a **thrall** is a 
 - **Skill training:** at the Training Pit a trainer's work points become skill XP in one chosen skill the captive holds; skill XP only, with no Terror ceiling; the star soft cap applies, and training never changes traits, stars or the rolled skill set (D-0389 sections 3 to 5, D-0428; [training.md](training.md)).
 - **Selling:** a captive sells for gold at any time, at a price that follows its best BASE skill (D-0301, D-0428; Open details).
 - **Captive buyer:** a Contracts Office offer asks for a captive with a BASE skill at a level, optionally a gender, a race or one of its traits; the captive leaves for good at a fixed price above the Market floor (D-0428; [requests.md](requests.md)).
-- **Upgrade to thrall:** needs a free cell in Captive Quarters and a gold fee (the balancer's, BT-011); instant and one-way. The thrall keeps its identity, stars, skills (BASE levels), traits and trained skill XP, starts at Lv 1 with 0 XP, and works under Terror from then on, its usable skills following Terror support (D-0389 section 2, D-0428).
+- **The Warden breaks or wins over a captive** (D-0857, D-0859; the designer: "it should work like 'forging', where you assign the 'trainer/convincer' and the 'trainee prisoner' and the thing happens at end week"). The Captives' Yard's tier-1 **Interrogation Room** (a named upgrade, D-0799) opens a Job pair there: the **Warden** (mercs only) and the **Captive** place (captives only), which holds one captive from the pens (it stays in the pens, counts toward the pen cap, keeps any Pit lesson). The order on the Captive place is **break** (into a thrall; the Warden works at Intimidation) or **win over** (into a merc; Negotiation). No gold fee: the Warden's weeks are the price.
+  - **Resistance** (the work needed) is the Forge's need table by the captive's unit star (`P.forge.need`: 1★ 1.7, 2★ 2.7, 3★ 4.3, 4★ 6.9, 5★ 11, a half star midway); winning over is × 1.5 (`P.captives.winOverMult`).
+  - **End week** (beside the Forge's step): with the Warden home, share = its work ÷ Resistance, at most 1; weeks = 1 + 11.25 × (1 − share) (`P.captives.slope`); progress += 1 ÷ weeks; the captive converts at 1. At or over the Resistance: one week; 80%: done at the end of week 4; 20%: 10 weeks. Under 20% (`P.captives.minShare`) the Captive place refuses it and says the work it needs ("too strong for this worker: needs work 3.3").
+  - **The lock** (D-0859, the designer: "basically the trainer/trainee slots are 'locked', if you 'UNLOCK' them you reset the progress all over agn"): while a captive with its order sits beside the Warden, both are locked. The Warden stays home (no quest, loan, lesson or other Job; the auto-player and the staffing never move it) and the captive is not sold or given to a Captive buyer. One unlock on either place frees both and the progress goes to 0, after a warning ("unlock: loses 2 of 4 weeks"); taking a unit off or changing the order is an unlock. On conversion the pair unlocks by itself and the Warden stays in its Job. A Warden who dies, leaves or is dismissed ends the pair and its progress.
+  - **Converting** needs a free cell (a thrall) or a free Dormitory room (a merc); with none, the captive waits in the place, locked, its progress full, and End week warns. A new thrall starts at Lv 1 under Terror; a new merc at Lv 1 with Morale, a wage and its room and equipped relic slots. Both keep identity, stars, skills (BASE levels and their XP) and traits. It joins against the manpower limit (0.5 a thrall, 1 a merc), never blocked; the soft cap's warning shows before the captive is seated (D-0839, D-0840).
+  - **Both UIs:** the Warden and Captive places on the Captives' Yard card and the Pens screen, with the order, the forecast ("about 4 weeks") before the click, the progress and the lock; each captive's place and progress on the Pens list; the locked Warden on the Roster ("locked: breaking NAME, 2 of 4 weeks"); the who-labels "mercs only" and "captives only" (D-0842). Choice ids `bk<captive>` break, `wo<captive>` win over, `ulk` unlock.
+- **Back to the pens** (D-0857 point 1): a thrall goes back to the pens for free and at once with a free pen (a button on its card and on the Pens screen, `pb<thrall>`). It keeps its identity, stars, skills (BASE levels and their XP) and traits, and loses its level and XP; its cell relic goes to the stock, and its cell and its 0.5 of the manpower limit are freed. It is the third way back under the limit, beside dismissing a merc and selling a thrall.
 - **No new trait group and no quality:** no temperament traits, no Obedience or Clarity, no Docile, and captives never use the forge (D-0428; [forge.md](forge.md) rule 12).
 
 ### Thralls (the cells)
 - **A thrall is a merc that can't go on quests:** the shipped captive system under its new name (D-0299, D-0428).
-- **One cell each, and cells are the few:** Captive Quarters' cells cap the thralls (by tier, then a soft cap, [base.md](base.md)); pens are the plenty. A thrall comes only from upgrading a captive (D-0300, D-0428), and a thrall counts 0.5 of a merc against the overall manpower limit (D-0813, D-0843); an upgrade over it goes through with the soft cap's penalty (D-0839, D-0840).
+- **One cell each, and cells are the few:** Captive Quarters' cells cap the thralls (by tier, then a soft cap, [base.md](base.md)); pens are the plenty. A thrall comes only from the Warden breaking a captive (D-0300, D-0428, D-0857), and a thrall counts 0.5 of a merc against the overall manpower limit (D-0813, D-0843); a conversion over it goes through with the soft cap's penalty (D-0839, D-0840).
 - **The thrall's trade (D-0812, D-0814, D-0816):** it consumes less than a merc (no wage, dread goods at two thirds of a merc's needs) and costs mercs' work to look after: one Thrall master (a merc) handles 4 thralls; with fewer at work every thrall's Discipline falls in proportion ([base.md](base.md) "Terror"). A master and his four thralls take the manpower of three mercs (D-0843); what a thrall saves is upkeep, what it cannot do is quest.
 - **Thralls work Jobs and level from their work XP;** the Training Pit's Trainee Job adds character XP (D-0299, D-0300, D-0428).
 - **Terror replaces Morale:** it gates the thrall's automatic level-up the same way (D-0544), and a thrall has no needs of its own (D-0299, D-0308). Terror's dreads and goods: [base.md](base.md).
 - **Worker slots are merc-only, thrall-only or either;** a thrall fills only the last two. Every slot the shipped game kept for captives (the Colosseum's Gladiator, the Training Pit's Trainee) is thrall-only (D-0299, D-0428).
 - **A thrall's cell has one relic slot** (D-0300, D-0427).
 - **Thralls sell for gold** by their level, as shipped (D-0291, D-0301, D-0428). Market: [quests.md](quests.md).
-- **Thralls never become mercs or captives, escape or revolt in v5** (D-0308, D-0428).
+- **Thralls never become mercs, escape or revolt in v5** (D-0308, D-0428); a thrall can go back to the pens (D-0857) and be won over from there.
 - **Saves:** a captive already in a cell becomes a thrall on load and keeps everything; a save with no pens has no captives until the player builds them (D-0428).
 - **The Captives group comes into play around base tier 2;** the balancer sets when (D-0300).
 
@@ -226,7 +232,7 @@ Every relic has the same shape (D-0299, D-0427):
 - Trait choice at level-ups; the incapable and renown trait classes (D-0298).
 - Rerolls of a finished relic, and Hone (D-0299). Material currencies come later, after the core settles ([forge.md](forge.md), D-0427).
 - Gear, kits and a locker: no item worn for skill mods (D-0427).
-- Captive or thrall rerolls, conversion to a merc, a thrall going back to the pens, escapes and revolts (D-0299, D-0308, D-0428).
+- Captive or thrall rerolls, escapes and revolts (D-0299, D-0308, D-0428). (Winning a captive over into a merc and a thrall going back to the pens are built since D-0857.)
 - A Fear dread for thralls (D-0299, D-0428).
 - Captive forging, captive quality bars (Obedience, Clarity), temperament traits and Docile (D-0428); thrall loans, competitions and prisoner loans (D-0405, D-0428).
 - Training Ground skill focus (D-0300).
@@ -246,7 +252,7 @@ Every relic has the same shape (D-0299, D-0427):
 - **Faces** (mercs, captives and thralls) come from their sheet's splash; initials remain only as a fallback for a missing file (D-0327).
 - **Terror below the level's need** caps a thrall's skills as low Morale caps a merc's. Claude's reading of D-0299 ("works the same way").
 - **Pens:** Claude's reading puts them in the Captives' Yard (no new building); the pen cap and its tier steps are the balancer's (D-0428, BT-011).
-- **Not decided (D-0428):** the upgrade fee, the Captive buyer's premium and how often it appears, the skill price slope, how many captives the Training Pit trains at once and its rate (BT-011); the new screens' text and ids.
+- **Not decided (D-0428, D-0857):** the Warden's numbers (the Resistance table, winning over's × 1.5, the 11.25 slope, the 20% floor, the Interrogation Room's tier and price), the Captive buyer's premium and how often it appears, the skill price slope, how many captives the Training Pit trains at once and its rate (BT-011); the new screens' text and ids.
 - **Trainee XP** (the Training Pit's Trainee Job, thralls only, D-0428) is character XP, scaled by the Pit's output (Claude's reading of D-0300). The Training Ground has no Trainee Job since D-0414: its students are programs ([training.md](training.md)).
 - **XP edge cases:** a goer on a run that ends early (a wipe, the hard stop) gets quest XP by the share of nodes passed; a Patient gets no XP that week; each Trainee's XP is the Trainee XP × the training building's full output (Trainees don't split it); merc XP and each skill's XP bank at most one level of overflow (D-0390). Claude's reading (build).
 - **Relic Craftsmanship** is drawn at the forge around the Material's base star less the picks' cost, and is not capped by level (the level caps quality stars only; [forge.md](forge.md)). Claude's reading (build).
@@ -280,12 +286,12 @@ None.
 14a. HP is full when the squad comes home, unless every Medicine good is out of stock: then the wounded keep their HP into next week, shown as "no medicine: the wounded stay wounded" (D-0305, D-0451, built).
 15. A merc has a room relic slot and one equipped relic slot, both Type-gated; a thrall's cell has one relic slot (D-0300, D-0427, D-0428).
 16. An Attribute quality on a merc's equipped relic applies to that merc, a fractional amount a star kept in tenths (D-0427, D-0457).
-17. A recruit can be hired only into a free Dormitory room, a captive kept only into a free pen, and a captive upgraded to a thrall only into a free cell for its gold fee (D-0300, D-0428); the overall manpower limit blocks neither a hire nor an upgrade, but while the company is over it everyone's Morale (Terror) supports fewer levels (D-0813, D-0815, D-0839, D-0840).
+17. A recruit can be hired only into a free Dormitory room, a captive kept only into a free pen, and a captive broken into a thrall (won over into a merc) converts only into a free cell (room), waiting locked until one is free (D-0300, D-0428, D-0857); the overall manpower limit blocks neither a hire nor a conversion, but while the company is over it everyone's Morale (Terror) supports fewer levels (D-0813, D-0815, D-0839, D-0840).
 18. Dismissing removes the merc for good; no action sells a merc (D-0291, D-0301).
 19. A thrall can never be put on a quest squad or into a merc-only slot; a captive never quests, works or holds a Job (D-0299, D-0428).
 20. A thrall levels up at End week like a merc, gated by its Terror (D-0544); a captive has no level or character XP and gains skill XP only from Training Pit lessons (D-0299, D-0428).
 21. Captives, thralls and relics sell for gold at any time (D-0301, D-0320, D-0428).
-21a. Captive to thrall is one-way; the thrall keeps its identity, stars, BASE skills, traits and trained skill XP, and starts at Lv 1 with 0 XP (D-0428).
+21a. The Captives' Yard's Warden breaks a captive into a thrall or wins it over into a merc as the weeks end (weeks = 1 + 11.25 x (1 - work / Resistance), refused under 20%); the pair is locked while it runs and an unlock resets its progress; the new unit keeps its identity, stars, BASE skills, traits and trained skill XP, and starts at Lv 1 with 0 XP; a thrall goes back to the pens for free (D-0428, D-0857, D-0859).
 21b. Every Job slot the shipped game kept for captives takes thralls only (D-0428).
 22. Every relic has one Type of eight, Craftsmanship, a static level, 2 to 4 qualities (found Element, Style, Attribute; forged Skill) and 0 to 2 traits (D-0299, D-0427).
 23. No relic quality star exceeds the level cap (level 12 → at most 3★) (D-0299).

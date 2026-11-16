@@ -277,7 +277,7 @@ export function wardLines(s: GameState): string[] {
     if (m && wardenBusy(s, m)) out.push(`Not now: ${wardenBusy(s, m)}.`);
     // D-0839, D-0840: before the slot is filled, what the convert would cost against the manpower limit (nothing is blocked)
     if (m && s.roster.pens.length) for (const o of ORDERS) { const over = manpowerWarn(s, o === 'break' ? 'thrall' : 'merc'); if (over) out.push(`Manpower: to ${ORDER_WORD[o]}: ${over}`); }
-    if (m) for (const c of s.roster.pens ?? []) out.push(`  ${c.name} ${starText(unitStar(c))}: ${ORDERS.map(o => { const f = wardForecast(s, c, o, m); return `${ORDER_WORD[o]} ${forecastText(f)} [${o === 'break' ? 'bk' : 'wo'}${idNum(c.id)}]`; }).join(' · ')}`);
+    if (m) for (const c of s.roster.pens ?? []) out.push(`  ${c.name} ${starText(unitStar(c))}: ${ORDERS.map(o => { const f = wardForecast(s, c, o, m); return `${ORDER_WORD[o]} ${forecastText(f)}${f.refused || wardenBusy(s, m) ? '' : ` [${o === 'break' ? 'bk' : 'wo'}${idNum(c.id)}]`}`; }).join(' · ')}`);
   }
   return out;
 }
