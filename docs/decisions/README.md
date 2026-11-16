@@ -784,5 +784,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0905](D-0905-a-missing-bulge-alone-never-earns-an-image-redraw.md) | A missing bulge alone never earns an image redraw | accepted | designer | 2026-11-16 |
 | [D-0906](D-0906-the-warden-build-s-choices-price-job-kind-seat-habit-inn-seek.md) | The Warden build's choices: the Interrogation Room's price, the Warden as its own Job kind, the seat habit, the Inn's seek, any thrall as Gladiator | accepted | claude | 2026-11-17 |
 | [D-0907](D-0907-unit-art-sfw-bar-only-genitals-showing-fails-underwear-is-fi.md) | Unit art SFW bar: only genitals showing fails; underwear is fine | accepted | designer | 2026-11-16 |
-| [D-0908](D-0908-defiant-thralls-fight-their-restraints-or-the-work-straining.md) | Defiant thralls fight their restraints or the work: straining against an anchored chain, or angrily swinging the tool | accepted | designer | 2026-11-16 |
+| [D-0908](D-0908-defiant-thralls-fight-their-restraints-or-the-work-straining.md) | Defiant thralls fight their restraints or the work: straining against an anchored chain, or angrily swinging the tool | superseded → D-0909 | designer | 2026-11-16 |
+| [D-0909](D-0909-defiant-thralls-are-angry-while-restrained-not-straining.md) | Defiant thralls are angry while restrained, not straining | accepted | designer | 2026-11-16 |
 <!-- index:end -->
