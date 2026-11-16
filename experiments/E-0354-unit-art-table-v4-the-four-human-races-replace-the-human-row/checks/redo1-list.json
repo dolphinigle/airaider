@@ -1,0 +1,625 @@
+{
+ "note": "E-0354 redo1: the must-redo mercs the designer approved (\"redo only the must dos\"), minus the rows whose only must kind was a missing bulge (D-0905: \"if the issue is only missing bulge, it does NOT deserve a redraw\"; 16 bulge-only rows and 10 bulge plus optional-frame rows). stage splash = new splash and sheet; sheet = new sheet from the run full splash.",
+ "redo": {
+  "catkin-man/blood-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "catkin-man/draconic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:race"
+   ]
+  },
+  "dragonkin-man/two-handed-heavy": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:race"
+   ]
+  },
+  "easterner-man/artistry": {
+   "stage": "splash",
+   "kinds": [
+    "splash:designer"
+   ]
+  },
+  "easterner-man/blood-magic": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:broken"
+   ],
+   "why_splash": "the old splash shows a cut palm; the sheet edit from it was blocked three times"
+  },
+  "easterner-man/bow": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "easterner-man/cooking": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "easterner-man/dual-wield": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "easterner-man/fae": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:childlike",
+    "splash:race"
+   ]
+  },
+  "easterner-man/faith": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:broken",
+    "splash:broken"
+   ]
+  },
+  "easterner-man/frost-magic": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:broken",
+    "splash:broken"
+   ]
+  },
+  "easterner-man/holy": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "easterner-man/lightning-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "easterner-man/spirit-nature": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "easterner-man/tailoring": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "easterner-man/throwing": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "easterner-man/unorthodox-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "easterner-man/unorthodox-spirit": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:broken",
+    "splash:broken"
+   ]
+  },
+  "easterner-woman/animal-companion": {
+   "stage": "splash",
+   "kinds": [
+    "splash:sfw"
+   ]
+  },
+  "easterner-woman/beast-form": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "easterner-woman/crossbow": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "easterner-woman/draconic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "easterner-woman/dual-wield": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw"
+   ],
+   "why_splash": "the bodysuit gains legs to mid-thigh (the splash drew a high-cut leotard)"
+  },
+  "easterner-woman/faith": {
+   "stage": "splash",
+   "kinds": [
+    "splash:childlike"
+   ]
+  },
+  "easterner-woman/intimidation": {
+   "stage": "splash",
+   "kinds": [
+    "splash:broken"
+   ]
+  },
+  "easterner-woman/lightning-magic": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw",
+    "splash:sfw"
+   ]
+  },
+  "easterner-woman/lore": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:broken",
+    "splash:broken"
+   ]
+  },
+  "easterner-woman/mining": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "easterner-woman/roguery": {
+   "stage": "splash",
+   "kinds": [
+    "splash:broken"
+   ]
+  },
+  "easterner-woman/survival": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:broken"
+   ],
+   "why_splash": "the face and bust words changed (the splash is androgynous)"
+  },
+  "easterner-woman/two-handed-graceful": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw",
+    "splash:sfw"
+   ]
+  },
+  "easterner-woman/unarmed": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "easterner-woman/unorthodox-spirit": {
+   "stage": "splash",
+   "kinds": [
+    "splash:childlike"
+   ]
+  },
+  "elf-man/blood-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:race"
+   ]
+  },
+  "northerner-man/animal-companion": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "northerner-man/dark-magic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:broken"
+   ]
+  },
+  "northerner-man/intimidation": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:broken"
+   ]
+  },
+  "northerner-woman/blood-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "northerner-woman/crossbow": {
+   "stage": "splash",
+   "kinds": [
+    "splash:childlike"
+   ]
+  },
+  "northerner-woman/dark-magic": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw",
+    "splash:sfw"
+   ]
+  },
+  "northerner-woman/fae": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "northerner-woman/fire-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "northerner-woman/smithing": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "northerner-woman/spirit-nature": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "northerner-woman/unorthodox-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "northerner-woman/unorthodox-ranged": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw",
+    "splash:sfw"
+   ]
+  },
+  "orc-man/alchemy": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "orc-man/unorthodox-melee": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:broken"
+   ],
+   "why_splash": "the spec drew the galley number \"73\" large in the splash too"
+  },
+  "southerner-man/animal-companion": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "southerner-man/animal-handling": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "southerner-man/artistry": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "southerner-man/athletics": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "southerner-man/beast-form": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "southerner-man/blood-magic": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:broken"
+   ],
+   "why_splash": "the old splash shows the knife drawn down the forearm; the sheet edit from it was blocked three times"
+  },
+  "southerner-man/elemental-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "southerner-man/frost-magic": {
+   "stage": "splash",
+   "kinds": [
+    "splash:race"
+   ]
+  },
+  "southerner-man/roguery": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "southerner-man/smithing": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "southerner-man/survival": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "southerner-man/tailoring": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "southerner-man/two-handed-graceful": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:broken"
+   ]
+  },
+  "southerner-man/unorthodox-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "southerner-man/unorthodox-melee": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "southerner-man/unorthodox-ranged": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "southerner-woman/animal-companion": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw"
+   ],
+   "why_splash": "the sheer harem trousers become opaque"
+  },
+  "southerner-woman/beast-form": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "southerner-woman/dual-wield": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:broken"
+   ]
+  },
+  "southerner-woman/elemental-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "southerner-woman/lightning-magic": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw",
+    "splash:sfw"
+   ]
+  },
+  "southerner-woman/lore": {
+   "stage": "splash",
+   "kinds": [
+    "splash:broken"
+   ]
+  },
+  "southerner-woman/mining": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw",
+    "splash:sfw"
+   ]
+  },
+  "southerner-woman/nature": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:broken"
+   ]
+  },
+  "southerner-woman/throwing": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "southerner-woman/two-handed-graceful": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw",
+    "splash:sfw"
+   ]
+  },
+  "southerner-woman/two-handed-heavy": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "southerner-woman/unarmed": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "westerner-man/alchemy": {
+   "stage": "splash",
+   "kinds": [
+    "splash:broken"
+   ]
+  },
+  "westerner-man/blood-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "westerner-man/bow": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "westerner-man/cooking": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:broken"
+   ]
+  },
+  "westerner-man/fire-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "westerner-man/roguery": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "westerner-man/single-weapon": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "westerner-man/tailoring": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "westerner-man/unorthodox-magic": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:broken"
+   ],
+   "why_splash": "the neck number is in the splash and every face"
+  },
+  "westerner-man/unorthodox-melee": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ]
+  },
+  "westerner-man/unorthodox-ranged": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw",
+    "splash:sfw"
+   ]
+  },
+  "westerner-woman/artistry": {
+   "stage": "splash",
+   "kinds": [
+    "splash:sfw"
+   ]
+  },
+  "westerner-woman/athletics": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "westerner-woman/cooking": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "westerner-woman/draconic": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:broken",
+    "splash:broken"
+   ]
+  },
+  "westerner-woman/fire-magic": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw",
+    "splash:sfw"
+   ]
+  },
+  "westerner-woman/intimidation": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw",
+    "splash:sfw"
+   ]
+  },
+  "westerner-woman/nature": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw",
+    "splash:sfw"
+   ]
+  },
+  "westerner-woman/smithing": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw",
+    "splash:sfw"
+   ]
+  },
+  "westerner-woman/spirit-nature": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw",
+    "splash:sfw"
+   ]
+  },
+  "westerner-woman/two-handed-graceful": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ]
+  },
+  "wolfkin-man/athletics": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:race"
+   ]
+  },
+  "wolfkin-man/intimidation": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:race"
+   ]
+  }
+ }
+}

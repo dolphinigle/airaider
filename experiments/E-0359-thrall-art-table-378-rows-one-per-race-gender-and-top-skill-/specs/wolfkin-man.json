@@ -1,0 +1,1503 @@
+{
+ "melee": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 194,
+  "skill": "Melee",
+  "name": "Wolfkin pit-fighter thrall",
+  "body": "an adult bara furry build: huge furry pecs with a charcoal-grey chest, boulder shoulders, thick black furry arms, a thick waist, massive furry thighs, a long black tail, a thick furry chest",
+  "face": "a black wolf's long head with a lean muzzle, jet-black fur with a charcoal-grey chest and belly, pale ice-grey eyes, a nicked left ear, long straight white hair growing from his crown fur and falling past his shoulders, a strong heavy jaw, a mature face",
+  "details": "a crimson cord braided into a lock of his white hair, kept from his old life",
+  "clothes": "a short ragged dun loincloth, snug and close-fitting, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, knotted at the hip, frayed cloth wraps round both shins, his furry chest bare, bare feet; restraints: a heavy hinged iron collar hanging loose and low on his collarbones with clear space at his throat, with an iron ring at its front, and iron manacles on both wrists joined by a short chain",
+  "gear": "a wooden practice sword held low",
+  "colors": [
+   "dun",
+   "ash",
+   "crimson"
+  ],
+  "personality": "cold, silent, self-contained",
+  "expression": "a cool, blank, unreadable stare",
+  "persona": "Cold",
+  "temperament": "Cold",
+  "weight": "middle",
+  "splash": "a slow pit-fighter's step, legs apart and hips square to the viewer, the practice sword swung up beside his head in both chained hands, the white hair whipping, the black tail low, a cool, blank, unreadable face to the viewer",
+  "faces": {
+   "neutral": "a blank, unreadable face, the ice-grey eyes still",
+   "happy": "the faintest hint of a smile at one corner of the muzzle",
+   "serious": "a cold, level stare down the lean muzzle",
+   "shocked": "a rare crack: the ice-grey eyes slightly widened, the nicked ear twitching"
+  },
+  "sheet": {
+   "idle": "feet apart, weight on the back foot, the wooden practice sword held low and upright at his side in both chained hands, the long white hair stirring, a cold stare to the right, the wolf ears up",
+   "windup": "feet together, the loincloth hanging straight, the practice sword drawn up upright beside his right shoulder in both chained hands, the wrist chain between them, the ears flat, the tail behind him",
+   "attack": "feet apart, the front knee bent, a fast level two-handed cut of the wooden practice sword out to the right at full reach, the wrist chain taut between his fists, the white hair streaming",
+   "hurt": "rocked back a step, the feet apart, both chained hands raising the practice sword to guard, a snarl through gritted fangs, the nicked ears flattened, the furry muzzle wrinkled, the shin wraps and the crimson hair cord torn, the loincloth still knotted at the hip",
+   "victory": "feet apart, the practice sword lowered point-down beside his foot in both chained hands, a slow nod to the right, the faintest hint of a smile, the wolf ears up, the tail behind him",
+   "serious": "feet apart, the practice sword held upright before his muzzle in both chained hands, the blade splitting his cold stare to the right, the wolf ears up, the tail behind him",
+   "leisure": "feet apart, both chained hands braiding the crimson cord back into his white hair, the practice sword tucked under one arm, eyes half shut, the wolf ears up, the tail behind him",
+   "rest": {
+    "pose": "sitting back on his heels in seiza, knees together, the loincloth hanging down, the practice sword across his thighs under both chained hands, the black tail curled, the wolf ears up",
+    "a": "eyes closed, very still",
+    "b": "one ice-grey eye opened to the right"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "armory, feet apart, oiling the company's wooden practice sword with one rag in both chained hands, the blade held upright, the wolf ears up, the tail behind him",
+    "a": "the rag drawn down the wooden practice sword in both chained hands",
+    "b": "the oiled practice sword held up to the light, the rag in his chained fist"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the wooden practice sword held low and upright at his side in both chained hands, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the wooden practice sword held low and upright at his side in both chained hands, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/melee",
+   "cls": "Melee",
+   "heritage": null,
+   "skin": null,
+   "look": "a black wolf's long head with a lean muzzle, jet-black fur with a charcoal-grey chest and belly, pale ice-grey eyes, a nicked left ear, long straight white hair growing from his crown fur and falling past his shoulders",
+   "body_note": "a bara furry build: huge furry pecs with a charcoal-grey chest, boulder shoulders, thick black furry arms, a thick waist, massive furry thighs, a long black tail",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "large",
+   "furry": "furry",
+   "archetype_family": "kuudere",
+   "before": "fought in the deep pits of a mining town, silent, never once taunting a rival",
+   "rags_cut": "bare",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "ring"
+   }
+  }
+ },
+ "ranged": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 186,
+  "skill": "Ranged",
+  "name": "Wolfkin crossbow-sellsword thrall",
+  "body": "an adult lean furry build: a slim furry chest with a buff chest, lean wiry furry arms, a narrow waist, long furry legs, a long thin grey tail",
+  "face": "a lean grey wolf's narrow head with a long muzzle, smoky ash-grey fur with a pale buff chest, tired yellow eyes under heavy lids, grey frosting on the muzzle, short fur over his crown, no head hair, an older face, a strong heavy jaw, a mature face",
+  "details": "a tarnished brass company badge pinned to his belt, kept from his old life",
+  "clothes": "a faded oatmeal linen shirt wrapped snug and belted tight with a knotted cloth, snug ragged grey breeches, cloth foot wraps; no restraints",
+  "gear": "a bundle of arrow shafts to fletch",
+  "colors": [
+   "oatmeal",
+   "grey",
+   "brass"
+  ],
+  "personality": "dry, cynical, tired of everything",
+  "expression": "a tired, resigned half-smile, the ears drooping a little",
+  "persona": "Resigned",
+  "temperament": "Resigned",
+  "weight": "none",
+  "splash": "slouching into a lazy sideways step, flicking one arrow shaft up from the bundle under his arm and catching it without looking, the thin grey tail low, a tired, resigned half-smile at the viewer",
+  "faces": {
+   "neutral": "a quiet, tired look, the yellow eyes heavy-lidded",
+   "happy": "a faint, tired smile under the frosted muzzle",
+   "serious": "a weary frown",
+   "shocked": "a tired flinch, the yellow eyes wide, the ears flicked back"
+  },
+  "sheet": {
+   "idle": "feet apart, slouched, the bundle of arrow shafts under his left arm, picking at one feather with his claws, a tired look to the right, the wolf ears up, the tail behind him",
+   "windup": "feet apart, body turned side-on, one arrow shaft drawn back beside his ear like a dart, the bundle under his left arm, a weary squint, the tail behind him",
+   "attack": "feet apart, the front knee bent, a tired flick of one arrow shaft to the right like a dart, the shaft flying straight to full reach, the bundle under his arm",
+   "hurt": "staggered back a step, the feet apart, the bundle of shafts clutched to his chest, a grimace through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the shirt burst open on his furry chest, the breeches torn at the knees",
+   "victory": "feet apart, tipping the tarnished brass badge on his belt with one claw in a dry salute, the bundle under his arm, a faint tired smile, the wolf ears up, the tail behind him",
+   "serious": "feet apart, sighting along one shaft held upright before one eye, the bundle under his arm, a weary frown to the right, the wolf ears up, the tail behind him",
+   "leisure": "leaning back on one hip with the feet crossed, chewing the end of one arrow shaft like a stalk of grass, the bundle under his arm, eyes half shut, the wolf ears up",
+   "rest": {
+    "pose": "squatting on his heels, the bundle of arrow shafts across his knees, the thin tail curled round his feet, the wolf ears up",
+    "a": "dozing, the chin on his chest",
+    "b": "one eye opened, a tired sigh"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "fletcher's bench work, feet apart, the bundle under his arm, bending one warped arrow shaft straight over his knee with both paws, the wolf ears up, the tail behind him",
+    "a": "one arrow shaft held up to one eye, sighting along it",
+    "b": "the arrow shaft bent gently straight over his knee"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the bundle of arrow shafts under his left arm, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the bundle of arrow shafts under his left arm, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/ranged",
+   "cls": "Ranged",
+   "heritage": null,
+   "skin": null,
+   "look": "a lean grey wolf's narrow head with a long muzzle, smoky ash-grey fur with a pale buff chest, tired yellow eyes under heavy lids, grey frosting on the muzzle, short fur over his crown, no head hair, an older face",
+   "body_note": "a lean furry build: a slim furry chest with a buff chest, lean wiry furry arms, a narrow waist, long furry legs, a long thin grey tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "heartless sellsword",
+   "before": "shot a crossbow for whoever paid most, until his company sold him to cover its debts",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "magic": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 189,
+  "skill": "Magic",
+  "name": "Wolfkin storm-caller thrall",
+  "body": "an adult hunk furry build: broad furry shoulders, a firm furry chest with a pale silver chest, strong furry arms, a trim waist, long furry legs, a bushy slate tail",
+  "face": "a slate wolf's head with a sharp muzzle, slate-blue-grey fur with a pale silver chest, burning violet eyes, a spiky swept crest of electric-blue hair growing from his crown fur, a strong heavy jaw, a mature face",
+  "details": "a yellow silk scarf knotted round one bicep, kept from his old life",
+  "clothes": "a sleeveless faded ash vest hanging open over his furry chest, ragged dun trousers belted with a knotted cloth, bare feet; restraints: one plain iron cuff on his left ankle, nothing joined to it",
+  "gear": "a cracked focus crystal in one hand",
+  "colors": [
+   "ash",
+   "dun",
+   "yellow"
+  ],
+  "personality": "cocky, rebellious, hot-tempered",
+  "expression": "an angry, defiant glare and a curled lip",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "light",
+  "splash": "stamping forward with a furious step, the cracked focus crystal thrust up beside his head in one fist, blue lightning crackling round his arm, the bushy tail lashing, an angry, defiant glare at the viewer",
+  "faces": {
+   "neutral": "a sullen, angry glare, the violet eyes burning",
+   "happy": "a mocking, defiant sneer, the fangs showing",
+   "serious": "a furious snarl, the teeth gritted, the blue crest bristling",
+   "shocked": "startled outrage: the violet eyes wide, the brows furious, a crackle of sparks in the crest"
+  },
+  "sheet": {
+   "idle": "feet apart, leaning forward, tossing the cracked focus crystal in his right fist, small blue sparks spitting from it, the ears flat, glaring to the right, the tail behind him",
+   "windup": "feet apart, body twisted, the cracked focus crystal drawn back beside his right ear, blue lightning crackling round it, the teeth bared, the tail behind him",
+   "attack": "feet apart, the front knee bent, the cracked focus crystal punched out to the right, a jagged bolt of blue lightning forking out and ending in a crackling flash at full reach",
+   "hurt": "knocked back a step, the feet apart, the crystal clutched to his chest, a snarl through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the vest torn off one shoulder, the trousers torn at the knees",
+   "victory": "feet apart, the cracked crystal shaken at the sky at head height in a crackle of blue sparks, roaring a mocking laugh, the wolf ears up, the tail behind him",
+   "serious": "feet apart, the cracked crystal held before his face, sparks leaping between it and the claws of his other paw, a furious snarl to the right, the wolf ears up, the tail behind him",
+   "leisure": "feet apart, the crystal in his left fist, retying the yellow silk scarf on his bicep with his teeth, a sullen glare, the wolf ears up, the tail behind him",
+   "rest": {
+    "pose": "sitting on the ground with one knee up and a forearm over it, the cracked crystal in that paw, the bushy tail flicking, the wolf ears up",
+    "a": "glaring to the right",
+    "b": "eyes shut, a sour huff"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "forge, feet apart, heating one iron rivet red-hot on a small anvil with lightning from the cracked focus crystal, the wolf ears up, the tail behind him",
+    "a": "the cracked crystal held over one iron rivet on the small anvil, lightning crackling",
+    "b": "the iron rivet glowing red-hot on the small anvil, a mocking sneer"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the cracked focus crystal in his right fist, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the cracked focus crystal in his right fist, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/magic",
+   "cls": "Magic",
+   "heritage": null,
+   "skin": null,
+   "look": "a slate wolf's head with a sharp muzzle, slate-blue-grey fur with a pale silver chest, burning violet eyes, a spiky swept crest of electric-blue hair growing from his crown fur",
+   "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a pale silver chest, strong furry arms, a trim waist, long furry legs, a bushy slate tail",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "bad boy",
+   "before": "called down storms for a raider fleet and laughed at every captain who crossed him",
+   "rags_cut": "open",
+   "pieces": [
+    "one iron cuff at an ankle, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "spirit": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 193,
+  "skill": "Spirit",
+  "name": "Wolfkin spirit-drummer thrall",
+  "body": "an adult bara furry build: huge furry pecs with a cream chest, broad shoulders, thick rust-red furry arms, a thick solid waist, massive furry thighs, a bushy black-tipped tail, a thick furry chest",
+  "face": "a red wolf's broad head, rust-red fur with black-tipped ears, a cream chest, fierce amber eyes, a broad snarling muzzle, short fur over his crown, no head hair, a strong heavy jaw, a mature face",
+  "details": "a string of blue clay beads round one wrist, kept from his old life",
+  "clothes": "a faded sackcloth strip wrapped snug round his chest and over one shoulder, snug, close-fitting ragged knee breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, belted tight with a knotted cloth with nothing hanging from it, bare feet; restraints: iron fetters at both ankles joined by a short chain, and iron manacles on both wrists, the chain between them snapped, a few broken links trailing from each",
+  "gear": "a carved wooden spirit charm",
+  "colors": [
+   "sackcloth",
+   "faded grey",
+   "clay blue"
+  ],
+  "personality": "proud, prickly, fiercely unbowed",
+  "expression": "a furious snarl, the hackles up",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "heavy",
+  "splash": "the feet as far apart as the ankle chain allows, hips square to the viewer, wrenching both fists apart above his head, the snapped links whipping from his manacles, the spirit charm in one fist, the bushy tail lashing, a snarling roar at the viewer",
+  "faces": {
+   "neutral": "a sullen, angry glare, the amber eyes burning",
+   "happy": "a mocking, defiant sneer, the broad muzzle wrinkled",
+   "serious": "a furious snarl, the fangs bared",
+   "shocked": "startled outrage: the amber eyes wide, the brows furious, the black-tipped ears bolt upright"
+  },
+  "sheet": {
+   "idle": "the feet a short pace apart as the ankle chain allows, leaning forward, the carved spirit charm in his right fist, the broken links swinging from his manacles, a snarl to the right, the wolf ears up",
+   "windup": "the feet a short pace apart as the ankle chain allows, the spirit charm raised beside his right ear in his fist, red sparks swirling, the snapped links trailing, the tail behind him",
+   "attack": "the feet a short pace apart as the ankle chain allows, the spirit charm punched out to the right, a roaring stream of red spirit fire pouring out and ending in a flare, the broken links whipping from his manacles",
+   "hurt": "knocked back a short step as the ankle chain allows, the charm clutched to his chest, a snarl through bared fangs, the black-tipped ears flattened, the furry muzzle wrinkled, the chest wrap burst open on his furry chest, the breeches torn at the knees, the belt still tied",
+   "victory": "the feet a short pace apart as the ankle chain allows, both fists shaking the snapped links at the sky at head height, the spirit charm in one fist, a howling roar, the wolf ears up",
+   "serious": "the feet a short pace apart as the ankle chain allows, straining one leg against the ankle chain until it is taut, the charm held up before his muzzle, the broken links swinging, a furious snarl to the right, the wolf ears up",
+   "leisure": "the feet a short pace apart as the ankle chain allows, drumming a quick beat on his own thigh with his fists, the spirit charm in one, the broken links swinging, a fierce grin, the wolf ears up",
+   "rest": {
+    "pose": "sitting on the ground with the legs out crossed at the fettered ankles, the charm in his fist on his thigh, the broken links trailing from his manacles, the bushy tail flicking, the wolf ears up",
+    "a": "glaring to the right",
+    "b": "rubbing the blue clay beads on his wrist, eyes shut"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "drumming for the resting crew, the feet a short pace apart as the ankle chain allows, beating a rhythm on one small upturned bucket at his feet, the spirit charm in his right fist, the broken links swinging, the wolf ears up",
+    "a": "both fists raised over the small upturned bucket, the snapped links swinging",
+    "b": "both fists struck down on the small upturned bucket, a howl, the snapped links swinging"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the carved spirit charm in his right fist, the broken links swinging from his manacles, the wolf ears up",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the carved spirit charm in his right fist, the broken links swinging from his manacles"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/spirit",
+   "cls": "Spirit",
+   "heritage": null,
+   "skin": null,
+   "look": "a red wolf's broad head, rust-red fur with black-tipped ears, a cream chest, fierce amber eyes, a broad snarling muzzle, short fur over his crown, no head hair",
+   "body_note": "a bara furry build: huge furry pecs with a cream chest, broad shoulders, thick rust-red furry arms, a thick solid waist, massive furry thighs, a bushy black-tipped tail",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "large",
+   "furry": "furry",
+   "archetype_family": "tsundere",
+   "before": "drummed for his clan's spirit rites and swore he would drum again on the slavers' graves",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+   ],
+   "collar": "none"
+  }
+ },
+ "nature": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 192,
+  "skill": "Nature",
+  "name": "Wolfkin orchard-keeper thrall",
+  "body": "an adult bara furry build: huge furry pecs with a cream chest, broad shoulders, thick furry arms, a thick solid waist, massive furry thighs, a bushy grizzled tail tucked low, a thick furry chest",
+  "face": "a timber wolf's broad head with a heavy brow and a long angular muzzle, grizzled brown-grey fur with a pale cream chest, wide nervous hazel eyes, grey frosting on the muzzle, short fur over his crown, no head hair, a weathered older face, a strong heavy jaw, a mature face",
+  "details": "a red-painted wooden apple on a cord at his belt, kept from his old life",
+  "clothes": "a long faded oatmeal smock to the knee with long sleeves, belted with a knotted cloth, ragged trousers, bare feet; no restraints",
+  "gear": "a basket of apples held to his chest",
+  "colors": [
+   "oatmeal",
+   "grey",
+   "apple red"
+  ],
+  "personality": "nervous, kind, easily startled",
+  "expression": "wide, frightened eyes, the ears pinned flat",
+  "persona": "Fearful",
+  "temperament": "Fearful",
+  "weight": "none",
+  "splash": "flinching back mid-step from a sudden sound, the basket of apples clutched up before his chest in both arms, two apples bouncing out of it, the grizzled tail tucked, the ears flat, wide frightened eyes at the viewer",
+  "faces": {
+   "neutral": "a worried, uneasy look, the hazel eyes darting",
+   "happy": "a timid, relieved little smile",
+   "serious": "a trembling attempt at a brave frown, the ears half flat",
+   "shocked": "the hazel eyes wide with fright, a big sweat drop, the grizzled fur standing on end"
+  },
+  "sheet": {
+   "idle": "feet apart, knees bent, the basket of apples clutched to his chest, glancing over his shoulder, the tail tucked low, a worried look to the right, the wolf ears up",
+   "windup": "feet apart, one apple raised beside his ear in his right paw, the basket hugged in his left arm, eyes squeezed shut, the tail behind him",
+   "attack": "feet apart, the front knee bent, a panicked overarm throw of one apple to the right, the apple flying straight to full reach, the basket in his other arm",
+   "hurt": "shrinking back a step, the feet apart, the basket hugged to his chest, a yelp through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the tail tucked, the smock burst open on his furry chest, the trousers torn at the knees",
+   "victory": "feet apart, peeking over the top of the basket of apples held up to his nose, a timid relieved little smile, the ears lifting, the tail behind him",
+   "serious": "feet apart, the basket of apples held out before him like a shield, the ears flat, a trembling attempt at a brave frown to the right, the tail behind him",
+   "leisure": "feet apart, polishing one red apple on his smock and sniffing it, the basket in the crook of his arm, a small calm smile, the wolf ears up, the tail behind him",
+   "rest": {
+    "pose": "sitting hunched with his knees drawn up, the basket of apples hugged against his shins, the grizzled tail wrapped round his feet, the wolf ears up",
+    "a": "nibbling one apple, the ears twitching",
+    "b": "starting at a sound, the apple held still"
+   },
+   "work": {
+    "trade": "Nature",
+    "pose": "orchard, feet apart, snipping one twig from a small potted apple sapling with a little pruning knife, the basket of apples at his feet, the wolf ears up, the tail behind him",
+    "a": "the little pruning knife at the sapling's twig, the basket of apples at his feet",
+    "b": "the twig snipped and falling from the sapling, a nervous glance aside"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the basket of apples clutched to his chest in both arms, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the basket of apples clutched to his chest in both arms, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/nature",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a timber wolf's broad head with a heavy brow and a long angular muzzle, grizzled brown-grey fur with a pale cream chest, wide nervous hazel eyes, grey frosting on the muzzle, short fur over his crown, no head hair, a weathered older face",
+   "body_note": "a bara furry build: huge furry pecs with a cream chest, broad shoulders, thick furry arms, a thick solid waist, massive furry thighs, a bushy grizzled tail tucked low",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "paranoid",
+   "before": "tended a hillside orchard alone and jumped at every snapping twig",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "athletics": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 196,
+  "skill": "Athletics",
+  "name": "Wolfkin stone-lifter thrall",
+  "body": "an adult bara furry build: huge white furry pecs with a cream chest, boulder shoulders, thick furry arms, a thick solid waist, massive furry thighs, a thick white tail, a thick furry chest",
+  "face": "an arctic wolf's broad head, thick snow-white fur with a cream chest, warm pale-yellow eyes, a long scarred muzzle grey at the tip, a long black braid of hair growing from his crown fur and hanging down his back, a mature face",
+  "details": "a vermilion bead knotted at the end of his braid, kept from his old life",
+  "clothes": "a long-sleeved faded dun tunic to mid-thigh, belted with a knotted cloth, ragged grey trousers, cloth foot wraps; restraints: a thick riveted iron collar with an iron ring at its front and a short length of chain hanging from one side, loose and low on his collarbones with clear space at his throat, and iron manacles on both wrists joined by a short chain",
+  "gear": "a stone block carried on one shoulder",
+  "colors": [
+   "dun",
+   "grey",
+   "vermilion"
+  ],
+  "personality": "gentle, simple, eager to please",
+  "expression": "a mild, obliging smile",
+  "persona": "Docile",
+  "temperament": "Docile",
+  "weight": "middle",
+  "splash": "mid-stride, heaving the stone block up from his chest onto his shoulder with both chained hands under it, the short wrist chain taut, the long black braid swinging, the thick white tail out for balance, a soft, eager-to-please smile at the viewer",
+  "faces": {
+   "neutral": "a soft, easygoing look, waiting to be told what to do",
+   "happy": "a big, simple, happy grin, the scarred muzzle lifted",
+   "serious": "trying to look stern: a puzzled frown",
+   "shocked": "blinking, red-eared confusion: the pale eyes gone to small dots, a squiggle mouth"
+  },
+  "sheet": {
+   "idle": "feet apart, rocking gently, the stone block stood on end against his right shoulder in both chained hands, its top no higher than his head, a soft smile to the right, the wolf ears up",
+   "windup": "feet apart, knees bent, the stone block lowered to his chest in both chained hands, the chain taut, the cheeks puffed, the wolf ears up, the tail behind him",
+   "attack": "feet planted apart, the front knee bent, a mighty two-handed shove of the stone block out to the right from both chained hands, the block tumbling to full reach",
+   "hurt": "rocked back a step, the feet apart, the stone block hugged to his chest in both chained hands, a grunt through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the tunic burst open on his white furry chest, the trousers torn at the knees",
+   "victory": "feet apart, the stone block hoisted to chest height in both chained hands, a big simple happy grin, the thick tail swinging, the wolf ears up",
+   "serious": "feet apart, the stone block stood at his feet, both chained hands resting on top of it, the chest puffed, a puzzled stern frown to the right, the wolf ears up",
+   "leisure": "feet apart, the stone block at his feet, both chained hands smoothing the vermilion bead at the end of his braid, a soft dreamy smile, the wolf ears up, the tail behind him",
+   "rest": {
+    "pose": "sitting on the stone block, the legs out crossed at the ankle, both chained hands in his lap, the white tail curled round, the wolf ears up",
+    "a": "eating one hunk of bread",
+    "b": "chewing, a happy hum"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "work yard, feet apart, stacking the stone block onto one other stone at his feet with both chained hands, the wolf ears up, the tail behind him",
+    "a": "the stone block lifted at his chest in both chained hands, one stone at his feet",
+    "b": "the stone block set down on the stone at his feet, a proud grin"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the stone block stood on end against his right shoulder in both chained hands, its top no higher than his head, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the stone block stood on end against his right shoulder in both chained hands, its top no higher than his head, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/athletics",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "an arctic wolf's broad head, thick snow-white fur with a cream chest, warm pale-yellow eyes, a long scarred muzzle grey at the tip, a long black braid of hair growing from his crown fur and hanging down his back",
+   "body_note": "a bara furry build: huge white furry pecs with a cream chest, boulder shoulders, thick furry arms, a thick solid waist, massive furry thighs, a thick white tail",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "golden himbo",
+   "before": "lifted and hauled stones for a quarry boss and never once asked for rest",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "hanging",
+    "front": "ring"
+   }
+  }
+ },
+ "mining": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 188,
+  "skill": "Mining",
+  "name": "Wolfkin coal-miner thrall",
+  "body": "an adult musclegut furry build: a broad thick furry chest with a tan chest, massive furry arms, a big round firm furry belly, thick heavy legs, a bushy sable tail",
+  "face": "a dark sable wolf's broad head, sable-brown fur with a tan chest and belly, steady brown eyes, grey frosting at the muzzle, coal dust in the fur, short fur over his crown, no head hair, a strong heavy jaw, a mature face",
+  "details": "a faded green miner's kerchief knotted round one wrist, kept from his old life",
+  "clothes": "short ragged sackcloth breeches belted with a knotted cloth, his furry chest bare, bare feet black with coal dust; restraints: a riveted iron band collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a short pick",
+  "colors": [
+   "sackcloth",
+   "coal grey",
+   "faded green"
+  ],
+  "personality": "quiet, steady, unbreakable",
+  "expression": "a calm, tired, steady look",
+  "persona": "Enduring",
+  "temperament": "Enduring",
+  "weight": "light",
+  "splash": "feet braced wide, dragging the short pick back through a heavy two-handed swing, coal dust flying off his sable fur, the bushy tail out for balance, a calm, tired, steady look at the viewer",
+  "faces": {
+   "neutral": "a calm, steady look, the brown eyes steady",
+   "happy": "a slow, quiet smile under the frosted muzzle",
+   "serious": "a hard, level stare, the jaw set",
+   "shocked": "the brown eyes wide, the brows up, a sweat drop cutting through the coal dust"
+  },
+  "sheet": {
+   "idle": "feet apart, stretching his back with one paw, the short pick hanging from his other paw at his side, coal dust drifting, a steady look to the right, the wolf ears up",
+   "windup": "feet apart, the short pick drawn back upright beside his right shoulder in both paws, the pick head by his ear, the jaw set, the tail behind him",
+   "attack": "feet planted apart, the front knee bent, a heavy two-handed overhand pick swing to the right, the pick head biting out at full reach, coal chips flying",
+   "hurt": "rocked back a step, the feet apart, the short pick clutched to his chest, a grunt through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the green kerchief torn from his wrist, the breeches torn at the hems, the belt still tied",
+   "victory": "feet apart, the short pick lowered, wiping his brow with the back of a paw, a slow quiet smile, the wolf ears up, the tail behind him",
+   "serious": "feet apart, the short pick planted head-down with both paws on the haft, leaning on it, a hard level stare to the right, the wolf ears up, the tail behind him",
+   "leisure": "feet apart, knotting the faded green kerchief round his wrist with his teeth, the pick leaning against his leg, the wolf ears up, the tail behind him",
+   "rest": {
+    "pose": "sitting on the ground leaning on the upright pick haft, one knee up with a paw over it, the bushy tail curled, the wolf ears up",
+    "a": "a slow breath, eyes on the right",
+    "b": "coughing coal dust into his fist"
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "coal seam, feet apart, prising one lump of coal loose from the ground with the short pick, levering the haft back, the wolf ears up, the tail behind him",
+    "a": "the short pick's point wedged under one lump of coal",
+    "b": "the lump of coal levered up, the pick haft pulled back"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the short pick hanging from his right paw at his side, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the short pick hanging from his right paw at his side, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/mining",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a dark sable wolf's broad head, sable-brown fur with a tan chest and belly, steady brown eyes, grey frosting at the muzzle, coal dust in the fur, short fur over his crown, no head hair",
+   "body_note": "a musclegut furry build: a broad thick furry chest with a tan chest, massive furry arms, a big round firm furry belly, thick heavy legs, a bushy sable tail",
+   "body_hair": null,
+   "body": "musclegut",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "stoic warrior",
+   "before": "worked a coal seam for twenty years and carried his crew out of a cave-in",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "cooking": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 187,
+  "skill": "Cooking",
+  "name": "Wolfkin camp-cook thrall",
+  "body": "an adult musclegut furry build: a broad thick furry chest with a cream chest, massive furry arms, a big round firm furry belly, thick heavy legs, a thick brindled tail",
+  "face": "a brindled wolf's broad head, warm buff-and-black brindled fur with a cream chest and belly, warm brown eyes with laugh lines, a thick grey-streaked muzzle ruff, short fur over his crown, no head hair, a mature face, a strong heavy jaw",
+  "details": "a dented copper mug hung at his belt, kept from his old life",
+  "clothes": "a faded oatmeal shirt with the sleeves rolled up, wrapped snug and belted with a knotted cloth, a stained apron cloth tied snug round his belly, snug grey breeches, bare feet; restraints: a thin hammered iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "gear": "a big wooden ladle",
+  "colors": [
+   "oatmeal",
+   "grey",
+   "copper"
+  ],
+  "personality": "warm, steady, fatherly",
+  "expression": "a calm, steady look and a slow, kind smile",
+  "persona": "Enduring",
+  "temperament": "Enduring",
+  "weight": "light",
+  "splash": "swinging the big wooden ladle up in a wide stirring sweep mid-step, a long splash of stew arcing off it, the other paw on his round belly, the brindled tail swinging, a calm, tired, steady look at the viewer",
+  "faces": {
+   "neutral": "a calm, steady look, the brown eyes crinkled",
+   "happy": "a slow, warm fatherly smile",
+   "serious": "a hard, level stare, the jaw set",
+   "shocked": "cartoonish: the brown eyes gone to big white circles, the muzzle ruff puffed out, a big sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, rocking on his heels, the big wooden ladle stood upright against his shoulder, the other paw patting his belly, a steady fatherly look to the right, the wolf ears up",
+   "windup": "feet apart, the big ladle drawn back upright beside his right shoulder in both paws, the jaw set, the wolf ears up, the tail behind him",
+   "attack": "feet apart, the front knee bent, a big overhand thwack of the wooden ladle out to the right, a splash of hot stew flying off it to full reach",
+   "hurt": "rocked back a step, the feet apart, the ladle clutched to his chest, a grunt through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the shirt burst open on his furry chest, the breeches torn at the knees, the apron still tied",
+   "victory": "feet apart, tasting from the ladle with a slow satisfied nod, the other thumb up at chest height, the wolf ears up, the tail behind him",
+   "serious": "feet apart, the ladle pointed to the right like a sergeant's baton, the other fist on his hip, a hard level stare, the wolf ears up, the tail behind him",
+   "leisure": "feet apart, sipping from the dented copper mug, the ladle in his other paw at his side, eyes shut, a quiet smile, the wolf ears up, the tail behind him",
+   "rest": {
+    "pose": "sitting cross-legged, the big wooden ladle across his lap, the brindled tail curled round, the wolf ears up",
+    "a": "dozing, the chin on his chest",
+    "b": "a slow contented sigh"
+   },
+   "work": {
+    "trade": "Cooking",
+    "pose": "camp kitchen, feet apart, stirring one big pot at his feet with the big wooden ladle, the wolf ears up, the tail behind him",
+    "a": "the big wooden ladle stirring in the pot at his feet",
+    "b": "the big wooden ladle lifted to his muzzle to taste, the pot at his feet"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the big wooden ladle held upright in his right paw, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the big wooden ladle held upright in his right paw, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/cooking",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a brindled wolf's broad head, warm buff-and-black brindled fur with a cream chest and belly, warm brown eyes with laugh lines, a thick grey-streaked muzzle ruff, short fur over his crown, no head hair, a mature face",
+   "body_note": "a musclegut furry build: a broad thick furry chest with a cream chest, massive furry arms, a big round firm furry belly, thick heavy legs, a thick brindled tail",
+   "body_hair": null,
+   "body": "musclegut",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "daddy",
+   "before": "cooked for a mercenary company for fifteen years and fed every recruit like a son",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "crafting": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 186,
+  "skill": "Crafting",
+  "name": "Wolfkin wheelwright thrall",
+  "body": "an adult hunk furry build: broad furry shoulders, a firm furry chest with a cream chest, strong furry arms, a trim waist, sturdy furry legs, a fluffy golden tail",
+  "face": "a golden-fawn wolf's head, warm golden-fawn fur with a cream muzzle, chest and belly, bright sky-blue eyes, a big open grin, a spiky swept shock of orange hair growing from his crown fur, a strong heavy jaw, a mature face",
+  "details": "a bright green bandana tied round one forearm, kept from his old life",
+  "clothes": "a sleeveless faded ash shirt hanging open over his furry chest, sawdusty dun trousers belted with a knotted cloth, bare feet; restraints: a hinged iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, and iron manacles on both wrists joined by a short chain",
+  "gear": "a half-finished wooden wheel spoke",
+  "colors": [
+   "ash",
+   "dun",
+   "bright green"
+  ],
+  "personality": "sunny, loud, easygoing",
+  "expression": "a big, bright grin, the ears up",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "middle",
+  "splash": "spinning on one heel, twirling the half-finished wooden spoke round in both chained hands like a baton, the wrist chain flicking, the orange hair flying, the golden tail flaring, a big bright grin at the viewer",
+  "faces": {
+   "neutral": "an easy, contented smile, the sky-blue eyes bright",
+   "happy": "a big laughing grin, the eyes squeezed shut",
+   "serious": "puffed cheeks and a sulky frown",
+   "shocked": "a round-mouthed 'oh', the sky-blue eyes wide, the orange hair standing on end"
+  },
+  "sheet": {
+   "idle": "feet apart, bouncing on his heels, tapping the wooden spoke against his chained palm, the golden tail swinging, a big grin to the right, the wolf ears up",
+   "windup": "feet apart, the wooden spoke drawn up upright beside his right shoulder in both chained hands, a gleeful grin, the wolf ears up, the tail behind him",
+   "attack": "feet apart, the front knee bent, a two-handed swing of the wooden spoke out to the right in both chained hands, a burst of sawdust at full reach, the wrist chain taut",
+   "hurt": "staggered back a step, the feet apart, the spoke clutched to his chest in both chained hands, a grimace through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the open shirt torn from his shoulders, the trousers torn at the knees",
+   "victory": "hopping on his toes, the wooden spoke held up at head height in both chained hands, a big laughing grin, the wolf ears up, the tail behind him",
+   "serious": "feet apart, sighting down the wooden spoke held upright before one eye in both chained hands, puffed cheeks and a sulky frown to the right, the wolf ears up, the tail behind him",
+   "leisure": "feet apart, singing loudly with the head thrown back, the wooden spoke tapped like a drumstick on his chained palm, the wolf ears up, the tail behind him",
+   "rest": {
+    "pose": "sitting with his legs stretched out and crossed at the ankle, the spoke across his thighs under both chained hands, the golden tail curled, the wolf ears up",
+    "a": "whistling, eyes shut",
+    "b": "a big yawn"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "workshop, feet apart, shaving the wooden spoke smooth with a small drawknife in both chained hands, the wolf ears up, the tail behind him",
+    "a": "the small drawknife drawn down the wooden spoke, a curl of shaving",
+    "b": "the wooden spoke turned and sighted, a big grin"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the wooden spoke held at his chest in both chained hands, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the wooden spoke held at his chest in both chained hands, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/crafting",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a golden-fawn wolf's head, warm golden-fawn fur with a cream muzzle, chest and belly, bright sky-blue eyes, a big open grin, a spiky swept shock of orange hair growing from his crown fur",
+   "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a cream chest, strong furry arms, a trim waist, sturdy furry legs, a fluffy golden tail",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "genki",
+   "before": "built cart wheels in a river town and sang so loud the neighbours complained",
+   "rags_cut": "open",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "tailoring": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 185,
+  "skill": "Tailoring",
+  "name": "Wolfkin weaver thrall",
+  "body": "an adult hunk furry build: broad furry shoulders, a firm furry chest with a white chest, strong furry arms, a trim waist, long furry legs, a fluffy cream tail",
+  "face": "a cream-white wolf's head with a soft long muzzle, cream fur with a pale gold tint on the ears, a white chest, warm amber eyes, long straight chestnut hair growing from his crown fur and tied back at the nape, a strong heavy jaw, a mature face",
+  "details": "a rose-red woven band round one wrist, kept from his old life",
+  "clothes": "a long faded flax-coloured tunic with long sleeves, belted with a knotted cloth, ragged trousers, bare feet; no restraints",
+  "gear": "a bolt of undyed cloth under one arm",
+  "colors": [
+   "flax",
+   "bone",
+   "rose red"
+  ],
+  "personality": "loyal, gentle, devoted to whoever he serves",
+  "expression": "a warm, devoted smile, the ears soft",
+  "persona": "Devoted",
+  "temperament": "Devoted",
+  "weight": "none",
+  "splash": "turning on one foot to fling the bolt of undyed cloth open, a long length of it unrolling in a wide wave beside him, the bolt in his other paw, the fluffy cream tail swinging, a warm devoted smile at the viewer",
+  "faces": {
+   "neutral": "a gentle, attentive look, the amber eyes soft",
+   "happy": "a glowing, adoring smile",
+   "serious": "a worried frown, eager to help, the ears forward",
+   "shocked": "dismay: the amber eyes wide, one paw to his chest"
+  },
+  "sheet": {
+   "idle": "feet apart, the bolt of cloth under his left arm, smoothing its edge with his right paw, the ears forward, an attentive smile to the right, the tail behind him",
+   "windup": "feet apart, a length of cloth unrolled and wrapped round his right fist, the bolt under his left arm, eyes on the right, the wolf ears up, the tail behind him",
+   "attack": "feet apart, the front knee bent, a snap of a long length of cloth out to the right from the bolt, the cloth cracking out level to full reach",
+   "hurt": "staggered back a step, the feet apart, the bolt clutched to his chest, a grimace through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the tunic burst open on his furry chest, the trousers torn at the knees",
+   "victory": "feet together, holding the bolt of cloth out to the right in both paws like a gift, a glowing adoring smile, the wolf ears up, the tail behind him",
+   "serious": "feet apart, the bolt of cloth held up before him in both arms, checking the weave closely, a worried frown to the right, the wolf ears up, the tail behind him",
+   "leisure": "feet apart, turning the rose-red woven band on his wrist, the bolt under his other arm, a soft homesick smile, the wolf ears up, the tail behind him",
+   "rest": {
+    "pose": "sitting in seiza on his heels, the bolt of cloth across his knees, both paws resting on it, the cream tail curled beside him, the wolf ears up",
+    "a": "eyes shut, humming",
+    "b": "a contented sigh"
+   },
+   "work": {
+    "trade": "Tailoring",
+    "pose": "feet apart, the bolt of cloth under his left arm, cutting one length of cloth from it with a pair of shears, the wolf ears up, the tail behind him",
+    "a": "the shears opened at the cloth's edge, the bolt under his arm",
+    "b": "the shears snapped shut, the cut length hanging from his paw"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the bolt of undyed cloth under his left arm, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the bolt of undyed cloth under his left arm, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/tailoring",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a cream-white wolf's head with a soft long muzzle, cream fur with a pale gold tint on the ears, a white chest, warm amber eyes, long straight chestnut hair growing from his crown fur and tied back at the nape",
+   "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a white chest, strong furry arms, a trim waist, long furry legs, a fluffy cream tail",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "loyal retainer",
+   "before": "wove cloth on his mother's loom, then for a noble household he served for twenty years",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "survival": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 195,
+  "skill": "Survival",
+  "name": "Wolfkin mountain-tracker thrall",
+  "body": "an adult big bear furry build: a broad barrel furry chest with a pale ash chest, a thick round furry belly over solid muscle, heavy furry arms, thick legs, a big bushy dark tail",
+  "face": "a dark grey wolf's massive broad head, storm-grey fur with a pale ash chest and belly, cold pale-green eyes, a heavy notched muzzle, a wild shaggy mane of black hair growing from his crown fur and spilling over his shoulders, a strong heavy jaw, a mature face",
+  "details": "an ochre-yellow bone bead in his mane, kept from his old life",
+  "clothes": "a strip of faded dun cloth wrapped snug round his chest, snug ragged grey breeches bound at the calves with cloth strips, bare feet; restraints: iron fetters at both ankles joined by a short chain, and heavy iron manacles on both wrists joined by a short chain",
+  "gear": "a bundle of firewood under one arm",
+  "colors": [
+   "dun",
+   "grey",
+   "ochre"
+  ],
+  "personality": "wild, patient, savage",
+  "expression": "a calm, chilling smile, the eyes never leaving you",
+  "persona": "Menacing",
+  "temperament": "Menacing",
+  "weight": "heavy",
+  "splash": "leaning in with a slow heavy step as far as the ankle chain allows, pulling the wrist chain taut before his chest, the firewood clamped under one arm, the black mane spilling, a calm chilling smile at the viewer",
+  "faces": {
+   "neutral": "a calm, cold, watchful face, the pale-green eyes unblinking",
+   "happy": "a slow smile that never reaches the eyes",
+   "serious": "a cold, flat, murderous stare down the notched muzzle",
+   "shocked": "a brief start: the pale-green eyes slightly widened, the mouth still calm"
+  },
+  "sheet": {
+   "idle": "the feet a short pace apart as the ankle chain allows, the firewood bundle under his left arm, both chained hands at his chest slowly testing the wrist chain, a chilling smile to the right, the wolf ears up",
+   "windup": "the feet a short pace apart as the ankle chain allows, one thick log from the bundle raised beside his right shoulder in both chained hands, the bundle under his arm, the wolf ears up",
+   "attack": "the feet a short pace apart as the ankle chain allows, a two-handed swing of one thick log out to the right in both chained hands, the wrist chain taut, bark splinters flying at full reach",
+   "hurt": "knocked back a short step as the ankle chain allows, the firewood clutched to his side, both chained hands up, a snarl through bared fangs, the notched ears flattened, the furry muzzle wrinkled, the chest wrap burst open on his furry chest, the breeches torn at the knees",
+   "victory": "the feet a short pace apart as the ankle chain allows, slowly snapping one stick of firewood in both chained hands at chest height, a slow cold smile, the wolf ears up",
+   "serious": "the feet a short pace apart as the ankle chain allows, the head lowered, sniffing the air to the right like a tracker, both chained hands at his chest, the firewood under his arm, a cold flat stare, the wolf ears up",
+   "leisure": "the feet a short pace apart as the ankle chain allows, both chained hands turning the ochre bone bead in his mane, the firewood bundle at his feet, a faint smile, the wolf ears up",
+   "rest": {
+    "pose": "sitting on the ground with the legs out crossed at the fettered ankles, the firewood at his hip, both chained hands in his lap, the wrist chain run through an iron ring staked in the ground beside him, the wolf ears up",
+    "a": "watching to the right, unblinking",
+    "b": "a slow smile, eyes shut"
+   },
+   "work": {
+    "trade": "Survival",
+    "pose": "hunter's lodge, the feet a short pace apart as the ankle chain allows, stretching one small hide on a willow hoop with both chained hands, the firewood at his feet, the wolf ears up",
+    "a": "both chained hands pulling the small hide taut on the willow hoop",
+    "b": "the hide lashed tight on the willow hoop and held up, a slow smile"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the bundle of firewood under his left arm, both chained hands at his chest, the wolf ears up",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the bundle of firewood under his left arm, both chained hands at his chest"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/survival",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a dark grey wolf's massive broad head, storm-grey fur with a pale ash chest and belly, cold pale-green eyes, a heavy notched muzzle, a wild shaggy mane of black hair growing from his crown fur and spilling over his shoulders",
+   "body_note": "a big bear furry build: a broad barrel furry chest with a pale ash chest, a thick round furry belly over solid muscle, heavy furry arms, thick legs, a big bushy dark tail",
+   "body_hair": null,
+   "body": "bear",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "wild barbarian",
+   "before": "tracked prey through the mountain snows for a raider band and never lost a trail",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "artistry": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 190,
+  "skill": "Artistry",
+  "name": "Wolfkin court-singer thrall",
+  "body": "an adult bara furry build: huge furry pecs with a pale grey chest, broad shoulders, thick silver furry arms, a thick waist, massive furry thighs, a long silver tail, a thick furry chest",
+  "face": "a silver wolf's long refined head, silver-white fur with a pale grey chest, pale golden eyes, a long elegant muzzle, a long flowing mane of sleek platinum hair growing from his crown fur and swept over one shoulder, a strong heavy jaw, a mature face",
+  "details": "a sapphire-blue ring on one finger, kept from his old life",
+  "clothes": "the remains of a fine shirt: a sleeveless faded bone linen shirt hanging open over his furry chest, ragged grey trousers belted with a knotted cloth sash, bare feet; restraints: one plain iron cuff on his right ankle, nothing joined to it",
+  "gear": "a small harp",
+  "colors": [
+   "bone",
+   "grey",
+   "sapphire"
+  ],
+  "personality": "aloof, refined, offended by hardship",
+  "expression": "a haughty, offended look down his long muzzle",
+  "persona": "Captured noble",
+  "temperament": "Captured noble",
+  "weight": "light",
+  "splash": "turning his head with a proud toss mid-step, sweeping one paw across the strings of the small harp held at his hip, the long platinum mane flung back, one foot stepping forward, a haughty, offended look down his muzzle at the viewer",
+  "faces": {
+   "neutral": "an aloof, offended look, the chin raised",
+   "happy": "a thin, superior smile",
+   "serious": "an icy, outraged glare, the golden eyes narrowed",
+   "shocked": "affronted: the golden eyes wide, the mouth open, the platinum mane bristling"
+  },
+  "sheet": {
+   "idle": "feet apart, the chin raised, the small harp in the crook of his left arm, plucking one string with a disdainful claw, a haughty look to the right, the wolf ears up",
+   "windup": "feet apart, the small harp drawn up before his chest, the right paw raised beside his ear ready to strike the strings, a sneer, the tail behind him",
+   "attack": "feet apart, the front knee bent, a fierce sweep of the claws across the small harp, a ring of silver sound waves rolling out to the right and ending in a ringing burst",
+   "hurt": "staggered back a step, the feet apart, the harp hugged to his chest, a grimace through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the shirt torn off one shoulder, the trousers torn at the knees, the sash belt still tied",
+   "victory": "feet together, a stiff courtly bow to the right, the harp held at his side, a thin superior smile, the wolf ears up, the tail behind him",
+   "serious": "feet apart, the harp held upright before him like a shield, an icy outraged glare to the right, the wolf ears up, the tail behind him",
+   "leisure": "feet apart, admiring the sapphire ring on his finger at arm's length, the harp in the crook of his other arm, a thin pleased smile, the wolf ears up, the tail behind him",
+   "rest": {
+    "pose": "sitting sideways with his legs folded under him, the back straight, the harp in his lap, the long silver tail curled round, the wolf ears up",
+    "a": "brushing dust off his mane with a pained look",
+    "b": "a long offended sigh"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "singing for the resting crew, feet apart, playing the small harp in the crook of his arm, the muzzle raised in song, the wolf ears up, the tail behind him",
+    "a": "the claws sweeping down the harp strings, the muzzle open in song",
+    "b": "the paw lifted from the harp in a flourish, eyes shut"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small harp held in the crook of his left arm, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the small harp held in the crook of his left arm, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/artistry",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a silver wolf's long refined head, silver-white fur with a pale grey chest, pale golden eyes, a long elegant muzzle, a long flowing mane of sleek platinum hair growing from his crown fur and swept over one shoulder",
+   "body_note": "a bara furry build: huge furry pecs with a pale grey chest, broad shoulders, thick silver furry arms, a thick waist, massive furry thighs, a long silver tail",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "aloof prince",
+   "before": "sang for a mountain prince's hall and was the prince's favourite until the hall fell",
+   "rags_cut": "open",
+   "pieces": [
+    "one iron cuff at an ankle, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "negotiation": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 186,
+  "skill": "Negotiation",
+  "name": "Wolfkin pelt-broker thrall",
+  "body": "an adult hunk furry build: broad furry shoulders, a firm furry chest with a cream chest, strong furry arms, a trim waist, strong furry legs, a sandy tail",
+  "face": "a dun wolf's head with a long muzzle, sandy dun fur with a cream chest, sardonic half-lidded brown eyes, a grey-flecked muzzle, short shaggy fur over his crown, no head hair, a strong heavy jaw, a mature face",
+  "details": "a faded purple trader's token on a cord at his belt, kept from his old life",
+  "clothes": "short ragged ash trousers rolled to the knee and belted with a knotted cloth, his furry chest bare, bare feet; restraints: rough rawhide cuffs at both wrists tied together with cord",
+  "gear": "a small set of brass hand scales",
+  "colors": [
+   "ash",
+   "sackcloth",
+   "faded purple"
+  ],
+  "personality": "dry, jaded, sardonic",
+  "expression": "a tired, resigned half-smile with one ear cocked",
+  "persona": "Resigned",
+  "temperament": "Resigned",
+  "weight": "middle",
+  "splash": "slouching into a sideways step, swinging the small brass hand scales round on two fingers of his bound hands so the pans twirl out, the sandy tail low, a tired, resigned half-smile at the viewer",
+  "faces": {
+   "neutral": "a quiet, tired look, the brown eyes half lidded",
+   "happy": "a faint, sardonic smile",
+   "serious": "a weary frown",
+   "shocked": "a tired flinch, the brown eyes wide, a sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, slouched, the hand scales dangling from both bound hands at his waist, the pans swaying, a tired look to the right, the wolf ears up, the tail behind him",
+   "windup": "feet apart, the hand scales swung back across his body to his left hip in both bound hands, a weary squint, the wolf ears up, the tail behind him",
+   "attack": "feet apart, the front knee bent, a two-handed swing of the brass hand scales out to the right in both bound hands, the pans flinging out a spray of copper coins at full reach",
+   "hurt": "staggered back a step, the feet apart, both bound hands clutching the scales to his chest, a grimace through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the trader's token cord torn from his belt, the trousers torn at the knees, the knotted belt still tied",
+   "victory": "feet apart, both bound hands holding the scales up balanced at chest height, a dry faint smile, one brow raised, the wolf ears up, the tail behind him",
+   "serious": "feet apart, both bound hands holding the scales up before his eyes, a weary frown to the right, the wolf ears up, the tail behind him",
+   "leisure": "feet apart, both bound hands turning the faded purple token from his belt, a faint tired smile, the scales hooked on one finger, the wolf ears up, the tail behind him",
+   "rest": {
+    "pose": "kneeling on one knee, both bound hands resting on the raised knee, the brass scales hanging from them, the sandy tail across his heel, the wolf ears up",
+    "a": "a slow sigh, eyes half shut",
+    "b": "dozing, the head tipped"
+   },
+   "work": {
+    "trade": "Negotiation",
+    "pose": "trading post, feet apart, weighing one small sack of salt on the brass hand scales held up in both bound hands, the wolf ears up, the tail behind him",
+    "a": "the small sack of salt set into one pan, the pans swinging",
+    "b": "the pans level with the small sack of salt, a weary nod to the right"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the brass hand scales dangling from both bound hands at his waist, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the brass hand scales dangling from both bound hands at his waist, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/negotiation",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a dun wolf's head with a long muzzle, sandy dun fur with a cream chest, sardonic half-lidded brown eyes, a grey-flecked muzzle, short shaggy fur over his crown, no head hair",
+   "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a cream chest, strong furry arms, a trim waist, strong furry legs, a sandy tail",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "jaded cynic",
+   "before": "brokered pelts at the border trading posts and knew every trick because he had used them all",
+   "rags_cut": "bare",
+   "pieces": [
+    "hide cuffs at the wrists tied together with cord"
+   ],
+   "collar": "none"
+  }
+ },
+ "leadership": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 188,
+  "skill": "Leadership",
+  "name": "Wolfkin village-headman thrall",
+  "body": "an adult hunk furry build: broad furry shoulders, a firm furry chest with a white chest, strong furry arms, a trim waist, strong furry legs, a bushy grey tail",
+  "face": "a grey wolf's open, friendly head, soft mid-grey fur with a white muzzle, chest and belly, warm honest blue eyes, a broad kind muzzle, a swept wave of sandy-blond hair growing from his crown fur, a strong heavy jaw, a mature face",
+  "details": "a faded teal headman's sash knotted round one bicep, kept from his old life",
+  "clothes": "a sleeveless faded oatmeal shirt hanging open over his furry chest, its tails tucked in, snug, close-fitting ragged dun breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, belted with a knotted cloth with nothing hanging from it, bare feet; no restraints",
+  "gear": "a full water bucket in one hand",
+  "colors": [
+   "oatmeal",
+   "dun",
+   "teal"
+  ],
+  "personality": "kind, loyal, selfless",
+  "expression": "a warm, devoted smile",
+  "persona": "Devoted",
+  "temperament": "Devoted",
+  "weight": "none",
+  "splash": "striding forward, legs apart and hips square to the viewer, the full water bucket swung out at his side, water sloshing in a bright arc, the other paw waving, a warm devoted smile at the viewer",
+  "faces": {
+   "neutral": "a gentle, attentive look, the blue eyes warm",
+   "happy": "a glowing, adoring smile",
+   "serious": "a worried frown, eager to help",
+   "shocked": "dismay: the blue eyes wide, a paw to his chest"
+  },
+  "sheet": {
+   "idle": "feet apart, the full water bucket hanging from his right paw, the left paw raised in a small wave, the ears forward, an attentive smile to the right, the tail behind him",
+   "windup": "feet apart, the bucket swung back across his body to his left hip in both paws, the jaw set, the wolf ears up, the tail behind him",
+   "attack": "feet planted apart, the front knee bent, a big two-handed swing of the water bucket to the right, a wave of water splashing out to full reach",
+   "hurt": "rocked back a step, the feet apart, the bucket clutched to his chest, a grunt through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the open shirt torn off his shoulders, the breeches torn at the knees, the belt still tied",
+   "victory": "feet apart, the water bucket set down beside him, both paws on his hips, a glowing proud smile, the wolf ears up, the tail behind him",
+   "serious": "feet apart, the bucket at his feet, one paw raised to the right to call a halt, a worried frown, the wolf ears up, the tail behind him",
+   "leisure": "feet apart, splashing a pawful of water from the bucket onto his face, eyes shut, a happy sigh, the wolf ears up, the tail behind him",
+   "rest": {
+    "pose": "squatting low on his heels beside the water bucket, both forearms on his knees, the bushy tail curled round, the wolf ears up",
+    "a": "sipping water from one cupped paw",
+    "b": "eyes shut, a contented sigh"
+   },
+   "work": {
+    "trade": "Leadership",
+    "pose": "guild hall steward, feet apart, filling one wooden cup from the water bucket at his feet for the guests, a warm welcoming smile, the wolf ears up, the tail behind him",
+    "a": "one wooden cup dipped into the water bucket",
+    "b": "the full wooden cup held out to the right, the water bucket at his feet"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the full water bucket hanging from his right paw, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the full water bucket hanging from his right paw, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/leadership",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a grey wolf's open, friendly head, soft mid-grey fur with a white muzzle, chest and belly, warm honest blue eyes, a broad kind muzzle, a swept wave of sandy-blond hair growing from his crown fur",
+   "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a white chest, strong furry arms, a trim waist, strong furry legs, a bushy grey tail",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "large",
+   "furry": "furry",
+   "archetype_family": "nice guy",
+   "before": "led his village as its headman and gave himself up so the rest could go free",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "intimidation": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 193,
+  "skill": "Intimidation",
+  "name": "Wolfkin bailiff thrall",
+  "body": "an adult bara furry build: huge furry pecs with a tan chest, boulder shoulders, thick black furry arms, a thick solid waist, massive furry thighs, a thick black tail, a thick furry chest",
+  "face": "a black-and-tan wolf's heavy square head, black fur with tan points on the muzzle, brows and chest, earnest dark-brown eyes, short fur over his crown, no head hair, a strong heavy jaw, a mature face",
+  "details": "a faded maroon bailiff's ribbon tied round one wrist, kept from his old life",
+  "clothes": "a long-sleeved faded grey tunic to mid-thigh, belted with a knotted cloth, ragged trousers, cloth foot wraps; no restraints",
+  "gear": "a sack of grain on one shoulder",
+  "colors": [
+   "faded grey",
+   "dun",
+   "maroon"
+  ],
+  "personality": "earnest, dutiful, proud of a job done right",
+  "expression": "a focused, satisfied look, the brow set",
+  "persona": "Earnest worker",
+  "temperament": "Earnest worker",
+  "weight": "none",
+  "splash": "slamming the sack of grain down off his shoulder mid-step with a heavy thud and a puff of dust, the other fist planted on his hip, the thick black tail out, an earnest, stern look at the viewer",
+  "faces": {
+   "neutral": "an earnest, attentive look, the dark-brown eyes steady",
+   "happy": "a proud, honest grin",
+   "serious": "a focused frown, the tan brows knit",
+   "shocked": "frozen stiff: the dark eyes wide, the mouth open, a sweat drop on the brow"
+  },
+  "sheet": {
+   "idle": "feet apart, the grain sack stood on end against his right shoulder in one paw, its top no higher than his head, the left fist on his hip, a stern earnest look to the right, the wolf ears up",
+   "windup": "feet apart, knees bent, the grain sack swung across his body to his left hip in both paws, the jaw set, the wolf ears up, the tail behind him",
+   "attack": "feet planted apart, the front knee bent, a heavy shoulder charge to the right, the grain sack braced on his shoulder like a battering ram, dust flying at full reach",
+   "hurt": "rocked back a step, the feet apart, the grain sack clutched to his chest, a grunt through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the tunic burst open on his furry chest, the trousers torn at the knees",
+   "victory": "feet apart, the grain sack at his feet, a stiff bailiff's salute at his brow, a proud honest grin, the wolf ears up, the tail behind him",
+   "serious": "feet apart, the arms folded over his chest, the grain sack at his feet, a focused stern frown to the right, the wolf ears up, the tail behind him",
+   "leisure": "feet apart, the grain sack at his feet, retying the maroon ribbon on his wrist neatly with his teeth, the wolf ears up, the tail behind him",
+   "rest": {
+    "pose": "sitting upright on the grain sack, the legs out crossed at the ankle, the paws on his knees, the thick tail curled, the wolf ears up",
+    "a": "eating one hunk of bread",
+    "b": "chewing, a satisfied nod"
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "thrall-yard warden, feet apart, the grain sack stood on end at his feet, slamming one fist into his palm with a stern bark to the right, the wolf ears up, the tail behind him",
+    "a": "one fist drawn back, the mouth open in a bark, the grain sack at his feet",
+    "b": "the fist slammed into his palm, a stern glare, the grain sack at his feet"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the grain sack stood on end against his right shoulder in one paw, its top no higher than his head, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the grain sack stood on end against his right shoulder in one paw, its top no higher than his head, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/intimidation",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a black-and-tan wolf's heavy square head, black fur with tan points on the muzzle, brows and chest, earnest dark-brown eyes, short fur over his crown, no head hair",
+   "body_note": "a bara furry build: huge furry pecs with a tan chest, boulder shoulders, thick black furry arms, a thick solid waist, massive furry thighs, a thick black tail",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "craftsman",
+   "before": "served as a bailiff's enforcer and took pride in doing the job by the letter",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "lore": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 191,
+  "skill": "Lore",
+  "name": "Wolfkin map-copyist thrall",
+  "body": "an adult big bear furry build: a broad barrel furry chest with a white chest, a thick soft furry belly over solid muscle, heavy furry arms, thick legs, a big fluffy buff tail",
+  "face": "a pale buff wolf's broad head, pale buff fur with a white chest and belly, earnest grey eyes, a broad gentle muzzle, ink on his fingertips, short fur over his crown, no head hair, a strong heavy jaw, a mature face",
+  "details": "a blue-glazed ink pot hung at his belt, kept from his old life",
+  "clothes": "a long faded parchment linen smock with ink-stained sleeves, belted with a knotted cloth, bare feet; no restraints",
+  "gear": "a rolled map and a quill",
+  "colors": [
+   "parchment",
+   "ash",
+   "ink blue"
+  ],
+  "personality": "earnest, diligent, never skips a check",
+  "expression": "a focused, satisfied look, the ears forward",
+  "persona": "Earnest worker",
+  "temperament": "Earnest worker",
+  "weight": "none",
+  "splash": "unfurling the rolled map with a snap mid-step, the blank map swinging open at his side with a few plain wavy coastline strokes, the quill in his other paw, the fluffy buff tail swinging, a focused, satisfied look at the viewer",
+  "faces": {
+   "neutral": "an earnest, attentive look, the grey eyes keen",
+   "happy": "a proud, honest grin, the broad muzzle lifted",
+   "serious": "a focused frown, the brows knit",
+   "shocked": "the grey eyes wide, the mouth open, a sweat drop, a blot of ink on the nose"
+  },
+  "sheet": {
+   "idle": "feet apart, the rolled map tucked under his left arm, twirling the quill in his right paw, an earnest look to the right, the wolf ears up, the tail behind him",
+   "windup": "feet apart, the rolled map drawn up upright beside his right shoulder like a club, the quill in his other paw, the wolf ears up, the tail behind him",
+   "attack": "feet apart, the front knee bent, a sharp flick of the quill to the right, a spray of black ink droplets flying out to full reach, the rolled map under his arm",
+   "hurt": "staggered back a step, the feet apart, the map hugged to his chest, a grimace through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the smock burst open on his furry chest, the hem torn",
+   "victory": "feet apart, the map held open at chest height showing plain wavy coastline strokes, the quill pointing, a proud honest grin, the wolf ears up, the tail behind him",
+   "serious": "feet apart, the map held up close before his eyes, tracing a line with the quill tip, a focused frown to the right, the wolf ears up, the tail behind him",
+   "leisure": "feet apart, holding the blue-glazed ink pot up to admire its glaze, the map under his arm, a quiet satisfied smile, the wolf ears up, the tail behind him",
+   "rest": {
+    "pose": "lying curled on one side, his head pillowed on the rolled map, the quill behind his ear, the fluffy tail over his feet",
+    "a": "dozing, the ears twitching",
+    "b": "a little snore"
+   },
+   "work": {
+    "trade": "Lore",
+    "pose": "map room, feet apart, the map held open on his left forearm, copying one plain wavy coastline stroke onto it with the quill, the wolf ears up, the tail behind him",
+    "a": "the quill dipped in the blue ink pot at his belt, the map on his forearm",
+    "b": "the quill drawing one plain wavy line on the open map"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the rolled map tucked under his left arm, the quill in his right paw, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the rolled map tucked under his left arm, the quill in his right paw, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/lore",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a pale buff wolf's broad head, pale buff fur with a white chest and belly, earnest grey eyes, a broad gentle muzzle, ink on his fingertips, short fur over his crown, no head hair",
+   "body_note": "a big bear furry build: a broad barrel furry chest with a white chest, a thick soft furry belly over solid muscle, heavy furry arms, thick legs, a big fluffy buff tail",
+   "body_hair": null,
+   "body": "bear",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "earnest rookie",
+   "before": "copied maps for a cartographers' guild and checked every coastline twice",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "smithing": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 192,
+  "skill": "Smithing",
+  "name": "Wolfkin fair-smith thrall",
+  "body": "an adult bara furry build: huge furry pecs with a buff chest, boulder shoulders, thick furry arms, a thick waist, massive furry thighs, a bushy chestnut tail, a thick furry chest",
+  "face": "a ruddy-brown wolf's broad head, deep chestnut fur with a buff chest and belly, bright gold eyes, a big grinning muzzle, a wild swept-back crest of black hair growing from his crown fur, a strong heavy jaw, a mature face",
+  "details": "a faded gold fair ribbon tied round one bicep, kept from his old life",
+  "clothes": "a scorched strip of oatmeal cloth wrapped snug round his chest and one shoulder, snug sooty dun breeches belted with a knotted cloth, a scorched apron strip at the hip, bare feet; restraints: one plain iron cuff on his left ankle, nothing joined to it",
+  "gear": "a pair of iron tongs",
+  "colors": [
+   "oatmeal",
+   "sooty dun",
+   "faded gold"
+  ],
+  "personality": "loud, theatrical, loves an audience",
+  "expression": "a wide, theatrical smile, the fangs flashing",
+  "persona": "Dramatic",
+  "temperament": "Dramatic",
+  "weight": "light",
+  "splash": "planted wide in a showman's power stance mid-swing, the iron tongs swung up high with a glowing horseshoe clamped in them, sparks showering, the other arm flung wide, the bushy tail lashing, a wide theatrical grin at the viewer",
+  "faces": {
+   "neutral": "a dramatic sigh, the gold eyes rolled up",
+   "happy": "a dazzling showman's grin, the big muzzle wide",
+   "serious": "a tragic, furrowed scowl",
+   "shocked": "a theatrical gasp, a paw to his cheek, the black crest standing straight up"
+  },
+  "sheet": {
+   "idle": "feet apart, puffing out his furry chest, the iron tongs clacking in his right paw, the other arm flung out, a theatrical grin to the right, the wolf ears up, the tail behind him",
+   "windup": "feet apart, the iron tongs drawn up upright beside his right shoulder holding a glowing horseshoe, a dramatic wink, the wolf ears up, the tail behind him",
+   "attack": "feet planted apart, the front knee bent, a big swing of the iron tongs out to the right, the glowing horseshoe flung spinning to full reach in a shower of sparks",
+   "hurt": "staggered back a step, the feet apart, the tongs clutched to his chest, a theatrical howl through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the chest wrap burst open on his furry chest, the apron strip torn, the breeches torn at the knees",
+   "victory": "feet apart, a deep showman's bow to the right, the tongs swept out at his side, a dazzling smile, the wolf ears up, the tail behind him",
+   "serious": "feet apart, the tongs held upright before his face with a glowing horseshoe in them, a tragic furrowed scowl to the right, the wolf ears up, the tail behind him",
+   "leisure": "feet apart, flexing one big arm and kissing the gold ribbon on his bicep, the tongs in his other paw, a smug grin, the wolf ears up, the tail behind him",
+   "rest": {
+    "pose": "sprawled back on both paws, the legs out crossed at the ankle, the tongs across his thighs, the bushy tail flopped beside him, the wolf ears up",
+    "a": "a long dramatic sigh, the eyes rolled up",
+    "b": "a big yawn"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "fair forge, feet apart, laying one glowing horseshoe on a small anvil with the iron tongs and bellowing to the right, the wolf ears up, the tail behind him",
+    "a": "the iron tongs laying one glowing horseshoe on the small anvil",
+    "b": "the glowing horseshoe held up in the iron tongs, a proud bellow"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the iron tongs held in his right paw at his side, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the iron tongs held in his right paw at his side, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/smithing",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a ruddy-brown wolf's broad head, deep chestnut fur with a buff chest and belly, bright gold eyes, a big grinning muzzle, a wild swept-back crest of black hair growing from his crown fur",
+   "body_note": "a bara furry build: huge furry pecs with a buff chest, boulder shoulders, thick furry arms, a thick waist, massive furry thighs, a bushy chestnut tail",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "showman",
+   "before": "hammered horseshoes at country fairs as a show, bellowing to the crowd with every stroke",
+   "rags_cut": "fitted",
+   "pieces": [
+    "one iron cuff at an ankle, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "roguery": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 190,
+  "skill": "Roguery",
+  "name": "Wolfkin cask-runner thrall",
+  "body": "an adult musclegut furry build: a broad thick furry chest with a white chest, massive furry arms, a big round firm furry belly, thick heavy legs, a bushy cream tail",
+  "face": "a big cream-and-grey wolf's broad head, pale cream fur with grey on the back and ears, a white chest and belly, kind brown eyes, a broad scarred muzzle flecked grey, short fur over his crown, no head hair, a mature face",
+  "details": "a coral-pink glass float bead on a cord round one wrist, kept from his old life",
+  "clothes": "short ragged grey breeches, snug and close-fitting, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, belted with a knotted cloth with nothing hanging from it, his furry chest bare, bare feet; no restraints",
+  "gear": "a small cask carried under one arm",
+  "colors": [
+   "grey",
+   "sackcloth",
+   "coral pink"
+  ],
+  "personality": "gentle, simple, eager to please",
+  "expression": "a soft, eager-to-please smile, the ears up",
+  "persona": "Docile",
+  "temperament": "Docile",
+  "weight": "none",
+  "splash": "stepping forward, legs apart and hips square to the viewer, swinging the small cask up onto both palms at chest height like a waiter's tray, the bushy cream tail swinging, a soft, eager-to-please smile at the viewer",
+  "faces": {
+   "neutral": "a soft, easygoing look, the kind brown eyes waiting",
+   "happy": "a big, simple, happy grin",
+   "serious": "trying to look stern: a puzzled frown",
+   "shocked": "blinking, red-eared confusion, a big sweat drop on the scarred muzzle"
+  },
+  "sheet": {
+   "idle": "feet apart, swaying, the small cask under his left arm, patting it with his right paw, a soft smile to the right, the wolf ears up, the tail behind him",
+   "windup": "feet apart, knees bent, the small cask raised to his chest in both paws, the cheeks puffed, the wolf ears up, the tail behind him",
+   "attack": "feet planted apart, the front knee bent, a big two-handed bowl of the small cask to the right, the cask rolling and bouncing out to full reach",
+   "hurt": "rocked back a step, the feet apart, the cask hugged to his chest, a grunt through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the coral bead's cord torn from his wrist, the breeches torn at the hems, the knotted belt still tied",
+   "victory": "feet apart, the small cask held up at chest height on both palms, a big simple happy grin, the tail swinging, the wolf ears up",
+   "serious": "feet apart, the cask under his arm, one paw scratching his head, a puzzled stern frown to the right, the wolf ears up, the tail behind him",
+   "leisure": "feet apart, holding the coral-pink glass float bead up to his eye to peer through it, the cask under his other arm, a simple delighted grin, the wolf ears up, the tail behind him",
+   "rest": {
+    "pose": "sitting on the ground with his knees together and the legs folded to one side, the small cask hugged in his lap, the bushy tail curled, the wolf ears up",
+    "a": "dozing, the cheek on the cask",
+    "b": "a big yawn"
+   },
+   "work": {
+    "trade": "Roguery",
+    "pose": "salon, feet apart, pouring wine from the small cask into one goblet held out to the right with a deep clumsy court bow, the wolf ears up, the tail behind him",
+    "a": "the small cask tipped over one goblet, wine pouring",
+    "b": "the full goblet offered to the right in a bow, the small cask under his arm"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small cask under his left arm, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the small cask under his left arm, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/roguery",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a big cream-and-grey wolf's broad head, pale cream fur with grey on the back and ears, a white chest and belly, kind brown eyes, a broad scarred muzzle flecked grey, short fur over his crown, no head hair",
+   "body_note": "a musclegut furry build: a broad thick furry chest with a white chest, massive furry arms, a big round firm furry belly, thick heavy legs, a bushy cream tail",
+   "body_hair": null,
+   "body": "musclegut",
+   "bulge": "large",
+   "furry": "furry",
+   "archetype_family": "gentle giant",
+   "before": "carried casks for a smuggling gang and never once asked what was in them",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "animal-handling": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 188,
+  "skill": "Animal Handling",
+  "name": "Wolfkin houndkeeper thrall",
+  "body": "an adult hunk furry build: broad furry shoulders, a firm furry chest with a cream chest, strong furry arms, a trim waist, long furry legs, a well-brushed russet tail",
+  "face": "a sleek russet wolf's long head with a narrow proud muzzle, russet fur with a cream chest, haughty amber eyes, a slicked-back sweep of copper hair growing from his crown fur, a strong heavy jaw, a mature face",
+  "details": "a gold-plated hound-show medal pinned to his tunic, kept from his old life",
+  "clothes": "a long faded bone linen tunic with long sleeves, belted with a knotted cloth, ragged trousers, bare feet; restraints: a broad flat iron collar hanging loose and low on his collarbones with clear space at his throat, with an iron ring at its front",
+  "gear": "a pail of meat scraps",
+  "colors": [
+   "bone",
+   "faded grey",
+   "gold"
+  ],
+  "personality": "vain, haughty, sure he is above all this",
+  "expression": "a haughty, offended look down his muzzle",
+  "persona": "Captured noble",
+  "temperament": "Captured noble",
+  "weight": "light",
+  "splash": "flinging one meat scrap from the pail with a disdainful flick of the wrist mid-turn, the pail held at arm's length from his tunic, the well-brushed tail swept up, a haughty, offended look down his muzzle at the viewer",
+  "faces": {
+   "neutral": "an aloof, offended look, the chin raised",
+   "happy": "a thin, superior smile",
+   "serious": "an icy, outraged glare, the amber eyes narrowed",
+   "shocked": "affronted: the amber eyes wide, the mouth open, the copper hair askew"
+  },
+  "sheet": {
+   "idle": "feet apart, the nose in the air, the pail of meat scraps held at arm's length in his left paw, the other paw pinching his muzzle, a haughty look to the right, the wolf ears up",
+   "windup": "feet apart, one meat scrap pinched between two claws and drawn back beside his ear, the pail in his other paw, a sneer, the tail behind him",
+   "attack": "feet apart, the front knee bent, a sweeping fling of the pail to the right, a spray of meat scraps flying out to full reach",
+   "hurt": "staggered back a step, the feet apart, the pail clutched to his chest, a grimace through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the tunic burst open on his furry chest, the trousers torn at the knees",
+   "victory": "feet together, polishing the gold-plated medal on his tunic with his sleeve, the pail set down, a thin superior smile, the wolf ears up, the tail behind him",
+   "serious": "feet apart, the pail held behind him, one paw raised flat to the right in a sharp command, an icy glare, the wolf ears up, the tail behind him",
+   "leisure": "feet apart, combing his own russet tail with his claws and admiring it, the pail set at his feet, the wolf ears up",
+   "rest": {
+    "pose": "sitting sideways with his legs folded under him, the back straight, the pail of meat scraps set well away by his foot, the russet tail curled round, the wolf ears up",
+    "a": "sniffing his paw with a disgusted look",
+    "b": "a long offended sigh"
+   },
+   "work": {
+    "trade": "Animal Handling",
+    "pose": "kennels, feet apart, tossing one meat scrap to the right from the pail with a disdainful flick, the wolf ears up, the tail behind him",
+    "a": "one meat scrap pinched from the pail",
+    "b": "the meat scrap flicked to the right, the pail at his hip"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the pail of meat scraps held at arm's length in his left paw, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the pail of meat scraps held at arm's length in his left paw, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/animal-handling",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a sleek russet wolf's long head with a narrow proud muzzle, russet fur with a cream chest, haughty amber eyes, a slicked-back sweep of copper hair growing from his crown fur",
+   "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a cream chest, strong furry arms, a trim waist, long furry legs, a well-brushed russet tail",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "narcissist",
+   "before": "kept a duke's prize hunting hounds and thought himself the finest creature in the kennels",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "ring"
+   }
+  }
+ },
+ "doctor": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 189,
+  "skill": "Doctor",
+  "name": "Wolfkin garrison-bonesetter thrall",
+  "body": "an adult bara furry build: huge furry pecs with a pale fawn chest, broad shoulders, thick furry arms, a thick waist, massive furry thighs, a long smoke-brown tail, a thick furry chest",
+  "face": "an old smoke-brown wolf's long head with a long narrow muzzle, smoke-brown fur greying at the muzzle and brows, a pale fawn chest, tired pale-blue eyes, short fur over his crown, no head hair, an older face, a strong heavy jaw, a mature face",
+  "details": "a small amber glass salve jar at his belt, kept from his old life",
+  "clothes": "a faded undyed linen shirt wrapped snug with the sleeves rolled and belted tight with a knotted cloth with nothing hanging from it, its tails tucked in, snug, close-fitting grey breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the cloth stretched snug over his thighs, bare feet; restraints: rough rawhide cuffs on both wrists, tied with cord, nothing joining them",
+  "gear": "a bundle of wooden splints",
+  "colors": [
+   "undyed linen",
+   "grey",
+   "amber"
+  ],
+  "personality": "dry, weary, cynical but careful",
+  "expression": "a tired, resigned half-smile",
+  "persona": "Resigned",
+  "temperament": "Resigned",
+  "weight": "light",
+  "splash": "stepping forward with the legs apart and hips square to the viewer, testing one wooden splint with a sharp bend between both paws, the bundle of splints under his arm, the long tail low, a tired, resigned half-smile at the viewer",
+  "faces": {
+   "neutral": "a quiet, tired look, the pale-blue eyes heavy",
+   "happy": "a faint, tired smile under the grey muzzle",
+   "serious": "a weary frown, the grey brows lowered",
+   "shocked": "a tired flinch, the pale eyes wide, the ears flicked back"
+  },
+  "sheet": {
+   "idle": "feet apart, slouched, the bundle of splints under his left arm, tapping one splint against his palm, a tired look to the right, the wolf ears up, the tail behind him",
+   "windup": "feet apart, one wooden splint drawn back upright beside his right shoulder, the bundle under his left arm, the wolf ears up, the tail behind him",
+   "attack": "feet apart, the front knee bent, a sharp overhand rap of one wooden splint to the right, the splint snapping and flying to full reach",
+   "hurt": "staggered back a step, the feet apart, the splints clutched to his chest, a grimace through gritted fangs, the wolf ears flattened, the furry muzzle wrinkled, the shirt burst open on his furry chest, the breeches torn at the knees",
+   "victory": "feet apart, the bundle of splints under his arm, a dry tired thumbs-up at chest height, a faint smile, the wolf ears up, the tail behind him",
+   "serious": "feet apart, sighting along one splint held up before one eye, the bundle under his arm, a weary frown to the right, the wolf ears up, the tail behind him",
+   "leisure": "feet apart, sniffing the amber salve jar from his belt, eyes half shut, the splints under his arm, the wolf ears up, the tail behind him",
+   "rest": {
+    "pose": "sitting on the ground with one knee up and an arm over it, the bundle of splints across his lap, the long tail curled, the wolf ears up",
+    "a": "a slow tired breath",
+    "b": "rubbing his grey muzzle"
+   },
+   "work": {
+    "trade": "Doctor",
+    "pose": "infirmary, feet apart, wrapping one wooden splint with a strip of bandage in both paws, the bundle under his arm, the wolf ears up, the tail behind him",
+    "a": "the bandage strip wrapped round one wooden splint",
+    "b": "the padded wooden splint added to the bundle, a tired nod"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the bundle of wooden splints under his left arm, the free arm swinging, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the bundle of wooden splints under his left arm, the free arm swinging, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/doctor",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "an old smoke-brown wolf's long head with a long narrow muzzle, smoke-brown fur greying at the muzzle and brows, a pale fawn chest, tired pale-blue eyes, short fur over his crown, no head hair, an older face",
+   "body_note": "a bara furry build: huge furry pecs with a pale fawn chest, broad shoulders, thick furry arms, a thick waist, massive furry thighs, a long smoke-brown tail",
+   "body_hair": null,
+   "body": "bara",
+   "bulge": "large",
+   "furry": "furry",
+   "archetype_family": "bishop cynic",
+   "before": "set bones in a garrison town for thirty years and stopped expecting thanks after the first",
+   "rags_cut": "fitted",
+   "pieces": [
+    "rough hide cuffs at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "alchemy": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 187,
+  "skill": "Alchemy",
+  "name": "Wolfkin vat-stirrer thrall",
+  "body": "an adult hunk furry build: broad furry shoulders, a big firm furry chest with a cream chest, strong furry arms, a trim waist, long strong furry legs, a fluffy golden tail",
+  "face": "a golden wolf's broad handsome head, bright golden-blond fur with a cream chest and belly, cold pale-blue eyes, a long scarred muzzle, a messy swept forelock of pale honey hair growing from his crown fur, a mature face",
+  "details": "a lime-green glass bead in one ear, kept from his old life",
+  "clothes": "a sleeveless faded ash shirt hanging open over his furry chest, stained with spills, ragged dun trousers belted with a knotted cloth, bare feet; restraints: a broad flat iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, and his wrists bound in front with rope",
+  "gear": "a long wooden stirring paddle",
+  "colors": [
+   "ash",
+   "dun",
+   "lime green"
+  ],
+  "personality": "calm, cruel, patient",
+  "expression": "a calm, chilling smile, the fangs showing",
+  "persona": "Menacing",
+  "temperament": "Menacing",
+  "weight": "middle",
+  "splash": "leaning his weight into a slow, heavy stir of the long wooden stirring paddle through the air in both bound hands, the paddle running along the panel's diagonal, the fluffy golden tail swaying, a calm chilling smile at the viewer",
+  "faces": {
+   "neutral": "a calm, cold, watchful face, the pale-blue eyes unblinking",
+   "happy": "a slow smile that never reaches the eyes",
+   "serious": "a cold, flat, murderous stare down the scarred muzzle",
+   "shocked": "a brief start: the pale-blue eyes slightly widened, the mouth still calm"
+  },
+  "sheet": {
+   "idle": "feet apart, the long stirring paddle stood upright at his side in both bound hands, leaning on it slowly, a chilling smile to the right, the wolf ears up, the tail behind him",
+   "windup": "feet apart, the long paddle drawn up upright beside his right shoulder in both bound hands, a green fume curling off its blade, the pupils narrow, the wolf ears up, the tail behind him",
+   "attack": "feet planted apart, the front knee bent, a long level sweep of the stirring paddle out to the right in both bound hands, a spray of fizzing green brew flying off its blade to full reach",
+   "hurt": "rocked back a step, the feet apart, both bound hands clutching the paddle upright before him, a snarl through bared fangs, the wolf ears flattened, the furry muzzle wrinkled, the open shirt torn off his shoulders, the trousers torn at the knees",
+   "victory": "feet apart, the paddle planted upright beside him, both bound hands on its top, a slow smile that never reaches the eyes, the wolf ears up, the tail behind him",
+   "serious": "feet apart, the paddle held upright before his muzzle in both bound hands, a cold flat murderous stare to the right, the wolf ears up, the tail behind him",
+   "leisure": "feet apart, the paddle leaning upright against his shoulder, both bound hands turning the lime-green bead in his ear, a calm half-smile, the tail behind him",
+   "rest": {
+    "pose": "standing at rest, leaning on the upright paddle with both bound hands on its top, one foot crossed over the other, the golden tail low, the wolf ears up",
+    "a": "watching to the right, unblinking",
+    "b": "a slow smile, eyes shut"
+   },
+   "work": {
+    "trade": "Alchemy",
+    "pose": "vat room, feet apart, stirring one small cauldron at his feet with the long wooden paddle in both bound hands, green fumes curling up, the wolf ears up, the tail behind him",
+    "a": "the long paddle stirring in the small cauldron at his feet",
+    "b": "the long paddle lifted dripping from the small cauldron, sniffing the fumes, a cold smile"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the long stirring paddle held upright at his side in both bound hands, the wolf ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the long stirring paddle held upright at his side in both bound hands, the wolf ears up"
+  },
+  "_sheet": {
+   "id": "wolfkin-man/alchemy",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a golden wolf's broad handsome head, bright golden-blond fur with a cream chest and belly, cold pale-blue eyes, a long scarred muzzle, a messy swept forelock of pale honey hair growing from his crown fur",
+   "body_note": "a hunk furry build: broad furry shoulders, a big firm furry chest with a cream chest, strong furry arms, a trim waist, long strong furry legs, a fluffy golden tail",
+   "body_hair": null,
+   "body": "hunk",
+   "bulge": "none",
+   "furry": "furry",
+   "archetype_family": "sadistic villain",
+   "before": "stirred the vats for a city poisoner and never tasted what he made",
+   "rags_cut": "open",
+   "pieces": [
+    "wrists bound in front with rope"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ }
+}

@@ -1,0 +1,27 @@
+<title>Thrall Table Samples</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* Layout: the E-0358 thrall page look: each sample's splash beside its sprite sheet, the table row under it. */
+:root { --bg:#f2f1ef; --panel:#fff; --fg:#1f1d22; --muted:#66626b; --line:#dbd7d2; --accent:#5b4a3a; --iron:#4b5058;
+  --display:"Cinzel","Times New Roman",serif; --body:"Source Sans 3","Segoe UI",system-ui,sans-serif; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#16151a; --panel:#211f25; --fg:#ebe8ef; --muted:#a29ea8; --line:#36323b; --accent:#d6b48f; --iron:#b4bcc6; color-scheme:dark } }
+:root[data-theme="dark"] { --bg:#16151a; --panel:#211f25; --fg:#ebe8ef; --muted:#a29ea8; --line:#36323b; --accent:#d6b48f; --iron:#b4bcc6; color-scheme:dark }
+body { background:var(--bg); color:var(--fg); font:16px/1.5 var(--body); }
+.wrap { max-width:1240px; margin:0 auto; padding-block:28px 64px; padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); display:grid; gap:28px; }
+h1, h3 { font-family:var(--display); margin:0; letter-spacing:.02em; text-wrap:balance; } h1 { font-size:clamp(28px,4vw,40px); } h3 { font-size:19px; }
+.lede { max-width:72ch; color:var(--muted); margin:8px 0 0; }
+.pair { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:16px; display:grid; gap:12px; }
+.meta { margin:2px 0 0; color:var(--muted); font-size:14px; } .meta b { color:var(--iron); }
+.pics { display:grid; grid-template-columns:minmax(0,4fr) minmax(0,5fr); gap:10px; }
+.pics figure { margin:0; display:grid; gap:4px; } .pics img { width:100%; display:block; border-radius:4px; }
+.pics figcaption { font-size:13px; color:var(--muted); font-weight:600; letter-spacing:.04em; text-transform:uppercase; }
+dl { display:grid; grid-template-columns:90px minmax(0,1fr); gap:4px 12px; margin:0; font-size:14px; } dt { color:var(--muted); font-weight:600; } dd { margin:0; }
+a:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+@media (max-width:700px) { .pics { grid-template-columns:minmax(0,1fr); } dl { grid-template-columns:1fr; } }
+</style>
+<div class="wrap">
+<header><h1>Thrall Table Samples</h1><p class="lede">{{N}} thralls from the 378-row table (E-0359), drawn direct at medium quality from their own specs: new people in rags with one keepsake and a job piece, restraints by temperament, poses written to be more dynamic, with the E-0354 image-check lessons applied. Each card shows the splash and its 14-box sprite sheet.</p></header>
+{{CARDS}}
+</div>

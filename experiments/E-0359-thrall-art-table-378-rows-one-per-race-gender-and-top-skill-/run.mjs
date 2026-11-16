@@ -71,6 +71,9 @@ const sheetPrompt = sp => {
   let s = spritePrompt(sp, SHEET_OPTS);
   if (sp.poses.walkA) s = s.replace(/11 walk A, the weapon carried as in idle, step: [^;]*;/, `11 walk A, ${sp.poses.walkA};`);
   if (sp.poses.walkB) s = s.replace(/12 walk B, the weapon carried the same way, passing: [^;]*;/, `12 walk B, ${sp.poses.walkB};`);
+  // E-0359 cold read: a thrall wears rags, not tailored clothes, and keeps the keepsake (sp.details) in every box
+  s = s.replace('outside the hurt box the clothes are whole and neatly tailored, every hem and cloth edge a clean, smooth, unbroken line', 'outside the hurt box the rags are the same worn, faded, patched cloth in every box, whole, with no new tears');
+  s = s.replace('; wearing ', `; ${sp.details}; wearing `);
   if (sp.gender === 'woman' && /bare feet|barefoot/.test(sp.clothes)) s = s.replace('a few rips on the sleeves, the outer layer (coat, cloak, cape, sash) and the hem below mid-thigh, scuffs on the boots', 'a few rips on the sleeves and the hem below mid-thigh, scuffs on the bare feet');
   return s;
 };
@@ -106,8 +109,9 @@ const submit = async (endpoint, lines, tag) => {
 };
 const CHUNK = +(process.env.CHUNK || 100);
 if (mode === 'render') {
-  fs.mkdirSync(path.join(here, 'prompts'), { recursive: true });
-  for (const id of ids) { fs.writeFileSync(path.join(here, 'prompts', file(id) + '-splash.txt'), splashPrompt(SPECS[id]) + '\n'); fs.writeFileSync(path.join(here, 'prompts', file(id) + '-sheet.txt'), sheetPrompt(SPECS[id]) + '\n'); }
+  const out = process.env.OUT || path.join(here, 'prompts'); // render only the ids you need (never all 378 into prompts/)
+  fs.mkdirSync(out, { recursive: true });
+  for (const id of ids) { fs.writeFileSync(path.join(out, file(id) + '-splash.txt'), splashPrompt(SPECS[id]) + '\n'); fs.writeFileSync(path.join(out, file(id) + '-sheet.txt'), sheetPrompt(SPECS[id]) + '\n'); }
   console.log('rendered', ids.length);
 } else if (mode === 'direct') {
   const res = await Promise.allSettled(ids.map(direct));

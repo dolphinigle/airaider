@@ -1,0 +1,506 @@
+[
+ {
+  "at": "2026-11-16T18:58:43.904Z",
+  "run": "s1",
+  "tag": "splash-wolfkin-woman/doctor",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1022,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1022
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1461
+  },
+  "cost": 0.01828
+ },
+ {
+  "at": "2026-11-16T18:58:45.820Z",
+  "run": "s1",
+  "tag": "splash-easterner-woman/leadership",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 999,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 999
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1438
+  },
+  "cost": 0.01817
+ },
+ {
+  "at": "2026-11-16T18:58:46.001Z",
+  "run": "s1",
+  "tag": "splash-southerner-man/mining",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 974,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 974
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1413
+  },
+  "cost": 0.01804
+ },
+ {
+  "at": "2026-11-16T18:58:46.987Z",
+  "run": "s1",
+  "tag": "splash-catkin-man/cooking",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1002,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1002
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1441
+  },
+  "cost": 0.01818
+ },
+ {
+  "at": "2026-11-16T18:58:47.078Z",
+  "run": "s1",
+  "tag": "splash-elf-woman/roguery",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 938,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 938
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1377
+  },
+  "cost": 0.01786
+ },
+ {
+  "at": "2026-11-16T18:58:47.134Z",
+  "run": "s1",
+  "tag": "splash-northerner-man/animal-handling",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 971,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 971
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1410
+  },
+  "cost": 0.01802
+ },
+ {
+  "at": "2026-11-16T18:58:49.389Z",
+  "run": "s1",
+  "tag": "splash-dragonkin-woman/magic",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 998,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 998
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1437
+  },
+  "cost": 0.01816
+ },
+ {
+  "at": "2026-11-16T18:58:52.671Z",
+  "run": "s1",
+  "tag": "splash-wolfkin-man/spirit",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1051,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1051
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1490
+  },
+  "cost": 0.01843
+ },
+ {
+  "at": "2026-11-16T18:59:07.893Z",
+  "run": "s1",
+  "tag": "sheet-wolfkin-woman/doctor",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3832,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1976
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4210
+  },
+  "cost": 0.03607
+ },
+ {
+  "at": "2026-11-16T18:59:10.780Z",
+  "run": "s1",
+  "tag": "sheet-elf-woman/roguery",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3747,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1891
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4125
+  },
+  "cost": 0.03564
+ },
+ {
+  "at": "2026-11-16T18:59:11.053Z",
+  "run": "s1",
+  "tag": "sheet-easterner-woman/leadership",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3860,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2004
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4238
+  },
+  "cost": 0.03621
+ },
+ {
+  "at": "2026-11-16T18:59:11.144Z",
+  "run": "s1",
+  "tag": "sheet-northerner-man/animal-handling",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3796,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1940
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4174
+  },
+  "cost": 0.03589
+ },
+ {
+  "at": "2026-11-16T18:59:11.527Z",
+  "run": "s1",
+  "tag": "sheet-southerner-man/mining",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3812,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1956
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4190
+  },
+  "cost": 0.03597
+ },
+ {
+  "at": "2026-11-16T18:59:11.732Z",
+  "run": "s1",
+  "tag": "sheet-catkin-man/cooking",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3882,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2026
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4260
+  },
+  "cost": 0.03632
+ },
+ {
+  "at": "2026-11-16T18:59:12.743Z",
+  "run": "s1",
+  "tag": "sheet-dragonkin-woman/magic",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3858,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2002
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4236
+  },
+  "cost": 0.0362
+ },
+ {
+  "at": "2026-11-16T18:59:19.204Z",
+  "run": "s1",
+  "tag": "sheet-wolfkin-man/spirit",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3975,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2119
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4353
+  },
+  "cost": 0.03678
+ },
+ {
+  "at": "2026-11-16T19:09:08.756Z",
+  "run": "s2",
+  "tag": "splash-easterner-woman/leadership",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1022,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1022
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1461
+  },
+  "cost": 0.01828
+ },
+ {
+  "at": "2026-11-16T19:09:11.278Z",
+  "run": "s2",
+  "tag": "splash-wolfkin-man/spirit",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1073,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1073
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1512
+  },
+  "cost": 0.01853
+ },
+ {
+  "at": "2026-11-16T19:09:34.355Z",
+  "run": "s2",
+  "tag": "sheet-easterner-woman/leadership",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3860,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2004
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4238
+  },
+  "cost": 0.03621
+ },
+ {
+  "at": "2026-11-16T19:09:37.541Z",
+  "run": "s2",
+  "tag": "sheet-wolfkin-man/spirit",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3975,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2119
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4353
+  },
+  "cost": 0.03678
+ },
+ {
+  "at": "2026-11-16T19:22:12.290Z",
+  "run": "s3",
+  "tag": "splash-easterner-woman/leadership",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1006,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1006
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1445
+  },
+  "cost": 0.0182
+ },
+ {
+  "at": "2026-11-16T19:22:14.732Z",
+  "run": "s3",
+  "tag": "splash-wolfkin-man/spirit",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1062,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1062
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1501
+  },
+  "cost": 0.01848
+ },
+ {
+  "at": "2026-11-16T19:22:36.013Z",
+  "run": "s3",
+  "tag": "sheet-easterner-woman/leadership",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3860,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2004
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4238
+  },
+  "cost": 0.03621
+ },
+ {
+  "at": "2026-11-16T19:22:39.622Z",
+  "run": "s3",
+  "tag": "sheet-wolfkin-man/spirit",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3975,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2119
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4353
+  },
+  "cost": 0.03678
+ }
+]

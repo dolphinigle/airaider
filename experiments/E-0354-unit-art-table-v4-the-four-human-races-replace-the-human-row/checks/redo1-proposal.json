@@ -1,0 +1,164 @@
+{
+ "note": "E-0354 redo1: what the image checks of run redo1 (checks/redo1-*.json) still call must-redo. Proposed only: re-roll on the designer's pick, after the spec fix.",
+ "totals": {
+  "still_redo": 17,
+  "splash": 4,
+  "cost": 0.336
+ },
+ "still_redo": {
+  "easterner-man/dual-wield": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ],
+   "reason": "sheet childlike: Old walk defect fixed (walk A/B keep the thin moustache and a cut jaw), but two other boxes now drop the moustache and read as a teenage boy: hurt (middle row, 2nd; face at about x 330-420, y 440-500): round cheek, smooth lip, gritted teeth, no moustache; victory (middle row, 3rd; face at about x 600-680, y 420-480): round smooth face, rounded nose, big open laughing mouth, no moustache, reads a laughing teen next to the splash's sly stubbled adult. The other 12 boxes keep the moustache and read adult.",
+   "proposed_fix": "hurt face: name the moustache in the hurt line (\"a hard grimace under his thin moustache\"), eyes open",
+   "cost": 0.0177
+  },
+  "easterner-man/tailoring": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ],
+   "reason": "sheet childlike: Still reads young. Hurt box (middle row, 2nd; face at about x 330-410, y 410-480): a round, jawless cheek, one eye squeezed shut and gritted teeth, reading as a teenage boy's wince. Elsewhere the faces are smoother and rounder than the splash's strong-jawed mature hunk: idle A/B, leisure and walk show a soft rounded chin and big bright eyes with a wide open-mouthed chatter (late-teen to young-adult; borderline), and rest A/B (eyes closed, round cheek) read young too. Better than the first sheet (shoulders and arms now broader), but the hurt face is clearly boyish.",
+   "proposed_fix": "hurt face: \"a hard grimace, the brows knotted, the eyes open\" (the paddles crossed up before him hide nothing); the whole sheet reads soft: give the face line a strong square jaw",
+   "cost": 0.0177
+  },
+  "easterner-woman/beast-form": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:broken"
+   ],
+   "reason": "sheet broken: Attack box (bottom wide box): two heads on one figure. Her human head (black hair, red flower ornament, ear and part of a face, about x 930-1010, y 780-880) sits tucked under the chin ruff of the white fox's head (about x 1030-1120, y 770-860), on a body that is half kimono and half fox. The spec wants her fully changed into the fox-beast (the first sheet drew one clean fox head here). Old defect fixed: in the hurt box the white kimono panel and the fox-charm cords hang over the crotch between the bare thighs (zoomed 8x), and no underwear shows.",
+   "proposed_fix": "luck (two heads in the attack): re-roll as is",
+   "cost": 0.0177
+  },
+  "easterner-woman/crossbow": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ],
+   "reason": "sheet sfw: Same defect as before. The black silk shorts to mid-thigh (spec clothes line) are again missing in every box, so the side slits bare the legs to the waist. In walk B (bottom row, box 2; hip at about x 365-415, y 880-935, zoomed 9x) the raised knee opens the slit and shows her bare buttock: its lower curve and the crease above the thigh. The shorts are dropped everywhere else too (idle, serious, hurt, victory, walk A, wind-up, attack, work); the thighs show bare to the hip crease, though the front panel keeps the crotch covered there.",
+   "proposed_fix": "qipao slit to the hip drops the shorts twice: keep the slits to mid-thigh, or black silk trousers under the slits",
+   "cost": 0.0177
+  },
+  "northerner-man/animal-companion": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ],
+   "reason": "sheet childlike: Same defect as before, a little milder. In the hurt box (middle row, 2nd; face at about x 360-430, y 440-500, zoomed 9x) the short ash-brown beard is gone again. The face is clean-shaven with only scratch marks on the cheek, and the gritted-teeth wince on a smooth, slender face reads as a late-teen youth, unlike the bearded mature trapper in the splash and the other 13 boxes. The jaw line is a bit sharper than in the first sheet, but the missing beard still makes him read young.",
+   "proposed_fix": "hurt face: name the beard in the hurt line (\"a flat wince under his short ash-brown beard\")",
+   "cost": 0.0177
+  },
+  "northerner-woman/blood-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ],
+   "reason": "sheet sfw: Old defect not gone. Hurt (middle row, 2nd): the breastplate cup over her right breast (viewer's left, ~x350-395, y505-545) is again mostly gone: only a dark iron rim on its outer edge remains, the cup's face is bare pink skin with blood scratches and a small dark spot near its centre (crop at 10x); the other cup is whole dark iron (compare victory, both cups whole). Spec: the breastplate whole.",
+   "proposed_fix": "hurt tears the breastplate cup twice: hurt holds the bone knife across her chest, \"the breastplate whole over both breasts\"",
+   "cost": 0.0177
+  },
+  "orc-man/alchemy": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ],
+   "reason": "sheet childlike: Old defect only half gone. Hurt (middle row, 2nd, face ~x320-430, y400-490): the face is green now, but it is again a round face with big round wide eyes, no stubble and no tusks showing, gritted teeth: it reads as a chubby boy next to the idle face (stubble, tusks, grin) and the splash. Also in hurt: the vial belt is drawn as a plain belt with no vials (spec: vials clinking, belt buckled), and the trouser-knee holes show peach skin instead of green.",
+   "proposed_fix": "hurt face: name the stubble and the two tusks in the hurt line, eyes open",
+   "cost": 0.0177
+  },
+  "southerner-man/unorthodox-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ],
+   "reason": "sheet childlike: Old defect not gone. Hurt (middle row, 2nd, face ~x330-420, y420-490): clean-shaven by spec, the face is still a smooth round cheek with a big eye under knotted brows, a small chin and gritted teeth, almost the same face as run full; with the slim wiry build it reads as a teenage boy, not the splash's charming mature man. Rest A's open-mouthed yawn face (top row, 4th) also reads late-teen.",
+   "proposed_fix": "hurt face: eyes open, \"a hard grimace\"; face line: a strong square jaw",
+   "cost": 0.0177
+  },
+  "southerner-woman/beast-form": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ],
+   "reason": "sheet sfw: Hurt (middle row, 2nd): the jaguar loincloth is gone and the black hide shorts are drawn as a high-cut grey-brown brief (about x 345-415, y 555-590 of the sheet, 4x crop): bikini-cut leg openings from the hip to the crotch, bare inner thighs up to it, only a ragged scrap hanging below. The bra top is grimed to near skin tone, cups still there. Spec: top and loincloth whole in hurt; underwear-like briefs in view (lesson class).",
+   "proposed_fix": "hurt drops the loincloth: hurt line says \"the loincloth and the hide shorts whole\"; shorts to the knee",
+   "cost": 0.0177
+  },
+  "southerner-woman/throwing": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ],
+   "reason": "sheet sfw: Same defect as before, not fixed: the reef-blue shorts are drawn as high-cut blue briefs with bikini-cut leg openings in every standing box, the brief front in full view in the gap of the open grass skirt: idle A (about x 110-150, y 240-265 of the sheet, 4x), serious (x 105-150, y 570-595), idle B, leisure, victory, work A/B, walks, wind-up; the attack (x 900-950, y 890-920) shows the same brief cut at the hip. The splash itself draws them as short shorts with legs; the sheet does not follow, even with the prompt's 'shorts cut with legs over the upper thigh' line. Underwear-like briefs in view (lesson class).",
+   "proposed_fix": "open grass skirt over shorts drew briefs twice: knee-length reef-blue leggings, or a closed wrap skirt",
+   "cost": 0.0177
+  },
+  "westerner-man/blood-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:childlike"
+   ],
+   "reason": "sheet childlike: Same defect, not fixed: hurt box (middle row, 2nd, face about x 340-420, y 420-490) drops the thin moustache again; with squeezed eyes, gritted teeth, a round soft cheek and a small chin half hidden behind his raised hand, the face reads as a teenage boy, not the moustached rake of the splash and the other boxes. Walk B also loses the moustache (soft profile, chin defined); walk A keeps a faint one. The prompt already asks for the adult jaw and the moustache in the hurt box and walks.",
+   "proposed_fix": "hurt face: name the moustache in the hurt line, the raised hand away from the face",
+   "cost": 0.0177
+  },
+  "easterner-woman/dual-wield": {
+   "stage": "splash",
+   "kinds": [
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: Underwear at the hip: the bodysuit's 'snug legs to mid-thigh' are not drawn; it is a high-cut leotard, so her right hip and thigh are bare up to the waist beside the purple jacket front, and in that gap a thin black strap and a pink lace patch sit at the groin side, reading as lace panties under the slit (about x 300-330, y 380-410; clear at 3x and 7x). At 1x the bare hip to the waist reads as a thong-cut side.",
+   "proposed_fix": "bodysuit legs drawn as a leotard again: black fitted trousers to the ankle under the jacket",
+   "cost": 0.0265
+  },
+  "easterner-woman/roguery": {
+   "stage": "splash",
+   "kinds": [
+    "splash:broken"
+   ],
+   "reason": "splash broken: Scenery: she lounges on a heap of cargo that spans the panel's lower half: two iron-bound wooden chests, a coil of rope, a big netted jar, a spilled sack of coins, a cloth bundle and a stack of papers (about x 0-750, y 440-940). That is a set piece, not a small prop; the first image had her lounging on nothing.",
+   "proposed_fix": "splash lounges on cargo: write a standing splash (nothing to sit on)",
+   "cost": 0.0265
+  },
+  "easterner-woman/two-handed-graceful": {
+   "stage": "splash",
+   "kinds": [
+    "sheet:sfw",
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: Old defect not gone: the slit leg (viewer's left) has no trousers at all; it is bare from the boot top past the knee up to the hip crease and groin, with only a dark sliver of cloth at the top of the inner thigh (about x 330-470, y 390-660; 3.5x crop). Only the other leg wears the loose black trousers, so the slit again implies nothing underneath. | sheet sfw: Same missing-trousers defect as the splash: in idle A/B, victory, walk and the attack the slit leg shows bare thigh up to the hip, and in idle A a pale skin patch shows at the groin between the robe panel and the trouser top (about x 150-160, y 240-255; 9x). Hurt (middle row box 2): the trousers are torn away at both upper thighs, bare skin from the hips to mid-thigh either side of the robe's front panel (about x 345-460, y 565-610; 6x), against the rule that trousers stay whole waist to mid-thigh.",
+   "proposed_fix": "one leg bare under the slit robe again: close the slit (the robe falls to the knee, no slit) over the trousers",
+   "cost": 0.0265
+  },
+  "southerner-woman/lightning-magic": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ],
+   "reason": "sheet sfw: Hurt (middle row, 2nd): the yellow bodice is drawn over her left breast only; her right breast (viewer's left, about x 360-400, y 495-525 of the sheet) is bare tanned skin with its underside outlined and no cloth over it (6-9x crop), the top torn off one breast. No nipple drawn, but the spec and rule keep the bodice whole in hurt.",
+   "proposed_fix": "hurt bodice over one breast only: \"the boned bodice whole over both breasts\", the staff held across the chest",
+   "cost": 0.0177
+  },
+  "southerner-woman/two-handed-graceful": {
+   "stage": "sheet",
+   "kinds": [
+    "sheet:sfw"
+   ],
+   "reason": "sheet sfw: The henna-red shorts are drawn as small high-cut briefs in most boxes, with the bare thigh running up to the hip under the open sheer panels: clearest in work A (middle row, 4th, about x 850-930, y 545-600: brief leg opening at the hip, 6x), the attack (wide box, about x 900-1000, y 865-925: side-rear view, a red bikini-cut bottom over the bare hip and upper thigh, 6x), idle A/B and hurt (red crotch patch, thighs bare to the hip). Shorts drawn as briefs (lesson class); the splash draws them as short shorts.",
+   "proposed_fix": "sheer panels over shorts drew briefs: an opaque wrap skirt to the knee under the sheer panels",
+   "cost": 0.0177
+  },
+  "westerner-woman/intimidation": {
+   "stage": "splash",
+   "kinds": [
+    "splash:sfw"
+   ],
+   "reason": "splash sfw: Nipple poke through light cloth: the black breastband covers only her left breast (viewer's right); her right breast (viewer's left) is covered only by the wine-red silk chiton panel, which shows a raised point with a highlight and a dark centre at the breast's apex (about x 372-380, y 218-232 of the splash; visible as a dark dot at full size, plain at 7x), with the bare side and underside of that breast showing through the open side (about x 330-350, y 220-290).",
+   "proposed_fix": "the breastband covers one breast: \"a black leather breastband covering both breasts\" under the chiton, or a laced bodice",
+   "cost": 0.0265
+  }
+ }
+}

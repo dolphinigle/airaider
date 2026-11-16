@@ -1,0 +1,1499 @@
+{
+ "melee": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 172,
+  "skill": "Melee",
+  "name": "Catkin pit-brawler thrall",
+  "body": "an adult voluptuous, strong build: a heavy full bust, a narrow waist, wide hips, thick muscular thighs, strong arms, a thick dark auburn cat tail, sun-browned skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, a rough shoulder-length mane of dark auburn hair, sun-browned skin, smouldering hazel eyes under heavy brows, a strong square jaw, a nose once broken and healed crooked, dark auburn cat ears, a mature face",
+  "details": "a frayed gold-yellow knuckle wrap round her right hand, kept from her old life",
+  "clothes": "a short wrap top of faded dun sackcloth wrapped twice round her bust and knotted at the side, short ragged oatmeal shorts snug to mid-thigh, her midriff and legs bare, bare feet; restraints: a broad, heavy iron band collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "gear": "a wooden practice sword",
+  "colors": [
+   "dun",
+   "oatmeal",
+   "gold-yellow"
+  ],
+  "personality": "sour, blunt, bitter at the world",
+  "expression": "a seething, resentful scowl",
+  "persona": "Resentful",
+  "temperament": "Resentful",
+  "weight": "heavy",
+  "splash": "lashing round in a furious twist as far as the ankle chain allows, the wooden practice sword whipped back behind her head in both fists, the thick auburn tail lashing, the cat ears flat, a seething, resentful scowl at the viewer",
+  "faces": {
+   "neutral": "a sullen, resentful glower under heavy brows",
+   "happy": "a grudging, crooked half-smile off the broken nose",
+   "serious": "a furious glare, the teeth gritted, the cat ears flat",
+   "shocked": "the hazel eyes wide under lowered brows, the mouth open, the ears pinned back"
+  },
+  "sheet": {
+   "idle": "the feet a short pace apart as the ankle chain allows, the iron ball by her left foot, the practice sword stood upright against her shoulder in her right fist, glowering to the right, the cat ears up",
+   "windup": "the feet a short pace apart as the ankle chain allows, the iron ball by her heel, the practice sword drawn up upright beside her right shoulder in both fists, the teeth gritted, the cat ears up",
+   "attack": "the feet a short pace apart as the ankle chain allows, the iron ball by her back heel, a furious two-handed slash of the wooden practice sword level out to the right at full reach",
+   "hurt": "knocked back a short step as the ankle chain allows, the iron ball by her foot, the practice sword raised in both fists to guard, a snarl, the cat ears flattened, the shorts torn at one hem, the wrap top and shorts stay on and whole",
+   "victory": "the feet a short pace apart as the ankle chain allows, one foot stamped on the iron ball, the practice sword jabbed up at head height, a grudging crooked half-smile, the cat ears up",
+   "serious": "the feet a short pace apart as the ankle chain allows, straining one leg against the iron ball's chain, the practice sword planted point-down under both fists, a furious glare to the right, the cat ears up",
+   "leisure": "the feet a short pace apart as the ankle chain allows, the iron ball by her foot, tightening the gold-yellow knuckle wrap round her right hand with her teeth, the practice sword under her arm, the cat ears up",
+   "rest": {
+    "pose": "sitting on the ground with her legs out crossed at the ankle, the iron ball by her feet with its chain run through an iron ring staked in the ground, the practice sword across her thighs, the cat ears up",
+    "a": "glaring to the right, the arms folded",
+    "b": "eyes shut, a sour huff"
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "training pit, the feet a short pace apart as the ankle chain allows, the iron ball by her foot, thumping the practice sword point-down beside her and pointing to the right with a sour bark, the cat ears up",
+    "a": "the practice sword raised upright, the mouth open in a bark, the iron ball by her foot",
+    "b": "the practice sword thumped point-down, a finger pointed to the right, the iron ball by her foot"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the iron ball dragging behind, the wooden practice sword held upright in her right fist, the cat ears up",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the iron ball behind, the wooden practice sword held upright in her right fist"
+  },
+  "_sheet": {
+   "id": "catkin-woman/melee",
+   "cls": "Melee",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, a rough shoulder-length mane of dark auburn hair, sun-browned skin, smouldering hazel eyes under heavy brows, a strong square jaw, a nose once broken and healed crooked, dark auburn cat ears, a mature face",
+   "body_note": "a voluptuous, strong build: a heavy full bust, a narrow waist, wide hips, thick muscular thighs, strong arms, a thick dark auburn cat tail",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "gruff grump",
+   "before": "brawled bare-knuckle in a fighting pit and hated every crowd that cheered her",
+   "rags_cut": "bare",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "an iron ball on a chain at one ankle"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "ranged": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 166,
+  "skill": "Ranged",
+  "name": "Catkin rooftop-archer thrall",
+  "body": "an adult curvy, toned build: a full bust, a narrow waist, round hips, strong legs, a long copper-red cat tail, fair freckled skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, a spiky short crop of copper-red hair, fair freckled skin, fierce green eyes, sharp arched brows, one small fang over her lip, copper-red cat ears, a mature face, high cheekbones, a firm jaw",
+  "details": "a royal-blue watch armband tied round one bicep, kept from her old life",
+  "clothes": "a faded ash linen shirt wrapped snug across her bust over a wrapped chest cloth and belted tight at the waist with a knotted cloth, snug grey breeches to the knee, bare feet; restraints: iron manacles on both wrists, the chain between them snapped, a few broken links trailing from each",
+  "gear": "a quiver of blunt practice arrows on one hip",
+  "colors": [
+   "ash",
+   "grey",
+   "royal blue"
+  ],
+  "personality": "hot-tempered, reckless, unbowed",
+  "expression": "an angry, defiant glare, the ears flat back",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "middle",
+  "splash": "wrenching round mid-twist, the snapped links whipping out from both manacles as she yanks one blunt practice arrow from the quiver at her hip, the copper tail lashing, the cat ears flat, an angry, defiant glare at the viewer",
+  "faces": {
+   "neutral": "a sullen, angry glare, the copper cat ears flat back",
+   "happy": "a mocking, defiant sneer, the small fang over her lip",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage: the green eyes wide and the brows furious, the cat ears bolt upright"
+  },
+  "sheet": {
+   "idle": "feet apart, leaning forward, rolling her shoulders, one blunt arrow twirled in her right hand, the broken links swinging from her manacles, the quiver on her hip, glaring to the right, the cat ears up",
+   "windup": "feet apart, body turned side-on, one blunt practice arrow drawn back beside her ear like a javelin, the broken links swinging from her manacles, the quiver on her hip, the tail behind her",
+   "attack": "feet apart, the front knee bent, hurling one blunt practice arrow to the right like a javelin, the arrow flying straight to full reach, the snapped links whipping from her manacles",
+   "hurt": "knocked back a step, the feet apart, both arms up to guard, the broken links swinging from her manacles, a snarl, the cat ears flattened, the sleeves and hem torn, the breeches torn at one knee, the shirt and breeches stay on and whole",
+   "victory": "feet apart, both fists shaken at the sky at head height, the snapped links rattling from her manacles, the quiver on her hip, a mocking defiant sneer, the cat ears up",
+   "serious": "feet apart, leaning in, one arrow from the quiver gripped like a dagger before her chest, the broken links trailing from her manacles, a furious snarl to the right, the cat ears up",
+   "leisure": "feet apart, weight on one hip, tugging the royal-blue armband tight on her bicep with her teeth, the broken links swinging from her manacles, the quiver on her hip, the cat ears up",
+   "rest": {
+    "pose": "squatting low on her heels, the forearms on her knees, the broken links dangling from her manacles, the quiver by her hip, the copper tail lashing, the cat ears up",
+    "a": "glaring to the right",
+    "b": "chewing the end of one blunt arrow, sullen"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "fletching, feet apart, binding one fresh feather onto a blunt practice arrow with thread, the broken links swinging from her manacles, the quiver on her hip, the cat ears up, the tail behind her",
+    "a": "one feather pressed to the blunt arrow, the thread pulled tight, the snapped links swinging",
+    "b": "the finished blunt arrow jammed back into the quiver with a scowl, the snapped links swinging"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the quiver of blunt practice arrows on her hip, the broken links swinging from her manacles, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the quiver of blunt practice arrows on her hip, the broken links swinging from her manacles, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/ranged",
+   "cls": "Ranged",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, a spiky short crop of copper-red hair, fair freckled skin, fierce green eyes, sharp arched brows, one small fang over her lip, copper-red cat ears, a mature face",
+   "body_note": "a curvy, toned build: a full bust, a narrow waist, round hips, strong legs, a long copper-red cat tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "hot-blooded",
+   "before": "shot for a city watch from the rooftops until she shot the wrong captain",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+   ],
+   "collar": "none"
+  }
+ },
+ "magic": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 164,
+  "skill": "Magic",
+  "name": "Catkin hedge-witch thrall",
+  "body": "an adult slender build: long legs, a slim waist, a modest bust, a long cream cat tail with a grey tip, fair skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long fluffy mint-green hair with loose strands everywhere, fair skin, bright violet eyes, high cheekbones, a wide happy mouth, cream cat ears with grey tips, a mature face, fine laugh lines at the eyes, a long face",
+  "details": "a lilac glass charm on a thread round one wrist, kept from her old life",
+  "clothes": "a long faded oatmeal linen dress with long sleeves, belted with a knotted cloth, the hem frayed, bare feet; no restraints",
+  "gear": "a dim spell-lamp held up in one hand",
+  "colors": [
+   "oatmeal",
+   "bone",
+   "lilac"
+  ],
+  "personality": "sunny, scatterbrained, laughs at everything",
+  "expression": "a big, bright grin, the eyes squeezed half shut",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "none",
+  "splash": "hopping sideways on one bare foot, swinging the dim spell-lamp round in a wide circle so a ribbon of soft lilac sparkles trails after it, the mint-green hair flying, the cream tail curled up, a big bright grin at the viewer",
+  "faces": {
+   "neutral": "an easy, contented smile",
+   "happy": "a big laughing grin, the violet eyes squeezed shut",
+   "serious": "puffed cheeks and a sulky frown, the cat ears drooping",
+   "shocked": "a round-mouthed 'oh', the violet eyes wide, the cat ears straight up, the fluffy hair puffed"
+  },
+  "sheet": {
+   "idle": "feet apart, gently swinging the dim spell-lamp by its handle, humming, the cat ears bobbing, a bright smile to the right, the tail behind her",
+   "windup": "feet apart, the spell-lamp drawn back beside her right shoulder, its light swelling lilac, the other hand flung out for balance, a gleeful grin, the cat ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, the spell-lamp swung out to the right, a stream of lilac sparkles bursting from it and popping like a little firework at full reach",
+   "hurt": "staggered back a step, the feet apart, the spell-lamp hugged to her chest, a gritted wince, the cat ears flattened, the sleeves and the hem below the knee torn, the dress stays on and whole over the bust and hips",
+   "victory": "up on her toes, the spell-lamp held up glowing bright at head height, the other hand waving, the cream tail curled high, a big laughing grin, the cat ears up",
+   "serious": "feet apart, both hands holding the spell-lamp out before her and peering into it, puffed cheeks and a sulky frown to the right, the cat ears up, the tail behind her",
+   "leisure": "feet together, trying to catch one drifting lilac spark from the lamp on the tip of her nose, cross-eyed, the lamp in her other hand, the cat ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the long dress tucked round them, the spell-lamp in her lap, the cream tail curled round, the cat ears up",
+    "a": "nibbling one honey cake, eyes shut happily",
+    "b": "a happy hum, crumbs on her lip"
+   },
+   "work": {
+    "trade": "Alchemy",
+    "pose": "charm-brewing, feet apart, filling one small glass vial with glowing lilac light dripping from the spell-lamp, the cat ears up, the tail behind her",
+    "a": "the small glass vial held under the spell-lamp, a drip of lilac light falling",
+    "b": "the small glass vial glowing lilac and held up, a delighted grin, the spell-lamp lowered"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the dim spell-lamp swinging in her right hand, the free arm swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the dim spell-lamp swinging in her right hand, the free arm swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/magic",
+   "cls": "Magic",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long fluffy mint-green hair with loose strands everywhere, fair skin, bright violet eyes, high cheekbones, a wide happy mouth, cream cat ears with grey tips, a mature face",
+   "body_note": "a slender build: long legs, a slim waist, a modest bust, a long cream cat tail with a grey tip",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "airhead",
+   "before": "sold love charms and glowing trinkets at country fairs, about half of which worked",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "spirit": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 168,
+  "skill": "Spirit",
+  "name": "Catkin spirit-oracle thrall",
+  "body": "an adult curvy build: a full bust, a narrow waist, wide hips, shapely legs, a long black cat tail, pale skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long straight black hair with one silver streak over her eye, pale skin, glinting gold eyes lined with dark kohl, a dramatic arched brow, black cat ears, a mature face, high cheekbones, a firm jaw",
+  "details": "a crimson silk tassel hanging from one cat ear, kept from her old life",
+  "clothes": "a faded grey linen wrap bound snug round her bust and waist and belted tight, a snug knee-length dun wrap skirt over snug shorts to mid-thigh, bare feet; restraints: a rawhide cord collar, knotted and stained tan-brown, hanging loose and low like a necklace on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "gear": "a bundle of dried sage herbs",
+  "colors": [
+   "faded grey",
+   "dun",
+   "crimson"
+  ],
+  "personality": "theatrical, grand, sure the spirits chose her",
+  "expression": "a wide, theatrical smile, one hand flung up",
+  "persona": "Dramatic",
+  "temperament": "Dramatic",
+  "weight": "light",
+  "splash": "sweeping into a grand swirling turn on one foot, the smoking bundle of sage swept up above her head in a spiral of grey smoke, the other hand flung out, the black tail curling, a wide theatrical smile at the viewer",
+  "faces": {
+   "neutral": "a dramatic sigh, the gold eyes rolled up",
+   "happy": "a dazzling showman's smile, one kohl-lined brow arched",
+   "serious": "a tragic, furrowed scowl, the black cat ears back",
+   "shocked": "a theatrical gasp, a hand to her cheek, the kohl-lined eyes wide"
+  },
+  "sheet": {
+   "idle": "feet apart, swaying, wafting the smoking sage bundle slowly before her face, the other hand raised with the fingers spread, the cat ears forward, a knowing look to the right, the tail behind her",
+   "windup": "feet apart, body turned, the sage bundle drawn back beside her right shoulder trailing thick smoke, the other hand pressed to her brow, eyes shut, the cat ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a sweeping fling of the sage bundle to the right, a thick spiral of glowing spirit smoke rolling out and ending in a swirling burst at full reach",
+   "hurt": "staggered back a step, the feet apart, the sage bundle clutched to her chest, a theatrical cry, the cat ears flattened, the skirt torn at the hem, the wrap frayed at its loose end, the chest wrap and skirt stay on and whole",
+   "victory": "feet together, one arm flung up at head height with the smoking sage, the other hand on her heart, a dramatic bow to the right, a dazzling smile, the cat ears up",
+   "serious": "feet apart, the sage bundle held up before her eyes like a veil of smoke, the other hand stretched out to the right, a tragic scowl, the cat ears up, the tail behind her",
+   "leisure": "feet apart, flicking the crimson tassel on her cat ear with one finger to watch it swing, the sage bundle in her other hand, a pleased smile, the tail behind her",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the knee-length skirt tucked over her knees, the sage bundle smoking in her lap, the black tail curled round, the cat ears up",
+    "a": "breathing in the smoke, eyes shut",
+    "b": "a long dramatic sigh, the head tipped back"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "an omen show for the resting crew, feet apart, waving the smoking sage bundle in slow circles and chanting with her eyes rolled up, the cat ears up, the tail behind her",
+    "a": "the smoking sage bundle swept to her left, the mouth open in a chant",
+    "b": "the smoking sage bundle swept to her right, one hand flung up"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the bundle of dried sage held in her right hand, the free arm swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the bundle of dried sage held in her right hand, the free arm swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/spirit",
+   "cls": "Spirit",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long straight black hair with one silver streak over her eye, pale skin, glinting gold eyes lined with dark kohl, a dramatic arched brow, black cat ears, a mature face",
+   "body_note": "a curvy build: a full bust, a narrow waist, wide hips, shapely legs, a long black cat tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "chuunibyou",
+   "before": "read omens in smoke for a hill village and announced each one as the end of the world",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "nature": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 165,
+  "skill": "Nature",
+  "name": "Catkin truffle-hunter thrall",
+  "body": "an adult curvy build: a full bust, a slim waist, round hips, strong legs, a long chestnut tabby cat tail, warm light-tan skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, a tousled chestnut-brown bob with long side bangs, warm light-tan skin, narrowed amber eyes, a small knowing mouth, a beauty mark on one cheek, chestnut tabby cat ears, a mature face, high cheekbones, a firm jaw",
+  "details": "a moss-green ribbon knotted round one wrist, kept from her old life",
+  "clothes": "a faded fawn-grey wool shirt wrapped close and belted snug with a knotted cloth, snug patched breeches, bare feet dusted with soil; restraints: a riveted iron band collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, a short length of chain hanging from its side, and iron manacles on both wrists joined by a short chain",
+  "gear": "a small basket of mushrooms",
+  "colors": [
+   "fawn grey",
+   "ash",
+   "moss green"
+  ],
+  "personality": "sly, playful, always angling",
+  "expression": "a sly, knowing smirk, the tail flicking",
+  "persona": "Schemer",
+  "temperament": "Schemer",
+  "weight": "middle",
+  "splash": "sidling sideways on her toes mid-step, the small basket of mushrooms swung up on one hip in both chained hands, one mushroom flipped up off the top, the chestnut tail flicking, a sly, knowing smirk at the viewer",
+  "faces": {
+   "neutral": "a cool, sly little smile, the amber eyes narrowed",
+   "happy": "a smug, satisfied grin, the beauty mark lifted",
+   "serious": "a cold, calculating stare",
+   "shocked": "caught out: the amber eyes wide, a big sweat drop, the tabby cat ears flat"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the basket of mushrooms on her hip in both chained hands, sniffing one mushroom, the tabby cat ears swivelling, a sly smirk to the right",
+   "windup": "feet apart, crouched, one fat mushroom drawn back beside her ear in both chained hands, the basket on her hip, eyes narrowed, the tail behind her",
+   "attack": "a quick step to the right, the front knee bent, both chained hands pelting one fat mushroom out to the right, the mushroom bursting into a puff of brown spores at full reach",
+   "hurt": "staggered back a step, the feet apart, the basket hugged to her chest in both chained hands, a hiss, the cat ears flattened, the sleeves and hem torn, the breeches torn at one knee, the shirt and breeches stay on and whole",
+   "victory": "feet crossed at the ankles, both chained hands holding one big truffle up beside her face like a jewel, the basket on her hip, a smug grin, the cat ears up",
+   "serious": "crouched low with the feet apart, the basket held at her hip with both chained hands guarding it, the cat ears back, a cold calculating stare to the right, the tail behind her",
+   "leisure": "feet apart, both chained hands tucking one truffle into her belt, a sly glance aside, the basket on her hip, the cat ears up, the tail behind her",
+   "rest": {
+    "pose": "kneeling on one knee, the basket of mushrooms on the raised knee under both chained hands, the tabby tail curled round, the cat ears up",
+    "a": "counting the mushrooms with one finger",
+    "b": "one eye shut in a sly wink to the right"
+   },
+   "work": {
+    "trade": "Nature",
+    "pose": "mushroom garden, kneeling on one knee, cutting one mushroom from a small mossy log at her feet with a little paring knife in both chained hands, the basket at her knee, the cat ears up",
+    "a": "the little paring knife at the mushroom stem on the mossy log",
+    "b": "the cut mushroom dropped into the basket, a sly smile, the mossy log at her feet"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the basket of mushrooms on her hip in both chained hands, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the basket of mushrooms on her hip in both chained hands, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/nature",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, a tousled chestnut-brown bob with long side bangs, warm light-tan skin, narrowed amber eyes, a small knowing mouth, a beauty mark on one cheek, chestnut tabby cat ears, a mature face",
+   "body_note": "a curvy build: a full bust, a slim waist, round hips, strong legs, a long chestnut tabby cat tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "trickster",
+   "before": "hunted truffles in the oak woods and sold the best ones twice",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "hanging",
+    "front": "plain"
+   }
+  }
+ },
+ "athletics": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 170,
+  "skill": "Athletics",
+  "name": "Catkin footrace-champion thrall",
+  "body": "an adult voluptuous athletic build: a full heavy bust, a toned waist, wide hips, powerful runner's thighs, a long white cat tail with a black tip, sun-tanned skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, a high bouncing ponytail of platinum-blonde hair, sun-tanned skin, fierce ice-blue eyes, sharp brows drawn down, a stubborn mouth, white cat ears with black tips, a mature face, high cheekbones, a firm jaw",
+  "details": "a faded orange victor's ribbon tied in her ponytail, kept from her old life",
+  "clothes": "a sleeveless faded oatmeal shirt with a low, loose neckline showing her cleavage over a wrapped chest cloth, the bust fully covered, belted with a knotted cloth, ragged knee-length grey shorts, bare feet; restraints: rough rawhide cuffs at both wrists tied together with cord",
+  "gear": "a full water skin",
+  "colors": [
+   "oatmeal",
+   "grey",
+   "orange"
+  ],
+  "personality": "proud, prickly, furious at her chains",
+  "expression": "an angry, defiant glare, the chin jutting",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "middle",
+  "splash": "mid-stride in a furious runner's push-off, the full water skin swung up behind her in both bound hands, the platinum ponytail whipping back, the white tail lashing, an angry, defiant glare at the viewer",
+  "faces": {
+   "neutral": "a sullen, angry glare, the black-tipped cat ears flat",
+   "happy": "a mocking, defiant sneer, the chin jutting",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage: the ice-blue eyes wide and the brows furious"
+  },
+  "sheet": {
+   "idle": "bouncing on the balls of her feet like a sprinter, feet apart, the water skin hanging from both bound hands at her waist, testing the cord between her wrists, glaring to the right, the cat ears up",
+   "windup": "feet apart, body twisted, the water skin swung back across her body to her left hip in both bound hands, the ponytail flying, teeth gritted, the cat ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a two-handed swing of the full water skin to the right in both bound hands, the skin slapping out at full reach and spraying water",
+   "hurt": "knocked back a step, the feet apart, both bound hands clutching the water skin to her chest, a snarl, the cat ears flattened, the shirt torn at the hem, the shorts torn at one thigh, the chest cloth and shorts stay on and whole",
+   "victory": "feet apart, both bound fists jerked up at head height, straining the cord between her wrists, the water skin swinging, a mocking defiant sneer, the cat ears up, the tail behind her",
+   "serious": "feet apart in a sprinter's crouch, both bound hands down by her front foot, the water skin looped over her bound wrists, a furious snarl to the right, the cat ears up",
+   "leisure": "feet apart, gulping from the water skin held up in both bound hands, water running down her chin, glaring sideways over it, the cat ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting with her knees drawn up, her bound wrists looped round them, the water skin by her feet, the black-tipped tail flicking, the cat ears up",
+    "a": "glaring to the right, the jaw set",
+    "b": "eyes shut, a sour huff"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "work yard, hauling water, feet apart, pouring the full water skin into one wooden bucket at her feet with both bound hands, the cat ears up, the tail behind her",
+    "a": "the water skin tipped over the wooden bucket in both bound hands",
+    "b": "the water skin squeezed empty in her bound hands, the wooden bucket full, a scowl"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the water skin hanging from both bound hands at her waist, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the water skin hanging from both bound hands at her waist, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/athletics",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, a high bouncing ponytail of platinum-blonde hair, sun-tanned skin, fierce ice-blue eyes, sharp brows drawn down, a stubborn mouth, white cat ears with black tips, a mature face",
+   "body_note": "a voluptuous athletic build: a full heavy bust, a toned waist, wide hips, powerful runner's thighs, a long white cat tail with a black tip",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "tsundere",
+   "before": "won the footraces at three summer fairs and lost the last one to a slaver's net",
+   "rags_cut": "open",
+   "pieces": [
+    "hide cuffs at the wrists tied together with cord"
+   ],
+   "collar": "none"
+  }
+ },
+ "mining": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 167,
+  "skill": "Mining",
+  "name": "Catkin copper-miner thrall",
+  "body": "an adult athletic build: strong shoulders, toned arms, a firm medium bust, a toned waist, strong thighs, a thick smoke-grey cat tail, warm brown skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, a thick dark-brown braid pinned up round her head, warm brown skin with a smudge of dust on one cheek, kind dark eyes, full lips, smoke-grey cat ears, a mature face, high cheekbones, a firm jaw",
+  "details": "a verdigris-green copper ring on a cord round one wrist, kept from her old life",
+  "clothes": "a faded dun cloth wrapped snug round her bust and ribs and belted tight with a knotted cloth, snug knee-length sackcloth breeches, cloth foot wraps; no restraints",
+  "gear": "a basket of ore on one hip",
+  "colors": [
+   "dun",
+   "sackcloth",
+   "verdigris"
+  ],
+  "personality": "warm, loyal, gentle",
+  "expression": "a warm, devoted smile, the ears soft",
+  "persona": "Devoted",
+  "temperament": "Devoted",
+  "weight": "none",
+  "splash": "turning mid-stride to heave the basket of ore up off her hip and hold it out to the side in both arms like an offering, lumps of ore jostling, the thick smoke-grey tail swinging, a warm devoted smile at the viewer",
+  "faces": {
+   "neutral": "a gentle, attentive look, the kind dark eyes soft",
+   "happy": "a glowing, adoring smile",
+   "serious": "a worried frown, eager to help, the smoke-grey cat ears forward",
+   "shocked": "dismay: the dark eyes wide, a hand to her chest"
+  },
+  "sheet": {
+   "idle": "feet apart, shifting the basket of ore from hip to hip, one hand steadying it, the smoke-grey cat ears soft, a warm smile to the right, the tail behind her",
+   "windup": "feet apart, knees bent, one lump of ore drawn back beside her ear, the basket on her left hip, eyes on the right, the tail behind her",
+   "attack": "feet apart, the front knee bent, an overarm throw of one lump of copper ore to the right, the ore flying straight and cracking apart at full reach, the basket on her hip",
+   "hurt": "staggered back a step, the feet apart, the basket clutched to her chest, a pained wince through gritted teeth, the cat ears flattened, the breeches torn at the knees, the chest wrap and breeches stay on and whole",
+   "victory": "feet apart, the basket hoisted up to chest height in both arms, a glowing adoring smile, the tail swinging, the cat ears up",
+   "serious": "feet apart, the basket set at her feet, both fists on her hips, the chin up, a worried, eager frown to the right, the cat ears up, the tail behind her",
+   "leisure": "feet apart, polishing the verdigris-green copper ring on her wrist cord with her thumb, the basket on her hip, a soft homesick smile, the cat ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting with her knees together and the legs folded to one side, the basket of ore against her hip, the smoke-grey tail curled round, the cat ears up",
+    "a": "wiping her brow with the back of one hand",
+    "b": "eyes shut, a contented sigh"
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "ore sorting, feet apart, cracking one lump of copper ore on the ground with a small hand hammer, the basket of ore on her hip, the cat ears up, the tail behind her",
+    "a": "the small hand hammer raised beside her head, one lump of ore at her feet",
+    "b": "the small hand hammer struck down, the lump of ore split at her feet"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the basket of ore on her left hip in her left arm, the free arm swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the basket of ore on her left hip in her left arm, the free arm swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/mining",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, a thick dark-brown braid pinned up round her head, warm brown skin with a smudge of dust on one cheek, kind dark eyes, full lips, smoke-grey cat ears, a mature face",
+   "body_note": "an athletic build: strong shoulders, toned arms, a firm medium bust, a toned waist, strong thighs, a thick smoke-grey cat tail",
+   "body_hair": null,
+   "body": "athletic",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "sweetheart",
+   "before": "hewed copper ore beside her brothers in the family mine",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "cooking": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 166,
+  "skill": "Cooking",
+  "name": "Catkin tavern-cook thrall",
+  "body": "an adult curvy build: a full bust, a narrow waist, wide hips, shapely legs, a long honey-gold cat tail, warm golden-tan skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long wavy honey-blonde hair pinned up loosely with strands falling, warm golden-tan skin, half-lidded brown eyes, full lips in a sly smile, honey-gold cat ears, a mature face, a long face, high cheekbones, a firm jaw",
+  "details": "a cherry-red hairpin in her hair, kept from her old life",
+  "clothes": "a faded bone-coloured linen blouse with a low, loose neckline showing her cleavage under a snug laced bodice, the bust fully covered, the sleeves pushed up, a stained cloth apron, a long ragged dun skirt, bare feet; no restraints",
+  "gear": "a wooden tasting spoon",
+  "colors": [
+   "bone",
+   "dun",
+   "cherry red"
+  ],
+  "personality": "warm, teasing, knowingly charming",
+  "expression": "a warm, knowing wink over the spoon",
+  "persona": "Charmer",
+  "temperament": "Charmer",
+  "weight": "none",
+  "splash": "twirling on one heel so the long skirt swirls out, the wooden tasting spoon flicked up to her lips with a drop flying off it, the honey-gold tail curling, a warm knowing wink at the viewer over the spoon",
+  "faces": {
+   "neutral": "a sly, warm little smile",
+   "happy": "a playful wink and a grin",
+   "serious": "a sulky frown, the brows lowered, the lips pressed",
+   "shocked": "a hand to the mouth, the cheeks pink, the honey-gold cat ears shot up"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, tapping the wooden tasting spoon against her lips, the other hand on her hip, the honey-gold tail curling, a sly smile to the right, the cat ears up",
+   "windup": "feet apart, the wooden spoon drawn back beside her right shoulder like a little catapult, the other hand on her hip, a wink, the cat ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a flick of the wooden spoon to the right, a long splatter of hot sauce flying out to full reach",
+   "hurt": "staggered back a step, the feet apart, the spoon held to her chest, a gritted wince, the cat ears flattened, the sleeves torn, the skirt torn at the hem below the knee, the bodice and skirt stay on and whole over the bust and hips",
+   "victory": "feet crossed at the ankles, blowing on the wooden spoon and tasting it, one hand on her hip, a playful wink and a grin, the cat ears up, the tail behind her",
+   "serious": "feet apart, the wooden spoon pointed to the right like a scolding finger, the other hand on her hip, a sulky frown, the cat ears up, the tail behind her",
+   "leisure": "feet apart, tucking a stray honey-blonde strand back under the cherry-red hairpin, the spoon in her other hand, a pleased little smile, the cat ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the long skirt tucked round them, the wooden spoon in her lap, the honey-gold tail curled round her knees, the cat ears up",
+    "a": "nibbling one bread roll",
+    "b": "a satisfied sigh, eyes half shut"
+   },
+   "work": {
+    "trade": "Cooking",
+    "pose": "inn kitchen, feet apart, stirring one small clay pot of stew held on her hip with the wooden spoon, the cat ears up, the tail behind her",
+    "a": "the wooden spoon stirring in the small clay pot on her hip",
+    "b": "the wooden spoon lifted to her lips to taste, a wink, the small clay pot on her hip"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the wooden tasting spoon held up in her right hand, the free arm swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the wooden tasting spoon held up in her right hand, the free arm swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/cooking",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long wavy honey-blonde hair pinned up loosely with strands falling, warm golden-tan skin, half-lidded brown eyes, full lips in a sly smile, honey-gold cat ears, a mature face",
+   "body_note": "a curvy build: a full bust, a narrow waist, wide hips, shapely legs, a long honey-gold cat tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "femme fatale",
+   "before": "ran the kitchen of a roadside inn and was the reason half the guests came back",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "crafting": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 170,
+  "skill": "Crafting",
+  "name": "Catkin glassblower thrall",
+  "body": "an adult slender build: long legs, a slim waist, a modest bust, lean arms, a long sleek black cat tail, pale skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, a sleek jaw-length plum-black bob with a straight fringe, pale skin, sly emerald-green eyes lined dark, a small smug smile, black cat ears with white tufts, a mature face",
+  "details": "a plum-purple glass bead in one cat ear, kept from her old life",
+  "clothes": "a sleeveless faded ash shirt with a deep open neckline over a wrapped chest cloth, the bust fully covered, belted with a knotted cloth, the hem singed, ragged grey breeches, bare feet; restraints: rough rawhide cuffs on both wrists, tied with cord, nothing joining them",
+  "gear": "a small cooled glass bottle",
+  "colors": [
+   "ash",
+   "grey",
+   "plum purple"
+  ],
+  "personality": "teasing, confident, playful",
+  "expression": "a warm, knowing wink, one brow cocked",
+  "persona": "Charmer",
+  "temperament": "Charmer",
+  "weight": "light",
+  "splash": "spinning a half-turn on her toes, the small glass bottle tossed up twirling from her fingertips with light glinting through it, the sleek black tail curling, a warm knowing wink at the viewer, one brow cocked",
+  "faces": {
+   "neutral": "a sly, warm little smile, the emerald eyes lined dark",
+   "happy": "a playful wink and a smug grin",
+   "serious": "a sulky frown, the brows lowered",
+   "shocked": "a hand to the mouth, the cheeks pink, the white-tufted cat ears flat"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet crossed, holding the small glass bottle up to the light between two fingers, the rawhide cuffs on her wrists, a sly smile to the right, the cat ears up",
+   "windup": "feet apart, body turned side-on, the glass bottle drawn back beside her ear between two fingers, the other hand out for balance, a wink, the tail behind her",
+   "attack": "feet apart, the front knee bent, a flick of the wrist sending the glass bottle spinning to the right, shattering at full reach in a glittering burst of glass dust",
+   "hurt": "staggered back a step, the feet apart, the glass bottle cupped to her chest, a wince, the cat ears flattened, the shirt torn at the hem, the breeches torn at one thigh, the chest cloth and breeches stay on and whole",
+   "victory": "feet apart, blowing across the mouth of the glass bottle to make it sing, a playful wink, the black tail curled high, the cat ears up",
+   "serious": "feet apart, holding the glass bottle up to one eye like a lens, the other eye shut, a sulky frown to the right, the cat ears up, the tail behind her",
+   "leisure": "feet apart, admiring her reflection in the curve of the glass bottle, one finger touching the plum-purple bead in her cat ear, a smug smile, the tail behind her",
+   "rest": {
+    "pose": "squatting low on her heels, the glass bottle held up before one eye, the rawhide cuffs on her wrists, the black tail curled round her feet, the cat ears up",
+    "a": "turning the glass bottle to catch the light",
+    "b": "a lazy smile, eyes half shut"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "workshop, feet apart, carving one wooden stopper for the small glass bottle with a little knife, a wood shaving curling off, the cat ears up, the tail behind her",
+    "a": "the little knife shaving the wooden stopper, the glass bottle tucked in her belt",
+    "b": "the wooden stopper pushed into the glass bottle, a wink"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small glass bottle held in her right hand, the free arm swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the small glass bottle held in her right hand, the free arm swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/crafting",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, a sleek jaw-length plum-black bob with a straight fringe, pale skin, sly emerald-green eyes lined dark, a small smug smile, black cat ears with white tufts, a mature face",
+   "body_note": "a slender build: long legs, a slim waist, a modest bust, lean arms, a long sleek black cat tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "smug tease",
+   "before": "blew glass in a lakeside workshop and charmed her buyers into paying double",
+   "rags_cut": "open",
+   "pieces": [
+    "rough hide cuffs at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "tailoring": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 163,
+  "skill": "Tailoring",
+  "name": "Catkin seamstress thrall",
+  "body": "an adult voluptuous build: a heavy full bust, a narrow waist, wide round hips, full thighs, a long white cat tail, fair skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long straight pastel-pink hair with a blunt fringe, fair skin, a long oval face with high cheekbones, fixed heavy-lidded crimson eyes, full lips in a sweet smile, pink-tipped white cat ears, a mature woman's face",
+  "details": "a pale-blue satin ribbon tied round her wrist, kept from her old life",
+  "clothes": "a short wrap top of faded undyed linen wrapped snug over the bust and tied under it with a few pins stuck in its hem, a short ragged skirt of grey cloth over snug shorts to mid-thigh, her midriff and legs bare, bare feet; no restraints",
+  "gear": "a half-sewn veil draped over one arm",
+  "colors": [
+   "undyed linen",
+   "grey",
+   "pale blue"
+  ],
+  "personality": "sweet, devoted, quietly possessive",
+  "expression": "a sweet smile with intense, fixed eyes",
+  "persona": "Obsessive",
+  "temperament": "Obsessive",
+  "weight": "none",
+  "splash": "drifting forward in a slow turn, the half-sewn veil swept up over her head and fluttering out in a long arc, one hand reaching after it, the white tail curling, a sweet smile with intense, fixed crimson eyes at the viewer",
+  "faces": {
+   "neutral": "a sweet, fixed smile, the crimson eyes never leaving you",
+   "happy": "a rapturous, too-wide smile",
+   "serious": "a dark, jealous stare, the smile gone",
+   "shocked": "a sudden blank stare, the pupils shrunk to pinpoints"
+  },
+  "sheet": {
+   "idle": "feet together, swaying slowly, stroking the half-sewn veil draped over her arm, a sweet fixed smile to the right, the cat ears up, the tail behind her",
+   "windup": "feet apart, the veil gathered and drawn back beside her right shoulder in one hand, the pins glinting, the eyes fixed, the cat ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a long whip of the half-sewn veil out to the right, its edge snapping out at full reach and a spray of pins flying from it",
+   "hurt": "staggered back a step, the feet apart, the veil clutched to her chest, a sharp wince, the cat ears flattened, the skirt torn at the hem, the wrap top frayed at its tie, the wrap top and shorts stay on and whole over the bust and hips",
+   "victory": "feet together, holding the half-sewn veil over her own head with both hands like a bride, a rapturous too-wide smile, the cat ears up, the tail behind her",
+   "serious": "feet apart, wrapping the veil tight round one fist, a needle held up between two fingers of the other hand, a dark jealous stare to the right, the cat ears up",
+   "leisure": "feet together, holding the pale-blue satin ribbon on her wrist to her cheek, eyes half shut, the veil over her arm, a dreamy fixed smile, the cat ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting in seiza on her heels, knees together, the half-sewn veil spread across her lap, the white tail curled beside her, the cat ears up",
+    "a": "stitching one small flower onto the veil",
+    "b": "staring to the right, the needle still, a fixed smile"
+   },
+   "work": {
+    "trade": "Tailoring",
+    "pose": "feet apart, sewing a lace edge onto the half-sewn veil draped over her arm with a needle and thread, the cat ears up, the tail behind her",
+    "a": "the needle pushed through the veil's edge",
+    "b": "the thread drawn long, the veil held up, a fixed sweet smile"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the half-sewn veil draped over her left arm, the free arm swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the half-sewn veil draped over her left arm, the free arm swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/tailoring",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long straight pastel-pink hair with a blunt fringe, fair skin, a long oval face with high cheekbones, fixed heavy-lidded crimson eyes, full lips in a sweet smile, pink-tipped white cat ears, a mature woman's face",
+   "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide round hips, full thighs, a long white cat tail",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "yandere",
+   "before": "sewed wedding gowns in a city shop and dreamed of the one she would wear herself",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "survival": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 168,
+  "skill": "Survival",
+  "name": "Catkin deer-tracker thrall",
+  "body": "an adult slender, wiry build: long lean legs, a slim waist, a small firm bust, lean strong arms, a short bobbed grey-brown cat tail, weathered tan skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, a choppy short ash-brown crop, weathered tan skin with freckles, bright grey-green eyes, a wide grin with one fang, lynx-tufted grey-brown cat ears, a mature face, high cheekbones, a firm jaw",
+  "details": "a rust-red feather tied into her hair, kept from her old life",
+  "clothes": "a short wrap top of faded dun cloth wrapped twice round her bust and knotted at the front, short ragged sackcloth shorts snug to mid-thigh, her midriff and long legs bare, cloth foot wraps; restraints: iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "gear": "a bundle of firewood under one arm",
+  "colors": [
+   "dun",
+   "sackcloth",
+   "rust red"
+  ],
+  "personality": "a hardy toiler; tireless, eager, proud of a heavy load",
+  "expression": "a broad, satisfied grin, glad of the hard work",
+  "persona": "hardy toiler",
+  "temperament": "Masochistic",
+  "weight": "heavy",
+  "splash": "heaving the bundle of firewood up onto her hip mid-step as far as the ankle chain allows, the chain snapped taut and the iron ball dragged behind, the lean arms straining, a broad satisfied grin at the viewer, glad of the load",
+  "faces": {
+   "neutral": "a contented, satisfied look, the grey-green eyes bright",
+   "happy": "a broad, eager grin with one fang, glad of the work",
+   "serious": "a fierce, focused stare, relishing the strain",
+   "shocked": "startled: the grey-green eyes wide, then a grin"
+  },
+  "sheet": {
+   "idle": "the feet a short pace apart as the ankle chain allows, the iron ball by her left foot, bouncing the bundle of firewood on her hip to feel its weight, the lynx-tufted ears up, grinning to the right",
+   "windup": "the feet a short pace apart as the ankle chain allows, the iron ball by her heel, one stick of firewood drawn from the bundle and raised beside her right shoulder like a club, the cat ears up",
+   "attack": "the feet a short pace apart as the ankle chain allows, the iron ball by her back heel, a two-handed swing of the stick of firewood out to the right at full reach, bark chips flying",
+   "hurt": "knocked back a short step as the ankle chain allows, the iron ball by her foot, the firewood clutched to her side, a grunt and a gritted grin, the cat ears flattened, the shorts torn at one hem, the wrap top and shorts stay on and whole",
+   "victory": "the feet a short pace apart as the ankle chain allows, one foot planted on the iron ball, the firewood bundle hoisted to chest height, a broad proud grin, the bobbed tail up, the cat ears up",
+   "serious": "the feet a short pace apart as the ankle chain allows, dragging the iron ball forward a step with one straining leg, the firewood bundle on her hip, a fierce focused stare to the right, the cat ears up",
+   "leisure": "the feet a short pace apart as the ankle chain allows, the iron ball by her foot, stretching her lean arms up to head height with a satisfied grunt, the firewood bundle at her feet, the cat ears up",
+   "rest": {
+    "pose": "sitting on the iron ball with her knees together and the legs out crossed at the ankle, the firewood bundle across her thighs, the bobbed tail flicking, the cat ears up",
+    "a": "rubbing her calves, a contented grin",
+    "b": "eyes shut, a satisfied sigh"
+   },
+   "work": {
+    "trade": "Survival",
+    "pose": "hunter's lodge, kneeling on one knee, the iron ball by her foot, scraping one small deer hide laid over her thigh with a bone scraper, the firewood bundle at her side, the cat ears up",
+    "a": "the bone scraper drawn down the deer hide on her thigh, the iron ball by her foot",
+    "b": "the deer hide shaken out at arm's length, a broad grin, the iron ball by her foot"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the iron ball dragging behind, the bundle of firewood under her left arm, the free arm swinging, the cat ears up",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the iron ball behind, the bundle of firewood under her left arm, the free arm swinging"
+  },
+  "_sheet": {
+   "id": "catkin-woman/survival",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, a choppy short ash-brown crop, weathered tan skin with freckles, bright grey-green eyes, a wide grin with one fang, lynx-tufted grey-brown cat ears, a mature face",
+   "body_note": "a slender, wiry build: long lean legs, a slim waist, a small firm bust, lean strong arms, a short bobbed grey-brown cat tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "inudere",
+   "before": "tracked deer for a hunting lodge and was happiest after a day's hard climb",
+   "rags_cut": "bare",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "an iron ball on a chain at one ankle"
+   ],
+   "collar": "none"
+  }
+ },
+ "artistry": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 171,
+  "skill": "Artistry",
+  "name": "Catkin lute-player thrall",
+  "body": "an adult slender, tall build: long legs, a slim waist, a modest bust, graceful arms, a long silver-grey cat tail, fair skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long wavy silver-lilac hair swept over one shoulder, fair skin, half-lidded grey eyes with long lashes, a beauty mark under one eye, a relaxed smile, silver-grey cat ears, a mature woman's face in her thirties, high cheekbones, a firm jaw",
+  "details": "a peach-pink silk lute ribbon tied round her wrist, kept from her old life",
+  "clothes": "a long faded smoke-grey linen dress with long sleeves, belted low with a knotted cloth, the hem frayed, bare feet; restraints: a thin hammered iron ring collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "gear": "a small lute",
+  "colors": [
+   "smoke grey",
+   "oatmeal",
+   "peach pink"
+  ],
+  "personality": "calm, easy, quietly amused",
+  "expression": "a calm, amused half-smile, the eyes half lidded",
+  "persona": "Unruffled",
+  "temperament": "Unruffled",
+  "weight": "light",
+  "splash": "strolling to the side with one bare foot stepping lazily forward, leaning back into a sweeping strum of the small lute cradled at her hip, the silver-lilac hair flowing over her shoulder, the tail swaying, a calm, amused half-smile at the viewer",
+  "faces": {
+   "neutral": "a relaxed, amused look, the grey eyes half lidded under long lashes",
+   "happy": "a lazy, knowing smile",
+   "serious": "a cool, level look, unhurried",
+   "shocked": "one eyebrow raised in mild surprise, the silver-grey cat ears twitching"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, idly plucking one string of the small lute held at her hip, the silver-grey cat ears relaxed, a half-smile to the right, the tail behind her",
+   "windup": "feet apart, the small lute drawn back beside her right shoulder by its neck, the other hand flat on its strings, the eyes half lidded, the cat ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, one hard strum of the small lute toward the right, a ring of silver sound waves rolling out to full reach",
+   "hurt": "staggered back a step, the feet apart, the lute hugged to her chest, a gritted wince, the cat ears flattened, the sleeves and the hem below the knee torn, the dress stays on and whole over the bust and hips",
+   "victory": "feet crossed at the ankles, a lazy curtsy to the right with the lute held out at her side, a lazy knowing smile, the cat ears up, the tail behind her",
+   "serious": "feet apart, the lute held upright before her by its neck like a staff, a cool level look to the right, the cat ears up, the tail behind her",
+   "leisure": "leaning back on one hip, retying the peach-pink ribbon on her wrist with her teeth, the lute at her hip, a lazy smile, the cat ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting sideways with her legs folded to one side, the long dress over her knees, the lute in her lap, the silver-grey tail curled round, the cat ears up",
+    "a": "plucking one slow note",
+    "b": "dozing, the head tipped against the lute's neck"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "playing for the resting crew, feet apart, swaying as she strums the small lute at her hip and sings softly, the cat ears up, the tail behind her",
+    "a": "the right hand strumming down across the lute, the mouth open in song",
+    "b": "the right hand lifted off the lute's strings in a flourish, a lazy smile"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small lute held at her hip in her left hand, the free arm swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the small lute held at her hip in her left hand, the free arm swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/artistry",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long wavy silver-lilac hair swept over one shoulder, fair skin, half-lidded grey eyes with long lashes, a beauty mark under one eye, a relaxed smile, silver-grey cat ears, a mature woman's face in her thirties",
+   "body_note": "a slender, tall build: long legs, a slim waist, a modest bust, graceful arms, a long silver-grey cat tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "onee-san",
+   "before": "played the lute in a noble's hall and never once hurried a song",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "negotiation": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 167,
+  "skill": "Negotiation",
+  "name": "Catkin spice-trader thrall",
+  "body": "an adult voluptuous build: a heavy full bust, a cinched waist, wide hips, full thighs, a long rose-gold cat tail, light olive skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, thick wavy rose-gold hair cut at the shoulders, light olive skin, narrowed honey-brown eyes, a sharp straight nose, a thin knowing smile, rose-gold cat ears, a mature face, high cheekbones, a firm jaw",
+  "details": "a scrap of emerald silk tucked in her sash, kept from her old life",
+  "clothes": "a long faded flax-coloured tunic dress with long sleeves, belted with a knotted cloth sash, bare feet; no restraints",
+  "gear": "a small set of hand scales",
+  "colors": [
+   "flax",
+   "faded grey",
+   "emerald"
+  ],
+  "personality": "smooth, patient, always a move ahead",
+  "expression": "a sly, knowing smirk behind one raised hand",
+  "persona": "Schemer",
+  "temperament": "Schemer",
+  "weight": "none",
+  "splash": "twisting aside in a quick sidestep, tipping one pan of the small hand scales down with a sneaky fingertip, the scales swinging from her other hand, the rose-gold tail flicking, a sly, knowing smirk at the viewer",
+  "faces": {
+   "neutral": "a cool, sly little smile, the honey-brown eyes narrowed",
+   "happy": "a smug, satisfied grin",
+   "serious": "a cold, calculating stare down the sharp nose",
+   "shocked": "caught out: the honey-brown eyes wide, a sweat drop, the rose-gold cat ears flat"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the small hand scales dangling from her left hand, nudging one pan with a fingertip, the rose-gold cat ears swivelling, a sly smirk to the right",
+   "windup": "feet apart, the hand scales swung back beside her right shoulder by their crossbar, the pans swinging, eyes narrowed, the cat ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a whirling swing of the hand scales out to the right, the brass pans flinging a cloud of red pepper dust out to full reach",
+   "hurt": "staggered back a step, the feet apart, the hand scales clutched to her chest, a hiss through gritted teeth, the cat ears flattened, the sleeves and the hem below the knee torn, the dress stays on and whole over the bust and hips",
+   "victory": "feet crossed at the ankles, palming one small coin into her sash with a smug grin, the scales in her other hand, the cat ears up, the tail behind her",
+   "serious": "feet apart, the hand scales held up level before her eyes to judge the balance, a cold calculating stare to the right, the cat ears up, the tail behind her",
+   "leisure": "feet apart, sniffing the scrap of emerald silk drawn from her sash, eyes half shut, the scales in her other hand, a smug little smile, the cat ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting in seiza on her heels, the long dress tucked under her knees, the hand scales in her lap, the rose-gold tail curled beside her, the cat ears up",
+    "a": "counting three coins into one palm",
+    "b": "a sly smile, the coins vanished"
+   },
+   "work": {
+    "trade": "Negotiation",
+    "pose": "market stall, feet apart, weighing one pinch of saffron on the small hand scales, a fingertip hovering by one pan, the cat ears up, the tail behind her",
+    "a": "a pinch of saffron dropped into one pan of the hand scales",
+    "b": "the pans of the hand scales tipped, a sly nod to the right"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small hand scales dangling from her left hand, the free arm swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the small hand scales dangling from her left hand, the free arm swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/negotiation",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, thick wavy rose-gold hair cut at the shoulders, light olive skin, narrowed honey-brown eyes, a sharp straight nose, a thin knowing smile, rose-gold cat ears, a mature face",
+   "body_note": "a voluptuous build: a heavy full bust, a cinched waist, wide hips, full thighs, a long rose-gold cat tail",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "schemer",
+   "before": "haggled pepper and saffron in a river-port market and sold every sack for twice its weight",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "leadership": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 162,
+  "skill": "Leadership",
+  "name": "Catkin troupe-leader thrall",
+  "body": "an adult curvy build: a full bust, a narrow waist, round hips, strong legs, a long ginger-and-white cat tail, warm tan skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, a short messy sunshine-yellow bob, warm tan skin with freckles, bright amber eyes with laugh lines, a strong jaw, a wide grin with one fang, ginger-and-white cat ears, a mature face",
+  "details": "a turquoise juggling ball tucked in her belt, kept from her old life",
+  "clothes": "a sleeveless faded oatmeal shirt with a low, loose neckline showing her cleavage over a wrapped chest cloth, the bust fully covered, knotted at the waist, patched grey breeches to the knee, bare feet; no restraints",
+  "gear": "a brass hand-bell for calling the work crews",
+  "colors": [
+   "oatmeal",
+   "grey",
+   "turquoise"
+  ],
+  "personality": "sunny, loud, irrepressible",
+  "expression": "a big, bright grin, one fist raised",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "none",
+  "splash": "striding forward mid-step, swinging the brass hand-bell up in a loud clang, the other fist punched up, the ginger-and-white tail up, a big bright grin at the viewer",
+  "faces": {
+   "neutral": "an easy, contented smile, the laugh lines showing",
+   "happy": "a big laughing grin, the amber eyes squeezed shut",
+   "serious": "puffed cheeks and a sulky frown",
+   "shocked": "a round-mouthed 'oh', the amber eyes wide, the freckled nose wrinkled"
+  },
+  "sheet": {
+   "idle": "feet apart, bouncing on her toes, the brass hand-bell swinging at her side, the other hand on her hip, a big grin to the right, the cat ears up, the tail behind her",
+   "windup": "feet apart, the hand-bell drawn back beside her right shoulder, the other arm out, a gleeful grin, the cat ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a mighty clang of the hand-bell swung out to the right, a ring of bright golden sound waves bursting out to full reach",
+   "hurt": "staggered back a step, the feet apart, the hand-bell clutched to her chest, a grimace through gritted teeth, the cat ears flattened, the shirt torn at the hem, the breeches torn at one knee, the chest cloth and breeches stay on and whole",
+   "victory": "hopping up on her toes, the hand-bell rung at head height, the other fist pumping, the tail high, a big laughing grin, the cat ears up",
+   "serious": "feet apart, the fists on her hips, the hand-bell hanging from one fist, puffed cheeks and a sulky frown to the right, the cat ears up, the tail behind her",
+   "leisure": "feet apart, juggling the turquoise ball from hand to hand at chest height, the hand-bell tucked in her belt, a delighted grin, the cat ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting cross-legged, the hand-bell in her lap, the ginger-and-white tail curled round, the cat ears up",
+    "a": "a big yawn",
+    "b": "humming, swaying her head"
+   },
+   "work": {
+    "trade": "Leadership",
+    "pose": "calling the work crews, feet apart, ringing the brass hand-bell at shoulder height and shouting to the right, the cat ears up, the tail behind her",
+    "a": "the hand-bell swung up to her shoulder, the mouth wide in a shout",
+    "b": "the hand-bell swung down, one hand cupped at her mouth"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the brass hand-bell swinging in her right hand, the free arm swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the brass hand-bell swinging in her right hand, the free arm swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/leadership",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, a short messy sunshine-yellow bob, warm tan skin with freckles, bright amber eyes with laugh lines, a strong jaw, a wide grin with one fang, ginger-and-white cat ears, a mature face",
+   "body_note": "a curvy build: a full bust, a narrow waist, round hips, strong legs, a long ginger-and-white cat tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "genki",
+   "before": "led a travelling acrobat troupe and kept them laughing through every lean winter",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "intimidation": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 169,
+  "skill": "Intimidation",
+  "name": "Catkin debt-collector thrall",
+  "body": "an adult slender build: long legs, a slim waist, a modest bust, lean arms, a long red cat tail, pale skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long sleek crimson-red hair falling past her shoulders, pale skin, half-lidded gold eyes with winged liner, red lips, black-tipped red cat ears, a mature face, high cheekbones, a firm jaw",
+  "details": "a gold coin on a cord round one ankle, kept from her old life",
+  "clothes": "a faded charcoal-grey linen wrap bound snug round her bust and waist and belted tight, snug ragged knee breeches, bare feet; restraints: plain iron manacles on both wrists, nothing between them",
+  "gear": "a notched tally stick of debts",
+  "colors": [
+   "charcoal grey",
+   "ash",
+   "gold"
+  ],
+  "personality": "flirtatious, bold, dangerously charming",
+  "expression": "a warm, knowing wink, the lips curled",
+  "persona": "Charmer",
+  "temperament": "Charmer",
+  "weight": "light",
+  "splash": "turning back over one shoulder mid-step, tapping the notched tally stick against her red lips, the long crimson hair swinging, the red tail curling, a warm knowing wink at the viewer",
+  "faces": {
+   "neutral": "a sly, warm little smile, the gold eyes half lidded",
+   "happy": "a playful wink and a grin",
+   "serious": "a cold, pretty frown, the brows lowered",
+   "shocked": "a hand to the mouth, the cheeks pink, the red cat ears flat"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, tapping the notched tally stick into her palm, the iron manacles on her wrists, a slow wink to the right, the cat ears up, the tail behind her",
+   "windup": "feet apart, the tally stick drawn back beside her ear like a dart, the other hand on her hip, a smirk, the tail behind her",
+   "attack": "feet apart, the front knee bent, a flick of the tally stick to the right, the stick spinning out to full reach and cracking in a burst of splinters",
+   "hurt": "staggered back a step, the feet apart, the tally stick clutched to her chest, a wince, the iron manacles on her wrists, the cat ears flattened, the breeches torn at one knee, the chest wrap and breeches stay on and whole",
+   "victory": "feet crossed at the ankles, scoring one fresh notch into the tally stick with a thumbnail, a playful wink and a grin, the cat ears up, the tail behind her",
+   "serious": "feet apart, leaning in, the tally stick pointed to the right like an accusing finger, a cold smile, the cat ears up, the tail behind her",
+   "leisure": "feet apart, one foot turned out to admire the gold coin on her ankle cord, the tally stick tucked in her belt, a pleased smile, the cat ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting sideways on her heels with her legs folded to one side, the tally stick across her thighs, the red tail curled round, the cat ears up",
+    "a": "counting the notches with one fingertip",
+    "b": "a slow catlike yawn, eyes shut"
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "thrall-yard watch, feet apart, slapping the notched tally stick into her palm with a slow warning wink to the right, the cat ears up, the tail behind her",
+    "a": "the tally stick raised in her right hand, a warning look",
+    "b": "the tally stick slapped into her left palm, a wink"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the notched tally stick in her right hand, the free arm swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the notched tally stick in her right hand, the free arm swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/intimidation",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long sleek crimson-red hair falling past her shoulders, pale skin, half-lidded gold eyes with winged liner, red lips, black-tipped red cat ears, a mature face",
+   "body_note": "a slender build: long legs, a slim waist, a modest bust, lean arms, a long red cat tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "lusty",
+   "before": "collected debts for a moneylender with a smile that made men pay early",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron manacles at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "lore": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 165,
+  "skill": "Lore",
+  "name": "Catkin pamphlet-printer thrall",
+  "body": "an adult voluptuous build: a heavy full bust, a narrow waist, wide hips, thick thighs, a long plum-black cat tail, pale skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, a choppy jaw-length dark-plum crop shaved on one side, pale skin with ink smudges, fierce narrowed teal eyes, a sharp sneering mouth, plum-black cat ears with nicked tips, a mature face",
+  "details": "a silver hoop in one cat ear, kept from her old life",
+  "clothes": "a sleeveless ink-stained ash shirt hanging open to a loose low neckline over a wrapped chest cloth, the bust fully covered, belted with a knotted cloth, ragged grey breeches, bare feet; restraints: iron manacles on both wrists joined by a short chain",
+  "gear": "a stack of old books held against her hip",
+  "colors": [
+   "ash",
+   "grey",
+   "silver"
+  ],
+  "personality": "rebellious, sharp-tongued, furious",
+  "expression": "an angry, defiant glare, the teeth bared",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "middle",
+  "splash": "wrenching her wrists apart so the chain between her manacles snaps taut, the stack of old books tumbling off her hip, one book flung up with the motion, the plum-black tail lashing, an angry, defiant glare at the viewer, the teeth bared",
+  "faces": {
+   "neutral": "a sullen, angry glare, the nicked cat ears flat",
+   "happy": "a mocking, defiant sneer",
+   "serious": "a furious snarl, the teeth bared",
+   "shocked": "startled outrage: the teal eyes wide and the brows furious"
+  },
+  "sheet": {
+   "idle": "feet apart, leaning forward, the stack of old books clamped against her hip in both chained hands, testing the chain with a jerk, the nicked cat ears flat, glaring to the right",
+   "windup": "feet apart, body twisted, one heavy book raised beside her right shoulder in both chained hands, the rest of the stack under her arm, teeth bared, the cat ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, both chained hands hurling one heavy book to the right, the book flapping open and flying to full reach, loose blank pages scattering",
+   "hurt": "knocked back a step, the feet apart, the books hugged to her chest in both chained hands, a snarl, the cat ears flattened, the hem and sleeves torn, the breeches torn at one knee, the chest cloth and breeches stay on and whole",
+   "victory": "feet apart, both chained fists shaken at the sky at head height with one book in them, the chain rattling, a mocking defiant sneer, the cat ears up, the tail behind her",
+   "serious": "feet apart, straining the chain between her manacles taut before her chest, the books at her feet, a furious snarl to the right, the cat ears up, the tail behind her",
+   "leisure": "feet apart, the stack of books on her hip, both chained hands flipping one book open to pages of plain abstract strokes, reading with a scowl, the cat ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting on the stack of old books, knees together, the chained hands between her knees, the plum-black tail lashing, the cat ears up",
+    "a": "glaring to the right",
+    "b": "a sullen huff, eyes shut"
+   },
+   "work": {
+    "trade": "Lore",
+    "pose": "archive, feet apart, slamming one book down onto a small stack at her feet with both chained hands, the cat ears up, the tail behind her",
+    "a": "one book held up in both chained hands, the small stack at her feet",
+    "b": "the book slammed onto the small stack, a scowl"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the stack of old books held against her hip in both chained hands, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the stack of old books held against her hip in both chained hands, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/lore",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, a choppy jaw-length dark-plum crop shaved on one side, pale skin with ink smudges, fierce narrowed teal eyes, a sharp sneering mouth, plum-black cat ears with nicked tips, a mature face",
+   "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide hips, thick thighs, a long plum-black cat tail",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "delinquent",
+   "before": "printed rebel pamphlets in a cellar and spat at the magistrate who caught her",
+   "rags_cut": "open",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "smithing": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 166,
+  "skill": "Smithing",
+  "name": "Catkin nail-smith thrall",
+  "body": "an adult curvy, strong build: strong shoulders, thick muscular arms, a full bust, wide hips, thick thighs, a thick sandy cat tail, ruddy fair skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, a thick sandy-blonde braid pinned up with a sooty hair band, ruddy fair skin with soot on one cheek, fierce dark-brown eyes, thick brows, a set jaw, sandy cat ears with singed tips, a mature face",
+  "details": "a cornflower-blue enamel pin on her hair band, kept from her old life",
+  "clothes": "a long-sleeved scorched oatmeal smock to the knee, the sleeves rolled to the elbow, a scorched apron strip tied over it, ragged trousers, cloth foot wraps; restraints: a hinged iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, and rough rawhide cuffs at both wrists tied together with cord",
+  "gear": "a small smith's hammer",
+  "colors": [
+   "oatmeal",
+   "scorched brown",
+   "cornflower"
+  ],
+  "personality": "tough, stubborn, hot-tempered",
+  "expression": "a sullen, angry glare, the jaw clenched",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "middle",
+  "splash": "mid-twist, wrenching the cord between her bound wrists taut against the head of the small smith's hammer as if to break it, the thick sandy tail lashing, the singed cat ears flat, a sullen, angry glare at the viewer",
+  "faces": {
+   "neutral": "a sullen, angry glare, the jaw clenched",
+   "happy": "a mocking, defiant sneer under the soot",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage: the dark-brown eyes wide and the thick brows furious"
+  },
+  "sheet": {
+   "idle": "feet apart, rolling her shoulders, the small smith's hammer gripped in both bound hands at her chest, the singed cat ears flat, glaring to the right, the tail behind her",
+   "windup": "feet apart, body twisted, the small hammer raised beside her right shoulder in both bound hands, teeth gritted, the cat ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a two-handed overhand hammer blow out to the right in both bound hands, a spray of sparks bursting at full reach",
+   "hurt": "knocked back a step, the feet apart, the hammer clutched to her chest in both bound hands, a snarl, the cat ears flattened, the sleeves and the hem below the knee torn, the trousers torn at one knee, the smock and trousers stay on and whole",
+   "victory": "feet apart, both bound fists raised at head height with the hammer, the cord pulled taut, a mocking defiant sneer, the tail lashing, the cat ears up",
+   "serious": "feet apart, the small hammer held upright before her face in both bound hands, a furious snarl to the right, the cat ears up, the tail behind her",
+   "leisure": "feet apart, the small hammer tucked in her apron strip, both bound hands straightening the cornflower-blue pin on her hair band, the glare softened, the cat ears up, the tail behind her",
+   "rest": {
+    "pose": "squatting on her heels, the hammer across her knees, both bound hands resting on it, the sandy tail curled, the cat ears up",
+    "a": "glaring to the right",
+    "b": "wiping soot from her cheek with the back of one bound hand"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "nail forge, kneeling on one knee, hammering one glowing nail on a small anvil with the small hammer in both bound hands, the cat ears up, the tail behind her",
+    "a": "the small hammer raised beside her head in both bound hands, the glowing nail on the small anvil",
+    "b": "the small hammer struck down in both bound hands, sparks off the small anvil"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small smith's hammer held in both bound hands at her chest, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the small smith's hammer held in both bound hands at her chest, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/smithing",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, a thick sandy-blonde braid pinned up with a sooty hair band, ruddy fair skin with soot on one cheek, fierce dark-brown eyes, thick brows, a set jaw, sandy cat ears with singed tips, a mature face",
+   "body_note": "a curvy, strong build: strong shoulders, thick muscular arms, a full bust, wide hips, thick thighs, a thick sandy cat tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "tomboy",
+   "before": "hammered nails and horseshoes in her father's forge and outworked every man on the street",
+   "rags_cut": "covered",
+   "pieces": [
+    "hide cuffs at the wrists tied together with cord"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "roguery": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 168,
+  "skill": "Roguery",
+  "name": "Catkin rooftop-thief thrall",
+  "body": "an adult slender, lithe build: long legs, a slim waist, a small bust, lean arms, a long steel-blue cat tail, pale skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long straight steel-blue hair tied in a low tail, pale skin, cool narrow pale-gold eyes, a straight nose, a thin closed mouth, steel-blue cat ears, a mature face, high cheekbones, a firm jaw",
+  "details": "a strip of midnight-blue silk tied round one forearm, kept from her old life",
+  "clothes": "a long faded ash-grey tunic with long sleeves, belted with a knotted cloth, ragged trousers, bare feet; no restraints",
+  "gear": "a small iron lockbox under one arm",
+  "colors": [
+   "ash grey",
+   "oatmeal",
+   "midnight blue"
+  ],
+  "personality": "cool, silent, unreadable",
+  "expression": "a cool, blank, unreadable face",
+  "persona": "Cold",
+  "temperament": "Cold",
+  "weight": "none",
+  "splash": "pivoting low on one foot in a smooth sliding turn, the small iron lockbox swung round from under her arm, the long steel-blue tail streaming out behind, a cool, blank, unreadable face to the viewer",
+  "faces": {
+   "neutral": "a blank, unreadable face, the pale-gold eyes still",
+   "happy": "the faintest hint of a smile at one corner of the mouth",
+   "serious": "a cold, level stare",
+   "shocked": "a rare crack: the pale-gold eyes slightly widened, the mouth a thin line"
+  },
+  "sheet": {
+   "idle": "feet apart, weight on the back foot, the iron lockbox under her left arm, turning a bent pin between two fingers of her right, a blank stare to the right, the cat ears up",
+   "windup": "feet apart, crouched, the iron lockbox drawn back beside her right shoulder in both hands, eyes narrowed, the cat ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a spinning hurl of the iron lockbox to the right, the box flying to full reach and springing open in a scatter of glinting beads",
+   "hurt": "staggered back a step, the feet apart, the lockbox clutched to her chest, a gritted wince, the cat ears flattened, the sleeves and hem torn, the trousers torn at one knee, the tunic and trousers stay on and whole",
+   "victory": "feet together, the lockbox under her arm, one string of pearls lifted from it and let slide through her fingers, the faintest hint of a smile, the cat ears up, the tail behind her",
+   "serious": "crouched low on the balls of her feet, the lockbox under her arm, one hand flat on the ground, a cold level stare to the right, the cat ears up, the tail behind her",
+   "leisure": "feet crossed at the ankles, retying the strip of midnight-blue silk on her forearm, the lockbox under her other arm, a blank calm face, the cat ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting with one knee up and an arm over it, the lockbox at her hip, the steel-blue tail curled round, the cat ears up",
+    "a": "watching to the right, unblinking",
+    "b": "eyes closed, very still"
+   },
+   "work": {
+    "trade": "Roguery",
+    "pose": "salon courtier, feet apart, the iron lockbox held open on her left palm, presenting one string of pearls from it with a cool court bow to the right, the cat ears up",
+    "a": "the lockbox opened on her palm, one string of pearls lifted",
+    "b": "a cool court bow to the right, the string of pearls held out over the lockbox"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the iron lockbox under her left arm, the free arm swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the iron lockbox under her left arm, the free arm swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/roguery",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long straight steel-blue hair tied in a low tail, pale skin, cool narrow pale-gold eyes, a straight nose, a thin closed mouth, steel-blue cat ears, a mature face",
+   "body_note": "a slender, lithe build: long legs, a slim waist, a small bust, lean arms, a long steel-blue cat tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "mysterious",
+   "before": "robbed manor houses by moonlight and was caught only because a partner sold her",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "animal-handling": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 170,
+  "skill": "Animal Handling",
+  "name": "Catkin shepherd thrall",
+  "body": "an adult athletic build: strong shoulders, a firm medium bust, a toned waist, strong legs, a long white cat tail, wind-reddened fair skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, a short straight white bob, wind-reddened fair skin, pale ice-blue eyes, high sharp cheekbones, a thin unsmiling mouth, white cat ears, a mature face",
+  "details": "a vermilion-painted wooden whistle on a cord at her belt, kept from her old life",
+  "clothes": "a faded grey wool tunic wrapped close and belted snug with a knotted cloth, snug ragged breeches tucked into cloth wraps, bare feet; restraints: one plain iron cuff on her right ankle, nothing joined to it",
+  "gear": "a pail of milk",
+  "colors": [
+   "grey wool",
+   "dun",
+   "vermilion"
+  ],
+  "personality": "cool, aloof, unreadable",
+  "expression": "a cool, blank stare",
+  "persona": "Cold",
+  "temperament": "Cold",
+  "weight": "light",
+  "splash": "swinging the pail of milk round in a smooth level arc mid-turn without spilling a drop, the white tail streaming out, the short white bob flicking, a cool, blank stare at the viewer",
+  "faces": {
+   "neutral": "a blank, unreadable face, the ice-blue eyes still",
+   "happy": "the faintest hint of a smile at one corner of the mouth",
+   "serious": "a cold, level stare",
+   "shocked": "a rare crack: the ice-blue eyes slightly widened, the white cat ears flicked back"
+  },
+  "sheet": {
+   "idle": "feet apart, shifting her weight, the pail of milk hanging from her right hand, the white cat ears turning, a cool blank stare to the right, the tail behind her",
+   "windup": "feet apart, body turned side-on, the pail of milk swung across her body to her left hip in both hands, the cat ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a two-handed fling of the pail to the right, a long arc of white milk splashing out to full reach",
+   "hurt": "staggered back a step, the feet apart, the pail clutched to her chest, a sharp wince, the cat ears flattened, the sleeves and hem torn, the breeches torn at one knee, the tunic and breeches stay on and whole",
+   "victory": "feet apart, a slow sip of milk from the pail's rim, a thin white line on her lip, the faintest hint of a smile, the cat ears up, the tail behind her",
+   "serious": "feet apart, the vermilion whistle raised to her lips in one hand, the pail at her side, a cold level stare to the right, the cat ears up, the tail behind her",
+   "leisure": "feet together, twirling the vermilion-painted whistle on its cord round one finger, the pail at her feet, looking away, the cat ears up, the tail behind her",
+   "rest": {
+    "pose": "standing slouched on one hip, the arms folded, the pail of milk set at her feet, the white tail curled round her ankle, the cat ears up",
+    "a": "watching to the right",
+    "b": "eyes half shut, very still"
+   },
+   "work": {
+    "trade": "Animal Handling",
+    "pose": "pasture dairy, feet apart, skimming the cream off the pail of milk with one wooden scoop, the cat ears up, the tail behind her",
+    "a": "the wooden scoop dipping into the pail of milk",
+    "b": "the wooden scoop lifted full of cream over the pail of milk, a cool nod"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the pail of milk hanging from her right hand, the free arm swinging, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the pail of milk hanging from her right hand, the free arm swinging, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/animal-handling",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, a short straight white bob, wind-reddened fair skin, pale ice-blue eyes, high sharp cheekbones, a thin unsmiling mouth, white cat ears, a mature face",
+   "body_note": "an athletic build: strong shoulders, a firm medium bust, a toned waist, strong legs, a long white cat tail",
+   "body_hair": null,
+   "body": "athletic",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "kuudere",
+   "before": "kept sheep alone on the high pastures and spoke to almost no one",
+   "rags_cut": "fitted",
+   "pieces": [
+    "one iron cuff at an ankle, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "doctor": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 169,
+  "skill": "Doctor",
+  "name": "Catkin field-surgeon thrall",
+  "body": "an adult slender, wiry build: long legs, a slim waist, a modest bust, lean strong forearms, a long brown tabby cat tail, light olive skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, dark-brown hair pulled back in a tight practical knot, light olive skin, steady dark eyes with faint lines at the corners, a straight strong nose, a firm mouth, brown tabby cat ears, a mature face in her thirties, high cheekbones, a firm jaw",
+  "details": "a faded indigo headscarf tied back over her hair, kept from her old life",
+  "clothes": "a faded undyed linen shirt wrapped close with the sleeves rolled, bound snug at the waist with a knotted cloth, snug grey breeches, rolled bandages tucked at the belt, bare feet; restraints: her wrists bound in front with rope",
+  "gear": "a small basin of water and a cloth",
+  "colors": [
+   "undyed linen",
+   "grey",
+   "indigo"
+  ],
+  "personality": "steady, quiet, unbreakable",
+  "expression": "a calm, tired, steady look",
+  "persona": "Enduring",
+  "temperament": "Enduring",
+  "weight": "middle",
+  "splash": "turning mid-stride with the small basin of water swung up level in both bound hands, water sloshing to the rim, the cloth over one forearm, the brown tabby tail swinging, a calm, tired, steady look at the viewer",
+  "faces": {
+   "neutral": "a calm, steady look, the fine lines at the eyes showing",
+   "happy": "a slow, quiet smile",
+   "serious": "a hard, level stare, the jaw set",
+   "shocked": "the steady dark eyes wide, the brows up, a sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, the small basin of water held at her waist in both bound hands, the cloth over her forearm, the brown tabby cat ears forward, a steady look to the right",
+   "windup": "feet apart, the wet cloth twisted and drawn back beside her right shoulder in both bound hands, the basin at her feet, the eyes steady, the cat ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a two-handed snap of the wet cloth out to the right from both bound hands, a spray of water cracking out at full reach, the basin at her feet",
+   "hurt": "rocked back a step, the feet apart, the basin clutched to her chest in both bound hands, a grimace through gritted teeth, the cat ears flattened, the sleeves and hem torn, the breeches torn at one knee, the shirt and breeches stay on and whole",
+   "victory": "feet apart, wringing the cloth out over the basin with both bound hands, a slow quiet smile, the cat ears up, the tail behind her",
+   "serious": "feet apart, both bound hands held up before her with the palms out, the basin at her feet, a hard level stare to the right, the cat ears up, the tail behind her",
+   "leisure": "feet apart, both bound hands retying the indigo headscarf at the back of her head, eyes closed, the basin at her feet, the cat ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting in seiza on her heels, the basin in her lap under both bound hands, the tabby tail curled beside her, the cat ears up",
+    "a": "dipping the cloth and wiping her face",
+    "b": "a long tired breath, eyes shut"
+   },
+   "work": {
+    "trade": "Doctor",
+    "pose": "infirmary, feet apart, the basin of water held in the crook of one arm, wringing the cloth out over it with both bound hands, the cat ears up, the tail behind her",
+    "a": "the cloth dipped into the basin in both bound hands",
+    "b": "the cloth twisted and wrung in both bound hands, water dripping into the basin"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small basin of water held at her waist in both bound hands, the cloth over her forearm, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the small basin of water held at her waist in both bound hands, the cloth over her forearm, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/doctor",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, dark-brown hair pulled back in a tight practical knot, light olive skin, steady dark eyes with faint lines at the corners, a straight strong nose, a firm mouth, brown tabby cat ears, a mature face in her thirties",
+   "body_note": "a slender, wiry build: long legs, a slim waist, a modest bust, lean strong forearms, a long brown tabby cat tail",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "stoic warrior",
+   "before": "stitched soldiers in a field tent through three campaigns and never flinched",
+   "rags_cut": "fitted",
+   "pieces": [
+    "wrists bound in front with rope"
+   ],
+   "collar": "none"
+  }
+ },
+ "alchemy": {
+  "race": "catkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 164,
+  "skill": "Alchemy",
+  "name": "Catkin perfumer thrall",
+  "body": "an adult curvy build: a full bust, a narrow waist, wide hips, soft thighs, a long fluffy fawn cat tail, fair skin on her bare arms and legs, human skin with no fur",
+  "face": "a human face with no fur, long soft wavy cream-blonde hair loose over one shoulder, fair skin with faint freckles, calm half-closed hazel eyes, a gentle mouth, fawn-and-cream cat ears, a mature face, high cheekbones, a firm jaw",
+  "details": "a rose-pink glass perfume vial on a cord round her wrist, kept from her old life",
+  "clothes": "a faded bone-coloured linen wrap bound snug round her bust and waist and belted with a knotted cloth, a snug wrap skirt to the calf, bare feet; restraints: a broad flat iron band collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "gear": "a small mortar and pestle",
+  "colors": [
+   "bone",
+   "fawn grey",
+   "rose pink"
+  ],
+  "personality": "gentle, calm, kind to everyone",
+  "expression": "a calm, peaceful half-smile, the eyes half closed",
+  "persona": "Serene",
+  "temperament": "Serene",
+  "weight": "light",
+  "splash": "turning in a slow graceful step, grinding the pestle round the small mortar held up at her chest, a soft swirl of rose petals and fragrant mist curling round her, the fluffy fawn tail curling, a calm, peaceful half-smile at the viewer",
+  "faces": {
+   "neutral": "a calm face, the hazel eyes half closed",
+   "happy": "a warm, gentle smile",
+   "serious": "a quiet, grave look",
+   "shocked": "the hazel eyes opened wide, the brows up, the fawn cat ears pricked"
+  },
+  "sheet": {
+   "idle": "feet apart, swaying gently, slowly grinding the pestle in the small mortar held at her waist, the fawn-and-cream cat ears relaxed, a calm smile to the right, the tail behind her",
+   "windup": "feet together, the mortar raised beside her right shoulder in both hands, a curl of fragrant mist rising from it, eyes closed, the cat ears up, the tail behind her",
+   "attack": "feet apart, the front knee bent, a calm sweep of the mortar to the right, a soft cloud of shimmering fragrant powder billowing out to full reach",
+   "hurt": "staggered back a step, the feet apart, the mortar held safe to her chest, a wince, the cat ears flattened, the skirt torn at the hem below the knee, the chest wrap and skirt stay on and whole",
+   "victory": "feet together, a small gentle bow to the right with the mortar held before her in both hands, a warm gentle smile, the cat ears up, the tail behind her",
+   "serious": "feet apart, the pestle held up before her chest, the mortar in her other hand, a quiet grave look to the right, the cat ears up, the tail behind her",
+   "leisure": "feet together, sniffing the rose-pink perfume vial on her wrist cord with her eyes closed, the mortar in her other hand, a serene smile, the cat ears up, the tail behind her",
+   "rest": {
+    "pose": "sitting in seiza on her heels, the long wrap skirt under her knees, the mortar in her lap, the fluffy fawn tail curled beside her, the cat ears up",
+    "a": "eyes closed, breathing in the scent",
+    "b": "a slow peaceful sigh"
+   },
+   "work": {
+    "trade": "Alchemy",
+    "pose": "oil room, feet apart, grinding dried rose petals in the small mortar with the pestle, a pale pink powder rising, the cat ears up, the tail behind her",
+    "a": "the pestle pressed and turned in the small mortar",
+    "b": "a pinch of pale pink powder tipped from the small mortar into one small vial"
+   },
+   "walkA": "step: mid-stride to the right, the front heel down, the back foot on its toes, the small mortar held at her waist in her left hand, the pestle in her right, the cat ears up, the tail swaying",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted, the small mortar held at her waist in her left hand, the pestle in her right, the cat ears up"
+  },
+  "_sheet": {
+   "id": "catkin-woman/alchemy",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "a human face with no fur, long soft wavy cream-blonde hair loose over one shoulder, fair skin with faint freckles, calm half-closed hazel eyes, a gentle mouth, fawn-and-cream cat ears, a mature face",
+   "body_note": "a curvy build: a full bust, a narrow waist, wide hips, soft thighs, a long fluffy fawn cat tail",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "ears",
+   "archetype_family": "holy saint",
+   "before": "blended perfumes and calming oils for a bathhouse in a spa town",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ }
+}
