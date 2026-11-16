@@ -5,7 +5,7 @@
   "class": "Melee",
   "from": "E-0208 human-man/two-handed-heavy",
   "action": "edit",
-  "name": "European maul giant",
+  "name": "European champion-breaker",
   "heritage": "european",
   "skin": "fair",
   "look": "a European face: close-cropped chestnut hair, a short chestnut beard, fair skin, warm hazel eyes, a broad high-bridged nose, deep-set eyes under heavy brows",
@@ -13,25 +13,25 @@
   "dress": "orcish",
   "body": "bear",
   "bulge": "large",
-  "archetype_family": "gentle giant",
-  "twist": "terrifying doorway-filling bouncer who tucks a blanket over every man he knocks out",
-  "personality": "soft-spoken, tender, slow to anger; fusses over the men he flattens",
-  "expression": "a gentle, shy smile, eyes crinkling warmly",
+  "archetype_family": "stoic warrior",
+  "twist": "maul-man who flattened an orc champion in single combat, took his iron, and must now answer a challenge from each of the champion's eleven sons, one a year",
+  "personality": "grim, patient, unshakeable; counts down the sons out loud",
+  "expression": "a grim, steady stare",
   "clothing_family": "revealing",
-  "clothing_subtype": "gambeson laced open under orcish iron",
-  "clothing": "a short sleeveless mustard-yellow quilted gambeson cut at the waist, laced open down to the belly over his huge chest, a spiked iron gorget, iron-grey orc-forged bracers, a wide black leather belt with nothing hanging from it, fitted matte black leather trousers, heavy iron-toed boots",
+  "clothing_subtype": "orc champion's iron harness over a bare chest",
+  "clothing": "the dead orc champion's black iron harness: a spiked black-iron gorget and one heavy tusk-hung pauldron, crossed black leather straps over his huge bare chest, iron-grey orc-forged bracers, a wide black leather belt with nothing hanging from it, fitted matte black leather trousers, heavy iron-toed boots",
   "colors": [
    [
-    "mustard yellow",
-    "#d2b627"
+    "black iron",
+    "#4b4a4e"
    ],
    [
-    "iron grey",
-    "#726c77"
+    "tusk ivory",
+    "#c1b8a1"
    ],
    [
-    "black leather",
-    "#221417"
+    "war-paint red",
+    "#761b15"
    ]
   ],
   "furry": "none",
@@ -39,7 +39,7 @@
   "work": "intimidation",
   "transform": "",
   "height_cm": 189,
-  "change": "moved to Westerner (the old human maul giant): European look; orcish iron for the dress spread; critic: twist: blanket instead of the apology; gambeson cut at the waist so the front stays clear for the bulge; pose writer: clothing synced from the spec"
+  "change": "moved to Westerner (the old human maul giant): European look; orcish iron for the dress spread; critic: twist: blanket instead of the apology; gambeson cut at the waist so the front stays clear for the bulge; pose writer: clothing synced from the spec; repeat: both 'Gentle giant' heavy-weapon brutes tending the people round them (with the Slavic bogatyr maiden); now a grim champion-breaker who must answer the dead orc champion's eleven sons"
  },
  {
   "key": "two-handed-graceful",
@@ -47,7 +47,7 @@
   "class": "Melee",
   "from": "E-0208 human-man/two-handed-graceful",
   "action": "edit",
-  "name": "European zweihander master",
+  "name": "European zweihander gambler",
   "heritage": "european",
   "skin": "fair",
   "look": "a European face: wavy honey-brown hair tied back, a neat goatee, fair skin, grey eyes, a high-bridged nose, deep-set eyes",
@@ -55,13 +55,13 @@
   "dress": "western",
   "body": "hunk",
   "bulge": "large",
-  "archetype_family": "cool guy",
-  "twist": "fencing-school master who never raises his voice or his pulse",
-  "personality": "calm, precise, dryly amused; takes his wine at the same hour, siege or no siege",
-  "expression": "a cool, faint half-smile",
+  "archetype_family": "bad boy",
+  "twist": "zweihander gambler who stakes his sword on every duel and has never lost it, though he has lost his horse, his boots and his title",
+  "personality": "reckless, charming, cocky; bets on everything, himself most of all",
+  "expression": "a reckless, cocky grin",
   "clothing_family": "skintight",
-  "clothing_subtype": "sleeveless arming doublet and hose",
-  "clothing": "a skintight sleeveless crimson silk arming doublet laced up both sides over his broad chest and ending at the waist, his big arms bare to black leather vambraces, a black leather two-hander baldric across his back, fitted slate-grey wool breeches, tall black boots",
+  "clothing_subtype": "sleeveless arming doublet and breeches, barefoot",
+  "clothing": "a skintight sleeveless crimson silk arming doublet laced up both sides over his broad chest and ending at the waist, his big arms bare to black leather vambraces, a black leather two-hander baldric across his back, fitted slate-grey wool breeches, bare feet",
   "colors": [
    [
     "slate grey",
@@ -81,7 +81,7 @@
   "work": "athletics",
   "transform": "",
   "height_cm": 183,
-  "change": "moved to Westerner (the old human zweihander master): European look; arming jacket now skintight for the family counts; critic: personality: dropped correcting your footwork; pose writer: clothing and gear synced from the spec"
+  "change": "moved to Westerner (the old human zweihander master): European look; arming jacket now skintight for the family counts; critic: personality: dropped correcting your footwork; pose writer: clothing and gear synced from the spec; repeat: two unflappable cool sword instructors on the key (with the Slavic sovnya glaive dancer); now a barefoot gambler who stakes his zweihander on every duel"
  },
  {
   "key": "polearm",
@@ -173,7 +173,7 @@
   "class": "Melee",
   "from": "E-0208 human-man/dual-wield",
   "action": "edit",
-  "name": "European falchion turncoat",
+  "name": "European orc-raised foundling",
   "heritage": "european",
   "skin": "fair",
   "look": "a European face: long black hair tied at the nape, a black stubble jaw, fair skin, cold blue eyes, a hawkish high-bridged nose, deep-set eyes",
@@ -181,10 +181,10 @@
   "dress": "orcish",
   "body": "bara",
   "bulge": "large",
-  "archetype_family": "bishop cynic",
-  "twist": "loner who sells out the party, then comes back",
-  "personality": "cynical, aloof, a loner who sells out the party, then comes back",
-  "expression": "a sly, sidelong smirk",
+  "archetype_family": "golden himbo",
+  "twist": "foundling raised by an orc clan, who speaks their tongue better than his own, eats with his hands and calls everyone \"little brother\"",
+  "personality": "warm, blunt, simple; hugs too hard and shares his food with everyone",
+  "expression": "a big open grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "single pauldron and bracers (orcish war-gear)",
   "clothing": "bare-chested, a single spiked iron pauldron strapped over one shoulder with an orc trophy chain, studded oxblood leather bracers, low-slung oxblood leather breeches, held up by a moss-green sash knotted at his side, scuffed knee-high boots",
@@ -203,11 +203,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a broad falchion and a long parrying dagger",
+  "gear": "a broad orc-forged falchion and a long bone-handled orc knife",
   "work": "survival",
   "transform": "",
   "height_cm": 184,
-  "change": "moved to Westerner (the old human turncoat): European look; twin axes became falchion and dagger (the Southern sample has the twin axes); pose writer: clothing synced from the spec"
+  "change": "moved to Westerner (the old human turncoat): European look; twin axes became falchion and dagger (the Southern sample has the twin axes); pose writer: clothing synced from the spec; repeat: a sellsword whose side is never fixed, like the Dragonkin sellsword (leisure flipped a coin to pick a side); now an orc-raised foundling who calls everyone little brother"
  },
  {
   "key": "single-weapon",
@@ -845,41 +845,41 @@
   "class": "Magic",
   "from": "E-0208 human-man/unorthodox-magic",
   "action": "edit",
-  "name": "European tattoo warlock",
+  "name": "European chalk-door convict",
   "heritage": "european",
   "skin": "fair",
   "look": "a European face: a shaved head, a short black beard, fair skin, mocking grey eyes, a broken high-bridged nose, deep-set eyes",
-  "body_note": "broad fair-skinned arms and abs covered in living ink tattoos",
+  "body_note": "broad fair-skinned arms and abs dusted with white chalk",
   "dress": "orcish",
   "body": "bara",
   "bulge": "large",
   "archetype_family": "bad boy",
-  "twist": "ex-convict whose prison tattoos crawl off his skin and fight for him",
+  "twist": "ex-convict who chalked a door on his cell wall and walked out through it, and whose chalk drawings still come alive",
   "personality": "cocky, dangerous, wry; loyal once you have earned it",
   "expression": "a cocky, challenging grin",
   "clothing_family": "revealing",
-  "clothing_subtype": "cropped orcish mail shirt over tattooed abs",
-  "clothing": "a cropped sleeveless orc-forged mail shirt cut off above his tattooed abs, iron-studded orc bracers, a broken iron manacle on one wrist, a heavy iron belt buckle shaped like a tusked skull on a belt with nothing hanging from it, fitted grey canvas trousers, heavy black boots",
+  "clothing_subtype": "cropped orcish mail shirt over bare abs",
+  "clothing": "a cropped sleeveless orc-forged mail shirt cut off above his bare abs, iron-studded orc bracers, a broken iron manacle on one wrist, a heavy iron belt buckle shaped like a tusked skull on a belt with nothing hanging from it, fitted grey canvas trousers, heavy black boots",
   "colors": [
    [
-    "ink black",
-    "#101014"
+    "chalk white",
+    "#c9c8c2"
    ],
    [
-    "tattoo teal",
-    "#1e8a8a"
+    "slate grey",
+    "#3f434a"
    ],
    [
     "rust iron",
-    "#8a4a2a"
+    "#9c654a"
    ]
   ],
   "furry": "none",
-  "gear": "ink magic: black tattoo serpents and blades peeling off his arms and lashing out",
+  "gear": "chalk magic: a fat stick of glowing white chalk whose drawings come alive",
   "work": "artistry",
   "transform": "",
   "height_cm": 186,
-  "change": "moved to Westerner (the old human tattoo warlock): European look; orcish trophy iron for the dress spread; critic: cropped orcish mail shirt instead of an open vest; pose writer: clothing synced from the spec"
+  "change": "moved to Westerner (the old human tattoo warlock): European look; orcish trophy iron for the dress spread; critic: cropped orcish mail shirt instead of an open vest; pose writer: clothing synced from the spec; repeat: cast through living tattoos that peel off the skin and fight, like the Orc living-tattoo witch; still the ex-convict bad boy, now his chalk drawings come alive"
  },
  {
   "key": "fae",
@@ -887,7 +887,7 @@
   "class": "Spirit",
   "from": "E-0208 human-man/fae",
   "action": "edit",
-  "name": "European changeling courtier",
+  "name": "European fae-court foundling",
   "heritage": "european",
   "skin": "pale fair",
   "look": "a European face: long wavy chestnut hair threaded with white hawthorn flowers, clean-shaven, pale fair skin, dreamy green eyes, a fine high-bridged nose",
@@ -895,10 +895,10 @@
   "dress": "elven",
   "body": "lean",
   "bulge": "none",
-  "archetype_family": "smiling schemer",
-  "twist": "traded his shadow to a fae queen and wears her glamour like a new cologne",
-  "personality": "silky, playful, slippery; never quite says yes",
-  "expression": "a dreamy, knowing smile",
+  "archetype_family": "gentleman",
+  "twist": "foundling raised in a fae court who keeps every fae rule of manners, so he never says thank you, never gives his name, never eats a gift, and is thought very rude for it",
+  "personality": "formal, grave, courteous and oddly blunt; keeps every fae rule and none of ours",
+  "expression": "a grave, courteous look",
   "clothing_family": "non-revealing, plain",
   "clothing_subtype": "long elven silk coat with silver moths",
   "clothing": "a long lilac elven silk coat worked with silver moths, closed from throat to waist, a cravat of silver lace, fitted moss-green trousers, soft grey boots, a ring of tiny white hawthorn flowers in his hair",
@@ -921,7 +921,7 @@
   "work": "negotiation",
   "transform": "",
   "height_cm": 178,
-  "change": "moved to Westerner (the old human changeling courtier): European look; the frock coat became elven silk for the dress spread; critic 2: lilac coat with silver moths, moss only on the trousers"
+  "change": "moved to Westerner (the old human changeling courtier): European look; the frock coat became elven silk for the dress spread; critic 2: lilac coat with silver moths, moss only on the trousers; repeat: a 'Smiling schemer' fae bargainer paying a price, like the Catkin nine-lives trickster; now a fae-court foundling who keeps fae manners and so seems very rude"
  },
  {
   "key": "holy",
@@ -1013,7 +1013,7 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "Roman eternal-flame keeper",
+  "name": "Roman sacred-chicken keeper",
   "heritage": "roman",
   "skin": "fair",
   "look": "a Greco-Roman face: short dark-gold curls, clean-shaven, fair skin, earnest blue eyes, a straight Greek nose, a strong chin",
@@ -1022,9 +1022,9 @@
   "body": "bara",
   "bulge": "none",
   "archetype_family": "earnest rookie",
-  "twist": "keeper of an old order's flame who carries it in a bronze lamp and lights every camp fire from it",
-  "personality": "earnest, devoted, anxious; checks the flame every hour",
-  "expression": "an earnest, determined look",
+  "twist": "keeper of the sacred chickens who will not let the company fight until the hens have eaten, and secretly overfeeds them before every battle",
+  "personality": "earnest, devoted, anxious; fusses over the hen before every fight",
+  "expression": "an earnest, anxious look",
   "clothing_family": "revealing",
   "clothing_subtype": "toga drape over one shoulder",
   "clothing": "a white wool toga draped over one shoulder and baring half his chest, a saffron border, a leather belt, laced sandals",
@@ -1038,16 +1038,16 @@
     "#e0a020"
    ],
    [
-    "lamp bronze",
+    "staff bronze",
     "#9f7934"
    ]
   ],
   "furry": "none",
-  "gear": "a bronze oil lamp with an undying flame, and a short bronze-bound staff",
+  "gear": "a curved bronze augur's staff and one plump white sacred hen",
   "work": "lore",
   "transform": "",
   "height_cm": 184,
-  "change": "critic: no late-sworn joiner; critic: lights every camp fire from the flame"
+  "change": "critic: no late-sworn joiner; critic: lights every camp fire from the flame; repeat: a vow-keeper carrying a holy lamp to war, like the Mediterranean lighthouse vow-keeper (four flame-keepers on the key); now the earnest keeper of the sacred chickens"
  },
  {
   "key": "draconic",
@@ -1059,7 +1059,7 @@
   "heritage": "roman",
   "skin": "fair",
   "look": "a Greco-Roman face: short black curls, clean-shaven, fair skin, cool green eyes, a straight Greek nose, a proud chin",
-  "body_note": "fair-skinned chest tattooed with a green dragon",
+  "body_note": "fair-skinned bare chest with a faint sheen of gold scales",
   "dress": "dragonkin",
   "body": "hunk",
   "bulge": "none",
@@ -1068,28 +1068,28 @@
   "personality": "proud, cool, regal; contemptuous of anyone who bows",
   "expression": "a cool, superior look down his nose",
   "clothing_family": "military",
-  "clothing_subtype": "old-empire officer's coat open over a tattooed chest",
-  "clothing": "an open crimson old-empire officer's coat with gold scale-pattern epaulettes over his bare chest, tattooed with a green dragon that flares alive when he fights, a gold torc, tight black leather breeches, black boots",
+  "clothing_subtype": "old-empire officer's coat open over a bare chest",
+  "clothing": "an open crimson old-empire officer's coat with gold scale-pattern epaulettes over his bare chest, a gold torc, tight black leather breeches, black boots",
   "colors": [
    [
-    "dragon green",
-    "#2e7a4a"
-   ],
-   [
-    "torc bronze",
-    "#a8783c"
-   ],
-   [
-    "mantle crimson",
+    "coat crimson",
     "#8e1a2a"
+   ],
+   [
+    "dragon gold",
+    "#8c702d"
+   ],
+   [
+    "leather black",
+    "#3c3b40"
    ]
   ],
   "furry": "none",
-  "gear": "a longsword; the dragon tattoo on his chest tears free as a living green dragon spirit the size of a hound, coiling round his sword arm",
+  "gear": "a longsword burning with dragonfire, and gold dragon scales that rise on his skin where he is struck",
   "work": "leadership",
   "transform": "",
   "height_cm": 185,
-  "change": "moved to Westerner (the old human dragon-blood prince) with a Greco-Roman look; mantle became an old-empire officer's coat for the military count"
+  "change": "moved to Westerner (the old human dragon-blood prince) with a Greco-Roman look; mantle became an old-empire officer's coat for the military count; repeat: the same green dragon spirit coming out of a mark on the bare chest and coiling round the sword arm as the Nordic dragon-heart slayer; the pact twist stays, the dragon now burns in his sword and rises as gold scales on his skin"
  },
  {
   "key": "animal-companion",
@@ -1139,7 +1139,7 @@
   "class": "Spirit",
   "from": "E-0208 human-man/unorthodox-spirit",
   "action": "edit",
-  "name": "European bone-casting gravedigger",
+  "name": "European knocker-friend tin miner",
   "heritage": "european",
   "skin": "fair",
   "look": "a European face: lank black hair, a grey-black stubble jaw, fair skin, tired grey eyes, a long high-bridged nose, deep-set eyes",
@@ -1147,17 +1147,17 @@
   "dress": "western",
   "body": "musclegut",
   "bulge": "large",
-  "archetype_family": "jaded cynic",
-  "twist": "gravedigger who casts his grandfather's knucklebones and takes bets from the dead on who is next",
-  "personality": "dry, deadpan, morbidly funny, unafraid of the dead",
-  "expression": "a tired, deadpan half-frown",
+  "archetype_family": "nice guy",
+  "twist": "tin-miner who has always left the last bite of his pasty for the knockers, and now the little mine-spirits follow him above ground and fight at his boots",
+  "personality": "warm, superstitious, steady; talks to the knockers like old friends",
+  "expression": "a warm, crinkly smile",
   "clothing_family": "uniform, plain",
-  "clothing_subtype": "short gravedigger's jerkin (workwear)",
-  "clothing": "a sleeveless grey canvas gravedigger's jerkin cut short at the waist and laced over his broad chest and round belly, a rope belt with nothing hanging from it, fitted earth-brown work trousers, muddy boots",
+  "clothing_subtype": "short tin-miner's jerkin (workwear)",
+  "clothing": "a sleeveless grey canvas miner's jerkin cut short at the waist and laced over his broad chest and round belly, a hard leather miner's cap with a candle stub, a rope belt with nothing hanging from it, fitted earth-brown work trousers, muddy boots",
   "colors": [
    [
-    "grave black",
-    "#1f1d24"
+    "tin grey",
+    "#8d9399"
    ],
    [
     "earth brown",
@@ -1169,11 +1169,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a grave spade and a fistful of ancestor knucklebones cast in the air, pale ghost hands rising where they land",
+  "gear": "a short miner's pick, and two knee-high glowing knocker spirits: lumpy little mine-goblins of grey light with big ears and tiny hammers",
   "work": "mining",
   "transform": "",
   "height_cm": 179,
-  "change": "moved to Westerner (the old human gravedigger): European look; critic: short jerkin instead of a long smock (bulge large); critic: eyes to the Western palette; pose writer: clothing synced from the spec"
+  "change": "moved to Westerner (the old human gravedigger): European look; critic: short jerkin instead of a long smock (bulge large); critic: eyes to the Western palette; pose writer: clothing synced from the spec; repeat: a morbid undertaker type casting ancestor knucklebones, like the Wolfkin bone-reading undertaker; now a tin-miner whose pasty-fed knockers follow him above ground"
  },
  {
   "key": "nature",
@@ -1433,7 +1433,7 @@
   "class": "Work",
   "from": "E-0208 human-man/survival",
   "action": "edit",
-  "name": "European woodsman guide",
+  "name": "European truffle forager",
   "heritage": "european",
   "skin": "fair",
   "look": "a European face: shaggy dark-brown hair, a rough black-brown beard, fair skin, wary grey eyes, a crooked high-bridged nose",
@@ -1441,10 +1441,10 @@
   "dress": "northern",
   "body": "hunk",
   "bulge": "none",
-  "archetype_family": "bishop cynic",
-  "twist": "woodsman who charges travellers to lead them out of the forest he got them lost in",
-  "personality": "terse, wry, mercenary; always leads you out, eventually",
-  "expression": "a terse, wary squint",
+  "archetype_family": "foodie",
+  "twist": "forager who can smell a truffle through a foot of frozen earth and cooks the company a forest feast from whatever he finds",
+  "personality": "cheerful, greedy, generous; talks about food in the middle of every fight",
+  "expression": "a hungry, cheerful grin",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "laced shirt and fur mantle",
   "clothing": "a grey fur mantle over his shoulders, a fitted lichen-olive linen shirt laced to the throat and tight across his scarred chest, black leather suspenders, tight black leather pants, fur-wrapped boots",
@@ -1463,11 +1463,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a hatchet and a rolled bedroll",
+  "gear": "a hatchet and a wicker forager's basket",
   "work": "survival",
   "transform": "",
   "height_cm": 183,
-  "change": "moved to Westerner (the old human woodsman): European look"
+  "change": "moved to Westerner (the old human woodsman): European look; repeat: a 'Bishop cynic' woodsman whose hook is the way out of the woods, like the Wolfkin wilderness scout; now a foodie truffle forager"
  },
  {
   "key": "artistry",
@@ -1601,7 +1601,7 @@
   "class": "Work",
   "from": "E-0208 human-man/intimidation",
   "action": "edit",
-  "name": "European chain bruiser",
+  "name": "European cashiered drill sergeant",
   "heritage": "european",
   "skin": "fair",
   "look": "a European face: a shaved head, a heavy black stubble jaw, fair skin, calm grey eyes, a broken high-bridged nose, deep-set eyes",
@@ -1609,13 +1609,13 @@
   "dress": "western",
   "body": "hunk",
   "bulge": "none",
-  "archetype_family": "gentle giant",
-  "twist": "tattooed enforcer who tends a rose garden between beatings",
-  "personality": "calm, quiet, gentle, tends a rose garden between beatings",
-  "expression": "a calm, quiet stare",
+  "archetype_family": "strict disciplinarian",
+  "twist": "cashiered drill sergeant who still wears his torn regimental coat and drills anyone who stands still long enough",
+  "personality": "loud, rigid, relentless; drills the company even in his sleep",
+  "expression": "a red-faced bellowing scowl",
   "clothing_family": "military",
   "clothing_subtype": "ragged",
-  "clothing": "a black regimental coat with the sleeves torn off, hanging open over his tattooed chest and abs, tarnished brass epaulettes, a blood-red sash, tight black leather pants, iron-studded black boots",
+  "clothing": "a black regimental coat with the sleeves torn off and the buttons ripped away, hanging open over his tattooed chest and abs, tarnished brass epaulettes, a blood-red sash, tight black leather pants, iron-studded black boots",
   "colors": [
    [
     "regiment black",
@@ -1631,11 +1631,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "brass knuckles and a heavy iron chain",
+  "gear": "a sergeant's rattan cane and a heavy iron chain",
   "work": "intimidation",
   "transform": "",
   "height_cm": 184,
-  "change": "moved to Westerner (the old human chain bruiser): European look; still the table's one ragged outfit"
+  "change": "moved to Westerner (the old human chain bruiser): European look; still the table's one ragged outfit; repeat: a 'Gentle giant' enforcer with a soft secret, like the Orc enforcer (tends roses / sweets for the kids); now a cashiered drill sergeant who drills anyone who stands still"
  },
  {
   "key": "lore",
@@ -1853,7 +1853,7 @@
   "class": "Work",
   "from": "E-0208 human-man/alchemy",
   "action": "edit",
-  "name": "European reckless alchemist",
+  "name": "European ale-and-cure brewer",
   "heritage": "european",
   "skin": "fair",
   "look": "a European face: wild singed dark-gold hair, a scruffy beard, fair skin, gleeful blue eyes, a high-bridged nose, soot on one cheek",
@@ -1861,32 +1861,32 @@
   "dress": "western",
   "body": "musclegut",
   "bulge": "none",
-  "archetype_family": "genius scientist",
-  "twist": "reckless genius who tests every brew on himself first",
-  "personality": "reckless, brilliant, cheerful, tests every brew on himself first",
-  "expression": "a wild, gleeful grin",
+  "archetype_family": "boisterous bruiser",
+  "twist": "tavern alchemist who brews the strongest ale in the land by night and sells the hangover cure for it in the morning",
+  "personality": "loud, jolly, shameless; first to pour and first to sell the cure",
+  "expression": "a booming, jolly grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "vial harness",
-  "clothing": "bare-chested, a leather vial harness crossed over his broad chest and round belly and hung with glowing green and purple vials, long black leather gloves to the elbow, short brown breeches to the knee, heavy buckled boots",
+  "clothing": "bare-chested, a leather vial harness crossed over his broad chest and round belly and hung with small glowing amber vials, long black leather gloves to the elbow, short brown breeches to the knee, heavy buckled boots",
   "colors": [
    [
-    "potion green",
-    "#4fd16a"
+    "ale amber",
+    "#dfa94b"
    ],
    [
-    "vial purple",
-    "#8a3fbf"
+    "tankard copper",
+    "#c07c58"
    ],
    [
-    "leather brown",
-    "#6b4428"
+    "harness black",
+    "#3e3c3c"
    ]
   ],
   "furry": "none",
-  "gear": "glowing potion flasks and a smoking brass flask",
+  "gear": "a big foaming copper tankard of enchanted ale and a glowing amber cure-vial",
   "work": "alchemy",
   "transform": "",
   "height_cm": 179,
-  "change": "moved to Westerner (the old human alchemist): European look"
+  "change": "moved to Westerner (the old human alchemist): European look; repeat: tested every brew on himself first, like the Elf poison alchemist and the Dragonkin potion witch; now a tavern alchemist who brews the strongest ale and sells the hangover cure"
  }
 ]

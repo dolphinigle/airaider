@@ -803,7 +803,7 @@
   "class": "Magic",
   "from": null,
   "action": "new",
-  "name": "Korean palace blood-physician",
+  "name": "Korean faint-hearted blood-physician",
   "heritage": "korean",
   "skin": "pale fair",
   "look": "a Korean face: neat black hair under a black horsehair cap, clean-shaven, pale fair skin, smiling single-lidded eyes, a thin straight nose",
@@ -811,10 +811,10 @@
   "dress": "catfolk",
   "body": "lean",
   "bulge": "none",
-  "archetype_family": "smiling schemer",
-  "twist": "palace physician who keeps a vial of everyone's blood, for their health",
-  "personality": "smiling, gentle-voiced, quietly menacing",
-  "expression": "a sweet, unblinking smile",
+  "archetype_family": "earnest rookie",
+  "twist": "court physician who faints at the sight of anyone else's blood, and fights only with his own",
+  "personality": "earnest, polite, squeamish; brave about his own cuts and hopeless about everyone else's",
+  "expression": "an earnest, slightly queasy smile",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "arabesque silk over-robe over a fitted tunic",
   "clothing": "a long sleeveless royal-blue silk over-robe patterned with gold arabesques, worn open over a fitted black silk tunic, a black horsehair cap, narrow black trousers, soft black shoes",
@@ -833,11 +833,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a rack of glass blood vials and floating needles of hardened blood",
+  "gear": "a small silver lancet and ribbons of his own blood hardening into crimson needles",
   "work": "doctor",
   "transform": "",
   "height_cm": 177,
-  "change": "critic: open arabesque over-robe over a black tunic, no bells; critic: royal-blue over-robe"
+  "change": "critic: open arabesque over-robe over a black tunic, no bells; critic: royal-blue over-robe; repeat: kept a vial of everyone's blood, the elf blood witch's gimmick; now a squeamish court physician who faints at anyone else's blood and fights only with his own"
  },
  {
   "key": "unorthodox-magic",
@@ -1391,41 +1391,41 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Korean hanbok tailor",
+  "name": "Korean riverside launderer",
   "heritage": "korean",
   "skin": "fair",
-  "look": "a Korean face: neat black hair parted in the middle, clean-shaven, fair skin, calm single-lidded eyes, a fine straight nose",
+  "look": "a Korean face: neat black hair parted in the middle, clean-shaven, fair skin, bright single-lidded eyes, a fine straight nose",
   "body_note": "fair long-fingered hands and wrists",
   "dress": "eastern",
   "body": "hunk",
   "bulge": "none",
-  "archetype_family": "kuudere",
-  "twist": "hanbok tailor who measures you once, in silence, and never gets it wrong",
-  "personality": "quiet, cool, exacting; kind in deeds, not words",
-  "expression": "a calm, appraising look",
+  "archetype_family": "genki",
+  "twist": "riverside launderer who beats the company's washing clean with two wooden paddles and gossips the whole time without drawing breath",
+  "personality": "chatty, cheerful, tireless; knows every secret in camp from the stains",
+  "expression": "a big chatty grin, mid-sentence",
   "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "fitted hanbok jacket and trousers",
-  "clothing": "a fitted rose-pink silk hanbok jacket tied with a long ribbon, fitted ivory trousers, a pincushion on his wrist, soft white shoes",
+  "clothing_subtype": "fitted hanbok jacket with tied-back sleeves",
+  "clothing": "a fitted sky-blue cotton hanbok jacket tied with a long ribbon, the sleeves bound back at the forearm with white cords, fitted white cotton trousers bound at the ankle, a white cloth band round his brow, straw sandals",
   "colors": [
    [
-    "hanbok rose",
-    "#d9607a"
+    "jacket sky",
+    "#5fa8d8"
    ],
    [
-    "trouser ivory",
-    "#f2ead6"
+    "cotton white",
+    "#eeeae0"
    ],
    [
-    "ribbon navy",
-    "#1b2747"
+    "paddle walnut",
+    "#7a4a26"
    ]
   ],
   "furry": "none",
-  "gear": "long tailor's shears and a bolt of silk",
+  "gear": "a pair of smooth wooden laundry paddles",
   "work": "tailoring",
   "transform": "",
   "height_cm": 180,
-  "change": ""
+  "change": "repeat: a silent tailor who measures you once and is never wrong, the dragonkin couturier's twist; now a chatty riverside launderer who beats the washing with two wooden paddles"
  },
  {
   "key": "survival",
@@ -1772,15 +1772,15 @@
   "name": "Chinese cormorant fisherman",
   "heritage": "chinese",
   "skin": "light tan",
-  "look": "a Chinese face: short black hair under a conical straw hat, a thin black beard, light tan sun-browned skin, sleepy narrow eyes, a broad nose",
+  "look": "a Chinese face: short black hair under a conical straw hat, a thin black beard, light tan sun-browned skin, kind narrow eyes, a broad nose",
   "body_note": "light-tan round belly and thick arms",
   "dress": "eastern",
   "body": "musclegut",
   "bulge": "none",
-  "archetype_family": "lazy slacker",
-  "twist": "cormorant fisherman who lets his birds do the work and naps on his raft between catches",
-  "personality": "easy-going, sleepy, content",
-  "expression": "a sleepy, contented smile",
+  "archetype_family": "daddy",
+  "twist": "old-river cormorant fisherman who raises his birds like daughters and has a river proverb for every merc's trouble",
+  "personality": "warm, patient, fatherly; slow to speak and always worth hearing",
+  "expression": "a warm, knowing smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "straw rain-cape skirt and bare chest",
   "clothing": "bare-chested, a straw rain-skirt tied at the hips over short cotton trousers, a conical straw hat, bare feet",
@@ -1803,7 +1803,7 @@
   "work": "animal-handling",
   "transform": "",
   "height_cm": 176,
-  "change": ""
+  "change": "repeat: a lazy handler who naps while his animals work, the third on this key with the drowsy dragonkin shepherdess; the same cormorant fisher, now a fatherly one who raises his birds like daughters and has a proverb for everyone"
  },
  {
   "key": "doctor",

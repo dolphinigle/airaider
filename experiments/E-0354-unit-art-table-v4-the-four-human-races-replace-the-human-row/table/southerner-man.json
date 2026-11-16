@@ -47,41 +47,41 @@
   "class": "Melee",
   "from": null,
   "action": "new",
-  "name": "Indian-style exiled court swordsman",
+  "name": "Indian-style ascetic swordsman",
   "heritage": "indian",
   "skin": "brown",
   "look": "an Indian-style face: long wavy black hair, a trimmed black moustache, warm brown skin, large dark kohl-lined eyes, a strong aquiline nose, thick brows",
-  "body_note": "broad warm-brown chest hung with gold chains",
+  "body_note": "broad warm-brown chest bare under rudraksha beads",
   "dress": "southern",
   "body": "hunk",
   "bulge": "none",
-  "archetype_family": "aloof prince",
-  "twist": "court swordsman who walked out of the palace when the crown prince sulked over losing a duel to him, and still eats from no plate but his own silver one",
-  "personality": "proud, graceful, distant; impeccable manners and no patience",
-  "expression": "a cool, heavy-lidded look",
+  "archetype_family": "holy saint",
+  "twist": "wandering ascetic who has given up everything but his sword, gives away every coin of his pay before nightfall and sleeps smiling",
+  "personality": "serene, cheerful, generous, unhurried; laughs easily and owns nothing",
+  "expression": "a serene, warm smile",
   "clothing_family": "revealing",
-  "clothing_subtype": "open brocade jacket over a bare chest",
-  "clothing": "a short sleeveless saffron brocade jacket open over his bare chest, layered gold chains and armbands, a wide jewelled waistband, loose white silk trousers gathered at the ankle, ankle bells, barefoot",
+  "clothing_subtype": "saffron shawl and dhoti over a bare chest",
+  "clothing": "bare-chested under a long saffron cotton shawl draped over one shoulder, a string of rudraksha beads round his neck, a plain saffron dhoti wrapped to the knee and tied with a cotton cord, wooden prayer beads at one wrist, barefoot",
   "colors": [
    [
-    "brocade saffron",
-    "#e87020"
+    "ascetic saffron",
+    "#e2862a"
    ],
    [
-    "silk white",
-    "#f6f2e8"
+    "ash grey",
+    "#c4bfb7"
    ],
    [
-    "jewel emerald",
-    "#11845b"
+    "rudraksha brown",
+    "#4c291b"
    ]
   ],
   "furry": "none",
-  "gear": "a long slender two-handed sword with a curved tip and a tasselled hilt",
+  "gear": "a long slender two-handed sword with a curved tip, its grip wrapped in plain cloth",
   "work": "artistry",
   "transform": "",
   "height_cm": 181,
-  "change": "critic: not exiled: he walked out; critic 2: eats only from his own silver plate; pose writer: gear synced from the spec"
+  "change": "critic: not exiled: he walked out; critic 2: eats only from his own silver plate; pose writer: gear synced from the spec; repeat: both were aloof court nobles living away from court, fussy about one possession (the silver plate vs the gloves); now a cheerful wandering ascetic who gives away all his pay"
  },
  {
   "key": "polearm",
@@ -215,33 +215,33 @@
   "class": "Melee",
   "from": null,
   "action": "new",
-  "name": "Mediterranean harbour cutlass rake",
+  "name": "Mediterranean seven-wrecks marine",
   "heritage": "mediterranean",
   "skin": "olive",
   "look": "a Mediterranean face: glossy black curls, heavy black stubble, light olive skin, dark brown eyes, a strong aquiline nose, thick brows, full lips",
-  "body_note": "olive-skinned chest bare under the open naval coat",
+  "body_note": "olive-skinned chest bare under the open marine jacket",
   "dress": "southern",
   "body": "hunk",
   "bulge": "large",
-  "archetype_family": "lecher",
-  "twist": "harbour rake who keeps a sweetheart in every port and a cutlass for every jealous husband",
-  "personality": "flirty, easy, shameless",
-  "expression": "a slow, flirty grin",
+  "archetype_family": "tough survivor",
+  "twist": "navy marine who has survived seven sinkings, always with his cutlass in hand, and now refuses to board anything bigger than a rowboat",
+  "personality": "tough, wry, superstitious; laughs at drowning, balks at gangplanks",
+  "expression": "a wry, weathered grin",
   "clothing_family": "military",
-  "clothing_subtype": "naval officer's coat open over a bare chest",
-  "clothing": "a short white naval officer's coat with gold buttons worn open over his bare chest, a gold hoop earring, fitted dark-blue wool sailor's breeches, bare feet",
+  "clothing_subtype": "marine's jacket open over a bare chest",
+  "clothing": "a short faded slate-blue marine's jacket with brass buttons worn open over his bare chest, a striped red neckerchief, fitted white canvas sailor's breeches, a plain belt with nothing hanging from it, bare feet",
   "colors": [
    [
-    "naval white",
-    "#f4f4f0"
+    "marine slate",
+    "#435476"
    ],
    [
-    "breeches blue",
-    "#1f3a70"
+    "canvas",
+    "#c9c4b6"
    ],
    [
-    "button gold",
-    "#b86929"
+    "neckerchief red",
+    "#c3514a"
    ]
   ],
   "furry": "none",
@@ -249,7 +249,7 @@
   "work": "roguery",
   "transform": "",
   "height_cm": 182,
-  "change": "; pose writer: clothing synced from the spec"
+  "change": "; pose writer: clothing synced from the spec; repeat: two womanising rake duelists (a sweetheart in every port vs a rose on every rival); now a seven-times-shipwrecked marine who will not board anything bigger than a rowboat"
  },
  {
   "key": "unarmed",
@@ -299,18 +299,18 @@
   "class": "Melee",
   "from": null,
   "action": "new",
-  "name": "Island shark-blooded fisherman",
+  "name": "Island shark-guardian fisherman",
   "heritage": "beach",
   "skin": "tanned",
-  "look": "a Polynesian islander face: short salt-crusted black curls, clean-shaven, sun-tanned skin, gentle dark eyes, a broad soft nose, a shy smile",
+  "look": "a Polynesian islander face: short salt-crusted black curls, clean-shaven, sun-tanned skin, steady dark eyes, a broad soft nose, a calm mouth",
   "body_note": "broad sun-tanned chest and shoulders with a shark-tooth tattoo",
   "dress": "southern",
   "body": "bara",
   "bulge": "large",
-  "archetype_family": "innocent sweetheart",
-  "twist": "gentle fisherman who is mortified every time the shark comes out and apologises to whatever it bit",
-  "personality": "shy, sweet, kind; horrified by his own strength",
-  "expression": "a shy, apologetic smile",
+  "archetype_family": "stoic warrior",
+  "twist": "fisherman whose family guardian is the shark; he lets it out to guard the company's boats and leaves it a share of every catch",
+  "personality": "quiet, steady, devout to his ancestors; few words and a firm hand",
+  "expression": "a calm, steady look",
   "clothing_family": "skimpy",
   "clothing_subtype": "cut-off sailcloth breeches and shell cord",
   "clothing": "bare-chested, short fitted sea-blue sailcloth breeches, cut off at mid-thigh with rolled hems, a cord of white shells at the waist with nothing hanging from it, a shark-tooth necklace, woven anklets, barefoot",
@@ -333,7 +333,7 @@
   "work": "crafting",
   "transform": "a great shark-beast standing upright: a huge sleek build in grey sharkskin, a pale belly, a tall dorsal fin down the spine, fins along the forearms, rows of white teeth, black eyes",
   "height_cm": 184,
-  "change": "critic: cut-off sailcloth breeches instead of a third loincloth; pose writer: clothing synced from the spec"
+  "change": "critic: cut-off sailcloth breeches instead of a third loincloth; pose writer: clothing synced from the spec; repeat: both were shy gentle ones who apologise for the beast (the orc ember-demon giantess); now a steady fisherman whose family guardian is the shark and who leaves it a share of every catch (the table's crafting row is the canoe-carver, so he stays a fisherman)"
  },
  {
   "key": "unorthodox-melee",
@@ -1223,41 +1223,41 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Island pearl diver",
+  "name": "Island coral-wall builder",
   "heritage": "beach",
   "skin": "tanned",
-  "look": "a Polynesian islander face: wet black curls slicked back, clean-shaven, sun-tanned skin, bright dark eyes, a broad soft nose, a cocky grin",
-  "body_note": "sleek sun-tanned chest and abs beaded with sea water",
+  "look": "a Polynesian islander face: thick black curls tied back with a red cord, clean-shaven, sun-tanned skin, bright dark eyes, a broad soft nose, a cocky grin",
+  "body_note": "sleek sun-tanned chest and abs beaded with sweat",
   "dress": "eastern",
   "body": "hunk",
   "bulge": "large",
   "archetype_family": "golden himbo",
-  "twist": "pearl diver who holds his breath longer than anyone alive and will tell you so, at length",
-  "personality": "sunny, boastful, simple",
-  "expression": "a cocky, dripping grin",
+  "twist": "sunny wall-builder who builds the company a little coral-stone wall at every camp, sea or no sea, and is very proud of each one",
+  "personality": "sunny, proud, simple; always carrying something heavy",
+  "expression": "a big proud, sunny grin",
   "clothing_family": "skimpy",
-  "clothing_subtype": "diver's fundoshi",
-  "clothing": "bare-chested, a white cotton diver's fundoshi wound snug round the hips and between the legs, a red cord round the waist with nothing hanging from it but a net of pearls tied at one hip, bare feet",
+  "clothing_subtype": "fundoshi and headband",
+  "clothing": "bare-chested, a white cotton fundoshi wound snug round the hips and between the legs, a red cord round the waist with nothing hanging from it, a woven pandanus headband, bare feet",
   "colors": [
    [
     "fundoshi white",
-    "#f6f4f0"
+    "#f7f6f2"
    ],
    [
     "cord red",
     "#d02a2a"
    ],
    [
-    "pearl blue",
-    "#7fd8d0"
+    "coral pink",
+    "#f29c8b"
    ]
   ],
   "furry": "none",
-  "gear": "a diving knife and a net of pearls",
+  "gear": "a heavy wooden tamping maul and one big block of white coral stone",
   "work": "athletics",
   "transform": "",
   "height_cm": 184,
-  "change": "; pose writer: clothing synced from the spec"
+  "change": "; pose writer: clothing synced from the spec; repeat: two divers who hold their breath longer than anyone alive (the Korean haenyeo too), with the same leisure picture; now a sunny wall-builder who builds the camp a coral-stone wall at every stop (the Island woman is the surfer, so no sea)"
  },
  {
   "key": "mining",
@@ -1442,7 +1442,7 @@
   "body": "hunk",
   "bulge": "none",
   "archetype_family": "cool guy",
-  "twist": "desert guide who crosses the dunes by night without a star or a map, and won't say how",
+  "twist": "desert guide who crosses the dunes by night without a star or a map, steering by the singing of the sand",
   "personality": "cool, unhurried, unreadable",
   "expression": "a cool, appraising look",
   "clothing_family": "non-revealing, plain",
@@ -1467,7 +1467,7 @@
   "work": "survival",
   "transform": "",
   "height_cm": 184,
-  "change": "critic: cool guy who walks the dunes by night; no fur lining; critic: square-shouldered steppe felt cape"
+  "change": "critic: cool guy who walks the dunes by night; no fur lining; critic: square-shouldered steppe felt cape; repeat: tweak: both he and the Nordic seal hunter crossed the impossible and would not say how; his twist now gives the how (he listens to the sand sing)"
  },
  {
   "key": "artistry",
@@ -1475,7 +1475,7 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Mediterranean tragic cittern-poet",
+  "name": "Mediterranean glass-cracking tenor",
   "heritage": "mediterranean",
   "skin": "olive",
   "look": "a Mediterranean face: shoulder-length black curls, a thin black moustache, olive skin, soulful dark eyes, a straight aquiline nose, full lips",
@@ -1483,33 +1483,33 @@
   "dress": "western",
   "body": "lean",
   "bulge": "none",
-  "archetype_family": "tsundere",
-  "twist": "poet who insists he only sings for money and weeps at the end of every one of his own songs",
-  "personality": "prickly, proud, secretly sentimental",
-  "expression": "a prickly frown with wet eyes",
+  "archetype_family": "gentleman",
+  "twist": "opera tenor whose high note cracks every wine glass in the room, who apologises and pays for each one",
+  "personality": "courteous, warm, theatrical; never forgets his manners, even mid-aria",
+  "expression": "a gracious, warm smile",
   "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "fitted velvet frock coat over a poet's shirt",
-  "clothing": "a fitted wine-red velvet frock coat buttoned close to the waist over a white linen shirt with a soft fall collar, fitted black breeches, soft boots",
+  "clothing_subtype": "fitted velvet frock coat and cravat",
+  "clothing": "a fitted wine-red velvet frock coat buttoned close to the waist over a white linen shirt with a white silk cravat, fitted black breeches, soft boots",
   "colors": [
    [
     "coat wine",
     "#6a1a2a"
    ],
    [
-    "shirt white",
+    "cravat white",
     "#f2f0ea"
    ],
    [
-    "cittern honey",
-    "#d09040"
+    "score gold",
+    "#d0a040"
    ]
   ],
   "furry": "none",
-  "gear": "a cittern",
+  "gear": "a rolled opera score",
   "work": "artistry",
   "transform": "",
   "height_cm": 178,
-  "change": "critic: velvet frock coat and cittern"
+  "change": "critic: velvet frock coat and cittern; repeat: two tsundere singer-poets who deny the feeling in their songs; now a courteous opera tenor whose high note cracks glasses and who pays for every one"
  },
  {
   "key": "negotiation",
@@ -1601,41 +1601,41 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Mediterranean press-gang boss",
+  "name": "Mediterranean bull-grappler",
   "heritage": "mediterranean",
   "skin": "olive",
-  "look": "a Mediterranean face: a shaved head, a thick black beard, olive skin, cold dark eyes, a broken aquiline nose, a heavy brow",
+  "look": "a Mediterranean face: a shaved head, a thick black beard, olive skin, fierce dark eyes, a broken aquiline nose, a heavy brow",
   "body_note": "broad olive-skinned chest bare under the iron-scale jerkin",
   "dress": "orcish",
   "body": "bara",
   "bulge": "large",
-  "archetype_family": "heartless sellsword",
-  "twist": "press-gang boss who buys each harbour drunk one last drink before he drags him aboard, and bills the captain for the drink",
-  "personality": "cold, methodical, businesslike",
-  "expression": "a cold, flat stare",
+  "archetype_family": "boisterous bruiser",
+  "twist": "bull-grappler who once stopped a charging bull with a stare, and tries the same stare on every new recruit, laughing when it works",
+  "personality": "loud, jolly, terrifying; a bear hug or a headlock, your choice",
+  "expression": "a huge booming grin",
   "clothing_family": "revealing",
-  "clothing_subtype": "open iron-scale jerkin and tarred rope",
-  "clothing": "a short sleeveless jerkin of black iron scales hanging open over his bare chest, a coil of tarred rope slung across his chest from one shoulder, a red knit sailor's cap, fitted black wool trousers, iron-toed boots",
+  "clothing_subtype": "open iron-scale jerkin and studded belt",
+  "clothing": "a short sleeveless jerkin of gunmetal iron scales hanging open over his bare chest, spiked iron bracers, a wide iron-studded belt with nothing hanging from it, fitted black leather trousers, iron-toed boots",
   "colors": [
    [
-    "scale black",
-    "#202124"
+    "scale gunmetal",
+    "#636466"
    ],
    [
-    "cosh iron",
-    "#5a5e62"
+    "bull red",
+    "#bc4a43"
    ],
    [
-    "cap red",
-    "#8a2a20"
+    "stud brass",
+    "#c8962a"
    ]
   ],
   "furry": "none",
-  "gear": "a short leather-wrapped cosh and a tarred rope with a slipknot",
+  "gear": "a long coiled leather bullwhip",
   "work": "intimidation",
   "transform": "",
   "height_cm": 185,
-  "change": "critic: press-gang boss instead of a finger-breaker; critic 2: buys the drunks a last drink and bills the captain; rope and cosh instead of chain and ledger; pose writer: clothing synced from the spec"
+  "change": "critic: press-gang boss instead of a finger-breaker; critic 2: buys the drunks a last drink and bills the captain; rope and cosh instead of chain and ledger; pose writer: clothing synced from the spec; repeat: two press-gang bosses who drag drunks into service (the elf woman sergeant); now a jolly bull-grappler who stares down every recruit the way he stopped a charging bull"
  },
  {
   "key": "lore",
@@ -1853,40 +1853,40 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Mediterranean seductive perfumer",
+  "name": "Mediterranean olive-oil alchemist",
   "heritage": "mediterranean",
   "skin": "olive",
-  "look": "a Mediterranean face: wavy black hair swept back, a trimmed black beard, olive skin, heavy-lidded dark eyes, a straight aquiline nose, a slow smile",
+  "look": "a Mediterranean face: wavy black hair swept back, a trimmed black beard, olive skin, warm dark eyes, a straight aquiline nose, a broad smile",
   "body_note": "olive-skinned throat at the open collar",
   "dress": "eastern",
   "body": "musclegut",
   "bulge": "none",
-  "archetype_family": "lecher",
-  "twist": "perfumer who brews a love-scent for every customer and swears none of them work on him",
-  "personality": "sensual, teasing, indulgent",
-  "expression": "a slow, teasing smile",
+  "archetype_family": "daddy",
+  "twist": "olive-oil alchemist who swears his oil cures everything, and rubs a drop on every wound, burn and broken heart in camp",
+  "personality": "warm, fussy, fatherly; certain a drop of oil fixes it",
+  "expression": "a warm, knowing smile",
   "clothing_family": "non-revealing, body-hugging",
-  "clothing_subtype": "fitted silk kimono",
-  "clothing": "a fitted lavender silk kimono tied snug with a black obi, fitted black trousers, embroidered slippers, a belt of tiny perfume bottles",
+  "clothing_subtype": "fitted silk kimono and oil-bottle belt",
+  "clothing": "a fitted olive-green silk kimono tied snug with a charcoal obi, fitted black trousers, embroidered slippers, a belt of small clay oil bottles",
   "colors": [
    [
-    "silk lavender",
-    "#c3b1e1"
+    "kimono olive",
+    "#6b7a2a"
    ],
    [
-    "obi black",
-    "#141416"
+    "obi charcoal",
+    "#373739"
    ],
    [
-    "perfume amber",
-    "#e09b1a"
+    "oil gold",
+    "#e5bc4f"
    ]
   ],
   "furry": "none",
-  "gear": "a cut-glass perfume flask trailing glowing scent",
+  "gear": "a clay jug of glowing golden olive oil",
   "work": "alchemy",
   "transform": "",
   "height_cm": 179,
-  "change": "critic: fitted silk kimono instead of a frog-button jacket"
+  "change": "critic: fitted silk kimono instead of a frog-button jacket; repeat: two seductive perfumers whose scent works on others (the wolfkin poison perfumer); now a fatherly olive-oil alchemist sure his oil cures everything"
  }
 ]
