@@ -24,7 +24,7 @@ import type {
 import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenths, tally, tenths } from '../util';
 import { applyForgeCommand, drawKind, forgeChoices, forgeNotice, forgeOpen, materialSummary, newMaterial, qualityText, traitSell, traitText } from './forge';
 import { backstoryLine, fallbackName, materialRequest, recruitRequest, starText, styleDeal, ticketLine } from '../text';
-import { dealMaterialLeans, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketShown, ticketValue, unitTicketStar, unknownValue } from './tickets';
+import { STAR_NUM, dealMaterialLeans, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar, unknownValue } from './tickets';
 
 export * from './forge';
 export * from './captives';
@@ -824,7 +824,7 @@ export function openForge(s: GameState, ev: GameEvent[]): void {
       s.roster.tickets.push(tk);
       tally(s, 'unknown');
       got.push(tk);
-      ev.push({ t: 'info', text: `A Material arrived with the Relic Forge: ${ticketShown(tk)} (identify it on Unknowns).` });
+      ev.push({ t: 'info', text: `A Material arrived with the Relic Forge: ${ticketFlavor(tk)} (${STAR_NUM(tk.star)}): identify it on Unknowns.` });
     }
   } finally { s.rng = main; }
   ev.push(forgeNotice(s, got));
@@ -1231,7 +1231,7 @@ export function homeComing(s: GameState, away: string[], ev: GameEvent[]): strin
   }
   const hurt = s.roster.mercs.filter(m => m.wound);
   if (!hurt.length) return [];
-  const text = `No medicine: the wounded stay wounded (${hurt.map(m => `${m.name} HP ${m.hp}/${maxHp(m)}`).join(', ')}): every Medicine good is out of stock (D-0451).`;
+  const text = `No medicine: the wounded stay wounded (${hurt.map(m => `${m.name} HP ${m.hp}/${maxHp(m)}`).join(', ')}): every Medicine good is out of stock.`;
   ev.push({ t: 'info', text });
   return [text];
 }

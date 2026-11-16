@@ -42,6 +42,22 @@
 .rwp-line { margin: 0; font: 400 var(--t-md)/1.35 var(--body); color: var(--dark-muted); overflow-wrap: anywhere; max-width: 40ch; }
 .rwp-line.next { margin-top: var(--s2); padding: var(--s1) var(--s3); border: 1px solid var(--dark-track); border-radius: var(--r-pill); background: var(--dark); color: var(--dark-ink); font-size: var(--t-sm); }
 
+/* words below the fold: a visible bar and a "More below" pill over the bottom edge (an overlay scroll bar can be invisible) */
+.rwp-scroll { scrollbar-width: thin; scrollbar-color: var(--dark-muted) transparent; }
+.rwp-more { position: absolute; left: 50%; bottom: calc(48px + var(--s3) + var(--s4) + var(--s2)); transform: translateX(-50%); z-index: 1;
+  padding: var(--s1) var(--s4); border: 1px solid var(--gold-l); border-radius: var(--r-pill); background: var(--dark); color: var(--dark-ink);
+  font: 700 var(--t-sm) var(--body); cursor: pointer; box-shadow: 0 -10px 18px 8px color-mix(in srgb, var(--dark) 85%, transparent); }
+.rwp-more:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* a notice (compact): a small picture in the title row, no rays, wide left-aligned lines so the whole text fits a 768px-tall screen */
+.rwp.compact { width: min(680px, 100%); }
+.rwp.compact .rwp-scroll { justify-items: stretch; text-align: left; gap: var(--s2); padding: var(--s4) var(--s5) var(--s2); }
+.rwp.compact .rwp-title, .rwp.loud.compact .rwp-title { display: flex; align-items: center; justify-content: center; gap: var(--s3); font-size: var(--t-2xl); text-align: center; }
+.rwp-icon { font-size: 48px; line-height: 1; font-family: "Game Emoji", var(--body); filter: drop-shadow(0 3px 6px rgba(0, 0, 0, .5)); animation: rwp-pop .5s .12s cubic-bezier(.2, 1.6, .4, 1) both; }
+.rwp.compact .rwp-line { max-width: none; color: var(--dark-ink); }
+.rwp.compact .rwp-line.sub { color: var(--gold-l); font-weight: 700; margin-top: var(--s1); }
+.rwp-list { margin: 0; padding-left: var(--s5); display: grid; gap: 2px; font: 400 var(--t-md)/1.35 var(--body); color: var(--dark-muted); }
+
 .rwp-foot { flex: none; display: flex; justify-content: center; padding: var(--s3) var(--s4) var(--s4); }
 .rwp-btn { min-height: 48px; min-width: 180px; padding: var(--s2) var(--s6); border: 2px solid var(--focus); border-radius: var(--r); background: var(--focus); color: var(--dark);
   font: 700 var(--t-lg) var(--body); cursor: pointer; box-shadow: 0 4px 0 color-mix(in srgb, var(--focus) 50%, black); transition: transform var(--m-fast) var(--ease); }
@@ -89,6 +105,6 @@
   .rwp-ulv .to { font-size: 1.5rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .rwp, .rwp-pic, .rwp-burst, .rwp-unit, .rwp-ulv .to { animation: none; }
+  .rwp, .rwp-pic, .rwp-icon, .rwp-burst, .rwp-unit, .rwp-ulv .to { animation: none; }
   .rwp-rays { animation: none; }
 }

@@ -11,7 +11,7 @@ import type { Choice, GameState, Merc, Ticket } from '../../engine/types';
 import { MOVES, typeLabel, ATTRS } from '../../engine/data';
 import {
   attrTenths, attrsText, bestSkill, freePens, freeRooms, housingFull, penCap, pensFull, pullKindName, rareTicket, tenths, ticketFlavor, ticketValue,
-  attackOf, greetingOf, improvisedText, styleText, unitStar, wage, metLastWeek, metWeeksLeft,
+  attackOf, greetingOf, improvisedText, styleText, ticketFrom, unitStar, wage, metLastWeek, metWeeksLeft,
 } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, classIcon, byId, findChoice } from '../look';
 import { ChoiceBtn, SpeechBubble, Splash } from '../ui';
@@ -25,13 +25,12 @@ import './unknowns.css';
 import { SkillIcon } from '../SkillIcon';
 import { TypeIcon } from '../TypeIcon';
 
-const FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize', smithy: 'the Smithy' };
 const price = (c?: Choice): string => String(c?.preview?.price ?? '');
 
 /** A standing ticket card on the shelf: '#n', ✨ when rare, the kind icon, its star row, the lean chips; Open and the 💰 corner. */
 function ShelfTicket({ t, no, rv, sell, rare, send }: { t: Ticket; no: number; rv?: Choice; sell?: Choice; rare: boolean; send: ScreenProps['send'] }) {
   const mat = t.kind === 'material';
-  const lines = [`${pullKindName(t.kind)} #${no}`, `Lv ${t.level} · worth 🪙 ${ticketValue(t)}`, `from ${FROM[t.from] ?? t.from}, week ${t.week}`, ticketFlavor(t)];
+  const lines = [`${pullKindName(t.kind)} #${no}`, `Lv ${t.level} · worth 🪙 ${ticketValue(t)}`, `from ${ticketFrom(t)}, week ${t.week}`, ticketFlavor(t)];
   return (
     <div className={`un-tk${rare ? ' rare' : ''}`} data-testid="shelf-ticket" data-kind={t.kind} data-rare={rare ? '1' : '0'}>
       <span className="un-no">#{no}</span>
@@ -39,6 +38,7 @@ function ShelfTicket({ t, no, rv, sell, rare, send }: { t: Ticket; no: number; r
       <span className="un-kind" role="img" aria-label={pullKindName(t.kind)} {...tip(lines)}>{KIND_ICON[t.kind] ?? '❔'}</span>
       <TicketStar kind={t.kind} star={t.star} size="md" />
       <LeanChips leans={t.leans ?? []} material={mat} />
+      <span className="un-from" data-testid="ticket-from">Lv {t.level} · from {ticketFrom(t)}</span>
       <span className="un-tfoot">
         <span data-testid={rv?.id ?? 'open-none'}><ChoiceBtn c={rv} send={send} kind="small go" why="Not now">Open</ChoiceBtn></span>
         {sell && <span className="un-sell" data-testid={sell.id}><IconBtn icon="💰" size="sm" c={sell} send={send} tip={[`Sell for 💰 ${price(sell)}`, 'its floor value']} /></span>}
@@ -154,7 +154,7 @@ export function Unknowns({ s, cs, send, act }: ScreenProps) {
           <span role="img" aria-label="Market" {...tip(['The Market', 'sometimes has an Unknown'])}>🛒</span>
         </span>}
       </div>
-      {(ro.materials.length > 0 || ro.tickets.some(t => t.kind === 'material')) && <ToForge s={s} act={act} className="un-forge" />}
+      {ro.tickets.some(t => t.kind === 'material') && <ToForge s={s} cs={cs} send={send} act={act} className="un-forge" />}
       {ro.met.length > 0 && (
         <section className="un-metlist" data-testid="met">
           <header className="un-mh">

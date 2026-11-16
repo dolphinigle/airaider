@@ -50,7 +50,7 @@ export const starUpLabel = (r: Pick<StarUpRow, 'skill' | 'to' | 'costText'>): st
 /** The merc card's Skill Star-up lines (the CLI prints them; the GUI's table shows the same rows). */
 export function starUpLines(s: GameState, m: Merc): string[] {
   if (m.captive || !P.starUp.on) return []; // D-0632
-  if (!starUpOpen(s)) return [`  Skill Star-up (D-0308, D-0468): opens with the ${P.starUp.building}: any skill rises ½★ a step for gold and goods, never Prestige.`];
+  if (!starUpOpen(s)) return [`  Skill Star-up: opens with the ${P.starUp.building}: any skill rises ½★ a step for gold and goods, never Prestige.`];
   const rows = starUpRows(s, m);
   if (!rows.length) return ['  Skill Star-up: every skill is at 5★.'];
   return ['  Skill Star-up (½★ a step, gold and goods, each step dearer; the skill keeps its level):', ...rows.map(r => `    ${starUpLabel(r)}${r.why ? ` (${r.why})` : ''}`)];

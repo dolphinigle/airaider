@@ -228,7 +228,7 @@ export function pensWaiting(s: GameState): string {
 /** D-0438: the Roster's line on the captives held ('' when none), both UIs. */
 export function captivesHeld(s: GameState): string {
   const n = s.roster.pens?.length ?? 0;
-  return n ? `${n} captive${n === 1 ? '' : 's'} in the pens (they never work; train, sell or upgrade them on Pens). Thralls are the cells' workers (D-0428).` : '';
+  return n ? `${n} captive${n === 1 ? '' : 's'} in the pens (they never work; train, sell or upgrade them on Pens). Thralls are the cells' workers.` : '';
 }
 
 /**

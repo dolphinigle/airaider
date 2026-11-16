@@ -1,8 +1,9 @@
 // Screen chrome shared by every screen: the title row (the kit's ScreenHead: ← Back, the title, the right slot; a `crumb` shows
 // nothing, ui-language.md section 3), the Library guide and the week's event banner.
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { ScreenProps } from './props';
-import { KEY_EVENTS, RESOURCE_GLYPH, choices, eventBanner, forgeOpen, step, workDoes, type EventBanner } from '../../engine/index';
+import { FORGE_NODE, KEY_EVENTS, RESOURCE_GLYPH, choices, eventBanner, forgeStep, step, workDoes, type EventBanner, type ForgeStep } from '../../engine/index';
+import { setView } from '../researchView';
 import { RewardPopup } from '../RewardPopup';
 import type { Choice, GameEvent, GameState, Merc, ScreenName } from '../../engine/types';
 import { traitGlyph } from '../../engine/data';
@@ -206,26 +207,64 @@ export function screenPath(s: GameState, screen: ScreenName): Choice[] | null {
 }
 
 export type Notice = Extract<GameEvent, { t: 'notice' }>;
+
+/** D-0798 item 4: walk to a Material's next step (forgeStep's go): the forge or the Unknowns by the listed choices, or Research on
+ *  the Smithy with its Relic Forge upgrade picked. False when no listed walk reaches it. */
+export function goStep(s: GameState, go: ForgeStep['go'], act: ScreenProps['act']): boolean {
+  if (go === 'research') {
+    const path = screenPath(s, 'research');
+    if (!path) return false;
+    setView({ building: 'Smithy', map: false, pick: s.base.buildings.Smithy ? `Smithy/${FORGE_NODE}` : null });
+    for (const c of path) act(c.cmd);
+    return true;
+  }
+  const path = screenPath(s, go);
+  if (!path?.length) return false;
+  for (const c of path) act(c.cmd);
+  return true;
+}
+
 /**
- * D-0798: the engine's notice (the relic forge opened) as the reward popup the key events use (D-0603): the title, every line written
- * out (nothing in a hover) and one button, "To the forge" when the walk there is listed, else a plain close. Shown once, when it fires.
+ * D-0798: the engine's notice (the relic forge opened) as the reward popup the key events use (D-0603), compact so every line reads
+ * on a 768px-tall screen: the title with a small picture, every line written out (nothing in a hover; the indented lines as a list)
+ * and one button to the next step ("Identify it" while the Material waits as an Unknown, "To the forge" once one is held), else a
+ * plain close. Shown once, when it fires.
  */
 export function NoticePopup({ s, n, act, onClose }: { s: GameState; n: Notice; act: ScreenProps['act']; onClose: () => void }) {
-  const path = n.go ? screenPath(s, n.go) : null;
+  const go = n.go && screenPath(s, n.go) ? n.go : null;
+  const body: ReactNode[] = [];
+  for (let i = 0; i < n.lines.length; i++) {
+    const l = n.lines[i]!;
+    if (/^\s/.test(l)) continue;
+    const sub: string[] = [];
+    for (let k = i + 1; k < n.lines.length && /^\s/.test(n.lines[k]!); k++) sub.push(n.lines[k]!.trim());
+    body.push(sub.length
+      ? <div key={i}><p className="rwp-line sub">{l}</p><ul className="rwp-list" data-testid="notice-list">{sub.map(x => <li key={x}>{x}</li>)}</ul></div>
+      : <p key={i} className="rwp-line">{l}</p>);
+  }
   return (
-    <RewardPopup open onClose={onClose} onButton={path ? () => { onClose(); for (const c of path) act(c.cmd); } : undefined} testid="notice-popup" sound="success" loud
-      title={n.title} art={<span aria-hidden="true">⚒️</span>} lines={n.lines} button={path ? 'To the forge ▸' : 'Got it'} />
+    <RewardPopup open onClose={onClose} onButton={go ? () => { onClose(); goStep(s, go, act); } : undefined} testid="notice-popup" sound="success" loud compact
+      title={n.title} art="⚒️" button={go === 'unknowns' ? 'Identify it ▸' : go === 'forge' ? 'To the forge ▸' : 'Got it'}>{body}</RewardPopup>
   );
 }
 
-/** D-0798 item 4: a held Material points at the forge (as the text UI's lists do): the line in words and, while the forge is open, a To the forge button. */
-export function ToForge({ s, act, className }: { s: GameState; act: ScreenProps['act']; className: string }) {
-  const open = forgeOpen(s), path = open ? screenPath(s, 'forge') : null;
+/**
+ * D-0798 item 4: a Material's next step in words (forgeStep) and its button: Research on the Smithy's Relic Forge upgrade while the
+ * forge is shut, the forge once a Material is held, the Unknowns while only a Material Unknown waits (on the Unknowns screen itself:
+ * that Unknown's own identify choice).
+ */
+export function ToForge({ s, cs, send, act, className }: { s: GameState; cs?: Choice[]; send?: ScreenProps['send']; act: ScreenProps['act']; className: string }) {
+  const st = forgeStep(s);
+  if (!st) return null;
+  const here = st.go === 'unknowns' && s.screen.name === 'unknowns';
+  const t = here ? s.roster.tickets.find(x => x.kind === 'material') : undefined;
+  const rv = t && cs ? cs.find(c => c.cmd.t === 'reveal' && c.cmd.ticket === t.id) : undefined;
+  const reach = here ? !!(rv && send) : st.go === 'research' ? !!screenPath(s, 'research') : !!screenPath(s, st.go)?.length;
   return (
-    <p className={className} data-testid="to-forge">
+    <p className={className} data-testid="to-forge" data-go={st.go}>
       <span aria-hidden="true">⚒️</span>
-      <span>{open ? "Materials become relics at the Smithy's forge." : "Materials become relics once the Smithy's Relic Forge upgrade is bought."}</span>
-      {path && <button type="button" className="btn small go" onClick={() => { for (const c of path) act(c.cmd); }}>To the forge ▸</button>}
+      <span>{here ? 'A Material Unknown waits: identify it, then forge it at the Smithy.' : st.text}</span>
+      {reach && <button type="button" className="btn small go" data-testid="to-forge-go" onClick={() => { if (here) send!(rv!); else goStep(s, st.go, act); }}>{st.button}</button>}
     </p>
   );
 }
