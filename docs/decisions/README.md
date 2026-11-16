@@ -781,4 +781,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0902](D-0902-the-warden-s-slope-softened-20-percent-takes-6-weeks.md) | The Warden's slope is softened; a 20% Warden takes 6 weeks, not 10 | accepted | designer | 2026-11-17 |
 | [D-0903](D-0903-thralls-draw-the-five-basics-as-an-always-on-ration.md) | Thralls draw the five tier-1 basics as an always-on weekly ration | accepted | designer | 2026-11-17 |
 | [D-0904](D-0904-the-pasture-s-feed-stays-two-recipes-per-good.md) | The Pasture's feed stays (vegetables or grain on each of its four goods); feed-flavored pictures later | accepted | designer | 2026-11-17 |
+| [D-0905](D-0905-a-missing-bulge-alone-never-earns-an-image-redraw.md) | A missing bulge alone never earns an image redraw | accepted | designer | 2026-11-16 |
 <!-- index:end -->
