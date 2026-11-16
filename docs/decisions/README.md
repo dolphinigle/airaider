@@ -756,4 +756,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0877](D-0877-no-good-serves-two-morale-needs-the-five-basics-for-every-unit.md) | No good serves two Morale needs; bread is salted; mercs and thralls share the five tier-1 basics | accepted | designer | 2026-11-17 |
 | [D-0878](D-0878-stone-in-the-discipline-s-tier-2.md) | The Discipline's tier 2 adds stone (breaking stone) | accepted | designer | 2026-11-17 |
 | [D-0879](D-0879-the-brawling-cage-uses-cages.md) | The Entertainment need's tier-3 Brawling Cage uses cages | accepted | designer | 2026-11-17 |
+| [D-0880](D-0880-painting-uses-ink-in-entertainment-tier-4.md) | The Entertainment need's tier 4 adds Painting, which uses ink | accepted | designer | 2026-11-17 |
 <!-- index:end -->
