@@ -768,5 +768,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0889](D-0889-the-smithy-s-tier-3-toggle-is-smith-s-gloves.md) | The Smithy's tier-3 toggle is Smith's Gloves (gloves), replacing Coal Fire (coal) | accepted | designer | 2026-11-17 |
 | [D-0890](D-0890-the-hunter-s-lodge-s-tier-3-toggle-is-hunting-gloves.md) | The Hunter's Lodge's tier-3 Gear Belts toggle (leather) becomes Hunting Gloves (gloves) | accepted | designer | 2026-11-17 |
 | [D-0891](D-0891-meat-is-a-tier-3-good.md) | Meat is a tier-3 good; it moves to the Food need's tier 3 | accepted | designer | 2026-11-17 |
-| [D-0892](D-0892-the-hunter-s-lodge-s-meat-yields-a-third.md) | Meat from the Hunter's Lodge is very ineffective: a third of the yield | accepted | designer | 2026-11-17 |
+| [D-0892](D-0892-the-hunter-s-lodge-s-meat-yields-a-third.md) | Meat from the Hunter's Lodge is very ineffective: a third of the yield | superseded → D-0893 | designer | 2026-11-17 |
+| [D-0893](D-0893-no-per-building-yield-meat-s-tier-makes-the-lodge-slow.md) | No per-building yield for the Lodge's meat; meat's tier-3 value makes the Lodge slow by itself | accepted | designer | 2026-11-17 |
 <!-- index:end -->
