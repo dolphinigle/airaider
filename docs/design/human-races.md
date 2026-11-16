@@ -1,6 +1,6 @@
 # Human races: looks, names and AI masks
 
-> **For the image-generation session and anyone writing art or text prompts: this page is the table to use.** Settled by the designer on 2026-11-16 (D-0817, D-0818, D-0820, D-0821, D-0824, D-0825; the designer's words are quoted in those records). The engine side (the race values, the masks in prompts, the Style links) is built on branch `code/human-peoples`; unit art has not been changed for it yet.
+> **For the image-generation session and anyone writing art or text prompts: this page is the table to use.** Settled by the designer on 2026-11-16 (D-0817, D-0818, D-0820, D-0821, D-0824, D-0825; the designer's words are quoted in those records). The engine side (the race values, the masks in prompts, the Style links) is built on branch `code/human-peoples`; unit art has not been changed for it yet. The engine's values are `northerner`, `westerner`, `easterner`, `southerner`.
 
 There is no plain "human" any more. A human is one of four races, each a proper trait in the race group beside wolfkin, catfolk, elf, dragonkin and orc (D-0818).
 
@@ -25,9 +25,15 @@ There is no plain "human" any more. A human is one of four races, each a proper 
 - Northern men: body hair. Southern: vary the skin (tanned, brown, fair), never black; desert, beach and tribal dress.
 - Eastern: spread across Japanese, Chinese and Korean dress, not Japanese alone.
 
-## Open with the designer (2026-11-16)
+## Settled on 2026-11-16 (D-0826, D-0827)
 
-- Attribute shifts for the four (the other races have +1 / −1; the four have none for now).
-- How common they are: the four share one race's share of recruits for now (each about 1 in 24), or each as common as any race (humans 4 in 9).
-- Added races: Demonkin (for the unlinked Gothic Style) and Celestial (for Classical) were proposed; Foxkin and Dark elf held; Dwarf, Lamia and Rabbitfolk not recommended.
-- Dealing each character one culture from its race's list (a Korean, a Polynesian) in place of the umbrella mask, to spread a cheap model's defaults.
+- **Every race is equally common:** each of the nine races is dealt as often as any other, so humans are 4 in 9 recruits (the designer: "they should make humans more common in general, i think all of them are equally common").
+- **No attribute shifts** for the four (Claude, D-0827): the humans are the neutral baseline; the other five races keep their +1 / −1.
+- **No added races:** Demonkin and Celestial are not added (the designer: "no dont add demonkin/celestial").
+- **No dealt culture:** the game deals the race ("Western human"); the cultures inside a race's look are lore and a concept for the art (the designer: "the culture thing is for lore reason / concept reason for images etc. in game its dealt as western human anyways (and others)"). For art this means a human race's set may mix its cultures freely; nothing in the engine says which one a character is.
+
+## Check against gacha rosters (2026-11-16, read-only census)
+
+- NIKKE (160 characters, wiki text): of the 29 with a cue of a people, 27 fit the four; the two others are one Slavic and one Italian-coded character, both inside the looks as written above (Northern takes Slavic, Western takes Mediterranean). Two thirds of the cast is modern sci-fi with no cue of a people at all, and the wiki text never states skin tone, so the Southern share cannot be read from it.
+- Live A Hero (120 characters, from earlier design notes): of 30 with a cue, 27 fit; outside are one Slavic, one cowboy and one luchador.
+- No look outside the four has more than two or three characters, so none calls for a race of its own.
