@@ -106,7 +106,7 @@ function WorkTile({ s, name, lines }: { s: GameState; name: string; lines: WorkL
 // ------------------------------------------------------------ the week at the base (D-0783)
 
 /** The most cards the strip shows (D-0786: "need more"): two rows at the card's width. */
-const STRIP_CAP = 12;
+const STRIP_CAP = 10; // D-0796: two rows at 1366 (the designer: "two")
 /** A scene's kind, most notable first: one unit fitting several shows the first (so the notable cards are never crowded out). */
 const SCENE_KINDS = ['hurt', 'level', 'skill', 'joined', 'quest', 'heal', 'train', 'serve', 'work', 'loan', 'leisure'] as const;
 type SceneKind = typeof SCENE_KINDS[number];
