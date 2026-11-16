@@ -434,11 +434,14 @@ function shareOut(s: GameState, bs: Basket[], have: (g: string) => number): { co
  *  about to be shared out thin before the week runs (E-0039 playtest r5: upgrades took the wood and Hygiene went unwarned).
  *  As consumeNeeds: recipes draw first (last week's draw); `need` is the whole draw, `have` what is left for it. */
 export function needsShort(s: GameState): { good: string; have: number; need: number; recipes?: number }[] {
-  // this week's serving: the need building is up and staffed by someone home (last week's output is not known yet)
+  // this week's serving, as needServing: a Morale building that is up serves with or without a worker (D-0495; E-0351: the warning
+  // had still asked for one and understated the draw); a dread's building is up and staffed by someone home (last week's output
+  // is not known yet)
   const away = new Set(s.phase === 'plan' ? s.quest.plan.squad : []);
   const staffed = (st: GameState, need: string): boolean => {
     const b = st.base.buildings[Object.keys(NEED_OF).find(x => NEED_OF[x] === need)!];
-    return !!b && b.eff > 0 && (!b.jobs.length || b.jobs.some(j => j.workers.some(w => !away.has(w))));
+    if (!b || b.eff <= 0) return false;
+    return !(DREADS as readonly string[]).includes(need) || !b.jobs.length || b.jobs.some(j => j.workers.some(w => !away.has(w)));
   };
   const have = (g: string): number => Math.max(0, (s.stock[g] ?? 0) - (s.base.flows[g]?.drawn ?? 0));
   const { cover, demand } = shareOut(s, baskets(s, staffed), have);
