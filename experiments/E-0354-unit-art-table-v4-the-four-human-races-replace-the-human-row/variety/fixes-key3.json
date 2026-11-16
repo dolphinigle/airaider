@@ -1,0 +1,1540 @@
+[
+ {
+  "id": "westerner-woman/unorthodox-magic",
+  "path": "poses.attack",
+  "new": "a single glowing card flicked out to the right from beside her ear, spinning flat to the far end of the box and bursting there into a tall pillar of violet light, the other cards fanned in her left hand",
+  "why": "same picture as catkin-man/unorthodox-magic: a stream of glowing cards flung out like blades; one dealt card for one foe fits her twist"
+ },
+ {
+  "id": "westerner-woman/unorthodox-magic",
+  "path": "poses.victory",
+  "new": "a small curtsy with one heeled boot slid behind the other, one hand lifting the hem of the tiered skirt, the fanned cards held at her chest in the other, a knowing half-lidded smile",
+  "why": "same picture as catkin-man/unorthodox-magic: one glowing card held up beside the face"
+ },
+ {
+  "id": "easterner-man/unorthodox-magic",
+  "path": "poses.leisure",
+  "new": "sitting on his heels, the bamboo rod of wind chimes leaning against his shoulder, blowing softly on one dandelion clock held up in his hand, the seeds drifting off to the right, a soft listening smile",
+  "why": "painting with a fine brush, the same picture as northerner-woman, dragonkin-man and orc-woman/unorthodox-magic"
+ },
+ {
+  "id": "northerner-woman/unorthodox-magic",
+  "path": "poses.leisure",
+  "new": "standing with one hip out, juggling three tiny painted nesting dolls in an arc at head height, the rest of the nesting dolls in her apron pocket, a sly rosy-cheeked grin",
+  "why": "painting with a fine brush, the same picture as easterner-man, dragonkin-man and orc-woman/unorthodox-magic"
+ },
+ {
+  "id": "southerner-woman/unorthodox-magic",
+  "path": "poses.leisure",
+  "new": "standing with her weight on one hip, the pouch at her hip, sucking the juice from one ripe mango held in both hands, a drip running down her wrist, eyes closed in languid bliss",
+  "why": "decorating her own skin, close to dragonkin-man's horn lacquer and westerner-man's tattooing in the same slot"
+ },
+ {
+  "id": "northerner-woman/unorthodox-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing at ease with her ankles crossed, the nesting dolls in her apron pocket, cracking sunflower seeds from one cupped palm",
+   "a": "one sunflower seed cracked between her teeth",
+   "b": "the shell flicked away, a sly rosy grin"
+  },
+  "why": "sitting with the legs stretched out eating a snack, the same picture as northerner-man/unorthodox-magic"
+ },
+ {
+  "id": "southerner-woman/unorthodox-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground leaning back on both hands, her bare legs stretched out together, the pouch in her lap, her face tipped up to the sun, eyes closed",
+   "a": "eyes closed, basking, a languid smile",
+   "b": "a slow lazy yawn"
+  },
+  "why": "dozing sideways with the legs folded and the cheek resting on something, the same picture as dragonkin-woman/unorthodox-magic"
+ },
+ {
+  "id": "southerner-man/unorthodox-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with his feet apart, the gourd flute tucked in his waist chain and the hemp rope coiled over one shoulder, snipping one length of bright silk held up in his left hand with a pair of tailor's shears",
+   "a": "the tailor's shears open at the edge of the bright silk",
+   "b": "the tailor's shears snapped shut, a strip of bright silk falling, a flirty smile"
+  },
+  "why": "stitching with needle and thread, the same motion as easterner-man and dragonkin-man/unorthodox-magic (same trade)"
+ },
+ {
+  "id": "easterner-man/fae",
+  "path": "poses.splash",
+  "new": "a low delinquent squat on the balls of his booted feet, knees wide, forearms on his knees, the open teal coat pooled behind him, one glowing petal between his teeth, his skin glowing faintly, a flirty wink at the viewer",
+  "why": "a spin with the coat flaring, the same picture as westerner-man and northerner-woman/fae and close to elf-man and wolfkin-woman's turns"
+ },
+ {
+  "id": "easterner-man/fae",
+  "path": "posture",
+  "new": "crouching",
+  "why": "the new splash is a squat"
+ },
+ {
+  "id": "easterner-man/fae",
+  "path": "poses.idle",
+  "new": "standing loose with his weight on one hip, one thumb hooked in the lapel of his open coat, the other hand loose at his side, his skin glowing faintly, a flirty grin to the right",
+  "why": "glowing things swirling over an open hand, the same picture as dragonkin-man, elf-woman and wolfkin-woman/fae"
+ },
+ {
+  "id": "easterner-man/fae",
+  "path": "poses.windup",
+  "new": "feet apart, two fingertips pressed to his lips, his skin glowing brighter, pixie lights swirling up his arm",
+  "why": "matched to the new attack"
+ },
+ {
+  "id": "easterner-man/fae",
+  "path": "poses.attack",
+  "new": "standing on the left, a kiss blown off his fingertips to the right, one glowing pink kiss of light flying out and bursting into a dazzling flash of petals at the far end of the box",
+  "why": "a stream of petals and lights flung out, the same picture as elf-woman, elf-man, wolfkin-woman and southerner-man/fae"
+ },
+ {
+  "id": "easterner-man/fae",
+  "path": "poses.serious",
+  "new": "feet planted apart, the glow on his skin flared hard and white, two fingers touching the glowing kiss mark on his cheek, the flirty grin gone, eyes narrowed to the right",
+  "why": "a ring of petals whirling round him, the same picture as elf-woman, wolfkin-woman and orc-woman/fae"
+ },
+ {
+  "id": "westerner-man/fae",
+  "path": "poses.splash",
+  "new": "a dandy's stance with one boot crossed in front of the other, the hawthorn wand held upright before his chest, his other hand straightening his silver lace cravat, silver moths on his shoulders, a dreamy knowing smile at the viewer",
+  "why": "a turn on the toes with a finger at the lips, the same picture as easterner-man and northerner-woman/fae spins and orc-woman and westerner-woman's finger at the lips"
+ },
+ {
+  "id": "westerner-man/fae",
+  "path": "poses.attack",
+  "new": "standing side-on on the left, the hawthorn wand pointed out to the right at arm's length, one thin silver beam of glamour shooting from its tip to the far end of the box, a few silver moths at his shoulder",
+  "why": "a cloud of silver moths streaming out, the same picture as wolfkin-woman/fae's moths and the petal streams"
+ },
+ {
+  "id": "westerner-man/fae",
+  "path": "poses.leisure",
+  "new": "standing with his ankles crossed, the hawthorn wand tucked in his coat, writing in one small black notebook of secrets with a silver pencil, a sly dreamy smile",
+  "why": "sniffing something with the eyes closed, the same picture as southerner-woman and dragonkin-woman/fae"
+ },
+ {
+  "id": "westerner-man/fae",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on his heels with his back straight, the long coat smoothed over his knees, the hawthorn wand laid across his thighs, nibbling one small honey cake",
+   "a": "a dainty bite of the honey cake",
+   "b": "licking honey off one fingertip, a dreamy smile"
+  },
+  "why": "eating with one knee up, the same picture as orc-man/fae"
+ },
+ {
+  "id": "northerner-woman/fae",
+  "path": "poses.splash",
+  "new": "kneeling on one knee, the milking pail beside her bare foot, one glowing birch leaf cupped to her lips in thanks to the woods, the birch switch in her other hand, a soft warm smile at the viewer",
+  "why": "a twirl on one foot, the same picture as easterner-man and westerner-man/fae spins and the elf-man and wolfkin-woman turns"
+ },
+ {
+  "id": "northerner-woman/fae",
+  "path": "posture",
+  "new": "kneeling",
+  "why": "the new splash kneels"
+ },
+ {
+  "id": "northerner-woman/fae",
+  "path": "poses.attack",
+  "new": "standing barefoot on the left, the birch switch cracked out to the right, one long silver lash of glamour whipping out from its tip to full reach, the milking pail at her hip",
+  "why": "a gust of leaves streaming out, the same picture as elf-man/fae's leaves and the petal streams"
+ },
+ {
+  "id": "westerner-woman/fae",
+  "path": "poses.splash",
+  "new": "standing with her weight on her back foot, the long-handled lantern raised beside her head, peering out sideways from under its gold light, her other hand on her hip, the hood thrown back, a sly sidelong smile at the viewer",
+  "why": "a finger at the lips, the same as orc-woman and westerner-man/fae, and the lantern was held out toward the viewer"
+ },
+ {
+  "id": "northerner-man/fae",
+  "path": "poses.splash",
+  "new": "standing with his weight on one hip, a fan of glowing fae cards spread over the lower half of his face, his sly eyes smiling over it at the viewer, his other hand on his hip, will-o'-wisps swirling round him",
+  "why": "lounging in mid-air on an invisible seat, the same picture as catkin-woman and elf-woman/fae"
+ },
+ {
+  "id": "northerner-man/fae",
+  "path": "posture",
+  "new": "",
+  "why": "the new splash stands"
+ },
+ {
+  "id": "northerner-man/fae",
+  "path": "poses.serious",
+  "new": "feet apart, arms folded across his bare chest with the deck of glowing cards tucked under one arm, one eyebrow raised, the grin gone sharp, eyes on the right",
+  "why": "one small thing held up between two fingers at eye level, the same picture as easterner-woman/fae"
+ },
+ {
+  "id": "northerner-man/fae",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, nicking a tiny mark into the corner of one glowing fae card with his thumbnail, the rest of the deck in his other hand",
+   "a": "the glowing card held up close to his eye, his thumbnail on its corner, the deck in his other hand",
+   "b": "the marked card slipped back into the deck, a sly wink"
+  },
+  "why": "dealing cards off a deck, the same motion as orc-woman and easterner-woman/fae"
+ },
+ {
+  "id": "easterner-woman/fae",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her feet apart, shaking the two glowing goblin dice in one small wooden dice cup",
+   "a": "the small wooden dice cup rattled beside her ear, the goblin dice inside, a cocky grin",
+   "b": "the small wooden dice cup slammed upside down on her open palm, the goblin dice under it, a wink"
+  },
+  "why": "dealing cards off a deck, the same motion as northerner-man and orc-woman/fae; her own dice instead"
+ },
+ {
+  "id": "southerner-man/fae",
+  "path": "poses.windup",
+  "new": "feet apart, the shepherd's crook drawn back upright across his body in both hands, the reed pipe tucked in his armlet, fae lights gathering on its hook",
+  "why": "matched to the new attack"
+ },
+ {
+  "id": "southerner-man/fae",
+  "path": "poses.attack",
+  "new": "standing on the left, the shepherd's crook swept out low to the right at full reach like a reaping hook, glowing fae lights and flowers flaring at its hook, the reed pipe tucked in his armlet",
+  "why": "a swarm of lights and petals streaming out, the same picture as elf-woman, easterner-man and wolfkin-woman/fae"
+ },
+ {
+  "id": "southerner-man/fae",
+  "path": "poses.leisure",
+  "new": "sitting on his heels, the shepherd's crook leaning against his shoulder and the reed pipe tucked in his armlet, trimming one new reed for a pipe with a small knife, a dreamy smile",
+  "why": "weaving a flower crown, the same as wolfkin-man/fae"
+ },
+ {
+  "id": "southerner-man/fae",
+  "path": "poses.work",
+  "new": {
+   "trade": "Nature",
+   "pose": "standing with his feet apart, the shepherd's crook in the crook of his left arm and the reed pipe tucked in his armlet, sowing seed by the handful from one small pouch at his hip",
+   "a": "his right hand dipped into the small pouch at his hip",
+   "b": "his right arm swept out low to the right, seeds scattering from his hand, the small pouch at his hip"
+  },
+  "why": "kneeling to plant a seedling, the same motion as orc-man/fae"
+ },
+ {
+  "id": "southerner-woman/fae",
+  "path": "poses.serious",
+  "new": "feet apart, the silver wine cup raised before her lips, her eyes cold over its rim to the right, green vines coiling up her arm, the warm smile gone",
+  "why": "a ring of vines rising round her, the same picture as elf-woman, wolfkin-woman and orc-woman/fae rings"
+ },
+ {
+  "id": "southerner-woman/fae",
+  "path": "poses.rest",
+  "new": {
+   "pose": "lying curled on her side with her knees drawn up, her head pillowed on one arm, the silver wine cup cradled to her chest",
+   "a": "asleep, a wine-flushed smile",
+   "b": "a soft tipsy hiccup, one eye cracking open"
+  },
+  "why": "legs stretched out and crossed at the ankle humming with the eyes closed, the same picture as dragonkin-woman and orc-woman/fae"
+ },
+ {
+  "id": "westerner-man/holy",
+  "path": "poses.splash",
+  "new": "walking from left to right mid-stride, the round sun shield on his left arm pouring golden light, the sun-headed mace swinging in his right hand, the short cloak swinging, his face turned to the viewer with a soft kind smile",
+  "why": "kneeling on one knee, the same picture as elf-man and elf-woman/holy"
+ },
+ {
+  "id": "westerner-man/holy",
+  "path": "posture",
+  "new": "",
+  "why": "the new splash stands"
+ },
+ {
+  "id": "westerner-woman/holy",
+  "path": "poses.splash",
+  "new": "the golden sun staff planted upright beside her blazing like a small sun, one shoulder leaned into its shaft, ankles crossed, one hand cupped at her cheek as if whispering something scandalous, a gentle knowing smile at the viewer",
+  "why": "a blazing light source held out at arm's length, the same picture as northerner-man/holy"
+ },
+ {
+  "id": "westerner-woman/holy",
+  "path": "poses.idle",
+  "new": "standing with her weight on one hip, the golden sun staff tucked in the crook of her right arm and leaning against her shoulder, her left hand twirling a lock of hair, a gentle smile to the right",
+  "why": "the staff upright at the side with its glowing head by the face, the same picture as southerner-woman, wolfkin-woman and catkin-man/holy"
+ },
+ {
+  "id": "southerner-woman/holy",
+  "path": "poses.idle",
+  "new": "standing with her feet together, the lotus staff slung across her back with its blazing lotus over her right shoulder, both hands resting on her gold girdle, a gentle sincere smile to the right",
+  "why": "the staff upright at the side with its glowing head by the face, the same picture as westerner-woman, wolfkin-woman and catkin-man/holy"
+ },
+ {
+  "id": "westerner-woman/holy",
+  "path": "poses.windup",
+  "new": "feet set apart, the sun staff upright in her left hand, two fingertips of her right hand pressed to her lips, a golden glow gathering at them",
+  "why": "matched to the new attack"
+ },
+ {
+  "id": "westerner-woman/holy",
+  "path": "poses.attack",
+  "new": "standing on the left, the sun staff upright in her left hand, a kiss blown off her right fingertips, one glowing golden heart of sunlight flying out to the right and bursting in searing light at the far end",
+  "why": "a broad beam of sunlight poured from the staff, the same picture as catkin-man, southerner-woman and easterner-woman/holy"
+ },
+ {
+  "id": "southerner-woman/holy",
+  "path": "poses.attack",
+  "new": "the butt of the lotus staff struck down on the left, glowing golden lotus flowers blooming up one after another along the ground to the right, the last one bursting open in a flare of light inside the box",
+  "why": "a broad beam of light poured from the staff, the same picture as catkin-man, westerner-woman and easterner-woman/holy"
+ },
+ {
+  "id": "northerner-woman/holy",
+  "path": "poses.attack",
+  "new": "the warhammer brought down hard on the ground ahead of her, glowing grey standing stones bursting up one after another to the right, the tallest at the far end of the box, the small round shield tucked in",
+  "why": "a stepping level swing with light bursting at its end, the same picture as dragonkin-woman/holy; the cairn stones are her twist"
+ },
+ {
+  "id": "northerner-man/holy",
+  "path": "poses.windup",
+  "new": "feet apart, the war lantern lifted beside his head in his left fist with its shutters opening, the flanged mace held low at his side",
+  "why": "matched to the new attack"
+ },
+ {
+  "id": "northerner-man/holy",
+  "path": "poses.attack",
+  "new": "standing on the left, the war lantern raised high above his head in his left fist, its white light slamming down in one slanting shaft onto the far right of the box, the flanged mace low at his side",
+  "why": "a flare of light thrust out level from the held source, the same picture as orc-woman/holy's tome and the beams"
+ },
+ {
+  "id": "northerner-man/holy",
+  "path": "poses.serious",
+  "new": "feet planted wide, the war lantern held up at head height in his left fist, the flanged mace head-down by his right boot, squinting hard into the dark to the right, the jaw set",
+  "why": "a light source held out at arm's length, the same picture as easterner-woman/holy's mirror"
+ },
+ {
+  "id": "northerner-woman/holy",
+  "path": "poses.serious",
+  "new": "feet braced apart, the small round shield raised to her eyes, only her hard eyes showing above its rim, the warhammer's glowing head resting on the rim",
+  "why": "the shield up and the weapon raised beside the head, the same picture as westerner-man and wolfkin-man/holy"
+ },
+ {
+  "id": "westerner-man/holy",
+  "path": "poses.serious",
+  "new": "feet planted, the sun-headed mace planted head-down on the ground before him with both big hands stacked on its handle, the sun shield slung on his back, the kind face set firm, eyes on the right",
+  "why": "the shield up and the weapon raised beside the head, the same picture as northerner-woman and wolfkin-man/holy"
+ },
+ {
+  "id": "southerner-man/holy",
+  "path": "poses.serious",
+  "new": "feet planted apart, arms folded across his broad chest, the brass ewer hanging from one hand by its handle, a stern fatherly glare to the right",
+  "why": "a vessel held up before the chest with light rising off it, the same picture as easterner-man/holy's pot"
+ },
+ {
+  "id": "southerner-woman/holy",
+  "path": "poses.serious",
+  "new": "feet apart, the lotus staff held at an angle across her body in both hands like a barrier, its blazing lotus by her shoulder, her gentle face set in quiet resolve to the right",
+  "why": "the staff planted before her in both hands, the same picture as catkin-woman and catkin-man/holy"
+ },
+ {
+  "id": "southerner-man/holy",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the brass ewer hooked at his belt, pouring mint tea from one small teapot raised to shoulder height in a long stream into one small glass held at his waist, a warm smile",
+  "why": "a small bird fed from the fingertip, the same picture as easterner-woman/holy"
+ },
+ {
+  "id": "easterner-woman/holy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "lying curled on one side with her knees drawn up, the bronze mirror hugged to her chest, asleep",
+   "a": "asleep, a peaceful face",
+   "b": "a small sigh, curling a little tighter round the mirror"
+  },
+  "why": "sitting with one knee up and the forearm across it, the same picture as wolfkin-woman, orc-man, northerner-man and southerner-man/holy"
+ },
+ {
+  "id": "southerner-man/holy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his legs stretched out wide in front of him, leaning back on one hand, the brass ewer in the crook of his other arm, wringing out his wet beard",
+   "a": "squeezing water out of his beard, the ewer in his arm",
+   "b": "a contented sigh, the beard dripping, the ewer in his arm"
+  },
+  "why": "one knee up, the same posture as wolfkin-woman, orc-man, northerner-man and catkin-woman/holy; the beard joke stays"
+ },
+ {
+  "id": "northerner-man/holy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with his feet apart, the war lantern hanging from his wrist and the flanged mace at his belt, grinding herbs in one small stone mortar held in the crook of his arm with a pestle",
+   "a": "the pestle pressed down into the small stone mortar",
+   "b": "the pestle turned in the small stone mortar, crushed green herbs at its rim"
+  },
+  "why": "winding a bandage into a roll, the same motion as easterner-woman/holy"
+ },
+ {
+  "id": "southerner-man/holy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with his feet apart, refilling one waterskin for the wounded from the brass ewer",
+   "a": "the brass ewer tipped, glowing water pouring into the neck of one waterskin held in his other hand",
+   "b": "the waterskin stoppered and held out to the right, the brass ewer at his hip, a warm smile"
+  },
+  "why": "pouring water onto a bandage, the same motion as orc-woman/holy; the waterskins are his twist"
+ },
+ {
+  "id": "westerner-man/holy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with his feet apart, the sun shield slung on his back and the mace on his belt, tearing one linen sheet into bandage strips between his big hands",
+   "a": "the linen sheet gripped in both fists, a split started at its edge",
+   "b": "one long strip torn off, the rest of the linen sheet in his other hand, a soft smile"
+  },
+  "why": "filling a dose cup, the same motion as easterner-man and southerner-woman/holy"
+ },
+ {
+  "id": "southerner-woman/holy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with her feet together, the lotus staff in the crook of her arm, wrapping one remedy of dried herbs in a small square of linen",
+   "a": "dried herbs tipped onto the small linen square on her palm",
+   "b": "the small linen packet tied shut with string, a careful look"
+  },
+  "why": "filling a dose cup, the same motion as easterner-man and westerner-man/holy"
+ },
+ {
+  "id": "elf-man/spirit-nature",
+  "path": "poses.splash",
+  "new": "bare feet planted wide apart, holding the snarling knee-high glowing spirit badger up by its scruff at arm's length out to his side, the root staff upright in his other hand, laughing sleepily at the viewer",
+  "why": "leaning lazily on the planted staff, the same picture as dragonkin-man/spirit-nature (both bulge-redo splashes; this keeps the legs apart and the front clear)"
+ },
+ {
+  "id": "easterner-man/spirit-nature",
+  "path": "poses.idle",
+  "new": "feet apart, the bamboo staff slung across his back, his left thumb hooked in the vermilion sash, his right hand loose, the knee-high white spirit fox a step behind his right heel, a cool look to the right",
+  "why": "staff upright in hand with the spirit sitting at the boot, the same picture as catkin-man, dragonkin-woman, elf-woman and wolfkin-man/spirit-nature"
+ },
+ {
+  "id": "northerner-woman/spirit-nature",
+  "path": "poses.idle",
+  "new": "standing with her feet together, the bone-hung staff in the crook of her left arm, both palms pressed together at her chest, the knee-high glowing fox spirit circling her boots, a serene faraway look to the right",
+  "why": "staff upright in hand with the spirit sitting at the boot, the same picture as catkin-man, dragonkin-woman, elf-woman and wolfkin-man/spirit-nature"
+ },
+ {
+  "id": "westerner-man/spirit-nature",
+  "path": "poses.idle",
+  "new": "feet apart, leaning a little on the yew staff planted at his right side, his left hand on his hip, the knee-high glowing spirit hare sitting a step away with its back to him, a sour look to the right",
+  "why": "staff upright in hand with the spirit sitting at the boot, the same picture as catkin-man, dragonkin-woman, elf-woman and wolfkin-man/spirit-nature"
+ },
+ {
+  "id": "northerner-woman/spirit-nature",
+  "path": "poses.windup",
+  "new": "feet apart, the bone-hung staff shaken upright toward the right, its bones rattling, the knee-high fox spirit crouched at her boots with its haunches raised to pounce",
+  "why": "matched to the new attack"
+ },
+ {
+  "id": "northerner-woman/spirit-nature",
+  "path": "poses.attack",
+  "new": "standing on the left, the bone-hung staff shaken toward the right, the glowing arctic fox spirit leaping in a high arc and diving nose-first into the ground at the far end of the box in a burst of ice shards",
+  "why": "the staff thrust as a canine spirit leaps straight ahead, the same picture as easterner-man's fox, orc-man's wolf and catkin-man's lion/spirit-nature; the arctic fox's snow-dive instead"
+ },
+ {
+  "id": "northerner-man/spirit-nature",
+  "path": "poses.serious",
+  "new": "feet planted wide, the raven-skull staff gripped upright in his left fist, one spirit raven on each shoulder with its wings spread wide behind his head like a dark crown, a fierce bared-teeth glare to the right",
+  "why": "eyes glowing in a trance with the staff upright before him, the same picture as orc-woman/spirit-nature"
+ },
+ {
+  "id": "easterner-man/spirit-nature",
+  "path": "poses.serious",
+  "new": "feet planted, arms folded, the bamboo staff leaning in the crook of his arm, not looking down as the white spirit fox's tail flares with blue foxfire beside his boots, the cool eyes narrowed to the right",
+  "why": "staff upright with the spirit bristling at the feet, the same picture as catkin-man, catkin-woman, elf-man, wolfkin-man and dragonkin-woman/spirit-nature"
+ },
+ {
+  "id": "westerner-man/spirit-nature",
+  "path": "poses.serious",
+  "new": "feet apart, the yew staff held at an angle across his body in both hands in a quarterstaff guard, the spirit hare crouched ready behind his heels, a sour hard stare to the right",
+  "why": "staff upright with the spirit bristling at the feet, the same picture as catkin-man, catkin-woman, elf-man, wolfkin-man and dragonkin-woman/spirit-nature"
+ },
+ {
+  "id": "northerner-woman/spirit-nature",
+  "path": "poses.serious",
+  "new": "feet planted, the bone-hung staff in her right hand, her left palm held flat over the bristling fox spirit at her boots, her eyes open at last and glowing pale, a still hard stare to the right",
+  "why": "staff upright before the face with the spirit bristling at the feet, the same picture as westerner-woman, catkin-woman and the cluster of staff-and-spirit guards/spirit-nature"
+ },
+ {
+  "id": "westerner-woman/spirit-nature",
+  "path": "poses.serious",
+  "new": "feet planted, half-hidden behind the hip-high swan spirit as it raises its wings in front of her, the hazel staff held upright behind it, only her eyes showing over the wings, hard and steady to the right",
+  "why": "staff planted before her in both hands with the spirit low at her feet, the same picture as catkin-woman/spirit-nature"
+ },
+ {
+  "id": "northerner-woman/spirit-nature",
+  "path": "poses.victory",
+  "new": "standing with her feet together, the bone-hung staff in the crook of her arm, two fingers raised in a blessing at face height, eyes closed, a serene smile, the knee-high fox spirit sitting up proud at her boots",
+  "why": "patting the spirit's head, the same picture as southerner-man and catkin-man/spirit-nature"
+ },
+ {
+  "id": "southerner-man/spirit-nature",
+  "path": "poses.leisure",
+  "new": "standing with his bare feet apart, the fishing spear leaning upright against his shoulder, blowing a long note on one conch shell held to his lips in both hands, the spirit turtle bobbing at his hip",
+  "why": "crouched on the heels feeding the spirit, the same picture as elf-man, orc-man, dragonkin-woman and elf-woman/spirit-nature"
+ },
+ {
+  "id": "southerner-woman/spirit-nature",
+  "path": "poses.leisure",
+  "new": "standing with her ankles crossed, the feathered staff leaning upright against her side, holding one stolen gold ring up to the light between two fingers, admiring it, the glowing hornbill on her forearm looking smug",
+  "why": "looking down at a handful of small things in the palm, the same picture as westerner-man/spirit-nature's coins"
+ },
+ {
+  "id": "easterner-woman/spirit-nature",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs folded to one side, the sakaki branch across her lap, the snow-monkey spirit curled asleep on top of her head",
+   "a": "eyes closed, breathing slow, the monkey asleep on her head",
+   "b": "the monkey patting her forehead, one wary eye opened"
+  },
+  "why": "kneeling on the heels with the branch across the thighs and the spirit asleep by the knees, the same picture as northerner-woman and catkin-woman/spirit-nature"
+ },
+ {
+  "id": "northerner-woman/spirit-nature",
+  "path": "poses.rest",
+  "new": {
+   "pose": "lying curled on one side with her knees drawn up, the bone-hung staff laid along her back, the small fox spirit curled against her belly",
+   "a": "eyes closed, the fox spirit asleep",
+   "b": "a loud stomach growl, one eye opening, the fox spirit's ears pricking"
+  },
+  "why": "kneeling on the heels with the staff across the thighs and the spirit in the lap, the same picture as easterner-woman and catkin-woman/spirit-nature; the stomach growl stays"
+ },
+ {
+  "id": "westerner-man/spirit-nature",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground hunched with his knees up and his arms folded on them, the yew staff leaning against his shoulder, the spirit hare sitting with its back to him by his boots",
+   "a": "a sour glower at the spirit hare's back",
+   "b": "a heavy sigh, his chin sunk on his arms"
+  },
+  "why": "legs out crossed at the ankle dozing with the spirit beside him, the same picture as southerner-man/spirit-nature"
+ },
+ {
+  "id": "westerner-man/spirit-nature",
+  "path": "poses.work",
+  "new": {
+   "trade": "Nature",
+   "pose": "standing with his feet apart, the yew staff leaning against his shoulder, pruning one young potted apple tree at his knee with a small hooked knife, the spirit hare at his heel",
+   "a": "the small hooked knife set at a twig of the potted apple tree",
+   "b": "the twig cut and falling from the potted apple tree, the spirit hare sniffing it"
+  },
+  "why": "watering seedlings at the boots, the same motion as easterner-man/spirit-nature"
+ },
+ {
+  "id": "northerner-woman/spirit-nature",
+  "path": "poses.work",
+  "new": {
+   "trade": "Nature",
+   "pose": "standing with her feet apart, the bone-hung staff leaning upright against her shoulder, the knee-high fox spirit at her boots, harvesting one big cabbage at her feet with a short knife",
+   "a": "bent forward, the short knife at the stem of the big cabbage at her feet",
+   "b": "straightened up, the big cabbage held up in both hands, a hungry serene smile"
+  },
+  "why": "sowing seed in a low sweep, the same motion as orc-woman/spirit-nature"
+ },
+ {
+  "id": "northerner-man/faith",
+  "path": "poses.splash",
+  "new": "feet planted wide, the long-hafted war hammer swung up overhead in both fists, the iron-bound songbook hanging open on its chain from his belt with glowing pages, his mouth open in a fervent battle hymn, eyes on the viewer",
+  "why": "kneeling on one knee with the weapon planted under one fist and the hymnbook open in the other hand, the same picture as wolfkin-man/faith"
+ },
+ {
+  "id": "northerner-man/faith",
+  "path": "posture",
+  "new": "",
+  "why": "the new splash stands"
+ },
+ {
+  "id": "westerner-man/faith",
+  "path": "poses.splash",
+  "new": "feet apart, his broad back hunched round the bronze oil lamp cupped in both hands, shielding its flame from a gust that whips his toga's loose end sideways, the staff under his arm, an earnest anxious look at the viewer",
+  "why": "walking across the panel, the same body shape as elf-man/faith's walk"
+ },
+ {
+  "id": "westerner-woman/faith",
+  "path": "poses.splash",
+  "new": "heels together and back rigid, the silver-bound ledger open on one forearm, a quill raised to strike out a name, the small chained brazier hanging from that wrist trailing warding smoke, a severe stare over the ledger at the viewer",
+  "why": "an object held out open toward the viewer, the same picture as dragonkin-man/faith's reliquary"
+ },
+ {
+  "id": "westerner-man/faith",
+  "path": "poses.idle",
+  "new": "feet apart, the short bronze-bound staff slung through his belt, the bronze oil lamp held at his hip in his right hand, his left hand cupped round its flame against the wind, an earnest look to the right",
+  "why": "staff upright in one hand and the holy object at the chest in the other, the same picture as dragonkin-man/faith, and the lamp at the chest like elf-woman's"
+ },
+ {
+  "id": "northerner-man/faith",
+  "path": "poses.windup",
+  "new": "feet braced wide, the war hammer held head-down before his boots in both fists ready to sweep up, the songbook swinging open on its chain with glowing pages, his mouth opening to sing",
+  "why": "matched to the new attack"
+ },
+ {
+  "id": "northerner-man/faith",
+  "path": "poses.attack",
+  "new": "a rising swing of the long-hafted war hammer from his boots up to the right, its head at full reach at head height, a fan of golden light thrown up in its wake, the songbook swinging on its chain, singing",
+  "why": "a level sweep at full reach, the same picture as elf-man, dragonkin-man and wolfkin-woman/faith"
+ },
+ {
+  "id": "westerner-woman/faith",
+  "path": "poses.windup",
+  "new": "feet set apart, the silver-bound ledger held open before her chest in her left hand, her right hand drawn back across it, the chained brazier hanging from her right wrist, eyes narrowed",
+  "why": "matched to the new attack"
+ },
+ {
+  "id": "westerner-woman/faith",
+  "path": "poses.attack",
+  "new": "standing on the left, the silver-bound ledger thrust open to the right, a chain of glowing silver letters lashing out of it like a manacle and snapping shut at the far end of the box, the brazier at her wrist",
+  "why": "a smoking vessel swung out level on its chain, the same picture as dragonkin-woman/faith's censer"
+ },
+ {
+  "id": "easterner-man/faith",
+  "path": "poses.windup",
+  "new": "feet apart, the lacquered box held open against his chest in both hands, its name tablets glowing gold and lifting from their rows",
+  "why": "matched to the new attack"
+ },
+ {
+  "id": "easterner-man/faith",
+  "path": "poses.attack",
+  "new": "standing on the left, the lacquered box held open toward the right, glowing golden name tablets flying out of it one after another and landing upright in a line to the far end of the box like a fence",
+  "why": "a wave of glowing characters flung to the right, the same picture as catkin-man/faith's ribbon of script"
+ },
+ {
+  "id": "easterner-man/faith",
+  "path": "poses.serious",
+  "new": "feet planted wide, the lacquered box tucked under his left arm, his right hand raised palm-out at shoulder height toward the right, the calm fatherly face gone stern",
+  "why": "a holy vessel held up before the chest in both hands, the same picture as westerner-man, westerner-woman and catkin-man/faith"
+ },
+ {
+  "id": "westerner-man/faith",
+  "path": "poses.serious",
+  "new": "feet apart in a fencing guard, the short bronze-bound staff pointed to the right like a sword, the bronze lamp held back at his hip with its flame streaming tall and white, a solemn steady stare to the right",
+  "why": "a holy vessel held up before the chest in both hands, the same picture as easterner-man, westerner-woman and catkin-man/faith"
+ },
+ {
+  "id": "westerner-woman/faith",
+  "path": "poses.serious",
+  "new": "feet planted apart, the ledger open on her left forearm, one finger pressed hard on a name, the chained brazier hanging and smoking from her wrist, the cold grey eyes lifting slowly to the right",
+  "why": "a holy vessel held up before the chest, the same picture as easterner-man, westerner-man and catkin-man/faith"
+ },
+ {
+  "id": "southerner-woman/faith",
+  "path": "poses.serious",
+  "new": "boots planted wide, the lantern pole thrust out at an angle before her in both hands with the brass lantern blazing at head height ahead of her, the cloak blown back, an unbreakable stare to the right",
+  "why": "a pole planted before her in both hands, the same picture as orc-man/faith"
+ },
+ {
+  "id": "westerner-man/faith",
+  "path": "poses.victory",
+  "new": "a small bounce on the toes of his sandals, one fist pumped at chest height, the bronze lamp held safe and level in his other hand, the staff in the crook of that arm, a huge relieved grin",
+  "why": "peering into the held flame with a relieved smile, the same picture as elf-woman/faith"
+ },
+ {
+  "id": "easterner-woman/faith",
+  "path": "poses.leisure",
+  "new": "standing with her sandals together, the strings of paper cranes hanging from her obi, playing one wooden kendama, its ball in mid-air above the cup, an earnest frown of focus",
+  "why": "writing on a strip or plaque with a brush, the same picture as catkin-woman/faith"
+ },
+ {
+  "id": "westerner-woman/faith",
+  "path": "poses.leisure",
+  "new": "standing with her heels together, the ledger under her arm, feeding one confiscated pamphlet page by page into the small chained brazier hanging from her wrist, a thin satisfied mouth",
+  "why": "reading a naughty book hidden inside a holy book, the same picture as dragonkin-woman/faith"
+ },
+ {
+  "id": "easterner-man/faith",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his legs stretched out and crossed at the ankle, leaning back on one hand, the lacquered box beside his hip, smoking one long thin pipe",
+   "a": "a slow draw on the long pipe",
+   "b": "a thin stream of smoke breathed out, eyes closed"
+  },
+  "why": "kneeling on the heels sipping from a bowl, the same picture as catkin-woman/faith"
+ },
+ {
+  "id": "easterner-woman/faith",
+  "path": "poses.rest",
+  "new": {
+   "pose": "lying curled on one side with her knees drawn up, the string of paper cranes held in her arms, one half-folded paper crane in her fingers",
+   "a": "asleep, the half-folded crane in her fingers",
+   "b": "mumbling a count in her sleep, a tiny smile"
+  },
+  "why": "kneeling and nodding off, the same picture as elf-woman/faith"
+ },
+ {
+  "id": "westerner-woman/faith",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs folded to one side and her back rigid, the ledger and the brazier beside her hip, pinching the bridge of her nose",
+   "a": "pinching the bridge of her nose, the eyes shut",
+   "b": "a long tired sigh, the hand dropped to her lap"
+  },
+  "why": "one knee up with the arm on it, the same posture as dragonkin-woman and southerner-woman/faith"
+ },
+ {
+  "id": "westerner-man/faith",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet together, the staff leaning against his shoulder, the bronze lamp at his feet, dusting one small bronze relic figure held on his palm with a feather duster",
+   "a": "the feather duster flicking over the small bronze relic figure on his palm",
+   "b": "the small bronze relic figure held up to the light, gleaming, an earnest proud grin"
+  },
+  "why": "writing in a book held on the forearm, the same motion as northerner-man and southerner-woman/faith"
+ },
+ {
+  "id": "northerner-man/faith",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his feet apart, the war hammer leaning upright against his side and the songbook on its chain at his hip, tying a paper label onto one broken old sword hilt of his order held in his hand",
+   "a": "the paper label looped round the broken sword hilt",
+   "b": "the label tied, the broken sword hilt held up, a solemn look"
+  },
+  "why": "writing in a book held on the forearm, the same motion as westerner-man and southerner-woman/faith"
+ },
+ {
+  "id": "northerner-man/draconic",
+  "path": "poses.idle",
+  "new": "feet apart, the broad sword slung on his back, his right hand gripping its hilt above his left shoulder, his left fist thumping his scarred chest where the small green dragon spirit pokes out, a defiant grin right",
+  "why": "the sword held point-down at the right side, the same carry as southerner-man, southerner-woman, dragonkin-man and orc-man/draconic"
+ },
+ {
+  "id": "southerner-man/draconic",
+  "path": "poses.idle",
+  "new": "feet apart, his right hand resting on the head of the sand wyrm reared up at his right hip, the curved sword hanging point-down from his left hand, a cruel smile to the right",
+  "why": "the sword held point-down at the right side, the same carry as northerner-man, southerner-woman, dragonkin-man and orc-man/draconic"
+ },
+ {
+  "id": "southerner-woman/draconic",
+  "path": "poses.idle",
+  "new": "boots apart, the dragon-bone blade held angled down across her thighs in her right hand, her left hand gripping the edge of the tattered cloak, the pale ghost-dragon crouched low at her boots, a hard look to the right",
+  "why": "the sword held point-down at the right side, the same carry as northerner-man, southerner-man, dragonkin-man and orc-man/draconic"
+ },
+ {
+  "id": "westerner-man/draconic",
+  "path": "poses.windup",
+  "new": "feet apart, the longsword held point-down at his side, two fingers of his free hand raised beside his cheek, the green dragon spirit coiling up off his chest with its jaws opening",
+  "why": "matched to the new attack"
+ },
+ {
+  "id": "westerner-man/draconic",
+  "path": "poses.attack",
+  "new": "standing side-on on the left, chin raised, a lazy flick of two fingers to the right, the green dragon spirit uncoiling off his arm and breathing a long jet of green fire to the far end, the longsword point-down",
+  "why": "a lunging sword thrust with the spirit dragon shooting along the blade, the same picture as elf-man and dragonkin-man/draconic"
+ },
+ {
+  "id": "southerner-man/draconic",
+  "path": "poses.windup",
+  "new": "feet apart, the curved sword raised point-down beside his shoulder ready to stab the ground, the sand wyrm sinking into the sand at his feet",
+  "why": "matched to the new attack"
+ },
+ {
+  "id": "southerner-man/draconic",
+  "path": "poses.attack",
+  "new": "standing on the left, the curved sword stabbed point-down into the ground before his feet, the sand wyrm bursting up out of the ground at the far right end of the box in a fountain of sand, jaws wide",
+  "why": "a sweeping slash with the companion lunging beside the blade, the same picture as orc-man and southerner-woman/draconic; the ambush from under the sand is his twist"
+ },
+ {
+  "id": "southerner-woman/draconic",
+  "path": "poses.attack",
+  "new": "a hard overhand chop down to the right with the dragon-bone blade from a lunging stride, the pale ghost-dragon's skull-like head snapping down from above onto the far end of the box in a cold blue mist",
+  "why": "a level slash with the dragon spirit bursting along the blade, the same picture as northerner-woman/draconic"
+ },
+ {
+  "id": "westerner-man/draconic",
+  "path": "poses.serious",
+  "new": "feet apart, one gloved hand raised palm-out at shoulder height toward the right, the longsword point-down in the other, the green dragon spirit coiling up his arm toward the raised hand, a cold contemptuous stare",
+  "why": "the sword planted before him in both hands, the same picture as dragonkin-man/draconic"
+ },
+ {
+  "id": "southerner-woman/draconic",
+  "path": "poses.serious",
+  "new": "boots set wide in a low guard, the dragon-bone blade held low and angled forward, the pale ghost-dragon's ragged wings spread wide behind her, the narrow eyes fixed to the right",
+  "why": "the blade held upright before the face, the same picture as northerner-woman/draconic"
+ },
+ {
+  "id": "westerner-woman/draconic",
+  "path": "poses.serious",
+  "new": "feet planted wide, the draco standard held upright in her left fist with its bronze dragon head smoking above her shoulder, the short sword drawn and held across her chest in her right, the dark eyes level to the right",
+  "why": "the pole planted before her in both fists, the same picture as dragonkin-man's stacked hands and catkin-woman's planted pole/draconic"
+ },
+ {
+  "id": "easterner-woman/draconic",
+  "path": "poses.victory",
+  "new": "standing with her heels together and her chin high, one hand held out palm-down as if for a kiss, the pearl orb balanced on her other palm, the jade serpent bowing its head on her arm, a haughty regal smile",
+  "why": "a haughty 'ohoho' laugh, the same picture as orc-woman/draconic's laugh behind the fan"
+ },
+ {
+  "id": "southerner-woman/draconic",
+  "path": "poses.victory",
+  "new": "standing with her boots apart, the dragon-bone blade resting point-down by her boot, wiping her brow with the back of her wrist, the pale ghost-dragon sulking at her heel, a wry tired half-smile",
+  "why": "a gold coin flicked off the thumb, the same picture as wolfkin-woman/draconic"
+ },
+ {
+  "id": "westerner-man/draconic",
+  "path": "poses.victory",
+  "new": "standing with his feet together, sliding the longsword home into its sheath at his hip, eyes closed, chin raised, the green dragon spirit sinking back into the tattoo on his chest",
+  "why": "stroking the dragon spirit on his forearm, the same picture as easterner-man/draconic"
+ },
+ {
+  "id": "westerner-woman/draconic",
+  "path": "poses.victory",
+  "new": "standing with her feet apart, the draco standard planted upright beside her with its red cloth tail streaming, one fist pressed over her heart, the short sword at her hip, a steady look",
+  "why": "a blade held upright before the face in salute, the same picture as northerner-woman/draconic"
+ },
+ {
+  "id": "northerner-man/draconic",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the broad sword leaning upright against his shoulder, one drinking horn of mead raised in a toast to the small green dragon spirit peeking out of his chest, a big grin",
+  "why": "feeding the dragon spirit a treat, the same picture as easterner-man and westerner-man/draconic"
+ },
+ {
+  "id": "westerner-man/draconic",
+  "path": "poses.leisure",
+  "new": "standing with his ankles crossed, the longsword sheathed at his hip, holding one unopened letter from his elder brother at arm's length between two fingers, about to drop it, a bored smile, the dragon spirit on his arm",
+  "why": "feeding the dragon spirit a treat, the same picture as easterner-man and northerner-man/draconic"
+ },
+ {
+  "id": "northerner-man/draconic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting cross-legged on the ground, the broad sword leaning against his shoulder, the small green dragon spirit curled asleep on his chest",
+   "a": "both of them dozing",
+   "b": "the dragon spirit snoring a puff of green smoke, his nose wrinkling"
+  },
+  "why": "one knee up with the arm draped over it and a spirit dozing on him, the same picture as orc-man/draconic"
+ },
+ {
+  "id": "westerner-man/draconic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting sideways on the ground with his legs folded, the longsword upright against his shoulder, the green dragon spirit coiled round his shoulders, filing his nails with a small file",
+   "a": "filing one nail, a bored look",
+   "b": "blowing on his nails, one cool eye on the dragon spirit"
+  },
+  "why": "the small green dragon spirit asleep on his bare chest, the same gag as northerner-man/draconic"
+ },
+ {
+  "id": "northerner-woman/draconic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her knees drawn up and her arms round them, the sabre leaning upright against her shoulder, whispering a bedtime story to it",
+   "a": "whispering to the sabre, eyes half-closed",
+   "b": "dozing off mid-word, her cheek on her knees, the dragon spirit flickering low on the blade"
+  },
+  "why": "kneeling on one knee by the planted blade, the same picture as westerner-woman/draconic's vigil"
+ },
+ {
+  "id": "northerner-woman/draconic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with her feet apart over a small anvil at knee height, the sabre at her sword belt, beating one red-hot cavalry horseshoe held in tongs with a hammer",
+   "a": "the hammer drawn up to chest height, the red-hot horseshoe in the tongs on the small anvil",
+   "b": "the hammer struck down on the horseshoe on the small anvil, sparks flying"
+  },
+  "why": "drawing an edge along a whetstone, the same motion as westerner-woman/draconic"
+ },
+ {
+  "id": "southerner-woman/draconic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Intimidation",
+   "pose": "standing with her boots apart, slapping the flat of the drawn dragon-bone blade into her open palm, the pale ghost-dragon looming close behind her, a hard stare",
+   "a": "the dragon-bone blade lifted, its flat above her open palm, the ghost-dragon looming behind her",
+   "b": "the flat slapped down into her palm, the ghost-dragon baring its teeth behind her"
+  },
+  "why": "rattling metal in the fists, the same motion as southerner-man/draconic's keys"
+ },
+ {
+  "id": "westerner-man/draconic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with his feet together, the longsword sheathed at his hip, the green dragon spirit coiled on his arm, ringing one small silver hand bell to summon the guild masters, chin raised",
+   "a": "the small silver hand bell lifted at chest height",
+   "b": "the silver bell rung with a flick of the wrist, the dragon spirit lifting its head"
+  },
+  "why": "pressing a seal into a document, the same motion as dragonkin-man/draconic"
+ },
+ {
+  "id": "dragonkin-man/animal-companion",
+  "path": "poses.splash",
+  "new": "boots planted wide, arms folded across his bare scaled chest, the hawk-sized rust-orange wyvern perched on top of his head with its wings spread wide, a dominant smirk at the viewer",
+  "why": "an arm flung out to the side with the bird landing on it, wings spread, the same picture as wolfkin-woman/animal-companion (bulge-redo splash: the legs stay apart and the front clear)"
+ },
+ {
+  "id": "northerner-man/animal-companion",
+  "path": "poses.splash",
+  "new": "crouched low on the balls of his fur boots with one hand on the ground, the knee-high grey lynx crouched beside him in the same stalking pose, both creeping toward the right, his flat watchful eyes on the viewer",
+  "why": "standing with arms folded and the companion sitting at the boots, both giving the viewer the same stare, the same picture as westerner-man and catkin-man/animal-companion"
+ },
+ {
+  "id": "northerner-man/animal-companion",
+  "path": "posture",
+  "new": "crouching",
+  "why": "the new splash crouches"
+ },
+ {
+  "id": "westerner-man/animal-companion",
+  "path": "poses.splash",
+  "new": "standing at attention with his heels together, one fist pressed over his heart in an oath, the big brown war-hound sitting at his boot with its head turned up to him, his steady eyes on the viewer",
+  "why": "the merc and the companion giving the viewer the same stare, the same picture as northerner-man and catkin-man/animal-companion"
+ },
+ {
+  "id": "southerner-woman/animal-companion",
+  "path": "poses.splash",
+  "new": "sitting sideways on the back of the waist-high cheetah as it stands, her legs together to one side, one hand holding its jewelled leash, the other hand on its spotted neck, chin raised, a spoiled delighted smile at the viewer",
+  "why": "the companion rearing up against her, the same picture as catkin-woman and westerner-woman/animal-companion; riding the cheetah is her twist"
+ },
+ {
+  "id": "southerner-woman/animal-companion",
+  "path": "posture",
+  "new": "sitting",
+  "why": "the new splash sits"
+ },
+ {
+  "id": "easterner-man/animal-companion",
+  "path": "poses.splash",
+  "new": "standing with his feet apart, holding one big rice ball up at head height in one hand, the thigh-high white Jindo dog leaping up beside him for it, the walking stick in his other hand, laughing at the viewer",
+  "why": "a low hug round the companion's neck, the same picture as orc-woman/animal-companion"
+ },
+ {
+  "id": "easterner-man/animal-companion",
+  "path": "posture",
+  "new": "",
+  "why": "the new splash stands"
+ },
+ {
+  "id": "easterner-woman/animal-companion",
+  "path": "poses.splash",
+  "new": "kneeling on one knee, the short hunting bow drawn and aimed up at a steep angle, the big eagle-owl perched on her gloved left shoulder with its wings half-raised, a cocky grin at the viewer",
+  "why": "a bird flung off or landing on an outstretched arm, the same picture as wolfkin-woman/animal-companion"
+ },
+ {
+  "id": "easterner-woman/animal-companion",
+  "path": "posture",
+  "new": "kneeling",
+  "why": "the new splash kneels"
+ },
+ {
+  "id": "easterner-woman/animal-companion",
+  "path": "poses.idle",
+  "new": "standing with her feet apart, the big eagle-owl perched on her gloved left shoulder, the short hunting bow held upright in her right hand, a cocky grin to the right",
+  "why": "a bird perched on the forearm at chest height, the same picture as elf-man and wolfkin-woman/animal-companion"
+ },
+ {
+  "id": "northerner-woman/animal-companion",
+  "path": "poses.idle",
+  "new": "feet apart, chin raised, one gloved hand lifted at shoulder height in a signal, the waist-high borzoi standing a step ahead of her boots facing right and waiting, her other hand on her hip",
+  "why": "a hand resting on the companion standing at the boot, the same picture as elf-woman, dragonkin-woman, orc-woman and westerner-woman/animal-companion"
+ },
+ {
+  "id": "westerner-woman/animal-companion",
+  "path": "poses.idle",
+  "new": "standing with her feet apart, the coiled whip held up at chest height in her right hand, her left hand on her hip, the grey wolf sitting up at her right boot watching the whip, a beaming smile",
+  "why": "a hand resting on the companion standing at the boot, the same picture as elf-woman, dragonkin-woman, orc-woman and northerner-woman/animal-companion"
+ },
+ {
+  "id": "westerner-man/animal-companion",
+  "path": "poses.idle",
+  "new": "feet apart, his hands clasped behind his back, the brass hunting horn at his hip, the big brown war-hound standing at his right boot facing right, a steady watchful look to the right",
+  "why": "a hand on the companion at the boot, the same picture as elf-woman, dragonkin-woman and orc-woman/animal-companion"
+ },
+ {
+  "id": "northerner-man/animal-companion",
+  "path": "poses.attack",
+  "new": "the snare cord's weighted loop flung out to the right, the noose snapping shut at the far end of the box, the knee-high grey lynx running out low along the cord with its claws out",
+  "why": "an arm thrust out as the lynx pounces, the same picture as catkin-woman/animal-companion's lynx; his snare cord was in the wind-up already"
+ },
+ {
+  "id": "northerner-woman/animal-companion",
+  "path": "poses.attack",
+  "new": "standing on the left with her chin raised, a snap of her gloved fingers beside her cheek, the borzoi stretched out flat in one long racing leap across the box, jaws open at the far end",
+  "why": "an arm flung out as the companion pounces, the same picture as catkin-woman, elf-woman, orc-woman and southerner-woman/animal-companion"
+ },
+ {
+  "id": "westerner-woman/animal-companion",
+  "path": "poses.windup",
+  "new": "standing with her feet apart, both arms swept down and back ready to fling up, the grey wolf crouched low at her boots, ready to spring",
+  "why": "matched to the new attack"
+ },
+ {
+  "id": "westerner-woman/animal-companion",
+  "path": "poses.attack",
+  "new": "standing on the left with both arms flung up in a showgirl's ta-da, the grey wolf leaping out to the right in one high circus arc across the box and landing jaws first at the far end",
+  "why": "a whip crack as the beast leaps out, the same picture as catkin-man/animal-companion"
+ },
+ {
+  "id": "westerner-woman/animal-companion",
+  "path": "poses.serious",
+  "new": "feet planted apart, the coiled whip raised at head height ready to crack, the grey wolf crouched low and snarling beside her boots, the smile gone, the eyes hard to the right",
+  "why": "a hand gripping the bristling companion at the boot, the same picture as westerner-man, catkin-woman and southerner-woman/animal-companion"
+ },
+ {
+  "id": "westerner-man/animal-companion",
+  "path": "poses.serious",
+  "new": "feet apart, the brass hunting horn raised halfway to his lips, the big war-hound pressed against his leg with its teeth bared to the right, his steady eyes narrowed",
+  "why": "a hand gripping the bristling companion at the boot, the same picture as westerner-woman, catkin-woman and southerner-woman/animal-companion"
+ },
+ {
+  "id": "southerner-woman/animal-companion",
+  "path": "poses.serious",
+  "new": "feet apart, one hand on her hip, the jewelled leash wrapped tight round her other fist, the cheetah straining forward at the end of it and snarling, a cold imperious stare to the right",
+  "why": "a hand on the back of the snarling companion at the feet, the same picture as catkin-woman, westerner-man and westerner-woman/animal-companion"
+ },
+ {
+  "id": "northerner-man/animal-companion",
+  "path": "poses.serious",
+  "new": "kneeling on one knee, one hand flat on the ground reading a track, the knee-high grey lynx crouched beside him, both staring hard to the right",
+  "why": "the lynx arched and hissing at the boots, the same picture as catkin-woman/animal-companion's lynx"
+ },
+ {
+  "id": "easterner-man/animal-companion",
+  "path": "poses.serious",
+  "new": "feet planted wide, the walking stick held at an angle across his body in both hands like a quarterstaff, the white Jindo dog braced and growling at his heel, the sunny grin gone hard",
+  "why": "a staff gripped upright before him with the companion bristling at the boots, the same picture as wolfkin-man/animal-companion"
+ },
+ {
+  "id": "southerner-woman/animal-companion",
+  "path": "poses.victory",
+  "new": "standing with her slippered feet together, the cheetah sitting at her side, flicking one gold coin to the right for the company with her thumb, chin raised, the cheetah watching it fly",
+  "why": "a hand held up as if for a kiss, the same picture as northerner-woman/animal-companion's wait for applause"
+ },
+ {
+  "id": "northerner-man/animal-companion",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, dangling one feather on a string from his hand for the knee-high grey lynx to bat at, the faintest smile",
+  "why": "holding out a treat for the companion, the same picture as northerner-woman and wolfkin-woman/animal-companion"
+ },
+ {
+  "id": "northerner-woman/animal-companion",
+  "path": "poses.leisure",
+  "new": "standing with her weight on one hip, the borzoi sitting up at her side, fanning herself with one white lace fan, chin raised, a cool satisfied smile",
+  "why": "feeding the companion a treat from the fingers, the same picture as northerner-man and wolfkin-woman/animal-companion"
+ },
+ {
+  "id": "westerner-man/animal-companion",
+  "path": "poses.leisure",
+  "new": "sitting on the ground with his legs stretched out, the big war-hound lying with its head in his lap, polishing the brass hunting horn with a cloth, a soft smile",
+  "why": "picking burrs out of the companion's coat, the same picture as catkin-woman/animal-companion"
+ },
+ {
+  "id": "southerner-woman/animal-companion",
+  "path": "poses.leisure",
+  "new": "standing with one hip out, the cheetah sitting up at her side, admiring herself in one small jewelled hand mirror, cooing",
+  "why": "tying a ribbon on the companion, the same picture as orc-man/animal-companion"
+ },
+ {
+  "id": "westerner-man/animal-companion",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting cross-legged, the big war-hound's head on his knee, his arms folded, dozing upright as if still on watch",
+   "a": "the chin dropping, eyes closed",
+   "b": "jerked upright, eyes open, the hound's ear flicking"
+  },
+  "why": "leaning back against the companion lying behind him and sharing food with it, the same picture as dragonkin-woman and orc-man/animal-companion and the same gag as easterner-man's shared bun"
+ },
+ {
+  "id": "westerner-woman/animal-companion",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs folded to one side, the grey wolf lying across her lap, both catching their breath after the show",
+   "a": "her head tipped back, catching her breath, the wolf panting",
+   "b": "wiping her brow with a wrist, a beaming grin"
+  },
+  "why": "legs stretched out leaning back against the companion lying behind, the same picture as northerner-woman, dragonkin-woman and orc-man/animal-companion"
+ },
+ {
+  "id": "northerner-woman/animal-companion",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with her heeled boots crossed at the ankle, one elbow resting on the back of the waist-high borzoi standing still beside her, one small teacup in her other hand",
+   "a": "a dainty sip from the teacup",
+   "b": "the teacup lowered, a cool little sigh"
+  },
+  "why": "legs stretched out leaning back against the companion, the same picture as westerner-woman, dragonkin-woman and orc-man/animal-companion"
+ },
+ {
+  "id": "southerner-woman/animal-companion",
+  "path": "poses.rest",
+  "new": {
+   "pose": "lying curled on her side with her knees drawn up, the cheetah curled round her back",
+   "a": "both dozing, her eyes closed",
+   "b": "the cheetah's tail flicking across her nose, a sleepy smile"
+  },
+  "why": "her cheek resting on the big cat's head, the same picture as orc-woman/animal-companion"
+ },
+ {
+  "id": "northerner-man/animal-companion",
+  "path": "poses.work",
+  "new": {
+   "trade": "Animal handling",
+   "pose": "kneeling on one knee, clipping the fleece off one small lamb at his knee with hand shears, the knee-high grey lynx sitting beside him watching",
+   "a": "the hand shears open at the small lamb's shoulder",
+   "b": "the hand shears closed, a curl of fleece falling from the small lamb"
+  },
+  "why": "kneeling to brush the companion's coat, the same motion as elf-woman/animal-companion"
+ },
+ {
+  "id": "westerner-woman/animal-companion",
+  "path": "poses.work",
+  "new": {
+   "trade": "Animal handling",
+   "pose": "standing with her feet apart at the menagerie, feeding the big grey wolf for the crowd: one raw steak held up for it to leap and catch",
+   "a": "the raw steak held up at head height, the grey wolf crouched at her boots, a beaming smile",
+   "b": "the steak tossed, the grey wolf leaping up at her side to snap it"
+  },
+  "why": "brushing the companion standing at her side, the same motion as northerner-woman/animal-companion"
+ },
+ {
+  "id": "westerner-man/animal-companion",
+  "path": "poses.work",
+  "new": {
+   "trade": "Animal handling",
+   "pose": "kneeling on one knee beside the big war-hound sitting still, wiping its muzzle and eyes clean with a damp cloth",
+   "a": "the damp cloth at the war-hound's muzzle",
+   "b": "the damp cloth drawn over its brow, the war-hound's eyes shut contentedly"
+  },
+  "why": "pouring feed into a bowl, the same motion as orc-man and easterner-man/animal-companion"
+ },
+ {
+  "id": "westerner-woman/unorthodox-spirit",
+  "path": "poses.idle",
+  "new": "standing with her heels together, the knee-high marionette soldier carried in the crook of her left arm like a child, her right hand stroking its painted hair, a sweet fixed smile to the right",
+  "why": "both hands working the strings with the marionette standing guard at the hip, the same picture as elf-man/unorthodox-spirit"
+ },
+ {
+  "id": "westerner-man/unorthodox-spirit",
+  "path": "poses.idle",
+  "new": "feet apart in a tired slouch, the grave spade held upright in his right hand beside his boot, his left thumb hooked in his rope belt, a tired deadpan look to the right",
+  "why": "knucklebones rattled loosely in one hand at the hip, the same picture as wolfkin-woman/unorthodox-spirit"
+ },
+ {
+  "id": "northerner-man/unorthodox-spirit",
+  "path": "poses.attack",
+  "new": "the nesting doll twisted open and thrust out to the right in both hands, one huge pale ghostly hand in a headscarfed grandmother's sleeve reaching out of it and landing a great slap at the far end of the box",
+  "why": "a swarm of small pale spirits flying out of the held object, the same picture as northerner-woman, southerner-man, catkin-woman and wolfkin-man/unorthodox-spirit"
+ },
+ {
+  "id": "northerner-woman/unorthodox-spirit",
+  "path": "poses.attack",
+  "new": "standing on the left, the burning effigy pole swept low along the ground to the right, a line of pale frost racing out from the straw figure and bursting up into ice spikes at the far end of the box",
+  "why": "a swarm of small pale spirits flying out of the held object, the same picture as northerner-man, southerner-man, catkin-woman and wolfkin-man/unorthodox-spirit"
+ },
+ {
+  "id": "westerner-woman/unorthodox-spirit",
+  "path": "poses.attack",
+  "new": "standing on the left, both hands flung forward, the glowing strings shooting out to the right like taut wires and slicing a glowing criss-cross at the far end of the box, the marionette soldier standing at her feet",
+  "why": "the marionette leaping out with its tiny sword thrust, the same picture as elf-man/unorthodox-spirit"
+ },
+ {
+  "id": "westerner-man/unorthodox-spirit",
+  "path": "poses.windup",
+  "new": "feet wide, the grave spade drawn back low and upright across his body in both hands, the knucklebones gripped in his left fist on the handle",
+  "why": "matched to the new attack"
+ },
+ {
+  "id": "westerner-man/unorthodox-spirit",
+  "path": "poses.attack",
+  "new": "the grave spade swung low along the ground to the right, flinging a long spray of grave dirt that bursts into pale grabbing ghost hands at the far end of the box",
+  "why": "knucklebones cast to the right with spirits rising from them, the same picture as wolfkin-woman/unorthodox-spirit"
+ },
+ {
+  "id": "northerner-man/unorthodox-spirit",
+  "path": "poses.serious",
+  "new": "feet planted wide, the nesting doll clutched closed to his chest in both arms, the small pale headscarfed wisps leaning over his shoulders and glaring to the right, his face set and obedient",
+  "why": "the held object pushed out to the right with a spirit over it, the same picture as dragonkin-man, catkin-man and elf-woman/unorthodox-spirit"
+ },
+ {
+  "id": "northerner-man/unorthodox-spirit",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the big nesting doll tucked in the crook of his left arm, carving one tiny new doll held in that hand with a small knife, a fond smile",
+  "why": "tea at chest height, the same picture as dragonkin-man/unorthodox-spirit"
+ },
+ {
+  "id": "northerner-man/unorthodox-spirit",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his legs stretched out wide, the nesting doll standing between his shoes, eating one pickled cucumber",
+   "a": "a crunchy bite off the pickled cucumber",
+   "b": "chewing, a pleased grin"
+  },
+  "why": "sitting sideways with the legs folded, the same posture as elf-man and southerner-woman/unorthodox-spirit"
+ },
+ {
+  "id": "northerner-woman/unorthodox-spirit",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with her arms folded and her weight on one leg, the effigy pole leaning against her shoulder, pretending not to doze",
+   "a": "eyes drooping shut, the arms still folded",
+   "b": "jerking awake, a flushed glare"
+  },
+  "why": "kneeling on the heels warming the hands at a glow, the same picture as catkin-man/unorthodox-spirit"
+ },
+ {
+  "id": "southerner-man/unorthodox-spirit",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his knees drawn up and his arms folded on them, the gourd rattle hanging from his wrist, his chin on his arms, dozing",
+   "a": "dozing, the chin on his arms",
+   "b": "one eye snapped open, grumbling"
+  },
+  "why": "hunched on the heels with the eyes closed, the same posture as dragonkin-man, catkin-man and easterner-woman/unorthodox-spirit"
+ },
+ {
+  "id": "westerner-man/unorthodox-spirit",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting in a deep squat on his heels, the grave spade upright against his shoulder, eating one hunk of bread with a raw onion",
+   "a": "a bite of the raw onion, no change of face",
+   "b": "a bite of the bread, chewing slowly"
+  },
+  "why": "back against an upright prop with the legs crossed at the ankle, the same picture as easterner-man/unorthodox-spirit"
+ },
+ {
+  "id": "northerner-woman/unorthodox-spirit",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her feet apart, the effigy pole leaning upright against her shoulder, binding one straw broom: a bundle of straw tied round a short handle with cord",
+   "a": "the cord wrapped round the straw bundle on the short handle",
+   "b": "the cord pulled tight, the straw broom held up, a grumpy huff"
+  },
+  "why": "twisting straw rope between the hands, the same motion as dragonkin-woman/unorthodox-spirit"
+ },
+ {
+  "id": "westerner-woman/unorthodox-spirit",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with her feet apart, the marionette sitting at her boots, wringing out one of the captain's wet linen shirts between her fists",
+   "a": "the wet linen shirt twisted between her fists, water dripping, the marionette at her boots",
+   "b": "the shirt shaken out and held up to her cheek, a sweet fixed smile, the marionette at her boots"
+  },
+  "why": "stitching a shirt held at the chest, the same motion as northerner-man/unorthodox-spirit"
+ },
+ {
+  "id": "easterner-woman/nature",
+  "path": "poses.splash",
+  "new": "on one bare foot with the other kicked up behind her, the big lotus leaf held overhead like a parasol, the bamboo basket of lotus roots on her forearm, the sickle in her sash, a sunny smile at the viewer",
+  "why": "turning on one foot, the same picture as dragonkin-woman/nature"
+ },
+ {
+  "id": "northerner-woman/nature",
+  "path": "poses.splash",
+  "new": "crouched on her heels with her long robe gathered round her, one mushroom held up beside her face, the willow staff upright in her other hand, its bog-lantern glowing, the basket at her hip, a sweet smile at the viewer",
+  "why": "holding something out toward the viewer, the same picture as southerner-man/nature's offered chilli"
+ },
+ {
+  "id": "northerner-woman/nature",
+  "path": "posture",
+  "new": "crouching",
+  "why": "the new splash crouches"
+ },
+ {
+  "id": "westerner-man/nature",
+  "path": "poses.splash",
+  "new": "feet planted wide, the basket of dark grapes hoisted up on one shoulder, his other hand cupped at his mouth calling the company to the harvest, a warm wine-flushed smile at the viewer",
+  "why": "one arm flung open wide in welcome, the same picture as wolfkin-woman/nature"
+ },
+ {
+  "id": "easterner-woman/nature",
+  "path": "poses.idle",
+  "new": "standing with her bare feet apart, the bamboo basket of lotus roots balanced on her head under one steadying hand, the small sickle tucked in her sash, gazing off dreamily to the right",
+  "why": "a basket on the hip and a blade held by the thigh, the same picture as easterner-man and westerner-man/nature"
+ },
+ {
+  "id": "westerner-man/nature",
+  "path": "poses.idle",
+  "new": "feet apart, the basket of dark grapes on his left hip, his right thumb hooked in his cord belt with the curved pruning knife tucked beside it, a warm smile to the right",
+  "why": "a basket on the hip and a blade held by the thigh, the same picture as easterner-man and easterner-woman/nature"
+ },
+ {
+  "id": "southerner-man/nature",
+  "path": "poses.idle",
+  "new": "feet apart, the basket of chillies balanced on his right shoulder under one hand, the small hoe hanging from his left hand by his thigh, a warm smile to the right",
+  "why": "the hoe held upright with the basket at his side, the same picture as orc-man/nature"
+ },
+ {
+  "id": "northerner-man/nature",
+  "path": "poses.attack",
+  "new": "a big batter's swing of the gnarled oak staff to the right, a spray of hard acorns flying off its leafy head and pelting the far end of the box",
+  "why": "thorny vines bursting up from the ground, the same picture as orc-man and catkin-man/nature and the vine cluster"
+ },
+ {
+  "id": "westerner-man/nature",
+  "path": "poses.attack",
+  "new": "an overarm throw to the right, one bunch of dark grapes splitting in the air into a hail of hard grapes that pelts the far end of the box, the basket on his hip",
+  "why": "grapes bursting into a snarl of grapevines, the same picture as the vine cluster (catkin-woman, dragonkin-woman, elf-man, elf-woman, orc-man, orc-woman, wolfkin-man/nature)"
+ },
+ {
+  "id": "westerner-man/nature",
+  "path": "poses.serious",
+  "new": "feet planted, arms folded across his broad chest with the curved pruning knife in one fist, the basket of grapes set at his feet, the fatherly warmth gone stern, the eyes on the right",
+  "why": "the basket set down and the blade held low and forward, the same picture as easterner-man/nature"
+ },
+ {
+  "id": "northerner-man/nature",
+  "path": "poses.serious",
+  "new": "bare feet planted wide, his big hands balled into fists at his sides, the oak staff leaning against his shoulder, his cheeks puffed in a hurt angry frown to the right",
+  "why": "the staff thumped down upright, the same picture as dragonkin-man, elf-man, elf-woman and northerner-woman/nature"
+ },
+ {
+  "id": "northerner-woman/nature",
+  "path": "poses.serious",
+  "new": "feet apart, the willow staff tilted forward so the bog-lantern swings out before her face at head height, its cold green light on her narrowed eyes, the sweet smile gone cold",
+  "why": "the staff planted upright beside her, the same picture as dragonkin-man, elf-man, elf-woman and northerner-man/nature"
+ },
+ {
+  "id": "southerner-woman/nature",
+  "path": "poses.serious",
+  "new": "bare feet planted, the bamboo pole held at a slant before her in both hands like a spear with its net end to the right, the basket of mangoes set behind her heel, a quietly brave frown to the right",
+  "why": "a pole planted upright before her in both hands, the same picture as dragonkin-man/nature"
+ },
+ {
+  "id": "easterner-man/nature",
+  "path": "poses.victory",
+  "new": "standing with his feet together, the woven tea basket on his hip, a small shy bow with his big hands pressed together at his chest, cheeks pink",
+  "why": "holding something out to the right, the same picture as southerner-man, southerner-woman, westerner-man and dragonkin-woman/nature"
+ },
+ {
+  "id": "southerner-man/nature",
+  "path": "poses.victory",
+  "new": "standing with his feet apart, the small hoe planted beside him, the basket on his hip, a thumbs-up at chest height and a warm open grin",
+  "why": "holding something out to the right, the same picture as easterner-man, southerner-woman, westerner-man and dragonkin-woman/nature"
+ },
+ {
+  "id": "westerner-man/nature",
+  "path": "poses.victory",
+  "new": "feet wide, fists on his hips, his head thrown back in a big laugh, the basket of grapes at his feet",
+  "why": "holding something out to the right, the same picture as easterner-man, southerner-man, southerner-woman and dragonkin-woman/nature"
+ },
+ {
+  "id": "northerner-man/nature",
+  "path": "poses.victory",
+  "new": "standing with his bare feet apart, the oak staff in the crook of his arm, waving one big hand at head height to the right as if calling someone in for honey cakes, a sunny smile",
+  "why": "clapping the hands at chest height, the same picture as dragonkin-man/nature"
+ },
+ {
+  "id": "northerner-woman/nature",
+  "path": "poses.leisure",
+  "new": "standing with her weight on one hip, the willow staff leaning upright against her shoulder, the basket on her arm, stringing one necklace of red rowan berries on a thread, a sweet smile",
+  "why": "sniffing a small bunch of plants, the same picture as catkin-woman, easterner-man and southerner-woman/nature"
+ },
+ {
+  "id": "southerner-woman/nature",
+  "path": "poses.leisure",
+  "new": "standing on one bare foot with the other tucked behind her calf, the bamboo pole leaning against her side and the basket at her feet, juggling three small green mangoes at head height, a sweet beaming smile",
+  "why": "a fruit held to the nose with the eyes closed, the same picture as catkin-woman, easterner-man and northerner-woman/nature"
+ },
+ {
+  "id": "westerner-man/nature",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the basket of grapes at his feet, raising one clay cup of new wine in a toast to the right, a warm wine-flushed laugh",
+  "why": "tying a name label onto a plant, the same activity as southerner-man/nature's seed packet"
+ },
+ {
+  "id": "northerner-man/nature",
+  "path": "poses.leisure",
+  "new": "sitting cross-legged, the oak staff leaning upright against his shoulder, blowing a tune on one blade of grass held between his thumbs, beaming",
+  "why": "a bee crawling over a raised finger, the same picture as westerner-woman/nature"
+ },
+ {
+  "id": "northerner-man/nature",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up and his arm draped over it, the oak staff leaning against his shoulder, sipping from one small wooden cup of birch sap",
+   "a": "a slow sip from the wooden cup",
+   "b": "a big contented sigh, a sunny smile"
+  },
+  "why": "sitting sideways with the face tipped up to the sun, the same picture as catkin-woman/nature, in a posture seven rows share"
+ },
+ {
+  "id": "westerner-man/nature",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting in a deep squat on his heels, the basket of grapes between his knees, eating grapes off one bunch held up in his hand",
+   "a": "one grape plucked off the bunch with his lips",
+   "b": "chewing happily, the eyes closed"
+  },
+  "why": "sitting sideways with the legs folded, the posture seven rows on this key share"
+ },
+ {
+  "id": "easterner-woman/nature",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting cross-legged, the bamboo basket against her knee and the sickle in her sash, one big lotus leaf held up beside her straw hat as a parasol",
+   "a": "eyes closed, swaying gently",
+   "b": "a little hum, the lotus leaf tilted"
+  },
+  "why": "sitting sideways with the legs folded, the posture seven rows on this key share"
+ },
+ {
+  "id": "easterner-man/nature",
+  "path": "poses.work",
+  "new": {
+   "trade": "Nature",
+   "pose": "standing with his feet apart, the woven tea basket on his hip, plucking the top leaves off one small tea bush at his knee with his big fingers",
+   "a": "two big fingers pinching the top leaves of the small tea bush",
+   "b": "the tea leaves dropped into the woven basket on his hip, a shy smile"
+  },
+  "why": "kneeling to plant a seedling, the same motion as northerner-woman, catkin-man, orc-woman and dragonkin-man/nature"
+ },
+ {
+  "id": "southerner-man/nature",
+  "path": "poses.work",
+  "new": {
+   "trade": "Nature",
+   "pose": "standing with his feet apart, the basket of chillies on his hip, digging up one ginger root at his feet with the small hoe",
+   "a": "the small hoe chopped into the soil at his feet",
+   "b": "the ginger root lifted out on the hoe blade, a warm smile"
+  },
+  "why": "picking from a small plant into the basket on his hip, the same motion as easterner-man's new tea-plucking/nature"
+ },
+ {
+  "id": "northerner-woman/nature",
+  "path": "poses.work",
+  "new": {
+   "trade": "Nature",
+   "pose": "standing with her feet apart, the willow staff leaning against her shoulder, sowing seed by the handful from the basket on her hip",
+   "a": "her hand dipped into the basket on her hip",
+   "b": "her arm swept out low to the right, seed scattering in an arc, the basket on her hip"
+  },
+  "why": "kneeling to plant a seedling, the same motion as easterner-man, catkin-man, orc-woman and dragonkin-man/nature"
+ },
+ {
+  "id": "northerner-man/athletics",
+  "path": "poses.splash",
+  "new": "standing on wide-planted bare feet, the huge round lifting stone balanced on one shoulder under his hand, his other arm curled in a big biceps flex, a boastful red-faced grin at the viewer",
+  "why": "a heavy load hugged to the chest in both arms, the same picture as westerner-man/athletics's caber"
+ },
+ {
+  "id": "southerner-woman/athletics",
+  "path": "poses.splash",
+  "new": "crouched in a surfer's stance on the carved surfboard lying flat under her bare feet, arms out wide for balance, her long sun-streaked hair streaming, a curl of sea spray rising behind her, a bright sea-spray grin at the viewer",
+  "why": "jogging across the panel, the same picture as catkin-man/athletics's sprint"
+ },
+ {
+  "id": "southerner-woman/athletics",
+  "path": "posture",
+  "new": "crouching",
+  "why": "the new splash crouches"
+ },
+ {
+  "id": "easterner-woman/athletics",
+  "path": "poses.idle",
+  "new": "standing with her bare feet apart, rolling her right shoulder in a loosening circle, the gourd float under her left arm, the iron abalone hook in her right hand, the net bag at her hip, a grin to the right",
+  "why": "bouncing on the toes, the idle eight rows on this key share"
+ },
+ {
+  "id": "southerner-man/athletics",
+  "path": "poses.idle",
+  "new": "feet apart with his chest puffed out, the diving knife held low in his right hand, his left fist on his hip, the net of pearls tied at his hip, a cocky dripping grin to the right",
+  "why": "bouncing on the toes, the idle eight rows on this key share"
+ },
+ {
+  "id": "northerner-woman/athletics",
+  "path": "poses.idle",
+  "new": "standing barefoot with her feet apart, the wooden ice-pick gripped point-down in her right fist on its cord, her left hand clutching the white fur wrap at her shoulders, breath steaming, a fierce grin to the right",
+  "why": "bouncing on the toes, the idle eight rows on this key share"
+ },
+ {
+  "id": "northerner-woman/athletics",
+  "path": "poses.attack",
+  "new": "a hard stepping overhand strike down to the right with the wooden ice-pick, ice shards bursting up where it bites at full reach, its cord trailing from her wrist",
+  "why": "a tool flung out on a cord to a taut line, the same picture as catkin-woman's rope weight and elf-woman's grappling hook/athletics"
+ },
+ {
+  "id": "westerner-woman/athletics",
+  "path": "poses.serious",
+  "new": "feet apart, the pike shaft held at an angle across her body in both hands like a quarterstaff, her weight on the back leg, the eyes locked to the right",
+  "why": "a crouch with the fingertips on the ground, the same picture as catkin-man/athletics, in a slot where five human rows crouched"
+ },
+ {
+  "id": "southerner-man/athletics",
+  "path": "poses.serious",
+  "new": "feet planted apart, arms folded across his chest with the diving knife in one fist, the net of pearls at his hip, the cocky grin gone, a steady look to the right",
+  "why": "a low crouch with a reverse-grip blade before the chest, the same picture as elf-man/athletics"
+ },
+ {
+  "id": "easterner-woman/athletics",
+  "path": "poses.serious",
+  "new": "standing with her bare feet apart, the iron abalone hook gripped point-down in her fist, the gourd float at her hip, drawing one deep breath with her chest swelling, the eyes sharp to the right",
+  "why": "a low crouch with the tool held out, the same picture as elf-man, catkin-man and the human crouches/athletics"
+ },
+ {
+  "id": "westerner-man/athletics",
+  "path": "poses.serious",
+  "new": "feet planted wide, the pine caber stood upright beside him under one hand, his other fist pounding into his palm, the sunny grin gone to a determined frown, the eyes to the right",
+  "why": "a long load held upright before him in both arms, the same picture as dragonkin-woman/athletics's beam"
+ },
+ {
+  "id": "westerner-woman/athletics",
+  "path": "poses.victory",
+  "new": "standing with her sandalled ankles crossed, one elbow leaned on top of the pike shaft planted upright beside her, a cocky breathless grin",
+  "why": "beckoning to the right, the same picture as orc-man/athletics"
+ },
+ {
+  "id": "southerner-man/athletics",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the diving knife tucked in his waist cord and the net of pearls at his hip, admiring his own reflection in one big pearl held up to his eye, a cocky grin",
+  "why": "holding his breath with the cheeks puffed while counting on his fingers, the same picture as easterner-woman/athletics"
+ },
+ {
+  "id": "southerner-man/athletics",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting cross-legged, the diving knife and the net of pearls in his lap, shaking water out of one ear",
+   "a": "the head tipped, shaking water out of one ear",
+   "b": "the head straightened, a big satisfied grin"
+  },
+  "why": "sitting with the knees apart, the same picture as wolfkin-man/athletics shaking off water"
+ },
+ {
+  "id": "westerner-woman/athletics",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up and her forearm on it, the pike shaft leaning upright against her shoulder, picking a splinter out of her palm",
+   "a": "squinting hard at her palm",
+   "b": "the splinter pulled out, a triumphant breathless grin"
+  },
+  "why": "gulping from a waterskin, the same picture as catkin-man/athletics"
+ },
+ {
+  "id": "westerner-woman/athletics",
+  "path": "poses.work",
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with her feet apart in the work yard, prying one heavy stone up out of the ground with the pike shaft as a lever",
+   "a": "the pike shaft's end wedged under the heavy stone at her feet, both hands high on the shaft",
+   "b": "leaning her weight down on the shaft, the heavy stone tipped up out of the ground"
+  },
+  "why": "splitting a log on a stump, the same motion as catkin-man/athletics"
+ },
+ {
+  "id": "northerner-man/athletics",
+  "path": "poses.work",
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with his bare feet apart, the lifting stone at his feet, hoisting one full sack of sand from the ground onto his shoulder",
+   "a": "the full sack of sand gripped low at his knees",
+   "b": "the sack of sand heaved up onto his shoulder, a boastful grin"
+  },
+  "why": "stacking short logs on a knee-high woodpile, the same motion as orc-woman, easterner-man and dragonkin-man/athletics"
+ },
+ {
+  "id": "westerner-man/athletics",
+  "path": "poses.work",
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with his feet apart, the caber leaning upright against his shoulder, driving one fence post into the ground at his feet with a big wooden mallet",
+   "a": "the wooden mallet drawn up to chest height, the fence post at his feet",
+   "b": "the mallet struck down, the fence post sunk into the ground"
+  },
+  "why": "carrying firewood to a woodpile, the same motion as the log-stacking rows (orc-woman, easterner-man, northerner-man and dragonkin-man/athletics)"
+ }
+]

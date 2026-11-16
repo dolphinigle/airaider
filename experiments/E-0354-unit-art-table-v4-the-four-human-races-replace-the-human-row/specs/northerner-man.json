@@ -2091,13 +2091,13 @@
    "shocked": "caught out: the sly grin frozen, one card slipping out of his sleeve, one big sweat drop"
   },
   "poses": {
-   "splash": "lounging in mid-air a hand's width off the ground as if on an invisible chair, one boot crossed over his knee, shuffling glowing fae cards from hand to hand, will-o'-wisps swirling, a sly grin at the viewer",
+   "splash": "standing with his weight on one hip, a fan of glowing fae cards spread over the lower half of his face, his sly eyes smiling over it at the viewer, his other hand on his hip, will-o'-wisps swirling round him",
    "idle": "standing loose with his feet apart, a fanned hand of glowing fae cards at chest height in his left hand, his right hand cupping two will-o'-wisps at his hip, a sly grin right",
    "windup": "feet apart, one glowing fae card pinched between two fingers and drawn back beside his ear, the wisps circling his wrist",
    "attack": "a flick of the wrist to the right, a spray of glowing fae cards flying out like thrown blades to the right end of the box, the will-o'-wisps streaking after them",
    "hurt": "jolted back a step, the cards scattering from his hand, a pained grin, the leaf jacket's leaves torn away across his chest, one silver cuff snapped, one trouser leg ripped",
    "victory": "standing with his feet apart, shuffling the glowing fae cards from hand to hand in a smooth arc at chest height, a smug grin",
-   "serious": "feet apart, one glowing card held up between two fingers before his eye, its face turned to the right, the grin gone sharp",
+   "serious": "feet apart, arms folded across his bare chest with the deck of glowing cards tucked under one arm, one eyebrow raised, the grin gone sharp, eyes on the right",
    "leisure": "standing with his feet apart, the cards tucked in his sash, squinting at one small hand-drawn map of hills with three crossed out, scratching his head",
    "rest": {
     "pose": "sitting sideways with his legs folded to one side, laying out glowing fae cards in a row of solitaire on the ground, the wisps hovering",
@@ -2106,15 +2106,14 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "standing with his feet together in a courtly lean, dealing glowing fae cards for the salon from the deck in his left hand with a flick of his right",
-    "a": "one glowing card pinched off the top of the deck",
-    "b": "the card flicked away to the right off the deck, a wink"
+    "pose": "standing with his feet apart, nicking a tiny mark into the corner of one glowing fae card with his thumbnail, the rest of the deck in his other hand",
+    "a": "the glowing card held up close to his eye, his thumbnail on its corner, the deck in his other hand",
+    "b": "the marked card slipped back into the deck, a sly wink"
    }
   },
   "_kit": [
    "card"
-  ],
-  "posture": "sitting"
+  ]
  },
  "holy": {
   "_sheet": {
@@ -2171,11 +2170,11 @@
   "poses": {
    "splash": "standing tall with his feet apart, the heavy war lantern held up at arm's length blazing white light across the panel, the flanged mace low in his other fist, the saffron cape streaming, a calm steady gaze at the viewer",
    "idle": "feet apart, the war lantern hanging from his left fist at his hip glowing white, the flanged mace held upright in his right, a calm steady look right",
-   "windup": "feet apart, the war lantern raised before his chest in his left hand, the flanged mace drawn back upright beside his ear",
-   "attack": "the war lantern thrust out to the right at arm's length, a flare of white holy light bursting from it across the box to the right end, the flanged mace drawn back at his side",
+   "windup": "feet apart, the war lantern lifted beside his head in his left fist with its shutters opening, the flanged mace held low at his side",
+   "attack": "standing on the left, the war lantern raised high above his head in his left fist, its white light slamming down in one slanting shaft onto the far right of the box, the flanged mace low at his side",
    "hurt": "knocked back onto his rear foot, the war lantern held close and still burning, the mace low, a grim wince, the brigandine burst open over the torn mail on his chest, the saffron cape torn, one boot top ripped",
    "victory": "standing with his feet apart, the flanged mace hanging at his side, the war lantern lifted at chest height, checking its flame with a small relieved breath",
-   "serious": "feet planted wide, the war lantern held out at arm's length toward the right with its white light blazing, the flanged mace raised beside his head, the jaw set",
+   "serious": "feet planted wide, the war lantern held up at head height in his left fist, the flanged mace head-down by his right boot, squinting hard into the dark to the right, the jaw set",
    "leisure": "standing with his feet apart, the flanged mace hanging from his wrist by its strap, the war lantern held at chest height, watching one small moth circle its light with a soft smile",
    "rest": {
     "pose": "sitting on the ground with one knee up, the war lantern hugged glowing in his lap, the flanged mace leaning against his knee, keeping watch",
@@ -2184,9 +2183,9 @@
    },
    "work": {
     "trade": "Doctor",
-    "pose": "standing with his feet apart, the war lantern hanging from his wrist and the flanged mace at his belt, winding one linen bandage into a tight roll between his gauntlets",
-    "a": "a loose length of the linen bandage hanging from his gauntlets",
-    "b": "the linen bandage wound into a tight roll in his gauntlets"
+    "pose": "standing with his feet apart, the war lantern hanging from his wrist and the flanged mace at his belt, grinding herbs in one small stone mortar held in the crook of his arm with a pestle",
+    "a": "the pestle pressed down into the small stone mortar",
+    "b": "the pestle turned in the small stone mortar, crushed green herbs at its rim"
    }
   },
   "_kit": [
@@ -2253,7 +2252,7 @@
    "attack": "the raven-skull staff swept forward to the right, the two ghostly spirit ravens diving out ahead at full reach with their claws out, black feathers trailing",
    "hurt": "knocked back on his heels, the raven-skull staff held before his chest, a snarl, the bone-bead necklaces snapped and scattering, feathers torn from the coat, the shin wraps ripped, one spirit raven flapping at his head",
    "victory": "standing with his feet apart, the raven-skull staff upright beside him, one spirit raven on his raised forearm at head height whispering in his ear, laughing from the belly",
-   "serious": "feet planted wide, the eyes glowing grey in a trance, the raven-skull staff planted upright before him, both spirit ravens perched stock-still on its skull",
+   "serious": "feet planted wide, the raven-skull staff gripped upright in his left fist, one spirit raven on each shoulder with its wings spread wide behind his head like a dark crown, a fierce bared-teeth glare to the right",
    "leisure": "standing with his feet apart, the raven-skull staff leaning upright against his shoulder, laughing as one spirit raven tugs at his beard, the other perched on the staff",
    "rest": {
     "pose": "sitting on the ground with his knees apart, the raven-skull staff across his lap, both spirit ravens perched on its skull, his eyes closed, listening",
@@ -2325,10 +2324,10 @@
    "shocked": "frozen: the lips still sealed, the deep-set eyes popped wide, both brows shot up, a big sweat drop"
   },
   "poses": {
-   "splash": "kneeling on one knee with the long-hafted war hammer planted upright before him under one fist, the iron-bound songbook hanging open on its chain from his other hand with glowing pages, a calm fervent stare at the viewer",
+   "splash": "feet planted wide, the long-hafted war hammer swung up overhead in both fists, the iron-bound songbook hanging open on its chain from his belt with glowing pages, his mouth open in a fervent battle hymn, eyes on the viewer",
    "idle": "feet apart, the long-hafted war hammer upright at his right side, the iron-bound songbook hanging on its chain from his left fist, a calm fervent stare right",
-   "windup": "feet braced wide, the war hammer drawn back upright beside his ear in his right fist, the songbook swinging open on its chain with glowing pages, his mouth opening to sing",
-   "attack": "a huge level swing of the long-hafted war hammer to the right in both fists, its head at full reach trailing a band of golden light, the songbook swinging on its chain, singing",
+   "windup": "feet braced wide, the war hammer held head-down before his boots in both fists ready to sweep up, the songbook swinging open on its chain with glowing pages, his mouth opening to sing",
+   "attack": "a rising swing of the long-hafted war hammer from his boots up to the right, its head at full reach at head height, a fan of golden light thrown up in its wake, the songbook swinging on its chain, singing",
    "hurt": "knocked back onto his rear foot, the war hammer upright before his chest, the songbook clutched, the lips sealed tight, the linen surcoat torn open over the mail on his chest, one vow-cord snapped, one boot top ripped",
    "victory": "standing with his feet apart, the war hammer planted head-down beside him, holding the open songbook out to the right as if asking a stranger for the watchword, a hopeful look",
    "serious": "feet planted wide, the war hammer gripped upright before his chest in both fists, the songbook hanging from his wrist with its pages blazing, a fervent stare right",
@@ -2340,12 +2339,11 @@
    },
    "work": {
     "trade": "Lore",
-    "pose": "standing with his feet apart, the war hammer leaning upright against his side, copying one hymn into the open iron-bound songbook held on his forearm with a quill",
-    "a": "the quill at the start of a new line in the songbook",
-    "b": "the quill at the end of the line, the new line glowing in the songbook"
+    "pose": "standing with his feet apart, the war hammer leaning upright against his side and the songbook on its chain at his hip, tying a paper label onto one broken old sword hilt of his order held in his hand",
+    "a": "the paper label looped round the broken sword hilt",
+    "b": "the label tied, the broken sword hilt held up, a solemn look"
    }
   },
-  "posture": "kneeling",
   "_kit": [
    "hammer",
    "songbook"
@@ -2404,15 +2402,15 @@
   },
   "poses": {
    "splash": "boots planted wide, the broad sword swung up behind him along the diagonal, his free hand thumping his scarred chest as the small green dragon spirit curls out snapping at his face, a fierce defiant grin at the viewer",
-   "idle": "feet apart, the broad sword held point-down at his right side, the small green dragon spirit coiled out of his chest scar muttering at his ear, a defiant grin right",
+   "idle": "feet apart, the broad sword slung on his back, his right hand gripping its hilt above his left shoulder, his left fist thumping his scarred chest where the small green dragon spirit pokes out, a defiant grin right",
    "windup": "feet apart, the broad sword drawn back upright beside his head in both hands, the small green dragon spirit coiled round his arm, hissing",
    "attack": "a long lunging diagonal cut to the right, the broad sword at full reach, the small green dragon spirit lunging out with it and breathing one short burst of green flame",
    "hurt": "knocked back onto his heels, the broad sword up before his chest, the small green dragon spirit shrinking back into the scar, a grimace, the scale cloak torn, one trouser leg ripped, the belt still buckled",
    "victory": "standing with his feet apart, the broad sword planted point-down beside him, jabbing a finger at the small green dragon spirit at his chest, arguing with it, scowling and grinning",
    "serious": "feet planted wide, the broad sword held upright at his side, one hand pressed over the scar holding the dragon spirit in, the gold-ringed eyes blazing right",
-   "leisure": "standing with his feet apart, the broad sword leaning upright against his shoulder, feeding the small green dragon spirit at his chest one smoked sausage, rolling his eyes",
+   "leisure": "standing with his feet apart, the broad sword leaning upright against his shoulder, one drinking horn of mead raised in a toast to the small green dragon spirit peeking out of his chest, a big grin",
    "rest": {
-    "pose": "sitting on the ground with one knee up and his arm draped on it, the broad sword leaning against his shoulder, the small green dragon spirit curled asleep on his chest",
+    "pose": "sitting cross-legged on the ground, the broad sword leaning against his shoulder, the small green dragon spirit curled asleep on his chest",
     "a": "both of them dozing",
     "b": "the dragon spirit snoring a puff of green smoke, his nose wrinkling"
    },
@@ -2481,14 +2479,14 @@
    "shocked": "indignant: the flat stare cracked into a glare, the nostrils flared, one brow shot up"
   },
   "poses": {
-   "splash": "arms folded and feet apart, the knee-high grey lynx sitting upright against his boots with its tufted ears pricked, both giving the viewer the same flat watchful stare",
+   "splash": "crouched low on the balls of his fur boots with one hand on the ground, the knee-high grey lynx crouched beside him in the same stalking pose, both creeping toward the right, his flat watchful eyes on the viewer",
    "idle": "feet apart, his right hand resting loose at the coiled snare cord on his belt, the knee-high grey lynx standing at his right boot facing right, its tail twitching, a flat stare right",
    "windup": "feet apart, his right arm drawn back by his ear swinging the snare cord's weighted loop, the knee-high grey lynx crouched low at his boots ready to spring",
-   "attack": "standing on the left with one arm thrust out after it, the knee-high grey lynx springing out to the right in one long pounce at full reach, claws out",
+   "attack": "the snare cord's weighted loop flung out to the right, the noose snapping shut at the far end of the box, the knee-high grey lynx running out low along the cord with its claws out",
    "hurt": "knocked back a step, one arm up, a flat wince, the felt coat torn open across his chest, the lynx-fur collar ripped, one trouser leg torn, the knee-high grey lynx hissing at his boots",
    "victory": "standing with his feet apart, the knee-high grey lynx rubbing against his leg, his hand scratching its tufted ear, the faintest smile",
-   "serious": "feet apart, the knee-high grey lynx arched and hissing at his boots, his eyes narrowed to the right where it looks, one hand on the coiled snare cord",
-   "leisure": "crouched on his heels, the knee-high grey lynx sitting before him, holding out one strip of dried meat for it on two fingers",
+   "serious": "kneeling on one knee, one hand flat on the ground reading a track, the knee-high grey lynx crouched beside him, both staring hard to the right",
+   "leisure": "standing with his feet apart, dangling one feather on a string from his hand for the knee-high grey lynx to bat at, the faintest smile",
    "rest": {
     "pose": "sitting on the ground with his legs crossed at the ankle, the grey lynx lying curled against his hip, his arms folded, eyes closed",
     "a": "eyes closed, the lynx breathing slow against him",
@@ -2496,13 +2494,14 @@
    },
    "work": {
     "trade": "Animal handling",
-    "pose": "kneeling on one knee, the coiled snare cord on his belt, brushing the knee-high grey lynx's thick coat with a stiff brush",
-    "a": "the stiff brush at the knee-high grey lynx's neck",
-    "b": "the stiff brush drawn down the lynx's back, grey fur fluffing up"
+    "pose": "kneeling on one knee, clipping the fleece off one small lamb at his knee with hand shears, the knee-high grey lynx sitting beside him watching",
+    "a": "the hand shears open at the small lamb's shoulder",
+    "b": "the hand shears closed, a curl of fleece falling from the small lamb"
    }
   },
   "_kit": [],
-  "_companion": "lynx"
+  "_companion": "lynx",
+  "posture": "crouching"
  },
  "unorthodox-spirit": {
   "_sheet": {
@@ -2560,13 +2559,13 @@
    "splash": "feet apart, one hand scratching the back of his head, the painted nesting doll held open in the other, small pale headscarfed wisps spiralling out of it to scold him, a sheepish fond smile at the viewer",
    "idle": "feet apart, the painted nesting doll cradled closed in the crook of his left arm, his right hand resting on its painted head, one pale wisp peeking out, a fond look right",
    "windup": "feet apart, the nesting doll held before his chest in both hands, twisting it open, pale wisps beginning to stream out",
-   "attack": "the nesting doll twisted open and thrust out to the right in both hands, a swarm of small pale headscarfed wisps flying out to the right end of the box",
+   "attack": "the nesting doll twisted open and thrust out to the right in both hands, one huge pale ghostly hand in a headscarfed grandmother's sleeve reaching out of it and landing a great slap at the far end of the box",
    "hurt": "knocked back a step, the nesting doll hugged to his chest, a wince, the smock shirt torn open across his chest and round belly, the felt vest ripped at one side, one trouser leg torn",
    "victory": "standing with his feet apart, the nesting doll held up at chest height, bowing his head to it in thanks, a fond sheepish smile",
-   "serious": "feet planted wide, the nesting doll held out to the right with its top half lifted off, the pale wisps gathered over it and glaring, his face set and obedient",
-   "leisure": "standing with his feet apart, the nesting doll tucked in the crook of his left arm, blowing on hot tea poured into one saucer held in his right hand",
+   "serious": "feet planted wide, the nesting doll clutched closed to his chest in both arms, the small pale headscarfed wisps leaning over his shoulders and glaring to the right, his face set and obedient",
+   "leisure": "standing with his feet apart, the big nesting doll tucked in the crook of his left arm, carving one tiny new doll held in that hand with a small knife, a fond smile",
    "rest": {
-    "pose": "sitting on the ground with his legs folded to one side, the nesting doll in his lap, eating one pickled cucumber",
+    "pose": "sitting on the ground with his legs stretched out wide, the nesting doll standing between his shoes, eating one pickled cucumber",
     "a": "a crunchy bite off the pickled cucumber",
     "b": "chewing, a pleased grin"
    },
@@ -2637,15 +2636,15 @@
    "splash": "rocking happily on wide-set bare feet, the gnarled oak staff held up before him in both hands as chartreuse leaves and honey-gold blossoms burst from it in a shower, a big carefree sunny smile at the viewer",
    "idle": "bare feet apart, the gnarled oak staff upright in his right hand with blossoms nodding at its top, his left hand resting on his round belly, a sunny look right",
    "windup": "bare feet apart, the oak staff drawn back upright beside him in both hands, green light gathering in its leaves",
-   "attack": "the oak staff swung down to the right from a wide stance, a line of thorny chartreuse vines bursting up from the ground to the right end of the box",
+   "attack": "a big batter's swing of the gnarled oak staff to the right, a spray of hard acorns flying off its leafy head and pelting the far end of the box",
    "hurt": "knocked back on his bare heels, the oak staff held before his chest, a startled pout, the vines on his forearms snapped, the leaf kilt torn at the hem, the vine belt still tied",
-   "victory": "standing with his bare feet apart, the oak staff in the crook of his arm, clapping his big hands happily, a sunny smile",
-   "serious": "bare feet planted wide, the oak staff thumped down upright beside him with thorns bursting along it, the sunny smile gone to a hurt frown, the eyes on the right",
-   "leisure": "sitting cross-legged, the oak staff leaning upright against his shoulder, letting one fat bumblebee crawl over his finger, beaming",
+   "victory": "standing with his bare feet apart, the oak staff in the crook of his arm, waving one big hand at head height to the right as if calling someone in for honey cakes, a sunny smile",
+   "serious": "bare feet planted wide, his big hands balled into fists at his sides, the oak staff leaning against his shoulder, his cheeks puffed in a hurt angry frown to the right",
+   "leisure": "sitting cross-legged, the oak staff leaning upright against his shoulder, blowing a tune on one blade of grass held between his thumbs, beaming",
    "rest": {
-    "pose": "sitting on the ground with his legs folded to one side, leaning back on one hand, the oak staff leaning against his shoulder, his face tipped up to the sun",
-    "a": "the eyes closed, basking",
-    "b": "a big contented yawn"
+    "pose": "sitting with one knee up and his arm draped over it, the oak staff leaning against his shoulder, sipping from one small wooden cup of birch sap",
+    "a": "a slow sip from the wooden cup",
+    "b": "a big contented sigh, a sunny smile"
    },
    "work": {
     "trade": "Nature",
@@ -2711,7 +2710,7 @@
    "shocked": "cartoonish: the red face gone white, the eyes two tiny dots, the beard braids sticking straight out"
   },
   "poses": {
-   "splash": "standing tall on wide-planted bare feet, the huge round lifting stone hugged against his chest in both arms, leaning back to show it off, a straining red-faced grin at the viewer",
+   "splash": "standing on wide-planted bare feet, the huge round lifting stone balanced on one shoulder under his hand, his other arm curled in a big biceps flex, a boastful red-faced grin at the viewer",
    "idle": "bare feet planted wide, the huge round lifting stone held at his hip under his right arm, his left fist thumping his chest, a big grin right",
    "windup": "bare feet wide, the huge lifting stone raised up beside his head in both hands, ready to heave",
    "attack": "a huge two-handed heave to the right, the round lifting stone hurled out level from his chest and flying to the right end of the box",
@@ -2726,9 +2725,9 @@
    },
    "work": {
     "trade": "Athletics",
-    "pose": "standing with his bare feet apart beside one small knee-high woodpile, the lifting stone at his feet, stacking short logs",
-    "a": "one short log lifted beside the small knee-high woodpile",
-    "b": "the short log set on top of the small knee-high woodpile"
+    "pose": "standing with his bare feet apart, the lifting stone at his feet, hoisting one full sack of sand from the ground onto his shoulder",
+    "a": "the full sack of sand gripped low at his knees",
+    "b": "the sack of sand heaved up onto his shoulder, a boastful grin"
    }
   },
   "_kit": [

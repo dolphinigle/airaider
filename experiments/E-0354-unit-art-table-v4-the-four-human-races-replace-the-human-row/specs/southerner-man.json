@@ -1999,9 +1999,9 @@
    },
    "work": {
     "trade": "Tailoring",
-    "pose": "sitting on his heels, the gourd flute tucked in his waist chain and the hemp rope coiled in his lap, stitching one bright silk sleeve with a needle",
-    "a": "the needle pushed into the silk sleeve",
-    "b": "the thread drawn out long, a flirty smile"
+    "pose": "standing with his feet apart, the gourd flute tucked in his waist chain and the hemp rope coiled over one shoulder, snipping one length of bright silk held up in his left hand with a pair of tailor's shears",
+    "a": "the tailor's shears open at the edge of the bright silk",
+    "b": "the tailor's shears snapped shut, a strip of bright silk falling, a flirty smile"
    }
   },
   "_kit": [
@@ -2062,12 +2062,12 @@
   "poses": {
    "splash": "swaying on one sandalled foot with the other crossed behind it, playing the reed pipe, the shepherd's crook hooked over his elbow, glowing fae lights and flower petals spiralling round him, a dreamy look at the viewer over the pipe",
    "idle": "feet apart in a loose slouch, the shepherd's crook planted upright in his right hand, the reed pipe held loosely in his left, a few fae lights drifting round him, a sleepy smile to the right",
-   "windup": "feet apart, the reed pipe raised to his lips, the shepherd's crook held upright in his other hand, fae lights gathering round him",
-   "attack": "a sharp trill on the reed pipe from a wide stance, a swarm of glowing fae lights and flower petals spiralling out to the right edge of the box, the shepherd's crook in his other hand",
+   "windup": "feet apart, the shepherd's crook drawn back upright across his body in both hands, the reed pipe tucked in his armlet, fae lights gathering on its hook",
+   "attack": "standing on the left, the shepherd's crook swept out low to the right at full reach like a reaping hook, glowing fae lights and flowers flaring at its hook, the reed pipe tucked in his armlet",
    "hurt": "knocked back onto his heels, the shepherd's crook held upright before him and the reed pipe clutched in his fist, a sleepy wince, the silk mantle ripped off his shoulder, the flower crown knocked crooked, one trouser leg torn",
    "victory": "standing with his feet apart, the shepherd's crook in the crook of his arm, playing a little tune on the reed pipe for the fae lights dancing round him, a dreamy smile",
    "serious": "feet planted apart, the shepherd's crook planted upright before him in both hands, the reed pipe tucked in his armlet, the fae lights circling fast and bright, the sleepy eyes opened hard",
-   "leisure": "standing with his feet apart, the shepherd's crook leaning upright against his shoulder and the reed pipe tucked in his armlet, weaving one new flower crown from daisies",
+   "leisure": "sitting on his heels, the shepherd's crook leaning against his shoulder and the reed pipe tucked in his armlet, trimming one new reed for a pipe with a small knife, a dreamy smile",
    "rest": {
     "pose": "sitting on the ground with his back against the shepherd's crook planted upright behind him, the reed pipe in his lap, dozing in a drift of petals",
     "a": "asleep, a petal settling on his nose",
@@ -2075,9 +2075,9 @@
    },
    "work": {
     "trade": "Nature",
-    "pose": "kneeling on one knee, the shepherd's crook planted upright beside him with the reed pipe tucked in his armlet, pressing one seedling into the soil before his knee",
-    "a": "the seedling lowered into a small hole before his knee",
-    "b": "the soil patted down round the seedling, a dreamy smile"
+    "pose": "standing with his feet apart, the shepherd's crook in the crook of his left arm and the reed pipe tucked in his armlet, sowing seed by the handful from one small pouch at his hip",
+    "a": "his right hand dipped into the small pouch at his hip",
+    "b": "his right arm swept out low to the right, seeds scattering from his hand, the small pouch at his hip"
    }
   },
   "_kit": [
@@ -2144,18 +2144,18 @@
    "attack": "the brass ewer poured out at his boots, a glowing stream of holy water racing along the ground to the right and bursting up as a fountain of golden light at the box's far end",
    "hurt": "knocked back onto his heels, the brass ewer hugged to his chest, a pained fatherly wince, the breastplate's strap snapped and the white tunic ripped open on his chest, the collar askew, one trouser leg torn",
    "victory": "standing with his feet apart, tipping the brass ewer so glowing water splashes over his own face and beard, eyes shut, a big laughing grin",
-   "serious": "feet planted apart, the brass ewer held out before him in both hands, holy light rising off its water, a stern fatherly glare to the right",
-   "leisure": "standing with his feet apart, the brass ewer at his hip, letting one small bird drink drops of glowing water from his fingertips, a soft smile",
+   "serious": "feet planted apart, arms folded across his broad chest, the brass ewer hanging from one hand by its handle, a stern fatherly glare to the right",
+   "leisure": "standing with his feet apart, the brass ewer hooked at his belt, pouring mint tea from one small teapot raised to shoulder height in a long stream into one small glass held at his waist, a warm smile",
    "rest": {
-    "pose": "sitting on the ground with one leg stretched out and the other knee up, the brass ewer in the crook of his arm, wringing out his wet beard with one hand",
+    "pose": "sitting on the ground with his legs stretched out wide in front of him, leaning back on one hand, the brass ewer in the crook of his other arm, wringing out his wet beard",
     "a": "squeezing water out of his beard, the ewer in his arm",
     "b": "a contented sigh, the beard dripping, the ewer in his arm"
    },
    "work": {
     "trade": "Doctor",
-    "pose": "kneeling on one knee, washing one rolled linen bandage in a small clay basin at his knee with glowing water poured from the brass ewer",
-    "a": "the brass ewer tipped over the bandage in the small clay basin",
-    "b": "the bandage wrung out over the small clay basin, the brass ewer set by his knee"
+    "pose": "standing with his feet apart, refilling one waterskin for the wounded from the brass ewer",
+    "a": "the brass ewer tipped, glowing water pouring into the neck of one waterskin held in his other hand",
+    "b": "the waterskin stoppered and held out to the right, the brass ewer at his hip, a warm smile"
    }
   },
   "_kit": [
@@ -2220,7 +2220,7 @@
    "hurt": "knocked back onto his heels, the fishing spear upright before him, the spirit turtle huddled at his feet, a wince, the sharkskin suit torn at one shoulder and down one side, the cloth wrap still tied",
    "victory": "standing with his feet apart, the fishing spear in the crook of his arm, giving the spirit turtle floating at chest height a gentle pat on its shell, a warm smile",
    "serious": "feet planted apart, the fishing spear angled forward in both hands, the spirit turtle floating before his chest like a glowing shield, the smile gone, eyes steady to the right",
-   "leisure": "crouched on his bare heels, the fishing spear leaning upright against his shoulder, feeding one strand of seaweed to the spirit turtle floating at his knee, smiling",
+   "leisure": "standing with his bare feet apart, the fishing spear leaning upright against his shoulder, blowing a long note on one conch shell held to his lips in both hands, the spirit turtle bobbing at his hip",
    "rest": {
     "pose": "sitting on the ground with his legs stretched out and crossed at the ankle, the fishing spear leaning against his shoulder, the spirit turtle dozing on his lap",
     "a": "both breathing slowly, the eyes closed",
@@ -2366,9 +2366,9 @@
   },
   "poses": {
    "splash": "feet apart, the tiger-sized sand wyrm coiling up round his legs with its head at his hip under his stroking hand, the curved sword held out low to the side, a cruel delighted smile at the viewer",
-   "idle": "feet apart, the curved sword held point-down at his right side, the sand wyrm coiled at his left foot with its head raised at his hip, a cruel smile to the right",
-   "windup": "feet apart, the curved sword drawn back upright beside his ear, the sand wyrm coiled to strike at his feet",
-   "attack": "a long sweeping slash to the right, the curved sword at full reach, the sand wyrm lunging out beside the blade with its jaws open in a spray of sand, ending inside the box",
+   "idle": "feet apart, his right hand resting on the head of the sand wyrm reared up at his right hip, the curved sword hanging point-down from his left hand, a cruel smile to the right",
+   "windup": "feet apart, the curved sword raised point-down beside his shoulder ready to stab the ground, the sand wyrm sinking into the sand at his feet",
+   "attack": "standing on the left, the curved sword stabbed point-down into the ground before his feet, the sand wyrm bursting up out of the ground at the far right end of the box in a fountain of sand, jaws wide",
    "hurt": "knocked back onto his heels, the curved sword up before his chest, the sand wyrm recoiling at his feet, a snarl, the gold collar knocked crooked, one bronze arm band snapped, the black kilt torn at the hem",
    "victory": "standing with his feet apart, the curved sword resting point-down beside him, tossing one small treat to the sand wyrm at his feet, a slow cruel laugh",
    "serious": "feet planted apart, the curved sword pointed down to the right, the sand wyrm rearing up beside him to his chest and hissing, a cold cruel stare",
@@ -2528,8 +2528,8 @@
    "serious": "feet planted apart, the gourd rattle held still before his chest, the pale wisps gone silent round him, the tired eyes suddenly sharp, a hard look to the right",
    "leisure": "standing with his feet apart, the gourd rattle hanging from his wrist, a finger stuck in each ear while small pale wisps doze round him, a sour face",
    "rest": {
-    "pose": "sitting hunched on his heels with his arms folded, the gourd rattle in his lap, dozing",
-    "a": "dozing, the chin on his chest",
+    "pose": "sitting with his knees drawn up and his arms folded on them, the gourd rattle hanging from his wrist, his chin on his arms, dozing",
+    "a": "dozing, the chin on his arms",
     "b": "one eye snapped open, grumbling"
    },
    "work": {
@@ -2595,11 +2595,11 @@
   },
   "poses": {
    "splash": "a big friendly stride across the panel, the basket of chillies on his hip, the small hoe held out at his side, offering one red chilli to the viewer with a warm open smile",
-   "idle": "feet apart, the small hoe held upright in his right hand, the basket of chillies on his left hip, a warm smile to the right",
+   "idle": "feet apart, the basket of chillies balanced on his right shoulder under one hand, the small hoe hanging from his left hand by his thigh, a warm smile to the right",
    "windup": "feet apart, the small hoe drawn back upright beside his head, the basket of chillies on his hip",
    "attack": "a fistful of red chillies flung out to the right from the basket, bursting into a cloud of stinging red spice that rolls to the right edge of the box, the small hoe in his other hand",
    "hurt": "knocked back onto his heels, the basket of chillies hugged to his chest and the small hoe in his fist, a wince, the kurta ripped open at the chest, one sleeve torn, the green waist cloth still tied",
-   "victory": "standing with his feet apart, the small hoe planted beside him, the basket on his hip, handing one chilli out to the right with a warm smile",
+   "victory": "standing with his feet apart, the small hoe planted beside him, the basket on his hip, a thumbs-up at chest height and a warm open grin",
    "serious": "feet planted apart, the small hoe gripped short like a hand axe before his chest, the basket on his hip, the warm smile gone, a firm look to the right",
    "leisure": "kneeling on one knee, the basket of chillies at his hip and the small hoe tucked in his waist cloth, writing a merc's home village on one little seed packet on his knee",
    "rest": {
@@ -2609,9 +2609,9 @@
    },
    "work": {
     "trade": "Nature",
-    "pose": "standing with his feet apart, the small hoe tucked in his waist cloth, picking ripe chillies off one small potted pepper plant into the basket on his hip",
-    "a": "one hand reaching into the potted pepper plant, the basket on his hip",
-    "b": "a red chilli dropped into the basket on his hip"
+    "pose": "standing with his feet apart, the basket of chillies on his hip, digging up one ginger root at his feet with the small hoe",
+    "a": "the small hoe chopped into the soil at his feet",
+    "b": "the ginger root lifted out on the hoe blade, a warm smile"
    }
   },
   "_kit": [
@@ -2671,15 +2671,15 @@
   },
   "poses": {
    "splash": "chest puffed out on wide-set bare feet, holding up one big pearl from the net of pearls at his hip, the diving knife in his other hand, water streaming off him, a cocky look at the viewer",
-   "idle": "bouncing on his bare toes with his feet apart, the diving knife held low in his right hand, the net of pearls tied at his hip, a cocky dripping grin to the right",
+   "idle": "feet apart with his chest puffed out, the diving knife held low in his right hand, his left fist on his hip, the net of pearls tied at his hip, a cocky dripping grin to the right",
    "windup": "feet apart and knees bent, the diving knife drawn back beside his cheek, the net of pearls at his hip, taking a deep breath",
    "attack": "a long diving lunge to the right, his body stretched low like a swimmer's stroke, the diving knife slashing at full reach in a spray of sea water, the net of pearls swinging at his hip, ending inside the box",
    "hurt": "knocked back onto his heels, the diving knife up before his chest, the net of pearls clutched to him with a few pearls spilling, a sputtering wince, scrapes on his arms, the red waist cord still tied",
    "victory": "standing with his feet apart, the diving knife tucked in his waist cord, holding up the net of pearls at chest height to show them off, a cocky dripping grin",
-   "serious": "a low crouch on his bare feet, the diving knife held reverse-grip before his chest, the net of pearls at his hip, the cocky grin gone, a steady look to the right",
-   "leisure": "standing with his feet apart, the diving knife tucked in his waist cord and the net of pearls at his hip, holding one huge breath with the cheeks puffed, timing himself on his fingers",
+   "serious": "feet planted apart, arms folded across his chest with the diving knife in one fist, the net of pearls at his hip, the cocky grin gone, a steady look to the right",
+   "leisure": "standing with his feet apart, the diving knife tucked in his waist cord and the net of pearls at his hip, admiring his own reflection in one big pearl held up to his eye, a cocky grin",
    "rest": {
-    "pose": "sitting on the ground with his knees apart and his arms resting on them, the diving knife and the net of pearls in his lap, shaking water out of one ear",
+    "pose": "sitting cross-legged, the diving knife and the net of pearls in his lap, shaking water out of one ear",
     "a": "the head tipped, shaking water out of one ear",
     "b": "the head straightened, a big satisfied grin"
    },

@@ -1982,11 +1982,11 @@
    "hurt": "knocked back a step, the nesting doll clutched to her chest, wincing, the headscarf knocked askew, the puffed sleeves torn, the apron and the skirt hem ripped, the bodice whole",
    "victory": "standing with her feet together, snapping the nesting doll shut and tucking the last tiny doll into her apron pocket with a wink",
    "serious": "feet apart, the smallest nesting doll held up between two fingers at eye level, glowing red, the grin gone sly and cold",
-   "leisure": "standing with one hip out, painting a new face on one small nesting doll held in her palm with a fine brush, squinting",
+   "leisure": "standing with one hip out, juggling three tiny painted nesting dolls in an arc at head height, the rest of the nesting dolls in her apron pocket, a sly rosy-cheeked grin",
    "rest": {
-    "pose": "sitting on the ground with her legs stretched out together, the nesting dolls in her lap, cracking sunflower seeds",
+    "pose": "standing at ease with her ankles crossed, the nesting dolls in her apron pocket, cracking sunflower seeds from one cupped palm",
     "a": "one sunflower seed cracked between her teeth",
-    "b": "the shell flicked away, a sly grin"
+    "b": "the shell flicked away, a sly rosy grin"
    },
    "work": {
     "trade": "Crafting",
@@ -2050,10 +2050,10 @@
    "shocked": "flustered: the eyes wide and shiny, both hands clutching at her flower crown, a little gasp, birch leaves swirling up round her"
   },
   "poses": {
-   "splash": "a light twirl on one bare foot, the milking pail swinging from one hand, the birch switch in the other trailing a shimmer of falling birch leaves, a soft warm smile at the viewer",
+   "splash": "kneeling on one knee, the milking pail beside her bare foot, one glowing birch leaf cupped to her lips in thanks to the woods, the birch switch in her other hand, a soft warm smile at the viewer",
    "idle": "standing barefoot with her feet together, the milking pail hanging from her left hand, the birch switch held down at her right side, birch leaves drifting round her",
    "windup": "barefoot with her feet apart, the birch switch drawn back beside her right ear, the milking pail hanging at her hip",
-   "attack": "standing barefoot on the left, the birch switch flicked out to the right, a whirling gust of glowing birch leaves streaming out to full reach, the milking pail at her hip",
+   "attack": "standing barefoot on the left, the birch switch cracked out to the right, one long silver lash of glamour whipping out from its tip to full reach, the milking pail at her hip",
    "hurt": "knocked back on her bare heels, the milking pail hugged to her chest and the birch switch in her fist, teary-eyed, the sheer outer skirt torn at the hem, the flower crown askew, the halter whole",
    "victory": "standing barefoot with her feet together, palms pressed together at her chin in thanks, the milking pail hanging from her wrist and the birch switch tucked in her girdle",
    "serious": "barefoot with her feet apart, the birch switch held upright before her face, the glamour flaring to a cold silver glow, the milking pail at her hip, the soft smile gone",
@@ -2073,7 +2073,8 @@
   "_kit": [
    "pail",
    "switch"
-  ]
+  ],
+  "posture": "kneeling"
  },
  "holy": {
   "_sheet": {
@@ -2128,10 +2129,10 @@
    "splash": "feet set apart and chin high, the glowing warhammer held upright before her face in both hands like a vow, the small round shield on her left arm, an earnest determined smile at the viewer",
    "idle": "feet staggered with the left foot forward, the small round shield on her left arm at chest height, the warhammer held upright in her right hand, its head glowing white",
    "windup": "feet staggered, the warhammer drawn back beside her right ear, the small round shield forward",
-   "attack": "a big stepping sideswing to the right, the warhammer swept out level at full reach trailing white holy light, a ring of light bursting at the end of the swing, the small round shield tucked in",
+   "attack": "the warhammer brought down hard on the ground ahead of her, glowing grey standing stones bursting up one after another to the right, the tallest at the far end of the box, the small round shield tucked in",
    "hurt": "knocked back a step behind the small round shield, the warhammer low, wincing, the surcoat torn at the hem and the grey leggings ripped, the breastplate whole",
    "victory": "standing with her feet apart, the small round shield on her arm, setting the warhammer head-down at her feet and bowing her head over it for a moment, a small earnest smile",
-   "serious": "feet braced apart, the small round shield held up beside her face, the warhammer cocked behind it glowing, her eyes hard",
+   "serious": "feet braced apart, the small round shield raised to her eyes, only her hard eyes showing above its rim, the warhammer's glowing head resting on the rim",
    "leisure": "standing with her feet apart, the warhammer hooked at her belt and the small round shield slung on her back, turning one smooth river stone over in her palm and smiling at it",
    "rest": {
     "pose": "sitting on the small round shield laid flat on the ground, her knees together and the warhammer leaning against her knee, rubbing her stone-sore palms",
@@ -2202,23 +2203,23 @@
   },
   "poses": {
    "splash": "eyes closed and feet apart, the bone-hung staff held upright before her, the knee-high glowing white arctic-fox spirit leaping in a ring round her legs, her serene face turned to the viewer",
-   "idle": "feet apart, the bone-hung staff upright in her left hand, the knee-high glowing fox spirit sitting at her right boot facing right",
-   "windup": "feet apart, the staff drawn back upright, its bones rattling, the knee-high fox spirit crouched at her boots ready to spring",
-   "attack": "standing on the left, the staff thrust out to the right, the glowing fox spirit pouncing out at full reach in a streak of white light, the bones on the staff rattling",
+   "idle": "standing with her feet together, the bone-hung staff in the crook of her left arm, both palms pressed together at her chest, the knee-high glowing fox spirit circling her boots, a serene faraway look to the right",
+   "windup": "feet apart, the bone-hung staff shaken upright toward the right, its bones rattling, the knee-high fox spirit crouched at her boots with its haunches raised to pounce",
+   "attack": "standing on the left, the bone-hung staff shaken toward the right, the glowing arctic fox spirit leaping in a high arc and diving nose-first into the ground at the far end of the box in a burst of ice shards",
    "hurt": "knocked back on one heel, the staff held upright before her, the fox spirit flattened at her boots, the fox-fur collar torn and the dress fringe ripped, the dress whole over the bust",
-   "victory": "standing with her feet together, the staff in the crook of her arm, the knee-high fox spirit jumping up against her knees as she pats its head, a serene smile",
-   "serious": "feet planted, the staff held upright before her face, eyes closed, the knee-high fox spirit's glowing fur bristling at her boots",
+   "victory": "standing with her feet together, the bone-hung staff in the crook of her arm, two fingers raised in a blessing at face height, eyes closed, a serene smile, the knee-high fox spirit sitting up proud at her boots",
+   "serious": "feet planted, the bone-hung staff in her right hand, her left palm held flat over the bristling fox spirit at her boots, her eyes open at last and glowing pale, a still hard stare to the right",
    "leisure": "standing with her feet apart, the staff leaning upright against her shoulder, the knee-high fox spirit at her boots, stuffing one huge round loaf of bread into her cheeks",
    "rest": {
-    "pose": "sitting on her heels, the staff laid across her thighs, the small fox spirit curled up in her lap, meditating",
+    "pose": "lying curled on one side with her knees drawn up, the bone-hung staff laid along her back, the small fox spirit curled against her belly",
     "a": "eyes closed, the fox spirit asleep",
-    "b": "a stomach growl, one eye opening, the fox spirit's ears pricking"
+    "b": "a loud stomach growl, one eye opening, the fox spirit's ears pricking"
    },
    "work": {
     "trade": "Nature",
-    "pose": "standing with her feet apart, the staff leaning upright against her shoulder, the knee-high fox spirit at her boots, sowing seed from one small pouch on her hip",
-    "a": "her hand dipped into the small seed pouch",
-    "b": "her hand swept out low, seed scattering in an arc, the seed pouch at her hip"
+    "pose": "standing with her feet apart, the bone-hung staff leaning upright against her shoulder, the knee-high fox spirit at her boots, harvesting one big cabbage at her feet with a short knife",
+    "a": "bent forward, the short knife at the stem of the big cabbage at her feet",
+    "b": "straightened up, the big cabbage held up in both hands, a hungry serene smile"
    }
   },
   "_kit": [
@@ -2361,15 +2362,15 @@
    "serious": "feet planted apart, whispering to the sabre held upright a hand's width from her face, the dragon spirit's eye glowing beside her own",
    "leisure": "standing with her weight on one hip, the sabre at her sword belt, scribbling the next chapter of her own epic in one small notebook, grinning",
    "rest": {
-    "pose": "kneeling on one knee, the sabre planted point-down before her, her forearm resting on her raised knee",
-    "a": "head bowed, catching her breath",
-    "b": "head lifted, a dramatic smirk"
+    "pose": "sitting with her knees drawn up and her arms round them, the sabre leaning upright against her shoulder, whispering a bedtime story to it",
+    "a": "whispering to the sabre, eyes half-closed",
+    "b": "dozing off mid-word, her cheek on her knees, the dragon spirit flickering low on the blade"
    },
    "work": {
     "trade": "Smithing",
-    "pose": "standing with her feet apart, the sabre at her sword belt, sharpening one company spearhead on a small whetstone held in her left palm",
-    "a": "the spearhead set at the top of the whetstone in her palm",
-    "b": "the spearhead drawn down along the whetstone, a few sparks"
+    "pose": "standing with her feet apart over a small anvil at knee height, the sabre at her sword belt, beating one red-hot cavalry horseshoe held in tongs with a hammer",
+    "a": "the hammer drawn up to chest height, the red-hot horseshoe in the tongs on the small anvil",
+    "b": "the hammer struck down on the horseshoe on the small anvil, sparks flying"
    }
   },
   "_kit": [
@@ -2428,17 +2429,17 @@
   },
   "poses": {
    "splash": "posed with one hip out, the greatcoat open, one long white glove resting on the head of the waist-high silky borzoi standing at her side, a cool satisfied smile at the viewer",
-   "idle": "feet apart, the waist-high borzoi standing at her right boot facing right, her left gloved hand on its back, her right hand on her hip",
+   "idle": "feet apart, chin raised, one gloved hand lifted at shoulder height in a signal, the waist-high borzoi standing a step ahead of her boots facing right and waiting, her other hand on her hip",
    "windup": "feet apart, the waist-high borzoi crouched low at her boots facing right, her gloved hand lifted beside her cheek about to signal",
-   "attack": "standing on the left with one gloved arm flung out to the right, the borzoi springing from her side in a long lunge across the box, jaws open",
+   "attack": "standing on the left with her chin raised, a snap of her gloved fingers beside her cheek, the borzoi stretched out flat in one long racing leap across the box, jaws open at the far end",
    "hurt": "knocked back on one heeled boot, the borzoi pressed against her legs, the greatcoat hem torn and one fur cuff ripped, the gown whole over the bust",
    "victory": "standing with her feet together, the borzoi sitting at her side, one gloved hand held up at chest height as if waiting for applause, chin raised",
    "serious": "feet apart, the waist-high borzoi standing stiff at her boots with its hackles up, her gloved finger pointed to the right, a cold stare",
-   "leisure": "standing with her weight on one hip, the borzoi sitting up at her side, feeding it one small biscuit from her gloved fingers",
+   "leisure": "standing with her weight on one hip, the borzoi sitting up at her side, fanning herself with one white lace fan, chin raised, a cool satisfied smile",
    "rest": {
-    "pose": "sitting on the ground with her legs stretched out together, leaning back against the borzoi lying beside her",
-    "a": "eyes closed, one gloved hand on the borzoi's head",
-    "b": "the borzoi licking her cheek, a cool little smile"
+    "pose": "standing with her heeled boots crossed at the ankle, one elbow resting on the back of the waist-high borzoi standing still beside her, one small teacup in her other hand",
+    "a": "a dainty sip from the teacup",
+    "b": "the teacup lowered, a cool little sigh"
    },
    "work": {
     "trade": "Animal handling",
@@ -2504,21 +2505,21 @@
    "splash": "stepping forward with a huff, the burning straw effigy on its pole thrust out to the side with small pale winter spirits spilling off it, her other fist on her hip, an irritated flushed glare at the viewer",
    "idle": "feet apart, the effigy pole held short and upright beside her in her right hand, the burning straw figure at shoulder height, small pale spirits drifting off it",
    "windup": "feet apart, the effigy pole drawn back upright beside her, the straw figure's flames flaring",
-   "attack": "standing on the left, the effigy pole swung forward to the right, a swarm of small pale winter spirits flying out from the burning straw figure and bursting in frost at full reach",
+   "attack": "standing on the left, the burning effigy pole swept low along the ground to the right, a line of pale frost racing out from the straw figure and bursting up into ice spikes at the far end of the box",
    "hurt": "knocked back on one heel, the effigy pole hugged to her chest, wincing, the straw fringe torn and the ribbons ripped, the bra top and the shorts whole",
    "victory": "standing with her feet apart, stamping one sandal, the effigy pole tucked in the crook of her arm, a flushed pout with the chin turned up and away",
    "serious": "feet apart, the effigy pole planted upright beside her, blowing on the straw figure so its flames flare pale blue, a hard glare",
    "leisure": "standing with her weight on one leg, the effigy pole leaning upright against her shoulder, plaiting one small new straw doll in her hands, grumbling",
    "rest": {
-    "pose": "sitting on her heels with her knees together, the effigy pole leaning against her shoulder, warming her hands at the straw figure's flames",
-    "a": "both hands held up to the flames",
-    "b": "rubbing her hands together, a small satisfied huff"
+    "pose": "standing with her arms folded and her weight on one leg, the effigy pole leaning against her shoulder, pretending not to doze",
+    "a": "eyes drooping shut, the arms still folded",
+    "b": "jerking awake, a flushed glare"
    },
    "work": {
     "trade": "Crafting",
-    "pose": "standing with her feet apart, the effigy pole leaning upright against her shoulder, twisting one length of straw rope between her palms",
-    "a": "the straw rope twisted in both palms at her waist",
-    "b": "the twisted straw rope pulled taut between her hands, longer"
+    "pose": "standing with her feet apart, the effigy pole leaning upright against her shoulder, binding one straw broom: a bundle of straw tied round a short handle with cord",
+    "a": "the cord wrapped round the straw bundle on the short handle",
+    "b": "the cord pulled tight, the straw broom held up, a grumpy huff"
    }
   },
   "_kit": [
@@ -2576,14 +2577,14 @@
    "shocked": "flustered: both hands clasped to her cheeks, the eyes wide and teary, a little squeak, a sweat drop"
   },
   "poses": {
-   "splash": "offering one mushroom toward the viewer with a sweet gentle smile, her feet apart, the willow staff planted at an angle beside her with the bog-lantern glowing, the basket of mushrooms on her arm",
+   "splash": "crouched on her heels with her long robe gathered round her, one mushroom held up beside her face, the willow staff upright in her other hand, its bog-lantern glowing, the basket at her hip, a sweet smile at the viewer",
    "idle": "standing with her feet together, the willow staff upright in her right hand with the little bog-lantern swinging, the basket of mushrooms on her left arm",
    "windup": "feet apart, the willow staff drawn back upright, the bog-lantern flaring green, the basket on her arm",
    "attack": "standing on the left, the willow staff swept out to the right, a creeping wave of bog water and reaching roots surging along the ground to full reach",
    "hurt": "knocked back on one heel, the willow staff upright before her, the basket spilling mushrooms, the robe hem torn and the sleeves ripped, the robe whole over the bust",
    "victory": "standing with her feet together, the willow staff in the crook of her arm and the basket on her arm, hands clasped at her cheek, a sweet happy smile",
-   "serious": "feet apart, the willow staff planted upright beside her, the bog-lantern blazing cold green, the sweet smile gone cold, eyes narrowed",
-   "leisure": "standing with her weight on one hip, the willow staff leaning upright against her shoulder, the basket on her arm, sniffing one small bunch of wild herbs with a blissful smile",
+   "serious": "feet apart, the willow staff tilted forward so the bog-lantern swings out before her face at head height, its cold green light on her narrowed eyes, the sweet smile gone cold",
+   "leisure": "standing with her weight on one hip, the willow staff leaning upright against her shoulder, the basket on her arm, stringing one necklace of red rowan berries on a thread, a sweet smile",
    "rest": {
     "pose": "sitting on the ground with her legs stretched out together, the willow staff leaning against her shoulder, the basket of mushrooms in her lap",
     "a": "one berry picked from the basket",
@@ -2591,14 +2592,15 @@
    },
    "work": {
     "trade": "Nature",
-    "pose": "kneeling on one knee, the willow staff leaning against her shoulder and the basket at her hip, planting one seedling with a small trowel",
-    "a": "the small trowel digging a hole, the seedling in her other hand",
-    "b": "the seedling set in the hole, soil patted down round it with the small trowel"
+    "pose": "standing with her feet apart, the willow staff leaning against her shoulder, sowing seed by the handful from the basket on her hip",
+    "a": "her hand dipped into the basket on her hip",
+    "b": "her arm swept out low to the right, seed scattering in an arc, the basket on her hip"
    }
   },
   "_kit": [
    "staff"
-  ]
+  ],
+  "posture": "crouching"
  },
  "athletics": {
   "_sheet": {
@@ -2651,9 +2653,9 @@
   },
   "poses": {
    "splash": "barefoot with her feet planted wide, wringing out her wet copper-gold hair with both hands, droplets flying and breath steaming, the wooden ice-pick dangling on its cord from her wrist, a fierce laughing grin at the viewer",
-   "idle": "standing barefoot with her feet apart, the wooden ice-pick gripped point-down in her right fist on its cord, the fur towel round her neck, bouncing to stay warm",
+   "idle": "standing barefoot with her feet apart, the wooden ice-pick gripped point-down in her right fist on its cord, her left hand clutching the white fur wrap at her shoulders, breath steaming, a fierce grin to the right",
    "windup": "barefoot with her feet apart, the wooden ice-pick drawn back beside her ear on its cord",
-   "attack": "a whipping throw of the wooden ice-pick on its cord to the right, the cord snapping taut at full reach and the pick striking, her bare front foot planted",
+   "attack": "a hard stepping overhand strike down to the right with the wooden ice-pick, ice shards bursting up where it bites at full reach, its cord trailing from her wrist",
    "hurt": "knocked back on her bare heels, the ice-pick in her fist, wincing, the fur wrap torn and its edge ripped, the bandeau and the sarong whole",
    "victory": "standing barefoot with her feet apart, arms flung wide at shoulder height, the ice-pick on its cord at her wrist, head thrown back laughing, steam rising off her shoulders",
    "serious": "barefoot with her feet planted wide, the ice-pick held point-up before her chest, breath steaming, the grin gone",

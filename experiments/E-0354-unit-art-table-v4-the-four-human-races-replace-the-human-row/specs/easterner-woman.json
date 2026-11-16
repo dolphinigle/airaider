@@ -2179,9 +2179,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "standing with her feet apart, the goblin dice in a little pouch at her hip, dealing playing cards from the deck in her left hand with a flourish",
-    "a": "one card flicked off the deck",
-    "b": "the card snapped down with a flourish, a wink"
+    "pose": "standing with her feet apart, shaking the two glowing goblin dice in one small wooden dice cup",
+    "a": "the small wooden dice cup rattled beside her ear, the goblin dice inside, a cocky grin",
+    "b": "the small wooden dice cup slammed upside down on her open palm, the goblin dice under it, a wink"
    }
   },
   "_kit": [
@@ -2249,9 +2249,9 @@
    "serious": "feet planted apart, the bronze mirror held out at arm's length toward the right with a steady beam from it, her free hand lifted palm-out at shoulder height",
    "leisure": "crouched on her heels, the bronze mirror hanging at her sash, one small sparrow perched on her fingertip, feeding it a seed",
    "rest": {
-    "pose": "sitting on the ground with one knee up and her forearm across it, the bronze mirror propped against her shin",
-    "a": "eyes closed, a slow breath",
-    "b": "one eye opened, a small smile"
+    "pose": "lying curled on one side with her knees drawn up, the bronze mirror hugged to her chest, asleep",
+    "a": "asleep, a peaceful face",
+    "b": "a small sigh, curling a little tighter round the mirror"
    },
    "work": {
     "trade": "Doctor",
@@ -2325,9 +2325,9 @@
    "serious": "feet apart, the sakaki branch held out to the right at arm's length, the snow-monkey spirit crouched at her boots with its fur on end, both staring right",
    "leisure": "standing with her feet together, the sakaki branch tucked in her rope belt, the glowing snow-monkey spirit perched on her forearm combing through the end of her long hair with its fingers",
    "rest": {
-    "pose": "sitting in seiza on her heels, the sakaki branch across her lap, the snow-monkey spirit curled asleep against her knees, her eyes closed",
-    "a": "eyes closed, breathing slow",
-    "b": "the monkey patting her cheek, one eye opened"
+    "pose": "sitting with her legs folded to one side, the sakaki branch across her lap, the snow-monkey spirit curled asleep on top of her head",
+    "a": "eyes closed, breathing slow, the monkey asleep on her head",
+    "b": "the monkey patting her forehead, one wary eye opened"
    },
    "work": {
     "trade": "Survival",
@@ -2400,11 +2400,11 @@
    "hurt": "knocked back a step, the string of paper cranes wrapped round her as a glowing screen, wincing, the kimono's sleeves and hem torn and the apron-cloth ripped at the edge, the obi tied whole",
    "victory": "standing with her feet together, the string of cranes over her forearm, holding up one new paper crane at chest height in both hands, counting it with a bright tearful smile",
    "serious": "kneeling on one knee, both hands cupped round one paper crane before her chest, the strings of glowing paper cranes circling her in a slow ring, a determined frown",
-   "leisure": "sitting with her legs folded to one side, the strings of paper cranes hanging from her obi, writing a wish on one paper strip with a brush, humming",
+   "leisure": "standing with her sandals together, the strings of paper cranes hanging from her obi, playing one wooden kendama, its ball in mid-air above the cup, an earnest frown of focus",
    "rest": {
-    "pose": "kneeling in seiza on her heels, the string of paper cranes in her lap, one half-folded paper crane in her fingers",
-    "a": "nodding off, the head drooping forward",
-    "b": "jolting awake, folding again"
+    "pose": "lying curled on one side with her knees drawn up, the string of paper cranes held in her arms, one half-folded paper crane in her fingers",
+    "a": "asleep, the half-folded crane in her fingers",
+    "b": "mumbling a count in her sleep, a tiny smile"
    },
    "work": {
     "trade": "Crafting",
@@ -2475,7 +2475,7 @@
    "windup": "feet apart, the pearl orb drawn back beside her shoulder, the jade serpent rearing up from her wrist with its jaws open",
    "attack": "standing on the left with her feet apart, the pearl orb thrust out to the right, the jade spirit serpent shooting out from her arm along a stream of green light to full reach",
    "hurt": "knocked back a step, the pearl orb clutched to her chest, the jade serpent wound tight round her wrist, a scandalised gasp, the sheer gold sleeves torn and the skirt's hem ripped, the gown whole over the bust",
-   "victory": "standing with her heels together, the pearl orb lifted at shoulder height, an 'ohoho' laugh behind the back of her other hand, the jade serpent coiled on her arm",
+   "victory": "standing with her heels together and her chin high, one hand held out palm-down as if for a kiss, the pearl orb balanced on her other palm, the jade serpent bowing its head on her arm, a haughty regal smile",
    "serious": "chin high with her heels together, the pearl orb held before her face, the jade serpent rearing from her forearm toward the right, a cold imperious glare along it",
    "leisure": "standing with her heels together and her chin high, the jade serpent coiled round her forearm, polishing the pearl orb with a silk handkerchief and admiring her reflection in it",
    "rest": {
@@ -2547,8 +2547,8 @@
    "shocked": "cartoonish: the eyes gone huge and round as an owl's, the choppy hair puffed up like ruffled feathers, a squiggle mouth"
   },
   "poses": {
-   "splash": "lunging forward on one foot, flinging the big eagle-owl off her gloved left arm, its broad wings spread across the panel, the short hunting bow in her right hand, a cocky grin at the viewer",
-   "idle": "standing with her feet apart, the big eagle-owl perched on her gloved left forearm at chest height, the short hunting bow held low in her right hand, a cocky grin to the right",
+   "splash": "kneeling on one knee, the short hunting bow drawn and aimed up at a steep angle, the big eagle-owl perched on her gloved left shoulder with its wings half-raised, a cocky grin at the viewer",
+   "idle": "standing with her feet apart, the big eagle-owl perched on her gloved left shoulder, the short hunting bow held upright in her right hand, a cocky grin to the right",
    "windup": "crouched with her knees bent, one arrow nocked on the short hunting bow and half drawn, the big eagle-owl hunched at her feet with its wings half spread",
    "attack": "standing on the left with her feet apart, the short hunting bow loosing one arrow to the right, the big eagle-owl swooping out low beside it with its talons stretched forward, ending inside the box",
    "hurt": "knocked back on one heel, the gloved arm up before her face, the short hunting bow in her other hand, the eagle-owl flapping at her feet, the hip fringe and the glove's cuff torn, the boots scuffed, the bodysuit whole",
@@ -2570,7 +2570,8 @@
   "_kit": [
    "bow"
   ],
-  "_companion": "owl"
+  "_companion": "owl",
+  "posture": "kneeling"
  },
  "unorthodox-spirit": {
   "_sheet": {
@@ -2701,8 +2702,8 @@
    "shocked": "flustered: the cheeks pink, the eyes blinking fast, the mouth a surprised little 'o', the straw hat slipping over one eye"
   },
   "poses": {
-   "splash": "turning on one bare foot, one big lotus leaf held up like a parasol, the bamboo basket of lotus roots swinging on her forearm, the sickle in her sash, a sunny smile at the viewer",
-   "idle": "standing with her bare feet apart, the bamboo basket of lotus roots on her left hip, the small sickle held loosely in her right hand by her thigh, gazing off dreamily",
+   "splash": "on one bare foot with the other kicked up behind her, the big lotus leaf held overhead like a parasol, the bamboo basket of lotus roots on her forearm, the sickle in her sash, a sunny smile at the viewer",
+   "idle": "standing with her bare feet apart, the bamboo basket of lotus roots balanced on her head under one steadying hand, the small sickle tucked in her sash, gazing off dreamily to the right",
    "windup": "feet apart, the small sickle drawn back beside her ear, one long lotus root pulled from the basket on her hip in her other hand",
    "attack": "a sidearm throw to the right, one long lotus root whirling out end over end to full reach, the small sickle in her other hand, the basket bouncing on her hip",
    "hurt": "knocked back a step, the bamboo basket hugged to her chest with lotus roots tumbling out, the sickle in her fist, the straw hat askew, the tunic sleeves and rolled trouser legs torn, the tunic whole",
@@ -2710,7 +2711,7 @@
    "serious": "feet apart, the small sickle held up before her face, the bamboo basket on her hip, frowning to the right as if someone stepped on her lotus",
    "leisure": "crouched on her heels, the bamboo basket at her hip and the sickle in her sash, chatting to one lotus bud cupped in both hands, nodding along",
    "rest": {
-    "pose": "sitting with her legs folded to one side, the bamboo basket against her hip and the sickle in her sash, one big lotus leaf held up beside her hat as a parasol",
+    "pose": "sitting cross-legged, the bamboo basket against her knee and the sickle in her sash, one big lotus leaf held up beside her straw hat as a parasol",
     "a": "eyes closed, swaying gently",
     "b": "a little hum, the lotus leaf tilted"
    },
@@ -2777,12 +2778,12 @@
   },
   "poses": {
    "splash": "a diving leap sideways across the panel, arms stretched forward together and body straight, the iron abalone hook in her leading hand, the round gourd float bouncing at her hip in its net, grinning at the viewer",
-   "idle": "bouncing barefoot with her feet apart, the round gourd float hugged under her left arm, the iron abalone hook in her right hand, the net bag of shellfish at her hip",
+   "idle": "standing with her bare feet apart, rolling her right shoulder in a loosening circle, the gourd float under her left arm, the iron abalone hook in her right hand, the net bag at her hip, a grin to the right",
    "windup": "feet apart, the round gourd float swung back in its net beside her shoulder, the abalone hook in her other hand",
    "attack": "standing on the left with her bare feet apart, the round gourd float swung out to the right in its net at full reach like a flail, the abalone hook in her other hand",
    "hurt": "knocked back on her bare heels, the round gourd float hugged to her chest, a gasp, the headcloth knocked loose and the net bag torn, the wrap top and the shorts whole",
    "victory": "standing barefoot with her feet apart, the round gourd float under one arm, gulping a big breath and giving one thumbs-up at chest height",
-   "serious": "crouched low on her bare feet, the abalone hook held point-out before her, the round gourd float at her hip, the eyes sharp to the right",
+   "serious": "standing with her bare feet apart, the iron abalone hook gripped point-down in her fist, the gourd float at her hip, drawing one deep breath with her chest swelling, the eyes sharp to the right",
    "leisure": "standing barefoot with her weight on one hip, the round gourd float under her arm, holding her breath with the cheeks puffed, counting on the fingers of one hand",
    "rest": {
     "pose": "sitting on the round gourd float with her bare feet apart, prying open one sea urchin with the abalone hook",
