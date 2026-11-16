@@ -267,7 +267,7 @@ const BUILD_MATERIALS = {"wood": 1, "planks": 2, "stone": 2, "iron": 3, "clay": 
 // Each good's approximate tier: when it comes into play (its first use, directly or through what it makes). A balance frame only; tiers are not in the game (designer).
 const GOOD_TIER = {
   "vegetables": 1, "flax": 1, "herbs": 1, "wood": 1, "water": 1, "linen": 1,
-  "grain": 2, "mushrooms": 2, "fruit": 2, "flowers": 2, "milk": 2, "meat": 2, "hides": 2, "fish": 2, "coal": 2, "woodenware": 2, "planks": 2, "rope": 2, "games": 2, "parchment": 2, "leather": 2, "basic clothes": 2, "boots": 2, "bandages": 2, "oil": 2, "soap": 2, "salve": 2, "juice": 2, "gruel": 2,
+  "grain": 2, "mushrooms": 2, "fruit": 2, "flowers": 2, "milk": 2, "meat": 3, "hides": 2, "fish": 2, "coal": 2, "woodenware": 2, "planks": 2, "rope": 2, "games": 2, "parchment": 2, "leather": 2, "basic clothes": 2, "boots": 2, "bandages": 2, "oil": 2, "soap": 2, "salve": 2, "juice": 2, "gruel": 2,
   "wool": 3, "honey": 3, "fertilizer": 3, "sand": 3, "iron ore": 3, "clay": 3, "pottery": 3, "practice weapons": 3, "cloak": 3, "gloves": 3, "belts and clasps": 3, "iron": 3, "steel": 3, "iron tools": 3, "steel tools": 3, "glassware": 3, "cages": 3, "spirits": 3, "potion": 3, "meal": 3, "bread": 3, "cheese": 3, "tea": 3, "beer": 3, "wine": 3,
   "beasts": 4, "gems": 4, "stone": 2, "salt": 3, "fine clothes": 4, "fine boots": 4, "jewelry": 4, "dye": 4, "medicines": 4, "liqueur": 4, "ink": 4, "feast": 4, "sweets": 4, "fragrance": 4, "frost essence": 4, "spirit essence": 4, "dark essence": 4, "fire essence": 4, "lightning essence": 4, "strong fertilizer": 4,
 };
@@ -280,8 +280,8 @@ const NEEDS = {
   Hygiene: {1: [["Hot bath", ["wood"]]], 2: [["Soap", ["soap"]], ["Very hot bath", ["coal"]], ["Bath oil", ["oil"]]],
     3: [["Towels", ["wool"]], ["Bath salts", ["salt"]]],
     4: [["Steam room", ["fire essence"]], ["Hair dye", ["dye"]], ["Perfume", ["fragrance"]]]},
-  Food: {1: [["Raw vegetables", ["vegetables"]]], 2: [["Meat", ["meat"]], ["Fish", ["fish"]], ["Fruit", ["fruit"]], ["Mushrooms", ["mushrooms"]]],
-    3: [["Meal", ["meal"]], ["Bread", ["bread"]], ["Cheese", ["cheese"]]],
+  Food: {1: [["Raw vegetables", ["vegetables"]]], 2: [["Fish", ["fish"]], ["Fruit", ["fruit"]], ["Mushrooms", ["mushrooms"]]],
+    3: [["Meat", ["meat"]], ["Meal", ["meal"]], ["Bread", ["bread"]], ["Cheese", ["cheese"]]],
     4: [["Sweets", ["sweets"]], ["Feast", ["feast"]], ["open slot", []]]},
   Drink: {1: [["Water", ["water"]]], 2: [["Milk", ["milk"]], ["Juice", ["juice"]], ["Woodenware", ["woodenware"]]],
     3: [["Beer", ["beer"]], ["Wine", ["wine"]], ["Tea", ["tea"]]],
@@ -302,8 +302,8 @@ const TERROR = {
     3: [["Bread", ["bread"]], ["Juice", ["juice"]], ["Boots", ["boots"]], ["Woodenware", ["woodenware"]], ["Yard bath", ["wood"]]],
     4: [["Meal", ["meal"]], ["Cloak", ["cloak"]], ["Cheese", ["cheese"]], ["Potions", ["potion"]], ["Beer", ["beer"]], ["Games", ["games"]]]},
   Discipline: {1: [["Hauling wood", ["wood"]]],
-    2: [["Rope", ["rope"]], ["Meat", ["meat"]], ["Leather", ["leather"]], ["Breaking stone", ["stone"]]],
-    3: [["Iron tools", ["iron tools"]], ["Practice weapons", ["practice weapons"]], ["Cages", ["cages"]]],
+    2: [["Rope", ["rope"]], ["Leather", ["leather"]], ["Breaking stone", ["stone"]]],
+    3: [["Meat", ["meat"]], ["Iron tools", ["iron tools"]], ["Practice weapons", ["practice weapons"]], ["Cages", ["cages"]]],
     4: [["Dark essence", ["dark essence"]], ["Steel tools", ["steel tools"]], ["Beasts", ["beasts"]]]},
 };
 const PRESTIGE = {
@@ -349,9 +349,9 @@ const BUILDINGS = [
     ["Farm", "settled", job("Farmer", "Nature", 0), ["vegetables"], "Unlocks around tier 1.",
       [["y", "flax", 1], ["y", "grain", 2], ["y", "fruit", 2], ["y", "flowers", 2], ["t", "Watering", 2, ["water"]], ["t", "Fertilizing", 3, ["fertilizer"]], ["t", "Rich Soil", 4, ["strong fertilizer"]]], "", ""],
     ["Pasture", "settled", job("Herder", "Animal Handling", 0), ["milk"], "Unlocks around tier 2.",
-      [["y", "meat", 2], ["y", "hides", 2], ["y", "wool", 3], ["y", "honey", 3], ["y", "fertilizer", 3], ["y", "beasts", 4], ["t", "Animal Treats", 2, ["gruel"]], ["t", "Salt Lick", 4, ["salt"]], ["t", "Blessed Herd", 4, ["spirit essence"]]], "", "Honey from flowers; beasts from cages + meat."],
+      [["y", "meat", 3], ["y", "hides", 2], ["y", "wool", 3], ["y", "honey", 3], ["y", "fertilizer", 3], ["y", "beasts", 4], ["t", "Animal Treats", 2, ["gruel"]], ["t", "Salt Lick", 4, ["salt"]], ["t", "Blessed Herd", 4, ["spirit essence"]]], "", "Honey from flowers; beasts from cages + meat."],
     ["Hunter's Lodge", "settled", job("Hunter", "Survival", 0), ["herbs"], "Unlocks around tier 1.",
-      [["y", "meat", 2], ["y", "hides", 2], ["y", "fish", 2], ["y", "mushrooms", 2], ["t", "Snares", 2, ["rope"]], ["t", "Hunting Gloves", 3, ["gloves"]], ["t", "Cage Traps", 3, ["cages"]]], "", ""],
+      [["y", "meat", 3], ["y", "hides", 2], ["y", "fish", 2], ["y", "mushrooms", 2], ["t", "Snares", 2, ["rope"]], ["t", "Hunting Gloves", 3, ["gloves"]], ["t", "Cage Traps", 3, ["cages"]]], "", ""],
     ["Work Yard", "settled", job("Laborer", "Athletics", 0), ["wood"], "Unlocks around tier 1.",
       [["y", "water", 1], ["y", "sand", 3], ["y", "clay", 3], ["t", "Rope Slings", 2, ["rope"]], ["t", "Work Boots", 3, ["boots"]], ["t", "Hobnailed Boots", 4, ["fine boots"]]], "", ""],
     ["Mine", "settled", job("Miner", "Mining", 0), ["coal"], "Unlocks around tier 2.",

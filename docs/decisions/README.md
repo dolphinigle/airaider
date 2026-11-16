@@ -767,4 +767,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0888](D-0888-gloves-a-new-good-for-clothing-tier-3.md) | Gloves, a new good (leather + wool at the Tailor), fill the Clothing need's tier 3 | accepted | designer | 2026-11-17 |
 | [D-0889](D-0889-the-smithy-s-tier-3-toggle-is-smith-s-gloves.md) | The Smithy's tier-3 toggle is Smith's Gloves (gloves), replacing Coal Fire (coal) | accepted | designer | 2026-11-17 |
 | [D-0890](D-0890-the-hunter-s-lodge-s-tier-3-toggle-is-hunting-gloves.md) | The Hunter's Lodge's tier-3 Gear Belts toggle (leather) becomes Hunting Gloves (gloves) | accepted | designer | 2026-11-17 |
+| [D-0891](D-0891-meat-is-a-tier-3-good.md) | Meat is a tier-3 good; it moves to the Food need's tier 3 | accepted | designer | 2026-11-17 |
 <!-- index:end -->
