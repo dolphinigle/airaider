@@ -1,5 +1,6 @@
 // Bugs found by playing the text UI (E-0039 playtest rounds): one test per fix.
 import { describe, expect, it } from 'vitest';
+import { openBeds } from './unlock-helpers';
 import { choices, newGame, step } from '../src/engine';
 import { estimateFight } from '../src/engine/fight';
 import { applyBaseCommand, costText, seedGold } from '../src/engine/base';
@@ -274,7 +275,7 @@ describe('E-0042 playtest round 6 fixes', () => {
     expect(traderAtWork(s)).toBe(false);
     s.quest.market = restockMarket(s);
     s = step(s, { t: 'open', screen: 'market' }).state;
-    expect(renderScreen(s, choices(s))).toContain('the Trader is away on the quest: goods only, recruits and other Unknowns need a Trader');
+    expect(renderScreen(s, choices(s))).toContain('the Trader is away on the quest: the small stock of goods'); // D-0795
     const ids = new Set(choices(s).flatMap(c => (c.cmd.t === 'buyWare' ? [c.cmd.ware] : [])));
     expect(s.quest.market.filter(w => ids.has(w.id)).every(w => !w.needsTrader)).toBe(true);
     expect(s.quest.market.filter(w => w.needsTrader).length).toBeGreaterThan(0);
@@ -285,7 +286,9 @@ describe('E-0042 playtest round 6 fixes', () => {
     s.gold = 1e4; s.stock.wood = 100;
     const top = [...s.roster.mercs].sort((a, b) => b.hp - a.hp)[0]!;
     top.injuries.push('Black Eye' as never);
-    run(s, [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Infirmary' }, { t: 'build', building: 'Infirmary' }, { t: 'assign', unit: top.id, building: 'Infirmary', job: 1 }]);
+    run(s, [{ t: 'build', building: 'Library' }, { t: 'research', building: 'Infirmary' }, { t: 'build', building: 'Infirmary' }]);
+    openBeds(s.base.buildings.Infirmary!); // D-0799: the beds are an upgrade
+    run(s, [{ t: 'assign', unit: top.id, building: 'Infirmary', job: 1 }]);
     s.phase = 'plan'; s.screen = { name: 'board' }; s.quest.plan = { quest: null, squad: [] };
     for (const q of s.quest.board) q.size = 1;
     s = step(s, { t: 'selectQuest', quest: s.quest.board[0]!.id } as never).state;

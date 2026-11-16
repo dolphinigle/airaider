@@ -20,7 +20,7 @@ import type { Choice, Command, Difficulty, GameState, Merc, PrestigeEntry, Relic
 import type { NodeDef } from '../engine/base/tree';
 import {
   P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
-  power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE,
+  power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, FORGE_NODE,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
   rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
@@ -53,7 +53,8 @@ export const HABITS = {
   keepRelics: 2,          // unplaced relics kept for later slots; the rest sell
   keepMaterials: 2,       // unforged materials kept; the rest sell
   swapGain: 1,             // D-0426 item 5: a loose relic swaps a placed one out when it raises that slot's score this much
-  forgeWant: 30,          // D-0427: the Smithy is the forge (Materials drop only once it stands): its research and build score this much more
+  forgeWant: 30,          // D-0427, D-0799: the forge (Materials drop only once it is open): the Smithy's research and build, and its Relic forge upgrade, score this much more
+  bedsWant: 85,           // D-0799: the Infirmary's Patient beds upgrade, an early buy (the beds heal injuries)
   enableScore: 66,        // re-enabling a disabled entry ranks with a new need research
   noHandsCut: 40,         // a building with a Job scores this much less while no hand is spare to work it
   wallPush: 45,           // score added to buys that make the goods the top goal lacks
@@ -882,10 +883,8 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   // spare gold and a goal short of goods the small stock does not cover: the Trader turns the gold into the goods (D-0308: the
   // Market replaces day labor; D-0329: the small stock sells without one) (E-0039 r3: at 15 weeks of wages the Trader stayed
   // home while 1.3k gold sat and the goal waited on goods for months); a pile staffs one too (the full stall, premium tickets)
-  // B2 (E-0110): a premium ticket the player would buy now (gold past the goal's and a few weeks of wages) puts a Trader to work too
-  // D-0788: the Market's Unknowns need a Trader: a player who wants bodies (a free room, or short of fighters) and has the gold staffs one too
-  const bodies = (freeRooms(s) > 0 || fighterShort(s)) && s.gold > HABITS.traderWeeks * wages + x.goalGold;
-  if (b === 'Market') return (x.goodsWall && s.gold > HABITS.traderWeeks * wages + x.goalGold) || premiumWanted(s, x.goalGold) || bodies ? 91 : s.gold > HABITS.pileWeeks * wages ? 55 : 15;
+  // D-0795: an Unknown on the stall sells to whoever looks, so no Trader is staffed only to buy one (the premium habit of B2 and the bodies habit of D-0788 are gone)
+  if (b === 'Market') return x.goodsWall && s.gold > HABITS.traderWeeks * wages + x.goalGold ? 91 : s.gold > HABITS.pileWeeks * wages ? 55 : 15;
   if (b === PIT) return s.roster.pens.length && !HABITS.ignoreOptional ? HABITS.pitSlot : 20; // D-0428: the Trainer's WP are the captives' lessons
   if (b === 'Training Ground') return 20;
   if (b === 'Contracts Office') return copy ? 30 : HABITS.brokerSlot; // D-0508: the board is dealt unstaffed; the Broker only raises the pay (x1.5 at most), a hand worth staffing above a hand that would idle
@@ -1599,7 +1598,7 @@ function avenueNode(s: GameState, b: string, kind: string, staffed: boolean): nu
 }
 
 
-function nodeScore(s: GameState, b: string, kind: string, n: { good?: string; item?: string; consumes?: string[]; job?: number }, wanted: Set<string>, idle: number, gold = 0): number {
+function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good?: string; item?: string; consumes?: string[]; job?: number }, wanted: Set<string>, idle: number, gold = 0): number {
   const cat = category(b), need = NEED_OF[b], bs = s.base.buildings[b]!;
   // D-0760 (E-0340), D-0780: a building below its place tier (a Morale building serving with nobody in it, the Market's small stall) counts
   // as staffed: its tier step opens the worker place (and the next items), so it is not scored as a dead building's
@@ -1617,7 +1616,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { good?: string; it
       : b === 'Captive Quarters' ? (freeCells(s) <= 0 && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
     // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
-    case 'special': return b === 'Inn' && seekWanted(s) ? 50 : b === 'Inn' ? 25 : 15;
+    case 'special': return n.id === FORGE_NODE ? (HABITS.ignoreOptional ? 0 : 60 + HABITS.forgeWant) : n.id === BEDS_NODE ? HABITS.bedsWant : b === 'Inn' && seekWanted(s) ? 50 : b === 'Inn' ? 25 : 15; // D-0799: the forge and the beds are upgrades
     case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now
     case 'toggle': {
       // a need item whose goods sit in stock is Morale for everyone next week, for a small price (E-0039 r2: games, coal,
@@ -2069,10 +2068,6 @@ function premiumBuys(s: GameState, t: { kind: string; star: number; level: numbe
   }
   if (HABITS.ignoreOptional) return false;
   return t.kind === 'captive' ? freePens(s) > 0 : s.roster.materials.length < HABITS.keepMaterials;
-}
-/** B2 (E-0110): an unsold premium ticket on this week's stall that the player would buy now (premiumBuys). */
-function premiumWanted(s: GameState, goalGold: number): boolean {
-  return s.quest.market.some(w => w.premium && !w.sold && w.ticket && premiumBuys(s, w.ticket, w.price, goalGold));
 }
 
 /**

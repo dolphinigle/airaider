@@ -400,8 +400,8 @@ describe('D-0406: Quest Danger and Quest Boon', () => {
 describe('D-0406: Market and Inn events', () => {
   const withMarket = (): GameState => { const s = mid(1, 20); s.base.output.Market = 3; s.base.output.Inn = 3; return s; };
   it('Washed-Out Road: the stall halves, no premium tickets', () => {
-    const s = withMarket(), base = copy(s), road = force(copy(s), 'market.washed');
-    nextWeekQuest(base, []); nextWeekQuest(road, []);
+    const s = withMarket(), base = copy(s), road = force(copy(s), 'market.washed'), odds = P.roster.marketTicket.premium;
+    try { P.roster.marketTicket.premium = 1; nextWeekQuest(base, []); nextWeekQuest(road, []); } finally { P.roster.marketTicket.premium = odds; } // D-0795: a premium by chance; here every tier's
     expect(base.quest.market.some(w => w.premium)).toBe(true);
     expect(road.quest.market.some(w => w.premium)).toBe(false);
     expect(road.quest.market.length).toBeLessThan(base.quest.market.length * 0.55);
@@ -414,7 +414,7 @@ describe('D-0406: Market and Inn events', () => {
     const m = force(copy(s), 'market.merchant'); nextWeekQuest(m, []);
     expect(m.quest.market.length).toBeGreaterThan(5);
     expect(m.quest.market.every(w => !w.needsTrader && !w.small)).toBe(true);
-    expect(m.quest.market.some(w => w.premium)).toBe(true);
+    expect(m.quest.market.some(w => w.premium)).toBe(false); // D-0795: no Trader worked it, so no premium
   });
   it('Quiet Road: the staffed Inn brings no Stranger; without it one comes', () => {
     const s = withMarket();

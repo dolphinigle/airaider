@@ -7,7 +7,8 @@ import { COMMON_SKILLS, JOBS, type JobDef, type RelicType } from '../data';
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want } from '../types';
 import { effLevel, equipEffect, hasTrait, maxHp, slotScore } from '../roster';
 import { allUnits } from '../util';
-import { baseSlots, copyTier, goodValue, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
+import { BEDS_NODE, baseSlots, copyTier, goodValue, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
+import { equipOpen } from './ladder';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
 
@@ -109,9 +110,13 @@ export function activeTier(act: Record<string, number>): number {
 const tierOf = (act: Record<string, number>): number => 1 + ['t2', 't3', 't4'].filter(t => (act[t] ?? 0) > 0).length;
 /** D-0760: the tier at which a building's worker places open (P.base.placeTier; 1 for every other building). */
 export const placeTier = (building: string): number => P.base.placeTier[building] ?? 1;
-/** A Job's usable places: its base place and the bought ones; D-0760: a Morale building's worker places none below placeTier. */
-export const activeSlots = (act: Record<string, number>, job: number, building: string): number =>
-  JOBS[building]?.[job]?.kind === 'worker' && tierOf(act) < placeTier(building) ? 0 : baseSlots(building, job) + (act[`slot${job}`] ?? 0);
+/** A Job's usable places: its base place and the bought ones; D-0760: a Morale building's worker places none below placeTier;
+ *  D-0799: the Patient beds none before the Patient beds upgrade runs. */
+export const activeSlots = (act: Record<string, number>, job: number, building: string): number => {
+  const kind = JOBS[building]?.[job]?.kind;
+  if ((kind === 'worker' && tierOf(act) < placeTier(building)) || (kind === 'patient' && !act[BEDS_NODE])) return 0;
+  return baseSlots(building, job) + (act[`slot${job}`] ?? 0);
+};
 
 // ------------------------------------------------------------ relic slots (D-0299, D-0300, mercs.md "Relic slots and the rating")
 
@@ -120,10 +125,10 @@ export const relicSlotsOpen = (s: GameState): boolean =>
   s.base.relicSlots && s.base.prestige.entries.some(e => e.node === RELIC_NODE && !e.disabled);
 /**
  * Is this slot open? Buildings: the global node (housing has its slots in its rooms); rooms/cells: the housing relic node; a merc's
- * equipped slot: always, for every merc on the roster (D-0431: it comes with the merc's Dormitory room, no upgrade; base.md checklist 15).
+ * equipped slot: for every merc on the roster once the Prestige ladder's first relic prize is paid (D-0799, was always, D-0431).
  */
 export function slotOpen(s: GameState, slot: RelicSlotRef): boolean {
-  if (slot.kind === 'equip') return s.roster.mercs.some(m => m.id === slot.unit);
+  if (slot.kind === 'equip') return equipOpen(s) && s.roster.mercs.some(m => m.id === slot.unit);
   if (slot.kind === 'building') return !!s.base.buildings[slot.building] && !isHousing(slot.building) && relicSlotsOpen(s);
   const h = s.base.buildings[slot.kind === 'room' ? 'Dormitory' : 'Captive Quarters'];
   return !!h && slot.index < h.rooms.length && (activeNodes(s, h).relic ?? 0) > 0;

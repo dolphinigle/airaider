@@ -2,6 +2,7 @@
 // the forge's numbers (expected Craftsmanship, spread, gold), the skill threshold (BT-010: no hoarding), determinism by seed,
 // the result relic, and the screen's choices.
 import { describe, expect, it } from 'vitest';
+import { bedsInfirmary, forgeSmithy, openBeds, openForgeNode } from './unlock-helpers';
 import { aiRequests, choices, newGame, P, step } from '../src/engine';
 import { RELIC_NODE, makeBuilding, slotFits } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
@@ -21,7 +22,7 @@ const K = (name: string, strength: Strength = 'guaranteed'): LeanResult => ({ gr
 /** A planning game with a Smithy and gold, on the forge screen, holding one Material. */
 function forgeGame(seed = 1, mat: Partial<Material> = {}): { s: GameState; g: Material } {
   const s = newGame({ seed });
-  s.base.buildings.Smithy = makeBuilding('Smithy', 9);
+  s.base.buildings.Smithy = forgeSmithy(9);
   s.gold = 5000;
   const g = { ...newMaterial(s, 3, 9, 'Unidentified material ★★★: a strange bundle'), ...mat };
   s.roster.materials.push(g);
@@ -88,11 +89,14 @@ describe('D-0427: no Material before the forge stands, no relic Unknown ever', (
       for (const q of makeBoard(s)) for (const n of q.nodes) if (n.drop?.kind === 'ticket') expect(n.drop.ticket.kind).not.toBe('material');
     }
     s.base.buildings.Smithy = makeBuilding('Smithy', 10);
+    expect(ticketKinds(s)).toEqual(['recruit']); // D-0799: the Smithy alone opens no forge
+    openForgeNode(s.base.buildings.Smithy);
     expect(ticketKinds(s)).toEqual(['recruit', 'material']);
     s.base.buildings["Captives' Yard"] = makeBuilding("Captives' Yard", 11); // D-0428: the pens open captive Unknowns
     expect(ticketKinds(s)).toEqual(['recruit', 'captive', 'material']);
     const kinds = new Set<string>();
-    for (let i = 0; i < 40; i++) for (const w of restockMarket(s)) if (w.ticket) kinds.add(w.ticket.kind);
+    s.base.output.Market = 3; // a Trader worked the stall: more Unknowns, premiums too (D-0795)
+    for (let i = 0; i < 3000; i++) for (const w of restockMarket(s)) if (w.ticket) kinds.add(w.ticket.kind);
     expect(kinds.has('material')).toBe(true);
     expect(kinds.has('relic' as never)).toBe(false);
   });

@@ -8,7 +8,7 @@
 import { P } from '../params';
 import type { FindAt, FindKind, GameEvent, GameState, Material, Merc, Relic, Ticket } from '../types';
 import { starText } from '../text';
-import { materialSummary } from './forge';
+import { forgeOpen, materialSummary } from './forge';
 import { leanResultsText, leansText } from './tickets';
 import { relicSummary, unitSummary } from './index';
 import { whoText } from './pull';
@@ -59,7 +59,7 @@ export function findView(s: GameState, f: { kind: FindKind; ref: string }): Find
     return { name: m.name, lines: [unitSummary(m), `Who they are: ${whoText(m)}`, `Leans: ${leanResultsText(m.leans)}`, ...(m.backstory ? [m.backstory] : [])], where, unit: m };
   }
   const g = ro.materials.find(x => x.id === f.ref);
-  if (g) return { name: `${g.name} ${starText(g.star)}`, lines: [materialSummary(g), ...(g.text ? [g.text] : [])], where: s.base.buildings.Smithy ? 'Materials: forge it at the Smithy' : 'Materials: forge it once a Smithy stands', material: g };
+  if (g) return { name: `${g.name} ${starText(g.star)}`, lines: [materialSummary(g), ...(g.text ? [g.text] : [])], where: forgeOpen(s) ? 'Materials: forge it at the Smithy' : "Materials: forge it once the Smithy's Relic Forge upgrade is bought", material: g };
   const r = ro.relics.find(x => x.id === f.ref);
   if (r) return { name: `${r.name} ${starText(r.star)}`, lines: [relicSummary(r), ...(r.text ? [r.text] : [])], where: r.slot ? 'placed' : 'Stock: place it in a slot that takes its Type', relic: r };
   return null;

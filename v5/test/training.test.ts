@@ -1,5 +1,6 @@
 // D-0405: the Training Ground's trainer slots and student places (design/training.md "Trainer rows and student places").
 import { describe, expect, it } from 'vitest';
+import { bedsInfirmary, forgeSmithy, openBeds, openForgeNode } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import {
@@ -335,7 +336,7 @@ describe('D-0405: the auto-player teaches', () => {
 describe('D-0405: a lesson and the home Job it idles', () => {
   it('a student who is a Patient is not taught: the lesson pauses ("resting in the Infirmary") and the Patient keeps healing', () => {
     const { s, trainer, student } = ground();
-    s.base.buildings.Infirmary = makeBuilding('Infirmary', 8);
+    s.base.buildings.Infirmary = bedsInfirmary(8);
     student.injuries = [{ name: 'Broken arm', wp: 0 }] as never;
     s.base.buildings.Infirmary.jobs[1]!.workers = [student.id];
     const l = { student: student.id, trainer: trainer.id, skill: 'Cooking', target: 5 };

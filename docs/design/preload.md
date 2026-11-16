@@ -38,7 +38,8 @@
 - **Event tickets** (free recruit, caravan, free Unknown of a unit kind): made by step 8, as the Inn's.
 - **Quest drops** (recruit, captive; `from: 'quest'`): made with the board a week earlier, so they exist in the real state at the click: rolled at departure (startRun), before the foresee copy, so the copy and the real run carry the same recruit. Not carried from the copy: they never were made on it.
 - **Prestige prize** (`from: 'prestige'`): made when the real week resolves (the run's last node), rolled then, before any reveal click; not carried from the copy (the copy's own is dropped with it).
-- **Market tickets** (unit wares, premiums; D-0788 removed the plain 1★ recruit): rolled on the buy. Bought and opened at once: its calls land after the reveal, text only.
+- **Market tickets** (the rare plain Unknown and the premiums, D-0795; D-0788 removed the plain 1★ recruit): rolled on the buy. Bought and opened at once: its calls land after the reveal, text only.
+- **The Relic forge's Material** (D-0797, D-0799): made in the plan phase when the Smithy's Relic forge upgrade is bought, its dice from its own stream (seeded by the game's seed), so the main stream draws nothing for it; it is a Material, so nothing is rolled ahead (below).
 - **Materials** reveal no unit: their call stays at the identify (section 4).
 A ticket with no hidden recruit (an older save) is rolled at the reveal from the same stream, its call asked then, facts frozen from then.
 
