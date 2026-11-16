@@ -5,7 +5,7 @@
 // misses, what came out), the summary strip, the flip order, and a single ticket's careful steps. Pure reads; no rng.
 
 import { P } from '../params';
-import { ALL_SKILLS, BASE_GLYPH, isBattleSkill, qualityGlyph, skillGlyph, traitGlyph, type SkillName } from '../data';
+import { ALL_SKILLS, BASE_GLYPH, isBattleSkill, qualityGlyph, raceLabel, skillGlyph, traitGlyph, type SkillName } from '../data';
 import type { GameEvent, GameState, LeanResult, Merc, TicketKind } from '../types';
 import { starText } from '../text';
 import { leanChance, leanChipText, leanIcon, leanResultText, minStar, starCurve, strengthText } from './tickets';
@@ -73,7 +73,7 @@ export function unitIcons(m: Merc): { skills: PullSkill[]; traits: PullTrait[] }
 }
 
 /** Who a unit is in words (race, gender, body, marks; "(lean)" where a lean gave it): the pull card's line, the met card and the find card (X2 review, D-0473: the text UI says what the GUI's icons draw). */
-export const traitsText = (traits: readonly PullTrait[]): string => traits.map(t => `${t.icon} ${t.name}${t.lean ? ' (lean)' : ''}`).join(' · ');
+export const traitsText = (traits: readonly PullTrait[]): string => traits.map(t => `${t.icon} ${t.kind === 'race' ? raceLabel(t.name) : t.name}${t.lean ? ' (lean)' : ''}`).join(' · ');
 export const whoText = (m: Merc): string => traitsText(unitIcons(m).traits);
 /** An Unknown's place on the list (1-based, 0 when gone): every ticket line's "#n", the pull card's "Ticket #n" (X2 review, E-0127). */
 export const ticketNo = (s: GameState, id: string): number => s.roster.tickets.findIndex(t => t.id === id) + 1;

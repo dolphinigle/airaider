@@ -12,6 +12,7 @@ import { logToFile, nodeTransport, tailLog, V5_ROOT } from '../ai/node';
 import { logTotals, prettyJson } from '../ai/log';
 import { clone } from '../engine/util';
 import { QUIRKS } from '../engine/text/atoms';
+import { raceForAi } from '../engine/data';
 
 /** --ai off|luna|sonnet|haiku|codex-luna|codex-sol → the options for settle, or null (off, or no transport: the fallbacks stand) */
 export function aiOptions(flag: string | undefined): AiOptions | null {
@@ -59,7 +60,7 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   take(s);
   // a met recruit (not a starter: its skills are picked) and its battle skill's ability call
   // D-0466: its ticket's leans (Guaranteed, so they apply): a skill, a battle skill and a race, given to the call as facts
-  const leans: Lean[] = [{ group: 'Skill', name: 'Doctor', star: 2, strength: 'guaranteed' }, { group: 'Skill', name: 'Magic', star: 2, strength: 'guaranteed' }, { group: 'Trait', kind: 'race', name: 'wolfkin', strength: 'guaranteed' }];
+  const leans: Lean[] = [{ group: 'Skill', name: 'Doctor', star: 2, strength: 'guaranteed' }, { group: 'Skill', name: 'Magic', star: 2, strength: 'guaranteed' }, { group: 'Trait', kind: 'race', name: 'northerner', strength: 'guaranteed' }];
   const x = clone(s), m = newMerc(x, { leans, battle: 1, ticket: 'Stranger (recruit) ★★: a drifter from the salt marsh' });
   x.roster.met.push(m);
   x.ai.requests = [];
@@ -97,7 +98,9 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   if (qr?.kind === 'quest' && !qr.drops.some(d => d.leans?.length || d.is?.length)) out.set('quest', { ...qr, drops: [...qr.drops, { kind: 'recruit', star: 'fine', leans: ['Doctor'], is: ['wolfkin', 'woman'] }] });
   // D-0548: a recruit with a dealt speech quirk (rare, so the sample adds one)
   const rec = out.get('recruit'), quirkReq = rec?.kind === 'recruit' ? { ...rec, quirk: rec.quirk ?? QUIRKS[0]! } : undefined;
-  return [...out.entries(), ...(capReq ? [['recruit-captive', capReq] as [string, AiRequest]] : []), ...(quirkReq ? [['recruit-quirk', quirkReq] as [string, AiRequest]] : [])];
+  // D-0821: the recruit card once for each other human race, so each mask is pinned in place (the sample recruit is a northern human)
+  const masks = rec?.kind === 'recruit' ? (['westerner', 'easterner', 'southerner'] as const).map(r => [`recruit-${r}`, { ...rec, race: raceForAi(r) }] as [string, AiRequest]) : [];
+  return [...out.entries(), ...(capReq ? [['recruit-captive', capReq] as [string, AiRequest]] : []), ...(quirkReq ? [['recruit-quirk', quirkReq] as [string, AiRequest]] : []), ...masks];
 }
 
 /** `prompts [--seed 7]`: render one prompt of each kind to test/prompts/<kind>.txt; prints each one's size in characters */

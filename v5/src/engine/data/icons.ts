@@ -14,7 +14,8 @@ export const SKILL_GLYPH: Record<string, string> = {
 };
 /** D-0556: the four combat classes (the GUI draws every skill as a picture: public/img/skills, E-0212). */
 export const BATTLE_GLYPH: Record<string, string> = { Melee: '⚔️', Ranged: '🏹', Magic: '🔮', Spirit: '✨' };
-export const RACE_GLYPH: Record<string, string> = { human: '🧑', wolfkin: '🐺', catfolk: '🐱', elf: '🧝', dragonkin: '🐉', orc: '👹' };
+/** D-0818: the four human peoples by the compass and the sky (north cold, south sun, east sunrise, west sunset). */
+export const RACE_GLYPH: Record<string, string> = { northerner: '❄️', westerner: '🌇', easterner: '🌅', southerner: '☀️', wolfkin: '🐺', catfolk: '🐱', elf: '🧝', dragonkin: '🐉', orc: '👹' };
 export const GENDER_GLYPH: Record<string, string> = { man: '♂️', woman: '♀️' };
 /** Body traits (the Looks steps by gender included), marks, personality and moods. A background has its kind's glyph. */
 export const TRAIT_GLYPH: Record<string, string> = {

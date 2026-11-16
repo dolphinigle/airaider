@@ -1,7 +1,7 @@
 // The reveal call for a recruit or a captive ticket's Stranger, a thrall once kept (D-0428; D-0298, D-0304, D-0309): one call when the player meets a Stranger (and for each
 // starter at new game, its skills fixed). The model picks the skills from the engine's deals and the room's Style, then names
 // the old trade and the person, then takes one or two of the dealt archetypes and writes the Persona from them (D-0618, D-0619), then Bio (D-0339). The fighting style and weapon are the fight call's (D-0561 item 8). D-0466, D-0467: the ticket's leans
-// that applied are on the card as given facts (race, gender, traits, the skills they know and fight with); the model writes flavor around them.
+// that applied are on the card as given facts (race (a human race's mask, D-0821), gender, traits, the skills they know and fight with); the model writes flavor around them.
 // Schema order: picks, name, personality, then life history (D-0341), then the greeting (D-0594: its first words to the leader;
 // D-0620, D-0622: plain talk to a stranger, whether it gives the name dealt by the engine, D-0614). E-0215 round 5: each dealt archetype
 // carries an authored "Talks" cue, and the call is dealt three gold-standard greetings and two card lines from other Personas.

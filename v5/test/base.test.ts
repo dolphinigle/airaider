@@ -62,7 +62,7 @@ function week(s: GameState, away: string[] = []): GameEvent[] {
 /** A plain worker: no traits that change work or Morale, attributes 10, the given skills at a level. */
 function plain(m: Merc, skills: Record<string, number> = {}): Merc {
   m.traits = m.traits.filter(t => t.kind === 'race' || t.kind === 'gender');
-  m.traits = m.traits.map(t => (t.kind === 'race' ? { ...t, name: 'human' } : t));
+  m.traits = m.traits.map(t => (t.kind === 'race' ? { ...t, name: 'westerner' } : t));
   for (const a of Object.keys(m.attrs) as (keyof Merc['attrs'])[]) m.attrs[a] = 100;
   for (const [k, lv] of Object.entries(skills)) (m.skills as Record<string, unknown>)[k] = { star: 3, level: lv, xp: 0 };
   m.level = Math.max(m.level, ...Object.values(skills));

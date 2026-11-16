@@ -2,47 +2,47 @@
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: a wolfkin woman, once a soldier. How they were met: a drifter from the salt marsh.
-Traits: Sharp-eyed, Brave, Proud, Lazy.
+A character's card: a Nordic or Slavic human woman, once a farmer. How they were met: a drifter from the salt marsh.
+Traits: Scarred, Diligent.
 Speech quirk: often ends a line with ", friend".
-They already know Doctor (wounds and sickness), Smithing (metal and forges).
+They already know Doctor (wounds and sickness), Survival (tracking and the wild).
 They fight with Magic (battle spells).
-work: the two other skills that fit them best, from: Tailoring (cloth and sewing), Intimidation (threats), Negotiation (talk and bargains), Crafting (making and mending).
-room: their room's style, from: Ancient, Tribal, Classical.
-background: their exact former trade in one or two words, a specific kind of soldier.
-name: a given name that fits them, starting with Go.
+room: their room's style, from: Rustic, Japanese, Tribal.
+background: their exact former trade in one or two words, a specific kind of farmer.
+name: a given name that fits them, starting with Ti.
 Archetypes that fit them, and how each talks:
-- blood knight: cheerful about fighting; bored by anything that isn't a fight
-- crusader: rousing and devout; blesses the weapons, eager for the holy fight
-- smug tease: sassy and smug, smirks; teases to make you squirm
-- braggart: big plain claims about themselves; sure the company needs them
-- nemuidere: slow and sleepy, trails off; always half asleep
-- laid-back: relaxed, "no rush"; tells you to slow down and take it easy
+- consummate professional: precise and calm, no chatter; says what is done and what is next
+- team mom: fussing; keeps after your meals, your sleep and your posture
+- klutz: flustered, says sorry a lot; just dropped or tripped on something
+- by-the-book: stiff and proper, "sir"; lives by orders and the rules
+- mad scientist: excited, cackles; itching to experiment on whatever is nearby
+- workaholic: brisk and earnest; restless without work, always wants more of it
 archetypes: two of the six that are unlike each other, or one alone.
 persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
+voice: the one of the archetypes you took that leads how they talk.
 speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
 speechExamples: two lines of small talk, three to nine words each: what they say when the leader drops by; then an everyday remark like the Remark below. Exactly one of the two shows the quirk.
-greeting: their first words to the leader, a stranger: their first name, then what they do, Doctor (wounds and sickness), in their own words; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
+greeting: their first words to the leader, a stranger: their first name, then what they do, Magic (battle spells), in their own words; then a small remark or question in their own manner. Very short everyday sentences, eight to eighteen words.
 lines: what they say when given a job, sent on a quest, or given an item: two of each, three to seven words, plain, not about any one job, quest or item, as "Fine. I'll get started."
 bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far.
 Bio and speech fit in a hundred forty characters. Examples from other characters:
 Bio: A border guide who led caravans and smugglers through the marshes for a price.
-Greeting (Deadpan sweetheart): Thanks for pulling me out. I guard wagons. I can cook, too.
-Greeting (Smug opportunist): Hey, Chief. I make bows. I shoot 'em better than anyone here. What's it pay?
-Card line (Dim bully): What're you looking at? ...Oh. Hi.
-Remark: My tentmate snores all night.
+Greeting (Shundere rogue): Hello... I heard you need people. I was a priest. I know herbs, and I can sew.
+Greeting (Masochist bad boy): Thanks for getting me out. I do fire magic. Got any fights? I don't mind getting hit.
+Card line (Sadistic heartless sellsword): Someone fell in the mud. I laughed.
+Remark: My feet hurt from all that walking.
 
 === schema
 {
  "type": "object",
  "additionalProperties": false,
  "required": [
-  "work",
   "room",
   "background",
   "name",
   "archetypes",
   "persona",
+  "voice",
   "speech",
   "speechExamples",
   "bio",
@@ -50,26 +50,12 @@ Remark: My tentmate snores all night.
   "lines"
  ],
  "properties": {
-  "work": {
-   "type": "array",
-   "items": {
-    "type": "string",
-    "enum": [
-     "Tailoring",
-     "Intimidation",
-     "Negotiation",
-     "Crafting"
-    ]
-   },
-   "minItems": 2,
-   "maxItems": 2
-  },
   "room": {
    "type": "string",
    "enum": [
-    "Ancient",
-    "Tribal",
-    "Classical"
+    "Rustic",
+    "Japanese",
+    "Tribal"
    ]
   },
   "background": {
@@ -83,12 +69,12 @@ Remark: My tentmate snores all night.
    "items": {
     "type": "string",
     "enum": [
-     "blood knight",
-     "crusader",
-     "smug tease",
-     "braggart",
-     "nemuidere",
-     "laid-back"
+     "consummate professional",
+     "team mom",
+     "klutz",
+     "by-the-book",
+     "mad scientist",
+     "workaholic"
     ]
    },
    "minItems": 1,
@@ -96,6 +82,17 @@ Remark: My tentmate snores all night.
   },
   "persona": {
    "type": "string"
+  },
+  "voice": {
+   "type": "string",
+   "enum": [
+    "consummate professional",
+    "team mom",
+    "klutz",
+    "by-the-book",
+    "mad scientist",
+    "workaholic"
+   ]
   },
   "speech": {
    "type": "string"

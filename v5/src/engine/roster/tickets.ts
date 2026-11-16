@@ -10,7 +10,7 @@
 import { P } from '../params';
 import { chance, pick, weighted, type RngState } from '../rng';
 import {
-  BATTLE_SKILLS, BODY_AXES, FOUND_GROUPS, GENDERS, QUALITY_VALUES, RACES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STRENGTH_GLYPH, TYPE_GLYPH, WORK_SKILLS,
+  BATTLE_SKILLS, BODY_AXES, FOUND_GROUPS, GENDERS, QUALITY_VALUES, RACES, RELIC_SKILLS, RELIC_TYPES, SKILL_MIN_STAR, STRENGTH_GLYPH, TYPE_GLYPH, WORK_SKILLS, raceLabel, type Race,
   qualityGlyph, skillGlyph, traitGlyph, type IconShape, type SkillName,
 } from '../data';
 import type { Lean, LeanResult, Strength, Ticket, TicketKind } from '../types';
@@ -71,6 +71,9 @@ export const sortLeans = (ls: Lean[]): Lean[] =>
   ls.map((l, i) => ({ l, i })).sort((a, b) => (ORDER[a.l.group]! - ORDER[b.l.group]!) || (a.l.group === 'Skill' && b.l.group === 'Skill' ? (b.l.star ?? 0) - (a.l.star ?? 0) : 0)
     || (a.l.kind === 'Type' ? 0 : 1) - (b.l.kind === 'Type' ? 0 : 1) || a.i - b.i).map(x => x.l);
 
+/** D-0818 item 4: a race by P.roster.raceWeight (one draw, as the even pick was): the roll, a race lean, a Captive buyer's race ask. */
+export const pickRace = (r: RngState): Race => weighted(r, RACES, x => P.roster.raceWeight[x] ?? 0);
+
 /** D-0466 items 1, 2: a Stranger's or captive's leans from its ticket's quality: Skill leans (with a star) and Trait leans (race, gender, body). */
 export function dealUnitLeans(r: RngState, quality: number): Lean[] {
   const row = unitRow(quality);
@@ -97,7 +100,7 @@ export function dealUnitLeans(r: RngState, quality: number): Lean[] {
       out.push({ group: 'Trait', kind, name, strength });
     } else {
       kinds.add(kind);
-      out.push({ group: 'Trait', kind, name: pick(r, kind === 'race' ? RACES : GENDERS), strength });
+      out.push({ group: 'Trait', kind, name: kind === 'race' ? pickRace(r) : pick(r, GENDERS), strength });
     }
   }
   return sortLeans(out);
@@ -183,11 +186,11 @@ export const STAR_NUM = (n: number): string => `${Math.floor(n)}${n % 1 ? '½' :
 /** A lean's name as a chip reads: "4★ Doctoring", "wolfkin", "Type Tool", "Style Tribal 2★". */
 export function leanName(l: Lean): string {
   if (l.group === 'Skill') return l.star != null ? `${STAR_NUM(l.star)} ${l.name}` : `Skill ${l.name}`;
-  if (l.group === 'Trait') return l.kind === 'Type' ? `Type ${l.name}` : l.name;
+  if (l.group === 'Trait') return l.kind === 'Type' ? `Type ${l.name}` : l.kind === 'race' ? raceLabel(l.name) : l.name;
   return `${l.group} ${l.name}${l.star != null ? ` ${STAR_NUM(l.star)}` : ''}`;
 }
 /** A lean's name with a capital, as a tooltip names it: "Doctor", "Wolfkin", "Man", "Tool", "Tribal". */
-export const leanLabel = (l: Pick<Lean, 'name'>): string => l.name.charAt(0).toUpperCase() + l.name.slice(1);
+export const leanLabel = (l: Pick<Lean, 'name' | 'kind'>): string => (l.kind === 'race' ? raceLabel(l.name) : l.name.charAt(0).toUpperCase() + l.name.slice(1));
 /** X2 (E-0127, the one icon registry): a lean's glyph. */
 export function leanIcon(l: Pick<Lean, 'group' | 'name' | 'kind'>): string {
   if (l.group === 'Skill') return skillGlyph(l.name);
