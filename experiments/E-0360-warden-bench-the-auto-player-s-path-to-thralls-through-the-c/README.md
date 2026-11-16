@@ -5,7 +5,7 @@ date: 2026-11-16
 status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: With the instant 50-gold upgrade gone and the Warden the only way to a thrall (D-0857, D-0859), how many thralls and masters do the default company and the thrall company reach by week 60, at what rungs, against E-0357's h2?
-verdict: The Warden works as specified, but the auto-player's path to thralls nearly closes: no company holds Intimidation, so the first Warden works at skill 1 and a 2-3★ captive takes 8-10 weeks; the default company breaks none by week 60 (E-0357 h2: 8 and 4 thralls), the thrall company 3 each and loses 4-10 rungs; the cost of a thrall is now the designer's question
+verdict: At the first slope (11.25) the Warden left the default company no thralls by week 60; at D-0902's 6.25 it breaks 4 a game (h2 8 and 4) at 25 and 24 rungs (h2 27 and 24), the thrall company 3-4 at 19-21 rungs (h2 26 and 22); the next wall is Thrall masters (nobody holds Intimidation, 0 masters in 3 of 4 games)
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit: code/captive-warden (w0 at e5b2f5801, w1 with the habit change after it)
 ---
@@ -41,6 +41,27 @@ Seeds 1-2 x 60. Per game at 60: used/limit manpower, masters/thralls, weeks thra
 - **After the bench:** the policy read the Yard's Warden as its worker Job, so the Yard's own upgrades (its Keep items) scored as an unstaffed building's; fixed (`hasWorkerJob`) after w1, before the golden. Not re-benched.
 - **GUI** (`test/gui/pens.mjs` on 5199, AI off): the Pens screen's Warden panel, Break with its forecast, the lock (the panel, the captive card's note, the locked buttons' reasons written), and Unlock with its confirm all ran; the script then stopped at its Captive buyer step, which fails on main too (`pens-save.ts` deals no fillable buyer any more; it now warns instead of throwing).
 - **WP golden** (re-based on the final tree): the first change is an End week snapshot on every seed: seed 1 week 22, 2 week 27, 3 week 29, 4 week 51, 5 week 39, 6 week 33; none stuck. Seed 6's week 33 is the Interrogation Room bought; the others are the weeks a captive was no longer upgraded for 50 gold (no Yard pick of the new code that week, so the old instant upgrade is what left). Before the staffed fix seeds 2 and 3 first moved earlier (26, 27): the Yard's upgrades scored as unstaffed.
+
+### D-0902: the slope softened to 6.25 (round w2, 2026-11-17)
+
+The designer picked a gentler slope: weeks = 1 + 6.25 x (1 - share), so 100% takes 1 week and 20% takes 6 (was 10); the 20% floor, the Resistance table and winning over's x1.5 stay. The auto-player now seats any captive not refused (`HABITS.wardWeeks` 6, the slope's longest; the separate thrall-company limit is gone). Same shape as w0 / w1: seeds 1-2 x 60, default and `HABITS.thralls=many`, code at the D-0902 commit merged with main.
+
+| run | seed 1 | seed 2 | broken / won / back |
+|---|---|---|---|
+| E-0357 h2 default | 18/18.8, 2/8, 3, 27 | 17/17.6, 1/4, 7, 24 | (instant upgrade) |
+| w1 default (slope 11.25) | 17/17.6, 0/0, 0, 24 | 17/17.2, 0/0, 0, 23 | 0 / 0 / 0 |
+| **w2 default (slope 6.25)** | 18/18, 1/4, 6, **25** | 17/17.6, 0/4, 28, **24** | 8 / 0 / 0 |
+| E-0357 h2 thrall company | 16/18.4, 3/12, 11, 26 | 13.5/16.8, 1/7, 38, 22 | |
+| w1 thrall company (slope 11.25) | 11.5/14.4, 1/3, 1, 16 | 10.5/15.6, 0/3, 18, 19 | 6 / 0 / 0 |
+| **w2 thrall company (slope 6.25)** | 11.5/15.6, 0/3, 14, **19** | 10/16.4, 0/4, 27, **21** | 7 / 0 / 0 |
+
+(Per game at 60: used/limit manpower, masters/thralls, weeks thralls went unhandled, rungs.)
+
+- **Thralls by week 60:** default 4 and 4 (w1: 0 and 0; h2: 8 and 4); thrall company 3 and 4 (w1: 3 and 3; h2: 12 and 7).
+- **Rungs at 60:** default 25 and 24 (w1: 24 and 23; h2: 27 and 24); thrall company 19 and 21 (w1: 16 and 19; h2: 26 and 22). The default company is back within 2 rungs of h2 and level on seed 2; the thrall company recovers 2-3 rungs on w1 but stays 2-7 under h2.
+- **The new wall is the masters:** with thralls arriving, 3 of 4 games hold 3-4 thralls on no Thrall master (handled 0% at week 60; 14-28 weeks unhandled), because nobody holds Intimidation (the Thrall master Job needs the skill; the Warden does not, it works at the floor). E-0357's masters came from the hands the old fee path left free; here the Warden is the one Intimidation-flavoured place and the Inn's Wanted notice brings recruits at 1½★ and level 1. A balancer's item (the master habit, or the seek), not this change's.
+- Winning over still never fired (the default company sits at the manpower limit most weeks; a captive must beat the last three recruits' stars).
+- **WP golden** re-based: first changes seed 1 week 23 done, 2 week 33 done, 4 week 54 done, 5 week 49 done, 6 week 34 done (a seated captive converting sooner); seed 3 unchanged; none stuck. Full suite before the re-base: only the golden's five seeds failed (914 of 919 passed); the re-based golden passes.
 
 ## Verdict
 
