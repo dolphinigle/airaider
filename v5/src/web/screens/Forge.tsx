@@ -20,6 +20,7 @@ import { LeanChip, QualityStar, StarRow, starNum } from '../icons';
 import { qualityIcon } from '../AttrIcon';
 import { Badge, Chip, PortraitCard, ScreenHead, Stepper, tip } from '../kit';
 import { Rest, relicWhere, sameSlot, unitOf } from './parts';
+import { goStep, screenPath } from './common';
 import type { ScreenProps } from './props';
 import './forge.css';
 import { SkillIcon } from '../SkillIcon';
@@ -35,7 +36,7 @@ const pv = (c: Choice | undefined): { expected?: number; gold?: number } => (c?.
 /** The engine's sentence about what the strike rolls unaimed (forgeLines), for the 🎲's tip. */
 const rolledLine = (s: GameState): string | null => forgeLines(s).map(l => l.trim()).find(l => l.startsWith('Rolled on commit'))?.replace(/^Rolled on commit, not aimable: /, '') ?? null;
 
-export function Forge({ s, cs, send }: ScreenProps) {
+export function Forge({ s, cs, send, act }: ScreenProps) {
   const d = normDraft(s, s.roster.draft), p = d && forgePreview(s, d), last = lastForged(s);
   if (!forgeOpen(s)) return <section className="screen"><ScreenHead title="Forge" cs={cs} send={send} /><p className="fg-empty"><span aria-hidden="true">⚒</span> {s.base.buildings.Smithy ? "Buy the Smithy's Relic Forge upgrade" : 'Build the Smithy, then buy its Relic Forge upgrade'}</p></section>;
   const loose = last && !last.relic.slot ? last.relic : null;
@@ -48,7 +49,10 @@ export function Forge({ s, cs, send }: ScreenProps) {
         <div className="fg-anvil" data-testid="forge-anvil">
           {d && p ? <Anvil s={s} cs={cs} send={send} p={p} />
             : last ? <NewRelic s={s} r={last.relic} luck={last.luck} expected={last.expected} />
-              : <p className="fg-empty"><span aria-hidden="true">{MAT}</span> {s.roster.materials.length ? 'Pick a Material' : s.roster.tickets.some(t => t.kind === 'material') ? 'A Material Unknown waits: identify it on the Unknowns screen first' : 'Materials drop from quests now and then'}</p>}
+              : s.roster.materials.length || !s.roster.tickets.some(t => t.kind === 'material')
+                ? <p className="fg-empty"><span aria-hidden="true">{MAT}</span> {s.roster.materials.length ? 'Pick a Material' : 'Materials drop from quests now and then'}</p>
+                : <p className="fg-empty" data-testid="forge-identify"><span aria-hidden="true">{MAT}</span> A Material Unknown waits: identify it on the Unknowns screen first
+                  {screenPath(s, 'unknowns') && <button type="button" className="btn small go" data-testid="forge-to-unknowns" onClick={() => goStep(s, 'unknowns', act)}>To Unknowns ▸</button>}</p>}
         </div>
         {fitsOf && <Fits s={s} cs={cs} send={send} r={fitsOf.r} live={fitsOf.live} />}
       </div>
@@ -178,6 +182,7 @@ function TypeTile({ s, p, t, c, send }: { s: GameState; p: ForgePreview; t: (typ
     <button type="button" className={`fg-tile${on ? ' on' : ''}`} data-testid="forge-type" data-type={t} data-open={n.open} aria-pressed={on} disabled={!on && !c}
       {...tip(lines)} onClick={() => c && send(c)}>
       <TypeIcon type={t} className="fg-tg" />
+      <span className="fg-tn">{t}</span>
       {n.open > 0 && <span className="fg-tb"><Badge kind="relic" n={n.open} tip={[`${n.open} empty slot${n.open > 1 ? 's' : ''} take it`]} /></span>}
       {cost > 0 && <span className="fg-tc">{minus(cost)}</span>}
     </button>
@@ -194,6 +199,7 @@ function SkillTile({ p, k, c, send, cost }: { p: ForgePreview; k: string | null;
     <button type="button" className={`fg-tile sk${on ? ' on' : ''}${lean ? ' lean' : ''}${k ? '' : ' dice'}`} data-testid="forge-skill" data-skill={k ?? ''} data-lean={lean ? 1 : 0}
       aria-pressed={on} disabled={!on && !c} {...tip(lines)} onClick={() => c && send(c)}>
       <span className="fg-tg" aria-hidden="true">{k ? <SkillIcon skill={k} /> : '🎲'}</span>
+      <span className="fg-tn">{k ?? 'Chance'}</span>
       {cost != null && cost > 0 && <span className="fg-tc">{minus(cost)}</span>}
     </button>
   );
@@ -224,6 +230,7 @@ function NewRelic({ s, r, luck, expected }: { s: GameState; r: Relic; luck: stri
       {ribbon && <span className="fg-ribbon">{ribbon}</span>}
       <TypeIcon type={r.type} className="fg-rg" />
       <span className="fg-mname" {...tip([r.name, r.type])}>{r.name}</span>
+      <span className="fg-rtype" data-testid="forge-relic-type">{r.type}</span>
       <StarRow n={r.craftsmanship} size="lg" tip={[`Craftsmanship ${starNum(r.craftsmanship)}`, `expected ${expected}★`, `the Material's ${starNum(r.star)}`, r.text]} focus />
       <span className="fg-qs">
         {r.qualities.map((q, i) => <QualityStar key={i} group={q.group} value={q.value} star={q.star} />)}
@@ -255,7 +262,7 @@ function Fits({ s, cs, send, r, live }: { s: GameState; cs: Choice[]; send: Send
     <div className="fg-fits" data-testid="forge-fits">
       <span className="fg-fhead" role="img" tabIndex={0} {...tip(['Where it fits', live ? 'Place it, or keep it: Stock places it later' : 'with the expected Craftsmanship; the strike adds traits'])}>🎯</span>
       {fs.length ? <div className="fg-fgrid">{fs.map((f, i) => <FitTile key={i} s={s} f={f} r={r} c={live ? cs.find(c => c.cmd.t === 'placeRelic' && c.cmd.relic === r.id && sameSlot(c.cmd.slot, f.slot)) : undefined} live={live} send={send} />)}</div>
-        : <p className="fg-empty small"><span aria-hidden="true">🎯</span> No slot takes <TypeIcon type={r.type} /></p>}
+        : <p className="fg-nofit" data-testid="forge-nofit"><TypeIcon type={r.type} /> No open slot takes {/^[AEIOU]/.test(r.type) ? 'an' : 'a'} {r.type}</p>}
     </div>
   );
 }

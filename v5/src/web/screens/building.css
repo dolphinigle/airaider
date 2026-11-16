@@ -150,3 +150,5 @@
 /* D-0690: the Inn's Wanted notice picker: every skill, icon and name, in columns */
 .bs-seekpicks { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); min-width: min(440px, 100%); }
 .bs-seekline { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
+/* the Patient picker: the injury and its treatment fee, written before the pick */
+.jb-pinj { flex-basis: 100%; font: 600 var(--t-sm) var(--body); color: var(--ink); }

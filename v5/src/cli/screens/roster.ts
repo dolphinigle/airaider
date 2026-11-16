@@ -6,7 +6,7 @@ import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, forgeLines, forgeOpen, freePens, freeRooms, housingFull, materialSummary, pensFull, pensLines,
   relicSummary, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, xpToNext, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
   equipText, fighterView, hungerStatus, levelUpPreview, moraleArrowText, moraleSources, type MoraleRow, rareTicket, relicIn, slotOpen, slotScore, slotWants, unfitText, whoText, starUpLines, metWeeksLeft,
-  healFeeText, equipOpensAt,
+  healFeeText, equipOpensAt, forgeStep, ticketFrom, relicSlotState,
 } from '../../engine/index';
 import { gateText, mercLine, r1, type Render } from './common';
 
@@ -68,10 +68,10 @@ function mercCard(s: GameState, m: Merc): string[] {
   return [
     mercLine(s, m),
     `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(unitStar(m))} (its best skill star, display only) · Lv ${m.level} · XP ${m.xp}/${xpToNext(m)} · ${gateText(s, m)} · wage ${wage(m)} · joined week ${m.joined}`,
-    ...(xpBar(m).why ? [`  XP bar (D-0390, one level held): ${xpBar(m).why}`] : []),
+    ...(xpBar(m).why ? [`  XP bar (one level held): ${xpBar(m).why}`] : []),
     ...moraleLines(s, m),
     ...levelUpLine(s, m),
-    ...hungerStatus(m).map(h => `  ${h.text} (D-0426, D-0449)`),
+    ...hungerStatus(m).map(h => `  ${h.text}`),
     `  ${m.backstory}`,
     ...(m.persona ? [`  ${m.persona}`] : []),
     ...(mercCardLine(s, m) ? [`  “${mercCardLine(s, m)}”`] : []),
@@ -104,7 +104,7 @@ function slotLines(s: GameState, m: Merc): string[] {
   const where = m.thrall ? 'Cell' : 'Room', out: string[] = [];
   const room: RelicSlotRef | null = i >= 0 ? { kind: m.thrall ? 'cell' : 'room', index: i } : null;
   const rr = room && relicIn(s, room);
-  out.push(`  ${where} relic slot (${room ? `${where.toLowerCase()} ${i + 1}` : `no ${where.toLowerCase()}`}${room && !slotOpen(s, room) ? ', not open yet' : ''}; raises ${m.thrall ? 'Terror' : 'Morale'}): takes ${m.roomAsk.join(' or ') || 'nothing'}; wants ${m.wants.map(w => `${w.group} ${w.value}`).join(', ') || '-'}: ${rr ? `${rr.name} ${starText(rr.star)} ${rr.type}, score ${r1(slotScore(rr, slotWants(s, room!)))}` : 'empty'}`);
+  out.push(`  ${where} relic slot (${room ? `${where.toLowerCase()} ${i + 1}` : `no ${where.toLowerCase()}`}${room && !slotOpen(s, room) ? `, not open yet: ${relicSlotState(s, m.thrall ? 'cell' : 'room').state}` : ''}; raises ${m.thrall ? 'Terror' : 'Morale'}): takes ${m.roomAsk.join(' or ') || 'nothing'}; wants ${m.wants.map(w => `${w.group} ${w.value}`).join(', ') || '-'}: ${rr ? `${rr.name} ${starText(rr.star)} ${rr.type}, score ${r1(slotScore(rr, slotWants(s, room!)))}` : 'empty'}`);
   if (room && slotOpen(s, room) && !rr && unfitText(s, room)) out.push(`    ${unfitText(s, room)}`);
   if (!m.thrall) {
     const eq: RelicSlotRef = { kind: 'equip', unit: m.id }, er = relicIn(s, eq);
@@ -128,8 +128,10 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
   unknowns: s => {
     const ro = s.roster, out: string[] = [];
     // D-0466, D-0467: each Unknown's leans as data beside its flavor line; a unit ticket's star is computed from them, a Material's is inherent
-    out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} · Lv ${t.level} · from ${t.from}${rareTicket(t) ? ' · RARE FIND' : ''} · ${ticketValue(t)}g\n     leans: ${leansText(t.leans)}${t.kind === 'material' ? ` · base star ${starText(t.star)} (the reveal can climb it)` : ''}`)); // D-0426 item 4
+    out.push(`Unknowns (${ro.tickets.length}):`, ...ro.tickets.map((t, i) => `  ${i + 1}. ${t.text} · Lv ${t.level} · from ${ticketFrom(t)}${rareTicket(t) ? ' · RARE FIND' : ''} · ${ticketValue(t)}g\n     leans: ${leansText(t.leans)}${t.kind === 'material' ? ` · base star ${starText(t.star)} (the reveal can climb it)` : ''}`)); // D-0426 item 4
     if (ro.tickets.length) out.push(`  (how sure a lean is: ${STRENGTHS.map(k => `${STRENGTH_GLYPH[k]} ${strengthText(k)}`).join(' · ')}; a starred lean that applies is a floor: its star rolls from it up)`); // X2: the GUI's Icon key, in words
+    const step = ro.tickets.some(t => t.kind === 'material') ? forgeStep(s) : null; // D-0798 item 4: the Material's next step
+    if (step) out.push(`  ${step.go === 'unknowns' ? 'A Material Unknown waits: identify it (its rv choice below), then forge it at the Smithy (from the base: forge).' : `${step.text} (${step.cli})`}`);
     out.push(...metLines(s));
     if (ro.materials.length) out.push(`Materials (${forgeOpen(s) ? 'forge them into relics at the Smithy (base: forge)' : "forge them into relics once the Smithy's Relic Forge upgrade is bought"}, or sell at the Market):`, ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${materialSummary(g)})`));
     if (ro.relics.length) out.push('Relics:', ...ro.relics.map(x => `  ${x.name} ${starText(x.star)} (${relicSummary(x)})${x.slot ? ' · placed' : ''}`));

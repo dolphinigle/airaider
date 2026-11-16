@@ -94,6 +94,7 @@ function Pick({ s, c, j, send, done }: { s: GameState; c: Choice; j: (typeof JOB
       {m && <PortraitCard m={m} size="xs" level={false} dim={away} />}
       <span className="jb-pname">{m?.name ?? cmd.unit}</span>
       {j.skill && m && <span className="jb-plv"><SkillIcon skill={j.skill} />{num(trainedLevel(m, j.skill))}<StarRow n={m.skills[j.skill as SkillName]?.star ?? 0} size="sm" tip={['Stars', `${j.skill}: how far this merc can grow it`]} /></span>}
+      {j.kind === 'patient' && m?.injuries[0] && <span className="jb-pinj" data-testid="assign-injury">🩹 {m.injuries[0].name} · treatment 🪙{num(healFee(m))} when healed{s.gold < healFee(m) ? ": can't pay" : ''}</span>}
       {pv?.wp != null && j.kind === 'worker' && <Chip size="sm" icon="⚒️" n={pv.wp} tip={['Work a week', `${num(pv.wp)}`, pv.level != null && j.skill ? `works at ${j.skill} ${num(pv.level)}` : null]} />}
       {pv?.from != null && pv.to != null && j.kind === 'worker' && <span className="jb-after" data-testid="assign-after" {...tip(['Building work a week', `${num(pv.from)} → ${num(pv.to)}`])}>{num(pv.from)} → {num(pv.to)}</span>}
       {away && <Badge kind="away" tip={['Away this week', 'the slot idles until the squad is back']} />}
@@ -134,8 +135,12 @@ function JobRow({ s, b, k, multi, cs, send, compact, hold }: { s: GameState; b: 
           {...tip([`${hidden} more`, ...hiddenW.map(id => unitById(s, id)?.name ?? id), hiddenF ? `${hiddenF} free` : null])}>+{hidden}</button>}
         {fold && more && <button type="button" className="jb-more" onClick={() => setMore(false)} {...tip(['Fold'])}>−</button>}
         {Array.from({ length: dark }, (_, i) => <Slot key={`d${i}`} state="locked" size={size} label="Slot dark" tip={darkTip(s, b, k)} testid="job-dark" />)}
-        {js.slots === 0 && js.workers.length === 0 && !(j.kind === 'worker' && b.tier < placeTier(b.name)) && <Slot state="locked" size={size} label={j.kind === 'patient' ? 'Patient beds: an upgrade' : j.name} tip={[j.name, j.note, j.kind === 'patient' ? 'The Patient Beds upgrade opens the beds (D-0799): 🌳 Upgrades' : 'The slot is an upgrade: 🌳 Upgrades']} />}
+        {js.slots === 0 && js.workers.length === 0 && !(j.kind === 'worker' && b.tier < placeTier(b.name)) && <Slot state="locked" size={size} label={j.kind === 'patient' ? 'Patient beds: an upgrade' : j.name} tip={[j.name, j.note, j.kind === 'patient' ? 'The Patient Beds upgrade opens the beds: 🌳 Upgrades' : 'The slot is an upgrade: 🌳 Upgrades']} />}
         {j.kind === 'patient' && js.slots === 0 && js.workers.length === 0 && <span className="note" data-testid="beds-locked">🔒 No beds until the Patient Beds upgrade</span>}
+        {j.kind === 'worker' && b.tier < placeTier(b.name) && js.workers.length === 0 && <>
+          <Slot state="locked" size={size} label={`${j.name} at Tier ${placeTier(b.name)}`} tip={[j.name, `The ${j.name} place opens at Tier ${placeTier(b.name)}`, 'until then it serves with nobody in it']} />
+          <span className="note" data-testid="place-locked">🔒 The {j.name} place opens at Tier {placeTier(b.name)}: until then it serves with nobody in it</span>
+        </>}
       </span>
       <Popover anchor={at} open={!!at} onClose={() => setAt(null)} title={multi ? j.name : 'Assign'} testid="assign-pop">
         <div className="jb-picks">{assign.map(c => <Pick key={c.id} s={s} c={c} j={j} send={send} done={() => setAt(null)} />)}</div>
