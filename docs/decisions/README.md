@@ -736,4 +736,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0857](D-0857-captives-are-broken-or-won-over-on-a-seat-like-the-forge.md) | A captive is broken into a thrall or won over into a merc by the Captives' Yard's Warden, an unlockable Job pair that works as the Forge does; a thrall goes back to the pens for free | accepted | designer | 2026-11-16 |
 | [D-0858](D-0858-a-captive-s-progress-resets-when-it-leaves-the-slot.md) | A captive's progress with the Warden resets when it leaves the Captive slot | superseded → D-0859 | designer | 2026-11-16 |
 | [D-0859](D-0859-the-warden-and-captive-slots-lock-while-working-unlocking-resets-progress.md) | The Warden and the captive lock into their slots while the work runs; unlocking either resets the progress | accepted | designer | 2026-11-16 |
+| [D-0860](D-0860-e-0357-balance-forger-masters-tickets-vaults-rooms-5-10-15-20-25.md) | E-0357 balance: the Forger by free hands, masters first, Material tickets, the Vaults habit; rooms and cells 5/10/15/20/25 holding no Prestige | accepted | claude | 2026-11-16 |
 <!-- index:end -->
