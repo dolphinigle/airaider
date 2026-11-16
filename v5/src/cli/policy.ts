@@ -31,7 +31,7 @@ import {
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
-import { itemDrawShare, needItems, needServing, openSlots, seedGold, servedItems, toggleUnits, unlockedGoods } from '../engine/base';
+import { hasWorkerJob, itemDrawShare, needItems, needServing, openSlots, seedGold, servedItems, toggleUnits, unlockedGoods } from '../engine/base';
 
 // ------------------------------------------------------------ the policy's own knobs (a player's habits, not game rules)
 
@@ -1790,7 +1790,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
   const cat = category(b), need = NEED_OF[b], bs = s.base.buildings[b]!;
   // D-0760 (E-0340), D-0780: a building below its place tier (a Morale building serving with nobody in it, the Market's small stall) counts
   // as staffed: its tier step opens the worker place (and the next items), so it is not scored as a dead building's
-  const staffed = !bs.jobs.length || staffedBuildings(s).has(b) || bs.tier < placeTier(b);
+  const staffed = !hasWorkerJob(b) || staffedBuildings(s).has(b) || bs.tier < placeTier(b); // D-0857: the Yard's Warden is not its worker (the Keep runs with nobody)
   if (n.id === HARD_NODE) return HABITS.hardWant; // D-0804: the War Room's board upgrades, above its avenue weight (a board card, not a spec)
   if (n.id === NIGHTMARE_NODE) return HABITS.nightmareWant;
   // D-0804: the War Room's steps to tier 3 are the way to the Nightmare quests upgrade: wanted a little below it once Hard quests stands

@@ -33,7 +33,6 @@ export function WardPanel({ s, cs, send }: { s: GameState; cs: Choice[]; send: S
         {w && p && <span className="bs-seat" data-testid="ward-progress">
           <Chip size="sm" icon={ORDER_ICON[w.order]} text={`${ORDER_ING[w.order]} into ${ORDER_INTO[w.order]}`} />
           <Gauge size="sm" tone="xp" value={p.full ? 1 : w.progress} max={1} label={p.text} tip={['Progress', p.text]} />
-          <span className="note">{p.text}</span>
         </span>}
       </div>
       {shown.map(l => <p key={l} className={l.startsWith('LOCKED') || l.startsWith('When it converts') || l.startsWith('Not now') || l.startsWith('Manpower') ? 'warnline' : 'note'}>{l}</p>)}
