@@ -592,7 +592,7 @@
   "expression": "a cool, guarded look under heavy lids",
   "clothing_family": "revealing",
   "clothing_subtype": "slit stola",
-  "clothing": "a sleeveless ash-grey silk stola pinned at both shoulders over a fitted ash-grey linen bodice that covers the bust, girdled under the bust with a gold cord, slit to the hip on one side over fitted ash-grey shorts, an ember-orange palla scarf trailing from her elbows, gold snake armlets, gold sandals",
+  "clothing": "a sleeveless ash-grey wool stola pinned at both shoulders, a stiff laced dark-grey leather bodice over it covering the bust, girdled under the bust with a gold cord, slit to mid-thigh on one side over ash-grey shorts reaching to mid-thigh, an ember-orange palla scarf trailing from her elbows, gold snake armlets, gold sandals",
   "colors": [
    [
     "ash grey",
@@ -612,7 +612,7 @@
   "work": "lore",
   "transform": "",
   "height_cm": 166,
-  "change": "new westerner row for Fire (Magic); pose writer: clothing synced from the spec; repeat: a grandiose self-titled fire woman, like the Elf self-proclaimed Flame Empress; now the cool last keeper of the Greek-fire recipe"
+  "change": "new westerner row for Fire (Magic); pose writer: clothing synced from the spec; repeat: a grandiose self-titled fire woman, like the Elf self-proclaimed Flame Empress; now the cool last keeper of the Greek-fire recipe; pose writer: clothing synced from the spec"
  },
  {
   "key": "frost-magic",
@@ -961,7 +961,7 @@
   "expression": "a shy, embarrassed smile",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "wolf-fur cloak over a belted wool shift",
-  "clothing": "a heavy hooded grey wolf-fur cloak thrown back off her shoulders over a fitted sleeveless knee-length shift of undyed wool belted tight with a braided cord, woad-blue dots across her cheeks and collarbones, a string of white swan-feather charms, wrapped hide shoes",
+  "clothing": "a heavy hooded grey wolf-fur cloak thrown back off her shoulders over a fitted sleeveless knee-length shift of undyed wool under a laced dark-green wool bodice covering the bust, belted tight with a braided cord, woad-blue dots across her cheeks and collarbones, a string of white swan-feather charms, wrapped hide shoes",
   "colors": [
    [
     "wool undyed",
@@ -981,7 +981,7 @@
   "work": "nature",
   "transform": "",
   "height_cm": 165,
-  "change": "new westerner row for Nature (Spirit); critic: laced hide bodice-dress, fur shoulder cape, bone-bead strings and painted forearms: the Slavic arctic-fox shaman's outfit recolored, and her own goatherd's too; twin: both were European hedge druids with a glowing spirit hare; now a shy lake witch whose swan spirit talks for her"
+  "change": "new westerner row for Nature (Spirit); critic: laced hide bodice-dress, fur shoulder cape, bone-bead strings and painted forearms: the Slavic arctic-fox shaman's outfit recolored, and her own goatherd's too; twin: both were European hedge druids with a glowing spirit hare; now a shy lake witch whose swan spirit talks for her; pose writer: clothing synced from the spec"
  },
  {
   "key": "faith",
@@ -1059,11 +1059,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a bronze dragon-head standard whose cloth tail breathes a gout of fire, and a short sword",
+  "gear": "a bronze dragon-head standard whose plain red cloth tail breathes a gout of fire, and a short sword",
   "work": "smithing",
   "transform": "",
   "height_cm": 172,
-  "change": "new westerner row for Draconic (Spirit); pose writer: clothing synced from the spec"
+  "change": "new westerner row for Draconic (Spirit); pose writer: clothing synced from the spec; pose writer: gear synced from the spec"
  },
  {
   "key": "animal-companion",
@@ -1166,7 +1166,7 @@
   "expression": "a warm, sweet smile",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "coastal linen smock and straw hat",
-  "clothing": "a plain sleeveless undyed linen smock belted at the waist with a rope, a short linen wrap skirt beneath, a wide straw hat hung with fine netting pushed back on her head, rope sandals",
+  "clothing": "a laced brown wool bodice covering the bust over a plain sleeveless undyed linen smock to the knee, belted at the waist with a rope, a wide straw hat hung with fine netting pushed back on her head, rope sandals",
   "colors": [
    [
     "linen",
@@ -1186,7 +1186,7 @@
   "work": "nature",
   "transform": "",
   "height_cm": 163,
-  "change": "new westerner row for Nature (Work)"
+  "change": "new westerner row for Nature (Work); pose writer: clothing synced from the spec"
  },
  {
   "key": "athletics",
@@ -1289,7 +1289,7 @@
   "expression": "a flushed, appreciative grin",
   "clothing_family": "revealing",
   "clothing_subtype": "off-shoulder serving bodice and frilled apron",
-  "clothing": "a white off-shoulder blouse cut low across her bust, its ruffled edge fully covering the bust, a cherry-red corset bodice laced tight, a mint frilled apron tied at her waist over a short red skirt hitched up at one hip and fitted red shorts beneath, white thigh-high stockings, red flats",
+  "clothing": "a white off-shoulder blouse cut low across her bust, its ruffled edge fully covering the bust, a cherry-red corset bodice laced tight, a mint frilled apron tied at her waist over a short red skirt hitched up at one hip and red shorts reaching to mid-thigh beneath, white thigh-high stockings, red flats",
   "colors": [
    [
     "blouse white",
@@ -1309,7 +1309,7 @@
   "work": "cooking",
   "transform": "",
   "height_cm": 170,
-  "change": "old human-woman cooking row (\"Human lusty camp cook\") moved to westerner: kept; heritage european, look and body_note added; pose writer: clothing synced from the spec"
+  "change": "old human-woman cooking row (\"Human lusty camp cook\") moved to westerner: kept; heritage european, look and body_note added; pose writer: clothing synced from the spec; pose writer: clothing synced from the spec"
  },
  {
   "key": "crafting",
@@ -1453,7 +1453,7 @@
   "expression": "a wicked, wide grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "patterned silk bodice and belled skirt",
-  "clothing": "a sky-blue patterned silk bodice, boned and cut low, the bust fully covered, short above the navel, a bare midriff, a short pink silk sash skirt hung with tiny bells and gold fringe over fitted pink shorts, long pink gloves, pink heels",
+  "clothing": "a sky-blue patterned silk bodice, boned and cut low, the bust fully covered, short above the navel, a bare midriff, a short pink silk sash skirt hung with tiny bells and gold fringe over pink silk shorts reaching to mid-thigh, long pink gloves, pink heels",
   "colors": [
    [
     "pink",
@@ -1473,7 +1473,7 @@
   "work": "artistry",
   "transform": "",
   "height_cm": 166,
-  "change": "old human-woman artistry row (\"Human tavern siren\") moved to westerner: European; the cabaret corset made patterned silk with bells (dress catfolk); pose writer: clothing synced from the spec; repeat: a second 'Diva' singer who lives for applause, like the Elf diva bard (the Slavic prima ballerina a third); now a bawdy tavern comedienne with a limerick for every merc"
+  "change": "old human-woman artistry row (\"Human tavern siren\") moved to westerner: European; the cabaret corset made patterned silk with bells (dress catfolk); pose writer: clothing synced from the spec; repeat: a second 'Diva' singer who lives for applause, like the Elf diva bard (the Slavic prima ballerina a third); now a bawdy tavern comedienne with a limerick for every merc; pose writer: clothing synced from the spec"
  },
  {
   "key": "negotiation",
@@ -1576,7 +1576,7 @@
   "expression": "a cold, amused smirk",
   "clothing_family": "skimpy",
   "clothing_subtype": "side-open chiton and gold chain",
-  "clothing": "a short wine-dark silk chiton over a fitted black leather breastband and fitted black shorts, pinned at both shoulders with gold brooches and open down both sides from armpit to hip, held at the waist only by a gold chain belt, gold armlets, a gold laurel circlet, gold sandals laced to the knee",
+  "clothing": "a short wine-dark silk chiton over a fitted black leather breastband and black leather shorts reaching to mid-thigh, pinned at both shoulders with gold brooches and open down both sides from armpit to hip, held at the waist only by a gold chain belt, gold armlets, a gold laurel circlet, gold sandals laced to the knee",
   "colors": [
    [
     "domina wine",
@@ -1596,7 +1596,7 @@
   "work": "intimidation",
   "transform": "",
   "height_cm": 169,
-  "change": "new westerner row for Intimidation (Work); critic: third orcish iron harness on Intimidation among the human races (Slavic ataman, Japanese enforcer); a Roman arena owner reads better in Roman dress; pose writer: clothing synced from the spec"
+  "change": "new westerner row for Intimidation (Work); critic: third orcish iron harness on Intimidation among the human races (Slavic ataman, Japanese enforcer); a Roman arena owner reads better in Roman dress; pose writer: clothing synced from the spec; pose writer: clothing synced from the spec"
  },
  {
   "key": "lore",
@@ -1658,7 +1658,7 @@
   "expression": "a sly, knowing smirk",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "plain tunic with old-empire bronze",
-  "clothing": "a plain sleeveless bronze-brown work tunic belted with an old-empire gold-chased scale belt, a leather apron, gold scale arm rings, leather wrist guards, heavy boots",
+  "clothing": "a stiff laced leather work bodice covering the bust over a plain sleeveless bronze-brown work tunic belted with an old-empire gold-chased scale belt, a leather apron, gold scale arm rings, leather wrist guards, heavy boots",
   "colors": [
    [
     "casting bronze",
@@ -1678,7 +1678,7 @@
   "work": "smithing",
   "transform": "",
   "height_cm": 175,
-  "change": "new westerner row for Smithing (Work); repeat: a second gentle-giant smith grieving over broken metal, like the Elf forgemaster; now a sly bronze-caster whose statues are a hand taller and much handsomer than life"
+  "change": "new westerner row for Smithing (Work); repeat: a second gentle-giant smith grieving over broken metal, like the Elf forgemaster; now a sly bronze-caster whose statues are a hand taller and much handsomer than life; pose writer: clothing synced from the spec"
  },
  {
   "key": "roguery",

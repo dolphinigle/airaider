@@ -59,7 +59,7 @@
   "expression": "a tipsy, merry grin, one eye half shut",
   "clothing_family": "revealing",
   "clothing_subtype": "one-sleeved wuxia robe slit to the hip",
-  "clothing": "a fitted celadon wuxia robe with one sleeve left bare, cinched with a wide black sash hung with a red-lacquered wine gourd, slit to the hip on one side over fitted black trousers, cloth-wrapped black boots, a long red tassel at her belt",
+  "clothing": "a fitted celadon wuxia robe with one sleeve left bare, cinched with a wide black sash hung with a red-lacquered wine gourd, slit to mid-thigh on one side over loose black trousers to the ankle, cloth-wrapped black boots, a long red tassel at her belt",
   "colors": [
    [
     "celadon",
@@ -79,7 +79,7 @@
   "work": "survival",
   "transform": "",
   "height_cm": 168,
-  "change": "new easterner row for Two-handed graceful (Melee); repeat: a cool wandering duelist who ends every challenge in one stroke (\"next\"), the catkin drifter's idea; now a merry drunken-sword heroine who picks tavern fights for free wine"
+  "change": "new easterner row for Two-handed graceful (Melee); repeat: a cool wandering duelist who ends every challenge in one stroke (\"next\"), the catkin drifter's idea; now a merry drunken-sword heroine who picks tavern fights for free wine; pose writer: clothing synced from the spec"
  },
  {
   "key": "polearm",
@@ -182,7 +182,7 @@
   "expression": "a sly, sidelong smile",
   "clothing_family": "skintight",
   "clothing_subtype": "sleeveless ninja bodysuit and short kimono",
-  "clothing": "a skin-tight sleeveless charcoal ninja bodysuit, a short violet kimono jacket tied over it with a red obi and cut high on the thighs, black thigh wraps, a long violet scarf, split-toe tabi",
+  "clothing": "a skin-tight sleeveless charcoal ninja bodysuit with snug legs to mid-thigh, a short violet kimono jacket tied over it with a red obi and cut high on the thighs, black thigh wraps, a long violet scarf, split-toe tabi",
   "colors": [
    [
     "charcoal",
@@ -202,7 +202,7 @@
   "work": "roguery",
   "transform": "",
   "height_cm": 163,
-  "change": "new easterner row for Dual wield (Melee); critic: paper-crane calling card repeats her own thousand-crane vow-keeper (Faith) and the calling-card thieves (orc tusk charm, elf note)"
+  "change": "new easterner row for Dual wield (Melee); critic: paper-crane calling card repeats her own thousand-crane vow-keeper (Faith) and the calling-card thieves (orc tusk charm, elf note); pose writer: clothing synced from the spec"
  },
  {
   "key": "single-weapon",
@@ -305,7 +305,7 @@
   "expression": "a sly, smug fox smile",
   "clothing_family": "revealing",
   "clothing_subtype": "kimono worn off both shoulders",
-  "clothing": "a white silk kimono printed with red maple leaves worn off both shoulders, the collar wrapped snug across the bust and the bust fully covered, a wide black obi tied high under her bust, the skirt parting at the thigh over a red under-kimono, tall black lacquered okobo sandals",
+  "clothing": "a white silk kimono printed with red maple leaves worn off both shoulders, the collar wrapped snug across the bust and the bust fully covered, a wide black obi tied high under her bust, the skirt parting at the knee over a long opaque red under-kimono, tall black lacquered okobo sandals",
   "colors": [
    [
     "fox white",
@@ -325,7 +325,7 @@
   "work": "negotiation",
   "transform": "a great white nine-tailed fox: a sleek long body, a thick white ruff, red markings around the eyes, black claws, nine fanned tails tipped with pale blue fox-fire",
   "height_cm": 165,
-  "change": "new easterner row for Beast form (Melee); pose writer: clothing synced from the spec"
+  "change": "new easterner row for Beast form (Melee); pose writer: clothing synced from the spec; pose writer: clothing synced from the spec"
  },
  {
   "key": "unorthodox-melee",
@@ -428,7 +428,7 @@
   "expression": "a cool, red-lipped smile",
   "clothing_family": "skintight",
   "clothing_subtype": "high-slit qipao",
-  "clothing": "a skin-tight sleeveless black brocade qipao embroidered with gold peonies, a high collar with frog buttons, slit to the hip on both sides over fitted black silk shorts, long detached gold-trimmed black sleeves, black heeled slippers",
+  "clothing": "a skin-tight sleeveless black brocade qipao embroidered with gold peonies, a high collar with frog buttons, slit to the hip on both sides over black silk shorts reaching to mid-thigh, long detached gold-trimmed black sleeves, black heeled slippers",
   "colors": [
    [
     "qipao black",
@@ -448,7 +448,7 @@
   "work": "negotiation",
   "transform": "",
   "height_cm": 168,
-  "change": "new easterner row for Crossbow (Ranged); critic: courtesan-spy who kills while serving: the same hook as the catkin chain-sickle courtesan; pose writer: clothing synced from the spec"
+  "change": "new easterner row for Crossbow (Ranged); critic: courtesan-spy who kills while serving: the same hook as the catkin chain-sickle courtesan; pose writer: clothing synced from the spec; pose writer: clothing synced from the spec"
  },
  {
   "key": "throwing",
@@ -674,7 +674,7 @@
   "expression": "an annoyed frown, cheeks pink",
   "clothing_family": "skintight",
   "clothing_subtype": "sleeveless silk bodysuit with a cloud collar",
-  "clothing": "a skin-tight sleeveless electric-yellow silk bodysuit under a stiff black cloud-collar capelet covering her shoulders and bust, black silk thigh wraps, a short black wrap skirt closed over the front, gold arm cuffs, black slippers",
+  "clothing": "a skin-tight sleeveless electric-yellow silk bodysuit with full-length legs under a stiff black cloud-collar capelet covering her shoulders and bust, black silk thigh wraps, a knee-length black skirt sewn closed all round, gold arm cuffs, black slippers",
   "colors": [
    [
     "electric yellow",
@@ -694,7 +694,7 @@
   "work": "crafting",
   "transform": "",
   "height_cm": 164,
-  "change": "new easterner row for Lightning (Magic); pose writer: clothing synced from the spec"
+  "change": "new easterner row for Lightning (Magic); pose writer: clothing synced from the spec; pose writer: clothing synced from the spec"
  },
  {
   "key": "dark-magic",
@@ -1043,7 +1043,7 @@
   "expression": "a sly, mischievous grin",
   "clothing_family": "revealing",
   "clothing_subtype": "dragon-scale bodice and wrap skirt",
-  "clothing": "a strapless deep-jade bodice worked with gold dragon-scale plates over the bust, a bare midriff, a short jade wrap skirt over fitted gold shorts, long sheer gold sleeves on armlets, a gold scale belt, soft gold-laced boots",
+  "clothing": "a strapless deep-jade bodice worked with gold dragon-scale plates over the bust, a bare midriff, a short jade wrap skirt over gold shorts reaching to mid-thigh, long sheer gold sleeves on armlets, a gold scale belt, soft gold-laced boots",
   "colors": [
    [
     "imugi jade",
@@ -1063,7 +1063,7 @@
   "work": "lore",
   "transform": "",
   "height_cm": 167,
-  "change": "new easterner row for Draconic (Spirit); pose writer: clothing synced from the spec; repeat: a haughty ojou-sama princess chosen by a dragon, the orc dragon-chosen heir's idea; same imugi, now a sly thief who stole the wish-pearl it needed and has the sulking serpent at her heels"
+  "change": "new easterner row for Draconic (Spirit); pose writer: clothing synced from the spec; repeat: a haughty ojou-sama princess chosen by a dragon, the orc dragon-chosen heir's idea; same imugi, now a sly thief who stole the wish-pearl it needed and has the sulking serpent at her heels; pose writer: clothing synced from the spec"
  },
  {
   "key": "animal-companion",
@@ -1084,7 +1084,7 @@
   "expression": "a cocky, wide-awake grin",
   "clothing_family": "skintight",
   "clothing_subtype": "laced hide bodysuit with a falconer's glove",
-  "clothing": "a skin-tight sleeveless charcoal leather hunting bodysuit with a laced leather bodice front and a short fringed hide panel over the hips, a thick leather falconer's glove to the elbow on her left arm, an owl-feather and bone-bead choker, grey painted stripes on her arms, soft hide boots",
+  "clothing": "a sleeveless charcoal leather hunting bodysuit with full-length legs under a stiff laced leather bodice that covers the bust and a short fringed hide panel over the hips, a thick leather falconer's glove to the elbow on her left arm, an owl-feather and bone-bead choker, grey painted stripes on her arms, soft hide boots",
   "colors": [
    [
     "night charcoal",
@@ -1104,7 +1104,7 @@
   "work": "survival",
   "transform": "",
   "height_cm": 167,
-  "change": "new easterner row for Animal companion (Spirit); twin: both were Korean Jindo-dog owners; now a night huntress with a big eagle-owl on her falconer's glove"
+  "change": "new easterner row for Animal companion (Spirit); twin: both were Korean Jindo-dog owners; now a night huntress with a big eagle-owl on her falconer's glove; pose writer: clothing synced from the spec"
  },
  {
   "key": "unorthodox-spirit",
@@ -1125,7 +1125,7 @@
   "expression": "a sunny, vacant smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "short open-back kimono-dress",
-  "clothing": "a short orange-and-white checked kimono-dress cut at the upper thigh with an open back, a wide yellow obi tied in a big bow, red-thonged geta, a lantern charm at her hip",
+  "clothing": "a short orange-and-white checked kimono-dress cut at the upper thigh over fitted black shorts reaching to mid-thigh, with an open back, a wide yellow obi tied in a big bow, red-thonged geta, a lantern charm at her hip",
   "colors": [
    [
     "checked orange",
@@ -1145,7 +1145,7 @@
   "work": "smithing",
   "transform": "",
   "height_cm": 163,
-  "change": "new easterner row for Unorthodox (Spirit)"
+  "change": "new easterner row for Unorthodox (Spirit); pose writer: clothing synced from the spec"
  },
  {
   "key": "nature",
@@ -1412,7 +1412,7 @@
   "expression": "a calm, unshaken stare",
   "clothing_family": "skintight",
   "clothing_subtype": "white quilted jacket and leggings under a bearskin mantle",
-  "clothing": "a fitted sleeveless white quilted jacket falling to mid-thigh over close white quilted leggings, a heavy brown bearskin mantle hanging at her back from a cord at the throat, a white sash hung with six purple wool pompoms down the front, a small black cap tied on her brow, straw snow boots",
+  "clothing": "a fitted sleeveless white quilted jacket shaped to her waist and full bust, falling to mid-thigh over close white quilted leggings, a heavy brown bearskin mantle hanging at her back from a cord at the throat, a white sash hung with six purple wool pompoms down the front, a small black cap tied on her brow, straw snow boots",
   "colors": [
    [
     "ascetic white",
@@ -1432,7 +1432,7 @@
   "work": "survival",
   "transform": "",
   "height_cm": 168,
-  "change": "new easterner row for Survival (Work); twin: both were matagi hunters with a spear and a coil of rope; now a stoic yamabushi ridge ascetic with a ringed staff"
+  "change": "new easterner row for Survival (Work); twin: both were matagi hunters with a spear and a coil of rope; now a stoic yamabushi ridge ascetic with a ringed staff; pose writer: clothing synced from the spec"
  },
  {
   "key": "artistry",
@@ -1617,7 +1617,7 @@
   "expression": "a sheepish, apologetic smile",
   "clothing_family": "uniform, body-hugging",
   "clothing_subtype": "scholar's gown",
-  "clothing": "a long open maroon scholar's gown worn over her shoulders, a fitted cream blouse unbuttoned at the collar with a loose ink-blue cravat, a maroon corset waistcoat, a fitted high-waisted maroon wool kirtle slit at the thigh, ink-blue stockings, brown heeled ankle boots",
+  "clothing": "a long open maroon scholar's gown worn over her shoulders, a fitted cream blouse unbuttoned at the collar with a loose ink-blue cravat, a maroon corset waistcoat, a fitted high-waisted maroon wool kirtle slit at the thigh over maroon shorts reaching to mid-thigh, ink-blue stockings, brown heeled ankle boots",
   "colors": [
    [
     "maroon",
@@ -1633,11 +1633,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a long hanging scroll of the Korean alphabet and a writing brush",
+  "gear": "a long hanging scroll of simple ink pictures (a sun, a fish, a circle) and a writing brush",
   "work": "lore",
   "transform": "",
   "height_cm": 163,
-  "change": "old human-woman lore row (\"Human scholar\") moved to easterner: a Korean astronomer in Western scholar's dress; kept; twin: both were Korean court astronomers with an armillary sphere; now a klutz letters teacher with a hanging scroll of the alphabet"
+  "change": "old human-woman lore row (\"Human scholar\") moved to easterner: a Korean astronomer in Western scholar's dress; kept; twin: both were Korean court astronomers with an armillary sphere; now a klutz letters teacher with a hanging scroll of the alphabet; pose writer: gear synced from the spec; pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "smithing",
@@ -1715,11 +1715,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a slim stiletto dagger, a jade pipe and a bundle of forged permits",
+  "gear": "a slim stiletto dagger, a jade pipe and a bundle of folded forged permits tied with red string",
   "work": "roguery",
   "transform": "",
   "height_cm": 167,
-  "change": "new easterner row for Roguery (Work); critic: title \"smuggler queen\" repeats the orc smuggler queen; pose writer: clothing and gear synced from the spec"
+  "change": "new easterner row for Roguery (Work); critic: title \"smuggler queen\" repeats the orc smuggler queen; pose writer: clothing and gear synced from the spec; pose writer: gear synced from the spec"
  },
  {
   "key": "animal-handling",

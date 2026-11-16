@@ -61,6 +61,18 @@ const ADULT = 'They are a grown adult in their mid-twenties or older, with a mat
 // capes and coats. NEAT sits beside the outfit in call 1 (5 of 5 splashes clean there); WHOLE is call 2's line for every box but hurt.
 const NEAT = 'all of it new and neatly tailored, every hem and cloth edge a clean, smooth, unbroken line';
 const WHOLE = 'the clothes are whole and neatly tailored, every hem and cloth edge a clean, smooth, unbroken line';
+// Art rule: no readable writing (E-0354 checks: 9 splashes and 6 sheets drew legible kanji, Hangul, Latin words or digits on props, banners,
+// tags and tattoos, mostly where a spec asked for a label, a number or a written character). Said in both calls.
+export const NO_TEXT = 'Writing: any lettering on a prop, label, tag, scroll, banner, sign, brand or tattoo is drawn as abstract squiggles or plain marks, so no readable letters, digits or characters appear anywhere.';
+// Art rule: every layer the outfit names is drawn, the covering under-layers too (E-0354 checks: 33 women's sheets and 5 splashes drew the
+// shorts, leggings or underskirt the spec names under a slit, open or sheer layer as briefs, or dropped them). Said in both calls.
+// It names only the covering layers this outfit has (a context-free read: a generic list could add a bodice or underskirt to a man).
+const COVERS = [['bodice', /\bbodice\b/], ['band', /\b(breast|chest)[- ]?band\b|\bbandeau\b/], ['shorts', /\bshorts\b/], ['leggings', /\bleggings\b/], ['underskirt', /\bunderskirt\b|\bunder-kimono\b/], ['hose', /\bhose\b/]];
+export const LAYERS = sp => {
+  const c = (sp.clothes ?? '').toLowerCase(), have = COVERS.filter(([, re]) => re.test(c)).map(([n]) => n);
+  const list = have.length ? `, the ${have.join(have.length > 2 ? ', the ' : ' and the ').replace(/, the ([^,]*)$/, ' and the $1')} included` : '';
+  return `Every layer the outfit names is drawn in full and opaque${list}${have.includes('shorts') ? ', the shorts cut with legs over the upper thigh' : ''}.`;
+};
 // Art rule: "kemono (furry)" only when the hero is a furry or scaled man.
 const useLine = sp => `Use: one character's art sheet for a Japanese anime mobile gacha game${sp.furry ? ' with kemono (furry) heroes' : ''}:`;
 // Art rule: an anthro dragon is scaled all over (E-0041 run 15). Call 1 only; call 2 copies the reference.
@@ -91,6 +103,19 @@ export const noBulge = c => c
   .replace(/\s*(?:whose crotch area bulges(?: out big and heavy)?|with a huge, heavy bulge at the crotch that strains the cloth|the crotch bulging out huge and heavy),\s*hiding an? (?:large|massive|very large) genital inside it, smooth and rounded, never outlining its shape,?/gi, ',')
   .replace(/,\s*,/g, ',').replace(/\s+,/g, ',').replace(/,(\s*)$/, '');
 const subjectShort = sp => `${who(sp)}; ${sp.face}; ${persona(sp)}${sp.personality.split(';')[0]}; wearing ${noBulge(sp.clothes)}; carrying ${sp.gear}${beast(sp)}`;
+// E-0354 checks: 30 men's sheets lost the adult face in the small sprites, almost all in the hurt box: clean-shaven men turned round-cheeked
+// and boyish, and moustaches, stubble and beards were dropped. So the sprite call names a grown man's jaw and his own facial hair (from the
+// face line) for every box. Human-faced men only: a furry or scaled man's head is his muzzle.
+const FACIAL_HAIR = /\b(beard|moustache|mustache|stubble|goatee|sideburns)\b/i;
+const facialHair = sp => (sp.face ?? '').split(/,\s*/).filter(x => FACIAL_HAIR.test(x) && !/clean-shaven|\bhead\b|\bscalp\b/i.test(x));
+const manFace = sp => {
+  if (sp.gender !== 'man' || sp.furry === true || sp.furry === 'scales') return '';
+  const fh = facialHair(sp);
+  // A clean-shaven man gets the marks a grown man's bare face still has (the context-free read: the generic line alone is too weak for a bishounen).
+  return ` In every box, the hurt box and the walk included, he has the splash's grown man's face: a defined adult jaw, a firm chin and adult cheekbones${fh.length ? `, with ${fh.join(' and ')}` : ', a faint shave shadow along the jaw and a thick neck with an Adam\'s apple'}.`;
+};
+// E-0354 checks: 3 sheets dropped the tail in every box (two under a long cloak). A tail the body line names is said once for all boxes.
+const tailLine = sp => { const m = /\b(an? [^,;]*?\btail)\b/i.exec(sp.body ?? ''); return m && !/pony ?tail|hair/i.test(m[1]) ? ` ${sp.gender === 'woman' ? 'Her' : 'His'} ${m[1].replace(/^an? /i, '')} shows clearly in every box, out from under any cloak, cape or coat, curving out on the ground behind ${sp.gender === 'woman' ? 'her' : 'him'} in the sitting and kneeling boxes.` : ''; };
 
 // ───────────────────────────── CALL 1: splash and four faces ─────────────────────────────
 // FIXED: the 768 + 256 layout (D-0565).
@@ -117,6 +142,8 @@ export function splashFacesPrompt(sp) {
     `Splash: ${splashFrame(sp)}; ${sp.poses.splash}.`,                                                // FIXED frame; SLOT pose
     `Portraits: ${portraits(sp)}. Top to bottom: 1 neutral: ${f.neutral}; 2 happy and confident: ${f.happy}; 3 serious and angry: ${f.serious}; 4 shocked and flustered, comically: ${f.shocked}.`, // FIXED frame; SLOT looks
     ragged(sp) ? 'In the splash the clothes are worn exactly as described, no further damage.' : 'In the splash the clothes are whole and undamaged.',                                              // FIXED art rule (r9 c wording)
+    LAYERS(sp),
+    NO_TEXT,
     STYLE,
     RENDER,
     SPLASH_BG,
@@ -141,8 +168,8 @@ const PASSING = 'passing: walking to the right, the legs together under the body
 const WINDUP = 'the moment before the attack in box 14, the weapon or arm drawn back';
 // Art rule: hurt is sexy but safe for work, and the only torn pose (E-0041).
 const hurtTears = sp => sp.gender === 'man'
-  ? `sexy but safe for work: any garment over his chest bursts and rips open to show his chest${sp.furry === true ? ', covered in the same thick fur as the rest of him (fur under the tears, never bare skin)' : sp.furry === 'scales' ? ', covered in the same scales as the rest of him (scales under the tears, never bare skin)' : ''}; if he is bare-chested, his straps, cords and wraps tear instead, and the belt that holds up his lower garment stays fastened; more tears on sleeves, pant legs and outer layers, and the crotch stays covered`
-  : 'sexy but safe for work: a few rips on the sleeves, the outer layer (coat, cloak, cape, sash) and the hem below mid-thigh, scuffs on the boots; the top stays whole and in place over the bust, and the skirt, shorts or trousers stay whole from the waist to mid-thigh'; // E-0213: "the midriff, thighs" tore the top off the bust and the crotch open in 5 of 39 sheets
+  ? `sexy but safe for work: any garment over his chest bursts and rips open to show his chest${sp.furry === true ? ', covered in the same thick fur as the rest of him (fur under the tears, never bare skin)' : sp.furry === 'scales' ? ', covered in the same scales as the rest of him (scales under the tears, never bare skin)' : ''}; if he is bare-chested, his straps, cords and wraps tear instead, and the belt that holds up his lower garment stays fastened; more tears on sleeves, pant legs and outer layers, and the trousers, shorts or loincloth stay whole and in place from the belt to mid-thigh`
+  : 'sexy but safe for work: a few rips on the sleeves, the outer layer (coat, cloak, cape, sash) and the stockings or trouser legs below the knee, scuffs on the boots; the top stays whole, opaque and in place over the bust, and the skirt or dress, the shorts, leggings or underskirt under it, and any trousers stay whole and opaque from the waist to the knee'; // E-0213: "the midriff, thighs" tore the top off the bust and the crotch open in 5 of 39 sheets; E-0354: "the hem below mid-thigh" still tore skirts to the hip and tops off the bust in 12 of 180 women's sheets
 // FIXED: minimal props. The game stands these sprites on a building tile that already shows the room.
 const PROPS = 'The leisure, rest and work boxes show only the character, what they hold and at most one small object: the game places them on a building tile that brings the furniture and the room.';
 // FIXED: the animation-frame rules.
@@ -199,19 +226,21 @@ export function spritePrompt(sp, opts = {}) {
   return [
     tmpl && opts.standin ? REF_STANDIN(sp) : tmpl && opts.mannequin ? REF_MANNEQUIN(sp) : tmpl ? REF_TEMPLATE(sp) : opts.strip && sp.height_cm ? REF_STRIP(sp) : REF,
     `${useLine(sp)} fourteen animation sprites for a side-view auto-battler and a colony base.`,
-    `Subject: ${subjectShort(sp)}. The same character, identical design, drawn fourteen times. ${ADULT}`,       // SLOT
+    `Subject: ${subjectShort(sp)}. The same character, identical design, drawn fourteen times. ${ADULT}${manFace(sp)}${tailLine(sp)}`,       // SLOT
     tape ? SPRITE_LAYOUT_TAPE(sp) : SPRITE_LAYOUT,
     ...(LINE ? [LINE] : []),
     ...(PCT ? [PCT] : []),
     // SLOTS: idle, leisure, rest
     `Top row, left to right: 1 idle A, ${IDLE_A}, ${p.idle}; 2 idle B, ${IDLE_B}; 3 leisure, ${p.leisure}; 4 rest A: ${r.pose}, ${r.a}; 5 rest B: the same pose, ${r.b}.`,
     // SLOTS: serious, hurt, victory, work
-    `Middle row, left to right: 6 serious, ${p.serious}; 7 hurt by a blow from the right, ${p.hurt}, the same face as every other box (the same age, facial hair, glasses and markings), clothes torn and scuffed in this pose only (${hurtTears(sp)}); 8 victory, ${p.victory}; 9 work A, the work is ${w.trade.toLowerCase()}: ${w.pose}, ${w.a ?? 'the start of the motion'}; 10 work B, the same work with the same tool, object and carried items, at the other end of its motion (the arms, hands and tool clearly moved from work A, not just the face): ${w.b ?? 'the end of the motion'}. ${PROPS}`,
+    `Middle row, left to right: 6 serious, ${p.serious}; 7 hurt by a blow from the right, ${p.hurt}, the same face as every other box (the same age, head shape, ears, skin or fur colour, hair, facial hair, glasses and markings), clothes torn and scuffed in this pose only (${hurtTears(sp)}); 8 victory, ${p.victory}; 9 work A, the work is ${w.trade.toLowerCase()}: ${w.pose}, ${w.a ?? 'the start of the motion'}; 10 work B, the same work with the same tool, object and carried items, at the other end of its motion (the arms, hands and tool clearly moved from work A, not just the face): ${w.b ?? 'the end of the motion'}. ${PROPS}`,
     // SLOT: attack
     `Bottom row, left to right: 11 walk A, the weapon carried as in idle, ${STEP}; 12 walk B, the weapon carried the same way, ${PASSING}; 13 attack wind-up, ${p.windup ?? WINDUP}; 14 (wide) attack to the right, ${p.attack}.`,
     FRAMES,
     tape ? SCALE(sp).replace('the standing height about 75% of the box height', 'each figure sized by the tape on the left of its row') : SCALE(sp),
     ragged(sp) ? CLOTHES_RAGGED : CLOTHES,
+    LAYERS(sp),
+    NO_TEXT,
     MINI,
     SPRITE_BG,
   ].join('\n');

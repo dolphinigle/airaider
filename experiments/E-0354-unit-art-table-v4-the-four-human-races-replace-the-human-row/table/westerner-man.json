@@ -565,7 +565,7 @@
   "expression": "a wide, cheeky grin",
   "clothing_family": "revealing",
   "clothing_subtype": "short red tunic slit to the belly",
-  "clothing": "a short sleeveless red wool tunic slit down the front to the belly, belted low with a broad leather belt and a bullet pouch, leather wrist guards, laced sandals",
+  "clothing": "a short sleeveless red wool tunic laced open at the chest to the breastbone and closed below, over dark knee-length under-shorts, belted low with a broad leather belt and a bullet pouch, leather wrist guards, laced sandals",
   "colors": [
    [
     "pouch undyed",
@@ -581,11 +581,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a long braided wool sling and a pouch of stamped lead bullets",
+  "gear": "a long braided wool sling and a pouch of plain lead bullets",
   "work": "athletics",
   "transform": "",
   "height_cm": 180,
-  "change": "critic: eyes to the Western palette; critic 2: slit red tunic instead of a one-shoulder exomis"
+  "change": "critic: eyes to the Western palette; critic 2: slit red tunic instead of a one-shoulder exomis; pose writer: clothing and gear synced from the spec; pose writer: clothing synced from the spec"
  },
  {
   "key": "fire-magic",
@@ -859,7 +859,7 @@
   "expression": "a cocky, challenging grin",
   "clothing_family": "revealing",
   "clothing_subtype": "cropped orcish mail shirt over bare abs",
-  "clothing": "a cropped sleeveless orc-forged mail shirt cut off above his bare abs, iron-studded orc bracers, a broken iron manacle on one wrist, a heavy iron belt buckle shaped like a tusked skull on a belt with nothing hanging from it, fitted grey canvas trousers, heavy black boots",
+  "clothing": "a cropped sleeveless orc-forged mail shirt cut off above his bare abs, iron-studded orc bracers, a broken iron manacle on one wrist, a heavy iron belt buckle shaped like a tusked skull on a belt with nothing hanging from it, snug grey canvas trousers cut close over the hips and thighs, heavy black boots",
   "colors": [
    [
     "chalk white",
@@ -879,7 +879,7 @@
   "work": "artistry",
   "transform": "",
   "height_cm": 186,
-  "change": "moved to Westerner (the old human tattoo warlock): European look; orcish trophy iron for the dress spread; critic: cropped orcish mail shirt instead of an open vest; pose writer: clothing synced from the spec; repeat: cast through living tattoos that peel off the skin and fight, like the Orc living-tattoo witch; still the ex-convict bad boy, now his chalk drawings come alive"
+  "change": "moved to Westerner (the old human tattoo warlock): European look; orcish trophy iron for the dress spread; critic: cropped orcish mail shirt instead of an open vest; pose writer: clothing synced from the spec; repeat: cast through living tattoos that peel off the skin and fight, like the Orc living-tattoo witch; still the ex-convict bad boy, now his chalk drawings come alive; pose writer: clothing synced from the spec"
  },
  {
   "key": "fae",

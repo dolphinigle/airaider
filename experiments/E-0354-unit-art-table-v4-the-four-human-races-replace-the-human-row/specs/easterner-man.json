@@ -1717,14 +1717,14 @@
    "shocked": "frozen: a crack of frost spreading across his cool face like ice on a pond, the eyes wide and blank"
   },
   "poses": {
-   "splash": "back straight and feet apart, writing one large frosted character in the air at face height with the frost brush, his other hand holding back his long sleeve, ice glittering along the stroke, a cool stare at the viewer",
+   "splash": "back straight and feet apart, drawing one large swirling frost sigil in the air at face height with the frost brush, his other hand holding back his long sleeve, ice glittering along the stroke, a cool stare at the viewer",
    "idle": "standing with his feet together, the frost brush held point-down in his right hand by his thigh with a thin trail of ice dripping from it, his left hand tucked in his sleeve, cool",
    "windup": "feet apart, the frost brush drawn back across his body beside his left shoulder, frost gathering at its tip",
    "attack": "standing on the left, one long sweeping stroke of the frost brush slashed out to the right, a jagged wall of ice crystals growing up along its line to full reach",
    "hurt": "stepping back on one heel, the frost brush clutched to his chest, a thin frown, the slate robe torn open at the chest and ripped at the sleeves, the circlet knocked crooked",
-   "victory": "standing with his feet together, writing one last small frosted character in the air at chest height with the frost brush, the faintest satisfied smile",
+   "victory": "standing with his feet together, drawing one last small frost swirl in the air at chest height with the frost brush, the faintest satisfied smile",
    "serious": "feet apart, the frost brush held out to the right at arm's length, frost spreading across the ground from his boots, the cold eyes narrowed",
-   "leisure": "standing with his feet together, the frost brush in his right hand, reading over one short poem on a paper strip in his left hand and striking out one word with a line of frost, unimpressed",
+   "leisure": "standing with his feet together, the frost brush in his right hand, reading over one short paper strip in his left hand and striking a line of frost across it, unimpressed",
    "rest": {
     "pose": "sitting cross-legged, the frost brush laid across his knees, breathing warmth into his cold pale hands cupped before his mouth",
     "a": "breathing into the cupped hands, eyes on the right",
@@ -1732,9 +1732,9 @@
    },
    "work": {
     "trade": "Lore",
-    "pose": "kneeling upright on both knees, the frost brush in hand, writing a column of characters down one long paper record laid on the ground before his knees",
+    "pose": "kneeling upright on both knees, the frost brush in hand, brushing a column of frosted strokes down one long paper record laid on the ground before his knees",
     "a": "the frost brush lifted from the paper record",
-    "b": "the frost brush drawn down the record, a column of frosted characters"
+    "b": "the frost brush drawn down the record, a column of frosted strokes"
    }
   },
   "_kit": [
@@ -1797,7 +1797,7 @@
    "idle": "up on the balls of his feet in a runner's lean toward the right, the ribboned staff held low and slanted back in his right hand, his left arm cocked at his side, crackling, an eager grin",
    "windup": "feet apart with his knees bent like a sprinter's, the ribboned staff drawn back across his body, violet lightning coiling up his arm",
    "attack": "a lightning dash to the right, his body a violet blur from the left, the ribboned staff thrust out at full reach with a jagged bolt racing just ahead of its tip",
-   "hurt": "jolted back on one heel with his hair standing on end, the ribboned staff flung out wide in one hand, a yelp, the cropped jacket torn open at the collar and chest, the trouser legs ripped, smoke curling off him",
+   "hurt": "jolted back on one heel with his hair standing on end, the ribboned staff flung out wide in one hand, a hard grimace, the brows knotted, the cropped jacket torn open at the collar and chest, the trouser legs ripped, smoke curling off him",
    "victory": "hopping on one foot, the ribboned staff upright in one hand, the other fist pumped at chest height, crackling with sparks",
    "serious": "crouched in a sprinter's start on one knee, the fingertips of one hand on the ground, the ribboned staff gripped upright in the other, lightning crackling down his legs, eyes locked right",
    "leisure": "bouncing in place on one foot, the ribboned staff leaning against his arm, kicking one feathered shuttlecock up off the inside of his other foot",
@@ -1988,16 +1988,16 @@
    "dress": "catfolk",
    "bulge": "none"
   },
-  "name": "Korean faint-hearted blood-physician",
+  "name": "Korean faint-hearted crimson-light physician",
   "race": "easterner",
   "gender": "man",
   "skill": "Blood",
   "furry": false,
-  "body": "a lean adult build: narrow shoulders, long arms, a straight elegant back, pale fair skin at his wrists and long fingers stained red",
+  "body": "a lean adult build: narrow shoulders, long arms, a straight elegant back, pale fair skin at his wrists and long fingers tipped with a faint crimson glow",
   "face": "a Korean face: neat black hair under a black horsehair cap, clean-shaven, pale fair skin, smiling single-lidded eyes, a thin straight nose, an earnest, gentle mature face",
-  "details": "a neat linen bandage round his left thumb, a small silver lancet case pinned at his collar",
+  "details": "a neat white linen cuff at each wrist, the small silver needle case pinned at his collar",
   "clothes": "a long sleeveless royal-blue silk over-robe patterned with gold arabesques, worn open over a fitted black silk tunic, a black horsehair cap, narrow black trousers, soft black shoes",
-  "gear": "a small silver lancet and ribbons of his own blood hardening into crimson needles",
+  "gear": "a small silver needle case and glowing crimson magic needles",
   "colors": [
    [
     "over-robe royal blue",
@@ -2013,7 +2013,7 @@
    ]
   ],
   "persona": "Squeamish court physician",
-  "personality": "earnest, polite, squeamish; brave about his own cuts and hopeless about everyone else's",
+  "personality": "earnest, polite, squeamish; brave with his own magic and hopeless at the sight of anyone else's blood",
   "expression": "an earnest, slightly queasy smile",
   "height_cm": 177,
   "faces": {
@@ -2023,28 +2023,28 @@
    "shocked": "cartoonish: the face gone green-white, the eyes rolling up under swaying lids, a little ring of stars circling his cap"
   },
   "poses": {
-   "splash": "a brave wide stance on feet set apart, his cut left palm flung out, his own blood spiralling up into a fan of crimson needles, the silver lancet in his right hand, one eye squeezed shut, grimacing at the viewer",
-   "idle": "standing with his feet apart, the silver lancet held ready at his hip in his right hand, three crimson needles of his own blood hovering over his bandaged left palm at chest height, an earnest look to the right",
-   "windup": "feet apart, the silver lancet drawn across his own left palm before his chest, a ribbon of his blood curling up from the cut, his face turned half away",
-   "attack": "standing on the left with his feet apart, his cut left palm thrust out to the right, a stream of crimson blood needles shooting out level to full reach, the silver lancet in his other hand, eyes screwed shut",
-   "hurt": "knocked back on one heel, the silver lancet clutched to his chest, swaying and pale, the over-robe torn at the shoulder and hem, the black tunic torn open at the chest, the horsehair cap knocked crooked",
-   "victory": "standing with his feet together, the silver lancet tucked under his thumb, winding a fresh linen bandage round his own cut palm, a relieved earnest smile",
-   "serious": "feet planted apart, the silver lancet pressed to his own left palm, a bead of his blood welling under its point, pale but steady, the eyes fixed hard to the right",
-   "leisure": "sitting with his legs folded to one side, the silver lancet in its case at his collar, watching one ladybird walk across his raised fingertip, a gentle smile",
+   "splash": "a brave wide stance on feet set apart, his open left palm flung out, glowing crimson light spiralling up off it into a fan of crimson needles, the silver needle case in his right hand, a determined look at the viewer",
+   "idle": "standing with his feet apart, the silver needle case held ready at his hip in his right hand, three glowing crimson magic needles hovering over his open left palm at chest height, an earnest look to the right",
+   "windup": "feet apart, his left palm raised before his chest gathering a swirl of glowing crimson light, the silver needle case in his right hand, his face turned half away",
+   "attack": "standing on the left with his feet apart, his open left palm thrust out to the right, a stream of glowing crimson magic needles shooting out level to full reach, the silver needle case in his other hand, eyes screwed shut",
+   "hurt": "knocked back on one heel, the silver needle case clutched to his chest, swaying and pale, the over-robe torn at the shoulder and hem, the black tunic torn open at the chest, the horsehair cap knocked crooked",
+   "victory": "standing with his feet together, the silver needle case tucked under his thumb, dusting the last crimson sparks off his left palm, a relieved earnest smile",
+   "serious": "feet planted apart, one glowing crimson needle balanced upright on his left fingertip, the silver needle case in his right hand, pale but steady, the eyes fixed hard to the right",
+   "leisure": "sitting with his legs folded to one side, the silver needle case pinned at his collar, watching one ladybird walk across his raised fingertip, a gentle smile",
    "rest": {
-    "pose": "kneeling on both knees with his hands flat on his thighs and his head bowed, the silver lancet in its case at his collar, breathing slowly to steady himself",
+    "pose": "kneeling on both knees with his hands flat on his thighs and his head bowed, the silver needle case pinned at his collar, breathing slowly to steady himself",
     "a": "a slow breath in, the eyes closed",
     "b": "a slow breath out, the colour coming back to his cheeks"
    },
    "work": {
     "trade": "Doctor",
-    "pose": "standing with his feet apart, the silver lancet in its case at his collar, rolling one long linen bandage into a tight roll between his hands, eyes on the cloth",
+    "pose": "standing with his feet apart, the silver needle case pinned at his collar, rolling one long linen bandage into a tight roll between his hands, eyes on the cloth",
     "a": "the linen bandage half rolled between his hands",
     "b": "the linen bandage rolled tight and tucked under his arm, a satisfied nod"
    }
   },
   "_kit": [
-   "lancet"
+   "needle case"
   ]
  },
  "unorthodox-magic": {
@@ -2147,7 +2147,7 @@
   "skill": "Fae",
   "furry": false,
   "body": "a tall hunk build: broad shoulders, defined pecs and abs, narrow hips, fair skin with a faint glow on his chest bare under the open riding coat",
-  "face": "a Korean face: tousled black hair with a glowing petal tucked behind one ear, clean-shaven, fair skin with a faint glow, flirty single-lidded eyes, a straight nose, full lips, a flirty, handsome mature face",
+  "face": "a Korean face: tousled black hair with a glowing petal tucked behind one ear, clean-shaven, fair skin with a faint glow, flirty dark-brown single-lidded eyes, a straight low-bridged nose, full lips, a flirty, handsome mature face",
   "details": "a tiny glowing kiss mark on one cheek",
   "clothes": "a long European highwayman's teal riding coat with deep cuffs, worn open over his bare chest, a rose silk cravat at his bare throat, fitted black breeches, tall soft boots",
   "gear": "fairy glamour: glowing petals and pixie lights swirling round him",
@@ -2179,7 +2179,7 @@
    "idle": "standing loose with his weight on one hip, one thumb hooked in the lapel of his open coat, the other hand loose at his side, his skin glowing faintly, a flirty grin to the right",
    "windup": "feet apart, two fingertips pressed to his lips, his skin glowing brighter, pixie lights swirling up his arm",
    "attack": "standing on the left, a kiss blown off his fingertips to the right, one glowing pink kiss of light flying out and bursting into a dazzling flash of petals at the far end of the box",
-   "hurt": "knocked back on one heel, one arm thrown up, a yelp, the riding coat torn at the cuffs and tails, the rose cravat ripped loose, his glow flickering",
+   "hurt": "knocked back on one heel, one arm thrown up, a hard grimace, the brows knotted, the riding coat torn at the cuffs and tails, the rose cravat ripped loose, his glow flickering",
    "victory": "standing with his ankles crossed, one hand smoothing his tousled hair back, a glowing petal caught between two fingers of the other, a sparkling wink",
    "serious": "feet planted apart, the glow on his skin flared hard and white, two fingers touching the glowing kiss mark on his cheek, the flirty grin gone, eyes narrowed to the right",
    "leisure": "standing with one boot crossed over the other, blowing a kiss to the right off his fingertips, the kiss turning into a little drift of glowing petals, a wink",
@@ -2221,7 +2221,7 @@
   "skill": "Holy",
   "furry": false,
   "body": "a bara powerhouse build: broad shoulders, a massive chest under the armor, a thick waist, heavy arms, broad fair skin on his big hands and thick wrists",
-  "face": "a Korean face: short black hair, clean-shaven, fair skin, warm single-lidded eyes, a broad straight nose, round cheeks, a kind, warm mature face",
+  "face": "a Korean face: short black hair, clean-shaven, fair skin, warm single-lidded eyes, a broad straight nose, a square jaw, a kind, warm mature face",
   "details": "a small burn scar on one thumb, rosy round cheeks",
   "clothes": "a coat of small plum-lacquered steppe lamellar laced over a quilted grey kaftan, a dark sable-fur collar, iron vambraces, fitted grey trousers, felt boots",
   "gear": "an iron ladle and a small black pot, warm holy light rising with its steam",
@@ -2378,7 +2378,7 @@
   "face": "a Korean face: grey hair in a topknot under a black gat hat, a long grey beard, fair weathered skin, gentle single-lidded eyes, a straight nose, a warm, fatherly mature face",
   "details": "deep smile lines, a small jade toggle hanging at the sash",
   "clothes": "a long white hanbok overcoat over pale-grey trousers, a wide black horsehair gat hat with a bead strap, a pale-blue sash, white padded socks",
-  "gear": "a lacquered box of name tablets, the names glowing gold as he reads them",
+  "gear": "a lacquered box of blank gold-lit ancestor tablets",
   "colors": [
    [
     "hanbok white",
@@ -2403,13 +2403,13 @@
    "shocked": "cartoonish: the gentle eyes popped round, the grey beard quivering, the wide gat hat bouncing up off his head"
   },
   "poses": {
-   "splash": "standing straight with his feet apart, the lacquered box open in one arm, one name tablet lifted in his other hand, golden characters rising off it, a calm fatherly smile at the viewer",
+   "splash": "standing straight with his feet apart, the lacquered box open in one arm, one ancestor tablet lifted in his other hand, golden motes rising off it, a calm fatherly smile at the viewer",
    "idle": "feet together, the lacquered box held closed against his chest in his left arm, his right hand resting on its lid, a calm fatherly look to the right",
-   "windup": "feet apart, the lacquered box held open against his chest in both hands, its name tablets glowing gold and lifting from their rows",
-   "attack": "standing on the left, the lacquered box held open toward the right, glowing golden name tablets flying out of it one after another and landing upright in a line to the far end of the box like a fence",
+   "windup": "feet apart, the lacquered box held open against his chest in both hands, its ancestor tablets glowing gold and lifting from their rows",
+   "attack": "standing on the left, the lacquered box held open toward the right, glowing blank golden tablets flying out of it one after another and landing upright in a line to the far end of the box like a fence",
    "hurt": "knocked down onto one knee, the lacquered box held level in both hands so no tablet falls, a pained frown, the hanbok overcoat torn at the sleeves and chest, the gat hat knocked crooked, its bead strap snapped",
    "victory": "standing with his feet together, the lacquered box under one arm, patting its lid gently with a proud, fatherly smile",
-   "serious": "standing with his feet together, the lacquered box held open before his chest in both hands, reading one glowing name tablet in it with the eyes lowered, the calm fatherly face gone grave",
+   "serious": "standing with his feet together, the lacquered box held open before his chest in both hands, gazing at one glowing ancestor tablet in it with the eyes lowered, the calm fatherly face gone grave",
    "leisure": "sitting on his heels, the lacquered box in his lap, tying one small five-coloured good-luck knot from silk cord, a warm fatherly smile",
    "rest": {
     "pose": "sitting on the ground with his legs stretched out and crossed at the ankle, leaning back on one hand, the lacquered box beside his hip, smoking one long thin pipe",
@@ -2608,7 +2608,7 @@
   "face": "a Japanese face: shaggy black hair, black stubble, light tan skin, sly single-lidded eyes, a broad nose, a crooked smile, a sly, handsome mature face",
   "details": "a crooked scar on his upper lip, a lucky coin on a cord at his throat",
   "clothes": "a hooded grey wolf-fur cape thrown back over his shoulders, his chest bare, a red sash, fitted verdigris-green trousers, tall felt boots",
-  "gear": "a knee-high living clay tanuki statue in a straw hat, with a little sake flask tied at its belly",
+  "gear": "a knee-high living clay tanuki statue in a straw hat, with a little plain unmarked sake flask tied at its belly",
   "colors": [
    [
     "trouser verdigris",
@@ -2942,7 +2942,7 @@
    "idle": "feet apart, a rope of pulled noodles looped twice between his hands at chest height, bouncing it gently, a proud grin to the right",
    "windup": "feet apart, both hands drawn back to his left hip, gripping the long rope of noodles in a doubled loop",
    "attack": "standing on the left, a big whip of the noodle rope out to the right, the long strands lashing out in a cloud of flour to full reach",
-   "hurt": "knocked back on his heels, the noodle rope tangled round both wrists, a yelp, the cook's jacket burst open on his chest with frog buttons popping, the red apron torn at the hem",
+   "hurt": "knocked back on his heels, the noodle rope tangled round both wrists, a hard grimace, the brows knotted, the cook's jacket burst open on his chest with frog buttons popping, the red apron torn at the hem",
    "victory": "a deep showman's bow from the waist with one foot drawn back, the noodle rope draped over his forearm, his free hand swept out wide",
    "serious": "feet planted wide, the coiled noodle rope slapped down onto his left palm in a puff of flour, the grin gone to a focused glare to the right",
    "leisure": "standing with his ankles crossed, the noodle rope coiled over his forearm, signing his name with a flourish across one paper fan, a proud grin",
@@ -3096,7 +3096,7 @@
    "idle": "standing with his feet apart, one wooden paddle held upright in each hand at his hips, tapping them together in a lazy rhythm, chattering to the right",
    "windup": "feet apart, both wooden paddles crossed and drawn back before his chest with the elbows up, grinning to the right",
    "attack": "a quick drumroll of blows to the right from a long lunge, both wooden laundry paddles hammering out one after the other at full reach, splashes of soapy water bursting off them",
-   "hurt": "knocked back on one heel, both wooden paddles crossed up before him, a yelp, the jacket ribbon torn loose and the hanbok jacket ripped open at the chest, the sleeve cords snapped, the trousers torn at one knee",
+   "hurt": "knocked back on one heel, both wooden paddles crossed up before him, a hard grimace, the brows knotted, the jacket ribbon torn loose and the hanbok jacket ripped open at the chest, the sleeve cords snapped, the trousers torn at one knee",
    "victory": "standing with his feet apart, both wooden paddles tucked under one arm, his other hand cupped beside his mouth as if telling a juicy secret to the right, a gleeful grin",
    "serious": "feet planted apart, both wooden paddles held crossed in an X before his chest, the mouth shut for once, a level stare to the right",
    "leisure": "sitting with one knee up, both wooden paddles laid across his lap, cracking one roasted chestnut open with his thumbs, talking with his mouth full",
@@ -3211,13 +3211,13 @@
    "dress": "eastern",
    "bulge": "none"
   },
-  "name": "Chinese painted-face opera general",
+  "name": "Chinese Peking-opera general",
   "race": "easterner",
   "gender": "man",
   "skill": "Artistry",
   "furry": false,
   "body": "a bara powerhouse build: massive shoulders and chest under the costume, thick arms, a thick waist, heavy legs, broad fair skin at his wrists under the embroidered cuffs",
-  "face": "a Chinese face: black hair under an opera helmet, a long black opera beard, fair skin painted red and black, fierce narrow eyes, a broad nose, a grand, vain mature face",
+  "face": "a Chinese face: black hair under an opera helmet, a long black opera beard, fair skin, red-and-black stage makeup only around the eyes, swept up to the brows like eyeliner wings, on a real man's face: the cheeks, nose and chin bare fair skin, fierce narrow eyes, a broad nose, a grand, vain mature face",
   "details": "gold rings on three fingers",
   "clothes": "a Chinese opera general's costume: a stiff embroidered gold-and-red armored robe, a jewelled helmet with two pheasant plumes curving back no more than a hand above it, thick-soled black boots",
   "gear": "a long red-tasselled opera spear",
@@ -3241,7 +3241,7 @@
   "height_cm": 181,
   "faces": {
    "neutral": "a grand, self-satisfied glare",
-   "happy": "a grand, self-satisfied grin under the painted face",
+   "happy": "a grand, self-satisfied grin under the painted brows",
    "shocked": "indignant: the painted brows shot up, the mouth wide in an outraged roar, the long beard flaring"
   },
   "poses": {
