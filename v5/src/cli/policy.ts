@@ -134,7 +134,11 @@ export const HABITS = {
   wardWant: 75,           // D-0857: the Captives' Yard's Interrogation Room (the Warden's pair) is bought at this score once the pens hold captives
   wardenSlot: 96,         // D-0857: the Warden place ranks here while a captive would convert within wardWeeks (below the Mess Hall's Server and the rations); locked, it is kept
   wardWeeks: 6,           // D-0857, D-0902: a captive is seated when its forecast is this many weeks or fewer: 6 is the slope's longest (20%), so any captive not refused (E-0360: no company holds Intimidation, the first Warden works at skill 1)
+  chain: true,            // E-0362: the wanted goods bring their recipe chain (chainInputs); false for the bench's A/B
+  needStepIdle: 45,       // E-0362: a need building's tier step whose items nothing the base makes can serve yet (was 80 like any staffed need step)
   chainStep: 50,          // E-0362: a production tier step that opens a yield the wanted goods' chain lacks (no maker yet): the Workshop's tier 3 for salt scored 35, and no Food, Hygiene or Drink tier-3 item was served in 120 weeks
+  mastersAhead: true,     // E-0362: the Thrall master is planned once thralls are on the way (thrallsAhead), not from the Torture Chamber
+  thrallRation: true,     // E-0362: rationDraws counts the thralls' five basics (D-0903)
   winOverRecent: 3,       // D-0857: a captive is won over (a merc) only when its star beats the mean of the last this many mercs who joined
   // D-0426 (the calendar's winter halts food gathering; a merc short of Food P.food.leaveAt weeks in a row leaves)
   foodSlot: 97,           // D-0426: the Mess Hall's Server; D-0451 (D-0456 item 1): an unstaffed Mess Hall falls back to the ration, so the Server is Morale, not the merc's stay: below prestigeHoldSlot and the ration makers (rationSlot)
@@ -255,6 +259,16 @@ function rationDraws(s: GameState): Map<string, { need: string; draw: number }> 
           cur.draw += (P.morale.basketQ / picks.length) * itemDrawShare(x.g, x.tier); // D-0791
           out.set(x.g, cur);
         }
+      }
+    }
+    // E-0362 (D-0903): the thralls draw their dreads' tier-1 basics too (wood, water, vegetables, herbs, linen), dreadFactor x Q split over
+    // the dread's tier-1 items; counted here, a player keeps the wood its thralls haul (wood ran out 13-14 weeks a game in E-0361)
+    if (s.roster.thralls.length && HABITS.thrallRation) for (const need of ['Keep', 'Discipline']) {
+      const items = needItems(need).filter(i => i.tier === 1 && i.goods.length);
+      for (const i of items) {
+        const g = i.goods[0]!, cur = out.get(g) ?? { need, draw: 0 };
+        cur.draw += s.roster.thralls.length * ((P.morale.basketQ * P.morale.dreadFactor) / items.length) * itemDrawShare(g, 1);
+        out.set(g, cur);
       }
     }
     return out;
@@ -1002,6 +1016,19 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
     const p = needPrio(need, s.roster.thralls.length);
     for (const i of needItems(need)) if (i.tier <= s.base.buildings[b]!.tier) i.goods.forEach(g => feeds.set(g, Math.max(feeds.get(g) ?? 0, p)));
   }
+  // E-0362: a served item's good made here from inputs: each input it lacks feeds at its rank, a step lower (two links: bread's salt, salt's stone),
+  // so the maker of the input works while the item's good waits on it (the Kitchen's bread tile skipped for salt, the Workshop idle)
+  if (HABITS.chain) {
+    const short = (g: string): boolean => (s.stock[g] ?? 0) < HABITS.materialStock;
+    let layer = new Map<string, number>();
+    for (const [b, need] of Object.entries(NEED_OF)) if (s.base.buildings[b]) for (const i of servedItems(s, need)) for (const g of i.goods) layer.set(g, Math.max(layer.get(g) ?? 0, needPrio(need, s.roster.thralls.length)));
+    for (let depth = 0; depth < 2; depth++) {
+      const next = new Map<string, number>();
+      for (const [g, p] of layer) for (const r of (GOODS[g]?.sources ?? []).filter(x => s.base.buildings[x.building]).flatMap(x => x.recipes)) for (const i of r) if (short(i) && makes(s, i)) next.set(i, Math.max(next.get(i) ?? 0, p - 1));
+      for (const [g, p] of next) feeds.set(g, Math.max(feeds.get(g) ?? 0, p));
+      layer = next;
+    }
+  }
   // D-0451: the rations are drawn from week 1, building or not: each ration good's maker ranks just below its need's slot while it runs low
   for (const [g, d] of rationDraws(s)) {
     const short = HABITS.rationShortSlot[d.need], p = short && rationWeeks(s, d.need) < 2 * rationBuyFor(s, d.need) ? short : HABITS.rationSlot[d.need] ?? 0;
@@ -1425,11 +1452,12 @@ function itemToggleAct(s: GameState, name: string, b: GameState['base']['buildin
  * Intimidation hands hired earlier were dismissed as the weakest while no built Job used them, and the Wanted notice waited on the Chamber).
  */
 function thrallsAhead(s: GameState): boolean {
+  if (!HABITS.mastersAhead) return !!s.base.buildings[TORTURE] && HABITS.thralls !== 'none'; // the E-0355 rule (the A/B)
   if (HABITS.thralls === 'none' || HABITS.ignoreOptional || !s.base.buildings['Captive Quarters']) return false;
   return s.roster.thralls.length > 0 || (wardOpen(s) && s.roster.pens.length > 0);
 }
 /** Built buildings, and the Torture Chamber once thralls are on the way (its Thrall master is a Job the base will need). */
-const jobBuildings = (s: GameState): string[] => { const bs = Object.keys(s.base.buildings); return !s.base.buildings[TORTURE] && thrallsAhead(s) ? [...bs, TORTURE] : bs; };
+const jobBuildings = (s: GameState): string[] => { const bs = Object.keys(s.base.buildings); return HABITS.mastersAhead && !s.base.buildings[TORTURE] && thrallsAhead(s) ? [...bs, TORTURE] : bs; };
 function mastersShort(s: GameState): boolean {
   const j = JOBS[TORTURE]?.[0];
   if (!j || !thrallsAhead(s)) return false;
@@ -1684,7 +1712,7 @@ function wantedGoodsNow(s: GameState): Set<string> {
     for (const i of needItems(need)) if (i.tier <= bs.tier + 1) i.goods.forEach(g => out.add(g));
   }
   for (const g of P.base.costMaterials[Math.min(3, top)] ?? []) out.add(g);
-  return chainInputs(s, out);
+  return HABITS.chain ? chainInputs(s, out) : out;
 }
 /**
  * E-0362: a wanted good the base cannot make yet brings the inputs of its nearest recipe (the one with the fewest inputs the base
@@ -1750,7 +1778,7 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   else if (id === "Captives' Yard") v = s.base.buildings['Captive Quarters'] ? (HABITS.thralls === 'many' ? 85 : HABITS.pensWant) : 0; // D-0428: the pens (captive Unknowns only once they stand); thralls come only from them
   else if (id === PIT) v = pensOpen(s) && s.roster.mercs.some(u => u.skills.Intimidation) ? HABITS.pitWant : 0; // D-0428: captives' skill lessons (a Trainer, a merc (D-0845), holds Intimidation)
   // Terror, once there are thralls to level; E-0355: the Torture Chamber once one thrall stands (its masters are the thralls' Discipline)
-  else if (NEED_OF[id] === 'Discipline') v = s.roster.thralls.length >= 1 || wardOf(s)?.order === 'break' ? HABITS.tortureWant : 0; // E-0362: or a captive being broken
+  else if (NEED_OF[id] === 'Discipline') v = s.roster.thralls.length >= 1 || (HABITS.mastersAhead && wardOf(s)?.order === 'break') ? HABITS.tortureWant : 0; // E-0362: or a captive being broken
   else if (NEED_OF[id] === 'Keep') v = s.roster.thralls.length >= 2 ? 45 : 0;
   // a need whose tier-1 item the base can serve now (no goods, or goods it holds or makes) is Morale for everyone at once
   else if (sec === 'Morale' && NEED_OF[id]) v = needItems(NEED_OF[id]!).some(i => i.tier === 1 && (!i.goods.length || i.goods.some(g => makes(s, g)))) ? 75 : 62;
@@ -1811,6 +1839,14 @@ function avenueNode(s: GameState, b: string, kind: string, staffed: boolean): nu
 }
 
 
+/**
+ * E-0362: a need (or dread) building's tier step opens that tier's items; it serves now if one of them needs no goods (a room) or the
+ * base makes one of its goods. E-0362's trace (seed 1, b0): the Mess Hall and Clothing at tier 4 by week 60 with no tier-2 Food or
+ * Clothing item ever drawn in 120 weeks, the Prestige in use spent on items nothing made while the Farm and the Lodge stayed at tier 1.
+ */
+function needStepServes(s: GameState, need: string, tier: number): boolean {
+  return needItems(need).some(i => i.tier === tier && (!i.goods.length || i.goods.some(g => makes(s, g))));
+}
 const n2t = (id: string | undefined): number => (id && /^t\d$/.test(id) ? Number(id.slice(1)) : 0);
 /** E-0357: what one more Guild Vaults level saves a week, in gold: perLevel of the base decay of the gold held and of the stock at the peg. */
 function vaultSaving(s: GameState): number {
@@ -1845,9 +1881,9 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
     // E-0357: the Market's step to the Guild Vaults' tier while a Vaults level would pay back (the step scored 35 and the Market stood at tier 3 to week 240: no Vault on any seed)
     case 'tier': if (b === P.base.decaySlow.building && n.id === `t${treeOf(b).find(x => x.id === DECAY_NODE)?.tier}` && cost <= HABITS.vaultPaybackWeeks * vaultSaving(s)) return HABITS.vaultWant;
       // E-0362: a production building's step to the tier of a yield the wanted chain lacks (the Workshop's tier 3 for salt) scores as that yield
-      if ((cat === 'Gatherers' || cat === 'Workshops') && staffed && treeOf(b).some(y => y.kind === 'yield' && y.tier === n2t(n.id) && wanted.has(y.good!) && !makes(s, y.good!))) return HABITS.chainStep;
+      if ((cat === 'Gatherers' || cat === 'Workshops') && treeOf(b).some(y => y.kind === 'yield' && y.tier === n2t(n.id) && wanted.has(y.good!) && !makes(s, y.good!))) return HABITS.chainStep;
       return b === 'Dormitory' ? (freeRooms(s) <= 0 && fitsMine(s, 'merc') ? (roomAtTier(s) ? 55 : handsShort ? 87 : 78) : 30)
-      : b === 'Captive Quarters' ? (freeCells(s) <= 0 && fitsMine(s, 'thrall') && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
+      : b === 'Captive Quarters' ? (freeCells(s) <= 0 && fitsMine(s, 'thrall') && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (!staffed ? 40 : needStepServes(s, need, n2t(n.id)) ? 80 : HABITS.needStepIdle) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
     // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
     case 'special': if (n.id === WARD_NODE) return s.roster.pens.length ? HABITS.wardWant : 0; // D-0857: once the pens hold captives
