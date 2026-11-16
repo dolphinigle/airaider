@@ -323,8 +323,9 @@ export const P = {
     // D-0813, D-0815: the overall manpower limit (mercs + base.thrallHousing x thralls) = base + perRung x the ladder's rungs paid (never falls); the balancer's:
     // D-0847 (E-0355): 8 + 0.4 a rung (was 6 + 0.5): rooms pace the opening, the limit the mid-game.
     // D-0839, D-0840: a soft cap: while over it, every merc's Morale and every thrall's Terror supports ceil(points over x overLevels) levels fewer (floor Lv 1).
-    // overLevels 5 (E-0356: at 3 and 4 a company kept one point over all game was not the worse game on every golden seed at week 20; at 5 it is, without a wipe)
-    manpower: { base: 8, perRung: 0.4, overLevels: 5 },
+    // overLevels 6 (E-0356: on this tree, at 5 a company kept one point over was not the worse game on every golden seed by week 60; at 8 it
+    // sat at work Lv 1; at 6 it is worse on every seed, quest gold 6% to 41% lower, no wipe)
+    manpower: { base: 8, perRung: 0.4, overLevels: 6 },
     tierStep: [0, 3, 6, 10], // balance.md: the step to T2 / T3 / T4 (index 1–3)
     otherNode: [1, 2, 4, 6], // balance.md: any other node at T1–T4 (yield, toggle, special, effectiveness)
     slotBase: 1,             // balance.md: Job slot 1 + copies already bought (D-0455: an unlimited Job's slot 0, no Prestige); room or cell 1 + copies past the start

@@ -5,9 +5,9 @@ date: 2026-11-16
 status: done              # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: With the soft manpower cap (D-0839, D-0840) and a thrall at 0.5 (D-0843), is a company the auto-player keeps one point over the limit all game clearly worse than one kept at it, on every golden seed at weeks 20 and 60, at overLevels 3?
-verdict: At overLevels 3 (and 4) a company kept one point over is not the worse game on every seed at week 20; at 5 it is, on every seed at weeks 20 and 60, without a wipe: overLevels set to 5.
+verdict: On the final tree (limit 8 + 0.4 a rung, D-0847; thralls 0.5) overLevels 6 makes a company kept one point over the worse game on every golden seed by week 60 without a wipe (5 left one seed ahead, 8 sat it at work Lv 1); set to 6.
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
-commit: ee33fc272
+commit: ee33fc272 (first runs), ece1fde55 (final tree)
 ---
 
 ## Question
@@ -83,12 +83,35 @@ Observations:
   recovers to work Lv 4.1 and 17 rungs by week 60.
 - **The one-over player is over 26 to 44 of 60 weeks,** not all of them: it goes over only when a recruit is there to hire.
 
+### The final tree (after merging the balance pass: limit 8 + 0.4 a rung, D-0847; E-0355's habits)
+
+The coordinator's ask: rerun once at the settled number on the final tree. At 5 it was no longer clearly worse, so 8 and then 6 were run
+(`samples/tables-final.md`, `samples/final5.txt`, `final6.txt`, `final8.txt`). Two things changed the picture: rooms now pace the opening,
+so by week 20 the one-over player is over on 0 to 5 weeks and the two arms are mostly the same game; and the limit moves in steps of
+0.4, so the one-over player often sits 0.2 to 0.6 over (1 to 3 levels at 5), not a full point.
+
+| seed | wk60 at the limit | one over at 5 | one over at 6 | one over at 8 |
+|---|---|---|---|---|
+| 1 | quest gold 38938, gold 1482, work Lv 9.0, 26 rungs | 25555, 1805, 8.1, 22 (34 wk over) | 31936, 692, 3.9, 25 (22 wk) | 17953, 430, 6.0, 21 (36 wk) |
+| 2 | 41882, 2094, 9.1, 27 | 35423, 807, 7.5, 22 (20 wk) | 33244, 1404, 7.2, 25 (18 wk) | 26513, −129, 1.0, 20 (20 wk) |
+| 3 | 38396, 2646, 8.0, 24 | **38738**, 1575, 7.9, **26** (20 wk) | 36087, 1097, 7.2, 22 (22 wk) | 26072, 2061, 7.1, 18 (30 wk) |
+| 4 | 37480, 3015, 8.5, 18 | 36019, 363, 7.9, **25** (1 wk) | 34960, 1555, 7.3, **24** (10 wk) | 20315, 302, 1.0, 13 (28 wk) |
+| 5 | 46497, 1595, 7.4, 24 | 44073, **2256**, **8.3**, **25** (11 wk) | 29410, **2811**, **7.5**, 20 (21 wk) | 11199, 1183, 1.0, 8 (42 wk) |
+| 6 | 35418, 1665, 8.3, 26 | 28131, 883, 8.1, 24 (6 wk) | 20888, 699, 7.9, 21 (5 wk) | 29633, 442, 1.1, 24 (5 wk) |
+
+Bold: the one-over company as good or better. At 6 the quest gold is lower on every seed (6% to 41%), and each seed is worse on at least
+three of the four figures; seed 4's extra rungs and seed 5's gold and work level are the exceptions. At 8 four seeds end with everyone
+at work Lv 1 (a wipe of the company's strength, if not of its members). Week 20 is the same game in most seeds at any number: no
+overLevels can bite before the company can get over (wins 18/20 to 20/20 in both arms).
+
 ## Verdict
 
-`P.prestige.manpower.overLevels` = 5: a company that keeps one merc over the limit is the worse game on every golden seed at weeks
-20 and 60 (quest gold and Prestige rungs down, the work level down on 11 of 12), and it is not wiped. At 3 the penalty is invisible in
-the opening, where Morale supports levels well above the mercs' own (D-0840's own warning: a small overage is felt less by mercs whose
-level sits under their support). The balancer keeps the final say (D-0840); the rerun is the switch above.
+`P.prestige.manpower.overLevels` = 6 on the final tree (8 + 0.4 a rung, thralls 0.5): a company that keeps one merc over the limit is the
+worse game on every golden seed by week 60 (quest gold 6% to 41% lower, and worse on at least three of quest gold, gold, work level and
+rungs), and it is not wiped (at 8 four seeds sat at work Lv 1). On the first tree (6 + 0.5) 5 was enough and 3 was invisible in the
+opening, where Morale supports levels well above the mercs' own (D-0840's warning). At week 20 the rooms, not the limit, still hold the
+company, so the comparison cannot separate the two players there; that is D-0847's opening, not the penalty. The balancer keeps the
+final say (D-0840); the rerun is the switch above.
 
 ## Next
 
