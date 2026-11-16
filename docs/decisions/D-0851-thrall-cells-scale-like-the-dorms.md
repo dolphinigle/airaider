@@ -1,11 +1,11 @@
 ---
 id: D-0851
 title: Thrall cells scale like the merc dorms: 4 at build, then 8 / 12 / 15 / 17
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded        # proposed | accepted | rejected | superseded
 date: 2026-11-16
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # e.g. [D-0003]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0852     # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: []              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---
