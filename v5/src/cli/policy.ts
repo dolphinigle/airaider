@@ -134,7 +134,7 @@ export const HABITS = {
   wardWant: 75,           // D-0857: the Captives' Yard's Interrogation Room (the Warden's pair) is bought at this score once the pens hold captives
   wardenSlot: 96,         // D-0857: the Warden place ranks here while a captive would convert within wardWeeks (below the Mess Hall's Server and the rations); locked, it is kept
   wardWeeks: 6,           // D-0857, D-0902: a captive is seated when its forecast is this many weeks or fewer: 6 is the slope's longest (20%), so any captive not refused (E-0360: no company holds Intimidation, the first Warden works at skill 1)
-  chain: true,            // E-0362: the wanted goods bring their recipe chain (chainInputs); false for the bench's A/B
+  chain: false,           // E-0362: the wanted goods bring their recipe chain (chainInputs); false for the bench's A/B
   chainFeeds: false,      // E-0362: a served item's missing inputs feed their makers' staffing (tried: it pulled hands off the Prestige buildings, seed 1 x 60 rungs 19 -> 16)
   chainStepOpen: 75,      // E-0362: ... one whose yield serves an item already open at its need building (the Farm's tier 2 for fruit with the Mess Hall at tier 4): just under a need step (80)
   chainStep: 50,          // E-0362: a production tier step that opens a yield the wanted goods' chain lacks (no maker yet): the Workshop's tier 3 for salt scored 35, and no Food, Hygiene or Drink tier-3 item was served in 120 weeks
