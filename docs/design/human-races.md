@@ -1,13 +1,13 @@
 # Human races: looks, names and AI masks
 
-> **For the image-generation session and anyone writing art or text prompts: this page is the table to use.** Settled by the designer on 2026-11-16 (D-0817, D-0818, D-0820, D-0821, D-0824, D-0825; the designer's words are quoted in those records). The engine side (the race values, the masks in prompts, the Style links) is built on branch `code/human-peoples`; unit art has not been changed for it yet. The engine's values are `northerner`, `westerner`, `easterner`, `southerner`.
+> **For the image-generation session and anyone writing art or text prompts: this page is the table to use.** Settled by the designer on 2026-11-16 (D-0817, D-0818, D-0820, D-0821, D-0824, D-0825, D-0832; the designer's words are quoted in those records). The engine side (the race values, the masks in prompts, the Style links) is built on branch `code/human-peoples`; unit art has not been changed for it yet. The engine's values are `northerner`, `westerner`, `easterner`, `southerner`.
 
 There is no plain "human" any more. A human is one of four races, each a proper trait in the race group beside wolfkin, catfolk, elf, dragonkin and orc (D-0818).
 
 | Shown in game | Look (for art and for AI text) | Mask offered to the AI | Linked relic Style |
 |---|---|---|---|
 | **Northern human** | Cold climate: Nordic and Viking, Slavic or Russian. The men are hairy (body hair). Includes the "Russian lady" archetype of gacha rosters. | Nordic or Slavic human | Rustic |
-| **Western human** | European, from medieval to Mediterranean (Greco-Roman, Latin). Gothic or Victorian dress is a fashion and sits here. | European or Latin human | Medieval |
+| **Western human** | European, from medieval to Roman (Greco-Roman, Mediterranean). Gothic or Victorian dress is a fashion and sits here. | European or Roman human | Medieval |
 | **Eastern human** | Japanese, Chinese or Korean. | East Asian human | Japanese |
 | **Southern human** | Desert, beach, tribal and looks of that kind. Skin often but not always tanned or brown, **never black**. Indian-style looks sit here. No real-world region names it. | Persian or Polynesian human | Tropical |
 
