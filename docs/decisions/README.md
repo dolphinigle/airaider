@@ -687,4 +687,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0810](D-0810-mercs-and-thralls-share-one-housing-limit-a-thrall-counts-0-8-of-a-merc.md) | Mercs and thralls share one housing limit; a thrall counts 0.8 of a merc | accepted | designer | 2026-11-16 |
 | [D-0811](D-0811-with-a-trader-the-market-s-ticket-turns-up-in-half-to-all-weeks-by-market-tier.md) | With a Trader the Market's ticket turns up in half to all weeks, by Market tier | accepted | designer | 2026-11-16 |
 | [D-0812](D-0812-thralls-consume-less-and-need-mercs-to-look-after-them-the-shared-housing-limit-is-sized-for-both-pools.md) | Thralls consume less and need mercs to look after them; the shared housing limit is sized for both pools by the balancer | accepted | designer | 2026-11-16 |
+| [D-0813](D-0813-three-limits-mercs-by-the-dormitory-thralls-by-the-captive-quarters-and-an-overall-manpower-limit-with-its-own-upgrade.md) | "Three limits: mercs by the Dormitory, thralls by the Captive Quarters, and an overall manpower limit with its own upgrade" | accepted | designer | 2026-11-16 |
 <!-- index:end -->
