@@ -1,0 +1,1847 @@
+[
+ {
+  "key": "two-handed-heavy",
+  "skill": "Two-handed heavy",
+  "class": "Melee",
+  "from": "human-woman/two-handed-heavy",
+  "action": "edit",
+  "name": "European landsknecht",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a high-bridged nose, deep-set hazel eyes, a strong square jaw, honey-brown hair cropped at the jaw, fair skin flushed at the cheeks",
+  "body_note": "fair skin of the bare collarbone and deep neckline, strong fair forearms",
+  "dress": "western",
+  "body": "voluptuous",
+  "archetype_family": "hot-blooded",
+  "twist": "bawdy landsknecht who bets her pay she can out-drink and out-swing any man in the pike line",
+  "personality": "loud, bawdy, fearless, generous; first into the breach and first to the ale barrel",
+  "expression": "a wide, cocky grin, one eye narrowed",
+  "clothing_family": "revealing",
+  "clothing_subtype": "landsknecht doublet laced open",
+  "clothing": "a paned and puffed cobalt-and-saffron landsknecht doublet laced open to a deep neckline, puffed paned breeches cut at mid-thigh, striped cobalt-and-saffron hose, a wide fuchsia belt, a feathered fuchsia beret tilted on her head, cuffed leather boots",
+  "colors": [
+   [
+    "cobalt slash",
+    "#1f45a8"
+   ],
+   [
+    "saffron",
+    "#e0a92a"
+   ],
+   [
+    "fuchsia",
+    "#d03fbf"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a huge broad-bladed greatsword with a long ricasso, as tall as she is",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 168,
+  "change": "old human-woman two-handed-heavy row (\"Human landsknecht\") moved to westerner: kept as is; heritage european, look and body_note added"
+ },
+ {
+  "key": "two-handed-graceful",
+  "skill": "Two-handed graceful",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "European flamberge champion",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: an aquiline nose, deep-set green eyes, sharply arched dark brows, glossy black hair in a long braid over one shoulder, fair skin",
+  "body_note": "fair skin of the throat, shoulders and long thighs",
+  "dress": "western",
+  "body": "slender",
+  "archetype_family": "tsundere",
+  "twist": "fencing-hall champion who insists she only joined the company to test her flamberge, and is still here two winters later",
+  "personality": "proud, prickly, secretly devoted; sulks when praised, sulks harder when not",
+  "expression": "a flustered scowl, cheeks pink",
+  "clothing_family": "skintight",
+  "clothing_subtype": "velvet doublet-bodice and hose",
+  "clothing": "a fitted wine-red velvet doublet-bodice with paned puffed shoulders, laced open at the collar over an off-shoulder ivory shirt, skin-tight black hose on her long legs, thigh-high black boots",
+  "colors": [
+   [
+    "wine",
+    "#380d19"
+   ],
+   [
+    "jet",
+    "#18161a"
+   ],
+   [
+    "shirt ivory",
+    "#ece4d2"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long two-handed flamberge with a wavy blade and parrying lugs",
+  "work": "negotiation",
+  "transform": "",
+  "height_cm": 175,
+  "change": "new westerner row for Two-handed graceful (Melee)"
+ },
+ {
+  "key": "polearm",
+  "skill": "Polearm",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Roman trident retiaria",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Roman face: a straight Greco-Roman nose running from the brow, strong dark brows, large hazel eyes, dark brown curls tied up with a bronze band, marble-fair skin",
+  "body_note": "marble-fair bare shoulders, toned midriff and thighs",
+  "dress": "western",
+  "body": "athletic",
+  "archetype_family": "smug tease",
+  "twist": "arena retiaria who blows the crowd a kiss before every cast of her net and has never been caught in one herself",
+  "personality": "cocky, showy, quick-tongued; plays to the stands even in a ditch",
+  "expression": "a smug grin, one brow raised",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "gladiator strophium and straps",
+  "clothing": "a leather strophium band over her bust, a bare toned midriff, a short wrapped linen subligaculum with a bronze-studded belt, a single bronze shoulder guard on one arm, leather arm wraps, laced gladiator sandals to the knee",
+  "colors": [
+   [
+    "arena sand",
+    "#d9b97a"
+   ],
+   [
+    "bronze",
+    "#8c6a2e"
+   ],
+   [
+    "net blue",
+    "#2e5e8a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long bronze trident and a weighted fishing net",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 170,
+  "change": "new westerner row for Polearm (Melee)"
+ },
+ {
+  "key": "weapon-and-shield",
+  "skill": "Weapon and shield",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "European rose knight",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a high-bridged nose, deep-set blue eyes, a heart-shaped face, dark-gold hair in long ringlets, fair skin with rosy cheeks",
+  "body_note": "fair skin of the throat and cheeks above the gorget",
+  "dress": "western",
+  "body": "curvy",
+  "archetype_family": "ojou-sama",
+  "twist": "rose knight who laughs \"oh-ho-ho\" before every duel and cries at every wedding",
+  "personality": "grandly theatrical, generous, sentimental; treats every skirmish as a tournament",
+  "expression": "a haughty, delighted laugh, the back of one hand at her mouth",
+  "clothing_family": "armored",
+  "clothing_subtype": "rose-enamelled plate and tabard",
+  "clothing": "fitted steel plate shaped to her curves, the breastplate and pauldrons enamelled rose pink with steel edges, a forest-green tabard falling front and back, a lace jabot at her throat, plated gauntlets, no helmet so the ringlets show",
+  "colors": [
+   [
+    "rose pink",
+    "#e07a9a"
+   ],
+   [
+    "polished steel",
+    "#a8b1bb"
+   ],
+   [
+    "forest green",
+    "#2f5d3a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "an arming sword with a rose-shaped guard and a heater shield painted with a pink rose",
+  "work": "leadership",
+  "transform": "",
+  "height_cm": 170,
+  "change": "new row (the reviewed E-0354 sample)"
+ },
+ {
+  "key": "dual-wield",
+  "skill": "Dual wield",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "European masked-ball rapier courtesan",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a high-bridged straight nose, deep-set violet-grey eyes, a beauty mark by the lip, dark-chestnut hair pinned up in loose curls, fair skin",
+  "body_note": "fair bare shoulders, deep cleavage and one long thigh",
+  "dress": "western",
+  "body": "voluptuous",
+  "archetype_family": "femme fatale",
+  "twist": "masked-ball courtesan who duels in a domino mask and never tells a man whether she was the one he danced with",
+  "personality": "silky, teasing, ruthless; every word a feint",
+  "expression": "a knowing smile behind a black domino mask",
+  "clothing_family": "revealing",
+  "clothing_subtype": "off-shoulder ball gown slit to the hip",
+  "clothing": "an off-shoulder emerald silk ball gown with a boned bodice cut low, the skirt slit to the hip on one side, black lace gloves, a black velvet ribbon choker, heeled black buckled shoes, a black domino mask",
+  "colors": [
+   [
+    "ballroom emerald",
+    "#149f6e"
+   ],
+   [
+    "black lace",
+    "#151316"
+   ],
+   [
+    "champagne",
+    "#e8d6a8"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a gilt-hilted rapier and a matching main-gauche dagger",
+  "work": "roguery",
+  "transform": "",
+  "height_cm": 170,
+  "change": "new westerner row for Dual wield (Melee)"
+ },
+ {
+  "key": "single-weapon",
+  "skill": "Single weapon",
+  "class": "Melee",
+  "from": "human-woman/single-weapon",
+  "action": "edit",
+  "name": "European fencing-school duelist",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a small high-bridged nose, wide blue eyes, full lips, a round chin, honey-gold hair in a loose ponytail with a coral ribbon, fair skin",
+  "body_note": "fair skin of the throat and wrists, flushed cheeks",
+  "dress": "western",
+  "body": "voluptuous",
+  "archetype_family": "airhead",
+  "twist": "dreamy duelist who wins by accident and thanks her opponent for the lovely dance",
+  "personality": "sunny, scatterbrained, delighted by everything; lethal without noticing",
+  "expression": "a bright, vacant, happy smile",
+  "clothing_family": "uniform, body-hugging",
+  "clothing_subtype": "fencing uniform",
+  "clothing": "a tight white fencing doublet buttoned to the throat with coral piping, stretched snug over her bust and cinched at the waist, tight white breeches hugging her hips and thighs, a gold-buckled sword belt, tall white boots with coral cuffs",
+  "colors": [
+   [
+    "fencing white",
+    "#f4f2ec"
+   ],
+   [
+    "coral",
+    "#f07a63"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a slim sabre with a gold basket hilt",
+  "work": "nature",
+  "transform": "",
+  "height_cm": 166,
+  "change": "old human-woman single-weapon row (\"Human sabre duelist\") moved to westerner: kept; heritage european, look and body_note added; critic: \"no thoughts\" repeats the wolfkin seamstress word for word"
+ },
+ {
+  "key": "unarmed",
+  "skill": "Unarmed",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Roman pankration champion",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Roman face: a straight Greco-Roman nose in line with the brow, a strong jaw, level dark-brown eyes, short black curls bound with a white fillet, fair skin",
+  "body_note": "fair skin of the bare toned arms, midriff and thighs",
+  "dress": "western",
+  "body": "athletic",
+  "archetype_family": "kuudere",
+  "twist": "pankration champion who wins every bout in silence and only speaks to correct your grip",
+  "personality": "cool, exact, disciplined; contemptuous of sloppiness, quietly fond of the trier",
+  "expression": "a cool, measuring look",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "one-shoulder exomis",
+  "clothing": "a short undyed linen exomis pinned at the left shoulder, a linen band bound across her bust under the bare right shoulder, hitched and belted short at the hip with a red cord, bare toned arms and thighs, red leather hand thongs wound to the forearm, bare feet",
+  "colors": [
+   [
+    "oil gold",
+    "#b8a76a"
+   ],
+   [
+    "linen white",
+    "#f4f0e6"
+   ],
+   [
+    "thong red",
+    "#761b1e"
+   ]
+  ],
+  "furry": "none",
+  "gear": "bare fists in red leather thongs",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 171,
+  "change": "new westerner row for Unarmed (Melee); critic: crossed breast straps and linen loincloth repeat her own Roman retiaria (Polearm) strophium and subligaculum"
+ },
+ {
+  "key": "beast-form",
+  "skill": "Beast form",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "European nightwing duchess",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a narrow high-bridged nose, deep-set dark-red eyes, sharp cheekbones, dark lips, black hair in a long sleek fall with blunt bangs, very fair skin",
+  "body_note": "very fair bare shoulders, back and cleavage",
+  "dress": "western",
+  "body": "slender",
+  "archetype_family": "mysterious",
+  "twist": "duchess of a shuttered manor who becomes something with wings after dusk and returns each dawn with no memory she will admit to",
+  "personality": "soft-spoken, unreadable, elegantly odd; hums old waltzes",
+  "expression": "a faint, secretive smile, eyes half-lidded",
+  "clothing_family": "revealing",
+  "clothing_subtype": "ragged",
+  "clothing": "a backless black velvet gothic gown with a high lace collar and a plunging front, long tattered bell sleeves lined in blood-red, the skirt slit to the thigh and ending in a ragged, moth-eaten lace hem, black lace stockings, heeled black boots",
+  "colors": [
+   [
+    "night velvet",
+    "#0d0a10"
+   ],
+   [
+    "blood lining",
+    "#8a1020"
+   ],
+   [
+    "moon pallor",
+    "#d8d2e0"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a silver-tipped walking cane",
+  "work": "artistry",
+  "transform": "a sleek giant bat-winged night beast: a lean black-furred body, wide leathery wings, long hooked claws, pointed ears, glowing red eyes",
+  "height_cm": 172,
+  "change": "new westerner row for Beast form (Melee)"
+ },
+ {
+  "key": "unorthodox-melee",
+  "skill": "Unorthodox",
+  "class": "Melee",
+  "from": "human-woman/unorthodox-melee",
+  "action": "edit",
+  "name": "European anchor corsair",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a high-bridged nose, deep-set hazel eyes, a dimpled grin, a scar on the chin, dark-auburn hair in a loose sea-blown mane, fair sun-pinked skin",
+  "body_note": "fair, sun-pinked bare midriff and shoulders",
+  "dress": "western",
+  "body": "curvy",
+  "archetype_family": "genki",
+  "twist": "boozy pirate captain who swings a ship's anchor on a chain and sings shanties off-key",
+  "personality": "boisterous, carefree, gleeful; loves a brawl, a song and a bottle",
+  "expression": "a huge open-mouthed laugh",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "open captain's coat over bandeau",
+  "clothing": "a long sea-teal captain's coat with brass buttons worn open over a red silk bandeau, a bare midriff, a wide brass-buckled belt, short red sash-tied shorts, tall cuffed black sea boots, a feathered tricorne",
+  "colors": [
+   [
+    "sea teal",
+    "#1a7a7a"
+   ],
+   [
+    "captain red",
+    "#b3202a"
+   ],
+   [
+    "brass",
+    "#b5913f"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a small iron ship's anchor on a heavy chain",
+  "work": "leadership",
+  "transform": "",
+  "height_cm": 164,
+  "change": "old human-woman unorthodox-melee row (\"Human anchor corsair\") moved to westerner: kept; heritage european, look and body_note added"
+ },
+ {
+  "key": "bow",
+  "skill": "Bow",
+  "class": "Ranged",
+  "from": "human-woman/bow",
+  "action": "edit",
+  "name": "European greenwood outlaw",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a high-bridged nose, deep-set green eyes, a cleft chin, a quick grin, chestnut hair in a loose braid under the hood, fair skin with a few sun freckles",
+  "body_note": "fair skin of the bare collar and throat",
+  "dress": "western",
+  "body": "curvy",
+  "archetype_family": "delinquent",
+  "twist": "outlaw queen who robs the tax carts and throws the coin over peasant weddings",
+  "personality": "cocky, rebellious, big-hearted; a thorn in every sheriff's side",
+  "expression": "a cocky, crooked grin",
+  "clothing_family": "skintight",
+  "clothing_subtype": "corset jerkin and hose",
+  "clothing": "a tight black leather corset jerkin laced over a scarlet blouse open at the collar, skin-tight lincoln-green hose on her long legs, a short hooded scarlet capelet, a quiver belt slung on her hips, tall black boots folded at the knee",
+  "colors": [
+   [
+    "lincoln green",
+    "#2f6b2f"
+   ],
+   [
+    "scarlet",
+    "#d0312d"
+   ],
+   [
+    "black leather",
+    "#1e1a18"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a tall yew longbow and a hip quiver of grey-fletched arrows",
+  "work": "roguery",
+  "transform": "",
+  "height_cm": 167,
+  "change": "old human-woman bow row (\"Human greenwood outlaw\") moved to westerner: kept; heritage european, look and body_note added"
+ },
+ {
+  "key": "crossbow",
+  "skill": "Crossbow",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Roman gastraphetes engineer",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Roman face: a straight Greco-Roman nose, firm dark brows, keen grey eyes, a firm mouth, black hair in a tight braided bun, fair skin",
+  "body_note": "fair skin of the bare arms and knees",
+  "dress": "western",
+  "body": "slender",
+  "archetype_family": "strict disciplinarian",
+  "twist": "legion engineer who drew the siege plans for three cities and makes every recruit recite the range tables before he eats",
+  "personality": "exacting, curt, brilliant; everything measured twice",
+  "expression": "a stern, appraising frown",
+  "clothing_family": "military",
+  "clothing_subtype": "legion engineer's tunic and cingulum",
+  "clothing": "a fitted short-sleeved red wool legion tunic ending above the knee, a studded cingulum belt with hanging leather straps, a bronze-buckled baldric, a short red officer's cloak pinned at one shoulder, caligae boots laced up the shin",
+  "colors": [
+   [
+    "legion red",
+    "#a8262a"
+   ],
+   [
+    "cingulum bronze",
+    "#9a7a3a"
+   ],
+   [
+    "plan-scroll vellum",
+    "#e6d8b4"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a gastraphetes: a heavy Greek belly-bow crossbow braced against her waist",
+  "work": "crafting",
+  "transform": "",
+  "height_cm": 168,
+  "change": "new westerner row for Crossbow (Ranged); critic: \"docks a man's pay\" repeats the orc mine foreman"
+ },
+ {
+  "key": "throwing",
+  "skill": "Throwing",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "European grenadier",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a small high-bridged nose, wide deep-set blue eyes, a soft round chin, dark-gold hair tied back in a queue, fair skin with soot on one cheek",
+  "body_note": "fair skin of the throat and wrists, soot-smudged cheek",
+  "dress": "western",
+  "body": "curvy",
+  "archetype_family": "klutz",
+  "twist": "grenadier who drops her spoon, her map and her hat on every march, and has never once dropped a lit grenade",
+  "personality": "clumsy, apologetic, earnest; steady as a rock only when a fuse is lit",
+  "expression": "a flustered, apologetic smile",
+  "clothing_family": "military",
+  "clothing_subtype": "grenadier coat and mitre cap",
+  "clothing": "a fitted red grenadier coat with white lace loops and blue cuffs, buttoned to the waist and cut away over white breeches, a tall embroidered blue mitre cap, a white crossbelt with a grenade pouch, black gaiters to the knee",
+  "colors": [
+   [
+    "grenadier red",
+    "#c0282c"
+   ],
+   [
+    "facing blue",
+    "#1b3f8b"
+   ],
+   [
+    "lace white",
+    "#dbd5c4"
+   ]
+  ],
+  "furry": "none",
+  "gear": "round iron hand grenades with short fuses, and a slow-match on her belt",
+  "work": "crafting",
+  "transform": "",
+  "height_cm": 165,
+  "change": "new westerner row for Throwing (Ranged)"
+ },
+ {
+  "key": "firearm",
+  "skill": "Firearm",
+  "class": "Ranged",
+  "from": "human-woman/firearm",
+  "action": "edit",
+  "name": "European marine lieutenant",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a fine high-bridged nose, deep-set cool blue eyes, a pointed chin, long dark-chestnut hair in a high ponytail, fair skin",
+  "body_note": "fair skin of the throat and a slice of collarbone at the open collar",
+  "dress": "western",
+  "body": "slender",
+  "archetype_family": "ojou-sama",
+  "twist": "admiral's daughter who commands the flagship's marines and has never once got her white breeches dirty",
+  "personality": "haughty, brave, impatient; noblesse oblige with a hair trigger",
+  "expression": "a haughty, superior smile",
+  "clothing_family": "military",
+  "clothing_subtype": "naval marine jacket",
+  "clothing": "a short fitted navy-blue marine jacket with rose-pink lapels and gold buttons, snug at the waist, a white waistcoat, a white crossbelt, loose white sailcloth trousers, black buckled shoes, a black bicorne worn crosswise",
+  "colors": [
+   [
+    "marine navy",
+    "#1b2747"
+   ],
+   [
+    "breeches white",
+    "#f6f6f4"
+   ],
+   [
+    "lapel rose",
+    "#d9607a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long brass-mounted sea-service musket with a fixed bayonet",
+  "work": "leadership",
+  "transform": "",
+  "height_cm": 169,
+  "change": "old human-woman firearm row (\"Human pistoleer captain\") moved to westerner: kept; heritage european, look and body_note added; critic: second cavalry officer with a pair of long pistols beside the Slavic hussar pistoleer on the same key (one idea in two races)"
+ },
+ {
+  "key": "unorthodox-ranged",
+  "skill": "Unorthodox",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Roman burning-mirror savant",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Roman face: a straight Greco-Roman nose, dark intent eyes under strong brows, a small serious mouth, black curls bound up in a ribbon, marble-fair skin with ink on one finger",
+  "body_note": "marble-fair bare shoulder and arms",
+  "dress": "western",
+  "body": "slender",
+  "archetype_family": "obsessive",
+  "twist": "harbour savant who has burned four enemy sails with her mirror and is sure the fifth will go faster with a better angle",
+  "personality": "intense, distracted, brilliant; forgets to eat when a sum is unfinished",
+  "expression": "a fixed, intent stare",
+  "clothing_family": "revealing",
+  "clothing_subtype": "one-shoulder chiton",
+  "clothing": "a short sky-blue linen chiton pinned at one shoulder with a bronze pin, the other shoulder bare, belted with a cord at the waist, a scroll case on a strap, laced sandals, a smudge of ink on her wrist",
+  "colors": [
+   [
+    "chiton sky",
+    "#aed4f1"
+   ],
+   [
+    "mirror bronze",
+    "#b8733a"
+   ],
+   [
+    "scroll ivory",
+    "#efe6cf"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a large polished bronze burning-mirror on a handle, focusing sunlight into a searing beam",
+  "work": "lore",
+  "transform": "",
+  "height_cm": 164,
+  "change": "new westerner row for Unorthodox (Ranged)"
+ },
+ {
+  "key": "fire-magic",
+  "skill": "Fire",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Roman volcano-born pyromancer",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Roman face: a straight Greco-Roman nose, heavy-lidded dark eyes, strong dark brows, full lips, dark brown ringlets piled high with a gold fillet, fair skin",
+  "body_note": "fair bare arms, shoulders and one thigh through the slit",
+  "dress": "western",
+  "body": "curvy",
+  "archetype_family": "chuunibyou",
+  "twist": "patrician who swears she was born in the mouth of the fire mountain and signs her letters \"the Ash-Born\"",
+  "personality": "grandiose, theatrical, sincere; plays at doom and is kind to slaves and servants",
+  "expression": "a dramatic, smouldering look",
+  "clothing_family": "revealing",
+  "clothing_subtype": "slit stola",
+  "clothing": "a sleeveless ash-grey silk stola pinned at both shoulders, girdled under the bust with a gold cord, slit to the hip on one side, an ember-orange palla scarf trailing from her elbows, gold snake armlets, gold sandals",
+  "colors": [
+   [
+    "ash grey",
+    "#8a8a86"
+   ],
+   [
+    "ember orange",
+    "#e85a1e"
+   ],
+   [
+    "gold fillet",
+    "#e3c46f"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a gold-capped staff crowned with a ball of living fire",
+  "work": "lore",
+  "transform": "",
+  "height_cm": 166,
+  "change": "new westerner row for Fire (Magic)"
+ },
+ {
+  "key": "frost-magic",
+  "skill": "Frost",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "European canal-skater witch",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a small high-bridged nose, wide deep-set grey-blue eyes, a heart-shaped face, honey-brown hair in braided loops over the ears, fair skin with cold-pink cheeks",
+  "body_note": "fair skin of the bare throat and cold-pink thighs above the stockings",
+  "dress": "northern",
+  "body": "slender",
+  "archetype_family": "genki",
+  "twist": "canal-skater witch who freezes a road across any river and races the company down it",
+  "personality": "merry, energetic, reckless; never walks where she can glide",
+  "expression": "a cheerful, breathless grin",
+  "clothing_family": "skintight",
+  "clothing_subtype": "fitted fur-trimmed skating dress",
+  "clothing": "a skin-tight periwinkle wool skating dress with a fur-trimmed collar and cuffs, a short flared skirt at mid-thigh, white knit stockings, a white fur muff on a cord, laced boots with steel skate blades",
+  "colors": [
+   [
+    "periwinkle",
+    "#a0a8e8"
+   ],
+   [
+    "fur white",
+    "#f4f2ee"
+   ],
+   [
+    "skate steel",
+    "#7e8a96"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a frost wand tipped with a snowflake crystal",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 167,
+  "change": "new westerner row for Frost (Magic)"
+ },
+ {
+  "key": "lightning-magic",
+  "skill": "Lightning",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "European galvanist",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a fine high-bridged nose, deep-set bright hazel eyes behind brass spectacles, a pointed chin, dark-auburn hair in a messy pinned knot that stands up with static, fair skin",
+  "body_note": "fair skin of the throat and wrists, a spark burn on one finger",
+  "dress": "western",
+  "body": "curvy",
+  "archetype_family": "trickster",
+  "twist": "natural philosopher who sells \"fortifying electrical cures\" at fairs and shocks the hecklers to prove it",
+  "personality": "mischievous, glib, delighted by chaos; a showman of science",
+  "expression": "a mischievous, sparkling grin",
+  "clothing_family": "uniform, body-hugging",
+  "clothing_subtype": "fitted tailcoat-bodice and skirt",
+  "clothing": "a fitted teal tailcoat-bodice with brass buttons and short tails, tailored tight to her waist, a high white stock at the throat, a fitted teal skirt to the ankle with a front split, brass-buckled leather gloves, heeled boots, brass spectacles",
+  "colors": [
+   [
+    "habit teal",
+    "#0e4f55"
+   ],
+   [
+    "brass",
+    "#b0945a"
+   ],
+   [
+    "stock white",
+    "#f4f0e6"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a pair of brass-capped glass Leyden jars that arc lightning between them",
+  "work": "negotiation",
+  "transform": "",
+  "height_cm": 166,
+  "change": "new westerner row for Lightning (Magic)"
+ },
+ {
+  "key": "dark-magic",
+  "skill": "Dark",
+  "class": "Magic",
+  "from": "human-woman/dark-magic",
+  "action": "edit",
+  "name": "European grave-bell necromancer",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a sharp aquiline nose, deep-set violet eyes, high arched black brows, dark lips, long black hair with a silver streak, very fair skin",
+  "body_note": "very fair skin of the square neckline and one long leg",
+  "dress": "western",
+  "body": "slender",
+  "archetype_family": "sadist",
+  "twist": "smiling resurrectionist who raises every man who ever wronged her and keeps him on as a footman",
+  "personality": "amused, cruel, patient; treats suffering as theatre",
+  "expression": "a sweet, cruel smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "bone-white gown and black lace overskirt",
+  "clothing": "a corseted bone-white silk gown cut low and square across her bust, a black lace overskirt parted at the front to the thigh, a small black hat with a raven feather and a short black lace veil, black lace gloves, heeled black ankle boots, a fuchsia silk rose pinned at her hip",
+  "colors": [
+   [
+    "bone silk",
+    "#e0d6bc"
+   ],
+   [
+    "grave black",
+    "#141416"
+   ],
+   [
+    "rose fuchsia",
+    "#d03fbf"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a black iron grave bell whose toll pulls shadowy dead up out of the ground",
+  "work": "alchemy",
+  "transform": "",
+  "height_cm": 171,
+  "change": "old human-woman dark-magic row (\"Human dark witch\") moved to westerner: kept; heritage european, look and body_note added; critic: petty-curse hook repeats the elf dark sorceress, and black/purple lace robe in the same palette as the elf, wolfkin and dragonkin dark rows"
+ },
+ {
+  "key": "elemental-magic",
+  "skill": "Elemental",
+  "class": "Magic",
+  "from": "human-woman/elemental-magic",
+  "action": "edit",
+  "name": "European tower magus",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a small high-bridged nose, deep-set grey eyes behind round spectacles, a soft chin, chestnut hair in a loose bun with pencils stuck in it, fair skin",
+  "body_note": "fair bare shoulders where the robe slips",
+  "dress": "western",
+  "body": "curvy",
+  "archetype_family": "recluse",
+  "twist": "tower recluse who learned all four elements from books and blinks at daylight like an owl",
+  "personality": "shy, absent-minded, brilliant; mutters equations under her breath",
+  "expression": "a squinting, owlish blink",
+  "clothing_family": "skintight",
+  "clothing_subtype": "rune bodysuit under scholar's robe",
+  "clothing": "a skin-tight midnight bodysuit stitched with four coloured element runes, a loose open scholar's robe slipping off her shoulders, a rune-stitched belt, soft ankle boots, round spectacles",
+  "colors": [
+   [
+    "midnight",
+    "#121a38"
+   ],
+   [
+    "rune teal",
+    "#2a9a90"
+   ],
+   [
+    "ember",
+    "#e0702a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "four small orbs of flame, water, stone and wind orbiting her hands",
+  "work": "lore",
+  "transform": "",
+  "height_cm": 161,
+  "change": "old human-woman elemental-magic row (\"Human tower magus\") moved to westerner: kept; heritage european, look and body_note added; critic: \"pale fair skin\" is the Slavic wording; Western stays \"fair\""
+ },
+ {
+  "key": "blood-magic",
+  "skill": "Blood",
+  "class": "Magic",
+  "from": "human-woman/blood-magic",
+  "action": "edit",
+  "name": "European blood countess",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a narrow high-bridged nose, deep-set dark eyes, sharp cheekbones, a beauty mark under one eye, dark-chestnut hair in a high gothic updo, very fair skin",
+  "body_note": "very fair bare shoulders and cleavage",
+  "dress": "western",
+  "body": "voluptuous",
+  "archetype_family": "femme fatale",
+  "twist": "widowed countess who signs every contract in her own blood and holds you to it",
+  "personality": "seductive, cold, deliberate; never forgets a debt",
+  "expression": "a cold, seductive half-smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "off-shoulder corset gown with high-low skirt",
+  "clothing": "an off-shoulder wine-red velvet gown with a black lace corset bodice laced at the front, a high-low skirt short at the front and trailing behind, long black lace gloves, a garnet choker, black heeled boots",
+  "colors": [
+   [
+    "wine red",
+    "#6e0f1f"
+   ],
+   [
+    "old bone",
+    "#d9c286"
+   ],
+   [
+    "black lace",
+    "#1a1416"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a silver ritual dagger, ribbons of her own blood coiling from a cut on her palm into thorned whips",
+  "work": "negotiation",
+  "transform": "",
+  "height_cm": 167,
+  "change": "old human-woman blood-magic row (\"Human blood countess\") moved to westerner: kept; heritage european, look and body_note added"
+ },
+ {
+  "key": "unorthodox-magic",
+  "skill": "Unorthodox",
+  "class": "Magic",
+  "from": "human-woman/unorthodox-magic",
+  "action": "edit",
+  "name": "European card seer",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a long fine nose, deep-set heavy-lidded dark-hazel eyes, a knowing mouth, glossy black hair loose under a coin-hung scarf, fair skin",
+  "body_note": "fair skin of the throat and wrists under the bangles",
+  "dress": "catfolk",
+  "body": "slender",
+  "archetype_family": "mysterious",
+  "twist": "fortune-teller who deals each foe a card before the fight and is never wrong about the last one",
+  "personality": "enigmatic, soft-spoken, unhurried; reads everyone at a glance",
+  "expression": "a knowing, half-lidded smile",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "patterned silk bodice and tiered skirts",
+  "clothing": "a fitted midnight-violet bodice laced over a long-sleeved ivory blouse, a long tiered skirt of patterned silks, a fringed gold shawl knotted at her hips with little bells, a coin-hung headscarf, gold hoop earrings, heeled ankle boots",
+  "colors": [
+   [
+    "midnight violet",
+    "#3a1a5a"
+   ],
+   [
+    "card gold",
+    "#d4a640"
+   ],
+   [
+    "ivory",
+    "#f2ead6"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a fan of glowing gilt-edged fortune cards that fly as blades of light",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 167,
+  "change": "old human-woman unorthodox-magic row (\"Human card seer\") moved to westerner: European; patterned silks and bells (dress catfolk)"
+ },
+ {
+  "key": "fae",
+  "skill": "Fae",
+  "class": "Spirit",
+  "from": "human-woman/fae",
+  "action": "edit",
+  "name": "European fae-bargain bride",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a fine high-bridged nose, large deep-set green eyes, a pointed chin, a sly mouth, long auburn-brown hair loose in waves, very fair skin",
+  "body_note": "very fair bare shoulders, back and one thigh",
+  "dress": "elven",
+  "body": "slender",
+  "archetype_family": "schemer",
+  "twist": "promised her firstborn to a fae lord for her glamour, and is already planning to cheat him",
+  "personality": "charming, calculating, fearless; smiles at the fair folk like an equal",
+  "expression": "a sweet, scheming smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "sheer fae gown",
+  "clothing": "a sheer pale-green gown of fae silk over a fitted opaque silver-thread bodice, bare shoulders, the skirt slit high on one side, a crown of silver leaves, barefoot with silver toe rings",
+  "colors": [
+   [
+    "fae green",
+    "#9fd8a8"
+   ],
+   [
+    "moonsilver",
+    "#d0d6de"
+   ],
+   [
+    "violet",
+    "#7a3fb0"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a silver fae-bargain ring and a drifting swarm of will-o'-wisps that dazzle her foes",
+  "work": "roguery",
+  "transform": "",
+  "height_cm": 168,
+  "change": "old human-woman fae row (\"Human fae-bargain bride\") moved to westerner: kept; heritage european, look and body_note added (dress elven)"
+ },
+ {
+  "key": "holy",
+  "skill": "Holy",
+  "class": "Spirit",
+  "from": "human-woman/holy",
+  "action": "edit",
+  "name": "Roman sun-priestess",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Roman face: a straight Greco-Roman nose, warm brown eyes with long lashes, strong curved brows, a soft full mouth, dark-brown curls piled high under a rose-gold sun diadem, fair skin",
+  "body_note": "fair skin of the plunging neckline and long bare leg",
+  "dress": "western",
+  "body": "curvy",
+  "archetype_family": "onee-san",
+  "twist": "gentle sun-temple priestess onee-san with a secret pervy streak",
+  "personality": "motherly, serene, softly teasing; blushes at nothing and says scandalous things calmly",
+  "expression": "a gentle, knowing smile",
+  "clothing_family": "revealing",
+  "clothing_subtype": "split-panel priestess dress and palla",
+  "clothing": "a fitted white linen bodice-dress with a plunging neckline lined in rose gold, a cross-laced gold leather cincher under the bust, the skirt cut in long split panels to the ankle that part over her legs as she walks, a short sheer royal-blue palla over her shoulders, a rose-gold sun diadem, rose-gold sandals laced up the calves",
+  "colors": [
+   [
+    "white",
+    "#f6f4ee"
+   ],
+   [
+    "rose gold",
+    "#d0907a"
+   ],
+   [
+    "royal blue",
+    "#2850c8"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a golden sun staff blazing with radiant light",
+  "work": "doctor",
+  "transform": "",
+  "height_cm": 168,
+  "change": "old human-woman holy row (\"Human high priestess\") moved to westerner: Roman sun-temple priestess; the faith veil dropped (D-0823); critic: slit stola with a sash repeats her own Roman pyromancer's stola (Fire magic)"
+ },
+ {
+  "key": "spirit-nature",
+  "skill": "Nature",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "European hare-spirit hedge-witch",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a small high-bridged nose, deep-set bright hazel eyes, a soft round chin, a shy mouth, thick honey-brown hair in a loose braid with feathers and twigs, fair skin with freckles",
+  "body_note": "fair freckled bare shoulders and forearms",
+  "dress": "wolfkin",
+  "body": "curvy",
+  "archetype_family": "dandere",
+  "twist": "hedge-witch from the edge of the village who talks easily to hares and badly to people",
+  "personality": "shy, kind, awkward; brave for animals, tongue-tied for humans",
+  "expression": "a shy, sidelong smile",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "wolf-fur cloak over a belted wool shift",
+  "clothing": "a heavy hooded grey wolf-fur cloak thrown back off her shoulders over a fitted sleeveless knee-length shift of undyed wool belted tight with a braided cord, woad-blue dots across her cheeks and collarbones, a string of hare's-foot charms, wrapped hide shoes",
+  "colors": [
+   [
+    "wool undyed",
+    "#efe4c4"
+   ],
+   [
+    "wolf grey",
+    "#7d8288"
+   ],
+   [
+    "woad blue",
+    "#2a7fd4"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a crooked hazel staff and a glowing silver hare spirit leaping beside her",
+  "work": "nature",
+  "transform": "",
+  "height_cm": 165,
+  "change": "new westerner row for Nature (Spirit); critic: laced hide bodice-dress, fur shoulder cape, bone-bead strings and painted forearms: the Slavic arctic-fox shaman's outfit recolored, and her own goatherd's too"
+ },
+ {
+  "key": "faith",
+  "skill": "Faith",
+  "class": "Spirit",
+  "from": "human-woman/faith",
+  "action": "edit",
+  "name": "European witch-hunter",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a sharp high-bridged nose, deep-set cold grey eyes, a thin firm mouth, a pointed chin, black hair in a severe tight bun, very fair skin",
+  "body_note": "very fair skin of the throat and wrists",
+  "dress": "western",
+  "body": "slender",
+  "archetype_family": "strict disciplinarian",
+  "twist": "witch-hunter who confiscates every forbidden book and reads each one cover to cover first",
+  "personality": "severe, righteous, secretly curious; rules for everyone, exceptions for herself",
+  "expression": "a severe, disapproving stare",
+  "clothing_family": "uniform, body-hugging",
+  "clothing_subtype": "witch-hunter's coat",
+  "clothing": "a fitted black witch-hunter's coat buttoned to the throat and tailored to her figure, an ochre sash at the waist, fitted black breeches, tall black boots, a wide-brimmed black hat, a silver sunburst seal on a chain",
+  "colors": [
+   [
+    "witch-hunter black",
+    "#141416"
+   ],
+   [
+    "ochre",
+    "#b07a1e"
+   ],
+   [
+    "silver",
+    "#b8c0c8"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a silver-bound ledger of names and a small chained brazier of warding smoke",
+  "work": "intimidation",
+  "transform": "",
+  "height_cm": 171,
+  "change": "old human-woman faith row (\"Human inquisitor\") moved to westerner: European; holy symbol made an invented sunburst seal (D-0823); critic: \"inquisitor\" and the censer read as real-church cues (D-0823)"
+ },
+ {
+  "key": "draconic",
+  "skill": "Draconic",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Roman draco-standard bearer",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Roman face: a straight Greco-Roman nose, steady dark eyes, strong level brows, a firm full mouth, short dark curls, fair skin",
+  "body_note": "fair bare muscular arms and thighs",
+  "dress": "dragonkin",
+  "body": "voluptuous",
+  "archetype_family": "stoic warrior",
+  "twist": "standard bearer of a lost cohort whose bronze dragon banner roars with the wind and breathes fire when she runs",
+  "personality": "steadfast, unshaken, few words; she will not let the standard fall",
+  "expression": "a level, unshaken gaze",
+  "clothing_family": "armored",
+  "clothing_subtype": "bronze scale cuirass",
+  "clothing": "a fitted old-empire bronze scale cuirass shaped to her bust and hips, gold-chased scale pauldrons, a short red war skirt with bronze-plated straps, bronze greaves, laced sandals, no helmet",
+  "colors": [
+   [
+    "scale bronze",
+    "#9a6a2a"
+   ],
+   [
+    "cohort red",
+    "#a02028"
+   ],
+   [
+    "standard gold",
+    "#e0b040"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a bronze dragon-head standard whose cloth tail breathes a gout of fire, and a short sword",
+  "work": "smithing",
+  "transform": "",
+  "height_cm": 172,
+  "change": "new westerner row for Draconic (Spirit)"
+ },
+ {
+  "key": "animal-companion",
+  "skill": "Animal companion",
+  "class": "Spirit",
+  "from": "human-woman/animal-companion",
+  "action": "edit",
+  "name": "European menagerie wolf-tamer",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a high-bridged nose, deep-set dark-blue eyes, a wide showman's smile, dark-auburn hair in a high ponytail with a cobalt ribbon, fair skin",
+  "body_note": "fair skin of the bare throat and shoulders",
+  "dress": "western",
+  "body": "curvy",
+  "archetype_family": "genki",
+  "twist": "menagerie beast-tamer who still bows to an imaginary crowd after every kill her wolf makes",
+  "personality": "bubbly, showy, fearless; talks to her wolf like a stage partner",
+  "expression": "a showman's beaming smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "tamer's bodysuit and ringmaster tailcoat",
+  "clothing": "a skin-tight black tamer's bodysuit with a bare-shouldered neckline under a cropped cobalt ringmaster's tailcoat with brass frogging and long tails, a brass-buckled belt with a coiled whip, tall black boots",
+  "colors": [
+   [
+    "ringmaster cobalt",
+    "#2a4fc0"
+   ],
+   [
+    "tamer black",
+    "#101012"
+   ],
+   [
+    "brass",
+    "#b5913f"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a big grey wolf companion, with her in every pose",
+  "work": "animal-handling",
+  "transform": "",
+  "height_cm": 163,
+  "change": "old human-woman animal-companion row (\"Human menagerie wolf-tamer\") moved to westerner: kept; heritage european; bare shoulders added for the body note"
+ },
+ {
+  "key": "unorthodox-spirit",
+  "skill": "Unorthodox",
+  "class": "Spirit",
+  "from": "human-woman/unorthodox-spirit",
+  "action": "edit",
+  "name": "European puppeteer",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a small high-bridged nose, deep-set dark eyes with long lashes, a heart-shaped face, a sweet red mouth, dark-chestnut hair in sleek ringlets, fair porcelain skin",
+  "body_note": "fair porcelain skin of the bare thighs and throat",
+  "dress": "western",
+  "body": "voluptuous",
+  "archetype_family": "yandere",
+  "twist": "puppeteer whose life-size fighting marionette looks a lot like the captain",
+  "personality": "sweet, obsessive, theatrical; jealous of anyone the captain talks to",
+  "expression": "a sweet, fixed doll-like smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "harlequin leotard",
+  "clothing": "a black high-cut harlequin leotard with puffed red-and-sky-blue sleeves, sheer striped stockings, a ruffled sky-blue collar, red heeled boots",
+  "colors": [
+   [
+    "harlequin red",
+    "#c8282e"
+   ],
+   [
+    "jester black",
+    "#121214"
+   ],
+   [
+    "sky blue",
+    "#7ab8e8"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a knee-high spirit-possessed wooden marionette soldier on glowing strings, a jointed doll with a painted face and a tiny captain's coat, fighting for her",
+  "work": "tailoring",
+  "transform": "",
+  "height_cm": 164,
+  "change": "old human-woman unorthodox-spirit row (\"Human puppeteer\") moved to westerner: kept; heritage european, look and body_note added"
+ },
+ {
+  "key": "nature",
+  "skill": "Nature",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Roman hillside beekeeper",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Roman face: a straight Greco-Roman nose, soft brown eyes, gently curved brows, a sweet mouth, dark brown curls tied up in a linen scarf, fair skin with honey-gold sun on the cheeks",
+  "body_note": "fair bare arms and shoulders",
+  "dress": "southern",
+  "body": "curvy",
+  "archetype_family": "onee-san",
+  "twist": "beekeeper who sings to her hives every dawn and gives the company honey cakes for every wound",
+  "personality": "gentle, sunny, nurturing; unafraid of stings or soldiers",
+  "expression": "a warm, sweet smile",
+  "clothing_family": "uniform, plain",
+  "clothing_subtype": "coastal linen smock and straw hat",
+  "clothing": "a plain sleeveless undyed linen smock belted at the waist with a rope, a short linen wrap skirt beneath, a wide straw hat hung with fine netting pushed back on her head, rope sandals",
+  "colors": [
+   [
+    "linen",
+    "#ddcfaf"
+   ],
+   [
+    "honey",
+    "#d99b30"
+   ],
+   [
+    "hive green",
+    "#6a8a3a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a smoking bee-smoker and a dripping honeycomb frame",
+  "work": "nature",
+  "transform": "",
+  "height_cm": 163,
+  "change": "new westerner row for Nature (Work)"
+ },
+ {
+  "key": "athletics",
+  "skill": "Athletics",
+  "class": "Work",
+  "from": "human-woman/athletics",
+  "action": "edit",
+  "name": "European vaulting scout",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a high-bridged nose, deep-set bright green eyes, a wide grin, a strong jaw, short chestnut hair under a red scarf, fair skin with freckles",
+  "body_note": "fair freckled bare arms and long legs",
+  "dress": "western",
+  "body": "athletic",
+  "archetype_family": "tomboy",
+  "twist": "pole-vaulting scout who clears ditches and palisades on a pike shaft and dares the men to follow",
+  "personality": "bold, brash, sporty; competitive about everything",
+  "expression": "a cocky, breathless grin",
+  "clothing_family": "skintight",
+  "clothing_subtype": "scout's jerkin and hose",
+  "clothing": "a tight sleeveless brown leather scout's jerkin laced up the front and hugging her figure, a long red scarf trailing, skin-tight mustard-yellow hose, leather sandals laced up her calves, leather wrist wraps",
+  "colors": [
+   [
+    "mustard yellow",
+    "#c9a227"
+   ],
+   [
+    "brown leather",
+    "#7f593a"
+   ],
+   [
+    "red",
+    "#c41e3a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long pike shaft she vaults on and fights with like a quarterstaff",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 172,
+  "change": "old human-woman athletics row (\"Human vaulting scout\") moved to westerner: kept; heritage european, look and body_note added"
+ },
+ {
+  "key": "mining",
+  "skill": "Mining",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Roman marble quarrier",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Roman face: a straight Greco-Roman nose, heavy dark brows, deep-set black eyes, a firm full mouth, black curls cropped at the jaw and white with stone dust, fair skin",
+  "body_note": "fair skin of the bare arms and broad shoulders dusted with marble",
+  "dress": "western",
+  "body": "voluptuous",
+  "archetype_family": "gruff grump",
+  "twist": "quarry boss who has cut the stone for three palaces and complains about the quality of every one",
+  "personality": "gruff, grumbling, fiercely skilled; soft for the quarry dogs",
+  "expression": "a gruff, dusty scowl",
+  "clothing_family": "uniform, plain",
+  "clothing_subtype": "quarry tunic and leather apron",
+  "clothing": "a plain short-sleeved grey wool quarry tunic belted at the waist, a heavy leather apron, leather wrist guards, laced caligae boots, a smear of marble dust everywhere",
+  "colors": [
+   [
+    "marble white",
+    "#ecebe6"
+   ],
+   [
+    "quarry grey",
+    "#7a7670"
+   ],
+   [
+    "apron tan",
+    "#a8805a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a stonecutter's pick and a heavy iron chisel",
+  "work": "mining",
+  "transform": "",
+  "height_cm": 168,
+  "change": "new westerner row for Mining (Work); critic: \"three temples\" is a needless religious cue"
+ },
+ {
+  "key": "cooking",
+  "skill": "Cooking",
+  "class": "Work",
+  "from": "human-woman/cooking",
+  "action": "edit",
+  "name": "European lusty camp cook",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a high-bridged nose, deep-set laughing hazel eyes, round rosy cheeks, a full red mouth, a mass of honey-brown curls pinned up, fair skin",
+  "body_note": "fair bare shoulders and generous cleavage, flour on her forearms",
+  "dress": "western",
+  "body": "thick",
+  "archetype_family": "lusty",
+  "twist": "camp cook who pays the men in pie to chop her firewood shirtless under her kitchen window, and sends back any who keep their shirts on",
+  "personality": "bawdy, warm, shameless; feeds everyone and ogles them all",
+  "expression": "a flushed, appreciative grin",
+  "clothing_family": "revealing",
+  "clothing_subtype": "off-shoulder serving bodice and frilled apron",
+  "clothing": "a white off-shoulder blouse cut low across her bust, its ruffled edge fully covering the bust, a cherry-red corset bodice laced tight, a mint frilled apron tied at her waist over a short red skirt hitched up at one hip, white thigh-high stockings, red flats",
+  "colors": [
+   [
+    "blouse white",
+    "#e8e4db"
+   ],
+   [
+    "mint",
+    "#a8e0c0"
+   ],
+   [
+    "cherry red",
+    "#c41e3a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a wooden spoon she points at the men like a judge's gavel, and a warm pie balanced on one hand",
+  "work": "cooking",
+  "transform": "",
+  "height_cm": 170,
+  "change": "old human-woman cooking row (\"Human lusty camp cook\") moved to westerner: kept; heritage european, look and body_note added"
+ },
+ {
+  "key": "crafting",
+  "skill": "Crafting",
+  "class": "Work",
+  "from": "human-woman/crafting",
+  "action": "edit",
+  "name": "European clockwork tinkerer",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a small high-bridged nose, deep-set amber-hazel eyes, a stubborn chin, dark-gold hair in a messy bun with a pencil through it, fair skin with grease on one cheek",
+  "body_note": "fair skin of the bare forearms and throat",
+  "dress": "western",
+  "body": "curvy",
+  "archetype_family": "tsundere",
+  "twist": "inventor in a one-sided rivalry with the siege engineer: she builds whatever he builds, bigger, and swears she thought of it first",
+  "personality": "prickly, competitive, brilliant; embarrassed by praise",
+  "expression": "a flustered, competitive glare",
+  "clothing_family": "uniform, body-hugging",
+  "clothing_subtype": "artificer's doublet and breeches",
+  "clothing": "a fitted slate-blue canvas artificer's doublet and breeches buttoned close to her figure, the sleeves rolled to the elbows, a brass-buckled leather tool harness crossing her waist and hips, yellow leather gauntlets, slate-blue work boots, a brass magnifying loupe on a cord",
+  "colors": [
+   [
+    "slate blue",
+    "#5a5aa0"
+   ],
+   [
+    "tool brass",
+    "#c0943a"
+   ],
+   [
+    "gauntlet yellow",
+    "#e8c020"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a hammer, a brass wrench and a little clockwork beetle",
+  "work": "crafting",
+  "transform": "",
+  "height_cm": 163,
+  "change": "old human-woman crafting row (\"Human tinkerer\") moved to westerner: kept; coverall counted as body-hugging uniform; critic: brass goggles and a one-piece coverall read modern"
+ },
+ {
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "European kimono tailor",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a narrow high-bridged nose, deep-set cool blue eyes, a pointed chin, a small mouth, black hair in a sleek low knot with a silver pin, very fair skin",
+  "body_note": "very fair skin of the long nape and bare forearms",
+  "dress": "eastern",
+  "body": "slender",
+  "archetype_family": "kuudere",
+  "twist": "tailor who learned to cut silk from an eastern master, now wears only the kimono she cut herself, and will not discuss buttons",
+  "personality": "cool, exact, curt; a perfectionist with no small talk",
+  "expression": "a cool, measuring look",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted silk kimono",
+  "clothing": "a fitted slate-grey silk kimono with a fine white crane pattern, tied close with a wide black-and-silver obi, the sleeves tied back with a cord, white tabi and black zori",
+  "colors": [
+   [
+    "kimono slate",
+    "#4c555f"
+   ],
+   [
+    "crane white",
+    "#f0f0ec"
+   ],
+   [
+    "obi silver",
+    "#b8bcc4"
+   ]
+  ],
+  "furry": "none",
+  "gear": "long tailor's shears, a pincushion on her wrist and a bolt of silk",
+  "work": "tailoring",
+  "transform": "",
+  "height_cm": 171,
+  "change": "new westerner row for Tailoring (Work)"
+ },
+ {
+  "key": "survival",
+  "skill": "Survival",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "European alpine guide",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a strong high-bridged nose, deep-set grey eyes with sun lines, a square jaw, auburn-brown hair in a short braid under a fur hood, fair skin weathered by wind",
+  "body_note": "fair wind-reddened skin of the throat and bare forearms",
+  "dress": "northern",
+  "body": "curvy",
+  "archetype_family": "tough survivor",
+  "twist": "mountain guide who has brought caravans over the pass for twelve winters and lost no one who listened to her",
+  "personality": "tough, terse, protective; harsh with fools, gentle with the scared",
+  "expression": "a squinting, weathered look",
+  "clothing_family": "uniform, plain",
+  "clothing_subtype": "fur-lined wool coat and leggings",
+  "clothing": "a plain knee-length moss-brown wool coat with a grey fur lining and hood, belted at the waist, the sleeves pushed up, wool leggings, crampon-studded fur boots, a coil of rope at her hip",
+  "colors": [
+   [
+    "loden brown",
+    "#6a5a3a"
+   ],
+   [
+    "fur lining",
+    "#b0a898"
+   ],
+   [
+    "rope hemp",
+    "#c8b078"
+   ]
+  ],
+  "furry": "none",
+  "gear": "an ice axe, a coil of rope and a walking staff",
+  "work": "survival",
+  "transform": "",
+  "height_cm": 170,
+  "change": "new westerner row for Survival (Work)"
+ },
+ {
+  "key": "artistry",
+  "skill": "Artistry",
+  "class": "Work",
+  "from": "human-woman/artistry",
+  "action": "edit",
+  "name": "European tavern siren",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a high-bridged nose, deep-set long-lashed blue eyes, a full red mouth, a beauty mark, dark-gold curls tumbling loose, fair skin",
+  "body_note": "fair bare shoulders, midriff and thighs",
+  "dress": "catfolk",
+  "body": "curvy",
+  "archetype_family": "idol / diva",
+  "twist": "famous tavern singer with a song about every captain she has left, and she is already writing this one",
+  "personality": "glamorous, vain, warm; adores applause and her own reflection",
+  "expression": "a dazzling stage smile",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "patterned silk bodice and belled skirt",
+  "clothing": "a sky-blue patterned silk bodice cut low and short above the navel, a bare midriff, a short pink silk sash skirt hung with tiny bells and gold fringe, long pink gloves, pink heels",
+  "colors": [
+   [
+    "pink",
+    "#e87aa8"
+   ],
+   [
+    "fringe gold",
+    "#d8b040"
+   ],
+   [
+    "sky blue",
+    "#7ab8e8"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a lute with a silver rose inlay",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 166,
+  "change": "old human-woman artistry row (\"Human tavern siren\") moved to westerner: European; the cabaret corset made patterned silk with bells (dress catfolk)"
+ },
+ {
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "class": "Work",
+  "from": "human-woman/negotiation",
+  "action": "edit",
+  "name": "European silk-road heiress",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a fine high-bridged nose, deep-set dark-green eyes, sharp cheekbones, a polite smile, dark-chestnut hair in a smooth side chignon, fair skin",
+  "body_note": "fair bare arms and one long leg through the slit",
+  "dress": "eastern",
+  "body": "slender",
+  "archetype_family": "schemer",
+  "twist": "guild heiress sent east to marry into a silk house, who came home with the house instead of the husband",
+  "personality": "charming, poised, calculating; never shows her real hand",
+  "expression": "a polite, calculating smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "eastern court jacket-bodice and wrap skirt",
+  "clothing": "a skin-tight emerald silk bodice-dress in the eastern court cut: a short fitted jacket-bodice tied with a long gold ribbon, a high-waisted wrapped skirt hugging her hips and slit to the hip, long gold earrings, purple heeled slippers",
+  "colors": [
+   [
+    "emerald",
+    "#11845b"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ],
+   [
+    "purple",
+    "#5e2a8a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a gold-clasped ledger and a heavy coin purse",
+  "work": "negotiation",
+  "transform": "",
+  "height_cm": 168,
+  "change": "old human-woman negotiation row (\"Human guild heiress\") moved to westerner: European heiress in a qipao (dress eastern); critic: fourth \"trades with another culture and wears its dress to do it\" merchant on Negotiation (Nordic amber, Korean caravan, Mediterranean fur factor)"
+ },
+ {
+  "key": "leadership",
+  "skill": "Leadership",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Roman legate in orc iron",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Roman face: a strong straight Greco-Roman nose, fierce dark eyes, heavy dark brows, a wide commanding mouth, black curls tied back, fair skin with a scar along the jaw",
+  "body_note": "fair bare muscular arms and thighs",
+  "dress": "orcish",
+  "body": "voluptuous",
+  "archetype_family": "hot-blooded",
+  "twist": "legate of an orc auxiliary cohort who wears their iron so they take her orders, and out-shouts every one of them on the charge",
+  "personality": "fiery, bold, rousing; impatient with caution",
+  "expression": "a fierce, commanding shout",
+  "clothing_family": "armored",
+  "clothing_subtype": "orcish black-iron plate and trophies",
+  "clothing": "heavy orcish black-iron plate fitted to her bust and hips, spiked pauldrons hung with tusk trophies, a red legate's sash knotted at the waist, a short red war kilt under iron tassets, iron greaves, no helmet",
+  "colors": [
+   [
+    "black iron",
+    "#34373c"
+   ],
+   [
+    "legate red",
+    "#b01828"
+   ],
+   [
+    "tusk bone",
+    "#d7c298"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a short gladius raised to signal, and a war horn",
+  "work": "leadership",
+  "transform": "",
+  "height_cm": 174,
+  "change": "new westerner row for Leadership (Work); critic: hot-blooded leader who beat an enemy and wears his gear while leading every charge: the same character as the Island war-canoe captain on this key; the \"took an orc's iron\" hook repeated on three human rows"
+ },
+ {
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Roman arena lanista",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Roman face: a straight Greco-Roman nose, narrow dark eyes, high arched brows, a cruel red mouth, black hair in a high tight braid, fair skin",
+  "body_note": "fair skin of the bare arms, the open sides and long legs",
+  "dress": "western",
+  "body": "curvy",
+  "archetype_family": "sadist",
+  "twist": "arena owner who buys failed fighters cheap, works them hard, and smiles when they beg",
+  "personality": "cruel, businesslike, amused; enjoys power more than money",
+  "expression": "a cold, amused smirk",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "side-open chiton and gold chain",
+  "clothing": "a short wine-dark silk chiton pinned at both shoulders with gold brooches and open down both sides from armpit to hip, held at the waist only by a gold chain belt, gold armlets, a gold laurel circlet, gold sandals laced to the knee",
+  "colors": [
+   [
+    "domina wine",
+    "#5e1a2c"
+   ],
+   [
+    "chain gold",
+    "#c9a227"
+   ],
+   [
+    "arena sand",
+    "#d8c49a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a long coiled whip and a brass arena token",
+  "work": "intimidation",
+  "transform": "",
+  "height_cm": 169,
+  "change": "new westerner row for Intimidation (Work); critic: third orcish iron harness on Intimidation among the human races (Slavic ataman, Japanese enforcer); a Roman arena owner reads better in Roman dress"
+ },
+ {
+  "key": "lore",
+  "skill": "Lore",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Roman scroll-librarian",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Roman face: a fine straight Greco-Roman nose, large shy dark eyes, soft brows, a small mouth, long dark curls in a loose braid over one shoulder, fair skin",
+  "body_note": "fair bare shoulders and arms",
+  "dress": "elven",
+  "body": "slender",
+  "archetype_family": "earnest hard worker",
+  "twist": "scroll-librarian who saved a burning library's best shelf alone and now carries it everywhere",
+  "personality": "shy, quiet, fierce about books; flustered by people",
+  "expression": "a shy, startled look",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open elven over-robe and silk sheath",
+  "clothing": "a long sleeveless pale-sage elven over-robe open over a fitted silver-grey silk sheath with a low neckline, bare arms, a silver leaf-chain girdle hung with scroll cases, soft sandals",
+  "colors": [
+   [
+    "sage silk",
+    "#8da376"
+   ],
+   [
+    "leaf silver",
+    "#c4c8cc"
+   ],
+   [
+    "scroll umber",
+    "#6a4a2a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "an armful of scrolls in leather cases and a reed pen",
+  "work": "lore",
+  "transform": "",
+  "height_cm": 162,
+  "change": "new westerner row for Lore (Work)"
+ },
+ {
+  "key": "smithing",
+  "skill": "Smithing",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Roman bronze-caster",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Roman face: a straight Greco-Roman nose, warm dark eyes, strong brows, a broad kind smile, short black curls bound with a leather band, fair skin flushed from the furnace",
+  "body_note": "fair furnace-flushed bare arms and shoulders",
+  "dress": "dragonkin",
+  "body": "voluptuous",
+  "archetype_family": "gentle giant",
+  "twist": "bronze-caster who weeps over every bell she has to break down for cannon, then casts the cannon perfectly",
+  "personality": "gentle, patient, huge-hearted; strong and very careful",
+  "expression": "a gentle, shy smile",
+  "clothing_family": "uniform, plain",
+  "clothing_subtype": "plain tunic with old-empire bronze",
+  "clothing": "a plain sleeveless bronze-brown work tunic belted with an old-empire gold-chased scale belt, a leather apron, gold scale arm rings, leather wrist guards, heavy boots",
+  "colors": [
+   [
+    "casting bronze",
+    "#bf8840"
+   ],
+   [
+    "furnace orange",
+    "#f07a2a"
+   ],
+   [
+    "tunic brown",
+    "#5a3a24"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a bronze-caster's ladle, tongs and a small bronze statue",
+  "work": "smithing",
+  "transform": "",
+  "height_cm": 175,
+  "change": "new westerner row for Smithing (Work)"
+ },
+ {
+  "key": "roguery",
+  "skill": "Roguery",
+  "class": "Work",
+  "from": "human-woman/roguery",
+  "action": "edit",
+  "name": "Roman villa forger",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Roman face: a straight Greco-Roman nose, sly dark-hazel eyes, a dimpled smile, arched brows, dark brown curls under a southern silk scarf, fair skin",
+  "body_note": "fair skin of the bare arms and one shoulder",
+  "dress": "southern",
+  "body": "curvy",
+  "archetype_family": "trickster",
+  "twist": "con artist who has sold the same \"ancestral\" seaside villa to four different senators, posing each time as a southern princess",
+  "personality": "charming, quick, shameless; loves the long con",
+  "expression": "a sly, charming smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "fitted silks under a sheer desert robe",
+  "clothing": "a skin-tight plum silk bodice and fitted trousers under a sheer rose-patterned desert robe slipping off one shoulder, a jewelled silk scarf over her curls, gold bangles, rose-pink slippers",
+  "colors": [
+   [
+    "plum",
+    "#5a2048"
+   ],
+   [
+    "rose",
+    "#d9607a"
+   ],
+   [
+    "bangle gold",
+    "#e0b850"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a forged deed, a false signet ring and a stiletto hidden in her sleeve",
+  "work": "roguery",
+  "transform": "",
+  "height_cm": 164,
+  "change": "old human-woman roguery row (\"Human con artist\") moved to westerner: a Roman forger; the noble's coat became a southern disguise"
+ },
+ {
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "class": "Work",
+  "from": "human-woman/animal-handling",
+  "action": "edit",
+  "name": "European goatherd",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a small high-bridged nose, deep-set bright blue eyes, full pink lips, a dimple, honey-brown hair in two loose ribboned braids, fair sun-kissed skin",
+  "body_note": "fair sun-kissed skin of the bare shoulders and thighs",
+  "dress": "wolfkin",
+  "body": "voluptuous",
+  "archetype_family": "gyaru",
+  "twist": "flashy mountain goatherd who braids ribbons and bone beads into her goats' horns and won't sell a single one",
+  "personality": "flashy, chatty, fun-loving; fiercely protective of her herd",
+  "expression": "a flashy, cheeky grin",
+  "clothing_family": "skintight",
+  "clothing_subtype": "laced hide bodysuit with sheepskin",
+  "clothing": "a skin-tight laced doeskin bodysuit with a low neckline and bare shoulders, a short shaggy sheepskin vest, bone-bead and ribbon strings at her throat, fur-cuffed boots",
+  "colors": [
+   [
+    "doeskin",
+    "#c8a070"
+   ],
+   [
+    "ribbon cornflower",
+    "#6488d8"
+   ],
+   [
+    "bone",
+    "#e0d6bc"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a shepherd's crook and a bone whistle",
+  "work": "animal-handling",
+  "transform": "",
+  "height_cm": 165,
+  "change": "old human-woman animal-handling row (\"Human shepherdess\") moved to westerner: European goatherd in hide and sheepskin (dress wolfkin)"
+ },
+ {
+  "key": "doctor",
+  "skill": "Doctor",
+  "class": "Work",
+  "from": null,
+  "action": "new",
+  "name": "Roman siege surgeon",
+  "heritage": "roman",
+  "skin": "fair",
+  "look": "a Roman face: a straight Greco-Roman nose, calm grey-brown eyes, level brows, a composed mouth, dark brown hair in a smooth knot, fair skin",
+  "body_note": "fair skin of the throat and bare forearms",
+  "dress": "eastern",
+  "body": "curvy",
+  "archetype_family": "earnest hard worker",
+  "twist": "siege surgeon who saved an eastern envoy's life, was given his robe of office, and has worked in it through every siege since",
+  "personality": "diligent, tireless, calm; earnest to the point of exhaustion",
+  "expression": "a tired, earnest smile",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "plain eastern scholar's robe",
+  "clothing": "a plain long ash-blue eastern scholar's robe crossed at the front and tied with a black sash, the sleeves tied back, loose trousers, cloth shoes",
+  "colors": [
+   [
+    "robe ash blue",
+    "#7a8ea8"
+   ],
+   [
+    "sash black",
+    "#1a1c20"
+   ],
+   [
+    "tool bronze",
+    "#a8803a"
+   ]
+  ],
+  "furry": "none",
+  "gear": "a roll of bronze surgical tools and a satchel of bandages",
+  "work": "doctor",
+  "transform": "",
+  "height_cm": 166,
+  "change": "new westerner row for Doctor (Work)"
+ },
+ {
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "class": "Work",
+  "from": "human-woman/alchemy",
+  "action": "edit",
+  "name": "European blast-proof alchemist",
+  "heritage": "european",
+  "skin": "fair",
+  "look": "a European face: a high-bridged nose, wide deep-set violet-grey eyes, a manic grin, a sharp chin, dark-auburn hair singed at the ends in a wild ponytail, fair skin with soot",
+  "body_note": "fair skin of the bare upper arms and throat",
+  "dress": "orcish",
+  "body": "voluptuous",
+  "archetype_family": "tough survivor",
+  "twist": "alchemist who has lived through three laboratory blasts and now works only in orc-forged plate, because nothing else has held",
+  "personality": "singed, unshakeable, cheerfully reckless; delighted by every explosion she walks out of",
+  "expression": "a manic, delighted grin",
+  "clothing_family": "armored",
+  "clothing_subtype": "orcish blast cuirass over padded jacket",
+  "clothing": "a riveted orcish black-iron cuirass with spiked edges over a quilted purple padded jacket with the sleeves cut off, a leather skirt with vial bandoliers, purple thigh-high stockings, buckled brown heeled boots, a spare iron gorget hung at her hip",
+  "colors": [
+   [
+    "alchemist purple",
+    "#6a2a8a"
+   ],
+   [
+    "cuirass iron",
+    "#5a5e66"
+   ],
+   [
+    "toxic green",
+    "#7fd040"
+   ]
+  ],
+  "furry": "none",
+  "gear": "bubbling flasks and a brass funnel",
+  "work": "alchemy",
+  "transform": "",
+  "height_cm": 168,
+  "change": "old human-woman alchemy row (\"Human mad alchemist\") moved to westerner: European; the open coat became a blast cuirass (armored count); critic: third \"names things grandly\" chuunibyou alchemist among the human races (Nordic dye alchemist, Tribal frog alchemist); now a survivor in orc-forged plate (takes the orcish dress the lanista gave up)"
+ }
+]

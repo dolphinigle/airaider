@@ -1,0 +1,290 @@
+[
+ {
+  "table": "northerner-woman",
+  "key": "intimidation",
+  "problem": "same orcish iron + tusk-trophy outfit as her own blood-magic row and the Roman lanista and Japanese enforcer on this key; and the \"took an orc's iron\" hook repeated on three human rows",
+  "fix": "twist, dress, clothing_subtype, clothing, colors, body_note"
+ },
+ {
+  "table": "northerner-woman",
+  "key": "draconic",
+  "problem": "crimson coat with gold frogging, open over the chest, breeches and boots: the same outfit as her own hussar pistoleer (Firearm)",
+  "fix": "name, twist, clothing_subtype, clothing, colors, body_note"
+ },
+ {
+  "table": "northerner-woman",
+  "key": "faith",
+  "problem": "gear \"a candle-lantern she never lets go out\" repeats the elf cloister sister word for word",
+  "fix": "twist, gear"
+ },
+ {
+  "table": "northerner-woman",
+  "key": "nature",
+  "problem": "hair \"ash-brown-blond\" drifts toward the Western warm palette",
+  "fix": "look"
+ },
+ {
+  "table": "northerner-woman",
+  "key": "unorthodox-ranged",
+  "problem": "\"sweater-dress\" reads modern",
+  "fix": "clothing, clothing_subtype"
+ },
+ {
+  "table": "westerner-woman",
+  "key": "firearm",
+  "problem": "second cavalry officer with a pair of long pistols beside the Slavic hussar pistoleer on the same key (one idea in two races)",
+  "fix": "name, twist, clothing_subtype, clothing, colors, gear"
+ },
+ {
+  "table": "westerner-woman",
+  "key": "dark-magic",
+  "problem": "petty-curse hook repeats the elf dark sorceress, and black/purple lace robe in the same palette as the elf, wolfkin and dragonkin dark rows",
+  "fix": "name, twist, clothing_subtype, clothing, colors, gear, body_note"
+ },
+ {
+  "table": "westerner-woman",
+  "key": "single-weapon",
+  "problem": "\"no thoughts\" repeats the wolfkin seamstress word for word",
+  "fix": "twist"
+ },
+ {
+  "table": "westerner-woman",
+  "key": "crossbow",
+  "problem": "\"docks a man's pay\" repeats the orc mine foreman",
+  "fix": "twist"
+ },
+ {
+  "table": "westerner-woman",
+  "key": "leadership",
+  "problem": "hot-blooded leader who beat an enemy and wears his gear while leading every charge: the same character as the Island war-canoe captain on this key; the \"took an orc's iron\" hook repeated on three human rows",
+  "fix": "twist"
+ },
+ {
+  "table": "westerner-woman",
+  "key": "intimidation",
+  "problem": "third orcish iron harness on Intimidation among the human races (Slavic ataman, Japanese enforcer); a Roman arena owner reads better in Roman dress",
+  "fix": "dress, clothing_subtype, clothing, colors, body_note"
+ },
+ {
+  "table": "westerner-woman",
+  "key": "alchemy",
+  "problem": "third \"names things grandly\" chuunibyou alchemist among the human races (Nordic dye alchemist, Tribal frog alchemist); now a survivor in orc-forged plate (takes the orcish dress the lanista gave up)",
+  "fix": "archetype_family, twist, personality, dress, clothing_subtype, clothing"
+ },
+ {
+  "table": "westerner-woman",
+  "key": "unarmed",
+  "problem": "crossed breast straps and linen loincloth repeat her own Roman retiaria (Polearm) strophium and subligaculum",
+  "fix": "clothing_subtype, clothing"
+ },
+ {
+  "table": "westerner-woman",
+  "key": "holy",
+  "problem": "slit stola with a sash repeats her own Roman pyromancer's stola (Fire magic)",
+  "fix": "clothing_subtype, clothing"
+ },
+ {
+  "table": "westerner-woman",
+  "key": "spirit-nature",
+  "problem": "laced hide bodice-dress, fur shoulder cape, bone-bead strings and painted forearms: the Slavic arctic-fox shaman's outfit recolored, and her own goatherd's too",
+  "fix": "clothing_subtype, clothing, colors"
+ },
+ {
+  "table": "westerner-woman",
+  "key": "crafting",
+  "problem": "brass goggles and a one-piece coverall read modern",
+  "fix": "clothing_subtype, clothing"
+ },
+ {
+  "table": "westerner-woman",
+  "key": "faith",
+  "problem": "\"inquisitor\" and the censer read as real-church cues (D-0823)",
+  "fix": "name, clothing_subtype, clothing, colors, gear, look, body_note"
+ },
+ {
+  "table": "westerner-woman",
+  "key": "elemental-magic",
+  "problem": "\"pale fair skin\" is the Slavic wording; Western stays \"fair\"",
+  "fix": "look, body_note"
+ },
+ {
+  "table": "westerner-woman",
+  "key": "mining",
+  "problem": "\"three temples\" is a needless religious cue",
+  "fix": "twist"
+ },
+ {
+  "table": "westerner-woman",
+  "key": "negotiation",
+  "problem": "fourth \"trades with another culture and wears its dress to do it\" merchant on Negotiation (Nordic amber, Korean caravan, Mediterranean fur factor)",
+  "fix": "twist"
+ },
+ {
+  "table": "easterner-woman",
+  "key": "crossbow",
+  "problem": "courtesan-spy who kills while serving: the same hook as the catkin chain-sickle courtesan",
+  "fix": "twist"
+ },
+ {
+  "table": "easterner-woman",
+  "key": "throwing",
+  "problem": "turquoise coin-bra dancer silks and sheer trousers: the elf saber dancer's outfit and colors; and a second smug knife-throwing showgirl beside the catkin circus star on this key",
+  "fix": "archetype_family, twist, personality, expression, clothing_subtype, clothing, colors"
+ },
+ {
+  "table": "easterner-woman",
+  "key": "unorthodox-ranged",
+  "problem": "gives every swing a grand name: the same hook as the dragonkin storm sorceress (\"a grand name for every bolt\") and two human chuunibyou alchemists",
+  "fix": "twist"
+ },
+ {
+  "table": "easterner-woman",
+  "key": "intimidation",
+  "problem": "second debt collector on Intimidation (the orc enforcer collects debts too)",
+  "fix": "twist"
+ },
+ {
+  "table": "easterner-woman",
+  "key": "dual-wield",
+  "problem": "paper-crane calling card repeats her own thousand-crane vow-keeper (Faith) and the calling-card thieves (orc tusk charm, elf note)",
+  "fix": "twist"
+ },
+ {
+  "table": "easterner-woman",
+  "key": "smithing",
+  "problem": "third tsundere smith on Smithing with the same \"not for you\" hook (Indian-style smith, dragonkin forgemistress)",
+  "fix": "archetype_family, twist, personality, expression"
+ },
+ {
+  "table": "easterner-woman",
+  "key": "artistry",
+  "problem": "lusty hook \"picks the man in the front row\" repeats the Mediterranean flamenco dancer on the same key",
+  "fix": "twist"
+ },
+ {
+  "table": "easterner-woman",
+  "key": "roguery",
+  "problem": "title \"smuggler queen\" repeats the orc smuggler queen",
+  "fix": "name"
+ },
+ {
+  "table": "easterner-woman",
+  "key": "crafting",
+  "problem": "'engineer green' hex #17241c is near black; 'powder black' fine",
+  "fix": "colors"
+ },
+ {
+  "table": "easterner-woman",
+  "key": "athletics",
+  "problem": "glass diving goggles read modern",
+  "fix": "clothing"
+ },
+ {
+  "table": "easterner-woman",
+  "key": "doctor",
+  "problem": "silver leaf-chain belt hung with cases is the elven template also on the lore rows",
+  "fix": "clothing"
+ },
+ {
+  "table": "southerner-woman",
+  "key": "crossbow",
+  "problem": "\"wears an orc warlord's iron she won at cards\": the third took-an-orc's-iron hook",
+  "fix": "twist"
+ },
+ {
+  "table": "southerner-woman",
+  "key": "dual-wield",
+  "problem": "dress says western but the outfit (halter crop top, thigh holsters) is from no culture, and holsters read modern",
+  "fix": "clothing_subtype, clothing, body_note"
+ },
+ {
+  "table": "southerner-woman",
+  "key": "firearm",
+  "problem": "\"nobody has seen her fire, always already in position\" repeats the catkin rooftop sniper",
+  "fix": "twist"
+ },
+ {
+  "table": "southerner-woman",
+  "key": "animal-companion",
+  "problem": "pampered noble huntress expecting applause with a sleek beast: the same character as the Slavic borzoi countess on this key; \"jumpsuit\" reads modern",
+  "fix": "twist, clothing_subtype, clothing"
+ },
+ {
+  "table": "southerner-woman",
+  "key": "spirit-nature",
+  "problem": "painted skin-tight hide bodysuit: the wolfkin thunder shaman's outfit on the same key, recolored",
+  "fix": "clothing_subtype, clothing, body_note"
+ },
+ {
+  "table": "southerner-woman",
+  "key": "throwing",
+  "problem": "bandeau, short sarong-pareo and flower lei: her own Island fire dancer's outfit recolored",
+  "fix": "clothing_subtype, clothing, colors"
+ },
+ {
+  "table": "southerner-woman",
+  "key": "athletics",
+  "problem": "\"surf top\", \"surf shorts\" read as modern surfwear",
+  "fix": "clothing_subtype, clothing"
+ },
+ {
+  "table": "southerner-woman",
+  "key": "tailoring",
+  "problem": "trades with a foreign court and dresses in its cut to win orders: the same hook as the Slavic embroideress (and the Negotiation merchants)",
+  "fix": "twist, colors"
+ },
+ {
+  "table": "southerner-woman",
+  "key": "smithing",
+  "problem": "third tsundere smith on Smithing, same \"only made it because\" hook",
+  "fix": "archetype_family, twist, personality, expression"
+ },
+ {
+  "table": "southerner-woman",
+  "key": "alchemy",
+  "problem": "third \"gives everything a grand name\" chuunibyou alchemist among the human races",
+  "fix": "archetype_family, twist, personality, expression"
+ },
+ {
+  "table": "southerner-woman",
+  "key": "negotiation",
+  "problem": "merchant who dresses as another culture's noble to trade: the mirror of the Nordic amber merchant on this key, and a third schemer here",
+  "fix": "archetype_family, twist, personality, expression"
+ },
+ {
+  "table": "southerner-woman",
+  "key": "lore",
+  "problem": "klutz scholar in spectacles with a stick-pinned bun who recites from memory but gets lost: the same character as the Korean star-chart scholar on this key; leaf-chain elven coat-dress repeats the Roman scroll-librarian",
+  "fix": "archetype_family, twist, personality, expression, look, clothing_subtype, clothing, colors, body_note"
+ },
+ {
+  "table": "southerner-woman",
+  "key": "roguery",
+  "problem": "painted hand-print calling card repeats the calling-card thieves (orc tusk charm, elf note)",
+  "fix": "twist"
+ },
+ {
+  "table": "southerner-woman",
+  "key": "holy",
+  "problem": "gold sun-disc staff blazing with radiant light repeats the Roman sun-priestess's gear on this key",
+  "fix": "gear"
+ },
+ {
+  "table": "southerner-woman",
+  "key": "intimidation",
+  "problem": "turban carries a real-faith association (D-0823)",
+  "fix": "clothing"
+ },
+ {
+  "table": "northerner-woman",
+  "key": "roguery",
+  "problem": "skin-tight black ninja bodysuit with a red sash: the Japanese kunoichi's outfit (Dual wield), recolored",
+  "fix": "clothing, clothing_subtype, colors"
+ },
+ {
+  "table": "easterner-woman",
+  "key": "crafting",
+  "problem": "fitted belted military coat, trousers, boots and a brimmed hat with a red tassel: her own turtle-ship admiral's outfit (Leadership) recolored",
+  "fix": "clothing, clothing_subtype, colors"
+ }
+]

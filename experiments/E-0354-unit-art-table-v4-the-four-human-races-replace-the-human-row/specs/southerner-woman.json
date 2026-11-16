@@ -1,4 +1,957 @@
 {
+ "two-handed-heavy": {
+  "_sheet": {
+   "skill": "Two-handed heavy",
+   "class": "Melee",
+   "body": "athletic",
+   "archetype_family": "lazy / laid-back",
+   "twist": "naps in a hammock until the war horn blows, then clears the beach with one swing and goes back to sleep",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "tapa halter and strip skirt",
+   "furry": "none",
+   "work": "cooking",
+   "heritage": "beach",
+   "skin": "brown",
+   "look": "a Polynesian islander face: a broad soft nose, full lips, wide dark eyes under heavy brows, thick wavy black hair to the waist with a red hibiscus behind one ear, warm brown skin",
+   "body_note": "warm brown shoulders, arms and midriff banded with dark tattoo lines",
+   "dress": "southern"
+  },
+  "name": "Island shark-tooth clubber",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Two-handed heavy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a tapa-cloth halter crop top tied at the nape, a bare midriff, a short split skirt of hanging tapa strips on a cowrie-shell belt, a shark-tooth necklace, shell anklets on bare feet",
+  "gear": "a huge two-handed hardwood war club edged with rows of shark teeth",
+  "colors": [
+   [
+    "tapa umber",
+    "#7a4a2a"
+   ],
+   [
+    "lagoon turquoise",
+    "#2ab3b0"
+   ],
+   [
+    "hibiscus red",
+    "#d8344a"
+   ]
+  ],
+  "persona": "",
+  "personality": "unhurried, sunny, unbothered; does exactly one thing at a time and does it hard",
+  "expression": "a sleepy, lopsided smile, eyelids heavy",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "two-handed-graceful": {
+  "_sheet": {
+   "skill": "Two-handed graceful",
+   "class": "Melee",
+   "body": "curvy",
+   "archetype_family": "femme fatale",
+   "twist": "sword dancer who performs the dance of seven cuts at weddings and the dance of one cut at duels",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "gold-chain halter and panel skirt",
+   "furry": "none",
+   "work": "artistry",
+   "heritage": "desert",
+   "skin": "tanned",
+   "look": "a desert face: kohl-lined almond eyes, arched black brows, a fine aquiline nose, full lips, long black hair with gold coins braided in, sun-tanned skin",
+   "body_note": "sun-tanned bare midriff, arms and hips",
+   "dress": "southern"
+  },
+  "name": "Desert great-scimitar dancer",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Two-handed graceful",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a gold-chain halter top, a bare midriff, a low-slung wrap skirt of sheer saffron panels that fly apart when she spins, gold arm cuffs, ankle bells on bare feet",
+  "gear": "a long two-handed curved great-scimitar with a slim blade",
+  "colors": [
+   [
+    "saffron",
+    "#f0a91c"
+   ],
+   [
+    "henna",
+    "#8e3a1e"
+   ],
+   [
+    "desert rose",
+    "#c97a7e"
+   ]
+  ],
+  "persona": "",
+  "personality": "sultry, theatrical, coolly dangerous; flirts with the crowd and never with her opponent",
+  "expression": "a slow, heavy-lidded smile",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "polearm": {
+  "_sheet": {
+   "skill": "Polearm",
+   "class": "Melee",
+   "body": "athletic",
+   "archetype_family": "stoic warrior",
+   "twist": "proud huntress who has stood alone against three lions and will tell you about none of them",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "hide wrap and body paint",
+   "furry": "none",
+   "work": "survival",
+   "heritage": "tribal",
+   "skin": "brown",
+   "look": "a tribal face: high sharp cheekbones, a strong brow, a broad straight nose, fierce amber-brown eyes, long black braids threaded with copper beads, warm brown skin with white dot paint under the eyes",
+   "body_note": "warm brown shoulders, arms, midriff and long legs",
+   "dress": "southern"
+  },
+  "name": "Tribal lion-spear huntress",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Polearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a cropped hide wrap top tied under her bust, a bare midriff, a short fringed hide skirt on a beaded belt, white dot-and-stripe body paint on her arms and thighs, copper arm rings, bare feet",
+  "gear": "a long hunting spear with a broad leaf-shaped iron blade",
+  "colors": [
+   [
+    "ochre clay",
+    "#d48348"
+   ],
+   [
+    "paint white",
+    "#efeadd"
+   ],
+   [
+    "copper",
+    "#b8733a"
+   ]
+  ],
+  "persona": "",
+  "personality": "proud, silent, patient as a stalker; respects the hunt more than the kill",
+  "expression": "a fierce, still gaze",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "weapon-and-shield": {
+  "_sheet": {
+   "skill": "Weapon and shield",
+   "class": "Melee",
+   "body": "voluptuous",
+   "archetype_family": "onee-san",
+   "twist": "warrior queen of a little hill fort who keeps a seat at her table for every recruit and a spike on her gate for every traitor",
+   "clothing_family": "armored",
+   "clothing_subtype": "gilded breastplate over a choli",
+   "furry": "none",
+   "work": "leadership",
+   "heritage": "indian",
+   "skin": "brown",
+   "look": "an Indian-style face: large dark almond eyes lined with kohl, thick arched brows, a fine straight nose with a small gold nose stud, long black hair in a thick braid, warm brown skin",
+   "body_note": "warm brown bare midriff and arms between gold armlets",
+   "dress": "southern"
+  },
+  "name": "Indian-style talwar queen",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Weapon and shield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a gilded steel breastplate shaped to her bust over a short peacock-blue silk choli, a bare midriff, a long pleated peacock-blue silk skirt slit to the hip, jewelled steel arm guards, gold anklets",
+  "gear": "a curved talwar and a round hide dhal shield with four gold bosses",
+  "colors": [
+   [
+    "peacock blue",
+    "#1d6f8a"
+   ],
+   [
+    "fort gold",
+    "#d4a03a"
+   ],
+   [
+    "vermilion",
+    "#d6452a"
+   ]
+  ],
+  "persona": "",
+  "personality": "warm, regal, unflappable; protective of her people to the bone",
+  "expression": "a calm, indulgent smile",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dual-wield": {
+  "_sheet": {
+   "skill": "Dual wield",
+   "class": "Melee",
+   "body": "athletic",
+   "archetype_family": "kuudere",
+   "twist": "hill-country mercenary who rates every enemy's form out of ten, aloud, mid-fight; nobody scores above four",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "open slashed doublet over a breast-band",
+   "furry": "none",
+   "work": "intimidation",
+   "heritage": "indian",
+   "skin": "tanned",
+   "look": "an Indian-style face: long dark eyes, straight thick brows, a fine high nose, a firm mouth, black hair in a long high ponytail, tanned skin",
+   "body_note": "tanned bare midriff and throat, tanned thighs above the boots",
+   "dress": "western"
+  },
+  "name": "Indian-style twin-kukri mercenary",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Dual wield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a cropped black leather doublet with paned cobalt-lined sleeves, unbuttoned over a cobalt silk breast-band, a bare midriff, short black paned trunk-hose with silver buckles, black thigh-high riding boots, fingerless leather gauntlets",
+  "gear": "twin kukris",
+  "colors": [
+   [
+    "black",
+    "#121214"
+   ],
+   [
+    "cobalt",
+    "#1f45a8"
+   ],
+   [
+    "silver",
+    "#b8c0c8"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, critical, dry; deadly precise and bored by bad form",
+  "expression": "a cool, unimpressed half-lidded stare",
+  "height_cm": 174,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "single-weapon": {
+  "_sheet": {
+   "skill": "Single weapon",
+   "class": "Melee",
+   "body": "curvy",
+   "archetype_family": "smug tease",
+   "twist": "harbour smuggler who sells the customs officers their own seized wine at a markup",
+   "clothing_family": "revealing",
+   "clothing_subtype": "linen shirt knotted under the bust",
+   "furry": "none",
+   "work": "negotiation",
+   "heritage": "mediterranean",
+   "skin": "olive",
+   "look": "a Mediterranean face: dark almond eyes under thick straight brows, a strong straight nose, a wide full mouth, glossy black curls under a knotted headscarf, olive skin",
+   "body_note": "olive skin of the bare midriff, shoulders and long legs",
+   "dress": "southern"
+  },
+  "name": "Mediterranean cutlass smuggler",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Single weapon",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a loose white linen shirt with billowing sleeves knotted under her bust and open at the neck, a bare midriff, a wide sea-green sash, short rolled linen trousers, a knotted sea-green headscarf, rope sandals",
+  "gear": "a broad cutlass with a brass shell guard",
+  "colors": [
+   [
+    "sea green",
+    "#2a8a6e"
+   ],
+   [
+    "sail white",
+    "#e7e0cd"
+   ],
+   [
+    "terracotta",
+    "#b5543a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cheeky, unflappable, quick with a joke and quicker with a blade",
+  "expression": "a crooked, smug grin",
+  "height_cm": 167,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unarmed": {
+  "_sheet": {
+   "skill": "Unarmed",
+   "class": "Melee",
+   "body": "athletic",
+   "archetype_family": "earnest hard worker",
+   "twist": "kalari fighter who wakes before the camp to train in the river and expects her sparring partners to be there",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "kalari wrap",
+   "furry": "none",
+   "work": "athletics",
+   "heritage": "indian",
+   "skin": "brown",
+   "look": "an Indian-style face: large dark eyes, a strong straight nose, full lips, thick brows, a high forehead, long black hair coiled in a knot, warm brown skin with a sheen of oil",
+   "body_note": "oiled warm brown arms, midriff and thighs",
+   "dress": "southern"
+  },
+  "name": "Indian-style kalari fighter",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Unarmed",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a tightly wrapped short saffron cotton chest band, a bare midriff, a short saffron loincloth wrap girdled with a red cord, thin gold bangles, bare feet",
+  "gear": "bare hands and feet",
+  "colors": [
+   [
+    "kalari saffron",
+    "#e89a1e"
+   ],
+   [
+    "red cord",
+    "#b52230"
+   ],
+   [
+    "oiled earth",
+    "#5a3e24"
+   ]
+  ],
+  "persona": "",
+  "personality": "earnest, serious, unflagging; praises effort, not talent",
+  "expression": "a focused, determined look",
+  "height_cm": 166,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "beast-form": {
+  "_sheet": {
+   "skill": "Beast form",
+   "class": "Melee",
+   "body": "athletic",
+   "archetype_family": "tomboy",
+   "twist": "jungle huntress born with jaguar blood who races the company scouts for fun and wins on four feet",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "jaguar-pelt bra top and loincloth",
+   "furry": "none",
+   "work": "athletics",
+   "heritage": "tribal",
+   "skin": "tanned",
+   "look": "a tribal face: high sharp cheekbones, a broad straight nose, wide-set golden-brown eyes, a wide mouth, thick black hair in a long mane with a jaguar-fang band, tanned skin with black spot paint at the temples",
+   "body_note": "tanned bare midriff, arms and thighs painted with black rosettes",
+   "dress": "southern"
+  },
+  "name": "Tribal jaguar-blood huntress",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Beast form",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a jaguar-pelt bra top, a bare midriff, a high-cut jaguar-pelt loincloth on a cord of teeth with a long tail-pelt at one hip, black rosette paint on her arms and thighs, a jaguar-fang necklace, bare feet",
+  "gear": "a short obsidian-edged club",
+  "colors": [
+   [
+    "jaguar gold",
+    "#dbac53"
+   ],
+   [
+    "rosette black",
+    "#1a1612"
+   ],
+   [
+    "jungle green",
+    "#3a7a3a"
+   ]
+  ],
+  "persona": "",
+  "personality": "brash, physical, competitive; acts first and laughs about it after",
+  "expression": "a toothy, challenging grin",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  },
+  "transform": "a huge sleek jaguar beast: a heavy-shouldered golden body covered in black rosettes, a long thick tail, curved white fangs, long black claws, green-gold eyes"
+ },
+ "unorthodox-melee": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Melee",
+   "body": "curvy",
+   "archetype_family": "yandere",
+   "twist": "jilted bride who wears her wedding jewellery to every fight, with steel tiger claws hidden in the rings, and is still looking for the groom",
+   "clothing_family": "revealing",
+   "clothing_subtype": "patterned silk bridal wrap",
+   "furry": "none",
+   "work": "tailoring",
+   "heritage": "desert",
+   "skin": "fair",
+   "look": "a desert face: huge kohl-lined dark eyes, high arched brows, a fine aquiline nose, a small full mouth, long wavy black hair under a sheer jewelled head-chain, pale fair skin",
+   "body_note": "pale fair bare midriff and arms with henna patterns",
+   "dress": "catfolk"
+  },
+  "name": "Desert tiger-claw bride",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a patterned crimson-and-gold silk bodice wrapped and sashed under her bust, a bare midriff, low-slung sheer crimson trousers, a long silk sash with tiny bells, a gold head-chain, henna on her hands and feet",
+  "gear": "a pair of bagh nakh: steel tiger claws hidden under her rings",
+  "colors": [
+   [
+    "bridal crimson",
+    "#a81c3a"
+   ],
+   [
+    "henna brown",
+    "#7a3a1e"
+   ],
+   [
+    "bell gold",
+    "#e3c46f"
+   ]
+  ],
+  "persona": "",
+  "personality": "sweet, devoted, terrifying; smiles wider the angrier she gets",
+  "expression": "a sweet smile with empty, staring eyes",
+  "height_cm": 162,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "bow": {
+  "_sheet": {
+   "skill": "Bow",
+   "class": "Ranged",
+   "body": "curvy",
+   "archetype_family": "gyaru",
+   "twist": "island archer who flirts with the whole camp, keeps score of her hits on her thigh in kohl, and is always ahead",
+   "clothing_family": "revealing",
+   "clothing_subtype": "linen halter dress and sash",
+   "furry": "none",
+   "work": "animal-handling",
+   "heritage": "mediterranean",
+   "skin": "olive",
+   "look": "a Mediterranean face: large dark-brown eyes, thick brows, a strong straight nose, a wide laughing mouth, long glossy black waves held back by a gold band, warm olive skin",
+   "body_note": "warm olive bare shoulders, back and long legs",
+   "dress": "southern"
+  },
+  "name": "Mediterranean island archer",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Bow",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short white linen halter dress cut in a deep V and wrapped high at the waist with a long saffron sash, bare shoulders and back, laced sandals to the knee, gold bangles",
+  "gear": "a short recurved horn bow and a quiver of red-fletched arrows",
+  "colors": [
+   [
+    "chiton linen",
+    "#f2ead6"
+   ],
+   [
+    "saffron cord",
+    "#f4b400"
+   ],
+   [
+    "aegean blue",
+    "#2a6fb0"
+   ]
+  ],
+  "persona": "",
+  "personality": "sunny, flirty, loud; lives for an audience and a good wager",
+  "expression": "a bright, flirty wink",
+  "height_cm": 167,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crossbow": {
+  "_sheet": {
+   "skill": "Crossbow",
+   "class": "Ranged",
+   "body": "voluptuous",
+   "archetype_family": "gentle giant",
+   "twist": "caravan guard who sings lullabies to the camels on night watch and has never let a raider within a bowshot of them",
+   "clothing_family": "armored",
+   "clothing_subtype": "orcish iron hauberk and pauldrons",
+   "furry": "none",
+   "work": "animal-handling",
+   "heritage": "desert",
+   "skin": "brown",
+   "look": "a desert face: deep-set kohl-lined dark eyes, heavy straight brows, a strong aquiline nose, a wide mouth, thick black hair in a long braid, warm brown skin",
+   "body_note": "warm brown bare arms and shoulders below the pauldrons",
+   "dress": "orcish"
+  },
+  "name": "Desert caravan-guard arbalester",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Crossbow",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless orcish hauberk of riveted blackened-iron rings and plates falling to mid-thigh, a spiked iron gorget, massive iron pauldrons hung with bone trophies, loose sand-coloured trousers, iron-shod boots",
+  "gear": "a heavy steel arbalest with a crank winch",
+  "colors": [
+   [
+    "blackened iron",
+    "#2a2d31"
+   ],
+   [
+    "sand",
+    "#d8c49a"
+   ],
+   [
+    "trophy bone",
+    "#e0d6bc"
+   ]
+  ],
+  "persona": "",
+  "personality": "big, calm, gentle; slow to fight and impossible to move once she does",
+  "expression": "a calm, kind half-smile",
+  "height_cm": 178,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "throwing": {
+  "_sheet": {
+   "skill": "Throwing",
+   "class": "Ranged",
+   "body": "curvy",
+   "archetype_family": "genki",
+   "twist": "champion of every beach games for six islands who throws her clubs like she is still competing",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "pandanus top and grass skirt",
+   "furry": "none",
+   "work": "athletics",
+   "heritage": "beach",
+   "skin": "brown",
+   "look": "a Polynesian islander face: a broad soft nose, wide cheekbones, big laughing dark eyes, full lips, thick black hair in a high bun wound with a flower lei, warm brown skin",
+   "body_note": "warm brown bare shoulders, midriff and thighs",
+   "dress": "southern"
+  },
+  "name": "Island club-throwing champion",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Throwing",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a woven pandanus-leaf crop top laced at the front, a bare midriff, a short swaying grass skirt of split hibiscus bark over a woven belt holding her clubs, a shark-tooth anklet, bare feet",
+  "gear": "a belt of short carved hardwood throwing clubs with knobbed heads",
+  "colors": [
+   [
+    "pandanus straw",
+    "#d8c49a"
+   ],
+   [
+    "hibiscus bark",
+    "#8f3b1b"
+   ],
+   [
+    "reef blue",
+    "#30c0b8"
+   ]
+  ],
+  "persona": "",
+  "personality": "cheerful, sporty, loud; hugs her opponents after she beats them",
+  "expression": "a huge, beaming smile",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "firearm": {
+  "_sheet": {
+   "skill": "Firearm",
+   "class": "Ranged",
+   "body": "slender",
+   "archetype_family": "mysterious",
+   "twist": "dune sniper who carries a jezail older than anyone can date and shoots it as if she remembers the war it was built for",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open desert robe over a halter",
+   "furry": "none",
+   "work": "survival",
+   "heritage": "desert",
+   "skin": "brown",
+   "look": "a desert face: long kohl-lined amber eyes, heavy arched brows, a high aquiline nose, a full mouth, black hair in many fine braids under a loose headwrap, warm brown skin",
+   "body_note": "warm brown bare midriff, shoulders and legs through the open robe",
+   "dress": "southern"
+  },
+  "name": "Desert jezail sniper",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Firearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long indigo desert robe worn open over a sand-coloured halter top and a bare midriff, a wide red sash, loose split riding trousers, a loose indigo headwrap with the tail over one shoulder, soft leather boots",
+  "gear": "a very long jezail musket with a curved stock inlaid with brass",
+  "colors": [
+   [
+    "desert indigo",
+    "#2a3570"
+   ],
+   [
+    "dune sand",
+    "#d8b878"
+   ],
+   [
+    "sash red",
+    "#b52230"
+   ]
+  ],
+  "persona": "",
+  "personality": "quiet, patient, enigmatic; answers questions with a look at the horizon",
+  "expression": "an unreadable gaze over a loose scarf",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-ranged": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Ranged",
+   "body": "slender",
+   "archetype_family": "tomboy",
+   "twist": "cool tomboy who brags she has never once had to fetch a boomerang",
+   "clothing_family": "skintight",
+   "clothing_subtype": "laced hide bodysuit",
+   "furry": "none",
+   "work": "survival",
+   "heritage": "tribal",
+   "skin": "brown",
+   "look": "a tribal face: high strong cheekbones, a broad nose, wide-set dark eyes, a confident mouth, long black hair in two braids with feathers, warm brown skin with ochre lines on the cheeks",
+   "body_note": "warm brown bare arms and shoulders with ochre stripes",
+   "dress": "southern"
+  },
+  "name": "Tribal boomerang huntress",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless sun-ochre hide bodysuit fitted from collar to ankle with sky-blue lacing up the sides, a sand-coloured scarf at her throat, a belt of boomerang loops, wrapped leather sandal boots",
+  "gear": "a pair of carved hardwood hunting boomerangs",
+  "colors": [
+   [
+    "sun ochre",
+    "#ca8c22"
+   ],
+   [
+    "sky blue",
+    "#7ab8e8"
+   ],
+   [
+    "sand",
+    "#d8c49a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, competitive, laid-back; a show-off with reason",
+  "expression": "a cool, cocky smirk",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
  "fire-magic": {
   "name": "Island sunfire dancer",
   "race": "southerner",
@@ -55,6 +1008,2063 @@
   },
   "_kit": [
    "staff"
-  ]
+  ],
+  "_sheet": {
+   "skill": "Fire",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "gyaru",
+   "twist": "sun-tanned island fire dancer who calls everyone \"babe\" and fireballs anyone mean to them",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "beach bandeau and sarong",
+   "furry": "none",
+   "work": "cooking",
+   "heritage": "beach",
+   "skin": "tanned",
+   "look": "a Polynesian islander face: a broad soft nose, full lips, big dark laughing eyes, thick wavy black hair with a red flower crown, sun-tanned skin",
+   "body_note": "sun-tanned bare midriff, shoulders and long legs",
+   "dress": "southern"
+  },
+  "_sample": "E-0354 sample spec (runs s1/s2, reviewed by the designer): keep its poses, bring its text in line with the final table row and the current rules (bulge, body_note, body hair, people opener)"
+ },
+ "frost-magic": {
+  "_sheet": {
+   "skill": "Frost",
+   "class": "Magic",
+   "body": "slender",
+   "archetype_family": "holy saint",
+   "twist": "mountain frost-witch who came down from the high snows to the company and still meditates on the coldest ridge every dawn",
+   "clothing_family": "revealing",
+   "clothing_subtype": "fur mantle over a choli",
+   "furry": "none",
+   "work": "doctor",
+   "heritage": "indian",
+   "skin": "fair",
+   "look": "an Indian-style face: large dark almond eyes, thick gracefully arched brows, a fine straight nose, a calm mouth, long black hair in a thick braid with silver ornaments, fair skin",
+   "body_note": "fair bare midriff and arms between silver bangles",
+   "dress": "northern"
+  },
+  "name": "Indian-style mountain frost-witch",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Frost",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a heavy white snow-leopard fur mantle over a short pale-blue silk choli, a bare midriff, a long slate-grey wool wrap skirt slit to the knee, silver bangles, fur-lined boots",
+  "gear": "a silver staff crowned with a frost crystal",
+  "colors": [
+   [
+    "snow-leopard white",
+    "#dfddd5"
+   ],
+   [
+    "choli blue",
+    "#8ab0d8"
+   ],
+   [
+    "slate wool",
+    "#4a5a6a"
+   ]
+  ],
+  "persona": "",
+  "personality": "serene, ascetic, gentle; unbothered by cold, fear or flattery",
+  "expression": "a serene, faraway look",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "lightning-magic": {
+  "_sheet": {
+   "skill": "Lightning",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "smug tease",
+   "twist": "smug storm-caller who takes her fee up front and calls the lightning down on the paymaster if it is late",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "sheer robe over sash wraps",
+   "furry": "none",
+   "work": "negotiation",
+   "heritage": "desert",
+   "skin": "tanned",
+   "look": "a desert face: long kohl-lined hazel eyes, high arched brows, a fine aquiline nose, a full smug mouth, long black hair in loose waves with gold lightning pins, sun-tanned skin",
+   "body_note": "sun-tanned bare midriff, arms and legs through the sheer robe",
+   "dress": "southern"
+  },
+  "name": "Desert sandstorm queen",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Lightning",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long sheer white robe worn open over yellow silk sash wraps crossed over her chest and around her hips, a hot-pink cord belt, gold lightning-bolt hairpins, white sandals laced to the knee",
+  "gear": "a crackling forked staff",
+  "colors": [
+   [
+    "electric yellow",
+    "#e8c81a"
+   ],
+   [
+    "hot pink",
+    "#dc267a"
+   ],
+   [
+    "white",
+    "#f8f6f2"
+   ]
+  ],
+  "persona": "",
+  "personality": "smug, mercenary, playful; enjoys being feared a little",
+  "expression": "a smug, half-lidded smirk",
+  "height_cm": 164,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dark-magic": {
+  "_sheet": {
+   "skill": "Dark",
+   "class": "Magic",
+   "body": "voluptuous",
+   "archetype_family": "schemer",
+   "twist": "harbour widow who throws the evil eye on her rivals' ships, then sells their crews her charms against it",
+   "clothing_family": "revealing",
+   "clothing_subtype": "off-shoulder black linen dress",
+   "furry": "none",
+   "work": "roguery",
+   "heritage": "mediterranean",
+   "skin": "olive",
+   "look": "a Mediterranean face: large black-lashed dark eyes lined in kohl, thick dark brows, a strong straight nose, full dark lips, thick black waves to the waist, olive skin",
+   "body_note": "olive bare shoulders, cleavage and thighs",
+   "dress": "southern"
+  },
+  "name": "Mediterranean evil-eye witch",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Dark",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "an off-shoulder black linen dress with a laced bodice cut low, the skirt slit to the thigh, a fringed indigo shawl knotted at her hips, rows of blue glass eye beads at her throat and wrists, black sandals",
+  "gear": "a blue glass eye charm on a chain that casts curses",
+  "colors": [
+   [
+    "widow black",
+    "#181418"
+   ],
+   [
+    "eye-bead blue",
+    "#1f5fb8"
+   ],
+   [
+    "shawl indigo",
+    "#3a2a6a"
+   ]
+  ],
+  "persona": "",
+  "personality": "charming, calculating, gossipy; always two schemes ahead",
+  "expression": "a slow, calculating smile",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "elemental-magic": {
+  "_sheet": {
+   "skill": "Elemental",
+   "class": "Magic",
+   "body": "voluptuous",
+   "archetype_family": "lazy / laid-back",
+   "twist": "island caller who stirs the tide, the wind and the lava with her paddle and will not be hurried by anyone",
+   "clothing_family": "revealing",
+   "clothing_subtype": "tapa-cloth wrap dress",
+   "furry": "none",
+   "work": "nature",
+   "heritage": "beach",
+   "skin": "brown",
+   "look": "a Polynesian islander face: a broad soft nose, wide cheekbones, deep calm dark eyes, full lips, long black hair streaming loose with a fern circlet, warm brown skin",
+   "body_note": "warm brown bare shoulders, arms and legs with tattoo bands",
+   "dress": "southern"
+  },
+  "name": "Island tide-and-ember caller",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Elemental",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short patterned tapa-cloth wrap dress tied at one shoulder and slit up the thigh, a fern circlet, a whale-tooth pendant, woven anklets, bare feet",
+  "gear": "a carved paddle-staff swirled with water, wind, fire and stone",
+  "colors": [
+   [
+    "lava red",
+    "#c4401c"
+   ],
+   [
+    "deep sea",
+    "#0e4f6a"
+   ],
+   [
+    "fern green",
+    "#5d8a3a"
+   ]
+  ],
+  "persona": "",
+  "personality": "easygoing, wise, unhurried; never raises her voice",
+  "expression": "a slow, calm smile",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "blood-magic": {
+  "_sheet": {
+   "skill": "Blood",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "sadist",
+   "twist": "blood-paint witch who paints her mark on every enemy she means to kill and lets them run first",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "bone-bead halter and open hide skirt",
+   "furry": "none",
+   "work": "intimidation",
+   "heritage": "tribal",
+   "skin": "brown",
+   "look": "a tribal face: sharp high cheekbones, a broad straight nose, narrow amber eyes, a cruel smile, long black hair in thick locks with bone beads, warm brown skin painted with red hand-prints",
+   "body_note": "warm brown bare midriff, arms and thighs marked with red blood-paint",
+   "dress": "southern"
+  },
+  "name": "Tribal blood-paint witch",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Blood",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a halter of strung bone beads, a bare midriff, a long red-dyed hide skirt open in front to the hip over a short loincloth, red blood-paint on her arms and thighs, bone anklets, bare feet",
+  "gear": "a curved bone knife, her own blood rising into red hand-shaped grasping spirits",
+  "colors": [
+   [
+    "blood-paint red",
+    "#5b1111"
+   ],
+   [
+    "bone bead",
+    "#e6dcc4"
+   ],
+   [
+    "ochre earth",
+    "#9a6a2a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cruel, playful, patient; enjoys the chase most",
+  "expression": "a slow, cruel smile",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-magic": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "lazy / laid-back",
+   "twist": "snake-charmer witch who lounges on a cushion through every battle and lets her flute do the fighting",
+   "clothing_family": "revealing",
+   "clothing_subtype": "silk choli and low-slung lehenga",
+   "furry": "none",
+   "work": "animal-handling",
+   "heritage": "indian",
+   "skin": "brown",
+   "look": "an Indian-style face: large heavy-lidded dark eyes rimmed in kohl, thick arched brows, a fine nose with a gold ring, full lips, long black hair in a loose braid with jasmine, warm brown skin",
+   "body_note": "warm brown bare midriff, arms and shoulders",
+   "dress": "southern"
+  },
+  "name": "Indian-style snake-charmer witch",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short emerald silk choli, a bare midriff, a low-slung emerald-and-gold lehenga skirt slit to the thigh, a sheer gold dupatta over her arms, gold jhumka earrings, bare feet with toe rings",
+  "gear": "a gourd pungi flute whose music shapes glowing spectral cobras",
+  "colors": [
+   [
+    "emerald",
+    "#0e7a52"
+   ],
+   [
+    "gold",
+    "#d0a838"
+   ],
+   [
+    "snake ivory",
+    "#e1cb99"
+   ]
+  ],
+  "persona": "",
+  "personality": "languid, amused, unbothered; moves only when she must",
+  "expression": "a languid, sleepy smile",
+  "height_cm": 167,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "fae": {
+  "_sheet": {
+   "skill": "Fae",
+   "class": "Spirit",
+   "body": "voluptuous",
+   "archetype_family": "onee-san",
+   "twist": "vintner who trades a cask of her best each autumn to the vine-nymphs for their glamour, and pours for the company from the rest",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "fitted elven vine gown",
+   "furry": "none",
+   "work": "nature",
+   "heritage": "mediterranean",
+   "skin": "olive",
+   "look": "a Mediterranean face: warm dark-brown eyes, thick soft brows, a strong straight nose, a full laughing mouth, thick black curls crowned with vine leaves, warm olive skin",
+   "body_note": "warm olive skin of the throat, bare arms and shoulders",
+   "dress": "elven"
+  },
+  "name": "Mediterranean nymph-glamour vintner",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Fae",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted elven-cut gown of deep grape-purple silk tailored close from bust to hips, long sleeves embroidered with silver vines, a slim silver leaf girdle, a crown of vine leaves, soft sandals",
+  "gear": "a silver wine cup and a fae glamour of curling vines and drifting golden pollen",
+  "colors": [
+   [
+    "grape purple",
+    "#5e2a6a"
+   ],
+   [
+    "vine silver",
+    "#c8ccc4"
+   ],
+   [
+    "leaf green",
+    "#4a7a2a"
+   ]
+  ],
+  "persona": "",
+  "personality": "warm, earthy, teasing; treats every merc like a nephew who needs feeding",
+  "expression": "a warm, wine-flushed smile",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "holy": {
+  "_sheet": {
+   "skill": "Holy",
+   "class": "Spirit",
+   "body": "slender",
+   "archetype_family": "sweetheart",
+   "twist": "healer who found an old-empire queen's gold and bronze in a buried palace and wears it because it makes her patients smile",
+   "clothing_family": "revealing",
+   "clothing_subtype": "old-empire gold collar and bronze-scale bodice",
+   "furry": "none",
+   "work": "doctor",
+   "heritage": "desert",
+   "skin": "fair",
+   "look": "a desert face: large kohl-winged dark eyes, high arched brows, a fine aquiline nose, a soft full mouth, straight black hair cut in a heavy fringe and long sleek fall, pale fair skin",
+   "body_note": "pale fair bare shoulders, arms and midriff",
+   "dress": "dragonkin"
+  },
+  "name": "Desert sun-disc healer",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Holy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a wide old-empire gold-and-lapis collar over a bronze-scale bodice, a bare midriff, a long sheer white pleated linen skirt on a gold girdle, gold scale armlets, gold sandals",
+  "gear": "a gold-and-lapis lotus staff blazing with radiant light",
+  "colors": [
+   [
+    "lapis",
+    "#1f4fa0"
+   ],
+   [
+    "ritual gold",
+    "#c8a030"
+   ],
+   [
+    "pleated linen",
+    "#e3d9b6"
+   ]
+  ],
+  "persona": "",
+  "personality": "gentle, sincere, endlessly patient; worries over everyone",
+  "expression": "a gentle, sincere smile",
+  "height_cm": 165,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "spirit-nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "trickster",
+   "twist": "jungle shaman whose hornbill spirit steals everyone's things, and she swears she cannot control it",
+   "clothing_family": "skintight",
+   "clothing_subtype": "hornbill-feather cape and beaded hide bodice",
+   "furry": "none",
+   "work": "alchemy",
+   "heritage": "tribal",
+   "skin": "tanned",
+   "look": "a tribal face: high sharp cheekbones, a broad nose, bright mischievous dark eyes, a wide grin, black hair shaved at the sides with a long feathered crest, tanned skin with yellow and black face paint",
+   "body_note": "tanned bare arms and thighs with yellow paint bands",
+   "dress": "wolfkin"
+  },
+  "name": "Tribal hornbill-spirit shaman",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short cape of glossy black-and-white hornbill feathers over her shoulders, a skin-tight beaded hide bodice laced to the collar, a short skirt of hanging hide strips over fitted hide shorts, feather armbands, bare feet",
+  "gear": "a feathered staff and a glowing hornbill spirit on her arm",
+  "colors": [
+   [
+    "hornbill yellow",
+    "#c7940c"
+   ],
+   [
+    "paint black",
+    "#1c1814"
+   ],
+   [
+    "casque red",
+    "#c4401c"
+   ]
+  ],
+  "persona": "",
+  "personality": "playful, sly, laughing; never admits a prank",
+  "expression": "a sly, laughing grin",
+  "height_cm": 167,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "faith": {
+  "_sheet": {
+   "skill": "Faith",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "holy saint",
+   "twist": "lighthouse keeper who swore to keep the lamp lit for every drowned sailor and carries it to war for the company's dead",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "fitted sea-wool dress",
+   "furry": "none",
+   "work": "lore",
+   "heritage": "mediterranean",
+   "skin": "olive",
+   "look": "a Mediterranean face: deep-set dark eyes, thick straight brows, a strong straight nose, a calm full mouth, long black hair in a thick plait, olive skin weathered by sea wind",
+   "body_note": "olive bare forearms and throat",
+   "dress": "western"
+  },
+  "name": "Mediterranean lighthouse vow-keeper",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Faith",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted slate-blue sea-wool dress buttoned up the front and close to her figure, the sleeves pushed up, a heavy grey oilcloth cloak, a brass lamp-key on a chain, sturdy laced boots",
+  "gear": "a tall brass lighthouse lantern on a pole whose beam steadies the living",
+  "colors": [
+   [
+    "sea-wool slate",
+    "#4a5a70"
+   ],
+   [
+    "lamp brass",
+    "#c09a40"
+   ],
+   [
+    "oilcloth grey",
+    "#8a8a80"
+   ]
+  ],
+  "persona": "",
+  "personality": "calm, steadfast, kind; quietly unbreakable",
+  "expression": "a calm, steadfast look",
+  "height_cm": 167,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "draconic": {
+  "_sheet": {
+   "skill": "Draconic",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "tough survivor",
+   "twist": "raider who was swallowed by a sand-wyrm, cut her way out, and came back with its spirit bound to her",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "ragged",
+   "furry": "none",
+   "work": "intimidation",
+   "heritage": "desert",
+   "skin": "tanned",
+   "look": "a desert face: narrow kohl-lined amber eyes, heavy arched brows, a hooked aquiline nose, a hard mouth, black hair in a long braid with a wyrm-tooth clasp, sun-tanned skin with an old acid scar on one shoulder",
+   "body_note": "sun-tanned bare midriff, arms and thighs, an acid scar on one shoulder",
+   "dress": "orcish"
+  },
+  "name": "Desert sand-wyrm survivor",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Draconic",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "an orcish iron-studded leather war-harness crossing her bust, a bare midriff, a short iron-plated leather war skirt with a scorched, acid-frayed hem hung with wyrm-bone trophies, a tattered sand-coloured cloak, iron vambraces, sand-wrapped boots",
+  "gear": "a curved wyrm-tooth blade and a sand-coloured wyrm spirit that bursts up from the ground in a cone of sand",
+  "colors": [
+   [
+    "wyrm sand",
+    "#c8a868"
+   ],
+   [
+    "harness iron",
+    "#3a3836"
+   ],
+   [
+    "wyrm-scale teal",
+    "#2a8a80"
+   ]
+  ],
+  "persona": "",
+  "personality": "hard, laconic, dark-humoured; fears nothing that lives in sand",
+  "expression": "a hard, wry half-smile",
+  "height_cm": 171,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-companion": {
+  "_sheet": {
+   "skill": "Animal companion",
+   "class": "Spirit",
+   "body": "voluptuous",
+   "archetype_family": "ojou-sama",
+   "twist": "oasis princess who fled her wedding on her cheetah's back and pays the company to keep her betrothed's riders off her trail",
+   "clothing_family": "revealing",
+   "clothing_subtype": "plunging silk bodice and sheer harem trousers",
+   "furry": "none",
+   "work": "leadership",
+   "heritage": "desert",
+   "skin": "fair",
+   "look": "a desert face: huge kohl-lined hazel eyes, high arched brows, a fine aquiline nose, a small proud mouth, long glossy black hair to the hips under a gold circlet, pale fair skin",
+   "body_note": "pale fair bare arms, shoulders and the plunging neckline",
+   "dress": "catfolk"
+  },
+  "name": "Desert cheetah princess",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Animal companion",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless patterned rose-and-gold silk bodice with a neckline plunging to the waist, joined to wide sheer rose harem trousers gathered at the ankles with bell anklets, long trailing silk sashes, a gold circlet, gold slippers",
+  "gear": "a sleek spotted cheetah companion on a jewelled leash",
+  "colors": [
+   [
+    "oasis rose",
+    "#d9607a"
+   ],
+   [
+    "bell gold",
+    "#d8a830"
+   ],
+   [
+    "cheetah tawny",
+    "#c89048"
+   ]
+  ],
+  "persona": "",
+  "personality": "spoiled, grand, oddly brave; adores her cat above all things",
+  "expression": "a spoiled, imperious smile",
+  "height_cm": 167,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-spirit": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Spirit",
+   "body": "slender",
+   "archetype_family": "dandere",
+   "twist": "quiet islander who blows a great conch to call up the drowned ancestors of her clan and then cannot think of anything to say to them",
+   "clothing_family": "revealing",
+   "clothing_subtype": "shell collar and low-slung woven skirt",
+   "furry": "none",
+   "work": "lore",
+   "heritage": "beach",
+   "skin": "brown",
+   "look": "a Polynesian islander face: a broad soft nose, wide high cheekbones, large shy dark eyes, full lips, long black hair braided with shells, warm brown skin",
+   "body_note": "warm brown bare shoulders, arms and legs",
+   "dress": "southern"
+  },
+  "name": "Island conch-caller",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short woven bandeau under a wide shell-and-bead collar falling over her shoulders, a bare midriff, a long woven-fibre skirt slung low on her hips and slit at one side, woven anklets, bare feet",
+  "gear": "a great spiral conch shell whose call raises small pale ancestor ghosts",
+  "colors": [
+   [
+    "woven flax",
+    "#c8b07a"
+   ],
+   [
+    "ghost-sea teal",
+    "#2aa0a0"
+   ],
+   [
+    "shell pink",
+    "#f2c0b0"
+   ]
+  ],
+  "persona": "",
+  "personality": "shy, solemn, gentle; finds words only for the dead",
+  "expression": "a shy, solemn look",
+  "height_cm": 166,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "sweetheart",
+   "twist": "garden-keeper who threads a jasmine garland for every merc going into battle, and another for every one who comes back",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "plain cotton sari",
+   "furry": "none",
+   "work": "nature",
+   "heritage": "indian",
+   "skin": "brown",
+   "look": "an Indian-style face: large soft dark eyes, gently arched brows, a fine nose with a small stud, a sweet full mouth, long black hair in a braid wound with jasmine, warm brown skin",
+   "body_note": "warm brown bare midriff and arms",
+   "dress": "southern"
+  },
+  "name": "Indian-style jasmine gardener",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a plain saffron cotton sari draped over one shoulder and wrapped to the ankle, a short leaf-green blouse leaving a strip of bare midriff, glass bangles, bare feet",
+  "gear": "a watering pot and strings of fresh jasmine",
+  "colors": [
+   [
+    "sari saffron",
+    "#f0b030"
+   ],
+   [
+    "leaf green",
+    "#62b44d"
+   ],
+   [
+    "jasmine white",
+    "#f6f4ec"
+   ]
+  ],
+  "persona": "",
+  "personality": "sweet, warm, devoted; quietly brave",
+  "expression": "a sweet, warm smile",
+  "height_cm": 160,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "athletics": {
+  "_sheet": {
+   "skill": "Athletics",
+   "class": "Work",
+   "body": "athletic",
+   "archetype_family": "tomboy",
+   "twist": "wave-rider who rides the biggest swell of every storm and has to be dragged out of the water to march",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "kapa chest wrap and hip wrap",
+   "furry": "none",
+   "work": "athletics",
+   "heritage": "beach",
+   "skin": "tanned",
+   "look": "a Polynesian islander face: a broad soft nose, wide cheekbones, sparkling dark eyes, a wide laugh, sun-streaked wavy black hair to the waist, sun-tanned skin",
+   "body_note": "sun-tanned bare shoulders, midriff and long legs",
+   "dress": "southern"
+  },
+  "name": "Island wave-rider",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Athletics",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a red-and-white kapa-print chest wrap knotted high between her breasts, a bare midriff, a short tight red kapa wrap tied at both hips, a shell anklet, bare feet",
+  "gear": "a long carved wooden surfboard",
+  "colors": [
+   [
+    "surf red",
+    "#e03a3a"
+   ],
+   [
+    "foam white",
+    "#f6f2ea"
+   ],
+   [
+    "sea blue",
+    "#2a8ad0"
+   ]
+  ],
+  "persona": "",
+  "personality": "sunny, fearless, restless; never still on land",
+  "expression": "a bright, sea-spray grin",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "mining": {
+  "_sheet": {
+   "skill": "Mining",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "gruff grump",
+   "twist": "salt-flat miner who cuts salt slabs under the noon sun and calls anyone who complains of heat soft",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "plain work robe and headcloth",
+   "furry": "none",
+   "work": "mining",
+   "heritage": "desert",
+   "skin": "brown",
+   "look": "a desert face: deep-set kohl-lined dark eyes, heavy brows, a strong aquiline nose, a grim mouth, black hair wrapped under a white headcloth, warm brown skin dusted with salt",
+   "body_note": "warm brown salt-dusted bare arms and broad shoulders",
+   "dress": "southern"
+  },
+  "name": "Desert salt-flat miner",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Mining",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a plain sleeveless undyed cotton work robe belted with rope and hitched to the knee, a white headcloth, leather wrist wraps, thick sandals",
+  "gear": "a long iron salt-cutting bar and an axe",
+  "colors": [
+   [
+    "salt white",
+    "#f0ece2"
+   ],
+   [
+    "dune brown",
+    "#8a6a4a"
+   ],
+   [
+    "rope tan",
+    "#c0a070"
+   ]
+  ],
+  "persona": "",
+  "personality": "gruff, tireless, grumbling; quietly shares her water",
+  "expression": "a gruff, squinting scowl",
+  "height_cm": 171,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "mining",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "cooking": {
+  "_sheet": {
+   "skill": "Cooking",
+   "class": "Work",
+   "body": "thick",
+   "archetype_family": "onee-san",
+   "twist": "harbour cook who has fed every crew in port for twenty years and calls every merc \"my little fish\"",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "fitted cook's bodice-dress and apron",
+   "furry": "none",
+   "work": "cooking",
+   "heritage": "mediterranean",
+   "skin": "olive",
+   "look": "a Mediterranean face: warm dark eyes, thick brows, a strong nose, a broad laughing mouth, a soft double chin, thick black curls tied up in a red kerchief, olive skin",
+   "body_note": "olive bare forearms and full shoulders",
+   "dress": "southern"
+  },
+  "name": "Mediterranean harbour fish-stew cook",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Cooking",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted sea-blue linen bodice-dress snug over her full figure with short sleeves, a long white apron, a red kerchief, rope sandals",
+  "gear": "a big iron stew pot and a long ladle",
+  "colors": [
+   [
+    "harbour blue",
+    "#2a5a8a"
+   ],
+   [
+    "apron white",
+    "#f2efe8"
+   ],
+   [
+    "kerchief red",
+    "#db5954"
+   ]
+  ],
+  "persona": "",
+  "personality": "warm, loud, teasing; a mother hen with a ladle",
+  "expression": "a wide, warm laugh",
+  "height_cm": 165,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crafting": {
+  "_sheet": {
+   "skill": "Crafting",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "earnest hard worker",
+   "twist": "beadworker who has strung a collar for every chieftain of three tribes and is working on one for the captain",
+   "clothing_family": "skintight",
+   "clothing_subtype": "fitted beaded hide bodice-dress",
+   "furry": "none",
+   "work": "crafting",
+   "heritage": "tribal",
+   "skin": "brown",
+   "look": "a tribal face: high fine cheekbones, a broad straight nose, calm dark eyes, a small serious mouth, black hair in a tall wrapped crown of braids, warm brown skin",
+   "body_note": "warm brown bare arms and shoulders under the bead collar",
+   "dress": "wolfkin"
+  },
+  "name": "Tribal beadworker",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Crafting",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted sleeveless hide bodice-dress beaded in white, red and blue down the front and hugging her figure, a wide beaded collar, fur-trimmed armbands, beaded sandals",
+  "gear": "an awl, a bone needle and a collar of half-strung beads",
+  "colors": [
+   [
+    "bead red",
+    "#c82a2a"
+   ],
+   [
+    "bead white",
+    "#f2ede4"
+   ],
+   [
+    "bead cobalt",
+    "#0939d1"
+   ]
+  ],
+  "persona": "",
+  "personality": "patient, diligent, proud of her craft; quietly ambitious",
+  "expression": "a focused, earnest look",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "tailoring": {
+  "_sheet": {
+   "skill": "Tailoring",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "smug tease",
+   "twist": "silk weaver who once wove a gown for an eastern empress and has worn the eastern cut, and mentioned it, ever since",
+   "clothing_family": "skintight",
+   "clothing_subtype": "fitted hanfu wrap tunic and trousers",
+   "furry": "none",
+   "work": "tailoring",
+   "heritage": "indian",
+   "skin": "tanned",
+   "look": "an Indian-style face: long kohl-lined dark eyes, thick straight brows, a fine high nose, a cool mouth, glossy black hair in a sleek low knot, tanned skin",
+   "body_note": "tanned skin of the throat and the bare waist at the side slits",
+   "dress": "eastern"
+  },
+  "name": "Indian-style eastern-silk weaver",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Tailoring",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight magenta silk hanfu-cut wrap tunic woven with gold paisley, a high crossed collar, long tight sleeves, side slits to the waist over fitted gold silk trousers, gold heeled slippers",
+  "gear": "a hand loom shuttle and a bolt of shimmering silk",
+  "colors": [
+   [
+    "hanfu magenta",
+    "#c2185b"
+   ],
+   [
+    "paisley gold",
+    "#d8b048"
+   ],
+   [
+    "thread teal",
+    "#1a8a8a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, exacting, unhurried; impossible to haggle down",
+  "expression": "a cool, level look",
+  "height_cm": 166,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "survival": {
+  "_sheet": {
+   "skill": "Survival",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "stoic warrior",
+   "twist": "jungle tracker who can follow a trail a week cold and has never lost a scout she was leading",
+   "clothing_family": "revealing",
+   "clothing_subtype": "laced hide vest and shorts",
+   "furry": "none",
+   "work": "survival",
+   "heritage": "tribal",
+   "skin": "tanned",
+   "look": "a tribal face: sharp high cheekbones, a broad straight nose, narrow watchful dark eyes, a firm mouth, black hair in two long braids with green feathers, tanned skin with green leaf paint on the cheeks",
+   "body_note": "tanned bare midriff, arms and thighs with green leaf paint",
+   "dress": "southern"
+  },
+  "name": "Tribal jungle tracker",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Survival",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless green-dyed hide vest laced loosely at the front, a bare midriff, short fitted hide shorts on a woven belt with a machete loop, green leaf paint on her arms and thighs, bare feet with woven anklets",
+  "gear": "a long machete and a coil of vine rope",
+  "colors": [
+   [
+    "jungle green",
+    "#2e6a3a"
+   ],
+   [
+    "leaf paint",
+    "#8ac040"
+   ],
+   [
+    "hide tan",
+    "#b08a5a"
+   ]
+  ],
+  "persona": "",
+  "personality": "silent, calm, utterly reliable; speaks with her hands",
+  "expression": "a calm, watchful gaze",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "artistry": {
+  "_sheet": {
+   "skill": "Artistry",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "lusty",
+   "twist": "flamenco dancer who ends every performance in the lap of the man she chose before the first stamp of her heel",
+   "clothing_family": "revealing",
+   "clothing_subtype": "off-shoulder ruffled flamenco dress",
+   "furry": "none",
+   "work": "artistry",
+   "heritage": "mediterranean",
+   "skin": "olive",
+   "look": "a Mediterranean face: smouldering black-lashed dark eyes, thick arched brows, a strong straight nose, a full red mouth, glossy black hair in a sleek bun with a red rose, olive skin",
+   "body_note": "olive bare shoulders, cleavage and one long leg",
+   "dress": "western"
+  },
+  "name": "Mediterranean lusty flamenco dancer",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Artistry",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "an off-shoulder black flamenco dress with a fitted bodice cut low, a ruffled crimson-lined skirt slit high on one side, a red rose in her hair, a fringed red shawl, black heeled shoes",
+  "gear": "a pair of castanets and a folding fan",
+  "colors": [
+   [
+    "flamenco black",
+    "#141214"
+   ],
+   [
+    "ruffle crimson",
+    "#c8102e"
+   ],
+   [
+    "rose pink",
+    "#e8607a"
+   ]
+  ],
+  "persona": "",
+  "personality": "fiery, hungry, bold; makes no secret of what she wants",
+  "expression": "a flushed, hungry, heavy-lidded smile",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "negotiation": {
+  "_sheet": {
+   "skill": "Negotiation",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "kuudere",
+   "twist": "fur-trade factor who wears sable through the southern summer, never seems to sweat, and never drops her price by a single coin",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "fitted fur-trimmed greatcoat",
+   "furry": "none",
+   "work": "negotiation",
+   "heritage": "mediterranean",
+   "skin": "olive",
+   "look": "a Mediterranean face: shrewd dark-brown eyes, thick straight brows, a strong aquiline-straight nose, a knowing mouth, thick black waves under a fur hat, olive skin",
+   "body_note": "olive skin of the throat and the low neckline",
+   "dress": "northern"
+  },
+  "name": "Mediterranean fur-trade factor",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Negotiation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted wine-red greatcoat with a sable collar and cuffs, buttoned close from bust to hips with a low neckline, a sable hat, gold-embroidered gloves, tall black boots",
+  "gear": "a fur sample book and a sealed trade contract",
+  "colors": [
+   [
+    "greatcoat wine",
+    "#7a1a2a"
+   ],
+   [
+    "sable",
+    "#3a2a20"
+   ],
+   [
+    "brocade gold",
+    "#d8b04a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, patient, unreadable; lets silence do the haggling",
+  "expression": "a cool, level stare over the fur collar",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "leadership": {
+  "_sheet": {
+   "skill": "Leadership",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "hot-blooded",
+   "twist": "war-canoe captain who wears the coat of the admiral she sank and leads every boarding from the prow",
+   "clothing_family": "military",
+   "clothing_subtype": "open admiral's coat over a bandeau",
+   "furry": "none",
+   "work": "leadership",
+   "heritage": "beach",
+   "skin": "brown",
+   "look": "a Polynesian islander face: a broad soft nose, wide high cheekbones, fierce dark eyes, a broad commanding mouth, thick black hair in a high topknot with a shark-tooth pin, warm brown skin with a tattooed chin band",
+   "body_note": "warm brown bare midriff, arms and legs with tattoo bands",
+   "dress": "western"
+  },
+  "name": "Island war-canoe captain",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Leadership",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a captured navy-blue admiral's coat with gold epaulettes worn open over a woven red bandeau, a bare midriff, a short woven wrap skirt, a cutlass belt, bare feet",
+  "gear": "a carved steering paddle and a conch horn",
+  "colors": [
+   [
+    "navy",
+    "#1b2747"
+   ],
+   [
+    "epaulette gold",
+    "#e0b84a"
+   ],
+   [
+    "bandeau red",
+    "#d95151"
+   ]
+  ],
+  "persona": "",
+  "personality": "fiery, rousing, fearless; loudest voice on any sea",
+  "expression": "a fierce, rousing shout",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "intimidation": {
+  "_sheet": {
+   "skill": "Intimidation",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "strict disciplinarian",
+   "twist": "guard-captain who once stared down a rioting market alone and has been sent to stare at every problem since",
+   "clothing_family": "military",
+   "clothing_subtype": "brocade guard coat and jewels",
+   "furry": "none",
+   "work": "intimidation",
+   "heritage": "indian",
+   "skin": "fair",
+   "look": "an Indian-style face: fierce large dark eyes rimmed in kohl, thick sharp brows, a strong high nose with a gold ring, a stern full mouth, black hair in a long braid, fair skin",
+   "body_note": "fair skin of the bare midriff and arms",
+   "dress": "southern"
+  },
+  "name": "Indian-style riot-breaker guard-captain",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Intimidation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted saffron brocade guard captain's coat cut short above a bare midriff, a jewelled belt with a curved dagger, fitted white trousers, a saffron silk headband with a jewelled clasp, gold armlets, curled leather shoes",
+  "gear": "a long curved sword and a brass-bound baton",
+  "colors": [
+   [
+    "guard saffron",
+    "#e09a20"
+   ],
+   [
+    "brocade cream",
+    "#edd9a7"
+   ],
+   [
+    "jewel ruby",
+    "#9b111e"
+   ]
+  ],
+  "persona": "",
+  "personality": "stern, proud, incorruptible; a glare that stops riots",
+  "expression": "a stern, withering glare",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "lore": {
+  "_sheet": {
+   "skill": "Lore",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "gruff grump",
+   "twist": "sea-chart maker who has redrawn every map the company owns and grumbles that whoever drew the old ones should be drowned",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "elven riding coat-dress",
+   "furry": "none",
+   "work": "lore",
+   "heritage": "mediterranean",
+   "skin": "olive",
+   "look": "a Mediterranean face: large dark eyes under thick soft brows, a strong straight nose, a grumbling mouth, thick black curls tied back with a pencil behind one ear, olive skin with ink smudges",
+   "body_note": "olive skin of the throat and ink-smudged hands",
+   "dress": "elven"
+  },
+  "name": "Mediterranean map-maker",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Lore",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted sea-green elven riding coat-dress embroidered with silver waves, buttoned close from collar to hip and open below over fitted grey leggings, a brass compass on a chain, a satchel of rolled charts, soft knee boots",
+  "gear": "an armful of rolled sea charts and a brass compass",
+  "colors": [
+   [
+    "coat sea green",
+    "#11845b"
+   ],
+   [
+    "wave silver",
+    "#c8ccd4"
+   ],
+   [
+    "ink sepia",
+    "#6a4a2a"
+   ]
+  ],
+  "persona": "",
+  "personality": "blunt, grumbling, exacting; trusts no chart she did not draw",
+  "expression": "a sour frown over a chart",
+  "height_cm": 164,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "smithing": {
+  "_sheet": {
+   "skill": "Smithing",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "obsessive",
+   "twist": "crucible-steel smith who has spent eleven years chasing the watered pattern she saw once on a dead king's blade, and quenches a new failure every night",
+   "clothing_family": "revealing",
+   "clothing_subtype": "leather apron over a choli",
+   "furry": "none",
+   "work": "smithing",
+   "heritage": "indian",
+   "skin": "brown",
+   "look": "an Indian-style face: large fierce dark eyes, thick straight brows, a strong nose with a small stud, a stubborn mouth, black hair coiled up with a red cord, warm brown skin glowing with forge heat",
+   "body_note": "warm brown bare shoulders, arms and midriff gleaming with sweat",
+   "dress": "southern"
+  },
+  "name": "Indian-style crucible-steel smith",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Smithing",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a heavy leather smith's apron over a short red cotton choli, a bare midriff and shoulders, loose rolled cotton trousers, leather wrist guards, gold bangles pushed up her arms",
+  "gear": "a smith's hammer and a patterned watered-steel blade",
+  "colors": [
+   [
+    "apron leather",
+    "#6a4028"
+   ],
+   [
+    "choli red",
+    "#c8302a"
+   ],
+   [
+    "steel watermark",
+    "#8a96a4"
+   ]
+  ],
+  "persona": "",
+  "personality": "intense, tireless, distracted; talks to the steel more than to people",
+  "expression": "a fierce, narrow-eyed stare at the blade",
+  "height_cm": 167,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "roguery": {
+  "_sheet": {
+   "skill": "Roguery",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "delinquent",
+   "twist": "jungle runaway who robs the harbour counting-houses by night and buys the whole tavern a round with it by morning",
+   "clothing_family": "skintight",
+   "clothing_subtype": "black leather catsuit and hooded capelet",
+   "furry": "none",
+   "work": "roguery",
+   "heritage": "tribal",
+   "skin": "tanned",
+   "look": "a tribal face: high sharp cheekbones, a broad nose, narrow cocky dark eyes, a smirking mouth, black hair shaved at the sides in a long braid, tanned skin with a dark stripe painted across the eyes",
+   "body_note": "tanned bare arms and shoulders",
+   "dress": "western"
+  },
+  "name": "Tribal counting-house burglar",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Roguery",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight sleeveless black leather catsuit laced up the sides, a short hooded charcoal capelet, an orange sash at the waist with a lockpick roll, soft black climbing boots",
+  "gear": "a set of lockpicks, a short blade and a grappling cord",
+  "colors": [
+   [
+    "ninja charcoal",
+    "#2a2c30"
+   ],
+   [
+    "sash orange",
+    "#f08a28"
+   ],
+   [
+    "stripe paint",
+    "#101010"
+   ]
+  ],
+  "persona": "",
+  "personality": "cocky, rebellious, quick; laughs at locks and laws",
+  "expression": "a cocky smirk",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-handling": {
+  "_sheet": {
+   "skill": "Animal Handling",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "airhead",
+   "twist": "seabird trainer whose frigatebirds fish for the company and who has not noticed that the birds also steal everyone's lunch",
+   "clothing_family": "skintight",
+   "clothing_subtype": "fitted woven sun-top and leggings",
+   "furry": "none",
+   "work": "animal-handling",
+   "heritage": "beach",
+   "skin": "tanned",
+   "look": "a Polynesian islander face: a broad soft nose, full lips, big dreamy dark eyes, a happy smile, long wavy black hair with white feathers, sun-tanned skin",
+   "body_note": "sun-tanned bare shoulders and long legs",
+   "dress": "southern"
+  },
+  "name": "Island seabird trainer",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Animal Handling",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted sleeveless woven palm-fibre sun-top and skin-tight patterned leggings to the calf, a white feather collar, shell bracelets, bare feet",
+  "gear": "a frigatebird on a perch-glove and a basket of fish",
+  "colors": [
+   [
+    "palm fibre",
+    "#c8b07a"
+   ],
+   [
+    "frigate black",
+    "#1c1c20"
+   ],
+   [
+    "throat red",
+    "#bc545a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cheerful, dreamy, trusting; adores her birds",
+  "expression": "a dreamy, happy smile",
+  "height_cm": 167,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "doctor": {
+  "_sheet": {
+   "skill": "Doctor",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "gyaru",
+   "twist": "reef-healer who patches up the company with seaweed poultices and winks at every patient until they forget the pain",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "plain healer's wrap-dress",
+   "furry": "none",
+   "work": "doctor",
+   "heritage": "beach",
+   "skin": "tanned",
+   "look": "a Polynesian islander face: a broad soft nose, wide cheekbones, flirty bright dark eyes, a big smile, wavy black hair with a white frangipani, sun-tanned skin",
+   "body_note": "sun-tanned bare arms and shoulders",
+   "dress": "southern"
+  },
+  "name": "Island reef-healer",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Doctor",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a plain sleeveless white cotton wrap-dress belted at the waist with a woven sash, knee-length, a white frangipani, shell bracelets, woven sandals",
+  "gear": "a satchel of seaweed poultices and a coconut-shell bowl",
+  "colors": [
+   [
+    "healer white",
+    "#e9e5d9"
+   ],
+   [
+    "seaweed green",
+    "#3a7a5a"
+   ],
+   [
+    "frangipani yellow",
+    "#f2d070"
+   ]
+  ],
+  "persona": "",
+  "personality": "bubbly, flirty, competent; sunny even in the sick tent",
+  "expression": "a flashy, flirty grin",
+  "height_cm": 165,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "alchemy": {
+  "_sheet": {
+   "skill": "Alchemy",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "sadist",
+   "twist": "frog-poison alchemist whose favourite dart only tickles, and tickles, and tickles, until the prisoner talks",
+   "clothing_family": "skintight",
+   "clothing_subtype": "fitted bronze-scale bodysuit and gold collar",
+   "furry": "none",
+   "work": "alchemy",
+   "heritage": "tribal",
+   "skin": "brown",
+   "look": "a tribal face: high sharp cheekbones, a broad nose, wide glittering dark eyes, a theatrical mouth, black hair in many beaded locks, warm brown skin with blue and yellow frog-spot paint",
+   "body_note": "warm brown bare arms and shoulders with blue and yellow spots",
+   "dress": "dragonkin"
+  },
+  "name": "Tribal frog-poison alchemist",
+  "race": "southerner",
+  "gender": "woman",
+  "skill": "Alchemy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight bodysuit of small bronze scale plates over leather, a wide old-empire gold collar, gold scale armlets, a belt of tiny poison vials, bare feet with gold anklets",
+  "gear": "a blowpipe-flask and a little glowing poison frog in a gourd",
+  "colors": [
+   [
+    "frog blue",
+    "#1f6fe0"
+   ],
+   [
+    "frog yellow",
+    "#f2d020"
+   ],
+   [
+    "scale bronze",
+    "#9a7030"
+   ]
+  ],
+  "persona": "",
+  "personality": "playful, cruel, patient; laughs along with her victims",
+  "expression": "a sweet, wicked smile",
+  "height_cm": 166,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
  }
 }

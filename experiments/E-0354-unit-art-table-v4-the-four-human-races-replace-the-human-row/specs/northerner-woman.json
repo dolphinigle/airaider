@@ -1,4 +1,1025 @@
 {
+ "two-handed-heavy": {
+  "_sheet": {
+   "skill": "Two-handed heavy",
+   "class": "Melee",
+   "body": "voluptuous",
+   "archetype_family": "gentle giant",
+   "twist": "towering bogatyr who carries the wounded off the field two at a time and apologises to every doorframe she ducks under",
+   "clothing_family": "armored",
+   "clothing_subtype": "lamellar over a short kaftan",
+   "furry": "none",
+   "work": "athletics",
+   "heritage": "slavic",
+   "skin": "ruddy fair",
+   "look": "a Slavic face: wide flat high cheekbones, a soft upturned nose, wide-set grey eyes, full lips, flame-red hair in one thick braid to the hip, ruddy fair skin with freckles across the nose",
+   "body_note": "ruddy freckled bare arms and broad shoulders",
+   "dress": "northern"
+  },
+  "name": "Slavic bogatyr maiden",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Two-handed heavy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless iron lamellar coat laced over a short quilted crimson kaftan belted tight at the waist, bare muscular arms, wide sable-fur cuffs, fitted riding trousers tucked into red leather boots",
+  "gear": "a huge two-handed flanged iron mace with a long haft",
+  "colors": [
+   [
+    "kaftan crimson",
+    "#d52b3d"
+   ],
+   [
+    "lamellar iron",
+    "#5b6168"
+   ],
+   [
+    "sable fur",
+    "#4a3a2c"
+   ]
+  ],
+  "persona": "",
+  "personality": "soft-spoken, slow to anger, enormously strong; mothers the whole line and blushes when thanked",
+  "expression": "a shy, warm smile, eyes lowered",
+  "height_cm": 180,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "two-handed-graceful": {
+  "_sheet": {
+   "skill": "Two-handed graceful",
+   "class": "Melee",
+   "body": "slender",
+   "archetype_family": "lazy / laid-back",
+   "twist": "carefree sell-sword who sailed east for a sword school and stayed for the hot springs; works only until she can afford the next soak, then vanishes for a week",
+   "clothing_family": "skintight",
+   "clothing_subtype": "silk bodysuit and haori",
+   "furry": "none",
+   "work": "survival",
+   "heritage": "nordic",
+   "skin": "pale",
+   "look": "a Nordic face: a long straight nose, high broad cheekbones, a firm chin, pale blue eyes, ice-blond hair in a loose low knot, pale skin with light freckles",
+   "body_note": "pale, lightly freckled bare arms and shoulders",
+   "dress": "eastern"
+  },
+  "name": "Nordic nodachi wanderer",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Two-handed graceful",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted sleeveless indigo silk bodysuit from collar to ankles hugging her figure, a short open silver-grey haori slipping off her bare shoulders, an indigo obi sash at her waist, knee-high indigo tabi boots",
+  "gear": "a nodachi with a very long curved blade",
+  "colors": [
+   [
+    "indigo",
+    "#2b2f7a"
+   ],
+   [
+    "silver grey",
+    "#a9afb8"
+   ],
+   [
+    "snow white",
+    "#f4f6f8"
+   ]
+  ],
+  "persona": "",
+  "personality": "easygoing, drowsy, unhurried, quietly lethal; never runs, never misses",
+  "expression": "a relaxed half-smile, eyes half-lidded",
+  "height_cm": 177,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "polearm": {
+  "_sheet": {
+   "skill": "Polearm",
+   "class": "Melee",
+   "body": "curvy",
+   "archetype_family": "kuudere",
+   "twist": "palace guardswoman who has held the same gate through three regents and still will not say whether she likes the job",
+   "clothing_family": "military",
+   "clothing_subtype": "long streltsy kaftan",
+   "furry": "none",
+   "work": "cooking",
+   "heritage": "slavic",
+   "skin": "fair",
+   "look": "a Slavic face: wide high cheekbones, a broad short nose, wide-set pale grey eyes, a square jaw, ash-blond hair in a heavy plait, fair skin rosy at the cheeks",
+   "body_note": "fair rosy skin of the throat and open collar",
+   "dress": "northern"
+  },
+  "name": "Slavic streltsy bardiche guard",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Polearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long fitted scarlet streltsy kaftan with a row of brass-toggled frogging, buttoned to the waist and open at the collar, a sable-trimmed fur cap, a green sash at the waist, fitted trousers, yellow leather boots, a bandolier of powder flasks",
+  "gear": "a long bardiche: a crescent axe blade on a tall haft",
+  "colors": [
+   [
+    "streltsy scarlet",
+    "#c0322e"
+   ],
+   [
+    "kaftan green",
+    "#2e6b3e"
+   ],
+   [
+    "boot yellow",
+    "#e3b23c"
+   ]
+  ],
+  "persona": "",
+  "personality": "deadpan, immovable, quietly kind; feeds the gate cats and denies it",
+  "expression": "a flat, level stare, mouth set",
+  "height_cm": 174,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "weapon-and-shield": {
+  "_sheet": {
+   "skill": "Weapon and shield",
+   "class": "Melee",
+   "body": "athletic",
+   "archetype_family": "hot-blooded",
+   "twist": "shield-wall maiden who sang the whole line forward at the ford and has not lowered her voice since",
+   "clothing_family": "armored",
+   "clothing_subtype": "short mail byrnie and round shield",
+   "furry": "none",
+   "work": "smithing",
+   "heritage": "nordic",
+   "skin": "ruddy fair",
+   "look": "a Nordic face: a long straight nose, high broad cheekbones, a strong chin, bright blue eyes, strawberry-blond hair in side braids, ruddy fair skin with freckles",
+   "body_note": "ruddy freckled bare arms and a strip of bare midriff",
+   "dress": "northern"
+  },
+  "name": "Nordic shield-wall maiden",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Weapon and shield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short sleeveless mail byrnie belted over a blue wool tunic, both cut above her navel, a short blue wool skirt over fitted leggings, wool leg wraps, iron arm rings on bare arms, no helmet",
+  "gear": "a bearded axe and a painted round linden shield with an iron boss",
+  "colors": [
+   [
+    "shield blue",
+    "#2f5f9e"
+   ],
+   [
+    "mail grey",
+    "#8b9096"
+   ],
+   [
+    "arm-ring iron",
+    "#3c3f44"
+   ]
+  ],
+  "persona": "",
+  "personality": "loud, fearless, fiercely loyal; picks the biggest enemy and grins at him",
+  "expression": "a fierce open-mouthed battle cry",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dual-wield": {
+  "_sheet": {
+   "skill": "Dual wield",
+   "class": "Melee",
+   "body": "curvy",
+   "archetype_family": "tough survivor",
+   "twist": "steppe cossack who has ridden with four hosts and buried three, and still sings on the march",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open cherkeska over a bandeau",
+   "furry": "none",
+   "work": "animal-handling",
+   "heritage": "slavic",
+   "skin": "fair",
+   "look": "a Slavic face: broad high cheekbones, a short straight nose, almond grey-green eyes, a wide mouth, copper hair cropped under a tall fur hat, fair skin",
+   "body_note": "fair bare midriff and the open V of her coat",
+   "dress": "northern"
+  },
+  "name": "Slavic twin-shashka cossack",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Dual wield",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted black cherkeska coat with rows of silver cartridge tubes on the chest, worn open to the waist over a red silk bandeau, a bare midriff, a silver-buckled belt, wide black trousers tucked into soft riding boots, a tall grey lambskin hat",
+  "gear": "twin curved shashka sabres",
+  "colors": [
+   [
+    "cherkeska black",
+    "#0d0c0d"
+   ],
+   [
+    "bandeau red",
+    "#b82632"
+   ],
+   [
+    "lambskin grey",
+    "#9a9690"
+   ]
+  ],
+  "persona": "",
+  "personality": "hard, wry, unbreakable; quick to laugh, slow to trust",
+  "expression": "a wry, weathered smile",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "single-weapon": {
+  "_sheet": {
+   "skill": "Single weapon",
+   "class": "Melee",
+   "body": "curvy",
+   "archetype_family": "tsundere",
+   "twist": "jarl's daughter who ran off with her grandmother's sword to prove herself and writes home only to say she is fine",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "fitted Viking apron-dress",
+   "furry": "none",
+   "work": "tailoring",
+   "heritage": "nordic",
+   "skin": "pale",
+   "look": "a Nordic face: a long straight nose, high broad cheekbones, a stubborn chin, ice-blue eyes, platinum hair in a crown braid, pale skin with a dusting of freckles",
+   "body_note": "pale freckled arms bare to the shoulder",
+   "dress": "northern"
+  },
+  "name": "Nordic jarl's-daughter swordswoman",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Single weapon",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted sleeveless pleated linen underdress and a teal wool apron-dress pinned at the shoulders by two bronze oval brooches with strings of amber beads between them, a tablet-woven belt cinching her waist, soft leather boots",
+  "gear": "a pattern-welded Viking sword with a silver-inlaid hilt",
+  "colors": [
+   [
+    "apron teal",
+    "#16a59f"
+   ],
+   [
+    "amber bead",
+    "#e09b1a"
+   ],
+   [
+    "linen",
+    "#e6dccb"
+   ]
+  ],
+  "persona": "",
+  "personality": "proud, defensive, soft underneath; furious when anyone helps, more furious when no one does",
+  "expression": "an indignant glare, cheeks flushed",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unarmed": {
+  "_sheet": {
+   "skill": "Unarmed",
+   "class": "Melee",
+   "body": "athletic",
+   "archetype_family": "onee-san",
+   "twist": "big-sister brawler who fights the whole village on the frozen river every winter fair and kisses the bruises better after",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open sheepskin vest and sash",
+   "furry": "none",
+   "work": "cooking",
+   "heritage": "slavic",
+   "skin": "ruddy fair",
+   "look": "a Slavic face: wide high cheekbones, a soft broad nose, pale grey eyes, a generous mouth, strawberry-red hair in two short braids, ruddy fair skin",
+   "body_note": "ruddy fair bare midriff, arms and shoulders, red at the knuckles",
+   "dress": "northern"
+  },
+  "name": "Slavic river-ice brawler",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Unarmed",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "an open sleeveless white sheepskin vest over an embroidered red linen breast-band, a bare toned midriff, a long red sash knotted at the hip, loose blue trousers tucked into felt boots",
+  "gear": "bare fists wrapped in red wool",
+  "colors": [
+   [
+    "sheepskin",
+    "#ede3cf"
+   ],
+   [
+    "embroidery red",
+    "#a0494d"
+   ],
+   [
+    "trouser blue",
+    "#3e5f9a"
+   ]
+  ],
+  "persona": "",
+  "personality": "warm, teasing, generous; fights for fun and never holds a grudge",
+  "expression": "a warm, teasing grin",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "beast-form": {
+  "_sheet": {
+   "skill": "Beast form",
+   "class": "Melee",
+   "body": "curvy",
+   "archetype_family": "tough survivor",
+   "twist": "bitten by a werewolf on campaign, she lets the curse out only for the company and chains herself up on full moons",
+   "clothing_family": "armored",
+   "clothing_subtype": "ragged",
+   "furry": "none",
+   "work": "survival",
+   "heritage": "nordic",
+   "skin": "pale",
+   "look": "a Nordic face: a long straight nose, high broad cheekbones, a hard jaw, pale gold-flecked eyes, wild ash-blond hair with one braid, pale skin with a thin scar across one cheek",
+   "body_note": "pale scarred bare midriff and arms",
+   "dress": "northern"
+  },
+  "name": "Nordic moon-cursed berserker",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Beast form",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a chainmail halter top, a bare toned midriff, a heavy brown fur mantle with a ragged edge, a short bottle-green tabard skirt with a torn, ragged hem under hanging leather tassets, iron bracers, fur-topped boots",
+  "gear": "a spiked morningstar",
+  "colors": [
+   [
+    "iron grey",
+    "#4a4e52"
+   ],
+   [
+    "bottle green",
+    "#0d4a32"
+   ],
+   [
+    "soot black",
+    "#1e1c1a"
+   ]
+  ],
+  "persona": "",
+  "personality": "grim, steady, protective; afraid of no one but herself",
+  "expression": "a hard, hungry stare",
+  "height_cm": 174,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  },
+  "transform": "a tall lean grey-and-silver werewolf: long muscular legs, a deep chest with a pale ruff, long black claws, yellow-gold eyes, her braid still in the mane"
+ },
+ "unorthodox-melee": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Melee",
+   "body": "curvy",
+   "archetype_family": "hot-blooded",
+   "twist": "longship rower who swore she would fight with whatever was in her hands when the raid began, and it was an oar",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "fur-trimmed wool bra top and shorts",
+   "furry": "none",
+   "work": "athletics",
+   "heritage": "nordic",
+   "skin": "ruddy fair",
+   "look": "a Nordic face: a strong straight nose, high broad cheekbones, wide pale blue eyes, a wide grin, flame-red hair in a long braid, ruddy fair skin with a spray of freckles",
+   "body_note": "ruddy freckled bare shoulders, arms and midriff",
+   "dress": "northern"
+  },
+  "name": "Nordic longship oar-swinger",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fur-trimmed red wool bra top, a bare toned midriff, short fitted wool shorts on a broad leather belt with a bronze buckle, fur-topped wool leg wraps, iron arm rings",
+  "gear": "a long longship oar with an iron-capped blade",
+  "colors": [
+   [
+    "rower red",
+    "#d35b50"
+   ],
+   [
+    "fur grey-white",
+    "#ddd6ca"
+   ],
+   [
+    "tar black",
+    "#24201c"
+   ]
+  ],
+  "persona": "",
+  "personality": "boisterous, brave, reckless; the first to leap from the prow",
+  "expression": "a roaring, delighted grin",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "bow": {
+  "_sheet": {
+   "skill": "Bow",
+   "class": "Ranged",
+   "body": "athletic",
+   "archetype_family": "stoic warrior",
+   "twist": "ski-huntress who tracks a quarry three days across the snowfields without a word and comes back with it over her skis",
+   "clothing_family": "skintight",
+   "clothing_subtype": "fitted hide hunting suit and furs",
+   "furry": "none",
+   "work": "survival",
+   "heritage": "nordic",
+   "skin": "pale",
+   "look": "a Nordic face: a long narrow nose, high broad cheekbones, a long jaw, narrowed pale grey eyes, platinum hair in a long plait under a fur headband, pale wind-pinked skin",
+   "body_note": "pale wind-pinked skin of the throat and bare upper arms",
+   "dress": "wolfkin"
+  },
+  "name": "Nordic ski-huntress",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Bow",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted sleeveless white-tanned hide hunting suit laced up the sides and hugging her figure, a short grey wolf-fur shoulder cape, bone-bead strings at her throat, fur-lined leg wraps, short birch skis strapped to her boots",
+  "gear": "a long elm longbow and a fur-lined quiver of arrows",
+  "colors": [
+   [
+    "tanned-hide white",
+    "#e8e0d0"
+   ],
+   [
+    "wolf fur grey",
+    "#7d8288"
+   ],
+   [
+    "birch bark",
+    "#c9b89a"
+   ]
+  ],
+  "persona": "",
+  "personality": "silent, patient, self-reliant; trusts tracks over talk",
+  "expression": "a calm, narrowed hunter's gaze",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crossbow": {
+  "_sheet": {
+   "skill": "Crossbow",
+   "class": "Ranged",
+   "body": "voluptuous",
+   "archetype_family": "dandere",
+   "twist": "too shy to speak at camp, so she pins notes to the mess table with crossbow bolts",
+   "clothing_family": "skintight",
+   "clothing_subtype": "sheepskin-lined jerkin and buckskin breeches",
+   "furry": "none",
+   "work": "crafting",
+   "heritage": "slavic",
+   "skin": "fair",
+   "look": "a Slavic face: a soft round face, broad cheekbones, a small upturned nose, large wide-set grey-blue eyes, ash-blond hair in a low braid, fair skin with rosy cheeks",
+   "body_note": "fair rosy skin of the bare arms and throat",
+   "dress": "northern"
+  },
+  "name": "Slavic note-pinning sniper",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Crossbow",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted sleeveless sheepskin-lined leather jerkin buttoned high to the collar, skin-tight buckskin breeches, long fingerless gloves, a slate-grey wool hood down on her back, felt-lined boots",
+  "gear": "a crossbow and a bolt case at her hip",
+  "colors": [
+   [
+    "buckskin tan",
+    "#bf9a62"
+   ],
+   [
+    "fleece cream",
+    "#efe4c4"
+   ],
+   [
+    "slate wool",
+    "#5a6470"
+   ]
+  ],
+  "persona": "",
+  "personality": "quiet, watchful, kind; says everything with a bolt or a note",
+  "expression": "a shy, startled look, cheeks pink",
+  "height_cm": 171,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "throwing": {
+  "_sheet": {
+   "skill": "Throwing",
+   "class": "Ranged",
+   "body": "voluptuous",
+   "archetype_family": "genki",
+   "twist": "show-off who juggles her throwing axes on the march and calls every throw before it lands",
+   "clothing_family": "revealing",
+   "clothing_subtype": "off-shoulder crop top and slit hide skirt",
+   "furry": "none",
+   "work": "artistry",
+   "heritage": "nordic",
+   "skin": "ruddy fair",
+   "look": "a Nordic face: a straight nose, high broad cheekbones, wide-set bright blue eyes, a big grin, copper-red hair in a high ponytail, ruddy fair skin with freckles",
+   "body_note": "ruddy freckled bare shoulders and midriff",
+   "dress": "wolfkin"
+  },
+  "name": "Nordic axe juggler",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Throwing",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "an orange off-shoulder wool crop top tied under her bust, a bare midriff, a teal waist sash, a bone-bead necklace, a low-slung brown hide skirt slit high on one side, fur-trimmed knee boots",
+  "gear": "a belt of throwing axes",
+  "colors": [
+   [
+    "orange",
+    "#f28c28"
+   ],
+   [
+    "teal",
+    "#1a7a7a"
+   ],
+   [
+    "brown hide",
+    "#6b4a32"
+   ]
+  ],
+  "persona": "",
+  "personality": "cheerful, cocky, tireless; turns every fight into a performance",
+  "expression": "a bright, cocky grin, one eye winking",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "firearm": {
+  "_sheet": {
+   "skill": "Firearm",
+   "class": "Ranged",
+   "body": "voluptuous",
+   "archetype_family": "onee-san",
+   "twist": "hussar colonel who empties both pistols before she draws her sabre and toasts every charge with the enemy's own wine",
+   "clothing_family": "military",
+   "clothing_subtype": "hussar zupan and wings",
+   "furry": "none",
+   "work": "leadership",
+   "heritage": "slavic",
+   "skin": "fair",
+   "look": "a Slavic face: wide high cheekbones, a soft straight nose, wide-set grey eyes under long lashes, full lips, ash-blond hair in a long braid over one shoulder, fair skin",
+   "body_note": "fair skin of the bare throat and the deep V of her coat",
+   "dress": "northern"
+  },
+  "name": "Slavic winged-hussar pistoleer",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Firearm",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted crimson hussar zupan coat with gold frogging, unbuttoned in a deep V over a white shirt, a leopard-pelt cape at one shoulder, a short backplate carrying two tall arcs of white feathers, a gold sash, fitted breeches, yellow riding boots",
+  "gear": "a pair of long wheel-lock cavalry pistols",
+  "colors": [
+   [
+    "hussar crimson",
+    "#9b111e"
+   ],
+   [
+    "feather white",
+    "#f6f6f4"
+   ],
+   [
+    "leopard amber",
+    "#c68b24"
+   ]
+  ],
+  "persona": "",
+  "personality": "warm, worldly, unhurried; teases the young officers and outrides them all",
+  "expression": "a warm, knowing half-smile",
+  "height_cm": 174,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-ranged": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Ranged",
+   "body": "voluptuous",
+   "archetype_family": "airhead",
+   "twist": "ice-fisher who reels in enemies with a hooked lure exactly like fish and apologises to them as they land",
+   "clothing_family": "skintight",
+   "clothing_subtype": "patterned knit wool dress",
+   "furry": "none",
+   "work": "cooking",
+   "heritage": "nordic",
+   "skin": "pale",
+   "look": "a Nordic face: a long straight nose, high broad cheekbones, round pale blue eyes, a dreamy smile, platinum hair in two thick braids under a knitted cap, pale skin with pink cheeks",
+   "body_note": "pale skin of the bare shoulders and thighs above the stockings",
+   "dress": "northern"
+  },
+  "name": "Nordic ice-fishing hook-caster",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight off-shoulder cream knit wool dress with a red-and-blue Nordic star pattern across the bust, ending at mid-thigh, thick knitted red thigh stockings, a knitted cap with a pompom, fur-lined boots",
+  "gear": "a long fishing rod and a heavy barbed lure on a line",
+  "colors": [
+   [
+    "knit cream",
+    "#f2ead6"
+   ],
+   [
+    "star red",
+    "#d50d2f"
+   ],
+   [
+    "fjord blue",
+    "#3b5f8a"
+   ]
+  ],
+  "persona": "",
+  "personality": "dreamy, cheerful, oblivious; chats to anything she has caught",
+  "expression": "a sweet, dreamy smile",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "fire-magic": {
+  "_sheet": {
+   "skill": "Fire",
+   "class": "Magic",
+   "body": "voluptuous",
+   "archetype_family": "ojou-sama",
+   "twist": "boyarina who claims a firebird feather in her kokoshnik and expects to be bowed to for it",
+   "clothing_family": "revealing",
+   "clothing_subtype": "low-cut sarafan and kokoshnik",
+   "furry": "none",
+   "work": "tailoring",
+   "heritage": "slavic",
+   "skin": "pale fair",
+   "look": "a Slavic face: wide high cheekbones, a soft short nose, large wide-set amber-flecked grey eyes, full red lips, flame-red hair loose to the hips, pale fair skin",
+   "body_note": "pale fair bare shoulders and cleavage, glowing in the firelight",
+   "dress": "northern"
+  },
+  "name": "Slavic firebird sorceress",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Fire",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a scarlet silk sarafan with gold flame embroidery, cut low and square over her bust, the skirt slit to the knee, a tall gold-and-pearl kokoshnik headdress with a long glowing feather, gold-embroidered sleeves gathered at the wrist, red heeled boots",
+  "gear": "a glowing firebird feather that throws fire",
+  "colors": [
+   [
+    "firebird scarlet",
+    "#e03a1e"
+   ],
+   [
+    "kokoshnik gold",
+    "#d4843a"
+   ],
+   [
+    "ember black",
+    "#2a1410"
+   ]
+  ],
+  "persona": "",
+  "personality": "proud, lavish, demanding; generous to anyone who flatters her",
+  "expression": "a proud, imperious smile",
+  "height_cm": 176,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
  "frost-magic": {
   "name": "Slavic frost countess",
   "race": "northerner",
@@ -55,6 +1076,1995 @@
   },
   "_kit": [
    "staff"
-  ]
+  ],
+  "_sheet": {
+   "skill": "Frost",
+   "class": "Magic",
+   "body": "voluptuous",
+   "archetype_family": "onee-san",
+   "twist": "Russian-lady frost countess in a gothic gown who scolds her squad for catching cold",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "gothic Victorian gown",
+   "furry": "none",
+   "work": "tailoring",
+   "heritage": "slavic",
+   "skin": "pale fair",
+   "look": "a Slavic face: wide high cheekbones, a soft straight nose, wide-set pale silver-grey eyes, full lips, long platinum hair in a heavy braided crown, pale fair skin",
+   "body_note": "pale fair skin of the throat and bare shoulders above the gown",
+   "dress": "western"
+  },
+  "_sample": "E-0354 sample spec (runs s1/s2, reviewed by the designer): keep its poses, bring its text in line with the final table row and the current rules (bulge, body_note, body hair, people opener)"
+ },
+ "lightning-magic": {
+  "_sheet": {
+   "skill": "Lightning",
+   "class": "Magic",
+   "body": "slender",
+   "archetype_family": "kuudere",
+   "twist": "storm-seeress who reads the next battle in the lightning and tells the captain only the parts he will like",
+   "clothing_family": "revealing",
+   "clothing_subtype": "flowing silver elven gown",
+   "furry": "none",
+   "work": "lore",
+   "heritage": "nordic",
+   "skin": "pale",
+   "look": "a Nordic face: a long straight nose, high broad cheekbones, a long jaw, pale grey storm-lit eyes, ash-platinum hair falling straight to the hips, pale skin",
+   "body_note": "pale bare shoulders and arms crackling with static",
+   "dress": "elven"
+  },
+  "name": "Nordic storm-seeress",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Lightning",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a flowing sheer silver-grey elven gown with a deep neckline over a fitted opaque bodice, bare shoulders, long split sleeves trailing like cloud, a slim silver leaf-chain girdle, barefoot",
+  "gear": "a twisted silver staff that calls down forked lightning",
+  "colors": [
+   [
+    "storm silver",
+    "#c0c8d4"
+   ],
+   [
+    "thundercloud",
+    "#3a4250"
+   ],
+   [
+    "lightning violet",
+    "#8a4fbf"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, calm, cryptic; speaks rarely and is usually right",
+  "expression": "a calm, unblinking stare, hair lifting with static",
+  "height_cm": 178,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "dark-magic": {
+  "_sheet": {
+   "skill": "Dark",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "yandere",
+   "twist": "drowned-bride rusalka witch who fell for the company's captain and drowns anyone who looks at him twice",
+   "clothing_family": "revealing",
+   "clothing_subtype": "clinging wet shift",
+   "furry": "none",
+   "work": "nature",
+   "heritage": "slavic",
+   "skin": "pale",
+   "look": "a Slavic face: wide high cheekbones, a soft small nose, huge pale green eyes, pale lips, very long loose copper-red hair beaded with water and river weed, pale skin",
+   "body_note": "pale wet bare shoulders and arms",
+   "dress": "northern"
+  },
+  "name": "Slavic rusalka witch",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Dark",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long white linen shift with red embroidered cuffs, clinging wet to her figure over a fitted opaque bodice, slipping off both shoulders, a crown of river flowers, barefoot",
+  "gear": "a black-water orb trailing pond weed",
+  "colors": [
+   [
+    "drowned white",
+    "#e4eee8"
+   ],
+   [
+    "riverweed green",
+    "#4a7a5a"
+   ],
+   [
+    "embroidery red",
+    "#a3202e"
+   ]
+  ],
+  "persona": "",
+  "personality": "sweet, clinging, possessive; sings softly while she does terrible things",
+  "expression": "a sweet, adoring smile with too-wide eyes",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "elemental-magic": {
+  "_sheet": {
+   "skill": "Elemental",
+   "class": "Magic",
+   "body": "slender",
+   "archetype_family": "mysterious",
+   "twist": "sorceress from the edge of the world who pulls fire, ice, wind and stone out of the northern lights and never tells where she learned it",
+   "clothing_family": "skintight",
+   "clothing_subtype": "aurora-dyed bodysuit and fur collar",
+   "furry": "none",
+   "work": "lore",
+   "heritage": "nordic",
+   "skin": "pale",
+   "look": "a Nordic face: a long straight nose, high broad cheekbones, a narrow chin, pale green eyes, ice-blond hair cut in a sleek long fall, pale freckled skin",
+   "body_note": "pale freckled skin of the throat, arms and bare back",
+   "dress": "northern"
+  },
+  "name": "Nordic aurora sorceress",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Elemental",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight open-backed bodysuit dyed in shifting aurora green and violet bands, a white fur collar, long fitted gloves, white fur-topped boots",
+  "gear": "four small lights of fire, ice, wind and stone circling her raised hand",
+  "colors": [
+   [
+    "aurora green",
+    "#30c090"
+   ],
+   [
+    "aurora violet",
+    "#6a3799"
+   ],
+   [
+    "snowfield",
+    "#eef2f6"
+   ]
+  ],
+  "persona": "",
+  "personality": "remote, gentle, otherworldly; stares at the sky between battles",
+  "expression": "a dreamy, faraway half-smile",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "blood-magic": {
+  "_sheet": {
+   "skill": "Blood",
+   "class": "Magic",
+   "body": "curvy",
+   "archetype_family": "strict disciplinarian",
+   "twist": "blood-ice witch who keeps a ledger of every drop she spends and makes the company pay it back in drill",
+   "clothing_family": "armored",
+   "clothing_subtype": "orcish iron war-harness",
+   "furry": "none",
+   "work": "leadership",
+   "heritage": "nordic",
+   "skin": "pale",
+   "look": "a Nordic face: a long hard straight nose, high broad cheekbones, a stern mouth, pale ice-blue eyes, platinum hair shaved at one side and braided on the other, pale skin with a red rune-scar on one cheek",
+   "body_note": "pale bare arms and midriff crossed by thin red scars",
+   "dress": "orcish"
+  },
+  "name": "Nordic blood-ice witch",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Blood",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a heavy orcish iron breastplate cut short over a bare midriff, studded iron pauldrons hung with tusk trophies, a black leather war skirt with iron plates, iron vambraces, fur-topped iron-shod boots",
+  "gear": "a curved bone knife and her own blood freezing into red ice spikes",
+  "colors": [
+   [
+    "war iron",
+    "#3a3c40"
+   ],
+   [
+    "blood red",
+    "#9e1a20"
+   ],
+   [
+    "frost blue",
+    "#a9d4ec"
+   ]
+  ],
+  "persona": "",
+  "personality": "stern, exacting, cold-tempered; demands as much as she gives",
+  "expression": "a stern, cold frown",
+  "height_cm": 177,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-magic": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Magic",
+   "body": "voluptuous",
+   "archetype_family": "trickster",
+   "twist": "toy-maker witch whose nesting dolls open to release a smaller, nastier spell each, and she always keeps the last one",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "fitted painted folk dress",
+   "furry": "none",
+   "work": "crafting",
+   "heritage": "slavic",
+   "skin": "ruddy fair",
+   "look": "a Slavic face: a round soft face, broad cheekbones, a small upturned nose, big bright blue eyes, rosy cheeks, copper hair in two plaits under a red headscarf, ruddy fair skin",
+   "body_note": "ruddy fair bare forearms and rosy cheeks",
+   "dress": "northern"
+  },
+  "name": "Slavic matryoshka witch",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted red folk dress painted with gold and black flowers like a nesting doll, a laced bodice snug to her bust and waist, short puffed sleeves, a black embroidered apron, a red headscarf tied at the nape, red boots",
+  "gear": "a set of painted nesting dolls that split open to loose spells",
+  "colors": [
+   [
+    "deep doll red",
+    "#740c0c"
+   ],
+   [
+    "painted gold",
+    "#e5a51f"
+   ],
+   [
+    "lacquer black",
+    "#1a1616"
+   ]
+  ],
+  "persona": "",
+  "personality": "merry, sly, impish; loves a surprise, especially other people's",
+  "expression": "a sly, rosy-cheeked grin",
+  "height_cm": 169,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "fae": {
+  "_sheet": {
+   "skill": "Fae",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "sweetheart",
+   "twist": "farm milkmaid who was kissed by a huldra in the birch wood and came home wearing her glamour and her gown, and still thanks the woods every morning",
+   "clothing_family": "revealing",
+   "clothing_subtype": "silver-leaf halter and sheer elven skirt",
+   "furry": "none",
+   "work": "animal-handling",
+   "heritage": "nordic",
+   "skin": "fair",
+   "look": "a Nordic face: a straight nose, high broad cheekbones, a soft dimpled chin, wide sky-blue eyes, long wheat-pale strawberry-blond hair loose with meadow flowers, fair skin with soft freckles",
+   "body_note": "fair freckled bare shoulders, midriff and one thigh",
+   "dress": "elven"
+  },
+  "name": "Nordic huldra-kissed milkmaid",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Fae",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "an elven halter of overlapping silver birch leaves, a bare midriff, a long sheer moss-green elven skirt slit to the thigh on a silver leaf girdle, a crown of meadow flowers, barefoot",
+  "gear": "a milking pail, a birch switch and a shimmer of fae glamour of falling birch leaves",
+  "colors": [
+   [
+    "birch moss",
+    "#6f8a3a"
+   ],
+   [
+    "meadow butter",
+    "#f3e3a0"
+   ],
+   [
+    "huldra silver",
+    "#c8ccd2"
+   ]
+  ],
+  "persona": "",
+  "personality": "sweet, open-hearted, a little dreamy; kind to every creature",
+  "expression": "a soft, warm, open smile",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "holy": {
+  "_sheet": {
+   "skill": "Holy",
+   "class": "Spirit",
+   "body": "athletic",
+   "archetype_family": "earnest hard worker",
+   "twist": "midnight-sun paladin who stands the night watch through the white summer nights and is still first at morning drill",
+   "clothing_family": "armored",
+   "clothing_subtype": "white-enamelled mail and plate",
+   "furry": "none",
+   "work": "smithing",
+   "heritage": "nordic",
+   "skin": "ruddy fair",
+   "look": "a Nordic face: a long straight nose, high broad cheekbones, a strong square chin, clear blue eyes, golden-copper hair in a thick braid, ruddy fair skin with sun-freckles",
+   "body_note": "ruddy freckled bare upper arms and cheeks",
+   "dress": "northern"
+  },
+  "name": "Nordic midnight-sun paladin",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Holy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a white-enamelled steel breastplate over a long sleeveless mail shirt, a gold sun disc on the chest, a pale gold surcoat split at the front, white wool leggings, steel greaves, bare upper arms with steel vambraces, no helmet",
+  "gear": "a sun-disc mace blazing with radiant light and a small round shield",
+  "colors": [
+   [
+    "sun gold",
+    "#f4ca4c"
+   ],
+   [
+    "white enamel",
+    "#eceae2"
+   ],
+   [
+    "midnight blue",
+    "#1b2747"
+   ]
+  ],
+  "persona": "",
+  "personality": "earnest, steady, tireless; does every chore herself before she asks anyone",
+  "expression": "an earnest, determined smile",
+  "height_cm": 177,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "spirit-nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "holy saint",
+   "twist": "tundra shaman who fasts a week to hear the fox spirit, then eats the whole company's rations",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "fitted fur-trimmed hide dress",
+   "furry": "none",
+   "work": "nature",
+   "heritage": "slavic",
+   "skin": "pale",
+   "look": "a Slavic face: wide flat cheekbones, a small soft nose, narrow pale grey eyes, a calm mouth, long ash-white hair in many fine braids with bone beads, pale skin with blue dot tattoos on the chin",
+   "body_note": "pale bare forearms and throat with blue dot tattoos",
+   "dress": "wolfkin"
+  },
+  "name": "Slavic arctic-fox shaman",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted laced white doeskin dress fringed at the hem and hugging her figure, the sleeves pushed up, bone-bead necklaces, a white arctic-fox fur collar, painted spiral marks on her forearms, soft fringed boots",
+  "gear": "a staff hung with bones and a glowing white arctic-fox spirit bounding beside her",
+  "colors": [
+   [
+    "doeskin white",
+    "#e8e2d4"
+   ],
+   [
+    "spirit blue",
+    "#6ab0e0"
+   ],
+   [
+    "bone",
+    "#d6c8a8"
+   ]
+  ],
+  "persona": "",
+  "personality": "serene, ascetic, startlingly greedy after a fast; gentle with everyone",
+  "expression": "a serene, faraway look",
+  "height_cm": 171,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "faith": {
+  "_sheet": {
+   "skill": "Faith",
+   "class": "Spirit",
+   "body": "voluptuous",
+   "archetype_family": "gruff grump",
+   "twist": "hearth-vow keeper who grumbles at every recruit and keeps a coal banked in her hearth-pan for each one until they come home",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "plain wool sarafan and apron",
+   "furry": "none",
+   "work": "doctor",
+   "heritage": "slavic",
+   "skin": "ruddy fair",
+   "look": "a Slavic face: broad cheekbones, a short broad nose, deep-set grey eyes under heavy brows, a stern mouth, copper hair in a coiled braid, ruddy fair skin",
+   "body_note": "ruddy fair bare forearms and the scooped neckline",
+   "dress": "northern"
+  },
+  "name": "Slavic hearth-vow keeper",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Faith",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a plain dark-red wool sarafan over a white linen shirt with a scooped neckline, the sleeves pushed past the elbow, a long white linen apron, a plain blue headscarf tied at the nape, felt boots",
+  "gear": "a covered brass hearth-pan of glowing coals and a string of carved wooden vow-tokens",
+  "colors": [
+   [
+    "hearth red",
+    "#5e1c18"
+   ],
+   [
+    "linen white",
+    "#ece6d8"
+   ],
+   [
+    "scarf blue",
+    "#3a5a8a"
+   ]
+  ],
+  "persona": "",
+  "personality": "gruff, scolding, devoted; love in the shape of complaints",
+  "expression": "a gruff scowl, softening at the eyes",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "draconic": {
+  "_sheet": {
+   "skill": "Draconic",
+   "class": "Spirit",
+   "body": "curvy",
+   "archetype_family": "chuunibyou",
+   "twist": "cuirassier officer who swears a red dragon lives in her sword and talks back to it in battle",
+   "clothing_family": "military",
+   "clothing_subtype": "cuirassier tunic and cuirass",
+   "furry": "none",
+   "work": "smithing",
+   "heritage": "slavic",
+   "skin": "fair",
+   "look": "a Slavic face: wide high cheekbones, a soft straight nose, wide-set bright green eyes, a proud mouth, flame-red hair in a high ponytail, fair skin",
+   "body_note": "fair skin of the throat above the high emerald collar",
+   "dress": "northern"
+  },
+  "name": "Slavic dragon-sabre cuirassier",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Draconic",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short fitted white cuirassier's tunic with a high emerald collar, a blackened-steel cuirass edged in emerald buckled over it and shaped to her bust, white buckskin breeches, tall black jackboots, a black sword belt",
+  "gear": "a cavalry sabre wreathed by a coiling red dragon spirit of flame",
+  "colors": [
+   [
+    "tunic white",
+    "#f2f0ea"
+   ],
+   [
+    "cuirass black",
+    "#2a2d31"
+   ],
+   [
+    "collar emerald",
+    "#11845b"
+   ]
+  ],
+  "persona": "",
+  "personality": "dramatic, grandiose, fearless; gives speeches to her sabre",
+  "expression": "a dramatic, fierce grin",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-companion": {
+  "_sheet": {
+   "skill": "Animal companion",
+   "class": "Spirit",
+   "body": "voluptuous",
+   "archetype_family": "ojou-sama",
+   "twist": "Russian-lady countess who hunts with a pair of borzois and expects the company to applaud each catch",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open fur-trimmed greatcoat over a low-cut gown",
+   "furry": "none",
+   "work": "animal-handling",
+   "heritage": "slavic",
+   "skin": "pale fair",
+   "look": "a Slavic face: wide high cheekbones, a long soft nose, heavy-lidded grey eyes, full lips, platinum hair pinned up under a white fur hat, pale fair skin",
+   "body_note": "pale fair skin of the throat and deep neckline",
+   "dress": "northern"
+  },
+  "name": "Slavic borzoi countess",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Animal companion",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long fitted ivory greatcoat with a white fur collar and cuffs, worn open over a low-cut sky-blue silk gown, a white fur hat, long white gloves, heeled white riding boots",
+  "gear": "a tall silky white-and-cream borzoi hound at her side",
+  "colors": [
+   [
+    "greatcoat ivory",
+    "#f7f4ed"
+   ],
+   [
+    "gown sky",
+    "#8ab4d8"
+   ],
+   [
+    "borzoi cream",
+    "#ebe3d2"
+   ]
+  ],
+  "persona": "",
+  "personality": "grand, cool, indulgent; treats her hounds better than her suitors",
+  "expression": "a cool, satisfied smile",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "unorthodox-spirit": {
+  "_sheet": {
+   "skill": "Unorthodox",
+   "class": "Spirit",
+   "body": "slender",
+   "archetype_family": "tsundere",
+   "twist": "village witch who burns straw effigies to send the winter spirits against the enemy, and says she only does it because the captain would ruin it",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "embroidered bra top and straw-fringed skirt",
+   "furry": "none",
+   "work": "crafting",
+   "heritage": "slavic",
+   "skin": "fair",
+   "look": "a Slavic face: wide cheekbones, a small upturned nose, narrow pale green eyes, a stubborn mouth, ash-blond hair in two braids with red ribbons, fair skin",
+   "body_note": "fair bare midriff, shoulders and thighs",
+   "dress": "northern"
+  },
+  "name": "Slavic straw-effigy witch",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Unorthodox",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a red-embroidered white linen bra top, a bare midriff, a short straw-fringed skirt over red wool shorts, red ribbons in her braids and at her wrists, birch-bark sandals laced to the knee",
+  "gear": "a burning straw effigy on a pole that sheds small pale winter spirits",
+  "colors": [
+   [
+    "straw gold",
+    "#d8b860"
+   ],
+   [
+    "ribbon red",
+    "#ee1236"
+   ],
+   [
+    "linen white",
+    "#f2ede4"
+   ]
+  ],
+  "persona": "",
+  "personality": "prickly, proud, secretly soft; complains while helping",
+  "expression": "an irritated, flushed glare",
+  "height_cm": 169,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "sweetheart",
+   "twist": "sweet bog-witch who forgives everyone, except poachers, whom she feeds to the bog",
+   "clothing_family": "non-revealing, plain",
+   "clothing_subtype": "loose linen forest robe",
+   "furry": "none",
+   "work": "nature",
+   "heritage": "slavic",
+   "skin": "fair",
+   "look": "a Slavic face: a round soft face, wide cheekbones, a small upturned nose, warm grey-green eyes, a gentle mouth, long ash-blond hair loose with ivy, fair skin with freckles",
+   "body_note": "fair freckled bare shoulders and forearms",
+   "dress": "northern"
+  },
+  "name": "Slavic bog-witch herbalist",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Nature",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a loose moss-green linen robe with a wide neckline off the shoulders, a living ivy vine girdling it at the waist, sleeves pushed up, the robe falling to her ankles, birch-bark sandals",
+  "gear": "a long willow staff hung with a little bog-lantern and a basket of mushrooms",
+  "colors": [
+   [
+    "moss green",
+    "#4a5625"
+   ],
+   [
+    "ivy green",
+    "#3a7a3a"
+   ],
+   [
+    "birch cream",
+    "#efe4c4"
+   ]
+  ],
+  "persona": "",
+  "personality": "gentle, generous, serene; a sudden cold streak for anyone who harms the forest",
+  "expression": "a sweet, gentle smile",
+  "height_cm": 168,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "nature",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "athletics": {
+  "_sheet": {
+   "skill": "Athletics",
+   "class": "Work",
+   "body": "athletic",
+   "archetype_family": "hot-blooded",
+   "twist": "ice-swimmer who bought a beach sarong off a southern trader and wears it to the frozen fjord every morning, daring the company to follow",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "beach bandeau and sarong",
+   "furry": "none",
+   "work": "athletics",
+   "heritage": "nordic",
+   "skin": "ruddy fair",
+   "look": "a Nordic face: a straight nose, high broad cheekbones, a strong chin, bright blue eyes, a fearless grin, wet copper-gold hair slicked back, ruddy fair skin pink from the cold",
+   "body_note": "ruddy fair bare shoulders, midriff and long legs pink from the cold water",
+   "dress": "southern"
+  },
+  "name": "Nordic fjord ice-swimmer",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Athletics",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a bright sunflower-yellow bandeau top, a bare toned midriff, a short orange-print southern sarong knotted at the hip, a white fur wrap round her shoulders, bare feet",
+  "gear": "a wooden ice-pick on a cord and a towel of white fur",
+  "colors": [
+   [
+    "sunflower",
+    "#f2c230"
+   ],
+   [
+    "sarong orange",
+    "#e8782a"
+   ],
+   [
+    "fjord ice",
+    "#b8d8ec"
+   ]
+  ],
+  "persona": "",
+  "personality": "loud, hardy, competitive; laughs at the cold and anyone who fears it",
+  "expression": "a fierce, laughing grin, breath steaming",
+  "height_cm": 177,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "athletics",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "mining": {
+  "_sheet": {
+   "skill": "Mining",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "earnest hard worker",
+   "twist": "salt-mine forewoman who tallies every cart aloud and won't stop for lunch until she beats yesterday's count",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "guild work tunic and lamp cap",
+   "furry": "none",
+   "work": "mining",
+   "heritage": "slavic",
+   "skin": "ruddy fair",
+   "look": "a Slavic face: wide high cheekbones, a broad short nose, wide-set grey eyes, a firm mouth, copper-blond hair in a thick braid tucked into her cap, ruddy fair skin with salt dust on the cheeks",
+   "body_note": "ruddy fair forearms bare to the elbow",
+   "dress": "northern"
+  },
+  "name": "Slavic salt-mine forewoman",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Mining",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short-sleeved rust-orange canvas guild work tunic buttoned up the front and belted tight with a broad brown leather belt, snug canvas breeches, a brass guild badge on the chest, a leather miner's cap with a brass lamp, heavy brown boots",
+  "gear": "a heavy pickaxe and a tally board on a cord",
+  "colors": [
+   [
+    "rust orange",
+    "#9a4818"
+   ],
+   [
+    "salt white",
+    "#ece8de"
+   ],
+   [
+    "guild brass",
+    "#a8883a"
+   ]
+  ],
+  "persona": "",
+  "personality": "tireless, cheerful, exacting; proud of honest work",
+  "expression": "a determined, sweaty grin",
+  "height_cm": 171,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "mining",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "cooking": {
+  "_sheet": {
+   "skill": "Cooking",
+   "class": "Work",
+   "body": "thick",
+   "archetype_family": "gentle giant",
+   "twist": "longhouse cook who has fed three warbands through three winters and will not let anyone leave her table hungry or cold",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "fitted wool kirtle and apron",
+   "furry": "none",
+   "work": "cooking",
+   "heritage": "nordic",
+   "skin": "ruddy fair",
+   "look": "a Nordic face: a straight nose, round high cheekbones, a double chin, kind pale blue eyes, a wide smile, strawberry-blond hair in two thick braids, ruddy fair skin",
+   "body_note": "ruddy fair bare forearms and full shoulders",
+   "dress": "northern"
+  },
+  "name": "Nordic longhouse cook",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Cooking",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted cornflower-blue wool kirtle laced at the bust and snug over her full figure, short sleeves, a long cream linen apron, a tablet-woven belt with a bunch of iron keys, leather turnshoes",
+  "gear": "a big iron stew pot and a long wooden ladle",
+  "colors": [
+   [
+    "kirtle cornflower",
+    "#6488d8"
+   ],
+   [
+    "apron cream",
+    "#f2ead6"
+   ],
+   [
+    "hearth amber",
+    "#c47a2a"
+   ]
+  ],
+  "persona": "",
+  "personality": "warm, big-hearted, unhurried; scolds gently and feeds everyone twice",
+  "expression": "a broad, warm smile",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "cooking",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "crafting": {
+  "_sheet": {
+   "skill": "Crafting",
+   "class": "Work",
+   "body": "athletic",
+   "archetype_family": "tough survivor",
+   "twist": "shipwright who survived two wrecks in ships she did not build, and swears the next will be one of hers or none",
+   "clothing_family": "skintight",
+   "clothing_subtype": "fitted sleeveless leather work suit",
+   "furry": "none",
+   "work": "crafting",
+   "heritage": "nordic",
+   "skin": "pale",
+   "look": "a Nordic face: a long straight nose, high broad cheekbones, a square jaw, narrow pale grey eyes, ash-blond hair cropped short at the nape, pale weathered skin with freckles",
+   "body_note": "pale freckled bare arms and shoulders",
+   "dress": "northern"
+  },
+  "name": "Nordic longship shipwright",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Crafting",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted sleeveless tar-brown leather work suit laced up the front and hugging her figure, a wide tool belt, wool leg wraps, leather work gloves, a knitted grey cap",
+  "gear": "a bearded shipwright's axe and an auger",
+  "colors": [
+   [
+    "tar brown",
+    "#4a3220"
+   ],
+   [
+    "oak gold",
+    "#c8a050"
+   ],
+   [
+    "sea grey",
+    "#6a7a86"
+   ]
+  ],
+  "persona": "",
+  "personality": "tough, blunt, practical; trusts timber over people",
+  "expression": "a hard, squinting look along a plank",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "crafting",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "tailoring": {
+  "_sheet": {
+   "skill": "Tailoring",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "kuudere",
+   "twist": "ice-cold embroideress who trades her work with southern silk caravans, wears their patterns, and has never once smiled at a customer",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open silk coat-robe over a bra top",
+   "furry": "none",
+   "work": "tailoring",
+   "heritage": "slavic",
+   "skin": "pale fair",
+   "look": "a Slavic face: wide high cheekbones, a soft straight nose, long-lashed pale grey eyes, a cool mouth, platinum hair in a sleek plait to the hip, pale fair skin",
+   "body_note": "pale fair bare midriff and shoulders",
+   "dress": "catfolk"
+  },
+  "name": "Slavic silk embroideress",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Tailoring",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a long open patterned ice-blue silk coat-robe with bell-hung tassels at the hem, over a silver-embroidered bra top and a bare midriff, slim patterned silk trousers, silver slippers",
+  "gear": "a silver needle case, a hoop of half-finished embroidery and shears",
+  "colors": [
+   [
+    "ice-blue silk",
+    "#9ad0e8"
+   ],
+   [
+    "thread silver",
+    "#c8ccd4"
+   ],
+   [
+    "caravan plum",
+    "#6a2a5a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cool, exacting, wordless; her needle speaks for her",
+  "expression": "a cool, unimpressed look",
+  "height_cm": 174,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "tailoring",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "survival": {
+  "_sheet": {
+   "skill": "Survival",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "mysterious",
+   "twist": "forest trapper nobody saw arrive, who already knows every recruit's name",
+   "clothing_family": "uniform, plain",
+   "clothing_subtype": "warden's tunic",
+   "furry": "none",
+   "work": "survival",
+   "heritage": "nordic",
+   "skin": "pale",
+   "look": "a Nordic face: a long straight nose, high broad cheekbones, a narrow chin, watchful green eyes, ash-blond hair in a single braid under her hood, pale skin with freckles",
+   "body_note": "pale freckled skin of the throat and bare forearms",
+   "dress": "northern"
+  },
+  "name": "Nordic forest trapper",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Survival",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a grey-and-brown warden's tunic belted at the waist with a broad leather belt, a pale fur-lined collar, the hood down, the sleeves pushed up, fitted brown leather breeches, tall brown boots",
+  "gear": "a long hunting spear, a hunting knife and a coil of snare wire",
+  "colors": [
+   [
+    "warden grey",
+    "#6e6a64"
+   ],
+   [
+    "earth brown",
+    "#5a4030"
+   ],
+   [
+    "pale fur",
+    "#e4dccc"
+   ]
+  ],
+  "persona": "",
+  "personality": "quiet, observant, uncanny; appears and vanishes",
+  "expression": "a faint, knowing smile",
+  "height_cm": 173,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "survival",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "artistry": {
+  "_sheet": {
+   "skill": "Artistry",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "idol / diva",
+   "twist": "prima ballerina of a court theatre who tours with the company because she says no stage at home is big enough",
+   "clothing_family": "skintight",
+   "clothing_subtype": "ballet bodice and tutu",
+   "furry": "none",
+   "work": "artistry",
+   "heritage": "slavic",
+   "skin": "pale fair",
+   "look": "a Slavic face: wide high cheekbones, a fine small nose, large cool grey eyes, a proud mouth, platinum hair in a tight high bun, pale fair skin",
+   "body_note": "pale fair bare shoulders, arms and long legs",
+   "dress": "western"
+  },
+  "name": "Slavic prima ballerina",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Artistry",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight strapless white satin ballet bodice with silver embroidery, a short stiff white tulle tutu, sheer white tights, satin pointe shoes laced to the ankle, a silver feather in her hair",
+  "gear": "a silver hand fan and satin pointe shoes",
+  "colors": [
+   [
+    "swan white",
+    "#f6f6f2"
+   ],
+   [
+    "ballet silver",
+    "#dadde3"
+   ],
+   [
+    "swan black",
+    "#18181c"
+   ]
+  ],
+  "persona": "",
+  "personality": "proud, disciplined, imperious; demands perfection from herself first",
+  "expression": "a cool, poised stage look",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "artistry",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "negotiation": {
+  "_sheet": {
+   "skill": "Negotiation",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "smug tease",
+   "twist": "amber merchant who carries the northern amber south and comes back dressed like a desert queen, and lets everyone think she is one",
+   "clothing_family": "revealing",
+   "clothing_subtype": "open sheer kaftan over a silk bodice",
+   "furry": "none",
+   "work": "negotiation",
+   "heritage": "nordic",
+   "skin": "fair",
+   "look": "a Nordic face: a long straight nose, high broad cheekbones, a sly mouth, heavy-lidded pale green eyes, strawberry-blond hair in loose waves with amber beads, fair skin",
+   "body_note": "fair skin of the deep open neckline and the bare forearms",
+   "dress": "southern"
+  },
+  "name": "Nordic amber merchant",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Negotiation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sheer saffron desert kaftan with wide sleeves, open down the front to the navel over a fitted amber silk bodice, belted low with an amber-beaded girdle, gold armlets, soft leather slippers",
+  "gear": "a brass merchant's scale and a pouch of raw amber",
+  "colors": [
+   [
+    "amber",
+    "#e09b1a"
+   ],
+   [
+    "robe saffron",
+    "#f4c060"
+   ],
+   [
+    "ink plum",
+    "#4a1a3a"
+   ]
+  ],
+  "persona": "",
+  "personality": "smug, flirty, quick; always wins the haggle and always lets you know it",
+  "expression": "a smug, sidelong smile",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "negotiation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "leadership": {
+  "_sheet": {
+   "skill": "Leadership",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "strict disciplinarian",
+   "twist": "strict quartermaster-general who runs the company by the book, and wrote the book herself, in three volumes",
+   "clothing_family": "military",
+   "clothing_subtype": "fitted officer's greatcoat",
+   "furry": "none",
+   "work": "leadership",
+   "heritage": "nordic",
+   "skin": "pale",
+   "look": "a Nordic face: a long narrow nose, high broad cheekbones, a firm narrow mouth, sharp ice-blue eyes, platinum hair in a short sleek cut, pale skin",
+   "body_note": "pale skin of the throat and wrists above the gloves",
+   "dress": "northern"
+  },
+  "name": "Nordic quartermaster-general",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Leadership",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted charcoal-grey officer's greatcoat with scarlet facings and a high collar, buttoned to the throat and tailored to the waist, silver aiguillettes, a silver gorget, white breeches, black riding boots, a ledger case on a strap",
+  "gear": "a slim officer's baton and a sabre at her hip",
+  "colors": [
+   [
+    "charcoal grey",
+    "#2e3036"
+   ],
+   [
+    "facing scarlet",
+    "#dd2a34"
+   ],
+   [
+    "aiguillette silver",
+    "#c0c4cc"
+   ]
+  ],
+  "persona": "",
+  "personality": "exacting, orderly, unbending; rarely raises her voice and never needs to",
+  "expression": "a stern, unblinking stare",
+  "height_cm": 175,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "leadership",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "intimidation": {
+  "_sheet": {
+   "skill": "Intimidation",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "sadist",
+   "twist": "bandit ataman who makes every captured merchant dance for his freedom and keeps time with her whip",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "open bearskin vest and sharovary",
+   "furry": "none",
+   "work": "intimidation",
+   "heritage": "slavic",
+   "skin": "ruddy fair",
+   "look": "a Slavic face: wide high cheekbones, a broken short nose, narrow grey eyes, a cruel smile, flame-red hair in a long scalp-lock braid, ruddy fair skin with a scar through one brow",
+   "body_note": "ruddy fair bare midriff, arms and throat",
+   "dress": "northern"
+  },
+  "name": "Slavic bandit ataman",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Intimidation",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a sleeveless brown bearskin vest open to the sternum over a red silk breast-wrap, a bare midriff, wide red sharovary trousers tucked into tall black boots, a tawny wolf tail hanging from her belt, iron arm bands",
+  "gear": "a heavy iron-weighted riding whip and a curved knife",
+  "colors": [
+   [
+    "ataman red",
+    "#b3202a"
+   ],
+   [
+    "bearskin brown",
+    "#4a2a18"
+   ],
+   [
+    "wolf-tail tawny",
+    "#b08a5a"
+   ]
+  ],
+  "persona": "",
+  "personality": "cruel, cheerful, theatrical; likes fear better than gold",
+  "expression": "a wide, cruel grin",
+  "height_cm": 174,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "intimidation",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "lore": {
+  "_sheet": {
+   "skill": "Lore",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "dandere",
+   "twist": "saga-keeper who reads the old-empire tablets nobody else can and only speaks of them in a whisper",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "old-empire ritual coat-dress",
+   "furry": "none",
+   "work": "lore",
+   "heritage": "nordic",
+   "skin": "pale",
+   "look": "a Nordic face: a long straight nose, high broad cheekbones, a soft chin, deep-set pale blue eyes, long ice-blond hair in a single plait, pale skin",
+   "body_note": "pale skin of the throat and bare forearms",
+   "dress": "dragonkin"
+  },
+  "name": "Nordic saga-keeper",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Lore",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted bronze-coloured coat-dress worked with scale motifs, buttoned close to her figure, a gold ritual collar, the sleeves pushed up, a gold-chased girdle with scroll cases, soft boots",
+  "gear": "an old-empire bronze tablet and a rune knife for carving",
+  "colors": [
+   [
+    "scale bronze",
+    "#8c6a2e"
+   ],
+   [
+    "ritual gold",
+    "#d8b04a"
+   ],
+   [
+    "tablet green",
+    "#3a6a5a"
+   ]
+  ],
+  "persona": "",
+  "personality": "shy, quiet, deeply learned; comes alive talking of old kingdoms",
+  "expression": "a shy, soft smile",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "lore",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "smithing": {
+  "_sheet": {
+   "skill": "Smithing",
+   "class": "Work",
+   "body": "voluptuous",
+   "archetype_family": "genki",
+   "twist": "cheerful smith who copies dragon-hoard patterns onto her armour and hugs every merc who brings a blade back notched",
+   "clothing_family": "revealing",
+   "clothing_subtype": "bronze-scaled apron over a bandeau",
+   "furry": "none",
+   "work": "smithing",
+   "heritage": "nordic",
+   "skin": "ruddy fair",
+   "look": "a Nordic face: a straight nose, high broad cheekbones, a round chin, bright blue eyes, a sunny grin, copper hair in a high braided knot, ruddy fair skin with soot and freckles",
+   "body_note": "ruddy freckled bare shoulders, arms and cleavage",
+   "dress": "dragonkin"
+  },
+  "name": "Nordic hoard-smith",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Smithing",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a heavy bronze-scaled leather apron over a short red linen bandeau, bare shoulders and arms, gold arm rings, fitted brown work trousers, thick leather gloves, heavy boots",
+  "gear": "a smithing hammer and tongs",
+  "colors": [
+   [
+    "forge bronze",
+    "#b87a37"
+   ],
+   [
+    "bandeau red",
+    "#c8323a"
+   ],
+   [
+    "ember gold",
+    "#f0b040"
+   ]
+  ],
+  "persona": "",
+  "personality": "cheerful, warm, tearful when a blade is lost; hugs first",
+  "expression": "a beaming, soot-smudged smile",
+  "height_cm": 172,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "smithing",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "roguery": {
+  "_sheet": {
+   "skill": "Roguery",
+   "class": "Work",
+   "body": "slender",
+   "archetype_family": "femme fatale",
+   "twist": "burglar who learned her trade from an eastern shadow school and steals only from men who boast of their locks",
+   "clothing_family": "skintight",
+   "clothing_subtype": "crossed silk wrap top and haori",
+   "furry": "none",
+   "work": "roguery",
+   "heritage": "slavic",
+   "skin": "pale",
+   "look": "a Slavic face: wide high cheekbones, a small straight nose, half-lidded cat-green eyes, a red smiling mouth, ash-blond hair in a sleek low braid, pale skin",
+   "body_note": "pale skin of the low crossed neckline and throat",
+   "dress": "eastern"
+  },
+  "name": "Slavic shadow-silk burglar",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Roguery",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a skin-tight midnight-blue silk wrap top crossed low over her bust and bound with black cords, skin-tight black silk trousers wrapped at the calves, a short open cornflower-blue haori, black tabi boots, a black hood down on her shoulders",
+  "gear": "a roll of lockpicks and a hooked grapple on a cord",
+  "colors": [
+   [
+    "shadow midnight",
+    "#121a38"
+   ],
+   [
+    "cord black",
+    "#141416"
+   ],
+   [
+    "haori cornflower",
+    "#6488d8"
+   ]
+  ],
+  "persona": "",
+  "personality": "seductive, cool, exact; never in a hurry",
+  "expression": "a slow, cool smile",
+  "height_cm": 171,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "roguery",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "animal-handling": {
+  "_sheet": {
+   "skill": "Animal Handling",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "lazy / laid-back",
+   "twist": "reindeer herder who sleeps in the snow beside the herd and is the warmest person in camp",
+   "clothing_family": "uniform, body-hugging",
+   "clothing_subtype": "fitted embroidered herder's tunic",
+   "furry": "none",
+   "work": "animal-handling",
+   "heritage": "nordic",
+   "skin": "ruddy fair",
+   "look": "a Nordic face: a straight nose, high broad cheekbones, a soft round chin, sleepy pale blue eyes, platinum hair in two braids with red ribbons, ruddy fair skin",
+   "body_note": "ruddy fair skin of the throat and cold-pink cheeks",
+   "dress": "northern"
+  },
+  "name": "Nordic reindeer herder",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Animal Handling",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a fitted royal-blue wool herder's tunic banded in red and yellow at the hem, collar and cuffs, cinched at the waist with a silver-studded belt, fitted fur leggings, curled-toe reindeer-hide boots",
+  "gear": "a coiled lasso and a reindeer bell",
+  "colors": [
+   [
+    "herder blue",
+    "#2850b8"
+   ],
+   [
+    "band red",
+    "#c8282e"
+   ],
+   [
+    "band yellow",
+    "#f2c230"
+   ]
+  ],
+  "persona": "",
+  "personality": "easygoing, sleepy, warm; nothing hurries her",
+  "expression": "a sleepy, contented smile",
+  "height_cm": 169,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "animal-handling",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "doctor": {
+  "_sheet": {
+   "skill": "Doctor",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "lusty",
+   "twist": "bath-house healer who prescribes long steam soaks and birch-switching to every handsome patient, and administers both personally",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "short yukata wrap",
+   "furry": "none",
+   "work": "doctor",
+   "heritage": "slavic",
+   "skin": "fair",
+   "look": "a Slavic face: wide high cheekbones, a soft short nose, warm grey eyes, a lush mouth, long copper-red hair piled up with a few damp strands, fair skin flushed with steam",
+   "body_note": "steam-flushed fair bare shoulders, arms and thighs",
+   "dress": "eastern"
+  },
+  "name": "Slavic bath-house healer",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Doctor",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short white cotton yukata printed with red birch leaves, wrapped loosely and tied with a red sash, ending at the upper thigh and slipping off one shoulder, wooden bath clogs",
+  "gear": "a bundle of birch twigs and a wooden bucket of steaming water",
+  "colors": [
+   [
+    "yukata white",
+    "#eae2d3"
+   ],
+   [
+    "birch-leaf red",
+    "#c43a2a"
+   ],
+   [
+    "steam teal",
+    "#6ab8b0"
+   ]
+  ],
+  "persona": "",
+  "personality": "warm, flirtatious, shameless; heals well and enjoys it",
+  "expression": "a flushed, hungry smile",
+  "height_cm": 170,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "doctor",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
+ },
+ "alchemy": {
+  "_sheet": {
+   "skill": "Alchemy",
+   "class": "Work",
+   "body": "curvy",
+   "archetype_family": "chuunibyou",
+   "twist": "dye alchemist who brews colours nobody has seen and names each one after a battle she has not fought yet",
+   "clothing_family": "revealing",
+   "clothing_subtype": "bell-fringed bolero and harem trousers",
+   "furry": "none",
+   "work": "alchemy",
+   "heritage": "nordic",
+   "skin": "pale",
+   "look": "a Nordic face: a long straight nose, high broad cheekbones, a sharp chin, bright pale blue eyes, platinum hair in a wild knot stained blue at the tips, pale skin with blue-stained fingers",
+   "body_note": "pale bare midriff and arms stained blue at the hands",
+   "dress": "catfolk"
+  },
+  "name": "Nordic woad-dye alchemist",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Alchemy",
+  "furry": false,
+  "body": "",
+  "face": "",
+  "details": "",
+  "clothes": "a short patterned bolero vest fringed with tiny bells over a woad-blue silk bandeau, a bare midriff, wide patterned saffron harem trousers gathered at the ankle, a bandolier of dye vials, embroidered slippers",
+  "gear": "a belt of dye vials and a bubbling copper alembic",
+  "colors": [
+   [
+    "woad blue",
+    "#2a4aa0"
+   ],
+   [
+    "dye saffron",
+    "#f0a020"
+   ],
+   [
+    "madder pink",
+    "#e05a7a"
+   ]
+  ],
+  "persona": "",
+  "personality": "grand, dramatic, eccentric; generous with her potions and her opinions",
+  "expression": "a dramatic, wild-eyed grin",
+  "height_cm": 171,
+  "faces": {},
+  "poses": {
+   "splash": "",
+   "idle": "",
+   "windup": "",
+   "attack": "",
+   "hurt": "",
+   "victory": "",
+   "serious": "",
+   "leisure": "",
+   "rest": {
+    "pose": "",
+    "a": "",
+    "b": ""
+   },
+   "work": {
+    "trade": "alchemy",
+    "pose": "",
+    "a": "",
+    "b": ""
+   }
+  }
  }
 }
