@@ -1,6 +1,6 @@
-# Brief: write the unit art specs (poses) for one human race (E-0354)
+# Brief: write the unit art specs (poses) for one human table (E-0354)
 
-This is step 2 of 3 for the four human races' unit art. Step 1, the character tables, is done: `table/<race>-<gender>.json`. You fill the pose writer's half of one race's 90 specs (the man's table and the woman's, 45 each), in `specs/<race>-man.json` and `specs/<race>-woman.json`. Each spec becomes two images on the OpenAI image model: a splash with four faces, then a 14-box sprite sheet drawn from the splash. E-0206 `prompt-final.mjs` builds both prompts from the spec. The images are generated straight from your text, so every word you write is what gets drawn. **No image or API calls**; a later step generates them.
+This is step 2 of 3 for the four human races' unit art. Step 1, the character tables, is done: `table/<race>-<gender>.json`. You fill the pose writer's half of one table's 45 specs (one race and gender), in `specs/<race>-<gender>.json`. Each spec becomes two images on the OpenAI image model: a splash with four faces, then a 14-box sprite sheet drawn from the splash. E-0206 `prompt-final.mjs` builds both prompts from the spec. The images are generated straight from your text, so every word you write is what gets drawn. **No image or API calls**; a later step generates them.
 
 ## Read first, in full
 
@@ -13,7 +13,7 @@ This is step 2 of 3 for the four human races' unit art. Step 1, the character ta
 
 ## Your files
 
-Your two specs files hold one skeleton per table row (`build-skeletons.py`). The `_sheet` block carries the row's sheet fields for you: `heritage`, `skin`, `look`, `body_note`, `dress`, `bulge`, `body_hair` (Northern men only), persona, twist and family. It is not sent to the model.
+Your specs file holds one skeleton per table row (`build-skeletons.py`). The `_sheet` block carries the row's sheet fields for you: `heritage`, `skin`, `look`, `body_note`, `dress`, `bulge`, `body_hair` (Northern men only), persona, twist and family. It is not sent to the model.
 
 A few rows start from one of the 8 sample specs the designer reviewed (`_sample`). Keep their poses, and bring their text in line with the final table row and the current rules.
 
@@ -44,11 +44,11 @@ Plan each table before writing (`_plan`, as in E-0213). Then go wider than E-021
 - The same white-circle-eyes shocked face, and the same "Hah?!", came up again and again.
 - The square feet-apart, hand-on-hip idle opened most idles.
 
-Before you settle a key, read the other races' specs for that key and pick a different picture. Your man and your woman on the same key also take different pictures.
+Before you settle a key, read the other races' specs for that key and pick a different picture. If the same race's other gender is already written, your row on a key also takes a different picture from theirs.
 
 ## Check
 
-From the repo root, run `node experiments/E-0354-*/spec-check.mjs <race>-man <race>-woman` until both tables show 0 errors. Read the warnings and fix the real ones. Then read your files against the rules yourself, for what code can't see:
+From the repo root, run `node experiments/E-0354-*/spec-check.mjs <race>-<gender>` until your table shows 0 errors. Read the warnings and fix the real ones. Then read your files against the rules yourself, for what code can't see:
 - one cell per narrow pose, with the weapon and any animal inside it;
 - one gaze;
 - the same clothes in every pose but hurt;
@@ -56,8 +56,8 @@ From the repo root, run `node experiments/E-0354-*/spec-check.mjs <race>-man <ra
 - no second people and no scenery;
 - adults only, SFW, and opaque structural covers where they count.
 
-Keep your helper scripts in `raw/pose-<race>/` (gitignored), your own folder. Write only your two specs files. Another race's writer works at the same time.
+Keep your helper scripts in `raw/pose-<race>-<gender>/` (gitignored), your own folder. Write only your one specs file. Other writers work on other tables at the same time.
 
 ## Report
 
-Keep it short. Per table: rows written, errors left (should be 0), and anything you could not resolve, or a sheet problem you noticed (say what it is; don't change the table). The files are the result.
+Keep it short: rows written, errors left (should be 0), and anything you could not resolve, or a sheet problem you noticed (say what it is; don't change the table). The files are the result.
