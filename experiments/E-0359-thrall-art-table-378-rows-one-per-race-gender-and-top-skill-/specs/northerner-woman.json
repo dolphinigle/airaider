@@ -1,0 +1,1515 @@
+{
+ "melee": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 173,
+  "skill": "Melee",
+  "name": "Slavic shield-line deserter thrall",
+  "body": "a tall, slender adult build: a modest bust, a slim waist, long legs, pale fair skin on her slender forearms and wrists",
+  "face": "a Slavic face: a long angular face with sharp wide cheekbones, a thin straight nose, wide frightened pale grey eyes, thin brows, straight ash-blond hair cropped at the jaw, pale fair skin, a grown woman in her thirties, a mature face",
+  "details": "a yellow company ribbon tied in her hair, kept from her old life",
+  "clothes": "a long-sleeved faded grey wool tunic dress to the shin, patched at the elbows, an old quilted soldier's undershirt showing at the sleeves, a cord belt, hide foot-wraps; restraints: iron manacles on both wrists joined by a short chain",
+  "gear": "a wooden practice sword held awkwardly",
+  "colors": [
+   "grey",
+   "quilt oatmeal",
+   "yellow"
+  ],
+  "personality": "jumpy, ashamed, afraid of every loud noise",
+  "expression": "wide, frightened eyes, the mouth pressed thin",
+  "persona": "Fearful",
+  "temperament": "Fearful",
+  "weight": "middle",
+  "splash": "flinching back mid-step onto her heels, the wooden practice sword clutched up before her face in both chained hands like a shield, the short wrist chain swinging, the tunic dress swirling round her shins, wide frightened eyes at the viewer",
+  "faces": {
+   "neutral": "a worried, uneasy look, the grey eyes wide",
+   "happy": "a timid, relieved little smile",
+   "serious": "a trembling attempt at a brave frown",
+   "shocked": "the eyes wide with fright, a big sweat drop, the thin mouth wobbling"
+  },
+  "sheet": {
+   "idle": "feet apart, the knees bent, the wooden practice sword held upright before her chest in both chained hands, the point wavering, the eyes darting to the right",
+   "windup": "feet apart, the eyes squeezed shut, the wooden sword drawn back upright beside her right shoulder in both chained hands",
+   "attack": "feet apart with the front knee bent, a wild two-handed swing of the wooden practice sword to the right, the eyes squeezed shut, the wrist chain taut, the sword sweeping out at full reach",
+   "hurt": "stumbling back a step with the feet apart, the wooden sword hugged to her chest in both chained hands, a grimace through gritted teeth, the tunic dress torn at the sleeves and the hem below the knee, the dress stays on and whole over the bust and hips",
+   "victory": "feet together, the wooden sword hugged upright to her chest in both chained hands, a shaky relieved laugh, the eyes squeezed shut",
+   "serious": "feet apart, the wooden sword held out before her in both chained hands, the point trembling, a trembling attempt at a brave frown to the right",
+   "leisure": "feet apart, the wooden sword tucked upright under one arm, touching the yellow ribbon in her hair with both chained hands, a small private smile",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the wooden sword upright against her shoulder, the chained hands in her lap",
+    "a": "hugging herself, the eyes darting to the right",
+    "b": "a long shaky breath, the eyes shut"
+   },
+   "work": {
+    "trade": "Tailoring",
+    "pose": "feet apart, doing the laundry, beating one wet shirt draped over the rim of a small tub with the flat of the wooden practice sword in both chained hands",
+    "a": "the wooden sword raised to shoulder height, the wet shirt on the tub rim",
+    "b": "the wooden sword slapped down on the wet shirt, a splash from the tub"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, both chained hands together holding the wooden practice sword upright before her chest as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, both chained hands together holding the wooden practice sword upright before her chest"
+  },
+  "_sheet": {
+   "id": "northerner-woman/melee",
+   "cls": "Melee",
+   "heritage": "slavic",
+   "skin": null,
+   "look": "a Slavic face: a long angular face with sharp wide cheekbones, a thin straight nose, wide frightened pale grey eyes, thin brows, straight ash-blond hair cropped at the jaw, pale fair skin, a grown woman in her thirties",
+   "body_note": "pale fair slender forearms and wrists",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "nervous wreck",
+   "before": "a shield-maiden who broke from the shield line in her first battle and ran until the raiders caught her",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "ranged": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 176,
+  "skill": "Ranged",
+  "name": "Slavic steppe horse-archer thrall",
+  "body": "a tall, lean adult build: a modest bust, a slim waist, long strong legs, fair wind-reddened skin on her lean, strong forearms",
+  "face": "a Slavic face: wide flat cheekbones, narrow steady grey-green eyes, a short straight nose, a firm mouth, pale ash hair in a long plain plait down her back, fair wind-reddened skin, fine lines at the eyes, a mature face",
+  "details": "a bone thumb-ring dyed indigo, kept from her old life",
+  "clothes": "a long-sleeved dun wool tunic to the knee, split at the sides for riding, over loose ash-grey trousers, a sash of sacking, worn hide boots; restraints: only a thin hammered iron band collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "gear": "a quiver of blunt practice arrows on her hip",
+  "colors": [
+   "dun",
+   "ash grey",
+   "indigo"
+  ],
+  "personality": "quiet, steady, never complains",
+  "expression": "a calm, tired, steady look, the eyes on the far horizon",
+  "persona": "Enduring",
+  "temperament": "Enduring",
+  "weight": "light",
+  "splash": "pivoting on one foot, flicking one blunt practice arrow out like a dart from her raised hand, the quiver at her hip, the long plait swinging out behind her, a calm tired steady look at the viewer",
+  "faces": {
+   "neutral": "a calm, steady look, the eyes on the far horizon",
+   "happy": "a slow, quiet smile",
+   "serious": "a hard, level stare, the firm mouth set",
+   "shocked": "frozen stiff, the eyes wide, the plait flicked up behind her"
+  },
+  "sheet": {
+   "idle": "feet apart, the weight on her back foot, one blunt arrow held loosely in her right hand, the quiver on her left hip, the plait over her shoulder, a steady look to the right",
+   "windup": "feet apart, side-on, one blunt arrow drawn back beside her ear like a dart, the left arm pointing right, the quiver on her hip",
+   "attack": "feet apart with the front knee bent, a whip-fast throw of three blunt practice arrows to the right, the arrows flying out in a fan to the right, the quiver at her hip",
+   "hurt": "knocked back a step, feet apart, one hand clutching the quiver at her hip, the other arm up, a grimace through gritted teeth, the tunic torn at the sleeves and the hem below the knee, the trousers and tunic stay on and whole",
+   "victory": "feet apart, one blunt arrow spun on her fingertip at shoulder height, the other hand on the quiver, a slow quiet smile",
+   "serious": "feet planted apart in a horse-rider's crouch, the knees bent, one hand on the quiver at her hip, the other shading her eyes, a hard level stare to the right",
+   "leisure": "feet apart, the quiver on her hip, rebraiding the end of her long plait, gazing off to the right as if at the steppe",
+   "rest": {
+    "pose": "sitting with her legs stretched out crossed at the ankle, leaning back on both hands, the quiver against her hip",
+    "a": "the eyes on the horizon to the right",
+    "b": "a long slow breath, the eyes shut"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "feet apart, making arrow shafts in the workshop, shaving one arrow shaft smooth with a small spokeshave, the quiver at her hip",
+    "a": "the spokeshave drawn along the arrow shaft held upright against her thigh",
+    "b": "the arrow shaft held up and turned to check it straight, the spokeshave in her other hand"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, one blunt arrow in her right hand as in idle, the quiver on her left hip, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, one blunt arrow in her right hand, the quiver on her left hip"
+  },
+  "_sheet": {
+   "id": "northerner-woman/ranged",
+   "cls": "Ranged",
+   "heritage": "slavic",
+   "skin": null,
+   "look": "a Slavic face: wide flat cheekbones, narrow steady grey-green eyes, a short straight nose, a firm mouth, pale ash hair in a long plain plait down her back, fair wind-reddened skin",
+   "body_note": "fair wind-reddened forearms, lean and strong",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "stoic warrior",
+   "before": "a steppe horse-archer who rode the border patrols for twelve years without once losing her seat",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "magic": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 171,
+  "skill": "Magic",
+  "name": "Slavic hedge-witch thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, round hips, fair skin on her bare shoulders and the top of her cleavage",
+  "face": "a Slavic face: wide high cheekbones, a small sharp nose, sly half-lidded green eyes, a crooked knowing mouth, a beauty mark, long wavy copper hair with a few thin braids, fair skin, fine lines at the eyes, a mature face",
+  "details": "a violet glass bead on a thread in her hair, kept from her old life",
+  "clothes": "a low-necked sleeveless oatmeal linen dress with a deep neckline showing cleavage, the bust fully covered, belted with a strip of sacking, bare feet; restraints: a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, a heavy iron chain round her waist, looped once like a belt, and iron fetters at both ankles joined by a short chain",
+  "gear": "a flask of faintly glowing green reagent",
+  "colors": [
+   "oatmeal",
+   "sacking",
+   "violet"
+  ],
+  "personality": "sly, patient, always bargaining",
+  "expression": "a sly, knowing smirk",
+  "persona": "Schemer",
+  "temperament": "Schemer",
+  "weight": "heavy",
+  "splash": "turning in a sly half-turn as the ankle chain allows, swirling the flask of glowing green reagent up beside her face so it throws green light across her smirk, the other hand beckoning with one finger, the waist chain swinging, a sly knowing smirk at the viewer",
+  "faces": {
+   "neutral": "a cool, sly little smile, the green eyes narrowed",
+   "happy": "a smug, satisfied grin, the beauty mark lifting",
+   "serious": "a cold, calculating stare",
+   "shocked": "caught out: the eyes wide, a sweat drop, a sheepish grin"
+  },
+  "sheet": {
+   "idle": "the feet a short pace apart as the ankle chain allows, the weight on one hip, swirling the flask of green reagent at her hip, a sly smirk to the right",
+   "windup": "the feet a short pace apart as the ankle chain allows, the flask drawn up beside her shoulder, the stopper thumbed loose, green smoke curling from it",
+   "attack": "the feet a short pace apart as the ankle chain allows, a flick of the flask to the right, a hissing spray of glowing green reagent arcing out to the right and bursting in a puff of green smoke",
+   "hurt": "knocked back a short step as the ankle chain allows, the flask clutched to her chest in her right hand, the left arm out, a hiss through gritted teeth, the dress torn at the hem below the knee, the dress stays on and whole over the bust",
+   "victory": "the feet a short pace apart as the ankle chain allows, the flask tossed up at head height and caught, the other hand on her hip, a smug grin",
+   "serious": "the feet a short pace apart as the ankle chain allows, the flask held up to one eye, studying the green glow, a cold calculating stare to the right",
+   "leisure": "the feet a short pace apart as the ankle chain allows, the flask tucked in her waist chain, counting three stolen copper coins on her palm with a smug smile",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the ankle chain run through an iron ring staked in the ground by her feet, the flask in her lap",
+    "a": "sly eyes on the right",
+    "b": "a lazy yawn behind one hand"
+   },
+   "work": {
+    "trade": "Alchemy",
+    "pose": "the feet a short pace apart as the ankle chain allows, mixing a potion, shaking the flask of green reagent and pouring a dose into one small vial",
+    "a": "the flask shaken beside her ear, the green fizzing, the small vial in her other hand",
+    "b": "the flask tipped, one green drop falling into the small vial"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the flask of green reagent swirled at her hip as in idle, the waist chain swinging",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the flask of green reagent at her hip, the waist chain hanging"
+  },
+  "_sheet": {
+   "id": "northerner-woman/magic",
+   "cls": "Magic",
+   "heritage": "slavic",
+   "skin": null,
+   "look": "a Slavic face: wide high cheekbones, a small sharp nose, sly half-lidded green eyes, a crooked knowing mouth, a beauty mark, long wavy copper hair with a few thin braids, fair skin",
+   "body_note": "fair bare shoulders and the top of her cleavage",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "trickster",
+   "before": "a hedge-witch who sold charms, cures and the odd curse from a hut at the forest edge",
+   "rags_cut": "open",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "a heavy chain wound once round the waist"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "spirit": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 177,
+  "skill": "Spirit",
+  "name": "Nordic standing-stone keeper thrall",
+  "body": "a tall athletic adult build: strong shoulders, a firm bust, a toned waist, powerful legs, fair skin on her muscular arms and shoulders",
+  "face": "a Nordic face: a long straight nose, high broad cheekbones, a hard square jaw, narrowed sea-grey eyes, thick straight brows, white-blond hair shaved at the sides with a long top braid, fair skin, a mature face",
+  "details": "an orange-painted river pebble on a cord at her wrist, kept from her old life",
+  "clothes": "a sleeveless grey wool tunic and leggings wrapped snug to her body with strips of undyed cloth, a short wool shawl knotted at the hip; restraints: iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "gear": "a little stone shrine lamp",
+  "colors": [
+   "grey",
+   "undyed",
+   "pebble orange"
+  ],
+  "personality": "blunt, bitter, says exactly what she thinks of you",
+  "expression": "a seething, resentful scowl",
+  "persona": "Resentful",
+  "temperament": "Resentful",
+  "weight": "heavy",
+  "splash": "twisting away mid-turn as if refusing an order, the little stone shrine lamp hugged at her hip, the other hand flung out in dismissal, the long top braid whipping round, the iron ball at her ankle, a seething scowl back over her shoulder at the viewer",
+  "faces": {
+   "neutral": "a sullen, resentful glower, the sea-grey eyes narrowed",
+   "happy": "a grudging, crooked half-smile",
+   "serious": "a furious glare, the teeth gritted",
+   "shocked": "the eyes wide under lowered brows, the mouth open"
+  },
+  "sheet": {
+   "idle": "the feet a short pace apart as the ankle chain allows, the iron ball by her left foot, the shrine lamp in her right hand at her hip, the arms stiff, a scowl to the right",
+   "windup": "the feet a short pace apart as the ankle chain allows, the iron ball by her heel, the shrine lamp drawn up before her chest in both hands, its flame swelling",
+   "attack": "the feet a short pace apart as the ankle chain allows, the iron ball by her back heel, a blunt shove of the shrine lamp to the right, a gout of pale blue spirit-flame bursting out to the right at full reach",
+   "hurt": "knocked back a short step, the iron ball by her foot, the shrine lamp clutched to her chest, the left arm up, a snarl, the tunic hem and the leggings torn at the knees, the tunic stays on and whole over the bust and hips",
+   "victory": "the feet a short pace apart as the ankle chain allows, one foot propped on the iron ball, the shrine lamp at her hip, the other fist on her hip, a grudging crooked half-smile",
+   "serious": "feet as far apart as the ankle chain allows, the iron ball by her foot, the shrine lamp held up before her face, a furious glare to the right",
+   "leisure": "the feet a short pace apart as the ankle chain allows, the iron ball by her foot, the shrine lamp at her hip, rubbing the orange pebble on its cord at her wrist with her thumb, the scowl softening for a moment",
+   "rest": {
+    "pose": "sitting on the ground with her legs out crossed at the ankle, the iron ball by her feet, the shrine lamp in her lap, the arms folded",
+    "a": "a sullen glower to the right",
+    "b": "a huff, the eyes rolled"
+   },
+   "work": {
+    "trade": "Doctor",
+    "pose": "the feet a short pace apart as the ankle chain allows, the iron ball by her foot, making salve for the infirmary, warming one small clay pot over the flame of the shrine lamp",
+    "a": "the small clay pot held over the flame of the shrine lamp",
+    "b": "the warm salve stirred in the small pot with a stick, the shrine lamp below it"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the iron ball dragging on the ground behind on its chain, the shrine lamp in her right hand at her hip as in idle",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the iron ball on the ground behind, the shrine lamp in her right hand at her hip"
+  },
+  "_sheet": {
+   "id": "northerner-woman/spirit",
+   "cls": "Spirit",
+   "heritage": "nordic",
+   "skin": null,
+   "look": "a Nordic face: a long straight nose, high broad cheekbones, a hard square jaw, narrowed sea-grey eyes, thick straight brows, white-blond hair shaved at the sides with a long top braid, fair skin",
+   "body_note": "fair muscular arms and shoulders",
+   "body_hair": null,
+   "body": "athletic",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "blunt",
+   "before": "the keeper of a hill ring of standing stones, who chased off anyone who left the offerings wrong",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "an iron ball on a chain at one ankle"
+   ],
+   "collar": "none"
+  }
+ },
+ "nature": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 172,
+  "skill": "Nature",
+  "name": "Slavic beet-field farmhand thrall",
+  "body": "a sturdy curvy adult build: a full bust, a thick waist, wide hips, strong arms, ruddy fair skin on her sturdy forearms, smudged with earth",
+  "face": "a Slavic face: a broad strong face with wide cheekbones and a square jaw, a short straight nose, gentle deep-set blue eyes, a big easy smile, thick flaxen hair in one heavy plait, ruddy fair skin, a mature face in her thirties, fine lines at the eyes",
+  "details": "a poppy-red ribbon tied at the end of her plait, kept from her old life",
+  "clothes": "a long-sleeved oatmeal smock dress to mid-calf, sleeves pushed up, a sackcloth headscarf, bare muddy feet; restraints: iron manacles on both wrists, unchained",
+  "gear": "a basket of beets on one hip",
+  "colors": [
+   "oatmeal",
+   "sackcloth",
+   "poppy red"
+  ],
+  "personality": "gentle, simple, happy to be told what to do",
+  "expression": "a soft, eager-to-please smile",
+  "persona": "Docile",
+  "temperament": "Docile",
+  "weight": "light",
+  "splash": "mid-stride with a happy bounce, swinging the basket of beets up from her hip to show the viewer, one beet tumbling out, the heavy plait swinging, a soft eager-to-please smile at the viewer",
+  "faces": {
+   "neutral": "a soft, easygoing look, waiting to be told what to do",
+   "happy": "a big, simple, happy grin",
+   "serious": "trying to look stern: a puzzled frown",
+   "shocked": "blinking confusion, the cheeks red, the mouth a wobbly line"
+  },
+  "sheet": {
+   "idle": "feet apart, swaying side to side, the basket of beets on her left hip under one arm, the iron manacles on her wrists, an eager smile to the right",
+   "windup": "feet apart, the basket hugged to her chest in one arm, one beet in her right hand drawn back beside her ear",
+   "attack": "feet apart with the front knee bent, a hard overarm throw of one beet to the right, the beet flying out to the right at full reach, the basket on her hip",
+   "hurt": "stumbling back a step with the feet apart, the basket clutched to her chest in both arms, a dazed grimace, the smock dress torn at the sleeves and the hem below the knee, the headscarf knocked askew, the dress stays on and whole over the bust and hips",
+   "victory": "feet apart, one big beet held up at shoulder height like a prize, the basket on her hip, a big simple happy grin",
+   "serious": "feet apart, the basket held before her in both hands, trying to look stern with a puzzled frown to the right",
+   "leisure": "feet apart, the basket on her hip, rubbing one beet clean on her sleeve and admiring it, humming",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the basket of beets in her lap, eating one boiled potato",
+    "a": "a big bite of the potato",
+    "b": "chewing happily, the eyes closed"
+   },
+   "work": {
+    "trade": "Nature",
+    "pose": "bent at the waist with her feet apart, harvesting beets, pulling one beet up by its leaves into the basket on her hip",
+    "a": "gripping the leaves of one beet in the ground at her feet, the basket on her hip",
+    "b": "the beet pulled free and swung up into the basket on her hip"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the basket of beets on her left hip under one arm as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the basket of beets on her left hip under one arm"
+  },
+  "_sheet": {
+   "id": "northerner-woman/nature",
+   "cls": "Work",
+   "heritage": "slavic",
+   "skin": null,
+   "look": "a Slavic face: a broad strong face with wide cheekbones and a square jaw, a short straight nose, gentle deep-set blue eyes, a big easy smile, thick flaxen hair in one heavy plait, ruddy fair skin, a mature face in her thirties",
+   "body_note": "ruddy fair sturdy forearms smudged with earth",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "gentle giant",
+   "before": "a farmhand on a boyar's beet fields who could plough a furrow straighter than any ox",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "athletics": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 178,
+  "skill": "Athletics",
+  "name": "Nordic fjord wrestling-champion thrall",
+  "body": "a tall voluptuous adult build: a large bust, a narrow waist, wide hips, thick strong thighs, powerful arms, pale skin on her strong shoulders, arms and cleavage",
+  "face": "a Nordic face: a long nose, wide high cheekbones, a proud jutting chin, glittering ice-blue eyes, platinum hair in a high fierce ponytail with one braid, pale skin, a strong jaw, a mature face",
+  "details": "a crimson wool band round one bicep, kept from her old life",
+  "clothes": "a sleeveless undyed wool shirt with a deep laced neckline, the bust fully covered, short loose bone-coloured trousers belted with a sash of sacking, bare feet; no restraints",
+  "gear": "a heavy log carried on one shoulder",
+  "colors": [
+   "undyed wool",
+   "bone",
+   "crimson"
+  ],
+  "personality": "grandiose, theatrical, calls herself the champion of champions",
+  "expression": "a wide, theatrical smile, the chin raised high",
+  "persona": "Dramatic",
+  "temperament": "Dramatic",
+  "weight": "none",
+  "splash": "in a champion's power stance with one foot planted forward, hoisting the heavy log up overhead in both arms at full stretch, the ponytail flying, the chin raised high, a wide theatrical smile at the viewer",
+  "faces": {
+   "neutral": "a dramatic sigh, the eyes rolled up, the chin high",
+   "happy": "a dazzling champion's smile",
+   "serious": "a tragic, furrowed scowl",
+   "shocked": "a theatrical gasp, the eyes turned to big white circles"
+  },
+  "sheet": {
+   "idle": "feet apart in a wrestler's stance, the heavy log stood on end against her right shoulder with one arm round it, its top no higher than her head, the chin raised, facing right",
+   "windup": "feet apart, the knees bent, the log hugged upright to her chest in both arms, leaning back to swing it",
+   "attack": "feet planted wide with the front knee bent, a mighty two-armed swing of the heavy log out to the right like a battering ram, its end slamming out at full reach",
+   "hurt": "stumbling back a step with the feet apart, the log hugged upright to her chest in both arms, a grimace through gritted teeth, the shirt torn at the shoulder seams, the trouser hems torn, the shirt and the trousers stay on and whole over the bust and hips",
+   "victory": "feet apart, the log stood on end beside her under one hand, the other fist raised at head height, a dazzling showman's laugh",
+   "serious": "sunk into a low wrestler's crouch with the feet apart, the hands open and ready to grapple, the log stood on end at her side, a tragic furrowed scowl to the right",
+   "leisure": "feet apart, the log stood on end beside her, flexing one arm and kissing her own bicep with a theatrical flourish",
+   "rest": {
+    "pose": "sitting with her back against the log stood on end behind her, her legs stretched out crossed at the ankle",
+    "a": "fanning herself with one hand, a dramatic sigh",
+    "b": "the eyes closed, the chin raised proudly"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "feet apart, chopping firewood in the work yard with a woodcutter's axe, the heavy log stood on end at her feet",
+    "a": "the woodcutter's axe drawn up at shoulder height, the log whole on end at her feet",
+    "b": "the axe struck down, the log split in two at her feet"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the heavy log stood on end against her right shoulder with one arm round it as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the heavy log on end against her right shoulder, the free arm at her side"
+  },
+  "_sheet": {
+   "id": "northerner-woman/athletics",
+   "cls": "Work",
+   "heritage": "nordic",
+   "skin": null,
+   "look": "a Nordic face: a long nose, wide high cheekbones, a proud jutting chin, glittering ice-blue eyes, platinum hair in a high fierce ponytail with one braid, pale skin",
+   "body_note": "fair strong shoulders, arms and cleavage",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "chuunibyou",
+   "before": "the wrestling champion of her fjord, who threw every man at the midsummer games three years running",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "mining": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 176,
+  "skill": "Mining",
+  "name": "Nordic silver-mine heiress thrall",
+  "body": "a tall slender adult build: a small bust, a slim waist, long legs, pale skin on her slender forearms smudged with mine dust",
+  "face": "a Nordic face: a long fine nose, high broad cheekbones, a pointed chin, cold pale-blue eyes under arched brows, long platinum hair falling loose from a once-elegant coil, pale skin, a mature face",
+  "details": "a small sapphire-blue earring, kept from her old life",
+  "clothes": "the remains of a fine wool gown faded to dun and patched, long-sleeved and to the ankle, its lace trim frayed, a sackcloth sash; restraints: a hinged iron collar with an iron ring at its front and a short length of chain hanging from the ring, hanging loose and low on her collarbones with clear space at her throat, and iron manacles on both wrists joined by a short chain",
+  "gear": "a basket of silver ore held away from her gown",
+  "colors": [
+   "dun",
+   "faded grey",
+   "sapphire"
+  ],
+  "personality": "haughty, offended, never used to hardship",
+  "expression": "a haughty, offended look down her nose",
+  "persona": "Captured noble",
+  "temperament": "Captured noble",
+  "weight": "middle",
+  "splash": "turning her face aside in a haughty swirl of loose platinum hair as she holds the basket of silver ore out at arm's length away from her gown in both chained hands, the gown swishing, a haughty, offended look down her nose at the viewer",
+  "faces": {
+   "neutral": "an aloof, offended look, the chin raised",
+   "happy": "a thin, superior smile",
+   "serious": "an icy, outraged glare",
+   "shocked": "affronted: the eyes wide, the mouth open, one brow shot up"
+  },
+  "sheet": {
+   "idle": "feet together, the chin raised, the basket of silver ore held out away from her gown in both chained hands, an offended look to the right",
+   "windup": "feet apart, the basket drawn up across her chest in both chained hands, the lips pursed",
+   "attack": "feet apart with the front foot forward, an indignant two-handed fling of the basket to the right, the wrist chain taut, lumps of silver ore flying out to the right at full reach",
+   "hurt": "stumbling back a step, feet apart, the basket clutched to her chest in both chained hands, an icy grimace, the gown torn at the sleeves and the hem below the knee, the gown stays on and whole over the bust and hips",
+   "victory": "feet together, the chin raised, flicking dust off her sleeve with the fingertips of her chained hands, the basket hanging from one wrist, a thin superior smile",
+   "serious": "feet apart, the basket set at her feet, the chained hands folded primly at her waist, an icy outraged glare to the right",
+   "leisure": "feet together, the basket at her feet, coiling her loose platinum hair back up into an elegant knot with both chained hands, a pleased little smile",
+   "rest": {
+    "pose": "kneeling in seiza with the gown folded under her, the basket beside her knee, the chained hands in her lap",
+    "a": "the chin up, the eyes closed, aloof",
+    "b": "a disdainful sniff to the right"
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "bent at the waist with her feet apart, cleaning ore, knocking the dirt off one lump of silver ore with a small hammer in her chained hands, the basket at her feet",
+    "a": "the small hammer raised, the lump of silver ore held in her chained hands",
+    "b": "the small hammer struck, the dirt flaking off the gleaming silver ore"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the basket of silver ore held out before her in both chained hands as in idle, the chin raised",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the basket of silver ore held out before her in both chained hands"
+  },
+  "_sheet": {
+   "id": "northerner-woman/mining",
+   "cls": "Work",
+   "heritage": "nordic",
+   "skin": null,
+   "look": "a Nordic face: a long fine nose, high broad cheekbones, a pointed chin, cold pale-blue eyes under arched brows, long platinum hair falling loose from a once-elegant coil, pale skin",
+   "body_note": "pale slender forearms smudged with mine dust",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "ojou-sama",
+   "before": "the heiress of a silver mine, who ran her father's shafts and ledgers and never once went down them herself",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "hanging",
+    "front": "ring"
+   }
+  }
+ },
+ "cooking": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 174,
+  "skill": "Cooking",
+  "name": "Nordic mead-hall cook thrall",
+  "body": "a voluptuous adult build: a large bust, a narrow waist, wide hips, pale freckled skin on her bare arms and the deep cleavage at the low neckline",
+  "face": "a Nordic face: a long narrow nose, wide high cheekbones, a pointed chin, cool unreadable green eyes, long straight pale copper hair tied at the nape, pale freckled skin, a mature face",
+  "details": "an amber comb in her hair, kept from her old life",
+  "clothes": "a low-necked sleeveless oatmeal linen dress showing cleavage, the bust fully covered, a short stained cook's cloth tied at the hip, bare feet; restraints: only a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "gear": "a wooden ladle",
+  "colors": [
+   "oatmeal",
+   "stained dun",
+   "amber"
+  ],
+  "personality": "cool, private, unreadable",
+  "expression": "a cool, blank, unreadable face",
+  "persona": "Cold",
+  "temperament": "Cold",
+  "weight": "light",
+  "splash": "turning sharply side-on, flicking the wooden ladle out at arm's length so a ribbon of hot broth arcs from it, the other hand on her hip, the copper hair swinging, a cool, blank, unreadable face at the viewer",
+  "faces": {
+   "neutral": "a blank, unreadable face",
+   "happy": "the faintest hint of a smile at one corner of the mouth",
+   "serious": "a cold, level stare",
+   "shocked": "a rare crack: the green eyes slightly widened, the mouth a thin line"
+  },
+  "sheet": {
+   "idle": "feet apart, side-on, the wooden ladle held upright in her right hand, the other hand at her hip, a blank stare to the right",
+   "windup": "feet apart, the wooden ladle drawn back upright beside her shoulder like a club",
+   "attack": "feet apart with the front foot forward, a sharp backhand crack of the wooden ladle to the right, a splash of hot broth flying out to the right at full reach",
+   "hurt": "stumbling back a step, feet apart, the ladle held to her chest in her right hand, the left arm out, a hiss through gritted teeth, the dress hem and the cook's cloth torn, the dress stays on and whole over the bust and hips",
+   "victory": "feet together, tapping the wooden ladle once against her palm, the faintest hint of a smile",
+   "serious": "feet apart, the wooden ladle held upright before her face, a cold level stare to the right",
+   "leisure": "feet together, sliding the amber comb back into her hair with one hand, the wooden ladle in the other, a faint private smile",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, sipping broth from the wooden ladle",
+    "a": "a slow sip from the wooden ladle",
+    "b": "the ladle lowered, the eyes closed"
+   },
+   "work": {
+    "trade": "Cooking",
+    "pose": "feet apart, serving in the mess hall, the wooden ladle pouring stew into one wooden bowl held at her chest",
+    "a": "the full ladle lifted over the wooden bowl",
+    "b": "the stew poured from the ladle into the wooden bowl"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the wooden ladle held upright in her right hand as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the wooden ladle upright in her right hand, the free arm at her side"
+  },
+  "_sheet": {
+   "id": "northerner-woman/cooking",
+   "cls": "Work",
+   "heritage": "nordic",
+   "skin": null,
+   "look": "a Nordic face: a long narrow nose, wide high cheekbones, a pointed chin, cool unreadable green eyes, long straight pale copper hair tied at the nape, pale freckled skin",
+   "body_note": "pale bare arms and a deep cleavage at the low neckline",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "mysterious",
+   "before": "the cook of a jarl's mead hall, who kept its fires and its secrets and said nothing of either",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "crafting": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 172,
+  "skill": "Crafting",
+  "name": "Slavic log-house builder thrall",
+  "body": "a strong curvy adult build: a full bust, a firm waist, round hips, strong arms and shoulders, ruddy fair freckled skin sheened with sweat on her arms",
+  "face": "a Slavic face: wide high cheekbones, a broad short nose, bright eager grey eyes, a wide grin, copper-red hair tied up in a messy knot under a kerchief, ruddy fair skin with freckles, fine lines at the eyes, a strong jaw, a mature face",
+  "details": "a green-painted wooden bead on a cord at her wrist, kept from her old life",
+  "clothes": "a sleeveless dun wool tunic and leggings wrapped snug with strips of sacking, wood shavings caught in the folds, hide boots; restraints: a rough rawhide cord collar, knotted and stained, its front smooth and plain all the way round, hanging loose and low like a necklace on her collarbones with clear space at her throat, and iron manacles on both wrists joined by a short chain",
+  "gear": "a wooden mallet",
+  "colors": [
+   "dun",
+   "sacking",
+   "green"
+  ],
+  "personality": "a hardy toiler: eager, tireless, proud of the hardest work",
+  "expression": "a broad, satisfied grin, glad of the hard work",
+  "persona": "hardy toiler",
+  "temperament": "Masochistic",
+  "weight": "middle",
+  "splash": "swinging the wooden mallet up overhead in both chained hands for a mighty blow, one foot planted forward, sweat flying, the wrist chain swinging, a broad satisfied grin at the viewer, glad of the hard work",
+  "faces": {
+   "neutral": "a contented, satisfied look, sweat on her brow",
+   "happy": "a broad, eager grin, glad of the work",
+   "serious": "a fierce, focused stare, relishing the strain",
+   "shocked": "startled: the eyes wide, then a grin"
+  },
+  "sheet": {
+   "idle": "feet apart, the weight on her front foot, the wooden mallet held upright in both chained hands with its head resting against her shoulder, a grin to the right",
+   "windup": "feet apart, the mallet drawn up beside her right shoulder in both chained hands, its head beside her ear",
+   "attack": "feet planted wide with the front knee bent, a mighty two-handed mallet swing down and out to the right, the wrist chain taut, the mallet head slamming at full reach in a burst of wood chips",
+   "hurt": "knocked back a step with the feet apart, the mallet held upright in both chained hands, laughing through a grimace, the tunic torn at the hem below mid-thigh and the leggings at the knees, the tunic stays on and whole over the bust and hips",
+   "victory": "feet apart, the mallet swung up to rest against her shoulder in both chained hands, its head no higher than her head, a delighted laugh",
+   "serious": "feet planted wide, the mallet held upright before her in both chained hands, the jaw set, a fierce focused stare to the right",
+   "leisure": "feet apart, the mallet planted head-down at her feet, blowing a lock of copper hair out of her eyes, both chained arms stretched up to head height",
+   "rest": {
+    "pose": "squatting deep on her heels, the mallet upright against her knee, wiping sweat from her brow with both chained wrists",
+    "a": "wiping her brow, grinning",
+    "b": "a happy puff of breath, the eyes shut"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "bent at the waist with her feet apart, making a stool in the workshop, driving one wooden peg into its joint with the mallet in both chained hands",
+    "a": "the mallet raised to shoulder height, the wooden peg standing in the stool joint at her feet",
+    "b": "the mallet struck down, the peg driven flush into the stool"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the wooden mallet held upright against her shoulder in both chained hands as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the wooden mallet upright against her shoulder in both chained hands"
+  },
+  "_sheet": {
+   "id": "northerner-woman/crafting",
+   "cls": "Work",
+   "heritage": "slavic",
+   "skin": null,
+   "look": "a Slavic face: wide high cheekbones, a broad short nose, bright eager grey eyes, a wide grin, copper-red hair tied up in a messy knot under a kerchief, ruddy fair skin with freckles",
+   "body_note": "ruddy fair strong arms and shoulders sheened with sweat",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "inudere",
+   "before": "a carpenter who raised log houses with her own axe and notched every corner herself",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "tailoring": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 175,
+  "skill": "Tailoring",
+  "name": "Slavic linen-weaver thrall",
+  "body": "a voluptuous adult build: a large bust, a soft waist, wide hips, rosy fair skin on her forearms, a full figure under the dress",
+  "face": "a Slavic face: broad rounded cheekbones, a short upturned nose, lazy heavy-lidded blue eyes, a full amused mouth, long red-gold hair in a loose side braid, rosy fair skin, fine lines at the eyes, a strong jaw, a mature face",
+  "details": "a silver thimble on a cord at her wrist, kept from her old life",
+  "clothes": "a long-sleeved bone-white linen dress to the ankle, patched with neat small stitches, a knotted sacking belt; restraints: iron manacles on both wrists joined by a short chain",
+  "gear": "a spindle with a hank of flax",
+  "colors": [
+   "bone",
+   "sacking",
+   "silver"
+  ],
+  "personality": "calm, warm, teasingly unbothered",
+  "expression": "a calm, amused half-smile, the heavy lids half lowered",
+  "persona": "Unruffled",
+  "temperament": "Unruffled",
+  "weight": "middle",
+  "splash": "twirling the drop spindle down on its thread beside her in a lazy whirl, swaying her hips as she turns, the hank of flax held up in her chained hands, the long braid swinging, a calm amused half-smile at the viewer",
+  "faces": {
+   "neutral": "a relaxed, amused look, the heavy lids half lowered",
+   "happy": "a lazy, knowing smile",
+   "serious": "a cool, level look, unhurried",
+   "shocked": "one eyebrow raised in mild surprise, a slow blink"
+  },
+  "sheet": {
+   "idle": "feet apart, the weight on one hip, the spindle hanging and spinning from the flax in her chained hands at her waist, an amused look to the right",
+   "windup": "feet apart, the spindle whirled up on its thread beside her shoulder in both chained hands, swinging in a loop",
+   "attack": "feet apart, a lazy flick of both chained hands to the right, the spindle flung out to the right on its long thread, whirling at full reach",
+   "hurt": "stumbling back a step with the feet apart, the spindle and the flax clutched to her chest in both chained hands, a grimace through gritted teeth, the dress torn at the sleeves and the hem below the knee, the dress stays on and whole over the bust and hips",
+   "victory": "feet apart, a lazy shrug, the spindle held up at shoulder height in her chained hands, a knowing smile",
+   "serious": "feet apart, the flax thread pulled taut between her chained hands at eye level, a cool level look to the right",
+   "leisure": "feet apart, the spindle and flax tucked in the crook of her arm, twirling the end of her red-gold braid round one finger of her chained hands, humming",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the hank of flax and the spindle in her lap, the chained hands resting on them",
+    "a": "the head nodding over the flax",
+    "b": "one eye open, a lazy smile"
+   },
+   "work": {
+    "trade": "Tailoring",
+    "pose": "feet apart, spinning flax into linen thread, the spindle dropping on its thread from the flax in her chained hands",
+    "a": "the spindle twirled and spinning down on its thread below the flax",
+    "b": "the spun thread reeled up onto the spindle, the flax hank shorter"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the spindle and flax held together in her chained hands at her waist as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the spindle and flax held together in her chained hands at her waist"
+  },
+  "_sheet": {
+   "id": "northerner-woman/tailoring",
+   "cls": "Work",
+   "heritage": "slavic",
+   "skin": null,
+   "look": "a Slavic face: broad rounded cheekbones, a short upturned nose, lazy heavy-lidded blue eyes, a full amused mouth, long red-gold hair in a loose side braid, rosy fair skin",
+   "body_note": "pale fair forearms and a full figure under the dress",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "onee-san",
+   "before": "a village weaver whose linen was asked for at every wedding for three valleys round",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "survival": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 171,
+  "skill": "Survival",
+  "name": "Slavic mushroom-forager thrall",
+  "body": "a voluptuous adult build: a large bust, a narrow waist, wide hips, fair freckled skin on her shoulders and the cleavage at the open neck",
+  "face": "a Slavic face: wide high cheekbones, a straight strong nose, focused grey eyes, a firm mouth, ash-blond hair in a tight crown braid, fair freckled skin, fine lines at the eyes, a mature face",
+  "details": "a string of orange-red rowan berries at her wrist, kept from her old life",
+  "clothes": "a sleeveless undyed linen shirt laced open at the chest over a wrapped linen chest cloth, the bust fully covered, a knee-length dun wrap skirt over snug linen shorts to mid-thigh, hide foot-wraps; no restraints",
+  "gear": "a birch-bark basket of mushrooms and herbs",
+  "colors": [
+   "linen",
+   "dun",
+   "rowan red"
+  ],
+  "personality": "brisk, exact, wants every job done right",
+  "expression": "a focused, satisfied look",
+  "persona": "Earnest worker",
+  "temperament": "Earnest worker",
+  "weight": "none",
+  "splash": "mid-stride, holding one mushroom up to the light between two fingers to check it, the birch-bark basket swung on her other arm, the crown braid tight, a focused satisfied look at the viewer",
+  "faces": {
+   "neutral": "an earnest, attentive look",
+   "happy": "a proud, honest grin",
+   "serious": "a focused frown, the brows knit",
+   "shocked": "the eyes wide, the mouth a stern \"o\", a sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, the weight on one hip, the birch-bark basket on her left arm, sorting through the mushrooms with her right hand, a brisk focused look to the right",
+   "windup": "feet apart, side-on, one puffball mushroom drawn back beside her ear, the basket on her arm",
+   "attack": "feet apart with the front knee bent, a sharp throw of a fistful of puffball mushrooms to the right, the puffballs bursting in a cloud of spores to the right, the basket on her arm",
+   "hurt": "stumbling back a step with the feet apart, the basket clutched to her chest in both arms, a grimace through gritted teeth, the shirt torn at the shoulder, the skirt torn at the hem below mid-thigh, the shorts and the chest cloth stay on and whole",
+   "victory": "feet apart, one fat mushroom held up at shoulder height, the basket on her other arm, a proud honest grin",
+   "serious": "feet apart, wagging a finger at one mushroom held up in her other hand, the basket on her arm, a focused frown to the right",
+   "leisure": "feet apart, the basket on her arm, sniffing one mushroom with the eyes closed, a small contented smile",
+   "rest": {
+    "pose": "sitting with her legs stretched out crossed at the ankle, the birch-bark basket in her lap",
+    "a": "eating one wild berry from the basket",
+    "b": "a satisfied nod, chewing"
+   },
+   "work": {
+    "trade": "Survival",
+    "pose": "bent at the waist with her feet apart, gathering for the lodge, cutting one mushroom from the ground with a small knife into the birch-bark basket on her arm",
+    "a": "the small knife at the stem of one mushroom by her foot, the basket on her arm",
+    "b": "the mushroom dropped into the birch-bark basket, the small knife in her hand"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the birch-bark basket on her left arm as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the birch-bark basket on her left arm, the free arm at her side"
+  },
+  "_sheet": {
+   "id": "northerner-woman/survival",
+   "cls": "Work",
+   "heritage": "slavic",
+   "skin": null,
+   "look": "a Slavic face: wide high cheekbones, a straight strong nose, focused grey eyes, a firm mouth, ash-blond hair in a tight crown braid, fair freckled skin",
+   "body_note": "fair freckled shoulders and cleavage at the open neck",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "strict disciplinarian",
+   "before": "a forager who knew every mushroom in the birch woods and corrected anyone who picked the wrong one",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "artistry": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 172,
+  "skill": "Artistry",
+  "name": "Slavic fire-dancer thrall",
+  "body": "a lithe curvy adult build: a full bust, a narrow waist, round hips, long legs, fair skin on her bare midriff, arms and long legs",
+  "face": "a Slavic face: wide high cheekbones, a straight short nose, blazing green eyes under furious brows, a full mouth, a wild mane of flame-red hair, fair skin, fine lines at the eyes, a mature face",
+  "details": "small red glass beads braided into her hair, kept from her old life",
+  "clothes": "a short ash-grey linen wrap top wrapped firmly over the bust and a short sackcloth skirt over snug sackcloth shorts to mid-thigh, her midriff and legs bare, bare feet; restraints: a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, iron manacles on both wrists with the chain between them snapped, a short broken length trailing from each, and iron fetters at both ankles joined by a short chain",
+  "gear": "an unlit fire-dancer's baton",
+  "colors": [
+   "ash grey",
+   "sackcloth",
+   "red glass"
+  ],
+  "personality": "fiery, proud, refuses to dance for anyone",
+  "expression": "an angry, defiant glare",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "heavy",
+  "splash": "spinning on one bare foot as the ankle chain allows, whipping the unlit baton round in a furious arc, the broken links swinging out from her wrists, the flame-red mane flying, an angry, defiant glare at the viewer",
+  "faces": {
+   "neutral": "a sullen, angry glare, the full mouth hard",
+   "happy": "a mocking, defiant sneer",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage, the green eyes wide and the brows furious"
+  },
+  "sheet": {
+   "idle": "the feet a short pace apart as the ankle chain allows, the unlit baton held upright in her right fist, the broken links swinging from her wrists, glaring to the right",
+   "windup": "the feet a short pace apart as the ankle chain allows, the baton twirled up beside her right shoulder, the broken links swinging",
+   "attack": "the feet a short pace apart as the ankle chain allows, a whirling baton strike to the right, the broken wrist chain lashing out, a ring of flame flaring from the baton's tip as it sweeps out to the right at full reach",
+   "hurt": "knocked back a short step, the baton clutched to her chest in her right fist, the left arm up, a snarl, the wrap top frayed at its loose ends, the skirt hem torn, the wrap top and shorts stay on and whole",
+   "victory": "the feet a short pace apart as the ankle chain allows, the broken links shaken at the sky with one fist at head height, the baton in her other fist, a mocking sneer",
+   "serious": "feet as far apart as the ankle chain allows, the baton held upright before her, the broken links hanging from her wrists, a furious snarl to the right",
+   "leisure": "the feet a short pace apart as the ankle chain allows, a few slow dance steps alone with the eyes shut, the baton turning in her fingers, the broken links swaying",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the ankle chain staked to an iron ring by her feet, the baton upright against her shoulder",
+    "a": "glaring to the right",
+    "b": "tugging at the broken links on one wrist, the jaw clenched"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "the feet a short pace apart as the ankle chain allows, performing a sullen baton twirl, the broken links swinging",
+    "a": "the baton spun upright beside her shoulder",
+    "b": "the baton passed behind her back to her other hand, a glare"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the unlit baton upright in her right fist as in idle, the broken links swinging from her wrists",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the unlit baton upright in her right fist, the broken links hanging from her wrists"
+  },
+  "_sheet": {
+   "id": "northerner-woman/artistry",
+   "cls": "Work",
+   "heritage": "slavic",
+   "skin": null,
+   "look": "a Slavic face: wide high cheekbones, a straight short nose, blazing green eyes under furious brows, a full mouth, a wild mane of flame-red hair, fair skin",
+   "body_note": "fair bare midriff, arms and long legs",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "hot-blooded",
+   "before": "a fire-dancer who spun burning batons at the solstice fairs and spat at the lord who tried to buy her",
+   "rags_cut": "bare",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+   ],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "negotiation": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 175,
+  "skill": "Negotiation",
+  "name": "Nordic walrus-ivory trader thrall",
+  "body": "a slender adult build: a modest bust, a slim waist, long legs, porcelain-pale skin on her slender arms and waist",
+  "face": "a Nordic face: a fine narrow nose, sharp high cheekbones, a teasing smile, half-closed ice-blue eyes, sleek ice-blond hair falling over one eye, porcelain-pale skin, a mature face",
+  "details": "a teal glass bead earring, kept from her old life",
+  "clothes": "a faded grey linen dress wrapped snug to her figure over a laced linen bodice covering the bust and knotted at one hip; restraints: iron manacles on both wrists joined by a short chain",
+  "gear": "a set of wooden tally sticks",
+  "colors": [
+   "grey",
+   "sacking",
+   "teal"
+  ],
+  "personality": "teasing, smooth, always angling for a better deal",
+  "expression": "a warm, knowing wink",
+  "persona": "Charmer",
+  "temperament": "Charmer",
+  "weight": "middle",
+  "splash": "glancing back over one shoulder mid-turn, the wooden tally sticks fanned out beside her cheek in her chained hands like playing cards, one hip cocked, the ice-blond hair swinging off one eye, a warm knowing wink at the viewer",
+  "faces": {
+   "neutral": "a sly, warm little smile",
+   "happy": "a playful wink and a grin",
+   "serious": "the brows lowered, the lips pursed",
+   "shocked": "the eyes wide, a hand to the mouth, the cheeks pink"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the tally sticks fanned in her chained hands at her chest, a sly smile to the right",
+   "windup": "feet apart, the tally sticks drawn up beside her right shoulder in both chained hands, a wink",
+   "attack": "feet apart with the front foot forward, a flick of both chained hands to the right, the wooden tally sticks fanning out to the right like thrown knives",
+   "hurt": "stumbling back a step, feet apart, the tally sticks clutched to her chest in both chained hands, a wince through gritted teeth, the dress torn at the hem below the knee, the bodice and dress stay on and whole over the bust and hips",
+   "victory": "feet crossed at the ankles, one tally stick tapped against her chin in her chained hands, a playful wink and a grin",
+   "serious": "feet apart, the tally sticks held tight at her chest in both chained hands, the brows lowered, the lips pursed, eyes to the right",
+   "leisure": "weight on one hip, twirling one tally stick through her fingers like a baton, the chained hands at her waist, humming",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, counting the tally sticks in her lap with her chained hands",
+    "a": "counting, the lips moving",
+    "b": "a satisfied little smile, the eyes half closed"
+   },
+   "work": {
+    "trade": "Negotiation",
+    "pose": "feet apart, trading at the market, counting a deal off on the notches of one tally stick in her chained hands",
+    "a": "one tally stick held up, a thumbnail on its notches, a sly look",
+    "b": "the tally sticks shuffled together in her chained hands, a satisfied wink"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the tally sticks fanned in her chained hands at her chest as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the tally sticks fanned in her chained hands at her chest"
+  },
+  "_sheet": {
+   "id": "northerner-woman/negotiation",
+   "cls": "Work",
+   "heritage": "nordic",
+   "skin": null,
+   "look": "a Nordic face: a fine narrow nose, sharp high cheekbones, a teasing smile, half-closed ice-blue eyes, sleek ice-blond hair falling over one eye, porcelain-pale skin",
+   "body_note": "pale slender arms and waist",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "smug tease",
+   "before": "an ivory trader who sold walrus tusk to southern merchants at three times its worth, with a smile",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "leadership": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 176,
+  "skill": "Leadership",
+  "name": "Nordic raid-captain thrall",
+  "body": "a strong curvy adult build: a full bust, a narrow waist, round hips, strong arms, fair freckled skin on her shoulders and the cleavage at the open neck",
+  "face": "a Nordic face: a strong hooked nose, wide high cheekbones, a hard jaw, fierce ice-grey eyes, short wild copper-red hair, fair skin with freckles, fine lines at the eyes, a mature face",
+  "details": "a sea-blue enamel arm ring, kept from her old life",
+  "clothes": "a sleeveless sackcloth shirt with a low open neckline, the bust fully covered, loose dun trousers wrapped at the calves, bare feet; restraints: a heavy iron chain round her waist, looped once like a belt, and iron fetters at both ankles joined by a short chain",
+  "gear": "a work-gang tally board",
+  "colors": [
+   "sackcloth",
+   "dun",
+   "sea blue"
+  ],
+  "personality": "hot-tempered, proud, a captain who will not be broken",
+  "expression": "a furious snarl, the teeth gritted",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "heavy",
+  "splash": "half-turned mid-shout, swinging the tally board out to point to the side like a captain's blade, one foot stamped forward as the ankle chain allows, the waist chain swinging, a furious snarl at the viewer",
+  "faces": {
+   "neutral": "a sullen, angry glare",
+   "happy": "a mocking, defiant sneer, never a friendly smile",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage, the eyes wide and the brows furious, the freckled nose wrinkled"
+  },
+  "sheet": {
+   "idle": "the feet a short pace apart as the ankle chain allows, the tally board held upright under one arm, the other fist on her hip, a snarl to the right",
+   "windup": "the feet a short pace apart as the ankle chain allows, the tally board drawn back beside her right shoulder in both hands",
+   "attack": "the feet a short pace apart as the ankle chain allows, a hard two-handed swat of the tally board out to the right, the board cracking out at full reach, the waist chain swinging",
+   "hurt": "knocked back a short step, the tally board held up before her chest, the other arm out, a snarl through gritted teeth, the trouser legs torn at the knees, the shirt and trousers stay on and whole over the bust and hips",
+   "victory": "the feet a short pace apart as the ankle chain allows, the tally board shaken at the sky in one fist at head height, roaring a captain's war cry",
+   "serious": "feet as far apart as the ankle chain allows, the arms folded over the tally board, glaring to the right",
+   "leisure": "the feet a short pace apart as the ankle chain allows, the tally board under her arm, twisting the sea-blue arm ring round her arm, the eyes far off to the right as if at sea",
+   "rest": {
+    "pose": "sitting cross-legged with the tally board across her knees, her chin in her fist",
+    "a": "glaring to the right",
+    "b": "a scornful huff"
+   },
+   "work": {
+    "trade": "Leadership",
+    "pose": "the feet a short pace apart as the ankle chain allows, calling the drill on the training ground, barking orders and pointing with the tally board",
+    "a": "the tally board pointed out to the right, the mouth open barking",
+    "b": "the tally board slapped against her palm, a glare"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the front heel down, the tally board held upright under one arm as in idle, the waist chain swinging",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the tally board upright under one arm, the waist chain hanging"
+  },
+  "_sheet": {
+   "id": "northerner-woman/leadership",
+   "cls": "Work",
+   "heritage": "nordic",
+   "skin": null,
+   "look": "a Nordic face: a strong hooked nose, wide high cheekbones, a hard jaw, fierce ice-grey eyes, short wild copper-red hair, fair skin with freckles",
+   "body_note": "fair freckled shoulders and cleavage at the open neck",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "hot-blooded",
+   "before": "a longship captain who led her own crew on twenty raids before a bigger crew caught her",
+   "rags_cut": "open",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "a heavy chain wound once round the waist"
+   ],
+   "collar": "none"
+  }
+ },
+ "intimidation": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 178,
+  "skill": "Intimidation",
+  "name": "Nordic town-lockup jailer thrall",
+  "body": "a tall athletic adult build: strong shoulders, a firm bust, a toned waist, powerful legs, fair ruddy skin on her strong arms and shoulders",
+  "face": "a Nordic face: a long straight nose, high broad cheekbones, a broad strong chin, earnest pale blue eyes, flaxen hair tied in a short tail at the nape, fair ruddy skin, a mature face",
+  "details": "a dented brass badge from her old post, pinned to her vest, kept from her old life",
+  "clothes": "a sleeveless oatmeal wool vest laced loosely with a low neckline over a wrapped linen chest cloth, the bust fully covered, knee-length grey trousers, hide sandals; restraints: a single iron cuff on one ankle, unchained",
+  "gear": "a heavy water pail",
+  "colors": [
+   "oatmeal",
+   "grey",
+   "brass"
+  ],
+  "personality": "dutiful, earnest, takes even thrall work seriously",
+  "expression": "a focused, satisfied look, the brows knit with duty",
+  "persona": "Earnest worker",
+  "temperament": "Earnest worker",
+  "weight": "light",
+  "splash": "heaving the heavy water pail up to chest height in both hands mid-stride, water sloshing over the rim, the shoulders squared, a focused satisfied look at the viewer, the brows knit with duty",
+  "faces": {
+   "neutral": "an earnest, attentive look, the brows knit with duty",
+   "happy": "a proud, honest grin",
+   "serious": "a focused frown, the brows knit",
+   "shocked": "the eyes turned to big white dots, a squiggle mouth, a huge sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, the water pail held at her side in her right hand, the other fist on her hip, the iron cuff on her ankle, an earnest look to the right",
+   "windup": "feet apart, the water pail drawn up to her chest in both hands, ready to throw",
+   "attack": "feet apart with the front knee bent, a two-handed slosh of the water pail to the right, a sheet of cold water flying out to the right at full reach",
+   "hurt": "stumbling back a step with the feet apart, the pail clutched to her chest in both arms, a grimace through gritted teeth, the vest torn at the hem and the trousers torn at the knees, the chest cloth and the trousers stay on and whole",
+   "victory": "feet together, a crisp salute at her brow with one hand, the water pail at her side in the other, a proud grin",
+   "serious": "feet planted apart, the arms folded, the water pail at her feet, a stern jailer's stare to the right",
+   "leisure": "feet apart, the water pail at her feet, polishing the dented brass badge on her vest with her thumb, a proud small smile",
+   "rest": {
+    "pose": "sitting on the upturned water pail with her knees together, the elbows on her knees",
+    "a": "watching to the right, alert",
+    "b": "a quick stretch of the neck, the eyes shut"
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "feet apart, on duty in the thrall yard, rattling one ring of iron keys in her raised hand, the water pail at her feet",
+    "a": "the ring of iron keys rattled at shoulder height, a stern look, the pail at her feet",
+    "b": "the ring of keys clapped into her palm, a firm nod, the pail at her feet"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the iron cuff on her left ankle, the water pail held at her side in her right hand as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the iron cuff on her left ankle, the water pail at her side in her right hand, the free arm at her side"
+  },
+  "_sheet": {
+   "id": "northerner-woman/intimidation",
+   "cls": "Work",
+   "heritage": "nordic",
+   "skin": null,
+   "look": "a Nordic face: a long straight nose, high broad cheekbones, a broad strong chin, earnest pale blue eyes, flaxen hair tied in a short tail at the nape, fair ruddy skin",
+   "body_note": "fair ruddy strong arms and shoulders",
+   "body_hair": null,
+   "body": "athletic",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "earnest hard worker",
+   "before": "the jailer of a market town's lockup, who kept its drunks and thieves in line with a look",
+   "rags_cut": "open",
+   "pieces": [
+    "one iron cuff at an ankle, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "lore": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 177,
+  "skill": "Lore",
+  "name": "Nordic tide-calendar keeper thrall",
+  "body": "a voluptuous adult build: a large bust, a narrow waist, wide hips, snow-pale skin on her arms, a full figure under the snug dress",
+  "face": "a Nordic face: a narrow nose, sharp high cheekbones, a firm chin, cool violet-grey eyes, long silver-white hair in a straight fall, snow-pale skin, a mature face",
+  "details": "a lapis-blue bead on a cord at her wrist, kept from her old life",
+  "clothes": "a long-sleeved faded bone linen dress wrapped snug to her figure over a laced linen bodice covering the bust and tied at the waist with dark cord, ink spots on the sleeves; no restraints",
+  "gear": "a closed ledger and a quill",
+  "colors": [
+   "bone",
+   "cord dun",
+   "lapis"
+  ],
+  "personality": "cool, precise, distant",
+  "expression": "a blank, unreadable look, the eyes level",
+  "persona": "Cold",
+  "temperament": "Cold",
+  "weight": "none",
+  "splash": "spinning a quarter-turn on her heel, snapping the closed ledger shut at arm's length in one hand, the quill twirled in the other, the silver-white hair swinging out in a straight fall, a cool blank unreadable face at the viewer",
+  "faces": {
+   "neutral": "a blank, unreadable look, the eyes level",
+   "happy": "the faintest hint of a smile at one corner of the mouth",
+   "serious": "a cold, level stare",
+   "shocked": "a rare crack: the violet-grey eyes slightly widened, one brow lifting"
+  },
+  "sheet": {
+   "idle": "feet together, the weight on one hip, the closed ledger held against her chest in her left arm, the quill in her right hand at her chin, a blank look to the right",
+   "windup": "feet apart, the closed ledger drawn up beside her right shoulder in both hands, its flat edge out",
+   "attack": "feet apart with the front foot forward, a hard backhand fling of the closed ledger to the right, the ledger spinning out flat to the right at full reach, the quill in her left hand",
+   "hurt": "stumbling back a step, feet apart, the ledger clutched to her chest, the quill in her other fist, a hiss through gritted teeth, the dress torn at the sleeves and the hem below the knee, the bodice and dress stay on and whole",
+   "victory": "feet together, the ledger tucked under her arm, the quill tucked behind one ear, the faintest hint of a smile",
+   "serious": "feet apart, the ledger open on her forearm, the quill poised above it, a cold level stare to the right",
+   "leisure": "feet together, gazing up and to the right as if at the stars, tracing a slow line in the air with the quill, the ledger under her arm",
+   "rest": {
+    "pose": "sitting with her legs out crossed at the ankle, leaning back on one hand, the ledger in her lap",
+    "a": "the eyes closed, perfectly still",
+    "b": "the eyes opened on the right, blank"
+   },
+   "work": {
+    "trade": "Lore",
+    "pose": "feet apart, keeping the company's records, the ledger open on her forearm, the quill moving over its page",
+    "a": "the ledger open on her forearm, the quill tip set to the page",
+    "b": "the quill drawn across the ledger page in a line of tally strokes"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the closed ledger held against her chest in her left arm as in idle, the quill in her right hand",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the closed ledger against her chest in her left arm, the quill in her right hand"
+  },
+  "_sheet": {
+   "id": "northerner-woman/lore",
+   "cls": "Work",
+   "heritage": "nordic",
+   "skin": null,
+   "look": "a Nordic face: a narrow nose, sharp high cheekbones, a firm chin, cool violet-grey eyes, long silver-white hair in a straight fall, snow-pale skin",
+   "body_note": "pale arms and a full figure under the snug dress",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "kuudere",
+   "before": "the keeper of a harbour's tide and star calendar, who told the fleet when to sail",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "smithing": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 172,
+  "skill": "Smithing",
+  "name": "Nordic forge-striker thrall",
+  "body": "an athletic adult build: broad shoulders, a firm bust, a toned waist with cut abs, strong legs, ruddy fair skin on her strong arms, shoulders and bare midriff",
+  "face": "a Nordic face: a strong straight nose, wide rosy cheekbones, a square jaw, warm sky-blue eyes with laugh lines, strawberry-blond hair cropped short above the ears, ruddy skin with soot on one cheek, a mature face",
+  "details": "a small copper ring on one thumb, kept from her old life",
+  "clothes": "a short sackcloth wrap top wrapped firmly over the bust and short scorched dun trousers to mid-thigh, her midriff and legs bare, a scorched strip of hide tied at the waist, bare feet; restraints: only a thin iron band collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "gear": "a pair of smith's tongs",
+  "colors": [
+   "sackcloth",
+   "scorched dun",
+   "copper"
+  ],
+  "personality": "sweet, warm, devoted to whoever she works for",
+  "expression": "a warm, devoted smile",
+  "persona": "Devoted",
+  "temperament": "Devoted",
+  "weight": "light",
+  "splash": "hurrying forward mid-stride, the smith's tongs clutched eagerly to her chest in both hands, leaning in with her shoulders forward, the cropped hair tousled, a warm devoted smile at the viewer, eager to help",
+  "faces": {
+   "neutral": "a gentle, attentive look",
+   "happy": "a glowing, adoring smile, the laugh lines deep",
+   "serious": "a worried frown, eager to help",
+   "shocked": "dismay: the eyes wide, a hand to the chest"
+  },
+  "sheet": {
+   "idle": "feet apart, bouncing on her toes, the smith's tongs held in both hands at her chest, a warm smile to the right",
+   "windup": "feet apart, the tongs drawn up beside her right shoulder in one hand, the jaws open",
+   "attack": "a quick lunge to the right with the front knee bent, the long tongs snapping out to the right at full reach and clacking shut, sparks bursting at their jaws",
+   "hurt": "stumbling back a step, feet apart, the tongs held to her chest in her right hand, the left arm out, a grimace through gritted teeth, the trouser hems torn, the hide strip torn loose, the wrap top and trousers stay on and whole",
+   "victory": "up on her toes, the smith's tongs hugged to her chest in both hands, beaming with an adoring smile to the right",
+   "serious": "feet apart, the smith's tongs held upright before her in both hands, a worried eager frown to the right",
+   "leisure": "feet apart, the tongs hooked in the hide strip at her waist, spinning the copper ring on her thumb, a fond little smile",
+   "rest": {
+    "pose": "sitting with one knee up and her arm across it, the smith's tongs dangling from her hand, eating one apple",
+    "a": "a big bite of the apple",
+    "b": "a happy sigh, the cheeks full"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "bent at the waist with her feet apart, at the forge, turning one glowing iron bar on a small anvil at knee height with the smith's tongs",
+    "a": "the tongs gripping the glowing iron bar on the small anvil",
+    "b": "the bar flipped over in the tongs on the small anvil, sparks flying"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the smith's tongs in her right hand at her side as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the smith's tongs in her right hand at her side, the free arm at her side"
+  },
+  "_sheet": {
+   "id": "northerner-woman/smithing",
+   "cls": "Work",
+   "heritage": "nordic",
+   "skin": null,
+   "look": "a Nordic face: a strong straight nose, wide rosy cheekbones, a square jaw, warm sky-blue eyes with laugh lines, strawberry-blond hair cropped short above the ears, ruddy skin with soot on one cheek, a mature face",
+   "body_note": "ruddy fair strong arms, shoulders and bare midriff",
+   "body_hair": null,
+   "body": "athletic",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "sweetheart",
+   "before": "a smith's striker who swung the big hammer for an old smith she adored",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "roguery": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 173,
+  "skill": "Roguery",
+  "name": "Nordic ferry-smuggler thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, round hips, fair skin on her forearms, a curvy figure",
+  "face": "a Nordic face: a long straight nose, high broad cheekbones, a lazy smile, sleepy grey-green eyes, messy platinum hair in a loose bun with strands falling, fair skin, fine lines at the eyes, a mature face",
+  "details": "a gold-wire fish-hook charm on a cord at her wrist, kept from her old life",
+  "clothes": "a long-sleeved ash-grey wool dress to the shin, hitched at one hip, a sacking shawl, bare feet; restraints: a riveted iron band collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, and iron manacles on both wrists joined by a short chain",
+  "gear": "a basket of eggs on one hip",
+  "colors": [
+   "ash grey",
+   "sacking",
+   "gold"
+  ],
+  "personality": "lazy, unbothered, quietly amused at everyone",
+  "expression": "a calm, amused half-smile",
+  "persona": "Unruffled",
+  "temperament": "Unruffled",
+  "weight": "middle",
+  "splash": "swaying lazily mid-step, tossing one egg up from the basket on her hip and catching it in her chained hands without looking, the loose bun slipping, a calm amused half-smile at the viewer",
+  "faces": {
+   "neutral": "a relaxed, amused look, the sleepy eyes half shut",
+   "happy": "a lazy, knowing smile",
+   "serious": "a cool, level look, unhurried",
+   "shocked": "one eyebrow raised in mild surprise"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the basket of eggs on her left hip, the chained hands resting on its rim, an amused half-smile to the right",
+   "windup": "feet apart, one egg drawn back beside her ear in both chained hands, the basket on her hip",
+   "attack": "feet apart with the front foot forward, a lazy lob of three eggs to the right from both chained hands, the eggs arcing out and splattering to the right, the basket on her hip",
+   "hurt": "stumbling back a step with the feet apart, the basket clutched to her chest in both chained hands, a wince through gritted teeth, the dress torn at the sleeves and the hem below the knee, the shawl torn, the dress stays on and whole over the bust and hips",
+   "victory": "feet crossed at the ankles, one egg balanced on a fingertip of her chained hands at shoulder height, the basket on her hip, a lazy knowing smile",
+   "serious": "feet apart, the basket on her hip, both chained hands holding one egg up before her eye, a cool level look to the right",
+   "leisure": "leaning back lazily on one hip, the basket on her hip, the chained hands twirling the gold-wire fish-hook charm on its cord at her wrist, humming",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the basket of eggs in her lap, eating one boiled egg with her chained hands",
+    "a": "a slow bite of the egg",
+    "b": "chewing, the eyes half shut"
+   },
+   "work": {
+    "trade": "Roguery",
+    "pose": "serving at the salon with court manners, presenting one egg on her palm with a slow lazy curtsy, the basket on her hip, the chained hands together",
+    "a": "one egg presented on her palm in a slow curtsy, the feet together",
+    "b": "rising with a lazy wink, the egg tucked back into the basket, the feet apart"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the basket of eggs on her left hip, the chained hands on its rim as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the basket of eggs on her left hip, the chained hands on its rim"
+  },
+  "_sheet": {
+   "id": "northerner-woman/roguery",
+   "cls": "Work",
+   "heritage": "nordic",
+   "skin": null,
+   "look": "a Nordic face: a long straight nose, high broad cheekbones, a lazy smile, sleepy grey-green eyes, messy platinum hair in a loose bun with strands falling, fair skin",
+   "body_note": "fair forearms and a curvy figure",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "lazy / laid-back",
+   "before": "a ferrywoman who carried more smuggled goods than passengers and never once hurried",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "animal-handling": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 175,
+  "skill": "Animal Handling",
+  "name": "Nordic mountain dairymaid thrall",
+  "body": "a voluptuous adult build: a large bust, a narrow waist, wide hips, rosy fair skin on her arms, a full figure in the snug wrap",
+  "face": "a Nordic face: a small nose, high rounded cheekbones, a soft full mouth, relaxed grey-blue eyes, long wavy white-blond hair over one shoulder, rosy skin, fine lines at the eyes, a strong jaw, a mature face",
+  "details": "a rose-pink painted wooden comb in her hair, kept from her old life",
+  "clothes": "an oatmeal linen dress wrapped snug to her figure over a laced linen bodice covering the bust, sleeves rolled, tied at the waist with a sacking strip, hide clogs; no restraints",
+  "gear": "a wooden milk pail",
+  "colors": [
+   "oatmeal",
+   "sacking",
+   "rose pink"
+  ],
+  "personality": "warm, unflappable, big-sisterly",
+  "expression": "a calm, amused half-smile, warm at the eyes, as if nothing could hurry her",
+  "persona": "Unruffled",
+  "temperament": "Unruffled",
+  "weight": "none",
+  "splash": "leaning back on one foot with a laugh, holding the sloshing milk pail out to the side at arm's length to keep it off her dress, the other hand thrown up, the white-blond hair swinging, a calm amused half-smile at the viewer",
+  "faces": {
+   "neutral": "a relaxed, amused look, warm at the eyes",
+   "happy": "a lazy, knowing smile",
+   "serious": "a cool, level look, unhurried",
+   "shocked": "one eyebrow raised in mild surprise, a little \"oh\""
+  },
+  "sheet": {
+   "idle": "feet apart, the weight on one hip, the wooden milk pail hanging from her right hand and swinging gently, an amused look to the right",
+   "windup": "feet apart, the milk pail drawn up across her chest in both hands",
+   "attack": "feet apart with the front foot forward, a round-arm fling of the milk pail to the right, a long splash of milk arcing out to the right at full reach",
+   "hurt": "stumbling back a step with the feet apart, the milk pail hugged to her chest in both arms, a wince through gritted teeth, the dress torn at the sleeves and the hem below the knee, the bodice and the dress stay on and whole over the bust and hips",
+   "victory": "feet apart, the milk pail raised at chest height in a toast, a lazy warm laugh",
+   "serious": "feet apart, the milk pail set at her feet, the hands on her hips, a cool level look to the right",
+   "leisure": "feet together, combing her long hair with the rose-pink wooden comb, the milk pail at her feet",
+   "rest": {
+    "pose": "sitting on the upturned milk pail with her legs crossed at the ankle",
+    "a": "a big lazy stretch of both arms at head height",
+    "b": "the chin in one hand, smiling"
+   },
+   "work": {
+    "trade": "Animal Handling",
+    "pose": "crouched with her knees together beside one small goat, milking it into the wooden milk pail",
+    "a": "both hands squeezing, milk streaming into the wooden pail, the goat beside her",
+    "b": "the wooden pail lifted, a satisfied smile, the goat beside her"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the wooden milk pail hanging from her right hand as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the wooden milk pail hanging from her right hand, the free arm at her side"
+  },
+  "_sheet": {
+   "id": "northerner-woman/animal-handling",
+   "cls": "Work",
+   "heritage": "nordic",
+   "skin": null,
+   "look": "a Nordic face: a small nose, high rounded cheekbones, a soft full mouth, relaxed grey-blue eyes, long wavy white-blond hair over one shoulder, rosy skin",
+   "body_note": "rosy fair arms and a full figure in the snug wrap",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "onee-san",
+   "before": "the dairywoman of a mountain farm who milked forty goats before dawn and laughed at the cold",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "doctor": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 170,
+  "skill": "Doctor",
+  "name": "Slavic poultice-healer thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, round hips, pale fair skin on her forearms and long capable hands",
+  "face": "a Slavic face: a long face with high wide cheekbones, a straight nose with a small bump, lowered blue-grey eyes, soft straight brows, a small serious mouth, pale strawberry-blond hair in a low plain braid, pale fair skin, a grown woman in her thirties, a mature face",
+  "details": "a lavender-dyed linen kerchief tied round her wrist, kept from her old life",
+  "clothes": "an ash-grey linen dress wrapped snug to her figure over a laced linen bodice covering the bust, sleeves rolled to the elbow, a small pouch of herbs tied at the waist; no restraints",
+  "gear": "a clay pot of salve",
+  "colors": [
+   "ash grey",
+   "linen",
+   "lavender"
+  ],
+  "personality": "quiet, shy, gentle with the sick",
+  "expression": "a shy, blushing glance away",
+  "persona": "Shy",
+  "temperament": "Shy",
+  "weight": "none",
+  "splash": "twisting half away mid-step with the clay pot of salve clutched to her chest in both hands, one shoulder raised shyly, the braid swinging, her face to the viewer, the eyes slid shyly aside in a blushing glance",
+  "faces": {
+   "neutral": "a shy look, the eyes lowered",
+   "happy": "a small, bashful smile, the cheeks pink",
+   "serious": "a nervous, determined frown",
+   "shocked": "flustered: the face bright red, the eyes wide, steam puffing from her ears"
+  },
+  "sheet": {
+   "idle": "feet together, the weight on one foot, the clay pot held in both hands at her chest, the head bowed, the eyes lowered, glancing to the right",
+   "windup": "feet apart, the clay pot drawn up beside her shoulder, the eyes squeezed shut",
+   "attack": "feet apart with the front foot forward, a flustered underarm toss of the open clay pot to the right, a long sticky splash of salve flying out to the right at full reach",
+   "hurt": "stumbling back a step with the feet apart, the clay pot clutched to her chest in both hands, a wince through clenched teeth, the dress torn at the sleeves and the hem below the knee, the bodice and the dress stay on and whole over the bust and hips",
+   "victory": "feet together, the clay pot hugged to her chest, a small bashful smile, the eyes lowered",
+   "serious": "feet apart, the clay pot held out before her in both hands, a nervous determined frown to the right",
+   "leisure": "feet together, the clay pot in the crook of her arm, sniffing one sprig of herbs from the pouch at her waist, the eyes closed, a small private smile",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the clay pot in her lap",
+    "a": "rubbing salve into her own hands, the eyes lowered",
+    "b": "a quiet sigh, the eyes closed"
+   },
+   "work": {
+    "trade": "Doctor",
+    "pose": "feet apart, making remedies for the infirmary, stirring the salve in the clay pot with one wooden spatula",
+    "a": "the wooden spatula stirring in the clay pot at her chest",
+    "b": "the spatula lifted, a dab of salve checked on it, the clay pot at her chest"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the clay pot held at her chest in her right hand as in idle, the left arm at her side",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the clay pot held at her chest in her right hand"
+  },
+  "_sheet": {
+   "id": "northerner-woman/doctor",
+   "cls": "Work",
+   "heritage": "slavic",
+   "skin": null,
+   "look": "a Slavic face: a long face with high wide cheekbones, a straight nose with a small bump, lowered blue-grey eyes, soft straight brows, a small serious mouth, pale strawberry-blond hair in a low plain braid, pale fair skin, a grown woman in her thirties",
+   "body_note": "pale fair forearms and long capable hands",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "dandere",
+   "before": "a village healer who made poultices and set fevers right, and could barely speak to the patients she saved",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "alchemy": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 172,
+  "skill": "Alchemy",
+  "name": "Slavic lamp-oil distiller thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, round hips, pale fair skin on her forearms spotted with old stains",
+  "face": "a Slavic face: wide high cheekbones, a strong short nose, steady grey eyes with fine lines, a firm mouth, short choppy silver-grey hair gone grey early, pale fair skin, a mature face",
+  "details": "a little blue glass vial on a cord at her wrist, kept from her old life",
+  "clothes": "a dun linen tunic and leggings wrapped snug with strips of sacking, a wrapped linen chest cloth under the tunic, stained dark at the hem, hide boots; restraints: only a broad hinged iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "gear": "a jug of lamp oil",
+  "colors": [
+   "dun",
+   "sacking",
+   "blue glass"
+  ],
+  "personality": "tough, patient, has survived worse",
+  "expression": "a calm, tired, steady look, the mouth set firm",
+  "persona": "Enduring",
+  "temperament": "Enduring",
+  "weight": "light",
+  "splash": "swinging the jug of lamp oil up to pour mid-stride, a thin stream of golden oil arcing from its spout without a drop spilled, the free arm out for balance, a calm, tired, steady look at the viewer",
+  "faces": {
+   "neutral": "a calm, steady look, the mouth set firm",
+   "happy": "a slow, quiet smile, the fine lines deepening",
+   "serious": "a hard, level stare",
+   "shocked": "the eyes wide, the brows up, a sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, the weight on her back foot, the jug of lamp oil hanging from her right hand by its handle, a steady look to the right",
+   "windup": "feet apart, the jug drawn up beside her shoulder, a spark kindling at its spout",
+   "attack": "feet apart with the front knee bent, a fling of the jug's spout to the right, a stream of lamp oil catching fire and rolling out to the right as a ribbon of flame",
+   "hurt": "stumbling back a step, feet apart, the jug hugged to her chest in both arms, a grimace through gritted teeth, the tunic sleeves and the leggings torn at the knees, the tunic stays on and whole over the bust and hips",
+   "victory": "feet apart, the jug of lamp oil raised at shoulder height, the other hand on her hip, a slow quiet smile",
+   "serious": "feet apart, the jug held before her chest in both hands, a hard level stare to the right",
+   "leisure": "feet apart, the jug at her feet, holding the little blue glass vial on its cord at her wrist up to the light, a faint smile",
+   "rest": {
+    "pose": "sitting upright with her legs stretched out crossed at the ankle, the jug of lamp oil against her hip",
+    "a": "a long slow breath",
+    "b": "rubbing her neck, the eyes closed"
+   },
+   "work": {
+    "trade": "Alchemy",
+    "pose": "feet apart, filling lamps in the lab, pouring lamp oil from the jug into one small clay lamp held in her other hand",
+    "a": "the jug tipped, oil running into the small clay lamp",
+    "b": "the jug upright, the small clay lamp held up full and checked"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the jug of lamp oil hanging from her right hand by its handle as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the near knee lifted as it passes, the body at its highest, the jug of lamp oil hanging from her right hand, the free arm at her side"
+  },
+  "_sheet": {
+   "id": "northerner-woman/alchemy",
+   "cls": "Work",
+   "heritage": "slavic",
+   "skin": null,
+   "look": "a Slavic face: wide high cheekbones, a strong short nose, steady grey eyes with fine lines, a firm mouth, short choppy silver-grey hair gone grey early, pale fair skin",
+   "body_note": "pale fair forearms spotted with old stains",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "tough survivor",
+   "before": "a distiller who rendered lamp oil in a reeking riverside shed and survived two fires there",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ }
+}

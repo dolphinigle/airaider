@@ -1,0 +1,1513 @@
+{
+ "melee": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 180,
+  "skill": "Melee",
+  "name": "Orc pit-brawler thrall",
+  "body": "a tall, slender adult build: a firm full bust, a toned bare midriff, long strong legs, light sage-green orc skin on her bare arms and midriff",
+  "face": "light sage-green orc skin, a high black ponytail, fierce narrowed amber eyes, sharp brows, a sharp chin, two small lower tusks, a mature face",
+  "details": "a red-dyed bone bead in her ponytail, kept from her old life",
+  "clothes": "a short ash wrap top tied at the back, wrapped in two thick layers over the bust, snug frayed dun shorts to mid-thigh, bare feet; restraints: plain rough iron manacles on both wrists, dark and worn, not joined",
+  "gear": "a padded training-dummy arm",
+  "colors": [
+   "ash",
+   "dun",
+   "red"
+  ],
+  "personality": "prickly, proud, hot-tempered",
+  "expression": "an angry, defiant glare",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "light",
+  "splash": "pivoting on one bare foot into a hooking punch with her whole lean body, the padded training-dummy arm swung like a club in her other fist, the ponytail whipping, an angry defiant glare at the viewer past her small tusks",
+  "faces": {
+   "neutral": "a sullen, angry glare, the chin up",
+   "happy": "a mocking sneer, one small tusk bared, never friendly",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage: the amber eyes wide, the sharp brows furious, the ponytail flicked up"
+  },
+  "sheet": {
+   "idle": "bouncing on the balls of her feet in a fighter's stance, the padded dummy arm upright in her right fist, the left manacled fist raised by her chin, glaring past her tusks to the right",
+   "windup": "feet apart, body coiled, the padded dummy arm drawn up upright behind her right shoulder in one fist, the left fist guarding her chin, teeth bared behind the small tusks",
+   "attack": "a fast step forward onto the front foot, the back heel up, a spinning backfist swing of the padded dummy arm out to the right at full reach, ending inside the box, the tusks bared",
+   "hurt": "hit from the right, knocked back a step, feet apart, the dummy arm raised to guard in her right fist, the left fist at her chin, a snarl through gritted tusks, the wrap top and shorts stay on and whole",
+   "victory": "feet apart, both manacled fists punched up at head height, the padded dummy arm in one of them, a mocking defiant sneer off one tusk",
+   "serious": "a low fighter's crouch on the balls of her feet, the padded dummy arm held up before her like a shield, a furious tusked snarl to the right",
+   "leisure": "feet apart, the dummy arm clamped under one arm, retying her high ponytail round the red bead with both hands, eyes shut, a rare unguarded breath, the small tusks showing",
+   "rest": {
+    "pose": "sitting with her legs stretched out and crossed at the ankle, leaning back on both hands, the padded dummy arm across her lap, the small tusks showing",
+    "a": "chin up, glaring to the right",
+    "b": "eyes shut, blowing a strand of hair off her face"
+   },
+   "work": {
+    "trade": "Leadership",
+    "pose": "drill-yard trainer, feet apart, pointing out to the right with the padded dummy arm and barking the count past her tusks",
+    "a": "the padded dummy arm pointed out to the right at chest height, mouth wide in a bark",
+    "b": "the padded dummy arm slapped into her other palm, one bare foot stamped, glaring to the right"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the padded dummy arm in her right fist at her side, the free fist swinging, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the padded dummy arm in her right fist at her side, the free fist swinging, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/melee",
+   "cls": "Melee",
+   "heritage": null,
+   "skin": null,
+   "look": "light sage-green orc skin, a high black ponytail, fierce narrowed amber eyes, sharp brows, a sharp chin, two small lower tusks, a mature face",
+   "body_note": "a tall slender build: a firm full bust, a toned bare midriff, long strong legs",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "tsundere",
+   "before": "brawled in border-town pits for coin and swore she would never lose",
+   "rags_cut": "bare",
+   "pieces": [
+    "iron manacles at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ },
+ "ranged": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 181,
+  "skill": "Ranged",
+  "name": "Orc boar-hunter thrall",
+  "body": "an athletic adult build: broad strong shoulders, a firm full bust, hard arms and thighs, warm grass-green orc skin",
+  "face": "warm grass-green orc skin, a thick black braid coiled round her head, bright eager brown eyes, strong brows, a wide grin, two strong lower tusks, a mature face",
+  "details": "an orange-dyed feather in her braid, kept from her old life",
+  "clothes": "a long-sleeved faded oatmeal tunic to the knee, belted tight with a cloth strip, the sleeves pushed up, bare feet; restraints: a rawhide collar, stitched and tied with cord, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "gear": "a bundle of arrow shafts to fletch",
+  "colors": [
+   "oatmeal",
+   "dun belt",
+   "orange"
+  ],
+  "personality": "a hardy toiler: tireless, cheerful, glad of hard work and heavy loads",
+  "expression": "a broad, satisfied grin, glad of the hard work",
+  "persona": "hardy toiler",
+  "temperament": "Masochistic",
+  "weight": "light",
+  "splash": "bracing her feet wide and leaning into the strain, bending one arrow shaft into a curve between both fists to test its spring, the bundle of shafts under one arm, a broad satisfied grin at the viewer round her tusks",
+  "faces": {
+   "neutral": "a contented, satisfied look",
+   "happy": "a broad, eager grin, glad of the work",
+   "serious": "a fierce, focused stare, the jaw set against the strain",
+   "shocked": "startled: the brown eyes gone to wide white circles, then a toothy grin"
+  },
+  "sheet": {
+   "idle": "feet apart, rolling her strong shoulders, the bundle of arrow shafts held upright against her shoulder in one arm, the free fist on her hip, an eager grin round the tusks to the right",
+   "windup": "feet apart, body twisted, three arrow shafts fanned between the fingers of her right hand and held across her chest, the bundle under her left arm, grinning past her tusks",
+   "attack": "feet planted wide with the front knee bent, a fast underarm flick of three arrow shafts like darts, fanning out to the right and ending inside the box, the bundle under her left arm, the tusks bared in a grin",
+   "hurt": "hit from the right, knocked back a step, feet apart, the bundle of shafts hugged to her chest, a gritted grin through her tusks, the tunic sleeves and lower hem torn, the tunic stays on and whole over the bust and hips",
+   "victory": "feet apart, hefting the bundle of shafts up against her shoulder in one arm, flexing the other arm at head height, a broad eager grin round the tusks, glad of the work",
+   "serious": "feet planted wide, one arrow shaft held upright before her face in both fists, sighting along it, the bundle under her arm, a fierce focused stare past the tusks to the right",
+   "leisure": "feet apart, the bundle of shafts against her shoulder, smoothing the orange feather in her braid between two fingers, eyes half shut, smiling round her tusks",
+   "rest": {
+    "pose": "squatting low on her heels with the knees together, the bundle of shafts across her thighs, the strong tusks showing",
+    "a": "gnawing one strip of dried meat",
+    "b": "chewing, a broad satisfied grin"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "straightening arrow shafts, feet apart, bending one arrow shaft gently in both fists at her chest, the bundle under her arm, grinning past her tusks",
+    "a": "one arrow shaft bent between both fists at her chest, the bundle under her arm",
+    "b": "the arrow shaft held up to one eye and sighted, the bundle under her arm, grinning"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the bundle of arrow shafts held upright against her shoulder in one arm, the free arm swinging, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the bundle of arrow shafts held upright against her shoulder in one arm, the free arm swinging, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/ranged",
+   "cls": "Ranged",
+   "heritage": null,
+   "skin": null,
+   "look": "warm grass-green orc skin, a thick black braid coiled round her head, bright eager brown eyes, strong brows, a wide grin, two strong lower tusks, a mature face",
+   "body_note": "an athletic build: broad strong shoulders, a firm full bust, hard arms and thighs",
+   "body_hair": null,
+   "body": "athletic",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "masochist",
+   "before": "hunted boar with bow and spear for her clan and loved the longest, hardest drives",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "magic": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 175,
+  "skill": "Magic",
+  "name": "Orc battle-witch thrall",
+  "body": "a curvy, strong adult build: a full bust, a narrow waist, wide hips, deep forest-green orc skin",
+  "face": "deep forest-green orc skin, long midnight-blue hair in a thick plait, steady pale-gold eyes, a strong hooked nose, a firm mouth, strong lower tusks, a mature face",
+  "details": "a copper ring through one ear, kept from her old life",
+  "clothes": "a long-sleeved faded grey dress to the ankle, belted with a cloth strip, bare feet; restraints: heavy iron manacles on both wrists joined by a short iron chain, and iron fetters at both ankles joined by a short chain",
+  "gear": "a flask of glowing green reagent",
+  "colors": [
+   "grey",
+   "bone belt",
+   "copper"
+  ],
+  "personality": "stoic, patient, unbreakable",
+  "expression": "a calm, tired, steady look",
+  "persona": "Enduring",
+  "temperament": "Enduring",
+  "weight": "heavy",
+  "splash": "pivoting on one fettered foot as the ankle chain allows, both chained hands thrusting the flask of glowing green reagent out to the side, green fire licking from its mouth, the plait swinging, a calm steady look past her tusks",
+  "faces": {
+   "neutral": "a calm, steady look, the hooked nose set",
+   "happy": "a slow, quiet smile, the tusks just showing",
+   "serious": "a hard, level stare, the jaw set",
+   "shocked": "the pale-gold eyes wide, the brows up, a sweat drop on the brow"
+  },
+  "sheet": {
+   "idle": "feet a short pace apart as the ankle chain allows, swaying a little, both chained hands cradling the flask of glowing green reagent at her waist, a calm steady look past the tusks to the right",
+   "windup": "feet a short pace apart as the ankle chain allows, body turned, both chained hands drawing the flask up upright beside her right shoulder, green fire curling from its mouth, the tusks set",
+   "attack": "feet a short pace apart as the ankle chain allows, both chained hands thrusting the flask out to the right, a roaring stream of green fire ending inside the box, the wrist chain taut, the tusks set",
+   "hurt": "hit from the right, knocked back as the ankle chain allows, both chained hands clutching the flask to her chest, a grunt through gritted tusks, the lower hem torn, the dress stays on and whole over the bust and hips",
+   "victory": "feet a short pace apart as the ankle chain allows, both chained hands lifting the flask to her lips and blowing out its green flame like a candle, a slow quiet smile round the tusks",
+   "serious": "feet a short pace apart as the ankle chain allows, the flask held level before her chest in both chained hands, green fire flickering over the manacles, a hard level stare past the tusks to the right",
+   "leisure": "feet a short pace apart as the ankle chain allows, both chained hands toying with a little green flame dancing on one fingertip above the flask, a faint private smile round the tusks",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the ankle chain under her, both chained hands round the flask in her lap, the strong tusks showing",
+    "a": "eyes closed, warming her hands at its glow",
+    "b": "a long tired breath, the head tilted back"
+   },
+   "work": {
+    "trade": "Alchemy",
+    "pose": "feet a short pace apart as the ankle chain allows, bending to pour a thin stream of glowing reagent from the flask in both chained hands into one small clay pot at her feet, the tusks showing",
+    "a": "the flask tipped in both chained hands, a thin green stream into the small clay pot at her feet",
+    "b": "the flask righted in both chained hands, a green puff rising from the small clay pot at her feet, a slow nod"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the back foot on its toes, both chained hands cradling the flask of glowing green reagent at her waist, the tusks showing",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, both chained hands cradling the flask of glowing green reagent at her waist, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/magic",
+   "cls": "Magic",
+   "heritage": null,
+   "skin": null,
+   "look": "deep forest-green orc skin, long midnight-blue hair in a thick plait, steady pale-gold eyes, a strong hooked nose, a firm mouth, strong lower tusks, a mature face",
+   "body_note": "a curvy, strong build: a full bust, a narrow waist, wide hips",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "stoic warrior",
+   "before": "threw fire for a warband in three wars and walked out of the last one in chains",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": "none"
+  }
+ },
+ "spirit": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 172,
+  "skill": "Spirit",
+  "name": "Orc lucky-charm seller thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, round hips, bright jade-green orc skin",
+  "face": "bright jade-green orc skin, long wavy honey-blonde hair with sun-bleached ends in a high ponytail, bright laughing gold eyes, long lashes, a wide grin, two small lower tusks, a mature face, high cheekbones, a strong jaw",
+  "details": "a pink glass bead bracelet, kept from her old life",
+  "clothes": "a thick faded oatmeal cloth wrapped snug round her bust and waist and knotted at the side, snug knee-length grey breeches, bare feet; no restraints",
+  "gear": "a carved spirit charm",
+  "colors": [
+   "oatmeal",
+   "grey",
+   "pink"
+  ],
+  "personality": "bubbly, chatty, sunny",
+  "expression": "a big, bright grin",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "none",
+  "splash": "spinning on one bare foot with the high ponytail flying, the carved spirit charm held up and dangling on its cord toward the viewer like a fairground pitch, the other arm flung out, a big bright grin round her small tusks",
+  "faces": {
+   "neutral": "an easy, contented smile",
+   "happy": "a big laughing grin, the eyes squeezed shut",
+   "serious": "a puffed-cheek scowl",
+   "shocked": "a round-mouthed \"oh\", the gold eyes turned to big white circles, a huge sweat drop"
+  },
+  "sheet": {
+   "idle": "bouncing on her toes with the feet apart, the carved spirit charm swinging on its cord from her right hand, the left hand waving, a bright grin round the tusks to the right",
+   "windup": "feet apart, body turned, the spirit charm swung in a small loop on its cord beside her right shoulder, a mischievous grin past the tusks",
+   "attack": "feet apart with the front knee bent, the carved spirit charm slung out to the right on its cord, a burst of glittering golden lucky sparks spraying out and ending inside the box, the tusks bared in a grin",
+   "hurt": "hit from the right, knocked back a step, feet apart, both hands clutching the charm to her chest, a grimace through gritted tusks, the chest wrap frayed at its knot, the chest wrap and breeches stay on and whole",
+   "victory": "a happy little hop with both bare feet off the ground, the spirit charm held up at head height, a big laughing grin round the tusks, the eyes squeezed shut",
+   "serious": "feet apart, the spirit charm held up before her face on its cord like a ward, cheeks puffed in a scowl round the tusks, eyes to the right",
+   "leisure": "feet apart, holding her wrist up to the light at eye height to admire the pink glass bead bracelet, the charm on its cord round her fingers, a happy hum round the tusks",
+   "rest": {
+    "pose": "sitting with her legs stretched out and crossed at the ankle, leaning back on one hand, the spirit charm in her lap, the small tusks showing",
+    "a": "munching one honey cake",
+    "b": "a happy sigh, a crumb on her cheek"
+   },
+   "work": {
+    "trade": "Negotiation",
+    "pose": "market trader, feet apart, hawking charms: the carved spirit charm held up to the right on its cord, calling out its price past her tusks",
+    "a": "the spirit charm held up at eye height to the right, mouth wide calling out",
+    "b": "the spirit charm tucked into her palm, the other hand held out to the right for a coin, a sunny grin"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the spirit charm swinging on its cord from her right hand, the free arm swinging, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the spirit charm swinging on its cord from her right hand, the free arm swinging, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/spirit",
+   "cls": "Spirit",
+   "heritage": null,
+   "skin": null,
+   "look": "bright jade-green orc skin, long wavy honey-blonde hair with sun-bleached ends in a high ponytail, bright laughing gold eyes, long lashes, a wide grin, two small lower tusks, a mature face",
+   "body_note": "a curvy build: a full bust, a narrow waist, round hips",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "gyaru",
+   "before": "sold good-luck charms at a crossroads fair and chatted up every passer-by",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "nature": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 179,
+  "skill": "Nature",
+  "name": "Orc mushroom-forager thrall",
+  "body": "a tall, slender adult build: a firm full bust, a narrow waist, long legs, cool sage-green orc skin",
+  "face": "cool sage-green orc skin, long straight dark-brown hair worn loose, calm half-lidded hazel eyes, high cheekbones, a long jaw, a wry smile, two small lower tusks, a woman in her thirties, a mature face",
+  "details": "a faded indigo headband, kept from her old life",
+  "clothes": "a faded dun tunic wrapped snug and belted tight, snug grey leggings, bare feet; restraints: a rough rawhide collar, stitched and tied with cord, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and a heavy iron chain round her waist, hanging loose at one hip",
+  "gear": "a basket of mushrooms on one hip",
+  "colors": [
+   "dun",
+   "grey",
+   "indigo"
+  ],
+  "personality": "calm, wry, unbothered, big-sisterly",
+  "expression": "a calm, amused half-smile",
+  "persona": "Unruffled",
+  "temperament": "Unruffled",
+  "weight": "heavy",
+  "splash": "twisting lazily back on one foot mid-step as the ankle chain allows, the waist chain swinging, the basket of mushrooms swung up on her hip, one mushroom plucked and sniffed, a calm amused half-smile past her tusks",
+  "faces": {
+   "neutral": "a relaxed, amused look, the hazel eyes half-lidded",
+   "happy": "a lazy, knowing smile",
+   "serious": "a cool, level look, unhurried",
+   "shocked": "one eyebrow raised in mild surprise, a wry twist of the mouth"
+  },
+  "sheet": {
+   "idle": "feet a short pace apart as the ankle chain allows, hip cocked, the basket of mushrooms on her left hip, twirling one mushroom by its stem in her right fingers, an amused look past the tusks to the right",
+   "windup": "feet a short pace apart as the ankle chain allows, body turned, one fat mushroom raised beside her right ear between two fingers, the basket on her hip, a wry smile round the tusks",
+   "attack": "feet a short pace apart as the ankle chain allows, the basket on her hip, a lazy flick of one fat mushroom out to the right, a puff of drifting purple spores bursting and ending inside the box, the tusks showing",
+   "hurt": "hit from the right, knocked back as far as the ankle chain allows, the basket hugged to her hip, mushrooms spilling, a grimace through her tusks, the tunic torn at the sleeves and midriff, the leggings stay on and whole",
+   "victory": "feet a short pace apart as the ankle chain allows, tossing one mushroom up at head height and catching it in the basket on her hip without looking, a lazy knowing smile round the tusks",
+   "serious": "feet a short pace apart as the ankle chain allows, the basket on her hip, one mushroom held up before her eyes and turned slowly, a cool level look past the tusks to the right",
+   "leisure": "feet a short pace apart as the ankle chain allows, the basket on her hip, idly swinging the loose end of the waist chain round one finger, humming, eyes half-lidded, the tusks showing",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the ankle chain under her, the basket of mushrooms in her lap, the small tusks showing",
+    "a": "nibbling one raw mushroom",
+    "b": "a slow lazy blink, a wry smile"
+   },
+   "work": {
+    "trade": "Nature",
+    "pose": "kneeling on one knee as the ankle chain allows, harvesting mushrooms from one short mossy log at her feet into the basket, the tusks showing",
+    "a": "fingers pinching one mushroom on the short mossy log at her feet, the basket by her knee",
+    "b": "the mushroom dropped into the basket by her knee, the short mossy log at her feet"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the back foot on its toes, the basket of mushrooms on her left hip, the waist chain swaying, the tusks showing",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the basket of mushrooms on her left hip, the waist chain swaying, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/nature",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "cool sage-green orc skin, long straight dark-brown hair worn loose, calm half-lidded hazel eyes, high cheekbones, a long jaw, a wry smile, two small lower tusks, a woman in her thirties",
+   "body_note": "a tall slender build: a firm full bust, a narrow waist, long legs",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "onee-san",
+   "before": "foraged mushrooms in the deep woods and knew which ones would kill a man",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "a heavy chain wound once round the waist"
+   ],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "athletics": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 177,
+  "skill": "Athletics",
+  "name": "Orc war-camp drill-sergeant thrall",
+  "body": "a curvy, strong adult build: a full bust, a narrow waist, strong arms and thighs, deep olive-green orc skin, olive-green cleavage",
+  "face": "deep olive-green orc skin, short black hair slicked back, sharp grey eyes, straight heavy brows, a firm mouth, two short lower tusks, a mature face",
+  "details": "a brass whistle on a cord, kept from her old life",
+  "clothes": "a sleeveless faded oatmeal tunic with a low open neck, the bust fully covered, belted with a cloth strip, knee-length dun breeches, bare feet; no restraints",
+  "gear": "a sack of grain on one shoulder",
+  "colors": [
+   "oatmeal",
+   "dun",
+   "brass"
+  ],
+  "personality": "strict, earnest, hard-working",
+  "expression": "a focused, satisfied look",
+  "persona": "Earnest worker",
+  "temperament": "Earnest worker",
+  "weight": "none",
+  "splash": "pivoting on the balls of her feet, swinging the sack of grain up from her hip onto her shoulder in one strong heave, the brass whistle flying on its cord, a focused satisfied look past her short tusks",
+  "faces": {
+   "neutral": "an earnest, attentive look, the grey eyes sharp",
+   "happy": "a proud, honest grin",
+   "serious": "a focused frown, the heavy brows knit",
+   "shocked": "the eyes wide, the mouth open, a sweat drop, the whistle falling from her lips"
+  },
+  "sheet": {
+   "idle": "marching on the spot with the feet apart, the sack of grain on her right shoulder under one arm, the top of the sack no higher than her head, a keen look past the tusks to the right",
+   "windup": "feet apart, knees bent, the sack of grain swung down to her chest in both arms, ready to heave, the jaw set round the tusks",
+   "attack": "feet planted wide with the front knee bent, a two-armed chest pass of the sack of grain out to the right, the sack thudding down inside the box, the tusks bared with effort",
+   "hurt": "hit from the right, knocked back a step, feet apart, both arms hugging the sack to her chest, a grunt through gritted tusks, the tunic torn at the armholes and midriff, the breeches stay on and whole",
+   "victory": "feet together, standing to attention, the sack of grain on her shoulder, the brass whistle at her lips blowing a sharp blast, eyes bright with pride above the tusks",
+   "serious": "feet planted wide, the sack of grain stood upright at her feet under one hand, the other hand on her hip, a focused frown past the tusks to the right",
+   "leisure": "bent forward in a deep stretch with the feet apart, both palms flat on the sack of grain at her feet, eyes shut, enjoying the pull, the tusks showing",
+   "rest": {
+    "pose": "sitting on the sack of grain with her knees together, leaning forward, forearms on her thighs, the short tusks showing",
+    "a": "drinking from one water skin",
+    "b": "wiping her mouth with the back of her wrist, a satisfied breath"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "work-yard stacking, feet apart, dropping the sack of grain onto a low stack of sacks at her feet, the tusks set with effort",
+    "a": "the sack of grain hugged at her chest, about to drop onto the low stack of sacks at her feet",
+    "b": "the sack of grain thumped onto the low stack at her feet, both palms slapping it flat"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the sack of grain on her right shoulder under one arm, its top no higher than her head, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the sack of grain on her right shoulder under one arm, its top no higher than her head, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/athletics",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "deep olive-green orc skin, short black hair slicked back, sharp grey eyes, straight heavy brows, a firm mouth, two short lower tusks, a mature face",
+   "body_note": "a curvy, strong build: a full bust, a narrow waist, strong arms and thighs, olive-green cleavage",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "strict disciplinarian",
+   "before": "drilled a war camp's recruits in running and wrestling every dawn",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "mining": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 178,
+  "skill": "Mining",
+  "name": "Orc tin-miner thrall",
+  "body": "a tall, slender adult build: a firm bust, a narrow waist, long dusty legs, pale spring-green orc skin",
+  "face": "pale spring-green orc skin smudged with dust, long tangled black hair in a loose braid, dreamy half-lidded grey eyes, a long nose, a wide happy smile, small lower tusks, a woman in her thirties, fine lines at the eyes, a mature face",
+  "details": "a buttercup-yellow ribbon in her braid, kept from her old life",
+  "clothes": "a dust-grey tunic wrapped snug and belted with a cloth strip, snug dun breeches, bare feet; no restraints",
+  "gear": "a short pick",
+  "colors": [
+   "dust grey",
+   "dun",
+   "buttercup"
+  ],
+  "personality": "dreamy, cheerful, easily distracted",
+  "expression": "a big, bright, dreamy grin",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "none",
+  "splash": "twisting back on one foot to swing the short pick up behind her for a strike, the loose braid flying, the buttercup-yellow ribbon fluttering, a big bright dreamy grin at the viewer past her small tusks",
+  "faces": {
+   "neutral": "an easy, dreamy smile",
+   "happy": "a big laughing grin, the eyes squeezed shut",
+   "serious": "a puffed-cheek scowl, trying to focus",
+   "shocked": "a round-mouthed \"oh\", the grey eyes blinking huge, a cloud of dust puffing off her hair"
+  },
+  "sheet": {
+   "idle": "swaying dreamily with the feet apart, the short pick resting head-down on the ground by her foot under one hand, the other hand twirling her braid, gazing off past the tusks to the right",
+   "windup": "feet apart, body twisted, the short pick raised upright beside her right shoulder in both hands, the pick head beside her head, a big grin round the tusks",
+   "attack": "feet planted apart with the front knee bent, a whirling one-handed swing of the short pick out to the right, a spray of tin ore chips flying and ending inside the box, the tusks bared in a grin",
+   "hurt": "hit from the right, knocked back a step, feet apart, both hands hugging the short pick to her chest, a grimace through gritted tusks, the tunic torn at the sleeves and midriff, the breeches stay on and whole",
+   "victory": "a little hop with both feet together, one bright nugget of tin held up at head height, the short pick in her other hand, a big laughing grin round the tusks",
+   "serious": "feet apart, the short pick held upright before her in both hands, cheeks puffed round the tusks, trying to look serious to the right",
+   "leisure": "feet apart, the short pick leaning upright against her shoulder, watching one little moth on her fingertip, a dreamy smile round the tusks",
+   "rest": {
+    "pose": "lying curled on one side with her head on her arm, the short pick hugged to her chest, the small tusks showing",
+    "a": "eyes shut, dozing",
+    "b": "a big yawn, one eye opened"
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "kneeling on one knee, breaking one small chunk of tin ore at her knee with the short pick, the tusks showing in a grin",
+    "a": "the short pick raised to shoulder height, the chunk of tin ore whole at her knee",
+    "b": "the short pick tapped down, the chunk of tin ore split at her knee, a pleased grin"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the short pick held head-down in her right hand at her side, the free arm swinging, a dreamy bounce, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the short pick held head-down in her right hand at her side, the free arm swinging, a dreamy bounce, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/mining",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "pale spring-green orc skin smudged with dust, long tangled black hair in a loose braid, dreamy half-lidded grey eyes, a long nose, a wide happy smile, small lower tusks, a woman in her thirties",
+   "body_note": "a tall slender build: a firm bust, a narrow waist, long dusty legs",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "airhead",
+   "before": "dug tin in a hill mine and once wandered out through a tunnel nobody knew about",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "cooking": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 176,
+  "skill": "Cooking",
+  "name": "Orc roast-pit cook thrall",
+  "body": "an athletic adult build: a firm full bust, a toned bare midriff, strong legs, bright leaf-green orc skin with freckles",
+  "face": "bright leaf-green orc skin with freckles, short spiky dark-red hair, sparkling brown eyes, a wide open laugh, big lower tusks, a mature face, high cheekbones, a strong jaw",
+  "details": "a sky-blue kerchief round her wrist, kept from her old life",
+  "clothes": "a short oatmeal wrap top tied at one shoulder, wrapped in two thick layers over the bust, a short frayed ash skirt over snug ash shorts to mid-thigh, a smoke-stained cloth at her hip, bare feet; no restraints",
+  "gear": "a long wooden basting spoon",
+  "colors": [
+   "oatmeal",
+   "ash",
+   "sky blue"
+  ],
+  "personality": "loud, sunny, bouncing",
+  "expression": "a big, bright grin, mid-laugh",
+  "persona": "Cheerful survivor",
+  "temperament": "Cheerful survivor",
+  "weight": "none",
+  "splash": "mid-laugh, spinning the long wooden basting spoon round her fingers like a baton as she sways her hips to a song, one bare foot pivoting, a big bright grin at the viewer round her big tusks",
+  "faces": {
+   "neutral": "an easy, contented smile, the freckles bunched",
+   "happy": "a big laughing grin, the eyes squeezed shut, mid-laugh",
+   "serious": "a puffed-cheek scowl",
+   "shocked": "a cartoonish yelp: the brown eyes big white circles, the spiky hair standing on end"
+  },
+  "sheet": {
+   "idle": "bobbing to a song with the feet apart, the long wooden basting spoon upright in her right hand tapping the beat on her left palm, a bright grin round the tusks to the right",
+   "windup": "feet apart, body twisted, the basting spoon drawn up upright beside her right shoulder in both hands like a bat, a gleeful grin past the tusks",
+   "attack": "a quick step forward onto the front foot, a big batting swing of the long basting spoon out to the right, a long splash of hot drippings flying off it and ending inside the box, the tusks bared in a laugh",
+   "hurt": "hit from the right, knocked back a step, feet apart, both hands hugging the spoon to her chest, a grimace through gritted tusks, the wrap top frayed at its knot, the wrap top, skirt and shorts stay on and whole",
+   "victory": "up on her toes, the basting spoon held up at head height like a torch, the other fist pumped, belting out a song through her tusks with her eyes squeezed shut",
+   "serious": "feet apart, the basting spoon held up before her like a sword in both hands, cheeks puffed in a scowl round the tusks, eyes to the right",
+   "leisure": "feet apart, swaying her hips, singing into the bowl of the basting spoon held at her chin, eyes shut, the big tusks showing",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the basting spoon across her lap, the big tusks showing",
+    "a": "gnawing one roast boar rib",
+    "b": "a happy grin, a smear of grease on her cheek"
+   },
+   "work": {
+    "trade": "Cooking",
+    "pose": "feet apart, leaning over one small iron cauldron at her feet, stirring it with the long basting spoon in both hands, the tusks showing in a grin",
+    "a": "the long basting spoon stirring round in the small cauldron at her feet",
+    "b": "the basting spoon lifted from the small cauldron to her lips to taste, eyes wide with delight"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the long basting spoon held upright in her right hand, the free arm swinging, a bounce in her step, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the long basting spoon held upright in her right hand, the free arm swinging, a bounce in her step, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/cooking",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "bright leaf-green orc skin with freckles, short spiky dark-red hair, sparkling brown eyes, a wide open laugh, big lower tusks, a mature face",
+   "body_note": "an athletic build: a firm full bust, a toned bare midriff, strong legs",
+   "body_hair": null,
+   "body": "athletic",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "genki",
+   "before": "turned whole boars on a feast-day roasting pit and sang while she basted them",
+   "rags_cut": "bare",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "crafting": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 174,
+  "skill": "Crafting",
+  "name": "Orc jewel-setter thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, round hips, smooth deep jade-green orc skin",
+  "face": "smooth deep jade-green orc skin, long sleek black hair with a straight fringe, haughty half-lidded gold eyes, a fine straight nose, dark-rose lips, two small polished lower tusks, a mature face",
+  "details": "a pearl earring, kept from her old life",
+  "clothes": "a faded bone linen dress fitted close at the waist with a cloth sash, falling to the shin, the sleeves pushed up, bare feet; restraints: a broad flat iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "gear": "a small tray of uncut stones in one hand",
+  "colors": [
+   "bone",
+   "dun sash",
+   "pearl"
+  ],
+  "personality": "haughty, prim, offended by everything",
+  "expression": "a haughty, offended look down her nose",
+  "persona": "Captured noble",
+  "temperament": "Captured noble",
+  "weight": "light",
+  "splash": "sweeping round on one heel with her chin flung up, the tray of uncut stones held out flat at arm's length on one palm as if it soiled her, the other hand lifting her hem, a haughty look past her tusks",
+  "faces": {
+   "neutral": "an aloof, offended look, the chin raised",
+   "happy": "a thin, superior smile, the dark-rose lips pressed",
+   "serious": "an icy, outraged glare",
+   "shocked": "affronted: the gold eyes wide, the mouth dropped open, the fringe fluttering"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the tray of uncut stones balanced on her left palm, her right fingertips picking through them, chin raised, a cold look past the tusks to the right",
+   "windup": "feet apart, body turned, one uncut stone pinched up beside her cheek between two fingers, the tray on her other palm, eyes narrowed above the tusks",
+   "attack": "feet apart with the front knee bent, a disdainful sideways flick of the tray, the uncut stones flung out to the right in a glittering spray ending inside the box, the tusks bared",
+   "hurt": "hit from the right, staggered back a step, feet apart, both hands clutching the tray to her chest, a grimace through gritted tusks, the sleeves and lower hem torn, the dress stays on and whole over the bust and hips",
+   "victory": "feet together, a deep mocking curtsy toward the right, the tray balanced on one palm, a thin superior smile round the polished tusks",
+   "serious": "feet apart, back straight, the tray held up before her chest like a shield, an icy outraged glare past the tusks to the right",
+   "leisure": "feet crossed at the ankles, holding one uncut stone up beside her pearl earring to compare them, the tray on her other palm, a smug little smile round the tusks",
+   "rest": {
+    "pose": "sitting in seiza with the dress folded under her, the tray of uncut stones on her lap, the polished tusks showing",
+    "a": "fanning herself with one hand, eyes closed",
+    "b": "a disdainful sniff, one eye opened to the right"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "feet apart, inlaying one uncut stone into the carved lid of one small wooden box set on the tray on her palm, a little wooden mallet in her other hand, the tusks set",
+    "a": "the little wooden mallet raised, one uncut stone set on the carved lid of the small wooden box on the tray",
+    "b": "the little wooden mallet tapped down, the stone set in the small wooden box lid, a sniff"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the tray of uncut stones balanced on her left palm at her waist, the right arm swinging, chin raised, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the tray of uncut stones balanced on her left palm at her waist, the right arm swinging, chin raised, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/crafting",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "smooth deep jade-green orc skin, long sleek black hair with a straight fringe, haughty half-lidded gold eyes, a fine straight nose, dark-rose lips, two small polished lower tusks, a mature face",
+   "body_note": "a curvy build: a full bust, a narrow waist, round hips",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "ojou-sama",
+   "before": "a warlord's daughter who set jewels into her own crowns for amusement",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "tailoring": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 175,
+  "skill": "Tailoring",
+  "name": "Orc seamstress thrall",
+  "body": "a voluptuous adult build: a heavy full bust, a narrow waist, wide hips, warm moss-green orc skin",
+  "face": "warm moss-green orc skin, long sleek black waves over one shoulder, teasing heavy-lidded green eyes, arched brows, full red lips, a beauty mark by the mouth, two small lower tusks, a mature face",
+  "details": "a magenta silk ribbon in her hair, kept from her old life",
+  "clothes": "a faded ash linen dress fitted snug to the waist and hips with a cloth belt, falling to the knee, bare feet; restraints: a thin hammered iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "gear": "a folded dress with a needle and thread stuck in it",
+  "colors": [
+   "ash",
+   "dun belt",
+   "magenta"
+  ],
+  "personality": "teasing, playful, smug",
+  "expression": "a warm, knowing wink",
+  "persona": "Charmer",
+  "temperament": "Charmer",
+  "weight": "light",
+  "splash": "turning away mid-step and looking back over one shoulder, the folded dress swung against her hip on one arm, the threaded needle drawn out in a long teasing pull, a warm knowing wink at the viewer past her small tusks",
+  "faces": {
+   "neutral": "a sly, warm little smile, the eyes heavy-lidded",
+   "happy": "a playful wink and a grin, the beauty mark lifted",
+   "serious": "the full lips pursed, the arched brows lowered",
+   "shocked": "a hand to the mouth, the green eyes wide, the cheeks pink"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the folded dress over her left arm, the needle twirled between her right fingers by her lips, a sly smile past the tusks to the right",
+   "windup": "feet apart, body turned, the threaded needle pinched up beside her cheek, the thread trailing to the folded dress on her other arm, a wink above the tusks",
+   "attack": "feet apart with the front knee bent, a flirtatious flick of the threaded needle out to the right at full reach, the long thread streaming out after it and ending inside the box, the tusks showing in a smirk",
+   "hurt": "hit from the right, staggered back a step, feet apart, both arms clutching the folded dress to her chest, a grimace through gritted tusks, the hem torn below mid-thigh, the dress stays on and whole over the bust and hips",
+   "victory": "feet crossed at the ankles, holding the folded dress up against her body as if trying it on, a playful wink and a grin round the tusks",
+   "serious": "feet apart, the needle held up before her face and pointed to the right, the lips pursed round the tusks, a narrowed look to the right",
+   "leisure": "feet apart, the folded dress draped over one forearm, tying the magenta silk ribbon into a bow in her hair with both hands, humming to herself, the tusks showing",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the folded dress spread over her lap, the small tusks showing",
+    "a": "biting off a thread with her teeth",
+    "b": "a lazy roll of the neck, a sly smile"
+   },
+   "work": {
+    "trade": "Tailoring",
+    "pose": "feet apart, sewing the hem of the folded dress held up in her left hand, the threaded needle in her right, a pleased smile past the tusks",
+    "a": "the needle pushed into the folded dress hem",
+    "b": "the needle drawn out to the right, the thread taut, a pleased smile"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the folded dress draped over her left arm, the right arm swinging, a swaying walk, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the folded dress draped over her left arm, the right arm swinging, a swaying walk, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/tailoring",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "warm moss-green orc skin, long sleek black waves over one shoulder, teasing heavy-lidded green eyes, arched brows, full red lips, a beauty mark by the mouth, two small lower tusks, a mature face",
+   "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide hips",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "smug tease",
+   "before": "sewed dresses for a tavern's dancers and flirted with every customer who came for a fitting",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "survival": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 180,
+  "skill": "Survival",
+  "name": "Orc runaway-tracker thrall",
+  "body": "a tall, slender adult build: a firm full bust, a narrow waist, long legs, pale ashen-green orc skin, ashen-green cleavage",
+  "face": "pale ashen-green orc skin, long straight dark-violet hair with long side locks, wide fixed pale-gold eyes that never blink, sharp cheekbones, a long jaw, a sweet thin smile, small lower tusks, a woman in her thirties, a mature face",
+  "details": "a strand of someone's hair braided with black thread round her finger, kept from her old life",
+  "clothes": "a sleeveless faded grey tunic with a low open neck, the bust fully covered, belted with a cloth strip, knee-length, snug dun leggings, bare feet; restraints: a rawhide cord collar, knotted, worn and stained, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "gear": "a bundle of firewood against one hip",
+  "colors": [
+   "grey",
+   "dun",
+   "black thread"
+  ],
+  "personality": "sweet, fixated, possessive",
+  "expression": "a sweet smile with intense, fixed eyes",
+  "persona": "Obsessive",
+  "temperament": "Obsessive",
+  "weight": "light",
+  "splash": "leaning far forward mid-step on the balls of her feet like a hound on a trail, the bundle of firewood clamped to her hip, the other hand reaching out to the side, a sweet smile with intense fixed eyes past her tusks",
+  "faces": {
+   "neutral": "a sweet, fixed smile, the eyes never leaving you",
+   "happy": "a rapturous, too-wide smile",
+   "serious": "a dark, jealous stare, the smile gone",
+   "shocked": "a sudden blank stare, the pupils shrunk to pinpricks"
+  },
+  "sheet": {
+   "idle": "feet apart, head tilted, swaying slowly, the bundle of firewood against her left hip, the right thumb stroking the braided hair ring on her finger, a sweet fixed stare past the tusks to the right",
+   "windup": "feet apart, body turned low, one firewood stick drawn from the bundle and raised upright beside her right ear, the bundle on her hip, a too-wide smile round the tusks",
+   "attack": "a fast low lunge to the right with the front knee bent, one sharpened firewood stick stabbed out at full reach and ending inside the box, the bundle on her hip, the tusks bared in a smile",
+   "hurt": "hit from the right, knocked back a step, feet apart, both arms hugging the bundle to her chest, a grimace through gritted tusks, the tunic torn at the lower hem and midriff, the leggings stay on and whole",
+   "victory": "feet together, hugging the bundle of firewood tight to her chest in both arms, swaying, a rapturous too-wide smile round the tusks",
+   "serious": "crouched low on the balls of her feet, one firewood stick gripped upright before her, the bundle on her hip, a dark jealous stare past the tusks to the right",
+   "leisure": "feet apart, the bundle against her hip, kissing the braided hair ring on her finger, eyes half shut, a dreamy fixed smile round the tusks",
+   "rest": {
+    "pose": "sitting with her knees drawn up and hugged in both arms, the bundle of firewood against her leg, the small tusks showing",
+    "a": "staring unblinking to the right over her knees",
+    "b": "a slow, sweet smile"
+   },
+   "work": {
+    "trade": "Survival",
+    "pose": "crouched low on her heels, setting a snare: bending one stick from the firewood bundle into a small loop trap at her feet, the tusks showing",
+    "a": "both hands bending the stick into a loop at her feet, the firewood bundle against her hip",
+    "b": "the snare set at her feet, one finger raised to her lips, the firewood bundle against her hip, a sweet smile"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the bundle of firewood against her left hip under one arm, the free arm swinging, head tilted, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the bundle of firewood against her left hip under one arm, the free arm swinging, head tilted, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/survival",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "pale ashen-green orc skin, long straight dark-violet hair with long side locks, wide fixed pale-gold eyes that never blink, sharp cheekbones, a long jaw, a sweet thin smile, small lower tusks, a woman in her thirties",
+   "body_note": "a tall slender build: a firm full bust, a narrow waist, long legs, ashen-green cleavage",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "yandere",
+   "before": "tracked runaways for a bounty house and never once lost a trail",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "artistry": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 178,
+  "skill": "Artistry",
+  "name": "Orc war-drummer thrall",
+  "body": "a voluptuous, strong adult build: a heavy full bust, thick arms, wide hips, deep pine-green orc skin",
+  "face": "deep pine-green orc skin, a big wild mane of dark-red hair tied back with cloth, furious amber eyes, heavy brows, a wide strong mouth, big lower tusks, a mature face",
+  "details": "a teal cloth band round her brow, kept from her old life",
+  "clothes": "a long-sleeved faded dun dress to the shin, belted tight with a cloth strip, the sleeves pushed up, bare feet; restraints: heavy iron manacles on both wrists with the chain between them snapped, broken links trailing from each",
+  "gear": "a small hand drum",
+  "colors": [
+   "dun",
+   "bone belt",
+   "teal"
+  ],
+  "personality": "fiery, loud, defiant",
+  "expression": "an angry, defiant glare, the teeth gritted",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "middle",
+  "splash": "pounding the small hand drum mid-stride, one fist drawn back to strike with its broken chain links swinging from the manacle, the wild red mane flying, an angry defiant glare at the viewer, teeth gritted behind her big tusks",
+  "faces": {
+   "neutral": "a sullen, angry glare, the teeth set",
+   "happy": "a mocking, defiant sneer, the tusks bared",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage: the amber eyes wide, the heavy brows furious, the mane puffed up"
+  },
+  "sheet": {
+   "idle": "stamping a slow beat with the feet apart, the small hand drum under her left arm, the right fist tapping it, the broken links swinging from her manacles, glaring past her tusks to the right",
+   "windup": "feet apart, body twisted, the hand drum held up beside her left shoulder, the right fist drawn back to her ear, the broken links swinging, teeth bared behind the tusks",
+   "attack": "feet planted wide with the front knee bent, the hand drum held up as a shield, the right fist swung out to the right with its broken chain links whipping out at full reach and ending inside the box, the tusks bared",
+   "hurt": "hit from the right, knocked back a step, feet apart, both arms clutching the hand drum to her chest, the broken links swinging, a snarl through the tusks, the sleeves and lower hem torn, the dress stays on and whole",
+   "victory": "feet apart, the broken chain links shaken at head height in one raised manacled fist, the hand drum under her other arm, roaring a mocking laugh through her tusks",
+   "serious": "feet planted wide, the hand drum held low under one arm, both fists clenched before her chest with the broken links hanging, a furious tusked snarl to the right",
+   "leisure": "feet apart, the hand drum at her hip, softly tapping an old clan rhythm on it, the broken links still, eyes shut, a rare fierce smile round the tusks",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the hand drum in her lap, the broken links lying on it, the big tusks showing",
+    "a": "glaring to the right, the jaw set",
+    "b": "eyes shut, humming low, one fingertip drumming on the drum"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "feet apart, beating a pounding war rhythm on the hand drum under her left arm with her right fist, the broken links swinging, the tusks bared in a shout",
+    "a": "the right fist raised beside the hand drum, the broken links swinging",
+    "b": "the right fist struck on the hand drum centre, the broken links flung, a fierce shout"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the hand drum under her left arm, the right arm swinging with its broken chain links, a stomping stride, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the hand drum under her left arm, the right arm swinging with its broken chain links, a stomping stride, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/artistry",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "deep pine-green orc skin, a big wild mane of dark-red hair tied back with cloth, furious amber eyes, heavy brows, a wide strong mouth, big lower tusks, a mature face",
+   "body_note": "a voluptuous, strong build: a heavy full bust, thick arms, wide hips",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "hot-blooded",
+   "before": "beat the war drums for a clan army and swore to drum its return",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+   ],
+   "collar": "none"
+  }
+ },
+ "negotiation": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 184,
+  "skill": "Negotiation",
+  "name": "Orc cattle-trader thrall",
+  "body": "a thick, strong adult build: broad shoulders, a heavy full bust, a soft belly, wide hips, thick thighs, soft moss-green orc skin",
+  "face": "soft moss-green orc skin, long soft brown hair in a low braid, gentle deep-set brown eyes, broad cheekbones, a strong jaw, two short blunt lower tusks, a woman in her thirties, a mature face",
+  "details": "a lilac ribbon in her braid, kept from her old life",
+  "clothes": "a sleeveless oatmeal tunic with a deep scooped neck, the bust fully covered, belted under the bust with a cloth strip, knee-length, bare feet; no restraints",
+  "gear": "a notched tally stick in one hand",
+  "colors": [
+   "oatmeal",
+   "dun",
+   "lilac"
+  ],
+  "personality": "gentle, soft, eager to please",
+  "expression": "a soft, eager-to-please smile",
+  "persona": "Docile",
+  "temperament": "Docile",
+  "weight": "none",
+  "splash": "bouncing up on her toes, waving the notched tally stick out to the side like a bid at a fair, the low braid swinging, the other hand open in welcome, a soft eager-to-please smile at the viewer round her tusks",
+  "faces": {
+   "neutral": "a soft, easygoing look, waiting to be told what to do",
+   "happy": "a big, simple, happy grin",
+   "serious": "trying to look stern: a puzzled frown",
+   "shocked": "blinking hard, red-faced, a confused \"huh?\""
+  },
+  "sheet": {
+   "idle": "rocking side to side with the feet apart, the tally stick held in both hands at her chest, counting the notches with one thumb, a soft smile round the tusks to the right",
+   "windup": "feet apart, body turned, the tally stick raised upright beside her right shoulder like a herding switch, a nervous determined look above the tusks",
+   "attack": "a quick step forward onto the front foot, a whippy swat of the tally stick out to the right at full reach like shooing cattle, ending inside the box, the tusks set",
+   "hurt": "hit from the right, knocked back a step, feet apart, both hands hugging the tally stick to her chest, a grimace through gritted tusks, the hem torn below mid-thigh, the tunic stays on and whole over the bust and hips",
+   "victory": "rising on her toes with the feet apart, the tally stick held up at chest height in both hands, beaming round the tusks with the eyes squeezed shut",
+   "serious": "feet planted wide, the tally stick held out before her like a pointer, trying to look stern with a puzzled frown past the tusks to the right",
+   "leisure": "feet apart, the tally stick under one arm, braiding the lilac ribbon into the end of her braid, humming a herding song, the tusks showing",
+   "rest": {
+    "pose": "sitting with her legs stretched out and crossed at the ankle, the tally stick in her lap, the blunt tusks showing",
+    "a": "eating one ripe apple",
+    "b": "chewing, a soft content smile"
+   },
+   "work": {
+    "trade": "Negotiation",
+    "pose": "market trader, feet apart, cutting a new notch in the tally stick with a small knife, counting under her breath, the tusks showing",
+    "a": "the small knife set to the tally stick at her chest",
+    "b": "the new notch cut, the tally stick held up to the right to show, a proud smile"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the tally stick held in both hands at her chest, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the tally stick held in both hands at her chest, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/negotiation",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "soft moss-green orc skin, long soft brown hair in a low braid, gentle deep-set brown eyes, broad cheekbones, a strong jaw, two short blunt lower tusks, a woman in her thirties",
+   "body_note": "a thick, strong build: broad shoulders, a heavy full bust, a soft belly, wide hips, thick thighs",
+   "body_hair": null,
+   "body": "thick",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "gentle giant",
+   "before": "traded cattle at the steppe fairs and always gave too good a price",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "leadership": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 182,
+  "skill": "Leadership",
+  "name": "Orc warband-captain thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, round hips, dark teal-green orc skin",
+  "face": "dark teal-green orc skin, a sleek black bob trimmed sharp at the jaw, cold half-lidded crimson eyes, sharp cheekbones, dark lips, strong lower tusks, a mature face",
+  "details": "a silver hoop in one ear, kept from her old life",
+  "clothes": "a faded grey tunic wrapped snug and belted tight with a cloth sash, snug dun breeches, bare feet; restraints: rough rawhide cuffs at both wrists tied together with cord, and a broad rawhide collar, stitched and tied with cord, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "gear": "a wooden bucket of water",
+  "colors": [
+   "grey",
+   "dun",
+   "silver"
+  ],
+  "personality": "silky, patient, cruel",
+  "expression": "a calm, chilling smile",
+  "persona": "Menacing",
+  "temperament": "Menacing",
+  "weight": "middle",
+  "splash": "leaning in sideways with a slow step, both cord-tied wrists lifting the wooden bucket of water so it sloshes, testing the cord between her cuffs with a slow pull, a calm chilling smile at the viewer past her strong tusks",
+  "faces": {
+   "neutral": "a calm, cold, watchful face, the crimson eyes half-lidded",
+   "happy": "a slow smile that never reaches the crimson eyes",
+   "serious": "a cold, flat, murderous stare",
+   "shocked": "a brief start: the crimson eyes slightly widened, the dark lips still calm"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the bucket of water hanging from both tied hands before her knees, slowly turning her wrists against the cord, a chilling smile past the tusks to the right",
+   "windup": "feet apart, body turned, the bucket of water swung back across her body to her left hip in both tied hands, water sloshing, eyes narrowed above the tusks",
+   "attack": "feet apart with the front knee bent, both tied hands swinging the heavy bucket out to the right on its handle like a mace at full reach, water sloshing, ending inside the box, the tusks bared",
+   "hurt": "hit from the right, knocked back a step, feet apart, the bucket hugged to her chest in both tied hands, a hiss through gritted tusks, the tunic torn at the sleeves and midriff, the breeches stay on and whole",
+   "victory": "feet apart, tipping the bucket in both tied hands so a thin stream of water pours slowly onto the ground, a slow smile round the tusks that never reaches the eyes",
+   "serious": "feet apart, the bucket held before her in both tied hands, head lowered, a cold flat murderous stare past the tusks to the right",
+   "leisure": "feet apart, the bucket at her feet, both tied hands lifting one cupped handful of water to drink, eyes shut, a cruel little smile round the tusks",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the bucket of water beside her knee under both tied hands, the strong tusks showing",
+    "a": "eyes half-lidded, perfectly still",
+    "b": "a slow smile to the right"
+   },
+   "work": {
+    "trade": "Leadership",
+    "pose": "guild-hall steward, feet apart, filling one wooden cup from the bucket in both tied hands and setting it out for the guests, the tusks showing",
+    "a": "both tied hands dipping one wooden cup into the bucket at her feet",
+    "b": "the full wooden cup held out to the right in both tied hands, a chilling smile"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the wooden bucket of water hanging from both tied hands before her knees, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the wooden bucket of water hanging from both tied hands before her knees, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/leadership",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "dark teal-green orc skin, a sleek black bob trimmed sharp at the jaw, cold half-lidded crimson eyes, sharp cheekbones, dark lips, strong lower tusks, a mature face",
+   "body_note": "a curvy build: a full bust, a narrow waist, round hips",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "sadist",
+   "before": "ran a raiding warband by fear and enjoyed every minute of it",
+   "rags_cut": "fitted",
+   "pieces": [
+    "hide cuffs at the wrists tied together with cord"
+   ],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "intimidation": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 176,
+  "skill": "Intimidation",
+  "name": "Orc loan-shark thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, round hips, smooth olive-green orc skin, olive-green cleavage",
+  "face": "smooth olive-green orc skin, thick black curls pinned up, narrow sly amber eyes with sharp liner, a crooked smirk, two small lower tusks, a mature face",
+  "details": "a gold coin pinned in her hair, kept from her old life",
+  "clothes": "a sleeveless faded bone tunic with a deep V neck, the bust fully covered, belted with a cloth sash, knee-length, bare feet; restraints: iron manacles on both wrists joined by a short iron chain, and a rawhide cord collar, knotted and stained, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "gear": "a closed ledger and a reed pen",
+  "colors": [
+   "bone",
+   "grey sash",
+   "gold"
+  ],
+  "personality": "sly, cool, calculating",
+  "expression": "a sly, knowing smirk",
+  "persona": "Schemer",
+  "temperament": "Schemer",
+  "weight": "middle",
+  "splash": "sauntering a step to the side with the hips swung, both chained hands snapping the closed ledger shut with a clap, a sly knowing smirk at the viewer over its edge, one small tusk peeking",
+  "faces": {
+   "neutral": "a cool, sly little smile, the amber eyes narrowed",
+   "happy": "a smug, satisfied grin, one tusk peeking",
+   "serious": "a cold, calculating stare",
+   "shocked": "caught out: the eyes wide, a sweat drop, the crooked smirk frozen"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the ledger open in both chained hands at her waist, tapping the reed pen on a blank page, a sly smirk past the tusks to the right",
+   "windup": "feet apart, body turned, the closed ledger drawn up upright beside her right shoulder in both chained hands, eyes narrowed above the tusks",
+   "attack": "feet apart with the front knee bent, both chained hands slapping the heavy closed ledger out to the right at full reach, the wrist chain taut between them, ending inside the box, the tusks bared",
+   "hurt": "hit from the right, knocked back a step, feet apart, the ledger hugged to her chest in both chained hands, a grimace through gritted tusks, the hem torn below mid-thigh, the tunic stays on and whole over the bust and hips",
+   "victory": "feet crossed at the ankles, one gold coin rolled across her knuckles at chest height, the chained hands close together, the ledger under one arm, a smug satisfied grin round the tusks",
+   "serious": "feet apart, the ledger held open before her in both chained hands, the reed pen tapping its blank page, a cold calculating stare past the tusks to the right",
+   "leisure": "leaning back on one hip, the closed ledger under one arm, both chained hands holding one fig and biting it, a smug little smile round the tusks",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the closed ledger in her lap under both chained hands, the small tusks showing",
+    "a": "eyes half shut, a sly smile",
+    "b": "a slow yawn behind both chained hands"
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "keeping the thrall pens in line, feet apart, reading out debts from the ledger in both chained hands, then jabbing the reed pen out to the right, the tusks bared",
+    "a": "the ledger open at her chest in both chained hands, a cold stare to the right",
+    "b": "the reed pen jabbed out to the right from both chained hands, a menacing smirk"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, both chained hands holding the closed ledger at her waist, the reed pen tucked into it, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, both chained hands holding the closed ledger at her waist, the reed pen tucked into it, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/intimidation",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "smooth olive-green orc skin, thick black curls pinned up, narrow sly amber eyes with sharp liner, a crooked smirk, two small lower tusks, a mature face",
+   "body_note": "a curvy build: a full bust, a narrow waist, round hips, olive-green cleavage",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "schemer",
+   "before": "lent money at ruinous rates in a river port and collected through hired fists",
+   "rags_cut": "open",
+   "pieces": [
+    "iron manacles at the wrists joined by a short chain"
+   ],
+   "collar": {
+    "material": "hide",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "lore": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 176,
+  "skill": "Lore",
+  "name": "Orc chronicle-scribe thrall",
+  "body": "a voluptuous adult build: a heavy full bust, a narrow waist, wide hips, ink-stained fingers, warm yellow-green orc skin",
+  "face": "warm yellow-green orc skin, thick dark-brown hair in a neat crown braid, earnest brown eyes behind round wire spectacles, strong brows, two small lower tusks, a mature face, a long face, a strong jaw",
+  "details": "a deep-blue glass ink-pot charm on a cord, kept from her old life",
+  "clothes": "a faded oatmeal dress fitted snug at the waist with a cloth belt, the ink-stained sleeves rolled, falling to the shin, bare feet; no restraints",
+  "gear": "a stack of scrolls in one arm",
+  "colors": [
+   "oatmeal",
+   "dun belt",
+   "deep blue"
+  ],
+  "personality": "earnest, diligent, proud of neat work",
+  "expression": "a focused, satisfied look",
+  "persona": "Earnest worker",
+  "temperament": "Earnest worker",
+  "weight": "none",
+  "splash": "hurrying mid-stride with the stack of scrolls swept up in one arm, one loose scroll caught by its end in her other hand, the crown braid bouncing, a focused satisfied look through the spectacles past her small tusks",
+  "faces": {
+   "neutral": "an earnest, attentive look behind the round spectacles",
+   "happy": "a proud, honest grin",
+   "serious": "a focused frown, the brows knit over the spectacles",
+   "shocked": "the eyes huge behind the spectacles, the lenses flashing white, a big sweat drop"
+  },
+  "sheet": {
+   "idle": "feet apart, the stack of scrolls in her left arm, nudging the spectacles up her nose with one ink-stained finger, a keen look past the tusks to the right",
+   "windup": "feet apart, body turned, one rolled scroll drawn from the stack and raised upright beside her right shoulder, the stack in her left arm, the jaw set round the tusks",
+   "attack": "a quick step forward onto the front foot, one rolled scroll flung out to the right, unrolling in a long blank paper streamer that ends inside the box, the stack in her left arm, the tusks set",
+   "hurt": "hit from the right, knocked back a step, feet apart, both arms hugging the stack of scrolls to her chest, a grimace through gritted tusks, the sleeves and lower hem torn, the dress stays on and whole over the bust and hips",
+   "victory": "feet apart, the stack of scrolls in her left arm, one rolled scroll held up at head height in triumph, a proud honest grin round the tusks",
+   "serious": "feet apart, one scroll held open before her chest in both hands, the stack tucked under her arm, a focused frown past the tusks to the right",
+   "leisure": "feet apart, the stack of scrolls in one arm, sniffing the fresh ink on one open scroll with blissful closed eyes, the tusks showing",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the stack of scrolls in her lap, the small tusks showing",
+    "a": "dozing, the spectacles slipped down her nose",
+    "b": "a jolt awake, eyes wide"
+   },
+   "work": {
+    "trade": "Lore",
+    "pose": "copying the chronicle, feet apart, one scroll unrolled across the stack in her left arm, writing abstract ink strokes on it with a quill in her right hand, the tusks showing",
+    "a": "the quill writing abstract strokes on the scroll across the stack",
+    "b": "the quill lifted, blowing the ink dry on the scroll, the stack in her arm"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the stack of scrolls in her left arm, the free arm swinging briskly, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the stack of scrolls in her left arm, the free arm swinging briskly, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/lore",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "warm yellow-green orc skin, thick dark-brown hair in a neat crown braid, earnest brown eyes behind round wire spectacles, strong brows, two small lower tusks, a mature face",
+   "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide hips, ink-stained fingers",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "earnest hard worker",
+   "before": "copied the clan chronicles in a hill-fort library by lamplight",
+   "rags_cut": "fitted",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "smithing": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 179,
+  "skill": "Smithing",
+  "name": "Orc axe-smith thrall",
+  "body": "a curvy, strong adult build: a full bust, a narrow waist, hard arms, wide hips, deep olive-green orc skin",
+  "face": "deep olive-green orc skin smudged with soot, a short choppy black crop, fierce narrowed dark eyes, heavy brows, a hard jaw, strong lower tusks, a mature face",
+  "details": "a cobalt-blue cloth headband, kept from her old life",
+  "clothes": "a scorched oatmeal shirt knotted snug under the bust, snug soot-grey breeches, a scorched cloth round one forearm, bare feet; restraints: a riveted iron collar with an iron ring at its front, hanging loose and low on her collarbones with clear space at her throat, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "gear": "a pair of iron tongs",
+  "colors": [
+   "oatmeal",
+   "soot grey",
+   "cobalt"
+  ],
+  "personality": "blunt, tough, furious",
+  "expression": "an angry, defiant glare, soot on her cheek",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "heavy",
+  "splash": "wrenching against her fettered ankles in a furious twist, the iron tongs swung up in one fist with a glowing axe head in their jaws, soot on her cheek, an angry defiant glare at the viewer past her strong tusks",
+  "faces": {
+   "neutral": "a sullen, angry glare, soot on her cheek",
+   "happy": "a mocking, defiant sneer, the tusks bared",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage: the dark eyes wide, the brows furious, a puff of soot"
+  },
+  "sheet": {
+   "idle": "feet a short pace apart as the ankle chain allows, the iron ball by her left foot, the iron tongs upright in her right fist, the left fist clenched, glaring past her tusks to the right",
+   "windup": "feet a short pace apart as the ankle chain allows, the iron ball by her foot, body twisted, the iron tongs drawn up upright beside her right shoulder in both fists, teeth gritted behind the tusks",
+   "attack": "feet a short pace apart as the ankle chain allows, the iron ball by her heel, a furious two-fisted overhand smash of the iron tongs down and out to the right, sparks bursting at full reach inside the box, the tusks bared",
+   "hurt": "hit from the right, knocked back as the ankle chain allows, the iron ball by her foot, the tongs raised to guard, a snarl through the tusks, the shirt torn at the midriff, the breeches stay on and whole",
+   "victory": "feet a short pace apart as the ankle chain allows, both fists clanging the iron tongs on the iron ball at her feet, a mocking defiant sneer round the tusks",
+   "serious": "feet planted as far apart as the ankle chain allows, the iron ball by her foot, the iron tongs held upright before her in both fists, a furious tusked snarl to the right",
+   "leisure": "feet a short pace apart as the ankle chain allows, the iron ball by her foot, the tongs under one arm, wiping soot off her cheek with the back of her wrist and glaring at the smudge, the tusks showing",
+   "rest": {
+    "pose": "sitting on the ground with one knee up and an arm on it, the ankle chain slack, the iron ball by her foot, the iron tongs leaning upright against her shoulder, the strong tusks showing",
+    "a": "glaring to the right, jaw clenched, the iron ball by her foot",
+    "b": "eyes shut, a furious huff, the iron ball by her foot"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "feet a short pace apart as the ankle chain allows, the iron ball by her foot, hammering a glowing axe head held in the iron tongs on one small anvil with a hand hammer, the tusks bared",
+    "a": "the hand hammer raised to shoulder height, the glowing axe head in the iron tongs on the small anvil, the iron ball by her foot",
+    "b": "the hand hammer struck down, sparks off the axe head on the small anvil, the iron ball by her foot"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the back foot on its toes, the iron ball dragging behind, the iron tongs in her right fist at her side, the tusks showing",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the iron ball on the ground behind, the iron tongs in her right fist at her side, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/smithing",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "deep olive-green orc skin smudged with soot, a short choppy black crop, fierce narrowed dark eyes, heavy brows, a hard jaw, strong lower tusks, a mature face",
+   "body_note": "a curvy, strong build: a full bust, a narrow waist, hard arms, wide hips",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "tomboy",
+   "before": "forged axes for her clan's warriors and swore she would forge one for her own escape",
+   "rags_cut": "fitted",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "an iron ball on a chain at one ankle"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "ring"
+   }
+  }
+ },
+ "roguery": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 178,
+  "skill": "Roguery",
+  "name": "Orc slum-gang thief thrall",
+  "body": "a voluptuous adult build: a heavy full bust, a toned bare midriff, wide hips, thick thighs, bright lime-green orc skin",
+  "face": "bright lime-green orc skin, a spiky black undercut with a long side fringe, fierce narrowed yellow eyes, a crooked nose, big lower tusks, a mature face",
+  "details": "a violet cloth band round one bicep, kept from her old life",
+  "clothes": "a short ash-grey wrap top tied at the back, wrapped in two thick layers over the bust, snug frayed dun shorts to mid-thigh, bare feet; restraints: a broad, heavy iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and a heavy iron chain round her waist, hanging at one hip",
+  "gear": "a wooden pail",
+  "colors": [
+   "ash grey",
+   "dun",
+   "violet"
+  ],
+  "personality": "brash, rebellious, scornful",
+  "expression": "an angry, defiant glare, the lip curled",
+  "persona": "Defiant",
+  "temperament": "Defiant",
+  "weight": "heavy",
+  "splash": "wrenching the heavy waist chain out from her hip in one fist as if to snap it, the wooden pail swung back in the other hand, the feet planted as the ankle chain allows, an angry defiant glare past one big tusk",
+  "faces": {
+   "neutral": "a sullen, scornful glare, the lip curled",
+   "happy": "a mocking sneer, one big tusk bared",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage: the yellow eyes wide, the brows furious, the side fringe flung back"
+  },
+  "sheet": {
+   "idle": "feet a short pace apart as the ankle chain allows, hip cocked, the wooden pail hanging from her right hand, the left fist yanking at the waist chain, glaring past her tusks to the right",
+   "windup": "feet a short pace apart as the ankle chain allows, body twisted, the wooden pail drawn back across her chest in both hands, teeth bared behind the tusks",
+   "attack": "feet a short pace apart as the ankle chain allows, a furious swing of the wooden pail out to the right on its handle at full reach, ending inside the box, the waist chain swinging, the tusks bared",
+   "hurt": "hit from the right, knocked back as far as the ankle chain allows, both arms hugging the pail to her chest, a snarl through the tusks, the wrap top frayed at its knot, the wrap top and shorts stay on and whole",
+   "victory": "feet a short pace apart as the ankle chain allows, the loose end of the waist chain shaken at chest height in one fist, the pail in the other, a mocking crowing laugh through her tusks",
+   "serious": "feet a short pace apart as the ankle chain allows, the wooden pail held up before her like a shield, a furious tusked snarl to the right",
+   "leisure": "crouched on her heels as the ankle chain allows, the pail at her feet, scratching a little star on the ground with a bent nail, a fierce private grin round the tusks",
+   "rest": {
+    "pose": "sitting on the upturned wooden pail with her fettered feet together, elbows on her knees, the big tusks showing",
+    "a": "glaring to the right",
+    "b": "blowing the long side fringe out of her eyes, scowling"
+   },
+   "work": {
+    "trade": "Roguery",
+    "pose": "salon courtier, feet a short pace apart as the ankle chain allows, pouring wine from the wooden pail into one cup with a mocking flourish, a sneer off one tusk",
+    "a": "the wooden pail tipped, wine poured into one cup held out in her other hand",
+    "b": "a mocking curtsy as the ankle chain allows, the wooden pail held out at her side"
+   },
+   "walkA": "step: a short step to the right, the feet a short pace apart as the ankle chain allows, the back foot on its toes, the wooden pail swinging from her right hand, the waist chain swaying at her hip, the tusks showing",
+   "walkB": "passing: walking to the right, the feet together, the near knee lifted a little, the ankle chain slack, the wooden pail swinging from her right hand, the waist chain swaying at her hip, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/roguery",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "bright lime-green orc skin, a spiky black undercut with a long side fringe, fierce narrowed yellow eyes, a crooked nose, big lower tusks, a mature face",
+   "body_note": "a voluptuous build: a heavy full bust, a toned bare midriff, wide hips, thick thighs",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "delinquent",
+   "before": "ran a gang of thieves in a river port's slums and spat at the judge who sentenced her",
+   "rags_cut": "bare",
+   "pieces": [
+    "iron fetters at both ankles joined by a short chain",
+    "a heavy chain wound once round the waist"
+   ],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "animal-handling": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 180,
+  "skill": "Animal Handling",
+  "name": "Orc goat-drover thrall",
+  "body": "a tall, slender adult build: a firm full bust, a narrow waist, long legs, cool grey-green orc skin",
+  "face": "cool grey-green orc skin, long white-blonde hair in a single rope braid, narrow pale-grey eyes, high sharp cheekbones, a thin flat mouth, small lower tusks, a mature face",
+  "details": "a small moss-green felt flower pinned to her dress, kept from her old life",
+  "clothes": "a long-sleeved faded grey wool dress to the shin, belted with a cloth strip, rough foot wraps; restraints: a hinged iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "gear": "a pail of goat's milk",
+  "colors": [
+   "grey wool",
+   "foot-wrap tan",
+   "moss green"
+  ],
+  "personality": "cool, silent, self-contained",
+  "expression": "a cool, blank, unreadable face",
+  "persona": "Cold",
+  "temperament": "Cold",
+  "weight": "light",
+  "splash": "striding a long step to the side with the pail of goat's milk swung at her side, the white-blonde rope braid swinging out behind her, a cool, blank, unreadable look at the viewer over one shoulder past her small tusks",
+  "faces": {
+   "neutral": "a blank, unreadable face",
+   "happy": "the faintest hint of a smile at one corner of the mouth",
+   "serious": "a cold, level stare",
+   "shocked": "a rare crack: the pale eyes slightly widened, the mouth a thin line"
+  },
+  "sheet": {
+   "idle": "feet apart, weight on one leg, the pail of goat's milk hanging from her right hand, the left hand resting on her hip, a blank cool look past the tusks to the right",
+   "windup": "feet apart, body turned, the pail of goat's milk swung back across her body to her left hip in both hands, eyes narrowed above the tusks",
+   "attack": "feet apart with the front knee bent, a sudden flat sideways swing of the milk pail at full reach to the right, a long white arc of goat's milk splashing out and ending inside the box, the tusks set",
+   "hurt": "hit from the right, knocked back a step, feet apart, both hands clutching the pail to her chest, milk sloshing, a grimace through gritted tusks, the sleeves and lower hem torn, the dress stays on and whole over the bust and hips",
+   "victory": "feet together, the pail of milk set down neatly at her feet, arms folded, the faintest hint of a smile round the tusks, a short nod",
+   "serious": "feet apart, the pail held still at her side, head lowered, a cold level stare past the tusks to the right",
+   "leisure": "feet apart, the pail at her feet, touching the moss-green felt flower on her dress with two fingertips, the faintest smile round the tusks, eyes far off",
+   "rest": {
+    "pose": "sitting sideways with her legs folded to one side, the pail of milk beside her knee under one hand, the small tusks showing",
+    "a": "sipping goat's milk from one wooden cup",
+    "b": "the cup lowered, a white milk line on her lip, the blank face unchanged"
+   },
+   "work": {
+    "trade": "Animal Handling",
+    "pose": "pasture herder, crouched on her heels side-on, milking one knee-high goat beside her into the pail, the tusks set",
+    "a": "both hands milking the knee-high goat beside her, the pail beneath it",
+    "b": "the pail lifted, frothing with milk, the knee-high goat beside her"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the pail of goat's milk hanging from her right hand, the free arm swinging, a long stride, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the pail of goat's milk hanging from her right hand, the free arm swinging, a long stride, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/animal-handling",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "cool grey-green orc skin, long white-blonde hair in a single rope braid, narrow pale-grey eyes, high sharp cheekbones, a thin flat mouth, small lower tusks, a mature face",
+   "body_note": "a tall slender build: a firm full bust, a narrow waist, long legs",
+   "body_hair": null,
+   "body": "slender",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "kuudere",
+   "before": "drove goat herds through the high passes alone, a month at a time",
+   "rags_cut": "covered",
+   "pieces": [],
+   "collar": {
+    "material": "iron",
+    "chain": "none",
+    "front": "plain"
+   }
+  }
+ },
+ "doctor": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 174,
+  "skill": "Doctor",
+  "name": "Orc camp-nurse thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, round hips, soft sage-green orc skin, sage-green cleavage",
+  "face": "soft sage-green orc skin, long thick dark-brown hair loose over one shoulder, warm doting amber eyes, a straight nose, a soft smile, two small rounded lower tusks, a woman in her thirties, high cheekbones, fine lines at the eyes, a mature face",
+  "details": "a peach ribbon round her wrist, kept from her old life",
+  "clothes": "a sleeveless faded bone tunic with a low scooped neck, the bust fully covered, belted with a cloth strip, knee-length, a pouch of bandages at her hip, bare feet; no restraints",
+  "gear": "a roll of clean bandages",
+  "colors": [
+   "bone",
+   "dun belt",
+   "peach"
+  ],
+  "personality": "warm, doting, loyal",
+  "expression": "a warm, devoted smile",
+  "persona": "Devoted",
+  "temperament": "Devoted",
+  "weight": "none",
+  "splash": "rushing forward mid-step to the side, the roll of clean bandages held out toward the viewer in both hands, the long hair swinging over one shoulder, a warm devoted smile round her rounded tusks",
+  "faces": {
+   "neutral": "a gentle, attentive look",
+   "happy": "a glowing, adoring smile",
+   "serious": "a worried frown, eager to help",
+   "shocked": "dismay: the amber eyes wide, both hands to her chest"
+  },
+  "sheet": {
+   "idle": "feet apart, leaning forward a little, the roll of clean bandages held in both hands at her chest, ready to help, a warm smile round the tusks to the right",
+   "windup": "feet apart, body turned, the bandage roll drawn up beside her right shoulder, the loose end looped round her wrist, a determined look above the tusks",
+   "attack": "a quick step forward onto the front foot, a lasso throw of the loose bandage end looped out to the right, the white loop flying and ending inside the box, the roll in her other hand, the tusks set",
+   "hurt": "hit from the right, knocked back a step, feet apart, both hands hugging the bandages to her chest, a grimace through gritted tusks, the hem and pouch strap torn, the tunic stays on and whole over the bust and hips",
+   "victory": "up on her toes, the bandage roll held up at chest height in both hands like a gift, a glowing adoring smile round the tusks",
+   "serious": "feet apart, the bandage roll clutched in both hands at her chest, leaning forward, a worried frown past the tusks to the right",
+   "leisure": "feet apart, the bandage roll cradled in both arms, softly singing a healer's song with her eyes shut, the tusks showing",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the roll of bandages in her lap, the rounded tusks showing",
+    "a": "sipping one cup of tea, eyes closed",
+    "b": "a happy little sigh, the cup in her lap"
+   },
+   "work": {
+    "trade": "Doctor",
+    "pose": "feet apart, snipping a strip from the bandage roll with small shears and folding it into a neat square, the tusks showing in a careful smile",
+    "a": "small shears cutting a strip from the bandage roll at her chest",
+    "b": "the strip folded into a neat square and tucked into the pouch at her hip, the roll in her other hand"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the roll of clean bandages held in both hands at her chest, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the roll of clean bandages held in both hands at her chest, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/doctor",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "soft sage-green orc skin, long thick dark-brown hair loose over one shoulder, warm doting amber eyes, a straight nose, a soft smile, two small rounded lower tusks, a woman in her thirties",
+   "body_note": "a curvy build: a full bust, a narrow waist, round hips, sage-green cleavage",
+   "body_hair": null,
+   "body": "curvy",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "sweetheart",
+   "before": "nursed a warband's sick and hurt and loved its old chief like a father",
+   "rags_cut": "open",
+   "pieces": [],
+   "collar": "none"
+  }
+ },
+ "alchemy": {
+  "race": "orc",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 180,
+  "skill": "Alchemy",
+  "name": "Orc soap-boiler thrall",
+  "body": "a voluptuous adult build: a heavy full bust, thick arms, wide hips, dark mossy-green orc skin",
+  "face": "dark mossy-green orc skin, thick grey-streaked black hair in a rough bun, small sour narrowed brown eyes, heavy brows, a downturned mouth, strong lower tusks, a mature face",
+  "details": "a wine-red cloth flower pinned in her bun, kept from her old life",
+  "clothes": "a long-sleeved stained grey-brown dress to the shin, belted with a cloth strip, the sleeves rolled, bare feet; restraints: plain rough iron manacles on both wrists, dark and worn, not joined",
+  "gear": "a flask of cloudy reagent",
+  "colors": [
+   "grey-brown",
+   "bone belt",
+   "wine red"
+  ],
+  "personality": "sour, grumbling, bitter",
+  "expression": "a seething, resentful scowl",
+  "persona": "Resentful",
+  "temperament": "Resentful",
+  "weight": "light",
+  "splash": "swinging round mid-grumble with the feet planted wide, shaking the flask of cloudy reagent hard in one fist as if it had wronged her, the other fist planted on her hip, a seething resentful scowl at the viewer past her strong tusks",
+  "faces": {
+   "neutral": "a sullen, resentful glower",
+   "happy": "a grudging, crooked half-smile, one tusk showing",
+   "serious": "a furious glare, the teeth gritted",
+   "shocked": "the small eyes wide under lowered brows, the mouth open in a sour \"what?\""
+  },
+  "sheet": {
+   "idle": "feet apart, weight on one hip, the flask of cloudy reagent in her right fist shaken irritably, the left fist on her hip, a sour glower past the tusks to the right",
+   "windup": "feet apart, body turned, the flask held close to her chest in one fist, her thumb working the cork loose, teeth gritted behind the tusks",
+   "attack": "feet planted wide with the front knee bent, the cork popped and the flask jabbed out to the right, a jet of hissing white lye foam squirting out and ending inside the box, the tusks bared",
+   "hurt": "hit from the right, knocked back a step, feet apart, both hands clutching the flask to her chest, a furious grunt through the tusks, the sleeves and lower hem torn, the dress stays on and whole over the bust and hips",
+   "victory": "feet apart, arms folded with the flask in one fist, a grudging crooked half-smile round the tusks and a sniff",
+   "serious": "feet planted wide, the flask held out before her in one fist like a threat, a furious glare past the tusks to the right",
+   "leisure": "feet apart, sniffing one small bar of rose soap held to her nose, the sour face softening for a moment, the flask in her other fist, the tusks showing",
+   "rest": {
+    "pose": "sitting on the ground with her legs stretched out and crossed at the ankle, the flask in her lap, the strong tusks showing",
+    "a": "rubbing her sore wrists under the manacles, grumbling",
+    "b": "eyes shut, a long sour sigh"
+   },
+   "work": {
+    "trade": "Alchemy",
+    "pose": "soap-making, feet apart, pouring the cloudy reagent from the flask into one small wooden soap mould held in her other hand, scowling past the tusks",
+    "a": "the flask tipped over the small wooden soap mould, cloudy liquid pouring",
+    "b": "the flask righted, the small soap mould full, a grudging sniff"
+   },
+   "walkA": "step: mid-stride to the right, the legs wide apart, the front heel down, the back foot on its toes, the flask of cloudy reagent in her right fist, the free arm swinging, a stomping walk, the tusks showing",
+   "walkB": "passing: walking to the right, the legs together, the near knee lifted as that foot passes forward, the flask of cloudy reagent in her right fist, the free arm swinging, a stomping walk, the tusks showing"
+  },
+  "_sheet": {
+   "id": "orc-woman/alchemy",
+   "cls": "Work",
+   "heritage": null,
+   "skin": null,
+   "look": "dark mossy-green orc skin, thick grey-streaked black hair in a rough bun, small sour narrowed brown eyes, heavy brows, a downturned mouth, strong lower tusks, a mature face",
+   "body_note": "a voluptuous build: a heavy full bust, thick arms, wide hips",
+   "body_hair": null,
+   "body": "voluptuous",
+   "bulge": null,
+   "furry": "none",
+   "archetype_family": "gruff grump",
+   "before": "boiled soap and lye in a town workshop and hated every customer",
+   "rags_cut": "covered",
+   "pieces": [
+    "iron manacles at both wrists, unchained"
+   ],
+   "collar": "none"
+  }
+ }
+}

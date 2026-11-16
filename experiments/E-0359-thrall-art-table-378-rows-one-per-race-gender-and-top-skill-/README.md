@@ -30,4 +30,5 @@ What we now believe, in a sentence or two. What it changes, and any decision it 
 
 ## Next
 
-Optional. The follow-up it suggests.
+- Poses (`pose-brief.md`, with the E-0354 image-check lessons), then one context-free read of a sample of rendered prompts, about 8 direct samples for the designer, and the full set on the Batch API only on the designer's go (378 splashes + 378 sheets, about $10).
+- **No per-image check round for the thrall images for now.** The designer (2026-11-17, verbatim): "for the thralls i think you can skip the verification phase where you look at the images one by one for now. we are low on tokens." Re-rolls come only from the designer's own picks in the gallery. A missing bulge alone is never a re-roll (D-0905).

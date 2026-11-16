@@ -1,5 +1,5 @@
 // D-0857, D-0859: the Captives' Yard's Warden breaks a captive into a thrall (Intimidation) or wins it over into a merc
-// (Negotiation): Resistance from the Forge's need table by star (x1.5 to win over), weeks = 1 + 11.25 x (1 - share), refused under
+// (Negotiation): Resistance from the Forge's need table by star (x1.5 to win over), weeks = 1 + 6.25 x (1 - share) (D-0902), refused under
 // a share of 0.2; the pair locks while it runs and an unlock resets the progress; converting needs a free cell or room; a thrall
 // goes back to the pens for free.
 import { describe, expect, it } from 'vitest';
@@ -43,13 +43,13 @@ function yard(star = 2, lv = 6, seed = 5): { s: GameState; w: Merc; c: Merc } {
 const seat = (s: GameState, c: Merc, order: 'break' | 'win'): Choice => pick(s, x => x.cmd.t === 'ward' && x.cmd.unit === c.id && x.cmd.order === order);
 
 describe('D-0857 point 4: the weeks a share takes', () => {
-  it('share 1 (or more) takes 1 week; 0.2 takes 10; under 0.2 is refused; linear between', () => {
+  it('share 1 (or more) takes 1 week; 0.2 takes 6 (D-0902); under 0.2 is refused; linear between', () => {
     expect(wardWeeks(1)).toBe(1);
     expect(wardWeeks(1.7)).toBe(1);
-    expect(wardWeeks(0.2)).toBeCloseTo(10, 9);
-    expect(wardWeeks(0.8)).toBeCloseTo(3.25, 9);
+    expect(wardWeeks(0.2)).toBeCloseTo(6, 9);
+    expect(wardWeeks(0.8)).toBeCloseTo(2.25, 9);
     expect(wardWeeks(0.19)).toBeNull();
-    expect(P.captives).toMatchObject({ slope: 11.25, minShare: 0.2, winOverMult: 1.5 });
+    expect(P.captives).toMatchObject({ slope: 6.25, minShare: 0.2, winOverMult: 1.5 });
   });
   it('Resistance is the Forge need by the captive\'s star, x winOverMult to win over; the refusal names the work needed', () => {
     const { s, w, c } = yard(5, 1);
