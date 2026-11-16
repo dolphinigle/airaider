@@ -135,8 +135,10 @@ export const HABITS = {
   wardenSlot: 96,         // D-0857: the Warden place ranks here while a captive would convert within wardWeeks (below the Mess Hall's Server and the rations); locked, it is kept
   wardWeeks: 6,           // D-0857, D-0902: a captive is seated when its forecast is this many weeks or fewer: 6 is the slope's longest (20%), so any captive not refused (E-0360: no company holds Intimidation, the first Warden works at skill 1)
   chain: true,            // E-0362: the wanted goods bring their recipe chain (chainInputs); false for the bench's A/B
+  chainFeeds: false,      // E-0362: a served item's missing inputs feed their makers' staffing (tried: it pulled hands off the Prestige buildings, seed 1 x 60 rungs 19 -> 16)
   chainStep: 50,          // E-0362: a production tier step that opens a yield the wanted goods' chain lacks (no maker yet): the Workshop's tier 3 for salt scored 35, and no Food, Hygiene or Drink tier-3 item was served in 120 weeks
   mastersAhead: true,     // E-0362: the Thrall master is planned once thralls are on the way (thrallsAhead), not from the Torture Chamber
+  buildableOnly: true,    // E-0362: "finish what it started" counts only researched buildings whose research is not dimmed
   thrallRation: true,     // E-0362: rationDraws counts the thralls' five basics (D-0903)
   winOverRecent: 3,       // D-0857: a captive is won over (a merc) only when its star beats the mean of the last this many mercs who joined
   // D-0426 (the calendar's winter halts food gathering; a merc short of Food P.food.leaveAt weeks in a row leaves)
@@ -844,9 +846,9 @@ function unknownsAct(s: GameState): Act | null {
     const need = m.battle.length && fighterShort(s) ? HABITS.fighterNeedBonus : 0;
     const better = weakest && mercScore(m) + HABITS.onlyWorkerBonus * gapsFilled(s, m) + need > keepScore(s, weakest) + HABITS.replaceMargin;
     // a room for a recruit while the base has Jobs waiting for hands (or the roster is small), or for a better one
-    // E-0362: or for one who fills a Job nobody can take (a Thrall master while thralls are on the way): seed 2's thrall company passed
+    // E-0362: or for a Thrall master while the masters are short (thralls on the way): seed 2's thrall company passed
     // five Intimidation recruits in weeks 32-53 with its rooms full and 4 thralls on one master
-    if (room && !capped && (better || ro.mercs.length < 6 || spareHands(s) <= 0 || (HABITS.mastersAhead && gapsFilled(s, m) > 0))) return room;
+    if (room && !capped && (better || ro.mercs.length < 6 || spareHands(s) <= 0 || (HABITS.mastersAhead && mastersShort(s) && !!JOBS[TORTURE]?.[0] && canWork(m, JOBS[TORTURE][0])))) return room;
     if (better) { const a = listed(s, { screen: 'merc', id: weakest.id }, { t: 'dismiss', unit: weakest.id }); if (a) return a; }
     const pass = find(cs, { t: 'pass', unit: m.id });
     if (pass) return { at, cmd: pass.cmd };
@@ -1021,7 +1023,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
   }
   // E-0362: a served item's good made here from inputs: each input it lacks feeds at its rank, a step lower (two links: bread's salt, salt's stone),
   // so the maker of the input works while the item's good waits on it (the Kitchen's bread tile skipped for salt, the Workshop idle)
-  if (HABITS.chain) {
+  if (HABITS.chainFeeds) {
     const short = (g: string): boolean => (s.stock[g] ?? 0) < HABITS.materialStock;
     let layer = new Map<string, number>();
     for (const [b, need] of Object.entries(NEED_OF)) if (s.base.buildings[b]) for (const i of servedItems(s, need)) for (const g of i.goods) layer.set(g, Math.max(layer.get(g) ?? 0, needPrio(need, s.roster.thralls.length)));
@@ -1876,7 +1878,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
     // E-0357: the Market's step to the Guild Vaults' tier while a Vaults level would pay back (the step scored 35 and the Market stood at tier 3 to week 240: no Vault on any seed)
     case 'tier': if (b === P.base.decaySlow.building && n.id === `t${treeOf(b).find(x => x.id === DECAY_NODE)?.tier}` && cost <= HABITS.vaultPaybackWeeks * vaultSaving(s)) return HABITS.vaultWant;
       // E-0362: a production building's step to the tier of a yield the wanted chain lacks (the Workshop's tier 3 for salt) scores as that yield
-      if ((cat === 'Gatherers' || cat === 'Workshops') && treeOf(b).some(y => y.kind === 'yield' && y.tier === n2t(n.id) && wanted.has(y.good!) && !makes(s, y.good!))) return HABITS.chainStep;
+      if ((cat === 'Gatherers' || cat === 'Workshops') && staffed && treeOf(b).some(y => y.kind === 'yield' && y.tier === n2t(n.id) && wanted.has(y.good!) && !makes(s, y.good!))) return HABITS.chainStep;
       return b === 'Dormitory' ? (freeRooms(s) <= 0 && fitsMine(s, 'merc') ? (roomAtTier(s) ? 55 : handsShort ? 87 : 78) : 30)
       : b === 'Captive Quarters' ? (freeCells(s) <= 0 && fitsMine(s, 'thrall') && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
@@ -2050,7 +2052,7 @@ function rawCandidates(s: GameState): Candidate[] {
   const heldAway = s.base.prestige.held - [...goersAt].reduce((a, b) => a + (s.base.prestige.sources[b] ?? 0), 0); // D-0794: held with this week's squad away
   // E-0362: "finish what it started" counts only a researched building that can be built: a research dimmed by a Prestige shortfall
   // cannot (seed 2's thrall company held 3 dimmed ones from week 27 and never researched the Torture Chamber, 4 thralls on no master)
-  const unbuilt = buildable(s).filter(b => !s.base.prestige.entries.some(e => e.kind === 'research' && e.building === b && e.disabled)).length, foodBase = foodBaseDue(s); // D-0440: the food base is not held back by "finish what it started"
+  const unbuilt = buildable(s).filter(b => !HABITS.buildableOnly || !s.base.prestige.entries.some(e => e.kind === 'research' && e.building === b && e.disabled)).length, foodBase = foodBaseDue(s); // D-0440: the food base is not held back by "finish what it started"
   const spare = spareHands(s), idle = spare;
   // manpower (the walk's main wall): a new building with a Job needs a hand to run it
   const hurt = s.roster.mercs.some(m => m.injuries.length >= 2);
