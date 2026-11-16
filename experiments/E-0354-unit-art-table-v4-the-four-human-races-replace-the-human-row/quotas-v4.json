@@ -559,8 +559,9 @@
     "large_hunk": 2
    },
    "body_hair": {
-    "yes": 15,
-    "no": 30
+    "standard": 11,
+    "light": 11,
+    "no": 23
    }
   },
   "westerner-man": {
@@ -730,5 +731,5 @@
   }
  },
  "bulge_note": "D-0835: bulge sizes per human men table. xlarge only on bara, musclegut or bear rows; large on bara, musclegut or bear rows plus large_hunk hunk rows; every other row none. About half of the bara, musclegut and bear men carry one (designer: \"9 of every 10 bara gets a bulge is too high. i think half is good\"); few hunks (\"mostly bara, muculetgut, bears, and FEW hunks\"). Very large 2-3 per table (designer: \"very large should be fewer. maybe 2-3 each\"). The other five races' men follow the same rule (designer: \"update the table, all the other races men ones and proportionally fix the crotch sizes too\"). 2026-11-16 later: xlarge removed (designer: \"remove xlarge. they sometimes get too explicit or ruins the image proportions\"); its rows count as large, so a men's bulge is none or large (D-0837). 2026-11-16 night: a third, not half (designer: \"for bulge, lets change it to 1/3 instead of half\"): large = a third of the bara, musclegut and bear men, plus 2 hunks (D-0838).",
- "body_hair_note": "E-0354, 2026-11-16 night (designer, in order: \"body hair exclusive for nords only\", \"ok nordic and slavic. but make sure the % isnt terrible\", \"its fien for other races to have too\", \"needs a similar \"ideal table\" for body hair i think\", \"38 of 45 is insanely high\", \"i think body hair should be like 1-2 only in all other races, and maybe 1/3 of northern humans\", \"or you can have LIGHT body hair on 1/4 and standard body hair on the other 1/4 so thats half\", then the ruling: \"for non nordic human race, just omit body hair altogether and let the drawer decide. body hair toggle yes/no only for northern humaen\"). Only northerner-man rows carry body_hair, yes on a third (15, Nordic and Slavic alike), named in body_note; no = no hair words. Every other table, human or not, names no body hair: the image model decides."
+ "body_hair_note": "E-0354, 2026-11-16 night (designer, in order: \"body hair exclusive for nords only\", \"ok nordic and slavic. but make sure the % isnt terrible\", \"its fien for other races to have too\", \"needs a similar \"ideal table\" for body hair i think\", \"38 of 45 is insanely high\", \"i think body hair should be like 1-2 only in all other races, and maybe 1/3 of northern humans\", \"or you can have LIGHT body hair on 1/4 and standard body hair on the other 1/4 so thats half\", then the ruling: \"for non nordic human race, just omit body hair altogether and let the drawer decide. body hair toggle yes/no only for northern humaen\"). Then \"so for the other races just ignore\", \"not yes/no, rather standard/ligh/no\". Only northerner-man rows carry body_hair: standard 11 (thick chest and body hair), light 11 (a light dusting or a trail), no 23 (no hair words), Nordic and Slavic alike, named in body_note. The other human tables name no body hair (the image model decides); the five non-human races are left as drawn."
 }

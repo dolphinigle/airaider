@@ -67,10 +67,10 @@ for (const t of files) {
     if (q.body_hair) {
       const c = {};
       for (const r of rows) {
-        if (!['yes', 'no'].includes(r.body_hair)) { p.push(`${r.key}: body_hair "${r.body_hair}" must be yes or no`); continue; }
+        if (!['standard', 'light', 'no'].includes(r.body_hair)) { p.push(`${r.key}: body_hair "${r.body_hair}" must be standard, light or no`); continue; }
         c[r.body_hair] = (c[r.body_hair] ?? 0) + 1;
-        if (r.body_hair === 'yes' && !['bara', 'musclegut', 'bear', 'mature', 'hunk'].includes(r.body)) p.push(`${r.key}: body hair on a ${r.body} man`);
-        if (r.body_hair === 'yes' && !HW.test(r.body_note ?? '')) p.push(`${r.key}: body_hair yes but body_note does not name it`);
+        if (r.body_hair === 'standard' && !['bara', 'musclegut', 'bear', 'mature', 'hunk'].includes(r.body)) p.push(`${r.key}: standard body hair on a ${r.body} man (light or no)`);
+        if (r.body_hair !== 'no' && !/hair|trail|dusting/i.test(r.body_note ?? '')) p.push(`${r.key}: body_hair ${r.body_hair} but body_note does not name it`);
         if (r.body_hair === 'no' && HW.test([r.look, r.body_note, r.clothing].join(' '))) p.push(`${r.key}: body_hair no but the row names body hair`);
       }
       for (const [k, n] of Object.entries(q.body_hair)) if (Math.abs((c[k] ?? 0) - n) > 1) p.push(`body_hair ${k}: ${c[k] ?? 0}, want ${n} (+-1)`);
