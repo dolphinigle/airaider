@@ -745,4 +745,33 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0866](D-0866-the-gladiator-works-at-melee.md) | The Colosseum's Gladiator works at Melee, not Athletics | accepted | designer | 2026-11-16 |
 | [D-0867](D-0867-the-hunter-s-lodge-hunts-meat-and-hides-together-half-each.md) | The Hunter's Lodge hunts meat and hides together, half each; the Pasture stays the place to make one of them | superseded → D-0868 | designer | 2026-11-16 |
 | [D-0868](D-0868-the-hunter-s-lodge-keeps-meat-or-hides-one-at-a-time.md) | The Hunter's Lodge keeps making meat or hides, one at a time (D-0867 withdrawn) | accepted | designer | 2026-11-16 |
+| [D-0869](D-0869-meat-and-hides-only-at-the-pasture-the-herbalist-lodge.md) | Meat and hides come only from the Pasture; the Hunter's Lodge becomes the Herbalist Lodge (herbs, flowers, honey, fish) | accepted | designer | 2026-11-16 |
+| [D-0870](D-0870-thrall-art-tables-follow-the-merc-table-rules-with-a-loosene.md) | Thrall art tables follow the merc table rules with a loosened similarity check | accepted | designer | 2026-11-16 |
+| [D-0871](D-0871-one-tile-per-recipe-tea-and-meal-trimmed-mushrooms-at-the-hunter-s-lodge.md) | A production tile runs one recipe, picked with the good; tea and meal recipes trimmed; mushrooms gathered at the Hunter's Lodge | accepted | designer | 2026-11-16 |
+| [D-0872](D-0872-mushrooms-in-dye-gruel-and-the-food-need-s-tier-2.md) | Mushrooms are a tier-2 good; they also make dye and gruel and replace woodenware in the Food need's tier 2 | accepted | designer | 2026-11-17 |
+| [D-0873](D-0873-clay-is-dug-at-the-work-yard.md) | Clay is dug at the Work Yard; the Workshop's stone-to-clay recipe goes | accepted | designer | 2026-11-17 |
+| [D-0874](D-0874-salt-seasoning-and-salted-meat-bath-salts-from-stone.md) | Salt drops to tier 3 and gains Seasoning (Food tier 4) and salted meat; the Hygiene need's tier 2 takes stone as bath salts in place of basic clothes | accepted | designer | 2026-11-17 |
+| [D-0875](D-0875-cheese-is-milk-and-salt.md) | Cheese is made from milk and salt | accepted | designer | 2026-11-17 |
+| [D-0876](D-0876-no-salted-meat.md) | No salted meat; salt stays at tier 3 for cheese | accepted | designer | 2026-11-17 |
+| [D-0877](D-0877-no-good-serves-two-morale-needs-the-five-basics-for-every-unit.md) | No good serves two Morale needs; bread is salted; mercs and thralls share the five tier-1 basics | accepted | designer | 2026-11-17 |
+| [D-0878](D-0878-stone-in-the-discipline-s-tier-2.md) | The Discipline's tier 2 adds stone (breaking stone) | accepted | designer | 2026-11-17 |
+| [D-0879](D-0879-the-brawling-cage-uses-cages.md) | The Entertainment need's tier-3 Brawling Cage uses cages | accepted | designer | 2026-11-17 |
+| [D-0880](D-0880-painting-uses-ink-in-entertainment-tier-4.md) | The Entertainment need's tier 4 adds Painting, which uses ink | accepted | designer | 2026-11-17 |
+| [D-0881](D-0881-reading-uses-parchment-in-entertainment-tier-3.md) | The Entertainment need's tier 3 adds Reading, which uses parchment | accepted | designer | 2026-11-17 |
+| [D-0882](D-0882-towels-use-wool-in-hygiene-tier-3.md) | The Hygiene need's tier 3 adds Towels, which use wool | accepted | designer | 2026-11-17 |
+| [D-0883](D-0883-leather-in-clothing-tier-2.md) | The Clothing need's tier 2 adds leather | accepted | designer | 2026-11-17 |
+| [D-0884](D-0884-sparring-uses-practice-weapons-in-entertainment-tier-3.md) | The Entertainment need's tier 3 adds Sparring, which uses practice weapons | accepted | designer | 2026-11-17 |
+| [D-0885](D-0885-fragrance-a-new-good-for-hygiene-tier-4-and-the-salon.md) | Fragrance, a new good (flowers + spirits + glassware), for the Hygiene need's tier 4 and the Salon's tier 4 | accepted | designer | 2026-11-17 |
+| [D-0886](D-0886-bath-oil-and-bath-salts-in-hygiene-seasoning-leaves-food.md) | Hygiene takes oil at tier 2 and salt at tier 3; Seasoning leaves the Food need's tier 4 | accepted | designer | 2026-11-17 |
+| [D-0887](D-0887-no-stone-in-hygiene.md) | No stone in the Hygiene need | accepted | designer | 2026-11-17 |
+| [D-0888](D-0888-gloves-a-new-good-for-clothing-tier-3.md) | Gloves, a new good (leather + wool at the Tailor), fill the Clothing need's tier 3 | accepted | designer | 2026-11-17 |
+| [D-0889](D-0889-the-smithy-s-tier-3-toggle-is-smith-s-gloves.md) | The Smithy's tier-3 toggle is Smith's Gloves (gloves), replacing Coal Fire (coal) | accepted | designer | 2026-11-17 |
+| [D-0890](D-0890-the-hunter-s-lodge-s-tier-3-toggle-is-hunting-gloves.md) | The Hunter's Lodge's tier-3 Gear Belts toggle (leather) becomes Hunting Gloves (gloves) | accepted | designer | 2026-11-17 |
+| [D-0891](D-0891-meat-is-a-tier-3-good.md) | Meat is a tier-3 good; it moves to the Food need's tier 3 | accepted | designer | 2026-11-17 |
+| [D-0892](D-0892-the-hunter-s-lodge-s-meat-yields-a-third.md) | Meat from the Hunter's Lodge is very ineffective: a third of the yield | superseded → D-0893 | designer | 2026-11-17 |
+| [D-0893](D-0893-no-per-building-yield-meat-s-tier-makes-the-lodge-slow.md) | No per-building yield for the Lodge's meat; meat's tier-3 value makes the Lodge slow by itself | accepted | designer | 2026-11-17 |
+| [D-0894](D-0894-a-tile-s-unit-work-is-the-frame-less-its-own-recipe-s-inputs.md) | A tile's unit work is the good's frame less its own recipe's inputs, so a recipe with no inputs pays the whole frame | accepted | claude | 2026-11-17 |
+| [D-0895](D-0895-meat-leaves-food-tier-3-roast-fills-food-tier-4.md) | Raw meat leaves the Food need; a roast (meat + salt + herbs) fills its tier 4 | accepted | designer | 2026-11-17 |
+| [D-0896](D-0896-the-roast-also-takes-mushrooms.md) | The roast is meat + salt + herbs + mushrooms | accepted | designer | 2026-11-17 |
+| [D-0897](D-0897-roast-in-the-discipline-s-tier-4.md) | The thralls' Discipline tier 4 adds roast | accepted | designer | 2026-11-17 |
 <!-- index:end -->

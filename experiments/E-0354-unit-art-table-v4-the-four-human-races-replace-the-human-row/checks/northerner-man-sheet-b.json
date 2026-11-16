@@ -1,0 +1,134 @@
+{
+  "northerner-man/spirit-nature": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same man and outfit in all 14 boxes; hurt face keeps the forked beard, adult. Windup: staff foot and a raven wing just touch the left and right lines without crossing. Windup has one raven on the arm and one on the skull rather than both on the arm."
+  },
+  "northerner-man/faith": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Hurt box: the long-hafted war hammer is missing (spec: held upright before his chest); he stands empty-handed with only the icon at his belt.",
+    "note": "Hurt face keeps the long beard, adult; mail hauberk torn off his chest too (hurt, fine). Serious leans on the hammer head-down instead of gripping it upright before his chest; rest A is cross-legged rather than legs stretched rubbing a calf."
+  },
+  "northerner-man/draconic": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Hurt box: two broad swords, one held up before his chest and a second hilt sticking up behind his left shoulder (on his back).",
+    "note": "Leisure holds the sword point-down in hand instead of leaning on his shoulder. Windup sword tip ends ~12 px under the top line (inside). Hurt face keeps the beard, adult."
+  },
+  "northerner-man/animal-companion": {
+    "verdict": "redo",
+    "kind": "childlike",
+    "reason": "Hurt box (middle row, 2nd): the face has lost the short ash-brown beard and stubble entirely; smooth round cheeks, big eyes and a gritted-teeth wince read as a teenage boy, unlike the bearded mature man in the splash and the other 13 boxes.",
+    "note": "Every other box: same man, coat, cat; poses match the spec (feather toy, lamb shearing, snare loop windup and throw)."
+  },
+  "northerner-man/unorthodox-spirit": {
+    "verdict": "optional",
+    "kind": "body-hair",
+    "reason": "Row body_hair is 'no', but the hurt box's torn-open smock shows a thick tuft of copper chest hair over his chest and belly (the only box where the chest shows; the splash keeps it covered).",
+    "note": "All 14 boxes otherwise match: same man, smock, vest, doll; hurt face keeps the copper beard, adult. Victory holds the doll to his cheek rather than bowing to it."
+  },
+  "northerner-man/nature": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same man, leaf kilt and vines in all boxes; sitting boxes keep the crotch covered by leaves; hurt face keeps the beard, adult. Windup staff glow rises past the yellow line (inside the box)."
+  },
+  "northerner-man/athletics": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same man and outfit in all boxes; hurt face keeps the braided beard, adult. Victory stone and the attack's back foot come within ~2 px of the left lines without crossing. Rest A has the tongue out (one pose only)."
+  },
+  "northerner-man/mining": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same man, overalls, pick and lamp in all boxes; hurt face keeps the heavy stubble, adult. The faded convict-number tattoo shows on the forearm in serious, hurt and victory (spec'd marking, digits only, not prop lettering). Work A salt heap meets the right line at the ground without crossing."
+  },
+  "northerner-man/cooking": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Hurt box: the steaming pot of dumplings is missing (spec: the pot hugged to his belly and the ladle up); only the ladle is held.",
+    "note": "Hurt face keeps the curly beard, adult. All other boxes: same man, quilted jacket, apron, pot and ladle; poses match (bear toy, dozing with the ladle, pinching dumplings)."
+  },
+  "northerner-man/crafting": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same man, jersey, ski and drawknife in all boxes; hurt face keeps the short beard, adult; poses match the spec."
+  },
+  "northerner-man/tailoring": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "The trimmed platinum moustache is only a faint pale line in most boxes and absent in the hurt face; the hurt face still reads adult (brow and cheek lines, adult jaw), not childlike. Same jacket-off-the-shoulders outfit, shears and button string in every box; the attack's button line reaches the wide box's right end (allowed)."
+  },
+  "northerner-man/survival": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same man, parka, knife and snare wire in all boxes; hurt face keeps the huge beard, adult; hurt chest smooth (body_hair no). Serious mitten comes within ~3 px of the right line without crossing; the blade shape at his hip in hurt is the empty sheath, not a second knife."
+  },
+  "northerner-man/artistry": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same man, open tunic and lyre in all boxes; hurt face keeps the short beard, adult. Attack effect is a line of glowing rune glyphs as the spec asks (runes, not legible words); birch-bark scrap in leisure is blank. Work A hand stops a few px short of the right line."
+  },
+  "northerner-man/negotiation": {
+    "verdict": "optional",
+    "kind": "body-hair",
+    "reason": "Row body_hair is 'no', but the hurt box's ripped tunic shows a hairy chest (copper chest hair over the pecs); this follows the splash, which already shows chest hair at the neckline and hairy shins.",
+    "note": "Everything else passes: same man, saffron tunic, indigo cloak, samovar and tea glass in every box; hurt face keeps the forked beard, adult; serious palm, victory glass and work A packet all stop short of the lines. Tea packet shows a leaf mark, no lettering."
+  },
+  "northerner-man/leadership": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same hussar (busby, dolman, red breeches, yellow boots, sabre) in all boxes; hurt face keeps the waxed moustache, adult. Rest A boot toe and the attack sabre tip stop short of the right lines."
+  },
+  "northerner-man/intimidation": {
+    "verdict": "redo",
+    "kind": "broken",
+    "reason": "Work B (middle row, 5th box): the slate held out to the right carries a big, clearly legible chalk '20' (lettering on a prop). Prompt-caused: the spec's work B line asks for 'a big number scrawled on the slate'; a redraw needs that line changed (e.g. chalk tally strokes) or it will draw digits again.",
+    "note": "Everything else passes: same man, cut-sleeve greatcoat, axe and trophy chain in every box; hurt face keeps the braided beard, adult; attack splinter burst reaches the wide box's right edge (allowed); walk A boot stops short of the right line."
+  },
+  "northerner-man/lore": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same old man, ochre robe, cloak, chisel and rune bag in all boxes. Hurt face shrinks the long two-braid beard to a short white beard but stays a lined old face (not childlike). Windup cloak edge is cut flat along the left line (flush, not crossing); chisel handle stops short of the right line. Rune glyphs on the stones are spec'd runes, not words."
+  },
+  "northerner-man/smithing": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Attack (wide box): the tongs and the glowing sword blade are missing; he drives the forge hammer out in both hands into a burst of light instead of striking it on the blade held in the tongs (spec).",
+    "note": "Hurt face keeps the copper beard, adult; same man, spark-collar, belt and trousers elsewhere. Layout drift: the top/middle row line sits at y≈355 instead of 341 (top row 355 px tall, middle row ~325 px); nothing crosses it, but a fixed 341-px slice would clip the top row's boots."
+  },
+  "northerner-man/roguery": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same man, silk tunic, hooked knife and seal in all boxes. The stubble is not drawn in the sheet; the hurt face (half under his raised hand) is smooth and reads as a young adult, a little younger than the splash but not a boy (squinting eyes, square jaw, adult neck). Seal hangs at his belt as well as in hand, as in the splash."
+  },
+  "northerner-man/animal-handling": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "The waist-high sled dog runs into the box lines in several boxes: work A its rear is cut off flat by the right line; work B and victory its back and tail are cut at the right line; hurt its rear and tail are cut at the left line; serious its open muzzle touches the right line; leisure its body meets the right line at the ground.",
+    "note": "The man himself is whole in every box: same gift-bringer coat, cap, whip and dog; hurt face keeps the long beard, adult; chest smooth (body_hair no). Poses match the spec (gift wrapping, back against the dog, waxing a paw)."
+  },
+  "northerner-man/doctor": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same man, glasses, quilted jacket, sash, antler-pick staff and red root case in all boxes; hurt face keeps the silver beard and spectacles, adult. Attack's earth spray reaches the wide box's right edge (allowed)."
+  },
+  "northerner-man/alchemy": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same man, open sea-blue robe, sash, vial belt and copper still-flask in all boxes; hurt face keeps the round beard, adult; sheet chest is smooth (body_hair no; the splash itself shows chest hair). Rest A has a 'Zz' sleep symbol. Attack pepper cloud reaches the wide box's right edge (allowed)."
+  }
+}

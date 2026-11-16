@@ -1,0 +1,997 @@
+[
+ {
+  "id": "wolfkin-woman/melee",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "yandere",
+  "temperament": "Obsessive",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Wolfkin duellist thrall",
+  "before": "duelled for a noble house's honour and swore herself to its heir forever",
+  "personality": "sweet, devoted, frighteningly possessive",
+  "expression": "a sweet smile with intense, fixed eyes",
+  "look": "a human face with no fur, long straight dusky-rose hair to the waist with blunt bangs, pale skin, wide fixed amber eyes, a sweet small smile, ash-grey wolf ears, a mature face",
+  "body_note": "a slender build: long legs, a slim waist, a modest bust, lean arms, a sleek ash-grey wolf tail",
+  "rags": "a faded grey linen shirt wrapped snug and belted tight at the waist with a knotted cloth, snug knee breeches, bare feet",
+  "restraints": "none",
+  "keepsake": "a red silk ribbon tied round her wrist",
+  "job_piece": "a wooden practice sword held close to her chest",
+  "colors": [
+   [
+    "grey",
+    "#8f8c86"
+   ],
+   [
+    "ash",
+    "#aaa498"
+   ],
+   [
+    "red",
+    "#b8333a"
+   ]
+  ],
+  "height_cm": 168
+ },
+ {
+  "id": "wolfkin-woman/ranged",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "chuunibyou",
+  "temperament": "Dramatic",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "Wolfkin trick-archer thrall",
+  "before": "shot apples off heads at travelling fairs and billed herself the Huntress of the Silver Moon",
+  "personality": "theatrical, grand, loves an audience",
+  "expression": "a wide, theatrical smile, one finger pointed skyward",
+  "look": "a human face with no fur, long silver hair in a high ponytail with one dramatic lock over her eye, fair skin, bright gold eyes, a bold grin with one fang, silver wolf ears, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, wide hips, strong legs, a fluffy silver wolf tail",
+  "rags": "a faded oatmeal wrap bound snug round her bust and ribs and belted with a knotted cloth, snug ragged breeches to the knee, bare feet",
+  "restraints": "one plain iron cuff on her left ankle, nothing joined to it",
+  "keepsake": "a navy silk scrap stitched with silver stars, tied round one arm",
+  "job_piece": "a quiver of blunt practice arrows",
+  "colors": [
+   [
+    "oatmeal",
+    "#cbbb99"
+   ],
+   [
+    "grey",
+    "#8c8983"
+   ],
+   [
+    "navy",
+    "#26386a"
+   ]
+  ],
+  "height_cm": 167
+ },
+ {
+  "id": "wolfkin-woman/magic",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "tough survivor",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Wolfkin ward-mage thrall",
+  "before": "held the wards of a frontier village through a winter siege, alone, until the food ran out",
+  "personality": "tough, quiet, unbreakable",
+  "expression": "a calm, tired, steady look",
+  "look": "a human face with no fur, short choppy dark-brown hair, weathered tan skin, steady grey eyes with tired shadows, a thin scar through one brow, a firm mouth, brown wolf ears, a mature face in her thirties",
+  "body_note": "a slender, wiry build: long legs, a slim waist, a small bust, lean strong arms, a scruffy brown wolf tail",
+  "rags": "a sleeveless faded dun shirt with a low, loose neckline, belted with a knotted cloth, ragged grey trousers, bare feet",
+  "restraints": "a thin iron band hanging loose and low on her collarbones with clear space at her throat, with an iron ring at its front",
+  "keepsake": "a faded ochre-orange wool band round one wrist",
+  "job_piece": "a cracked focus crystal held in both hands",
+  "colors": [
+   [
+    "dun",
+    "#958268"
+   ],
+   [
+    "grey",
+    "#8d8a84"
+   ],
+   [
+    "ochre orange",
+    "#c7782f"
+   ]
+  ],
+  "height_cm": 171
+ },
+ {
+  "id": "wolfkin-woman/spirit",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Wolfkin harvest-singer thrall",
+  "before": "led the harvest songs to the field spirits and could get a whole village dancing",
+  "personality": "sunny, loud, irrepressible",
+  "expression": "a big, bright grin, the tail wagging",
+  "look": "a human face with no fur, a big fluffy mane of strawberry-blonde hair tied up with a cloth, warm tan skin with freckles, bright green eyes, a wide laughing mouth, fluffy red-gold wolf ears, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, wide hips, strong thighs, a fluffy red-gold wolf tail",
+  "rags": "a faded sackcloth wrap bound snug round her bust and waist and belted with a knotted cloth, a snug wrap skirt to the knee, bare feet",
+  "restraints": "none",
+  "keepsake": "a sunflower-yellow ribbon tied in her hair",
+  "job_piece": "a bundle of dried harvest herbs",
+  "colors": [
+   [
+    "sackcloth",
+    "#b5a27e"
+   ],
+   [
+    "ash",
+    "#aaa49a"
+   ],
+   [
+    "sunflower",
+    "#e2b52f"
+   ]
+  ],
+  "height_cm": 165
+ },
+ {
+  "id": "wolfkin-woman/nature",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "dandere",
+  "temperament": "Shy",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Wolfkin berry-forager thrall",
+  "before": "foraged deep in the pine woods and went whole seasons without speaking to anyone",
+  "personality": "quiet, gentle, painfully shy",
+  "expression": "a shy glance away, the ears turned back",
+  "look": "a human face with no fur, long straight ash-brown hair falling over one side of an angular face, fair skin, lowered grey-green eyes, high sharp cheekbones, a narrow nose, faint lines at the eyes, grey-brown wolf ears, a mature woman's face in her thirties",
+  "body_note": "a slender, tall build: long legs, a slim waist, a modest bust, long arms, a grey-brown wolf tail curled round one leg",
+  "rags": "a faded grey wool shirt with a low, loose neckline slipping off one shoulder, belted with a knotted cloth, ragged knee breeches, bare feet",
+  "restraints": "a hinged iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a bottle-green glass bead on a cord round her wrist",
+  "job_piece": "a basket of wild berries",
+  "colors": [
+   [
+    "grey wool",
+    "#918d86"
+   ],
+   [
+    "oatmeal",
+    "#c9b997"
+   ],
+   [
+    "bottle green",
+    "#3f7a4c"
+   ]
+  ],
+  "height_cm": 172
+ },
+ {
+  "id": "wolfkin-woman/athletics",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "gruff grump",
+  "temperament": "Resentful",
+  "rags_cut": "covered",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Wolfkin oar-hand thrall",
+  "before": "pulled an oar on the river barges for ten years and hated every captain she rowed for",
+  "personality": "sour, blunt, quietly furious",
+  "expression": "a seething, resentful scowl",
+  "look": "a human face with no fur, a thick dark-auburn braid, ruddy sun-browned skin, smouldering brown eyes under heavy brows, a broad nose, a hard set mouth, russet wolf ears, a mature face",
+  "body_note": "a curvy, strong build: strong shoulders, powerful arms, a full bust, wide hips, thick strong thighs, a bushy russet wolf tail",
+  "rags": "a long faded dun tunic dress with the long sleeves pushed up, belted with a knotted cloth, the hem frayed at the shin, bare feet",
+  "restraints": "iron fetters at both ankles joined by a short chain, and heavy iron manacles on both wrists joined by a short chain",
+  "keepsake": "a faded blue barge pennant tied round one forearm",
+  "job_piece": "a sack of river stones on one shoulder",
+  "colors": [
+   [
+    "dun",
+    "#978368"
+   ],
+   [
+    "ash",
+    "#aca69b"
+   ],
+   [
+    "faded blue",
+    "#5a7fae"
+   ]
+  ],
+  "height_cm": 172
+ },
+ {
+  "id": "wolfkin-woman/mining",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Wolfkin tin-miner thrall",
+  "before": "dug tin in the coastal mines and sang down the shafts to keep the crew's spirits up",
+  "personality": "cheerful, bouncy, unsinkable",
+  "expression": "a big, bright grin, a smudge of dust on her nose",
+  "look": "a human face with no fur, a messy short sandy-blonde crop, fair skin, bright sky-blue eyes, a wide grin with two small fangs, sandy wolf ears, a mature face",
+  "body_note": "a slender, wiry build: long legs, a slim waist, a modest bust, strong lean arms, a sandy wolf tail",
+  "rags": "a sleeveless faded sackcloth shirt with a low, loose neckline, knotted at the waist, ragged knee-length breeches, dusty bare feet",
+  "restraints": "a riveted iron band hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a coral-pink seashell on a cord round her wrist",
+  "job_piece": "a short pick in one hand",
+  "colors": [
+   [
+    "sackcloth",
+    "#b5a17d"
+   ],
+   [
+    "grey",
+    "#8c8983"
+   ],
+   [
+    "coral",
+    "#e0796a"
+   ]
+  ],
+  "height_cm": 163
+ },
+ {
+  "id": "wolfkin-woman/cooking",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "delinquent",
+  "temperament": "Defiant",
+  "rags_cut": "covered",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+  ],
+  "collar": "none",
+  "name": "Wolfkin street-cook thrall",
+  "before": "ran a stew stall in the city slums with stolen meat and bit the watchman who arrested her",
+  "personality": "hot-tempered, foul-mouthed, defiant",
+  "expression": "an angry, defiant glare and a bared fang",
+  "look": "a human face with no fur, a spiky black wolf-cut with a bleached-blonde streak, tan skin, fierce narrowed gold eyes, a sneering mouth with sharp fangs, black wolf ears, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, wide hips, strong legs, a bushy black wolf tail",
+  "rags": "a long faded grey linen dress with the sleeves rolled up, a stained apron, belted with a knotted cloth, bare feet",
+  "restraints": "iron manacles on both wrists, the chain between them snapped, a few broken links trailing from each",
+  "keepsake": "a red glass ring on one finger",
+  "job_piece": "a wooden stirring spoon",
+  "colors": [
+   [
+    "grey linen",
+    "#8e8a84"
+   ],
+   [
+    "oatmeal",
+    "#c8b896"
+   ],
+   [
+    "red glass",
+    "#c4303f"
+   ]
+  ],
+  "height_cm": 166
+ },
+ {
+  "id": "wolfkin-woman/crafting",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "holy saint",
+  "temperament": "Serene",
+  "rags_cut": "bare",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Wolfkin potter thrall",
+  "before": "threw pots in a mountain village and gave half of them away to anyone in need",
+  "personality": "gentle, calm, endlessly kind",
+  "expression": "a calm, peaceful half-smile",
+  "look": "a human face with no fur, long wavy chestnut hair loose to her hips, warm light-brown skin, calm half-closed brown eyes, soft full lips, a beauty mark by one eye, fluffy chestnut wolf ears, a mature face",
+  "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide round hips, full thighs, a fluffy chestnut wolf tail",
+  "rags": "a short wrap top of faded clay-dusted linen tied under the bust, a short ragged wrap skirt, her midriff and legs bare, bare feet",
+  "restraints": "none",
+  "keepsake": "a turquoise-glazed clay bead on a cord round her wrist",
+  "job_piece": "a wet clay pot held in both hands",
+  "colors": [
+   [
+    "undyed linen",
+    "#d6ccb4"
+   ],
+   [
+    "clay",
+    "#b49a7c"
+   ],
+   [
+    "turquoise",
+    "#3aa6a0"
+   ]
+  ],
+  "height_cm": 167
+ },
+ {
+  "id": "wolfkin-woman/tailoring",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Wolfkin dressmaker thrall",
+  "before": "ran a dressmaker's shop where noblewomen came as much for her gossip as her gowns",
+  "personality": "relaxed, teasing, quietly amused",
+  "expression": "a calm, amused half-smile",
+  "look": "a human face with no fur, long wavy dark-plum hair pinned up loosely with a needle, fair skin, half-lidded violet eyes, an amused mouth, a beauty mark under the lip, plum-grey wolf ears, a mature woman's face in her thirties",
+  "body_note": "a curvy build: a full bust, a cinched waist, wide hips, shapely legs, a sleek plum-grey wolf tail",
+  "rags": "a faded bone linen wrap bound snug round her bust and waist and belted with a knotted cloth, a snug wrap skirt to the calf, bare feet",
+  "restraints": "none",
+  "keepsake": "a gold thimble on one finger",
+  "job_piece": "a half-sewn gown over one arm",
+  "colors": [
+   [
+    "bone",
+    "#ddd3be"
+   ],
+   [
+    "faded grey",
+    "#918d87"
+   ],
+   [
+    "gold",
+    "#c9a33f"
+   ]
+  ],
+  "height_cm": 170
+ },
+ {
+  "id": "wolfkin-woman/survival",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Wolfkin ice-fisher thrall",
+  "before": "fished through the ice of the northern lakes all winter and buried two husbands without a tear",
+  "personality": "stoic, steady, unbreakable",
+  "expression": "a calm, tired, steady look",
+  "look": "a human face with no fur, long platinum-white hair in a thick plain braid, weathered fair skin, steady pale-blue eyes, strong cheekbones, a firm closed mouth, white wolf ears, a mature woman's face in her forties",
+  "body_note": "a voluptuous, strong build: broad shoulders, a heavy full bust, wide hips, thick strong thighs, a thick white wolf tail",
+  "rags": "a long faded ash wool tunic dress with long sleeves, belted with a knotted cloth, cloth wraps on her shins, bare feet",
+  "restraints": "a broad flat iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a silver wedding ring on a cord round her wrist",
+  "job_piece": "a fishing net bundled over one arm",
+  "colors": [
+   [
+    "ash wool",
+    "#a8a297"
+   ],
+   [
+    "dun",
+    "#958166"
+   ],
+   [
+    "silver",
+    "#b9bdc2"
+   ]
+  ],
+  "height_cm": 175
+ },
+ {
+  "id": "wolfkin-woman/artistry",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "ojou-sama",
+  "temperament": "Captured noble",
+  "rags_cut": "fitted",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Wolfkin court-dancer thrall",
+  "before": "danced for a margrave's court and had never carried anything heavier than a fan",
+  "personality": "proud, refined, appalled by hardship",
+  "expression": "a haughty, offended look down her nose",
+  "look": "a human face with no fur, long pale-gold hair in a fallen court chignon with loose locks, porcelain-fair skin, haughty pale-green eyes under half-lowered lids, a small proud mouth, cream wolf ears, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, wide hips, long shapely legs, a fluffy cream wolf tail",
+  "rags": "the faded remains of a dancer's slip: a pale grey linen wrap bound snug round her bust and waist and belted with a knotted cloth, a snug wrap skirt to the knee, bare feet",
+  "restraints": "a narrow iron band, dull and worn, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a lavender silk fan ribbon tied round one wrist",
+  "job_piece": "a pair of brass finger cymbals",
+  "colors": [
+   [
+    "pale grey",
+    "#a3a09a"
+   ],
+   [
+    "oatmeal",
+    "#c8b998"
+   ],
+   [
+    "lavender",
+    "#a98cc9"
+   ]
+  ],
+  "height_cm": 169
+ },
+ {
+  "id": "wolfkin-woman/negotiation",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "mysterious",
+  "temperament": "Cold",
+  "rags_cut": "fitted",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none",
+  "name": "Wolfkin go-between thrall",
+  "before": "carried secret terms between warring houses and never told either side what she knew",
+  "personality": "cool, guarded, unreadable",
+  "expression": "a cool, blank, unreadable face",
+  "look": "a human face with no fur, a sleek jaw-length black bob with a long fringe over one eye, cool light-brown skin, narrow dark-grey eyes, a straight nose, a thin closed mouth, sleek charcoal wolf ears, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, wide hips, long legs, a sleek charcoal wolf tail",
+  "rags": "a faded smoke-grey linen shirt wrapped close and belted snug with a knotted cloth, snug dark-dun breeches, bare feet",
+  "restraints": "rough rawhide cuffs at both wrists tied together with cord",
+  "keepsake": "a wine-red wax seal on a cord round her wrist",
+  "job_piece": "a sealed letter",
+  "colors": [
+   [
+    "smoke grey",
+    "#8c8985"
+   ],
+   [
+    "dark dun",
+    "#7f6e58"
+   ],
+   [
+    "wine red",
+    "#7d2338"
+   ]
+  ],
+  "height_cm": 170
+ },
+ {
+  "id": "wolfkin-woman/leadership",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "coward",
+  "temperament": "Fearful",
+  "rags_cut": "covered",
+  "moved_from": "Defiant",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Wolfkin village-headwoman thrall",
+  "before": "was headwoman of a river village and hid in the root cellar when the raiders came",
+  "personality": "nervous, kind, easily frightened",
+  "expression": "wide, frightened eyes, the ears flat",
+  "look": "a human face with no fur, shoulder-length wavy light-brown hair, fair skin, wide worried hazel eyes, thin raised brows, a long angular face with faint lines at the mouth, light-brown wolf ears, a mature woman's face in her forties",
+  "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide hips, full thighs, a light-brown wolf tail tucked low",
+  "rags": "a long faded oatmeal wool dress with long sleeves, belted with a knotted cloth, bare feet",
+  "restraints": "none",
+  "keepsake": "a brass headwoman's key on a cord at her belt",
+  "job_piece": "a stack of folded linens held to her chest",
+  "colors": [
+   [
+    "oatmeal",
+    "#c9b997"
+   ],
+   [
+    "ash",
+    "#a9a398"
+   ],
+   [
+    "brass",
+    "#b38a3b"
+   ]
+  ],
+  "height_cm": 166
+ },
+ {
+  "id": "wolfkin-woman/intimidation",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "bare",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "Wolfkin bounty-hunter thrall",
+  "before": "hunted bounties along the frontier and never once raised her voice",
+  "personality": "cold, quiet, intimidating",
+  "expression": "a cool, blank, unreadable stare",
+  "look": "a human face with no fur, short slicked-back silver-grey hair, cool pale skin, cold ice-blue eyes, a thin scar along the jaw, a straight unsmiling mouth, steel-grey wolf ears, a mature face",
+  "body_note": "a curvy, strong build: strong shoulders, a full bust, a toned waist, wide hips, strong thighs, a thick steel-grey wolf tail",
+  "rags": "a short wrap top of faded dun cloth knotted at the side, short ragged grey shorts, her midriff and legs bare, cloth foot wraps",
+  "restraints": "one plain iron cuff on her right ankle, nothing joined to it",
+  "keepsake": "a deep-teal stone on a cord round one wrist",
+  "job_piece": "a heavy sack of grain on one shoulder",
+  "colors": [
+   [
+    "dun",
+    "#968267"
+   ],
+   [
+    "grey",
+    "#8b8882"
+   ],
+   [
+    "deep teal",
+    "#1f6f6e"
+   ]
+  ],
+  "height_cm": 174
+ },
+ {
+  "id": "wolfkin-woman/lore",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "athletic",
+  "furry": "ears",
+  "archetype_family": "femme fatale",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Wolfkin court-astrologer thrall",
+  "before": "read the stars for a duke's court and learned far more of its secrets than of its stars",
+  "personality": "teasing, clever, knowingly charming",
+  "expression": "a warm, knowing wink over the book",
+  "look": "a human face with no fur, long wavy deep-auburn hair over one shoulder, golden-tan skin, half-lidded honey-brown eyes, full red-brown lips, a beauty mark on one cheek, auburn wolf ears, a mature face",
+  "body_note": "an athletic build: toned shoulders, a firm medium bust, a toned waist, strong legs, a bushy auburn wolf tail",
+  "rags": "a long faded parchment linen dress with long sleeves, belted with a knotted cloth sash, bare feet",
+  "restraints": "a slim hammered iron collar hanging loose and low on her collarbones with clear space at her throat, with an iron ring at its front",
+  "keepsake": "an emerald-green enamel star pin on her sash",
+  "job_piece": "a heavy book held against her hip",
+  "colors": [
+   [
+    "parchment",
+    "#d7caa9"
+   ],
+   [
+    "grey",
+    "#8f8b85"
+   ],
+   [
+    "emerald",
+    "#2e8a5a"
+   ]
+  ],
+  "height_cm": 172
+ },
+ {
+  "id": "wolfkin-woman/smithing",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "strict disciplinarian",
+  "temperament": "Earnest worker",
+  "rags_cut": "open",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Wolfkin armourer thrall",
+  "before": "ran an armourer's forge with strict hours and no patience for a sloppy rivet",
+  "personality": "strict, exacting, proud of perfect work",
+  "expression": "a focused, satisfied look, one brow raised in judgement",
+  "look": "a human face with no fur, short neat black hair pinned back, ruddy fair skin with a soot streak, sharp steel-grey eyes, a straight stern mouth, a strong jaw, soot-grey wolf ears, a mature woman's face in her thirties",
+  "body_note": "a voluptuous, strong build: strong shoulders, thick arms, a heavy full bust, a narrow waist, wide hips, thick thighs, a thick soot-grey wolf tail",
+  "rags": "a sleeveless scorched oatmeal shirt with a low, loose neckline, a scorched apron strip tied at the hip, ragged dun trousers, cloth foot wraps",
+  "restraints": "none",
+  "keepsake": "a copper rivet on a cord round her wrist",
+  "job_piece": "a small riveting hammer",
+  "colors": [
+   [
+    "oatmeal",
+    "#c8b896"
+   ],
+   [
+    "scorched dun",
+    "#7c6a54"
+   ],
+   [
+    "copper",
+    "#b8703f"
+   ]
+  ],
+  "height_cm": 173
+ },
+ {
+  "id": "wolfkin-woman/roguery",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "athletic",
+  "furry": "ears",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Wolfkin pickpocket thrall",
+  "before": "picked pockets in the market crowds and winked at her marks as she walked away",
+  "personality": "playful, cocky, teasing",
+  "expression": "a warm, knowing wink and a smug grin",
+  "look": "a human face with no fur, a tousled dark-honey shag with long bangs, freckled tan skin, sly green eyes, a smug grin with one fang, honey-brown wolf ears, a mature face",
+  "body_note": "an athletic build: toned arms, a firm medium bust, a toned waist, strong legs, a bushy honey-brown wolf tail",
+  "rags": "a sleeveless faded ash shirt open to a deep neckline, knotted at the waist, ragged grey breeches, bare feet",
+  "restraints": "rough rawhide cuffs on both wrists, tied with cord, nothing joining them",
+  "keepsake": "a stolen violet glass bead earring in one wolf ear",
+  "job_piece": "a small coin purse",
+  "colors": [
+   [
+    "ash",
+    "#aca69b"
+   ],
+   [
+    "grey",
+    "#8a8781"
+   ],
+   [
+    "violet",
+    "#7c4fb0"
+   ]
+  ],
+  "height_cm": 167
+ },
+ {
+  "id": "wolfkin-woman/animal-handling",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "airhead",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Wolfkin goose-herder thrall",
+  "before": "herded geese on the river flats and lost them about once a week",
+  "personality": "dreamy, sunny, scatterbrained",
+  "expression": "a big, bright grin, the head tilted",
+  "look": "a human face with no fur, long fluffy white-blonde hair with a few feathers caught in it, fair skin, bright dreamy blue eyes, a wide happy smile, a long oval face with high cheekbones, fluffy white wolf ears, a mature face",
+  "body_note": "a slender, tall build: long legs, a slim waist, a modest bust, a fluffy white wolf tail",
+  "rags": "a faded oatmeal linen shirt wrapped snug and belted with a knotted cloth, snug ragged breeches to the calf, muddy bare feet",
+  "restraints": "none",
+  "keepsake": "a sky-blue ribbon tied round her tail",
+  "job_piece": "a basket of eggs",
+  "colors": [
+   [
+    "oatmeal",
+    "#cbbb99"
+   ],
+   [
+    "putty",
+    "#a39c8e"
+   ],
+   [
+    "sky blue",
+    "#78b0d8"
+   ]
+  ],
+  "height_cm": 171
+ },
+ {
+  "id": "wolfkin-woman/doctor",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "lusty",
+  "temperament": "Charmer",
+  "rags_cut": "bare",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Wolfkin bathhouse-healer thrall",
+  "before": "rubbed liniment into sore backs at a city bathhouse and was the healer everyone asked for",
+  "personality": "warm, flirtatious, shameless",
+  "expression": "a warm, knowing wink, the lips parted in a smile",
+  "look": "a human face with no fur, long thick wavy dark-brown hair, warm brown skin, half-lidded amber eyes with long lashes, full lips, a beauty mark on her chin, dark-brown wolf ears, a mature face",
+  "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide round hips, full thighs, a bushy dark-brown wolf tail",
+  "rags": "a short wrap top of faded undyed linen tied under the bust, a short ragged wrap skirt, her midriff and legs bare, bare feet",
+  "restraints": "a thin hammered iron ring hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a string of rose-pink glass beads round one ankle",
+  "job_piece": "a small clay jar of liniment",
+  "colors": [
+   [
+    "undyed linen",
+    "#d8ceb6"
+   ],
+   [
+    "ash",
+    "#a8a296"
+   ],
+   [
+    "rose pink",
+    "#d98a9d"
+   ]
+  ],
+  "height_cm": 168
+ },
+ {
+  "id": "wolfkin-woman/alchemy",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "sadist",
+  "temperament": "Menacing",
+  "rags_cut": "fitted",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Wolfkin poisoner thrall",
+  "before": "brewed poisons for the city guilds and enjoyed watching her clients' rivals fail",
+  "personality": "soft-spoken, cruel, patient",
+  "expression": "a calm, chilling smile",
+  "look": "a human face with no fur, long straight ink-black hair parted in the middle, very pale skin, cold pale-green eyes, a thin calm smile, sharp cheekbones, black wolf ears with grey tips, a mature face",
+  "body_note": "a slender build: long legs, a slim waist, a modest bust, long elegant fingers, a sleek black wolf tail",
+  "rags": "a faded charcoal-grey linen shirt wrapped close with long sleeves, belted snug with a knotted cloth, snug breeches, bare feet",
+  "restraints": "a rough rawhide collar, stitched and tied with cord, worn and stained, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "an acid-green glass ring on one finger",
+  "job_piece": "a small corked vial of dark liquid",
+  "colors": [
+   [
+    "charcoal grey",
+    "#6e6b67"
+   ],
+   [
+    "oatmeal",
+    "#c6b795"
+   ],
+   [
+    "acid green",
+    "#8ec23a"
+   ]
+  ],
+  "height_cm": 172
+ }
+]

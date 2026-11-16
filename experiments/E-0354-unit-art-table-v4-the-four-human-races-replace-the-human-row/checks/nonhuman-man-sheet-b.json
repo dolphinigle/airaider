@@ -1,0 +1,146 @@
+{
+  "catkin-man/crafting": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same black-haired catkin bara, open navy smock, goggles, tan work pants and tool belt in all 14 boxes; cat ears, ear ring and tail kept. Hurt: pants torn at both knees, crotch whole, bearded adult face. Attack sparks end ~25 px inside the right line. Rest A/B: the drill is not seen on the belt (only the belt's tools)."
+  },
+  "catkin-man/survival": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same furry brown tom, buckskin vest, wolf pelt, neckerchief, ration pack and fur boots in all 14 boxes; fur, ears and tail kept. Hurt: vest ripped off the chest, trouser knees torn, crotch whole, adult snarl. Windup and attack bow tips end ~10 px under the top line. The head reads rather canine/wolf-like, as in the splash."
+  },
+  "wolfkin-man/polearm": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Wind-up (bottom row, 3rd): the halberd is held level across the body and its axe-blade and toll purse stick out past the box's left line by ~10 px into walk B (the spec has it angled down behind him, blade near the ground).",
+    "note": "Same dark-brown furry wolf, gorget, pauldron, red fur-collared cloak and dark pants in all 14 boxes; ears, tail and ear coin kept. Hurt: cloak ripped, fur scuffed, a pant knee torn, crotch whole, adult snarl. Halberd tips in idle/serious/walk rows stop 2-4 px under the top lines. Victory: a second purse still hangs from the shaft while he tosses one."
+  },
+  "wolfkin-man/single-weapon": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same fawn-gold furry wolf with the chestnut forelock, royal-blue cape on its silver chain, baldric, white breeches and bucket-top boots in all 14 boxes; ears and tail kept. Hurt: cape torn, one breeches thigh ripped, crotch whole, adult wince. Hurt and victory sabre tips stop ~3 px under the top line; attack arc ends ~10 px inside the right edge. Idle A/B: the paw rests by the sheathed sabre rather than on its hilt. Work drawn with a big cauldron and a wooden spoon/ladle."
+  },
+  "wolfkin-man/unarmed": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same black furry wolf with the turquoise-tipped mohawk, studded collar, turquoise sash, black trousers, taped feet and spiked knuckle wraps in all 14 boxes; ears and tail kept. Hurt: chest fur scuffed, trousers holed at both thighs, a small tear just under the belt shows grey belly fur (no anatomy), crotch fork whole, adult snarl. Attack impact lines stop ~4 px under the bottom row's top line (drawn at y 667-670). The studded shoulder guard sits on the far shoulder and shows only as a spike in the idle, leisure, walk and attack boxes; rest A carries some scuffed fur on the near shoulder and chest."
+  },
+  "wolfkin-man/bow": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Work A and work B (middle row, 4th and 5th): the recurve longbow is missing; the spec has it slung on his back, only the quiver shows. Work A also draws two casks (one under the arm, a second big one held up pouring) where the spec has one.",
+    "note": "Same sable furry wolf with the charcoal fringe over the left eye, moss-green half-cloak, quiver strap, bracers, khaki pants and laced boots in the other boxes; ears and tail kept. Hurt: cloak and fur ragged, a pant knee and thigh torn, crotch whole, adult wince. Bow tips stop 5-8 px under the drawn row lines (339-342 and 680-682)."
+  },
+  "wolfkin-man/throwing": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Wind-up (bottom row, 3rd): the pointing left hand reaches x 791, ~23 px past the box's right line into the attack box. Attack (wide box): the open teal vest and crossed chest straps become a closed teal top covering the chest and belly (outfit changed outside the hurt box).",
+    "note": "Same sandy furry wolf with the black mohawk, teal vest, chest straps, sand sash, black pants, wrapped shins and sandals in the other boxes; ears and tail kept. Hurt: straps snapped, fur scuffed, both pant legs holed, crotch whole, adult wince. Thrown axe ends ~45 px inside the attack box's right edge. Serious and work axes stay under the top line."
+  },
+  "wolfkin-man/lightning-magic": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same slate-grey furry wolf with the wild black mane, yellow chest streaks, gunmetal belt with front drape, black shorts, chained forearms and greaves in all 14 boxes; ears and tail kept. Hurt: chains loose, a shorts thigh scuffed, crotch covered by the drape, adult snarl. Serious: rod tip and sparks reach x 254, touching but not past the right line at 255. Attack lightning runs to the wide box's right edge (allowed). Follows the splash in drawing the loin-drape at the front, though the spec puts it at the back."
+  },
+  "wolfkin-man/fae": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Idle A (top row, 1st) and walk A (bottom row, 1st): the left spectral hound runs into the sheet's left edge, its rear cut off at the box line; idle B's left hound glow also butts against its left line. Hurt (middle row, 2nd): only one hound drawn where the spec has both flickering at his feet.",
+    "note": "Same midnight-black furry wolf with long silver hair, antler-and-briar circlet, black doublet open to the navel, horn on its baldric, dark breeches and tall boots in all 14 boxes; ears and tail kept. Hurt: doublet scuffed at one shoulder, a breeches thigh and knee torn, crotch whole, adult wince. Spear tips stay 4-10 px under the drawn row lines; the windup spear glow and the attack hounds touch but do not pass the right lines."
+  },
+  "wolfkin-man/athletics": {
+    "verdict": "redo",
+    "kind": "race",
+    "reason": "The thick rusty wolf tail (spec body line, plain in the splash) is missing in all 14 boxes: no tail shows behind him in any idle, rest, work, walk, hurt or attack pose. Also wind-up (bottom row, 3rd): the boat hook's hooked end sticks out ~33 px past the box's left line (to x 479) into walk B.",
+    "note": "Otherwise the same rusty-furred wolf: mop of darker hair, open rust-orange shirt, woad breeches, tan belt, wrist wraps, boots, rope and boat hook in every box; ears kept. Hurt: shirt and fur ragged at one shoulder, breeches holed at both thighs, crotch whole, adult growl. Attack impact lines reach the wide box's right edge (allowed)."
+  },
+  "wolfkin-man/cooking": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Rest A and rest B (top row, 4th and 5th): the heavy cleaver is missing; the spec has it tucked in his belt while he gnaws the rib.",
+    "note": "Same black-and-tan musclegut wolf, cropped charcoal undershirt over the round belly, grey neckerchief, brown belt, charcoal trousers and boots in all 14 boxes; ears and tail kept. Hurt: undershirt ripped open, neckerchief tattered, trouser thigh and knee holed, crotch whole, adult snarl. Serious and victory hold one rib at the muzzle like a smoking cigar instead of the rack over the shoulder. Attack arc and victory spin ring stay inside their boxes."
+  },
+  "wolfkin-man/tailoring": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same cream furry wolf with the platinum pompadour, beauty mark, lavender vest, rose cravat, cream trousers with lavender side stripes and cream boots in all 14 boxes; ears and groomed tail kept. Hurt: vest burst open, cravat and trousers torn at the thighs, crotch whole (smooth front, no outline), adult outraged gasp. Attack snip trail ends at the wide box's right part. Work A/B: the shirt is drawn as a plain white cloth and the shears in the vest pocket are not visible."
+  },
+  "wolfkin-man/intimidation": {
+    "verdict": "redo",
+    "kind": "race",
+    "reason": "The heavy charcoal wolf tail (spec body line, plain behind his legs in the splash) is missing in all 14 boxes: the ash-grey cloak hangs behind him and no tail shows in any idle, walk, hurt or the side-on attack box.",
+    "note": "Otherwise the same charcoal furry wolf with the long rust-red mane, scarred muzzle, spiked pauldron, chest straps with the daisy locket, ochre war paint, black leather pants and iron-banded boots in every box; ears kept. Hurt: straps snapped, fur scuffed, both pant legs holed, crotch whole, adult snarl. The rest A 'Z' mark is fine. Club ends stay 3-8 px inside the drawn lines; the leisure club on the ground stops ~4 px short of the right line."
+  },
+  "dragonkin-man/two-handed-heavy": {
+    "verdict": "redo",
+    "kind": "race",
+    "reason": "The heavy spiked dragon tail (spec body line, a big curling spiked tail in the splash) is missing in all 14 boxes: only the purple banner cloak hangs behind him in every idle, walk, hurt, wind-up and the attack box.",
+    "note": "Otherwise the same iron-grey scaled dragon with forward-curving black horns, nose ring, purple banner cloak, iron war belt, black leather pants and plated boots in every box; horns and scales kept. Hurt: cloak and belt torn, scales scuffed, a pant knee and thigh holed, crotch whole, adult snarl. Wind-up axe blade touches the box's left line (x 509) without passing it; attack blur ends at the wide box's right edge (allowed)."
+  },
+  "dragonkin-man/polearm": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same bottle-green scaled dragon with swept-back black horns, black hair tail, open green-and-gold warlord coat, gold pauldron, black sash, black leather pants and armored boots in all 14 boxes; horns, scales and tail kept (tail barely shows in hurt). Hurt: coat scuffed, a pant thigh and knee torn, crotch whole, adult wince. Halberd blade tips touch but do not pass the top lines (idle, leisure, hurt). Attack blade bites the ground inside the right part of the wide box."
+  },
+  "dragonkin-man/unarmed": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same burnt-orange scaled dragon with stubby black horns, cream belly, black fighting trousers, rope belt and taped fists and ankles in all 14 boxes; horns, scales, ear frill and thick tail kept. Hurt: tape torn and trailing, scales scuffed, a trouser knee and thigh torn, crotch whole, adult flat face. Attack shockwave ends at the wide box's right part. Hurt has one fist up, the other arm hanging, rather than both at guard."
+  },
+  "dragonkin-man/natural-weapons": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same indigo scaled dragon with four horns, shaggy black crest, red war paint, brown fur loincloth on a rope belt and broken manacles in all 14 boxes; horns, scales and the spiked tail kept. Hurt: paint smeared, scales scuffed at the thighs, loincloth edge frayed, crotch covered, adult snarl. Seated and squatting boxes (leisure, rest A/B) keep the flap down over the crotch; serious (beast crouch) hides it behind the legs. Wind-up drawn turned away in a 3/4 back view with the face still visible. Attack claw trails reach the wide box's right edge (allowed)."
+  },
+  "dragonkin-man/fae": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same soft lilac scaled dragon with rounded horns, orchid ribbon, flower garland, off-shoulder peach blouse, sage breeches and bare clawed feet in all 14 boxes; horns, scales and thick tail kept. The breeches front carries a smooth rounded fullness as in the splash, no outline (zoomed in idle, serious, victory, work). Hurt: blouse torn open, a breeches leg holed at the thigh and knee, crotch whole, adult startled face. Attack toadstool ring ends at the wide box's right part."
+  },
+  "dragonkin-man/spirit-nature": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Walk A, walk B and the attack's front foot (bottom row): the bare clawed feet of the spec and splash become brown heeled boots with no claws (a garment added outside the hurt box); the other boxes keep the three-clawed bare feet.",
+    "note": "Same bark-brown and moss-green scaled musclegut dragon with antler horns, moss mane, grey chin-frill, open moss-green mantle, bead bracelets and leather breeches in all 14 boxes; horns, scales and thick tail kept. Hurt: mantle and breeches torn at the thigh and knee, a pale grey dust smudge by the fly (no hole, no anatomy), adult grumpy face. Leisure's laid-down staff ends at the left line without passing it; attack vines reach the wide box's right edge (allowed); rest A 'zzz' is fine."
+  },
+  "dragonkin-man/animal-companion": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same moss-green scaled dragon with long curved black horns, spiked rust pauldron, rust belt and gauntlets, black wyvern-hide chaps over black shorts and heavy boots in all 14 boxes, with the rust-orange wyvern in each; horns, scales and spiked tail kept. Hurt: a chaps leg ripped at the thigh, crotch whole, adult snarl; the wyvern's wing tip touches but does not pass the right line. Leisure's flying wyvern stays under the top edge; attack wyvern and slash trail end inside the wide box."
+  },
+  "dragonkin-man/nature": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same granite-grey scaled dragon with branching dark horns, grass-gold mane, quartz shoulder crystals, bone torc, stone-disc belt, dark shorts and bare clawed feet in all 14 boxes; horns, scales and ridged tail kept. Shorts front a smooth rounded pouch, no outline (zoomed idle, serious, hurt, work, walk). Hurt: a thigh's scales chipped, the grass drape torn and hanging in front, crotch covered, adult puzzled wince. Staff tips stay under the drawn lines; the wind-up seed pod stops at the left line; attack spikes fill the wide box's right part (allowed)."
+  },
+  "dragonkin-man/mining": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same sapphire scaled musclegut dragon with gold-banded horns, grey chin-frill, ermine cloak, gold chains, gold-buckled belt with the lantern, blue trousers and iron-toed boots in all 14 boxes; horns and scales kept, tail shows below the cloak where the pose allows. Hurt: cloak and trousers scuffed, crotch whole, adult grunt; the gold chains stay on (spec has them snapped) and a stray glinting gold nugget floats in the box's top-right corner. Attack pick and chips stay inside the wide box."
+  },
+  "dragonkin-man/crafting": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Rest A and rest B (top row, 4th and 5th): his crossed legs are covered in dark brown leggings or thigh boots up to the hips; the peach shorts and bare scaled thighs of the spec, splash and other boxes are gone (outfit changed). Wind-up (bottom row, 3rd): the outstretched hand's fingertips cross the right line by ~5 px.",
+    "note": "Same copper-bronze scaled bear-build dragon with stubby horns, brass loupe, pencil behind the horn, pink cheeks, olive smock, copper-studded tool belt, peach shorts and buckled boots in the other boxes; horns, scales and thick tail kept. Hurt: smock torn, shorts holed at the thighs, crotch whole, adult squawk. Attack lock burst ends inside the wide box."
+  },
+  "dragonkin-man/smithing": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same sky-blue scaled musclegut dragon with short curved horns, ear-frill ring, copper hammer-charm chain, rolled sky-blue trousers with the copper-buckled belt and soot cloth, and bare clawed feet in all 14 boxes; horns, scales and thick tail kept. Hurt: chain snapped, trousers holed at both thighs, crotch whole, adult grimace. Rest A/B legs splayed with the soles forward, trouser crotch and sweat cloth covering. Leisure's three love letters are drawn as heart playing cards. Attack rivet ends ~30 px inside the right edge."
+  }
+}

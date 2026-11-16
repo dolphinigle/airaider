@@ -1,0 +1,1036 @@
+[
+ {
+  "id": "northerner-woman/melee",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "nervous wreck",
+  "temperament": "Fearful",
+  "rags_cut": "covered",
+  "heritage": "slavic",
+  "moved_from": "Defiant",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Slavic shield-line deserter thrall",
+  "before": "a shield-maiden who broke from the shield line in her first battle and ran until the raiders caught her",
+  "personality": "jumpy, ashamed, afraid of every loud noise",
+  "expression": "wide, frightened eyes, the mouth pressed thin",
+  "look": "a Slavic face: a long angular face with sharp wide cheekbones, a thin straight nose, wide frightened pale grey eyes, thin brows, straight ash-blond hair cropped at the jaw, pale fair skin, a grown woman in her thirties",
+  "body_note": "pale fair slender forearms and wrists",
+  "rags": "a long-sleeved faded grey wool tunic dress to the shin, patched at the elbows, an old quilted soldier's undershirt showing at the sleeves, a cord belt, hide foot-wraps",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "a yellow company ribbon tied in her hair",
+  "job_piece": "a wooden practice sword held awkwardly",
+  "colors": [
+   [
+    "grey",
+    "#8d8b86"
+   ],
+   [
+    "quilt oatmeal",
+    "#cfc3a5"
+   ],
+   [
+    "yellow",
+    "#d6b23a"
+   ]
+  ],
+  "height_cm": 173
+ },
+ {
+  "id": "northerner-woman/ranged",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "covered",
+  "heritage": "slavic",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Slavic steppe horse-archer thrall",
+  "before": "a steppe horse-archer who rode the border patrols for twelve years without once losing her seat",
+  "personality": "quiet, steady, never complains",
+  "expression": "a calm, tired, steady look, the eyes on the far horizon",
+  "look": "a Slavic face: wide flat cheekbones, narrow steady grey-green eyes, a short straight nose, a firm mouth, pale ash hair in a long plain plait down her back, fair wind-reddened skin",
+  "body_note": "fair wind-reddened forearms, lean and strong",
+  "rags": "a long-sleeved dun wool tunic to the knee, split at the sides for riding, over loose ash-grey trousers, a sash of sacking, worn hide boots",
+  "restraints": "only a thin hammered iron band collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "keepsake": "a bone thumb-ring dyed indigo",
+  "job_piece": "a quiver of blunt practice arrows on her hip",
+  "colors": [
+   [
+    "dun",
+    "#a08d6c"
+   ],
+   [
+    "ash grey",
+    "#8f8c86"
+   ],
+   [
+    "indigo",
+    "#2e3a78"
+   ]
+  ],
+  "height_cm": 176
+ },
+ {
+  "id": "northerner-woman/magic",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "trickster",
+  "temperament": "Schemer",
+  "rags_cut": "open",
+  "heritage": "slavic",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Slavic hedge-witch thrall",
+  "before": "a hedge-witch who sold charms, cures and the odd curse from a hut at the forest edge",
+  "personality": "sly, patient, always bargaining",
+  "expression": "a sly, knowing smirk",
+  "look": "a Slavic face: wide high cheekbones, a small sharp nose, sly half-lidded green eyes, a crooked knowing mouth, a beauty mark, long wavy copper hair with a few thin braids, fair skin",
+  "body_note": "fair bare shoulders and the top of her cleavage",
+  "rags": "a low-necked sleeveless oatmeal linen dress with a deep neckline showing cleavage, belted with a strip of sacking, bare feet",
+  "restraints": "a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, a heavy iron chain round her waist, looped once like a belt, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "a violet glass bead on a thread in her hair",
+  "job_piece": "a flask of faintly glowing green reagent",
+  "colors": [
+   [
+    "oatmeal",
+    "#d3c6a6"
+   ],
+   [
+    "sacking",
+    "#a7946f"
+   ],
+   [
+    "violet",
+    "#7a4fa0"
+   ]
+  ],
+  "height_cm": 171
+ },
+ {
+  "id": "northerner-woman/spirit",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "blunt",
+  "temperament": "Resentful",
+  "rags_cut": "fitted",
+  "heritage": "nordic",
+  "moved_from": "Cheerful survivor",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": "none",
+  "name": "Nordic standing-stone keeper thrall",
+  "before": "the keeper of a hill ring of standing stones, who chased off anyone who left the offerings wrong",
+  "personality": "blunt, bitter, says exactly what she thinks of you",
+  "expression": "a seething, resentful scowl",
+  "look": "a Nordic face: a long straight nose, high broad cheekbones, a hard square jaw, narrowed sea-grey eyes, thick straight brows, white-blond hair shaved at the sides with a long top braid, fair skin",
+  "body_note": "fair muscular arms and shoulders",
+  "rags": "a sleeveless grey wool tunic and leggings wrapped snug to her body with strips of undyed cloth, a short wool shawl knotted at the hip",
+  "restraints": "iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "keepsake": "an orange-painted river pebble on a cord at her wrist",
+  "job_piece": "a little stone shrine lamp",
+  "colors": [
+   [
+    "grey",
+    "#85837f"
+   ],
+   [
+    "undyed",
+    "#cdbf9f"
+   ],
+   [
+    "pebble orange",
+    "#d0742c"
+   ]
+  ],
+  "height_cm": 177
+ },
+ {
+  "id": "northerner-woman/nature",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "covered",
+  "heritage": "slavic",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Slavic beet-field farmhand thrall",
+  "before": "a farmhand on a boyar's beet fields who could plough a furrow straighter than any ox",
+  "personality": "gentle, simple, happy to be told what to do",
+  "expression": "a soft, eager-to-please smile",
+  "look": "a Slavic face: a broad soft face with wide cheekbones, a snub nose, gentle wide-set blue eyes, a big easy smile, thick flaxen hair in two heavy plaits, ruddy fair skin, a mature face",
+  "body_note": "ruddy fair sturdy forearms smudged with earth",
+  "rags": "a long-sleeved oatmeal smock dress to mid-calf, sleeves pushed up, a sackcloth headscarf, bare muddy feet",
+  "restraints": "iron manacles on both wrists, unchained",
+  "keepsake": "a poppy-red ribbon tied at the end of one plait",
+  "job_piece": "a basket of beets on one hip",
+  "colors": [
+   [
+    "oatmeal",
+    "#d6caa9"
+   ],
+   [
+    "sackcloth",
+    "#b29f79"
+   ],
+   [
+    "poppy red",
+    "#c8352b"
+   ]
+  ],
+  "height_cm": 172
+ },
+ {
+  "id": "northerner-woman/athletics",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "chuunibyou",
+  "temperament": "Dramatic",
+  "rags_cut": "open",
+  "heritage": "nordic",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Nordic fjord wrestling-champion thrall",
+  "before": "the wrestling champion of her fjord, who threw every man at the midsummer games three years running",
+  "personality": "grandiose, theatrical, calls herself the champion of champions",
+  "expression": "a wide, theatrical smile, the chin raised high",
+  "look": "a Nordic face: a long nose, wide high cheekbones, a proud jutting chin, glittering ice-blue eyes, platinum hair in a high fierce ponytail with one braid, pale skin",
+  "body_note": "fair strong shoulders, arms and cleavage",
+  "rags": "a sleeveless undyed wool shirt with a deep laced neckline, short loose bone-coloured trousers belted with a sash of sacking, bare feet",
+  "restraints": "none",
+  "keepsake": "a crimson wool band round one bicep",
+  "job_piece": "a heavy log carried on one shoulder",
+  "colors": [
+   [
+    "undyed wool",
+    "#d2c6a8"
+   ],
+   [
+    "bone",
+    "#e3dac6"
+   ],
+   [
+    "crimson",
+    "#a8202f"
+   ]
+  ],
+  "height_cm": 178
+ },
+ {
+  "id": "northerner-woman/mining",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "ojou-sama",
+  "temperament": "Captured noble",
+  "rags_cut": "covered",
+  "heritage": "nordic",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "ring"
+  },
+  "name": "Nordic silver-mine heiress thrall",
+  "before": "the heiress of a silver mine, who ran her father's shafts and ledgers and never once went down them herself",
+  "personality": "haughty, offended, never used to hardship",
+  "expression": "a haughty, offended look down her nose",
+  "look": "a Nordic face: a long fine nose, high broad cheekbones, a pointed chin, cold pale-blue eyes under arched brows, long platinum hair falling loose from a once-elegant coil, pale skin",
+  "body_note": "pale slender forearms smudged with mine dust",
+  "rags": "the remains of a fine wool gown faded to dun and patched, long-sleeved and to the ankle, its lace trim frayed, a sackcloth sash",
+  "restraints": "a hinged iron collar with an iron ring at its front and a short length of chain hanging from the ring, hanging loose and low on her collarbones with clear space at her throat, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a small sapphire-blue earring",
+  "job_piece": "a basket of silver ore held away from her gown",
+  "colors": [
+   [
+    "dun",
+    "#a5937a"
+   ],
+   [
+    "faded grey",
+    "#9a978f"
+   ],
+   [
+    "sapphire",
+    "#2b4f9e"
+   ]
+  ],
+  "height_cm": 176
+ },
+ {
+  "id": "northerner-woman/cooking",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "mysterious",
+  "temperament": "Cold",
+  "rags_cut": "open",
+  "heritage": "nordic",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Nordic mead-hall cook thrall",
+  "before": "the cook of a jarl's mead hall, who kept its fires and its secrets and said nothing of either",
+  "personality": "cool, private, unreadable",
+  "expression": "a cool, blank, unreadable face",
+  "look": "a Nordic face: a long narrow nose, wide high cheekbones, a pointed chin, cool unreadable green eyes, long straight pale copper hair tied at the nape, pale freckled skin",
+  "body_note": "pale bare arms and a deep cleavage at the low neckline",
+  "rags": "a low-necked sleeveless oatmeal linen dress showing cleavage, a short stained cook's cloth tied at the hip, bare feet",
+  "restraints": "only a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "keepsake": "an amber comb in her hair",
+  "job_piece": "a wooden ladle",
+  "colors": [
+   [
+    "oatmeal",
+    "#d0c3a3"
+   ],
+   [
+    "stained dun",
+    "#9e8d70"
+   ],
+   [
+    "amber",
+    "#d49a2a"
+   ]
+  ],
+  "height_cm": 174
+ },
+ {
+  "id": "northerner-woman/crafting",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "inudere",
+  "temperament": "Masochistic",
+  "rags_cut": "fitted",
+  "heritage": "slavic",
+  "moved_from": "Cheerful survivor",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "persona_word": "hardy toiler",
+  "name": "Slavic log-house builder thrall",
+  "before": "a carpenter who raised log houses with her own axe and notched every corner herself",
+  "personality": "a hardy toiler: eager, tireless, proud of the hardest work",
+  "expression": "a broad, satisfied grin, glad of the hard work",
+  "look": "a Slavic face: wide high cheekbones, a broad short nose, bright eager grey eyes, a wide grin, copper-red hair tied up in a messy knot under a kerchief, ruddy fair skin with freckles",
+  "body_note": "ruddy fair strong arms and shoulders sheened with sweat",
+  "rags": "a sleeveless dun wool tunic and leggings wrapped snug with strips of sacking, wood shavings caught in the folds, hide boots",
+  "restraints": "a rough rawhide cord collar, knotted and stained, its front smooth and plain all the way round, hanging loose and low like a necklace on her collarbones with clear space at her throat, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a green-painted wooden bead on a cord at her wrist",
+  "job_piece": "a wooden mallet",
+  "colors": [
+   [
+    "dun",
+    "#9f8c6b"
+   ],
+   [
+    "sacking",
+    "#b4a17c"
+   ],
+   [
+    "green",
+    "#4a8a4a"
+   ]
+  ],
+  "height_cm": 172
+ },
+ {
+  "id": "northerner-woman/tailoring",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "covered",
+  "heritage": "slavic",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Slavic linen-weaver thrall",
+  "before": "a village weaver whose linen was asked for at every wedding for three valleys round",
+  "personality": "calm, warm, teasingly unbothered",
+  "expression": "a calm, amused half-smile, the heavy lids half lowered",
+  "look": "a Slavic face: broad rounded cheekbones, a short upturned nose, lazy heavy-lidded blue eyes, a full amused mouth, long red-gold hair in a loose side braid, rosy fair skin",
+  "body_note": "pale fair forearms and a full figure under the dress",
+  "rags": "a long-sleeved bone-white linen dress to the ankle, patched with neat small stitches, a knotted sacking belt",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "a silver thimble on a cord at her wrist",
+  "job_piece": "a spindle with a hank of flax",
+  "colors": [
+   [
+    "bone",
+    "#e4dccb"
+   ],
+   [
+    "sacking",
+    "#a99670"
+   ],
+   [
+    "silver",
+    "#b9bec4"
+   ]
+  ],
+  "height_cm": 175
+ },
+ {
+  "id": "northerner-woman/survival",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "strict disciplinarian",
+  "temperament": "Earnest worker",
+  "rags_cut": "open",
+  "heritage": "slavic",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Slavic mushroom-forager thrall",
+  "before": "a forager who knew every mushroom in the birch woods and corrected anyone who picked the wrong one",
+  "personality": "brisk, exact, wants every job done right",
+  "expression": "a focused, satisfied look",
+  "look": "a Slavic face: wide high cheekbones, a straight strong nose, focused grey eyes, a firm mouth, ash-blond hair in a tight crown braid, fair freckled skin",
+  "body_note": "fair freckled shoulders and cleavage at the open neck",
+  "rags": "a sleeveless undyed linen shirt laced open at the chest, a knee-length dun wrap skirt, hide foot-wraps",
+  "restraints": "none",
+  "keepsake": "a string of orange-red rowan berries at her wrist",
+  "job_piece": "a birch-bark basket of mushrooms and herbs",
+  "colors": [
+   [
+    "linen",
+    "#dcd1b8"
+   ],
+   [
+    "dun",
+    "#9d8a69"
+   ],
+   [
+    "rowan red",
+    "#d0502a"
+   ]
+  ],
+  "height_cm": 171
+ },
+ {
+  "id": "northerner-woman/artistry",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "hot-blooded",
+  "temperament": "Defiant",
+  "rags_cut": "bare",
+  "heritage": "slavic",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Slavic fire-dancer thrall",
+  "before": "a fire-dancer who spun burning batons at the solstice fairs and spat at the lord who tried to buy her",
+  "personality": "fiery, proud, refuses to dance for anyone",
+  "expression": "an angry, defiant glare",
+  "look": "a Slavic face: wide high cheekbones, a straight short nose, blazing green eyes under furious brows, a full mouth, a wild mane of flame-red hair, fair skin",
+  "body_note": "fair bare midriff, arms and long legs",
+  "rags": "a short ash-grey linen wrap top and a short sackcloth skirt, her midriff and legs bare, bare feet",
+  "restraints": "a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, iron manacles on both wrists with the chain between them snapped, a short broken length trailing from each, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "small red glass beads braided into her hair",
+  "job_piece": "an unlit fire-dancer's baton",
+  "colors": [
+   [
+    "ash grey",
+    "#8a8781"
+   ],
+   [
+    "sackcloth",
+    "#b5a27d"
+   ],
+   [
+    "red glass",
+    "#c22b36"
+   ]
+  ],
+  "height_cm": 172
+ },
+ {
+  "id": "northerner-woman/negotiation",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "heritage": "nordic",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Nordic walrus-ivory trader thrall",
+  "before": "an ivory trader who sold walrus tusk to southern merchants at three times its worth, with a smile",
+  "personality": "teasing, smooth, always angling for a better deal",
+  "expression": "a warm, knowing wink",
+  "look": "a Nordic face: a fine narrow nose, sharp high cheekbones, a teasing smile, half-closed ice-blue eyes, sleek ice-blond hair falling over one eye, porcelain-pale skin",
+  "body_note": "pale slender arms and waist",
+  "rags": "a faded grey linen dress wrapped snug to her figure and knotted at one hip",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "a teal glass bead earring",
+  "job_piece": "a set of wooden tally sticks",
+  "colors": [
+   [
+    "grey",
+    "#908e88"
+   ],
+   [
+    "sacking",
+    "#ad9a74"
+   ],
+   [
+    "teal",
+    "#2c8a8a"
+   ]
+  ],
+  "height_cm": 175
+ },
+ {
+  "id": "northerner-woman/leadership",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "hot-blooded",
+  "temperament": "Defiant",
+  "rags_cut": "open",
+  "heritage": "nordic",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": "none",
+  "name": "Nordic raid-captain thrall",
+  "before": "a longship captain who led her own crew on twenty raids before a bigger crew caught her",
+  "personality": "hot-tempered, proud, a captain who will not be broken",
+  "expression": "a furious snarl, the teeth gritted",
+  "look": "a Nordic face: a strong hooked nose, wide high cheekbones, a hard jaw, fierce ice-grey eyes, short wild copper-red hair, fair skin with freckles",
+  "body_note": "fair freckled shoulders and cleavage at the open neck",
+  "rags": "a sleeveless sackcloth shirt with a low open neckline, loose dun trousers wrapped at the calves, bare feet",
+  "restraints": "a heavy iron chain round her waist, looped once like a belt, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "a sea-blue enamel arm ring",
+  "job_piece": "a work-gang tally board",
+  "colors": [
+   [
+    "sackcloth",
+    "#b09d78"
+   ],
+   [
+    "dun",
+    "#968466"
+   ],
+   [
+    "sea blue",
+    "#2a6c9a"
+   ]
+  ],
+  "height_cm": 176
+ },
+ {
+  "id": "northerner-woman/intimidation",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "earnest hard worker",
+  "temperament": "Earnest worker",
+  "rags_cut": "open",
+  "heritage": "nordic",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "Nordic town-lockup jailer thrall",
+  "before": "the jailer of a market town's lockup, who kept its drunks and thieves in line with a look",
+  "personality": "dutiful, earnest, takes even thrall work seriously",
+  "expression": "a focused, satisfied look, the brows knit with duty",
+  "look": "a Nordic face: a long straight nose, high broad cheekbones, a square determined jaw, earnest pale grey eyes, short flaxen hair cropped at the nape, fair ruddy skin",
+  "body_note": "fair ruddy strong arms and shoulders",
+  "rags": "a sleeveless oatmeal wool vest laced loosely with a low neckline, knee-length grey trousers, hide sandals",
+  "restraints": "a single iron cuff on one ankle, unchained",
+  "keepsake": "a dented brass badge from her old post, pinned to her vest",
+  "job_piece": "a heavy water pail",
+  "colors": [
+   [
+    "oatmeal",
+    "#cdc0a1"
+   ],
+   [
+    "grey",
+    "#8b8883"
+   ],
+   [
+    "brass",
+    "#b38f3c"
+   ]
+  ],
+  "height_cm": 178
+ },
+ {
+  "id": "northerner-woman/lore",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "fitted",
+  "heritage": "nordic",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Nordic tide-calendar keeper thrall",
+  "before": "the keeper of a harbour's tide and star calendar, who told the fleet when to sail",
+  "personality": "cool, precise, distant",
+  "expression": "a blank, unreadable look, the eyes level",
+  "look": "a Nordic face: a narrow nose, sharp high cheekbones, a firm chin, cool violet-grey eyes, long silver-white hair in a straight fall, snow-pale skin",
+  "body_note": "pale arms and a full figure under the snug dress",
+  "rags": "a long-sleeved faded bone linen dress wrapped snug to her figure and tied at the waist with dark cord, ink spots on the sleeves",
+  "restraints": "none",
+  "keepsake": "a lapis-blue bead on a cord at her wrist",
+  "job_piece": "a closed ledger and a quill",
+  "colors": [
+   [
+    "bone",
+    "#e0d6c2"
+   ],
+   [
+    "cord dun",
+    "#7a6a55"
+   ],
+   [
+    "lapis",
+    "#26498c"
+   ]
+  ],
+  "height_cm": 177
+ },
+ {
+  "id": "northerner-woman/smithing",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "bare",
+  "heritage": "nordic",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Nordic forge-striker thrall",
+  "before": "a smith's striker who swung the big hammer for an old smith she adored",
+  "personality": "sweet, warm, devoted to whoever she works for",
+  "expression": "a warm, devoted smile",
+  "look": "a Nordic face: a snub nose, wide rosy cheekbones, a dimpled chin, warm sky-blue eyes, strawberry-blond hair in two short braids, ruddy freckled skin, a mature face",
+  "body_note": "ruddy fair strong arms, shoulders and bare midriff",
+  "rags": "a short sackcloth wrap top and short scorched dun trousers, her midriff and legs bare, a scorched strip of hide tied at the waist, bare feet",
+  "restraints": "only a thin iron band collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "keepsake": "a small copper ring on one thumb",
+  "job_piece": "a pair of smith's tongs",
+  "colors": [
+   [
+    "sackcloth",
+    "#b4a17c"
+   ],
+   [
+    "scorched dun",
+    "#7e6c55"
+   ],
+   [
+    "copper",
+    "#b8693a"
+   ]
+  ],
+  "height_cm": 172
+ },
+ {
+  "id": "northerner-woman/roguery",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "lazy / laid-back",
+  "temperament": "Unruffled",
+  "rags_cut": "covered",
+  "heritage": "nordic",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Nordic ferry-smuggler thrall",
+  "before": "a ferrywoman who carried more smuggled goods than passengers and never once hurried",
+  "personality": "lazy, unbothered, quietly amused at everyone",
+  "expression": "a calm, amused half-smile",
+  "look": "a Nordic face: a long straight nose, high broad cheekbones, a lazy smile, sleepy grey-green eyes, messy platinum hair in a loose bun with strands falling, fair skin",
+  "body_note": "fair forearms and a curvy figure",
+  "rags": "a long-sleeved ash-grey wool dress to the shin, hitched at one hip, a sacking shawl, bare feet",
+  "restraints": "a riveted iron band collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a gold-wire fish-hook charm on a cord at her wrist",
+  "job_piece": "a basket of eggs on one hip",
+  "colors": [
+   [
+    "ash grey",
+    "#8c8a85"
+   ],
+   [
+    "sacking",
+    "#ae9b76"
+   ],
+   [
+    "gold",
+    "#c79b34"
+   ]
+  ],
+  "height_cm": 173
+ },
+ {
+  "id": "northerner-woman/animal-handling",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "fitted",
+  "heritage": "nordic",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Nordic mountain dairymaid thrall",
+  "before": "the dairywoman of a mountain farm who milked forty goats before dawn and laughed at the cold",
+  "personality": "warm, unflappable, big-sisterly",
+  "expression": "a calm, amused half-smile, warm at the eyes, as if nothing could hurry her",
+  "look": "a Nordic face: a small nose, high rounded cheekbones, a soft full mouth, relaxed grey-blue eyes, long wavy white-blond hair over one shoulder, rosy skin",
+  "body_note": "rosy fair arms and a full figure in the snug wrap",
+  "rags": "an oatmeal linen dress wrapped snug to her figure, sleeves rolled, tied at the waist with a sacking strip, hide clogs",
+  "restraints": "none",
+  "keepsake": "a rose-pink painted wooden comb in her hair",
+  "job_piece": "a wooden milk pail",
+  "colors": [
+   [
+    "oatmeal",
+    "#d5c9ab"
+   ],
+   [
+    "sacking",
+    "#a8956f"
+   ],
+   [
+    "rose pink",
+    "#d27a8f"
+   ]
+  ],
+  "height_cm": 175
+ },
+ {
+  "id": "northerner-woman/doctor",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "dandere",
+  "temperament": "Shy",
+  "rags_cut": "fitted",
+  "heritage": "slavic",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Slavic poultice-healer thrall",
+  "before": "a village healer who made poultices and set fevers right, and could barely speak to the patients she saved",
+  "personality": "quiet, shy, gentle with the sick",
+  "expression": "a shy, blushing glance away",
+  "look": "a Slavic face: a long angular face with sharp wide cheekbones, a thin straight nose, lowered grey eyes, thin brows, a small serious mouth, dark ash-blond hair in a low plain braid, pale fair skin, a grown woman in her thirties",
+  "body_note": "pale fair forearms and long capable hands",
+  "rags": "an ash-grey linen dress wrapped snug to her figure, sleeves rolled to the elbow, a small pouch of herbs tied at the waist",
+  "restraints": "none",
+  "keepsake": "a lavender-dyed linen kerchief tied round her wrist",
+  "job_piece": "a clay pot of salve",
+  "colors": [
+   [
+    "ash grey",
+    "#8e8b85"
+   ],
+   [
+    "linen",
+    "#d8ceb6"
+   ],
+   [
+    "lavender",
+    "#9a83c0"
+   ]
+  ],
+  "height_cm": 170
+ },
+ {
+  "id": "northerner-woman/alchemy",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "tough survivor",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "heritage": "slavic",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Slavic lamp-oil distiller thrall",
+  "before": "a distiller who rendered lamp oil in a reeking riverside shed and survived two fires there",
+  "personality": "tough, patient, has survived worse",
+  "expression": "a calm, tired, steady look, the mouth set firm",
+  "look": "a Slavic face: wide high cheekbones, a strong short nose, steady grey eyes with fine lines, a firm mouth, short choppy silver-grey hair gone grey early, pale fair skin",
+  "body_note": "pale fair forearms spotted with old stains",
+  "rags": "a dun linen tunic and leggings wrapped snug with strips of sacking, stained dark at the hem, hide boots",
+  "restraints": "only a broad hinged iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "keepsake": "a little blue glass vial on a cord at her wrist",
+  "job_piece": "a jug of lamp oil",
+  "colors": [
+   [
+    "dun",
+    "#a28f6e"
+   ],
+   [
+    "sacking",
+    "#b8a581"
+   ],
+   [
+    "blue glass",
+    "#3a7bbf"
+   ]
+  ],
+  "height_cm": 172
+ }
+]

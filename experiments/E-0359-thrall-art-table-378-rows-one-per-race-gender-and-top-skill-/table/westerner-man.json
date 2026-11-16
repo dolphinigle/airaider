@@ -1,0 +1,1048 @@
+[
+ {
+  "id": "westerner-man/melee",
+  "race": "westerner",
+  "gender": "man",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "daddy",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "roman",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Roman murmillo veteran thrall",
+  "before": "an arena veteran who fought as a murmillo for eleven years and trained the new fighters between bouts",
+  "personality": "steady, fatherly, takes the young ones' blows for them",
+  "expression": "a calm, tired, steady look",
+  "look": "a Roman face: short dark-brown curls going grey at the temples, a short grey-flecked beard, fair sun-browned skin, steady brown eyes with crow's feet, a straight Greek nose, a broad strong jaw",
+  "body_note": "broad fair sun-browned shoulders and arms",
+  "rags": "a short-sleeved dun linen tunic belted snug at the waist with a strip of sacking, close linen wraps on his forearms and shins",
+  "restraints": "none",
+  "keepsake": "a dented bronze arena token on a cord at his wrist",
+  "job_piece": "a wooden practice sword",
+  "colors": [
+   [
+    "dun",
+    "#a69273"
+   ],
+   [
+    "sacking",
+    "#b8a683"
+   ],
+   [
+    "bronze",
+    "#a06a32"
+   ]
+  ],
+  "height_cm": 182
+ },
+ {
+  "id": "westerner-man/ranged",
+  "race": "westerner",
+  "gender": "man",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "aloof prince",
+  "temperament": "Captured noble",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "European hunting-baron thrall",
+  "before": "a minor baron and the champion crossbowman of the royal hunts, taken on his way home from one",
+  "personality": "aloof, proud, never used to hardship",
+  "expression": "a haughty, offended look down his nose, one brow raised",
+  "look": "a European face: wavy shoulder-length chestnut hair, a neat pointed chestnut beard, fair skin, cold blue eyes, a high-bridged aquiline nose, deep-set eyes under arched brows",
+  "body_note": "broad fair-skinned shoulders and thick forearms",
+  "rags": "the faded remains of a fine doublet, now grey-dun and patched, long-sleeved and buttoned high, over loose undyed trousers, worn riding boots",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "an emerald-green silk handkerchief tucked in his doublet",
+  "job_piece": "a bundle of arrow shafts to fletch",
+  "colors": [
+   [
+    "grey-dun",
+    "#968a74"
+   ],
+   [
+    "undyed",
+    "#d6cbb1"
+   ],
+   [
+    "emerald",
+    "#2a7a4f"
+   ]
+  ],
+  "height_cm": 185
+ },
+ {
+  "id": "westerner-man/magic",
+  "race": "westerner",
+  "gender": "man",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "heritage": "european",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": "none",
+  "name": "European wall-ward mage thrall",
+  "before": "a city's ward-mage who held its walls' spells through a long siege, until the gate fell instead",
+  "personality": "stoic, patient, bears the load",
+  "expression": "a calm, steady look, the jaw set",
+  "look": "a European face: short thick black hair with a grey streak, a heavy black beard, fair skin, steady dark-grey eyes, a broad high-bridged nose, deep-set eyes",
+  "body_note": "big fair-skinned arms and a heavy round belly",
+  "rags": "a sleeveless oatmeal shirt wrapped snug round his belly with a broad sacking sash, close-fitting dun breeches, foot-wraps",
+  "restraints": "iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "keepsake": "a midnight-blue mage's cord tied round one wrist",
+  "job_piece": "a cracked focus crystal",
+  "colors": [
+   [
+    "oatmeal",
+    "#d1c4a5"
+   ],
+   [
+    "dun",
+    "#9b886a"
+   ],
+   [
+    "midnight blue",
+    "#1f3360"
+   ]
+  ],
+  "height_cm": 182
+ },
+ {
+  "id": "westerner-man/spirit",
+  "race": "westerner",
+  "gender": "man",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bear",
+  "furry": "none",
+  "archetype_family": "bad boy",
+  "temperament": "Defiant",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "European barrow-shrine brawler thrall",
+  "before": "the keeper of a village barrow-shrine, who kept its lamps lit and threw grave-robbers down its steps",
+  "personality": "cocky, rebellious, hates his chains",
+  "expression": "a mocking, defiant sneer",
+  "look": "a European face: messy dark-brown hair, a thick dark stubble beard, fair skin, fierce green eyes, a broken high-bridged nose, deep-set eyes under heavy brows",
+  "body_note": "huge fair-skinned chest and belly bare in the open vest",
+  "rags": "an open sleeveless sackcloth vest over his bare chest, loose grey trousers tied with twine, bare feet",
+  "restraints": "iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "a faded orange silk scarf tied round his bicep",
+  "job_piece": "a bundle of dried herbs",
+  "colors": [
+   [
+    "sackcloth",
+    "#b29f7a"
+   ],
+   [
+    "grey",
+    "#8b8883"
+   ],
+   [
+    "faded orange",
+    "#c8702e"
+   ]
+  ],
+  "height_cm": 187
+ },
+ {
+  "id": "westerner-man/nature",
+  "race": "westerner",
+  "gender": "man",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "shundere",
+  "temperament": "Resentful",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "roman",
+  "moved_from": "Defiant",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Roman orchard-farmer thrall",
+  "before": "a farmer whose family had tended the same hillside orchard for six generations before the raid",
+  "personality": "sullen, bitter, brooding",
+  "expression": "a seething, resentful scowl",
+  "look": "a Roman face: short black hair cropped close, clean-shaven, fair skin, dark brooding eyes under heavy brows, a straight Greek nose, a sullen mouth",
+  "body_note": "fair skin of his strong arms and shoulders",
+  "rags": "a long-sleeved faded oatmeal tunic to the knee, patched, belted with a sacking strip, rough sandals",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "a pomegranate-red clay bead on a cord",
+  "job_piece": "a basket of apples on one hip",
+  "colors": [
+   [
+    "oatmeal",
+    "#d0c4a6"
+   ],
+   [
+    "sacking",
+    "#ac9973"
+   ],
+   [
+    "pomegranate",
+    "#a3233a"
+   ]
+  ],
+  "height_cm": 183
+ },
+ {
+  "id": "westerner-man/athletics",
+  "race": "westerner",
+  "gender": "man",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "narcissist",
+  "temperament": "Captured noble",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "roman",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none",
+  "name": "Roman games-champion thrall",
+  "before": "the crowned foot-race champion of the city games, who had statues made of himself",
+  "personality": "vain, offended, never used to hardship",
+  "expression": "a haughty, offended look over one shoulder, the jaw lifted",
+  "look": "a Roman face: thick honey-brown curls, clean-shaven, fair skin, proud green eyes, a straight Greek nose, a sculpted jaw",
+  "body_note": "fair sculpted arms and calves",
+  "rags": "a long-sleeved faded bone linen tunic to the knee, a sacking belt, bare feet",
+  "restraints": "rawhide cuffs at the wrists tied together with a short cord",
+  "keepsake": "a gilded laurel leaf pinned in his hair",
+  "job_piece": "a heavy water amphora on one shoulder",
+  "colors": [
+   [
+    "bone",
+    "#e1d8c4"
+   ],
+   [
+    "sacking",
+    "#a69370"
+   ],
+   [
+    "gilt",
+    "#c8a248"
+   ]
+  ],
+  "height_cm": 181
+ },
+ {
+  "id": "westerner-man/mining",
+  "race": "westerner",
+  "gender": "man",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bear",
+  "furry": "none",
+  "archetype_family": "masochist",
+  "temperament": "Masochistic",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "heritage": "european",
+  "moved_from": "Defiant",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  },
+  "persona_word": "hardy toiler",
+  "name": "European coal-pit hewer thrall",
+  "before": "a coal hewer who always took the deepest seam and the longest shift, and sang down there",
+  "personality": "a hardy toiler: tireless, cheerful, loves the hardest shift",
+  "expression": "a broad, satisfied grin, glad of the hard work",
+  "look": "a European face: a shaved head, a big bushy dark-brown beard, fair skin, bright eager hazel eyes, a hooked high-bridged nose, a wide gap-toothed grin",
+  "body_note": "huge fair-skinned chest and belly streaked with coal dust",
+  "rags": "close-fitting dun breeches belted snug, a sleeveless grey undershirt pulled tight over his belly, coal-blackened foot-wraps",
+  "restraints": "a heavy riveted iron collar, its front smooth and plain all the way round, a short length of chain hanging from one side, hanging loose and low on his collarbones with clear space at his throat, iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "a canary-yellow ribbon tied round one wrist",
+  "job_piece": "a short miner's pick",
+  "colors": [
+   [
+    "dun",
+    "#9c896a"
+   ],
+   [
+    "grey",
+    "#7c7a75"
+   ],
+   [
+    "canary yellow",
+    "#e2c12e"
+   ]
+  ],
+  "height_cm": 186
+ },
+ {
+  "id": "westerner-man/cooking",
+  "race": "westerner",
+  "gender": "man",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "european",
+  "archetype_family": "golden himbo",
+  "temperament": "Docile",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "European tavern cook thrall",
+  "before": "the cook of a crossroads tavern, famous for his pies and for believing every traveller's tale",
+  "personality": "sunny, simple, eager to please",
+  "expression": "a soft, eager-to-please smile",
+  "look": "a European face: tousled dark-gold hair, light stubble, fair skin, big friendly blue eyes, a high-bridged nose, a broad open smile",
+  "body_note": "fair muscular forearms dusted with flour",
+  "rags": "a long-sleeved undyed linen shirt and loose trousers, a stained cook's apron, bare feet",
+  "restraints": "none",
+  "keepsake": "a little blue enamel spoon charm on a cord",
+  "job_piece": "a tray of fresh bread loaves",
+  "colors": [
+   [
+    "undyed",
+    "#dbd0b6"
+   ],
+   [
+    "apron grey",
+    "#8f8c86"
+   ],
+   [
+    "enamel blue",
+    "#3b64a8"
+   ]
+  ],
+  "height_cm": 184
+ },
+ {
+  "id": "westerner-man/crafting",
+  "race": "westerner",
+  "gender": "man",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "casanova",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "roman",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "Roman mosaic-layer thrall",
+  "before": "a mosaic layer who set the floors of rich villas and the hearts of the villas' daughters",
+  "personality": "flirtatious, warm, charming",
+  "expression": "a warm, knowing wink",
+  "look": "a Roman face: tousled black curls, a short black beard, fair skin, warm flirtatious brown eyes, a straight Greek nose, full lips",
+  "body_note": "broad fair-skinned forearms and thick wrists",
+  "rags": "a long-sleeved oatmeal tunic to mid-thigh, sleeves pushed up, belted with sacking, flecked with stone chips, sandals",
+  "restraints": "a single iron cuff on one ankle, unchained",
+  "keepsake": "a turquoise mosaic tile on a cord",
+  "job_piece": "a basket of mosaic tiles",
+  "colors": [
+   [
+    "oatmeal",
+    "#d3c7a9"
+   ],
+   [
+    "stone grey",
+    "#9c9890"
+   ],
+   [
+    "turquoise",
+    "#2e9e9a"
+   ]
+  ],
+  "height_cm": 183
+ },
+ {
+  "id": "westerner-man/tailoring",
+  "race": "westerner",
+  "gender": "man",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "sadistic villain",
+  "temperament": "Menacing",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "heritage": "european",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "European court dress-maker thrall",
+  "before": "a court dress-maker who dressed duchesses and slipped pins into the gowns of anyone who crossed him",
+  "personality": "polite, patient, cruel",
+  "expression": "a calm, chilling smile, polite as a fitting",
+  "look": "a European face: long dark-chestnut hair tied back with a cord, a clean-shaven square jaw, pale fair skin, cold pale-grey eyes, an aquiline high-bridged nose, a thin polite smile",
+  "body_note": "massive fair-skinned chest and arms in the snug shirt",
+  "rags": "a sleeveless grey linen shirt and close-fitting dun breeches, both altered to fit him exactly, a measuring cord knotted at the hip",
+  "restraints": "a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "a gold needle-case on a cord at his belt",
+  "job_piece": "a bolt of undyed linen",
+  "colors": [
+   [
+    "grey",
+    "#8d8a84"
+   ],
+   [
+    "dun",
+    "#a08d6f"
+   ],
+   [
+    "gold",
+    "#c39a3c"
+   ]
+  ],
+  "height_cm": 185
+ },
+ {
+  "id": "westerner-man/survival",
+  "race": "westerner",
+  "gender": "man",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "heartless sellsword",
+  "temperament": "Resigned",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "heritage": "roman",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Roman frontier scout thrall",
+  "before": "a frontier scout who mapped the forests beyond the border for a legion that stopped paying him",
+  "personality": "dry, weary, worked for pay and now works for nothing",
+  "expression": "a tired, resigned half-smile, one corner of the mouth only",
+  "look": "a Roman face: short rough dark-brown hair, heavy stubble, fair weathered skin, tired hazel eyes, a straight Greek nose with a bump, deep lines at the mouth",
+  "body_note": "fair weathered arms and a hard lean chest",
+  "rags": "a short-sleeved dun shirt tucked into close-fitting wool breeches, wrapped shins, worn sandals",
+  "restraints": "none",
+  "keepsake": "a red-dyed horsehair crest-tuft tied to his belt",
+  "job_piece": "a bundle of firewood under one arm",
+  "colors": [
+   [
+    "dun",
+    "#a28e6d"
+   ],
+   [
+    "wool grey",
+    "#8f8a80"
+   ],
+   [
+    "crest red",
+    "#a8322e"
+   ]
+  ],
+  "height_cm": 180
+ },
+ {
+  "id": "westerner-man/artistry",
+  "race": "westerner",
+  "gender": "man",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "wild barbarian",
+  "temperament": "Menacing",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "European carnival knife-juggler thrall",
+  "before": "a carnival juggler who threw knives round volunteers and once, on purpose, did not miss",
+  "personality": "wild, unpredictable, enjoys fear",
+  "expression": "a calm, chilling smile, the head tilted like a man choosing a target",
+  "look": "a European face: long wild raven-black hair, a rough black beard, pale fair skin, pale ice-grey eyes, a hawkish high-bridged nose, sunken deep-set eyes",
+  "body_note": "huge fair-skinned forearms with old faded tattoos",
+  "rags": "a long-sleeved motley shirt bleached to oatmeal, loose grey trousers, bare feet",
+  "restraints": "a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a little brass bell on a cord",
+  "job_piece": "a set of wooden juggling clubs",
+  "colors": [
+   [
+    "oatmeal",
+    "#d2c5a6"
+   ],
+   [
+    "grey",
+    "#8c8984"
+   ],
+   [
+    "brass",
+    "#b8923e"
+   ]
+  ],
+  "height_cm": 186
+ },
+ {
+  "id": "westerner-man/negotiation",
+  "race": "westerner",
+  "gender": "man",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "daddy",
+  "temperament": "Enduring",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "European wool-merchant thrall",
+  "before": "a wool merchant who haggled for a whole valley's fleeces and paid the shepherds fair",
+  "personality": "warm, steady, protective of the others",
+  "expression": "a calm, tired, steady look, warm at the eyes",
+  "look": "a European face: short light-brown hair thinning on top, a full light-brown beard, fair skin, kind grey eyes, a broad high-bridged nose, laugh lines",
+  "body_note": "broad fair-skinned chest and heavy arms",
+  "rags": "short sackcloth trousers tied with twine, his chest bare, bare feet",
+  "restraints": "a single iron cuff on one ankle, unchained",
+  "keepsake": "a green enamel guild pin fastened at his waist",
+  "job_piece": "a notched wooden tally board",
+  "colors": [
+   [
+    "sackcloth",
+    "#b3a07b"
+   ],
+   [
+    "twine",
+    "#c2b08a"
+   ],
+   [
+    "green enamel",
+    "#2f7d55"
+   ]
+  ],
+  "height_cm": 186
+ },
+ {
+  "id": "westerner-man/leadership",
+  "race": "westerner",
+  "gender": "man",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "earnest rookie",
+  "temperament": "Earnest worker",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "European militia sergeant thrall",
+  "before": "a militia sergeant who drilled a market town's watch and held its bridge for a whole afternoon",
+  "personality": "earnest, dutiful, tries to keep the others in line",
+  "expression": "a focused, satisfied look",
+  "look": "a European face: short neat chestnut hair, clean-shaven, fair skin, earnest bright hazel eyes, a high-bridged nose, a strong cleft chin",
+  "body_note": "fair-skinned chest bare in the open shirt",
+  "rags": "an undyed linen shirt hanging open over his chest, sleeves rolled, faded grey trousers, worn boots",
+  "restraints": "iron manacles on both wrists, unchained",
+  "keepsake": "a blue-and-white militia ribbon tied round his arm",
+  "job_piece": "a brass hand-bell to call the work gang",
+  "colors": [
+   [
+    "linen",
+    "#dad0b7"
+   ],
+   [
+    "grey",
+    "#8a8882"
+   ],
+   [
+    "militia blue",
+    "#3a5f9e"
+   ]
+  ],
+  "height_cm": 184
+ },
+ {
+  "id": "westerner-man/intimidation",
+  "race": "westerner",
+  "gender": "man",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "jaded cynic",
+  "temperament": "Resigned",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "European tavern bouncer thrall",
+  "before": "a dockside tavern's bouncer who threw out sailors for twenty years and stopped being surprised by anything",
+  "personality": "cynical, dry, unimpressed",
+  "expression": "a tired, resigned half-smile under the beard",
+  "look": "a European face: shaggy dark-brown hair to the jaw, a thick brown beard, ruddy fair skin, tired deep-set brown eyes, a flattened boxer's nose, a heavy brow",
+  "body_note": "huge fair-skinned arms and a thick chest",
+  "rags": "a sleeveless dun undershirt stretched snug over his chest, close-fitting grey breeches, foot-wraps",
+  "restraints": "none",
+  "keepsake": "a wine-red cloth band from his old tavern tied round his wrist",
+  "job_piece": "a heavy keg on one shoulder",
+  "colors": [
+   [
+    "dun",
+    "#9d8a6b"
+   ],
+   [
+    "grey",
+    "#83817c"
+   ],
+   [
+    "wine red",
+    "#7a2234"
+   ]
+  ],
+  "height_cm": 188
+ },
+ {
+  "id": "westerner-man/lore",
+  "race": "westerner",
+  "gender": "man",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "lean",
+  "furry": "none",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "european",
+  "archetype_family": "gentleman",
+  "temperament": "Captured noble",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "European viscount-scholar thrall",
+  "before": "a viscount who kept the finest library in the duchy and wrote learned letters to other lords",
+  "personality": "refined, polite, offended by everything here",
+  "expression": "a haughty, offended look down his nose, the lips pressed thin",
+  "look": "a European face: long straight dark-chestnut hair tied at the nape, clean-shaven, pale fair skin, cool grey eyes, a fine high-bridged nose, a thin refined mouth",
+  "body_note": "pale fair lean chest bare in the open shirt",
+  "rags": "the remains of a fine linen shirt, faded to bone and patched, open to the sternum, frayed lace at the wrists, faded grey trousers, bare feet",
+  "restraints": "only a thin hammered iron band collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat",
+  "keepsake": "a pair of gold-rimmed reading spectacles",
+  "job_piece": "a stack of books held against his chest",
+  "colors": [
+   [
+    "bone",
+    "#e2d9c6"
+   ],
+   [
+    "grey",
+    "#8f8c86"
+   ],
+   [
+    "gold",
+    "#c79e3f"
+   ]
+  ],
+  "height_cm": 182
+ },
+ {
+  "id": "westerner-man/smithing",
+  "race": "westerner",
+  "gender": "man",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "showman",
+  "temperament": "Dramatic",
+  "rags_cut": "open",
+  "bulge": "large",
+  "heritage": "roman",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Roman cauldron-smith thrall",
+  "before": "a cauldron-smith who won the bronze-casting contest at every festival and told everyone so",
+  "personality": "boastful, theatrical, a born showman",
+  "expression": "a wide, theatrical smile",
+  "look": "a Roman face: dark-brown hair swept back in oiled waves, a big curled moustache, fair ruddy skin, bright laughing brown eyes, a straight Greek nose, a double chin",
+  "body_note": "broad fair ruddy chest and round belly bare in the open vest",
+  "rags": "an open sleeveless scorched sackcloth vest, close-fitting dun breeches with a cord belt, sandals",
+  "restraints": "only a pair of rough rawhide cuffs on his wrists, tied with cord, unchained",
+  "keepsake": "a purple victor's ribbon tied round his arm",
+  "job_piece": "a pair of smith's tongs",
+  "colors": [
+   [
+    "sackcloth",
+    "#b09d78"
+   ],
+   [
+    "dun",
+    "#968467"
+   ],
+   [
+    "victor purple",
+    "#6e3a8c"
+   ]
+  ],
+  "height_cm": 180
+ },
+ {
+  "id": "westerner-man/roguery",
+  "race": "westerner",
+  "gender": "man",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "lecher",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "European tavern card-sharp thrall",
+  "before": "a card-sharp who worked the inns of three kingdoms and left a broken heart in each",
+  "personality": "lecherous, charming, shameless",
+  "expression": "a playful wink and a grin",
+  "look": "a European face: curly auburn hair, a rakish auburn moustache, fair ruddy skin, merry roguish green eyes, a big high-bridged nose, dimples",
+  "body_note": "fair ruddy forearms and a round belly",
+  "rags": "a long-sleeved faded oatmeal shirt laced loosely and loose trousers, a sacking sash",
+  "restraints": "only a rawhide cord collar, knotted and worn tan-brown, its front smooth and plain all the way round, hanging loose and low like a necklace on his collarbones with clear space at his throat",
+  "keepsake": "a red-backed playing card tucked in his sash",
+  "job_piece": "a tray of tankards",
+  "colors": [
+   [
+    "oatmeal",
+    "#d0c3a4"
+   ],
+   [
+    "sacking",
+    "#aa9772"
+   ],
+   [
+    "card red",
+    "#b52a35"
+   ]
+  ],
+  "height_cm": 179
+ },
+ {
+  "id": "westerner-man/animal-handling",
+  "race": "westerner",
+  "gender": "man",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "nice guy",
+  "temperament": "Devoted",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "European stable-groom thrall",
+  "before": "a groom in a count's stables who sat up nights with sick horses and wept when one died",
+  "personality": "kind, loyal, attentive",
+  "expression": "a warm, devoted smile, the head ducked kindly",
+  "look": "a European face: wavy walnut-brown hair falling over his brow, light stubble, fair skin, gentle brown eyes, a high-bridged nose, a kind smile",
+  "body_note": "fair strong forearms below rolled sleeves",
+  "rags": "a long-sleeved bone linen shirt, sleeves rolled, loose dun trousers tucked into rough boots, straw on his knees",
+  "restraints": "only a rough rawhide collar, stitched and tied with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat",
+  "keepsake": "a sky-blue horse-fair rosette pinned to his shirt",
+  "job_piece": "a pail of oats",
+  "colors": [
+   [
+    "bone",
+    "#e0d6c1"
+   ],
+   [
+    "dun",
+    "#9a876a"
+   ],
+   [
+    "sky blue",
+    "#5f9fd0"
+   ]
+  ],
+  "height_cm": 183
+ },
+ {
+  "id": "westerner-man/doctor",
+  "race": "westerner",
+  "gender": "man",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "mature",
+  "furry": "none",
+  "archetype_family": "bishop cynic",
+  "temperament": "Resigned",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "roman",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none",
+  "name": "Roman army surgeon thrall",
+  "before": "a legion surgeon who patched soldiers for thirty years and stopped believing in the wars",
+  "personality": "dry, cynical, kind despite himself",
+  "expression": "a tired, resigned half-smile, the brows raised in dry amusement",
+  "look": "a Roman face: a bald crown with a fringe of white hair, a close white beard, fair weathered skin, sardonic dark eyes, a long Roman nose, deep lines across the brow",
+  "body_note": "fair weathered lean chest and arms",
+  "rags": "short linen trousers tied with twine, his chest bare, sandals",
+  "restraints": "rawhide cuffs at the wrists tied together with a short cord",
+  "keepsake": "a small blue glass medicine vial on a cord",
+  "job_piece": "a roll of bandages",
+  "colors": [
+   [
+    "linen",
+    "#d9ceb4"
+   ],
+   [
+    "twine",
+    "#bba886"
+   ],
+   [
+    "blue glass",
+    "#3c74b8"
+   ]
+  ],
+  "height_cm": 178
+ },
+ {
+  "id": "westerner-man/alchemy",
+  "race": "westerner",
+  "gender": "man",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "loyal retainer",
+  "temperament": "Devoted",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "European house-apothecary thrall",
+  "before": "the apothecary of a lord's household, who brewed its cures and tasted every one first",
+  "personality": "loyal, devoted, eager to serve",
+  "expression": "a warm, devoted smile, eager to be sent",
+  "look": "a European face: short mahogany-brown hair, a neat short beard, fair skin, warm hazel eyes, a broad high-bridged nose, a soft earnest mouth",
+  "body_note": "broad fair-skinned forearms stained at the fingers",
+  "rags": "a long-sleeved grey linen smock to the knee, patched, scorched at the hem, belted with sacking",
+  "restraints": "a single iron cuff on one ankle, unchained",
+  "keepsake": "a copper locket on a cord",
+  "job_piece": "a stoppered flask of cure",
+  "colors": [
+   [
+    "grey",
+    "#8b8984"
+   ],
+   [
+    "sacking",
+    "#ae9b76"
+   ],
+   [
+    "copper",
+    "#b56b3a"
+   ]
+  ],
+  "height_cm": 185
+ }
+]

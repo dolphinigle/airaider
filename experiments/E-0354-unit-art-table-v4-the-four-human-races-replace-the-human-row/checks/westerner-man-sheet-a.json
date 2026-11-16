@@ -1,0 +1,140 @@
+{
+  "westerner-man/two-handed-heavy": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same man and harness in all 14 boxes, nothing crosses a box line. Hurt keeps the full beard (adult), straps torn, trouser legs ripped. The single pauldron switches shoulders between boxes (left in the splash and idle, right in leisure, rest, hurt, victory, work). Hurt holds the maul on the shoulder in one fist rather than upright before the chest."
+  },
+  "westerner-man/two-handed-graceful": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same man and outfit in all 14 boxes (the blade burns in every box, as in the splash). Hurt keeps the goatee and an adult grin, doublet torn open, breeches slashed. Attack point ends ~8 px inside the wide box's right line; windup pommel ~10 px under the bottom row's top line; hurt blade tip ~6 px under the top line, no crossings. Windup has the hilt raised and the blade hanging down his back rather than upright behind his head."
+  },
+  "westerner-man/polearm": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same landsknecht in all 14 boxes, short sword at the hip throughout. Hurt keeps the moustache and stubble (adult), doublet ripped open on a bare chest, hose torn; the breastplate is gone rather than hanging on snapped straps. Serious halberd spike ends ~6 px inside the right line; windup spike ~8 px under the bottom row's top line; no crossings. Victory reads as a hand on the helm with the halberd upright, not hugging the shaft."
+  },
+  "westerner-man/weapon-and-shield": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "The rondache is missing in two boxes where the spec places it: leisure (should be slung on his back; only the sheathed sword shows) and work B (should stay on his left arm; neither arm holds it).",
+    "note": "Same man and outfit elsewhere; clean-shaven per spec, square jaw, reads young adult but not childlike, hurt face included (doublet torn open on a bare chest, breeches ripped). Rest shows the rondache leaning beside him. Windup sword tip ~10 px under the bottom row's top line; no crossings."
+  },
+  "westerner-man/dual-wield": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Hurt box: only the falchion is held (in both hands); the orc knife the spec crosses with it before his chest is missing from the box.",
+    "note": "Same man otherwise in all boxes, stubble and clan marks kept in hurt (adult), straps and bracer torn, breeches slashed. The whole sheet adds a grey cloth panel at the front of the breeches under the sash that the splash does not have. Rest drawn cross-legged rather than legs stretched out. Work A falchion tip ~25 px under the top line; no crossings."
+  },
+  "westerner-man/single-weapon": {
+    "verdict": "redo",
+    "kind": "childlike",
+    "reason": "Hurt box face reads as a teenage boy: round soft cheeks, big wide eye, no jaw definition, nothing of the splash's mature square-jawed face (he is clean-shaven by spec, so nothing else marks him adult). Work A's singing face is similarly soft and boyish; idle and the other boxes read only young adult. Also (optional, frame): the slender sword and the rose in the sash are missing in both work boxes, where the spec keeps the sword at his side and the rose in the sash.",
+    "note": "Same outfit throughout, coat ripped and baji torn in hurt, nothing crosses a box line (windup tip ~12 px under the bottom row's top line, attack point ~10 px inside the right line). Rest drawn sitting, not kneeling on one knee."
+  },
+  "westerner-man/unarmed": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Windup: his left hand's fingers cross the box's right line (x 766) by ~15 px into the attack box, rows ~862-897.",
+    "note": "Same wrestler and loincloth in all boxes; hurt keeps the beard (adult), hand thongs torn and trailing, circlet on, the loincloth stays tied and covering with a torn strip hanging at the front (no crotch shown). Walk B's planted leg is drawn awkwardly behind the raised knee but reads as two legs. Rest drawn cross-legged rather than knees apart."
+  },
+  "westerner-man/beast-form": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same count, plate and red cape in every box; windup mid-change with stone arms and wings, attack a full horned gargoyle in his plate and cape, about the windup's height. Hurt face reads young adult (clean-shaven per spec), plate open on a bare chest, cape ripped. Windup wings are spread wide rather than small and close; attack dust arc reaches ~1 px from the wide box's right line without crossing."
+  },
+  "westerner-man/unorthodox-melee": {
+    "verdict": "redo",
+    "kind": "childlike",
+    "reason": "Hurt box face reads as a teenage boy: eyes squeezed shut in a broad grin, round soft cheeks, small nose, no cleft chin or mature jaw. The serious box face is also soft and boyish (big dark eye, small mouth). He is clean-shaven by spec, so nothing else marks him adult; the splash's mature cleft-chinned face is not carried over. Also (optional, frame): in serious the trident's lowered tip runs over the box's right line by ~2 px (x 259-260, rows ~637-642).",
+    "note": "Same gladiator, net, trident and loincloth in all boxes; hurt sleeve and greave strap torn, loincloth and belt intact, no crotch shown. Idle face reads young adult."
+  },
+  "westerner-man/bow": {
+    "verdict": "redo",
+    "kind": "childlike",
+    "reason": "Hurt box: the short auburn beard is gone (smooth chin and jaw, only a blush), and with the gritted-teeth grimace the face reads as a boy, not the bearded man of the splash and the other 13 boxes. Also (optional, frame): work B drops the longbow the spec slings on his back (a second quiver shows at the hip instead); work A has it.",
+    "note": "Same outlaw, cap and outfit elsewhere; hurt jerkin ripped open on a bare chest, hose torn. Windup and attack bow tips ~8 px under the bottom row's top line; serious arrowhead ~10 px inside the right line; no crossings."
+  },
+  "westerner-man/crossbow": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Work B drops the arbalest the spec leans against his leg (work A has it leaning on the keg side); only the bolt case shows.",
+    "note": "Same marine in all boxes; hurt keeps the chinstrap beard (adult), jacket burst open on a bare chest, trouser leg ripped. Idle A/B and serious show a small pale scuff on the jacket's chest, minor. Nothing crosses a box line; attack bolt ends ~25 px inside the right line."
+  },
+  "westerner-man/throwing": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same card-sharp, hat (with its card), jacket and bandolier in all boxes. Hurt box drops the thin moustache, but the face stays sharp-boned and narrow-eyed and reads adult; jacket torn open on a bare chest, trousers ripped. Card corners on the hat and the victory card are pips and marks, no legible letters. Nothing crosses a box line; the attack knives end ~25 px inside the right line."
+  },
+  "westerner-man/firearm": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same deserter, head-cloth, bandolier, red sash and pistols in all boxes; hurt keeps the heavy stubble (adult), head-cloth torn loose, breeches ripped. Skin matches the splash's medium tan-brown (chest ~#6c4d39 in the sheet vs ~#79523b in the splash), which the splash check already flagged as leaning Southern; the sheet follows whatever splash is redrawn. Leisure posters carry pictures and scribble, no legible words. Muzzle flash ends ~6 px inside the wide box's right line; no crossings."
+  },
+  "westerner-man/unorthodox-ranged": {
+    "verdict": "redo",
+    "kind": "sfw",
+    "reason": "The tunic's front slit runs open below the belt in most standing boxes and shows the bare groin between the panels: idle A/B (bare skin and a pale strip in the gap), serious (a rounded bare-skin shape at the crotch), victory (rounded skin shape with a dark crease below), hurt (bare skin between torn flaps). This repeats the splash's open slit (splash already redo sfw); the redraw needs the tunic closed below the belt.",
+    "note": "Same slinger, tunic, pouch and sandals in all boxes; hurt keeps the beard (adult), tunic ripped open, pouch spilling bullets. Leisure bullet carries no stamped symbol. Nothing crosses a box line; the attack bullet ends ~20 px inside the right line."
+  },
+  "westerner-man/fire-magic": {
+    "verdict": "redo",
+    "kind": "childlike",
+    "reason": "Hurt box face reads as a teenage boy: round soft cheek, small features, gritted teeth, no mature jaw; with the clean-shaven pretty-boy spec nothing else marks him adult. Rest B's pouting face is also soft and young. The splash's mature, strong-jawed face is not carried into the sheet. Also (optional, frame): the staff the spec leans on his shoulder is missing in rest B (rest A has it).",
+    "note": "Same outfit in all boxes (sheer tangerine shirt, oxblood trousers, bells, gold slippers); hurt shirt ripped off the shoulders, trousers torn, no crotch shown. Attack fireball ends ~10 px inside the wide box's right line; no crossings."
+  },
+  "westerner-man/frost-magic": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Serious: the cane's frosted silver cap and its frost burst sit on the box's right line and spill ~10-20 px into the hurt box (rows ~440-480), visible at the hurt box's left edge.",
+    "note": "Same winter lord, greatcoat, cane and teapot in all boxes; hurt keeps the full silver-streaked beard (adult), coat torn open on a bare chest, breeches torn. Windup frost cap ~8 px under the bottom row's top line; attack ice block ~10 px inside the right line."
+  },
+  "westerner-man/lightning-magic": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same barbarian, painted cuirass, fur mantle and bone club in all boxes; hurt keeps the beard (adult), cuirass hanging open on a bare chest, mantle and trousers torn. The splash's wolf-head on the mantle is not drawn in the sheet. Attack bolt runs right up to the wide box's right line (touching, not past). Work A club head ~25 px under the top line; no crossings."
+  },
+  "westerner-man/dark-magic": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same prince, laced doublet and ermine mantle in all boxes; hurt keeps the goatee (adult), doublet burst open on a bare chest, mantle and breeches torn (hurt also browns the breeches and boots). Work B's mantle touches the box's left line without crossing. The middle/bottom row line is drawn at y 664-667 (~16 px high), as in other sheets. Leisure letter shows only a seal and faint marks, no legible words."
+  },
+  "westerner-man/elemental-magic": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same philosopher, scale-pattern tunic, charm belt and four-stone staff in all boxes; hurt keeps the full beard (adult), tunic ripped open on a bare chest, trousers torn. Staff-cap effects stay inside every box (idle cap ~10 px under the top line, windup cap ~15 px under the bottom row's top line, attack elements ~15 px inside the right line). Leisure holds the staff rather than leaning it."
+  },
+  "westerner-man/blood-magic": {
+    "verdict": "redo",
+    "kind": "childlike",
+    "reason": "Hurt box: the thin moustache is gone and the face reads as a teenage boy (round soft cheek, gritted teeth, no mature jaw or dimpled chin). Walk A and walk B also drop the moustache, and their soft side profiles read boyish. The moustache shows in idle, rest, serious, victory and work, where he reads adult.",
+    "note": "Same doublet, sash, chain and chalice in all boxes; hurt doublet torn open on a bloodied bare chest, breeches slashed. The sheathed knife is not visible in leisure or rest (minor). Work A carafe ~15 px inside the right line; attack blood blade ~25 px inside; no crossings."
+  },
+  "westerner-man/unorthodox-magic": {
+    "verdict": "redo",
+    "kind": "broken",
+    "reason": "Legible digits: a prison number tattooed on his neck reads as digits ('7210'/'7316'-like) in idle A/B, leisure, rest, serious, victory, walk and windup. The spec does not ask for it (no number or tattoo in face, clothes, gear or the splash pose, and none in the sheet prompt); the sheet copies it from the splash, which carries '7316' in every face, so the splash needs the re-roll too (the splash check filed it as asked-for, which the spec does not bear out).",
+    "note": "Otherwise the same convict, cropped mail, skull buckle, bracers and chalk in all boxes; hurt keeps the beard (adult), mail burst open on a bare chest, trousers torn. Chalk drawings (cat, line, hat, rabbit, hound) all stay inside their boxes: serious chalk line ends ~10 px from the right line, windup hound ~8 px."
+  },
+  "westerner-man/fae": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Victory: the hawthorn wand the spec holds to his chest during the bow is missing; the hand on the chest is empty.",
+    "note": "Same fae courtier, lilac moth coat, cravat and hawthorn flowers in all boxes; hurt coat torn to rags open on the chest, trousers torn (and browned). Clean-shaven per spec; the hurt grimace reads young adult with a narrow, angular face, not a boy. Moths and wisps stay inside every box (serious ~10 px from the right line, windup moths ~12 px under the bottom row's top line)."
+  },
+  "westerner-man/holy": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same healer, banded cuirass, blue scarf and cloak, sun mace and sun shield in all boxes; hurt keeps the beard (adult), cuirass gone and tunic torn rather than the bands hanging open. Rest sits knees-up with the white tunic covering, nothing shown. The mace is not visible on the belt in leisure, rest and work (minor). Windup mace rays ~5 px under the bottom row's top line; attack burst ~8 px inside the right line; no crossings."
+  }
+}

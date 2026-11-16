@@ -1,0 +1,997 @@
+[
+ {
+  "id": "catkin-woman/melee",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "gruff grump",
+  "temperament": "Resentful",
+  "rags_cut": "bare",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Catkin pit-brawler thrall",
+  "before": "brawled bare-knuckle in a fighting pit and hated every crowd that cheered her",
+  "personality": "sour, blunt, bitter at the world",
+  "expression": "a seething, resentful scowl",
+  "look": "a human face with no fur, a rough shoulder-length mane of dark auburn hair, sun-browned skin, smouldering hazel eyes under heavy brows, a strong square jaw, a nose once broken and healed crooked, dark auburn cat ears, a mature face",
+  "body_note": "a voluptuous, strong build: a heavy full bust, a narrow waist, wide hips, thick muscular thighs, strong arms, a thick dark auburn cat tail",
+  "rags": "a short wrap top of faded dun sackcloth knotted at the side, short ragged oatmeal shorts, her midriff and legs bare, bare feet",
+  "restraints": "a broad, heavy iron band hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "keepsake": "a frayed gold-yellow knuckle wrap round her right hand",
+  "job_piece": "a wooden practice sword",
+  "colors": [
+   [
+    "dun",
+    "#9a8668"
+   ],
+   [
+    "oatmeal",
+    "#ccbd9b"
+   ],
+   [
+    "gold-yellow",
+    "#d2a73a"
+   ]
+  ],
+  "height_cm": 172
+ },
+ {
+  "id": "catkin-woman/ranged",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "hot-blooded",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+  ],
+  "collar": "none",
+  "name": "Catkin rooftop-archer thrall",
+  "before": "shot for a city watch from the rooftops until she shot the wrong captain",
+  "personality": "hot-tempered, reckless, unbowed",
+  "expression": "an angry, defiant glare, the ears flat back",
+  "look": "a human face with no fur, a spiky short crop of copper-red hair, fair freckled skin, fierce green eyes, sharp arched brows, one small fang over her lip, copper-red cat ears, a mature face",
+  "body_note": "a curvy, toned build: a full bust, a narrow waist, round hips, strong legs, a long copper-red cat tail",
+  "rags": "a faded ash linen shirt wrapped snug across her bust and belted tight at the waist with a knotted cloth, snug grey breeches to the knee, bare feet",
+  "restraints": "iron manacles on both wrists, the chain between them snapped, a few broken links trailing from each",
+  "keepsake": "a royal-blue watch armband tied round one bicep",
+  "job_piece": "a quiver of blunt practice arrows on one hip",
+  "colors": [
+   [
+    "ash",
+    "#aea89c"
+   ],
+   [
+    "grey",
+    "#8b8882"
+   ],
+   [
+    "royal blue",
+    "#2f52a8"
+   ]
+  ],
+  "height_cm": 166
+ },
+ {
+  "id": "catkin-woman/magic",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "airhead",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "covered",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Catkin hedge-witch thrall",
+  "before": "sold love charms and glowing trinkets at country fairs, about half of which worked",
+  "personality": "sunny, scatterbrained, laughs at everything",
+  "expression": "a big, bright grin, the eyes squeezed half shut",
+  "look": "a human face with no fur, long fluffy mint-green hair with loose strands everywhere, fair skin, bright violet eyes, high cheekbones, a wide happy mouth, cream cat ears with grey tips, a mature face",
+  "body_note": "a slender build: long legs, a slim waist, a modest bust, a long cream cat tail with a grey tip",
+  "rags": "a long faded oatmeal linen dress with long sleeves, belted with a knotted cloth, the hem frayed, bare feet",
+  "restraints": "none",
+  "keepsake": "a lilac glass charm on a thread round one wrist",
+  "job_piece": "a dim spell-lamp held up in one hand",
+  "colors": [
+   [
+    "oatmeal",
+    "#cfc1a1"
+   ],
+   [
+    "bone",
+    "#e0d6c2"
+   ],
+   [
+    "lilac",
+    "#b49ad6"
+   ]
+  ],
+  "height_cm": 164
+ },
+ {
+  "id": "catkin-woman/spirit",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "chuunibyou",
+  "temperament": "Dramatic",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Catkin spirit-oracle thrall",
+  "before": "read omens in smoke for a hill village and announced each one as the end of the world",
+  "personality": "theatrical, grand, sure the spirits chose her",
+  "expression": "a wide, theatrical smile, one hand flung up",
+  "look": "a human face with no fur, long straight black hair with one silver streak over her eye, pale skin, glinting gold eyes lined with dark kohl, a dramatic arched brow, black cat ears, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, wide hips, shapely legs, a long black cat tail",
+  "rags": "a faded grey linen wrap bound snug round her bust and waist and belted tight, a snug knee-length dun wrap skirt, bare feet",
+  "restraints": "a rawhide cord collar, knotted and stained tan-brown, hanging loose and low like a necklace on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a crimson silk tassel hanging from one cat ear",
+  "job_piece": "a bundle of dried sage herbs",
+  "colors": [
+   [
+    "faded grey",
+    "#918d86"
+   ],
+   [
+    "dun",
+    "#95826a"
+   ],
+   [
+    "crimson",
+    "#a52c3c"
+   ]
+  ],
+  "height_cm": 168
+ },
+ {
+  "id": "catkin-woman/nature",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "trickster",
+  "temperament": "Schemer",
+  "rags_cut": "fitted",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  },
+  "name": "Catkin truffle-hunter thrall",
+  "before": "hunted truffles in the oak woods and sold the best ones twice",
+  "personality": "sly, playful, always angling",
+  "expression": "a sly, knowing smirk, the tail flicking",
+  "look": "a human face with no fur, a tousled chestnut-brown bob with long side bangs, warm light-tan skin, narrowed amber eyes, a small knowing mouth, a beauty mark on one cheek, chestnut tabby cat ears, a mature face",
+  "body_note": "a curvy build: a full bust, a slim waist, round hips, strong legs, a long chestnut tabby cat tail",
+  "rags": "a faded fawn-grey wool shirt wrapped close and belted snug with a knotted cloth, snug patched breeches, bare feet dusted with soil",
+  "restraints": "a riveted iron band hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, a short length of chain hanging from its side, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a moss-green ribbon knotted round one wrist",
+  "job_piece": "a small basket of mushrooms",
+  "colors": [
+   [
+    "fawn grey",
+    "#a29683"
+   ],
+   [
+    "ash",
+    "#aaa49a"
+   ],
+   [
+    "moss green",
+    "#6b8a4a"
+   ]
+  ],
+  "height_cm": 165
+ },
+ {
+  "id": "catkin-woman/athletics",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "tsundere",
+  "temperament": "Defiant",
+  "rags_cut": "open",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none",
+  "name": "Catkin footrace-champion thrall",
+  "before": "won the footraces at three summer fairs and lost the last one to a slaver's net",
+  "personality": "proud, prickly, furious at her chains",
+  "expression": "an angry, defiant glare, the chin jutting",
+  "look": "a human face with no fur, a high bouncing ponytail of platinum-blonde hair, sun-tanned skin, fierce ice-blue eyes, sharp brows drawn down, a stubborn mouth, white cat ears with black tips, a mature face",
+  "body_note": "a voluptuous athletic build: a full heavy bust, a toned waist, wide hips, powerful runner's thighs, a long white cat tail with a black tip",
+  "rags": "a sleeveless faded oatmeal shirt with a low, loose neckline showing her cleavage, belted with a knotted cloth, ragged knee-length grey shorts, bare feet",
+  "restraints": "rough rawhide cuffs at both wrists tied together with cord",
+  "keepsake": "a faded orange victor's ribbon tied in her ponytail",
+  "job_piece": "a full water skin",
+  "colors": [
+   [
+    "oatmeal",
+    "#cbbb99"
+   ],
+   [
+    "grey",
+    "#8f8c86"
+   ],
+   [
+    "orange",
+    "#d97a2b"
+   ]
+  ],
+  "height_cm": 170
+ },
+ {
+  "id": "catkin-woman/mining",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "athletic",
+  "furry": "ears",
+  "archetype_family": "sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Catkin copper-miner thrall",
+  "before": "hewed copper ore beside her brothers in the family mine",
+  "personality": "warm, loyal, gentle",
+  "expression": "a warm, devoted smile, the ears soft",
+  "look": "a human face with no fur, a thick dark-brown braid pinned up round her head, warm brown skin with a smudge of dust on one cheek, kind dark eyes, full lips, smoke-grey cat ears, a mature face",
+  "body_note": "an athletic build: strong shoulders, toned arms, a firm medium bust, a toned waist, strong thighs, a thick smoke-grey cat tail",
+  "rags": "a faded dun cloth wrapped snug round her bust and ribs and belted tight with a knotted cloth, snug knee-length sackcloth breeches, cloth foot wraps",
+  "restraints": "none",
+  "keepsake": "a verdigris-green copper ring on a cord round one wrist",
+  "job_piece": "a basket of ore on one hip",
+  "colors": [
+   [
+    "dun",
+    "#988467"
+   ],
+   [
+    "sackcloth",
+    "#b6a37f"
+   ],
+   [
+    "verdigris",
+    "#4f9a86"
+   ]
+  ],
+  "height_cm": 167
+ },
+ {
+  "id": "catkin-woman/cooking",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "femme fatale",
+  "temperament": "Charmer",
+  "rags_cut": "open",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Catkin tavern-cook thrall",
+  "before": "ran the kitchen of a roadside inn and was the reason half the guests came back",
+  "personality": "warm, teasing, knowingly charming",
+  "expression": "a warm, knowing wink over the spoon",
+  "look": "a human face with no fur, long wavy honey-blonde hair pinned up loosely with strands falling, warm golden-tan skin, half-lidded brown eyes, full lips in a sly smile, honey-gold cat ears, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, wide hips, shapely legs, a long honey-gold cat tail",
+  "rags": "a faded bone-coloured linen blouse with a low, loose neckline showing her cleavage, the sleeves pushed up, a stained cloth apron, a long ragged dun skirt, bare feet",
+  "restraints": "none",
+  "keepsake": "a cherry-red hairpin in her hair",
+  "job_piece": "a wooden tasting spoon",
+  "colors": [
+   [
+    "bone",
+    "#ddd3bf"
+   ],
+   [
+    "dun",
+    "#96836a"
+   ],
+   [
+    "cherry red",
+    "#b8283a"
+   ]
+  ],
+  "height_cm": 166
+ },
+ {
+  "id": "catkin-woman/crafting",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Catkin glassblower thrall",
+  "before": "blew glass in a lakeside workshop and charmed her buyers into paying double",
+  "personality": "teasing, confident, playful",
+  "expression": "a warm, knowing wink, one brow cocked",
+  "look": "a human face with no fur, a sleek jaw-length plum-black bob with a straight fringe, pale skin, sly emerald-green eyes lined dark, a small smug smile, black cat ears with white tufts, a mature face",
+  "body_note": "a slender build: long legs, a slim waist, a modest bust, lean arms, a long sleek black cat tail",
+  "rags": "a sleeveless faded ash shirt with a deep open neckline, belted with a knotted cloth, the hem singed, ragged grey breeches, bare feet",
+  "restraints": "rough rawhide cuffs on both wrists, tied with cord, nothing joining them",
+  "keepsake": "a cobalt-blue glass bead in one cat ear",
+  "job_piece": "a small cooled glass bottle",
+  "colors": [
+   [
+    "ash",
+    "#aba599"
+   ],
+   [
+    "grey",
+    "#8d8a84"
+   ],
+   [
+    "cobalt",
+    "#2b4fa3"
+   ]
+  ],
+  "height_cm": 170
+ },
+ {
+  "id": "catkin-woman/tailoring",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "yandere",
+  "temperament": "Obsessive",
+  "rags_cut": "bare",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Catkin seamstress thrall",
+  "before": "sewed wedding gowns in a city shop and dreamed of the one she would wear herself",
+  "personality": "sweet, devoted, quietly possessive",
+  "expression": "a sweet smile with intense, fixed eyes",
+  "look": "a human face with no fur, long straight pastel-pink hair with blunt bangs, fair skin, wide fixed crimson eyes, a small sweet smile, pink-tipped white cat ears, a mature face",
+  "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide round hips, full thighs, a long white cat tail",
+  "rags": "a short wrap top of faded undyed linen tied under the bust with a few pins stuck in its hem, a short ragged skirt of grey cloth, her midriff and legs bare, bare feet",
+  "restraints": "none",
+  "keepsake": "a pale-blue satin ribbon tied round her wrist",
+  "job_piece": "a half-sewn veil draped over one arm",
+  "colors": [
+   [
+    "undyed linen",
+    "#d8cdb4"
+   ],
+   [
+    "grey",
+    "#8e8b85"
+   ],
+   [
+    "pale blue",
+    "#93b6d8"
+   ]
+  ],
+  "height_cm": 163
+ },
+ {
+  "id": "catkin-woman/survival",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "inudere",
+  "temperament": "Masochistic",
+  "rags_cut": "bare",
+  "moved_from": "Cheerful survivor",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": "none",
+  "persona_word": "hardy toiler",
+  "name": "Catkin deer-tracker thrall",
+  "before": "tracked deer for a hunting lodge and was happiest after a day's hard climb",
+  "personality": "a hardy toiler; tireless, eager, proud of a heavy load",
+  "expression": "a broad, satisfied grin, glad of the hard work",
+  "look": "a human face with no fur, a choppy short ash-brown crop, weathered tan skin with freckles, bright grey-green eyes, a wide grin with one fang, lynx-tufted grey-brown cat ears, a mature face",
+  "body_note": "a slender, wiry build: long lean legs, a slim waist, a small firm bust, lean strong arms, a short bobbed grey-brown cat tail",
+  "rags": "a short wrap top of faded dun cloth knotted at the front, short ragged sackcloth shorts, her midriff and long legs bare, cloth foot wraps",
+  "restraints": "iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "keepsake": "a rust-red feather tied into her hair",
+  "job_piece": "a bundle of firewood under one arm",
+  "colors": [
+   [
+    "dun",
+    "#978368"
+   ],
+   [
+    "sackcloth",
+    "#b5a27e"
+   ],
+   [
+    "rust red",
+    "#a54b2e"
+   ]
+  ],
+  "height_cm": 168
+ },
+ {
+  "id": "catkin-woman/artistry",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Catkin lute-player thrall",
+  "before": "played the lute in a noble's hall and never once hurried a song",
+  "personality": "calm, easy, quietly amused",
+  "expression": "a calm, amused half-smile, the eyes half lidded",
+  "look": "a human face with no fur, long wavy silver-lilac hair swept over one shoulder, fair skin, half-lidded grey eyes with long lashes, a beauty mark under one eye, a relaxed smile, silver-grey cat ears, a mature woman's face in her thirties",
+  "body_note": "a slender, tall build: long legs, a slim waist, a modest bust, graceful arms, a long silver-grey cat tail",
+  "rags": "a long faded smoke-grey linen dress with long sleeves, belted low with a knotted cloth, the hem frayed, bare feet",
+  "restraints": "a thin hammered iron ring hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a peach-pink silk lute ribbon tied round her wrist",
+  "job_piece": "a small lute",
+  "colors": [
+   [
+    "smoke grey",
+    "#8f8c88"
+   ],
+   [
+    "oatmeal",
+    "#c9ba99"
+   ],
+   [
+    "peach pink",
+    "#e3a184"
+   ]
+  ],
+  "height_cm": 171
+ },
+ {
+  "id": "catkin-woman/negotiation",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "schemer",
+  "temperament": "Schemer",
+  "rags_cut": "covered",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Catkin silk-broker thrall",
+  "before": "brokered silk deals between rival houses and took a fee from both",
+  "personality": "smooth, patient, always a move ahead",
+  "expression": "a sly, knowing smirk behind one raised hand",
+  "look": "a human face with no fur, long sleek dark-violet hair in a loose side braid, light olive skin, narrowed sapphire-blue eyes, a beauty mark by her lips, a small knowing mouth, dark-violet cat ears, a mature face",
+  "body_note": "a voluptuous build: a heavy full bust, a cinched waist, wide hips, full thighs, a long dark-violet cat tail",
+  "rags": "a long faded flax-coloured tunic dress with long sleeves, belted with a knotted cloth sash, bare feet",
+  "restraints": "none",
+  "keepsake": "a scrap of emerald silk tucked in her sash",
+  "job_piece": "a small ledger and a quill",
+  "colors": [
+   [
+    "flax",
+    "#cdbf98"
+   ],
+   [
+    "faded grey",
+    "#918d87"
+   ],
+   [
+    "emerald",
+    "#2f8f5b"
+   ]
+  ],
+  "height_cm": 167
+ },
+ {
+  "id": "catkin-woman/leadership",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "open",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Catkin troupe-leader thrall",
+  "before": "led a travelling acrobat troupe and kept them laughing through every lean winter",
+  "personality": "sunny, loud, irrepressible",
+  "expression": "a big, bright grin, one fist raised",
+  "look": "a human face with no fur, a short messy sunshine-yellow bob with a cowlick, warm tan skin with freckles, bright amber eyes, a wide grin with one fang, ginger-and-white cat ears, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, round hips, strong legs, a long ginger-and-white cat tail",
+  "rags": "a sleeveless faded oatmeal shirt with a low, loose neckline showing her cleavage, knotted at the waist, patched grey breeches to the knee, bare feet",
+  "restraints": "none",
+  "keepsake": "a turquoise juggling ball tucked in her belt",
+  "job_piece": "a brass hand-bell for calling the work crews",
+  "colors": [
+   [
+    "oatmeal",
+    "#ccbc9a"
+   ],
+   [
+    "grey",
+    "#8c8983"
+   ],
+   [
+    "turquoise",
+    "#34a6a0"
+   ]
+  ],
+  "height_cm": 162
+ },
+ {
+  "id": "catkin-woman/intimidation",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "lusty",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Catkin debt-collector thrall",
+  "before": "collected debts for a moneylender with a smile that made men pay early",
+  "personality": "flirtatious, bold, dangerously charming",
+  "expression": "a warm, knowing wink, the lips curled",
+  "look": "a human face with no fur, long sleek crimson-red hair falling past her shoulders, pale skin, half-lidded gold eyes with winged liner, red lips, black-tipped red cat ears, a mature face",
+  "body_note": "a slender build: long legs, a slim waist, a modest bust, lean arms, a long red cat tail",
+  "rags": "a faded charcoal-grey linen wrap bound snug round her bust and waist and belted tight, snug ragged knee breeches, bare feet",
+  "restraints": "plain iron manacles on both wrists, nothing between them",
+  "keepsake": "a gold coin on a cord round one ankle",
+  "job_piece": "a notched tally stick of debts",
+  "colors": [
+   [
+    "charcoal grey",
+    "#6f6c68"
+   ],
+   [
+    "ash",
+    "#a9a398"
+   ],
+   [
+    "gold",
+    "#c79b2f"
+   ]
+  ],
+  "height_cm": 169
+ },
+ {
+  "id": "catkin-woman/lore",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "delinquent",
+  "temperament": "Defiant",
+  "rags_cut": "open",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Catkin pamphlet-printer thrall",
+  "before": "printed rebel pamphlets in a cellar and spat at the magistrate who caught her",
+  "personality": "rebellious, sharp-tongued, furious",
+  "expression": "an angry, defiant glare, the teeth bared",
+  "look": "a human face with no fur, a choppy jaw-length dark-plum crop shaved on one side, pale skin with ink smudges, fierce narrowed teal eyes, a sharp sneering mouth, plum-black cat ears with nicked tips, a mature face",
+  "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide hips, thick thighs, a long plum-black cat tail",
+  "rags": "a sleeveless ink-stained ash shirt hanging open to a loose low neckline, belted with a knotted cloth, ragged grey breeches, bare feet",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "a silver hoop in one cat ear",
+  "job_piece": "a stack of old books held against her hip",
+  "colors": [
+   [
+    "ash",
+    "#aaa49a"
+   ],
+   [
+    "grey",
+    "#8a8781"
+   ],
+   [
+    "silver",
+    "#b8bcc2"
+   ]
+  ],
+  "height_cm": 165
+ },
+ {
+  "id": "catkin-woman/smithing",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "tomboy",
+  "temperament": "Defiant",
+  "rags_cut": "covered",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Catkin nail-smith thrall",
+  "before": "hammered nails and horseshoes in her father's forge and outworked every man on the street",
+  "personality": "tough, stubborn, hot-tempered",
+  "expression": "a sullen, angry glare, the jaw clenched",
+  "look": "a human face with no fur, short messy rust-red hair pushed back with a sooty hair band, ruddy fair skin with soot on one cheek, fierce copper eyes, thick brows, a set jaw, ginger cat ears with singed tips, a mature face",
+  "body_note": "a curvy, strong build: strong shoulders, thick muscular arms, a full bust, wide hips, thick thighs, a thick ginger cat tail",
+  "rags": "a long-sleeved scorched oatmeal smock to the knee, the sleeves rolled to the elbow, a scorched apron strip tied over it, ragged trousers, cloth foot wraps",
+  "restraints": "a hinged iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, and rough rawhide cuffs at both wrists tied together with cord",
+  "keepsake": "a cornflower-blue enamel pin on her hair band",
+  "job_piece": "a small smith's hammer",
+  "colors": [
+   [
+    "oatmeal",
+    "#c8b896"
+   ],
+   [
+    "scorched brown",
+    "#6f5a45"
+   ],
+   [
+    "cornflower",
+    "#5f86d1"
+   ]
+  ],
+  "height_cm": 166
+ },
+ {
+  "id": "catkin-woman/roguery",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "mysterious",
+  "temperament": "Cold",
+  "rags_cut": "covered",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Catkin rooftop-thief thrall",
+  "before": "robbed manor houses by moonlight and was caught only because a partner sold her",
+  "personality": "cool, silent, unreadable",
+  "expression": "a cool, blank, unreadable face",
+  "look": "a human face with no fur, long straight ash-silver hair tied in a low tail, pale skin, cool narrow silver-grey eyes, a straight nose, a thin closed mouth, slate-grey cat ears, a mature face",
+  "body_note": "a slender, lithe build: long legs, a slim waist, a small bust, lean arms, a long slate-grey cat tail",
+  "rags": "a long faded ash-grey tunic with long sleeves, belted with a knotted cloth, ragged trousers, bare feet",
+  "restraints": "none",
+  "keepsake": "a strip of midnight-blue silk tied round one forearm",
+  "job_piece": "a small iron lockbox under one arm",
+  "colors": [
+   [
+    "ash grey",
+    "#9f9b94"
+   ],
+   [
+    "oatmeal",
+    "#c6b796"
+   ],
+   [
+    "midnight blue",
+    "#27345e"
+   ]
+  ],
+  "height_cm": 168
+ },
+ {
+  "id": "catkin-woman/animal-handling",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "athletic",
+  "furry": "ears",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "Catkin shepherd thrall",
+  "before": "kept sheep alone on the high pastures and spoke to almost no one",
+  "personality": "cool, aloof, unreadable",
+  "expression": "a cool, blank stare",
+  "look": "a human face with no fur, a short straight white bob, wind-reddened fair skin, pale ice-blue eyes, high sharp cheekbones, a thin unsmiling mouth, white cat ears, a mature face",
+  "body_note": "an athletic build: strong shoulders, a firm medium bust, a toned waist, strong legs, a long white cat tail",
+  "rags": "a faded grey wool tunic wrapped close and belted snug with a knotted cloth, snug ragged breeches tucked into cloth wraps, bare feet",
+  "restraints": "one plain iron cuff on her right ankle, nothing joined to it",
+  "keepsake": "a vermilion-painted wooden whistle on a cord at her belt",
+  "job_piece": "a pail of milk",
+  "colors": [
+   [
+    "grey wool",
+    "#9a968c"
+   ],
+   [
+    "dun",
+    "#958267"
+   ],
+   [
+    "vermilion",
+    "#d0452b"
+   ]
+  ],
+  "height_cm": 170
+ },
+ {
+  "id": "catkin-woman/doctor",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": "none",
+  "name": "Catkin field-surgeon thrall",
+  "before": "stitched soldiers in a field tent through three campaigns and never flinched",
+  "personality": "steady, quiet, unbreakable",
+  "expression": "a calm, tired, steady look",
+  "look": "a human face with no fur, dark-brown hair pulled back in a tight practical knot, light olive skin, steady dark eyes with faint lines at the corners, a straight strong nose, a firm mouth, brown tabby cat ears, a mature face in her thirties",
+  "body_note": "a slender, wiry build: long legs, a slim waist, a modest bust, lean strong forearms, a long brown tabby cat tail",
+  "rags": "a faded undyed linen shirt wrapped close with the sleeves rolled, bound snug at the waist with a knotted cloth, snug grey breeches, rolled bandages tucked at the belt, bare feet",
+  "restraints": "her wrists bound in front with rope",
+  "keepsake": "a faded indigo headscarf tied back over her hair",
+  "job_piece": "a small basin of water and a cloth",
+  "colors": [
+   [
+    "undyed linen",
+    "#d6cbb2"
+   ],
+   [
+    "grey",
+    "#8b8883"
+   ],
+   [
+    "indigo",
+    "#34407a"
+   ]
+  ],
+  "height_cm": 169
+ },
+ {
+  "id": "catkin-woman/alchemy",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "holy saint",
+  "temperament": "Serene",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Catkin perfumer thrall",
+  "before": "blended perfumes and calming oils for a bathhouse in a spa town",
+  "personality": "gentle, calm, kind to everyone",
+  "expression": "a calm, peaceful half-smile, the eyes half closed",
+  "look": "a human face with no fur, long soft wavy cream-blonde hair loose over one shoulder, fair skin with faint freckles, calm half-closed hazel eyes, a gentle mouth, fawn-and-cream cat ears, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, wide hips, soft thighs, a long fluffy fawn cat tail",
+  "rags": "a faded bone-coloured linen wrap bound snug round her bust and waist and belted with a knotted cloth, a snug wrap skirt to the calf, bare feet",
+  "restraints": "a broad flat iron band hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a rose-pink glass perfume vial on a cord round her wrist",
+  "job_piece": "a small mortar and pestle",
+  "colors": [
+   [
+    "bone",
+    "#ddd4c0"
+   ],
+   [
+    "fawn grey",
+    "#a09684"
+   ],
+   [
+    "rose pink",
+    "#d88aa0"
+   ]
+  ],
+  "height_cm": 164
+ }
+]

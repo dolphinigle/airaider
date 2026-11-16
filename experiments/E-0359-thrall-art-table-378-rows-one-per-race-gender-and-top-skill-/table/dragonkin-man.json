@@ -1,0 +1,1046 @@
+[
+ {
+  "id": "dragonkin-man/melee",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "hunk",
+  "furry": "scales",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "bulge": "large",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Dragonkin deserter thrall",
+  "before": "held a mountain pass for an empire's legion until it abandoned him, then walked away from its banners",
+  "personality": "stoic, quiet, unbreakable",
+  "expression": "a calm, tired, steady look",
+  "look": "a dragon's head with a long square snout, dull olive-bronze scales with a pale sand throat and belly, steady dark-green eyes, two straight horns swept back, one brow ridge notched, no head hair",
+  "body_note": "a hunk build: broad shoulders, a firm scaled chest with a pale sand belly, strong scaled arms, a narrow waist, long powerful scaled legs, a long olive tail",
+  "rags": "a sleeveless faded dun vest hanging open over his scaled chest, snug ragged grey breeches belted with a knotted cloth, bare clawed feet",
+  "restraints": "rough rawhide cuffs on both wrists, tied with cord, nothing joining them",
+  "keepsake": "a faded crimson cord wound round one horn",
+  "job_piece": "a wooden practice sword",
+  "colors": [
+   [
+    "dun",
+    "#978469"
+   ],
+   [
+    "grey",
+    "#8c8983"
+   ],
+   [
+    "faded crimson",
+    "#a5333e"
+   ]
+  ],
+  "height_cm": 192
+ },
+ {
+  "id": "dragonkin-man/ranged",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bara",
+  "furry": "scales",
+  "archetype_family": "lecher",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Dragonkin corsair-archer thrall",
+  "before": "shot from the rigging of a corsair ship and had a sweetheart in every port",
+  "personality": "smooth, flirtatious, shameless",
+  "expression": "a warm, knowing wink, the snout curled in a grin",
+  "look": "a dragon's broad head with a strong snout, deep sea-teal scales with a pale aqua throat and belly, half-lidded gold eyes, two swept-back horns, a lazy grin, no head hair",
+  "body_note": "a bara build: huge scaled pecs with a pale aqua belly, boulder shoulders, massive scaled arms, a thick waist, heavy scaled thighs, a thick teal tail",
+  "rags": "a strip of faded bone-coloured sailcloth wrapped snug round his chest and over one shoulder, snug rolled-up ash trousers belted with a knotted cloth, bare clawed feet",
+  "restraints": "a pair of rough rawhide cuffs on his wrists, stitched with cord, unjoined",
+  "keepsake": "a gold hoop earring in one ear frill",
+  "job_piece": "a quiver of blunt practice arrows",
+  "colors": [
+   [
+    "bone sailcloth",
+    "#ddd3bd"
+   ],
+   [
+    "ash",
+    "#aaa498"
+   ],
+   [
+    "gold",
+    "#c7a03c"
+   ]
+  ],
+  "height_cm": 194
+ },
+ {
+  "id": "dragonkin-man/magic",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bear",
+  "furry": "scales",
+  "archetype_family": "innocent sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Dragonkin hearth-mage thrall",
+  "before": "kept the hearth-fires of a mountain temple burning with his own flame for twenty years",
+  "personality": "gentle, warm, devoted",
+  "expression": "a warm, devoted smile",
+  "look": "a dragon's broad round head with a short gentle snout, warm cinnamon-red scales with a cream throat and belly, kind amber eyes, short rounded horns, a small frill behind each jaw, no head hair, a mature face",
+  "body_note": "a big bear build: a broad soft-muscled scaled chest with a cream belly, a round scaled belly, thick arms, heavy thighs, a thick cinnamon tail",
+  "rags": "a short frayed oatmeal loincloth knotted at the hip, his scaled chest bare, bare clawed feet",
+  "restraints": "none",
+  "keepsake": "a sky-blue cloth ribbon tied round one horn",
+  "job_piece": "a dim spell-lamp cupped in both hands",
+  "colors": [
+   [
+    "oatmeal",
+    "#ccbc99"
+   ],
+   [
+    "dun",
+    "#958267"
+   ],
+   [
+    "sky blue",
+    "#74abd6"
+   ]
+  ],
+  "height_cm": 190
+ },
+ {
+  "id": "dragonkin-man/spirit",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bara",
+  "furry": "scales",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Dragonkin shrine-guardian thrall",
+  "before": "guarded a mountain shrine for thirty winters and never once left his post",
+  "personality": "silent, patient, steadfast",
+  "expression": "a calm, steady look, the eyes half lidded",
+  "look": "a dragon's heavy head with a long blunt snout, ash-white scales with a pale grey throat and belly, deep-set grey eyes, great curling horns, a long white beard-frill at the chin, a flowing mane of grey hair growing from his crown and between his horns, an old warrior's face",
+  "body_note": "a bara build: huge scaled pecs with a pale grey belly, massive shoulders, thick scaled arms, a thick waist, heavy legs, a heavy white tail",
+  "rags": "a long faded ash tunic to the shin with long sleeves, belted with a knotted cloth, bare clawed feet",
+  "restraints": "a broad flat iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a faded saffron-orange cloth wound round one horn",
+  "job_piece": "a little shrine lamp",
+  "colors": [
+   [
+    "ash",
+    "#aca69b"
+   ],
+   [
+    "bone",
+    "#ddd3bf"
+   ],
+   [
+    "saffron",
+    "#d9902a"
+   ]
+  ],
+  "height_cm": 196
+ },
+ {
+  "id": "dragonkin-man/nature",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "hunk",
+  "furry": "scales",
+  "archetype_family": "hot-blooded hero",
+  "temperament": "Defiant",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Dragonkin hill-farmer thrall",
+  "before": "farmed terraced hills and led his neighbours with pitchforks against the raiders who took him",
+  "personality": "hot-blooded, brave, unbowed",
+  "expression": "an angry, defiant glare, the fangs bared",
+  "look": "a dragon's head with a sharp snout, bright jade-green scales with a pale yellow throat and belly, fierce gold eyes, two swept-back horns, a spiky ridge over the brows, no head hair",
+  "body_note": "a hunk build: broad shoulders, a firm scaled chest with a pale yellow belly, strong scaled arms, a narrow waist, long powerful legs, a long jade tail",
+  "rags": "a sleeveless faded sackcloth shirt hanging open over his scaled chest, ragged dun trousers rolled to the knee, bare clawed feet",
+  "restraints": "a rough rawhide collar, stitched and tied with cord, worn and stained tan, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and a heavy iron chain wound once round his waist",
+  "keepsake": "a string of lemon-yellow seed beads round one wrist",
+  "job_piece": "a sack of seed grain on one shoulder",
+  "colors": [
+   [
+    "sackcloth",
+    "#b6a37f"
+   ],
+   [
+    "dun",
+    "#958165"
+   ],
+   [
+    "lemon yellow",
+    "#dccb3e"
+   ]
+  ],
+  "height_cm": 188
+ },
+ {
+  "id": "dragonkin-man/athletics",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bear",
+  "furry": "scales",
+  "archetype_family": "narcissist",
+  "temperament": "Captured noble",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Dragonkin games-champion thrall",
+  "before": "won the imperial games three years running and had statues made of himself",
+  "personality": "vain, haughty, sure he is magnificent",
+  "expression": "a haughty, offended look down his snout",
+  "look": "a dragon's proud head with a long fine snout, burnished gold scales with an ivory throat and belly, haughty violet eyes, polished swept-back black horns, a long flowing mane of chestnut hair growing between his horns",
+  "body_note": "a big bear build: a broad soft-muscled scaled chest with an ivory belly, a round scaled belly, thick arms, plush heavy thighs, a thick gold tail",
+  "rags": "a short faded bone loincloth knotted at the hip, his scaled chest bare, bare clawed feet",
+  "restraints": "none",
+  "keepsake": "a faded victor's laurel of green silk round one horn",
+  "job_piece": "a heavy stone block on one shoulder",
+  "colors": [
+   [
+    "bone",
+    "#ddd3bf"
+   ],
+   [
+    "dun",
+    "#978368"
+   ],
+   [
+    "laurel green",
+    "#6f9a4a"
+   ]
+  ],
+  "height_cm": 193
+ },
+ {
+  "id": "dragonkin-man/mining",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bara",
+  "furry": "scales",
+  "archetype_family": "daddy",
+  "temperament": "Enduring",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Dragonkin gem-miner thrall",
+  "before": "mined gems for a mountain clan and taught every new miner to read the rock",
+  "personality": "warm, steady, fatherly",
+  "expression": "a calm, steady look with a slow smile",
+  "look": "a dragon's broad head with a heavy square snout, slate-blue scales with a pale grey throat and belly, warm brown eyes with creased lids, thick ridged horns, a grizzled grey chin-frill, no head hair, a mature older face",
+  "body_note": "a bara build: huge scaled pecs with a pale grey belly, boulder shoulders, massive scaled arms, a thick solid waist, tree-trunk scaled thighs, a thick slate tail",
+  "rags": "short ragged sackcloth breeches belted with a knotted cloth, his scaled chest bare, stone dust on his scales, bare clawed feet",
+  "restraints": "none",
+  "keepsake": "a rough amethyst on a cord round one wrist",
+  "job_piece": "a short pick in one hand",
+  "colors": [
+   [
+    "sackcloth",
+    "#b3a07c"
+   ],
+   [
+    "stone grey",
+    "#8f8c86"
+   ],
+   [
+    "amethyst",
+    "#8a5cb5"
+   ]
+  ],
+  "height_cm": 195
+ },
+ {
+  "id": "dragonkin-man/cooking",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bara",
+  "furry": "scales",
+  "archetype_family": "golden himbo",
+  "temperament": "Docile",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Dragonkin spit-roaster thrall",
+  "before": "turned the roasting spits at a lord's feasts and breathed on the coals whenever they cooled",
+  "personality": "sunny, simple, eager to please",
+  "expression": "a soft, eager-to-please smile",
+  "look": "a dragon's broad friendly head with a round snout, bright sunflower-yellow scales with a cream throat and belly, friendly blue eyes, short stubby horns, no head hair",
+  "body_note": "a bara build: huge scaled pecs with a cream belly, boulder shoulders, massive scaled arms, a thick waist, heavy scaled thighs, a thick yellow tail",
+  "rags": "a strip of faded oatmeal cloth wrapped snug round his chest, snug ragged grey breeches, a stained cook's apron, bare clawed feet",
+  "restraints": "rough rawhide cuffs at both wrists, stitched and tied with cord, nothing joining them",
+  "keepsake": "a cherry-red cloth tied round his tail",
+  "job_piece": "a heavy iron cooking pot in one arm",
+  "colors": [
+   [
+    "oatmeal",
+    "#cbbb98"
+   ],
+   [
+    "grey",
+    "#8d8a84"
+   ],
+   [
+    "cherry red",
+    "#b9283c"
+   ]
+  ],
+  "height_cm": 193
+ },
+ {
+  "id": "dragonkin-man/crafting",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "hunk",
+  "furry": "scales",
+  "archetype_family": "smiling schemer",
+  "temperament": "Schemer",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  },
+  "name": "Dragonkin locksmith thrall",
+  "before": "made locks for rich merchants and kept a copy of every key he ever made",
+  "personality": "smiling, sly, always two steps ahead",
+  "expression": "a sly, knowing smirk",
+  "look": "a dragon's narrow head with a fine sly snout, dusky violet scales with a pale lilac throat and belly, narrow sly green eyes, small back-swept horns, no head hair",
+  "body_note": "a hunk build: broad shoulders, a firm scaled chest with a pale lilac belly, strong scaled arms, a narrow waist, long legs, a long nimble violet tail",
+  "rags": "a long-sleeved faded putty-grey tunic to mid-thigh, belted with a knotted cloth, ragged trousers, bare clawed feet",
+  "restraints": "a thin hammered iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, a short length of chain hanging from its side, and his wrists bound in front with rope",
+  "keepsake": "a brass key on a cord round one wrist",
+  "job_piece": "a small iron lock",
+  "colors": [
+   [
+    "putty grey",
+    "#a29b8e"
+   ],
+   [
+    "oatmeal",
+    "#c8b996"
+   ],
+   [
+    "brass",
+    "#b5893b"
+   ]
+  ],
+  "height_cm": 186
+ },
+ {
+  "id": "dragonkin-man/tailoring",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "musclegut",
+  "furry": "scales",
+  "archetype_family": "nervous wreck",
+  "temperament": "Fearful",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "moved_from": "Defiant",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Dragonkin silk-weaver thrall",
+  "before": "wove silk for an imperial workshop and fainted the day the raiders came",
+  "personality": "anxious, gentle, easily frightened",
+  "expression": "wide, frightened eyes, the snout trembling",
+  "look": "a dragon's long head with an angular snout, pale seafoam-green scales with a cream throat and belly, wide nervous grey eyes, thin swept-back horns, deep lines round the eyes, no head hair, an older face",
+  "body_note": "a musclegut build: a broad scaled chest with a cream belly, a big round scaled gut, thick scaled arms, sturdy legs, a thick tail curled round one leg",
+  "rags": "a long faded bone linen smock with long sleeves, belted with a knotted cloth, bare clawed feet",
+  "restraints": "plain iron manacles on both wrists, nothing between them",
+  "keepsake": "a spool of peacock-blue silk thread hung at his belt",
+  "job_piece": "a hand spindle of thread",
+  "colors": [
+   [
+    "bone",
+    "#dcd2bc"
+   ],
+   [
+    "ash",
+    "#aaa49a"
+   ],
+   [
+    "peacock blue",
+    "#1f7a8c"
+   ]
+  ],
+  "height_cm": 186
+ },
+ {
+  "id": "dragonkin-man/survival",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bara",
+  "furry": "scales",
+  "archetype_family": "loyal retainer",
+  "temperament": "Devoted",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Dragonkin desert-guide thrall",
+  "before": "guided caravans across the salt desert and swore never to leave a traveller behind",
+  "personality": "loyal, steady, protective",
+  "expression": "a warm, devoted smile",
+  "look": "a dragon's head with a long weathered snout, rust-orange scales with a pale peach throat and belly, warm hazel eyes, short hooked horns, a sun-faded frill, no head hair",
+  "body_note": "a bara build: huge scaled pecs with a pale peach belly, boulder shoulders, massive scaled arms, a thick waist, heavy scaled thighs, a thick rust tail",
+  "rags": "a strip of faded dun cloth wrapped snug round his chest and over one shoulder, snug ragged oatmeal breeches belted tight with a knotted cloth, cloth wraps on his feet",
+  "restraints": "heavy plain iron manacles on both wrists, unjoined",
+  "keepsake": "a turquoise stone on a cord round one horn",
+  "job_piece": "a full water skin",
+  "colors": [
+   [
+    "dun",
+    "#968267"
+   ],
+   [
+    "oatmeal",
+    "#c8b997"
+   ],
+   [
+    "turquoise",
+    "#39a9a0"
+   ]
+  ],
+  "height_cm": 191
+ },
+ {
+  "id": "dragonkin-man/artistry",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "hunk",
+  "furry": "scales",
+  "archetype_family": "showman",
+  "temperament": "Dramatic",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  },
+  "name": "Dragonkin fire-juggler thrall",
+  "before": "breathed fire and juggled torches at city carnivals to roaring crowds",
+  "personality": "flamboyant, loud, loves an audience",
+  "expression": "a wide, theatrical smile, the claws spread",
+  "look": "a dragon's sharp head with a grinning snout, bright crimson scales with a gold throat and belly, sparkling amber eyes, long swept horns with gold-painted tips, a swept crest of flame-orange hair growing between his horns",
+  "body_note": "a hunk build: broad shoulders, a firm scaled chest with a gold belly, strong scaled arms, a narrow waist, long legs, a long crimson tail",
+  "rags": "a sleeveless faded ash vest hanging open over his scaled chest, ragged grey trousers belted with a knotted cloth sash, bare clawed feet",
+  "restraints": "a broad riveted iron band hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, a short length of chain hanging from its side, and his wrists bound in front with rope",
+  "keepsake": "a faded magenta carnival sash knotted at his hip",
+  "job_piece": "a bundle of unlit juggling clubs",
+  "colors": [
+   [
+    "ash",
+    "#aca69b"
+   ],
+   [
+    "grey",
+    "#8b8882"
+   ],
+   [
+    "magenta",
+    "#b0407e"
+   ]
+  ],
+  "height_cm": 187
+ },
+ {
+  "id": "dragonkin-man/negotiation",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "hunk",
+  "furry": "scales",
+  "archetype_family": "jaded cynic",
+  "temperament": "Resigned",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "Dragonkin tax-farmer thrall",
+  "before": "collected taxes for a provincial governor and has heard every excuse there is",
+  "personality": "dry, jaded, unimpressed",
+  "expression": "a tired, resigned half-smile, one brow ridge raised",
+  "look": "a dragon's long head with a narrow snout, dull grey-brown scales with a pale khaki throat and belly, heavy-lidded yellow eyes, long straight horns swept back, no head hair",
+  "body_note": "a hunk build: broad shoulders, a firm scaled chest with a pale khaki belly, strong arms, a narrow waist, long legs, a long tail",
+  "rags": "a long faded oatmeal tunic with long sleeves, belted with a knotted cloth, ragged trousers, bare clawed feet",
+  "restraints": "one plain iron cuff on his left ankle, nothing joined to it",
+  "keepsake": "a jade abacus bead on a cord round one wrist",
+  "job_piece": "a ledger and a quill",
+  "colors": [
+   [
+    "oatmeal",
+    "#c9ba98"
+   ],
+   [
+    "faded grey",
+    "#908c86"
+   ],
+   [
+    "jade",
+    "#4f9e74"
+   ]
+  ],
+  "height_cm": 189
+ },
+ {
+  "id": "dragonkin-man/leadership",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "musclegut",
+  "furry": "scales",
+  "archetype_family": "tsundere",
+  "temperament": "Defiant",
+  "rags_cut": "open",
+  "bulge": "large",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none",
+  "name": "Dragonkin galley-captain thrall",
+  "before": "captained a merchant galley and fought the boarders with his bare claws to the last",
+  "personality": "proud, prickly, furious at his chains",
+  "expression": "an angry, defiant glare, smoke curling from his snout",
+  "look": "a dragon's broad head with a heavy snout, dark bronze-brown scales with a pale silver throat and belly, fierce orange eyes, thick horns curving forward, a short black beard-frill, no head hair",
+  "body_note": "a musclegut build: heavy scaled pecs with a pale silver belly, a big round scaled gut, massive arms, thick sturdy legs, a thick bronze tail",
+  "rags": "a sleeveless faded dun shirt hanging open over his scaled chest, snug ragged grey breeches belted with a knotted cloth, bare clawed feet",
+  "restraints": "rough rawhide cuffs at both wrists tied together with cord",
+  "keepsake": "a faded navy captain's sash knotted round one bicep",
+  "job_piece": "a ship's lantern",
+  "colors": [
+   [
+    "dun",
+    "#958267"
+   ],
+   [
+    "grey",
+    "#8b8882"
+   ],
+   [
+    "navy",
+    "#2c3d6e"
+   ]
+  ],
+  "height_cm": 190
+ },
+ {
+  "id": "dragonkin-man/intimidation",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "hunk",
+  "furry": "scales",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Dragonkin bridge-warden thrall",
+  "before": "stood guard on a toll bridge for years and never once had to raise a claw",
+  "personality": "gentle, quiet, eager to please",
+  "expression": "a soft, eager-to-please smile",
+  "look": "a dragon's big broad head with a blunt snout, charcoal-black scales with a dusky orange throat and belly, small kind orange eyes, short thick blunt horns, no head hair",
+  "body_note": "a hunk build: broad shoulders, a deep scaled chest with a dusky orange belly, thick scaled arms, a solid waist, sturdy scaled legs, a thick charcoal tail",
+  "rags": "a faded ash cloth wrapped snug round his chest and belted with a knotted cloth, snug ragged dun breeches, bare clawed feet",
+  "restraints": "a heavy hinged iron collar hanging loose and low on his collarbones with clear space at his throat, with an iron ring at its front",
+  "keepsake": "a faded pink ribbon tied round one horn",
+  "job_piece": "a sack of grain on one shoulder",
+  "colors": [
+   [
+    "ash",
+    "#aba599"
+   ],
+   [
+    "dun",
+    "#968368"
+   ],
+   [
+    "faded pink",
+    "#d797a6"
+   ]
+  ],
+  "height_cm": 197
+ },
+ {
+  "id": "dragonkin-man/lore",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "hunk",
+  "furry": "scales",
+  "archetype_family": "nice guy",
+  "temperament": "Devoted",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "ring"
+  },
+  "name": "Dragonkin house-tutor thrall",
+  "before": "taught a merchant family's sons and daughters to read and loved them like his own",
+  "personality": "kind, patient, devoted",
+  "expression": "a warm, devoted smile over the book",
+  "look": "a dragon's long gentle head, soft dove-grey scales with a pale cream throat and belly, warm brown eyes behind small round spectacles, neat short horns, neat short black hair growing between his horns and combed to one side",
+  "body_note": "a hunk build: broad shoulders, a firm scaled chest with a cream belly, strong arms, a narrow waist, long legs, a long dove-grey tail",
+  "rags": "a faded bone linen shirt wrapped close and belted snug with a knotted cloth, ink on the sleeves, snug grey breeches, bare clawed feet",
+  "restraints": "a thick riveted iron collar hanging loose and low on his collarbones with clear space at his throat, with an iron ring at its front and a short length of chain hanging from the ring, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a burgundy book ribbon tied round one wrist",
+  "job_piece": "an open book held in one clawed hand",
+  "colors": [
+   [
+    "bone",
+    "#dbd1bb"
+   ],
+   [
+    "grey",
+    "#8e8b85"
+   ],
+   [
+    "burgundy",
+    "#7a2a3d"
+   ]
+  ],
+  "height_cm": 185
+ },
+ {
+  "id": "dragonkin-man/smithing",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bara",
+  "furry": "scales",
+  "archetype_family": "heartless sellsword",
+  "temperament": "Resigned",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Dragonkin mercenary-smith thrall",
+  "before": "forged blades for whichever army paid most and never asked whose side he was on",
+  "personality": "cold-eyed, cynical, tired",
+  "expression": "a tired, resigned half-smile",
+  "look": "a dragon's heavy head with a broad blunt snout, smoke-black scales with an ember-red throat and belly, tired copper eyes, short thick horns blackened by soot, no head hair",
+  "body_note": "a bara build: huge sweaty scaled pecs with an ember-red belly, boulder shoulders, massive scaled arms, a thick waist, tree-trunk scaled thighs, a thick black tail",
+  "rags": "short ragged sooty sackcloth breeches belted with a knotted cloth, his scaled chest bare, bare clawed feet",
+  "restraints": "a heavy iron band hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a silver coin from his last pay on a cord round one wrist",
+  "job_piece": "a pair of iron tongs",
+  "colors": [
+   [
+    "sackcloth",
+    "#b19e7b"
+   ],
+   [
+    "soot grey",
+    "#5e5b57"
+   ],
+   [
+    "silver",
+    "#b8bcc1"
+   ]
+  ],
+  "height_cm": 196
+ },
+ {
+  "id": "dragonkin-man/roguery",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "musclegut",
+  "furry": "scales",
+  "archetype_family": "sadistic villain",
+  "temperament": "Menacing",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Dragonkin smuggler-king thrall",
+  "before": "ran a smuggling ring through the sewers of a port city and made examples of informers",
+  "personality": "jovial on the surface, cruel underneath",
+  "expression": "a calm, chilling smile, the snout full of teeth",
+  "look": "a dragon's broad head with a wide grinning snout, mottled swamp-green scales with a pale olive throat and belly, pale cold yellow eyes, curved back-swept horns, a scarred lip, no head hair",
+  "body_note": "a musclegut build: heavy scaled pecs with a pale olive belly, a big round scaled gut, massive arms, thick sturdy legs, a thick swamp-green tail",
+  "rags": "a sleeveless faded dun vest hanging open over his scaled chest and belly, ragged grey trousers belted with a knotted cloth, bare clawed feet",
+  "restraints": "a broad flat iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and heavy iron manacles on both wrists joined by a short chain",
+  "keepsake": "a black-pearl ring on one claw",
+  "job_piece": "a small locked strongbox under one arm",
+  "colors": [
+   [
+    "dun",
+    "#968266"
+   ],
+   [
+    "grey",
+    "#8c8983"
+   ],
+   [
+    "black pearl",
+    "#2b2a30"
+   ]
+  ],
+  "height_cm": 189
+ },
+ {
+  "id": "dragonkin-man/animal-handling",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "hunk",
+  "furry": "scales",
+  "archetype_family": "aloof prince",
+  "temperament": "Captured noble",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Dragonkin prince-falconer thrall",
+  "before": "flew his father's hunting falcons as a prince and never once fed one with his own hand",
+  "personality": "aloof, proud, unused to hardship",
+  "expression": "a haughty, offended look down his long snout",
+  "look": "a dragon's long elegant head with a fine snout, pearl-white scales with a pale blue throat and belly, cold pale-blue eyes under heavy lids, long slender silver horns swept back like a crown, no head hair",
+  "body_note": "a hunk build: broad shoulders, a firm scaled chest with a pale blue belly, strong arms, a narrow waist, long legs, a long slender white tail",
+  "rags": "the faded remains of a fine tunic: a long-sleeved ash-grey tunic to the knee, belted with a knotted cloth, ragged trousers, bare clawed feet",
+  "restraints": "a rough rawhide collar, stitched and tied with cord, worn and stained tan, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, and his wrists bound in front with rope",
+  "keepsake": "a sapphire ring on one claw",
+  "job_piece": "a bucket of feed grain",
+  "colors": [
+   [
+    "ash grey",
+    "#a29e96"
+   ],
+   [
+    "oatmeal",
+    "#c8b998"
+   ],
+   [
+    "sapphire",
+    "#2c4e9e"
+   ]
+  ],
+  "height_cm": 190
+ },
+ {
+  "id": "dragonkin-man/doctor",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bara",
+  "furry": "scales",
+  "archetype_family": "blunt",
+  "temperament": "Resentful",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "moved_from": "Cheerful survivor",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "broken",
+   "front": "plain"
+  },
+  "name": "Dragonkin army-surgeon thrall",
+  "before": "patched soldiers in an army's surgery tent and told every general exactly what he thought of them",
+  "personality": "blunt, sour, bitter",
+  "expression": "a seething, resentful scowl",
+  "look": "a dragon's heavy head with a square snout, dark gunmetal scales with a pale bone throat and belly, hard narrow green eyes, thick horns swept back, a deep frown ridge, no head hair",
+  "body_note": "a bara build: huge scaled pecs with a pale bone belly, boulder shoulders, massive scaled arms, a thick waist, heavy scaled thighs, a thick gunmetal tail",
+  "rags": "a faded undyed linen shirt wrapped snug with the sleeves rolled, belted tight with a knotted cloth, snug ragged breeches, bare clawed feet",
+  "restraints": "a heavy hinged iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, a snapped chain of a few broken links hanging from it, iron fetters at both ankles joined by a short chain, and a heavy iron chain wound once round his waist",
+  "keepsake": "a copper surgeon's pin on his belt",
+  "job_piece": "a roll of clean bandages",
+  "colors": [
+   [
+    "undyed linen",
+    "#d6cbb2"
+   ],
+   [
+    "grey",
+    "#8b8882"
+   ],
+   [
+    "copper",
+    "#b6703d"
+   ]
+  ],
+  "height_cm": 193
+ },
+ {
+  "id": "dragonkin-man/alchemy",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bara",
+  "furry": "scales",
+  "archetype_family": "cool guy",
+  "temperament": "Unruffled",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": "none",
+  "name": "Dragonkin firewater-brewer thrall",
+  "before": "brewed fire-spirits in a mountain distillery and drank enough of them to be bothered by nothing",
+  "personality": "relaxed, cool, quietly amused",
+  "expression": "a calm, amused half-smile, smoke drifting from his snout",
+  "look": "a dragon's broad head with a relaxed snout, deep indigo scales with a pale lavender throat and belly, half-lidded silver eyes, long curved horns, no head hair",
+  "body_note": "a bara build: huge scaled pecs with a pale lavender belly, broad shoulders, thick scaled arms, a thick waist, heavy legs, a heavy indigo tail",
+  "rags": "a long faded mushroom-grey smock to the knee with the sleeves rolled up, belted with a knotted cloth, bare clawed feet",
+  "restraints": "iron fetters at both ankles joined by a short chain, and a heavy iron chain wound once round his waist",
+  "keepsake": "a lime-green glass bead on a cord round one horn",
+  "job_piece": "a stoppered clay jug",
+  "colors": [
+   [
+    "mushroom grey",
+    "#9c9283"
+   ],
+   [
+    "oatmeal",
+    "#c9b997"
+   ],
+   [
+    "lime green",
+    "#92c03c"
+   ]
+  ],
+  "height_cm": 194
+ }
+]

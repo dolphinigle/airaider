@@ -1,0 +1,9028 @@
+{
+ "northerner-man/melee": {
+  "id": "northerner-man/melee",
+  "race": "northerner",
+  "gender": "man",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "lean",
+  "furry": "none",
+  "archetype_family": "showman",
+  "temperament": "Dramatic",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "slavic",
+  "body_hair": "no",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "northerner-man/ranged": {
+  "id": "northerner-man/ranged",
+  "race": "northerner",
+  "gender": "man",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "mature",
+  "furry": "none",
+  "archetype_family": "wild barbarian",
+  "temperament": "Menacing",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "slavic",
+  "body_hair": "no",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "northerner-man/magic": {
+  "id": "northerner-man/magic",
+  "race": "northerner",
+  "gender": "man",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "ancient sage",
+  "temperament": "Serene",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "no",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "northerner-man/spirit": {
+  "id": "northerner-man/spirit",
+  "race": "northerner",
+  "gender": "man",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "proud warrior",
+  "temperament": "Defiant",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "no",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "northerner-man/nature": {
+  "id": "northerner-man/nature",
+  "race": "northerner",
+  "gender": "man",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "hot-blooded hero",
+  "temperament": "Defiant",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "slavic",
+  "body_hair": "light",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy wooden block locked round one ankle"
+  ],
+  "collar": "none"
+ },
+ "northerner-man/athletics": {
+  "id": "northerner-man/athletics",
+  "race": "northerner",
+  "gender": "man",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "loyal retainer",
+  "temperament": "Devoted",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "standard",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "northerner-man/mining": {
+  "id": "northerner-man/mining",
+  "race": "northerner",
+  "gender": "man",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "bad boy",
+  "temperament": "Defiant",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "slavic",
+  "body_hair": "no",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "northerner-man/cooking": {
+  "id": "northerner-man/cooking",
+  "race": "northerner",
+  "gender": "man",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bear",
+  "furry": "none",
+  "archetype_family": "masochist",
+  "temperament": "Masochistic",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "standard",
+  "moved_from": "Cheerful survivor",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": "none",
+  "persona_word": "hardy toiler"
+ },
+ "northerner-man/crafting": {
+  "id": "northerner-man/crafting",
+  "race": "northerner",
+  "gender": "man",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "heartless sellsword",
+  "temperament": "Resigned",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "heritage": "nordic",
+  "body_hair": "no",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "northerner-man/tailoring": {
+  "id": "northerner-man/tailoring",
+  "race": "northerner",
+  "gender": "man",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "lazy slacker",
+  "temperament": "Unruffled",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "standard",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "northerner-man/survival": {
+  "id": "northerner-man/survival",
+  "race": "northerner",
+  "gender": "man",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "jaded cynic",
+  "temperament": "Resigned",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "no",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "northerner-man/artistry": {
+  "id": "northerner-man/artistry",
+  "race": "northerner",
+  "gender": "man",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "light",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "northerner-man/negotiation": {
+  "id": "northerner-man/negotiation",
+  "race": "northerner",
+  "gender": "man",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "cool guy",
+  "temperament": "Unruffled",
+  "rags_cut": "open",
+  "bulge": "large",
+  "heritage": "slavic",
+  "body_hair": "no",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "northerner-man/leadership": {
+  "id": "northerner-man/leadership",
+  "race": "northerner",
+  "gender": "man",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "bishop cynic",
+  "temperament": "Resigned",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "light",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "northerner-man/intimidation": {
+  "id": "northerner-man/intimidation",
+  "race": "northerner",
+  "gender": "man",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bear",
+  "furry": "none",
+  "archetype_family": "sadistic villain",
+  "temperament": "Menacing",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "slavic",
+  "body_hair": "no",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "northerner-man/lore": {
+  "id": "northerner-man/lore",
+  "race": "northerner",
+  "gender": "man",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "daddy",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "slavic",
+  "body_hair": "light",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "northerner-man/smithing": {
+  "id": "northerner-man/smithing",
+  "race": "northerner",
+  "gender": "man",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "heritage": "slavic",
+  "body_hair": "light",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "northerner-man/roguery": {
+  "id": "northerner-man/roguery",
+  "race": "northerner",
+  "gender": "man",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "daddy",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "bulge": "large",
+  "heritage": "slavic",
+  "body_hair": "no",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "northerner-man/animal-handling": {
+  "id": "northerner-man/animal-handling",
+  "race": "northerner",
+  "gender": "man",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "paper tiger",
+  "temperament": "Fearful",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "heritage": "slavic",
+  "body_hair": "standard",
+  "moved_from": "Defiant",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "northerner-man/doctor": {
+  "id": "northerner-man/doctor",
+  "race": "northerner",
+  "gender": "man",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bear",
+  "furry": "none",
+  "archetype_family": "nice guy",
+  "temperament": "Devoted",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "heritage": "nordic",
+  "body_hair": "no",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "northerner-man/alchemy": {
+  "id": "northerner-man/alchemy",
+  "race": "northerner",
+  "gender": "man",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "standard",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "northerner-woman/melee": {
+  "id": "northerner-woman/melee",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "nervous wreck",
+  "temperament": "Fearful",
+  "rags_cut": "covered",
+  "heritage": "slavic",
+  "moved_from": "Defiant",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "northerner-woman/ranged": {
+  "id": "northerner-woman/ranged",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "covered",
+  "heritage": "slavic",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "northerner-woman/magic": {
+  "id": "northerner-woman/magic",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "trickster",
+  "temperament": "Schemer",
+  "rags_cut": "open",
+  "heritage": "slavic",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "northerner-woman/spirit": {
+  "id": "northerner-woman/spirit",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "blunt",
+  "temperament": "Resentful",
+  "rags_cut": "fitted",
+  "heritage": "nordic",
+  "moved_from": "Cheerful survivor",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": "none"
+ },
+ "northerner-woman/nature": {
+  "id": "northerner-woman/nature",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "covered",
+  "heritage": "slavic",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "northerner-woman/athletics": {
+  "id": "northerner-woman/athletics",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "chuunibyou",
+  "temperament": "Dramatic",
+  "rags_cut": "open",
+  "heritage": "nordic",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "northerner-woman/mining": {
+  "id": "northerner-woman/mining",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "ojou-sama",
+  "temperament": "Captured noble",
+  "rags_cut": "covered",
+  "heritage": "nordic",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "ring"
+  }
+ },
+ "northerner-woman/cooking": {
+  "id": "northerner-woman/cooking",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "mysterious",
+  "temperament": "Cold",
+  "rags_cut": "open",
+  "heritage": "nordic",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "northerner-woman/crafting": {
+  "id": "northerner-woman/crafting",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "inudere",
+  "temperament": "Masochistic",
+  "rags_cut": "fitted",
+  "heritage": "slavic",
+  "moved_from": "Cheerful survivor",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "persona_word": "hardy toiler"
+ },
+ "northerner-woman/tailoring": {
+  "id": "northerner-woman/tailoring",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "covered",
+  "heritage": "slavic",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "northerner-woman/survival": {
+  "id": "northerner-woman/survival",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "strict disciplinarian",
+  "temperament": "Earnest worker",
+  "rags_cut": "open",
+  "heritage": "slavic",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "northerner-woman/artistry": {
+  "id": "northerner-woman/artistry",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "hot-blooded",
+  "temperament": "Defiant",
+  "rags_cut": "bare",
+  "heritage": "slavic",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "northerner-woman/negotiation": {
+  "id": "northerner-woman/negotiation",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "heritage": "nordic",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "northerner-woman/leadership": {
+  "id": "northerner-woman/leadership",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "hot-blooded",
+  "temperament": "Defiant",
+  "rags_cut": "open",
+  "heritage": "nordic",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": "none"
+ },
+ "northerner-woman/intimidation": {
+  "id": "northerner-woman/intimidation",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "earnest hard worker",
+  "temperament": "Earnest worker",
+  "rags_cut": "open",
+  "heritage": "nordic",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "northerner-woman/lore": {
+  "id": "northerner-woman/lore",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "fitted",
+  "heritage": "nordic",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "northerner-woman/smithing": {
+  "id": "northerner-woman/smithing",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "bare",
+  "heritage": "nordic",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "northerner-woman/roguery": {
+  "id": "northerner-woman/roguery",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "lazy / laid-back",
+  "temperament": "Unruffled",
+  "rags_cut": "covered",
+  "heritage": "nordic",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "northerner-woman/animal-handling": {
+  "id": "northerner-woman/animal-handling",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "fitted",
+  "heritage": "nordic",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "northerner-woman/doctor": {
+  "id": "northerner-woman/doctor",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "dandere",
+  "temperament": "Shy",
+  "rags_cut": "fitted",
+  "heritage": "slavic",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "northerner-woman/alchemy": {
+  "id": "northerner-woman/alchemy",
+  "race": "northerner",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   168,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "tough survivor",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "heritage": "slavic",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "westerner-man/melee": {
+  "id": "westerner-man/melee",
+  "race": "westerner",
+  "gender": "man",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "daddy",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "roman",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "westerner-man/ranged": {
+  "id": "westerner-man/ranged",
+  "race": "westerner",
+  "gender": "man",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "aloof prince",
+  "temperament": "Captured noble",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "westerner-man/magic": {
+  "id": "westerner-man/magic",
+  "race": "westerner",
+  "gender": "man",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "heritage": "european",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": "none"
+ },
+ "westerner-man/spirit": {
+  "id": "westerner-man/spirit",
+  "race": "westerner",
+  "gender": "man",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bear",
+  "furry": "none",
+  "archetype_family": "bad boy",
+  "temperament": "Defiant",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "westerner-man/nature": {
+  "id": "westerner-man/nature",
+  "race": "westerner",
+  "gender": "man",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "shundere",
+  "temperament": "Resentful",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "roman",
+  "moved_from": "Defiant",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "westerner-man/athletics": {
+  "id": "westerner-man/athletics",
+  "race": "westerner",
+  "gender": "man",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "narcissist",
+  "temperament": "Captured noble",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "roman",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none"
+ },
+ "westerner-man/mining": {
+  "id": "westerner-man/mining",
+  "race": "westerner",
+  "gender": "man",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bear",
+  "furry": "none",
+  "archetype_family": "masochist",
+  "temperament": "Masochistic",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "heritage": "european",
+  "moved_from": "Defiant",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  },
+  "persona_word": "hardy toiler"
+ },
+ "westerner-man/cooking": {
+  "id": "westerner-man/cooking",
+  "race": "westerner",
+  "gender": "man",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "gentleman",
+  "temperament": "Captured noble",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "westerner-man/crafting": {
+  "id": "westerner-man/crafting",
+  "race": "westerner",
+  "gender": "man",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "casanova",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "roman",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "westerner-man/tailoring": {
+  "id": "westerner-man/tailoring",
+  "race": "westerner",
+  "gender": "man",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "sadistic villain",
+  "temperament": "Menacing",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "heritage": "european",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "westerner-man/survival": {
+  "id": "westerner-man/survival",
+  "race": "westerner",
+  "gender": "man",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "heartless sellsword",
+  "temperament": "Resigned",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "heritage": "roman",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "westerner-man/artistry": {
+  "id": "westerner-man/artistry",
+  "race": "westerner",
+  "gender": "man",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "wild barbarian",
+  "temperament": "Menacing",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "westerner-man/negotiation": {
+  "id": "westerner-man/negotiation",
+  "race": "westerner",
+  "gender": "man",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "daddy",
+  "temperament": "Enduring",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "westerner-man/leadership": {
+  "id": "westerner-man/leadership",
+  "race": "westerner",
+  "gender": "man",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "earnest rookie",
+  "temperament": "Earnest worker",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "westerner-man/intimidation": {
+  "id": "westerner-man/intimidation",
+  "race": "westerner",
+  "gender": "man",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "jaded cynic",
+  "temperament": "Resigned",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "westerner-man/lore": {
+  "id": "westerner-man/lore",
+  "race": "westerner",
+  "gender": "man",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "lean",
+  "furry": "none",
+  "archetype_family": "golden himbo",
+  "temperament": "Docile",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "westerner-man/smithing": {
+  "id": "westerner-man/smithing",
+  "race": "westerner",
+  "gender": "man",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "showman",
+  "temperament": "Dramatic",
+  "rags_cut": "open",
+  "bulge": "large",
+  "heritage": "roman",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "westerner-man/roguery": {
+  "id": "westerner-man/roguery",
+  "race": "westerner",
+  "gender": "man",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "lecher",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "westerner-man/animal-handling": {
+  "id": "westerner-man/animal-handling",
+  "race": "westerner",
+  "gender": "man",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "nice guy",
+  "temperament": "Devoted",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "westerner-man/doctor": {
+  "id": "westerner-man/doctor",
+  "race": "westerner",
+  "gender": "man",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "mature",
+  "furry": "none",
+  "archetype_family": "bishop cynic",
+  "temperament": "Resigned",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "roman",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none"
+ },
+ "westerner-man/alchemy": {
+  "id": "westerner-man/alchemy",
+  "race": "westerner",
+  "gender": "man",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   176,
+   189
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "loyal retainer",
+  "temperament": "Devoted",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "westerner-woman/melee": {
+  "id": "westerner-woman/melee",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "earnest hard worker",
+  "temperament": "Earnest worker",
+  "rags_cut": "fitted",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "westerner-woman/ranged": {
+  "id": "westerner-woman/ranged",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "klutz",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "covered",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "westerner-woman/magic": {
+  "id": "westerner-woman/magic",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "sourpuss",
+  "temperament": "Resentful",
+  "rags_cut": "covered",
+  "heritage": "european",
+  "moved_from": "Defiant",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none"
+ },
+ "westerner-woman/spirit": {
+  "id": "westerner-woman/spirit",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "thick",
+  "furry": "none",
+  "archetype_family": "recluse",
+  "temperament": "Shy",
+  "rags_cut": "fitted",
+  "heritage": "roman",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "westerner-woman/nature": {
+  "id": "westerner-woman/nature",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "schemer",
+  "temperament": "Schemer",
+  "rags_cut": "open",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "westerner-woman/athletics": {
+  "id": "westerner-woman/athletics",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "obsessive",
+  "temperament": "Obsessive",
+  "rags_cut": "fitted",
+  "heritage": "roman",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "westerner-woman/mining": {
+  "id": "westerner-woman/mining",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "delinquent",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "heritage": "european",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "westerner-woman/cooking": {
+  "id": "westerner-woman/cooking",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "airhead",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "bare",
+  "heritage": "roman",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "westerner-woman/crafting": {
+  "id": "westerner-woman/crafting",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "sadist",
+  "temperament": "Menacing",
+  "rags_cut": "fitted",
+  "heritage": "roman",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "westerner-woman/tailoring": {
+  "id": "westerner-woman/tailoring",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "strict disciplinarian",
+  "temperament": "Earnest worker",
+  "rags_cut": "open",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "westerner-woman/survival": {
+  "id": "westerner-woman/survival",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "heritage": "european",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "westerner-woman/artistry": {
+  "id": "westerner-woman/artistry",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "open",
+  "heritage": "european",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "westerner-woman/negotiation": {
+  "id": "westerner-woman/negotiation",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "open",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "westerner-woman/leadership": {
+  "id": "westerner-woman/leadership",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "fitted",
+  "heritage": "roman",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "westerner-woman/intimidation": {
+  "id": "westerner-woman/intimidation",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "ojou-sama",
+  "temperament": "Captured noble",
+  "rags_cut": "covered",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "westerner-woman/lore": {
+  "id": "westerner-woman/lore",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "bare",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "westerner-woman/smithing": {
+  "id": "westerner-woman/smithing",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "paper tiger",
+  "temperament": "Fearful",
+  "rags_cut": "open",
+  "heritage": "roman",
+  "moved_from": "Defiant",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "westerner-woman/roguery": {
+  "id": "westerner-woman/roguery",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "trickster",
+  "temperament": "Schemer",
+  "rags_cut": "fitted",
+  "heritage": "european",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "westerner-woman/animal-handling": {
+  "id": "westerner-woman/animal-handling",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "covered",
+  "heritage": "european",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "westerner-woman/doctor": {
+  "id": "westerner-woman/doctor",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "femme fatale",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "heritage": "roman",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "westerner-woman/alchemy": {
+  "id": "westerner-woman/alchemy",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "idol / diva",
+  "temperament": "Dramatic",
+  "rags_cut": "covered",
+  "heritage": "european",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "easterner-man/melee": {
+  "id": "easterner-man/melee",
+  "race": "easterner",
+  "gender": "man",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "chinese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-man/ranged": {
+  "id": "easterner-man/ranged",
+  "race": "easterner",
+  "gender": "man",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "hajidere",
+  "temperament": "Shy",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "chinese",
+  "moved_from": "Defiant",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-man/magic": {
+  "id": "easterner-man/magic",
+  "race": "easterner",
+  "gender": "man",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "lean",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "korean",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "easterner-man/spirit": {
+  "id": "easterner-man/spirit",
+  "race": "easterner",
+  "gender": "man",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "daddy",
+  "temperament": "Enduring",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "japanese",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "easterner-man/nature": {
+  "id": "easterner-man/nature",
+  "race": "easterner",
+  "gender": "man",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "korean",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-man/athletics": {
+  "id": "easterner-man/athletics",
+  "race": "easterner",
+  "gender": "man",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "gentleman",
+  "temperament": "Captured noble",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "japanese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-man/mining": {
+  "id": "easterner-man/mining",
+  "race": "easterner",
+  "gender": "man",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "chinese",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "easterner-man/cooking": {
+  "id": "easterner-man/cooking",
+  "race": "easterner",
+  "gender": "man",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "cool guy",
+  "temperament": "Unruffled",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "japanese",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "easterner-man/crafting": {
+  "id": "easterner-man/crafting",
+  "race": "easterner",
+  "gender": "man",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "ancient sage",
+  "temperament": "Serene",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "japanese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-man/tailoring": {
+  "id": "easterner-man/tailoring",
+  "race": "easterner",
+  "gender": "man",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "cool guy",
+  "temperament": "Unruffled",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "heritage": "chinese",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "easterner-man/survival": {
+  "id": "easterner-man/survival",
+  "race": "easterner",
+  "gender": "man",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "bear",
+  "furry": "none",
+  "archetype_family": "sly rogue",
+  "temperament": "Schemer",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "japanese",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "easterner-man/artistry": {
+  "id": "easterner-man/artistry",
+  "race": "easterner",
+  "gender": "man",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "korean",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "easterner-man/negotiation": {
+  "id": "easterner-man/negotiation",
+  "race": "easterner",
+  "gender": "man",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "earnest rookie",
+  "temperament": "Earnest worker",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "japanese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-man/leadership": {
+  "id": "easterner-man/leadership",
+  "race": "easterner",
+  "gender": "man",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "bishop cynic",
+  "temperament": "Resigned",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "chinese",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "easterner-man/intimidation": {
+  "id": "easterner-man/intimidation",
+  "race": "easterner",
+  "gender": "man",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "aloof prince",
+  "temperament": "Captured noble",
+  "rags_cut": "open",
+  "bulge": "large",
+  "heritage": "korean",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-man/lore": {
+  "id": "easterner-man/lore",
+  "race": "easterner",
+  "gender": "man",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "loyal retainer",
+  "temperament": "Devoted",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "korean",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-man/smithing": {
+  "id": "easterner-man/smithing",
+  "race": "easterner",
+  "gender": "man",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "lecher",
+  "temperament": "Charmer",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "heritage": "korean",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-man/roguery": {
+  "id": "easterner-man/roguery",
+  "race": "easterner",
+  "gender": "man",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "mature",
+  "furry": "none",
+  "archetype_family": "showman",
+  "temperament": "Dramatic",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "korean",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "easterner-man/animal-handling": {
+  "id": "easterner-man/animal-handling",
+  "race": "easterner",
+  "gender": "man",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "inudere",
+  "temperament": "Masochistic",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "heritage": "japanese",
+  "moved_from": "Defiant",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "persona_word": "hardy toiler"
+ },
+ "easterner-man/doctor": {
+  "id": "easterner-man/doctor",
+  "race": "easterner",
+  "gender": "man",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "lean",
+  "furry": "none",
+  "archetype_family": "genius scientist",
+  "temperament": "Earnest worker",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "chinese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-man/alchemy": {
+  "id": "easterner-man/alchemy",
+  "race": "easterner",
+  "gender": "man",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "lazy slacker",
+  "temperament": "Unruffled",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "chinese",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "easterner-woman/melee": {
+  "id": "easterner-woman/melee",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "airhead",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "heritage": "korean",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-woman/ranged": {
+  "id": "easterner-woman/ranged",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "heritage": "chinese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-woman/magic": {
+  "id": "easterner-woman/magic",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "dandere",
+  "temperament": "Shy",
+  "rags_cut": "open",
+  "heritage": "japanese",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  }
+ },
+ "easterner-woman/spirit": {
+  "id": "easterner-woman/spirit",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "covered",
+  "heritage": "korean",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "easterner-woman/nature": {
+  "id": "easterner-woman/nature",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "open",
+  "heritage": "korean",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  }
+ },
+ "easterner-woman/athletics": {
+  "id": "easterner-woman/athletics",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "bully",
+  "temperament": "Resentful",
+  "rags_cut": "covered",
+  "heritage": "korean",
+  "moved_from": "Cheerful survivor",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none"
+ },
+ "easterner-woman/mining": {
+  "id": "easterner-woman/mining",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "lazy / laid-back",
+  "temperament": "Unruffled",
+  "rags_cut": "fitted",
+  "heritage": "chinese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-woman/cooking": {
+  "id": "easterner-woman/cooking",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "recluse",
+  "temperament": "Shy",
+  "rags_cut": "bare",
+  "heritage": "chinese",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "easterner-woman/crafting": {
+  "id": "easterner-woman/crafting",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "open",
+  "heritage": "korean",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "easterner-woman/tailoring": {
+  "id": "easterner-woman/tailoring",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "mysterious",
+  "temperament": "Cold",
+  "rags_cut": "bare",
+  "heritage": "chinese",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "easterner-woman/survival": {
+  "id": "easterner-woman/survival",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "klutz",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "heritage": "japanese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-woman/artistry": {
+  "id": "easterner-woman/artistry",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "holy saint",
+  "temperament": "Serene",
+  "rags_cut": "covered",
+  "heritage": "japanese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-woman/negotiation": {
+  "id": "easterner-woman/negotiation",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "idol / diva",
+  "temperament": "Dramatic",
+  "rags_cut": "covered",
+  "heritage": "chinese",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "easterner-woman/leadership": {
+  "id": "easterner-woman/leadership",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "delinquent",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "heritage": "korean",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "broken",
+   "front": "plain"
+  }
+ },
+ "easterner-woman/intimidation": {
+  "id": "easterner-woman/intimidation",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "chuunibyou",
+  "temperament": "Dramatic",
+  "rags_cut": "open",
+  "heritage": "chinese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-woman/lore": {
+  "id": "easterner-woman/lore",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "earnest hard worker",
+  "temperament": "Earnest worker",
+  "rags_cut": "fitted",
+  "heritage": "chinese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-woman/smithing": {
+  "id": "easterner-woman/smithing",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "open",
+  "heritage": "korean",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "easterner-woman/roguery": {
+  "id": "easterner-woman/roguery",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "trickster",
+  "temperament": "Schemer",
+  "rags_cut": "fitted",
+  "heritage": "japanese",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "easterner-woman/animal-handling": {
+  "id": "easterner-woman/animal-handling",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "tsundere",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "heritage": "japanese",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "easterner-woman/doctor": {
+  "id": "easterner-woman/doctor",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "bare",
+  "heritage": "japanese",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "easterner-woman/alchemy": {
+  "id": "easterner-woman/alchemy",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "femme fatale",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "heritage": "japanese",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "southerner-man/melee": {
+  "id": "southerner-man/melee",
+  "race": "southerner",
+  "gender": "man",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "golden himbo",
+  "temperament": "Docile",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "desert",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-man/ranged": {
+  "id": "southerner-man/ranged",
+  "race": "southerner",
+  "gender": "man",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "indian",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-man/magic": {
+  "id": "southerner-man/magic",
+  "race": "southerner",
+  "gender": "man",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "lean",
+  "furry": "none",
+  "archetype_family": "golden himbo",
+  "temperament": "Docile",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "beach",
+  "skin": "tanned",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-man/spirit": {
+  "id": "southerner-man/spirit",
+  "race": "southerner",
+  "gender": "man",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "jaded cynic",
+  "temperament": "Resigned",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "southerner-man/nature": {
+  "id": "southerner-man/nature",
+  "race": "southerner",
+  "gender": "man",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "lecher",
+  "temperament": "Charmer",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "indian",
+  "skin": "tanned",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-man/athletics": {
+  "id": "southerner-man/athletics",
+  "race": "southerner",
+  "gender": "man",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "tribal",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-man/mining": {
+  "id": "southerner-man/mining",
+  "race": "southerner",
+  "gender": "man",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "sly rogue",
+  "temperament": "Schemer",
+  "rags_cut": "open",
+  "bulge": "large",
+  "heritage": "beach",
+  "skin": "brown",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "southerner-man/cooking": {
+  "id": "southerner-man/cooking",
+  "race": "southerner",
+  "gender": "man",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "showman",
+  "temperament": "Dramatic",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "desert",
+  "skin": "brown",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  }
+ },
+ "southerner-man/crafting": {
+  "id": "southerner-man/crafting",
+  "race": "southerner",
+  "gender": "man",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "nice guy",
+  "temperament": "Devoted",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-man/tailoring": {
+  "id": "southerner-man/tailoring",
+  "race": "southerner",
+  "gender": "man",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "smiling schemer",
+  "temperament": "Schemer",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "desert",
+  "skin": "fair",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-man/survival": {
+  "id": "southerner-man/survival",
+  "race": "southerner",
+  "gender": "man",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "nervous wreck",
+  "temperament": "Fearful",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "moved_from": "Defiant",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "southerner-man/artistry": {
+  "id": "southerner-man/artistry",
+  "race": "southerner",
+  "gender": "man",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "hot-blooded hero",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "desert",
+  "skin": "tanned",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  }
+ },
+ "southerner-man/negotiation": {
+  "id": "southerner-man/negotiation",
+  "race": "southerner",
+  "gender": "man",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-man/leadership": {
+  "id": "southerner-man/leadership",
+  "race": "southerner",
+  "gender": "man",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "daddy",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "tribal",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-man/intimidation": {
+  "id": "southerner-man/intimidation",
+  "race": "southerner",
+  "gender": "man",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "mature",
+  "furry": "none",
+  "archetype_family": "laid-back",
+  "temperament": "Unruffled",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "beach",
+  "skin": "tanned",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  }
+ },
+ "southerner-man/lore": {
+  "id": "southerner-man/lore",
+  "race": "southerner",
+  "gender": "man",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "tough survivor",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "bulge": "large",
+  "heritage": "beach",
+  "skin": "fair",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "southerner-man/smithing": {
+  "id": "southerner-man/smithing",
+  "race": "southerner",
+  "gender": "man",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "holy saint",
+  "temperament": "Serene",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-man/roguery": {
+  "id": "southerner-man/roguery",
+  "race": "southerner",
+  "gender": "man",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "beach",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-man/animal-handling": {
+  "id": "southerner-man/animal-handling",
+  "race": "southerner",
+  "gender": "man",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "bear",
+  "furry": "none",
+  "archetype_family": "sadistic villain",
+  "temperament": "Menacing",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "heritage": "indian",
+  "skin": "brown",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "southerner-man/doctor": {
+  "id": "southerner-man/doctor",
+  "race": "southerner",
+  "gender": "man",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "proud warrior",
+  "temperament": "Defiant",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "indian",
+  "skin": "tanned",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "southerner-man/alchemy": {
+  "id": "southerner-man/alchemy",
+  "race": "southerner",
+  "gender": "man",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "laid-back",
+  "temperament": "Unruffled",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy wooden block locked round one ankle"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "southerner-woman/melee": {
+  "id": "southerner-woman/melee",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "sadist",
+  "temperament": "Menacing",
+  "rags_cut": "open",
+  "heritage": "beach",
+  "skin": "brown",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": "none"
+ },
+ "southerner-woman/ranged": {
+  "id": "southerner-woman/ranged",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "yandere",
+  "temperament": "Obsessive",
+  "rags_cut": "bare",
+  "heritage": "desert",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-woman/magic": {
+  "id": "southerner-woman/magic",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "holy saint",
+  "temperament": "Serene",
+  "rags_cut": "open",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-woman/spirit": {
+  "id": "southerner-woman/spirit",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "obsessive",
+  "temperament": "Obsessive",
+  "rags_cut": "covered",
+  "heritage": "indian",
+  "skin": "tanned",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-woman/nature": {
+  "id": "southerner-woman/nature",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "open",
+  "heritage": "tribal",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-woman/athletics": {
+  "id": "southerner-woman/athletics",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "heritage": "indian",
+  "skin": "tanned",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-woman/mining": {
+  "id": "southerner-woman/mining",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "bare",
+  "heritage": "desert",
+  "skin": "brown",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "southerner-woman/cooking": {
+  "id": "southerner-woman/cooking",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "mysterious",
+  "temperament": "Cold",
+  "rags_cut": "fitted",
+  "heritage": "tribal",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-woman/crafting": {
+  "id": "southerner-woman/crafting",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-woman/tailoring": {
+  "id": "southerner-woman/tailoring",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "gyaru",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "open",
+  "heritage": "desert",
+  "skin": "brown",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "southerner-woman/survival": {
+  "id": "southerner-woman/survival",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "heritage": "beach",
+  "skin": "fair",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "southerner-woman/artistry": {
+  "id": "southerner-woman/artistry",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "bare",
+  "heritage": "indian",
+  "skin": "brown",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "southerner-woman/negotiation": {
+  "id": "southerner-woman/negotiation",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "tomboy",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": "none"
+ },
+ "southerner-woman/leadership": {
+  "id": "southerner-woman/leadership",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "schemer",
+  "temperament": "Schemer",
+  "rags_cut": "open",
+  "heritage": "desert",
+  "skin": "brown",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "southerner-woman/intimidation": {
+  "id": "southerner-woman/intimidation",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "femme fatale",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "heritage": "beach",
+  "skin": "fair",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-woman/lore": {
+  "id": "southerner-woman/lore",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "fitted",
+  "heritage": "beach",
+  "skin": "tanned",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "southerner-woman/smithing": {
+  "id": "southerner-woman/smithing",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "earnest hard worker",
+  "temperament": "Earnest worker",
+  "rags_cut": "bare",
+  "heritage": "beach",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "southerner-woman/roguery": {
+  "id": "southerner-woman/roguery",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "southerner-woman/animal-handling": {
+  "id": "southerner-woman/animal-handling",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "lazy / laid-back",
+  "temperament": "Unruffled",
+  "rags_cut": "bare",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "southerner-woman/doctor": {
+  "id": "southerner-woman/doctor",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "trickster",
+  "temperament": "Schemer",
+  "rags_cut": "bare",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "southerner-woman/alchemy": {
+  "id": "southerner-woman/alchemy",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "open",
+  "heritage": "indian",
+  "skin": "tanned",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "elf-man/melee": {
+  "id": "elf-man/melee",
+  "race": "elf",
+  "gender": "man",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "mature",
+  "furry": "none",
+  "archetype_family": "aloof prince",
+  "temperament": "Captured noble",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "elf-man/ranged": {
+  "id": "elf-man/ranged",
+  "race": "elf",
+  "gender": "man",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "jaded cynic",
+  "temperament": "Resigned",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "elf-man/magic": {
+  "id": "elf-man/magic",
+  "race": "elf",
+  "gender": "man",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "golden himbo",
+  "temperament": "Docile",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "elf-man/spirit": {
+  "id": "elf-man/spirit",
+  "race": "elf",
+  "gender": "man",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "narcissist",
+  "temperament": "Captured noble",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "elf-man/nature": {
+  "id": "elf-man/nature",
+  "race": "elf",
+  "gender": "man",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "bishop cynic",
+  "temperament": "Resigned",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "elf-man/athletics": {
+  "id": "elf-man/athletics",
+  "race": "elf",
+  "gender": "man",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "mature",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  }
+ },
+ "elf-man/mining": {
+  "id": "elf-man/mining",
+  "race": "elf",
+  "gender": "man",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "lean",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": "none"
+ },
+ "elf-man/cooking": {
+  "id": "elf-man/cooking",
+  "race": "elf",
+  "gender": "man",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "sadistic villain",
+  "temperament": "Menacing",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "elf-man/crafting": {
+  "id": "elf-man/crafting",
+  "race": "elf",
+  "gender": "man",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "elf-man/tailoring": {
+  "id": "elf-man/tailoring",
+  "race": "elf",
+  "gender": "man",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "wild barbarian",
+  "temperament": "Menacing",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "elf-man/survival": {
+  "id": "elf-man/survival",
+  "race": "elf",
+  "gender": "man",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "loyal retainer",
+  "temperament": "Devoted",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "elf-man/artistry": {
+  "id": "elf-man/artistry",
+  "race": "elf",
+  "gender": "man",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "heartless sellsword",
+  "temperament": "Resigned",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "elf-man/negotiation": {
+  "id": "elf-man/negotiation",
+  "race": "elf",
+  "gender": "man",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "lecher",
+  "temperament": "Charmer",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "elf-man/leadership": {
+  "id": "elf-man/leadership",
+  "race": "elf",
+  "gender": "man",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "nervous wreck",
+  "temperament": "Fearful",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "moved_from": "Defiant",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none"
+ },
+ "elf-man/intimidation": {
+  "id": "elf-man/intimidation",
+  "race": "elf",
+  "gender": "man",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "lean",
+  "furry": "none",
+  "archetype_family": "cool guy",
+  "temperament": "Unruffled",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "elf-man/lore": {
+  "id": "elf-man/lore",
+  "race": "elf",
+  "gender": "man",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "elf-man/smithing": {
+  "id": "elf-man/smithing",
+  "race": "elf",
+  "gender": "man",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "strict perfectionist",
+  "temperament": "Earnest worker",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "elf-man/roguery": {
+  "id": "elf-man/roguery",
+  "race": "elf",
+  "gender": "man",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "showman",
+  "temperament": "Dramatic",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "elf-man/animal-handling": {
+  "id": "elf-man/animal-handling",
+  "race": "elf",
+  "gender": "man",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "hajidere",
+  "temperament": "Shy",
+  "rags_cut": "open",
+  "bulge": "none",
+  "moved_from": "Enduring",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "elf-man/doctor": {
+  "id": "elf-man/doctor",
+  "race": "elf",
+  "gender": "man",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "smiling schemer",
+  "temperament": "Schemer",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "elf-man/alchemy": {
+  "id": "elf-man/alchemy",
+  "race": "elf",
+  "gender": "man",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "elf-woman/melee": {
+  "id": "elf-woman/melee",
+  "race": "elf",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "ojou-sama",
+  "temperament": "Captured noble",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "elf-woman/ranged": {
+  "id": "elf-woman/ranged",
+  "race": "elf",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "elf-woman/magic": {
+  "id": "elf-woman/magic",
+  "race": "elf",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "covered",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "elf-woman/spirit": {
+  "id": "elf-woman/spirit",
+  "race": "elf",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "holy saint",
+  "temperament": "Serene",
+  "rags_cut": "open",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "elf-woman/nature": {
+  "id": "elf-woman/nature",
+  "race": "elf",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "tsundere",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "elf-woman/athletics": {
+  "id": "elf-woman/athletics",
+  "race": "elf",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "mysterious",
+  "temperament": "Cold",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "elf-woman/mining": {
+  "id": "elf-woman/mining",
+  "race": "elf",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "trickster",
+  "temperament": "Schemer",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "elf-woman/cooking": {
+  "id": "elf-woman/cooking",
+  "race": "elf",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "ojou-sama",
+  "temperament": "Captured noble",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "elf-woman/crafting": {
+  "id": "elf-woman/crafting",
+  "race": "elf",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "tough survivor",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "elf-woman/tailoring": {
+  "id": "elf-woman/tailoring",
+  "race": "elf",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "elf-woman/survival": {
+  "id": "elf-woman/survival",
+  "race": "elf",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "elf-woman/artistry": {
+  "id": "elf-woman/artistry",
+  "race": "elf",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "elf-woman/negotiation": {
+  "id": "elf-woman/negotiation",
+  "race": "elf",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "bare",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "elf-woman/leadership": {
+  "id": "elf-woman/leadership",
+  "race": "elf",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "chuunibyou",
+  "temperament": "Dramatic",
+  "rags_cut": "open",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "elf-woman/intimidation": {
+  "id": "elf-woman/intimidation",
+  "race": "elf",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "lusty",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "elf-woman/lore": {
+  "id": "elf-woman/lore",
+  "race": "elf",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "femme fatale",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "elf-woman/smithing": {
+  "id": "elf-woman/smithing",
+  "race": "elf",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "tomboy",
+  "temperament": "Defiant",
+  "rags_cut": "open",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "elf-woman/roguery": {
+  "id": "elf-woman/roguery",
+  "race": "elf",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "sadist",
+  "temperament": "Menacing",
+  "rags_cut": "covered",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "elf-woman/animal-handling": {
+  "id": "elf-woman/animal-handling",
+  "race": "elf",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "gyaru",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "elf-woman/doctor": {
+  "id": "elf-woman/doctor",
+  "race": "elf",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "bare",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "ring"
+  }
+ },
+ "elf-woman/alchemy": {
+  "id": "elf-woman/alchemy",
+  "race": "elf",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "yandere",
+  "temperament": "Obsessive",
+  "rags_cut": "bare",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "catkin-man/melee": {
+  "id": "catkin-man/melee",
+  "race": "catkin",
+  "gender": "man",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "nice guy",
+  "temperament": "Devoted",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  }
+ },
+ "catkin-man/ranged": {
+  "id": "catkin-man/ranged",
+  "race": "catkin",
+  "gender": "man",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "musclegut",
+  "furry": "furry",
+  "archetype_family": "lecher",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "catkin-man/magic": {
+  "id": "catkin-man/magic",
+  "race": "catkin",
+  "gender": "man",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "bear",
+  "furry": "furry",
+  "archetype_family": "strict perfectionist",
+  "temperament": "Earnest worker",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "catkin-man/spirit": {
+  "id": "catkin-man/spirit",
+  "race": "catkin",
+  "gender": "man",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "showman",
+  "temperament": "Dramatic",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "catkin-man/nature": {
+  "id": "catkin-man/nature",
+  "race": "catkin",
+  "gender": "man",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "slender",
+  "furry": "furry",
+  "archetype_family": "dandere",
+  "temperament": "Shy",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "moved_from": "Cheerful survivor",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "catkin-man/athletics": {
+  "id": "catkin-man/athletics",
+  "race": "catkin",
+  "gender": "man",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "musclegut",
+  "furry": "furry",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "catkin-man/mining": {
+  "id": "catkin-man/mining",
+  "race": "catkin",
+  "gender": "man",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "catkin-man/cooking": {
+  "id": "catkin-man/cooking",
+  "race": "catkin",
+  "gender": "man",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "inudere",
+  "temperament": "Masochistic",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "moved_from": "Defiant",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "persona_word": "hardy toiler"
+ },
+ "catkin-man/crafting": {
+  "id": "catkin-man/crafting",
+  "race": "catkin",
+  "gender": "man",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "sly rogue",
+  "temperament": "Schemer",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "catkin-man/tailoring": {
+  "id": "catkin-man/tailoring",
+  "race": "catkin",
+  "gender": "man",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "loyal retainer",
+  "temperament": "Devoted",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "catkin-man/survival": {
+  "id": "catkin-man/survival",
+  "race": "catkin",
+  "gender": "man",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "sadistic villain",
+  "temperament": "Menacing",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "catkin-man/artistry": {
+  "id": "catkin-man/artistry",
+  "race": "catkin",
+  "gender": "man",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "musclegut",
+  "furry": "ears",
+  "archetype_family": "gentleman",
+  "temperament": "Captured noble",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "catkin-man/negotiation": {
+  "id": "catkin-man/negotiation",
+  "race": "catkin",
+  "gender": "man",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "genius scientist",
+  "temperament": "Earnest worker",
+  "rags_cut": "open",
+  "bulge": "large",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "catkin-man/leadership": {
+  "id": "catkin-man/leadership",
+  "race": "catkin",
+  "gender": "man",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "bishop cynic",
+  "temperament": "Resigned",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "catkin-man/intimidation": {
+  "id": "catkin-man/intimidation",
+  "race": "catkin",
+  "gender": "man",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "lazy slacker",
+  "temperament": "Unruffled",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "catkin-man/lore": {
+  "id": "catkin-man/lore",
+  "race": "catkin",
+  "gender": "man",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "jaded cynic",
+  "temperament": "Resigned",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "catkin-man/smithing": {
+  "id": "catkin-man/smithing",
+  "race": "catkin",
+  "gender": "man",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "bear",
+  "furry": "furry",
+  "archetype_family": "wild barbarian",
+  "temperament": "Menacing",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": "none"
+ },
+ "catkin-man/roguery": {
+  "id": "catkin-man/roguery",
+  "race": "catkin",
+  "gender": "man",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "smiling schemer",
+  "temperament": "Schemer",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "catkin-man/animal-handling": {
+  "id": "catkin-man/animal-handling",
+  "race": "catkin",
+  "gender": "man",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "earnest rookie",
+  "temperament": "Earnest worker",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "catkin-man/doctor": {
+  "id": "catkin-man/doctor",
+  "race": "catkin",
+  "gender": "man",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "zealot",
+  "temperament": "Serene",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "catkin-man/alchemy": {
+  "id": "catkin-man/alchemy",
+  "race": "catkin",
+  "gender": "man",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "lean",
+  "furry": "furry",
+  "archetype_family": "cool guy",
+  "temperament": "Unruffled",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "catkin-woman/melee": {
+  "id": "catkin-woman/melee",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "gruff grump",
+  "temperament": "Resentful",
+  "rags_cut": "bare",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "catkin-woman/ranged": {
+  "id": "catkin-woman/ranged",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "hot-blooded",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+  ],
+  "collar": "none"
+ },
+ "catkin-woman/magic": {
+  "id": "catkin-woman/magic",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "airhead",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "covered",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "catkin-woman/spirit": {
+  "id": "catkin-woman/spirit",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "chuunibyou",
+  "temperament": "Dramatic",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "catkin-woman/nature": {
+  "id": "catkin-woman/nature",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "trickster",
+  "temperament": "Schemer",
+  "rags_cut": "fitted",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  }
+ },
+ "catkin-woman/athletics": {
+  "id": "catkin-woman/athletics",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "tsundere",
+  "temperament": "Defiant",
+  "rags_cut": "open",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none"
+ },
+ "catkin-woman/mining": {
+  "id": "catkin-woman/mining",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "athletic",
+  "furry": "ears",
+  "archetype_family": "sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "catkin-woman/cooking": {
+  "id": "catkin-woman/cooking",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "femme fatale",
+  "temperament": "Charmer",
+  "rags_cut": "open",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "catkin-woman/crafting": {
+  "id": "catkin-woman/crafting",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "catkin-woman/tailoring": {
+  "id": "catkin-woman/tailoring",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "yandere",
+  "temperament": "Obsessive",
+  "rags_cut": "bare",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "catkin-woman/survival": {
+  "id": "catkin-woman/survival",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "inudere",
+  "temperament": "Masochistic",
+  "rags_cut": "bare",
+  "moved_from": "Cheerful survivor",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": "none",
+  "persona_word": "hardy toiler"
+ },
+ "catkin-woman/artistry": {
+  "id": "catkin-woman/artistry",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "catkin-woman/negotiation": {
+  "id": "catkin-woman/negotiation",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "schemer",
+  "temperament": "Schemer",
+  "rags_cut": "covered",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "catkin-woman/leadership": {
+  "id": "catkin-woman/leadership",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "open",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "catkin-woman/intimidation": {
+  "id": "catkin-woman/intimidation",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "lusty",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "catkin-woman/lore": {
+  "id": "catkin-woman/lore",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "delinquent",
+  "temperament": "Defiant",
+  "rags_cut": "open",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "catkin-woman/smithing": {
+  "id": "catkin-woman/smithing",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "tomboy",
+  "temperament": "Defiant",
+  "rags_cut": "covered",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "catkin-woman/roguery": {
+  "id": "catkin-woman/roguery",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "mysterious",
+  "temperament": "Cold",
+  "rags_cut": "covered",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "catkin-woman/animal-handling": {
+  "id": "catkin-woman/animal-handling",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "athletic",
+  "furry": "ears",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "catkin-woman/doctor": {
+  "id": "catkin-woman/doctor",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": "none"
+ },
+ "catkin-woman/alchemy": {
+  "id": "catkin-woman/alchemy",
+  "race": "catkin",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   160,
+   174
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "holy saint",
+  "temperament": "Serene",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "wolfkin-man/melee": {
+  "id": "wolfkin-man/melee",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bear",
+  "furry": "furry",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "wolfkin-man/ranged": {
+  "id": "wolfkin-man/ranged",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "slender",
+  "furry": "furry",
+  "archetype_family": "heartless sellsword",
+  "temperament": "Resigned",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "wolfkin-man/magic": {
+  "id": "wolfkin-man/magic",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "bad boy",
+  "temperament": "Defiant",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "wolfkin-man/spirit": {
+  "id": "wolfkin-man/spirit",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "tsundere",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+  ],
+  "collar": "none"
+ },
+ "wolfkin-man/nature": {
+  "id": "wolfkin-man/nature",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "paranoid",
+  "temperament": "Fearful",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "moved_from": "Defiant",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "wolfkin-man/athletics": {
+  "id": "wolfkin-man/athletics",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "sadistic villain",
+  "temperament": "Menacing",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "wolfkin-man/mining": {
+  "id": "wolfkin-man/mining",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "musclegut",
+  "furry": "furry",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "wolfkin-man/cooking": {
+  "id": "wolfkin-man/cooking",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "musclegut",
+  "furry": "furry",
+  "archetype_family": "daddy",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "wolfkin-man/crafting": {
+  "id": "wolfkin-man/crafting",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "wolfkin-man/tailoring": {
+  "id": "wolfkin-man/tailoring",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "loyal retainer",
+  "temperament": "Devoted",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "wolfkin-man/survival": {
+  "id": "wolfkin-man/survival",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bear",
+  "furry": "furry",
+  "archetype_family": "wild barbarian",
+  "temperament": "Menacing",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "wolfkin-man/artistry": {
+  "id": "wolfkin-man/artistry",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "aloof prince",
+  "temperament": "Captured noble",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "wolfkin-man/negotiation": {
+  "id": "wolfkin-man/negotiation",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "jaded cynic",
+  "temperament": "Resigned",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none"
+ },
+ "wolfkin-man/leadership": {
+  "id": "wolfkin-man/leadership",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "nice guy",
+  "temperament": "Devoted",
+  "rags_cut": "open",
+  "bulge": "large",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "wolfkin-man/intimidation": {
+  "id": "wolfkin-man/intimidation",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "craftsman",
+  "temperament": "Earnest worker",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "wolfkin-man/lore": {
+  "id": "wolfkin-man/lore",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "earnest rookie",
+  "temperament": "Earnest worker",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "wolfkin-man/smithing": {
+  "id": "wolfkin-man/smithing",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "showman",
+  "temperament": "Dramatic",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "wolfkin-man/roguery": {
+  "id": "wolfkin-man/roguery",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "musclegut",
+  "furry": "furry",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "wolfkin-man/animal-handling": {
+  "id": "wolfkin-man/animal-handling",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "narcissist",
+  "temperament": "Captured noble",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "wolfkin-man/doctor": {
+  "id": "wolfkin-man/doctor",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "bishop cynic",
+  "temperament": "Resigned",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "wolfkin-man/alchemy": {
+  "id": "wolfkin-man/alchemy",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "golden himbo",
+  "temperament": "Docile",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "ring"
+  }
+ },
+ "wolfkin-woman/melee": {
+  "id": "wolfkin-woman/melee",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "yandere",
+  "temperament": "Obsessive",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "wolfkin-woman/ranged": {
+  "id": "wolfkin-woman/ranged",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "chuunibyou",
+  "temperament": "Dramatic",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "wolfkin-woman/magic": {
+  "id": "wolfkin-woman/magic",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "tough survivor",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "wolfkin-woman/spirit": {
+  "id": "wolfkin-woman/spirit",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "wolfkin-woman/nature": {
+  "id": "wolfkin-woman/nature",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "dandere",
+  "temperament": "Shy",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "wolfkin-woman/athletics": {
+  "id": "wolfkin-woman/athletics",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "gruff grump",
+  "temperament": "Resentful",
+  "rags_cut": "covered",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "wolfkin-woman/mining": {
+  "id": "wolfkin-woman/mining",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "wolfkin-woman/cooking": {
+  "id": "wolfkin-woman/cooking",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "delinquent",
+  "temperament": "Defiant",
+  "rags_cut": "covered",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+  ],
+  "collar": "none"
+ },
+ "wolfkin-woman/crafting": {
+  "id": "wolfkin-woman/crafting",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "holy saint",
+  "temperament": "Serene",
+  "rags_cut": "bare",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "wolfkin-woman/tailoring": {
+  "id": "wolfkin-woman/tailoring",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "wolfkin-woman/survival": {
+  "id": "wolfkin-woman/survival",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "wolfkin-woman/artistry": {
+  "id": "wolfkin-woman/artistry",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "ojou-sama",
+  "temperament": "Captured noble",
+  "rags_cut": "fitted",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "wolfkin-woman/negotiation": {
+  "id": "wolfkin-woman/negotiation",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "mysterious",
+  "temperament": "Cold",
+  "rags_cut": "fitted",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none"
+ },
+ "wolfkin-woman/leadership": {
+  "id": "wolfkin-woman/leadership",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "coward",
+  "temperament": "Fearful",
+  "rags_cut": "covered",
+  "moved_from": "Defiant",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "wolfkin-woman/intimidation": {
+  "id": "wolfkin-woman/intimidation",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "curvy",
+  "furry": "ears",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "bare",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "wolfkin-woman/lore": {
+  "id": "wolfkin-woman/lore",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "athletic",
+  "furry": "ears",
+  "archetype_family": "femme fatale",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "wolfkin-woman/smithing": {
+  "id": "wolfkin-woman/smithing",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "strict disciplinarian",
+  "temperament": "Earnest worker",
+  "rags_cut": "open",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "wolfkin-woman/roguery": {
+  "id": "wolfkin-woman/roguery",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "athletic",
+  "furry": "ears",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "wolfkin-woman/animal-handling": {
+  "id": "wolfkin-woman/animal-handling",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "airhead",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "wolfkin-woman/doctor": {
+  "id": "wolfkin-woman/doctor",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "voluptuous",
+  "furry": "ears",
+  "archetype_family": "lusty",
+  "temperament": "Charmer",
+  "rags_cut": "bare",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "wolfkin-woman/alchemy": {
+  "id": "wolfkin-woman/alchemy",
+  "race": "wolfkin",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   160,
+   176
+  ],
+  "body": "slender",
+  "furry": "ears",
+  "archetype_family": "sadist",
+  "temperament": "Menacing",
+  "rags_cut": "fitted",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "orc-man/melee": {
+  "id": "orc-man/melee",
+  "race": "orc",
+  "gender": "man",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "mature",
+  "furry": "none",
+  "archetype_family": "hot-blooded hero",
+  "temperament": "Defiant",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "orc-man/ranged": {
+  "id": "orc-man/ranged",
+  "race": "orc",
+  "gender": "man",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": "none"
+ },
+ "orc-man/magic": {
+  "id": "orc-man/magic",
+  "race": "orc",
+  "gender": "man",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "sly rogue",
+  "temperament": "Schemer",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "orc-man/spirit": {
+  "id": "orc-man/spirit",
+  "race": "orc",
+  "gender": "man",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "wild barbarian",
+  "temperament": "Menacing",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": "none"
+ },
+ "orc-man/nature": {
+  "id": "orc-man/nature",
+  "race": "orc",
+  "gender": "man",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "loyal retainer",
+  "temperament": "Devoted",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "orc-man/athletics": {
+  "id": "orc-man/athletics",
+  "race": "orc",
+  "gender": "man",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "innocent sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "orc-man/mining": {
+  "id": "orc-man/mining",
+  "race": "orc",
+  "gender": "man",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "cool guy",
+  "temperament": "Unruffled",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "orc-man/cooking": {
+  "id": "orc-man/cooking",
+  "race": "orc",
+  "gender": "man",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "golden himbo",
+  "temperament": "Docile",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "orc-man/crafting": {
+  "id": "orc-man/crafting",
+  "race": "orc",
+  "gender": "man",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "showman",
+  "temperament": "Dramatic",
+  "rags_cut": "open",
+  "bulge": "large",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "orc-man/tailoring": {
+  "id": "orc-man/tailoring",
+  "race": "orc",
+  "gender": "man",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "aloof prince",
+  "temperament": "Captured noble",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "orc-man/survival": {
+  "id": "orc-man/survival",
+  "race": "orc",
+  "gender": "man",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "jaded cynic",
+  "temperament": "Resigned",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "orc-man/artistry": {
+  "id": "orc-man/artistry",
+  "race": "orc",
+  "gender": "man",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "gentleman",
+  "temperament": "Captured noble",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  }
+ },
+ "orc-man/negotiation": {
+  "id": "orc-man/negotiation",
+  "race": "orc",
+  "gender": "man",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "zealot",
+  "temperament": "Serene",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "orc-man/leadership": {
+  "id": "orc-man/leadership",
+  "race": "orc",
+  "gender": "man",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "bad boy",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "orc-man/intimidation": {
+  "id": "orc-man/intimidation",
+  "race": "orc",
+  "gender": "man",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "bishop cynic",
+  "temperament": "Resigned",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "orc-man/lore": {
+  "id": "orc-man/lore",
+  "race": "orc",
+  "gender": "man",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "bear",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "orc-man/smithing": {
+  "id": "orc-man/smithing",
+  "race": "orc",
+  "gender": "man",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "daddy",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "orc-man/roguery": {
+  "id": "orc-man/roguery",
+  "race": "orc",
+  "gender": "man",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "orc-man/animal-handling": {
+  "id": "orc-man/animal-handling",
+  "race": "orc",
+  "gender": "man",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "narcissist",
+  "temperament": "Captured noble",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "orc-man/doctor": {
+  "id": "orc-man/doctor",
+  "race": "orc",
+  "gender": "man",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "orc-man/alchemy": {
+  "id": "orc-man/alchemy",
+  "race": "orc",
+  "gender": "man",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   181,
+   199
+  ],
+  "body": "bear",
+  "furry": "none",
+  "archetype_family": "earnest rookie",
+  "temperament": "Earnest worker",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "orc-woman/melee": {
+  "id": "orc-woman/melee",
+  "race": "orc",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "tsundere",
+  "temperament": "Defiant",
+  "rags_cut": "bare",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "orc-woman/ranged": {
+  "id": "orc-woman/ranged",
+  "race": "orc",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "masochist",
+  "temperament": "Masochistic",
+  "rags_cut": "covered",
+  "moved_from": "Cheerful survivor",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "persona_word": "hardy toiler"
+ },
+ "orc-woman/magic": {
+  "id": "orc-woman/magic",
+  "race": "orc",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "covered",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "orc-woman/spirit": {
+  "id": "orc-woman/spirit",
+  "race": "orc",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "gyaru",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "orc-woman/nature": {
+  "id": "orc-woman/nature",
+  "race": "orc",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "fitted",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "orc-woman/athletics": {
+  "id": "orc-woman/athletics",
+  "race": "orc",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "strict disciplinarian",
+  "temperament": "Earnest worker",
+  "rags_cut": "open",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "orc-woman/mining": {
+  "id": "orc-woman/mining",
+  "race": "orc",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "airhead",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "orc-woman/cooking": {
+  "id": "orc-woman/cooking",
+  "race": "orc",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "bare",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "orc-woman/crafting": {
+  "id": "orc-woman/crafting",
+  "race": "orc",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "ojou-sama",
+  "temperament": "Captured noble",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "orc-woman/tailoring": {
+  "id": "orc-woman/tailoring",
+  "race": "orc",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "orc-woman/survival": {
+  "id": "orc-woman/survival",
+  "race": "orc",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "yandere",
+  "temperament": "Obsessive",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "orc-woman/artistry": {
+  "id": "orc-woman/artistry",
+  "race": "orc",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "hot-blooded",
+  "temperament": "Defiant",
+  "rags_cut": "covered",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+  ],
+  "collar": "none"
+ },
+ "orc-woman/negotiation": {
+  "id": "orc-woman/negotiation",
+  "race": "orc",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "thick",
+  "furry": "none",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "open",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "orc-woman/leadership": {
+  "id": "orc-woman/leadership",
+  "race": "orc",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "sadist",
+  "temperament": "Menacing",
+  "rags_cut": "fitted",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "orc-woman/intimidation": {
+  "id": "orc-woman/intimidation",
+  "race": "orc",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "schemer",
+  "temperament": "Schemer",
+  "rags_cut": "open",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "orc-woman/lore": {
+  "id": "orc-woman/lore",
+  "race": "orc",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "earnest hard worker",
+  "temperament": "Earnest worker",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "orc-woman/smithing": {
+  "id": "orc-woman/smithing",
+  "race": "orc",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "tomboy",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "orc-woman/roguery": {
+  "id": "orc-woman/roguery",
+  "race": "orc",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "delinquent",
+  "temperament": "Defiant",
+  "rags_cut": "bare",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "orc-woman/animal-handling": {
+  "id": "orc-woman/animal-handling",
+  "race": "orc",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "orc-woman/doctor": {
+  "id": "orc-woman/doctor",
+  "race": "orc",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "open",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "orc-woman/alchemy": {
+  "id": "orc-woman/alchemy",
+  "race": "orc",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "gruff grump",
+  "temperament": "Resentful",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-man/melee": {
+  "id": "dragonkin-man/melee",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "hunk",
+  "furry": "scales",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-man/ranged": {
+  "id": "dragonkin-man/ranged",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bara",
+  "furry": "scales",
+  "archetype_family": "lecher",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-man/magic": {
+  "id": "dragonkin-man/magic",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bear",
+  "furry": "scales",
+  "archetype_family": "innocent sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "dragonkin-man/spirit": {
+  "id": "dragonkin-man/spirit",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bara",
+  "furry": "scales",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "dragonkin-man/nature": {
+  "id": "dragonkin-man/nature",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "hunk",
+  "furry": "scales",
+  "archetype_family": "hot-blooded hero",
+  "temperament": "Defiant",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "dragonkin-man/athletics": {
+  "id": "dragonkin-man/athletics",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bear",
+  "furry": "scales",
+  "archetype_family": "narcissist",
+  "temperament": "Captured noble",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "dragonkin-man/mining": {
+  "id": "dragonkin-man/mining",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bara",
+  "furry": "scales",
+  "archetype_family": "daddy",
+  "temperament": "Enduring",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "dragonkin-man/cooking": {
+  "id": "dragonkin-man/cooking",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bara",
+  "furry": "scales",
+  "archetype_family": "golden himbo",
+  "temperament": "Docile",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-man/crafting": {
+  "id": "dragonkin-man/crafting",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "hunk",
+  "furry": "scales",
+  "archetype_family": "smiling schemer",
+  "temperament": "Schemer",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  }
+ },
+ "dragonkin-man/tailoring": {
+  "id": "dragonkin-man/tailoring",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "musclegut",
+  "furry": "scales",
+  "archetype_family": "nervous wreck",
+  "temperament": "Fearful",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "moved_from": "Defiant",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-man/survival": {
+  "id": "dragonkin-man/survival",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bara",
+  "furry": "scales",
+  "archetype_family": "loyal retainer",
+  "temperament": "Devoted",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-man/artistry": {
+  "id": "dragonkin-man/artistry",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "hunk",
+  "furry": "scales",
+  "archetype_family": "showman",
+  "temperament": "Dramatic",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  }
+ },
+ "dragonkin-man/negotiation": {
+  "id": "dragonkin-man/negotiation",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "hunk",
+  "furry": "scales",
+  "archetype_family": "jaded cynic",
+  "temperament": "Resigned",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-man/leadership": {
+  "id": "dragonkin-man/leadership",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "musclegut",
+  "furry": "scales",
+  "archetype_family": "tsundere",
+  "temperament": "Defiant",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-man/intimidation": {
+  "id": "dragonkin-man/intimidation",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "hunk",
+  "furry": "scales",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "dragonkin-man/lore": {
+  "id": "dragonkin-man/lore",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "hunk",
+  "furry": "scales",
+  "archetype_family": "nice guy",
+  "temperament": "Devoted",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "ring"
+  }
+ },
+ "dragonkin-man/smithing": {
+  "id": "dragonkin-man/smithing",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bara",
+  "furry": "scales",
+  "archetype_family": "heartless sellsword",
+  "temperament": "Resigned",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "dragonkin-man/roguery": {
+  "id": "dragonkin-man/roguery",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "musclegut",
+  "furry": "scales",
+  "archetype_family": "sadistic villain",
+  "temperament": "Menacing",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "dragonkin-man/animal-handling": {
+  "id": "dragonkin-man/animal-handling",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "hunk",
+  "furry": "scales",
+  "archetype_family": "aloof prince",
+  "temperament": "Captured noble",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "dragonkin-man/doctor": {
+  "id": "dragonkin-man/doctor",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bara",
+  "furry": "scales",
+  "archetype_family": "blunt",
+  "temperament": "Resentful",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "moved_from": "Cheerful survivor",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "broken",
+   "front": "plain"
+  }
+ },
+ "dragonkin-man/alchemy": {
+  "id": "dragonkin-man/alchemy",
+  "race": "dragonkin",
+  "gender": "man",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   180,
+   199
+  ],
+  "body": "bara",
+  "furry": "scales",
+  "archetype_family": "cool guy",
+  "temperament": "Unruffled",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-woman/melee": {
+  "id": "dragonkin-woman/melee",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "horns",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "dragonkin-woman/ranged": {
+  "id": "dragonkin-woman/ranged",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "curvy",
+  "furry": "horns",
+  "archetype_family": "tsundere",
+  "temperament": "Defiant",
+  "rags_cut": "bare",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "broken",
+   "front": "plain"
+  }
+ },
+ "dragonkin-woman/magic": {
+  "id": "dragonkin-woman/magic",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "athletic",
+  "furry": "horns",
+  "archetype_family": "sadist",
+  "temperament": "Menacing",
+  "rags_cut": "fitted",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "broken",
+   "front": "plain"
+  }
+ },
+ "dragonkin-woman/spirit": {
+  "id": "dragonkin-woman/spirit",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "slender",
+  "furry": "horns",
+  "archetype_family": "lazy / laid-back",
+  "temperament": "Unruffled",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-woman/nature": {
+  "id": "dragonkin-woman/nature",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "horns",
+  "archetype_family": "chuunibyou",
+  "temperament": "Dramatic",
+  "rags_cut": "covered",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy wooden block locked round one ankle"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "dragonkin-woman/athletics": {
+  "id": "dragonkin-woman/athletics",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "curvy",
+  "furry": "horns",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-woman/mining": {
+  "id": "dragonkin-woman/mining",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "horns",
+  "archetype_family": "sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "covered",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "dragonkin-woman/cooking": {
+  "id": "dragonkin-woman/cooking",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "horns",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-woman/crafting": {
+  "id": "dragonkin-woman/crafting",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "curvy",
+  "furry": "horns",
+  "archetype_family": "mysterious",
+  "temperament": "Cold",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  }
+ },
+ "dragonkin-woman/tailoring": {
+  "id": "dragonkin-woman/tailoring",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "curvy",
+  "furry": "horns",
+  "archetype_family": "tough survivor",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "dragonkin-woman/survival": {
+  "id": "dragonkin-woman/survival",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "slender",
+  "furry": "horns",
+  "archetype_family": "femme fatale",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-woman/artistry": {
+  "id": "dragonkin-woman/artistry",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "horns",
+  "archetype_family": "tomboy",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-woman/negotiation": {
+  "id": "dragonkin-woman/negotiation",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "curvy",
+  "furry": "horns",
+  "archetype_family": "strict disciplinarian",
+  "temperament": "Earnest worker",
+  "rags_cut": "bare",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "dragonkin-woman/leadership": {
+  "id": "dragonkin-woman/leadership",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "slender",
+  "furry": "horns",
+  "archetype_family": "ojou-sama",
+  "temperament": "Captured noble",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "dragonkin-woman/intimidation": {
+  "id": "dragonkin-woman/intimidation",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "curvy",
+  "furry": "horns",
+  "archetype_family": "gyaru",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-woman/lore": {
+  "id": "dragonkin-woman/lore",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "athletic",
+  "furry": "horns",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "bare",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-woman/smithing": {
+  "id": "dragonkin-woman/smithing",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "slender",
+  "furry": "horns",
+  "archetype_family": "trickster",
+  "temperament": "Schemer",
+  "rags_cut": "covered",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  }
+ },
+ "dragonkin-woman/roguery": {
+  "id": "dragonkin-woman/roguery",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "horns",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "open",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-woman/animal-handling": {
+  "id": "dragonkin-woman/animal-handling",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "curvy",
+  "furry": "horns",
+  "archetype_family": "yandere",
+  "temperament": "Obsessive",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none"
+ },
+ "dragonkin-woman/doctor": {
+  "id": "dragonkin-woman/doctor",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "curvy",
+  "furry": "horns",
+  "archetype_family": "obsessive",
+  "temperament": "Obsessive",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none"
+ },
+ "dragonkin-woman/alchemy": {
+  "id": "dragonkin-woman/alchemy",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "slender",
+  "furry": "horns",
+  "archetype_family": "inudere",
+  "temperament": "Masochistic",
+  "rags_cut": "covered",
+  "moved_from": "Defiant",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "persona_word": "hardy toiler"
+ }
+}

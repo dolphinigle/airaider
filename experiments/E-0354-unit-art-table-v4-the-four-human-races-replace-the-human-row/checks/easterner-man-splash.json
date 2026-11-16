@@ -226,5 +226,47 @@
     "kind": "look",
     "reason": "Skin drawn tan-brown (face measured about RGB 180,125,92, against about 246,180,139 on the fair holy row) where the spec asks 'fair, weathered'; with the heavy goatee and high nose bridge the face reads more Mongol or Central Asian than Korean (portrait at 2x). The Joseon helmet and studded coat keep it East Asian, so not a race redo.",
     "note": "Otherwise matches: topknot under an iron helmet with red plume, short black beard, quilted navy studded admiral's coat with fur trim and red-lined cape, wide red belt, brass compass at the belt, dark trousers, black boots, sipping from a blue-and-white teacup, baton (drawn as a spyglass-like rod) and a brass dragon-prowed turtle-ship figure in the other arm. Fourth face unchanged gaze with a sweat drop, per spec. No bulge (none row)."
+  },
+  "easterner-man/intimidation": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Bulge present: a smooth rounded fullness under the fly of the black trousers, visible at full size, no outline (2x crop); the trousers are loose-cut rather than fitted. Japanese yakuza face, tan, slicked-back black hair, thin moustache, koi-and-wave tattoo over chest and arms, spiked iron collar, iron bracers, gold ring, white belly band, black sandals, jitte across the body, two dice tumbling from the other hand. The nose scar is not visible; the jitte is held across rather than tapping the palm. Fourth face sneer with a sprung lock and sweat drop, per spec."
+  },
+  "easterner-man/lore": {
+    "verdict": "optional",
+    "kind": "look",
+    "reason": "The face reads weakly Korean: grey-green double-lidded eyes, a high nose bridge and heavy brow in the splash and all portraits (2x crop) give a European-looking face; the Joseon official's robe, rank badge and winged cap keep the merc East Asian overall, so not a race redo, but the designer may want the face redrawn.",
+    "note": "Otherwise matches: topknot under a black winged official's cap, short beard, fitted deep-green official's robe with a crane-and-sun rank badge and gold scale trim, black boots, jade ring, hand on hip, bronze armillary sphere held up on one palm with rings round a glowing eclipse. A belt pendant carries pseudo-glyphs (not legible, 4x crop). Fourth face outraged scoff with a raised brow, per spec. No bulge (none row)."
+  },
+  "easterner-man/smithing": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Japanese face, light tan, white cloth cap over a topknot, sweat-sheened bare chest with burn scars, white smith's robe open and tied at the waist (on the shoulders rather than pulled off both), white hakama, straw sandals, kneeling in seiza with the forge hammer across his thighs and the tongs upright holding a glowing katana blade. Fourth face spark on the nose, one eye twitching, per spec. No bulge (none row)."
+  },
+  "easterner-man/roguery": {
+    "verdict": "redo",
+    "kind": "bulge",
+    "reason": "bulge large: the 'fitted' acrobat's suit is drawn loose and baggy, and in the side-on stride the crotch is a flat fold of cloth under the jacket hem with no rounded fullness (2x crop).",
+    "note": "Otherwise good: Korean face, fair, tousled black hair, plum blossom behind the ear, black hat with a long white streamer flying, midnight-blue suit, plum sash with tails, soft black shoes, curved knife in reverse grip at the hip, sack of stolen silver bouncing on his back with coins spilling, cocky grin, mid-stride. Fourth face nervous toothy grin with a sweat drop, per spec. On the redraw: a skin-fitted suit and a three-quarter stance so the front shows."
+  },
+  "easterner-man/animal-handling": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Chinese face, light tan sun-browned, thin black beard, fish scale on the cheek, conical straw hat, bare chest and round belly, straw rain-skirt over dark short trousers (the skirt parts at the front over the trousers, nothing exposed; crotch flat, no bulge, none row), red ankle string, bare feet, bamboo pole upright, black cormorant spreading its wings on his raised forearm, fish basket and gourd. Fourth face brows up, puff of breath, per spec."
+  },
+  "easterner-man/doctor": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Chinese face, fair, long hair (drawn dark brown) tied low with a silver needle through the tie, heavy-lidded flirty eyes, high-collared jade silk jacket with gold arabesques and frog buttons, gold-fringed sash with jade pendant, black trousers (flat, no bulge, none row), embroidered slippers, needle roll unfurled down from one hand like a scroll, smoking herb cone on top, a needle twirled by his lips. Fourth face wobbly blush with wide eyes, per spec."
+  },
+  "easterner-man/alchemy": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Chinese face, light tan with soot, messy topknot, goatee, singed brows, quilted crimson artillery coat with brass toggles (drawn short-sleeved), bandolier of paper powder tubes, black trousers (loose; no bulge, none row), black boots, jumping back with both feet off the ground, a powder charge tossed and bursting into sparks, smoking mortar bowl hugged under the other arm. The tubes carry small stamped emblem marks (illegible, 3x crop). Fourth face dot eyes, smoke puff off the brow, per spec."
   }
 }

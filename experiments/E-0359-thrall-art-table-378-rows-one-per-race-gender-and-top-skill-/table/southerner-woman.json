@@ -1,0 +1,1027 @@
+[
+ {
+  "id": "southerner-woman/melee",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "sadist",
+  "temperament": "Menacing",
+  "rags_cut": "open",
+  "heritage": "beach",
+  "skin": "brown",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": "none",
+  "name": "Island arena duellist thrall",
+  "before": "fought shark-tooth duels in island arenas and left her rivals limping for the crowd",
+  "personality": "silky, patient, cruel; enjoys other people's fear",
+  "expression": "a calm, chilling smile",
+  "look": "a Polynesian islander face: long straight black hair to the hips, warm brown skin, cold narrow dark eyes, sharp high cheekbones, a broad soft nose, a thin calm mouth, a mature face",
+  "body_note": "lean warm-brown arms, shoulders and cleavage",
+  "rags": "a sleeveless faded sand linen tunic with a deep low neckline, belted with a knotted cloth, frayed at the knee, bare feet",
+  "restraints": "iron fetters at both ankles joined by a short chain, and a heavy iron chain round her waist, hanging loose at one hip",
+  "keepsake": "a black pearl on a cord at one ear",
+  "job_piece": "a padded training-dummy arm held under one arm",
+  "colors": [
+   [
+    "sand",
+    "#cdb995"
+   ],
+   [
+    "faded grey",
+    "#9a958c"
+   ],
+   [
+    "black pearl",
+    "#2f2f3a"
+   ]
+  ],
+  "height_cm": 170
+ },
+ {
+  "id": "southerner-woman/ranged",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "yandere",
+  "temperament": "Obsessive",
+  "rags_cut": "bare",
+  "heritage": "desert",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Desert dune-archer thrall",
+  "before": "shot sand-grouse for a caravan leader she followed across three deserts",
+  "personality": "sweet, devoted, possessive; watches one person far too closely",
+  "expression": "a sweet smile with intense, fixed eyes",
+  "look": "a desert face: long thick wavy black hair worn loose, warm brown skin, kohl-lined dark eyes that never blink, high arched brows, a fine aquiline nose, full lips, a mature face",
+  "body_note": "full warm-brown bust, bare midriff, hips and legs",
+  "rags": "a short wrap top of faded oatmeal cloth tied under the bust, a short frayed dun skirt to mid-thigh, bare feet",
+  "restraints": "none",
+  "keepsake": "a strand of someone's hair braided with blue thread round her wrist",
+  "job_piece": "a bundle of arrow shafts to fletch",
+  "colors": [
+   [
+    "oatmeal",
+    "#cfbf9c"
+   ],
+   [
+    "dun",
+    "#957f5d"
+   ],
+   [
+    "blue thread",
+    "#3d64b8"
+   ]
+  ],
+  "height_cm": 166
+ },
+ {
+  "id": "southerner-woman/magic",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "holy saint",
+  "temperament": "Serene",
+  "rags_cut": "open",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Mediterranean weather-witch thrall",
+  "before": "calmed squalls for the fishing boats of a quiet cape with a little weather magic",
+  "personality": "calm, gentle, unhurried; at peace even here",
+  "expression": "a calm, peaceful half-smile",
+  "look": "a Mediterranean face: thick black waves loose to the waist, warm olive skin, calm half-lidded dark-brown eyes, thick soft brows, a strong straight nose, full lips, a mature face",
+  "body_note": "warm olive shoulders and deep cleavage",
+  "rags": "a low-necked sleeveless dress of faded bone linen to the ankle, belted loosely with a sash, bare feet",
+  "restraints": "none",
+  "keepsake": "a sea-green glass bead in her hair",
+  "job_piece": "a cracked focus crystal held in one hand",
+  "colors": [
+   [
+    "bone linen",
+    "#ded6c4"
+   ],
+   [
+    "dun sash",
+    "#9b8a6c"
+   ],
+   [
+    "sea green",
+    "#3e9b8a"
+   ]
+  ],
+  "height_cm": 168
+ },
+ {
+  "id": "southerner-woman/spirit",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "obsessive",
+  "temperament": "Obsessive",
+  "rags_cut": "covered",
+  "heritage": "indian",
+  "skin": "tanned",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Indian-style spirit-doll maker thrall",
+  "before": "sewed little cloth spirit dolls for a lonely village and kept one of every customer",
+  "personality": "soft-voiced, fixated, clingy",
+  "expression": "a sweet smile with intense, fixed eyes that never look away",
+  "look": "an Indian-style face: long straight black hair in a heavy braid, tanned skin, intent kohl-lined dark eyes, thick arched brows, a fine high nose, a long jaw, sharp cheekbones, a mature face",
+  "body_note": "tanned slender arms and collarbones",
+  "rags": "a long ankle-length dress of faded ash cotton with long sleeves, belted with a frayed sash, bare feet",
+  "restraints": "none",
+  "keepsake": "a faded rose-pink ribbon tied round her braid",
+  "job_piece": "a carved wooden spirit charm on a cord in one hand",
+  "colors": [
+   [
+    "ash",
+    "#a9a59c"
+   ],
+   [
+    "grey-brown",
+    "#857868"
+   ],
+   [
+    "rose pink",
+    "#d0708a"
+   ]
+  ],
+  "height_cm": 165
+ },
+ {
+  "id": "southerner-woman/nature",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "open",
+  "heritage": "tribal",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Tribal gourd-grower thrall",
+  "before": "grew gourds and yams for her clan and settled their quarrels with one look",
+  "personality": "unflappable, wry, big-sister easy",
+  "expression": "a calm, amused half-smile",
+  "look": "a tribal face: black hair in a high crown of braids, warm brown skin, calm amused dark eyes, sharp high cheekbones, a broad straight nose, a full wry mouth, a mature face",
+  "body_note": "long warm-brown arms, shoulders and cleavage",
+  "rags": "a sleeveless wrap of faded clay-brown cloth crossed low over the bust and belted at the waist, a knee-length skirt of the same cloth, bare feet",
+  "restraints": "none",
+  "keepsake": "a string of white cowrie shells round one ankle",
+  "job_piece": "a woven basket of yams on one hip",
+  "colors": [
+   [
+    "clay brown",
+    "#94735a"
+   ],
+   [
+    "oatmeal",
+    "#cbb998"
+   ],
+   [
+    "cowrie white",
+    "#efe9da"
+   ]
+  ],
+  "height_cm": 172
+ },
+ {
+  "id": "southerner-woman/athletics",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "heritage": "indian",
+  "skin": "tanned",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Indian-style tightrope-walker thrall",
+  "before": "walked the high rope and tumbled at village fairs from one end of the plains to the other",
+  "personality": "bouncy, sunny, never tired",
+  "expression": "a big, bright grin",
+  "look": "an Indian-style face: long black hair in a high swinging ponytail, tanned skin, bright laughing dark eyes, straight thick brows, a straight nose, a wide grin, a mature face",
+  "body_note": "toned tanned arms, midriff and legs",
+  "rags": "a snug wrapped top of faded ash cotton bound round the bust, snug knee-length dun trousers wrapped at the calves, a knotted cloth belt, bare feet",
+  "restraints": "none",
+  "keepsake": "a peacock-blue scarf tied at her hip",
+  "job_piece": "a big clay water jar carried on one hip",
+  "colors": [
+   [
+    "ash",
+    "#aaa59a"
+   ],
+   [
+    "dun",
+    "#988463"
+   ],
+   [
+    "peacock blue",
+    "#1f6f8b"
+   ]
+  ],
+  "height_cm": 171
+ },
+ {
+  "id": "southerner-woman/mining",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "bare",
+  "heritage": "desert",
+  "skin": "brown",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Desert turquoise-miner thrall",
+  "before": "worked a family turquoise seam in the desert hills and outlasted three claim-jumpers",
+  "personality": "easygoing, dry, unshakeable",
+  "expression": "a lazy, amused half-smile, one brow raised",
+  "look": "a desert face: a heavy black bob trimmed at the jaw, warm brown skin dusted with rock dust, lazy heavy-lidded dark eyes, high arched brows, a hooked aquiline nose, a mature face",
+  "body_note": "warm brown bare midriff, arms and thighs, dusty",
+  "rags": "a short dust-grey wrap top tied at the back, short frayed sandy shorts, a knotted cloth belt, bare dusty feet",
+  "restraints": "plain rough iron manacles on both wrists, dark and worn, not joined",
+  "keepsake": "a single turquoise stone on a cord in one ear",
+  "job_piece": "a short pick in one hand",
+  "colors": [
+   [
+    "dust grey",
+    "#a19c93"
+   ],
+   [
+    "sandy",
+    "#c7ae86"
+   ],
+   [
+    "turquoise",
+    "#3fb5a8"
+   ]
+  ],
+  "height_cm": 167
+ },
+ {
+  "id": "southerner-woman/cooking",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "mysterious",
+  "temperament": "Cold",
+  "rags_cut": "fitted",
+  "heritage": "tribal",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Tribal smokehouse cook thrall",
+  "before": "smoked fish and meat for her river clan and spoke to no one while she worked",
+  "personality": "cool, silent, unreadable",
+  "expression": "a cool, blank, unreadable face",
+  "look": "a tribal face: long black hair in many fine braids tied back, warm brown skin, cool narrow dark eyes, sharp high cheekbones, a broad straight nose, a still, closed mouth, a mature face",
+  "body_note": "warm brown arms and full shoulders",
+  "rags": "a smoke-grey cloth wrapped snug round the bust and waist and knotted at the side, snug knee-length breeches, a scorched cloth strip tied at the hip, bare feet",
+  "restraints": "none",
+  "keepsake": "a small indigo cloth tied round one braid",
+  "job_piece": "a wooden ladle",
+  "colors": [
+   [
+    "smoke grey",
+    "#85827c"
+   ],
+   [
+    "bone",
+    "#d3c9b5"
+   ],
+   [
+    "indigo",
+    "#3c4a8a"
+   ]
+  ],
+  "height_cm": 170
+ },
+ {
+  "id": "southerner-woman/crafting",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Tribal pot-maker thrall",
+  "before": "shaped and fired clay pots for the river markets and teased every buyer into paying double",
+  "personality": "teasing, playful, warm",
+  "expression": "a warm, knowing wink",
+  "look": "a tribal face: thick black hair shaved at one side, the rest falling in long twists, tanned skin, teasing dark eyes, high sharp cheekbones, a broad nose, a smirking full mouth, a mature face",
+  "body_note": "tanned arms, hips and thighs smudged with clay",
+  "rags": "a clay-stained oatmeal cloth wrapped snug round her bust and hips, a short wrapped skirt knotted at one hip, bare feet",
+  "restraints": "none",
+  "keepsake": "a copper wire armband",
+  "job_piece": "a half-shaped clay pot held against one hip",
+  "colors": [
+   [
+    "oatmeal",
+    "#c9b896"
+   ],
+   [
+    "clay tan",
+    "#a98665"
+   ],
+   [
+    "copper",
+    "#b5703c"
+   ]
+  ],
+  "height_cm": 169
+ },
+ {
+  "id": "southerner-woman/tailoring",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "gyaru",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "open",
+  "heritage": "desert",
+  "skin": "brown",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "Desert bazaar-embroiderer thrall",
+  "before": "embroidered dancers' costumes in a desert bazaar and gossiped with every customer",
+  "personality": "chatty, bubbly, unsinkable",
+  "expression": "a big, bright grin, caught mid-word",
+  "look": "a desert face: long sleek black hair with sun-bleached honey streaks, warm brown skin, bright kohl-winged dark eyes, arched brows, a fine aquiline nose, a wide laughing mouth, a mature face",
+  "body_note": "warm brown shoulders and cleavage",
+  "rags": "a sleeveless bone linen tunic with a low wide neckline, belted with a knotted sash, falling to the knee, bare feet",
+  "restraints": "a single plain iron cuff at one ankle, dark and worn",
+  "keepsake": "a magenta silk tassel tied in her hair",
+  "job_piece": "a folded cloth with a needle and thread stuck in it",
+  "colors": [
+   [
+    "bone linen",
+    "#dad0bc"
+   ],
+   [
+    "dun sash",
+    "#8f7e62"
+   ],
+   [
+    "magenta",
+    "#b83a7a"
+   ]
+  ],
+  "height_cm": 165
+ },
+ {
+  "id": "southerner-woman/survival",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "heritage": "beach",
+  "skin": "fair",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Island reef-castaway thrall",
+  "before": "lived alone on a reef island for years, fishing and foraging, and charmed the crew that found her",
+  "personality": "flirty, sly, sunny",
+  "expression": "a warm, knowing wink, the chin tilted",
+  "look": "a Polynesian islander face: long sun-streaked wavy brown-black hair, fair sun-freckled skin, teasing dark eyes, a broad soft nose, full lips, wide cheekbones, a mature face",
+  "body_note": "fair sun-freckled arms and shoulders",
+  "rags": "a long sleeveless salt-faded sand dress to the ankle, patched at the hem, belted with a strip of cloth, bare feet",
+  "restraints": "rough rawhide cuffs at both wrists tied together with cord, and a broad flat iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a pink shell comb in her hair",
+  "job_piece": "a net bag of shellfish in one hand",
+  "colors": [
+   [
+    "sand",
+    "#d1bf9a"
+   ],
+   [
+    "salt grey",
+    "#b0aca3"
+   ],
+   [
+    "shell pink",
+    "#e8a3a0"
+   ]
+  ],
+  "height_cm": 168
+ },
+ {
+  "id": "southerner-woman/artistry",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "bare",
+  "heritage": "indian",
+  "skin": "brown",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Indian-style court-dancer thrall",
+  "before": "danced for a prince's court with a face that never once smiled",
+  "personality": "cool, aloof, precise",
+  "expression": "a cool, blank, unreadable face",
+  "look": "an Indian-style face: long black hair in a thick braid down her back, warm brown skin, cool long-lashed dark eyes, thick straight brows, a fine high nose, a still full mouth, a mature face",
+  "body_note": "warm brown bare midriff, arms and hips",
+  "rags": "a short ash-grey wrap top tied under the bust, a short frayed oatmeal skirt to mid-thigh, bare feet",
+  "restraints": "rough rawhide cuffs at both wrists tied together with cord, and a thin hammered iron collar with a small iron ring at its front, hanging loose and low on her collarbones with clear space at her throat",
+  "keepsake": "a thin silver anklet",
+  "job_piece": "a pair of wooden clappers in one hand",
+  "colors": [
+   [
+    "ash grey",
+    "#a29e95"
+   ],
+   [
+    "oatmeal",
+    "#cbb995"
+   ],
+   [
+    "silver",
+    "#c4c7cc"
+   ]
+  ],
+  "height_cm": 166
+ },
+ {
+  "id": "southerner-woman/negotiation",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "tomboy",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": "none",
+  "name": "Mediterranean fish-market haggler thrall",
+  "before": "bought whole catches off the boats and shouted down every merchant on the quay",
+  "personality": "brash, stubborn, furious at her chains",
+  "expression": "an angry, defiant glare, the teeth bared",
+  "look": "a Mediterranean face: short choppy black curls pushed off the brow, warm olive skin, fierce hazel eyes, heavy arched brows, a slightly crooked nose, a wide hard mouth, a mature face",
+  "body_note": "warm olive arms and full shoulders",
+  "rags": "a faded bone linen shirt with the sleeves rolled, knotted snug under the bust, snug grey breeches to the knee, bare feet",
+  "restraints": "iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "keepsake": "a bright coral-red bead bracelet",
+  "job_piece": "a wooden tally board and a stick of chalk",
+  "colors": [
+   [
+    "bone",
+    "#d8cfbd"
+   ],
+   [
+    "grey",
+    "#8e8b85"
+   ],
+   [
+    "coral red",
+    "#d9573f"
+   ]
+  ],
+  "height_cm": 172
+ },
+ {
+  "id": "southerner-woman/leadership",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "schemer",
+  "temperament": "Schemer",
+  "rags_cut": "open",
+  "heritage": "desert",
+  "skin": "brown",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Desert caravan-leader thrall",
+  "before": "ran her late husband's caravan and its smuggling routes behind his name",
+  "personality": "cool, calculating, patient; three plans deep",
+  "expression": "a sly, knowing smirk",
+  "look": "a desert face: long black hair in one sleek braid over the shoulder, warm brown skin, narrowed kohl-lined amber eyes, sharp arched brows, a hooked aquiline nose, a thin smile, a woman in her thirties",
+  "body_note": "warm brown shoulders and a low-necked bust",
+  "rags": "a sleeveless dun tunic open in a deep V to the sternum, belted with a sash, knee-length, bare feet",
+  "restraints": "iron manacles on both wrists joined by a short iron chain",
+  "keepsake": "a heavy carnelian ring on one finger",
+  "job_piece": "a closed ledger and a reed pen",
+  "colors": [
+   [
+    "dun",
+    "#98845f"
+   ],
+   [
+    "grey sash",
+    "#8a857b"
+   ],
+   [
+    "carnelian",
+    "#b8492e"
+   ]
+  ],
+  "height_cm": 170
+ },
+ {
+  "id": "southerner-woman/intimidation",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "femme fatale",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "heritage": "beach",
+  "skin": "fair",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Island tavern-bouncer thrall",
+  "before": "kept the peace in a harbour tavern with a smile and a cudgel",
+  "personality": "smooth, flirtatious, dangerous to cross",
+  "expression": "a warm, knowing wink, the lips curled",
+  "look": "a Polynesian islander face: thick black hair in a high bun, fair sun-kissed skin, heavy-lidded teasing dark eyes, a broad soft nose, full lips, a strong jaw, a mature face",
+  "body_note": "fair sun-kissed shoulders and strong arms",
+  "rags": "a long faded oatmeal dress with the long sleeves pushed up, cinched snug at the waist with a cloth belt, bare feet",
+  "restraints": "none",
+  "keepsake": "a mother-of-pearl hair stick in her bun",
+  "job_piece": "a big wooden tray of mugs balanced on one hand",
+  "colors": [
+   [
+    "oatmeal",
+    "#cbbb99"
+   ],
+   [
+    "dun belt",
+    "#8c7a5d"
+   ],
+   [
+    "pearl",
+    "#e6e1d6"
+   ]
+  ],
+  "height_cm": 174
+ },
+ {
+  "id": "southerner-woman/lore",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "fitted",
+  "heritage": "beach",
+  "skin": "tanned",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Island tide-chart keeper thrall",
+  "before": "kept the tide tables and star charts for her island's fleet",
+  "personality": "gentle, soft-spoken, willing",
+  "expression": "a soft, eager-to-please smile",
+  "look": "a Polynesian islander face: long thick wavy black hair loose over one shoulder, sun-tanned skin, soft dark eyes, a broad soft nose, wide cheekbones, a full gentle mouth, a mature face",
+  "body_note": "sun-tanned full shoulders and arms",
+  "rags": "a faded bone cloth wrapped snug round her bust and waist and tied at the side, a snug knee-length wrapped skirt, bare feet",
+  "restraints": "her wrists bound in front with rope, and a rough rawhide collar, stitched and tied with cord, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a deep-blue glass float on a cord",
+  "job_piece": "a roll of bark charts held in her bound hands",
+  "colors": [
+   [
+    "bone",
+    "#d9cfb9"
+   ],
+   [
+    "tan",
+    "#b39a77"
+   ],
+   [
+    "deep blue",
+    "#2e4f8f"
+   ]
+  ],
+  "height_cm": 171
+ },
+ {
+  "id": "southerner-woman/smithing",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "earnest hard worker",
+  "temperament": "Earnest worker",
+  "rags_cut": "bare",
+  "heritage": "beach",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Island fish-hook smith thrall",
+  "before": "hammered bronze fish hooks and spear points for her island's boats",
+  "personality": "earnest, diligent, proud of good work",
+  "expression": "a focused, satisfied look",
+  "look": "a Polynesian islander face: thick black hair cropped short and pushed back, warm brown skin glowing with forge heat, earnest dark eyes, a broad soft nose, a firm full mouth, a mature face",
+  "body_note": "warm brown bare midriff, strong arms and thighs",
+  "rags": "a short scorched oatmeal wrap top, short frayed dun shorts, a scorched apron strip at the hip, bare feet",
+  "restraints": "none",
+  "keepsake": "a green jade hook pendant on a cord",
+  "job_piece": "a pair of iron tongs",
+  "colors": [
+   [
+    "oatmeal",
+    "#c8b693"
+   ],
+   [
+    "dun",
+    "#8d7b5c"
+   ],
+   [
+    "jade",
+    "#3f8e6b"
+   ]
+  ],
+  "height_cm": 170
+ },
+ {
+  "id": "southerner-woman/roguery",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Mediterranean rooftop-thief thrall",
+  "before": "ran the roofs of a port city as a burglar until a loose tile gave way",
+  "personality": "steady, patient, hard to break",
+  "expression": "a calm, tired, steady look",
+  "look": "a Mediterranean face: black hair in a long tight plait, light olive skin, steady deep-set dark eyes, thick straight brows, a strong straight nose, a firm mouth, a mature face",
+  "body_note": "toned light olive arms and legs",
+  "rags": "a snug sleeveless dun tunic belted tight, snug ash-grey trousers wrapped at the calves, bare feet",
+  "restraints": "a pair of rough iron manacles on her wrists, dull and worn, not joined",
+  "keepsake": "a little brass key on a cord",
+  "job_piece": "a bucket of whitewash and a brush",
+  "colors": [
+   [
+    "dun",
+    "#937f5e"
+   ],
+   [
+    "ash grey",
+    "#9b978f"
+   ],
+   [
+    "brass",
+    "#b38d3e"
+   ]
+  ],
+  "height_cm": 169
+ },
+ {
+  "id": "southerner-woman/animal-handling",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "lazy / laid-back",
+  "temperament": "Unruffled",
+  "rags_cut": "bare",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Tribal goatherd thrall",
+  "before": "herded goats on the dry hills and napped in the shade while they grazed",
+  "personality": "lazy, easygoing, unbothered",
+  "expression": "a sleepy, amused half-smile",
+  "look": "a tribal face: a big cloud of loose black curls, tanned skin, sleepy half-lidded brown eyes, high cheekbones, a broad soft nose, a lazy full mouth, a mature face",
+  "body_note": "tanned bare midriff, arms and long legs",
+  "rags": "a short bone-white wrap top, a short frayed sand skirt, bare feet",
+  "restraints": "rough iron manacles on both wrists, dark and dull, not joined",
+  "keepsake": "a yellow-ochre clay bead necklace",
+  "job_piece": "a wooden milk pail in one hand",
+  "colors": [
+   [
+    "bone white",
+    "#ddd4c1"
+   ],
+   [
+    "sand",
+    "#c4ad85"
+   ],
+   [
+    "yellow ochre",
+    "#c99a2e"
+   ]
+  ],
+  "height_cm": 168
+ },
+ {
+  "id": "southerner-woman/doctor",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "trickster",
+  "temperament": "Schemer",
+  "rags_cut": "bare",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Mediterranean tonic-seller thrall",
+  "before": "sold miracle tonics and set real bones along the harbour fairs, never sure herself which worked",
+  "personality": "tricky, quick, playful; always angling",
+  "expression": "a sly, knowing smirk",
+  "look": "a Mediterranean face: short tousled black curls, olive skin, quick narrowed dark eyes, arched brows, a long straight nose, a crooked smirk, a mature face",
+  "body_note": "toned olive bare midriff and legs",
+  "rags": "a short faded grey wrap top, short frayed oatmeal shorts, a cloth satchel of bandages at her hip, bare feet",
+  "restraints": "a riveted iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a small green glass vial on a cord",
+  "job_piece": "a clay jar of salve",
+  "colors": [
+   [
+    "grey",
+    "#9a968e"
+   ],
+   [
+    "oatmeal",
+    "#c9b895"
+   ],
+   [
+    "bottle green",
+    "#3a7a4a"
+   ]
+  ],
+  "height_cm": 167
+ },
+ {
+  "id": "southerner-woman/alchemy",
+  "race": "southerner",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   160,
+   178
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "open",
+  "heritage": "indian",
+  "skin": "tanned",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Indian-style dye-mixer thrall",
+  "before": "mixed indigo and madder dyes in a weaving town and loved the old dyer who raised her",
+  "personality": "warm, attentive, loyal",
+  "expression": "a warm, devoted smile",
+  "look": "an Indian-style face: long wavy black hair tied at the nape, tanned skin, warm dark eyes, thick arched brows, a fine high nose with a small stud, a soft smile, a mature face",
+  "body_note": "tanned slender arms, collarbones and cleavage",
+  "rags": "a sleeveless faded oatmeal blouse with a low scooped neckline, a long wrapped ash skirt, bare feet",
+  "restraints": "none",
+  "keepsake": "a madder-red cloth band round her wrist",
+  "job_piece": "a small clay pot of dye with a stirring stick",
+  "colors": [
+   [
+    "oatmeal",
+    "#ccbb98"
+   ],
+   [
+    "ash",
+    "#a6a299"
+   ],
+   [
+    "madder red",
+    "#a8343a"
+   ]
+  ],
+  "height_cm": 163
+ }
+]

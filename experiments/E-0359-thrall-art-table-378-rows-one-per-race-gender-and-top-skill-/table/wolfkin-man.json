@@ -1,0 +1,1021 @@
+[
+ {
+  "id": "wolfkin-man/melee",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Wolfkin pit-fighter thrall",
+  "before": "fought in the deep pits of a mining town, silent, never once taunting a rival",
+  "personality": "cold, silent, self-contained",
+  "expression": "a cool, blank, unreadable stare",
+  "look": "a black wolf's long head with a lean muzzle, jet-black fur with a charcoal-grey chest and belly, pale ice-grey eyes, a nicked left ear, long straight white hair growing from his crown fur and falling past his shoulders",
+  "body_note": "a bara furry build: huge furry pecs with a charcoal-grey chest, boulder shoulders, thick black furry arms, a thick waist, massive furry thighs, a long black tail",
+  "rags": "a short ragged dun loincloth knotted at the hip, frayed cloth wraps round both shins, his furry chest bare, bare feet",
+  "restraints": "a heavy hinged iron collar hanging loose and low on his collarbones with clear space at his throat, with an iron ring at its front, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a crimson cord braided into a lock of his white hair",
+  "job_piece": "a wooden practice sword held low",
+  "colors": [
+   [
+    "dun",
+    "#978469"
+   ],
+   [
+    "ash",
+    "#a8a296"
+   ],
+   [
+    "crimson",
+    "#a52a3a"
+   ]
+  ],
+  "height_cm": 194
+ },
+ {
+  "id": "wolfkin-man/ranged",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "slender",
+  "furry": "furry",
+  "archetype_family": "heartless sellsword",
+  "temperament": "Resigned",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Wolfkin crossbow-sellsword thrall",
+  "before": "shot a crossbow for whoever paid most, until his company sold him to cover its debts",
+  "personality": "dry, cynical, tired of everything",
+  "expression": "a tired, resigned half-smile, the ears drooping a little",
+  "look": "a lean grey wolf's narrow head with a long muzzle, smoky ash-grey fur with a pale buff chest, tired yellow eyes under heavy lids, grey frosting on the muzzle, short fur over his crown, no head hair, an older face",
+  "body_note": "a lean furry build: a slim furry chest with a buff chest, lean wiry furry arms, a narrow waist, long furry legs, a long thin grey tail",
+  "rags": "a faded oatmeal linen shirt wrapped snug and belted tight with a knotted cloth, snug ragged grey breeches, cloth foot wraps",
+  "restraints": "none",
+  "keepsake": "a tarnished brass company badge pinned to his belt",
+  "job_piece": "a bundle of arrow shafts to fletch",
+  "colors": [
+   [
+    "oatmeal",
+    "#cab996"
+   ],
+   [
+    "grey",
+    "#8d8a84"
+   ],
+   [
+    "brass",
+    "#b08a3e"
+   ]
+  ],
+  "height_cm": 186
+ },
+ {
+  "id": "wolfkin-man/magic",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "bad boy",
+  "temperament": "Defiant",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "Wolfkin storm-caller thrall",
+  "before": "called down storms for a raider fleet and laughed at every captain who crossed him",
+  "personality": "cocky, rebellious, hot-tempered",
+  "expression": "an angry, defiant glare and a curled lip",
+  "look": "a slate wolf's head with a sharp muzzle, slate-blue-grey fur with a pale silver chest, burning violet eyes, a spiky swept crest of electric-blue hair growing from his crown fur",
+  "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a pale silver chest, strong furry arms, a trim waist, long furry legs, a bushy slate tail",
+  "rags": "a sleeveless faded ash vest hanging open over his furry chest, ragged dun trousers belted with a knotted cloth, bare feet",
+  "restraints": "one plain iron cuff on his left ankle, nothing joined to it",
+  "keepsake": "a yellow silk scarf knotted round one bicep",
+  "job_piece": "a cracked focus crystal in one hand",
+  "colors": [
+   [
+    "ash",
+    "#aca69a"
+   ],
+   [
+    "dun",
+    "#958268"
+   ],
+   [
+    "yellow",
+    "#dcbf3a"
+   ]
+  ],
+  "height_cm": 189
+ },
+ {
+  "id": "wolfkin-man/spirit",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "tsundere",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+  ],
+  "collar": "none",
+  "name": "Wolfkin spirit-drummer thrall",
+  "before": "drummed for his clan's spirit rites and swore he would drum again on the slavers' graves",
+  "personality": "proud, prickly, fiercely unbowed",
+  "expression": "a furious snarl, the hackles up",
+  "look": "a red wolf's broad head, rust-red fur with black-tipped ears, a cream chest, fierce amber eyes, a broad snarling muzzle, short fur over his crown, no head hair",
+  "body_note": "a bara furry build: huge furry pecs with a cream chest, broad shoulders, thick rust-red furry arms, a thick solid waist, massive furry thighs, a bushy black-tipped tail",
+  "rags": "a faded sackcloth strip wrapped snug round his chest and over one shoulder, snug ragged knee breeches belted tight with a knotted cloth, bare feet",
+  "restraints": "iron fetters at both ankles joined by a short chain, and iron manacles on both wrists, the chain between them snapped, a few broken links trailing from each",
+  "keepsake": "a string of blue clay beads round one wrist",
+  "job_piece": "a carved wooden spirit charm",
+  "colors": [
+   [
+    "sackcloth",
+    "#b4a07c"
+   ],
+   [
+    "faded grey",
+    "#8f8b85"
+   ],
+   [
+    "clay blue",
+    "#4f7ea6"
+   ]
+  ],
+  "height_cm": 193
+ },
+ {
+  "id": "wolfkin-man/nature",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "paranoid",
+  "temperament": "Fearful",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "moved_from": "Defiant",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Wolfkin orchard-keeper thrall",
+  "before": "tended a hillside orchard alone and jumped at every snapping twig",
+  "personality": "nervous, kind, easily startled",
+  "expression": "wide, frightened eyes, the ears pinned flat",
+  "look": "a timber wolf's broad head with a heavy brow and a long angular muzzle, grizzled brown-grey fur with a pale cream chest, wide nervous hazel eyes, grey frosting on the muzzle, short fur over his crown, no head hair, a weathered older face",
+  "body_note": "a bara furry build: huge furry pecs with a cream chest, broad shoulders, thick furry arms, a thick solid waist, massive furry thighs, a bushy grizzled tail tucked low",
+  "rags": "a long faded oatmeal smock to the knee with long sleeves, belted with a knotted cloth, ragged trousers, bare feet",
+  "restraints": "none",
+  "keepsake": "a red-painted wooden apple on a cord at his belt",
+  "job_piece": "a basket of apples held to his chest",
+  "colors": [
+   [
+    "oatmeal",
+    "#c9b997"
+   ],
+   [
+    "grey",
+    "#8c8984"
+   ],
+   [
+    "apple red",
+    "#c0392b"
+   ]
+  ],
+  "height_cm": 192
+ },
+ {
+  "id": "wolfkin-man/athletics",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "sadistic villain",
+  "temperament": "Menacing",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Wolfkin stone-lifter thrall",
+  "before": "lifted stones at the clan games and broke the arms of anyone who beat him",
+  "personality": "calm, cruel, patient",
+  "expression": "a calm, chilling smile, the fangs showing",
+  "look": "an arctic wolf's broad head, thick snow-white fur with a cream chest, pale yellow eyes that never blink, a long calm muzzle, a long black braid of hair growing from his crown fur and hanging down his back",
+  "body_note": "a bara furry build: huge white furry pecs with a cream chest, boulder shoulders, thick furry arms, a thick solid waist, massive furry thighs, a thick white tail",
+  "rags": "a long-sleeved faded dun tunic to mid-thigh, belted with a knotted cloth, ragged grey trousers, cloth foot wraps",
+  "restraints": "a broad flat iron band hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, and his wrists bound in front with rope",
+  "keepsake": "a vermilion bead knotted at the end of his braid",
+  "job_piece": "a stone block carried on one shoulder",
+  "colors": [
+   [
+    "dun",
+    "#968266"
+   ],
+   [
+    "grey",
+    "#8b8882"
+   ],
+   [
+    "vermilion",
+    "#d14b25"
+   ]
+  ],
+  "height_cm": 196
+ },
+ {
+  "id": "wolfkin-man/mining",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "musclegut",
+  "furry": "furry",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Wolfkin coal-miner thrall",
+  "before": "worked a coal seam for twenty years and carried his crew out of a cave-in",
+  "personality": "quiet, steady, unbreakable",
+  "expression": "a calm, tired, steady look",
+  "look": "a dark sable wolf's broad head, sable-brown fur with a tan chest and belly, steady brown eyes, grey frosting at the muzzle, coal dust in the fur, short fur over his crown, no head hair",
+  "body_note": "a musclegut furry build: a broad thick furry chest with a tan chest, massive furry arms, a big round firm furry belly, thick heavy legs, a bushy sable tail",
+  "rags": "short ragged sackcloth breeches belted with a knotted cloth, his furry chest bare, bare feet black with coal dust",
+  "restraints": "a riveted iron band hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a faded green miner's kerchief knotted round one wrist",
+  "job_piece": "a short pick",
+  "colors": [
+   [
+    "sackcloth",
+    "#b19e7b"
+   ],
+   [
+    "coal grey",
+    "#5f5d5a"
+   ],
+   [
+    "faded green",
+    "#5f8a5a"
+   ]
+  ],
+  "height_cm": 188
+ },
+ {
+  "id": "wolfkin-man/cooking",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "musclegut",
+  "furry": "furry",
+  "archetype_family": "daddy",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Wolfkin camp-cook thrall",
+  "before": "cooked for a mercenary company for fifteen years and fed every recruit like a son",
+  "personality": "warm, steady, fatherly",
+  "expression": "a calm, steady look and a slow, kind smile",
+  "look": "a brindled wolf's broad head, warm buff-and-black brindled fur with a cream chest and belly, warm brown eyes with laugh lines, a thick grey-streaked muzzle ruff, short fur over his crown, no head hair, a mature face",
+  "body_note": "a musclegut furry build: a broad thick furry chest with a cream chest, massive furry arms, a big round firm furry belly, thick heavy legs, a thick brindled tail",
+  "rags": "a faded oatmeal shirt with the sleeves rolled up, wrapped snug and belted with a knotted cloth, a stained apron cloth tied snug round his belly, snug grey breeches, bare feet",
+  "restraints": "a thin hammered iron ring hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a dented copper mug hung at his belt",
+  "job_piece": "a big wooden ladle",
+  "colors": [
+   [
+    "oatmeal",
+    "#ccbc99"
+   ],
+   [
+    "grey",
+    "#8e8a84"
+   ],
+   [
+    "copper",
+    "#b56a3b"
+   ]
+  ],
+  "height_cm": 187
+ },
+ {
+  "id": "wolfkin-man/crafting",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Wolfkin wheelwright thrall",
+  "before": "built cart wheels in a river town and sang so loud the neighbours complained",
+  "personality": "sunny, loud, easygoing",
+  "expression": "a big, bright grin, the tail wagging",
+  "look": "a golden-fawn wolf's head, warm golden-fawn fur with a cream muzzle, chest and belly, bright sky-blue eyes, a big open grin, a spiky swept shock of orange hair growing from his crown fur",
+  "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a cream chest, strong furry arms, a trim waist, sturdy furry legs, a fluffy golden tail",
+  "rags": "a sleeveless faded ash shirt hanging open over his furry chest, sawdusty dun trousers belted with a knotted cloth, bare feet",
+  "restraints": "a hinged iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a bright green bandana tied round one forearm",
+  "job_piece": "a half-finished wooden wheel spoke",
+  "colors": [
+   [
+    "ash",
+    "#ada79c"
+   ],
+   [
+    "dun",
+    "#988569"
+   ],
+   [
+    "bright green",
+    "#4fa34a"
+   ]
+  ],
+  "height_cm": 186
+ },
+ {
+  "id": "wolfkin-man/tailoring",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "loyal retainer",
+  "temperament": "Devoted",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Wolfkin weaver thrall",
+  "before": "wove cloth on his mother's loom, and later for the household that took him in",
+  "personality": "loyal, gentle, devoted to whoever he serves",
+  "expression": "a warm, devoted smile, the ears soft",
+  "look": "a cream-white wolf's head with a soft long muzzle, cream fur with a pale gold tint on the ears, a white chest, warm amber eyes, long straight chestnut hair growing from his crown fur and tied back at the nape",
+  "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a white chest, strong furry arms, a trim waist, long furry legs, a fluffy cream tail",
+  "rags": "a long faded flax-coloured tunic with long sleeves, belted with a knotted cloth, ragged trousers, bare feet",
+  "restraints": "none",
+  "keepsake": "a rose-red woven band round one wrist",
+  "job_piece": "a bolt of undyed cloth under one arm",
+  "colors": [
+   [
+    "flax",
+    "#cbbd98"
+   ],
+   [
+    "bone",
+    "#ddd4c0"
+   ],
+   [
+    "rose red",
+    "#c24c63"
+   ]
+  ],
+  "height_cm": 185
+ },
+ {
+  "id": "wolfkin-man/survival",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bear",
+  "furry": "furry",
+  "archetype_family": "wild barbarian",
+  "temperament": "Menacing",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Wolfkin mountain-tracker thrall",
+  "before": "tracked prey through the mountain snows for a raider band and never lost a trail",
+  "personality": "wild, patient, savage",
+  "expression": "a calm, chilling smile, the eyes never leaving you",
+  "look": "a dark grey wolf's massive broad head, storm-grey fur with a pale ash chest and belly, cold pale-green eyes, a heavy notched muzzle, a wild shaggy mane of black hair growing from his crown fur and spilling over his shoulders",
+  "body_note": "a big bear furry build: a broad barrel furry chest with a pale ash chest, a thick round furry belly over solid muscle, heavy furry arms, thick legs, a big bushy dark tail",
+  "rags": "a strip of faded dun cloth wrapped snug round his chest, snug ragged grey breeches bound at the calves with cloth strips, bare feet",
+  "restraints": "iron fetters at both ankles joined by a short chain, and heavy iron manacles on both wrists joined by a short chain",
+  "keepsake": "an ochre-yellow bone bead in his mane",
+  "job_piece": "a bundle of firewood under one arm",
+  "colors": [
+   [
+    "dun",
+    "#958165"
+   ],
+   [
+    "grey",
+    "#8a8782"
+   ],
+   [
+    "ochre",
+    "#c58e2e"
+   ]
+  ],
+  "height_cm": 195
+ },
+ {
+  "id": "wolfkin-man/artistry",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "aloof prince",
+  "temperament": "Captured noble",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "Wolfkin court-singer thrall",
+  "before": "sang for a mountain prince's hall and was the prince's favourite until the hall fell",
+  "personality": "aloof, refined, offended by hardship",
+  "expression": "a haughty, offended look down his long muzzle",
+  "look": "a silver wolf's long refined head, silver-white fur with a pale grey chest, pale golden eyes, a long elegant muzzle, a long flowing mane of sleek platinum hair growing from his crown fur and swept over one shoulder",
+  "body_note": "a bara furry build: huge furry pecs with a pale grey chest, broad shoulders, thick silver furry arms, a thick waist, massive furry thighs, a long silver tail",
+  "rags": "the remains of a fine shirt: a sleeveless faded bone linen shirt hanging open over his furry chest, ragged grey trousers belted with a knotted cloth sash, bare feet",
+  "restraints": "one plain iron cuff on his right ankle, nothing joined to it",
+  "keepsake": "a sapphire-blue ring on one finger",
+  "job_piece": "a small harp",
+  "colors": [
+   [
+    "bone",
+    "#ddd3be"
+   ],
+   [
+    "grey",
+    "#8f8b86"
+   ],
+   [
+    "sapphire",
+    "#2e4f9c"
+   ]
+  ],
+  "height_cm": 190
+ },
+ {
+  "id": "wolfkin-man/negotiation",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "jaded cynic",
+  "temperament": "Resigned",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none",
+  "name": "Wolfkin horse-trader thrall",
+  "before": "traded horses at border fairs and knew every trick because he had used them all",
+  "personality": "dry, jaded, sardonic",
+  "expression": "a tired, resigned half-smile with one ear cocked",
+  "look": "a dun wolf's head with a long muzzle, sandy dun fur with a cream chest, sardonic half-lidded brown eyes, a grey-flecked muzzle, short shaggy fur over his crown, no head hair",
+  "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a cream chest, strong furry arms, a trim waist, strong furry legs, a sandy tail",
+  "rags": "short ragged ash trousers rolled to the knee and belted with a knotted cloth, his furry chest bare, bare feet",
+  "restraints": "rough rawhide cuffs at both wrists tied together with cord",
+  "keepsake": "a faded purple fair-token ribbon tied round his tail",
+  "job_piece": "a small set of brass hand scales",
+  "colors": [
+   [
+    "ash",
+    "#aba59a"
+   ],
+   [
+    "sackcloth",
+    "#b5a27f"
+   ],
+   [
+    "faded purple",
+    "#7a5a92"
+   ]
+  ],
+  "height_cm": 186
+ },
+ {
+  "id": "wolfkin-man/leadership",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "nice guy",
+  "temperament": "Devoted",
+  "rags_cut": "open",
+  "bulge": "large",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Wolfkin militia-captain thrall",
+  "before": "captained his village militia and gave himself up so the rest could go free",
+  "personality": "kind, loyal, selfless",
+  "expression": "a warm, devoted smile",
+  "look": "a grey wolf's open, friendly head, soft mid-grey fur with a white muzzle, chest and belly, warm honest blue eyes, a broad kind muzzle, a swept wave of sandy-blond hair growing from his crown fur",
+  "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a white chest, strong furry arms, a trim waist, strong furry legs, a bushy grey tail",
+  "rags": "a sleeveless faded oatmeal shirt hanging open over his furry chest, snug ragged dun breeches belted with a knotted cloth, bare feet",
+  "restraints": "none",
+  "keepsake": "a faded teal militia armband round one bicep",
+  "job_piece": "a full water bucket in one hand",
+  "colors": [
+   [
+    "oatmeal",
+    "#cbbb98"
+   ],
+   [
+    "dun",
+    "#978468"
+   ],
+   [
+    "teal",
+    "#2f8a8a"
+   ]
+  ],
+  "height_cm": 188
+ },
+ {
+  "id": "wolfkin-man/intimidation",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "craftsman",
+  "temperament": "Earnest worker",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Wolfkin bailiff thrall",
+  "before": "served as a bailiff's enforcer and took pride in doing the job by the letter",
+  "personality": "earnest, dutiful, proud of a job done right",
+  "expression": "a focused, satisfied look, the brow set",
+  "look": "a black-and-tan wolf's heavy square head, black fur with tan points on the muzzle, brows and chest, earnest dark-brown eyes, short fur over his crown, no head hair",
+  "body_note": "a bara furry build: huge furry pecs with a tan chest, boulder shoulders, thick black furry arms, a thick solid waist, massive furry thighs, a thick black tail",
+  "rags": "a long-sleeved faded grey tunic to mid-thigh, belted with a knotted cloth, ragged trousers, cloth foot wraps",
+  "restraints": "none",
+  "keepsake": "a faded maroon bailiff's ribbon tied round one wrist",
+  "job_piece": "a sack of grain on one shoulder",
+  "colors": [
+   [
+    "faded grey",
+    "#8e8b85"
+   ],
+   [
+    "dun",
+    "#948066"
+   ],
+   [
+    "maroon",
+    "#7a2d3a"
+   ]
+  ],
+  "height_cm": 193
+ },
+ {
+  "id": "wolfkin-man/lore",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bear",
+  "furry": "furry",
+  "archetype_family": "earnest rookie",
+  "temperament": "Earnest worker",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Wolfkin map-copyist thrall",
+  "before": "copied maps for a cartographers' guild and checked every coastline twice",
+  "personality": "earnest, diligent, eager to learn",
+  "expression": "a focused, satisfied look, the ears forward",
+  "look": "a pale buff wolf's broad head, pale buff fur with a white chest and belly, earnest grey eyes, a broad gentle muzzle, ink on his fingertips, short fur over his crown, no head hair",
+  "body_note": "a big bear furry build: a broad barrel furry chest with a white chest, a thick soft furry belly over solid muscle, heavy furry arms, thick legs, a big fluffy buff tail",
+  "rags": "a long faded parchment linen smock with ink-stained sleeves, belted with a knotted cloth, bare feet",
+  "restraints": "none",
+  "keepsake": "a blue-glazed ink pot hung at his belt",
+  "job_piece": "a rolled map and a quill",
+  "colors": [
+   [
+    "parchment",
+    "#d6c9a8"
+   ],
+   [
+    "ash",
+    "#aaa498"
+   ],
+   [
+    "ink blue",
+    "#2d4a8a"
+   ]
+  ],
+  "height_cm": 191
+ },
+ {
+  "id": "wolfkin-man/smithing",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "showman",
+  "temperament": "Dramatic",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "Wolfkin fair-smith thrall",
+  "before": "hammered horseshoes at country fairs as a show, bellowing to the crowd with every stroke",
+  "personality": "loud, theatrical, loves an audience",
+  "expression": "a wide, theatrical smile, the fangs flashing",
+  "look": "a ruddy-brown wolf's broad head, deep chestnut fur with a buff chest and belly, bright gold eyes, a big grinning muzzle, a wild swept-back crest of black hair growing from his crown fur",
+  "body_note": "a bara furry build: huge furry pecs with a buff chest, boulder shoulders, thick furry arms, a thick waist, massive furry thighs, a bushy chestnut tail",
+  "rags": "a scorched strip of oatmeal cloth wrapped snug round his chest and one shoulder, snug sooty dun breeches belted with a knotted cloth, a scorched apron strip at the hip, bare feet",
+  "restraints": "one plain iron cuff on his left ankle, nothing joined to it",
+  "keepsake": "a faded gold fair ribbon tied round one bicep",
+  "job_piece": "a pair of iron tongs",
+  "colors": [
+   [
+    "oatmeal",
+    "#c9b995"
+   ],
+   [
+    "sooty dun",
+    "#7d6b55"
+   ],
+   [
+    "faded gold",
+    "#c3a046"
+   ]
+  ],
+  "height_cm": 192
+ },
+ {
+  "id": "wolfkin-man/roguery",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "musclegut",
+  "furry": "furry",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Wolfkin cask-runner thrall",
+  "before": "carried casks for a smuggling gang and never once asked what was in them",
+  "personality": "gentle, simple, eager to please",
+  "expression": "a soft, eager-to-please smile, the tail wagging",
+  "look": "a big cream-and-grey wolf's round head, pale cream fur with grey on the back and ears, a white chest and belly, small kind brown eyes, a broad soft muzzle, short fur over his crown, no head hair",
+  "body_note": "a musclegut furry build: a broad thick furry chest with a white chest, massive furry arms, a big round firm furry belly, thick heavy legs, a bushy cream tail",
+  "rags": "short ragged grey breeches belted with a knotted cloth, his furry chest bare, bare feet",
+  "restraints": "none",
+  "keepsake": "a pink seashell on a cord round one wrist",
+  "job_piece": "a small cask carried under one arm",
+  "colors": [
+   [
+    "grey",
+    "#8d8a84"
+   ],
+   [
+    "sackcloth",
+    "#b3a07c"
+   ],
+   [
+    "shell pink",
+    "#e0a0a8"
+   ]
+  ],
+  "height_cm": 190
+ },
+ {
+  "id": "wolfkin-man/animal-handling",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "narcissist",
+  "temperament": "Captured noble",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Wolfkin houndkeeper thrall",
+  "before": "kept a duke's prize hunting hounds and thought himself the finest creature in the kennels",
+  "personality": "vain, haughty, sure he is above all this",
+  "expression": "a haughty, offended look down his muzzle",
+  "look": "a sleek russet wolf's long head with a narrow proud muzzle, russet fur with a cream chest, haughty amber eyes, a slicked-back sweep of copper hair growing from his crown fur",
+  "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a cream chest, strong furry arms, a trim waist, long furry legs, a well-brushed russet tail",
+  "rags": "a long faded bone linen tunic with long sleeves, belted with a knotted cloth, ragged trousers, bare feet",
+  "restraints": "a broad flat iron collar hanging loose and low on his collarbones with clear space at his throat, with an iron ring at its front",
+  "keepsake": "a gold signet ring on one finger",
+  "job_piece": "a pail of meat scraps",
+  "colors": [
+   [
+    "bone",
+    "#dbd1bb"
+   ],
+   [
+    "faded grey",
+    "#918d87"
+   ],
+   [
+    "gold",
+    "#c8a13d"
+   ]
+  ],
+  "height_cm": 188
+ },
+ {
+  "id": "wolfkin-man/doctor",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "bishop cynic",
+  "temperament": "Resigned",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Wolfkin bonesetter thrall",
+  "before": "set bones in a garrison town for thirty years and stopped expecting thanks after the first",
+  "personality": "dry, weary, cynical but careful",
+  "expression": "a tired, resigned half-smile",
+  "look": "an old smoke-brown wolf's long head with a long narrow muzzle, smoke-brown fur greying at the muzzle and brows, a pale fawn chest, tired pale-blue eyes, short fur over his crown, no head hair, an older face",
+  "body_note": "a bara furry build: huge furry pecs with a pale fawn chest, broad shoulders, thick furry arms, a thick waist, massive furry thighs, a long smoke-brown tail",
+  "rags": "a faded undyed linen shirt wrapped snug with the sleeves rolled and belted tight with a knotted cloth, snug grey breeches, bare feet",
+  "restraints": "rough rawhide cuffs on both wrists, tied with cord, nothing joining them",
+  "keepsake": "an amber bead on a cord round one wrist",
+  "job_piece": "a bundle of wooden splints",
+  "colors": [
+   [
+    "undyed linen",
+    "#d7ccb3"
+   ],
+   [
+    "grey",
+    "#8b8882"
+   ],
+   [
+    "amber",
+    "#c98a2a"
+   ]
+  ],
+  "height_cm": 189
+ },
+ {
+  "id": "wolfkin-man/alchemy",
+  "race": "wolfkin",
+  "gender": "man",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   182,
+   197
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "golden himbo",
+  "temperament": "Docile",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "ring"
+  },
+  "name": "Wolfkin vat-stirrer thrall",
+  "before": "stirred the vats for a city potion-maker and never asked what went in them",
+  "personality": "sunny, simple, eager to please",
+  "expression": "a soft, eager-to-please smile, the ears perked",
+  "look": "a golden wolf's broad handsome head, bright golden-blond fur with a cream chest and belly, friendly blue eyes, a broad grinning muzzle, a messy swept forelock of pale honey hair growing from his crown fur",
+  "body_note": "a hunk furry build: broad furry shoulders, a big firm furry chest with a cream chest, strong furry arms, a trim waist, long strong furry legs, a fluffy golden tail",
+  "rags": "a sleeveless faded ash shirt hanging open over his furry chest, stained with spills, ragged dun trousers belted with a knotted cloth, bare feet",
+  "restraints": "a thick riveted iron collar hanging loose and low on his collarbones with clear space at his throat, with an iron ring at its front and a short length of chain hanging from the ring, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a lime-green glass bead in one ear",
+  "job_piece": "a long wooden stirring paddle",
+  "colors": [
+   [
+    "ash",
+    "#aea89d"
+   ],
+   [
+    "dun",
+    "#968368"
+   ],
+   [
+    "lime green",
+    "#8fbf3a"
+   ]
+  ],
+  "height_cm": 187
+ }
+]

@@ -52,3 +52,12 @@ Write `E/checks/<slice>.json` (the slice name is in your task) as one object wit
 ```
 
 Write the file as you go (rewrite it after every few images) so nothing is lost if you are stopped. Do not edit anything else in the repo, do not run git, and do not draw or regenerate any image. Then reply with a short summary: how many checked, the redo list with one line each, the optional count by kind, and anything systematic (the same defect in many images, which would point at the prompt rather than luck).
+
+## Lessons from the first slices (fed in mid-run)
+
+- Splash bulge bar: the fullness must read at full size; a swell visible only in a brightened crop is a miss.
+- Legible words or digits on props are `broken` (say whether the spec asked for the text: then the spec line must change before a re-roll). Glyphs, runes, squiggles and "Zzz" marks are fine.
+- Women's sheets: the hurt box tears the skirt to the hip or takes the top off the bust; opaque under-layers (underskirts, shorts) the spec names are often dropped; shorts under open skirts come out as briefs. All `sfw` when underwear, groin, buttock or bare breast shows.
+- Men's sheets: the hurt face loses the beard and reads as a boy (`childlike`).
+- Calm boxes (leisure, rest, work, hurt) often drop a weapon the spec places slung, leaning or hooked at the belt, or draw a second one: `optional` `frame`.
+- The cyan row lines drift up to about 16 px from 341/682 in some sheets; judge crossings against the drawn lines.

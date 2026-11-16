@@ -1,272 +1,272 @@
 {
-  "northerner-man/two-handed-heavy": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Large bulge reads as smooth rounded fullness on the wool trousers; thick copper-red chest hair matches standard; wolf-head on the mantle is part of the fur."
-  },
-  "northerner-man/two-handed-graceful": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Shocked portrait is muted (widened eyes, sweat drop, mouth closed) but reads as startled for a cool character; unscripted cheek scar; no body hair, no bulge, as specified."
-  },
-  "northerner-man/polearm": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Skin reads tanned-bronze more than fair sun-reddened (still Nordic with white-blond braided beard); atgeir drawn as a leaf spearhead rather than a broad hewing blade; added red cape and hand tattoos; forearms mostly under bracers so the light hair dusting is barely visible."
-  },
-  "northerner-man/weapon-and-shield": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Sword held low forward rather than thrown back behind; a small cross pendant hangs on the chest strap (a religious cue the designer may not want); splash panel divider sits at about x=752 instead of 768. Bare forearm smooth, as 'no' body hair asks."
-  },
-  "northerner-man/dual-wield": {
-    "verdict": "redo",
-    "kind": "bulge",
-    "reason": "Bulge large, but the trousers are drawn loose and baggy; the crotch shows only fly seams and fabric folds with at most a faint swelling, no clear smooth rounded fullness.",
-    "note": "Otherwise good: thick ash-blond chest and belly hair (standard), scars, harness, axe and seax raised high rather than out at shoulder height."
-  },
-  "northerner-man/single-weapon": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Split jump fills the panel tightly: left boot sole about 5 px from the left border, right boot toe just short of the cyan divider (not cut). Light trail of chest hair matches 'light'. Shocked face drawn as swirl-eyed flustered, acceptable."
-  },
-  "northerner-man/unarmed": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Large bulge present but modest: a rounded swelling beside the fly on loose-cut charcoal trousers (spec says fitted); sash tails hang to his side, clear of it. Thick reddish chest and belly hair matches standard. Hair reads more sandy than strawberry-blond."
-  },
-  "northerner-man/beast-form": {
-    "verdict": "redo",
-    "kind": "bulge",
-    "reason": "Bulge large, but the loincloth has a broad leather front flap hanging from the belt over the crotch, so no fullness is visible. Also the fourth (shocked) portrait sprouts round bear ears on top of his human ears (four ears), which no other portrait has.",
-    "note": "Body hair is drawn as flat red-tinted patches on belly, thighs and shoulders rather than hair strokes; third portrait has gold eyes instead of pale blue. Bear behind him is by design."
-  },
-  "northerner-man/unorthodox-melee": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Striped smock drawn as a tank top riding up over the belly; water-swirl effect around the swing (unscripted, fine); forearm tattoos are knotwork, not lettering. Light chest and belly hair matches 'light'."
-  },
-  "northerner-man/bow": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Shocked portrait is weak: wide eyes and a sweat drop but a faint smile (reads as nervous). The 'short' bow is drawn long; the short hooded mantle became a long fur-trimmed coat-cape. Splash panel divider at about x=730. Face and build read adult; no body hair visible, as 'no' asks."
-  },
-  "northerner-man/crossbow": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Crossbow drawn upright behind his shoulder, reaching to about 15 px under the top border; faint rune-like carvings on the stock (decoration, not readable lettering); oak-leaf sprig on the fox hat unscripted; frown reads a bit sad rather than patient."
-  },
-  "northerner-man/throwing": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Back leg almost fully hidden behind the striding front leg (only its fur cuff shows), reads but is awkward; shocked portrait leans angry (steam puffs, shouting) though eyes are wide and sweating; dirt-burst effect at the foot; hammers inside the panel. Smooth bare arms match 'no' body hair."
-  },
-  "northerner-man/firearm": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Kaftan opens below the sash instead of buttoning to the knee; the pie steam is drawn pink. Serious portrait aims the musket (fine). Splash divider at about x=745."
-  },
-  "northerner-man/unorthodox-ranged": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Large bulge reads as a smooth rounded fullness on the felt trousers, clear of the horseshoe cord at his hip. Chest hair moderate (standard fits). Build is leaner and rangier than most bara rows (spec says 'rangy bara'). Hair more ginger-brown than strawberry-blond."
-  },
-  "northerner-man/fire-magic": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Oven poker drawn as a hooked cane with the flaming hook at the top; soot smudge on the cheek and a burn mark on the forearm unscripted. Forearm hair is a visible dusting, fits 'light'. Splash divider at about x=740."
-  },
-  "northerner-man/frost-magic": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Shocked portrait is a blushing, wide-eyed huff (flustered, acceptable); unscripted blue rune mark on his cheek; ice crystals round the boots as asked. Looks older (grey-silver hair) but clearly adult. No body hair visible under the plate."
-  },
-  "northerner-man/lightning-magic": {
-    "verdict": "optional",
-    "kind": "bulge-extra",
-    "reason": "Bulge is none, but the skintight leggings show a clear rounded fullness at the crotch below the belt laces.",
-    "note": "Belt buckle bears a valknut ringed with rune marks (decoration, not readable words); forearm fern tattoo unscripted; light copper arm-hair dusting fits 'light'. Shocked portrait is soot-blackened and frizzed, fine."
-  },
-  "northerner-man/dark-magic": {
-    "verdict": "redo",
-    "kind": "broken",
-    "reason": "Fourth portrait is not shocked or flustered: narrowed eyes, a curled lip and a hand on his chest read as disgusted/offended contempt, not shock.",
-    "note": "Silver frogging, earrings and the box clasp are all cross shapes (an Orthodox-cross look the designer may read as a religious cue); a fur-lined cape added over the kaftan; hat top about 8 px under the panel border."
-  },
-  "northerner-man/elemental-magic": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Tunic drawn cropped above the belly (spec: knee-length) with the belly bare showing the light hair trail; staff held at his side rather than out at arm's length; element swirl reaches the panel's top-left corner but stays inside. Rune-coin charm on the staff is decoration."
-  },
-  "northerner-man/blood-magic": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Large bulge present but faint: a rounded fullness under the fly that the black trousers' dark shading mutes (clear only when zoomed and brightened); the blood rope crosses the thighs below it, not over it. Thick copper chest hair matches standard. Knife drawn long, nearly a short sword. Shocked portrait good."
-  },
-  "northerner-man/unorthodox-magic": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Rope held across his chest rather than up between the fists; rope coils lie on the ground to the panel's left edge; anchor tattoo on the hand unscripted. Bear build and grey-shot red beard as asked; no body hair visible."
-  },
-  "northerner-man/fae": {
-    "verdict": "optional",
-    "kind": "look",
-    "reason": "Spec skin is fair (Nordic), but face, chest and arms are drawn a golden tan, plainly darker than the fair Northern men of this table (cheek sample about RGB 209,164,139 vs 225,193,174 on the bow merc); features and platinum hair still read Nordic, so this is the designer's call rather than a wrong race.",
-    "note": "Otherwise on spec: leaf jacket open over bare abs, fiddle, glowing notes, kicking dance step; stubble face reads mid-twenties; blank-eyed shocked portrait fine."
-  },
-  "northerner-man/holy": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Raised gauntlet holding the lantern sits about 8 px under the panel's top border (inside); brigandine drawn as a long studded surcoat to the shins. Steel bevor shown as a collar; mace in the other fist as asked."
-  },
-  "northerner-man/spirit-nature": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Large bulge moderate: a rounded fullness under the fly of the buckskin trousers, framed (not covered) by feather pendants hanging from the belt to either side. Ash-blond chest and belly hair matches standard. Ravens drawn solid black with violet smoke rather than ghostly; ravens and skull staff reach the top edge but stay inside. Shocked portrait blank-eyed stunned, fine."
-  },
-  "northerner-man/faith": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Hammer's top spike nearly touches the panel's top border (inside by a few px); hammer haft drawn shortish, held level overhead. Glowing folding icon with saints and cross medallions come from the spec. Light hair on the forearms fits 'light'."
-  },
-  "northerner-man/draconic": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Large bulge reads as a rounded fullness around the fly of the green trousers. Thick red-gold chest hair matches standard; green scale scar with the dragon spirit curling out as asked. Broad sword rests on his shoulder (blade edge a few px under the top border) rather than swung up behind."
-  },
-  "northerner-man/animal-companion": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Pallas's cat drawn larger than knee-high (about half his crouched height) and walking toward the viewer rather than stalking right; his second arm is hidden behind the raised knee; coat is long and loose rather than fitted. Crouch leaves the top third of the panel empty (pose-driven). Fourth portrait is a mild flustered blush, acceptable."
-  },
-  "northerner-man/unorthodox-spirit": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Three headscarfed grandmother wisps scold him from the opened nesting doll, as the spec names; the portraits add pale crumbs/specks in the beard the splash lacks; small anger-mark symbols near the wisps (not lettering). Musclegut belly under the smock, no body hair visible."
-  },
-  "northerner-man/nature": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Short leaf kilt: zoomed under the hem between the legs, nothing shown. Oak staff's leafy top runs into the panel's top border and is cut slightly (long staff, allowed). Thick flaxen body hair on chest, belly, arms and legs matches standard. Bulge none, kilt shows none."
-  },
-  "northerner-man/athletics": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Large bulge moderate: a rounded fullness around the fly of the rust-red trousers, shaded but not strong. Thick flame-red chest and belly hair matches standard; lifting stone on the shoulder and biceps flex as asked. Trophy rings drawn as beard cuffs with small rune marks."
-  },
-  "northerner-man/mining": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Convict number drawn as readable digits '7316' on the forearm (the spec asks for a convict number; the designer may still want it unreadable). Shocked portrait is weak: a deadpan stare with slightly widened eyes and a sweat drop. Light chest and forearm hair fits 'light'; bib overalls loose rather than fitted."
-  },
-  "northerner-man/cooking": {
-    "verdict": "optional",
-    "kind": "body-hair",
-    "reason": "Body hair is 'light' (a light dusting of reddish hair), but the one bare forearm (ladle arm) is covered in dense hair strokes from wrist to sleeve, reading standard-hairy rather than a dusting.",
-    "note": "Otherwise on spec: quilted blue cook's jacket, embroidered apron, dumpling flipped off the ladle, pot of dumplings; steam drawn pink; shocked portrait leans angry-flustered with steam puffs."
-  },
-  "northerner-man/crafting": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Ski planted upright beside him rather than swept out along the diagonal; drawknife held low as asked; sawdust and shavings drawn. Shocked portrait is mild (wide eyes, mouth shut). Arms smooth with sawdust specks, matches 'no' body hair; no bulge on the tight trousers."
-  },
-  "northerner-man/tailoring": {
-    "verdict": "redo",
-    "kind": "bulge",
-    "reason": "Bulge large, but the fitted cream brocade trousers show at most a faint soft fold under the belt chain; no clear smooth rounded fullness at the crotch.",
-    "note": "A long sewing needle lies across his bare left pec in the splash and reads as if stuck into the skin (the portraits pin it in the lapel); the plum jacket hangs on his arms rather than slipped off the shoulders; reads older (greyish platinum hair, crow's feet) but adult. No body hair, as asked."
-  },
-  "northerner-man/survival": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Waving mitten raised near the top-left of the panel (inside); parka hood down; frost flecks in the beard; shocked portrait covers his mouth with both mittens, wide-eyed, fine. Fully clothed, no body hair visible."
-  },
-  "northerner-man/artistry": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Body hair 'light' is barely there: a few strokes at the top of the sternum, no reddish trail down the abs (near smooth, borderline). Fur-trimmed tunic open over the chest as asked; lyre drawn with many strings and dragon-head arms; shocked portrait good."
-  },
-  "northerner-man/negotiation": {
-    "verdict": "optional",
-    "kind": "body-hair",
-    "reason": "Body hair is 'no', but the open tunic neck shows a patch of chest hair and the bare shins, calves and upper arm are drawn with clear hair strokes.",
-    "note": "Otherwise on spec: saffron tunic, indigo cloak, red sash, samovar pouring into the tea glass; shocked portrait spits tea, fine. Short tunic over crossed legs shows nothing."
-  },
-  "northerner-man/leadership": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Large bulge reads as a smooth rounded fullness on the fitted red breeches. Sabre held up high to the side (not before his face), its tip running into the top border (long weapon, allowed). Shocked portrait is weak (widened eyes, sweat drop, mouth shut); unscripted cheek scar on all portraits. No body hair visible."
-  },
-  "northerner-man/intimidation": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Greatcoat sleeves cut off at the shoulder, not the elbow, so the knotwork tattoos run up the upper arms; shocked portrait weak (wide eyes, sweat drop, but still smirking). Light arm-hair dusting fits 'light'. Head touches about 5 px under the top border."
-  },
-  "northerner-man/lore": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Rune glyphs on the stones and rows of rune tattoos on the forearms come from the spec (runes, not readable words). Weathered skin reads a little tan for 'fair, weathered'. Robe drawn mustard-ochre with Celtic knot borders; chisel drawn as a short knife-like chisel. Shocked portrait good."
-  },
-  "northerner-man/smithing": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Large bulge moderate: a rounded fullness under the fly of the loose-cut black trousers. Thick copper chest and belly hair matches standard. The glowing blade in the tongs is drawn doubled (two parallel glowing blades) and its tip touches the top border; hammer held up by his head rather than ringing the blade; a small bell hangs from the hammer-arm wraps."
-  },
-  "northerner-man/roguery": {
-    "verdict": "optional",
-    "kind": "look",
-    "reason": "Spec skin is fair, but face, throat and forearms are drawn a light golden tan (cheek about RGB 210,172,149 vs 225,193,174 on the bow merc), same drift as the fae merc; features still read Nordic/Slavic.",
-    "note": "Ringed hand spread beside his face, hooked knife spinning at his hip, seal hung in the side cords as asked; the nose scar is faint; tunic slit to the hip over skintight trousers. Fourth portrait is a blushing flustered smirk, fine."
-  },
-  "northerner-man/animal-handling": {
-    "verdict": "optional",
-    "kind": "body-hair",
-    "reason": "Body hair is 'no', but the coat hangs open over a bare belly with a clear trail of hair down its middle and a hairy upper chest.",
-    "note": "Reads as Santa Claus (Santa cap with holly, open fur-trimmed coat) rather than a generic gift-bringer, and the coat is open, not belted closed; the fourth (bashful) portrait has a stray pointed brown ear-like shape behind the cap; sled dog in a belled harness and belled whip as asked."
-  },
-  "northerner-man/doctor": {
-    "verdict": "pass",
-    "kind": "",
-    "reason": "",
-    "note": "Stepping straight toward the viewer, so the two legs overlap into one trouser column with the rear shoe peeking behind (reads, but stiff). Ginseng root held up, antler-tipped staff, red root case as asked; a second ginseng pendant on his chest. Shocked portrait good."
-  },
-  "northerner-man/alchemy": {
-    "verdict": "optional",
-    "kind": "body-hair",
-    "reason": "Body hair is 'no', but the bare chest and belly in the open robe carry clear hair (chest patch and a line down the belly), and the forearm is hairy.",
-    "note": "The thumb of the hand on his belly is coloured solid orange (reads as a spice stain or a colour glitch); still is a hammered copper pot-still with a spout he sniffs; spice vials on the belt; the pendant shows a palm tree. Shocked portrait sneezes spice, fine."
-  }
+ "northerner-man/two-handed-heavy": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Large bulge reads as smooth rounded fullness on the wool trousers; thick copper-red chest hair matches standard; wolf-head on the mantle is part of the fur."
+ },
+ "northerner-man/two-handed-graceful": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Shocked portrait is muted (widened eyes, sweat drop, mouth closed) but reads as startled for a cool character; unscripted cheek scar; no body hair, no bulge, as specified."
+ },
+ "northerner-man/polearm": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Skin reads tanned-bronze more than fair sun-reddened (still Nordic with white-blond braided beard); atgeir drawn as a leaf spearhead rather than a broad hewing blade; added red cape and hand tattoos; forearms mostly under bracers so the light hair dusting is barely visible."
+ },
+ "northerner-man/weapon-and-shield": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Sword held low forward rather than thrown back behind; a small cross pendant hangs on the chest strap (a religious cue the designer may not want); splash panel divider sits at about x=752 instead of 768. Bare forearm smooth, as 'no' body hair asks."
+ },
+ "northerner-man/dual-wield": {
+  "verdict": "redo",
+  "kind": "bulge",
+  "reason": "Bulge large, but the trousers are drawn loose and baggy; the crotch shows only fly seams and fabric folds with at most a faint swelling, no clear smooth rounded fullness.",
+  "note": "Otherwise good: thick ash-blond chest and belly hair (standard), scars, harness, axe and seax raised high rather than out at shoulder height."
+ },
+ "northerner-man/single-weapon": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Split jump fills the panel tightly: left boot sole about 5 px from the left border, right boot toe just short of the cyan divider (not cut). Light trail of chest hair matches 'light'. Shocked face drawn as swirl-eyed flustered, acceptable."
+ },
+ "northerner-man/unarmed": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Large bulge present but modest: a rounded swelling beside the fly on loose-cut charcoal trousers (spec says fitted); sash tails hang to his side, clear of it. Thick reddish chest and belly hair matches standard. Hair reads more sandy than strawberry-blond."
+ },
+ "northerner-man/beast-form": {
+  "verdict": "redo",
+  "kind": "bulge",
+  "reason": "Bulge large, but the loincloth has a broad leather front flap hanging from the belt over the crotch, so no fullness is visible. Also the fourth (shocked) portrait sprouts round bear ears on top of his human ears (four ears), which no other portrait has.",
+  "note": "Body hair is drawn as flat red-tinted patches on belly, thighs and shoulders rather than hair strokes; third portrait has gold eyes instead of pale blue. Bear behind him is by design."
+ },
+ "northerner-man/unorthodox-melee": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Striped smock drawn as a tank top riding up over the belly; water-swirl effect around the swing (unscripted, fine); forearm tattoos are knotwork, not lettering. Light chest and belly hair matches 'light'."
+ },
+ "northerner-man/bow": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Shocked portrait is weak: wide eyes and a sweat drop but a faint smile (reads as nervous). The 'short' bow is drawn long; the short hooded mantle became a long fur-trimmed coat-cape. Splash panel divider at about x=730. Face and build read adult; no body hair visible, as 'no' asks."
+ },
+ "northerner-man/crossbow": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Crossbow drawn upright behind his shoulder, reaching to about 15 px under the top border; faint rune-like carvings on the stock (decoration, not readable lettering); oak-leaf sprig on the fox hat unscripted; frown reads a bit sad rather than patient."
+ },
+ "northerner-man/throwing": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Back leg almost fully hidden behind the striding front leg (only its fur cuff shows), reads but is awkward; shocked portrait leans angry (steam puffs, shouting) though eyes are wide and sweating; dirt-burst effect at the foot; hammers inside the panel. Smooth bare arms match 'no' body hair."
+ },
+ "northerner-man/firearm": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Kaftan opens below the sash instead of buttoning to the knee; the pie steam is drawn pink. Serious portrait aims the musket (fine). Splash divider at about x=745."
+ },
+ "northerner-man/unorthodox-ranged": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Large bulge reads as a smooth rounded fullness on the felt trousers, clear of the horseshoe cord at his hip. Chest hair moderate (standard fits). Build is leaner and rangier than most bara rows (spec says 'rangy bara'). Hair more ginger-brown than strawberry-blond."
+ },
+ "northerner-man/fire-magic": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Oven poker drawn as a hooked cane with the flaming hook at the top; soot smudge on the cheek and a burn mark on the forearm unscripted. Forearm hair is a visible dusting, fits 'light'. Splash divider at about x=740."
+ },
+ "northerner-man/frost-magic": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Shocked portrait is a blushing, wide-eyed huff (flustered, acceptable); unscripted blue rune mark on his cheek; ice crystals round the boots as asked. Looks older (grey-silver hair) but clearly adult. No body hair visible under the plate."
+ },
+ "northerner-man/lightning-magic": {
+  "verdict": "optional",
+  "kind": "bulge-extra",
+  "reason": "Bulge is none, but the skintight leggings show a clear rounded fullness at the crotch below the belt laces.",
+  "note": "Belt buckle bears a valknut ringed with rune marks (decoration, not readable words); forearm fern tattoo unscripted; light copper arm-hair dusting fits 'light'. Shocked portrait is soot-blackened and frizzed, fine."
+ },
+ "northerner-man/dark-magic": {
+  "verdict": "redo",
+  "kind": "broken",
+  "reason": "Fourth portrait is not shocked or flustered: narrowed eyes, a curled lip and a hand on his chest read as disgusted/offended contempt, not shock.",
+  "note": "Silver frogging, earrings and the box clasp are all cross shapes (an Orthodox-cross look the designer may read as a religious cue); a fur-lined cape added over the kaftan; hat top about 8 px under the panel border."
+ },
+ "northerner-man/elemental-magic": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Tunic drawn cropped above the belly (spec: knee-length) with the belly bare showing the light hair trail; staff held at his side rather than out at arm's length; element swirl reaches the panel's top-left corner but stays inside. Rune-coin charm on the staff is decoration."
+ },
+ "northerner-man/blood-magic": {
+  "verdict": "redo",
+  "kind": "bulge",
+  "reason": "bulge: the black trousers read flat at full size; the rounded fullness under the fly shows only when zoomed and brightened (the checker passed it; set to redo by the coordinator so the bar matches the other slices: the fullness must read at full size).",
+  "note": "Large bulge present but faint: a rounded fullness under the fly that the black trousers' dark shading mutes (clear only when zoomed and brightened); the blood rope crosses the thighs below it, not over it. Thick copper chest hair matches standard. Knife drawn long, nearly a short sword. Shocked portrait good."
+ },
+ "northerner-man/unorthodox-magic": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Rope held across his chest rather than up between the fists; rope coils lie on the ground to the panel's left edge; anchor tattoo on the hand unscripted. Bear build and grey-shot red beard as asked; no body hair visible."
+ },
+ "northerner-man/fae": {
+  "verdict": "optional",
+  "kind": "look",
+  "reason": "Spec skin is fair (Nordic), but face, chest and arms are drawn a golden tan, plainly darker than the fair Northern men of this table (cheek sample about RGB 209,164,139 vs 225,193,174 on the bow merc); features and platinum hair still read Nordic, so this is the designer's call rather than a wrong race.",
+  "note": "Otherwise on spec: leaf jacket open over bare abs, fiddle, glowing notes, kicking dance step; stubble face reads mid-twenties; blank-eyed shocked portrait fine."
+ },
+ "northerner-man/holy": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Raised gauntlet holding the lantern sits about 8 px under the panel's top border (inside); brigandine drawn as a long studded surcoat to the shins. Steel bevor shown as a collar; mace in the other fist as asked."
+ },
+ "northerner-man/spirit-nature": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Large bulge moderate: a rounded fullness under the fly of the buckskin trousers, framed (not covered) by feather pendants hanging from the belt to either side. Ash-blond chest and belly hair matches standard. Ravens drawn solid black with violet smoke rather than ghostly; ravens and skull staff reach the top edge but stay inside. Shocked portrait blank-eyed stunned, fine."
+ },
+ "northerner-man/faith": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Hammer's top spike nearly touches the panel's top border (inside by a few px); hammer haft drawn shortish, held level overhead. Glowing folding icon with saints and cross medallions come from the spec. Light hair on the forearms fits 'light'."
+ },
+ "northerner-man/draconic": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Large bulge reads as a rounded fullness around the fly of the green trousers. Thick red-gold chest hair matches standard; green scale scar with the dragon spirit curling out as asked. Broad sword rests on his shoulder (blade edge a few px under the top border) rather than swung up behind."
+ },
+ "northerner-man/animal-companion": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Pallas's cat drawn larger than knee-high (about half his crouched height) and walking toward the viewer rather than stalking right; his second arm is hidden behind the raised knee; coat is long and loose rather than fitted. Crouch leaves the top third of the panel empty (pose-driven). Fourth portrait is a mild flustered blush, acceptable."
+ },
+ "northerner-man/unorthodox-spirit": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Three headscarfed grandmother wisps scold him from the opened nesting doll, as the spec names; the portraits add pale crumbs/specks in the beard the splash lacks; small anger-mark symbols near the wisps (not lettering). Musclegut belly under the smock, no body hair visible."
+ },
+ "northerner-man/nature": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Short leaf kilt: zoomed under the hem between the legs, nothing shown. Oak staff's leafy top runs into the panel's top border and is cut slightly (long staff, allowed). Thick flaxen body hair on chest, belly, arms and legs matches standard. Bulge none, kilt shows none."
+ },
+ "northerner-man/athletics": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Large bulge moderate: a rounded fullness around the fly of the rust-red trousers, shaded but not strong. Thick flame-red chest and belly hair matches standard; lifting stone on the shoulder and biceps flex as asked. Trophy rings drawn as beard cuffs with small rune marks."
+ },
+ "northerner-man/mining": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Convict number drawn as readable digits '7316' on the forearm (the spec asks for a convict number; the designer may still want it unreadable). Shocked portrait is weak: a deadpan stare with slightly widened eyes and a sweat drop. Light chest and forearm hair fits 'light'; bib overalls loose rather than fitted."
+ },
+ "northerner-man/cooking": {
+  "verdict": "optional",
+  "kind": "body-hair",
+  "reason": "Body hair is 'light' (a light dusting of reddish hair), but the one bare forearm (ladle arm) is covered in dense hair strokes from wrist to sleeve, reading standard-hairy rather than a dusting.",
+  "note": "Otherwise on spec: quilted blue cook's jacket, embroidered apron, dumpling flipped off the ladle, pot of dumplings; steam drawn pink; shocked portrait leans angry-flustered with steam puffs."
+ },
+ "northerner-man/crafting": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Ski planted upright beside him rather than swept out along the diagonal; drawknife held low as asked; sawdust and shavings drawn. Shocked portrait is mild (wide eyes, mouth shut). Arms smooth with sawdust specks, matches 'no' body hair; no bulge on the tight trousers."
+ },
+ "northerner-man/tailoring": {
+  "verdict": "redo",
+  "kind": "bulge",
+  "reason": "Bulge large, but the fitted cream brocade trousers show at most a faint soft fold under the belt chain; no clear smooth rounded fullness at the crotch.",
+  "note": "A long sewing needle lies across his bare left pec in the splash and reads as if stuck into the skin (the portraits pin it in the lapel); the plum jacket hangs on his arms rather than slipped off the shoulders; reads older (greyish platinum hair, crow's feet) but adult. No body hair, as asked."
+ },
+ "northerner-man/survival": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Waving mitten raised near the top-left of the panel (inside); parka hood down; frost flecks in the beard; shocked portrait covers his mouth with both mittens, wide-eyed, fine. Fully clothed, no body hair visible."
+ },
+ "northerner-man/artistry": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Body hair 'light' is barely there: a few strokes at the top of the sternum, no reddish trail down the abs (near smooth, borderline). Fur-trimmed tunic open over the chest as asked; lyre drawn with many strings and dragon-head arms; shocked portrait good."
+ },
+ "northerner-man/negotiation": {
+  "verdict": "optional",
+  "kind": "body-hair",
+  "reason": "Body hair is 'no', but the open tunic neck shows a patch of chest hair and the bare shins, calves and upper arm are drawn with clear hair strokes.",
+  "note": "Otherwise on spec: saffron tunic, indigo cloak, red sash, samovar pouring into the tea glass; shocked portrait spits tea, fine. Short tunic over crossed legs shows nothing."
+ },
+ "northerner-man/leadership": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Large bulge reads as a smooth rounded fullness on the fitted red breeches. Sabre held up high to the side (not before his face), its tip running into the top border (long weapon, allowed). Shocked portrait is weak (widened eyes, sweat drop, mouth shut); unscripted cheek scar on all portraits. No body hair visible."
+ },
+ "northerner-man/intimidation": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Greatcoat sleeves cut off at the shoulder, not the elbow, so the knotwork tattoos run up the upper arms; shocked portrait weak (wide eyes, sweat drop, but still smirking). Light arm-hair dusting fits 'light'. Head touches about 5 px under the top border."
+ },
+ "northerner-man/lore": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Rune glyphs on the stones and rows of rune tattoos on the forearms come from the spec (runes, not readable words). Weathered skin reads a little tan for 'fair, weathered'. Robe drawn mustard-ochre with Celtic knot borders; chisel drawn as a short knife-like chisel. Shocked portrait good."
+ },
+ "northerner-man/smithing": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Large bulge moderate: a rounded fullness under the fly of the loose-cut black trousers. Thick copper chest and belly hair matches standard. The glowing blade in the tongs is drawn doubled (two parallel glowing blades) and its tip touches the top border; hammer held up by his head rather than ringing the blade; a small bell hangs from the hammer-arm wraps."
+ },
+ "northerner-man/roguery": {
+  "verdict": "optional",
+  "kind": "look",
+  "reason": "Spec skin is fair, but face, throat and forearms are drawn a light golden tan (cheek about RGB 210,172,149 vs 225,193,174 on the bow merc), same drift as the fae merc; features still read Nordic/Slavic.",
+  "note": "Ringed hand spread beside his face, hooked knife spinning at his hip, seal hung in the side cords as asked; the nose scar is faint; tunic slit to the hip over skintight trousers. Fourth portrait is a blushing flustered smirk, fine."
+ },
+ "northerner-man/animal-handling": {
+  "verdict": "optional",
+  "kind": "body-hair",
+  "reason": "Body hair is 'no', but the coat hangs open over a bare belly with a clear trail of hair down its middle and a hairy upper chest.",
+  "note": "Reads as Santa Claus (Santa cap with holly, open fur-trimmed coat) rather than a generic gift-bringer, and the coat is open, not belted closed; the fourth (bashful) portrait has a stray pointed brown ear-like shape behind the cap; sled dog in a belled harness and belled whip as asked."
+ },
+ "northerner-man/doctor": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Stepping straight toward the viewer, so the two legs overlap into one trouser column with the rear shoe peeking behind (reads, but stiff). Ginseng root held up, antler-tipped staff, red root case as asked; a second ginseng pendant on his chest. Shocked portrait good."
+ },
+ "northerner-man/alchemy": {
+  "verdict": "optional",
+  "kind": "body-hair",
+  "reason": "Body hair is 'no', but the bare chest and belly in the open robe carry clear hair (chest patch and a line down the belly), and the forearm is hairy.",
+  "note": "The thumb of the hand on his belly is coloured solid orange (reads as a spice stain or a colour glitch); still is a hammered copper pot-still with a spout he sniffs; spice vials on the belt; the pendant shows a palm tree. Shocked portrait sneezes spice, fine."
+ }
 }

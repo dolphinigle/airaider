@@ -1,0 +1,1063 @@
+[
+ {
+  "id": "southerner-man/melee",
+  "race": "southerner",
+  "gender": "man",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "golden himbo",
+  "temperament": "Docile",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "desert",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Desert sand-pit fighter thrall",
+  "before": "fought bare-knuckle in a caravan town's sand pit for a promoter's purse, and lost the last bout on purpose for the wrong man",
+  "personality": "big, sunny, easy to steer; does what he is told with a grin",
+  "expression": "a soft, eager-to-please smile, his eyes on whoever gives the orders",
+  "look": "a desert face: shaggy shoulder-length black hair, a thick short black beard, warm brown skin, soft dark eyes under heavy brows, a broad aquiline nose with a flattened bridge, a mature face",
+  "body_note": "huge warm-brown chest and arms bare in the open vest",
+  "rags": "a sleeveless dun sackcloth vest hanging open over his chest, patched at one hem, knee-length oatmeal trousers tied with a knotted cloth belt, bare feet",
+  "restraints": "none",
+  "keepsake": "a faded crimson sash end tied round one bicep, the last of his fighting colours",
+  "job_piece": "a wooden practice sword held loosely in one hand",
+  "colors": [
+   [
+    "dun sackcloth",
+    "#9a8463"
+   ],
+   [
+    "oatmeal",
+    "#cdbb98"
+   ],
+   [
+    "faded crimson",
+    "#a8434a"
+   ]
+  ],
+  "height_cm": 186
+ },
+ {
+  "id": "southerner-man/ranged",
+  "race": "southerner",
+  "gender": "man",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "indian",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Indian-style hunt-beater archer thrall",
+  "before": "shot game for a hill lord's hunting parties and kept the whole camp laughing between drives",
+  "personality": "loud, sunny, unsinkable; makes a game of every chore",
+  "expression": "a big, bright grin, white teeth flashing under the moustache",
+  "look": "an Indian-style face: thick wavy black hair tied back in a short tail, a full curled black moustache, warm brown skin, bright dark eyes with deep laugh lines, a broad strong nose, a wide jaw, a mature face",
+  "body_note": "massive warm-brown chest, belly and thighs bare",
+  "rags": "short frayed ash-grey trousers rolled above the knee, his chest bare, a frayed cloth belt knotted at the hip, bare feet",
+  "restraints": "none",
+  "keepsake": "a small jade-green glass bead earring in one ear",
+  "job_piece": "a quiver of blunt practice arrows held under one arm",
+  "colors": [
+   [
+    "ash grey",
+    "#9c9890"
+   ],
+   [
+    "bone",
+    "#d8cfbd"
+   ],
+   [
+    "jade green",
+    "#3f8f6a"
+   ]
+  ],
+  "height_cm": 184
+ },
+ {
+  "id": "southerner-man/magic",
+  "race": "southerner",
+  "gender": "man",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "lean",
+  "furry": "none",
+  "archetype_family": "golden himbo",
+  "temperament": "Docile",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "beach",
+  "skin": "tanned",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Island tide-caller thrall",
+  "before": "lit sea-glow lamps with a little water magic to call fish into a chief's nets",
+  "personality": "sweet, dreamy, willing; never argues",
+  "expression": "a soft, eager smile, the head tilted to listen",
+  "look": "a Polynesian islander face: long loose sun-bleached brown hair to the shoulder blades, clean-shaven, sun-tanned skin, gentle hazel-brown eyes, a broad soft nose, high wide cheekbones, a mature face",
+  "body_note": "lean sun-tanned chest and long arms",
+  "rags": "an open sleeveless shirt of faded bone-white linen hanging loose off his chest, knee-length sand-grey trousers rolled at the shin, a twisted-cloth belt, bare feet",
+  "restraints": "none",
+  "keepsake": "a turquoise shell bead on a cord round one ankle",
+  "job_piece": "a dim spell-lamp of greenish glass held in one hand",
+  "colors": [
+   [
+    "bone white",
+    "#e3dccb"
+   ],
+   [
+    "sand grey",
+    "#b3aa98"
+   ],
+   [
+    "turquoise",
+    "#3fb0b0"
+   ]
+  ],
+  "height_cm": 181
+ },
+ {
+  "id": "southerner-man/spirit",
+  "race": "southerner",
+  "gender": "man",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "jaded cynic",
+  "temperament": "Resigned",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Mediterranean charm-seller thrall",
+  "before": "sold smoke-cures and good-luck charms to sailors in a harbour town and believed in none of them by the end",
+  "personality": "dry, tired, wry; expects nothing from anyone",
+  "expression": "a tired, resigned half-smile under heavy lids",
+  "look": "a Mediterranean face: short greying black curls, a heavy greying stubble, olive skin, tired dark-brown eyes with heavy lids, a big aquiline nose, deep lines round the mouth, a mature face",
+  "body_note": "thick olive-skinned forearms and a round belly under the tunic",
+  "rags": "a long-sleeved faded oatmeal tunic belted at the waist and ending there, the sleeves pushed up and patched at the elbows, snug dun breeches to the shin, worn sandals",
+  "restraints": "rough rawhide cuffs at both wrists tied together with cord, and a hinged iron collar with a small iron ring at its front, hanging loose and low on his collarbones with clear space at his throat",
+  "keepsake": "a faded blue enamel earring",
+  "job_piece": "a bundle of dried hill herbs tied with string",
+  "colors": [
+   [
+    "oatmeal",
+    "#cbbb9b"
+   ],
+   [
+    "dun",
+    "#8f7d60"
+   ],
+   [
+    "faded blue",
+    "#5b7fa6"
+   ]
+  ],
+  "height_cm": 179
+ },
+ {
+  "id": "southerner-man/nature",
+  "race": "southerner",
+  "gender": "man",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "lecher",
+  "temperament": "Charmer",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "indian",
+  "skin": "tanned",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Indian-style rice-terrace farmer thrall",
+  "before": "worked a terraced paddy on a hill estate and charmed half the valley at every harvest dance",
+  "personality": "warm, flirty, easy charm; works with a wink",
+  "expression": "a warm, knowing wink and a crooked, dimpled smile",
+  "look": "an Indian-style face: short tousled black waves, a neat short black beard, sun-tanned skin, playful long-lashed dark eyes, a fine straight nose, a dimpled smile, a mature face",
+  "body_note": "sleek sun-tanned chest, abs and thighs",
+  "rags": "short undyed ash-white trousers rolled high on the thigh, his chest bare, a knotted strip of dun cloth for a belt, mud to the ankles",
+  "restraints": "none",
+  "keepsake": "a small brass hoop earring",
+  "job_piece": "a woven basket of rice seedlings on one hip",
+  "colors": [
+   [
+    "ash white",
+    "#ddd6c6"
+   ],
+   [
+    "dun",
+    "#8e7c5e"
+   ],
+   [
+    "brass",
+    "#b08d3c"
+   ]
+  ],
+  "height_cm": 182
+ },
+ {
+  "id": "southerner-man/athletics",
+  "race": "southerner",
+  "gender": "man",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "tribal",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Tribal cliff-path hauler thrall",
+  "before": "carried water and timber up the cliff paths of his clan's hill fort and was its strongest runner",
+  "personality": "quiet, patient, unbending; takes the weight without a word",
+  "expression": "a calm, tired, steady look, the jaw set",
+  "look": "a tribal face: a shaved head with a short black braid at the nape, a short black beard, warm brown skin, steady deep-set dark eyes, a broad soft nose, faded white dot paint on his cheekbones, a mature face",
+  "body_note": "massive warm-brown shoulders and arms",
+  "rags": "a long sleeveless knee-length tunic of coarse grey sackcloth, patched at the hem and belted with a twist of cloth, rough foot wraps",
+  "restraints": "none",
+  "keepsake": "a cord of red clay beads round one wrist",
+  "job_piece": "a heavy log carried on one shoulder",
+  "colors": [
+   [
+    "grey sackcloth",
+    "#8d8a80"
+   ],
+   [
+    "foot-wrap tan",
+    "#b39b78"
+   ],
+   [
+    "red clay",
+    "#b5553a"
+   ]
+  ],
+  "height_cm": 187
+ },
+ {
+  "id": "southerner-man/mining",
+  "race": "southerner",
+  "gender": "man",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "sly rogue",
+  "temperament": "Schemer",
+  "rags_cut": "open",
+  "bulge": "large",
+  "heritage": "beach",
+  "skin": "brown",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Island salt-pan digger thrall",
+  "before": "dug salt pans on a smugglers' atoll and skimmed every third sack for himself",
+  "personality": "sly, patient, always counting; smiles while he plans",
+  "expression": "a sly, knowing smirk, one eye narrowed",
+  "look": "a Polynesian islander face: long black hair in a high messy knot, a thin black moustache and chin beard, warm brown skin, narrow clever dark eyes, a broad soft nose, a crooked smile, a mature face",
+  "body_note": "huge warm-brown chest and arms dusted with salt",
+  "rags": "a sleeveless open vest of faded bone canvas over his bare chest, rough snug oatmeal trousers to the calf held by a cloth belt, bare feet",
+  "restraints": "plain rough iron manacles on both wrists, dark and worn, not joined",
+  "keepsake": "a cobalt-blue glass bead on a cord round one wrist",
+  "job_piece": "a short digging mattock in one hand",
+  "colors": [
+   [
+    "bone canvas",
+    "#d7cdb5"
+   ],
+   [
+    "oatmeal",
+    "#c4b291"
+   ],
+   [
+    "cobalt blue",
+    "#2f56a8"
+   ]
+  ],
+  "height_cm": 185
+ },
+ {
+  "id": "southerner-man/cooking",
+  "race": "southerner",
+  "gender": "man",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "showman",
+  "temperament": "Dramatic",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "desert",
+  "skin": "brown",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  },
+  "name": "Desert spit-roast cook thrall",
+  "before": "ran a smoking spit-roast stall in a desert bazaar and sang out every order like a herald",
+  "personality": "theatrical, loud, loves an audience even in irons",
+  "expression": "a wide, theatrical smile, the brows flung up",
+  "look": "a desert face: sleek black curls swept up off the brow, a sharp trimmed black beard, warm brown skin, bright expressive dark eyes, a long aquiline nose, a wide showman's mouth, a mature face",
+  "body_note": "sleek warm-brown chest and arms bare",
+  "rags": "short faded-grey trousers to mid-thigh, his chest bare, a smoke-stained bone-white cloth knotted at his hip for a belt, bare feet",
+  "restraints": "iron manacles on both wrists joined by a short iron chain, and a broad flat iron band of a collar with a short length of chain hanging from its side, loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a faded mustard-yellow headband knotted round his brow",
+  "job_piece": "a battered copper stew pot held in one arm",
+  "colors": [
+   [
+    "faded grey",
+    "#a19d95"
+   ],
+   [
+    "smoke bone",
+    "#d4c9b2"
+   ],
+   [
+    "mustard yellow",
+    "#d6a030"
+   ]
+  ],
+  "height_cm": 183
+ },
+ {
+  "id": "southerner-man/crafting",
+  "race": "southerner",
+  "gender": "man",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "nice guy",
+  "temperament": "Devoted",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Tribal drum-maker thrall",
+  "before": "stretched hides over carved drum shells for every village on his river",
+  "personality": "warm, loyal, quietly glad to help",
+  "expression": "a warm, devoted smile, the eyes soft",
+  "look": "a tribal face: shoulder-length black locks tied back with a cord, clean-shaven, sun-tanned skin, warm brown eyes, a broad soft nose, high cheekbones, a thin line of faded ochre paint along the jaw, a mature face",
+  "body_note": "lean-muscled sun-tanned chest and arms bare",
+  "rags": "a short undyed loincloth of pale bone cloth with a knotted cloth belt, his chest and legs bare, bare feet",
+  "restraints": "none",
+  "keepsake": "a small carved wooden fish painted ochre-red, on a cord round his neck",
+  "job_piece": "a half-carved wooden drum shell under one arm",
+  "colors": [
+   [
+    "bone cloth",
+    "#ddd2bb"
+   ],
+   [
+    "dun",
+    "#92805f"
+   ],
+   [
+    "ochre red",
+    "#b2552f"
+   ]
+  ],
+  "height_cm": 180
+ },
+ {
+  "id": "southerner-man/tailoring",
+  "race": "southerner",
+  "gender": "man",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "furry": "none",
+  "archetype_family": "smiling schemer",
+  "temperament": "Schemer",
+  "rags_cut": "covered",
+  "heritage": "desert",
+  "skin": "fair",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "body": "hunk",
+  "bulge": "none",
+  "name": "Desert bazaar-tailor thrall",
+  "before": "sewed and sold robes in a desert bazaar, and sold his customers' secrets on the side",
+  "personality": "smooth, polite, scheming; smiles and remembers everything",
+  "expression": "a sly, knowing smirk behind a polite bow of the head",
+  "look": "a desert face: oiled black hair combed back to the nape, a neat pointed black beard, fair sun-touched skin, sly kohl-lined dark eyes, a thin hooked aquiline nose, a mature face",
+  "body_note": "fair sun-touched hands and forearms",
+  "rags": "a long ash-grey tunic to the knee, patched neatly at the elbows with his own careful stitches, plain oatmeal trousers, worn slippers",
+  "restraints": "none",
+  "keepsake": "a silver thimble worn on one finger",
+  "job_piece": "a folded bolt of cloth with a needle stuck in it",
+  "colors": [
+   [
+    "ash grey",
+    "#a7a39b"
+   ],
+   [
+    "oatmeal",
+    "#cfc0a0"
+   ],
+   [
+    "silver",
+    "#c0c4c8"
+   ]
+  ],
+  "height_cm": 177
+ },
+ {
+  "id": "southerner-man/survival",
+  "race": "southerner",
+  "gender": "man",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "nervous wreck",
+  "temperament": "Fearful",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "moved_from": "Defiant",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Mediterranean goat-path guide thrall",
+  "before": "led shepherds and smugglers over an island's goat paths, always the first to hear a wolf",
+  "personality": "jumpy, kind, easily startled; huge and scared of everything",
+  "expression": "wide, frightened eyes, the heavy brows raised in worry",
+  "look": "a Mediterranean face: short tight black curls, a thick black beard, olive skin, wide worried brown eyes, a heavy brow, a broad crooked nose, a mature face",
+  "body_note": "huge olive-skinned arms and shoulders",
+  "rags": "a dun sackcloth tunic wrapped snug round his broad chest and bound tight at the waist with a cloth strip, snug grey breeches wrapped at the calves, bare feet",
+  "restraints": "a thin hammered iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a small copper goat-bell on a cord at his wrist",
+  "job_piece": "a bundle of firewood carried against one hip",
+  "colors": [
+   [
+    "dun",
+    "#9b8664"
+   ],
+   [
+    "faded grey",
+    "#959089"
+   ],
+   [
+    "copper",
+    "#b46f3a"
+   ]
+  ],
+  "height_cm": 186
+ },
+ {
+  "id": "southerner-man/artistry",
+  "race": "southerner",
+  "gender": "man",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "hot-blooded hero",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "desert",
+  "skin": "tanned",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  },
+  "name": "Desert oud-player thrall",
+  "before": "played the oud and sang rebel songs in caravan camps until a governor wanted him silenced",
+  "personality": "hot-headed, proud, loud; hates his chains",
+  "expression": "an angry, defiant glare, the teeth bared",
+  "look": "a desert face: wild shoulder-length black curls, a full rough black beard, sun-tanned skin, fierce dark eyes under heavy brows, a broad aquiline nose, a mature face",
+  "body_note": "thick sun-tanned chest and round belly under the wraps",
+  "rags": "strips of oatmeal linen wrapped snug across his chest and belly and tied at the side, snug ash-brown trousers, bare feet",
+  "restraints": "heavy iron manacles on both wrists joined by a short iron chain, and a riveted iron collar with a short length of chain hanging from its side, loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a faded emerald tassel tied in his curls",
+  "job_piece": "a battered wooden oud with two strings left",
+  "colors": [
+   [
+    "oatmeal",
+    "#cbbd9f"
+   ],
+   [
+    "ash brown",
+    "#7d6c5a"
+   ],
+   [
+    "faded emerald",
+    "#3f7e5c"
+   ]
+  ],
+  "height_cm": 182
+ },
+ {
+  "id": "southerner-man/negotiation",
+  "race": "southerner",
+  "gender": "man",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Tribal salt-trader thrall",
+  "before": "traded salt and dried fish between river villages, too soft-hearted to haggle hard",
+  "personality": "gentle, agreeable, slow to anger; eager to please",
+  "expression": "a soft, eager-to-please smile",
+  "look": "a tribal face: short black hair in small twists, clean-shaven, sun-tanned skin, gentle wide-set brown eyes, a broad soft nose, a strong square jaw, a mature face",
+  "body_note": "broad sun-tanned shoulders and arms",
+  "rags": "a long-sleeved grey-brown tunic ending at the waist, belted snug, the sleeves rolled to the elbow, fitted oatmeal trousers to the ankle, rough sandals",
+  "restraints": "none",
+  "keepsake": "a necklace of yellow seed beads",
+  "job_piece": "a small sack of salt held in one arm",
+  "colors": [
+   [
+    "grey-brown",
+    "#857868"
+   ],
+   [
+    "oatmeal",
+    "#c8b896"
+   ],
+   [
+    "seed yellow",
+    "#d8b43a"
+   ]
+  ],
+  "height_cm": 184
+ },
+ {
+  "id": "southerner-man/leadership",
+  "race": "southerner",
+  "gender": "man",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "daddy",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "tribal",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Tribal hunt-band elder thrall",
+  "before": "led his village's hunting band for twenty winters and walked into captivity so the others could run",
+  "personality": "steady, fatherly, patient; carries everyone's load",
+  "expression": "a calm, tired, steady look, a faint kind crease at the eyes",
+  "look": "a tribal face: a grey-streaked black crest of hair tied back, a grey stubble beard, warm brown skin, deep-set kind eyes with crow's feet, a wide flat nose, a heavy brow, a weathered mature face",
+  "body_note": "broad warm-brown chest and round belly",
+  "rags": "a dun cloth wrapped snug over one shoulder and round his chest, bound at the waist with a twisted belt, snug bone-grey breeches, bare feet",
+  "restraints": "none",
+  "keepsake": "a blue-dyed feather tied in one braid",
+  "job_piece": "a big wooden water bucket in one hand",
+  "colors": [
+   [
+    "dun",
+    "#998566"
+   ],
+   [
+    "bone grey",
+    "#b8b2a5"
+   ],
+   [
+    "feather blue",
+    "#3b6fb0"
+   ]
+  ],
+  "height_cm": 188
+ },
+ {
+  "id": "southerner-man/intimidation",
+  "race": "southerner",
+  "gender": "man",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "mature",
+  "furry": "none",
+  "archetype_family": "laid-back",
+  "temperament": "Unruffled",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "beach",
+  "skin": "tanned",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  },
+  "name": "Island harbour debt-collector thrall",
+  "before": "collected debts for a harbour boss without ever raising his voice",
+  "personality": "unbothered, easy, quietly amused; nothing rattles him",
+  "expression": "a calm, amused half-smile",
+  "look": "a Polynesian islander face: short grey-streaked black hair, a trimmed grey-streaked beard, weathered sun-tanned skin, calm heavy-lidded dark eyes, a broad soft nose, deep laugh lines, a mature older face",
+  "body_note": "broad sun-tanned chest and weathered arms",
+  "rags": "an open sleeveless shirt of faded sand linen hanging loose over his chest, knee-length ash trousers, a knotted cloth belt, bare feet",
+  "restraints": "rough rawhide cuffs at both wrists tied together with cord, and a broad flat iron collar with a short length of chain hanging from its side, loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a coral-red cord ring knotted round one finger",
+  "job_piece": "a heavy coil of mooring line over one arm",
+  "colors": [
+   [
+    "sand linen",
+    "#d2c3a3"
+   ],
+   [
+    "ash",
+    "#9e9a91"
+   ],
+   [
+    "coral red",
+    "#d0564a"
+   ]
+  ],
+  "height_cm": 180
+ },
+ {
+  "id": "southerner-man/lore",
+  "race": "southerner",
+  "gender": "man",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "tough survivor",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "bulge": "large",
+  "heritage": "beach",
+  "skin": "fair",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Island star-path keeper thrall",
+  "before": "kept his island's family lines and star-paths by heart and in knotted cords",
+  "personality": "tough, patient, unbreakable; endures and remembers",
+  "expression": "a calm, steady look, tired at the eyes",
+  "look": "a Polynesian islander face: long wavy black hair loose to the shoulders, clean-shaven, fair skin freckled by the sun, steady dark eyes, a broad soft nose, wide cheekbones, a mature face",
+  "body_note": "huge fair-skinned chest and arms, sun-freckled",
+  "rags": "an open sleeveless vest of faded oatmeal sackcloth over his bare chest, fitted grey knee breeches tied with a cloth belt, bare feet",
+  "restraints": "rough rawhide cuffs at both wrists tied together with cord, and a thin hammered iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a carved turtle of green stone on a cord",
+  "job_piece": "a bundle of knotted record cords in one hand",
+  "colors": [
+   [
+    "oatmeal",
+    "#cbb995"
+   ],
+   [
+    "grey",
+    "#8f8d88"
+   ],
+   [
+    "green stone",
+    "#4f8f73"
+   ]
+  ],
+  "height_cm": 183
+ },
+ {
+  "id": "southerner-man/smithing",
+  "race": "southerner",
+  "gender": "man",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "furry": "none",
+  "archetype_family": "holy saint",
+  "temperament": "Serene",
+  "rags_cut": "covered",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "body": "bara",
+  "bulge": "none",
+  "name": "Mediterranean bronze-caster thrall",
+  "before": "cast bronze pots and bells in a quiet hill foundry and hummed at the furnace",
+  "personality": "gentle, patient, at peace; works as if it were a calm art",
+  "expression": "a calm, peaceful half-smile",
+  "look": "a Mediterranean face: short wavy black hair, a full soft black beard, olive skin, calm half-lidded brown eyes, a straight strong nose, a mature face",
+  "body_note": "massive olive-skinned forearms and shoulders",
+  "rags": "a long knee-length tunic of soot-grey canvas with scorched sleeves rolled to the elbow, a scorched apron strip, belted with a cloth, bare feet",
+  "restraints": "none",
+  "keepsake": "a faded indigo cloth band round his forehead",
+  "job_piece": "a small smith's hammer in one hand",
+  "colors": [
+   [
+    "soot grey",
+    "#6f6b66"
+   ],
+   [
+    "scorched tan",
+    "#a88a62"
+   ],
+   [
+    "indigo",
+    "#3e4f86"
+   ]
+  ],
+  "height_cm": 185
+ },
+ {
+  "id": "southerner-man/roguery",
+  "race": "southerner",
+  "gender": "man",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "beach",
+  "skin": "brown",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Island dock pickpocket thrall",
+  "before": "picked pockets on the trading docks and talked his way out of trouble every time but the last",
+  "personality": "bright, cheeky, bouncing back; laughs at his own luck",
+  "expression": "a big, bright cheeky grin",
+  "look": "a Polynesian islander face: long black hair tied up in a stubby knot, a thin moustache, warm brown skin, quick laughing brown eyes, a broad soft nose, a gap-toothed grin, a mature face",
+  "body_note": "warm-brown forearms and calves",
+  "rags": "a long-sleeved patched knee-length tunic of faded bone linen, belted with a knotted cloth, short sand trousers beneath, bare feet",
+  "restraints": "none",
+  "keepsake": "a stolen gold coin with a hole through it, on a cord at his wrist",
+  "job_piece": "a twig broom in one hand",
+  "colors": [
+   [
+    "bone linen",
+    "#ddd3bf"
+   ],
+   [
+    "sand",
+    "#c2ad86"
+   ],
+   [
+    "gold",
+    "#d4a640"
+   ]
+  ],
+  "height_cm": 179
+ },
+ {
+  "id": "southerner-man/animal-handling",
+  "race": "southerner",
+  "gender": "man",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "bear",
+  "furry": "none",
+  "archetype_family": "sadistic villain",
+  "temperament": "Menacing",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "heritage": "indian",
+  "skin": "brown",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Indian-style elephant-driver thrall",
+  "before": "drove a war elephant for a cruel prince and enjoyed the work far too much",
+  "personality": "soft-voiced, patient, cruel underneath",
+  "expression": "a calm, chilling smile, the eyes flat",
+  "look": "an Indian-style face: long black hair in a heavy knot, a thick curled black moustache and short beard, warm brown skin, flat heavy-lidded black eyes, a hooked aquiline nose, a mature face",
+  "body_note": "huge warm-brown chest and belly",
+  "rags": "a short dun loincloth tied snug at the hips, his chest and thighs bare, bare feet",
+  "restraints": "a broad, heavy iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "keepsake": "a heavy maroon stone ring on one thumb",
+  "job_piece": "a heavy bucket of fodder in one hand",
+  "colors": [
+   [
+    "dun",
+    "#93805f"
+   ],
+   [
+    "ash",
+    "#a59f94"
+   ],
+   [
+    "maroon",
+    "#7a2a33"
+   ]
+  ],
+  "height_cm": 188
+ },
+ {
+  "id": "southerner-man/doctor",
+  "race": "southerner",
+  "gender": "man",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "proud warrior",
+  "temperament": "Defiant",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "indian",
+  "skin": "tanned",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Indian-style fort bonesetter thrall",
+  "before": "set bones for a hill fort's wrestlers and guards until the fort fell",
+  "personality": "proud, fierce, unbowed; refuses to thank anyone",
+  "expression": "an angry, defiant glare, the jaw clenched",
+  "look": "an Indian-style face: short thick black hair, a trimmed black moustache, sun-tanned skin, fierce black eyes under thick straight brows, a strong high nose, a hard mouth, a mature face",
+  "body_note": "lean-muscled sun-tanned chest and arms",
+  "rags": "short frayed bone-grey trousers to mid-thigh with a knotted cloth belt, his chest bare, a cloth bag of bandages slung at one hip, bare feet",
+  "restraints": "heavy iron manacles on both wrists joined by a short iron chain",
+  "keepsake": "a faded orange cloth band tied round one forearm",
+  "job_piece": "a roll of clean bandage cloth",
+  "colors": [
+   [
+    "bone grey",
+    "#c3bdb1"
+   ],
+   [
+    "dun",
+    "#8b7a60"
+   ],
+   [
+    "faded orange",
+    "#d0803a"
+   ]
+  ],
+  "height_cm": 181
+ },
+ {
+  "id": "southerner-man/alchemy",
+  "race": "southerner",
+  "gender": "man",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   175,
+   188
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "laid-back",
+  "temperament": "Unruffled",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy wooden block locked round one ankle"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Mediterranean perfume-distiller thrall",
+  "before": "distilled lemon and rose waters in a harbour shop and never once hurried a batch",
+  "personality": "relaxed, unhurried, quietly amused",
+  "expression": "a lazy, amused half-smile",
+  "look": "a Mediterranean face: long wavy black hair tied low, heavy stubble, light olive skin, relaxed hazel eyes, a straight nose, full lips, a mature face",
+  "body_note": "light olive skin on the shoulders and arms",
+  "rags": "a snug sleeveless tunic of faded ash linen belted tight at the waist with a cloth sash, fitted grey trousers to the ankle, bare feet",
+  "restraints": "a hinged iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and a heavy wooden block locked round one ankle",
+  "keepsake": "a lemon-yellow silk kerchief knotted round his wrist",
+  "job_piece": "a glass flask of rosewater in one hand",
+  "colors": [
+   [
+    "ash linen",
+    "#b4aea2"
+   ],
+   [
+    "grey",
+    "#8c8a86"
+   ],
+   [
+    "lemon yellow",
+    "#e2cc4a"
+   ]
+  ],
+  "height_cm": 180
+ }
+]
