@@ -684,4 +684,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0807](D-0807-as-built-the-forge-building-its-research-price-need-table-and-named-upgrades.md) | "As built: the Forge building, its research, price, need table and named upgrades (readings of D-0802 and D-0803)" | accepted | claude | 2026-11-16 |
 | [D-0808](D-0808-a-material-about-every-two-to-four-weeks-once-the-forge-stands.md) | A Material about every two to four weeks, once the Forge stands | accepted | designer | 2026-11-16 |
 | [D-0809](D-0809-housing-caps-rooms-4-8-12-15-17-cells-2-2-4-8-10-past-the-cap-a-steep-soft-cap.md) | "Housing caps: rooms 4 / 8 / 12 / 15 / 17, cells 2 / 2 / 4 / 8 / 10; past the cap a steep soft cap; adding bodies must compete with improving them from mid game" | accepted | designer | 2026-11-16 |
+| [D-0810](D-0810-mercs-and-thralls-share-one-housing-limit-a-thrall-counts-0-8-of-a-merc.md) | Mercs and thralls share one housing limit; a thrall counts 0.8 of a merc | accepted | designer | 2026-11-16 |
 <!-- index:end -->
