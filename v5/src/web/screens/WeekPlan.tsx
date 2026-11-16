@@ -36,6 +36,7 @@ function head(w: PlanWarning): { icon: string; title: string; tone: 'bad' | 'war
     case 'hungry': return { icon: '🍽️', title: 'Hungry', tone: 'warn' };
     case 'thirsty': return { icon: '🥤', title: 'Thirsty', tone: 'warn' };
     case 'medicine': return { icon: '💊', title: 'No medicine', tone: 'bad' };
+    case 'forge': return { icon: '🔨', title: 'Forge idle', tone: 'warn' };
     case 'forecast': return { icon: '❄️', title: w.n ? `${w.n} wk` : 'Winter', tone: 'warn' };
     case 'idle': return { icon: '💤', title: `${w.units?.length ?? 0} idle`, tone: 'warn' };
     case 'unstaffed': return { icon: need, title: `${w.building} empty`, tone: 'bad' };

@@ -268,8 +268,10 @@ export const goldLevelCap = (name: string, tier: number): number | null => (isPr
 
 /** The one relic-slot upgrade: a Research node in the Production tab, open once any building reaches tier 2 (base.md Open details). */
 export const RELIC_NODE = 'Relic slots';
-/** D-0799 (designer: "clicking stuff to unlock features is fun"): the Smithy's tier-1 upgrade that opens the relic forge (roster's forgeOpen). */
-export const FORGE_NODE = 'special:Relic forge';
+/** D-0802, D-0803: the Forge, the relic forge's own building (one Forger, one Material place; roster's forgeOpen is "it stands"). */
+export const FORGE = 'Forge';
+/** D-0803: the Forge's named upgrades (one a tier, no goods drawn): each adds P.forge.upgradeMod to its mods for good. */
+export const isForgeUpgrade = (building: string, n: Pick<NodeDef, 'kind'>): boolean => building === FORGE && n.kind === 'special';
 /** D-0799: the Infirmary's tier-1 upgrade that opens its Patient beds (rules' activeSlots; none before it). */
 export const BEDS_NODE = 'special:Patient beds';
 /** D-0549: the one Auto tiles research: a paid (gold only) Research node, open once any production building reaches tier 2. */

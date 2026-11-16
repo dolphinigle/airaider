@@ -110,7 +110,7 @@ The card shows, before the pick (D-0305, D-0310):
 
 - **A material ticket is identified into a Material** (D-0304, D-0427): a base star, a level, 1 to 2 found qualities with stars (Element, Style, Attribute), and its ticket's Type leans and Skill leans with their strengths, kept for the forge (D-0466 item 5, D-0472 item 7). It never holds a Skill quality, and it has no mods. Detail: [mercs.md](mercs.md), [forge.md](forge.md).
 - **Materials are rare and drop only once the forge is unlocked** (D-0426, D-0427). Raw relics no longer drop (D-0427).
-- **An identified Material is sold or forged into a relic** at the forge for gold: pick the Type, optionally the Skill quality; the picks cost Craftsmanship (D-0427). The whole forge is in [forge.md](forge.md).
+- **An identified Material is sold or forged into a relic** at the Forge: put it on the Forge's Material place, order the Type, optionally the Skill quality (the picks cost Craftsmanship), and give it a Forger; the relic is made as the week ends, for gold (D-0427, D-0802). The whole forge is in [forge.md](forge.md).
 
 ## The Market
 
@@ -142,7 +142,7 @@ The card shows, before the pick (D-0305, D-0310):
 - **Board quality via the star:** the level stays set by the roster (above); War Room output raises the odds of a quest star of 2★ and up (1★ by default), a star makes the card richer only: the budget +40% a star (D-0477), the foes unchanged (D-0507 item 3, D-0518; was ×1.05 a star, D-0477, and v4's ×1.1, which made speccing into the War Room pay less than spreading, E-0136). Claude's reading of D-0305 rule 6.
 - **Targeting stays set** until the player changes it; each board reads the setting as it stood when the week before ended. Claude's reading.
 - **Drop count:** easy 1, medium 2, hard 3 drop slots, the rest gold; the boss's node always holds a drop when any is dealt. Claude's reading.
-- **Drop mix** (D-0426 item 4, Claude's reading: quest drops are mostly gold and goods): a plain slot pays gold 30% of the time (its share stays in the gold), a goods bundle 25%, an Unknown 45%, the Unknown's kind by weight recruit 30, captive 20 (only once the pens stand, D-0428), Material 2 (only once the Smithy stands): about 1 Unknown in 26, so a few Materials per 100 weeks of play. The War Room's ticked kinds tilt it ×3. These replace balance.md's old split (recruit 30, captive 20, material 25 of 75). The Market's wares, premium tickets and a free Unknown draw the same kinds by the same weights.
+- **Drop mix** (D-0426 item 4, Claude's reading: quest drops are mostly gold and goods): a plain slot pays gold 30% of the time (its share stays in the gold), a goods bundle 25%, an Unknown 45%, the Unknown's kind by weight recruit 30, captive 20 (only once the pens stand, D-0428), Material 2 (only once the Forge stands, D-0802): about 1 Unknown in 26, so a few Materials per 100 weeks of play. The War Room's ticked kinds tilt it ×3. These replace balance.md's old split (recruit 30, captive 20, material 25 of 75). The Market's wares, premium tickets and a free Unknown draw the same kinds by the same weights.
 - **Drop levels:** quest Unknowns carry the quest's level; their quality star (the lean budget, D-0472 item 1) is 1★, with ½★ steps more likely on higher-star quests. Claude's reading of D-0299.
 - **Goods drops** are dealt from goods whose tier is at most the base's highest unlocked tier + 1; three in four are a good the base uses or builds with (last week's used goods and the build materials up to its next tier step), the rest any such good. Claude's reading (E-0039 round 2: random goods piled unused).
 - **The wanted drop** may also be one Unknown kind, not only a good: a recruit or (once the pens stand) a captive, never a Material (D-0426 item 4: a Material is a rare find, so the War Room cannot order one; an old save's Material tick is cleared on load). A targeted goods bundle takes at most 50% of the budget (sketch). Claude's reading of D-0305.
@@ -202,7 +202,7 @@ None.
 24. Materials drop only once the forge is unlocked, and no relic Unknown exists (D-0426, D-0427).
 24a. Materials are rare (a few per 100 weeks), never a War Room target; most drop slots pay gold or goods; every rare find (a Material, a high-star Unknown or Stranger, a Prestige prize) has a reveal moment in both UIs (D-0426 item 4).
 25. An identified Material has 1 to 2 found qualities (Element, Style, Attribute) and no Skill quality (D-0427).
-26. Forging needs an identified Material and gold, and no worker; its rules are forge.md's (D-0427).
+26. Forging needs an identified Material on the Forge with its order, a Forger at work that week, and gold; the relic comes as the week ends; its rules are forge.md's (D-0427, D-0802).
 27. Identified Materials and relics can be sold (D-0301, D-0304, D-0427).
 28. Without a Trader the Market sells a small stock; a Trader opens the full stall and premium tickets; selling works without one; higher Trader output raises the wares' mean star, never lowers a price (D-0300, D-0329).
 29. The Market sells every Unknown kind its unlocks allow and goods; a bought Unknown always costs more than its sale value (D-0300, D-0305, D-0426, D-0428).

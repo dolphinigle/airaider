@@ -199,7 +199,7 @@ Every relic has the same shape (D-0299, D-0427):
 - **Relics have effects through their slot** (D-0427): an Attribute quality on a merc's equipped relic applies to that merc, and a trait carries a mild effect. What a Skill quality does on an equipped merc, and an Attribute quality in a building slot, are open ([forge.md](forge.md)).
 
 ### Where relics come from
-- **Raw relics no longer drop** (D-0427). A Material is found rarely, once the forge is unlocked (D-0426), as an Unidentified item that is identified instantly ([quests.md](quests.md)), then forged into a relic ([forge.md](forge.md)).
+- **Raw relics no longer drop** (D-0427). A Material is found rarely, once the Forge is built (D-0426, D-0802), as an Unidentified item that is identified instantly ([quests.md](quests.md)), then forged into a relic ([forge.md](forge.md)).
 - **A Material is identified with the same picker as mercs** (D-0299, D-0304): the engine rolls the count of found qualities (1 to 2) and each one's star (on the one fixed curve from 1★, a found-quality lean that applied a floor, capped by its level; D-0464, D-0466); one is completely random; the AI picks the rest from an engine deal and names it from the ticket's text. Without the AI, the engine's deal stands. A Material never holds a Skill quality; the forge adds it (D-0427).
 
 ### Relic slots and the rating
@@ -208,7 +208,7 @@ Every relic has the same shape (D-0299, D-0427):
 - **Score = Craftsmanship stars + the stars of every wanted quality the relic has,** plus trait bonuses; more is better, nothing caps at a grade (D-0299, D-0300, D-0427).
 - **What a slot wants** (D-0299, D-0303, D-0427): a Type to fit (a gate, not a want), then wants that raise the score:
   - A building's slot: its Job's skill, the Style its theme sets, and one random want from the engine.
-  - A merc's room: follows the merc; the AI picks the Type, one Style and one quality from a deal (the merc's race's Style dealt about half the time), and the engine adds one random want. The merc's equipped slot is gated to a Type the AI picks the same way.
+  - A merc's room: follows the merc; the AI picks the Type, one Style and one quality from a deal (the merc's race's Style dealt about half the time), and the engine adds one random want; the three are always distinct (a repeated want would count twice in the slot score; built 2026-11-16). The merc's equipped slot is gated to a Type the AI picks the same way.
 - **What the score does:** in a building, a small building mod (a trinket); in a room, that merc's Morale; in an equipped slot, an Attribute quality applies to that merc; in a cell, that thrall's Terror (D-0299, D-0300, D-0303, D-0427, D-0428). Each placed relic also adds a little Prestige: [prestige.md](prestige.md) (D-0292).
 - **Relics move freely between slots;** nothing rewards rotating them (D-0292).
 - **Relics sell for gold,** the emergency gold (D-0291, D-0301); a Contracts Office relic buyer asks a Type and optionally a quality or trait, and may pay a fixed price above that floor for a matching relic (D-0405, D-0427).

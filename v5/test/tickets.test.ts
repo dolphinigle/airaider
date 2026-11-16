@@ -3,7 +3,7 @@
 // curve; a unit ticket's star is computed from its leans (a label); a unit's star is its best skill star, display only; a
 // Material keeps an inherent star and the pull ladder, its Type leans price the forge's Type by strength.
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeSmithy, openBeds, openForgeNode } from './unlock-helpers';
+import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
 import { P, choices, newGame, step } from '../src/engine';
 import {
   dealMaterialLeans, dealUnitLeans, forgePreview, leanText, levelStarCap, newMaterial, newMerc, newTicket, rollCurve, rollLeans, starCurve,
@@ -119,7 +119,7 @@ describe('D-0466 item 4: the ticket star, the budget and the value', () => {
 describe('D-0466: every ticket\'s leans appear in the reveal as given (engine first, D-0467)', () => {
   it('recruits, captives and Materials: the met unit and the Material carry the ticket\'s leans in order with their rolls; the event names each', () => {
     let s = plan(newGame({ seed: 12 }), 'unknowns');
-    s.base.buildings.Smithy = forgeSmithy(9);
+    s.base.buildings.Forge = forgeBuilding(9);
     const ts = [newTicket(s, 'recruit', 4, 1, 'inn'), newTicket(s, 'captive', 3.5, 3, 'quest'), newTicket(s, 'recruit', 5, 1, 'market'), newTicket(s, 'material', 4, 12, 'quest')];
     for (const t of ts) expect(t.leans.length).toBeGreaterThan(0);
     s.roster.tickets.push(...ts);
@@ -222,11 +222,11 @@ describe('D-0466 items 5, 8: Materials', () => {
     expect(typeCost(g, 'Decor')).toBe(P.forge.offType);
     // the forge preview: the Type's cost line and the expected Craftsmanship follow the strength
     const s = newGame({ seed: 17 });
-    s.base.buildings.Smithy = forgeSmithy(9); s.gold = 5000;
+    s.base.buildings.Forge = forgeBuilding(9); s.gold = 5000;
     const mat = newMaterial(s, 3, 9, 'x', [{ group: 'Trait', kind: 'Type', name: 'Tool', strength: 'probably' }]);
     s.roster.materials.push(mat);
     for (const m of s.roster.mercs) for (const k of ['Smithing', 'Crafting', 'Artistry', 'Tailoring', 'Lore', 'Cooking', 'Alchemy', 'Doctor'] as SkillName[]) m.skills[k] = { star: 3, level: 9, xp: 0 };
-    const at = (type: 'Tool' | 'Decor'): number => forgePreview(s, { material: mat.id, type, skill: null, stars: 1 })!.expected;
+    const at = (type: 'Tool' | 'Decor'): number => forgePreview(s, { material: mat.id, type, skill: null, stars: 1 }, 99)!.expected; // D-0802: the Forge's work meets the need
     expect(at('Tool')).toBeCloseTo(mat.star - P.forge.offType * 0.25, 9); // from the Material's own base star (its reveal may climb the 3)
     expect(at('Decor')).toBeCloseTo(mat.star - P.forge.offType, 9);
     expect(forgePreview(s, { material: mat.id, type: 'Tool', skill: null, stars: 1 })!.lines[0]!.label).toContain('Probably Type lean');

@@ -20,7 +20,7 @@ import type { ContractsCommand, ContractsEvent, ContractsState } from './contrac
 export type ScreenName =
   | 'board' | 'base' | 'run' | 'reward' | 'report'
   | 'jobs' | 'building' | 'dorm' | 'cells' | 'roster' | 'merc' | 'unknowns' | 'needs' | 'stock' | 'market' | 'research' | 'prestige' | 'training' | 'contracts' | 'weekplan' | 'forge' | 'pens';
-/** `id`: the open building's name (building), the merc's or thrall's id (merc), the research tab or building tree (research). `forge` (D-0427): the Smithy's forge. `pens` (D-0428): the captives in the Captives' Yard. */
+/** `id`: the open building's name (building), the merc's or thrall's id (merc), the research tab or building tree (research). `forge` (D-0427, D-0802): the Forge building's screen (its Forger, Material place and order). `pens` (D-0428): the captives in the Captives' Yard. */
 export interface Screen { name: ScreenName; id?: string; from?: ScreenName } // from: where `back` returns (board or base)
 
 /**
@@ -128,6 +128,7 @@ export interface WeekReport {
   decay?: { goods: Record<string, number>; gold: number }; // D-0790: what the week's decay took (in `net` and in the gold before / after already)
   morale: { unit: string; before: number; after: number; level: number }[]; // Morale/Terror and the level it supports
   wages: number;
+  forged?: { relic: string; expected: number; work: number; need: number; gold: number; by: string } | null; // D-0802: the relic the Forge made this week (the report's reveal), its work against the Material's need
   treatment?: number;                    // D-0662: the treatment fees paid this week (absent on an old save's report)
   gold?: { before: number; after: number }; // gold as the week resolves and after it (absent on an old save's report)
   prestige: { held: number; inUse: number };

@@ -9,8 +9,8 @@ import { skillLevel } from '../roster';
 import type { SkillName } from '../data';
 import { loanedOut } from '../contracts/read';
 import { awayNow, taughtStudents } from './training';
-import { activeNodes, activeSlots, buildingModParts, jobsOf, nodeEffs, sumMods, workerMods, workerW } from './rules';
-import { NEED_OF, goodValue, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, treeOf, type NodeDef } from './tree';
+import { activeNodes, activeSlots, buildingModParts, jobsOf, nodeEffs, sumMods, workJob, workerMods, workerW } from './rules';
+import { FORGE, NEED_OF, goodValue, isDread, isForgeUpgrade, isHousing, isPrestigeBuilding, isProduction, needItems, treeOf, type NodeDef } from './tree';
 import { outputMult } from '../events/read';
 import { autoOn, autoPaint, boostMods, planTiles, type PlanWorker } from './tiles';
 
@@ -30,7 +30,7 @@ export function staffOf(s: GameState, b: BuildingState, ctx: WpCtx, act = active
   const jobs = jobsOf(b.name), wi = jobs.findIndex(j => j.kind === 'worker');
   // present workers in the worker Job (the first `activeSlots` hold the usable slots)
   const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !ctx.gone.has(m.id) && !ctx.taught.has(m.id));
-  const powers = present.map(m => workerW(m, jobs[wi]!) * (1 + workerMods(m, jobs[wi]!, b)));
+  const powers = present.map(m => { const j = workJob(s, b.name, jobs[wi]!, m); return workerW(m, j) * (1 + workerMods(m, j, b)); }); // D-0802: the Forger at the ordered Type's skill
   return { present, powers, raw: powers.reduce((a, x) => a + x, 0) };
 }
 
@@ -119,9 +119,9 @@ const planWorkers = (st: Staff, name: string): PlanWorker[] => {
 
 /** One worker's share of a Job's work points as runHomeWork would count it now, toggles not counted (the Job board's and Building card's preview). */
 export function workerWp(s: GameState, m: Merc, building: string, job: number): number {
-  const b = s.base.buildings[building], j = jobsOf(building)[job];
-  if (!b || !j || j.kind !== 'worker') return 0;
-  const E = 1 + sumMods(buildingModParts(s, b, activeNodes(s, b), 0));
+  const b = s.base.buildings[building], j0 = jobsOf(building)[job];
+  if (!b || !j0 || j0.kind !== 'worker') return 0;
+  const j = workJob(s, building, j0, m), E = 1 + sumMods(buildingModParts(s, b, activeNodes(s, b), 0));
   return workerW(m, j) * (1 + workerMods(m, j, b)) * E * b.eff;
 }
 
@@ -137,7 +137,7 @@ export function servicePoints(s: GameState, name: string): number {
 export interface Raise { part: 'base' | 'eff'; of: string; amount: number; unit: '%' | 'work' | 'points' }
 
 /** The word a building's work and percentages are "of": its need ("Food"), "Prestige", else "output". */
-export const ofWord = (name: string): string => NEED_OF[name] ?? (isPrestigeBuilding(name) ? 'Prestige' : 'output');
+export const ofWord = (name: string): string => NEED_OF[name] ?? (isPrestigeBuilding(name) ? 'Prestige' : name === FORGE ? 'Forge work' : 'output');
 
 /** A need or dread item's points a merc (a thrall): the goods consumed feed the Morale building's Base (D-0492, wp-model.md). */
 export const itemPoints = (need: string, tier: number): number => (P.morale.itemPoints[tier - 1] ?? 0) * (isDread(need) ? P.morale.dreadFactor : 1);
@@ -158,6 +158,7 @@ export function raisesOf(name: string, n: NodeDef): Raise[] {
     if (isHousing(name)) return [];
     return [effRaise(of, Math.round(P.base.tierStepMod * 100))];
   }
+  if (isForgeUpgrade(name, n)) return [effRaise(of, Math.round(P.forge.upgradeMod * 100))]; // D-0803: the Forge's named upgrades
   if (n.kind === 'toggle' || n.kind === 'special') {
     if (n.item) { const it = needItems(n.item).find(i => i.node === n.id); return [itemRaise(n.item, it?.tier ?? n.tier)]; }
     return n.kind === 'toggle' ? [effRaise(of, Math.round(P.base.toggleMod * 100))] : [];

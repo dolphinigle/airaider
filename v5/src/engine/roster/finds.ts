@@ -59,7 +59,7 @@ export function findView(s: GameState, f: { kind: FindKind; ref: string }): Find
     return { name: m.name, lines: [unitSummary(m), `Who they are: ${whoText(m)}`, `Leans: ${leanResultsText(m.leans)}`, ...(m.backstory ? [m.backstory] : [])], where, unit: m };
   }
   const g = ro.materials.find(x => x.id === f.ref);
-  if (g) return { name: `${g.name} ${starText(g.star)}`, lines: [materialSummary(g), ...(g.text ? [g.text] : [])], where: forgeOpen(s) ? 'Materials: forge it at the Smithy' : "Materials: forge it once the Smithy's Relic Forge upgrade is bought", material: g };
+  if (g) return { name: `${g.name} ${starText(g.star)}`, lines: [materialSummary(g), ...(g.text ? [g.text] : [])], where: forgeOpen(s) ? 'Materials: put it on the Forge with an order and a Forger' : 'Materials: forge it once the Forge is built (research it on the Prestige tab)', material: g };
   const r = ro.relics.find(x => x.id === f.ref);
   if (r) return { name: `${r.name} ${starText(r.star)}`, lines: [relicSummary(r), ...(r.text ? [r.text] : [])], where: r.slot ? 'placed' : 'Stock: place it in a slot that takes its Type', relic: r };
   return null;
