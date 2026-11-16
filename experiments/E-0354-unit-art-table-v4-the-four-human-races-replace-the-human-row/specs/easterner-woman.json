@@ -1672,16 +1672,16 @@
    "body_note": "snow-pale bare shoulders and one long leg",
    "dress": "eastern"
   },
-  "name": "Japanese dreamy yuki-onna",
+  "name": "Japanese dreamy snow witch",
   "race": "easterner",
   "gender": "woman",
   "skill": "Frost",
   "furry": false,
-  "body": "a slender, willowy adult build: long legs, a slim waist, a modest bust, slender arms, snow-pale skin on her bare shoulders and one long leg",
+  "body": "a slender, willowy adult build: long legs, a slim waist, a modest bust, slender arms, snow-pale skin on her bare shoulders",
   "face": "a Japanese face: long narrow single-lidded pale grey eyes, a small straight nose, a long oval face, pale lips, very long straight black hair, snow-pale skin, a dreamy mature face",
   "details": "a snowflake-shaped silver hairpin, a little drift of snow always settled on her hair",
   "clothes": "a white silk kimono with a pale blue snowflake pattern, worn off both shoulders with the collar wrapped snug across the bust and the bust fully covered, parted at one leg over a pale blue under-kimono, a pale blue obi, a pale blue fur-trimmed shawl, white tabi and white lacquered geta",
-  "gear": "a frost-crystal wand and a breath of freezing wind",
+  "gear": "a frost-crystal wand",
   "colors": [
    [
     "icy white",
@@ -1696,14 +1696,14 @@
     "#b8c0c8"
    ]
   ],
-  "persona": "Dreamy yuki-onna",
+  "persona": "Dreamy snow witch",
   "personality": "dreamy, sweet, scatterbrained; puzzled that anyone shivers",
   "expression": "a dreamy, faraway smile",
   "height_cm": 168,
   "faces": {
    "neutral": "a dreamy, faraway smile",
    "happy": "a delighted beam, frost sparkling on her lashes",
-   "serious": "a blank, puzzled stare, frost breath curling from her parted lips",
+   "serious": "a cool, distant stare, frost breath curling from her parted lips",
    "shocked": "cartoonish: the eyes turned to two small dots, a big puff of frost bursting from her open mouth, a tiny icicle for a sweat drop"
   },
   "poses": {
@@ -1711,10 +1711,10 @@
    "idle": "standing with her geta together, the frost wand held loosely at her side, one palm turned up catching falling snowflakes, gazing dreamily to the right",
    "windup": "side-on with her feet together, the frost wand drawn back beside her cheek, her lips pursed to blow, frost gathering on her open palm",
    "attack": "standing on the left with her geta together, blowing a long gust of freezing wind out to the right over her open palm, snowflakes and ice needles in the gust, the frost wand pointing along it",
-   "hurt": "pushed back a step, the frost wand raised before her face, a puzzled gasp, the shawl's fur trim and the kimono's sleeves and hem torn, the obi tied whole, the kimono whole over the bust",
-   "victory": "standing with her geta together, the frost wand at her side, holding out one small snowball on her open palm to the right as a gift, a sweet dreamy smile",
+   "hurt": "pushed back a step, the frost wand raised before her chest, a puzzled gasp, the shawl's fur trim and the kimono's sleeves and hem torn, the obi tied whole, the kimono whole over the bust",
+   "victory": "standing with her geta together, the frost wand at her side, holding out one small snowball on her open palm to the right, a sweet dreamy smile",
    "serious": "feet apart, the frost wand pointed straight down at the ground beside her, frost spreading from its tip round her geta, a blank puzzled stare to the right",
-   "leisure": "kneeling with her legs folded to one side, the frost wand tucked into her obi, rolling one small snowball between her palms, humming dreamily",
+   "leisure": "kneeling with her legs folded to one side, the frost wand tucked into her obi, rolling one small snowball between her palms, a dreamy smile",
    "rest": {
     "pose": "standing with her geta together, the frost wand tucked into her obi, the shawl pulled snug round her, dozing upright, a little drift of snow settled on her hair",
     "a": "eyes closed, a slow puff of frost from her lips",
@@ -1724,7 +1724,7 @@
     "trade": "Tailoring",
     "pose": "standing with her geta apart, the frost wand tucked into her obi, wringing out one wet sheet in both hands, frost crackling along the cloth",
     "a": "the wet sheet twisted tight in her hands",
-    "b": "the sheet shaken out, frozen stiff and dry"
+    "b": "the wrung sheet held twisted in both hands, frozen stiff"
    }
   },
   "_kit": [
