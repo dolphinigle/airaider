@@ -44,6 +44,24 @@ Run `t1` (2026-11-16, direct, medium): 8 edits, $0.211 in all (about $0.026 each
 - Collars: loose and low on all three collared t2 thralls and varied (broad iron collar, thin low ring, rawhide cord worn like a necklace). The wolfkin's collar still grew a front ring with a dangling link that was not written: plain collars need firmer wording in the table prompts.
 - Review page version 2 (same link): round 2 on top, round 1's pairs below.
 
+
+**Round 3, run `t3`: one per temperament (2026-11-16, direct, medium, text generations).** The designer: Defiant means "dislike slavery", so angry faces; and "one per temperament". A face guide for all 20 temperaments went into `temperaments.json` (splash, neutral, happy, serious, shocked; a Defiant thrall's happy face is a mocking sneer), and 12 new characters filled every temperament not yet sampled under the current rules, the Defiant wolf redone angry. The cold read (`cold-read-t3.md`) removed the literal "masochistic" from the prompt (now "hardy toiler"), took the bare shoulder and half-lidded eyes off the chained elf (a pin-up reading), dropped the iron words where a thrall wears only rope or rawhide, aged the shy catkin's and the obsessive brewer's faces, and called the dragonkin's band a collar. The collar line now ends "its front smooth and plain all the way round". Cost: 12 x about $0.0174 = $0.21.
+
+- All 20 temperaments now have a new-character sample (12 from t3, 7 from t2, the court poet); review page version 3 (same link), the 20 on top.
+- None of the 5 collars in t3 grew a front ring: the firmer wording works.
+- Restraint mix across the 20: 6 rags only, 7 one piece, 4 middle, 3 heavy.
+- Proposed re-roll: the Shy catkin, whose face reads young.
+
+
+**Run `t4`: struggle and broken chains (2026-11-16, direct, 3 generations, $0.053).** A Defiant Nordic rower wrenching his wrist chain taut (with a front ring and broken chain on his collar, D-0865), a Menacing orc calmly pulling his chain taut, and a Defiant runaway whose wrist chain is snapped. All three read; the orc's bending link barely shows; the runaway's written bruises drew, so bruises stay out of the table. Page version 4.
+
+
+**Run `s1`: sprite sheets for 8 thralls (2026-11-16, direct, medium, $0.28).** The designer: "pick 8 then generate the spries". Picks across temperaments and restraint weights: Defiant rower (heavy), Menacing elf sorceress (heavy), Docile orc porter (middle), Masochistic quarry-hauler (heavy), Schemer catkin (middle), Enduring dragonkin miner (light), Charmer drummer (light), Devoted wolfkin cook (none). Each got the 14 sheet poses in `thrall-specs.json` (`sheet`), written to E-0206 `pose-writer-rules.md`; `thrall.mjs sheet` sends the stand-in height template and the thrall splash to images/edits as E-0354 `run.mjs` does. The cold read (`cold-read-sheets.md`) found that the template walk (legs wide, arms swinging, "the weapon carried as in idle") breaks chained wrists and fettered ankles and invents weapons, so each thrall gets its own walk (`walkA`, `walkB`, swapped into the prompt); it also placed the feet in every attack and wind-up, kept long tools upright in narrow boxes, capped shoulder loads at head height, dropped boots and outer layers from a barefoot woman's hurt line, and removed added jewellery.
+
+- All 8 sheets hold the character, the restraints and the carried item in every box; chained wrists move together; fettered thralls take short steps.
+- Flags: the Menacing elf reads young in the mini style (proposed re-roll: fuller build, sharper mature face); the rower's wrist chain disappears in the attack.
+- Page version 5: the sheets on top, each beside its splash.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.

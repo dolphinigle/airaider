@@ -1,7 +1,7 @@
 {
  "_note": "E-0358: eight thrall splash specs (D-0861). Each overrides the E-0354 merc spec of the same id; race, gender, furry, body, face and height come from the merc spec unless set here. The merc splash (E-0354 raw/full) is sent as the reference image.",
  "northerner-man/intimidation": {
-  "temperament": "Dangerous",
+  "temperament": "Menacing",
   "weight": "heavy",
   "name": "Nordic raid-chief thrall",
   "details": "bone beads in the braided beard; a strip of his old cornflower-blue coat tied round one thick upper arm",
@@ -12,7 +12,7 @@
    "iron",
    "cornflower blue"
   ],
-  "persona": "Dangerous captive",
+  "persona": "Menacing",
   "personality": "soft-spoken, cruel, patient",
   "expression": "a gentle, chilling smile",
   "faces": {
@@ -342,7 +342,29 @@
    "shocked": "the ears flat, the eyes wide, the mouth open, a sweat drop on the brow"
   },
   "splash": "standing with her weight on one hip and her chained hands held low at her waist, rolling the bone dice between her fingers, a sly sidelong smirk at the viewer",
-  "new": true
+  "new": true,
+  "sheet": {
+   "idle": "weight on one hip, feet apart, chained hands at her waist rolling the bone dice between her fingers, tail curling, a sly smirk to the right",
+   "windup": "crouched low with feet apart, chained hands cupped at her chest shaking the bone dice, eyes narrowed",
+   "attack": "a quick crouching lunge to the right, the front foot forward and the back knee bent low, both chained hands flicking the bone dice out to the right like stinging pellets",
+   "hurt": "staggering back a half step with the feet apart, both chained hands clutching the dice to her chest, ears flat, a hiss, the tunic torn at the sleeve and hem, the breeches torn at one knee, the rope belt still tied",
+   "victory": "feet crossed at the ankles, one bone die held up between two fingers at shoulder height, the other chained hand just below it holding the second die, tail high, a smug catlike grin",
+   "serious": "crouched low on the balls of her feet, ears back, chained hands held ready at her chest with the dice, a cold calculating stare to the right",
+   "leisure": "weight on one hip, feet apart, twirling a lock of ginger hair round one finger by her cheek, the other chained hand raised close beside it holding the dice, a lazy smirk",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, tail wrapped round her knees, chained hands in her lap holding the dice",
+    "a": "eyes half shut, a lazy smirk",
+    "b": "a big catlike yawn, eyes squeezed shut"
+   },
+   "work": {
+    "trade": "Roguery",
+    "pose": "feet apart, picking the lock of one small iron strongbox held in the crook of her arm with a bent pin",
+    "a": "the bent pin in the strongbox lock, ears forward, the dice tucked in her rope belt",
+    "b": "the strongbox lid popped open, a sly grin, the dice tucked in her rope belt"
+   },
+   "walkA": "step: mid-stride walking to the right, the legs spread wide apart, the left leg in front reaching forward with the heel down, the other leg stretched back on its toes, both chained hands together at her waist holding the dice, the shoulders swaying opposite to the legs, tail swaying",
+   "walkB": "passing: walking to the right, the legs together under the body, the far leg straight and carrying the weight, the near knee lifted and bent as that foot passes forward, the body at its highest, both chained hands together at her waist holding the dice"
+  }
  },
  "dragonkin-man/mining#t2": {
   "temperament": "Enduring",
@@ -373,7 +395,27 @@
    "shocked": "the eyes wide, the snout open, a sweat drop on the brow"
   },
   "splash": "standing with his feet apart, the iron pick resting across one broad shoulder, stone dust on his scales, looking at the viewer with a calm, tired, steady look, unbowed",
-  "new": true
+  "new": true,
+  "sheet": {
+   "idle": "feet apart, the iron pick held upright in his right hand with its head beside his shoulder, tail curled behind, a calm steady look to the right",
+   "windup": "feet apart, body turned, both hands on the haft at his chest, the haft upright behind his right shoulder, the pick head beside his head, tail braced",
+   "attack": "feet planted wide with the front knee bent, a heavy overhand pick swing to the right, the pick head arcing down and biting out at full reach",
+   "hurt": "knocked back a step, the pick held upright, a grunt, the canvas breeches torn at both knees, the brow band torn loose, the rope belt still tied",
+   "victory": "feet apart, the pick planted head-down by his foot with both clawed hands stacked on the haft end, a slow quiet smile",
+   "serious": "feet planted wide, the pick held upright before him in both hands, its head at chin height, the snout set, a hard level stare to the right",
+   "leisure": "feet apart, the pick leaning upright against his shoulder, turning one small glittering crystal in his clawed fingers, a faint smile",
+   "rest": {
+    "pose": "sitting cross-legged, the pick standing upright against his shoulder, tail curled round, drinking from one water skin",
+    "a": "the water skin tipped to his snout",
+    "b": "the water skin lowered, a long slow breath"
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "feet apart, breaking one rock at his feet with the iron pick",
+    "a": "both hands on the haft at shoulder height, the haft upright, the pick head beside his head, the rock whole at his feet",
+    "b": "the pick struck down, the rock cracked at his feet"
+   }
+  }
  },
  "southerner-man/crafting#t2": {
   "temperament": "Earnest worker",
@@ -467,5 +509,602 @@
   },
   "splash": "posing with one arm flung wide and the practice bow raised high in the other hand in a proud salute, a wide, theatrical smile at the viewer",
   "new": true
+ },
+ "wolfkin-man/melee#t3": {
+  "race": "wolfkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 195,
+  "skill": "Melee",
+  "name": "Wolfkin arena thrall",
+  "body": "a massive bara furry build: huge furry pecs, broad boulder shoulders, thick furry arms, a solid waist, heavy legs, a thick bushy grey tail",
+  "face": "silver-grey fur with a white muzzle, chest and belly, fierce amber eyes, one notched ear, a shaggy mane of darker grey hair falling to his shoulders",
+  "details": "a faded green cloth band, the last of his old warband's colours, tied round one furry wrist",
+  "clothes": "ragged undyed linen shorts, one battered iron arm guard strapped on his right forearm, bare feet; restraints: a broad, heavy iron collar hanging loose and low on his collarbones, with clear space at his throat, iron fetters at both ankles joined by a short chain, and a heavy iron chain wound once round his waist like a belt",
+  "gear": "a blunt wooden practice sword",
+  "colors": [
+   "undyed linen",
+   "iron",
+   "faded green"
+  ],
+  "personality": "proud, fierce, hates his chains",
+  "new": true,
+  "splash": "standing with his feet planted as wide as the ankle chain allows, the wooden practice sword gripped low in one fist and the other fist clenched, his ears pinned back and his hackles up, glaring at the viewer with an angry, defiant snarl",
+  "temperament": "Defiant",
+  "weight": "heavy",
+  "persona": "Defiant",
+  "expression": "an angry, defiant glare",
+  "faces": {
+   "neutral": "a sullen, angry glare",
+   "happy": "a mocking, defiant sneer, never a friendly smile",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage, the eyes wide and the brows furious"
+  }
+ },
+ "elf-woman/magic#t3": {
+  "race": "elf",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 170,
+  "skill": "Magic",
+  "name": "Elf sorceress thrall",
+  "body": "a tall, slender adult build: a modest bust, a slim waist, long legs, pale fair skin",
+  "face": "long straight black hair to the waist, pale fair skin, long pointed ears, cold, narrowed violet eyes, dark brows, a thin calm mouth, a mature face",
+  "details": "a thin silver ring on one finger, kept from home",
+  "clothes": "a long, frayed, faded grey linen shift with long sleeves, belted with rope, bare feet; restraints: a broad, heavy iron collar hanging loose and low on her collarbones with clear space at her throat, heavy iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "gear": "nothing in her hands",
+  "colors": [
+   "faded grey",
+   "iron",
+   "violet"
+  ],
+  "personality": "soft-spoken, patient, dangerous",
+  "splash": "standing perfectly still and straight with her chained hands resting low in front of her, the chin slightly lowered, watching the viewer with a calm, chilling smile",
+  "new": true,
+  "temperament": "Menacing",
+  "weight": "heavy",
+  "persona": "Menacing",
+  "expression": "a calm, chilling smile",
+  "faces": {
+   "neutral": "a calm, cold, watchful face",
+   "happy": "a slow smile that never reaches the eyes",
+   "serious": "a cold, flat, murderous stare",
+   "shocked": "a rare start, quickly hidden: the eyes narrowing again"
+  },
+  "sheet": {
+   "idle": "feet together, standing straight and still, chained hands resting low before her, chin lowered, a calm chilling smile to the right",
+   "windup": "feet apart, chained hands drawn up before her chest, violet shadow gathering between her palms, a cold smile",
+   "attack": "feet a short pace apart as the ankle chain allows, a calm push of both chained hands to the right, a stream of violet shadow rolling out to the right and ending in a dark burst",
+   "hurt": "staggering back a short step as the ankle chain allows, the chained hands raised together before her chest, hair whipped across her face, eyes narrowed, the grey shift torn at the sleeves and hem, the rope belt still tied",
+   "victory": "feet together, one chained hand raised to her lips as she laughs softly, the other hand following on its chain",
+   "serious": "feet slightly apart, chained hands raised level before her, violet shadow curling round the manacles, a cold flat stare to the right",
+   "leisure": "feet together, idly drawing a thin wisp of violet shadow between the fingertips of her chained hands, a small private smile",
+   "rest": {
+    "pose": "sitting in seiza with the long shift folded under her, chained hands resting in her lap",
+    "a": "eyes closed, perfectly still",
+    "b": "one eye opened to the right, a faint smile"
+   },
+   "work": {
+    "trade": "Magic",
+    "pose": "feet apart, holding one glass flask in both chained hands at chest height and charging it with her magic",
+    "a": "the flask at chest height, the liquid in it dark",
+    "b": "the flask raised to eye height, the liquid in it glowing violet"
+   },
+   "walkA": "step: a short gliding step to the right, the feet only a short pace apart as the ankle chain allows, the left foot in front with the heel down, the back foot on its toes, the ankle chain hanging slack between them, the chained hands kept together low before her",
+   "walkB": "passing: walking to the right, the feet together under the body, the far leg straight and carrying the weight, the near knee lifted a little as that foot passes forward, the ankle chain slack, the body at its highest, the chained hands together low before her"
+  }
+ },
+ "catkin-man/tailoring#t3": {
+  "race": "catkin",
+  "gender": "man",
+  "furry": true,
+  "height_cm": 176,
+  "skill": "Tailoring",
+  "name": "Catkin mender thrall",
+  "body": "a lean adult furry build: a slim furry chest, lean furry arms, a narrow waist, long slim furry legs, a long fluffy cream tail",
+  "face": "a soft cat's head with a short muzzle, cream fur with ginger patches, a pale cream muzzle and chest, warm amber eyes, soft round ears, an adult man's face",
+  "details": "a faded blue ribbon tied round the base of his tail, kept from home",
+  "clothes": "a long, frayed, faded oatmeal linen tunic belted with rope, ragged knee-length breeches, bare feet; no restraints",
+  "gear": "a folded shirt with a needle and thread stuck in it",
+  "colors": [
+   "oatmeal linen",
+   "ginger",
+   "faded blue"
+  ],
+  "personality": "gentle, timid, careful",
+  "splash": "standing with his tail curled round one leg, the folded shirt held to his chest in both hands, glancing shyly at the viewer and away, blushing under the fur",
+  "new": true,
+  "temperament": "Shy",
+  "weight": "none",
+  "persona": "Shy",
+  "expression": "a shy, blushing glance away",
+  "faces": {
+   "neutral": "a shy look, the eyes lowered",
+   "happy": "a small, bashful smile, the cheeks pink",
+   "serious": "a nervous, determined frown",
+   "shocked": "flustered: the face bright red, the eyes wide"
+  }
+ },
+ "wolfkin-woman/cooking#t3": {
+  "race": "wolfkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 166,
+  "skill": "Cooking",
+  "name": "Wolfkin kitchen thrall",
+  "body": "a curvy, soft adult build: a full bust, a narrow waist, wide hips, soft round arms, grey wolf ears on top of her head in place of human ears and a fluffy grey wolf tail",
+  "face": "a human face with no fur, long silver-grey hair tied back in a loose braid, fair skin, warm blue eyes, a soft devoted smile, a mature face",
+  "details": "a small wooden charm on a cord round her wrist, kept from home",
+  "clothes": "a frayed, faded off-white linen dress with the sleeves rolled up, belted with rope, a stained cook's apron, bare feet; no restraints",
+  "gear": "a steaming bowl of soup held in both hands",
+  "colors": [
+   "off-white linen",
+   "soup brown",
+   "grey"
+  ],
+  "personality": "warm, loyal, attentive",
+  "splash": "standing with her tail wagging, holding the steaming bowl of soup out toward the viewer in both hands, a warm, devoted smile",
+  "new": true,
+  "temperament": "Devoted",
+  "weight": "none",
+  "persona": "Devoted",
+  "expression": "a warm, devoted smile",
+  "faces": {
+   "neutral": "a gentle, attentive look",
+   "happy": "a glowing, adoring smile",
+   "serious": "a worried frown, eager to help",
+   "shocked": "dismay: the eyes wide, a hand to the chest"
+  },
+  "sheet": {
+   "idle": "feet apart, the steaming bowl of soup held in both hands at her chest, tail wagging, a warm devoted smile to the right",
+   "windup": "feet apart, the bowl of soup drawn back across her body in both hands, ears back, eyes squeezed",
+   "attack": "a quick step forward onto her front foot, the back foot on its toes, a fling of the bowl to the right, the steaming soup splashing out to the right in a long arc",
+   "hurt": "staggering back a half step with the feet apart, the bowl clutched to her chest, ears flat, a pained wince, the linen dress torn at the sleeves and hem, the apron and rope belt still tied",
+   "victory": "up on her toes, the bowl held up at chest height, tail wagging hard, a glowing adoring smile",
+   "serious": "feet apart, the bowl held close in both hands, ears forward, a worried determined frown to the right",
+   "leisure": "feet together, the bowl balanced in the crook of one arm, braiding the end of her hair with the other hand, humming",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the bowl in her lap in both hands",
+    "a": "sipping soup from the bowl, ears relaxed",
+    "b": "a happy sigh, tail curled round her"
+   },
+   "work": {
+    "trade": "Cooking",
+    "pose": "feet apart, stirring the soup in the bowl held in the crook of one arm with one wooden spoon",
+    "a": "the wooden spoon stirring in the bowl",
+    "b": "the wooden spoon lifted to taste, eyes closed"
+   },
+   "walkA": "step: mid-stride walking to the right, the legs spread wide apart, the left leg in front reaching forward with the heel down, the other leg stretched back on its toes, the steaming bowl held level in both hands at her chest as in idle, elbows tucked in, tail swaying",
+   "walkB": "passing: walking to the right, the legs together under the body, the far leg straight and carrying the weight, the near knee lifted and bent as that foot passes forward, the body at its highest, the steaming bowl held level in both hands at her chest"
+  }
+ },
+ "orc-man/athletics#t3": {
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 200,
+  "skill": "Athletics",
+  "name": "Orc porter thrall",
+  "body": "a massive bara build: a huge thick chest, cut heavy abs, massive arms and thick legs, deep green orc skin on his bare sweat-sheened chest and arms",
+  "face": "a shaved head with a short black topknot, deep green orc skin, small kind brown eyes, a heavy brow, big lower tusks, a soft, simple smile, a mature face",
+  "details": "a small bone ring in one ear, kept from home",
+  "clothes": "ragged knee-length undyed canvas breeches belted with rope, his chest bare, rough cloth foot wraps; restraints: heavy iron manacles on both wrists joined by a short chain",
+  "gear": "a huge sack of grain balanced on one shoulder",
+  "colors": [
+   "undyed canvas",
+   "iron",
+   "deep green"
+  ],
+  "personality": "gentle, simple, eager to please",
+  "splash": "standing with his feet apart, the huge sack of grain balanced on one shoulder in both chained hands, a soft, eager-to-please smile at the viewer",
+  "new": true,
+  "temperament": "Docile",
+  "weight": "middle",
+  "persona": "Docile",
+  "expression": "a soft, eager-to-please smile",
+  "faces": {
+   "neutral": "a soft, easygoing look, waiting to be told what to do",
+   "happy": "a big, simple, happy grin",
+   "serious": "trying to look stern: a puzzled frown",
+   "shocked": "blinking, red-faced confusion"
+  },
+  "sheet": {
+   "idle": "feet apart, the huge grain sack balanced on his right shoulder in both chained hands, a soft eager smile to the right, the top of the sack no higher than the top of his head",
+   "windup": "feet apart, knees bent, the grain sack swung across his body to his left hip in both chained hands, cheeks puffed, ready to heave",
+   "attack": "feet planted wide with the front knee bent, a huge two-handed swing of the grain sack to the right, the sack slamming out at full reach and bursting, grain spraying to the right",
+   "hurt": "knocked back a step, the sack hugged to his chest, a dazed wince, the canvas breeches torn at the knees, the rope belt still tied",
+   "victory": "feet apart, the grain sack hugged to his chest, one big foot lifted in a happy stomp, beaming with the eyes squeezed shut",
+   "serious": "feet planted wide, the sack stood upright against his leg under one chained hand, trying to look stern with a puzzled frown to the right",
+   "leisure": "feet apart, the sack stood upright against his leg, cupping one tiny yellow flower in his big chained hands and smiling at it",
+   "rest": {
+    "pose": "sitting on the upright grain sack with his feet apart, chained hands on his knees",
+    "a": "head up, a soft content smile",
+    "b": "head nodded forward, dozing"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "feet apart, lifting the grain sack from his feet up onto his shoulder",
+    "a": "crouched, both chained hands gripping the grain sack at his feet",
+    "b": "standing, the grain sack heaved onto his right shoulder, a proud smile, the top of the sack no higher than the top of his head"
+   },
+   "walkA": "step: mid-stride walking to the right, the legs spread wide apart, the left leg in front reaching forward with the heel down, the other leg stretched back on its toes, both chained hands steadying the grain sack on his right shoulder as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the far leg straight and carrying the weight, the near knee lifted and bent as that foot passes forward, the body at its highest, both chained hands steadying the grain sack on his right shoulder"
+  }
+ },
+ "easterner-woman/alchemy#t3": {
+  "race": "easterner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 162,
+  "skill": "Alchemy",
+  "name": "Korean herb-brewer thrall",
+  "body": "a slender, soft adult build: a modest bust, a slim waist, round hips, clear fair skin on her arms",
+  "face": "a Korean face: long straight black hair with blunt bangs, clear fair skin, wide, fixed dark eyes, a small sweet mouth, a grown woman's mature face, in her late twenties",
+  "details": "a lock of someone's hair tied with red thread round her wrist",
+  "clothes": "a frayed, faded pale-pink linen hanbok-style wrap top and a long ragged skirt tied with rope, a stained apron, bare feet; no restraints",
+  "gear": "a small clay cup of steaming herbal tea",
+  "colors": [
+   "faded pink",
+   "stained grey",
+   "red thread"
+  ],
+  "personality": "sweet, devoted, possessive",
+  "splash": "standing with her feet together, holding the small clay cup of tea out toward the viewer in both hands, a sweet smile with intense, fixed eyes",
+  "new": true,
+  "temperament": "Obsessive",
+  "weight": "none",
+  "persona": "Obsessive",
+  "expression": "a sweet smile with intense, fixed eyes",
+  "faces": {
+   "neutral": "a sweet, fixed smile, the eyes never leaving you",
+   "happy": "a rapturous, too-wide smile",
+   "serious": "a dark, jealous stare, the smile gone",
+   "shocked": "a sudden blank stare, the pupils small"
+  }
+ },
+ "northerner-woman/survival#t3": {
+  "race": "northerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 176,
+  "skill": "Survival",
+  "name": "Nordic woodcutter thrall",
+  "body": "a tall, voluptuous, strong adult build: broad shoulders, strong arms, a full bust, wide hips, strong thighs, fair skin",
+  "face": "a Nordic face: long wavy copper-red hair half tied back, fair freckled skin, calm green eyes, a calm amused mouth, a mature face",
+  "details": "a small amber bead in her hair, kept from home",
+  "clothes": "a frayed, faded moss-green wool tunic dress belted with rope, sleeves pushed up, ragged at the knee, worn rawhide boots; restraints: rope bindings round both wrists with a short length of rope between them",
+  "gear": "a bundle of firewood carried against one hip",
+  "colors": [
+   "faded moss green",
+   "rope tan",
+   "copper"
+  ],
+  "personality": "calm, easygoing, quietly amused",
+  "splash": "standing with her weight on one hip, the bundle of firewood against her hip in her rope-bound hands, a calm, amused half-smile at the viewer",
+  "new": true,
+  "temperament": "Unruffled",
+  "weight": "middle",
+  "persona": "Unruffled",
+  "expression": "a calm, amused half-smile",
+  "faces": {
+   "neutral": "a relaxed, amused look",
+   "happy": "a lazy, knowing smile",
+   "serious": "a cool, level look, unhurried",
+   "shocked": "one eyebrow raised in mild surprise"
+  }
+ },
+ "southerner-woman/artistry#t3": {
+  "race": "southerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 168,
+  "skill": "Artistry",
+  "name": "Desert drummer thrall",
+  "body": "a curvy adult build: a full bust, a narrow waist, wide hips, shapely legs, warm brown skin on her bare midriff and arms",
+  "face": "a desert face: long wavy black hair, warm brown skin, kohl-lined dark eyes, full lips, a warm knowing smile, a mature face",
+  "details": "small brass bells on a cord round one ankle, kept from home",
+  "clothes": "a frayed, faded saffron cloth wrapped as a top, a long ragged skirt tied with rope at the hip, bare feet; restraints: only a pair of rough rawhide cuffs on her wrists, tied with cord, with no chain",
+  "gear": "a small frame drum",
+  "colors": [
+   "faded saffron",
+   "rawhide tan",
+   "brass"
+  ],
+  "personality": "warm, teasing, charming",
+  "splash": "standing with one hip cocked, the frame drum raised in one hand, the other hand at her hip, a warm, knowing wink at the viewer",
+  "new": true,
+  "temperament": "Charmer",
+  "weight": "light",
+  "persona": "Charmer",
+  "expression": "a warm, knowing wink",
+  "faces": {
+   "neutral": "a sly, warm little smile",
+   "happy": "a playful wink and a grin",
+   "serious": "a pout, the brows lowered",
+   "shocked": "a hand to the mouth, the cheeks pink"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the frame drum held at her hip in one hand, the other hand on her hip, a warm knowing smile to the right",
+   "windup": "turning on one bare foot, the frame drum drawn up beside her shoulder, the long skirt flaring, a wink",
+   "attack": "feet apart, a spinning drum strike to the right, her hand sweeping across the frame drum, a ring of golden sound waves rolling out to the right",
+   "hurt": "stumbling back a step with the feet apart, the drum held to her chest, a pained pout, the saffron wrap frayed at its loose ends, the long skirt torn at the hem below the knee, the wrap still covering the bust",
+   "victory": "feet apart, a playful twirl with the long skirt flaring, the drum held at her hip, a delighted laugh",
+   "serious": "feet apart, the drum held up before her like a shield, brows lowered in a pout, eyes to the right",
+   "leisure": "weight on one hip, feet apart, the drum at her hip, tapping a lazy rhythm on its rim with her fingertips, smiling down at it",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the drum in her lap, fanning herself with one hand",
+    "a": "fanning, eyes closed",
+    "b": "a sigh, the head tilted, a lazy smile"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "feet apart, playing a rhythm on the frame drum held up beside her shoulder",
+    "a": "her hand raised at the drum edge, hips swayed left",
+    "b": "her hand struck on the drum centre, hips swayed right"
+   },
+   "walkA": "step: mid-stride walking to the right, the legs spread wide apart, the left leg in front reaching forward with the heel down, the other leg stretched back on its toes, the frame drum held at her hip in one hand as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the far leg straight and carrying the weight, the near knee lifted and bent as that foot passes forward, the body at its highest, the frame drum at her hip, the free arm at her side"
+  }
+ },
+ "dragonkin-woman/negotiation#t3": {
+  "race": "dragonkin",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 180,
+  "skill": "Negotiation",
+  "name": "Dragonkin ledger-keeper thrall",
+  "body": "a tall, athletic adult build: strong shoulders, a firm medium bust, a slim waist, strong legs, short swept-back white horns, a thick pale-blue-scaled dragon tail",
+  "face": "straight silver-white hair in a sharp bob, fair skin, cold pale blue eyes with slit pupils, a straight nose, a thin unreadable mouth, a mature face",
+  "details": "a small blue gem earring, kept from home",
+  "clothes": "a frayed, faded slate-grey linen tunic belted with rope, ragged trousers, bare feet; restraints: only a broad, flat iron collar hanging loose and low on her collarbones, dull and worn, with clear space at her throat",
+  "gear": "a closed ledger and a quill",
+  "colors": [
+   "faded slate",
+   "iron",
+   "pale blue"
+  ],
+  "personality": "cool, exact, unreadable",
+  "splash": "standing straight, the closed ledger held to her chest in one hand and the quill in the other, looking at the viewer with a cool, blank, unreadable face",
+  "new": true,
+  "temperament": "Cold",
+  "weight": "light",
+  "persona": "Cold",
+  "expression": "a cool, blank, unreadable face",
+  "faces": {
+   "neutral": "a blank, unreadable face",
+   "happy": "the faintest hint of a smile at one corner of the mouth",
+   "serious": "a cold, level stare",
+   "shocked": "a rare crack: the eyes slightly widened, the mouth a thin line"
+  }
+ },
+ "northerner-man/cooking#t3": {
+  "race": "northerner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 190,
+  "skill": "Cooking",
+  "name": "Nordic scullion thrall",
+  "body": "a huge bear build: a broad thick chest with blond chest hair, a solid belly, massive arms and thick legs, fair skin",
+  "face": "a Nordic face: shaggy blond hair, a big blond beard, fair skin, wide nervous blue eyes, heavy brows raised in worry, a mature face",
+  "details": "a little carved wooden horse on a cord round his neck, kept from home",
+  "clothes": "a frayed sleeveless undyed linen tunic belted with rope, a stained apron, ragged breeches, bare feet; restraints: only a pair of plain iron cuffs on his wrists, with no chain",
+  "gear": "a wooden ladle",
+  "colors": [
+   "undyed linen",
+   "apron grey",
+   "iron"
+  ],
+  "personality": "timid, kind, easily startled",
+  "splash": "standing hunched for his great size, the wooden ladle clutched to his chest in both hands, peeking at the viewer with wide, frightened eyes",
+  "new": true,
+  "temperament": "Fearful",
+  "weight": "light",
+  "persona": "Fearful",
+  "expression": "wide, frightened eyes",
+  "faces": {
+   "neutral": "a worried, uneasy look",
+   "happy": "a timid, relieved little smile",
+   "serious": "a trembling attempt at a brave frown",
+   "shocked": "the eyes wide with fright, a big sweat drop"
+  }
+ },
+ "southerner-man/mining#t3": {
+  "race": "southerner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 183,
+  "skill": "Mining",
+  "name": "Tribal pit-digger thrall",
+  "body": "a lean, muscular hunk build: broad shoulders, a hard defined chest, lean strong arms, a trim waist, warm dark-brown skin dusted with ochre",
+  "face": "a tribal face: short tight black hair, warm dark-brown skin, deep-set dark eyes under heavy brows, a broad nose, a hard scowling mouth, a mature face",
+  "details": "a thin red-ochre stripe painted across one cheek, kept from home",
+  "clothes": "a ragged undyed loincloth over ragged short breeches, belted with rope, bare feet; restraints: iron manacles on both wrists joined by a short chain",
+  "gear": "a short digging pick",
+  "colors": [
+   "undyed cloth",
+   "ochre",
+   "iron"
+  ],
+  "personality": "bitter, proud, seething",
+  "splash": "standing with his feet apart, the digging pick held across his body in both chained hands, a seething, resentful scowl at the viewer",
+  "new": true,
+  "temperament": "Resentful",
+  "weight": "middle",
+  "persona": "Resentful",
+  "expression": "a seething, resentful scowl",
+  "faces": {
+   "neutral": "a sullen, resentful glower",
+   "happy": "a grudging, crooked half-smile",
+   "serious": "a furious glare, the teeth gritted",
+   "shocked": "the eyes wide under lowered brows, the mouth open"
+  }
+ },
+ "westerner-man/athletics#t3": {
+  "race": "westerner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 188,
+  "skill": "Athletics",
+  "name": "Roman quarry-hauler thrall",
+  "body": "a massive bear build: a broad hairy chest, a solid belly, massive arms and thick legs, sun-bronzed skin sheened with sweat",
+  "face": "a Roman face: short curly dark hair, a short dark beard, sun-bronzed skin, bright brown eyes, a strong nose, a broad grin, a mature face",
+  "details": "a laurel-leaf tattoo on one forearm, from his arena days",
+  "clothes": "ragged undyed linen shorts belted with rope, his chest bare, rough sandals; restraints: a broad, heavy iron collar hanging loose and low on his collarbones with clear space at his throat, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "gear": "a big block of stone carried on one shoulder",
+  "colors": [
+   "undyed linen",
+   "stone grey",
+   "iron"
+  ],
+  "personality": "cheerful, tireless, loves hard toil",
+  "splash": "standing with his feet apart, the big block of stone carried on one shoulder, sweat running down his chest, a broad, satisfied grin at the viewer, glad of the hard work",
+  "new": true,
+  "temperament": "Masochistic",
+  "weight": "heavy",
+  "persona": "Hardy toiler",
+  "expression": "a broad, satisfied grin, glad of the hard work",
+  "faces": {
+   "neutral": "a contented, satisfied look",
+   "happy": "a broad, eager grin, glad of the work",
+   "serious": "a fierce, focused stare, the jaw set against the load",
+   "shocked": "startled: the eyes wide, then a grin"
+  },
+  "sheet": {
+   "idle": "feet apart, the stone block carried on his right shoulder under one big arm, the iron ball by his ankle, a broad grin to the right, the top of the block no higher than the top of his head",
+   "windup": "feet a short pace apart as the ankle chain allows, knees bent, the stone block lifted from his shoulder to his chest in both arms, grinning",
+   "attack": "feet a short pace apart as the ankle chain allows, the iron ball by his heel, a mighty two-handed heave to the right, the stone block hurled out at full reach and tumbling to the right",
+   "hurt": "knocked back a step, the stone block hugged to his chest, laughing through a wince, the linen shorts torn at the thighs, the rope belt still tied",
+   "victory": "feet apart, the stone block on his right shoulder, the other fist pumped at head height, a delighted laugh, the top of the block no higher than the top of his head",
+   "serious": "feet planted as far apart as the ankle chain allows, the stone block held against his chest, the jaw set against the load, a fierce focused stare to the right",
+   "leisure": "one foot up on the stone block set before him, both fists pressed to the small of his back, arching back in a stretch with a happy groan",
+   "rest": {
+    "pose": "sitting on the stone block with his feet apart, the iron ball by his foot, wiping sweat from his brow with one forearm",
+    "a": "wiping his brow, grinning",
+    "b": "leaning back on his hands, eyes shut, a satisfied sigh"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "feet apart, lifting the stone block from his feet onto his shoulder",
+    "a": "squatting, both hands under the stone block at his feet, grinning",
+    "b": "standing, the stone block heaved onto his right shoulder, the top of the block no higher than the top of his head"
+   },
+   "walkA": "step: a short heavy step to the right, the feet only a short pace apart as the ankle chain allows, the left foot in front with the heel down, the back foot on its toes, the iron ball dragging on the ground behind, the stone block carried on his right shoulder as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the feet together under the body, the far leg straight and carrying the weight, the near knee lifted a little as that foot passes forward, the iron ball on the ground behind, the body at its highest, the stone block on his right shoulder, the free arm at his side"
+  }
+ },
+ "northerner-man/athletics#t4": {
+  "new": true,
+  "temperament": "Defiant",
+  "weight": "heavy",
+  "persona": "Defiant",
+  "expression": "an angry, defiant glare",
+  "faces": {
+   "neutral": "a sullen, angry glare",
+   "happy": "a mocking, defiant sneer, never a friendly smile",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage, the eyes wide and the brows furious"
+  },
+  "race": "northerner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 192,
+  "skill": "Athletics",
+  "name": "Nordic rower thrall",
+  "body": "a massive bara build: a huge thick chest, cut heavy abs, massive arms with bulging veins, thick legs, fair skin, a light dusting of blond chest hair",
+  "face": "a Nordic face: long wild blond hair, a short braided blond beard, fair skin, fierce ice-blue eyes under heavy brows, a broad nose, a mature face",
+  "details": "a faded blue strip of cloth, the last of his ship's sail, tied round one bicep",
+  "clothes": "ragged knee-length undyed wool breeches belted with rope, his chest bare, bare feet; restraints: a heavy iron collar hanging loose and low on his collarbones, with an iron ring at its front and a short broken length of chain, three or four links, hanging from the ring, heavy iron manacles on both wrists joined by a short iron chain, and iron fetters at both ankles joined by a short chain",
+  "gear": "nothing but the chain between his wrists",
+  "colors": [
+   "undyed wool",
+   "iron",
+   "ice blue"
+  ],
+  "personality": "hot-blooded, proud, unbreakable",
+  "splash": "standing with his feet planted apart, the ankle chain stretched taut, both fists raised before his chest and wrenched apart so the short chain between his manacles is pulled taut, every muscle in his arms and chest straining, the teeth gritted, glaring at the viewer in furious defiance",
+  "sheet": {
+   "idle": "feet planted apart as far as the ankle chain allows, leaning forward, both chained fists raised before his chest, glaring to the right",
+   "windup": "feet a short pace apart as the ankle chain allows, body twisted, both chained fists raised together beside his right shoulder at head height, teeth gritted",
+   "attack": "feet a short pace apart as the ankle chain allows, a two-fisted hammer blow to the right, both chained fists swung down and out at full reach, the short wrist chain taut between them",
+   "hurt": "knocked back a step, chained fists up to guard his face, a snarl, the wool breeches torn at the knee and thigh, the rope belt still tied",
+   "victory": "feet apart, both chained fists thrust up to head height, the wrist chain pulled taut between them, roaring a fierce laugh",
+   "serious": "feet planted apart, wrenching the short wrist chain taut before his chest with every muscle straining, glaring to the right",
+   "leisure": "feet apart, gulping water from one wooden ladle held in both chained hands, water running into his beard, a sullen glare over it",
+   "rest": {
+    "pose": "sitting on the ground with his knees up and the fettered ankles together, chained wrists resting on his knees",
+    "a": "glaring to the right, jaw clenched",
+    "b": "eyes shut, a sullen huff through the nose"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "feet apart as far as the ankle chain allows, heaving one heavy sack of stones up from the ground in both chained hands",
+    "a": "bent at the knees, both chained hands gripping the sack of stones at his feet",
+    "b": "standing straight, the sack of stones hugged to his chest, glaring"
+   },
+   "walkA": "step: a short heavy step to the right, the feet only a short pace apart as the ankle chain allows, the left foot in front with the heel down, the back foot on its toes, the ankle chain hanging slack between them, both chained fists together before his chest as in idle",
+   "walkB": "passing: walking to the right, the feet together under the body, the far leg straight and carrying the weight, the near knee lifted a little as that foot passes forward, the ankle chain slack, the body at its highest, both chained fists together before his chest"
+  }
+ },
+ "orc-man/intimidation#t4": {
+  "new": true,
+  "temperament": "Menacing",
+  "weight": "heavy",
+  "persona": "Menacing",
+  "expression": "a calm, chilling smile",
+  "faces": {
+   "neutral": "a calm, cold, watchful face",
+   "happy": "a slow smile that never reaches the eyes",
+   "serious": "a cold, flat, murderous stare",
+   "shocked": "a brief start: the eyes slightly widened, the mouth still calm"
+  },
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 198,
+  "skill": "Intimidation",
+  "name": "Orc warlord thrall",
+  "body": "a massive bara build: a huge broad chest, heavy abs, enormous arms, thick legs, grey-green orc skin crossed with old pale scars",
+  "face": "a shaved head, grey-green orc skin, cold pale yellow eyes, a heavy scarred brow, long lower tusks, a thin calm mouth, a mature face",
+  "details": "a broken tusk-tip hung on a cord round his neck, kept from his old warband",
+  "clothes": "ragged undyed knee-length breeches belted with rope, his chest bare, bare feet; restraints: a broad, heavy iron collar hanging loose and low on his collarbones, joined to no chain, heavy iron manacles on both wrists joined by a short iron chain, and iron fetters at both ankles joined by a short chain",
+  "gear": "nothing but the chain between his wrists",
+  "colors": [
+   "undyed cloth",
+   "iron",
+   "grey-green"
+  ],
+  "personality": "quiet, patient, merciless",
+  "splash": "standing still and relaxed with his feet apart, his fists held before his stomach, slowly pulling the short chain between his manacles taut so one link has begun to bend, watching the viewer with a calm, chilling smile, as if he could snap it whenever he chose"
+ },
+ "westerner-woman/athletics#t4": {
+  "new": true,
+  "temperament": "Defiant",
+  "weight": "middle",
+  "persona": "Defiant",
+  "expression": "an angry, defiant glare",
+  "faces": {
+   "neutral": "a sullen, angry glare",
+   "happy": "a mocking, defiant sneer, never a friendly smile",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage, the eyes wide and the brows furious"
+  },
+  "race": "westerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 175,
+  "skill": "Athletics",
+  "name": "European runaway thrall",
+  "body": "an athletic, strong adult build: broad shoulders, toned muscular arms, a firm medium bust, a toned midriff, strong legs, fair skin with a few bruises on the arms",
+  "face": "a European face: short choppy chestnut hair, fair freckled skin, fierce hazel eyes, dark straight brows, a set jaw, a mature face",
+  "details": "a small brass button from her old coat sewn onto her rope belt",
+  "clothes": "a frayed sleeveless undyed linen tunic belted with rope, ragged knee-length breeches, bare feet; restraints: heavy iron manacles on both wrists, the chain between them snapped, so each manacle trails a short broken length of chain, four or five links",
+  "gear": "nothing in her hands",
+  "colors": [
+   "undyed linen",
+   "iron",
+   "brass"
+  ],
+  "personality": "hot-tempered, stubborn, fearless",
+  "splash": "standing with her feet planted apart, both fists clenched at her sides, the broken chain ends swinging from her manacles, chin up, glaring at the viewer with angry defiance"
  }
 }

@@ -17,9 +17,16 @@
    "light": 10,
    "middle": 40,
    "heavy": 50
+  },
+  "faces": {
+   "splash": "an angry, defiant glare",
+   "neutral": "a sullen, angry glare",
+   "happy": "a mocking, defiant sneer, never a friendly smile",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage, the eyes wide and the brows furious"
   }
  },
- "Dangerous": {
+ "Menacing": {
   "archetypes": [
    "wild barbarian",
    "loose cannon",
@@ -35,6 +42,13 @@
    "light": 0,
    "middle": 30,
    "heavy": 70
+  },
+  "faces": {
+   "splash": "a calm, chilling smile",
+   "neutral": "a calm, cold, watchful face",
+   "happy": "a slow smile that never reaches the eyes",
+   "serious": "a cold, flat, murderous stare",
+   "shocked": "a brief start: the eyes slightly widened, the mouth still calm"
   }
  },
  "Shy": {
@@ -49,6 +63,13 @@
    "light": 40,
    "middle": 10,
    "heavy": 0
+  },
+  "faces": {
+   "splash": "a shy, blushing glance away",
+   "neutral": "a shy look, the eyes lowered",
+   "happy": "a small, bashful smile, the cheeks pink",
+   "serious": "a nervous, determined frown",
+   "shocked": "flustered: the face bright red, the eyes wide"
   }
  },
  "Devoted": {
@@ -65,6 +86,13 @@
    "light": 30,
    "middle": 10,
    "heavy": 0
+  },
+  "faces": {
+   "splash": "a warm, devoted smile",
+   "neutral": "a gentle, attentive look",
+   "happy": "a glowing, adoring smile",
+   "serious": "a worried frown, eager to help",
+   "shocked": "dismay: the eyes wide, a hand to the chest"
   }
  },
  "Docile": {
@@ -81,6 +109,13 @@
    "light": 30,
    "middle": 10,
    "heavy": 0
+  },
+  "faces": {
+   "splash": "a soft, eager-to-please smile",
+   "neutral": "a soft, easygoing look, waiting to be told what to do",
+   "happy": "a big, simple, happy grin",
+   "serious": "trying to look stern: a puzzled frown",
+   "shocked": "blinking, red-faced confusion"
   }
  },
  "Obsessive": {
@@ -93,6 +128,13 @@
    "light": 30,
    "middle": 10,
    "heavy": 0
+  },
+  "faces": {
+   "splash": "a sweet smile with intense, fixed eyes",
+   "neutral": "a sweet, fixed smile, the eyes never leaving you",
+   "happy": "a rapturous, too-wide smile",
+   "serious": "a dark, jealous stare, the smile gone",
+   "shocked": "a sudden blank stare, the pupils small"
   }
  },
  "Captured noble": {
@@ -112,6 +154,13 @@
    "light": 50,
    "middle": 30,
    "heavy": 0
+  },
+  "faces": {
+   "splash": "a haughty, offended look down the nose",
+   "neutral": "an aloof, offended look, the chin raised",
+   "happy": "a thin, superior smile",
+   "serious": "an icy, outraged glare",
+   "shocked": "affronted: the eyes wide, the mouth open"
   }
  },
  "Unruffled": {
@@ -128,6 +177,13 @@
    "light": 30,
    "middle": 40,
    "heavy": 10
+  },
+  "faces": {
+   "splash": "a calm, amused half-smile",
+   "neutral": "a relaxed, amused look",
+   "happy": "a lazy, knowing smile",
+   "serious": "a cool, level look, unhurried",
+   "shocked": "one eyebrow raised in mild surprise"
   }
  },
  "Cheerful survivor": {
@@ -151,6 +207,13 @@
    "light": 30,
    "middle": 10,
    "heavy": 0
+  },
+  "faces": {
+   "splash": "a big, bright grin",
+   "neutral": "an easy, contented smile",
+   "happy": "a big laughing grin, the eyes squeezed shut",
+   "serious": "a puffed-cheek pout",
+   "shocked": "a round-mouthed 'oh', the eyes wide"
   }
  },
  "Charmer": {
@@ -171,6 +234,13 @@
    "light": 50,
    "middle": 10,
    "heavy": 0
+  },
+  "faces": {
+   "splash": "a warm, knowing wink",
+   "neutral": "a sly, warm little smile",
+   "happy": "a playful wink and a grin",
+   "serious": "a pout, the brows lowered",
+   "shocked": "a hand to the mouth, the cheeks pink"
   }
  },
  "Schemer": {
@@ -190,6 +260,13 @@
    "light": 30,
    "middle": 50,
    "heavy": 10
+  },
+  "faces": {
+   "splash": "a sly, knowing smirk",
+   "neutral": "a cool, sly little smile, the eyes narrowed",
+   "happy": "a smug, satisfied grin",
+   "serious": "a cold, calculating stare",
+   "shocked": "caught out: the eyes wide, a sweat drop"
   }
  },
  "Enduring": {
@@ -208,6 +285,13 @@
    "light": 50,
    "middle": 20,
    "heavy": 10
+  },
+  "faces": {
+   "splash": "a calm, tired, steady look",
+   "neutral": "a calm, steady look",
+   "happy": "a slow, quiet smile",
+   "serious": "a hard, level stare, the jaw set",
+   "shocked": "the eyes wide, the brows up, a sweat drop"
   }
  },
  "Resigned": {
@@ -226,6 +310,13 @@
    "light": 30,
    "middle": 40,
    "heavy": 10
+  },
+  "faces": {
+   "splash": "a tired, resigned half-smile",
+   "neutral": "a quiet, tired look",
+   "happy": "a faint, tired smile",
+   "serious": "a weary frown",
+   "shocked": "a tired flinch, the eyes wide"
   }
  },
  "Earnest worker": {
@@ -247,6 +338,13 @@
    "light": 30,
    "middle": 0,
    "heavy": 0
+  },
+  "faces": {
+   "splash": "a focused, satisfied look",
+   "neutral": "an earnest, attentive look",
+   "happy": "a proud, honest grin",
+   "serious": "a focused frown, the brows knit",
+   "shocked": "the eyes wide, the mouth open, a sweat drop"
   }
  },
  "Serene": {
@@ -261,6 +359,13 @@
    "light": 30,
    "middle": 10,
    "heavy": 0
+  },
+  "faces": {
+   "splash": "a calm, peaceful half-smile",
+   "neutral": "a calm face, the eyes half closed",
+   "happy": "a warm, gentle smile",
+   "serious": "a quiet, grave look",
+   "shocked": "the eyes opened wide, the brows up"
   }
  },
  "Dramatic": {
@@ -275,6 +380,13 @@
    "light": 50,
    "middle": 20,
    "heavy": 10
+  },
+  "faces": {
+   "splash": "a wide, theatrical smile",
+   "neutral": "a dramatic sigh, the eyes rolled up",
+   "happy": "a dazzling showman's smile",
+   "serious": "a tragic, furrowed scowl",
+   "shocked": "a theatrical gasp, a hand to the cheek"
   }
  },
  "Cold": {
@@ -289,6 +401,13 @@
    "light": 50,
    "middle": 30,
    "heavy": 0
+  },
+  "faces": {
+   "splash": "a cool, blank, unreadable face",
+   "neutral": "a blank, unreadable face",
+   "happy": "the faintest hint of a smile at one corner of the mouth",
+   "serious": "a cold, level stare",
+   "shocked": "a rare crack: the eyes slightly widened, the mouth a thin line"
   }
  },
  "Fearful": {
@@ -303,6 +422,13 @@
    "light": 50,
    "middle": 30,
    "heavy": 0
+  },
+  "faces": {
+   "splash": "wide, frightened eyes",
+   "neutral": "a worried, uneasy look",
+   "happy": "a timid, relieved little smile",
+   "serious": "a trembling attempt at a brave frown",
+   "shocked": "the eyes wide with fright, a big sweat drop"
   }
  },
  "Resentful": {
@@ -320,6 +446,13 @@
    "light": 10,
    "middle": 40,
    "heavy": 50
+  },
+  "faces": {
+   "splash": "a seething, resentful scowl",
+   "neutral": "a sullen, resentful glower",
+   "happy": "a grudging, crooked half-smile",
+   "serious": "a furious glare, the teeth gritted",
+   "shocked": "the eyes wide under lowered brows, the mouth open"
   }
  },
  "Masochistic": {
@@ -332,6 +465,13 @@
    "light": 20,
    "middle": 40,
    "heavy": 40
+  },
+  "faces": {
+   "splash": "a broad, satisfied grin, glad of the hard work",
+   "neutral": "a contented, satisfied look",
+   "happy": "a broad, eager grin, glad of the work",
+   "serious": "a fierce, focused stare, relishing the strain",
+   "shocked": "startled: the eyes wide, then a grin"
   }
  }
 }
