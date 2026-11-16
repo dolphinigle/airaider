@@ -691,5 +691,173 @@
    "total_tokens": 1348
   },
   "cost": 0.01772
+ },
+ {
+  "at": "2026-11-16T09:09:37.818Z",
+  "run": "bulge2",
+  "tag": "splash-orc-man/dual-wield",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 839,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 839
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1278
+  },
+  "cost": 0.01736
+ },
+ {
+  "at": "2026-11-16T09:09:41.335Z",
+  "run": "bulge2",
+  "tag": "splash-southerner-man/dual-wield",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 841,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 841
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1280
+  },
+  "cost": 0.01738
+ },
+ {
+  "at": "2026-11-16T09:09:41.446Z",
+  "run": "bulge2",
+  "tag": "splash-wolfkin-man/two-handed-heavy",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 908,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 908
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1347
+  },
+  "cost": 0.01771
+ },
+ {
+  "at": "2026-11-16T09:09:41.532Z",
+  "run": "bulge2",
+  "tag": "splash-dragonkin-man/unarmed",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 887,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 887
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1326
+  },
+  "cost": 0.0176
+ },
+ {
+  "at": "2026-11-16T09:09:41.982Z",
+  "run": "bulge2",
+  "tag": "splash-orc-man/smithing",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 815,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 815
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1254
+  },
+  "cost": 0.01724
+ },
+ {
+  "at": "2026-11-16T09:09:42.088Z",
+  "run": "bulge2",
+  "tag": "splash-catkin-man/intimidation",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 885,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 885
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1324
+  },
+  "cost": 0.01759
+ },
+ {
+  "at": "2026-11-16T09:09:42.755Z",
+  "run": "bulge2",
+  "tag": "splash-elf-man/spirit-nature",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 832,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 832
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1271
+  },
+  "cost": 0.01733
+ },
+ {
+  "at": "2026-11-16T09:09:43.375Z",
+  "run": "bulge2",
+  "tag": "splash-dragonkin-man/animal-companion",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 901,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 901
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1340
+  },
+  "cost": 0.01767
  }
 ]

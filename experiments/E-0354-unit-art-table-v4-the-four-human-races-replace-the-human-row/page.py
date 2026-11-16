@@ -62,6 +62,15 @@ for k, f, txt in [('s1', os.path.join(here, 'raw', 's1', 'northerner-man__two-ha
     if not os.path.exists(f): continue
     full = jpg(f, f'bulge-{k}-full.jpg', size=(390, 520), box=(0, 0, 768, 1024)); zoom = jpg(f, f'bulge-{k}-zoom.jpg', size=(360, 360), box=(200, 380, 560, 740))
     bul += f'<figure class="bul"><img src="{zoom}" alt="crotch close-up {k}"><img src="{full}" alt="splash {k}" loading="lazy"><figcaption><b>{e(k)}</b> {e(txt)}</figcaption></figure>'
-tpl = open(os.path.join(here, 'page-template.html')).read().replace('{{BULGE}}', bul)
+# run "bulge2": the four sizes across the races, 8 men with a bulge, splash only
+B2 = json.load(open(os.path.join(here, 'tests', 'bulge-races.json'))) if os.path.exists(os.path.join(here, 'tests', 'bulge-races.json')) else {}
+bul2 = ''
+for i, v in B2.items():
+    f = os.path.join(here, 'raw', 'bulge2', i.replace('/', '__') + '-splash.png')
+    if not os.path.exists(f): continue
+    fid = i.replace('/', '__')
+    full = jpg(f, f'b2-{fid}-full.jpg', size=(390, 520), box=(0, 0, 768, 1024)); zoom = jpg(f, f'b2-{fid}-zoom.jpg', size=(360, 360), box=(150, 380, 600, 830))
+    bul2 += f'<figure class="bul"><img src="{zoom}" alt="close-up {e(v["name"])}"><img src="{full}" alt="{e(v["name"])}" loading="lazy"><figcaption><b>{e(v["_bulge"])}</b> · {e(v["name"])} · {e(v["body"].split(":")[0][:40])}</figcaption></figure>'
+tpl = open(os.path.join(here, 'page-template.html')).read().replace('{{BULGE}}', bul).replace('{{BULGE2}}', bul2)
 open(os.path.join(out, 'index.html'), 'w').write(tpl.replace('{{GRID}}', grid).replace('{{SPRITES}}', spr).replace('{{DETAIL}}', det).replace('{{N}}', str(len(cards))))
 print(len(cards), 'cards')

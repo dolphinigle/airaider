@@ -81,7 +81,12 @@ const beast = sp => sp.transform ? `; in battle can change into ${sp.transform},
 const subjectFull = sp => `${who(sp)}; ${sp.face}; ${sp.expression}; personality: ${persona(sp)}${sp.personality}; ${sp.details}; wearing ${sp.clothes}; carrying ${sp.gear}${beast(sp)}; color scheme: ${colorText(sp.colors)}`;
 // Call 2 sees the character in the reference image, so it gets less: the build, the face line (without it the hair drifted long), the traits,
 // the outfit and the gear (what the poses and the hurt tears name). The splash expression stays out: each box has its own.
-const subjectShort = sp => `${who(sp)}; ${sp.face}; ${persona(sp)}${sp.personality.split(';')[0]}; wearing ${sp.clothes}; carrying ${sp.gear}${beast(sp)}`;
+// D-0835: the bulge phrase is for the splash only; the sprite call leaves it out (the designer, 2026-11-16: "pls add crotch shouldnt be mentioned in sprites,
+// probably just confuse it"). It removes the large and xlarge phrases of pose-writer-rules.md, whatever garment they follow.
+export const noBulge = c => c
+  .replace(/\s*(?:whose crotch area bulges(?: out big and heavy)?|with a huge, heavy bulge at the crotch that strains the cloth|the crotch bulging out huge and heavy),\s*hiding an? (?:large|massive|very large) genital inside it, smooth and rounded, never outlining its shape,?/gi, ',')
+  .replace(/,\s*,/g, ',').replace(/\s+,/g, ',').replace(/,(\s*)$/, '');
+const subjectShort = sp => `${who(sp)}; ${sp.face}; ${persona(sp)}${sp.personality.split(';')[0]}; wearing ${noBulge(sp.clothes)}; carrying ${sp.gear}${beast(sp)}`;
 
 // ───────────────────────────── CALL 1: splash and four faces ─────────────────────────────
 // FIXED: the 768 + 256 layout (D-0565).

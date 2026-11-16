@@ -1,1622 +1,1667 @@
 [
-  {
-    "key": "two-handed-heavy",
-    "skill": "Two-handed heavy",
-    "class": "Melee",
-    "from": "Two-handed",
-    "action": "edit",
-    "name": "Wolfkin greatsword vanguard",
-    "body": "bara",
-    "archetype_family": "golden himbo",
-    "twist": "loud lunk who forgets every battle plan but always charges back for the fallen",
-    "personality": "loud, sunny, cocky, big-hearted; a lunk who forgets every battle plan but always charges back for the fallen",
-    "expression": "a cocky grin, laughing loudly",
-    "clothing_family": "skimpy",
-    "clothing_subtype": "greatsword baldric and short cape",
-    "clothing": "a single wide red leather greatsword baldric across his bare furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a subtle bulge at the crotch, heavy fur-cuffed boots",
-    "colors": [
-      [
-        "crimson red",
-        "#b3202a"
-      ],
-      [
-        "husky grey and white",
-        "#9aa3ad"
-      ],
-      [
-        "dark brown leather",
-        "#4a2f1e"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "an oversized, heavy two-handed greatsword",
-    "work": "athletics",
-    "transform": "",
-    "height_cm": 197,
-    "change": "audit: red harness repeated"
-  },
-  {
-    "key": "two-handed-graceful",
-    "skill": "Two-handed graceful",
-    "class": "Melee",
-    "from": null,
-    "action": "new",
-    "name": "Wolfkin zweihander noble",
-    "body": "slender",
-    "archetype_family": "aloof prince",
-    "twist": "hostage-guest from a foreign court who fights for the company out of boredom and never takes off his gloves",
-    "personality": "cool, refined, haughty; never touches anything bare-pawed",
-    "expression": "a cool, haughty glance down the muzzle",
-    "clothing_family": "non-revealing, body-hugging",
-    "clothing_subtype": "side-buttoned brocade kaftan",
-    "clothing": "a fitted midnight-blue brocade kaftan buttoned at the side up to a high collar, tight at the waist, white kid gloves, tight black hose with a subtle bulge at the crotch, tall polished boots",
-    "colors": [
-      [
-        "kaftan midnight",
-        "#1e2a4a"
-      ],
-      [
-        "velvet black",
-        "#18161c"
-      ],
-      [
-        "kid white",
-        "#f0ece4"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "an heirloom zweihander with a ring guard, held point-high with a fencer's finesse",
-    "work": "negotiation",
-    "transform": "",
-    "height_cm": 187,
-    "change": "new row for the Two-handed graceful style; audit: fourth exiled heir; silver doublet repeated"
-  },
-  {
-    "key": "polearm",
-    "skill": "Polearm",
-    "class": "Melee",
-    "from": "Polearm",
-    "action": "edit",
-    "name": "Wolfkin sellsword halberdier",
-    "body": "bara",
-    "archetype_family": "heartless sellsword",
-    "twist": "halberdier who collects a toll at every bridge the company crosses, from the company",
-    "personality": "cold, greedy, imperious, patient as a siege",
-    "expression": "a cold, heavy-lidded stare with a thin, cruel smile",
-    "clothing_family": "skimpy",
-    "clothing_subtype": "gorget and pauldron over bare chest",
-    "clothing": "a blackened-bronze gorget and one bronze pauldron over his furry chest, a long blood-red cloak with a dark fur collar, a wide bronze-buckled war belt, tight dark leather pants with a subtle bulge at the crotch, bronze-plated greaves",
-    "colors": [
-      [
-        "blood red",
-        "#8a1414"
-      ],
-      [
-        "blackened bronze",
-        "#5a4a2e"
-      ],
-      [
-        "dark leather",
-        "#3a2a1e"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a long halberd with a toll purse tied to the shaft",
-    "work": "intimidation",
-    "transform": "",
-    "height_cm": 193,
-    "change": "audit: whoever-pays hook repeated"
-  },
-  {
-    "key": "weapon-and-shield",
-    "skill": "Weapon and shield",
-    "class": "Melee",
-    "from": "Weapon and Shield",
-    "action": "edit",
-    "name": "Wolfkin guardian",
-    "body": "bara",
-    "archetype_family": "stoic warrior",
-    "twist": "grim shieldwall whose only words in battle are \"behind me\"",
-    "personality": "stoic, grim, steadfast, few words; his only words in battle are \"behind me\"",
-    "expression": "a grim, steady stare, jaw set",
-    "clothing_family": "armored",
-    "clothing_subtype": "mail byrnie and nasal helm",
-    "clothing": "a short-sleeved riveted mail byrnie belted over his barrel chest, a brown wolf pelt over his shoulders, a nasal helm between his ears, iron bracers, tight dark leather pants with a subtle bulge at the crotch, wrapped leg-wraps and boots",
-    "colors": [
-      [
-        "iron grey",
-        "#5c6066"
-      ],
-      [
-        "wolf-pelt brown",
-        "#6b5236"
-      ],
-      [
-        "oxblood",
-        "#6a1c22"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a bearded war axe and a round iron-rimmed shield painted with an oxblood wolf crest",
-    "work": "mining",
-    "transform": "",
-    "height_cm": 193,
-    "change": "audit: chain-wrapped armour repeated"
-  },
-  {
-    "key": "dual-wield",
-    "skill": "Dual wield",
-    "class": "Melee",
-    "from": "Dual Wield",
-    "action": "edit",
-    "name": "Wolfkin ronin",
-    "body": "hunk",
-    "archetype_family": "stoic warrior",
-    "twist": "silent duelist sharpening both blades each dawn, penance for the brother he killed",
-    "personality": "silent, disciplined, haunted, cold-eyed; sharpens both blades each dawn in penance for the brother he killed",
-    "expression": "a cold, unreadable stare, mouth set",
-    "clothing_family": "armored",
-    "clothing_subtype": "samurai lamellar",
-    "clothing": "black-lacquered lamellar armor laced with indigo cord: a breastplate shaped to his big chest and a short lamellar skirt, over a fitted sleeveless black kimono baring his furry arms, an indigo sash, fitted black trousers with a subtle bulge at the crotch, straw sandals",
-    "colors": [
-      [
-        "black lacquer",
-        "#1d1f18"
-      ],
-      [
-        "indigo",
-        "#1b226d"
-      ],
-      [
-        "silver",
-        "#b5c1ca"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "two curved swords, a katana and a shorter wakizashi, in silver-mounted black scabbards at his sash",
-    "work": "smithing",
-    "transform": "",
-    "height_cm": 188,
-    "change": "colors: black lacquer -> black lacquer"
-  },
-  {
-    "key": "single-weapon",
-    "skill": "Single weapon",
-    "class": "Melee",
-    "from": "Single Weapon",
-    "action": "edit",
-    "name": "Wolfkin cavalier",
-    "body": "hunk",
-    "archetype_family": "loyal retainer",
-    "twist": "dashing cavalier sworn to the company cook, who once saved his life with a ladle, and he announces her like royalty",
-    "personality": "loyal, gallant, earnest; theatrical about his oath",
-    "expression": "a composed, noble look, one corner of his mouth turned up",
-    "clothing_family": "revealing",
-    "clothing_subtype": "cape and baldric over bare chest",
-    "clothing": "a short royal-blue velvet cape over one shoulder, fastened by a silver chain across his bare furry chest, a wide silver-buckled baldric, tight white riding breeches with a subtle bulge at the crotch, tall bucket-top boots",
-    "colors": [
-      [
-        "royal blue",
-        "#1f3fa0"
-      ],
-      [
-        "white",
-        "#f2f2f0"
-      ],
-      [
-        "silver",
-        "#c4c8d0"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a cavalry sabre",
-    "work": "cooking",
-    "transform": "",
-    "height_cm": 192,
-    "change": "audit: loyal-to-the-lord-who-cast-him-out repeated; cavalry jacket recolor"
-  },
-  {
-    "key": "unarmed",
-    "skill": "Unarmed",
-    "class": "Melee",
-    "from": "Unarmed",
-    "action": "edit",
-    "name": "Wolfkin brawler",
-    "body": "bara",
-    "archetype_family": "bad boy",
-    "twist": "pit-fighter ruffian who starts every tavern brawl and darns his own socks between rounds",
-    "personality": "rebellious, hot-headed, street-tough; a pit-fighter who starts every tavern brawl and darns his own socks between rounds",
-    "expression": "a sneering, toothy grin, eyes narrowed",
-    "clothing_family": "revealing",
-    "clothing_subtype": "pit collar and shoulder guard",
-    "clothing": "bare-chested, a black leather pit-fighter's neck collar and one studded black shoulder guard, a turquoise sash knotted at the hip, loose black fighter's trousers belted low with a subtle bulge at the crotch, feet wrapped in white tape",
-    "colors": [
-      [
-        "turquoise",
-        "#30c0b8"
-      ],
-      [
-        "black",
-        "#18181a"
-      ],
-      [
-        "white",
-        "#eeeae2"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "nothing but his fists, wrapped in white tape under spiked knuckle wraps",
-    "work": "tailoring",
-    "transform": "",
-    "height_cm": 194,
-    "change": "audit: open black leather vest repeated; colors: orange -> turquoise"
-  },
-  {
-    "key": "natural-weapons",
-    "skill": "Natural weapons",
-    "class": "Melee",
-    "from": "Berserk",
-    "action": "edit",
-    "name": "Wolfkin ravager",
-    "body": "bara",
-    "archetype_family": "wild barbarian",
-    "twist": "blood-howl battle junkie who sheepishly asks what he did",
-    "personality": "feral, battle-crazed, loud, then sheepish; a blood-howl battle junkie who comes to and sheepishly asks what he did",
-    "expression": "a wild, fang-baring howl",
-    "clothing_family": "skimpy",
-    "clothing_subtype": "wolf-tail kilt",
-    "clothing": "a short kilt of grey wolf tails hanging from a bone-bead belt over snug rawhide shorts with a subtle bulge at the crotch, woad-blue stripes painted on his furry chest, rawhide wraps on his forearms and shins, barefoot",
-    "colors": [
-      [
-        "woad blue",
-        "#2f5fa8"
-      ],
-      [
-        "ash blond",
-        "#c9b98f"
-      ],
-      [
-        "slate grey",
-        "#4a4f56"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "nothing in his hands: he fights with his claws and fangs",
-    "work": "athletics",
-    "transform": "",
-    "height_cm": 197,
-    "change": "Berserk row reused as Natural weapons; he already fights with claws and fangs, so only the key changes; audit: fur loincloth repeated on the key"
-  },
-  {
-    "key": "unorthodox-melee",
-    "skill": "Unorthodox",
-    "class": "Melee",
-    "from": null,
-    "action": "new",
-    "name": "Wolfkin meteor-hammer performer",
-    "body": "bara",
-    "archetype_family": "showman",
-    "twist": "festival meteor-hammer performer who never quite stopped performing",
-    "personality": "showy, sunny, loud; plays to the crowd",
-    "expression": "a showy, beaming grin",
-    "clothing_family": "non-revealing, body-hugging",
-    "clothing_subtype": "straining laced shirt",
-    "clothing": "a tight short-sleeved violet performer's shirt laced shut and straining over his huge furry chest and arms, a gold-fringed sash, tight brown leather breeches with a subtle bulge at the crotch, wrapped boots",
-    "colors": [
-      [
-        "festival violet",
-        "#6a3a9a"
-      ],
-      [
-        "hammer iron",
-        "#5a5e64"
-      ],
-      [
-        "ribbon gold",
-        "#e0b840"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a heavy iron meteor hammer: a spiked ball on a long chain",
-    "work": "artistry",
-    "transform": "",
-    "height_cm": 189,
-    "change": "new row for the Unorthodox style"
-  },
-  {
-    "key": "bow",
-    "skill": "Bow",
-    "class": "Ranged",
-    "from": "Shooting",
-    "action": "edit",
-    "name": "Wolfkin longbowman",
-    "body": "bara",
-    "archetype_family": "bishop cynic",
-    "twist": "longbowman who assumes every contract is a trap, and has been right four times",
-    "personality": "wry, watchful, suspicious, deadly; reads every contract for the trap",
-    "expression": "a focused squint with a dry half-smile",
-    "clothing_family": "skimpy",
-    "clothing_subtype": "quiver strap and half-cloak",
-    "clothing": "a moss-green hooded half-cloak over one shoulder, a single khaki quiver strap across his furry chest, a brown leather bracer and archer's glove, tight khaki pants with a subtle bulge at the crotch, tall laced leather boots",
-    "colors": [
-      [
-        "moss green",
-        "#4f6b2f"
-      ],
-      [
-        "khaki",
-        "#b9a879"
-      ],
-      [
-        "brown leather",
-        "#6b4527"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a recurve longbow and a quiver",
-    "work": "lore",
-    "transform": "",
-    "height_cm": 194,
-    "change": "audit: poacher and billing hooks repeated"
-  },
-  {
-    "key": "crossbow",
-    "skill": "Crossbow",
-    "class": "Ranged",
-    "from": null,
-    "action": "new",
-    "name": "Wolfkin gatehouse sergeant",
-    "body": "hunk",
-    "archetype_family": "loyal retainer",
-    "twist": "gatehouse sergeant who has never let a stranger through unasked, nor forgotten a face",
-    "personality": "gruff, watchful, dutiful; softer than he looks",
-    "expression": "a stern, narrowed stare",
-    "clothing_family": "non-revealing, body-hugging",
-    "clothing_subtype": "fitted gambeson",
-    "clothing": "a fitted padded olive gambeson laced tight over his broad furry chest with a cream chest-fur ruff at the collar, a brass watchman's lantern at his belt, iron vambraces, tight olive breeches with a subtle bulge at the crotch, tall boots",
-    "colors": [
-      [
-        "olive",
-        "#7a6620"
-      ],
-      [
-        "iron",
-        "#4a4e52"
-      ],
-      [
-        "brass",
-        "#ab8846"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a heavy windlass crossbow, a bolt case at his hip",
-    "work": "leadership",
-    "transform": "",
-    "height_cm": 192,
-    "change": "new row for the Crossbow style; colors: watch grey -> olive"
-  },
-  {
-    "key": "throwing",
-    "skill": "Throwing",
-    "class": "Ranged",
-    "from": "Throwing",
-    "action": "edit",
-    "name": "Wolfkin axe slinger",
-    "body": "bara",
-    "archetype_family": "showman",
-    "twist": "axe-thrower who hires the local drummers before every fight so he can walk in to a drumroll",
-    "personality": "rough, smug, showy, secretly reliable; never enters a fight quietly",
-    "expression": "a cocky, lopsided grin",
-    "clothing_family": "skimpy",
-    "clothing_subtype": "crossed straps and open vest",
-    "clothing": "a teal sleeveless vest hanging open, black leather straps crossing his furry chest and wrapped around his arms, a sand-colored sash, tight black pants with a subtle bulge at the crotch, wrapped shins and sandals",
-    "colors": [
-      [
-        "teal",
-        "#1f7a7a"
-      ],
-      [
-        "sand",
-        "#d6c08f"
-      ],
-      [
-        "black straps",
-        "#1a1a1a"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a belt of throwing axes",
-    "work": "artistry",
-    "transform": "",
-    "height_cm": 190,
-    "change": "audit: heel showman and betting hook repeated"
-  },
-  {
-    "key": "firearm",
-    "skill": "Firearm",
-    "class": "Ranged",
-    "from": null,
-    "action": "new",
-    "name": "Wolfkin grenadier",
-    "body": "bara",
-    "archetype_family": "bad boy",
-    "twist": "rowdy grenadier who lights his fuses off his own pipe and grins at the bang",
-    "personality": "rowdy, reckless, cocky; loves a loud fight",
-    "expression": "a cocky, fanged grin round a pipe",
-    "clothing_family": "military",
-    "clothing_subtype": "grenadier coat open over the chest",
-    "clothing": "a blue grenadier's coat with red facings hanging open over his huge furry chest, its long skirts hanging down at his sides, a tall mitre cap between his ears, a bandolier of grenadoes, baggy white canvas trousers gathered at the knee, loose and full at the front, a short white buff-leather apron hanging from his belt over the front, black gaiters",
-    "colors": [
-      [
-        "grenadier blue",
-        "#2a3e7a"
-      ],
-      [
-        "facing red",
-        "#c0282e"
-      ],
-      [
-        "match-cord orange",
-        "#e07a2a"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a long flintlock musket and a bandolier of grenados, one of them lit",
-    "work": "alchemy",
-    "transform": "",
-    "height_cm": 191,
-    "change": "new row for the Firearm style; E-0213: the grenado on a bandolier, not fixed in one paw (the pose writer places it per box); E-0213 image check: clothing rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word); E-0213 redraw 2: a structural cover"
-  },
-  {
-    "key": "unorthodox-ranged",
-    "skill": "Unorthodox",
-    "class": "Ranged",
-    "from": null,
-    "action": "new",
-    "name": "Wolfkin harpoon whaler",
-    "body": "hunk",
-    "archetype_family": "nice guy",
-    "twist": "sea-dog whaler who reels in every foe, and every comrade who falls overboard",
-    "personality": "friendly, steady, salty, dependable",
-    "expression": "a broad, friendly grin",
-    "clothing_family": "non-revealing, body-hugging",
-    "clothing_subtype": "tight wool sea-smock",
-    "clothing": "a tight wool sea-smock hugging his broad furry chest and arms, a tarred sailcloth coat tied round his waist, tight canvas trousers with a subtle bulge at the crotch, sea boots",
-    "colors": [
-      [
-        "sea grey",
-        "#6a7a86"
-      ],
-      [
-        "tar black",
-        "#2a2826"
-      ],
-      [
-        "harpoon rust",
-        "#9a4a2a"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a hand-thrown barbed whaling harpoon on a long rope",
-    "work": "survival",
-    "transform": "",
-    "height_cm": 190,
-    "change": "new row for the Unorthodox style"
-  },
-  {
-    "key": "fire-magic",
-    "skill": "Fire",
-    "class": "Magic",
-    "from": "Fire Magic",
-    "action": "edit",
-    "name": "Wolfkin pyromancer",
-    "body": "hunk",
-    "archetype_family": "bad boy",
-    "twist": "cocky dropout mage expelled for torching the academy, still grinning",
-    "personality": "cocky, reckless, rebellious, hot-tempered; a dropout mage expelled for torching the academy, still grinning about it",
-    "expression": "a cocky, fang-baring grin",
-    "clothing_family": "skintight",
-    "clothing_subtype": "long-sleeved buttoned duelling suit",
-    "clothing": "a skintight long-sleeved saffron duelling suit with a high stand collar and brass buttons down one side, a crimson flame pattern climbing from the cuffs, a short crimson cape, tight saffron leather pants with a subtle bulge at the crotch, black boots with brass shin plates",
-    "colors": [
-      [
-        "saffron",
-        "#f4b400"
-      ],
-      [
-        "crimson",
-        "#b81c26"
-      ],
-      [
-        "brass",
-        "#b8923a"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a short brass-capped staff with a flame-cage head",
-    "work": "alchemy",
-    "transform": "",
-    "height_cm": 190,
-    "change": "audit: four sleeveless skintight leather suits in one table; colors: crimson -> saffron"
-  },
-  {
-    "key": "frost-magic",
-    "skill": "Frost",
-    "class": "Magic",
-    "from": "Frost Magic",
-    "action": "edit",
-    "name": "Wolfkin frost mage",
-    "body": "bara",
-    "archetype_family": "tsundere",
-    "twist": "frost mage who swears he froze the water barrels to annoy everyone, so they would have ice in summer",
-    "personality": "prickly, proud, aloof, secretly soft; passes off his kindnesses as pranks",
-    "expression": "an annoyed scowl, cheeks faintly flushed, eyes slid to one side",
-    "clothing_family": "revealing",
-    "clothing_subtype": "tunic slit open, fur mantle",
-    "clothing": "an ice-blue fur-trimmed mantle over furry shoulders, a fitted white sleeveless tunic slit open down his furry chest, silver clasps, tight ice-blue pants with a subtle bulge at the crotch, white fur-cuffed boots",
-    "colors": [
-      [
-        "ice blue",
-        "#8fd0ec"
-      ],
-      [
-        "white",
-        "#f4f7fa"
-      ],
-      [
-        "silver",
-        "#bfc6cf"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a frost-rimed tome",
-    "work": "cooking",
-    "transform": "",
-    "height_cm": 192,
-    "change": "wording: the twist said cocoa, the personality spiced milk; audit: second tsundere frost mage; thanked-reaction repeated"
-  },
-  {
-    "key": "lightning-magic",
-    "skill": "Lightning",
-    "class": "Magic",
-    "from": "Lightning Magic",
-    "action": "edit",
-    "name": "Wolfkin storm tyrant",
-    "body": "bara",
-    "archetype_family": "sadistic villain",
-    "twist": "storm tyrant who charges villages for not being struck, and strikes the ones that pay late",
-    "personality": "sadistic, imperious, menacing, a thunderous temper; collects his tribute in person",
-    "expression": "a wide-eyed, menacing snarl",
-    "clothing_family": "skimpy",
-    "clothing_subtype": "long loin-drape and chain-wound arms",
-    "clothing": "a long black loin-drape hanging to the knees front and back from a gunmetal belt over tight shorts with a subtle bulge at the crotch, iron chains wound round both forearms like coils, lightning-yellow streaks painted through his chest fur, gunmetal greaves",
-    "colors": [
-      [
-        "electric yellow",
-        "#f2d21c"
-      ],
-      [
-        "black",
-        "#141416"
-      ],
-      [
-        "gunmetal",
-        "#545a63"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a spiked iron rod crackling with lightning",
-    "work": "intimidation",
-    "transform": "",
-    "height_cm": 197,
-    "change": "audit: tough-love sadist repeated"
-  },
-  {
-    "key": "dark-magic",
-    "skill": "Dark",
-    "class": "Magic",
-    "from": "Dark Magic",
-    "action": "keep",
-    "name": "Wolfkin necromancer",
-    "body": "hunk",
-    "archetype_family": "genki",
-    "twist": "cheerful necromancer who greets every corpse he raises by name",
-    "personality": "cheerful, bouncy, chatty, upbeat; a necromancer who greets every corpse he raises by name",
-    "expression": "a huge, bright, open-mouthed grin",
-    "clothing_family": "skintight",
-    "clothing_subtype": "tight leathers under long coat",
-    "clothing": "skintight deep-purple leathers laced closed up the front to the collar, hugging his big chest and trim waist, a long sleeveless black coat with bone-trimmed lapels worn open over them, his furry arms bare, a bone-buckled belt, tight purple leather pants with a subtle bulge at the crotch, black boots with bone toe caps",
-    "colors": [
-      [
-        "deep purple",
-        "#4a1f6e"
-      ],
-      [
-        "bone white",
-        "#e8e0cc"
-      ],
-      [
-        "ghost green",
-        "#7fe0a8"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a bone staff topped with a grinning skull lantern glowing green",
-    "work": "doctor",
-    "transform": "",
-    "height_cm": 187,
-    "change": ""
-  },
-  {
-    "key": "elemental-magic",
-    "skill": "Elemental",
-    "class": "Magic",
-    "from": null,
-    "action": "new",
-    "name": "Wolfkin war mage",
-    "body": "hunk",
-    "archetype_family": "jaded cynic",
-    "twist": "veteran war mage who reads the casualty lists before the battle plans and stopped being surprised years ago",
-    "personality": "tired, sardonic, lethal, unimpressed",
-    "expression": "a tired, sardonic stare",
-    "clothing_family": "skintight",
-    "clothing_subtype": "scorched sleeveless leathers, gorget",
-    "clothing": "skintight sleeveless ash-charcoal leathers streaked in four colours, a scuffed steel half-gorget, wrapped furry forearms, tight leggings with a subtle bulge at the crotch, wrapped boots",
-    "colors": [
-      [
-        "ash charcoal",
-        "#34343a"
-      ],
-      [
-        "rune cyan",
-        "#3ac0d0"
-      ],
-      [
-        "ember orange",
-        "#e86a2a"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a battered iron staff, fire, frost, stone and lightning sparking off it all at once",
-    "work": "leadership",
-    "transform": "",
-    "height_cm": 190,
-    "change": "new row for the Elemental style; audit: two burnt-out men in one table; bodysuit-under-coat repeated"
-  },
-  {
-    "key": "blood-magic",
-    "skill": "Blood",
-    "class": "Magic",
-    "from": null,
-    "action": "new",
-    "name": "Wolfkin blood-moon hexer",
-    "body": "bara",
-    "archetype_family": "wild barbarian",
-    "twist": "howls at the blood moon and paints his sigils in the enemy's blood",
-    "personality": "feral, gleeful, savage, theatrical",
-    "expression": "a gleeful, fang-baring leer",
-    "clothing_family": "skimpy",
-    "clothing_subtype": "ragged",
-    "clothing": "bare-chested under a wolf-skull cowl and a ragged short blood-orange cape, red sigils daubed on his chest fur, a black hide wrap at the hips over snug shorts with a subtle bulge at the crotch, bone arm cuffs, bare paws",
-    "colors": [
-      [
-        "blood orange",
-        "#c4561c"
-      ],
-      [
-        "hide black",
-        "#141214"
-      ],
-      [
-        "sigil red",
-        "#b3202a"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a jagged bone dagger and a small swirling blood-orange moon hovering by one paw",
-    "work": "nature",
-    "transform": "",
-    "height_cm": 197,
-    "change": "new row for the Blood style; audit: same harness and loincloth on the same key; colors: moon crimson -> blood orange; E-0213: the gear line says what is carried, not a pose (it goes into every box)"
-  },
-  {
-    "key": "unorthodox-magic",
-    "skill": "Unorthodox",
-    "class": "Magic",
-    "from": null,
-    "action": "new",
-    "name": "Wolfkin war-drummer",
-    "body": "musclegut",
-    "archetype_family": "genki",
-    "twist": "booming drummer whose rhythm spells set the camp dancing and the enemy stumbling",
-    "personality": "joyful, loud, rhythmic, contagious",
-    "expression": "a huge, joyful howl of a laugh",
-    "clothing_family": "non-revealing, body-hugging",
-    "clothing_subtype": "fitted laced tunic",
-    "clothing": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers with a subtle bulge at the crotch, fur-topped boots",
-    "colors": [
-      [
-        "drum red",
-        "#b8342a"
-      ],
-      [
-        "drumskin cream",
-        "#ecdcbc"
-      ],
-      [
-        "drum wood",
-        "#7a4a2a"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "music magic: a big war drum at his hip, each beat a ring of force rolling out",
-    "work": "artistry",
-    "transform": "",
-    "height_cm": 182,
-    "change": "new row for the Unorthodox style"
-  },
-  {
-    "key": "fae",
-    "skill": "Fae",
-    "class": "Spirit",
-    "from": null,
-    "action": "new",
-    "name": "Wolfkin wild-hunt rider",
-    "body": "hunk",
-    "archetype_family": "kuudere",
-    "twist": "sworn to the fae's wild hunt; cold to all, warm only under the full moon",
-    "personality": "cool, aloof, few words; wild underneath",
-    "expression": "a cool, distant stare, eyes glowing faintly",
-    "clothing_family": "revealing",
-    "clothing_subtype": "unlaced hunting doublet",
-    "clothing": "a sleeveless black hunting doublet unlaced to the navel over his furry chest, silver briar embroidery, a circlet of antlers and briars between his ears, a silver horn on a baldric, tight dark leggings with a subtle bulge at the crotch, tall boots",
-    "colors": [
-      [
-        "hunt black",
-        "#1a1820"
-      ],
-      [
-        "moon silver",
-        "#d4d8e0"
-      ],
-      [
-        "briar green",
-        "#3a6a3a"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a silver hunting horn and a spear of glamour light; spectral fae hounds run at his heel",
-    "work": "animal-handling",
-    "transform": "",
-    "height_cm": 186,
-    "change": "new row for the Fae style; audit: same open long coat"
-  },
-  {
-    "key": "holy",
-    "skill": "Holy",
-    "class": "Spirit",
-    "from": "Holy Magic",
-    "action": "edit",
-    "name": "Wolfkin sun paladin",
-    "body": "bara",
-    "archetype_family": "gentle giant",
-    "twist": "protective papa paladin who hugs before he heals",
-    "personality": "warm, protective, fatherly, gentle; a papa paladin who hugs before he heals",
-    "expression": "a big, warm smile",
-    "clothing_family": "armored",
-    "clothing_subtype": "paladin plate",
-    "clothing": "white-and-gold paladin plate: a breastplate shaped to his huge chest, gold-trimmed pauldrons, his thick furry upper arms bare between them and the gauntlets, a forest-green tabard with a gold sun, fitted white leather pants with a subtle bulge at the crotch, white greaves",
-    "colors": [
-      [
-        "white enamel",
-        "#f2efe6"
-      ],
-      [
-        "sun gold",
-        "#d8a832"
-      ],
-      [
-        "forest green",
-        "#2f5a3a"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a great tower shield blazing with holy light, a short mace at his hip",
-    "work": "doctor",
-    "transform": "",
-    "height_cm": 195,
-    "change": "look: a sun mace in three races"
-  },
-  {
-    "key": "spirit-nature",
-    "skill": "Nature",
-    "class": "Spirit",
-    "from": null,
-    "action": "new",
-    "name": "Wolfkin moon-spirit shaman",
-    "body": "bear",
-    "archetype_family": "gentle giant",
-    "twist": "big quiet shaman whose spirit wolves sleep curled on his feet",
-    "personality": "calm, warm, slow-spoken, deeply patient",
-    "expression": "a calm, gentle smile",
-    "clothing_family": "non-revealing, plain",
-    "clothing_subtype": "hide robes",
-    "clothing": "long layered hide robes closed to the throat over his big stocky bear-type wolf frame, a bead-and-feather mantle, a woven sash, fur boots",
-    "colors": [
-      [
-        "hide tan",
-        "#b08a5a"
-      ],
-      [
-        "moonstone blue",
-        "#8aa8d0"
-      ],
-      [
-        "feather black",
-        "#2a2628"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a staff hung with feathers and moonstones, two ghostly blue spirit wolves curled at his feet",
-    "work": "doctor",
-    "transform": "",
-    "height_cm": 197,
-    "change": "new row for the Nature style"
-  },
-  {
-    "key": "faith",
-    "skill": "Faith",
-    "class": "Spirit",
-    "from": null,
-    "action": "new",
-    "name": "Wolfkin vigil knight",
-    "body": "bara",
-    "archetype_family": "earnest rookie",
-    "twist": "newly sworn vigil knight who keeps watch the night before every battle, singing hymns under his breath",
-    "personality": "earnest, devout, stubborn, warm",
-    "expression": "a solemn, earnest look",
-    "clothing_family": "armored",
-    "clothing_subtype": "fluted gothic plate with candles",
-    "clothing": "bright fluted gothic plate with lit candles fixed on the pauldrons, a short black tabard with a red flame, a rope belt, tight black hose with a subtle bulge at the crotch, steel sabatons",
-    "colors": [
-      [
-        "fluted steel",
-        "#c4c9d0"
-      ],
-      [
-        "pilgrim black",
-        "#1e1e22"
-      ],
-      [
-        "prayer red",
-        "#a82a2a"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a battered hymnal held open and a heavy longsword, candlelight flaring holy as he sings",
-    "work": "crafting",
-    "transform": "",
-    "height_cm": 186,
-    "change": "new row for the Faith style; audit: same mail-and-surcoat look on the same key"
-  },
-  {
-    "key": "draconic",
-    "skill": "Draconic",
-    "class": "Spirit",
-    "from": null,
-    "action": "new",
-    "name": "Wolfkin dragonfire mercenary",
-    "body": "hunk",
-    "archetype_family": "heartless sellsword",
-    "twist": "sold his howl to a dragon spirit for fire in his lungs, and now rents the fire out by the hour",
-    "personality": "cold, mercenary, smirking, businesslike",
-    "expression": "a cold, smug smirk, smoke curling from his jaws",
-    "clothing_family": "armored",
-    "clothing_subtype": "embossed boiled-leather cuirass",
-    "clothing": "a sleeveless black boiled-leather cuirass embossed with a coiled dragon, his furry arms bare, a teal leather war-skirt, tight leather breeches with a subtle bulge at the crotch, iron greaves",
-    "colors": [
-      [
-        "black leather",
-        "#201c20"
-      ],
-      [
-        "teal",
-        "#0f887b"
-      ],
-      [
-        "ember yellow",
-        "#fab62c"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a curved war-sword, and ember-yellow dragon fire roaring from his jaws in the shape of a dragon's head",
-    "work": "smithing",
-    "transform": "",
-    "height_cm": 192,
-    "change": "new row for the Draconic style; audit: two black-and-red lamellar suits in one table; colors: leather black -> black leather"
-  },
-  {
-    "key": "animal-companion",
-    "skill": "Animal companion",
-    "class": "Spirit",
-    "from": "Animal Companion",
-    "action": "keep",
-    "name": "Wolfkin beastmaster",
-    "body": "musclegut",
-    "archetype_family": "gentle giant",
-    "twist": "gruff shy big guy who only talks to his wolverine",
-    "personality": "gruff, shy, gentle, near-silent; a big guy who only talks to his wolverine",
-    "expression": "a shy, gruff look, eyes slid to one side",
-    "clothing_family": "non-revealing, plain",
-    "clothing_subtype": "hide jerkin",
-    "clothing": "a closed hide jerkin with a fur-lined collar, laced to the throat over his broad chest and round belly, the sleeves cut off at the shoulder to bare his massive furry arms, a rust-orange sash, plain moss-green hide breeches snug at the hips with a subtle bulge at the crotch, fur-wrapped boots",
-    "colors": [
-      [
-        "hide brown",
-        "#7a5a3a"
-      ],
-      [
-        "moss green",
-        "#55693a"
-      ],
-      [
-        "rust orange",
-        "#b8541f"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a gnarled walking staff; a big brown wolverine companion with him in every pose",
-    "work": "survival",
-    "transform": "",
-    "height_cm": 197,
-    "change": ""
-  },
-  {
-    "key": "unorthodox-spirit",
-    "skill": "Unorthodox",
-    "class": "Spirit",
-    "from": null,
-    "action": "new",
-    "name": "Wolfkin mask-staff shaman",
-    "body": "musclegut",
-    "archetype_family": "daddy",
-    "twist": "carries a staff of carved ancestor masks and lets each one take its turn to talk",
-    "personality": "easygoing, wry, fatherly; a bit of a ham",
-    "expression": "an easy, crooked grin",
-    "clothing_family": "non-revealing, plain",
-    "clothing_subtype": "hooded patchwork wool coat",
-    "clothing": "a long hooded coat of patchwork dyed wools, closed and belted over his broad furry chest and belly, hung with tiny carved masks, fur-lined boots",
-    "colors": [
-      [
-        "russet",
-        "#8a3a22"
-      ],
-      [
-        "mask ochre",
-        "#d0a050"
-      ],
-      [
-        "spirit green",
-        "#5ad0a0"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a tall staff hung with carved ancestor masks, ghostly faces flying from them to bite",
-    "work": "crafting",
-    "transform": "",
-    "height_cm": 193,
-    "change": "new row for the Unorthodox style; audit: same plain robe on the same key"
-  },
-  {
-    "key": "nature",
-    "skill": "Nature",
-    "class": "Work",
-    "from": "Nature",
-    "action": "edit",
-    "name": "Wolfkin druid",
-    "body": "bear",
-    "archetype_family": "daddy",
-    "twist": "druid daddy who brews herbal tea for every hangover in camp and lectures you while you drink it",
-    "personality": "slow-talking, kind, dependable; a gentle lecturer",
-    "expression": "a slow, kind smile",
-    "clothing_family": "non-revealing, plain",
-    "clothing_subtype": "tunic and shawl",
-    "clothing": "a sage-green sleeveless tunic laced loosely open over his furry chest, a peach shawl, a bark-brown leather belt hung with pouches, snug brown trousers with a subtle bulge at the crotch, wrapped leather boots",
-    "colors": [
-      [
-        "sage green",
-        "#9caf88"
-      ],
-      [
-        "bark brown",
-        "#5a3d24"
-      ],
-      [
-        "peach",
-        "#f7cfb0"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a gardening sickle and an herb satchel",
-    "work": "nature",
-    "transform": "",
-    "height_cm": 197,
-    "change": "audit: napper hook repeated; colors: leaf green -> sage green"
-  },
-  {
-    "key": "athletics",
-    "skill": "Athletics",
-    "class": "Work",
-    "from": "Athletics",
-    "action": "edit",
-    "name": "Wolfkin river hauler",
-    "body": "bara",
-    "archetype_family": "tsundere",
-    "twist": "river-ferry hauler who drags boats upstream and growls at anyone who offers to help",
-    "personality": "gruff, proud, strong; kind and furious about it",
-    "expression": "a gruff scowl, ears back",
-    "clothing_family": "revealing",
-    "clothing_subtype": "open sleeveless work shirt",
-    "clothing": "a sleeveless rust-orange work shirt open over his furry chest, woad-dyed canvas work breeches tight at the hips with a subtle bulge at the crotch, a wide tan leather belt, leather wrist wraps, scuffed work boots",
-    "colors": [
-      [
-        "rust orange",
-        "#c4561e"
-      ],
-      [
-        "woad blue",
-        "#4a6a8c"
-      ],
-      [
-        "tan leather",
-        "#b08354"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a long coiled towing rope and an iron boat hook",
-    "work": "athletics",
-    "transform": "",
-    "height_cm": 187,
-    "change": "persona: a pay-counting himbo log-hauler repeated two races; setting: denim"
-  },
-  {
-    "key": "mining",
-    "skill": "Mining",
-    "class": "Work",
-    "from": "Mining",
-    "action": "edit",
-    "name": "Wolfkin mine foreman",
-    "body": "bear",
-    "archetype_family": "nice guy",
-    "twist": "soft-hearted foreman who can't bring himself to fire anyone, so his crew has doubled",
-    "personality": "soft-hearted, kind, earnest, a pushover; a foreman who can't bring himself to fire anyone, so his crew has doubled",
-    "expression": "a warm, slightly worried smile",
-    "clothing_family": "uniform, plain",
-    "clothing_subtype": "guild quilted jacket and knee-apron",
-    "clothing": "the miners' guild uniform: a cornflower-blue quilted jacket buttoned to the throat with short sleeves baring his thick furry forearms, the guild's pick badge, a black leather knee-apron, a brown leather miner's helmet with a candle holder, snug trousers with a subtle bulge at the crotch, heavy boots",
-    "colors": [
-      [
-        "cornflower blue",
-        "#6488d8"
-      ],
-      [
-        "black leather",
-        "#1e1a18"
-      ],
-      [
-        "leather brown",
-        "#65433d"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a heavy pickaxe and a brass lantern",
-    "work": "mining",
-    "transform": "",
-    "height_cm": 193,
-    "change": "audit: overalls repeated; colors: brick red -> cornflower blue"
-  },
-  {
-    "key": "cooking",
-    "skill": "Cooking",
-    "class": "Work",
-    "from": "Cooking",
-    "action": "edit",
-    "name": "Wolfkin smoke-pit butcher",
-    "body": "musclegut",
-    "archetype_family": "bad boy",
-    "twist": "smoke-pit butcher who brawls anyone who calls his brisket dry",
-    "personality": "rowdy, smoky, proud; quick with a cleaver",
-    "expression": "a smoky, fanged smirk",
-    "clothing_family": "revealing",
-    "clothing_subtype": "cut-off undershirt and cleaver belt",
-    "clothing": "a tight charcoal sleeveless undershirt cut off above his round furry belly, a soot-grey neckerchief, a cleaver tucked in a wide hickory-brown belt, tight charcoal trousers with a subtle bulge at the crotch, heavy boots",
-    "colors": [
-      [
-        "smoke charcoal",
-        "#3a3634"
-      ],
-      [
-        "coal red",
-        "#c03a22"
-      ],
-      [
-        "hickory brown",
-        "#7a4a2a"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a heavy cleaver and a smoking rack of ribs",
-    "work": "cooking",
-    "transform": "",
-    "height_cm": 188,
-    "change": "persona and look: a jolly foodie in white apron and mustard copied the elf cook; audit: butcher's apron draws the same as the smith's apron"
-  },
-  {
-    "key": "crafting",
-    "skill": "Crafting",
-    "class": "Work",
-    "from": "Crafting",
-    "action": "keep",
-    "name": "Wolfkin woodcarver",
-    "body": "bara",
-    "archetype_family": "craftsman",
-    "twist": "stubborn perfectionist carver who smashes any piece with a single flaw",
-    "personality": "stubborn, meticulous, proud, short-tempered; a perfectionist carver who smashes any piece with a single flaw",
-    "expression": "a stern, critical frown, one eye narrowed",
-    "clothing_family": "non-revealing, body-hugging",
-    "clothing_subtype": "fitted work tunic",
-    "clothing": "a fitted undyed linen work tunic laced shut to the throat and pulled tight across his huge pecs and thick waist, the sleeves rolled above the elbow to his thick furry forearms, a walnut leather tool belt slung low at the hips, fitted cobalt work trousers with a subtle bulge at the crotch, leather sandals",
-    "colors": [
-      [
-        "undyed linen",
-        "#d8cdb4"
-      ],
-      [
-        "walnut brown",
-        "#5a3a22"
-      ],
-      [
-        "cobalt",
-        "#2c4fa3"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a heavy wooden mallet and a long chisel",
-    "work": "crafting",
-    "transform": "",
-    "height_cm": 194,
-    "change": ""
-  },
-  {
-    "key": "tailoring",
-    "skill": "Tailoring",
-    "class": "Work",
-    "from": "Tailoring",
-    "action": "keep",
-    "name": "Wolfkin couturier",
-    "body": "bara",
-    "archetype_family": "narcissist",
-    "twist": "vain couturier who signs every piece his apprentices stitch",
-    "personality": "vain, smug, flirtatious, sharp-tongued; signs every piece his apprentices stitch",
-    "expression": "a smug, flirtatious smirk with one brow raised",
-    "clothing_family": "revealing",
-    "clothing_subtype": "deep-V vest",
-    "clothing": "a fitted lavender silk vest buttoned low over his furry chest, a rose-pink cravat, tight cream trousers with a subtle bulge at the crotch, polished cream boots",
-    "colors": [
-      [
-        "lavender",
-        "#b39ddb"
-      ],
-      [
-        "cream",
-        "#f3ead8"
-      ],
-      [
-        "rose pink",
-        "#e88aa8"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "silver shears and a pincushion bracelet",
-    "work": "tailoring",
-    "transform": "",
-    "height_cm": 191,
-    "change": ""
-  },
-  {
-    "key": "survival",
-    "skill": "Survival",
-    "class": "Work",
-    "from": "Survival",
-    "action": "edit",
-    "name": "Wolfkin wilderness scout",
-    "body": "bear",
-    "archetype_family": "bishop cynic",
-    "twist": "scout who maps a way out of every camp before he unpacks, and shows nobody",
-    "personality": "wary, cynical, guarded, dry-witted; always knows the way out",
-    "expression": "a wary, sidelong squint with a dry half-smile",
-    "clothing_family": "non-revealing, plain",
-    "clothing_subtype": "hooded waxed travel greatcoat",
-    "clothing": "a hooded brown waxed-leather travel greatcoat buttoned to the throat and belted snug over his barrel chest, the sleeves pushed up his thick furry forearms, a saffron wool scarf, a belt of pouches, snug slate-grey trousers with a subtle bulge at the crotch, tall laced boots",
-    "colors": [
-      [
-        "waxed brown",
-        "#5e4a32"
-      ],
-      [
-        "saffron wool",
-        "#f4b400"
-      ],
-      [
-        "slate grey",
-        "#5a6470"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a long hunting knife and a coil of snare rope",
-    "work": "survival",
-    "transform": "",
-    "height_cm": 193,
-    "change": "setting: oilskin swapped for a period waxed-leather coat; audit: sell-out hook repeated; audit: clothing_subtype renamed from a generic label to name the variant; colors: waxed brown -> waxed brown"
-  },
-  {
-    "key": "artistry",
-    "skill": "Artistry",
-    "class": "Work",
-    "from": "Performance",
-    "action": "edit",
-    "name": "Wolfkin sword dancer",
-    "body": "hunk",
-    "archetype_family": "showman",
-    "twist": "sword-dancer who performs the company's victory dance in every tavern and invents a victory if there was none",
-    "personality": "flamboyant, smug, flirtatious, attention-hungry; dances on any table that will hold him",
-    "expression": "a flirtatious wink and a sly grin",
-    "clothing_family": "revealing",
-    "clothing_subtype": "coin-fringe mantle and dancer's trousers",
-    "clothing": "a short gold coin-fringe mantle across his shoulders and bare furry chest, loose white silk dancer's trousers gathered at the ankle with a subtle bulge at the crotch, a hot-pink silk sash, gold ankle bells, bare paws",
-    "colors": [
-      [
-        "hot pink",
-        "#e8358f"
-      ],
-      [
-        "white silk",
-        "#f4f0ea"
-      ],
-      [
-        "coin gold",
-        "#e2b53a"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a pair of ribboned dancing swords",
-    "work": "artistry",
-    "transform": "",
-    "height_cm": 186,
-    "change": "audit: the brief's own example; the bolero repeated"
-  },
-  {
-    "key": "negotiation",
-    "skill": "Negotiation",
-    "class": "Work",
-    "from": "Negotiation",
-    "action": "edit",
-    "name": "Wolfkin horse-fair dealer",
-    "body": "hunk",
-    "archetype_family": "gentleman",
-    "twist": "horse-fair dealer who swears on his mother for every sale",
-    "personality": "charming, courteous, silver-tongued; honest about one time in three",
-    "expression": "a warm, winning smile",
-    "clothing_family": "non-revealing, body-hugging",
-    "clothing_subtype": "fringed suede dealer's jacket",
-    "clothing": "a fitted tan suede horse-dealer's jacket with fringed yoke and sleeves, buttoned over his furry chest, a gold watch chain, tight cream trousers with a subtle bulge at the crotch, polished brown boots",
-    "colors": [
-      [
-        "dealer suede",
-        "#b88a5a"
-      ],
-      [
-        "cream",
-        "#efe6d2"
-      ],
-      [
-        "gold",
-        "#c9a23a"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a ledger and a fine silver-bitted bridle",
-    "work": "negotiation",
-    "transform": "",
-    "height_cm": 190,
-    "change": "persona: a second loan-shark schemer after the human one; audit: emerald waistcoat repeated"
-  },
-  {
-    "key": "leadership",
-    "skill": "Leadership",
-    "class": "Work",
-    "from": "Leadership",
-    "action": "edit",
-    "name": "Wolfkin captain",
-    "body": "hunk",
-    "archetype_family": "stoic warrior",
-    "twist": "captain who has never once raised his voice; the company goes silent when he lowers it",
-    "personality": "steady, grave, commanding, loyal; speaks softly and is always obeyed",
-    "expression": "a grave, steady gaze",
-    "clothing_family": "military",
-    "clothing_subtype": "buttoned uniform, cap and gauntlets",
-    "clothing": "a buttoned steel-blue captain's uniform jacket fitted tight over his big furry chest, a peaked cap between his ears, huge steel gauntlets, a white fur-trimmed cape, fitted dark breeches with a subtle bulge at the crotch, tall black boots",
-    "colors": [
-      [
-        "burnished steel",
-        "#a8adb5"
-      ],
-      [
-        "deep steel blue",
-        "#2c4a6e"
-      ],
-      [
-        "white fur",
-        "#ece8e0"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a longsword and a steel-blue company banner",
-    "work": "leadership",
-    "transform": "",
-    "height_cm": 190,
-    "change": "military quota moved here off the crossbow row: the fitted captain, peaked cap and huge gauntlets; audit: third captain honouring his dead; tally motif repeated"
-  },
-  {
-    "key": "intimidation",
-    "skill": "Intimidation",
-    "class": "Work",
-    "from": "Intimidation",
-    "action": "edit",
-    "name": "Wolfkin warlord",
-    "body": "bara",
-    "archetype_family": "wild barbarian",
-    "twist": "raider warlord who rules by fear, secretly romantic",
-    "personality": "ruthless, menacing, few words; a raider warlord who rules by fear, secretly romantic",
-    "expression": "a menacing, unblinking glare, lip curled over a fang",
-    "clothing_family": "skimpy",
-    "clothing_subtype": "straps and chain",
-    "clothing": "a spiked iron-grey pauldron on one shoulder, black leather straps and a chain crossing his furry chest, an ash-grey cloak, ochre war-paint stripes across his chest fur, a heavy iron-buckled war belt, tight black leather pants with a subtle bulge at the crotch, iron-banded boots",
-    "colors": [
-      [
-        "bone",
-        "#e4d8c0"
-      ],
-      [
-        "ash",
-        "#6e6a66"
-      ],
-      [
-        "ochre war paint",
-        "#c8862a"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a spiked iron club",
-    "work": "intimidation",
-    "transform": "",
-    "height_cm": 194,
-    "change": "colours: black, blood red and iron was the intimidation scheme in five races"
-  },
-  {
-    "key": "lore",
-    "skill": "Lore",
-    "class": "Work",
-    "from": "Lore",
-    "action": "keep",
-    "name": "Wolfkin scholar",
-    "body": "musclegut",
-    "archetype_family": "earnest rookie",
-    "twist": "late-blooming grown scholar cramming all night to earn his seal",
-    "personality": "earnest, eager, hard-working, stubborn; a late bloomer cramming all night to earn his scholar's seal",
-    "expression": "an earnest, determined look with tired eyes",
-    "clothing_family": "uniform, body-hugging",
-    "clothing_subtype": "academy coat",
-    "clothing": "the scholars' guild coat: a fitted deep plum coat buttoned up tight over his broad chest and round belly, the sleeves pushed up his thick furry forearms, a parchment-colored collar band, fitted deep plum trousers with a subtle bulge at the crotch, soft black boots",
-    "colors": [
-      [
-        "deep plum",
-        "#6b2f5a"
-      ],
-      [
-        "parchment",
-        "#e8dcb8"
-      ],
-      [
-        "ink black",
-        "#18161a"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a leather scroll case and a rolled map with brass dividers",
-    "work": "lore",
-    "transform": "",
-    "height_cm": 188,
-    "change": ""
-  },
-  {
-    "key": "smithing",
-    "skill": "Smithing",
-    "class": "Work",
-    "from": "Smithing",
-    "action": "edit",
-    "name": "Wolfkin bladesmith",
-    "body": "musclegut",
-    "archetype_family": "tsundere",
-    "twist": "gruff smith who growls when thanked, then quietly forges you a better one",
-    "personality": "proud, grumpy, prickly; secretly generous",
-    "expression": "a grumpy scowl, ears flat",
-    "clothing_family": "revealing",
-    "clothing_subtype": "scorched shirt in tatters",
-    "clothing": "a soot-smudged sleeveless linen shirt hanging open off his furry chest and belly, soot-black work trousers tight at the hips with a subtle bulge at the crotch, an ember-orange cloth tied round his brow, thick leather gloves, heavy boots",
-    "colors": [
-      [
-        "brown leather",
-        "#6a4428"
-      ],
-      [
-        "ember orange",
-        "#e8641e"
-      ],
-      [
-        "soot black",
-        "#1d1b1a"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a glowing blade lifted from the quench in long tongs, steam rising",
-    "work": "smithing",
-    "transform": "",
-    "height_cm": 189,
-    "change": "look: six identical hammer-and-tongs smiths; he is a bladesmith now; adults: blushing cue dropped; audit: smith's apron repeated"
-  },
-  {
-    "key": "roguery",
-    "skill": "Roguery",
-    "class": "Work",
-    "from": "Roguery",
-    "action": "edit",
-    "name": "Wolfkin thief",
-    "body": "hunk",
-    "archetype_family": "jaded cynic",
-    "twist": "burnt-out guild thief stealing only to pay a dead partner's debts",
-    "personality": "weary, cynical, sardonic, quietly loyal; a burnt-out guild thief who steals only to pay his dead partner's debts",
-    "expression": "a tired, sardonic half-smile",
-    "clothing_family": "skintight",
-    "clothing_subtype": "hooded tight leathers",
-    "clothing": "skintight sleeveless midnight-grey hooded leathers painted on over his big chest and trim waist, the hood down, his furry arms bare, an emerald scarf around the neck, two black belts crossing low on his hips, tight midnight-grey leather pants with a subtle bulge at the crotch, soft black boots",
-    "colors": [
-      [
-        "midnight grey",
-        "#2e3138"
-      ],
-      [
-        "emerald",
-        "#1f8a5a"
-      ],
-      [
-        "black",
-        "#121214"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a long dagger and a clay smoke pot",
-    "work": "roguery",
-    "transform": "",
-    "height_cm": 186,
-    "change": "adults: no old wolfkin men"
-  },
-  {
-    "key": "animal-handling",
-    "skill": "Animal Handling",
-    "class": "Work",
-    "from": "Animal Handling",
-    "action": "edit",
-    "name": "Wolfkin horse wrangler",
-    "body": "hunk",
-    "archetype_family": "innocent sweetheart",
-    "twist": "farmhand who goes quiet at praise and sleeps beside sick foals",
-    "personality": "sweet, gentle, earnest, steady",
-    "expression": "a warm, gentle smile",
-    "clothing_family": "skintight",
-    "clothing_subtype": "riding leathers with chaps",
-    "clothing": "black suede riding leathers: a sleeveless laced suede vest fitted over his big chest and trim waist, his furry arms bare, black suede riding pants loose at the hips, chestnut leather chaps with turquoise conchos, a long chestnut leather apron-flap hanging between the chaps to mid-thigh, full at the front, tall riding boots",
-    "colors": [
-      [
-        "black suede",
-        "#2a2624"
-      ],
-      [
-        "chestnut leather",
-        "#6c4422"
-      ],
-      [
-        "turquoise",
-        "#30c0b8"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a coiled stock whip and a saddle",
-    "work": "animal-handling",
-    "transform": "",
-    "height_cm": 182,
-    "change": "adults: blushing and bashful cues dropped; colors: black suede -> black suede; E-0213 image check: clothing rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word)"
-  },
-  {
-    "key": "doctor",
-    "skill": "Doctor",
-    "class": "Work",
-    "from": "Doctor",
-    "action": "edit",
-    "name": "Wolfkin field doctor",
-    "body": "slender",
-    "archetype_family": "kuudere",
-    "twist": "clinical medic who patches you up without a word, then quietly checks on you at night",
-    "personality": "cool, clinical, quiet; caring only where nobody sees",
-    "expression": "a cool, clinical look",
-    "clothing_family": "revealing",
-    "clothing_subtype": "open field-medic's jerkin",
-    "clothing": "an open field-medic's leather jerkin over his furry chest, blood-spattered rolled linen sleeves, a powder-blue healer's sash knotted at the hip, slim trousers with a subtle bulge at the crotch, brown boots",
-    "colors": [
-      [
-        "field leather",
-        "#7a5634"
-      ],
-      [
-        "linen",
-        "#e8e0cc"
-      ],
-      [
-        "powder blue",
-        "#b8d4ec"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "a satchel of bandages and a scalpel",
-    "work": "doctor",
-    "transform": "",
-    "height_cm": 184,
-    "change": "persona: Doctor was genius scientist in three races (rule 7 spread); setting: the red-cross armband is modern; look: the third white-coat doctor; colors: field leather -> field leather"
-  },
-  {
-    "key": "alchemy",
-    "skill": "Alchemy",
-    "class": "Work",
-    "from": "Alchemy",
-    "action": "edit",
-    "name": "Wolfkin alchemist",
-    "body": "musclegut",
-    "archetype_family": "cool guy",
-    "twist": "unflappable brewer who walks away from every explosion without looking back",
-    "personality": "cool, calm, smug, unflappable",
-    "expression": "a cool, unbothered smirk",
-    "clothing_family": "non-revealing, body-hugging",
-    "clothing_subtype": "fitted alchemist's coat",
-    "clothing": "a fitted dark teal leather alchemist coat with brass buttons, buttoned to the collarbone and hugging his broad chest and round belly, the sleeves cut short at the elbow over his thick furry forearms, a bandolier of flasks across the chest, fitted dark brown trousers with a subtle bulge at the crotch, brass-buckled boots",
-    "colors": [
-      [
-        "dark teal leather",
-        "#1f5a5c"
-      ],
-      [
-        "brass",
-        "#b8923a"
-      ],
-      [
-        "azure",
-        "#2a7fd4"
-      ]
-    ],
-    "furry": "furry",
-    "gear": "glowing azure flasks on the bandolier and a brass dropper",
-    "work": "alchemy",
-    "transform": "",
-    "height_cm": 188,
-    "change": "persona only: four races had the same reckless self-testing alchemist (rule 7); look kept; colors: dark teal leather -> dark teal leather"
-  }
+ {
+  "key": "two-handed-heavy",
+  "skill": "Two-handed heavy",
+  "class": "Melee",
+  "from": "Two-handed",
+  "action": "edit",
+  "name": "Wolfkin greatsword vanguard",
+  "body": "bara",
+  "archetype_family": "golden himbo",
+  "twist": "loud lunk who forgets every battle plan but always charges back for the fallen",
+  "personality": "loud, sunny, cocky, big-hearted; a lunk who forgets every battle plan but always charges back for the fallen",
+  "expression": "a cocky grin, laughing loudly",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "greatsword baldric and short cape",
+  "clothing": "a single wide red leather greatsword baldric across his bare furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants, heavy fur-cuffed boots",
+  "colors": [
+   [
+    "crimson red",
+    "#b3202a"
+   ],
+   [
+    "husky grey and white",
+    "#9aa3ad"
+   ],
+   [
+    "dark brown leather",
+    "#4a2f1e"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "an oversized, heavy two-handed greatsword",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 197,
+  "change": "audit: red harness repeated",
+  "bulge": "xlarge"
+ },
+ {
+  "key": "two-handed-graceful",
+  "skill": "Two-handed graceful",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Wolfkin zweihander noble",
+  "body": "slender",
+  "archetype_family": "aloof prince",
+  "twist": "hostage-guest from a foreign court who fights for the company out of boredom and never takes off his gloves",
+  "personality": "cool, refined, haughty; never touches anything bare-pawed",
+  "expression": "a cool, haughty glance down the muzzle",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "side-buttoned brocade kaftan",
+  "clothing": "a fitted midnight-blue brocade kaftan buttoned at the side up to a high collar, tight at the waist, white kid gloves, tight black hose, tall polished boots",
+  "colors": [
+   [
+    "kaftan midnight",
+    "#1e2a4a"
+   ],
+   [
+    "velvet black",
+    "#18161c"
+   ],
+   [
+    "kid white",
+    "#f0ece4"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "an heirloom zweihander with a ring guard, held point-high with a fencer's finesse",
+  "work": "negotiation",
+  "transform": "",
+  "height_cm": 187,
+  "change": "new row for the Two-handed graceful style; audit: fourth exiled heir; silver doublet repeated",
+  "bulge": "none"
+ },
+ {
+  "key": "polearm",
+  "skill": "Polearm",
+  "class": "Melee",
+  "from": "Polearm",
+  "action": "edit",
+  "name": "Wolfkin sellsword halberdier",
+  "body": "bara",
+  "archetype_family": "heartless sellsword",
+  "twist": "halberdier who collects a toll at every bridge the company crosses, from the company",
+  "personality": "cold, greedy, imperious, patient as a siege",
+  "expression": "a cold, heavy-lidded stare with a thin, cruel smile",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "gorget and pauldron over bare chest",
+  "clothing": "a blackened-bronze gorget and one bronze pauldron over his furry chest, a long blood-red cloak with a dark fur collar, a wide bronze-buckled war belt, tight dark leather pants, bronze-plated greaves",
+  "colors": [
+   [
+    "blood red",
+    "#8a1414"
+   ],
+   [
+    "blackened bronze",
+    "#5a4a2e"
+   ],
+   [
+    "dark leather",
+    "#3a2a1e"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a long halberd with a toll purse tied to the shaft",
+  "work": "intimidation",
+  "transform": "",
+  "height_cm": 193,
+  "change": "audit: whoever-pays hook repeated",
+  "bulge": "xlarge"
+ },
+ {
+  "key": "weapon-and-shield",
+  "skill": "Weapon and shield",
+  "class": "Melee",
+  "from": "Weapon and Shield",
+  "action": "edit",
+  "name": "Wolfkin guardian",
+  "body": "bara",
+  "archetype_family": "stoic warrior",
+  "twist": "grim shieldwall whose only words in battle are \"behind me\"",
+  "personality": "stoic, grim, steadfast, few words; his only words in battle are \"behind me\"",
+  "expression": "a grim, steady stare, jaw set",
+  "clothing_family": "armored",
+  "clothing_subtype": "mail byrnie and nasal helm",
+  "clothing": "a short-sleeved riveted mail byrnie belted over his barrel chest, a brown wolf pelt over his shoulders, a nasal helm between his ears, iron bracers, tight dark leather pants, wrapped leg-wraps and boots",
+  "colors": [
+   [
+    "iron grey",
+    "#5c6066"
+   ],
+   [
+    "wolf-pelt brown",
+    "#6b5236"
+   ],
+   [
+    "oxblood",
+    "#6a1c22"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a bearded war axe and a round iron-rimmed shield painted with an oxblood wolf crest",
+  "work": "mining",
+  "transform": "",
+  "height_cm": 193,
+  "change": "audit: chain-wrapped armour repeated",
+  "bulge": "large"
+ },
+ {
+  "key": "dual-wield",
+  "skill": "Dual wield",
+  "class": "Melee",
+  "from": "Dual Wield",
+  "action": "edit",
+  "name": "Wolfkin ronin",
+  "body": "hunk",
+  "archetype_family": "stoic warrior",
+  "twist": "silent duelist sharpening both blades each dawn, penance for the brother he killed",
+  "personality": "silent, disciplined, haunted, cold-eyed; sharpens both blades each dawn in penance for the brother he killed",
+  "expression": "a cold, unreadable stare, mouth set",
+  "clothing_family": "armored",
+  "clothing_subtype": "samurai lamellar",
+  "clothing": "black-lacquered lamellar armor laced with indigo cord: a breastplate shaped to his big chest and a short lamellar skirt, over a fitted sleeveless black kimono baring his furry arms, an indigo sash, fitted black trousers, straw sandals",
+  "colors": [
+   [
+    "black lacquer",
+    "#1d1f18"
+   ],
+   [
+    "indigo",
+    "#1b226d"
+   ],
+   [
+    "silver",
+    "#b5c1ca"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "two curved swords, a katana and a shorter wakizashi, in silver-mounted black scabbards at his sash",
+  "work": "smithing",
+  "transform": "",
+  "height_cm": 188,
+  "change": "colors: black lacquer -> black lacquer",
+  "bulge": "none"
+ },
+ {
+  "key": "single-weapon",
+  "skill": "Single weapon",
+  "class": "Melee",
+  "from": "Single Weapon",
+  "action": "edit",
+  "name": "Wolfkin cavalier",
+  "body": "hunk",
+  "archetype_family": "loyal retainer",
+  "twist": "dashing cavalier sworn to the company cook, who once saved his life with a ladle, and he announces her like royalty",
+  "personality": "loyal, gallant, earnest; theatrical about his oath",
+  "expression": "a composed, noble look, one corner of his mouth turned up",
+  "clothing_family": "revealing",
+  "clothing_subtype": "cape and baldric over bare chest",
+  "clothing": "a short royal-blue velvet cape over one shoulder, fastened by a silver chain across his bare furry chest, a wide silver-buckled baldric, tight white riding breeches, tall bucket-top boots",
+  "colors": [
+   [
+    "royal blue",
+    "#1f3fa0"
+   ],
+   [
+    "white",
+    "#f2f2f0"
+   ],
+   [
+    "silver",
+    "#c4c8d0"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a cavalry sabre",
+  "work": "cooking",
+  "transform": "",
+  "height_cm": 192,
+  "change": "audit: loyal-to-the-lord-who-cast-him-out repeated; cavalry jacket recolor",
+  "bulge": "large"
+ },
+ {
+  "key": "unarmed",
+  "skill": "Unarmed",
+  "class": "Melee",
+  "from": "Unarmed",
+  "action": "edit",
+  "name": "Wolfkin brawler",
+  "body": "bara",
+  "archetype_family": "bad boy",
+  "twist": "pit-fighter ruffian who starts every tavern brawl and darns his own socks between rounds",
+  "personality": "rebellious, hot-headed, street-tough; a pit-fighter who starts every tavern brawl and darns his own socks between rounds",
+  "expression": "a sneering, toothy grin, eyes narrowed",
+  "clothing_family": "revealing",
+  "clothing_subtype": "pit collar and shoulder guard",
+  "clothing": "bare-chested, a black leather pit-fighter's neck collar and one studded black shoulder guard, a turquoise sash knotted at the hip, loose black fighter's trousers belted low, feet wrapped in white tape",
+  "colors": [
+   [
+    "turquoise",
+    "#30c0b8"
+   ],
+   [
+    "black",
+    "#18181a"
+   ],
+   [
+    "white",
+    "#eeeae2"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "nothing but his fists, wrapped in white tape under spiked knuckle wraps",
+  "work": "tailoring",
+  "transform": "",
+  "height_cm": 194,
+  "change": "audit: open black leather vest repeated; colors: orange -> turquoise",
+  "bulge": "xlarge"
+ },
+ {
+  "key": "natural-weapons",
+  "skill": "Natural weapons",
+  "class": "Melee",
+  "from": "Berserk",
+  "action": "edit",
+  "name": "Wolfkin ravager",
+  "body": "bara",
+  "archetype_family": "wild barbarian",
+  "twist": "blood-howl battle junkie who sheepishly asks what he did",
+  "personality": "feral, battle-crazed, loud, then sheepish; a blood-howl battle junkie who comes to and sheepishly asks what he did",
+  "expression": "a wild, fang-baring howl",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "wolf-tail kilt",
+  "clothing": "a short kilt of grey wolf tails hanging from a bone-bead belt over snug rawhide shorts, woad-blue stripes painted on his furry chest, rawhide wraps on his forearms and shins, barefoot",
+  "colors": [
+   [
+    "woad blue",
+    "#2f5fa8"
+   ],
+   [
+    "ash blond",
+    "#c9b98f"
+   ],
+   [
+    "slate grey",
+    "#4a4f56"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "nothing in his hands: he fights with his claws and fangs",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 197,
+  "change": "Berserk row reused as Natural weapons; he already fights with claws and fangs, so only the key changes; audit: fur loincloth repeated on the key",
+  "bulge": "none"
+ },
+ {
+  "key": "unorthodox-melee",
+  "skill": "Unorthodox",
+  "class": "Melee",
+  "from": null,
+  "action": "new",
+  "name": "Wolfkin meteor-hammer performer",
+  "body": "bara",
+  "archetype_family": "showman",
+  "twist": "festival meteor-hammer performer who never quite stopped performing",
+  "personality": "showy, sunny, loud; plays to the crowd",
+  "expression": "a showy, beaming grin",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "straining laced shirt",
+  "clothing": "a tight short-sleeved violet performer's shirt laced shut and straining over his huge furry chest and arms, a gold-fringed sash, tight brown leather breeches, wrapped boots",
+  "colors": [
+   [
+    "festival violet",
+    "#6a3a9a"
+   ],
+   [
+    "hammer iron",
+    "#5a5e64"
+   ],
+   [
+    "ribbon gold",
+    "#e0b840"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a heavy iron meteor hammer: a spiked ball on a long chain",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 189,
+  "change": "new row for the Unorthodox style",
+  "bulge": "large"
+ },
+ {
+  "key": "bow",
+  "skill": "Bow",
+  "class": "Ranged",
+  "from": "Shooting",
+  "action": "edit",
+  "name": "Wolfkin longbowman",
+  "body": "bara",
+  "archetype_family": "bishop cynic",
+  "twist": "longbowman who assumes every contract is a trap, and has been right four times",
+  "personality": "wry, watchful, suspicious, deadly; reads every contract for the trap",
+  "expression": "a focused squint with a dry half-smile",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "quiver strap and half-cloak",
+  "clothing": "a moss-green hooded half-cloak over one shoulder, a single khaki quiver strap across his furry chest, a brown leather bracer and archer's glove, tight khaki pants, tall laced leather boots",
+  "colors": [
+   [
+    "moss green",
+    "#4f6b2f"
+   ],
+   [
+    "khaki",
+    "#b9a879"
+   ],
+   [
+    "brown leather",
+    "#6b4527"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a recurve longbow and a quiver",
+  "work": "lore",
+  "transform": "",
+  "height_cm": 194,
+  "change": "audit: poacher and billing hooks repeated",
+  "bulge": "large"
+ },
+ {
+  "key": "crossbow",
+  "skill": "Crossbow",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Wolfkin gatehouse sergeant",
+  "body": "hunk",
+  "archetype_family": "loyal retainer",
+  "twist": "gatehouse sergeant who has never let a stranger through unasked, nor forgotten a face",
+  "personality": "gruff, watchful, dutiful; softer than he looks",
+  "expression": "a stern, narrowed stare",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted gambeson",
+  "clothing": "a fitted padded olive gambeson laced tight over his broad furry chest with a cream chest-fur ruff at the collar, a brass watchman's lantern at his belt, iron vambraces, tight olive breeches, tall boots",
+  "colors": [
+   [
+    "olive",
+    "#7a6620"
+   ],
+   [
+    "iron",
+    "#4a4e52"
+   ],
+   [
+    "brass",
+    "#ab8846"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a heavy windlass crossbow, a bolt case at his hip",
+  "work": "leadership",
+  "transform": "",
+  "height_cm": 192,
+  "change": "new row for the Crossbow style; colors: watch grey -> olive",
+  "bulge": "none"
+ },
+ {
+  "key": "throwing",
+  "skill": "Throwing",
+  "class": "Ranged",
+  "from": "Throwing",
+  "action": "edit",
+  "name": "Wolfkin axe slinger",
+  "body": "bara",
+  "archetype_family": "showman",
+  "twist": "axe-thrower who hires the local drummers before every fight so he can walk in to a drumroll",
+  "personality": "rough, smug, showy, secretly reliable; never enters a fight quietly",
+  "expression": "a cocky, lopsided grin",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "crossed straps and open vest",
+  "clothing": "a teal sleeveless vest hanging open, black leather straps crossing his furry chest and wrapped around his arms, a sand-colored sash, tight black pants, wrapped shins and sandals",
+  "colors": [
+   [
+    "teal",
+    "#1f7a7a"
+   ],
+   [
+    "sand",
+    "#d6c08f"
+   ],
+   [
+    "black straps",
+    "#1a1a1a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a belt of throwing axes",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 190,
+  "change": "audit: heel showman and betting hook repeated",
+  "bulge": "large"
+ },
+ {
+  "key": "firearm",
+  "skill": "Firearm",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Wolfkin grenadier",
+  "body": "bara",
+  "archetype_family": "bad boy",
+  "twist": "rowdy grenadier who lights his fuses off his own pipe and grins at the bang",
+  "personality": "rowdy, reckless, cocky; loves a loud fight",
+  "expression": "a cocky, fanged grin round a pipe",
+  "clothing_family": "military",
+  "clothing_subtype": "grenadier coat open over the chest",
+  "clothing": "a blue grenadier's coat with red facings hanging open over his huge furry chest, its long skirts hanging down at his sides, a tall mitre cap between his ears, a bandolier of grenadoes, baggy white canvas trousers gathered at the knee, loose and, a short white buff-leather apron hanging from his belt over the front, black gaiters",
+  "colors": [
+   [
+    "grenadier blue",
+    "#2a3e7a"
+   ],
+   [
+    "facing red",
+    "#c0282e"
+   ],
+   [
+    "match-cord orange",
+    "#e07a2a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a long flintlock musket and a bandolier of grenados, one of them lit",
+  "work": "alchemy",
+  "transform": "",
+  "height_cm": 191,
+  "change": "new row for the Firearm style; E-0213: the grenado on a bandolier, not fixed in one paw (the pose writer places it per box); E-0213 image check: clothing rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word); E-0213 redraw 2: a structural cover",
+  "bulge": "none"
+ },
+ {
+  "key": "unorthodox-ranged",
+  "skill": "Unorthodox",
+  "class": "Ranged",
+  "from": null,
+  "action": "new",
+  "name": "Wolfkin harpoon whaler",
+  "body": "hunk",
+  "archetype_family": "nice guy",
+  "twist": "sea-dog whaler who reels in every foe, and every comrade who falls overboard",
+  "personality": "friendly, steady, salty, dependable",
+  "expression": "a broad, friendly grin",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "tight wool sea-smock",
+  "clothing": "a tight wool sea-smock hugging his broad furry chest and arms, a tarred sailcloth coat tied round his waist, tight canvas trousers, sea boots",
+  "colors": [
+   [
+    "sea grey",
+    "#6a7a86"
+   ],
+   [
+    "tar black",
+    "#2a2826"
+   ],
+   [
+    "harpoon rust",
+    "#9a4a2a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a hand-thrown barbed whaling harpoon on a long rope",
+  "work": "survival",
+  "transform": "",
+  "height_cm": 190,
+  "change": "new row for the Unorthodox style",
+  "bulge": "none"
+ },
+ {
+  "key": "fire-magic",
+  "skill": "Fire",
+  "class": "Magic",
+  "from": "Fire Magic",
+  "action": "edit",
+  "name": "Wolfkin pyromancer",
+  "body": "hunk",
+  "archetype_family": "bad boy",
+  "twist": "cocky dropout mage expelled for torching the academy, still grinning",
+  "personality": "cocky, reckless, rebellious, hot-tempered; a dropout mage expelled for torching the academy, still grinning about it",
+  "expression": "a cocky, fang-baring grin",
+  "clothing_family": "skintight",
+  "clothing_subtype": "long-sleeved buttoned duelling suit",
+  "clothing": "a skintight long-sleeved saffron duelling suit with a high stand collar and brass buttons down one side, a crimson flame pattern climbing from the cuffs, a short crimson cape, tight saffron leather pants, black boots with brass shin plates",
+  "colors": [
+   [
+    "saffron",
+    "#f4b400"
+   ],
+   [
+    "crimson",
+    "#b81c26"
+   ],
+   [
+    "brass",
+    "#b8923a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a short brass-capped staff with a flame-cage head",
+  "work": "alchemy",
+  "transform": "",
+  "height_cm": 190,
+  "change": "audit: four sleeveless skintight leather suits in one table; colors: crimson -> saffron",
+  "bulge": "none"
+ },
+ {
+  "key": "frost-magic",
+  "skill": "Frost",
+  "class": "Magic",
+  "from": "Frost Magic",
+  "action": "edit",
+  "name": "Wolfkin frost mage",
+  "body": "bara",
+  "archetype_family": "tsundere",
+  "twist": "frost mage who swears he froze the water barrels to annoy everyone, so they would have ice in summer",
+  "personality": "prickly, proud, aloof, secretly soft; passes off his kindnesses as pranks",
+  "expression": "an annoyed scowl, cheeks faintly flushed, eyes slid to one side",
+  "clothing_family": "revealing",
+  "clothing_subtype": "tunic slit open, fur mantle",
+  "clothing": "an ice-blue fur-trimmed mantle over furry shoulders, a fitted white sleeveless tunic slit open down his furry chest, silver clasps, tight ice-blue pants, white fur-cuffed boots",
+  "colors": [
+   [
+    "ice blue",
+    "#8fd0ec"
+   ],
+   [
+    "white",
+    "#f4f7fa"
+   ],
+   [
+    "silver",
+    "#bfc6cf"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a frost-rimed tome",
+  "work": "cooking",
+  "transform": "",
+  "height_cm": 192,
+  "change": "wording: the twist said cocoa, the personality spiced milk; audit: second tsundere frost mage; thanked-reaction repeated",
+  "bulge": "none"
+ },
+ {
+  "key": "lightning-magic",
+  "skill": "Lightning",
+  "class": "Magic",
+  "from": "Lightning Magic",
+  "action": "edit",
+  "name": "Wolfkin storm tyrant",
+  "body": "bara",
+  "archetype_family": "sadistic villain",
+  "twist": "storm tyrant who charges villages for not being struck, and strikes the ones that pay late",
+  "personality": "sadistic, imperious, menacing, a thunderous temper; collects his tribute in person",
+  "expression": "a wide-eyed, menacing snarl",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "long loin-drape and chain-wound arms",
+  "clothing": "a long black loin-drape hanging to the knees at the back from a gunmetal belt, tight black shorts in front, iron chains wound round both forearms like coils, lightning-yellow streaks painted through his chest fur, gunmetal greaves",
+  "colors": [
+   [
+    "electric yellow",
+    "#f2d21c"
+   ],
+   [
+    "black",
+    "#141416"
+   ],
+   [
+    "gunmetal",
+    "#545a63"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a spiked iron rod crackling with lightning",
+  "work": "intimidation",
+  "transform": "",
+  "height_cm": 197,
+  "change": "audit: tough-love sadist repeated; D-0835: front cleared for its bulge",
+  "bulge": "large"
+ },
+ {
+  "key": "dark-magic",
+  "skill": "Dark",
+  "class": "Magic",
+  "from": "Dark Magic",
+  "action": "keep",
+  "name": "Wolfkin necromancer",
+  "body": "hunk",
+  "archetype_family": "genki",
+  "twist": "cheerful necromancer who greets every corpse he raises by name",
+  "personality": "cheerful, bouncy, chatty, upbeat; a necromancer who greets every corpse he raises by name",
+  "expression": "a huge, bright, open-mouthed grin",
+  "clothing_family": "skintight",
+  "clothing_subtype": "tight leathers under long coat",
+  "clothing": "skintight deep-purple leathers laced closed up the front to the collar, hugging his big chest and trim waist, a long sleeveless black coat with bone-trimmed lapels worn open over them, his furry arms bare, a bone-buckled belt, tight purple leather pants, black boots with bone toe caps",
+  "colors": [
+   [
+    "deep purple",
+    "#4a1f6e"
+   ],
+   [
+    "bone white",
+    "#e8e0cc"
+   ],
+   [
+    "ghost green",
+    "#7fe0a8"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a bone staff topped with a grinning skull lantern glowing green",
+  "work": "doctor",
+  "transform": "",
+  "height_cm": 187,
+  "change": "",
+  "bulge": "none"
+ },
+ {
+  "key": "elemental-magic",
+  "skill": "Elemental",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Wolfkin war mage",
+  "body": "hunk",
+  "archetype_family": "jaded cynic",
+  "twist": "veteran war mage who reads the casualty lists before the battle plans and stopped being surprised years ago",
+  "personality": "tired, sardonic, lethal, unimpressed",
+  "expression": "a tired, sardonic stare",
+  "clothing_family": "skintight",
+  "clothing_subtype": "scorched sleeveless leathers, gorget",
+  "clothing": "skintight sleeveless ash-charcoal leathers streaked in four colours, a scuffed steel half-gorget, wrapped furry forearms, tight leggings, wrapped boots",
+  "colors": [
+   [
+    "ash charcoal",
+    "#34343a"
+   ],
+   [
+    "rune cyan",
+    "#3ac0d0"
+   ],
+   [
+    "ember orange",
+    "#e86a2a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a battered iron staff, fire, frost, stone and lightning sparking off it all at once",
+  "work": "leadership",
+  "transform": "",
+  "height_cm": 190,
+  "change": "new row for the Elemental style; audit: two burnt-out men in one table; bodysuit-under-coat repeated",
+  "bulge": "none"
+ },
+ {
+  "key": "blood-magic",
+  "skill": "Blood",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Wolfkin blood-moon hexer",
+  "body": "bara",
+  "archetype_family": "wild barbarian",
+  "twist": "howls at the blood moon and paints his sigils in the enemy's blood",
+  "personality": "feral, gleeful, savage, theatrical",
+  "expression": "a gleeful, fang-baring leer",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "ragged",
+  "clothing": "bare-chested under a wolf-skull cowl and a ragged short blood-orange cape, red sigils daubed on his chest fur, a black hide wrap at the hips over snug shorts, bone arm cuffs, bare paws",
+  "colors": [
+   [
+    "blood orange",
+    "#c4561c"
+   ],
+   [
+    "hide black",
+    "#141214"
+   ],
+   [
+    "sigil red",
+    "#b3202a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a jagged bone dagger and a small swirling blood-orange moon hovering by one paw",
+  "work": "nature",
+  "transform": "",
+  "height_cm": 197,
+  "change": "new row for the Blood style; audit: same harness and loincloth on the same key; colors: moon crimson -> blood orange; E-0213: the gear line says what is carried, not a pose (it goes into every box)",
+  "bulge": "none"
+ },
+ {
+  "key": "unorthodox-magic",
+  "skill": "Unorthodox",
+  "class": "Magic",
+  "from": null,
+  "action": "new",
+  "name": "Wolfkin war-drummer",
+  "body": "musclegut",
+  "archetype_family": "genki",
+  "twist": "booming drummer whose rhythm spells set the camp dancing and the enemy stumbling",
+  "personality": "joyful, loud, rhythmic, contagious",
+  "expression": "a huge, joyful howl of a laugh",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted laced tunic",
+  "clothing": "a fitted red wool tunic laced tight over his broad furry chest and round belly, a drum sling across it, tight black trousers, fur-topped boots",
+  "colors": [
+   [
+    "drum red",
+    "#b8342a"
+   ],
+   [
+    "drumskin cream",
+    "#ecdcbc"
+   ],
+   [
+    "drum wood",
+    "#7a4a2a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "music magic: a big war drum at his hip, each beat a ring of force rolling out",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 182,
+  "change": "new row for the Unorthodox style",
+  "bulge": "none"
+ },
+ {
+  "key": "fae",
+  "skill": "Fae",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Wolfkin wild-hunt rider",
+  "body": "hunk",
+  "archetype_family": "kuudere",
+  "twist": "sworn to the fae's wild hunt; cold to all, warm only under the full moon",
+  "personality": "cool, aloof, few words; wild underneath",
+  "expression": "a cool, distant stare, eyes glowing faintly",
+  "clothing_family": "revealing",
+  "clothing_subtype": "unlaced hunting doublet",
+  "clothing": "a sleeveless black hunting doublet unlaced to the navel over his furry chest, silver briar embroidery, a circlet of antlers and briars between his ears, a silver horn on a baldric, tight dark leggings, tall boots",
+  "colors": [
+   [
+    "hunt black",
+    "#1a1820"
+   ],
+   [
+    "moon silver",
+    "#d4d8e0"
+   ],
+   [
+    "briar green",
+    "#3a6a3a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a silver hunting horn and a spear of glamour light; spectral fae hounds run at his heel",
+  "work": "animal-handling",
+  "transform": "",
+  "height_cm": 186,
+  "change": "new row for the Fae style; audit: same open long coat",
+  "bulge": "large"
+ },
+ {
+  "key": "holy",
+  "skill": "Holy",
+  "class": "Spirit",
+  "from": "Holy Magic",
+  "action": "edit",
+  "name": "Wolfkin sun paladin",
+  "body": "bara",
+  "archetype_family": "gentle giant",
+  "twist": "protective papa paladin who hugs before he heals",
+  "personality": "warm, protective, fatherly, gentle; a papa paladin who hugs before he heals",
+  "expression": "a big, warm smile",
+  "clothing_family": "armored",
+  "clothing_subtype": "paladin plate",
+  "clothing": "white-and-gold paladin plate: a breastplate shaped to his huge chest, gold-trimmed pauldrons, his thick furry upper arms bare between them and the gauntlets, a forest-green tabard with a gold sun, fitted white leather pants, white greaves",
+  "colors": [
+   [
+    "white enamel",
+    "#f2efe6"
+   ],
+   [
+    "sun gold",
+    "#d8a832"
+   ],
+   [
+    "forest green",
+    "#2f5a3a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a great tower shield blazing with holy light, a short mace at his hip",
+  "work": "doctor",
+  "transform": "",
+  "height_cm": 195,
+  "change": "look: a sun mace in three races",
+  "bulge": "none"
+ },
+ {
+  "key": "spirit-nature",
+  "skill": "Nature",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Wolfkin moon-spirit shaman",
+  "body": "bear",
+  "archetype_family": "gentle giant",
+  "twist": "big quiet shaman whose spirit wolves sleep curled on his feet",
+  "personality": "calm, warm, slow-spoken, deeply patient",
+  "expression": "a calm, gentle smile",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "hide robes",
+  "clothing": "long layered hide robes closed to the throat over his big stocky bear-type wolf frame, a bead-and-feather mantle, a woven sash, fur boots",
+  "colors": [
+   [
+    "hide tan",
+    "#b08a5a"
+   ],
+   [
+    "moonstone blue",
+    "#8aa8d0"
+   ],
+   [
+    "feather black",
+    "#2a2628"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a staff hung with feathers and moonstones, two ghostly blue spirit wolves curled at his feet",
+  "work": "doctor",
+  "transform": "",
+  "height_cm": 197,
+  "change": "new row for the Nature style",
+  "bulge": "none"
+ },
+ {
+  "key": "faith",
+  "skill": "Faith",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Wolfkin vigil knight",
+  "body": "bara",
+  "archetype_family": "earnest rookie",
+  "twist": "newly sworn vigil knight who keeps watch the night before every battle, singing hymns under his breath",
+  "personality": "earnest, devout, stubborn, warm",
+  "expression": "a solemn, earnest look",
+  "clothing_family": "armored",
+  "clothing_subtype": "fluted gothic plate with candles",
+  "clothing": "bright fluted gothic plate with lit candles fixed on the pauldrons, a short black tabard with a red flame, a rope belt, tight black hose, steel sabatons",
+  "colors": [
+   [
+    "fluted steel",
+    "#c4c9d0"
+   ],
+   [
+    "pilgrim black",
+    "#1e1e22"
+   ],
+   [
+    "prayer red",
+    "#a82a2a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a battered hymnal held open and a heavy longsword, candlelight flaring holy as he sings",
+  "work": "crafting",
+  "transform": "",
+  "height_cm": 186,
+  "change": "new row for the Faith style; audit: same mail-and-surcoat look on the same key",
+  "bulge": "none"
+ },
+ {
+  "key": "draconic",
+  "skill": "Draconic",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Wolfkin dragonfire mercenary",
+  "body": "hunk",
+  "archetype_family": "heartless sellsword",
+  "twist": "sold his howl to a dragon spirit for fire in his lungs, and now rents the fire out by the hour",
+  "personality": "cold, mercenary, smirking, businesslike",
+  "expression": "a cold, smug smirk, smoke curling from his jaws",
+  "clothing_family": "armored",
+  "clothing_subtype": "embossed boiled-leather cuirass",
+  "clothing": "a sleeveless black boiled-leather cuirass embossed with a coiled dragon, his furry arms bare, a teal leather war-skirt, tight leather breeches, iron greaves",
+  "colors": [
+   [
+    "black leather",
+    "#201c20"
+   ],
+   [
+    "teal",
+    "#0f887b"
+   ],
+   [
+    "ember yellow",
+    "#fab62c"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a curved war-sword, and ember-yellow dragon fire roaring from his jaws in the shape of a dragon's head",
+  "work": "smithing",
+  "transform": "",
+  "height_cm": 192,
+  "change": "new row for the Draconic style; audit: two black-and-red lamellar suits in one table; colors: leather black -> black leather",
+  "bulge": "none"
+ },
+ {
+  "key": "animal-companion",
+  "skill": "Animal companion",
+  "class": "Spirit",
+  "from": "Animal Companion",
+  "action": "keep",
+  "name": "Wolfkin beastmaster",
+  "body": "musclegut",
+  "archetype_family": "gentle giant",
+  "twist": "gruff shy big guy who only talks to his wolverine",
+  "personality": "gruff, shy, gentle, near-silent; a big guy who only talks to his wolverine",
+  "expression": "a shy, gruff look, eyes slid to one side",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "hide jerkin",
+  "clothing": "a closed hide jerkin with a fur-lined collar, laced to the throat over his broad chest and round belly, the sleeves cut off at the shoulder to bare his massive furry arms, a rust-orange sash, plain moss-green hide breeches snug at the hips, fur-wrapped boots",
+  "colors": [
+   [
+    "hide brown",
+    "#7a5a3a"
+   ],
+   [
+    "moss green",
+    "#55693a"
+   ],
+   [
+    "rust orange",
+    "#b8541f"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a gnarled walking staff; a big brown wolverine companion with him in every pose",
+  "work": "survival",
+  "transform": "",
+  "height_cm": 197,
+  "change": "",
+  "bulge": "none"
+ },
+ {
+  "key": "unorthodox-spirit",
+  "skill": "Unorthodox",
+  "class": "Spirit",
+  "from": null,
+  "action": "new",
+  "name": "Wolfkin mask-staff shaman",
+  "body": "musclegut",
+  "archetype_family": "daddy",
+  "twist": "carries a staff of carved ancestor masks and lets each one take its turn to talk",
+  "personality": "easygoing, wry, fatherly; a bit of a ham",
+  "expression": "an easy, crooked grin",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "hooded patchwork wool coat",
+  "clothing": "a long hooded coat of patchwork dyed wools, closed and belted over his broad furry chest and belly, hung with tiny carved masks, fur-lined boots",
+  "colors": [
+   [
+    "russet",
+    "#8a3a22"
+   ],
+   [
+    "mask ochre",
+    "#d0a050"
+   ],
+   [
+    "spirit green",
+    "#5ad0a0"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a tall staff hung with carved ancestor masks, ghostly faces flying from them to bite",
+  "work": "crafting",
+  "transform": "",
+  "height_cm": 193,
+  "change": "new row for the Unorthodox style; audit: same plain robe on the same key",
+  "bulge": "none"
+ },
+ {
+  "key": "nature",
+  "skill": "Nature",
+  "class": "Work",
+  "from": "Nature",
+  "action": "edit",
+  "name": "Wolfkin druid",
+  "body": "bear",
+  "archetype_family": "daddy",
+  "twist": "druid daddy who brews herbal tea for every hangover in camp and lectures you while you drink it",
+  "personality": "slow-talking, kind, dependable; a gentle lecturer",
+  "expression": "a slow, kind smile",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "tunic and shawl",
+  "clothing": "a sage-green sleeveless tunic laced loosely open over his furry chest, a peach shawl, a bark-brown leather belt hung with pouches, snug brown trousers, wrapped leather boots",
+  "colors": [
+   [
+    "sage green",
+    "#9caf88"
+   ],
+   [
+    "bark brown",
+    "#5a3d24"
+   ],
+   [
+    "peach",
+    "#f7cfb0"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a gardening sickle and an herb satchel",
+  "work": "nature",
+  "transform": "",
+  "height_cm": 197,
+  "change": "audit: napper hook repeated; colors: leaf green -> sage green",
+  "bulge": "none"
+ },
+ {
+  "key": "athletics",
+  "skill": "Athletics",
+  "class": "Work",
+  "from": "Athletics",
+  "action": "edit",
+  "name": "Wolfkin river hauler",
+  "body": "bara",
+  "archetype_family": "tsundere",
+  "twist": "river-ferry hauler who drags boats upstream and growls at anyone who offers to help",
+  "personality": "gruff, proud, strong; kind and furious about it",
+  "expression": "a gruff scowl, ears back",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open sleeveless work shirt",
+  "clothing": "a sleeveless rust-orange work shirt open over his furry chest, woad-dyed canvas work breeches tight at the hips, a wide tan leather belt, leather wrist wraps, scuffed work boots",
+  "colors": [
+   [
+    "rust orange",
+    "#c4561e"
+   ],
+   [
+    "woad blue",
+    "#4a6a8c"
+   ],
+   [
+    "tan leather",
+    "#b08354"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a long coiled towing rope and an iron boat hook",
+  "work": "athletics",
+  "transform": "",
+  "height_cm": 187,
+  "change": "persona: a pay-counting himbo log-hauler repeated two races; setting: denim",
+  "bulge": "large"
+ },
+ {
+  "key": "mining",
+  "skill": "Mining",
+  "class": "Work",
+  "from": "Mining",
+  "action": "edit",
+  "name": "Wolfkin mine foreman",
+  "body": "bear",
+  "archetype_family": "nice guy",
+  "twist": "soft-hearted foreman who can't bring himself to fire anyone, so his crew has doubled",
+  "personality": "soft-hearted, kind, earnest, a pushover; a foreman who can't bring himself to fire anyone, so his crew has doubled",
+  "expression": "a warm, slightly worried smile",
+  "clothing_family": "uniform, plain",
+  "clothing_subtype": "guild quilted jacket and knee-apron",
+  "clothing": "the miners' guild uniform: a cornflower-blue quilted jacket buttoned to the throat with short sleeves baring his thick furry forearms, the guild's pick badge, a black leather knee-apron, a brown leather miner's helmet with a candle holder, snug trousers, heavy boots",
+  "colors": [
+   [
+    "cornflower blue",
+    "#6488d8"
+   ],
+   [
+    "black leather",
+    "#1e1a18"
+   ],
+   [
+    "leather brown",
+    "#65433d"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a heavy pickaxe and a brass lantern",
+  "work": "mining",
+  "transform": "",
+  "height_cm": 193,
+  "change": "audit: overalls repeated; colors: brick red -> cornflower blue",
+  "bulge": "none"
+ },
+ {
+  "key": "cooking",
+  "skill": "Cooking",
+  "class": "Work",
+  "from": "Cooking",
+  "action": "edit",
+  "name": "Wolfkin smoke-pit butcher",
+  "body": "musclegut",
+  "archetype_family": "bad boy",
+  "twist": "smoke-pit butcher who brawls anyone who calls his brisket dry",
+  "personality": "rowdy, smoky, proud; quick with a cleaver",
+  "expression": "a smoky, fanged smirk",
+  "clothing_family": "revealing",
+  "clothing_subtype": "cut-off undershirt and cleaver belt",
+  "clothing": "a tight charcoal sleeveless undershirt cut off above his round furry belly, a soot-grey neckerchief, a cleaver tucked in a wide hickory-brown belt, tight charcoal trousers, heavy boots",
+  "colors": [
+   [
+    "smoke charcoal",
+    "#3a3634"
+   ],
+   [
+    "coal red",
+    "#c03a22"
+   ],
+   [
+    "hickory brown",
+    "#7a4a2a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a heavy cleaver and a smoking rack of ribs",
+  "work": "cooking",
+  "transform": "",
+  "height_cm": 188,
+  "change": "persona and look: a jolly foodie in white apron and mustard copied the elf cook; audit: butcher's apron draws the same as the smith's apron",
+  "bulge": "large"
+ },
+ {
+  "key": "crafting",
+  "skill": "Crafting",
+  "class": "Work",
+  "from": "Crafting",
+  "action": "keep",
+  "name": "Wolfkin woodcarver",
+  "body": "bara",
+  "archetype_family": "craftsman",
+  "twist": "stubborn perfectionist carver who smashes any piece with a single flaw",
+  "personality": "stubborn, meticulous, proud, short-tempered; a perfectionist carver who smashes any piece with a single flaw",
+  "expression": "a stern, critical frown, one eye narrowed",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted work tunic",
+  "clothing": "a fitted undyed linen work tunic laced shut to the throat and pulled tight across his huge pecs and thick waist, the sleeves rolled above the elbow to his thick furry forearms, a walnut leather tool belt slung low at the hips, fitted cobalt work trousers, leather sandals",
+  "colors": [
+   [
+    "undyed linen",
+    "#d8cdb4"
+   ],
+   [
+    "walnut brown",
+    "#5a3a22"
+   ],
+   [
+    "cobalt",
+    "#2c4fa3"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a heavy wooden mallet and a long chisel",
+  "work": "crafting",
+  "transform": "",
+  "height_cm": 194,
+  "change": "",
+  "bulge": "none"
+ },
+ {
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "class": "Work",
+  "from": "Tailoring",
+  "action": "keep",
+  "name": "Wolfkin couturier",
+  "body": "bara",
+  "archetype_family": "narcissist",
+  "twist": "vain couturier who signs every piece his apprentices stitch",
+  "personality": "vain, smug, flirtatious, sharp-tongued; signs every piece his apprentices stitch",
+  "expression": "a smug, flirtatious smirk with one brow raised",
+  "clothing_family": "revealing",
+  "clothing_subtype": "deep-V vest",
+  "clothing": "a fitted lavender silk vest buttoned low over his furry chest, a rose-pink cravat, tight cream trousers, polished cream boots",
+  "colors": [
+   [
+    "lavender",
+    "#b39ddb"
+   ],
+   [
+    "cream",
+    "#f3ead8"
+   ],
+   [
+    "rose pink",
+    "#e88aa8"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "silver shears and a pincushion bracelet",
+  "work": "tailoring",
+  "transform": "",
+  "height_cm": 191,
+  "change": "",
+  "bulge": "large"
+ },
+ {
+  "key": "survival",
+  "skill": "Survival",
+  "class": "Work",
+  "from": "Survival",
+  "action": "edit",
+  "name": "Wolfkin wilderness scout",
+  "body": "bear",
+  "archetype_family": "bishop cynic",
+  "twist": "scout who maps a way out of every camp before he unpacks, and shows nobody",
+  "personality": "wary, cynical, guarded, dry-witted; always knows the way out",
+  "expression": "a wary, sidelong squint with a dry half-smile",
+  "clothing_family": "non-revealing, plain",
+  "clothing_subtype": "hooded waxed travel greatcoat",
+  "clothing": "a hooded brown waxed-leather travel greatcoat buttoned to the throat and belted snug over his barrel chest, the sleeves pushed up his thick furry forearms, a saffron wool scarf, a belt of pouches, snug slate-grey trousers, tall laced boots",
+  "colors": [
+   [
+    "waxed brown",
+    "#5e4a32"
+   ],
+   [
+    "saffron wool",
+    "#f4b400"
+   ],
+   [
+    "slate grey",
+    "#5a6470"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a long hunting knife and a coil of snare rope",
+  "work": "survival",
+  "transform": "",
+  "height_cm": 193,
+  "change": "setting: oilskin swapped for a period waxed-leather coat; audit: sell-out hook repeated; audit: clothing_subtype renamed from a generic label to name the variant; colors: waxed brown -> waxed brown",
+  "bulge": "none"
+ },
+ {
+  "key": "artistry",
+  "skill": "Artistry",
+  "class": "Work",
+  "from": "Performance",
+  "action": "edit",
+  "name": "Wolfkin sword dancer",
+  "body": "hunk",
+  "archetype_family": "showman",
+  "twist": "sword-dancer who performs the company's victory dance in every tavern and invents a victory if there was none",
+  "personality": "flamboyant, smug, flirtatious, attention-hungry; dances on any table that will hold him",
+  "expression": "a flirtatious wink and a sly grin",
+  "clothing_family": "revealing",
+  "clothing_subtype": "coin-fringe mantle and dancer's trousers",
+  "clothing": "a short gold coin-fringe mantle across his shoulders and bare furry chest, loose white silk dancer's trousers gathered at the ankle, a hot-pink silk sash, gold ankle bells, bare paws",
+  "colors": [
+   [
+    "hot pink",
+    "#e8358f"
+   ],
+   [
+    "white silk",
+    "#f4f0ea"
+   ],
+   [
+    "coin gold",
+    "#e2b53a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a pair of ribboned dancing swords",
+  "work": "artistry",
+  "transform": "",
+  "height_cm": 186,
+  "change": "audit: the brief's own example; the bolero repeated",
+  "bulge": "none"
+ },
+ {
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "class": "Work",
+  "from": "Negotiation",
+  "action": "edit",
+  "name": "Wolfkin horse-fair dealer",
+  "body": "hunk",
+  "archetype_family": "gentleman",
+  "twist": "horse-fair dealer who swears on his mother for every sale",
+  "personality": "charming, courteous, silver-tongued; honest about one time in three",
+  "expression": "a warm, winning smile",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fringed suede dealer's jacket",
+  "clothing": "a fitted tan suede horse-dealer's jacket with fringed yoke and sleeves, buttoned over his furry chest, a gold watch chain, tight cream trousers, polished brown boots",
+  "colors": [
+   [
+    "dealer suede",
+    "#b88a5a"
+   ],
+   [
+    "cream",
+    "#efe6d2"
+   ],
+   [
+    "gold",
+    "#c9a23a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a ledger and a fine silver-bitted bridle",
+  "work": "negotiation",
+  "transform": "",
+  "height_cm": 190,
+  "change": "persona: a second loan-shark schemer after the human one; audit: emerald waistcoat repeated",
+  "bulge": "none"
+ },
+ {
+  "key": "leadership",
+  "skill": "Leadership",
+  "class": "Work",
+  "from": "Leadership",
+  "action": "edit",
+  "name": "Wolfkin captain",
+  "body": "hunk",
+  "archetype_family": "stoic warrior",
+  "twist": "captain who has never once raised his voice; the company goes silent when he lowers it",
+  "personality": "steady, grave, commanding, loyal; speaks softly and is always obeyed",
+  "expression": "a grave, steady gaze",
+  "clothing_family": "military",
+  "clothing_subtype": "buttoned uniform, cap and gauntlets",
+  "clothing": "a buttoned steel-blue captain's uniform jacket fitted tight over his big furry chest, a peaked cap between his ears, huge steel gauntlets, a white fur-trimmed cape, fitted dark breeches, tall black boots",
+  "colors": [
+   [
+    "burnished steel",
+    "#a8adb5"
+   ],
+   [
+    "deep steel blue",
+    "#2c4a6e"
+   ],
+   [
+    "white fur",
+    "#ece8e0"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a longsword and a steel-blue company banner",
+  "work": "leadership",
+  "transform": "",
+  "height_cm": 190,
+  "change": "military quota moved here off the crossbow row: the fitted captain, peaked cap and huge gauntlets; audit: third captain honouring his dead; tally motif repeated",
+  "bulge": "none"
+ },
+ {
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "class": "Work",
+  "from": "Intimidation",
+  "action": "edit",
+  "name": "Wolfkin warlord",
+  "body": "bara",
+  "archetype_family": "wild barbarian",
+  "twist": "raider warlord who rules by fear, secretly romantic",
+  "personality": "ruthless, menacing, few words; a raider warlord who rules by fear, secretly romantic",
+  "expression": "a menacing, unblinking glare, lip curled over a fang",
+  "clothing_family": "skimpy",
+  "clothing_subtype": "straps and chain",
+  "clothing": "a spiked iron-grey pauldron on one shoulder, black leather straps and a chain crossing his furry chest, an ash-grey cloak, ochre war-paint stripes across his chest fur, a heavy iron-buckled war belt, tight black leather pants, iron-banded boots",
+  "colors": [
+   [
+    "bone",
+    "#e4d8c0"
+   ],
+   [
+    "ash",
+    "#6e6a66"
+   ],
+   [
+    "ochre war paint",
+    "#c8862a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a spiked iron club",
+  "work": "intimidation",
+  "transform": "",
+  "height_cm": 194,
+  "change": "colours: black, blood red and iron was the intimidation scheme in five races",
+  "bulge": "large"
+ },
+ {
+  "key": "lore",
+  "skill": "Lore",
+  "class": "Work",
+  "from": "Lore",
+  "action": "keep",
+  "name": "Wolfkin scholar",
+  "body": "musclegut",
+  "archetype_family": "earnest rookie",
+  "twist": "late-blooming grown scholar cramming all night to earn his seal",
+  "personality": "earnest, eager, hard-working, stubborn; a late bloomer cramming all night to earn his scholar's seal",
+  "expression": "an earnest, determined look with tired eyes",
+  "clothing_family": "uniform, body-hugging",
+  "clothing_subtype": "academy coat",
+  "clothing": "the scholars' guild coat: a fitted deep plum coat buttoned up tight over his broad chest and round belly, the sleeves pushed up his thick furry forearms, a parchment-colored collar band, fitted deep plum trousers, soft black boots",
+  "colors": [
+   [
+    "deep plum",
+    "#6b2f5a"
+   ],
+   [
+    "parchment",
+    "#e8dcb8"
+   ],
+   [
+    "ink black",
+    "#18161a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a leather scroll case and a rolled map with brass dividers",
+  "work": "lore",
+  "transform": "",
+  "height_cm": 188,
+  "change": "",
+  "bulge": "none"
+ },
+ {
+  "key": "smithing",
+  "skill": "Smithing",
+  "class": "Work",
+  "from": "Smithing",
+  "action": "edit",
+  "name": "Wolfkin bladesmith",
+  "body": "musclegut",
+  "archetype_family": "tsundere",
+  "twist": "gruff smith who growls when thanked, then quietly forges you a better one",
+  "personality": "proud, grumpy, prickly; secretly generous",
+  "expression": "a grumpy scowl, ears flat",
+  "clothing_family": "revealing",
+  "clothing_subtype": "scorched shirt in tatters",
+  "clothing": "a soot-smudged sleeveless linen shirt hanging open off his furry chest and belly, soot-black work trousers tight at the hips, an ember-orange cloth tied round his brow, thick leather gloves, heavy boots",
+  "colors": [
+   [
+    "brown leather",
+    "#6a4428"
+   ],
+   [
+    "ember orange",
+    "#e8641e"
+   ],
+   [
+    "soot black",
+    "#1d1b1a"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a glowing blade lifted from the quench in long tongs, steam rising",
+  "work": "smithing",
+  "transform": "",
+  "height_cm": 189,
+  "change": "look: six identical hammer-and-tongs smiths; he is a bladesmith now; adults: blushing cue dropped; audit: smith's apron repeated",
+  "bulge": "large"
+ },
+ {
+  "key": "roguery",
+  "skill": "Roguery",
+  "class": "Work",
+  "from": "Roguery",
+  "action": "edit",
+  "name": "Wolfkin thief",
+  "body": "hunk",
+  "archetype_family": "jaded cynic",
+  "twist": "burnt-out guild thief stealing only to pay a dead partner's debts",
+  "personality": "weary, cynical, sardonic, quietly loyal; a burnt-out guild thief who steals only to pay his dead partner's debts",
+  "expression": "a tired, sardonic half-smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "hooded tight leathers",
+  "clothing": "skintight sleeveless midnight-grey hooded leathers painted on over his big chest and trim waist, the hood down, his furry arms bare, an emerald scarf around the neck, two black belts crossing low on his hips, tight midnight-grey leather pants, soft black boots",
+  "colors": [
+   [
+    "midnight grey",
+    "#2e3138"
+   ],
+   [
+    "emerald",
+    "#1f8a5a"
+   ],
+   [
+    "black",
+    "#121214"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a long dagger and a clay smoke pot",
+  "work": "roguery",
+  "transform": "",
+  "height_cm": 186,
+  "change": "adults: no old wolfkin men",
+  "bulge": "none"
+ },
+ {
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "class": "Work",
+  "from": "Animal Handling",
+  "action": "edit",
+  "name": "Wolfkin horse wrangler",
+  "body": "hunk",
+  "archetype_family": "innocent sweetheart",
+  "twist": "farmhand who goes quiet at praise and sleeps beside sick foals",
+  "personality": "sweet, gentle, earnest, steady",
+  "expression": "a warm, gentle smile",
+  "clothing_family": "skintight",
+  "clothing_subtype": "riding leathers with chaps",
+  "clothing": "black suede riding leathers: a sleeveless laced suede vest fitted over his big chest and trim waist, his furry arms bare, black suede riding pants loose at the hips, chestnut leather chaps with turquoise conchos, a long chestnut leather apron-flap hanging between the chaps to mid-thigh, tall riding boots",
+  "colors": [
+   [
+    "black suede",
+    "#2a2624"
+   ],
+   [
+    "chestnut leather",
+    "#6c4422"
+   ],
+   [
+    "turquoise",
+    "#30c0b8"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a coiled stock whip and a saddle",
+  "work": "animal-handling",
+  "transform": "",
+  "height_cm": 182,
+  "change": "adults: blushing and bashful cues dropped; colors: black suede -> black suede; E-0213 image check: clothing rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word)",
+  "bulge": "none"
+ },
+ {
+  "key": "doctor",
+  "skill": "Doctor",
+  "class": "Work",
+  "from": "Doctor",
+  "action": "edit",
+  "name": "Wolfkin field doctor",
+  "body": "slender",
+  "archetype_family": "kuudere",
+  "twist": "clinical medic who patches you up without a word, then quietly checks on you at night",
+  "personality": "cool, clinical, quiet; caring only where nobody sees",
+  "expression": "a cool, clinical look",
+  "clothing_family": "revealing",
+  "clothing_subtype": "open field-medic's jerkin",
+  "clothing": "an open field-medic's leather jerkin over his furry chest, blood-spattered rolled linen sleeves, a powder-blue healer's sash knotted at the hip, slim trousers, brown boots",
+  "colors": [
+   [
+    "field leather",
+    "#7a5634"
+   ],
+   [
+    "linen",
+    "#e8e0cc"
+   ],
+   [
+    "powder blue",
+    "#b8d4ec"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "a satchel of bandages and a scalpel",
+  "work": "doctor",
+  "transform": "",
+  "height_cm": 184,
+  "change": "persona: Doctor was genius scientist in three races (rule 7 spread); setting: the red-cross armband is modern; look: the third white-coat doctor; colors: field leather -> field leather",
+  "bulge": "none"
+ },
+ {
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "class": "Work",
+  "from": "Alchemy",
+  "action": "edit",
+  "name": "Wolfkin alchemist",
+  "body": "musclegut",
+  "archetype_family": "cool guy",
+  "twist": "unflappable brewer who walks away from every explosion without looking back",
+  "personality": "cool, calm, smug, unflappable",
+  "expression": "a cool, unbothered smirk",
+  "clothing_family": "non-revealing, body-hugging",
+  "clothing_subtype": "fitted alchemist's coat",
+  "clothing": "a fitted dark teal leather alchemist coat with brass buttons, buttoned to the collarbone and hugging his broad chest and round belly, the sleeves cut short at the elbow over his thick furry forearms, a bandolier of flasks across the chest, fitted dark brown trousers, brass-buckled boots",
+  "colors": [
+   [
+    "dark teal leather",
+    "#1f5a5c"
+   ],
+   [
+    "brass",
+    "#b8923a"
+   ],
+   [
+    "azure",
+    "#2a7fd4"
+   ]
+  ],
+  "furry": "furry",
+  "gear": "glowing azure flasks on the bandolier and a brass dropper",
+  "work": "alchemy",
+  "transform": "",
+  "height_cm": 188,
+  "change": "persona only: four races had the same reckless self-testing alchemist (rule 7); look kept; colors: dark teal leather -> dark teal leather",
+  "bulge": "large"
+ }
 ]

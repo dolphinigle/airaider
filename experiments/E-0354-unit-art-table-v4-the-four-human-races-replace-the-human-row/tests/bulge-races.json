@@ -1,0 +1,550 @@
+{
+ "wolfkin-man/two-handed-heavy": {
+  "_sheet": {
+   "skill": "Two-handed heavy",
+   "class": "Melee",
+   "body": "bara",
+   "archetype_family": "golden himbo",
+   "twist": "loud lunk who forgets every battle plan but always charges back for the fallen",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "greatsword baldric and short cape",
+   "furry": "furry",
+   "work": "athletics"
+  },
+  "name": "Wolfkin greatsword vanguard",
+  "race": "wolfkin",
+  "gender": "man",
+  "skill": "Two-handed heavy",
+  "furry": true,
+  "body": "a heavily muscled bara furry build: huge furry pecs, boulder shoulders, thick furry arms, a thick solid waist, massive furry thighs, a big bushy grey-and-white tail",
+  "face": "husky grey-and-white fur with a white muzzle, chest and belly, a dark husky mask round bright blue eyes, a broad grinning muzzle, a spiky swept forelock of golden-blond hair growing from his crown fur",
+  "details": "a chipped fang and a red cord tied round one wrist",
+  "clothes": "a single wide red leather greatsword baldric across his bare furry chest, a short fur-trimmed red cape, tight-fitting brown leather pants with a huge, heavy bulge at the crotch that strains the cloth, hiding a massive genital inside it, smooth and rounded, never outlining its shape, heavy fur-cuffed boots",
+  "gear": "an oversized, heavy two-handed greatsword",
+  "colors": [
+   [
+    "crimson red",
+    "#b3202a"
+   ],
+   [
+    "husky grey and white",
+    "#9aa3ad"
+   ],
+   [
+    "dark brown leather",
+    "#4a2f1e"
+   ]
+  ],
+  "persona": "Golden himbo",
+  "personality": "loud, sunny, cocky, big-hearted; a lunk who forgets every battle plan but always charges back for the fallen",
+  "expression": "a cocky grin, laughing loudly",
+  "height_cm": 197,
+  "faces": {
+   "happy": "a huge laughing grin, the eyes squeezed shut, the chin up",
+   "shocked": "cartoonish shock: the jaw dropped, the ears shot straight up, his tail puffed out huge and bristling, sticking up behind his shoulder"
+  },
+  "poses": {
+   "splash": "feet planted wide, the greatsword held in both paws diagonally across his body, the hilt at his right hip and the blade rising past his left shoulder toward the top corner, chest puffed out, laughing at the viewer, the short cape flaring",
+   "idle": "boots planted apart, weight back, the greatsword slung on his back in its red baldric with the hilt showing above his right shoulder, both fists loose at his sides, a cocky grin to the right",
+   "windup": "feet planted wide, knees bent, torso coiled away to the left, both paws on the hilt low at his right hip, the greatsword standing straight up beside his right shoulder, its tip level with his ears, grinning, ready to sweep, the baldric on his back empty: his one greatsword is in his paws",
+   "attack": "feet planted wide, a huge level sweep of the greatsword to the right at chest height in both paws, his whole torso twisted into it, laughing, a bright arc ending inside the box, the baldric on his back empty: his one greatsword is in his paws",
+   "hurt": "staggered back onto his rear foot, the greatsword held upright in front of him to block, wincing through a grin, the baldric snapped and hanging loose, his chest and belly still thick grey-and-white fur, ruffled, the cape ripped, one pant leg torn",
+   "victory": "feet wide apart, one fist thumping his furry chest, the other fist on his hip, head thrown back in a big booming laugh, the greatsword slung on his back",
+   "serious": "boots planted wide, the greatsword planted point-down in front of him, both paws stacked on its pommel at chest height, ears pinned back, the grin gone, a hard stare right, the baldric on his back empty: his one greatsword is in his paws",
+   "leisure": "kneeling on one knee, the greatsword held upright before him by its crossguard in one paw, rubbing oil down its flat with a rag in the other paw, whistling happily, the baldric on his back empty: his one greatsword is in his paws",
+   "rest": {
+    "pose": "sitting on his heels, hugging the greatsword planted upright in front of him, one cheek pressed to the flat of its blade, dozing, the baldric on his back empty: his one greatsword is in his paws",
+    "a": "eyes closed, mouth shut",
+    "b": "mouth open, a little drool"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "feet planted wide, splitting firewood with a woodcutter's axe in both paws, one log standing on a low stump in front of his boots, the greatsword slung on his back in its red baldric, grinning",
+    "a": "the axe drawn up to his right shoulder, its head level with his ears",
+    "b": "the axe struck down into the log, the log split in two halves"
+   }
+  },
+  "_kit": [
+   "greatsword"
+  ],
+  "_bulge": "xlarge"
+ },
+ "dragonkin-man/unarmed": {
+  "_sheet": {
+   "skill": "Unarmed",
+   "class": "Melee",
+   "body": "bara",
+   "archetype_family": "stoic warrior",
+   "twist": "harbour boxer who takes every punch standing so the crowd pays more, and sends the purse to his old crew",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "fighting shorts",
+   "furry": "scales",
+   "work": "athletics"
+  },
+  "name": "Dragonkin harbour boxer",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Unarmed",
+  "furry": "scales",
+  "body": "a massive bara brawler build: huge scaled pecs, boulder shoulders, huge scaled arms, a thick solid scaled belly, tree-trunk thighs, a thick heavy tail",
+  "face": "burnt-orange scales with a cream throat and belly, a broad battered snout with a crooked bridge, small steady brown eyes under a heavy brow, short stubby horns, a torn left ear frill, no head hair",
+  "details": "a chipped fang and old white scars across his scaled knuckles",
+  "clothes": "baggy black fighting trousers loose at the hips with a huge, heavy bulge at the crotch that strains the cloth, hiding a massive genital inside it, smooth and rounded, never outlining its shape, a rope belt with nothing hanging from it, white tape wrapped round his fists and ankles, his scaled chest bare",
+  "gear": "taped bare fists",
+  "colors": [
+   [
+    "orange",
+    "#e8701c"
+   ],
+   [
+    "black",
+    "#141414"
+   ],
+   [
+    "white tape wraps",
+    "#f3f1ec"
+   ]
+  ],
+  "persona": "Stoic brawler",
+  "personality": "steady, rough, enduring; quietly generous",
+  "expression": "a flat, unbothered stare",
+  "height_cm": 196,
+  "faces": {
+   "happy": "a slow, lopsided half-smile, the eyes calm",
+   "shocked": "frozen: the steady stare unbroken, the nostrils flared wide, a slow hiss of breath out through clenched fangs"
+  },
+  "poses": {
+   "splash": "one foot forward, tying off the tape on his left fist with his fangs, the taped right fist raised beside his face, steady, flat eyes on the viewer",
+   "idle": "a heavy boxer's stance with the left foot forward and his weight back, both taped fists up at his chin, a flat, unbothered stare to the right",
+   "windup": "feet planted, his right shoulder dropped and the taped right fist drawn back at his hip, the left fist guarding his chin",
+   "attack": "a huge straight right punch to the right on a stepping front foot, the taped fist driven out at full reach, a ring of shockwave bursting from the knuckles inside the box",
+   "hurt": "rocked back onto his heels, both taped fists up to guard, eyes still flat, the tape torn loose and trailing from his fists and ankles, a leg of the shorts torn, the rope belt still tied",
+   "victory": "feet apart, arms loose at his sides, rolling his thick neck to one side with a crack, eyes closed",
+   "serious": "feet planted wide, chin down, tapping his taped fists together twice in front of his chest, a flat stare right",
+   "leisure": "sitting with one knee up, mending one torn fishing net draped across his knee with a big wooden needle, a quiet look",
+   "rest": {
+    "pose": "sitting with his knees drawn up, holding a cloth full of ice to his swollen snout",
+    "a": "pressing the ice to his snout, wincing",
+    "b": "lowering it, a long tired sigh"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "feet planted wide, splitting firewood with a long splitting maul in both taped fists, one whole short log standing upright on a low stump right before his boots",
+    "a": "standing tall, the long splitting maul drawn up to chest height, one whole short log standing upright on the low stump before his boots",
+    "b": "bent forward, the long splitting maul struck down, the short log burst in two halves falling off the low stump"
+   }
+  },
+  "_kit": [],
+  "_bulge": "xlarge"
+ },
+ "elf-man/spirit-nature": {
+  "_sheet": {
+   "skill": "Nature",
+   "class": "Spirit",
+   "body": "bear",
+   "archetype_family": "gentle giant",
+   "twist": "soft-voiced shaman whose badger spirit is far grumpier than he is",
+   "clothing_family": "revealing",
+   "clothing_subtype": "bear-pelt hood cloak",
+   "furry": "none",
+   "work": "nature"
+  },
+  "name": "Elf badger-spirit shaman",
+  "race": "elf",
+  "gender": "man",
+  "skill": "Nature",
+  "furry": false,
+  "body": "a big bear elf build: a broad hairy chest, a big round belly, thick heavy arms, wide shoulders, sturdy legs",
+  "face": "shaggy shoulder-length brown hair under the bear-head hood, ruddy tanned skin, long pointed ears, sleepy warm brown eyes, a thick brown beard, a mature face",
+  "details": "a carved wooden badger charm on his bead belt",
+  "clothes": "a whole bear pelt worn as a cloak, the bear's head as a hood over his own, open over his bare broad chest and belly, a bone-bead belt with nothing hanging from it, fitted leather trousers with a huge, heavy bulge at the crotch that strains the cloth, hiding a massive genital inside it, smooth and rounded, never outlining its shape, barefoot",
+  "gear": "a staff of twisted root, a glowing green spirit badger bristling at his feet",
+  "colors": [
+   [
+    "bear brown",
+    "#6a4a30"
+   ],
+   [
+    "lichen green",
+    "#8aa060"
+   ],
+   [
+    "honey amber",
+    "#e0a83a"
+   ]
+  ],
+  "persona": "Gentle giant",
+  "personality": "gentle, slow, warm; shrugs off his spirit's temper with a laugh",
+  "expression": "a sleepy, warm smile",
+  "height_cm": 194,
+  "faces": {
+   "neutral": "a sleepy, warm smile",
+   "shocked": "cartoonish shock: his sleepy eyes gone blank, the jaw slack, a small white ghost puff floating out of his open mouth"
+  },
+  "poses": {
+   "splash": "standing with his feet apart, the root staff upright in one hand beside him, laughing sleepily, the knee-high glowing green spirit badger bristling and snarling beside his bare feet",
+   "idle": "bare feet apart, the root staff upright in one big hand, the knee-high glowing spirit badger bristling and snarling to the right in front of his feet, a sleepy smile",
+   "windup": "bare feet set apart, the root staff drawn back in both hands, the spirit badger crouched low in front of him, ready to spring",
+   "attack": "a big two-handed thrust of the root staff to the right as the glowing spirit badger leaps ahead of it with its claws out, both ending inside the box",
+   "hurt": "knocked back onto his rear foot, the root staff held upright to block, the spirit badger pressed against his leg hissing, the bead strings snapped, the pelt cloak torn, the belt still tied",
+   "victory": "bare feet apart, the root staff upright in one hand, laughing as the glowing spirit badger clambers grumpily into the crook of his other arm",
+   "serious": "bare feet planted wide, one foot stamped down in a pulse of green light, the root staff upright in one hand, sleepy eyes wide open for once, the spirit badger bristling before his feet",
+   "leisure": "crouching on his heels, the root staff leaning against his knee, offering one berry on his open palm to the spirit badger, which turns its nose up",
+   "rest": {
+    "pose": "leaning back on both hands with his legs stretched out, the root staff laid beside him, dozing, the spirit badger curled asleep on his belly",
+    "a": "a slow snore, the belly rising",
+    "b": "the spirit badger lifting its head, grumbling"
+   },
+   "work": {
+    "trade": "Nature",
+    "pose": "standing on bare feet apart, the root staff leaning upright against his side, hoeing a furrow with a wooden hoe, the knee-high glowing spirit badger grumbling by his feet",
+    "a": "the hoe lifted to chest height",
+    "b": "the hoe chopped into the soil, the badger grumbling at the dirt"
+   }
+  },
+  "_kit": [
+   "staff"
+  ],
+  "_companion": "badger",
+  "_bulge": "xlarge"
+ },
+ "orc-man/smithing": {
+  "name": "Orc weaponsmith",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Smithing",
+  "furry": false,
+  "body": "a bara powerhouse orc build: massive forearms and shoulders, huge sweat-sheened pecs, a thick waist, heavy legs",
+  "face": "deep olive-green orc skin, short black hair and a soot-streaked black beard, gruff dark eyes, burn scars on one cheek and shoulder, two short tusks",
+  "details": "a knotted sweat rag around his neck",
+  "clothes": "bare-chested, low-slung rust-red work trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, held up by a cream rope belt with nothing hanging from it, a bronze torc, a thick leather guard on his hammer arm, heavy boots",
+  "gear": "a heavy smith's sledgehammer",
+  "colors": [
+   [
+    "bronze",
+    "#886e30"
+   ],
+   [
+    "rust red",
+    "#803f1b"
+   ],
+   [
+    "cream",
+    "#edf9c3"
+   ]
+  ],
+  "persona": "Craftsman",
+  "personality": "proud, stubborn, steady; will not sell a blade until he has watched the buyer fight",
+  "expression": "a gruff, steady glower",
+  "faces": {
+   "happy": "a rare small satisfied smile under the beard, the tusks showing",
+   "shocked": "indignant: the brows shot up in an indignant bark, a vein mark on his brow, soot puffing off his beard"
+  },
+  "poses": {
+   "splash": "stepping sideways across the panel with his torso twisted, the sledgehammer raised overhead in both hands at the top of a mighty swing, the hammerhead inside the panel, glowering at the viewer",
+   "idle": "a wide planted stance, the sledgehammer held head-down at his side in one hand, its head resting on the ground beside his boot, a steady glower to the right",
+   "attack": "a huge level swing of the sledgehammer to the right at chest height, his whole torso twisted into it, the hammerhead at full reach",
+   "hurt": "staggered back onto his rear foot, the sledgehammer raised upright before him to block, teeth and tusks gritted, the arm-guard straps and the torc cord torn, the rope belt still tied",
+   "victory": "standing with his feet apart, the sledgehammer planted head-down before him with both hands stacked on its handle end, a rare satisfied grin",
+   "serious": "feet planted wide, the sledgehammer's head resting by his boot under one fist, two fingers of the other pointed at his eyes, then right: show me, a steady glower",
+   "leisure": "standing with his feet apart, the sledgehammer leaning upright against his leg, holding up one finished axe-head to the light and squinting along its edge, a proud half-smile",
+   "rest": {
+    "pose": "sitting on the ground with his knees apart, the sledgehammer standing upright on its head beside him, one hand resting on its haft, eyes closed",
+    "a": "eyes closed, a slow steady breath",
+    "b": "a stubborn grunt, one eye opening"
+   },
+   "work": {
+    "trade": "Smithing",
+    "pose": "standing with his feet wide, the sledgehammer leaning upright beside him, testing one finished axe by chopping it into one small log at his feet",
+    "a": "the axe raised to his shoulder",
+    "b": "chopped in, a proud nod"
+   },
+   "windup": "feet set wide, the sledgehammer angled down behind his hip in both hands, torso twisted away, ready to swing"
+  },
+  "height_cm": 195,
+  "_sheet": {
+   "skill": "Smithing",
+   "class": "Work",
+   "body": "bara",
+   "archetype_family": "craftsman",
+   "twist": "weaponsmith who will not sell a blade until he has watched the buyer fight",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "bare chest, torc and arm guard",
+   "furry": "none",
+   "work": "smithing"
+  },
+  "_trial": "E-0211 trial spec: keep it, check it against the 2026-11-14 rules",
+  "_kit": [
+   "sledgehammer"
+  ],
+  "_bulge": "large"
+ },
+ "orc-man/dual-wield": {
+  "_sheet": {
+   "skill": "Dual wield",
+   "class": "Melee",
+   "body": "hunk",
+   "archetype_family": "bad boy",
+   "twist": "deserter axe-man with a price on his head, who signs every wanted poster he finds",
+   "clothing_family": "revealing",
+   "clothing_subtype": "cropped open vest",
+   "furry": "none",
+   "work": "roguery"
+  },
+  "name": "Orc wanted axe-man",
+  "race": "orc",
+  "gender": "man",
+  "skill": "Dual wield",
+  "furry": false,
+  "body": "a lean hunk orc build: broad shoulders, a hard muscled chest, cut abs, strong arms, a narrow waist, long legs",
+  "face": "bright green orc skin, an undercut with a black quiff falling over one eye, dark stubble, smouldering red-brown eyes, a split eyebrow, a gold ring on one tusk",
+  "details": "a red rose tattoo on one forearm",
+  "clothes": "a cropped sleeveless olive vest hanging open over his cut abs, iron-studded black leather bracers, a low-slung black belt with a red-enamelled buckle and nothing hanging from it, tight black leather pants whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, black boots",
+  "gear": "twin red-handled hand axes",
+  "colors": [
+   [
+    "olive",
+    "#6b6b2f"
+   ],
+   [
+    "black",
+    "#18181a"
+   ],
+   [
+    "red",
+    "#c41e3a"
+   ]
+  ],
+  "persona": "Bad boy",
+  "personality": "cocky, flirty, rule-breaking; collects his own wanted posters",
+  "expression": "a cocky, flirty smirk, one eyebrow raised",
+  "height_cm": 188,
+  "faces": {
+   "happy": "a cocky, flirty smirk, one eyebrow raised, a wink",
+   "shocked": "caught out: the flirty smirk frozen, both hands up at his shoulders in surrender, a cheeky 'who, me?' grin"
+  },
+  "poses": {
+   "splash": "standing with his weight on one leg and his feet apart, one hand axe flipping above his open palm, the other dangling from his fingers at his side, a flirty smirk at the viewer, one eyebrow raised",
+   "idle": "feet apart with his weight back, both red-handled hand axes held low and loose at his sides, twirling one by its handle, a cocky smirk to the right",
+   "windup": "crouched on bent knees, both hand axes drawn back over his shoulders at head height, ready to hop forward and chop",
+   "attack": "a hopping double chop to the right, both hand axes brought down together from over his shoulders at full reach, two red arcs slashing down and ending inside the box, a cocky grin",
+   "hurt": "staggered back onto his rear foot, both axes crossed in front of his face, a pained snarl, the open vest ripped half off his chest, a pant leg torn, the low-slung belt still buckled",
+   "victory": "feet apart, both hand axes hooked on his belt, a finger gun pointed to the right with a little recoil flick and a wink",
+   "serious": "a low wide crouch, one hand axe raised beside his head ready to throw, the other held low by his knee, the smirk gone flat, a cold stare to the right",
+   "leisure": "standing with his feet apart, both hand axes hooked on his belt, signing one wanted poster of his own face with a charcoal stick, a smug grin",
+   "rest": {
+    "pose": "sitting leaning back on both hands with his legs stretched out and crossed at the ankle, both hand axes hooked on his belt, his face tipped up, sunning his abs",
+    "a": "eyes closed, basking",
+    "b": "one eye open, a flirty smirk"
+   },
+   "work": {
+    "trade": "Roguery",
+    "pose": "standing with one foot forward in a flirty bow, both red-handled hand axes hooked on his belt, one goblet of wine on a small silver tray balanced on his palm, a cocky smirk",
+    "a": "upright, the tray with its goblet balanced at chest height",
+    "b": "bowed low, the tray with its goblet offered out to the right, a wink"
+   }
+  },
+  "_kit": [
+   "axe"
+  ],
+  "_bulge": "large"
+ },
+ "catkin-man/intimidation": {
+  "_sheet": {
+   "skill": "Intimidation",
+   "class": "Work",
+   "body": "bara",
+   "archetype_family": "heartless sellsword",
+   "twist": "debt collector who'd break his own brother's arm for a fee",
+   "clothing_family": "armored",
+   "clothing_subtype": "long leather brigandine coat",
+   "furry": "furry",
+   "work": "intimidation"
+  },
+  "name": "Catkin debt collector",
+  "race": "catkin",
+  "gender": "man",
+  "skill": "Intimidation",
+  "furry": true,
+  "body": "a heavily muscled bara furry build: a huge broad furry chest, boulder shoulders, thick furry arms, a thick solid waist, massive furry thighs, a thick grey tail",
+  "face": "a heavy-jawed tom's head with a broad muzzle, steel-grey fur with faint charcoal stripes, an ash-grey muzzle, chest and belly, cold pale-yellow eyes, a broken nose, short dense fur over his crown, no head hair",
+  "details": "a gold tooth among his fangs",
+  "clothes": "a hip-length black leather brigandine jacket studded with iron rivets, buckled tight over his broad chest, a mail coif pushed back off his ears, studded leather gloves, a bruise-purple sash knotted at his side, tight dark leather pants whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, iron-capped boots",
+  "gear": "a spiked iron cudgel and a debt ledger chained to his belt",
+  "colors": [
+   [
+    "iron",
+    "#5a5e66"
+   ],
+   [
+    "bruise purple",
+    "#5a2a5a"
+   ],
+   [
+    "bone",
+    "#e6dcc6"
+   ]
+  ],
+  "persona": "Heartless collector",
+  "personality": "cold, mercenary, merciless; would break his own brother's arm for a fee",
+  "expression": "a cold, flat stare with a thin, cruel smile",
+  "height_cm": 192,
+  "faces": {
+   "neutral": "a cold, flat stare with a thin, cruel smile",
+   "shocked": "frozen: the cold flat stare unchanged but the pupils narrowed to thin slits, the ears turned sharply back, the jaw set hard"
+  },
+  "poses": {
+   "splash": "walking from left to right, the spiked iron cudgel dragged behind him in one fist, the chained ledger swinging at his belt, a cold flat stare at the viewer",
+   "idle": "side-on to the right, boots a stride apart, shoulders squared, the spiked cudgel held upright in his right fist before his chest, the left paw on the chained ledger, a cold stare",
+   "windup": "feet set wide, the spiked cudgel drawn back low behind his hip in one fist, shoulders rolled forward, a thin smile",
+   "attack": "a heavy backhand swing of the spiked cudgel to the right at chest height, his whole body turned into it, the cudgel at full reach, impact lines ending inside the box",
+   "hurt": "knocked back onto his rear foot, the cudgel raised upright to block, teeth bared round the gold tooth, the brigandine coat's buckles burst open over his furry chest, the sash torn",
+   "victory": "feet apart, the spiked cudgel resting head-down by his boot, tilting his head to crack his neck, a thin smile",
+   "serious": "feet planted wide, the spiked cudgel held head-up before his chest, slowly slapping its haft into his gloved palm, a cold flat stare to the right",
+   "leisure": "sitting cross-legged, flicking the beads of one small abacus on his knee with a claw, a thin smile, the spiked cudgel laid beside him",
+   "rest": {
+    "pose": "sitting on his heels with his knees apart, the spiked cudgel laid beside him, sipping from one small cup of sake",
+    "a": "a small sip",
+    "b": "a thin, satisfied exhale, eyes half-shut"
+   },
+   "work": {
+    "trade": "Intimidation",
+    "pose": "standing with his feet apart, the ledger open on its chain in one paw, underlining a name with a hard stroke of a claw, the cudgel tucked under his arm",
+    "a": "the claw resting on the name",
+    "b": "the line drawn hard, looking up with a thin smile"
+   }
+  },
+  "_kit": [
+   "cudgel"
+  ],
+  "_bulge": "large"
+ },
+ "dragonkin-man/animal-companion": {
+  "_sheet": {
+   "skill": "Animal companion",
+   "class": "Spirit",
+   "body": "hunk",
+   "archetype_family": "wild barbarian",
+   "twist": "beast-tamer who claims what he tames, and coos at his wyvern",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "chaps and perch pauldron",
+   "furry": "scales",
+   "work": "animal-handling"
+  },
+  "name": "Dragonkin wyvern tamer",
+  "race": "dragonkin",
+  "gender": "man",
+  "skill": "Animal companion",
+  "furry": "scales",
+  "body": "a rugged hunk build: broad shoulders, a hard bare scaled chest, thick scaled arms, a narrow waist, strong legs, a long spiked tail",
+  "face": "moss-green scales with a pale lichen-green throat and belly, a strong angular snout, dominant amber eyes, long curved black horns, no head hair",
+  "details": "three thin claw scars across his chest",
+  "clothes": "bare-chested, black wyvern-hide chaps over tight black shorts whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a rust leather belt with nothing hanging from it, a rust-orange spiked leather pauldron where his wyvern perches, rust leather gauntlets, heavy riding boots",
+  "gear": "a rust-orange wyvern companion perched on his gauntlet",
+  "colors": [
+   [
+    "moss green",
+    "#4f6b2a"
+   ],
+   [
+    "black leather",
+    "#1b1714"
+   ],
+   [
+    "rust orange",
+    "#b8561e"
+   ]
+  ],
+  "persona": "Wild tamer",
+  "personality": "wild, commanding, possessive; claims every beast he tames, then coos at his wyvern",
+  "expression": "a dominant, satisfied smirk",
+  "height_cm": 191,
+  "faces": {
+   "happy": "a dominant, satisfied smirk, the chin up",
+   "shocked": "flustered: the dominant smirk collapsed, his cheeks flushed hot, the eyes wide, caught mid-coo"
+  },
+  "poses": {
+   "splash": "feet wide, his gauntleted arm flung out to the side with the hawk-sized rust-orange wyvern landing on it, wings spread wide, his other hand on his hip, a dominant smirk at the viewer",
+   "idle": "feet apart, the hawk-sized wyvern perched on his raised left gauntlet at chest height, his right claws flexing at his side, a smirk to the right",
+   "windup": "feet set wide, his left gauntlet drawn back with the wyvern crouched on it, wings half open, his right claws spread",
+   "attack": "feet planted on the left, his left arm flung out to the right, the wyvern launching off the gauntlet and diving to the right, claws out, as his own right claws rake, a slash trail ending inside the box",
+   "hurt": "knocked back onto his rear foot, the wyvern clinging to his gauntlet with wings flared, a snarl, the spiked pauldron's straps torn, a chaps leg ripped, the belt still buckled",
+   "victory": "feet apart, the wyvern perched on his gauntlet nuzzling its snout against his cheek while he coos at it, eyes closed, grinning",
+   "serious": "feet planted wide, arms folded, the wyvern mantling and hissing on his spiked pauldron, a hard possessive glare right",
+   "leisure": "standing with his feet apart, tossing one stick up at head height for the wyvern flapping off his pauldron to snatch, a wild grin",
+   "rest": {
+    "pose": "sitting with one knee up, the wyvern perched on that knee, tearing a hunk of smoked meat, his other boot planted flat",
+    "a": "a piece torn off and held out",
+    "b": "the wyvern snapping it up, a grin"
+   },
+   "work": {
+    "trade": "Animal handling",
+    "pose": "standing with his feet apart, the wyvern perched on his raised gauntlet at chest height, fitting a small leather hood over its head",
+    "a": "the hood held up over its head",
+    "b": "the hood on, the wyvern settling, a possessive grin"
+   }
+  },
+  "_kit": [],
+  "_companion": "wyvern",
+  "_bulge": "large"
+ },
+ "southerner-man/dual-wield": {
+  "name": "Desert twin-axe wanderer",
+  "race": "southerner",
+  "gender": "man",
+  "skill": "Dual wield",
+  "furry": false,
+  "body": "a tall hunk build: broad shoulders, big defined pecs, a hard six-pack, thick arms, a narrow waist",
+  "face": "a desert-dweller face: short black curls cropped close at the sides, warm brown skin, an aquiline nose, deep-set warm amber-brown eyes under thick dark brows, a neat black beard, a lazy handsome mature face",
+  "details": "a gold cuff on one ear, sun-bleached tips in his curls",
+  "clothes": "a heavy brown fur cloak worn open over his bare chest, a fur-trimmed leather strap across the chest, iron arm rings, a wide leather belt with nothing hanging from it, loose grey wool trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, cross-gartered with leather strips, fur-topped boots",
+  "gear": "two bearded hand axes",
+  "colors": [
+   [
+    "fur brown",
+    "#6b4a32"
+   ],
+   [
+    "ash grey",
+    "#9a9a96"
+   ],
+   [
+    "sunset orange",
+    "#e0773a"
+   ]
+  ],
+  "persona": "Laid-back",
+  "personality": "easy-going, warm, unhurried, deadly when roused; complains about the cold with a smile",
+  "expression": "a lazy half-lidded grin",
+  "height_cm": 184,
+  "faces": {
+   "happy": "a big easy laugh, the eyes closed",
+   "shocked": "cartoon: teeth chattering, an icicle on the nose, the eyes wide, the fur cloak clutched to the chin"
+  },
+  "poses": {
+   "splash": "leaping across the panel with both hand axes swung out wide to either side, the fur cloak flaring behind him, his legs tucked mid-leap, grinning at the viewer",
+   "idle": "side-on to the right with his feet apart and loose, a hand axe hanging from each hand at his sides, a lazy grin",
+   "windup": "feet set apart, both hand axes drawn back crossed in front of his chest, eyes sharpening on the right",
+   "attack": "spinning in from the left with his feet apart, both hand axes slashing out level to the right one after the other in two arcs ending inside the box, the fur cloak swirling",
+   "hurt": "knocked back on his rear foot, both hand axes crossed before his face, grimacing, the chest strap snapped and the fur cloak torn at the edge, one trouser leg torn at the knee, the belt still fastened",
+   "victory": "standing loose with his feet apart, a hand axe hanging from each hand, a huge yawn with his head tipped back",
+   "serious": "a low crouch with his feet wide, one hand axe forward at chest height, the other drawn back at his hip, the lazy grin gone, eyes hard",
+   "leisure": "standing with his feet apart, both hand axes hooked in his belt, one steaming mug held in both hands at his chest, shivering and smiling",
+   "rest": {
+    "pose": "sitting cross-legged, both hand axes hooked in his belt, one roasted sweet potato in his hands",
+    "a": "blowing on the sweet potato",
+    "b": "a big bite, eyes closed happily"
+   },
+   "work": {
+    "trade": "Survival",
+    "pose": "kneeling on one knee, both hand axes hooked in his belt, striking a fire steel over one small pile of kindling before his knee",
+    "a": "the fire steel drawn up at chest height, the small pile of kindling before his knee",
+    "b": "the fire steel struck down, sparks landing on the small pile of kindling"
+   }
+  },
+  "_kit": [
+   "axe"
+  ],
+  "_bulge": "large"
+ }
+}
