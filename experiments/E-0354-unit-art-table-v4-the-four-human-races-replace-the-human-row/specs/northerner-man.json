@@ -1014,7 +1014,7 @@
    "shocked": "cartoonish: the eyes turned to two tiny black dots, two small round bear ears popped up on his head, a big sweat drop"
   },
   "poses": {
-   "splash": "two-in-one: he stands front and centre on wide-set bare feet, arms flung open, roaring at the viewer; behind him the huge brown bear-beast rears up mirroring him, arms spread, its pale muzzle roaring",
+   "splash": "two-in-one: he stands front and centre on wide-set bare feet, both arms raised in a double-biceps flex, a wild laughing grin at the viewer; behind him the huge brown bear-beast rears up mirroring the flex, its pale muzzle roaring",
    "idle": "bare feet apart, swaying side to side like a bear, both hands hooked into claws at chest height, head low, a wild snarl to the right",
    "windup": "bare feet set wide, mid-change into the bear-beast: brown fur surging up his arms, long black claws grown from his fingers, the painted claw marks glowing, one clawed hand drawn back by his ear",
    "attack": "fully changed into the bear-beast and no taller than in the wind-up, still in his loincloth and armbands, rearing and bringing both clawed paws crashing down to the right, the long black claws at full reach",
@@ -3564,10 +3564,10 @@
    "shocked": "frozen: the hammer hand stopped in mid-air, the green eyes wide, the jaw dropped in the burnt-short beard"
   },
   "poses": {
-   "splash": "feet planted wide, the glowing sword blade held up in the tongs before him, his head cocked to listen as he rings it with a tap of the forge hammer, sparks flying, a satisfied listening half-smile at the viewer",
+   "splash": "feet planted wide, the glowing sword blade held point-high in the tongs beside his head, his head cocked to listen as he rings it with the forge hammer, sparks flying, a listening half-smile at the viewer",
    "idle": "feet apart, the forge hammer hanging from his right fist, the tongs in his left holding the glowing sword blade point-down at his side, a gruff look right",
    "windup": "feet apart, the forge hammer drawn back upright beside his ear, the tongs holding the glowing blade before him",
-   "attack": "a sweeping swing of the forge hammer to the right, a shower of sparks bursting at full reach, the tongs and the glowing blade held back in his other fist",
+   "attack": "feet set wide on the left, the forge hammer struck down on the glowing blade held out in the tongs, a ringing shockwave of bright sound rings bursting off it to the right, fading inside the box",
    "hurt": "knocked back onto his heels, the forge hammer up before his chest and the tongs in his other fist, a grunt, the spark-collar torn loose at one shoulder, one trouser leg ripped, the belt still knotted",
    "victory": "standing with his feet apart, humming a tune and beating time with the forge hammer on the tongs, the cooled blade gripped in them, a proud grin",
    "serious": "feet planted wide, the forge hammer held head-up before his chest in one fist, the tongs pointing the glowing blade to the right, a gruff stare",
@@ -3579,9 +3579,9 @@
    },
    "work": {
     "trade": "Smithing",
-    "pose": "standing with his feet apart over one small anvil, hammering the glowing sword blade held on it in the tongs",
-    "a": "the forge hammer drawn up beside his head, the glowing blade on the small anvil",
-    "b": "the forge hammer struck down on the blade on the small anvil, sparks flying"
+    "pose": "standing with his feet apart, the forge hammer leaning against his leg, one glowing iron bar gripped upright in the tongs at his left, twisting its top with a heavy wrench in his right fist",
+    "a": "the wrench at the start of the turn, the glowing bar straight in the tongs",
+    "b": "the wrench turned round, the glowing bar twisted into a spiral in the tongs"
    }
   },
   "_kit": [
@@ -3642,7 +3642,7 @@
    "shocked": "flustered: blushing, the crooked grin turned sheepish, rubbing the back of his neck"
   },
   "poses": {
-   "splash": "chin high with his feet apart, presenting the forged silk-merchant's seal toward the viewer on his flat palm like a royal token, the short hooked knife hidden behind his back, a cocky crooked grin",
+   "splash": "a cocky three-quarter stance, one hip out, one ringed hand spread beside his face so a ring flashes on every finger, the other spinning the hooked knife at his hip, the forged seal in his side cords, a crooked grin",
    "idle": "feet apart with his weight on one leg, the short hooked knife spun slowly between the fingers of his right hand at his hip, the forged seal in his left, a cocky grin right",
    "windup": "feet apart, the forged seal flicked up beside his head from his left thumb as a distraction, the hooked knife drawn back in his right hand",
    "attack": "a stepping backhand slap to the right with his ringed hand, a flash of gold from every ring at full reach, the hooked knife and the seal held back in his other hand",
@@ -3657,9 +3657,9 @@
    },
    "work": {
     "trade": "Roguery",
-    "pose": "standing with his feet together in a courtly lean, the hooked knife and the seal tucked in his side cords, pouring wine with a flourish from one silver jug into a goblet",
-    "a": "the silver jug tipped over the goblet, a ribbon of wine pouring",
-    "b": "the silver jug lifted back from the full goblet with a twirl, a charming smile"
+    "pose": "standing with his feet together in a courtly lean, the hooked knife and the seal tucked in his side cords, unfurling one short length of ice-blue silk from his hands with a flourish for the salon",
+    "a": "the silk length bunched in both hands at chest height",
+    "b": "the silk length flung out rippling to the right at chest height, its end inside the box, a charming smile"
    }
   },
   "_kit": [
@@ -3735,9 +3735,9 @@
    },
    "work": {
     "trade": "Animal handling",
-    "pose": "crouched with his feet apart, the sled-dog whip tucked in his belt, feeding the waist-high grey sled dog one fish from a small bucket",
-    "a": "one fish lifted from the small bucket",
-    "b": "the fish held out above the small bucket to the sled dog's open jaws"
+    "pose": "crouched with his feet apart, the sled-dog whip tucked in his belt, checking one paw of the waist-high grey sled dog held up in his mitten, rubbing wax into its pad",
+    "a": "the sled dog's paw lifted in his mitten",
+    "b": "wax rubbed into the paw's pad, the sled dog licking his beard"
    }
   },
   "_kit": [
@@ -3807,7 +3807,7 @@
    "serious": "feet apart, peering over his round spectacles to the right, the digger's staff planted before him in both hands, the root case at his hip, a stern patient stare",
    "leisure": "standing with his feet apart, the digger's staff leaning against his chest and the root case at his hip, holding one forked ginseng root up to his spectacles and counting its rings with a fingertip",
    "rest": {
-    "pose": "sitting on the ground with his legs crossed at the ankle, leaning back on one hand, the digger's staff leaning against his knee and the root case at his hip, chewing one sliver of root",
+    "pose": "sitting on the ground with one knee up and his forearm draped over it, the digger's staff leaning against his shoulder and the root case at his hip, chewing one sliver of root",
     "a": "a slow chew, the eyes closed",
     "b": "a long satisfied breath, the spectacles slipping down his nose"
    },
@@ -3878,22 +3878,22 @@
   "poses": {
    "splash": "swaying happily with his feet apart, the copper still-flask held out toward the viewer in a toast, a spiced cloud puffing from its spout, his other hand on his round belly, a rosy delighted grin",
    "idle": "feet apart in a happy sway, the copper still-flask cradled bubbling in his left arm, his right hand patting the spice vials at his sash, a tipsy grin right",
-   "windup": "feet apart, one spice vial drawn back beside his ear, the copper still-flask cradled in his other arm",
-   "attack": "one spice vial hurled to the right, bursting into a choking cloud of red pepper dust at the right end of the box, the copper still-flask cradled in his other arm",
+   "windup": "feet apart, a fistful of red pepper spice held open on his palm before his lips, cheeks filled with breath, the copper still-flask cradled in his other arm",
+   "attack": "standing on the left, blowing a palmful of red pepper spice off his open hand, a choking red cloud rolling out to the right to full reach, the copper still-flask cradled in his other arm",
    "hurt": "knocked back a step, the still-flask hugged to his belly, a tipsy wince, the sea-blue robe torn at the sleeves and hem, the sash ripped, one spice vial cracked, one trouser leg torn",
    "victory": "standing with his feet apart, taking one happy swig from the copper still-flask, the cheeks going rosier, a hiccup",
    "serious": "feet apart, the still-flask in the crook of his arm, one spice vial uncorked under his nose, sniffing sharply, the tipsy grin gone, the eyes narrowed right",
    "leisure": "standing with his feet apart, the still-flask cradled in one arm, nibbling one honeyed date with blissful closed eyes",
    "rest": {
-    "pose": "sitting on the ground leaning back on one hand, his legs stretched out, the copper still-flask in his lap, hiccuping happily",
-    "a": "a hiccup with a tiny bubble",
-    "b": "a sleepy giggle, the eyes drooping"
+    "pose": "sitting sideways with his legs folded, the copper still-flask hugged in his lap like a pillow, dozing",
+    "a": "dozing, a rosy smile",
+    "b": "smacking his lips in his sleep"
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "standing with his feet apart, pouring clear spirit from the copper still-flask into one small vial held in his other hand",
-    "a": "the still-flask tipped over the small vial",
-    "b": "the small vial full, corked with his thumb, the still-flask righted"
+    "pose": "standing with his feet apart, the copper still-flask on his hip, grating one cinnamon stick into its open neck with a small grater",
+    "a": "the cinnamon stick drawn down the small grater over the still-flask",
+    "b": "the spice falling into the still-flask, a happy sniff"
    }
   },
   "_kit": [

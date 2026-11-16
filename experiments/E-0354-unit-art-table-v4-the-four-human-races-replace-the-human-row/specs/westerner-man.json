@@ -822,7 +822,7 @@
    "splash": "two-in-one: he stands with his feet apart, thumbing the slim longsword out of its scabbard, a disdainful look at the viewer; behind him, mirroring his pose, the gargoyle-beast a head taller, its stone wings folded like a cloak",
    "idle": "feet apart, the slim longsword held point-down at his right side, the left hand resting on the castle keys at his hip, a cool look down his nose to the right",
    "windup": "feet set apart, mid-change into the gargoyle-beast: grey stone cracking over his arms and face, small stone wings half-unfolded close at his back, the slim longsword drawn back upright beside his head",
-   "attack": "fully changed into the gargoyle-beast, no taller than in the wind-up, still in his plate and red cape, lunging to the right, the slim longsword in one stone fist, the other's black talons raking out at full reach",
+   "attack": "fully changed into the gargoyle-beast, no taller than in the wind-up, still in his plate and red cape, a long level slash of the slim longsword to the right, a grey stone-dust arc at full reach",
    "hurt": "knocked back a step, the slim longsword raised upright before him, a disdainful wince, the black mail collar torn and the breastplate's straps snapped, the plate hanging open on his chest, the red cape ripped",
    "victory": "standing with his feet together, the slim longsword point-down beside him, drawing the red cape round himself with his other hand, chin raised, eyes closed in boredom, grey stone fading from his fingers",
    "serious": "standing with his feet together, the slim longsword held point-down at his side, his free glove raised as if to wave away a bore, a cold contemptuous stare to the right",
@@ -3324,24 +3324,24 @@
    "shocked": "indignant: the heavy brow knotted, the mouth wide in a bellow, steam puffing from his ears"
   },
   "poses": {
-   "splash": "feet planted wide, holding the half-beaten iron legion helmet out at arm's length to admire its shine, the raising hammer hanging head-down against his thigh, a proud squinting grin at the viewer",
+   "splash": "boots planted wide, the half-beaten iron legion helmet tossed spinning above his raised left palm, about to be caught, the raising hammer held head-up in his right fist, a proud squinting grin at the viewer",
    "idle": "feet apart, the raising hammer in his right hand at his side, the iron helmet held under his left arm, a proud look right",
-   "windup": "feet apart, the raising hammer drawn back beside his ear, the iron helmet under his left arm",
-   "attack": "a big swinging hammer blow to the right at full reach, the raising hammer's round face ringing out a burst of sparks, the iron helmet under his other arm",
+   "windup": "feet apart, the iron helmet drawn back across his chest on his gloved left fist, the raising hammer held at his right side",
+   "attack": "a deep lunge to the right, the iron helmet thrust out at full reach on his gloved left fist like a battering ram, a clang and a burst of sparks, the raising hammer held back in his other hand",
    "hurt": "knocked back on his heels, the iron helmet hugged to his chest and the hammer low, wincing, the apron's neck strap torn so it drops open over his chest, the belt still tied",
    "victory": "standing with his feet apart, the hammer at his side, knocking his own forehead against the iron helmet held in his other hand with a ringing clang, a delighted grin",
    "serious": "feet planted wide, the raising hammer held forward at his hip, the iron helmet tucked behind his hip, a stern squint to the right",
-   "leisure": "standing with his feet apart, the hammer hooked in his belt, polishing the iron helmet with a rag and grinning at his own reflection in it",
+   "leisure": "crouched on his heels, the hammer hooked in his belt and the iron helmet tucked under his left arm, shaking two dice in his cupped right fist by his ear, eyes squeezed shut for luck",
    "rest": {
-    "pose": "sitting on the ground with his legs stretched out, the iron helmet in his lap and the hammer leaning against his leg, gulping from one clay water jug",
-    "a": "gulping from the jug",
-    "b": "the jug lowered, a satisfied gasp"
+    "pose": "sitting on the ground with his legs stretched out, the iron helmet in his lap and the hammer leaning against his leg, rubbing the bump on his forehead",
+    "a": "pressing the bump on his forehead, wincing",
+    "b": "a gruff grin, knocking a knuckle on the helmet in his lap"
    },
    "work": {
     "trade": "Smithing",
-    "pose": "standing with his feet apart over a small anvil stake at knee height, the iron helmet fitted on the stake, raising its crown with quick taps of the raising hammer",
-    "a": "the raising hammer drawn up to chest height over the helmet on the stake",
-    "b": "the raising hammer tapped down on the helmet's crown, a bright ring"
+    "pose": "standing with his feet apart, the iron helmet held crown-down against his hip in his left glove, setting a rivet in its brim with quick taps of the raising hammer",
+    "a": "the raising hammer drawn up to chest height over the rivet in the helmet's brim",
+    "b": "the raising hammer tapped down on the rivet in the helmet's brim, a bright ring"
    }
   },
   "_kit": [
@@ -3401,14 +3401,14 @@
    "shocked": "flustered: a deep blush, the suave smile gone wobbly, both hands raised as if caught at a window"
   },
   "poses": {
-   "splash": "springing across the panel in a long light leap, the sealed love letter held to his lips in one hand, the silver-hilted dagger in the other, the blue silk scarf streaming, a suave half-smile at the viewer",
-   "idle": "light on his toes with his feet apart, the silver-hilted dagger held low in reverse grip, the roll of lockpicks at his belt, a suave smile to the right",
+   "splash": "rising on the toes of one boot, the other leg swung back, blowing a kiss to the viewer off the sealed love letter at his lips, the silver dagger low in reverse grip, the blue silk scarf streaming",
+   "idle": "feet apart, the silver-hilted dagger sheathed at his hip with his right hand resting on its hilt, his left hand twirling the end of the blue silk scarf, a suave smile to the right",
    "windup": "crouched on his feet, the weight drawn back onto his rear foot, the silver dagger held reversed at his chest, the front knee lifting",
    "attack": "a spinning back-kick to the right, his boot heel driven out at full reach, the silver dagger held back in reverse grip, the scarf flying",
    "hurt": "knocked back onto his heels, the silver dagger up, a wincing smile, the oxblood leathers torn open across his chest, the silk scarf ripped, one pant leg slashed",
    "victory": "standing with his feet together, the silver dagger sheathed at his hip, pressing the sealed love letter to his heart with a dreamy sigh",
-   "serious": "crouched on the balls of his feet, the silver dagger held flat along his forearm, one finger to his lips for silence, the eyes sharp to the right",
-   "leisure": "crouched low on the balls of his feet, the silver dagger at his hip, picking one small padlock with his lockpicks for fun, a playful smile",
+   "serious": "standing side-on and very straight on his toes as if pressed to a wall, the silver dagger held flat against his chest, one finger to his lips for silence, the eyes sharp to the right",
+   "leisure": "standing with one foot pointed forward, his arms raised in a waltz hold round an empty partner at shoulder height, eyes closed, a dreamy smile, the silver dagger at his hip",
    "rest": {
     "pose": "sitting on the ground with his knees up, the silver dagger at his hip, the sealed love letter held to his chest, dozing",
     "a": "eyes closed, a dreamy smile",
@@ -3554,12 +3554,12 @@
   "poses": {
    "splash": "leaning forward with his feet apart, one stamped salve stick held up toward the viewer as if to be read, the box under his other arm, the probe in his belt, a kindly peering smile",
    "idle": "feet together, the box of salve sticks held in the crook of his left arm, the slim bronze probe in his right hand at his chest, a kindly look right",
-   "windup": "feet apart, his right hand drawn back by his ear with three salve sticks pinched to throw, the box under his left arm, the probe in his belt",
-   "attack": "a sharp flick to the right, three stamped salve sticks flung out at full reach like darts, puffs of stinging green powder where they land, the box under his arm, the probe in his belt",
+   "windup": "feet apart, a pinch of yellow salve powder tipped onto his open right palm held by his chin, the box under his left arm, the probe in his belt",
+   "attack": "standing on the left, blowing a cloud of stinging yellow eye-salve powder off his open palm, spreading out to the right to full reach, the box under his other arm, the probe in his belt",
    "hurt": "knocked back a step, the box of salve sticks hugged to his chest, wincing, the linen gown torn open across his chest and the mantle ripped, the bronze probe clutched in his fist",
    "victory": "standing with his feet together, the box under his arm, holding up one stamped salve stick at arm's length and squinting at it to the right, the probe in his belt, a pleased nod",
    "serious": "feet apart, one hand cupped round his eye as he peers hard to the right, the bronze probe held ready in the other, the box under his arm",
-   "leisure": "standing with his feet apart, the box under his arm and the probe in his belt, holding one small bunch of fennel to his nose and smelling it with his eyes shut",
+   "leisure": "crouched on his heels, the box under his arm and the probe in his belt, tossing five knucklebones up off the back of his hand, eyes on them, a fatherly grin",
    "rest": {
     "pose": "sitting on the ground with his legs crossed at the ankle, the box of salve sticks in his lap and the probe tucked in his belt, pressing two fingers to his closed eyelids",
     "a": "two fingers on his eyelids",
@@ -3628,24 +3628,24 @@
    "shocked": "cartoonish: his singed hair puffing up into a smoking frizz, the eyes two big round circles, a big hiccup bubble popping from his mouth"
   },
   "poses": {
-   "splash": "swaying on spread feet, gulping down a glowing green potion from one flask tipped to his mouth, his wild hair standing up as purple bubbles pop round his head, a gleeful sideways grin at the viewer",
-   "idle": "feet apart, one smoking brass flask in his right hand, the left hand tapping the glowing vials on his harness, a wild grin to the right",
+   "splash": "one gloved arm curled in a biceps flex with a glowing green flask in the fist, his boots planted wide, his other hand slapping his round belly, singed hair on end, a gleeful wild grin at the viewer",
+   "idle": "feet apart, one smoking brass flask tossed and caught in his right hand at chest height, his left hand ruffling his wild hair, a wild grin to the right",
    "windup": "feet apart, the smoking brass flask raised beside his ear, its cork popping, his cheeks puffed to take a swig",
    "attack": "a swig from the brass flask, then a huge spray of glowing green flame blown out to the right to the end of the box, the flask in his fist",
    "hurt": "knocked back onto his heels, the brass flask hugged to his chest, a giddy grin, the vial harness straps snapped and two vials bursting, one glove torn, one breeches leg ripped",
-   "victory": "standing with his feet apart, a celebratory swig from one glowing green flask, steam puffing from his ears, a gleeful grin",
-   "serious": "feet apart, holding one glowing flask up at eye level and squinting at its colour, the grin gone, a mad focused stare to the right",
+   "victory": "standing with his feet apart, the smoking brass flask held up at head height in a mad 'eureka', his other fist pumped by his hip, his singed hair standing on end, a gleeful grin",
+   "serious": "feet planted wide, a glowing flask gripped in each gloved fist low at his sides, smoke curling off both, the wild grin gone, a mad focused stare to the right",
    "leisure": "sitting on the ground with one knee up, one flask in his harness, jotting side effects into one small scorched notebook on his knee with a pencil, giggling",
    "rest": {
-    "pose": "sitting on the ground leaning back on both hands with his legs stretched out, the brass flask in his lap, hiccuping",
-    "a": "a hiccup, one purple bubble floating up from his lips",
-    "b": "the bubble popping, a giddy grin"
+    "pose": "lying curled on his side, knees drawn in, the smoking brass flask hugged to his chest, sleeping it off",
+    "a": "twitching in his sleep, a spark popping off his hair",
+    "b": "a giggle in his sleep"
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "crouched on his heels over one small pot of soap at his boots, the flask in his harness, stirring it with a wooden paddle, sniffing the steam",
-    "a": "the wooden paddle stirring the small pot of soap at his boots",
-    "b": "the paddle lifted dripping soap from the small pot, a sniff and a grin"
+    "pose": "standing with his feet apart, the brass flask in his harness, one small tin tray of powder on his left palm, testing it with a flint and steel in his right hand",
+    "a": "the flint and steel raised over the powder on the tin tray",
+    "b": "struck, a little flash off the tin tray puffing his hair up"
    }
   },
   "_kit": [

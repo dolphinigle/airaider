@@ -1009,9 +1009,9 @@
    "serious": "feet planted wide, the morningstar's spiked head resting on the ground beside her, one hand clamped round her own wrist as if holding herself back, gold eyes glaring right",
    "leisure": "standing with her feet apart, the morningstar hooked at her belt, notching one more day on a small tally stick with her thumbnail, counting under her breath",
    "rest": {
-    "pose": "curled up on her side on the ground, knees drawn in, hugging the morningstar's haft to her chest, dozing",
-    "a": "asleep, breathing slow",
-    "b": "a soft growl in her sleep, the brows drawn"
+    "pose": "kneeling in seiza on her heels, the morningstar laid across her thighs under both hands, breathing slowly to calm the wolf",
+    "a": "eyes closed, a slow breath in, faint grey fur on her forearms",
+    "b": "a long breath out, the fur gone"
    },
    "work": {
     "trade": "Survival",
@@ -3484,13 +3484,13 @@
   },
   "poses": {
    "splash": "a happy hop with one boot kicked up behind her, the smithing hammer and the tongs lifted in both fists, sparks flying round her, a beaming soot-smudged smile at the viewer",
-   "idle": "feet apart, the smithing hammer held head-down at her right side, the tongs in her left hand, bouncing a little",
+   "idle": "bouncing on her toes with her feet apart, the smithing hammer propped head-up on her right shoulder, the tongs snapping open and shut in her left hand at her hip, a beaming smile to the right",
    "windup": "feet apart, the smithing hammer drawn up beside her ear, the tongs held forward",
-   "attack": "a big stepping hammer blow to the right, the smithing hammer swung at full reach in a shower of forge sparks, the tongs in her other hand",
+   "attack": "a big overarm throw to the right off her front boot, the smithing hammer spinning end over end to the far end of the box trailing forge sparks, the tongs in her other hand",
    "hurt": "knocked back a step, the hammer up before her, wincing, the scaled apron's edge torn and the work trousers ripped at the knee, the bandeau whole",
    "victory": "standing with her feet apart, hugging the smithing hammer and the tongs to her chest, a tearful happy beam",
-   "serious": "feet planted wide, the smithing hammer held up beside her face, the tongs pointed to the right, the smile gone",
-   "leisure": "standing with her weight on one hip, the hammer hooked in her apron, polishing one tiny gold dragon-scale charm with her thumb, grinning",
+   "serious": "feet planted wide, the smithing hammer slapped head-first into her gloved left palm at chest height, the tongs hooked in her apron, the smile gone, a hard stare to the right",
+   "leisure": "sitting on her heels, the hammer in her lap, whittling one small dragon from a block of wood with a little knife, curls of shavings on her knees, humming happily",
    "rest": {
     "pose": "sitting on the ground with her legs spread wide, leaning forward on the hammer stood head-down between her knees, the tongs beside her boot",
     "a": "wiping soot off her face with the back of her glove",
@@ -3498,9 +3498,9 @@
    },
    "work": {
     "trade": "Smithing",
-    "pose": "standing with her feet apart, the hammer hooked in her apron, quenching one glowing tool held in the tongs in a small water bucket at her boots",
-    "a": "the glowing tool lifted in the tongs over the small bucket",
-    "b": "the tool plunged into the small bucket, steam bursting up"
+    "pose": "sitting on her heels, one cooled armour plate across her knees, chasing a dragon-scale pattern into it with a small chisel and taps of the smithing hammer",
+    "a": "the small chisel set on the armour plate, the hammer raised",
+    "b": "the hammer tapped down on the chisel, a scale shape cut into the armour plate"
    }
   },
   "_kit": [
@@ -3558,24 +3558,24 @@
    "shocked": "caught out: the cool smile frozen, the eyes wide, both hands raised innocently at chest height, a sweat drop"
   },
   "poses": {
-   "splash": "a light sideways crouch on the balls of her feet, the hooked grapple twirling on its cord from one hand, the roll of lockpicks held to her red lips with the other, a slow cool smile at the viewer",
+   "splash": "standing with her hip cocked and her weight back, the hooked grapple swinging slow from its cord looped over one raised hand, the roll of lockpicks held to her red lips, a slow cool smile at the viewer",
    "idle": "feet apart with her weight back, the grapple's cord looped in her right hand with the hook swinging low, the roll of lockpicks at her belt",
    "windup": "feet apart, the hooked grapple spinning on a short cord in a small loop beside her, eyes on the right",
    "attack": "the hooked grapple flung out to the right on its cord at full reach, hooking and yanking, her feet set apart on the left",
    "hurt": "knocked back on one heel, the grapple's cord tangled round her wrist, wincing, the haori sleeves torn and the trousers ripped at the calves, the top whole",
    "victory": "standing with her ankles crossed, winding the grapple's cord round her wrist, a slow cool smile, one eye half-lidded",
-   "serious": "crouched low on the balls of her feet, one lockpick held between two fingers before her lips, the grapple coiled at her hip, cat-green eyes narrowed",
+   "serious": "standing perfectly still with her feet together, the hooked grapple's cord wound round one fist, one lockpick held between two fingers before her lips, cat-green eyes narrowed to the right",
    "leisure": "standing with her weight on one hip, the grapple coiled at her belt, idly picking one small padlock with a lockpick, eyes half-closed",
    "rest": {
-    "pose": "squatting on her heels like a cat, forearms on her knees, the grapple coiled at her hip",
-    "a": "eyes half-shut, perfectly still",
-    "b": "a slow catlike stretch of the neck"
+    "pose": "kneeling in seiza on her heels, back straight, the grapple coiled in her lap",
+    "a": "eyes closed, a slow breath",
+    "b": "one eye opening, a slow cool smile"
    },
    "work": {
     "trade": "Roguery",
-    "pose": "standing with her weight on one hip, the grapple coiled at her belt, pouring wine from one carafe into a glass with a courtly flourish",
-    "a": "the carafe lifted at chin height, the glass held out low",
-    "b": "the carafe tipped, wine pouring in a long stream into the glass"
+    "pose": "standing with her weight on one hip, the grapple coiled at her belt, one small silver tray held flat in her left hand with three upturned cups on it, running a shell game for the salon",
+    "a": "the three cups slid about the silver tray under her right fingertips",
+    "b": "one cup lifted off the silver tray, empty, a slow cool smile"
    }
   },
   "_kit": [
@@ -3633,18 +3633,18 @@
    "shocked": "cartoonish: the eyes still half-closed but a huge 'Z' popping like a bubble over her head, the mouth a startled small square"
   },
   "poses": {
-   "splash": "sitting cross-legged on the ground, leaning back on one hand, the coiled lasso in her lap, ringing the reindeer bell lazily in her other hand, a sleepy contented smile at the viewer",
+   "splash": "feet planted apart in a big lazy stretch, both arms stretched up overhead, the coiled lasso hanging from one hand and the reindeer bell ringing in the other, a contented yawn melting into a sleepy smile at the viewer",
    "idle": "feet apart, the coiled lasso held at her hip in her right hand, the reindeer bell hanging from her left, yawning",
-   "windup": "feet apart, the lasso's loop swung in a small circle beside her head, the reindeer bell at her belt",
-   "attack": "a lazy lasso throw to the right, the loop flying out at full reach and snapping shut, her feet planted on the left",
+   "windup": "feet apart, the reindeer bell swung back upright beside her head on its long strap, the coiled lasso on her hip",
+   "attack": "a lazy sidearm swing to the right, the heavy reindeer bell whirled out on its long strap like a flail and clanging at full reach in a burst of frost, the coiled lasso on her hip",
    "hurt": "knocked back a step, the lasso clutched to her chest, wincing, the tunic's hem band torn, one sleeve ripped and the fur leggings torn at the knee",
-   "victory": "standing with her feet apart, ringing the reindeer bell once beside her ear, the lasso coiled at her hip, eyes closed contentedly",
+   "victory": "standing with her feet apart, the lasso coiled at her hip, the reindeer bell hugged to her chest in both arms, eyes closed, a warm sleepy smile",
    "serious": "feet apart, the lasso's loop held open before her in both hands, the sleepy eyes opened a crack and hard",
    "leisure": "standing with her weight on one leg, the lasso coiled on her hip, carving one small reindeer figure from a piece of antler",
    "rest": {
-    "pose": "curled up on her side on the ground, knees drawn in, the reindeer bell held in her arms, the lasso coiled under her head",
-    "a": "fast asleep, smiling",
-    "b": "snuggled deeper, the bell giving a tiny ring"
+    "pose": "sitting cross-legged on the ground, the lasso coiled on her hip, the reindeer bell in her lap, chewing one strip of dried reindeer meat",
+    "a": "tearing a bite off the strip",
+    "b": "chewing slowly, eyes half-closed, a warm smile"
    },
    "work": {
     "trade": "Animal handling",
@@ -3717,9 +3717,9 @@
    "serious": "feet apart, the birch bundle held upright before her face, dripping, the bucket hanging from her arm, the smile sharpened and the eyes narrowed",
    "leisure": "standing with her weight on one hip, the bucket at her hip, the birch twigs tucked in her sash, fanning herself with a paper fan, eyes half-lidded",
    "rest": {
-    "pose": "sitting with her legs folded to one side, the bucket beside her against her hip, the birch twigs in her lap",
-    "a": "dabbing her neck with a small towel",
-    "b": "a pleased sigh, the eyes closed"
+    "pose": "standing with her feet apart, the birch twigs tucked in her sash and the bucket hooked on her arm, tipping one small wooden dipper of water over her bare shoulder",
+    "a": "the dipper tipped, water running down her shoulder",
+    "b": "the dipper lowered, a flushed pleased sigh"
    },
    "work": {
     "trade": "Doctor",
@@ -3786,22 +3786,22 @@
   "poses": {
    "splash": "a dramatic pose with one foot forward, the copper alembic held up in one hand bubbling blue, the other hand flung out with blue-stained fingers splayed, swirls of coloured smoke round her, a wild-eyed grin at the viewer",
    "idle": "feet apart, the copper alembic held at her hip in her left arm, her right hand on the belt of dye vials",
-   "windup": "feet apart, one dye vial drawn back beside her ear, the copper alembic in the crook of her other arm",
-   "attack": "standing on the left, hurling one dye vial to the right, bursting at full reach in a huge splash of woad-blue and madder-pink smoke, the alembic in her other arm",
+   "windup": "feet apart, the copper alembic swung back across her chest in both hands, bubbling blue, the dye vials on her belt",
+   "attack": "a dramatic sweep of the copper alembic to the right, a wide fan of woad-blue, madder-pink and gold dye vapour sprayed out to full reach, her other hand flung out with blue-stained fingers splayed",
    "hurt": "knocked back on one heel, the alembic hugged to her chest, coughing, the bolero fringe torn and the harem trousers ripped at the calf, the bandeau whole",
    "victory": "standing with her feet apart, holding up one glowing vial at eye level and shouting the name of its new colour, the alembic in the crook of her arm",
-   "serious": "feet planted, one vial held up between two fingers with its colour swirling dark, the alembic hugged at her hip, the eyes glinting",
+   "serious": "a dramatic pose with her feet planted, one blue-stained hand spread over her face, one wild eye glinting between the fingers, the copper alembic hugged at her hip",
    "leisure": "standing with her weight on one hip, the alembic on her hip, painting stripes of blue dye down her own forearm with one finger",
    "rest": {
-    "pose": "sitting on the ground hugging her knees, the copper alembic between her feet",
-    "a": "watching the bubbles rise in the alembic",
-    "b": "a big yawn, the chin dropped on her knees"
+    "pose": "sitting cross-legged on the ground, the copper alembic bubbling in her lap, the belt of dye vials at her hips",
+    "a": "chin propped on her fist, watching the bubbles rise in the alembic",
+    "b": "a big yawn, the chin sinking"
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "standing with her feet apart, pouring a thin stream of blue tincture from one vial into the copper alembic held on her hip, stirring it with a glass rod",
-    "a": "the vial tipped, a thin blue stream falling into the alembic",
-    "b": "the glass rod stirring the alembic, blue steam rising"
+    "pose": "standing with her feet apart, the copper alembic on her hip, dyeing one skein of white wool in it",
+    "a": "the white wool skein dipped into the copper alembic",
+    "b": "the skein lifted out of the alembic dripping woad-blue, a wild-eyed grin"
    }
   },
   "_kit": [

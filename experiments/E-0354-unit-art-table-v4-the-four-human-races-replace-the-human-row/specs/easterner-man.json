@@ -1108,12 +1108,12 @@
   },
   "poses": {
    "splash": "two-in-one: he stands front and centre on wide-planted feet, both cuffed fists cracked together before his chest, a fanged grin at the viewer, the towering red oni mirroring his stance behind him",
-   "idle": "a slouched brawler's stance with his feet wide, both cuffed fists hanging loose at his sides, chin jutting, a fanged grin to the right",
+   "idle": "feet wide, leaning back cocky, his right cuffed fist raised at shoulder height with two fingers beckoning to the right, his left fist loose at his side, chin jutting, a fanged grin",
    "windup": "feet planted wide, half-changed into the oni-beast: red hide spreading up his arms, two yellow horns sprouting, one clawed fist drawn back beside his ear",
    "attack": "fully changed into the red oni-beast and no taller than in the wind-up, a huge clawed haymaker thrown to the right at full reach, the tiger loincloth stretched to fit",
    "hurt": "knocked back on his heels, both cuffed fists raised before his face, laughing through gritted teeth, the iron cuffs cracked, the sandal straps snapped, the loincloth's rope belt frayed but still tied",
-   "victory": "half-changed with the two yellow horns still on his brow, standing with his feet apart, one cuffed fist pounding his chest, a fanged laugh",
-   "serious": "feet planted wide, the eyes burning oni-yellow, red hide creeping up his forearms, both cuffed fists clenched at his sides, a low grin to the right",
+   "victory": "half-changed with the two yellow horns still on his brow, standing with his feet apart, brushing dust off one shoulder with the back of his cuffed hand, a bored fanged smirk",
+   "serious": "feet planted wide, one cuffed arm stretched out pointing a finger to the right, red hide creeping up that arm, the eyes burning oni-yellow, a low grin",
    "leisure": "crouched on his heels with his knees wide, both cuffed fists on his knees, staring down one small toad on the ground before his sandals, a fanged grin",
    "rest": {
     "pose": "sitting on the ground with his knees apart, pressing one cold iron cuff against a black eye, grinning",
@@ -3627,18 +3627,18 @@
    "shocked": "frozen: the fierce stare unchanged, a big spark landing on his nose, one eye twitching"
   },
   "poses": {
-   "splash": "a wide low stance, the glowing katana blade held up level before his eyes in the tongs with sparks dripping off it, the forge hammer hanging at his side, a fierce focused stare at the viewer past the blade",
-   "idle": "feet apart, the forge hammer hanging head-down from his right fist, the tongs in his left hand holding the glowing katana blade point-down by his leg, a fierce stare to the right",
-   "windup": "feet planted wide, the forge hammer drawn back beside his head in his right hand, the glowing blade held forward in the tongs",
-   "attack": "a sweeping slash to the right with the glowing katana blade held in the tongs, a red-hot arc of sparks trailing it to full reach, the forge hammer held back in his other hand",
+   "splash": "kneeling upright in seiza on his heels, the forge hammer across his thighs under one hand, the tongs held upright beside him with the glowing katana blade pointing up, a silent fierce stare at the viewer",
+   "idle": "feet apart, knees soft, the tongs held in both hands before his chest with the glowing katana blade upright beside his face, the forge hammer tucked in his robe's waist tie, a silent fierce stare to the right",
+   "windup": "feet planted wide, the tongs drawn back across his chest with the glowing katana blade upright, the forge hammer hanging at his side",
+   "attack": "a sharp flick of the tongs to the right off his front foot, a long fan of white-hot forge scale sprayed off the glowing blade, ending inside the box, the forge hammer in his other hand",
    "hurt": "knocked back on his rear foot, the hammer and the tongs crossed before him, teeth gritted, the cloth cap torn, the white hakama ripped at the knees, the robe's waist tie still knotted",
    "victory": "standing with his feet together, the forge hammer at his side, holding the glowing blade up at chest height in the tongs and giving it one silent nod",
-   "serious": "feet planted wide, the forge hammer gripped low, the glowing blade in the tongs held out toward the right, sweat on his brow, utterly silent",
+   "serious": "kneeling on his right knee, the tongs holding the glowing katana blade upright before him, the forge hammer resting on his raised left knee, a silent fierce stare to the right past the blade",
    "leisure": "squatting on his heels with his knees wide, the forge hammer and the tongs across his knees, sketching one blade's curve on a sheet of paper with charcoal",
    "rest": {
-    "pose": "sitting on the ground with his knees apart, the forge hammer and the tongs leaning against his knee, one small cloth in his hand",
-    "a": "the cloth pressed to his sweaty brow",
-    "b": "the cloth lowered, a long silent breath"
+    "pose": "sitting with one knee up, the forge hammer and the tongs leaning against that knee, one bamboo water ladle in his hand",
+    "a": "a slow sip from the bamboo ladle",
+    "b": "the ladle lowered, a long silent breath out"
    },
    "work": {
     "trade": "Smithing",
@@ -3650,7 +3650,8 @@
   "_kit": [
    "hammer",
    "tongs"
-  ]
+  ],
+  "posture": "kneeling"
  },
  "roguery": {
   "_sheet": {
@@ -3704,14 +3705,14 @@
    "shocked": "caught red-handed: a nervous toothy grin, the eyes darting, a sweat drop, the hat streamer standing on end"
   },
   "poses": {
-   "splash": "a landing crouch with his feet set far apart and one hand on the ground, the short curved knife in reverse grip, the bundle of stolen silver on his back, a cocky grin at the viewer",
-   "idle": "light on the balls of his feet set apart, the short curved knife in reverse grip at his right hip, the bundle of stolen silver slung on his back, a cocky grin to the right",
+   "splash": "mid-stride across the panel on long legs set wide, the short curved knife spun in reverse grip at his hip, the bundle of stolen silver bouncing on his back, the hat streamer flying, a cocky grin at the viewer",
+   "idle": "light on his feet set apart, the short curved knife held point-up beside his right shoulder, his left hand on the strap of the stolen silver bundle on his back, a cocky grin to the right",
    "windup": "feet apart and knees bent, the short curved knife drawn back across his chest in reverse grip, the bundle of silver on his back",
    "attack": "a flipping slash to the right, springing in from the left, the short curved knife slicing out at full reach, a swirl of plum blossom petals trailing",
    "hurt": "knocked back on one heel, the short curved knife up before his face, a cocky wince, the acrobat's suit torn open across the chest and at both knees, the hat's streamer ripped, the plum sash still tied",
    "victory": "standing with his feet crossed, the short curved knife tucked in his sash, one plum blossom on his fingertip blown off to the right, a sly grin",
    "serious": "a low crouch on the balls of his feet, the short curved knife held point-forward, his free hand on the ground, the cocky grin thinned, eyes on the right",
-   "leisure": "sitting on the ground with his legs stretched out and crossed at the ankle, the short curved knife in his sash, counting stolen silver rings onto his palm, grinning",
+   "leisure": "standing on one leg, kicking one feathered jegi shuttlecock up off the inside of his raised foot, eyes on it, the short curved knife in his sash, a cocky grin",
    "rest": {
     "pose": "sitting with one knee up and his forearm draped over it, the short curved knife in his sash, one ripe plum in his hand",
     "a": "a bite of the ripe plum",
@@ -3726,8 +3727,7 @@
   },
   "_kit": [
    "knife"
-  ],
-  "posture": "crouching"
+  ]
  },
  "animal-handling": {
   "_sheet": {
@@ -3784,7 +3784,7 @@
    "splash": "a lazy sprawl on the ground, legs stretched out and crossed at the ankle, the long bamboo pole propped against his shoulder, the black cormorant perched on his raised forearm, a sleepy smile at the viewer",
    "idle": "feet apart in a slouch, the long bamboo pole upright in his right hand, the black cormorant perched on his left forearm, a sleepy smile to the right",
    "windup": "feet apart, the long bamboo pole drawn back upright in his right hand, the black cormorant crouched on his left forearm with its wings half spread",
-   "attack": "standing on the left, his left arm flung out to the right, the black cormorant diving out to full reach with its beak open, the long bamboo pole jabbing out after it",
+   "attack": "standing on the left, a long one-handed thrust of the bamboo pole to the right like a spear, its tip jabbing at full reach, the black cormorant on his other forearm with its wings half spread, hissing",
    "hurt": "knocked back on his heels, the long bamboo pole up before him, the black cormorant flapping on his arm, a sleepy yelp, the straw rain-skirt torn and shedding straw, the conical hat knocked crooked",
    "victory": "standing with his feet apart, the long bamboo pole leaning against him, the black cormorant on his forearm holding up a fish in its beak, a sleepy proud smile",
    "serious": "feet apart, the long bamboo pole planted upright beside him, the black cormorant on his forearm with its neck stretched out hissing to the right, his sleepy eyes opened a little",
@@ -3796,9 +3796,9 @@
    },
    "work": {
     "trade": "Animal handling",
-    "pose": "standing with his feet apart, the long bamboo pole leaning against his arm, tossing one small fish to the black cormorant perched on his forearm",
-    "a": "a small fish held up over the cormorant",
-    "b": "the fish dropped, the cormorant snapping it up"
+    "pose": "standing with his feet apart, the long bamboo pole leaning against his arm, tying the fishing ring of cord round the neck of the black cormorant perched on his forearm",
+    "a": "the cord loop held open over the cormorant's neck",
+    "b": "the cord ring tied on the cormorant's neck, the bird shaking its feathers"
    }
   },
   "_kit": [
@@ -3864,19 +3864,19 @@
    "windup": "feet apart, his right hand drawn back by his ear with three silver needles between his knuckles, the needle roll in his left hand",
    "attack": "standing on the left, a flick of the wrist to the right, a fan of silver needles flying out to full reach, each trailing a thread of herb smoke",
    "hurt": "knocked back on one heel, the needle roll clutched to his chest, a wince, the high collar torn open and the jade jacket ripped across the chest, the sash fringe torn",
-   "victory": "standing with his feet crossed, the needle roll tucked under his arm, blowing out the little burning herb cone on his fingertip with a wink",
-   "serious": "feet apart, one silver needle held up to the light between two fingers at eye height, the needle roll open on his forearm, the flirty smile gone sharp",
-   "leisure": "sitting with one leg crossed over the other knee, the needle roll in his lap, reading one tiny book of love poems with a slow smile",
+   "victory": "standing with his feet crossed, the needle roll tucked under his arm, one silver needle held between his lips like a grass stalk, a slow wink and one finger beckoning to the right",
+   "serious": "feet apart, three silver needles fanned between the knuckles of one fist at chest height, the other hand held out flat toward the right, the needle roll at his sash, the flirty smile gone sharp",
+   "leisure": "standing with one hip out, the needle roll tucked in his sash, one hand mirror held at face height, smoothing one lock of hair with his other fingertips, a pleased flirty smile",
    "rest": {
-    "pose": "sitting on his heels, the needle roll tucked in his sash, one little burning herb cone on his palm, breathing in its smoke",
-    "a": "a slow breath of the herb smoke, eyes closed",
-    "b": "a lazy smile, smoke curling up"
+    "pose": "sitting with one leg crossed over the other knee, the needle roll tucked in his sash, eating one steamed bun",
+    "a": "a big soft bite of the steamed bun",
+    "b": "chewing, a slow wink to the right"
    },
    "work": {
     "trade": "Doctor",
-    "pose": "standing with his feet apart, the needle roll laid open over his left forearm, wiping each silver needle clean with a cloth and sliding it back into its slot",
-    "a": "one silver needle wiped with the cloth",
-    "b": "the needle slid back into the roll"
+    "pose": "standing with his feet apart, the needle roll laid open over his left forearm, rolling small moxa herb cones between his fingertips",
+    "a": "a pinch of dried herb taken from the pouch at his sash",
+    "b": "the herb rolled into one neat cone between his fingertips"
    }
   },
   "_kit": [
@@ -3941,7 +3941,7 @@
    "attack": "standing on the left, a big overarm lob to the right, three lit powder charges sailing out and bursting into firecracker blasts along the way, the smoking mortar bowl in his other arm",
    "hurt": "blown back onto his heels in a puff of smoke, the smoking mortar bowl clutched to his chest, a coughing grin, the quilted coat burst open at the chest with brass toggles popping, the bandolier torn",
    "victory": "standing with his feet apart, the smoking mortar bowl on his hip, a thumbs-up at chest height, his face soot-blackened round a huge grin",
-   "serious": "feet planted wide, the smoking mortar bowl held before his chest, pinching powder into it with careful fingers, biting his lip in concentration",
+   "serious": "feet planted wide, one lit powder charge held up beside his face with its fuse fizzing, the smoking mortar bowl on his hip, cheeks puffed, eyes wide on the right",
    "leisure": "sitting with his legs stretched out wide, the smoking mortar bowl in his lap, drawing new eyebrows on with a stick of charcoal in one small hand mirror",
    "rest": {
     "pose": "squatting deep on his heels, the smoking mortar bowl balanced on his knee, one sesame flatbread in his hand",
@@ -3950,9 +3950,9 @@
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "standing with his feet apart, the smoking mortar bowl in his left arm, grinding black powder in it with a stone pestle",
-    "a": "the pestle pressed into the mortar bowl",
-    "b": "the pestle turned, a puff of black smoke"
+    "pose": "standing with his feet apart, the smoking mortar bowl in his left arm, rolling paper powder charges",
+    "a": "a pinch of black powder tipped from the mortar bowl onto one paper square",
+    "b": "the paper twisted shut into a charge"
    }
   },
   "_kit": [

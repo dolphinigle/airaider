@@ -1011,8 +1011,8 @@
    "windup": "feet set wide, mid-change into the shark-beast: grey sharkskin spreading up his arms, fins splitting from his forearms, rows of teeth showing, the coil of fishing line wound round his left wrist, his right hand drawn back",
    "attack": "fully changed into the shark-beast and no taller than in the wind-up, still in his breeches, a lunging bite to the right, the jaws gaping at full reach, the coil of fishing line round one wrist",
    "hurt": "knocked back onto his heels, both arms up before his face, the coil of fishing line round one wrist, an apologetic wince, the shark-tooth necklace snapped, one breeches leg ripped, the shell cord still tied",
-   "victory": "half-changed, standing with his feet apart, grey sharkskin fading from his forearms, ducking his head to the right with one hand rubbing the back of his neck, the coil of fishing line in the other, apologising",
-   "serious": "feet planted wide, head lowered, the eyes gone flat and black like a shark's, both fists clenched at his sides with the coil of fishing line wound round one, gill slits showing on his neck",
+   "victory": "half-changed, grey sharkskin fading from his forearms, standing with his feet apart, holding up one fish by its tail toward the right as a peace offering, the coil of fishing line on his wrist, a sheepish hopeful smile",
+   "serious": "feet planted apart, both hands clamped over his mouth as rows of shark teeth push past his lips, the eyes gone flat and black, gill slits showing on his neck, the coil of fishing line on one wrist",
    "leisure": "standing with his feet apart, threading small white shells onto a length pulled from the coil of fishing line to make one necklace as a gift, a shy smile",
    "rest": {
     "pose": "sitting on the ground hugging his knees, the coil of fishing line hung on one wrist, his chin on his knees, gazing out to the right",
@@ -3508,16 +3508,16 @@
   "poses": {
    "splash": "a heavy stride across the panel on bare feet, the forge hammer swung back in one fist, the glowing watered-steel blade held out in the tongs in the other, sparks trailing, a fierce focused stare at the viewer",
    "idle": "feet planted apart, the forge hammer held upright before his chest in his right fist, the tongs with the blade hanging at his left side, a stern stare to the right",
-   "windup": "feet apart, the forge hammer drawn back beside his ear, the tongs holding the blade before him",
-   "attack": "a long step to the right, the glowing watered-steel blade thrust out in the tongs like a sword with a hiss of heat at full reach, the forge hammer drawn back in his other fist",
+   "windup": "feet apart, the tongs raised upright before his chest with the glowing watered-steel blade pointing down, the forge hammer at his side",
+   "attack": "a long step to the right, the glowing blade in the tongs stabbed down into the ground at full reach, a hissing burst of steam and sparks inside the box, the forge hammer drawn back in his other fist",
    "hurt": "knocked back onto his heels, the forge hammer up before his chest and the tongs in his other fist, a grunt, the black vest ripped off one shoulder, the waist cloth torn, one trouser leg ripped",
-   "victory": "standing with his feet apart, the tongs holding the finished blade up at chest height, the forge hammer at his side, one single proud nod",
+   "victory": "standing with his feet apart, the tongs with the finished watered-steel blade tucked under one arm, the forge hammer in his other hand, one finger laid to his lips: the recipe stays secret, a sly proud grin",
    "serious": "feet planted wide, the forge hammer and the tongs crossed before his chest, the stern mouth set, a hard stare to the right",
    "leisure": "standing with his feet apart, the forge hammer and the tongs hooked in his waist cloth, folding one betel-leaf parcel and popping it into his mouth",
    "rest": {
-    "pose": "standing with his feet apart, the forge hammer and the tongs hooked in his waist cloth, pouring one small jug of water down onto his hair to cool off",
-    "a": "the water splashing down through his hair",
-    "b": "shaking the water off, a stern sigh"
+    "pose": "squatting on his bare heels, the forge hammer and the tongs across his knees, eating one folded flatbread",
+    "a": "tearing a piece off the flatbread",
+    "b": "chewing, a contented hum"
    },
    "work": {
     "trade": "Smithing",
@@ -3587,19 +3587,19 @@
    "windup": "crouched on the balls of his feet, the stolen apple drawn back beside his ear, the curved little knife in his other hand",
    "attack": "the stolen apple pitched hard to the right off his front foot, flying level to the right edge of the box, the curved little knife held back in his other hand, his body twisted after the throw",
    "hurt": "knocked back onto his heels, the apple clutched to his chest and the knife in his fist, a yelp, the wrap top ripped open on his chest, one trouser leg torn, the red sash still knotted",
-   "victory": "standing with his feet apart, taking one big crunchy bite of the stolen apple, the curved little knife in his other hand, cheeks bulging, eyes shining",
-   "serious": "a low crouch on the balls of his feet, the curved little knife held point-forward, the apple tucked in his sash, the grin gone, the eyes sharp to the right",
+   "victory": "a little bouncing hop with both feet off the ground, one fist pumped at chest height with the stolen apple in it, the curved little knife in his other hand, a bright cheeky laugh",
+   "serious": "feet planted, side-on, the curved little knife pointed straight out to the right at arm's length, his other hand flat behind his back, the apple tucked in his sash, the grin gone, bright eyes narrowed",
    "leisure": "standing with his feet apart, the knife and the apple tucked in his sash, counting coins out on his palm to pay the fruit stall back, a happy grin",
    "rest": {
-    "pose": "sitting sideways on the ground with his legs folded, the curved little knife tucked in his sash, nibbling the stolen apple down to its core",
-    "a": "a small nibble round the apple core",
-    "b": "the apple core held up by its stem, a satisfied grin"
+    "pose": "sitting cross-legged on the ground, the curved little knife and the stolen apple tucked in his sash, catching his breath after a run",
+    "a": "the head tipped back, panting",
+    "b": "wiping his brow with a forearm, a bright grin"
    },
    "work": {
     "trade": "Roguery",
-    "pose": "standing with his feet apart, slicing the stolen apple into a neat fan on the curved little knife and offering it out to the right to the salon with a little bow",
-    "a": "the knife slicing the apple held in his palm",
-    "b": "the apple slices fanned on the knife, offered out to the right with a little bow"
+    "pose": "standing with his feet apart, the curved little knife and the apple tucked in his sash, doing a coin trick for the salon",
+    "a": "one coin plucked from beside his own ear",
+    "b": "both hands opened, empty, a cheeky little bow"
    }
   },
   "_kit": [
@@ -3735,13 +3735,13 @@
    "shocked": "flustered: the soft eyes wide and worried, both huge hands held up gently, a nervous little smile, a sweat drop"
   },
   "poses": {
-   "splash": "boots set apart, holding up one pulled arrow in the arrow forceps at eye height, the roll of bandages tucked under his other arm, a gentle triumphant smile at the viewer",
-   "idle": "feet apart, the arrow forceps held at chest height in his right hand, the roll of bandages in his left, a gentle reassuring smile to the right",
-   "windup": "feet apart, the roll of bandages drawn back beside his ear like a ball, the arrow forceps in his other hand",
-   "attack": "the roll of bandages flung out to the right, unrolling in a long white streamer that snaps tight at full reach inside the box, the arrow forceps in his other hand",
+   "splash": "standing huge and square, boots set apart, arms folded across his broad chest with the arrow forceps in one fist and the roll of bandages tucked in the crook of the other arm, a gentle reassuring smile at the viewer",
+   "idle": "feet apart, huge and easy, the arrow forceps hanging from his right hand by his thigh, the roll of bandages tucked under his left arm, a gentle reassuring smile to the right",
+   "windup": "feet apart, his huge right palm drawn back open beside his shoulder, the roll of bandages and the arrow forceps tucked under his left arm",
+   "attack": "a huge open-palmed shove to the right off his front foot, a soft but heavy burst of force at full reach ending inside the box, the roll of bandages and the arrow forceps tucked under his other arm",
    "hurt": "knocked back onto his heels, the roll of bandages hugged to his chest and the forceps in his fist, a gentle wince, the brocade waistcoat popped open and the linen shirt ripped across his chest, one breeches leg torn",
    "victory": "standing with his feet apart, the arrow forceps and the roll of bandages tucked under one arm, holding out one steaming bowl of soup to the right with a kind smile",
-   "serious": "feet planted apart, the arrow forceps held up before his eyes and snapped open and shut once, the roll of bandages under his arm, a steady look to the right",
+   "serious": "feet planted wide, one huge hand laid flat over his heart, the arrow forceps held point-down in the other, the roll of bandages under his arm, the gentle smile gone, a steady look to the right",
    "leisure": "standing with his feet apart, the forceps in his waistcoat pocket and the roll of bandages under his arm, tending one small potted basil plant on his huge palm, smiling",
    "rest": {
     "pose": "lying curled up on his side, the roll of bandages under his head as a pillow, the arrow forceps in his waistcoat pocket, asleep",
@@ -3750,9 +3750,9 @@
    },
    "work": {
     "trade": "Doctor",
-    "pose": "standing with his feet apart, the arrow forceps in his waistcoat pocket, rolling one long washed linen bandage up neatly between his big hands into the roll of bandages",
-    "a": "the long bandage wound round the roll of bandages",
-    "b": "the roll of bandages turned over in his hands, the bandage wound tight"
+    "pose": "standing with his feet apart, the roll of bandages under his arm, cleaning the arrow forceps in one small basin of steaming water held on his big palm",
+    "a": "the arrow forceps dipped into the steaming basin",
+    "b": "the arrow forceps lifted out dripping over the basin, held up to the light"
    }
   },
   "_kit": [
@@ -3811,14 +3811,14 @@
    "shocked": "flustered: one sniff of the wrong vial, the eyes watering wide, the cheeks blushing pink, a little cough"
   },
   "poses": {
-   "splash": "weight on one hip with his feet apart, the cut-glass flask held to his nose, a ribbon of glowing pink scent curling from it across the panel, a slow teasing smile at the viewer",
-   "idle": "feet apart with one hip out, the cut-glass flask held at chest height in his right hand trailing a thin glowing scent, his left hand on a bottle at his belt, a teasing smile to the right",
+   "splash": "feet apart and half-turned, blowing a kiss off his palm so a heart-shaped puff of glowing pink scent drifts across the panel, the cut-glass flask held up in his other hand, a slow teasing smile at the viewer",
+   "idle": "feet crossed at the ankle, leaning back a little, the cut-glass flask hanging loosely by its neck from two fingers at his hip, his left hand smoothing his kimono collar, a teasing smile to the right",
    "windup": "feet apart, the cut-glass flask drawn back beside his cheek, its glowing scent swirling",
-   "attack": "the cut-glass flask flicked out to the right, a long glowing pink cloud of scent rolling out to the right edge of the box, little hearts bursting in it",
+   "attack": "a spin on one slipper, the cut-glass flask swept round at arm's length to the right, a spiralling ribbon of glowing pink scent flung out to the far end of the box, little hearts bursting in it",
    "hurt": "knocked back onto his heels, the flask clutched to his chest, a gasp, the silk kimono torn open across his chest and off one shoulder, two tiny bottles cracked on his belt, the obi still tied",
-   "victory": "standing with his feet apart, the cut-glass flask in one hand, dabbing one drop of scent behind his own ear, a slow smug smile",
-   "serious": "feet planted apart, the cut-glass flask held up before his face, its scent gone dark and swirling, the slow smile gone, the heavy-lidded eyes hard to the right",
-   "leisure": "standing with his feet apart, the cut-glass flask in one hand, testing his own love-scent on his wrist, sniffing it and shrugging, unaffected",
+   "victory": "standing with his feet apart, the cut-glass flask at his hip in one hand, a finger gun pointed to the right with a slow wink, a smug smile",
+   "serious": "feet planted apart, arms folded, the cut-glass flask held against one elbow with its scent gone dark and swirling, the slow smile gone, the heavy-lidded eyes hard to the right",
+   "leisure": "standing with one foot forward, strumming one small mandolin and singing, eyes half-closed, the cut-glass flask at his belt",
    "rest": {
     "pose": "sitting on the ground leaning back on both hands with his legs crossed at the knee, the cut-glass flask at his belt, eyes closed, basking in a soft cloud of his own scent",
     "a": "a deep, satisfied breath in",
@@ -3826,9 +3826,9 @@
    },
    "work": {
     "trade": "Alchemy",
-    "pose": "standing with his feet apart, dripping one drop of oil from a small vial into the cut-glass flask held up at eye level",
-    "a": "the small vial tipped over the cut-glass flask, one drop falling",
-    "b": "the cut-glass flask swirled, its colour blooming pink"
+    "pose": "standing with his feet apart, the cut-glass flask held up in his left hand, testing the scent on a thin paper strip",
+    "a": "the thin paper strip dipped into the cut-glass flask",
+    "b": "the paper strip wafted under his nose, a slow pleased smile"
    }
   },
   "_kit": [
