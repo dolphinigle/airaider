@@ -1,0 +1,1030 @@
+[
+ {
+  "id": "westerner-woman/melee",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "earnest hard worker",
+  "temperament": "Earnest worker",
+  "rags_cut": "fitted",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "European town-guard swordswoman thrall",
+  "before": "a swordswoman of a town guard who drilled at dawn every day and was proud of her rank",
+  "personality": "dutiful, earnest, keeps drilling even here",
+  "expression": "a focused, satisfied look, the chin up like on parade",
+  "look": "a European face: a high-bridged nose, deep-set earnest brown eyes, a firm square chin, chestnut hair in a tight practical braid, fair skin",
+  "body_note": "fair strong forearms and shoulders",
+  "rags": "a faded dun linen shirt and leggings wrapped snug to her figure with sacking strips, a quilted pad tied at one shoulder",
+  "restraints": "only a rough rawhide collar, stitched and tied with cord, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "keepsake": "a blue-and-white town-guard ribbon round her upper arm",
+  "job_piece": "a wooden practice sword",
+  "colors": [
+   [
+    "dun",
+    "#a08d6e"
+   ],
+   [
+    "sacking",
+    "#b5a27e"
+   ],
+   [
+    "guard blue",
+    "#2f569a"
+   ]
+  ],
+  "height_cm": 170
+ },
+ {
+  "id": "westerner-woman/ranged",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "klutz",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "covered",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "European marsh-fowler thrall",
+  "before": "a fowler who shot ducks in the reed marshes, missed most of them and laughed every time",
+  "personality": "clumsy, sunny, laughs at her own mistakes",
+  "expression": "a big, bright gap-toothed grin",
+  "look": "a European face: a small high-bridged nose, bright hazel eyes, a gap-toothed grin, a round chin, messy honey-brown hair in a lopsided bun, fair skin with freckles, a mature face",
+  "body_note": "fair freckled forearms",
+  "rags": "a long-sleeved oatmeal dress to the ankle, muddy at the hem and patched at the knees, a sacking belt",
+  "restraints": "only a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "keepsake": "a green duck feather tucked in her bun",
+  "job_piece": "a quiver of blunt practice arrows",
+  "colors": [
+   [
+    "oatmeal",
+    "#d4c8aa"
+   ],
+   [
+    "mud",
+    "#8c7a5e"
+   ],
+   [
+    "feather green",
+    "#3f8a5a"
+   ]
+  ],
+  "height_cm": 166
+ },
+ {
+  "id": "westerner-woman/magic",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "sourpuss",
+  "temperament": "Resentful",
+  "rags_cut": "covered",
+  "heritage": "european",
+  "moved_from": "Defiant",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none",
+  "name": "European tower-witch thrall",
+  "before": "a witch who lived alone in a crumbling tower and cursed the villagers who came for cures",
+  "personality": "sour, bitter, grudging",
+  "expression": "a seething, resentful scowl",
+  "look": "a European face: a sharp high-bridged nose, deep-set dark eyes, a sour downturned mouth, dark brows, black hair in a heavy fringe and a long straight fall, very fair skin",
+  "body_note": "very fair forearms and hands",
+  "rags": "a long-sleeved ash-grey wool dress to the ankle, frayed, a sacking shawl round her shoulders",
+  "restraints": "rawhide cuffs at the wrists tied together with a short cord",
+  "keepsake": "a garnet-red ring on one finger",
+  "job_piece": "a dim spell-lamp",
+  "colors": [
+   [
+    "ash grey",
+    "#8a8782"
+   ],
+   [
+    "sacking",
+    "#ab9873"
+   ],
+   [
+    "garnet",
+    "#8e1f33"
+   ]
+  ],
+  "height_cm": 168
+ },
+ {
+  "id": "westerner-woman/spirit",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "thick",
+  "furry": "none",
+  "archetype_family": "recluse",
+  "temperament": "Shy",
+  "rags_cut": "fitted",
+  "heritage": "roman",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Roman household-shrine keeper thrall",
+  "before": "the keeper of a great house's hearth shrine, who tended its lamp for twenty years and spoke to almost no one",
+  "personality": "withdrawn, quiet, avoids every eye",
+  "expression": "a shy, blushing glance away",
+  "look": "a Roman face: a long straight Greco-Roman nose, a strong angular jaw, lowered dark eyes under heavy brows, a small closed mouth, dark-brown hair under a plain draped shawl, fair skin, a grown woman in her thirties",
+  "body_note": "fair heavy arms and a thick, solid figure",
+  "rags": "a bone linen dress wrapped snug to her figure and tied with a sacking strip, a plain shawl over her head",
+  "restraints": "none",
+  "keepsake": "a saffron-yellow thread bracelet",
+  "job_piece": "a little clay shrine lamp",
+  "colors": [
+   [
+    "bone",
+    "#e0d7c3"
+   ],
+   [
+    "sacking",
+    "#a7946f"
+   ],
+   [
+    "saffron",
+    "#e0a22a"
+   ]
+  ],
+  "height_cm": 167
+ },
+ {
+  "id": "westerner-woman/nature",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "schemer",
+  "temperament": "Schemer",
+  "rags_cut": "open",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "European manor-gardener thrall",
+  "before": "the gardener of a manor who grew its roses and, in one quiet bed, its poisons",
+  "personality": "sly, patient, always planning",
+  "expression": "a sly, knowing smirk, the eyes sliding sideways",
+  "look": "a European face: a fine high-bridged nose, sly narrowed green eyes, a crooked smile, arched brows, dark-auburn hair in a loose low twist, fair skin",
+  "body_note": "fair bare shoulders and cleavage at the low neckline",
+  "rags": "a low-necked faded oatmeal dress with the sleeves pushed up, cleavage showing, a sacking belt, bare muddy feet",
+  "restraints": "a single iron cuff on one ankle, unchained",
+  "keepsake": "a violet silk flower pinned in her hair",
+  "job_piece": "a basket of seedlings",
+  "colors": [
+   [
+    "oatmeal",
+    "#d2c5a6"
+   ],
+   [
+    "sacking",
+    "#a99671"
+   ],
+   [
+    "violet",
+    "#7c4ea6"
+   ]
+  ],
+  "height_cm": 168
+ },
+ {
+  "id": "westerner-woman/athletics",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "obsessive",
+  "temperament": "Obsessive",
+  "rags_cut": "fitted",
+  "heritage": "roman",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Roman arena-acrobat thrall",
+  "before": "an arena acrobat who vaulted bulls at the games and fixed her heart on the one rider who beat her",
+  "personality": "sweet, intense, possessive",
+  "expression": "a sweet smile with intense, fixed eyes",
+  "look": "a Roman face: a straight Greco-Roman nose, wide fixed dark eyes, a sweet small smile, strong curved brows, long black curls tied high, fair skin",
+  "body_note": "fair strong arms, shoulders and curvy hips",
+  "rags": "a short undyed linen tunic wrapped snug to her figure and belted tight with sacking, wraps on her calves, bare feet",
+  "restraints": "a riveted iron band collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, and her wrists bound in front with rough rope",
+  "keepsake": "a small portrait medallion in blue enamel on a cord at her wrist",
+  "job_piece": "a heavy stone carried on one hip",
+  "colors": [
+   [
+    "undyed",
+    "#d8cdb3"
+   ],
+   [
+    "sacking",
+    "#b2a07b"
+   ],
+   [
+    "enamel blue",
+    "#2d5fae"
+   ]
+  ],
+  "height_cm": 170
+ },
+ {
+  "id": "westerner-woman/mining",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "delinquent",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "heritage": "european",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "European iron-pit brawler thrall",
+  "before": "an iron miner who started a fight in every pit she worked and finished most of them",
+  "personality": "rebellious, rude, never backs down",
+  "expression": "an angry, defiant glare",
+  "look": "a European face: a high-bridged nose, fierce grey eyes, a scowling mouth, short messy black hair shaved at one side, fair skin smudged with ore dust",
+  "body_note": "fair muscular arms and shoulders smudged with ore dust",
+  "rags": "a sleeveless dun shirt and close trousers wrapped snug with sacking strips, a frayed cloth band round her forehead",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "a mustard-yellow cloth band knotted round her wrist",
+  "job_piece": "a short miner's pick",
+  "colors": [
+   [
+    "dun",
+    "#9a876a"
+   ],
+   [
+    "sacking",
+    "#b09d78"
+   ],
+   [
+    "mustard",
+    "#c9a227"
+   ]
+  ],
+  "height_cm": 169
+ },
+ {
+  "id": "westerner-woman/cooking",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "airhead",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "bare",
+  "heritage": "roman",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Roman honey-cake seller thrall",
+  "before": "a street-stall cook who fried honey cakes in the busiest square of the city and forgot half her orders",
+  "personality": "dreamy, cheerful, easily distracted",
+  "expression": "a big, bright, faraway grin",
+  "look": "a Roman face: a straight Greco-Roman nose, big warm brown eyes, a dreamy wide smile, dark-brown curls loose to the shoulders, fair sun-kissed skin, a mature face",
+  "body_note": "fair sun-kissed bare midriff, arms and legs",
+  "rags": "a short sackcloth wrap top and a short oatmeal skirt, her midriff and legs bare, a stained cloth tucked at her hip, sandals",
+  "restraints": "iron manacles on both wrists, unchained",
+  "keepsake": "a honey-yellow glass bead on a thread at her ankle",
+  "job_piece": "a tray of honey cakes",
+  "colors": [
+   [
+    "sackcloth",
+    "#b4a17c"
+   ],
+   [
+    "oatmeal",
+    "#d3c7a8"
+   ],
+   [
+    "honey",
+    "#d99a2b"
+   ]
+  ],
+  "height_cm": 164
+ },
+ {
+  "id": "westerner-woman/crafting",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "sadist",
+  "temperament": "Menacing",
+  "rags_cut": "fitted",
+  "heritage": "roman",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Roman lock-maker thrall",
+  "before": "a lock-maker whose locks no thief could open, and who liked to watch them try",
+  "personality": "polite, patient, enjoys others' pain",
+  "expression": "a calm, chilling smile",
+  "look": "a Roman face: a straight Greco-Roman nose, cold heavy-lidded dark eyes, high arched brows, a red cruel smile, black hair in a sleek high coil, marble-fair skin",
+  "body_note": "marble-fair arms and a full figure in the snug wrap",
+  "rags": "a long faded grey linen dress wrapped snug to her figure, sleeves rolled, a sacking belt, metal filings on the skirt",
+  "restraints": "iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "a gold-wire ring",
+  "job_piece": "a carved wooden bowl",
+  "colors": [
+   [
+    "grey",
+    "#8f8c86"
+   ],
+   [
+    "sacking",
+    "#a8956f"
+   ],
+   [
+    "gold",
+    "#c6a040"
+   ]
+  ],
+  "height_cm": 171
+ },
+ {
+  "id": "westerner-woman/tailoring",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "strict disciplinarian",
+  "temperament": "Earnest worker",
+  "rags_cut": "open",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "European royal seamstress thrall",
+  "before": "a royal seamstress who sewed a queen's gowns and unpicked any seam not perfect",
+  "personality": "exacting, strict, proud of a perfect seam",
+  "expression": "a focused, satisfied look, the lips pursed",
+  "look": "a European face: a narrow high-bridged nose, sharp pale-grey eyes, a pursed precise mouth, honey-gold hair pinned in a tight bun with a needle through it, fair skin",
+  "body_note": "fair bare shoulders and cleavage at the low neckline",
+  "rags": "a low-necked faded bone linen dress, fitted by her own neat stitches, showing cleavage, a sacking belt with a pincushion",
+  "restraints": "only a thin hinged iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "keepsake": "a silver thimble on one finger",
+  "job_piece": "a bolt of linen under one arm",
+  "colors": [
+   [
+    "bone",
+    "#e1d8c5"
+   ],
+   [
+    "sacking",
+    "#ac9974"
+   ],
+   [
+    "silver",
+    "#bfc3c8"
+   ]
+  ],
+  "height_cm": 169
+ },
+ {
+  "id": "westerner-woman/survival",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "heritage": "european",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "European woodland trapper thrall",
+  "before": "a trapper who lived alone in the deep woods and came to market twice a year, singing all the way",
+  "personality": "energetic, sunny, loves being outdoors",
+  "expression": "a big, bright grin, the nose wrinkled with glee",
+  "look": "a European face: a strong high-bridged nose, sparkling green eyes, a wide grin, a dimpled chin, thick wavy chestnut hair in a high ponytail, fair skin with sun freckles",
+  "body_note": "fair freckled arms and strong legs",
+  "rags": "a dun wool shirt and short trousers wrapped snug with sacking strips, wrapped calves, hide boots",
+  "restraints": "none",
+  "keepsake": "an orange wool pompom on a cord at her belt",
+  "job_piece": "a sack of gathered herbs over one shoulder",
+  "colors": [
+   [
+    "dun",
+    "#a08c6a"
+   ],
+   [
+    "sacking",
+    "#b7a580"
+   ],
+   [
+    "orange",
+    "#d9732a"
+   ]
+  ],
+  "height_cm": 170
+ },
+ {
+  "id": "westerner-woman/artistry",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "open",
+  "heritage": "european",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "European tavern-harpist thrall",
+  "before": "a harpist who played in a riverside tavern every night and loved every regular there",
+  "personality": "sweet, warm, devoted",
+  "expression": "a warm, devoted smile",
+  "look": "a European face: a small high-bridged nose, soft green eyes, a gentle smile, dimpled cheeks, long honey-brown waves to the waist, rosy skin, a mature face",
+  "body_note": "fair rosy shoulders and cleavage at the low neckline",
+  "rags": "a low-necked oatmeal linen dress with short sleeves, frayed at the hem, a sacking sash",
+  "restraints": "none",
+  "keepsake": "a rose-pink ribbon tied in her hair",
+  "job_piece": "a small lap harp",
+  "colors": [
+   [
+    "oatmeal",
+    "#d6caab"
+   ],
+   [
+    "sacking",
+    "#a99670"
+   ],
+   [
+    "rose pink",
+    "#d4768c"
+   ]
+  ],
+  "height_cm": 166
+ },
+ {
+  "id": "westerner-woman/negotiation",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "open",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "European market-stall haggler thrall",
+  "before": "a market haggler who sold fish at the loudest stall on the quay and haggled for the fun of it",
+  "personality": "loud, sunny, haggles for fun",
+  "expression": "a big laughing grin",
+  "look": "a European face: a short high-bridged nose, bright blue eyes, a wide laughing mouth, round cheeks, a mass of auburn curls tied up in a kerchief, fair ruddy skin",
+  "body_note": "fair ruddy shoulders and cleavage",
+  "rags": "a low-necked sleeveless sackcloth bodice-dress showing cleavage, a short shawl knotted at the hip, bare feet",
+  "restraints": "only a broad riveted iron band collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "keepsake": "a cherry-red wooden bead earring",
+  "job_piece": "a basket of fish on one hip",
+  "colors": [
+   [
+    "sackcloth",
+    "#b29f79"
+   ],
+   [
+    "shawl grey",
+    "#8f8c87"
+   ],
+   [
+    "cherry red",
+    "#b81f35"
+   ]
+  ],
+  "height_cm": 167
+ },
+ {
+  "id": "westerner-woman/leadership",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "fitted",
+  "heritage": "roman",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Roman villa-steward thrall",
+  "before": "the steward of a great villa who ran forty servants and its accounts without raising her voice",
+  "personality": "calm, warm, big-sisterly, unbothered",
+  "expression": "a calm, amused half-smile",
+  "look": "a Roman face: a straight Greco-Roman nose, calm amused dark eyes, a full composed mouth, black hair in an elegant low knot, fair skin",
+  "body_note": "fair slender arms and a long waist",
+  "rags": "a faded bone linen dress wrapped snug to her slender figure, a sacking belt tied at the hip",
+  "restraints": "none",
+  "keepsake": "a lapis-blue hairpin",
+  "job_piece": "a ring of wooden tally tags",
+  "colors": [
+   [
+    "bone",
+    "#e2d8c4"
+   ],
+   [
+    "sacking",
+    "#ab9773"
+   ],
+   [
+    "lapis",
+    "#27468a"
+   ]
+  ],
+  "height_cm": 170
+ },
+ {
+  "id": "westerner-woman/intimidation",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "ojou-sama",
+  "temperament": "Captured noble",
+  "rags_cut": "covered",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "European tax-baroness thrall",
+  "before": "a baroness who squeezed her tenants dry and had the late payers put in her stocks",
+  "personality": "haughty, offended, never used to hardship",
+  "expression": "a haughty, offended look down her nose",
+  "look": "a European face: a sharp aquiline nose, cold violet-grey eyes, a haughty mouth, dark-chestnut ringlets falling loose from an elegant updo, very fair skin",
+  "body_note": "very fair forearms and hands",
+  "rags": "the remains of a long-sleeved silk gown faded to dun-grey, patched, its lace trim frayed, to the ankle",
+  "restraints": "only a rough rawhide cord collar, knotted, its front smooth and plain all the way round, hanging loose and low like a necklace on her collarbones with clear space at her throat",
+  "keepsake": "a ruby earring in one ear",
+  "job_piece": "a heavy laundry basket on one hip",
+  "colors": [
+   [
+    "dun-grey",
+    "#968e80"
+   ],
+   [
+    "lace",
+    "#ddd4c0"
+   ],
+   [
+    "ruby",
+    "#9b1b30"
+   ]
+  ],
+  "height_cm": 168
+ },
+ {
+  "id": "westerner-woman/lore",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "bare",
+  "heritage": "european",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "European love-letter scribe thrall",
+  "before": "a scribe who wrote love letters for hire and slipped her own lines into the best ones",
+  "personality": "teasing, playful, flirts in writing and out",
+  "expression": "a warm, knowing wink over a teasing smile",
+  "look": "a European face: a fine high-bridged nose, heavy-lidded teasing green eyes, a knowing smile, a beauty mark, long black hair loose over one shoulder, fair skin",
+  "body_note": "fair bare midriff, arms and long legs",
+  "rags": "a short oatmeal wrap top and a short frayed grey skirt, midriff and legs bare, ink stains on her fingers, bare feet",
+  "restraints": "only a thin rawhide cord collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "keepsake": "a crimson wax seal on a cord at her wrist",
+  "job_piece": "a quill and a sheaf of letters",
+  "colors": [
+   [
+    "oatmeal",
+    "#d4c7a8"
+   ],
+   [
+    "grey",
+    "#8e8b85"
+   ],
+   [
+    "crimson",
+    "#9e1c2e"
+   ]
+  ],
+  "height_cm": 172
+ },
+ {
+  "id": "westerner-woman/smithing",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "paper tiger",
+  "temperament": "Fearful",
+  "rags_cut": "open",
+  "heritage": "roman",
+  "moved_from": "Defiant",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Roman bronze-armourer thrall",
+  "before": "an armourer who boasted she forged the best breastplates in the city, until the raiders came for her",
+  "personality": "boastful once, now easily frightened",
+  "expression": "wide, frightened eyes",
+  "look": "a Roman face: a long straight Greco-Roman nose, a hard angular jaw, wide frightened dark eyes under strong brows, a tight mouth, short black curls tied back with cloth, fair skin, a grown woman's face",
+  "body_note": "fair strong arms and the top of her cleavage",
+  "rags": "a low-necked sleeveless scorched sackcloth tunic showing cleavage, belted with a strip of hide, short dun trousers",
+  "restraints": "only a hinged iron collar with a small iron ring at its front, hanging loose and low on her collarbones with clear space at her throat",
+  "keepsake": "a turquoise bead on a cord at her wrist",
+  "job_piece": "a pair of smith's tongs",
+  "colors": [
+   [
+    "sackcloth",
+    "#ae9b77"
+   ],
+   [
+    "dun",
+    "#978569"
+   ],
+   [
+    "turquoise",
+    "#2f9c96"
+   ]
+  ],
+  "height_cm": 173
+ },
+ {
+  "id": "westerner-woman/roguery",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "trickster",
+  "temperament": "Schemer",
+  "rags_cut": "fitted",
+  "heritage": "european",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "European fortune-telling con-woman thrall",
+  "before": "a con-woman who read false fortunes at fairs and picked the pockets of the believers",
+  "personality": "sly, slippery, always has a trick",
+  "expression": "a sly, knowing smirk, one brow cocked",
+  "look": "a European face: a narrow high-bridged nose, sly narrowed hazel eyes, a sharp smirk, a pointed chin, a short sleek chestnut bob, fair skin",
+  "body_note": "fair slender arms and waist",
+  "rags": "a faded grey linen shirt and close trousers wrapped snug with sacking strips, a sacking sash with a hidden pocket",
+  "restraints": "a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a gold hoop earring",
+  "job_piece": "a deck of worn cards",
+  "colors": [
+   [
+    "grey",
+    "#8c8984"
+   ],
+   [
+    "sacking",
+    "#b09c77"
+   ],
+   [
+    "gold",
+    "#c49b3a"
+   ]
+  ],
+  "height_cm": 166
+ },
+ {
+  "id": "westerner-woman/animal-handling",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "covered",
+  "heritage": "european",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "European cavalry-stable trainer thrall",
+  "before": "a horse-breaker who gentled wild colts for the cavalry without ever saying a word to them",
+  "personality": "cool, quiet, reserved",
+  "expression": "a cool, blank, unreadable face",
+  "look": "a European face: a strong high-bridged nose, cool level grey eyes, a straight unsmiling mouth, long straight walnut-brown hair in a low tail, fair skin",
+  "body_note": "fair strong forearms",
+  "rags": "a long-sleeved dun wool shirt and a long split skirt for riding, patched at the knees, hide boots",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "a brass horse-brass on a cord at her belt",
+  "job_piece": "a hay bundle under one arm",
+  "colors": [
+   [
+    "dun",
+    "#9e8a6b"
+   ],
+   [
+    "grey",
+    "#8b8883"
+   ],
+   [
+    "brass",
+    "#b38f3c"
+   ]
+  ],
+  "height_cm": 171
+ },
+ {
+  "id": "westerner-woman/doctor",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "femme fatale",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "heritage": "roman",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Roman bath-house physician thrall",
+  "before": "a physician of the great baths who treated senators and learned all their secrets",
+  "personality": "seductive, warm, knows everyone's secrets",
+  "expression": "a warm, knowing wink, the kohl-lined eyes half closed",
+  "look": "a Roman face: a straight Greco-Roman nose, heavy-lidded dark eyes lined with kohl, full red lips, arched brows, long black curls piled up, fair skin",
+  "body_note": "fair slender arms and hands",
+  "rags": "a long-sleeved bone linen dress to the ankle, slit to the knee at one side, a sacking belt",
+  "restraints": "none",
+  "keepsake": "a rose-coloured glass perfume vial on a cord",
+  "job_piece": "a basket of rolled bandages",
+  "colors": [
+   [
+    "bone",
+    "#e0d6c1"
+   ],
+   [
+    "sacking",
+    "#a6936e"
+   ],
+   [
+    "rose glass",
+    "#c75a7a"
+   ]
+  ],
+  "height_cm": 169
+ },
+ {
+  "id": "westerner-woman/alchemy",
+  "race": "westerner",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   161,
+   175
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "idol / diva",
+  "temperament": "Dramatic",
+  "rags_cut": "covered",
+  "heritage": "european",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "European love-potion seller thrall",
+  "before": "a potion seller who was the toast of the city fairs, with a song for every bottle",
+  "personality": "theatrical, vain, adores attention",
+  "expression": "a wide, theatrical smile",
+  "look": "a European face: a fine high-bridged nose, wide deep-set violet eyes, a dramatic mouth, long rich mahogany-brown hair in big waves, fair skin",
+  "body_note": "fair slender forearms",
+  "rags": "a long-sleeved faded grey wool dress to the ankle, a sacking sash knotted at the waist",
+  "restraints": "a rough rawhide collar stitched with cord, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat, iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "a pink glass potion vial on a cord at her wrist",
+  "job_piece": "a small glass flask of oil",
+  "colors": [
+   [
+    "grey",
+    "#8d8a85"
+   ],
+   [
+    "sacking",
+    "#ad9a75"
+   ],
+   [
+    "potion pink",
+    "#d1659a"
+   ]
+  ],
+  "height_cm": 167
+ }
+]

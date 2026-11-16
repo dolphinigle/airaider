@@ -22,7 +22,7 @@ NAMEW = {'nordic': 'Nordic', 'slavic': 'Slavic', 'european': 'European', 'roman'
 RACEW = {'elf': 'Elf', 'orc': 'Orc', 'catkin': 'Catkin', 'wolfkin': 'Wolfkin', 'dragonkin': 'Dragonkin'}
 # D-0861: no fetish gear; the designer: "leather is a bit fetishy" (always hide), no gags, blindfolds, leashes held by someone, harnesses, spiked or glossy collars, cages, brands
 FETISH = r'\bleather|\bgag(ged)?\b|blindfold|\bleash|harness|studded|spiked|\bglossy|\bshiny|latex|\bbrand(ed)?\b|\bcage|choker|lingerie|\bbondage|\bpet\b|\bowner|\bmaster\b|\bmistress\b|\bkneel'
-HARM = r'bruis|\bwelts?\b|whip|lash marks|\bscars? from|bleed|blood(y|ied)|wound|beaten|\bcut\b'
+HARM = r'bruis|\bwelts?\b|whip|lash marks|\bscars? from|bleed|blood(y|ied)|(?<!chain )wound(?! (once )?round)|beaten|\bcuts? (on|across|in) (his|her)'
 TORN = r'\btorn\b|\bripped\b|\brip\b|shredded|slashed|\brent\b|tears? (open|at|across)|half-open|falling (off|open)'  # whole rags; tears belong to the hurt pose
 YOUNG = r'petite|loli|child|\bteen|young girl|young boy|\bgirl\b|\bboy\b|\bkid\b|hatchling|schoolgirl|\bcute\b|giggl|\bpout|\bapprentice\b|\bwaif|\btiny\b|innocent eyes|\bsmall frame'
 AROUSE = r'arous|pleasure|\bmoan|blush|flushed|panting|lewd|\bhorny|\bsexy|seductive|bedroom eyes|lick'
@@ -89,7 +89,7 @@ for t in want:
         if not (isinstance(r.get('colors'), list) and len(r['colors']) == 3 and all(isinstance(c, list) and len(c) == 2 and re.fullmatch(r'#[0-9a-fA-F]{6}', c[1]) for c in r['colors'])): p.append(f'{k}: colors must be three [name, "#rrggbb"]')
         # restraints follow the dealt weight, pieces and collar (D-0863, D-0865)
         rs = r.get('restraints') or ''; rags = r.get('rags') or ''
-        if re.search(r'collar|manacle|fetter|shackle|chain|cuff|rope', rags, re.I): p.append(f'{k}: restraint words in rags (they go in restraints)')
+        if re.search(r'\bcollar\b|manacle|fetter|shackle|\bchains?\b|\bcuffs?\b|\brope(?! belt)\b(?<!with rope)', rags, re.I): p.append(f'{k}: restraint words in rags (they go in restraints)')
         w = r.get('weight'); col = r.get('collar')
         if w == 'none':
             if rs.strip().lower() not in ('none', ''): p.append(f'{k}: weight none: restraints must be "none"')

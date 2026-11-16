@@ -1,0 +1,1021 @@
+[
+ {
+  "id": "easterner-woman/melee",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "airhead",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "heritage": "korean",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Korean village stick-fighter thrall",
+  "before": "the stick-fighting champion of her village's harvest games, who forgot her own bouts' scores",
+  "personality": "dreamy, cheerful, forgets where she is",
+  "expression": "a big, bright, dreamy grin",
+  "look": "a Korean face: bright round double-lidded eyes, straight brows, a small nose, a wide dreamy smile, a slim jaw, black hair in a messy high ponytail, fair skin, a grown woman's face",
+  "body_note": "clear fair slender arms and waist",
+  "rags": "a faded oatmeal cotton top and trousers wrapped snug to her figure with grey cloth strips, straw sandals",
+  "restraints": "none",
+  "keepsake": "a sky-blue silk flower pinned in her hair",
+  "job_piece": "a wooden practice sword",
+  "colors": [
+   [
+    "oatmeal",
+    "#d4c8aa"
+   ],
+   [
+    "grey",
+    "#8f8c87"
+   ],
+   [
+    "sky blue",
+    "#6aa6d6"
+   ]
+  ],
+  "height_cm": 165
+ },
+ {
+  "id": "easterner-woman/ranged",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "heritage": "chinese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Chinese archery-booth hostess thrall",
+  "before": "the hostess of an archery booth who out-shot her customers and teased them into another round",
+  "personality": "teasing, playful, loves to tempt",
+  "expression": "a warm, knowing wink over a teasing smile",
+  "look": "a Chinese face: long heavy-lidded phoenix eyes, arched willow brows, a small nose, a teasing red mouth, long black hair in a loose side braid, fair skin",
+  "body_note": "fair slender arms",
+  "rags": "a long-sleeved faded grey cotton dress to the ankle with a high side slit, a sacking sash",
+  "restraints": "none",
+  "keepsake": "a red-and-gold tassel earring",
+  "job_piece": "a quiver of blunt practice arrows",
+  "colors": [
+   [
+    "grey",
+    "#8c8a85"
+   ],
+   [
+    "sacking",
+    "#ab9873"
+   ],
+   [
+    "tassel red-gold",
+    "#c8452a"
+   ]
+  ],
+  "height_cm": 166
+ },
+ {
+  "id": "easterner-woman/magic",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "dandere",
+  "temperament": "Shy",
+  "rags_cut": "open",
+  "heritage": "japanese",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  },
+  "name": "Japanese firefly-light mage thrall",
+  "before": "a quiet mage who called up fireflies of light for a lord's night gardens and spoke to no guest",
+  "personality": "quiet, shy, speaks only when spoken to",
+  "expression": "a shy, blushing glance away, the lips pressed together",
+  "look": "a Japanese face: a long oval face with sharp cheekbones, lowered narrow single-lidded eyes, thin straight brows, a small straight nose, a pressed mouth, straight black hair to the waist with a blunt fringe, fair skin, a grown woman in her thirties",
+  "body_note": "fair bare shoulders and cleavage at the open neckline",
+  "rags": "a faded bone cotton wrap dress, loose and low at the neckline showing cleavage, tied with a sacking sash, bare feet",
+  "restraints": "a broad flat iron collar, its front smooth and plain all the way round, a short length of chain hanging from one side, hanging loose and low on her collarbones with clear space at her throat, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a pale-green glass bead hairpin",
+  "job_piece": "a dim spell-lamp",
+  "colors": [
+   [
+    "bone",
+    "#e1d8c4"
+   ],
+   [
+    "sacking",
+    "#aa9772"
+   ],
+   [
+    "pale green",
+    "#8ac49a"
+   ]
+  ],
+  "height_cm": 166
+ },
+ {
+  "id": "easterner-woman/spirit",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "covered",
+  "heritage": "korean",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Korean lantern-festival keeper thrall",
+  "before": "the keeper of a village's lantern festival, who hung a thousand spirit lanterns every spring",
+  "personality": "bubbly, energetic, cheers everyone up",
+  "expression": "a big, bright grin, the eyes crinkled",
+  "look": "a Korean face: bright single-lidded eyes, soft straight brows, a small rounded nose, a sunny wide smile, a slim jaw, black hair in a long braid looped up, fair skin, a mature face",
+  "body_note": "clear fair forearms and a full figure",
+  "rags": "a long-sleeved faded oatmeal hemp dress to the ankle, a sacking sash",
+  "restraints": "only a pair of rough rawhide cuffs on her wrists, tied with cord, unchained",
+  "keepsake": "a magenta silk tassel at her wrist",
+  "job_piece": "a carved spirit charm",
+  "colors": [
+   [
+    "oatmeal",
+    "#d5c9ab"
+   ],
+   [
+    "hemp",
+    "#c4b591"
+   ],
+   [
+    "magenta",
+    "#c2307a"
+   ]
+  ],
+  "height_cm": 164
+ },
+ {
+  "id": "easterner-woman/nature",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "open",
+  "heritage": "korean",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  },
+  "name": "Korean ginseng-grower thrall",
+  "before": "a ginseng grower who tended a hidden mountain field for twelve years and told no one where it was",
+  "personality": "cool, quiet, distant",
+  "expression": "a cool, blank, unreadable face, the eyes far away",
+  "look": "a Korean face: cool long single-lidded eyes, straight dark brows, a high small nose, a still mouth, a sharp V-shaped jaw, straight black hair in a chin-length bob, pale fair skin",
+  "body_note": "pale fair bare shoulders and collarbones above the open neckline",
+  "rags": "a sleeveless faded grey hemp top with a low open neckline, a long loose wrap skirt, bare feet",
+  "restraints": "a thin hammered iron collar, its front smooth and plain all the way round, a short length of chain hanging from one side, hanging loose and low on her collarbones with clear space at her throat, and rawhide cuffs at the wrists tied together with a short cord",
+  "keepsake": "a turquoise seed bead on a cord",
+  "job_piece": "a basket of ginseng roots",
+  "colors": [
+   [
+    "grey",
+    "#8a8883"
+   ],
+   [
+    "hemp",
+    "#c2b38f"
+   ],
+   [
+    "turquoise",
+    "#2f9c96"
+   ]
+  ],
+  "height_cm": 167
+ },
+ {
+  "id": "easterner-woman/athletics",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "bully",
+  "temperament": "Resentful",
+  "rags_cut": "covered",
+  "heritage": "korean",
+  "moved_from": "Cheerful survivor",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none",
+  "name": "Korean ssireum wrestler thrall",
+  "before": "a village wrestler who bullied her way to the harvest-games title and threw everyone who laughed",
+  "personality": "bullying, sullen, resents everyone",
+  "expression": "a seething, resentful scowl",
+  "look": "a Korean face: sharp narrow single-lidded eyes, heavy straight brows, a short straight nose, a sullen mouth, a strong jaw, black hair cropped short and choppy, light tan skin",
+  "body_note": "light tan wiry arms and shoulders",
+  "rags": "a long-sleeved dun hemp jacket tied closed and loose trousers wrapped at the shins, a sacking sash",
+  "restraints": "rawhide cuffs at the wrists tied together with a short cord",
+  "keepsake": "a scrap of faded blue sash tied round her wrist",
+  "job_piece": "a heavy log on one shoulder",
+  "colors": [
+   [
+    "dun",
+    "#9f8c6c"
+   ],
+   [
+    "sacking",
+    "#b2a07b"
+   ],
+   [
+    "sash blue",
+    "#3a5f9a"
+   ]
+  ],
+  "height_cm": 168
+ },
+ {
+  "id": "easterner-woman/mining",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "lazy / laid-back",
+  "temperament": "Unruffled",
+  "rags_cut": "fitted",
+  "heritage": "chinese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Chinese coal-pit hauler thrall",
+  "before": "a coal hauler who dragged baskets up the pit ladders, slowly, and never once hurried",
+  "personality": "lazy, easygoing, unbothered",
+  "expression": "a calm, amused half-smile, the eyes heavy and lazy",
+  "look": "a Chinese face: lazy half-lidded phoenix eyes, soft arched brows, a small upturned nose, a full amused mouth, black hair bound up in a grey cloth, light tan skin smudged with coal",
+  "body_note": "light tan arms and a curvy waist smudged with coal",
+  "rags": "a dun cotton top and trousers wrapped snug to her figure with cloth strips, coal-dusted",
+  "restraints": "none",
+  "keepsake": "a cinnabar-red bead on a cord",
+  "job_piece": "a basket of coal on one hip",
+  "colors": [
+   [
+    "dun",
+    "#9b886a"
+   ],
+   [
+    "cloth grey",
+    "#8a8883"
+   ],
+   [
+    "cinnabar",
+    "#c3392a"
+   ]
+  ],
+  "height_cm": 164
+ },
+ {
+  "id": "easterner-woman/cooking",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "recluse",
+  "temperament": "Shy",
+  "rags_cut": "bare",
+  "heritage": "chinese",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Chinese dumpling-maker thrall",
+  "before": "a dumpling maker who folded a thousand dumplings a day in a back kitchen and served none of them herself",
+  "personality": "shy, quiet, hides in her work",
+  "expression": "a shy, blushing glance down at her hands",
+  "look": "a Chinese face: a long angular face with high cheekbones, lowered narrow eyes, thin willow brows, a straight nose, a small serious mouth, black hair in a plain low bun, fair skin, a woman in her thirties",
+  "body_note": "fair bare midriff, arms and legs",
+  "rags": "a short undyed cotton wrap top and short oatmeal trousers, her midriff and legs bare, flour on her hands, bare feet",
+  "restraints": "only a thin iron band collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "keepsake": "a jade bangle on one wrist",
+  "job_piece": "a bamboo steamer of dumplings",
+  "colors": [
+   [
+    "undyed",
+    "#dad0b7"
+   ],
+   [
+    "oatmeal",
+    "#cdc0a1"
+   ],
+   [
+    "jade",
+    "#3f9a74"
+   ]
+  ],
+  "height_cm": 165
+ },
+ {
+  "id": "easterner-woman/crafting",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "open",
+  "heritage": "korean",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Korean lacquer-box maker thrall",
+  "before": "a lacquer-box maker whose boxes took a year each and whose customers waited without complaint",
+  "personality": "calm, warm, big-sisterly",
+  "expression": "a calm, amused half-smile, big-sisterly",
+  "look": "a Korean face: elegant long double-lidded eyes, soft straight brows, a small high nose, a knowing smile, a slim jaw, black hair in a loose low bun with a wooden pin, fair skin",
+  "body_note": "clear fair shoulders and cleavage at the open neckline",
+  "rags": "a faded bone hemp top with a low open neckline showing cleavage, a long loose grey skirt, bare feet",
+  "restraints": "only a pair of rough rawhide cuffs on her wrists, tied with cord, unchained",
+  "keepsake": "an oxblood-red lacquered hairpin",
+  "job_piece": "a small lacquered wooden box",
+  "colors": [
+   [
+    "bone",
+    "#e2d8c5"
+   ],
+   [
+    "grey",
+    "#8d8a84"
+   ],
+   [
+    "oxblood",
+    "#7c2028"
+   ]
+  ],
+  "height_cm": 166
+ },
+ {
+  "id": "easterner-woman/tailoring",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "mysterious",
+  "temperament": "Cold",
+  "rags_cut": "bare",
+  "heritage": "chinese",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Chinese brocade-weaver thrall",
+  "before": "a brocade weaver of a silk house whose patterns no one else could copy, or read",
+  "personality": "mysterious, distant, unreadable",
+  "expression": "a cool, blank, unreadable face, the eyes half lidded",
+  "look": "a Chinese face: long half-lidded almond eyes, thin arched brows, a delicate nose, an unreadable closed mouth, very long straight black hair loose to the hips, pale skin",
+  "body_note": "pale bare midriff, arms and long legs",
+  "rags": "a short faded grey cotton wrap top and a short undyed wrap skirt, her midriff and legs bare, bare feet",
+  "restraints": "only a rawhide cord collar, knotted and worn tan, its front smooth and plain all the way round, hanging loose and low like a necklace on her collarbones with clear space at her throat",
+  "keepsake": "a gold-thread embroidered pouch at her hip",
+  "job_piece": "a weaver's shuttle",
+  "colors": [
+   [
+    "grey",
+    "#8e8b86"
+   ],
+   [
+    "undyed",
+    "#d9cfb6"
+   ],
+   [
+    "gold thread",
+    "#c9a03e"
+   ]
+  ],
+  "height_cm": 169
+ },
+ {
+  "id": "easterner-woman/survival",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "klutz",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "heritage": "japanese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Japanese bamboo-cutter thrall",
+  "before": "a bamboo cutter from the mountain groves who fell down every slope and got up laughing",
+  "personality": "clumsy, cheerful, always tripping",
+  "expression": "a big laughing grin, the eyes squeezed shut",
+  "look": "a Japanese face: wide double-lidded brown eyes, soft brows, a small nose, a lopsided grin, a smudge on her cheek, short messy dark-brown hair with a leaf caught in it, light tan skin, a grown woman's face",
+  "body_note": "light tan slender arms and legs",
+  "rags": "a dun hemp top and short trousers wrapped snug with cloth strips, wrapped shins, straw sandals",
+  "restraints": "none",
+  "keepsake": "a sunflower-yellow hair tie",
+  "job_piece": "a bundle of bamboo canes under one arm",
+  "colors": [
+   [
+    "dun",
+    "#a08d6d"
+   ],
+   [
+    "hemp",
+    "#c6b793"
+   ],
+   [
+    "sunflower",
+    "#e2b52a"
+   ]
+  ],
+  "height_cm": 162
+ },
+ {
+  "id": "easterner-woman/artistry",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "holy saint",
+  "temperament": "Serene",
+  "rags_cut": "covered",
+  "heritage": "japanese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Japanese koto-player thrall",
+  "before": "a koto player who played for a lord's tea gatherings and found peace in every note",
+  "personality": "gentle, calm, kind",
+  "expression": "a calm, peaceful half-smile",
+  "look": "a Japanese face: gentle long double-lidded eyes, soft arched brows, a small straight nose, a calm full mouth, sleek black hair in a low tail to the waist, fair skin",
+  "body_note": "fair forearms and a full figure",
+  "rags": "a long-sleeved faded oatmeal cotton dress to the ankle, a sacking sash, straw sandals",
+  "restraints": "none",
+  "keepsake": "a plum-red silk koto pick on a cord",
+  "job_piece": "a small hand drum",
+  "colors": [
+   [
+    "oatmeal",
+    "#d2c6a7"
+   ],
+   [
+    "sacking",
+    "#a9966f"
+   ],
+   [
+    "plum",
+    "#8a2a4e"
+   ]
+  ],
+  "height_cm": 166
+ },
+ {
+  "id": "easterner-woman/negotiation",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "idol / diva",
+  "temperament": "Dramatic",
+  "rags_cut": "covered",
+  "heritage": "chinese",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Chinese tea-house hostess thrall",
+  "before": "the hostess of a famous tea house, who set its prices and its gossip and sang for the best guests",
+  "personality": "theatrical, vain, adores an audience",
+  "expression": "a wide, theatrical smile, the red lips parted",
+  "look": "a Chinese face: bright upswept phoenix eyes, arched brows, a small nose, a dramatic red mouth, black hair in two looped buns with stray strands, fair skin",
+  "body_note": "fair forearms and a full figure",
+  "rags": "a long-sleeved faded grey cotton dress to the ankle with a high neckline, a sacking sash",
+  "restraints": "only a rough rawhide collar, stitched and tied with cord, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "keepsake": "a peony-pink silk fan tucked in her sash",
+  "job_piece": "a teapot and cup on a tray",
+  "colors": [
+   [
+    "grey",
+    "#8d8a85"
+   ],
+   [
+    "sacking",
+    "#ae9b76"
+   ],
+   [
+    "peony pink",
+    "#de7a9c"
+   ]
+  ],
+  "height_cm": 167
+ },
+ {
+  "id": "easterner-woman/leadership",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "delinquent",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "heritage": "korean",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "broken",
+   "front": "plain"
+  },
+  "name": "Korean rebel-band leader thrall",
+  "before": "the leader of a rebel band in the hills, who raided tax convoys until her own men sold her",
+  "personality": "rebellious, hot-tempered, never gives in",
+  "expression": "a furious snarl, the teeth gritted",
+  "look": "a Korean face: fierce single-lidded eyes, heavy angled brows, a short nose, a snarling mouth, a square jaw, black hair in a ragged short crop, light tan skin",
+  "body_note": "clear fair strong arms and shoulders",
+  "rags": "a sleeveless dun hemp top and trousers wrapped snug with grey cloth strips, wrapped forearms",
+  "restraints": "a hinged iron collar, its front smooth and plain all the way round, a snapped length of chain hanging from one side, hanging loose and low on her collarbones with clear space at her throat, iron manacles on both wrists with the chain between them snapped, a short broken length trailing from each, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "a red cloth armband from her old band",
+  "job_piece": "a work-gang tally board",
+  "colors": [
+   [
+    "dun",
+    "#9d8a6b"
+   ],
+   [
+    "grey",
+    "#8b8883"
+   ],
+   [
+    "band red",
+    "#b5232d"
+   ]
+  ],
+  "height_cm": 167
+ },
+ {
+  "id": "easterner-woman/intimidation",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "chuunibyou",
+  "temperament": "Dramatic",
+  "rags_cut": "open",
+  "heritage": "chinese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Chinese self-crowned bandit-queen thrall",
+  "before": "a bandit who called herself the Queen of the Nine Roads and scared toll from carters with a speech",
+  "personality": "grandiose, theatrical, calls herself a legend",
+  "expression": "a wide, theatrical smile, the chin thrown up",
+  "look": "a Chinese face: bold upswept almond eyes, dramatic winged brows, a proud nose, a grandiose smile, black hair in two long braids tied with white cord, light tan skin",
+  "body_note": "light tan shoulders and cleavage at the open neckline",
+  "rags": "a sleeveless grey cotton top with a low open neckline, loose trousers tied at the ankle, a sacking sash",
+  "restraints": "none",
+  "keepsake": "a purple silk headband",
+  "job_piece": "a heavy water pail",
+  "colors": [
+   [
+    "grey",
+    "#8a8782"
+   ],
+   [
+    "sacking",
+    "#b09d78"
+   ],
+   [
+    "purple",
+    "#6a3a96"
+   ]
+  ],
+  "height_cm": 168
+ },
+ {
+  "id": "easterner-woman/lore",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "earnest hard worker",
+  "temperament": "Earnest worker",
+  "rags_cut": "fitted",
+  "heritage": "chinese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Chinese examination-hall clerk thrall",
+  "before": "a clerk of the examination halls who copied every candidate's paper without one blot",
+  "personality": "diligent, earnest, proud of neat work",
+  "expression": "a focused, satisfied look",
+  "look": "a Chinese face: focused narrow phoenix eyes, straight brows, a small straight nose, a determined mouth, black hair in a neat bun with a brush through it, fair skin",
+  "body_note": "fair strong forearms",
+  "rags": "a faded bone cotton top and trousers wrapped snug with grey cloth strips, ink stains on the sleeves",
+  "restraints": "none",
+  "keepsake": "a cobalt-blue ink-seal on a cord",
+  "job_piece": "a stack of bound books",
+  "colors": [
+   [
+    "bone",
+    "#e1d7c2"
+   ],
+   [
+    "grey",
+    "#8c8984"
+   ],
+   [
+    "cobalt",
+    "#2c4fa8"
+   ]
+  ],
+  "height_cm": 164
+ },
+ {
+  "id": "easterner-woman/smithing",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "open",
+  "heritage": "korean",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Korean ironware smith thrall",
+  "before": "a village smith who forged pots and ploughshares and sang louder than her hammer",
+  "personality": "sunny, loud, loves the forge",
+  "expression": "a big, bright grin under the soot",
+  "look": "a Korean face: bright single-lidded eyes, strong straight brows, a small nose, a wide sunny grin, a slim jaw, short black hair with sweat-damp bangs, light tan skin with soot on one cheek",
+  "body_note": "light tan strong arms and shoulders",
+  "rags": "a sleeveless scorched sackcloth top with a low open neckline, short dun trousers, bare feet",
+  "restraints": "none",
+  "keepsake": "a little copper bell on a cord at her wrist",
+  "job_piece": "a pair of smith's tongs",
+  "colors": [
+   [
+    "sackcloth",
+    "#b4a17b"
+   ],
+   [
+    "dun",
+    "#968467"
+   ],
+   [
+    "copper",
+    "#b56a36"
+   ]
+  ],
+  "height_cm": 166
+ },
+ {
+  "id": "easterner-woman/roguery",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "trickster",
+  "temperament": "Schemer",
+  "rags_cut": "fitted",
+  "heritage": "japanese",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Japanese gambling-den dealer thrall",
+  "before": "a dice dealer in a riverside gambling den who never lost a throw she did not mean to",
+  "personality": "sly, scheming, always gambling",
+  "expression": "a sly, knowing smirk",
+  "look": "a Japanese face: sly narrow single-lidded eyes, sharp brows, a small straight nose, a crooked smirk, black hair in a sharp bob with one long side lock, fair skin",
+  "body_note": "fair arms and a curvy waist",
+  "rags": "a faded grey cotton top and trousers wrapped snug to her figure with cloth strips",
+  "restraints": "only a pair of rough rawhide cuffs on her wrists, tied with cord, unchained",
+  "keepsake": "a yellow-painted bone die on a cord",
+  "job_piece": "a tea tray",
+  "colors": [
+   [
+    "grey",
+    "#8f8c86"
+   ],
+   [
+    "undyed",
+    "#d3c8ad"
+   ],
+   [
+    "die yellow",
+    "#d9b23a"
+   ]
+  ],
+  "height_cm": 164
+ },
+ {
+  "id": "easterner-woman/animal-handling",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "tsundere",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "heritage": "japanese",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Japanese pack-horse driver thrall",
+  "before": "a pack-horse driver on the mountain post road, who swore at her horses and would have died for them",
+  "personality": "prickly, proud, will not admit she cares",
+  "expression": "an angry, defiant glare",
+  "look": "a Japanese face: narrow angry single-lidded eyes, heavy straight brows, a short straight nose, a stubborn scowl, a firm jaw, long black hair in a thick braid, light tan skin",
+  "body_note": "light tan strong arms and legs",
+  "rags": "a dun hemp top and short trousers wrapped snug with cloth strips, wrapped shins, straw sandals",
+  "restraints": "a hinged iron collar with an iron ring at its front, hanging loose and low on her collarbones with clear space at her throat, a heavy iron chain round her waist, looped once like a belt, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "an indigo cloth band in her braid",
+  "job_piece": "a bundle of hay under one arm",
+  "colors": [
+   [
+    "dun",
+    "#9e8b6c"
+   ],
+   [
+    "hemp",
+    "#c4b592"
+   ],
+   [
+    "indigo",
+    "#2e3c78"
+   ]
+  ],
+  "height_cm": 165
+ },
+ {
+  "id": "easterner-woman/doctor",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "bare",
+  "heritage": "japanese",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Japanese herb-salve nurse thrall",
+  "before": "a village nurse who made herb salves and sat with the sick through every night of a fever",
+  "personality": "sweet, warm, devoted to her patients",
+  "expression": "a warm, devoted smile",
+  "look": "a Japanese face: warm round double-lidded eyes, soft brows, a small nose, a sweet smile, a soft oval face, black hair in a loose side braid, fair skin, a mature face",
+  "body_note": "fair bare midriff, arms and legs",
+  "rags": "a short undyed cotton wrap top and a short oatmeal skirt, her midriff and legs bare, a pouch of herbs at her hip",
+  "restraints": "iron manacles on both wrists, unchained",
+  "keepsake": "a pink cherry-blossom hairpin",
+  "job_piece": "a rolled bandage",
+  "colors": [
+   [
+    "undyed",
+    "#dbd1b8"
+   ],
+   [
+    "oatmeal",
+    "#cfc2a3"
+   ],
+   [
+    "blossom pink",
+    "#e59ab2"
+   ]
+  ],
+  "height_cm": 163
+ },
+ {
+  "id": "easterner-woman/alchemy",
+  "race": "easterner",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   160,
+   170
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "femme fatale",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "heritage": "japanese",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Japanese perfume-oil maker thrall",
+  "before": "a perfumer who blended scented oils for noble ladies and knew which ones were poison",
+  "personality": "seductive, smooth, dangerous",
+  "expression": "a warm, knowing wink, the lined eyes narrowed",
+  "look": "a Japanese face: long narrow eyes with dark liner, a small straight nose, a pointed chin, a slow sly smile, long straight black hair swept over one shoulder, pale skin",
+  "body_note": "pale slender arms and waist",
+  "rags": "a faded grey cotton wrap dress tied snug to her slender figure with a sacking sash",
+  "restraints": "only a thin hinged iron collar, its front smooth and plain all the way round, hanging loose and low on her collarbones with clear space at her throat",
+  "keepsake": "a violet glass perfume bottle on a cord",
+  "job_piece": "a small glass flask of oil",
+  "colors": [
+   [
+    "grey",
+    "#8e8b86"
+   ],
+   [
+    "sacking",
+    "#ab9873"
+   ],
+   [
+    "violet",
+    "#7b4aa8"
+   ]
+  ],
+  "height_cm": 165
+ }
+]

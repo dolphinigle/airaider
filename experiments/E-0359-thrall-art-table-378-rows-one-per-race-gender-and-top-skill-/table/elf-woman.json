@@ -1,0 +1,1015 @@
+[
+ {
+  "id": "elf-woman/melee",
+  "race": "elf",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "ojou-sama",
+  "temperament": "Captured noble",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Elf fencing-heiress thrall",
+  "before": "the heir of a forest house who fenced for sport and never lifted anything heavier than a foil",
+  "personality": "haughty, proud, scandalised by work",
+  "expression": "a haughty, offended look down her nose",
+  "look": "long golden hair in loose ringlets, fair skin, long pointed ears, proud narrow blue eyes, high arched brows, a fine high-bridged nose, a sharp chin, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, round hips, fair shoulders and cleavage",
+  "rags": "a sleeveless bone linen dress with a low neckline, belted with a cloth sash, falling to the knee, bare feet",
+  "restraints": "rough rawhide cuffs at both wrists, tied with cord, not joined",
+  "keepsake": "a crimson ribbon in her hair",
+  "job_piece": "a padded training-dummy arm held under one arm",
+  "colors": [
+   [
+    "bone",
+    "#ded6c3"
+   ],
+   [
+    "dun sash",
+    "#957f60"
+   ],
+   [
+    "crimson",
+    "#b02840"
+   ]
+  ],
+  "height_cm": 170
+ },
+ {
+  "id": "elf-woman/ranged",
+  "race": "elf",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Elf watchtower-archer thrall",
+  "before": "kept the night watch on a forest tower and shot without a word",
+  "personality": "silent, cool, precise",
+  "expression": "a cool, blank, unreadable face",
+  "look": "straight ice-white hair trimmed in a sharp jaw-length bob, pale skin, long pointed ears, cold narrow grey eyes, sharp high cheekbones, a long straight nose, thin lips, a woman in her thirties",
+  "body_note": "a tall slender build with a firm full bust, a slim waist and long strong legs",
+  "rags": "a long-sleeved knee-length tunic of faded ash wool, belted at the waist with a cloth strip, snug grey leggings, bare feet",
+  "restraints": "plain rough iron manacles on both wrists, dark and worn, not joined",
+  "keepsake": "a pale-blue glass bead on a cord at one ear",
+  "job_piece": "a quiver of blunt practice arrows under one arm",
+  "colors": [
+   [
+    "ash wool",
+    "#a5a097"
+   ],
+   [
+    "grey",
+    "#8a8781"
+   ],
+   [
+    "pale blue",
+    "#8fb8d8"
+   ]
+  ],
+  "height_cm": 177
+ },
+ {
+  "id": "elf-woman/magic",
+  "race": "elf",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "covered",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Elf hearth-witch thrall",
+  "before": "kept a village's hearths lit with little fire spells and laughed through every winter",
+  "personality": "bubbly, warm, unsinkable",
+  "expression": "a big, bright grin",
+  "look": "a big messy mane of copper-red hair tied up high, sun-freckled fair skin, long pointed ears, bright amber eyes, a straight nose, a wide laughing mouth, laugh lines at the eyes, a mature face",
+  "body_note": "a voluptuous build: a heavy full bust, a soft waist, wide hips, thick thighs",
+  "rags": "a long faded oatmeal dress with the sleeves rolled up, cinched with a cloth belt, patched at the hem, bare feet",
+  "restraints": "none",
+  "keepsake": "a sky-blue ribbon round her wrist",
+  "job_piece": "a cracked focus crystal glowing faintly in one hand",
+  "colors": [
+   [
+    "oatmeal",
+    "#ccbb97"
+   ],
+   [
+    "dun belt",
+    "#8d7c5f"
+   ],
+   [
+    "sky blue",
+    "#6aa8d8"
+   ]
+  ],
+  "height_cm": 169
+ },
+ {
+  "id": "elf-woman/spirit",
+  "race": "elf",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "holy saint",
+  "temperament": "Serene",
+  "rags_cut": "open",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Elf grove-singer thrall",
+  "before": "sang to the spirits of an old grove at every dawn for three hundred years",
+  "personality": "calm, gentle, untroubled",
+  "expression": "a calm, peaceful half-smile",
+  "look": "very long wavy silver hair, pale fair skin, long pointed ears, calm heavy-lidded sea-green eyes, a long elegant nose, high sharp cheekbones, a serene mature face",
+  "body_note": "a tall slender build with a full bust and round hips, pale shoulders and cleavage",
+  "rags": "a sleeveless grey linen dress with a low wide neckline, ankle-length, belted loosely with a sash, bare feet",
+  "restraints": "rough rawhide cuffs at both wrists tied together with cord, and a thin hammered iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a pale moonstone on a cord",
+  "job_piece": "a bundle of dried herbs",
+  "colors": [
+   [
+    "grey linen",
+    "#9f9c96"
+   ],
+   [
+    "bone sash",
+    "#d6ccb8"
+   ],
+   [
+    "moonstone",
+    "#dfe4ea"
+   ]
+  ],
+  "height_cm": 175
+ },
+ {
+  "id": "elf-woman/nature",
+  "race": "elf",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "tsundere",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Elf orchard-warden thrall",
+  "before": "guarded a royal orchard and threw poachers out by the ear",
+  "personality": "prickly, proud, furious at her chains",
+  "expression": "an angry, defiant glare, the brows knotted",
+  "look": "a thick dark-auburn braid over one shoulder, fair skin, long pointed ears, fierce narrowed green eyes, sharp straight brows, a firm set jaw, a mature face",
+  "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide hips, strong thighs",
+  "rags": "a faded dun tunic wrapped snug round her bust and waist and belted tight, snug oatmeal leggings, bare feet",
+  "restraints": "heavy iron manacles on both wrists joined by a short iron chain, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "a green-enamel leaf clasp in her braid",
+  "job_piece": "a basket of apples on one hip",
+  "colors": [
+   [
+    "dun",
+    "#9a8565"
+   ],
+   [
+    "oatmeal",
+    "#c9b894"
+   ],
+   [
+    "green enamel",
+    "#3f8a5a"
+   ]
+  ],
+  "height_cm": 172
+ },
+ {
+  "id": "elf-woman/athletics",
+  "race": "elf",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "mysterious",
+  "temperament": "Cold",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Elf barge-poler thrall",
+  "before": "poled cargo barges down the forest rivers and never told anyone where she came from",
+  "personality": "quiet, guarded, unreadable",
+  "expression": "a cool, blank, unreadable face, the eyes half-lidded",
+  "look": "long dark-plum hair tied in a low knot, light olive skin, long pointed ears, heavy-lidded smoky grey eyes, sharp cheekbones, a long straight nose, a still mouth, a mature face",
+  "body_note": "a voluptuous build: a full heavy bust, a narrow waist, wide hips, strong arms",
+  "rags": "a faded ash cloth wrapped snug round her bust and belted tight at the waist, snug knee-length grey breeches, bare feet",
+  "restraints": "a broad flat iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a small silver hoop through one ear tip",
+  "job_piece": "a sack of grain on one shoulder",
+  "colors": [
+   [
+    "ash",
+    "#a9a59c"
+   ],
+   [
+    "grey",
+    "#8b8883"
+   ],
+   [
+    "silver",
+    "#c3c6cb"
+   ]
+  ],
+  "height_cm": 176
+ },
+ {
+  "id": "elf-woman/mining",
+  "race": "elf",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "trickster",
+  "temperament": "Schemer",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "Elf gem-sorter thrall",
+  "before": "sorted gems at a mine's assay table and palmed the best for herself",
+  "personality": "sly, quick, always angling",
+  "expression": "a sly, knowing smirk",
+  "look": "short choppy black hair with a long side fringe, light tan skin, long pointed ears, sly narrowed violet eyes, a sharp pointed chin, high cheekbones, a mature face",
+  "body_note": "a lean slender build with a firm full bust and round hips, dusty tan arms",
+  "rags": "a dust-grey tunic wrapped snug and belted tight with a cloth strip, snug dun breeches tucked into foot wraps",
+  "restraints": "a single plain iron cuff at one ankle, dark and worn",
+  "keepsake": "a chip of amethyst on a cord",
+  "job_piece": "a short pick in one hand",
+  "colors": [
+   [
+    "dust grey",
+    "#8f8b84"
+   ],
+   [
+    "dun",
+    "#95805f"
+   ],
+   [
+    "amethyst",
+    "#8a5ab0"
+   ]
+  ],
+  "height_cm": 168
+ },
+ {
+  "id": "elf-woman/cooking",
+  "race": "elf",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "ojou-sama",
+  "temperament": "Captured noble",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Elf pastry-cook thrall",
+  "before": "a minor lady who baked fine pastries for her own salon and for no one else",
+  "personality": "prim, proud, appalled by scrubbing",
+  "expression": "a haughty, offended look, the chin raised",
+  "look": "pale-gold hair pinned up in a loose elegant knot, porcelain skin, long pointed ears, cool haughty blue-grey eyes, a fine sharp nose, a small proud mouth, a woman in her thirties",
+  "body_note": "a tall slender build with a full bust and a slim waist, fair arms",
+  "rags": "a long faded bone linen dress with long sleeves rolled to the elbow, a flour-dusted cloth tied at the waist, bare feet",
+  "restraints": "a rawhide collar, stitched and tied with cord, worn and stained tan, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a pink cameo brooch pinned at her sleeve",
+  "job_piece": "a tray of bread rolls in one hand",
+  "colors": [
+   [
+    "bone",
+    "#ded6c4"
+   ],
+   [
+    "flour white",
+    "#ece8dd"
+   ],
+   [
+    "cameo pink",
+    "#d99aa6"
+   ]
+  ],
+  "height_cm": 172
+ },
+ {
+  "id": "elf-woman/crafting",
+  "race": "elf",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "tough survivor",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Elf wheelwright thrall",
+  "before": "built and mended cart wheels for a border town until it burned around her",
+  "personality": "tough, quiet, steady",
+  "expression": "a calm, tired, steady look",
+  "look": "sun-bleached ash-brown hair tied back in a rough knot, weathered tanned skin, long pointed ears, steady deep-set grey eyes, a straight nose, a hard jaw, fine lines at the eyes, a mature face",
+  "body_note": "a lean slender build with strong arms, a full bust and narrow hips, tanned shoulders and cleavage",
+  "rags": "a sleeveless dun shirt with a low open neck, belted with a cloth strip, snug knee-length grey breeches, bare feet",
+  "restraints": "a riveted iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a brass nail bent into a ring on one finger",
+  "job_piece": "a wooden mallet in one hand",
+  "colors": [
+   [
+    "dun",
+    "#9a8463"
+   ],
+   [
+    "grey",
+    "#8d8a85"
+   ],
+   [
+    "brass",
+    "#b28f42"
+   ]
+  ],
+  "height_cm": 174
+ },
+ {
+  "id": "elf-woman/tailoring",
+  "race": "elf",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "Elf gown-maker thrall",
+  "before": "dressed the court's ladies and teased every secret out of them at their fittings",
+  "personality": "teasing, warm, smug",
+  "expression": "a warm, knowing wink",
+  "look": "long wavy rose-blonde hair over one shoulder, warm fair skin, long pointed ears, teasing half-lidded green eyes, arched brows, a beauty mark by the mouth, a mature face",
+  "body_note": "a curvy build: a full bust, a slim waist, round hips",
+  "rags": "a long faded ash dress fitted at the waist with a cloth sash, the sleeves pushed up, bare feet",
+  "restraints": "a single plain iron cuff at one ankle, dark and worn",
+  "keepsake": "a peach silk flower pinned in her hair",
+  "job_piece": "a folded gown with a needle and thread stuck in it",
+  "colors": [
+   [
+    "ash",
+    "#a7a298"
+   ],
+   [
+    "dun sash",
+    "#8e7c60"
+   ],
+   [
+    "peach",
+    "#e7a07a"
+   ]
+  ],
+  "height_cm": 168
+ },
+ {
+  "id": "elf-woman/survival",
+  "race": "elf",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "Elf fur-trapper thrall",
+  "before": "trapped furs alone in the high woods for a decade and spoke to no one all winter",
+  "personality": "stoic, patient, self-reliant",
+  "expression": "a calm, steady look, tired at the eyes",
+  "look": "long dark-brown hair in a thick braid, weathered tanned skin, long pointed ears, steady hazel eyes, straight heavy brows, a strong jaw, a mature face",
+  "body_note": "a curvy, strong build: a full bust, a narrow waist, broad hips, strong thighs",
+  "rags": "a faded oatmeal tunic wrapped snug and belted, snug grey leg wraps to the knee, bare feet",
+  "restraints": "a single rough iron cuff at her left ankle, dull and worn",
+  "keepsake": "a russet fox-fur tuft tied to her braid",
+  "job_piece": "a bundle of firewood against one hip",
+  "colors": [
+   [
+    "oatmeal",
+    "#ccbb98"
+   ],
+   [
+    "grey",
+    "#8f8b84"
+   ],
+   [
+    "russet",
+    "#a2512c"
+   ]
+  ],
+  "height_cm": 173
+ },
+ {
+  "id": "elf-woman/artistry",
+  "race": "elf",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Elf court-harpist thrall",
+  "before": "played the harp for a forest lady and loved her more than the music",
+  "personality": "sweet, loyal, attentive",
+  "expression": "a warm, devoted smile",
+  "look": "long straight honey-brown hair with a few small braids, fair skin, long pointed ears, warm amber eyes, a long fine nose, high cheekbones, a soft smile, a woman in her thirties",
+  "body_note": "a tall slender build with a full bust and round hips",
+  "rags": "a long-sleeved faded bone-grey dress to the ankle, cinched with a cloth belt, bare feet",
+  "restraints": "a thin hammered iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a forget-me-not blue ribbon round her wrist",
+  "job_piece": "a small lap harp",
+  "colors": [
+   [
+    "bone grey",
+    "#bdb7ab"
+   ],
+   [
+    "dun belt",
+    "#8f7d61"
+   ],
+   [
+    "forget-me-not",
+    "#6e95d2"
+   ]
+  ],
+  "height_cm": 171
+ },
+ {
+  "id": "elf-woman/negotiation",
+  "race": "elf",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "bare",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Elf fruit-stall trader thrall",
+  "before": "haggled fruit in a river market and made friends with everyone she cheated",
+  "personality": "breezy, bright, cheerful in any weather",
+  "expression": "a big, bright grin",
+  "look": "a high sandy-blonde ponytail, sun-browned skin, long pointed ears, bright grey eyes, a straight freckled nose, a wide grin, laugh lines, a mature face",
+  "body_note": "an athletic build: a full firm bust, a toned bare midriff, strong legs, sun-browned skin",
+  "rags": "a short oatmeal wrap top tied at the back, short frayed dun shorts, bare feet",
+  "restraints": "a rawhide cord collar, knotted and stained tan, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a lime-green bead bracelet",
+  "job_piece": "a basket of plums on one hip",
+  "colors": [
+   [
+    "oatmeal",
+    "#ccbb97"
+   ],
+   [
+    "dun",
+    "#977f5e"
+   ],
+   [
+    "lime green",
+    "#8cbf3a"
+   ]
+  ],
+  "height_cm": 174
+ },
+ {
+  "id": "elf-woman/leadership",
+  "race": "elf",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "chuunibyou",
+  "temperament": "Dramatic",
+  "rags_cut": "open",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Elf militia-captain thrall",
+  "before": "captained a village militia and gave a grand speech before every skirmish",
+  "personality": "grandiose, theatrical, loves a speech",
+  "expression": "a wide, theatrical smile",
+  "look": "long black hair with a dramatic white streak swept over one eye, fair skin, long pointed ears, one gold eye and one green eye, sharp arched brows, a sharp chin, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, round hips, fair shoulders and cleavage",
+  "rags": "a sleeveless faded grey tunic with a deep V neckline, belted with a cloth sash, knee-length, bare feet",
+  "restraints": "iron manacles on both wrists joined by a short iron chain, and a rawhide collar, stitched and tied with cord, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a faded purple cloth armband from her militia",
+  "job_piece": "a big wooden bucket of water",
+  "colors": [
+   [
+    "grey",
+    "#9a968f"
+   ],
+   [
+    "bone sash",
+    "#d5cbb6"
+   ],
+   [
+    "purple",
+    "#6f3d8f"
+   ]
+  ],
+  "height_cm": 170
+ },
+ {
+  "id": "elf-woman/intimidation",
+  "race": "elf",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "lusty",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Elf wharf-enforcer thrall",
+  "before": "kept order on a smugglers' wharf with a grin and a heavy fist",
+  "personality": "bold, flirty, fearless",
+  "expression": "a warm, knowing wink, one corner of the mouth up",
+  "look": "a shaggy wolf-style crop of dark-red hair, sun-browned skin, long pointed ears, bold half-lidded amber eyes, sharp cheekbones, a broad grin, a mature face",
+  "body_note": "an athletic build: broad shoulders, a full firm bust, toned arms and a hard waist",
+  "rags": "a faded dun linen shirt knotted snug under the bust with the sleeves rolled, snug grey breeches to the knee, bare feet",
+  "restraints": "none",
+  "keepsake": "a teal glass bead earring",
+  "job_piece": "a heavy coil of mooring line over one arm",
+  "colors": [
+   [
+    "dun",
+    "#988464"
+   ],
+   [
+    "grey",
+    "#8c8984"
+   ],
+   [
+    "teal",
+    "#2f8a8a"
+   ]
+  ],
+  "height_cm": 178
+ },
+ {
+  "id": "elf-woman/lore",
+  "race": "elf",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "femme fatale",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Elf secret-archive keeper thrall",
+  "before": "kept a duke's secret archive and traded what she read in it",
+  "personality": "smooth, seductive, always listening",
+  "expression": "a sly, warm little smile and a wink",
+  "look": "long sleek chestnut waves pinned up loosely, warm fair skin, long pointed ears, heavy-lidded violet eyes behind thin wire spectacles, dark-rose lips, a sharp jaw, a mature face",
+  "body_note": "a curvy build: a full bust, a slim waist, round hips",
+  "rags": "a faded bone linen dress fitted close at the waist with a cloth belt, the sleeves ink-stained, falling to the shin, bare feet",
+  "restraints": "none",
+  "keepsake": "a wine-red silk ribbon on her spectacles cord",
+  "job_piece": "a ledger and a quill",
+  "colors": [
+   [
+    "bone",
+    "#ddd5c2"
+   ],
+   [
+    "dun belt",
+    "#8a7a5f"
+   ],
+   [
+    "wine red",
+    "#7d2a3e"
+   ]
+  ],
+  "height_cm": 171
+ },
+ {
+  "id": "elf-woman/smithing",
+  "race": "elf",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "tomboy",
+  "temperament": "Defiant",
+  "rags_cut": "open",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Elf armourer thrall",
+  "before": "hammered mail for a forest legion and refused to forge for its conquerors",
+  "personality": "blunt, tough, furious",
+  "expression": "an angry, defiant glare, the teeth gritted",
+  "look": "a short choppy copper crop, soot-smudged tanned skin, long pointed ears, fierce narrowed amber eyes, heavy straight brows, a firm jaw, a mature face",
+  "body_note": "a voluptuous, strong build: a heavy full bust, thick strong arms, wide hips, tanned shoulders and cleavage",
+  "rags": "a sleeveless scorched oatmeal shirt with a low open neck, belted with a cloth strip, snug soot-grey breeches, bare feet",
+  "restraints": "a rough rawhide collar, stitched and tied with cord, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "keepsake": "a cobalt-blue cloth headband",
+  "job_piece": "a pair of iron tongs",
+  "colors": [
+   [
+    "oatmeal",
+    "#cab994"
+   ],
+   [
+    "soot grey",
+    "#6e6a65"
+   ],
+   [
+    "cobalt",
+    "#2f56a6"
+   ]
+  ],
+  "height_cm": 176
+ },
+ {
+  "id": "elf-woman/roguery",
+  "race": "elf",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "sadist",
+  "temperament": "Menacing",
+  "rags_cut": "covered",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Elf masked-ball thief thrall",
+  "before": "robbed guests at masked balls and liked to watch them notice",
+  "personality": "soft-spoken, smiling, cruel",
+  "expression": "a calm, chilling smile",
+  "look": "long silver-white hair in a severe high knot, very pale skin, long pointed ears, cold heavy-lidded crimson eyes, sharp high cheekbones, a long nose, a thin calm mouth, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, round hips",
+  "rags": "a long faded grey dress with long sleeves, belted with a cloth strip, falling to the ankle, bare feet",
+  "restraints": "her wrists bound in front with rope, and a rawhide collar, stitched and tied with cord, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a jet-black stone earring",
+  "job_piece": "a wooden pail",
+  "colors": [
+   [
+    "grey",
+    "#8e8b86"
+   ],
+   [
+    "bone belt",
+    "#d2c8b4"
+   ],
+   [
+    "jet black",
+    "#26262c"
+   ]
+  ],
+  "height_cm": 169
+ },
+ {
+  "id": "elf-woman/animal-handling",
+  "race": "elf",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "gyaru",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Elf cowherd thrall",
+  "before": "milked a manor's cows and gossiped with the whole dairy",
+  "personality": "bubbly, chatty, happy",
+  "expression": "a big, bright grin, mid-chatter",
+  "look": "a big curly mane of strawberry-blonde hair tied with cloth, deep sun-tanned skin, long pointed ears, bright honey-brown eyes, arched brows, a wide laughing mouth, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, round hips, sun-tanned arms",
+  "rags": "a faded oatmeal top wrapped snug and tied under the bust, snug grey breeches to the knee, bare feet",
+  "restraints": "none",
+  "keepsake": "a buttercup-yellow cloth flower in her hair",
+  "job_piece": "a wooden milk pail",
+  "colors": [
+   [
+    "oatmeal",
+    "#ccbb97"
+   ],
+   [
+    "grey",
+    "#918d87"
+   ],
+   [
+    "buttercup",
+    "#e8c43a"
+   ]
+  ],
+  "height_cm": 167
+ },
+ {
+  "id": "elf-woman/doctor",
+  "race": "elf",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "bare",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "ring"
+  },
+  "name": "Elf herb-nurse thrall",
+  "before": "patched up a mercenary company's hurt for twenty years without a flinch",
+  "personality": "calm, wry, big-sisterly",
+  "expression": "a calm, amused half-smile",
+  "look": "long soft grey-blonde hair in a loose braid, warm fair skin, long pointed ears, calm knowing grey eyes with fine lines, a long straight nose, a wry mouth, a woman in her late thirties",
+  "body_note": "a tall slender build with a full bust, round hips and a bare midriff",
+  "rags": "a short ash-grey wrap top, a short wrapped dun skirt to mid-thigh, a cloth pouch of herbs at her hip, bare feet",
+  "restraints": "rough rawhide cuffs at both wrists tied together with cord, and a hinged iron collar with an iron ring at its front and a short length of chain hanging from the ring, loose and low on her collarbones with clear space at her throat",
+  "keepsake": "a lavender ribbon tied at the end of her braid",
+  "job_piece": "a roll of clean bandages",
+  "colors": [
+   [
+    "ash grey",
+    "#a29e96"
+   ],
+   [
+    "dun",
+    "#947f5f"
+   ],
+   [
+    "lavender",
+    "#a58cc8"
+   ]
+  ],
+  "height_cm": 175
+ },
+ {
+  "id": "elf-woman/alchemy",
+  "race": "elf",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   163,
+   180
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "yandere",
+  "temperament": "Obsessive",
+  "rags_cut": "bare",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Elf love-draught brewer thrall",
+  "before": "brewed love draughts in a forest town and tested every one on the woman she wanted",
+  "personality": "sweet, fixated, possessive",
+  "expression": "a sweet smile with intense, fixed eyes",
+  "look": "long straight black hair with a blunt fringe, pale fair skin, long pointed ears, wide fixed jade eyes that never blink, sharp high cheekbones, a long jaw, a sweet thin smile, a woman in her thirties",
+  "body_note": "a tall slender build with a full bust, round hips and a bare toned midriff",
+  "rags": "a short faded grey wrap top tied at one side, a short frayed oatmeal skirt, bare feet",
+  "restraints": "a thin hammered iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a small dark-green glass heart on a cord",
+  "job_piece": "a flask of cloudy pink reagent",
+  "colors": [
+   [
+    "grey",
+    "#9b978f"
+   ],
+   [
+    "oatmeal",
+    "#cbb995"
+   ],
+   [
+    "bottle green",
+    "#2f6a48"
+   ]
+  ],
+  "height_cm": 170
+ }
+]

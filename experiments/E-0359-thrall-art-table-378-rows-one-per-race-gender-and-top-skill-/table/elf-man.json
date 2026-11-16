@@ -1,0 +1,1037 @@
+[
+ {
+  "id": "elf-man/melee",
+  "race": "elf",
+  "gender": "man",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "mature",
+  "furry": "none",
+  "archetype_family": "aloof prince",
+  "temperament": "Captured noble",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "Elf court-duellist thrall",
+  "before": "taught swordplay to the lords of a forest court and duelled for its honour for two hundred years",
+  "personality": "proud, aloof, offended by every hardship",
+  "expression": "a haughty, offended look down his nose",
+  "look": "long silver-grey hair worn loose with a fringe, pale fair skin, long pointed ears, cold pale-grey eyes, a long fine nose, sharp lines at the mouth, a mature older face",
+  "body_note": "lean pale chest and strong forearms",
+  "rags": "the faded remains of a fencing shirt in bone linen, laced snug to the chest and belted with a strip of cloth, snug grey breeches, bare feet",
+  "restraints": "a single plain iron cuff at one ankle, dark and worn",
+  "keepsake": "a dark-blue silk ribbon tying back his hair",
+  "job_piece": "a wooden practice sword",
+  "colors": [
+   [
+    "bone linen",
+    "#ddd6c6"
+   ],
+   [
+    "grey",
+    "#8f8d89"
+   ],
+   [
+    "dark blue",
+    "#2c3e7a"
+   ]
+  ],
+  "height_cm": 186
+ },
+ {
+  "id": "elf-man/ranged",
+  "race": "elf",
+  "gender": "man",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "jaded cynic",
+  "temperament": "Resigned",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Elf border-archer thrall",
+  "before": "held a forest border with his bow for forty years, until the forest was sold",
+  "personality": "dry, tired, past caring",
+  "expression": "a tired, resigned half-smile",
+  "look": "short messy ash-brown hair, weathered tanned skin, long pointed ears, tired hazel eyes with crow's feet, a straight nose, two days of stubble, a mature face",
+  "body_note": "tanned broad shoulders and arms",
+  "rags": "a dun linen shirt wrapped snug and belted with a cloth strip, the sleeves rolled, snug ash breeches, bare feet",
+  "restraints": "rough rawhide cuffs at both wrists tied together with cord, and a thin hammered iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a white owl feather tucked behind one ear",
+  "job_piece": "a bundle of arrow shafts to fletch",
+  "colors": [
+   [
+    "dun",
+    "#998666"
+   ],
+   [
+    "ash",
+    "#a29d93"
+   ],
+   [
+    "owl white",
+    "#efeee8"
+   ]
+  ],
+  "height_cm": 184
+ },
+ {
+  "id": "elf-man/magic",
+  "race": "elf",
+  "gender": "man",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "golden himbo",
+  "temperament": "Docile",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Elf lamp-lighter mage thrall",
+  "before": "lit lamps and warmed baths with small magic for a noble household and never once argued",
+  "personality": "sunny, simple, eager to please",
+  "expression": "a soft, eager-to-please smile",
+  "look": "short tousled golden hair, sun-warmed fair skin, long pointed ears, soft sky-blue eyes, a broad straight nose, a square dimpled jaw, a mature face",
+  "body_note": "broad sun-warmed shoulders and arms",
+  "rags": "a long-sleeved oatmeal tunic ending at the waist, belted snug, fitted grey-brown trousers to the ankle, bare feet",
+  "restraints": "a rawhide cord collar, knotted, worn and stained tan, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "an amber bead on a cord at his wrist",
+  "job_piece": "a dim spell-lamp in one hand",
+  "colors": [
+   [
+    "oatmeal",
+    "#ccbb98"
+   ],
+   [
+    "grey-brown",
+    "#857a6b"
+   ],
+   [
+    "amber",
+    "#d58e2a"
+   ]
+  ],
+  "height_cm": 187
+ },
+ {
+  "id": "elf-man/spirit",
+  "race": "elf",
+  "gender": "man",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "narcissist",
+  "temperament": "Captured noble",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Elf grove-oracle thrall",
+  "before": "read the stars for a forest queen and was told every day how beautiful his visions were",
+  "personality": "vain, haughty, appalled by dirt",
+  "expression": "a haughty, offended look, the chin raised",
+  "look": "long straight platinum hair falling past the waist, flawless pale skin, long pointed ears, heavy-lidded violet eyes, a fine high-bridged nose, a thin disdainful mouth, a mature face",
+  "body_note": "pale slender chest and long legs",
+  "rags": "a short undyed loincloth of bone linen with a knotted cloth belt, his chest and legs bare, bare feet",
+  "restraints": "a hinged iron collar with a small iron ring at its front, hanging loose and low on his collarbones with clear space at his throat",
+  "keepsake": "a violet silk cord braided into his hair",
+  "job_piece": "a carved spirit charm of pale wood",
+  "colors": [
+   [
+    "bone linen",
+    "#e0d8c6"
+   ],
+   [
+    "cloth grey",
+    "#a09b92"
+   ],
+   [
+    "violet",
+    "#7c4f9e"
+   ]
+  ],
+  "height_cm": 182
+ },
+ {
+  "id": "elf-man/nature",
+  "race": "elf",
+  "gender": "man",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "bishop cynic",
+  "temperament": "Resigned",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Elf vineyard-keeper thrall",
+  "before": "tended a lord's vineyard and drank the poorest barrels himself",
+  "personality": "sardonic, weary, quietly bitter",
+  "expression": "a tired, resigned half-smile, one brow raised",
+  "look": "long dark-auburn hair tied loosely at the nape, fair skin, long pointed ears, tired grey-green eyes with shadows under them, a long straight nose, a short dark beard, a mature face",
+  "body_note": "fair forearms and broad shoulders",
+  "rags": "a long knee-length tunic of faded ash wool with the sleeves pushed up, belted with a cloth strip, bare feet",
+  "restraints": "a rawhide collar, stitched and tied with cord, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a wine-red cloth band round one wrist",
+  "job_piece": "a basket of grapes on one hip",
+  "colors": [
+   [
+    "ash wool",
+    "#a8a297"
+   ],
+   [
+    "dun",
+    "#8e7b5f"
+   ],
+   [
+    "wine red",
+    "#7c2d3c"
+   ]
+  ],
+  "height_cm": 185
+ },
+ {
+  "id": "elf-man/athletics",
+  "race": "elf",
+  "gender": "man",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "mature",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  },
+  "name": "Elf courier-runner thrall",
+  "before": "carried sealed messages between the forest courts on foot, faster than horses",
+  "personality": "cool, silent, exact",
+  "expression": "a cool, blank, unreadable face",
+  "look": "short-cropped iron-grey hair, weathered pale skin, long pointed ears, flat ice-grey eyes, high sharp cheekbones, a thin closed mouth, a lean older face",
+  "body_note": "lean, hard pale chest and long legs",
+  "rags": "an open sleeveless vest of faded grey linen over his bare chest, knee-length oatmeal breeches, bare feet",
+  "restraints": "iron manacles on both wrists joined by a short iron chain, and a riveted iron collar with a short length of chain hanging from its side, loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a slate-blue ribbon tied round one bicep",
+  "job_piece": "two water skins slung over one arm",
+  "colors": [
+   [
+    "grey linen",
+    "#9c9993"
+   ],
+   [
+    "oatmeal",
+    "#c8b893"
+   ],
+   [
+    "slate blue",
+    "#50678a"
+   ]
+  ],
+  "height_cm": 183
+ },
+ {
+  "id": "elf-man/mining",
+  "race": "elf",
+  "gender": "man",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "covered",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": "none",
+  "body": "bara",
+  "bulge": "none",
+  "name": "Elf crystal-digger thrall",
+  "before": "dug crystal in the mountain halls and sang the loudest song on every shift",
+  "personality": "cheerful, loud, unsinkable",
+  "expression": "a big, bright, gap-toothed grin",
+  "look": "a shaggy mop of copper hair, freckled tanned skin, long pointed ears, bright green eyes, a broad snub nose, a strong stubbled jaw, a mature face",
+  "body_note": "massive freckled tanned arms and chest under the tunic",
+  "rags": "a long-sleeved knee-length tunic of dust-grey canvas belted with a cloth strip, the sleeves rolled, patched at the knee, rough foot wraps",
+  "restraints": "his wrists bound in front with rope",
+  "keepsake": "a chip of rose quartz on a cord",
+  "job_piece": "a short pick held in his bound hands",
+  "colors": [
+   [
+    "dust grey",
+    "#8f8c85"
+   ],
+   [
+    "foot-wrap tan",
+    "#b39d7b"
+   ],
+   [
+    "rose quartz",
+    "#e3a3b0"
+   ]
+  ],
+  "height_cm": 190
+ },
+ {
+  "id": "elf-man/cooking",
+  "race": "elf",
+  "gender": "man",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "sadistic villain",
+  "temperament": "Menacing",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Elf banquet-cook thrall",
+  "before": "cooked for a tyrant's banquets and poisoned only the guests he disliked",
+  "personality": "polite, patient, quietly cruel",
+  "expression": "a calm, chilling smile",
+  "look": "sleek jet-black hair slicked back, very pale skin, long pointed ears, cold pale-gold eyes, sharp cheekbones, a too-polite mouth, a mature face",
+  "body_note": "pale broad chest and arms",
+  "rags": "short faded grey trousers to mid-thigh with a knotted cloth belt, his chest bare, a stained bone-white cloth tucked at his hip, bare feet",
+  "restraints": "a broad, heavy iron collar with an iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, heavy iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "a garnet stud in one ear",
+  "job_piece": "a long wooden spoon",
+  "colors": [
+   [
+    "grey",
+    "#96928b"
+   ],
+   [
+    "bone",
+    "#ddd5c3"
+   ],
+   [
+    "garnet",
+    "#8e2635"
+   ]
+  ],
+  "height_cm": 186
+ },
+ {
+  "id": "elf-man/crafting",
+  "race": "elf",
+  "gender": "man",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Elf cabinetmaker thrall",
+  "before": "carved fine chairs for a forest court and never raised his voice",
+  "personality": "gentle, soft-spoken, agreeable",
+  "expression": "a soft, eager-to-please smile",
+  "look": "short brown hair, a full soft brown beard, warm tanned skin, long pointed ears, soft kind brown eyes, a broad nose, a mature face",
+  "body_note": "tanned forearms dusted with sawdust",
+  "rags": "a long sawdust-flecked oatmeal smock to the knee with the sleeves rolled, belted with a cloth strip, bare feet",
+  "restraints": "none",
+  "keepsake": "a carved oak-leaf pendant stained green",
+  "job_piece": "a small wooden plane in one hand",
+  "colors": [
+   [
+    "oatmeal",
+    "#cdbd9b"
+   ],
+   [
+    "dun",
+    "#8b7a5d"
+   ],
+   [
+    "leaf green",
+    "#557a3a"
+   ]
+  ],
+  "height_cm": 188
+ },
+ {
+  "id": "elf-man/tailoring",
+  "race": "elf",
+  "gender": "man",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "wild barbarian",
+  "temperament": "Menacing",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Elf war-cloak stitcher thrall",
+  "before": "stitched war-cloaks for a raiding clan and rode with it on every raid",
+  "personality": "wild, grinning, waiting for his chance",
+  "expression": "a calm, chilling smile, the teeth just showing",
+  "look": "a wild mane of rust-red hair, tanned skin, long pointed ears, pale yellow eyes, a heavy jaw with rough stubble, faded red war-paint lines under the eyes, a mature face",
+  "body_note": "tanned broad chest and heavy arms",
+  "rags": "an open sleeveless vest of faded dun sackcloth over his bare chest, knee-length grey trousers, bare feet",
+  "restraints": "iron manacles on both wrists with the chain between them snapped, broken links trailing from each, and a rough rawhide collar, stitched and tied with cord, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a red-painted wooden bead braided at his temple",
+  "job_piece": "a folded cloak with a bone needle stuck in it",
+  "colors": [
+   [
+    "dun",
+    "#9b8664"
+   ],
+   [
+    "grey",
+    "#8c8984"
+   ],
+   [
+    "red",
+    "#b23a32"
+   ]
+  ],
+  "height_cm": 189
+ },
+ {
+  "id": "elf-man/survival",
+  "race": "elf",
+  "gender": "man",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "furry": "none",
+  "archetype_family": "loyal retainer",
+  "temperament": "Devoted",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "body": "lean",
+  "bulge": "none",
+  "name": "Elf forest-scout thrall",
+  "before": "scouted the deep woods for a hunting lord he would still die for",
+  "personality": "loyal, attentive, quietly glad to serve",
+  "expression": "a warm, devoted smile",
+  "look": "long sandy hair in a single braid, sun-weathered fair skin, long pointed ears, warm amber eyes, a narrow straight nose, a short sandy beard, a mature face",
+  "body_note": "lean sun-weathered arms and legs",
+  "rags": "a faded dun tunic wrapped snug and belted with a cloth strip, snug ash leg wraps to the knee, bare feet",
+  "restraints": "none",
+  "keepsake": "a faded russet scarf knotted round his upper arm",
+  "job_piece": "a basket of wild mushrooms in one hand",
+  "colors": [
+   [
+    "dun",
+    "#978463"
+   ],
+   [
+    "ash",
+    "#a39e94"
+   ],
+   [
+    "russet",
+    "#9a4a2a"
+   ]
+  ],
+  "height_cm": 176
+ },
+ {
+  "id": "elf-man/artistry",
+  "race": "elf",
+  "gender": "man",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "heartless sellsword",
+  "temperament": "Resigned",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Elf tavern-lutist thrall",
+  "before": "sang ballads for coin in roadside taverns and sold his sword on the side",
+  "personality": "cool, cynical, tired of everything",
+  "expression": "a tired, resigned half-smile",
+  "look": "long black hair falling loose over one eye, pale skin, long pointed ears, heavy-lidded dark violet eyes, a long straight nose, a thin wry mouth, a mature face",
+  "body_note": "pale lean chest and long legs",
+  "rags": "short frayed oatmeal trousers to mid-thigh, his chest bare, a knotted grey cloth belt, bare feet",
+  "restraints": "rough rawhide cuffs at both wrists, tied with cord, not joined",
+  "keepsake": "a plum-purple ribbon tied round one ankle",
+  "job_piece": "a battered lute",
+  "colors": [
+   [
+    "oatmeal",
+    "#c9b894"
+   ],
+   [
+    "grey",
+    "#95918a"
+   ],
+   [
+    "plum",
+    "#6e3a6a"
+   ]
+  ],
+  "height_cm": 181
+ },
+ {
+  "id": "elf-man/negotiation",
+  "race": "elf",
+  "gender": "man",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "lecher",
+  "temperament": "Charmer",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Elf wine-merchant thrall",
+  "before": "sold wine to the noble houses and charmed half of every household he called on",
+  "personality": "flirty, smooth, irresistible",
+  "expression": "a warm, knowing wink",
+  "look": "chin-length wavy honey-brown hair, warm golden skin, long pointed ears, sly half-lidded green eyes, a neat short beard, a crooked smile, a mature face",
+  "body_note": "golden-skinned broad chest and abs",
+  "rags": "a short undyed loincloth of oatmeal cloth with a knotted belt, his chest and thighs bare, bare feet",
+  "restraints": "a rawhide cord collar, worn and stained, hanging loose and low on his collarbones like a necklace, with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a gold hoop earring in one ear",
+  "job_piece": "a clay wine jug in one hand",
+  "colors": [
+   [
+    "oatmeal",
+    "#cfbe9c"
+   ],
+   [
+    "belt grey",
+    "#8f8a80"
+   ],
+   [
+    "gold",
+    "#d8aa3e"
+   ]
+  ],
+  "height_cm": 185
+ },
+ {
+  "id": "elf-man/leadership",
+  "race": "elf",
+  "gender": "man",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "nervous wreck",
+  "temperament": "Fearful",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "moved_from": "Defiant",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": "none",
+  "name": "Elf garrison-captain thrall",
+  "before": "commanded a forest garrison and surrendered it in a panic",
+  "personality": "anxious, kind, ashamed of his fear",
+  "expression": "wide, frightened eyes, the brows knit in worry",
+  "look": "short tidy black hair going grey at the temples, a short black beard, fair skin, long pointed ears, worried dark-blue eyes, a heavy brow, a square jaw, a mature face",
+  "body_note": "huge fair shoulders and arms",
+  "rags": "a long knee-length tunic of faded grey wool, patched at one shoulder, belted with a cloth strip, rough foot wraps",
+  "restraints": "rough rawhide cuffs at both wrists tied together with cord",
+  "keepsake": "a tarnished silver button from his old coat, sewn to his tunic",
+  "job_piece": "a wooden bucket of water in one hand",
+  "colors": [
+   [
+    "grey wool",
+    "#8f8c87"
+   ],
+   [
+    "foot-wrap tan",
+    "#b6a27f"
+   ],
+   [
+    "silver",
+    "#b8bcc2"
+   ]
+  ],
+  "height_cm": 192
+ },
+ {
+  "id": "elf-man/intimidation",
+  "race": "elf",
+  "gender": "man",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "lean",
+  "furry": "none",
+  "archetype_family": "cool guy",
+  "temperament": "Unruffled",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Elf bounty-collector thrall",
+  "before": "collected bounties along the river roads and never once hurried",
+  "personality": "cool, unbothered, quietly amused",
+  "expression": "a calm, amused half-smile",
+  "look": "spiky white hair, tanned skin, long pointed ears, lazy sharp grey eyes, a narrow straight nose, light stubble, a crooked mouth, a mature face",
+  "body_note": "lean tanned arms and chest",
+  "rags": "a snug sleeveless dun tunic belted tight with a cloth strip, snug grey breeches, bare feet",
+  "restraints": "iron manacles on both wrists joined by a short iron chain",
+  "keepsake": "a faded teal bandana knotted round one bicep",
+  "job_piece": "a bundle of fence stakes under one arm",
+  "colors": [
+   [
+    "dun",
+    "#9a8768"
+   ],
+   [
+    "grey",
+    "#908d87"
+   ],
+   [
+    "teal",
+    "#2f7f7f"
+   ]
+  ],
+  "height_cm": 178
+ },
+ {
+  "id": "elf-man/lore",
+  "race": "elf",
+  "gender": "man",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Elf library-copyist thrall",
+  "before": "copied old songbooks by hand in a forest library and loved the quiet",
+  "personality": "mild, gentle, does as he is asked",
+  "expression": "a soft, eager-to-please smile",
+  "look": "neat shoulder-length dark-brown hair tucked behind his ears, pale skin, long pointed ears, mild grey eyes behind thin round wire spectacles, a long fine nose, a mature face",
+  "body_note": "pale slender ink-stained hands and forearms",
+  "rags": "a long ankle-length tunic of faded bone linen with ink-stained sleeves, belted with a cloth strip, bare feet",
+  "restraints": "a thin hammered iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a pressed blue cornflower in a glass locket",
+  "job_piece": "a stack of books held in one arm",
+  "colors": [
+   [
+    "bone linen",
+    "#dfd7c5"
+   ],
+   [
+    "belt grey",
+    "#9b968c"
+   ],
+   [
+    "cornflower blue",
+    "#5577c4"
+   ]
+  ],
+  "height_cm": 180
+ },
+ {
+  "id": "elf-man/smithing",
+  "race": "elf",
+  "gender": "man",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "strict perfectionist",
+  "temperament": "Earnest worker",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Elf silversmith thrall",
+  "before": "hammered silver filigree for a court jeweller and never let a flawed piece leave his bench",
+  "personality": "exacting, earnest, proud of good work",
+  "expression": "a focused, satisfied look",
+  "look": "short spiky dark-grey hair, a thick grey beard, soot-smudged tanned skin, long pointed ears, sharp critical brown eyes, heavy brows, a mature face",
+  "body_note": "thick tanned chest, round belly and heavy arms",
+  "rags": "a snug sleeveless shirt of scorched oatmeal linen belted tight, snug soot-grey breeches, a scorched cloth band round one forearm, bare feet",
+  "restraints": "none",
+  "keepsake": "a cobalt-blue enamel ring on his little finger",
+  "job_piece": "a small smith's hammer",
+  "colors": [
+   [
+    "oatmeal",
+    "#cab993"
+   ],
+   [
+    "soot grey",
+    "#6d6a66"
+   ],
+   [
+    "cobalt",
+    "#2f55a4"
+   ]
+  ],
+  "height_cm": 190
+ },
+ {
+  "id": "elf-man/roguery",
+  "race": "elf",
+  "gender": "man",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "showman",
+  "temperament": "Dramatic",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Elf masked cat-burglar thrall",
+  "before": "robbed noble houses in a carnival mask and left a calling card each time",
+  "personality": "flamboyant, vain, loves an audience",
+  "expression": "a wide, theatrical smile",
+  "look": "long sleek black hair with one silver streak tied in a tail, fair skin, long pointed ears, bright mischievous amber eyes, a thin black moustache, a mature face",
+  "body_note": "fair broad chest",
+  "rags": "an open shirt of faded bone linen with billowing sleeves, hanging open to the waist, snug grey breeches, bare feet",
+  "restraints": "a broad flat iron collar with a small iron ring at its front, hanging loose and low on his collarbones with clear space at his throat",
+  "keepsake": "a scarlet silk handkerchief tucked in his belt",
+  "job_piece": "a bucket and a scrubbing brush",
+  "colors": [
+   [
+    "bone",
+    "#ded6c4"
+   ],
+   [
+    "grey",
+    "#918d86"
+   ],
+   [
+    "scarlet",
+    "#c4283a"
+   ]
+  ],
+  "height_cm": 186
+ },
+ {
+  "id": "elf-man/animal-handling",
+  "race": "elf",
+  "gender": "man",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "hajidere",
+  "temperament": "Shy",
+  "rags_cut": "open",
+  "bulge": "none",
+  "moved_from": "Enduring",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Elf stable-hand thrall",
+  "before": "groomed a lord's horses and spoke more to them than to people",
+  "personality": "shy, gentle, easily flustered",
+  "expression": "a shy, blushing glance away",
+  "look": "long straight ash-blond hair falling over one eye, fair skin, long pointed ears, shy grey-green eyes under a heavy fringe, a long angular jaw, high sharp cheekbones, the face of a man in his thirties",
+  "body_note": "fair broad chest and strong arms",
+  "rags": "an open sleeveless shirt of faded dun linen over his chest, knee-length oatmeal breeches, bare feet",
+  "restraints": "none",
+  "keepsake": "a braided horsehair bracelet threaded with an orange bead",
+  "job_piece": "a curry brush in one hand",
+  "colors": [
+   [
+    "dun",
+    "#9a8565"
+   ],
+   [
+    "oatmeal",
+    "#cbba97"
+   ],
+   [
+    "orange bead",
+    "#d77a2e"
+   ]
+  ],
+  "height_cm": 183
+ },
+ {
+  "id": "elf-man/doctor",
+  "race": "elf",
+  "gender": "man",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "smiling schemer",
+  "temperament": "Schemer",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Elf court-physician thrall",
+  "before": "physicked a royal family and quietly profited from every illness",
+  "personality": "polite, smiling, calculating",
+  "expression": "a sly, knowing smirk",
+  "look": "short neat chestnut hair parted in the middle, a trim pointed beard, olive skin, long pointed ears, narrow knowing hazel eyes, a polite thin smile, a mature face",
+  "body_note": "huge olive-skinned chest and arms",
+  "rags": "an open sleeveless smock of faded ash linen hanging off his chest, knee-length dun breeches, a pouch of herbs at the hip, bare feet",
+  "restraints": "his wrists bound in front with rope, and a riveted iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a small black onyx ring",
+  "job_piece": "a bundle of clean bandages",
+  "colors": [
+   [
+    "ash",
+    "#a8a399"
+   ],
+   [
+    "dun",
+    "#937f5f"
+   ],
+   [
+    "onyx",
+    "#2b2b30"
+   ]
+  ],
+  "height_cm": 191
+ },
+ {
+  "id": "elf-man/alchemy",
+  "race": "elf",
+  "gender": "man",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   173,
+   194
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Elf potion-brewer thrall",
+  "before": "brewed healing draughts for a border fort's soldiers through two sieges",
+  "personality": "stoic, steady, unbreakable",
+  "expression": "a calm, tired, steady look",
+  "look": "short dark-teal hair, golden-tan skin, long pointed ears, steady sea-grey eyes, a strong straight nose, a short dark beard, a mature face",
+  "body_note": "golden-tan broad chest and arms",
+  "rags": "a snug sleeveless shirt of stain-blotched grey linen belted tight, snug oatmeal breeches, bare feet",
+  "restraints": "heavy iron manacles on both wrists joined by a short iron chain",
+  "keepsake": "a small bright-yellow glass bead on a cord at his ear",
+  "job_piece": "a glass flask of bubbling green reagent",
+  "colors": [
+   [
+    "grey",
+    "#95928c"
+   ],
+   [
+    "oatmeal",
+    "#c9b893"
+   ],
+   [
+    "yellow",
+    "#e0c03a"
+   ]
+  ],
+  "height_cm": 185
+ }
+]

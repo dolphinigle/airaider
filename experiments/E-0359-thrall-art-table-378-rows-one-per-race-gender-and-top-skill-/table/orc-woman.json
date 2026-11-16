@@ -1,0 +1,1011 @@
+[
+ {
+  "id": "orc-woman/melee",
+  "race": "orc",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "tsundere",
+  "temperament": "Defiant",
+  "rags_cut": "bare",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Orc pit-brawler thrall",
+  "before": "brawled in border-town pits for coin and swore she would never lose",
+  "personality": "prickly, proud, hot-tempered",
+  "expression": "an angry, defiant glare",
+  "look": "light sage-green orc skin, a high black ponytail, fierce narrowed amber eyes, sharp brows, a sharp chin, two small lower tusks, a mature face",
+  "body_note": "a tall slender build: a firm full bust, a toned bare midriff, long strong legs",
+  "rags": "a short ash wrap top tied at the back, short frayed dun shorts, bare feet",
+  "restraints": "plain rough iron manacles on both wrists, dark and worn, not joined",
+  "keepsake": "a red-dyed bone bead in her ponytail",
+  "job_piece": "a padded training-dummy arm",
+  "colors": [
+   [
+    "ash",
+    "#a7a298"
+   ],
+   [
+    "dun",
+    "#977f5e"
+   ],
+   [
+    "red",
+    "#b8323a"
+   ]
+  ],
+  "height_cm": 180
+ },
+ {
+  "id": "orc-woman/ranged",
+  "race": "orc",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "masochist",
+  "temperament": "Masochistic",
+  "rags_cut": "covered",
+  "moved_from": "Cheerful survivor",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "persona_word": "hardy toiler",
+  "name": "Orc boar-hunter thrall",
+  "before": "hunted boar with bow and spear for her clan and loved the longest, hardest drives",
+  "personality": "a hardy toiler: tireless, cheerful, glad of hard work and heavy loads",
+  "expression": "a broad, satisfied grin, glad of the hard work",
+  "look": "warm grass-green orc skin, a thick black braid coiled round her head, bright eager brown eyes, strong brows, a wide grin, two strong lower tusks, a mature face",
+  "body_note": "an athletic build: broad strong shoulders, a firm full bust, hard arms and thighs",
+  "rags": "a long-sleeved faded oatmeal tunic to the knee, belted tight with a cloth strip, the sleeves pushed up, bare feet",
+  "restraints": "a rawhide collar, stitched and tied with cord, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "an orange-dyed feather in her braid",
+  "job_piece": "a bundle of arrow shafts to fletch",
+  "colors": [
+   [
+    "oatmeal",
+    "#cdbc9a"
+   ],
+   [
+    "dun belt",
+    "#8f7d60"
+   ],
+   [
+    "orange",
+    "#dd7a30"
+   ]
+  ],
+  "height_cm": 181
+ },
+ {
+  "id": "orc-woman/magic",
+  "race": "orc",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "covered",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Orc battle-witch thrall",
+  "before": "threw fire for a warband in three wars and walked out of the last one in chains",
+  "personality": "stoic, patient, unbreakable",
+  "expression": "a calm, tired, steady look",
+  "look": "deep forest-green orc skin, long black hair streaked with grey in a thick plait, steady grey eyes, a firm mouth, strong lower tusks, a mature face",
+  "body_note": "a curvy, strong build: a full bust, a narrow waist, wide hips",
+  "rags": "a long-sleeved faded grey dress to the ankle, belted with a cloth strip, bare feet",
+  "restraints": "heavy iron manacles on both wrists joined by a short iron chain, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "a copper ring through one ear",
+  "job_piece": "a flask of glowing green reagent",
+  "colors": [
+   [
+    "grey",
+    "#8f8b85"
+   ],
+   [
+    "bone belt",
+    "#d3c9b4"
+   ],
+   [
+    "copper",
+    "#b56d3a"
+   ]
+  ],
+  "height_cm": 175
+ },
+ {
+  "id": "orc-woman/spirit",
+  "race": "orc",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "gyaru",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Orc lucky-charm seller thrall",
+  "before": "sold good-luck charms at a crossroads fair and chatted up every passer-by",
+  "personality": "bubbly, chatty, sunny",
+  "expression": "a big, bright grin",
+  "look": "bright jade-green orc skin, long wavy honey-blonde hair with sun-bleached ends in a high ponytail, bright laughing gold eyes, long lashes, a wide grin, two small lower tusks, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, round hips",
+  "rags": "a faded oatmeal cloth wrapped snug round her bust and waist and knotted at the side, snug knee-length grey breeches, bare feet",
+  "restraints": "none",
+  "keepsake": "a pink glass bead bracelet",
+  "job_piece": "a carved spirit charm",
+  "colors": [
+   [
+    "oatmeal",
+    "#cbb995"
+   ],
+   [
+    "grey",
+    "#8e8b85"
+   ],
+   [
+    "pink",
+    "#e07aa0"
+   ]
+  ],
+  "height_cm": 172
+ },
+ {
+  "id": "orc-woman/nature",
+  "race": "orc",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "fitted",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Orc mushroom-forager thrall",
+  "before": "foraged mushrooms in the deep woods and knew which ones would kill a man",
+  "personality": "calm, wry, unbothered, big-sisterly",
+  "expression": "a calm, amused half-smile",
+  "look": "cool sage-green orc skin, long straight dark-brown hair worn loose, calm half-lidded hazel eyes, high cheekbones, a long jaw, a wry smile, two small lower tusks, a woman in her thirties",
+  "body_note": "a tall slender build: a firm full bust, a narrow waist, long legs",
+  "rags": "a faded dun tunic wrapped snug and belted tight, snug grey leggings, bare feet",
+  "restraints": "a rough rawhide collar, stitched and tied with cord, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and a heavy iron chain round her waist, hanging loose at one hip",
+  "keepsake": "a faded indigo headband",
+  "job_piece": "a basket of mushrooms on one hip",
+  "colors": [
+   [
+    "dun",
+    "#988464"
+   ],
+   [
+    "grey",
+    "#8c8984"
+   ],
+   [
+    "indigo",
+    "#3c4a8a"
+   ]
+  ],
+  "height_cm": 179
+ },
+ {
+  "id": "orc-woman/athletics",
+  "race": "orc",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "strict disciplinarian",
+  "temperament": "Earnest worker",
+  "rags_cut": "open",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Orc war-camp drill-sergeant thrall",
+  "before": "drilled a war camp's recruits in running and wrestling every dawn",
+  "personality": "strict, earnest, hard-working",
+  "expression": "a focused, satisfied look",
+  "look": "deep olive-green orc skin, short black hair slicked back, sharp grey eyes, straight heavy brows, a firm mouth, two short lower tusks, a mature face",
+  "body_note": "a curvy, strong build: a full bust, a narrow waist, strong arms and thighs, olive-green cleavage",
+  "rags": "a sleeveless faded oatmeal tunic with a low open neck, belted with a cloth strip, knee-length dun breeches, bare feet",
+  "restraints": "none",
+  "keepsake": "a brass whistle on a cord",
+  "job_piece": "a sack of grain on one shoulder",
+  "colors": [
+   [
+    "oatmeal",
+    "#cab994"
+   ],
+   [
+    "dun",
+    "#937f5f"
+   ],
+   [
+    "brass",
+    "#b28f42"
+   ]
+  ],
+  "height_cm": 177
+ },
+ {
+  "id": "orc-woman/mining",
+  "race": "orc",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "airhead",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Orc tin-miner thrall",
+  "before": "dug tin in a hill mine and once wandered out through a tunnel nobody knew about",
+  "personality": "dreamy, cheerful, easily distracted",
+  "expression": "a big, bright, dreamy grin",
+  "look": "pale spring-green orc skin smudged with dust, long tangled black hair in a loose braid, dreamy half-lidded grey eyes, a long nose, a wide happy smile, small lower tusks, a woman in her thirties",
+  "body_note": "a tall slender build: a firm bust, a narrow waist, long dusty legs",
+  "rags": "a dust-grey tunic wrapped snug and belted with a cloth strip, snug dun breeches, bare feet",
+  "restraints": "none",
+  "keepsake": "a buttercup-yellow ribbon in her braid",
+  "job_piece": "a short pick",
+  "colors": [
+   [
+    "dust grey",
+    "#8f8b84"
+   ],
+   [
+    "dun",
+    "#95805f"
+   ],
+   [
+    "buttercup",
+    "#e8c43a"
+   ]
+  ],
+  "height_cm": 178
+ },
+ {
+  "id": "orc-woman/cooking",
+  "race": "orc",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "athletic",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "bare",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Orc roast-pit cook thrall",
+  "before": "turned whole boars on a feast-day roasting pit and sang while she basted them",
+  "personality": "loud, sunny, bouncing",
+  "expression": "a big, bright grin, mid-laugh",
+  "look": "bright leaf-green orc skin with freckles, short spiky dark-red hair, sparkling brown eyes, a wide open laugh, big lower tusks, a mature face",
+  "body_note": "an athletic build: a firm full bust, a toned bare midriff, strong legs",
+  "rags": "a short oatmeal wrap top tied at one shoulder, a short frayed ash skirt, a smoke-stained cloth at her hip, bare feet",
+  "restraints": "none",
+  "keepsake": "a sky-blue kerchief round her wrist",
+  "job_piece": "a long wooden basting spoon",
+  "colors": [
+   [
+    "oatmeal",
+    "#ccbb98"
+   ],
+   [
+    "ash",
+    "#a7a298"
+   ],
+   [
+    "sky blue",
+    "#6ea8d8"
+   ]
+  ],
+  "height_cm": 176
+ },
+ {
+  "id": "orc-woman/crafting",
+  "race": "orc",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "ojou-sama",
+  "temperament": "Captured noble",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Orc jewel-setter thrall",
+  "before": "a warlord's daughter who set jewels into her own crowns for amusement",
+  "personality": "haughty, prim, offended by everything",
+  "expression": "a haughty, offended look down her nose",
+  "look": "smooth deep jade-green orc skin, long sleek black hair with a straight fringe, haughty half-lidded gold eyes, a fine straight nose, dark-rose lips, two small polished lower tusks, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, round hips",
+  "rags": "a faded bone linen dress fitted close at the waist with a cloth sash, falling to the shin, the sleeves pushed up, bare feet",
+  "restraints": "a broad flat iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a pearl earring",
+  "job_piece": "a small tray of uncut stones in one hand",
+  "colors": [
+   [
+    "bone",
+    "#ddd5c2"
+   ],
+   [
+    "dun sash",
+    "#8f7c60"
+   ],
+   [
+    "pearl",
+    "#ece7da"
+   ]
+  ],
+  "height_cm": 174
+ },
+ {
+  "id": "orc-woman/tailoring",
+  "race": "orc",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "smug tease",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Orc seamstress thrall",
+  "before": "sewed dresses for a tavern's dancers and flirted with every customer who came for a fitting",
+  "personality": "teasing, playful, smug",
+  "expression": "a warm, knowing wink",
+  "look": "warm moss-green orc skin, long sleek black waves over one shoulder, teasing heavy-lidded green eyes, arched brows, full red lips, a beauty mark by the mouth, two small lower tusks, a mature face",
+  "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide hips",
+  "rags": "a faded ash linen dress fitted snug to the waist and hips with a cloth belt, falling to the knee, bare feet",
+  "restraints": "a thin hammered iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a magenta silk ribbon in her hair",
+  "job_piece": "a folded dress with a needle and thread stuck in it",
+  "colors": [
+   [
+    "ash",
+    "#a8a399"
+   ],
+   [
+    "dun belt",
+    "#8e7b5f"
+   ],
+   [
+    "magenta",
+    "#b83a7a"
+   ]
+  ],
+  "height_cm": 175
+ },
+ {
+  "id": "orc-woman/survival",
+  "race": "orc",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "yandere",
+  "temperament": "Obsessive",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Orc runaway-tracker thrall",
+  "before": "tracked runaways for a bounty house and never once lost a trail",
+  "personality": "sweet, fixated, possessive",
+  "expression": "a sweet smile with intense, fixed eyes",
+  "look": "pale ashen-green orc skin, long straight dark-violet hair with long side locks, wide fixed pale-gold eyes that never blink, sharp cheekbones, a long jaw, a sweet thin smile, small lower tusks, a woman in her thirties",
+  "body_note": "a tall slender build: a firm full bust, a narrow waist, long legs, ashen-green cleavage",
+  "rags": "a sleeveless faded grey tunic with a low open neck, belted with a cloth strip, knee-length, snug dun leggings, bare feet",
+  "restraints": "a rawhide cord collar, knotted, worn and stained, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a strand of someone's hair braided with black thread round her finger",
+  "job_piece": "a bundle of firewood against one hip",
+  "colors": [
+   [
+    "grey",
+    "#9a968e"
+   ],
+   [
+    "dun",
+    "#96805f"
+   ],
+   [
+    "black thread",
+    "#26262c"
+   ]
+  ],
+  "height_cm": 180
+ },
+ {
+  "id": "orc-woman/artistry",
+  "race": "orc",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "hot-blooded",
+  "temperament": "Defiant",
+  "rags_cut": "covered",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists with the chain between them snapped, broken links trailing"
+  ],
+  "collar": "none",
+  "name": "Orc war-drummer thrall",
+  "before": "beat the war drums for a clan army and swore to drum its return",
+  "personality": "fiery, loud, defiant",
+  "expression": "an angry, defiant glare, the teeth gritted",
+  "look": "deep pine-green orc skin, a big wild mane of dark-red hair tied back with cloth, furious amber eyes, heavy brows, a wide strong mouth, big lower tusks, a mature face",
+  "body_note": "a voluptuous, strong build: a heavy full bust, thick arms, wide hips",
+  "rags": "a long-sleeved faded dun dress to the shin, belted tight with a cloth strip, the sleeves pushed up, bare feet",
+  "restraints": "heavy iron manacles on both wrists with the chain between them snapped, broken links trailing from each",
+  "keepsake": "a teal cloth band round her brow",
+  "job_piece": "a small hand drum",
+  "colors": [
+   [
+    "dun",
+    "#9a8565"
+   ],
+   [
+    "bone belt",
+    "#d6ccb8"
+   ],
+   [
+    "teal",
+    "#2f8a8a"
+   ]
+  ],
+  "height_cm": 178
+ },
+ {
+  "id": "orc-woman/negotiation",
+  "race": "orc",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "thick",
+  "furry": "none",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "open",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Orc cattle-trader thrall",
+  "before": "traded cattle at the steppe fairs and always gave too good a price",
+  "personality": "gentle, soft, eager to please",
+  "expression": "a soft, eager-to-please smile",
+  "look": "soft moss-green orc skin, long soft brown hair in a low braid, gentle round brown eyes, round cheeks, two short blunt lower tusks, a woman in her thirties",
+  "body_note": "a thick, strong build: broad shoulders, a heavy full bust, a soft belly, wide hips, thick thighs",
+  "rags": "a sleeveless oatmeal tunic with a deep scooped neck, belted under the bust with a cloth strip, knee-length, bare feet",
+  "restraints": "none",
+  "keepsake": "a lilac ribbon in her braid",
+  "job_piece": "a notched tally stick in one hand",
+  "colors": [
+   [
+    "oatmeal",
+    "#ccbb98"
+   ],
+   [
+    "dun",
+    "#917d5e"
+   ],
+   [
+    "lilac",
+    "#b49ad0"
+   ]
+  ],
+  "height_cm": 184
+ },
+ {
+  "id": "orc-woman/leadership",
+  "race": "orc",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "sadist",
+  "temperament": "Menacing",
+  "rags_cut": "fitted",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Orc warband-captain thrall",
+  "before": "ran a raiding warband by fear and enjoyed every minute of it",
+  "personality": "silky, patient, cruel",
+  "expression": "a calm, chilling smile",
+  "look": "dark teal-green orc skin, a sleek black bob trimmed sharp at the jaw, cold half-lidded crimson eyes, sharp cheekbones, dark lips, strong lower tusks, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, round hips",
+  "rags": "a faded grey tunic wrapped snug and belted tight with a cloth sash, snug dun breeches, bare feet",
+  "restraints": "rough rawhide cuffs at both wrists tied together with cord, and a broad rawhide collar, stitched and tied with cord, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a silver hoop in one ear",
+  "job_piece": "a wooden bucket of water",
+  "colors": [
+   [
+    "grey",
+    "#908c86"
+   ],
+   [
+    "dun",
+    "#95805f"
+   ],
+   [
+    "silver",
+    "#c3c6cb"
+   ]
+  ],
+  "height_cm": 182
+ },
+ {
+  "id": "orc-woman/intimidation",
+  "race": "orc",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "schemer",
+  "temperament": "Schemer",
+  "rags_cut": "open",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Orc loan-shark thrall",
+  "before": "lent money at ruinous rates in a river port and collected through hired fists",
+  "personality": "sly, cool, calculating",
+  "expression": "a sly, knowing smirk",
+  "look": "smooth olive-green orc skin, thick black curls pinned up, narrow sly amber eyes with sharp liner, a crooked smirk, two small lower tusks, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, round hips, olive-green cleavage",
+  "rags": "a sleeveless faded bone tunic with a deep V neck, belted with a cloth sash, knee-length, bare feet",
+  "restraints": "iron manacles on both wrists joined by a short iron chain, and a rawhide cord collar, knotted and stained, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a gold coin pinned in her hair",
+  "job_piece": "a closed ledger and a reed pen",
+  "colors": [
+   [
+    "bone",
+    "#ddd4c1"
+   ],
+   [
+    "grey sash",
+    "#918d87"
+   ],
+   [
+    "gold",
+    "#d4a640"
+   ]
+  ],
+  "height_cm": 176
+ },
+ {
+  "id": "orc-woman/lore",
+  "race": "orc",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "earnest hard worker",
+  "temperament": "Earnest worker",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Orc chronicle-scribe thrall",
+  "before": "copied the clan chronicles in a hill-fort library by lamplight",
+  "personality": "earnest, diligent, proud of neat work",
+  "expression": "a focused, satisfied look",
+  "look": "warm yellow-green orc skin, thick dark-brown hair in a neat crown braid, earnest brown eyes behind round wire spectacles, strong brows, two small lower tusks, a mature face",
+  "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide hips, ink-stained fingers",
+  "rags": "a faded oatmeal dress fitted snug at the waist with a cloth belt, the ink-stained sleeves rolled, falling to the shin, bare feet",
+  "restraints": "none",
+  "keepsake": "a deep-blue glass ink-pot charm on a cord",
+  "job_piece": "a stack of scrolls in one arm",
+  "colors": [
+   [
+    "oatmeal",
+    "#cbb995"
+   ],
+   [
+    "dun belt",
+    "#8f7c60"
+   ],
+   [
+    "deep blue",
+    "#2e4f8f"
+   ]
+  ],
+  "height_cm": 176
+ },
+ {
+  "id": "orc-woman/smithing",
+  "race": "orc",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "tomboy",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Orc axe-smith thrall",
+  "before": "forged axes for her clan's warriors and swore she would forge one for her own escape",
+  "personality": "blunt, tough, furious",
+  "expression": "an angry, defiant glare, soot on her cheek",
+  "look": "deep olive-green orc skin smudged with soot, a short choppy black crop, fierce narrowed dark eyes, heavy brows, a hard jaw, strong lower tusks, a mature face",
+  "body_note": "a curvy, strong build: a full bust, a narrow waist, hard arms, wide hips",
+  "rags": "a scorched oatmeal shirt knotted snug under the bust, snug soot-grey breeches, a scorched cloth round one forearm, bare feet",
+  "restraints": "a riveted iron collar with an iron ring at its front, hanging loose and low on her collarbones with clear space at her throat, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "keepsake": "a cobalt-blue cloth headband",
+  "job_piece": "a pair of iron tongs",
+  "colors": [
+   [
+    "oatmeal",
+    "#cab993"
+   ],
+   [
+    "soot grey",
+    "#6e6a65"
+   ],
+   [
+    "cobalt",
+    "#2f56a6"
+   ]
+  ],
+  "height_cm": 179
+ },
+ {
+  "id": "orc-woman/roguery",
+  "race": "orc",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "delinquent",
+  "temperament": "Defiant",
+  "rags_cut": "bare",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Orc slum-gang thief thrall",
+  "before": "ran a gang of thieves in a river port's slums and spat at the judge who sentenced her",
+  "personality": "brash, rebellious, scornful",
+  "expression": "an angry, defiant glare, the lip curled",
+  "look": "bright lime-green orc skin, a spiky black undercut with a long side fringe, fierce narrowed yellow eyes, a crooked nose, big lower tusks, a mature face",
+  "body_note": "a voluptuous build: a heavy full bust, a toned bare midriff, wide hips, thick thighs",
+  "rags": "a short ash-grey wrap top tied at the back, short frayed dun shorts, bare feet",
+  "restraints": "a broad, heavy iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and a heavy iron chain round her waist, hanging at one hip",
+  "keepsake": "a violet cloth band round one bicep",
+  "job_piece": "a wooden pail",
+  "colors": [
+   [
+    "ash grey",
+    "#a29e95"
+   ],
+   [
+    "dun",
+    "#977f5e"
+   ],
+   [
+    "violet",
+    "#7a4fa8"
+   ]
+  ],
+  "height_cm": 178
+ },
+ {
+  "id": "orc-woman/animal-handling",
+  "race": "orc",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Orc goat-drover thrall",
+  "before": "drove goat herds through the high passes alone, a month at a time",
+  "personality": "cool, silent, self-contained",
+  "expression": "a cool, blank, unreadable face",
+  "look": "cool grey-green orc skin, short straight ash-blonde hair with a side fringe, narrow pale-blue eyes, high sharp cheekbones, a straight unsmiling mouth, small lower tusks, a mature face",
+  "body_note": "a tall slender build: a firm full bust, a narrow waist, long legs",
+  "rags": "a long-sleeved faded grey wool dress to the shin, belted with a cloth strip, rough foot wraps",
+  "restraints": "a hinged iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a small moss-green felt flower pinned to her dress",
+  "job_piece": "a pail of goat's milk",
+  "colors": [
+   [
+    "grey wool",
+    "#8f8c87"
+   ],
+   [
+    "foot-wrap tan",
+    "#b39d7b"
+   ],
+   [
+    "moss green",
+    "#5b7a3a"
+   ]
+  ],
+  "height_cm": 180
+ },
+ {
+  "id": "orc-woman/doctor",
+  "race": "orc",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "curvy",
+  "furry": "none",
+  "archetype_family": "sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "open",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Orc camp-nurse thrall",
+  "before": "nursed a warband's sick and hurt and loved its old chief like a father",
+  "personality": "warm, doting, loyal",
+  "expression": "a warm, devoted smile",
+  "look": "soft sage-green orc skin, long thick dark-brown hair loose over one shoulder, warm doting amber eyes, a straight nose, a soft smile, two small rounded lower tusks, a woman in her thirties",
+  "body_note": "a curvy build: a full bust, a narrow waist, round hips, sage-green cleavage",
+  "rags": "a sleeveless faded bone tunic with a low scooped neck, belted with a cloth strip, knee-length, a pouch of bandages at her hip, bare feet",
+  "restraints": "none",
+  "keepsake": "a peach ribbon round her wrist",
+  "job_piece": "a roll of clean bandages",
+  "colors": [
+   [
+    "bone",
+    "#ddd5c2"
+   ],
+   [
+    "dun belt",
+    "#917d5e"
+   ],
+   [
+    "peach",
+    "#e7a07a"
+   ]
+  ],
+  "height_cm": 174
+ },
+ {
+  "id": "orc-woman/alchemy",
+  "race": "orc",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   168,
+   186
+  ],
+  "body": "voluptuous",
+  "furry": "none",
+  "archetype_family": "gruff grump",
+  "temperament": "Resentful",
+  "rags_cut": "covered",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Orc soap-boiler thrall",
+  "before": "boiled soap and lye in a town workshop and hated every customer",
+  "personality": "sour, grumbling, bitter",
+  "expression": "a seething, resentful scowl",
+  "look": "dark mossy-green orc skin, thick grey-streaked black hair in a rough bun, small sour narrowed brown eyes, heavy brows, a downturned mouth, strong lower tusks, a mature face",
+  "body_note": "a voluptuous build: a heavy full bust, thick arms, wide hips",
+  "rags": "a long-sleeved stained grey-brown dress to the shin, belted with a cloth strip, the sleeves rolled, bare feet",
+  "restraints": "plain rough iron manacles on both wrists, dark and worn, not joined",
+  "keepsake": "a wine-red cloth flower pinned in her bun",
+  "job_piece": "a flask of cloudy reagent",
+  "colors": [
+   [
+    "grey-brown",
+    "#857868"
+   ],
+   [
+    "bone belt",
+    "#d2c8b4"
+   ],
+   [
+    "wine red",
+    "#7d2a3e"
+   ]
+  ],
+  "height_cm": 180
+ }
+]

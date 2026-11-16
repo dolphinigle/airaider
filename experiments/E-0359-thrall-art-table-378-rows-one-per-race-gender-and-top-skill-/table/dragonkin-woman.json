@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "dragonkin-woman/melee",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "horns",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Dragonkin tourney-fighter thrall",
+  "before": "fought in tourney rings for prize hams and laughed through every loss",
+  "personality": "sunny, loud, irrepressible",
+  "expression": "a big, bright grin with small fangs",
+  "look": "a human face, a thick wavy mane of coral-pink hair tied high, warm tan skin, bright gold eyes with slit pupils, a wide laughing mouth with small fangs, short curved coral horns, a mature face",
+  "body_note": "a voluptuous, strong build: a heavy full bust, a narrow waist, wide hips, thick strong thighs, a thick coral-scaled dragon tail",
+  "rags": "a faded oatmeal wrap bound snug round her bust and ribs and belted with a knotted cloth, snug ragged knee breeches, bare feet",
+  "restraints": "none",
+  "keepsake": "a sunny yellow cloth band round one wrist",
+  "job_piece": "a training dummy's padded arm",
+  "colors": [
+   [
+    "oatmeal",
+    "#cbbb99"
+   ],
+   [
+    "grey",
+    "#8c8983"
+   ],
+   [
+    "yellow",
+    "#e0b736"
+   ]
+  ],
+  "height_cm": 174
+ },
+ {
+  "id": "dragonkin-woman/ranged",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "curvy",
+  "furry": "horns",
+  "archetype_family": "tsundere",
+  "temperament": "Defiant",
+  "rags_cut": "bare",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "broken",
+   "front": "plain"
+  },
+  "name": "Dragonkin sky-archer thrall",
+  "before": "shot for a mountain hold from its watchtowers and swore at the captain who surrendered it",
+  "personality": "proud, prickly, furious at her chains",
+  "expression": "an angry, defiant glare, the fangs bared",
+  "look": "a human face, long cherry-red hair in two high tails, fair skin, fierce green eyes with slit pupils, sharp drawn brows, a stubborn mouth, short swept-back black horns, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, wide hips, strong legs, a long red-scaled dragon tail",
+  "rags": "a short wrap top of faded dun cloth knotted at the front, short ragged sackcloth shorts, her midriff and legs bare, bare feet",
+  "restraints": "a broad hinged iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, a snapped chain of a few broken links hanging from it, iron fetters at both ankles joined by a short chain, and heavy iron manacles on both wrists joined by a short chain",
+  "keepsake": "a faded blue watchtower pennant tied round one horn",
+  "job_piece": "a bundle of arrow shafts to fletch",
+  "colors": [
+   [
+    "dun",
+    "#978368"
+   ],
+   [
+    "sackcloth",
+    "#b5a27e"
+   ],
+   [
+    "faded blue",
+    "#5b7fae"
+   ]
+  ],
+  "height_cm": 172
+ },
+ {
+  "id": "dragonkin-woman/magic",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "athletic",
+  "furry": "horns",
+  "archetype_family": "sadist",
+  "temperament": "Menacing",
+  "rags_cut": "fitted",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "broken",
+   "front": "plain"
+  },
+  "name": "Dragonkin flame-witch thrall",
+  "before": "burned villages for a warlord and smiled as she did it",
+  "personality": "soft-spoken, cruel, dangerous",
+  "expression": "a calm, chilling smile, the slit pupils narrow",
+  "look": "a human face, long straight jet-black hair with an ember-orange underlayer, very pale skin, cold orange eyes with slit pupils, a thin calm smile, long black horns curving back, a mature face",
+  "body_note": "an athletic build: strong shoulders, a firm medium bust, a toned waist, strong legs, a long black-scaled dragon tail",
+  "rags": "a faded charcoal-grey linen shirt wrapped snug with long sleeves, belted tight with a knotted cloth, snug ragged breeches, bare feet",
+  "restraints": "a thick riveted iron collar hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, a snapped chain of a few broken links hanging from it, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "keepsake": "a gold ring on one finger",
+  "job_piece": "a flask of glowing reagent",
+  "colors": [
+   [
+    "charcoal grey",
+    "#6e6b67"
+   ],
+   [
+    "ash",
+    "#a9a397"
+   ],
+   [
+    "gold",
+    "#c8a03b"
+   ]
+  ],
+  "height_cm": 176
+ },
+ {
+  "id": "dragonkin-woman/spirit",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "slender",
+  "furry": "horns",
+  "archetype_family": "lazy / laid-back",
+  "temperament": "Unruffled",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Dragonkin cloud-reader thrall",
+  "before": "read the weather in the clouds for a mountain shrine and napped through most of her duties",
+  "personality": "lazy, relaxed, quietly amused",
+  "expression": "a calm, amused half-smile, the eyes half closed",
+  "look": "a human face, long loose lavender-grey hair, fair skin, sleepy half-lidded silver eyes with slit pupils, a lazy smile, slender pale horns swept back, a mature face",
+  "body_note": "a slender build: long legs, a slim waist, a modest bust, a slim pale-grey-scaled dragon tail",
+  "rags": "a faded grey linen shirt with a low, loose neckline slipping off one shoulder, belted with a knotted cloth, ragged knee breeches, bare feet",
+  "restraints": "plain iron manacles on both wrists, nothing between them",
+  "keepsake": "a sky-blue silk cord tied round one horn",
+  "job_piece": "a carved spirit charm on a cord",
+  "colors": [
+   [
+    "grey linen",
+    "#918d87"
+   ],
+   [
+    "oatmeal",
+    "#c9b997"
+   ],
+   [
+    "sky blue",
+    "#79add6"
+   ]
+  ],
+  "height_cm": 175
+ },
+ {
+  "id": "dragonkin-woman/nature",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "horns",
+  "archetype_family": "chuunibyou",
+  "temperament": "Dramatic",
+  "rags_cut": "covered",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy wooden block locked round one ankle"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Dragonkin rose-gardener thrall",
+  "before": "tended a lord's rose garden and announced herself the Thorn Queen to anyone who would listen",
+  "personality": "grand, theatrical, sure she is destined for more",
+  "expression": "a wide, theatrical smile, one hand at her brow",
+  "look": "a human face, long wavy moss-green hair falling past her hips, fair skin, bright magenta eyes with slit pupils, a dramatic arched brow, short branching antler-like horns, a mature face",
+  "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide hips, full thighs, a thick moss-green-scaled dragon tail",
+  "rags": "a long faded oatmeal linen dress with long sleeves, belted with a knotted cloth, the hem frayed, bare feet",
+  "restraints": "a rawhide cord collar, knotted and worn tan, hanging loose and low like a necklace on her collarbones with clear space at her throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and a heavy wooden block locked round one ankle",
+  "keepsake": "a dried crimson rose tucked behind one horn",
+  "job_piece": "a small clay watering pot",
+  "colors": [
+   [
+    "oatmeal",
+    "#ccbc9a"
+   ],
+   [
+    "ash",
+    "#a8a296"
+   ],
+   [
+    "crimson rose",
+    "#a8283c"
+   ]
+  ],
+  "height_cm": 177
+ },
+ {
+  "id": "dragonkin-woman/athletics",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "curvy",
+  "furry": "horns",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Dragonkin cliff-climber thrall",
+  "before": "climbed the sea cliffs for gull eggs every spring and never once fell",
+  "personality": "stoic, quiet, tireless",
+  "expression": "a calm, tired, steady look",
+  "look": "a human face, a short choppy ash-blonde crop, sun-browned skin, steady grey eyes with slit pupils, a firm closed mouth, a few small grey scales along the cheekbones, short thick grey horns, a mature face",
+  "body_note": "a curvy, strong build: strong shoulders, toned arms, a full bust, a toned waist, wide hips, strong legs, a thick grey-scaled dragon tail",
+  "rags": "a sleeveless faded sackcloth shirt with a deep open neckline, belted with a knotted cloth, ragged grey breeches, bare feet",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "a sea-green glass float bead on a cord round her wrist",
+  "job_piece": "a small cask on one shoulder",
+  "colors": [
+   [
+    "sackcloth",
+    "#b4a17e"
+   ],
+   [
+    "grey",
+    "#8c8983"
+   ],
+   [
+    "sea green",
+    "#3e9a86"
+   ]
+  ],
+  "height_cm": 177
+ },
+ {
+  "id": "dragonkin-woman/mining",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "horns",
+  "archetype_family": "sweetheart",
+  "temperament": "Devoted",
+  "rags_cut": "covered",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Dragonkin gold-panner thrall",
+  "before": "panned for gold in mountain streams with her whole family and sang while she worked",
+  "personality": "sweet, warm, devoted",
+  "expression": "a warm, devoted smile",
+  "look": "a human face, long wavy chestnut-brown hair in a loose low braid, warm golden-tan skin, gentle brown eyes with slit pupils, a soft smile, short curled bronze horns, a mature face",
+  "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide round hips, soft thighs, a thick bronze-scaled dragon tail",
+  "rags": "a long faded dun wool dress with the sleeves pushed up, belted with a knotted cloth, the hem damp and frayed, bare feet",
+  "restraints": "none",
+  "keepsake": "a rose-pink quartz pebble on a cord round her wrist",
+  "job_piece": "a wide wooden panning dish",
+  "colors": [
+   [
+    "dun",
+    "#968267"
+   ],
+   [
+    "oatmeal",
+    "#c9b997"
+   ],
+   [
+    "rose quartz",
+    "#dc9aa8"
+   ]
+  ],
+  "height_cm": 172
+ },
+ {
+  "id": "dragonkin-woman/cooking",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "horns",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Dragonkin pastry-cook thrall",
+  "before": "made pastries for a palace kitchen and never once smiled at a compliment",
+  "personality": "cool, precise, unreadable",
+  "expression": "a cool, blank, unreadable face",
+  "look": "a human face, long straight dark-teal hair tied back in a low knot, pale skin, cool grey-green eyes with slit pupils, a thin unreadable mouth, short sharp teal horns, a mature face",
+  "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide hips, full thighs, a thick teal-scaled dragon tail",
+  "rags": "a faded bone linen shirt wrapped snug and belted with a knotted cloth, the sleeves rolled, a snug wrap skirt to the calf, a dusting of flour, bare feet",
+  "restraints": "rough rawhide cuffs on both wrists, tied with cord, nothing joining them",
+  "keepsake": "a lilac ribbon tied round her knot of hair",
+  "job_piece": "a tray of fresh pastries",
+  "colors": [
+   [
+    "bone",
+    "#ddd3be"
+   ],
+   [
+    "grey",
+    "#8f8b85"
+   ],
+   [
+    "lilac",
+    "#ac90cf"
+   ]
+  ],
+  "height_cm": 173
+ },
+ {
+  "id": "dragonkin-woman/crafting",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "curvy",
+  "furry": "horns",
+  "archetype_family": "mysterious",
+  "temperament": "Cold",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Dragonkin jewel-setter thrall",
+  "before": "set gems for a jewellers' guild and never told anyone where she came from",
+  "personality": "silent, guarded, unreadable",
+  "expression": "a cool, blank stare",
+  "look": "a human face, long straight ink-blue hair with a fringe over one eye, very pale skin, cool violet eyes with slit pupils, a small closed mouth, long slender black horns swept back, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, wide hips, shapely legs, a long midnight-blue-scaled dragon tail",
+  "rags": "a sleeveless faded ash shirt with a low, loose neckline, belted with a knotted cloth, ragged grey breeches, bare feet",
+  "restraints": "a thin hammered iron collar hanging loose and low on her collarbones with clear space at her throat, with an iron ring at its front",
+  "keepsake": "a single ruby stud in one ear",
+  "job_piece": "a small tray of rough gems",
+  "colors": [
+   [
+    "ash",
+    "#aba599"
+   ],
+   [
+    "grey",
+    "#8a8781"
+   ],
+   [
+    "ruby",
+    "#a3243c"
+   ]
+  ],
+  "height_cm": 174
+ },
+ {
+  "id": "dragonkin-woman/tailoring",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "curvy",
+  "furry": "horns",
+  "archetype_family": "tough survivor",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Dragonkin sail-mender thrall",
+  "before": "mended sails for a fishing fleet and rowed home alone the night her boat went down",
+  "personality": "tough, steady, quietly enduring",
+  "expression": "a calm, tired, steady look",
+  "look": "a human face, shoulder-length wind-tangled copper hair, weathered tan skin with freckles, steady sea-grey eyes with slit pupils, a straight firm mouth, short weathered brown horns, a mature woman's face in her thirties",
+  "body_note": "a curvy, strong build: strong shoulders, a full bust, a narrow waist, wide hips, strong legs, a thick copper-scaled dragon tail",
+  "rags": "a faded sailcloth shirt wrapped snug and belted with a knotted cloth, snug rolled-up ash trousers, bare feet",
+  "restraints": "none",
+  "keepsake": "a cobalt glass float bead on a cord at her belt",
+  "job_piece": "a bundle of sailcloth with a big needle through it",
+  "colors": [
+   [
+    "sailcloth",
+    "#d4c8ab"
+   ],
+   [
+    "ash",
+    "#a9a397"
+   ],
+   [
+    "cobalt",
+    "#2c50a0"
+   ]
+  ],
+  "height_cm": 175
+ },
+ {
+  "id": "dragonkin-woman/survival",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "slender",
+  "furry": "horns",
+  "archetype_family": "femme fatale",
+  "temperament": "Charmer",
+  "rags_cut": "covered",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Dragonkin desert-scout thrall",
+  "before": "scouted the dunes for a caravan prince and charmed her way out of every ambush",
+  "personality": "smooth, sultry, dangerously charming",
+  "expression": "a warm, knowing wink",
+  "look": "a human face, long sleek black hair in a loose side braid, warm bronze skin, half-lidded amber eyes with slit pupils lined with kohl, full lips in a slow smile, long smooth sand-gold horns curving back, a mature face",
+  "body_note": "a slender build: long legs, a slim waist, a modest bust, a long sand-gold-scaled dragon tail",
+  "rags": "a long faded flax linen dress with long sleeves, belted low at the hips with a knotted cloth, bare feet",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "a turquoise bead anklet",
+  "job_piece": "a full water skin",
+  "colors": [
+   [
+    "flax",
+    "#cdbf98"
+   ],
+   [
+    "dun",
+    "#958166"
+   ],
+   [
+    "turquoise",
+    "#36a7a0"
+   ]
+  ],
+  "height_cm": 176
+ },
+ {
+  "id": "dragonkin-woman/artistry",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "horns",
+  "archetype_family": "tomboy",
+  "temperament": "Defiant",
+  "rags_cut": "fitted",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Dragonkin sculptor thrall",
+  "before": "carved marble in a city workshop and threw a chisel at the slaver who bought her",
+  "personality": "tough, hot-tempered, stubborn",
+  "expression": "a sullen, angry glare, the jaw set",
+  "look": "a human face, a short messy dark-auburn crop with marble dust in it, ruddy fair skin, fierce amber eyes with slit pupils, thick drawn brows, a set jaw, short thick dark-red horns, a mature face",
+  "body_note": "a voluptuous, strong build: strong shoulders, thick muscular arms, a heavy full bust, wide hips, thick thighs, a thick dark-red-scaled dragon tail",
+  "rags": "a faded stone-grey linen shirt wrapped snug with the sleeves rolled, belted tight with a knotted cloth, snug ragged breeches, dusty bare feet",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "a faded orange headscarf knotted round one wrist",
+  "job_piece": "a half-carved block of stone in one arm",
+  "colors": [
+   [
+    "stone grey",
+    "#9a978f"
+   ],
+   [
+    "oatmeal",
+    "#c8b896"
+   ],
+   [
+    "faded orange",
+    "#d0803a"
+   ]
+  ],
+  "height_cm": 173
+ },
+ {
+  "id": "dragonkin-woman/negotiation",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "curvy",
+  "furry": "horns",
+  "archetype_family": "strict disciplinarian",
+  "temperament": "Earnest worker",
+  "rags_cut": "bare",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Dragonkin contract-clerk thrall",
+  "before": "drew up contracts for a merchant guild and caught every loophole before it was signed",
+  "personality": "strict, exacting, proud of perfect work",
+  "expression": "a focused, satisfied look, one brow raised",
+  "look": "a human face, long straight platinum hair in a tight braided crown, fair skin, sharp steel-grey eyes with slit pupils, a straight stern mouth, neat short dark horns, a mature woman's face in her thirties",
+  "body_note": "a curvy build: a full bust, a narrow waist, wide hips, shapely legs, a sleek slate-scaled dragon tail",
+  "rags": "a short wrap top of faded undyed linen tied at the front, a short ragged wrap skirt, her midriff and legs bare, bare feet",
+  "restraints": "none",
+  "keepsake": "a brass reading lens on a cord at her hip",
+  "job_piece": "a sheaf of contracts and a quill",
+  "colors": [
+   [
+    "undyed linen",
+    "#d7ccb3"
+   ],
+   [
+    "grey",
+    "#8d8a84"
+   ],
+   [
+    "brass",
+    "#b38a3d"
+   ]
+  ],
+  "height_cm": 172
+ },
+ {
+  "id": "dragonkin-woman/leadership",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "slender",
+  "furry": "horns",
+  "archetype_family": "ojou-sama",
+  "temperament": "Captured noble",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Dragonkin hold-heiress thrall",
+  "before": "was heiress to a mountain hold and gave its guards orders from the day she could speak",
+  "personality": "proud, imperious, appalled by hardship",
+  "expression": "a haughty, offended look down her nose",
+  "look": "a human face, long rose-gold hair in loose waves, fair skin, haughty violet eyes with slit pupils under half-lowered lids, a small proud mouth, long elegant ivory horns swept back like a crown, a mature face",
+  "body_note": "a slender, tall build: long legs, a slim waist, a modest bust, a slim ivory-scaled dragon tail",
+  "rags": "a faded bone-coloured linen wrap bound snug round her bust and waist and belted with a knotted cloth, a snug wrap skirt to the calf, bare feet",
+  "restraints": "none",
+  "keepsake": "a jade comb in her hair",
+  "job_piece": "a scrubbing brush",
+  "colors": [
+   [
+    "bone",
+    "#ddd3bf"
+   ],
+   [
+    "ash",
+    "#a9a397"
+   ],
+   [
+    "jade",
+    "#4a9e72"
+   ]
+  ],
+  "height_cm": 178
+ },
+ {
+  "id": "dragonkin-woman/intimidation",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "curvy",
+  "furry": "horns",
+  "archetype_family": "gyaru",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "fitted",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "Dragonkin dockside-enforcer thrall",
+  "before": "kept order on the docks for a harbour gang, grinning the whole time",
+  "personality": "bubbly, loud, fearless",
+  "expression": "a big, bright grin, two fingers flashing up",
+  "look": "a human face, long bleached-gold hair with pink tips, deep sun-tanned skin, bright pink eyes with slit pupils, a wide grin, short curved pink horns, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, wide hips, thick thighs, a thick pink-scaled dragon tail",
+  "rags": "a faded oatmeal cloth wrapped snug round her bust and waist and belted with a knotted cloth, snug ragged shorts to mid-thigh, bare feet",
+  "restraints": "one plain iron cuff on her right ankle, nothing joined to it",
+  "keepsake": "a string of lime-green glass beads round one wrist",
+  "job_piece": "a small keg under one arm",
+  "colors": [
+   [
+    "oatmeal",
+    "#ccbc9a"
+   ],
+   [
+    "grey",
+    "#8c8983"
+   ],
+   [
+    "lime",
+    "#9ac43c"
+   ]
+  ],
+  "height_cm": 171
+ },
+ {
+  "id": "dragonkin-woman/lore",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "athletic",
+  "furry": "horns",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "bare",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Dragonkin ruin-digger thrall",
+  "before": "dug through old ruins for lost books and read every one of them aloud",
+  "personality": "eager, cheerful, endlessly curious",
+  "expression": "a big, bright grin",
+  "look": "a human face, a tousled jaw-length dark-blue crop, tan skin with freckles, bright yellow eyes with slit pupils, a wide grin, short stubby orange horns, a mature face",
+  "body_note": "an athletic build: toned shoulders, a firm medium bust, a toned midriff, strong legs, a thick blue-scaled dragon tail",
+  "rags": "a short wrap top of faded dun cloth tied at the front, short ragged sackcloth shorts, her midriff and legs bare, dusty bare feet",
+  "restraints": "plain iron manacles on both wrists, nothing between them",
+  "keepsake": "an old copper coin from a ruin on a cord round her wrist",
+  "job_piece": "a stack of old books held against her hip",
+  "colors": [
+   [
+    "dun",
+    "#978368"
+   ],
+   [
+    "sackcloth",
+    "#b4a17d"
+   ],
+   [
+    "copper",
+    "#b56d3c"
+   ]
+  ],
+  "height_cm": 174
+ },
+ {
+  "id": "dragonkin-woman/smithing",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "slender",
+  "furry": "horns",
+  "archetype_family": "trickster",
+  "temperament": "Schemer",
+  "rags_cut": "covered",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Dragonkin coin-smith thrall",
+  "before": "struck false coins in a cellar forge and passed every one of them with a smile",
+  "personality": "sly, quick, mischievous",
+  "expression": "a sly, knowing smirk",
+  "look": "a human face, a choppy silver-white bob with soot in it, fair skin with soot smudges, sly red eyes with slit pupils, a crooked smirk with one fang, short sharp black horns, a mature face",
+  "body_note": "a slender, wiry build: long legs, a slim waist, a small bust, lean strong arms, a long thin silver-scaled dragon tail",
+  "rags": "a long-sleeved scorched oatmeal smock to the knee, a scorched apron strip tied over it, ragged trousers, bare feet",
+  "restraints": "a rough rawhide collar, stitched and tied with cord, worn and stained tan, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round, and rough rawhide cuffs at both wrists tied together with cord",
+  "keepsake": "a magenta silk scrap knotted round one horn",
+  "job_piece": "a small smith's hammer",
+  "colors": [
+   [
+    "oatmeal",
+    "#c7b795"
+   ],
+   [
+    "scorched brown",
+    "#6e5a46"
+   ],
+   [
+    "magenta",
+    "#b23e86"
+   ]
+  ],
+  "height_cm": 171
+ },
+ {
+  "id": "dragonkin-woman/roguery",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "voluptuous",
+  "furry": "horns",
+  "archetype_family": "onee-san",
+  "temperament": "Unruffled",
+  "rags_cut": "open",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Dragonkin dice-house keeper thrall",
+  "before": "ran a dice house by the docks and never lost her temper or a wager",
+  "personality": "relaxed, teasing, quietly amused",
+  "expression": "a calm, amused half-smile",
+  "look": "a human face, long wavy dark-plum hair over one shoulder, warm olive skin, half-lidded honey eyes with slit pupils, a beauty mark under one eye, an amused mouth, long curling dark horns, a mature woman's face in her thirties",
+  "body_note": "a voluptuous build: a heavy full bust, a narrow waist, wide round hips, full thighs, a long plum-scaled dragon tail",
+  "rags": "a faded ash linen shirt with a low, loose neckline showing her cleavage, belted with a knotted cloth, ragged knee breeches, bare feet",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "an emerald ring on one finger",
+  "job_piece": "a wooden dice cup",
+  "colors": [
+   [
+    "ash",
+    "#aaa49a"
+   ],
+   [
+    "grey",
+    "#8b8882"
+   ],
+   [
+    "emerald",
+    "#2f8c5a"
+   ]
+  ],
+  "height_cm": 176
+ },
+ {
+  "id": "dragonkin-woman/animal-handling",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "curvy",
+  "furry": "horns",
+  "archetype_family": "yandere",
+  "temperament": "Obsessive",
+  "rags_cut": "open",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Dragonkin goatherd thrall",
+  "before": "raised goats on a mountain farm and still talks about the one she never let anyone else touch",
+  "personality": "sweet, devoted, frighteningly possessive",
+  "expression": "a sweet smile with intense, fixed eyes",
+  "look": "a human face, long straight cream-white hair with a single red streak, fair skin, wide fixed crimson eyes with slit pupils, a sweet smile, short smooth rose-coloured horns, a mature face",
+  "body_note": "a curvy build: a full bust, a narrow waist, wide hips, shapely legs, a long cream-scaled dragon tail",
+  "rags": "a faded grey wool shirt with a low, loose neckline, belted with a knotted cloth, ragged knee breeches, muddy bare feet",
+  "restraints": "a pair of rough rawhide cuffs on her wrists, stitched with cord, unjoined",
+  "keepsake": "a small bronze bell on a cord round her wrist",
+  "job_piece": "a bundle of hay under one arm",
+  "colors": [
+   [
+    "grey wool",
+    "#918d86"
+   ],
+   [
+    "oatmeal",
+    "#c9b997"
+   ],
+   [
+    "bronze",
+    "#a8783a"
+   ]
+  ],
+  "height_cm": 170
+ },
+ {
+  "id": "dragonkin-woman/doctor",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "curvy",
+  "furry": "horns",
+  "archetype_family": "obsessive",
+  "temperament": "Obsessive",
+  "rags_cut": "fitted",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Dragonkin fever-nurse thrall",
+  "before": "nursed fever patients through a plague year and kept a list of every one she saved",
+  "personality": "devoted, intense, unable to let go",
+  "expression": "a sweet smile with intense, fixed eyes",
+  "look": "a human face, long straight ash-brown hair pulled back with loose strands, pale skin with faint shadows under the eyes, wide fixed dark-teal eyes with slit pupils, a sweet small smile, slim grey horns, a mature woman's face in her thirties",
+  "body_note": "a curvy build: a full bust, a narrow waist, wide hips, shapely legs, a long grey-scaled dragon tail",
+  "rags": "a faded undyed linen shirt wrapped snug with the sleeves rolled, belted with a knotted cloth, a snug wrap skirt to the calf, bare feet",
+  "restraints": "none",
+  "keepsake": "a navy-blue ribbon round her wrist",
+  "job_piece": "a small clay cup of medicine",
+  "colors": [
+   [
+    "undyed linen",
+    "#d7ccb3"
+   ],
+   [
+    "ash",
+    "#a8a296"
+   ],
+   [
+    "navy",
+    "#2a3c6c"
+   ]
+  ],
+  "height_cm": 171
+ },
+ {
+  "id": "dragonkin-woman/alchemy",
+  "race": "dragonkin",
+  "gender": "woman",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   169,
+   180
+  ],
+  "body": "slender",
+  "furry": "horns",
+  "archetype_family": "inudere",
+  "temperament": "Masochistic",
+  "rags_cut": "covered",
+  "moved_from": "Defiant",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "persona_word": "hardy toiler",
+  "name": "Dragonkin crucible-tender thrall",
+  "before": "tended the crucibles of an alchemist's workshop and always asked for the hottest, heaviest work",
+  "personality": "a hardy toiler; tireless, eager, proud of her collar and her work",
+  "expression": "a broad, satisfied grin, glad of the hard work",
+  "look": "a human face, a short shaggy ember-orange crop, fair skin smudged with soot, bright gold-green eyes with slit pupils, a broad grin with small fangs, short thick soot-blackened horns, a mature face",
+  "body_note": "a slender, wiry build: long legs, a slim waist, a modest bust, lean strong arms, a long orange-scaled dragon tail",
+  "rags": "a long faded smoke-grey smock to the shin with the sleeves pushed up, belted with a knotted cloth, bare feet",
+  "restraints": "a rough rawhide collar, stitched and tied with cord, worn and stained tan, hanging loose and low on her collarbones with clear space at her throat, its front smooth and plain all the way round",
+  "keepsake": "a violet glass bead on a cord round one horn",
+  "job_piece": "a pair of crucible tongs",
+  "colors": [
+   [
+    "smoke grey",
+    "#8f8c88"
+   ],
+   [
+    "oatmeal",
+    "#c8b896"
+   ],
+   [
+    "violet",
+    "#7d50b0"
+   ]
+  ],
+  "height_cm": 172
+ }
+]

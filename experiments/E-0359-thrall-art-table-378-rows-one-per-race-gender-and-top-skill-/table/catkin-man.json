@@ -1,0 +1,1028 @@
+[
+ {
+  "id": "catkin-man/melee",
+  "race": "catkin",
+  "gender": "man",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "nice guy",
+  "temperament": "Devoted",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "hanging",
+   "front": "plain"
+  },
+  "name": "Catkin pit-wrestler thrall",
+  "before": "wrestled for coin in the harbour pits and sent every winning home to his mother's farm",
+  "personality": "warm, loyal, big-hearted; protective of the other thralls",
+  "expression": "a warm, devoted smile, the ears perked forward",
+  "look": "a bobcat's broad head with tufted ears and a spotted cheek ruff, tawny-buff fur flecked with dark spots, a cream muzzle, warm honey-brown eyes, a soft rumpled crop of dark brown hair growing from his crown fur",
+  "body_note": "a bara furry build: huge furry pecs with a cream-furred chest and belly, thick spotted furry arms, a thick waist, massive furry thighs, a short bobbed tail",
+  "rags": "a strip of faded dun cloth wrapped snug across his chest and over one shoulder, snug knee-length oatmeal breeches belted tight with a knotted cloth strip, bare paws",
+  "restraints": "a riveted iron band hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, a short length of chain hanging from its side, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a faded red wrestler's ribbon tied round one furry wrist",
+  "job_piece": "a training dummy's padded arm, tucked under one arm",
+  "colors": [
+   [
+    "dun",
+    "#9a8566"
+   ],
+   [
+    "oatmeal",
+    "#cdbd9a"
+   ],
+   [
+    "faded red",
+    "#a84a3e"
+   ]
+  ],
+  "height_cm": 190
+ },
+ {
+  "id": "catkin-man/ranged",
+  "race": "catkin",
+  "gender": "man",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "musclegut",
+  "furry": "furry",
+  "archetype_family": "lecher",
+  "temperament": "Charmer",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Catkin fen-fowler thrall",
+  "before": "shot ducks on the fens for the market and flirted with every barmaid on the road home",
+  "personality": "easygoing, warm, a shameless flirt",
+  "expression": "a warm, knowing wink and a lazy grin",
+  "look": "a Burmese cat's round head with a short muzzle, satin sable-brown fur, a paler cocoa chest and belly, half-lidded gold eyes, one crooked whisker, short fur over his crown, no head hair",
+  "body_note": "a musclegut furry build: a broad thick furry chest with a cocoa-brown chest, thick furry arms, a big round firm furry belly, thick heavy legs, a long sable tail",
+  "rags": "a long strip of faded ash linen wrapped snug round his chest and belly and tied at the side, snug grey knee breeches, bare paws",
+  "restraints": "none",
+  "keepsake": "a teal mallard feather tucked behind one ear",
+  "job_piece": "a bundle of arrow shafts to fletch, held in one arm",
+  "colors": [
+   [
+    "ash linen",
+    "#aaa498"
+   ],
+   [
+    "faded grey",
+    "#8f8b84"
+   ],
+   [
+    "teal",
+    "#2f8a86"
+   ]
+  ],
+  "height_cm": 182
+ },
+ {
+  "id": "catkin-man/magic",
+  "race": "catkin",
+  "gender": "man",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "bear",
+  "furry": "furry",
+  "archetype_family": "strict perfectionist",
+  "temperament": "Earnest worker",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Catkin ward-scribe thrall",
+  "before": "drew warding glyphs on city gates and redrew any line a hair out of place",
+  "personality": "precise, diligent, proud of exact work",
+  "expression": "a focused, satisfied look at the glowing flask",
+  "look": "a Chartreux cat's broad round head with full cheeks, dense woolly blue-grey fur, a paler grey chest, bright copper eyes, a short neat parting of black hair growing from his crown fur",
+  "body_note": "a big bear furry build: a broad soft-muscled furry chest with a pale grey chest, heavy furry shoulders, thick furry arms, a big round furry belly, thick legs, a thick blue-grey tail",
+  "rags": "a frayed bone-coloured loincloth belted with a knotted cord, chalk dust on one forearm, his furry chest bare, bare paws",
+  "restraints": "a thin hammered iron ring hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a mustard-yellow silk tassel from his old scroll case, tied at his hip",
+  "job_piece": "a flask of glowing reagent held up in one paw",
+  "colors": [
+   [
+    "bone",
+    "#ddd3bd"
+   ],
+   [
+    "fawn-grey",
+    "#a39886"
+   ],
+   [
+    "mustard",
+    "#c79a2c"
+   ]
+  ],
+  "height_cm": 186
+ },
+ {
+  "id": "catkin-man/spirit",
+  "race": "catkin",
+  "gender": "man",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "showman",
+  "temperament": "Dramatic",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Catkin spirit-dancer thrall",
+  "before": "led the spirit dances at harvest shrines and swore the spirits came for his drumming alone",
+  "personality": "theatrical, loud, loves an audience",
+  "expression": "a wide, theatrical smile, one brow arched for the crowd",
+  "look": "an Egyptian Mau's head with a fine muzzle and an M-shaped tabby mark on the brow, silver fur with charcoal spots, a pale silver chest, large gooseberry-green eyes, a tall swept crest of bright white hair growing from his crown fur",
+  "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a pale silver chest, spotted furry arms, a trim waist, long furry legs, a long ringed tail",
+  "rags": "a short ragged stone-grey loincloth knotted at the hip, frayed ash wraps round both shins, his furry chest bare, bare paws",
+  "restraints": "none",
+  "keepsake": "a frayed magenta dance sash tied round one bicep",
+  "job_piece": "a little shrine lamp held high in one paw",
+  "colors": [
+   [
+    "stone grey",
+    "#9a978f"
+   ],
+   [
+    "ash",
+    "#b0aaa0"
+   ],
+   [
+    "magenta",
+    "#b0407e"
+   ]
+  ],
+  "height_cm": 181
+ },
+ {
+  "id": "catkin-man/nature",
+  "race": "catkin",
+  "gender": "man",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "slender",
+  "furry": "furry",
+  "archetype_family": "dandere",
+  "temperament": "Shy",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "moved_from": "Cheerful survivor",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Catkin herb-gatherer thrall",
+  "before": "gathered wild herbs alone in the hill forests for a village healer",
+  "personality": "quiet, gentle, uneasy with strangers",
+  "expression": "a shy glance away, the ears tipped back",
+  "look": "a lean, angular Korat cat's head with a long fine muzzle and high cheekbones, silver-tipped blue-grey fur, a pale grey chest, lowered green eyes, grey frosting on the muzzle, a long fringe of ash-brown hair growing from his crown fur over his brow, an older man's face",
+  "body_note": "a lean furry build: a slim furry chest with a pale grey chest, lean furry arms, a narrow waist, long slim furry legs, a long thin tail",
+  "rags": "a faded oatmeal linen shirt wrapped close and belted snug with a knotted cloth, snug ragged grey leggings to the calf, bare paws",
+  "restraints": "a hinged iron collar, dull and worn, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a faded green cloth pouch of dried herbs tied at his belt",
+  "job_piece": "a bundle of wild herbs held to his chest",
+  "colors": [
+   [
+    "oatmeal",
+    "#cbbd9e"
+   ],
+   [
+    "grey",
+    "#8d8a84"
+   ],
+   [
+    "faded green",
+    "#6a8a55"
+   ]
+  ],
+  "height_cm": 178
+ },
+ {
+  "id": "catkin-man/athletics",
+  "race": "catkin",
+  "gender": "man",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Catkin hill-courier thrall",
+  "before": "ran letters between hill towns for a courier house and never once lost a satchel",
+  "personality": "gentle, simple, eager to please",
+  "expression": "a soft, eager-to-please smile, the ears up",
+  "look": "a cougar's head with a broad blunt muzzle, plain tawny fur, dark marks at the corners of the muzzle, a cream muzzle, chest and belly, soft round brown eyes, short sleek fur over his crown, no head hair",
+  "body_note": "a hunk furry build: broad furry shoulders, a deep furry chest with a cream chest, strong furry arms, a trim waist, long runner's furry legs, a long dark-tipped tail",
+  "rags": "a long-sleeved faded ash tunic to mid-thigh, belted with a knotted cloth, loose dun trousers, cloth foot wraps",
+  "restraints": "none",
+  "keepsake": "a sky-blue courier's armband tied round one sleeve",
+  "job_piece": "a sack of grain carried on one shoulder",
+  "colors": [
+   [
+    "ash",
+    "#b2ab9f"
+   ],
+   [
+    "dun",
+    "#998669"
+   ],
+   [
+    "sky blue",
+    "#6aa6d0"
+   ]
+  ],
+  "height_cm": 187
+ },
+ {
+  "id": "catkin-man/mining",
+  "race": "catkin",
+  "gender": "man",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "musclegut",
+  "furry": "furry",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Catkin salt-digger thrall",
+  "before": "dug rock salt in a village pit and carried the heaviest baskets without being asked",
+  "personality": "easygoing, simple, endlessly willing",
+  "expression": "a big, simple, eager-to-please smile",
+  "look": "a broad round tomcat's head with full cheeks, black-and-white patched fur with a black patch over one ear, a white muzzle, chest and belly, small kind yellow eyes, a pink nose, a shaggy crop of black hair growing from his crown fur",
+  "body_note": "a musclegut furry build: a broad thick furry chest with a white chest, massive furry arms, a big round firm white-furred belly, thick heavy legs, a thick black tail",
+  "rags": "short ragged sackcloth breeches belted with a knotted cloth strip, his furry chest bare, dusty bare paws",
+  "restraints": "none",
+  "keepsake": "a rose-pink quartz pebble on a cord round one wrist",
+  "job_piece": "a short pick held in one paw",
+  "colors": [
+   [
+    "sackcloth",
+    "#b6a27d"
+   ],
+   [
+    "dun",
+    "#8f7d62"
+   ],
+   [
+    "rose pink",
+    "#d78fa0"
+   ]
+  ],
+  "height_cm": 183
+ },
+ {
+  "id": "catkin-man/cooking",
+  "race": "catkin",
+  "gender": "man",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "inudere",
+  "temperament": "Masochistic",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "moved_from": "Defiant",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "persona_word": "hardy toiler",
+  "name": "Catkin galley-cook thrall",
+  "before": "cooked over open fires in a ship's galley and loved the hottest, heaviest work aboard",
+  "personality": "a hardy toiler; cheerful, tireless, glad of the heat and the heavy pots",
+  "expression": "a broad, satisfied grin, glad of the hard work",
+  "look": "a jungle cat's head with long black-tipped ears and a long muzzle, sandy-grey ticked fur, faint stripes on the cheeks, a pale buff chest and belly, bright amber eyes, short fur over his crown, no head hair",
+  "body_note": "a bara furry build: huge furry pecs with a pale buff chest, thick furry arms, a thick solid waist, massive furry thighs, a black-ringed tail",
+  "rags": "a long, frayed oatmeal linen tunic with the sleeves pushed up, a stained cloth apron, ragged trousers, bare paws",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "a copper spoon on a cord at his belt",
+  "job_piece": "a heavy iron cooking pot carried against his hip",
+  "colors": [
+   [
+    "oatmeal linen",
+    "#cfc2a4"
+   ],
+   [
+    "smoke grey",
+    "#7f7b75"
+   ],
+   [
+    "copper",
+    "#b5693a"
+   ]
+  ],
+  "height_cm": 189
+ },
+ {
+  "id": "catkin-man/crafting",
+  "race": "catkin",
+  "gender": "man",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "sly rogue",
+  "temperament": "Schemer",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Catkin trinket-forger thrall",
+  "before": "carved fake heirlooms for a market stall and sold each one as the last of its kind",
+  "personality": "sly, patient, quick-handed",
+  "expression": "a sly, knowing smirk, one eye narrowed",
+  "look": "an Oriental cat's long wedge head with very large ears, sleek cinnamon-brown fur, a pale fawn chest, narrow sly green eyes, slicked-back black hair growing from his crown fur with one loose lock over his brow",
+  "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a pale fawn chest, strong sleek furry arms, a trim waist, long furry legs, a long thin tail",
+  "rags": "a sleeveless faded putty-grey vest hanging open over his furry chest, patched dun trousers, a cloth belt with two small files tucked in it, bare paws",
+  "restraints": "a broad flat iron band hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a gold-leaf bead in one ear",
+  "job_piece": "a half-carved wooden box",
+  "colors": [
+   [
+    "putty grey",
+    "#a39d90"
+   ],
+   [
+    "dun",
+    "#93806a"
+   ],
+   [
+    "gold leaf",
+    "#c9a54a"
+   ]
+  ],
+  "height_cm": 180
+ },
+ {
+  "id": "catkin-man/tailoring",
+  "race": "catkin",
+  "gender": "man",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "loyal retainer",
+  "temperament": "Devoted",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Catkin valet-tailor thrall",
+  "before": "kept a lord's wardrobe for twenty years and mended every coat the lord ever owned",
+  "personality": "loyal, attentive, quietly proud of his care",
+  "expression": "a warm, devoted smile, the head tilted to listen",
+  "look": "a Birman cat's head with a long muzzle, cream fur with seal-brown points on the face, ears and tail, deep blue eyes, neat parted chestnut hair growing from his crown fur, fine lines at the eyes, a mature face",
+  "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a cream chest, strong furry arms, a trim waist, long furry legs, white-furred paws",
+  "rags": "a faded bone-white linen shirt wrapped close and belted snug with a knotted cloth, the sleeves neatly rolled, snug grey breeches, bare paws",
+  "restraints": "none",
+  "keepsake": "a navy-blue pincushion tied to one wrist with thread",
+  "job_piece": "a coat over one arm with a needle threaded through its sleeve",
+  "colors": [
+   [
+    "bone",
+    "#dcd2bc"
+   ],
+   [
+    "grey",
+    "#8e8b86"
+   ],
+   [
+    "navy",
+    "#2d3f6b"
+   ]
+  ],
+  "height_cm": 179
+ },
+ {
+  "id": "catkin-man/survival",
+  "race": "catkin",
+  "gender": "man",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "sadistic villain",
+  "temperament": "Menacing",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Catkin fur-trapper thrall",
+  "before": "ran a trapline in the deep woods and was said to enjoy the snare more than the pelt",
+  "personality": "quiet, patient, cruel",
+  "expression": "a calm, chilling smile, the pupils narrow",
+  "look": "a Scottish wildcat's broad blunt head, thick grey-brown fur with dark tabby stripes, a pale buff chin and chest, cold pale-green eyes, a thin calm mouth, a notched ear, short dense fur over his crown, no head hair",
+  "body_note": "a hunk furry build: broad furry shoulders, a deep furry chest with a pale buff chest, strong striped furry arms, a solid waist, strong furry legs, a thick black-ringed blunt tail",
+  "rags": "a long-sleeved faded dun smock to the thigh, belted with a knotted cloth, ragged ash trousers, cloth foot wraps",
+  "restraints": "a rough rawhide collar, stitched and tied with cord, worn and stained tan, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, iron fetters at both ankles joined by a short chain, and a heavy iron chain wound once round his waist",
+  "keepsake": "a blue jay feather knotted into the fur by one ear",
+  "job_piece": "a bundle of kindling under one arm",
+  "colors": [
+   [
+    "dun",
+    "#958165"
+   ],
+   [
+    "ash",
+    "#a9a397"
+   ],
+   [
+    "jay blue",
+    "#3b6fb6"
+   ]
+  ],
+  "height_cm": 184
+ },
+ {
+  "id": "catkin-man/artistry",
+  "race": "catkin",
+  "gender": "man",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "musclegut",
+  "furry": "ears",
+  "archetype_family": "gentleman",
+  "temperament": "Captured noble",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Catkin court-painter thrall",
+  "before": "painted portraits for a duke's court and never touched a brush without silk gloves",
+  "personality": "refined, proud, stung by every hardship",
+  "expression": "a haughty, offended look down his nose",
+  "look": "a human face with no fur, wavy dark hair streaked with silver and swept back, a neat pointed beard, warm light-tan skin, heavy-lidded grey eyes, a long straight nose, smoke-grey cat ears, a mature face in his forties",
+  "body_note": "a musclegut build: a broad chest, a big round firm belly, thick arms, light-tan skin, a long smoke-grey cat tail",
+  "rags": "a long-sleeved faded oatmeal shirt with paint-stained sleeves, wrapped close and belted snug with a knotted cloth, snug grey breeches, bare feet",
+  "restraints": "a hinged iron collar hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a faded crimson silk cravat knotted round one wrist",
+  "job_piece": "a fine brush and a small clay pot of paint",
+  "colors": [
+   [
+    "oatmeal",
+    "#cbbc9c"
+   ],
+   [
+    "grey",
+    "#8c8984"
+   ],
+   [
+    "crimson",
+    "#a3243a"
+   ]
+  ],
+  "height_cm": 177
+ },
+ {
+  "id": "catkin-man/negotiation",
+  "race": "catkin",
+  "gender": "man",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "genius scientist",
+  "temperament": "Earnest worker",
+  "rags_cut": "open",
+  "bulge": "large",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Catkin cargo-tallier thrall",
+  "before": "tallied cargoes for a spice caravan and could price a wagonload at a glance",
+  "personality": "sharp, earnest, proud of a ledger that balances",
+  "expression": "a focused, satisfied look over the tally",
+  "look": "a broad cat's head with a strong square muzzle, cream fur with apricot tabby stripes, a white muzzle, chest and belly, keen hazel eyes, short fur over his crown, no head hair",
+  "body_note": "a bara furry build: huge furry pecs with a white chest, boulder shoulders, thick striped furry arms, a thick waist, massive furry thighs, a thick apricot-striped tail",
+  "rags": "a sleeveless faded sackcloth shirt hanging open over his furry chest, snug knee-length ash breeches belted with a knotted cloth strip, bare paws",
+  "restraints": "rough rawhide cuffs on both wrists, tied with cord, nothing joining them",
+  "keepsake": "a brass counting bead on a cord round his wrist",
+  "job_piece": "a tally board and a stick of chalk",
+  "colors": [
+   [
+    "sackcloth",
+    "#b7a47f"
+   ],
+   [
+    "ash",
+    "#aca69b"
+   ],
+   [
+    "brass",
+    "#b48a3c"
+   ]
+  ],
+  "height_cm": 188
+ },
+ {
+  "id": "catkin-man/leadership",
+  "race": "catkin",
+  "gender": "man",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "bishop cynic",
+  "temperament": "Resigned",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Catkin town-reeve thrall",
+  "before": "ran a market town as its reeve until the town sold him to settle its debts",
+  "personality": "dry, weary, cynical; expects the worst and is rarely wrong",
+  "expression": "a tired, resigned half-smile, one brow raised",
+  "look": "a heavy-jowled black tomcat's head, coarse black fur greying at the muzzle and brows, a dark grey chest, tired gold eyes under heavy lids, long grey-streaked black hair growing from his crown fur and tied back at the nape, a mature older face",
+  "body_note": "a bara furry build: huge furry pecs with a dark grey chest, broad heavy shoulders, thick furry arms, a thick waist, heavy furry thighs, a long black tail greying at the tip",
+  "rags": "a long-sleeved faded grey wool tunic to the knee, belted with a knotted cloth, ragged trousers, bare paws",
+  "restraints": "iron fetters at both ankles joined by a short chain, and heavy iron manacles on both wrists joined by a short chain",
+  "keepsake": "a dark red carnelian ring on one finger",
+  "job_piece": "a slate with the day's work tallies",
+  "colors": [
+   [
+    "faded grey",
+    "#8b8882"
+   ],
+   [
+    "dun",
+    "#97836a"
+   ],
+   [
+    "carnelian",
+    "#a3412e"
+   ]
+  ],
+  "height_cm": 191
+ },
+ {
+  "id": "catkin-man/intimidation",
+  "race": "catkin",
+  "gender": "man",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "lazy slacker",
+  "temperament": "Unruffled",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "Catkin tavern-bouncer thrall",
+  "before": "threw drunks out of a dockside tavern, mostly by looking at them until they left",
+  "personality": "lazy, unbothered, quietly amused",
+  "expression": "a calm, amused half-smile, the eyes half lidded",
+  "look": "a big Siberian cat's head with a thick neck ruff and tufted ears, dense golden-brown tabby fur, a pale cream muzzle, chest and belly, sleepy half-lidded amber eyes, short thick fur over his crown, no head hair",
+  "body_note": "a bara furry build: huge furry pecs with a cream chest, boulder shoulders, thick tabby furry arms, a thick solid waist, massive furry thighs, a huge bushy tail",
+  "rags": "an open sleeveless ash vest over his furry chest, wide patched dun trousers rolled to the calf, belted with a knotted cloth, bare paws",
+  "restraints": "one plain iron cuff on his left ankle, nothing joined to it",
+  "keepsake": "an orange-glazed clay pipe tucked in his belt",
+  "job_piece": "a small cask carried under one arm",
+  "colors": [
+   [
+    "ash",
+    "#ada79c"
+   ],
+   [
+    "dun",
+    "#988468"
+   ],
+   [
+    "burnt orange",
+    "#c66a2a"
+   ]
+  ],
+  "height_cm": 193
+ },
+ {
+  "id": "catkin-man/lore",
+  "race": "catkin",
+  "gender": "man",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "bara",
+  "furry": "furry",
+  "archetype_family": "jaded cynic",
+  "temperament": "Resigned",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Catkin archive-keeper thrall",
+  "before": "kept a temple archive for forty years and had read every lie in it",
+  "personality": "dry, tired, sardonic",
+  "expression": "a tired, resigned half-smile at the corner of the muzzle",
+  "look": "an old snow-white tomcat's head with a long narrow muzzle, white fur gone a little yellow with age, a pale pink nose, pale blue eyes under heavy lids, long white brow whiskers, short fur over his crown, no head hair, an old man's face",
+  "body_note": "a bara furry build: huge furry pecs gone a little soft, a white-furred chest, broad shoulders, thick furry arms, a thick waist, a long white tail",
+  "rags": "a long, frayed parchment-coloured linen smock to the shin, belted with a knotted cloth, ink-stained sleeves, bare paws",
+  "restraints": "none",
+  "keepsake": "a faded violet bookmark ribbon tied round one wrist",
+  "job_piece": "an armful of old scrolls",
+  "colors": [
+   [
+    "parchment",
+    "#d8cbaa"
+   ],
+   [
+    "faded grey",
+    "#908c86"
+   ],
+   [
+    "faded violet",
+    "#7d5f99"
+   ]
+  ],
+  "height_cm": 185
+ },
+ {
+  "id": "catkin-man/smithing",
+  "race": "catkin",
+  "gender": "man",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "bear",
+  "furry": "furry",
+  "archetype_family": "wild barbarian",
+  "temperament": "Menacing",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": "none",
+  "name": "Catkin war-smith thrall",
+  "before": "forged axes for a raider chief and tested every edge himself",
+  "personality": "wild, calm, dangerous",
+  "expression": "a calm, chilling smile, the fangs just showing",
+  "look": "a tiger's huge broad head, deep amber fur with black stripes, a white muzzle, chest and belly, cold pale-gold eyes, a long black mane of hair growing from his crown fur and falling down his back, a mature face",
+  "body_note": "a big bear furry build: a huge soft-muscled striped furry chest with a white chest and belly, heavy shoulders, massive furry arms, a big round furry belly, thick legs, a long thick striped tail",
+  "rags": "a sleeveless scorched ash vest hanging open over his furry chest, a scorched strip of apron cloth tied at the hip, ragged dun trousers, bare paws",
+  "restraints": "iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "keepsake": "a sea-green glass bead knotted in his mane",
+  "job_piece": "a pair of iron tongs",
+  "colors": [
+   [
+    "ash",
+    "#a7a196"
+   ],
+   [
+    "scorched dun",
+    "#7d6a52"
+   ],
+   [
+    "sea green",
+    "#4f9c8e"
+   ]
+  ],
+  "height_cm": 192
+ },
+ {
+  "id": "catkin-man/roguery",
+  "race": "catkin",
+  "gender": "man",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "smiling schemer",
+  "temperament": "Schemer",
+  "rags_cut": "open",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Catkin card-sharp thrall",
+  "before": "dealt crooked cards on the river barges and smiled at every mark he fleeced",
+  "personality": "charming, sly, always calculating",
+  "expression": "a sly, knowing smirk over a fanned hand of cards",
+  "look": "a Bombay cat's sleek round head, jet-black fur with a smoky-grey chest, round copper eyes, a sly smile, a long side-swept fringe of white-blond hair growing from his crown fur",
+  "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a smoky-grey chest, strong furry arms, a trim waist, strong furry legs, a long black tail",
+  "rags": "a sleeveless oatmeal shirt hanging open to the belly, patched grey trousers belted with a knotted cloth, bare paws",
+  "restraints": "a rawhide cord collar, knotted and worn tan, hanging loose and low like a necklace on his collarbones with clear space at his throat, its front smooth and plain all the way round, and rough rawhide cuffs at both wrists tied together with cord",
+  "keepsake": "a worn silver coin on a cord round one wrist",
+  "job_piece": "a worn deck of cards",
+  "colors": [
+   [
+    "oatmeal",
+    "#c9b996"
+   ],
+   [
+    "grey",
+    "#8a8780"
+   ],
+   [
+    "silver",
+    "#b9bcc0"
+   ]
+  ],
+  "height_cm": 180
+ },
+ {
+  "id": "catkin-man/animal-handling",
+  "race": "catkin",
+  "gender": "man",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "earnest rookie",
+  "temperament": "Earnest worker",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Catkin stable-hand thrall",
+  "before": "worked the stables of a coaching inn and knew every horse by its step",
+  "personality": "earnest, eager, hardworking",
+  "expression": "a focused, satisfied look, the ears forward",
+  "look": "a Somali cat's head with large tufted ears, a fine muzzle and a fox-like ruff, ruddy-fawn ticked fur, a pale cream chest, bright eager hazel eyes, short fur over his crown, no head hair",
+  "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a cream chest, strong furry arms, a trim waist, sturdy furry legs, a big bushy fox-like tail",
+  "rags": "a faded hemp shirt wrapped close and belted snug with a knotted cloth, snug dun breeches tucked into cloth wraps at the shin, bare paws",
+  "restraints": "none",
+  "keepsake": "a yellow ribbon rosette from a horse fair pinned to his belt",
+  "job_piece": "a wooden grooming brush",
+  "colors": [
+   [
+    "hemp",
+    "#b9ab8a"
+   ],
+   [
+    "dun",
+    "#93806a"
+   ],
+   [
+    "ribbon yellow",
+    "#e0b93a"
+   ]
+  ],
+  "height_cm": 182
+ },
+ {
+  "id": "catkin-man/doctor",
+  "race": "catkin",
+  "gender": "man",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "hunk",
+  "furry": "furry",
+  "archetype_family": "zealot",
+  "temperament": "Serene",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Catkin hospice-healer thrall",
+  "before": "tended the dying in a hill hospice and called every patient a lesson in patience",
+  "personality": "calm, gentle, unshakeable in his calling",
+  "expression": "a calm, peaceful half-smile, the eyes half closed",
+  "look": "a long-haired cat's broad head with a soft neck ruff, cream-white fur shading to pale gold at the ears, a white muzzle and chest, calm pale-gold eyes, short fur over his crown, no head hair",
+  "body_note": "a hunk furry build: broad furry shoulders, a firm furry chest with a white chest, strong furry arms, a trim waist, long strong furry legs, a long plumed cream tail",
+  "rags": "a short frayed undyed linen loincloth belted with a knotted cloth, a roll of clean bandage tucked at his hip, his furry chest bare, bare paws",
+  "restraints": "a rough rawhide collar, stitched and tied with cord, worn and stained tan, hanging loose and low on his collarbones with clear space at his throat, its front smooth and plain all the way round",
+  "keepsake": "a pale jade bead on a cord round one wrist",
+  "job_piece": "a small clay pot of salve",
+  "colors": [
+   [
+    "undyed linen",
+    "#d9cfb8"
+   ],
+   [
+    "bone",
+    "#e2d9c5"
+   ],
+   [
+    "pale jade",
+    "#7fb59a"
+   ]
+  ],
+  "height_cm": 185
+ },
+ {
+  "id": "catkin-man/alchemy",
+  "race": "catkin",
+  "gender": "man",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   171,
+   194
+  ],
+  "body": "lean",
+  "furry": "furry",
+  "archetype_family": "cool guy",
+  "temperament": "Unruffled",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Catkin brandy-distiller thrall",
+  "before": "ran a still behind an inn and brewed tonics for anyone who asked no questions",
+  "personality": "relaxed, wry, unhurried",
+  "expression": "a calm, amused half-smile, the eyes half lidded",
+  "look": "a slim cat's narrow head with large round ears, rust-grey fur with small rust spots, a cream throat and chest, half-lidded lime-green eyes, a lazy smile, short fur over his crown, no head hair",
+  "body_note": "a lean furry build: a lean furry chest with a cream chest, wiry furry arms, a narrow waist, long furry legs, a long slim spotted tail",
+  "rags": "a long faded mushroom-grey linen smock to the knee, sleeves rolled to the elbow, belted with a knotted cloth, bare paws",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "a cobalt-blue glass stopper hung on a cord at his belt",
+  "job_piece": "a stoppered glass flask of amber brew",
+  "colors": [
+   [
+    "mushroom grey",
+    "#9c9283"
+   ],
+   [
+    "oatmeal",
+    "#c8b998"
+   ],
+   [
+    "cobalt",
+    "#2c4fa0"
+   ]
+  ],
+  "height_cm": 179
+ }
+]

@@ -1,0 +1,1083 @@
+[
+ {
+  "id": "northerner-man/melee",
+  "race": "northerner",
+  "gender": "man",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "lean",
+  "furry": "none",
+  "archetype_family": "showman",
+  "temperament": "Dramatic",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "slavic",
+  "body_hair": "no",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Slavic fairground sabre-showman thrall",
+  "before": "a sabre duellist who fought for coin in fairground booths and bowed to the crowd after every bout",
+  "personality": "vain, theatrical, plays to any crowd, even a work gang",
+  "expression": "a wide, theatrical showman's smile, one brow arched",
+  "look": "a Slavic face: long flaxen hair swept back in a dramatic wave, a thin flaxen moustache, fair skin, bright grey eyes, broad high cheekbones, a sharp cleft chin",
+  "body_note": "lean pale fair chest and long arms bare in the open shirt",
+  "rags": "a sleeveless undyed linen shirt laced open to the waist, loose oatmeal trousers tied with a sash of sacking, a strip of faded booth fringe still stitched at one hem, bare feet",
+  "restraints": "only a thin hammered iron band collar, dull and worn, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat",
+  "keepsake": "a crimson silk tassel from his old sabre hilt, tied round one wrist",
+  "job_piece": "a wooden practice sabre",
+  "colors": [
+   [
+    "oatmeal",
+    "#d8cdb4"
+   ],
+   [
+    "ash grey",
+    "#9a958c"
+   ],
+   [
+    "crimson",
+    "#a3182c"
+   ]
+  ],
+  "height_cm": 183
+ },
+ {
+  "id": "northerner-man/ranged",
+  "race": "northerner",
+  "gender": "man",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "mature",
+  "furry": "none",
+  "archetype_family": "wild barbarian",
+  "temperament": "Menacing",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "slavic",
+  "body_hair": "no",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Slavic taiga bounty-hunter thrall",
+  "before": "a taiga hunter who shot wolves for the bounty, and men when the bounty was on men",
+  "personality": "patient, quiet, merciless; waits like a hunter",
+  "expression": "a calm, chilling smile, the wolf-grey eyes unblinking",
+  "look": "a Slavic face: long iron-grey hair streaked with ash-blond, a short grizzled grey beard, weathered fair skin, pale wolf-grey eyes, broad high cheekbones, deep lines at the eyes, a thin calm mouth",
+  "body_note": "weathered fair shoulders and sinewy forearms",
+  "rags": "a dun wool shirt and rough trousers wrapped snug to his body, a sacking sash at the waist and sacking wraps on the calves, frayed hunter's foot-wraps",
+  "restraints": "a hinged iron collar with a single iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, a heavy iron chain round his waist, looped once like a belt, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "a wolf's fang on a faded green cord, tied round his wrist",
+  "job_piece": "a bundle of arrow shafts to fletch",
+  "colors": [
+   [
+    "dun",
+    "#a08f6e"
+   ],
+   [
+    "sacking",
+    "#b9a885"
+   ],
+   [
+    "faded green",
+    "#5f7a4e"
+   ]
+  ],
+  "height_cm": 184
+ },
+ {
+  "id": "northerner-man/magic",
+  "race": "northerner",
+  "gender": "man",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "ancient sage",
+  "temperament": "Serene",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "no",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Nordic weather-seer thrall",
+  "before": "a fjord weather-seer who read the winds for the fishing boats and calmed a squall or two",
+  "personality": "gentle, unhurried, at peace with the winds",
+  "expression": "a calm, peaceful half-smile, the eyes half closed",
+  "look": "a Nordic face: long straight white-blond hair loose past the shoulders, a short neat white-blond beard, pale fair skin, calm half-lidded pale grey eyes, broad high cheekbones, a long straight nose",
+  "body_note": "pale fair hands and strong forearms below the sleeves",
+  "rags": "a long-sleeved, ankle-length bone-white wool smock, faded and patched at the elbows, a sash of grey sacking, bare feet",
+  "restraints": "none",
+  "keepsake": "a sea-blue glass bead on a cord at his wrist",
+  "job_piece": "a dim spell-lamp of frosted glass",
+  "colors": [
+   [
+    "bone",
+    "#e4dccb"
+   ],
+   [
+    "faded grey",
+    "#8f8d87"
+   ],
+   [
+    "sea blue",
+    "#2f6f8f"
+   ]
+  ],
+  "height_cm": 186
+ },
+ {
+  "id": "northerner-man/spirit",
+  "race": "northerner",
+  "gender": "man",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "proud warrior",
+  "temperament": "Defiant",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "no",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "an iron ball on a chain at one ankle"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Nordic barrow-warden thrall",
+  "before": "the warden of his clan's ancestor barrow, who kept its lamps lit and fought the raiders on its slope",
+  "personality": "proud, hot-tempered, will not bow",
+  "expression": "an angry, defiant glare, the jaw clenched under the beard",
+  "look": "a Nordic face: a mane of wild copper hair, a thick copper beard tied in one knot, ruddy fair skin, furious pale green eyes under heavy brows, broad high cheekbones, a broken nose",
+  "body_note": "big ruddy fair arms and a broad heavy middle",
+  "rags": "a long-sleeved ash-grey sackcloth tunic to the knee, patched, belted with a strip of hide, rough trousers, foot-wraps",
+  "restraints": "a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "keepsake": "a bone charm painted red ochre, on a cord at his belt",
+  "job_piece": "a carved spirit charm of driftwood",
+  "colors": [
+   [
+    "ash grey",
+    "#8e8b84"
+   ],
+   [
+    "sackcloth",
+    "#b7a681"
+   ],
+   [
+    "red ochre",
+    "#9c4a2a"
+   ]
+  ],
+  "height_cm": 188
+ },
+ {
+  "id": "northerner-man/nature",
+  "race": "northerner",
+  "gender": "man",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "hot-blooded hero",
+  "temperament": "Defiant",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "slavic",
+  "body_hair": "light",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy wooden block locked round one ankle"
+  ],
+  "collar": "none",
+  "name": "Slavic rye-farmer thrall",
+  "before": "a rye farmer who led his village with pitchforks against the raiders, and lost",
+  "personality": "hot-blooded, stubborn, a fighter for his own",
+  "expression": "a furious glare, the teeth gritted",
+  "look": "a Slavic face: a cropped strawberry-blond crown, a short rough strawberry-blond beard, ruddy freckled skin, fierce sea-green eyes, wide flat cheekbones, a square jaw with a cleft",
+  "body_note": "huge ruddy fair chest and arms, a light dusting of strawberry-blond hair on the chest",
+  "rags": "short sackcloth trousers rolled to the knee and tied with twine, his chest bare, bare muddy feet",
+  "restraints": "iron fetters at both ankles joined by a short chain, and a heavy wooden block locked round one ankle",
+  "keepsake": "a sprig of dried cornflowers, still blue, tucked behind one ear",
+  "job_piece": "a sack of seed grain on one shoulder",
+  "colors": [
+   [
+    "sackcloth",
+    "#b5a27c"
+   ],
+   [
+    "mud dun",
+    "#8a7558"
+   ],
+   [
+    "cornflower blue",
+    "#4a6fc0"
+   ]
+  ],
+  "height_cm": 187
+ },
+ {
+  "id": "northerner-man/athletics",
+  "race": "northerner",
+  "gender": "man",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "loyal retainer",
+  "temperament": "Devoted",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "standard",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Nordic sledge-hauler thrall",
+  "before": "his jarl's strongest hauler, who dragged the winter sledges over the ice and would have died for his lord",
+  "personality": "loyal, warm, wants only to be useful",
+  "expression": "a warm, devoted smile, eager to be called",
+  "look": "a Nordic face: long ice-blond hair in a single thick braid, a full braided ice-blond beard, fair skin, warm pale blue eyes, broad high cheekbones, a broad gentle nose",
+  "body_note": "fair forearms and the top of a broad chest thick with pale blond hair",
+  "rags": "a long-sleeved oatmeal wool shirt laced at the neck, sleeves pushed up, heavy faded trousers tucked into hide foot-wraps, a sash of sacking",
+  "restraints": "none",
+  "keepsake": "a blue-and-white woven band from his lord's hall, tied round one upper arm",
+  "job_piece": "a heavy timber beam on one shoulder",
+  "colors": [
+   [
+    "oatmeal",
+    "#d4c8ab"
+   ],
+   [
+    "faded umber",
+    "#7d6a52"
+   ],
+   [
+    "hall blue",
+    "#33558a"
+   ]
+  ],
+  "height_cm": 190
+ },
+ {
+  "id": "northerner-man/mining",
+  "race": "northerner",
+  "gender": "man",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "bad boy",
+  "temperament": "Defiant",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "slavic",
+  "body_hair": "no",
+  "weight": "middle",
+  "pieces": [
+   "wrists bound in front with rope"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Slavic copper-pit rioter thrall",
+  "before": "a copper miner who led the pit gangs in a riot over unpaid wages",
+  "personality": "cocky, rebellious, never quiet",
+  "expression": "a mocking, defiant sneer",
+  "look": "a Slavic face: short spiky platinum hair, a sharp unshaven jaw, freckled fair skin, narrowed ice-green eyes, wide flat cheekbones, a cocky lopsided mouth",
+  "body_note": "broad pale fair chest and huge arms, grimy with green copper dust",
+  "rags": "a long-sleeved faded grey wool miner's shirt and heavy trousers, both stained green-grey with copper dust, a frayed cloth cap pushed back",
+  "restraints": "a riveted iron band collar with an iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, and his wrists bound in front with rough rope",
+  "keepsake": "a verdigris-green copper coin on a cord at his wrist",
+  "job_piece": "a short miner's pick",
+  "colors": [
+   [
+    "miner grey",
+    "#7f7f78"
+   ],
+   [
+    "copper dust",
+    "#8a9a80"
+   ],
+   [
+    "verdigris",
+    "#3f8f7a"
+   ]
+  ],
+  "height_cm": 186
+ },
+ {
+  "id": "northerner-man/cooking",
+  "race": "northerner",
+  "gender": "man",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bear",
+  "furry": "none",
+  "archetype_family": "masochist",
+  "temperament": "Masochistic",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "standard",
+  "moved_from": "Cheerful survivor",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "a heavy chain wound once round the waist"
+  ],
+  "collar": "none",
+  "persona_word": "hardy toiler",
+  "name": "Nordic longhouse cook thrall",
+  "before": "the cook of a great longhouse, who fed sixty mouths from one fire every night of the winter",
+  "personality": "a hardy toiler: cheerful, tireless, loves the heat and the hard work",
+  "expression": "a broad, satisfied grin, glad of the hard work",
+  "look": "a Nordic face: a shaggy flame-red mane, a great bushy flame-red beard, ruddy fair skin, cheerful small pale blue eyes, wide cheekbones, apple-red cheeks",
+  "body_note": "huge ruddy fair chest and round belly under thick red chest hair, sweat-sheened from the fire",
+  "rags": "an open sleeveless oatmeal vest over his bare chest, baggy sackcloth trousers tied with twine, a scorched cook's cloth tucked at the hip, bare feet",
+  "restraints": "a heavy iron chain round his waist, looped once like a belt, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "a saffron-yellow bead braided into his beard",
+  "job_piece": "a cauldron of stew carried by its handle",
+  "colors": [
+   [
+    "oatmeal",
+    "#cfc3a6"
+   ],
+   [
+    "sackcloth",
+    "#a89670"
+   ],
+   [
+    "saffron",
+    "#e0a526"
+   ]
+  ],
+  "height_cm": 189
+ },
+ {
+  "id": "northerner-man/crafting",
+  "race": "northerner",
+  "gender": "man",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "heartless sellsword",
+  "temperament": "Resigned",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "heritage": "nordic",
+  "body_hair": "no",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Nordic cartwright thrall",
+  "before": "a cartwright who built wagons for whichever army paid, and never asked where they went",
+  "personality": "dry, weary, does the job and asks nothing",
+  "expression": "a tired, resigned half-smile",
+  "look": "a Nordic face: cropped dark-ash hair greying at the temples, grey stubble on a lean jaw, weathered fair skin, tired pale grey eyes, wide high cheekbones, a hooked nose broken once",
+  "body_note": "fair weathered forearms and big carpenter's hands",
+  "rags": "a long-sleeved dun linen shirt laced at the neck, tucked into rough close-fitting dun breeches with a plain cord belt, sawdust in the creases, foot-wraps",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "a brass plumb bob on a cord round his wrist",
+  "job_piece": "a half-shaped cartwheel spoke",
+  "colors": [
+   [
+    "dun",
+    "#a79476"
+   ],
+   [
+    "sawdust",
+    "#d9c49a"
+   ],
+   [
+    "brass",
+    "#b5923a"
+   ]
+  ],
+  "height_cm": 185
+ },
+ {
+  "id": "northerner-man/tailoring",
+  "race": "northerner",
+  "gender": "man",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "lazy slacker",
+  "temperament": "Unruffled",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "standard",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Nordic sail-mender thrall",
+  "before": "a harbour sail-mender, said to mend more sails asleep in them than awake",
+  "personality": "easygoing, unhurried, amused by everything",
+  "expression": "a calm, amused half-smile, the eyes heavy-lidded",
+  "look": "a Nordic face: long tousled platinum hair falling in his eyes, a short scruffy platinum beard, fair skin, sleepy pale blue eyes, broad high cheekbones, a lazy lopsided smile",
+  "body_note": "fair forearms thick with pale blond hair, more at the loose laces of his shirt",
+  "rags": "a long-sleeved faded bone linen shirt, its laces hanging loose at the chest, patched with sailcloth squares, baggy grey trousers, bare feet",
+  "restraints": "only a thin hinged iron collar with a small iron ring at its front, hanging loose and low on his collarbones with clear space at his throat",
+  "keepsake": "a tarred blue sail-thread tied round one finger",
+  "job_piece": "a folded square of sailcloth with a bone needle stuck in it",
+  "colors": [
+   [
+    "bone",
+    "#e2d9c5"
+   ],
+   [
+    "faded grey",
+    "#93918a"
+   ],
+   [
+    "sail blue",
+    "#2d4f73"
+   ]
+  ],
+  "height_cm": 188
+ },
+ {
+  "id": "northerner-man/survival",
+  "race": "northerner",
+  "gender": "man",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "jaded cynic",
+  "temperament": "Resigned",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "no",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Nordic snow-pass guide thrall",
+  "before": "a guide who led traders through the winter passes for forty winters and buried the ones who did not listen",
+  "personality": "dry, cynical, has seen worse winters",
+  "expression": "a tired, resigned half-smile under the beard",
+  "look": "a Nordic face: a shaved head, a long ash-blond beard in a single braid, wind-burned fair skin, flat grey eyes, broad high cheekbones, a nose broken twice",
+  "body_note": "massive wind-burned fair chest and shoulders",
+  "rags": "a short dun sackcloth loincloth over short wool leggings rolled at the thigh, his chest bare, worn hide foot-wraps",
+  "restraints": "only a broad flat iron collar, dull and worn, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat",
+  "keepsake": "a strip of red trail-marker cloth tied round one bicep",
+  "job_piece": "a sack of gathered herbs on one shoulder",
+  "colors": [
+   [
+    "dun",
+    "#9e8c6c"
+   ],
+   [
+    "wool grey",
+    "#8a8780"
+   ],
+   [
+    "trail red",
+    "#b03a2e"
+   ]
+  ],
+  "height_cm": 189
+ },
+ {
+  "id": "northerner-man/artistry",
+  "race": "northerner",
+  "gender": "man",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "light",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Nordic lur-horn player thrall",
+  "before": "the horn player of a chieftain's hall, who blew the long lur at every feast and every burial",
+  "personality": "quiet, steady, endures without complaint",
+  "expression": "a calm, tired, steady look",
+  "look": "a Nordic face: shoulder-length red-gold hair in two side braids, clean-shaven, fair skin, steady pale green eyes, broad high cheekbones, a strong straight nose",
+  "body_note": "fair lean-muscled chest with a light trail of red-gold hair below the navel",
+  "rags": "an open sleeveless oatmeal wool vest, faded and patched, loose grey trousers wrapped at the calf, bare feet",
+  "restraints": "only a pair of rough rawhide cuffs on his wrists, tied with cord, unchained",
+  "keepsake": "a band of green braided wool round his brow",
+  "job_piece": "a small birch-bark horn",
+  "colors": [
+   [
+    "oatmeal",
+    "#d1c5a8"
+   ],
+   [
+    "grey",
+    "#7f7d77"
+   ],
+   [
+    "moss green",
+    "#4f7a45"
+   ]
+  ],
+  "height_cm": 184
+ },
+ {
+  "id": "northerner-man/negotiation",
+  "race": "northerner",
+  "gender": "man",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "cool guy",
+  "temperament": "Unruffled",
+  "rags_cut": "open",
+  "bulge": "large",
+  "heritage": "slavic",
+  "body_hair": "no",
+  "weight": "light",
+  "pieces": [
+   "one iron cuff at an ankle, unchained"
+  ],
+  "collar": "none",
+  "name": "Slavic river-fair fur-trader thrall",
+  "before": "a fur trader who worked the river fairs and could talk a boyar out of his own coat",
+  "personality": "smooth, relaxed, never hurried",
+  "expression": "a calm, amused half-smile, as if he got the better deal",
+  "look": "a Slavic face: slicked-back pale wheat-blond hair, a short trimmed beard, ruddy fair skin, amused grey-blue eyes, broad high cheekbones, a heavy confident jaw",
+  "body_note": "broad ruddy fair chest and heavy arms bare in the open shirt",
+  "rags": "a loose undyed linen shirt hanging open over his chest, close-fitting oatmeal wool breeches tied with a cord belt, worn hide sandals",
+  "restraints": "a single iron cuff on one ankle, unchained",
+  "keepsake": "a silver trader's ring on his thumb",
+  "job_piece": "a notched wooden tally board",
+  "colors": [
+   [
+    "linen",
+    "#ddd2b9"
+   ],
+   [
+    "oatmeal",
+    "#c8b996"
+   ],
+   [
+    "silver",
+    "#b8bcc2"
+   ]
+  ],
+  "height_cm": 186
+ },
+ {
+  "id": "northerner-man/leadership",
+  "race": "northerner",
+  "gender": "man",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "bishop cynic",
+  "temperament": "Resigned",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "light",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Nordic longship steersman thrall",
+  "before": "a longship steersman who commanded forty oars and steered them into one raid too many",
+  "personality": "cynical, sharp-tongued, still gives orders out of habit",
+  "expression": "a tired, resigned half-smile with a cynical edge",
+  "look": "a Nordic face: shoulder-length silver-blond hair tied at the nape, a neat close silver-blond beard, weathered fair skin, narrowed steel-grey eyes, high flat cheekbones, a thin hawk nose",
+  "body_note": "fair muscular arms and a light dusting of silver-blond hair on the chest",
+  "rags": "a faded grey wool shirt and rough trousers wrapped snug to his body with a strip of sailcloth at the waist, sleeves rolled to the elbow, sea-salt stains",
+  "restraints": "a riveted iron band collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a dark-blue knotted steersman's cord tied round his wrist",
+  "job_piece": "a brass hand-bell to call the work gang",
+  "colors": [
+   [
+    "grey",
+    "#8a8a85"
+   ],
+   [
+    "sailcloth",
+    "#d6cdb6"
+   ],
+   [
+    "deep blue",
+    "#24406b"
+   ]
+  ],
+  "height_cm": 185
+ },
+ {
+  "id": "northerner-man/intimidation",
+  "race": "northerner",
+  "gender": "man",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bear",
+  "furry": "none",
+  "archetype_family": "sadistic villain",
+  "temperament": "Menacing",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "slavic",
+  "body_hair": "no",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Slavic debt-collector thrall",
+  "before": "a river-town debt collector who broke the debtors' doors and then, gently, their fingers",
+  "personality": "soft-spoken, patient, cruel",
+  "expression": "a calm, chilling smile that never reaches the eyes",
+  "look": "a Slavic face: a shaved head, a thick drooping copper moustache, pale fair skin, small cold pale-blue eyes, broad high cheekbones, a heavy jaw",
+  "body_note": "huge pale fair forearms and a heavy chest under the laced shirt",
+  "rags": "a long-sleeved ash-grey wool shirt laced high, heavy sackcloth trousers, foot-wraps",
+  "restraints": "a broad heavy iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "a gold signet ring on his little finger",
+  "job_piece": "a heavy pail of water",
+  "colors": [
+   [
+    "ash grey",
+    "#86837d"
+   ],
+   [
+    "sackcloth",
+    "#ad9b77"
+   ],
+   [
+    "gold",
+    "#c29a3a"
+   ]
+  ],
+  "height_cm": 187
+ },
+ {
+  "id": "northerner-man/lore",
+  "race": "northerner",
+  "gender": "man",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "daddy",
+  "temperament": "Enduring",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "slavic",
+  "body_hair": "light",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "hide",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Slavic chronicle-keeper thrall",
+  "before": "the keeper of a prince's chronicles, who wrote down forty years of the realm's wars in a fine hand",
+  "personality": "patient, fatherly, steady under any load",
+  "expression": "a calm, tired, steady look, kind at the eyes",
+  "look": "a Slavic face: thinning flaxen hair gone grey at the temples, a full round flaxen beard, ruddy fair skin, kind deep-set grey eyes, broad high cheekbones, a broad soft nose and laugh lines",
+  "body_note": "ruddy fair forearms and a broad belly, a light dusting of pale hair on his chest",
+  "rags": "an undyed linen shirt and trousers wrapped snug round his broad middle with a long strip of sacking, ink stains on both sleeves",
+  "restraints": "a rough rawhide collar, stitched and tied with cord, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "a scarlet ribbon bookmark tied round his wrist",
+  "job_piece": "a stack of bound ledgers held against his chest",
+  "colors": [
+   [
+    "linen",
+    "#dcd2bc"
+   ],
+   [
+    "sacking",
+    "#a8946d"
+   ],
+   [
+    "scarlet",
+    "#b3202a"
+   ]
+  ],
+  "height_cm": 183
+ },
+ {
+  "id": "northerner-man/smithing",
+  "race": "northerner",
+  "gender": "man",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "heritage": "slavic",
+  "body_hair": "light",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Slavic nail-smith thrall",
+  "before": "a village nail-smith who hammered a thousand nails a day and gave the bent ones away to anyone who asked",
+  "personality": "gentle, simple, eager to please",
+  "expression": "a soft, eager-to-please smile",
+  "look": "a Slavic face: curly platinum hair cropped close, a thick platinum beard, rosy fair skin, gentle wide-set blue eyes, wide flat cheekbones, a big soft smile",
+  "body_note": "huge ruddy fair forearms lightly dusted with pale hair",
+  "rags": "a long-sleeved scorched oatmeal shirt with the sleeves rolled to the elbow, close-fitting sooty dun breeches with a cord belt, rough hide boots",
+  "restraints": "none",
+  "keepsake": "a little blue-glazed clay horse on a cord at his wrist",
+  "job_piece": "a pair of smith's tongs",
+  "colors": [
+   [
+    "oatmeal",
+    "#cbbd9e"
+   ],
+   [
+    "soot dun",
+    "#6f6556"
+   ],
+   [
+    "glaze blue",
+    "#3c6ea8"
+   ]
+  ],
+  "height_cm": 190
+ },
+ {
+  "id": "northerner-man/roguery",
+  "race": "northerner",
+  "gender": "man",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "daddy",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "bulge": "large",
+  "heritage": "slavic",
+  "body_hair": "no",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Slavic salt-smuggler thrall",
+  "before": "a smuggler who ran untaxed salt across the border for his whole village and took the blame when caught",
+  "personality": "warm, steady, takes the blame for others",
+  "expression": "a calm, tired, steady look with a wry warmth",
+  "look": "a Slavic face: a long ash-brown ponytail, a thick short ash-brown beard, ruddy fair skin, shrewd heavy-lidded grey eyes, broad high cheekbones, a fleshy nose",
+  "body_note": "broad ruddy fair chest and round belly bare in the open vest",
+  "rags": "an open sleeveless sackcloth vest, close-fitting faded grey breeches tied with a cord, bare feet",
+  "restraints": "only a heavy iron band collar with a small iron ring at its front, hanging loose and low on his collarbones with clear space at his throat",
+  "keepsake": "a rose-red embroidered pouch at his belt",
+  "job_piece": "a sack of salt on one shoulder",
+  "colors": [
+   [
+    "sackcloth",
+    "#b2a07c"
+   ],
+   [
+    "grey",
+    "#8b8983"
+   ],
+   [
+    "rose red",
+    "#b2485a"
+   ]
+  ],
+  "height_cm": 184
+ },
+ {
+  "id": "northerner-man/animal-handling",
+  "race": "northerner",
+  "gender": "man",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "paper tiger",
+  "temperament": "Fearful",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "heritage": "slavic",
+  "body_hair": "standard",
+  "moved_from": "Defiant",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Slavic fairground tamer thrall",
+  "before": "a fairground bear tamer who roared louder than his bears and hid behind them when the raiders came",
+  "personality": "big, loud, and easily frightened; the showman's bluster gone",
+  "expression": "wide, frightened eyes, the brows knotted with worry",
+  "look": "a Slavic face: a wild mop of strawberry-red curls, a big bushy strawberry-red beard, ruddy fair skin, wide frightened pale green eyes, broad high cheekbones, heavy brows raised high",
+  "body_note": "huge ruddy fair forearms thick with red hair",
+  "rags": "a long-sleeved faded grey wool shirt buttoned high, close-fitting sackcloth breeches with a cord belt, hide boots",
+  "restraints": "iron manacles on both wrists, unchained",
+  "keepsake": "an orange-and-yellow fairground ribbon tied round his wrist",
+  "job_piece": "a pail of feed",
+  "colors": [
+   [
+    "grey",
+    "#8c8a84"
+   ],
+   [
+    "sackcloth",
+    "#b3a17b"
+   ],
+   [
+    "fair orange",
+    "#e07a28"
+   ]
+  ],
+  "height_cm": 189
+ },
+ {
+  "id": "northerner-man/doctor",
+  "race": "northerner",
+  "gender": "man",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "bear",
+  "furry": "none",
+  "archetype_family": "nice guy",
+  "temperament": "Devoted",
+  "rags_cut": "fitted",
+  "bulge": "large",
+  "heritage": "nordic",
+  "body_hair": "no",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Nordic bone-setter thrall",
+  "before": "a fishing village's bone-setter, who set every break on the coast and never charged the poor",
+  "personality": "kind, attentive, eager to help",
+  "expression": "a warm, devoted smile",
+  "look": "a Nordic face: short neat white-blond hair, a broad trimmed white-blond beard, fair skin, warm blue eyes, broad high cheekbones, a dimpled chin",
+  "body_note": "big fair forearms and broad shoulders, clean and scrubbed",
+  "rags": "an oatmeal linen shirt and close-fitting trousers wrapped snug at the waist and calves with clean linen strips, sleeves rolled to the elbow",
+  "restraints": "none",
+  "keepsake": "a sky-blue cord bracelet with a single bone bead",
+  "job_piece": "a roll of clean bandages and a splint",
+  "colors": [
+   [
+    "oatmeal",
+    "#d7cbaf"
+   ],
+   [
+    "bandage white",
+    "#ece6d6"
+   ],
+   [
+    "sky blue",
+    "#6ea6d4"
+   ]
+  ],
+  "height_cm": 188
+ },
+ {
+  "id": "northerner-man/alchemy",
+  "race": "northerner",
+  "gender": "man",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   181,
+   190
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "nordic",
+  "body_hair": "standard",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Nordic pine-tar burner thrall",
+  "before": "a tar burner who boiled pine tar for the shipyards in a smoking kiln far up the valley",
+  "personality": "cold, exact, says little",
+  "expression": "a cool, blank, unreadable face",
+  "look": "a Nordic face: long straight platinum hair falling level to the shoulders, clean-shaven, pale skin, cold pale-grey eyes, broad high cheekbones, a thin unsmiling mouth",
+  "body_note": "pale chest and arms under thick ash-blond hair, black tar stains on the hands",
+  "rags": "a sleeveless dun shirt and rough trousers wrapped close to his body with strips of sacking, scorched and tar-spotted",
+  "restraints": "none",
+  "keepsake": "an amber drop on a cord at his wrist",
+  "job_piece": "a stoppered clay jar of pine tar",
+  "colors": [
+   [
+    "dun",
+    "#9a8a6e"
+   ],
+   [
+    "sacking",
+    "#b0a07f"
+   ],
+   [
+    "amber",
+    "#c9802a"
+   ]
+  ],
+  "height_cm": 186
+ }
+]

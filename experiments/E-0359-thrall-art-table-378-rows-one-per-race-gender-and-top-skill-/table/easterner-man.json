@@ -1,0 +1,1025 @@
+[
+ {
+  "id": "easterner-man/melee",
+  "race": "easterner",
+  "gender": "man",
+  "key": "melee",
+  "skill": "Melee",
+  "cls": "Melee",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "chinese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Chinese street-fair sword-dancer thrall",
+  "before": "a sword-dancer who fought mock duels at street fairs and challenged any passer-by to a real one",
+  "personality": "sunny, loud, sees every day as a new bout",
+  "expression": "a big, bright grin, ready to spar",
+  "look": "a Chinese face: spiky short black hair with a red streak, clean-shaven, light tan skin, bright laughing narrow eyes, a broad straight nose, a big grin with dimples",
+  "body_note": "light tan muscular chest bare in the open shirt",
+  "rags": "an open sleeveless undyed cotton shirt, loose oatmeal trousers tied at the ankle, a sacking sash, straw sandals",
+  "restraints": "none",
+  "keepsake": "a red silk tassel tied round one wrist",
+  "job_piece": "a wooden practice sword",
+  "colors": [
+   [
+    "undyed cotton",
+    "#dad0b8"
+   ],
+   [
+    "oatmeal",
+    "#c9bc9c"
+   ],
+   [
+    "tassel red",
+    "#c0262f"
+   ]
+  ],
+  "height_cm": 178
+ },
+ {
+  "id": "easterner-man/ranged",
+  "race": "easterner",
+  "gender": "man",
+  "key": "ranged",
+  "skill": "Ranged",
+  "cls": "Ranged",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "hajidere",
+  "temperament": "Shy",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "chinese",
+  "moved_from": "Defiant",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Chinese hill-hunter thrall",
+  "before": "a hill hunter who shot pheasants for a lord's table and hid in the woods whenever guests came",
+  "personality": "bashful, quiet, flustered by attention",
+  "expression": "a shy, blushing glance away",
+  "look": "a Chinese face: a long angular face, high sharp cheekbones, downcast narrow phoenix eyes, a straight nose, a firm jaw shadowed with stubble, long black hair tied low, fair skin, a man in his thirties",
+  "body_note": "fair muscular arms and shoulders",
+  "rags": "a faded grey cotton shirt and trousers wrapped snug to his body with strips of undyed cloth, wraps on his shins",
+  "restraints": "none",
+  "keepsake": "a small jade bead on a cord at his wrist",
+  "job_piece": "a bundle of arrow shafts to fletch",
+  "colors": [
+   [
+    "grey",
+    "#8c8a86"
+   ],
+   [
+    "undyed",
+    "#d4c9ae"
+   ],
+   [
+    "jade",
+    "#3a9a6e"
+   ]
+  ],
+  "height_cm": 180
+ },
+ {
+  "id": "easterner-man/magic",
+  "race": "easterner",
+  "gender": "man",
+  "key": "magic",
+  "skill": "Magic",
+  "cls": "Magic",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "lean",
+  "furry": "none",
+  "archetype_family": "stoic warrior",
+  "temperament": "Enduring",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "korean",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Korean fire-ward mage thrall",
+  "before": "a ward-mage who kept a mountain fortress's fire wards burning for a decade",
+  "personality": "quiet, steady, unbending",
+  "expression": "a calm, tired, steady look",
+  "look": "a Korean face: straight black hair to the shoulders with a white streak, clean-shaven, fair skin, steady single-lidded eyes, a straight nose, a sharp quiet jaw",
+  "body_note": "fair lean chest bare in the open jacket",
+  "rags": "a faded bone cotton jacket hanging open over his bare chest, loose grey trousers tied at the ankle, bare feet",
+  "restraints": "iron manacles on both wrists, unchained",
+  "keepsake": "a blue silk cord tied in a knot at his wrist",
+  "job_piece": "a cracked focus crystal",
+  "colors": [
+   [
+    "bone",
+    "#e1d8c4"
+   ],
+   [
+    "grey",
+    "#8a8883"
+   ],
+   [
+    "silk blue",
+    "#2f5aa0"
+   ]
+  ],
+  "height_cm": 177
+ },
+ {
+  "id": "easterner-man/spirit",
+  "race": "easterner",
+  "gender": "man",
+  "key": "spirit",
+  "skill": "Spirit",
+  "cls": "Spirit",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "daddy",
+  "temperament": "Enduring",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "japanese",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Japanese pass-lantern keeper thrall",
+  "before": "the keeper of the spirit lanterns at a mountain pass, who lit one each night for travellers lost in the snow",
+  "personality": "fatherly, patient, steady",
+  "expression": "a calm, tired, steady look, warm at the eyes",
+  "look": "a Japanese face: short black hair greying at the sides, a short neat beard, light tan skin, warm single-lidded eyes with laugh lines, a broad low nose bridge, a strong jaw",
+  "body_note": "light tan strong forearms and big hands",
+  "rags": "a long-sleeved faded oatmeal cotton jacket closed and tied with a sacking sash, loose trousers, straw sandals",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "an orange-lacquered bead on a cord",
+  "job_piece": "a little shrine lamp",
+  "colors": [
+   [
+    "oatmeal",
+    "#d0c4a6"
+   ],
+   [
+    "sacking",
+    "#a8956f"
+   ],
+   [
+    "orange lacquer",
+    "#d0602a"
+   ]
+  ],
+  "height_cm": 179
+ },
+ {
+  "id": "easterner-man/nature",
+  "race": "easterner",
+  "gender": "man",
+  "key": "nature",
+  "skill": "Nature",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "gentle giant",
+  "temperament": "Docile",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "korean",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Korean rice-paddy farmer thrall",
+  "before": "a rice farmer who planted a whole valley's paddies each spring and sang to the seedlings",
+  "personality": "gentle, simple, eager to please",
+  "expression": "a soft, eager-to-please smile",
+  "look": "a Korean face: a shaggy black bowl of hair, a faint moustache, sun-browned light tan skin, gentle single-lidded eyes, a wide flat nose, a soft smile with dimples",
+  "body_note": "light tan muscular chest bare in the open vest",
+  "rags": "an open sleeveless undyed hemp vest, loose knee-length trousers rolled up, bare muddy feet",
+  "restraints": "none",
+  "keepsake": "a yellow-painted wooden bead on a cord",
+  "job_piece": "a bundle of rice seedlings",
+  "colors": [
+   [
+    "hemp",
+    "#c9b994"
+   ],
+   [
+    "undyed",
+    "#ddd2b9"
+   ],
+   [
+    "yellow",
+    "#d9b52c"
+   ]
+  ],
+  "height_cm": 181
+ },
+ {
+  "id": "easterner-man/athletics",
+  "race": "easterner",
+  "gender": "man",
+  "key": "athletics",
+  "skill": "Athletics",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "slender",
+  "furry": "none",
+  "archetype_family": "gentleman",
+  "temperament": "Captured noble",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "japanese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Japanese court kick-ball player thrall",
+  "before": "a courtier famed for kemari, the court kick-ball game, who never once let the ball touch the ground",
+  "personality": "refined, aloof, offended by labour",
+  "expression": "a haughty, offended look down his nose, the chin tilted away",
+  "look": "a Japanese face: short swept-back dark-brown hair with a neat side part, clean-shaven, pale fair skin, aloof narrow eyes, a fine straight nose, a long elegant jaw",
+  "body_note": "pale fair slender arms and long legs",
+  "rags": "a faded grey cotton shirt and close trousers wrapped snug to his slender body with undyed cloth strips",
+  "restraints": "none",
+  "keepsake": "a purple silk cord tied round his wrist",
+  "job_piece": "a bundle of firewood under one arm",
+  "colors": [
+   [
+    "grey",
+    "#908d88"
+   ],
+   [
+    "undyed",
+    "#d6cbb0"
+   ],
+   [
+    "court purple",
+    "#5e3a8c"
+   ]
+  ],
+  "height_cm": 178
+ },
+ {
+  "id": "easterner-man/mining",
+  "race": "easterner",
+  "gender": "man",
+  "key": "mining",
+  "skill": "Mining",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "genki",
+  "temperament": "Cheerful survivor",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "chinese",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Chinese salt-well digger thrall",
+  "before": "a salt-well digger who drilled the deep brine wells and told jokes all the way down",
+  "personality": "cheerful, tireless, jokes through the dark",
+  "expression": "a big, bright grin, the teeth white in a dusty face",
+  "look": "a Chinese face: a shaved head, a thin black moustache, light tan skin, bright merry narrow eyes, a broad flat nose, a wide grin",
+  "body_note": "broad light-tan forearms streaked with dust",
+  "rags": "a long-sleeved dun hemp jacket and loose trousers, both crusted white at the hems, a sacking sash",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "a copper coin on a cord at his wrist",
+  "job_piece": "a short miner's pick",
+  "colors": [
+   [
+    "dun",
+    "#a08d6d"
+   ],
+   [
+    "salt white",
+    "#e6e1d6"
+   ],
+   [
+    "copper",
+    "#b56a36"
+   ]
+  ],
+  "height_cm": 180
+ },
+ {
+  "id": "easterner-man/cooking",
+  "race": "easterner",
+  "gender": "man",
+  "key": "cooking",
+  "skill": "Cooking",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "cool guy",
+  "temperament": "Unruffled",
+  "rags_cut": "bare",
+  "bulge": "none",
+  "heritage": "japanese",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Japanese noodle-stall cook thrall",
+  "before": "a night-market noodle cook who served drunks and samurai alike from one steaming stall",
+  "personality": "cool, unhurried, unbothered",
+  "expression": "a calm, amused half-smile, the eyes half lidded",
+  "look": "a Japanese face: messy black hair tied back, light stubble, light tan skin, relaxed half-lidded eyes, a straight nose, a lazy smile",
+  "body_note": "light tan muscular chest and arms bare",
+  "rags": "short loose sackcloth trousers rolled to the knee, his chest bare, bare feet",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "a faded indigo twisted headband from his old stall",
+  "job_piece": "a steaming bowl of noodles",
+  "colors": [
+   [
+    "sackcloth",
+    "#b5a27c"
+   ],
+   [
+    "grey",
+    "#8b8883"
+   ],
+   [
+    "indigo",
+    "#2b3a6e"
+   ]
+  ],
+  "height_cm": 177
+ },
+ {
+  "id": "easterner-man/crafting",
+  "race": "easterner",
+  "gender": "man",
+  "key": "crafting",
+  "skill": "Crafting",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "ancient sage",
+  "temperament": "Serene",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "japanese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Japanese bowl-turner thrall",
+  "before": "a mountain bowl-turner who shaped wooden bowls on a foot lathe for sixty years",
+  "personality": "calm, wise, patient",
+  "expression": "a calm, peaceful half-smile",
+  "look": "a Japanese face: long white hair tied in a low tail, a short white beard, light tan weathered skin, calm half-closed single-lidded eyes, a broad nose, deep lines at the eyes",
+  "body_note": "broad light-tan weathered forearms",
+  "rags": "a long-sleeved faded grey hemp jacket tied closed, loose trousers, wood shavings on the sleeves, straw sandals",
+  "restraints": "none",
+  "keepsake": "a gold-lacquered wooden bead on a cord",
+  "job_piece": "a turned wooden bowl",
+  "colors": [
+   [
+    "grey",
+    "#8f8c86"
+   ],
+   [
+    "hemp",
+    "#c4b593"
+   ],
+   [
+    "gold lacquer",
+    "#c89a3a"
+   ]
+  ],
+  "height_cm": 176
+ },
+ {
+  "id": "easterner-man/tailoring",
+  "race": "easterner",
+  "gender": "man",
+  "key": "tailoring",
+  "skill": "Tailoring",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "cool guy",
+  "temperament": "Unruffled",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "heritage": "chinese",
+  "weight": "middle",
+  "pieces": [
+   "hide cuffs at the wrists tied together with cord"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "plain"
+  },
+  "name": "Chinese silk-weaver thrall",
+  "before": "a famed silk-weaver of a river town, who wove brocade for magistrates at his own slow pace",
+  "personality": "relaxed, unflappable, amused",
+  "expression": "a calm, amused half-smile, one brow lifted",
+  "look": "a Chinese face: long black hair in a loose braid over one shoulder, a neat short goatee, fair skin, lazy narrow phoenix eyes, a straight nose, an amused mouth",
+  "body_note": "massive fair-skinned chest and arms bare",
+  "rags": "short close-fitting oatmeal hemp trousers tied with twine, his chest bare, straw sandals",
+  "restraints": "a broad flat iron collar, its front smooth and plain all the way round, hanging loose and low on his collarbones with clear space at his throat, and rawhide cuffs at the wrists tied together with a short cord",
+  "keepsake": "a twist of peacock-blue silk thread tied round one finger",
+  "job_piece": "a weaver's shuttle",
+  "colors": [
+   [
+    "oatmeal",
+    "#cfc2a2"
+   ],
+   [
+    "twine",
+    "#b8a682"
+   ],
+   [
+    "peacock blue",
+    "#1f7a8c"
+   ]
+  ],
+  "height_cm": 182
+ },
+ {
+  "id": "easterner-man/survival",
+  "race": "easterner",
+  "gender": "man",
+  "key": "survival",
+  "skill": "Survival",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "bear",
+  "furry": "none",
+  "archetype_family": "sly rogue",
+  "temperament": "Schemer",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "japanese",
+  "weight": "heavy",
+  "pieces": [
+   "iron fetters at both ankles joined by a short chain",
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "name": "Japanese mountain poacher thrall",
+  "before": "a poacher who hunted a lord's mountain forests for twenty years and was never caught there",
+  "personality": "sly, cunning, always has a way out",
+  "expression": "a sly, knowing smirk",
+  "look": "a Japanese face: a shaggy black mane, a thick black beard, light tan weathered skin, sly narrow eyes, a broad nose, a crooked smile",
+  "body_note": "huge light-tan chest and belly",
+  "rags": "a sleeveless dun hemp jacket and trousers wrapped snug with undyed cloth strips, wrapped shins, straw boots",
+  "restraints": "iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
+  "keepsake": "a bone toggle stained ochre-yellow at his belt",
+  "job_piece": "a sack of gathered herbs over one shoulder",
+  "colors": [
+   [
+    "dun",
+    "#9c896a"
+   ],
+   [
+    "undyed",
+    "#cfc4a8"
+   ],
+   [
+    "ochre yellow",
+    "#c99a2e"
+   ]
+  ],
+  "height_cm": 180
+ },
+ {
+  "id": "easterner-man/artistry",
+  "race": "easterner",
+  "gender": "man",
+  "key": "artistry",
+  "skill": "Artistry",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "kuudere",
+  "temperament": "Cold",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "korean",
+  "weight": "light",
+  "pieces": [],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Korean court-painter thrall",
+  "before": "a court painter who painted the king's portraits and never once smiled at the king",
+  "personality": "cool, aloof, says nothing",
+  "expression": "a cool, blank, unreadable face",
+  "look": "a Korean face: neat black hair parted at the middle and falling to his jaw, clean-shaven, fair skin, cool unreadable single-lidded eyes, a high straight nose, thin lips",
+  "body_note": "fair long-fingered hands flecked with paint",
+  "rags": "a faded bone cotton shirt and trousers wrapped snug with grey cloth strips, paint flecks on the sleeves",
+  "restraints": "only a thin hinged iron collar with a small iron ring at its front, hanging loose and low on his collarbones with clear space at his throat",
+  "keepsake": "a vermilion seal-stone on a cord at his wrist",
+  "job_piece": "a long painting brush",
+  "colors": [
+   [
+    "bone",
+    "#e0d7c3"
+   ],
+   [
+    "grey",
+    "#8b8984"
+   ],
+   [
+    "vermilion",
+    "#d0402a"
+   ]
+  ],
+  "height_cm": 181
+ },
+ {
+  "id": "easterner-man/negotiation",
+  "race": "easterner",
+  "gender": "man",
+  "key": "negotiation",
+  "skill": "Negotiation",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "earnest rookie",
+  "temperament": "Earnest worker",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "japanese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Japanese sake-trader thrall",
+  "before": "a sake trader's chief clerk who kept the casks counted and the prices honest",
+  "personality": "earnest, hard-working, proud of fair dealing",
+  "expression": "a focused, satisfied look, the brows earnest",
+  "look": "a Japanese face: short neat black hair, clean-shaven, fair skin, earnest bright double-lidded eyes, a straight nose, a square honest jaw",
+  "body_note": "fair strong forearms below rolled sleeves",
+  "rags": "a long-sleeved oatmeal cotton jacket closed with a sacking sash, sleeves rolled, loose trousers, straw sandals",
+  "restraints": "none",
+  "keepsake": "a turquoise abacus bead on a cord",
+  "job_piece": "a wooden abacus",
+  "colors": [
+   [
+    "oatmeal",
+    "#d3c7a8"
+   ],
+   [
+    "sacking",
+    "#a9966f"
+   ],
+   [
+    "turquoise",
+    "#2f9c96"
+   ]
+  ],
+  "height_cm": 177
+ },
+ {
+  "id": "easterner-man/leadership",
+  "race": "easterner",
+  "gender": "man",
+  "key": "leadership",
+  "skill": "Leadership",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "bishop cynic",
+  "temperament": "Resigned",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "chinese",
+  "weight": "light",
+  "pieces": [
+   "rough hide cuffs at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Chinese river-garrison captain thrall",
+  "before": "the captain of a river garrison who held his fort for two years after the capital forgot it",
+  "personality": "cynical, dry, still commands out of habit",
+  "expression": "a tired, resigned half-smile",
+  "look": "a Chinese face: long black hair in a loose topknot, a long thin moustache and goatee, fair weathered skin, narrow phoenix eyes, a broad straight nose, a weary mouth",
+  "body_note": "broad fair weathered chest and arms",
+  "rags": "a sleeveless grey cotton shirt and trousers wrapped snug with sacking strips, wrapped forearms",
+  "restraints": "only a pair of rough rawhide cuffs on his wrists, tied with cord, unchained",
+  "keepsake": "an orange tassel from his old helmet tied to his belt",
+  "job_piece": "a brass hand-gong to call the work gang",
+  "colors": [
+   [
+    "grey",
+    "#8a8883"
+   ],
+   [
+    "sacking",
+    "#ae9b76"
+   ],
+   [
+    "tassel orange",
+    "#d36a2a"
+   ]
+  ],
+  "height_cm": 183
+ },
+ {
+  "id": "easterner-man/intimidation",
+  "race": "easterner",
+  "gender": "man",
+  "key": "intimidation",
+  "skill": "Intimidation",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "aloof prince",
+  "temperament": "Captured noble",
+  "rags_cut": "open",
+  "bulge": "large",
+  "heritage": "korean",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Korean magistrate-lord thrall",
+  "before": "a feared district magistrate of noble blood, whose verdicts made grown men faint",
+  "personality": "aloof, proud, never used to hardship",
+  "expression": "a haughty, offended look down his nose, the mouth thin",
+  "look": "a Korean face: long black hair falling loose from a noble's topknot, a neat goatee, pale fair skin, aloof single-lidded eyes, a high straight nose, a proud thin-lipped mouth",
+  "body_note": "broad fair chest bare in the open jacket",
+  "rags": "the faded remains of a fine silk jacket, now bone-grey and patched, hanging open over his chest, close-fitting undyed trousers gathered at the ankle",
+  "restraints": "none",
+  "keepsake": "a lapis-blue cord ornament at his belt",
+  "job_piece": "a broom held at arm's length",
+  "colors": [
+   [
+    "bone-grey",
+    "#c9c3b5"
+   ],
+   [
+    "undyed",
+    "#d8cdb2"
+   ],
+   [
+    "lapis",
+    "#27468a"
+   ]
+  ],
+  "height_cm": 182
+ },
+ {
+  "id": "easterner-man/lore",
+  "race": "easterner",
+  "gender": "man",
+  "key": "lore",
+  "skill": "Lore",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "loyal retainer",
+  "temperament": "Devoted",
+  "rags_cut": "open",
+  "bulge": "none",
+  "heritage": "korean",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Korean royal-archive scribe thrall",
+  "before": "a scribe of the royal archive who copied the annals for his old lord and still bows at his name",
+  "personality": "loyal, warm, attentive",
+  "expression": "a warm, devoted smile",
+  "look": "a Korean face: soft wavy dark-brown hair, clean-shaven, fair skin, warm single-lidded eyes, a straight nose, a gentle mouth",
+  "body_note": "fair chest bare in the open jacket",
+  "rags": "a faded oatmeal cotton jacket open over his chest, loose grey trousers, ink stains on the sleeves, bare feet",
+  "restraints": "none",
+  "keepsake": "a blue silk bookmark ribbon tied at his wrist",
+  "job_piece": "a stack of bound books",
+  "colors": [
+   [
+    "oatmeal",
+    "#d1c5a7"
+   ],
+   [
+    "grey",
+    "#8d8a85"
+   ],
+   [
+    "ribbon blue",
+    "#335a9c"
+   ]
+  ],
+  "height_cm": 180
+ },
+ {
+  "id": "easterner-man/smithing",
+  "race": "easterner",
+  "gender": "man",
+  "key": "smithing",
+  "skill": "Smithing",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "hunk",
+  "furry": "none",
+  "archetype_family": "lecher",
+  "temperament": "Charmer",
+  "rags_cut": "bare",
+  "bulge": "large",
+  "heritage": "korean",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Korean brass-bowl smith thrall",
+  "before": "a brass smith who hammered fine bowls for noble kitchens and flirted with every cook who came for one",
+  "personality": "flirtatious, shameless, cheerful",
+  "expression": "a playful wink and a grin",
+  "look": "a Korean face: damp black hair pushed back, light stubble, light tan skin, flirty single-lidded eyes, a straight nose, a crooked grin",
+  "body_note": "light tan sweat-sheened chest and arms",
+  "rags": "short close-fitting sackcloth trousers tied with twine, his chest bare, a scorched cloth wrapped round one forearm",
+  "restraints": "none",
+  "keepsake": "a brass ring on his thumb",
+  "job_piece": "a polished brass bowl",
+  "colors": [
+   [
+    "sackcloth",
+    "#b29f7a"
+   ],
+   [
+    "scorched",
+    "#6f6456"
+   ],
+   [
+    "brass",
+    "#b8933c"
+   ]
+  ],
+  "height_cm": 179
+ },
+ {
+  "id": "easterner-man/roguery",
+  "race": "easterner",
+  "gender": "man",
+  "key": "roguery",
+  "skill": "Roguery",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "mature",
+  "furry": "none",
+  "archetype_family": "showman",
+  "temperament": "Dramatic",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "korean",
+  "weight": "light",
+  "pieces": [
+   "iron manacles at both wrists, unchained"
+  ],
+  "collar": "none",
+  "name": "Korean fortune-teller swindler thrall",
+  "before": "a market fortune-teller who sold the same lucky future to every customer and danced when they paid",
+  "personality": "theatrical, grand, a born performer",
+  "expression": "a wide, theatrical smile",
+  "look": "a Korean face: long grey-streaked hair tied up in a loose knot, a long wispy grey goatee, weathered pale skin, twinkling crinkled single-lidded eyes, a hooked nose, a theatrical toothy smile",
+  "body_note": "fair weathered long-fingered hands",
+  "rags": "a long faded grey cotton coat to the knee, closed with a sacking sash, loose trousers",
+  "restraints": "iron manacles on both wrists, unchained",
+  "keepsake": "a little red paper fan tucked in his sash",
+  "job_piece": "a tea tray",
+  "colors": [
+   [
+    "grey",
+    "#8f8c87"
+   ],
+   [
+    "sacking",
+    "#a7946f"
+   ],
+   [
+    "fan red",
+    "#c12e3a"
+   ]
+  ],
+  "height_cm": 175
+ },
+ {
+  "id": "easterner-man/animal-handling",
+  "race": "easterner",
+  "gender": "man",
+  "key": "animal-handling",
+  "skill": "Animal Handling",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "musclegut",
+  "furry": "none",
+  "archetype_family": "inudere",
+  "temperament": "Masochistic",
+  "rags_cut": "covered",
+  "bulge": "large",
+  "heritage": "japanese",
+  "moved_from": "Defiant",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": "none",
+  "persona_word": "hardy toiler",
+  "name": "Japanese mountain carter thrall",
+  "before": "an ox-cart driver who hauled rice over the mountain roads and loved the heaviest loads best",
+  "personality": "a hardy toiler: eager, tireless, glad of every load",
+  "expression": "a broad, satisfied grin, glad of the hard work",
+  "look": "a Japanese face: a short black crop, a round black beard, light tan skin, eager bright narrow eyes, a broad nose, full cheeks",
+  "body_note": "thick light-tan forearms and a round belly",
+  "rags": "a long-sleeved dun hemp shirt tied closed, close-fitting trousers wrapped at the shins, straw sandals",
+  "restraints": "iron manacles on both wrists joined by a short chain",
+  "keepsake": "a sky-blue cord with a little bell tied round his wrist",
+  "job_piece": "a heavy bale of hay on one shoulder",
+  "colors": [
+   [
+    "dun",
+    "#9e8b6b"
+   ],
+   [
+    "hemp",
+    "#c6b794"
+   ],
+   [
+    "sky blue",
+    "#6aa6d6"
+   ]
+  ],
+  "height_cm": 179
+ },
+ {
+  "id": "easterner-man/doctor",
+  "race": "easterner",
+  "gender": "man",
+  "key": "doctor",
+  "skill": "Doctor",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "lean",
+  "furry": "none",
+  "archetype_family": "genius scientist",
+  "temperament": "Earnest worker",
+  "rags_cut": "fitted",
+  "bulge": "none",
+  "heritage": "chinese",
+  "weight": "none",
+  "pieces": [],
+  "collar": "none",
+  "name": "Chinese herb-physician thrall",
+  "before": "a physician who mapped the body's channels and argued with every older doctor in the province",
+  "personality": "brilliant, precise, absorbed in his work",
+  "expression": "a focused, satisfied look behind the spectacles",
+  "look": "a Chinese face: neat black hair tied in a small bun, a wispy moustache, fair skin, sharp focused phoenix eyes behind round spectacles, a narrow nose, thin lips",
+  "body_note": "fair lean forearms and quick hands",
+  "rags": "a faded bone cotton shirt and trousers wrapped snug with grey cloth strips, a pouch of herbs at the waist",
+  "restraints": "none",
+  "keepsake": "a small silver needle case on a cord",
+  "job_piece": "a clay pot of herbal medicine",
+  "colors": [
+   [
+    "bone",
+    "#e2d9c6"
+   ],
+   [
+    "grey",
+    "#8c8984"
+   ],
+   [
+    "silver",
+    "#bcc0c6"
+   ]
+  ],
+  "height_cm": 176
+ },
+ {
+  "id": "easterner-man/alchemy",
+  "race": "easterner",
+  "gender": "man",
+  "key": "alchemy",
+  "skill": "Alchemy",
+  "cls": "Work",
+  "height_range": [
+   172,
+   185
+  ],
+  "body": "bara",
+  "furry": "none",
+  "archetype_family": "lazy slacker",
+  "temperament": "Unruffled",
+  "rags_cut": "covered",
+  "bulge": "none",
+  "heritage": "chinese",
+  "weight": "middle",
+  "pieces": [
+   "iron manacles at the wrists joined by a short chain"
+  ],
+  "collar": {
+   "material": "iron",
+   "chain": "none",
+   "front": "ring"
+  },
+  "name": "Chinese firework-maker thrall",
+  "before": "a firework maker who mixed powders for festival nights and napped between the bangs",
+  "personality": "lazy, unbothered, amused",
+  "expression": "a calm, amused half-smile, the eyes nearly closed",
+  "look": "a Chinese face: a long unkempt black ponytail, heavy stubble, light tan skin, sleepy half-lidded phoenix eyes, a flat wide nose, a lazy lopsided smile",
+  "body_note": "broad light-tan forearms with soot on them",
+  "rags": "a long-sleeved scorched grey cotton jacket tied closed, loose trousers, a sacking sash",
+  "restraints": "a riveted iron collar with an iron ring at its front, hanging loose and low on his collarbones with clear space at his throat, and iron manacles on both wrists joined by a short chain",
+  "keepsake": "a pink silk ribbon tied in his hair",
+  "job_piece": "a jar of lamp oil",
+  "colors": [
+   [
+    "grey",
+    "#8d8b86"
+   ],
+   [
+    "sacking",
+    "#ac9974"
+   ],
+   [
+    "ribbon pink",
+    "#d87a9a"
+   ]
+  ],
+  "height_cm": 181
+ }
+]
