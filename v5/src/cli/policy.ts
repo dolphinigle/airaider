@@ -136,8 +136,10 @@ export const HABITS = {
   wardWeeks: 6,           // D-0857, D-0902: a captive is seated when its forecast is this many weeks or fewer: 6 is the slope's longest (20%), so any captive not refused (E-0360: no company holds Intimidation, the first Warden works at skill 1)
   chain: true,            // E-0362: the wanted goods bring their recipe chain (chainInputs); false for the bench's A/B
   chainFeeds: false,      // E-0362: a served item's missing inputs feed their makers' staffing (tried: it pulled hands off the Prestige buildings, seed 1 x 60 rungs 19 -> 16)
+  chainStepOpen: 75,      // E-0362: ... one whose yield serves an item already open at its need building (the Farm's tier 2 for fruit with the Mess Hall at tier 4): just under a need step (80)
   chainStep: 50,          // E-0362: a production tier step that opens a yield the wanted goods' chain lacks (no maker yet): the Workshop's tier 3 for salt scored 35, and no Food, Hygiene or Drink tier-3 item was served in 120 weeks
   mastersAhead: true,     // E-0362: the Thrall master is planned once thralls are on the way (thrallsAhead), not from the Torture Chamber
+  innForMasters: true,    // E-0362: the Inn is researched (95) while the masters are short (its Wanted notice names Intimidation)
   buildableOnly: true,    // E-0362: "finish what it started" counts only researched buildings whose research is not dimmed
   thrallRation: true,     // E-0362: rationDraws counts the thralls' five basics (D-0903)
   winOverRecent: 3,       // D-0857: a captive is won over (a merc) only when its star beats the mean of the last this many mercs who joined
@@ -1736,6 +1738,13 @@ function chainInputs(s: GameState, out: Set<string>): Set<string> {
   }
   return out;
 }
+/** E-0362: the goods of the items open now (a built need building at or above the item's tier) and their chain: Morale as soon as made. */
+const OPEN = new WeakMap<GameState, Set<string>>();
+const openGoods = (s: GameState): Set<string> => memo(OPEN, s, () => {
+  const out = new Set<string>();
+  for (const [b, need] of Object.entries(NEED_OF)) { const bs = s.base.buildings[b]; if (bs) for (const i of needItems(need)) if (i.tier <= bs.tier) i.goods.forEach(g => out.add(g)); }
+  return chainInputs(s, out);
+});
 /** Goods of the items the built need buildings serve now (their goods are Morale this week, once made). */
 /** A per-state cache: several tasks ask the same question of one state. */
 function memo<T>(m: WeakMap<GameState, T>, s: GameState, f: () => T): T { let r = m.get(s); if (r === undefined) { r = f(); m.set(s, r); } return r; }
@@ -1777,7 +1786,7 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   const injured = s.roster.mercs.some(m => m.injuries.length);
   const prestigeBuilt = Object.keys(s.base.buildings).filter(b => category(b) === 'Prestige').length;
   let v = 10;
-  if (id === 'Inn') v = fighterShort(s) || freeRooms(s) > 0 || (HABITS.mastersAhead && mastersShort(s)) ? 95 : 50; // E-0362: and for its Wanted notice while masters are short // D-0352: research the newly gated source of recruits
+  if (id === 'Inn') v = fighterShort(s) || freeRooms(s) > 0 || (HABITS.innForMasters && mastersShort(s)) ? 95 : 50; // E-0362: and for its Wanted notice while masters are short // D-0352: research the newly gated source of recruits
   else if (id === 'Mess Hall') v = 100;
   else if (id === 'Infirmary') v = s.roster.mercs.some(m => m.injuries.length >= 2) ? 98 : injured ? 85 : 55; // healing before fighters run out
   else if (id === "Captives' Yard") v = s.base.buildings['Captive Quarters'] ? (HABITS.thralls === 'many' ? 85 : HABITS.pensWant) : 0; // D-0428: the pens (captive Unknowns only once they stand); thralls come only from them
@@ -1878,14 +1887,18 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
     // E-0357: the Market's step to the Guild Vaults' tier while a Vaults level would pay back (the step scored 35 and the Market stood at tier 3 to week 240: no Vault on any seed)
     case 'tier': if (b === P.base.decaySlow.building && n.id === `t${treeOf(b).find(x => x.id === DECAY_NODE)?.tier}` && cost <= HABITS.vaultPaybackWeeks * vaultSaving(s)) return HABITS.vaultWant;
       // E-0362: a production building's step to the tier of a yield the wanted chain lacks (the Workshop's tier 3 for salt) scores as that yield
-      if ((cat === 'Gatherers' || cat === 'Workshops') && staffed && treeOf(b).some(y => y.kind === 'yield' && y.tier === n2t(n.id) && wanted.has(y.good!) && !makes(s, y.good!))) return HABITS.chainStep;
+      if ((cat === 'Gatherers' || cat === 'Workshops') && staffed) {
+        const opens = treeOf(b).filter(y => y.kind === 'yield' && y.tier === n2t(n.id) && !makes(s, y.good!)).map(y => y.good!);
+        if (opens.some(g => openGoods(s).has(g))) return HABITS.chainStepOpen;
+        if (opens.some(g => wanted.has(g))) return HABITS.chainStep;
+      }
       return b === 'Dormitory' ? (freeRooms(s) <= 0 && fitsMine(s, 'merc') ? (roomAtTier(s) ? 55 : handsShort ? 87 : 78) : 30)
       : b === 'Captive Quarters' ? (freeCells(s) <= 0 && fitsMine(s, 'thrall') && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
     // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
     case 'special': if (n.id === WARD_NODE) return s.roster.pens.length ? HABITS.wardWant : 0; // D-0857: once the pens hold captives
       return n.id === DECAY_NODE ? (cost <= HABITS.vaultPaybackWeeks * vaultSaving(s) ? HABITS.vaultWant : 0) : b === FORGE ? forgeUpgradeScore(s) : n.id === BEDS_NODE ? HABITS.bedsWant : b === 'Inn' && seekWanted(s) ? 50 : b === 'Inn' ? 25 : 15; // D-0799: the forge and the beds are upgrades
-    case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now
+    case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && (servedGoods(s).has(n.good) || (HABITS.chain && openGoods(s).has(n.good))) ? 72 : n.good && wanted.has(n.good) ? 48 : 15; // E-0362: an open item's good (its chain) as a served one // a served item's good: Morale now
     case 'toggle': {
       // a need item whose goods sit in stock is Morale for everyone next week, for a small price (E-0039 r2: games, coal,
       // planks and water piled while their items waited behind tier steps and rooms)
