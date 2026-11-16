@@ -701,4 +701,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0822](D-0822-the-southern-human-s-mask-is-arabian-or-polynesian-the-northern-look-s-detail.md) | "The Southern human's mask is \"Arabian or Polynesian\"; the northern look's detail" | superseded → D-0823 | designer | 2026-11-16 |
 | [D-0823](D-0823-the-southern-human-s-mask-is-persian-or-polynesian.md) | "The Southern human's mask is \"Persian or Polynesian\"" | superseded → D-0824 | designer | 2026-11-16 |
 | [D-0824](D-0824-the-human-races-masks-nordic-or-slavic-european-or-latin-east-asian-persian-or-polynesian.md) | "The human races' masks: Nordic or Slavic, European or Latin, East Asian, Persian or Polynesian" | accepted | designer | 2026-11-16 |
+| [D-0825](D-0825-a-human-race-s-mask-says-human.md) | A human race's mask says "human" | accepted | designer | 2026-11-16 |
 <!-- index:end -->
