@@ -249,7 +249,7 @@ const MAKE = [
     ["soap", [["oil", "flowers"]]],
     ["dye", [["flowers", "salt"], ["mushrooms", "salt"]], "D-0872: or mushroom dye"],
     ["salve", [["herbs", "oil"]], "rubbed on"],
-    ["spirits", [["beer"], ["wine"]], "Still upgrade"], ["potion", [["herbs", "spirits", "glassware"]], "drunk; glassware is the bottle"],
+    ["spirits", [["beer"], ["wine"]], "Still upgrade"], ["potion", [["herbs", "spirits", "glassware"]], "drunk; glassware is the bottle"], ["fragrance", [["flowers", "spirits", "glassware"]], "perfume: flowers steeped in spirits, bottled (D-0885)"],
     ["medicines", [["bandages", "salve", "spirits"]]], ["liqueur", [["spirits", "juice", "honey"]]],
     ["ink", [["coal", "oil"]], "carbon ink"]]],
   ["Kitchen", "Cooking · food", [
@@ -269,7 +269,7 @@ const GOOD_TIER = {
   "vegetables": 1, "flax": 1, "herbs": 1, "wood": 1, "water": 1, "linen": 1,
   "grain": 2, "mushrooms": 2, "fruit": 2, "flowers": 2, "milk": 2, "meat": 2, "hides": 2, "fish": 2, "coal": 2, "woodenware": 2, "planks": 2, "rope": 2, "games": 2, "parchment": 2, "leather": 2, "basic clothes": 2, "boots": 2, "bandages": 2, "oil": 2, "soap": 2, "salve": 2, "juice": 2, "gruel": 2,
   "wool": 3, "honey": 3, "fertilizer": 3, "sand": 3, "iron ore": 3, "clay": 3, "pottery": 3, "practice weapons": 3, "cloak": 3, "belts and clasps": 3, "iron": 3, "steel": 3, "iron tools": 3, "steel tools": 3, "glassware": 3, "cages": 3, "spirits": 3, "potion": 3, "meal": 3, "bread": 3, "cheese": 3, "tea": 3, "beer": 3, "wine": 3,
-  "beasts": 4, "gems": 4, "stone": 2, "salt": 3, "fine clothes": 4, "fine boots": 4, "jewelry": 4, "dye": 4, "medicines": 4, "liqueur": 4, "ink": 4, "feast": 4, "sweets": 4, "frost essence": 4, "spirit essence": 4, "dark essence": 4, "fire essence": 4, "lightning essence": 4, "strong fertilizer": 4,
+  "beasts": 4, "gems": 4, "stone": 2, "salt": 3, "fine clothes": 4, "fine boots": 4, "jewelry": 4, "dye": 4, "medicines": 4, "liqueur": 4, "ink": 4, "feast": 4, "sweets": 4, "fragrance": 4, "frost essence": 4, "spirit essence": 4, "dark essence": 4, "fire essence": 4, "lightning essence": 4, "strong fertilizer": 4,
 };
 // D-0790: the perishable goods (food and drink and their edible inputs): they decay faster each week (P.base.decay.perishable). Water,
 // the vessels (woodenware, pottery, glassware), herbs, honey and the distilled spirits keep; liqueur is listed with the drinks.
@@ -279,7 +279,7 @@ const NEEDS = {
   // D-0877: no good serves two Morale needs. Hygiene lost basic clothes (Clothing's), the Barber's tools (Medicine's), cloaks (Clothing's), herbs (Medicine's) and the Spa's salt (Food's); T2 took stone as bath salts (D-0874).
   Hygiene: {1: [["Hot bath", ["wood"]]], 2: [["Soap", ["soap"]], ["Bath salts", ["stone"]], ["Very hot bath", ["coal"]]],
     3: [["Towels", ["wool"]], ["open slot", []]],
-    4: [["Steam room", ["fire essence"]], ["Hair dye", ["dye"]], ["open slot", []]]},
+    4: [["Steam room", ["fire essence"]], ["Hair dye", ["dye"]], ["Perfume", ["fragrance"]]]},
   Food: {1: [["Raw vegetables", ["vegetables"]]], 2: [["Meat", ["meat"]], ["Fish", ["fish"]], ["Fruit", ["fruit"]], ["Mushrooms", ["mushrooms"]]],
     3: [["Meal", ["meal"]], ["Bread", ["bread"]], ["Cheese", ["cheese"]]],
     4: [["Sweets", ["sweets"]], ["Feast", ["feast"]], ["Seasoning", ["salt"]]]},
@@ -309,7 +309,7 @@ const TERROR = {
 const PRESTIGE = {
   Library: {2: ["Lamplight", "oil"], 3: ["Copying", "parchment"], 4: ["Annals", "ink"]},
   Colosseum: {2: ["Cutmen", "bandages"], 3: ["Armed Bouts", "practice weapons"], 4: ["Beast Fights", "beasts"]},
-  Salon: {2: ["Gaming Tables", "games"], 3: ["Wine Service", "wine"], 4: ["Banquet", "feast"]},
+  Salon: {2: ["Gaming Tables", "games"], 3: ["Wine Service", "wine"], 4: ["Perfumed Rooms", "fragrance"]},
   Armory: {2: ["Oiling", "oil"], 3: ["Scouring", "soap"], 4: ["Refitting", "belts and clasps"]},
   Museum: {2: ["Draping", "linen"], 3: ["Preserving", "soap"], 4: ["Vitrines", "glassware"]},
   Garden: {2: ["Running Water", "water"], 3: ["Fertilizing", "fertilizer"], 4: ["Rich Soil", "strong fertilizer"]},
@@ -333,7 +333,7 @@ const BUILDINGS = [
     ["Colosseum", "settled", job("Gladiator", "Athletics; thralls only", 3, "slot 2 at T2, slot 3 at T3"), [], "",
       [["t", "Cutmen", 2, ["bandages"]], ["t", "Armed Bouts", 3, ["practice weapons"]], ["t", "Beast Fights", 4, ["beasts"]]], "average Craftsmanship of the relics in the thralls' cells (D-0427, D-0428)", ""],
     ["Salon", "settled", job("Courtier", "Roguery", 2, "slot 2 at T3"), [], "",
-      [["t", "Gaming Tables", 2, ["games"]], ["t", "Wine Service", 3, ["wine"]], ["t", "Banquet", 4, ["feast"]]], "none yet (found in v5 play)", ""],
+      [["t", "Gaming Tables", 2, ["games"]], ["t", "Wine Service", 3, ["wine"]], ["t", "Perfumed Rooms", 4, ["fragrance"]]], "none yet (found in v5 play)", ""],
     ["Armory", "settled", job("Quartermaster", "Smithing", 1), [], "",
       [["t", "Oiling", 2, ["oil"]], ["t", "Scouring", 3, ["soap"]], ["t", "Refitting", 4, ["belts and clasps"]]], "average Craftsmanship of the relics the mercs have equipped (D-0427)", ""],
     ["Museum", "settled", job("Curator", "Lore", 1), [], "Displays the company's history.",
@@ -365,7 +365,7 @@ const BUILDINGS = [
     ["Smithy", "settled", job("Smith", "Smithing", 0), [], "Metalwork unlocks around tier 3.",
       [["y", "iron", 3], ["y", "steel", 3], ["y", "iron tools", 3], ["y", "steel tools", 3], ["y", "glassware", 3], ["y", "cages", 3], ["y", "jewelry", 4], ["t", "Coal Fire", 3, ["coal"]], ["t", "Whetstones", 4, ["stone"]], ["t", "Fire Forge", 4, ["fire essence"]]], "", ""],
     ["Alchemy Lab", "settled", job("Alchemist", "Alchemy", 0), ["oil"], "Unlocks around tier 2.",
-      [["y", "soap", 2], ["y", "salve", 2], ["y", "spirits", 3], ["y", "potion", 3], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["t", "Clean Water", 2, ["water"]], ["t", "Coal Burner", 3, ["coal"]], ["t", "Glassware", 4, ["glassware"]]], "", ""],
+      [["y", "soap", 2], ["y", "salve", 2], ["y", "spirits", 3], ["y", "potion", 3], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["y", "fragrance", 4], ["t", "Clean Water", 2, ["water"]], ["t", "Coal Burner", 3, ["coal"]], ["t", "Glassware", 4, ["glassware"]]], "", ""],
     ["Kitchen", "settled", job("Cook", "Cooking", 0), ["gruel"], "Unlocks around tier 2.",
       [["y", "juice", 2], ["y", "bread", 3], ["y", "cheese", 3], ["y", "meal", 3], ["y", "tea", 3], ["y", "beer", 3], ["y", "wine", 3], ["y", "feast", 4], ["y", "sweets", 4], ["t", "Firewood", 2, ["wood"]], ["t", "Iron Pots", 3, ["iron tools"]], ["t", "Ice Cellar", 4, ["frost essence"]]], "", ""],
     ["Shrine", "settled", job("Priest", "Spirit", 0), ["spirit essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles.", [], "", ""],
