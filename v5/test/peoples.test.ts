@@ -92,7 +92,7 @@ describe('D-0818: the four human peoples', () => {
     };
     expect(card('easterner')).toMatch(/^A character's card: an East Asian human (man|woman), once/);
     expect(card('northerner')).toMatch(/^A character's card: a Nordic or Slavic human (man|woman), once/);
-    expect(card('westerner')).toMatch(/^A character's card: a European or Latin human (man|woman), once/);
+    expect(card('westerner')).toMatch(/^A character's card: a European or Greco-Roman human (man|woman), once/);
     expect(card('southerner')).toMatch(/^A character's card: a Persian or Polynesian human (man|woman), once/);
     expect(card('wolfkin')).toMatch(/^A character's card: a wolfkin (man|woman), once/);
     expect(Object.values(RACE_NAMES).map(x => `${x.shown} ${x.ai}`).join(' ')).not.toMatch(/\b(afric\w*|black)\b/i);
@@ -103,7 +103,7 @@ describe('D-0825: the pinned recruit prompts carry each mask in place', () => {
   it('test/prompts/recruit*.txt hold the four masks, each ending in "human", and no game name', () => {
     const pin = (k: string): string => readFileSync(new URL(`./prompts/${k}.txt`, import.meta.url), 'utf8');
     expect(pin('recruit')).toContain("A character's card: a Nordic or Slavic human ");
-    expect(pin('recruit-westerner')).toContain("A character's card: a European or Latin human ");
+    expect(pin('recruit-westerner')).toContain("A character's card: a European or Greco-Roman human ");
     expect(pin('recruit-easterner')).toContain("A character's card: an East Asian human ");
     expect(pin('recruit-southerner')).toContain("A character's card: a Persian or Polynesian human ");
     for (const r of HUMAN_RACES) expect(RACE_NAMES[r].ai).toMatch(/ human$/);

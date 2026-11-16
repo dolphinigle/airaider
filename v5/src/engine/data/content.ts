@@ -60,7 +60,7 @@ export const isHuman = (race: string): boolean => (HUMAN_RACES as readonly strin
  * call's race word, any list offered to the AI); the player never sees a mask. A rename is a change to this table only (the values stay).
  */
 export const RACE_NAMES: Record<Race, { shown: string; ai: string }> = {
-  northerner: { shown: 'Northern human', ai: 'Nordic or Slavic human' }, westerner: { shown: 'Western human', ai: 'European or Latin human' },
+  northerner: { shown: 'Northern human', ai: 'Nordic or Slavic human' }, westerner: { shown: 'Western human', ai: 'European or Greco-Roman human' }, // D-0833
   easterner: { shown: 'Eastern human', ai: 'East Asian human' },
   southerner: { shown: 'Southern human', ai: 'Persian or Polynesian human' }, // D-0823 to D-0825
   wolfkin: { shown: 'Wolfkin', ai: 'wolfkin' }, catfolk: { shown: 'Catfolk', ai: 'catfolk' }, elf: { shown: 'Elf', ai: 'elf' }, dragonkin: { shown: 'Dragonkin', ai: 'dragonkin' }, orc: { shown: 'Orc', ai: 'orc' },
