@@ -673,4 +673,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0796](D-0796-designer-answers-on-the-waiting-list-decay-stays-guild-vault.md) | Designer answers on the waiting list: decay stays, Guild Vaults an endgame chase, the week strip two rows | accepted | designer | 2026-11-16 |
 | [D-0797](D-0797-the-first-material-is-guaranteed-when-the-smithy-is-built-ma.md) | The first Material is guaranteed when the Smithy is built; Materials stay rare | accepted | designer | 2026-11-16 |
 | [D-0798](D-0798-the-game-says-the-smithy-is-the-relic-forge-and-guides-the-p.md) | The game says the Smithy is the relic forge, and guides the player when it opens | accepted | designer | 2026-11-16 |
+| [D-0799](D-0799-features-open-by-an-upgrade-the-player-clicks-the-relic-forg.md) | Features open by an upgrade the player clicks: the relic forge, the Infirmary's beds, the equipped relic slot | accepted | designer | 2026-11-16 |
 <!-- index:end -->
