@@ -740,4 +740,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0861](D-0861-thrall-and-captive-art-one-set-per-race-gender-and-top-skill.md) | Thrall and captive art: one set per race, gender and top skill, in thrall rags with restraints, temperament in the poses | accepted | designer | 2026-11-16 |
 | [D-0862](D-0862-thrall-table-rows-are-new-characters-never-the-merc-in-the-s.md) | Thrall table rows are new characters, never the merc in the same slot: thrall art widens the set of distinct people a player meets | accepted | designer | 2026-11-16 |
 | [D-0863](D-0863-restraints-are-for-the-defiant-the-tame-thralls-wear-rags-on.md) | Restraints are for the defiant: the tame thralls wear rags only, most others one piece | accepted | designer | 2026-11-16 |
+| [D-0864](D-0864-restraint-proportions-tuned-by-the-designer-devoted-masochis.md) | Restraint proportions tuned by the designer: Devoted, Masochistic, Unruffled, Resigned | accepted | designer | 2026-11-16 |
 <!-- index:end -->

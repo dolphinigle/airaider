@@ -37,6 +37,13 @@ Run `t1` (2026-11-16, direct, medium): 8 edits, $0.211 in all (about $0.026 each
 - **Closest to the line:** the Fearful scholar (the smock tore open at the chest although tears belong to the hurt pose; frightened face; ringed collar) and the Charmer cook (deep neckline, wink, ringed collar). Proposed re-rolls: both, with the plain collar and the scholar's smock whole at the chest.
 - Minor: the salt miner's salt crust drew as speckled skin; the Cold embroideress is the palest image.
 
+
+**Round 2, run `t2`, plus a redesign (2026-11-16, direct, medium, text generations from their own specs, no reference image).** The designer ruled that a thrall row is a new character, never the merc on its slot (D-0862), that restraints are for the defiant and follow per-temperament proportions (D-0863, tuned in D-0864), and that collars hang loose and low, varied in style. So the opera thrall was redesigned as a new person (a Japanese court poet, Captured noble, one plain riveted band; `easterner-man/artistry#2`, in `raw/t1`), and 8 entirely new characters were drawn (`#t2` ids): wolfkin arena thrall (Defiant, heavy), orc feed-carrier (Cheerful survivor, none), elf shrine-keeper (Serene, none), catkin dice-sharp (Schemer, middle), dragonkin quarry thrall (Enduring, light), Mediterranean cooper (Earnest worker, none), European sickroom nurse (Resigned, light), Slavic archer (Dramatic, light). A cold read (`cold-read-t2.md`) made the closing THRALL line follow each spec (no restraint or collar words for a rags-only thrall, which had invited the model to add one), moved chained hands to the waist, dropped the animal cue, gave every hand one object. Cost: 9 generations, about $0.018 each ($0.16). A crash in the run script (a merc-copy step for new characters) killed seven in-flight requests after the first image saved; those calls may have been billed without an image (at most about $0.12); fixed before the rerun.
+
+- All 9 read as their temperament; three of the eight in rags only; every race is covered.
+- Collars: loose and low on all three collared t2 thralls and varied (broad iron collar, thin low ring, rawhide cord worn like a necklace). The wolfkin's collar still grew a front ring with a dangling link that was not written: plain collars need firmer wording in the table prompts.
+- Review page version 2 (same link): round 2 on top, round 1's pairs below.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.

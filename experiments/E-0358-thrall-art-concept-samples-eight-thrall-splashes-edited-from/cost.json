@@ -187,5 +187,162 @@
    "total_tokens": 1355
   },
   "cost": 0.01775
+ },
+ {
+  "at": "2026-11-16T00:00:00Z",
+  "run": "t2",
+  "tag": "thrall-elf-man/spirit#t2",
+  "quality": "medium",
+  "direct": true,
+  "usage": null,
+  "cost": 0.0177,
+  "note": "image saved, cost not logged (crash on a merc-copy step); estimated from the court-poet generation"
+ },
+ {
+  "at": "2026-11-16T16:05:51.205Z",
+  "run": "t2",
+  "tag": "thrall-westerner-woman/doctor#t2",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 869,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 869
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1308
+  },
+  "cost": 0.01751
+ },
+ {
+  "at": "2026-11-16T16:05:52.556Z",
+  "run": "t2",
+  "tag": "thrall-catkin-woman/roguery#t2",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 900,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 900
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1339
+  },
+  "cost": 0.01767
+ },
+ {
+  "at": "2026-11-16T16:05:52.948Z",
+  "run": "t2",
+  "tag": "thrall-orc-woman/animal-handling#t2",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 820,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 820
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1259
+  },
+  "cost": 0.01727
+ },
+ {
+  "at": "2026-11-16T16:05:52.978Z",
+  "run": "t2",
+  "tag": "thrall-southerner-man/crafting#t2",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 834,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 834
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1273
+  },
+  "cost": 0.01734
+ },
+ {
+  "at": "2026-11-16T16:05:53.645Z",
+  "run": "t2",
+  "tag": "thrall-northerner-woman/ranged#t2",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 847,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 847
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1286
+  },
+  "cost": 0.01741
+ },
+ {
+  "at": "2026-11-16T16:05:54.068Z",
+  "run": "t2",
+  "tag": "thrall-dragonkin-man/mining#t2",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 897,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 897
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1336
+  },
+  "cost": 0.01766
+ },
+ {
+  "at": "2026-11-16T16:05:54.733Z",
+  "run": "t2",
+  "tag": "thrall-wolfkin-man/melee#t2",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 952,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 952
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1391
+  },
+  "cost": 0.01793
  }
 ]

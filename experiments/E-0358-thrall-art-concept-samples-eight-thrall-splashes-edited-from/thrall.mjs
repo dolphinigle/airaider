@@ -15,7 +15,13 @@ const mercSpec = id => { const [t, k] = id.split('/'); return JSON.parse(fs.read
 const file = id => id.replace('/', '__').replace('#', '-');
 
 const REF = 'The reference image is this person\'s earlier art: the large panel and the four face portraits on the right. Draw exactly this person again, with the same face, hair, skin, body and build, now as a captive thrall. Leave the reference\'s outfit, armour, weapons and gear out, apart from the one small keepsake the Subject names: dress and equip them only as the Subject below says. Make a new image with the same layout as the reference.';
-const THRALL = 'They are a captive worker in a fantasy RPG, held as a thrall: the rags are dull, faded, worn cloth; each restraint is plain working gear made only of the material the Subject names, the iron dull, worn and matte, drawn simply and practically; any collar hangs loose and low on the collarbones, with clear space at the throat; they wear it as part of an ordinary working day.';
+// THRALL follows the spec: restraints only where it has them, the collar line only with a collar (E-0358 cold read t2).
+const THRALL = sp => {
+  const none = /no restraints/.test(sp.clothes), collar = /collar|round (?:his|her) neck/.test(sp.clothes);
+  return 'They are a captive worker in a fantasy RPG, held as a thrall: the rags are dull, faded, worn cloth' +
+    (none ? '; they wear no restraints of any kind, only their clothes' : '; each restraint is plain working gear made only of the material the Subject names, the iron dull, worn and matte, drawn simply and practically') +
+    (collar ? '; the collar hangs loose and low on the collarbones, with clear space at the throat' : '') + '; it is an ordinary working day.';
+};
 
 export const thrallSpec = id => {
   const t = THRALLS[id];
@@ -26,7 +32,7 @@ export const thrallSpec = id => {
   delete sp.posture; if (t.posture) sp.posture = t.posture;
   return sp;
 };
-export const thrallPrompt = id => [...(THRALLS[id].new ? [] : [REF]), splashFacesPrompt(thrallSpec(id)), THRALL].join('\n');
+export const thrallPrompt = id => [...(THRALLS[id].new ? [] : [REF]), splashFacesPrompt(thrallSpec(id)), THRALL(thrallSpec(id))].join('\n');
 
 const price = u => { const imgIn = u?.input_tokens_details?.image_tokens || 0; return u ? ((u.input_tokens - imgIn) * 5 + imgIn * 8 + u.output_tokens * 30) / 1e6 : 0; };
 const [mode, ...rest] = process.argv.slice(2);
@@ -64,7 +70,7 @@ if (mode === 'render') {
     if (!r.ok) { console.error(id, r.status, txt.slice(0, 400).replace(/sk-[A-Za-z0-9_*.-]+/g, 'sk-…')); return; }
     const j = JSON.parse(txt);
     fs.writeFileSync(out, Buffer.from(j.data[0].b64_json, 'base64'));
-    fs.copyFileSync(src, path.join(dir, file(id) + '-merc.png'));
+    if (!isNew) fs.copyFileSync(src, path.join(dir, file(id) + '-merc.png'));
     const log = fs.existsSync(costFile) ? JSON.parse(fs.readFileSync(costFile, 'utf8')) : [];
     log.push({ at: new Date().toISOString(), run, tag: 'thrall-' + id, quality: Q, direct: true, usage: j.usage ?? null, cost: +price(j.usage).toFixed(5) });
     fs.writeFileSync(costFile, JSON.stringify(log, null, 1));

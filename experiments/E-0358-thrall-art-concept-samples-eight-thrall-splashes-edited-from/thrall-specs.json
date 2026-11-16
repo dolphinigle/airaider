@@ -232,7 +232,7 @@
   "body": "a massive bara furry build: huge furry pecs, broad boulder shoulders, thick furry arms, a solid waist, heavy legs, a thick bushy grey tail",
   "face": "silver-grey fur with a white muzzle, chest and belly, fierce amber eyes, one notched ear, a shaggy mane of darker grey hair falling to his shoulders",
   "details": "a faded green cloth band, the last of his old warband's colours, tied round one furry wrist",
-  "clothes": "ragged undyed linen shorts belted with rope, one battered iron arm guard strapped on his right forearm, bare feet; restraints: a broad, heavy iron collar hanging loose and low on his collarbones, with clear space at his throat and two or three broken chain links dangling from it, iron fetters at both ankles joined by a short chain, and a heavy iron chain looped over one shoulder and hanging to his hip",
+  "clothes": "ragged undyed linen shorts belted with rope, one battered iron arm guard strapped on his right forearm, bare feet; restraints: a broad, heavy iron collar hanging loose and low on his collarbones, with clear space at his throat, iron fetters at both ankles joined by a short chain, and a heavy iron chain wound once round his waist like a belt",
   "gear": "a blunt wooden practice sword",
   "colors": [
    "undyed linen",
@@ -248,7 +248,7 @@
    "serious": "a snarl, the teeth bared, the hackles up",
    "shocked": "the ears shot straight up, the eyes wide, the jaw dropped, a sweat drop on the brow"
   },
-  "splash": "standing with his feet planted wide, the wooden practice sword gripped low in one fist and the other fist clenched, chest out and chin high, glaring at the viewer with a defiant snarl, as if daring anyone to come closer",
+  "splash": "standing with his feet planted as wide as the ankle chain allows, the wooden practice sword gripped low in one fist and the other fist clenched, chest out and chin high, glaring at the viewer with a defiant snarl, as if daring anyone to come closer",
   "new": true
  },
  "orc-woman/animal-handling#t2": {
@@ -259,7 +259,7 @@
   "furry": false,
   "height_cm": 172,
   "skill": "Animal Handling",
-  "name": "Orc pig-keeper thrall",
+  "name": "Orc feed-carrier thrall",
   "body": "a thick, strong adult build: broad shoulders, muscled arms, a heavy full bust, a soft round belly, wide hips, thick thighs",
   "face": "a messy short black bob, moss-green orc skin, warm brown eyes, small lower tusks, a wide gap-toothed grin, a mature face",
   "details": "a sprig of wildflowers tucked behind one ear; a small bone bead earring from home",
@@ -271,7 +271,7 @@
    "moss green"
   ],
   "persona": "Cheerful survivor",
-  "personality": "sunny, loud, easygoing; makes friends with every animal",
+  "personality": "sunny, loud, easygoing; laughs at everything",
   "expression": "a big gap-toothed grin",
   "faces": {
    "neutral": "an easy, contented smile",
@@ -322,9 +322,9 @@
   "height_cm": 165,
   "skill": "Roguery",
   "name": "Catkin dice-sharp thrall",
-  "body": "a curvy, lithe adult build: a full bust, a slim waist, round hips, long legs, ginger-and-cream cat ears and a long ginger cat tail",
+  "body": "a curvy, lithe adult build: a full bust, a slim waist, round hips, long legs, ginger-and-cream cat ears on top of her head in place of human ears, and a long ginger cat tail",
   "face": "a human face with no fur, a tousled ginger bob, freckled fair skin, sly narrowed green eyes, a small knowing smirk, a mature face",
-  "details": "one small gold hoop earring in a cat ear, kept hidden from her captors",
+  "details": "one small gold hoop earring in a cat ear, kept from home",
   "clothes": "a frayed undyed off-shoulder linen tunic belted with rope, ragged knee-length linen breeches, bare feet; restraints: a rough rawhide cord collar, knotted, worn and stained tan-brown, hanging loose like a necklace low on her collarbones, and iron manacles on both wrists joined by a short chain",
   "gear": "a pair of bone dice",
   "colors": [
@@ -341,7 +341,7 @@
    "serious": "a cold, calculating stare",
    "shocked": "the ears flat, the eyes wide, the mouth open, a sweat drop on the brow"
   },
-  "splash": "standing with her weight on one hip and her chained hands raised before her, rolling the bone dice between her fingers, a sly sidelong smirk at the viewer",
+  "splash": "standing with her weight on one hip and her chained hands held low at her waist, rolling the bone dice between her fingers, a sly sidelong smirk at the viewer",
   "new": true
  },
  "dragonkin-man/mining#t2": {
@@ -356,7 +356,7 @@
   "body": "a massive bara build: a huge bare scaled chest, cut heavy abs, massive arms, thick legs, a thick tail",
   "face": "rust-red scales with a cream throat and belly, a long scarred snout, steady deep amber eyes, short swept-back black horns, one horn chipped, no head hair",
   "details": "a dented copper ring on one horn, kept from home",
-  "clothes": "ragged undyed canvas breeches torn at the knee and belted with rope, a frayed cloth headwrap, bare clawed feet; restraints: only a pair of plain iron cuffs on his wrists, with no chain",
+  "clothes": "ragged undyed canvas breeches torn at the knee and belted with rope, a frayed cloth band tied round his brow below the horns, bare clawed feet; restraints: only a pair of plain iron cuffs on his wrists, with no chain",
   "gear": "a heavy iron pick",
   "colors": [
    "undyed canvas",
@@ -387,8 +387,8 @@
   "body": "a hunk build: broad shoulders, a solid muscular chest, strong arms, a trim waist, sturdy legs, warm olive skin on his bare sweat-sheened chest and arms",
   "face": "a Mediterranean face: short curly black hair, a neat short black beard, warm olive skin, earnest dark brown eyes, thick brows, a strong nose, a focused mature face",
   "details": "a small blue glass bead on a cord at his neck, kept from home",
-  "clothes": "bare-chested, ragged knee-length undyed breeches with a rope belt, a worn tool belt with a mallet and two chisels, worn sandals; no restraints",
-  "gear": "a small half-hooped wooden barrel and a mallet",
+  "clothes": "ragged knee-length undyed breeches with a rope belt, his chest bare, a worn tool belt holding two chisels, worn sandals; no restraints",
+  "gear": "a small unfinished wooden barrel, its staves bound by one iron hoop, and a mallet",
   "colors": [
    "undyed cotton",
    "oak brown",
@@ -403,7 +403,7 @@
    "serious": "a focused frown, the brows knit",
    "shocked": "the eyes wide, the brows up, the mouth open, a sweat drop on the brow"
   },
-  "splash": "standing with his feet apart, the half-hooped wooden barrel held against his hip under one arm and the mallet in the other hand, a focused, satisfied look at the viewer, proud of the work",
+  "splash": "standing with his feet apart, the small unfinished wooden barrel held against his hip under one arm and the mallet in the other hand, a focused, satisfied look at the viewer, proud of the work",
   "new": true
  },
  "westerner-woman/doctor#t2": {
@@ -417,9 +417,9 @@
   "name": "European sickroom-nurse thrall",
   "body": "a slender, tall adult build: a modest bust, a slim waist, long legs, pale fair skin on her forearms",
   "face": "a European face: long straight dark-auburn hair tied back loosely, pale fair skin, tired grey-green eyes with faint shadows, a straight nose, a soft resigned mouth, a mature face",
-  "details": "a small silver ring on a cord round her neck, kept from home",
-  "clothes": "a long frayed undyed linen shift with the sleeves rolled to the elbow, belted with rope, a stained cloth apron with rolled bandages tucked in its pocket, bare feet; restraints: only a thin, plain iron ring hanging loose and low round her neck, dull and worn, resting on her collarbones with clear space at her throat",
-  "gear": "a rolled bandage and a small clay pot of salve",
+  "details": "a small silver ring on one finger, kept from home",
+  "clothes": "a long frayed undyed linen shift with the sleeves rolled to the elbow, belted with rope, a stained cloth apron with rolled bandages and a small clay pot of salve tucked in its pocket, bare feet; restraints: only a thin, plain iron ring hanging loose and low round her neck, dull and worn, resting on her collarbones with clear space at her throat",
+  "gear": "a rolled bandage",
   "colors": [
    "undyed linen",
    "bandage white",
@@ -445,12 +445,12 @@
   "furry": false,
   "height_cm": 172,
   "skill": "Ranged",
-  "name": "Slavic arena-archer thrall",
+  "name": "Slavic archer thrall",
   "body": "an athletic adult build: strong shoulders, toned arms, a firm medium bust, a toned bare midriff, strong legs, fair skin",
   "face": "a Slavic face: a long honey-blonde braid over one shoulder, wide high cheekbones, bright blue eyes, arched brows, a wide dramatic smile, fair skin, a mature face",
   "details": "a red ribbon tied at the end of her braid, kept from home",
   "clothes": "a frayed undyed linen wrap top tied at one shoulder, a short ragged linen skirt belted with rope, one battered iron shoulder guard, worn rawhide sandals; restraints: only a pair of plain iron cuffs on her wrists, with no chain",
-  "gear": "a plain practice bow and one blunt-tipped arrow",
+  "gear": "a plain practice bow, with one blunt-tipped arrow tucked in her rope belt",
   "colors": [
    "undyed linen",
    "iron",
@@ -465,7 +465,7 @@
    "serious": "a tragic, furrowed scowl",
    "shocked": "a theatrical gasp, a hand to her cheek, the eyes wide"
   },
-  "splash": "posing with one arm flung wide and the practice bow raised high in the other hand like a champion's salute, a wide, theatrical smile at the viewer",
+  "splash": "posing with one arm flung wide and the practice bow raised high in the other hand in a proud salute, a wide, theatrical smile at the viewer",
   "new": true
  }
 }

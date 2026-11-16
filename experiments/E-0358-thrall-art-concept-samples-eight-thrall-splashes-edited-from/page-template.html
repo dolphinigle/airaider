@@ -26,6 +26,7 @@ section { display: grid; gap: 14px; }
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
 .cell { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
 .cell a { display: block; } .cell img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; max-width: 100%; }
+figure.cell .sub + .sub { margin-top: 4px; color: var(--fg); }
 .cell figcaption { padding: 8px 10px; font-size: 14px; display: flex; flex-direction: column; gap: 2px; }
 .sub { color: var(--muted); font-size: 13px; }
 .pair { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px; display: grid; gap: 12px; }
@@ -44,9 +45,10 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 <div class="wrap">
 <header>
   <h1>Thrall Concept Samples</h1>
-  <p class="lede">{{N}} thralls from D-0861, each one image edit of the person's finished merc splash (E-0354): prisoner rags touched by their job, one keepsake from their old life, restraints of iron, rope and hide weighted by temperament, and the temperament in the pose and the four faces. Drawn direct at medium quality.</p>
+  <p class="lede">Thrall art samples for D-0861: prisoner rags touched by their job, one keepsake from their old life, restraints of iron, rope and hide set by temperament, and the temperament in the pose and the four faces. Round 2 draws new characters from their own specs; round 1 edited eight finished merc splashes. All drawn direct at medium quality.</p>
 </header>
-<section><h2>What the samples show</h2><ul class="findings">{{FINDINGS}}</ul></section>
-<section><h2>Lineup</h2><div class="cards">{{GRID}}</div></section>
+<section><h2>Round 2: new characters</h2><p class="lede" style="margin:0">{{NN}} thralls drawn from their own specs, new people rather than the merc on the same slot (D-0862), with restraints set by temperament proportions and loose, varied collars (D-0863).</p><ul class="findings">{{FINDINGS2}}</ul><div class="cards new">{{NEWGRID}}</div></section>
+<section><h2>Round 1: what the merc edits showed</h2><ul class="findings">{{FINDINGS}}</ul></section>
+<section><h2>Round 1 lineup</h2><div class="cards">{{GRID}}</div></section>
 <section><h2>Merc and thrall</h2>{{DETAIL}}</section>
 </div>

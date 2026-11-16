@@ -9,18 +9,24 @@ T = json.load(open(os.path.join(here, 'thrall-specs.json')))
 NOTES = json.load(open(os.path.join(here, 'notes.json')))
 def jpg(src, dst):
     Image.open(src).convert('RGB').save(os.path.join(out, 'img', dst), quality=88, optimize=True); return 'img/' + dst
-cards = []
+cards, news = [], []
+runs = sys.argv[3:] or [run]
 for i, t in T.items():
     if i.startswith('_'): continue
-    tab, k = i.split('/'); f = f'{tab}__{k}'; race, g = tab.rsplit('-', 1)
-    d = os.path.join(here, 'raw', run)
+    tab, k = i.split('/'); f = f'{tab}__{k}'
+    run = next((r for r in runs if os.path.exists(os.path.join(here, 'raw', r, f.replace('#', '-') + '-thrall.png'))), runs[0]); race, g = tab.rsplit('-', 1)
+    f = f.replace('#', '-'); d = os.path.join(here, 'raw', run)
     if not os.path.exists(os.path.join(d, f + '-thrall.png')): continue
+    if t.get('new'):
+        news.append(dict(id=i, name=t['name'], shown=SHOWN.get(race, race.capitalize()), g=g, temp=t['temperament'], weight=t['weight'], clothes=t['clothes'], note=NOTES.get(i, ''),
+                         th=jpg(os.path.join(d, f + '-thrall.png'), f + '-thrall.jpg'))); continue
     cards.append(dict(id=i, name=t['name'], shown=SHOWN[race], g=g, temp=t['temperament'], weight=t['weight'], clothes=t['clothes'], note=NOTES.get(i, ''),
                       m=jpg(os.path.join(d, f + '-merc.png'), f + '-merc.jpg'), th=jpg(os.path.join(d, f + '-thrall.png'), f + '-thrall.jpg')))
 grid = ''.join(f'<figure class="cell"><a href="#{e(c["id"])}"><img src="{c["th"]}" alt="{e(c["name"])}" loading="lazy"></a><figcaption><b>{e(c["temp"])}</b><span class="sub">{e(c["shown"])} {"♂" if c["g"] == "man" else "♀"} · {e(c["weight"])}</span></figcaption></figure>' for c in cards)
 det = ''.join(f'''<article class="pair" id="{e(c["id"])}"><header><h3>{e(c["name"])}</h3><p class="meta">{e(c["shown"])} · {e(c["g"])} · <b>{e(c["temp"])}</b> · restraints {e(c["weight"])}</p></header>
 <div class="pics"><figure><a href="{c["m"]}" target="_blank" rel="noopener"><img src="{c["m"]}" alt="merc splash" loading="lazy"></a><figcaption>Merc (E-0354)</figcaption></figure><figure><a href="{c["th"]}" target="_blank" rel="noopener"><img src="{c["th"]}" alt="thrall splash" loading="lazy"></a><figcaption>Thrall</figcaption></figure></div>
 <p class="note">{e(c["note"])}</p><details><summary>Thrall outfit as written</summary><p>{e(c["clothes"])}</p></details></article>''' for c in cards)
+ngrid = ''.join(f'<figure class="cell"><a href="{c["th"]}" target="_blank" rel="noopener"><img src="{c["th"]}" alt="{e(c["name"])}" loading="lazy"></a><figcaption><b>{e(c["name"])}</b><span class="sub">{e(c["shown"])} {"♂" if c["g"] == "man" else "♀"} · {e(c["temp"])} · restraints {e(c["weight"])}</span><span class="sub">{e(c["note"])}</span></figcaption></figure>' for c in news)
 tpl = open(os.path.join(here, 'page-template.html')).read()
-open(os.path.join(out, 'index.html'), 'w').write(tpl.replace('{{GRID}}', grid).replace('{{DETAIL}}', det).replace('{{FINDINGS}}', NOTES['_findings']).replace('{{N}}', str(len(cards))))
-print(len(cards), 'pairs')
+open(os.path.join(out, 'index.html'), 'w').write(tpl.replace('{{GRID}}', grid).replace('{{DETAIL}}', det).replace('{{FINDINGS}}', NOTES['_findings']).replace('{{N}}', str(len(cards))).replace('{{NEWGRID}}', ngrid).replace('{{FINDINGS2}}', NOTES.get('_findings2', '')).replace('{{NN}}', str(len(news))))
+print(len(cards), 'pairs', len(news), 'new')
