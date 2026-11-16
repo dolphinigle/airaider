@@ -672,4 +672,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0795](D-0795-the-market-rarely-sells-a-ticket-rarer-still-with-no-trader.md) | The Market rarely sells a ticket, rarer still with no Trader | accepted | designer | 2026-11-16 |
 | [D-0796](D-0796-designer-answers-on-the-waiting-list-decay-stays-guild-vault.md) | Designer answers on the waiting list: decay stays, Guild Vaults an endgame chase, the week strip two rows | accepted | designer | 2026-11-16 |
 | [D-0797](D-0797-the-first-material-is-guaranteed-when-the-smithy-is-built-ma.md) | The first Material is guaranteed when the Smithy is built; Materials stay rare | accepted | designer | 2026-11-16 |
+| [D-0798](D-0798-the-game-says-the-smithy-is-the-relic-forge-and-guides-the-p.md) | The game says the Smithy is the relic forge, and guides the player when it opens | accepted | designer | 2026-11-16 |
 <!-- index:end -->
