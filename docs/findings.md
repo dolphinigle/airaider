@@ -225,6 +225,7 @@ Rules:
 - **Per-item acting cues make one stock voice play different characters.** A plain direction left most of one voice's characters at the same pitch; a cue per line (what to shout, stutter, sigh, where the voice cracks) took a genki man from 135 to 185 Hz with double the range and spread one voice's six men over 95 to 185 Hz; the base voice still sets the gender (E-0291)
 - **A need building's place tier needs the auto-player's tier-step habit to match.** Opening Morale places at tier 2 froze them at T1 until an unstaffed need building's tier step was scored as a staffed one's; then T2 freed early hands (5.33 -> 6.15) and lifted rungs (E-0340)
 - **One realtime take per voice set, cut by word timings and trimmed to the voiced stretch, passes 98% of 251 sets within four takes at about $0.035 a take; retakes don't fix a set whose wordless sounds run together (the cutter is the weak point)** (E-0293)
+- **After D-0791 every need item, dread item and all 66 toggles draw exactly their tier's WP budget; a fresh read-only audit that computes from the engine's data (not the balancer's own scripts) also catches readers left on the old rule, here the End-week shortage warning** (E-0351)
 
 ## Doesn't work
 
