@@ -20,16 +20,16 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const DEFAULT_SAVE = resolve(ROOT, 'saves/cli.json');
 const USAGE = `usage: cli new [--seed N] [--save path]      start a seeded game
        cli show [screen] [--json]            the open screen, or open a screen by name (jobs, needs …); --json: the whole state
-       cli show research [<group>|<building>|boosts [cost|building] [affordable]|all]   Research's outline, a group's or a building's panels, the gold sinks, or everything (D-0462)
+       cli show research [<group>|<building>|boosts [cost|building] [affordable]|all]   Research's outline, a group's or a building's panels, the gold sinks, or everything
        cli do <id or number...>              apply choices in a row, then show (End week asks first: 'do end' shows the week's summary, 'do end yes' ends it)
        cli auto --weeks N [--quiet false] [--ignore]   the auto-player plays N whole weeks (--ignore: it ignores the pens and the forge, BT-011)
        cli bench --seeds N --weeks N [--from S] [--set k=v,k2=v2] [--profile spread|quest|requests] [--ignore] [--dump file.json] [--quick|--full] [--jobs N] [--baseline <commit>]   the balance bench: seeds S..S+N-1 (S 1) offline, progress metrics (balance.md §2); the profile is the auto-player's gold-avenue spec (BT-009); --ignore plays a player who ignores the pens and the forge (BT-011); --quick seeds 1-2 x 60 wk and seed 1 x 120 (the prototype default; --seeds/--from/--weeks ignored), --full 8 x 120 (on request); --jobs seeds in parallel (default min(3, cores-1)); --baseline the same bench of another commit, cached (bench.ts header)
        cli calib --seeds N --weeks N [--every 3] [--runs 40] [--node-runs 6] [--from S] [--set k=v]   shown odds against the real run (calibration bins)
        cli curve --seeds N --weeks N [--every 2] [--from S] [--set k=v]   the board's odds by week, squad size and difficulty (the fighter curve)
-       cli theme <building> <text...>        theme a building (free text; the AI writes the rest, D-0303)
-       cli target <building> <good> <n|off>  make a good until n in stock (D-0324; quote a building name with spaces)
-       cli move <building> <plot>            move a building to a base plot, swapping with the one there (show only, D-0317)
-       cli tile <building> <n|a-b|all> <good|none>   paint tiles (free, D-0549) · cli tile buy <building>   buy the next tile · cli tile auto <building> on|off   the Auto planner (once researched)
+       cli theme <building> <text...>        theme a building (free text; the AI writes the rest)
+       cli target <building> <good> <n|off>  make a good until n in stock (quote a building name with spaces)
+       cli move <building> <plot>            move a building to a base plot, swapping with the one there (show only)
+       cli tile <building> <n|a-b|all> <good|none>   paint tiles (free) · cli tile buy <building>   buy the next tile · cli tile auto <building> on|off   the Auto planner (once researched)
        cli ailog [--n 20] [--full] [--provider haiku]   the AI call log (saves/ai-calls.jsonl)
        cli prompts [--seed 7]                render one prompt of each AI call kind to test/prompts/*.txt
        any command: --save path (default saves/cli.json) · --ai off|luna|sonnet|haiku|codex-luna|codex-sol (default off: the AI answers after each step)

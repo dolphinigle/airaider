@@ -102,8 +102,8 @@ img.grey { filter: grayscale(1) opacity(.65); }
 .rsx-pic { display: block; height: 96px; overflow: hidden; background: var(--sunk); }
 .rsx-pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .rsx-ic { font-size: var(--i-lg); line-height: 1; font-family: "Game Emoji", var(--body); }
-.rs-nbody { display: grid; gap: 2px; min-width: 0; }
-.rs-nname { font: 700 var(--t-sm) var(--body); overflow-wrap: break-word; padding-right: calc(var(--s6) + var(--s3)); }
+.rs-nbody { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; min-width: 0; } /* the track never grows past the tile (the name's mark padding made it, and the line ran past the border) */
+.rs-nname { font: 700 var(--t-sm) var(--body); overflow-wrap: normal; padding-right: calc(var(--s6) + var(--s3)); /* a word never breaks: it may run into the room kept for the marks */ }
 .rs-node.lg .rs-nname { padding-right: 0; }
 .rs-node.lg .rs-nname { font: 700 var(--t-md) var(--display); }
 .rs-line { font-size: var(--t-xs); color: var(--ink); overflow-wrap: anywhere; }

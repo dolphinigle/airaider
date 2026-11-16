@@ -10,7 +10,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, GameState, Material, Relic, RelicSlotRef } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { TYPE_GLYPH, equipText, flowFig, goodsBreakdown, previewWeek, projectDims, slotFit, slotFits, slotName, slotWants, traitText, type GoodsCard, type SlotFit } from '../../engine/index';
+import { TYPE_GLYPH, equipText, flowFig, goodsBreakdown, previewWeek, projectDims, slotFit, slotFits, slotName, slotUnit, slotWants, traitText, type GoodsCard, type SlotFit } from '../../engine/index';
 import { buildingImg, cap, goodIcon } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TypeIcon } from '../TypeIcon';
@@ -101,6 +101,12 @@ function SlotThumb({ s, slot }: { s: GameState; slot: RelicSlotRef }) {
     : <span className="st-thumb sm st-thic" aria-hidden="true">{slot.kind === 'room' ? '🛏' : '⛓'}</span>;
 }
 
+/** Who or what holds a slot, in words beside its picture: the merc (a room's or cell's occupant), the building, or an empty room. */
+function slotWho(s: GameState, slot: RelicSlotRef): string {
+  if (slot.kind === 'building') return slot.building;
+  return slotUnit(s, slot)?.name ?? (slot.kind === 'room' ? 'Empty room' : 'Empty cell');
+}
+
 /** The big picture of a relic or a Material: a relic's Type picture (D-0589), a Material's icon. */
 function ItemPic({ icon, lines }: { icon: ReactNode; lines: TipLines }) {
   return (
@@ -127,6 +133,7 @@ function FitThumb({ s, f, c, held, send, done }: { s: GameState; f: SlotFit; c: 
   return (
     <button type="button" className="st-fit" data-testid="fit-slot" {...tip(lines)} onClick={() => { done?.(); send(c); }}>
       <SlotThumb s={s} slot={f.slot} />
+      <span className="st-fname">{slotWho(s, f.slot)}</span>
       {f.score != null && <Chip size="sm" icon="🎯" n={f.score} />}
       {f.cur && f.gain != null && f.gain !== 0 && <Chip size="sm" delta={f.gain} />}
       {dp !== 0 && <Chip size="sm" icon="◆" tone="prestige" delta={dp} />}
@@ -145,7 +152,7 @@ function Fits({ s, r, cs, send }: { s: GameState; r: Relic; cs: Choice[]; send: 
     return c ? [{ f, c }] : [];
   });
   const held = projectDims(s, 0).held;
-  if (!fits.length) return <span className="st-nofit" {...tip(['No open slot takes it', `a ${r.type} slot opens with Research`])}>🚫</span>;
+  if (!fits.length) return <span className="st-nofit" data-testid="relic-nofit"><span className="st-nofic" aria-hidden="true">🚫</span>Fits no open slot</span>;
   const more = fits.slice(FIT_SHOWN);
   return (
     <div className="st-fits">

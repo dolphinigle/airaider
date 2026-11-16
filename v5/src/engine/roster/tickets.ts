@@ -179,7 +179,7 @@ export const plainTicketValue = (kind: TicketKind, level: number): number => tic
 
 // ------------------------------------------------------------ words for the screens (both UIs read these; D-0467)
 
-const STAR_NUM = (n: number): string => `${Math.floor(n)}${n % 1 ? '½' : ''}★`;
+export const STAR_NUM = (n: number): string => `${Math.floor(n)}${n % 1 ? '½' : ''}★`;
 /** A lean's name as a chip reads: "4★ Doctoring", "wolfkin", "Type Tool", "Style Tribal 2★". */
 export function leanName(l: Lean): string {
   if (l.group === 'Skill') return l.star != null ? `${STAR_NUM(l.star)} ${l.name}` : `Skill ${l.name}`;
@@ -237,6 +237,9 @@ export function leanResultText(l: LeanResult, material = false): string {
 export const leanResultsText = (ls: readonly LeanResult[] | undefined, material = false): string =>
   ls?.length ? ls.map(l => leanResultText(l, material)).join(' · ') : 'no leans';
 /** A ticket for every list: its line and its leans as data ("Stranger (recruit) ★★: a drifter [● Guaranteed 2★ Doctor 🩺]"). */
+/** Where an Unknown came from, in words for both UIs ("from the Smithy"). */
+export const TICKET_FROM: Record<Ticket['from'], string> = { inn: 'the Inn', quest: 'a quest', market: 'the Market', start: 'the start', prestige: 'a Prestige prize', smithy: 'the Smithy' };
+export const ticketFrom = (t: Pick<Ticket, 'from'>): string => TICKET_FROM[t.from] ?? t.from;
 export const ticketShown = (t: Pick<Ticket, 'text' | 'leans'>): string => `${t.text} [${leansText(t.leans)}]`;
 /**
  * X2 (D-0467): a ticket's flavor line alone, the words after its kind and star prefix ("Stranger 2★: "), shown in italics under

@@ -15,6 +15,7 @@
 .un-no { position: absolute; top: var(--s1); left: var(--s2); font: 700 var(--t-xs) var(--mono); color: var(--muted); }
 .un-rare { position: absolute; top: var(--s1); right: var(--s1); }
 .un-kind { font-size: var(--i-xl); line-height: 1; font-family: "Game Emoji", var(--body); cursor: help; }
+.un-from { font: 600 var(--t-xs)/1.2 var(--body); color: var(--muted); text-align: center; }
 .un-tfoot { display: flex; align-items: center; justify-content: center; gap: var(--s2); margin-top: auto; }
 .un-all .btn { box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus) 45%, transparent), 0 3px 0 var(--dark-2); animation: un-glow 2.2s ease-in-out infinite; }
 @keyframes un-glow { 50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--focus) 25%, transparent), 0 3px 0 var(--dark-2); } }
