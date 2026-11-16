@@ -103,16 +103,16 @@ export const noBulge = c => c
   .replace(/\s*(?:whose crotch area bulges(?: out big and heavy)?|with a huge, heavy bulge at the crotch that strains the cloth|the crotch bulging out huge and heavy),\s*hiding an? (?:large|massive|very large) genital inside it, smooth and rounded, never outlining its shape,?/gi, ',')
   .replace(/,\s*,/g, ',').replace(/\s+,/g, ',').replace(/,(\s*)$/, '');
 const subjectShort = sp => `${who(sp)}; ${sp.face}; ${persona(sp)}${sp.personality.split(';')[0]}; wearing ${noBulge(sp.clothes)}; carrying ${sp.gear}${beast(sp)}`;
-// E-0354 checks: 30 men's sheets lost the adult face in the small sprites, almost all in the hurt box: clean-shaven men turned round-cheeked
-// and boyish, and moustaches, stubble and beards were dropped. So the sprite call names a grown man's jaw and his own facial hair (from the
-// face line) for every box. Human-faced men only: a furry or scaled man's head is his muzzle.
+// E-0354 checks: men's sheets dropped the moustache, stubble or beard in the small sprites, mostly in the hurt box, so the sprite call names his
+// own facial hair (from the face line) for every box. Human-faced men only: a furry or scaled man's head is his muzzle. A clean-shaven man gets
+// no line: clean-shaven is not childlike and young adults are fine (the designer, 2026-11-17: "clean shaven != child wtf, pls dont do that",
+// "the definition of child is taken as loli/shota", "young adult is prefectly fine").
 const FACIAL_HAIR = /\b(beard|moustache|mustache|stubble|goatee|sideburns)\b/i;
 const facialHair = sp => (sp.face ?? '').split(/,\s*/).filter(x => FACIAL_HAIR.test(x) && !/clean-shaven|\bhead\b|\bscalp\b/i.test(x));
 const manFace = sp => {
   if (sp.gender !== 'man' || sp.furry === true || sp.furry === 'scales') return '';
   const fh = facialHair(sp);
-  // A clean-shaven man gets the marks a grown man's bare face still has (the context-free read: the generic line alone is too weak for a bishounen).
-  return ` In every box, the hurt box and the walk included, he has the splash's grown man's face: a defined adult jaw, a firm chin and adult cheekbones${fh.length ? `, with ${fh.join(' and ')}` : ', a faint shave shadow along the jaw and a thick neck with an Adam\'s apple'}.`;
+  return fh.length ? ` In every box, the hurt box and the walk included, he keeps the splash's face with ${fh.join(' and ')}.` : '';
 };
 // E-0354 checks: 3 sheets dropped the tail in every box (two under a long cloak). A tail the body line names is said once for all boxes.
 const tailLine = sp => { const m = /\b(an? [^,;]*?\btail)\b/i.exec(sp.body ?? ''); return m && !/pony ?tail|hair/i.test(m[1]) ? ` ${sp.gender === 'woman' ? 'Her' : 'His'} ${m[1].replace(/^an? /i, '')} shows clearly in every box, out from under any cloak, cape or coat, curving out on the ground behind ${sp.gender === 'woman' ? 'her' : 'him'} in the sitting and kneeling boxes.` : ''; };
