@@ -738,4 +738,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0859](D-0859-the-warden-and-captive-slots-lock-while-working-unlocking-resets-progress.md) | The Warden and the captive lock into their slots while the work runs; unlocking either resets the progress | accepted | designer | 2026-11-16 |
 | [D-0860](D-0860-e-0357-balance-forger-masters-tickets-vaults-rooms-5-10-15-20-25.md) | E-0357 balance: the Forger by free hands, masters first, Material tickets, the Vaults habit; rooms and cells 5/10/15/20/25 holding no Prestige | accepted | claude | 2026-11-16 |
 | [D-0861](D-0861-thrall-and-captive-art-one-set-per-race-gender-and-top-skill.md) | Thrall and captive art: one set per race, gender and top skill, in thrall rags with restraints, temperament in the poses | accepted | designer | 2026-11-16 |
+| [D-0862](D-0862-thrall-table-rows-are-new-characters-never-the-merc-in-the-s.md) | Thrall table rows are new characters, never the merc in the same slot: thrall art widens the set of distinct people a player meets | accepted | designer | 2026-11-16 |
 <!-- index:end -->
