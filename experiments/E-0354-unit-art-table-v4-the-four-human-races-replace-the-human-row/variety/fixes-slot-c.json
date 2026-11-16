@@ -1,0 +1,1266 @@
+[
+ {
+  "id": "easterner-man/survival",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with one knee up, the long hunting spear leaning against his shoulder, knocking the packed snow out of one straw snow boot sole with his knuckles",
+   "a": "knuckles knocking the boot sole, snow falling",
+   "b": "the boot set down, a quiet content breath"
+  },
+  "why": "rest cluster: 25 of easterner-man's 45 rests were eating or sipping; second rice ball in the table (two-handed-graceful has one)"
+ },
+ {
+  "id": "easterner-man/doctor",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one leg crossed over the other knee, the needle roll tucked in his sash, pressing his thumb into the web of his other hand to ease a headache, eyes closed",
+   "a": "the thumb pressed into the web of his hand, eyes closed",
+   "b": "the hand shaken loose, a flirty wink to the right"
+  },
+  "why": "rest cluster: 25 of easterner-man's 45 rests were eating or sipping; second steamed bun in the table (animal-companion has one)"
+ },
+ {
+  "id": "easterner-man/lore",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing at ease with his boots together, the bronze armillary sphere in the crook of his arm, stifling a huge yawn behind his fist after a night of stargazing",
+   "a": "a huge yawn behind his fist",
+   "b": "the mouth shut, a superior sniff, eyes half-lidded"
+  },
+  "why": "rest cluster: 25 of easterner-man's 45 rests were eating or sipping; third tea cup in the table (weapon-and-shield, single-weapon)"
+ },
+ {
+  "id": "easterner-man/smithing",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up, the forge hammer and the tongs leaning against that knee, rolling his sore hammer wrist in slow circles, eyes closed",
+   "a": "the wrist rolled in a slow circle",
+   "b": "the fingers flexed open, a long silent breath out"
+  },
+  "why": "rest cluster: 25 of easterner-man's 45 rests were eating or sipping; same water-ladle sip as two-handed-heavy"
+ },
+ {
+  "id": "easterner-man/intimidation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his knees apart and his forearms on them, the jitte hanging from one hand, tipping his head hard to one side to crack his neck",
+   "a": "the head tipped hard to the left, a crack",
+   "b": "the head rolled back upright, a cold smirk"
+  },
+  "why": "same long-pipe smoke as easterner-man/faith in this table"
+ },
+ {
+  "id": "easterner-man/firearm",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his legs crossed at the ankle, the matchlock across his lap, blowing the black powder soot off his fingertips, deadpan",
+   "a": "blowing on his sooty fingertips",
+   "b": "the fingers wiped on his trousers, a flat stare to the right"
+  },
+  "why": "rest cluster: 25 of easterner-man's 45 rests were eating or sipping (dried persimmon)"
+ },
+ {
+  "id": "easterner-man/alchemy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "squatting deep on his heels, the smoking mortar bowl balanced on his knee, his head tipped, knocking the ringing out of one ear with the heel of his hand",
+   "a": "the head tipped, the heel of his hand knocking his ear",
+   "b": "the head up, blinking, a big grin"
+  },
+  "why": "rest cluster: 25 of easterner-man's 45 rests were eating or sipping (sesame flatbread); fits his 'a little deaf'"
+ },
+ {
+  "id": "easterner-man/weapon-and-shield",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with his feet apart, both forearms folded on top of the tiger shield stood upright before him, the sabre in his sash, scratching under the painted tiger's chin",
+   "a": "fingertips scratching under the painted tiger's chin",
+   "b": "a lazy half-lidded smile to the right"
+  },
+  "why": "rest cluster: 25 of easterner-man's 45 rests were eating or sipping; barley tea also in easterner-woman/blood-magic's rest"
+ },
+ {
+  "id": "easterner-man/crafting",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with one knee up and his forearm on it, the long pull saw and the wooden mallet laid across his lap, retying the cloth band round his brow",
+   "a": "the cloth band tugged tight at his brow",
+   "b": "the hands dropped to his knee, a curt nod"
+  },
+  "why": "rest cluster: 25 of easterner-man's 45 rests were eating or sipping (bowl of cold water); seiza-and-sip also in easterner-woman/smithing"
+ },
+ {
+  "id": "easterner-man/dark-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting hunched with his knees drawn up, the scroll and brush in his lap, the back of one wrist pressed to his brow in a melodramatic swoon",
+   "a": "the wrist to his brow, eyes closed, a long sigh",
+   "b": "peeking out under the wrist, a sardonic smirk"
+  },
+  "why": "rest cluster: 25 of easterner-man's 45 rests were eating or sipping; second wine cup in the table (polearm)"
+ },
+ {
+  "id": "easterner-woman/crafting",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the bundled fire-arrows laid on their side, her elbows on her knees, the mallet hanging from one hand, rubbing soot off her nose with her wrist",
+   "a": "the wrist rubbing at the soot on her nose, a scowl",
+   "b": "the soot smeared wider across her cheek, a grumpy huff"
+  },
+  "why": "second rice cake in easterner-woman's rests (cooking has one)"
+ },
+ {
+  "id": "easterner-woman/artistry",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her legs stretched out, the stack of painted plates beside her hip, shaking out her tired arms loosely at her sides",
+   "a": "both arms shaken loose at her sides",
+   "b": "a big puff of breath up at her brow, a sunny grin"
+  },
+  "why": "second bowl of noodles in easterner-woman's rests (two-handed-heavy has one)"
+ },
+ {
+  "id": "easterner-woman/dual-wield",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling in seiza on her heels, both kodachi tucked in her obi, picking a fake mole off her cheek with one fingertip, a sly grin",
+   "a": "one fingertip picking at the fake mole on her cheek",
+   "b": "the fake mole flicked away, a sly wink"
+  },
+  "why": "rice ball, same as easterner-man/two-handed-graceful; legs folded to one side, 8 in this table"
+ },
+ {
+  "id": "easterner-woman/holy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with her boots together, the bronze mirror hanging at her sash, pinning her loose hair back up with one long hairpin, serene",
+   "a": "one hand sliding the long hairpin into her hair",
+   "b": "the hands lowered, a serene smile"
+  },
+  "why": "fourth curled-up sleeper in easterner-woman's rests (lightning, faith, mining)"
+ },
+ {
+  "id": "easterner-woman/mining",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her legs stretched out and crossed at the ankle, the pickaxe leaning against her shoulder and the jade sack in her lap, coughing grit into her fist",
+   "a": "a hacking cough into her fist",
+   "b": "wiping her mouth on her wrist, a wry grin"
+  },
+  "why": "fourth curled-up sleeper in easterner-woman's rests"
+ },
+ {
+  "id": "easterner-woman/firearm",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with her feet crossed at the ankle, chin on her hands stacked on the forked gun rest, the long matchlock leaning upright against her shoulder, watching one dragonfly",
+   "a": "eyes on the dragonfly settled on the matchlock's muzzle, perfectly still",
+   "b": "the dragonfly lifting off, a tiny smile"
+  },
+  "why": "dozing on her feet, same as two-handed-graceful; 18 of 45 easterner-woman rests are dozing"
+ },
+ {
+  "id": "easterner-woman/draconic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out and crossed at the ankle, leaning back on one hand, the wish-pearl held up to her eye, the jade serpent coiled round her boots",
+   "a": "peering through the glowing pearl, a lazy yawn",
+   "b": "the jade serpent's head creeping up toward the pearl, one eye narrowed"
+  },
+  "why": "dozing with legs folded to one side, two clusters in this table"
+ },
+ {
+  "id": "easterner-woman/smithing",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling upright on both knees, the small hammer at her waist, hands on her thighs, eyes closed, listening to the iron kettle at her knee tick as it cools",
+   "a": "eyes closed, perfectly still",
+   "b": "one cool eye opened, a faint nod"
+  },
+  "why": "tea cup in rest while her leisure is pouring tea; the row read as two tea poses"
+ },
+ {
+  "id": "northerner-man/artistry",
+  "path": "poses.rest",
+  "new": {
+   "pose": "squatting on his heels with his forearms on his knees, the carved lyre slung on his back, sucking one split knuckle from the last quarrel",
+   "a": "the split knuckle at his lips",
+   "b": "the knuckle shaken out, a roguish grin"
+  },
+  "why": "drinking horn, same as northerner-man/blood-magic's horn cup; 11 of 45 rests in this table are drinks"
+ },
+ {
+  "id": "northerner-man/polearm",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with his feet crossed and one shoulder leaned on the atgeir planted upright beside him, flicking a fly away from his nose with two fingers, deadpan",
+   "a": "two fingers flicking at a fly by his nose",
+   "b": "the hand dropped, a long bored sigh"
+  },
+  "why": "tiny cup of coffee, same as northerner-woman/leadership; drink cluster in this table"
+ },
+ {
+  "id": "northerner-man/cooking",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his legs crossed at the ankle, the pot in his lap, dozing off with the ladle still clutched upright in his fist",
+   "a": "the chin sinking, a snore puffing his moustache",
+   "b": "the ladle drooping in his fist, a sleepy smile"
+  },
+  "why": "small cup of kvass; drink cluster (11 of 45) and kvass also in northerner-woman/unarmed's leisure"
+ },
+ {
+  "id": "northerner-man/animal-handling",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with his legs stretched out, his back against the grey sled dog lying curled behind him, the whip in his lap, his mittened hands tucked under his arms",
+   "a": "eyes closed, the sled dog's tail curled over his lap",
+   "b": "the sled dog's head turned to lick his beard, a shy blush"
+  },
+  "why": "wooden cup of mulled cider; drink cluster in this table (birch sap, warm milk, kvass, cider)"
+ },
+ {
+  "id": "northerner-man/throwing",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on his heels with his knees apart, both throwing hammers in his belt loops, slapping both cheeks with his palms to keep himself fired up",
+   "a": "both palms slapping his cheeks",
+   "b": "an eager grin to the right, the cheeks red"
+  },
+  "why": "panting and catching breath, the 7th such rest in this table"
+ },
+ {
+  "id": "northerner-woman/fire-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing on one red heeled boot with the other foot lifted behind her, rubbing its ankle with one hand, the firebird feather in her other hand, pouting",
+   "a": "one hand rubbing her lifted ankle, a pout",
+   "b": "the foot set down, a haughty sniff"
+  },
+  "why": "glass of tea in a silver holder, same as northerner-man/negotiation's tea glass"
+ },
+ {
+  "id": "northerner-woman/negotiation",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs crossed at the ankle, leaning back on one hand, the brass scale at her girdle, examining her own fingernails, bored and smug",
+   "a": "eyes on her fingernails, bored",
+   "b": "a smug little yawn behind her fingers"
+  },
+  "why": "small glass of mint tea, same as southerner-man/weapon-and-shield and southerner-woman/two-handed-graceful; second tea glass in this table"
+ },
+ {
+  "id": "northerner-woman/cooking",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out and crossed at the ankle, the smoked salmon across her lap and the knife in her belt, her hands folded on her belly, humming, eyes closed",
+   "a": "humming, eyes closed",
+   "b": "a big warm yawn"
+  },
+  "why": "both hands pressed to the lower back, same as northerner-woman/faith"
+ },
+ {
+  "id": "northerner-woman/mining",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with one knee up and her forearm on it, the pickaxe leaning against her shoulder, the malachite in her belt pouch, rubbing her stiff neck",
+   "a": "rubbing her stiff neck, a wince",
+   "b": "the head rolled, a cheerful puff of breath"
+  },
+  "why": "peeling a boiled egg, same as westerner-man/elemental-magic (eggs in four human rests)"
+ },
+ {
+  "id": "westerner-man/bow",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with his ankles crossed, one shoulder leaned on the longbow planted upright beside him, his arms folded, whistling a merry tune",
+   "a": "whistling, lips pursed, eyes half-closed",
+   "b": "a merry wink to the right"
+  },
+  "why": "rest cluster: 18 of westerner-man's 45 rests were eating; second cheese wedge (two-handed-heavy)"
+ },
+ {
+  "id": "westerner-man/unorthodox-melee",
+  "path": "poses.rest",
+  "new": {
+   "pose": "squatting on his heels, the trident leaning upright against his shoulder and the net bundled at his hip, dabbing the sweat off his chest with one lace handkerchief",
+   "a": "the lace handkerchief dabbed across his chest",
+   "b": "a satisfied puff of breath, a wink to the right"
+  },
+  "why": "rest cluster: 18 of westerner-man's 45 rests were eating; grapes three times in this table (draconic, nature)"
+ },
+ {
+  "id": "westerner-man/draconic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting sideways on the ground with his legs folded, the sheathed longsword across his lap, watching gold dragon scales sink back into the skin of one forearm",
+   "a": "gold scales fading on his forearm, a cool stare at them",
+   "b": "the forearm bare again, a bored sigh"
+  },
+  "why": "rest cluster: 18 of westerner-man's 45 rests were eating; grapes three times in this table"
+ },
+ {
+  "id": "westerner-man/lightning-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs spread wide, leaning back on both hands, the war club across his thighs, his hair still standing on end, grinning up at the sky",
+   "a": "grinning up at the sky, sparks in his hair",
+   "b": "a huge roaring yawn"
+  },
+  "why": "rest cluster: 18 of westerner-man's 45 rests were eating; second stew bowl (cooking)"
+ },
+ {
+  "id": "westerner-man/elemental-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with one knee up, the quarterstaff leaning upright against his shoulder, a tiny rain cloud from its stones drizzling on his hot red face, eyes closed",
+   "a": "the tiny rain cloud dripping on his face, eyes closed",
+   "b": "shaking the water off his head, a loud laugh"
+  },
+  "why": "rest cluster: 18 of westerner-man's 45 rests were eating; boiled egg also in northerner-woman/mining and easterner-man/fire-magic"
+ },
+ {
+  "id": "westerner-man/crafting",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on his heels, the hammer leaning against his knee, the brass model in his lap, sucking his sore thumb after a missed hammer blow",
+   "a": "the sore thumb in his mouth, a scowl",
+   "b": "the thumb shaken out and blown on, a cocky grin"
+  },
+  "why": "rest cluster: 18 of westerner-man's 45 rests were eating; second pie in this table (unorthodox-spirit's pasty)"
+ },
+ {
+  "id": "westerner-man/leadership",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with his legs stretched out, the gladius at his hip and the stroke mallet in his lap, counting his rowers' names off on his fingers, a fond smile",
+   "a": "fingers counted off one by one, lips moving",
+   "b": "a deep hearty laugh, the head tipped back"
+  },
+  "why": "rest cluster: 18 of westerner-man's 45 rests were eating; second hunk of bread (survival)"
+ },
+ {
+  "id": "westerner-man/unorthodox-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "squatting on his heels with his forearms on his knees, the stick of chalk tucked behind one ear, rubbing his thumb under the broken iron manacle on his wrist",
+   "a": "the thumb rubbing under the broken manacle, a far look",
+   "b": "the wrist shaken loose, a wry smile"
+  },
+  "why": "dozing chin-on-chest, same as unorthodox-ranged and mining in this table; 13 of 45 westerner-man rests are dozing"
+ },
+ {
+  "id": "westerner-woman/two-handed-graceful",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground hugging one knee with the other leg out, the sword leaning against her shoulder, glaring at it sulkily, cheeks puffed",
+   "a": "a sulky glare at the sword, cheeks puffed",
+   "b": "one hand patting the sword's hilt despite herself, a tiny soft smile"
+  },
+  "why": "rest cluster: 27 of westerner-woman's 45 rests were eating or drinking; second honey cake (nature)"
+ },
+ {
+  "id": "westerner-woman/firearm",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting cross-legged on one spread white handkerchief, the musket leaning upright against her shoulder, flicking one speck of dust off her white trousers with her fingertips",
+   "a": "flicking the speck off her knee, a fussy frown",
+   "b": "inspecting the spotless trousers, a satisfied sniff"
+  },
+  "why": "rest cluster: 27 of westerner-woman's 45 rests were eating or drinking; ship's biscuit, same as westerner-man/weapon-and-shield"
+ },
+ {
+  "id": "westerner-woman/crossbow",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with her feet apart, her back leaned against the gastraphetes planted upright behind her, her arms folded, mouthing the range tables to herself, eyes closed",
+   "a": "lips moving, eyes closed",
+   "b": "one eye opened, a curt nod"
+  },
+  "why": "rest cluster: 27 of westerner-woman's 45 rests were eating or drinking; three wine cups in this table (fire-magic, intimidation)"
+ },
+ {
+  "id": "westerner-woman/fire-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling on her heels, the siphon-staff upright against her shoulder, pressing one cool wet cloth to the back of her neck, eyes closed",
+   "a": "the wet cloth pressed to her neck, eyes closed",
+   "b": "the cloth lowered, a cool blank look"
+  },
+  "why": "rest cluster: 27 of westerner-woman's 45 rests were eating or drinking; three wine cups in this table"
+ },
+ {
+  "id": "westerner-woman/tailoring",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with her ankles crossed, the lace pillow hugged to her chest, gazing off to the right, waiting up for the mercs to come home",
+   "a": "gazing off to the right, the lace pillow hugged close",
+   "b": "a small hopeful sigh, the eyes closed"
+  },
+  "why": "rest cluster: 27 of westerner-woman's 45 rests were eating or drinking; second tea cup (weapon-and-shield); legs folded to one side, 11 in this table"
+ },
+ {
+  "id": "westerner-woman/unarmed",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing with her feet apart, the lantern at her belt, blowing on her bruised knuckles from the last tavern fight, flat-faced",
+   "a": "blowing on her bruised knuckles",
+   "b": "the fingers flexed open, flat-faced"
+  },
+  "why": "rest cluster: 27 of westerner-woman's 45 rests were eating or drinking; legs folded to one side, 11 in this table"
+ },
+ {
+  "id": "westerner-woman/unorthodox-ranged",
+  "path": "poses.rest",
+  "new": {
+   "pose": "lying curled on her side with her knees drawn up, the burning-mirror hugged to her chest, asleep with her ink-smudged wrist under her cheek",
+   "a": "asleep, the lips moving with numbers",
+   "b": "one eye snapping open on a new idea"
+  },
+  "why": "rest cluster: 27 of westerner-woman's 45 rests were eating or drinking; legs folded to one side, 11 in this table"
+ },
+ {
+  "id": "westerner-woman/lightning-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "standing at ease with her ankles crossed, one Leyden jar tucked in the crook of each arm, patting down her hair still standing on end",
+   "a": "patting her frizzed hair down",
+   "b": "the hair springing back up, a giggle"
+  },
+  "why": "rest cluster: 27 of westerner-woman's 45 rests were eating or drinking (gingerbread)"
+ },
+ {
+  "id": "westerner-woman/mining",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out and crossed at the ankle, the pick leaning against her shoulder, the chisel in her apron, cross-eyed at the marble dust on her nose",
+   "a": "cross-eyed, blowing the dust off the tip of her nose",
+   "b": "a big dusty sneeze, a dreamy smile"
+  },
+  "why": "rest cluster: 27 of westerner-woman's 45 rests were eating or drinking (pear)"
+ },
+ {
+  "id": "westerner-woman/artistry",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her legs stretched out and crossed at the ankle, leaning back on one hand, the tambourine in her lap, hiccuping with leftover giggles",
+   "a": "a hiccup, one gloved hand to her mouth",
+   "b": "a snorting giggle, the tambourine jingling"
+  },
+  "why": "rest cluster: 27 of westerner-woman's 45 rests were eating or drinking; cracking walnuts, also easterner-woman/mining and southerner-man/intimidation leisures"
+ },
+ {
+  "id": "southerner-man/weapon-and-shield",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with one knee up, the buckler propped on that knee, the scimitar through his sash, drumming a slow camel-walk beat on the buckler with his fingertips",
+   "a": "fingertips drumming on the buckler, humming",
+   "b": "a warm laugh, the head tipped back"
+  },
+  "why": "glass of mint tea, same as southerner-woman/two-handed-graceful (mint tea four times in southerner rows)"
+ },
+ {
+  "id": "southerner-man/dual-wield",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting cross-legged, both hand axes tucked through his waistband, rubbing his bare upper arms briskly against the cold, teeth chattering",
+   "a": "rubbing his upper arms hard, teeth chattering",
+   "b": "a puff of white breath, a wry grin"
+  },
+  "why": "roasted sweet potato, same as easterner-woman/leadership"
+ },
+ {
+  "id": "southerner-woman/two-handed-graceful",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling upright on her heels, the great-scimitar laid across her thighs, slowly rolling her bare shoulders, the ankle bells chiming",
+   "a": "the shoulders rolled back, eyes half-closed",
+   "b": "the neck tipped to one side, a sultry sigh, the ankle bells chiming"
+  },
+  "why": "glass of mint tea, same as southerner-man/weapon-and-shield; legs folded to one side, 15 in this table"
+ },
+ {
+  "id": "southerner-woman/weapon-and-shield",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the dhal shield laid flat on the ground, her legs stretched out and crossed at the ankle, the talwar laid across her lap, flexing her bare toes",
+   "a": "the bare toes flexed, the gold anklets chiming",
+   "b": "a contented sigh, eyes closed"
+  },
+  "why": "legs folded to one side and eating fruit: 15 side-folded rests in this table"
+ },
+ {
+  "id": "southerner-woman/bow",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling upright on her heels, the horn bow laid across her thighs, sniffing her own fingers and wrinkling her nose at the fish smell",
+   "a": "the fingers sniffed, the nose wrinkled",
+   "b": "the hand wiped on her sash, a laugh"
+  },
+  "why": "legs folded to one side and eating a fig: 15 side-folded rests in this table"
+ },
+ {
+  "id": "southerner-woman/throwing",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her legs stretched out and crossed at the ankle, leaning back on both hands, the clubs at her belt, wiggling her sandy bare toes, panting happily",
+   "a": "panting, the head tipped back",
+   "b": "the sandy toes wiggled, a big beaming grin"
+  },
+  "why": "watermelon, same as southerner-man/elemental-magic; legs folded to one side, 15 in this table"
+ },
+ {
+  "id": "southerner-woman/mining",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out and crossed at the ankle, the iron bar across her lap and the axe at her belt, mopping her neck with the loose end of her headcloth",
+   "a": "the headcloth's end mopping her neck",
+   "b": "a gruff grunt, a squint to the right"
+  },
+  "why": "dates, same as southerner-man/negotiation; legs folded to one side, 15 in this table"
+ },
+ {
+  "id": "southerner-woman/crafting",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling upright on her heels, the half-strung bead collar in her lap, stretching her stiff fingers wide, then curling them",
+   "a": "the fingers stretched wide, a wince",
+   "b": "the fingers curled, a small proud smile at the half-strung collar"
+  },
+  "why": "rubbing tired eyes, same as southerner-woman/smithing; legs folded to one side, 15 in this table"
+ },
+ {
+  "id": "southerner-woman/doctor",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling on her heels, the satchel at her hip, rinsing her hands in the coconut-shell bowl on the ground before her knees, humming",
+   "a": "both hands dipped in the coconut-shell bowl, humming",
+   "b": "flicking the water off her fingers, a sunny grin"
+  },
+  "why": "legs folded to one side, 15 in this table"
+ },
+ {
+  "id": "southerner-woman/fire-magic",
+  "path": "poses.rest",
+  "new": {
+   "pose": "kneeling upright on her heels, the coconut-shell cup set on her thigh, yawning hugely behind her free hand after the late bar shift",
+   "a": "a huge yawn behind her hand",
+   "b": "blinking sleepily, a lazy grin"
+  },
+  "why": "face tipped up to the sun, same as southerner-woman/unorthodox-magic; legs folded to one side, 15 in this table"
+ },
+ {
+  "id": "southerner-woman/lore",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out and crossed at the ankle, the magnifying glass on its chain, tying one paper tag marked 'resting' onto her own cuff, satisfied",
+   "a": "the paper tag tied onto her own cuff",
+   "b": "a satisfied nod, the eyes closing"
+  },
+  "why": "legs folded to one side and dozing, 15 side-folded rests in this table"
+ },
+ {
+  "id": "westerner-woman/polearm",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting on the ground with her legs stretched out and crossed at the ankle, leaning back on both hands, the fasces leaning against her shoulder, her face tipped up to the sun",
+   "a": "eyes closed, basking, a smug smile",
+   "b": "one eye opened with a wink to the right"
+  },
+  "why": "rest cluster: 27 of westerner-woman's 45 rests were eating or drinking; legs folded to one side, 9 in this table"
+ },
+ {
+  "id": "westerner-woman/roguery",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting cross-legged, the rolled deed in her lap, the stiletto in her sleeve, stretching her arms forward with her fingers laced",
+   "a": "the arms stretched forward, fingers laced, eyes squeezed shut",
+   "b": "the arms dropped, a satisfied sly smile"
+  },
+  "why": "rest cluster: 27 of westerner-woman's 45 rests were eating or drinking; legs folded to one side, 9 in this table"
+ },
+ {
+  "id": "westerner-woman/alchemy",
+  "path": "poses.rest",
+  "new": {
+   "pose": "sitting with her legs stretched out and crossed at the ankle, the clay salve pot in her lap, slapping a dab of glowing salve onto a cut on her own forearm",
+   "a": "the glowing salve slapped onto the cut, a hiss",
+   "b": "the forearm flexed, a fierce grin"
+  },
+  "why": "rest cluster: 27 of westerner-woman's 45 rests were eating or drinking; legs folded to one side, 9 in this table"
+ },
+ {
+  "id": "easterner-man/fire-magic",
+  "path": "poses.leisure",
+  "new": "lying on his side propped on one elbow with his knees bent, the iron fire tongs beside his hip, rolling one small flame across his knuckles, a lazy sly smile",
+  "why": "fanning himself with a paper fan: three fan leisures in easterner-man (two-handed-heavy, faith)"
+ },
+ {
+  "id": "easterner-man/faith",
+  "path": "poses.leisure",
+  "new": "sitting on his heels, the lacquered box in his lap, tying one small five-coloured good-luck knot from silk cord, a warm fatherly smile",
+  "why": "fanning himself with a round paper fan: three fan leisures in easterner-man"
+ },
+ {
+  "id": "easterner-man/blood-magic",
+  "path": "poses.leisure",
+  "new": "sitting with his legs folded to one side, the silver lancet in its case at his collar, watching one ladybird walk across his raised fingertip, a gentle smile",
+  "why": "pressing a dried flower in a book, same as easterner-man/dark-magic"
+ },
+ {
+  "id": "easterner-man/fae",
+  "path": "poses.leisure",
+  "new": "standing with one boot crossed over the other, blowing a kiss to the right off his fingertips, the kiss turning into a little drift of glowing petals, a wink",
+  "why": "reading a small book: three readers in easterner-man (polearm, athletics)"
+ },
+ {
+  "id": "easterner-man/roguery",
+  "path": "poses.leisure",
+  "new": "sitting with one knee up, the short curved knife in his sash, twirling one plum blossom by its stem under his nose, a cocky grin",
+  "why": "kicking a jegi shuttlecock, same as easterner-man/lightning-magic and easterner-woman/weapon-and-shield"
+ },
+ {
+  "id": "easterner-man/doctor",
+  "path": "poses.leisure",
+  "new": "standing with one hip out, the needle roll tucked in his sash, sipping one small cup of chrysanthemum tea, a flirty wink over its rim",
+  "why": "hand mirror: three in easterner-man (artistry, alchemy), seven in the human rows"
+ },
+ {
+  "id": "easterner-man/alchemy",
+  "path": "poses.leisure",
+  "new": "sitting with his legs stretched out wide, the smoking mortar bowl in his lap, blowing on one paper pinwheel to set it spinning, delighted",
+  "why": "hand mirror: three in easterner-man (artistry, doctor)"
+ },
+ {
+  "id": "easterner-woman/polearm",
+  "path": "poses.leisure",
+  "new": "sitting on her heels, the spear leaning upright against her shoulder, combing out the red horsehair tassel below its blade with her fingers, humming an opera tune",
+  "why": "spinning a plate on a fingertip: easterner-woman/artistry is the plate-spinner"
+ },
+ {
+  "id": "easterner-woman/weapon-and-shield",
+  "path": "poses.leisure",
+  "new": "sitting on the black shield laid flat with her knees apart, the dao through her belt, playing one small two-string erhu fiddle upright on her knee, eyes closed",
+  "why": "kicking a shuttlecock, same as easterner-man/lightning-magic and easterner-man/roguery"
+ },
+ {
+  "id": "easterner-woman/faith",
+  "path": "poses.leisure",
+  "new": "kneeling on her heels, the strings of paper cranes hanging from her obi, tying one small paper wish onto a little bamboo sprig held in her other hand, a hopeful smile",
+  "why": "kendama, same as easterner-man/unorthodox-melee"
+ },
+ {
+  "id": "easterner-woman/firearm",
+  "path": "poses.leisure",
+  "new": "sitting on her heels, the long matchlock leaning upright against her shoulder and the forked gun rest across her knees, setting one flower sprig in a tiny vase before her knees, patient",
+  "why": "folding a paper crane: easterner-woman/faith is the crane-keeper of this table"
+ },
+ {
+  "id": "easterner-woman/tailoring",
+  "path": "poses.leisure",
+  "new": "standing with her weight on one hip, the tailor's shears tucked at her waist, sketching one new gown in a small sketchbook with a pencil, a haughty little smile",
+  "why": "teacup: four tea leisures in easterner-woman (unarmed, smithing) and easterner-man/nature"
+ },
+ {
+  "id": "easterner-woman/artistry",
+  "path": "poses.leisure",
+  "new": "kneeling on her heels, the stack of plates beside her knee, threading tiny bells onto a hip scarf, the bells slipping out of her fingers",
+  "why": "peeling fruit in one long curl, same as easterner-man/holy and northerner-woman/dual-wield"
+ },
+ {
+  "id": "northerner-man/beast-form",
+  "path": "poses.leisure",
+  "new": "sitting cross-legged on the ground, holding one small bird's nest in his huge cupped hands and peering into it with a gentle sheepish smile",
+  "why": "braiding a bead into his beard: four hair-and-beard braiding leisures in northerner-man (two-handed-heavy, throwing, athletics)"
+ },
+ {
+  "id": "northerner-man/throwing",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, both throwing hammers hanging in his belt loops, bouncing on his toes and shadow-boxing at the air to the right, grinning",
+  "why": "re-braiding his braids: four hair-and-beard braiding leisures in northerner-man"
+ },
+ {
+  "id": "northerner-man/mining",
+  "path": "poses.leisure",
+  "new": "sitting on his heels, the salt pick through his overalls loop and the brass lamp at his belt, laying out a game of patience with worn cards before his knees",
+  "why": "counting coins, same as northerner-man/firearm and northerner-woman/tailoring and /animal-companion"
+ },
+ {
+  "id": "northerner-man/crafting",
+  "path": "poses.leisure",
+  "new": "sitting on his heels, the birch ski leaning against his shoulder and the drawknife in his tool belt, arms folded, watching the feet of a passer-by to the right, a critical squint",
+  "why": "cup of tea: tea in four northerner leisures (two-handed-graceful, negotiation, northerner-woman/frost-magic)"
+ },
+ {
+  "id": "northerner-man/elemental-magic",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the whalebone staff leaning upright against his shoulder, writing one more sold storm into a small ledger with a stub of charcoal, a sly grin",
+  "why": "carving with a small knife: four carvers in northerner rows (unorthodox-spirit, northerner-woman smithing and animal-handling), whittling common in the other races too"
+ },
+ {
+  "id": "northerner-woman/unorthodox-ranged",
+  "path": "poses.leisure",
+  "new": "sitting on her heels, the fishing rod leaning upright against her shoulder, holding one small silver fish up to her face by its tail and chatting to it, cheeks pink",
+  "why": "knitting a mitten, same as northerner-woman/polearm's sock"
+ },
+ {
+  "id": "northerner-woman/unarmed",
+  "path": "poses.leisure",
+  "new": "standing with her weight on one hip, one red-wrapped hand on her hip, tossing one wooden spoon up end over end and catching it, a teasing grin",
+  "why": "raising a mug in a toast, same as northerner-woman/weapon-and-shield's tankard and northerner-man/draconic's horn"
+ },
+ {
+  "id": "northerner-woman/dual-wield",
+  "path": "poses.leisure",
+  "new": "standing with her feet apart, both shashka sabres crossed through her belt, turning one silver ring from the cord at her belt between her fingers, a wry soft smile",
+  "why": "peeling an apple in one long curl, same as easterner-man/holy"
+ },
+ {
+  "id": "northerner-woman/fire-magic",
+  "path": "poses.leisure",
+  "new": "standing with her weight on one hip, the firebird feather tucked into her kokoshnik, nibbling one sugared honey biscuit with her little finger raised, a pleased lavish smile",
+  "why": "opening a matryoshka: northerner-woman/unorthodox-magic is the nesting-doll mage"
+ },
+ {
+  "id": "northerner-woman/negotiation",
+  "path": "poses.leisure",
+  "new": "standing with one hip out, the brass scale at her girdle, holding one piece of raw amber up to the light to see the tiny fly inside, a smug smile",
+  "why": "hand mirror: seven in the human rows"
+ },
+ {
+  "id": "northerner-woman/tailoring",
+  "path": "poses.leisure",
+  "new": "standing on the toes of one silver slipper, the embroidery hoop tucked under her arm, turning slowly so the bell-hung tassels of her coat chime, the faintest smile",
+  "why": "counting coins into a pouch, same as northerner-woman/animal-companion and northerner-man/firearm"
+ },
+ {
+  "id": "northerner-woman/animal-handling",
+  "path": "poses.leisure",
+  "new": "standing with her weight on one leg, the lasso coiled on her hip, stitching a red-and-yellow band onto one tiny pair of reindeer-hide baby boots, a warm smile",
+  "why": "carving a figure with a knife: four carvers in northerner rows"
+ },
+ {
+  "id": "westerner-man/spirit-nature",
+  "path": "poses.leisure",
+  "new": "crouched on his heels, the yew staff leaning against his shoulder, holding out one clover leaf to the spirit hare at his boot, which turns its back on him, a sour sulk",
+  "why": "counting silver coins: five coin leisures in westerner rows"
+ },
+ {
+  "id": "westerner-man/smithing",
+  "path": "poses.leisure",
+  "new": "sitting on his heels, the hammer hooked in his belt, the iron helmet upturned on the ground before his knees, drumming a marching beat on it with his palms, singing",
+  "why": "shaking dice by his ear, same as westerner-woman/two-handed-heavy"
+ },
+ {
+  "id": "westerner-man/lore",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the huge tome open on his big forearm, reading aloud to himself like thunder, one hand lifted mid-line, a happy flush",
+  "why": "pressing a wildflower in a book, same as easterner-man/dark-magic"
+ },
+ {
+  "id": "westerner-man/doctor",
+  "path": "poses.leisure",
+  "new": "crouched on his heels, the box under his arm and the probe in his belt, holding one small painted letter card at arm's length and squinting at it, a fatherly chuckle",
+  "why": "tossing knucklebones, same as westerner-woman/unarmed"
+ },
+ {
+  "id": "westerner-woman/weapon-and-shield",
+  "path": "poses.leisure",
+  "new": "standing with her weight on one hip, the arming sword at her hip and the rose shield leaning against her leg, practising a grand tournament bow with one gauntleted hand sweeping out, beaming",
+  "why": "smelling a flower, same as westerner-woman/two-handed-graceful's posy"
+ },
+ {
+  "id": "westerner-woman/firearm",
+  "path": "poses.leisure",
+  "new": "standing with her ankles crossed, the musket leaning upright against her hip, signing her name with a flourish on one small calling card, chin high",
+  "why": "hand mirror: seven in the human rows"
+ },
+ {
+  "id": "westerner-woman/fire-magic",
+  "path": "poses.leisure",
+  "new": "standing with her weight on one hip, the siphon-staff leaning against her shoulder, drawing one perfect circle in the air with a thread of smoke from her fingertip, cool and blank",
+  "why": "wax tablet: three in westerner-woman (lore, the scribe, and leisure)"
+ },
+ {
+  "id": "westerner-woman/tailoring",
+  "path": "poses.leisure",
+  "new": "standing with her weight on one leg, the lace pillow under her arm, blowing on one dandelion clock, the seeds drifting off to the right, a soft wishing smile",
+  "why": "reading a letter from home, same as westerner-man/mining"
+ },
+ {
+  "id": "westerner-woman/alchemy",
+  "path": "poses.leisure",
+  "new": "standing with her heeled boots apart, the clay salve pot by her boot, belting an orc war chant and pounding the beat on her iron cuirass with one fist",
+  "why": "braiding into her hair, same as westerner-woman/spirit-nature"
+ },
+ {
+  "id": "westerner-woman/animal-handling",
+  "path": "poses.leisure",
+  "new": "standing on the toes of one boot, swinging round the crook planted beside her like a dance partner, the bone whistle at her throat, giggling",
+  "why": "painted nails, same as easterner-woman/throwing and southerner-woman/fire-magic"
+ },
+ {
+  "id": "westerner-woman/smithing",
+  "path": "poses.leisure",
+  "new": "standing with her ankles crossed, the tongs in her belt and the ladle against her shoulder, holding up one small bronze statuette of a merc much handsomer than life, smug",
+  "why": "coins into her palm: five coin leisures in westerner rows"
+ },
+ {
+  "id": "westerner-woman/athletics",
+  "path": "poses.leisure",
+  "new": "crouched on her heels, the pike shaft leaning upright against her shoulder, flicking one pebble at a mark with her thumb, a competitive squint",
+  "why": "juggling: five juggling leisures across the human rows"
+ },
+ {
+  "id": "southerner-man/spirit-nature",
+  "path": "poses.leisure",
+  "new": "kneeling on one knee, the fishing spear leaning upright against his shoulder, laying one flower lei round the neck of the spirit turtle on the ground before him, a gentle smile",
+  "why": "blowing a conch, same as southerner-man/two-handed-heavy"
+ },
+ {
+  "id": "southerner-man/beast-form",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart, the coil of fishing line on his wrist, tying one bone hook onto the line with his fingers and teeth, eyes narrowed",
+  "why": "carving a figure: whittlers in three southerner rows and common across the other races"
+ },
+ {
+  "id": "southerner-man/intimidation",
+  "path": "poses.leisure",
+  "new": "standing with his feet apart and his fists on his hips, the coiled bullwhip hooked at his hip, roaring with laughter, his head thrown back",
+  "why": "cracking a walnut, same as easterner-woman/mining"
+ },
+ {
+  "id": "southerner-man/mining",
+  "path": "poses.leisure",
+  "new": "standing with one hip cocked, the heavy pick leaning against his shoulder and the bag of ochre at his belt, showing off one new red stone in his ear, a cocky smirk",
+  "why": "a mirror held up: seven hand-mirror leisures in the human rows"
+ },
+ {
+  "id": "southerner-woman/frost-magic",
+  "path": "poses.leisure",
+  "new": "standing with her feet together, the silver staff leaning upright against her shoulder, breathing softly on one icicle in her palm and shaping it into a small ice lotus",
+  "why": "counting prayer beads, same as southerner-man/two-handed-graceful"
+ },
+ {
+  "id": "southerner-woman/unorthodox-ranged",
+  "path": "poses.leisure",
+  "new": "sitting cross-legged, both boomerangs in their belt loops, spinning one boomerang flat on a fingertip at chest height without looking at it, a cool bored smirk",
+  "why": "painting an ochre stripe on her forearm, same as southerner-man/throwing"
+ },
+ {
+  "id": "southerner-woman/beast-form",
+  "path": "poses.leisure",
+  "new": "standing with her bare feet apart, the club tucked through her cord of teeth, batting at the long tail-pelt at her hip with one hand like a cat, a wide grin",
+  "why": "catching a tossed nut in her teeth, same as southerner-woman/roguery"
+ },
+ {
+  "id": "southerner-woman/unarmed",
+  "path": "poses.leisure",
+  "new": "crouched on her bare heels, drawing a small kolam pattern on the ground before her toes from a pinch of white rice flour, an earnest frown",
+  "why": "feeding a sparrow from her palm, same as easterner-woman/holy"
+ },
+ {
+  "id": "southerner-woman/polearm",
+  "path": "poses.leisure",
+  "new": "sitting back on her heels, the long spear leaning upright against her shoulder, playing one small thumb piano on her knees, eyes closed",
+  "why": "whittling: whittlers in three southerner rows and common across the other races"
+ },
+ {
+  "id": "southerner-woman/throwing",
+  "path": "poses.leisure",
+  "new": "standing with her bare feet apart, the clubs at her belt, balancing one club upright on her chin with her arms out wide, laughing",
+  "why": "holding up a medal, same as southerner-woman/firearm"
+ },
+ {
+  "id": "southerner-woman/doctor",
+  "path": "poses.leisure",
+  "new": "standing with her ankles crossed, the satchel at her hip, swaying her hips in a lazy hula, her hands rolling like waves at her side, a sunny grin",
+  "why": "admiring jewellery held up: bangle, ring, bead and bracelet across southerner-woman (lightning, spirit-nature, crafting)"
+ },
+ {
+  "id": "southerner-woman/survival",
+  "path": "poses.leisure",
+  "new": "crouched on her bare heels, the machete in its belt loop, studying one bent leaf held up between two fingers, reading the trail from it with a tiny smile",
+  "why": "tying a feather into her braid: hair-braiding leisures in seven human rows"
+ },
+ {
+  "id": "southerner-woman/two-handed-heavy",
+  "path": "poses.leisure",
+  "new": "sitting with her legs stretched out and crossed at the ankle, the club leaning against her shoulder, making one string figure between her fingers, the eyelids drooping",
+  "why": "a vague smell wafted to the nose; sniffing in five southerner leisures; and 43 of 45 southerner-woman leisures stand"
+ },
+ {
+  "id": "easterner-man/survival",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the long hunting spear leaning against his shoulder, skinning one hare laid across his raised knee with a short knife, head bowed in thanks",
+   "a": "the short knife set at the hare's hind leg on his knee",
+   "b": "the hide drawn back off the hare on his knee, a small bow of the head"
+  },
+  "why": "work rule: striking flint over tinder is a camp chore, not the Hunter's Lodge job"
+ },
+ {
+  "id": "westerner-woman/survival",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "crouched on her heels, the walking staff leaning against her shoulder, chopping one frozen fish out of a small block of ice at her boots with the ice axe",
+   "a": "the ice axe drawn up to chest height over the small ice block with the fish frozen in it",
+   "b": "the ice axe chipped down, the fish freed from the ice block"
+  },
+  "why": "work rule: packing snow into a pot on a fire is a camp chore, not the Hunter's Lodge job"
+ },
+ {
+  "id": "southerner-man/survival",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee, the curved knife in his right hand, cutting thin strips of meat from one small haunch and laying them on a flat stone to dry",
+   "a": "the curved knife slicing a strip from the small haunch",
+   "b": "the strip laid on the flat stone beside the haunch"
+  },
+  "why": "work rule: digging for water is a camp chore, not the Hunter's Lodge job"
+ },
+ {
+  "id": "northerner-woman/beast-form",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart over one small barrel, the morningstar hooked at her belt, packing salted fish into it in layers",
+   "a": "one fish laid into the small barrel",
+   "b": "a handful of salt scattered over the fish in the barrel"
+  },
+  "why": "scraping a hide over her knee, same as northerner-woman/survival; five hide-scrapers in the human rows"
+ },
+ {
+  "id": "easterner-woman/two-handed-graceful",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "standing with her feet apart, the miaodao leaning upright against her shoulder, digging up one bamboo shoot at her boots with a small hoe, swaying a little",
+   "a": "the small hoe chopped in beside the bamboo shoot at her boots",
+   "b": "the bamboo shoot pulled up in her hand, a merry hiccup"
+  },
+  "why": "picking herbs into a bundle, same as easterner-woman/survival"
+ },
+ {
+  "id": "westerner-man/dual-wield",
+  "path": "poses.work",
+  "new": {
+   "trade": "Survival",
+   "pose": "kneeling on one knee by one low block, the orc knife at his belt, cutting one boar haunch into joints with the falchion",
+   "a": "the falchion drawn up to chest height over the boar haunch on the low block",
+   "b": "the falchion chopped down, one joint cut from the boar haunch"
+  },
+  "why": "scraping a pelt over his knee, same as southerner-man/dual-wield; five hide-scrapers in the human rows"
+ },
+ {
+  "id": "easterner-woman/athletics",
+  "path": "poses.work",
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing barefoot with her feet apart, the round gourd float at her hip, stacking flat black stones onto a knee-high pile at her side",
+   "a": "one flat black stone hugged at her belly beside the knee-high pile",
+   "b": "the stone set on top of the knee-high pile, a proud grin"
+  },
+  "why": "shaking a sand sieve, same as catkin-woman/crossbow and wolfkin-woman/spirit-nature"
+ },
+ {
+  "id": "easterner-man/lightning-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with his feet apart beside one knee-high stack of bricks, the ribboned staff slung on his back, tossing bricks onto it from a small heap at a blur",
+   "a": "one brick snatched up from the small heap",
+   "b": "the brick landed on the knee-high stack, sparks at his heels"
+  },
+  "why": "shovelling a sand heap, same as westerner-man/two-handed-graceful and westerner-woman/frost-magic; seven sand jobs in the human rows"
+ },
+ {
+  "id": "westerner-man/unorthodox-ranged",
+  "path": "poses.work",
+  "new": {
+   "trade": "Athletics",
+   "pose": "standing with his feet apart, the sling looped round his wrist, mixing mortar in one small tub at his feet with a long hoe",
+   "a": "the hoe pushed through the mortar in the small tub",
+   "b": "the hoe drawn back, the mortar turned over in the small tub"
+  },
+  "why": "emptying a sand sack, the second sand job in westerner-man (two-handed-graceful)"
+ },
+ {
+  "id": "westerner-woman/dark-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Alchemy",
+   "pose": "standing with her heels together, the grave bell hanging from her wrist, cutting bars of black soap from one small block with a thin knife",
+   "a": "the thin knife set on the small block of black soap",
+   "b": "one bar of black soap sliced off the block"
+  },
+  "why": "grinding in a mortar, same as westerner-woman/alchemy and westerner-man/alchemy"
+ },
+ {
+  "id": "southerner-woman/spirit-nature",
+  "path": "poses.work",
+  "new": {
+   "trade": "Alchemy",
+   "pose": "standing with her bare feet apart, the feathered staff leaning upright against her side, the glowing hornbill on her forearm, twisting a cloth of grated coconut over one small bowl to press its oil",
+   "a": "the cloth of grated coconut twisted over the small bowl",
+   "b": "white coconut oil dripping into the small bowl, the hornbill peering in"
+  },
+  "why": "pouring potion into a vial, same as easterner-man/elemental-magic and catkin-man/alchemy"
+ },
+ {
+  "id": "northerner-man/unorthodox-ranged",
+  "path": "poses.work",
+  "new": {
+   "trade": "Animal handling",
+   "pose": "standing with his feet apart, the cord of horseshoes at his hip, brushing down one waist-high pony foal at his side with a stiff brush",
+   "a": "the stiff brush at the pony foal's neck",
+   "b": "the brush drawn down the foal's back, the foal leaning into him"
+  },
+  "why": "shearing a sheep with hand shears, same as northerner-man/animal-companion"
+ },
+ {
+  "id": "southerner-woman/bow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Animal handling",
+   "pose": "standing with her sandals apart, the horn bow slung on her back, one long-haired cat held in the crook of her arm, combing its fur",
+   "a": "the comb drawn through the cat's fur in the crook of her arm",
+   "b": "a tuft of fur pulled from the comb, a fond scold"
+  },
+  "why": "holding a fish up for an animal, same as southerner-woman/animal-handling and northerner-woman/animal-companion"
+ },
+ {
+  "id": "easterner-man/unorthodox-ranged",
+  "path": "poses.work",
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing on his bare feet apart, spinning the rope dart in a tight red loop round his waist, catching one thrown coin on its point for the room",
+   "a": "the red rope looped round his waist, the dart flying at his hip",
+   "b": "the dart caught in his hand, one coin speared on its point, a showman's grin"
+  },
+  "why": "spinning a plate on a stick, same as easterner-woman/artistry"
+ },
+ {
+  "id": "easterner-woman/unarmed",
+  "path": "poses.work",
+  "new": {
+   "trade": "Cooking",
+   "pose": "standing with her feet apart and knees soft, stirring one small pot of rice porridge at her feet with a long wooden paddle in slow lazy circles, eyes half-closed",
+   "a": "the long paddle drawn round the small pot at her feet",
+   "b": "the paddle drawn back the other way round the pot, a drowsy smile"
+  },
+  "why": "stretching noodle dough, same as easterner-man/cooking"
+ },
+ {
+  "id": "easterner-man/two-handed-heavy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Cooking",
+   "pose": "standing with his feet apart, the kanabo slung on his back, shaving one block of ice into a small bowl with a wooden hand plane, roaring the festival chant",
+   "a": "the hand plane pushed across the block of ice over the small bowl",
+   "b": "the plane drawn back, the small bowl heaped with snowy ice"
+  },
+  "why": "pounding rice cakes in a mortar, same as easterner-woman/cooking"
+ },
+ {
+  "id": "easterner-woman/bow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with her feet apart, the gakgung slung on her back, weaving one small bamboo basket held on her hip, eyes down",
+   "a": "one bamboo strip woven into the small basket",
+   "b": "the bamboo strip pulled tight round the basket"
+  },
+  "why": "carving a wooden spoon, same as easterner-man/two-handed-graceful and northerner-woman/crossbow"
+ },
+ {
+  "id": "northerner-woman/crossbow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "sitting on her heels, the crossbow leaning upright against her shoulder, splitting thin shingles off one short birch log at her knees with a froe and mallet",
+   "a": "the froe set on the end of the short birch log, the mallet lifted to chest height",
+   "b": "the mallet struck, one thin shingle split off the log"
+  },
+  "why": "carving a wooden spoon, same as easterner-man/two-handed-graceful and easterner-woman/bow"
+ },
+ {
+  "id": "northerner-man/unorthodox-melee",
+  "path": "poses.work",
+  "new": {
+   "trade": "Crafting",
+   "pose": "standing with his bare feet apart, the anchor planted flukes-down beside him, tarring the blade of one short oar held upright before him with a brush, singing",
+   "a": "the brush dipped in the small tar pot at his feet",
+   "b": "the brush drawn down the short oar's blade, black and glossy"
+  },
+  "why": "drawknife on an upright piece, same as northerner-man/crafting's ski"
+ },
+ {
+  "id": "easterner-woman/holy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with her feet apart, tilting the bronze mirror to throw a beam of light onto one small pot of water at her feet, boiling it clean",
+   "a": "the bronze mirror tilted, a beam of light on the small pot",
+   "b": "steam rising off the small pot, a serene nod"
+  },
+  "why": "rolling a bandage, same as easterner-man/blood-magic and northerner-man/blood-magic"
+ },
+ {
+  "id": "northerner-man/blood-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with his feet apart, the curved iron knife tucked in his boot, a cloth laid over his forearm, threading curved needles with gut thread for stitching wounds",
+   "a": "the gut thread pushed through a curved needle's eye",
+   "b": "the threaded needle laid on the cloth over his forearm"
+  },
+  "why": "rolling a bandage, same as easterner-man/blood-magic"
+ },
+ {
+  "id": "northerner-man/dark-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Intimidation",
+   "pose": "standing with his heels together, the iron box under his left arm, black frost-smoke curling from his open gloved hand toward the right, a mocking smile",
+   "a": "the gloved hand open, black frost-smoke curling out to the right",
+   "b": "the fist closed slowly, the smoke snapping back, a chilling smile"
+  },
+  "why": "rattling a key ring, same as northerner-woman/intimidation; five key rings in the human rows"
+ },
+ {
+  "id": "southerner-man/draconic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Intimidation",
+   "pose": "standing with his feet apart, the sand wyrm coiled at his feet, pointing the curved sword slowly along an unseen line of captives to the right, choosing",
+   "a": "the curved sword's tip pointed out to the right at chest height, the sand wyrm coiled",
+   "b": "the tip swung on to the next, the sand wyrm rising with a hiss"
+  },
+  "why": "rattling a key ring: five key rings in the human rows"
+ },
+ {
+  "id": "westerner-man/two-handed-heavy",
+  "path": "poses.work",
+  "new": {
+   "trade": "Intimidation",
+   "pose": "standing with his feet planted wide, both hands stacked on the haft of the maul planted head-down before his boots, a grim stare to the right, counting under his breath",
+   "a": "both hands stacked on the maul's haft, a grim stare",
+   "b": "the maul's head lifted an inch and thumped down, a curt growl"
+  },
+  "why": "rattling a key ring: five key rings in the human rows"
+ },
+ {
+  "id": "northerner-man/polearm",
+  "path": "poses.work",
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with his feet together, the atgeir leaning upright against his shoulder, holding one hiring poster unrolled at chest height to the right, droning the terms",
+   "a": "the hiring poster unrolled at chest height, a bored drone",
+   "b": "the poster rolled shut again, a long bored sigh"
+  },
+  "why": "stamping a hiring contract, same as northerner-woman/leadership; seven contract stamps across the human work rows"
+ },
+ {
+  "id": "westerner-woman/firearm",
+  "path": "poses.work",
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with her heels together, the musket upright at her side in her left hand, reading one muster roll on a small board on her forearm, ticking off names",
+   "a": "the pencil ticking a name on the muster roll",
+   "b": "the chin raised, calling the next name, haughty"
+  },
+  "why": "blowing a drill whistle, same as westerner-man/weapon-and-shield"
+ },
+ {
+  "id": "southerner-woman/unorthodox-spirit",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her bare feet together, the conch on its cord at her hip, setting small shells in a row on a little display board held on her forearm, solemn",
+   "a": "one small shell set on the display board on her forearm",
+   "b": "the next shell set beside it in the row"
+  },
+  "why": "tying a knot in a record cord, same as southerner-man/faith"
+ },
+ {
+  "id": "northerner-woman/elemental-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet together, the four small lights circling to warm it, pouring hot mead from a small jug into one horn cup for the tavern",
+   "a": "the small jug tipped over the horn cup",
+   "b": "the horn cup filled and held out on her palm, a remote smile"
+  },
+  "why": "tying a label tag onto a relic, same as northerner-man/faith and southerner-woman/lore"
+ },
+ {
+  "id": "westerner-woman/single-weapon",
+  "path": "poses.work",
+  "new": {
+   "trade": "Nature",
+   "pose": "standing with her feet apart, the sabre hanging at her sword belt, a small basket on her hip, picking strawberries from one low plant at her boots",
+   "a": "one strawberry picked from the low plant, the basket on her hip",
+   "b": "the strawberry popped into her mouth instead of the basket, a sunny giggle"
+  },
+  "why": "watering a pot: five watering jobs in the human rows"
+ },
+ {
+  "id": "southerner-man/bow",
+  "path": "poses.work",
+  "new": {
+   "trade": "Nature",
+   "pose": "sitting with his legs stretched out, the long bow slung on his back, shelling beans from their pods into one small basket in his lap",
+   "a": "one bean pod split open over the small basket",
+   "b": "the beans tipped into the small basket, a lazy yawn"
+  },
+  "why": "watering a pot: five watering jobs in the human rows, and southerner-woman/elemental-magic waters too"
+ },
+ {
+  "id": "westerner-woman/fae",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with her bare feet apart, the lantern hooked at her belt, sinking into a sly court curtsy with the sheer green skirt spread in one hand",
+   "a": "the skirt spread in one hand, sinking into the curtsy",
+   "b": "rising from the curtsy, a sly two-faced smile"
+  },
+  "why": "pouring wine with a flourish, same as westerner-man/blood-magic; five such pours in the human rows"
+ },
+ {
+  "id": "easterner-man/dual-wield",
+  "path": "poses.work",
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet apart, both butterfly swords tucked in his mustard sash, a salon trick: spitting sunflower-seed shells into one small cup held out at arm's length",
+   "a": "one sunflower seed cracked in his teeth, the small cup held out",
+   "b": "the shell spat into the small cup, a lazy-eyed bow"
+  },
+  "why": "pouring with a flourish from a long-spouted pot, same as easterner-woman/roguery"
+ },
+ {
+  "id": "northerner-woman/draconic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with her feet apart, the sabre at her sword belt, grinding one company lance head on a small hand-cranked grindstone, declaiming to it",
+   "a": "the lance head pressed to the small grindstone, sparks flying",
+   "b": "the grindstone's crank turned, a grandiose grin"
+  },
+  "why": "beating a horseshoe on a small anvil, same as northerner-woman/holy's spike and northerner-man/lightning-magic's horseshoe"
+ },
+ {
+  "id": "easterner-man/unorthodox-magic",
+  "path": "poses.work",
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with his geta apart, the rod of wind chimes leaning against his shoulder, snapping out one wet white sheet before him to dry in the chime's breeze",
+   "a": "the wet sheet held bunched in both hands",
+   "b": "the sheet snapped out flat before him, the chime ringing"
+  },
+  "why": "hemming a robe, same as easterner-man/single-weapon"
+ }
+]

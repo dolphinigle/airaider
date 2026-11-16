@@ -661,9 +661,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "crouched on her heels, the miaodao leaning upright against her shoulder, plucking wild herbs from a small clump by her boots into one cloth bundle, humming a drinking song",
-    "a": "one sprig pinched at the clump of wild herbs, the cloth bundle open in her other hand",
-    "b": "the sprig dropped into the cloth bundle, the clump of wild herbs thinner"
+    "pose": "standing with her feet apart, the miaodao leaning upright against her shoulder, digging up one bamboo shoot at her boots with a small hoe, swaying a little",
+    "a": "the small hoe chopped in beside the bamboo shoot at her boots",
+    "b": "the bamboo shoot pulled up in her hand, a merry hiccup"
    }
   },
   "_kit": [
@@ -727,7 +727,7 @@
    "hurt": "knocked off balance onto one foot, the spear clutched upright to her chest, eyes squeezed shut, the sash ends torn, the tunic hem ripped, the trousers torn below the knee, the tunic whole over the bust",
    "victory": "landing with her feet together in an opera flourish, the spear upright in her right hand, her left arm swept out wide to the side, a huge grin",
    "serious": "an opera stance on her right foot with the left knee lifted high, the spear held upright before her in both hands, the eyes wide and fierce to the right",
-   "leisure": "standing on one foot with the other tucked behind her knee, the spear leaning upright against her shoulder, spinning one small plate on a fingertip at chest height",
+   "leisure": "sitting on her heels, the spear leaning upright against her shoulder, combing out the red horsehair tassel below its blade with her fingers, humming an opera tune",
    "rest": {
     "pose": "sitting on the ground with her legs stretched straight out together, folded forward over them, the spear leaning upright against her shoulder",
     "a": "stretched forward, her fingertips at her toes",
@@ -803,7 +803,7 @@
    "hurt": "rocked back on her heels behind the arrow-struck black shield, the dao up, teeth gritted, the jacket sleeves and puttees torn, the trousers ripped at the knee, the jacket whole over the bust",
    "victory": "standing with her boots apart, the dao point-down by her boot and the black shield on her arm, tying one more red knot into the tally cord at her belt with a proud smile",
    "serious": "feet apart, the black shield slung on her back, the broad dao gripped upright before her centre line in both hands, jaw set, an earnest hard stare to the right",
-   "leisure": "standing on one foot, the dao through her belt and the black shield slung on her back, kicking a feathered shuttlecock up off the inside of her other boot, an earnest frown of focus",
+   "leisure": "sitting on the black shield laid flat with her knees apart, the dao through her belt, playing one small two-string erhu fiddle upright on her knee, eyes closed",
    "rest": {
     "pose": "sitting on the ground with her legs stretched out, her back against the black shield stood on its rim behind her, the dao across her lap, nodding off",
     "a": "the chin dipping, the eyes shut",
@@ -881,9 +881,9 @@
    "serious": "crouched low on the balls of her feet, both kodachi held reverse-grip along her forearms before her face, only her narrowed eyes showing over the blades",
    "leisure": "up on tiptoe, both kodachi tucked in her obi, holding one painted fox mask up before her face and peeking round its edge with one eye",
    "rest": {
-    "pose": "sitting with her legs folded to one side, both kodachi tucked in her obi, one rice ball held in both hands",
-    "a": "a small bite from the rice ball",
-    "b": "chewing, a sly smile to the side"
+    "pose": "kneeling in seiza on her heels, both kodachi tucked in her obi, picking a fake mole off her cheek with one fingertip, a sly grin",
+    "a": "one fingertip picking at the fake mole on her cheek",
+    "b": "the fake mole flicked away, a sly wink"
    },
    "work": {
     "trade": "Roguery",
@@ -1039,9 +1039,9 @@
    },
    "work": {
     "trade": "Cooking",
-    "pose": "standing with her feet apart and knees soft, stretching one rope of noodle dough between her hands at chest height in slow, lazy pulls, eyes half-closed",
-    "a": "the hands brought together, the noodle dough folded double",
-    "b": "the arms spread wide at chest height, the noodle dough stretched long between them"
+    "pose": "standing with her feet apart and knees soft, stirring one small pot of rice porridge at her feet with a long wooden paddle in slow lazy circles, eyes half-closed",
+    "a": "the long paddle drawn round the small pot at her feet",
+    "b": "the paddle drawn back the other way round the pot, a drowsy smile"
    }
   },
   "_kit": []
@@ -1267,9 +1267,9 @@
    },
    "work": {
     "trade": "Crafting",
-    "pose": "standing with her feet apart, the gakgung slung on her back, carving one wooden spoon with a small knife",
-    "a": "the knife set at the bowl of the spoon",
-    "b": "the knife drawn through, a shaving curling off the spoon"
+    "pose": "standing with her feet apart, the gakgung slung on her back, weaving one small bamboo basket held on her hip, eyes down",
+    "a": "one bamboo strip woven into the small basket",
+    "b": "the bamboo strip pulled tight round the basket"
    }
   },
   "_kit": [
@@ -1486,11 +1486,11 @@
    "hurt": "knocked back a step, the long matchlock clutched upright against her chest and the forked gun rest in her other hand, a flat wince, the kimono hem and the wrist guards torn, the cuirass whole over the bust",
    "victory": "standing with her sandals together, the long matchlock grounded upright beside her and the forked gun rest under her arm, blowing the smoke off the match cord, eyes half-closed",
    "serious": "kneeling on one knee, the very long matchlock held upright before her in both hands, the forked gun rest leaning against her shoulder, one eye shut, a cold stare to the right",
-   "leisure": "sitting on her heels, the long matchlock leaning upright against her shoulder and the forked gun rest across her knees, folding one small paper crane on her thigh, a tiny hidden smile",
+   "leisure": "sitting on her heels, the long matchlock leaning upright against her shoulder and the forked gun rest across her knees, setting one flower sprig in a tiny vase before her knees, patient",
    "rest": {
-    "pose": "standing with her feet crossed at the ankle, leaning on the forked gun rest planted before her with her chin on her stacked hands, the long matchlock leaning upright against her shoulder",
-    "a": "eyes closed, dozing on her feet",
-    "b": "one eye opened a slit to the right"
+    "pose": "standing with her feet crossed at the ankle, chin on her hands stacked on the forked gun rest, the long matchlock leaning upright against her shoulder, watching one dragonfly",
+    "a": "eyes on the dragonfly settled on the matchlock's muzzle, perfectly still",
+    "b": "the dragonfly lifting off, a tiny smile"
    },
    "work": {
     "trade": "Smithing",
@@ -2250,15 +2250,15 @@
    "serious": "feet planted apart, the bronze mirror held out at arm's length toward the right with a steady beam from it, her free hand lifted palm-out at shoulder height",
    "leisure": "crouched on her heels, the bronze mirror hanging at her sash, one small sparrow perched on her fingertip, feeding it a seed",
    "rest": {
-    "pose": "lying curled on one side with her knees drawn up, the bronze mirror hugged to her chest, asleep",
-    "a": "asleep, a peaceful face",
-    "b": "a small sigh, curling a little tighter round the mirror"
+    "pose": "standing with her boots together, the bronze mirror hanging at her sash, pinning her loose hair back up with one long hairpin, serene",
+    "a": "one hand sliding the long hairpin into her hair",
+    "b": "the hands lowered, a serene smile"
    },
    "work": {
     "trade": "Doctor",
-    "pose": "standing with her feet apart, the bronze mirror hanging at her sash, rolling one long clean bandage up tight between her hands",
-    "a": "the bandage roll turned in her hands, the loose end long",
-    "b": "the bandage wound into a tight roll, the loose end short"
+    "pose": "standing with her feet apart, tilting the bronze mirror to throw a beam of light onto one small pot of water at her feet, boiling it clean",
+    "a": "the bronze mirror tilted, a beam of light on the small pot",
+    "b": "steam rising off the small pot, a serene nod"
    }
   },
   "_kit": [
@@ -2401,7 +2401,7 @@
    "hurt": "knocked back a step, the string of paper cranes wrapped round her as a glowing screen, wincing, the kimono's sleeves and hem torn and the apron-cloth ripped at the edge, the obi tied whole",
    "victory": "standing with her feet together, the string of cranes over her forearm, holding up one new paper crane at chest height in both hands, counting it with a bright tearful smile",
    "serious": "kneeling on one knee, both hands cupped round one paper crane before her chest, the strings of glowing paper cranes circling her in a slow ring, a determined frown",
-   "leisure": "standing with her sandals together, the strings of paper cranes hanging from her obi, playing one wooden kendama, its ball in mid-air above the cup, an earnest frown of focus",
+   "leisure": "kneeling on her heels, the strings of paper cranes hanging from her obi, tying one small paper wish onto a little bamboo sprig held in her other hand, a hopeful smile",
    "rest": {
     "pose": "lying curled on one side with her knees drawn up, the string of paper cranes held in her arms, one half-folded paper crane in her fingers",
     "a": "asleep, the half-folded crane in her fingers",
@@ -2480,9 +2480,9 @@
    "serious": "feet apart and knees bent, the wish-pearl hidden behind her back, her free hand held out flat to the right, the jade serpent rearing at her heel, a narrow calculating look",
    "leisure": "standing with her ankles crossed, the jade serpent coiled sulking round one boot, juggling the glowing wish-pearl and one copper coin in one hand, a sly grin",
    "rest": {
-    "pose": "sitting with her legs folded to one side, the wish-pearl in her lap under both hands, the jade serpent coiled round her boots, dozing",
-    "a": "dozing, both hands on the pearl",
-    "b": "the jade serpent's head creeping toward the pearl, one eye snapping open"
+    "pose": "sitting with her legs stretched out and crossed at the ankle, leaning back on one hand, the wish-pearl held up to her eye, the jade serpent coiled round her boots",
+    "a": "peering through the glowing pearl, a lazy yawn",
+    "b": "the jade serpent's head creeping up toward the pearl, one eye narrowed"
    },
    "work": {
     "trade": "Lore",
@@ -2793,9 +2793,9 @@
    },
    "work": {
     "trade": "Athletics",
-    "pose": "standing barefoot with her feet apart, the round gourd float at her hip, shaking one wide sieve of sand held at her waist",
-    "a": "the sieve tipped left, sand pouring through it",
-    "b": "the sieve tipped right, the last sand falling through it"
+    "pose": "standing barefoot with her feet apart, the round gourd float at her hip, stacking flat black stones onto a knee-high pile at her side",
+    "a": "one flat black stone hugged at her belly beside the knee-high pile",
+    "b": "the stone set on top of the knee-high pile, a proud grin"
    }
   },
   "_kit": [
@@ -2863,9 +2863,9 @@
    "serious": "feet planted wide, the pickaxe planted head-down beside her boot under her left hand, her bare right fist clenched before her harness with the knuckles cracking, the jade sack at her belt, the head lamp's beam thrown right, a hard stare",
    "leisure": "squatting on her heels, the pickaxe laid across her knees and the jade sack at her belt, cracking one walnut in her bare fist, a wry grin",
    "rest": {
-    "pose": "lying curled on her side, her head pillowed on the jade sack, the pickaxe hugged against her chest, the head lamp dimmed",
-    "a": "eyes shut, a slow deep breath",
-    "b": "one eye cracked open, a wry smile"
+    "pose": "sitting on the ground with her legs stretched out and crossed at the ankle, the pickaxe leaning against her shoulder and the jade sack in her lap, coughing grit into her fist",
+    "a": "a hacking cough into her fist",
+    "b": "wiping her mouth on her wrist, a wry grin"
    },
    "work": {
     "trade": "Mining",
@@ -3016,9 +3016,9 @@
    "serious": "leaning forward over her front foot, the mallet pointed to the right like a finger, the fire-arrow bundle braced at her hip, barking a correction",
    "leisure": "standing with her feet apart, the mallet in her belt and the fire-arrow bundle slung on her back, flicking one tiny paper firecracker off her thumb, a little pop of sparks at chest height, a grudging little smile",
    "rest": {
-    "pose": "sitting on the bundled fire-arrows laid on their side, her elbows on her knees, the mallet hanging from one hand, one sweet rice cake in the other",
-    "a": "a big bite from the rice cake",
-    "b": "chewing grumpily, soot on her nose"
+    "pose": "sitting on the bundled fire-arrows laid on their side, her elbows on her knees, the mallet hanging from one hand, rubbing soot off her nose with her wrist",
+    "a": "the wrist rubbing at the soot on her nose, a scowl",
+    "b": "the soot smeared wider across her cheek, a grumpy huff"
    },
    "work": {
     "trade": "Crafting",
@@ -3090,7 +3090,7 @@
    "hurt": "knocked back on one heel, the tailor's shears clutched to her chest, an outraged gasp, the cropped jacket and the stockings torn, the ribbons ripped, the corset dress whole",
    "victory": "standing with her heels together, flicking her hair back with one hand, the closed tailor's shears in the other, the chin high",
    "serious": "standing with her heels together, one hand flat on her corseted waist, the tailor's shears snapping open and shut at her hip in the other, chin lifted, a withering glare to the right",
-   "leisure": "standing with her heels together and her back very straight, the tailor's shears tucked at her waist, sipping from one dainty teacup with her little finger raised, the eyes closed",
+   "leisure": "standing with her weight on one hip, the tailor's shears tucked at her waist, sketching one new gown in a small sketchbook with a pencil, a haughty little smile",
    "rest": {
     "pose": "kneeling upright on both knees, the tailor's shears tucked at her waist, fanning herself with one fabric swatch",
     "a": "fanning herself with the swatch",
@@ -3242,11 +3242,11 @@
    "hurt": "knocked back on one heel, the stack of plates hugged to her chest, the bamboo rods flying, a squeak, the scarves torn and the bells scattered, the trousers ripped at the knee, the top whole",
    "victory": "standing on one foot, two painted plates spinning on bamboo rods in her hands at head height, one slipper flying off her other foot, a beaming grin",
    "serious": "feet planted apart, one painted plate spinning on a bamboo rod held still before her face, her eyes locked on it, the stack of plates at her hip, the lips pressed tight",
-   "leisure": "standing with her feet apart, the stack of plates at her feet, peeling one orange in a single long curl, the orange slipping out of her fingers",
+   "leisure": "kneeling on her heels, the stack of plates beside her knee, threading tiny bells onto a hip scarf, the bells slipping out of her fingers",
    "rest": {
-    "pose": "sitting cross-legged on the ground, the stack of painted plates beside her knee, blowing on one bowl of hot noodles held in both hands",
-    "a": "blowing on the bowl of noodles",
-    "b": "slurping the noodles, a splash on her nose"
+    "pose": "sitting on the ground with her legs stretched out, the stack of painted plates beside her hip, shaking out her tired arms loosely at her sides",
+    "a": "both arms shaken loose at her sides",
+    "b": "a big puff of breath up at her brow, a sunny grin"
    },
    "work": {
     "trade": "Artistry",
@@ -3627,9 +3627,9 @@
    "serious": "crouched low on her heels, the iron kettle held low beside her knee, the small hammer gripped in her other fist, the eyes cold to the right",
    "leisure": "kneeling on one knee, the small hammer at her waist, pouring tea from the iron kettle into one small cup on her palm and watching the stream with a critical eye",
    "rest": {
-    "pose": "kneeling upright on both knees, the small hammer at her waist and the iron kettle at her knee, one small cup of green tea in both hands",
-    "a": "a slow sip of green tea",
-    "b": "the cup lowered, one approving breath out"
+    "pose": "kneeling upright on both knees, the small hammer at her waist, hands on her thighs, eyes closed, listening to the iron kettle at her knee tick as it cools",
+    "a": "eyes closed, perfectly still",
+    "b": "one cool eye opened, a faint nod"
    },
    "work": {
     "trade": "Smithing",

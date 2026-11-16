@@ -783,7 +783,7 @@
    "hurt": "knocked back on one heel, both shashka sabres crossed before her to block, wincing, one coat sleeve torn, the trouser legs ripped and the hat knocked crooked",
    "victory": "standing with her feet apart, both shashka sabres tucked under one arm, tipping her tall lambskin hat with the other hand, a wry smile",
    "serious": "feet planted, both shashka sabres held crossed low before her knees with the edges out, chin down under the tall lambskin hat, eyes narrowed to the right",
-   "leisure": "standing with her feet apart, both shashka sabres crossed through her belt, peeling one apple in a single long curl with a small knife, a wry smile",
+   "leisure": "standing with her feet apart, both shashka sabres crossed through her belt, turning one silver ring from the cord at her belt between her fingers, a wry soft smile",
    "rest": {
     "pose": "a deep squat on her heels with her forearms on her knees, both shashka sabres crossed through her belt, one short clay pipe in her mouth",
     "a": "a puff on the pipe, the eyes half-closed",
@@ -933,7 +933,7 @@
    "hurt": "knocked back a step, both red-wrapped fists up before her face, wincing, the sheepskin vest torn at the hem and the trouser legs ripped, the red breast-band whole",
    "victory": "standing with her feet apart, dusting off her red-wrapped hands against each other, then hooking both thumbs in her sash, a big satisfied grin",
    "serious": "feet planted wide, up on the balls of her felt boots, both red-wrapped fists held low at her ribs, the grin gone, a hard level stare to the right",
-   "leisure": "standing with her weight on one hip, raising one foaming wooden mug of kvass in a toast toward the viewer, a wink",
+   "leisure": "standing with her weight on one hip, one red-wrapped hand on her hip, tossing one wooden spoon up end over end and catching it, a teasing grin",
    "rest": {
     "pose": "sitting on the ground with one leg stretched out and the other knee up, one red-wrapped forearm on the knee, fanning her face with her other hand",
     "a": "fanning her face, eyes shut",
@@ -1015,9 +1015,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "kneeling on one knee, the morningstar hooked at her belt, scraping one small hide laid over her raised knee with a curved scraper",
-    "a": "the curved scraper set at the top of the hide on her knee",
-    "b": "the curved scraper drawn down to the bottom of the hide on her knee"
+    "pose": "standing with her feet apart over one small barrel, the morningstar hooked at her belt, packing salted fish into it in layers",
+    "a": "one fish laid into the small barrel",
+    "b": "a handful of salt scattered over the fish in the barrel"
    }
   },
   "transform": "a tall lean grey-and-silver werewolf: long muscular legs, a deep chest with a pale ruff, long black claws, yellow-gold eyes, her braid still in the mane",
@@ -1241,9 +1241,9 @@
    },
    "work": {
     "trade": "Crafting",
-    "pose": "sitting on her heels, the crossbow leaning upright against her shoulder, carving one wooden spoon held in her left hand with a small knife",
-    "a": "the small knife set in the bowl of the wooden spoon",
-    "b": "the small knife drawn out, a curl of wood peeling off the spoon"
+    "pose": "sitting on her heels, the crossbow leaning upright against her shoulder, splitting thin shingles off one short birch log at her knees with a froe and mallet",
+    "a": "the froe set on the end of the short birch log, the mallet lifted to chest height",
+    "b": "the mallet struck, one thin shingle split off the log"
    }
   },
   "_kit": [
@@ -1458,7 +1458,7 @@
    "hurt": "knocked back on one heel, the fishing rod hugged to her chest, eyes teary, the knitted cap knocked crooked, the dress hem torn below mid-thigh and the stockings laddered",
    "victory": "standing with her feet together, the fishing rod upright beside her, chatting happily to the barbed lure held up at her face",
    "serious": "feet planted apart, the fishing rod bent in both hands, reeling in hard with the line drawn taut and short to the right, a rare frown",
-   "leisure": "standing with her feet together, the fishing rod leaning upright against her shoulder, knitting one red mitten on two needles at chest height",
+   "leisure": "sitting on her heels, the fishing rod leaning upright against her shoulder, holding one small silver fish up to her face by its tail and chatting to it, cheeks pink",
    "rest": {
     "pose": "standing with her feet together, the fishing rod leaning upright against her shoulder, dozing on her feet and swaying a little",
     "a": "eyes closed, the head drooping",
@@ -1533,11 +1533,11 @@
    "hurt": "knocked back on one heeled boot, the firebird feather flung up by her head with its flames guttering, her other hand pressed to her cheek, indignant, the embroidered sleeves torn and the skirt hem ripped, the bodice whole",
    "victory": "standing with her heels together, the firebird feather at her side, holding out the back of her other hand at chest height as if for a kiss, chin up",
    "serious": "feet apart, the firebird feather pointed straight to the right with flames licking along its edge, her other hand pressed to her kokoshnik, a cold glare",
-   "leisure": "standing with her weight on one hip, the firebird feather tucked into her kokoshnik, opening one painted matryoshka doll in both hands at chest height, a pleased little smile",
+   "leisure": "standing with her weight on one hip, the firebird feather tucked into her kokoshnik, nibbling one sugared honey biscuit with her little finger raised, a pleased lavish smile",
    "rest": {
-    "pose": "standing with her weight on one hip, the firebird feather in one hand, one glass of tea in a silver holder held in the other",
-    "a": "a dainty sip from the glass",
-    "b": "the glass lowered, a satisfied little sigh, the eyes closed"
+    "pose": "standing on one red heeled boot with the other foot lifted behind her, rubbing its ankle with one hand, the firebird feather in her other hand, pouting",
+    "a": "one hand rubbing her lifted ankle, a pout",
+    "b": "the foot set down, a haughty sniff"
    },
    "work": {
     "trade": "Tailoring",
@@ -1842,9 +1842,9 @@
    },
    "work": {
     "trade": "Lore",
-    "pose": "standing with her feet together, the four small lights circling her, tying a label tag onto one small carved stone relic held in her palm",
-    "a": "the tag's string looped round the small stone relic",
-    "b": "the string knotted, the tag hanging from the small stone relic"
+    "pose": "standing with her feet together, the four small lights circling to warm it, pouring hot mead from a small jug into one horn cup for the tavern",
+    "a": "the small jug tipped over the horn cup",
+    "b": "the horn cup filled and held out on her palm, a remote smile"
    }
   },
   "_kit": [
@@ -2370,9 +2370,9 @@
    },
    "work": {
     "trade": "Smithing",
-    "pose": "standing with her feet apart over a small anvil at knee height, the sabre at her sword belt, beating one red-hot cavalry horseshoe held in tongs with a hammer",
-    "a": "the hammer drawn up to chest height, the red-hot horseshoe in the tongs on the small anvil",
-    "b": "the hammer struck down on the horseshoe on the small anvil, sparks flying"
+    "pose": "standing with her feet apart, the sabre at her sword belt, grinding one company lance head on a small hand-cranked grindstone, declaiming to it",
+    "a": "the lance head pressed to the small grindstone, sparks flying",
+    "b": "the grindstone's crank turned, a grandiose grin"
    }
   },
   "_kit": [
@@ -2738,9 +2738,9 @@
    "serious": "feet apart and chin set, the pickaxe held upright at her right side, her left hand clamped over the malachite in her belt pouch, the lamp on her cap flaring, eyes narrowed to the right",
    "leisure": "kneeling on one knee, the pickaxe leaning against her shoulder and the malachite in her belt pouch, laying one small posy of wildflowers on the ground before her as an offering to the Mistress of the Mountain, a hopeful shy smile",
    "rest": {
-    "pose": "sitting with her legs folded to one side, the pickaxe laid across her knees and the malachite in her belt pouch, peeling one boiled egg",
-    "a": "peeling the egg, eyes on it",
-    "b": "a big bite of the egg, cheeks full"
+    "pose": "sitting on the ground with one knee up and her forearm on it, the pickaxe leaning against her shoulder, the malachite in her belt pouch, rubbing her stiff neck",
+    "a": "rubbing her stiff neck, a wince",
+    "b": "the head rolled, a cheerful puff of breath"
    },
    "work": {
     "trade": "Mining",
@@ -2814,9 +2814,9 @@
    "serious": "feet planted wide, the filleting knife held forward low at her hip, the smoked salmon hanging behind her from her other hand, a stern motherly frown",
    "leisure": "standing with her weight on one hip, the smoked salmon hanging from her belt by its cord and the knife in her belt, re-plaiting one long braid that hangs down her front with her fingers, humming",
    "rest": {
-    "pose": "standing with her feet apart and both hands pressed to the small of her back, the smoked salmon hanging from her belt and the knife in her belt, stretching",
-    "a": "stretching back, eyes shut",
-    "b": "a long contented sigh, smiling"
+    "pose": "sitting with her legs stretched out and crossed at the ankle, the smoked salmon across her lap and the knife in her belt, her hands folded on her belly, humming, eyes closed",
+    "a": "humming, eyes closed",
+    "b": "a big warm yawn"
    },
    "work": {
     "trade": "Cooking",
@@ -2964,7 +2964,7 @@
    "hurt": "knocked back on one heel, the embroidery hoop clutched to her chest, the coat-robe hem torn and the tassels ripped, the trousers torn at the calf, the bra top whole",
    "victory": "standing with her feet together, the embroidery hoop raised to hide the lower half of her face, the shears in her other hand, the faintest crinkle of a smile showing at her eyes over its rim",
    "serious": "feet apart, the embroidery hoop held up beside her face, the shears hooked on that thumb, her other hand drawing the silver needle out in one slow stitch, eyes cold to the right",
-   "leisure": "standing with her weight on one hip, the embroidery hoop tucked under her arm, counting caravan silver coins one by one into a small silk pouch, expression blank",
+   "leisure": "standing on the toes of one silver slipper, the embroidery hoop tucked under her arm, turning slowly so the bell-hung tassels of her coat chime, the faintest smile",
    "rest": {
     "pose": "sitting with her knees drawn up and her arms wrapped round them, the embroidery hoop resting on her knees",
     "a": "her chin on her knees, eyes closed",
@@ -3189,11 +3189,11 @@
    "hurt": "knocked back on one heel, the brass scale swinging wildly from her girdle, one hand pressed to her chest in outrage, wincing, the kaftan sleeves torn and its hem ripped, the amber bodice whole",
    "victory": "standing with her feet crossed, the brass scale at her girdle, a regal little wave of one ringed hand at shoulder height like a queen to her crowd, a smug smile",
    "serious": "feet apart, one lump of amber held up to her eye like a monocle, peering through it coldly to the right, the brass scale hanging from her girdle",
-   "leisure": "standing with one hip out, the brass scale at her girdle, admiring herself in one small hand mirror as she straightens a gold armlet, a smug smile",
+   "leisure": "standing with one hip out, the brass scale at her girdle, holding one piece of raw amber up to the light to see the tiny fly inside, a smug smile",
    "rest": {
-    "pose": "standing with her weight on one hip, the brass scale at her girdle, sipping one small glass of mint tea",
-    "a": "a slow sip, the eyes half-lidded",
-    "b": "the glass lowered, a lazy smug yawn"
+    "pose": "sitting with her legs crossed at the ankle, leaning back on one hand, the brass scale at her girdle, examining her own fingernails, bored and smug",
+    "a": "eyes on her fingernails, bored",
+    "b": "a smug little yawn behind her fingers"
    },
    "work": {
     "trade": "Negotiation",
@@ -3642,7 +3642,7 @@
    "hurt": "yanked sideways onto one foot, the lasso's loop snagged round her own arm, the reindeer bell jangling in her other hand, wincing, the tunic's hem band torn, one sleeve ripped and the fur leggings torn at the knee",
    "victory": "standing with her feet apart, coiling the lasso neatly over her forearm, the reindeer bell at her hip, a brisk satisfied nod",
    "serious": "feet apart, the lasso's loop held open before her in both hands, a firm big-sister frown to the right",
-   "leisure": "standing with her weight on one leg, the lasso coiled on her hip, carving one small reindeer figure from a piece of antler",
+   "leisure": "standing with her weight on one leg, the lasso coiled on her hip, stitching a red-and-yellow band onto one tiny pair of reindeer-hide baby boots, a warm smile",
    "rest": {
     "pose": "sitting on her heels, the lasso coiled on her hip, the reindeer bell in her lap, sipping from one steaming birch-bark cup",
     "a": "a slow sip from the birch-bark cup",
