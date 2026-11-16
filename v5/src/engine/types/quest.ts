@@ -37,7 +37,7 @@ export interface Quest {
   foeNames: string[];      // 2–3 foe names (AI or fallback, D-0310)
   bossName: string;
   targeted: boolean;       // carries the War Room's wanted drop (D-0305)
-  stands?: number;         // D-0804: a nightmare quest: the last week it stands on the board (dealt once, kept until won or this week ends)
+  stands?: number;         // D-0804: a nightmare quest: the last week it stands on the board (dealt once, kept until a squad is sent on it or this week ends, D-0828)
   eased?: number;          // D-0750: threat levels taken off the world level for this board (no quest sent for that many weeks; never below Lv 1)
   deal?: QuestDeal;        // what the engine dealt for the quest card call (D-0310); the engine's own picks stand without the AI
   // D-0406: the week's event stamped on the card when the board is made (Quest Danger / Boon); absent = no change

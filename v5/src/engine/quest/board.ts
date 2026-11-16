@@ -338,34 +338,13 @@ function wantedDrop(s: GameState, board: Quest[]): { quest: Quest; drop: Drop } 
 }
 
 /**
- * D-0804: what a failed attempt on a standing nightmare brought home leaves its card: every node the squad got past gives up its
- * drop (that Unknown or bundle went home), a fight its gold and a passed check its gain, and the budget shrinks by as much. So
- * a second try never pays one reward twice (nor hands the same Unknown home again).
- */
-function takeHome(q: Quest, run: Run): void {
-  let gone = 0;
-  const passed = new Set((run.checks ?? []).filter(c => c.pass).map(c => c.node));
-  q.nodes.slice(0, Math.max(0, run.at - 1)).forEach((n, i) => {
-    gone += n.drop?.value ?? 0;
-    n.drop = null;
-    if (n.kind === 'fight') { gone += n.gold; n.gold = 0; } else if (passed.has(i) && n.pass.kind === 'grow') { gone += n.pass.amount; n.pass = { ...n.pass, amount: 0 }; }
-  });
-  q.budget = Math.max(0, q.budget - gone);
-}
-
-/**
- * D-0804: last week's nightmare, if it still stands this week: not won (`last`, the run that just ended: a win clears it; a failed
- * attempt leaves it, less what it brought home) and within its P.quest.nightmareWeeks. It stands even if the upgrade went dark,
+ * D-0804, D-0828: last week's nightmare, if it still stands this week: not sent (`last`, the run that just ended: a squad sent on it,
+ * won or lost, clears it, so a nightmare is one try) and within its P.quest.nightmareWeeks. It stands even if the upgrade went dark,
  * until its clock ends; a new one needs the upgrade running.
  */
 function standingNightmare(s: GameState, last: Run | null): Quest | null {
   const q = s.quest.board.find(x => x.difficulty === 'nightmare');
-  if (!q || (q.stands ?? 0) < s.week) return null;
-  if (last?.quest.id === q.id) {
-    if (last.result === 'win') return null;
-    takeHome(q, last);
-  }
-  return q;
+  return !q || (q.stands ?? 0) < s.week || last?.quest.id === q.id ? null : q;
 }
 
 /**
@@ -405,7 +384,7 @@ export function lockedPlaces(s: GameState): LockedPlace[] {
     : { difficulty: 'hard', title: 'Hard quest', line: "Opens with the War Room's Hard Quests upgrade", next: false });
   if (!on('nightmare')) out.push(nightmareOpen(s)
     ? { difficulty: 'nightmare', title: 'Nightmare quest', line: "Nightmare Quests bought: a nightmare quest comes with next week's board", next: true }
-    : { difficulty: 'nightmare', title: 'Nightmare quest', line: `Opens with the War Room's Nightmare Quests upgrade (War Room tier 3). It stays ${P.quest.nightmareWeeks} weeks`, next: false });
+    : { difficulty: 'nightmare', title: 'Nightmare quest', line: `Opens with the War Room's Nightmare Quests upgrade (War Room tier 3). It stays up to ${P.quest.nightmareWeeks} weeks and is replaced once a squad is sent`, next: false });
   return out;
 }
 
