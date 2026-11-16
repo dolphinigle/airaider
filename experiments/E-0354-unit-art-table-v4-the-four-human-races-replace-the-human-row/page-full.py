@@ -15,6 +15,8 @@ if os.path.exists(pf):
     for i, r in p.get('must_redo', {}).items(): prop[i] = ('must', r)
     for i, r in p.get('frame_optional', {}).items(): prop.setdefault(i, ('opt', r))
 def img(fid):
+    dst = os.path.join(out, 'img', fid + '.webp')
+    if os.path.exists(dst) and not os.environ.get('REBUILD'): return 'img/' + fid + '.webp'  # REBUILD=1 to re-encode
     S, Sh = (os.path.join(here, 'raw', run, fid + x) for x in ('-splash.png', '-sheet.png'))
     parts = [Image.open(S).convert('RGB').resize((H, H), Image.LANCZOS)] if os.path.exists(S) else []
     if os.path.exists(Sh): parts.append(Image.open(Sh).convert('RGB').resize((H * 1280 // 1024, H), Image.LANCZOS))
@@ -35,7 +37,8 @@ for i in ids:
     if mark: chips += f'<span class="chip {"must" if mark[0] == "must" else "opt"}">{"must redo" if mark[0] == "must" else "frame (optional)"}</span>'
     cls = 'merc' + (' must' if mark and mark[0] == 'must' else ' opt' if mark else '')
     pic = f'<a href="{src}" target="_blank" rel="noopener"><img src="{src}" alt="{e(sp["name"])}: splash and sprite sheet" loading="lazy" width="{H + 6 + H * 1280 // 1024}" height="{H}"></a>' if src else '<div class="miss">not drawn</div>'
-    why = f'<p class="why">{e(mark[1]["reason"] if isinstance(mark[1], dict) else str(mark[1]))}</p>' if mark else ''
+    why = f'<p class="why">{e(mark[1]["reason"])}</p>' if mark else ''
+    if mark and mark[1].get('spec_change_first'): why += f'<p class="why"><b>Change the spec first:</b> {e(mark[1]["spec_change_first"])}</p>'
     key = 'nonhuman' if race not in ('northerner', 'westerner', 'easterner', 'southerner') else t
     groups.setdefault(key, []).append((mark[0] if mark else '', f'<article class="{cls}" id="{e(fid)}"><header><h3>{e(sp["name"])}</h3><p class="meta">{e(SHOWN.get(race, race))} · {e(g)} · {e(sp["skill"])} · {sp["height_cm"]} cm</p><p class="chips">{chips}</p>{why}</header>{pic}</article>'))
 TITLES = {'nonhuman': 'Non-human bulge redraws (48)'}

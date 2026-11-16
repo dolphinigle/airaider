@@ -1,5 +1,5 @@
 # E-0354: merge the per-slice image checks (checks/*-splash.json, checks/*-sheet-[ab].json) into checks/reroll-proposal.json.
-# python3 reroll-proposal.py [designer-picks.json]
+# python3 reroll-proposal.py [checks/extra-redo.json]   (extra: {id: {stage, kind, reason}} for designer picks and sheets blocked by moderation; _spec_first: {id: the spec line to change before the re-roll})
 # must_redo: SFW, childlike, broken (missing image, anatomy, second figure, lettering, ...), wrong race or skin, bulge (missing or outline), designer picks.
 # frame_optional: frame defects and look drift (the designer's pick). Cost on the Batch API: a splash redo redraws the splash and its sheet.
 import glob, json, os, sys
@@ -10,14 +10,15 @@ ver = {}  # id -> {'splash': entry, 'sheet': entry}
 for f in sorted(glob.glob(os.path.join(C, '*-splash.json')) + glob.glob(os.path.join(C, '*-sheet-[ab].json'))):
     kind = 'splash' if f.endswith('-splash.json') else 'sheet'
     for i, v in json.load(open(f)).items(): ver.setdefault(i, {})[kind] = v
-picks = json.load(open(sys.argv[1])) if len(sys.argv) > 1 else {}
+extra = json.load(open(sys.argv[1])) if len(sys.argv) > 1 else {}
+picks = {k: v for k, v in extra.items() if not k.startswith('_')}
 must, opt = {}, {}
 for i in sorted(set(ver) | set(picks)):
     probs = []
     for kind in ('splash', 'sheet'):
         v = ver.get(i, {}).get(kind)
         if v and v.get('verdict') in ('redo', 'optional'): probs.append((kind, v.get('kind', ''), v['verdict'], v.get('reason', '')))
-    if i in picks: probs.insert(0, (picks[i]['stage'], 'designer', 'redo', picks[i]['reason']))
+    if i in picks: probs.insert(0, (picks[i]['stage'], picks[i].get('kind', 'designer'), 'redo', picks[i]['reason']))
     if not probs: continue
     hard = [p for p in probs if p[2] == 'redo' and (p[1] in MUST)]
     stage = 'splash' if any(p[0] == 'splash' for p in (hard or probs)) else 'sheet'
@@ -30,6 +31,8 @@ out = {'note': 'E-0354 run full: proposed re-rolls from the image checks (checks
        'checked': {'splash': sum(1 for v in ver.values() if 'splash' in v), 'sheet': sum(1 for v in ver.values() if 'sheet' in v)},
        'totals': {'must_redo': len(must), 'must_redo_splash': sum(1 for r in must.values() if r['stage'] == 'splash'), 'must_redo_cost': tot(must),
                   'frame_optional': len(opt), 'frame_optional_cost': tot(opt), 'must_by_kind': count(must), 'optional_by_kind': count(opt)},
-       'must_redo': must, 'frame_optional': opt}
+       'spec_change_first': extra.get('_spec_first', {}), 'must_redo': must, 'frame_optional': opt}
+for i, r in must.items():
+    if i in out['spec_change_first']: r['spec_change_first'] = out['spec_change_first'][i]
 json.dump(out, open(os.path.join(C, 'reroll-proposal.json'), 'w'), indent=1, ensure_ascii=False)
 print(json.dumps(out['checked']), json.dumps(out['totals'], indent=1))

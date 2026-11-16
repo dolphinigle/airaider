@@ -1,0 +1,34 @@
+{
+ "easterner-man/artistry": {
+  "kind": "designer",
+  "stage": "splash",
+  "reason": "designer pick (2026-11-16, \"red face doesnt look human at all\"): full red face paint reads as non-human; redesign the face to a human face with opera stage makeup kept to accents (red-and-black around the eyes and brows), the skin fair and visible. Spec change needed before the re-roll."
+ },
+ "easterner-man/blood-magic": {
+  "kind": "broken",
+  "stage": "sheet",
+  "reason": "sheet missing: the sheet edit was blocked by moderation three times (input stage, then output stage twice; self-harm and violence): the cut palm, lancet and blood lines in the sheet poses need rewording (e.g. blood drawn from a vial or a glowing rune, no cutting) before a re-roll; the splash drew fine."
+ },
+ "southerner-man/blood-magic": {
+  "kind": "broken",
+  "stage": "sheet",
+  "reason": "sheet missing: the sheet edit was blocked by moderation three times (input stage, then output stage twice; self-harm and violence): the cut palm, lancet and blood lines in the sheet poses need rewording (e.g. blood drawn from a vial or a glowing rune, no cutting) before a re-roll; the splash drew fine."
+ },
+ "_spec_first": {
+  "easterner-man/artistry": "designer: redesign the face (human face, opera makeup as accents around eyes and brows, fair skin visible)",
+  "easterner-man/blood-magic": "sheet blocked by moderation (self-harm, violence): reword the cut-palm, lancet and blood lines",
+  "southerner-man/blood-magic": "sheet blocked by moderation (self-harm, violence): reword the cut-palm and blood lines",
+  "southerner-woman/lore": "the spec asks for a sleeve tag reading \"mine\": drop the text",
+  "westerner-man/alchemy": "the spec asks for a hand-lettered cure label: ask for a blank label",
+  "easterner-woman/lore": "the spec asks for a scroll of the Korean alphabet and glowing letters: ask for abstract strokes",
+  "easterner-man/frost-magic": "the spec asks for a large frosted character (splash and victory): ask for a frost sigil",
+  "easterner-man/faith": "the spec asks for the names glowing on the tablets: ask for blank gold-lit tablets",
+  "northerner-man/intimidation": "the work B line asks for a big number on the slate: ask for tally strokes",
+  "westerner-man/cooking": "the victory line asks for a slate chalked with a big 6: ask for tally strokes",
+  "southerner-woman/dual-wield": "the work lines ask for numbers on the slates: ask for tally strokes",
+  "orc-man/unorthodox-melee": "the spec asks for a galley number branded on the shoulder (\"73\" drawn): ask for a plain brand mark",
+  "easterner-woman/survival": "reads as a boy (androgynous face, \"modest bust\"): strengthen the adult woman cues in face and body",
+  "easterner-woman/unorthodox-spirit": "the face words (big round eyes, upturned nose, sweet) drew a teenage face: give adult face cues",
+  "northerner-woman/crossbow": "the face words stack youth cues (soft round face, small upturned nose, large eyes, rosy cheeks, shy): give adult face cues"
+ }
+}

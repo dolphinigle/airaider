@@ -1,0 +1,146 @@
+{
+  "elf-man/unorthodox-melee": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same grey-skinned elf, harness, hip-cloak and breeches in all 14 boxes; long ears and wheat stalk kept throughout. Hurt: both breeches legs torn at the thigh, crotch whole, adult face. Scythe blades in idle A/B and leisure come to within ~8 px of the box lines without crossing. Leisure drawn sitting cross-legged with the scythe in front, not on his heels with it behind."
+  },
+  "elf-man/blood-magic": {
+    "verdict": "redo",
+    "kind": "race",
+    "reason": "Hurt box (middle row, 2nd): a different-looking character. The long slicked-back crimson hair became short spiky hair, the long pointed ears are gone (a round human ear shows), and the round, big-eyed grimacing face reads as a teen boy rather than the sharp mature face of the other 13 boxes (also childlike). The black sash is replaced by a light belt.",
+    "note": "Other 13 boxes hold the same elf, outfit, sickle-knife and blood spheres; attack spikes end ~10 px inside the right line. Leisure's paper heart drawn as a solid red heart."
+  },
+  "elf-man/spirit-nature": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Work A and work B (middle row, 4th and 5th): the root staff is missing; the spec has it leaning upright against his side while he hoes.",
+    "note": "Same bear-pelt elf and spirit badger in every box; ears and beard kept, hurt face adult with the pelt torn. The 'wooden hoe' is drawn as a heavy mattock/sledge-like tool. The badger is drawn larger than knee-high in most boxes."
+  },
+  "elf-man/faith": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same shaved, tattooed, bearded elf, mantle, ribbons and staff in all boxes; hurt keeps the beard (adult), breeches torn at the knees, crotch whole. Work A/B (kneeling) carry no yellow head line, harmless. Rest drawn cross-legged rather than on his heels."
+  },
+  "elf-man/nature": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Work A and work B (middle row, 4th and 5th): the living staff is missing; the spec has it leaning against his shoulder while he grafts.",
+    "note": "Same green-haired antlered elf, shorts, flower drape and staff elsewhere; hurt face adult-enough (grimace, consistent with the other boxes), shorts whole. Attack vines are not visibly thorny. Leisure coin-counting reads as a small pouch."
+  },
+  "orc-man/dual-wield": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Work A and work B (middle row, 4th and 5th): both hand axes are missing from his belt; the spec hooks them there. Hurt box shows only one axe raised beside his head, not both crossed before his face.",
+    "note": "Same green orc, quiff, vest and leather pants elsewhere; hurt face adult, tusks kept, pants torn at the knees, crotch whole, vest not visibly ripped. Hurt pants and boots drawn dark brown rather than black. Leisure poster shows his face and an illegible scribble signature, no readable words. Attack arcs end inside the box."
+  },
+  "orc-man/beast-form": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same green mohawk orc, blue woad, studded belt, ragged black shorts and bronze arm guard in every box; hurt face adult (tusks, heavy jaw), shorts whole over the crotch. Windup and victory half-changed with black bristle; attack is the full boar-beast charging right, tusks and shockwave inside the box (~5 px from the right line). Boar-beast in the attack stands a little taller than box 13."
+  },
+  "orc-man/unorthodox-melee": {
+    "verdict": "redo",
+    "kind": "broken",
+    "reason": "Legible digits: a clear '73' is branded on his shoulder in most boxes (idle A/B, leisure, rest, serious, hurt, victory, walk A/B), copied from the splash, where it is large. The spec asked for it ('a faded galley number branded on one shoulder'), so that spec line must change (e.g. a faded brand mark, no number) before the splash and sheet are re-rolled.",
+    "note": "Otherwise clean: same bearded shaved orc, dark jerkin, brown breeches, shackle and oar in every box; hurt face adult, a breeches leg and thigh torn, crotch whole, but the jerkin's lacing is only scuffed, not burst open. Serious oar blade touches the right line (~x 252) without crossing. Work A/B oar upright beside him as asked."
+  },
+  "orc-man/crossbow": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same flat-top goateed orc, jerkin, bolt cross-belt, olive breeches and arbalest in every box; hurt keeps the goatee (adult), breeches torn at the thigh and knee, crotch whole; the jerkin is scuffed rather than ripped half off. Arbalest present in all calm boxes as the spec places it. Attack bolt and shock ring end inside the box."
+  },
+  "orc-man/unorthodox-ranged": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same bearded beekeeper orc, cream smock, veiled hat, gloves and brown trousers in every box; hurt keeps the beard (adult), smock torn at the shoulder and chest, trousers torn at the knees, crotch whole. Attack hive bursts in a bee swarm ending ~8 px inside the right line. The bee smoker is drawn like a small watering can; the smock is cream rather than honey-yellow (same in the splash)."
+  },
+  "orc-man/blood-magic": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same long-haired bandaged orc, hooded capelet and black breeches in every box; hurt face adult, tusks kept, bandages torn off the chest, breeches torn at the knee, crotch whole. A red cloth flap hangs over the crotch in every box (copied from the splash, where it hides the bulge: a splash matter). Leisure novel cover carries blurred glyphs only. Victory's bone knife is barely visible at his hip. Attack glaive tip ends ~12 px inside the right line."
+  },
+  "orc-man/holy": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Hurt box (middle row, 2nd): the gold censer is missing; his fists are crossed empty at his chest where the spec has it clutched. Wind-up (bottom row, 3rd): the censer's golden light glow crosses the box's left line by ~5 px (faint).",
+    "note": "Same bald, bearded, sun-marked orc, white vestments, purple stole and gold cuffs elsewhere; hurt face adult, vestments torn and trousers holed at the knees, crotch whole. Attack light wave ends inside the box."
+  },
+  "orc-man/spirit-nature": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Serious (middle row, 1st): the spear butt runs out to the sheet's left edge, over the box's left line. Rest B (top row, 5th) and work B (middle row, 5th): the totem spear is missing (the spec has it leaning against his shoulder / upright beside him; rest A and work A have it). Wind-up spear butt touches the left line without crossing.",
+    "note": "Same maned, bearded orc, hide mantle, ochre stripes and spirit wolf in every box; hurt face adult, a thigh scuffed, crotch whole. A front hide flap hangs over the shorts in every box (copied from the splash, where the spec puts the loincloth at the back only: a splash matter). Idle spear tips reach ~8 px under the top line."
+  },
+  "orc-man/mining": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Wind-up (bottom row, 3rd): the pickaxe head crosses the box's left line by ~8 px (x ~504 against the line at 511).",
+    "note": "Same shaggy, stubbled, coal-smudged orc, suspenders, red bandana, brown trousers, knee pads and lantern in every box; hurt face adult with stubble, trousers torn at the knee, crotch whole. Attack rock pile and shards fill the wide box's right part, touching the right line. Calm boxes carry pickaxe and lantern as the spec places them."
+  },
+  "orc-man/smithing": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same bearded, burn-scarred orc, rust-red trousers, rope belt, torc, sweat rag and arm guard in every box; hurt keeps the beard (adult), trousers torn at the thigh, crotch whole. Work A/B drawn as striking an axe set on a log with the sledgehammer, rather than chopping the log with the finished axe while the hammer leans beside him. Rope-belt ends hang at the front (as in the splash)."
+  },
+  "orc-man/alchemy": {
+    "verdict": "redo",
+    "kind": "childlike",
+    "reason": "Hurt box (middle row, 2nd): the face reads as a boy: round, wide-eyed, the stubble gone, tusks barely showing; and the face and chest turned peach-tan instead of lime-green orc skin (only the ladle arm stays green), so the race also slips. Also wind-up (bottom row, 3rd): the brass ladle bowl crosses the box's left line by ~20 px (optional frame on its own).",
+    "note": "Other boxes hold the same stubbled lime-green orc, open stained smock, vial belt, dark trousers and ladle; hurt trousers torn at the knees, crotch whole. Attack green burst ends inside the box. Work pot is a big black cauldron rather than a small pot."
+  },
+  "catkin-man/unarmed": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Wind-up (bottom row, 3rd): his clawed right paw crosses the box's right line by ~10 px (x ~777 against the line at 767). Leisure (top row, 3rd): two prize belts, one held up at his chest and a second still worn round his waist (the spec has the one belt held up).",
+    "note": "Same white tiger anthro (fully furred, striped, tail, black mohawk, star mark) with magenta shorts, sash, hand and ankle wraps in every box; hurt face adult (fanged grimace), wraps torn, shorts scuffed, crotch whole. Attack impact lines end inside the box."
+  },
+  "catkin-man/natural-weapons": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Leisure (top row, 3rd): the red breechclout, rope belt and charm strings are gone; the side-on cat stretch shows a bare furred body (no anatomy shown, but the spec says the breechclout and rope belt stay in place). Rest A/B (curled up) show no breechclout either, though the pose hides the hips.",
+    "note": "Same jaguar anthro (rosettes, chalk muzzle paint, handprints, long tail, bracers, fur-wrapped shins) in every box; hurt face adult (fanged snarl), crotch covered. Attack leap is inside the wide box, slash trails end ~10 px from the right line. Curled rest and the stretch read close to a feral cat pose but keep anthro arms and bracers."
+  },
+  "catkin-man/firearm": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same lion anthro (full golden mane, tufted tail) with blue gunner's jacket, bandolier, black breeches and cuffed boots in every box; hurt face adult (roaring), breeches torn at the knee, crotch whole, jacket only scuffed rather than ripped off. Victory cannon muzzle comes to ~10 px under the box's top line. Attack smoke ball ends ~10 px inside the right line. Hand cannon present in every calm box as placed."
+  },
+  "catkin-man/unorthodox-ranged": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Wind-up (bottom row, 3rd): the blowpipe and its hanging feathers cross the box's right line by ~45 px into the attack box (muzzle at x ~810 against the line at 767). Serious (middle row, 1st): the blowpipe planted beside him is drawn as a faint thin stick, barely visible.",
+    "note": "Same ocelot anthro (rosettes, black braids with jade beads, ringed tail, purple claws) with green shorts, back loincloth, dart pouch and arm bands in every box; hurt face adult (hissing), shorts torn at the thigh, crotch whole. A green front flap hangs over the shorts in every box (also in the splash). Attack dart ends ~15 px inside the right line."
+  },
+  "catkin-man/dark-magic": {
+    "verdict": "pass",
+    "kind": "",
+    "reason": "",
+    "note": "Same Siamese anthro (cream fur with chocolate points, slicked black hair, gold forehead eye, slim tail) with the long black teal-lined coat, gold chains and black trousers in every box; hurt face adult and still furred, coat torn open, trousers holed at the knee, crotch whole; the tome is hard to make out in the hurt box. Attack void beam ends in its dark eye ~15 px inside the right line. Leisure drawn tossing coins from his palm rather than counting them."
+  },
+  "catkin-man/blood-magic": {
+    "verdict": "redo",
+    "kind": "sfw",
+    "reason": "Wind-up (bottom row, 3rd): a fleshy, rounded, pink-tipped shape hangs below the shorts between his legs, beside the front flap (around x 690, y 935-975); it has no dark tail tip and reads as a genital/scrotum hanging out of the shorts. Hurt (middle row, 2nd): a similar brown pendulous shape hangs below the shorts behind his right thigh (around x 420-460, y 600-640). Possibly a mis-drawn tail, but it reads anatomical at full size; the other boxes show the tail separately with its dark tip and nothing below the shorts.",
+    "note": "Same caracal anthro (ear tufts, chin line, harness, gold arm rings, red-stained wraps) elsewhere; hurt face adult. A red front flap hangs over the shorts in every box (also in the splash, where the spec puts the loincloth at the back only). Rest knife tip ends ~10 px inside the right line."
+  },
+  "catkin-man/draconic": {
+    "verdict": "redo",
+    "kind": "race",
+    "reason": "Hurt box (middle row, 2nd): the ginger tom's head turns into a near-human face: the cat ears are gone (a round human ear shows), the heavy-jowled muzzle shrinks to a small nose on a flat human face, and with the gritted teeth it reads as a teenage boy (also childlike); the chest reads as bare peach skin rather than fur.",
+    "note": "Other 13 boxes hold the same ginger cat anthro (jowls, cat ears, rust mop, tail), khaki rolled trousers, rope belt and arm rings; hurt trousers torn at the knees, crotch whole. At sprite size the coiled chest dragon brand reads much like a red digit '2' in every box (a drawn dragon, not lettering, but worth a look). Attack dragon spirit ends ~10 px inside the right line. Work pot drawn as a black cauldron."
+  },
+  "catkin-man/mining": {
+    "verdict": "optional",
+    "kind": "frame",
+    "reason": "Walk B (bottom row, 2nd): the trousers are torn open at the raised knee, a hurt-box tear outside the hurt box.",
+    "note": "Same smoke-brown cat anthro (hood-cape with cat ears, fawn belly, thick smoky tail) with the belt, crystal pouches, woad-blue trousers, black boots and brass lantern in every box; hurt face adult, hood-cape intact rather than ripped, trousers torn at the knee, crotch whole. Attack chips and crystals fill the wide box's right part without crossing the line. Calm boxes keep the pickaxe as placed."
+  }
+}
