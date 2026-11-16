@@ -133,8 +133,8 @@ export const HABITS = {
   captiveReplace: 1,      // a met captive replaces the weakest captive no buyer wants when the pens are full and it scores this much higher
   wardWant: 75,           // D-0857: the Captives' Yard's Interrogation Room (the Warden's pair) is bought at this score once the pens hold captives
   wardenSlot: 96,         // D-0857: the Warden place ranks here while a captive would convert within wardWeeks (below the Mess Hall's Server and the rations); locked, it is kept
-  wardWeeks: 4,           // D-0857: a captive is seated only when its forecast is this many weeks or fewer ...
-  wardWeeksMany: 8,       //   ... in a thrall company ('many'), whose plan is thralls, this many
+  wardWeeks: 8,           // D-0857: a captive is seated only when its forecast is this many weeks or fewer ... (E-0359: at 4 no hand ever qualified: the companies hold no Intimidation, so the first Warden works at skill 1, 8-10 weeks a 2-3★ captive)
+  wardWeeksMany: 10,      //   ... in a thrall company ('many'), whose plan is thralls, this many (any captive not refused)
   winOverRecent: 3,       // D-0857: a captive is won over (a merc) only when its star beats the mean of the last this many mercs who joined
   // D-0426 (the calendar's winter halts food gathering; a merc short of Food P.food.leaveAt weeks in a row leaves)
   foodSlot: 97,           // D-0426: the Mess Hall's Server; D-0451 (D-0456 item 1): an unstaffed Mess Hall falls back to the ration, so the Server is Morale, not the merc's stay: below prestigeHoldSlot and the ration makers (rationSlot)
@@ -1430,6 +1430,14 @@ function seekWanted(s: GameState): string | null {
   // E-0355: masters short (one Intimidation merc for 8 thralls, the thrall company with 0-1 masters): the notice names their skill
   const mj = JOBS[TORTURE]?.[0]?.skill;
   if (mj && mastersShort(s) && innSeekable(mj as SkillName) && !s.roster.met.some(m => !m.captive && canWork(m, JOBS[TORTURE]![0]!))) return mj;
+  // D-0857: captives wait in the pens and no hand converts one within the habit's weeks: the notice names the wanted order's skill
+  if (!wardDepth && wardOpen(s) && s.roster.pens.length && !wardOf(s)) {
+    wardDepth++;
+    try {
+      const order = wardOrders(s)[0], k = order && ORDER_SKILL[order];
+      if (k && innSeekable(k) && !wardPick(s, wardHand(s)) && !s.roster.met.some(m => !m.captive && m.skills[k])) return k;
+    } finally { wardDepth--; }
+  }
   // D-0712: never a skill the notice cannot name (a 3★-minimum one)
   for (const b of Object.keys(s.base.buildings)) for (const j of JOBS[b] ?? []) if (j.kind === 'worker' && j.skill && j.who !== 'thrall' && innSeekable(j.skill as SkillName) && !units.some(u => canWork(u, j))) return j.skill;
   if (!fighterShort(s)) return null;
