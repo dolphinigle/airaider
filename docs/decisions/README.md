@@ -783,4 +783,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0904](D-0904-the-pasture-s-feed-stays-two-recipes-per-good.md) | The Pasture's feed stays (vegetables or grain on each of its four goods); feed-flavored pictures later | accepted | designer | 2026-11-17 |
 | [D-0905](D-0905-a-missing-bulge-alone-never-earns-an-image-redraw.md) | A missing bulge alone never earns an image redraw | accepted | designer | 2026-11-16 |
 | [D-0906](D-0906-the-warden-build-s-choices-price-job-kind-seat-habit-inn-seek.md) | The Warden build's choices: the Interrogation Room's price, the Warden as its own Job kind, the seat habit, the Inn's seek, any thrall as Gladiator | accepted | claude | 2026-11-17 |
+| [D-0907](D-0907-unit-art-sfw-bar-only-genitals-showing-fails-underwear-is-fi.md) | Unit art SFW bar: only genitals showing fails; underwear is fine | accepted | designer | 2026-11-16 |
 <!-- index:end -->

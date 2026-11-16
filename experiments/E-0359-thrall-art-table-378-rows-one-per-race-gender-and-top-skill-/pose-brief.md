@@ -94,12 +94,7 @@ Name the tool and the object in both `a` and `b`.
 The full-size checks of E-0354's 408 mercs found 125 must-redos. They failed in the same few ways, and every one applies to thralls:
 
 - **Childlike means a loli or shota read, nothing else.** The designer (2026-11-17): "clean shaven != child wtf, pls dont do that", "the definition of child is taken as loli/shota", "young adult is prefectly fine". Clean-shaven, smooth-faced and young-adult faces are all fine; never add stubble or a heavy jaw just to age a face. Avoid only the stacked cues that drew an actual child (petite, round baby face, oversized clothes, child words). Do name a man's beard or moustache in the hurt line when he has one, because the hurt box tends to drop it.
-- **SFW (39): the hurt box tore women's skirts to the hip and tops off the bust, and the shorts or underskirt the spec named came out as briefs or vanished.** The thrall rags are short and simple, so:
-  - Name the covering layer in `clothes` as a real garment: knee-length breeches, snug shorts to mid-thigh, a laced bodice or a wrapped chest cloth.
-  - In the hurt line, tear only the sleeves, the hem below mid-thigh, the midriff and the outer wrap. Say the breeches or shorts and the chest wrap "stay on and whole".
-  - Never tear a loincloth.
-  - On a man in a loincloth or short ragged trousers, keep the legs together or the cloth hanging down in rest and wind-up. Two men's sheets showed anatomy under a loincloth or a bare crotch in a sitting rest.
-  - No nipple points: no thin, clingy or wet cloth over the bust.
+- **SFW means no genitals showing, nothing else** (the designer, 2026-11-17: "your sfw bar also bad. sfw = genitals showing. panties etc are fine."). Underwear, briefs or panties showing under a skirt or a tear are fine. What still matters: a man in a loincloth or short ragged trousers keeps the legs together or the cloth hanging down in rest and wind-up (two E-0354 sheets showed genitals under a loincloth in a sitting rest), and a loincloth never tears.
 - **Bulge missing (29): "fitted" trousers drew baggy**, and dark leather or a front flap hid it. On a `large` row, write the lower garment as snug or close-fitting, with the cloth stretched over the thighs: "snug patched wool breeches". Use a light undyed tone, and nothing in front. The splash keeps the hips square to the viewer.
 - **Broken (20): props with writing drew legible text** (slates, labels, scrolls, tablets, brands, numbers). Never ask for letters, numbers or characters on anything. Write "tally strokes", "a blank label", "abstract brush strokes", "a plain sigil". Also watch for a third or missing arm in hurt: name both arms' places.
 - **Race (7):**
