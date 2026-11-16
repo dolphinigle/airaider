@@ -40,7 +40,7 @@ What would change our minds: if the races don't read apart at sprite and card si
 | Easterner | 16 | 16 | 8 | 4 | 1 |
 | Southerner | 19 | 9 | 10 | 6 | 1 |
 
-- **Heritage** (the face, skin and hair; the race sets it): Northerner nordic / slavic 50/50; Westerner medieval ~20, mediterranean-latin ~16, gothic-victorian ~9; Easterner japanese / chinese / korean 15 each; Southerner desert / beach / tribal / indian equal quarters, skin brown ~20, tanned ~16, fair ~9, never black.
+- **Heritage** (the face, skin and hair; the race sets it): Northerner nordic / slavic 50/50; Westerner european ~30 (gothic and Victorian count here), roman ~15 (designer: "western is either european or roman stuffs"; no Latin look, see run s2); Easterner japanese / chinese / korean 15 each; Southerner desert / beach / tribal / indian equal quarters, skin brown ~20, tanned ~16, fair ~9, never black.
 - **Dress** (a lean): nine dress cultures, one per race; own weight 2, each other 1, so about 9 of 45 rows in the race's own dress and 4-5 in each other culture.
 - **Personality**: leaning families per race (in `brief.md`), every family open to every race.
 - **Height**: inside the human range; Northerners lean tall (men 180-190, women 168-180), Easterners shorter (men 168-185, women 155-172).
@@ -58,6 +58,7 @@ What would change our minds: if the races don't read apart at sprite and card si
 **Run s1 (2026-11-16, direct, gpt-image-2.5-sunburst medium, $0.42 for 8 splashes and 8 sheets):** all 16 clean on the first call. `samples/s1-splashes.jpg`, `samples/s1-sheets-men.jpg`, `samples/s1-sheets-women.jpg`; review page claude.ai/artifact/G4WCwqbr6bKfcifjbQmb3B (`page.py`, `page-template.html`).
 - **Men read apart at once, at sprite size too:** the hairy red-bearded Viking, the olive stubbled Latin, the topknot Japanese, the brown-skinned desert man. The Latin in a kimono still reads foreign (stubble, curls, darker olive skin), the weakest pair of the four.
 - **Women:** the Korean (black hair, bangs) and the Polynesian (brown skin, dark curls) read apart. **The Slavic and the medieval Western woman differ only by hair color** (platinum vs honey-brown, both fair): with gacha hair colors free, a Western woman with platinum hair would read Northern. Cross-dress did not hide the race in any of the eight.
+- **Run s2 ($0.05): the Western man re-rolled.** The designer on s1: "the western man looks incorrect. western should be Latin/knight stuff not that yea?", "ok maybe latin is bad there", "western is either european or roman stuffs yea not that". Same kimono, a European face (chestnut hair, fair skin, grey-blue eyes, a high-bridged nose): he reads European under the borrowed dress. Western heritage is now `european` / `roman` only.
 - Sheets: every pose sits inside its box, the long weapons upright; heights on the guide line.
 
 ## Verdict

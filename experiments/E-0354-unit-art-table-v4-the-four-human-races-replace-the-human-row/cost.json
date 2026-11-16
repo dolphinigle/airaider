@@ -334,5 +334,47 @@
    "total_tokens": 4051
   },
   "cost": 0.03527
+ },
+ {
+  "at": "2026-11-16T08:46:11.875Z",
+  "run": "s2",
+  "tag": "splash-westerner-man/single-weapon",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 847,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 847
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1286
+  },
+  "cost": 0.01741
+ },
+ {
+  "at": "2026-11-16T08:46:40.494Z",
+  "run": "s2",
+  "tag": "sheet-westerner-man/single-weapon",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3684,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1828
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4062
+  },
+  "cost": 0.03533
  }
 ]

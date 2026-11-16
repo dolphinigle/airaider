@@ -7,7 +7,7 @@ rows = json.load(open(os.path.join(here, 'sample-rows.json')))
 RACES = [('northerner', 'Northern human'), ('westerner', 'Western human'), ('easterner', 'Eastern human'), ('southerner', 'Southern human')]
 DRESS = {'northern': 'Northern', 'western': 'Western', 'eastern': 'Eastern', 'southern': 'Southern'}
 OWN = {'northerner': 'northern', 'westerner': 'western', 'easterner': 'eastern', 'southerner': 'southern'}
-HER = {'nordic': 'Nordic', 'slavic': 'Slavic', 'medieval': 'Medieval European', 'mediterranean-latin': 'Mediterranean / Latin', 'japanese': 'Japanese', 'korean': 'Korean', 'chinese': 'Chinese', 'desert': 'Desert', 'beach': 'Beach / island', 'tribal': 'Tribal', 'indian': 'Indian-style', 'gothic-victorian': 'Gothic / Victorian'}
+HER = {'nordic': 'Nordic', 'slavic': 'Slavic', 'medieval': 'Medieval European', 'mediterranean-latin': 'Mediterranean / Latin', 'european': 'European', 'roman': 'Roman', 'japanese': 'Japanese', 'korean': 'Korean', 'chinese': 'Chinese', 'desert': 'Desert', 'beach': 'Beach / island', 'tribal': 'Tribal', 'indian': 'Indian-style', 'gothic-victorian': 'Gothic / Victorian'}
 e = html.escape
 def jpg(src, dst, size=None, box=None):
     im = Image.open(src).convert('RGB')
@@ -30,7 +30,8 @@ cards, lineup, sprites = {}, {}, []
 for race, shown in RACES:
     for g in ('man', 'woman'):
         t = f'{race}-{g}'; r = rows[t][0]; sp = json.load(open(os.path.join(here, 'specs', t + '.json')))[r['key']]
-        fid = f"{t}__{r['key']}"; S = os.path.join(here, 'raw', run, fid + '-splash.png'); H = os.path.join(here, 'raw', run, fid + '-sheet.png')
+        fid = f"{t}__{r['key']}"; R = [x for x in run.split(',') if os.path.exists(os.path.join(here, 'raw', x, fid + '-sheet.png'))][-1:]  # runs in order, newest wins
+        S = os.path.join(here, 'raw', R[0] if R else run, fid + '-splash.png'); H = os.path.join(here, 'raw', R[0] if R else run, fid + '-sheet.png')
         if not (os.path.exists(S) and os.path.exists(H)): continue
         s = jpg(S, fid + '-splash.jpg'); h = jpg(H, fid + '-sheet.jpg')
         idle = key(H, fid + '-idle.png', (4, 4, 252, 337))

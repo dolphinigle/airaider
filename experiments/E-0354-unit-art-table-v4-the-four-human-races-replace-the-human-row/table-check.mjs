@@ -60,7 +60,7 @@ for (const t of files) {
     const c = {}; for (const r of rows) c[r[f]] = (c[r[f]] ?? 0) + 1;
     for (const [k, n] of Object.entries(qq)) if (Math.abs((c[k] ?? 0) - n) > 1) p.push(`${f} ${k}: ${c[k] ?? 0}, want ${n} (+-1)`);
   }
-  const HER = { northerner: { nordic: 22.5, slavic: 22.5 }, westerner: { medieval: 20, 'mediterranean-latin': 16, 'gothic-victorian': 9 }, easterner: { japanese: 15, chinese: 15, korean: 15 }, southerner: { desert: 11.25, beach: 11.25, tribal: 11.25, indian: 11.25 } }[t.split('-')[0]];
+  const HER = { northerner: { nordic: 22.5, slavic: 22.5 }, westerner: { european: 30, roman: 15 }, easterner: { japanese: 15, chinese: 15, korean: 15 }, southerner: { desert: 11.25, beach: 11.25, tribal: 11.25, indian: 11.25 } }[t.split('-')[0]];
   if (HER) {
     const c = {}; for (const r of rows) { if (!(r.heritage in HER)) p.push(`${r.key}: heritage "${r.heritage}" not one of ${Object.keys(HER).join(', ')}`); c[r.heritage] = (c[r.heritage] ?? 0) + 1; }
     for (const [k, n] of Object.entries(HER)) if (Math.abs((c[k] ?? 0) - n) > 1.5) p.push(`heritage ${k}: ${c[k] ?? 0}, want ${n} (+-1)`);

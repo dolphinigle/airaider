@@ -29,8 +29,8 @@ Humans are no longer one race. They are four races (D-0818; the table of record 
 - Personality lean: men stoic warrior, wild barbarian, gentle giant, boisterous bruiser, daddy, drunkard; women ice queen or kuudere, onee-san (the Russian lady), hot-blooded shieldmaiden, tough survivor.
 
 ### Westerner ("Western human")
-- `heritage`: `medieval` about 20 (medieval European), `mediterranean-latin` about 16 (Greco-Roman, Latin), `gothic-victorian` about 9 (a fashion look: pale, dramatic; it sits in the West).
-- Look: fair to olive skin, any hair.
+- `heritage`: `european` about 30 (medieval European; gothic and Victorian looks count here, they are a European fashion), `roman` about 15 (Greco-Roman). The designer (2026-11-16, verbatim): "western is either european or roman stuffs", after the sample's Latin face (olive skin, black hair, stubble) read as a tanned Japanese man in a kimono: "ok maybe latin is bad there". No Latin look.
+- Look: fair skin (a Roman may be light olive, never dark); chestnut, brown, auburn, dark-blond or black hair; blue, grey, green or hazel eyes; European features (a high-bridged nose, deep-set eyes). The face must say European even under borrowed dress (E-0354 sample s2).
 - Own dress: knightly plate, musketeers, togas and gladiator straps, gothic and Victorian fashion, maids, courtly doublets and gowns.
 - Personality lean: men knight in shining armor, gentleman, aloof prince, bishop cynic, casanova, schemer; women ojou-sama, femme fatale, gothic mysterious, strict disciplinarian, tsundere, knight.
 
