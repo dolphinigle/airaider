@@ -145,7 +145,7 @@
   "transform": "",
   "height_cm": 199,
   "change": "audit: bronze scale hauberk repeated",
-  "bulge": "large"
+  "bulge": "none"
  },
  {
   "key": "dual-wield",
@@ -753,7 +753,7 @@
   "expression": "a proud, booming open-mouthed song",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "fitted deel coat",
-  "clothing": "a fitted hip-length embroidered crimson deel jacket crossed and belted tight over his broad chest and belly, a silver-studded belt, tight dark trousers, upturned felt boots",
+  "clothing": "a fitted embroidered crimson deel coat crossed and belted tight over his broad chest and belly, a silver-studded belt, tight dark trousers, upturned felt boots",
   "colors": [
    [
     "deel crimson",
@@ -773,8 +773,8 @@
   "work": "artistry",
   "transform": "",
   "height_cm": 188,
-  "change": "new row for the Unorthodox style; D-0835: front cleared for its bulge",
-  "bulge": "large"
+  "change": "new row for the Unorthodox style",
+  "bulge": "none"
  },
  {
   "key": "fae",
@@ -1070,7 +1070,7 @@
   "transform": "",
   "height_cm": 191,
   "change": "audit: thin twist, close to the human hermit",
-  "bulge": "large"
+  "bulge": "none"
  },
  {
   "key": "athletics",

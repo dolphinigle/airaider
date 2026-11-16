@@ -36,7 +36,14 @@ for (const t of files) {
   for (const r of rows) {
     for (const f of FIELDS) if (!(f in r)) p.push(`${r.key}: no field ${f}`);
     if (/^(northerner|westerner|easterner|southerner)-man$/.test(t) && !('bulge' in r)) p.push(`${r.key}: no field bulge`);
-    if (/^(northerner|westerner|easterner|southerner)-/.test(t)) for (const f of ['heritage', 'skin', 'look', 'dress']) if (!(f in r)) p.push(`${r.key}: no field ${f}`);
+    if (/^(northerner|westerner|easterner|southerner)-/.test(t)) for (const f of ['heritage', 'skin', 'look', 'body_note', 'dress']) if (!(f in r)) p.push(`${r.key}: no field ${f}`);
+    if (/^(northerner|westerner|easterner|southerner)-/.test(t)) { // the race reads from the words (designer: "the looks / body / somewhere for human also should indicate their skin color / race")
+      const HW = { nordic: /nordic|norse|viking|scandinavian/i, slavic: /slavic|russian|slav/i, european: /european/i, roman: /roman|greek|greco/i, japanese: /japanese/i, chinese: /chinese|han/i, korean: /korean/i, desert: /desert|bedouin|arab/i, beach: /island|polynesian|beach|coastal/i, tribal: /tribal|tribe/i, indian: /indian/i, mediterranean: /mediterranean/i }[r.heritage];
+      if (HW && !HW.test(r.look ?? '')) p.push(`${r.key}: look does not name the ${r.heritage} look`);
+      if (!/\bskin\b/i.test(r.look ?? '')) p.push(`${r.key}: look does not name the skin colour`);
+      if ((r.body_note ?? '').trim().split(/\s+/).length < 3) p.push(`${r.key}: body_note should carry the skin on the bare body in a few words`);
+      if (t.startsWith('westerner') && /\bolive\b/i.test((r.look ?? '') + ' ' + (r.body_note ?? '') + ' ' + r.skin)) p.push(`${r.key}: olive skin is Southern, not Western`);
+    }
     const def = Q.keys.find(k => k.key === r.key);
     if (def && (r.skill !== def.skill || r.class !== def.class)) p.push(`${r.key}: skill/class should be ${def.skill}/${def.class}`);
     if (!(r.body in q.body)) p.push(`${r.key}: body "${r.body}" not one of ${Object.keys(q.body).join(', ')}`);

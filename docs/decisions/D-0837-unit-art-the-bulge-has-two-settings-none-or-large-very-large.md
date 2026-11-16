@@ -1,11 +1,11 @@
 ---
 id: D-0837
 title: Unit art: the bulge has two settings, none or large; very large is dropped
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-11-16
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: [D-0835]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0838            # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0354]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---

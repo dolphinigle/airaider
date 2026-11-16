@@ -515,7 +515,7 @@
   "transform": "",
   "height_cm": 186,
   "change": "new row for the Unorthodox style",
-  "bulge": "large"
+  "bulge": "none"
  },
  {
   "key": "fire-magic",
@@ -626,7 +626,7 @@
   "transform": "",
   "height_cm": 193,
   "change": "adults: apprentice, primer and sheepish cues read young; now a grown hedge-mage; audit: apology quirk repeated",
-  "bulge": "large"
+  "bulge": "none"
  },
  {
   "key": "dark-magic",
@@ -679,7 +679,7 @@
   "expression": "a proud, possessive glare",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "sleeveless coin-embroidered dalmatic",
-  "clothing": "a fitted hip-length lilac dragon-silk dalmatic embroidered with gold coins, belted with a gold chain, his scaled arms bare, a gold armlet on each bicep, tight ice-white breeches, gold-capped boots",
+  "clothing": "a fitted knee-length lilac dragon-silk dalmatic embroidered with gold coins, belted with a gold chain, his scaled arms bare, a gold armlet on each bicep, tight ice-white breeches, gold-capped boots",
   "colors": [
    [
     "lilac silk",
@@ -699,8 +699,8 @@
   "work": "mining",
   "transform": "",
   "height_cm": 194,
-  "change": "new row for the Elemental style; audit: two court coats in one table; colors: hoard purple -> lilac silk; D-0835: front cleared for its bulge",
-  "bulge": "large"
+  "change": "new row for the Elemental style; audit: two court coats in one table; colors: hoard purple -> lilac silk",
+  "bulge": "none"
  },
  {
   "key": "blood-magic",
@@ -1255,7 +1255,7 @@
   "transform": "",
   "height_cm": 199,
   "change": "adults: bashful cue dropped; audit: tailor's waistcoat repeated",
-  "bulge": "large"
+  "bulge": "none"
  },
  {
   "key": "survival",

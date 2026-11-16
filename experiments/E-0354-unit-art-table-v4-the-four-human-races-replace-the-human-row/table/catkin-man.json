@@ -124,7 +124,7 @@
   "expression": "a calm, set jaw and a steady, unblinking gaze",
   "clothing_family": "armored",
   "clothing_subtype": "velvet coat of plates over sleeveless mail",
-  "clothing": "a coat of plates covered in oxblood velvet with brass rivets, worn over a mail shirt cut off at the shoulders to bare his thick furry arms, a steel gorget, steel gauntlets, fitted black breeches, steel greaves, a short oxblood company pennant hanging from the back of his belt",
+  "clothing": "a coat of plates covered in oxblood velvet with brass rivets, worn over a mail shirt cut off at the shoulders to bare his thick furry arms, a steel gorget, steel gauntlets, fitted black breeches, steel greaves, a short oxblood company pennant hanging from his belt",
   "colors": [
    [
     "polished steel",
@@ -144,8 +144,8 @@
   "work": "crafting",
   "transform": "",
   "height_cm": 190,
-  "change": "persona: Weapon and shield was stoic warrior in three races (rule 7 spread); audit: step-in-front-of-every-blow persona and polished full plate repeated; E-0213: the banner pole on his back (it rises past the narrow box) became a pennant at his belt; D-0835: front cleared for its bulge",
-  "bulge": "large"
+  "change": "persona: Weapon and shield was stoic warrior in three races (rule 7 spread); audit: step-in-front-of-every-blow persona and polished full plate repeated; E-0213: the banner pole on his back (it rises past the narrow box) became a pennant at his belt",
+  "bulge": "none"
  },
  {
   "key": "dual-wield",
@@ -774,7 +774,7 @@
   "transform": "",
   "height_cm": 183,
   "change": "new row for the Unorthodox style; audit: clothing_subtype renamed from a generic label to name the variant; E-0213: the gear line says what is carried, not a pose",
-  "bulge": "large"
+  "bulge": "none"
  },
  {
   "key": "fae",
@@ -1419,7 +1419,7 @@
   "expression": "a cold, flat stare with a thin, cruel smile",
   "clothing_family": "armored",
   "clothing_subtype": "long leather brigandine coat",
-  "clothing": "a hip-length black leather brigandine jacket studded with iron rivets, buckled tight over his broad chest, a mail coif pushed back off his ears, studded leather gloves, a bruise-purple sash knotted at his side, tight dark leather pants, iron-capped boots",
+  "clothing": "a knee-length black leather brigandine coat studded with iron rivets, buckled tight over his broad chest, a mail coif pushed back off his ears, studded leather gloves, a bruise-purple sash, tight dark leather pants, iron-capped boots",
   "colors": [
    [
     "iron",
@@ -1440,7 +1440,7 @@
   "transform": "",
   "height_cm": 192,
   "change": "colours: black, blood red and iron was the intimidation scheme in five races; audit: chain-wrapped fur armour repeated",
-  "bulge": "large"
+  "bulge": "none"
  },
  {
   "key": "lore",
@@ -1662,6 +1662,6 @@
   "transform": "",
   "height_cm": 181,
   "change": "adults: \"prodigy\" read too young; setting: the one-piece work suit read as a boilersuit; audit: vial harness repeated",
-  "bulge": "large"
+  "bulge": "none"
  }
 ]

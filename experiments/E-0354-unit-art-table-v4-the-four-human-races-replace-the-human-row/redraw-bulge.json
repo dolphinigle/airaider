@@ -1,0 +1,66 @@
+{
+ "note": "E-0354 / D-0838: rows of the five non-human races whose splash must be redrawn because the table now gives them a large bulge (their E-0213 splash was drawn without the D-0837 phrase). Splash only: the sprite prompt drops the bulge (noBulge). Redraw later, with the human races, on the Batch API.",
+ "splash_redraw": {
+  "elf-man": [
+   "unorthodox-melee",
+   "blood-magic",
+   "spirit-nature",
+   "faith",
+   "nature"
+  ],
+  "orc-man": [
+   "dual-wield",
+   "beast-form",
+   "unorthodox-melee",
+   "crossbow",
+   "unorthodox-ranged",
+   "blood-magic",
+   "holy",
+   "spirit-nature",
+   "mining",
+   "smithing",
+   "alchemy"
+  ],
+  "catkin-man": [
+   "unarmed",
+   "natural-weapons",
+   "firearm",
+   "unorthodox-ranged",
+   "dark-magic",
+   "blood-magic",
+   "draconic",
+   "mining",
+   "crafting",
+   "survival"
+  ],
+  "wolfkin-man": [
+   "polearm",
+   "single-weapon",
+   "unarmed",
+   "bow",
+   "throwing",
+   "lightning-magic",
+   "fae",
+   "athletics",
+   "cooking",
+   "tailoring",
+   "intimidation"
+  ],
+  "dragonkin-man": [
+   "two-handed-heavy",
+   "polearm",
+   "unarmed",
+   "natural-weapons",
+   "fae",
+   "spirit-nature",
+   "animal-companion",
+   "nature",
+   "mining",
+   "crafting",
+   "smithing"
+  ]
+ },
+ "keep_image": {
+  "wolfkin-man/two-handed-heavy": "the designer (2026-11-16): \"in particular do not change the wolfkin greatsword male guy\"; his E-0213 splash already shows the bulge, so the row stays large and the image stays"
+ }
+}
