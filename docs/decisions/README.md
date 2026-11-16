@@ -777,4 +777,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0898](D-0898-the-brawling-cage-needs-no-goods.md) | The Brawling Cage needs no goods again; the Entertainment need stays light on goods and heavy on workers | accepted | designer | 2026-11-17 |
 | [D-0899](D-0899-no-sparring-in-entertainment.md) | No Sparring (practice weapons) in the Entertainment need | accepted | designer | 2026-11-17 |
 | [D-0900](D-0900-wash-basins-use-pottery-in-hygiene-tier-3.md) | The Hygiene need's tier 3 adds wash basins, which use pottery | accepted | designer | 2026-11-17 |
+| [D-0901](D-0901-parchment-is-a-tier-3-good.md) | Parchment is a tier-3 good; games lose the parchment recipe and three parchment toggles move to tier 3 | accepted | designer | 2026-11-17 |
 <!-- index:end -->
