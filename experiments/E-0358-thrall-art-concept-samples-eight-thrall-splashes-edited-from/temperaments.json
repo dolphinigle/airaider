@@ -1,0 +1,23 @@
+{
+ "_note": "D-0861: the 20 thrall temperaments and the merc archetypes (v5/src/engine/data/archetypes.json, 134) that map to each; weight = restraint weight.",
+ "Defiant": {"weight": "heavy", "archetypes": ["hot-blooded", "tomboy", "tsundere", "bad boy", "delinquent", "boisterous bruiser", "proud warrior", "knight in shining armor", "crusader"]},
+ "Dangerous": {"weight": "heavy", "archetypes": ["wild barbarian", "loose cannon", "blood knight", "sadist", "psycho", "affably evil", "vengeful", "knight templar"]},
+ "Shy": {"weight": "light", "archetypes": ["dandere", "shrinking violet", "hajidere", "recluse"]},
+ "Devoted": {"weight": "light", "archetypes": ["loyal retainer", "sweetheart", "nice guy", "yamato nadeshiko", "kekkondere", "deredere"]},
+ "Docile": {"weight": "light", "archetypes": ["gentle giant", "himbo", "doormat", "by-the-book", "innocent", "dumb muscle"]},
+ "Obsessive": {"weight": "middle", "archetypes": ["yandere", "obsessive"]},
+ "Captured noble": {"weight": "middle", "archetypes": ["ojou-sama", "himedere", "kamidere", "aloof prince", "narcissist", "spoiled rich", "snob", "gentleman", "queen bee"]},
+ "Unruffled": {"weight": "middle", "archetypes": ["onee-san", "cool guy", "laid-back", "slacker", "nemuidere", "tease"]},
+ "Cheerful survivor": {"weight": "light", "archetypes": ["genki", "airhead", "gyaru", "klutz", "foodie", "glutton", "freeloader", "spendthrift", "idealist", "cloudcuckoolander", "stepford smiler", "drunkard", "thrill-seeker"]},
+ "Charmer": {"weight": "light", "archetypes": ["smug tease", "lecher", "lusty", "casanova", "femme fatale", "yottadere", "shameless flirt", "secret pervert", "smooth talker", "kanedere"]},
+ "Schemer": {"weight": "middle", "archetypes": ["schemer", "trickster", "manipulator", "rogue", "two-faced", "opportunist", "flatterer", "smug", "gambler"]},
+ "Enduring": {"weight": "middle", "archetypes": ["the stoic", "tough survivor", "daddy", "big brother", "team mom/dad", "honor-bound", "silent protector", "the reliable one"]},
+ "Resigned": {"weight": "middle", "archetypes": ["cynic", "jaded", "deadpan snarker", "curmudgeon", "heartless sellsword", "mercenary professional", "death seeker", "miser"]},
+ "Earnest worker": {"weight": "light", "archetypes": ["workaholic", "earnest rookie", "rookie", "perfectionist", "disciplinarian", "control freak", "consummate professional", "nerd", "genius", "know-it-all", "mad scientist"]},
+ "Serene": {"weight": "middle", "archetypes": ["saint", "zen master", "zealot", "superstitious"]},
+ "Dramatic": {"weight": "middle", "archetypes": ["showman", "chuunibyou", "mood swinger", "braggart"]},
+ "Cold": {"weight": "middle", "archetypes": ["kuudere", "ice queen", "lone wolf", "mysterious"]},
+ "Fearful": {"weight": "middle", "archetypes": ["coward", "nervous wreck", "paranoid", "paper tiger"]},
+ "Resentful": {"weight": "heavy", "archetypes": ["jerk", "bully", "blunt", "sourpuss", "grump", "hinedere", "shundere"]},
+ "Masochistic": {"weight": "light", "archetypes": ["masochist", "inudere"]}
+}
