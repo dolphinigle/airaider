@@ -63,6 +63,7 @@ for (const t of files) {
     if (SHOULDER.test((r.gear ?? '').replace(/perch\w* (on|at) (his|her) shoulder|scales? \w+ (across|on|over) (his|her) shoulders/ig, ''))) p.push(`${r.key}: gear carries something on the shoulder (one cell: say what it is, the pose places it)`);
     if (WORN.test(r.clothing ?? '') && !/ragged/i.test(r.clothing_subtype ?? '')) p.push(`${r.key}: clothing reads worn out ("${r.clothing.match(WORN)[0]}"); only a row with clothing_subtype "ragged" wears worn clothes`);
   }
+  if (t === 'northerner-man') { const n = rows.filter(r => /\b(chest|body|belly|arm|leg|forearm) hair|\bhairy\b|treasure trail/i.test([r.look, r.body_note].join(' '))).length; if (n < 38) p.push(`${n} Northern men with body hair in look or body_note, want at least 38 (body hair is the Northerner's alone, so it is most of them)`); }
   if (/^(catkin|wolfkin)-man$/.test(t)) { const e = rows.filter(r => r.furry === 'ears').length; if (e > 2) p.push(`${e} ears-only men, max 2`); }
   if (/^(catkin|wolfkin|dragonkin)-man$/.test(t) && rows.some(r => r.body === 'mature')) p.push('no mature kemono');
   for (const [f, qq] of [['body', q.body], ['clothing_family', q.clothing]]) {
