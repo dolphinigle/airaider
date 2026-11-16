@@ -1239,7 +1239,7 @@
    "shocked": "cartoonish: the eyes turned to two big white circles, a tiny squeak of a mouth, a little puff of breath popping out"
   },
   "poses": {
-   "splash": "standing tall with her iron-shod boots planted wide, the heavy steel arbalest held upright at her side by its stock, her other hand raised in a slow gentle wave to the viewer, a calm kind half-smile",
+   "splash": "mid-stride from left to right on iron-shod boots, the heavy steel arbalest slung on her back, one big hand raised in a slow gentle wave, her face turned to the viewer with a calm kind half-smile",
    "idle": "boots planted wide, the heavy arbalest held at her hip in both hands with its bow angled up and forward, a calm, kind look to the right",
    "windup": "kneeling on one knee, the heavy arbalest stood upright before her on its stirrup, winding the crank winch round at chest height",
    "attack": "braced on one knee, the heavy arbalest rested on her raised knee and loosed to the right, one heavy bolt streaking out level and ending inside the box",
@@ -1316,12 +1316,12 @@
   },
   "poses": {
    "splash": "a pitcher's wind-up on one bare foot, the other knee raised high, one knobbed throwing club drawn back behind her head, the free arm pointing ahead, a huge beaming smile at the viewer",
-   "idle": "bouncing on her bare toes with her feet apart, one knobbed club twirled in her right hand at her hip, her left fist pumped by her chin, grinning",
+   "idle": "feet apart on her bare toes, rolling her right shoulder in a warm-up, one knobbed club hanging from that hand by her thigh, her left hand rubbing the shoulder, grinning to the right",
    "windup": "side-on with her bare feet apart, one throwing club drawn back beside her right ear, the free arm pointing ahead at the right",
    "attack": "a sidearm skimming throw to the right, one knobbed club spinning out level end over end and ending inside the box, the throwing arm at full reach, the back heel kicked up",
    "hurt": "knocked back onto one bare heel, one club clutched before her, wincing, the flower lei in her bun torn apart with its petals scattering and the shark-tooth anklet snapped, the top, the skirt and the shorts whole",
    "victory": "standing with her bare feet apart, both arms flung open wide at chest height for a hug, the clubs at her belt, a huge beaming smile",
-   "serious": "feet planted, one club held upright before her face as she sights past it to the right, the other hand on the belt of clubs, the smile gone, eyes narrowed right",
+   "serious": "feet planted apart, both palms slapped against her cheeks to psych herself up, the clubs on her woven belt, the smile gone, eyes fierce to the right",
    "leisure": "standing on her bare feet with her heels together, the clubs at her belt, holding up one shell medal on its cord at eye level, beaming at it",
    "rest": {
     "pose": "sitting on the ground with her legs folded to one side, the clubs at her belt, one big slice of watermelon in both hands",
@@ -1392,11 +1392,11 @@
   },
   "poses": {
    "splash": "kneeling on one knee, the very long jezail standing upright beside her and taller than she is, her cheek leaned against its barrel, the open robe and headwrap tail streaming sideways in the wind, an unreadable gaze at the viewer",
-   "idle": "feet apart, the jezail held upright at her right side with its butt by her boot and the long barrel rising past her headwrap, her left hand loose at the sash, eyes on the right",
+   "idle": "feet apart, the very long jezail cradled in the crook of her left arm with its barrel angled up past her headwrap, her right hand on the curved stock at her hip, eyes on the right",
    "windup": "kneeling on one knee, the jezail raised at a steep slant across her body in both hands, the curved stock at her cheek, the eyes narrowing",
    "attack": "kneeling on one knee on the left, the very long jezail fired level to the right, the curved stock at her cheek, a long plume of smoke and the shot ending inside the box",
    "hurt": "knocked back onto one knee, the jezail held upright before her, a grimace, the robe's hem ripped and the headwrap tail torn, the halter bodice whole",
-   "victory": "standing with her feet together, the jezail upright beside her face, blowing the thin smoke off its long muzzle, eyes half-lidded",
+   "victory": "standing with her feet together, the jezail grounded upright beside her, two fingers pressed to her lips and then laid on its long brass-inlaid barrel, eyes half-lidded, a faint unreadable smile",
    "serious": "side-on with her feet apart, the jezail upright before her in both hands, the headwrap tail pulled up over her nose, only the cold amber eyes showing to the right",
    "leisure": "standing with her feet together, the jezail slung on her back, turning one tarnished old brass medal over in her fingers at chest height, humming an old war song",
    "rest": {
@@ -1468,7 +1468,7 @@
    "shocked": "indignant: the smirk dropped, one brow shot up, a 'what?!' mouth, a boomerang bonking her on the head with a cartoon bump"
   },
   "poses": {
-   "splash": "mid-stride across the panel, catching a returning boomerang behind her back without looking, the other boomerang twirling on one raised finger, a cool cocky smirk at the viewer",
+   "splash": "squatting low on her heels with her knees wide, forearms on her knees, one boomerang hanging loose from each hand, head tilted, a cool cocky smirk at the viewer",
    "idle": "feet apart with her weight on one leg, one boomerang held at her hip in her right hand, the other in its belt loop, a cocky look to the right",
    "windup": "side-on with her feet apart, one boomerang drawn back beside her right ear, the other in its belt loop",
    "attack": "a whipping sidearm throw to the right, one boomerang spinning out in a flat curving arc and ending inside the box, the throwing arm at full reach, the other boomerang in her left hand",
@@ -1490,7 +1490,8 @@
   },
   "_kit": [
    "boomerang"
-  ]
+  ],
+  "posture": "crouching"
  },
  "fire-magic": {
   "name": "Island beach-bar fire-witch",
@@ -1622,13 +1623,13 @@
   },
   "poses": {
    "splash": "standing perfectly still in the eye of a whirling snowstorm, the silver staff planted upright beside her, the fur mantle and long braid whipped sideways by the wind, a serene faraway look at the viewer",
-   "idle": "feet together, the silver staff upright at her side in her left hand, her right hand at her chest with one small snowflake spinning above the palm, serene, facing right",
+   "idle": "feet together, the silver staff upright at her side in her left hand, her right hand raised before her chest in a calm mudra with two fingers up, eyes half-closed, facing right",
    "windup": "feet set apart, the silver staff held upright before her, her right hand drawn back beside her cheek gathering a swirl of white mist",
    "attack": "her open right palm pushed out to the right, a rolling white blizzard gust sweeping out level across the box and ending inside it, snow and ice crystals in it, the silver staff upright in her left hand",
    "hurt": "staggering back on one boot, the silver staff held upright before her, wincing, the fur mantle torn at the edge and the wrap skirt's hem ripped below the knee, the choli whole",
-   "victory": "feet together, the silver staff upright at her side, eyes closed, one fingertip catching a single falling snowflake at chest height, a faint smile",
+   "victory": "standing with her feet together, the silver staff upright in the crook of her arm, palms pressed together at her chest in a calm bow, eyes closed",
    "serious": "feet apart, the silver staff planted before her in both hands, its frost crystal flaring white and frost spreading round her boots, the eyes open and cold to the right",
-   "leisure": "standing with her feet together, the silver staff leaning upright against her shoulder, shaping one small ice flower in her cupped hands at chest height",
+   "leisure": "standing with her feet together, the silver staff leaning upright against her shoulder, counting the beads of one prayer mala through her fingers at chest height, lips moving softly",
    "rest": {
     "pose": "sitting on her heels with her back straight, the silver staff leaning upright against her shoulder, hands on her knees, eyes closed in the cold",
     "a": "eyes closed, a little white breath",
@@ -1706,9 +1707,9 @@
    "serious": "feet apart, the forked staff pointed down to the right, one finger of her free hand wagging slowly at chest height with lightning crackling round it, a thin cold smile",
    "leisure": "standing with her ankles crossed, the forked staff leaning upright against her shoulder, admiring one new gold bangle held up at eye level, a smug look",
    "rest": {
-    "pose": "curled up on her side on the ground with her knees drawn in, the sheer robe pulled round her, the forked staff hugged against her, dozing",
-    "a": "asleep, a smug little smile",
-    "b": "a sigh, one small spark crackling in her hair"
+    "pose": "standing with her weight on one hip, leaning on the forked staff planted beside her, fanning herself lazily with her free hand",
+    "a": "fanning slowly, eyes half-lidded",
+    "b": "a smug yawn behind her fingers"
    },
    "work": {
     "trade": "Negotiation",
@@ -1782,9 +1783,9 @@
    "serious": "feet apart, the eye charm held out on its chain at arm's length to the right, hanging perfectly still and glowing, her own eyes narrowed and cold",
    "leisure": "standing with her ankles crossed, the eye charm hanging from her wrist, threading blue glass eye beads onto one cord to sell, a sly smile",
    "rest": {
-    "pose": "sitting with her legs folded to one side, her cheek propped on one hand, eyes half-closed, the eye charm swinging slowly from her other hand on its chain",
-    "a": "the eye charm swung to the left",
-    "b": "the eye charm swung to the right, a lazy smile"
+    "pose": "standing with her ankles crossed, the eye charm hanging from her wrist, sipping from one small glass of cloudy anise liqueur",
+    "a": "a slow sip from the small glass",
+    "b": "the glass lowered, a slow calculating smile"
    },
    "work": {
     "trade": "Roguery",
@@ -1849,7 +1850,7 @@
    "shocked": "cartoonish: the eyes turned to two white dots, a cork popping loose with a puff of wind blowing her hair straight back"
   },
   "poses": {
-   "splash": "lounging back in mid-air on a cushion of swirling wind, bare legs crossed at the ankle, uncorking one calabash gourd, the other three dangling from her wrist, a lazy smile at the viewer",
+   "splash": "sitting with her legs stretched out and crossed at the ankles, leaning back on one hand, pulling the cork from one calabash gourd with her teeth, a breeze tossing her hair, a lazy smile at the viewer",
    "idle": "bare feet apart in a slouch, the four calabash gourds hanging from the cord at her hip, one hand resting on a cork, a little breeze stirring her hair, a lazy smile to the right",
    "windup": "bare feet apart, one calabash gourd held out before her chest with its cork pinched between two fingers, the other gourds swinging at her hip",
    "attack": "one calabash gourd thrust out to the right with its cork popped, a roaring gale of wind, sea spray, embers and pebbles bursting out at full reach and ending inside the box, the other gourds at her hip",
@@ -1871,7 +1872,8 @@
   },
   "_kit": [
    "gourd"
-  ]
+  ],
+  "posture": "sitting"
  },
  "blood-magic": {
   "_sheet": {
@@ -1930,7 +1932,7 @@
    "windup": "bare feet apart, the bone awl pressed to her palm before her chest, the crimson serpent rearing up from her hand with its jaws opening",
    "attack": "her bleeding palm thrust out to the right, the crimson serpent shooting out along the ground in long coils and striking at full reach inside the box, the bone awl in her other hand",
    "hurt": "knocked back onto one bare heel, the bone awl raised before her, a snarl, the long hide skirt torn at the hem, two strands of the bone-bead halter snapped, the hide band and the shorts whole",
-   "victory": "standing with her bare feet together, the bone awl at her hip, kissing the snout of the crimson serpent coiled round her neck, eyes half-lidded",
+   "victory": "standing with her bare feet together, the bone awl at her hip, dangling the crimson serpent by its tail from two fingers at chest height, watching it writhe, a slow cruel smile",
    "serious": "a low crouch on her bare feet, drawing the bone awl slowly across her palm, the crimson serpent rising from the cut before her face, the narrow amber eyes on the right",
    "leisure": "standing with her weight on one hip, the bone awl at her hip, letting a tiny crimson blood serpent slither between her fingers like a toy, a cruel little giggle",
    "rest": {
@@ -1940,9 +1942,9 @@
    },
    "work": {
     "trade": "Intimidation",
-    "pose": "standing with her bare feet apart, the bone awl at her hip, slapping a short knotted lash into her palm, the crimson serpent coiled round her ankle hissing to the right",
-    "a": "the knotted lash slapped into her palm, the serpent at her ankle hissing",
-    "b": "the knotted lash pointed to the right, the serpent at her ankle rearing, a cruel smile"
+    "pose": "standing with her bare feet apart, the bone awl at her hip, the crimson serpent coiled up her right arm, stroking it with her left hand as it rears and hisses to the right",
+    "a": "the serpent coiled on her arm, her hand stroking it",
+    "b": "the serpent reared and hissing to the right, a cruel smile"
    }
   },
   "_kit": [

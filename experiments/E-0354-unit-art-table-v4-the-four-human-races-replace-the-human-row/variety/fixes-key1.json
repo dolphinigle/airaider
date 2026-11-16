@@ -8,7 +8,7 @@
  {
   "id": "westerner-man/two-handed-heavy",
   "path": "poses.splash",
-  "new": "standing square and huge with his feet planted wide, the massive iron maul held upright at his right side by the haft with its iron head by his shoulder, his left hand raised palm-out in a gentle 'easy now', a shy smile at the viewer",
+  "new": "standing square and huge, feet planted wide, the iron maul held upright at his right side with its head by his shoulder, his left hand raised palm-out in a gentle 'easy now', a shy smile at the viewer",
   "why": "same as northerner-woman: heavy blunt weapon hanging head-down beside the boot with a shy smile; the doorframe duck is her twist, so the maul comes up to his side"
  },
  {
@@ -231,7 +231,7 @@
  {
   "id": "westerner-woman/polearm",
   "path": "poses.splash",
-  "new": "feet apart with one hip swung out, the tall fasces held out before her at a slant in one hand like a barrier, its butt tapping the ground ahead of her sandal, her other hand on her hip, a smug wink at the viewer",
+  "new": "feet apart, one hip swung out, the tall fasces held out before her at a slant like a barrier, its butt tapping the ground ahead of her sandal, a hand on her hip, a smug wink at the viewer",
   "why": "same as dragonkin-man, wolfkin-woman and northerner-woman: walking with the polearm upright at the side"
  },
  {
@@ -243,7 +243,7 @@
  {
   "id": "easterner-woman/polearm",
   "path": "poses.attack",
-  "new": "a whirling spear flourish to the right, stepping in on her front foot, the spear spun in a blurred wheel at her right side, its tip lashing out at full reach, the red tassel tracing a red ring that ends inside the box",
+  "new": "a whirling spear flourish to the right off her front foot, the spear spun in a blurred wheel at her side, its tip lashing out at full reach, the red tassel tracing a ring that ends inside the box",
   "why": "seven level thrusts in this key; the opera spear wheel instead, from her existing spun-upright wind-up"
  },
  {
@@ -333,13 +333,13 @@
  {
   "id": "southerner-woman/weapon-and-shield",
   "path": "poses.splash",
-  "new": "standing with one hip out and her bare feet apart, the talwar resting back against her shoulder point-up in her right hand, the round dhal shield held low at her left side, chin tilted, a warm knowing smile at the viewer",
+  "new": "one hip out and her bare feet apart, the talwar resting back against her shoulder point-up, the round dhal shield held low at her left side, chin tilted, a warm knowing smile at the viewer",
   "why": "shield-out-wide cluster (see easterner-man); a calm onee-san queen instead"
  },
  {
   "id": "westerner-woman/weapon-and-shield",
   "path": "poses.splash",
-  "new": "standing with her heels together and chin high, the back of her sword hand raised to her lips in an 'oh-ho-ho' laugh, the arming sword pointing up from that hand, the rose shield on her left arm turned out to the viewer, the tabard swaying",
+  "new": "heels together, chin high, the back of her sword hand at her lips in an 'oh-ho-ho' laugh, the arming sword pointing up from it, the rose shield on her left arm turned to the viewer, the tabard swaying",
   "why": "same as westerner-man, dragonkin-woman and catkin-woman: striding forward behind the shield with the weapon raised; her 'oh-ho-ho' before the duel instead"
  },
  {
@@ -453,7 +453,7 @@
  {
   "id": "southerner-man/dual-wield",
   "path": "poses.splash",
-  "new": "standing hunched against the cold with his feet apart, both arms wrapped across his chest with a hand axe in each fist, rubbing his arms, his breath steaming, the open fur cloak hanging round him, a sheepish good-humoured grin at the viewer",
+  "new": "hunched against the cold with his feet apart, arms wrapped across his chest with a hand axe in each fist, his breath steaming, the open fur cloak hanging round him, a sheepish grin at the viewer",
   "why": "four splashes fling both weapons out wide (catkin-woman, orc-woman, northerner-man, him); his twist is the cold"
  },
  {
@@ -569,13 +569,13 @@
  {
   "id": "easterner-man/single-weapon",
   "path": "poses.splash",
-  "new": "standing tall with his feet together, the wide white sleeves hanging still, the jian held point-down behind his right forearm in reverse grip, one unrolled poem scroll held up toward the viewer in his left hand, a cool distant gaze",
+  "new": "feet together and the wide white sleeves hanging still, the jian point-down behind his right forearm in reverse grip, one unrolled poem scroll held up toward the viewer in his left hand, a cool distant gaze",
   "why": "five splashes turn or step with the sword held out along the diagonal (westerner-man, westerner-woman, wolfkin-woman, elf-woman, him); the poem he answers every challenge with"
  },
  {
   "id": "westerner-woman/single-weapon",
   "path": "poses.splash",
-  "new": "sitting where she fell with her legs stretched out and crossed at the ankle, the slim sabre held up point-up in one hand as if she had just won, a butterfly perched on its tip, a bright happy smile at the viewer",
+  "new": "sitting where she tripped, legs out and crossed at the ankle, the slim sabre held point-up in one hand as if she had just won, a butterfly on its tip, a bright happy smile at the viewer",
   "why": "diagonal-sword turn cluster (see easterner-man); the airhead who wins by accident sits where she tripped"
  },
  {
@@ -605,7 +605,7 @@
  {
   "id": "easterner-woman/single-weapon",
   "path": "poses.serious",
-  "new": "standing very still with her feet together, the long sword held point-down at her side, the hilt ribbon wound once round her wrist, her other hand closed into a fist at her chest, the stage smile gone, eyes cold to the right",
+  "new": "standing still with her feet together, the long sword point-down at her side, its hilt ribbon wound round her wrist, her other fist at her chest, the stage smile gone, eyes cold to the right",
   "why": "same as easterner-man (same race): balanced on one foot"
  },
  {
@@ -772,7 +772,7 @@
  {
   "id": "westerner-woman/unorthodox-melee",
   "path": "poses.splash",
-  "new": "feet planted wide, the small iron anchor slung over her shoulder on its heavy chain and hanging down her back, the green rum bottle swung up in a toast in her other hand, singing off-key with her mouth wide at the viewer, the coat tails flying",
+  "new": "feet planted wide, the small iron anchor slung on its chain down her back, the green rum bottle swung up in a toast, singing off-key with her mouth wide at the viewer, the coat tails flying",
   "why": "four splashes whirl the weapon in a circle round the body (dragonkin-man, wolfkin-man, southerner-man, her)"
  },
  {
@@ -784,14 +784,8 @@
  {
   "id": "easterner-woman/unorthodox-melee",
   "path": "poses.splash",
-  "new": "kneeling in seiza with her back straight, the closed iron war fan resting across her open palms before her like an offering, the long sleeves pooled at her sides, a soft modest smile at the viewer",
-  "why": "same as elf-woman: gliding sideways at a dainty pace with the accessory held out"
- },
- {
-  "id": "easterner-woman/unorthodox-melee",
-  "path": "posture",
-  "new": "kneeling",
-  "why": "new kneeling splash"
+  "new": "a geisha's dance pose with one knee dipped and the toes turned in, the iron war fan opened and held up beside her face, the other hand holding back the long sleeve, a soft modest smile at the viewer",
+  "why": "same as elf-woman: gliding sideways at a dainty pace with the accessory held out; a still geisha dance pose instead"
  },
  {
   "id": "northerner-woman/unorthodox-melee",
@@ -874,14 +868,8 @@
  {
   "id": "easterner-woman/bow",
   "path": "poses.splash",
-  "new": "kneeling on one knee, the short recurved gakgung drawn level with the thumb ring at her jaw, the long bamboo arrow aimed along the panel, her eyes cutting shyly to the viewer",
-  "why": "three splashes draw and aim steeply up (catkin-man, wolfkin-woman, her); the key's only kneeling splash"
- },
- {
-  "id": "easterner-woman/bow",
-  "path": "posture",
-  "new": "kneeling",
-  "why": "new kneeling splash"
+  "new": "standing with her knees together, tugging the hem of the borrowed elven tunic straight with one hand, the gakgung held upright at her side in the other, a shy blush, her eyes cutting to the viewer",
+  "why": "three splashes draw and aim steeply up (catkin-man, wolfkin-woman, her); the shy borrower of the elven tunic instead (a kneeling draw would repeat her own animal-companion splash)"
  },
  {
   "id": "northerner-man/bow",

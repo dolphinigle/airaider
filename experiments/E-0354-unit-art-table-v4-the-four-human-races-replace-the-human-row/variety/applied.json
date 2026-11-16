@@ -2210,5 +2210,1653 @@
    "b": "the mallet struck down, the fence post sunk into the ground"
   },
   "why": "carrying firewood to a woodpile, the same motion as the log-stacking rows (orc-woman, easterner-man, northerner-man and dragonkin-man/athletics)"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/crossbow",
+  "path": "poses.splash",
+  "before": "standing with her knees turned in shyly, the crossbow cradled against her chest in one arm, one bolt with a small folded note tied to it held up toward the viewer, peeking over it with pink cheeks",
+  "new": "sitting on the ground with her legs folded to one side, the crossbow laid across her lap, writing one small note on its stock with her stub of charcoal, glancing up shyly at the viewer with pink cheeks",
+  "why": "same as orc-woman/crossbow and dragonkin-woman: crossbow cradled against the chest in one arm with a bolt held up at the face; a seated note-writing splash is her own and no crossbow row sits on the ground"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/crossbow",
+  "path": "posture",
+  "before": null,
+  "new": "sitting",
+  "why": "the new splash is seated"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-man/crossbow",
+  "path": "poses.splash",
+  "before": "at ease with his feet apart, the heavy crossbow propped on his hip with its bow end pointing up the diagonal, his free hand rubbing finger and thumb together for coin, a greedy smile at the viewer",
+  "new": "leaning back on his heels with his feet apart, the heavy crossbow hanging muzzle-down from one hand along his leg, the other hand weighing one fat coin purse at shoulder height, a sly wink at the viewer",
+  "why": "same as orc-man and elf-woman/crossbow: the crossbow propped upright on the hip; the bribe purse weighed up suits the schemer"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-woman/crossbow",
+  "path": "poses.splash",
+  "before": "standing tall with her iron-shod boots planted wide, the heavy steel arbalest held upright at her side by its stock, her other hand raised in a slow gentle wave to the viewer, a calm kind half-smile",
+  "new": "mid-stride from left to right on iron-shod boots, the heavy steel arbalest slung on her back, one big hand raised in a slow gentle wave, her face turned to the viewer with a calm kind half-smile",
+  "why": "same as westerner-man and wolfkin-man/crossbow: standing square with the arbalest grounded upright at the side; a walking splash is unused on this key"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-man/crossbow",
+  "path": "poses.idle",
+  "before": "feet apart with his belly out, the heavy crossbow held at his hip in both hands pointing down and forward, a genial smile to the right",
+  "new": "feet apart with his belly out, the heavy crossbow held upright against his right shoulder with the stock in his right palm at the hip, his left thumb hooked in the bolt baldric, a genial smile to the right",
+  "why": "same as southerner-woman, catkin-woman and northerner-woman/crossbow: the crossbow held low at the hips in both hands"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/crossbow",
+  "path": "poses.idle",
+  "before": "feet apart, shoulders hunched shyly, the crossbow held in both hands at her waist with the muzzle tilted down to the right, the bolt case at her hip",
+  "new": "feet together, shoulders hunched shyly, the crossbow held upright in front of her in both hands, half hiding behind its stock and peeking past it to the right, the bolt case at her hip",
+  "why": "same as catkin-woman, southerner-man and southerner-woman/crossbow: the crossbow held low across the hips in both hands"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-man/crossbow",
+  "path": "poses.serious",
+  "before": "feet planted apart, the crossbow raised and sighted to the right at chest height, one eye closed, the genial smile gone flat",
+  "new": "feet planted apart like an officer at a checkpoint, his left hand raised palm-out at shoulder height, the heavy crossbow upright at his right side, the smile gone thin and cold, eyes hard to the right",
+  "why": "same as easterner-man and westerner-woman/crossbow: standing and sighting the crossbow to the right"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/crossbow",
+  "path": "poses.serious",
+  "before": "feet planted wide as at the ship's rail, the arbalest held upright before his chest in both fists with a bolt laid in its groove, unblinking to the right",
+  "new": "kneeling on his right knee, the arbalest grounded upright beside him with its stirrup by his knee, laying one heavy bolt in its groove with his gauntlet, eyes up and unblinking to the right, jaw clenched",
+  "why": "same as southerner-woman/crossbow: the arbalest held upright before the chest in both arms"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-man/crossbow",
+  "path": "poses.victory",
+  "before": "standing with his feet apart, the crossbow tucked under his left arm, writing out a fine on one small slip with his stub of pencil, a genial smile",
+  "new": "standing with his feet apart, the crossbow tucked under his left arm, one gold coin flicked up from his right thumb at chest height, his eyes following it, a greedy grin",
+  "why": "same as orc-woman/crossbow: writing on a small slip with a pencil stub"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/crossbow",
+  "path": "poses.leisure",
+  "before": "sitting on the ground with his knees apart, the crossbow across his lap, sketching a new crossbow design in one small notebook, frowning",
+  "new": "standing with his feet apart, the crossbow slung on his back, one small bamboo dragonfly he built just spun off his palms and whirring up at head height, squinting after it with a doubtful frown",
+  "why": "same as dragonkin-woman/crossbow: sitting and sketching a new design in one small notebook"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/crossbow",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting on the ground with his knees drawn up and his arms round them, the crossbow propped upright against his shoulder, humming to himself",
+   "a": "humming, the eyes half closed",
+   "b": "a gentle smile, swaying a little"
+  },
+  "new": {
+   "pose": "sitting on the ground with his legs stretched out straight, leaning back on one big hand, the crossbow propped upright against his shoulder, eating wild blackberries from his other cupped palm",
+   "a": "popping one blackberry into his mouth",
+   "b": "chewing slowly, a gentle purple-stained smile"
+  },
+  "why": "same as northerner-woman, orc-woman and catkin-man/crossbow: sitting with the knees drawn up (five knees-up rests on this key)"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/crossbow",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting on the ground with his knees up, the arbalest leaning upright against his shoulder, his head hung between his knees, seasick",
+   "a": "the head hung down, a slow deep breath",
+   "b": "the head lifted, wiping his mouth with the back of one gauntlet"
+  },
+  "new": {
+   "pose": "standing bent forward with his feet apart and both gauntlets braced on his knees, the arbalest slung on his back, riding out the seasickness",
+   "a": "the head hung down, a slow deep breath",
+   "b": "the head lifted, wiping his mouth with the back of one gauntlet"
+  },
+  "why": "same as northerner-woman, orc-woman and catkin-man/crossbow: sitting with the knees up; the seasick marine stays, standing bent over"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/crossbow",
+  "path": "poses.work",
+  "before": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee, the crossbow slung on his back, one short plank laid across his raised knee, planing it with a small wooden plane",
+   "a": "the plane at the near end of the plank",
+   "b": "the plane pushed to the far end, a curl of shaving rising"
+  },
+  "new": {
+   "trade": "Crafting",
+   "pose": "kneeling on one knee, the crossbow slung on his back, one small wooden block pinned under his left hand on his raised knee, boring a hole into it with a bow drill",
+   "a": "the bow drill's bow drawn to the left, the bit in the small wooden block",
+   "b": "the bow drill's bow pushed to the right, a wisp of sawdust curling from the small wooden block"
+  },
+  "why": "same as westerner-woman/crossbow: planing one short plank with long strokes"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/throwing",
+  "path": "poses.splash",
+  "before": "springing sideways across the panel off one foot, his body twisted, three throwing spikes fanned between the fingers of one hand drawn back by his ear, the other arm out for balance, a cold glare at the viewer",
+  "new": "feet apart and side-on, the back of his left hand turned to the viewer to show its scratched-out clan mark, one throwing spike pinned between its fingers, a bitter cold glare at the viewer",
+  "why": "same as dragonkin-man/throwing: springing sideways across the panel with the throwable drawn back by the ear and the other arm out (a crouch would repeat his own roguery splash)"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-woman/throwing",
+  "path": "poses.splash",
+  "before": "mid-spin on one bare foot, the sari swirling out, three throwing knives fanned in her raised right hand at head height, the knife bandolier across her hips, a faint unreadable smile at the viewer",
+  "new": "a deep dancer's lunge to the side on bare feet, one leg stretched long, the sari swirling, one throwing knife laid along each forearm, both arms spread low like wings, a faint unreadable smile at the viewer",
+  "why": "same as catkin-woman/throwing: up on the toes of one foot with three knives fanned in a raised hand"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/throwing",
+  "path": "poses.splash",
+  "before": "a running double throw across the panel off one planted boot, both arms flung forward, the two throwing hammers spinning out ahead of him, the braids flying, shouting fiercely at the viewer",
+  "new": "feet planted wide, both arms raised in a double-biceps flex with one throwing hammer in each fist beside his ears, his huge chest thrust out, the braids swinging, shouting fiercely at the viewer",
+  "why": "same as orc-man/throwing: a big forward step with the weapon just hurled and spinning across the panel"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/throwing",
+  "path": "poses.idle",
+  "before": "bouncing on his toes with his feet apart, one throwing hammer in each fist low at his thighs, leaning forward eagerly to the right",
+  "new": "feet wide and leaning forward eagerly, one throwing hammer smacked into his open left palm at chest height, the other hammer hanging in its belt loop, a fierce eager shout to the right",
+  "why": "same as orc-man/throwing: bouncing on his toes with one weapon in each fist low at the hips"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-woman/throwing",
+  "path": "poses.idle",
+  "before": "bouncing on her bare toes with her feet apart, one knobbed club twirled in her right hand at her hip, her left fist pumped by her chin, grinning",
+  "new": "feet apart on her bare toes, rolling her right shoulder in a warm-up, one knobbed club hanging from that hand by her thigh, her left hand rubbing the shoulder, grinning to the right",
+  "why": "same as northerner-woman/throwing: bouncing on her toes, one weapon twirled in the right hand at the hip"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-woman/throwing",
+  "path": "poses.idle",
+  "before": "side-on to the right with her weight on her back foot, one throwing knife spinning on her right fingertip at chest height, her left hand on the knife bandolier at her hip, watchful",
+  "new": "feet apart and knees soft, hips swaying so the bolero's silver bells chime, one throwing knife point-down in her right hand at her thigh, her left hand on the knife bandolier, watchful to the right",
+  "why": "same as elf-woman/throwing: one weapon spinning on a fingertip"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/throwing",
+  "path": "poses.serious",
+  "before": "low on one knee, one hand flat on the ground, a throwing spike in the other hand by his cheek, the shaggy hair hiding one eye, glaring right",
+  "new": "standing very still with his feet together, his right hand raised before his face in a ninja's finger seal with one throwing spike pinched between the fingers, the shaggy hair hiding one eye, a cold glare to the right",
+  "why": "same as elf-man/throwing: crouched with one hand flat on the ground and the throwable held by the cheek"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/throwing",
+  "path": "poses.serious",
+  "before": "feet apart, one throwing axe held up at eye level, squinting past its edge to the right, the cocky grin gone thin",
+  "new": "feet planted apart, one throwing axe in each fist with the hafts crossed before her chest, the cocky grin gone thin, eyes locked to the right",
+  "why": "same as orc-woman, southerner-woman, dragonkin-woman and catkin-man/throwing: one weapon held up before the face and sighted past"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-woman/throwing",
+  "path": "poses.serious",
+  "before": "feet planted, one club held upright before her face as she sights past it to the right, the other hand on the belt of clubs, the smile gone, eyes narrowed right",
+  "new": "feet planted apart, both palms slapped against her cheeks to psych herself up, the clubs on her woven belt, the smile gone, eyes fierce to the right",
+  "why": "same as orc-woman, northerner-woman and dragonkin-woman/throwing: one weapon held up before the face and sighted past"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/throwing",
+  "path": "poses.victory",
+  "before": "a showman's ta-da with her feet apart, both arms flung out to the sides at shoulder height with one throwing axe in each hand, a big winking grin",
+  "new": "standing with her feet apart, one throwing axe in each hand, kissing the star-painted notch on one axe handle held at her lips, one eye winking",
+  "why": "same as elf-woman/throwing: arms flung out to the sides at shoulder height with a weapon in each hand"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/throwing",
+  "path": "poses.leisure",
+  "before": "standing with her feet apart, the belt of throwing axes at her hips, balancing one throwing axe upright on one fingertip at chest height, biting her lip",
+  "new": "standing with her feet apart, the belt of throwing axes at her hips, blowing one short birch-bark horn held at her lips, cheeks puffed, eyes squeezed shut merrily",
+  "why": "same as catkin-woman/throwing and wolfkin-man's work: balancing a weapon upright on one fingertip"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/throwing",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting with his knees drawn up and his arms round them, the bandolier of spikes at his chest, his chin on his knees",
+   "a": "eyes half closed, a slow breath",
+   "b": "one eye opened, a sour glare"
+  },
+  "new": {
+   "pose": "standing with his feet together and his arms folded, the bandolier of spikes across his chest, dozing upright like a sentry who never lets his guard all the way down",
+   "a": "eyes shut, perfectly still",
+   "b": "one eye cracked open, a sour glare to the right"
+  },
+  "why": "same as dragonkin-woman/throwing: sitting hugging the knees with the chin on them"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-woman/throwing",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting with her legs folded to one side, the knife bandolier at her hips, one bunch of grapes held up",
+   "a": "one grape bitten off the bunch",
+   "b": "chewing slowly, a faint smile"
+  },
+  "new": {
+   "pose": "kneeling with her knees together, sitting back on her heels, the knife bandolier at her hips, her hands resting on her thighs, eyes closed, breathing slowly",
+   "a": "eyes closed, a slow breath in",
+   "b": "a slow breath out, the silver bells on the bolero chiming softly"
+  },
+  "why": "same as southerner-woman/throwing (and catkin-woman, northerner-woman): sitting with the legs folded to one side, eating fruit"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/throwing",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting with her legs folded to one side, the belt of throwing axes at her hips, fanning her face with one hand",
+   "a": "fanning fast, cheeks red",
+   "b": "the hand dropped, a happy puff of breath"
+  },
+  "new": {
+   "pose": "standing with her feet apart, bent forward with both hands on her knees after the march, the belt of throwing axes at her hips",
+   "a": "panting, cheeks red, the ponytail hanging",
+   "b": "straightening up halfway with a happy puff of breath"
+  },
+  "why": "same as catkin-woman, easterner-woman and southerner-woman/throwing: sitting with the legs folded to one side"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/throwing",
+  "path": "poses.work",
+  "before": {
+   "trade": "Roguery",
+   "pose": "standing with his feet together at the salon, the knives in their bandolier, dealing cards off one deck in his left hand toward the right with flicks of his right",
+   "a": "one card flicked off the deck toward the right",
+   "b": "the next card pinched off the deck, a showy smirk"
+  },
+  "new": {
+   "trade": "Roguery",
+   "pose": "standing with his feet together at the salon, the knives in their bandolier, shaking one leather dice cup beside his ear and slamming it down on a small tray held in his other hand",
+   "a": "the leather dice cup rattled beside his ear, the small tray held out",
+   "b": "the leather dice cup slammed down mouth-first on the small tray, a showy smirk"
+  },
+  "why": "same as dragonkin-woman/throwing: a deck of cards held out to the right at the salon"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/throwing",
+  "path": "poses.work",
+  "before": {
+   "trade": "Artistry",
+   "pose": "standing with the belt of throwing axes at her hips, stamping a lively folk dance for the room, both hands on her hips, laughing",
+   "a": "the left boot stamped down, the right heel lifted",
+   "b": "the right boot stamped down, the left heel lifted, the ponytail swinging"
+  },
+  "new": {
+   "trade": "Artistry",
+   "pose": "standing with her feet apart, the belt of throwing axes at her hips, belting out a rowdy drinking song for the room, beating time with one fist",
+   "a": "one fist thumped on her chest, mouth wide in song",
+   "b": "the fist thrown out to the right at chest height, belting the chorus, eyes squeezed merrily"
+  },
+  "why": "three dances on this key (catkin-woman's spin, easterner-woman's tambourine, hers): the Common Room job is singing here"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "wolfkin-man/throwing",
+  "path": "poses.splash",
+  "before": "striding in from the side with his chest out, both arms flung wide with a throwing axe in each fist, the sand-colored sash swinging, a cocky lopsided grin at the viewer as if to a drumroll",
+  "new": "striding in from the side on wide-apart legs, chest out, both arms flung wide with a throwing axe in each fist, the sash knot at his hip, a cocky lopsided grin at the viewer as if to a drumroll",
+  "why": "bulge redo (large): the swinging sash could fall across the front; the sash stays at the hip and the legs stay apart"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/firearm",
+  "path": "poses.splash",
+  "before": "boots apart, the berdysh planted upright before him with the long matchlock musket laid in its crescent blade and aimed across the panel, his face turned to the viewer in a narrow steady squint",
+  "new": "standing square with his boots apart, the long matchlock musket upright before him in his left fist, blowing on the glowing match cord in his right hand, the berdysh slung on his back, a narrow steady squint at the viewer",
+  "why": "same as easterner-woman/firearm: the long gun laid in a rest (her forked rest, his berdysh blade) and aimed across the panel; her twist is the rest, so his changes"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/firearm",
+  "path": "poses.idle",
+  "before": "feet apart, one wheel-lock pistol in her right hand pointing down along her thigh, her left hand resting on the second pistol in her gold sash",
+  "new": "feet apart, one wheel-lock pistol held muzzle-up beside her right shoulder, her left hand resting on her hip by the second pistol in her gold sash, a warm knowing half-smile to the right",
+  "why": "same as elf-man/firearm word for word in picture: one pistol pointing down along the thigh, the other hand on the second pistol in the sash"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-woman/firearm",
+  "path": "poses.idle",
+  "before": "feet apart, the jezail held upright at her right side with its butt by her boot and the long barrel rising past her headwrap, her left hand loose at the sash, eyes on the right",
+  "new": "feet apart, the very long jezail cradled in the crook of her left arm with its barrel angled up past her headwrap, her right hand on the curved stock at her hip, eyes on the right",
+  "why": "same as dragonkin-woman, westerner-woman and wolfkin-man/firearm: the long gun upright at the right side with its butt by the boot"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-man/firearm",
+  "path": "poses.serious",
+  "before": "feet planted wide, the long musket held upright before him in both fists by the barrel, the grin gone, a hard squint to the right",
+  "new": "feet planted wide, the long musket slung on his back, cracking his big knuckles at chest height, the cheerful grin gone, a hard squint to the right",
+  "why": "same as elf-woman and southerner-woman/firearm: the long gun held upright before him in both hands with a hard stare"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-woman/firearm",
+  "path": "poses.serious",
+  "before": "standing with her feet apart, the musket upright before her, ramming a charge down its barrel with the ramrod, the cool blue eyes hard to the right",
+  "new": "standing with her heels together, the musket grounded upright at her right side, her left hand raised palm-out at shoulder height to halt her marines, chin up, the cool blue eyes hard to the right",
+  "why": "same as wolfkin-woman/firearm: driving the ramrod down the upright barrel"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/firearm",
+  "path": "poses.serious",
+  "before": "feet apart, tipping powder from a small flask into one pistol's pan, the second pistol tucked in her sash, her eyes on the right",
+  "new": "side-on with her feet apart, one wheel-lock pistol sighted to the right at arm's length at shoulder height, the second pistol in her gold sash, the half-smile gone cool, one eye narrowed",
+  "why": "same as westerner-man/firearm: priming the pan with a pinch of powder"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/firearm",
+  "path": "poses.victory",
+  "before": "standing with her feet apart, blowing the smoke off one pistol's muzzle at her lips, the other pistol at her hip, eyes smiling",
+  "new": "hip cocked with her riding boots crossed at the ankle, blowing a kiss to the right from the fingertips of one hand, one wheel-lock pistol held muzzle-up in the other, a wink",
+  "why": "same as orc-man, southerner-woman and easterner-woman/firearm: blowing the smoke off the muzzle (four on this key)"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-woman/firearm",
+  "path": "poses.victory",
+  "before": "standing with her feet together, the jezail upright beside her face, blowing the thin smoke off its long muzzle, eyes half-lidded",
+  "new": "standing with her feet together, the jezail grounded upright beside her, two fingers pressed to her lips and then laid on its long brass-inlaid barrel, eyes half-lidded, a faint unreadable smile",
+  "why": "same as orc-man, northerner-woman and easterner-woman/firearm: blowing the smoke off the muzzle"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-man/firearm",
+  "path": "poses.victory",
+  "before": "standing with his feet apart, the long musket grounded upright beside him, only now pouring powder down its barrel from a horn, a proud grin",
+  "new": "feet planted wide, both huge arms flexed with the fists beside his ears, the long musket slung on his back, chest out, a big cheerful grin",
+  "why": "same as easterner-man/firearm: loading the grounded gun as the win pose; the reload belongs to the gunner who reloads before the smoke clears"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/firearm",
+  "path": "poses.victory",
+  "before": "standing with his feet apart, the musket grounded upright beside him, one pistol twirled on his trigger finger at hip height before it drops back into his sash, a lazy smirk",
+  "new": "standing with his feet apart, the musket grounded upright beside him, biting one gold coin to test it, a lazy lopsided smirk",
+  "why": "same as elf-man/firearm: a pistol spun on the trigger finger at hip height"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/firearm",
+  "path": "poses.leisure",
+  "before": "standing with his feet apart, the musket slung on his back, carving one more tally notch into the haft of the berdysh held upright before him with a small knife",
+  "new": "standing with one boot forward, the musket slung on his back and the berdysh leaning upright against his side, strumming one small three-stringed balalaika at his chest, eyes half-closed",
+  "why": "same as catkin-woman/firearm: carving a mark into his own weapon with a blade"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-woman/firearm",
+  "path": "poses.leisure",
+  "before": "sitting on her heels, the long matchlock leaning upright against her shoulder and the forked gun rest across her knees, playing one small bamboo flute, eyes closed",
+  "new": "sitting on her heels, the long matchlock leaning upright against her shoulder and the forked gun rest across her knees, folding one small paper crane on her thigh, a tiny hidden smile",
+  "why": "same as orc-woman/firearm: playing one small flute or whistle"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/firearm",
+  "path": "poses.rest",
+  "before": {
+   "pose": "standing leaning on the berdysh planted upright before him, both hands folded on its haft and his chin on them, the musket slung on his back, eyes closed",
+   "a": "eyes closed, resting on his hands",
+   "b": "one eye opening, a curt nod"
+  },
+  "new": {
+   "pose": "squatting on his heels with his knees wide, the berdysh leaning upright against his shoulder and the musket slung on his back, eating one heel of black rye bread",
+   "a": "a slow, steady bite",
+   "b": "chewing, the eyes fixed ahead"
+  },
+  "why": "same as easterner-woman/firearm: standing leaning on the planted pole with the chin on the stacked hands, dozing"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/firearm",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting cross-legged on the ground, the musket leaning upright against his shoulder, the head-cloth pulled down over his face, napping in the heat",
+   "a": "asleep, the head-cloth rising with each breath",
+   "b": "one hand lifting the cloth, one lazy eye peeking out"
+  },
+  "new": {
+   "pose": "sitting with his knees drawn up and his forearms on them, the musket leaning upright against his shoulder, the head-cloth pulled down over his face, napping in the heat",
+   "a": "asleep, the head-cloth rising with each breath",
+   "b": "one hand lifting the cloth, one lazy eye peeking out"
+  },
+  "why": "same shape as westerner-woman/firearm: both westerners sitting cross-legged; the nap stays, knees up"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/firearm",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting on the ground with her legs crossed at the knee, leaning back on one hand, both pistols in her gold sash, one silver goblet of wine in her other hand",
+   "a": "a slow sip from the goblet",
+   "b": "the goblet lowered, a warm satisfied sigh"
+  },
+  "new": {
+   "pose": "sitting with her legs stretched out and crossed at the ankles, leaning back on both hands, both pistols in her gold sash, her face tipped up to the sun",
+   "a": "eyes closed, basking",
+   "b": "one eye opened, a lazy knowing smile"
+  },
+  "why": "same as elf-man/firearm: leaning back on one hand sipping; her wine is already in the splash"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-woman/firearm",
+  "path": "poses.work",
+  "before": {
+   "trade": "Smithing",
+   "pose": "standing with her feet apart, the long matchlock and the forked gun rest leaning upright against her shoulder, oiling one company short sword laid across her left forearm with a cloth",
+   "a": "the oiled cloth set at the hilt of the short sword",
+   "b": "the cloth drawn along the short sword, the blade gleaming"
+  },
+  "new": {
+   "trade": "Smithing",
+   "pose": "standing with her feet apart, the long matchlock and the forked gun rest leaning upright against her shoulder, grinding the edge of one company spearhead on a small whetstone held in her left palm",
+   "a": "the spearhead set at the near end of the small whetstone",
+   "b": "the spearhead drawn across the small whetstone, a thin glint along its edge"
+  },
+  "why": "same as easterner-man/firearm: oiling a company blade or barrel laid across the forearm with a cloth"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-woman/unorthodox-ranged",
+  "path": "poses.splash",
+  "before": "mid-stride across the panel, catching a returning boomerang behind her back without looking, the other boomerang twirling on one raised finger, a cool cocky smirk at the viewer",
+  "new": "squatting low on her heels with her knees wide, forearms on her knees, one boomerang hanging loose from each hand, head tilted, a cool cocky smirk at the viewer",
+  "why": "same as elf-man/unorthodox-ranged: running across the panel catching a returning boomerang; the tomboy who never fetches hers waits for it in a squat"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-woman/unorthodox-ranged",
+  "path": "posture",
+  "before": null,
+  "new": "crouching",
+  "why": "the new splash is a squat"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/unorthodox-ranged",
+  "path": "poses.idle",
+  "before": "feet apart, the bolas hanging from his right fist by its knot, the three weights swaying by his knee, his left hand on the spare set coiled at his hip, a cold look right",
+  "new": "feet apart with his weight on his back foot, the three bolas weights clutched together in his right fist at chest height with the cords dangling, his left hand on the spare set at his hip, a cold look right",
+  "why": "same as catkin-woman/unorthodox-ranged: the bolas hanging from the right hand by the thigh with the weights dangling"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/unorthodox-ranged",
+  "path": "poses.idle",
+  "before": "feet apart, the loaded sling hanging from his right hand and swinging in a small lazy circle by his knee, the left hand on the bullet pouch, a cheeky grin to the right",
+  "new": "feet apart, the sling's two cords gathered in his right hand with the empty pouch hanging folded at his hip, his left hand rummaging in the bullet pouch on his belt, a cheeky grin to the right",
+  "why": "same as easterner-man/unorthodox-ranged: the weapon swung in a small circle below the hand"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/unorthodox-ranged",
+  "path": "poses.serious",
+  "before": "feet apart, the sling pulled taut between both fists at chest height with one lead bullet in its pouch, the grin gone, the eyes narrowed to the right",
+  "new": "feet planted apart, the loaded sling whirling in a tight circle beside his head at head height, the cheeky grin gone, eyes narrowed to the right",
+  "why": "same as easterner-man/unorthodox-ranged: the cord pulled taut between both fists at chest height"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-man/unorthodox-ranged",
+  "path": "poses.serious",
+  "before": "feet planted apart, the lazy grin gone, one coconut held up at eye level in his right hand, squinting past it to the right, the net bag of coconuts in his left",
+  "new": "feet planted apart, one coconut cupped in his right hand and drawn back at his hip, the net bag of coconuts hanging from his left fist, the lazy grin gone flat, half-lidded eyes cold on the right",
+  "why": "same as elf-man/unorthodox-ranged: the throwable held up at eye level and sighted past"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/unorthodox-ranged",
+  "path": "poses.serious",
+  "before": "feet apart and head lowered, the bolas hanging still from his fist, glaring right from under his brows with cold contempt",
+  "new": "feet apart and head lowered, the bolas swung once in a slow low circle by his right knee, the left fist clenched, glaring right from under his brows with cold contempt",
+  "why": "same as catkin-woman/unorthodox-ranged: the bolas hanging still from the fist with a hard stare"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/unorthodox-ranged",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting with her legs folded to one side, the fishing rod laid across her lap, one smoked fish on a stick in her hand",
+   "a": "a bite taken from the smoked fish",
+   "b": "chewing happily, the eyes closed"
+  },
+  "new": {
+   "pose": "standing with her feet together, the fishing rod leaning upright against her shoulder, dozing on her feet and swaying a little",
+   "a": "eyes closed, the head drooping",
+   "b": "snapping awake, a sweet dreamy smile"
+  },
+  "why": "same as westerner-woman/unorthodox-ranged: sitting with the legs folded to one side, eating"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/unorthodox-ranged",
+  "path": "poses.rest",
+  "before": {
+   "pose": "kneeling back on his heels, the sling looped round his wrist, tearing into one round of flatbread",
+   "a": "a big bite torn off the flatbread",
+   "b": "chewing, still giggling at something"
+  },
+  "new": {
+   "pose": "kneeling back on his heels, the sling looped round his wrist, his hands on his thighs, dozing with his chin sunk on his chest",
+   "a": "chin on his chest, a soft snore",
+   "b": "jerking awake with a snort and a cheeky grin"
+  },
+  "why": "same food as westerner-woman/unorthodox-ranged: both Romans eating bread; the kneel stays, the bread goes"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/fire-magic",
+  "path": "poses.splash",
+  "before": "feet apart, the blackened staff held out along the panel's diagonal, its ember barely glowing, his other hand cupped to his ear as if waiting for applause, a smug grin at the viewer",
+  "new": "sitting back on the ground propped on one elbow, legs stretched out and crossed at the ankles, the blackened staff laid along his side, one tiny flame on a lifted fingertip, a smug pretty smile at the viewer",
+  "why": "same shape as westerner-woman/fire-magic: both Romans standing with the staff held along the panel's diagonal; the lazy pretty-boy lounges"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/fire-magic",
+  "path": "posture",
+  "before": null,
+  "new": "sitting",
+  "why": "the new splash is seated"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-woman/fire-magic",
+  "path": "poses.splash",
+  "before": "throwing her head back in a laugh with one foot kicked up behind her, the torch-staff swung out to the side in one hand, a long rain of sparks arcing off it across the panel",
+  "new": "swinging round the torch-staff planted upright: one hand gripping it at head height, her body leaning out to the side, one sandal hooked behind the shaft, sparks raining off its head, laughing at the viewer",
+  "why": "same as southerner-man/fire-magic: on one foot with the other leg kicked up behind, arched back, the fire weapon swung out"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/fire-magic",
+  "path": "poses.splash",
+  "before": "lounging back on one hip with his feet apart, the iron fire tongs twirled in one hand, a ball of flame bouncing on his other palm, steam curling off his shoulders, a sly heated smile at the viewer",
+  "new": "weight on one clog with his feet apart, one hand rubbing the white towel round his neck, the iron fire tongs dangling from the other, steam rising off his bare chest, a sly heated wink at the viewer",
+  "why": "same as southerner-woman and orc-woman/fire-magic: standing hip-cocked with a flame on one palm and an item held up in the other"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/fire-magic",
+  "path": "poses.splash",
+  "before": "chin raised imperiously, standing with one heeled boot forward, the glowing firebird feather held up beside her face like a fan, a ring of fire curling round her in the shape of spread wings, a proud smile at the viewer",
+  "new": "floating a hand above the ground as if seated on an invisible throne, ankles crossed, the glowing firebird feather held up beside her face like a fan, wings of fire spreading behind her, a proud smile at the viewer",
+  "why": "same as elf-woman/fire-magic: chin up with one heeled foot forward, the fire focus held up at the face like a scepter"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/fire-magic",
+  "path": "poses.idle",
+  "before": "feet apart with his weight on one hip, the iron fire tongs hanging from his right hand, a ball of flame bobbing on his left palm, a sly smile to the right",
+  "new": "feet apart with his weight on one hip, the iron fire tongs clacked open and shut in his right hand at his hip, his left thumb hooked in his bath drawers, a sly smile to the right",
+  "why": "same as elf-man/fire-magic: a small flame held palm-up at chest height"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-woman/fire-magic",
+  "path": "poses.idle",
+  "before": "weight on one hip, the gold-capped staff upright at her right side, its fire ball beside her head, a small ember cupped on her left palm, a smouldering look to the right",
+  "new": "feet apart, the gold-capped staff upright at her right side, her left hand spread dramatically over one eye with embers curling between the fingers, a smouldering look to the right",
+  "why": "same as westerner-man/fire-magic: the staff upright at the side and a small flame on the other hand"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/fire-magic",
+  "path": "poses.idle",
+  "before": "standing with her heels together, the firebird feather held upright in her right hand at chest height with little sparks dripping off it, her left hand on her hip, chin up",
+  "new": "standing with her heels together, the firebird feather held open before her lower face like a fan, her proud eyes over it to the right, her left hand resting at her waist",
+  "why": "same as elf-woman/fire-magic: chin up, the fire focus held upright with the other hand on the hip"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-woman/fire-magic",
+  "path": "poses.serious",
+  "before": "feet planted apart, the staff thumped upright beside her, her free hand clenched into a fist wreathed in fire at chest height, the dark eyes blazing to the right",
+  "new": "feet planted apart, the staff thumped upright beside her, her free hand clamped round her own wrist as fire crawls up her arm, as if holding back the mountain inside, the dark eyes blazing to the right",
+  "why": "same as elf-man and catkin-man/fire-magic: a fist clenched at chest height wreathed in fire"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-man/fire-magic",
+  "path": "poses.serious",
+  "before": "feet planted wide, the fire-knife held upright before his face with both ends roaring, the grin gone fierce, glaring to the right through the flames",
+  "new": "a low wide crouch on his bare feet, the fire-knife held angled behind his back in his right hand with both ends roaring, his left palm out flat to the right, the grin gone fierce",
+  "why": "same as catkin-woman/fire-magic: the weapon held upright before the face, glaring through its flames"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/fire-magic",
+  "path": "poses.victory",
+  "before": "standing with his feet apart, the iron fire tongs tucked under one arm, blowing a little curl of flame off one fingertip, a sly wink",
+  "new": "leaning back on his heels with his hands clasped behind his head, the iron fire tongs hooked in the waistband of his bath drawers, steam curling off his shoulders, a lazy sly grin",
+  "why": "same as elf-man/fire-magic: blowing the flame off one fingertip"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/fire-magic",
+  "path": "poses.leisure",
+  "before": "standing with her weight on one hip, the firebird feather in one hand, admiring her own reflection in one small gold hand mirror held up in the other",
+  "new": "standing with her weight on one hip, the firebird feather tucked into her kokoshnik, opening one painted matryoshka doll in both hands at chest height, a pleased little smile",
+  "why": "same as westerner-man/fire-magic: admiring herself in one small hand mirror; the mirror stays with the narcissist"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-man/fire-magic",
+  "path": "poses.leisure",
+  "before": "standing with his feet apart, the fire-knife held upright beside him with one end burning, roasting one small skewer of fish over its flame, eyes half-closed",
+  "new": "standing with his feet apart, the fire-knife held upright beside him with its flames out, playing one small bamboo nose flute, eyes half-closed",
+  "why": "same as catkin-man/fire-magic: roasting a snack on a stick over his own flame"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-woman/fire-magic",
+  "path": "poses.rest",
+  "before": {
+   "pose": "standing with her feet apart, leaning on the torch-staff planted slanted beside her, one roasted sweet potato in her other hand",
+   "a": "blowing on the hot sweet potato",
+   "b": "a big happy bite of the sweet potato"
+  },
+  "new": {
+   "pose": "standing with her feet apart, leaning on the torch-staff planted slanted beside her, one sweet hotteok pancake in a paper wrap in her other hand",
+   "a": "a big bite, syrup on her chin",
+   "b": "licking the syrup off her lip, a huge grin"
+  },
+  "why": "same as elf-woman/fire-magic: blowing on one roasted sweet potato"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/fire-magic",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting sideways on the ground with his legs folded, the staff upright against his shoulder, picking seeds from one split pomegranate",
+   "a": "one red seed popped between his lips",
+   "b": "a bored, pretty pout, chewing"
+  },
+  "new": {
+   "pose": "sitting cross-legged, the staff leaning upright against his shoulder, picking seeds from one split pomegranate held in his lap",
+   "a": "one red seed popped between his lips",
+   "b": "a bored, pretty pout, chewing"
+  },
+  "why": "same shape as westerner-woman/fire-magic: both Romans sitting sideways with the legs folded; her slit stola keeps the folded legs"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/fire-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Cooking",
+   "pose": "standing with his feet apart, toasting one round flatbread held on the oven poker's flaming tip at chest height, turning it slowly",
+   "a": "the round flatbread held on the oven poker's tip in the flames",
+   "b": "the round flatbread turned over on the oven poker's tip, browned"
+  },
+  "new": {
+   "trade": "Cooking",
+   "pose": "standing with his feet apart, the oven poker leaning upright against his belly, kneading one lump of rye dough on his left palm with his right fist, half asleep",
+   "a": "the fist pressed into the lump of rye dough, eyes drooping",
+   "b": "the rye dough folded over on his palm, a slow yawn"
+  },
+  "why": "same as elf-woman, dragonkin-woman and easterner-woman/fire-magic: toasting food over his own flame (four on this key)"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-woman/fire-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Cooking",
+   "pose": "standing with her feet apart, the torch-staff leaning slanted against her shoulder, grilling one bunch of meat skewers over a small flame cupped in her left palm",
+   "a": "the skewers held over the flame in her palm",
+   "b": "the skewers turned over the flame, sizzling, a happy sniff"
+  },
+  "new": {
+   "trade": "Cooking",
+   "pose": "standing with her feet apart, the torch-staff leaning slanted against her shoulder, shaping one rice ball between her palms at chest height, humming",
+   "a": "the rice ball cupped and pressed between her palms",
+   "b": "the rice ball held up round and finished, a huge grin"
+  },
+  "why": "same as elf-woman, dragonkin-woman and northerner-man/fire-magic: grilling food over her own flame"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-woman/fire-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the staff leaning upright beside her, warming one clay jug of wine over a flame on her palm to serve at the tavern",
+   "a": "the clay jug held over the palm flame, steam rising",
+   "b": "the steaming wine poured from the jug into one cup"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the staff leaning upright beside her, writing in one company ledger held open on her forearm with a reed pen, signing each page with a grand flourish",
+   "a": "the reed pen running down the ledger's column",
+   "b": "a grand looping signature dashed across the ledger page, a proud smirk"
+  },
+  "why": "same as southerner-woman/fire-magic: pouring from one clay jug into a cup at the tavern"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-woman/frost-magic",
+  "path": "poses.splash",
+  "before": "drifting sideways a hand's width above the ground with her toes pointed down, her long hair and sleeves streaming in a swirl of snow, the frost wand held loosely at her side, a cold look at the viewer",
+  "new": "standing with her geta together, half-turned, one long sleeve raised to hide her lower face, a breath of frost blowing past it, the frost wand loose in her other hand, cold eyes on the viewer over the sleeve",
+  "why": "same as elf-woman/frost-magic: floating above the ground with the toes pointed down and the focus held at the side"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/frost-magic",
+  "path": "poses.splash",
+  "before": "a slow turning step across the panel, the frost brush swept out low to one side, a long trail of ice crystals curling up from its tip in a spiral, the robe's sleeves swirling, a cool stare at the viewer",
+  "new": "back straight and feet apart, writing one large frosted character in the air at face height with the frost brush, his other hand holding back his long sleeve, ice glittering along the stroke, a cool stare at the viewer",
+  "why": "same as dragonkin-man/frost-magic: a slow turning step sweeping the focus in an arc that leaves a trail of ice crystals"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/frost-magic",
+  "path": "poses.splash",
+  "before": "turning on one heel with the full skirt swirling, the crystal staff upright in her left hand, snowflakes and ice shards spiralling off her raised right palm, a sly smile at the viewer",
+  "new": "one shoulder leaned into the tall black staff planted upright beside her, her heeled boots crossed at the ankle, one gloved hand on her hip, snow drifting round her gown, a sly heavy-lidded smile at the viewer",
+  "why": "same as dragonkin-man/frost-magic and easterner-man's old line: turning on one heel with the skirts swirling"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/frost-magic",
+  "path": "poses.idle",
+  "before": "side-on to the right with her feet together, the crystal staff upright at her side in her left hand, frost curling off the fingers of her right hand at her waist, a calm smile",
+  "new": "side-on to the right, the tall black staff carried slanted forward in her left hand like a walking staff, her right hand lifting the full skirt a little off the ground, a sly calm smile",
+  "why": "same as elf-woman and southerner-woman/frost-magic: the staff upright at the side and a little frost over the other palm"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-woman/frost-magic",
+  "path": "poses.idle",
+  "before": "feet together, the silver staff upright at her side in her left hand, her right hand at her chest with one small snowflake spinning above the palm, serene, facing right",
+  "new": "feet together, the silver staff upright at her side in her left hand, her right hand raised before her chest in a calm mudra with two fingers up, eyes half-closed, facing right",
+  "why": "same as elf-woman and northerner-woman/frost-magic: the staff upright at the side and a snowflake spinning over the other palm"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-woman/frost-magic",
+  "path": "poses.idle",
+  "before": "standing with her geta together, the frost wand held point-down at her side, her free hand tucked into the fur-trimmed shawl, a cold breath of frost curling from her lips",
+  "new": "standing with her geta together, her long sleeves folded over each other at her waist with the frost wand's crystal tip peeking out of them, a cold breath of frost curling from her lips to the right",
+  "why": "same as easterner-man/frost-magic: the focus held point-down at the side, the free hand tucked in the sleeve or shawl"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/frost-magic",
+  "path": "poses.attack",
+  "before": "the rune staff swung out level to the right from a wide stance, a row of jagged ice spikes bursting up from the ground in a line to the right end of the box",
+  "new": "from a wide stance on the left, the rune staff thrust out to the right, one huge jagged ice lance launched from its crystal, streaking level to the right and shattering at the far end of the box",
+  "why": "same as dragonkin-woman, elf-woman and orc-man/frost-magic: a row of ice spikes bursting up along the ground"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/frost-magic",
+  "path": "poses.serious",
+  "before": "feet planted wide, the rune staff held upright before him at arm's length in one gauntlet, frost creeping up his arm, a cold glare right",
+  "new": "feet planted wide, the rune staff slammed upright beside him, his free gauntlet pulling the white fur mantle closed across his chest, a cold glare to the right that does not slip",
+  "why": "same as dragonkin-man/frost-magic: the staff held upright before him in one fist with frost creeping up it"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/frost-magic",
+  "path": "poses.serious",
+  "before": "feet apart, the cane held upright before his chest in both gloved hands with frost crawling up its shaft, the silver teapot hooked on one finger, the warm smile gone cold",
+  "new": "feet apart, the silver teapot set down by his boot, the cane pointed to the right at chest height with frost crawling off its silver cap, the warm smile gone cold",
+  "why": "same as catkin-man and wolfkin-woman/frost-magic: the focus held upright before the chest in both hands"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-woman/frost-magic",
+  "path": "poses.serious",
+  "before": "feet planted apart on her skate blades, the frost wand pointed down at the ground before her, a ring of frost spreading round her boots, the grin gone, the eyes narrow to the right",
+  "new": "a low speed-skater's crouch on her blades, one hand reaching forward, the frost wand drawn back at her hip, the grin gone, the eyes narrow to the right",
+  "why": "same as easterner-woman/frost-magic: the wand pointed down with frost spreading round the boots"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/frost-magic",
+  "path": "poses.victory",
+  "before": "standing with his feet together, tucking the frost brush into his sleeve, turning his chin aside with a cold little 'hmph'",
+  "new": "standing with his feet together, writing one last small frosted character in the air at chest height with the frost brush, the faintest satisfied smile",
+  "why": "same as northerner-man, easterner-woman and wolfkin-man/frost-magic: turning the face away with a huff (four on this key)"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-woman/frost-magic",
+  "path": "poses.victory",
+  "before": "standing with her geta together, turning her face away and flicking a little frost off her fingertips, the frost wand at her side",
+  "new": "standing with her geta together, the frost wand at her side, one small snow rabbit with red berry eyes sitting on her open palm at chest height, a tiny hidden smile",
+  "why": "same as northerner-man, easterner-man and wolfkin-man/frost-magic: turning the face away with a huff"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/frost-magic",
+  "path": "poses.victory",
+  "before": "feet together, the crystal staff upright at her side in her left hand, blowing a gentle kiss of snowflakes off her right gloved palm at chest height",
+  "new": "standing with her feet together, the tall black staff upright at her side, wagging one gloved finger to the right in a fond scold, a sly heavy-lidded smile",
+  "why": "same as wolfkin-woman/frost-magic: blowing a puff of snowflakes to the right; the scold is her twist"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-woman/frost-magic",
+  "path": "poses.victory",
+  "before": "feet together, the silver staff upright at her side, eyes closed, one fingertip catching a single falling snowflake at chest height, a faint smile",
+  "new": "standing with her feet together, the silver staff upright in the crook of her arm, palms pressed together at her chest in a calm bow, eyes closed",
+  "why": "same as elf-man/frost-magic: one snowflake on a raised fingertip at chest height"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/frost-magic",
+  "path": "poses.leisure",
+  "before": "standing with his feet together, the cane hooked over his arm and the teapot set by his boot, reading one small book of poetry held in his gloved hand, a gentle smile",
+  "new": "standing with his feet together, the cane hooked over his arm and the teapot set by his boot, winding one silver pocket watch held at chest height, a gentle smile",
+  "why": "same as easterner-man/frost-magic: reading poetry; the poem stays with the poet"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-woman/frost-magic",
+  "path": "poses.leisure",
+  "before": "standing with her feet together, the silver staff leaning upright against her shoulder, shaping one small ice flower in her cupped hands at chest height",
+  "new": "standing with her feet together, the silver staff leaning upright against her shoulder, counting the beads of one prayer mala through her fingers at chest height, lips moving softly",
+  "why": "same as wolfkin-man/frost-magic: shaping one ice flower in the hands"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/frost-magic",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting with his legs folded to one side, the frost brush laid on his knee, warming his pale hands round one cup of hot barley tea, steam rising",
+   "a": "breathing on his cold hands round the cup",
+   "b": "a small sip, the eyes closing"
+  },
+  "new": {
+   "pose": "sitting cross-legged, the frost brush laid across his knees, breathing warmth into his cold pale hands cupped before his mouth",
+   "a": "breathing into the cupped hands, eyes on the right",
+   "b": "rubbing the hands together, the eyes closing"
+  },
+  "why": "same as elf-woman, northerner-woman and wolfkin-woman/frost-magic: sitting with the legs folded to one side; and his tea repeated westerner-man's"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/frost-magic",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting on the ground with his legs out crossed at the ankle, the cane leaning against his shoulder and the silver teapot beside his hip, sipping from one teacup held on its saucer",
+   "a": "a small sip from the teacup",
+   "b": "the teacup lowered to its saucer, a contented sigh in his beard"
+  },
+  "new": {
+   "pose": "standing at ease with his heels together, the cane hooked over his forearm and the silver teapot in that hand, sipping from one teacup on its saucer held in the other",
+   "a": "a small sip from the teacup",
+   "b": "the teacup lowered to its saucer, a contented sigh in his beard"
+  },
+  "why": "same as southerner-man/frost-magic: sitting with the legs out crossed at the ankle, a cup in both hands"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/frost-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Tailoring",
+   "pose": "standing with her feet apart, the crystal staff leaning upright against her shoulder, stitching the hem of one folded cloth",
+   "a": "one folded cloth in her left hand at her waist, the needle in her right hand drawn up at chin height, the thread taut",
+   "b": "the needle in her right hand pushed down into the folded cloth at her waist"
+  },
+  "new": {
+   "trade": "Tailoring",
+   "pose": "standing with her feet apart, the tall black staff leaning upright against her shoulder, spinning wool on one drop spindle twirling by her knee, a tuft of wool in her left hand",
+   "a": "the drop spindle twirled by her knee, the yarn drawn out from the tuft",
+   "b": "the spun yarn wound onto the drop spindle at her waist, a pleased smile"
+  },
+  "why": "same as orc-woman/frost-magic: stitching cloth with the needle held up at chin height"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/frost-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Leadership",
+   "pose": "standing with his feet apart, the rune staff upright in his left gauntlet, sealing one hiring contract held on his right forearm with a frost-rimed signet ring",
+   "a": "the signet ring raised above the hiring contract on his forearm",
+   "b": "the signet ring pressed into the hiring contract, a frosty seal left behind"
+  },
+  "new": {
+   "trade": "Leadership",
+   "pose": "standing with his feet apart, the rune staff upright in his left gauntlet, ringing one brass hand bell to call the guild masters to his hall",
+   "a": "the brass hand bell lifted at chest height",
+   "b": "the brass hand bell swung down ringing, a gruff scowl"
+  },
+  "why": "same as dragonkin-man/frost-magic: pressing a ring into the wax seal of a letter"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-man/frost-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with his felt boots apart, pouring rose syrup from one small jug into the brass sherbet cup, then frosting it with a fingertip until it sets",
+   "a": "the small jug tipped over the brass sherbet cup",
+   "b": "one fingertip touched to the brass sherbet cup, frost blooming, the jug at his hip, a delighted grin"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with his felt boots apart, freezing one brass sherbet cup of rose syrup between both palms at chest height to serve it",
+   "a": "both palms clapped round the brass sherbet cup, frost blooming",
+   "b": "the set sherbet in the brass cup held out to the right, a delighted grin"
+  },
+  "why": "same as westerner-man/frost-magic: pouring from a jug or pot into a cup to serve"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/lightning-magic",
+  "path": "poses.splash",
+  "before": "planted with his feet wide and leaning back, the oak staff thrust up into the air with a lightning bolt crashing down onto its tip, his copper mane blasted up, whooping at the viewer with a huge grin",
+  "new": "springing up off one boot with the other knee kicked up, the oak staff swung up in both fists like a bell clapper, a ring of lightning bursting round its tip, his copper mane frizzed, whooping at the viewer",
+  "why": "same as wolfkin-man/lightning-magic: the staff thrust straight up drawing a bolt down onto its tip"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/lightning-magic",
+  "path": "poses.splash",
+  "before": "floating a hand's width above the ground with her bare feet pointed, the twisted silver staff held out to the side with forked lightning crawling down it, her hair lifting with static, a calm unblinking stare at the viewer",
+  "new": "kneeling on her heels with her back straight, the twisted silver staff laid across her thighs, forked light crawling over her bare shoulders, her eyes gone white with lightning, a calm unblinking stare at the viewer",
+  "why": "same as elf-woman, wolfkin-man and wolfkin-woman/lightning-magic: floating above the ground (four floats on this key)"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/lightning-magic",
+  "path": "posture",
+  "before": null,
+  "new": "kneeling",
+  "why": "the new splash kneels"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/lightning-magic",
+  "path": "poses.splash",
+  "before": "running across the panel in a long joyful stride, the crackling war club swung out wide in one fist, the other arm flung back, the wolf-fur mantle streaming, shouting with joy at the viewer",
+  "new": "feet planted wide, one arm curled in a biceps flex beside his head with blue lightning crawling over it, the crackling war club hanging head-down from the other fist by his leg, shouting with joy at the viewer",
+  "why": "same as easterner-man/lightning-magic: running across the panel with the weapon swung out and the other arm flung back"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/lightning-magic",
+  "path": "poses.idle",
+  "before": "bouncing on his toes with his feet apart, the ribboned staff held upright in his right hand, violet sparks jumping between the fingers of his left, grinning to the right",
+  "new": "up on the balls of his feet in a runner's lean toward the right, the ribboned staff held low and slanted back in his right hand, his left arm cocked at his side, crackling, an eager grin",
+  "why": "same as northerner-man and catkin-man/lightning-magic: bouncing with the staff upright in one hand and sparks between the other hand's fingers"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/lightning-magic",
+  "path": "poses.idle",
+  "before": "bouncing on his toes with his feet apart, the oak staff upright in his right fist with little sparks popping off its copper bands, his left hand snapping sparks between its fingers, beaming right",
+  "new": "feet apart, the oak staff held upright before him in both fists like a bell rope, sparks popping off its copper bands, beaming to the right",
+  "why": "same as easterner-man and catkin-man/lightning-magic: the staff upright in one hand and sparks snapped between the other hand's fingers"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/lightning-magic",
+  "path": "poses.idle",
+  "before": "standing barefoot with her feet together, the silver staff upright at her side in her left hand, small sparks jumping between the fingers of her right hand at her waist",
+  "new": "standing barefoot with her feet together, the silver staff upright in her left hand, her right arm folded across her waist, her head tilted as if listening to distant thunder, a calm stare to the right",
+  "why": "same as catkin-man and easterner-man/lightning-magic: the staff upright at the side and sparks jumping between the other hand's fingers"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/lightning-magic",
+  "path": "poses.attack",
+  "before": "a ground smash to the right, the war club slammed down on the ground ahead of him in both fists, a jagged line of blue lightning racing along the ground to the end of the box",
+  "new": "a big sidearm swing of the war club out to the right from a wide stance, its crackling head flinging one jagged blue bolt that forks out to the right and ends inside the box",
+  "why": "same as southerner-man/lightning-magic: a blow on the ground with a line of lightning racing along it to the right"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/lightning-magic",
+  "path": "poses.serious",
+  "before": "feet apart, one finger pointed to the right with a spark at its tip, the oak staff upright in his other fist, the grin gone fierce",
+  "new": "feet apart, his copper mane standing up with static, the oak staff tilted forward in both fists with its copper tip sparking toward the right, the grin gone fierce",
+  "why": "same as elf-woman/lightning-magic: a finger pointed to the right with a spark charging at its tip"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/lightning-magic",
+  "path": "poses.serious",
+  "before": "crouched low on wide feet with one palm flat on the ground, the war club gripped back at his side and crackling, the eyes fixed right like a hunter's",
+  "new": "feet planted wide, the crackling war club slapped into his open left palm at chest height, the eyes fixed right like a hunter's",
+  "why": "same as easterner-man/lightning-magic: crouched low with one hand on the ground"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/lightning-magic",
+  "path": "poses.victory",
+  "before": "hopping from foot to foot in a little dance, the oak staff upright in one fist, sparks popping off its tip, a huge grin",
+  "new": "standing with his feet apart, the oak staff clamped under one arm, both hands cupped round his mouth whooping to the right as if waking the camp, sparks popping off his hair",
+  "why": "same as easterner-man/lightning-magic: hopping on his feet in a little dance"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/lightning-magic",
+  "path": "poses.leisure",
+  "before": "standing with his feet apart, the oak staff leaning upright against his shoulder, catching tiny sparks in one cupped palm like fireflies, giggling",
+  "new": "standing with his feet apart, the oak staff leaning upright against his shoulder, polishing one small brass hand bell with his thumb and grinning at his reflection in it",
+  "why": "same as catkin-man/lightning-magic: catching tiny sparks like fireflies"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/lightning-magic",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting on the ground with his knees drawn up and his arms round them, the oak staff leaning upright against his shoulder, his copper hair still frizzed",
+   "a": "panting, grinning",
+   "b": "a hiccup with a little spark"
+  },
+  "new": {
+   "pose": "sitting back on his heels with his knees wide, both big hands on his thighs, the oak staff leaning upright against his shoulder, his copper hair still frizzed",
+   "a": "panting, grinning",
+   "b": "a hiccup with a little spark"
+  },
+  "why": "same as catkin-woman, easterner-man and orc-man/lightning-magic: sitting with the knees drawn up and the arms round them"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-woman/lightning-magic",
+  "path": "poses.rest",
+  "before": {
+   "pose": "curled up on her side on the ground with her knees drawn in, the sheer robe pulled round her, the forked staff hugged against her, dozing",
+   "a": "asleep, a smug little smile",
+   "b": "a sigh, one small spark crackling in her hair"
+  },
+  "new": {
+   "pose": "standing with her weight on one hip, leaning on the forked staff planted beside her, fanning herself lazily with her free hand",
+   "a": "fanning slowly, eyes half-lidded",
+   "b": "a smug yawn behind her fingers"
+  },
+  "why": "same as easterner-woman/lightning-magic: curled up asleep on her side hugging her gear"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/lightning-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing barefoot with her feet together, the staff leaning upright against her shoulder, writing in one record ledger held open on her forearm with a quill",
+   "a": "the quill set at the top of the page in the ledger",
+   "b": "the quill drawn across to the end of the line in the ledger"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing barefoot with her feet together, the staff leaning upright against her shoulder, stamping one record sheet held flat on her forearm with a small brass seal",
+   "a": "the small brass seal lifted over the record sheet on her forearm",
+   "b": "the small brass seal pressed onto the record sheet, a calm nod"
+  },
+  "why": "same as orc-woman/lightning-magic: writing notes in a journal or ledger (a relic would repeat her own elemental-magic work)"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/dark-magic",
+  "path": "poses.splash",
+  "before": "leaning back theatrically on one heel, the scroll of death poems unrolling from one raised hand down to the ground, black shadow pouring from its ink, the brush in his other hand, a contemptuous sneer at the viewer",
+  "new": "kneeling on his heels with his back straight, the open scroll of death poems across his knees, the brush poised over it dripping black shadow, eyes raised to the viewer with a contemptuous sneer",
+  "why": "same as dragonkin-man/dark-magic: a long scroll unrolling from one raised hand down to the ground"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/dark-magic",
+  "path": "posture",
+  "before": null,
+  "new": "kneeling",
+  "why": "the new splash kneels"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-man/dark-magic",
+  "path": "poses.splash",
+  "before": "weight back on one heel and his feet apart, his shadow rising behind him into two huge grasping black hands, one palm offering the viewer a small crate drawn from it, a sly crooked smile",
+  "new": "weight back on one heel, his arms folded in his wide sleeves, his shadow rising behind him into two huge black hands that hold one small crate up beside his head, a sly crooked smile at the viewer",
+  "why": "same as elf-man, northerner-man and westerner-man/dark-magic: something offered to the viewer on one flat palm"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/dark-magic",
+  "path": "poses.splash",
+  "before": "chin raised on spread feet, one ringed hand held out palm-up with black shadow tendrils curling up from it like a bouquet for the viewer, the other hand on his hip, a cruel amused smirk",
+  "new": "a slow courtly bow on feet planted apart, one ringed hand on his chest, the other arm swept out to the side with black shadow tendrils trailing from its fingers, eyes up on the viewer with a cruel amused smirk",
+  "why": "same as elf-man, northerner-man and southerner-man/dark-magic: one palm held out to the viewer with the magic rising from it"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/dark-magic",
+  "path": "poses.idle",
+  "before": "standing straight with his heels together, the iron box tucked in the crook of his left arm, black frost-smoke curling from his right hand low at his side, half-lidded eyes to the right",
+  "new": "heels together, the locked iron box held before his chest in both gloved hands like a reliquary, black frost-smoke seeping between his fingers, half-lidded eyes to the right",
+  "why": "same as dragonkin-woman/dark-magic: the focus tucked under one arm and the magic curling from the low other hand"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/dark-magic",
+  "path": "poses.idle",
+  "before": "feet apart with his weight on one leg, the left hand on his hip, black shadow tendrils curling from the ringed right hand held low at his side, a cruel smirk to the right",
+  "new": "feet apart with his weight on one leg, a thin black shadow coiled round his right forearm like a pet snake with its head at his wrist, the left hand on his hip, a cruel smirk to the right",
+  "why": "same as dragonkin-woman and northerner-man/dark-magic: the magic curling from the low hand at the side"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/dark-magic",
+  "path": "poses.serious",
+  "before": "feet apart, one ringed hand slowly closing into a fist at chest height, the shadow tendrils tightening round his wrist like a noose, the smirk gone, the eyes cold",
+  "new": "feet apart, chin raised, his hands clasped behind his back, one shadow tendril rising from his heel and coiling up before him like a cobra, the smirk gone, eyes cold to the right",
+  "why": "same as elf-woman/dark-magic: one hand slowly closing into a fist round the magic"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/dark-magic",
+  "path": "poses.leisure",
+  "before": "standing with his heels together, the iron box tucked under one arm, reading one long scroll of debts owed to him, tracing a name with one gloved finger, smiling thinly",
+  "new": "standing with his heels together, the iron box tucked under one arm, turning one small golden egg in his gloved fingers at eye level, smiling thinly at it",
+  "why": "same as orc-man/dark-magic: going over a list of names owed to him"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/dark-magic",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting very straight on the ground with his legs folded to one side, the iron box in his lap, both hands folded on its lid, the eyes closed",
+   "a": "eyes closed, utterly still",
+   "b": "a thin smile curling, the eyes still closed"
+  },
+  "new": {
+   "pose": "sitting on the ground with his legs stretched out and crossed at the ankles, the iron box on his thighs, his gloved fingers drumming slowly on its lid",
+   "a": "the fingers drumming, eyes closed",
+   "b": "the drumming stopped, a thin smile"
+  },
+  "why": "same as dragonkin-man/dark-magic: sitting very straight with the legs folded to one side, hands folded, eyes closed"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-woman/dark-magic",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting with her legs folded to one side, her cheek propped on one hand, eyes half-closed, the eye charm swinging slowly from her other hand on its chain",
+   "a": "the eye charm swung to the left",
+   "b": "the eye charm swung to the right, a lazy smile"
+  },
+  "new": {
+   "pose": "standing with her ankles crossed, the eye charm hanging from her wrist, sipping from one small glass of cloudy anise liqueur",
+   "a": "a slow sip from the small glass",
+   "b": "the glass lowered, a slow calculating smile"
+  },
+  "why": "same as wolfkin-woman/dark-magic: sitting with the legs folded to one side and the cheek propped on one hand"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/dark-magic",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting sideways with his legs folded, leaning on one hand, one black shadow tendril curling over him and fanning him like a palm leaf",
+   "a": "the shadow tendril fanning slowly, the eyes half-lidded",
+   "b": "a lazy, satisfied sigh, the eyes closed"
+  },
+  "new": {
+   "pose": "sitting on the ground with one knee up and his ringed arm draped over it, one black shadow tendril curling over him and fanning him like a palm leaf",
+   "a": "the shadow tendril fanning slowly, the eyes half-lidded",
+   "b": "a lazy, satisfied sigh, the eyes closed"
+  },
+  "why": "same shape as dragonkin-man, wolfkin-woman and others/dark-magic: six rests sitting with the legs folded to one side; the fanning shadow stays"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-woman/elemental-magic",
+  "path": "poses.splash",
+  "before": "floating cross-legged a hand's width above the ground, the robe pooled round her, the four small orbs of flame, water, stone and wind orbiting her open palm, her other hand pushing up her spectacles, an owlish blink at the viewer",
+  "new": "shoulders hunched and feet together, one hand raised to shade her squinting eyes from the daylight, the four small orbs of flame, water, stone and wind circling her other palm, an owlish blink at the viewer",
+  "why": "same as orc-man/elemental-magic: floating cross-legged above the ground with the elements over the palms (six floats on this key)"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-woman/elemental-magic",
+  "path": "poses.splash",
+  "before": "lounging back in mid-air on a cushion of swirling wind, bare legs crossed at the ankle, uncorking one calabash gourd, the other three dangling from her wrist, a lazy smile at the viewer",
+  "new": "sitting with her legs stretched out and crossed at the ankles, leaning back on one hand, pulling the cork from one calabash gourd with her teeth, a breeze tossing her hair, a lazy smile at the viewer",
+  "why": "same as elf-man/elemental-magic: reclining in mid-air as if on an invisible seat"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-woman/elemental-magic",
+  "path": "posture",
+  "before": null,
+  "new": "sitting",
+  "why": "the new splash is seated"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/elemental-magic",
+  "path": "poses.splash",
+  "before": "posed on crossed feet, one gloved hand lifted at shoulder height with the four small lights of fire, ice, wind and stone circling it, ribbons of green-and-violet aurora looping round her body, a faraway half-smile at the viewer",
+  "new": "feet apart, both arms raised to draw a curtain of green-and-violet aurora down from above her head, the four small lights of fire, ice, wind and stone spilling out of it round her, a faraway half-smile at the viewer",
+  "why": "same as wolfkin-woman/elemental-magic: one hand lifted with the four lights circling it; and catkin-woman's ribbons looped round the body"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/elemental-magic",
+  "path": "poses.idle",
+  "before": "feet apart, leaning lightly on the gourd-topped staff upright at his right side, his left hand stroking his long white beard, the five orbs circling slowly at his waist",
+  "new": "feet apart, the gourd-topped staff held upright before him in his right hand, his left hand tucked behind his back, the five orbs wheeling slowly round his ankles, a serene look to the right",
+  "why": "same as elf-man/elemental-magic: leaning lightly on the staff upright at the right side, the other hand busy"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/elemental-magic",
+  "path": "poses.idle",
+  "before": "standing with her feet together, the four small lights circling her left hand held at chest height, her right arm loose at her side",
+  "new": "standing with her feet together, her gloved hands folded at her waist, the four small lights drifting round her shoulders like moths, a faraway look to the right",
+  "why": "same as elf-man, westerner-woman and wolfkin-woman/elemental-magic: the four orbs circling one hand held at chest height"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-man/elemental-magic",
+  "path": "poses.idle",
+  "before": "feet apart and bouncing, a little ball of sea water swirling over his right palm and a little flame over his left at chest height, a sunny grin to the right",
+  "new": "feet apart, one arm flexed at shoulder height with a ball of sea water bouncing on the biceps, the other hand on his hip, a sunny clueless grin to the right",
+  "why": "same as catkin-man/elemental-magic: bouncing with a different element over each palm at chest height"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/elemental-magic",
+  "path": "poses.idle",
+  "before": "feet apart, the quarterstaff upright in his left fist with the four stones glowing on its cap, the right fist balled and smouldering, an eager glare to the right",
+  "new": "feet apart, the quarterstaff upright in his left fist, tossing one small fireball up and catching it in his right fist at chest height, an eager glare to the right",
+  "why": "same as northerner-man/elemental-magic: the staff upright in one fist with the elements by its cap, the other hand at the belt"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-woman/elemental-magic",
+  "path": "poses.serious",
+  "before": "feet planted apart, the four orbs locked in a still square before her chest, frost and flame crackling over them, the grey eyes sharp behind the spectacles",
+  "new": "feet planted apart, the spectacles pushed up onto her brow, one finger tracing a rune in the air at chest height while the four orbs spin fast round her in a tight ring, squinting hard to the right",
+  "why": "same as dragonkin-man/elemental-magic: the four orbs locked still in a square before the chest"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/elemental-magic",
+  "path": "poses.victory",
+  "before": "standing with her feet together, gazing at the four small lights circling her open palm at chin height, a faraway smile",
+  "new": "a slow curtsy with one foot slid behind the other, one gloved hand at her chest, the four small lights circling her, a faraway half-smile",
+  "why": "same as elf-man, elf-woman and westerner-woman/elemental-magic: the elements settling over one open palm"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-woman/elemental-magic",
+  "path": "poses.victory",
+  "before": "standing with her feet together, the four orbs settling into a neat ring above her open palm at chest height, pushing up her spectacles with a shy, pleased little smile",
+  "new": "standing with her feet together, both hands clasped under her chin, the four orbs bobbing round her like pleased pets, a delighted owlish blink",
+  "why": "same as elf-man, elf-woman and northerner-woman/elemental-magic: the elements settling over one open palm"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/elemental-magic",
+  "path": "poses.leisure",
+  "before": "sitting on the ground with one knee up, the whalebone staff leaning upright against his shoulder, reading back through one small ledger of storms sold with a satisfied grin",
+  "new": "standing with his feet apart, the whalebone staff leaning upright against his shoulder, carving a little storm cloud into one whalebone charm with a small knife, a sly grin",
+  "why": "five reading-or-writing leisures on this key (orc-woman, wolfkin-woman, westerner-man, westerner-woman, his ledger); the recluse keeps her notebook"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/elemental-magic",
+  "path": "poses.leisure",
+  "before": "sitting cross-legged, the quarterstaff leaning upright against his shoulder, scribbling an angry note in the margin of one scroll unrolled across his knee",
+  "new": "standing with his feet apart, the quarterstaff leaning upright against his shoulder, curling one round stone in his right hand, the other fist on his hip, counting the reps through his teeth",
+  "why": "five reading-or-writing leisures on this key (orc-woman, wolfkin-woman, northerner-man, westerner-woman, his scroll)"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-man/elemental-magic",
+  "path": "poses.leisure",
+  "before": "standing with his feet apart and his eyes closed, drying his wet curls with a warm puff of wind from one palm, a blissful grin",
+  "new": "standing with his feet apart, a little swirl of sand spinning in his cupped palms into a small sand turtle, holding it up proudly at chest height, a sunny grin",
+  "why": "same as southerner-woman/elemental-magic: a breeze on the face, eyes closed in bliss"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/elemental-magic",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting with his legs folded to one side, the staff across his lap, the five orbs dimmed and resting in his lap, dozing",
+   "a": "eyes closed, the beard stirring with each breath",
+   "b": "one eye open, a little chuckle"
+  },
+  "new": {
+   "pose": "kneeling back on his heels, his hands tucked into his wide sleeves, the staff laid across his thighs, the five orbs dimmed round his knees, dozing",
+   "a": "eyes closed, the beard stirring with each breath",
+   "b": "one eye open, a little chuckle"
+  },
+  "why": "same as dragonkin-man/elemental-magic: sitting with the legs folded to one side, the orbs resting in the lap"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/elemental-magic",
+  "path": "poses.rest",
+  "before": {
+   "pose": "kneeling upright on both knees, hands resting on her thighs, the four small lights circling slowly round her",
+   "a": "eyes closed, the lights bright",
+   "b": "the lights dimmed, a slow breath out"
+  },
+  "new": {
+   "pose": "sitting with her knees drawn up and her arms round them, her chin on her knees, the four small lights circling dim round her boots",
+   "a": "eyes closed, the lights dim",
+   "b": "a slow breath out, the lights flickering brighter"
+  },
+  "why": "same as catkin-woman/elemental-magic: kneeling upright on both knees with the hands on the thighs"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-woman/elemental-magic",
+  "path": "poses.rest",
+  "before": {
+   "pose": "lying curled up on her side on the ground inside her robe, knees drawn in, the spectacles askew, the four small orbs circling slowly beside her",
+   "a": "the eyes closed, dozing",
+   "b": "the eyes blinking half open, the orbs dimming"
+  },
+  "new": {
+   "pose": "standing with her feet together, her arms hugged round herself, nodding off on her feet, the four small orbs circling slowly beside her",
+   "a": "the head nodding, the spectacles slipping down her nose",
+   "b": "jerking awake, pushing the spectacles back up with a blink"
+  },
+  "why": "same as southerner-woman/elemental-magic: curled up on her side asleep"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-woman/elemental-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the four small orbs circling her shoulder, rolling one finished scroll of the company's records tight between her hands",
+   "a": "the scroll half rolled between her hands, the orbs circling",
+   "b": "the scroll rolled tight and tied with a ribbon, the orbs circling"
+  },
+  "new": {
+   "trade": "Lore",
+   "pose": "standing with her feet apart, the four small orbs circling her shoulder for light, filing one record card into a small wooden card box held in the crook of her arm",
+   "a": "one record card lifted over the small wooden card box",
+   "b": "the record card slotted into the small wooden card box, a satisfied blink"
+  },
+  "why": "same as dragonkin-woman/elemental-magic: rolling a scroll tight and tying it to file it"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/blood-magic",
+  "path": "poses.splash",
+  "before": "standing tall with her feet apart, drawing the bone knife across her own open palm, the blood freezing into a fan of red ice spikes rising behind her, a stern cold frown at the viewer",
+  "new": "standing tall with her heels together, the bone knife raised at shoulder height like a drill baton, her other hand on her hip, a fan of red ice spikes rising behind her, a stern cold frown at the viewer",
+  "why": "same as westerner-man and southerner-man/blood-magic: drawing the knife across her own palm or arm as the blood rises (three on this key); the forearm cut stays with the war-leader"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/blood-magic",
+  "path": "poses.splash",
+  "before": "weight back on his heels, drawing the silver knife across his palm with a wink at the viewer, ribbons of his blood rising off the cut and twisting into two crimson blades",
+  "new": "weight back on one heel, blowing a kiss to the viewer off his cut fingertips, a ribbon of blood curling off them into a little crimson heart, the silver knife twirling in his other hand, a rakish wink",
+  "why": "same as northerner-woman and southerner-man/blood-magic: drawing the knife across his palm with the blood rising"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-woman/blood-magic",
+  "path": "poses.splash",
+  "before": "standing pigeon-toed with her head tilted, cradling her own cheek in both hands wound with red thread, fine red threads drifting out round her like spider silk, an unblinking devoted smile at the viewer",
+  "new": "feet apart, one hand raised with a red thread looped round its little finger and pulled taut toward the viewer, the other hand winding it in, threads drifting round her like spider silk, an unblinking devoted smile",
+  "why": "same as elf-woman/blood-magic: feet together and head tilted, cradling her own cheek with an adoring unblinking smile"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "elf-man/blood-magic",
+  "path": "poses.splash",
+  "before": "feet apart and turned side-on, the runed sickle-knife held reverse along one forearm, a ring of floating blood spheres circling him and hardening into spikes, a cold sardonic sneer at the viewer",
+  "new": "feet apart and turned three-quarter toward the viewer, the runed sickle-knife held reverse along one forearm, a ring of floating blood spheres circling him and hardening into spikes, a cold sardonic sneer at the viewer",
+  "why": "bulge redo (large): side-on turns the front away; three-quarter keeps it in view"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/blood-magic",
+  "path": "poses.idle",
+  "before": "feet apart, the curved iron knife held low at his right side, a short crimson rope of blood circling his scarred left palm at chest height, a steady stare right",
+  "new": "feet apart, the curved iron knife held low at his right side, his left hand resting on the iron oath-rings of his necklace, a steady stare right",
+  "why": "same as elf-man and orc-man/blood-magic: the knife low in one hand and the blood circling the other palm at chest height"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/blood-magic",
+  "path": "poses.idle",
+  "before": "feet apart, the bone knife held point-down in her right hand, three small red ice spikes floating over her left palm at waist height",
+  "new": "standing at attention with her heels together, the bone knife held point-down in her right fist at her side, her left hand behind her back, a stern stare to the right",
+  "why": "same as orc-woman/blood-magic: the knife point-down in one hand and the magic at the other open hand"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/blood-magic",
+  "path": "poses.serious",
+  "before": "feet planted wide, his scarred palm held up facing right with a bead of blood welling in it, the curved iron knife pointed down at his side, a fierce stare right",
+  "new": "feet planted wide like a guard at a door, the curved iron knife gripped point-down before his chest in both fists, the crimson blood rope coiled round his boots, a fierce stare right",
+  "why": "same as elf-man/blood-magic: one palm raised toward the right with the blood welling over it"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-woman/blood-magic",
+  "path": "poses.serious",
+  "before": "feet apart, the silver dagger pressed to her open palm ready to cut, the dark eyes cold and level to the right, no smile",
+  "new": "feet apart and one hip out, arms folded with the silver dagger pinched between two gloved fingers, two thorned blood whips raised behind her shoulders like a cobra's hood, the dark eyes cold to the right",
+  "why": "same as southerner-man and wolfkin-woman/blood-magic: the blade pressed to her palm ready to cut"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-man/blood-magic",
+  "path": "poses.serious",
+  "before": "feet apart, a bead of blood from his palm hardening into a red needle pinched between two fingers and aimed right, the silver knife reversed in the other hand, the smirk sharpened",
+  "new": "feet apart, the silver knife spun once and caught point-down in his right hand, a crimson blade of hardened blood growing from his left fist, the smirk sharpened, eyes to the right",
+  "why": "same as easterner-man/blood-magic: a small blood needle or vial pinched between two fingers and held out to the right"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-woman/blood-magic",
+  "path": "poses.victory",
+  "before": "standing with her bare feet together, the bone awl at her hip, kissing the snout of the crimson serpent coiled round her neck, eyes half-lidded",
+  "new": "standing with her bare feet together, the bone awl at her hip, dangling the crimson serpent by its tail from two fingers at chest height, watching it writhe, a slow cruel smile",
+  "why": "same as elf-woman/blood-magic: kissing the small crimson creature or thorn with half-lidded eyes"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-woman/blood-magic",
+  "path": "poses.victory",
+  "before": "standing with her feet together, the bone knife at her side, writing one tally mark in the small black ledger held in her other hand, a stern nod",
+  "new": "heels together and back straight, a crisp salute at her brow, the bone knife held point-down at her side, a stern satisfied nod",
+  "why": "same as dragonkin-woman/blood-magic: writing a note in one small black notebook"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/blood-magic",
+  "path": "poses.victory",
+  "before": "standing with his feet apart, the curved iron knife at his side, his scarred palm pressed over his heart, eyes closed, murmuring the names of the company",
+  "new": "standing with his feet apart, the curved iron knife at his side, his scarred palm raised at head height to the right as if to clasp a brother's hand, a warm fierce grin",
+  "why": "same as orc-woman/blood-magic: a hand pressed over the heart, eyes closed, remembering"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-woman/blood-magic",
+  "path": "poses.leisure",
+  "before": "standing with her ankles crossed, the silver dagger held point-down in one hand, swirling one glass of dark red wine at chest height in the other, sniffing it with half-lidded eyes",
+  "new": "standing with her ankles crossed, the silver dagger held point-down in one hand, fanning herself slowly with one black lace fan in the other, half-lidded eyes over it",
+  "why": "same as dragonkin-woman/blood-magic: swirling one glass of wine at chest height"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/blood-magic",
+  "path": "poses.leisure",
+  "before": "standing with his ankles crossed, the rack of vials at his hip, swirling one small cup of red berry tea and admiring its colour",
+  "new": "standing with his ankles crossed, the rack of vials at his hip, polishing one small celadon vial with a silk cloth until it gleams, smiling sweetly",
+  "why": "same as dragonkin-woman and westerner-woman/blood-magic: swirling one cup at chest height and admiring the colour"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-man/blood-magic",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting on the ground with one knee up, the bone knife laid across his thigh, binding his cut forearm with one strip of hide pulled tight in his teeth",
+   "a": "pulling the strip of hide tight with his teeth",
+   "b": "the binding knotted, a low grunt"
+  },
+  "new": {
+   "pose": "squatting on his heels with his knees wide, the bone knife laid across his thighs, eating one strip of dried meat",
+   "a": "tearing a bite off the dried meat with his teeth",
+   "b": "chewing, a grim stare ahead"
+  },
+  "why": "same as wolfkin-woman/blood-magic: sitting with one knee up binding his cut with a strip pulled tight in his teeth"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "westerner-woman/blood-magic",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting sideways on the ground with her legs folded to one side, the silver dagger laid in her lap, winding one black silk ribbon round her cut palm",
+   "a": "the black ribbon wound round her palm",
+   "b": "the ribbon knotted off, a cool sigh"
+  },
+  "new": {
+   "pose": "sitting with her legs crossed at the knee, leaning back on one hand, the silver dagger laid in her lap, sipping from one small glass of dark port",
+   "a": "a slow sip from the small glass",
+   "b": "the glass lowered, a cool sigh"
+  },
+  "why": "same as wolfkin-woman, catkin-woman and southerner-man/blood-magic: binding the cut hand (four on this key)"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/blood-magic",
+  "path": "poses.rest",
+  "before": {
+   "pose": "sitting on his heels with his back straight, the curved iron knife laid across his thighs, eyes closed, breathing slow",
+   "a": "eyes closed, a slow breath in",
+   "b": "a slow breath out, the head bowed"
+  },
+  "new": {
+   "pose": "sitting cross-legged, the curved iron knife laid across his knees, drinking from one horn cup of ale",
+   "a": "a long swig from the horn cup",
+   "b": "the horn cup lowered, a contented breath, foam on his beard"
+  },
+  "why": "same as easterner-man/blood-magic: sitting back on his heels, eyes closed, hands on the lap"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-woman/blood-magic",
+  "path": "poses.rest",
+  "before": {
+   "pose": "curled up on her side on the ground with her knees drawn in, one red thread looped round her little finger",
+   "a": "asleep with a soft smile",
+   "b": "the eyes opened a crack, staring"
+  },
+  "new": {
+   "pose": "kneeling upright on both knees, winding one red thread round her little finger, the thread trailing off to the right",
+   "a": "eyes half-closed, a soft devoted smile",
+   "b": "the eyes snapping wide open, staring along the thread"
+  },
+  "why": "same as catkin-man/blood-magic: curled up asleep on one side"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "easterner-man/blood-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Doctor",
+   "pose": "standing with his feet together, the rack of vials at his hip, measuring one dose of red tonic from a glass vial into one small cup, drop by drop",
+   "a": "the vial tilted over the small cup",
+   "b": "one red drop falling into the cup, a sweet smile"
+  },
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with his feet together, the rack of vials at his hip, laying out thin silver acupuncture needles one by one into a small cloth roll held open on his forearm",
+   "a": "one silver needle held up at chest height, inspected",
+   "b": "the silver needle laid into the cloth roll, a sweet smile"
+  },
+  "why": "same as elf-woman and elf-man/blood-magic: measuring a dose drop by drop from a vial"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "northerner-man/blood-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Doctor",
+   "pose": "kneeling on one knee, the curved iron knife tucked in his boot, grinding one remedy in a small stone mortar with a pestle",
+   "a": "the pestle pressed into the small stone mortar",
+   "b": "the pestle turned round the small stone mortar, a green paste inside"
+  },
+  "new": {
+   "trade": "Doctor",
+   "pose": "standing with his feet apart, the curved iron knife tucked in his boot, rolling one long strip of linen bandage tight between his big hands",
+   "a": "the bandage half rolled at his chest, the loose end hanging",
+   "b": "the bandage rolled tight and tucked off, a firm nod"
+  },
+  "why": "same as wolfkin-woman/blood-magic: kneeling on one knee grinding a remedy in a small stone mortar"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-man/blood-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Intimidation",
+   "pose": "standing with his feet apart, the bone knife in his left hand, cracking one long hide whip at the ground before his feet",
+   "a": "the hide whip drawn back beside his head",
+   "b": "the hide whip cracked down at his feet, a grim glare"
+  },
+  "new": {
+   "trade": "Intimidation",
+   "pose": "standing with his feet planted wide, the bone knife in his left hand, rattling one heavy iron chain in his right fist to keep the thralls in line",
+   "a": "the iron chain hanging slack from his fist",
+   "b": "the iron chain shaken and rattling, a grim glare"
+  },
+  "why": "same as dragonkin-man/blood-magic: a whip or chain cracked down onto the ground"
+ },
+ {
+  "src": "fixes-key2.json",
+  "id": "southerner-woman/blood-magic",
+  "path": "poses.work",
+  "before": {
+   "trade": "Intimidation",
+   "pose": "standing with her bare feet apart, the bone awl at her hip, slapping a short knotted lash into her palm, the crimson serpent coiled round her ankle hissing to the right",
+   "a": "the knotted lash slapped into her palm, the serpent at her ankle hissing",
+   "b": "the knotted lash pointed to the right, the serpent at her ankle rearing, a cruel smile"
+  },
+  "new": {
+   "trade": "Intimidation",
+   "pose": "standing with her bare feet apart, the bone awl at her hip, the crimson serpent coiled up her right arm, stroking it with her left hand as it rears and hisses to the right",
+   "a": "the serpent coiled on her arm, her hand stroking it",
+   "b": "the serpent reared and hissing to the right, a cruel smile"
+  },
+  "why": "same as catkin-man/blood-magic: slapping something flat into the open palm as a threat"
  }
 ]
