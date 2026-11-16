@@ -7,6 +7,7 @@
 //   node tools/rec.mjs check                 → validate fields, links, index freshness, findings, and that the maps name every folder
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
 import { execSync } from 'node:child_process';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -266,14 +267,26 @@ function session() {
 async function stopHook() {
   let input = '';
   for await (const chunk of process.stdin) input += chunk;
-  try { if (JSON.parse(input || '{}').stop_hook_active) return; } catch {}
+  let hook = {};
+  try { hook = JSON.parse(input || '{}'); } catch {}
+  if (hook.stop_hook_active) return;
+  // Each thing is reported ONCE per session (designer, 2026-11-16: "the can you stop gettin gnotified for these?" "to save tokens"):
+  // two sessions share this checkout, and the other one's records in progress were flagged at every stop. A record counts as one
+  // thing (its id, not each file in its folder); what was already reported to this session is kept in a temp file.
+  const seenFile = hook.session_id ? path.join(os.tmpdir(), `airaider-rec-stop-${String(hook.session_id).replace(/[^\w-]/g, '')}.json`) : null;
+  let seen = [];
+  try { if (seenFile) seen = JSON.parse(fs.readFileSync(seenFile, 'utf8')); } catch {}
+  const fresh = [], note = k => { if (!seen.includes(k) && !fresh.includes(k)) fresh.push(k); };
   const issues = [];
   try { execSync('node tools/rec.mjs check', { cwd: ROOT, stdio: 'pipe' }); }
-  catch (e) { issues.push(String(e.stdout).trim()); }
-  const dirty = execSync('git status --porcelain -- docs experiments tools', { cwd: ROOT, encoding: 'utf8' }).trim();
-  if (dirty) issues.push(`uncommitted records:\n${dirty}`);
+  catch (e) { for (const l of String(e.stdout).trim().split('\n').filter(Boolean)) note(`check: ${l}`); }
+  const dirty = execSync('git status --porcelain -- docs experiments tools', { cwd: ROOT, encoding: 'utf8' }).trimEnd(); // not trim(): a line starts with its two status columns
+  const keyOf = l => { const p = l.slice(3).replace(/^"|"$/g, ''); return p.match(/^(?:docs\/decisions\/D-\d+|experiments\/E-\d+)/)?.[0] ?? p; };
+  for (const l of dirty ? dirty.split('\n') : []) note(`uncommitted: ${keyOf(l)}`);
   const archive = dirty.split('\n').filter(l => / docs\/archive\/(v3|v1-v2)\//.test(l) && !l.startsWith('??'));
-  if (archive.length) issues.push(`the archive is frozen; revert these edits and restate the idea in a v4 decision instead:\n${archive.join('\n')}`);
+  if (archive.length && fresh.some(k => /docs\/archive\//.test(k))) issues.push(`the archive is frozen; revert these edits and restate the idea in a v4 decision instead:\n${archive.join('\n')}`);
+  if (fresh.length) issues.unshift(`new since the last notice (each is reported once a session; another session's records in progress are not yours to commit):\n${fresh.join('\n')}`);
+  try { if (seenFile && fresh.length) fs.writeFileSync(seenFile, JSON.stringify([...seen, ...fresh])); } catch {}
   if (issues.length) console.log(JSON.stringify({
     decision: 'block',
     reason: `Records need attention before stopping (records skill):\n${issues.join('\n')}\n` +
