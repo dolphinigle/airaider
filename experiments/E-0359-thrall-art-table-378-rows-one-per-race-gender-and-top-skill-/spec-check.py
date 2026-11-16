@@ -52,7 +52,7 @@ for t in tabs:
         txt_all = ' '.join([sp.get('splash', ''), *[sh.get(x, '') for x in SLOTS], *sh.get('rest', {}).values(), *[v for kk, v in sh.get('work', {}).items() if kk != 'trade'], *sp.get('faces', {}).values()])
         not_hurt = ' '.join([sp.get('splash', ''), *[sh.get(x, '') for x in SLOTS if x != 'hurt'], *sh.get('rest', {}).values(), *[v for kk, v in sh.get('work', {}).items() if kk != 'trade']])
         for rx, why, where in [(FETISH, 'fetish word', txt_all + ' ' + sp.get('body', '') + ' ' + sp.get('face', '')), (HARM, 'body harm', txt_all), (YOUNG, 'youthful word', txt_all + sp.get('body', '') + sp.get('face', '')),
-                               (TORN, 'torn clothes outside hurt', not_hurt + ' ' + cl), (SECOND, 'a second figure by wording', txt_all), (SCENERY, 'scenery', sp.get('splash', ''))]:
+                               (TORN, 'torn clothes outside hurt', not_hurt + ' ' + cl), (SECOND, 'a second figure by wording', txt_all), (SCENERY, 'scenery', '' if r['temperament'] == 'Defiant' and re.search(r'iron ring|post|stake|stone block', sp.get('splash', '')) else sp.get('splash', ''))]:  # designer 2026-11-17: a Defiant thrall strains against an anchor
             mm = re.search(rx, where, re.I)
             if mm: E.append(f'{k}: {why}: "{mm.group(0)}"')
         if r['temperament'] == 'Masochistic':

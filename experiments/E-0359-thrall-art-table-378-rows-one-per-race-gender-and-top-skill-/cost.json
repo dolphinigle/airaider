@@ -334,5 +334,89 @@
    "total_tokens": 4353
   },
   "cost": 0.03678
+ },
+ {
+  "at": "2026-11-16T19:09:08.756Z",
+  "run": "s2",
+  "tag": "splash-easterner-woman/leadership",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1022,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1022
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1461
+  },
+  "cost": 0.01828
+ },
+ {
+  "at": "2026-11-16T19:09:11.278Z",
+  "run": "s2",
+  "tag": "splash-wolfkin-man/spirit",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1073,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1073
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1512
+  },
+  "cost": 0.01853
+ },
+ {
+  "at": "2026-11-16T19:09:34.355Z",
+  "run": "s2",
+  "tag": "sheet-easterner-woman/leadership",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3860,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2004
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4238
+  },
+  "cost": 0.03621
+ },
+ {
+  "at": "2026-11-16T19:09:37.541Z",
+  "run": "s2",
+  "tag": "sheet-wolfkin-man/spirit",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3975,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 2119
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4353
+  },
+  "cost": 0.03678
  }
 ]

@@ -22159,5 +22159,68 @@
   },
   "syncPrice": 0.0361,
   "cost": 0.01805
+ },
+ {
+  "at": "2026-11-16T19:08:10.381Z",
+  "run": "redo2",
+  "tag": "splash-easterner-woman/roguery",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 912,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 912
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1351
+  },
+  "cost": 0.01773
+ },
+ {
+  "at": "2026-11-16T19:08:13.741Z",
+  "run": "redo2",
+  "tag": "sheet-easterner-woman/beast-form",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3838,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1982
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4216
+  },
+  "cost": 0.0361
+ },
+ {
+  "at": "2026-11-16T19:08:38.896Z",
+  "run": "redo2",
+  "tag": "sheet-easterner-woman/roguery",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3790,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1934
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4168
+  },
+  "cost": 0.03586
  }
 ]
