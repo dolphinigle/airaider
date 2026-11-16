@@ -6,7 +6,7 @@ import { P } from '../params';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, LEAVE_NEEDS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, PrestigeDetail, TilePlan, WorkLine, Wp } from '../types';
 import { allUnits, round1 } from '../util';
-import { traitMorale, traitPrestige } from '../roster';
+import { overLost, supported, traitMorale, traitPrestige } from '../roster';
 import { drainMult, needFree, outputMult } from '../events/read';
 import { loanedOut } from '../contracts/read';
 import { haltsGood } from '../calendar';
@@ -19,7 +19,7 @@ import { TRAINING, lessonLines } from './training';
 import { buildingWp, outputToggles, servicePoints, staffOf, toggleUnits, toggleWork, wpCtx } from './wp';
 import { unlockedGoods } from './tiles';
 import { claimRungs } from './ladder';
-import { TORTURE, handledShare, mastersAtWork } from './manpower';
+import { TORTURE, handledShare, mastersAtWork, syncOver } from './manpower';
 import { FORGE, NEED_OF, WORK_ORDER, goodValue, isDread, itemDrawShare, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
 
@@ -559,6 +559,7 @@ export function roomRelicMorale(s: GameState, u: Merc): number {
 export const unmetMorale = (m: Merc): { need: string; v: number }[] =>
   m.thrall ? [] : (m.unmet ?? []).map(need => ({ need, v: -(P.morale.unmetPenalty[need] ?? 0) }));
 export function setMorale(s: GameState, ev: GameEvent[]): void {
+  syncOver(s); // D-0840: the week's leavers and rungs paid move the overage before the levels are read
   for (const m of allUnits(s)) {
     let v = Object.values(m.needs).reduce((a, b) => a + b, 0) + roomRelicMorale(s, m);
     if (!m.thrall) {
@@ -568,7 +569,8 @@ export function setMorale(s: GameState, ev: GameEvent[]): void {
     m.morale = Math.round(v * 100) / 100;
     const before = m.moraleLevel;
     m.moraleLevel = moraleLevelFor(m.morale);
-    ev.push({ t: 'morale', unit: m.id, morale: m.morale, level: m.moraleLevel, text: `${m.name}: ${m.thrall ? 'Terror' : 'Morale'} ${round1(m.morale)} (supports Lv ${m.moraleLevel}${m.moraleLevel !== before ? `, was ${before}` : ''}).` });
+    const lv = supported(m), was = supported(m, before), lost = overLost(m); // D-0840: the level it supports after the manpower overage
+    ev.push({ t: 'morale', unit: m.id, morale: m.morale, level: lv, text: `${m.name}: ${m.thrall ? 'Terror' : 'Morale'} ${round1(m.morale)} (supports Lv ${lv}${lost ? `, ${lost} fewer: over the manpower limit` : ''}${lv !== was ? `, was ${was}` : ''}).` });
   }
 }
 

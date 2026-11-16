@@ -5,7 +5,7 @@
 // D-0607: every merc whose level-up Morale holds speaks first, on top of the others. Dialogue only: no rule, no rng (hashed).
 import { P } from '../params';
 import type { GameEvent, GameState, Merc, NoteKind, ReportNote, Ticket, WeekReport } from '../types';
-import { canLevelUp, hungerStatus, unitStar, xpBar } from '../roster';
+import { canLevelUp, hungerStatus, moraleNeed, unitStar, xpBar } from '../roster';
 import { activeDefs } from '../events/read';
 import { seasonAt } from '../calendar';
 import { rungsPaid, standingAt } from '../base/ladder';
@@ -133,7 +133,7 @@ function pickNotes(s: GameState, week: number, raw: Raw[]): { notes: ReportNote[
     used.add(unit); lines.add(line); kinds.add(n.kind);
     out.push({ unit, kind: n.kind, why: n.why, rank: NOTE_RANK[n.kind], line });
   };
-  const gap = (id: string): number => { const m = findMerc(s, id); return m ? (P.morale.forLevel[m.level + 1] ?? Infinity) - m.morale : Infinity; };
+  const gap = (id: string): number => { const m = findMerc(s, id); return m ? moraleNeed(m, m.level + 1) - m.morale : Infinity; };
   const held = sorted.filter(n => n.kind === 'held').sort((a, b) => gap(a.who[0]!) - gap(b.who[0]!) || tie(a) - tie(b));
   for (const n of held.slice(0, P.ai.heldSpeakers)) take(n, n.who[0]!);
   const heldMore = held.slice(P.ai.heldSpeakers).map(n => n.who[0]!);

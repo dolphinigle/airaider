@@ -14,7 +14,7 @@ import type { Command, Difficulty, GameState, Merc, TallyKey, WeekLog } from '..
 import { BASIC_NEEDS, BUILDINGS, JOBS, NEEDS } from '../engine/data';
 import { NEED_OF, workerWp } from '../engine/base';
 import { goodValue, isDread, itemDrawShare, needItems } from '../engine/base/tree';
-import { freeRooms, handledShare, manpowerFits, manpowerLimit, manpowerUsed } from '../engine/index'; // D-0813: the manpower table
+import { freeRooms, handledShare, levelsLost, manpowerFits, manpowerLimit, manpowerUsed, moraleNeed, supported } from '../engine/index'; // D-0813: the manpower table
 import { squadLevel } from '../engine/quest/board';
 import { writeFileSync } from 'node:fs';
 import { fork } from 'node:child_process';
@@ -347,8 +347,8 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       woundedGoer = false;
       const big = BIG.reduce((a, k) => a + (log.tally[k] ?? 0), 0);
       const small = SMALL.reduce((a, k) => a + (log.tally[k] ?? 0), 0) + (prev && log.prestigeHeld > prev.prestigeHeld ? 1 : 0) + log.moraleUp;
-      const walled = s.roster.mercs.filter(m => m.level < P.roster.maxLevel && m.xp >= xpToNext(m) && m.morale < (P.morale.forLevel[m.level + 1] ?? Infinity));
-      const xpShort = s.roster.mercs.filter(m => m.level < P.roster.maxLevel && m.xp < xpToNext(m) && m.morale >= (P.morale.forLevel[m.level + 1] ?? Infinity));
+      const walled = s.roster.mercs.filter(m => m.level < P.roster.maxLevel && m.xp >= xpToNext(m) && m.morale < moraleNeed(m, m.level + 1));
+      const xpShort = s.roster.mercs.filter(m => m.level < P.roster.maxLevel && m.xp < xpToNext(m) && m.morale >= moraleNeed(m, m.level + 1));
       const stockWp = Object.entries(s.stock).reduce((a, [g, n]) => a + n * wpOf(g), 0);
       const usedWp = Object.entries(s.report?.used ?? {}).reduce((a, [g, n]) => a + n * wpOf(g), 0);
       const fighters = s.roster.mercs.filter(m => m.battle.length);
@@ -358,7 +358,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
       placed += log.tally.place ?? 0;
       pens.upgraded += log.tally.enthrall ?? 0;
       const gateable = s.roster.mercs.filter(m => m.level < P.roster.maxLevel);
-      const atGate = gateable.filter(m => m.level >= m.moraleLevel).length / Math.max(1, gateable.length);
+      const atGate = gateable.filter(m => m.level >= supported(m)).length / Math.max(1, gateable.length);
       let hands = 0, needHands = 0, moraleHands = 0;
       for (const [b, st] of Object.entries(s.base.buildings)) {
         const n = st.jobs.reduce((a, j) => a + j.workers.length, 0);
@@ -492,32 +492,35 @@ function unitsTable(runs: SeedRun[]): string {
   return lines.join('\n');
 }
 
-/** D-0813, D-0815, D-0812 point 3: one week's manpower: used and the limit; full (no merc fits); blocked (a met recruit waits and the
- *  limit stops the hire: E-0355, the free-room clause dropped, since the auto-player buys no room at the limit, so it never fired); rooms
- *  full (no free room though the limit would let one more merc in); the Thrall masters who worked last week, the thralls and the handled share. */
-interface ManSeen { used: number; limit: number; full: boolean; blocked: boolean; roomsFull: boolean; masters: number; thralls: number; share: number }
+/** D-0813, D-0815, D-0812 point 3: one week's manpower: used and the limit; full (no merc fits under it); D-0840: the levels the
+ *  overage takes off (0 within the limit); blocked (E-0355: a met recruit waits while no merc fits: the limit no longer blocks a hire,
+ *  D-0839, but the auto-player holds to it); rooms full (no free room though the limit would let one more merc in); the Thrall masters
+ *  who worked last week, the thralls and the handled share. */
+interface ManSeen { used: number; limit: number; full: boolean; lost: number; blocked: boolean; roomsFull: boolean; masters: number; thralls: number; share: number }
 function manSeen(s: GameState): ManSeen {
   const masters = s.base.masters ?? 0, thralls = s.roster.thralls.length, full = !manpowerFits(s, 'merc');
   const blocked = full && s.roster.met.some(m => !m.captive), roomsFull = !full && freeRooms(s) <= 0;
-  return { used: manpowerUsed(s), limit: manpowerLimit(s), full, blocked, roomsFull, masters, thralls, share: handledShare(masters, thralls) };
+  return { used: manpowerUsed(s), limit: manpowerLimit(s), full, lost: levelsLost(s), blocked, roomsFull, masters, thralls, share: handledShare(masters, thralls) };
 }
-/** The manpower table: each seed at weeks 20 / 60 / 120 / 240 (used / limit, masters / thralls, handled share), weeks at the limit and the first hire it blocked. */
+/** The manpower table: each seed at weeks 20 / 60 / 120 / 240 (used / limit, masters / thralls, handled share), weeks at the limit,
+ *  D-0840: weeks over it and the most points over. */
 function manpowerTable(runs: SeedRun[]): string {
   return runs.map(r => {
     if (!r.weeks.some(x => x.man)) return `seed ${r.seed}: no manpower figures (a run from before D-0813)`;
     const at = [20, 60, 120, 240].map(wk => r.weeks.find(x => x.week === wk)).filter((x): x is WeekSeen => !!x)
       .map(x => `wk${x.week} ${r1(x.man.used)}/${r1(x.man.limit)} (masters ${x.man.masters}/thralls ${x.man.thralls}, handled ${pct(x.man.share)})`);
-    const full = r.weeks.filter(x => x.man.full).length, first = r.weeks.find(x => x.man.blocked)?.week;
+    const full = r.weeks.filter(x => x.man.full).length, over = r.weeks.filter(x => x.man.used > x.man.limit + 1e-9);
+    const most = over.reduce((a, x) => Math.max(a, x.man.used - x.man.limit), 0);
     const unh = r.weeks.filter(x => x.man.thralls > 0 && x.man.share < 1 - 1e-9).length;
-    return `seed ${r.seed}: ${at.join(' · ')} · at the limit ${full} wk · first hire blocked wk ${first ?? '-'} · weeks with thralls unhandled ${unh}`;
+    return `seed ${r.seed}: ${at.join(' · ')} · at or over the limit ${full} wk · over it ${over.length} wk (most ${r1(most)} over) · weeks with thralls unhandled ${unh}`;
   }).join('\n') + '\n' + manpowerBands(runs);
 }
-/** E-0355: by band, all seeds: the share of seed-weeks at the manpower limit, with a met recruit blocked by it, with the rooms (not the limit) full. */
+/** E-0355: by band, all seeds: the share of seed-weeks at the manpower limit, with a met recruit waiting at it, with the rooms (not the limit) full. */
 function manpowerBands(runs: SeedRun[]): string {
   const bands: [number, number][] = [[1, 10], [11, 20], [21, 40], [41, 60], [61, 120], [121, 240]];
   return 'by band (share of seed-weeks): ' + bands.filter(([a]) => runs.some(r => r.weeks.length >= a)).map(([a, b]) => {
     const ws = runs.flatMap(r => r.weeks.filter(x => x.week >= a && x.week <= b)), n = Math.max(1, ws.length);
-    return `wk ${a}-${b} at limit ${pct(ws.filter(x => x.man.full).length / n)}, hire blocked ${pct(ws.filter(x => x.man.blocked).length / n)}, rooms full ${pct(ws.filter(x => x.man.roomsFull).length / n)}`;
+    return `wk ${a}-${b} at limit ${pct(ws.filter(x => x.man.full).length / n)}, recruit waiting ${pct(ws.filter(x => x.man.blocked).length / n)}, rooms full ${pct(ws.filter(x => x.man.roomsFull).length / n)}`;
   }).join(' · ');
 }
 

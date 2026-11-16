@@ -4,7 +4,7 @@
 
 import { createContext, useContext, useRef, useState, type MouseEvent as ReactMouseEvent, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
 import type { Choice, Merc } from '../../engine/types';
-import { skillGlyph, starCap, unitStar, type LevelGate } from '../../engine/index';
+import { skillGlyph, starCap, supported, unitStar, type LevelGate } from '../../engine/index';
 import type { SkillName } from '../../engine/data/content';
 import { initials, mercImg } from '../look';
 import { StarRow, tierOf } from '../icons';
@@ -127,7 +127,7 @@ export function PortraitCard({ m, size = 'sm', level, stars, badges, bars, keyNu
     <span className="k-pc-face">
       <FaceImg m={m} />
       {lv != null && size !== 'xs' && <span className="k-pc-lv" aria-hidden="true">{lv}</span>}
-      {work && <span className={`k-pc-wl${m.level >= m.moraleLevel ? ' at' : ''}`} data-testid="work-level" aria-hidden="true">{m.level}/{m.moraleLevel}</span>}
+      {work && <span className={`k-pc-wl${m.level >= supported(m) ? ' at' : ''}`} data-testid="work-level" aria-hidden="true">{m.level}/{supported(m)}</span>}
       {work && <span className={`k-pc-ws${wsk && wsk.level >= wcap ? ' at' : ''}`} data-testid="work-skill" aria-hidden="true">{skillGlyph(work)} {wsk ? `${wsk.level}/${wcap}` : '–'}</span>}
       {bs.length > 0 && <span className="k-corner">{bs.slice(0, cap).map((b, i) => <Badge key={i} kind={b.kind} n={b.n} tip={b.tip} />)}
         {more > 0 && <span className="k-badge b-plain k-more-b" {...tip(bs.slice(cap).map(b => b.tip?.[0] ?? b.kind))}><span className="k-bn">+{more}</span></span>}</span>}

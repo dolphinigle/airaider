@@ -11,6 +11,7 @@ import {
   choices, buildingTree, basePlots, tileView, healFeeText, forgeOpen, equipOpen, equipOpensAt,
   assignAdd, buildingKey, jobWho, whoRefusedText, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
   assignEffect, drainMult, needFree, awayIds, loansOf, baseLevel, lessonFor, lessonLine, lessonStatus, lessonsOf, placesLeft, placesPerTrainer, studentsOf, teachable, trainerOutput, trainersOf,
+  supported,
 } from '../../engine/index';
 import { slotScore } from '../../engine/base';
 import { gateText, r1, unitName, type Render } from './common';
@@ -285,7 +286,7 @@ const NEEDS_SCREEN: Render = s => {
     const scores = [...Object.entries(m.needs).map(([k, v]) => `${k} ${r1(v)}`), ...(traits ? [`traits ${sign(traits)}`] : []), ...(Math.abs(rest) >= 0.05 ? [`relic/unmet ${sign(rest)}${m.unmet?.length ? ` (no ${m.unmet.join(', no ')})` : ''}`] : [])].join(', ') || 'none';
     // D-0450: [#] marks a good that cannot be switched off (the merc's last good of a basic need)
     const acc = tab ? [...new Set(rationItems(s, tab).flatMap(i => i.goods))].map(g => `${!hasAccess(s, m.id, g) ? '[ ]' : accessLock(s, m.id, g) ? '[#]' : '[x]'} ${g}`).join(' ') || '(no goods)' : '';
-    out.push(`  ${m.name} Lv${m.level}: ${gate} · supports Lv${m.moraleLevel} · ${tab ? acc : scores}`);
+    out.push(`  ${m.name} Lv${m.level}: ${gate} · supports Lv${supported(m)} · ${tab ? acc : scores}`);
   }
   return out;
 };

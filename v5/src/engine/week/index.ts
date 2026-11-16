@@ -11,7 +11,7 @@
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
 import { consumeNeeds, decayWeek, figText, itemDrawShare, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
-import { autoLevelUps, canLevelUp, forgeNote, forgeOpen, forgeWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
+import { autoLevelUps, canLevelUp, supported, forgeNote, forgeOpen, forgeWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, type LeaveNeed } from '../data';
 import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary, usedAt } from '../stock';
 import { needFree } from '../events/read';
@@ -307,7 +307,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     week: s.week,
     quest: run ? { quest: run.quest.id, title: run.quest.title, outcome: run.result ?? '' } : null,
     bubbles: [], work, made, used, net, decay,
-    morale: [...s.roster.mercs, ...s.roster.thralls].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: m.moraleLevel })),
+    morale: [...s.roster.mercs, ...s.roster.thralls].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: supported(m) })),
     wages, treatment: work.reduce((a, w) => a + (w.fee ?? 0), 0), gold: { before: gold0, after: s.gold }, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
     events: eventTitles(s),                         // D-0406: this week's events, named on the report
     xp: reportXp(s, away, work, xp0, got, leveled, skillUps), // D-0540: each unit's XP this week and what it did; D-0544: its level-ups; D-0543: its skill-ups
@@ -536,7 +536,7 @@ export function topBar(s: GameState): { week: number; gold: number; prestige: { 
     week: s.week, gold: s.gold, prestige: libraryOpen(s) ? { held: s.base.prestige.held, inUse: prestigeInUse(s) } : null,
     goal: nextRung(s), // D-0367: the visible Prestige goal, from week one; D-0426 item 4: what it pays, and the next big prize (`next`) when it is a small rung
     morale: ms.length ? mean(ms.map(m => m.morale)) : 0, terror: cs.length ? mean(cs.map(m => m.morale)) : null,
-    levelCap: ms.length ? Math.min(...ms.map(m => m.moraleLevel)) : 0,
+    levelCap: ms.length ? Math.min(...ms.map(m => supported(m))) : 0,
     calendar: calendarView(s), // D-0426: season, week of the year and the winter forecast
   };
 }
@@ -561,7 +561,7 @@ export function weekLog(s: GameState, r: WeekReport): WeekLog {
     levelSum: ms.reduce((a, m) => a + m.level, 0), levelMax: ms.reduce((a, m) => Math.max(a, m.level), 0),
     skillSum: all.reduce((a, m) => a + Object.values(m.skills).reduce((x, k) => x + (k?.level ?? 0), 0), 0),
     xpBlocked: ms.filter(m => xpBar(m).blocked).length,
-    moraleAvg: avg(ms.map(m => m.morale)), moraleLevelAvg: avg(ms.map(m => m.moraleLevel)), moraleMax: ms.length ? Math.max(...ms.map(m => m.morale)) : 0,
+    moraleAvg: avg(ms.map(m => m.morale)), moraleLevelAvg: avg(ms.map(m => supported(m))), moraleMax: ms.length ? Math.max(...ms.map(m => m.morale)) : 0,
     moraleUp: r.morale.filter(m => m.after > m.before + 1e-9).length, starAvg: avg(ms.map(unitStar)), // D-0464 item 2: the readout (best skill star)
     materials: s.roster.materials.length, // D-0427
     relicsPlaced: s.roster.relics.filter(x => x.slot).length,

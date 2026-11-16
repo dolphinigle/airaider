@@ -41,7 +41,8 @@ button.tb-block:hover { background: var(--dark-2); }
 .tb-man { min-width: 0; }
 .tb-man .tb-ic { font-size: var(--t-sm); }
 .tb-mpsub { font: 600 var(--t-xs) var(--body); color: var(--dark-muted); white-space: nowrap; }
-.tb-man.full .tb-mid { color: var(--hp-foe-l); }
+.tb-man.over .tb-mid, .tb-man.over .tb-word, .tb-mpover { color: var(--hp-foe-l); }
+.tb-mpover { font-weight: 800; }
 .tb-pnum { display: flex; align-items: baseline; gap: var(--s1); white-space: nowrap; line-height: 1.1; }
 .tb-pres .tb-ic { color: var(--prestige-l); font-family: var(--mono); }
 .tb-big { font: 700 var(--t-xl) var(--mono); font-variant-numeric: tabular-nums; color: var(--dark-ink); }

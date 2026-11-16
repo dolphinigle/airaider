@@ -26,7 +26,8 @@ import {
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
-  healFee, innSeekOpen, innSeekable, placeTier, manpowerFits, TORTURE,
+  healFee, innSeekOpen, innSeekable, placeTier, manpowerLimit, manpowerTake, manpowerUsed, TORTURE,
+  supported,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -36,6 +37,10 @@ import { itemDrawShare, needItems, needServing, openSlots, seedGold, servedItems
 
 /** The auto-player's habits. Not game tunables (those live in engine/params.ts): this is how one sensible player chooses. */
 export const HABITS = {
+  // E-0356 (D-0840): the auto-player's own manpower line is the limit + this. 0: it treats the limit as full and never goes over by
+  // choice. The "always over" comparison sets 1 (hires and upgrades up to one point over, all game) and compares the golden seeds
+  // against 0: `npm run -s cli -- bench --seeds 6 --weeks 60 --set HABITS.overManpower=1`, or the experiment's compare.ts.
+  overManpower: 0,
   minWin: 0.6,            // takes a quest only if the estimate clears it at least this often
   injuryCost: 0.5,        // a merc downed costs this × the easy quest's budget in the quest's value
   deathCost: 0,           // B3 (E-0119): a merc expected to die (the shown odds' death share) costs this × the easy quest's budget in the quest's value
@@ -167,6 +172,9 @@ export function setProfile(name: string): void {
 }
 const AVENUE_OF: Record<string, keyof AvenueWeights> = { 'War Room': 'warRoom', 'Contracts Office': 'office' };
 /** The weight of the avenue a building belongs to (1 for any other building). */
+/** D-0839, D-0840: does one more merc (thrall) fit the auto-player's manpower line (the limit + HABITS.overManpower)? The limit blocks
+ *  nothing, so the auto-player holds itself to it: no hire, no upgrade, no room for a recruit past it. */
+const fitsMine = (s: GameState, kind: 'merc' | 'thrall'): boolean => manpowerUsed(s) + manpowerTake(kind) <= manpowerLimit(s) + HABITS.overManpower + 1e-9;
 const avenueWeight = (b: string): number => { const k = AVENUE_OF[b]; return k ? HABITS.avenue[k] : 1; };
 
 /** BT-011: switch the player that ignores the semi-optional content (the pens and the forge, D-0428 item 9) on or off. */
@@ -649,7 +657,7 @@ export function bestSquad(s: GameState, q: GameState['quest']['board'][number], 
 const CHOSEN = new Map<string, { quest: string; squad: string[]; win: number } | null>();
 /** BT-003: what the shown odds say about each card of the board for the squad a player would send (the safe squad), by difficulty; the bench's board-spread table reads it. */
 const ODDS = new Map<string, Partial<Record<Difficulty, { win: number; downs: number }>>>();
-const boardKey = (s: GameState): string => JSON.stringify([s.seed, s.week, s.quest.board.map(q => q.id), s.roster.mercs.map(m => [m.id, m.hp, m.level, m.injuries.length, m.moraleLevel])]);
+const boardKey = (s: GameState): string => JSON.stringify([s.seed, s.week, s.quest.board.map(q => q.id), s.roster.mercs.map(m => [m.id, m.hp, m.level, m.injuries.length, supported(m)])]);
 export function boardOdds(s: GameState): Partial<Record<Difficulty, { win: number; downs: number }>> {
   chooseQuest(s);
   return ODDS.get(boardKey(s)) ?? {};
@@ -718,7 +726,7 @@ function rewardPick(s: GameState, cs: Choice[]): Choice | undefined {
   const rv = cs.find(c => c.cmd.t === 'reveal' && c.cmd.ticket !== 'all');
   if (rv) return rv;
   for (const m of s.roster.met) {
-    const c = find(cs, { t: m.captive ? 'keep' : 'hire', unit: m.id });
+    const c = m.captive || fitsMine(s, 'merc') ? find(cs, { t: m.captive ? 'keep' : 'hire', unit: m.id }) : undefined; // D-0840
     if (c) return c;
   }
   return undefined;
@@ -804,10 +812,10 @@ function unknownsAct(s: GameState): Act | null {
     }
     // E-0355: a thrall company ('many') hires past its manyMercs only a fighter the squad lacks (a better recruit still replaces the weakest)
     const capped = HABITS.thralls === 'many' && ro.mercs.length >= HABITS.manyMercs && !(m.battle.length && fighterShort(s)) && !(mastersShort(s) && JOBS[TORTURE]?.[0] && canWork(m, JOBS[TORTURE][0]));
-    const hire = capped ? undefined : find(cs, { t: 'hire', unit: m.id });
+    const hire = capped || !fitsMine(s, 'merc') ? undefined : find(cs, { t: 'hire', unit: m.id }); // D-0840: never over the limit by choice
     if (hire) return { at, cmd: hire.cmd };
     // D-0813: over the manpower limit a room adds nobody: dismiss for a better one or pass (a full house, as a player would)
-    const room = manpowerFits(s, 'merc') ? roomAct(s) : null;
+    const room = fitsMine(s, 'merc') ? roomAct(s) : null;
     const weakest = [...ro.mercs].filter(x => !s.quest.plan.squad.includes(x.id) && !keptStarter(x)).sort((a, b) => keepScore(s, a) - keepScore(s, b))[0];
     // short of fit fighters, a fighter is worth more than any home hand (no squad, no quest gold)
     const need = m.battle.length && fighterShort(s) ? HABITS.fighterNeedBonus : 0;
@@ -919,7 +927,7 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   // D-0795: an Unknown on the stall sells to whoever looks, so no Trader is staffed only to buy one (the premium habit of B2 and the bodies habit of D-0788 are gone)
   // E-0353 (D-0795: an Unknown shows 10% of weeks with nobody at the stall, 35% with a Trader, and premiums only with one): a hand that
   // would idle works the stall while a ticket would have a place (a free room, a free pen) and the gold past the goal's to buy it
-  const ticketRoom = (freeRooms(s) > 0 && manpowerFits(s, 'merc')) || (freePens(s) > 0 && !HABITS.ignoreOptional); // D-0813: the manpower limit as a full house
+  const ticketRoom = (freeRooms(s) > 0 && fitsMine(s, 'merc')) || (freePens(s) > 0 && !HABITS.ignoreOptional); // D-0813: the manpower limit as a full house
   if (b === 'Market') return x.goodsWall && s.gold > HABITS.traderWeeks * wages + x.goalGold ? 91 : s.gold > HABITS.pileWeeks * wages ? 55 : ticketRoom && s.gold > HABITS.premiumWeeks * wages + x.goalGold ? HABITS.traderTicketSlot : 15;
   if (b === PIT) return s.roster.pens.length && !HABITS.ignoreOptional ? HABITS.pitSlot : 20; // D-0428: the Trainer's WP are the captives' lessons
   if (b === 'Training Ground') return 20;
@@ -1205,7 +1213,7 @@ function pensAct(s: GameState): Act | null {
   // master's worth (it is researched once a thrall stands): without it the auto-player kept 8-10 thralls on one master or none
   const places = s.base.buildings[TORTURE] ? Math.min(masters, s.base.buildings[TORTURE]!.jobs[0]?.slots ?? 0) : 1;
   const handled = HABITS.thralls !== 'none' && s.roster.thralls.length + 1 <= places * P.captives.thrallsPerMaster;
-  if (handled && s.gold - P.captives.upgradeFee >= HABITS.upgradeReserve * goldReserve(s)) {
+  if (handled && fitsMine(s, 'thrall') && s.gold - P.captives.upgradeFee >= HABITS.upgradeReserve * goldReserve(s)) { // D-0840: never over the limit by choice
     const best = pens.filter(c => !wanted.has(c.id)).sort((a, b) => thrallScore(b) - thrallScore(a) || captiveScore(b) - captiveScore(a))[0];
     const a = best && listed(s, at, { t: 'enthrall', unit: best.id });
     if (a) return a;
@@ -1616,7 +1624,7 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   else if (id === 'Mess Hall') v = 100;
   else if (id === 'Infirmary') v = s.roster.mercs.some(m => m.injuries.length >= 2) ? 98 : injured ? 85 : 55; // healing before fighters run out
   else if (id === "Captives' Yard") v = s.base.buildings['Captive Quarters'] ? (HABITS.thralls === 'many' ? 85 : HABITS.pensWant) : 0; // D-0428: the pens (captive Unknowns only once they stand); thralls come only from them
-  else if (id === PIT) v = pensOpen(s) && allUnits(s).some(u => u.skills.Intimidation) ? HABITS.pitWant : 0; // D-0428: captives' skill lessons (a Trainer holds Intimidation)
+  else if (id === PIT) v = pensOpen(s) && s.roster.mercs.some(u => u.skills.Intimidation) ? HABITS.pitWant : 0; // D-0428: captives' skill lessons (a Trainer, a merc (D-0845), holds Intimidation)
   // Terror, once there are thralls to level; E-0355: the Torture Chamber once one thrall stands (its masters are the thralls' Discipline)
   else if (NEED_OF[id] === 'Discipline') v = s.roster.thralls.length >= 1 ? HABITS.tortureWant : 0;
   else if (NEED_OF[id] === 'Keep') v = s.roster.thralls.length >= 2 ? 45 : 0;
@@ -1644,12 +1652,12 @@ function roomAtTier(s: GameState, b = 'Dormitory'): boolean {
 }
 /** E-0355: a thrall company's ('many') housing: cells first, no room or Dormitory step past manyMercs; null: the usual rule. */
 function manyHousingRoom(s: GameState, b: string): number {
-  if (b === 'Dormitory') return freeRooms(s) <= 0 && s.roster.mercs.length < HABITS.manyMercs && manpowerFits(s, 'merc') ? 86 : 0;
-  return freeCells(s) <= 0 && manpowerFits(s, 'thrall') ? 88 : 0;
+  if (b === 'Dormitory') return freeRooms(s) <= 0 && s.roster.mercs.length < HABITS.manyMercs && fitsMine(s, 'merc') ? 86 : 0;
+  return freeCells(s) <= 0 && fitsMine(s, 'thrall') ? 88 : 0;
 }
 function manyHousingTier(s: GameState, b: string): number | null {
   if (b === 'Dormitory') return s.roster.mercs.length >= HABITS.manyMercs ? 30 : null;
-  return freeCells(s) <= 0 && manpowerFits(s, 'thrall') && !roomAtTier(s, b) ? 88 : null;
+  return freeCells(s) <= 0 && fitsMine(s, 'thrall') && !roomAtTier(s, b) ? 88 : null;
 }
 /** Wanted Job slots the baseline staffing leaves empty for want of hands, while no hand sits in a low slot (Jobs waiting for hands). */
 const idleBuildings = (s: GameState): number => (baseline(s).spare <= 0 ? baseline(s).waiting : 0);
@@ -1698,14 +1706,14 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
     // more hands: the walk's main wall; above the need tiers while built Jobs wait for hands (E-0039 r2: 23 buildings, 13 hands)
     // D-0813: a room or cell the manpower limit leaves empty is worth nothing yet
     // E-0355: a thrall company ('many') buys cells first and no room past its manyMercs
-    case 'room': return !manpowerFits(s, b === 'Dormitory' ? 'merc' : 'thrall') ? 0 : b === 'Dormitory' ? (freeRooms(s) <= 0 ? (handsShort ? 86 : 75) : 0) : freeCells(s) <= 0 ? (handsShort ? 82 : 45) : 0;
+    case 'room': return !fitsMine(s, b === 'Dormitory' ? 'merc' : 'thrall') ? 0 : b === 'Dormitory' ? (freeRooms(s) <= 0 ? (handsShort ? 86 : 75) : 0) : freeCells(s) <= 0 ? (handsShort ? 82 : 45) : 0;
     // D-0812 point 3: a Thrall master place while the thralls outnumber what the places can handle
     // E-0355: and once the places are full with captives in the pens waiting to be upgraded (the upgrade waits on a place now)
     case 'slot': if (b === TORTURE) { const can = (bs.jobs[n.job ?? 0]?.slots ?? 0) * P.captives.thrallsPerMaster, th = s.roster.thralls.length; if (th > 0 && (can < th || (can === th && s.roster.pens.length > 0))) return 70; }
       return idle > 0 && staffed && slotFull(s, b, n.job ?? 0) ? (need || cat === 'Prestige' ? 60 : 45) : 0;
     // a staffed need building's next tier opens the next items: the Morale past each tier's levels (D-0300)
-    case 'tier': return b === 'Dormitory' ? (freeRooms(s) <= 0 && manpowerFits(s, 'merc') ? (roomAtTier(s) ? 55 : handsShort ? 87 : 78) : 30)
-      : b === 'Captive Quarters' ? (freeCells(s) <= 0 && manpowerFits(s, 'thrall') && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
+    case 'tier': return b === 'Dormitory' ? (freeRooms(s) <= 0 && fitsMine(s, 'merc') ? (roomAtTier(s) ? 55 : handsShort ? 87 : 78) : 30)
+      : b === 'Captive Quarters' ? (freeCells(s) <= 0 && fitsMine(s, 'thrall') && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
     // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
     case 'special': return b === FORGE ? forgeUpgradeScore(s) : n.id === BEDS_NODE ? HABITS.bedsWant : b === 'Inn' && seekWanted(s) ? 50 : b === 'Inn' ? 25 : 15; // D-0799: the forge and the beds are upgrades
@@ -2169,7 +2177,7 @@ function marketAct(s: GameState): Act | null {
 function premiumBuys(s: GameState, t: { kind: string; star: number; level: number }, price: number, goalGold: number): boolean {
   if (price > s.gold - goalGold - HABITS.premiumWeeks * weeklyWages(s)) return false;
   if (t.kind === 'recruit') {
-    if (freeRooms(s) > 0 && manpowerFits(s, 'merc')) return true; // D-0813
+    if (freeRooms(s) > 0 && fitsMine(s, 'merc')) return true; // D-0813
     const weakest = s.roster.mercs.filter(m => !s.quest.plan.squad.includes(m.id) && !keptStarter(m)).sort((a, b) => keepScore(s, a) - keepScore(s, b))[0];
     // mercScore's level and star part: a recruit joins at Lv 1 whatever the ticket's level (the level prices the ticket, E-0113: at the
     // ticket's level the bot bought 3-star premiums at 1,152 gold and let them go)

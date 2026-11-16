@@ -12,7 +12,7 @@
 import { useMemo, useState, type KeyboardEvent as ReactKeyboardEvent, type MouseEvent as ReactMouseEvent } from 'react';
 import type { Choice, GameState, Merc, Quest } from '../../engine/types';
 import type { HungerLine, PlanRow } from '../../engine/index';
-import { NEED_GLYPH, RESOURCE_GLYPH, buildingKey, effLevel, fightMerc, goodGlyph, levelSummary, matchups, maxHp, power, weekPlan } from '../../engine/index';
+import { NEED_GLYPH, RESOURCE_GLYPH, supported, buildingKey, effLevel, fightMerc, goodGlyph, levelSummary, matchups, maxHp, power, weekPlan } from '../../engine/index';
 import { findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
 import { Chip, PortraitCard, num, tip, useUnitCard } from '../kit';
@@ -115,7 +115,7 @@ function Card({ s, m, f, q, inSquad, sortKey }: { s: GameState; m: Merc; f: Card
   const keyTx = sortKey === 'power' ? (m.thrall ? '' : num(power(s, m))) : sortKey === 'level' ? '' // the level is always at the top right
     : rk === 'idle' ? 'Idle' : bld ? bld : rk === 'teach' ? 'Teach' : rk === 'study' ? 'Study' : rk === 'quest' ? 'Quest' : rk === 'loan' ? 'Loan' : '';
   const keyWide = sortKey === 'place' && !!bld; // a workplace's name: only where the photo is wide enough
-  const lines = [m.thrall ? `⛓ ${m.name}` : m.name, `Level ${m.level} of ${m.moraleLevel} its ${m.thrall ? 'Terror' : 'Morale'} supports · ❤ ${num(m.hp)}/${num(maxHp(m))}${q && !m.thrall ? ` · ⚔ ${num(power(s, m))}` : ''}`,
+  const lines = [m.thrall ? `⛓ ${m.name}` : m.name, `Level ${m.level} of ${supported(m)} its ${m.thrall ? 'Terror' : 'Morale'} supports · ❤ ${num(m.hp)}/${num(maxHp(m))}${q && !m.thrall ? ` · ⚔ ${num(power(s, m))}` : ''}`,
     q && inSquad ? '⚔ In the squad' : placeText(m, f.row), ...state, fitLine, what, 'right-click: the card'];
   return (
     <div className={`tcard${held ? ' held' : ''}${q && inSquad ? ' squad' : ''}${away ? ' away' : ''}`} role="button" tabIndex={0} data-testid="tray-card" data-u={m.id}
@@ -128,7 +128,7 @@ function Card({ s, m, f, q, inSquad, sortKey }: { s: GameState; m: Merc; f: Card
         {keyIc && <span className={sortKey === 'power' ? 'tc-kw' : undefined}>{keyIc} </span>}{keyTx && <span className={keyWide ? 'tc-kw' : undefined}>{keyTx}</span>}
       </span>}
       {/* the designer: "the level at the face card on the right should show 1/5 (eg 5 is the morale cap)": its level / the level its Morale (Terror) supports */}
-      <span className={`tc-lv${m.level >= m.moraleLevel ? ' at' : ''}`} data-testid="tray-lv" aria-hidden="true">{m.level}/{m.moraleLevel}</span>
+      <span className={`tc-lv${m.level >= supported(m) ? ' at' : ''}`} data-testid="tray-lv" aria-hidden="true">{m.level}/{supported(m)}</span>
       <span className="tc-name" aria-hidden="true">{first(m)}</span>
     </div>
   );

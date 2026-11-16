@@ -15,7 +15,7 @@ import { P } from '../params';
 import { chance, pick, weighted } from '../rng';
 import { NEED_BUILDING } from '../data';
 import type { GameEvent, GameState, Ticket } from '../types';
-import { buildingOutput, goodValue, joinBlock, needServing, ownGoods } from '../base';
+import { buildingOutput, goodValue, joinBlock, manpowerFits, needServing, ownGoods } from '../base';
 import { drawKind, innFloorStar, newTicket, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
 import { tally } from '../util';
 import { isHalt } from '../calendar';
@@ -34,11 +34,11 @@ export function fit(s: GameState, d: EventDef): number {
     case 'output': return !b[e.building] || (isHalt(s) && P.calendar.haltBuildings.includes(e.building)) ? 0 : staffed(s, e.building) ? 1 : e.dir > 0 ? 0.25 : 0;
     case 'drain': { const nb = NEED_BUILDING[e.need as keyof typeof NEED_BUILDING]; return nb && b[nb] && needServing(s, e.need) ? 1 : 0; }
     case 'free': { const nb = NEED_BUILDING[e.need as keyof typeof NEED_BUILDING]; return nb && b[nb] ? (needServing(s, e.need) ? 1 : 0.5) : 0; }
-    case 'freeRecruit': return !joinBlock(s, 'merc') ? 1 : 0; // a free room under the manpower limit (D-0813)
+    case 'freeRecruit': return !joinBlock(s, 'merc') && manpowerFits(s, 'merc') ? 1 : 0; // a free room under the manpower limit (D-0813; D-0839: the limit no longer blocks a hire, but a free recruit is still not dealt to a company it would put over)
     case 'foulWeather': case 'bloodMoon': case 'dreadFog': return s.roster.mercs.length ? 1 : 0;
     case 'washedRoad': return b.Market ? 1 : 0;
     case 'merchant': return b.Market ? 0.5 : 1;
-    case 'caravan': return !joinBlock(s, 'merc') ? 1 : 0.3;
+    case 'caravan': return !joinBlock(s, 'merc') && manpowerFits(s, 'merc') ? 1 : 0.3; // as before D-0839 (joinBlock held the manpower limit then)
     case 'quietRoad': return b.Inn && buildingOutput(s, 'Inn') > 0 ? 1 : 0;
     default: return 1;
   }

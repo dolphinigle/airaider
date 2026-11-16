@@ -162,15 +162,19 @@ function MoraleBlock({ s, live, mean, levelCap, lv, onMorale }: { s: GameState; 
     : <div className="tb-block tb-mor" data-testid="morale" tabIndex={0} {...tip(lines)}>{body}</div>;
 }
 
-/** D-0813, D-0815: manpower used against the overall limit (mercs + 0.75 a thrall), the two numbers on the bar with the breakdown under
- *  them; red when no merc fits. The tip adds what raises the limit (the next Prestige rung). */
+/** D-0813, D-0815: manpower used against the overall limit (mercs + 0.5 a thrall, D-0843), the two numbers on the bar with the breakdown
+ *  under them. D-0840: over the limit the block turns red and the cost takes the breakdown's line ("everyone −3 levels"). The tip adds
+ *  what raises the limit (the next Prestige rung). */
 function ManpowerBlock({ s }: { s: GameState }) {
   const v = manpowerView(s);
-  const lines = ['Manpower', `${mpText(v.used)} used of ${mpText(v.limit)}: ${v.breakdown}`, `the next Prestige rung (◆${v.next.at}) raises the limit to ${mpText(v.next.limit)}`, 'captives in the pens take none', v.full ? 'full: no hire fits' : null];
+  const lines = ['Manpower', `${mpText(v.used)} used of ${mpText(v.limit)}: ${v.breakdown}`, `the next Prestige rung (◆${v.next.at}) raises the limit to ${mpText(v.next.limit)}`, 'captives in the pens take none',
+    v.lost ? `over by ${mpText(v.over)}: every merc's Morale (thrall's Terror) supports ${v.lost} level${v.lost === 1 ? '' : 's'} fewer` : v.full ? 'at the limit: a hire goes over it' : null];
   return (
-    <div className={`tb-block tb-man${v.full ? ' full' : ''}`} data-testid="manpower" tabIndex={0} {...tip(lines)}>
-      <span className="tb-pnum"><span className="tb-ic" aria-hidden="true">👥</span><b className="tb-mid">{mpText(v.used)}</b><span className="tb-word">/ {mpText(v.limit)} manpower</span></span>
-      <span className="tb-mpsub" data-testid="manpower-breakdown">{v.mercs} mercs · {v.thralls} thralls ×{mpText(v.share)}</span>
+    <div className={`tb-block tb-man${v.lost ? ' over' : ''}`} data-testid="manpower" tabIndex={0} {...tip(lines)}>
+      <span className="tb-pnum"><span className="tb-ic" aria-hidden="true">👥</span><b className="tb-mid">{mpText(v.used)}</b><span className="tb-word">/ {mpText(v.limit)} manpower{v.cost ? ':' : ''}</span></span>
+      {v.cost
+        ? <span className="tb-mpsub tb-mpover" data-testid="manpower-over">{v.cost}</span>
+        : <span className="tb-mpsub" data-testid="manpower-breakdown">{v.mercs} mercs · {v.thralls} thralls ×{mpText(v.share)}</span>}
     </div>
   );
 }

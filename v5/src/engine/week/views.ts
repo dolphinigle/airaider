@@ -6,10 +6,10 @@
 
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, TileRow, WpPart } from '../types';
 import { P } from '../params';
-import { NEED_OF, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
+import { NEED_OF, overLine, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungsPaid, roomRelicMorale, seedGold, setMorale, unmetMorale, taughtStudents, unlockedGoods, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialWp, placeTier } from '../base/rules';
 import { goodValue, isPrestigeBuilding } from '../base/tree';
-import { applyRosterCommand, canLevelUp, innSeek, marketTicketText, innSeekOpen, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
+import { applyRosterCommand, canLevelUp, overLost, innSeek, marketTicketText, innSeekOpen, maxHp, minStar, pitOutput, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { payFactor, payRule } from '../contracts';
@@ -96,7 +96,7 @@ export interface LevelGate {
 /** A unit's level gate for the Morale gauge's next-level tick and the level-up button's missing piece (ui-language.md section 5). */
 export function levelGate(s: GameState, m: Merc): LevelGate {
   const xp = xpBar(m), ready = canLevelUp(m), top = m.level >= P.roster.maxLevel;
-  const need = top ? null : (P.morale.forLevel[m.level + 1] ?? null);
+  const need = top ? null : xp.needMorale; // D-0840: higher while over the manpower limit (null: no score reaches it while over)
   const blockedBy = ready || top ? null : xp.frozen ? 'morale' : !xp.full ? 'xp' : 'morale';
   return { level: m.level, stat: m.thrall ? 'Terror' : 'Morale', morale: m.morale, need, projected: previewMorale(s)[m.id] ?? m.morale, xp, xpFull: xp.full, ready, blockedBy };
 }
@@ -167,6 +167,9 @@ export interface MoraleSources {
   level: number;            // the unit's level now
   need: number | null;      // the Morale (Terror) level + 1 needs; null at the top level
   short: number;            // need - total when short, else 0
+  support: number;          // D-0840: the level its Morale (Terror) supports now, after the manpower overage
+  over: string;             // D-0840: the penalty row while the company is over the manpower limit ("Over the manpower limit by 1: supports 3 levels fewer"), else ''
+  lost: number;             // D-0840: the levels that row takes (0 within the limit)
 }
 /**
  * D-0541 (the designer, 2026-11-11: "for a merc need to see where the morale is coming from like in rimworld"): moraleParts as one
@@ -205,7 +208,8 @@ export function moraleSources(s: GameState, m: Merc): MoraleSources {
   for (const x of parts.unmet) rows.push({ kind: 'penalty', label: whys[x.need] ?? `${x.need} goods ran out`, icon: NEED_GLYPH[x.need] ?? '•', value: x.v, tip: x.need === 'Food' ? ['no Food Morale this week', ...(whys.Food ? [whys.Food] : [])] : [`got none of its ${x.need} goods this week: all out`] });
   rows.sort((a, b) => b.value - a.value); // stable: needs keep their order among equals
   const g = levelGate(s, m);
-  return { stat: g.stat, rows, total: parts.total, now: m.morale, level: m.level, need: g.need, short: g.need != null ? Math.max(0, round1(g.need - parts.total)) : 0 };
+  const lost = overLost(m); // D-0840: one row while over the manpower limit (the captives' pens are untouched)
+  return { stat: g.stat, rows, total: parts.total, now: m.morale, level: m.level, need: g.need, short: g.need != null ? Math.max(0, round1(g.need - parts.total)) : 0, support: g.xp.support, over: lost ? overLine(s) : '', lost };
 }
 
 /** One source of the base's mean Morale (Terror): its mean over the units, and the units that get least from it. */

@@ -38,8 +38,9 @@ export const BUILDING_NAMES: string[] = LEDGER.buildings.map(b => b.name);
  */
 export interface JobDef { name: string; skill: SkillName | null; max: number | null; who: 'any' | 'merc' | 'thrall'; kind: 'worker' | 'patient' | 'trainee'; note: string }
 
-/** base.md table: the Torture Chamber's Thrall master (D-0428) takes mercs only (the ledger card does not say it). */
-const MERC_ONLY_JOBS = new Set(['Torture Chamber/Thrall master']);
+/** base.md table: the Jobs that take mercs only where the ledger card does not say it: the Torture Chamber's Thrall master (D-0428);
+ *  D-0845: the Recruiter, the Trader, the Broker, the Steward and both Trainers. */
+const MERC_ONLY_JOBS = new Set(['Torture Chamber/Thrall master', 'Inn/Recruiter', 'Market/Trader', 'Contracts Office/Broker', 'Guild Hall/Steward', 'Training Ground/Trainer', 'Training Pit/Trainer']);
 
 function normJob(building: string, j: JobRow): JobDef {
   const phrase = j.skill.split(';')[0]!.trim();
