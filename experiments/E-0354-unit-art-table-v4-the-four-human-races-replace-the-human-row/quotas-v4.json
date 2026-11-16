@@ -533,6 +533,11 @@
     "uniform, plain": 2,
     "uniform, body-hugging": 1,
     "costume": 1
+   },
+   "bulge": {
+    "xlarge": 6,
+    "large": 9,
+    "large_hunk": 2
    }
   },
   "westerner-man": {
@@ -556,6 +561,11 @@
     "uniform, plain": 2,
     "uniform, body-hugging": 1,
     "costume": 1
+   },
+   "bulge": {
+    "xlarge": 5,
+    "large": 7,
+    "large_hunk": 2
    }
   },
   "easterner-man": {
@@ -579,6 +589,11 @@
     "uniform, plain": 2,
     "uniform, body-hugging": 1,
     "costume": 1
+   },
+   "bulge": {
+    "xlarge": 3,
+    "large": 5,
+    "large_hunk": 2
    }
   },
   "southerner-man": {
@@ -602,6 +617,11 @@
     "uniform, plain": 1,
     "uniform, body-hugging": 1,
     "costume": 1
+   },
+   "bulge": {
+    "xlarge": 5,
+    "large": 7,
+    "large_hunk": 2
    }
   },
   "northerner-woman": {
@@ -688,5 +708,6 @@
     "costume": 0
    }
   }
- }
+ },
+ "bulge_note": "D-0835: bulge sizes per human men table. xlarge only on bara, musclegut or bear rows; large on bara, musclegut or bear rows plus large_hunk hunk rows; every other row none. About half of the bara, musclegut and bear men carry one (designer: \"9 of every 10 bara gets a bulge is too high. i think half is good\"); few hunks (\"mostly bara, muculetgut, bears, and FEW hunks\")."
 }

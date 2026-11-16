@@ -71,6 +71,19 @@ for (const t of files) {
     if (t.startsWith('southerner')) { const sk = {}; for (const r of rows) sk[r.skin] = (sk[r.skin] ?? 0) + 1; for (const [k, n] of Object.entries({ brown: 18, tanned: 13, olive: 9, fair: 5 })) if (Math.abs((sk[k] ?? 0) - n) > 2) p.push(`skin ${k}: ${sk[k] ?? 0}, want ${n} (+-2)`); }
     for (const r of rows) if (/\bblack[- ]skin|\bebony skin|\bdark-black skin/i.test(JSON.stringify(r))) p.push(`${r.key}: skin is never black (human-races.md)`);
   }
+  if (q.bulge) { // D-0835: bulge sizes, set in the table; the pose writer writes the phrase
+    const HEAVY = ['bara', 'musclegut', 'bear'], c = { xlarge: 0, large: 0, large_hunk: 0 };
+    for (const r of rows) {
+      if (!['none', 'large', 'xlarge'].includes(r.bulge)) { p.push(`${r.key}: bulge "${r.bulge}" must be none, large or xlarge`); continue; }
+      if (/bulge|full at the front|genital|package/i.test(r.clothing ?? '')) p.push(`${r.key}: clothing carries bulge words; the bulge field sets the size and the pose writer writes the phrase`);
+      if (r.bulge === 'none') continue;
+      if (r.bulge === 'xlarge' && !HEAVY.includes(r.body)) p.push(`${r.key}: xlarge bulge on a ${r.body}; xlarge is for bara, musclegut or bear`);
+      if (r.bulge === 'large' && !HEAVY.includes(r.body) && r.body !== 'hunk') p.push(`${r.key}: bulge on a ${r.body}; bulges are for hunk, bara, musclegut or bear`);
+      if (/\b(hakama|kimono|robe|robes|skirt|kilt|long tunic|tabard|apron|sarong|hanfu|dhoti|lungi)\b/i.test(r.clothing ?? '')) p.push(`${r.key}: ${r.bulge} bulge but the outfit names a loose or covering lower garment ("${r.clothing.match(/\b(hakama|kimono|robe|robes|skirt|kilt|long tunic|tabard|apron|sarong|hanfu|dhoti|lungi)\b/i)[0]}"); give trousers, breeches, a loincloth or a fundoshi`);
+      if (r.bulge === 'xlarge') c.xlarge++; else if (r.body === 'hunk') c.large_hunk++; else c.large++;
+    }
+    for (const [k, n] of Object.entries(q.bulge)) if (Math.abs(c[k] - n) > 1) p.push(`bulge ${k}: ${c[k]}, want ${n} (+-1)`);
+  }
   const fam = {}; for (const r of rows) fam[r.archetype_family] = (fam[r.archetype_family] ?? 0) + 1;
   for (const [k, n] of Object.entries(fam)) if (n > 6) p.push(`archetype ${k}: ${n}, max 6`);
   const rg = rows.filter(r => /ragged/i.test(r.clothing_subtype ?? '')).length; // D-0586: ragged clothing is a clothing choice, about 1 per table
