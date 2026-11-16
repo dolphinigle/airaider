@@ -18,6 +18,7 @@ import { StarRow, starNum } from '../icons';
 import { Chip, CountUp, IconBtn, Popover, PortraitCard, ScreenHead, Tabs, num, tip, type TipLines } from '../kit';
 import { MaterialChips, QChip, Rest, sameSlot } from './parts';
 import type { ScreenProps } from './props';
+import { ToForge } from './common';
 import './stock.css';
 
 type Send = ScreenProps['send'];
@@ -206,10 +207,10 @@ function MaterialItem({ g }: { g: Material }) {
   );
 }
 
-function Materials({ s }: { s: GameState }) {
+function Materials({ s, act }: { s: GameState; act: ScreenProps['act'] }) {
   return s.roster.materials.length
-    ? <div className="st-cards">{s.roster.materials.map(g => <MaterialItem key={g.id} g={g} />)}</div>
-    : <p className="st-empty">🪨 None yet: quests drop them</p>;
+    ? <><ToForge s={s} act={act} className="st-forge" /><div className="st-cards">{s.roster.materials.map(g => <MaterialItem key={g.id} g={g} />)}</div></>
+    : <p className="st-empty">🪨 None yet: quests drop them now and then</p>;
 }
 
 // ------------------------------------------------------------ the screen
@@ -240,7 +241,7 @@ export function focusStock(good: string): void {
 
 const isForge = (c: Choice): boolean => c.cmd.t === 'open' && c.cmd.screen === 'forge';
 
-export function Stock({ s, cs, send }: ScreenProps) {
+export function Stock({ s, cs, send, act }: ScreenProps) {
   // read here, cleared in the effect below (React's strict mode runs this initializer twice)
   const [focus, setFocus] = useState<{ good: string; n: number } | null>(() => (pendingFocus ? { good: pendingFocus, n: 0 } : null));
   // D-0426 item 5: a loose relic opens the Relics tab, so a new one is placed from here at once (unless a good was asked for)
@@ -262,7 +263,7 @@ export function Stock({ s, cs, send }: ScreenProps) {
   let body: ReactNode;
   if (tab === 'Goods') body = <Goods s={s} focus={focus?.good ?? null} />;
   else if (tab === 'Relics') body = <Relics s={s} cs={cs} send={send} />;
-  else body = <Materials s={s} />;
+  else body = <Materials s={s} act={act} />;
   return (
     <section className="screen st-screen">
       <ScreenHead title="Stock" cs={cs} send={send}

@@ -11,7 +11,7 @@
 import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportXp, ScreenName, WeekCommand, WeekLog, WeekReport, WorkLine, PrestigeDetail } from '../types';
 import { weekNotes } from './notes';
 import { consumeNeeds, decayWeek, figText, itemDrawShare, isConsumed, syncWorn, lessonNote, lessonSummary, liftDims, libraryOpen, needsShort, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
-import { autoLevelUps, canLevelUp, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
+import { autoLevelUps, canLevelUp, forgeOpen, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, trainCaptives, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, type LeaveNeed } from '../data';
 import { MEDICINE_GOODS, RATION_GOOD, madeAt, medicineOut, stockGroupOf, stockSummary, usedAt } from '../stock';
 import { needFree } from '../events/read';
@@ -162,7 +162,7 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'base') {
       out.push(endChoice(s));
       out.push({ id: 'board', label: 'Back to the quest board (change the plan)', group: 'open', cmd: { t: 'open', screen: 'board' } });
-      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Captive Quarters']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office']) && (name !== 'forge' || s.base.buildings.Smithy) && (name !== 'pens' || pensOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
+      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Captive Quarters']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office']) && (name !== 'forge' || forgeOpen(s)) && (name !== 'pens' || pensOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
       Object.values(s.base.buildings).sort((a, b) => a.pos - b.pos).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));

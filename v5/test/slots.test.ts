@@ -2,6 +2,7 @@
 // placement, the merc's equipped slot and what it does, the building slot's wants, the room move-in rule, the old-save migration
 // and the auto-player.
 import { describe, expect, it } from 'vitest';
+import { openEquip } from './unlock-helpers';
 import { aiRequests, attrTenths, choices, effLevel, maxHp, newGame, P, power, step } from '../src/engine';
 import { RELIC_NODE, fitsSlot, houseUnit, makeBuilding, slotAsk, unfitText } from '../src/engine/base';
 import { rollWants } from '../src/engine/base/actions';
@@ -31,7 +32,7 @@ const offType = (ask: RelicType[]): RelicType => (['Restraint', 'Provision', 'Fu
 
 describe('the dealt Types (D-0427 rule 10, D-0431)', () => {
   it('every slot asks exactly one Type from its kind\'s list, the same for the same seed (D-0589)', () => {
-    const a = newGame({ seed: 11 }), b = newGame({ seed: 11 });
+    const a = openEquip(newGame({ seed: 11 })), b = openEquip(newGame({ seed: 11 }));
     for (const [x, y] of a.roster.mercs.map((m, i) => [m, b.roster.mercs[i]!] as const)) {
       expect(x.roomAsk).toEqual(y.roomAsk);
       expect(x.equipAsk).toEqual(y.equipAsk);
@@ -61,7 +62,7 @@ describe('the dealt Types (D-0427 rule 10, D-0431)', () => {
     }
   });
   it('a thrall\'s cell asks from the cell list and it has no equipped slot; the ask never changes by itself', () => {
-    let s = newGame({ seed: 3 });
+    let s = openEquip(newGame({ seed: 3 }));
     const t = newMerc(s, { thrall: true });
     expect(t.equipAsk).toEqual([]);
     expect(t.roomAsk.every(x => P.slots.askTypes.cell.includes(x))).toBe(true);
@@ -71,7 +72,7 @@ describe('the dealt Types (D-0427 rule 10, D-0431)', () => {
     expect(JSON.stringify(s.roster.mercs.map(m => [m.roomAsk, m.equipAsk]))).toBe(before);
   });
   it('a building is dealt its Type from s.rng as it is built', () => {
-    const s = newGame({ seed: 4 });
+    const s = openEquip(newGame({ seed: 4 }));
     s.gold = 5000; s.stock.wood = 500; s.stock.stone = 500;
     s.screen = { name: 'base' };
     const before = [...s.rng];
@@ -85,7 +86,7 @@ describe('the dealt Types (D-0427 rule 10, D-0431)', () => {
 
 describe('placing a relic: only a Type the slot asks for fits (D-0427)', () => {
   it('the equipped slot on the merc card lists only fitting relics, says why the rest do not, and refuses an off-Type relic', () => {
-    const s = newGame({ seed: 2 }), m = s.roster.mercs[0]!, slot: RelicSlotRef = { kind: 'equip', unit: m.id };
+    const s = openEquip(newGame({ seed: 2 })), m = s.roster.mercs[0]!, slot: RelicSlotRef = { kind: 'equip', unit: m.id };
     const good = relic('r801', m.equipAsk[0]!), bad = relic('r802', offType(m.equipAsk), { name: 'Iron Gibbet' });
     s.roster.relics.push(good, bad);
     s.screen = { name: 'merc', id: m.id, from: 'roster' };
@@ -102,7 +103,7 @@ describe('placing a relic: only a Type the slot asks for fits (D-0427)', () => {
     expect(run(t, take.cmd).s.roster.relics.find(r => r.id === 'r801')!.slot).toBeNull();
   });
   it('a building slot takes only its asked Type; a room asks its occupant\'s Type; an empty room takes nothing', () => {
-    const s = newGame({ seed: 6 });
+    const s = openEquip(newGame({ seed: 6 }));
     openBuildingSlots(s);
     const wy = s.base.buildings['Work Yard']!, at: RelicSlotRef = { kind: 'building', building: 'Work Yard' };
     s.roster.relics.push(relic('r811', wy.relicAsk[0]!), relic('r812', offType(wy.relicAsk)));
@@ -116,7 +117,7 @@ describe('placing a relic: only a Type the slot asks for fits (D-0427)', () => {
     if (empty >= 0) expect(slotAsk(s, { kind: 'room', index: empty })).toEqual([]);
   });
   it('a relic left in a room stays for a newcomer whose room takes its Type, else goes back to the stock', () => {
-    const s = newGame({ seed: 8 }), h = s.base.buildings.Dormitory!;
+    const s = openEquip(newGame({ seed: 8 })), h = s.base.buildings.Dormitory!;
     const i = h.rooms.findIndex(r => !r.occupant);
     expect(i).toBeGreaterThanOrEqual(0);
     const a = newMerc(s), b = newMerc(s);
@@ -147,7 +148,7 @@ describe('the equipped relic\'s effects (forge.md Open, Claude\'s lean; D-0431)'
     expect(equipEffect(relic('r832', 'Tool', { qualities: [{ group: 'Attribute', value: 'CON', star: 5 }] })).attrs.CON).toBe(P.slots.attrCapTenths);
   });
   it('equipping moves effLevel, attributes and Power through step; taking it out or dismissing the merc undoes it', () => {
-    let s = newGame({ seed: 9 });
+    let s = openEquip(newGame({ seed: 9 }));
     const m = s.roster.mercs[0]!, slot: RelicSlotRef = { kind: 'equip', unit: m.id };
     const battle = m.battle[0]!.skill;
     m.skills.Cooking = { star: 2, level: 3, xp: 0 };
@@ -171,7 +172,7 @@ describe('the equipped relic\'s effects (forge.md Open, Claude\'s lean; D-0431)'
     expect(JSON.parse(JSON.stringify(s))).toEqual(s); // plain JSON
   });
   it('D-0432: HP follows an equipped CON quality: a merc at max starts its quest at the new max; taking it out never leaves HP above max', () => {
-    let s = newGame({ seed: 9 });
+    let s = openEquip(newGame({ seed: 9 }));
     const m = s.roster.mercs[0]!, slot: RelicSlotRef = { kind: 'equip', unit: m.id };
     s.roster.relics.push(relic('r842', m.equipAsk[0]!, { qualities: [{ group: 'Attribute', value: 'CON', star: 3 }] }));
     s.screen = { name: 'merc', id: m.id, from: 'roster' };
@@ -213,7 +214,7 @@ describe('a building slot\'s wants still score (D-0299 rule, D-0431)', () => {
       expect(ws).toHaveLength(3);
       expect(ws.some(w => w.group === 'Style')).toBe(false);
     }
-    let s = newGame({ seed: 5 });
+    let s = openEquip(newGame({ seed: 5 }));
     const name = Object.keys(s.base.buildings).find(n => n !== 'Dormitory' && s.base.buildings[n]!.relicWants.length === 3)!;
     const before = s.base.buildings[name]!.relicWants;
     s = run(s, { t: 'theme', building: name, text: 'a moonlit herb garden' }).s;
@@ -227,7 +228,7 @@ describe('a building slot\'s wants still score (D-0299 rule, D-0431)', () => {
 
 describe('the auto-player places relics where they fit, the equipped slot too', () => {
   it('fills an equipped slot with a loose relic of its Type within a few picks', () => {
-    let s = newGame({ seed: 12 });
+    let s = openEquip(newGame({ seed: 12 }));
     const m = s.roster.mercs[1]!;
     s.roster.relics.push(relic('r871', m.equipAsk[0]!, { qualities: [{ group: 'Attribute', value: 'CON', star: 2 }] }));
     s = run(s, { t: 'skipQuest' }).s; // to the base

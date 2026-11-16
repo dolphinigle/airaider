@@ -321,9 +321,9 @@ const PRESTIGE = {
 // card: [name, status (settled | draft | partial | todo), job, base goods, base text, upgrades, bonus, note]
 const job = (name, skill, max, at) => ({name, skill, max, at: at || ""});
 // A need's core building: the tier-1 goods come with it; every later good or room is an upgrade at its need tier.
-const needCard = (name, need, j, text) => { const tiers = NEEDS[need] || TERROR[need];
+const needCard = (name, need, j, text, extra) => { const tiers = NEEDS[need] || TERROR[need];
   return [name, "settled", j, tiers[1].flatMap(([, g]) => g), [need + " from tier 1", ...tiers[1].filter(([, g]) => !g.length).map(([l]) => l), text].filter(Boolean).join(" · "),
-    [2, 3, 4].flatMap(t => (tiers[t] || []).map(([l, g]) => g.length ? ["t", l, t, g] : ["s", l, t])), "", ""]; };
+    [...(extra || []), ...[2, 3, 4].flatMap(t => (tiers[t] || []).map(([l, g]) => g.length ? ["t", l, t, g] : ["s", l, t]))], "", ""]; };
 const BUILDINGS = [
   ["Prestige", "Capped output: a set slot count. One relic slot each (the tier-2 global upgrade). A unique soft-capped bonus, about 20% of the building's Prestige.", [
     ["Library", "settled", job("Scribe", "Lore", 2, "slot 2 at T3"), [], "Unlocks Prestige and the research tree once built, even unstaffed.",
@@ -360,8 +360,8 @@ const BUILDINGS = [
       [["y", "rope", 2], ["y", "planks", 2], ["y", "games", 2], ["y", "parchment", 2], ["y", "practice weapons", 3], ["y", "clay", 3], ["y", "pottery", 3], ["y", "salt", 4], ["t", "Blueprints", 2, ["parchment"]], ["t", "Iron Tools", 3, ["iron tools"]], ["t", "Steel Tools", 4, ["steel tools"]]], "", ""],
     ["Tailor", "settled", job("Tailor", "Tailoring", 0), ["linen"], "Unlocks around tier 1.",
       [["y", "leather", 2], ["y", "basic clothes", 2], ["y", "boots", 2], ["y", "bandages", 2], ["y", "cloak", 3], ["y", "belts and clasps", 3], ["y", "fine clothes", 4], ["y", "fine boots", 4], ["t", "Patterns", 2, ["parchment"]], ["t", "Fulling", 3, ["soap"]], ["t", "Steel Needles", 4, ["steel tools"]]], "", ""],
-    ["Smithy", "settled", job("Smith", "Smithing", 0), [], "The forge stands once the Smithy is built: it turns a Material into a relic for gold, instantly and with no worker; pick the Type, optionally a Skill quality (D-0427). Metalwork unlocks around tier 3.",
-      [["y", "iron", 3], ["y", "steel", 3], ["y", "iron tools", 3], ["y", "steel tools", 3], ["y", "glassware", 3], ["y", "cages", 3], ["y", "jewelry", 4], ["t", "Coal Fire", 3, ["coal"]], ["t", "Whetstones", 4, ["stone"]], ["t", "Fire Forge", 4, ["fire essence"]]], "", ""],
+    ["Smithy", "settled", job("Smith", "Smithing", 0), [], "The relic forge is the Smithy's tier-1 upgrade Relic forge (D-0799): it turns a Material into a relic for gold, instantly and with no worker; pick the Type, optionally a Skill quality (D-0427). Metalwork unlocks around tier 3.",
+      [["s", "Relic forge", 1], ["y", "iron", 3], ["y", "steel", 3], ["y", "iron tools", 3], ["y", "steel tools", 3], ["y", "glassware", 3], ["y", "cages", 3], ["y", "jewelry", 4], ["t", "Coal Fire", 3, ["coal"]], ["t", "Whetstones", 4, ["stone"]], ["t", "Fire Forge", 4, ["fire essence"]]], "", ""],
     ["Alchemy Lab", "settled", job("Alchemist", "Alchemy", 0), ["oil"], "Unlocks around tier 2.",
       [["y", "soap", 2], ["y", "salve", 2], ["y", "spirits", 3], ["y", "potion", 3], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["t", "Clean Water", 2, ["water"]], ["t", "Coal Burner", 3, ["coal"]], ["t", "Glassware", 4, ["glassware"]]], "", ""],
     ["Kitchen", "settled", job("Cook", "Cooking", 0), ["gruel"], "Unlocks around tier 2.",
@@ -374,7 +374,7 @@ const BUILDINGS = [
     needCard("Mess Hall", "Food", job("Server", "Cooking", 1)),
     needCard("Tavern", "Drink", job("Barkeep", "Lore", 1)),
     needCard("Laundry", "Clothing", job("Launderer", "Tailoring", 1)),
-    needCard("Infirmary", "Medicine", [job("Doctor", "Doctor", 1), job("Patient", "any injured merc", 2)], "A Patient bed heals one injury a week for its treatment fee; the Doctor serves Medicine (D-0671)."),
+    needCard("Infirmary", "Medicine", [job("Doctor", "Doctor", 1), job("Patient", "any injured merc", 2)], "The Doctor serves Medicine; the Patient beds are a tier-1 upgrade (D-0799): a bed heals one injury a week for its treatment fee (D-0671).", [["s", "Patient beds", 1]]),
     needCard("Common Room", "Entertainment", job("Entertainer", "Artistry", 4), "Heavy on workers, light on goods."),
     ["Dormitory", "settled", null, [], "Housing, no Job, no consumption, no effectiveness upgrades: only rooms and the room-relic upgrade. Build: 4 rooms. Each room is an upgrade that adds 1 to the fort's max mercs.", [["s", "Rooms up to 6", 1], ["s", "Room relics (each room gets a relic slot)", 2], ["s", "Rooms up to 10", 2], ["s", "Rooms up to 14", 3], ["s", "Rooms up to 18", 4]], "", "Room counts are Claude's draft; the balancer sets them and the rising room price."],
   ]],

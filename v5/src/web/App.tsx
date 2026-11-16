@@ -39,7 +39,7 @@ import { TipLayer } from './icons';
 import { PullScreen } from './pull';
 import { Gallery } from './kit/Gallery';
 import { UnitCardHost } from './unitcard';
-import { EventIntro, KeyEventPopup, keyPending } from './screens/common';
+import { EventIntro, KeyEventPopup, NoticePopup, keyPending, type Notice } from './screens/common';
 import { SpeechBubble } from './ui';
 
 export const SAVE = 'airaider.v5.save';
@@ -104,6 +104,7 @@ export function App() {
   // D-0625, D-0626: a merc's line as the player gives it a job, a quest or a relic; gone after a few seconds or on the next action
   const [barkPop, setBarkPop] = useState<{ unit: string; line: string; n: number } | null>(null);
   useEffect(() => { if (!barkPop) return; const t = setTimeout(() => setBarkPop(null), BARK_MS); return () => clearTimeout(t); }, [barkPop]);
+  const [notice, setNotice] = useState<Notice | null>(null); // D-0798: a first-time unlock's notice (the relic forge), shown once as it fires
   const [pull, setPull] = useState<GameEvent[] | null>(null); // X2 (E-0127): a step's reveal events: the result screen or the careful reveal, over every screen
   useEffect(() => store(PREFS, prefs), [prefs]);
   useEffect(() => { gameRef.current = game; if (game) store(SAVE, game); }, [game]);
@@ -133,6 +134,8 @@ export function App() {
     setBarkPop(said?.t === 'bark' ? { unit: said.unit, line: said.line, n: Date.now() } : null);
     if (said?.t === 'bark') speak(r.state.roster.mercs.find(x => x.id === said.unit), said.on === 'gift' ? 'thanks' : said.on, true); // D-0785
     if (r.events.some(e => e.t === 'reveal')) setPull(r.events); // the engine has revealed it all; the screen only presents it
+    const nt = r.events.find((e): e is Notice => e.t === 'notice');
+    if (nt) setNotice(nt);
     return r;
   }, [ai]);
   const sendNow = useCallback((c: Choice) => { const before = gameRef.current; const r = act(c.cmd); if (r) toast(r.events, before, r.state); }, [act, toast]);
@@ -227,7 +230,8 @@ export function App() {
       <ToastLayer />
       {barkPop && (() => { const m = game.roster.mercs.find(x => x.id === barkPop.unit); return m ? <div className="barkpop" key={barkPop.n}><SpeechBubble m={m} line={barkPop.line} testid="bark" voice={null} /></div> : null; })()}
       {pull && <PullScreen s={game} events={pull} onClose={closePull} />}
-      {weekOpen && keyEv && <KeyEventPopup key={keyEv.id} s={game} b={keyEv} cs={cs} send={send} onDone={() => setKeyTick(x => x + 1)} />}{/* D-0603: a key event first */}
+      {weekOpen && notice && <NoticePopup s={game} n={notice} act={act} onClose={() => setNotice(null)} />}
+      {weekOpen && keyEv && !notice && <KeyEventPopup key={keyEv.id} s={game} b={keyEv} cs={cs} send={send} onDone={() => setKeyTick(x => x + 1)} />}{/* D-0603: a key event first */}
       {asking && weekOpen && <EndWeekConfirm s={game} cs={cs} send={send} act={act} onConfirm={confirmEnd} onClose={closeAsk} />}
       <EventIntro s={game} open={weekOpen && !keyEv && introDone !== introKey} onClose={closeIntro} />{/* D-0547: the week's event card, once a week */}
       <TipLayer />

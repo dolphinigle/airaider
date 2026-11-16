@@ -1,6 +1,7 @@
 // X2 (the E-0127 ticket puller the designer approved): the one icon registry, the lean tooltips and flavor line, the reveal event's
 // card fields, the pull result (cards, summary, flip order), the careful reveal's steps, the Market's pull and the CLI's words.
 import { describe, expect, it } from 'vitest';
+import { bedsInfirmary, forgeSmithy, openBeds, openForgeNode } from './unlock-helpers';
 import { choices, newGame, step } from '../src/engine';
 import {
   findView, leanChipText, leanTip, newTicket, ticketNo, unitIcons, whoText, promiseLean, pullCards, pullOrRevealText, pullOrder, pullSummary, revealSteps, starCurve, summaryLine, ticketFlavor,
@@ -77,7 +78,7 @@ describe('D-0467: the template flavor never carries a fact the chips lack', () =
 describe('X2: the pull result reads the engine\'s reveal (the state is already updated)', () => {
   const setup = (): GameState => {
     const s = plan(newGame({ seed: 21 }), 'unknowns');
-    s.base.buildings.Smithy = makeBuilding('Smithy', 9);
+    s.base.buildings.Smithy = forgeSmithy(9);
     s.roster.tickets.push(newTicket(s, 'recruit', 1, 1, 'inn'), newTicket(s, 'recruit', 4, 3, 'market', [promiseLean(s.rng, 4)]), newTicket(s, 'captive', 3, 2, 'quest'), newTicket(s, 'material', 2, 5, 'quest'));
     return s;
   };

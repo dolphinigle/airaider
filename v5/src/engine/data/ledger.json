@@ -3931,9 +3931,14 @@
    ],
    "base": {
     "goods": [],
-    "text": "The forge stands once the Smithy is built: it turns a Material into a relic for gold, instantly and with no worker; pick the Type, optionally a Skill quality (D-0427). Metalwork unlocks around tier 3."
+    "text": "The relic forge is the Smithy's tier-1 upgrade Relic forge (D-0799): it turns a Material into a relic for gold, instantly and with no worker; pick the Type, optionally a Skill quality (D-0427). Metalwork unlocks around tier 3."
    },
    "upgrades": [
+    {
+     "kind": "special",
+     "name": "Relic forge",
+     "tier": 1
+    },
     {
      "kind": "yield",
      "name": "iron",
@@ -4680,9 +4685,14 @@
     "goods": [
      "herbs"
     ],
-    "text": "Medicine from tier 1 · A Patient bed heals one injury a week for its treatment fee; the Doctor serves Medicine (D-0671)."
+    "text": "Medicine from tier 1 · The Doctor serves Medicine; the Patient beds are a tier-1 upgrade (D-0799): a bed heals one injury a week for its treatment fee (D-0671)."
    },
    "upgrades": [
+    {
+     "kind": "special",
+     "name": "Patient beds",
+     "tier": 1
+    },
     {
      "kind": "toggle",
      "name": "Bandages",

@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { P, activeNodes, activeSlots, choices, newGame, workDoes } from '../src/engine';
 import type { GameEvent, GameState } from '../src/engine/types';
 import { JOBS, type SkillName } from '../src/engine/data';
-import { applyBaseCommand, makeBuilding, needServing } from '../src/engine/base';
+import { BEDS_NODE, applyBaseCommand, makeBuilding, needServing } from '../src/engine/base';
 import { buildingWp } from '../src/engine/base/wp';
 import { canBuyWare, innSteps, marketTable, restockMarket, starRow, traderAtWork } from '../src/engine/roster';
 
@@ -49,8 +49,10 @@ describe('D-0760: a Morale building\'s worker place opens at its tier', () => {
     }
   });
 
-  it('the Infirmary\'s Patient beds are not worker places: open from tier 1; the Torture Chamber keeps its tier-1 place', () => {
+  it('the Infirmary\'s Patient beds are not worker places: they open with its tier-1 Patient beds upgrade (D-0799); the Torture Chamber keeps its tier-1 place', () => {
     const s = withBuilding('Infirmary', 1), b = s.base.buildings.Infirmary!;
+    expect(activeSlots(activeNodes(s, b), 1, 'Infirmary')).toBe(0);
+    b.nodes[BEDS_NODE] = 1;
     expect(activeSlots(activeNodes(s, b), 1, 'Infirmary')).toBeGreaterThan(0);
     expect(P.base.placeTier['Torture Chamber']).toBeUndefined();
     const t = withBuilding('Torture Chamber', 1);
@@ -105,14 +107,15 @@ describe('D-0780: the Market\'s Trader place opens at its tier', () => {
   });
 });
 
-describe('D-0788: the Market sells Unknowns only with a Trader', () => {
-  it('no plain recruit; with no Trader (a tier-1 Market) every Unknown needs one and only goods sell', () => {
+describe('D-0795: the Market rarely sells an Unknown, and anyone can buy one', () => {
+  it('with no Trader (a tier-1 Market) an Unknown turns up now and then, never a premium, and sells with no Trader', () => {
     const s = newGame({ seed: 12 });
     s.base.buildings.Market = makeBuilding('Market', 22);
-    const ws = restockMarket(s);
-    expect(ws.some(w => w.ticket)).toBe(true);
-    expect(ws.filter(w => w.ticket).every(w => w.needsTrader)).toBe(true);
+    let ws = restockMarket(s);
+    for (let i = 0; i < 200 && !ws.some(w => w.ticket); i++) ws = restockMarket(s);
+    expect(ws.filter(w => w.ticket).length).toBe(1);
+    expect(ws.some(w => w.premium)).toBe(false);
     s.gold = 1e6;
-    expect(ws.filter(w => canBuyWare(s, w)).every(w => w.kind === 'goods')).toBe(true);
+    expect(ws.filter(w => w.ticket).every(w => canBuyWare(s, w))).toBe(true);
   });
 });
