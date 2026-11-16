@@ -1,11 +1,11 @@
 ---
 id: D-0588
 title: "Unit art: the bulge hints the size through the cloth (the men's busty), never draws a shape"
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-11-14
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: []            # e.g. [D-0003]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0835      # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0211, E-0213]              # experiments behind it, e.g. [E-0002]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---

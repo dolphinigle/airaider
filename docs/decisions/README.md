@@ -567,7 +567,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0585](D-0585-a-merc-can-hold-two-combat-skills-the-second-does-not-fight.md) | A merc can hold two combat skills: the second does not fight | accepted | designer | 2026-11-13 |
 | [D-0586](D-0586-unit-art-pose-rules-round-2-companions-up-to-tiger-size-on-t.md) | "Unit art pose rules round 2: companions up to tiger size on the character sheet, beast form shown two-in-one, work trade on the sheet, leisure from what the merc likes" | accepted | designer | 2026-11-14 |
 | [D-0587](D-0587-image-trials-and-test-rounds-call-the-api-directly-the-batch.md) | Image trials and test rounds call the API directly; the Batch API is for full set runs | accepted | designer | 2026-11-14 |
-| [D-0588](D-0588-unit-art-the-bulge-hints-the-size-through-the-cloth-the-men-.md) | "Unit art: the bulge hints the size through the cloth (the men's busty), never draws a shape" | accepted | designer | 2026-11-14 |
+| [D-0588](D-0588-unit-art-the-bulge-hints-the-size-through-the-cloth-the-men-.md) | "Unit art: the bulge hints the size through the cloth (the men's busty), never draws a shape" | superseded → D-0835 | designer | 2026-11-14 |
 | [D-0589](D-0589-a-relic-slot-asks-exactly-one-type-shown-as-that-type-s-pict.md) | A relic slot asks exactly one Type, shown as that Type's picture | accepted | designer | 2026-11-14 |
 | [D-0590](D-0590-end-of-week-screen-the-new-gold-amount-leads-one-dialogue-se.md) | End-of-week screen: the new gold amount leads, one dialogue section with bigger faces and the reason beside each line | accepted | designer | 2026-11-14 |
 | [D-0591](D-0591-morale-breakdown-the-top-bar-s-morale-opens-where-the-base-s.md) | Morale breakdown: the top bar's Morale opens where the base's Morale comes from | accepted | designer | 2026-11-14 |
@@ -711,4 +711,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0832](D-0832-the-western-human-s-mask-is-european-or-roman-human.md) | The Western human's mask is "European or Roman human" (no "Latin") | superseded → D-0833 | designer | 2026-11-16 |
 | [D-0833](D-0833-the-western-human-s-mask-is-european-or-greco-roman-human.md) | The Western human's mask is "European or Greco-Roman human" | accepted | designer | 2026-11-16 |
 | [D-0834](D-0834-western-is-castle-roman-and-greek-cultures-olive-skinned-mediterranean-is-southern.md) | Western humans are the castle, Roman and Greek cultures; olive-skinned Mediterranean looks are Southern | accepted | designer | 2026-11-16 |
+| [D-0835](D-0835-unit-art-the-bulge-has-four-sizes-set-in-the-table-and-writt.md) | Unit art: the bulge has four sizes, set in the table and written by the pose writer with fixed phrases | accepted | designer | 2026-11-16 |
 <!-- index:end -->
