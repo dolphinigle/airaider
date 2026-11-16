@@ -787,4 +787,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0908](D-0908-defiant-thralls-fight-their-restraints-or-the-work-straining.md) | Defiant thralls fight their restraints or the work: straining against an anchored chain, or angrily swinging the tool | superseded → D-0909 | designer | 2026-11-16 |
 | [D-0909](D-0909-defiant-thralls-are-angry-while-restrained-not-straining.md) | Defiant thralls are angry while restrained, not straining | superseded → D-0910 | designer | 2026-11-16 |
 | [D-0910](D-0910-defiant-thrall-splashes-stay-as-first-written.md) | Defiant thrall splashes stay as first written | accepted | designer | 2026-11-16 |
+| [D-0911](D-0911-a-captive-or-thrall-keeps-its-thrall-image-for-good-also-whe.md) | A captive or thrall keeps its thrall image for good, also when converted to a merc | accepted | designer | 2026-11-16 |
+| [D-0912](D-0912-the-goods-build-s-choices-recipe-tile-keys-cheaper-first-thrall-ration.md) | The goods build's choices: recipe tile keys, cheaper first, unit work per recipe, the thrall ration, the new goods' gates | accepted | claude | 2026-11-17 |
 <!-- index:end -->
