@@ -734,5 +734,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0855](D-0855-one-captive-style-image-per-person-designed-for-thralls-at-w.md) | One captive-style image per person, designed for thralls at work and reused for captives in the pens | accepted | designer | 2026-11-16 |
 | [D-0856](D-0856-thralls-go-back-to-the-pens-free-captives-join-as-mercs-at-the-inn.md) | A thrall goes back to the pens for free; a captive joins as a merc at the Inn, as the thrall upgrade does at the Captive Quarters | superseded → D-0857 | designer | 2026-11-16 |
 | [D-0857](D-0857-captives-are-broken-or-won-over-on-a-seat-like-the-forge.md) | A captive is broken into a thrall or won over into a merc by the Captives' Yard's Warden, an unlockable Job pair that works as the Forge does; a thrall goes back to the pens for free | accepted | designer | 2026-11-16 |
-| [D-0858](D-0858-a-captive-s-progress-resets-when-it-leaves-the-slot.md) | A captive's progress with the Warden resets when it leaves the Captive slot | accepted | designer | 2026-11-16 |
+| [D-0858](D-0858-a-captive-s-progress-resets-when-it-leaves-the-slot.md) | A captive's progress with the Warden resets when it leaves the Captive slot | superseded → D-0859 | designer | 2026-11-16 |
+| [D-0859](D-0859-the-warden-and-captive-slots-lock-while-working-unlocking-resets-progress.md) | The Warden and the captive lock into their slots while the work runs; unlocking either resets the progress | accepted | designer | 2026-11-16 |
 <!-- index:end -->
