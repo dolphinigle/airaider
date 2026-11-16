@@ -1,6 +1,7 @@
 // D-0599: quest dialogue reacts to what happened. The run is foreseen at departure on a copy (the real state untouched), the
 // departure call is given the facts, the stage and the Reward screen say the lines for what really happened, stock lines without the AI.
 import { describe, expect, it } from 'vitest';
+import { hardGame } from './unlock-helpers';
 import { aiRequests, newGame, rewardComment, step, type GameEvent, type GameState, type NodeFacts, type RunReq } from '../src/engine';
 import { advanceRun } from '../src/engine/quest';
 import { foresee } from '../src/engine/quest/foresee';
@@ -12,7 +13,7 @@ import { renderScreen, textChoices } from '../src/cli/screen';
 
 /** a game at its first departure: board quest `qi` (made for a squad of `size`, `up` levels harder), the squad filled, End week */
 function depart(seed: number, qi = 0, size: 1 | 2 | 3 = 3, up = 0): GameState {
-  let s = newGame({ seed });
+  let s = qi >= 2 ? hardGame(seed) : newGame({ seed }); // D-0804: the hard card (index 2) needs the War Room's Hard quests
   const q = s.quest.board[qi]!;
   q.size = size; q.level += up;
   for (const cmd of [{ t: 'selectQuest', quest: q.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }] as const) s = step(s, cmd).state;

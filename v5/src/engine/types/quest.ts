@@ -4,7 +4,7 @@
 import type { BattleMod, DamageType, Family, SkillName } from '../data/content';
 import type { Star, Ticket } from './roster';
 
-export type Difficulty = 'easy' | 'medium' | 'hard';
+export type Difficulty = 'easy' | 'medium' | 'hard' | 'nightmare'; // D-0804: nightmare, the War Room's standing quest
 
 /** A drop on a node (D-0305): an Unknown or a goods bundle. `value` is in the one value unit (gold) for the budget. */
 export type Drop =
@@ -28,7 +28,7 @@ export interface Quest {
   family: Family;
   weak: DamageType | null;
   resist: DamageType | null;
-  immune: boolean;         // the Resist is Immune (rare, hard quests; D-0310)
+  immune: boolean;         // the Resist is Immune (rare, hard and nightmare quests; D-0310)
   mods: BattleMod[];       // the fights' battle mods (D-0295)
   nodes: QuestNode[];      // the line, in order; the last fight holds the boss (D-0305)
   budget: number;          // value budget (D-0305): drops + gold add up to it as generated
@@ -37,6 +37,7 @@ export interface Quest {
   foeNames: string[];      // 2–3 foe names (AI or fallback, D-0310)
   bossName: string;
   targeted: boolean;       // carries the War Room's wanted drop (D-0305)
+  stands?: number;         // D-0804: a nightmare quest: the last week it stands on the board (dealt once, kept until won or this week ends)
   eased?: number;          // D-0750: threat levels taken off the world level for this board (no quest sent for that many weeks; never below Lv 1)
   deal?: QuestDeal;        // what the engine dealt for the quest card call (D-0310); the engine's own picks stand without the AI
   // D-0406: the week's event stamped on the card when the board is made (Quest Danger / Boon); absent = no change
@@ -137,7 +138,7 @@ export interface Ware {
 }
 
 export interface QuestState {
-  board: Quest[];          // exactly three: easy, medium, hard (D-0305)
+  board: Quest[];          // easy and medium, the hard with the War Room's Hard quests upgrade, then a standing nightmare (D-0804)
   plan: Plan;
   run: Run | null;         // the quest in progress, or the last one until next week's board (Reward screen)
   target: WarRoomTarget;

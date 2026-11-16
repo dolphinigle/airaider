@@ -457,10 +457,16 @@ export function applyAiText(s: GameState, cmd: Extract<Command, { t: 'aiText' }>
 /** D-0720, D-0721: a quest of the prepared week takes the AI's picks (twists, checks, the Unknown pair); a quest on the shown board
  *  (week 1's, one made at the report when the prepared week failed its key, a prepared one adopted before its reply came) takes its names and text only. */
 function applyQuest(s: GameState, req: Req<'quest'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
-  const prepared = s.prep?.board.find(x => x.id === req.ref);
-  const q = prepared ?? (s.phase === 'plan' ? s.quest.board.find(x => x.id === req.ref) : undefined), board = prepared ? s.prep!.board : s.quest.board;
-  if (!q?.deal) return;
-  if (prepared) {
+  const prepared = s.prep?.board.find(x => x.id === req.ref), shown = s.quest.board.find(x => x.id === req.ref);
+  // D-0804: a standing nightmare sits on the shown board and on the prepared one (same id): it has been shown, so both copies take text only
+  if (prepared && shown) applyQuestTo(s, req, shown, s.quest.board, ok, false, s.phase !== 'plan', ev);
+  const q = prepared ?? (s.phase === 'plan' ? shown : undefined);
+  if (q) applyQuestTo(s, req, q, prepared ? s.prep!.board : s.quest.board, ok, !!prepared && !shown, !!prepared, ev);
+}
+/** One copy of the quest takes the answer: the picks only when `picks` (a prepared quest never shown), names and text always. */
+function applyQuestTo(s: GameState, req: Req<'quest'>, q: Quest, board: Quest[], ok: Record<string, unknown>, picks: boolean, quiet: boolean, ev: GameEvent[]): void {
+  if (!q.deal) return;
+  if (picks) {
     if (ok.mods) { const was = q.mods; q.mods = ok.mods as BattleMod[]; fixFoeCounts(s, q, was); }
     if (ok.checks) { const ks = ok.checks as SkillName[]; let i = 0; for (const n of q.nodes) if (n.kind === 'check') n.skill = ks[i++ % ks.length]!; regate(q); }
     if (typeof ok.pair === 'string' && req.pairs) {
@@ -476,7 +482,7 @@ function applyQuest(s: GameState, req: Req<'quest'>, ok: Record<string, unknown>
   if (typeof ok.hook === 'string') q.hook = ok.hook;
   const drops = (ok.drops as (string | null)[] | undefined) ?? [];
   questTickets(q).forEach((t, i) => { const d = drops[i]; if (d) t.text = `${ticketPrefix(t)}: ${d}`; }); // D-0304: the line the reveal never contradicts
-  if (!prepared) say(ev, `Quest card: ${q.title}. ${q.hook}`); // a prepared card is news only once shown
+  if (!quiet) say(ev, `Quest card: ${q.title}. ${q.hook}`); // a prepared card is news only once shown
 }
 
 /** D-0721 (quests.md Open details "Check skills"): after the AI swapped a prepared quest's check skills, a quest-ending check stays one

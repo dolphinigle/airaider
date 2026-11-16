@@ -4,7 +4,7 @@
 // a gated prize's fallback),
 // the reveal moments (`find` events) in both UIs, the War Room without a Material target, and the old save's migration.
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
+import { bedsInfirmary, forgeBuilding, openBeds, openHard } from './unlock-helpers';
 import { P, choices, newGame, nextRung, step, topBar, unitStar } from '../src/engine';
 import { claimRungs, makeBuilding, openSlots, relicIn, rung, rungAt, rungFor, slotAsk } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
@@ -22,6 +22,7 @@ const plan = (s: GameState, name: GameState['screen']['name'] = 'base'): GameSta
 function boardTickets(s: GameState, n: number): { tickets: Ticket[]; slots: number; gold: number } {
   const out: Ticket[] = [];
   let slots = 0, filled = 0;
+  openHard(s); // D-0804: the hard quest on, its three drop slots counted
   for (let i = 0; i < n; i++) for (const q of makeBoard(s)) {
     slots += P.quest.drops[q.difficulty] ?? 1;
     for (const node of q.nodes) if (node.drop) { filled++; if (node.drop.kind === 'ticket') out.push(node.drop.ticket); }
