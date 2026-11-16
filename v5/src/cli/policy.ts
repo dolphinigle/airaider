@@ -26,7 +26,7 @@ import {
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
   FOOD_GOODS, isHalt, nextHalt, loanedOut, hasAccess, isConsumed, rationItems, maxHp, MEDICINE_GOODS, RATION_GOOD, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, AUTO_NODE, autoNodeCost, autoNodeReady,
-  healFee, innSeekOpen, innSeekable, placeTier,
+  healFee, innSeekOpen, innSeekable, placeTier, manpowerFits, TORTURE,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, isBattleSkill, type RelicType, type SkillName } from '../engine/data';
 import { sameCmd } from '../engine/util';
@@ -782,7 +782,8 @@ function unknownsAct(s: GameState): Act | null {
     }
     const hire = find(cs, { t: 'hire', unit: m.id });
     if (hire) return { at, cmd: hire.cmd };
-    const room = roomAct(s);
+    // D-0813: over the manpower limit a room adds nobody: dismiss for a better one or pass (a full house, as a player would)
+    const room = manpowerFits(s, 'merc') ? roomAct(s) : null;
     const weakest = [...ro.mercs].filter(x => !s.quest.plan.squad.includes(x.id) && !keptStarter(x)).sort((a, b) => keepScore(s, a) - keepScore(s, b))[0];
     // short of fit fighters, a fighter is worth more than any home hand (no squad, no quest gold)
     const need = m.battle.length && fighterShort(s) ? HABITS.fighterNeedBonus : 0;
@@ -859,6 +860,8 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   // a server with nothing to serve is a wasted hand, except the Doctor, who also heals (D-0305)
   // D-0426: the Mess Hall's Server outranks every slot (a merc short of Food leaves; a dimmed Prestige recovers)
   if (need === 'Food' && !copy && x.servable.has(need)) return HABITS.foodSlot;
+  // D-0812 point 3: one Thrall master (a merc) handles thrallsPerMaster thralls: as many copies as the thralls need rank as the first
+  if (need === 'Discipline' && x.servable.has(need) && copy < Math.ceil(s.roster.thralls.length / P.captives.thrallsPerMaster)) return needPrio(need, s.roster.thralls.length);
   if (need) return !x.servable.has(need) ? (copy ? 0 : 15) : copy ? 30 : needPrio(need, s.roster.thralls.length);
   if (cat === 'Prestige') {
     if (copy) return x.prestigeWall ? 80 : 55; // D-0665: a second worker adds as much Prestige as the first (was 40 when the places divided it)
@@ -1630,11 +1633,14 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
   const handsShort = (kind === 'room' || kind === 'tier') && idleBuildings(s) > 0 && (kind === 'tier' || gold <= HABITS.roomWageWeeks * Math.max(10, weeklyWages(s)));
   switch (kind) {
     // more hands: the walk's main wall; above the need tiers while built Jobs wait for hands (E-0039 r2: 23 buildings, 13 hands)
-    case 'room': return b === 'Dormitory' ? (freeRooms(s) <= 0 ? (handsShort ? 86 : 75) : 0) : freeCells(s) <= 0 ? (handsShort ? 82 : 45) : 0;
-    case 'slot': return idle > 0 && staffed && slotFull(s, b, n.job ?? 0) ? (need || cat === 'Prestige' ? 60 : 45) : 0;
+    // D-0813: a room or cell the manpower limit leaves empty is worth nothing yet
+    case 'room': return !manpowerFits(s, b === 'Dormitory' ? 'merc' : 'thrall') ? 0 : b === 'Dormitory' ? (freeRooms(s) <= 0 ? (handsShort ? 86 : 75) : 0) : freeCells(s) <= 0 ? (handsShort ? 82 : 45) : 0;
+    // D-0812 point 3: a Thrall master place while the thralls outnumber what the places can handle
+    case 'slot': if (b === TORTURE && (bs.jobs[n.job ?? 0]?.slots ?? 0) * P.captives.thrallsPerMaster < s.roster.thralls.length) return 60;
+      return idle > 0 && staffed && slotFull(s, b, n.job ?? 0) ? (need || cat === 'Prestige' ? 60 : 45) : 0;
     // a staffed need building's next tier opens the next items: the Morale past each tier's levels (D-0300)
-    case 'tier': return b === 'Dormitory' ? (freeRooms(s) <= 0 ? (roomAtTier(s) ? 55 : handsShort ? 87 : 78) : 30)
-      : b === 'Captive Quarters' ? (freeCells(s) <= 0 && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
+    case 'tier': return b === 'Dormitory' ? (freeRooms(s) <= 0 && manpowerFits(s, 'merc') ? (roomAtTier(s) ? 55 : handsShort ? 87 : 78) : 30)
+      : b === 'Captive Quarters' ? (freeCells(s) <= 0 && manpowerFits(s, 'thrall') && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
     // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
     case 'special': return b === FORGE ? forgeUpgradeScore(s) : n.id === BEDS_NODE ? HABITS.bedsWant : b === 'Inn' && seekWanted(s) ? 50 : b === 'Inn' ? 25 : 15; // D-0799: the forge and the beds are upgrades
@@ -2052,7 +2058,7 @@ function marketAct(s: GameState): Act | null {
   const low = (g: string): boolean => (s.stock[g] ?? 0) < HABITS.stockWeeks * Math.max(0.5, useOf(s, g));
   // BT-011 (D-0438): the ignoring player houses no captive and no Material, so it buys neither ticket, plain or premium
   const houses = (k: string): boolean => HABITS.ignoreOptional && (k === 'captive' || k === 'material') ? false
-    : k === 'recruit' ? freeRooms(s) > 0 : k === 'captive' ? freePens(s) > 0
+    : k === 'recruit' ? freeRooms(s) > 0 && manpowerFits(s, 'merc') : k === 'captive' ? freePens(s) > 0 // D-0813: the manpower limit as a full house
     : s.roster.materials.length < HABITS.keepMaterials; // a material Unknown (D-0427: no relic Unknown)
   // a plain ticket needs a place only for what must be housed at once: a recruit a room, a captive a pen (a Stranger kept into
   // full pens sells back at its floor, half the Market's markup lost); the ignoring player buys no material ticket either
@@ -2083,7 +2089,7 @@ function marketAct(s: GameState): Act | null {
 function premiumBuys(s: GameState, t: { kind: string; star: number; level: number }, price: number, goalGold: number): boolean {
   if (price > s.gold - goalGold - HABITS.premiumWeeks * weeklyWages(s)) return false;
   if (t.kind === 'recruit') {
-    if (freeRooms(s) > 0) return true;
+    if (freeRooms(s) > 0 && manpowerFits(s, 'merc')) return true; // D-0813
     const weakest = s.roster.mercs.filter(m => !s.quest.plan.squad.includes(m.id) && !keptStarter(m)).sort((a, b) => keepScore(s, a) - keepScore(s, b))[0];
     // mercScore's level and star part: a recruit joins at Lv 1 whatever the ticket's level (the level prices the ticket, E-0113: at the
     // ticket's level the bot bought 3-star premiums at 1,152 gold and let them go)

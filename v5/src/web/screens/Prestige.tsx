@@ -5,7 +5,7 @@
 
 import { useState } from 'react';
 import type { GameState } from '../../engine/types';
-import { RESOURCE_GLYPH, prestigeBar, prestigeBreakdown, standingOf, type PrestigeBar } from '../../engine/index';
+import { RESOURCE_GLYPH, manpowerWords, mpText, prestigeBar, prestigeBreakdown, standingOf, type PrestigeBar } from '../../engine/index';
 import { buildingImg, findChoice } from '../look';
 import { Badge, Chip, Delta, Gauge, Panel, num, tip } from '../kit';
 import { ScreenHead } from './common';
@@ -59,7 +59,7 @@ function Rungs({ pb, max }: { pb: PrestigeBar; max: number }) {
     <span className="pr-rungs" aria-hidden="true">
       {pb.rungs.map(r => (
         <span key={r.index} className={`pr-rung${r.paid ? ' paid' : ''}${r.at === pb.next.at ? ' next' : ''}${r.prize ? ' prize' : ''}`}
-          style={{ left: `${Math.min(100, (100 * r.at) / max)}%` }} {...tip([`${P_ICON} ${r.at}`, r.reward, r.paid ? 'paid' : r.prize ? '🎁 a big prize' : null])}>
+          style={{ left: `${Math.min(100, (100 * r.at) / max)}%` }} {...tip([`${P_ICON} ${r.at}`, r.reward, `${manpowerWords()} (to ${mpText(r.limit)})`, r.paid ? 'paid' : r.prize ? '🎁 a big prize' : null])}>
           <span className="pr-ricon">{r.icon}</span>
           <span className="pr-rat">{r.at}</span>
         </span>
@@ -101,6 +101,7 @@ export function Prestige({ s, cs, send }: ScreenProps) {
         <div className={`pr-next${g.prize ? ' prize' : ''}`} data-testid="next-rung">
           <span className="pr-gift" aria-hidden="true">{g.prize ? '🎁' : '◇'}</span>
           <b className="pr-dia">{P_ICON}{g.at}</b><span>{g.reward}</span>
+          <span className="pr-man" data-testid="next-rung-manpower">👥 {manpowerWords()} (to {mpText(g.limit)})</span>
           <span className="pr-left" {...tip(['To go', `now ${num(g.left)}`, `after this week ${num(after)}`])}>{after > 0 ? `${num(after)} to go after this week` : 'reached this week'}</span>
           {g.next && <span className="pr-later" {...tip(['Next big prize', `${P_ICON}${g.next.at}: ${g.next.reward}`])}>🎁 {P_ICON}{g.next.at}</span>}
         </div>

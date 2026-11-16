@@ -4,7 +4,7 @@
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import { BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEEDS } from '../../engine/data';
 import {
-  P, SHORTAGE_RULE, placeTier, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
+  P, SHORTAGE_RULE, TORTURE, handling, limitLines, manpowerView, manpowerWords, mpText, pastCapText, prestigeBar, placeTier, accessLock, hasAccess, needNotes, needsShort, rationItems, activeNodes, activeTier, buildCost, buildable, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing, nodeState,
   materialSummary, relicSummary, relicIn, relicSlotsOpen, servedItems, shortOf, effLevelText, slotName, slotOpen, slotWants, treeOf, askText, unfitText,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, fitLines, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
   OFFICE, officeLines, PIT, YARD, captiveLesson, penCap, pitOutput, pitStudents,
@@ -154,6 +154,7 @@ const BUILDING: Render = s => {
   const adds = cs.filter(c => c.cmd.t === 'assign' && c.cmd.building === b.name && c.cmd.job === (JOBS[b.name]!.findIndex(j => j.kind === 'worker'))).slice(0, 3).map(c => ({ c, p: c.preview as { wp?: number; from?: number; to?: number } }));
   if (adds.length && adds[0]!.p.to != null) out.push(`  A free worker adds: ${adds.map(({ c, p }) => `${unitName(s, (c.cmd as { unit: string }).unit)} +${r1(p.wp ?? 0)} (work ${r1(p.from ?? 0)} → ${r1(p.to ?? 0)}) [${c.id}]`).join(' · ')}`);
   if (!b.jobs.length) out.push('  No Job: it runs on its effectiveness alone.');
+  if (b.name === TORTURE) out.push(`  ${handling(s).text} (one Thrall master, a merc, handles ${P.captives.thrallsPerMaster}; with fewer, every thrall's Discipline falls in proportion)`); // D-0812 point 3
   out.push(...tileLines(s, b, cs));
   const toggles = treeOf(b.name).filter(n => n.kind === 'toggle' && act[n.id]);
   if (toggles.length) out.push(`  Toggles: ${toggles.map(n => `${n.label} ${b.toggles[n.id] !== false ? 'ON' : 'off'}${n.consumes ? ` (${n.consumes.join('/')})` : ''}`).join(' · ')}`);
@@ -230,7 +231,8 @@ const housing = (name: 'Dormitory' | 'Captive Quarters'): Render => s => {
   });
   // E-0039 playtest: the next room's price and what stops it (the buy choice alone vanished when short)
   const node = treeOf(name).find(n => n.kind === 'room'), st = node && nodeState(s, h, node);
-  if (st) out.push(`  next ${kind}: ${costText(st.cost, s)}${st.blocked ? ` · ${st.blocked}` : ''} · bought on Research (show research ${name})`); // D-0462 item 7
+  if (st) out.push(`  next ${kind}: ${costText(st.cost, s)}${st.blocked ? ` · ${st.blocked}` : ''}${pastCapText(s, name) ? ` · ${pastCapText(s, name)}` : ''} · bought on Research (show research ${name})`); // D-0462 item 7; D-0809 point 3
+  out.push(`  Limits: ${limitLines(s).join(' · ')}`); // D-0813: the three limits and what is used
   if (name === 'Captive Quarters') out.push(terrorLine(s));
   return out;
 };
@@ -268,7 +270,7 @@ const NEEDS_SCREEN: Render = s => {
   };
   for (const x of [bd('mercs'), bd('thralls')]) if (x) out.push(x);
   out.push('Needs (mercs):', ...NEEDS.map(n => '  ' + line(n)));
-  if (s.roster.thralls.length || s.base.buildings['Captive Quarters']) out.push('Dreads (thralls):', ...DREADS.map(n => '  ' + line(n)));
+  if (s.roster.thralls.length || s.base.buildings['Captive Quarters']) out.push('Dreads (thralls):', ...DREADS.map(n => '  ' + line(n)), `  ${handling(s).text}`); // D-0812 point 3
   const warn = shortWarning(s);
   if (warn) out.push(warn);
   const units = tab ? ((DREADS as readonly string[]).includes(tab) ? s.roster.thralls : s.roster.mercs) : [...s.roster.mercs, ...s.roster.thralls];
@@ -316,6 +318,9 @@ const PRESTIGE: Render = s => {
     'Prestige sources',
     `Standing: ${standingOf(s).name}, ${standingOf(s).height}`, // D-0629
     `Held ${p.held} · in use ${p.inUse} · free ${p.free} · expected after this week ${p.expected}`,
+    // D-0815: the ladder's rungs around the next, each with what it adds to the manpower limit (the GUI's rung marks)
+    `Ladder: ${prestigeBar(s).rungs.map(r => `◆${r.at} ${r.reward}, ${manpowerWords()} (to ${mpText(r.limit)})${r.paid ? ' [paid]' : ''}`).join(' · ')}`,
+    `${manpowerView(s).text} (${manpowerView(s).breakdown})`,
     ...(libraryOpen(s) ? [] : ['Build the Library to use Prestige for research and upgrades.']),
     'Source: held now → expected after this week',
     ...p.sources.flatMap(x => [`  ${x.name}: ${r1(x.now)} → ${r1(x.expected)}`, ...x.details.map(d => `    ${d.name}: ${d.now == null ? '–' : r1(d.now)} → ${r1(d.expected)}`)]),

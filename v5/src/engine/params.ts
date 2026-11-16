@@ -81,6 +81,7 @@ export const P = {
     sell: { mult: 1, perSkill: 0.15 }, // D-0428 (D-0404 item 4): a captive sells at mult x R(1★, its Unknown's level) x unitWorth (its skills' stars, D-0472 item 6) x (1 + 0.15 x (best BASE skill - 1)); a captive Unknown's value x mult
     pitSeats: 2,             // D-0428 open (BT-011): captives the Training Pit teaches at once (Claude's reading: as many as its Trainee slots), each the Pit's full output
     xpPerWp: 30,             // D-0428 open (BT-011): skill XP a week per WP of the Pit's output (the Training Ground's P.training.xpPerWp), through the star cap
+    thrallsPerMaster: 4,     // D-0812 point 3, D-0814, D-0816: one Thrall master at work handles this many thralls; with fewer, every thrall's Discipline score x masters x 4 / thralls (the balancer's; keep thrallHousing + 1 / this at about 1)
     upgradeFee: 50,          // D-0428 item 7 (BT-011): gold to upgrade a captive to a thrall (plus a free Captive Quarters cell); about one captive's floor at 2½★
   },
 
@@ -215,6 +216,9 @@ export const P = {
       autoGold: 150,         // D-0549 ("auto: this is unlockable via a PAID research option"): the one global Auto tiles research node, gold only (no Prestige, so a shortfall never turns it off); open once a production building reaches step 2
     },
     roomCopyStep: 0.25,      // balance.md: each further room or cell copy +25%
+    // D-0809 point 3 (soft cap): past the top tier's cap a room or cell can still be bought, each at the rising price x this per room past the cap (compounding); the balancer's
+    extraRoomGrowth: 2,
+    thrallHousing: 0.75,     // D-0810, D-0813, D-0816: a thrall takes this much of the overall manpower limit (a merc 1); captives in the pens take none
     targetStepWp: 40,        // D-0324 (Claude's reading): the listed "make until" choice raises a target by 40 WP of the good (40 wood, 10 iron)
     seedUnits: 3,            // balance.md: a raw gatherable's yield upgrade costs 3 units of that good (D-0305, D-0308)
     seedFromTier: 2,         // D-0644 (designer: "water building should not require water to build i think. its a weird starting game wall"): only a good of this tier or above takes a seed, so a tier-1 raw good (water, flax), the opening's basics, never costs itself to start (from tier 2 the seed is a mid-game price, its shortfall paid in gold)
@@ -313,6 +317,8 @@ export const P = {
       prestigeBase: 5, prestigeStep: 5,  // Prestige section: 5 + 5 × Prestige nodes bought
       otherBase: 2, otherPerDepth: 2, otherPerBought: 1, // Captives, Production, Quest: 2 + 2 × depth + nodes bought there
     },
+    // D-0813, D-0815: the overall manpower limit (mercs + base.thrallHousing x thralls) = base + perRung x the ladder's rungs paid (never falls); the balancer's
+    manpower: { base: 6, perRung: 0.5 },
     tierStep: [0, 3, 6, 10], // balance.md: the step to T2 / T3 / T4 (index 1–3)
     otherNode: [1, 2, 4, 6], // balance.md: any other node at T1–T4 (yield, toggle, special, effectiveness)
     slotBase: 1,             // balance.md: Job slot 1 + copies already bought (D-0455: an unlimited Job's slot 0, no Prestige); room or cell 1 + copies past the start
