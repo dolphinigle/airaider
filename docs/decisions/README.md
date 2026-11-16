@@ -770,4 +770,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0891](D-0891-meat-is-a-tier-3-good.md) | Meat is a tier-3 good; it moves to the Food need's tier 3 | accepted | designer | 2026-11-17 |
 | [D-0892](D-0892-the-hunter-s-lodge-s-meat-yields-a-third.md) | Meat from the Hunter's Lodge is very ineffective: a third of the yield | superseded → D-0893 | designer | 2026-11-17 |
 | [D-0893](D-0893-no-per-building-yield-meat-s-tier-makes-the-lodge-slow.md) | No per-building yield for the Lodge's meat; meat's tier-3 value makes the Lodge slow by itself | accepted | designer | 2026-11-17 |
+| [D-0894](D-0894-a-tile-s-unit-work-is-the-frame-less-its-own-recipe-s-inputs.md) | A tile's unit work is the good's frame less its own recipe's inputs, so a recipe with no inputs pays the whole frame | accepted | claude | 2026-11-17 |
 <!-- index:end -->
