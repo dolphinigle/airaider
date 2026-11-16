@@ -659,5 +659,173 @@
    "total_tokens": 1291
   },
   "cost": 0.01743
+ },
+ {
+  "at": "2026-11-16T16:36:06.633Z",
+  "run": "s1",
+  "tag": "sheet-dragonkin-man/mining#t2",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3617,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1761
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3995
+  },
+  "cost": 0.03499
+ },
+ {
+  "at": "2026-11-16T16:36:06.732Z",
+  "run": "s1",
+  "tag": "sheet-southerner-woman/artistry#t3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3567,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1711
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3945
+  },
+  "cost": 0.03474
+ },
+ {
+  "at": "2026-11-16T16:36:06.765Z",
+  "run": "s1",
+  "tag": "sheet-elf-woman/magic#t3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3572,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1716
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3950
+  },
+  "cost": 0.03477
+ },
+ {
+  "at": "2026-11-16T16:36:07.214Z",
+  "run": "s1",
+  "tag": "sheet-orc-man/athletics#t3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3597,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1741
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3975
+  },
+  "cost": 0.03489
+ },
+ {
+  "at": "2026-11-16T16:36:08.923Z",
+  "run": "s1",
+  "tag": "sheet-wolfkin-woman/cooking#t3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3551,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1695
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 3929
+  },
+  "cost": 0.03466
+ },
+ {
+  "at": "2026-11-16T16:36:08.958Z",
+  "run": "s1",
+  "tag": "sheet-catkin-woman/roguery#t2",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3673,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1817
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4051
+  },
+  "cost": 0.03527
+ },
+ {
+  "at": "2026-11-16T16:36:10.600Z",
+  "run": "s1",
+  "tag": "sheet-northerner-man/athletics#t4",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3648,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1792
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4026
+  },
+  "cost": 0.03515
+ },
+ {
+  "at": "2026-11-16T16:36:10.699Z",
+  "run": "s1",
+  "tag": "sheet-westerner-man/athletics#t3",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3685,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1829
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4063
+  },
+  "cost": 0.03533
  }
 ]

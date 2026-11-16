@@ -55,6 +55,13 @@ Run `t1` (2026-11-16, direct, medium): 8 edits, $0.211 in all (about $0.026 each
 
 **Run `t4`: struggle and broken chains (2026-11-16, direct, 3 generations, $0.053).** A Defiant Nordic rower wrenching his wrist chain taut (with a front ring and broken chain on his collar, D-0865), a Menacing orc calmly pulling his chain taut, and a Defiant runaway whose wrist chain is snapped. All three read; the orc's bending link barely shows; the runaway's written bruises drew, so bruises stay out of the table. Page version 4.
 
+
+**Run `s1`: sprite sheets for 8 thralls (2026-11-16, direct, medium, $0.28).** The designer: "pick 8 then generate the spries". Picks across temperaments and restraint weights: Defiant rower (heavy), Menacing elf sorceress (heavy), Docile orc porter (middle), Masochistic quarry-hauler (heavy), Schemer catkin (middle), Enduring dragonkin miner (light), Charmer drummer (light), Devoted wolfkin cook (none). Each got the 14 sheet poses in `thrall-specs.json` (`sheet`), written to E-0206 `pose-writer-rules.md`; `thrall.mjs sheet` sends the stand-in height template and the thrall splash to images/edits as E-0354 `run.mjs` does. The cold read (`cold-read-sheets.md`) found that the template walk (legs wide, arms swinging, "the weapon carried as in idle") breaks chained wrists and fettered ankles and invents weapons, so each thrall gets its own walk (`walkA`, `walkB`, swapped into the prompt); it also placed the feet in every attack and wind-up, kept long tools upright in narrow boxes, capped shoulder loads at head height, dropped boots and outer layers from a barefoot woman's hurt line, and removed added jewellery.
+
+- All 8 sheets hold the character, the restraints and the carried item in every box; chained wrists move together; fettered thralls take short steps.
+- Flags: the Menacing elf reads young in the mini style (proposed re-roll: fuller build, sharper mature face); the rower's wrist chain disappears in the attack.
+- Page version 5: the sheets on top, each beside its splash.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.

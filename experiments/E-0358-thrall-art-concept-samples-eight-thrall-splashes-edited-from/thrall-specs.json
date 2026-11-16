@@ -342,7 +342,29 @@
    "shocked": "the ears flat, the eyes wide, the mouth open, a sweat drop on the brow"
   },
   "splash": "standing with her weight on one hip and her chained hands held low at her waist, rolling the bone dice between her fingers, a sly sidelong smirk at the viewer",
-  "new": true
+  "new": true,
+  "sheet": {
+   "idle": "weight on one hip, feet apart, chained hands at her waist rolling the bone dice between her fingers, tail curling, a sly smirk to the right",
+   "windup": "crouched low with feet apart, chained hands cupped at her chest shaking the bone dice, eyes narrowed",
+   "attack": "a quick crouching lunge to the right, the front foot forward and the back knee bent low, both chained hands flicking the bone dice out to the right like stinging pellets",
+   "hurt": "staggering back a half step with the feet apart, both chained hands clutching the dice to her chest, ears flat, a hiss, the tunic torn at the sleeve and hem, the breeches torn at one knee, the rope belt still tied",
+   "victory": "feet crossed at the ankles, one bone die held up between two fingers at shoulder height, the other chained hand just below it holding the second die, tail high, a smug catlike grin",
+   "serious": "crouched low on the balls of her feet, ears back, chained hands held ready at her chest with the dice, a cold calculating stare to the right",
+   "leisure": "weight on one hip, feet apart, twirling a lock of ginger hair round one finger by her cheek, the other chained hand raised close beside it holding the dice, a lazy smirk",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, tail wrapped round her knees, chained hands in her lap holding the dice",
+    "a": "eyes half shut, a lazy smirk",
+    "b": "a big catlike yawn, eyes squeezed shut"
+   },
+   "work": {
+    "trade": "Roguery",
+    "pose": "feet apart, picking the lock of one small iron strongbox held in the crook of her arm with a bent pin",
+    "a": "the bent pin in the strongbox lock, ears forward, the dice tucked in her rope belt",
+    "b": "the strongbox lid popped open, a sly grin, the dice tucked in her rope belt"
+   },
+   "walkA": "step: mid-stride walking to the right, the legs spread wide apart, the left leg in front reaching forward with the heel down, the other leg stretched back on its toes, both chained hands together at her waist holding the dice, the shoulders swaying opposite to the legs, tail swaying",
+   "walkB": "passing: walking to the right, the legs together under the body, the far leg straight and carrying the weight, the near knee lifted and bent as that foot passes forward, the body at its highest, both chained hands together at her waist holding the dice"
+  }
  },
  "dragonkin-man/mining#t2": {
   "temperament": "Enduring",
@@ -373,7 +395,27 @@
    "shocked": "the eyes wide, the snout open, a sweat drop on the brow"
   },
   "splash": "standing with his feet apart, the iron pick resting across one broad shoulder, stone dust on his scales, looking at the viewer with a calm, tired, steady look, unbowed",
-  "new": true
+  "new": true,
+  "sheet": {
+   "idle": "feet apart, the iron pick held upright in his right hand with its head beside his shoulder, tail curled behind, a calm steady look to the right",
+   "windup": "feet apart, body turned, both hands on the haft at his chest, the haft upright behind his right shoulder, the pick head beside his head, tail braced",
+   "attack": "feet planted wide with the front knee bent, a heavy overhand pick swing to the right, the pick head arcing down and biting out at full reach",
+   "hurt": "knocked back a step, the pick held upright, a grunt, the canvas breeches torn at both knees, the brow band torn loose, the rope belt still tied",
+   "victory": "feet apart, the pick planted head-down by his foot with both clawed hands stacked on the haft end, a slow quiet smile",
+   "serious": "feet planted wide, the pick held upright before him in both hands, its head at chin height, the snout set, a hard level stare to the right",
+   "leisure": "feet apart, the pick leaning upright against his shoulder, turning one small glittering crystal in his clawed fingers, a faint smile",
+   "rest": {
+    "pose": "sitting cross-legged, the pick standing upright against his shoulder, tail curled round, drinking from one water skin",
+    "a": "the water skin tipped to his snout",
+    "b": "the water skin lowered, a long slow breath"
+   },
+   "work": {
+    "trade": "Mining",
+    "pose": "feet apart, breaking one rock at his feet with the iron pick",
+    "a": "both hands on the haft at shoulder height, the haft upright, the pick head beside his head, the rock whole at his feet",
+    "b": "the pick struck down, the rock cracked at his feet"
+   }
+  }
  },
  "southerner-man/crafting#t2": {
   "temperament": "Earnest worker",
@@ -528,6 +570,28 @@
    "happy": "a slow smile that never reaches the eyes",
    "serious": "a cold, flat, murderous stare",
    "shocked": "a rare start, quickly hidden: the eyes narrowing again"
+  },
+  "sheet": {
+   "idle": "feet together, standing straight and still, chained hands resting low before her, chin lowered, a calm chilling smile to the right",
+   "windup": "feet apart, chained hands drawn up before her chest, violet shadow gathering between her palms, a cold smile",
+   "attack": "feet a short pace apart as the ankle chain allows, a calm push of both chained hands to the right, a stream of violet shadow rolling out to the right and ending in a dark burst",
+   "hurt": "staggering back a short step as the ankle chain allows, the chained hands raised together before her chest, hair whipped across her face, eyes narrowed, the grey shift torn at the sleeves and hem, the rope belt still tied",
+   "victory": "feet together, one chained hand raised to her lips as she laughs softly, the other hand following on its chain",
+   "serious": "feet slightly apart, chained hands raised level before her, violet shadow curling round the manacles, a cold flat stare to the right",
+   "leisure": "feet together, idly drawing a thin wisp of violet shadow between the fingertips of her chained hands, a small private smile",
+   "rest": {
+    "pose": "sitting in seiza with the long shift folded under her, chained hands resting in her lap",
+    "a": "eyes closed, perfectly still",
+    "b": "one eye opened to the right, a faint smile"
+   },
+   "work": {
+    "trade": "Magic",
+    "pose": "feet apart, holding one glass flask in both chained hands at chest height and charging it with her magic",
+    "a": "the flask at chest height, the liquid in it dark",
+    "b": "the flask raised to eye height, the liquid in it glowing violet"
+   },
+   "walkA": "step: a short gliding step to the right, the feet only a short pace apart as the ankle chain allows, the left foot in front with the heel down, the back foot on its toes, the ankle chain hanging slack between them, the chained hands kept together low before her",
+   "walkB": "passing: walking to the right, the feet together under the body, the far leg straight and carrying the weight, the near knee lifted a little as that foot passes forward, the ankle chain slack, the body at its highest, the chained hands together low before her"
   }
  },
  "catkin-man/tailoring#t3": {
@@ -590,6 +654,28 @@
    "happy": "a glowing, adoring smile",
    "serious": "a worried frown, eager to help",
    "shocked": "dismay: the eyes wide, a hand to the chest"
+  },
+  "sheet": {
+   "idle": "feet apart, the steaming bowl of soup held in both hands at her chest, tail wagging, a warm devoted smile to the right",
+   "windup": "feet apart, the bowl of soup drawn back across her body in both hands, ears back, eyes squeezed",
+   "attack": "a quick step forward onto her front foot, the back foot on its toes, a fling of the bowl to the right, the steaming soup splashing out to the right in a long arc",
+   "hurt": "staggering back a half step with the feet apart, the bowl clutched to her chest, ears flat, a pained wince, the linen dress torn at the sleeves and hem, the apron and rope belt still tied",
+   "victory": "up on her toes, the bowl held up at chest height, tail wagging hard, a glowing adoring smile",
+   "serious": "feet apart, the bowl held close in both hands, ears forward, a worried determined frown to the right",
+   "leisure": "feet together, the bowl balanced in the crook of one arm, braiding the end of her hair with the other hand, humming",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the bowl in her lap in both hands",
+    "a": "sipping soup from the bowl, ears relaxed",
+    "b": "a happy sigh, tail curled round her"
+   },
+   "work": {
+    "trade": "Cooking",
+    "pose": "feet apart, stirring the soup in the bowl held in the crook of one arm with one wooden spoon",
+    "a": "the wooden spoon stirring in the bowl",
+    "b": "the wooden spoon lifted to taste, eyes closed"
+   },
+   "walkA": "step: mid-stride walking to the right, the legs spread wide apart, the left leg in front reaching forward with the heel down, the other leg stretched back on its toes, the steaming bowl held level in both hands at her chest as in idle, elbows tucked in, tail swaying",
+   "walkB": "passing: walking to the right, the legs together under the body, the far leg straight and carrying the weight, the near knee lifted and bent as that foot passes forward, the body at its highest, the steaming bowl held level in both hands at her chest"
   }
  },
  "orc-man/athletics#t3": {
@@ -621,6 +707,28 @@
    "happy": "a big, simple, happy grin",
    "serious": "trying to look stern: a puzzled frown",
    "shocked": "blinking, red-faced confusion"
+  },
+  "sheet": {
+   "idle": "feet apart, the huge grain sack balanced on his right shoulder in both chained hands, a soft eager smile to the right, the top of the sack no higher than the top of his head",
+   "windup": "feet apart, knees bent, the grain sack swung across his body to his left hip in both chained hands, cheeks puffed, ready to heave",
+   "attack": "feet planted wide with the front knee bent, a huge two-handed swing of the grain sack to the right, the sack slamming out at full reach and bursting, grain spraying to the right",
+   "hurt": "knocked back a step, the sack hugged to his chest, a dazed wince, the canvas breeches torn at the knees, the rope belt still tied",
+   "victory": "feet apart, the grain sack hugged to his chest, one big foot lifted in a happy stomp, beaming with the eyes squeezed shut",
+   "serious": "feet planted wide, the sack stood upright against his leg under one chained hand, trying to look stern with a puzzled frown to the right",
+   "leisure": "feet apart, the sack stood upright against his leg, cupping one tiny yellow flower in his big chained hands and smiling at it",
+   "rest": {
+    "pose": "sitting on the upright grain sack with his feet apart, chained hands on his knees",
+    "a": "head up, a soft content smile",
+    "b": "head nodded forward, dozing"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "feet apart, lifting the grain sack from his feet up onto his shoulder",
+    "a": "crouched, both chained hands gripping the grain sack at his feet",
+    "b": "standing, the grain sack heaved onto his right shoulder, a proud smile, the top of the sack no higher than the top of his head"
+   },
+   "walkA": "step: mid-stride walking to the right, the legs spread wide apart, the left leg in front reaching forward with the heel down, the other leg stretched back on its toes, both chained hands steadying the grain sack on his right shoulder as in idle",
+   "walkB": "passing: walking to the right, the legs together under the body, the far leg straight and carrying the weight, the near knee lifted and bent as that foot passes forward, the body at its highest, both chained hands steadying the grain sack on his right shoulder"
   }
  },
  "easterner-woman/alchemy#t3": {
@@ -714,6 +822,28 @@
    "happy": "a playful wink and a grin",
    "serious": "a pout, the brows lowered",
    "shocked": "a hand to the mouth, the cheeks pink"
+  },
+  "sheet": {
+   "idle": "weight on one hip, feet apart, the frame drum held at her hip in one hand, the other hand on her hip, a warm knowing smile to the right",
+   "windup": "turning on one bare foot, the frame drum drawn up beside her shoulder, the long skirt flaring, a wink",
+   "attack": "feet apart, a spinning drum strike to the right, her hand sweeping across the frame drum, a ring of golden sound waves rolling out to the right",
+   "hurt": "stumbling back a step with the feet apart, the drum held to her chest, a pained pout, the saffron wrap frayed at its loose ends, the long skirt torn at the hem below the knee, the wrap still covering the bust",
+   "victory": "feet apart, a playful twirl with the long skirt flaring, the drum held at her hip, a delighted laugh",
+   "serious": "feet apart, the drum held up before her like a shield, brows lowered in a pout, eyes to the right",
+   "leisure": "weight on one hip, feet apart, the drum at her hip, tapping a lazy rhythm on its rim with her fingertips, smiling down at it",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the drum in her lap, fanning herself with one hand",
+    "a": "fanning, eyes closed",
+    "b": "a sigh, the head tilted, a lazy smile"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "feet apart, playing a rhythm on the frame drum held up beside her shoulder",
+    "a": "her hand raised at the drum edge, hips swayed left",
+    "b": "her hand struck on the drum centre, hips swayed right"
+   },
+   "walkA": "step: mid-stride walking to the right, the legs spread wide apart, the left leg in front reaching forward with the heel down, the other leg stretched back on its toes, the frame drum held at her hip in one hand as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the legs together under the body, the far leg straight and carrying the weight, the near knee lifted and bent as that foot passes forward, the body at its highest, the frame drum at her hip, the free arm at her side"
   }
  },
  "dragonkin-woman/negotiation#t3": {
@@ -838,6 +968,28 @@
    "happy": "a broad, eager grin, glad of the work",
    "serious": "a fierce, focused stare, the jaw set against the load",
    "shocked": "startled: the eyes wide, then a grin"
+  },
+  "sheet": {
+   "idle": "feet apart, the stone block carried on his right shoulder under one big arm, the iron ball by his ankle, a broad grin to the right, the top of the block no higher than the top of his head",
+   "windup": "feet a short pace apart as the ankle chain allows, knees bent, the stone block lifted from his shoulder to his chest in both arms, grinning",
+   "attack": "feet a short pace apart as the ankle chain allows, the iron ball by his heel, a mighty two-handed heave to the right, the stone block hurled out at full reach and tumbling to the right",
+   "hurt": "knocked back a step, the stone block hugged to his chest, laughing through a wince, the linen shorts torn at the thighs, the rope belt still tied",
+   "victory": "feet apart, the stone block on his right shoulder, the other fist pumped at head height, a delighted laugh, the top of the block no higher than the top of his head",
+   "serious": "feet planted as far apart as the ankle chain allows, the stone block held against his chest, the jaw set against the load, a fierce focused stare to the right",
+   "leisure": "one foot up on the stone block set before him, both fists pressed to the small of his back, arching back in a stretch with a happy groan",
+   "rest": {
+    "pose": "sitting on the stone block with his feet apart, the iron ball by his foot, wiping sweat from his brow with one forearm",
+    "a": "wiping his brow, grinning",
+    "b": "leaning back on his hands, eyes shut, a satisfied sigh"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "feet apart, lifting the stone block from his feet onto his shoulder",
+    "a": "squatting, both hands under the stone block at his feet, grinning",
+    "b": "standing, the stone block heaved onto his right shoulder, the top of the block no higher than the top of his head"
+   },
+   "walkA": "step: a short heavy step to the right, the feet only a short pace apart as the ankle chain allows, the left foot in front with the heel down, the back foot on its toes, the iron ball dragging on the ground behind, the stone block carried on his right shoulder as in idle, the free arm swinging",
+   "walkB": "passing: walking to the right, the feet together under the body, the far leg straight and carrying the weight, the near knee lifted a little as that foot passes forward, the iron ball on the ground behind, the body at its highest, the stone block on his right shoulder, the free arm at his side"
   }
  },
  "northerner-man/athletics#t4": {
@@ -869,7 +1021,29 @@
    "ice blue"
   ],
   "personality": "hot-blooded, proud, unbreakable",
-  "splash": "standing with his feet planted apart, the ankle chain stretched taut, both fists raised before his chest and wrenched apart so the short chain between his manacles is pulled taut, every muscle in his arms and chest straining, the teeth gritted, glaring at the viewer in furious defiance"
+  "splash": "standing with his feet planted apart, the ankle chain stretched taut, both fists raised before his chest and wrenched apart so the short chain between his manacles is pulled taut, every muscle in his arms and chest straining, the teeth gritted, glaring at the viewer in furious defiance",
+  "sheet": {
+   "idle": "feet planted apart as far as the ankle chain allows, leaning forward, both chained fists raised before his chest, glaring to the right",
+   "windup": "feet a short pace apart as the ankle chain allows, body twisted, both chained fists raised together beside his right shoulder at head height, teeth gritted",
+   "attack": "feet a short pace apart as the ankle chain allows, a two-fisted hammer blow to the right, both chained fists swung down and out at full reach, the short wrist chain taut between them",
+   "hurt": "knocked back a step, chained fists up to guard his face, a snarl, the wool breeches torn at the knee and thigh, the rope belt still tied",
+   "victory": "feet apart, both chained fists thrust up to head height, the wrist chain pulled taut between them, roaring a fierce laugh",
+   "serious": "feet planted apart, wrenching the short wrist chain taut before his chest with every muscle straining, glaring to the right",
+   "leisure": "feet apart, gulping water from one wooden ladle held in both chained hands, water running into his beard, a sullen glare over it",
+   "rest": {
+    "pose": "sitting on the ground with his knees up and the fettered ankles together, chained wrists resting on his knees",
+    "a": "glaring to the right, jaw clenched",
+    "b": "eyes shut, a sullen huff through the nose"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "feet apart as far as the ankle chain allows, heaving one heavy sack of stones up from the ground in both chained hands",
+    "a": "bent at the knees, both chained hands gripping the sack of stones at his feet",
+    "b": "standing straight, the sack of stones hugged to his chest, glaring"
+   },
+   "walkA": "step: a short heavy step to the right, the feet only a short pace apart as the ankle chain allows, the left foot in front with the heel down, the back foot on its toes, the ankle chain hanging slack between them, both chained fists together before his chest as in idle",
+   "walkB": "passing: walking to the right, the feet together under the body, the far leg straight and carrying the weight, the near knee lifted a little as that foot passes forward, the ankle chain slack, the body at its highest, both chained fists together before his chest"
+  }
  },
  "orc-man/intimidation#t4": {
   "new": true,
