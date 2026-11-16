@@ -253,7 +253,7 @@ const MAKE = [
     ["medicines", [["bandages", "salve", "spirits"]]], ["liqueur", [["spirits", "juice", "honey"]]],
     ["ink", [["coal", "oil"]], "carbon ink"]]],
   ["Kitchen", "Cooking · food", [
-    ["meal", [["vegetables", "meat", "fish"], ["vegetables", "mushrooms", "fish"], ["vegetables", "meat", "mushrooms"]], "D-0871: vegetables and two of meat, fish and mushrooms"], ["feast", [["meal", "bread", "cheese"]]],
+    ["meal", [["vegetables", "meat", "fish"], ["vegetables", "mushrooms", "fish"], ["vegetables", "meat", "mushrooms"]], "D-0871: vegetables and two of meat, fish and mushrooms"], ["feast", [["meal", "bread", "cheese"]]], ["roast", [["meat", "salt", "herbs"]], "D-0895: herb-crusted roast"],
     ["bread", [["grain", "salt"]], "Bakery upgrade; salted (D-0877)"], ["cheese", [["milk", "salt"]], "salted (D-0875)"], ["sweets", [["honey", "bread", "cheese", "dye"]], "dye colors the icing"],
     ["juice", [["fruit"]]], ["tea", [["herbs", "juice"], ["herbs", "honey"]], "fruit or honey tea (D-0871: the milk tea is gone)"],
     ["beer", [["grain", "pottery"], ["mushrooms", "pottery"]], "Brewery upgrade; pottery is the jar; or mushroom beer (D-0871)"], ["wine", [["fruit", "pottery"]], "Brewery upgrade; pottery is the jar"],
@@ -269,11 +269,11 @@ const GOOD_TIER = {
   "vegetables": 1, "flax": 1, "herbs": 1, "wood": 1, "water": 1, "linen": 1,
   "grain": 2, "mushrooms": 2, "fruit": 2, "flowers": 2, "milk": 2, "meat": 3, "hides": 2, "fish": 2, "coal": 2, "woodenware": 2, "planks": 2, "rope": 2, "games": 2, "parchment": 2, "leather": 2, "basic clothes": 2, "boots": 2, "bandages": 2, "oil": 2, "soap": 2, "salve": 2, "juice": 2, "gruel": 2,
   "wool": 3, "honey": 3, "fertilizer": 3, "sand": 3, "iron ore": 3, "clay": 3, "pottery": 3, "practice weapons": 3, "cloak": 3, "gloves": 3, "belts and clasps": 3, "iron": 3, "steel": 3, "iron tools": 3, "steel tools": 3, "glassware": 3, "cages": 3, "spirits": 3, "potion": 3, "meal": 3, "bread": 3, "cheese": 3, "tea": 3, "beer": 3, "wine": 3,
-  "beasts": 4, "gems": 4, "stone": 2, "salt": 3, "fine clothes": 4, "fine boots": 4, "jewelry": 4, "dye": 4, "medicines": 4, "liqueur": 4, "ink": 4, "feast": 4, "sweets": 4, "fragrance": 4, "frost essence": 4, "spirit essence": 4, "dark essence": 4, "fire essence": 4, "lightning essence": 4, "strong fertilizer": 4,
+  "beasts": 4, "gems": 4, "stone": 2, "salt": 3, "fine clothes": 4, "fine boots": 4, "jewelry": 4, "dye": 4, "medicines": 4, "liqueur": 4, "ink": 4, "feast": 4, "sweets": 4, "roast": 4, "fragrance": 4, "frost essence": 4, "spirit essence": 4, "dark essence": 4, "fire essence": 4, "lightning essence": 4, "strong fertilizer": 4,
 };
 // D-0790: the perishable goods (food and drink and their edible inputs): they decay faster each week (P.base.decay.perishable). Water,
 // the vessels (woodenware, pottery, glassware), herbs, honey and the distilled spirits keep; liqueur is listed with the drinks.
-const PERISHABLE = ["vegetables", "grain", "mushrooms", "fruit", "milk", "meat", "fish", "bread", "meal", "cheese", "sweets", "feast", "gruel", "juice", "beer", "wine", "tea", "liqueur"];
+const PERISHABLE = ["vegetables", "grain", "mushrooms", "fruit", "milk", "meat", "fish", "bread", "meal", "cheese", "sweets", "feast", "roast", "gruel", "juice", "beer", "wine", "tea", "liqueur"];
 // Consumers. [label, goods] ; goods [] = a room or service with no upkeep.
 const NEEDS = {
   // D-0877: no good serves two Morale needs. Hygiene lost basic clothes (Clothing's), the Barber's tools (Medicine's), cloaks (Clothing's), herbs (Medicine's) and the Spa's salt (Food's); T2 took stone as bath salts (D-0874).
@@ -281,8 +281,8 @@ const NEEDS = {
     3: [["Towels", ["wool"]], ["Bath salts", ["salt"]]],
     4: [["Steam room", ["fire essence"]], ["Hair dye", ["dye"]], ["Perfume", ["fragrance"]]]},
   Food: {1: [["Raw vegetables", ["vegetables"]]], 2: [["Fish", ["fish"]], ["Fruit", ["fruit"]], ["Mushrooms", ["mushrooms"]]],
-    3: [["Meat", ["meat"]], ["Meal", ["meal"]], ["Bread", ["bread"]], ["Cheese", ["cheese"]]],
-    4: [["Sweets", ["sweets"]], ["Feast", ["feast"]], ["open slot", []]]},
+    3: [["Meal", ["meal"]], ["Bread", ["bread"]], ["Cheese", ["cheese"]]],
+    4: [["Sweets", ["sweets"]], ["Feast", ["feast"]], ["Roast", ["roast"]]]},
   Drink: {1: [["Water", ["water"]]], 2: [["Milk", ["milk"]], ["Juice", ["juice"]], ["Woodenware", ["woodenware"]]],
     3: [["Beer", ["beer"]], ["Wine", ["wine"]], ["Tea", ["tea"]]],
     4: [["Liqueur", ["liqueur"]], ["Glassware", ["glassware"]], ["Iced drinks", ["frost essence"]]]},
@@ -367,7 +367,7 @@ const BUILDINGS = [
     ["Alchemy Lab", "settled", job("Alchemist", "Alchemy", 0), ["oil"], "Unlocks around tier 2.",
       [["y", "soap", 2], ["y", "salve", 2], ["y", "spirits", 3], ["y", "potion", 3], ["y", "dye", 4], ["y", "ink", 4], ["y", "medicines", 4], ["y", "liqueur", 4], ["y", "fragrance", 4], ["t", "Clean Water", 2, ["water"]], ["t", "Coal Burner", 3, ["coal"]], ["t", "Glassware", 4, ["glassware"]]], "", ""],
     ["Kitchen", "settled", job("Cook", "Cooking", 0), ["gruel"], "Unlocks around tier 2.",
-      [["y", "juice", 2], ["y", "bread", 3], ["y", "cheese", 3], ["y", "meal", 3], ["y", "tea", 3], ["y", "beer", 3], ["y", "wine", 3], ["y", "feast", 4], ["y", "sweets", 4], ["t", "Firewood", 2, ["wood"]], ["t", "Iron Pots", 3, ["iron tools"]], ["t", "Ice Cellar", 4, ["frost essence"]]], "", ""],
+      [["y", "juice", 2], ["y", "bread", 3], ["y", "cheese", 3], ["y", "meal", 3], ["y", "tea", 3], ["y", "beer", 3], ["y", "wine", 3], ["y", "feast", 4], ["y", "sweets", 4], ["y", "roast", 4], ["t", "Firewood", 2, ["wood"]], ["t", "Iron Pots", 3, ["iron tools"]], ["t", "Ice Cellar", 4, ["frost essence"]]], "", ""],
     ["Shrine", "settled", job("Priest", "Spirit", 0), ["spirit essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles.", [], "", ""],
     ["Laboratory", "settled", job("Mage", "Magic", 0), ["lightning essence"], "Comes around tier 4 in the research order. Late game: makes tier-4 goods only; no toggles. Any Magic merc, whatever its element, makes every element's essence here.", [["y", "frost essence", 4], ["y", "fire essence", 4], ["y", "dark essence", 4], ["y", "strong fertilizer", 4]], "", ""],
   ]],
