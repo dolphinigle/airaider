@@ -23,6 +23,8 @@ await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), readFileSy
 await page.reload();
 await page.locator('button:has-text("Continue")').first().click();
 await page.waitForSelector('[data-testid="tiles"]', { timeout: 15000 });
+for (const b of ['Begin the week', 'Continue']) { const x = page.locator(`button:has-text("${b}")`); if (await x.count()) await x.first().click().catch(() => {}); } // a week-start event popup
+await page.waitForTimeout(300);
 const tips = await page.locator('[data-testid="tile"]').evaluateAll(els => els.map(e => e.getAttribute('data-tip') ?? e.getAttribute('title') ?? e.getAttribute('aria-label') ?? ''));
 console.log('tile tips:', JSON.stringify(tips.slice(0, 2)));
 await page.screenshot({ path: join(OUT, 't1-lab.png'), fullPage: true });

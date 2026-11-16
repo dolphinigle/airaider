@@ -235,6 +235,7 @@ Rules:
 - **After a large critic rewrite, run one more fresh critic.** The E-0354 men's critic changed 96 of 180 rows; a second fresh read found 22 more, several made by the first critic's rewrites (two shinobi suits, two open-kimono ronin, three caravan men) (E-0354)
 - **Pose wording that names a figure gets it drawn: 'the foe' or 'the enemy' in a pose, another person in a work pose, ghosts of people.** Say 'to the right', give the trade a solo moment, use wisps or spirit lights (E-0354)
 - **Rank a choice by the hands the wanted Jobs leave free, not the best hand on the base.** The forge ordered the Type of a crafter held on a Prestige Job and the Forger worked at skill 0 (met 24%); ranking by free hands and exempting the one-week Forger place from the sole-hand keep met 74%. Same class: the pens counted every Intimidation hand and upgraded thralls no master took (E-0357)
+- **One tile per recipe makes recipe choice visible and lets a gathered source pay its tier frame.** With the work per recipe (frame less its own inputs), the Hunter's Lodge's meat costs 4 WP a unit against the Pasture's 3 or 2 with feed, with no per-building number (E-0361)
 
 ## Doesn't work
 
@@ -382,3 +383,4 @@ Rules:
 - **The late game (first 240-week bench): gold levels at about 2 weeks of income but idles over 2,000 on half the seed-weeks after 120; no boost, gold level, Skill Star-up or Guild Vaults level is bought in 240 weeks, and a third of production work finds no tile by weeks 211-240.** (E-0353)
 - **The Forge's need table cannot be judged while the Forger works at level 0: the forge orders the Type for the best crafter on the base, who stays on his own Job (work 1.0 against a need of 2.2 to week 120)** (E-0355)
 - **A Warden at skill 1 makes thralls slow; the next wall is Thrall masters.** No starting company holds Intimidation, so the first Warden works at the unskilled floor. At slope 11.25 the default company broke no captive by week 60; at D-0902's 6.25 (20%: 6 weeks) it breaks 4 a game at 25 and 24 rungs (E-0357 h2: 8 and 4, 27 and 24), the thrall company 3-4 at 19-21 rungs (h2 26 and 22). With thralls arriving, 3 of 4 games held them on no Thrall master (the master Job needs Intimidation held) (E-0360)
+- **The goods build's new tier-3 Morale rows lean on salt, which the auto-player never makes.** Bread, cheese, bath salts, dye and the roast all draw the Workshop's salt (stone from the Mine); the default company made none in 120 weeks and the thrall company walled on Morale late (42% vs 17%); the re-budget must give salt a path (E-0361)

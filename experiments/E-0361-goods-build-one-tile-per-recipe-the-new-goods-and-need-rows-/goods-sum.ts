@@ -16,8 +16,8 @@ applySets(arg('set', '') || undefined);
 const at = arg('weeks', '60').split(',').map(Number), seed = Number(arg('seed', '1')), last = Math.max(...at);
 const H2 = new Set(LEDGER.needs.Hygiene!.filter(r => r.tier === 2).flatMap(r => r.goods));
 let s: GameState = newGame({ seed }), guard = 0, seenWeek = 0;
-const t = { hungry: 0, walled: 0, weeks: 0, h2: 0, mine: 0 as number, saltMade: 0, saltUsed: 0, meat: {} as Record<string, number>, decayed: 0, made: 0, keys: new Map<string, number>(), skipIn: 0, tilesRun: 0, short: new Map<string, number>() };
-while (s.history.length < last && guard++ < last * P.week.maxStepsPerWeek) {
+const t = { hungry: 0, walled: 0, weeks: 0, h2: 0, mine: 0 as number, saltMade: 0, saltUsed: 0, meat: {} as Record<string, number>, decayed: 0, made: 0, keys: new Map<string, number>(), byB: {} as Record<string, number>, skipIn: 0, tilesRun: 0, short: new Map<string, number>() };
+while (seenWeek < last && guard++ < (last + 1) * P.week.maxStepsPerWeek) {
   const c = autoPick(s, choices(s));
   if (!c) break;
   s = step(s, c.cmd).state;
@@ -34,6 +34,7 @@ while (s.history.length < last && guard++ < last * P.week.maxStepsPerWeek) {
   const d = s.report?.decay;
   t.decayed += Object.entries(d?.goods ?? {}).reduce((a, [g, n]) => a + n * goodValue(g), 0);
   t.made += Object.entries(s.base.flows).reduce((a, [g, f]) => a + f.made * goodValue(g), 0);
+  for (const [b, m] of Object.entries(s.base.made)) t.byB[b] = (t.byB[b] ?? 0) + Object.entries(m).reduce((a, [g, n]) => a + n * goodValue(g), 0);
   for (const w of Object.values(s.base.wp)) for (const r of w.tiles?.tiles ?? []) {
     if (r.key?.includes('/')) t.keys.set(r.key, (t.keys.get(r.key) ?? 0) + 1);
     if (r.good) t.tilesRun++;
@@ -43,6 +44,7 @@ while (s.history.length < last && guard++ < last * P.week.maxStepsPerWeek) {
     const r1 = (x: number): string => (Math.round(x * 10) / 10).toString();
     console.log(`seed ${seed} week ${wk}: hungry merc-weeks ${t.hungry} · walled ${Math.round((100 * t.walled) / t.weeks)}% · Hygiene T2 drawn ${t.h2} wk (Mine from wk ${t.mine || '-'}) · salt made ${r1(t.saltMade)} / drawn ${r1(t.saltUsed)} · meat made ${Object.entries(t.meat).map(([b, n]) => `${b} ${r1(n)}`).join(', ') || '0'} (value ${r1(goodValue('meat'))} WP) · decayed/made ${Math.round(t.decayed)}/${Math.round(t.made)} WP = ${Math.round((100 * t.decayed) / Math.max(1, t.made))}% · thralls ${s.roster.thralls.length} · rungs ${rungsPaid(s)}`);
     console.log(`  recipe tiles (tile-weeks): ${[...t.keys].sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(', ') || 'none'}`);
+    console.log(`  made WP by building: ${Object.entries(t.byB).sort((a, b) => b[1] - a[1]).map(([b, n]) => `${b} ${Math.round(n)}`).join(', ')}`);
     console.log(`  skipped for inputs: ${t.skipIn} of ${t.tilesRun} painted tile-weeks · most: ${[...t.short].sort((a, b) => b[1] - a[1]).slice(0, 6).map(([k, n]) => `${k} ${n}`).join(', ')}`);
   }
 }
