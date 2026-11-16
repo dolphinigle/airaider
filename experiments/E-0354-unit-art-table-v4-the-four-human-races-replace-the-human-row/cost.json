@@ -859,5 +859,383 @@
    "total_tokens": 1340
   },
   "cost": 0.01767
+ },
+ {
+  "at": "2026-11-16T14:52:30.022Z",
+  "run": "s3",
+  "tag": "splash-southerner-woman/athletics",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 888,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 888
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1327
+  },
+  "cost": 0.01761
+ },
+ {
+  "at": "2026-11-16T14:52:30.596Z",
+  "run": "s3",
+  "tag": "splash-southerner-man/unorthodox-ranged",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 831,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 831
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1270
+  },
+  "cost": 0.01733
+ },
+ {
+  "at": "2026-11-16T14:52:30.955Z",
+  "run": "s3",
+  "tag": "splash-westerner-woman/unorthodox-melee",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 859,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 859
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1298
+  },
+  "cost": 0.01747
+ },
+ {
+  "at": "2026-11-16T14:52:31.646Z",
+  "run": "s3",
+  "tag": "splash-easterner-woman/frost-magic",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 834,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 834
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1273
+  },
+  "cost": 0.01734
+ },
+ {
+  "at": "2026-11-16T14:52:32.263Z",
+  "run": "s3",
+  "tag": "splash-northerner-woman/firearm",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 862,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 862
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1301
+  },
+  "cost": 0.01748
+ },
+ {
+  "at": "2026-11-16T14:52:33.593Z",
+  "run": "s3",
+  "tag": "splash-northerner-man/throwing",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 831,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 831
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1270
+  },
+  "cost": 0.01733
+ },
+ {
+  "at": "2026-11-16T14:52:34.606Z",
+  "run": "s3",
+  "tag": "splash-westerner-man/two-handed-heavy",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 856,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 856
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1295
+  },
+  "cost": 0.01745
+ },
+ {
+  "at": "2026-11-16T14:52:34.916Z",
+  "run": "s3",
+  "tag": "splash-wolfkin-man/unarmed",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 886,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 886
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1325
+  },
+  "cost": 0.0176
+ },
+ {
+  "at": "2026-11-16T14:52:35.313Z",
+  "run": "s3",
+  "tag": "splash-easterner-man/weapon-and-shield",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 835,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 835
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1274
+  },
+  "cost": 0.01734
+ },
+ {
+  "at": "2026-11-16T14:53:00.283Z",
+  "run": "s3",
+  "tag": "sheet-westerner-woman/unorthodox-melee",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3721,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1865
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4099
+  },
+  "cost": 0.03551
+ },
+ {
+  "at": "2026-11-16T14:53:00.930Z",
+  "run": "s3",
+  "tag": "sheet-wolfkin-man/unarmed",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3682,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1826
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4060
+  },
+  "cost": 0.03532
+ },
+ {
+  "at": "2026-11-16T14:53:00.950Z",
+  "run": "s3",
+  "tag": "sheet-southerner-man/unorthodox-ranged",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3681,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1825
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4059
+  },
+  "cost": 0.03531
+ },
+ {
+  "at": "2026-11-16T14:53:00.965Z",
+  "run": "s3",
+  "tag": "sheet-northerner-woman/firearm",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3702,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1846
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4080
+  },
+  "cost": 0.03542
+ },
+ {
+  "at": "2026-11-16T14:53:00.975Z",
+  "run": "s3",
+  "tag": "sheet-southerner-woman/athletics",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3647,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1791
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4025
+  },
+  "cost": 0.03514
+ },
+ {
+  "at": "2026-11-16T14:53:01.467Z",
+  "run": "s3",
+  "tag": "sheet-northerner-man/throwing",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3659,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1803
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4037
+  },
+  "cost": 0.0352
+ },
+ {
+  "at": "2026-11-16T14:53:01.539Z",
+  "run": "s3",
+  "tag": "sheet-easterner-man/weapon-and-shield",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3728,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1872
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4106
+  },
+  "cost": 0.03555
+ },
+ {
+  "at": "2026-11-16T14:53:01.991Z",
+  "run": "s3",
+  "tag": "sheet-easterner-woman/frost-magic",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3669,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1813
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4047
+  },
+  "cost": 0.03525
+ },
+ {
+  "at": "2026-11-16T14:53:02.406Z",
+  "run": "s3",
+  "tag": "sheet-westerner-man/two-handed-heavy",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 3710,
+   "input_tokens_details": {
+    "image_tokens": 1856,
+    "text_tokens": 1854
+   },
+   "output_tokens": 378,
+   "output_tokens_details": {
+    "image_tokens": 378,
+    "text_tokens": 0
+   },
+   "total_tokens": 4088
+  },
+  "cost": 0.03546
  }
 ]
