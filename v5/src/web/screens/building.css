@@ -72,6 +72,9 @@
 .jb-row { display: grid; gap: var(--s1); }
 .jb-job { display: inline-flex; align-items: center; gap: var(--s1); font: 600 var(--t-sm) var(--body); color: var(--muted); }
 .jb-jic { font-size: var(--i-sm); font-family: "Game Emoji", var(--body); }
+.jb-jname { display: inline-flex; align-items: center; gap: var(--s1); }
+.jb-pwho { display: flex; align-items: center; gap: var(--s1); margin: 0 0 var(--s1); font: 600 var(--t-sm) var(--body); color: var(--ink); }
+.jb-refused { margin: var(--s1) 0 0; max-width: 260px; }
 .jb-slots { display: flex; flex-wrap: wrap; gap: var(--s3) var(--s2); align-items: flex-start; }
 .jb-w { position: relative; display: inline-grid; justify-items: center; gap: 2px; }
 .jb-w .k-slot.s-filled { cursor: pointer; }

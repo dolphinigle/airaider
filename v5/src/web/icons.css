@@ -1,7 +1,7 @@
 /* X2 (E-0127): icon tiles, star rows, strength badges, lean chips, the tooltip and the Icon key (the pull stage's rules are in
    pull.css). Readability rules: no rotated text, contrast per surface, 420 px. */
 :root {
-  --gsk: #2a67b0; --gbt: #b8342a; --gtr: #a3407f; --gfq: #13786f; --gty: #8a6416; --gbs: #a77a08;
+  --gsk: #2a67b0; --gbt: #b8342a; --gtr: #a3407f; --gfq: #13786f; --gty: #8a6416; --gbs: #a77a08; --gwh: #5b6472;
   --tileB: #ffffff; --lnB: #f7f3ea; --hitF: #2e8b4e; --missF: #c0392b; --svCk: #ffffff;
   --sG: #2f7a4f; --sP: #a8781f; --sM: #6f60c0;
   /* the star tiers' fills (as .sr.t3 to .sr.t5): the pull cards' rarity glows */
@@ -10,7 +10,7 @@
 /* the icon palette on a dark surface (the pull stage, pull.css): tiles and chips on the tokens' dark fills; ink and muted come from
    .on-dark */
 .dk {
-  --gsk: #6fa8ec; --gbt: #f07a6e; --gtr: #e889c6; --gfq: #4fd1c5; --gty: #d9b45a; --gbs: #f0c64a;
+  --gsk: #6fa8ec; --gbt: #f07a6e; --gtr: #e889c6; --gfq: #4fd1c5; --gty: #d9b45a; --gbs: #f0c64a; --gwh: #aeb6c2;
   --tileB: var(--dark-2); --lnB: var(--dark); --svCk: #10221a; --sG: #4fa36e; --sP: #c4973a; --sM: #8a7be0;
   --line: var(--edge);
 }
@@ -29,6 +29,10 @@
 .ic.g-type { border-color: var(--gty); border-radius: 4px; border-style: dashed; }
 .ic.g-base { border: 3px double var(--gbs); }
 .ic.g-none { border-color: var(--edge); border-style: dotted; }
+/* D-0844: who can take a Job (🧑 mercs, ⛓ thralls), a tile a kind it takes; .sm on a compact row */
+.ic.g-who { border-color: var(--gwh); }
+.whoic { display: inline-flex; gap: 2px; align-items: center; vertical-align: middle; flex: none; }
+.whoic.sm .ic { width: 22px; height: 22px; font-size: 13px; border-width: 1.5px; }
 .ic.lean::after { content: ""; position: absolute; top: -4px; right: -4px; width: 10px; height: 10px; border-radius: 50%; background: #f2c14e; border: 2px solid var(--tileB); }
 .sk { display: inline-flex; align-items: center; gap: 3px; min-height: 34px; padding: 2px 8px 2px 2px; border: 1px solid var(--line); border-radius: 999px; background: var(--lnB); -webkit-touch-callout: none; user-select: none; vertical-align: middle; }
 .sk.qhit { border-color: var(--ok); box-shadow: 0 0 0 1px var(--ok) inset; }

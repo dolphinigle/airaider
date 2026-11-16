@@ -17,7 +17,7 @@ import {
 import { MOD } from '../../ai/prompts/common';
 import { CLASS_IMG, SKILL_ICON, TYPE_ICON, byId, mercFace, mercImg, mercPlay, pct, r1, type Act, type Mood, type Pose } from '../look';
 import { ChoiceBtn, Frames, SpeechBubble, Splash, type Send } from '../ui';
-import { StarRow, TraitIcon } from '../icons';
+import { StarRow, TraitIcon, JobWhoIcons } from '../icons';
 import { AttrIcon } from '../AttrIcon';
 import { Badge, Chip, Cost, Gauge, IconBtn, MoraleArrow, Popover, PortraitCard, ScreenHead, Slot, num, tip } from '../kit';
 import { ATTR_DOES, ATTR_ICON, RelicSocket, traitIcon, unitOf } from './parts';
@@ -437,6 +437,7 @@ export function MercInspect({ s, m, open, onClose, actions }: { s: GameState; m:
         <div className="mi-job" data-testid="inspect-job">
           <span aria-hidden="true">{away ? '⚔️' : job ? '⚒️' : '💤'}</span>
           <span>{away ? 'Away this week' : job ? `${job.building}${(JOBS[job.building]?.length ?? 0) > 1 ? ` · ${JOBS[job.building]![job.job]?.name ?? ''}` : ''}` : 'No Job'}</span>
+          {!away && job && JOBS[job.building]?.[job.job] && <JobWhoIcons j={JOBS[job.building]![job.job]!} small />}
           <Who s={s} m={m} />
         </div>
         <LevelBlock s={s} m={m} send={() => undefined} />

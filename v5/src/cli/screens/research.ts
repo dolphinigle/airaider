@@ -11,7 +11,7 @@
 import type { GameState } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
 import {
-  GOALS, buildingTree, buyPreviewText, gaugeScale, choices, laneOf, libraryOpen, needsBar, prestigeInUse, previewBuy, readyCount, readyList, globalNodes, GLOBAL_LANE, researchMap,
+  GOALS, buildingTree, buyPreviewText, jobLine, jobWho, treeJob, gaugeScale, choices, laneOf, libraryOpen, needsBar, prestigeInUse, previewBuy, readyCount, readyList, globalNodes, GLOBAL_LANE, researchMap,
   limitLines, manpowerWords, pastCapText, topBar, treeNodes, upkeep, upkeepState, type CostItem, type Goal, type RNode, type RTree,
 } from '../../engine/index';
 import { r1, type Render } from './common';
@@ -49,6 +49,8 @@ const keyText = (t: RTree): string => {
 /** A building's tree, the GUI's centre column line for line. */
 function treeLines(s: GameState, t: RTree): string[] {
   const out = [`${t.icon} ${t.building.toUpperCase()}${t.state === 'built' ? ` · ${t.stepName}` : ''} · ${t.role}`];
+  const tj = treeJob(t.building);
+  if (tj) out.push(`👤 ${jobLine(t.building)} (${jobWho(tj).text})`); // the GUI's Job line under the role, its who icons as words (D-0842, D-0844)
   const key = keyText(t), full = t.state === 'built' ? `${t.stepName}: full at ${r1(gaugeScale(s, t.building))}` : '';
   out.push([key, full, `${t.ready} ready`, t.gate ? `research ${t.gate}` : ''].filter(Boolean).join(' · '));
   if (t.building === 'Dormitory' || t.building === 'Captive Quarters') out.push(`Limits: ${limitLines(s).join(' · ')}${pastCapText(s, t.building) ? ` · ${pastCapText(s, t.building)}` : ''}`); // D-0813, D-0809 point 3
