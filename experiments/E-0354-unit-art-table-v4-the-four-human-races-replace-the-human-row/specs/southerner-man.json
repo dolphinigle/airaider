@@ -2748,22 +2748,22 @@
   "poses": {
    "splash": "a cocky swagger across the panel on bare feet, the heavy digging pick dragged behind him, its point scraping a red trail, the bag of ochre at his hip, a gap-toothed grin back at the viewer",
    "idle": "feet apart in a cocky slouch, the heavy digging pick hanging head-down from his right fist, the bag of red ochre at his left hip, a cocky grin to the right",
-   "windup": "feet set wide, the heavy pick drawn back upright beside his head in both fists, the bag of ochre at his hip",
-   "attack": "a huge downward swing to the right, the pick's point driven into the ground at full reach, red ochre dust and rock bursting up to the right edge of the box, the bag of ochre at his hip",
+   "windup": "feet set wide, his bare left shoulder dropped low and turned to the right, the heavy pick held back in his right fist, the bag of ochre at his hip",
+   "attack": "a low shoulder charge to the right, his bare ochre-dusted shoulder driven forward at full stride, a burst of red ochre dust blasting off it to the end of the box, the heavy pick held back in his right fist",
    "hurt": "knocked back onto his heels, the heavy pick held upright before him, a snarl, the fur vest ripped off one shoulder with bone beads flying, one trouser leg torn, the bag of ochre spilling red at his hip",
-   "victory": "standing with his feet apart, the heavy pick planted head-down beside him, the bag of ochre at his hip, tossing one shiny red ochre stone up and catching it, a cocky grin",
+   "victory": "feet apart, the heavy pick planted head-down beside him, the bag of ochre at his hip, flicking one red stone plug in his ear with a fingertip and jutting his chin out in a dare, a cocky gap-toothed grin",
    "serious": "feet planted wide, the heavy pick gripped upright before him in both fists, the bag of ochre at his hip, head lowered, a defiant glare to the right",
-   "leisure": "a deep squat on his heels, the heavy pick leaning against his shoulder and the bag of ochre at his belt, holding one new red stone to his ear and admiring it in a small polished shard",
+   "leisure": "standing with one hip cocked, the heavy pick leaning against his shoulder and the bag of ochre at his belt, pressing one new red stone into his ear and admiring it in one small polished shard held up like a mirror, a cocky smirk",
    "rest": {
-    "pose": "sitting slumped with his knees apart and his forearms on them, the heavy pick leaning against his shoulder and the bag of ochre at his hip, a twig in the corner of his mouth",
+    "pose": "a deep squat on his bare heels, his forearms hung over his knees, the heavy pick leaning against his shoulder and the bag of ochre at his hip, a twig in the corner of his mouth",
     "a": "chewing the twig, eyes half-closed",
-    "b": "the twig flicked away, a lazy grin"
+    "b": "the twig flicked to the other corner, a lazy grin"
    },
    "work": {
     "trade": "Mining",
-    "pose": "kneeling on one knee over one small red rock before his knee, chipping lumps of ochre off it with the pick held short, the bag of ochre open at his hip",
-    "a": "the pick drawn up short beside his head, the small red rock before his knee",
-    "b": "the pick struck into the small red rock, a lump of ochre breaking off"
+    "pose": "kneeling on one knee, the heavy pick leaning against his shoulder, grinding one red ochre lump to powder on one flat stone with a smaller rock, the bag of ochre open at his hip",
+    "a": "the grinding rock pushed forward over the red ochre lump on the flat stone",
+    "b": "the grinding rock pulled back, a little heap of red powder on the flat stone"
    }
   },
   "_kit": [
@@ -2822,13 +2822,13 @@
    "shocked": "cartoonish: the moustache springing straight out sideways, the eyes turned to big white circles, the striped cap popping up off his curls"
   },
   "poses": {
-   "splash": "belly out on wide-set feet, singing with his head thrown back, the long grilling fork waved like a baton with one fish on its tines, the rack of grilled fish in his other hand, grinning at the viewer",
+   "splash": "a merry hop off both rope sandals with his knees bent, the long grilling fork thrust up beside his head with one ugly grilled fish on its tines, the rack of grilled fish swinging in his other hand, mouth wide in a booming shout at the viewer",
    "idle": "feet apart with his belly out, the long grilling fork upright in his right hand, the rack of grilled fish held at his hip in his left, a merry grin to the right",
    "windup": "feet apart, the grilling fork drawn back upright beside his ear, the rack of fish at his hip",
    "attack": "a big flick of the grilling fork to the right, one hot grilled fish flying off its tines trailing smoke and sparks to the right edge of the box, the rack of fish in his other hand",
    "hurt": "knocked back onto his heels, the rack of grilled fish hugged to his belly and the fork in his fist, a yelp, the striped smock ripped open down his chest, the apron torn, the cap knocked askew",
-   "victory": "standing with his feet apart, the grilling fork in one hand, kissing his fingertips over the rack of grilled fish held up proudly at chest height",
-   "serious": "feet planted apart, the grilling fork pointed to the right at chest height, the rack of fish held back, the merry grin gone, the moustache bristling",
+   "victory": "feet apart with his belly out, both fists on his hips with the grilling fork in one and the rack of grilled fish in the other, head thrown back in a booming laugh",
+   "serious": "a low crouch on wide-set sandals, the long grilling fork angled forward and down in his right fist like a boar spear, the rack of grilled fish held back behind his hip in his left, the merry grin gone, the moustache bristling",
    "leisure": "standing with his feet apart, the grilling fork tucked in his apron string and the rack of fish at his hip, sniffing one ugly fish held up by the tail, delighted",
    "rest": {
     "pose": "sitting on one small upturned bucket with his knees apart, the grilling fork and the rack of fish across his lap, fanning his hot face with one hand",
@@ -2898,7 +2898,7 @@
    "shocked": "frozen: the calm eyes blinking slowly, the mouth a small o, one wood shaving drifting off his beard"
   },
   "poses": {
-   "splash": "standing with his feet apart, sighting along the half-carved canoe prow held up at eye height in one hand, the stone adze hanging from the other, a calm contented smile at the viewer",
+   "splash": "a lazy stretch on his bare feet set apart, one huge arm reached up overhead with the stone adze dangling from that hand, the half-carved canoe prow tucked under his other arm, a wide yawn turning into a calm easy smile at the viewer",
    "idle": "feet apart in an easy slouch, the stone adze hanging from his right hand, the half-carved canoe prow tucked upright under his left arm, a calm smile to the right",
    "windup": "feet apart, the stone adze drawn back beside his head, the canoe prow tucked under his other arm",
    "attack": "a big unhurried chop to the right, the stone adze swung out at full reach in a burst of wood chips, the canoe prow tucked under his other arm, ending inside the box",
@@ -2907,9 +2907,9 @@
    "serious": "feet planted wide, the stone adze gripped short before his chest, the canoe prow upright under his arm, the calm gone, a slow heavy stare to the right",
    "leisure": "standing with his feet apart, the stone adze tucked in his waist cord and the canoe prow under his arm, shading his eyes with one hand to watch the tide out to the right",
    "rest": {
-    "pose": "sitting on the ground with one leg stretched out and the other knee up, the canoe prow across his lap and the adze tucked in his waist cord, rubbing one sore shoulder",
-    "a": "kneading his sore shoulder with one big hand",
-    "b": "rolling the shoulder, a contented grunt"
+    "pose": "sitting leaned back on both hands with his legs stretched out, the canoe prow across his lap and the adze tucked in his waist cord, his face tipped up to the sun",
+    "a": "eyes closed, a slow easy smile",
+    "b": "a big lazy yawn"
    },
    "work": {
     "trade": "Crafting",
@@ -2975,13 +2975,13 @@
    "shocked": "flustered: the eyes welling up, both hands pressed to his cheeks, a little wobbly mouth"
   },
   "poses": {
-   "splash": "standing with his heels together, the bolt of silk unrolled in a long rippling sweep across the panel from one hand, the spindle of gold thread in the other, a soft hopeful smile at the viewer",
+   "splash": "standing with his weight on one foot and the other heel lifted, the bolt of silk held up against his chest in both arms with one woven battle scene unrolled down its front, the spindle hanging from one finger on its gold thread, a single tear on his cheek and a soft hopeful smile at the viewer",
    "idle": "feet a little apart, the hand spindle of gold thread held at his chest in his right hand, the bolt of silk tucked under his left arm, a soft hopeful look to the right",
    "windup": "feet apart, the gold thread pulled taut from the spindle between both hands, the bolt of silk under his arm",
    "attack": "the spindle flung out to the right on its gold thread, the glittering thread lashing out level at full reach and snapping tight, ending inside the box, the bolt of silk under his arm",
    "hurt": "knocked back onto his heels, the bolt of silk hugged to his chest and the spindle in his fist, a teary wince, the sherwani torn open at the collar and down his chest, one sleeve ripped",
    "victory": "standing with his feet together, the bolt of silk hugged to his chest, wiping one happy tear away with the spindle hand, a soft smile",
-   "serious": "feet planted apart, the gold thread pulled taut from the spindle between both fists before his chest, the bolt of silk under his arm, the soft eyes gone firm, looking to the right",
+   "serious": "feet planted apart, the bolt of silk hugged protectively against his chest, the spindle gripped in his fist, the lower lip set, the soft eyes gone firm to the right",
    "leisure": "standing with his heels together, the bolt of silk under one arm and the spindle in his hand, smelling one small jasmine flower with his eyes closed",
    "rest": {
     "pose": "sitting on the folded bolt of silk like a cushion with his knees together, the spindle in his lap, dabbing his teary eyes with one silk handkerchief",
@@ -3054,10 +3054,10 @@
   "poses": {
    "splash": "walking across the panel at an unhurried night pace, the black felt cape swaying, the coil of rope over one forearm, his other hand resting on the curved knife at his belt, a cool sidelong look at the viewer",
    "idle": "feet apart, his right hand resting on the curved knife at his belt, the water skin and the coil of rope hanging at his hips, a cool steady look to the right",
-   "windup": "feet apart and weight low, the curved knife drawn and held reverse-grip before his chest",
-   "attack": "a long low gliding step to the right, the curved knife slashing out level at full reach, the felt cape flaring behind him",
+   "windup": "weight low on his left foot, his right felt boot drawn back across behind the left ankle, the curved knife held reverse-grip before his chest",
+   "attack": "a low sweeping kick to the right, a blinding wave of sand flung up off his boot to the end of the box, the curved knife held ready in reverse grip, the felt cape flaring",
    "hurt": "knocked back onto his heels, the curved knife up before his chest, a hiss, the felt cape torn at one shoulder, the grey shirt ripped open on his chest, one trouser leg torn",
-   "victory": "standing with his feet apart, sliding the curved knife back into its sheath at his belt without looking, his face already turned to the right to walk on",
+   "victory": "standing with his feet apart, the curved knife at his belt, drawing the black felt cape closed round him with one hand, a cool half-smile",
    "serious": "a still crouch on one knee, the curved knife held low, one hand flat on the ground feeling the sand, the narrow eyes fixed to the right",
    "leisure": "standing with his feet apart, the curved knife at his belt, eyes closed and one finger tracing a route through the air at chest height",
    "rest": {
@@ -3067,9 +3067,9 @@
    },
    "work": {
     "trade": "Survival",
-    "pose": "kneeling on one knee, slicing thin strips of meat to dry from one small haunch held in his left hand with the curved knife",
-    "a": "the curved knife set at the top of the small haunch",
-    "b": "one thin strip of meat sliced off the small haunch, hanging from his fingers"
+    "pose": "kneeling on one knee, the curved knife at his belt, digging for water in one small hollow of sand with his hands, the water skin beside his knee",
+    "a": "both hands scooping sand out of the small hollow",
+    "b": "the water skin dipped into the small hollow, water seeping in"
    }
   },
   "_kit": [
@@ -3129,17 +3129,17 @@
   },
   "poses": {
    "splash": "turning away with his chin up and his feet apart, the cittern held out at his side by its neck, the back of one hand flung to his brow in a tragic pose, a prickly wet-eyed frown at the viewer",
-   "idle": "feet apart, the cittern held at his hip by its neck in his left hand, his right arm folded across his chest, a prickly look to the right",
+   "idle": "feet apart, the cittern hugged against his chest in both arms, his chin turned away a little, a prickly sidelong look to the right",
    "windup": "feet apart, the cittern held across his body, his strumming hand drawn back beside his ear over the strings",
-   "attack": "one sharp angry strum on the cittern from a wide stance, a burst of jagged sound waves shooting out to the right edge of the box",
+   "attack": "a sob and one hard strum of the cittern, a gushing wave of glittering blue tears and broken notes pouring out to the right and crashing at the end of the box",
    "hurt": "knocked back onto his heels, the cittern hugged to his chest, a wounded gasp, the velvet frock coat ripped open across his chest, the poet's shirt torn, one breeches leg torn",
-   "victory": "standing with his feet apart, the cittern at his hip, holding one open palm out to the right for a coin while his face is turned away, a sniffy hmph",
-   "serious": "feet planted apart, the cittern held upright before his chest like a shield, the wet eyes hard, a fierce frown to the right",
-   "leisure": "standing with his feet apart, the cittern slung on his back, pressing one dried rose between the pages of a small book, a sigh",
+   "victory": "standing with his feet apart, the cittern at his hip, arms folded and face turned away with a sniffy hmph, one knuckle wiping a tear off his cheek",
+   "serious": "feet planted apart, the cittern slung on his back, both fists clenched at his sides, the wet eyes hard, a fierce trembling frown to the right",
+   "leisure": "standing with his feet apart, one ear pressed to the cittern's body as he turns a tuning peg, a prickly frown",
    "rest": {
-    "pose": "sitting on the ground hugging the cittern to his chest, his forehead resting on it, sulking",
-    "a": "the forehead on the cittern, a sulky pout",
-    "b": "a sniff, one wet eye peeking up"
+    "pose": "sitting on his heels, the cittern across his knees, blowing his nose into one handkerchief",
+    "a": "blowing his nose, the eyes squeezed shut",
+    "b": "a sniff and a prickly glare to the right"
    },
    "work": {
     "trade": "Artistry",
@@ -3203,13 +3203,13 @@
    "shocked": "frozen: the broad smile stuck, one eye twitching, the forked beard quivering, a bead of sweat under the cap"
   },
   "poses": {
-   "splash": "belly out on curled slippers set apart, spreading the fan of contracts open toward the viewer in one ringed hand, the gold scale held up level in the other, a broad calculating smile at the viewer",
-   "idle": "feet apart with his belly out, the gold scale hanging from his left hand, tapping his chin with the fan of contracts in his right, a broad smile to the right",
+   "splash": "belly out on curled slippers set apart, both arms flung wide in a grand welcome, the fan of contracts in one ringed hand and the gold scale swinging from the other, the ruby robe swinging open, a broad beaming smile at the viewer",
+   "idle": "feet apart with his belly out, both ringed hands clasped over his belly, the gold scale hanging from his jewelled belt with the fan of contracts tucked beside it, a broad smile to the right",
    "windup": "feet apart, the fan of contracts drawn back beside his ear, the gold scale in his other hand",
    "attack": "a flick of the wrist to the right, the fan of contracts flung out in a fluttering stream of paper slicing to the right edge of the box, the gold scale in his other hand",
    "hurt": "knocked back onto his heels, the fan of contracts clutched to his chest and the gold scale swinging, a pained smile, the brocade robe torn off one shoulder, the silk vest ripped open, the cap knocked crooked",
    "victory": "standing with his feet apart, the fan of contracts tucked in his belt, dropping one gold coin into the pan of the gold scale so it tips, a smug smile",
-   "serious": "feet planted apart, the gold scale held up level before his face, the fan of contracts snapped shut in his other fist, the smile gone flat, the eyes cold to the right",
+   "serious": "feet planted apart, the fan of contracts snapped shut and tapped slowly against his ringed palm, the gold scale hanging at his belt, the smile gone flat, the eyes cold to the right",
    "leisure": "standing with his feet apart, the gold scale at his belt and the fan of contracts tucked in it, admiring the rings on his spread fingers at chest height, pleased",
    "rest": {
     "pose": "sitting on one fat silk cushion with his legs crossed, the gold scale and the fan of contracts in his lap, popping sugared dates into his mouth",
@@ -3218,9 +3218,9 @@
    },
    "work": {
     "trade": "Negotiation",
-    "pose": "standing with his feet apart, the fan of contracts tucked in his belt, weighing one small pouch of saffron on the gold scale held up at chest height",
-    "a": "the small pouch of saffron set in the gold scale's pan",
-    "b": "the gold scale tipping level, a calculating smile"
+    "pose": "standing with his feet apart, the gold scale at his belt and the fan of contracts tucked in it, pouring mint tea from one brass teapot held at chest height into one small glass",
+    "a": "standing with his feet apart, the brass teapot lifted to chin height, a long stream of tea into the small glass",
+    "b": "standing with his feet apart, the full small glass held out to the right, the teapot lowered at his side, a broad smile"
    }
   },
   "_kit": [
@@ -3281,16 +3281,16 @@
   "poses": {
    "splash": "wading forward across the panel in a long stride on bare feet, the long war staff pointing ahead along the diagonal in one fist, the other arm swept back calling the band on, a commanding gaze at the viewer",
    "idle": "feet planted apart, the long war staff upright in his right fist with its feathers by his head, his left arm hanging heavy at his side, a proud commanding look to the right",
-   "windup": "feet wide, the war staff drawn back upright beside him in both fists",
-   "attack": "a huge sweeping blow of the war staff to the right in both hands, its carved head at full reach with feathers streaming, ending inside the box",
+   "windup": "feet wide, the war staff drawn back upright beside his ear in his right fist, its head angled forward like a javelin, his left arm pointing to the right",
+   "attack": "a full-body javelin throw to the right, the long war staff hurled out with its feathers streaming and striking at the far end of the box in a burst, his throwing arm extended",
    "hurt": "knocked back onto his heels, the war staff held upright before him, a grim grunt, the shell breastplate cracked with shell plates falling, the feather band torn loose, the loincloth's belt still tied",
-   "victory": "standing with his feet apart, the war staff planted upright beside him, one hand raised flat at chest height to halt the band, a proud nod",
+   "victory": "standing with his feet apart, the war staff planted upright beside him, one fist laid over his heart on the shell breastplate, a proud nod",
    "serious": "feet planted wide, the war staff planted before him in both fists, his chin lifted, a hard commanding stare to the right",
    "leisure": "standing with his feet apart, the war staff in the crook of his arm, tying one new feather onto its carved head with a thin cord, a quiet proud smile",
    "rest": {
-    "pose": "kneeling on one knee with his forearm resting on it, the war staff planted upright in his other hand, head bowed, catching his breath",
-    "a": "head bowed, breathing hard",
-    "b": "the head lifted, a proud steady look"
+    "pose": "sitting cross-legged, the war staff across his lap, eating one roasted fish on a stick",
+    "a": "a big bite of the roasted fish",
+    "b": "chewing, a proud steady look"
    },
    "work": {
     "trade": "Leadership",
@@ -3355,8 +3355,8 @@
    "shocked": "frozen: the cold eyes barely widened, the jaw set, a single vein twitching at his temple"
   },
   "poses": {
-   "splash": "planted on wide-set iron-toed boots, the tarred rope's slipknot swung in a loop beside him, the leather cosh slapping into his other palm at chest height, a cold flat stare at the viewer",
-   "idle": "feet set wide, the leather cosh hanging from his right fist, the tarred rope's slipknot dangling from his left hand, a cold flat stare to the right",
+   "splash": "planted on wide-set iron-toed boots, the leather cosh resting on one shoulder, the tarred rope's slipknot held up open beside his face in his other fist as if measuring the viewer's neck for it, a cold flat stare at the viewer through the loop",
+   "idle": "feet set wide, the tarred rope coiled across his chest with the slipknot hanging at his hip, the leather cosh tapped against his thigh in his right hand, a cold flat stare to the right",
    "windup": "feet wide, the slipknot loop of the tarred rope swung beside his head, the cosh in his other fist",
    "attack": "the tarred rope's slipknot lassoed out level to the right at full reach and snapping shut inside the box, the cosh held back in his other fist",
    "hurt": "knocked back onto his heels, the cosh up before his face and the tarred rope in his other fist, a grunt, the iron-scale jerkin torn with scales flying, the rope coil snapped, one trouser leg torn",
@@ -3364,15 +3364,15 @@
    "serious": "feet planted wide, the tarred rope pulled taut between both fists before his chest, the cosh hanging from one wrist by its strap, a cold flat stare to the right",
    "leisure": "standing with his feet apart, the cosh at his wrist and the tarred rope at his hip, pouring one small cup of rum from a flask and holding it out to the right",
    "rest": {
-    "pose": "sitting on the coiled tarred rope with his knees apart and his forearms on them, the cosh hanging from one wrist, staring flatly ahead",
-    "a": "a slow blink",
+    "pose": "standing with his boots crossed at the ankle, the tarred rope coiled across his chest and the cosh hanging from his wrist",
+    "a": "a slow blink, staring flatly ahead",
     "b": "a bored yawn"
    },
    "work": {
     "trade": "Intimidation",
-    "pose": "standing with his feet apart, the tarred rope coiled at his hip, beating the leather cosh into his open palm in a slow steady rhythm, a cold glare",
-    "a": "the cosh raised beside his head, the tarred rope at his hip",
-    "b": "the cosh slapped into his open palm, a cold glare"
+    "pose": "standing with his feet apart, the cosh hanging from his wrist, tying one fresh slipknot in a length of the tarred rope",
+    "a": "the tarred rope twisted into a loop",
+    "b": "the slipknot pulled tight, a cold glare to the right"
    }
   },
   "_kit": [
@@ -3433,12 +3433,12 @@
   "poses": {
    "splash": "bare feet apart, the stick chart of shells and reeds held up at arm's length as he squints past it, his other hand pointing off to the side, a patient knowing smile at the viewer",
    "idle": "feet apart, the stick chart tucked under his left arm, his right hand stroking his grey beard, a patient look to the right",
-   "windup": "feet apart, the stick chart held up before him, its shells beginning to glow",
-   "attack": "a sweep of the stick chart to the right, a spray of small glowing star-lights flying out from its shells to the right edge of the box",
+   "windup": "feet apart, his right arm drawn back low across his body, the stick chart held up glowing in his left hand",
+   "attack": "a slow sweep of his open right arm out to the right, a rolling ocean swell rising off the ground and surging to the end of the box where it crashes in white foam, the glowing stick chart in his left hand",
    "hurt": "knocked back onto his heels, the stick chart hugged to his chest, a wince, the work smock ripped open on his chest, the shell necklace snapped, the woven belt still tied",
    "victory": "standing with his bare feet apart, the stick chart under one arm, pointing up to the right at head height and naming one star, a patient smile",
    "serious": "feet planted apart, the stick chart held flat before his chest in both hands, eyes closed, feeling the swell, a grave stillness",
-   "leisure": "sitting back on his heels, the stick chart laid across his thighs, tying one new shell onto it with a strand of fibre, humming",
+   "leisure": "standing with his bare feet apart, the stick chart held against his hip, tying one new shell onto it with a strand of fibre, humming",
    "rest": {
     "pose": "sitting cross-legged, the stick chart across his lap, one coconut-shell cup of kava in his hand",
     "a": "a slow sip of the kava",

@@ -2730,23 +2730,23 @@
   },
   "poses": {
    "splash": "holding the banded green malachite up to the light in one hand, her feet apart and the heavy pickaxe planted head-down beside her, a hopeful starry-eyed grin at the viewer",
-   "idle": "feet apart, the pickaxe held upright at her right side by the handle, the malachite in the pouch at her belt, a determined grin to the right",
-   "windup": "feet apart, the pickaxe drawn back upright beside her head in both hands, the malachite in her belt pouch",
-   "attack": "a big sidelong pick swing to the right, the pickaxe swept out level at full reach in both hands, a burst of green stone chips, the malachite in her belt pouch",
+   "idle": "feet apart, leaning forward eagerly, the pickaxe hanging from her right hand gripped short below its head, her left hand pressed over the malachite in her belt pouch for luck, a determined grin to the right",
+   "windup": "feet apart, the pickaxe raised upright before her in both hands, its point aimed at the ground at her front boot, the malachite in her belt pouch",
+   "attack": "the pickaxe struck point-down into the ground at her front boot, a line of jagged green malachite crystals bursting up out of the ground one after another along the floor to the far end of the box",
    "hurt": "knocked back a step, the pickaxe held up across before her, wincing, one tunic sleeve torn and the breeches ripped at the knee, the cap knocked askew, one hand clamped on the malachite in her belt pouch",
    "victory": "standing with her feet apart, the pickaxe leaning against her hip, kissing the green malachite and holding it out at shoulder height to the right, a proud grin",
-   "serious": "feet planted wide, the pickaxe gripped short below its head at chest height, the lamp on her cap flaring, the malachite in her belt pouch, eyes narrowed to the right",
-   "leisure": "standing with her weight on one leg, the pickaxe leaning against her hip, polishing the malachite on her sleeve and peering into its green bands, a dreamy smile",
+   "serious": "feet apart and chin set, the pickaxe held upright at her right side, her left hand clamped over the malachite in her belt pouch, the lamp on her cap flaring, eyes narrowed to the right",
+   "leisure": "kneeling on one knee, the pickaxe leaning against her shoulder and the malachite in her belt pouch, laying one small posy of wildflowers on the ground before her as an offering to the Mistress of the Mountain, a hopeful shy smile",
    "rest": {
-    "pose": "standing with her ankles crossed and one shoulder leaned on the pickaxe planted head-down beside her, the malachite in her belt pouch, peeling one boiled egg",
+    "pose": "sitting with her legs folded to one side, the pickaxe laid across her knees and the malachite in her belt pouch, peeling one boiled egg",
     "a": "peeling the egg, eyes on it",
     "b": "a big bite of the egg, cheeks full"
    },
    "work": {
     "trade": "Mining",
-    "pose": "standing with her feet apart, chipping at one small green-banded rock at her boots with short careful strokes of the pickaxe, the malachite in her belt pouch",
-    "a": "the pickaxe drawn up to chest height over the green-banded rock",
-    "b": "the pickaxe tapped down on the green-banded rock, a green chip splitting off"
+    "pose": "kneeling on one knee, one short timber prop held upright beside her in her left hand, tapping it tight with the back of the pickaxe's head in her right, the malachite in her belt pouch",
+    "a": "the back of the pickaxe's head drawn back beside the short timber prop",
+    "b": "the pickaxe's head knocked against the short timber prop, the prop set straight"
    }
   },
   "_kit": [
@@ -2810,9 +2810,9 @@
    "windup": "feet apart, the smoked salmon swung back across her body by its cord, the filleting knife held at her hip",
    "attack": "a big swinging slap to the right, the whole smoked salmon whipped out on its cord at full reach, the filleting knife held at her hip",
    "hurt": "knocked back on one heel, the smoked salmon hugged to her chest and the knife low, wincing, the apron hem torn and one sleeve ripped, the kirtle whole over the bust",
-   "victory": "standing with her feet apart, the smoked salmon hanging at her side, cutting one thin slice off it with the filleting knife and holding it out to the right, a broad smile",
+   "victory": "standing with her feet apart, the smoked salmon hanging from her hand by its cord, wiping the filleting knife clean on her leather apron with a slow, satisfied nod",
    "serious": "feet planted wide, the filleting knife held forward low at her hip, the smoked salmon hanging behind her from her other hand, a stern motherly frown",
-   "leisure": "standing with her weight on one hip, the smoked salmon hanging from her belt by its cord and the knife in her belt, knitting one grey wool sock on four needles, humming",
+   "leisure": "standing with her weight on one hip, the smoked salmon hanging from her belt by its cord and the knife in her belt, re-plaiting one long braid that hangs down her front with her fingers, humming",
    "rest": {
     "pose": "standing with her feet apart and both hands pressed to the small of her back, the smoked salmon hanging from her belt and the knife in her belt, stretching",
     "a": "stretching back, eyes shut",
@@ -2820,9 +2820,9 @@
    },
    "work": {
     "trade": "Cooking",
-    "pose": "standing with her feet apart, the smoked salmon hanging from her belt and the filleting knife in her belt, rubbing salt and juniper into one split fresh salmon laid over her left forearm",
-    "a": "a handful of salt pressed onto the split salmon on her forearm",
-    "b": "the split salmon turned on her forearm, salt rubbed into the other side"
+    "pose": "kneeling on one knee beside one small smoking fire pot, the smoked salmon hanging from her belt and the filleting knife in her belt, feeding juniper sprigs into the smoke",
+    "a": "one juniper sprig fed into the small fire pot",
+    "b": "her hand fanning over the small fire pot, thick smoke rising"
    }
   },
   "_kit": [
@@ -2887,8 +2887,8 @@
    "attack": "a hooking side chop to the right, the bearded axe swung at full reach with its long beard leading, wood chips flying, the auger at her belt",
    "hurt": "knocked back a step, the bearded axe up before her, the auger at her belt, gritting her teeth, the knitted cap askew, one glove torn and the leg wraps ripped, the work suit whole",
    "victory": "standing with her feet apart, the bearded axe planted head-down beside her boot, the auger at her belt, knocking twice on the axe haft as on sound timber, a curt nod",
-   "serious": "feet planted, the auger held point-forward before her like a dagger, the bearded axe hanging in her other hand, a hard squint to the right",
-   "leisure": "standing with her weight on one leg, the bearded axe hooked at her belt beside the auger, whittling one small model longship with a short knife",
+   "serious": "feet planted wide, the bearded axe held upright before her in both gloved fists with its beard beside her face, the auger through her tool belt, a hard squint to the right",
+   "leisure": "standing with her boots apart, the bearded axe hooked at her belt beside the auger, walking one iron rivet across the knuckles of her gloved hand like a coin, a hard little smile",
    "rest": {
     "pose": "squatting low on her heels, the bearded axe laid across her knees, the auger at her belt",
     "a": "eyes half shut, staring at nothing",
@@ -2896,9 +2896,9 @@
    },
    "work": {
     "trade": "Crafting",
-    "pose": "kneeling on one knee on one short plank, the bearded axe hooked at her belt, boring a hole through the plank with the auger in both hands",
-    "a": "the auger's handle turned one way, its bit in the plank",
-    "b": "the auger's handle turned the other way, wood shavings curling up from the plank"
+    "pose": "standing with one boot up on one small block, bending one short thin steamed plank over her raised knee with both gloved hands, the bearded axe hooked at her belt beside the auger",
+    "a": "the short steamed plank laid flat over her raised knee",
+    "b": "the short steamed plank bent into a curve over her knee, steam rising"
    }
   },
   "_kit": [
@@ -2958,17 +2958,17 @@
   },
   "poses": {
    "splash": "standing side-on with one hip out, holding the embroidery hoop up at arm's length to inspect it, a long silver thread trailing from the needle, a cool unimpressed look at the viewer past it",
-   "idle": "standing with her feet together, the embroidery hoop held at her waist in her left hand, the shears in her right hand pointing down",
-   "windup": "feet apart, the shears drawn back open beside her cheek, the embroidery hoop at her hip",
-   "attack": "standing on the left, a long silver thread whipped out from her needle to the right at full reach, snaring and slicing, the embroidery hoop in her other hand",
+   "idle": "feet apart, the embroidery hoop hung on her left wrist like a bangle, the shears held closed upright before her chest in her right hand, a cold look to the right",
+   "windup": "feet apart, the embroidery hoop drawn back flat across her body at her left hip for a throw, the shears in her other hand",
+   "attack": "a flat backhand throw to the right, the embroidery hoop spinning out like a ring blade with a silver rim of light and cutting through the air to the far end of the box, the shears in her other hand",
    "hurt": "knocked back on one heel, the embroidery hoop clutched to her chest, the coat-robe hem torn and the tassels ripped, the trousers torn at the calf, the bra top whole",
-   "victory": "standing with her feet together, snipping one loose thread off the embroidery hoop with the shears, her face unchanged",
-   "serious": "feet apart, the shears held open before her face like a blade, the eyes cold over them, the embroidery hoop at her hip",
-   "leisure": "standing with her weight on one hip, the embroidery hoop tucked under her arm, running her fingers over one fold of caravan silk draped over her forearm",
+   "victory": "standing with her feet together, the embroidery hoop raised to hide the lower half of her face, the shears in her other hand, the faintest crinkle of a smile showing at her eyes over its rim",
+   "serious": "feet apart, the silver needle held up between two fingers at eye level, its long thread drawn taut down to the embroidery hoop at her hip, eyes cold past the needle to the right",
+   "leisure": "standing with her weight on one hip, the embroidery hoop tucked under her arm, counting caravan silver coins one by one into a small silk pouch, expression blank",
    "rest": {
-    "pose": "sitting on the ground with her legs crossed at the knee, the embroidery hoop in her lap",
-    "a": "rubbing her tired eyes with two fingers",
-    "b": "blinking, the hand lowered to the hoop"
+    "pose": "sitting with her knees drawn up and her arms wrapped round them, the embroidery hoop resting on her knees",
+    "a": "her chin on her knees, eyes closed",
+    "b": "eyes opening, a cool slow blink"
    },
    "work": {
     "trade": "Tailoring",
@@ -3037,9 +3037,9 @@
    "windup": "feet apart, the harpoon drawn back upright beside her ear, its barbed point angled forward, the hide line coiled in her other hand",
    "attack": "a long harpoon throw to the right, the barbed harpoon flying level out to the far side trailing its hide line, her throwing arm extended, her front foot planted",
    "hurt": "knocked back a step, the harpoon held across before her chest, wincing, the fur ruff torn and the sealskin trousers ripped at the knee, the anorak whole over the bust",
-   "victory": "standing with her feet together, the harpoon upright beside her, winding the hide line back round her hand and elbow, already half-turned away, a knowing smile",
+   "victory": "standing with her feet together, the harpoon upright beside her, one finger raised to her lips in a 'shh', a faint knowing smile",
    "serious": "crouched low with her feet apart, perfectly still as at a breathing hole, the harpoon held poised point-down before her in both hands, eyes unblinking",
-   "leisure": "standing with her weight on one hip, the harpoon leaning upright against her side, carving one tiny seal from a sliver of bone with a small knife",
+   "leisure": "standing with her weight on one hip, the harpoon leaning upright against her side, making one string figure between her fingers with a loop of sinew, a faint secret smile",
    "rest": {
     "pose": "sitting on the ground with one leg tucked under her and the other knee up, the harpoon leaning upright against her shoulder, eyes closed, listening",
     "a": "eyes closed, listening",
@@ -3182,24 +3182,24 @@
    "shocked": "flustered: the smug smile wobbling, the eyes darting, one bead of sweat, a hand flown up to her amber beads"
   },
   "poses": {
-   "splash": "posed with her weight on one hip, the brass scale held up beside her face with one lump of amber in a pan, the sheer kaftan billowing, a smug sidelong smile at the viewer",
-   "idle": "feet apart, the brass scale hanging from her left hand, the pouch of amber at her girdle, her right hand on her hip",
-   "windup": "feet apart, one big lump of raw amber drawn back beside her ear, the brass scale in her other hand",
-   "attack": "standing on the left, flinging a fistful of raw amber pieces to the right, glittering and stinging at full reach, the brass scale in her other hand",
+   "splash": "standing with her chin raised like a desert queen, one ringed hand held out languidly palm-down toward the viewer as if expecting it to be kissed, the brass scale hanging from her other hand, the kaftan's wide sleeves billowing, a smug sidelong smile",
+   "idle": "feet apart, hips swaying, the brass scale hanging from her amber girdle, one hand on her hip, the other tossing one lump of amber lightly on its palm, a smug look to the right",
+   "windup": "feet apart, one lump of raw amber held up before her eye toward the right, catching the light, the brass scale in her other hand",
+   "attack": "one lump of raw amber held up at arm's length toward the right, a burning beam of golden light focused through it and streaking out to the far end of the box, the brass scale in her other hand",
    "hurt": "knocked back on one heel, the brass scale hugged to her chest, wincing, the kaftan sleeves torn and its hem ripped, the amber bodice whole",
-   "victory": "standing with her feet crossed, the brass scale at her girdle, tossing the heavy pouch of amber up and catching it at chest height, smug",
-   "serious": "feet apart, the brass scale held up level at eye height, one finger tipping a pan down, a cold appraising stare",
-   "leisure": "standing with one hip out, the brass scale at her girdle, holding one piece of amber up to the light and admiring the beetle trapped inside",
+   "victory": "standing with her feet crossed, the brass scale at her girdle, a regal little wave of one ringed hand at shoulder height like a queen to her crowd, a smug smile",
+   "serious": "feet apart, one lump of amber held up to her eye like a monocle, peering through it coldly to the right, the brass scale hanging from her girdle",
+   "leisure": "standing with one hip out, the brass scale at her girdle, admiring herself in one small hand mirror as she straightens a gold armlet, a smug smile",
    "rest": {
-    "pose": "sitting on the ground with one leg tucked under her and the other stretched out, leaning on one hand, the brass scale at her side against her hip",
-    "a": "fanning herself with a fold of the sheer kaftan",
-    "b": "a lazy, smug yawn"
+    "pose": "standing with her weight on one hip, the brass scale at her girdle, sipping one small glass of mint tea",
+    "a": "a slow sip, the eyes half-lidded",
+    "b": "the glass lowered, a lazy smug yawn"
    },
    "work": {
     "trade": "Negotiation",
-    "pose": "standing with her feet apart, weighing one lump of amber on the brass scale held up at chest height",
-    "a": "the amber set in one pan, that pan dipping",
-    "b": "a small brass weight added to the other pan, the scale level"
+    "pose": "standing with her feet apart, the brass scale at her girdle, stringing amber beads onto one cord for sale",
+    "a": "one amber bead threaded onto the cord",
+    "b": "the amber bead slid down the cord to the others, a smug smile"
    }
   },
   "_kit": [
@@ -3263,7 +3263,7 @@
    "attack": "a precise fencer's lunge to the right, the sabre thrust out at full reach, her other hand holding the baton behind her back",
    "hurt": "knocked back on one heel, the sabre up before her, the baton in her fist, the greatcoat hem torn and the aiguillettes ripped, one sleeve torn",
    "victory": "standing at attention with her heels together, ticking one line in an open ledger with the tip of the baton, the sabre at her hip, a curt nod",
-   "serious": "feet apart, the slim baton pointed to the right at arm's length, her other hand resting on the sabre hilt at her hip, a cold stare",
+   "serious": "heels together and back ramrod straight, the slim baton held level in both hands across her thighs, the sabre at her hip, a cold unblinking stare to the right",
    "leisure": "standing with her heels together, the sabre at her hip and the baton under her arm, reading one of her own three volumes, a small satisfied nod",
    "rest": {
     "pose": "sitting on the ground with her legs crossed at the knee and her back ramrod straight, the baton across her lap, the sabre at her hip, one small cup of black coffee in her hand",
@@ -3333,29 +3333,30 @@
    "shocked": "indignant: the cruel grin twisted into a snarl, the eyes bulging, a throbbing vein on her temple"
   },
   "poses": {
-   "splash": "keeping time with her feet planted wide, the riding whip cracking in a loop beside her, the curved knife in her other hand, a wide cruel grin at the viewer",
-   "idle": "feet apart, the riding whip coiled loosely in her right hand and slapped against her boot, the curved knife at her belt",
-   "windup": "feet apart, the riding whip drawn back beside her ear with the lash trailing down her back, the curved knife at her belt",
-   "attack": "a long whip crack to the right, the iron-weighted lash snapping out at full reach, her front boot planted",
+   "splash": "dropped into a Cossack squat-kick on one boot heel, her other boot kicked out straight to the side, arms folded with the coiled riding whip in one fist, the curved knife at her belt, the wolf tail swinging, a wide cruel grin at the viewer",
+   "idle": "feet apart, the curved knife flipped end over end in her right hand at hip height, the riding whip tucked through her belt beside the wolf tail, a cruel grin to the right",
+   "windup": "feet apart and knees bent, the curved knife drawn and held back low across her body at her left hip, the riding whip in her other hand",
+   "attack": "a dancing lunge to the right, the curved knife slashing out low at full reach in a thin silver arc ending inside the box, the riding whip trailing from her other hand",
    "hurt": "knocked back a step, the whip clutched in her fist, snarling, the bearskin vest torn at the hem and the sharovary ripped, the red breast-wrap whole",
-   "victory": "standing with her feet apart, tapping the coiled whip on her palm in a slow beat, head tilted, a cruel grin",
+   "victory": "standing with her feet apart, the riding whip tucked through her belt, clapping a slow mocking dance beat with her hands at chest height, a cruel grin",
    "serious": "feet planted wide, the curved knife held up with its edge catching the light, the riding whip coiled at her hip, a cold grin",
    "leisure": "standing with one boot forward, the riding whip coiled at her hip, picking her teeth with the tip of the curved knife, eyes half-lidded",
    "rest": {
-    "pose": "sitting with one leg crossed over the other knee, leaning back on one hand, the riding whip coiled in her lap, one clay flask in her hand",
+    "pose": "a deep squat on her boot heels, the riding whip across her knees, swigging from one clay flask",
     "a": "a long swig from the clay flask",
     "b": "the flask lowered, a satisfied gasp"
    },
    "work": {
     "trade": "Intimidation",
-    "pose": "standing with her feet planted apart, rattling one iron ring of keys in her left hand and cracking the riding whip short at the floor",
-    "a": "the whip drawn up beside her, the ring of keys held up and rattling",
-    "b": "the whip cracked down at her boots, the ring of keys at her hip"
+    "pose": "standing with her feet planted apart, keeping time for the dancing prisoners by rapping the whip handle on her boot top, the curved knife at her belt",
+    "a": "the whip handle lifted beside her knee",
+    "b": "the whip handle rapped on her boot top, a cruel grin"
    }
   },
   "_kit": [
    "whip"
-  ]
+  ],
+  "posture": "crouching"
  },
  "lore": {
   "_sheet": {
@@ -3408,24 +3409,24 @@
    "shocked": "flustered: peeking round the law-staff held before her face, the cheeks pink, the eyes wide"
   },
   "poses": {
-   "splash": "mid-recital with her feet apart, the carved law-staff planted upright beside her, her other hand raised open at shoulder height as if calling an assembly to order, a small brave smile at the viewer",
+   "splash": "feet set apart, both hands stacked on top of the carved law-staff planted before her, her head thrown back and her mouth open in a great ringing voice, the coat-dress and her hair blown back by it, the eyes on the viewer",
    "idle": "standing with her feet together, the carved law-staff held upright in both hands before her, her eyes lowered, a shy smile to the right",
    "windup": "feet apart, the law-staff drawn back upright across her body in both hands, her eyes squeezed shut",
    "attack": "a long sweeping rap of the law-staff to the right at full reach in both hands, her mouth open in a ringing shout, a ring of sound rippling out to the right",
    "hurt": "knocked back on one heel, the law-staff hugged to her chest, eyes squeezed shut, one sleeve torn and the coat-dress hem ripped, the gold collar askew",
-   "victory": "standing with her feet together, the law-staff upright beside her, one finger raised as if citing a clause, a shy pleased smile",
+   "victory": "a small shy bow with her feet together, both hands on the law-staff upright before her, a shy pleased smile",
    "serious": "feet set apart, the law-staff planted hard before her in both hands, chin up, reciting in a hard clear voice, eyes fixed to the right",
-   "leisure": "standing with her weight on one leg, the law-staff leaning against her shoulder, counting the knots on the cord round her wrist with her lips moving silently, a soft smile",
+   "leisure": "standing with her weight on one leg, the law-staff leaning against her shoulder, whispering one line of the law to herself behind her raised hand, cheeks pink",
    "rest": {
-    "pose": "sitting with her legs folded to one side, the law-staff leaning against her shoulder, mouthing the words of the law to herself with her eyes closed",
+    "pose": "kneeling in seiza on her heels, the law-staff leaning against her shoulder, mouthing the words of the law to herself with her eyes closed",
     "a": "lips moving, eyes closed",
     "b": "a small nod, the eyes opening"
    },
    "work": {
     "trade": "Lore",
-    "pose": "standing with her feet together, the law-staff leaning against her shoulder, writing one new law into a small bound ledger held open on her left forearm with a quill",
-    "a": "the quill set at the top of the page of the ledger on her forearm",
-    "b": "the quill drawn across the ledger page, a fresh line written"
+    "pose": "standing with her feet together, one hand on the law-staff planted beside her, reciting the law aloud from memory to the room",
+    "a": "eyes closed, the mouth open mid-recital",
+    "b": "her free hand raised open at shoulder height, the voice carrying"
    }
   },
   "_kit": [

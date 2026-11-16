@@ -2864,13 +2864,13 @@
    "shocked": "cartoonish: the smile cracked like dry clay, the eyes two startled dots, a puff of white dust off his hair"
   },
   "poses": {
-   "splash": "standing square with his feet set wide apart, the long-handled pick planted head-down beside his right boot, the lump of white kaolin held out on his left palm like a jewel, a broad trustworthy smile at the viewer",
+   "splash": "a big friendly step to the side with his heavy legs set wide apart, one broad clay-white hand held out open to the viewer as if to shake on a deal, the lump of white kaolin held up in his other hand, the long-handled pick planted upright beside his rear boot, a broad trustworthy smile with the gold tooth glinting",
    "idle": "feet planted wide, the long-handled pick held upright at his right side, the lump of white kaolin tossed lightly on his left palm, a broad smile to the right",
-   "windup": "feet planted wide, the long-handled pick drawn back upright beside his head in his right hand, the lump of white kaolin in his left fist",
-   "attack": "a long overhand chop down to the right off a wide stance, the long-handled pick swung out at full reach, a burst of white clay dust off its point, the lump of kaolin in his other fist",
+   "windup": "feet planted wide, his right arm drawn back with the lump of white kaolin cocked beside his ear for a throw, the long-handled pick held upright in his left hand",
+   "attack": "a hard sidearm hurl to the right off his front foot, the lump of white kaolin flung out and bursting into a thick choking cloud of white clay dust at the far end of the box, the long-handled pick upright in his other hand",
    "hurt": "knocked back onto his rear foot, the long-handled pick upright before him, the kaolin lump clutched to his chest, the iron chest-strap snapped and hanging loose, the bracer straps torn, the trouser legs ripped",
    "victory": "standing with his feet apart, the long-handled pick upright at his side, breaking the lump of white kaolin into three pieces on his palm with a delighted salesman's grin",
-   "serious": "feet planted wide, the long-handled pick gripped upright before his chest in both hands, the lump of kaolin pressed in one fist against the haft, the smile thin, eyes on the right",
+   "serious": "feet set wide, his thick arms folded over the iron chest-strap with the lump of kaolin in one hand, the long-handled pick leaning upright against his shoulder, the smile held but the narrow eyes cold on the right",
    "leisure": "standing with his feet apart, the long-handled pick leaning upright against his shoulder, rolling the lump of white kaolin into a little round cup between his thick fingers, pleased",
    "rest": {
     "pose": "sitting on the ground with his legs stretched out wide, leaning back on one hand, the long-handled pick leaning upright against his shoulder and the lump of kaolin in his lap",
@@ -2879,9 +2879,9 @@
    },
    "work": {
     "trade": "Mining",
-    "pose": "standing with his feet wide over one small mound of white clay at his boots, prising a lump of kaolin out of it with the long-handled pick",
-    "a": "the long-handled pick drawn up to chest height over the white clay mound",
-    "b": "the pick driven into the mound, one white lump of kaolin prised loose"
+    "pose": "kneeling on one knee beside one small bucket of water, the long-handled pick leaning against his shoulder, washing a lump of white kaolin in the bucket and squeezing it between his thick hands",
+    "a": "the lump of white kaolin dunked in the bucket of water",
+    "b": "the lump of white kaolin squeezed out over the bucket, milky water dripping"
    }
   },
   "_kit": [
@@ -3019,22 +3019,22 @@
   "poses": {
    "splash": "feet planted wide apart, knees bent, twisting from the waist, the long pull saw swung out to one side and the wooden mallet cocked by his head, a critical squint at the viewer",
    "idle": "feet apart, the long pull saw held point-down at his right side, the wooden mallet in his left fist at his hip, a critical squint to the right",
-   "windup": "feet planted wide, the wooden mallet drawn back beside his head in his right hand, the long pull saw held low in his left",
-   "attack": "a big mallet blow to the right at chest height off his front foot, the wooden mallet at full reach, the long pull saw held back in his other hand",
+   "windup": "feet planted wide, the long pull saw drawn back point-forward at his right hip in a sword grip, the wooden mallet held back in his left",
+   "attack": "a long lunging thrust to the right off his front foot, the long pull saw driven point-first at full reach like a sword, a thin straight streak of light along its blade ending inside the box, the wooden mallet held back in his other hand",
    "hurt": "knocked back on his rear foot, the long pull saw and the mallet raised before him, a curt grimace, the work bib torn half off his chest, the brow band snapped, the momohiki ripped at the knees",
-   "victory": "standing with his feet apart, arms folded with the long pull saw and the wooden mallet tucked under one arm, one curt approving nod",
-   "serious": "feet planted wide, the long pull saw held upright before him as he sights down its straight edge with one eye, the wooden mallet at his side",
+   "victory": "a short formal bow from the waist with his heels together, the long pull saw held point-down at one side and the wooden mallet at the other, his eyes staying up and stern",
+   "serious": "feet apart, his left hand raised palm-out at shoulder height toward the right in a sharp 'stop', the long pull saw held point-down in his right hand, the wooden mallet tucked in his waist tie, a cold critical stare",
    "leisure": "sitting on his heels with his back very straight, the long pull saw and the wooden mallet across his thighs, eyes closed, listening to one small wind chime held up by its string",
    "rest": {
-    "pose": "sitting on the ground with one knee up, the wooden mallet in his lap and the long pull saw leaning against his shoulder, one bowl of cold water in his hand",
-    "a": "a big gulp from the bowl",
+    "pose": "kneeling in seiza on his heels, back straight, the long pull saw and the wooden mallet laid across his thighs, one bowl of cold water held in both hands",
+    "a": "a slow sip from the bowl",
     "b": "the bowl lowered, a curt exhale"
    },
    "work": {
     "trade": "Crafting",
-    "pose": "kneeling on one knee over one short beam on the ground, tapping a wooden joint home with the wooden mallet, the long pull saw tucked through his waist tie at the back",
-    "a": "the wooden mallet drawn back to chest height over the joint",
-    "b": "the mallet struck, the joint knocked flush in the beam"
+    "pose": "kneeling on one knee over one short beam on the ground, cutting a joint into it with the long pull saw drawn back toward him, the wooden mallet tucked in his waist tie",
+    "a": "the long pull saw pushed out along the cut in the short beam",
+    "b": "the long pull saw drawn back toward him, sawdust spilling off the short beam"
    }
   },
   "_kit": [
@@ -3095,23 +3095,23 @@
   },
   "poses": {
    "splash": "a slow turn on one heel, a long length of rose silk flung out from the bolt and rippling across the panel behind him, the long shears open in his other hand, a calm appraising look at the viewer",
-   "idle": "feet together, the long shears held closed and point-down in his right hand, the bolt of silk tucked under his left arm, a calm appraising look to the right",
-   "windup": "feet apart, the long shears drawn back open beside his cheek, the bolt of silk tucked under his left arm",
-   "attack": "a fast lunge to the right, the long shears snapped shut at full reach, a long ribbon of silk lashing out ahead of them",
+   "idle": "feet apart, the bolt of silk carried upright against his right side like a staff with its end by his shoe, the long shears closed in his left hand at his hip, a calm appraising look to the right",
+   "windup": "standing perfectly still with his feet together, the long shears held open before his chest in his right hand, the bolt of silk tucked under his left arm",
+   "attack": "standing perfectly still on the left, the long shears snipped shut once before his chest, a long thin clean cut line opening in the air out to the far right end of the box, the bolt of silk under his arm",
    "hurt": "knocked back on one heel, the long shears held up before him, a cool wince, the jacket ribbon torn loose and the hanbok jacket ripped open at the chest, the sleeves torn, pins scattering",
-   "victory": "standing with his feet together, the bolt of silk under his arm and the long shears in hand, holding up one finished silk ribbon at chest height, one small satisfied nod",
-   "serious": "feet apart, the long shears held open and pointed to the right at arm's length, the eyes narrowed, measuring in silence",
+   "victory": "standing with his feet together, the bolt of silk under his arm, sliding the long shears closed into his jacket ribbon with a click, eyes closed",
+   "serious": "feet apart, the bolt of silk planted upright before him under both hands stacked on its top end, the long shears tucked in his jacket ribbon, a silent level stare to the right",
    "leisure": "standing with his feet together, the long shears tucked in his jacket ribbon, watering one small potted orchid from a tiny jug, expression blank",
    "rest": {
-    "pose": "kneeling upright on his heels, the long shears and the bolt of silk across his thighs, one honey rice cake in his fingers",
-    "a": "a small neat bite of the rice cake",
-    "b": "chewing, eyes closed"
+    "pose": "kneeling upright on his heels, the long shears and the bolt of silk across his thighs, his hands resting on his knees, eyes closed",
+    "a": "a slow breath in, the eyes closed",
+    "b": "a slow breath out, the shoulders settling"
    },
    "work": {
     "trade": "Tailoring",
-    "pose": "standing with his feet apart, the bolt of silk unrolled over his left forearm, cutting it in one clean straight line with the long shears",
-    "a": "the long shears opened at the silk's edge",
-    "b": "the long shears closed, a clean strip of silk falling"
+    "pose": "standing with his feet apart, the bolt of silk under his left arm and the long shears tucked in his jacket ribbon, threading one needle held up at eye level",
+    "a": "the silk thread held up to the needle's eye at eye level",
+    "b": "the thread slid through the needle's eye and drawn out, a calm nod"
    }
   },
   "_kit": [
@@ -3172,22 +3172,22 @@
   "poses": {
    "splash": "kneeling on one knee with his head bowed in thanks, the long hunting spear planted upright before him in both hands, the coil of rope at his hip, his calm eyes raised to the viewer",
    "idle": "feet apart in a low hunter's stance, the long hunting spear held angled forward at his right side with its point at head height, the coil of rope at his hip, a calm look to the right",
-   "windup": "feet planted wide, the long hunting spear drawn back upright beside his head in his right hand ready to throw, the coil of rope at his hip",
-   "attack": "a full-body throw of the hunting spear to the right off his front foot, the spear flying out level to full reach, its rope trailing back to his hand",
+   "windup": "dropped onto his right knee, the long hunting spear gripped low in both hands with its butt by his heel and its point angled up toward the right, the coil of rope at his hip",
+   "attack": "kneeling on his right knee, the long hunting spear braced with its butt at his heel and driven up at a steep angle to the right at full reach, as against a charging bear, a glint at its point inside the box",
    "hurt": "knocked back on his rear foot, the long hunting spear braced upright before him, a grunt, the serow-fur vest torn and the quilted jacket burst open at the chest, the bone charms snapped and scattering",
    "victory": "standing with his feet together, the long hunting spear upright beside him, his free hand raised flat before his face in a quiet thanks, eyes closed",
    "serious": "crouched low with his feet wide, the long hunting spear held low and forward in both hands, perfectly still, the steady eyes on the right",
    "leisure": "sitting on his heels, the long hunting spear leaning upright against his shoulder, twanging one small bamboo mouth harp at his lips, eyes closed",
    "rest": {
-    "pose": "squatting on his heels, the long hunting spear leaning upright against his shoulder, warming his hands round one small cup of hot miso soup",
-    "a": "blowing on the miso soup",
-    "b": "a slow sip, eyes closed"
+    "pose": "sitting with his legs stretched out and crossed at the ankle, the long hunting spear leaning against his shoulder, eating one rice ball wrapped in a leaf",
+    "a": "a bite of the rice ball",
+    "b": "a small bow of the head in thanks, chewing"
    },
    "work": {
     "trade": "Survival",
-    "pose": "kneeling on one knee, the long hunting spear leaning against his shoulder, gutting one big mountain trout on a flat stone with a short knife",
-    "a": "the short knife set at the trout's belly",
-    "b": "the knife drawn down, the trout opened clean"
+    "pose": "kneeling on one knee, the long hunting spear leaning against his shoulder, striking a flint and steel over one small heap of tinder at his knee",
+    "a": "the steel struck on the flint, sparks falling on the small heap of tinder",
+    "b": "leaning down, blowing on the small heap of tinder, a thread of smoke rising"
    }
   },
   "_kit": [
@@ -3338,9 +3338,9 @@
    },
    "work": {
     "trade": "Negotiation",
-    "pose": "standing with his feet apart, the back-frame of goods on his back, counting brass coins off the string into his open palm one by one, a bashful smile",
-    "a": "one brass coin slid off the string",
-    "b": "the brass coin dropped into his palm, a small nod"
+    "pose": "standing with his feet apart, the back-frame of goods on his back, holding up one small carved toy from it and turning it for a buyer to see",
+    "a": "the small carved toy held up at chest height",
+    "b": "the small carved toy turned to show its other side, a bashful smile"
    }
   },
   "_kit": [
@@ -3406,17 +3406,17 @@
    "hurt": "knocked back on his heels, the commander's baton gripped before him, a calm wince, the quilted coat torn open at the chest with studs popping, the cape ripped",
    "victory": "standing with his feet apart, the commander's baton tucked under his arm, sipping from one small teacup with a calm smile",
    "serious": "feet planted wide, studying the brass turtle-ship figure on his palm, the commander's baton tapping his chin, the eyes narrowed in thought",
-   "leisure": "kneeling upright on both knees, the commander's baton laid across his thighs, brushing an entry into one small war diary",
+   "leisure": "kneeling upright on both knees, the commander's baton laid across his thighs, placing one stone on a small folding baduk board before his knees, unhurried",
    "rest": {
-    "pose": "sitting on his heels with his back straight, the commander's baton across his lap, dozing with his chin down",
+    "pose": "sitting with his knees drawn up and his forearms resting on them, the commander's baton in one hand, dozing with his chin down",
     "a": "dozing, a slow breath",
     "b": "one eye opening, calm"
    },
    "work": {
     "trade": "Leadership",
-    "pose": "standing with his feet apart, the commander's baton in his right hand, giving signals with one small flag in his left",
-    "a": "the small flag raised at shoulder height",
-    "b": "the flag swept down to the right, the baton pointing"
+    "pose": "standing with his feet apart, one small sea chart held open on his left forearm, sliding one tiny wooden ship marker across it with the tip of the commander's baton",
+    "a": "the baton's tip on the tiny ship marker on the chart",
+    "b": "the ship marker slid to a new spot on the chart, a calm nod"
    }
   },
   "_kit": [
@@ -3490,9 +3490,9 @@
    },
    "work": {
     "trade": "Intimidation",
-    "pose": "standing with his feet planted wide, the iron jitte held short in his right fist, rattling a ring of iron keys in his left, glowering to the right",
-    "a": "the ring of keys lifted to chest height",
-    "b": "the keys shaken with a clatter, a cold glower"
+    "pose": "standing with his feet planted wide, the iron jitte tucked in his belly band, pouring a debt in coins from one cloth pouch into his palm, eyes cold",
+    "a": "coins poured from the cloth pouch into his palm",
+    "b": "his fist closed on the coins, a cold glower to the right"
    }
   },
   "_kit": [
@@ -3557,18 +3557,18 @@
    "attack": "standing on the left, the bronze armillary sphere thrust out to the right, its glowing rings flying off spinning like discs and whirling out to full reach",
    "hurt": "knocked back on his heels, the armillary sphere hugged to his chest, a haughty grimace, the official robe torn open at the chest, the rank badge hanging loose, the winged cap knocked crooked",
    "victory": "standing with his feet together, the armillary sphere under one arm, one finger raised in a correction, chin up, a smug look",
-   "serious": "feet planted, the bronze armillary sphere held up before one eye, sighting through its rings to the right with the other eye shut",
+   "serious": "feet planted, arms folded with the bronze armillary sphere tucked in one elbow, chin raised, looking down his nose to the right",
    "leisure": "sitting with his legs stretched out and crossed at the ankle, leaning back on one hand, the armillary sphere in his lap, gazing up at the stars with a smug faint smile",
    "rest": {
-    "pose": "kneeling on his heels, the armillary sphere in his lap, one cup of ginseng tea in his hand",
+    "pose": "standing at ease, the bronze armillary sphere in the crook of his arm, sipping one cup of ginseng tea with his little finger raised",
     "a": "a slow sip of the ginseng tea",
     "b": "the cup lowered, a superior sniff"
    },
    "work": {
     "trade": "Lore",
-    "pose": "standing with his feet apart, the armillary sphere in the crook of his left arm, one calendar page held in that hand, stamping it with a red seal in his right",
-    "a": "the seal lifted over the calendar page",
-    "b": "the seal pressed down, a red mark on the page"
+    "pose": "standing with his feet apart, the bronze armillary sphere held up at chest height in his left hand, turning its rings with his right to set it to the night's stars",
+    "a": "one bronze ring of the armillary sphere turned with his fingertips",
+    "b": "a second ring aligned on the armillary sphere, a superior nod"
    }
   },
   "_kit": [
