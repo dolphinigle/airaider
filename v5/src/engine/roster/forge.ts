@@ -51,11 +51,10 @@ export function relicSlotGuide(s: GameState): string[] {
 export function forgeNotice(s: GameState, got: readonly Ticket[]): Extract<GameEvent, { t: 'notice' }> {
   const title = 'The Forge is built';
   const lines = [
-    'The Forge turns a Material into a relic. Any craft works here: a smith, a tailor, a cook or a scholar, by the relic Type you order.',
+    'The Forge turns a Material into a relic. Any craft works here: the Forger works at the skill the ordered relic Type reads.',
     ...got.map(t => `A Material arrived with it: ${ticketShown(t)} (Lv ${t.level}). Identify it on the Unknowns screen first.`),
-    'To forge: put a Material on the Forge, order its Type (a Skill quality is up to you) and give it a Forger. The relic is made as the week ends.',
-    'The Forger\'s work is what counts: the better the worker and the more Forge upgrades, the more of the Material\'s need is met.',
-    'More Materials are rare: quests drop them now and then, and the Market sometimes has one.',
+    'To forge: put a Material on the Forge, order its Type and give it a Forger. The relic is made as the week ends.',
+    'More Materials are rare: quest drops, sometimes the Market.',
     'Where a relic goes:', ...relicSlotGuide(s).map(l => `  ${l}`),
   ];
   return { t: 'notice', id: 'forge', title, lines, go: 'forge', text: [`*** ${title.toUpperCase()} ***`, ...lines.map(l => `  ${l}`), '  (Open it from the base: forge.)'].join('\n') };

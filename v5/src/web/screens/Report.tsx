@@ -13,14 +13,12 @@ import { useState, type ReactNode } from 'react';
 import { faceKey, useSpeakOnShow } from '../voice';
 import type { GameState, Merc, ReportSkillUp, RungPaid, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, RESOURCE_GLYPH, RUNG_GLYPH, decayText, luckText, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, prestigeBar, reportTalk, rungsPaid, standingAt, type PrestigeBar } from '../../engine/index';
+import { NEED_OF, P, RESOURCE_GLYPH, RUNG_GLYPH, decayText, luckText, qualityText, askedBy, relicSlotGuide, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, prestigeBar, reportTalk, rungsPaid, standingAt, type PrestigeBar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, buildingImg, byId, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TicketChips } from '../icons';
 import { TypeIcon } from '../TypeIcon';
 import { RewardPopup } from '../RewardPopup';
-import { RelicCard } from './parts';
-import { SlotGuide } from './Forge';
 import { starNum } from '../icons';
 import { ChoiceBtn, Face, Silhouette, Sprite } from '../ui';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, signed, num, tip, useUnitCard, type Tone } from '../kit';
@@ -404,13 +402,11 @@ function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
       <RewardPopup key="forge" open onClose={close} testid="forge-popup" loud sound="success" button="Nice!" wide
         title={<>🔨 The Forge made a relic</>} art={<TypeIcon type={forged.type} />} headline={`${forged.name}: ${forged.type}, Craftsmanship ${starNum(forged.craftsmanship)}`}
         lines={[
-          `${luck === 'lucky' ? 'Lucky!' : luck === 'unlucky' ? 'Unlucky' : 'About as expected'} (expected ${f.expected}★)`,
+          `${luck === 'lucky' ? 'Lucky!' : luck === 'unlucky' ? 'Unlucky' : 'About as expected'} (expected ${f.expected}★) · ${forged.qualities.map(qualityText).join(', ')}${forged.traits.length ? ` · ${forged.traits.join(', ')}` : ''}`,
           `${by?.name ?? 'The Forger'}'s work ${num(f.work)} of the ${num(f.need)} the Material needed${f.work + 1e-9 >= f.need ? ': met' : ''} · ${f.gold} gold`,
-          forged.slot ? null : 'It waits loose in the stock: place it from the Forge or the Stock screen.',
-        ]}>
-        <RelicCard r={forged} s={s} />
-        <SlotGuide s={s} />
-      </RewardPopup>
+          forged.slot ? null : `It waits loose in the stock (place it from the Forge or Stock): ${askedBy(s, forged.type).open ? `${askedBy(s, forged.type).open} empty slot${askedBy(s, forged.type).open > 1 ? 's' : ''} take a ${forged.type} now` : `no empty slot takes a ${forged.type} now`}.`,
+          ...relicSlotGuide(s),
+        ]} />
     );
   }
   const j = i - (forged ? 1 : 0);

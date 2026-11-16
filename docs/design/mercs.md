@@ -199,7 +199,7 @@ Every relic has the same shape (D-0299, D-0427):
 - **Relics have effects through their slot** (D-0427): an Attribute quality on a merc's equipped relic applies to that merc, and a trait carries a mild effect. What a Skill quality does on an equipped merc, and an Attribute quality in a building slot, are open ([forge.md](forge.md)).
 
 ### Where relics come from
-- **Raw relics no longer drop** (D-0427). A Material is found rarely, once the forge is unlocked (D-0426), as an Unidentified item that is identified instantly ([quests.md](quests.md)), then forged into a relic ([forge.md](forge.md)).
+- **Raw relics no longer drop** (D-0427). A Material is found rarely, once the Forge is built (D-0426, D-0802), as an Unidentified item that is identified instantly ([quests.md](quests.md)), then forged into a relic ([forge.md](forge.md)).
 - **A Material is identified with the same picker as mercs** (D-0299, D-0304): the engine rolls the count of found qualities (1 to 2) and each one's star (on the one fixed curve from 1★, a found-quality lean that applied a floor, capped by its level; D-0464, D-0466); one is completely random; the AI picks the rest from an engine deal and names it from the ticket's text. Without the AI, the engine's deal stands. A Material never holds a Skill quality; the forge adds it (D-0427).
 
 ### Relic slots and the rating

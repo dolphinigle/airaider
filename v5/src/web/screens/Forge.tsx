@@ -45,16 +45,18 @@ export function Forge({ s, cs, send }: ScreenProps) {
     <section className="screen" data-screen="forge">
       <ScreenHead title="Forge" icon="🔨" cs={cs} send={send} />
       <Top s={s} cs={cs} send={send} p={p} />
-      <div className={`fg${fitsOf ? '' : ' nofits'}`}>
+      <div className="fg nofits">
         <Shelf s={s} cs={cs} send={send} on={d?.material ?? null} />
         <div className="fg-anvil" data-testid="forge-anvil">
           {d && p ? <Anvil s={s} cs={cs} send={send} p={p} />
             : last ? <NewRelic s={s} r={last.relic} luck={last.luck} expected={last.expected} />
               : <p className="fg-empty"><span aria-hidden="true">{MAT}</span> {s.roster.materials.length ? 'Put a Material on the Forge' : s.roster.tickets.some(t => t.kind === 'material') ? 'A Material Unknown waits: identify it on the Unknowns screen first' : 'No Material held: quests drop them now and then, and the Market sometimes has one'}</p>}
         </div>
-        {fitsOf && <Fits s={s} cs={cs} send={send} r={fitsOf.r} live={fitsOf.live} />}
       </div>
-      <Raises s={s} />
+      <div className="fg-side">
+        {fitsOf && <Fits s={s} cs={cs} send={send} r={fitsOf.r} live={fitsOf.live} />}
+        <Raises s={s} />
+      </div>
       <Rest cs={cs} send={send} handled={['forgeDraft', 'forgeClear', 'placeRelic', 'assign', 'unassign']} />
     </section>
   );
@@ -303,9 +305,9 @@ function Fits({ s, cs, send, r, live }: { s: GameState; cs: Choice[]; send: Send
   const fs = slotFits(s, r).filter(f => f.fits);
   return (
     <div className="fg-fits" data-testid="forge-fits">
-      <span className="fg-fhead" role="img" tabIndex={0} {...tip(['Where it fits', live ? 'Place it, or keep it: Stock places it later' : 'with the expected Craftsmanship; the strike adds traits'])}>🎯</span>
+      <span className="fg-fhead" role="img" tabIndex={0} {...tip(['Where it fits', live ? 'Place it, or keep it: Stock places it later' : 'with the expected Craftsmanship; the traits come as it is made'])}>🎯 <span className="fg-cap">{live ? 'Where it fits: place it now or later from Stock' : 'Where it would fit'}</span></span>
       {fs.length ? <div className="fg-fgrid">{fs.map((f, i) => <FitTile key={i} s={s} f={f} r={r} c={live ? cs.find(c => c.cmd.t === 'placeRelic' && c.cmd.relic === r.id && sameSlot(c.cmd.slot, f.slot)) : undefined} live={live} send={send} />)}</div>
-        : <p className="fg-empty small"><span aria-hidden="true">🎯</span> No slot takes <TypeIcon type={r.type} /></p>}
+        : <p className="fg-empty small"><span aria-hidden="true">🎯</span> No open slot takes <TypeIcon type={r.type} /> {r.type} yet</p>}
     </div>
   );
 }
