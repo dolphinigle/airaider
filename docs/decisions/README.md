@@ -729,5 +729,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0850](D-0850-decay-3-perishable-2-gold-half-a-percent-goods.md) | Decay at 3% a week for perishables, 2% for gold, 0.5% for other goods | accepted | designer | 2026-11-16 |
 | [D-0851](D-0851-thrall-cells-scale-like-the-dorms.md) | Thrall cells scale like the merc dorms: 4 at build, then 8 / 12 / 15 / 17 | superseded → D-0852 | designer | 2026-11-16 |
 | [D-0852](D-0852-dorms-and-cells-both-4-8-12-16-20.md) | Dorm rooms and thrall cells both 4 at build, then 8 / 12 / 16 / 20 | accepted | designer | 2026-11-16 |
-| [D-0853](D-0853-manpower-is-the-main-gate-rooms-follow-it.md) | The manpower limit is the workforce's main gate; rooms and cells are rebalanced if they gate instead | accepted | designer | 2026-11-16 |
+| [D-0853](D-0853-manpower-is-the-main-gate-rooms-follow-it.md) | The manpower limit is the workforce's main gate; rooms and cells are rebalanced if they gate instead | superseded → D-0854 | designer | 2026-11-16 |
+| [D-0854](D-0854-manpower-is-the-main-gate-and-the-lever-for-too-many-hands.md) | The manpower limit is the workforce's main gate and the one lever for too many hands; rooms and cells follow it | accepted | designer | 2026-11-16 |
 <!-- index:end -->
