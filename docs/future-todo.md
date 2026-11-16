@@ -73,6 +73,16 @@ The designer, 2026-11-14, on finding the gold-and-goods Skill Star-up button, ve
 - Bears on: the base's bottom bar and idle bench, the quest board's squad picker and squad bar, the Job board, the roster screen. Text-UI parity stays (the text UI assigns by command).
 - Same day, already done: the hover card column is gone (a right-click opens the unit card), the base grid is five buildings wide.
 
+## FT-012 — "Orb of augmentation" and the like: rare items that add a skill to a merc
+
+**Status:** future todo, not designed · **Reported:** 2026-11-16 · **When:** after v5, or at its very end
+
+The designer, 2026-11-16, verbatim: "add a future todo after or end of v5: "orb of augmentation" and the likes, e.g., "give a merc without combat skill a randomc obmat skill" or "give a merc with less than 3 non combat skill a non combat skill"."
+
+- A family of rare items in the Path of Exile currency mould (the name is from its Orb of Augmentation), each with a condition on the merc and one effect: a merc with no combat skill gains a random combat skill; a merc with fewer than 3 non-combat skills gains a non-combat skill.
+- They grow a merc the player already has, which fits "units are grown, not replaced" (D-0468).
+- To design then: the list of items and conditions, whether the gained skill is random or chosen, its star, how rare and where they drop. Related: FT-010 (the rare item that raises a skill's star) and the Material currencies of forge.md rule 8 (Reforge, Lift, Add) are the same family and should be designed together.
+
 ## Source and priority
 
 Original future requests D-0362; after-v5 story/hints D-0365, faction ties D-0376 now retained in consolidated **D-0389**. Read D-0389 for final confirmed request/training/progression rules and explicit remaining details; older drafts/rolled-Docile recommendations are superseded history. Research E-0082–0085 supplies inspiration, not evidence of airaider balance. Request/event/refactor gameplay still unimplemented. Remaining design/events separately, main UI mock, agreed implementation, focused checks/fast balance, playtest.
