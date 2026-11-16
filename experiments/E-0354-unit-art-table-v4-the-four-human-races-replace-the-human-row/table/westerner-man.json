@@ -19,7 +19,7 @@
   "expression": "a gentle, shy smile, eyes crinkling warmly",
   "clothing_family": "revealing",
   "clothing_subtype": "gambeson laced open under orcish iron",
-  "clothing": "a short sleeveless mustard-yellow quilted gambeson cut at the waist, laced open down to the belly over his huge chest, a spiked iron gorget, iron-grey orc-forged bracers, a wide black leather belt, tight black leather pants, heavy iron-toed boots",
+  "clothing": "a short sleeveless mustard-yellow quilted gambeson cut at the waist, laced open down to the belly over his huge chest, a spiked iron gorget, iron-grey orc-forged bracers, a wide black leather belt with nothing hanging from it, fitted matte black leather trousers, heavy iron-toed boots",
   "colors": [
    [
     "mustard yellow",
@@ -39,7 +39,7 @@
   "work": "intimidation",
   "transform": "",
   "height_cm": 189,
-  "change": "moved to Westerner (the old human maul giant): European look; orcish iron for the dress spread; critic: twist: blanket instead of the apology; gambeson cut at the waist so the front stays clear for the bulge"
+  "change": "moved to Westerner (the old human maul giant): European look; orcish iron for the dress spread; critic: twist: blanket instead of the apology; gambeson cut at the waist so the front stays clear for the bulge; pose writer: clothing synced from the spec"
  },
  {
   "key": "two-handed-graceful",
@@ -61,7 +61,7 @@
   "expression": "a cool, faint half-smile",
   "clothing_family": "skintight",
   "clothing_subtype": "sleeveless arming doublet and hose",
-  "clothing": "a skintight sleeveless crimson silk arming doublet laced up both sides over his broad chest, his big arms bare to black leather vambraces, a black leather two-hander baldric across his back, tight slate-grey hose, tall black boots",
+  "clothing": "a skintight sleeveless crimson silk arming doublet laced up both sides over his broad chest and ending at the waist, his big arms bare to black leather vambraces, a black leather two-hander baldric across his back, fitted slate-grey wool breeches, tall black boots",
   "colors": [
    [
     "slate grey",
@@ -77,11 +77,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a long flame-bladed zweihander with parrying hooks, held light and high with easy finesse",
+  "gear": "a long flame-bladed zweihander with parrying hooks",
   "work": "athletics",
   "transform": "",
   "height_cm": 183,
-  "change": "moved to Westerner (the old human zweihander master): European look; arming jacket now skintight for the family counts; critic: personality: dropped correcting your footwork"
+  "change": "moved to Westerner (the old human zweihander master): European look; arming jacket now skintight for the family counts; critic: personality: dropped correcting your footwork; pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "polearm",
@@ -131,7 +131,7 @@
   "class": "Melee",
   "from": "E-0208 human-man/weapon-and-shield",
   "action": "edit",
-  "name": "European lion knight",
+  "name": "European rodelero sergeant",
   "heritage": "european",
   "skin": "fair",
   "look": "a European face: short dark-gold hair, clean-shaven, fair skin, steady blue eyes, a high-bridged nose, a square cleft chin",
@@ -140,32 +140,32 @@
   "body": "hunk",
   "bulge": "none",
   "archetype_family": "stoic warrior",
-  "twist": "duty-bound knight still guarding the king who exiled him",
-  "personality": "stoic, dutiful, quietly kind, still loyal to the king who exiled him",
-  "expression": "a calm, unreadable stare; at most the faintest smile",
+  "twist": "sword-and-buckler sergeant who walks first into every pike block behind his round steel shield and has never once asked for the pay of the man behind him",
+  "personality": "quiet, steady, unflinching; leads from the front rank",
+  "expression": "a calm, level stare",
   "clothing_family": "armored",
-  "clothing_subtype": "polished full plate with lion tabard",
-  "clothing": "full plate armor: a polished steel breastplate with gold trim, layered pauldrons, gauntlets and greaves, a navy tabard with a gold lion over the plate, a navy half-cape",
+  "clothing_subtype": "half-armour and morion",
+  "clothing": "a blackened steel half-armour breastplate over a mustard-yellow paned doublet, a steel gorget, a low-combed steel morion helmet, fitted navy breeches, tall soft leather boots",
   "colors": [
    [
-    "polished steel",
-    "#b8c0c8"
+    "blackened steel",
+    "#3a3c42"
    ],
    [
-    "deep navy",
-    "#1f2d55"
+    "doublet mustard",
+    "#b88a20"
    ],
    [
-    "gold trim",
-    "#c9a23a"
+    "breeches navy",
+    "#2a3a5a"
    ]
   ],
   "furry": "none",
-  "gear": "a longsword and a steel heater shield painted with a gold lion",
+  "gear": "a broad Spanish sword and a round steel rondache shield",
   "work": "leadership",
   "transform": "",
   "height_cm": 185,
-  "change": "moved to Westerner (the old human knight): European look"
+  "change": "moved to Westerner (the old human knight): European look; twin: both were European plate knights with a painted heater shield and tabard (lion and rose); now a sword-and-buckler rodelero sergeant in half-armour"
  },
  {
   "key": "dual-wield",
@@ -187,7 +187,7 @@
   "expression": "a sly, sidelong smirk",
   "clothing_family": "skimpy",
   "clothing_subtype": "single pauldron and bracers (orcish war-gear)",
-  "clothing": "bare-chested, a single spiked iron pauldron strapped over one shoulder with an orc trophy chain, studded oxblood leather bracers, a moss-green sash knotted at the hip, low-slung oxblood leather breeches, scuffed knee-high boots",
+  "clothing": "bare-chested, a single spiked iron pauldron strapped over one shoulder with an orc trophy chain, studded oxblood leather bracers, low-slung oxblood leather breeches, held up by a moss-green sash knotted at his side, scuffed knee-high boots",
   "colors": [
    [
     "oxblood leather",
@@ -207,7 +207,7 @@
   "work": "survival",
   "transform": "",
   "height_cm": 184,
-  "change": "moved to Westerner (the old human turncoat): European look; twin axes became falchion and dagger (the Southern sample has the twin axes)"
+  "change": "moved to Westerner (the old human turncoat): European look; twin axes became falchion and dagger (the Southern sample has the twin axes); pose writer: clothing synced from the spec"
  },
  {
   "key": "single-weapon",
@@ -271,7 +271,7 @@
   "expression": "a bored, heavy-lidded look",
   "clothing_family": "skimpy",
   "clothing_subtype": "athlete's loincloth and hand thongs",
-  "clothing": "bare-chested, a short white linen loincloth wound tight, leather thongs wound round his hands and forearms, a bronze victor's circlet of laurel leaves, barefoot",
+  "clothing": "bare-chested, a short white linen loincloth wound firmly round his hips, leather thongs wound round his hands and forearms, a bronze victor's circlet of laurel leaves, barefoot",
   "colors": [
    [
     "linen white",
@@ -291,7 +291,7 @@
   "work": "athletics",
   "transform": "",
   "height_cm": 182,
-  "change": ""
+  "change": "; pose writer: clothing synced from the spec"
  },
  {
   "key": "beast-form",
@@ -439,7 +439,7 @@
   "expression": "a hard, level stare, jaw clenched",
   "clothing_family": "military",
   "clothing_subtype": "naval marine jacket, buttoned (naval)",
-  "clothing": "a short navy marine's jacket buttoned tight across his huge chest, red cuffs, crossed white belts, a black tarred round hat, heavy cuffed leather gauntlets, tight white duck trousers, buckled black shoes",
+  "clothing": "a short navy marine's jacket buttoned tight across his huge chest and ending at the waist, red cuffs, crossed white belts over his chest, a black tarred round hat, heavy cuffed leather gauntlets, fitted white duck trousers, buckled black shoes",
   "colors": [
    [
     "marine navy",
@@ -459,7 +459,7 @@
   "work": "crafting",
   "transform": "",
   "height_cm": 189,
-  "change": "moved to Westerner (the old human ship's marine): European look"
+  "change": "moved to Westerner (the old human ship's marine): European look; pose writer: clothing synced from the spec"
  },
  {
   "key": "throwing",
@@ -523,7 +523,7 @@
   "expression": "a lazy, lopsided smirk",
   "clothing_family": "skimpy",
   "clothing_subtype": "shirtless with bandolier and desert sash",
-  "clothing": "bare-chested and powder-blackened, a crossed powder-horn bandolier over his chest, a red desert sash wound flat at the waist, a white desert head-cloth, tight grey breeches, cuffed boots",
+  "clothing": "bare-chested and powder-blackened, a crossed powder-horn bandolier over his chest, a red desert sash wound flat at the waist with its ends tucked in, a white desert head-cloth, fitted grey breeches, cuffed boots",
   "colors": [
    [
     "powder black",
@@ -539,11 +539,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a long flintlock musket with a bayonet, and a brace of pistols in his sash",
+  "gear": "a long flintlock musket with a bayonet, and a brace of pistols tucked in his sash at his hips",
   "work": "negotiation",
   "transform": "",
   "height_cm": 181,
-  "change": "moved to Westerner (the old human deserter musketeer): European look; tricorne swapped for a desert head-cloth for the dress spread"
+  "change": "moved to Westerner (the old human deserter musketeer): European look; tricorne swapped for a desert head-cloth for the dress spread; pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "unorthodox-ranged",
@@ -733,7 +733,7 @@
   "expression": "a cruel, amused smirk, eyes half-lidded",
   "clothing_family": "skintight",
   "clothing_subtype": "velvet doublet and hose",
-  "clothing": "a skintight black-and-emerald velvet doublet laced up the front, the laces straining over his huge chest, skintight black velvet hose, an open emerald royal mantle trimmed with ermine thrown back off his shoulders, black boots with silver buckles",
+  "clothing": "a skintight black-and-emerald velvet doublet laced up the front and ending at the waist, the laces straining over his huge chest, fitted black velvet breeches, an open emerald royal mantle trimmed with ermine thrown back off his shoulders, black boots with silver buckles",
   "colors": [
    [
     "black velvet",
@@ -753,7 +753,7 @@
   "work": "intimidation",
   "transform": "",
   "height_cm": 186,
-  "change": "moved to Westerner (the old human shadow prince): European look"
+  "change": "moved to Westerner (the old human shadow prince): European look; pose writer: clothing synced from the spec"
  },
  {
   "key": "elemental-magic",
@@ -859,7 +859,7 @@
   "expression": "a cocky, challenging grin",
   "clothing_family": "revealing",
   "clothing_subtype": "cropped orcish mail shirt over tattooed abs",
-  "clothing": "a cropped sleeveless orc-forged mail shirt cut off above his tattooed abs, iron-studded orc bracers, a heavy iron belt buckle shaped like a tusked skull, a broken iron manacle on one wrist, tight grey canvas trousers, heavy black boots",
+  "clothing": "a cropped sleeveless orc-forged mail shirt cut off above his tattooed abs, iron-studded orc bracers, a broken iron manacle on one wrist, a heavy iron belt buckle shaped like a tusked skull on a belt with nothing hanging from it, fitted grey canvas trousers, heavy black boots",
   "colors": [
    [
     "ink black",
@@ -879,7 +879,7 @@
   "work": "artistry",
   "transform": "",
   "height_cm": 186,
-  "change": "moved to Westerner (the old human tattoo warlock): European look; orcish trophy iron for the dress spread; critic: cropped orcish mail shirt instead of an open vest"
+  "change": "moved to Westerner (the old human tattoo warlock): European look; orcish trophy iron for the dress spread; critic: cropped orcish mail shirt instead of an open vest; pose writer: clothing synced from the spec"
  },
  {
   "key": "fae",
@@ -1153,7 +1153,7 @@
   "expression": "a tired, deadpan half-frown",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "short gravedigger's jerkin (workwear)",
-  "clothing": "a sleeveless grey canvas gravedigger's jerkin cut short at the waist and laced over his broad chest and round belly, a rope belt, tight earth-brown trousers, muddy boots",
+  "clothing": "a sleeveless grey canvas gravedigger's jerkin cut short at the waist and laced over his broad chest and round belly, a rope belt with nothing hanging from it, fitted earth-brown work trousers, muddy boots",
   "colors": [
    [
     "grave black",
@@ -1173,7 +1173,7 @@
   "work": "mining",
   "transform": "",
   "height_cm": 179,
-  "change": "moved to Westerner (the old human gravedigger): European look; critic: short jerkin instead of a long smock (bulge large); critic: eyes to the Western palette"
+  "change": "moved to Westerner (the old human gravedigger): European look; critic: short jerkin instead of a long smock (bulge large); critic: eyes to the Western palette; pose writer: clothing synced from the spec"
  },
  {
   "key": "nature",
@@ -1489,7 +1489,7 @@
   "expression": "a huge booming grin, eyes twinkling",
   "clothing_family": "costume",
   "clothing_subtype": "themed costume (ringmaster)",
-  "clothing": "a wide-brimmed magenta cavalier hat with a big gold plume, a magenta ringmaster's tailcoat with gold frogging and long tails, worn open over a black waistcoat unbuttoned low over his broad chest, short tight black breeches buckled at the knee, tall polished black boots",
+  "clothing": "a wide-brimmed magenta cavalier hat with a gold plume, a magenta ringmaster's tailcoat with gold frogging, cut away at the waist in front with its long tails behind, worn open over a black waistcoat unbuttoned low over his broad chest, fitted black knee breeches, buckled at the knee, tall polished black boots",
   "colors": [
    [
     "magenta",
@@ -1509,7 +1509,7 @@
   "work": "artistry",
   "transform": "",
   "height_cm": 189,
-  "change": "moved to Westerner (the old human troupe master): European look"
+  "change": "moved to Westerner (the old human troupe master): European look; pose writer: clothing synced from the spec"
  },
  {
   "key": "negotiation",
@@ -1559,7 +1559,7 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Roman legion legate",
+  "name": "Roman trireme captain",
   "heritage": "roman",
   "skin": "fair, weathered",
   "look": "a Greco-Roman face: cropped iron-grey hair, clean-shaven, fair weathered skin, crinkled grey eyes, a strong Roman nose, a square jaw",
@@ -1568,32 +1568,32 @@
   "body": "mature",
   "bulge": "none",
   "archetype_family": "daddy",
-  "twist": "legate who roars the charge and has walked every mile of every march beside his men, refusing a horse",
-  "personality": "jovial, commanding, fatherly; roars the charge",
-  "expression": "a roaring, jovial grin",
+  "twist": "trireme captain who knows every rower's name and beats the stroke on the drum himself when the oarsmen tire",
+  "personality": "hearty, loud, protective; calls the whole company his rowers",
+  "expression": "a broad, crinkle-eyed grin",
   "clothing_family": "armored",
-  "clothing_subtype": "muscle cuirass and red general's cloak",
-  "clothing": "a polished steel muscle cuirass with a red sash tied round the waist, a long red general's cloak, leather pteruges at the shoulders, steel greaves, laced sandals",
+  "clothing_subtype": "bronze muscle cuirass and sea cloak",
+  "clothing": "a bronze muscle cuirass with a sea-blue sash tied round the waist, a short sea-blue cloak pinned at one shoulder, leather pteruges at the shoulders, bronze greaves, laced sandals",
   "colors": [
    [
-    "cuirass steel",
-    "#9dafc4"
+    "cuirass bronze",
+    "#b58e58"
    ],
    [
-    "legate red",
-    "#a01c2a"
+    "sea blue",
+    "#1f5a8a"
    ],
    [
-    "sash white",
-    "#f2f2ee"
+    "sail grey",
+    "#cbc9c0"
    ]
   ],
   "furry": "none",
-  "gear": "a short gladius and a staff topped with a bronze eagle",
+  "gear": "a short gladius and a heavy wooden stroke mallet",
   "work": "leadership",
   "transform": "",
   "height_cm": 180,
-  "change": "the old human general (daddy) as a Roman legate; armored for the family counts; critic: walks every march beside his men; critic: eyes to the Western palette"
+  "change": "the old human general (daddy) as a Roman legate; armored for the family counts; critic: walks every march beside his men; critic: eyes to the Western palette; twin: both were Roman legates with a gladius leading the charge on foot; now a trireme captain who beats the rowers' stroke himself"
  },
  {
   "key": "intimidation",
@@ -1685,7 +1685,7 @@
   "class": "Work",
   "from": "E-0208 human-man/smithing",
   "action": "edit",
-  "name": "Roman bronze-smith",
+  "name": "Roman helmet-maker",
   "heritage": "roman",
   "skin": "fair, ruddy",
   "look": "a Greco-Roman face: short sooty dark curls, a full curly dark beard, fair ruddy skin, proud hazel eyes, a straight Greek nose, a heavy brow",
@@ -1694,32 +1694,32 @@
   "body": "bear",
   "bulge": "none",
   "archetype_family": "craftsman",
-  "twist": "bronze-smith who casts every customer's face on the pommel, flattering or not",
-  "personality": "cocky, loud, proud; brags at the anvil",
-  "expression": "a sweaty, proud grin",
+  "twist": "helmet-maker who raises every helmet from a single sheet of iron and tests each one by headbutting the forge post",
+  "personality": "proud, gruff, generous; trusts what he can knock on",
+  "expression": "a proud, squinting grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "smith's apron",
-  "clothing": "a heavy olive leather smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, black work trousers, heavy black boots",
+  "clothing": "a heavy russet leather smith's apron over a bare sweat-sheened chest, open at the sides, thick leather gloves, a black belt, black work trousers, heavy black boots",
   "colors": [
    [
-    "olive leather",
-    "#6a7b2e"
+    "russet leather",
+    "#8e5843"
    ],
    [
-    "ember orange",
-    "#ff7a20"
+    "brass trim",
+    "#c08a3a"
    ],
    [
-    "black",
-    "#141214"
+    "soot grey",
+    "#3e3c3c"
    ]
   ],
   "furry": "none",
-  "gear": "a forge hammer and tongs holding an ember-orange bronze bar",
+  "gear": "a round-faced raising hammer and a half-beaten iron legion helmet",
   "work": "smithing",
   "transform": "",
   "height_cm": 182,
-  "change": "moved to Westerner (the old human blacksmith) as a bear-built Greco-Roman bronze-smith; critic: casts faces on pommels, no singing; critic: eyes to the Western palette"
+  "change": "moved to Westerner (the old human blacksmith) as a bear-built Greco-Roman bronze-smith; critic: casts faces on pommels, no singing; critic: eyes to the Western palette; twin: both were Roman bronze workers at the forge (a bronze-smith and a bronze-caster); now an armourer who raises iron helmets from one sheet"
  },
  {
   "key": "roguery",
@@ -1811,7 +1811,7 @@
   "class": "Work",
   "from": "E-0208 human-man/doctor",
   "action": "edit",
-  "name": "Roman field surgeon",
+  "name": "Roman eye-salve doctor",
   "heritage": "roman",
   "skin": "fair",
   "look": "a Greco-Roman face: short grey-flecked chestnut hair, a trimmed grey-flecked beard, fair skin, calm grey eyes, a straight Greek nose, a gentle mouth",
@@ -1820,32 +1820,32 @@
   "body": "mature",
   "bulge": "none",
   "archetype_family": "daddy",
-  "twist": "worrywart surgeon who fusses over every scratch",
-  "personality": "calm, caring, a worrywart who fusses over every scratch",
-  "expression": "a calm, reassuring smile",
+  "twist": "eye doctor who stamps his name on every stick of salve and makes each recruit read the stamp aloud to test their eyes",
+  "personality": "kindly, fussy, patient; worries about everyone's eyes",
+  "expression": "a kindly, peering smile",
   "clothing_family": "non-revealing, plain",
-  "clothing_subtype": "surgeon's chiton-gown and cap",
-  "clothing": "a closed knee-length linen surgeon's gown belted at the waist, the sleeves rolled up over his forearms, a sage-green apron, a soft linen cap, a satchel strap across his chest, fitted sage-green trousers, polished brown boots",
+  "clothing_subtype": "oculist's linen gown and cap",
+  "clothing": "a closed knee-length undyed linen gown belted at the waist, the sleeves pushed up over his forearms, a short sky-blue mantle pinned at one shoulder, a soft linen cap, fitted dark trousers, polished brown boots",
   "colors": [
    [
-    "white",
-    "#f4f4f0"
+    "linen undyed",
+    "#ece4cf"
    ],
    [
-    "sage green",
-    "#7ab57a"
+    "sky blue",
+    "#6a9ad0"
    ],
    [
-    "linen brown",
-    "#8a6a4a"
+    "salve green",
+    "#3e6a3a"
    ]
   ],
   "furry": "none",
-  "gear": "a leather satchel of bandages and a bronze scalpel",
+  "gear": "a small wooden box of stamped eye-salve sticks and a slim bronze probe",
   "work": "doctor",
   "transform": "",
   "height_cm": 180,
-  "change": "moved to Westerner (the old human field surgeon) with a Greco-Roman look; critic: eyes to the Western palette"
+  "change": "moved to Westerner (the old human field surgeon) with a Greco-Roman look; critic: eyes to the Western palette; twin: both were Roman army surgeons with a satchel of bandages and bronze tools; now an eye doctor who stamps his name on his salve sticks"
  },
  {
   "key": "alchemy",

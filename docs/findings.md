@@ -232,6 +232,8 @@ Rules:
 - **Human races read apart in the anime style only when the face line names the look and concrete features (a Nordic face, single-lidded eyes, a high-bridged nose, a broad soft nose) and the races keep separate hair palettes; borrowed dress then never hid the race (8 samples).** An olive-skinned Latin face in a kimono read as a tanned Japanese man, and 'Western' in a name risks a cowboy (E-0354)
 - **A soft cap's penalty on supported levels needs about 6 levels a point over to make 'always over' the worse game: at 3, Morale's low table end (Morale 5 supports Lv 9) leaves early mercs uncapped; at 8 the over company sits at work Lv 1; quest gold paid, not quests won, shows it (a weaker company takes easier quests)** (E-0356)
 - **Habits, not numbers, fixed the full tree's broken lines: the Forge researched once two Prestige buildings stand (1 of 6 seeds by week 120 to 6 of 6, week 18), the Torture Chamber once a thrall stands with upgrades capped by master places (weeks with thralls unhandled 76-100 to 8-51), gold levels from idle gold (idle gold after 120 41% to 22%)** (E-0355)
+- **After a large critic rewrite, run one more fresh critic.** The E-0354 men's critic changed 96 of 180 rows; a second fresh read found 22 more, several made by the first critic's rewrites (two shinobi suits, two open-kimono ronin, three caravan men) (E-0354)
+- **Pose wording that names a figure gets it drawn: 'the foe' or 'the enemy' in a pose, another person in a work pose, ghosts of people.** Say 'to the right', give the trade a solo moment, use wisps or spirit lights (E-0354)
 
 ## Doesn't work
 

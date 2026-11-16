@@ -13,7 +13,7 @@
   "expression": "a wide, cruel grin full of fangs, eyes narrowed with amusement",
   "clothing_family": "skimpy",
   "clothing_subtype": "ragged",
-  "clothing": "a cloak stitched from torn royal-purple enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt, tight black leather pants, iron-plated boots",
+  "clothing": "a cloak stitched from torn royal-purple enemy banners hanging from his shoulders, his scaled chest bare, a wide iron-plated war belt with nothing hanging from it, fitted black leather pants, iron-plated boots",
   "colors": [
    [
     "royal purple",
@@ -33,7 +33,7 @@
   "work": "intimidation",
   "transform": "",
   "height_cm": 199,
-  "change": "audit: spiked pauldron and straps repeated; colors: charcoal iron -> royal purple",
+  "change": "audit: spiked pauldron and straps repeated; colors: charcoal iron -> royal purple; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -87,7 +87,7 @@
   "expression": "a haughty half-lidded smirk showing one fang",
   "clothing_family": "revealing",
   "clothing_subtype": "open warlord coat",
-  "clothing": "an open-chested bottle-green and gold warlord coat with a high collar and long tails, a gold pauldron on one shoulder, a wide black sash, fitted black leather pants, armored boots",
+  "clothing": "an open-chested bottle-green and gold warlord coat with a high collar and long tails, cut away at the front, a gold pauldron on one shoulder, a wide black sash with nothing hanging from it, fitted black leather pants, armored boots",
   "colors": [
    [
     "bottle green",
@@ -107,7 +107,7 @@
   "work": "leadership",
   "transform": "",
   "height_cm": 192,
-  "change": "colors: crimson scales -> bottle green",
+  "change": "colors: crimson scales -> bottle green; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -235,7 +235,7 @@
   "expression": "a flat, unbothered stare",
   "clothing_family": "skimpy",
   "clothing_subtype": "fighting shorts",
-  "clothing": "baggy black fighting trousers loose at the hips, a rope belt with nothing hanging from it, white tape wrapped round his fists and ankles, his scaled chest bare",
+  "clothing": "fitted black fighting trousers, a rope belt with nothing hanging from it, white tape wrapped round his fists and ankles, his scaled chest bare",
   "colors": [
    [
     "orange",
@@ -255,7 +255,7 @@
   "work": "athletics",
   "transform": "",
   "height_cm": 196,
-  "change": "persona: an arena champion with a belt copied the catkin one; audit: third silent fighter, second in this table; E-0213 sheet check: clothing made safe (structural cover, shorts under a slit, or D-0588 fullness); D-0835: front cleared for its bulge",
+  "change": "persona: an arena champion with a belt copied the catkin one; audit: third silent fighter, second in this table; E-0213 sheet check: clothing made safe (structural cover, shorts under a slit, or D-0588 fullness); D-0835: front cleared for its bulge; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -272,7 +272,7 @@
   "expression": "a wild, fang-baring laugh",
   "clothing_family": "skimpy",
   "clothing_subtype": "fur loincloth and broken manacles",
-  "clothing": "a shaggy brown fur loincloth on a rope belt and nothing else, red war paint smeared across his bare scaled chest and arms, bare clawed feet, broken iron manacles with dangling chain links on both wrists",
+  "clothing": "a short shaggy brown fur loincloth, on a rope belt, and nothing else, red war paint smeared across his bare scaled chest and arms, bare clawed feet, broken iron manacles with dangling chain links on both wrists",
   "colors": [
    [
     "dark indigo",
@@ -292,7 +292,7 @@
   "work": "intimidation",
   "transform": "",
   "height_cm": 197,
-  "change": "Berserk row reused for Natural weapons: horns and tail added to his claws and fangs; persona off wild barbarian, and his twist doubled the human's and orc's; his shackles were in the twist but not the outfit; audit: clothing_subtype renamed from a generic label to name the variant",
+  "change": "Berserk row reused for Natural weapons: horns and tail added to his claws and fangs; persona off wild barbarian, and his twist doubled the human's and orc's; his shackles were in the twist but not the outfit; audit: clothing_subtype renamed from a generic label to name the variant; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -790,7 +790,7 @@
   "expression": "a wide-eyed, earnest smile",
   "clothing_family": "revealing",
   "clothing_subtype": "off-shoulder peasant blouse",
-  "clothing": "a loose peach peasant blouse slipping off both broad shoulders and laced loosely over his lilac-scaled chest, a garland of fae flowers, an orchid ribbon tied round one horn, snug sage-velvet breeches, bare clawed feet",
+  "clothing": "a loose peach peasant blouse slipping off both broad shoulders and laced loosely over his lilac-scaled chest, its hem tucked into snug sage-velvet breeches, a garland of fae flowers, an orchid ribbon tied round one horn, bare clawed feet",
   "colors": [
    [
     "peach",
@@ -810,7 +810,7 @@
   "work": "cooking",
   "transform": "",
   "height_cm": 188,
-  "change": "new row for the Fae style; audit: same open-waistcoat look on the same key; colors: lilac scale -> peach",
+  "change": "new row for the Fae style; audit: same open-waistcoat look on the same key; colors: lilac scale -> peach; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -975,7 +975,7 @@
   "expression": "a dominant, satisfied smirk",
   "clothing_family": "skimpy",
   "clothing_subtype": "chaps and perch pauldron",
-  "clothing": "bare-chested, black wyvern-hide chaps over tight black shorts, a rust-orange spiked leather pauldron where his wyvern perches, rust leather gauntlets, heavy riding boots",
+  "clothing": "bare-chested, black wyvern-hide chaps over snug black shorts, a rust leather belt with nothing hanging from it, a rust-orange spiked leather pauldron where his wyvern perches, rust leather gauntlets, heavy riding boots",
   "colors": [
    [
     "moss green",
@@ -995,7 +995,7 @@
   "work": "animal-handling",
   "transform": "",
   "height_cm": 191,
-  "change": "wording only: the old word for his young wyvern tripped the table check; same character; audit: black harness repeated",
+  "change": "wording only: the old word for his young wyvern tripped the table check; same character; audit: black harness repeated; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -1049,7 +1049,7 @@
   "expression": "a serene, lordly smile, eyes half-closed",
   "clothing_family": "skimpy",
   "clothing_subtype": "stone-disc belt and grass loin-drape",
-  "clothing": "a heavy belt of rough stone discs over a short woven-grass loin-drape and snug shorts, quartz crystals growing on his scaled shoulders, his chest bare, a carved bone torc, bare clawed feet",
+  "clothing": "a heavy belt of rough stone discs with a short woven-grass loin-drape hanging only behind him, snug shorts, quartz crystals growing on his scaled shoulders, his chest bare, a carved bone torc, bare clawed feet",
   "colors": [
    [
     "granite grey",
@@ -1069,7 +1069,7 @@
   "work": "nature",
   "transform": "",
   "height_cm": 198,
-  "change": "audit: forest-god hook and leaf kilt repeated",
+  "change": "audit: forest-god hook and leaf kilt repeated; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -1123,7 +1123,7 @@
   "expression": "a smug, self-satisfied grin",
   "clothing_family": "revealing",
   "clothing_subtype": "ermine cloak over bare chest",
-  "clothing": "an ermine-trimmed sapphire-blue lord's cloak thrown over his bare scaled shoulders, his heavy pecs and gut bare, gold chains from his hoard across his chest, a wide gold-buckled belt, tight sapphire-blue canvas trousers, iron-toed boots",
+  "clothing": "an ermine-trimmed sapphire-blue lord's cloak thrown over his bare scaled shoulders, his heavy pecs and gut bare, gold chains from his hoard across his chest, a wide gold-buckled belt with the lantern at his hip and nothing else hanging from it, fitted sapphire-blue canvas trousers, iron-toed boots",
   "colors": [
    [
     "sapphire blue",
@@ -1143,7 +1143,7 @@
   "work": "mining",
   "transform": "",
   "height_cm": 191,
-  "change": "audit: rust-red open vest repeated; boaster repeated in one table; colors: ermine white -> sapphire blue",
+  "change": "audit: rust-red open vest repeated; boaster repeated in one table; colors: ermine white -> sapphire blue; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -1197,7 +1197,7 @@
   "expression": "a grumpy scowl with flushed cheeks",
   "clothing_family": "revealing",
   "clothing_subtype": "tank top riding up",
-  "clothing": "a short sleeveless olive canvas smock riding up over his round belly, a copper-studded leather tool belt slung low under it, snug peach work shorts on his plush thighs, copper-buckled work boots",
+  "clothing": "a short sleeveless olive canvas smock riding up over his round belly, a copper-studded leather tool belt slung low under it, its tools at the hips and nothing hanging from its front, snug peach work shorts, hugging his plush thighs, copper-buckled work boots",
   "colors": [
    [
     "olive",
@@ -1217,7 +1217,7 @@
   "work": "crafting",
   "transform": "",
   "height_cm": 194,
-  "change": "look and setting: tank top and the catkin's exact tool-belt-and-drill gear; colors: olive -> olive",
+  "change": "look and setting: tank top and the catkin's exact tool-belt-and-drill gear; colors: olive -> olive; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -1493,7 +1493,7 @@
   "expression": "a sly, sweaty, hungry grin, one brow cocked at a passer-by",
   "clothing_family": "skimpy",
   "clothing_subtype": "rolled work trousers and hammer charm",
-  "clothing": "only low-slung sky-blue linen work trousers rolled to the knee, held with a copper-buckled belt, a copper chain with a hammer charm on his bare scaled chest, a soot-black sweat cloth tucked in the belt, bare clawed feet",
+  "clothing": "only low-slung sky-blue linen work trousers, rolled to the knee and held with a copper-buckled belt, nothing hanging from its front, a soot-black sweat cloth tucked in it at the hip, a copper chain with a hammer charm on his bare scaled chest, bare clawed feet",
   "colors": [
    [
     "sky blue",
@@ -1513,7 +1513,7 @@
   "work": "smithing",
   "transform": "",
   "height_cm": 192,
-  "change": "persona: Smithing was craftsman in three races, and his blade-naming twist echoed the elf forgemaster's (rule 7 spread); colours: the ember orange copied the two-handed scheme; audit: third bowing showman in one table; apron repeated; lusty: lecher pushed to openly lusty: forges in public to show off, bets on invitations; colors: copper -> sky blue",
+  "change": "persona: Smithing was craftsman in three races, and his blade-naming twist echoed the elf forgemaster's (rule 7 spread); colours: the ember orange copied the two-handed scheme; audit: third bowing showman in one table; apron repeated; lusty: lecher pushed to openly lusty: forges in public to show off, bets on invitations; colors: copper -> sky blue; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {

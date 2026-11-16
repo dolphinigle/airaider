@@ -19,7 +19,7 @@
   "expression": "a huge, delighted grin, eyes wide",
   "clothing_family": "skimpy",
   "clothing_subtype": "tapa loincloth and tattoos",
-  "clothing": "bare-chested, black tattooed bands across his chest and shoulders, a short patterned tapa-cloth loincloth wound tight on a braided cord belt, a carved whale-tooth pendant, woven anklets, barefoot",
+  "clothing": "bare-chested, black tattooed bands across his chest and shoulders, a short wrapped patterned tapa-cloth loincloth, held by a braided cord belt with nothing hanging from it, a carved whale-tooth pendant, woven anklets, barefoot",
   "colors": [
    [
     "tapa ochre",
@@ -39,7 +39,7 @@
   "work": "survival",
   "transform": "",
   "height_cm": 187,
-  "change": "critic: twist: chant hook dropped, a feast invitation instead; critic 2: notches his club for every man who lasts a round with him"
+  "change": "critic: twist: chant hook dropped, a feast invitation instead; critic 2: notches his club for every man who lasts a round with him; pose writer: clothing synced from the spec"
  },
  {
   "key": "two-handed-graceful",
@@ -77,11 +77,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a long slender two-handed sword with a curved tip and a tasselled hilt, spun like a dance",
+  "gear": "a long slender two-handed sword with a curved tip and a tasselled hilt",
   "work": "artistry",
   "transform": "",
   "height_cm": 181,
-  "change": "critic: not exiled: he walked out; critic 2: eats only from his own silver plate"
+  "change": "critic: not exiled: he walked out; critic 2: eats only from his own silver plate; pose writer: gear synced from the spec"
  },
  {
   "key": "polearm",
@@ -145,7 +145,7 @@
   "expression": "a broad, kindly smile",
   "clothing_family": "revealing",
   "clothing_subtype": "patterned silk vest over a bare chest",
-  "clothing": "a short open patterned teal silk vest over his bare chest, a saffron sash wound flat at the waist over a brass-buckled belt, fitted white trousers, soft leather boots",
+  "clothing": "a short open patterned teal silk vest over his bare chest, a saffron sash wound flat at the waist over a brass-buckled belt with nothing hanging from it, fitted white cotton trousers, soft leather boots",
   "colors": [
    [
     "silk teal",
@@ -165,7 +165,7 @@
   "work": "cooking",
   "transform": "",
   "height_cm": 185,
-  "change": "critic: caravan shieldman instead of a third gate guard; bells removed"
+  "change": "critic: caravan shieldman instead of a third gate guard; bells removed; pose writer: clothing synced from the spec"
  },
  {
   "key": "dual-wield",
@@ -187,7 +187,7 @@
   "expression": "a relaxed, wry smile",
   "clothing_family": "revealing",
   "clothing_subtype": "fur cloak over a bare chest",
-  "clothing": "a heavy brown fur cloak over his bare chest, an ash-grey wool scarf, wide grey trousers tucked into fur-lined boots, leather bracers",
+  "clothing": "a heavy brown fur cloak worn open over his bare chest, an ash-grey wool scarf, wide grey trousers tucked into fur-lined boots, leather bracers",
   "colors": [
    [
     "fur brown",
@@ -207,7 +207,7 @@
   "work": "survival",
   "transform": "",
   "height_cm": 184,
-  "change": "E-0354 sample row (run s1), kept"
+  "change": "E-0354 sample row (run s1), kept; pose writer: clothing synced from the spec"
  },
  {
   "key": "single-weapon",
@@ -229,7 +229,7 @@
   "expression": "a slow, flirty grin",
   "clothing_family": "military",
   "clothing_subtype": "naval officer's coat open over a bare chest",
-  "clothing": "a short white naval officer's coat with gold buttons worn open over his bare chest, a gold hoop earring, fitted dark-blue sailor's breeches, bare feet",
+  "clothing": "a short white naval officer's coat with gold buttons worn open over his bare chest, a gold hoop earring, fitted dark-blue wool sailor's breeches, bare feet",
   "colors": [
    [
     "naval white",
@@ -249,7 +249,7 @@
   "work": "roguery",
   "transform": "",
   "height_cm": 182,
-  "change": ""
+  "change": "; pose writer: clothing synced from the spec"
  },
  {
   "key": "unarmed",
@@ -271,7 +271,7 @@
   "expression": "a big, sunny grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "langot wrestling loincloth",
-  "clothing": "bare-chested, his body smeared with red earth and oil, a red cotton langot loincloth wound tight, a black cord at the waist, a silver armlet, barefoot",
+  "clothing": "bare-chested, his body smeared with red earth and oil, a red cotton langot loincloth wound snug round the hips and between the legs, a black cord at the waist with nothing hanging from it, a silver armlet, barefoot",
   "colors": [
    [
     "langot red",
@@ -287,11 +287,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "his bare hands; a pair of heavy wooden training clubs at his feet",
+  "gear": "his bare hands, and a pair of heavy wooden training clubs slung on his back",
   "work": "cooking",
   "transform": "",
   "height_cm": 183,
-  "change": "critic: asks to be taught the hold instead of cooking breakfast"
+  "change": "critic: asks to be taught the hold instead of cooking breakfast; pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "beast-form",
@@ -313,7 +313,7 @@
   "expression": "a shy, apologetic smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "cut-off sailcloth breeches and shell cord",
-  "clothing": "bare-chested, short tight-fitting sea-blue sailcloth breeches cut off high on the thigh and rolled, a cord of white shells at the waist, a shark-tooth necklace, woven anklets, barefoot",
+  "clothing": "bare-chested, short fitted sea-blue sailcloth breeches, cut off at mid-thigh with rolled hems, a cord of white shells at the waist with nothing hanging from it, a shark-tooth necklace, woven anklets, barefoot",
   "colors": [
    [
     "sea blue",
@@ -333,7 +333,7 @@
   "work": "crafting",
   "transform": "a great shark-beast standing upright: a huge sleek build in grey sharkskin, a pale belly, a tall dorsal fin down the spine, fins along the forearms, rows of white teeth, black eyes",
   "height_cm": 184,
-  "change": "critic: cut-off sailcloth breeches instead of a third loincloth"
+  "change": "critic: cut-off sailcloth breeches instead of a third loincloth; pose writer: clothing synced from the spec"
  },
  {
   "key": "unorthodox-melee",
@@ -523,7 +523,7 @@
   "expression": "a big, cheerful grin",
   "clothing_family": "revealing",
   "clothing_subtype": "open iron-plated orcish jerkin over a bare chest",
-  "clothing": "a short orc-forged leather jerkin plated with iron, hanging open over his bare chest, a tusk-trophy chain across it, iron arm guards, a striped silk sash wound flat at the waist, fitted white trousers, curled leather boots",
+  "clothing": "a short orc-forged leather jerkin plated with iron, hanging open over his bare chest, a tusk-trophy chain across it, iron arm guards, a striped silk sash wound flat at the waist with nothing hanging from it, fitted white cotton trousers, curled leather boots",
   "colors": [
    [
     "jerkin iron",
@@ -543,7 +543,7 @@
   "work": "athletics",
   "transform": "",
   "height_cm": 186,
-  "change": "critic: open iron-plated jerkin and flat sash instead of bandolier and head-cloth; critic 2: bounty rider instead of a caravan guard"
+  "change": "critic: open iron-plated jerkin and flat sash instead of bandolier and head-cloth; critic 2: bounty rider instead of a caravan guard; pose writer: clothing synced from the spec"
  },
  {
   "key": "unorthodox-ranged",
@@ -635,7 +635,7 @@
   "class": "Magic",
   "from": null,
   "action": "new",
-  "name": "Indian-style high-pass frost mage",
+  "name": "Indian-style bazaar ice-seller",
   "heritage": "indian",
   "skin": "fair",
   "look": "an Indian-style face: long black hair, a short black beard, fair skin with rosy cheeks, large dark eyes, a straight aquiline nose, a round face",
@@ -644,8 +644,8 @@
   "body": "musclegut",
   "bulge": "none",
   "archetype_family": "genki",
-  "twist": "mountain-pass frost mage who still claps every time it snows, even when he made it",
-  "personality": "cheerful, chatty, warm in the cold",
+  "twist": "freezes sherbet for the whole bazaar in the hottest week, bundled in his feather cloak against his own frost, and claps every time a cup sets",
+  "personality": "cheerful, chatty, generous; a crowd-pleaser in the heat",
   "expression": "a delighted, rosy grin",
   "clothing_family": "non-revealing, plain",
   "clothing_subtype": "hooded swan-feather elven cloak",
@@ -665,11 +665,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a crystal-tipped staff swirling with snowflakes",
+  "gear": "a brass sherbet cup, and frost from his free hand",
   "work": "lore",
   "transform": "",
   "height_cm": 179,
-  "change": "critic: hooded swan-feather elven cloak"
+  "change": "critic: hooded swan-feather elven cloak; twin: both Indian-style Himalayan frost mages with crystal staffs; now a genki bazaar ice-seller freezing sherbet with his bare hand"
  },
  {
   "key": "lightning-magic",
@@ -691,7 +691,7 @@
   "expression": "a fierce, roaring shout",
   "clothing_family": "skimpy",
   "clothing_subtype": "black hide loincloth and white clay paint",
-  "clothing": "bare-chested, white clay zigzag paint down his chest and arms, a short black hide loincloth on a bone-bead belt, bone cuffs, barefoot",
+  "clothing": "bare-chested, white clay zigzag paint down his chest and arms, a short black hide loincloth wrapped close round the hips, held by a bone-bead belt with nothing hanging from it, bone cuffs, barefoot",
   "colors": [
    [
     "clay white",
@@ -711,7 +711,7 @@
   "work": "athletics",
   "transform": "",
   "height_cm": 187,
-  "change": ""
+  "change": "; pose writer: clothing synced from the spec"
  },
  {
   "key": "dark-magic",
@@ -791,11 +791,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "bare hands throwing sea water, wind, fire and sand all at once",
+  "gear": "bare hands that call up sea water, wind, fire and sand",
   "work": "athletics",
   "transform": "",
   "height_cm": 185,
-  "change": "critic: thanks each element by name"
+  "change": "critic: thanks each element by name; pose writer: gear synced from the spec"
  },
  {
   "key": "blood-magic",
@@ -817,7 +817,7 @@
   "expression": "a grim, fierce stare",
   "clothing_family": "skimpy",
   "clothing_subtype": "spotted fur cape and laced hide shorts",
-  "clothing": "bare-chested, a short leopard-spotted fur cape knotted at the throat, thin red lines painted down his left arm, tight laced hide shorts, beaded garters, bone anklets, barefoot",
+  "clothing": "bare-chested, a short leopard-spotted fur cape knotted at the throat, thin red lines painted down his left arm, fitted soft buckskin shorts, laced up the sides, beaded garters, bone anklets, barefoot",
   "colors": [
    [
     "line red",
@@ -833,11 +833,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a curved bone knife, his blood rising off it into a whirling crimson spear",
+  "gear": "a curved bone knife, and a crimson spear made of his own blood",
   "work": "intimidation",
   "transform": "",
   "height_cm": 187,
-  "change": "critic: spotted fur cape and laced hide shorts instead of harness and loincloth"
+  "change": "critic: spotted fur cape and laced hide shorts instead of harness and loincloth; pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "unorthodox-magic",
@@ -875,11 +875,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "rope-trick magic: a long hemp rope rising and lashing like a cobra to the tune of his gourd flute",
+  "gear": "rope-trick magic: a long enchanted hemp rope, and a gourd flute",
   "work": "tailoring",
   "transform": "",
   "height_cm": 177,
-  "change": "critic: marionette magic instead of henna; critic 2: rope-trick magic instead of marionettes"
+  "change": "critic: marionette magic instead of henna; critic 2: rope-trick magic instead of marionettes; pose writer: gear synced from the spec"
  },
  {
   "key": "fae",
@@ -929,7 +929,7 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "Desert sun-healer father",
+  "name": "Desert oasis well-priest",
   "heritage": "desert",
   "skin": "tanned",
   "look": "a desert face: short grey-shot black curls, a full grey-shot beard, sun-tanned skin, warm crinkled dark eyes, a broad aquiline nose",
@@ -938,32 +938,32 @@
   "body": "bara",
   "bulge": "none",
   "archetype_family": "daddy",
-  "twist": "sun-healer who sets bones while telling the same story about his eight daughters, and the daughters change with every telling",
-  "personality": "warm, fatherly, rambling; steady hands",
-  "expression": "a warm, fatherly smile",
+  "twist": "well-priest who blesses every waterskin in the caravan and quietly refills the last ones from his own",
+  "personality": "warm, fatherly, generous; gives his share first and his advice second",
+  "expression": "a warm, crinkle-eyed smile",
   "clothing_family": "armored",
-  "clothing_subtype": "embossed old-empire bronze breastplate",
-  "clothing": "a bronze breastplate embossed with old-empire scale and sun motifs over a long white tunic, a broad gilt ritual collar, fitted white trousers, soft leather boots",
+  "clothing_subtype": "patinated copper breastplate with wave motifs",
+  "clothing": "a green-patinated copper breastplate embossed with old-empire wave and reed motifs over a long-sleeved white linen tunic, a broad turquoise-and-copper ritual collar, copper scale shoulder guards, fitted sand-coloured trousers, soft leather boots",
   "colors": [
    [
-    "collar gilt",
-    "#cfc75e"
+    "patina green",
+    "#3f8a78"
    ],
    [
     "tunic white",
     "#f6f2e8"
    ],
    [
-    "breastplate bronze",
-    "#7a5a2a"
+    "collar turquoise",
+    "#30c0b8"
    ]
   ],
   "furry": "none",
-  "gear": "a tall staff topped with a crystal that blazes with healing light",
+  "gear": "a long-spouted brass water ewer full of radiant holy water",
   "work": "doctor",
   "transform": "",
   "height_cm": 184,
-  "change": "critic: counts heads, no \"my son\"; embossed breastplate instead of a scale shirt; critic 2: a healer who rambles about his eight daughters; no caravan"
+  "change": "critic: counts heads, no \"my son\"; embossed breastplate instead of a scale shirt; critic 2: a healer who rambles about his eight daughters; no caravan; twin: both Desert sun-healers in old-empire bronze with a blazing staff; now an oasis well-priest in patinated copper with a brass ewer of holy water"
  },
  {
   "key": "spirit-nature",
@@ -985,7 +985,7 @@
   "expression": "a warm, easy smile",
   "clothing_family": "skintight",
   "clothing_subtype": "sharkskin wrap suit",
-  "clothing": "a skintight grey-green sharkskin wrap suit to the knee, a shell belt, shell bracelets, bare feet",
+  "clothing": "a skintight grey-green sharkskin wrap suit to the knee, a short patterned cloth wrap tied over the hips, a shell belt, shell bracelets, bare feet",
   "colors": [
    [
     "sharkskin green",
@@ -1001,11 +1001,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a carved fishing spear, a glowing teal spirit sea-turtle swimming round him",
+  "gear": "a carved fishing spear, and a glowing teal spirit sea-turtle as big as a round shield",
   "work": "crafting",
   "transform": "",
   "height_cm": 181,
-  "change": ""
+  "change": "; pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "faith",
@@ -1043,11 +1043,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a big carved oath-drum, every beat ringing out in rings of warm glowing light",
+  "gear": "a knee-high carved oath-drum on a strap, every beat ringing out in rings of warm glowing light",
   "work": "lore",
   "transform": "",
   "height_cm": 188,
-  "change": ""
+  "change": "; pose writer: gear synced from the spec"
  },
  {
   "key": "draconic",
@@ -1085,11 +1085,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a curved sword, a sand-coloured wyrm spirit coiling up out of the ground beside him",
+  "gear": "a curved sword, and a tiger-sized sand-coloured wyrm spirit that rises out of the ground beside him",
   "work": "intimidation",
   "transform": "",
   "height_cm": 186,
-  "change": "; critic 2: captives guess which dune the wyrm sleeps under"
+  "change": "; critic 2: captives guess which dune the wyrm sleeps under; pose writer: gear synced from the spec"
  },
  {
   "key": "animal-companion",
@@ -1097,7 +1097,7 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "Tribal cheetah runner",
+  "name": "Tribal hyena runner",
   "heritage": "tribal",
   "skin": "brown",
   "look": "a tribal face: short black hair, clean-shaven, warm brown skin, sunny dark eyes, a broad soft nose, high cheekbones",
@@ -1106,9 +1106,9 @@
   "body": "hunk",
   "bulge": "none",
   "archetype_family": "golden himbo",
-  "twist": "runner whose cheetah sleeps on his chest every night, so he never moves till it wakes",
-  "personality": "sunny, simple, devoted to the cat",
-  "expression": "a big, sunny grin",
+  "twist": "runner whose spotted hyena laughs at every joke he tells, so he is sure he is the funniest man alive",
+  "personality": "sunny, simple, proud of his jokes; devoted to the hyena",
+  "expression": "a big, proud, sunny grin",
   "clothing_family": "revealing",
   "clothing_subtype": "open leopard-print hide vest",
   "clothing": "an open spotted-hide vest over his bare chest, a short leather kilt, bead armbands, leather sandals",
@@ -1127,11 +1127,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a short throwing stick, and a sleek spotted cheetah companion at his side",
+  "gear": "a short throwing stick, and a thigh-high spotted hyena companion",
   "work": "animal-handling",
   "transform": "",
   "height_cm": 186,
-  "change": ""
+  "change": "twin: both had a cheetah; now a himbo whose spotted hyena laughs at all his jokes"
  },
  {
   "key": "unorthodox-spirit",
@@ -1169,11 +1169,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a beaded gourd rattle, pale ancestor ghosts shaking loose from it with every rattle",
+  "gear": "a beaded gourd rattle that shakes loose pale glowing wisps",
   "work": "lore",
   "transform": "",
   "height_cm": 176,
-  "change": "critic: outlived everyone, complains about the ghosts snoring"
+  "change": "critic: outlived everyone, complains about the ghosts snoring; pose writer: gear synced from the spec"
  },
  {
   "key": "nature",
@@ -1237,7 +1237,7 @@
   "expression": "a cocky, dripping grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "diver's fundoshi",
-  "clothing": "bare-chested, a white diver's fundoshi wound tight, a red cord round the waist with a pearl net, bare feet",
+  "clothing": "bare-chested, a white cotton diver's fundoshi wound snug round the hips and between the legs, a red cord round the waist with nothing hanging from it but a net of pearls tied at one hip, bare feet",
   "colors": [
    [
     "fundoshi white",
@@ -1257,7 +1257,7 @@
   "work": "athletics",
   "transform": "",
   "height_cm": 184,
-  "change": ""
+  "change": "; pose writer: clothing synced from the spec"
  },
  {
   "key": "mining",
@@ -1379,11 +1379,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a carved stone adze and a half-carved canoe prow",
+  "gear": "a carved stone adze and a half-carved canoe prow as long as his arm",
   "work": "crafting",
   "transform": "",
   "height_cm": 186,
-  "change": "critic: never hurries a canoe; no napping"
+  "change": "critic: never hurries a canoe; no napping; pose writer: gear synced from the spec"
  },
  {
   "key": "tailoring",
@@ -1531,7 +1531,7 @@
   "expression": "a broad, calculating smile",
   "clothing_family": "non-revealing, plain",
   "clothing_subtype": "long brocade desert robe and silk cap",
-  "clothing": "a long ruby brocade desert robe over a dark silk vest, a jewelled belt, a tall wrapped silk cap, rings on every finger, curled red slippers",
+  "clothing": "a long ruby brocade desert robe over a dark silk vest, a jewelled belt, a low wrapped silk cap, rings on every finger, curled red slippers",
   "colors": [
    [
     "brocade ruby",
@@ -1551,7 +1551,7 @@
   "work": "negotiation",
   "transform": "",
   "height_cm": 179,
-  "change": ""
+  "change": "; pose writer: clothing synced from the spec"
  },
  {
   "key": "leadership",
@@ -1573,7 +1573,7 @@
   "expression": "a proud, commanding gaze",
   "clothing_family": "armored",
   "clothing_subtype": "polished shell-plate breastplate",
-  "clothing": "a breastplate of overlapping polished shell plates over his chest, a feathered headdress band, a short red loincloth over fitted hide shorts, shell greaves, barefoot",
+  "clothing": "a breastplate of overlapping polished shell plates over his chest, a low band of short feathers round his brow, a short red loincloth over fitted hide shorts, shell greaves, barefoot",
   "colors": [
    [
     "shell pearl",
@@ -1593,7 +1593,7 @@
   "work": "leadership",
   "transform": "",
   "height_cm": 188,
-  "change": ""
+  "change": "; pose writer: clothing synced from the spec"
  },
  {
   "key": "intimidation",
@@ -1615,7 +1615,7 @@
   "expression": "a cold, flat stare",
   "clothing_family": "revealing",
   "clothing_subtype": "open iron-scale jerkin and tarred rope",
-  "clothing": "a short sleeveless jerkin of black iron scales hanging open over his bare chest, a coil of tarred rope over one shoulder, a red knit sailor's cap, fitted black trousers, iron-toed boots",
+  "clothing": "a short sleeveless jerkin of black iron scales hanging open over his bare chest, a coil of tarred rope slung across his chest from one shoulder, a red knit sailor's cap, fitted black wool trousers, iron-toed boots",
   "colors": [
    [
     "scale black",
@@ -1635,7 +1635,7 @@
   "work": "intimidation",
   "transform": "",
   "height_cm": 185,
-  "change": "critic: press-gang boss instead of a finger-breaker; critic 2: buys the drunks a last drink and bills the captain; rope and cosh instead of chain and ledger"
+  "change": "critic: press-gang boss instead of a finger-breaker; critic 2: buys the drunks a last drink and bills the captain; rope and cosh instead of chain and ledger; pose writer: clothing synced from the spec"
  },
  {
   "key": "lore",
@@ -1783,7 +1783,7 @@
   "expression": "a hypnotic, showman's smile",
   "clothing_family": "costume",
   "clothing_subtype": "themed costume (snake charmer)",
-  "clothing": "a showman's open crimson costume jacket with mirror-work over his bare chest, a tall wrapped cloth cap, loose striped trousers, curled slippers",
+  "clothing": "a showman's open crimson costume jacket with mirror-work over his bare chest, a low wrapped cloth cap, loose striped trousers, curled slippers",
   "colors": [
    [
     "costume crimson",
@@ -1799,11 +1799,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a gourd snake-flute and a hooded cobra in a basket",
+  "gear": "a gourd snake-flute, and a hooded cobra in a round wicker basket",
   "work": "animal-handling",
   "transform": "",
   "height_cm": 182,
-  "change": ""
+  "change": "; pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "doctor",

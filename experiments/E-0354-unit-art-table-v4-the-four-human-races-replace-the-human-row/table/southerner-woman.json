@@ -5,7 +5,7 @@
   "class": "Melee",
   "from": null,
   "action": "new",
-  "name": "Island shark-tooth clubber",
+  "name": "Island earth-oven keeper",
   "heritage": "beach",
   "skin": "brown",
   "look": "a Polynesian islander face: a broad soft nose, full lips, wide dark eyes under heavy brows, thick wavy black hair to the waist with a red hibiscus behind one ear, warm brown skin",
@@ -13,12 +13,12 @@
   "dress": "southern",
   "body": "athletic",
   "archetype_family": "lazy / laid-back",
-  "twist": "naps in a hammock until the war horn blows, then clears the beach with one swing and goes back to sleep",
-  "personality": "unhurried, sunny, unbothered; does exactly one thing at a time and does it hard",
+  "twist": "earth-oven keeper who digs the umu at dawn, buries the feast on the hot stones and sleeps beside it all day; only a hand reaching for the oven wakes her",
+  "personality": "drowsy, sunny, generous; slow at everything but guarding the oven",
   "expression": "a sleepy, lopsided smile, eyelids heavy",
   "clothing_family": "skimpy",
   "clothing_subtype": "tapa halter and strip skirt",
-  "clothing": "a tapa-cloth halter crop top tied at the nape, a bare midriff, a short split skirt of hanging tapa strips on a cowrie-shell belt, a shark-tooth necklace, shell anklets on bare feet",
+  "clothing": "a stiff tapa-cloth halter crop top tied at the nape, fully covering the bust, a bare midriff, a short split skirt of hanging tapa strips on a cowrie-shell belt over fitted umber tapa shorts, a necklace of polished black seeds, shell anklets on bare feet",
   "colors": [
    [
     "tapa umber",
@@ -34,11 +34,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a huge two-handed hardwood war club edged with rows of shark teeth",
+  "gear": "a huge two-handed ironwood club with a broad flat paddle-shaped head",
   "work": "cooking",
   "transform": "",
   "height_cm": 175,
-  "change": "new southerner row for Two-handed heavy (Melee)"
+  "change": "new southerner row for Two-handed heavy (Melee); twin: both Island shark-tooth club fighters; now an earth-oven keeper with a paddle-headed ironwood club; pose writer: clothing synced from the spec"
  },
  {
   "key": "two-handed-graceful",
@@ -59,7 +59,7 @@
   "expression": "a slow, heavy-lidded smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "gold-chain halter and panel skirt",
-  "clothing": "a gold-chain halter top, a bare midriff, a low-slung wrap skirt of sheer saffron panels that fly apart when she spins, gold arm cuffs, ankle bells on bare feet",
+  "clothing": "a boned saffron bandeau bodice fully covering the bust, hung with fine gold chains, a bare midriff, a low-slung wrap skirt of sheer saffron panels that fly apart when she spins, over fitted henna-red dancer's shorts to mid-thigh, gold arm cuffs, ankle bells on bare feet",
   "colors": [
    [
     "saffron",
@@ -79,7 +79,7 @@
   "work": "artistry",
   "transform": "",
   "height_cm": 168,
-  "change": "new southerner row for Two-handed graceful (Melee)"
+  "change": "new southerner row for Two-handed graceful (Melee); pose writer: clothing synced from the spec"
  },
  {
   "key": "polearm",
@@ -100,7 +100,7 @@
   "expression": "a fierce, still gaze",
   "clothing_family": "skimpy",
   "clothing_subtype": "hide wrap and body paint",
-  "clothing": "a cropped hide wrap top tied under her bust, a bare midriff, a short fringed hide skirt on a beaded belt, white dot-and-stripe body paint on her arms and thighs, copper arm rings, bare feet",
+  "clothing": "a cropped stiff hide wrap top fully covering the bust, tied at the side, a bare midriff, a short fringed hide skirt on a beaded belt over fitted hide shorts, white dot-and-stripe body paint on her arms and thighs, copper arm rings, bare feet",
   "colors": [
    [
     "ochre clay",
@@ -120,7 +120,7 @@
   "work": "survival",
   "transform": "",
   "height_cm": 176,
-  "change": "new southerner row for Polearm (Melee)"
+  "change": "new southerner row for Polearm (Melee); pose writer: clothing synced from the spec"
  },
  {
   "key": "weapon-and-shield",
@@ -141,7 +141,7 @@
   "expression": "a calm, indulgent smile",
   "clothing_family": "armored",
   "clothing_subtype": "gilded breastplate over a choli",
-  "clothing": "a gilded steel breastplate shaped to her bust over a short peacock-blue silk choli, a bare midriff, a long pleated peacock-blue silk skirt slit to the hip, jewelled steel arm guards, gold anklets",
+  "clothing": "a gilded steel breastplate shaped to her bust over a short peacock-blue silk choli, a bare midriff, a long pleated peacock-blue silk skirt slit to the hip over fitted peacock-blue silk shorts, jewelled steel arm guards, gold anklets on bare feet",
   "colors": [
    [
     "peacock blue",
@@ -161,7 +161,7 @@
   "work": "leadership",
   "transform": "",
   "height_cm": 170,
-  "change": "new southerner row for Weapon and shield (Melee)"
+  "change": "new southerner row for Weapon and shield (Melee); pose writer: clothing synced from the spec"
  },
  {
   "key": "dual-wield",
@@ -182,7 +182,7 @@
   "expression": "a cool, unimpressed half-lidded stare",
   "clothing_family": "skimpy",
   "clothing_subtype": "open slashed doublet over a breast-band",
-  "clothing": "a cropped black leather doublet with paned cobalt-lined sleeves, unbuttoned over a cobalt silk breast-band, a bare midriff, short black paned trunk-hose with silver buckles, black thigh-high riding boots, fingerless leather gauntlets",
+  "clothing": "a cropped black leather doublet with paned cobalt-lined sleeves, unbuttoned over a stiff boned cobalt bodice-band fully covering the bust, a bare midriff, short black paned trunk-hose with silver buckles, black thigh-high riding boots, fingerless leather gauntlets",
   "colors": [
    [
     "black",
@@ -202,7 +202,7 @@
   "work": "intimidation",
   "transform": "",
   "height_cm": 174,
-  "change": "old human-woman dual-wield row (\"Human kukri mercenary\") moved to southerner: an Indian-style hill fighter in the old mercenary leathers (dress western); critic: dress says western but the outfit (halter crop top, thigh holsters) is from no culture, and holsters read modern"
+  "change": "old human-woman dual-wield row (\"Human kukri mercenary\") moved to southerner: an Indian-style hill fighter in the old mercenary leathers (dress western); critic: dress says western but the outfit (halter crop top, thigh holsters) is from no culture, and holsters read modern; pose writer: clothing synced from the spec"
  },
  {
   "key": "single-weapon",
@@ -210,7 +210,7 @@
   "class": "Melee",
   "from": null,
   "action": "new",
-  "name": "Mediterranean cutlass smuggler",
+  "name": "Mediterranean torera",
   "heritage": "mediterranean",
   "skin": "olive",
   "look": "a Mediterranean face: dark almond eyes under thick straight brows, a strong straight nose, a wide full mouth, glossy black curls under a knotted headscarf, olive skin",
@@ -218,32 +218,32 @@
   "dress": "southern",
   "body": "curvy",
   "archetype_family": "smug tease",
-  "twist": "harbour smuggler who sells the customs officers their own seized wine at a markup",
-  "personality": "cheeky, unflappable, quick with a joke and quicker with a blade",
-  "expression": "a crooked, smug grin",
+  "twist": "torera who lets every charge brush past her hip by a finger's width, then turns her back on it to bow",
+  "personality": "cocky, teasing, unflappable; dances where others duck",
+  "expression": "a smug, heavy-lidded smile",
   "clothing_family": "revealing",
-  "clothing_subtype": "linen shirt knotted under the bust",
-  "clothing": "a loose white linen shirt with billowing sleeves knotted under her bust and open at the neck, a bare midriff, a wide sea-green sash, short rolled linen trousers, a knotted sea-green headscarf, rope sandals",
+  "clothing_subtype": "gold-braided bolero jacket and knee breeches",
+  "clothing": "a short gold-braided turquoise bolero jacket with stiff shoulders, open over a cropped white shirt and a short laced red bodice cut low, the bust fully covered, a bare midriff, a narrow black sash, fitted gold-embroidered turquoise knee breeches under a short ruffled red overskirt, pink stockings, black flat slippers, a knotted red headscarf",
   "colors": [
    [
-    "sea green",
-    "#2a8a6e"
+    "bolero turquoise",
+    "#2a9fae"
    ],
    [
-    "sail white",
-    "#e7e0cd"
+    "muleta red",
+    "#b3122e"
    ],
    [
-    "terracotta",
-    "#b5543a"
+    "braid gold",
+    "#e2bc52"
    ]
   ],
   "furry": "none",
-  "gear": "a broad cutlass with a brass shell guard",
-  "work": "negotiation",
+  "gear": "a slim curved-tip estoque sword and a red muleta cape on its short stick",
+  "work": "artistry",
   "transform": "",
   "height_cm": 167,
-  "change": "new southerner row for Single weapon (Melee)"
+  "change": "new southerner row for Single weapon (Melee); twin: both Mediterranean harbour cutlass rogues; now a smug torera with an estoque and a red muleta; pose writer: clothing synced from the spec"
  },
  {
   "key": "unarmed",
@@ -264,7 +264,7 @@
   "expression": "a focused, determined look",
   "clothing_family": "skimpy",
   "clothing_subtype": "kalari wrap",
-  "clothing": "a tightly wrapped short saffron cotton chest band, a bare midriff, a short saffron loincloth wrap girdled with a red cord, thin gold bangles, bare feet",
+  "clothing": "a thick, tightly wrapped short saffron cotton chest band fully covering the bust, a bare midriff, a short saffron cotton kacha wrap tucked between the legs into fitted shorts, girdled with a red cord, thin gold bangles, bare feet",
   "colors": [
    [
     "kalari saffron",
@@ -284,7 +284,7 @@
   "work": "athletics",
   "transform": "",
   "height_cm": 166,
-  "change": "new southerner row for Unarmed (Melee)"
+  "change": "new southerner row for Unarmed (Melee); pose writer: clothing synced from the spec"
  },
  {
   "key": "beast-form",
@@ -305,7 +305,7 @@
   "expression": "a toothy, challenging grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "jaguar-pelt bra top and loincloth",
-  "clothing": "a jaguar-pelt bra top, a bare midriff, a high-cut jaguar-pelt loincloth on a cord of teeth with a long tail-pelt at one hip, black rosette paint on her arms and thighs, a jaguar-fang necklace, bare feet",
+  "clothing": "a jaguar-pelt bra top fully covering the bust, a bare midriff, a high-cut jaguar-pelt loincloth over fitted black hide shorts, on a cord of teeth with a long tail-pelt at one hip, black rosette paint on her arms and thighs, a jaguar-fang necklace, bare feet",
   "colors": [
    [
     "jaguar gold",
@@ -325,7 +325,7 @@
   "work": "athletics",
   "transform": "a huge sleek jaguar beast: a heavy-shouldered golden body covered in black rosettes, a long thick tail, curved white fangs, long black claws, green-gold eyes",
   "height_cm": 170,
-  "change": "new southerner row for Beast form (Melee)"
+  "change": "new southerner row for Beast form (Melee); pose writer: clothing synced from the spec"
  },
  {
   "key": "unorthodox-melee",
@@ -346,7 +346,7 @@
   "expression": "a sweet smile with empty, staring eyes",
   "clothing_family": "revealing",
   "clothing_subtype": "patterned silk bridal wrap",
-  "clothing": "a patterned crimson-and-gold silk bodice wrapped and sashed under her bust, a bare midriff, low-slung sheer crimson trousers, a long silk sash with tiny bells, a gold head-chain, henna on her hands and feet",
+  "clothing": "a boned crimson-and-gold patterned silk bodice wrapped and sashed under the bust, fully covering it, a bare midriff, low-slung sheer crimson harem trousers over fitted gold silk shorts, a long silk sash with tiny bells, a gold head-chain, henna on her hands and bare feet",
   "colors": [
    [
     "bridal crimson",
@@ -366,7 +366,7 @@
   "work": "tailoring",
   "transform": "",
   "height_cm": 162,
-  "change": "new southerner row for Unorthodox (Melee)"
+  "change": "new southerner row for Unorthodox (Melee); pose writer: clothing synced from the spec"
  },
  {
   "key": "bow",
@@ -387,7 +387,7 @@
   "expression": "a bright, flirty wink",
   "clothing_family": "revealing",
   "clothing_subtype": "linen halter dress and sash",
-  "clothing": "a short white linen halter dress cut in a deep V and wrapped high at the waist with a long saffron sash, bare shoulders and back, laced sandals to the knee, gold bangles",
+  "clothing": "a short opaque white linen halter dress cut in a deep V lined with a fitted saffron band, the bust fully covered, wrapped high at the waist with a long saffron sash, over fitted saffron shorts, bare shoulders and back, laced sandals to the knee, gold bangles",
   "colors": [
    [
     "chiton linen",
@@ -407,7 +407,7 @@
   "work": "animal-handling",
   "transform": "",
   "height_cm": 167,
-  "change": "new southerner row for Bow (Ranged)"
+  "change": "new southerner row for Bow (Ranged); pose writer: clothing synced from the spec"
  },
  {
   "key": "crossbow",
@@ -469,7 +469,7 @@
   "expression": "a huge, beaming smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "pandanus top and grass skirt",
-  "clothing": "a woven pandanus-leaf crop top laced at the front, a bare midriff, a short swaying grass skirt of split hibiscus bark over a woven belt holding her clubs, a shark-tooth anklet, bare feet",
+  "clothing": "a woven pandanus-leaf crop top laced at the front, fully covering the bust, a bare midriff, a short swaying grass skirt of split hibiscus bark over fitted reef-blue shorts, a woven belt holding her clubs, a shark-tooth anklet, bare feet",
   "colors": [
    [
     "pandanus straw",
@@ -489,7 +489,7 @@
   "work": "athletics",
   "transform": "",
   "height_cm": 168,
-  "change": "new southerner row for Throwing (Ranged); critic: bandeau, short sarong-pareo and flower lei: her own Island fire dancer's outfit recolored"
+  "change": "new southerner row for Throwing (Ranged); critic: bandeau, short sarong-pareo and flower lei: her own Island fire dancer's outfit recolored; pose writer: clothing synced from the spec"
  },
  {
   "key": "firearm",
@@ -510,7 +510,7 @@
   "expression": "an unreadable gaze over a loose scarf",
   "clothing_family": "revealing",
   "clothing_subtype": "open desert robe over a halter",
-  "clothing": "a long indigo desert robe worn open over a sand-coloured halter top and a bare midriff, a wide red sash, loose split riding trousers, a loose indigo headwrap with the tail over one shoulder, soft leather boots",
+  "clothing": "a long indigo desert robe worn open over a fitted sand-coloured halter bodice fully covering the bust and a bare midriff, a wide red sash, loose split riding trousers, a loose indigo headwrap with the tail hanging at one side, soft leather boots",
   "colors": [
    [
     "desert indigo",
@@ -530,7 +530,7 @@
   "work": "survival",
   "transform": "",
   "height_cm": 175,
-  "change": "new southerner row for Firearm (Ranged); critic: \"nobody has seen her fire, always already in position\" repeats the catkin rooftop sniper"
+  "change": "new southerner row for Firearm (Ranged); critic: \"nobody has seen her fire, always already in position\" repeats the catkin rooftop sniper; pose writer: clothing synced from the spec"
  },
  {
   "key": "unorthodox-ranged",
@@ -551,7 +551,7 @@
   "expression": "a cool, cocky smirk",
   "clothing_family": "skintight",
   "clothing_subtype": "laced hide bodysuit",
-  "clothing": "a sleeveless sun-ochre hide bodysuit fitted from collar to ankle with sky-blue lacing up the sides, a sand-coloured scarf at her throat, a belt of boomerang loops, wrapped leather sandal boots",
+  "clothing": "a sleeveless sun-ochre hide bodysuit fitted from collar to ankle with sky-blue lacing up the sides, a short sand-coloured hide wrap tied round the hips over it, a sand-coloured scarf at her throat, a belt of boomerang loops, wrapped leather sandal boots",
   "colors": [
    [
     "sun ochre",
@@ -571,7 +571,7 @@
   "work": "survival",
   "transform": "",
   "height_cm": 170,
-  "change": "old human-woman unorthodox-ranged row (\"Human boomerang huntress\") moved to southerner: tribal heritage; kept"
+  "change": "old human-woman unorthodox-ranged row (\"Human boomerang huntress\") moved to southerner: tribal heritage; kept; pose writer: clothing synced from the spec"
  },
  {
   "key": "fire-magic",
@@ -579,7 +579,7 @@
   "class": "Magic",
   "from": null,
   "action": "new",
-  "name": "Island sunfire dancer",
+  "name": "Island beach-bar fire-witch",
   "heritage": "beach",
   "skin": "tanned",
   "look": "a Polynesian islander face: a broad soft nose, full lips, big dark laughing eyes, thick wavy black hair with a red flower crown, sun-tanned skin",
@@ -587,12 +587,12 @@
   "dress": "southern",
   "body": "curvy",
   "archetype_family": "gyaru",
-  "twist": "sun-tanned island fire dancer who calls everyone \"babe\" and fireballs anyone mean to them",
-  "personality": "flirty, bubbly, warm; fierce for her friends",
+  "twist": "runs the company's beach bar, lights every lamp with a snap of her fingers, and fireballs anyone rude to her staff",
+  "personality": "bubbly, loud, flirty; sweet to her regulars, fierce for her staff",
   "expression": "a flashy wink and a big grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "beach bandeau and sarong",
-  "clothing": "a coral bandeau top, a bare midriff, a short sea-teal sarong knotted low on her hips, a red flower crown, shell bangles, bare feet with anklets",
+  "clothing": "a fitted coral bandeau bodice, laced and stiffly boned, fully covering the bust, a bare midriff, a long opaque white cotton sarong knotted at the hip over fitted coral shorts reaching mid-thigh, sea-teal bead anklets, bare feet",
   "colors": [
    [
     "coral",
@@ -608,11 +608,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "twin fire poi: flaming balls on chains",
-  "work": "cooking",
+  "gear": "a coconut-shell cup, and balls of fire from her free hand",
+  "work": "lore",
   "transform": "",
   "height_cm": 168,
-  "change": "new row (the reviewed E-0354 sample)"
+  "change": "new row (the reviewed E-0354 sample); twin: both Island fire dancers; now the beach-bar fire-witch with a coconut-shell cup and tossed fireballs; pose writer: clothing synced from the spec"
  },
  {
   "key": "frost-magic",
@@ -633,7 +633,7 @@
   "expression": "a serene, faraway look",
   "clothing_family": "revealing",
   "clothing_subtype": "fur mantle over a choli",
-  "clothing": "a heavy white snow-leopard fur mantle over a short pale-blue silk choli, a bare midriff, a long slate-grey wool wrap skirt slit to the knee, silver bangles, fur-lined boots",
+  "clothing": "a heavy white snow-leopard fur mantle over a short pale-blue silk choli, fitted and stiffly lined, fully covering the bust, a bare midriff, a long slate-grey wool wrap skirt slit to the knee, silver bangles, fur-lined boots",
   "colors": [
    [
     "snow-leopard white",
@@ -653,7 +653,7 @@
   "work": "doctor",
   "transform": "",
   "height_cm": 170,
-  "change": "new southerner row for Frost (Magic)"
+  "change": "new southerner row for Frost (Magic); pose writer: clothing synced from the spec"
  },
  {
   "key": "lightning-magic",
@@ -674,7 +674,7 @@
   "expression": "a smug, half-lidded smirk",
   "clothing_family": "skimpy",
   "clothing_subtype": "sheer robe over sash wraps",
-  "clothing": "a long sheer white robe worn open over yellow silk sash wraps crossed over her chest and around her hips, a hot-pink cord belt, gold lightning-bolt hairpins, white sandals laced to the knee",
+  "clothing": "a long sheer white robe worn open over yellow silk sash wraps crossed over a fitted, boned yellow bodice fully covering the bust and wound round the hips over fitted yellow shorts, a hot-pink cord belt, gold lightning-bolt hairpins, white sandals laced to the knee",
   "colors": [
    [
     "electric yellow",
@@ -694,7 +694,7 @@
   "work": "negotiation",
   "transform": "",
   "height_cm": 164,
-  "change": "old human-woman lightning-magic row (\"Human storm queen\") moved to southerner: a desert storm-caller; kept"
+  "change": "old human-woman lightning-magic row (\"Human storm queen\") moved to southerner: a desert storm-caller; kept; pose writer: clothing synced from the spec"
  },
  {
   "key": "dark-magic",
@@ -715,7 +715,7 @@
   "expression": "a slow, calculating smile",
   "clothing_family": "revealing",
   "clothing_subtype": "off-shoulder black linen dress",
-  "clothing": "an off-shoulder black linen dress with a laced bodice cut low, the skirt slit to the thigh, a fringed indigo shawl knotted at her hips, rows of blue glass eye beads at her throat and wrists, black sandals",
+  "clothing": "an off-shoulder black linen dress with a laced bodice cut low, the bust fully covered, the skirt slit to the thigh over fitted black shorts, a fringed indigo shawl knotted at her hips, rows of blue glass eye beads at her throat and wrists, black sandals",
   "colors": [
    [
     "widow black",
@@ -735,7 +735,7 @@
   "work": "roguery",
   "transform": "",
   "height_cm": 168,
-  "change": "new southerner row for Dark (Magic)"
+  "change": "new southerner row for Dark (Magic); pose writer: clothing synced from the spec"
  },
  {
   "key": "elemental-magic",
@@ -743,7 +743,7 @@
   "class": "Magic",
   "from": null,
   "action": "new",
-  "name": "Island tide-and-ember caller",
+  "name": "Island wind-gourd keeper",
   "heritage": "beach",
   "skin": "brown",
   "look": "a Polynesian islander face: a broad soft nose, wide cheekbones, deep calm dark eyes, full lips, long black hair streaming loose with a fern circlet, warm brown skin",
@@ -751,12 +751,12 @@
   "dress": "southern",
   "body": "voluptuous",
   "archetype_family": "lazy / laid-back",
-  "twist": "island caller who stirs the tide, the wind and the lava with her paddle and will not be hurried by anyone",
-  "personality": "easygoing, wise, unhurried; never raises her voice",
-  "expression": "a slow, calm smile",
+  "twist": "keeps the four winds, the sea, fire and stone corked in four calabash gourds, and only uncorks one when somebody else offers to carry them",
+  "personality": "drowsy, wise, unhurried; lets everyone else do the lifting",
+  "expression": "a slow, lazy smile",
   "clothing_family": "revealing",
   "clothing_subtype": "tapa-cloth wrap dress",
-  "clothing": "a short patterned tapa-cloth wrap dress tied at one shoulder and slit up the thigh, a fern circlet, a whale-tooth pendant, woven anklets, bare feet",
+  "clothing": "a short patterned tapa-cloth wrap dress tied at one shoulder, fully covering the bust, slit up the thigh over fitted lava-red shorts, a fern circlet, a whale-tooth pendant, woven anklets, bare feet",
   "colors": [
    [
     "lava red",
@@ -772,11 +772,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a carved paddle-staff swirled with water, wind, fire and stone",
+  "gear": "four corked calabash gourds on a cord, holding wind, sea, fire and stone",
   "work": "nature",
   "transform": "",
   "height_cm": 172,
-  "change": "new southerner row for Elemental (Magic)"
+  "change": "new southerner row for Elemental (Magic); twin: both Island callers of sea, wind, fire and stone; now a lazy keeper of the elements in four corked calabash gourds; pose writer: clothing synced from the spec"
  },
  {
   "key": "blood-magic",
@@ -784,7 +784,7 @@
   "class": "Magic",
   "from": null,
   "action": "new",
-  "name": "Tribal blood-paint witch",
+  "name": "Tribal blood-serpent witch",
   "heritage": "tribal",
   "skin": "brown",
   "look": "a tribal face: sharp high cheekbones, a broad straight nose, narrow amber eyes, a cruel smile, long black hair in thick locks with bone beads, warm brown skin painted with red hand-prints",
@@ -792,12 +792,12 @@
   "dress": "southern",
   "body": "curvy",
   "archetype_family": "sadist",
-  "twist": "blood-paint witch who paints her mark on every enemy she means to kill and lets them run first",
-  "personality": "cruel, playful, patient; enjoys the chase most",
+  "twist": "witch who pricks her palm with a bone awl and lets her blood-serpent play with each foe, slowly, before it bites",
+  "personality": "cruel, playful, patient; enjoys the waiting most",
   "expression": "a slow, cruel smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "bone-bead halter and open hide skirt",
-  "clothing": "a halter of strung bone beads, a bare midriff, a long red-dyed hide skirt open in front to the hip over a short loincloth, red blood-paint on her arms and thighs, bone anklets, bare feet",
+  "clothing": "a halter of strung bone beads over a fitted red hide band fully covering the bust, a bare midriff, a long red-dyed hide skirt open in front to the hip over a short loincloth and fitted hide shorts, red blood-paint on her arms and thighs, bone anklets, bare feet",
   "colors": [
    [
     "blood-paint red",
@@ -813,11 +813,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a curved bone knife, her own blood rising into red hand-shaped grasping spirits",
+  "gear": "a bone-tipped awl and a crimson serpent of her own blood",
   "work": "intimidation",
   "transform": "",
   "height_cm": 170,
-  "change": "new southerner row for Blood (Magic)"
+  "change": "new southerner row for Blood (Magic); twin: both Tribal blood-paint casters with a bone knife; now a sadist with a bone awl whose blood becomes a crimson serpent; pose writer: clothing synced from the spec"
  },
  {
   "key": "unorthodox-magic",
@@ -825,7 +825,7 @@
   "class": "Magic",
   "from": null,
   "action": "new",
-  "name": "Indian-style snake-charmer witch",
+  "name": "Indian-style rangoli witch",
   "heritage": "indian",
   "skin": "brown",
   "look": "an Indian-style face: large heavy-lidded dark eyes rimmed in kohl, thick arched brows, a fine nose with a gold ring, full lips, long black hair in a loose braid with jasmine, warm brown skin",
@@ -833,32 +833,32 @@
   "dress": "southern",
   "body": "curvy",
   "archetype_family": "lazy / laid-back",
-  "twist": "snake-charmer witch who lounges on a cushion through every battle and lets her flute do the fighting",
+  "twist": "witch who draws one rangoli pattern with her big toe, then sits down and lets it fight",
   "personality": "languid, amused, unbothered; moves only when she must",
   "expression": "a languid, sleepy smile",
   "clothing_family": "revealing",
   "clothing_subtype": "silk choli and low-slung lehenga",
-  "clothing": "a short emerald silk choli, a bare midriff, a low-slung emerald-and-gold lehenga skirt slit to the thigh, a sheer gold dupatta over her arms, gold jhumka earrings, bare feet with toe rings",
+  "clothing": "a short emerald silk choli, fitted and stiffly lined, fully covering the bust, a bare midriff, a low-slung emerald-and-gold lehenga skirt slit to the thigh over fitted emerald shorts, a sheer gold dupatta over her arms, gold jhumka earrings, bare feet with toe rings",
   "colors": [
    [
     "emerald",
     "#0e7a52"
    ],
    [
-    "gold",
-    "#d0a838"
+    "marigold",
+    "#f0a020"
    ],
    [
-    "snake ivory",
-    "#e1cb99"
+    "rangoli magenta",
+    "#d0307a"
    ]
   ],
   "furry": "none",
-  "gear": "a gourd pungi flute whose music shapes glowing spectral cobras",
-  "work": "animal-handling",
+  "gear": "a pouch of bright coloured powders that bloom into glowing rangoli patterns",
+  "work": "alchemy",
   "transform": "",
   "height_cm": 167,
-  "change": "new southerner row for Unorthodox (Magic)"
+  "change": "new southerner row for Unorthodox (Magic); twin: both charm with a gourd flute (the man's animal-handling row is a snake charmer too); now a lazy rangoli witch whose coloured-powder patterns fight; work Alchemy (turmeric paste) since snake-keeping no longer fits; pose writer: clothing synced from the spec"
  },
  {
   "key": "fae",
@@ -920,7 +920,7 @@
   "expression": "a gentle, sincere smile",
   "clothing_family": "revealing",
   "clothing_subtype": "old-empire gold collar and bronze-scale bodice",
-  "clothing": "a wide old-empire gold-and-lapis collar over a bronze-scale bodice, a bare midriff, a long sheer white pleated linen skirt on a gold girdle, gold scale armlets, gold sandals",
+  "clothing": "a wide old-empire gold-and-lapis collar over a fitted bronze-scale bodice, a bare midriff, a long sheer white pleated linen skirt over an opaque white linen underskirt to the knee, on a gold girdle, gold scale armlets, gold sandals",
   "colors": [
    [
     "lapis",
@@ -940,7 +940,7 @@
   "work": "doctor",
   "transform": "",
   "height_cm": 165,
-  "change": "new southerner row for Holy (Spirit); critic: gold sun-disc staff blazing with radiant light repeats the Roman sun-priestess's gear on this key"
+  "change": "new southerner row for Holy (Spirit); critic: gold sun-disc staff blazing with radiant light repeats the Roman sun-priestess's gear on this key; pose writer: clothing synced from the spec"
  },
  {
   "key": "spirit-nature",
@@ -961,7 +961,7 @@
   "expression": "a sly, laughing grin",
   "clothing_family": "skintight",
   "clothing_subtype": "hornbill-feather cape and beaded hide bodice",
-  "clothing": "a short cape of glossy black-and-white hornbill feathers over her shoulders, a skin-tight beaded hide bodice laced to the collar, a short skirt of hanging hide strips over fitted hide shorts, feather armbands, bare feet",
+  "clothing": "a short cape of glossy black-and-white hornbill feathers over her shoulders, a stiff beaded hide bodice laced to the collar, fully covering the bust, a short skirt of hanging hide strips over fitted hide shorts, feather armbands, bare feet",
   "colors": [
    [
     "hornbill yellow",
@@ -977,11 +977,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a feathered staff and a glowing hornbill spirit on her arm",
+  "gear": "a feathered staff and a crow-sized glowing hornbill spirit on her arm",
   "work": "alchemy",
   "transform": "",
   "height_cm": 167,
-  "change": "new southerner row for Nature (Spirit); critic: painted skin-tight hide bodysuit: the wolfkin thunder shaman's outfit on the same key, recolored"
+  "change": "new southerner row for Nature (Spirit); critic: painted skin-tight hide bodysuit: the wolfkin thunder shaman's outfit on the same key, recolored; pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "faith",
@@ -1018,11 +1018,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a tall brass lighthouse lantern on a pole whose beam steadies the living",
+  "gear": "a big brass lighthouse lantern on a shoulder-high iron pole whose beam steadies the living",
   "work": "lore",
   "transform": "",
   "height_cm": 167,
-  "change": "new southerner row for Faith (Spirit)"
+  "change": "new southerner row for Faith (Spirit); pose writer: gear synced from the spec"
  },
  {
   "key": "draconic",
@@ -1030,7 +1030,7 @@
   "class": "Spirit",
   "from": null,
   "action": "new",
-  "name": "Desert sand-wyrm survivor",
+  "name": "Desert dragon-graveyard scavenger",
   "heritage": "desert",
   "skin": "tanned",
   "look": "a desert face: narrow kohl-lined amber eyes, heavy arched brows, a hooked aquiline nose, a hard mouth, black hair in a long braid with a wyrm-tooth clasp, sun-tanned skin with an old acid scar on one shoulder",
@@ -1038,32 +1038,32 @@
   "dress": "orcish",
   "body": "curvy",
   "archetype_family": "tough survivor",
-  "twist": "raider who was swallowed by a sand-wyrm, cut her way out, and came back with its spirit bound to her",
-  "personality": "hard, laconic, dark-humoured; fears nothing that lives in sand",
+  "twist": "scavenger who picked a dead dragon's bones in the deep desert to sell, woke its ghost, and keeps it because it fights better than it haunts",
+  "personality": "hard, laconic, dark-humoured; sells anything but the ghost",
   "expression": "a hard, wry half-smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "ragged",
-  "clothing": "an orcish iron-studded leather war-harness crossing her bust, a bare midriff, a short iron-plated leather war skirt with a scorched, acid-frayed hem hung with wyrm-bone trophies, a tattered sand-coloured cloak, iron vambraces, sand-wrapped boots",
+  "clothing": "an orcish iron-studded leather war-harness over a fitted leather bodice fully covering the bust, a bare midriff, a short iron-plated leather war skirt with a sand-scoured, frayed hem over fitted leather shorts, hung with small dragon-bone trophies, a tattered bleached-bone cloak, iron vambraces, sand-wrapped boots",
   "colors": [
    [
-    "wyrm sand",
-    "#c8a868"
+    "bleached bone",
+    "#ddd3bc"
    ],
    [
     "harness iron",
     "#3a3836"
    ],
    [
-    "wyrm-scale teal",
-    "#2a8a80"
+    "ghost blue",
+    "#7fb8c8"
    ]
   ],
   "furry": "none",
-  "gear": "a curved wyrm-tooth blade and a sand-coloured wyrm spirit that bursts up from the ground in a cone of sand",
+  "gear": "a curved dragon-bone blade and a pale ghost-dragon spirit no bigger than a tiger",
   "work": "intimidation",
   "transform": "",
   "height_cm": 171,
-  "change": "new southerner row for Draconic (Spirit)"
+  "change": "new southerner row for Draconic (Spirit); twin: both had a Desert sand-wyrm spirit; now a dragon-graveyard scavenger with a dragon-bone blade and a pale ghost-dragon; pose writer: clothing synced from the spec"
  },
  {
   "key": "animal-companion",
@@ -1084,7 +1084,7 @@
   "expression": "a spoiled, imperious smile",
   "clothing_family": "revealing",
   "clothing_subtype": "plunging silk bodice and sheer harem trousers",
-  "clothing": "a sleeveless patterned rose-and-gold silk bodice with a neckline plunging to the waist, joined to wide sheer rose harem trousers gathered at the ankles with bell anklets, long trailing silk sashes, a gold circlet, gold slippers",
+  "clothing": "a sleeveless, stiffly boned patterned rose-and-gold silk bodice with a deep plunging neckline, the bust fully covered, joined to wide sheer rose harem trousers over fitted rose silk shorts, gathered at the ankles with bell anklets, long trailing silk sashes, a gold circlet, gold slippers",
   "colors": [
    [
     "oasis rose",
@@ -1100,11 +1100,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a sleek spotted cheetah companion on a jewelled leash",
+  "gear": "a waist-high sleek spotted cheetah companion on a jewelled leash",
   "work": "leadership",
   "transform": "",
   "height_cm": 167,
-  "change": "new southerner row for Animal companion (Spirit); critic: pampered noble huntress expecting applause with a sleek beast: the same character as the Slavic borzoi countess on this key; \"jumpsuit\" reads modern"
+  "change": "new southerner row for Animal companion (Spirit); critic: pampered noble huntress expecting applause with a sleek beast: the same character as the Slavic borzoi countess on this key; \"jumpsuit\" reads modern; pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "unorthodox-spirit",
@@ -1125,7 +1125,7 @@
   "expression": "a shy, solemn look",
   "clothing_family": "revealing",
   "clothing_subtype": "shell collar and low-slung woven skirt",
-  "clothing": "a short woven bandeau under a wide shell-and-bead collar falling over her shoulders, a bare midriff, a long woven-fibre skirt slung low on her hips and slit at one side, woven anklets, bare feet",
+  "clothing": "a stiff short woven bandeau fully covering the bust, under a wide shell-and-bead collar falling over her shoulders, a bare midriff, a long woven-fibre skirt slung low on her hips and slit at one side over fitted flax shorts, woven anklets, bare feet",
   "colors": [
    [
     "woven flax",
@@ -1141,11 +1141,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a great spiral conch shell whose call raises small pale ancestor ghosts",
+  "gear": "a great spiral conch shell whose call raises small pale ancestor spirit-lights shaped like sea turtles",
   "work": "lore",
   "transform": "",
   "height_cm": 166,
-  "change": "new southerner row for Unorthodox (Spirit)"
+  "change": "new southerner row for Unorthodox (Spirit); pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "nature",
@@ -1153,7 +1153,7 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Indian-style jasmine gardener",
+  "name": "Indian-style mango-orchard keeper",
   "heritage": "indian",
   "skin": "brown",
   "look": "an Indian-style face: large soft dark eyes, gently arched brows, a fine nose with a small stud, a sweet full mouth, long black hair in a braid wound with jasmine, warm brown skin",
@@ -1161,32 +1161,32 @@
   "dress": "southern",
   "body": "curvy",
   "archetype_family": "sweetheart",
-  "twist": "garden-keeper who threads a jasmine garland for every merc going into battle, and another for every one who comes back",
-  "personality": "sweet, warm, devoted; quietly brave",
+  "twist": "orchard keeper who climbs her mango trees barefoot at dawn and saves the ripest fruit for whoever came back wounded",
+  "personality": "sweet, nimble, devoted; fearless up a tree",
   "expression": "a sweet, warm smile",
   "clothing_family": "non-revealing, plain",
-  "clothing_subtype": "plain cotton sari",
-  "clothing": "a plain saffron cotton sari draped over one shoulder and wrapped to the ankle, a short leaf-green blouse leaving a strip of bare midriff, glass bangles, bare feet",
+  "clothing_subtype": "tucked-up cotton sari over leggings",
+  "clothing": "a plain mango-yellow cotton sari draped over one shoulder with its pleats tucked up into the waist to the knee for climbing, over fitted green cotton leggings to the ankle, a short leaf-green blouse fully covering the bust, a strip of bare midriff, glass bangles, bare feet",
   "colors": [
    [
-    "sari saffron",
-    "#f0b030"
+    "mango yellow",
+    "#f4b41a"
    ],
    [
-    "leaf green",
-    "#62b44d"
+    "orchard green",
+    "#2f6b34"
    ],
    [
-    "jasmine white",
-    "#f6f4ec"
+    "ripe blush",
+    "#e2603a"
    ]
   ],
   "furry": "none",
-  "gear": "a watering pot and strings of fresh jasmine",
+  "gear": "a head-high bamboo fruit-picking pole with a small net at its tip, and a basket of mangoes",
   "work": "nature",
   "transform": "",
   "height_cm": 160,
-  "change": "new southerner row for Nature (Work)"
+  "change": "new southerner row for Nature (Work); twin: both Indian-style gardeners who grow or thread something for every merc; now a tree-climbing mango-orchard keeper with a fruit-picking pole; pose writer: clothing synced from the spec"
  },
  {
   "key": "athletics",
@@ -1207,7 +1207,7 @@
   "expression": "a bright, sea-spray grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "kapa chest wrap and hip wrap",
-  "clothing": "a red-and-white kapa-print chest wrap knotted high between her breasts, a bare midriff, a short tight red kapa wrap tied at both hips, a shell anklet, bare feet",
+  "clothing": "a fitted red-and-white kapa-print chest wrap, stiffly wound and fully covering the bust, knotted at the front, a bare midriff, a short tight red kapa wrap tied at both hips over fitted red shorts, a shell anklet, bare feet",
   "colors": [
    [
     "surf red",
@@ -1223,11 +1223,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a long carved wooden surfboard",
+  "gear": "a short carved wooden surfboard as tall as her shoulder",
   "work": "athletics",
   "transform": "",
   "height_cm": 172,
-  "change": "new southerner row for Athletics (Work); critic: \"surf top\", \"surf shorts\" read as modern surfwear"
+  "change": "new southerner row for Athletics (Work); critic: \"surf top\", \"surf shorts\" read as modern surfwear; pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "mining",
@@ -1276,7 +1276,7 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Mediterranean harbour fish-stew cook",
+  "name": "Mediterranean paella cook",
   "heritage": "mediterranean",
   "skin": "olive",
   "look": "a Mediterranean face: warm dark eyes, thick brows, a strong nose, a broad laughing mouth, a soft double chin, thick black curls tied up in a red kerchief, olive skin",
@@ -1284,16 +1284,16 @@
   "dress": "southern",
   "body": "thick",
   "archetype_family": "onee-san",
-  "twist": "harbour cook who has fed every crew in port for twenty years and calls every merc \"my little fish\"",
-  "personality": "warm, loud, teasing; a mother hen with a ladle",
+  "twist": "cooks one paella big enough for the whole company over an open fire every feast day, and saves the crispy bottom for her favourites",
+  "personality": "warm, loud, teasing; a big sister who feeds you before she scolds you",
   "expression": "a wide, warm laugh",
   "clothing_family": "uniform, body-hugging",
   "clothing_subtype": "fitted cook's bodice-dress and apron",
-  "clothing": "a fitted sea-blue linen bodice-dress snug over her full figure with short sleeves, a long white apron, a red kerchief, rope sandals",
+  "clothing": "a fitted saffron-yellow linen bodice-dress snug over her full figure with short sleeves, the bust fully covered, a long white apron, a red kerchief, rope sandals",
   "colors": [
    [
-    "harbour blue",
-    "#2a5a8a"
+    "saffron",
+    "#d98f12"
    ],
    [
     "apron white",
@@ -1301,15 +1301,15 @@
    ],
    [
     "kerchief red",
-    "#db5954"
+    "#c23a3a"
    ]
   ],
   "furry": "none",
-  "gear": "a big iron stew pot and a long ladle",
+  "gear": "a huge flat two-handled paella pan and a long wooden spoon",
   "work": "cooking",
   "transform": "",
   "height_cm": 165,
-  "change": "new southerner row for Cooking (Work)"
+  "change": "new southerner row for Cooking (Work); twin: both Mediterranean harbour fish cooks; now a big-sister paella cook with a huge flat pan on a fire; pose writer: clothing synced from the spec"
  },
  {
   "key": "crafting",
@@ -1358,7 +1358,7 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Indian-style eastern-silk weaver",
+  "name": "Indian-style block-printer",
   "heritage": "indian",
   "skin": "tanned",
   "look": "an Indian-style face: long kohl-lined dark eyes, thick straight brows, a fine high nose, a cool mouth, glossy black hair in a sleek low knot, tanned skin",
@@ -1366,32 +1366,32 @@
   "dress": "eastern",
   "body": "curvy",
   "archetype_family": "smug tease",
-  "twist": "silk weaver who once wove a gown for an eastern empress and has worn the eastern cut, and mentioned it, ever since",
-  "personality": "cool, exacting, unhurried; impossible to haggle down",
-  "expression": "a cool, level look",
+  "twist": "block-printer who wears her cotton in the eastern sheath cut because it shows a print in one long unbroken panel, and dares anyone to find a smudge",
+  "personality": "cool, teasing, exacting; never misses a smudge",
+  "expression": "a cool, teasing half-smile",
   "clothing_family": "skintight",
-  "clothing_subtype": "fitted hanfu wrap tunic and trousers",
-  "clothing": "a skin-tight magenta silk hanfu-cut wrap tunic woven with gold paisley, a high crossed collar, long tight sleeves, side slits to the waist over fitted gold silk trousers, gold heeled slippers",
+  "clothing_subtype": "block-printed cotton qipao and trousers",
+  "clothing": "a skin-tight heavy indigo cotton qipao-cut sheath block-printed with madder-red flowers, lined and fully covering the bust, a high mandarin collar, short cap sleeves, side slits to the waist over fitted pale mint cotton trousers to the ankle, cloth slippers",
   "colors": [
    [
-    "hanfu magenta",
-    "#c2185b"
+    "indigo",
+    "#1b2a5e"
    ],
    [
-    "paisley gold",
-    "#d8b048"
+    "madder red",
+    "#b0302a"
    ],
    [
-    "thread teal",
-    "#1a8a8a"
+    "trouser mint",
+    "#a8e0c0"
    ]
   ],
   "furry": "none",
-  "gear": "a hand loom shuttle and a bolt of shimmering silk",
+  "gear": "a carved wooden print block and a bolt of printed cotton",
   "work": "tailoring",
   "transform": "",
   "height_cm": 166,
-  "change": "new southerner row for Tailoring (Work); critic: trades with a foreign court and dresses in its cut to win orders: the same hook as the Slavic embroideress (and the Negotiation merchants)"
+  "change": "new southerner row for Tailoring (Work); critic: trades with a foreign court and dresses in its cut to win orders: the same hook as the Slavic embroideress (and the Negotiation merchants); twin: both Indian-style weavers with a bolt of silk; now a smug block-printer who wears the eastern sheath cut because it shows a print unbroken; pose writer: clothing synced from the spec"
  },
  {
   "key": "survival",
@@ -1412,7 +1412,7 @@
   "expression": "a calm, watchful gaze",
   "clothing_family": "revealing",
   "clothing_subtype": "laced hide vest and shorts",
-  "clothing": "a sleeveless green-dyed hide vest laced loosely at the front, a bare midriff, short fitted hide shorts on a woven belt with a machete loop, green leaf paint on her arms and thighs, bare feet with woven anklets",
+  "clothing": "a sleeveless green-dyed hide vest laced closed at the front, fully covering the bust, a bare midriff, short fitted hide shorts on a woven belt with a machete loop, green leaf paint on her arms and thighs, bare feet with woven anklets",
   "colors": [
    [
     "jungle green",
@@ -1432,7 +1432,7 @@
   "work": "survival",
   "transform": "",
   "height_cm": 170,
-  "change": "new southerner row for Survival (Work)"
+  "change": "new southerner row for Survival (Work); pose writer: clothing synced from the spec"
  },
  {
   "key": "artistry",
@@ -1453,7 +1453,7 @@
   "expression": "a flushed, hungry, heavy-lidded smile",
   "clothing_family": "revealing",
   "clothing_subtype": "off-shoulder ruffled flamenco dress",
-  "clothing": "an off-shoulder black flamenco dress with a fitted bodice cut low, a ruffled crimson-lined skirt slit high on one side, a red rose in her hair, a fringed red shawl, black heeled shoes",
+  "clothing": "an off-shoulder black flamenco dress with a fitted, boned bodice cut low, the bust fully covered, a ruffled crimson-lined skirt slit high on one side over fitted crimson shorts, a red rose in her hair, a fringed red shawl, black heeled shoes",
   "colors": [
    [
     "flamenco black",
@@ -1473,7 +1473,7 @@
   "work": "artistry",
   "transform": "",
   "height_cm": 168,
-  "change": "new southerner row for Artistry (Work)"
+  "change": "new southerner row for Artistry (Work); pose writer: clothing synced from the spec"
  },
  {
   "key": "negotiation",
@@ -1535,7 +1535,7 @@
   "expression": "a fierce, rousing shout",
   "clothing_family": "military",
   "clothing_subtype": "open admiral's coat over a bandeau",
-  "clothing": "a captured navy-blue admiral's coat with gold epaulettes worn open over a woven red bandeau, a bare midriff, a short woven wrap skirt, a cutlass belt, bare feet",
+  "clothing": "a captured navy-blue admiral's coat with gold epaulettes worn open over a stiff woven red bandeau fully covering the bust, a bare midriff, a short woven wrap skirt over fitted navy shorts, a cutlass belt, bare feet",
   "colors": [
    [
     "navy",
@@ -1555,7 +1555,7 @@
   "work": "leadership",
   "transform": "",
   "height_cm": 175,
-  "change": "new southerner row for Leadership (Work)"
+  "change": "new southerner row for Leadership (Work); pose writer: clothing synced from the spec"
  },
  {
   "key": "intimidation",
@@ -1576,7 +1576,7 @@
   "expression": "a stern, withering glare",
   "clothing_family": "military",
   "clothing_subtype": "brocade guard coat and jewels",
-  "clothing": "a fitted saffron brocade guard captain's coat cut short above a bare midriff, a jewelled belt with a curved dagger, fitted white trousers, a saffron silk headband with a jewelled clasp, gold armlets, curled leather shoes",
+  "clothing": "a fitted saffron brocade guard captain's coat buttoned close over the bust and cut short above a bare midriff, a jewelled belt with a curved dagger, fitted white trousers, a saffron silk headband with a jewelled clasp, gold armlets, curled leather shoes",
   "colors": [
    [
     "guard saffron",
@@ -1596,7 +1596,7 @@
   "work": "intimidation",
   "transform": "",
   "height_cm": 175,
-  "change": "new southerner row for Intimidation (Work); critic: turban carries a real-faith association (D-0823)"
+  "change": "new southerner row for Intimidation (Work); critic: turban carries a real-faith association (D-0823); pose writer: clothing synced from the spec"
  },
  {
   "key": "lore",
@@ -1617,7 +1617,7 @@
   "expression": "a sour frown over a chart",
   "clothing_family": "uniform, body-hugging",
   "clothing_subtype": "elven riding coat-dress",
-  "clothing": "a fitted sea-green elven riding coat-dress embroidered with silver waves, buttoned close from collar to hip and open below over fitted grey leggings, a brass compass on a chain, a satchel of rolled charts, soft knee boots",
+  "clothing": "a fitted sea-green elven riding coat-dress embroidered with silver waves, buttoned close from collar to hip, its skirts falling to the knee over fitted grey leggings, a brass compass on a chain, a satchel of rolled charts, soft knee boots",
   "colors": [
    [
     "coat sea green",
@@ -1637,7 +1637,7 @@
   "work": "lore",
   "transform": "",
   "height_cm": 164,
-  "change": "new southerner row for Lore (Work); critic: klutz scholar in spectacles with a stick-pinned bun who recites from memory but gets lost: the same character as the Korean star-chart scholar on this key; leaf-chain elven coat-dress repeats the Roman scroll-librarian"
+  "change": "new southerner row for Lore (Work); critic: klutz scholar in spectacles with a stick-pinned bun who recites from memory but gets lost: the same character as the Korean star-chart scholar on this key; leaf-chain elven coat-dress repeats the Roman scroll-librarian; pose writer: clothing synced from the spec"
  },
  {
   "key": "smithing",
@@ -1645,7 +1645,7 @@
   "class": "Work",
   "from": null,
   "action": "new",
-  "name": "Indian-style crucible-steel smith",
+  "name": "Indian-style goldsmith",
   "heritage": "indian",
   "skin": "brown",
   "look": "an Indian-style face: large fierce dark eyes, thick straight brows, a strong nose with a small stud, a stubborn mouth, black hair coiled up with a red cord, warm brown skin glowing with forge heat",
@@ -1653,32 +1653,32 @@
   "dress": "southern",
   "body": "curvy",
   "archetype_family": "obsessive",
-  "twist": "crucible-steel smith who has spent eleven years chasing the watered pattern she saw once on a dead king's blade, and quenches a new failure every night",
-  "personality": "intense, tireless, distracted; talks to the steel more than to people",
-  "expression": "a fierce, narrow-eyed stare at the blade",
+  "twist": "goldsmith who spends a month on one filigree bangle and melts it down if a single wire sits wrong",
+  "personality": "intense, tireless, distracted; talks to the gold more than to people",
+  "expression": "a fierce, narrow-eyed stare at the work",
   "clothing_family": "revealing",
   "clothing_subtype": "leather apron over a choli",
-  "clothing": "a heavy leather smith's apron over a short red cotton choli, a bare midriff and shoulders, loose rolled cotton trousers, leather wrist guards, gold bangles pushed up her arms",
+  "clothing": "a short leather jeweller's apron over a short violet cotton choli, fitted and fully covering the bust, a bare midriff and shoulders, loose rolled cotton trousers, leather wrist guards, gold bangles pushed up her arms",
   "colors": [
    [
     "apron leather",
     "#6a4028"
    ],
    [
-    "choli red",
-    "#c8302a"
+    "choli violet",
+    "#7a3fb0"
    ],
    [
-    "steel watermark",
-    "#8a96a4"
+    "filigree gold",
+    "#f0cc5a"
    ]
   ],
   "furry": "none",
-  "gear": "a smith's hammer and a patterned watered-steel blade",
+  "gear": "a small jeweller's hammer and a glowing gold bangle in fine tongs",
   "work": "smithing",
   "transform": "",
   "height_cm": 167,
-  "change": "new southerner row for Smithing (Work); critic: third tsundere smith on Smithing, same \"only made it because\" hook"
+  "change": "new southerner row for Smithing (Work); critic: third tsundere smith on Smithing, same \"only made it because\" hook; twin: both Indian-style crucible / watered-steel blade smiths; now an obsessive goldsmith on one filigree bangle; pose writer: clothing synced from the spec"
  },
  {
   "key": "roguery",
@@ -1699,7 +1699,7 @@
   "expression": "a cocky smirk",
   "clothing_family": "skintight",
   "clothing_subtype": "black leather catsuit and hooded capelet",
-  "clothing": "a skin-tight sleeveless black leather catsuit laced up the sides, a short hooded charcoal capelet, an orange sash at the waist with a lockpick roll, soft black climbing boots",
+  "clothing": "a sleeveless black leather catsuit to the ankle, laced up the sides, under a fitted, buckled charcoal leather vest fully covering the bust, a short hooded charcoal capelet, a wide orange sash knotted at the waist with its ends hanging over the front of the hips and a lockpick roll, soft black climbing boots",
   "colors": [
    [
     "ninja charcoal",
@@ -1719,7 +1719,7 @@
   "work": "roguery",
   "transform": "",
   "height_cm": 168,
-  "change": "new southerner row for Roguery (Work); critic: painted hand-print calling card repeats the calling-card thieves (orc tusk charm, elf note)"
+  "change": "new southerner row for Roguery (Work); critic: painted hand-print calling card repeats the calling-card thieves (orc tusk charm, elf note); pose writer: clothing synced from the spec"
  },
  {
   "key": "animal-handling",
@@ -1740,7 +1740,7 @@
   "expression": "a dreamy, happy smile",
   "clothing_family": "skintight",
   "clothing_subtype": "fitted woven sun-top and leggings",
-  "clothing": "a fitted sleeveless woven palm-fibre sun-top and skin-tight patterned leggings to the calf, a white feather collar, shell bracelets, bare feet",
+  "clothing": "a fitted, stiff sleeveless woven palm-fibre sun-top fully covering the bust, skin-tight patterned leggings to the calf under a short woven hip wrap, a white feather collar, shell bracelets, bare feet",
   "colors": [
    [
     "palm fibre",
@@ -1756,11 +1756,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a frigatebird on a perch-glove and a basket of fish",
+  "gear": "a goose-sized frigatebird on a perch-glove and a basket of fish",
   "work": "animal-handling",
   "transform": "",
   "height_cm": 167,
-  "change": "new southerner row for Animal Handling (Work)"
+  "change": "new southerner row for Animal Handling (Work); pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "doctor",
@@ -1781,7 +1781,7 @@
   "expression": "a flashy, flirty grin",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "plain healer's wrap-dress",
-  "clothing": "a plain sleeveless white cotton wrap-dress belted at the waist with a woven sash, knee-length, a white frangipani, shell bracelets, woven sandals",
+  "clothing": "a plain sleeveless opaque white cotton wrap-dress belted at the waist with a woven sash, knee-length, a white frangipani, shell bracelets, woven sandals",
   "colors": [
    [
     "healer white",
@@ -1801,7 +1801,7 @@
   "work": "doctor",
   "transform": "",
   "height_cm": 165,
-  "change": "new southerner row for Doctor (Work)"
+  "change": "new southerner row for Doctor (Work); pose writer: clothing synced from the spec"
  },
  {
   "key": "alchemy",
@@ -1822,7 +1822,7 @@
   "expression": "a sweet, wicked smile",
   "clothing_family": "skintight",
   "clothing_subtype": "fitted bronze-scale bodysuit and gold collar",
-  "clothing": "a skin-tight bodysuit of small bronze scale plates over leather, a wide old-empire gold collar, gold scale armlets, a belt of tiny poison vials, bare feet with gold anklets",
+  "clothing": "a sleeveless bodysuit of small bronze scale plates over leather, fitted from collar to ankle, a short bronze-scale skirt over the hips, a wide old-empire gold collar, gold scale armlets, a belt of tiny poison vials, bare feet with gold anklets",
   "colors": [
    [
     "frog blue",
@@ -1842,6 +1842,6 @@
   "work": "alchemy",
   "transform": "",
   "height_cm": 166,
-  "change": "new southerner row for Alchemy (Work); critic: third \"gives everything a grand name\" chuunibyou alchemist among the human races"
+  "change": "new southerner row for Alchemy (Work); critic: third \"gives everything a grand name\" chuunibyou alchemist among the human races; pose writer: clothing synced from the spec"
  }
 ]
