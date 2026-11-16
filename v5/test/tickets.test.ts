@@ -226,7 +226,7 @@ describe('D-0466 items 5, 8: Materials', () => {
     const mat = newMaterial(s, 3, 9, 'x', [{ group: 'Trait', kind: 'Type', name: 'Tool', strength: 'probably' }]);
     s.roster.materials.push(mat);
     for (const m of s.roster.mercs) for (const k of ['Smithing', 'Crafting', 'Artistry', 'Tailoring', 'Lore', 'Cooking', 'Alchemy', 'Doctor'] as SkillName[]) m.skills[k] = { star: 3, level: 9, xp: 0 };
-    const at = (type: 'Tool' | 'Decor'): number => forgePreview(s, { material: mat.id, type, skill: null, stars: 1 })!.expected;
+    const at = (type: 'Tool' | 'Decor'): number => forgePreview(s, { material: mat.id, type, skill: null, stars: 1 }, 99)!.expected; // D-0802: the Forge's work meets the need
     expect(at('Tool')).toBeCloseTo(mat.star - P.forge.offType * 0.25, 9); // from the Material's own base star (its reveal may climb the 3)
     expect(at('Decor')).toBeCloseTo(mat.star - P.forge.offType, 9);
     expect(forgePreview(s, { material: mat.id, type: 'Tool', skill: null, stars: 1 })!.lines[0]!.label).toContain('Probably Type lean');
