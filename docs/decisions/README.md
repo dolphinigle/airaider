@@ -695,5 +695,6 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0816](D-0816-one-thrall-master-per-four-thralls-a-thrall-counts-0-75-a-shortfall-cuts-discipline-in-proportion.md) | One Thrall master per four thralls, a thrall counts 0.75; a shortfall cuts Discipline in proportion | accepted | designer | 2026-11-16 |
 | [D-0817](D-0817-human-mercs-carry-one-of-the-four-peoples-again-northern-western-eastern-southern.md) | "Human mercs carry one of the four peoples again: northern, western, eastern, southern" | accepted | designer | 2026-11-16 |
 | [D-0818](D-0818-the-four-human-peoples-are-races-in-their-own-right-a-proper-trait.md) | The four human peoples are races in their own right, a proper trait | accepted | designer | 2026-11-16 |
-| [D-0819](D-0819-the-looks-of-the-four-human-races.md) | The looks of the four human races | accepted | designer | 2026-11-16 |
+| [D-0819](D-0819-the-looks-of-the-four-human-races.md) | The looks of the four human races | superseded → D-0820 | designer | 2026-11-16 |
+| [D-0820](D-0820-the-four-human-races-cover-every-human-look-their-looks-widened.md) | The four human races cover every human look; their looks widened | accepted | designer | 2026-11-16 |
 <!-- index:end -->
