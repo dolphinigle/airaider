@@ -2048,7 +2048,9 @@ function rawCandidates(s: GameState): Candidate[] {
   const goersAt = new Set(s.quest.plan.squad.map(id => baseline(s).want.get(id)?.split('#')[0]).filter((b): b is string => !!b && category(b) === 'Prestige'));
   const margin = Math.floor(HABITS.prestigeMargin * s.base.prestige.held + [...goersAt].reduce((a, b) => a + (s.base.prestige.sources[b] ?? 0), 0));
   const heldAway = s.base.prestige.held - [...goersAt].reduce((a, b) => a + (s.base.prestige.sources[b] ?? 0), 0); // D-0794: held with this week's squad away
-  const unbuilt = buildable(s).length, foodBase = foodBaseDue(s); // D-0440: the food base is not held back by "finish what it started"
+  // E-0362: "finish what it started" counts only a researched building that can be built: a research dimmed by a Prestige shortfall
+  // cannot (seed 2's thrall company held 3 dimmed ones from week 27 and never researched the Torture Chamber, 4 thralls on no master)
+  const unbuilt = buildable(s).filter(b => !s.base.prestige.entries.some(e => e.kind === 'research' && e.building === b && e.disabled)).length, foodBase = foodBaseDue(s); // D-0440: the food base is not held back by "finish what it started"
   const spare = spareHands(s), idle = spare;
   // manpower (the walk's main wall): a new building with a Job needs a hand to run it
   const hurt = s.roster.mercs.some(m => m.injuries.length >= 2);
@@ -2071,7 +2073,7 @@ function rawCandidates(s: GameState): Candidate[] {
     for (const r of researchOpen(s)) {
       if (!r.ready || ignored(r.id)) continue;
       if (category(r.id) === 'Prestige' && prestigeOpenBlocked(s, r.cost, heldAway)) continue; // D-0794
-      const score = researchScore(s, r.id, wanted, foodBase.has(r.id) || rationMakers(s).has(r.id) ? 0 : unbuilt) + hands(r.id) + ladderPush(s, r.id) + (r.id === FORGE ? forgeWant() : 0);
+      const score = researchScore(s, r.id, wanted, foodBase.has(r.id) || rationMakers(s).has(r.id) || (NEED_OF[r.id] === 'Discipline' && s.roster.thralls.length) ? 0 : unbuilt) // E-0362: the thralls' Discipline is not held back either + hands(r.id) + ladderPush(s, r.id) + (r.id === FORGE ? forgeWant() : 0);
       out.push({ kind: 'research', building: r.id, label: `research ${r.id}`, score, prestige: r.cost, gold: 0, wp: 0, materials: [], short: lack({ prestige: r.cost, gold: 0, wp: 0, materials: [] }, category(r.id) === 'Prestige') });
     }
   }
