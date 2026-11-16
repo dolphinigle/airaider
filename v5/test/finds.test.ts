@@ -4,7 +4,7 @@
 // a gated prize's fallback),
 // the reveal moments (`find` events) in both UIs, the War Room without a Material target, and the old save's migration.
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeSmithy, openBeds, openForgeNode } from './unlock-helpers';
+import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
 import { P, choices, newGame, nextRung, step, topBar, unitStar } from '../src/engine';
 import { claimRungs, makeBuilding, openSlots, relicIn, rung, rungAt, rungFor, slotAsk } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
@@ -45,7 +45,7 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
     let materials = 0, captives = 0, all = 0, slots = 0, gold = 0;
     for (let seed = 1; seed <= 6; seed++) {
       const s = newGame({ seed });
-      s.base.buildings.Smithy = forgeSmithy(9);
+      s.base.buildings.Forge = forgeBuilding(9);
       s.base.buildings[YARD] = makeBuilding(YARD, 10);
       const r = boardTickets(s, 40);
       materials += r.tickets.filter(t => t.kind === 'material').length;
@@ -63,7 +63,7 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
     const s = plan(newGame({ seed: 2 }), 'building');
     s.screen.id = 'War Room';
     s.base.buildings['War Room']!.tier = 2;
-    s.base.buildings.Smithy = forgeSmithy(9);
+    s.base.buildings.Forge = forgeBuilding(9);
     const labels = choices(s).filter(c => c.cmd.t === 'target').map(c => (c.cmd as { kind: string }).kind);
     expect(labels).toContain('recruit');
     expect(labels).not.toContain('material');
@@ -94,7 +94,7 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     expect(rungFor(s, cap)).toMatchObject({ kind: 'recruit', star: rung(cap).star });
     expect(nextRung({ ...s, base: { ...s.base, prestige: { ...s.base.prestige, rungs: cap } } }).reward).toMatch(/recruit Unknown \(a captive one once the pens stand\)/);
     const t = clone(s);
-    t.base.buildings.Smithy = forgeSmithy(9);
+    t.base.buildings.Forge = forgeBuilding(9);
     t.base.buildings[YARD] = makeBuilding(YARD, 10);
     expect(rungFor(t, cap).kind).toBe('captive');
     for (let k = 0; k < 60; k++) expect(rungFor(t, k).kind).not.toBe('material');
@@ -153,7 +153,7 @@ describe('D-0426 item 4: each rare find gets a reveal moment', () => {
 
   it('identifying a material Unknown and meeting a high-star Stranger push a find; a plain 1★ recruit met below the bar does not', () => {
     let s = plan(newGame({ seed: 5 }), 'unknowns');
-    s.base.buildings.Smithy = forgeSmithy(9);
+    s.base.buildings.Forge = forgeBuilding(9);
     const m = newTicket(s, 'material', 2, 4, 'quest'), hi = newTicket(s, 'recruit', 3, 4, 'quest', [{ group: 'Skill', name: 'Lore', star: 5, strength: 'guaranteed' }]); // D-0464: its best skill star 5
     s.roster.tickets.push(m, hi);
     let r = step(s, { t: 'reveal', ticket: m.id });

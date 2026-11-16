@@ -129,7 +129,7 @@ export interface Ticket {
   level: number;
   leans: Lean[];           // D-0466: rolled first; the reveal keeps them (a floor for a starred lean that applies)
   text: string;            // the kind and star prefix and the flavor line (the AI's or the templates'); never a fact the leans lack (D-0467)
-  from: 'inn' | 'quest' | 'market' | 'start' | 'prestige' | 'smithy'; // smithy: D-0797's Material, with the Relic forge upgrade
+  from: 'inn' | 'quest' | 'market' | 'start' | 'prestige' | 'forge'; // forge: D-0797's Material, with the Forge's build (D-0802)
   week: number;
 }
 
@@ -167,7 +167,7 @@ export interface Relic {
   forged?: { week: number; by?: string }; // D-0630: the week it was forged and the smith (the report's rare-relic note); absent for a prize or an older save
 }
 
-/** The forge screen's picks so far (forge.md rules 2–4): what `fgo` would forge. `skill` null: unaimed (random, usually a Skill lean). */
+/** D-0802: the Material on the Forge and its order (forge.md rules 2–4): what the Forge makes as the week ends. `skill` null: unaimed (random, usually a Skill lean). */
 export interface ForgeDraft { material: string; type: RelicType; skill: string | null; stars: number }
 
 export interface RosterState {
@@ -179,8 +179,12 @@ export interface RosterState {
   met: Merc[];             // revealed Strangers waiting for hire / keep / pass (a captive one, captive: true, also sells)
   relics: Relic[];         // every relic owned, placed or not (Stock screen)
   materials: Material[];   // identified, unforged Materials (forge or sell, D-0427)
-  draft?: ForgeDraft | null; // the forge screen's picks (absent or null: none yet)
-  forged?: { relic: string; expected: number } | null; // D-0426 item 5: the relic the forge made last and the Craftsmanship shown before it (the forge screen's reveal and its place choices); cleared by the next draft
+  draft?: ForgeDraft | null; // D-0802: the Material on the Forge's Material place and its order, editable until End week (absent or null: the place is empty)
+  forged?: { relic: string; expected: number } | null; // D-0426 item 5: the relic the Forge made last and the Craftsmanship shown before it (the forge screen's reveal and its place choices); cleared when a Material is put on the Forge
+  forgeGift?: boolean;      // D-0797, D-0802: the Forge's first Material and notice came (once a game)
+  // D-0720, D-0802: the relic the foresee copy forged at the End week click (its id) with its name and line as they stand: its AI call
+  // is asked then, so the real week's relic takes the written text; a late answer writes text only
+  forgeAhead?: { relic: string; name: string; text: string } | null;
   fallen: { id: string; name: string; week: number; cause: 'injury' | 'dismissed' | 'hunger' | 'thirst' }[]; // D-0426: 'hunger', a merc who left over Food, D-0449: 'thirst', over Drink (not deaths)
 }
 
@@ -195,8 +199,8 @@ export type RosterCommand =
   | { t: 'pitLesson'; unit: string; skill: SkillName | null } // D-0428: a captive's Training Pit lesson (a skill it holds), or null to stop it
   | { t: 'enthrall'; unit: string }                 // D-0428: a captive → a thrall in a free cell, for the gold fee (one-way)
   | { t: 'pass'; unit: string }                     // let a met Stranger go
-  | ({ t: 'forgeDraft' } & ForgeDraft)              // D-0427: set the forge screen's picks (Type first, then the Skill quality and its stars)
-  | ({ t: 'forge' } & ForgeDraft)                   // D-0427: forge the Material into a relic with those picks (Smithy built, gold, no worker)
+  | ({ t: 'forgeDraft' } & ForgeDraft)              // D-0427, D-0802: put a Material on the Forge or change its order (Type first, then the Skill quality and its stars)
+  | { t: 'forgeClear' }                             // D-0802: take the Material off the Forge (it stays held)
   | { t: 'starUp'; unit: string; skill: SkillName }; // D-0308, D-0468, D-0474: raise one held skill of a merc or thrall ½★ for gold and goods (the Library first)
 
 export type RosterEvent =
@@ -216,7 +220,8 @@ export type RosterEvent =
   | { t: 'hire' | 'keep' | 'pass' | 'dismiss' | 'death' | 'leave' | 'enthrall'; unit: string; text: string } // D-0426: 'leave', a merc gone over Food
   | { t: 'injury'; unit: string; injury: string; healed?: boolean; fee?: number; short?: number; text: string } // D-0662: a heal's treatment fee; `short`: ready to heal, the fee unpaid (healed false)
   | { t: 'wage'; amount: number; gold: number; text: string }
-  | { t: 'forge'; material: string; relic: string; expected: number; craftsmanship: number; text: string }
+  // D-0802: the Forge made a relic as the week resolved (`work` the Forge's work that week, `need` the Material's, `gold` paid, `by` the Forger)
+  | { t: 'forge'; material: string; relic: string; expected: number; craftsmanship: number; work: number; need: number; gold: number; aimed: boolean; by: string; text: string }
   | { t: 'skillUp'; unit: string; skill: string; level: number; text: string }
   | { t: 'starUp'; unit: string; skill: SkillName; from: Star; to: Star; gold: number; text: string } // D-0474: a Skill Star-up bought (its gold, for the bench)
   | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'material' | 'ticket'; id: string; gold: number; text: string };

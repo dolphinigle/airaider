@@ -201,7 +201,7 @@ function Theme({ s, name, send }: { s: GameState; name: string; send: Send }) {
   );
 }
 
-/** The open choices the sheet draws itself (Back, 🌳 Upgrades, the Smithy's Forge, the Yard's Pens); the rest go to ⋯. */
+/** The open choices the sheet draws itself (Back, 🌳 Upgrades, the Forge's screen, the Yard's Pens); the rest go to ⋯. */
 const SHOWN = ['back', 'research', 'forge', 'pens'];
 const HANDLED = ['buy', 'toggle', 'buyTile', 'assign', 'unassign', 'placeRelic', 'unplaceRelic', 'disable', 'enable', 'target', 'targetGood', 'makeUntil', 'pitLesson', 'innSeek'];
 

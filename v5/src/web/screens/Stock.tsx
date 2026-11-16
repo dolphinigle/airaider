@@ -195,7 +195,7 @@ function RelicItem({ s, r, cs, send }: { s: GameState; r: Relic; cs: Choice[]; s
 
 function Relics({ s, cs, send }: { s: GameState; cs: Choice[]; send: Send }) {
   const rs = [...s.roster.relics].sort((a, b) => (a.slot ? 1 : 0) - (b.slot ? 1 : 0)); // the loose ones first
-  if (!rs.length) return <p className="st-empty">🏺 None yet: forge one at the Smithy</p>;
+  if (!rs.length) return <p className="st-empty">🏺 None yet: the Forge makes them from Materials</p>;
   return <div className="st-cards">{rs.map(r => <RelicItem key={r.id} s={s} r={r} cs={cs} send={send} />)}</div>;
 }
 

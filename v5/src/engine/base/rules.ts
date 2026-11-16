@@ -3,11 +3,11 @@
 // Design: base.md ("Work points and output", "Jobs and worker slots", "Relic slots"), prestige.md ("Spending, shortfall and Disable").
 
 import { P, workW } from '../params';
-import { COMMON_SKILLS, JOBS, type JobDef, type RelicType } from '../data';
+import { COMMON_SKILLS, JOBS, RELIC_TYPES, TYPE_SKILLS, type JobDef, type RelicType, type SkillName } from '../data';
 import type { BuildingState, GameState, Merc, Relic, RelicSlotRef, Want } from '../types';
 import { effLevel, equipEffect, hasTrait, maxHp, slotScore } from '../roster';
 import { allUnits } from '../util';
-import { BEDS_NODE, baseSlots, copyTier, goodValue, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
+import { BEDS_NODE, FORGE, baseSlots, copyTier, goodValue, isForgeUpgrade, isHousing, treeOf, RELIC_NODE, type Cost } from './tree';
 import { equipOpen } from './ladder';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
@@ -221,15 +221,38 @@ export function buildingModParts(s: GameState, b: BuildingState, act: Record<str
   const relic = relicIn(s, { kind: 'building', building: b.name });
   const rel = relic && relicSlotsOpen(s) ? Math.min(P.base.relicModCap, P.base.relicModPerPoint * slotScore(relic, slotWants(s, relic.slot!))) * slotEff(s, relic.slot!) : 0;
   const ne = nodeEffs(s, b); // D-0292: each upgrade's mod at its own efficiency
+  // D-0803: the Forge's named upgrades, bought for good (no goods drawn), each P.forge.upgradeMod at its node's efficiency
+  const ups = treeOf(b.name).filter(n => isForgeUpgrade(b.name, n) && act[n.id]);
   return [
     { label: 'Gold levels', value: P.base.goldBranch.pct * (b.goldLevels ?? 0), source: `${b.goldLevels ?? 0} gold level${b.goldLevels === 1 ? '' : 's'}` },
     { label: 'Tier steps', value: P.base.tierStepMod * (tierWeight(act, ne) - 1), source: `tier ${activeTier(act)}` },
+    ...(ups.length ? [{ label: 'Upgrades', value: ups.reduce((a, n) => a + P.forge.upgradeMod * (ne[n.id] ?? 1), 0), source: ups.map(n => n.label).join(', ') }] : []),
     { label: 'Switched-on goods', value: P.base.toggleMod * togglesRun, source: 'goods consumed for more output' },
     { label: 'Relic', value: rel, source: relic ? relic.name : 'no relic' },
   ];
 }
 /** The mods' sum, left to right (the order the parts list them). */
 export const sumMods = (parts: { value: number }[]): number => parts.reduce((a, p) => a + p.value, 0);
+
+/**
+ * D-0802, D-0803 (forge.md rule 2): the Type the Forge's order reads (null: no Material with an order on it). The Forge holds every
+ * craft: its Forger works at the skill that Type reads.
+ */
+export function forgeType(s: GameState): RelicType | null {
+  const d = s.roster.draft;
+  return d && RELIC_TYPES.includes(d.type) && s.roster.materials.some(g => g.id === d.material) ? d.type : null;
+}
+/** D-0802: the skill a worker works at in the Forge: the best (working level) of the order Type's skills it holds; with no order,
+ *  of every Type's; holding none, the Type's first, so it works at the unskilled floor (W at skill 1). */
+export function forgeSkill(s: GameState, m: Merc, type: RelicType | null = forgeType(s)): SkillName {
+  const ks = type ? TYPE_SKILLS[type] : [...new Set(RELIC_TYPES.flatMap(t => TYPE_SKILLS[t]))];
+  let best: SkillName = ks[0]!, lv = -1;
+  for (const k of ks) if (m.skills[k] && effLevel(m, k) > lv) { best = k; lv = effLevel(m, k); }
+  return best;
+}
+/** The Job as this worker works it: the Job itself, but at the Forge the Forger reads its forgeSkill (D-0802; same W formula). */
+export const workJob = (s: GameState, building: string, j: JobDef, m: Merc): JobDef =>
+  (building === FORGE && j.kind === 'worker' ? { ...j, skill: forgeSkill(s, m) } : j);
 
 /**
  * D-0302: W = 1 + 0.35 × (skill − 1), at the Job's skill as D-0325 reads it (effective level × the attribute's 5% a point (D-0346),

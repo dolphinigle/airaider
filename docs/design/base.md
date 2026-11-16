@@ -39,7 +39,7 @@ The Contracts Office unlocks the weekly [board](requests.md) of Supply, Merc loa
 | Gatherer | Mine | Miner (Mining, unlimited) | coal |
 | Workshop | Workshop | Carpenter (Crafting, unlimited) | woodenware |
 | Workshop | Tailor | Tailor (Tailoring, unlimited) | linen |
-| Workshop | Smithy | Smith (Smithing, unlimited) | no good until its metal upgrades; its tier-1 upgrade Relic forge opens the relic forge (D-0799) |
+| Workshop | Smithy | Smith (Smithing, unlimited) | no good until its metal upgrades |
 | Workshop | Alchemy Lab | Alchemist (Alchemy, unlimited) | oil |
 | Workshop | Kitchen | Cook (Cooking, unlimited) | gruel |
 | Workshop | Shrine | Priest (Spirit, unlimited) | spirit essence |
@@ -60,6 +60,7 @@ The Contracts Office unlocks the weekly [board](requests.md) of Supply, Merc loa
 | Quest | Training Ground | Trainer slots (Leadership, up to 3), each with attached Student places (1, upgrade "Student place 2" makes 2) (D-0405, D-0414; built) | XP for students |
 | Quest | Training Pit | Trainer (Intimidation, 1) + Trainee (thralls only, 2) | XP for trainees; skill lessons for captives (D-0428) |
 | Quest | Market | Trader (Negotiation, 1; the place opens at tier 2, D-0780) | the full stall and its premium tickets (a small stock sells without one, D-0329) |
+| Quest and other | Forge | Forger (the skill the ordered Type reads, 1, never more; D-0802, D-0803) | one Material place; a relic as the week ends; no toggles, one named upgrade a tier ([forge.md](forge.md)) |
 
 Sources: D-0300 (Jobs, slots, groups), D-0303 (card), D-0305 (Patient Job, Market goods), D-0307 (Library).
 
@@ -108,7 +109,7 @@ Every building is a card with three fields: its **Job**, its **toggles**, its **
 
 - **Three kinds of things, plus the roster:** goods (bulk counts, no quality, flowing weekly), currency (quest-only, spent by click), items (Materials and relics) (D-0301, D-0427).
 - **71 goods,** each with a tier in `GOOD_TIER`: 6 at T1, 23 at T2, 24 at T3, 18 at T4. A good's tier is the lowest tier at which a need, dread or toggle uses it, directly or through what it makes. Tiers are a balance frame: the player never sees a tier gate on a good. No recipe takes a later-tier input (D-0300, D-0301).
-- **Workshops make goods only;** Materials come from drops and become relics at the forge, which opens with the Smithy's tier-1 upgrade Relic forge (with one Material, D-0797, D-0799; [forge.md](forge.md), D-0301, D-0427). The Smithy's research card and building card name it: "Relic Forge upgrade: Materials become relics" (D-0798).
+- **Workshops make goods only;** Materials come from drops and become relics at the Forge, a building of its own with no tie to the Smithy (its research a root in the Prestige tab, its build bringing one Material, D-0797, D-0802, D-0803; [forge.md](forge.md), D-0301, D-0427).
 - **A good can have several recipes** (a meal is any three of vegetables, meat, fish and fruit), and several buildings can make it (meat from the Pasture and the Hunter's Lodge) (D-0300).
 - **Goods never sell for gold.** The Market sells them at a markup; quests drop them (D-0301, D-0305).
 - **No storage cap and no spoilage** (D-0301).
