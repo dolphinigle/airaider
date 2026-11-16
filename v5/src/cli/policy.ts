@@ -115,6 +115,7 @@ export const HABITS = {
   pensWant: 55,           // the Captives' Yard (the pens) is researched at this score once Captive Quarters stands (its cells take the upgraded thralls)
   pitWant: 40,            // ... the Training Pit once the pens stand and a unit holds the Trainer's skill (lessons)
   pitSlot: 45,            // ... the Pit's Trainer slot ranks here while the pens hold captives (else 20, like the Training Ground)
+  masterSlot: 90,         // D-0812 point 3 (D-0816): each Thrall master place the thralls need (one a thrallsPerMaster thralls) ranks here: at 70 (the need servers' rank) the only Intimidation hands stayed on a Prestige or food slot and 10 thralls sat at Discipline 0 (seed 1, weeks 90-120)
   keepCaptiveStar: 0,     // a captive below this star sells, unless an open Captive buyer wants it (fills now or could train toward it). B3 (D-0448, E-0116): 2 -> 0, free pens hold every captive until a better one needs the room (captiveReplace): weeks ending with captives in the pens 0-48 -> 26-108 of ~100, Pit XP 519 -> 5247, Captive buyers filled 49 -> 109
   captiveReplace: 1,      // a met captive replaces the weakest captive no buyer wants when the pens are full and it scores this much higher
   upgradeReserve: 2,      // upgrades a captive to a thrall only with a free cell and gold past the fee of this many gold reserves
@@ -873,7 +874,8 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   // D-0426: the Mess Hall's Server outranks every slot (a merc short of Food leaves; a dimmed Prestige recovers)
   if (need === 'Food' && !copy && x.servable.has(need)) return HABITS.foodSlot;
   // D-0812 point 3: one Thrall master (a merc) handles thrallsPerMaster thralls: as many copies as the thralls need rank as the first
-  if (need === 'Discipline' && x.servable.has(need) && copy < Math.ceil(s.roster.thralls.length / P.captives.thrallsPerMaster)) return needPrio(need, s.roster.thralls.length);
+  // (served or not: Discipline's tier 1 has no item, the masters' work is its service)
+  if (need === 'Discipline' && copy < Math.ceil(s.roster.thralls.length / P.captives.thrallsPerMaster)) return HABITS.masterSlot;
   if (need) return !x.servable.has(need) ? (copy ? 0 : 15) : copy ? 30 : needPrio(need, s.roster.thralls.length);
   if (cat === 'Prestige') {
     if (copy) return x.prestigeWall ? 80 : 55; // D-0665: a second worker adds as much Prestige as the first (was 40 when the places divided it)
@@ -1186,7 +1188,10 @@ function pensAct(s: GameState): Act | null {
   const at: Target = { screen: 'pens' }, pens = s.roster.pens, wanted = buyerWants(s);
   const weak = pens.find(c => unitStar(c) < HABITS.keepCaptiveStar && !wanted.has(c.id));
   if (weak) { const a = sellCaptive(s, weak); if (a) return a; }
-  if (s.gold - P.captives.upgradeFee >= HABITS.upgradeReserve * goldReserve(s)) {
+  // D-0812 point 3: a thrall only while the mercs who could master it (Intimidation, not on the squad) can handle one more
+  const masters = s.roster.mercs.filter(m => !s.quest.plan.squad.includes(m.id) && JOBS[TORTURE]?.[0] && canWork(m, JOBS[TORTURE][0])).length;
+  const handled = !s.base.buildings[TORTURE] || s.roster.thralls.length + 1 <= masters * P.captives.thrallsPerMaster;
+  if (handled && s.gold - P.captives.upgradeFee >= HABITS.upgradeReserve * goldReserve(s)) {
     const best = pens.filter(c => !wanted.has(c.id)).sort((a, b) => thrallScore(b) - thrallScore(a) || captiveScore(b) - captiveScore(a))[0];
     const a = best && listed(s, at, { t: 'enthrall', unit: best.id });
     if (a) return a;
