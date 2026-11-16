@@ -695,4 +695,16 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0816](D-0816-one-thrall-master-per-four-thralls-a-thrall-counts-0-75-a-shortfall-cuts-discipline-in-proportion.md) | One Thrall master per four thralls, a thrall counts 0.75; a shortfall cuts Discipline in proportion | accepted | designer | 2026-11-16 |
 | [D-0817](D-0817-human-mercs-carry-one-of-the-four-peoples-again-northern-western-eastern-southern.md) | "Human mercs carry one of the four peoples again: northern, western, eastern, southern" | accepted | designer | 2026-11-16 |
 | [D-0818](D-0818-the-four-human-peoples-are-races-in-their-own-right-a-proper-trait.md) | The four human peoples are races in their own right, a proper trait | accepted | designer | 2026-11-16 |
+| [D-0819](D-0819-the-looks-of-the-four-human-races.md) | The looks of the four human races | superseded → D-0820 | designer | 2026-11-16 |
+| [D-0820](D-0820-the-four-human-races-cover-every-human-look-their-looks-widened.md) | The four human races cover every human look; their looks widened | accepted | designer | 2026-11-16 |
+| [D-0821](D-0821-a-human-race-has-a-game-name-and-a-mask-the-ai-is-offered.md) | A human race has a game name and a mask the AI is offered | accepted | designer | 2026-11-16 |
+| [D-0822](D-0822-the-southern-human-s-mask-is-arabian-or-polynesian-the-northern-look-s-detail.md) | "The Southern human's mask is \"Arabian or Polynesian\"; the northern look's detail" | superseded → D-0823 | designer | 2026-11-16 |
+| [D-0823](D-0823-the-southern-human-s-mask-is-persian-or-polynesian.md) | "The Southern human's mask is \"Persian or Polynesian\"" | superseded → D-0824 | designer | 2026-11-16 |
+| [D-0824](D-0824-the-human-races-masks-nordic-or-slavic-european-or-latin-east-asian-persian-or-polynesian.md) | "The human races' masks: Nordic or Slavic, European or Latin, East Asian, Persian or Polynesian" | accepted | designer | 2026-11-16 |
+| [D-0825](D-0825-a-human-race-s-mask-says-human.md) | A human race's mask says "human" | accepted | designer | 2026-11-16 |
+| [D-0826](D-0826-every-race-is-equally-common-no-added-races-no-dealt-culture.md) | Every race is equally common (humans 4 in 9); no Demonkin or Celestial; no dealt culture; attribute shifts are Claude's call | accepted | designer | 2026-11-16 |
+| [D-0827](D-0827-the-four-human-races-have-no-attribute-shift.md) | The four human races have no attribute shift | accepted | claude | 2026-11-16 |
+| [D-0828](D-0828-the-nightmare-quest-is-replaced-after-any-attempt.md) | The nightmare quest is replaced after any attempt, won or lost | accepted | designer | 2026-11-16 |
+| [D-0829](D-0829-guild-vaults-are-a-late-game-thing-decay-is-only-slight-time-pressure.md) | Guild Vaults are a late-game thing; decay is only slight time pressure | accepted | designer | 2026-11-16 |
+| [D-0830](D-0830-the-split-basket-stays-with-the-benched-tier-budgets.md) | The split basket stays, with the benched tier budgets; no own-budget rule | accepted | claude | 2026-11-16 |
 <!-- index:end -->
