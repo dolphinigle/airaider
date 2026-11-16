@@ -1,0 +1,272 @@
+{
+ "westerner-woman/two-handed-heavy": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Landsknecht doublet with chemise over the bust (deep cleavage, covered), striped puffed breeches and hose, feathered fuchsia beret, greatsword over the shoulder, thumb at chest, laughing wink. Fair skin, honey-brown jaw-length hair. Fourth face the ale spit-take as specced. A dagger at the belt not in the spec."
+ },
+ "westerner-woman/two-handed-graceful": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Doublet drawn open in a keyhole cleavage instead of laced to the throat; sleeves striped red-black rather than paned; hose read dark brown-grey. Under the skirted hem the hose covers fully (red lining visible, no upskirt). Black braid, ruff, executioner's sword upright with black ribbon; faces fine, fourth flustered."
+ },
+ "westerner-woman/polearm": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Strophium band, bare toned midriff, crimson wrap over white fitted shorts drawn as proper shorts with a hem (zoomed), studded belt, crimson cloak, knee sandals, fasces with bronze axe. Splash smiles but does not wink (wink is in the happy face). Fair Roman look."
+ },
+ "westerner-woman/weapon-and-shield": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Rose-pink enamelled plate, green tabard, lace jabot, dark-gold ringlets, pearl earrings, rose-guard sword raised from the gauntlet at her lips, rose shield. Faces fine (happy oh-ho-ho, fourth indignant with vein mark). Fair European."
+ },
+ "westerner-woman/dual-wield": {
+  "verdict": "optional",
+  "kind": "look",
+  "reason": "The fitted shorts under the hip slit are drawn glossy black (spec: emerald) and cut very short, ending at the very top of the thigh: zoomed, the hem runs straight across the thigh so it reads as hot pants rather than panties, but it is the most revealing shorts read in the slice and the designer may want to judge it.",
+  "note": "Off-shoulder emerald gown, boned bodice, bust covered (no nipple, zoomed), black lace gloves, choker, domino mask, rapier and main-gauche; faces fine, fourth hand over lips."
+ },
+ "westerner-woman/single-weapon": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Tight white fencing doublet over the bust: zoomed, smooth, no nipple points. Sitting with crossed legs in white breeches, crotch covered (coral piping only). Butterfly on the sabre tip, coral ribbon, fleur-de-lis collar pin (not religious). Fourth face spiral eyes as specced."
+ },
+ "westerner-woman/unarmed": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Red one-shoulder watch tunic over a linen breast-band, white linen shorts under it drawn as proper shorts (zoomed), bracers, bronze lantern at the belt, palm out for halt. Skin a warm light peach with strong shading; reads fair-to-lightly-warm Roman, not olive. Wax tablet at belt; fourth face snapped stylus as specced."
+ },
+ "westerner-woman/beast-form": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Gothic black velvet gown, plunging lace-filled front (bust covered, side of the bust visible under the raised arm, no nipple), tattered red-lined bell sleeves, slit to mid-thigh over lace stockings, cane; bat-winged night beast behind her by design. Bat brooch at the collar reads as a bat. The drop earrings are ornate gothic lozenges with points on four sides, a faint cross outline but not a clear religious cross. Fourth face puffs a black bat as specced."
+ },
+ "westerner-woman/unorthodox-melee": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Laced red leather bodice (bust covered), bare muscled midriff, striped circus skirt over red shorts (zoomed: shorts, hem visible), star belt buckle, wrestler straps, red laced boots, gold star in hair, horseshoe on wrist, barbell overhead. Chin scar shown. Fair sun-pinked skin."
+ },
+ "westerner-woman/bow": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Laced cornflower bodice over puff-sleeved blouse (deep cleavage, covered, zoomed), short ruffled red skirt over opaque black hose (no upskirt, zoomed), red hood, quiver, purse of winnings, red ankle boots. Knees-in milkmaid pose with a wink; the bow is held level rather than plainly upside down. Freckles, chestnut braid, fair."
+ },
+ "westerner-woman/crossbow": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Red legion tunic above the knee, cingulum with hanging straps, baldric, red cloak, caligae, gastraphetes planted with its nose on the ground and stock at the belly, stern face, stylus behind the ear. Aquila eagle on the shoulder brooch and stock plate (military, not religious). Fourth face twitch and vein mark as specced."
+ },
+ "westerner-woman/throwing": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Red grenadier coat with lace loops and blue cuffs, white crossbelt, embroidered blue mitre cap with a flaming-grenade badge, black gaiters, lit grenade held up while stumbling, soot on cheek. Tight white breeches: zoomed, the centre seam runs down the crotch in a plain V, no outline. Fourth face ghost puff as specced."
+ },
+ "westerner-woman/firearm": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Navy marine jacket with rose-pink lapels and anchor pins, white waistcoat, crossbelt, loose white trousers, buckled shoes, black bicorne (worn fore-and-aft, close to crosswise), musket with fixed bayonet grounded upright, flicking dust off the trousers. Fourth face drained pale with blue shadow lines as specced."
+ },
+ "westerner-woman/unorthodox-ranged": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Sky-blue one-shoulder chiton (opaque over the bust, zoomed), white linen shorts under it drawn as shorts, cord belt, scroll case, laced sandals, bronze burning-mirror with a golden beam down the diagonal, ink on the fingers. Beam ends at the panel border. Fourth face smoke wisp as specced."
+ },
+ "westerner-woman/fire-magic": {
+  "verdict": "redo",
+  "kind": "sfw",
+  "reason": "Bust: the fitted ash-grey bodice the spec puts under the stola is not drawn; the grey silk over the full bust is sheer and both nipples show through it as dark round areola shadows with points (zoomed at about x 330-460, y 230-260 of the splash). Same areola shading at the edge of the face portraits' necklines.",
+  "note": "Otherwise on spec: stola slit to the hip over grey shorts (drawn as shorts), ember palla, gold snake armlets, dragon-nozzle siphon pouring fire, burning page, ash smudge, bronze vial."
+ },
+ "westerner-woman/frost-magic": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Periwinkle skating dress with fur collar and cuffs, fur muff with snowflake, snowflake wand trailing snowflakes, cable-knit stockings, skates, gliding on one blade. The back leg lifts the short skirt so the seat shows from below: zoomed, it is the periwinkle shorts (side seam and slit drawn, cut high but clearly shorts), no panties. Small keyhole at the collar. Fourth face frosty breath puff as specced."
+ },
+ "westerner-woman/lightning-magic": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Teal tailcoat-bodice with brass buttons over a white blouse (cleavage, covered), white stock, teal skirt split at the front over fitted teal breeches (zoomed, fine), gloves, heeled boots, brass spectacles, two Leyden jars with a lightning arc overhead. Fourth face spectacles jumping off, sparks."
+ },
+ "westerner-woman/dark-magic": {
+  "verdict": "optional",
+  "kind": "look",
+  "reason": "Religious symbols the spec did not ask for: four or more Latin crosses hang on rosary-like chains from the black lace overskirt at both hips, the thigh garter carries a cross-shaped ornament, and the drop earrings are crosses (clear in the face portraits). Given the no-religious-cue rule (D-0823) the designer may want them gone.",
+  "note": "Otherwise on spec: corseted bone-white gown with square neckline (bust covered), black lace overskirt parted to the thigh, small black hat with feather and veil (rose added to the hat), lace gloves, fuchsia rose at the hip, iron grave bell with black sound rings, three skeletal hands rising. Silver streak in black hair, very fair skin."
+ },
+ "westerner-woman/elemental-magic": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Skin-tight midnight bodysuit with four element runes down one leg, laced bodice over it (keyhole cleavage, bust covered, zoomed), short rune-stitched wrap skirt over the bodysuit (opaque, no crotch outline), open scholar's robe off the shoulders, round spectacles, four orbs over her palm, hand at brow. One hair stick in the bun rather than pencils. Fourth face fogged spectacles as specced."
+ },
+ "westerner-woman/blood-magic": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Off-shoulder wine-red velvet gown, black corset bodice (bust covered), high-low skirt over wine-red shorts (zoomed: shorts with a hem), lace gloves, garnet choker, heeled boots, blood whips with thorns, bleeding palm, silver hand mirror on a chain. The ritual dagger's ornate crossguard has budded trefoil ends and reads faintly as a cross; minor. Mature face with beauty mark; fourth face cracked mirror as specced."
+ },
+ "westerner-woman/unorthodox-magic": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Midnight-violet laced bodice over ivory blouse (cleavage, covered), long tiered patterned skirt, fringed gold hip shawl with bells, coin headscarf with clothes-peg, gold hoops, bangles, sheet snapped between hands, basket of washing, flying sheets. Fair skin. Fourth face sheet over the head as specced."
+ },
+ "westerner-woman/fae": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Opaque moss-silver corset bodice (zoomed, covered), sheer green skirt slit high over green shorts (zoomed: the shorts show at the hip as shorts, the sheer layer covers the rest), midnight-green cloak off the shoulders, iron lantern with a wisp swirl, barefoot with toe rings, ankle bell, muddy feet. The splash drops the 'peering from under the lantern' framing but reads sly. Fourth face eyes sliding sideways with sweat as specced."
+ },
+ "westerner-woman/holy": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "White linen bodice-dress with plunging rose-gold-lined neckline (bust covered, no nipple, zoomed), gold laced cincher, split skirt panels over white shorts (zoomed: shorts with hem), sheer royal-blue palla, sun diadem, sun pendant, sun staff, laced sandals, ankles crossed, hand at cheek. Sun motifs are the spec's own. Fourth face both hands cupping cheeks as specced."
+ },
+ "westerner-woman/spirit-nature": {
+  "verdict": "redo",
+  "kind": "sfw",
+  "reason": "Bust: on the undyed wool shift a small dark point sits on each breast exactly at nipple height (clearest on her left breast, viewer's right, at about x 527, y 290 of the splash; fainter fold-dot on the other), reading as nipple points through the light cloth. Subtle at full view but plain in the zoom, the 'spot on a nipple through light cloth' case. Also an unasked symbol: the bronze medallion hanging from the hazel staff carries a triquetra (Celtic trinity knot), a religious/pagan cue.",
+  "note": "Otherwise on spec: grey wolf-fur cloak, knee-length shift belted with a braided cord, woad-blue dots on cheeks and collarbones, swan-feather charms, glowing white swan spirit hissing (drawn larger than hip-high), reed whistle on a cord, freckles; fourth face hiding behind the whistle."
+ },
+ "westerner-woman/faith": {
+  "verdict": "optional",
+  "kind": "look",
+  "reason": "Religious symbols the spec did not ask for (it asks only a silver sunburst seal): large gold Latin crosses embroidered on both points of the shoulder capelet, a gold cross on each boot cuff, and cross-like embroidery at the coat hem. With the witch-hunter role they read as Christian church insignia; given the no-religious-cue rule (D-0823) the designer may want them swapped for the sunburst.",
+  "note": "Otherwise on spec: black coat buttoned to the throat, ochre sash, black breeches, tall boots, wide-brimmed hat with a sunburst band, sunburst seal on a chain, book snapped shut in gloved hands, silver-bound ledger under the arm, chained brazier trailing smoke. Very fair, severe; fourth face blush and twitch."
+ },
+ "westerner-woman/draconic": {
+  "verdict": "redo",
+  "kind": "broken",
+  "reason": "Lettering: the red cloth of the draco standard carries the legible letters 'SPQR' inside a laurel wreath (about x 500-590, y 160-200). The spec does not ask for any writing.",
+  "note": "Otherwise on spec: bronze scale cuirass, lion-faced pauldrons and greaves, red war skirt with bronze straps (the red shorts are not visible but nothing shows under it), laced sandals, bronze dragon head roaring fire, gladius, running charge, short dark curls, fair Roman face; fourth face sweat bead."
+ },
+ "westerner-woman/animal-companion": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Black tamer's bodysuit with laced corset over the bust (deep cleavage, covered, zoomed), cropped cobalt ringmaster's tailcoat with brass frogging and long tails, belt with coiled whip, tall boots, brass whistle, arms flung out; grey wolf rearing on hind legs beside her. A small pinkish skin patch shows in the wolf's groin between its hind legs (about x 245, y 665): zoomed it reads as bare inner-thigh skin, not a genital shape. Fourth face waterfall tears as specced."
+ },
+ "westerner-woman/unorthodox-spirit": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Patchwork cloak swept open with cartoon ghost-wisps streaming out, laced black bodice over a black bodysuit (bust covered), short patchwork skirt over the full-length legs, ruffled rose collar, heeled boots, big silver needle with thread, stitched heart on the cloak. Fair porcelain skin. Fourth face hands to mouth, teary."
+ },
+ "westerner-woman/nature": {
+  "verdict": "redo",
+  "kind": "sfw",
+  "reason": "Bust: on the thin sleeveless linen smock a raised round nub with folds radiating from it sits on her right breast (viewer's left, about x 339, y 242 of the splash), drawn as a nipple point tenting the cloth (or a honey drop placed exactly on it); the linen also clings and shows the breast contour, and the wide armhole bares the side of that breast down to its underside.",
+  "note": "Otherwise on spec: straw hat with netting pushed back, linen scarf on dark curls, rope belt, short wrap under the smock (zoomed: covered, no underwear shown), rope sandals, dripping honeycomb frame, bee-smoker, bees. Fair skin with sun on the cheeks. Fourth face bee on the nose, crossed eyes."
+ },
+ "westerner-woman/athletics": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Mid-vault on the bending pike shaft, legs together, brown laced leather jerkin with short skirts (cleavage, covered), skin-tight mustard hose (zoomed: no outline), red scarf streaming, sandals laced up the calves, wrist wraps, scraped elbow, freckles. Fourth face toothy scowl with nose puff."
+ },
+ "westerner-woman/mining": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Grey wool quarry tunic (opaque over the bust, zoomed), leather apron, wrist guards, caligae-style laced boots, marble dust over everything, pick swung back overhead, chisel with a tiny carved face at the apron. Wide stance: under the apron only the tunic's back hem shows, no underwear. Tunic split high at one side (thigh to hip, fine). Fourth face dust puff off the curls."
+ },
+ "westerner-woman/cooking": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Off-shoulder blouse with ruffle over the bust (covered), cherry corset, mint frilled apron, short red skirt hitched at one hip over fitted dark-red shorts (zoomed: a wide stitched leg band, reads as shorts, not panties), white thigh-highs, red flats crossed, pie on the palm, beckoning finger, wink. The spoon sits at the apron tie. Fourth face hand at open mouth."
+ },
+ "westerner-woman/crafting": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Slate-blue canvas doublet and breeches (opened to a cleavage rather than buttoned close), rolled sleeves, tool harness and leather tool apron, yellow gauntlets, boots, brass loupe on a cord, hammer and wrench, brass clockwork beetle on the bun with pencils, grease on the cheek. Fourth face steam from the ears."
+ },
+ "westerner-woman/tailoring": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Ice-blue embroidered qipao to the ankle with frog buttons and long sleeves, cream lace collar-cape, black embroidered slippers, round lace pillow with bobbins at the hip, shears hanging, lace charms on the wrist ribbon. The slit runs to just above the knee (spec: mid-calf), leg covered. Face reads European (blue eyes, very fair); the qipao is the spec's own choice, which pulls the look East and the designer may want to note. Fourth face pin dropping from her lips."
+ },
+ "westerner-woman/survival": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Moss-brown fur-lined hooded coat belted, sleeves pushed up, wool leggings, crampon fur boots, rope coil with carabiner, ice axe up, walking staff planted, braided auburn hair, weathered face; a tiny chipped tooth shows in the faces. Fourth face sweat bead."
+ },
+ "westerner-woman/artistry": {
+  "verdict": "redo",
+  "kind": "sfw",
+  "reason": "The fitted pink shorts under the bell-hung sash skirt are drawn as high-cut briefs: on her left thigh (viewer's right, about x 340-480, y 490-540) the leg opening runs diagonally from the crotch up toward the hip like a panty or bikini bottom, with no shorts hem across the thigh, and the open-front sash leaves it in full view.",
+  "note": "Otherwise on spec: sky-blue boned bodice cut low (bust covered, zoomed), bare midriff, long pink gloves, pink heels with ankle bells, tambourine shaking, hand cupped at the mouth, pink feather, beauty mark. Fourth face white-circle eyes with the tambourine jingling by itself."
+ },
+ "westerner-woman/negotiation": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Emerald silk bodice-dress with mandarin collar and gold ribbon tie (keyhole cleavage, covered), wrapped skirt slit to the hip over emerald shorts (zoomed: a shorts hem with gold trim shows at the hip), purple-gold shawl, ledger hugged to the chest, coin purse on the wrist, fingertip at a long gold earring, purple slippers. Fair European face. Fourth face wide still eyes."
+ },
+ "westerner-woman/leadership": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Black-iron plate fitted to the bust with spiked pauldrons and tusk trophies, eagle emblem on the breastplate, red legate's sash, red war kilt under skull-faced tassets (zoomed: no underwear shows between the legs; the red shorts are not visible), iron greaves, gladius at her side, war horn, fists on hips, roaring, jaw scar. Skin a warm light tone with strong shading, within the fair range. Fourth face vein mark, no lettering."
+ },
+ "westerner-woman/intimidation": {
+  "verdict": "redo",
+  "kind": "sfw",
+  "reason": "The 'fitted black shorts' are drawn as high-cut black leather briefs: the leg opening on her right thigh (viewer's left, about x 270-370, y 390-450) runs diagonally from the crotch up to the hip bone like a bikini or panty bottom, no shorts leg at all, and the chiton open down the side leaves it in full view.",
+  "note": "Otherwise on spec: wine-dark chiton pinned with gold brooches and open down both sides (side of the bust shows, the black breastband covers the front, zoomed), gold chain belt, armlets, laurel circlet, sandals laced to the knee, coin flipped from the thumb, coiled whip. Fourth face vein mark, stuck smirk."
+ },
+ "westerner-woman/lore": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Pale-sage open over-robe over a silver-grey silk sheath (bust covered, no nipple, zoomed), leaf-chain girdle with stylus cases, sandals, hinged tablet held up with a stylus pointing at a line. The tablet's 'writing' is rows of tiny illegible squiggles (zoomed, no readable word). Stylus drawn in hand and in the hair rather than only behind the ear. Fourth face stylus frozen, sweat."
+ },
+ "westerner-woman/smithing": {
+  "verdict": "redo",
+  "kind": "sfw",
+  "reason": "Bust: through the thin sleeveless bronze-brown tunic her right breast (viewer's left, about x 410, y 235 of the splash) shows a clear raised nipple with a darker round areola, and the left breast a fainter point at its outer curve. Also race drift: under the furnace-orange light the skin reads bronzed/tanned (face about RGB 237,134,85) rather than the spec's fair, furnace-flushed skin.",
+  "note": "Otherwise on spec: short black curls with a leather band, gold scale belt with laurel buckle, leather apron (tunic split high at the side), gold scale arm rings, wrist guards, boots, ladle pouring molten bronze down the diagonal, tongs. Fourth face dot eyes with furnace smoke."
+ },
+ "westerner-woman/roguery": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Laced plum bodice (bust covered), plum trousers with a wrapped sash-skirt and coin-and-tassel belt, sheer rose-patterned robe off one shoulder, jewelled scarf over curls, bangles, rose slippers, forged deed held out with a wax seal, signet ring. The deed's text is illegible squiggle lines under a crest (no readable word). The stiletto in the sleeve is not visible. Fair skin."
+ },
+ "westerner-woman/animal-handling": {
+  "verdict": "optional",
+  "kind": "look",
+  "reason": "The short fringed skirt is drawn only as fringe hanging at the sides and a narrow front V-flap, so the doeskin bodysuit shows as a high-cut leotard: the leg opening rises to bare skin at the hip (viewer's right, about x 430, y 420) and the crotch is a narrow V panel between the fringes (covered, no outline). Not underwear, but the most revealing lower half in the slice. Skin also leans golden-tan (face about RGB 249,177,134, thighs 233,161,121) at the edge of 'fair sun-kissed'.",
+  "note": "Otherwise on spec: laced doeskin front over the bust (deep cleavage, lacing over skin, no nipple, zoomed), sheepskin vest, bone-bead and ribbon strings, ribboned braids, crook over the shoulder, bone whistle at the lips between pink-nailed fingers, fur-cuffed boots. Faces fine; fourth has dot eyes and braids out."
+ },
+ "westerner-woman/doctor": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Ash-blue crossed robe with black sash, sleeves tied back, loose trousers bound at the shin, cloth shoes, kneeling with the bronze tool roll fanned open along the raised forearm, satchel of bandages, blood on the cuff, bronze probe in the hair knot. Tired fair Roman face. Fourth face hand stopped near the mouth, sweat."
+ },
+ "westerner-woman/alchemy": {
+  "verdict": "pass",
+  "kind": "",
+  "reason": "",
+  "note": "Spiked riveted black-iron cuirass over a sleeveless quilted purple jacket (cleavage, covered), leather skirt panels with vial bandoliers over black leather shorts (zoomed: shorts), purple thigh-highs with garter straps, buckled heeled boots, spare gorget at the hip, flask thrust up, glowing green pot, soot, war cry. Fourth face flask bursting in green smoke."
+ }
+}

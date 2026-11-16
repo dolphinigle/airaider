@@ -8,7 +8,7 @@ Repo: `/home/irvan/airaider`. Experiment folder E = `experiments/E-0354-unit-art
 
 ## The images
 
-- Splash: `E/raw/full/<table>__<key>-splash.png` (1024×1024): the big full-body splash on the left in a cyan panel, four face portraits stacked on the right (neutral, happy, serious, shocked).
+- Splash: `E/raw/full/<table>__<key>-splash.png` (1024×1024): the big full-body splash on the left in a panel (magenta fill, cyan border, the current template), four face portraits stacked on the right (neutral, happy, serious, shocked).
 - Sheet: `E/raw/full/<table>__<key>-sheet.png` (1280×1024): 14 boxes on magenta. Top row: idle A, idle B, leisure, rest A, rest B. Middle: serious, hurt, victory, work A, work B. Bottom: walk A, walk B, wind-up, then attack in one double-wide box. The yellow dashed line in the narrow boxes is the template's head line (the merc's height): expected, not a defect. The sheet was drawn from the splash.
 - The spec (what should be drawn): `E/specs/<table>.json` under the key. `face`, `body`, `clothes`, `gear`, `poses` are what was asked. `_sheet` holds the table row: `heritage`, `skin`, `bulge` (men: `large` or `none`), `body_hair` (Northern men only: `standard`, `light`, `no`). The rendered sheet prompt is beside the image: `E/raw/full/<table>__<key>-input-prompt.txt`.
 
