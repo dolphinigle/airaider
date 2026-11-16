@@ -3,10 +3,10 @@
 // M21; L19, L20 engine.test "new game", base.test B21; L21 base.test B8/P2; L25 base.test P26/B32, roster.test, engine.test
 // "every listed choice"; L26 the Stock screen (cli/screens/base.ts) and End week's SHORT line (playtest.test r5).
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeSmithy, hardGame, openBeds, openForgeNode } from './unlock-helpers';
+import { bedsInfirmary, forgeBuilding, hardGame, openBeds } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import { applyBaseCommand, makeBuilding } from '../src/engine/base';
-import { firstType, injure, maxHp, newMaterial, restockMarket, wage } from '../src/engine/roster';
+import { firstType, forgeNote, injure, maxHp, newMaterial, restockMarket, wage } from '../src/engine/roster';
 import type { Command, GameEvent, GameState } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
 
@@ -123,14 +123,15 @@ describe('loop.md checklist: the week', () => {
     expect(s.roster.fallen ?? []).toEqual([]);
   });
 
-  it('L16: below 0 gold no build, upgrade, forge or Market buy is listed or accepted; Prestige research and selling still are', () => {
+  it('L16: below 0 gold no build, upgrade or Market buy (and no relic made) is listed or accepted; Prestige research and selling still are', () => {
     const s0 = newGame({ seed: 5 }), ev: GameEvent[] = [];
     s0.screen = { name: 'base' };
     s0.gold = 1e6;
     for (const g of ['wood', 'planks', 'stone', 'iron', 'clay']) s0.stock[g] = 1e4;
     applyBaseCommand(s0, { t: 'build', building: 'Library' }, ev);
     s0.base.prestige.held = 1000;
-    s0.base.buildings.Smithy = forgeSmithy(9);
+    s0.base.buildings.Forge = forgeBuilding(9);
+    s0.base.buildings.Forge.jobs[0]!.workers = [s0.roster.mercs[1]!.id];
     s0.base.buildings.Farm = makeBuilding('Farm', 8); // D-0352: the Farm needs research, so the opening has no Farm and the rich-buyer case builds it
     s0.base.buildings.Market = makeBuilding('Market', 10);
     s0.base.buildings.Market.jobs[0]!.workers = [s0.roster.mercs[2]!.id];
@@ -143,16 +144,16 @@ describe('loop.md checklist: the week', () => {
     const screens = (s: GameState): GameState[] => [on(s, 'base'), on(s, 'research'), on(s, 'building', 'Farm'), on(s, 'forge'), on(s, 'market'), on(s, 'unknowns')];
     const tags = (s: GameState): Set<string> => new Set(screens(s).flatMap(x => choices(x).map(c => c.cmd.t)));
     const rich = tags(s0);
-    for (const t of ['build', 'buy', 'forge', 'buyWare', 'research', 'sell']) expect(rich.has(t), `${t} listed when rich`).toBe(true);
+    for (const t of ['build', 'buy', 'buyWare', 'research', 'sell']) expect(rich.has(t), `${t} listed when rich`).toBe(true);
     const debt = { ...s0, gold: -1 };
     const poor = tags(debt);
-    for (const t of ['build', 'buy', 'forge', 'buyWare']) expect(poor.has(t), `${t} listed in debt`).toBe(false);
+    for (const t of ['build', 'buy', 'buyWare']) expect(poor.has(t), `${t} listed in debt`).toBe(false);
     for (const t of ['research', 'sell']) expect(poor.has(t), `${t} listed in debt`).toBe(true);
     // and refused if sent anyway
     const sent = (sc: GameState, t: string): boolean => { const c = choices(screens(s0).find(x => x.screen.name === sc.screen.name && x.screen.id === sc.screen.id)!).find(x => x.cmd.t === t)!; return step(sc, c.cmd).events.some(e => e.t === 'error'); };
     expect(sent(on(debt, 'base'), 'build')).toBe(true);
     expect(sent(on(debt, 'building', 'Farm'), 'buy')).toBe(true);
-    expect(sent(on(debt, 'forge'), 'forge')).toBe(true);
+    expect(forgeNote(debt)).toMatch(/in debt: nothing will be made/); // D-0802: the forge is no click; a week in debt makes nothing
     expect(sent(on(debt, 'market'), 'buyWare')).toBe(true);
   });
 

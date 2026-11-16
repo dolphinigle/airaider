@@ -39,7 +39,7 @@
 - **Quest drops** (recruit, captive; `from: 'quest'`): made with the board a week earlier, so they exist in the real state at the click: rolled at departure (startRun), before the foresee copy, so the copy and the real run carry the same recruit. Not carried from the copy: they never were made on it. A standing nightmare's drops (D-0804) follow the same rule whenever it is finally sent: rolled at the departure of the week it goes (from the ticket's own stream, so the same recruit whichever week that is); a drop not reached on a failed try is pruned with the week and rolled again, alike, at the next try's departure.
 - **Prestige prize** (`from: 'prestige'`): made when the real week resolves (the run's last node), rolled then, before any reveal click; not carried from the copy (the copy's own is dropped with it).
 - **Market tickets** (the rare plain Unknown and the premiums, D-0795; D-0788 removed the plain 1★ recruit): rolled on the buy. Bought and opened at once: its calls land after the reveal, text only.
-- **The Relic forge's Material** (D-0797, D-0799): made in the plan phase when the Smithy's Relic forge upgrade is bought, its dice from its own stream (seeded by the game's seed), so the main stream draws nothing for it; it is a Material, so nothing is rolled ahead (below).
+- **The Forge's first Material** (D-0797, D-0802): made in the plan phase when the Forge is built (once a game), its dice from its own stream (seeded by the game's seed), so the main stream draws nothing for it; it is a Material, so nothing is rolled ahead (below).
 - **Materials** reveal no unit: their call stays at the identify (section 4).
 A ticket with no hidden recruit (an older save) is rolled at the reveal from the same stream, its call asked then, facts frozen from then.
 
@@ -68,4 +68,8 @@ A ticket with no hidden recruit (an older save) is rolled at the reveal from the
 ## Not in this build
 
 - The twists the AI chooses between are not equal in threat (Swarm x1.18 foe strength, Single target x0.95): a balance point for the enemy redesign.
-- Materials, forged relics and building themes keep their per-item calls at the moment the item is made.
+- Materials and building themes keep their per-item calls at the moment the item is made.
+
+## The Forge's relic (D-0802, built)
+
+The Forge makes its relic inside the week's resolution (loop.md step 3c), so it runs on the foresee copy at the End week click and on the real week alike, from its own random stream (seeded by the seed and the week), and both make the same relic with the same id: the prepared week's key is untouched. With a squad out, the copy's relic and its AI call (name and line) are asked at the click: the call joins the real request list and `roster.forgeAhead` holds the relic's id and text; an answer that lands before the real week resolves writes into it, and the real relic takes that text (no second call). An answer after the real relic exists writes its name and line only. With no squad out the real week resolves at the click itself, so the call is asked then.

@@ -45,7 +45,7 @@ describe('D-0804: the weekly board and the Hard quests upgrade', () => {
   it('the upgrades are War Room nodes at the tier-1 and the tier-3 upgrade price', () => {
     const hard = nodeDef('War Room', HARD_NODE)!, nm = nodeDef('War Room', NIGHTMARE_NODE)!;
     expect([hard.tier, nm.tier]).toEqual([1, 3]);
-    expect(nodeCost('War Room', hard, 0)).toEqual(nodeCost('Smithy', nodeDef('Smithy', 'special:Relic forge')!, 0)); // D-0801: the tier-1 upgrade price
+    expect(nodeCost('War Room', hard, 0)).toEqual(nodeCost('Infirmary', nodeDef('Infirmary', 'special:Patient beds')!, 0)); // D-0801: the tier-1 upgrade price
     expect(nodeCost('War Room', nm, 0)).toMatchObject({ prestige: P.prestige.otherNode[2], gold: P.base.cost.other![2]![1] });
   });
 });

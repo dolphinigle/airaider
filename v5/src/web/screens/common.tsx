@@ -2,7 +2,7 @@
 // nothing, ui-language.md section 3), the Library guide and the week's event banner.
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { ScreenProps } from './props';
-import { FORGE_NODE, KEY_EVENTS, RESOURCE_GLYPH, choices, eventBanner, forgeStep, step, workDoes, type EventBanner, type ForgeStep } from '../../engine/index';
+import { FORGE, KEY_EVENTS, RESOURCE_GLYPH, choices, eventBanner, forgeStep, step, workDoes, type EventBanner, type ForgeStep } from '../../engine/index';
 import { setView } from '../researchView';
 import { RewardPopup } from '../RewardPopup';
 import type { Choice, GameEvent, GameState, Merc, ScreenName } from '../../engine/types';
@@ -208,18 +208,18 @@ export function screenPath(s: GameState, screen: ScreenName): Choice[] | null {
 
 export type Notice = Extract<GameEvent, { t: 'notice' }>;
 
-/** D-0798 item 4: walk to a Material's next step (forgeStep's go): the forge or the Unknowns by the listed choices, or Research on
- *  the Smithy with its Relic Forge upgrade picked. False when no listed walk reaches it. */
+/** D-0798 item 4, D-0802: walk to a Material's next step (forgeStep's go): the Forge, the Unknowns or the Base by the listed choices,
+ *  or Research on the Forge's own node. False when no listed walk reaches it. */
 export function goStep(s: GameState, go: ForgeStep['go'], act: ScreenProps['act']): boolean {
   if (go === 'research') {
     const path = screenPath(s, 'research');
     if (!path) return false;
-    setView({ building: 'Smithy', map: false, pick: s.base.buildings.Smithy ? `Smithy/${FORGE_NODE}` : null });
+    setView({ building: FORGE, map: false, pick: null });
     for (const c of path) act(c.cmd);
     return true;
   }
   const path = screenPath(s, go);
-  if (!path?.length) return false;
+  if (!path || (!path.length && go !== 'base')) return false;
   for (const c of path) act(c.cmd);
   return true;
 }
@@ -244,13 +244,13 @@ export function NoticePopup({ s, n, act, onClose }: { s: GameState; n: Notice; a
   }
   return (
     <RewardPopup open onClose={onClose} onButton={go ? () => { onClose(); goStep(s, go, act); } : undefined} testid="notice-popup" sound="success" loud compact
-      title={n.title} art="⚒️" button={go === 'unknowns' ? 'Identify it ▸' : go === 'forge' ? 'To the forge ▸' : 'Got it'}>{body}</RewardPopup>
+      title={n.title} art="🔨" button={go === 'unknowns' ? 'Identify it ▸' : go === 'forge' ? 'To the Forge ▸' : 'Got it'}>{body}</RewardPopup>
   );
 }
 
 /**
- * D-0798 item 4: a Material's next step in words (forgeStep) and its button: Research on the Smithy's Relic Forge upgrade while the
- * forge is shut, the forge once a Material is held, the Unknowns while only a Material Unknown waits (on the Unknowns screen itself:
+ * D-0798 item 4, D-0802: a Material's next step in words (forgeStep) and its button: the Forge's research (Prestige tab) or its build
+ * (Base) while it does not stand, the Forge once a Material is held, the Unknowns while only a Material Unknown waits (on the Unknowns screen itself:
  * that Unknown's own identify choice).
  */
 export function ToForge({ s, cs, send, act, className }: { s: GameState; cs?: Choice[]; send?: ScreenProps['send']; act: ScreenProps['act']; className: string }) {
@@ -259,11 +259,11 @@ export function ToForge({ s, cs, send, act, className }: { s: GameState; cs?: Ch
   const here = st.go === 'unknowns' && s.screen.name === 'unknowns';
   const t = here ? s.roster.tickets.find(x => x.kind === 'material') : undefined;
   const rv = t && cs ? cs.find(c => c.cmd.t === 'reveal' && c.cmd.ticket === t.id) : undefined;
-  const reach = here ? !!(rv && send) : st.go === 'research' ? !!screenPath(s, 'research') : !!screenPath(s, st.go)?.length;
+  const reach = here ? !!(rv && send) : st.go === 'research' || st.go === 'base' ? !!screenPath(s, st.go) : !!screenPath(s, st.go)?.length;
   return (
     <p className={className} data-testid="to-forge" data-go={st.go}>
-      <span aria-hidden="true">⚒️</span>
-      <span>{here ? 'A Material Unknown waits: identify it, then forge it at the Smithy.' : st.text}</span>
+      <span aria-hidden="true">🔨</span>
+      <span>{here ? 'A Material Unknown waits: identify it, then put it on the Forge.' : st.text}</span>
       {reach && <button type="button" className="btn small go" data-testid="to-forge-go" onClick={() => { if (here) send!(rv!); else goStep(s, st.go, act); }}>{st.button}</button>}
     </p>
   );

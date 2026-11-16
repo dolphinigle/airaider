@@ -20,7 +20,7 @@ import type { Choice, Command, Difficulty, GameState, Merc, PrestigeEntry, Relic
 import type { NodeDef } from '../engine/base/tree';
 import {
   P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
-  power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, FORGE_NODE, HARD_NODE, NIGHTMARE_NODE,
+  power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE, FORGE, forgeNeed, forgeSkill, forgeWork, forgerOf,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
   rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
@@ -53,7 +53,9 @@ export const HABITS = {
   keepRelics: 2,          // unplaced relics kept for later slots; the rest sell
   keepMaterials: 2,       // unforged materials kept; the rest sell
   swapGain: 1,             // D-0426 item 5: a loose relic swaps a placed one out when it raises that slot's score this much
-  forgeWant: 30,          // D-0427, D-0799: the forge (Materials drop only once it is open): the Smithy's research and build, and its Relic forge upgrade, score this much more
+  forgeWant: 30,          // D-0427, D-0802: the forge (Materials drop only once it is open): the Forge's research and build score this much more
+  forgeSlot: 72,          // D-0802: the Forger's place while a Material with an order waits on the Forge (none otherwise)
+  forgeUpgrade: 60,       // D-0802 item 9: a Forge tier step or named upgrade while a held Material needs more work than the Forge puts out
   bedsWant: 85,           // D-0799: the Infirmary's Patient beds upgrade, an early buy (the beds heal injuries)
   hardWant: 88,           // D-0804: the War Room's Hard quests upgrade, an early buy (the hard quest is won about 93% and pays the most a week)
   nightmareWant: 80,      // D-0804: the War Room's Nightmare quests upgrade, bought once it is affordable (a fourth, richest card)
@@ -853,6 +855,7 @@ function slotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): 
 function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): number {
   const j = JOBS[b]![k]!, cat = category(b), wages = weeklyWages(s);
   const need = NEED_OF[b];
+  if (b === FORGE) return forgeReady(s) ? HABITS.forgeSlot : 0; // D-0802: a Forger only while a Material with an order waits
   // a server with nothing to serve is a wasted hand, except the Doctor, who also heals (D-0305)
   // D-0426: the Mess Hall's Server outranks every slot (a merc short of Food leaves; a dimmed Prestige recovers)
   if (need === 'Food' && !copy && x.servable.has(need)) return HABITS.foodSlot;
@@ -988,7 +991,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
       }
       if (!free.length) { if (sl.prio >= HABITS.wantedSlot && elig[i]!.length) waiting++; return; }
       // never read the Jobs as they stand: the wanted Jobs must not change as the player moves units toward them
-      const lvl = (u: Merc): number => (j.skill ? effLevel(u, j.skill as never) : 0); // D-0325: the level the Job works at
+      const lvl = (u: Merc): number => (sl.building === FORGE ? effLevel(u, forgeSkill(s, u)) : j.skill ? effLevel(u, j.skill as never) : 0); // D-0325: the level the Job works at; D-0802: the Forger at the ordered Type's skill
       // best skill first; thralls take shared Jobs first, freeing mercs
       free.sort((a, b) => lvl(b) - lvl(a) || (a.thrall ? -1 : 1) - (b.thrall ? -1 : 1));
       out.set(free[0]!.id, key);
@@ -1445,30 +1448,42 @@ function equipValue(s: GameState, r: Relic, unit: string): number {
   return (Object.entries(e.skills).reduce((a, [k, v]) => a + (m.skills[k as SkillName] ? v! : 0), 0) + Object.values(e.attrs).reduce((a, v) => a + v! / 5, 0)) / 10;
 }
 
+/** D-0802: a Material with an order waits on the Forge and the gold covers it (the Forger's place is wanted). */
+const forgeReady = (s: GameState): boolean => {
+  const d = normDraft(s, s.roster.draft), p = d && forgePreview(s, d);
+  return !!p && !HABITS.ignoreOptional && s.gold >= p.gold;
+};
+
 /**
- * D-0427: forge the best Material when spare gold covers it, unaimed (cheap and simple), into the Type among its Type leans
- * (D-0466: cheaper by strength) whose best roster skill is highest. Two steps on the forge screen: set the draft, then forge.
+ * D-0427, D-0802 item 9: put the best Material on the Forge when spare gold covers it, unaimed (cheap and simple), ordered as the Type
+ * among its Type leans (D-0466: cheaper by strength) the best Forger works best at; staffing is jobsAct's (the Forger's place is
+ * wanted while it waits, the unit who gives the most work for the Type). One listed step at a time on the Forge's screen: the
+ * Material (fm), its Type (fty), the Skill (fsk); a Forger with nothing to forge is taken off (un).
  */
 function forgeAct(s: GameState): Act | null {
-  if (!s.roster.materials.length || !forgeOpen(s) || HABITS.ignoreOptional) return null; // BT-011: the ignoring player never forges
-  const mat = [...s.roster.materials].sort((a, b) => b.star - a.star)[0]!;
+  if (!forgeOpen(s) || HABITS.ignoreOptional) return null; // BT-011: the ignoring player never forges
+  const at: Target = { screen: 'forge' }, d = normDraft(s, s.roster.draft), on = forgerOf(s);
+  const mat = [...s.roster.materials].sort((a, b) => b.star - a.star)[0];
+  if (!mat) return on && !d ? listed(s, at, { t: 'unassign', unit: on.id }) : null;
   // D-0427: slots take only the Types they ask, so forge into a Type an empty open slot takes: a Type lean one first (cheaper), else
-  // the asked Type with the best roster skill (a Type with no lean costs half a star); with no empty slot, the best Type lean
+  // the asked Type with the best Forger; with no empty slot, the best Type lean
   const asked = new Set(openSlots(s).filter(x => !relicIn(s, x) && !s.roster.relics.some(r => !r.slot && fitsSlot(s, r, x))).flatMap(x => slotAsk(s, x)));
-  const bySkill = (xs: RelicType[]): RelicType[] => [...xs].sort((a, b) => bestForger(s, b).level - bestForger(s, a).level);
+  const home = allUnits(s).filter(u => !awayIds(s).includes(u.id));
+  const bySkill = (xs: RelicType[]): RelicType[] => [...xs].sort((a, b) => bestForger(s, b, home).level - bestForger(s, a, home).level);
   const leaned = typeLeans(mat).map(l => l.name as RelicType);
   const type = bySkill(leaned.filter(t => asked.has(t)))[0] ?? bySkill([...asked])[0] ?? bySkill(leaned)[0] ?? firstType(mat);
   // a free aim: an empty slot of that Type wants a Skill the Material leans toward, so naming it at 1 star costs no Craftsmanship
   const skill = openSlots(s).filter(x => !relicIn(s, x) && slotAsk(s, x).includes(type))
     .flatMap(x => slotWants(s, x)).find(w => w.group === 'Skill' && skillLean(mat, w.value) >= 1)?.value ?? null;
   const want = { material: mat.id, type, skill, stars: 1 }, p = forgePreview(s, want);
-  if (!p || p.why || s.gold - p.gold < goldReserve(s) * 2) return null;
-  // one listed step at a time, as a player clicks: the Material (fm, its first draft), then its Type (fty), the Skill (fsk), forge (fgo)
-  const at: Target = { screen: 'forge' }, d = normDraft(s, s.roster.draft);
+  if (!p || s.gold - p.gold < goldReserve(s) * 2) { // the gold does not cover it: nothing waits on the Forge, its Forger goes
+    if (d) return listed(s, at, { t: 'forgeClear' });
+    return on ? listed(s, at, { t: 'unassign', unit: on.id }) : null;
+  }
   if (!d || d.material !== mat.id) return listed(s, at, { t: 'forgeDraft', ...firstDraft(mat) });
   if (d.type !== type) return listed(s, at, { t: 'forgeDraft', ...d, type });
   if (d.skill !== skill || d.stars !== 1) return listed(s, at, { t: 'forgeDraft', ...d, skill, stars: 1 });
-  return listed(s, at, { t: 'forge', ...d });
+  return null;
 }
 
 /** Sell what has no use: in debt, anything (captives, Unknowns, materials, loose relics, then thralls); else relics and materials past the keep counts. */
@@ -1622,7 +1637,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
       : b === 'Captive Quarters' ? (freeCells(s) <= 0 && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
     case 'relic': return s.roster.relics.some(r => !r.slot) ? 45 : 22;
     // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
-    case 'special': return n.id === FORGE_NODE ? (HABITS.ignoreOptional ? 0 : 60 + HABITS.forgeWant) : n.id === BEDS_NODE ? HABITS.bedsWant : b === 'Inn' && seekWanted(s) ? 50 : b === 'Inn' ? 25 : 15; // D-0799: the forge and the beds are upgrades
+    case 'special': return b === FORGE ? forgeUpgradeScore(s) : n.id === BEDS_NODE ? HABITS.bedsWant : b === 'Inn' && seekWanted(s) ? 50 : b === 'Inn' ? 25 : 15; // D-0799: the forge and the beds are upgrades
     case 'yield': return n.good && rationMakers(s).has(`${b}|yield:${n.good}`) ? HABITS.starvedNeed : n.good && servedGoods(s).has(n.good) ? 72 : n.good && wanted.has(n.good) ? 48 : 15; // a served item's good: Morale now
     case 'toggle': {
       // a need item whose goods sit in stock is Morale for everyone next week, for a small price (E-0039 r2: games, coal,
@@ -1809,7 +1824,7 @@ function rawCandidates(s: GameState): Candidate[] {
     for (const r of researchOpen(s)) {
       if (!r.ready || ignored(r.id)) continue;
       if (category(r.id) === 'Prestige' && prestigeOpenBlocked(s, r.cost, heldAway)) continue; // D-0794
-      const score = researchScore(s, r.id, wanted, foodBase.has(r.id) || rationMakers(s).has(r.id) ? 0 : unbuilt) + hands(r.id) + ladderPush(s, r.id) + (r.id === 'Smithy' ? forgeWant() : 0);
+      const score = researchScore(s, r.id, wanted, foodBase.has(r.id) || rationMakers(s).has(r.id) ? 0 : unbuilt) + hands(r.id) + ladderPush(s, r.id) + (r.id === FORGE ? forgeWant() : 0);
       out.push({ kind: 'research', building: r.id, label: `research ${r.id}`, score, prestige: r.cost, gold: 0, wp: 0, materials: [], short: lack({ prestige: r.cost, gold: 0, wp: 0, materials: [] }, category(r.id) === 'Prestige') });
     }
   }
@@ -1817,7 +1832,7 @@ function rawCandidates(s: GameState): Candidate[] {
     if (ignored(name)) continue;
     if (category(name) === 'Prestige' && HABITS.staffBeforePrestige && unstaffedPrestige(s).filter(b => b !== name).length > HABITS.prestigeAhead) continue; // D-0794: its research is paid; build it, but not ahead of staffing another
     const c = buildCost(name), prod = category(name) === 'Gatherers' || category(name) === 'Workshops';
-    out.push({ kind: 'build', building: name, label: `build ${name}`, score: starvesNeed(s, name) ? HABITS.starvedNeed : (prod && !makesWanted(name, wanted) ? 40 : 92) + hands(name) + ladderPush(s, name) + (name === 'Smithy' ? forgeWant() : 0), prestige: 0, gold: c.gold, wp: c.wp, materials: c.materials, short: lack(c, category(name) === 'Prestige') });
+    out.push({ kind: 'build', building: name, label: `build ${name}`, score: starvesNeed(s, name) ? HABITS.starvedNeed : (prod && !makesWanted(name, wanted) ? 40 : 92) + hands(name) + ladderPush(s, name) + (name === FORGE ? forgeWant() : 0), prestige: 0, gold: c.gold, wp: c.wp, materials: c.materials, short: lack(c, category(name) === 'Prestige') });
   }
   for (const b of Object.values(s.base.buildings)) {
     if (ignored(b.name)) continue;
@@ -1844,8 +1859,10 @@ function rawCandidates(s: GameState): Candidate[] {
   }
   return out.sort((a, b) => b.score - a.score || a.gold - b.gold);
 }
-/** D-0427: the forge's pull on the Smithy (none for a player who ignores the forge, BT-011: it still builds the Smithy for its goods). */
+/** D-0427, D-0802: the forge's pull on the Forge's research and build (none for a player who ignores the forge, BT-011). */
 const forgeWant = (): number => (HABITS.ignoreOptional ? 0 : HABITS.forgeWant);
+/** D-0802 item 9: a Forge upgrade is wanted while a held Material needs more work than the Forge puts out for it. */
+const forgeUpgradeScore = (s: GameState): number => (!HABITS.ignoreOptional && s.roster.materials.some(g => forgeNeed(g) > forgeWork(s, firstType(g)).work + 1e-9) ? HABITS.forgeUpgrade : 12);
 const goodValueOf = goodValue; // D-0800: materials at the one value the engine pays them at
 
 /** The goal: the top-scored purchase, affordable or not (the bench's "next wanted purchase"). */

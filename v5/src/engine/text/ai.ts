@@ -600,6 +600,12 @@ function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, 
  */
 function applyFind(s: GameState, req: Req<'material'> | Req<'forge'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
   const g = req.kind === 'material' ? s.roster.materials.find(x => x.id === req.ref) : s.roster.relics.find(x => x.id === req.ref);
+  const ahead = req.kind === 'forge' && !g && s.roster.forgeAhead?.relic === req.ref ? s.roster.forgeAhead : null;
+  if (ahead) { // D-0720, D-0802: the relic the Forge is making this week (the copy's, asked at the End week click): its text waits for it
+    if (typeof ok.name === 'string') ahead.name = ok.name;
+    if (typeof ok.line === 'string') ahead.text = ok.line;
+    return;
+  }
   if (!g) return;
   if (req.kind === 'material') {
     const m = g as Material, named = m.name === materialName(s, m.id, materialLead(m.qualities));
@@ -650,7 +656,7 @@ function alive(s: GameState, r: AiRequest): boolean {
     case 'recruit': return !!anyUnit(s, r.ref);
     case 'abilities': { const u = anyUnit(s, r.ref); return r.uses ? !!u && !u.battle.length && u.improvised?.skill === r.skill : !!u?.battle.some(b => b.skill === r.skill); }
     case 'material': return s.roster.materials.some(x => x.id === r.ref);
-    case 'forge': return s.roster.relics.some(x => x.id === r.ref);
+    case 'forge': return s.roster.relics.some(x => x.id === r.ref) || s.roster.forgeAhead?.relic === r.ref; // D-0802: the relic being made this week
     case 'theme': return s.base.buildings[r.building]?.theme?.text === r.theme;
     case 'report': return s.report?.week === Number(r.ref);
   }

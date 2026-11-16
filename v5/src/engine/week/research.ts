@@ -14,7 +14,7 @@ import { autoNodeReady, boostMods, tileGate } from '../base/tiles';
 import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, materialWp, prestigeFree, shortOf } from '../base/rules';
 import { boostId, boostView, buildId, buyId, goldLevelId, goldLevelView, libraryOpen, nodeState, relicNodeReady, researchId, researchOpen } from '../base/actions';
-import { AUTO_NODE, BEDS_NODE, HOUSING, NEED_OF, RELIC_NODE, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from '../base/tree';
+import { AUTO_NODE, BEDS_NODE, HOUSING, NEED_OF, RELIC_NODE, isForgeUpgrade, autoNodeCost, baseSlots, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, relicNodeCost, researchDepth, treeOf, unitWork, type Cost, type NodeDef } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, type Raise } from '../base/wp';
 import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
@@ -353,6 +353,8 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
       }
       // D-0690: the Wanted notice's line carries its price (P.quest.innSeekRows)
       if (n.id === INN_SEEK_NODE && name === 'Inn') return { effect: e('special', 'building', 0, ''), line: `name a skill: every recruit comes with it at its lowest star, the star odds read ${P.quest.innSeekRows} work lower while it is on` };
+      // D-0803: a Forge upgrade raises its work for good, no goods drawn
+      if (isForgeUpgrade(name, n)) return { effect: e('eff', 'building', Math.round(P.forge.upgradeMod * 100), '%'), line: `${raisesText(rs)}, for good (no goods drawn)` };
       if (n.kind === 'special') return { effect: e('special', 'building', 0, ''), line: nm.specials?.[n.label] ?? cap(n.label) };
       const pct = Math.round(P.base.toggleMod * 100);
       return { effect: e('eff', 'building', pct, '%', 'stock'), line: `uses ${list(n.consumes ?? [])}: ${raisesText(rs)}` };

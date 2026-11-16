@@ -12,7 +12,7 @@ import { OFFICE, loansOf } from '../contracts/read';
 import { hungerPreview, idleUnits, medicineNote, previewWeek, unmetText } from './index';
 import { NEED_BUILDING } from '../data';
 import { P } from '../params';
-import { maxHp } from '../roster';
+import { forgeNote, maxHp } from '../roster';
 import { calendarView } from '../calendar';
 import { allUnits, findUnit } from '../util';
 
@@ -22,7 +22,7 @@ export interface PlanRow { unit: string; name: string; thrall: boolean; kind: Pl
 /** Where a warning is fixed: the screen to open (and its id, a building's name). The UIs match it to the listed `open` choice. */
 export interface PlanFix { screen: ScreenName; id?: string; label: string }
 /** What a warning is about, for the GUI's alert cards (the same facts as `text`, as data: D-0467). */
-export type PlanWarnKind = 'leaving' | 'hungry' | 'thirsty' | 'medicine' | 'forecast' | 'idle' | 'unstaffed' | 'short' | 'lesson' | 'trainer' | 'squad' | 'offers' | 'prestige';
+export type PlanWarnKind = 'leaving' | 'hungry' | 'thirsty' | 'medicine' | 'forge' | 'forecast' | 'idle' | 'unstaffed' | 'short' | 'lesson' | 'trainer' | 'squad' | 'offers' | 'prestige';
 /**
  * A warning: its sentence (`text`, both UIs' words) and the same facts as fields: `units` the unit ids involved, `need` and
  * `building`, `goods` short goods with have and need, `n` of `of` (a hunger streak of the leave ladder, a squad of its size, open
@@ -74,6 +74,8 @@ export function weekPlan(s: GameState): WeekPlan {
   }
   const medicine = medicineNote(s); // D-0451: every Medicine good out of stock: no HP heals this week
   if (medicine) warnings.push({ text: medicine, fix: fixAt('Medicine'), kind: 'medicine', need: 'Medicine', units: s.roster.mercs.filter(m => m.wound).map(m => m.id) });
+  const forge = forgeNote(s); // D-0802: a Material and no Forger, a Forger and no Material, too little gold: nothing made
+  if (forge) warnings.push({ text: forge, fix: { screen: 'forge', label: 'Open the Forge' }, kind: 'forge', building: 'Forge' });
   const cal = calendarView(s);
   if (cal.forecast) warnings.push({ text: cal.forecast, fix: { screen: 'stock', label: 'Stock' }, kind: 'forecast', n: cal.next?.inWeeks ?? 0 });
   const idleIds = idleUnits(s), idle = idleIds.map(id => findUnit(s, id)?.name ?? id);

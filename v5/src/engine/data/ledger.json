@@ -3931,14 +3931,9 @@
    ],
    "base": {
     "goods": [],
-    "text": "The relic forge is the Smithy's tier-1 upgrade Relic forge: it turns a Material into a relic for gold, instantly and with no worker; pick the Type, optionally a Skill quality. Metalwork unlocks around tier 3."
+    "text": "Metalwork unlocks around tier 3."
    },
    "upgrades": [
-    {
-     "kind": "special",
-     "name": "Relic forge",
-     "tier": 1
-    },
     {
      "kind": "yield",
      "name": "iron",
@@ -5399,6 +5394,42 @@
    "upgrades": [],
    "prestigeBonus": "",
    "note": "Offers are dealt at the start of a week, with or without a Broker; the Broker raises the pay."
+  },
+  {
+   "category": "Quest and other",
+   "name": "Forge",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Forger",
+     "skill": "the ordered Type's skill (forge.md rule 2)",
+     "slots": 1,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": ",: one Forger and one Material place; a Material with an order and a Forger at work make one relic as the week ends. Any craft works here: the Forger works at the skill the ordered Type reads. Its work is its effectiveness, read against the Material's need. No toggles: each tier has one named upgrade that raises its work for good (P.forge.upgradeMod)."
+   },
+   "upgrades": [
+    {
+     "kind": "special",
+     "name": "Master's Bench",
+     "tier": 2
+    },
+    {
+     "kind": "special",
+     "name": "Pattern Library",
+     "tier": 3
+    },
+    {
+     "kind": "special",
+     "name": "Grand Atelier",
+     "tier": 4
+    }
+   ],
+   "prestigeBonus": "",
+   "note": "Its research is its own root, in the Prestige lane beside the Relic slots."
   }
  ]
 }

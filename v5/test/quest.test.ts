@@ -1,6 +1,6 @@
 // The quest system: docs/design/quests.md Build checklist (board, card, budget, War Room, run, checks, Inn, Market).
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeSmithy, hardGame, openBeds, openForgeNode, openHard } from './unlock-helpers';
+import { bedsInfirmary, forgeBuilding, hardGame, openBeds, openHard } from './unlock-helpers';
 import { attrTenths, choices, effLevel, newGame, P, skillAttr, step, worldView } from '../src/engine';
 import type { Command, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';

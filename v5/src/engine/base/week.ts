@@ -13,13 +13,13 @@ import { haltsGood } from '../calendar';
 import { RATION_GOOD } from '../stock';
 import {
   activeNodes, activeSlots, applyEff, jobsOf, prestigeInUse, relicIn, relicsInUse, slotEff, slotOpen, slotScore,
-  slotWants, nodeEffs,
+  slotWants, nodeEffs, forgeSkill,
 } from './rules';
 import { TRAINING, lessonLines } from './training';
 import { buildingWp, outputToggles, servicePoints, staffOf, toggleUnits, toggleWork, wpCtx } from './wp';
 import { unlockedGoods } from './tiles';
 import { claimRungs } from './ladder';
-import { NEED_OF, WORK_ORDER, goodValue, isDread, itemDrawShare, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
+import { FORGE, NEED_OF, WORK_ORDER, goodValue, isDread, itemDrawShare, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems };
 
 const EPS = 1e-9;
@@ -88,7 +88,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[]): Wor
     if (Object.keys(starved).length) s.base.starved[name] = starved; // ... and the goods it skipped for short inputs, with those inputs
     present.forEach((m, i) => {
       const share = raw > 0 ? powers[i]! / raw : 0;
-      lines.push({ unit: m.id, building: name, job: jobs[wi]!.name, wp: out * share, made: Object.fromEntries(Object.entries(made).map(([g, n]) => [g, n * share])) });
+      lines.push({ unit: m.id, building: name, job: jobs[wi]!.name, wp: out * share, made: Object.fromEntries(Object.entries(made).map(([g, n]) => [g, n * share])), ...(name === FORGE ? { skill: forgeSkill(s, m) } : {}) }); // D-0802: the skill the Forger worked at
     });
     if (name === TRAINING) lines.push(...lessonLines(s, present, powers, out, away)); // D-0405: each taught student gets the trainer's share of the output
     jobs.forEach((j, k) => {

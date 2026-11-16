@@ -34,7 +34,7 @@ The screens run in a fixed loop: **Quest board → Base grid (End week) → Ques
 - **Research** with Prestige (D-0292, D-0307). Detail: [prestige.md](prestige.md).
 - **Needs and access:** which goods each merc gets (D-0300). Detail: [base.md](base.md).
 - **Captives** (once the pens are built): keep into a pen, train one skill at the Training Pit, sell, fill a Captive buyer, or upgrade to a thrall for a free cell and a gold fee (D-0428). Detail: [mercs.md](mercs.md).
-- **Reveal Unknowns** (meet, identify), several at once, instant in game time; **forge** an identified Material into a relic for gold ([forge.md](forge.md), D-0304, D-0320, D-0427).
+- **Reveal Unknowns** (meet, identify), several at once, instant in game time; put an identified Material on the Forge with its order and give it a Forger; the relic is made as the week resolves ([forge.md](forge.md), D-0304, D-0320, D-0427, D-0802).
 - **Market:** buy Unknowns and goods (a small stock without a Trader; a Trader at work opens the full stall and its premium tickets, D-0329); sell relics, captives, thralls, unforged Materials, and captive and material Unknowns (at their floor value) (D-0301, D-0304, D-0320, D-0427, D-0428). Recruit Strangers never sell (D-0291, D-0300). Detail: [quests.md](quests.md).
 - **Rooms and relics:** place relics in rooms, cells and buildings (D-0291, D-0299). Detail: [mercs.md](mercs.md).
 
@@ -43,7 +43,8 @@ The screens run in a fixed loop: **Quest board → Base grid (End week) → Ques
 Claude's reading of the order (the decisions fix the screens, not the steps). After End week:
 1. **The quest runs** live (no player input, D-0730) and its rewards are banked: gold, goods, Unknowns (D-0305).
 2. **The squad comes home:** HP heals fully at no cost; injuries stay until treated (D-0305, D-0450). **Medicine shortage** (D-0451, built): from week 1, Infirmary or not, if every Medicine good is out of stock at this step, the wounded do not heal this week and their HP carries into next week; the Week plan and the home report say "no medicine: the wounded stay wounded". Any Medicine good in stock heals everyone fully.
-3. **Home work:** every Job's workers make their output in work points; the away squad's slots idle (D-0302, D-0320). A Morale building also stands for 1 work with nobody in it; its worker place opens at tier 2 (D-0760, D-0771). A toggle or use that the stock (or Prestige) can't cover does not run (D-0308). Prestige held is then recounted from what ran ([prestige.md](prestige.md)).
+3. **Home work:** every Job's workers make their output in work points; the away squad's slots idle (D-0302, D-0320). A Morale building also stands for 1 work with nobody in it; its worker place opens at tier 2 (D-0760, D-0771). A toggle or use that the stock (or Prestige) can't cover does not run (D-0308).
+3c. **The Forge** (D-0802, built): with a Material and its order on it and a Forger who worked it this week, it makes one relic from that week's work against the Material's need, pays the forge's gold, uses up the Material and lays the relic loose in the stock; the report reveals it. A Material and no Forger, a Forger and no Material, or too little gold: nothing is made and the report says why. Its dice are its own stream (the seed and the week). Prestige held is then recounted from what ran ([prestige.md](prestige.md)).
 4. **Consumption:** each merc's Food, Drink, Hygiene, Clothing and Medicine rations (always on, with or without their building, at least one good kept on per need; D-0449, D-0450, D-0451, built), its Entertainment basket (only through the staffed Common Room), and each thrall's Terror basket, draw from stock; captives in the pens draw nothing (D-0300, D-0302, D-0299, D-0428).
 4b. **Food and Drink leave (D-0426, D-0449):** each merc's hunger and thirst counts from what it ate and drank, from game week 1; a merc short of either 3 weeks in a row leaves ([mercs.md](mercs.md) "Food and Drink leave"). Built (D-0449).
 5. **Morale and Terror** are set from what was consumed: they are weekly upkeep, not built once (D-0291, D-0300).
@@ -155,7 +156,7 @@ None.
 14a. Every merc gets a weekly Food, Drink, Hygiene, Clothing and Medicine ration from week 1, drawn from stock with no building needed (D-0449, D-0451, built).
 14b. A merc always keeps at least one good on for Food, Drink, Hygiene, Clothing and Medicine; Entertainment may be fully off. No need gives Morale before its core building is built and staffed (D-0450, built).
 15. Wages are paid every week even when gold goes below 0 (D-0298).
-16. Below 0 gold, the player cannot build, upgrade, forge or buy at the Market (D-0298).
+16. Below 0 gold, the player cannot build, upgrade or buy at the Market, and the Forge makes nothing that week (D-0298, D-0802).
 17. Relics, captives, thralls, unforged Materials, and captive and material Unknowns can always be sold, including below 0 gold; goods, currency, mercs and recruit Strangers never sell (D-0291, D-0300, D-0301, D-0304, D-0320, D-0427, D-0428).
 18. Merc levels and work-skill levels never exceed 20 (D-0291).
 19. A new game starts with 3 Lv 1 mercs (D-0309): the first a 4★ with two battle skills, the other two 1★ with their battle count rolled like any recruit's, each with two abilities (D-0331).

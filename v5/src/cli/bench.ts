@@ -9,7 +9,7 @@
 // in the main checkout, keyed by that commit's v5 tree hash and the args, so an experiment's main baseline is free after its
 // first run: `npm run -s cli -- bench --quick --baseline main --dump raw/base.json > raw/base.txt` (still inside the heavy lock).
 
-import { FOOD_GOODS, P, RATION_GOOD, boostPct, boostTotals, tileTotals, choices, forgeOpen, forgePreview, isHalt, maxHp, medicineOut, newGame, HARD_NODE, NIGHTMARE_NODE, rungsPaid, step, unitStar, xpToNext } from '../engine/index';
+import { FOOD_GOODS, P, RATION_GOOD, boostPct, boostTotals, tileTotals, choices, forgeOpen, isHalt, maxHp, medicineOut, newGame, HARD_NODE, NIGHTMARE_NODE, rungsPaid, step, unitStar, xpToNext } from '../engine/index';
 import type { Difficulty, GameState, TallyKey, WeekLog } from '../engine/types';
 import { BUILDINGS, JOBS } from '../engine/data';
 import { NEED_OF } from '../engine/base';
@@ -105,12 +105,12 @@ const NEED_CHAIN = new Set(['Gatherers', 'Workshops', 'Morale']);
 interface UnitsSeen { starUps: number; gold: number; to: number[]; firstWeek: number | null; starters: string[]; went: Record<string, number> } // went: each merc's last week on a quest
 /** D-0428, BT-011: what the pens did so far in a seed (cumulative over its weeks). */
 interface PensSeen { xp: number; sold: number; soldGold: number; buyer: number; buyerGold: number; upgraded: number; bought: number; boughtGold: number }
-/** D-0427, BT-010 (no hoarding): one forge as the bench saw it: its gold, the roster's best skill against the Material's threshold, and how long the Material was held. */
-interface ForgeSeen { gold: number; level: number; threshold: number; held: number; aimed: boolean }
+/** D-0427, D-0802, BT-010 (no hoarding): one relic the Forge made as the bench saw it: its gold, the Forge's work that week against the Material's need, and how long the Material was held. */
+interface ForgeSeen { gold: number; work: number; need: number; held: number; aimed: boolean }
 
 /** D-0426 item 4: what a seed found: Unknowns gained by kind and source, the first Material's week, the pens' first week and the
  *  captive Unknowns gained after it, the rare-find moments (`find` events) by where and kind, the relics a Prestige prize paid. */
-interface FindsSeen { tickets: Record<string, Record<string, number>>; firstMaterial: number | null; smithyWeek: number | null; hardWeek: number | null; nightmareWeek: number | null; pensWeek: number | null; captivesAfterPens: number; captivesBefore: number; events: Record<string, number>; leans: LeansSeen }
+interface FindsSeen { tickets: Record<string, Record<string, number>>; firstMaterial: number | null; forgeWeek: number | null; hardWeek: number | null; nightmareWeek: number | null; pensWeek: number | null; captivesAfterPens: number; captivesBefore: number; events: Record<string, number>; leans: LeansSeen }
 /** D-0466, D-0464 (X1 bench columns): Unknowns gained and their leans, each rolled lean's strength and whether it applied, and the best skill star of each merc at hire. */
 interface LeansSeen { tickets: number; leans: number; rolls: Record<string, { n: number; hit: number }>; hired: number[] }
 /**
@@ -196,7 +196,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
   let woundedGoer = false;
   const units: UnitsSeen = { starUps: 0, gold: 0, to: [], firstWeek: null, starters: s.roster.mercs.map(m => m.id), went: {} }; // D-0468, D-0474 (BT-012)
   const matSeen = new Map<string, number>(); // a Material's id → the week it was first held (BT-010: how long Materials wait for the forge)
-  const finds: FindsSeen = { tickets: {}, firstMaterial: null, smithyWeek: null, hardWeek: null, nightmareWeek: null, pensWeek: null, captivesAfterPens: 0, captivesBefore: 0, events: {}, leans: { tickets: 0, leans: 0, rolls: {}, hired: [] } }, ticketSeen = new Set<string>(), metSeen = new Set<string>();
+  const finds: FindsSeen = { tickets: {}, firstMaterial: null, forgeWeek: null, hardWeek: null, nightmareWeek: null, pensWeek: null, captivesAfterPens: 0, captivesBefore: 0, events: {}, leans: { tickets: 0, leans: 0, rolls: {}, hired: [] } }, ticketSeen = new Set<string>(), metSeen = new Set<string>();
   while (s.history.length < weeks) {
     if (oddsWeek !== s.week && s.phase === 'plan' && s.quest.board.length) {
       odds = boardOdds(s); oddsWeek = s.week; oddsSize = s.quest.board[0]?.size ?? 1;
@@ -208,20 +208,19 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     if (++guard > P.week.maxStepsPerWeek) { stuck = `week ${s.week} did not end after ${guard} picks (${s.phase}/${s.screen.name})`; break; }
     if (c.id === 'end') goal = goalGap(s, seen);
     const before = s.gold, hist = s.history.length, stock0 = s.stock;
-    const fp = c.cmd.t === 'forge' ? forgePreview(s, c.cmd) : null; // BT-010: the forge's numbers as the player saw them
     const r = step(s, c.cmd, cs); // cs is choices(s): step's legality check reuses it
     steps++;
     // BT-011: a captive ticket bought at the Market is the captive gold's cost (its Stranger's floor sale counts in sold)
     const cw = c.cmd.t === 'buyWare' ? s.quest.market.find(x => x.id === (c.cmd as { ware: string }).ware) : undefined;
     if (cw?.ticket?.kind === 'captive' && r.events.some(e => e.t === 'market')) { pens.bought++; pens.boughtGold += before - r.state.gold; }
-    if (fp && r.events.some(e => e.t === 'forge')) {
-      forges.push({ gold: before - r.state.gold, level: fp.forger.level, threshold: fp.threshold, held: s.week - (matSeen.get(fp.material.id) ?? s.week), aimed: fp.aimed });
-      forged++; forgeGold += before - r.state.gold;
+    for (const e of r.events) if (e.t === 'forge') { // D-0802: the Forge makes its relic as the week resolves; its event carries the work and need
+      forges.push({ gold: e.gold, work: e.work, need: e.need, held: s.week - (matSeen.get(e.material) ?? s.week), aimed: e.aimed });
+      forged++; forgeGold += e.gold;
     }
     for (const g of r.state.roster.materials) if (!matSeen.has(g.id)) matSeen.set(g.id, r.state.week);
     // D-0426 item 4: every Unknown gained, by kind and source; the rare-find moments
     if (finds.pensWeek == null && r.state.base.buildings["Captives' Yard"]) finds.pensWeek = r.state.week;
-    if (finds.smithyWeek == null && forgeOpen(r.state)) finds.smithyWeek = r.state.week; // D-0799: the forge's week (its upgrade bought)
+    if (finds.forgeWeek == null && forgeOpen(r.state)) finds.forgeWeek = r.state.week; // D-0802: the Forge's week (built)
     const wr = r.state.base.buildings['War Room']?.nodes; // D-0804: the weeks the War Room's board upgrades were bought
     if (finds.hardWeek == null && (wr?.[HARD_NODE] ?? 0) > 0) finds.hardWeek = r.state.week;
     if (finds.nightmareWeek == null && (wr?.[NIGHTMARE_NODE] ?? 0) > 0) finds.nightmareWeek = r.state.week;
@@ -502,11 +501,11 @@ function forgeTable(runs: SeedRun[]): string {
   const share = (f: (x: ForgeSeen) => boolean): string => pct(fs.filter(f).length / n);
   const held = fs.map(x => x.held).sort((a, b) => a - b), gold = runs.reduce((a, r) => a + (r.weeks.at(-1)?.forgeGold ?? 0), 0);
   const spent = runs.reduce((a, r) => a + r.weeks.reduce((b, w) => b + w.goldSpent, 0), 0);
-  const smithy = runs.filter(r => r.final.base.buildings.Smithy).length, first = runs.map(r => r.weeks.find(w => w.forge.length)?.week).filter((x): x is number => x != null);
+  const built = runs.filter(r => r.final.base.buildings.Forge).length, first = runs.map(r => r.weeks.find(w => w.forge.length)?.week).filter((x): x is number => x != null);
   return [
-    `Smithy built on ${smithy} of ${runs.length} seeds · first forge week (median) ${first.length ? median(first) : '-'} · relics forged ${fs.length} (${runs.map(r => r.weeks.at(-1)?.forged ?? 0).join(' ')} by seed), aimed at a Skill ${share(x => x.aimed)} · placed ${runs.reduce((a, r) => a + (r.weeks.at(-1)?.placed ?? 0), 0)} · Materials held at the end ${last.map(w => w?.log.materials ?? 0).join(' ')}`,
+    `Forge built on ${built} of ${runs.length} seeds · first forge week (median) ${first.length ? median(first) : '-'} · relics forged ${fs.length} (${runs.map(r => r.weeks.at(-1)?.forged ?? 0).join(' ')} by seed), aimed at a Skill ${share(x => x.aimed)} · placed ${runs.reduce((a, r) => a + (r.weeks.at(-1)?.placed ?? 0), 0)} · Materials held at the end ${last.map(w => w?.log.materials ?? 0).join(' ')}`,
     `gold on forging ${gold} (${pct(gold / Math.max(1, spent))} of the gold spent at home), ${r1(gold / n)} a forge`,
-    `BT-010 hoarding signals: a Material held before its forge ${held.length ? `median ${median(held)} wk, 90th ${held[Math.floor(0.9 * (held.length - 1))]} wk, max ${held.at(-1)}` : '-'} · best skill at the forge vs the threshold: met ${share(x => x.level >= x.threshold)} (over by 3+ ${share(x => x.level - x.threshold >= 3)}), short 1-2 ${share(x => x.threshold - x.level >= 1 && x.threshold - x.level <= 2)}, short 3+ ${share(x => x.threshold - x.level >= 3)}`,
+    `BT-010 hoarding signals: a Material held before its forge ${held.length ? `median ${median(held)} wk, 90th ${held[Math.floor(0.9 * (held.length - 1))]} wk, max ${held.at(-1)}` : '-'} · the Forge's work vs the Material's need: met ${share(x => x.work >= x.need)} (over by half+ ${share(x => x.work >= 1.5 * x.need)}), short under a third ${share(x => x.work < x.need && x.work >= (2 / 3) * x.need)}, short a third+ ${share(x => x.work < (2 / 3) * x.need)}`,
   ].join('\n');
 }
 
@@ -522,7 +521,7 @@ function findsTable(runs: SeedRun[]): string {
     const f = r.finds;
     return [
       `seed ${r.seed}: Unknowns gained: recruit ${n(f.tickets.recruit)} (${src(f.tickets.recruit)}) · captive ${n(f.tickets.captive)} (${src(f.tickets.captive)}) · material ${n(f.tickets.material)} (${src(f.tickets.material)})`,
-      `  Materials found ${n(f.tickets.material)} (first week ${f.firstMaterial ?? '-'}; Smithy from week ${f.smithyWeek ?? '- (never built)'}) · relic prizes ${f.events['prize relic'] ?? 0} · captives after the pens (week ${f.pensWeek ?? '-'}) ${f.captivesAfterPens}, before ${f.captivesBefore} · rungs ${r.weeks.at(-1)?.rungs ?? 0} · gold at the end ${r.weeks.at(-1)?.log.gold ?? 0}`,
+      `  Materials found ${n(f.tickets.material)} (first week ${f.firstMaterial ?? '-'}; Forge from week ${f.forgeWeek ?? '- (never built)'}) · relic prizes ${f.events['prize relic'] ?? 0} · captives after the pens (week ${f.pensWeek ?? '-'}) ${f.captivesAfterPens}, before ${f.captivesBefore} · rungs ${r.weeks.at(-1)?.rungs ?? 0} · gold at the end ${r.weeks.at(-1)?.log.gold ?? 0}`,
       `  rare-find moments: ${Object.entries(f.events).sort().map(([k, v]) => `${k} ${v}`).join(', ') || 'none'}`,
       `  ${leansLine([f.leans])}`,
     ].join('\n');

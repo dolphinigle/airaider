@@ -133,7 +133,7 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
     const step = ro.tickets.some(t => t.kind === 'material') ? forgeStep(s) : null; // D-0798 item 4: the Material's next step
     if (step) out.push(`  ${step.go === 'unknowns' ? 'A Material Unknown waits: identify it (its rv choice below), then forge it at the Smithy (from the base: forge).' : `${step.text} (${step.cli})`}`);
     out.push(...metLines(s));
-    if (ro.materials.length) out.push(`Materials (${forgeOpen(s) ? 'forge them into relics at the Smithy (base: forge)' : "forge them into relics once the Smithy's Relic Forge upgrade is bought"}, or sell at the Market):`, ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${materialSummary(g)})`));
+    if (ro.materials.length) out.push(`Materials (${forgeOpen(s) ? 'forge them into relics at the Forge (base: forge)' : 'forge them into relics once the Forge is built (research it on the Prestige tab)'}, or sell at the Market):`, ...ro.materials.map(g => `  ${g.name} ${starText(g.star)} (${materialSummary(g)})`));
     if (ro.relics.length) out.push('Relics:', ...ro.relics.map(x => `  ${x.name} ${starText(x.star)} (${relicSummary(x)})${x.slot ? ' · placed' : ''}`));
     const sell = sellables(s);
     if (sell.length) out.push(`Sells for: ${sell.map(x => `${x.name} ${x.price}g`).join(' · ')}`);
