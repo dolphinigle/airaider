@@ -39,7 +39,7 @@ export function matchups(m: FightMerc, q: QuestTraits): Matchup[] {
   if (m.type && q.weak && m.type === q.weak) add(`Weak to ${typeLabel(q.weak)}`, true, `deals ${typeLabel(m.type)}`);
   if (m.type && q.resist && m.type === q.resist) add(`${q.immune ? 'Immune' : 'Resists'} ${typeLabel(q.resist)}`, false, `deals ${typeLabel(m.type)}`);
   if (has('Slayer')) add('Boss', true, 'Slayer: strong against the boss');
-  if (q.difficulty === 'hard' && (R.heal || R.regrow || R.ward)) add('Long quest', true, 'keeps the squad standing');
+  if ((q.difficulty === 'hard' || q.difficulty === 'nightmare') && (R.heal || R.regrow || R.ward)) add('Long quest', true, 'keeps the squad standing');
   return out;
 }
 
@@ -53,6 +53,6 @@ export function traitWants(q: QuestTraits): { trait: string; wants: string }[] {
   const t = (x: DamageType | null): string => typeLabel(x);
   if (q.weak) out.push({ trait: `Weak to ${t(q.weak)}`, wants: `wants ${t(q.weak)} damage` });
   if (q.resist) out.push({ trait: `${q.immune ? 'Immune to' : 'Resists'} ${t(q.resist)}`, wants: `${q.immune ? 'takes nothing from' : 'takes half from'} ${t(q.resist)}` });
-  if (q.difficulty === 'hard') out.push({ trait: 'Long quest', wants: 'Spirit pays (heals and wards)' });
+  if (q.difficulty === 'hard' || q.difficulty === 'nightmare') out.push({ trait: 'Long quest', wants: 'Spirit pays (heals and wards)' });
   return out;
 }

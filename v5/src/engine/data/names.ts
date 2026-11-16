@@ -212,8 +212,9 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'War Room': {
     icon: '🗺️', gold: 'Better Maps', role: 'Plan quests here. Its work brings harder, richer quests.', build: 'A table and a map.',
     steps: [s('Map Room', 'Pins, string and tired scouts.'), s('Strategy Hall', 'A sand table of the whole region.'), s('High Command', 'Messengers come and go all day.')],
-    card: 'Richer quests', items: { 'Reward targeting (pick gold, relic, captive or material)': 'Scout Reports' },
-    specials: { 'Reward targeting (pick gold, relic, captive or material)': 'choose what quests pay' },
+    card: 'Richer quests', items: { 'Reward targeting (pick gold, relic, captive or material)': 'Scout Reports', 'Hard quests': 'Hard Quests', 'Nightmare quests': 'Nightmare Quests' },
+    // D-0804: the two upgrades that add cards to the board
+    specials: { 'Reward targeting (pick gold, relic, captive or material)': 'choose what quests pay', 'Hard quests': "adds a hard quest to every week's board", 'Nightmare quests': 'adds a nightmare quest, the richest, that stays on the board 4 weeks or until won' },
   },
   Market: {
     icon: '🛒', gold: 'Louder Criers', role: 'A Trader buys and sells goods and Unknowns here.', build: 'A stall and an awning.',

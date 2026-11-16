@@ -3,7 +3,7 @@
 // M21; L19, L20 engine.test "new game", base.test B21; L21 base.test B8/P2; L25 base.test P26/B32, roster.test, engine.test
 // "every listed choice"; L26 the Stock screen (cli/screens/base.ts) and End week's SHORT line (playtest.test r5).
 import { describe, expect, it } from 'vitest';
-import { bedsInfirmary, forgeBuilding, openBeds } from './unlock-helpers';
+import { bedsInfirmary, forgeBuilding, hardGame, openBeds } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import { applyBaseCommand, makeBuilding } from '../src/engine/base';
 import { firstType, forgeNote, injure, maxHp, newMaterial, restockMarket, wage } from '../src/engine/roster';
@@ -35,11 +35,11 @@ function staffed(seed = 7): GameState {
 }
 
 describe('loop.md checklist: the week', () => {
-  it('L2, L24: every week\'s board is exactly easy, medium, hard; the phase is always one of the path\'s, with no end', () => {
+  it('L2, L24: every week\'s board is easy, medium, then the hard and the nightmare the War Room has opened; the phase is always one of the path\'s, with no end', () => {
     let s = newGame({ seed: 3 }), guard = 0;
     while (s.week <= 20 && guard++ < 3000) {
       expect(['plan', 'run', 'reward', 'report']).toContain(s.phase);
-      if (s.phase === 'plan' && s.screen.name === 'board') expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard']);
+      if (s.phase === 'plan' && s.screen.name === 'board') expect(s.quest.board.map(q => q.difficulty).join(' ')).toMatch(/^easy medium( hard)?( nightmare)?$/); // D-0804
       const c = autoPick(s, choices(s));
       expect(c, `a choice on ${s.phase}/${s.screen.name} week ${s.week}`).toBeDefined();
       s = step(s, c!.cmd).state;
@@ -90,7 +90,7 @@ describe('loop.md checklist: the week', () => {
   });
 
   it('L7: after the quest every merc\'s HP is full and injuries stay', () => {
-    let s = newGame({ seed: 7 });
+    let s = hardGame(7); // D-0804: the hard quest on the board
     for (const id of ['q3', 'fill', 'ok', 'end']) s = by(s, id);
     const id = s.quest.run!.squad[0]!;
     injure(s, id, []); // before the run: a wound that stays

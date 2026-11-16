@@ -1,0 +1,146 @@
+// D-0804 (design/quests.md "The board", "The War Room"; preload.md): the weekly board is easy and medium; the War Room's Hard quests
+// upgrade adds the hard quest, its Nightmare quests upgrade a standing nightmare quest (dealt once, kept until won or its weeks end).
+import { describe, expect, it } from 'vitest';
+import { aiRequests, lockedPlaces, newGame, P, questBudget, step, weeksLeft } from '../src/engine/index';
+import type { Command, GameState, Quest, Run } from '../src/engine/types';
+import { clone } from '../src/engine/util';
+import { makeBoard, worldLevel, squadSize } from '../src/engine/quest/board';
+import { openHard, openNightmare } from './unlock-helpers';
+import { nodeCost, nodeDef } from '../src/engine/base/tree';
+import { HARD_NODE, NIGHTMARE_NODE } from '../src/engine/quest/board';
+
+const go = (s: GameState, ...cmds: Command[]): GameState => { for (const c of cmds) { const r = step(s, c); if (r.events.some(e => e.t === 'error')) throw new Error(JSON.stringify(r.events)); s = r.state; } return s; };
+const diffs = (s: GameState): string[] => s.quest.board.map(q => q.difficulty);
+const night = (s: GameState): Quest | undefined => s.quest.board.find(q => q.difficulty === 'nightmare');
+/** a week ended with no quest sent, on to the next week's board */
+const skip = (s: GameState): GameState => go(s, { t: 'skipQuest' }, { t: 'endWeek' }, { t: 'continue' });
+/** a new game with the War Room's nightmare open from week 1's board on */
+const nightGame = (seed: number): GameState => { const s = openNightmare(newGame({ seed })); s.quest.board = makeBoard(s); return s; };
+/** the card's facts, the AI's text aside */
+const facts = (q: Quest) => [q.id, q.difficulty, q.level, q.star, q.size, q.family, q.weak, q.resist, q.immune, q.mods, q.nodes, q.budget, q.stands];
+/** the run that just ended on `q`: `at` nodes played, the result */
+const ended = (q: Quest, result: Run['result'], at: number): Run => ({
+  quest: clone(q), squad: [], at, hp: {}, banked: { gold: 0, goods: {}, tickets: [] }, fightsWon: 0, injuries: {}, deaths: [], skillUse: {}, log: [], result, paid: null, checks: [],
+});
+
+describe('D-0804: the weekly board and the Hard quests upgrade', () => {
+  it('as built the board is easy and medium, every week, and shows the two locked places with the upgrade that opens each', () => {
+    let s = newGame({ seed: 4 });
+    expect(diffs(s)).toEqual(['easy', 'medium']);
+    expect(lockedPlaces(s).map(l => [l.difficulty, l.next])).toEqual([['hard', false], ['nightmare', false]]);
+    expect(lockedPlaces(s)[0]!.line).toMatch(/Hard Quests upgrade/);
+    expect(lockedPlaces(s)[1]!.line).toMatch(/Nightmare Quests upgrade \(War Room tier 3\)/);
+    s = skip(s);
+    expect(diffs(s)).toEqual(['easy', 'medium']);
+  });
+
+  it('with Hard quests bought the weekly board holds three: easy, medium, hard; the place reads "next week" until then', () => {
+    let s = openHard(newGame({ seed: 4 }));
+    expect(lockedPlaces(s)[0]).toMatchObject({ difficulty: 'hard', next: true });
+    s = skip(s);
+    expect(diffs(s)).toEqual(['easy', 'medium', 'hard']);
+    expect(lockedPlaces(s).map(l => l.difficulty)).toEqual(['nightmare']);
+  });
+
+  it('the upgrades are War Room nodes at the tier-1 and the tier-3 upgrade price', () => {
+    const hard = nodeDef('War Room', HARD_NODE)!, nm = nodeDef('War Room', NIGHTMARE_NODE)!;
+    expect([hard.tier, nm.tier]).toEqual([1, 3]);
+    expect(nodeCost('War Room', hard, 0)).toEqual(nodeCost('Infirmary', nodeDef('Infirmary', 'special:Patient beds')!, 0)); // D-0801: the tier-1 upgrade price
+    expect(nodeCost('War Room', nm, 0)).toMatchObject({ prestige: P.prestige.otherNode[2], gold: P.base.cost.other![2]![1] });
+  });
+});
+
+describe('D-0804: the standing nightmare', () => {
+  it('is a fourth card, shaped like the hard quest, at the world level unmoved by skipped weeks, paid by the same budget formula (the richest)', () => {
+    const s = openNightmare(newGame({ seed: 9 }));
+    s.quest.skipped = 2; // D-0750 eases the weekly cards, not the nightmare
+    const b = makeBoard(s), n = b.find(q => q.difficulty === 'nightmare')!, h = b.find(q => q.difficulty === 'hard')!;
+    expect(b.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard', 'nightmare']);
+    const world = worldLevel(s, squadSize(s));
+    expect(n.level).toBe(Math.max(1, world + P.quest.levelOffset.nightmare!));
+    expect(n.eased).toBeUndefined();
+    expect(h.eased).toBe(world - Math.max(1, world - 2));
+    expect(n.nodes.filter(x => x.kind === 'fight')).toHaveLength(P.quest.length.hard!.fights);
+    expect(n.nodes.filter(x => x.kind === 'check')).toHaveLength(P.quest.length.hard!.checks);
+    expect(n.stands).toBe(s.week + P.quest.nightmareWeeks - 1);
+    expect(questBudget(n.size, 'nightmare', n.level, n.star)).toBeGreaterThan(questBudget(n.size, 'hard', n.level, n.star));
+    expect(n.budget).toBe(questBudget(n.size, 'nightmare', n.level, n.star));
+  });
+
+  it('stands unchanged week after week, its weeks left counting down, and is replaced once it has stood its weeks', () => {
+    let s = nightGame(3);
+    const first = night(s)!;
+    const seen: number[] = [];
+    for (let w = 0; w < P.quest.nightmareWeeks; w++) {
+      const n = night(s)!;
+      expect(facts(n)).toEqual(facts(first));
+      seen.push(weeksLeft(s, n)!);
+      s = skip(s);
+    }
+    expect(seen).toEqual([4, 3, 2, 1]);
+    const next = night(s)!;
+    expect(next.id).not.toBe(first.id);
+    expect(next.stands).toBe(s.week + P.quest.nightmareWeeks - 1);
+    expect(aiRequests(s).filter(r => r.ref === first.id)).toHaveLength(0); // its old card call went with it
+  });
+
+  it('a win replaces it the week after; a failed try leaves it standing, its clock running, less what the try brought home', () => {
+    const s = nightGame(5), n = night(s)!;
+    s.week++; // the next week's board, as nextWeekQuest makes it
+    const won = makeBoard(clone(s), ended(n, 'win', n.nodes.length));
+    expect(won.find(q => q.difficulty === 'nightmare')!.id).not.toBe(n.id);
+
+    const x = clone(s), kept = makeBoard(x, ended(n, 'wipe', 2)).find(q => q.difficulty === 'nightmare')!;
+    expect(kept.id).toBe(n.id);
+    expect(kept.stands).toBe(n.stands);
+    expect(kept.level).toBe(n.level);
+    const first = kept.nodes[0]!; // the first fight was won (the wipe came at node 2): its gold and drop went home
+    expect(first.kind === 'fight' && first.gold).toBe(0);
+    expect(first.drop).toBeNull();
+    const lost = (n.nodes[0]!.kind === 'fight' ? n.nodes[0]!.gold : 0) + (n.nodes[0]!.drop?.value ?? 0);
+    expect(kept.budget).toBe(n.budget - lost);
+    expect(kept.nodes.slice(1)).toEqual(n.nodes.slice(1)); // the node it fell at and after: untouched
+  });
+
+  it('the prepared week carries a standing nightmare unchanged (same id, facts, no new card call) and adopts it', () => {
+    const s = nightGame(7), n = night(s)!;
+    const calls = aiRequests(s).filter(r => r.ref === n.id).length;
+    const s1 = go(s, { t: 'skipQuest' }, { t: 'endWeek' });
+    const p = s1.prep!.board.find(q => q.difficulty === 'nightmare')!;
+    expect(facts(p)).toEqual(facts(n));
+    expect(aiRequests(s1).filter(r => r.ref === n.id).length).toBe(calls); // not asked again
+    const s2 = go(s1, { t: 'continue' });
+    expect(facts(night(s2)!)).toEqual(facts(n));
+    expect(s2.quest.board.filter(q => q.id === n.id)).toHaveLength(1);
+  });
+
+  it('a new nightmare is dealt in the prepared week, its card asked with the prepared week\'s; the copy and the real week agree', () => {
+    for (const seed of [11, 12]) {
+      let s = nightGame(seed);
+      for (let w = 1; w < P.quest.nightmareWeeks; w++) s = skip(s);
+      // its last week: send a squad on it, so the copy plays the nightmare run and deals the next week
+      const n = night(s)!;
+      s = go(s, { t: 'selectQuest', quest: n.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }, { t: 'goAll' });
+      const p = s.prep!, fresh = p.board.find(q => q.difficulty === 'nightmare')!;
+      expect(fresh.id).not.toBe(n.id);
+      expect(aiRequests(s).find(r => r.ref === fresh.id)?.week).toBe(p.week);
+      const made = clone(s);
+      made.nextId = (JSON.parse(made.prep!.key) as unknown[])[1] as number;
+      delete made.prep;
+      const a = go(s, { t: 'continue' }, { t: 'continue' }), b = go(made, { t: 'continue' }, { t: 'continue' });
+      expect(a.quest.board).toEqual(b.quest.board);
+    }
+  });
+
+  it('a failed try on a sent nightmare: the real week keeps it on the next board, as the copy did', () => {
+    // a squad far too weak for its level: the run loses, the nightmare stands
+    let s = nightGame(13);
+    const n = night(s)!;
+    for (const q of s.quest.board) if (q.difficulty === 'nightmare') { q.level = 25; for (const x of q.nodes) if (x.kind === 'fight') x.foes = 4; }
+    s = go(s, { t: 'selectQuest', quest: n.id }, { t: 'fillSquad' }, { t: 'confirmPlan' }, { t: 'endWeek' }, { t: 'goAll' });
+    expect(s.quest.run!.result).not.toBe('win');
+    const next = go(s, { t: 'continue' }, { t: 'continue' });
+    expect(night(next)!.id).toBe(n.id);
+    expect(weeksLeft(next, night(next)!)).toBe(P.quest.nightmareWeeks - 1);
+  });
+});

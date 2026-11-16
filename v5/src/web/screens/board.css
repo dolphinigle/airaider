@@ -3,6 +3,27 @@
 
 /* ---------------------------------------------------------------- posters */
 .qb-posters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s4); align-items: stretch; }
+/* D-0804: as many columns as cards, and a narrower column for the locked places the War Room's upgrades open */
+.qb-posters.c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.qb-posters.c4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.qb-posters .qb-poster:not(.wide) { grid-template-columns: minmax(0, 1fr); } /* the card's own column never wider than its grid cell */
+.qb-posters.c2.locks { grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(200px, .62fr); }
+.qb-posters.c3.locks { grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(200px, .62fr); }
+.qb-locks { display: grid; gap: var(--s3); align-content: start; min-width: 0; }
+.qb-locked { display: grid; gap: var(--s1); min-width: 0; padding: var(--s3); color: var(--ink); background: var(--panel); border: 2px dashed var(--edge); border-radius: var(--r-lg); }
+.qb-locked.next { border-style: solid; border-color: var(--gold); }
+.qb-locked.small { padding: var(--s2) var(--s3); border-radius: var(--r); }
+.qb-lhead { display: flex; align-items: center; gap: var(--s2); font: 700 var(--t-md)/1.2 var(--display); }
+.qb-lhead span { font-family: "Game Emoji", var(--body); font-size: var(--i-md); }
+.qb-lline { font: 400 var(--t-sm)/1.35 var(--body); color: var(--muted); }
+.qb-locked.small .qb-lline { font-size: var(--t-xs); }
+.qb-diff { font: 700 var(--t-xs)/1 var(--body); text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.qb-diff.d-nightmare { color: var(--bad); }
+.qb-poster.nightmare { border: 2px solid var(--bad); }
+.qb-stays { display: inline-flex; align-items: center; gap: var(--s1); justify-self: start; padding: 2px var(--s2); border-radius: var(--r-pill); background: var(--bad-soft);
+  border: 1px solid var(--bad); color: var(--ink); font: 700 var(--t-sm)/1.2 var(--body); }
+.qb-stays span { font-family: "Game Emoji", var(--body); }
+.qb-qstays { margin-left: var(--s2); color: var(--bad); font: 700 var(--t-xs) var(--body); }
 .qb-poster { position: relative; display: grid; grid-template-rows: auto auto auto auto 1fr; gap: var(--s2); min-width: 0; padding: var(--s3);
   text-align: left; font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--edge); border-radius: var(--r-lg); box-shadow: var(--sh1);
   transition: transform var(--m-fast) var(--ease), box-shadow var(--m-fast) var(--ease), border-color var(--m-fast) var(--ease); }
@@ -12,7 +33,7 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-poster.sel { border: 2px solid var(--gold); }
 .qb-poster.targeted { border-color: var(--gold); }
 
-.qb-band { display: flex; align-items: center; gap: var(--s2); min-height: 22px; }
+.qb-band { display: flex; flex-wrap: wrap; align-items: center; gap: 2px var(--s2); min-height: 22px; min-width: 0; }
 .qb-skulls .k-pip.ic { opacity: .25; }
 .qb-skulls .k-pip.ic.on { display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: var(--r-pill); background: var(--bad); opacity: 1; }
 .qb-tri { font: 700 var(--t-xs)/1 var(--body); }
@@ -55,13 +76,13 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-poster.wide .qb-art { grid-column: 1; grid-row: 1 / span 4; height: 100%; min-height: 150px; }
 .qb-poster.wide > :not(.qb-art) { grid-column: 2; }
 .qb-tabs { display: grid; gap: var(--s2); }
-.qb-qtab { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "pips gold ring" "title title ring"; align-items: center; gap: var(--s1) var(--s2);
+.qb-qtab { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "pips ring" "title ring" "gold ring"; align-items: center; gap: var(--s1) var(--s2);
   padding: var(--s2) var(--s3); min-height: 40px; text-align: left; font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--edge);
   border-radius: var(--r); box-shadow: var(--sh1); cursor: pointer; transition: border-color var(--m-fast) var(--ease); }
 .qb-qtab:hover:not(:disabled) { border-color: var(--gold); }
 .qb-qtab:disabled { cursor: not-allowed; opacity: .6; }
 .qb-qtab:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
-.qb-qtab .k-pips { grid-area: pips; }
+.qb-qtab .qb-qpips { grid-area: pips; display: inline-flex; align-items: center; gap: var(--s1); }
 .qb-qtitle { grid-area: title; font: 600 var(--t-sm)/1.2 var(--display); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .qb-qgold { grid-area: gold; display: inline-flex; align-items: center; gap: 2px; font: 700 var(--t-sm) var(--mono); color: var(--gold); }
 .qb-qgold span { font-size: var(--i-sm); }
@@ -104,13 +125,13 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 
 /* ---------------------------------------------------------------- phone */
 @media (max-width: 1100px) {
-  .qb-posters { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  .qb-posters, .qb-posters.c2, .qb-posters.c4, .qb-posters.c2.locks, .qb-posters.c3.locks { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
   .qb-top { grid-template-columns: minmax(0, 1fr); }
   .qb-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .qb-qtab { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "pips ring" "gold ring" "title title"; }
 }
 @media (max-width: 700px) {
-  .qb-posters { grid-template-columns: minmax(0, 1fr); }
+  .qb-posters, .qb-posters.c2, .qb-posters.c4, .qb-posters.c2.locks, .qb-posters.c3.locks { grid-template-columns: minmax(0, 1fr); }
   .qb-art { height: min(150px, 40vh); }
   .qb-poster.wide { grid-template-columns: minmax(0, 1fr); }
   .qb-poster.wide .qb-art { grid-column: 1; grid-row: auto; height: 120px; min-height: 0; }

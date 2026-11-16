@@ -227,8 +227,8 @@ export const P = {
       // E-0043 r8b: the Market builds at tier 1 (was 2: 3 WP + 120 g), the early bridge from gold to goods (E-0042: tier-1 wood
       // walled weeks 5–13 while 472 g sat idle until the Market came in week 13)
     } as Record<string, number>,
-    dormRooms: [4, 8, 12, 16, 20], // D-0300 / balance.md: 4 at start, then max by tier 1–4 (E-0039 r1: was 6/10/14/18; hands walled every need)
-    cells: [2, 4, 8, 12, 16], // D-0300 / balance.md: 2 at start, then max by tier 1–4 (E-0039 r1: was 3/6/9/12)
+    dormRooms: [4, 8, 12, 15, 17], // D-0300 / balance.md: 4 at start, then max by tier 1–4 (D-0809, the designer: "4 at build, then 8/12/15/17"; was 8/12/16/20; E-0039 r1: was 6/10/14/18)
+    cells: [2, 2, 4, 8, 10], // D-0300 / balance.md: 2 at start, then max by tier 1–4 (the designer: "at build 2. tier 1 cap: none ... tier 2: 4. tier 3: 8. tier 4: 10"; was 4/8/12/16; E-0039 r1: was 3/6/9/12)
   },
 
   // ------------------------------------------------------------ Morale and Terror (base.md, D-0291, D-0300; balance.md "Mercs", "Baskets")
@@ -332,7 +332,7 @@ export const P = {
     workXp: 15,              // BT-007 / E-0102: 10 -> 15 (x1.5 with questXp and traineeXp: once Morale is no longer the wall the XP numbers pace the levels; mean level at week 20 3.6 -> 4.0 over 8 seeds, Morale-walled share 9 -> 11% over the first 60 weeks). balance.md: merc XP a week of home work, × (1 + workXpPerLevel × (L − 1))
     workXpPerLevel: 0.05,    // E-0039 r2: half quest XP's rise (home mercs ran 4–5 levels behind their Morale at a flat 10; 0.1 walled half the mercs on Morale late)
     traineeXp: 30,           // E-0102: x1.5 with workXp; balance.md: merc XP a week in the Trainee Job (mercs.md Open details: scaled by the training building's output)
-    questXp: { easy: 30, medium: 45, hard: 68 } as Record<string, number>, // E-0102: x1.5 (was 20 / 30 / 45); balance.md: per goer, × (1 + questXpPerLevel × (quest level − 1))
+    questXp: { easy: 30, medium: 45, hard: 68, nightmare: 100 } as Record<string, number>, // D-0804: nightmare 100 (a starting number: the medium-to-hard step x1.5 again) // E-0102: x1.5 (was 20 / 30 / 45); balance.md: per goer, × (1 + questXpPerLevel × (quest level − 1))
     questXpPerLevel: 0.1,
     xpBank: 1,               // D-0390: the XP bar (merc and every skill) holds this many levels' worth (the full bar for the next level) and takes no more; none at all while the earned level is above what Morale/Terror supports
     wagePerW: 2,             // balance.md: wage = round(2 × W(level) × (1 + wagePerLevel × (L − 1))) gold a week (a fifth of bare work at Lv 1)
@@ -384,7 +384,9 @@ export const P = {
     // D-0795 (designer: "make market RARELY sell tickets, especially when unstaffed"): the week's wares are goods; at most one of them
     // is a plain Unknown, with chance `none` when no Trader worked the stall that week, `trader` when one did; each Market tier's
     // premium shows with chance `premium`, only when a Trader worked the stall. A ticket on the stall is bought by whoever looks.
-    marketTicket: { none: 0.10, trader: 0.35, premium: 0.15 },
+    // D-0811 (the designer: "35% with one is too harsh. with one should be 50% to 100% of one ticket i think."): with a Trader at work the
+    // chance by Market tier 2 / 3 / 4 (the Trader place opens at tier 2); was 0.35 at every tier
+    marketTicket: { none: 0.10, trader: [0.5, 0.75, 1.0] as number[], premium: 0.15 },
     forgeMaterial: 1,        // D-0797, D-0802: Material Unknowns that join the Unknowns when the Forge is built (once a game)
     marketSmallWares: 2,     // D-0329 (sketch): of the week's wares, the goods among this many first sell without a Trader (with the
                              //   standing goods at the smallest bundle, P.roster.marketStandingQty[0]); the rest need one (an Unknown never does, D-0795)
@@ -504,7 +506,7 @@ export const P = {
 
   // ------------------------------------------------------------ rare finds and their reveal (D-0426 item 4: "RELICS and MATERIALS should be RARE drops and hence exciting", "HIGH STAR TICKETS are rare and exciting"; roster/finds.ts)
   finds: {
-    ticketStar: 2,           // Claude's reading: an Unknown whose star is this or more is a rare find when it comes home (D-0466: a unit ticket's star computed from its leans); every material Unknown is one
+    ticketStar: 2,           // Claude's reading: an Unknown whose star is this or more is a rare find when it comes home (D-0466: a unit ticket's star computed from its leans); a Material too since D-0808 (one every few weeks, no longer rare by kind)
     // Claude's reading: a recruit or captive met at this star or more is a rare reveal; every Material identified is one, and every relic a
     // Prestige rung pays. D-0464 item 2: the star read is the unit's best skill star now, about a star above the old unit star (at 3 a fifth
     // of plain reveals would be rare: a free unit holds a 3★+ skill about 20% of the time, a 4★+ about 3%), so 3 -> 4
@@ -514,7 +516,7 @@ export const P = {
   // ------------------------------------------------------------ quests, board, tickets, Market (quests.md, D-0305; balance.md "Quests")
   quest: {
     // balance.md budget (WP) = size × difficulty × W(min(level, budgetLevelCap)) × (1 + perLevel × (L − 1)) × (1 + perStar × (★ − 1)); × wpToGold
-    budgetDifficulty: { easy: 2.5, medium: 4.5, hard: 7.5 } as Record<string, number>, // BT-003 (E-0101): medium 4 / hard 6 before; with real odds on the cards (hard about 50%) a risk is paid for and gold stays the wall under 60% // E-0039 r2: medium 3.5 → 4; r4: hard 5 → 6 (its odds ~54% against medium's ~76%: a sensible chooser's EV should favour it a little)
+    budgetDifficulty: { easy: 2.5, medium: 4.5, hard: 7.5, nightmare: 11 } as Record<string, number>, // D-0804: nightmare 11, a starting number (the medium-to-hard step per unit of enemy budget, 6.7, carried on to 3.3: 7.5 + 0.55 x 6.7) // BT-003 (E-0101): medium 4 / hard 6 before; with real odds on the cards (hard about 50%) a risk is paid for and gold stays the wall under 60% // E-0039 r2: medium 3.5 → 4; r4: hard 5 → 6 (its odds ~54% against medium's ~76%: a sensible chooser's EV should favour it a little)
     budgetLevelCap: 15,
     budgetPerLevel: 0.05,    // E-0039 r2: was 0.04 (quests are the oomph; gold walled 60–85% of blocked weeks)
     budgetPerStar: 0.4,      // B2 (D-0477, BT-009, P8; E-0136, E-0138, E-0139): was 0.15; a War Room star is a richer quest (quests.md "Board quality"): a 2★ quest pays about 2x a 1★ late, so the War Room's tiers are a wanted gold sink
@@ -526,7 +528,7 @@ export const P = {
     // 2 / 3 / 4 fights and 1 / 2 / 2 checks, the quests.md sketch, D-0305); every quest keeps two fights so the retreat between them stays
     // D-0644 (designer: "quests are still too long. make the medium ones two fights instead of three. reserve three for long / hard
     // quest"): easy 2 fights + 1 check (was 3 + 1), medium 2 + 2 (as it was), hard 3 + 1 (was 2 + 1): three fights only on hard
-    length: { easy: { fights: 2, checks: 1 }, medium: { fights: 2, checks: 2 }, hard: { fights: 3, checks: 1 } } as Record<string, { fights: number; checks: number }>,
+    length: { easy: { fights: 2, checks: 1 }, medium: { fights: 2, checks: 2 }, hard: { fights: 3, checks: 1 }, nightmare: { fights: 3, checks: 1 } } as Record<string, { fights: number; checks: number }>, // D-0804: the nightmare is shaped like the hard quest
     // D-0507 item 1, D-0520, D-0521: the world level (the board's level) = round(worldBase + worldPerRung × Prestige rungs paid), clamped
     // to [the board squad's fighting level − worldClampDown, + worldClampUp] and to 1..25 (E-0175: rungs grow about linearly while the
     // squad's level flattens after week 60; a level over the squad costs 50-90 points of played-out odds, one under costs only pay, so
@@ -536,7 +538,7 @@ export const P = {
     worldClampDown: 2,
     worldClampUp: 1,
     // quests.md: a card's level = the world level + this (D-0520, D-0521: one level a step; was −1 / +1 / +1 on the squad's fighting level, E-0039 r4, r6)
-    levelOffset: { easy: -1, medium: 0, hard: 1 } as Record<string, number>,
+    levelOffset: { easy: -1, medium: 0, hard: 1, nightmare: 1 } as Record<string, number>, // D-0804: the nightmare at hard's offset, on the world level of the week it was dealt (never eased, D-0750); its foe budget makes it harder
     // D-0604 (designer: "the increased difficulty shouldnt come from the length but from higher enemy \"budget\""): the enemy budget,
     // how much foe the WHOLE quest holds, in plain fights. A plain fight is the level table row's foeHp and foeDps × squad size (with
     // the mods' modThreat, sizeThreat, foeHpScale and foeHitScale, as every fight), HP and damage together: a fight's share scales
@@ -552,7 +554,8 @@ export const P = {
     // share, so easy's two fights at 2.7 were each half again an old easy fight (shown odds 94 -> 85%, won 91-93%) and hard's three
     // at 2.4 each two thirds of an old one (shown odds 52 -> 77%, hard 80% of the takes, gold 1,501 -> 4,457 at week 120); medium's
     // shown odds sat at 77% (82-84% before) with won on the 90% floor. At 1.9 / 2.3 / 2.8: won 97-100 / 92-94 / 89%, hard odds 53-54%
-    enemyBudget: { easy: 1.9, medium: 2.3, hard: 2.75 } as Record<string, number>, // E-0350 (D-0792): hard 2.8 -> 2.75 (after the decay retune: 2.8 read 43% in bench wk 41-80, 2.7 read 67%)
+    enemyBudget: { easy: 1.9, medium: 2.3, hard: 2.75, nightmare: 3.3 } as Record<string, number>, // D-0804: nightmare 3.3, the record's starting number // E-0350 (D-0792): hard 2.8 -> 2.75 (after the decay retune: 2.8 read 43% in bench wk 41-80, 2.7 read 67%)
+    nightmareWeeks: 4,       // D-0804 (designer: "only gets rerolled once you do it or after 4 weeks"): the weeks a nightmare quest stands on the board
     bossShare: 1.2,          // D-0604: the boss fight's share of the budget against a normal fight's 1 (was P.fight.bossFightHp 1.4, HP only, the coordinator's ruling on E-0207 for a longer boss fight)
     // BT-003: the foes' HP and damage x this by squad size 1 / 2 / 3, on top of the difficulty step. E-0101 (shown odds of the squad a player
     // would send): squad 1 read easy 96 / medium 91 / hard 88%, squad 2 96 / 75 / 65, squad 3 88 / 59 / 54 (the founder alone out-fights the table)
@@ -561,7 +564,7 @@ export const P = {
     // E-0217 (D-0604): squad 2 1.12 -> 1.06: with fewer, stronger fights a squad of two (weeks 5 to 30) cannot spread a fight's
     // damage, so at 1.12 its shown medium / hard odds fell to 62 / 26% in weeks 1-20 (main 75 / 35%); at 1.06 73 / 35%
     sizeThreat: [1, 1.06, 1] as number[],
-    drops: { easy: 1, medium: 2, hard: 3 } as Record<string, number>, // balance.md
+    drops: { easy: 1, medium: 2, hard: 3, nightmare: 3 } as Record<string, number>, // balance.md; D-0804: the nightmare as the hard quest
     goodsDropShare: 0.25,    // balance.md: a quarter of the drops are goods bundles
     goldDropShare: 0.3,      // D-0426 item 4 (Claude's reading: "quest drops are mostly gold and goods"): a plain drop slot pays its share as gold this often (it stays in the budget's gold), so Unknowns are 45% of the slots (were 75%)
     goodsBudgetShare: 0.2,   //   each takes 20% of the medium's budget at the quest's level (E-0039 r5: of its own budget, hard's three
@@ -572,7 +575,7 @@ export const P = {
     // captive only once the pens stand, common then. D-0426 item 4: Materials are rare: 1 in about 26 Unknowns dealt (quest drops, the Market's
     // wares and premium tickets, a free Unknown; 1 in 56 with recruits ticked at the War Room), about 2 to 3 per 100 weeks once the forge stands,
     // and the ladder pays none (D-0443) (was 25, about 1 in 3; at 1 the smoke run found none from drops in 2 x 100 weeks; tune later)
-    unknownKinds: { recruit: 30, captive: 20, material: 2 } as Record<string, number>,
+    unknownKinds: { recruit: 30, captive: 20, material: 15 } as Record<string, number>, // D-0808 (the designer: "material should be like, one every 2-4 weeks, not that rare. but should only start showing up once you build the Forge."): material 2 -> 15, a starting value
     dropHalfStar: { base: 0.25, perStar: 0.3, second: 0.15 }, // balance.md: floor 1★; +½★ at 25% + 30% a quest star above 1; another at 15% a quest star. B2 (D-0477, P4; E-0138, E-0139): was perStar 0.1, second 0.05; the quest star is the drop roll's only rise over the game, so it carries it (tickets 2★+ late 0% to 4%, 1.5★+ 3% to 14%)
     // balance.md: Unknown value R(★, L) = 20 × 1.6 a half star above 1★ × (1 + 0.15(L − 1)) gold
     unknownValue: { base: 20, perHalfStar: 1.6, perLevel: 0.15 },
@@ -581,7 +584,7 @@ export const P = {
     warRoomEffPerStep: 0.15, // D-0639: the War Room's Effectiveness above 1 (gold levels, a relic) counts one tier step's odds per this much (the old tierStepMod, so a gold level stays a third of a step)
     starFoeFactor: 1.0,      // D-0507 item 3, D-0518 (E-0172): a War Room star makes a card richer only (its budget, budgetPerStar), never its foes harder, so a quest spec is never punished for starring. Was 1.05: balance.md: g(L) × 1.05^(quest star − 1) on foe HP and damage. B2 (D-0477, BT-009; E-0138): was 1.1 (v4), half a quest level a star, so the all-in quest player's hard cards fell under its take line and it earned less than spreading (683 against 728 quest gold a week, E-0136); at 1.05 (a quarter level) 803 against 737
     foeCount: [2, 4],        // D-0295: most fights 2–4 foes
-    modsPerQuest: { easy: 1, medium: 1, hard: 2 } as Record<string, number>, // sketch: battle mods per quest (from a deal of ~4, D-0310)
+    modsPerQuest: { easy: 1, medium: 1, hard: 2, nightmare: 2 } as Record<string, number>, // sketch: battle mods per quest (from a deal of ~4, D-0310)
     immuneChance: 0.1,       // D-0310 sketch: on hard quests, Resist → Immune
     // D-0324: checks ignore the skill's stars; the skill's attribute counts through the D-0325 level (roster.skillAttr).
     // quests.md Open details "Check odds" (Claude's reading, E-0039 r6): pass = checkAt + checkSlope × (that level ÷ quest

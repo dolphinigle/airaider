@@ -1,15 +1,16 @@
-// Quest board (D-0305, D-0310, D-0320; ui-ai.md "The weekly path"; ui-language.md): three contract posters, then the picked poster
+// Quest board (D-0305, D-0310, D-0320, D-0804; ui-ai.md "The weekly path"; ui-language.md): the contract posters (easy, medium, the hard
+// and a standing nightmare with the War Room's upgrades; their locked places name the upgrade), then the picked poster
 // over the squad panel; the mercs are the unit tray's cards (D-0700: a click adds one to the next free slot or takes it out, a drag
 // puts it in a chosen slot or reorders). Every press is a listed choice: a poster or a tab (selectQuest), a slot or a tray card
 // (squad add / remove / up), ↑ (squad up), Auto-pick (fill), Skip, Send (ok); anything else stays in Rest. Odds, check
 // goers and costs are the engine's (estimateQuest, checkPreview, the ok choice's preview, awayCost); the GUI only shows them.
 
 import { useState, type ReactNode } from 'react';
-import type { Choice, Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
+import type { Choice, Difficulty, Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import {
   NEED_GLYPH, awayCost, checkPreview, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, matchups, maxHp, nextSquadStep, power, questGold,
-  attackOf, placeBonus, placeRule, shownSquad, targetingOpen, ticketShown, worldView,
+  attackOf, placeBonus, placeRule, shownSquad, targetingOpen, ticketShown, worldView, lockedPlaces, weeksLeft, P, type LockedPlace,
 } from '../../engine/index';
 import { FAMILY_ICON, KIND_ICON, SKILL_ICON, byId, findChoice, foeImg, goodIcon, pct } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -23,7 +24,29 @@ import './board.css';
 import { SkillIcon } from '../SkillIcon';
 
 type Send = ScreenProps['send'];
-const SKULLS: Record<string, number> = { easy: 1, medium: 2, hard: 3 };
+const SKULLS: Record<string, number> = { easy: 1, medium: 2, hard: 3, nightmare: 4 };
+const DIFF_NAME: Record<Difficulty, string> = { easy: 'Easy', medium: 'Medium', hard: 'Hard', nightmare: 'Nightmare' };
+/** The difficulty's skulls (four for the nightmare) and its name beside them. */
+const Skulls = ({ d, level }: { d: Difficulty; level: number }) => <>
+  <span className="qb-skulls"><Pips n={SKULLS[d] ?? 1} max={d === 'nightmare' ? 4 : 3} icon="☠" tone="bad" tip={[DIFF_NAME[d], `Level ${level}`]} /></span>
+  <span className={`qb-diff d-${d}`}>{DIFF_NAME[d]}</span>
+</>;
+/** D-0804: a standing nightmare's clock, written on the card (not hover-only). */
+const staysText = (s: GameState, q: Quest): string => { const n = weeksLeft(s, q) ?? 0; return n <= 1 ? 'Stays: last week' : `Stays: ${n} weeks left`; };
+function Stays({ s, q }: { s: GameState; q: Quest }) {
+  return <span className="qb-stays" data-testid="stays" {...tip(['Stays on the board', `${staysText(s, q).replace('Stays: ', '')}`, 'A win or the end of its weeks brings a new one; a failed try leaves it, less what it brought home'])}>
+    <span aria-hidden="true">⏳</span>{staysText(s, q)}</span>;
+}
+/** D-0804: a place the War Room's upgrades open, while it is not on the board: the upgrade that opens it, written. */
+function LockedCard({ l, small }: { l: LockedPlace; small?: boolean }) {
+  return (
+    <div className={`qb-locked${small ? ' small' : ''}${l.next ? ' next' : ''}`} data-testid="locked-place" data-diff={l.difficulty}>
+      <span className="qb-lhead"><span aria-hidden="true">{l.next ? '⏳' : '🔒'}</span><b>{l.title}</b></span>
+      <span className="qb-lline">{l.line}</span>
+      {!small && l.difficulty === 'nightmare' && !l.next && <span className="qb-lline">A new one after a win, or after {P.quest.nightmareWeeks} weeks</span>}
+    </div>
+  );
+}
 /** Display bands for the poster's risk badges (display only, no rule): red from these shares of the test runs. */
 const HURT_RED = 0.5, DEATH_RED = 0.1;
 
@@ -86,7 +109,7 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
   const sims = est.sims?.of ? `from ${est.sims.of} test fights` : null, who = first(s, sq), gate = gateChance(s, q, sq);
   const body = <>
     <span className="qb-band">
-      <span className="qb-skulls"><Pips n={SKULLS[q.difficulty] ?? 1} max={3} icon="☠" tone="bad" tip={[`${q.difficulty === 'easy' ? 'Easy' : q.difficulty === 'medium' ? 'Medium' : 'Hard'}`, `Level ${q.level}`]} /></span>
+      <Skulls d={q.difficulty} level={q.level} />
       <StarRow n={q.star} size="xs" tip={[`Quest star ${starNum(q.star)}`, `Level ${q.level}`]} />
       <span className="qb-size" {...tip([`Squad of ${q.size}`])}><span aria-hidden="true">👤</span><b>{q.size}</b></span>
     </span>
@@ -102,6 +125,7 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
     <span className="qb-text">
       <span className="qb-title">{q.title}</span>
       <span className="qb-hook" {...tip([q.hook])}>{q.hook}</span>
+      {q.stands != null && <Stays s={s} q={q} />}
     </span>
     <Path s={s} q={q} sq={sq} />
     <span className="qb-foot">
@@ -119,7 +143,7 @@ function Poster({ s, q, picked, c, send, wide }: { s: GameState; q: Quest; picke
       </span>
     </span>
   </>;
-  const cls = `qb-poster${picked ? ' sel' : ''}${wide ? ' wide' : ''}${q.targeted ? ' targeted' : ''}`;
+  const cls = `qb-poster${picked ? ' sel' : ''}${wide ? ' wide' : ''}${q.targeted ? ' targeted' : ''}${q.difficulty === 'nightmare' ? ' nightmare' : ''}`;
   return c && !picked
     ? <button type="button" className={cls} data-testid="poster" data-diff={q.difficulty} onClick={() => send(c)} aria-label={`${q.title}: ${c.label}`}>{body}</button>
     : <div className={cls} data-testid="poster" data-diff={q.difficulty} aria-current={picked || undefined}>{body}</div>;
@@ -130,9 +154,9 @@ function QuestTab({ s, q, c, send }: { s: GameState; q: Quest; c?: Choice; send:
   const sq = squadFor(s, q), est = estimateQuest(s, q, sq), gate = gateChance(s, q, sq);
   return (
     <button type="button" className="qb-qtab" data-testid="quest-tab" data-diff={q.difficulty} disabled={!c} onClick={() => c && send(c)} {...tip([q.title, c?.label ?? 'not enough mercs free'], { named: true })}>
-      <span className="qb-skulls"><Pips n={SKULLS[q.difficulty] ?? 1} max={3} icon="☠" tone="bad" tip={[`Level ${q.level}`]} /></span>
+      <span className="qb-qpips"><Skulls d={q.difficulty} level={q.level} /></span>
       <span className="qb-qtitle">{q.title}</span>
-      <span className="qb-qgold"><span aria-hidden="true">🪙</span>{num(questGold(q))}</span>
+      <span className="qb-qgold"><span aria-hidden="true">🪙</span>{num(questGold(q))}{q.stands != null && <b className="qb-qstays">⏳ {staysText(s, q).replace('Stays: ', '')}</b>}</span>
       <Ring size="sm" pct={est.win * 100} tip={[`Win ${pct(est.win)}`, gate < 1 ? `passes the checks that end it ${pct(gate)}` : null]} />
     </button>
   );
@@ -230,7 +254,7 @@ function SquadPanel({ s, q, cs, send }: { s: GameState; q: Quest; cs: Choice[]; 
 export function Board({ s, cs, send }: ScreenProps) {
   const plan = s.quest.plan, sel = s.quest.board.find(q => q.id === plan.quest);
   const skip = byId(cs, 'skip'), wp = byId(cs, 'weekplan'), pick = (q: Quest) => findChoice(cs, 'selectQuest', x => x.quest === q.id);
-  const t = s.quest.target, targetOn = targetingOpen(s) && (t.kinds.length > 0 || !!t.good), wv = worldView(s);
+  const t = s.quest.target, targetOn = targetingOpen(s) && (t.kinds.length > 0 || !!t.good), wv = worldView(s), locked = lockedPlaces(s);
   // what the screen shows itself (the tray holds the unit card); the rest of the list stays reachable in Rest
   const shown = new Set(['weekplan', 'skip', 'ok', 'fill']);
   for (const c of cs) if (c.cmd.t === 'open' && c.cmd.screen === 'merc') shown.add(c.id); // level-up stays in Rest (the tray's photos carry no buttons)
@@ -250,14 +274,16 @@ export function Board({ s, cs, send }: ScreenProps) {
         <>
           <div className="qb-top">
             <Poster s={s} q={sel} picked wide send={send} />
-            <span className="qb-tabs">{s.quest.board.filter(q => q.id !== sel.id).map(q => <QuestTab key={q.id} s={s} q={q} c={pick(q)} send={send} />)}</span>
+            <span className="qb-tabs">{s.quest.board.filter(q => q.id !== sel.id).map(q => <QuestTab key={q.id} s={s} q={q} c={pick(q)} send={send} />)}
+              {locked.map(l => <LockedCard key={l.difficulty} l={l} small />)}</span>
           </div>
           <SquadPanel s={s} q={sel} cs={cs} send={send} />
           <Rest cs={cs} send={send} handled={HANDLED} skip={[...shown]} />
         </>
       ) : (
         <>
-          <div className="qb-posters">{s.quest.board.map(q => <Poster key={q.id} s={s} q={q} picked={false} c={pick(q)} send={send} />)}</div>
+          <div className={`qb-posters c${s.quest.board.length}${locked.length ? ' locks' : ''}`}>{s.quest.board.map(q => <Poster key={q.id} s={s} q={q} picked={false} c={pick(q)} send={send} />)}
+            {locked.length > 0 && <div className="qb-locks">{locked.map(l => <LockedCard key={l.difficulty} l={l} />)}</div>}</div>
           <Rest cs={cs} send={send} handled={HANDLED} skip={[...shown]} />
         </>
       )}

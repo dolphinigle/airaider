@@ -20,7 +20,7 @@ import type { Choice, Command, Difficulty, GameState, Merc, PrestigeEntry, Relic
 import type { NodeDef } from '../engine/base/tree';
 import {
   P, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, jobOf, libraryOpen, nodeState,
-  power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, FORGE, forgeNeed, forgeSkill, forgeWork, forgerOf,
+  power, prestigeFree, relicIn, researchOpen, effLevel, slotScore, slotWants, squadSize, treeOf, wage, NEED_OF, RELIC_NODE, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE, FORGE, forgeNeed, forgeSkill, forgeWork, forgerOf,
   baseLevel, lessonFor, lessonStatus, lessonsOf, placesLeft, skillCap, starCap, studentsOf, teachable, trainersOf, awayIds,
   rungsPaid, bestForger, firstDraft, firstType, skillLean, typeLeans, unitStar, unitWorth, forgeOpen, forgePreview, normDraft, equipEffect, fitsSlot, slotAsk, slotFits,
   PIT, bestBase, captiveMatches, captiveNear, findCaptive, pensOpen, pitOutput, pitStudents,
@@ -58,6 +58,8 @@ export const HABITS = {
   forgeSlot: 72,          // D-0802: the Forger's place while a Material with an order waits on the Forge (none otherwise)
   forgeUpgrade: 60,       // D-0802 item 9: a Forge tier step or named upgrade while a held Material needs more work than the Forge puts out
   bedsWant: 85,           // D-0799: the Infirmary's Patient beds upgrade, an early buy (the beds heal injuries)
+  hardWant: 88,           // D-0804: the War Room's Hard quests upgrade, an early buy (the hard quest is won about 93% and pays the most a week)
+  nightmareWant: 80,      // D-0804: the War Room's Nightmare quests upgrade, bought once it is affordable (a fourth, richest card)
   enableScore: 66,        // re-enabling a disabled entry ranks with a new need research
   noHandsCut: 40,         // a building with a Job scores this much less while no hand is spare to work it
   wallPush: 45,           // score added to buys that make the goods the top goal lacks
@@ -1633,6 +1635,10 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
   // D-0760 (E-0340), D-0780: a building below its place tier (a Morale building serving with nobody in it, the Market's small stall) counts
   // as staffed: its tier step opens the worker place (and the next items), so it is not scored as a dead building's
   const staffed = !bs.jobs.length || staffedBuildings(s).has(b) || bs.tier < placeTier(b);
+  if (n.id === HARD_NODE) return HABITS.hardWant; // D-0804: the War Room's board upgrades, above its avenue weight (a board card, not a spec)
+  if (n.id === NIGHTMARE_NODE) return HABITS.nightmareWant;
+  // D-0804: the War Room's steps to tier 3 are the way to the Nightmare quests upgrade: wanted a little below it once Hard quests stands
+  if (b === 'War Room' && kind === 'tier' && (n.id === 't2' || n.id === 't3') && (bs.nodes[HARD_NODE] ?? 0) > 0 && !bs.nodes[NIGHTMARE_NODE]) return HABITS.nightmareWant - 10;
   if (AVENUE_OF[b]) { const v = avenueNode(s, b, kind, staffed); if (v != null) return v; } // the gold avenues' upgrades are the player's spec (D-0409)
   // hands are worth a top buy while they come cheap; a room past a few weeks of wages waits behind the Morale buys
   // (a housing tier step is bought once, so its price never holds it back: E-0039 r3, late Jobs waited on the T4 rooms)

@@ -502,7 +502,7 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
     s.gold = -1;
     expect(canBuyWare(s, s.quest.market.find(x => !x.sold)!)).toBe(false); // in debt: no buying
   });
-  it('D-0795: at most one plain Unknown a week, about P.roster.marketTicket.none of weeks with no Trader and .trader with one; premiums only with a Trader', async () => {
+  it('D-0795, D-0811: at most one plain Unknown a week, about P.roster.marketTicket.none of weeks with no Trader and the tier\'s .trader with one; premiums only with a Trader', async () => {
     const { restockMarket } = await import('../src/engine/roster');
     const { seedRng } = await import('../src/engine/rng');
     const s = game();
@@ -521,7 +521,9 @@ describe('quests.md checklist: the Inn\'s odds and the Market (roster side)', ()
     const none = rate(0), with1 = rate(2);
     expect(none.most).toBe(1); expect(with1.most).toBe(1);
     expect(Math.abs(none.plain - P.roster.marketTicket.none)).toBeLessThan(0.02);
-    expect(Math.abs(with1.plain - P.roster.marketTicket.trader)).toBeLessThan(0.03);
+    expect(Math.abs(with1.plain - P.roster.marketTicket.trader[2]!)).toBeLessThan(0.03); // tier 4
+    for (const [tier, k] of [[2, 0], [3, 1]] as const) { s.base.buildings.Market.tier = tier; expect(Math.abs(rate(2).plain - P.roster.marketTicket.trader[k]!)).toBeLessThan(0.03); }
+    s.base.buildings.Market.tier = 4;
     expect(none.prem).toBe(0);
     expect(Math.abs(with1.prem - 4 * P.roster.marketTicket.premium)).toBeLessThan(0.06); // a chance a Market tier
     expect(restockMarket(s).filter(w => w.kind === 'goods' && !w.premium).length).toBeGreaterThanOrEqual(P.start.marketWares - 1);

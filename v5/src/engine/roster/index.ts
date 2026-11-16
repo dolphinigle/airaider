@@ -40,7 +40,7 @@ import { pushFind, rareReveal } from './finds';
 import { marketMult } from '../calendar';
 import { medicineOut } from '../stock';
 import { YARD, applyCaptiveCommand, captiveChoices, captivePrice, freePens, penCap as penCapOf, pensFull } from './captives';
-import { FORGE, NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, goodValue, houseUnit, needItems, ownGoods, slotName } from '../base';
+import { FORGE, NEED_OF, activeNodes, activeSlots, buildingOutput, evictUnit, freeRooms, goodValue, houseUnit, needItems, ownGoods, placeTier, slotName } from '../base';
 
 export function newRoster(): RosterState {
   return { mercs: [], thralls: [], pens: [], tickets: [], met: [], relics: [], materials: [], fallen: [] };
@@ -779,7 +779,7 @@ export function restockMarket(s: GameState): Ware[] {
   }
   const worked = buildingOutput(s, 'Market') > 0, odds = ro.marketTicket;
   // D-0795: at most one plain Unknown a week, by chance; it takes the last of the week's wares' places
-  const ticketAt = chance(r, worked ? odds.trader : odds.none) ? P.start.marketWares - 1 : -1;
+  const ticketAt = chance(r, worked ? traderTicketChance(mt) : odds.none) ? P.start.marketWares - 1 : -1; // D-0811: by the Market's tier with a Trader
   // E-0353 (D-0802): the week's wares are distinct goods, none already on the stall (the standing goods included); a repeat only
   // when fewer goods are eligible than wares (a tier-3 stall had sold "Water x5" three times)
   const onStall = new Set<string>(standing), fresh = (xs: typeof goods): typeof goods => xs.filter(g => !onStall.has(g.name));
@@ -807,10 +807,14 @@ export function restockMarket(s: GameState): Ware[] {
   }
   return out;
 }
-/** D-0795: the stall's line on how often an Unknown turns up, for both UIs (the numbers are P.roster.marketTicket's). */
-export const marketTicketText = (): string => {
-  const o = P.roster.marketTicket, pc = (x: number): string => `${Math.round(x * 100)}%`;
-  return `Strangers turn up rarely, more often with a Trader: an Unknown ${pc(o.none)} of weeks with no Trader, ${pc(o.trader)} with one; with a Trader each Market tier also brings a premium ${pc(o.premium)} of weeks. Anyone can buy one that shows.`;
+/** D-0811: the chance a Trader at work brings the week's plain Unknown, by the Market's tier (P.roster.marketTicket.trader for tiers 2 / 3 / 4; below tier 2 the first). */
+export const traderTicketChance = (tier: number): number => { const t = P.roster.marketTicket.trader; return t[Math.min(t.length - 1, Math.max(0, tier - 2))]!; };
+/** D-0795, D-0811: the stall's line on how often an Unknown turns up, for both UIs (the numbers are P.roster.marketTicket's; with a state, this Market tier's chance). */
+export const marketTicketText = (s?: GameState): string => {
+  const o = P.roster.marketTicket, pc = (x: number): string => `${Math.round(x * 100)}%`, tier = s?.base.buildings.Market?.tier;
+  const byTier = o.trader.map((x, k) => `${pc(x)} at tier ${k + 2}`).join(', ');
+  const now = tier != null && tier >= placeTier('Market') ? ` (this Market, tier ${tier}: ${pc(traderTicketChance(tier))})` : '';
+  return `Strangers turn up rarely without a Trader, often with one: an Unknown ${pc(o.none)} of weeks with no Trader; with one ${byTier}${now}; with a Trader each Market tier also brings a premium ${pc(o.premium)} of weeks. Anyone can buy one that shows.`;
 };
 
 /**

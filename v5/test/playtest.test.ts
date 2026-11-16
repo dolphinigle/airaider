@@ -422,8 +422,7 @@ describe('E-0043 playtest round 9 fixes', () => {
     expect(housingFull(s, 'room')).toMatch(/buy a room at the Dormitory/);
     const cq = makeBuilding('Captive Quarters', 9);
     s.base.buildings['Captive Quarters'] = cq;
-    expect(housingFull(s, 'cell')).toMatch(/buy a cell at the Captive Quarters/);
-    cq.nodes.room = 2; // cells 3 and 4 bought: the tier-1 cells all stand
+    // D-0809 (cells 2 at build, none more at tier 1): a tier-1 Captive Quarters is full at its build and names tier 2, never a cell to buy
     expect(housingFull(s, 'cell')).toMatch(/the next cell opens at Captive Quarters Tier 2/);
     s.base.buildings.Dormitory!.nodes.room = 4; // rooms 5–8 bought at tier 1
     expect(housingFull(s, 'room')).toMatch(/the next room opens at Dormitory Tier 2/);
