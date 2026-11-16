@@ -87,7 +87,8 @@ export interface Handling { masters: number; thralls: number; handled: number; s
 export function handling(s: GameState, masters = mastersAtWork(s)): Handling {
   const thralls = s.roster.thralls.length, handled = Math.min(thralls, masters * P.captives.thrallsPerMaster), share = handledShare(masters, thralls);
   const who = `${masters} Thrall master${masters === 1 ? '' : 's'}`;
-  const text = !thralls ? `${who}, no thralls to handle (one handles ${P.captives.thrallsPerMaster})`
+  const text = !s.base.buildings[TORTURE] ? `No ${TORTURE}: ${thralls ? `the ${thralls} thrall${thralls === 1 ? ' gets' : 's get'} no Discipline` : 'no Discipline yet'} (its Thrall masters handle ${P.captives.thrallsPerMaster} thralls each)`
+    : !thralls ? `${who}, no thralls to handle (one handles ${P.captives.thrallsPerMaster})`
     : `${who} handle${masters === 1 ? 's' : ''} ${handled} of ${thralls} thrall${thralls === 1 ? '' : 's'}: Discipline at ${Math.round(share * 100)}%`;
   return { masters, thralls, handled, share, text };
 }
