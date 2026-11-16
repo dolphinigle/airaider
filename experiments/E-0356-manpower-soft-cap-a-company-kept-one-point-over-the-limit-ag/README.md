@@ -19,7 +19,14 @@ one at the limit on any seed, 3 is too light (try 4, 5); if the one-over company
 
 ## Setup
 
-Exactly what was run, so someone else could rerun it: the build, scripts in this folder, prompts, models, seeds, sample size, judges.
+Branch `code/manpower-soft-cap` at ee33fc272 (the soft cap, `P.base.thrallHousing` 0.5 per D-0843, D-0845's mercs-only Jobs). `compare.ts`
+(this folder) plays the auto-player on the golden seeds 1-6 for 60 weeks twice: its manpower line at the limit (`HABITS.overManpower` 0,
+the shipped player: it never goes over by choice) and one point over (1: it hires and upgrades up to one point past the limit, all
+game). Per seed at weeks 20 and 60 it prints quests won (and hard ones), the gold the quests paid so far, gold held, the mercs' mean
+working level (their level held to what Morale supports after the overage) and mean level, Prestige rungs paid, manpower used / limit,
+the levels lost then, and the weeks spent over so far. Run from `v5/`, inside the heavy lock:
+`npx tsx ../experiments/E-0356-*/compare.ts --weeks 60 [--set prestige.manpower.overLevels=4] --json raw/olN.json`. The same switch
+works for the bench: `AIRAIDER_OVER_MANPOWER=1 npm run -s cli -- bench --seeds 6 --weeks 60`. Three runs: overLevels 3, 4, 5.
 
 ## Result
 

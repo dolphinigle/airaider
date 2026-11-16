@@ -39,7 +39,7 @@ import { itemDrawShare, needItems, needServing, openSlots, seedGold, servedItems
 export const HABITS = {
   // E-0356 (D-0840): the auto-player's own manpower line is the limit + this. 0: it treats the limit as full and never goes over by
   // choice. The "always over" comparison sets AIRAIDER_OVER_MANPOWER=1 (hires and upgrades up to one point over, all game) and
-  // compares the golden seeds against 0 (`AIRAIDER_OVER_MANPOWER=1 npm run -s cli -- bench --seeds 1-6 --weeks 60`).
+  // compares the golden seeds against 0 (`AIRAIDER_OVER_MANPOWER=1 npm run -s cli -- bench --seeds 6 --weeks 60`).
   overManpower: Number(globalThis.process?.env?.AIRAIDER_OVER_MANPOWER ?? 0) || 0,
   minWin: 0.6,            // takes a quest only if the estimate clears it at least this often
   injuryCost: 0.5,        // a merc downed costs this × the easy quest's budget in the quest's value

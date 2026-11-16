@@ -13,7 +13,7 @@ import { useState, type ReactNode } from 'react';
 import { faceKey, useSpeakOnShow } from '../voice';
 import type { GameState, Merc, ReportSkillUp, RungPaid, WorkLine } from '../../engine/types';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, RESOURCE_GLYPH, RUNG_GLYPH, decayText, luckText, qualityText, askedBy, relicSlotGuide, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, reportTalk, rungsPaid, standingAt, type PrestigeBar } from '../../engine/index';
+import { NEED_OF, P, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, luckText, qualityText, askedBy, relicSlotGuide, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, reportTalk, rungsPaid, standingAt, type PrestigeBar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, buildingImg, byId, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TicketChips } from '../icons';
@@ -205,7 +205,7 @@ function MoraleList({ s }: { s: GameState }) {
   const r = s.report!;
   return (
     <div className="wr-mlist">{r.morale.map(x => {
-      const m = unitById(s, x.unit), word = m?.thrall ? 'Terror' : 'Morale', ic = m?.thrall ? '⛓' : '🙂', need = P.morale.forLevel[x.level + 1];
+      const m = unitById(s, x.unit), word = m?.thrall ? 'Terror' : 'Morale', ic = m?.thrall ? '⛓' : '🙂', nx = m ? moraleNeed(m, x.level + 1) : (P.morale.forLevel[x.level + 1] ?? Infinity), need = Number.isFinite(nx) ? nx : undefined; // D-0840: higher while over the manpower limit
       return (
         <span key={x.unit} className={`wr-mrow${m?.thrall ? ' thrall' : ''}`} data-testid="morale-row">
           {m ? <PortraitCard m={m} size="xs" level={false} /> : null}
