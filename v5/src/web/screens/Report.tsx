@@ -397,16 +397,15 @@ function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
   if (i >= n) return null;
   const close = () => { saveSeen({ seed: s.seed, week: r.week, done: i + 1 }); setI(i + 1); };
   if (forged && i === 0) {
-    const f = r.forged!, by = unitById(s, f.by), luck = luckText(forged.craftsmanship, f.expected);
+    const f = r.forged!, by = unitById(s, f.by), luck = luckText(forged.craftsmanship, f.expected), open = askedBy(s, forged.type).open;
     return (
-      <RewardPopup key="forge" open onClose={close} testid="forge-popup" loud sound="success" button="Nice!" wide
-        title={<>🔨 The Forge made a relic</>} art={<TypeIcon type={forged.type} />} headline={`${forged.name}: ${forged.type}, Craftsmanship ${starNum(forged.craftsmanship)}`}
-        lines={[
-          `${luck === 'lucky' ? 'Lucky!' : luck === 'unlucky' ? 'Unlucky' : 'About as expected'} (expected ${f.expected}★) · ${forged.qualities.map(qualityText).join(', ')}${forged.traits.length ? ` · ${forged.traits.join(', ')}` : ''}`,
-          `${by?.name ?? 'The Forger'}'s work ${num(f.work)} of the ${num(f.need)} the Material needed${f.work + 1e-9 >= f.need ? ': met' : ''} · ${f.gold} gold`,
-          forged.slot ? null : `It waits loose in the stock (place it from the Forge or Stock): ${askedBy(s, forged.type).open ? `${askedBy(s, forged.type).open} empty slot${askedBy(s, forged.type).open > 1 ? 's' : ''} take a ${forged.type} now` : `no empty slot takes a ${forged.type} now`}.`,
-          ...relicSlotGuide(s),
-        ]} />
+      <RewardPopup key="forge" open onClose={close} testid="forge-popup" loud compact sound="success" button="Nice!"
+        title={<>The Forge made a relic</>} art={<TypeIcon type={forged.type} />} headline={`${forged.name}: ${forged.type}, Craftsmanship ${starNum(forged.craftsmanship)}`}>
+        <p className="rwp-line">{`${luck === 'lucky' ? 'Lucky!' : luck === 'unlucky' ? 'Unlucky' : 'About as expected'} (expected ${f.expected}★) · ${forged.qualities.map(qualityText).join(', ')}${forged.traits.length ? ` · ${forged.traits.join(', ')}` : ''}`}</p>
+        <p className="rwp-line">{`${by?.name ?? 'The Forger'}'s work ${num(f.work)} of the ${num(f.need)} the Material needed${f.work + 1e-9 >= f.need ? ': met' : ''} · ${f.gold} gold`}</p>
+        {!forged.slot && <p className="rwp-line">{`It waits loose in the stock (place it from the Forge or Stock): ${open ? `${open} empty slot${open > 1 ? 's' : ''} take a ${forged.type} now` : `no empty slot takes a ${forged.type} now`}.`}</p>}
+        <div><p className="rwp-line sub">Where a relic goes:</p><ul className="rwp-list" data-testid="forge-popup-guide">{relicSlotGuide(s).map(x => <li key={x}>{x}</li>)}</ul></div>
+      </RewardPopup>
     );
   }
   const j = i - (forged ? 1 : 0);
