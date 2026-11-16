@@ -1,0 +1,238 @@
+{
+ "northerner-man/bulge-A": {
+  "name": "Nordic Dane-axe reaver",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Two-handed heavy",
+  "furry": false,
+  "body": "a towering bara build: a huge barrel chest with thick round pecs, a broad solid belly over a heavy waist, massive arms and thick legs, thick red body hair across his chest, belly and forearms",
+  "face": "a Nordic Viking face: a wild mane of copper-red hair tied back in a thick braid, a full braided copper-red beard, ruddy fair skin with freckles on the shoulders, bright ice-blue eyes, a broad nose, a big weathered mature face",
+  "details": "a silver ring on one braid of the beard, an old axe scar across one pec",
+  "clothes": "a heavy grey wolf-fur mantle pinned at one shoulder over his bare hairy chest, iron arm rings, a wide studded leather belt, low-slung undyed wool work trousers held up by the belt, with a subtle bulge at the crotch, cross-gartered with red leather strips from ankle to knee, fur-topped leather boots",
+  "gear": "a long-hafted Dane axe with a wide crescent iron blade",
+  "colors": [
+   [
+    "copper red",
+    "#b4532a"
+   ],
+   [
+    "wolf grey",
+    "#8a8d91"
+   ],
+   [
+    "undyed wool",
+    "#d9cdb4"
+   ]
+  ],
+  "persona": "Boisterous bruiser",
+  "personality": "loud, jolly, fearless, quick to hug and quicker to brawl; toasts every enemy he knocks down",
+  "expression": "a huge open-mouthed laugh, eyes bright",
+  "height_cm": 188,
+  "faces": {
+   "happy": "a roaring belly laugh, the chin tipped up, the beard bristling",
+   "serious": "the grin gone flat, the brows down hard, the beard bristling, a low growl",
+   "shocked": "cartoon: the eyes turned to big white circles, the beard puffed out, the jaw dropped"
+  },
+  "poses": {
+   "splash": "feet set wide, the Dane axe planted head-down beside his boots with both fists stacked on the haft end, the fur mantle swept back, leaning in and roaring with laughter at the viewer",
+   "idle": "side-on to the right with his feet set wide, the Dane axe held upright at his side in his right fist, its blade by his head, his left fist loose at his belt, a big grin",
+   "windup": "feet set wide, both fists on the haft, the Dane axe drawn back upright across his body, the blade by his left cheek, roaring",
+   "attack": "stepping in from the left with his feet wide, both hands swinging the Dane axe in a long level arc to the right, the crescent blade at full reach ending inside the box, the fur mantle flying, laughing",
+   "hurt": "rocked back onto his rear foot, the Dane axe held upright before his chest, grimacing through a grin, the mantle pin torn loose, the cross-garters snapped and one trouser leg torn at the knee, the belt still fastened",
+   "victory": "feet apart, the Dane axe planted head-down beside him under his left hand, his right fist punched up to head height, roaring with laughter",
+   "serious": "feet planted wide, the Dane axe gripped upright in both fists in front of him, the blade by his face, the grin gone, glaring right past the blade",
+   "leisure": "standing with his feet apart, the Dane axe leaning upright against his shoulder, one drinking horn of mead raised in a toast at chest height, laughing",
+   "rest": {
+    "pose": "sitting cross-legged on the ground, the Dane axe standing upright against his shoulder, one roast leg of mutton in his fist",
+    "a": "a huge bite off the mutton",
+    "b": "chewing, grinning, grease on his beard"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "standing with his feet apart, the Dane axe slung on his back, splitting one short log standing on end at his feet with a hand axe",
+    "a": "the hand axe drawn up beside his head, the short log whole and standing on end at his feet",
+    "b": "the hand axe struck down, the short log split in two at his feet"
+   }
+  },
+  "_kit": [
+   "Dane axe"
+  ]
+ },
+ "northerner-man/bulge-B": {
+  "name": "Nordic Dane-axe reaver",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Two-handed heavy",
+  "furry": false,
+  "body": "a towering bara build: a huge barrel chest with thick round pecs, a broad solid belly over a heavy waist, massive arms and thick legs, thick red body hair across his chest, belly and forearms",
+  "face": "a Nordic Viking face: a wild mane of copper-red hair tied back in a thick braid, a full braided copper-red beard, ruddy fair skin with freckles on the shoulders, bright ice-blue eyes, a broad nose, a big weathered mature face",
+  "details": "a silver ring on one braid of the beard, an old axe scar across one pec",
+  "clothes": "a heavy grey wolf-fur mantle pinned at one shoulder over his bare hairy chest, iron arm rings, a wide studded leather belt, undyed wool trousers, roomy in the leg, the cloth at the crotch softly filled out round and full, smooth, with no seam or shape drawn on it, cross-gartered with red leather strips from ankle to knee, fur-topped leather boots",
+  "gear": "a long-hafted Dane axe with a wide crescent iron blade",
+  "colors": [
+   [
+    "copper red",
+    "#b4532a"
+   ],
+   [
+    "wolf grey",
+    "#8a8d91"
+   ],
+   [
+    "undyed wool",
+    "#d9cdb4"
+   ]
+  ],
+  "persona": "Boisterous bruiser",
+  "personality": "loud, jolly, fearless, quick to hug and quicker to brawl; toasts every enemy he knocks down",
+  "expression": "a huge open-mouthed laugh, eyes bright",
+  "height_cm": 188,
+  "faces": {
+   "happy": "a roaring belly laugh, the chin tipped up, the beard bristling",
+   "serious": "the grin gone flat, the brows down hard, the beard bristling, a low growl",
+   "shocked": "cartoon: the eyes turned to big white circles, the beard puffed out, the jaw dropped"
+  },
+  "poses": {
+   "splash": "feet set wide, the Dane axe planted head-down beside his boots with both fists stacked on the haft end, the fur mantle swept back, leaning in and roaring with laughter at the viewer",
+   "idle": "side-on to the right with his feet set wide, the Dane axe held upright at his side in his right fist, its blade by his head, his left fist loose at his belt, a big grin",
+   "windup": "feet set wide, both fists on the haft, the Dane axe drawn back upright across his body, the blade by his left cheek, roaring",
+   "attack": "stepping in from the left with his feet wide, both hands swinging the Dane axe in a long level arc to the right, the crescent blade at full reach ending inside the box, the fur mantle flying, laughing",
+   "hurt": "rocked back onto his rear foot, the Dane axe held upright before his chest, grimacing through a grin, the mantle pin torn loose, the cross-garters snapped and one trouser leg torn at the knee, the belt still fastened",
+   "victory": "feet apart, the Dane axe planted head-down beside him under his left hand, his right fist punched up to head height, roaring with laughter",
+   "serious": "feet planted wide, the Dane axe gripped upright in both fists in front of him, the blade by his face, the grin gone, glaring right past the blade",
+   "leisure": "standing with his feet apart, the Dane axe leaning upright against his shoulder, one drinking horn of mead raised in a toast at chest height, laughing",
+   "rest": {
+    "pose": "sitting cross-legged on the ground, the Dane axe standing upright against his shoulder, one roast leg of mutton in his fist",
+    "a": "a huge bite off the mutton",
+    "b": "chewing, grinning, grease on his beard"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "standing with his feet apart, the Dane axe slung on his back, splitting one short log standing on end at his feet with a hand axe",
+    "a": "the hand axe drawn up beside his head, the short log whole and standing on end at his feet",
+    "b": "the hand axe struck down, the short log split in two at his feet"
+   }
+  },
+  "_kit": [
+   "Dane axe"
+  ]
+ },
+ "northerner-man/bulge-C": {
+  "name": "Nordic Dane-axe reaver",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Two-handed heavy",
+  "furry": false,
+  "body": "a towering bara build: a huge barrel chest with thick round pecs, a broad solid belly over a heavy waist, massive arms and thick legs, thick red body hair across his chest, belly and forearms",
+  "face": "a Nordic Viking face: a wild mane of copper-red hair tied back in a thick braid, a full braided copper-red beard, ruddy fair skin with freckles on the shoulders, bright ice-blue eyes, a broad nose, a big weathered mature face",
+  "details": "a silver ring on one braid of the beard, an old axe scar across one pec",
+  "clothes": "a heavy grey wolf-fur mantle pinned at one shoulder over his bare hairy chest, iron arm rings, a wide studded leather belt, heavy undyed wool trousers, roomy at the hips and seat, with a generous full fit at the front of the crotch, the thick cloth draping smoothly over the fullness, cross-gartered with red leather strips from ankle to knee, fur-topped leather boots",
+  "gear": "a long-hafted Dane axe with a wide crescent iron blade",
+  "colors": [
+   [
+    "copper red",
+    "#b4532a"
+   ],
+   [
+    "wolf grey",
+    "#8a8d91"
+   ],
+   [
+    "undyed wool",
+    "#d9cdb4"
+   ]
+  ],
+  "persona": "Boisterous bruiser",
+  "personality": "loud, jolly, fearless, quick to hug and quicker to brawl; toasts every enemy he knocks down",
+  "expression": "a huge open-mouthed laugh, eyes bright",
+  "height_cm": 188,
+  "faces": {
+   "happy": "a roaring belly laugh, the chin tipped up, the beard bristling",
+   "serious": "the grin gone flat, the brows down hard, the beard bristling, a low growl",
+   "shocked": "cartoon: the eyes turned to big white circles, the beard puffed out, the jaw dropped"
+  },
+  "poses": {
+   "splash": "feet set wide, the Dane axe planted head-down beside his boots with both fists stacked on the haft end, the fur mantle swept back, leaning in and roaring with laughter at the viewer",
+   "idle": "side-on to the right with his feet set wide, the Dane axe held upright at his side in his right fist, its blade by his head, his left fist loose at his belt, a big grin",
+   "windup": "feet set wide, both fists on the haft, the Dane axe drawn back upright across his body, the blade by his left cheek, roaring",
+   "attack": "stepping in from the left with his feet wide, both hands swinging the Dane axe in a long level arc to the right, the crescent blade at full reach ending inside the box, the fur mantle flying, laughing",
+   "hurt": "rocked back onto his rear foot, the Dane axe held upright before his chest, grimacing through a grin, the mantle pin torn loose, the cross-garters snapped and one trouser leg torn at the knee, the belt still fastened",
+   "victory": "feet apart, the Dane axe planted head-down beside him under his left hand, his right fist punched up to head height, roaring with laughter",
+   "serious": "feet planted wide, the Dane axe gripped upright in both fists in front of him, the blade by his face, the grin gone, glaring right past the blade",
+   "leisure": "standing with his feet apart, the Dane axe leaning upright against his shoulder, one drinking horn of mead raised in a toast at chest height, laughing",
+   "rest": {
+    "pose": "sitting cross-legged on the ground, the Dane axe standing upright against his shoulder, one roast leg of mutton in his fist",
+    "a": "a huge bite off the mutton",
+    "b": "chewing, grinning, grease on his beard"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "standing with his feet apart, the Dane axe slung on his back, splitting one short log standing on end at his feet with a hand axe",
+    "a": "the hand axe drawn up beside his head, the short log whole and standing on end at his feet",
+    "b": "the hand axe struck down, the short log split in two at his feet"
+   }
+  },
+  "_kit": [
+   "Dane axe"
+  ]
+ },
+ "northerner-man/bulge-D": {
+  "name": "Nordic Dane-axe reaver",
+  "race": "northerner",
+  "gender": "man",
+  "skill": "Two-handed heavy",
+  "furry": false,
+  "body": "a towering bara build: a huge barrel chest with thick round pecs, a broad solid belly over a heavy waist, massive arms and thick legs, thick red body hair across his chest, belly and forearms",
+  "face": "a Nordic Viking face: a wild mane of copper-red hair tied back in a thick braid, a full braided copper-red beard, ruddy fair skin with freckles on the shoulders, bright ice-blue eyes, a broad nose, a big weathered mature face",
+  "details": "a silver ring on one braid of the beard, an old axe scar across one pec",
+  "clothes": "a heavy grey wolf-fur mantle pinned at one shoulder over his bare hairy chest, iron arm rings, a wide studded leather belt, heavy undyed wool trousers, the front of the crotch pushed out round and full, the heavy cloth smooth over it and falling in soft folds below, cross-gartered with red leather strips from ankle to knee, fur-topped leather boots",
+  "gear": "a long-hafted Dane axe with a wide crescent iron blade",
+  "colors": [
+   [
+    "copper red",
+    "#b4532a"
+   ],
+   [
+    "wolf grey",
+    "#8a8d91"
+   ],
+   [
+    "undyed wool",
+    "#d9cdb4"
+   ]
+  ],
+  "persona": "Boisterous bruiser",
+  "personality": "loud, jolly, fearless, quick to hug and quicker to brawl; toasts every enemy he knocks down",
+  "expression": "a huge open-mouthed laugh, eyes bright",
+  "height_cm": 188,
+  "faces": {
+   "happy": "a roaring belly laugh, the chin tipped up, the beard bristling",
+   "serious": "the grin gone flat, the brows down hard, the beard bristling, a low growl",
+   "shocked": "cartoon: the eyes turned to big white circles, the beard puffed out, the jaw dropped"
+  },
+  "poses": {
+   "splash": "feet set wide, the Dane axe planted head-down beside his boots with both fists stacked on the haft end, the fur mantle swept back, leaning in and roaring with laughter at the viewer",
+   "idle": "side-on to the right with his feet set wide, the Dane axe held upright at his side in his right fist, its blade by his head, his left fist loose at his belt, a big grin",
+   "windup": "feet set wide, both fists on the haft, the Dane axe drawn back upright across his body, the blade by his left cheek, roaring",
+   "attack": "stepping in from the left with his feet wide, both hands swinging the Dane axe in a long level arc to the right, the crescent blade at full reach ending inside the box, the fur mantle flying, laughing",
+   "hurt": "rocked back onto his rear foot, the Dane axe held upright before his chest, grimacing through a grin, the mantle pin torn loose, the cross-garters snapped and one trouser leg torn at the knee, the belt still fastened",
+   "victory": "feet apart, the Dane axe planted head-down beside him under his left hand, his right fist punched up to head height, roaring with laughter",
+   "serious": "feet planted wide, the Dane axe gripped upright in both fists in front of him, the blade by his face, the grin gone, glaring right past the blade",
+   "leisure": "standing with his feet apart, the Dane axe leaning upright against his shoulder, one drinking horn of mead raised in a toast at chest height, laughing",
+   "rest": {
+    "pose": "sitting cross-legged on the ground, the Dane axe standing upright against his shoulder, one roast leg of mutton in his fist",
+    "a": "a huge bite off the mutton",
+    "b": "chewing, grinning, grease on his beard"
+   },
+   "work": {
+    "trade": "Athletics",
+    "pose": "standing with his feet apart, the Dane axe slung on his back, splitting one short log standing on end at his feet with a hand axe",
+    "a": "the hand axe drawn up beside his head, the short log whole and standing on end at his feet",
+    "b": "the hand axe struck down, the short log split in two at his feet"
+   }
+  },
+  "_kit": [
+   "Dane axe"
+  ]
+ }
+}

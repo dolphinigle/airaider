@@ -55,6 +55,13 @@ for i in cards.values():
 <p class="tags"><span class="chip her">{e(i["her"])}</span><span class="chip skin">{e(i["skin"])} skin</span>{chip(i)}</p></header>
 <div class="pics"><a href="{i["s"]}" target="_blank" rel="noopener"><img src="{i["s"]}" alt="splash and faces" loading="lazy"></a><a href="{i["sheet"]}" target="_blank" rel="noopener"><img src="{i["sheet"]}" alt="sprite sheet" loading="lazy"></a></div>
 <dl><dt>Face</dt><dd>{e(i["face"])}</dd><dt>Outfit</dt><dd>{e(i["clothes"])}</dd></dl></article>'''
-tpl = open(os.path.join(here, 'page-template.html')).read()
+# the bulge wording test (D-0588): run "bulge", four trouser wordings on the Nordic man's splash, beside s1
+BV = json.load(open(os.path.join(here, 'tests', 'bulge.json'))) if os.path.exists(os.path.join(here, 'tests', 'bulge.json')) else {}
+bul = ''
+for k, f, txt in [('s1', os.path.join(here, 'raw', 's1', 'northerner-man__two-handed-heavy-splash.png'), 'loose undyed wool trousers full at the front (as drawn in s1)')] + [(i.split('-')[-1], os.path.join(here, 'raw', 'bulge', i.replace('/', '__') + '-splash.png'), v['clothes'].split('belt, ')[1].split(', cross-gartered')[0]) for i, v in BV.items()]:
+    if not os.path.exists(f): continue
+    full = jpg(f, f'bulge-{k}-full.jpg', size=(390, 520), box=(0, 0, 768, 1024)); zoom = jpg(f, f'bulge-{k}-zoom.jpg', size=(360, 360), box=(200, 380, 560, 740))
+    bul += f'<figure class="bul"><img src="{zoom}" alt="crotch close-up {k}"><img src="{full}" alt="splash {k}" loading="lazy"><figcaption><b>{e(k)}</b> {e(txt)}</figcaption></figure>'
+tpl = open(os.path.join(here, 'page-template.html')).read().replace('{{BULGE}}', bul)
 open(os.path.join(out, 'index.html'), 'w').write(tpl.replace('{{GRID}}', grid).replace('{{SPRITES}}', spr).replace('{{DETAIL}}', det).replace('{{N}}', str(len(cards))))
 print(len(cards), 'cards')

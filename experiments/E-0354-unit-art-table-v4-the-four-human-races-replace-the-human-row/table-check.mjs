@@ -60,15 +60,15 @@ for (const t of files) {
     const c = {}; for (const r of rows) c[r[f]] = (c[r[f]] ?? 0) + 1;
     for (const [k, n] of Object.entries(qq)) if (Math.abs((c[k] ?? 0) - n) > 1) p.push(`${f} ${k}: ${c[k] ?? 0}, want ${n} (+-1)`);
   }
-  const HER = { northerner: { nordic: 22.5, slavic: 22.5 }, westerner: { european: 30, roman: 15 }, easterner: { japanese: 15, chinese: 15, korean: 15 }, southerner: { desert: 11.25, beach: 11.25, tribal: 11.25, indian: 11.25 } }[t.split('-')[0]];
+  const HER = { northerner: { nordic: 22.5, slavic: 22.5 }, westerner: { european: 30, roman: 15 }, easterner: { japanese: 15, chinese: 15, korean: 15 }, southerner: { desert: 9, beach: 9, tribal: 9, indian: 9, mediterranean: 9 } }[t.split('-')[0]];
   if (HER) {
     const c = {}; for (const r of rows) { if (!(r.heritage in HER)) p.push(`${r.key}: heritage "${r.heritage}" not one of ${Object.keys(HER).join(', ')}`); c[r.heritage] = (c[r.heritage] ?? 0) + 1; }
     for (const [k, n] of Object.entries(HER)) if (Math.abs((c[k] ?? 0) - n) > 1.5) p.push(`heritage ${k}: ${c[k] ?? 0}, want ${n} (+-1)`);
-    // dress culture (designer: "the chance A gets its culture dress DOUBLE the chance of other races getting A's dress culture"): weights own 2, each other race's culture 1, over the nine races
+    // dress culture: about 55% own (designer: "we want good fraction to have a "fitting" from-their-culture clothes. maybe 50-60%"), the rest spread over the other eight cultures
     const DRESS = ['northern', 'western', 'eastern', 'southern', 'elven', 'orcish', 'catfolk', 'wolfkin', 'dragonkin'], own = { northerner: 'northern', westerner: 'western', easterner: 'eastern', southerner: 'southern' }[t.split('-')[0]];
     const dc = {}; for (const r of rows) { if (!DRESS.includes(r.dress)) p.push(`${r.key}: dress "${r.dress}" not one of ${DRESS.join(', ')}`); dc[r.dress] = (dc[r.dress] ?? 0) + 1; }
-    for (const d of DRESS) { const n = dc[d] ?? 0, [lo, hi] = d === own ? [7, 11] : [2, 7]; if (n < lo || n > hi) p.push(`dress ${d}: ${n} rows, want ${d === own ? 'about 9 (own culture, 7-11)' : 'about 4-5 (2-7)'}`); }
-    if (t.startsWith('southerner')) { const sk = {}; for (const r of rows) sk[r.skin] = (sk[r.skin] ?? 0) + 1; for (const [k, n] of Object.entries({ brown: 20, tanned: 16, fair: 9 })) if (Math.abs((sk[k] ?? 0) - n) > 2) p.push(`skin ${k}: ${sk[k] ?? 0}, want ${n} (+-2)`); }
+    for (const d of DRESS) { const n = dc[d] ?? 0, [lo, hi] = d === own ? [22, 28] : [1, 5]; if (n < lo || n > hi) p.push(`dress ${d}: ${n} rows, want ${d === own ? 'about 25 (own culture, 22-28)' : 'about 2-3 (1-5)'}`); }
+    if (t.startsWith('southerner')) { const sk = {}; for (const r of rows) sk[r.skin] = (sk[r.skin] ?? 0) + 1; for (const [k, n] of Object.entries({ brown: 18, tanned: 13, olive: 9, fair: 5 })) if (Math.abs((sk[k] ?? 0) - n) > 2) p.push(`skin ${k}: ${sk[k] ?? 0}, want ${n} (+-2)`); }
     for (const r of rows) if (/\bblack[- ]skin|\bebony skin|\bdark-black skin/i.test(JSON.stringify(r))) p.push(`${r.key}: skin is never black (human-races.md)`);
   }
   const fam = {}; for (const r of rows) fam[r.archetype_family] = (fam[r.archetype_family] ?? 0) + 1;
