@@ -697,4 +697,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0818](D-0818-the-four-human-peoples-are-races-in-their-own-right-a-proper-trait.md) | The four human peoples are races in their own right, a proper trait | accepted | designer | 2026-11-16 |
 | [D-0819](D-0819-the-looks-of-the-four-human-races.md) | The looks of the four human races | superseded → D-0820 | designer | 2026-11-16 |
 | [D-0820](D-0820-the-four-human-races-cover-every-human-look-their-looks-widened.md) | The four human races cover every human look; their looks widened | accepted | designer | 2026-11-16 |
+| [D-0821](D-0821-a-human-race-has-a-game-name-and-a-mask-the-ai-is-offered.md) | A human race has a game name and a mask the AI is offered | accepted | designer | 2026-11-16 |
 <!-- index:end -->
