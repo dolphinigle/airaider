@@ -1887,7 +1887,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
     // E-0357: the Market's step to the Guild Vaults' tier while a Vaults level would pay back (the step scored 35 and the Market stood at tier 3 to week 240: no Vault on any seed)
     case 'tier': if (b === P.base.decaySlow.building && n.id === `t${treeOf(b).find(x => x.id === DECAY_NODE)?.tier}` && cost <= HABITS.vaultPaybackWeeks * vaultSaving(s)) return HABITS.vaultWant;
       // E-0362: a production building's step to the tier of a yield the wanted chain lacks (the Workshop's tier 3 for salt) scores as that yield
-      if ((cat === 'Gatherers' || cat === 'Workshops') && staffed) {
+      if (cat === 'Gatherers' || cat === 'Workshops') { // staffed or not: an item's good feeds its maker's hands once the yield is bought
         const opens = treeOf(b).filter(y => y.kind === 'yield' && y.tier === n2t(n.id) && !makes(s, y.good!)).map(y => y.good!);
         if (opens.some(g => openGoods(s).has(g))) return HABITS.chainStepOpen;
         if (opens.some(g => wanted.has(g))) return HABITS.chainStep;
