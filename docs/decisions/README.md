@@ -711,6 +711,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0832](D-0832-the-western-human-s-mask-is-european-or-roman-human.md) | The Western human's mask is "European or Roman human" (no "Latin") | superseded → D-0833 | designer | 2026-11-16 |
 | [D-0833](D-0833-the-western-human-s-mask-is-european-or-greco-roman-human.md) | The Western human's mask is "European or Greco-Roman human" | accepted | designer | 2026-11-16 |
 | [D-0834](D-0834-western-is-castle-roman-and-greek-cultures-olive-skinned-mediterranean-is-southern.md) | Western humans are the castle, Roman and Greek cultures; olive-skinned Mediterranean looks are Southern | accepted | designer | 2026-11-16 |
-| [D-0835](D-0835-unit-art-the-bulge-has-four-sizes-set-in-the-table-and-writt.md) | Unit art: the bulge has four sizes, set in the table and written by the pose writer with fixed phrases | accepted | designer | 2026-11-16 |
+| [D-0835](D-0835-unit-art-the-bulge-has-four-sizes-set-in-the-table-and-writt.md) | Unit art: the bulge has four sizes, set in the table and written by the pose writer with fixed phrases | superseded → D-0837 | designer | 2026-11-16 |
 | [D-0836](D-0836-the-human-races-as-built.md) | "The human races as built: values, one name table, one weighted pick, stand-in names, glyphs" | accepted | claude | 2026-11-16 |
+| [D-0837](D-0837-unit-art-the-bulge-has-two-settings-none-or-large-very-large.md) | Unit art: the bulge has two settings, none or large; very large is dropped | accepted | designer | 2026-11-16 |
 <!-- index:end -->

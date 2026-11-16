@@ -1,11 +1,11 @@
 ---
 id: D-0835
 title: Unit art: the bulge has four sizes, set in the table and written by the pose writer with fixed phrases
-status: accepted          # proposed | accepted | rejected | superseded
+status: superseded          # proposed | accepted | rejected | superseded
 date: 2026-11-16
 decided-by: designer      # designer (design: what the game does) | claude or codex (implementation: how the engine does it; the agent that decided)
 supersedes: [D-0588]
-superseded-by:            # set when a later record replaces this one; the only edit allowed after acceptance
+superseded-by: D-0837      # set when a later record replaces this one; the only edit allowed after acceptance
 evidence: [E-0354, E-0213, E-0211]
 sources: []               # archived ideas it brings back, e.g. [archive/v3/ECONOMY.md §3]
 ---

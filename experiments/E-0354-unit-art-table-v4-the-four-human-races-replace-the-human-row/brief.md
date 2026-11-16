@@ -14,23 +14,23 @@ Humans are no longer one race. They are four races (D-0818; the table of record 
 
 ## The races: what they set and what they only lean
 
-**The designer (2026-11-16, verbatim): "you DONT have to force matching clothing for races. cross clothing is fun too, e.g., a kimono on western etc. RACES should mainly affect leanings only, not making the culture them only. same with eprsoanlity, lean only not making them exclusive."** And on the own-culture share: "60% is too high".
+**The designer (2026-11-16, verbatim): "you DONT have to force matching clothing for races. cross clothing is fun too, e.g., a kimono on western etc. RACES should mainly affect leanings only, not making the culture them only. same with eprsoanlity, lean only not making them exclusive."**
 
-- **The race sets the face, skin and hair** (who the person is): field `heritage`, plus `skin`.
+- **The race sets the face, skin and hair** (who the person is): field `heritage`, plus `skin`. The samples (E-0354 runs s1, s2) showed that in this anime style a face only reads as a people when its line names the look and concrete features, so the row's look goes into words the pose writer can carry: open with the heritage ("a Nordic face", "a Korean face", "a Polynesian islander face") and give two or three features beyond hair and skin (a high-bridged nose, deep-set eyes, single-lidded eyes, a broad soft nose, high wide cheekbones, freckles). Write it in a new field `look`: one line, hair, skin, eyes and two or three features.
 - **Dress leans to the race's own culture.** The designer, after the samples: "i think ur right we want good fraction to have a "fitting" from-their-culture clothes. maybe 50-60%" (this replaces the earlier double-weight rule). There are nine dress cultures, one per race: `northern`, `western`, `eastern`, `southern` (the human races, own dress described below), and the other five races' Styles: `elven` (elegant, leaf and silver, flowing), `orcish` (Martial: heavy war-gear, iron, trophies), `catfolk` (Arabesque: silks, sashes, bells, patterned), `wolfkin` (Tribal: furs, bone, beads, war paint), `dragonkin` (Ancient: old-empire bronze, scale motifs, ritual gold). Field `dress` names the one culture the outfit comes from (the nearest one, for a plain outfit). About **25 of 45 rows in the race's own dress** (check: 22 to 28) and the other 20 spread over the other eight cultures, **2-3 each** (check: 1 to 5). A Western knight in a kimono, a Southerner in Northern furs, an Eastern woman in an elven gown are all fine; cross-dress should feel like a character choice (a traveller, an exile, a fashion), not a costume swap; the person under it keeps their `heritage` looks.
 - **Personality is a lean**: the leaning families below are more common in that race; every family stays open to every race.
 - Clothing **families** (revealing, skimpy, armored ...) are counted per table in `quotas-v4.json`, ±1.
 
 ### Northerner (game name "Northern human")
 - `heritage`: `nordic` 22-23, `slavic` 22-23 (50/50). Nordic and Viking, Slavic or Russian; includes the "Russian lady" of gacha rosters (tall, cool, voluptuous, a fur hat or greatcoat).
-- Look: blond, platinum, red, auburn, ash hair (gacha colors fine); fair to ruddy skin; blue, grey, green eyes. **The men are hairy**: body hair on nearly every man, about half bearded.
+- Look: a cold hair palette: platinum, ice-blond, ash, strawberry, copper or flame red (gacha colors stay in these cold or fiery tones); fair to ruddy skin, freckles often; pale blue, grey or green eyes; broad high cheekbones. **The men are hairy**: body hair on nearly every man, about half bearded. (In the samples the Slavic woman and the Western woman differed only by hair color: keep the two palettes apart.)
 - Height lean: men mostly 180-190 cm, women 168-180 (inside the human 165-190 / 155-180).
 - Own dress: furs, mail and lamellar, Viking and Slavic garments, kaftans, hussar-style officers, the greatcoat.
 - Personality lean: men stoic warrior, wild barbarian, gentle giant, boisterous bruiser, daddy, drunkard; women ice queen or kuudere, onee-san (the Russian lady), hot-blooded shieldmaiden, tough survivor.
 
 ### Westerner ("Western human")
 - `heritage`: `european` about 30 (medieval European; gothic and Victorian looks count here, they are a European fashion), `roman` about 15 (Greco-Roman, fair skin; olive-skinned Mediterranean looks are Southern). The designer (2026-11-16, verbatim): "western is either european or roman stuffs", after the sample's Latin face (olive skin, black hair, stubble) read as a tanned Japanese man in a kimono: "ok maybe latin is bad there". No Latin look.
-- Look: fair skin, never olive (olive Mediterranean looks belong to the Southerner); chestnut, brown, auburn, dark-blond or black hair; blue, grey, green or hazel eyes; European features (a high-bridged nose, deep-set eyes). The face must say European even under borrowed dress (E-0354 sample s2).
+- Look: fair skin, never olive (olive Mediterranean looks belong to the Southerner); a warm hair palette: chestnut, honey-brown, auburn, dark gold or black, never platinum or ice-blond (that is the Northerner's); blue, grey, green or hazel eyes; European features (a high-bridged nose, deep-set eyes). The face must say European even under borrowed dress (E-0354 sample s2).
 - Own dress: knightly plate, musketeers, togas and gladiator straps, gothic and Victorian fashion, maids, courtly doublets and gowns.
 - Personality lean: men knight in shining armor, gentleman, aloof prince, bishop cynic, casanova, schemer; women ojou-sama, femme fatale, gothic mysterious, strict disciplinarian, tsundere, knight.
 
@@ -43,22 +43,22 @@ Humans are no longer one race. They are four races (D-0818; the table of record 
 
 ### Southerner ("Southern human")
 - `heritage`: `desert`, `beach` (beach or island), `tribal`, `indian` (Indian-style looks), `mediterranean` (olive-skinned Mediterranean looks; the designer: "mediterieanena like olive skinned stuff should go to southern"): 9 each.
-- **Skin is varied: field `skin` brown about 18, tanned about 13, olive about 9 (the Mediterranean rows), fair about 5. Never black skin** (the designer: "southerner should NOT have black people but just brown skin"; "the body color doesnt have to always be brown"). No real-world region or religion named anywhere in a row (no religious cue: no prayer beads, no veils of a faith, no named gods of a real religion).
+- **Skin is varied: field `skin` brown about 18, tanned about 13, olive about 9 (the Mediterranean rows), fair about 5. Never black skin** (the designer: "southerner should NOT have black people but just brown skin"; "the body color doesnt have to always be brown"). No religious cue anywhere in a row: no prayer beads, no veils of a faith, no named gods or symbols of a real religion (D-0823). Naming a look in `look` is fine ("an Indian-style face", "a Polynesian islander face").
 - Own dress: dancer silks, beachwear and sarongs, Mediterranean coastal linen and sandals, tribal loincloths, wraps and body paint, open desert robes and sashes, light armor, Indian-style saris, cholis and jewelry.
-- Personality lean: men golden himbo, genki, laid-back, showman, proud tribal warrior, merchant-prince schemer; women genki, tanned gyaru, femme fatale dancer, proud huntress, onee-san, laid-back.
+- Personality lean: men golden himbo, genki, laid-back, showman, proud tribal warrior, merchant-prince schemer; women genki, sunny tanned flirt, femme fatale dancer, proud huntress, onee-san, laid-back.
 
 `skin` on the other three races: a short word or two (`fair`, `pale`, `olive`, `ruddy`, `light tan` ...). Every row's own description (body, clothing, details) must agree with its `heritage` and `skin`.
 
-## The bulge (men's tables, D-0835)
+## The bulge (men's tables, D-0835, D-0837)
 
-Field `bulge` on every man's row: `none`, `large` or `xlarge`, the men's equivalent of bust size. Counts per table are in `quotas-v4.json` (`tables.<t>-man.bulge`, ±1): `xlarge` only on bara, musclegut or bear men; `large` mostly on bara, musclegut or bear men plus the table's `large_hunk` hunks (2); everyone else `none`. About half of each table's bara, musclegut and bear men carry one (the designer: "i think half is good"; "mostly bara, muculetgut, bears, and FEW hunks"). Lean, mature and slender men are always `none`.
-- Do **not** write bulge words in `clothing` (no "subtle bulge", "full at the front"): the pose writer adds the size's fixed phrase later.
-- A `large` or `xlarge` man's lower garment must be able to show it: trousers, breeches, a loincloth, breechclout or fundoshi, with nothing hanging over the front (no tabard, apron, sash end, long tunic, robe, hakama, kimono or skirt; the designer: "japanese loose style clothing sometimes dont support it"). The check flags those words on a bulge row.
+Field `bulge` on every man's row: `none` or `large`, the men's equivalent of bust size. Counts per table are in `quotas-v4.json` (`tables.<t>-man.bulge`, ±1): `large` on about half of the table's bara, musclegut and bear men plus the table's `large_hunk` hunks (2); everyone else `none`. The designer: "i think half is good"; "mostly bara, muculetgut, bears, and FEW hunks"; and on a very-large size: "remove xlarge. they sometimes get too explicit or ruins the image proportions". Lean, mature and slender men are always `none`.
+- Do **not** write bulge words in `clothing` (no "subtle bulge", "full at the front"): the pose writer adds the fixed phrase later.
+- A `large` man's lower garment must be able to show it: fitted trousers, breeches or pants, a loincloth, breechclout or fundoshi, with nothing hanging over the front (no tabard, apron, sash end, front flap, long tunic, knee-length coat, robe, hakama, kimono or skirt; the designer: "japanese loose style clothing sometimes dont support it"). In the cross-race samples (E-0354 run bulge2) large drew faint on very baggy trousers and on skin-tight shiny leather, and was hidden by a tucked-legs leap; the designer liked the orc smith in low-slung work trousers on a rope belt ("the orc one is particularly good"). The check flags covering words on a bulge row.
 - Women's rows have no `bulge` field.
 
 ## Row fields
 
-E-0208's fields, plus `heritage`, `skin`, `dress` (above). `furry` is `none`. The table file is `table/<race>-<gender>.json` (e.g. `table/northerner-man.json`), an array of 45 rows, one per key that applies (the 28 fight styles with **Beast form**, not Natural weapons, and the 17 work skills). `name` starts with the race's short word ("Northern ...", "Western ...", "Eastern ...", "Southern ..."), e.g. "Northern Dane-axe reaver".
+E-0208's fields, plus `heritage`, `skin`, `look`, `dress` (above) and, for men, `bulge`. `furry` is `none`. The table file is `table/<race>-<gender>.json` (e.g. `table/northerner-man.json`), an array of 45 rows, one per key that applies (the 28 fight styles with **Beast form**, not Natural weapons, and the 17 work skills). `name` starts with the heritage word, since the image prompt draws "an attractive <name>": "Nordic Dane-axe reaver", "Slavic frost countess", "European rose knight", "Roman ...", "Japanese ...", "Chinese ...", "Korean ...", "Desert ...", "Island ...", "Tribal ...", "Indian-style ...", "Mediterranean ..."; never "Western ..." (a context-free reader warned it draws a cowboy) nor "Latin ...".
 
 ## Spread (what the critics will hunt)
 

@@ -315,8 +315,7 @@
     "costume": 0
    },
    "bulge": {
-    "xlarge": 2,
-    "large": 3,
+    "large": 5,
     "large_hunk": 2
    }
   },
@@ -364,8 +363,7 @@
     "costume": 0
    },
    "bulge": {
-    "xlarge": 3,
-    "large": 9,
+    "large": 12,
     "large_hunk": 2
    }
   },
@@ -413,8 +411,7 @@
     "costume": 0
    },
    "bulge": {
-    "xlarge": 3,
-    "large": 11,
+    "large": 14,
     "large_hunk": 2
    }
   },
@@ -462,8 +459,7 @@
     "costume": 0
    },
    "bulge": {
-    "xlarge": 3,
-    "large": 9,
+    "large": 12,
     "large_hunk": 2
    }
   },
@@ -511,8 +507,7 @@
     "costume": 0
    },
    "bulge": {
-    "xlarge": 3,
-    "large": 10,
+    "large": 13,
     "large_hunk": 2
    }
   },
@@ -560,8 +555,7 @@
     "costume": 1
    },
    "bulge": {
-    "xlarge": 3,
-    "large": 12,
+    "large": 15,
     "large_hunk": 2
    }
   },
@@ -588,8 +582,7 @@
     "costume": 1
    },
    "bulge": {
-    "xlarge": 2,
-    "large": 10,
+    "large": 12,
     "large_hunk": 2
    }
   },
@@ -616,8 +609,7 @@
     "costume": 1
    },
    "bulge": {
-    "xlarge": 2,
-    "large": 6,
+    "large": 8,
     "large_hunk": 2
    }
   },
@@ -644,8 +636,7 @@
     "costume": 1
    },
    "bulge": {
-    "xlarge": 3,
-    "large": 9,
+    "large": 12,
     "large_hunk": 2
    }
   },
@@ -734,5 +725,5 @@
    }
   }
  },
- "bulge_note": "D-0835: bulge sizes per human men table. xlarge only on bara, musclegut or bear rows; large on bara, musclegut or bear rows plus large_hunk hunk rows; every other row none. About half of the bara, musclegut and bear men carry one (designer: \"9 of every 10 bara gets a bulge is too high. i think half is good\"); few hunks (\"mostly bara, muculetgut, bears, and FEW hunks\"). Very large 2-3 per table (designer: \"very large should be fewer. maybe 2-3 each\"). The other five races' men follow the same rule (designer: \"update the table, all the other races men ones and proportionally fix the crotch sizes too\")."
+ "bulge_note": "D-0835: bulge sizes per human men table. xlarge only on bara, musclegut or bear rows; large on bara, musclegut or bear rows plus large_hunk hunk rows; every other row none. About half of the bara, musclegut and bear men carry one (designer: \"9 of every 10 bara gets a bulge is too high. i think half is good\"); few hunks (\"mostly bara, muculetgut, bears, and FEW hunks\"). Very large 2-3 per table (designer: \"very large should be fewer. maybe 2-3 each\"). The other five races' men follow the same rule (designer: \"update the table, all the other races men ones and proportionally fix the crotch sizes too\"). 2026-11-16 later: xlarge removed (designer: \"remove xlarge. they sometimes get too explicit or ruins the image proportions\"); its rows count as large, so a men's bulge is none or large (D-0837)."
 }
