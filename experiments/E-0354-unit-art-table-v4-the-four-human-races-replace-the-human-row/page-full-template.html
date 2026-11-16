@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Human Races Full Set</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+:root {
+  --bg: #f3f1ee; --panel: #ffffff; --fg: #1f1d24; --muted: #6a6572; --line: #ddd8d2;
+  --accent: #7a3b2e; --must: #b3261e; --opt: #9a6400;
+  --display: "Cinzel", "Times New Roman", serif; --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #17151b; --panel: #211e26; --fg: #ece8f0; --muted: #a39dab; --line: #34303b;
+  --accent: #e0a08f; --must: #ff8a80; --opt: #f0c060; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #17151b; --panel: #211e26; --fg: #ece8f0; --muted: #a39dab; --line: #34303b;
+  --accent: #e0a08f; --must: #ff8a80; --opt: #f0c060; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 16px/1.5 var(--body); margin: 0; }
+.wrap { max-width: 1240px; margin: 0 auto; padding: 28px 16px 64px; display: grid; gap: 28px; }
+h1, h2, h3 { font-family: var(--display); margin: 0; letter-spacing: .02em; text-wrap: balance; }
+h1 { font-size: clamp(26px, 4vw, 38px); } h2 { font-size: 22px; } h3 { font-size: 17px; }
+.lede { max-width: 72ch; color: var(--muted); margin: 8px 0 0; }
+nav { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; position: sticky; top: 0; background: var(--bg); padding: 8px 0; z-index: 2; border-bottom: 1px solid var(--line); }
+nav a { color: var(--accent); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 14px; color: var(--muted); }
+section { display: grid; gap: 12px; }
+.merc { background: var(--panel); border: 1px solid var(--line); border-left: 6px solid var(--line); border-radius: 8px; padding: 12px; display: grid; gap: 8px; }
+.merc.must { border-left-color: var(--must); } .merc.opt { border-left-color: var(--opt); }
+.merc header { display: grid; gap: 2px; }
+.meta { margin: 0; color: var(--muted); font-size: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 4px; margin: 2px 0 0; }
+.chip { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; border: 1px solid currentColor; color: var(--muted); }
+.chip.hot { color: var(--accent); } .chip.must { color: var(--must); } .chip.opt { color: var(--opt); }
+.why { margin: 4px 0 0; font-size: 14px; }
+.merc.must .why { color: var(--must); } .merc.opt .why { color: var(--opt); }
+.merc img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.miss { padding: 40px; text-align: center; color: var(--muted); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Human Races Full Set</h1>
+  <p class="lede">All {{N}} mercs of E-0354 run <code>full</code> on the Batch API: the 360 rows of the four human races and the 48 non-human men redrawn for the bulge. Each card shows the splash and its sprite sheet; click for the full image. Every image was checked at full size.</p>
+  <p class="legend"><span><b style="color:var(--must)">Red edge</b>: must redo ({{NM}}): SFW, childlike, broken, wrong race or skin, bulge.</span><span><b style="color:var(--opt)">Amber edge</b>: optional frame or look defect ({{NO}}), the designer's pick.</span></p>
+</header>
+<nav>{{NAV}}</nav>
+{{BODY}}
+</div>
+</body>
+</html>

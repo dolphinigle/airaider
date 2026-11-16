@@ -1,0 +1,54 @@
+<title>Thrall Concept Samples</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* Layout: the same house look as the E-0354 sample pages: a lineup of thralls, then each merc beside its thrall. Iron-grey accent for the captives. */
+:root {
+  --bg: #f2f1ef; --panel: #ffffff; --fg: #1f1d22; --muted: #66626b; --line: #dbd7d2;
+  --accent: #5b4a3a; --iron: #4b5058; --warn: #8a4a12;
+  --display: "Cinzel", "Times New Roman", serif; --body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #16151a; --panel: #211f25; --fg: #ebe8ef; --muted: #a29ea8; --line: #36323b;
+  --accent: #d6b48f; --iron: #b4bcc6; --warn: #e8b866; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #16151a; --panel: #211f25; --fg: #ebe8ef; --muted: #a29ea8; --line: #36323b;
+  --accent: #d6b48f; --iron: #b4bcc6; --warn: #e8b866; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 16px/1.5 var(--body); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-block: 28px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 40px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; letter-spacing: .02em; }
+h1 { font-size: clamp(28px, 4vw, 40px); } h2 { font-size: 22px; } h3 { font-size: 19px; }
+.lede { max-width: 70ch; color: var(--muted); margin: 8px 0 0; }
+section { display: grid; gap: 14px; }
+.findings { margin: 0; padding-left: 20px; display: grid; gap: 8px; max-width: 80ch; }
+.findings b { color: var(--accent); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.cell { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.cell a { display: block; } .cell img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; max-width: 100%; }
+figure.cell .sub + .sub { margin-top: 4px; color: var(--fg); }
+.cell figcaption { padding: 8px 10px; font-size: 14px; display: flex; flex-direction: column; gap: 2px; }
+.sub { color: var(--muted); font-size: 13px; }
+.pair { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px; display: grid; gap: 12px; }
+.pair .meta { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+.pair .meta b { color: var(--iron); }
+.pics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.pics figure { margin: 0; display: grid; gap: 4px; }
+.pics img { width: 100%; display: block; border-radius: 4px; }
+.pics figcaption { font-size: 13px; color: var(--muted); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+.note { margin: 0; max-width: 80ch; }
+details { font-size: 14px; color: var(--muted); } details p { margin: 6px 0 0; max-width: 80ch; }
+summary { cursor: pointer; font-weight: 600; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 700px) { .pics { grid-template-columns: minmax(0, 1fr); } }
+</style>
+<div class="wrap">
+<header>
+  <h1>Thrall Concept Samples</h1>
+  <p class="lede">Thrall art samples for D-0861: prisoner rags touched by their job, one keepsake from their old life, restraints of iron, rope and hide set by temperament, and the temperament in the pose and the four faces. Round 2 draws new characters from their own specs; round 1 edited eight finished merc splashes. All drawn direct at medium quality.</p>
+</header>
+<section><h2>Round 2: new characters</h2><p class="lede" style="margin:0">{{NN}} thralls drawn from their own specs, new people rather than the merc on the same slot (D-0862), with restraints set by temperament proportions and loose, varied collars (D-0863).</p><ul class="findings">{{FINDINGS2}}</ul><div class="cards new">{{NEWGRID}}</div></section>
+<section><h2>Round 1: what the merc edits showed</h2><ul class="findings">{{FINDINGS}}</ul></section>
+<section><h2>Round 1 lineup</h2><div class="cards">{{GRID}}</div></section>
+<section><h2>Merc and thrall</h2>{{DETAIL}}</section>
+</div>
