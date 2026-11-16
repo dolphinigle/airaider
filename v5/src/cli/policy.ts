@@ -133,7 +133,7 @@ export const HABITS = {
   captiveReplace: 1,      // a met captive replaces the weakest captive no buyer wants when the pens are full and it scores this much higher
   wardWant: 75,           // D-0857: the Captives' Yard's Interrogation Room (the Warden's pair) is bought at this score once the pens hold captives
   wardenSlot: 96,         // D-0857: the Warden place ranks here while a captive would convert within wardWeeks (below the Mess Hall's Server and the rations); locked, it is kept
-  wardWeeks: 8,           // D-0857: a captive is seated only when its forecast is this many weeks or fewer ... (E-0359: at 4 no hand ever qualified: the companies hold no Intimidation, so the first Warden works at skill 1, 8-10 weeks a 2-3★ captive)
+  wardWeeks: 8,           // D-0857: a captive is seated only when its forecast is this many weeks or fewer ... (E-0360: at 4 no hand ever qualified: the companies hold no Intimidation, so the first Warden works at skill 1, 8-10 weeks a 2-3★ captive)
   wardWeeksMany: 10,      //   ... in a thrall company ('many'), whose plan is thralls, this many (any captive not refused)
   winOverRecent: 3,       // D-0857: a captive is won over (a merc) only when its star beats the mean of the last this many mercs who joined
   // D-0426 (the calendar's winter halts food gathering; a merc short of Food P.food.leaveAt weeks in a row leaves)

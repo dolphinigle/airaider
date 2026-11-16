@@ -1,5 +1,5 @@
 ---
-id: E-0359
+id: E-0360
 title: Warden bench: the auto-player's path to thralls through the Captives' Yard's Warden
 date: 2026-11-16
 status: done              # planned | running | done | abandoned
