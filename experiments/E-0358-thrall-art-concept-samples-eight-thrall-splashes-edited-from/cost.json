@@ -1,0 +1,170 @@
+[
+ {
+  "at": "2026-11-16T15:55:10.226Z",
+  "run": "t1",
+  "tag": "thrall-easterner-woman/lore",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 1989,
+   "input_tokens_details": {
+    "image_tokens": 1024,
+    "text_tokens": 965
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2428
+  },
+  "cost": 0.02619
+ },
+ {
+  "at": "2026-11-16T15:55:11.987Z",
+  "run": "t1",
+  "tag": "thrall-northerner-man/intimidation",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2078,
+   "input_tokens_details": {
+    "image_tokens": 1024,
+    "text_tokens": 1054
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2517
+  },
+  "cost": 0.02663
+ },
+ {
+  "at": "2026-11-16T15:55:13.709Z",
+  "run": "t1",
+  "tag": "thrall-southerner-woman/mining",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2021,
+   "input_tokens_details": {
+    "image_tokens": 1024,
+    "text_tokens": 997
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2460
+  },
+  "cost": 0.02635
+ },
+ {
+  "at": "2026-11-16T15:55:13.991Z",
+  "run": "t1",
+  "tag": "thrall-westerner-woman/cooking",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2026,
+   "input_tokens_details": {
+    "image_tokens": 1024,
+    "text_tokens": 1002
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2465
+  },
+  "cost": 0.02637
+ },
+ {
+  "at": "2026-11-16T15:55:14.311Z",
+  "run": "t1",
+  "tag": "thrall-westerner-man/athletics",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2031,
+   "input_tokens_details": {
+    "image_tokens": 1024,
+    "text_tokens": 1007
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2470
+  },
+  "cost": 0.0264
+ },
+ {
+  "at": "2026-11-16T15:55:15.379Z",
+  "run": "t1",
+  "tag": "thrall-northerner-woman/tailoring",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2044,
+   "input_tokens_details": {
+    "image_tokens": 1024,
+    "text_tokens": 1020
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2483
+  },
+  "cost": 0.02646
+ },
+ {
+  "at": "2026-11-16T15:55:16.538Z",
+  "run": "t1",
+  "tag": "thrall-southerner-man/smithing",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2037,
+   "input_tokens_details": {
+    "image_tokens": 1024,
+    "text_tokens": 1013
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2476
+  },
+  "cost": 0.02643
+ },
+ {
+  "at": "2026-11-16T15:55:18.699Z",
+  "run": "t1",
+  "tag": "thrall-easterner-man/artistry",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 2031,
+   "input_tokens_details": {
+    "image_tokens": 1024,
+    "text_tokens": 1007
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 2470
+  },
+  "cost": 0.0264
+ }
+]

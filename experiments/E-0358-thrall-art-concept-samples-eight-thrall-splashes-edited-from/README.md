@@ -26,6 +26,17 @@ What would change our minds: the edit keeping the merc outfit or weapon (then te
 
 The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
 
+## Result
+
+Run `t1` (2026-11-16, direct, medium): 8 edits, $0.211 in all (about $0.026 each). Review page: https://claude.ai/artifact/5EJzwQxtx416mCnbQ9YESk (built by `page.py t1 <out>` with `page-template.html` and `notes.json`). The cold read (`cold-read.md`) fixed the shared lines before the spend: the keepsake excepted from "leave the reference's outfit out", dull matte iron and undyed cloth, each restraint only of its named material, no front ring or long chain on the collars where it read as a leash point, the body chain over one shoulder instead of round the chest (a harness reading), the cook's personality without "bawdy, shameless", the scholar's face given an age.
+
+- **Same person, new outfit: 8 of 8.** Face, hair, skin and build carry over from the merc splash; the merc outfit and weapon are gone on all 8; every keepsake drew.
+- **Temperament reads on all 8** in pose and faces: Dangerous (calm chilling smile, fully chained), Docile (sunny wave under a log, blushing shocked face), Captured noble (haughty in ruined opera finery), Masochistic (grinning with the hammer, nothing sexual), Cold (blank), Charmer (wink), Resentful (scowl), Fearful (clutching books).
+- **Collar ring by default:** the model drew a front O-ring on every iron collar, including the 3 written "plain". The ring is the collar detail with a fetish reading, so a plain collar needs firmer wording ("a plain smooth iron band riveted shut at the back") and the ring stays a deliberate pick.
+- **Hide works:** the one rawhide collar drew as rough stitched tan hide.
+- **Closest to the line:** the Fearful scholar (the smock tore open at the chest although tears belong to the hurt pose; frightened face; ringed collar) and the Charmer cook (deep neckline, wink, ringed collar). Proposed re-rolls: both, with the plain collar and the scholar's smock whole at the chest.
+- Minor: the salt miner's salt crust drew as speckled skin; the Cold embroideress is the palest image.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.

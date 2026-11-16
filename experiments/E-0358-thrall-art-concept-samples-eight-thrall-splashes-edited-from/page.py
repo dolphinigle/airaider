@@ -1,0 +1,26 @@
+# E-0358 review page: python3 page.py <run> <out dir>  ->  <out>/index.html, <out>/img/*  (each merc splash beside its thrall splash)
+import html, json, os, sys
+from PIL import Image
+here = os.path.dirname(os.path.abspath(__file__)); run, out = sys.argv[1], sys.argv[2]
+os.makedirs(os.path.join(out, 'img'), exist_ok=True)
+e = html.escape
+SHOWN = {'northerner': 'Northern human', 'westerner': 'Western human', 'easterner': 'Eastern human', 'southerner': 'Southern human'}
+T = json.load(open(os.path.join(here, 'thrall-specs.json')))
+NOTES = json.load(open(os.path.join(here, 'notes.json')))
+def jpg(src, dst):
+    Image.open(src).convert('RGB').save(os.path.join(out, 'img', dst), quality=88, optimize=True); return 'img/' + dst
+cards = []
+for i, t in T.items():
+    if i.startswith('_'): continue
+    tab, k = i.split('/'); f = f'{tab}__{k}'; race, g = tab.rsplit('-', 1)
+    d = os.path.join(here, 'raw', run)
+    if not os.path.exists(os.path.join(d, f + '-thrall.png')): continue
+    cards.append(dict(id=i, name=t['name'], shown=SHOWN[race], g=g, temp=t['temperament'], weight=t['weight'], clothes=t['clothes'], note=NOTES.get(i, ''),
+                      m=jpg(os.path.join(d, f + '-merc.png'), f + '-merc.jpg'), th=jpg(os.path.join(d, f + '-thrall.png'), f + '-thrall.jpg')))
+grid = ''.join(f'<figure class="cell"><a href="#{e(c["id"])}"><img src="{c["th"]}" alt="{e(c["name"])}" loading="lazy"></a><figcaption><b>{e(c["temp"])}</b><span class="sub">{e(c["shown"])} {"♂" if c["g"] == "man" else "♀"} · {e(c["weight"])}</span></figcaption></figure>' for c in cards)
+det = ''.join(f'''<article class="pair" id="{e(c["id"])}"><header><h3>{e(c["name"])}</h3><p class="meta">{e(c["shown"])} · {e(c["g"])} · <b>{e(c["temp"])}</b> · restraints {e(c["weight"])}</p></header>
+<div class="pics"><figure><a href="{c["m"]}" target="_blank" rel="noopener"><img src="{c["m"]}" alt="merc splash" loading="lazy"></a><figcaption>Merc (E-0354)</figcaption></figure><figure><a href="{c["th"]}" target="_blank" rel="noopener"><img src="{c["th"]}" alt="thrall splash" loading="lazy"></a><figcaption>Thrall</figcaption></figure></div>
+<p class="note">{e(c["note"])}</p><details><summary>Thrall outfit as written</summary><p>{e(c["clothes"])}</p></details></article>''' for c in cards)
+tpl = open(os.path.join(here, 'page-template.html')).read()
+open(os.path.join(out, 'index.html'), 'w').write(tpl.replace('{{GRID}}', grid).replace('{{DETAIL}}', det).replace('{{FINDINGS}}', NOTES['_findings']).replace('{{N}}', str(len(cards))))
+print(len(cards), 'pairs')

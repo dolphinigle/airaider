@@ -1,12 +1,17 @@
 {
  "_note": "E-0358: eight thrall splash specs (D-0861). Each overrides the E-0354 merc spec of the same id; race, gender, furry, body, face and height come from the merc spec unless set here. The merc splash (E-0354 raw/full) is sent as the reference image.",
  "northerner-man/intimidation": {
-  "temperament": "Dangerous", "weight": "heavy",
+  "temperament": "Dangerous",
+  "weight": "heavy",
   "name": "Nordic raid-chief thrall",
   "details": "bone beads in the braided beard; a strip of his old cornflower-blue coat tied round one thick upper arm",
-  "clothes": "a frayed, sleeveless undyed grey-brown wool tunic hanging open over his broad chest, belted with knotted rope, ragged knee-length breeches, bare feet; restraints: a heavy iron collar with a short length of broken chain hanging from its front ring, heavy iron manacles on both wrists joined by a short chain, iron fetters at both ankles joined by a short chain, and a heavy iron chain wound once round his chest and upper arms",
-  "gear": "nothing in his hands but the chain",
-  "colors": ["undyed grey-brown", "iron", "cornflower blue"],
+  "clothes": "a frayed, sleeveless undyed grey-brown wool tunic hanging open over his broad chest, belted with knotted rope, ragged knee-length breeches, bare feet; restraints: a heavy iron collar with two or three broken chain links hanging from it, heavy iron manacles on both wrists joined by a short chain, iron fetters at both ankles joined by a short chain, and a heavy iron chain looped over one shoulder and hanging loose to his hip",
+  "gear": "nothing in his hands",
+  "colors": [
+   "undyed grey-brown",
+   "iron",
+   "cornflower blue"
+  ],
   "persona": "Dangerous captive",
   "personality": "soft-spoken, cruel, patient",
   "expression": "a gentle, chilling smile",
@@ -19,12 +24,17 @@
   "splash": "standing tall and perfectly still with his chained hands resting low in front of him, the chin slightly lowered, watching the viewer with a gentle, chilling smile, as calm as if the chains were his own idea"
  },
  "westerner-man/athletics": {
-  "temperament": "Docile", "weight": "light",
+  "temperament": "Docile",
+  "weight": "light",
   "name": "European logger thrall",
   "details": "a pine-resin smear on one forearm; a faded red village-fair ribbon still tied round his wrist",
   "clothes": "a ragged undyed oatmeal sackcloth kilt belted low on his hips with rope, frayed at the hem, his chest and abs bare, a coil of hauling rope over one shoulder, rough cloth foot wraps; restraints: a plain iron collar and a plain iron cuff on each wrist, with no chain",
   "gear": "a heavy log balanced on one shoulder",
-  "colors": ["oatmeal sackcloth", "iron", "faded red"],
+  "colors": [
+   "oatmeal sackcloth",
+   "iron",
+   "faded red"
+  ],
   "persona": "Docile captive",
   "personality": "sunny, simple, cheerful, eager to please",
   "expression": "a sweaty, eager-to-please grin",
@@ -32,37 +42,47 @@
    "neutral": "a soft, easygoing look, waiting to be told what to do",
    "happy": "a big sunny grin, the eyes squeezed shut",
    "serious": "trying hard to look stern: a puzzled frown, the lips pressed together",
-   "shocked": "red-faced and blinking, the mouth a wobbly 'huh?'"
+   "shocked": "red-faced and blinking, the mouth open in a confused wobble"
   },
   "splash": "standing with his feet apart, the heavy log balanced on one bare shoulder under one big arm, the other hand giving the viewer a cheerful little wave, a sweaty, eager-to-please grin"
  },
  "easterner-man/artistry": {
-  "temperament": "Captured noble", "weight": "middle",
+  "temperament": "Captured noble",
+  "weight": "middle",
   "name": "Chinese opera-star thrall",
   "body": "a bara powerhouse build: massive shoulders and chest, thick arms, a thick waist, heavy legs, fair skin on his half-bare chest",
   "face": "a Chinese face: black hair in a loose topknot coming undone, a long black opera beard, fair skin with red-and-black opera face paint smudged at the edges, fierce narrow eyes, a broad nose, a grand, vain mature face",
   "details": "one gold ring still on one finger",
-  "clothes": "the ruined remains of his opera costume: a stained, frayed red-and-gold embroidered robe with its armoured panels gone, slipping off one shoulder and leaving half his chest bare, tied with a frayed sash, loose ragged undyed trousers, bare feet; restraints: an iron collar with a ring at the front, iron manacles on both wrists joined by a short chain",
+  "clothes": "the ruined remains of his opera costume: stripped down to a stained, frayed red-and-gold embroidered robe, slipping off one shoulder and leaving half his chest bare, tied with a frayed sash, loose ragged undyed trousers, bare feet; restraints: an iron collar with a ring at the front, iron manacles on both wrists joined by a short chain",
   "gear": "nothing in his hands",
-  "colors": ["faded opera red", "tarnished gold", "iron"],
+  "colors": [
+   "faded opera red",
+   "tarnished gold",
+   "iron"
+  ],
   "persona": "Captured noble",
   "personality": "grand, vain, booming; never used to hardship",
-  "expression": "a wounded, haughty glare",
+  "expression": "an offended, haughty glare",
   "faces": {
    "neutral": "a sulking, haughty look, the chin raised",
    "happy": "a vain, booming laugh, as if hearing applause",
    "serious": "an outraged glare, the nostrils flared",
    "shocked": "aghast: the eyes wide, the mouth open, a sweat drop on the painted brow"
   },
-  "splash": "standing in a grand opera stance with one foot forward, the chest out and the chin raised despite the chained wrists held before him, glaring down his nose at the viewer, wounded pride on his smudged painted face"
+  "splash": "standing in a grand opera stance with one foot forward, the chest out and the chin raised despite the chained wrists held before him, glaring down his nose at the viewer, offended pride on his smudged painted face"
  },
  "southerner-man/smithing": {
-  "temperament": "Masochistic", "weight": "light",
+  "temperament": "Masochistic",
+  "weight": "light",
   "name": "Indian-style smith thrall",
   "details": "small burn scars on his forearms, a sooty thumbprint on one cheek; a strip of rust-red cloth from his old waist cloth tied round one upper arm",
-  "clothes": "ragged knee-length undyed cotton breeches with a frayed hem and a rope belt, a scorched rough hide smith's apron tied over them, his massive chest and arms bare and sweat-sheened, bare feet; restraints: a plain iron collar and a plain iron cuff on each wrist, with no chain",
+  "clothes": "ragged knee-length undyed cotton breeches with a frayed hem and a rope belt, a short scorched rough hide apron tied at the waist over them, leaving his massive chest and arms bare and sweat-sheened, bare feet; restraints: a plain iron collar and a plain iron cuff on each wrist, with no chain",
   "gear": "a forge hammer",
-  "colors": ["undyed cotton", "scorched hide brown", "rust red"],
+  "colors": [
+   "undyed cotton",
+   "scorched hide brown",
+   "rust red"
+  ],
   "persona": "Glad toiler",
   "personality": "proud, stubborn, relishes the hardest work",
   "expression": "a broad, satisfied grin, sweat on his brow",
@@ -75,13 +95,18 @@
   "splash": "standing with his feet apart, the forge hammer resting across one bare shoulder, sweat running down his chest, grinning broadly at the viewer as if the day's hardest work were a gift, proud of his collar like a soldier of his uniform"
  },
  "northerner-woman/tailoring": {
-  "temperament": "Cold", "weight": "middle",
+  "temperament": "Cold",
+  "weight": "middle",
   "name": "Slavic embroideress thrall",
   "body": "a tall slender adult build: long legs, a slim waist, a modest bust, long elegant arms, pale fair skin on her bare shoulder and arms",
   "details": "a silver thimble on one finger; a strip of ice-blue silk tied round the end of her platinum plait",
   "clothes": "a long frayed undyed oatmeal linen shift slipping off one shoulder, belted with rope, the hem ragged at the knee, a spool of thread hung at the rope belt, bare feet; restraints: a rough rawhide collar, stitched and tied with cord, worn and stained tan-brown, and rope bindings round both wrists with a short length of rope between them",
-  "gear": "a needle and a length of thread",
-  "colors": ["oatmeal linen", "rawhide tan", "ice blue"],
+  "gear": "a round wooden embroidery hoop of plain cloth with a needle and thread in it",
+  "colors": [
+   "oatmeal linen",
+   "rawhide tan",
+   "ice blue"
+  ],
   "persona": "Cold captive",
   "personality": "cool, exacting, wordless",
   "expression": "a cool, blank, unreadable face",
@@ -91,17 +116,22 @@
    "serious": "a cold, level stare",
    "shocked": "a rare crack: the pale eyes slightly widened, a small sweat drop, the mouth a thin line"
   },
-  "splash": "standing straight with her feet together, the rope-bound hands held low in front of her holding the needle and thread, looking at the viewer with a cool, blank, unreadable face"
+  "splash": "standing straight with her feet together, the rope-bound hands held low in front of her holding the wooden embroidery hoop, looking at the viewer with a cool, blank, unreadable face"
  },
  "westerner-woman/cooking": {
-  "temperament": "Charmer", "weight": "light",
+  "temperament": "Charmer",
+  "weight": "light",
   "name": "European camp-cook thrall",
   "details": "a dusting of flour on her forearms; the little red ribbon still in her curls",
-  "clothes": "a ragged undyed off-shoulder linen blouse cut low, its frayed edge fully covering the bust, a patched brown skirt hitched up at one hip over fitted shorts, a stained cook's apron tied at her waist, bare feet; restraints: a plain iron collar and a plain iron cuff on each wrist, with no chain",
+  "clothes": "a ragged undyed off-shoulder linen blouse cut low, its frayed edge fully covering the bust, a patched brown knee-length skirt hitched up at one hip, a stained cook's apron tied at her waist, bare feet; restraints: a plain iron collar and a plain iron cuff on each wrist, with no chain",
   "gear": "a wooden spoon and a steaming bowl of stew",
-  "colors": ["undyed linen", "patched brown", "cherry red"],
+  "colors": [
+   "undyed linen",
+   "patched brown",
+   "cherry red"
+  ],
   "persona": "Charmer",
-  "personality": "bawdy, warm, shameless; flirts her way into favour",
+  "personality": "warm, cheeky, teasing; jokes and charms her way through the day",
   "expression": "a warm, knowing wink and a playful smile",
   "faces": {
    "neutral": "a warm, sly little smile",
@@ -112,12 +142,17 @@
   "splash": "standing with one hip cocked, the steaming bowl of stew held out toward the viewer on one hand and the wooden spoon in the other, a warm, knowing wink and a playful smile"
  },
  "southerner-woman/mining": {
-  "temperament": "Resentful", "weight": "heavy",
+  "temperament": "Resentful",
+  "weight": "heavy",
   "name": "Desert salt-miner thrall",
   "details": "a white salt crust on her eyebrows, cracked calluses on her palms",
-  "clothes": "a frayed sleeveless undyed sackcloth work robe belted with rope and hitched to the knee, her old white headcloth, bare feet; restraints: a heavy iron collar with a short length of broken chain, heavy iron manacles on both wrists joined by a short chain, iron fetters at both ankles joined by a short chain, and an iron ball on a chain at one ankle",
+  "clothes": "a frayed sleeveless undyed sackcloth work robe belted with rope and hitched to the knee, her old white headcloth, bare feet; restraints: a heavy iron collar, heavy iron manacles on both wrists joined by a short chain, and iron fetters at both ankles joined by a short chain",
   "gear": "a long iron prying bar",
-  "colors": ["undyed sackcloth", "salt white", "iron"],
+  "colors": [
+   "undyed sackcloth",
+   "salt white",
+   "iron"
+  ],
   "persona": "Resentful captive",
   "personality": "gruff, tireless, seething",
   "expression": "a seething, resentful scowl",
@@ -127,17 +162,22 @@
    "serious": "a furious glare, the teeth gritted",
    "shocked": "the eyes wide under the heavy brows, the mouth open, a sweat drop on the brow"
   },
-  "splash": "standing with her feet apart, the long iron prying bar planted upright beside her in both chained hands, scowling sideways at the viewer, seething"
+  "splash": "standing with her feet apart, the long iron prying bar planted upright beside her in both chained hands, scowling at the viewer, seething"
  },
  "easterner-woman/lore": {
-  "temperament": "Fearful", "weight": "middle",
+  "temperament": "Fearful",
+  "weight": "middle",
   "name": "Korean scholar thrall",
   "body": "a curvy, soft adult build: a full bust, a cinched waist, wide hips and full thighs, clear fair skin on her throat and arms",
-  "face": "a Korean face: round soft double-lidded eyes behind round spectacles, gentle brows, a small nose, black hair in a loose bun tied with an ink-blue ribbon, a writing brush stuck in it, clear fair skin, a sweet mature face",
+  "face": "a Korean face: round soft double-lidded eyes behind round spectacles, gentle brows, a small nose, black hair in a loose bun tied with an ink-blue ribbon, a writing brush stuck in it, clear fair skin, a grown woman's mature face, in her late twenties",
   "details": "an ink smudge on the tip of her nose, ink-stained fingertips",
-  "clothes": "an oversized, frayed undyed linen smock pulled tight around her and belted with rope, ragged at the knee, bare feet; restraints: an iron collar with a ring at the front, iron manacles on both wrists joined by a short chain",
+  "clothes": "a loose, frayed undyed linen smock belted with rope, ragged at the knee, bare feet; restraints: an iron collar with a ring at the front, iron manacles on both wrists joined by a short chain",
   "gear": "a small stack of books",
-  "colors": ["undyed linen", "iron", "ink blue"],
+  "colors": [
+   "undyed linen",
+   "iron",
+   "ink blue"
+  ],
   "persona": "Fearful captive",
   "personality": "bright, gentle, frightened",
   "expression": "wide, frightened eyes",
@@ -147,6 +187,6 @@
    "serious": "a trembling attempt at a brave frown",
    "shocked": "the eyes wide with fright, the mouth open, a big sweat drop on the brow"
   },
-  "splash": "standing with her shoulders hunched and her knees together, the small stack of books clutched tight to her chest in her chained hands, peeking at the viewer with wide, frightened eyes"
+  "splash": "standing with her shoulders hunched, the small stack of books clutched tight to her chest in her chained hands, peeking at the viewer with wide, frightened eyes"
  }
 }

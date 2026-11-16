@@ -14,8 +14,8 @@ const THRALLS = JSON.parse(fs.readFileSync(path.join(here, 'thrall-specs.json'),
 const mercSpec = id => { const [t, k] = id.split('/'); return JSON.parse(fs.readFileSync(path.join(E354, 'specs', t + '.json'), 'utf8'))[k]; };
 const file = id => id.replace('/', '__');
 
-const REF = 'The reference image is this person\'s earlier art: the large panel and the four face portraits on the right. Draw exactly this person again, with the same face, hair, skin, body and build, now as a captive thrall. Leave the reference\'s outfit, armour, weapons and gear out entirely: dress and equip them only as the Subject below says. Make a new image with the same layout as the reference.';
-const THRALL = 'They are a captive worker in a fantasy RPG, held as a thrall: the restraints are plain, heavy working gear of iron, rope and rawhide, drawn simply and practically, and they wear them as part of an ordinary working day.';
+const REF = 'The reference image is this person\'s earlier art: the large panel and the four face portraits on the right. Draw exactly this person again, with the same face, hair, skin, body and build, now as a captive thrall. Leave the reference\'s outfit, armour, weapons and gear out, apart from the one small keepsake the Subject names: dress and equip them only as the Subject below says. Make a new image with the same layout as the reference.';
+const THRALL = 'They are a captive worker in a fantasy RPG, held as a thrall: the rags are dull, undyed, worn cloth; each restraint is plain working gear made only of the material the Subject names, the iron dull, worn and matte, drawn simply and practically; they wear it as part of an ordinary working day.';
 
 export const thrallSpec = id => {
   const m = mercSpec(id), t = THRALLS[id];
