@@ -52,6 +52,9 @@ Run `t1` (2026-11-16, direct, medium): 8 edits, $0.211 in all (about $0.026 each
 - Restraint mix across the 20: 6 rags only, 7 one piece, 4 middle, 3 heavy.
 - Proposed re-roll: the Shy catkin, whose face reads young.
 
+
+**Run `t4`: struggle and broken chains (2026-11-16, direct, 3 generations, $0.053).** A Defiant Nordic rower wrenching his wrist chain taut (with a front ring and broken chain on his collar, D-0865), a Menacing orc calmly pulling his chain taut, and a Defiant runaway whose wrist chain is snapped. All three read; the orc's bending link barely shows; the runaway's written bruises drew, so bruises stay out of the table. Page version 4.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.

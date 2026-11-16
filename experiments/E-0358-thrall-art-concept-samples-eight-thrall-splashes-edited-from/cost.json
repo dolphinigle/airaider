@@ -596,5 +596,68 @@
    "total_tokens": 1267
   },
   "cost": 0.01731
+ },
+ {
+  "at": "2026-11-16T16:26:07.757Z",
+  "run": "t4",
+  "tag": "thrall-orc-man/intimidation#t4",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 905,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 905
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1344
+  },
+  "cost": 0.01769
+ },
+ {
+  "at": "2026-11-16T16:26:08.739Z",
+  "run": "t4",
+  "tag": "thrall-northerner-man/athletics#t4",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 938,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 938
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1377
+  },
+  "cost": 0.01786
+ },
+ {
+  "at": "2026-11-16T16:26:09.274Z",
+  "run": "t4",
+  "tag": "thrall-westerner-woman/athletics#t4",
+  "quality": "medium",
+  "direct": true,
+  "usage": {
+   "input_tokens": 852,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 852
+   },
+   "output_tokens": 439,
+   "output_tokens_details": {
+    "image_tokens": 439,
+    "text_tokens": 0
+   },
+   "total_tokens": 1291
+  },
+  "cost": 0.01743
  }
 ]

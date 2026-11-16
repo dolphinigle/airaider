@@ -20,7 +20,7 @@ const THRALL = sp => {
   const none = /no restraints/.test(sp.clothes), collar = /collar|round (?:his|her) neck/.test(sp.clothes);
   return 'They are a captive worker in a fantasy RPG, held as a thrall: the rags are dull, faded, worn cloth' +
     (none ? '; they wear no restraints of any kind, only their clothes' : '; each restraint is plain working gear made only of the material the Subject names' + (/\biron\b/.test(sp.clothes.split('restraints:')[1] ?? '') ? ', the iron dull, worn and matte' : '') + ', drawn simply and practically') +
-    (collar ? '; the collar hangs loose and low on the collarbones, with clear space at the throat, its front smooth and plain all the way round' : '') + '; it is an ordinary working day.';
+    (collar ? '; the collar hangs loose and low on the collarbones, with clear space at the throat' + (/ring at its front/.test(sp.clothes) ? '' : ', its front smooth and plain all the way round') : '') + '; it is an ordinary working day.';
 };
 
 export const thrallSpec = id => {

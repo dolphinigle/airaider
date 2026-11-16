@@ -1,7 +1,7 @@
 {
  "_note": "E-0358: eight thrall splash specs (D-0861). Each overrides the E-0354 merc spec of the same id; race, gender, furry, body, face and height come from the merc spec unless set here. The merc splash (E-0354 raw/full) is sent as the reference image.",
  "northerner-man/intimidation": {
-  "temperament": "Dangerous",
+  "temperament": "Menacing",
   "weight": "heavy",
   "name": "Nordic raid-chief thrall",
   "details": "bone beads in the braided beard; a strip of his old cornflower-blue coat tied round one thick upper arm",
@@ -12,7 +12,7 @@
    "iron",
    "cornflower blue"
   ],
-  "persona": "Dangerous captive",
+  "persona": "Menacing",
   "personality": "soft-spoken, cruel, patient",
   "expression": "a gentle, chilling smile",
   "faces": {
@@ -519,9 +519,9 @@
   "personality": "soft-spoken, patient, dangerous",
   "splash": "standing perfectly still and straight with her chained hands resting low in front of her, the chin slightly lowered, watching the viewer with a calm, chilling smile",
   "new": true,
-  "temperament": "Dangerous",
+  "temperament": "Menacing",
   "weight": "heavy",
-  "persona": "Dangerous",
+  "persona": "Menacing",
   "expression": "a calm, chilling smile",
   "faces": {
    "neutral": "a calm, cold, watchful face",
@@ -839,5 +839,98 @@
    "serious": "a fierce, focused stare, the jaw set against the load",
    "shocked": "startled: the eyes wide, then a grin"
   }
+ },
+ "northerner-man/athletics#t4": {
+  "new": true,
+  "temperament": "Defiant",
+  "weight": "heavy",
+  "persona": "Defiant",
+  "expression": "an angry, defiant glare",
+  "faces": {
+   "neutral": "a sullen, angry glare",
+   "happy": "a mocking, defiant sneer, never a friendly smile",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage, the eyes wide and the brows furious"
+  },
+  "race": "northerner",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 192,
+  "skill": "Athletics",
+  "name": "Nordic rower thrall",
+  "body": "a massive bara build: a huge thick chest, cut heavy abs, massive arms with bulging veins, thick legs, fair skin, a light dusting of blond chest hair",
+  "face": "a Nordic face: long wild blond hair, a short braided blond beard, fair skin, fierce ice-blue eyes under heavy brows, a broad nose, a mature face",
+  "details": "a faded blue strip of cloth, the last of his ship's sail, tied round one bicep",
+  "clothes": "ragged knee-length undyed wool breeches belted with rope, his chest bare, bare feet; restraints: a heavy iron collar hanging loose and low on his collarbones, with an iron ring at its front and a short broken length of chain, three or four links, hanging from the ring, heavy iron manacles on both wrists joined by a short iron chain, and iron fetters at both ankles joined by a short chain",
+  "gear": "nothing but the chain between his wrists",
+  "colors": [
+   "undyed wool",
+   "iron",
+   "ice blue"
+  ],
+  "personality": "hot-blooded, proud, unbreakable",
+  "splash": "standing with his feet planted apart, the ankle chain stretched taut, both fists raised before his chest and wrenched apart so the short chain between his manacles is pulled taut, every muscle in his arms and chest straining, the teeth gritted, glaring at the viewer in furious defiance"
+ },
+ "orc-man/intimidation#t4": {
+  "new": true,
+  "temperament": "Menacing",
+  "weight": "heavy",
+  "persona": "Menacing",
+  "expression": "a calm, chilling smile",
+  "faces": {
+   "neutral": "a calm, cold, watchful face",
+   "happy": "a slow smile that never reaches the eyes",
+   "serious": "a cold, flat, murderous stare",
+   "shocked": "a brief start: the eyes slightly widened, the mouth still calm"
+  },
+  "race": "orc",
+  "gender": "man",
+  "furry": false,
+  "height_cm": 198,
+  "skill": "Intimidation",
+  "name": "Orc warlord thrall",
+  "body": "a massive bara build: a huge broad chest, heavy abs, enormous arms, thick legs, grey-green orc skin crossed with old pale scars",
+  "face": "a shaved head, grey-green orc skin, cold pale yellow eyes, a heavy scarred brow, long lower tusks, a thin calm mouth, a mature face",
+  "details": "a broken tusk-tip hung on a cord round his neck, kept from his old warband",
+  "clothes": "ragged undyed knee-length breeches belted with rope, his chest bare, bare feet; restraints: a broad, heavy iron collar hanging loose and low on his collarbones, joined to no chain, heavy iron manacles on both wrists joined by a short iron chain, and iron fetters at both ankles joined by a short chain",
+  "gear": "nothing but the chain between his wrists",
+  "colors": [
+   "undyed cloth",
+   "iron",
+   "grey-green"
+  ],
+  "personality": "quiet, patient, merciless",
+  "splash": "standing still and relaxed with his feet apart, his fists held before his stomach, slowly pulling the short chain between his manacles taut so one link has begun to bend, watching the viewer with a calm, chilling smile, as if he could snap it whenever he chose"
+ },
+ "westerner-woman/athletics#t4": {
+  "new": true,
+  "temperament": "Defiant",
+  "weight": "middle",
+  "persona": "Defiant",
+  "expression": "an angry, defiant glare",
+  "faces": {
+   "neutral": "a sullen, angry glare",
+   "happy": "a mocking, defiant sneer, never a friendly smile",
+   "serious": "a furious snarl, the teeth gritted",
+   "shocked": "startled outrage, the eyes wide and the brows furious"
+  },
+  "race": "westerner",
+  "gender": "woman",
+  "furry": false,
+  "height_cm": 175,
+  "skill": "Athletics",
+  "name": "European runaway thrall",
+  "body": "an athletic, strong adult build: broad shoulders, toned muscular arms, a firm medium bust, a toned midriff, strong legs, fair skin with a few bruises on the arms",
+  "face": "a European face: short choppy chestnut hair, fair freckled skin, fierce hazel eyes, dark straight brows, a set jaw, a mature face",
+  "details": "a small brass button from her old coat sewn onto her rope belt",
+  "clothes": "a frayed sleeveless undyed linen tunic belted with rope, ragged knee-length breeches, bare feet; restraints: heavy iron manacles on both wrists, the chain between them snapped, so each manacle trails a short broken length of chain, four or five links",
+  "gear": "nothing in her hands",
+  "colors": [
+   "undyed linen",
+   "iron",
+   "brass"
+  ],
+  "personality": "hot-tempered, stubborn, fearless",
+  "splash": "standing with her feet planted apart, both fists clenched at her sides, the broken chain ends swinging from her manacles, chin up, glaring at the viewer with angry defiance"
  }
 }
