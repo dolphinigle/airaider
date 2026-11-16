@@ -223,7 +223,7 @@
   "expression": "a serene, practised stage smile",
   "clothing_family": "revealing",
   "clothing_subtype": "off-shoulder dancer hanbok",
-  "clothing": "a short off-shoulder jade-green jeogori jacket tied with a long red ribbon over a fitted bodice, a full high-waisted plum-pink chima skirt with a thigh-high slit, a long trailing hair ribbon, soft embroidered dance shoes",
+  "clothing": "a short off-shoulder jade-green jeogori jacket tied with a long red ribbon over a fitted bodice, a full high-waisted plum-pink chima skirt with a thigh-high slit over fitted plum-pink dancer's shorts, a long trailing hair ribbon, soft embroidered dance shoes",
   "colors": [
    [
     "jade jeogori",
@@ -243,7 +243,7 @@
   "work": "artistry",
   "transform": "",
   "height_cm": 166,
-  "change": "new easterner row for Single weapon (Melee)"
+  "change": "new easterner row for Single weapon (Melee); pose writer: clothing synced from the spec"
  },
  {
   "key": "unarmed",
@@ -305,7 +305,7 @@
   "expression": "a sly, smug fox smile",
   "clothing_family": "revealing",
   "clothing_subtype": "kimono worn off both shoulders",
-  "clothing": "a white silk kimono printed with red maple leaves worn off both shoulders, a wide black obi tied high under her bust, the skirt parting at the thigh, tall black lacquered okobo sandals",
+  "clothing": "a white silk kimono printed with red maple leaves worn off both shoulders, the collar wrapped snug across the bust and the bust fully covered, a wide black obi tied high under her bust, the skirt parting at the thigh over a red under-kimono, tall black lacquered okobo sandals",
   "colors": [
    [
     "fox white",
@@ -325,7 +325,7 @@
   "work": "negotiation",
   "transform": "a great white nine-tailed fox: a sleek long body, a thick white ruff, red markings around the eyes, black claws, nine fanned tails tipped with pale blue fox-fire",
   "height_cm": 165,
-  "change": "new easterner row for Beast form (Melee)"
+  "change": "new easterner row for Beast form (Melee); pose writer: clothing synced from the spec"
  },
  {
   "key": "unorthodox-melee",
@@ -428,7 +428,7 @@
   "expression": "a cool, red-lipped smile",
   "clothing_family": "skintight",
   "clothing_subtype": "high-slit qipao",
-  "clothing": "a skin-tight sleeveless black silk qipao embroidered with gold peonies, a high collar with frog buttons, slit to the hip on both sides, long detached gold-trimmed black sleeves, black heeled slippers",
+  "clothing": "a skin-tight sleeveless black brocade qipao embroidered with gold peonies, a high collar with frog buttons, slit to the hip on both sides over fitted black silk shorts, long detached gold-trimmed black sleeves, black heeled slippers",
   "colors": [
    [
     "qipao black",
@@ -448,7 +448,7 @@
   "work": "negotiation",
   "transform": "",
   "height_cm": 168,
-  "change": "new easterner row for Crossbow (Ranged); critic: courtesan-spy who kills while serving: the same hook as the catkin chain-sickle courtesan"
+  "change": "new easterner row for Crossbow (Ranged); critic: courtesan-spy who kills while serving: the same hook as the catkin chain-sickle courtesan; pose writer: clothing synced from the spec"
  },
  {
   "key": "throwing",
@@ -469,7 +469,7 @@
   "expression": "a faint, unreadable smile",
   "clothing_family": "revealing",
   "clothing_subtype": "bell bolero over a low-draped sari",
-  "clothing": "a cropped azure velvet bolero hung with tiny silver bells over a short crimson silk sari blouse, a bare midriff, a crimson silk sari draped low on her hips and pinned at one shoulder, slit up one thigh, silver anklets on bare feet",
+  "clothing": "a cropped azure velvet bolero hung with tiny silver bells over a short crimson silk sari blouse, a bare midriff, a crimson silk sari draped low on her hips and pinned at one shoulder, slit up one thigh over fitted crimson dancer's shorts, silver anklets on bare feet",
   "colors": [
    [
     "sari crimson",
@@ -489,7 +489,7 @@
   "work": "artistry",
   "transform": "",
   "height_cm": 170,
-  "change": "new row (the reviewed E-0354 sample); critic: turquoise coin-bra dancer silks and sheer trousers: the elf saber dancer's outfit and colors; and a second smug knife-throwing showgirl beside the catkin circus star on this key"
+  "change": "new row (the reviewed E-0354 sample); critic: turquoise coin-bra dancer silks and sheer trousers: the elf saber dancer's outfit and colors; and a second smug knife-throwing showgirl beside the catkin circus star on this key; pose writer: clothing synced from the spec"
  },
  {
   "key": "firearm",
@@ -592,7 +592,7 @@
   "expression": "a huge, delighted grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "short jeogori over a bandeau",
-  "clothing": "a short orange-red jeogori jacket open over a gold silk bandeau, a bare midriff, a short red wrap skirt tied high at the waist, a long red hair ribbon, flame-patterned arm wraps, straw sandals",
+  "clothing": "a short orange-red jeogori jacket open over a gold brocade bandeau, a bare midriff, a short red wrap skirt tied high at the waist, a long red hair ribbon, flame-patterned arm wraps, straw sandals",
   "colors": [
    [
     "festival orange",
@@ -612,7 +612,7 @@
   "work": "cooking",
   "transform": "",
   "height_cm": 162,
-  "change": "new easterner row for Fire (Magic)"
+  "change": "new easterner row for Fire (Magic); pose writer: clothing synced from the spec"
  },
  {
   "key": "frost-magic",
@@ -633,7 +633,7 @@
   "expression": "a cold, distant look",
   "clothing_family": "revealing",
   "clothing_subtype": "white kimono off the shoulders",
-  "clothing": "a thin white silk kimono with a pale blue snowflake pattern, worn off both shoulders and parted at one leg, a pale blue obi, a pale blue fur-trimmed shawl, white tabi and white lacquered geta",
+  "clothing": "a white silk kimono with a pale blue snowflake pattern, worn off both shoulders with the collar wrapped snug across the bust and the bust fully covered, parted at one leg over a pale blue under-kimono, a pale blue obi, a pale blue fur-trimmed shawl, white tabi and white lacquered geta",
   "colors": [
    [
     "icy white",
@@ -653,7 +653,7 @@
   "work": "tailoring",
   "transform": "",
   "height_cm": 168,
-  "change": "old human-woman frost-magic row (\"Human ice witch\") moved to easterner: a Japanese yuki-onna: the coat dress became a white kimono worn off the shoulders"
+  "change": "old human-woman frost-magic row (\"Human ice witch\") moved to easterner: a Japanese yuki-onna: the coat dress became a white kimono worn off the shoulders; pose writer: clothing synced from the spec"
  },
  {
   "key": "lightning-magic",
@@ -674,7 +674,7 @@
   "expression": "an annoyed frown, cheeks pink",
   "clothing_family": "skintight",
   "clothing_subtype": "sleeveless silk bodysuit with a cloud collar",
-  "clothing": "a skin-tight sleeveless electric-yellow silk bodysuit with a black cloud-collar capelet, black silk thigh wraps, a short black wrap skirt open at the front, gold arm cuffs, black slippers",
+  "clothing": "a skin-tight sleeveless electric-yellow silk bodysuit under a stiff black cloud-collar capelet covering her shoulders and bust, black silk thigh wraps, a short black wrap skirt closed over the front, gold arm cuffs, black slippers",
   "colors": [
    [
     "electric yellow",
@@ -694,7 +694,7 @@
   "work": "crafting",
   "transform": "",
   "height_cm": 164,
-  "change": "new easterner row for Lightning (Magic)"
+  "change": "new easterner row for Lightning (Magic); pose writer: clothing synced from the spec"
  },
  {
   "key": "dark-magic",
@@ -715,7 +715,7 @@
   "expression": "a calm, faintly amused smile",
   "clothing_family": "revealing",
   "clothing_subtype": "open old-empire mourning coat",
-  "clothing": "a long black silk old-empire mourning coat with wide bronze-plated sleeves, worn open over a low black silk bodice and a bare midriff, a high gold ritual collar, a long black skirt split at the front, black lacquered sandals",
+  "clothing": "a long black silk old-empire mourning coat with wide bronze-plated sleeves, worn open over a low black silk bodice and a bare midriff, a high gold ritual collar, a long black skirt split at the front over close black silk trousers, black lacquered sandals",
   "colors": [
    [
     "tomb black",
@@ -735,7 +735,7 @@
   "work": "lore",
   "transform": "",
   "height_cm": 166,
-  "change": "new easterner row for Dark (Magic)"
+  "change": "new easterner row for Dark (Magic); pose writer: clothing synced from the spec"
  },
  {
   "key": "elemental-magic",
@@ -797,7 +797,7 @@
   "expression": "a soft, devoted smile, eyes unblinking",
   "clothing_family": "skintight",
   "clothing_subtype": "thread-bound silk bodysuit",
-  "clothing": "a skin-tight black silk bodysuit wound round and round with fine red threads, a short white jeogori bolero open at the front, long sheer red sleeves, black embroidered slippers",
+  "clothing": "a skin-tight black silk bodysuit with full-length legs, wound round and round with fine red threads, a short white jeogori jacket tied closed over the bust with a red ribbon, a short black wrap skirt over the hips, long sheer red sleeves, black embroidered slippers",
   "colors": [
    [
     "thread red",
@@ -817,7 +817,7 @@
   "work": "tailoring",
   "transform": "",
   "height_cm": 165,
-  "change": "new easterner row for Blood (Magic)"
+  "change": "new easterner row for Blood (Magic); pose writer: clothing synced from the spec"
  },
  {
   "key": "unorthodox-magic",
@@ -838,7 +838,7 @@
   "expression": "a shy, hidden smile",
   "clothing_family": "skintight",
   "clothing_subtype": "fitted lantern-red silk tunic and leggings",
-  "clothing": "a skin-tight sleeveless lantern-red silk tunic with a mandarin collar falling to mid-thigh, black silk leggings, long black lace gloves, a gold-tasselled belt, black cloth shoes",
+  "clothing": "a close-fitting sleeveless lantern-red brocade tunic with a mandarin collar falling to mid-thigh, black silk leggings, long black lace gloves, a gold-tasselled belt, black cloth shoes",
   "colors": [
    [
     "lantern red",
@@ -854,11 +854,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "carved leather shadow puppets on rods that leap from her lantern as living shadow warriors",
+  "gear": "carved leather shadow puppets on rods and a red paper lantern",
   "work": "artistry",
   "transform": "",
   "height_cm": 160,
-  "change": "new easterner row for Unorthodox (Magic)"
+  "change": "new easterner row for Unorthodox (Magic); pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "fae",
@@ -879,7 +879,7 @@
   "expression": "a flashy, cocky wink",
   "clothing_family": "skimpy",
   "clothing_subtype": "jewelled corset-top and scarf-tail skirt",
-  "clothing": "a jewelled magenta silk corset-top, a bare midriff, a short skirt of many patterned silk scarf-tails hung with tiny bells, gold bangles stacked up her arms, embroidered slippers",
+  "clothing": "a jewelled magenta silk corset-top, a bare midriff, a short skirt of many patterned silk scarf-tails hung with tiny bells over fitted magenta shorts, gold bangles stacked up her arms, embroidered slippers",
   "colors": [
    [
     "dice magenta",
@@ -899,7 +899,7 @@
   "work": "roguery",
   "transform": "",
   "height_cm": 166,
-  "change": "new easterner row for Fae (Spirit)"
+  "change": "new easterner row for Fae (Spirit); pose writer: clothing synced from the spec"
  },
  {
   "key": "holy",
@@ -1043,7 +1043,7 @@
   "expression": "a haughty, regal smile",
   "clothing_family": "revealing",
   "clothing_subtype": "strapless dragon-scale gown",
-  "clothing": "a strapless deep-jade gown worked with gold dragon-scale plates over the bust and hips, a high gold ritual collar, long sheer gold sleeves on armlets, the skirt slit to the thigh, gold heeled slippers",
+  "clothing": "a strapless deep-jade gown worked with gold dragon-scale plates over the bust and hips, a high gold ritual collar, long sheer gold sleeves on armlets, the skirt slit to mid-thigh, gold heeled slippers",
   "colors": [
    [
     "imugi jade",
@@ -1063,7 +1063,7 @@
   "work": "lore",
   "transform": "",
   "height_cm": 167,
-  "change": "new easterner row for Draconic (Spirit)"
+  "change": "new easterner row for Draconic (Spirit); pose writer: clothing synced from the spec"
  },
  {
   "key": "animal-companion",
@@ -1371,7 +1371,7 @@
   "expression": "a haughty, disdainful look",
   "clothing_family": "revealing",
   "clothing_subtype": "corset dress under a draped jacket",
-  "clothing": "a turquoise corset dress with a high slit, a cropped lilac tailored jacket draped over her shoulders, sheer black stockings, black heels, a lilac tape measure around her neck",
+  "clothing": "a turquoise corset dress slit to mid-thigh, a cropped lilac tailored jacket draped over her shoulders, sheer black stockings, black heels, a lilac tape measure around her neck",
   "colors": [
    [
     "lilac",
@@ -1391,7 +1391,7 @@
   "work": "tailoring",
   "transform": "",
   "height_cm": 170,
-  "change": "old human-woman tailoring row (\"Human couturier\") moved to easterner: a Chinese couturier in Western fashion; kept"
+  "change": "old human-woman tailoring row (\"Human couturier\") moved to easterner: a Chinese couturier in Western fashion; kept; pose writer: clothing synced from the spec"
  },
  {
   "key": "survival",
@@ -1453,7 +1453,7 @@
   "expression": "a flushed, hungry smile",
   "clothing_family": "revealing",
   "clothing_subtype": "silk wrap gown and belled scarves",
-  "clothing": "a low-cut sleeveless patterned saffron silk wrap gown slit to the hip, long teal silk scarves knotted at one shoulder and at the hips with tiny bells, gold arm bangles, embroidered slippers",
+  "clothing": "a low-cut sleeveless patterned saffron silk wrap gown over a boned saffron bodice, the bust fully covered, slit to the hip over fitted saffron shorts, long teal silk scarves knotted at one shoulder and at the hips with tiny bells, gold arm bangles, embroidered slippers",
   "colors": [
    [
     "silk saffron",
@@ -1473,7 +1473,7 @@
   "work": "artistry",
   "transform": "",
   "height_cm": 166,
-  "change": "new easterner row for Artistry (Work); critic: lusty hook \"picks the man in the front row\" repeats the Mediterranean flamenco dancer on the same key"
+  "change": "new easterner row for Artistry (Work); critic: lusty hook \"picks the man in the front row\" repeats the Mediterranean flamenco dancer on the same key; pose writer: clothing synced from the spec"
  },
  {
   "key": "negotiation",
@@ -1494,7 +1494,7 @@
   "expression": "a smooth, calculating smile",
   "clothing_family": "armored",
   "clothing_subtype": "light brigandine over desert silks",
-  "clothing": "a light red-lacquered brigandine bodice studded with brass over a sheer sand-gold silk wrap, a bare midriff, loose sheer silk trousers, a wide patterned sash, soft leather boots",
+  "clothing": "a light red-lacquered brigandine bodice studded with brass over a sheer sand-gold silk wrap, a bare midriff, loose sand-gold silk trousers, a wide patterned sash, soft leather boots",
   "colors": [
    [
     "brigandine red",
@@ -1514,7 +1514,7 @@
   "work": "negotiation",
   "transform": "",
   "height_cm": 167,
-  "change": "new easterner row for Negotiation (Work)"
+  "change": "new easterner row for Negotiation (Work); pose writer: clothing synced from the spec"
  },
  {
   "key": "leadership",
@@ -1699,7 +1699,7 @@
   "expression": "a lazy, amused smile",
   "clothing_family": "skintight",
   "clothing_subtype": "patterned silk catsuit and sashes",
-  "clothing": "a skin-tight patterned plum-and-gold silk catsuit with bare shoulders, long silk sashes at her hips hung with tiny bells, gold coin chains, embroidered slippers",
+  "clothing": "a skin-tight patterned plum-and-gold silk catsuit with bare shoulders under a boned gold brocade bustier, long silk sashes knotted at her hips and hanging over the front, hung with tiny bells, gold coin chains, embroidered slippers",
   "colors": [
    [
     "smuggler plum",
@@ -1715,11 +1715,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a slim stiletto, a jade pipe and a bundle of forged permits",
+  "gear": "a slim stiletto dagger, a jade pipe and a bundle of forged permits",
   "work": "roguery",
   "transform": "",
   "height_cm": 167,
-  "change": "new easterner row for Roguery (Work); critic: title \"smuggler queen\" repeats the orc smuggler queen"
+  "change": "new easterner row for Roguery (Work); critic: title \"smuggler queen\" repeats the orc smuggler queen; pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "animal-handling",
@@ -1822,7 +1822,7 @@
   "expression": "a secretive half-smile",
   "clothing_family": "skintight",
   "clothing_subtype": "felt bodysuit under an open fur coat-robe",
-  "clothing": "a skin-tight black felt bodysuit under a long open steppe coat-robe of grey fur and patterned felt, bone-bead belts hung with herb pouches and vials, fur-lined boots",
+  "clothing": "a skin-tight black felt bodysuit under a long open steppe coat-robe of grey fur and patterned felt, a short patterned felt wrap skirt over the bodysuit's hips, bone-bead belts hung with herb pouches and vials, fur-lined boots",
   "colors": [
    [
     "smoked hide",
@@ -1842,6 +1842,6 @@
   "work": "alchemy",
   "transform": "",
   "height_cm": 166,
-  "change": "new easterner row for Alchemy (Work)"
+  "change": "new easterner row for Alchemy (Work); pose writer: clothing synced from the spec"
  }
 ]

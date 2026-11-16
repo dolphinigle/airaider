@@ -20,7 +20,7 @@
   "expression": "a huge roaring laugh, beard bristling",
   "clothing_family": "revealing",
   "clothing_subtype": "wolf-fur mantle over a bare chest",
-  "clothing": "a grey wolf-fur mantle over his bare chest, iron rings on both huge arms, a wide leather belt with nothing hanging from it, fitted undyed wool trousers cross-gartered to the knee, fur-wrapped boots",
+  "clothing": "a grey wolf-fur mantle over his bare chest, iron rings on both huge arms, a wide leather belt with nothing hanging from it, fitted undyed wool trousers, cross-gartered to the knee, fur-wrapped boots",
   "colors": [
    [
     "copper red",
@@ -40,7 +40,7 @@
   "work": "athletics",
   "transform": "",
   "height_cm": 188,
-  "change": "E-0354 sample row (run s1), kept; trousers fitted for the bulge"
+  "change": "E-0354 sample row (run s1), kept; trousers fitted for the bulge; pose writer: clothing synced from the spec"
  },
  {
   "key": "two-handed-graceful",
@@ -79,11 +79,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a sovnya: a long Slavic glaive with a curved single-edged blade, held low with easy finesse",
+  "gear": "a sovnya: a long Slavic glaive with a curved single-edged blade",
   "work": "lore",
   "transform": "",
   "height_cm": 187,
-  "change": ""
+  "change": "; pose writer: gear synced from the spec"
  },
  {
   "key": "polearm",
@@ -192,7 +192,7 @@
   "expression": "a wild, toothy grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "raider harness over a bare chest",
-  "clothing": "bare-chested under a harness of crossed leather straps and iron rings, a fur guard over one shoulder, a wide studded belt with nothing hanging from it, fitted dark brown leather trousers, fur-wrapped boots",
+  "clothing": "bare-chested under a harness of crossed leather straps and iron rings, a fur guard over one shoulder, a wide studded belt with nothing hanging from it, fitted dark brown wool trousers, fur-wrapped boots",
   "colors": [
    [
     "harness brown",
@@ -212,7 +212,7 @@
   "work": "smithing",
   "transform": "",
   "height_cm": 186,
-  "change": ""
+  "change": "; pose writer: clothing synced from the spec"
  },
  {
   "key": "single-weapon",
@@ -278,7 +278,7 @@
   "expression": "a split-lip grin, fists raised",
   "clothing_family": "revealing",
   "clothing_subtype": "embroidered shirt hanging open",
-  "clothing": "a white linen shirt embroidered red at the collar, hanging open over his bare chest, a red woven sash knotted at the side, fitted charcoal wool trousers tucked into black boots, leather wraps on his hands",
+  "clothing": "a white linen shirt embroidered red at the collar, hanging open over his bare chest, a red woven sash knotted at his side, fitted charcoal wool trousers, tucked into black boots, leather wraps on his hands",
   "colors": [
    [
     "linen white",
@@ -298,7 +298,7 @@
   "work": "athletics",
   "transform": "",
   "height_cm": 185,
-  "change": "critic: patches up both sides instead of drinking with them"
+  "change": "critic: patches up both sides instead of drinking with them; pose writer: clothing synced from the spec"
  },
  {
   "key": "beast-form",
@@ -321,7 +321,7 @@
   "expression": "a wild snarl, teeth bared",
   "clothing_family": "skimpy",
   "clothing_subtype": "bear-claw necklace, fur armbands and loincloth",
-  "clothing": "bear claws on a thong round his neck, shaggy bear-fur armbands, black claw marks painted down his bare chest, a short fur-trimmed leather loincloth on a wide belt, bear-fur shin wraps, barefoot",
+  "clothing": "bear claws on a thong round his neck, shaggy bear-fur armbands, black claw marks painted down his bare chest, a short fur-trimmed leather loincloth, on a wide plain belt, bear-fur shin wraps, barefoot",
   "colors": [
    [
     "bear brown",
@@ -341,7 +341,7 @@
   "work": "survival",
   "transform": "a huge upright bear-beast: a massive heavy-muscled build in a thick brown pelt, a pale scarred muzzle, long black claws, the black painted claw marks glowing on its chest, eyes burning amber",
   "height_cm": 190,
-  "change": "critic: bear-claw necklace and fur armbands instead of a bear-pelt hood cape"
+  "change": "critic: bear-claw necklace and fur armbands instead of a bear-pelt hood cape; pose writer: clothing synced from the spec"
  },
  {
   "key": "unorthodox-melee",
@@ -380,11 +380,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a heavy iron ship's anchor swung by its shank like a hooked war club",
+  "gear": "a heavy iron ship's anchor used by its shank as a hooked war club",
   "work": "crafting",
   "transform": "",
   "height_cm": 184,
-  "change": "moved to Northerner (the old human anchor bosun): longship crew, Nordic look; critic: anchor swung by the shank like a club; no rowing songs or mead"
+  "change": "moved to Northerner (the old human anchor bosun): longship crew, Nordic look; critic: anchor swung by the shank like a club; no rowing songs or mead; pose writer: gear synced from the spec"
  },
  {
   "key": "bow",
@@ -552,11 +552,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a long matchlock musket resting on a crescent-bladed berdysh axe",
+  "gear": "a long matchlock musket and a crescent-bladed berdysh axe",
   "work": "mining",
   "transform": "",
   "height_cm": 186,
-  "change": "critic: front rank, not a gate"
+  "change": "critic: front rank, not a gate; pose writer: gear synced from the spec"
  },
  {
   "key": "unorthodox-ranged",
@@ -579,7 +579,7 @@
   "expression": "a cold, sideways sneer",
   "clothing_family": "skimpy",
   "clothing_subtype": "ragged",
-  "clothing": "bare-chested under a short frayed hide shoulder cape torn ragged at the hem from years on the run, a plain wide hide belt, tight felt riding trousers tucked into soft felt boots, leather forearm guards",
+  "clothing": "bare-chested under a short frayed hide shoulder cape torn ragged at the hem from years on the run, a plain wide hide belt with nothing hanging from its front, fitted felt riding trousers, tucked into soft felt boots, leather forearm guards",
   "colors": [
    [
     "steppe felt",
@@ -595,11 +595,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a set of three-weighted leather bolas, more coiled on his belt",
+  "gear": "a set of three-weighted leather bolas, a spare set coiled at his hip",
   "work": "animal-handling",
   "transform": "",
   "height_cm": 186,
-  "change": "moved to Northerner (the old human bolas hunter): Slavic steppe look; tassels off the belt to clear the front; the table's one ragged outfit; critic: steppe rider ruined by a tax, not an exile"
+  "change": "moved to Northerner (the old human bolas hunter): Slavic steppe look; tassels off the belt to clear the front; the table's one ragged outfit; critic: steppe rider ruined by a tax, not an exile; pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "fire-magic",
@@ -767,11 +767,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a small locked iron box in one hand, black frost-smoke curling from the other",
+  "gear": "a small locked iron box and black frost-smoke curling from his fingers",
   "work": "intimidation",
   "transform": "",
   "height_cm": 184,
-  "change": "critic: laughs when stabbed"
+  "change": "critic: laughs when stabbed; pose writer: gear synced from the spec"
  },
  {
   "key": "elemental-magic",
@@ -837,7 +837,7 @@
   "expression": "a fierce, earnest stare",
   "clothing_family": "revealing",
   "clothing_subtype": "orcish iron vambraces and war belt over a bare chest",
-  "clothing": "a heavy orc-forged war belt of overlapping iron plates, iron-spiked vambraces to the elbow, a necklace of iron oath-rings over his bare chest, fitted black leather trousers, iron-shod boots",
+  "clothing": "a heavy orc-forged war belt of overlapping iron plates with nothing hanging from it, iron-spiked vambraces to the elbow, a necklace of iron oath-rings over his bare chest, fitted black wool trousers, iron-shod boots",
   "colors": [
    [
     "black iron",
@@ -857,7 +857,7 @@
   "work": "doctor",
   "transform": "",
   "height_cm": 186,
-  "change": "critic: iron vambraces and war belt, no pauldron"
+  "change": "critic: iron vambraces and war belt, no pauldron; pose writer: clothing synced from the spec"
  },
  {
   "key": "unorthodox-magic",
@@ -1009,7 +1009,7 @@
   "expression": "a fierce, open-mouthed grin",
   "clothing_family": "revealing",
   "clothing_subtype": "open feathered hide coat",
-  "clothing": "an open hide coat fringed with black raven feathers over his bare chest, bone-bead necklaces, tight hide trousers, ochre handprints on his arms, wrapped shins",
+  "clothing": "a hip-length open hide coat fringed with black raven feathers over his bare chest, bone-bead necklaces, fitted soft buckskin trousers, ochre handprints on his arms, wrapped shins",
   "colors": [
    [
     "raven blue-black",
@@ -1025,11 +1025,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a carved staff topped with a raven skull, a pair of ghostly spirit ravens wheeling round him",
+  "gear": "a carved staff topped with a raven skull, and two crow-sized ghostly spirit ravens",
   "work": "lore",
   "transform": "",
   "height_cm": 187,
-  "change": "moved to Northerner (the old human raven shaman): Nordic look, tribal fur and bone dress"
+  "change": "moved to Northerner (the old human raven shaman): Nordic look, tribal fur and bone dress; pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "faith",
@@ -1095,7 +1095,7 @@
   "expression": "a fierce, defiant grin",
   "clothing_family": "revealing",
   "clothing_subtype": "dragon-scale cloak over a bare chest",
-  "clothing": "a short cloak of green dragon scales over his bare chest, a gold arm ring, a wide belt with nothing hanging from it, fitted dark green leather trousers, tall boots",
+  "clothing": "a short cloak of green dragon scales over his bare chest, a gold arm ring, a wide belt with nothing hanging from it, fitted dark green wool trousers, tall boots",
   "colors": [
    [
     "dragon green",
@@ -1115,7 +1115,7 @@
   "work": "survival",
   "transform": "",
   "height_cm": 188,
-  "change": ""
+  "change": "; pose writer: clothing synced from the spec"
  },
  {
   "key": "animal-companion",
@@ -1197,11 +1197,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a painted wooden nesting doll, pale grandmother ghosts rising from each opened layer",
+  "gear": "a painted wooden nesting doll, small pale headscarfed wisps rising from each opened layer",
   "work": "tailoring",
   "transform": "",
   "height_cm": 182,
-  "change": ""
+  "change": "; pose writer: gear synced from the spec"
  },
  {
   "key": "nature",
@@ -1439,7 +1439,7 @@
   "expression": "an appraising look down his nose",
   "clothing_family": "revealing",
   "clothing_subtype": "silk jacket slipped off the shoulders over a bare chest",
-  "clothing": "an embroidered plum silk arabesque jacket with long hanging sleeves, slipped off both shoulders and worn like a cape, his chest bare, a narrow silver chain belt, fitted cream silk trousers, pointed embroidered slippers",
+  "clothing": "an embroidered plum silk arabesque jacket with long hanging sleeves, slipped off both shoulders and worn like a cape, his chest bare, a narrow silver chain belt with nothing hanging from it, fitted cream brocade trousers, pointed embroidered slippers",
   "colors": [
    [
     "plum silk",
@@ -1459,7 +1459,7 @@
   "work": "tailoring",
   "transform": "",
   "height_cm": 186,
-  "change": "critic: silk jacket slipped off the shoulders like a cape"
+  "change": "critic: silk jacket slipped off the shoulders like a cape; pose writer: clothing synced from the spec"
  },
  {
   "key": "survival",
@@ -1611,7 +1611,7 @@
   "expression": "a dashing, shouting grin",
   "clothing_family": "military",
   "clothing_subtype": "hussar dolman, buttoned, with busby (cavalry)",
-  "clothing": "a tight sky-blue hussar dolman buttoned to the throat and braided across the chest with gold cords, a fur busby with a white plume, tight red breeches, tall yellow boots",
+  "clothing": "a tight sky-blue hussar dolman buttoned to the throat and braided across the chest with gold cords, a fur busby with a short white plume, fitted red breeches, tall yellow boots",
   "colors": [
    [
     "hussar blue",
@@ -1627,11 +1627,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a curved cavalry sabre held high",
+  "gear": "a curved cavalry sabre",
   "work": "leadership",
   "transform": "",
   "height_cm": 185,
-  "change": "critic: never looks back, no song"
+  "change": "critic: never looks back, no song; pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "intimidation",
@@ -1740,7 +1740,7 @@
   "expression": "a satisfied, listening half-smile",
   "clothing_family": "revealing",
   "clothing_subtype": "quilted spark-collar over a bare chest",
-  "clothing": "bare-chested, a short quilted tan leather spark-collar over both shoulders, a red woven belt, fitted soot-black wool trousers tucked into felt boots, rope-wrapped forearms",
+  "clothing": "bare-chested, a short quilted tan leather spark-collar over both shoulders, a red woven belt with nothing hanging from it, fitted soot-black wool trousers, tucked into felt boots, rope-wrapped forearms",
   "colors": [
    [
     "arm-guard tan",
@@ -1756,11 +1756,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a forge hammer and a glowing sword blade held in tongs",
+  "gear": "a forge hammer and tongs gripping a glowing sword blade",
   "work": "smithing",
   "transform": "",
   "height_cm": 186,
-  "change": "critic: spark-collar and felt boots instead of an arm guard on rust trousers"
+  "change": "critic: spark-collar and felt boots instead of an arm guard on rust trousers; pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "roguery",

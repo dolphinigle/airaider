@@ -161,7 +161,7 @@
   "expression": "a cocky, flirty smirk, one eyebrow raised",
   "clothing_family": "revealing",
   "clothing_subtype": "cropped open vest",
-  "clothing": "a cropped sleeveless olive vest hanging open over his cut abs, iron-studded black leather bracers, a low-slung black belt with a red-enamelled buckle, tight black leather pants, black boots",
+  "clothing": "a cropped sleeveless olive vest hanging open over his cut abs, iron-studded black leather bracers, a low-slung black belt with a red-enamelled buckle and nothing hanging from it, fitted black leather pants, black boots",
   "colors": [
    [
     "olive",
@@ -181,7 +181,7 @@
   "work": "roguery",
   "transform": "",
   "height_cm": 188,
-  "change": "audit: tavern brawler repeated; colors: olive -> olive",
+  "change": "audit: tavern brawler repeated; colors: olive -> olive; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -272,7 +272,7 @@
   "expression": "a furious, tusk-baring roar, eyes blazing red",
   "clothing_family": "skimpy",
   "clothing_subtype": "ragged",
-  "clothing": "his trousers already shredded to ragged shorts by the change, a wide black studded gladiator belt, one bronze arm guard, swirling blue woad war paint on his bare chest, barefoot",
+  "clothing": "his trousers already shredded by the change into ragged shorts, a wide black studded gladiator belt with nothing hanging from it, one bronze arm guard, swirling blue woad war paint on his bare chest, barefoot",
   "colors": [
    [
     "woad blue",
@@ -292,7 +292,7 @@
   "work": "intimidation",
   "transform": "a hulking boar-beast: a massive bara build under coarse black bristle, a black boar mane down the spine, long curved ivory tusks, heavy black bone talons, the blue woad war paint still swirling on his chest, eyes blazing red",
   "height_cm": 193,
-  "change": "Berserk row reused for Beast form (D-0580): the maul becomes a mid-fight boar transformation; persona off wild barbarian, and his twist doubled the human's and dragonkin's; audit: beast-form loincloths repeated; colors: woad blue -> woad blue",
+  "change": "Berserk row reused for Beast form (D-0580): the maul becomes a mid-fight boar transformation; persona off wild barbarian, and his twist doubled the human's and dragonkin's; audit: beast-form loincloths repeated; colors: woad blue -> woad blue; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -309,7 +309,7 @@
   "expression": "a dry, unimpressed scowl",
   "clothing_family": "skintight",
   "clothing_subtype": "tight leathers",
-  "clothing": "a skintight sleeveless oiled-leather rower's jerkin laced shut over his broad chest and belly, skintight leather breeches, a broken iron shackle on one wrist, bare feet",
+  "clothing": "a skintight sleeveless oiled-leather rower's jerkin laced shut over his broad chest and belly, ending at the waist, fitted leather breeches, a broken iron shackle on one wrist, bare feet",
   "colors": [
    [
     "oar wood",
@@ -329,7 +329,7 @@
   "work": "crafting",
   "transform": "",
   "height_cm": 189,
-  "change": "new row for the Unorthodox style; E-0213: the gear line says what is carried, not a pose",
+  "change": "new row for the Unorthodox style; E-0213: the gear line says what is carried, not a pose; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -383,7 +383,7 @@
   "expression": "a brash, tusky grin",
   "clothing_family": "revealing",
   "clothing_subtype": "open leather jerkin",
-  "clothing": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, tight olive breeches, heavy boots",
+  "clothing": "an open sleeveless leather siege-crew jerkin over his huge sweaty chest, bare arms, a black cross-belt of bolts, fitted olive breeches, heavy boots",
   "colors": [
    [
     "siege olive",
@@ -403,7 +403,7 @@
   "work": "roguery",
   "transform": "",
   "height_cm": 193,
-  "change": "new row for the Crossbow style",
+  "change": "new row for the Crossbow style; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -494,7 +494,7 @@
   "expression": "a shy, sweet smile",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "snug beekeeper's smock",
-  "clothing": "a snug honey-yellow beekeeper's smock buttoned over his huge chest and arms, a veiled hat pushed back off his face, thick gloves, tight brown trousers, boots",
+  "clothing": "a snug honey-yellow beekeeper's smock buttoned over his huge chest and arms and tucked into fitted brown trousers, a veiled hat pushed back off his face, thick gloves, boots",
   "colors": [
    [
     "honey",
@@ -514,7 +514,7 @@
   "work": "animal-handling",
   "transform": "",
   "height_cm": 188,
-  "change": "new row for the Unorthodox style; audit: apology quirk repeated",
+  "change": "new row for the Unorthodox style; audit: apology quirk repeated; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -716,7 +716,7 @@
   "expression": "a sour, sarcastic sneer",
   "clothing_family": "skintight",
   "clothing_subtype": "bandage-wrap second skin",
-  "clothing": "his torso and arms bound skintight in layers of red-stained linen bandage wraps like a second skin, skintight black leggings, a short dark hooded capelet, black boots",
+  "clothing": "his torso and arms bound skintight in layers of red-stained linen bandage wraps like a second skin, fitted black breeches, a short dark hooded capelet, black boots",
   "colors": [
    [
     "dried blood",
@@ -736,7 +736,7 @@
   "work": "doctor",
   "transform": "",
   "height_cm": 196,
-  "change": "new row for the Blood style; audit: billing hook and the blood-mage leathers repeated",
+  "change": "new row for the Blood style; audit: billing hook and the blood-mage leathers repeated; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -827,7 +827,7 @@
   "expression": "a serene, gently teasing smile, eyes half-lidded",
   "clothing_family": "revealing",
   "clothing_subtype": "vestments open to the navel",
-  "clothing": "white silk vestments slit open from collar to navel over his chest, a royal-purple stole embroidered in gold, gold arm cuffs, a gold-chained belt, fitted white trousers, gold-laced sandals",
+  "clothing": "short white silk vestments slit open from collar to navel over his chest and ending at the waist, a royal-purple stole embroidered in gold, its ends falling only to his waist, gold arm cuffs, a gold-chained belt with nothing hanging from it, fitted white trousers, gold-laced sandals",
   "colors": [
    [
     "white",
@@ -847,7 +847,7 @@
   "work": "lore",
   "transform": "",
   "height_cm": 193,
-  "change": "style: a plain censer read as Faith; now radiant; audit: two praying priests in one table; E-0213: the gear line says what is carried, not a pose (it goes into every box)",
+  "change": "style: a plain censer read as Faith; now radiant; audit: two praying priests in one table; E-0213: the gear line says what is carried, not a pose (it goes into every box); pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -864,7 +864,7 @@
   "expression": "a wild, tusky battle grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "hide loincloth and antler mantle",
-  "clothing": "bare-chested under a shaggy hide mantle hung with antler tines, a hide loincloth over snug shorts, ochre stripes on his arms, bone anklets, barefoot",
+  "clothing": "bare-chested under a shaggy hide mantle hung with antler tines, snug hide shorts, a hide loincloth hanging only at the back from his belt, ochre stripes on his arms, bone anklets, barefoot",
   "colors": [
    [
     "hide brown",
@@ -884,7 +884,7 @@
   "work": "nature",
   "transform": "",
   "height_cm": 196,
-  "change": "new row for the Nature style; audit: arguing-with-the-spirit hook repeated; audit: clothing_subtype renamed from a generic label to name the variant",
+  "change": "new row for the Nature style; audit: arguing-with-the-spirit hook repeated; audit: clothing_subtype renamed from a generic label to name the variant; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -1123,7 +1123,7 @@
   "expression": "a big, hearty, flirty grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "shirtless with suspenders",
-  "clothing": "shirtless, dusty-brown leather suspenders over his bare chest, a rust-red bandana around his neck, tight dusty-brown work trousers, leather knee pads, iron-capped boots",
+  "clothing": "shirtless, dusty-brown leather suspenders over his bare chest, a rust-red bandana around his neck, fitted dusty-brown work trousers, leather knee pads, iron-capped boots",
   "colors": [
    [
     "dusty brown",
@@ -1143,7 +1143,7 @@
   "work": "mining",
   "transform": "",
   "height_cm": 195,
-  "change": "setting: steel-toed boots are modern",
+  "change": "setting: steel-toed boots are modern; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -1493,7 +1493,7 @@
   "expression": "a gruff, steady glower",
   "clothing_family": "skimpy",
   "clothing_subtype": "bare chest, torc and arm guard",
-  "clothing": "bare-chested, low-slung rust-red work trousers held with a cream rope belt and, a bronze torc, a thick leather guard on his hammer arm, heavy boots",
+  "clothing": "bare-chested, low-slung rust-red work trousers, held up by a cream rope belt with nothing hanging from it, a bronze torc, a thick leather guard on his hammer arm, heavy boots",
   "colors": [
    [
     "bronze",
@@ -1509,11 +1509,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a red-hot axe-head on a small anvil and a sledge",
+  "gear": "a heavy smith's sledgehammer",
   "work": "smithing",
   "transform": "",
   "height_cm": 195,
-  "change": "look: six identical hammer-and-tongs smiths; colours: same orange hex as fire magic; audit: generic stubborn smith; apron repeated; colors: bronze -> bronze",
+  "change": "look: six identical hammer-and-tongs smiths; colours: same orange hex as fire magic; audit: generic stubborn smith; apron repeated; colors: bronze -> bronze; pose writer: clothing and gear synced from the spec",
   "bulge": "large"
  },
  {
@@ -1641,7 +1641,7 @@
   "expression": "a happy, sloppy grin",
   "clothing_family": "revealing",
   "clothing_subtype": "stained coat open",
-  "clothing": "a long stained linen alchemist's smock worn open over his bare chest and gut, a leather belt of vials slung under his gut, snug dark trousers, copper-buckled boots",
+  "clothing": "a long stained linen alchemist's smock worn open over his bare chest and gut, its sides hanging clear of the front, a leather belt of vials slung under his gut, the vials at his hips and nothing hanging from its front, snug dark trousers, copper-buckled boots",
   "colors": [
    [
     "linen white",
@@ -1661,7 +1661,7 @@
   "work": "alchemy",
   "transform": "",
   "height_cm": 190,
-  "change": "persona: Alchemy was genius scientist in three races (rule 7 spread); setting: the lab coat is modern",
+  "change": "persona: Alchemy was genius scientist in three races (rule 7 spread); setting: the lab coat is modern; pose writer: clothing synced from the spec",
   "bulge": "large"
  }
 ]

@@ -87,7 +87,7 @@
   "expression": "a cold, heavy-lidded stare with a thin, cruel smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "gorget and pauldron over bare chest",
-  "clothing": "a blackened-bronze gorget and one bronze pauldron over his furry chest, a long blood-red cloak with a dark fur collar, a wide bronze-buckled war belt, tight dark leather pants, bronze-plated greaves",
+  "clothing": "a blackened-bronze gorget and one bronze pauldron over his furry chest, a long blood-red cloak with a dark fur collar, a wide bronze-buckled war belt with nothing hanging from it, fitted dark leather pants, bronze-plated greaves",
   "colors": [
    [
     "blood red",
@@ -107,7 +107,7 @@
   "work": "intimidation",
   "transform": "",
   "height_cm": 193,
-  "change": "audit: whoever-pays hook repeated",
+  "change": "audit: whoever-pays hook repeated; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -198,7 +198,7 @@
   "expression": "a composed, noble look, one corner of his mouth turned up",
   "clothing_family": "revealing",
   "clothing_subtype": "cape and baldric over bare chest",
-  "clothing": "a short royal-blue velvet cape over one shoulder, fastened by a silver chain across his bare furry chest, a wide silver-buckled baldric, tight white riding breeches, tall bucket-top boots",
+  "clothing": "a short royal-blue velvet cape over one shoulder, fastened by a silver chain across his bare furry chest, a wide silver-buckled baldric, fitted white riding breeches, tall bucket-top boots",
   "colors": [
    [
     "royal blue",
@@ -218,7 +218,7 @@
   "work": "cooking",
   "transform": "",
   "height_cm": 192,
-  "change": "audit: loyal-to-the-lord-who-cast-him-out repeated; cavalry jacket recolor",
+  "change": "audit: loyal-to-the-lord-who-cast-him-out repeated; cavalry jacket recolor; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -235,7 +235,7 @@
   "expression": "a sneering, toothy grin, eyes narrowed",
   "clothing_family": "revealing",
   "clothing_subtype": "pit collar and shoulder guard",
-  "clothing": "bare-chested, a black leather pit-fighter's neck collar and one studded black shoulder guard, a turquoise sash knotted at the hip, loose black fighter's trousers belted low, feet wrapped in white tape",
+  "clothing": "bare-chested, a black leather pit-fighter's neck collar and one studded black shoulder guard, a turquoise sash knotted at the hip, fitted black fighter's trousers, belted low with a plain belt with nothing hanging from it, feet wrapped in white tape",
   "colors": [
    [
     "turquoise",
@@ -255,7 +255,7 @@
   "work": "tailoring",
   "transform": "",
   "height_cm": 194,
-  "change": "audit: open black leather vest repeated; colors: orange -> turquoise",
+  "change": "audit: open black leather vest repeated; colors: orange -> turquoise; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -346,7 +346,7 @@
   "expression": "a focused squint with a dry half-smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "quiver strap and half-cloak",
-  "clothing": "a moss-green hooded half-cloak over one shoulder, a single khaki quiver strap across his furry chest, a brown leather bracer and archer's glove, tight khaki pants, tall laced leather boots",
+  "clothing": "a moss-green hooded half-cloak over one shoulder, a single khaki quiver strap across his furry chest, a brown leather bracer and archer's glove, fitted khaki pants, tall laced leather boots",
   "colors": [
    [
     "moss green",
@@ -366,7 +366,7 @@
   "work": "lore",
   "transform": "",
   "height_cm": 194,
-  "change": "audit: poacher and billing hooks repeated",
+  "change": "audit: poacher and billing hooks repeated; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -420,7 +420,7 @@
   "expression": "a cocky, lopsided grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "crossed straps and open vest",
-  "clothing": "a teal sleeveless vest hanging open, black leather straps crossing his furry chest and wrapped around his arms, a sand-colored sash, tight black pants, wrapped shins and sandals",
+  "clothing": "a teal sleeveless vest hanging open, black leather straps crossing his furry chest and wrapped around his arms, a sand-colored sash knotted at the hip, fitted black pants, wrapped shins and sandals",
   "colors": [
    [
     "teal",
@@ -436,11 +436,11 @@
    ]
   ],
   "furry": "furry",
-  "gear": "a belt of throwing axes",
+  "gear": "throwing axes in loops at both hips, none at the front",
   "work": "artistry",
   "transform": "",
   "height_cm": 190,
-  "change": "audit: heel showman and betting hook repeated",
+  "change": "audit: heel showman and betting hook repeated; pose writer: clothing and gear synced from the spec",
   "bulge": "large"
  },
  {
@@ -605,7 +605,7 @@
   "expression": "a wide-eyed, menacing snarl",
   "clothing_family": "skimpy",
   "clothing_subtype": "long loin-drape and chain-wound arms",
-  "clothing": "a long black loin-drape hanging to the knees at the back from a gunmetal belt, tight black shorts in front, iron chains wound round both forearms like coils, lightning-yellow streaks painted through his chest fur, gunmetal greaves",
+  "clothing": "a long black loin-drape hanging to the knees at the back from a gunmetal belt, snug black shorts, iron chains wound round both forearms like coils, lightning-yellow streaks painted through his chest fur, gunmetal greaves",
   "colors": [
    [
     "electric yellow",
@@ -625,7 +625,7 @@
   "work": "intimidation",
   "transform": "",
   "height_cm": 197,
-  "change": "audit: tough-love sadist repeated; D-0835: front cleared for its bulge",
+  "change": "audit: tough-love sadist repeated; D-0835: front cleared for its bulge; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -790,7 +790,7 @@
   "expression": "a cool, distant stare, eyes glowing faintly",
   "clothing_family": "revealing",
   "clothing_subtype": "unlaced hunting doublet",
-  "clothing": "a sleeveless black hunting doublet unlaced to the navel over his furry chest, silver briar embroidery, a circlet of antlers and briars between his ears, a silver horn on a baldric, tight dark leggings, tall boots",
+  "clothing": "a sleeveless black hunting doublet unlaced to the navel over his furry chest and ending at the waist, silver briar embroidery, a circlet of antlers and briars between his ears, a silver horn on a baldric, fitted dark breeches, tall boots",
   "colors": [
    [
     "hunt black",
@@ -810,7 +810,7 @@
   "work": "animal-handling",
   "transform": "",
   "height_cm": 186,
-  "change": "new row for the Fae style; audit: same open long coat",
+  "change": "new row for the Fae style; audit: same open long coat; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -1086,7 +1086,7 @@
   "expression": "a gruff scowl, ears back",
   "clothing_family": "revealing",
   "clothing_subtype": "open sleeveless work shirt",
-  "clothing": "a sleeveless rust-orange work shirt open over his furry chest, woad-dyed canvas work breeches tight at the hips, a wide tan leather belt, leather wrist wraps, scuffed work boots",
+  "clothing": "a sleeveless rust-orange work shirt open over his furry chest, fitted woad-dyed canvas work breeches, a wide tan leather belt with nothing hanging from it, leather wrist wraps, scuffed work boots",
   "colors": [
    [
     "rust orange",
@@ -1106,7 +1106,7 @@
   "work": "athletics",
   "transform": "",
   "height_cm": 187,
-  "change": "persona: a pay-counting himbo log-hauler repeated two races; setting: denim",
+  "change": "persona: a pay-counting himbo log-hauler repeated two races; setting: denim; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -1160,7 +1160,7 @@
   "expression": "a smoky, fanged smirk",
   "clothing_family": "revealing",
   "clothing_subtype": "cut-off undershirt and cleaver belt",
-  "clothing": "a tight charcoal sleeveless undershirt cut off above his round furry belly, a soot-grey neckerchief, a cleaver tucked in a wide hickory-brown belt, tight charcoal trousers, heavy boots",
+  "clothing": "a tight charcoal sleeveless undershirt cut off above his round furry belly, a soot-grey neckerchief, a wide hickory-brown belt with the cleaver tucked at his hip and nothing else hanging from it, fitted charcoal trousers, heavy boots",
   "colors": [
    [
     "smoke charcoal",
@@ -1180,7 +1180,7 @@
   "work": "cooking",
   "transform": "",
   "height_cm": 188,
-  "change": "persona and look: a jolly foodie in white apron and mustard copied the elf cook; audit: butcher's apron draws the same as the smith's apron",
+  "change": "persona and look: a jolly foodie in white apron and mustard copied the elf cook; audit: butcher's apron draws the same as the smith's apron; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -1234,7 +1234,7 @@
   "expression": "a smug, flirtatious smirk with one brow raised",
   "clothing_family": "revealing",
   "clothing_subtype": "deep-V vest",
-  "clothing": "a fitted lavender silk vest buttoned low over his furry chest, a rose-pink cravat, tight cream trousers, polished cream boots",
+  "clothing": "a fitted lavender silk vest buttoned low over his furry chest, a rose-pink cravat, fitted cream trousers, polished cream boots",
   "colors": [
    [
     "lavender",
@@ -1254,7 +1254,7 @@
   "work": "tailoring",
   "transform": "",
   "height_cm": 191,
-  "change": "",
+  "change": "; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -1419,7 +1419,7 @@
   "expression": "a menacing, unblinking glare, lip curled over a fang",
   "clothing_family": "skimpy",
   "clothing_subtype": "straps and chain",
-  "clothing": "a spiked iron-grey pauldron on one shoulder, black leather straps and a chain crossing his furry chest, an ash-grey cloak, ochre war-paint stripes across his chest fur, a heavy iron-buckled war belt, tight black leather pants, iron-banded boots",
+  "clothing": "a spiked iron-grey pauldron on one shoulder, black leather straps and a chain crossing his furry chest, an ash-grey cloak, ochre war-paint stripes across his chest fur, a heavy iron-buckled war belt with nothing hanging from it, fitted black leather pants, iron-banded boots",
   "colors": [
    [
     "bone",
@@ -1439,7 +1439,7 @@
   "work": "intimidation",
   "transform": "",
   "height_cm": 194,
-  "change": "colours: black, blood red and iron was the intimidation scheme in five races",
+  "change": "colours: black, blood red and iron was the intimidation scheme in five races; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {

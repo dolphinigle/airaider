@@ -19,7 +19,7 @@
   "expression": "a fierce open-mouthed shout",
   "clothing_family": "skimpy",
   "clothing_subtype": "festival fundoshi and open happi",
-  "clothing": "a short indigo happi coat worn open with the sleeves rolled, his chest bare, a twisted white cloth band round his brow, a white cotton fundoshi wound tight, white tabi socks and straw sandals",
+  "clothing": "a short indigo happi coat ending at the waist, worn open with the sleeves rolled, his chest bare, a twisted white cloth band round his brow, a white cotton festival fundoshi, white tabi socks and straw sandals",
   "colors": [
    [
     "happi indigo",
@@ -39,7 +39,7 @@
   "work": "cooking",
   "transform": "",
   "height_cm": 178,
-  "change": ""
+  "change": "; pose writer: clothing synced from the spec"
  },
  {
   "key": "two-handed-graceful",
@@ -77,11 +77,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a very long nodachi drawn in both hands",
+  "gear": "a very long nodachi in a black scabbard",
   "work": "crafting",
   "transform": "",
   "height_cm": 182,
-  "change": "E-0354 sample row (run s1), kept"
+  "change": "E-0354 sample row (run s1), kept; pose writer: gear synced from the spec"
  },
  {
   "key": "polearm",
@@ -313,7 +313,7 @@
   "expression": "a fanged, taunting grin",
   "clothing_family": "skimpy",
   "clothing_subtype": "tiger-skin loincloth",
-  "clothing": "bare-chested, a short tiger-striped fur loincloth on a thick red rope belt, iron cuffs on both wrists, bare legs, straw sandals",
+  "clothing": "bare-chested, a short tiger-striped fur loincloth, on a thick red rope belt with nothing hanging from it, iron cuffs on both wrists, bare legs, straw sandals",
   "colors": [
    [
     "tiger orange",
@@ -333,7 +333,7 @@
   "work": "intimidation",
   "transform": "a towering red oni: a massive bara build in deep red hide, two curved yellow horns, long tusks, a wild black mane, black iron-hard claws, eyes burning yellow",
   "height_cm": 182,
-  "change": ""
+  "change": "; pose writer: clothing synced from the spec"
  },
  {
   "key": "unorthodox-melee",
@@ -707,11 +707,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "crackling violet lightning in both hands, a ribboned staff",
+  "gear": "crackling violet lightning and a ribboned staff",
   "work": "athletics",
   "transform": "",
   "height_cm": 178,
-  "change": "critic: races his own bolts; cropped high-collared top; critic: azure top; critic 2: long-sleeved high-collared violet jacket cut above the navel, azure lightning embroidered"
+  "change": "critic: races his own bolts; cropped high-collared top; critic: azure top; critic 2: long-sleeved high-collared violet jacket cut above the navel, azure lightning embroidered; pose writer: gear synced from the spec"
  },
  {
   "key": "dark-magic",
@@ -1237,7 +1237,7 @@
   "expression": "a calm, polite smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "sumo mawashi",
-  "clothing": "bare-chested, a thick dark-blue silk mawashi belt wound tight round his hips, a white rope at the waist, barefoot",
+  "clothing": "bare-chested, a thick dark-blue mawashi, wound round his hips with no fringe at the front, a white rope knotted at the back of his waist with nothing hanging from it, barefoot",
   "colors": [
    [
     "mawashi blue",
@@ -1257,7 +1257,7 @@
   "work": "athletics",
   "transform": "",
   "height_cm": 181,
-  "change": "critic: hauls the cart so the oxen can rest"
+  "change": "critic: hauls the cart so the oxen can rest; pose writer: clothing synced from the spec"
  },
  {
   "key": "mining",
@@ -1363,7 +1363,7 @@
   "expression": "a narrow, critical squint",
   "clothing_family": "uniform, plain",
   "clothing_subtype": "carpenter's haragake bib and momohiki (workwear)",
-  "clothing": "a short dark-blue carpenter's haragake work bib ending at the waist, over his bare chest and back, tight dark-blue momohiki trousers, a cloth band round his brow, split-toe work tabi",
+  "clothing": "a short dark-blue carpenter's haragake work bib ending at the waist, over his bare chest and back, fitted dark-blue momohiki trousers, a cloth band round his brow, split-toe work tabi",
   "colors": [
    [
     "bib blue",
@@ -1383,7 +1383,7 @@
   "work": "crafting",
   "transform": "",
   "height_cm": 179,
-  "change": "critic: hides his mark in every joint; bib ends at the waist"
+  "change": "critic: hides his mark in every joint; bib ends at the waist; pose writer: clothing synced from the spec"
  },
  {
   "key": "tailoring",
@@ -1489,7 +1489,7 @@
   "expression": "a grand, self-satisfied glare",
   "clothing_family": "costume",
   "clothing_subtype": "themed costume (opera general)",
-  "clothing": "a Chinese opera general's costume: a stiff embroidered gold-and-red armored robe, a jewelled helmet with two long pheasant plumes, thick-soled black boots",
+  "clothing": "a Chinese opera general's costume: a stiff embroidered gold-and-red armored robe, a jewelled helmet with two pheasant plumes curving back no more than a hand above it, thick-soled black boots",
   "colors": [
    [
     "opera red",
@@ -1509,7 +1509,7 @@
   "work": "artistry",
   "transform": "",
   "height_cm": 181,
-  "change": ""
+  "change": "; pose writer: clothing synced from the spec"
  },
  {
   "key": "negotiation",
@@ -1547,11 +1547,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a wooden back-frame of goods and a string of brass coins",
+  "gear": "a wooden back-frame of goods, loaded no higher than his head, and a string of brass coins",
   "work": "negotiation",
   "transform": "",
   "height_cm": 176,
-  "change": "critic: fitted striped kaftan and tasselled cap, no bells"
+  "change": "critic: fitted striped kaftan and tasselled cap, no bells; pose writer: gear synced from the spec"
  },
  {
   "key": "leadership",
@@ -1573,7 +1573,7 @@
   "expression": "a calm, far-sighted gaze",
   "clothing_family": "military",
   "clothing_subtype": "admiral's quilted military coat with plumed helmet (naval)",
-  "clothing": "a long quilted navy admiral's coat with gold studs and a red-lined cape, a plumed iron helmet, a wide red belt, fitted dark trousers, black boots",
+  "clothing": "a long quilted navy admiral's coat with gold studs and a red-lined cape, an iron helmet with a short red plume, a wide red belt, fitted dark trousers, black boots",
   "colors": [
    [
     "admiral navy",
@@ -1593,7 +1593,7 @@
   "work": "leadership",
   "transform": "",
   "height_cm": 182,
-  "change": ""
+  "change": "; pose writer: clothing synced from the spec"
  },
  {
   "key": "intimidation",
@@ -1741,7 +1741,7 @@
   "expression": "a cocky, sly grin",
   "clothing_family": "skintight",
   "clothing_subtype": "skintight acrobat's suit and streamer hat",
-  "clothing": "a skintight midnight-blue acrobat's suit, a plum sash wound flat at the waist, a black hat with a long white streamer, soft black shoes",
+  "clothing": "a fitted midnight-blue cotton acrobat's suit, a plum sash wound flat at the waist and knotted at the back, a black hat with a long white streamer, soft black shoes",
   "colors": [
    [
     "suit midnight",
@@ -1761,7 +1761,7 @@
   "work": "roguery",
   "transform": "",
   "height_cm": 178,
-  "change": "critic: Korean acrobat suit with a streamer hat; critic: midnight-blue suit"
+  "change": "critic: Korean acrobat suit with a streamer hat; critic: midnight-blue suit; pose writer: clothing synced from the spec"
  },
  {
   "key": "animal-handling",

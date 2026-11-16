@@ -28,6 +28,9 @@ for n in range(3):
         o.write('# Each key across the 18 tables (rows marked * may change: human rows, and the splash of a bulge-redo row)\n')
         for k in keys[n * size:(n + 1) * size]:
             o.write(f'\n## {k}\n')
+            o.write('\n**who** (name | persona | twist | clothes)\n\n')
+            for t, sp in bykey[k]:
+                o.write(f"- {'*' if t.startswith(HUMAN) else ' '}{t}: {sp['name']} | {sp.get('persona', '')} | {sp.get('_sheet', {}).get('twist', '')} | {sp['clothes']}\n")
             for s in ['splash', 'idle', 'attack', 'serious', 'victory', 'leisure', 'rest', 'work']:
                 o.write(f'\n**{s}**\n\n')
                 for t, sp in bykey[k]:

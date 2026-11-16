@@ -1,0 +1,529 @@
+# northerner-woman: every pose slot, all 45 rows
+
+## splash
+
+- `two-handed-heavy` (Slavic bogatyr maiden): stooping forward in one slow step as if ducking under a low doorframe, one hand raised to her brow, the huge flanged mace hanging head-down from her other fist beside her boot, a shy smile at the viewer
+- `two-handed-graceful` (Nordic nodachi wanderer): strolling sideways across the panel in one slow unhurried step, the long nodachi trailing point-down behind her from one loose hand, the other hand covering a yawn, half-lidded eyes on the viewer
+- `polearm` (Slavic streltsy bardiche guard): a crisp sentry's about-face on one heel, the long kaftan skirts swinging out, the bardiche held upright at arm's length beside her with its crescent blade high above her fur cap, a flat level stare at the viewer
+- `weapon-and-shield` (Nordic shield-wall maiden): feet planted wide, beating the bearded axe's haft against the iron boss of her round shield, head thrown back in a roaring battle song, her eyes on the viewer
+- `dual-wield` (Slavic twin-shashka cossack): dropped low in a cossack dance squat on one heel, the other leg kicked out straight to the side, both shashka sabres crossed above her tall hat, a wry grin at the viewer
+- `single-weapon` (Nordic jarl's-daughter swordswoman): half-turned away with a huff, her feet apart, arms folded under her bust, the Viking sword held point-down in one fist against her hip, glaring back at the viewer, cheeks flushed
+- `unarmed` (Slavic roadhouse keeper): standing with her feet apart and one hip out, cracking the knuckles of one red-wrapped fist against her other palm, the ring of keys swinging at her sash, a warm teasing grin at the viewer
+- `beast-form` (Nordic moon-cursed berserker): two-in-one: she stands front and centre with her feet planted wide, the spiked morningstar hanging from one fist, a hungry stare at the viewer; behind her, larger, the grey-and-silver werewolf mirrors her stance, claws spread
+- `unorthodox-melee` (Nordic hay-fork farmhand): charging across the panel in a long running stride, the hay fork levelled ahead of her along the diagonal in both hands, her braid flying, roaring with laughter at the viewer
+- `bow` (Nordic fjord-watch archer): weight on the back foot with her feet apart, shading her eyes with one hand, the longbow upright in the other, the wolf-fur mantle blown to one side, a calm narrowed look at the viewer
+- `crossbow` (Slavic note-pinning sniper): standing with her knees turned in shyly, the crossbow cradled against her chest in one arm, one bolt with a small folded note tied to it held up toward the viewer, peeking over it with pink cheeks
+- `throwing` (Nordic axe juggler): hip popped with her feet apart, juggling three throwing axes in a high arc above her open hands, one eye winking at the viewer, a cocky grin
+- `firearm` (Slavic winged-hussar pistoleer): standing with her weight on one hip, one wheel-lock pistol raised muzzle-up beside her cheek, the other hand lifting one silver goblet of wine toward the viewer in a toast, a knowing half-smile, the feather wings arcing behind her
+- `unorthodox-ranged` (Nordic ice-fishing hook-caster): mid-cast with her feet apart, the long fishing rod swept back in both hands, the barbed lure flying out on its line in a big loop round her, a dreamy smile at the viewer
+- `fire-magic` (Slavic firebird sorceress): chin raised imperiously, standing with one heeled boot forward, the glowing firebird feather held up beside her face like a fan, a ring of fire curling round her in the shape of spread wings, a proud smile at the viewer
+- `frost-magic` (Slavic frost countess): turning on one heel with the full skirt swirling, the crystal staff upright in her left hand, snowflakes and ice shards spiralling off her raised right palm, a sly smile at the viewer
+- `lightning-magic` (Nordic storm-seeress): floating a hand's width above the ground with her bare feet pointed, the twisted silver staff held out to the side with forked lightning crawling down it, her hair lifting with static, a calm unblinking stare at the viewer
+- `dark-magic` (Slavic rusalka witch): standing barefoot with her head tilted, the black-water orb cupped at her chest trailing pond weed, water dripping from her hair, her free hand held out palm up, beckoning, a sweet too-wide-eyed smile at the viewer
+- `elemental-magic` (Nordic aurora sorceress): posed on crossed feet, one gloved hand lifted at shoulder height with the four small lights of fire, ice, wind and stone circling it, ribbons of green-and-violet aurora looping round her body, a faraway half-smile at the viewer
+- `blood-magic` (Nordic blood-ice witch): standing tall with her feet apart, drawing the bone knife across her own open palm, the blood freezing into a fan of red ice spikes rising behind her, a stern cold frown at the viewer
+- `unorthodox-magic` (Slavic matryoshka witch): stepping lightly sideways with a sly rosy grin at the viewer, a big painted nesting doll split open in her hands at chest height, a smaller doll hopping out of it trailing sparkles
+- `fae` (Nordic huldra-kissed milkmaid): a light twirl on one bare foot, the milking pail swinging from one hand, the birch switch in the other trailing a shimmer of falling birch leaves, a soft warm smile at the viewer
+- `holy` (Nordic cairn-raising paladin): feet set apart and chin high, the glowing warhammer held upright before her face in both hands like a vow, the small round shield on her left arm, an earnest determined smile at the viewer
+- `spirit-nature` (Slavic arctic-fox shaman): eyes closed and feet apart, the bone-hung staff held upright before her, the knee-high glowing white arctic-fox spirit leaping in a ring round her legs, her serene face turned to the viewer
+- `faith` (Slavic hearth-vow keeper): planted on wide-set feet, the covered brass hearth-pan held up before her in both hands with a glow seeping from its lid, the vow-tokens swinging from her wrist, a gruff scowl softening at the viewer
+- `draconic` (Slavic dragon-sabre cuirassier): side-on with her feet apart, one gloved hand splayed over her face, the cavalry sabre thrust out to the side with the red dragon spirit coiling round it, a fierce grin at the viewer between her fingers
+- `animal-companion` (Slavic borzoi countess): posed with one hip out, the greatcoat open, one long white glove resting on the head of the waist-high silky borzoi standing at her side, a cool satisfied smile at the viewer
+- `unorthodox-spirit` (Slavic straw-effigy witch): stepping forward with a huff, the burning straw effigy on its pole thrust out to the side with small pale winter spirits spilling off it, her other fist on her hip, an irritated flushed glare at the viewer
+- `nature` (Slavic bog-witch herbalist): offering one mushroom toward the viewer with a sweet gentle smile, her feet apart, the willow staff planted at an angle beside her with the bog-lantern glowing, the basket of mushrooms on her arm
+- `athletics` (Nordic fjord ice-swimmer): barefoot with her feet planted wide, wringing out her wet copper-gold hair with both hands, droplets flying and breath steaming, the wooden ice-pick dangling on its cord from her wrist, a fierce laughing grin at the viewer
+- `mining` (Slavic malachite miner): holding the banded green malachite up to the light in one hand, her feet apart and the heavy pickaxe planted head-down beside her, a hopeful starry-eyed grin at the viewer
+- `cooking` (Nordic smokehouse fish-curer): feet planted wide, holding the whole golden smoked salmon up by its cord in one hand like a trophy, the broad filleting knife in the other, a broad warm smile at the viewer
+- `crafting` (Nordic longship shipwright): swinging the bearded shipwright's axe in a hard sideways stroke with her feet planted wide, wood chips flying round her, the auger through her tool belt, a hard squint at the viewer
+- `tailoring` (Slavic silk embroideress): standing side-on with one hip out, holding the embroidery hoop up at arm's length to inspect it, a long silver thread trailing from the needle, a cool unimpressed look at the viewer past it
+- `survival` (Nordic ice-floe seal hunter): half-turned toward the viewer as if stepping out of fog, her feet apart, the long barbed harpoon held upright beside her, the coil of hide line looped on her other arm, a faint knowing smile at the viewer
+- `artistry` (Slavic prima ballerina): standing en pointe on both feet in fifth position, both arms curved up above her head in a perfect ring, the silver fan closed in one hand, a cool poised stage look at the viewer
+- `negotiation` (Nordic amber merchant): posed with her weight on one hip, the brass scale held up beside her face with one lump of amber in a pan, the sheer kaftan billowing, a smug sidelong smile at the viewer
+- `leadership` (Nordic quartermaster-general): heels together and back ramrod straight, tapping the slim baton against her open palm, the sabre at her hip, the greatcoat skirts falling straight, a stern unblinking stare at the viewer
+- `intimidation` (Slavic bandit ataman): keeping time with her feet planted wide, the riding whip cracking in a loop beside her, the curved knife in her other hand, a wide cruel grin at the viewer
+- `lore` (Nordic law-speaker): mid-recital with her feet apart, the carved law-staff planted upright beside her, her other hand raised open at shoulder height as if calling an assembly to order, a small brave smile at the viewer
+- `smithing` (Nordic hoard-smith): a happy hop with one boot kicked up behind her, the smithing hammer and the tongs lifted in both fists, sparks flying round her, a beaming soot-smudged smile at the viewer
+- `roguery` (Slavic shadow-silk burglar): a light sideways crouch on the balls of her feet, the hooked grapple twirling on its cord from one hand, the roll of lockpicks held to her red lips with the other, a slow cool smile at the viewer
+- `animal-handling` (Nordic reindeer herder): sitting cross-legged on the ground, leaning back on one hand, the coiled lasso in her lap, ringing the reindeer bell lazily in her other hand, a sleepy contented smile at the viewer
+- `doctor` (Slavic bath-house healer): hip cocked with the wooden bucket of steaming water held on it, swatting the bundle of birch twigs across her own open palm, her feet apart, steam curling round her, a flushed hungry smile at the viewer
+- `alchemy` (Nordic woad-dye alchemist): a dramatic pose with one foot forward, the copper alembic held up in one hand bubbling blue, the other hand flung out with blue-stained fingers splayed, swirls of coloured smoke round her, a wild-eyed grin at the viewer
+
+## idle
+
+- `two-handed-heavy` (Slavic bogatyr maiden): feet planted wide, the huge mace held upright before her in both hands at chest height, the long haft vertical and the flanged head beside her face, a soft steady look
+- `two-handed-graceful` (Nordic nodachi wanderer): standing loose with her weight on one leg, the nodachi held point-down along her right leg in one hand, the other hand tucked into her haori sleeve, eyes half-lidded
+- `polearm` (Slavic streltsy bardiche guard): feet a stride apart, the bardiche held at a slant before her in both hands, its crescent blade angled up and forward to the right, the butt behind her rear heel
+- `weapon-and-shield` (Nordic shield-wall maiden): feet staggered with the left foot forward, the round shield on her left arm at chest height facing right, the bearded axe held low at her right side, head down
+- `dual-wield` (Slavic twin-shashka cossack): feet apart and loose, both shashka sabres held point-down at her sides, the right one turning slowly in her wrist
+- `single-weapon` (Nordic jarl's-daughter swordswoman): front foot toward the right, the Viking sword held low at her right side with the point angled forward, her left fist on her hip, chin up
+- `unarmed` (Slavic roadhouse keeper): feet apart with her knees soft, the left red-wrapped fist up at her chin and the right hand on her hip, a teasing grin to the right
+- `beast-form` (Nordic moon-cursed berserker): feet apart and knees bent, the morningstar held low in her right fist with its spiked head down, her left hand clenched at her belly, head lowered
+- `unorthodox-melee` (Nordic hay-fork farmhand): feet planted wide, the hay fork held upright beside her in her right fist with its tines up, her left hand on her hip, rolling her shoulders
+- `bow` (Nordic fjord-watch archer): feet apart, facing right, the longbow upright in her left hand, her right hand resting on the fletchings in the quiver at her hip, the mantle hanging still
+- `crossbow` (Slavic note-pinning sniper): feet apart, shoulders hunched shyly, the crossbow held in both hands at her waist with the muzzle tilted down to the right, the bolt case at her hip
+- `throwing` (Nordic axe juggler): feet apart, bouncing on her toes, one throwing axe flipping end over end in her right hand at waist height, the rest of the axes on her belt
+- `firearm` (Slavic winged-hussar pistoleer): feet apart, one wheel-lock pistol in her right hand pointing down along her thigh, her left hand resting on the second pistol in her gold sash
+- `unorthodox-ranged` (Nordic ice-fishing hook-caster): standing with her feet together, the fishing rod held upright in both hands before her, the barbed lure dangling on a short line by her knee, humming
+- `fire-magic` (Slavic firebird sorceress): standing with her heels together, the firebird feather held upright in her right hand at chest height with little sparks dripping off it, her left hand on her hip, chin up
+- `frost-magic` (Slavic frost countess): side-on to the right with her feet together, the crystal staff upright at her side in her left hand, frost curling off the fingers of her right hand at her waist, a calm smile
+- `lightning-magic` (Nordic storm-seeress): standing barefoot with her feet together, the silver staff upright at her side in her left hand, small sparks jumping between the fingers of her right hand at her waist
+- `dark-magic` (Slavic rusalka witch): standing barefoot with her feet together, the black-water orb held at her hip in one hand, water dripping from her fingers, head tilted, smiling
+- `elemental-magic` (Nordic aurora sorceress): standing with her feet together, the four small lights circling her left hand held at chest height, her right arm loose at her side
+- `blood-magic` (Nordic blood-ice witch): feet apart, the bone knife held point-down in her right hand, three small red ice spikes floating over her left palm at waist height
+- `unorthodox-magic` (Slavic matryoshka witch): feet apart, one painted nesting doll held at her hip in her right hand, her left hand tapping its painted head, a sly grin
+- `fae` (Nordic huldra-kissed milkmaid): standing barefoot with her feet together, the milking pail hanging from her left hand, the birch switch held down at her right side, birch leaves drifting round her
+- `holy` (Nordic cairn-raising paladin): feet staggered with the left foot forward, the small round shield on her left arm at chest height, the warhammer held upright in her right hand, its head glowing white
+- `spirit-nature` (Slavic arctic-fox shaman): feet apart, the bone-hung staff upright in her left hand, the knee-high glowing fox spirit sitting at her right boot facing right
+- `faith` (Slavic hearth-vow keeper): feet apart, the hearth-pan held at her hip by its long handle in her right hand, her left fist on her hip, scowling
+- `draconic` (Slavic dragon-sabre cuirassier): feet apart, the cavalry sabre held point-up at her right side with the dragon spirit flickering round the blade, her left hand on her sword belt
+- `animal-companion` (Slavic borzoi countess): feet apart, the waist-high borzoi standing at her right boot facing right, her left gloved hand on its back, her right hand on her hip
+- `unorthodox-spirit` (Slavic straw-effigy witch): feet apart, the effigy pole held short and upright beside her in her right hand, the burning straw figure at shoulder height, small pale spirits drifting off it
+- `nature` (Slavic bog-witch herbalist): standing with her feet together, the willow staff upright in her right hand with the little bog-lantern swinging, the basket of mushrooms on her left arm
+- `athletics` (Nordic fjord ice-swimmer): standing barefoot with her feet apart, the wooden ice-pick gripped point-down in her right fist on its cord, the fur towel round her neck, bouncing to stay warm
+- `mining` (Slavic malachite miner): feet apart, the pickaxe held upright at her right side by the handle, the malachite in the pouch at her belt, a determined grin to the right
+- `cooking` (Nordic smokehouse fish-curer): feet apart, the smoked salmon hanging from her left hand by its cord, the filleting knife held point-down in her right, a warm look to the right
+- `crafting` (Nordic longship shipwright): feet apart, the bearded axe held head-down at her right side, the auger tucked through her tool belt, her left thumb hooked in the belt
+- `tailoring` (Slavic silk embroideress): standing with her feet together, the embroidery hoop held at her waist in her left hand, the shears in her right hand pointing down
+- `survival` (Nordic ice-floe seal hunter): feet apart, the long barbed harpoon upright in her right hand with its butt by her boot, the coil of hide line at her belt, head tilted, listening
+- `artistry` (Slavic prima ballerina): standing in first position with her heels together and toes turned out, the silver fan held closed at her hip, her other arm curved low, chin high
+- `negotiation` (Nordic amber merchant): feet apart, the brass scale hanging from her left hand, the pouch of amber at her girdle, her right hand on her hip
+- `leadership` (Nordic quartermaster-general): feet apart, the slim baton held behind her back in both hands, the sabre at her left hip, chin up
+- `intimidation` (Slavic bandit ataman): feet apart, the riding whip coiled loosely in her right hand and slapped against her boot, the curved knife at her belt
+- `lore` (Nordic law-speaker): standing with her feet together, the carved law-staff held upright in both hands before her, her eyes lowered, a shy smile to the right
+- `smithing` (Nordic hoard-smith): feet apart, the smithing hammer held head-down at her right side, the tongs in her left hand, bouncing a little
+- `roguery` (Slavic shadow-silk burglar): feet apart with her weight back, the grapple's cord looped in her right hand with the hook swinging low, the roll of lockpicks at her belt
+- `animal-handling` (Nordic reindeer herder): feet apart, the coiled lasso held at her hip in her right hand, the reindeer bell hanging from her left, yawning
+- `doctor` (Slavic bath-house healer): standing with her feet together, the bucket of steaming water hanging from her left hand, the birch twigs tapping her right thigh
+- `alchemy` (Nordic woad-dye alchemist): feet apart, the copper alembic held at her hip in her left arm, her right hand on the belt of dye vials
+
+## windup
+
+- `two-handed-heavy` (Slavic bogatyr maiden): feet planted wide, the mace pulled back close along her right side in both hands, the flanged head up by her ear and the haft angled down across her body
+- `two-handed-graceful` (Nordic nodachi wanderer): feet set apart and knees soft, the nodachi drawn back upright beside her right cheek in both hands, the long blade pointing up, eyes still half-lidded
+- `polearm` (Slavic streltsy bardiche guard): feet a stride apart, the bardiche drawn back upright across her body in both hands, the crescent blade beside her head
+- `weapon-and-shield` (Nordic shield-wall maiden): left foot forward behind the round shield, the bearded axe drawn up beside her right ear, her mouth open in a shout
+- `dual-wield` (Slavic twin-shashka cossack): feet apart, both shashka sabres drawn back crossed before her chest, the blades up beside her face
+- `single-weapon` (Nordic jarl's-daughter swordswoman): feet apart, the Viking sword drawn up beside her right cheek in both hands, the point up, teeth gritted
+- `unarmed` (Slavic roadhouse keeper): feet apart, her left hand open and reaching forward at chest height, the right red-wrapped fist drawn back by her cheek
+- `beast-form` (Nordic moon-cursed berserker): feet set apart, mid-change into the werewolf: grey fur running up her arms, the claws grown, the eyes gone gold, the morningstar drawn up beside her head
+- `unorthodox-melee` (Nordic hay-fork farmhand): feet planted wide, the hay fork drawn back upright across her body in both hands, its tines by her left ear
+- `bow` (Nordic fjord-watch archer): feet set apart side-on, an arrow nocked, the longbow upright before her and the string drawn back to her chest
+- `crossbow` (Slavic note-pinning sniper): feet apart, the crossbow raised to her cheek, sighting down it to the right, one eye shut
+- `throwing` (Nordic axe juggler): feet apart, one throwing axe drawn back beside her right ear, her left hand pointing to the right, calling the shot
+- `firearm` (Slavic winged-hussar pistoleer): feet apart, both wheel-lock pistols raised and crossed at the wrists before her chest, muzzles up
+- `unorthodox-ranged` (Nordic ice-fishing hook-caster): feet apart, the fishing rod drawn back upright beside her head in both hands, the barbed lure dangling short at her hip
+- `fire-magic` (Slavic firebird sorceress): feet apart, the firebird feather drawn back beside her right cheek, a ball of flame gathering on its tip
+- `frost-magic` (Slavic frost countess): feet set apart, the crystal staff held upright before her in her left hand, her right hand drawn back to her cheek gathering a ball of swirling frost, eyes narrowed
+- `lightning-magic` (Nordic storm-seeress): barefoot with her feet apart, the silver staff drawn back upright beside her, its tip crackling, her free hand lifted to shoulder height
+- `dark-magic` (Slavic rusalka witch): barefoot with her feet apart, the black-water orb drawn back beside her cheek, black water swirling round her arm
+- `elemental-magic` (Nordic aurora sorceress): feet apart, both hands drawn together at her chest, the four small lights spinning fast between them
+- `blood-magic` (Nordic blood-ice witch): feet apart, the bone knife drawn back beside her cheek, red ice spikes forming along her left forearm
+- `unorthodox-magic` (Slavic matryoshka witch): feet apart, twisting the nesting doll open at chest height in both hands, a glow leaking from its seam
+- `fae` (Nordic huldra-kissed milkmaid): barefoot with her feet apart, the birch switch drawn back beside her right ear, the milking pail hanging at her hip
+- `holy` (Nordic cairn-raising paladin): feet staggered, the warhammer drawn back beside her right ear, the small round shield forward
+- `spirit-nature` (Slavic arctic-fox shaman): feet apart, the staff drawn back upright, its bones rattling, the knee-high fox spirit crouched at her boots ready to spring
+- `faith` (Slavic hearth-vow keeper): feet apart, the hearth-pan drawn back across her body to her left side in both hands, its lid sliding open
+- `draconic` (Slavic dragon-sabre cuirassier): feet apart, the sabre drawn back upright beside her cheek, the dragon spirit swelling with flame round the blade
+- `animal-companion` (Slavic borzoi countess): feet apart, the waist-high borzoi crouched low at her boots facing right, her gloved hand lifted beside her cheek about to signal
+- `unorthodox-spirit` (Slavic straw-effigy witch): feet apart, the effigy pole drawn back upright beside her, the straw figure's flames flaring
+- `nature` (Slavic bog-witch herbalist): feet apart, the willow staff drawn back upright, the bog-lantern flaring green, the basket on her arm
+- `athletics` (Nordic fjord ice-swimmer): barefoot with her feet apart, the wooden ice-pick drawn back beside her ear on its cord
+- `mining` (Slavic malachite miner): feet apart, the pickaxe drawn back upright beside her head in both hands, the malachite in her belt pouch
+- `cooking` (Nordic smokehouse fish-curer): feet apart, the smoked salmon swung back across her body by its cord, the filleting knife held at her hip
+- `crafting` (Nordic longship shipwright): feet apart, the bearded axe drawn back upright beside her ear in both hands, the auger through her tool belt
+- `tailoring` (Slavic silk embroideress): feet apart, the shears drawn back open beside her cheek, the embroidery hoop at her hip
+- `survival` (Nordic ice-floe seal hunter): feet apart, the harpoon drawn back upright beside her ear, its barbed point angled forward, the hide line coiled in her other hand
+- `artistry` (Slavic prima ballerina): risen on both pointes with her feet together, arms drawn in, the silver fan closed against her chest, starting a spin
+- `negotiation` (Nordic amber merchant): feet apart, one big lump of raw amber drawn back beside her ear, the brass scale in her other hand
+- `leadership` (Nordic quartermaster-general): feet apart, the sabre drawn and held upright before her face in salute, the baton tucked under her left arm
+- `intimidation` (Slavic bandit ataman): feet apart, the riding whip drawn back beside her ear with the lash trailing down her back, the curved knife at her belt
+- `lore` (Nordic law-speaker): feet apart, the law-staff drawn back upright across her body in both hands, her eyes squeezed shut
+- `smithing` (Nordic hoard-smith): feet apart, the smithing hammer drawn up beside her ear, the tongs held forward
+- `roguery` (Slavic shadow-silk burglar): feet apart, the hooked grapple spinning on a short cord in a small loop beside her, eyes on the right
+- `animal-handling` (Nordic reindeer herder): feet apart, the lasso's loop swung in a small circle beside her head, the reindeer bell at her belt
+- `doctor` (Slavic bath-house healer): feet apart, the birch twigs drawn back beside her ear dripping, the bucket at her hip
+- `alchemy` (Nordic woad-dye alchemist): feet apart, one dye vial drawn back beside her ear, the copper alembic in the crook of her other arm
+
+## attack
+
+- `two-handed-heavy` (Slavic bogatyr maiden): a massive forward ram to the right, both hands low on the long haft, the flanged mace head driven out level at full reach like a battering ram, her front knee bent deep
+- `two-handed-graceful` (Nordic nodachi wanderer): one unhurried step to the right, the nodachi swept out in a single long flat slash at full reach, a thin silver arc trailing the edge, her face still sleepy
+- `polearm` (Slavic streltsy bardiche guard): a long diagonal cleave to the right, the bardiche's crescent blade swept down from high to low at full reach, her front knee bent deep, the kaftan skirts flaring
+- `weapon-and-shield` (Nordic shield-wall maiden): a leaping chop to the right, the bearded axe brought down at full reach past the rim of the round shield, her braids and skirt flaring, mouth wide in a war cry
+- `dual-wield` (Slavic twin-shashka cossack): a long lunge to the right, both shashka sabres cut down in a scissoring X at full reach, the open coat flaring behind her
+- `single-weapon` (Nordic jarl's-daughter swordswoman): a wide stepping forehand cut to the right, the Viking sword swept level at full reach, her crown braid swinging, the apron-dress flaring
+- `unarmed` (Slavic roadhouse keeper): a big swinging haymaker to the right off her back foot, the right red-wrapped fist thrown out at full reach, the left hand braced on her hip, her braids flying
+- `beast-form` (Nordic moon-cursed berserker): fully changed into the werewolf and no taller than in the wind-up, still in her mail halter and tabard skirt, a long lunging claw rake to the right at full reach, the morningstar in its other fist
+- `unorthodox-melee` (Nordic hay-fork farmhand): a big lunging jab to the right, the hay fork thrust out level at full reach in both hands, its iron tines leading, laughing
+- `bow` (Nordic fjord-watch archer): side-on on the left with her feet planted apart, the longbow drawn to her ear and loosed, one long arrow streaking level to the right
+- `crossbow` (Slavic note-pinning sniper): standing side-on on the left with her feet apart, the crossbow shouldered and loosed, one bolt with a small paper note tied to it streaking level to the right
+- `throwing` (Nordic axe juggler): a spinning throw: twirling once on her front foot, two throwing axes flung out to the right one after the other, tumbling end over end across the box
+- `firearm` (Slavic winged-hussar pistoleer): standing on the left with her feet apart, one wheel-lock pistol fired level to the right at full reach with a flash and a long puff of smoke, the second pistol held back at her hip
+- `unorthodox-ranged` (Nordic ice-fishing hook-caster): a long cast to the right, the fishing rod whipped forward level, the line shooting out and the barbed lure hooking at full reach on the right
+- `fire-magic` (Slavic firebird sorceress): standing on the left, the firebird feather flicked out to the right, a flaming firebird with spread wings swooping out level and bursting at full reach
+- `frost-magic` (Slavic frost countess): standing on the left with her feet apart, the crystal staff thrust forward level in both hands, a long blast of jagged ice shards streaming out level to the right and ending inside the box, her skirt blown back
+- `lightning-magic` (Nordic storm-seeress): standing barefoot on the left, the silver staff swung down to point right, one forked bolt of lightning cracking down from above onto the right end of the box
+- `dark-magic` (Slavic rusalka witch): standing barefoot on the left, the orb thrust out to the right, a twisting rope of black water and pond weed lashing out at full reach and coiling at its end
+- `elemental-magic` (Nordic aurora sorceress): standing on the left, both palms pushed out to the right, the four lights flung out in a spiral ribbon of aurora and bursting together at full reach
+- `blood-magic` (Nordic blood-ice witch): standing on the left, the bone knife in her right hand, her left arm swept out low to the right, a row of red ice spikes bursting up from the ground out to the far right
+- `unorthodox-magic` (Slavic matryoshka witch): standing on the left, tossing the opened nesting doll to the right: a row of ever-smaller dolls tumbling out one after another and bursting in little puffs of spell-light
+- `fae` (Nordic huldra-kissed milkmaid): standing barefoot on the left, the birch switch flicked out to the right, a whirling gust of glowing birch leaves streaming out to full reach, the milking pail at her hip
+- `holy` (Nordic cairn-raising paladin): a big stepping sideswing to the right, the warhammer swept out level at full reach trailing white holy light, a ring of light bursting at the end of the swing, the small round shield tucked in
+- `spirit-nature` (Slavic arctic-fox shaman): standing on the left, the staff thrust out to the right, the glowing fox spirit pouncing out at full reach in a streak of white light, the bones on the staff rattling
+- `faith` (Slavic hearth-vow keeper): a big flinging swing of the hearth-pan to the right, its lid thrown open, a spray of glowing coals and sparks bursting out at full reach
+- `draconic` (Slavic dragon-sabre cuirassier): a long lunging slash to the right, the sabre swept out level and the red flame dragon bursting from the blade in a roaring arc to full reach
+- `animal-companion` (Slavic borzoi countess): standing on the left with one gloved arm flung out to the right, the borzoi springing from her side in a long lunge across the box, jaws open
+- `unorthodox-spirit` (Slavic straw-effigy witch): standing on the left, the effigy pole swung forward to the right, a swarm of small pale winter spirits flying out from the burning straw figure and bursting in frost at full reach
+- `nature` (Slavic bog-witch herbalist): standing on the left, the willow staff swept out to the right, a creeping wave of bog water and reaching roots surging along the ground to full reach
+- `athletics` (Nordic fjord ice-swimmer): a whipping throw of the wooden ice-pick on its cord to the right, the cord snapping taut at full reach and the pick striking, her bare front foot planted
+- `mining` (Slavic malachite miner): a big sidelong pick swing to the right, the pickaxe swept out level at full reach in both hands, a burst of green stone chips, the malachite in her belt pouch
+- `cooking` (Nordic smokehouse fish-curer): a big swinging slap to the right, the whole smoked salmon whipped out on its cord at full reach, the filleting knife held at her hip
+- `crafting` (Nordic longship shipwright): a hooking side chop to the right, the bearded axe swung at full reach with its long beard leading, wood chips flying, the auger at her belt
+- `tailoring` (Slavic silk embroideress): standing on the left, a long silver thread whipped out from her needle to the right at full reach, snaring and slicing, the embroidery hoop in her other hand
+- `survival` (Nordic ice-floe seal hunter): a long harpoon throw to the right, the barbed harpoon flying level out to the far side trailing its hide line, her throwing arm extended, her front foot planted
+- `artistry` (Slavic prima ballerina): a spinning pirouette on the left, the silver fan flicked open and swept out to the right, a slicing arc of wind cutting out to full reach
+- `negotiation` (Nordic amber merchant): standing on the left, flinging a fistful of raw amber pieces to the right, glittering and stinging at full reach, the brass scale in her other hand
+- `leadership` (Nordic quartermaster-general): a precise fencer's lunge to the right, the sabre thrust out at full reach, her other hand holding the baton behind her back
+- `intimidation` (Slavic bandit ataman): a long whip crack to the right, the iron-weighted lash snapping out at full reach, her front boot planted
+- `lore` (Nordic law-speaker): a long sweeping rap of the law-staff to the right at full reach in both hands, her mouth open in a ringing shout, a ring of sound rippling out to the right
+- `smithing` (Nordic hoard-smith): a big stepping hammer blow to the right, the smithing hammer swung at full reach in a shower of forge sparks, the tongs in her other hand
+- `roguery` (Slavic shadow-silk burglar): the hooked grapple flung out to the right on its cord at full reach, hooking and yanking, her feet set apart on the left
+- `animal-handling` (Nordic reindeer herder): a lazy lasso throw to the right, the loop flying out at full reach and snapping shut, her feet planted on the left
+- `doctor` (Slavic bath-house healer): standing on the left, the birch bundle swung out to the right, a scalding wave of steam and hot water bursting out to full reach, the bucket on her hip
+- `alchemy` (Nordic woad-dye alchemist): standing on the left, hurling one dye vial to the right, bursting at full reach in a huge splash of woad-blue and madder-pink smoke, the alembic in her other arm
+
+## serious
+
+- `two-handed-heavy` (Slavic bogatyr maiden): shoulders squared and feet planted wide, the mace upright at her side in one fist, her other arm spread out to the side as if shielding someone behind her, a hard protective stare to the right
+- `two-handed-graceful` (Nordic nodachi wanderer): a low side stance with her feet wide, the nodachi held point-down behind her along her back leg, eyes finally wide open and cold on the right
+- `polearm` (Slavic streltsy bardiche guard): feet set apart, the bardiche upright beside her with its crescent blade turned edge-out to the right, her free hand resting on the bandolier of powder flasks, an unblinking stare
+- `weapon-and-shield` (Nordic shield-wall maiden): feet braced wide, crouched behind the round shield raised to her eyes, the bearded axe's beard hooked over its rim, only her blazing eyes showing above it
+- `dual-wield` (Slavic twin-shashka cossack): feet planted, one shashka pointed straight to the right at arm's length at shoulder height, the other held back upright beside her ear, eyes narrowed
+- `single-weapon` (Nordic jarl's-daughter swordswoman): feet apart, the Viking sword pointed straight to the right at arm's length, her other hand gripping the amber beads at her chest, a fierce glare
+- `unarmed` (Slavic roadhouse keeper): feet planted wide, up on the balls of her felt boots, both red-wrapped fists held low at her ribs, the grin gone, a hard level stare to the right
+- `beast-form` (Nordic moon-cursed berserker): feet planted wide, the morningstar's spiked head resting on the ground beside her, one hand clamped round her own wrist as if holding herself back, gold eyes glaring right
+- `unorthodox-melee` (Nordic hay-fork farmhand): feet braced wide, the hay fork held low and forward at her hip in both hands, the tines toward the right, the knuckles white, the grin gone
+- `bow` (Nordic fjord-watch archer): standing very still with her feet planted apart, the longbow upright in her left hand, her right hand flat at her brow to shade her eyes, staring hard to the right
+- `crossbow` (Slavic note-pinning sniper): one boot in the crossbow's stirrup on the ground, bent forward and hauling the string back with both hands, her eyes fixed hard to the right
+- `throwing` (Nordic axe juggler): feet apart, one throwing axe held up at eye level, squinting past its edge to the right, the cocky grin gone thin
+- `firearm` (Slavic winged-hussar pistoleer): feet apart, tipping powder from a small flask into one pistol's pan, the second pistol tucked in her sash, her eyes on the right
+- `unorthodox-ranged` (Nordic ice-fishing hook-caster): feet planted apart, the fishing rod bent in both hands, reeling in hard with the line drawn taut and short to the right, a rare frown
+- `fire-magic` (Slavic firebird sorceress): feet apart, the firebird feather pointed straight to the right with flames licking along its edge, her other hand pressed to her kokoshnik, a cold glare
+- `frost-magic` (Slavic frost countess): feet apart, the crystal staff planted beside her with frost crawling up its shaft, her free hand raised at chin height, the smile gone, a cold stare to the right
+- `lightning-magic` (Nordic storm-seeress): barefoot with her feet apart, the silver staff held upright before her face, staring past it to the right with her eyes gone white with lightning
+- `dark-magic` (Slavic rusalka witch): standing barefoot with her feet apart, the orb held low at her side, her wet hair hanging over her face with one wide eye showing, the smile gone
+- `elemental-magic` (Nordic aurora sorceress): feet apart, the four lights pressed together into one white-hot point between two gloved fingers, held toward the right at eye level, the eyes sharp
+- `blood-magic` (Nordic blood-ice witch): feet planted apart, arms folded across the breastplate, the bone knife in one fist, red ice crusting her knuckles, a cold stare down her nose
+- `unorthodox-magic` (Slavic matryoshka witch): feet apart, the smallest nesting doll held up between two fingers at eye level, glowing red, the grin gone sly and cold
+- `fae` (Nordic huldra-kissed milkmaid): barefoot with her feet apart, the birch switch held upright before her face, the glamour flaring to a cold silver glow, the milking pail at her hip, the soft smile gone
+- `holy` (Nordic cairn-raising paladin): feet braced apart, the small round shield held up beside her face, the warhammer cocked behind it glowing, her eyes hard
+- `spirit-nature` (Slavic arctic-fox shaman): feet planted, the staff held upright before her face, eyes closed, the knee-high fox spirit's glowing fur bristling at her boots
+- `faith` (Slavic hearth-vow keeper): feet planted, the hearth-pan lifted at chest height with its lid open, glaring into the coals, the glow lighting her face from below
+- `draconic` (Slavic dragon-sabre cuirassier): feet planted apart, whispering to the sabre held upright a hand's width from her face, the dragon spirit's eye glowing beside her own
+- `animal-companion` (Slavic borzoi countess): feet apart, the waist-high borzoi standing stiff at her boots with its hackles up, her gloved finger pointed to the right, a cold stare
+- `unorthodox-spirit` (Slavic straw-effigy witch): feet apart, the effigy pole planted upright beside her, blowing on the straw figure so its flames flare pale blue, a hard glare
+- `nature` (Slavic bog-witch herbalist): feet apart, the willow staff planted upright beside her, the bog-lantern blazing cold green, the sweet smile gone cold, eyes narrowed
+- `athletics` (Nordic fjord ice-swimmer): barefoot with her feet planted wide, the ice-pick held point-up before her chest, breath steaming, the grin gone
+- `mining` (Slavic malachite miner): feet planted wide, the pickaxe gripped short below its head at chest height, the lamp on her cap flaring, the malachite in her belt pouch, eyes narrowed to the right
+- `cooking` (Nordic smokehouse fish-curer): feet planted wide, the filleting knife held forward low at her hip, the smoked salmon hanging behind her from her other hand, a stern motherly frown
+- `crafting` (Nordic longship shipwright): feet planted, the auger held point-forward before her like a dagger, the bearded axe hanging in her other hand, a hard squint to the right
+- `tailoring` (Slavic silk embroideress): feet apart, the shears held open before her face like a blade, the eyes cold over them, the embroidery hoop at her hip
+- `survival` (Nordic ice-floe seal hunter): crouched low with her feet apart, perfectly still as at a breathing hole, the harpoon held poised point-down before her in both hands, eyes unblinking
+- `artistry` (Slavic prima ballerina): standing in fifth position with her feet together, the silver fan snapped open beside her face, the eyes cold over its edge
+- `negotiation` (Nordic amber merchant): feet apart, the brass scale held up level at eye height, one finger tipping a pan down, a cold appraising stare
+- `leadership` (Nordic quartermaster-general): feet apart, the slim baton pointed to the right at arm's length, her other hand resting on the sabre hilt at her hip, a cold stare
+- `intimidation` (Slavic bandit ataman): feet planted wide, the curved knife held up with its edge catching the light, the riding whip coiled at her hip, a cold grin
+- `lore` (Nordic law-speaker): feet set apart, the law-staff planted hard before her in both hands, chin up, reciting in a hard clear voice, eyes fixed to the right
+- `smithing` (Nordic hoard-smith): feet planted wide, the smithing hammer held up beside her face, the tongs pointed to the right, the smile gone
+- `roguery` (Slavic shadow-silk burglar): crouched low on the balls of her feet, one lockpick held between two fingers before her lips, the grapple coiled at her hip, cat-green eyes narrowed
+- `animal-handling` (Nordic reindeer herder): feet apart, the lasso's loop held open before her in both hands, the sleepy eyes opened a crack and hard
+- `doctor` (Slavic bath-house healer): feet apart, the birch bundle held upright before her face, dripping, the bucket hanging from her arm, the smile sharpened and the eyes narrowed
+- `alchemy` (Nordic woad-dye alchemist): feet planted, one vial held up between two fingers with its colour swirling dark, the alembic hugged at her hip, the eyes glinting
+
+## victory
+
+- `two-handed-heavy` (Slavic bogatyr maiden): standing with her feet apart, the mace planted head-down beside her boot, patting the top of its flanged head like a dog's, a soft relieved smile
+- `two-handed-graceful` (Nordic nodachi wanderer): standing with her feet apart, the nodachi planted point-down before her, both forearms folded on its pommel and her chin on them, yawning
+- `polearm` (Slavic streltsy bardiche guard): standing at attention with her heels together, the bardiche upright at her side, one small flat thumbs-up at chest height, her face unchanged
+- `weapon-and-shield` (Nordic shield-wall maiden): standing with her feet apart, the round shield on her arm and the bearded axe hanging at her side, singing the victory verse with her eyes shut and one fist on her chest
+- `dual-wield` (Slavic twin-shashka cossack): standing with her feet apart, both shashka sabres tucked under one arm, tipping her tall lambskin hat with the other hand, a wry smile
+- `single-weapon` (Nordic jarl's-daughter swordswoman): standing with her feet apart, the Viking sword point-down at her side, her face turned away in a 'hmph' with the eyes shut, cheeks pink
+- `unarmed` (Slavic roadhouse keeper): standing with her feet apart, dusting off her red-wrapped hands against each other, then hooking both thumbs in her sash, a big satisfied grin
+- `beast-form` (Nordic moon-cursed berserker): half-changed, standing with her feet apart, grey fur still on her forearms, the morningstar head-down beside her boot, rolling her neck as the fur fades
+- `unorthodox-melee` (Nordic hay-fork farmhand): standing with her feet apart, the hay fork planted tines-down beside her with one arm hooked round it, pumping her other fist at chest height with a roar
+- `bow` (Nordic fjord-watch archer): standing with her feet apart, the longbow upright at her side, blowing one short note on the bone whistle at her throat, a small nod
+- `crossbow` (Slavic note-pinning sniper): standing with her feet together, the crossbow hugged upright in one arm, holding up one small paper note at chest height and peeking over it, cheeks pink
+- `throwing` (Nordic axe juggler): a showman's ta-da with her feet apart, both arms flung out to the sides at shoulder height with one throwing axe in each hand, a big winking grin
+- `firearm` (Slavic winged-hussar pistoleer): standing with her feet apart, blowing the smoke off one pistol's muzzle at her lips, the other pistol at her hip, eyes smiling
+- `unorthodox-ranged` (Nordic ice-fishing hook-caster): standing with her feet together, the fishing rod upright beside her, chatting happily to the barbed lure held up at her face
+- `fire-magic` (Slavic firebird sorceress): standing with her heels together, the firebird feather at her side, holding out the back of her other hand at chest height as if for a kiss, chin up
+- `frost-magic` (Slavic frost countess): feet together, the crystal staff upright at her side in her left hand, blowing a gentle kiss of snowflakes off her right gloved palm at chest height
+- `lightning-magic` (Nordic storm-seeress): standing barefoot with her feet together, the silver staff upright at her side, eyes closed, one finger to her lips as if to say 'as foreseen'
+- `dark-magic` (Slavic rusalka witch): standing barefoot with her feet together, the black-water orb held up against her cheek and cuddled, humming softly with her eyes shut
+- `elemental-magic` (Nordic aurora sorceress): standing with her feet together, gazing at the four small lights circling her open palm at chin height, a faraway smile
+- `blood-magic` (Nordic blood-ice witch): standing with her feet together, the bone knife at her side, writing one tally mark in the small black ledger held in her other hand, a stern nod
+- `unorthodox-magic` (Slavic matryoshka witch): standing with her feet together, snapping the nesting doll shut and tucking the last tiny doll into her apron pocket with a wink
+- `fae` (Nordic huldra-kissed milkmaid): standing barefoot with her feet together, palms pressed together at her chin in thanks, the milking pail hanging from her wrist and the birch switch tucked in her girdle
+- `holy` (Nordic cairn-raising paladin): standing with her feet apart, the small round shield on her arm, setting the warhammer head-down at her feet and bowing her head over it for a moment, a small earnest smile
+- `spirit-nature` (Slavic arctic-fox shaman): standing with her feet together, the staff in the crook of her arm, the knee-high fox spirit jumping up against her knees as she pats its head, a serene smile
+- `faith` (Slavic hearth-vow keeper): standing with her feet apart, the hearth-pan at her hip, wagging one finger to the right in a scolding, the scowl softening
+- `draconic` (Slavic dragon-sabre cuirassier): standing with her heels together, the sabre held upright before her face in salute, giving it a speech with her eyes shut, the dragon spirit nodding along
+- `animal-companion` (Slavic borzoi countess): standing with her feet together, the borzoi sitting at her side, one gloved hand held up at chest height as if waiting for applause, chin raised
+- `unorthodox-spirit` (Slavic straw-effigy witch): standing with her feet apart, stamping one sandal, the effigy pole tucked in the crook of her arm, a flushed pout with the chin turned up and away
+- `nature` (Slavic bog-witch herbalist): standing with her feet together, the willow staff in the crook of her arm and the basket on her arm, hands clasped at her cheek, a sweet happy smile
+- `athletics` (Nordic fjord ice-swimmer): standing barefoot with her feet apart, arms flung wide at shoulder height, the ice-pick on its cord at her wrist, head thrown back laughing, steam rising off her shoulders
+- `mining` (Slavic malachite miner): standing with her feet apart, the pickaxe leaning against her hip, kissing the green malachite and holding it out at shoulder height to the right, a proud grin
+- `cooking` (Nordic smokehouse fish-curer): standing with her feet apart, the smoked salmon hanging at her side, cutting one thin slice off it with the filleting knife and holding it out to the right, a broad smile
+- `crafting` (Nordic longship shipwright): standing with her feet apart, the bearded axe planted head-down beside her boot, the auger at her belt, knocking twice on the axe haft as on sound timber, a curt nod
+- `tailoring` (Slavic silk embroideress): standing with her feet together, snipping one loose thread off the embroidery hoop with the shears, her face unchanged
+- `survival` (Nordic ice-floe seal hunter): standing with her feet together, the harpoon upright beside her, winding the hide line back round her hand and elbow, already half-turned away, a knowing smile
+- `artistry` (Slavic prima ballerina): a deep ballet reverence: one foot slid behind the other, both arms swept low and wide, the silver fan closed in one hand, her eyes lowered
+- `negotiation` (Nordic amber merchant): standing with her feet crossed, the brass scale at her girdle, tossing the heavy pouch of amber up and catching it at chest height, smug
+- `leadership` (Nordic quartermaster-general): standing at attention with her heels together, ticking one line in an open ledger with the tip of the baton, the sabre at her hip, a curt nod
+- `intimidation` (Slavic bandit ataman): standing with her feet apart, tapping the coiled whip on her palm in a slow beat, head tilted, a cruel grin
+- `lore` (Nordic law-speaker): standing with her feet together, the law-staff upright beside her, one finger raised as if citing a clause, a shy pleased smile
+- `smithing` (Nordic hoard-smith): standing with her feet apart, hugging the smithing hammer and the tongs to her chest, a tearful happy beam
+- `roguery` (Slavic shadow-silk burglar): standing with her ankles crossed, winding the grapple's cord round her wrist, a slow cool smile, one eye half-lidded
+- `animal-handling` (Nordic reindeer herder): standing with her feet apart, ringing the reindeer bell once beside her ear, the lasso coiled at her hip, eyes closed contentedly
+- `doctor` (Slavic bath-house healer): standing with her feet crossed, the bucket on her hip, blowing the steam off the birch bundle with a wink
+- `alchemy` (Nordic woad-dye alchemist): standing with her feet apart, holding up one glowing vial at eye level and shouting the name of its new colour, the alembic in the crook of her arm
+
+## leisure
+
+- `two-handed-heavy` (Slavic bogatyr maiden): standing with her feet together, the mace leaning upright against her shoulder, one tiny carved wooden bird cradled in her cupped palms at chest height, smiling down at it
+- `two-handed-graceful` (Nordic nodachi wanderer): standing with her weight on one hip, the nodachi leaning upright against her shoulder, one small folded white towel balanced on her head, eyes closed in bliss
+- `polearm` (Slavic streltsy bardiche guard): crouched on her heels, the bardiche leaning upright against her shoulder, one small dish of milk held out low at arm's length, her face turned away as if she is not doing it
+- `weapon-and-shield` (Nordic shield-wall maiden): standing with her feet apart, the round shield leaning against her leg and the bearded axe hooked at her belt, singing to one tankard of ale held up at her chin
+- `dual-wield` (Slavic twin-shashka cossack): standing with her feet apart, both shashka sabres crossed through her belt, strumming one small balalaika held at her hip, singing a marching song
+- `single-weapon` (Nordic jarl's-daughter swordswoman): standing with her feet together, the Viking sword leaning upright against her hip, scribbling 'I am fine' on one scrap of parchment held against her palm, pouting
+- `unarmed` (Slavic roadhouse keeper): standing with her weight on one hip, raising one foaming wooden mug of kvass in a toast toward the viewer, a wink
+- `beast-form` (Nordic moon-cursed berserker): standing with her feet apart, the morningstar hooked at her belt, notching one more day on a small tally stick with her thumbnail, counting under her breath
+- `unorthodox-melee` (Nordic hay-fork farmhand): standing with her feet apart, the hay fork leaning upright against her side, chewing one stalk of straw and squinting off to the right with a grin
+- `bow` (Nordic fjord-watch archer): standing with her weight on one leg, the longbow slung on her back, sipping from one small horn cup of hot broth, gazing far off to the right
+- `crossbow` (Slavic note-pinning sniper): standing with her feet together, the crossbow slung on her back, cupping one small knitted doll in both hands at chest height, smiling shyly at it
+- `throwing` (Nordic axe juggler): standing with her feet apart, the belt of throwing axes at her hips, balancing one throwing axe upright on one fingertip at chest height, biting her lip
+- `firearm` (Slavic winged-hussar pistoleer): standing with her weight on one hip, both pistols tucked in her gold sash, twirling the end of her long braid round one finger, winking
+- `unorthodox-ranged` (Nordic ice-fishing hook-caster): standing with her feet together, the fishing rod leaning upright against her shoulder, knitting one red mitten on two needles at chest height
+- `fire-magic` (Slavic firebird sorceress): standing with her weight on one hip, the firebird feather in one hand, admiring her own reflection in one small gold hand mirror held up in the other
+- `frost-magic` (Slavic frost countess): standing with her weight on one hip, the crystal staff leaning upright against her shoulder, one porcelain teacup held up at chin height, blowing frost on it to cool it
+- `lightning-magic` (Nordic storm-seeress): standing barefoot with her weight on one hip, the staff leaning upright against her shoulder, watching a tiny storm cloud hover over her open palm at chest height
+- `dark-magic` (Slavic rusalka witch): standing barefoot with her weight on one hip, the orb in the crook of her arm, braiding a strand of river weed into one small ring, smiling to herself
+- `elemental-magic` (Nordic aurora sorceress): standing with her weight on one leg, head tipped back gazing up, the four small lights drifting lazily round her
+- `blood-magic` (Nordic blood-ice witch): standing with her feet together, the bone knife at her belt, winding one small brass pocket watch and frowning at the time
+- `unorthodox-magic` (Slavic matryoshka witch): standing with one hip out, painting a new face on one small nesting doll held in her palm with a fine brush, squinting
+- `fae` (Nordic huldra-kissed milkmaid): standing barefoot with her weight on one hip, the milking pail hanging from her wrist, the birch switch tucked in her girdle, catching falling birch leaves in her open palm
+- `holy` (Nordic cairn-raising paladin): standing with her feet apart, the warhammer hooked at her belt and the small round shield slung on her back, turning one smooth river stone over in her palm and smiling at it
+- `spirit-nature` (Slavic arctic-fox shaman): standing with her feet apart, the staff leaning upright against her shoulder, the knee-high fox spirit at her boots, stuffing one huge round loaf of bread into her cheeks
+- `faith` (Slavic hearth-vow keeper): standing with her feet apart, the hearth-pan hanging from her belt, counting the carved wooden vow-tokens on their string one by one, grumbling each name
+- `draconic` (Slavic dragon-sabre cuirassier): standing with her weight on one hip, the sabre at her sword belt, scribbling the next chapter of her own epic in one small notebook, grinning
+- `animal-companion` (Slavic borzoi countess): standing with her weight on one hip, the borzoi sitting up at her side, feeding it one small biscuit from her gloved fingers
+- `unorthodox-spirit` (Slavic straw-effigy witch): standing with her weight on one leg, the effigy pole leaning upright against her shoulder, plaiting one small new straw doll in her hands, grumbling
+- `nature` (Slavic bog-witch herbalist): standing with her weight on one hip, the willow staff leaning upright against her shoulder, the basket on her arm, sniffing one small bunch of wild herbs with a blissful smile
+- `athletics` (Nordic fjord ice-swimmer): standing barefoot with her weight on one hip, the ice-pick on its cord at her wrist, biting into one long icicle like a sweet
+- `mining` (Slavic malachite miner): standing with her weight on one leg, the pickaxe leaning against her hip, polishing the malachite on her sleeve and peering into its green bands, a dreamy smile
+- `cooking` (Nordic smokehouse fish-curer): standing with her weight on one hip, the smoked salmon hanging from her belt by its cord and the knife in her belt, knitting one grey wool sock on four needles, humming
+- `crafting` (Nordic longship shipwright): standing with her weight on one leg, the bearded axe hooked at her belt beside the auger, whittling one small model longship with a short knife
+- `tailoring` (Slavic silk embroideress): standing with her weight on one hip, the embroidery hoop tucked under her arm, running her fingers over one fold of caravan silk draped over her forearm
+- `survival` (Nordic ice-floe seal hunter): standing with her weight on one hip, the harpoon leaning upright against her side, carving one tiny seal from a sliver of bone with a small knife
+- `artistry` (Slavic prima ballerina): standing in first position, the silver fan tucked at her bodice, sewing a satin ribbon onto one spare pointe shoe held in her hands
+- `negotiation` (Nordic amber merchant): standing with one hip out, the brass scale at her girdle, holding one piece of amber up to the light and admiring the beetle trapped inside
+- `leadership` (Nordic quartermaster-general): standing with her heels together, the sabre at her hip and the baton under her arm, reading one of her own three volumes, a small satisfied nod
+- `intimidation` (Slavic bandit ataman): standing with one boot forward, the riding whip coiled at her hip, picking her teeth with the tip of the curved knife, eyes half-lidded
+- `lore` (Nordic law-speaker): standing with her weight on one leg, the law-staff leaning against her shoulder, counting the knots on the cord round her wrist with her lips moving silently, a soft smile
+- `smithing` (Nordic hoard-smith): standing with her weight on one hip, the hammer hooked in her apron, polishing one tiny gold dragon-scale charm with her thumb, grinning
+- `roguery` (Slavic shadow-silk burglar): standing with her weight on one hip, the grapple coiled at her belt, idly picking one small padlock with a lockpick, eyes half-closed
+- `animal-handling` (Nordic reindeer herder): standing with her weight on one leg, the lasso coiled on her hip, carving one small reindeer figure from a piece of antler
+- `doctor` (Slavic bath-house healer): standing with her weight on one hip, the bucket at her hip, the birch twigs tucked in her sash, fanning herself with a paper fan, eyes half-lidded
+- `alchemy` (Nordic woad-dye alchemist): standing with her weight on one hip, the alembic on her hip, painting stripes of blue dye down her own forearm with one finger
+
+## rest
+
+- `two-handed-heavy` (Slavic bogatyr maiden): sitting on the ground with her legs stretched out and crossed at the ankle, the mace leaning upright against her shoulder, one big wooden mug of milk in both hands (A: the mug lifted to her lips, eyes closed; B: the mug lowered to her lap, a little milk moustache, a contented sigh)
+- `two-handed-graceful` (Nordic nodachi wanderer): sitting on the ground with her back against the nodachi planted upright behind her, her legs stretched out and crossed at the ankle, dozing (A: the head nodding forward, asleep; B: the head lolled to one side, a soft snore)
+- `polearm` (Slavic streltsy bardiche guard): sitting with her legs folded to one side, the bardiche leaning upright against her shoulder, one hot meat pie held in both hands (A: a bite taken from the pie, the face unchanged; B: chewing slowly, the pie lowered, a tiny pleased blink)
+- `weapon-and-shield` (Nordic shield-wall maiden): sitting with one knee up and her forearm on it, the bearded axe hooked at her belt and the round shield leaning against her back, catching her breath (A: panting, the mouth open; B: one hand rubbing her sore throat, a hoarse little croak)
+- `dual-wield` (Slavic twin-shashka cossack): a deep squat on her heels with her forearms on her knees, both shashka sabres crossed through her belt, one short clay pipe in her mouth (A: a puff on the pipe, the eyes half-closed; B: the pipe lowered, one small smoke ring drifting up)
+- `single-weapon` (Nordic jarl's-daughter swordswoman): sitting on her heels, the Viking sword laid across her thighs, both hands on the blade, catching her breath (A: eyes closed, the shoulders rising with a breath; B: one eye peeking open to check if anyone saw)
+- `unarmed` (Slavic roadhouse keeper): sitting on the ground with one leg stretched out and the other knee up, one red-wrapped forearm on the knee, fanning her face with her other hand (A: fanning her face, eyes shut; B: a big satisfied sigh, smiling)
+- `beast-form` (Nordic moon-cursed berserker): curled up on her side on the ground, knees drawn in, hugging the morningstar's haft to her chest, dozing (A: asleep, breathing slow; B: a soft growl in her sleep, the brows drawn)
+- `unorthodox-melee` (Nordic hay-fork farmhand): sitting with her legs stretched out and crossed at the ankle, the hay fork leaning upright against her shoulder, one leather waterskin in her hands (A: the waterskin tipped up to her mouth, gulping; B: the waterskin lowered, wiping her mouth with the back of her hand)
+- `bow` (Nordic fjord-watch archer): standing with her feet apart, leaning on the longbow planted upright before her, both hands stacked on its top limb (A: eyes closed, breathing slow; B: one eye opened, watching the right)
+- `crossbow` (Slavic note-pinning sniper): sitting on the ground hugging her knees, the crossbow leaning upright against her shoulder, her chin on her knees (A: eyes closed, resting her chin on her knees; B: peeking out over her knees, cheeks pink)
+- `throwing` (Nordic axe juggler): sitting with her legs folded to one side, the belt of throwing axes at her hips, fanning her face with one hand (A: fanning fast, cheeks red; B: the hand dropped, a happy puff of breath)
+- `firearm` (Slavic winged-hussar pistoleer): sitting on the ground with her legs crossed at the knee, leaning back on one hand, both pistols in her gold sash, one silver goblet of wine in her other hand (A: a slow sip from the goblet; B: the goblet lowered, a warm satisfied sigh)
+- `unorthodox-ranged` (Nordic ice-fishing hook-caster): sitting with her legs folded to one side, the fishing rod laid across her lap, one smoked fish on a stick in her hand (A: a bite taken from the smoked fish; B: chewing happily, the eyes closed)
+- `fire-magic` (Slavic firebird sorceress): standing with her weight on one hip, the firebird feather in one hand, one glass of tea in a silver holder held in the other (A: a dainty sip from the glass; B: the glass lowered, a satisfied little sigh, the eyes closed)
+- `frost-magic` (Slavic frost countess): sitting with her legs folded to one side, the crystal staff leaning upright against her shoulder, one small jar of berry jam and a spoon in her hands (A: a spoonful lifted to her lips; B: eyes closed, savouring it, a pleased smile)
+- `lightning-magic` (Nordic storm-seeress): sitting cross-legged on the ground, the staff laid across her knees, her hands resting on it, in a quiet trance (A: eyes closed, her hair drifting with static; B: one small spark flickering at a fingertip)
+- `dark-magic` (Slavic rusalka witch): kneeling upright on both knees, the orb in her lap, wringing out her long wet hair in both hands (A: the hair twisted in both hands, water running out; B: the hair let fall, a soft hum)
+- `elemental-magic` (Nordic aurora sorceress): kneeling upright on both knees, hands resting on her thighs, the four small lights circling slowly round her (A: eyes closed, the lights bright; B: the lights dimmed, a slow breath out)
+- `blood-magic` (Nordic blood-ice witch): standing at ease with her heels together, hands clasped behind her back, the bone knife at her belt, eyes closed (A: eyes closed, the shoulders still; B: one eye opened, checking the time)
+- `unorthodox-magic` (Slavic matryoshka witch): sitting on the ground with her legs stretched out together, the nesting dolls in her lap, cracking sunflower seeds (A: one sunflower seed cracked between her teeth; B: the shell flicked away, a sly grin)
+- `fae` (Nordic huldra-kissed milkmaid): sitting sideways on the upturned milking pail with her knees together and her feet tucked to one side, the birch switch in her lap (A: eyes closed, humming; B: a small yawn behind one hand)
+- `holy` (Nordic cairn-raising paladin): sitting on the small round shield laid flat on the ground, her knees together and the warhammer leaning against her knee, rubbing her stone-sore palms (A: rubbing her palms together; B: a long tired breath, an earnest smile)
+- `spirit-nature` (Slavic arctic-fox shaman): sitting on her heels, the staff laid across her thighs, the small fox spirit curled up in her lap, meditating (A: eyes closed, the fox spirit asleep; B: a stomach growl, one eye opening, the fox spirit's ears pricking)
+- `faith` (Slavic hearth-vow keeper): standing with her feet apart, both hands pressed to her lower back, the hearth-pan hanging from her belt, stretching (A: leaning back, a long groan; B: straightened up, a gruff sigh)
+- `draconic` (Slavic dragon-sabre cuirassier): kneeling on one knee, the sabre planted point-down before her, her forearm resting on her raised knee (A: head bowed, catching her breath; B: head lifted, a dramatic smirk)
+- `animal-companion` (Slavic borzoi countess): sitting on the ground with her legs stretched out together, leaning back against the borzoi lying beside her (A: eyes closed, one gloved hand on the borzoi's head; B: the borzoi licking her cheek, a cool little smile)
+- `unorthodox-spirit` (Slavic straw-effigy witch): sitting on her heels with her knees together, the effigy pole leaning against her shoulder, warming her hands at the straw figure's flames (A: both hands held up to the flames; B: rubbing her hands together, a small satisfied huff)
+- `nature` (Slavic bog-witch herbalist): sitting on the ground with her legs stretched out together, the willow staff leaning against her shoulder, the basket of mushrooms in her lap (A: one berry picked from the basket; B: the berry eaten, eyes closed blissfully)
+- `athletics` (Nordic fjord ice-swimmer): sitting on her heels with her knees together, wrapped tight in the white fur towel, the ice-pick in her lap (A: the teeth chattering, the towel clutched; B: a big grin breaking through, steam puffing)
+- `mining` (Slavic malachite miner): standing with her ankles crossed and one shoulder leaned on the pickaxe planted head-down beside her, the malachite in her belt pouch, peeling one boiled egg (A: peeling the egg, eyes on it; B: a big bite of the egg, cheeks full)
+- `cooking` (Nordic smokehouse fish-curer): standing with her feet apart and both hands pressed to the small of her back, the smoked salmon hanging from her belt and the knife in her belt, stretching (A: stretching back, eyes shut; B: a long contented sigh, smiling)
+- `crafting` (Nordic longship shipwright): squatting low on her heels, the bearded axe laid across her knees, the auger at her belt (A: eyes half shut, staring at nothing; B: a long breath out, the shoulders dropping)
+- `tailoring` (Slavic silk embroideress): sitting on the ground with her legs crossed at the knee, the embroidery hoop in her lap (A: rubbing her tired eyes with two fingers; B: blinking, the hand lowered to the hoop)
+- `survival` (Nordic ice-floe seal hunter): sitting on the ground with one leg tucked under her and the other knee up, the harpoon leaning upright against her shoulder, eyes closed, listening (A: eyes closed, listening; B: one eye opening, a faint smile)
+- `artistry` (Slavic prima ballerina): standing with her heels together, the silver fan at her hip, one hand on her hip, her weight on one leg (A: the free ankle rolled in a slow circle, the toe pointed; B: the foot set down, a small tired breath)
+- `negotiation` (Nordic amber merchant): sitting on the ground with one leg tucked under her and the other stretched out, leaning on one hand, the brass scale at her side against her hip (A: fanning herself with a fold of the sheer kaftan; B: a lazy, smug yawn)
+- `leadership` (Nordic quartermaster-general): sitting on the ground with her legs crossed at the knee and her back ramrod straight, the baton across her lap, the sabre at her hip, one small cup of black coffee in her hand (A: a precise sip from the cup; B: the cup lowered, the eyes closed for one second)
+- `intimidation` (Slavic bandit ataman): sitting with one leg crossed over the other knee, leaning back on one hand, the riding whip coiled in her lap, one clay flask in her hand (A: a long swig from the clay flask; B: the flask lowered, a satisfied gasp)
+- `lore` (Nordic law-speaker): sitting with her legs folded to one side, the law-staff leaning against her shoulder, mouthing the words of the law to herself with her eyes closed (A: lips moving, eyes closed; B: a small nod, the eyes opening)
+- `smithing` (Nordic hoard-smith): sitting on the ground with her legs spread wide, leaning forward on the hammer stood head-down between her knees, the tongs beside her boot (A: wiping soot off her face with the back of her glove; B: a big sunny smile, soot smeared)
+- `roguery` (Slavic shadow-silk burglar): squatting on her heels like a cat, forearms on her knees, the grapple coiled at her hip (A: eyes half-shut, perfectly still; B: a slow catlike stretch of the neck)
+- `animal-handling` (Nordic reindeer herder): curled up on her side on the ground, knees drawn in, the reindeer bell held in her arms, the lasso coiled under her head (A: fast asleep, smiling; B: snuggled deeper, the bell giving a tiny ring)
+- `doctor` (Slavic bath-house healer): sitting with her legs folded to one side, the bucket beside her against her hip, the birch twigs in her lap (A: dabbing her neck with a small towel; B: a pleased sigh, the eyes closed)
+- `alchemy` (Nordic woad-dye alchemist): sitting on the ground hugging her knees, the copper alembic between her feet (A: watching the bubbles rise in the alembic; B: a big yawn, the chin dropped on her knees)
+
+## work
+
+- `two-handed-heavy` (Slavic bogatyr maiden): [Athletics] feet planted wide over one short fence post standing at her boots, pounding it into the ground with the flat end of the mace head held in both hands (A: the mace drawn up to chest height, the fence post standing at her boots; B: the mace head struck down on top of the fence post, the post sunk lower at her boots)
+- `two-handed-graceful` (Nordic nodachi wanderer): [Survival] crouched on her heels, the nodachi leaning upright against her shoulder, scaling one fish held by the tail with a small knife (A: the small knife at the fish's tail, the fish held up by the tail; B: the small knife drawn up to the fish's head, silver scales flicking off the fish)
+- `polearm` (Slavic streltsy bardiche guard): [Cooking] standing with her feet apart, the bardiche slung upright on her back, ladling cabbage soup from one small pot held on her hip into a wooden bowl in her other hand (A: the ladle dipped into the small pot, the wooden bowl held out; B: the ladle tipped over the wooden bowl, soup pouring, the small pot on her hip)
+- `weapon-and-shield` (Nordic shield-wall maiden): [Smithing] standing with her feet apart, the round shield slung on her back and the bearded axe hooked at her belt, hammering a dent out of one company helmet on a small stake anvil at waist height (A: the small hammer drawn up to chest height, the helmet on the stake anvil; B: the small hammer struck down on the helmet's dent on the stake anvil)
+- `dual-wield` (Slavic twin-shashka cossack): [Animal handling] standing with her feet apart, both shashka sabres crossed through her belt, scooping oats from one small sack at her boots into a horse's feed bag held open on her hip (A: the scoop dipped into the small sack of oats at her boots; B: the scoop tipped into the feed bag on her hip, oats pouring, the small sack at her boots)
+- `single-weapon` (Nordic jarl's-daughter swordswoman): [Tailoring] standing with her feet apart, the Viking sword leaning upright against her hip, weaving one narrow band on a small tablet loom tied to her belt and stretched out before her (A: the small square tablets turned in her hands, the band stretched taut; B: the weft beaten down into the band with the side of her hand, the tablets still)
+- `unarmed` (Slavic roadhouse keeper): [Cooking] standing with her feet apart, crimping the edge of one round pie held on her left palm with the fingers of her red-wrapped right hand (A: her thumb pressing a crimp into the edge of the round pie on her palm; B: the round pie turned on her palm, the next crimp pressed)
+- `beast-form` (Nordic moon-cursed berserker): [Survival] kneeling on one knee, the morningstar hooked at her belt, scraping one small hide laid over her raised knee with a curved scraper (A: the curved scraper set at the top of the hide on her knee; B: the curved scraper drawn down to the bottom of the hide on her knee)
+- `unorthodox-melee` (Nordic hay-fork farmhand): [Athletics] feet planted wide beside one small heap of hay, pitching hay onto it with the hay fork in both hands (A: the hay fork stabbed into the loose hay beside the small hay heap; B: the hay fork swung over, hay tossed onto the small heap)
+- `bow` (Nordic fjord-watch archer): [Survival] kneeling on one knee, the longbow slung on her back, gutting one fish laid across her raised knee with a small knife (A: the small knife at the fish's gills on her knee; B: the small knife drawn along the fish's belly on her knee)
+- `crossbow` (Slavic note-pinning sniper): [Crafting] sitting on her heels, the crossbow leaning upright against her shoulder, carving one wooden spoon held in her left hand with a small knife (A: the small knife set in the bowl of the wooden spoon; B: the small knife drawn out, a curl of wood peeling off the spoon)
+- `throwing` (Nordic axe juggler): [Artistry] standing with the belt of throwing axes at her hips, stamping a lively folk dance for the room, both hands on her hips, laughing (A: the left boot stamped down, the right heel lifted; B: the right boot stamped down, the left heel lifted, the ponytail swinging)
+- `firearm` (Slavic winged-hussar pistoleer): [Leadership] standing with her feet apart, the second pistol in her gold sash, drilling the company: beating time with one pistol held muzzle-up like a baton and calling the cadence (A: the pistol up at chin height, the mouth open calling the count; B: the pistol swung down to waist height, the mouth shut on the beat)
+- `unorthodox-ranged` (Nordic ice-fishing hook-caster): [Cooking] standing with her feet apart, the fishing rod leaning upright against her shoulder, stirring one small pot of fish soup held by its handle in her left hand (A: the wooden spoon stirring round the small pot; B: the wooden spoon lifted from the small pot to her lips for a taste)
+- `fire-magic` (Slavic firebird sorceress): [Tailoring] standing with her feet apart, the firebird feather tucked into her kokoshnik, cutting one length of scarlet silk held over her forearm with shears (A: the shears open at the edge of the scarlet silk; B: the shears closed, a cut run along the scarlet silk)
+- `frost-magic` (Slavic frost countess): [Tailoring] standing with her feet apart, the crystal staff leaning upright against her shoulder, stitching the hem of one folded cloth (A: one folded cloth in her left hand at her waist, the needle in her right hand drawn up at chin height, the thread taut; B: the needle in her right hand pushed down into the folded cloth at her waist)
+- `lightning-magic` (Nordic storm-seeress): [Lore] standing barefoot with her feet together, the staff leaning upright against her shoulder, writing in one record ledger held open on her forearm with a quill (A: the quill set at the top of the page in the ledger; B: the quill drawn across to the end of the line in the ledger)
+- `dark-magic` (Slavic rusalka witch): [Nature] standing barefoot with her feet apart, tipping a trickle of water from the black-water orb onto one small seedling in a clay pot at her feet (A: the orb tipped, a trickle falling onto the seedling in the clay pot; B: the orb righted, the seedling in the clay pot perked up and taller)
+- `elemental-magic` (Nordic aurora sorceress): [Lore] standing with her feet together, the four small lights circling her, tying a label tag onto one small carved stone relic held in her palm (A: the tag's string looped round the small stone relic; B: the string knotted, the tag hanging from the small stone relic)
+- `blood-magic` (Nordic blood-ice witch): [Leadership] standing with her feet apart, the bone knife at her belt, drilling the company with one brass whistle and pointing the step with her other hand (A: the whistle at her lips, cheeks puffed, the arm pointing right; B: the whistle lowered, the arm swung down, the mouth open calling)
+- `unorthodox-magic` (Slavic matryoshka witch): [Crafting] kneeling on one knee, the nesting dolls in her apron pocket, tapping a wooden peg into the leg of one small stool with a mallet (A: the mallet drawn up to chin height, the peg set in the stool leg; B: the mallet struck down on the peg, the peg sunk into the stool leg)
+- `fae` (Nordic huldra-kissed milkmaid): [Animal handling] sitting on her heels beside one knee-high white goat, the birch switch tucked in her girdle, milking the goat into the milking pail (A: the right hand squeezing, milk streaming from the goat into the milking pail; B: the left hand squeezing, milk streaming from the goat into the milking pail)
+- `holy` (Nordic cairn-raising paladin): [Smithing] standing with her feet apart over a small anvil at knee height, the small round shield slung on her back, hammering one glowing iron spike held in tongs with the warhammer (A: the warhammer drawn up to chest height, the glowing iron spike in the tongs on the small anvil; B: the warhammer struck down on the glowing iron spike on the small anvil, sparks flying)
+- `spirit-nature` (Slavic arctic-fox shaman): [Nature] standing with her feet apart, the staff leaning upright against her shoulder, the knee-high fox spirit at her boots, sowing seed from one small pouch on her hip (A: her hand dipped into the small seed pouch; B: her hand swept out low, seed scattering in an arc, the seed pouch at her hip)
+- `faith` (Slavic hearth-vow keeper): [Doctor] standing with her feet apart, the hearth-pan hanging from her belt, measuring one dose of bitter tonic from a small brown bottle into a spoon (A: the small brown bottle tipped, tonic pouring into the spoon; B: the full spoon held out to the right, the small brown bottle at her chest, scowling)
+- `draconic` (Slavic dragon-sabre cuirassier): [Smithing] standing with her feet apart, the sabre at her sword belt, sharpening one company spearhead on a small whetstone held in her left palm (A: the spearhead set at the top of the whetstone in her palm; B: the spearhead drawn down along the whetstone, a few sparks)
+- `animal-companion` (Slavic borzoi countess): [Animal handling] standing with her feet apart, brushing the long silky coat of the waist-high borzoi standing still at her side with a silver brush (A: the silver brush set at the borzoi's neck; B: the silver brush drawn down to the borzoi's flank, the coat shining)
+- `unorthodox-spirit` (Slavic straw-effigy witch): [Crafting] standing with her feet apart, the effigy pole leaning upright against her shoulder, twisting one length of straw rope between her palms (A: the straw rope twisted in both palms at her waist; B: the twisted straw rope pulled taut between her hands, longer)
+- `nature` (Slavic bog-witch herbalist): [Nature] kneeling on one knee, the willow staff leaning against her shoulder and the basket at her hip, planting one seedling with a small trowel (A: the small trowel digging a hole, the seedling in her other hand; B: the seedling set in the hole, soil patted down round it with the small trowel)
+- `athletics` (Nordic fjord ice-swimmer): [Athletics] standing barefoot with her feet planted wide, the ice-pick on its cord at her wrist, lifting one block of ice in both arms onto a waist-high stack (A: the ice block hugged low at her knees; B: the ice block hoisted up to chest height, set on the stack)
+- `mining` (Slavic malachite miner): [Mining] standing with her feet apart, chipping at one small green-banded rock at her boots with short careful strokes of the pickaxe, the malachite in her belt pouch (A: the pickaxe drawn up to chest height over the green-banded rock; B: the pickaxe tapped down on the green-banded rock, a green chip splitting off)
+- `cooking` (Nordic smokehouse fish-curer): [Cooking] standing with her feet apart, the smoked salmon hanging from her belt and the filleting knife in her belt, rubbing salt and juniper into one split fresh salmon laid over her left forearm (A: a handful of salt pressed onto the split salmon on her forearm; B: the split salmon turned on her forearm, salt rubbed into the other side)
+- `crafting` (Nordic longship shipwright): [Crafting] kneeling on one knee on one short plank, the bearded axe hooked at her belt, boring a hole through the plank with the auger in both hands (A: the auger's handle turned one way, its bit in the plank; B: the auger's handle turned the other way, wood shavings curling up from the plank)
+- `tailoring` (Slavic silk embroideress): [Tailoring] standing with her feet together, embroidering the hoop held at chest height in her left hand with the silver needle (A: the needle pulled up from the hoop on a long silver thread; B: the needle pushed down through the hoop, the thread short)
+- `survival` (Nordic ice-floe seal hunter): [Survival] kneeling on one knee, the harpoon leaning against her shoulder, scraping one small sealskin stretched over her raised knee with a curved bone scraper (A: the bone scraper set at the top of the sealskin on her knee; B: the bone scraper drawn down the sealskin on her knee)
+- `artistry` (Slavic prima ballerina): [Artistry] dancing a slow adagio for the room, the silver fan open in one hand, rising up en pointe on both feet with her arms curving (A: risen en pointe on both feet, the arms curved up to her face; B: lowered onto flat feet, the arms opened wide at her sides, the fan open)
+- `negotiation` (Nordic amber merchant): [Negotiation] standing with her feet apart, weighing one lump of amber on the brass scale held up at chest height (A: the amber set in one pan, that pan dipping; B: a small brass weight added to the other pan, the scale level)
+- `leadership` (Nordic quartermaster-general): [Leadership] standing with her feet apart, the sabre at her hip and the baton under her arm, stamping one hiring contract with a seal on a small board held on her forearm (A: the seal lifted to chin height over the contract; B: the seal pressed down on the contract, a red mark left)
+- `intimidation` (Slavic bandit ataman): [Intimidation] standing with her feet planted apart, rattling one iron ring of keys in her left hand and cracking the riding whip short at the floor (A: the whip drawn up beside her, the ring of keys held up and rattling; B: the whip cracked down at her boots, the ring of keys at her hip)
+- `lore` (Nordic law-speaker): [Lore] standing with her feet together, the law-staff leaning against her shoulder, writing one new law into a small bound ledger held open on her left forearm with a quill (A: the quill set at the top of the page of the ledger on her forearm; B: the quill drawn across the ledger page, a fresh line written)
+- `smithing` (Nordic hoard-smith): [Smithing] standing with her feet apart, the hammer hooked in her apron, quenching one glowing tool held in the tongs in a small water bucket at her boots (A: the glowing tool lifted in the tongs over the small bucket; B: the tool plunged into the small bucket, steam bursting up)
+- `roguery` (Slavic shadow-silk burglar): [Roguery] standing with her weight on one hip, the grapple coiled at her belt, pouring wine from one carafe into a glass with a courtly flourish (A: the carafe lifted at chin height, the glass held out low; B: the carafe tipped, wine pouring in a long stream into the glass)
+- `animal-handling` (Nordic reindeer herder): [Animal handling] kneeling on one knee beside one knee-high reindeer calf, the lasso coiled on her hip, buckling the reindeer bell onto its collar (A: the reindeer bell held up to the calf's collar; B: the bell's strap buckled on the calf's collar, the bell ringing)
+- `doctor` (Slavic bath-house healer): [Doctor] standing with her feet apart, the birch twigs tucked in her sash, wringing out one small towel over the wooden bucket at her feet (A: the towel twisted in both hands over the bucket; B: the towel wrung tight, water running down into the bucket)
+- `alchemy` (Nordic woad-dye alchemist): [Alchemy] standing with her feet apart, pouring a thin stream of blue tincture from one vial into the copper alembic held on her hip, stirring it with a glass rod (A: the vial tipped, a thin blue stream falling into the alembic; B: the glass rod stirring the alembic, blue steam rising)
+
+## hurt
+
+- `two-handed-heavy` (Slavic bogatyr maiden): knocked back half a step onto her rear foot, the mace held upright before her, wincing, the kaftan hem torn, the lamellar laces snapped at the hem and the trouser legs ripped
+- `two-handed-graceful` (Nordic nodachi wanderer): knocked back on one heel, the nodachi held upright before her to block, one eye squeezed shut, the haori sleeves torn and the bodysuit ripped at the calves
+- `polearm` (Slavic streltsy bardiche guard): staggered half a step back, the bardiche butt jammed down beside her boot to steady herself, the fur cap knocked askew, the kaftan hem torn and one sleeve ripped
+- `weapon-and-shield` (Nordic shield-wall maiden): knocked back a step behind the round shield, the bearded axe low, gritting her teeth, the tunic sleeve torn and the leg wraps ripped, the byrnie and the skirt whole
+- `dual-wield` (Slavic twin-shashka cossack): knocked back on one heel, both shashka sabres crossed before her to block, wincing, one coat sleeve torn, the trouser legs ripped and the hat knocked crooked
+- `single-weapon` (Nordic jarl's-daughter swordswoman): staggered back on one heel, the Viking sword up before her face to block, wincing, the linen underdress torn at the hem and the apron-dress ripped low at the ankles, the bodice whole
+- `unarmed` (Slavic roadhouse keeper): knocked back a step, both red-wrapped fists up before her face, wincing, the sheepskin vest torn at the hem and the trouser legs ripped, the red breast-band whole
+- `beast-form` (Nordic moon-cursed berserker): knocked back a step, the morningstar raised before her chest to guard, snarling, the fur mantle torn further and the boot tops ripped, the mail halter and the skirt whole
+- `unorthodox-melee` (Nordic hay-fork farmhand): staggered back with the hay fork held upright before her, gritting her teeth, the kerchief torn, the leg wraps ripped, the bodice and the shorts whole
+- `bow` (Nordic fjord-watch archer): knocked back a step, the longbow held upright before her, wincing, the wolf-fur mantle torn and the leg wraps ripped, the hide suit whole across the bust
+- `crossbow` (Slavic note-pinning sniper): flinching back on one heel, the crossbow hugged to her chest, eyes squeezed shut, the hood torn, the breeches ripped at the knees, the jerkin whole
+- `throwing` (Nordic axe juggler): knocked back a step, one throwing axe clutched to her chest, wincing, the waist sash torn, the skirt hem ripped below mid-thigh, the crop top whole
+- `firearm` (Slavic winged-hussar pistoleer): knocked back a step, both pistols low, wincing, the leopard-pelt cape torn, one zupan sleeve ripped and the breeches torn at the knee
+- `unorthodox-ranged` (Nordic ice-fishing hook-caster): knocked back on one heel, the fishing rod hugged to her chest, eyes teary, the knitted cap knocked crooked, the dress hem torn below mid-thigh and the stockings laddered
+- `fire-magic` (Slavic firebird sorceress): knocked back on one heeled boot, the firebird feather clutched to her chest, indignant, the embroidered sleeves torn and the skirt hem ripped, the sarafan bodice whole
+- `frost-magic` (Slavic frost countess): staggering back on one heel, the crystal staff held upright before her, wincing, the lace sleeves torn and the outer skirt layer ripped at the hem, the bodice whole
+- `lightning-magic` (Nordic storm-seeress): knocked back on her bare heels, the staff held upright before her, her hair frizzed with static, the split sleeves torn and the outer skirt ripped at the hem, the bodice whole
+- `dark-magic` (Slavic rusalka witch): knocked back on her bare heels, the orb hugged to her chest, a wounded pout, the shift's hem and cuffs torn, the flower crown knocked crooked, the bodice whole
+- `elemental-magic` (Nordic aurora sorceress): knocked back on one heel, the four small lights scattering round her, wincing, the fur collar and the gloves torn, the wrap skirt ripped at the hem
+- `blood-magic` (Nordic blood-ice witch): knocked back a step, the bone knife held up before her, teeth gritted, the war skirt's leather hem torn and the pauldron straps ripped, the breastplate whole
+- `unorthodox-magic` (Slavic matryoshka witch): knocked back a step, the nesting doll clutched to her chest, wincing, the headscarf knocked askew, the puffed sleeves torn, the apron and the skirt hem ripped, the bodice whole
+- `fae` (Nordic huldra-kissed milkmaid): knocked back on her bare heels, the milking pail hugged to her chest and the birch switch in her fist, teary-eyed, the sheer outer skirt torn at the hem, the flower crown askew, the halter whole
+- `holy` (Nordic cairn-raising paladin): knocked back a step behind the small round shield, the warhammer low, wincing, the surcoat torn at the hem and the grey leggings ripped, the breastplate whole
+- `spirit-nature` (Slavic arctic-fox shaman): knocked back on one heel, the staff held upright before her, the fox spirit flattened at her boots, the fox-fur collar torn and the dress fringe ripped, the dress whole over the bust
+- `faith` (Slavic hearth-vow keeper): knocked back on one heel, the hearth-pan hugged to her side, the headscarf knocked askew, the apron hem torn and one shirt sleeve ripped, the sarafan bodice whole
+- `draconic` (Slavic dragon-sabre cuirassier): knocked back on one heel, the sabre up before her face, gritting her teeth, one tunic sleeve torn and the breeches ripped at the knee, the cuirass whole
+- `animal-companion` (Slavic borzoi countess): knocked back on one heeled boot, the borzoi pressed against her legs, the greatcoat hem torn and one fur cuff ripped, the gown whole over the bust
+- `unorthodox-spirit` (Slavic straw-effigy witch): knocked back on one heel, the effigy pole hugged to her chest, wincing, the straw fringe torn and the ribbons ripped, the bra top and the shorts whole
+- `nature` (Slavic bog-witch herbalist): knocked back on one heel, the willow staff upright before her, the basket spilling mushrooms, the robe hem torn and the sleeves ripped, the robe whole over the bust
+- `athletics` (Nordic fjord ice-swimmer): knocked back on her bare heels, the ice-pick in her fist, wincing, the fur wrap torn and its edge ripped, the bandeau and the sarong whole
+- `mining` (Slavic malachite miner): knocked back a step, the pickaxe held up across before her, wincing, one tunic sleeve torn and the breeches ripped at the knee, the cap knocked askew, one hand clamped on the malachite in her belt pouch
+- `cooking` (Nordic smokehouse fish-curer): knocked back on one heel, the smoked salmon hugged to her chest and the knife low, wincing, the apron hem torn and one sleeve ripped, the kirtle whole over the bust
+- `crafting` (Nordic longship shipwright): knocked back a step, the bearded axe up before her, the auger at her belt, gritting her teeth, the knitted cap askew, one glove torn and the leg wraps ripped, the work suit whole
+- `tailoring` (Slavic silk embroideress): knocked back on one heel, the embroidery hoop clutched to her chest, the coat-robe hem torn and the tassels ripped, the trousers torn at the calf, the bra top whole
+- `survival` (Nordic ice-floe seal hunter): knocked back a step, the harpoon held across before her chest, wincing, the fur ruff torn and the sealskin trousers ripped at the knee, the anorak whole over the bust
+- `artistry` (Slavic prima ballerina): knocked off pointe onto her heels, the silver fan clutched to her chest, wincing, the tights laddered at the shins and one satin ribbon snapped, the tutu and the bodice whole
+- `negotiation` (Nordic amber merchant): knocked back on one heel, the brass scale hugged to her chest, wincing, the kaftan sleeves torn and its hem ripped, the amber bodice whole
+- `leadership` (Nordic quartermaster-general): knocked back on one heel, the sabre up before her, the baton in her fist, the greatcoat hem torn and the aiguillettes ripped, one sleeve torn
+- `intimidation` (Slavic bandit ataman): knocked back a step, the whip clutched in her fist, snarling, the bearskin vest torn at the hem and the sharovary ripped, the red breast-wrap whole
+- `lore` (Nordic law-speaker): knocked back on one heel, the law-staff hugged to her chest, eyes squeezed shut, one sleeve torn and the coat-dress hem ripped, the gold collar askew
+- `smithing` (Nordic hoard-smith): knocked back a step, the hammer up before her, wincing, the scaled apron's edge torn and the work trousers ripped at the knee, the bandeau whole
+- `roguery` (Slavic shadow-silk burglar): knocked back on one heel, the grapple's cord tangled round her wrist, wincing, the haori sleeves torn and the trousers ripped at the calves, the top whole
+- `animal-handling` (Nordic reindeer herder): knocked back a step, the lasso clutched to her chest, wincing, the tunic's hem band torn, one sleeve ripped and the fur leggings torn at the knee
+- `doctor` (Slavic bath-house healer): knocked back on one heel in her bath clogs, the bucket clutched to her side and the birch twigs in her fist, wincing, the sash end and one sleeve torn, the yukata whole over the bust and hips
+- `alchemy` (Nordic woad-dye alchemist): knocked back on one heel, the alembic hugged to her chest, coughing, the bolero fringe torn and the harem trousers ripped at the calf, the bandeau whole
+
+## shocked
+
+- `two-handed-heavy` (Slavic bogatyr maiden): flustered: the face bright red to the ears, both hands flying up to cover her mouth, the shoulders hunched as if to look smaller, one big sweat drop
+- `two-handed-graceful` (Nordic nodachi wanderer): jolted awake: one eye still half-lidded, the other popped wide open, a drool line at the corner of the mouth, a big sweat drop
+- `polearm` (Slavic streltsy bardiche guard): frozen: the deadpan face unchanged, only the eyes gone to two small round dots, a single sweat drop rolling down the cheek
+- `weapon-and-shield` (Nordic shield-wall maiden): cartoonish: the mouth stuck open mid-song in a wide square, the eyes turned to two big white circles, a puff of steam above one braid
+- `dual-wield` (Slavic twin-shashka cossack): indignant: the brows shot up, the mouth twisted in a disbelieving 'what?', the tall hat jolted crooked
+- `single-weapon` (Nordic jarl's-daughter swordswoman): flustered: the face red to the ears, the mouth open in a protesting 'it's not like that!', both fists clenched at her chest
+- `unarmed` (Slavic roadhouse keeper): indignant: the eyebrows shot up, the mouth wide open mid-shout, both braids bristling
+- `beast-form` (Nordic moon-cursed berserker): frozen: the hard stare gone wide, the pupils shrunk to pinpricks, one hand clamped over her own mouth
+- `unorthodox-melee` (Nordic hay-fork farmhand): cartoonish: the grin stuck wide with gritted teeth, a huge sweat drop, the straw in her hair standing straight up
+- `bow` (Nordic fjord-watch archer): indignant: the brows snapped down, the mouth a tight flat line, a puff of frosty breath from her nose
+- `crossbow` (Slavic note-pinning sniper): flustered: hiding the lower half of her face behind her gloved hands, only the huge round eyes showing, steam puffing from her pink cheeks
+- `throwing` (Nordic axe juggler): cartoonish: the eyes turned to two big swirls, the mouth a wobbly squiggle, the ponytail frizzed straight up
+- `firearm` (Slavic winged-hussar pistoleer): frozen: the knowing smile held, one brow climbing slowly, a single sweat drop, the pupils small
+- `unorthodox-ranged` (Nordic ice-fishing hook-caster): cartoonish: the dreamy smile stuck, a big question mark over her cap, the eyes two blank dots, one sweat drop
+- `fire-magic` (Slavic firebird sorceress): indignant: the mouth open in an affronted gasp, a little flame flaring from the top of the kokoshnik, one hand pressed to her chest
+- `frost-magic` (Slavic frost countess): frozen: the smile stiff, a thin frost crack across one cheek, one sweat drop
+- `lightning-magic` (Nordic storm-seeress): frozen: the calm stare unmoved, but every strand of hair standing straight up on end with static, a single sweat drop
+- `dark-magic` (Slavic rusalka witch): flustered: a hand pressed to her mouth, the too-wide eyes trembling and teary, a squeak, a blush across the pale cheeks
+- `elemental-magic` (Nordic aurora sorceress): a slow blink: the faraway eyes gone huge and round, the lips parted in a soundless 'oh', a tiny snowflake on the nose
+- `blood-magic` (Nordic blood-ice witch): indignant: a vein throbbing at the temple, the mouth open in an outraged bark, a red ice spike cracking off her shoulder
+- `unorthodox-magic` (Slavic matryoshka witch): cartoonish: the eyes turned to two big white circles, a tiny painted doll popping out of her headscarf, the mouth a round 'o'
+- `fae` (Nordic huldra-kissed milkmaid): flustered: the eyes wide and shiny, both hands clutching at her flower crown, a little gasp, birch leaves swirling up round her
+- `holy` (Nordic cairn-raising paladin): flustered: the earnest smile wobbling, the eyes darting, a big sweat drop, one hand clutching the pebble at her neck
+- `spirit-nature` (Slavic arctic-fox shaman): cartoonish: the serene face unchanged but a huge stomach-growl symbol beside her, the eyes two flat lines, one sweat drop
+- `faith` (Slavic hearth-vow keeper): indignant: the heavy brows shot up, the mouth open in a scandalised 'well!', a puff of steam above her headscarf
+- `draconic` (Slavic dragon-sabre cuirassier): cartoonish: the eyes turned to tearful spirals, the ponytail frizzed straight up, the tiny red dragon spirit fainting beside her face
+- `animal-companion` (Slavic borzoi countess): indignant: the heavy-lidded eyes flown wide, one gloved hand pressed to her chest, the fur hat jolted crooked
+- `unorthodox-spirit` (Slavic straw-effigy witch): flustered: the face bright red, the braids flying out, the mouth a jagged squiggle, a puff of smoke from her ears
+- `nature` (Slavic bog-witch herbalist): flustered: both hands clasped to her cheeks, the eyes wide and teary, a little squeak, a sweat drop
+- `athletics` (Nordic fjord ice-swimmer): cartoonish: the eyes turned to two tiny dots, the teeth chattering in a zigzag, icicles hanging off her wet hair
+- `mining` (Slavic malachite miner): flustered: the eyes wide and the cheeks pink, both hands clutching at her belt pouch, a sweat drop
+- `cooking` (Nordic smokehouse fish-curer): cartoonish: the eyes two big white circles, the mouth a wobbly squiggle, a puff of smoke over her braids
+- `crafting` (Nordic longship shipwright): frozen: the squint snapped wide open, the jaw clamped, a single vein ticking at her temple
+- `tailoring` (Slavic silk embroideress): frozen: the cool face unchanged, the needle dropped from her fingers, a long silver thread drooping off her shoulder, one blink
+- `survival` (Nordic ice-floe seal hunter): frozen stiff: the knowing smile locked in place, frost creeping over one cheek, the eyes gone wide and still
+- `artistry` (Slavic prima ballerina): indignant: the poised face cracked, the mouth open in an outraged gasp, the fan snapped open in front of her chin
+- `negotiation` (Nordic amber merchant): flustered: the smug smile wobbling, the eyes darting, one bead of sweat, a hand flown up to her amber beads
+- `leadership` (Nordic quartermaster-general): frozen stiff: the stern face rigid, one eye twitching, a single sweat drop, the baton snapped in her fist
+- `intimidation` (Slavic bandit ataman): indignant: the cruel grin twisted into a snarl, the eyes bulging, a throbbing vein on her temple
+- `lore` (Nordic law-speaker): flustered: peeking round the law-staff held before her face, the cheeks pink, the eyes wide
+- `smithing` (Nordic hoard-smith): cartoonish: comic waterfall tears from both eyes, the mouth a wobbly wail, a puff of soot above her braided knot
+- `roguery` (Slavic shadow-silk burglar): caught out: the cool smile frozen, the eyes wide, both hands raised innocently at chest height, a sweat drop
+- `animal-handling` (Nordic reindeer herder): cartoonish: the eyes still half-closed but a huge 'Z' popping like a bubble over her head, the mouth a startled small square
+- `doctor` (Slavic bath-house healer): flustered: bright red to the ears, steam bursting from her head, the eyes wide, the mouth an embarrassed wobble
+- `alchemy` (Nordic woad-dye alchemist): cartoonish: the face splashed bright blue, the eyes two white circles, a puff of pink smoke above her wild knot

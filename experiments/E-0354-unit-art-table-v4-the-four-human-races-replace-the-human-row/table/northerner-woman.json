@@ -428,7 +428,7 @@
   "expression": "a shy, startled look, cheeks pink",
   "clothing_family": "skintight",
   "clothing_subtype": "sheepskin-lined jerkin and buckskin breeches",
-  "clothing": "a fitted sleeveless sheepskin-lined leather jerkin buttoned high to the collar, skin-tight buckskin breeches, long fingerless gloves, a slate-grey wool hood down on her back, felt-lined boots",
+  "clothing": "a fitted sleeveless sheepskin-lined leather jerkin buttoned high to the collar and falling to mid-thigh, skin-tight buckskin breeches, long fingerless gloves, a slate-grey wool hood down on her back, felt-lined boots",
   "colors": [
    [
     "buckskin tan",
@@ -448,7 +448,7 @@
   "work": "crafting",
   "transform": "",
   "height_cm": 171,
-  "change": "old human-woman crossbow row (\"Human crossbow sniper\") moved to northerner: Slavic; the jerkin made sheepskin-lined (northern dress), body voluptuous for the count"
+  "change": "old human-woman crossbow row (\"Human crossbow sniper\") moved to northerner: Slavic; the jerkin made sheepskin-lined (northern dress), body voluptuous for the count; pose writer: clothing synced from the spec"
  },
  {
   "key": "throwing",
@@ -469,7 +469,7 @@
   "expression": "a bright, cocky grin, one eye winking",
   "clothing_family": "revealing",
   "clothing_subtype": "off-shoulder crop top and slit hide skirt",
-  "clothing": "an orange off-shoulder wool crop top tied under her bust, a bare midriff, a teal waist sash, a bone-bead necklace, a low-slung brown hide skirt slit high on one side, fur-trimmed knee boots",
+  "clothing": "an orange off-shoulder wool crop top tied under her bust, a bare midriff, a teal waist sash, a bone-bead necklace, a low-slung brown hide skirt slit to mid-thigh on one side over fitted brown shorts, fur-trimmed knee boots",
   "colors": [
    [
     "orange",
@@ -489,7 +489,7 @@
   "work": "artistry",
   "transform": "",
   "height_cm": 172,
-  "change": "old human-woman throwing row (\"Human axe thrower\") moved to northerner: Nordic; bone beads and fur boots added (dress wolfkin)"
+  "change": "old human-woman throwing row (\"Human axe thrower\") moved to northerner: Nordic; bone beads and fur boots added (dress wolfkin); pose writer: clothing synced from the spec"
  },
  {
   "key": "firearm",
@@ -510,7 +510,7 @@
   "expression": "a warm, knowing half-smile",
   "clothing_family": "military",
   "clothing_subtype": "hussar zupan and wings",
-  "clothing": "a fitted crimson hussar zupan coat with gold frogging, unbuttoned in a deep V over a white shirt, a leopard-pelt cape at one shoulder, a short backplate carrying two tall arcs of white feathers, a gold sash, fitted breeches, yellow riding boots",
+  "clothing": "a fitted crimson hussar zupan coat with gold frogging, unbuttoned in a deep V over a white shirt, a leopard-pelt cape at one shoulder, a short backplate carrying two short arcs of white feathers that rise only a hand above her shoulders, a gold sash, fitted breeches, yellow riding boots",
   "colors": [
    [
     "hussar crimson",
@@ -530,7 +530,7 @@
   "work": "leadership",
   "transform": "",
   "height_cm": 174,
-  "change": "new northerner row for Firearm (Ranged)"
+  "change": "new northerner row for Firearm (Ranged); pose writer: clothing synced from the spec"
  },
  {
   "key": "unorthodox-ranged",
@@ -592,7 +592,7 @@
   "expression": "a proud, imperious smile",
   "clothing_family": "revealing",
   "clothing_subtype": "low-cut sarafan and kokoshnik",
-  "clothing": "a scarlet silk sarafan with gold flame embroidery, cut low and square over her bust, the skirt slit to the knee, a tall gold-and-pearl kokoshnik headdress with a long glowing feather, gold-embroidered sleeves gathered at the wrist, red heeled boots",
+  "clothing": "a scarlet silk sarafan with gold flame embroidery, cut low and square over her bust, the skirt slit to the knee, a low gold-and-pearl kokoshnik headdress with one short glowing feather, gold-embroidered sleeves gathered at the wrist, red heeled boots",
   "colors": [
    [
     "firebird scarlet",
@@ -612,7 +612,7 @@
   "work": "tailoring",
   "transform": "",
   "height_cm": 176,
-  "change": "new northerner row for Fire (Magic)"
+  "change": "new northerner row for Fire (Magic); pose writer: clothing synced from the spec"
  },
  {
   "key": "frost-magic",
@@ -633,7 +633,7 @@
   "expression": "an amused, indulgent smile",
   "clothing_family": "non-revealing, body-hugging",
   "clothing_subtype": "gothic Victorian gown",
-  "clothing": "a fitted midnight-blue velvet gothic gown tailored close from bust to hips, an off-shoulder neckline edged in black lace, long fitted sleeves, a jet-black corset belt, the skirt falling to her heels, a white fox-fur stole",
+  "clothing": "a black gothic Victorian gown: a structured, boned midnight-blue velvet corset bodice cut low with the bust fully covered, a high black lace collar open at the throat, long sheer black lace sleeves, a full floor-length black skirt over a layered midnight-blue underskirt, black heeled boots",
   "colors": [
    [
     "midnight blue",
@@ -649,11 +649,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "a frost-crystal sceptre breathing cold mist",
+  "gear": "a tall black staff topped with a frozen blue crystal",
   "work": "tailoring",
   "transform": "",
   "height_cm": 176,
-  "change": "new row (the reviewed E-0354 sample): a Slavic noble in Western gothic dress"
+  "change": "new row (the reviewed E-0354 sample): a Slavic noble in Western gothic dress; pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "lightning-magic",
@@ -674,7 +674,7 @@
   "expression": "a calm, unblinking stare, hair lifting with static",
   "clothing_family": "revealing",
   "clothing_subtype": "flowing silver elven gown",
-  "clothing": "a flowing sheer silver-grey elven gown with a deep neckline over a fitted opaque bodice, bare shoulders, long split sleeves trailing like cloud, a slim silver leaf-chain girdle, barefoot",
+  "clothing": "a flowing sheer silver-grey elven gown with a deep neckline over a fitted opaque bodice, the bust fully covered, the sheer skirt over an opaque silver underskirt, bare shoulders, long split sleeves trailing like cloud, a slim silver leaf-chain girdle, barefoot",
   "colors": [
    [
     "storm silver",
@@ -694,7 +694,7 @@
   "work": "lore",
   "transform": "",
   "height_cm": 178,
-  "change": "new northerner row for Lightning (Magic)"
+  "change": "new northerner row for Lightning (Magic); pose writer: clothing synced from the spec"
  },
  {
   "key": "dark-magic",
@@ -715,7 +715,7 @@
   "expression": "a sweet, adoring smile with too-wide eyes",
   "clothing_family": "revealing",
   "clothing_subtype": "clinging wet shift",
-  "clothing": "a long white linen shift with red embroidered cuffs, clinging wet to her figure over a fitted opaque bodice, slipping off both shoulders, a crown of river flowers, barefoot",
+  "clothing": "a long white linen shift with red embroidered cuffs, clinging wet to her figure over a fitted opaque bodice and an opaque linen underskirt, slipping off both shoulders, a crown of river flowers, barefoot",
   "colors": [
    [
     "drowned white",
@@ -735,7 +735,7 @@
   "work": "nature",
   "transform": "",
   "height_cm": 172,
-  "change": "new northerner row for Dark (Magic)"
+  "change": "new northerner row for Dark (Magic); pose writer: clothing synced from the spec"
  },
  {
   "key": "elemental-magic",
@@ -756,7 +756,7 @@
   "expression": "a dreamy, faraway half-smile",
   "clothing_family": "skintight",
   "clothing_subtype": "aurora-dyed bodysuit and fur collar",
-  "clothing": "a skin-tight open-backed bodysuit dyed in shifting aurora green and violet bands, a white fur collar, long fitted gloves, white fur-topped boots",
+  "clothing": "a skin-tight full-length open-backed bodysuit dyed in shifting aurora green and violet bands, a short aurora-violet wrap skirt at the hips, a white fur collar, long fitted gloves, white fur-topped boots",
   "colors": [
    [
     "aurora green",
@@ -772,11 +772,11 @@
    ]
   ],
   "furry": "none",
-  "gear": "four small lights of fire, ice, wind and stone circling her raised hand",
+  "gear": "four small lights of fire, ice, wind and stone circling her hand",
   "work": "lore",
   "transform": "",
   "height_cm": 175,
-  "change": "new northerner row for Elemental (Magic)"
+  "change": "new northerner row for Elemental (Magic); pose writer: clothing and gear synced from the spec"
  },
  {
   "key": "blood-magic",
@@ -879,7 +879,7 @@
   "expression": "a soft, warm, open smile",
   "clothing_family": "revealing",
   "clothing_subtype": "silver-leaf halter and sheer elven skirt",
-  "clothing": "an elven halter of overlapping silver birch leaves, a bare midriff, a long sheer moss-green elven skirt slit to the thigh on a silver leaf girdle, a crown of meadow flowers, barefoot",
+  "clothing": "an elven halter of overlapping silver birch leaves, a bare midriff, a long sheer moss-green elven skirt slit to the thigh over fitted moss-green shorts, on a silver leaf girdle, a crown of meadow flowers, barefoot",
   "colors": [
    [
     "birch moss",
@@ -899,7 +899,7 @@
   "work": "animal-handling",
   "transform": "",
   "height_cm": 170,
-  "change": "new northerner row for Fae (Spirit)"
+  "change": "new northerner row for Fae (Spirit); pose writer: clothing synced from the spec"
  },
  {
   "key": "holy",
@@ -1084,7 +1084,7 @@
   "expression": "a cool, satisfied smile",
   "clothing_family": "revealing",
   "clothing_subtype": "open fur-trimmed greatcoat over a low-cut gown",
-  "clothing": "a long fitted ivory greatcoat with a white fur collar and cuffs, worn open over a low-cut sky-blue silk gown, a white fur hat, long white gloves, heeled white riding boots",
+  "clothing": "a long fitted ivory greatcoat with a white fur collar and cuffs, worn open over a low-cut sky-blue silk gown with a boned bodice, the bust fully covered, a white fur hat, long white gloves, heeled white riding boots",
   "colors": [
    [
     "greatcoat ivory",
@@ -1104,7 +1104,7 @@
   "work": "animal-handling",
   "transform": "",
   "height_cm": 175,
-  "change": "new northerner row for Animal companion (Spirit)"
+  "change": "new northerner row for Animal companion (Spirit); pose writer: clothing synced from the spec"
  },
  {
   "key": "unorthodox-spirit",
@@ -1330,7 +1330,7 @@
   "expression": "a hard, squinting look along a plank",
   "clothing_family": "skintight",
   "clothing_subtype": "fitted sleeveless leather work suit",
-  "clothing": "a fitted sleeveless tar-brown leather work suit laced up the front and hugging her figure, a wide tool belt, wool leg wraps, leather work gloves, a knitted grey cap",
+  "clothing": "a fitted sleeveless tar-brown leather work suit laced up the front and hugging her figure, a wide tool belt with a short leather tool apron at the hips, wool leg wraps, leather work gloves, a knitted grey cap",
   "colors": [
    [
     "tar brown",
@@ -1350,7 +1350,7 @@
   "work": "crafting",
   "transform": "",
   "height_cm": 175,
-  "change": "new northerner row for Crafting (Work)"
+  "change": "new northerner row for Crafting (Work); pose writer: clothing synced from the spec"
  },
  {
   "key": "tailoring",
@@ -1453,7 +1453,7 @@
   "expression": "a cool, poised stage look",
   "clothing_family": "skintight",
   "clothing_subtype": "ballet bodice and tutu",
-  "clothing": "a skin-tight strapless white satin ballet bodice with silver embroidery, a short stiff white tulle tutu, sheer white tights, satin pointe shoes laced to the ankle, a silver feather in her hair",
+  "clothing": "a skin-tight strapless white satin ballet bodice with silver embroidery, a short stiff white tulle tutu, opaque white tights, satin pointe shoes laced to the ankle, a silver feather in her hair",
   "colors": [
    [
     "swan white",
@@ -1473,7 +1473,7 @@
   "work": "artistry",
   "transform": "",
   "height_cm": 172,
-  "change": "new northerner row for Artistry (Work)"
+  "change": "new northerner row for Artistry (Work); pose writer: clothing synced from the spec"
  },
  {
   "key": "negotiation",
@@ -1699,7 +1699,7 @@
   "expression": "a slow, cool smile",
   "clothing_family": "skintight",
   "clothing_subtype": "crossed silk wrap top and haori",
-  "clothing": "a skin-tight midnight-blue silk wrap top crossed low over her bust and bound with black cords, skin-tight black silk trousers wrapped at the calves, a short open cornflower-blue haori, black tabi boots, a black hood down on her shoulders",
+  "clothing": "a skin-tight midnight-blue silk wrap top crossed low over a fitted black bodice that fully covers her bust and bound with black cords, skin-tight black silk trousers wrapped at the calves under a short black silk wrap skirt, a short open cornflower-blue haori, black tabi boots, a black hood down on her shoulders",
   "colors": [
    [
     "shadow midnight",
@@ -1719,7 +1719,7 @@
   "work": "roguery",
   "transform": "",
   "height_cm": 171,
-  "change": "new northerner row for Roguery (Work); critic: skin-tight black ninja bodysuit with a red sash: the Japanese kunoichi's outfit (Dual wield), recolored"
+  "change": "new northerner row for Roguery (Work); critic: skin-tight black ninja bodysuit with a red sash: the Japanese kunoichi's outfit (Dual wield), recolored; pose writer: clothing synced from the spec"
  },
  {
   "key": "animal-handling",
@@ -1781,7 +1781,7 @@
   "expression": "a flushed, hungry smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "short yukata wrap",
-  "clothing": "a short white cotton yukata printed with red birch leaves, wrapped loosely and tied with a red sash, ending at the upper thigh and slipping off one shoulder, wooden bath clogs",
+  "clothing": "a short white cotton yukata printed with red birch leaves over a snug red under-wrap that fully covers her bust, tied with a red sash, ending at the upper thigh over fitted red shorts and slipping off one shoulder, wooden bath clogs",
   "colors": [
    [
     "yukata white",
@@ -1801,7 +1801,7 @@
   "work": "doctor",
   "transform": "",
   "height_cm": 170,
-  "change": "new northerner row for Doctor (Work)"
+  "change": "new northerner row for Doctor (Work); pose writer: clothing synced from the spec"
  },
  {
   "key": "alchemy",

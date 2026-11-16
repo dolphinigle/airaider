@@ -235,7 +235,7 @@
   "expression": "a big villainous sneer with fangs bared",
   "clothing_family": "skimpy",
   "clothing_subtype": "wrestling trunks",
-  "clothing": "baggy magenta fighter's shorts with lemon-yellow trim, loose at the hips and, a black sash knotted at the hip, black hand wraps to the forearm, magenta ankle wraps, bare paws",
+  "clothing": "fitted lemon-trimmed magenta fighter's shorts, a black sash knotted at the hip, black hand wraps to the forearm, magenta ankle wraps, bare paws",
   "colors": [
    [
     "magenta",
@@ -255,7 +255,7 @@
   "work": "athletics",
   "transform": "",
   "height_cm": 188,
-  "change": "audit: second arena star; colors: black -> magenta; E-0213 image check: clothing rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word)",
+  "change": "audit: second arena star; colors: black -> magenta; E-0213 image check: clothing rewritten (opaque cloth, D-0588 fullness, or an unambiguous gear word); pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -272,7 +272,7 @@
   "expression": "a wide, silent, fanged grin, eyes wild",
   "clothing_family": "skimpy",
   "clothing_subtype": "ragged",
-  "clothing": "a ragged red cloth breechclout on a rope belt, strings of bone and claw charms across his bare furry chest, iron-studded bracers, fur-wrapped shins, bare paws",
+  "clothing": "a short ragged red cloth breechclout, tied on with a rope belt, strings of bone and claw charms across his bare furry chest, iron-studded bracers, fur-wrapped shins, bare paws",
   "colors": [
    [
     "rag red",
@@ -288,11 +288,11 @@
    ]
   ],
   "furry": "furry",
-  "gear": "no weapon: he fights with his hooked claws, his fangs and a lashing jaguar tail",
+  "gear": "no weapon: his own long hooked claws, his fangs and his lashing jaguar tail",
   "work": "survival",
   "transform": "",
   "height_cm": 194,
-  "change": "Berserk row reused for Natural weapons: the greataxe goes, he fights with claws and fangs; audit: three fur loincloths on one key",
+  "change": "Berserk row reused for Natural weapons: the greataxe goes, he fights with claws and fangs; audit: three fur loincloths on one key; pose writer: clothing and gear synced from the spec",
   "bulge": "large"
  },
  {
@@ -457,7 +457,7 @@
   "expression": "a roaring, toothy grin, mane flared",
   "clothing_family": "revealing",
   "clothing_subtype": "sleeveless gunner's jacket, open",
-  "clothing": "a sleeveless artillery-blue gunner's jacket with brass-buttoned flaps hanging open over his bare furry lion chest, his mane spilling over the collar, a black powder bandolier, tight black breeches, cuffed boots",
+  "clothing": "a sleeveless artillery-blue gunner's jacket with brass-buttoned flaps hanging open over his bare furry lion chest, his mane spilling over the collar, a black powder bandolier, fitted black breeches, cuffed boots",
   "colors": [
    [
     "artillery blue",
@@ -477,7 +477,7 @@
   "work": "alchemy",
   "transform": "",
   "height_cm": 187,
-  "change": "new row for the Firearm style; audit: bang-lover repeated four times; powder apron is another apron; E-0213: the gear line says what is carried, not a pose",
+  "change": "new row for the Firearm style; audit: bang-lover repeated four times; powder apron is another apron; E-0213: the gear line says what is carried, not a pose; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -494,7 +494,7 @@
   "expression": "a narrow-eyed, knowing smirk",
   "clothing_family": "skimpy",
   "clothing_subtype": "leaf loincloth and dart pouch",
-  "clothing": "a leaf-green loincloth over snug shorts, a dart pouch on a cord across his bare spotted ocelot furry chest, painted arm bands, bare paws",
+  "clothing": "snug leaf-green shorts, a leaf-green loincloth hanging only at the back from his belt, a dart pouch on a cord across his bare spotted ocelot furry chest, painted arm bands, bare paws",
   "colors": [
    [
     "jungle green",
@@ -514,7 +514,7 @@
   "work": "alchemy",
   "transform": "",
   "height_cm": 181,
-  "change": "new row for the Unorthodox style; audit: clothing_subtype renamed from a generic label to name the variant",
+  "change": "new row for the Unorthodox style; audit: clothing_subtype renamed from a generic label to name the variant; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -642,7 +642,7 @@
   "expression": "a wide-eyed, fervent preacher's grin",
   "clothing_family": "revealing",
   "clothing_subtype": "coat open to the waist",
-  "clothing": "a long black coat with deep-teal lining worn open to the waist over his furry chest, gold chains crossing his chest, a gold void-eye clasp at the collar, tight black trousers, black buckled boots",
+  "clothing": "a long black coat with deep-teal lining worn open over his furry chest, its long skirts swept back at his sides, gold chains crossing his chest, a gold void-eye clasp at the collar, fitted black trousers, black buckled boots",
   "colors": [
    [
     "black",
@@ -658,11 +658,11 @@
    ]
   ],
   "furry": "furry",
-  "gear": "a black tome bound in chains and a fat purse of gold coins at his belt",
+  "gear": "a black tome bound in chains and a fat purse of gold coins at his hip",
   "work": "lore",
   "transform": "",
   "height_cm": 186,
-  "change": "",
+  "change": "; pose writer: clothing and gear synced from the spec",
   "bulge": "large"
  },
  {
@@ -716,7 +716,7 @@
   "expression": "a slow, cruel, fanged smile",
   "clothing_family": "skimpy",
   "clothing_subtype": "crimson harness and loincloth",
-  "clothing": "a crimson leather harness crossed over his bare furry caracal chest, a black loincloth over tight black shorts, gold arm rings, red-stained wraps on his paws",
+  "clothing": "a crimson leather harness crossed over his bare furry caracal chest, snug black shorts, a black loincloth hanging only at the back from his belt, gold arm rings, red-stained wraps on his paws",
   "colors": [
    [
     "blood red",
@@ -736,7 +736,7 @@
   "work": "intimidation",
   "transform": "",
   "height_cm": 194,
-  "change": "new row for the Blood style; audit: clothing_subtype renamed from a generic label to name the variant",
+  "change": "new row for the Blood style; audit: clothing_subtype renamed from a generic label to name the variant; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -938,7 +938,7 @@
   "expression": "a sour, put-upon scowl, eyes glowing red",
   "clothing_family": "skimpy",
   "clothing_subtype": "brand and rolled dock trousers",
-  "clothing": "bare-chested, a glowing red dragon brand burned across his ginger furry chest, loose khaki dock-labourer's trousers rolled to the knee and held with a rope belt, iron-grey arm rings, bare paws",
+  "clothing": "bare-chested, a glowing red dragon brand burned across his ginger furry chest, fitted khaki dock-labourer's trousers, rolled to the knee and held with a rope belt with nothing hanging from it, iron-grey arm rings, bare paws",
   "colors": [
    [
     "khaki",
@@ -958,7 +958,7 @@
   "work": "cooking",
   "transform": "",
   "height_cm": 191,
-  "change": "new row for the Draconic style; audit: loincloth repeated in one table; arguing-with-the-spirit hook repeated; colors: ember amber -> khaki",
+  "change": "new row for the Draconic style; audit: loincloth repeated in one table; arguing-with-the-spirit hook repeated; colors: ember amber -> khaki; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -1123,7 +1123,7 @@
   "expression": "a calm, determined, kindly smile",
   "clothing_family": "revealing",
   "clothing_subtype": "miner's hood-cape over bare chest",
-  "clothing": "a short padded mustard-yellow leather miner's hood-cape over his head and shoulders, nothing over his furry chest and round belly, a wide leather belt hung with crystal pouches, woad-blue work trousers tight at the hips, heavy black boots",
+  "clothing": "a short padded mustard-yellow leather miner's hood-cape over his head and shoulders, nothing over his furry chest and round belly, a wide leather belt with crystal pouches at the hips and nothing hanging from its front, fitted woad-blue canvas work trousers, heavy black boots",
   "colors": [
    [
     "mustard yellow",
@@ -1143,7 +1143,7 @@
   "work": "mining",
   "transform": "",
   "height_cm": 193,
-  "change": "setting: \"bulldozer\" is a modern machine word; audit: rescuer hook and the suspenders outfit repeated; colors: soot grey -> mustard yellow",
+  "change": "setting: \"bulldozer\" is a modern machine word; audit: rescuer hook and the suspenders outfit repeated; colors: soot grey -> mustard yellow; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -1197,7 +1197,7 @@
   "expression": "a beaming, eager grin",
   "clothing_family": "revealing",
   "clothing_subtype": "unbuttoned tinker's smock and goggles",
-  "clothing": "a sleeveless navy tinker's smock unbuttoned to the belly over his bare chest, its pockets stuffed with gears and springs, brass goggles hanging round his neck, canvas-tan work pants fitted at the hips, a tool belt, scuffed boots",
+  "clothing": "a sleeveless navy tinker's smock unbuttoned to the belly over his bare chest and ending at the waist, its pockets stuffed with gears and springs, brass goggles hanging round his neck, fitted canvas-tan work pants, a tool belt with its tools at the hips and nothing hanging from its front, scuffed boots",
   "colors": [
    [
     "canvas tan",
@@ -1217,7 +1217,7 @@
   "work": "crafting",
   "transform": "",
   "height_cm": 191,
-  "change": "setting: \"tank top\" is modern; audit: canvas top with a crossed tool harness repeated",
+  "change": "setting: \"tank top\" is modern; audit: canvas top with a crossed tool harness repeated; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {

@@ -309,7 +309,7 @@
   "expression": "a flat, patient stare",
   "clothing_family": "skimpy",
   "clothing_subtype": "ragged",
-  "clothing": "bare-chested, a black leather harness crossed over his huge chest, a long ragged black hip-cloak, tight black leather breeches, black forearm wraps",
+  "clothing": "bare-chested, a black leather harness crossed over his huge chest, a long ragged black hip-cloak hanging behind him, open at the front, fitted black leather breeches, black forearm wraps",
   "colors": [
    [
     "reaper black",
@@ -329,7 +329,7 @@
   "work": "nature",
   "transform": "",
   "height_cm": 191,
-  "change": "new row for the Unorthodox style; audit: clothing_subtype renamed from a generic label to name the variant",
+  "change": "new row for the Unorthodox style; audit: clothing_subtype renamed from a generic label to name the variant; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -716,7 +716,7 @@
   "expression": "a cold, sardonic sneer",
   "clothing_family": "revealing",
   "clothing_subtype": "detached silk sleeves over sigil-painted chest",
-  "clothing": "his bare chest painted with blood sigils, a necklace of tiny crystal blood vials, detached bone-white silk sleeves tied at the shoulders with blood-soaked cuffs, a black sash, tight black leather breeches, black boots",
+  "clothing": "his bare chest painted with blood sigils, a necklace of tiny crystal blood vials, detached bone-white silk sleeves tied at the shoulders with blood-soaked cuffs, a black sash wound flat round the waist with nothing hanging from it, fitted black leather breeches, black boots",
   "colors": [
    [
     "venous crimson",
@@ -736,7 +736,7 @@
   "work": "doctor",
   "transform": "",
   "height_cm": 183,
-  "change": "new row for the Blood style; audit: white shirt open to the navel repeated; oath persona repeated",
+  "change": "new row for the Blood style; audit: white shirt open to the navel repeated; oath persona repeated; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -864,7 +864,7 @@
   "expression": "a sleepy, warm smile",
   "clothing_family": "revealing",
   "clothing_subtype": "bear-pelt hood cloak",
-  "clothing": "a whole bear pelt worn as a cloak, the bear's head as a hood over his own, open over his bare broad chest and belly, a bone-bead belt, fitted leather trousers, barefoot",
+  "clothing": "a whole bear pelt worn as a cloak, the bear's head as a hood over his own, open over his bare broad chest and belly, a bone-bead belt with nothing hanging from it, fitted leather trousers, barefoot",
   "colors": [
    [
     "bear brown",
@@ -884,7 +884,7 @@
   "work": "nature",
   "transform": "",
   "height_cm": 194,
-  "change": "new row for the Nature style; audit: shaman's open fringed coat repeated; apology quirk repeated",
+  "change": "new row for the Nature style; audit: shaman's open fringed coat repeated; apology quirk repeated; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -901,7 +901,7 @@
   "expression": "a calm, devout stare",
   "clothing_family": "skimpy",
   "clothing_subtype": "chains of vow and mantle",
-  "clothing": "bare-chested under an open grey wool mantle, scripture ribbons pinned across his chest and arms, light chains of vow crossed over his chest, a rope belt over tight leather breeches, bare feet",
+  "clothing": "bare-chested under an open grey wool mantle, scripture ribbons pinned across his chest and arms, light chains of vow crossed over his chest, a rope belt with nothing hanging from it over fitted leather breeches, bare feet",
   "colors": [
    [
     "pilgrim grey",
@@ -921,7 +921,7 @@
   "work": "doctor",
   "transform": "",
   "height_cm": 190,
-  "change": "new row for the Faith style",
+  "change": "new row for the Faith style; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
@@ -1049,7 +1049,7 @@
   "expression": "a serene, faintly amused look",
   "clothing_family": "skimpy",
   "clothing_subtype": "flower loin-drape and antler crown",
-  "clothing": "bare-chested under a great antlered crown of living wood, a long trailing drape of white flowers and ivy hanging behind him from a gold girdle, snug moss-green shorts in front, gold arm torcs, bare feet",
+  "clothing": "bare-chested under a great antlered crown of living wood, a long heavy trailing loin-drape of white flowers and ivy hanging behind him from a gold girdle, nothing hanging from the girdle in front, snug moss-green shorts, gold arm torcs, bare feet",
   "colors": [
    [
     "leaf green",
@@ -1069,7 +1069,7 @@
   "work": "nature",
   "transform": "",
   "height_cm": 185,
-  "change": "audit: leaf and moss wraps repeated; D-0835: front cleared for its bulge",
+  "change": "audit: leaf and moss wraps repeated; D-0835: front cleared for its bulge; pose writer: clothing synced from the spec",
   "bulge": "large"
  },
  {
