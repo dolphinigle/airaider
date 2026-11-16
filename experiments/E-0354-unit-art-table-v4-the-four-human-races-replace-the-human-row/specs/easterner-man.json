@@ -1,0 +1,60 @@
+{
+ "two-handed-graceful": {
+  "name": "Eastern nodachi ronin",
+  "race": "easterner",
+  "gender": "man",
+  "skill": "Two-handed graceful",
+  "furry": false,
+  "body": "a tall lean-muscled hunk build: broad shoulders, hard defined pecs and abs, narrow hips, long legs",
+  "face": "a Japanese face: long glossy black hair tied in a high topknot with loose strands framing the face, light tan skin, sharp narrow dark eyes, a straight nose, light stubble, a calm handsome mature face",
+  "details": "a thin vertical scar over his left eye, a red cord tied round one wrist",
+  "clothes": "a deep indigo hakama, loose and full at the front, held by a white obi sash knotted at the centre front, a slate-grey kimono top slipped off his right shoulder and arm to bare half his chest, a black lacquered shoulder plate on the left shoulder, white tabi socks and straw sandals",
+  "gear": "a very long nodachi in a black scabbard",
+  "colors": [
+   [
+    "deep indigo",
+    "#2a3570"
+   ],
+   [
+    "slate grey",
+    "#7b7f86"
+   ],
+   [
+    "blood red",
+    "#8e1b1b"
+   ]
+  ],
+  "persona": "Stoic samurai",
+  "personality": "silent, disciplined, unshakeable, quietly kind; bows to every opponent before and after",
+  "expression": "a calm, cool stare, the mouth set",
+  "height_cm": 182,
+  "faces": {
+   "happy": "the faintest smile at one corner of the mouth, the eyes softened",
+   "shocked": "frozen: deadpan dot eyes, a small '...' bubble"
+  },
+  "poses": {
+   "splash": "a low wide sideways stance, the nodachi drawn and held in both hands along the diagonal behind him, the blade running past the border, cool eyes on the viewer",
+   "idle": "side-on to the right with his feet apart, the nodachi in its scabbard held upright at his side in his left hand, his right hand at the hilt, calm",
+   "windup": "feet set apart, knees bent, the nodachi drawn and held upright in both hands beside his right cheek in a high guard, eyes on the right",
+   "attack": "stepping in from the left in a long lunge, the nodachi cutting a long level sweep to the right in both hands, the long blade ending inside the box, a white streak trailing it",
+   "hurt": "knocked back on his rear foot, the nodachi upright in both hands before his face, teeth gritted, the kimono top torn off so his chest is bare, the hakama torn at one knee, the obi still knotted",
+   "victory": "feet together, the nodachi planted point-down before him with both hands stacked on the hilt, eyes closed, a small bow of the head",
+   "serious": "feet wide in a low stance, the nodachi drawn and held level at his chest pointing right, a hard stare along the blade",
+   "leisure": "standing with his feet apart, the nodachi in its scabbard leaning upright against his shoulder, one small cup of sake held up at chest height, a quiet look at it",
+   "rest": {
+    "pose": "kneeling in seiza, the nodachi in its scabbard standing upright against his shoulder, one rice ball in his hand",
+    "a": "a bite of the rice ball",
+    "b": "chewing, eyes closed"
+   },
+   "work": {
+    "trade": "Crafting",
+    "pose": "kneeling on one knee, the nodachi in its scabbard slung on his back, carving one small wooden figure with a short knife",
+    "a": "the short knife drawn back from the small wooden figure at chest height",
+    "b": "the short knife pressed into the small wooden figure, a curl of wood falling"
+   }
+  },
+  "_kit": [
+   "nodachi"
+  ]
+ }
+}

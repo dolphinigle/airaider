@@ -1,0 +1,60 @@
+{
+ "frost-magic": {
+  "name": "Northern frost countess",
+  "race": "northerner",
+  "gender": "woman",
+  "skill": "Frost",
+  "furry": false,
+  "body": "a tall voluptuous adult build: a full heavy bust, a narrow waist, broad hips, long legs",
+  "face": "a Slavic face: long straight platinum-blonde hair falling to her waist, pale fair skin with a rosy flush on the cheeks, high wide cheekbones, heavy-lidded pale blue eyes, full lips, a strong mature face, a beauty mark under one eye",
+  "details": "a small silver snowflake brooch at her throat, long black lace gloves",
+  "clothes": "a black gothic Victorian gown: a structured, boned midnight-blue velvet corset bodice cut low with the bust fully covered, a high black lace collar open at the throat, long sheer black lace sleeves, a full floor-length black skirt over a layered midnight-blue underskirt, black heeled boots",
+  "gear": "a tall black staff topped with a frozen blue crystal",
+  "colors": [
+   [
+    "midnight blue",
+    "#1f2a5a"
+   ],
+   [
+    "jet black",
+    "#141418"
+   ],
+   [
+    "ice white",
+    "#e6f1f7"
+   ]
+  ],
+  "persona": "Onee-san",
+  "personality": "cool, elegant, teasing, secretly doting; pours tea for her squad and scolds them for catching cold",
+  "expression": "a sly, heavy-lidded smile, the chin lowered",
+  "height_cm": 176,
+  "faces": {
+   "happy": "a warm amused smile, the eyes half closed, one gloved finger at her lips",
+   "shocked": "frozen: the smile stiff, a thin frost crack across one cheek, one sweat drop"
+  },
+  "poses": {
+   "splash": "turning on one heel with the full skirt swirling, the crystal staff upright in her left hand, snowflakes and ice shards spiralling off her raised right palm, a sly smile at the viewer",
+   "idle": "side-on to the right with her feet together, the crystal staff upright at her side in her left hand, frost curling off the fingers of her right hand at her waist, a calm smile",
+   "windup": "feet set apart, the crystal staff held upright before her in her left hand, her right hand drawn back to her cheek gathering a ball of swirling frost, eyes narrowed",
+   "attack": "standing on the left with her feet apart, the crystal staff thrust forward level in both hands, a long blast of jagged ice shards streaming out level to the right and ending inside the box, her skirt blown back",
+   "hurt": "staggering back on one heel, the crystal staff held upright before her, wincing, the lace sleeves torn and the outer skirt layer ripped at the hem, the bodice whole",
+   "victory": "feet together, the crystal staff upright at her side in her left hand, blowing a gentle kiss of snowflakes off her right gloved palm at chest height",
+   "serious": "feet apart, the crystal staff planted beside her with frost crawling up its shaft, her free hand raised at chin height, the smile gone, a cold stare to the right",
+   "leisure": "standing with her weight on one hip, the crystal staff leaning upright against her shoulder, one porcelain teacup held up at chin height, blowing frost on it to cool it",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the crystal staff leaning upright against her shoulder, one small jar of berry jam and a spoon in her hands",
+    "a": "a spoonful lifted to her lips",
+    "b": "eyes closed, savouring it, a pleased smile"
+   },
+   "work": {
+    "trade": "Tailoring",
+    "pose": "standing with her feet apart, the crystal staff leaning upright against her shoulder, stitching the hem of one folded cloth held in her hands",
+    "a": "the needle drawn up at chin height, the thread taut, the folded cloth in her other hand",
+    "b": "the needle pushed down into the folded cloth at her waist"
+   }
+  },
+  "_kit": [
+   "staff"
+  ]
+ }
+}

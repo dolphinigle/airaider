@@ -1,0 +1,242 @@
+{
+ "northerner-man": [
+  {
+   "key": "two-handed-heavy",
+   "name": "Northern Dane-axe reaver",
+   "heritage": "nordic",
+   "skin": "ruddy fair",
+   "dress": "northern",
+   "body": "bara",
+   "archetype_family": "boisterous bruiser",
+   "twist": "Dane-axe reaver who toasts every enemy he knocks down",
+   "clothing_family": "revealing",
+   "clothing_subtype": "wolf-fur mantle over a bare chest",
+   "work": "athletics",
+   "colors": [
+    [
+     "copper red",
+     "#b4532a"
+    ],
+    [
+     "wolf grey",
+     "#8a8d91"
+    ],
+    [
+     "undyed wool",
+     "#d9cdb4"
+    ]
+   ],
+   "height_cm": 188
+  }
+ ],
+ "northerner-woman": [
+  {
+   "key": "frost-magic",
+   "name": "Northern frost countess",
+   "heritage": "slavic",
+   "skin": "pale fair",
+   "dress": "western",
+   "body": "voluptuous",
+   "archetype_family": "onee-san",
+   "twist": "Russian-lady frost countess in a gothic gown who scolds her squad for catching cold",
+   "clothing_family": "non-revealing, body-hugging",
+   "clothing_subtype": "gothic Victorian gown",
+   "work": "tailoring",
+   "colors": [
+    [
+     "midnight blue",
+     "#1f2a5a"
+    ],
+    [
+     "jet black",
+     "#141418"
+    ],
+    [
+     "ice white",
+     "#e6f1f7"
+    ]
+   ],
+   "height_cm": 176
+  }
+ ],
+ "westerner-man": [
+  {
+   "key": "single-weapon",
+   "name": "Western ronin duelist",
+   "heritage": "mediterranean-latin",
+   "skin": "olive",
+   "dress": "eastern",
+   "body": "hunk",
+   "archetype_family": "casanova",
+   "twist": "Latin swordsman in a borrowed ronin kimono who leaves a rose on every rival he spares",
+   "clothing_family": "revealing",
+   "clothing_subtype": "kimono worn open to the waist",
+   "work": "artistry",
+   "colors": [
+    [
+     "ink black",
+     "#1a1a1f"
+    ],
+    [
+     "crimson",
+     "#a8162b"
+    ],
+    [
+     "pale gold",
+     "#e3c46f"
+    ]
+   ],
+   "height_cm": 183
+  }
+ ],
+ "westerner-woman": [
+  {
+   "key": "weapon-and-shield",
+   "name": "Western rose knight",
+   "heritage": "medieval",
+   "skin": "fair",
+   "dress": "western",
+   "body": "curvy",
+   "archetype_family": "ojou-sama",
+   "twist": "rose knight who laughs 'oh-ho-ho' before every duel and cries at every wedding",
+   "clothing_family": "armored",
+   "clothing_subtype": "plate and tabard",
+   "work": "leadership",
+   "colors": [
+    [
+     "rose pink",
+     "#e07a9a"
+    ],
+    [
+     "polished steel",
+     "#b9c0c8"
+    ],
+    [
+     "forest green",
+     "#2f5d3a"
+    ]
+   ],
+   "height_cm": 170
+  }
+ ],
+ "easterner-man": [
+  {
+   "key": "two-handed-graceful",
+   "name": "Eastern nodachi ronin",
+   "heritage": "japanese",
+   "skin": "light tan",
+   "dress": "eastern",
+   "body": "hunk",
+   "archetype_family": "stoic warrior",
+   "twist": "nodachi ronin who bows to every opponent before and after",
+   "clothing_family": "revealing",
+   "clothing_subtype": "kimono slipped off one shoulder",
+   "work": "crafting",
+   "colors": [
+    [
+     "deep indigo",
+     "#2a3570"
+    ],
+    [
+     "slate grey",
+     "#7b7f86"
+    ],
+    [
+     "blood red",
+     "#8e1b1b"
+    ]
+   ],
+   "height_cm": 182
+  }
+ ],
+ "easterner-woman": [
+  {
+   "key": "throwing",
+   "name": "Eastern knife dancer",
+   "heritage": "korean",
+   "skin": "fair",
+   "dress": "southern",
+   "body": "slender",
+   "archetype_family": "smug tease",
+   "twist": "knife-throwing dancer who spins a blade on one fingertip while she talks",
+   "clothing_family": "revealing",
+   "clothing_subtype": "desert dancer silks",
+   "work": "artistry",
+   "colors": [
+    [
+     "turquoise",
+     "#1fa7a0"
+    ],
+    [
+     "coin gold",
+     "#d4a640"
+    ],
+    [
+     "cherry red",
+     "#c2203a"
+    ]
+   ],
+   "height_cm": 165
+  }
+ ],
+ "southerner-man": [
+  {
+   "key": "dual-wield",
+   "name": "Southern twin-axe wanderer",
+   "heritage": "desert",
+   "skin": "brown",
+   "dress": "northern",
+   "body": "hunk",
+   "archetype_family": "laid-back",
+   "twist": "desert wanderer gone north who complains about the cold with a smile",
+   "clothing_family": "revealing",
+   "clothing_subtype": "fur cloak over a bare chest",
+   "work": "survival",
+   "colors": [
+    [
+     "fur brown",
+     "#6b4a32"
+    ],
+    [
+     "ash grey",
+     "#9a9a96"
+    ],
+    [
+     "sunset orange",
+     "#e0773a"
+    ]
+   ],
+   "height_cm": 184
+  }
+ ],
+ "southerner-woman": [
+  {
+   "key": "fire-magic",
+   "name": "Southern sunfire dancer",
+   "heritage": "beach",
+   "skin": "tanned",
+   "dress": "southern",
+   "body": "curvy",
+   "archetype_family": "gyaru",
+   "twist": "sun-tanned island fire dancer who calls everyone 'babe' and fireballs anyone mean to them",
+   "clothing_family": "skimpy",
+   "clothing_subtype": "beach bandeau and sarong",
+   "work": "cooking",
+   "colors": [
+    [
+     "coral",
+     "#f26b5b"
+    ],
+    [
+     "sea teal",
+     "#2a8fa6"
+    ],
+    [
+     "sand white",
+     "#f1e6cf"
+    ]
+   ],
+   "height_cm": 168
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "throwing": {
+  "name": "Eastern knife dancer",
+  "race": "easterner",
+  "gender": "woman",
+  "skill": "Throwing",
+  "furry": false,
+  "body": "a slender adult build: long legs, a narrow waist, a modest bust, toned arms and a toned midriff",
+  "face": "a Korean face: long straight jet-black hair in a high ponytail with blunt bangs, fair porcelain skin, sharp upturned dark eyes with long lashes and a red eyeliner flick, glossy red lips, a sharp mature face",
+  "details": "a small gold ear cuff, a thin gold chain across her forehead",
+  "clothes": "a desert dancer's outfit: a structured, boned turquoise bodice top fully covering the bust, trimmed with gold coins, a bare midriff, a low gold-coin hip belt over a long split turquoise skirt with fitted turquoise dancer's shorts underneath, sheer gold sleeves on the upper arms, gold bangles, bare feet with ankle chains",
+  "gear": "a bandolier of slim throwing knives across her hips",
+  "colors": [
+   [
+    "turquoise",
+    "#1fa7a0"
+   ],
+   [
+    "coin gold",
+    "#d4a640"
+   ],
+   [
+    "cherry red",
+    "#c2203a"
+   ]
+  ],
+  "persona": "Smug tease",
+  "personality": "playful, smug, quick, loves an audience; spins a knife on one fingertip while she talks",
+  "expression": "a smug little smirk, one eye half closed",
+  "height_cm": 165,
+  "faces": {
+   "happy": "a smug grin with a wink",
+   "shocked": "cartoon: the eyes turned to big white circles, a squiggle mouth, a huge sweat drop"
+  },
+  "poses": {
+   "splash": "mid-spin on one bare foot, the skirt swirling out, three throwing knives fanned in her raised right hand at head height, the knife bandolier at her hips, smirking at the viewer",
+   "idle": "side-on to the right with her weight on her back foot, one throwing knife spinning on her right fingertip at chest height, her left hand on the knife bandolier at her hip, smirking",
+   "windup": "side-on with her feet apart, her right arm cocked back beside her ear with one throwing knife pinched in her fingers, her left arm pointing right",
+   "attack": "on the left, stepping through with her right arm whipped forward, three throwing knives flying out level to the right in a spread, ending inside the box, the knife bandolier at her hips",
+   "hurt": "spun half round on one foot, her left forearm up before her face, one throwing knife in her right hand, wincing, the sleeves and skirt hem torn, the bodice and shorts whole",
+   "victory": "standing with one hip cocked and her ankles crossed, blowing a kiss off her left hand, one throwing knife twirling in her right hand at chest height",
+   "serious": "a low crouch on the balls of her feet, one throwing knife in each hand held at chest height, the smirk gone, eyes narrowed to the right",
+   "leisure": "standing with one ankle crossed, the knife bandolier at her hips, painting her nails red with one small brush, admiring them",
+   "rest": {
+    "pose": "sitting with her legs folded to one side, the knife bandolier at her hips, one bunch of grapes held up",
+    "a": "one grape bitten off the bunch",
+    "b": "chewing with a smug smile"
+   },
+   "work": {
+    "trade": "Artistry",
+    "pose": "dancing on her toes, the knife bandolier at her hips, one tambourine in her right hand",
+    "a": "the tambourine raised at head height, one foot lifted",
+    "b": "the tambourine struck against her hip, both feet down"
+   }
+  },
+  "_kit": [
+   "knife"
+  ]
+ }
+}
