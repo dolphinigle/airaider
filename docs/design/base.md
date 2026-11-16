@@ -25,7 +25,7 @@ The Contracts Office unlocks the weekly [board](requests.md) of Supply, Merc loa
 | Group | Building | Job (skill, max slots) | Build gives |
 |---|---|---|---|
 | Prestige | Library | Scribe (Lore, 2) | Prestige and research open once built, even unstaffed |
-| Prestige | Colosseum | Gladiator (Athletics, 3; thralls only, D-0428) | |
+| Prestige | Colosseum | Gladiator (Melee, 3; thralls only, D-0428; Melee since D-0866, the first Job on a battle skill: any thrall may take it, one without Melee works at the unskilled floor) | |
 | Prestige | Salon | Courtier (Roguery, 2) | |
 | Prestige | Armory | Quartermaster (Smithing, 1) | |
 | Prestige | Museum | Curator (Lore, 1) | |

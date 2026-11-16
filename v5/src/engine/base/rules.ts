@@ -287,7 +287,7 @@ export function canWork(m: Merc, j: JobDef): boolean {
   if (j.who === 'thrall' && !m.thrall) return false;
   if (j.kind === 'patient') return !m.thrall && m.injuries.length > 0;
   if (j.kind === 'trainee') return true;
-  return !j.skill || (COMMON_SKILLS as readonly string[]).includes(j.skill) || !!m.skills[j.skill]; // D-0298: a common skill, anyone
+  return !j.skill || !!j.anyHand || (COMMON_SKILLS as readonly string[]).includes(j.skill) || !!m.skills[j.skill]; // D-0298: a common skill, anyone; D-0866: the Gladiator's Melee, any thrall (none: the unskilled floor)
 }
 export const jobsOf = (name: string): JobDef[] => JOBS[name] ?? [];
 
