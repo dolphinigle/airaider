@@ -754,4 +754,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-0875](D-0875-cheese-is-milk-and-salt.md) | Cheese is made from milk and salt | accepted | designer | 2026-11-17 |
 | [D-0876](D-0876-no-salted-meat.md) | No salted meat; salt stays at tier 3 for cheese | accepted | designer | 2026-11-17 |
 | [D-0877](D-0877-no-good-serves-two-morale-needs-the-five-basics-for-every-unit.md) | No good serves two Morale needs; bread is salted; mercs and thralls share the five tier-1 basics | accepted | designer | 2026-11-17 |
+| [D-0878](D-0878-stone-in-the-discipline-s-tier-2.md) | The Discipline's tier 2 adds stone (breaking stone) | accepted | designer | 2026-11-17 |
 <!-- index:end -->
